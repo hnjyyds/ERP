@@ -1,0 +1,136 @@
+[ego-browser:notice] Ego Lite update is available (current 0.6.4.28). Finish the current browser task, then ask the user before running `ego-browser upgrade`; re-read the ego-browser Skill afterward.
+horizontal 出口合同
+horizontal 采购合同
+horizontal 出口报价
+horizontal 出货明细
+horizontal 采购询价
+horizontal 开票通知
+horizontal QC 中心
+horizontal 我的 QC 任务
+horizontal 跟单中心
+horizontal 样品登记
+horizontal 打样管理
+horizontal 寄样管理
+horizontal 入仓
+horizontal 入库计划
+horizontal 出库计划
+horizontal 货物出库
+horizontal 库存盘点
+horizontal 工作台
+horizontal 经营总览
+horizontal 收款管理
+horizontal 付款管理
+horizontal 付费管理
+horizontal 核销退税
+horizontal 杂费管理
+horizontal 结算核算
+horizontal 报销管理
+horizontal 口岸数据
+horizontal 财务报表
+horizontal 老板看板
+horizontal 组织管理
+horizontal MCP 接入
+horizontal 审计日志
+[p1 "新裴贸易业务管理系统" | space "新裴贸易 三批验收 1207"(12): 1 managed, 0 untracked — p1* "新裴贸易业务管理系统"]
+root
+  container
+    container
+      container "新裴贸易 业务管理系统"
+        text "新裴贸易"
+        text "业务管理系统"
+      button "业务导航" [ref=61, loc=css:button[aria-label="业务导航"]]
+        svg_root
+        text "导航"
+    container
+      form
+        container
+          textbox [ref=62, loc=css:input[placeholder="开始日期"]]
+            text "开始日期"
+          container "to"
+            image "swap-right"
+              svg_root
+          textbox [ref=63, loc=css:input[placeholder="结束日期"]]
+            text "结束日期"
+          svg_root
+        container
+          button [ref=64, loc=role:button[name="查 询"]]
+            text "查 询"
+          button [ref=65, loc=role:button[name="重 置"]]
+            text "重 置"
+      container [ref=66]
+        container [ref=67]
+          table
+            table_row
+              table_cell
+                text "单号"
+              table_cell
+                text "摘要"
+            table_row
+              table_cell
+              table_cell
+            table_row
+              table_cell
+                text "UIQA-ACC-P04"
+              table_cell
+                text "新增合作伙伴"
+            table_row
+              table_cell
+                text "UIQA-ACC-P03"
+              table_cell
+                text "新增客户"
+            table_row
+              table_cell
+                text "UIQA-NAMES-01"
+              table_cell
+                text "修改商品"
+            table_row
+              table_cell
+                text "UIQA-20261117-05-P01"
+              table_cell
+                text "修改商品"
+            table_row
+              table_cell
+                text "UIQA-ACC-01"
+              table_cell
+                text "新增商品"
+            table_row
+              table_cell
+                text "UIQA-NAMES-01"
+              table_cell
+                text "新增商品"
+            table_row
+              table_cell
+                text "UIQA-20261117-05-P17"
+              table_cell
+                text "新增商品"
+            table_row
+              table_cell
+                text "UIQA-20261117-05-P02"
+              table_cell
+                text "修改商品"
+            table_row
+              table_cell
+                text "UIQA-20261117-05-B01"
+              table_cell
+                text "修改合作伙伴"
+            table_row
+              table_cell
+                text "UIQA-20261117-05-B01"
+              table_cell
+                text "新增合作伙伴"
+            table_row
+              table_cell
+                text "UIQA-20261117-05-C01"
+              table_cell
+                text "新增客户"
+            table_row
+              table_cell
+              table_cell
+  svg_root
+  svg_root
+  svg_root
+  svg_root
+  svg_root
+  svg_root
+[more content above and below the viewport: scrollY=466, viewport 844 / page 3799 px; scroll or use snapshot({ scope: "full_page" })]
+

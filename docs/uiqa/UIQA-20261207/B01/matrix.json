@@ -73,11 +73,12 @@
         "id": "B02",
         "action": "查看普通、聚焦、填写后的控件内容",
         "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下",
-        "result": "失败",
+        "result": "未测",
         "evidence": [
-          "../user-evidence/Q1207-12-product-row-alignment.png"
+          "../全站表格对齐复验.md",
+          "../global-alignment/point-reverify.json"
         ],
-        "reason": "Q1207-12；用户截图确认同一行文字与操作控件垂直不齐；已限定商品表格修正，尚未部署/浏览器复验"
+        "reason": "Q1207-12 行内对齐子项已修复并在三档复验；其他控件普通/聚焦/填写状态尚未全部审定，整项不提前通过"
       },
       {
         "id": "B03",

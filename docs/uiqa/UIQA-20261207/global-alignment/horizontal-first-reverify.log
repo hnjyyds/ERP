@@ -1,0 +1,124 @@
+[ego-browser:notice] Ego Lite update is available (current 0.6.4.28). Finish the current browser task, then ask the user before running `ego-browser upgrade`; re-read the ego-browser Skill afterward.
+horizontal 商品资料
+horizontal 供应商资料
+horizontal 客户资料
+horizontal 合作伙伴
+horizontal 单证资料
+[p1 "新裴贸易业务管理系统" | space "新裴贸易 三批验收 1207"(12): 1 managed, 0 untracked — p1* "新裴贸易业务管理系统"]
+root
+  container
+    container
+      container "新裴贸易 业务管理系统"
+        text "新裴贸易"
+        text "业务管理系统"
+      button "业务导航" [ref=164, loc=css:button[aria-label="业务导航"]]
+        svg_root
+        text "导航"
+    container
+      container "单证资料概览"
+        text "3"
+        text "1"
+        container
+          text "收货人"
+          text "2"
+        container
+          text "开证行"
+          text "0"
+      container
+        container
+          container
+            svg_root
+            heading
+              text "单证资料列表"
+          form
+            container
+              text "搜索"
+              textbox [ref=165, loc=css:input[placeholder="编号 / 名称 / 客户 / 银行 / 联系人"]]
+                text "编号 / 名称 / 客户 / 银行 / 联系人"
+            container
+              text "类型"
+              container
+                container "全部类型"
+                  text "全部类型"
+                  comboboxgrouping [ref=166]
+                image "down"
+                  svg_root
+            container
+              text "状态"
+              container
+                container "全部状态"
+                  text "全部状态"
+                  comboboxgrouping [ref=167]
+                image "down"
+                  svg_root
+            container
+              button [ref=168, loc=role:button[name="查询"]]
+                svg_root
+                text "查询"
+              button [ref=169, loc=role:button[name="新增单证资料"]]
+                svg_root
+                text "新增单证资料"
+        container
+          container [ref=170]
+            container [ref=171]
+              table
+                table_row
+                  table_cell
+                  table_cell
+                    text "国家/地区"
+                  table_cell
+                    text "状态"
+                  table_cell
+                    text "入口"
+                table_row
+                  table_cell
+                    text "QA261112 测试客户"
+                  table_cell
+                    text "中国"
+                  table_cell
+                    text "启用"
+                  table_cell
+                    button [ref=172]
+                      text "查看详情"
+                table_row
+                  table_cell
+                    text "QA261112 测试客户"
+                  table_cell
+                    text "CN"
+                  table_cell
+                    text "停用"
+                  table_cell
+                    button [ref=173]
+                      text "查看详情"
+                table_row
+                  table_cell
+                    text "QA261112 测试客户"
+                  table_cell
+                    text "DE"
+                  table_cell
+                    text "启用"
+                  table_cell
+                    button [ref=174]
+                      text "查看详情"
+          unordered_list
+            list_item
+              text "共 3 条"
+            list_item "上一页"
+              button [ref=175]
+                image "left"
+                  svg_root
+            list_item "1" [ref=176]
+              anchor [ref=177]
+                text "1"
+            list_item "下一页"
+              button [ref=178]
+                image "right"
+                  svg_root
+  svg_root
+  svg_root
+  svg_root
+  svg_root
+  svg_root
+  svg_root
+[more content above the viewport: scrollY=189, viewport 844 / page 1032 px; scroll or use snapshot({ scope: "full_page" })]
+

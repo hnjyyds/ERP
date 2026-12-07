@@ -1,0 +1,96 @@
+[ego-browser:notice] Ego Lite update is available (current 0.6.4.28). Finish the current browser task, then ask the user before running `ego-browser upgrade`; re-read the ego-browser Skill afterward.
+[p1 "新裴贸易业务管理系统" | space "新裴贸易 三批验收 1207"(12): 1 managed, 0 untracked — p1* "新裴贸易业务管理系统"]
+root
+  container
+    container
+      container "新裴贸易 业务管理系统"
+        text "新裴贸易"
+        text "业务管理系统"
+      button "业务导航" [ref=179, loc=css:button[aria-label="业务导航"]]
+        svg_root
+        text "导航"
+    container
+      unordered_list
+        list_item
+          text "未填"
+        container
+          list_item
+            text "贸易条款"
+          list_item
+            text "FOB Ningbo"
+        container
+          list_item
+            text "付款条款"
+          list_item
+            text "未设置"
+        container
+          list_item
+            text "合同金额"
+          list_item
+            text "USD 50.00"
+        container
+          list_item
+            text "已采购/已出货"
+          list_item
+            text "0"
+            text "/"
+            text "0"
+        container
+          list_item
+            text "来源报价"
+          list_item
+            text "QT-A33KVZ"
+      container
+        text "合同备注"
+        paragraph
+          text "QA261112 修改后重新提交"
+      container
+        button [ref=180, loc=role:button[name="载入编辑"]]
+          text "载入编辑"
+        container
+          text "审批人"
+          container
+            container
+              text "选择审批人"
+              comboboxgrouping "审批人" [ref=181, loc=css:input[aria-label="审批人"]]
+            image "down"
+              svg_root
+        button [ref=182, loc=role:button[name="提交审批"]]
+          text "提交审批"
+        button [ref=183, loc=role:button[name="审批通过"]]
+          text "审批通过"
+        button [ref=184, loc=role:button[name="导出 PDF"]]
+          text "导出 PDF"
+        button [ref=185, loc=role:button[name="打印单据"]]
+          text "打印单据"
+        button [ref=186, loc=role:button[name="作废合同"]]
+          text "作废合同"
+      form
+        text "客户回签"
+        container
+          container
+            text "回签人"
+            textbox [ref=187]
+          container
+            text "回签日期"
+            textbox [ref=188]
+              spinbutton "年" [ref=189]
+                text "2026"
+              text "/"
+              spinbutton "月" [ref=190]
+                text "11"
+              text "/"
+              spinbutton "日" [ref=191]
+                text "12"
+        container
+          text "回签方式"
+          textbox [ref=192]
+            text "email_scan"
+  svg_root
+  svg_root
+  svg_root
+  svg_root
+  svg_root
+  svg_root
+[more content above and below the viewport: scrollY=652, viewport 844 / page 3683 px; scroll or use snapshot({ scope: "full_page" })]
+

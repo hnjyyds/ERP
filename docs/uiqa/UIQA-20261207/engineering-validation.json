@@ -54,5 +54,15 @@
     "unhandled_errors": 0,
     "command": "npm test -- --maxWorkers=2",
     "log": "tests-precommit.log"
+  },
+  "global_alignment": {
+    "bundle": "index-Blq3kvfu.js",
+    "deployed": true,
+    "code_files": 4,
+    "typecheck": "passed in build-global-alignment.log",
+    "lint": "passed in lint-global-alignment.log",
+    "build": "passed in build-global-alignment.log",
+    "browser_summary": "global-alignment/summary.json",
+    "scope": "row vertical alignment only"
   }
 }

@@ -1,0 +1,163 @@
+[ego-browser:notice] Ego Lite update is available (current 0.6.4.28). Finish the current browser task, then ask the user before running `ego-browser upgrade`; re-read the ego-browser Skill afterward.
+detail masterdata-products-detail
+detail sales-contracts-detail
+detail purchase-contracts-detail
+detail sales-shipments-detail
+[p1 "新裴贸易业务管理系统" | space "新裴贸易 三批验收 1207"(12): 1 managed, 0 untracked — p1* "新裴贸易业务管理系统"]
+root
+  container
+    container
+      container "新裴贸易 业务管理系统"
+        text "新裴贸易"
+        text "业务管理系统"
+      button "业务导航" [ref=155, loc=css:button[aria-label="业务导航"]]
+        svg_root
+        text "导航"
+    container
+      container [ref=156]
+        table
+          table_row
+            table_cell
+            table_cell
+            table_cell
+              text "已处理"
+            table_cell
+      container
+        text "出货商品明细"
+        text "1 条"
+      container [ref=157]
+        container [ref=158]
+          table
+            table_row
+              table_cell
+                text "合同号"
+              table_cell
+                text "商品编号"
+              table_cell
+                text "商品名称"
+              table_cell
+                text "规格"
+              table_cell
+                text "型号"
+              table_cell
+                text "出货数量"
+              table_cell
+                text "金额"
+            table_row
+              table_cell
+                text "EC-F8D7RX"
+              table_cell
+                text "QA261112-P01"
+              table_cell
+                text "QA261112 验收测试围巾"
+              table_cell
+                text "-"
+              table_cell
+                text "-"
+              table_cell
+                text "20 pcs"
+              table_cell
+                text "USD 205.00"
+      container
+        text "出口合同出货情况"
+        text "1 条"
+      container [ref=159]
+        container [ref=160]
+          table
+            table_row
+              table_cell
+                text "合同号"
+              table_cell
+                text "商品编号"
+              table_cell
+                text "商品名称"
+              table_cell
+                text "合同数量"
+              table_cell
+                text "已出货"
+              table_cell
+                text "未出货"
+              table_cell
+                text "未出货金额"
+            table_row
+              table_cell
+                text "EC-F8D7RX"
+              table_cell
+                text "QA261112-P01"
+              table_cell
+                text "QA261112 验收测试围巾"
+              table_cell
+                text "50"
+              table_cell
+                text "20"
+              table_cell
+                text "30"
+              table_cell
+                text "USD 307.50"
+      container
+        text "出口合同采购情况"
+        text "1 条"
+      container [ref=161]
+        container [ref=162]
+          table
+            table_row
+              table_cell
+                text "合同号"
+              table_cell
+                text "商品编号"
+              table_cell
+                text "商品名称"
+              table_cell
+                text "合同数量"
+              table_cell
+                text "已采购"
+              table_cell
+                text "未采购"
+              table_cell
+                text "状态"
+            table_row
+              table_cell
+                text "EC-F8D7RX"
+              table_cell
+                text "QA261112-P01"
+              table_cell
+                text "QA261112 验收测试围巾"
+              table_cell
+                text "50"
+              table_cell
+                text "0"
+              table_cell
+                text "50"
+              table_cell
+                text "未开始"
+      container
+        text "出货提醒列表"
+        text "1 条"
+      container [ref=163]
+        table
+          table_row
+            table_cell
+              text "提醒日期"
+            table_cell
+              text "出货单"
+            table_cell
+              text "状态"
+            table_cell
+              text "提醒内容"
+          table_row
+            table_cell
+              text "2026-11-18"
+            table_cell
+              text "SP-DAEPEG"
+            table_cell
+              text "已处理"
+            table_cell
+              text "SP-DAEPEG 计划于 2026-11-25 出运"
+  svg_root
+  svg_root
+  svg_root
+  svg_root
+  svg_root
+  svg_root
+[more content above the viewport: scrollY=1851, viewport 844 / page 2694 px; scroll or use snapshot({ scope: "full_page" })]
+

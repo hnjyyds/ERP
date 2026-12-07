@@ -1,0 +1,1185 @@
+[
+  {
+    "batch": "B01",
+    "page": "商品资料",
+    "route": "/masterdata/products",
+    "check": "B02/G04 行内垂直对齐子项",
+    "result": "通过",
+    "reason": "三档默认/滚动均为 middle；截图按单行/多行内容检查；仅行内垂直对齐子项",
+    "default_data_rows": 50,
+    "viewports": [
+      [
+        1440,
+        900
+      ],
+      [
+        1280,
+        720
+      ],
+      [
+        390,
+        844
+      ]
+    ],
+    "evidence": [
+      "masterdata-products-1440-default",
+      "masterdata-products-1440-bottom",
+      "masterdata-products-1280-default",
+      "masterdata-products-1280-bottom",
+      "masterdata-products-390-default",
+      "masterdata-products-390-bottom",
+      "masterdata-products-390-right-table-0"
+    ]
+  },
+  {
+    "batch": "B01",
+    "page": "供应商资料",
+    "route": "/masterdata/suppliers",
+    "check": "B02/G04 行内垂直对齐子项",
+    "result": "通过",
+    "reason": "三档默认/滚动均为 middle；截图按单行/多行内容检查；仅行内垂直对齐子项",
+    "default_data_rows": 3,
+    "viewports": [
+      [
+        1440,
+        900
+      ],
+      [
+        1280,
+        720
+      ],
+      [
+        390,
+        844
+      ]
+    ],
+    "evidence": [
+      "masterdata-suppliers-1440-default",
+      "masterdata-suppliers-1440-bottom",
+      "masterdata-suppliers-1280-default",
+      "masterdata-suppliers-1280-bottom",
+      "masterdata-suppliers-390-default",
+      "masterdata-suppliers-390-bottom",
+      "masterdata-suppliers-390-right-table-0"
+    ]
+  },
+  {
+    "batch": "B01",
+    "page": "客户资料",
+    "route": "/masterdata/customers",
+    "check": "B02/G04 行内垂直对齐子项",
+    "result": "通过",
+    "reason": "三档默认/滚动均为 middle；截图按单行/多行内容检查；仅行内垂直对齐子项",
+    "default_data_rows": 4,
+    "viewports": [
+      [
+        1440,
+        900
+      ],
+      [
+        1280,
+        720
+      ],
+      [
+        390,
+        844
+      ]
+    ],
+    "evidence": [
+      "masterdata-customers-1440-default",
+      "masterdata-customers-1440-bottom",
+      "masterdata-customers-1280-default",
+      "masterdata-customers-1280-bottom",
+      "masterdata-customers-390-default",
+      "masterdata-customers-390-bottom",
+      "masterdata-customers-390-right-table-0"
+    ]
+  },
+  {
+    "batch": "B01",
+    "page": "合作伙伴",
+    "route": "/masterdata/partners",
+    "check": "B02/G04 行内垂直对齐子项",
+    "result": "通过",
+    "reason": "三档默认/滚动均为 middle；截图按单行/多行内容检查；仅行内垂直对齐子项",
+    "default_data_rows": 4,
+    "viewports": [
+      [
+        1440,
+        900
+      ],
+      [
+        1280,
+        720
+      ],
+      [
+        390,
+        844
+      ]
+    ],
+    "evidence": [
+      "masterdata-partners-1440-default",
+      "masterdata-partners-1440-bottom",
+      "masterdata-partners-1280-default",
+      "masterdata-partners-1280-bottom",
+      "masterdata-partners-390-default",
+      "masterdata-partners-390-bottom",
+      "masterdata-partners-390-right-table-0"
+    ]
+  },
+  {
+    "batch": "B01",
+    "page": "单证资料",
+    "route": "/masterdata/document-parties",
+    "check": "B02/G04 行内垂直对齐子项",
+    "result": "通过",
+    "reason": "三档默认/滚动均为 middle；截图按单行/多行内容检查；仅行内垂直对齐子项",
+    "default_data_rows": 3,
+    "viewports": [
+      [
+        1440,
+        900
+      ],
+      [
+        1280,
+        720
+      ],
+      [
+        390,
+        844
+      ]
+    ],
+    "evidence": [
+      "masterdata-document-parties-1440-default",
+      "masterdata-document-parties-1440-bottom",
+      "masterdata-document-parties-1280-default",
+      "masterdata-document-parties-1280-bottom",
+      "masterdata-document-parties-390-default",
+      "masterdata-document-parties-390-bottom",
+      "masterdata-document-parties-390-right-table-0"
+    ]
+  },
+  {
+    "batch": "B01",
+    "page": "出口合同",
+    "route": "/sales/contracts",
+    "check": "B02/G04 行内垂直对齐子项",
+    "result": "通过",
+    "reason": "三档默认/滚动均为 middle；截图按单行/多行内容检查；仅行内垂直对齐子项",
+    "default_data_rows": 2,
+    "viewports": [
+      [
+        1440,
+        900
+      ],
+      [
+        1280,
+        720
+      ],
+      [
+        390,
+        844
+      ]
+    ],
+    "evidence": [
+      "sales-contracts-1440-default",
+      "sales-contracts-1440-bottom",
+      "sales-contracts-1280-default",
+      "sales-contracts-1280-bottom",
+      "sales-contracts-390-default",
+      "sales-contracts-390-bottom",
+      "sales-contracts-390-right-table-0"
+    ]
+  },
+  {
+    "batch": "B01",
+    "page": "采购合同",
+    "route": "/purchase/contracts",
+    "check": "B02/G04 行内垂直对齐子项",
+    "result": "通过",
+    "reason": "三档默认/滚动均为 middle；截图按单行/多行内容检查；仅行内垂直对齐子项",
+    "default_data_rows": 1,
+    "viewports": [
+      [
+        1440,
+        900
+      ],
+      [
+        1280,
+        720
+      ],
+      [
+        390,
+        844
+      ]
+    ],
+    "evidence": [
+      "purchase-contracts-1440-default",
+      "purchase-contracts-1440-bottom",
+      "purchase-contracts-1280-default",
+      "purchase-contracts-1280-bottom",
+      "purchase-contracts-390-default",
+      "purchase-contracts-390-bottom",
+      "purchase-contracts-390-right-table-0"
+    ]
+  },
+  {
+    "batch": "B01",
+    "page": "出口报价",
+    "route": "/sales/quotations",
+    "check": "B02/G04 行内垂直对齐子项",
+    "result": "通过",
+    "reason": "三档默认/滚动均为 middle；截图按单行/多行内容检查；仅行内垂直对齐子项",
+    "default_data_rows": 1,
+    "viewports": [
+      [
+        1440,
+        900
+      ],
+      [
+        1280,
+        720
+      ],
+      [
+        390,
+        844
+      ]
+    ],
+    "evidence": [
+      "sales-quotations-1440-default",
+      "sales-quotations-1440-bottom",
+      "sales-quotations-1280-default",
+      "sales-quotations-1280-bottom",
+      "sales-quotations-390-default",
+      "sales-quotations-390-bottom",
+      "sales-quotations-390-right-table-0"
+    ]
+  },
+  {
+    "batch": "B01",
+    "page": "出货明细",
+    "route": "/sales/shipments",
+    "check": "B02/G04 行内垂直对齐子项",
+    "result": "通过",
+    "reason": "三档默认/滚动均为 middle；截图按单行/多行内容检查；仅行内垂直对齐子项",
+    "default_data_rows": 1,
+    "viewports": [
+      [
+        1440,
+        900
+      ],
+      [
+        1280,
+        720
+      ],
+      [
+        390,
+        844
+      ]
+    ],
+    "evidence": [
+      "sales-shipments-1440-default",
+      "sales-shipments-1440-bottom",
+      "sales-shipments-1280-default",
+      "sales-shipments-1280-bottom",
+      "sales-shipments-390-default",
+      "sales-shipments-390-bottom",
+      "sales-shipments-390-right-table-0"
+    ]
+  },
+  {
+    "batch": "B01",
+    "page": "采购询价",
+    "route": "/purchase/inquiries",
+    "check": "B02/G04 行内垂直对齐子项",
+    "result": "通过",
+    "reason": "三档默认/滚动均为 middle；截图按单行/多行内容检查；仅行内垂直对齐子项",
+    "default_data_rows": 1,
+    "viewports": [
+      [
+        1440,
+        900
+      ],
+      [
+        1280,
+        720
+      ],
+      [
+        390,
+        844
+      ]
+    ],
+    "evidence": [
+      "purchase-inquiries-1440-default",
+      "purchase-inquiries-1440-bottom",
+      "purchase-inquiries-1280-default",
+      "purchase-inquiries-1280-bottom",
+      "purchase-inquiries-390-default",
+      "purchase-inquiries-390-bottom",
+      "purchase-inquiries-390-right-table-0"
+    ]
+  },
+  {
+    "batch": "B01",
+    "page": "开票通知",
+    "route": "/purchase/invoice-notices",
+    "check": "B02/G04 行内垂直对齐子项",
+    "result": "通过",
+    "reason": "三档默认/滚动均为 middle；截图按单行/多行内容检查；仅行内垂直对齐子项",
+    "default_data_rows": 3,
+    "viewports": [
+      [
+        1440,
+        900
+      ],
+      [
+        1280,
+        720
+      ],
+      [
+        390,
+        844
+      ]
+    ],
+    "evidence": [
+      "purchase-invoice-notices-1440-default",
+      "purchase-invoice-notices-1440-bottom",
+      "purchase-invoice-notices-1280-default",
+      "purchase-invoice-notices-1280-bottom",
+      "purchase-invoice-notices-390-default",
+      "purchase-invoice-notices-390-bottom",
+      "purchase-invoice-notices-390-right-table-0"
+    ]
+  },
+  {
+    "batch": "B02",
+    "page": "QC 中心",
+    "route": "/quality/inspections",
+    "check": "B02/G04 行内垂直对齐子项",
+    "result": "通过",
+    "reason": "三档默认/滚动均为 middle；截图按单行/多行内容检查；仅行内垂直对齐子项",
+    "default_data_rows": 1,
+    "viewports": [
+      [
+        1440,
+        900
+      ],
+      [
+        1280,
+        720
+      ],
+      [
+        390,
+        844
+      ]
+    ],
+    "evidence": [
+      "quality-inspections-1440-default",
+      "quality-inspections-1440-bottom",
+      "quality-inspections-1280-default",
+      "quality-inspections-1280-bottom",
+      "quality-inspections-390-default",
+      "quality-inspections-390-bottom",
+      "quality-inspections-390-right-table-0"
+    ]
+  },
+  {
+    "batch": "B02",
+    "page": "我的 QC 任务",
+    "route": "/quality/tasks",
+    "check": "B02/G04 行内垂直对齐子项",
+    "result": "通过",
+    "reason": "三档默认/滚动均为 middle；截图按单行/多行内容检查；仅行内垂直对齐子项",
+    "default_data_rows": 1,
+    "viewports": [
+      [
+        1440,
+        900
+      ],
+      [
+        1280,
+        720
+      ],
+      [
+        390,
+        844
+      ]
+    ],
+    "evidence": [
+      "quality-tasks-1440-default",
+      "quality-tasks-1440-bottom",
+      "quality-tasks-1280-default",
+      "quality-tasks-1280-bottom",
+      "quality-tasks-390-default",
+      "quality-tasks-390-bottom"
+    ]
+  },
+  {
+    "batch": "B02",
+    "page": "跟单中心",
+    "route": "/purchase/followup",
+    "check": "B02/G04 行内垂直对齐子项",
+    "result": "通过",
+    "reason": "三档默认/滚动均为 middle；截图按单行/多行内容检查；仅行内垂直对齐子项",
+    "default_data_rows": 1,
+    "viewports": [
+      [
+        1440,
+        900
+      ],
+      [
+        1280,
+        720
+      ],
+      [
+        390,
+        844
+      ]
+    ],
+    "evidence": [
+      "purchase-followup-1440-default",
+      "purchase-followup-1440-bottom",
+      "purchase-followup-1280-default",
+      "purchase-followup-1280-bottom",
+      "purchase-followup-390-default",
+      "purchase-followup-390-bottom",
+      "purchase-followup-390-right-table-0"
+    ]
+  },
+  {
+    "batch": "B02",
+    "page": "样品登记",
+    "route": "/sample/records",
+    "check": "B02/G04 行内垂直对齐子项",
+    "result": "通过",
+    "reason": "三档默认/滚动均为 middle；截图按单行/多行内容检查；仅行内垂直对齐子项",
+    "default_data_rows": 2,
+    "viewports": [
+      [
+        1440,
+        900
+      ],
+      [
+        1280,
+        720
+      ],
+      [
+        390,
+        844
+      ]
+    ],
+    "evidence": [
+      "sample-records-1440-default",
+      "sample-records-1440-bottom",
+      "sample-records-1280-default",
+      "sample-records-1280-bottom",
+      "sample-records-390-default",
+      "sample-records-390-bottom",
+      "sample-records-390-right-table-0"
+    ]
+  },
+  {
+    "batch": "B02",
+    "page": "打样管理",
+    "route": "/sample/requests",
+    "check": "B02/G04 行内垂直对齐子项",
+    "result": "通过",
+    "reason": "三档默认/滚动均为 middle；截图按单行/多行内容检查；仅行内垂直对齐子项",
+    "default_data_rows": 1,
+    "viewports": [
+      [
+        1440,
+        900
+      ],
+      [
+        1280,
+        720
+      ],
+      [
+        390,
+        844
+      ]
+    ],
+    "evidence": [
+      "sample-requests-1440-default",
+      "sample-requests-1440-bottom",
+      "sample-requests-1280-default",
+      "sample-requests-1280-bottom",
+      "sample-requests-390-default",
+      "sample-requests-390-bottom",
+      "sample-requests-390-right-table-0"
+    ]
+  },
+  {
+    "batch": "B02",
+    "page": "寄样管理",
+    "route": "/sample/deliveries",
+    "check": "B02/G04 行内垂直对齐子项",
+    "result": "通过",
+    "reason": "三档默认/滚动均为 middle；截图按单行/多行内容检查；仅行内垂直对齐子项",
+    "default_data_rows": 1,
+    "viewports": [
+      [
+        1440,
+        900
+      ],
+      [
+        1280,
+        720
+      ],
+      [
+        390,
+        844
+      ]
+    ],
+    "evidence": [
+      "sample-deliveries-1440-default",
+      "sample-deliveries-1440-bottom",
+      "sample-deliveries-1280-default",
+      "sample-deliveries-1280-bottom",
+      "sample-deliveries-390-default",
+      "sample-deliveries-390-bottom",
+      "sample-deliveries-390-right-table-0"
+    ]
+  },
+  {
+    "batch": "B02",
+    "page": "入仓",
+    "route": "/warehouse/inbound-orders",
+    "check": "B02/G04 行内垂直对齐子项",
+    "result": "通过",
+    "reason": "三档默认/滚动均为 middle；截图按单行/多行内容检查；仅行内垂直对齐子项",
+    "default_data_rows": 1,
+    "viewports": [
+      [
+        1440,
+        900
+      ],
+      [
+        1280,
+        720
+      ],
+      [
+        390,
+        844
+      ]
+    ],
+    "evidence": [
+      "warehouse-inbound-orders-1440-default",
+      "warehouse-inbound-orders-1440-bottom",
+      "warehouse-inbound-orders-1280-default",
+      "warehouse-inbound-orders-1280-bottom",
+      "warehouse-inbound-orders-390-default",
+      "warehouse-inbound-orders-390-bottom"
+    ]
+  },
+  {
+    "batch": "B02",
+    "page": "入库计划",
+    "route": "/warehouse/inbound-plans",
+    "check": "B02/G04 行内垂直对齐子项",
+    "result": "通过",
+    "reason": "三档默认/滚动均为 middle；截图按单行/多行内容检查；仅行内垂直对齐子项",
+    "default_data_rows": 1,
+    "viewports": [
+      [
+        1440,
+        900
+      ],
+      [
+        1280,
+        720
+      ],
+      [
+        390,
+        844
+      ]
+    ],
+    "evidence": [
+      "warehouse-inbound-plans-1440-default",
+      "warehouse-inbound-plans-1440-bottom",
+      "warehouse-inbound-plans-1280-default",
+      "warehouse-inbound-plans-1280-bottom",
+      "warehouse-inbound-plans-390-default",
+      "warehouse-inbound-plans-390-bottom",
+      "warehouse-inbound-plans-390-right-table-0"
+    ]
+  },
+  {
+    "batch": "B02",
+    "page": "出库计划",
+    "route": "/warehouse/outbound-plans",
+    "check": "B02/G04 行内垂直对齐子项",
+    "result": "通过",
+    "reason": "三档默认/滚动均为 middle；截图按单行/多行内容检查；仅行内垂直对齐子项",
+    "default_data_rows": 1,
+    "viewports": [
+      [
+        1440,
+        900
+      ],
+      [
+        1280,
+        720
+      ],
+      [
+        390,
+        844
+      ]
+    ],
+    "evidence": [
+      "warehouse-outbound-plans-1440-default",
+      "warehouse-outbound-plans-1440-bottom",
+      "warehouse-outbound-plans-1280-default",
+      "warehouse-outbound-plans-1280-bottom",
+      "warehouse-outbound-plans-390-default",
+      "warehouse-outbound-plans-390-bottom",
+      "warehouse-outbound-plans-390-right-table-0"
+    ]
+  },
+  {
+    "batch": "B02",
+    "page": "货物出库",
+    "route": "/warehouse/outbound-orders",
+    "check": "B02/G04 行内垂直对齐子项",
+    "result": "通过",
+    "reason": "三档默认/滚动均为 middle；截图按单行/多行内容检查；仅行内垂直对齐子项",
+    "default_data_rows": 1,
+    "viewports": [
+      [
+        1440,
+        900
+      ],
+      [
+        1280,
+        720
+      ],
+      [
+        390,
+        844
+      ]
+    ],
+    "evidence": [
+      "warehouse-outbound-orders-1440-default",
+      "warehouse-outbound-orders-1440-bottom",
+      "warehouse-outbound-orders-1280-default",
+      "warehouse-outbound-orders-1280-bottom",
+      "warehouse-outbound-orders-390-default",
+      "warehouse-outbound-orders-390-bottom",
+      "warehouse-outbound-orders-390-right-table-0"
+    ]
+  },
+  {
+    "batch": "B02",
+    "page": "库存盘点",
+    "route": "/warehouse/stocktakes",
+    "check": "B02/G04 行内垂直对齐子项",
+    "result": "通过",
+    "reason": "三档默认/滚动均为 middle；截图按单行/多行内容检查；仅行内垂直对齐子项",
+    "default_data_rows": 1,
+    "viewports": [
+      [
+        1440,
+        900
+      ],
+      [
+        1280,
+        720
+      ],
+      [
+        390,
+        844
+      ]
+    ],
+    "evidence": [
+      "warehouse-stocktakes-1440-default",
+      "warehouse-stocktakes-1440-bottom",
+      "warehouse-stocktakes-1280-default",
+      "warehouse-stocktakes-1280-bottom",
+      "warehouse-stocktakes-390-default",
+      "warehouse-stocktakes-390-bottom",
+      "warehouse-stocktakes-1280-right-table-0",
+      "warehouse-stocktakes-390-right-table-0"
+    ]
+  },
+  {
+    "batch": "B03",
+    "page": "工作台",
+    "route": "/",
+    "check": "B02/G04 行内垂直对齐子项",
+    "result": "不适用",
+    "reason": "当前工作台呈现卡片，未显示数据表格",
+    "default_data_rows": 0,
+    "viewports": [
+      [
+        1440,
+        900
+      ],
+      [
+        1280,
+        720
+      ],
+      [
+        390,
+        844
+      ]
+    ],
+    "evidence": [
+      "dashboard-1440-default",
+      "dashboard-1440-bottom",
+      "dashboard-1280-default",
+      "dashboard-1280-bottom",
+      "dashboard-390-default",
+      "dashboard-390-bottom"
+    ]
+  },
+  {
+    "batch": "B03",
+    "page": "经营总览",
+    "route": "/finance/overview",
+    "check": "B02/G04 行内垂直对齐子项",
+    "result": "通过",
+    "reason": "三档默认/滚动均为 middle；截图按单行/多行内容检查；仅行内垂直对齐子项",
+    "default_data_rows": 5,
+    "viewports": [
+      [
+        1440,
+        900
+      ],
+      [
+        1280,
+        720
+      ],
+      [
+        390,
+        844
+      ]
+    ],
+    "evidence": [
+      "finance-overview-1440-default",
+      "finance-overview-1440-bottom",
+      "finance-overview-1280-default",
+      "finance-overview-1280-bottom",
+      "finance-overview-390-default",
+      "finance-overview-390-bottom",
+      "finance-overview-390-right-table-0"
+    ]
+  },
+  {
+    "batch": "B03",
+    "page": "收款管理",
+    "route": "/finance/receipts",
+    "check": "B02/G04 行内垂直对齐子项",
+    "result": "通过",
+    "reason": "三档默认/滚动均为 middle；截图按单行/多行内容检查；仅行内垂直对齐子项",
+    "default_data_rows": 2,
+    "viewports": [
+      [
+        1440,
+        900
+      ],
+      [
+        1280,
+        720
+      ],
+      [
+        390,
+        844
+      ]
+    ],
+    "evidence": [
+      "finance-receipts-1440-default",
+      "finance-receipts-1440-bottom",
+      "finance-receipts-1280-default",
+      "finance-receipts-1280-bottom",
+      "finance-receipts-390-default",
+      "finance-receipts-390-bottom",
+      "finance-receipts-390-right-table-0",
+      "finance-receipts-390-right-table-1"
+    ]
+  },
+  {
+    "batch": "B03",
+    "page": "付款管理",
+    "route": "/finance/payments",
+    "check": "B02/G04 行内垂直对齐子项",
+    "result": "通过",
+    "reason": "三档默认/滚动均为 middle；截图按单行/多行内容检查；仅行内垂直对齐子项",
+    "default_data_rows": 4,
+    "viewports": [
+      [
+        1440,
+        900
+      ],
+      [
+        1280,
+        720
+      ],
+      [
+        390,
+        844
+      ]
+    ],
+    "evidence": [
+      "finance-payments-1440-default",
+      "finance-payments-1440-bottom",
+      "finance-payments-1280-default",
+      "finance-payments-1280-bottom",
+      "finance-payments-390-default",
+      "finance-payments-390-bottom"
+    ]
+  },
+  {
+    "batch": "B03",
+    "page": "付费管理",
+    "route": "/finance/fees",
+    "check": "B02/G04 行内垂直对齐子项",
+    "result": "通过",
+    "reason": "三档默认/滚动均为 middle；截图按单行/多行内容检查；仅行内垂直对齐子项",
+    "default_data_rows": 2,
+    "viewports": [
+      [
+        1440,
+        900
+      ],
+      [
+        1280,
+        720
+      ],
+      [
+        390,
+        844
+      ]
+    ],
+    "evidence": [
+      "finance-fees-1440-default",
+      "finance-fees-1440-bottom",
+      "finance-fees-1280-default",
+      "finance-fees-1280-bottom",
+      "finance-fees-390-default",
+      "finance-fees-390-bottom",
+      "finance-fees-390-right-table-0",
+      "finance-fees-390-right-table-1"
+    ]
+  },
+  {
+    "batch": "B03",
+    "page": "核销退税",
+    "route": "/finance/tax",
+    "check": "B02/G04 行内垂直对齐子项",
+    "result": "通过",
+    "reason": "三档默认/滚动均为 middle；截图按单行/多行内容检查；仅行内垂直对齐子项",
+    "default_data_rows": 2,
+    "viewports": [
+      [
+        1440,
+        900
+      ],
+      [
+        1280,
+        720
+      ],
+      [
+        390,
+        844
+      ]
+    ],
+    "evidence": [
+      "finance-tax-1440-default",
+      "finance-tax-1440-bottom",
+      "finance-tax-1280-default",
+      "finance-tax-1280-bottom",
+      "finance-tax-390-default",
+      "finance-tax-390-bottom",
+      "finance-tax-390-right-table-0",
+      "finance-tax-390-right-table-1"
+    ]
+  },
+  {
+    "batch": "B03",
+    "page": "杂费管理",
+    "route": "/finance/misc",
+    "check": "B02/G04 行内垂直对齐子项",
+    "result": "通过",
+    "reason": "三档默认/滚动均为 middle；截图按单行/多行内容检查；仅行内垂直对齐子项",
+    "default_data_rows": 2,
+    "viewports": [
+      [
+        1440,
+        900
+      ],
+      [
+        1280,
+        720
+      ],
+      [
+        390,
+        844
+      ]
+    ],
+    "evidence": [
+      "finance-misc-1440-default",
+      "finance-misc-1440-bottom",
+      "finance-misc-1280-default",
+      "finance-misc-1280-bottom",
+      "finance-misc-390-default",
+      "finance-misc-390-bottom",
+      "finance-misc-390-right-table-1"
+    ]
+  },
+  {
+    "batch": "B03",
+    "page": "结算核算",
+    "route": "/finance/settlement",
+    "check": "B02/G04 行内垂直对齐子项",
+    "result": "通过",
+    "reason": "三档默认/滚动均为 middle；截图按单行/多行内容检查；仅行内垂直对齐子项",
+    "default_data_rows": 2,
+    "viewports": [
+      [
+        1440,
+        900
+      ],
+      [
+        1280,
+        720
+      ],
+      [
+        390,
+        844
+      ]
+    ],
+    "evidence": [
+      "finance-settlement-1440-default",
+      "finance-settlement-1440-bottom",
+      "finance-settlement-1280-default",
+      "finance-settlement-1280-bottom",
+      "finance-settlement-390-default",
+      "finance-settlement-390-bottom",
+      "finance-settlement-390-right-table-0",
+      "finance-settlement-390-right-table-1"
+    ]
+  },
+  {
+    "batch": "B03",
+    "page": "报销管理",
+    "route": "/finance/reimbursements",
+    "check": "B02/G04 行内垂直对齐子项",
+    "result": "通过",
+    "reason": "三档默认/滚动均为 middle；截图按单行/多行内容检查；仅行内垂直对齐子项",
+    "default_data_rows": 1,
+    "viewports": [
+      [
+        1440,
+        900
+      ],
+      [
+        1280,
+        720
+      ],
+      [
+        390,
+        844
+      ]
+    ],
+    "evidence": [
+      "finance-reimbursements-1440-default",
+      "finance-reimbursements-1440-bottom",
+      "finance-reimbursements-1280-default",
+      "finance-reimbursements-1280-bottom",
+      "finance-reimbursements-390-default",
+      "finance-reimbursements-390-bottom"
+    ]
+  },
+  {
+    "batch": "B03",
+    "page": "口岸数据",
+    "route": "/finance/port-data",
+    "check": "B02/G04 行内垂直对齐子项",
+    "result": "通过",
+    "reason": "三档默认/滚动均为 middle；截图按单行/多行内容检查；仅行内垂直对齐子项",
+    "default_data_rows": 2,
+    "viewports": [
+      [
+        1440,
+        900
+      ],
+      [
+        1280,
+        720
+      ],
+      [
+        390,
+        844
+      ]
+    ],
+    "evidence": [
+      "finance-port-data-1440-default",
+      "finance-port-data-1440-bottom",
+      "finance-port-data-1280-default",
+      "finance-port-data-1280-bottom",
+      "finance-port-data-390-default",
+      "finance-port-data-390-bottom",
+      "finance-port-data-390-right-table-0"
+    ]
+  },
+  {
+    "batch": "B03",
+    "page": "财务报表",
+    "route": "/finance/reports",
+    "check": "B02/G04 行内垂直对齐子项",
+    "result": "通过",
+    "reason": "三档默认/滚动均为 middle；截图按单行/多行内容检查；仅行内垂直对齐子项",
+    "default_data_rows": 2,
+    "viewports": [
+      [
+        1440,
+        900
+      ],
+      [
+        1280,
+        720
+      ],
+      [
+        390,
+        844
+      ]
+    ],
+    "evidence": [
+      "finance-reports-1440-default",
+      "finance-reports-1440-bottom",
+      "finance-reports-1280-default",
+      "finance-reports-1280-bottom",
+      "finance-reports-390-default",
+      "finance-reports-390-bottom",
+      "finance-reports-390-right-table-0"
+    ]
+  },
+  {
+    "batch": "B03",
+    "page": "老板看板",
+    "route": "/reporting",
+    "check": "B02/G04 行内垂直对齐子项",
+    "result": "通过",
+    "reason": "三档默认/滚动均为 middle；截图按单行/多行内容检查；仅行内垂直对齐子项",
+    "default_data_rows": 8,
+    "viewports": [
+      [
+        1440,
+        900
+      ],
+      [
+        1280,
+        720
+      ],
+      [
+        390,
+        844
+      ]
+    ],
+    "evidence": [
+      "reporting-1440-default",
+      "reporting-1440-bottom",
+      "reporting-1280-default",
+      "reporting-1280-bottom",
+      "reporting-390-default",
+      "reporting-390-bottom",
+      "reporting-390-right-table-6",
+      "reporting-390-right-table-7"
+    ]
+  },
+  {
+    "batch": "B03",
+    "page": "组织管理",
+    "route": "/organization/users",
+    "check": "B02/G04 行内垂直对齐子项",
+    "result": "不适用",
+    "reason": "用户列表为 CSS Grid，自身 align-items:center，非此次 AntD 单元格规则",
+    "default_data_rows": 0,
+    "viewports": [
+      [
+        1440,
+        900
+      ],
+      [
+        1280,
+        720
+      ],
+      [
+        390,
+        844
+      ]
+    ],
+    "evidence": [
+      "organization-users-1440-default",
+      "organization-users-1440-bottom",
+      "organization-users-1280-default",
+      "organization-users-1280-bottom",
+      "organization-users-390-default",
+      "organization-users-390-bottom"
+    ]
+  },
+  {
+    "batch": "B03",
+    "page": "MCP 接入",
+    "route": "/system/mcp",
+    "check": "B02/G04 行内垂直对齐子项",
+    "result": "不适用",
+    "reason": "MCP 未启用，不擅自开启；启用后内容未测",
+    "default_data_rows": 0,
+    "viewports": [
+      [
+        1440,
+        900
+      ],
+      [
+        1280,
+        720
+      ],
+      [
+        390,
+        844
+      ]
+    ],
+    "evidence": [
+      "system-mcp-1440-default",
+      "system-mcp-1440-bottom",
+      "system-mcp-1280-default",
+      "system-mcp-1280-bottom",
+      "system-mcp-390-default",
+      "system-mcp-390-bottom"
+    ]
+  },
+  {
+    "batch": "B03",
+    "page": "审计日志",
+    "route": "/system/audit-logs",
+    "check": "B02/G04 行内垂直对齐子项",
+    "result": "通过",
+    "reason": "三档默认/滚动均为 middle；截图按单行/多行内容检查；仅行内垂直对齐子项",
+    "default_data_rows": 50,
+    "viewports": [
+      [
+        1440,
+        900
+      ],
+      [
+        1280,
+        720
+      ],
+      [
+        390,
+        844
+      ]
+    ],
+    "evidence": [
+      "system-audit-logs-1440-default",
+      "system-audit-logs-1440-bottom",
+      "system-audit-logs-1280-default",
+      "system-audit-logs-1280-bottom",
+      "system-audit-logs-390-default",
+      "system-audit-logs-390-bottom",
+      "system-audit-logs-390-right-table-0"
+    ]
+  }
+]
