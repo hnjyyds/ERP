@@ -687,7 +687,7 @@ describe('InboundOrdersPage', () => {
     expect(await screen.findByRole('heading', { level: 2, name: '入库单' })).toBeInTheDocument()
     expect(screen.getByRole('columnheader', { name: '入库日' })).toBeInTheDocument()
     expect(screen.getByRole('columnheader', { name: '供应商' })).toBeInTheDocument()
-    expect(screen.getByText('2026-08-31')).toBeInTheDocument()
+    expect(await screen.findByText('2026-08-31')).toBeInTheDocument()
 
     await act(async () => {
       await Promise.resolve()
@@ -734,7 +734,9 @@ describe('InboundOrdersPage', () => {
         summary: { draft_count: 0, submitted_count: 0, approved_count: 0 },
       })
     const user = userEvent.setup()
-    render(<InboundOrdersPage currentUser={currentUser} detailId={null} onNavigate={onNavigate} />)
+    await act(async () => {
+      render(<InboundOrdersPage currentUser={currentUser} detailId={null} onNavigate={onNavigate} />)
+    })
 
     expect(await screen.findByText('加载失败')).toBeInTheDocument()
     expect(screen.queryByText('完成首次录入后，这里会显示对应记录')).not.toBeInTheDocument()

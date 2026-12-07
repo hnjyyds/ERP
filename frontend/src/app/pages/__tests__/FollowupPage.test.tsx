@@ -196,7 +196,7 @@ describe('FollowupPage', () => {
     await waitFor(() => {
       expect(listSpy).toHaveBeenCalledWith(expect.objectContaining({ limit: 50, offset: 0 }))
     })
-    expect(metricValue('已完成计划')).toBe('4')
+    await waitFor(() => expect(metricValue('已完成计划')).toBe('4'))
     expect(metricValue('逾期计划')).toBe('2')
     expect(metricValue('完成节点')).toBe('9/12')
 
@@ -205,7 +205,7 @@ describe('FollowupPage', () => {
     await waitFor(() => {
       expect(listSpy).toHaveBeenCalledWith(expect.objectContaining({ limit: 50, offset: 50 }))
     })
-    expect(metricValue('已完成计划')).toBe('4')
+    await waitFor(() => expect(metricValue('已完成计划')).toBe('4'))
     expect(metricValue('逾期计划')).toBe('2')
     expect(metricValue('完成节点')).toBe('9/12')
   })

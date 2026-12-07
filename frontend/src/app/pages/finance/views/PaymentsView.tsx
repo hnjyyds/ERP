@@ -6,7 +6,7 @@ import {
   type SupplierPaymentRequest,
 } from '@/api'
 import { FormSelect, PanelTitle, RemoteSelect } from '@/shared/ui'
-import { ListEmptyState } from '@/shared/ui/ListEmptyState'
+import { ListEmptyState, ListRefreshError } from '@/shared/ui/ListEmptyState'
 import {
   fetchPurchaseContractOptions,
   fetchPurchaseInvoiceNoticeOptions,
@@ -188,6 +188,11 @@ export function PaymentsView({ model, shell }: Props) {
                 </div>
               </form>
             </div>
+            <ListRefreshError
+              error={supplierInvoicesLoadError}
+              hasData={supplierInvoices.length > 0}
+              onRetry={() => void loadSupplierInvoices()}
+            />
             <Table<SupplierInvoice>
               locale={{
                 emptyText: (
@@ -771,6 +776,11 @@ export function PaymentsView({ model, shell }: Props) {
                 </Button>
               </form>
             </div>
+            <ListRefreshError
+              error={payablesLoadError}
+              hasData={payables.length > 0}
+              onRetry={() => void loadPayables()}
+            />
             <Table<PayableItem>
               locale={{
                 emptyText: (

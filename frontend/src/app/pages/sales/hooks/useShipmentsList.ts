@@ -10,6 +10,7 @@ import {
 } from '@/api'
 import { moduleDetailPath, shipmentPath } from '@/app/routes'
 import { showError } from '@/shared/errors'
+import { useLatestRequest } from '@/shared/hooks/useLatestRequest'
 import { t } from '@/app/appI18n'
 import { useTablePagination } from '@/shared/useTablePagination'
 import { parsePageParam, useUrlQuery } from '@/shared/useUrlQuery'
@@ -32,6 +33,7 @@ function filtersFromParams(params: URLSearchParams): Filters {
 
 export function useShipmentsList({ detailId, onNavigate }: Params) {
   const urlQuery = useUrlQuery()
+  const latestRequest = useLatestRequest()
   const appliedUrlSearchRef = useRef(urlQuery.search)
   const initialFilters = filtersFromParams(urlQuery.params)
   const [shipments, setShipments] = useState<ShipmentPlan[]>([])
@@ -97,6 +99,7 @@ export function useShipmentsList({ detailId, onNavigate }: Params) {
     const resolvedStatus = filtersOverride?.status ?? statusFilter
     const resolvedCustomer = filtersOverride?.customer ?? customerFilter
     const resolvedContract = filtersOverride?.contract ?? contractFilter
+    const requestId = latestRequest.begin()
     setLoading(true)
     setLoadError(false)
     try {
@@ -108,6 +111,7 @@ export function useShipmentsList({ detailId, onNavigate }: Params) {
         limit: resolvedPageSize,
         offset: (resolvedPage - 1) * resolvedPageSize,
       })
+      if (!latestRequest.isLatest(requestId)) return
       setTotal(result.total)
       setSummary(result.summary)
       if (result.items.length === 0 && resolvedPage > 1) {
@@ -127,10 +131,11 @@ export function useShipmentsList({ detailId, onNavigate }: Params) {
         null
       setSelectedShipmentId(nextSelectedId)
     } catch (caught) {
+      if (!latestRequest.isLatest(requestId)) return
       setLoadError(true)
       showError(caught, t('sales.shipment.list.loadFailed'))
     } finally {
-      setLoading(false)
+      if (latestRequest.isLatest(requestId)) setLoading(false)
     }
   }
 

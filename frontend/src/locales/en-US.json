@@ -92,6 +92,7 @@
       "noDataDescription": "Records will appear here after the first entry",
       "loadFailedTitle": "Failed to load",
       "loadFailedDescription": "The data could not be loaded. Retry; current filters will be kept.",
+      "staleDescription": "The current query failed. The list and statistics below still show the last successful result. Retry to update them.",
       "retry": "Retry"
     },
     "form": {
@@ -2197,6 +2198,17 @@
   },
   "masterdata": {
     "product": {
+      "preview": {
+        "close": "Close image preview",
+        "prev": "Previous image",
+        "next": "Next image",
+        "flipY": "Flip vertically",
+        "flipX": "Flip horizontally",
+        "rotateLeft": "Rotate left",
+        "rotateRight": "Rotate right",
+        "zoomOut": "Zoom out",
+        "zoomIn": "Zoom in"
+      },
       "overviewAria": "Product overview",
       "listTitle": "Products",
       "detailTitle": "Product detail",

@@ -1,5 +1,39 @@
 import '@testing-library/jest-dom/vitest'
-import { vi } from 'vitest'
+import { afterAll, afterEach, vi } from 'vitest'
+import { act, cleanup } from '@testing-library/react/pure'
+import { message, notification } from 'antd'
+import { createRequire } from 'node:module'
+import type { Root } from 'react-dom/client'
+
+// antd 的 CommonJS 依赖自行创建 React 根，RTL cleanup 无法卸载它们。
+// 记录真实 createRoot 的结果；不替换渲染、不屏蔽通知或异常。
+const reactClient = createRequire(import.meta.url)('react-dom/client') as typeof import('react-dom/client')
+const originalCreateRoot = reactClient.createRoot
+const roots = new Set<Root>()
+reactClient.createRoot = (...args) => {
+  const root = originalCreateRoot(...args)
+  roots.add(root)
+  return root
+}
+
+afterEach(async () => {
+  await act(async () => {
+    cleanup()
+    message.destroy()
+    notification.destroy()
+  })
+})
+
+afterAll(async () => {
+  try {
+    await act(async () => {
+      for (const root of roots) root.unmount()
+      roots.clear()
+    })
+  } finally {
+    reactClient.createRoot = originalCreateRoot
+  }
+})
 
 // ── Fetch mock (prevent real network calls in tests) ─────────────
 globalThis.fetch = vi.fn().mockResolvedValue(

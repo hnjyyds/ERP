@@ -2,7 +2,7 @@
 
 import { Button, Image, Table } from 'antd'
 import { cloneElement, type ReactElement } from 'react'
-import { ArrowLeft, FilePenLine, LayoutDashboard, Plus, Trash2, Users } from 'lucide-react'
+import { ArrowLeft, FilePenLine, LayoutDashboard, Plus, Trash2, Users, X } from 'lucide-react'
 
 import type {
   Product,
@@ -75,7 +75,22 @@ export function ProductDetailView({
               </div>
               {images.length > 0 ? (
                 <Image.PreviewGroup
+                  classNames={{ popup: { root: 'product-image-preview' } }}
                   preview={{
+                    closeIcon: (
+                      <span role="img" aria-label={t('masterdata.product.preview.close')}>
+                        <X size={20} aria-hidden />
+                      </span>
+                    ),
+                    actionsRender: (originalNode, { icons }) => cloneElement(originalNode, {},
+                      (['prev', 'flipY', 'flipX', 'rotateLeft', 'rotateRight', 'zoomOut', 'zoomIn', 'next'] as const).map((action) => {
+                        const icon = icons[`${action}Icon`]
+                        return icon ? cloneElement(icon as ReactElement<{ 'aria-label': string }>, {
+                          key: action,
+                          'aria-label': t(`masterdata.product.preview.${action}`),
+                        }) : null
+                      }),
+                    ),
                     // 大图预览同样保留文件名与可访问名称，避免多图时只能看到图片本身。
                     imageRender: (originalNode, { current }) => {
                       const fileName =

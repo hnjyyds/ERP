@@ -7,7 +7,7 @@ import type { MouseEvent } from 'react'
 import type { Product } from '@/api'
 import { t } from '@/app/appI18n'
 import { FormSelect, ListPageShell } from '@/shared/ui'
-import { ListEmptyState } from '@/shared/ui/ListEmptyState'
+import { ListEmptyState, ListRefreshError } from '@/shared/ui/ListEmptyState'
 import type { ProductsListModel } from '../hooks/useProductsPage'
 
 type Props = {
@@ -119,6 +119,11 @@ export function ProductsListView({ model, onCreate, onOpenImport, onExport, onOp
         </form>
       }
     >
+      <ListRefreshError
+        error={model.loadError}
+        hasData={products.length > 0}
+        onRetry={() => void model.loadProducts()}
+      />
       <Table<Product>
         locale={{
           emptyText: (

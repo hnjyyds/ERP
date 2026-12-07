@@ -1,5 +1,5 @@
 import { describe, it, expect, vi, beforeEach } from 'vitest'
-import { fireEvent, render, screen, waitFor, within } from '@testing-library/react'
+import { act, fireEvent, render, screen, waitFor, within } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
 import * as api from '@/api'
 import type { ExportQuotation } from '@/api'
@@ -538,9 +538,11 @@ describe('ExportQuotationsPage', () => {
         summary: { submitted_count: 0, approved_count: 0, total_amount: '0', currency: 'USD' },
       })
 
-    render(
-      <ExportQuotationsPage currentUser={currentUser} detailId={null} onNavigate={onNavigate} />,
-    )
+    await act(async () => {
+      render(
+        <ExportQuotationsPage currentUser={currentUser} detailId={null} onNavigate={onNavigate} />,
+      )
+    })
 
     expect(await screen.findByText('加载失败')).toBeTruthy()
     expect(screen.queryByText('完成首次录入后，这里会显示对应记录')).toBeNull()

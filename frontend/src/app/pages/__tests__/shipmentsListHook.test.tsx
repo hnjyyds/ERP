@@ -28,6 +28,24 @@ describe('useShipmentsList', () => {
     window.history.replaceState({}, '', '/sales/shipments')
   })
 
+  it('迟到的旧查询不能覆盖新查询的汇总', async () => {
+    type Result = Awaited<ReturnType<typeof listShipments>>
+    let resolveOld!: (value: Result) => void
+    const old = new Promise<Result>((resolve) => { resolveOld = resolve })
+    const current = { ...emptyResult, summary: { ...emptyResult.summary, currency: 'USD' } }
+    vi.mocked(listShipments).mockImplementation((params) =>
+      params?.q === 'NEW' ? Promise.resolve(current as Result) : old,
+    )
+    const { result } = renderHook(() => useShipmentsList({ detailId: null, onNavigate: vi.fn() }))
+    act(() => result.current.setSearch('NEW'))
+    await act(async () => { result.current.submitFilters() })
+    await waitFor(() => expect(result.current.summary.currency).toBe('USD'))
+    await act(async () => resolveOld(emptyResult as Result))
+    expect(result.current.summary.currency).toBe('USD')
+    expect(result.current.search).toBe('NEW')
+    expect(result.current.loading).toBe(false)
+  })
+
   it('读取客户下钻 URL 的 customer_id 并回填客户筛选', async () => {
     window.history.replaceState({}, '', '/sales/shipments?customer_id=customer-1')
 

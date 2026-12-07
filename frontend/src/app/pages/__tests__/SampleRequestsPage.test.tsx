@@ -114,7 +114,7 @@ describe('SampleRequestsPage', () => {
     render(<SampleRequestsPage currentUser={currentUser} detailId={null} onNavigate={onNavigate} />)
     await waitFor(() => expect(listSpy).toHaveBeenCalledTimes(1))
 
-    await userEvent.click(screen.getByTitle('2'))
+    await userEvent.click(await screen.findByTitle('2'))
 
     await waitFor(() => {
       expect(listSpy).toHaveBeenCalledWith(expect.objectContaining({ offset: 50 }))

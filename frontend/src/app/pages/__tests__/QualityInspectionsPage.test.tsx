@@ -1,5 +1,5 @@
 import { describe, it, expect, vi, beforeEach } from 'vitest'
-import { fireEvent, render, screen, waitFor, within } from '@testing-library/react'
+import { act, fireEvent, render, screen, waitFor, within } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
 
 vi.mock('@/shared/ui', async (importOriginal) => {
@@ -119,14 +119,20 @@ describe('QualityInspectionsPage', () => {
 
   it('空列表提示手动创建，且可从空状态直接打开新增弹窗', async () => {
     const user = userEvent.setup()
-    render(
-      <QualityInspectionsPage currentUser={currentUser} detailId={null} onNavigate={onNavigate} />,
-    )
+    await act(async () => {
+      render(
+        <QualityInspectionsPage currentUser={currentUser} detailId={null} onNavigate={onNavigate} />,
+      )
+    })
 
     expect(
       await screen.findByText('审批采购合同后请在此创建 QC 任务，或点击“新增 QC 单”手动创建'),
     ).toBeTruthy()
 
+    await waitFor(() => {
+      expect(window.getComputedStyle(screen.getByRole('button', { name: '去新增 QC 单' })).pointerEvents)
+        .not.toBe('none')
+    })
     await user.click(screen.getByRole('button', { name: '去新增 QC 单' }))
     expect(await screen.findByText('建立 QC 任务')).toBeTruthy()
   })
@@ -771,15 +777,21 @@ describe('QualityInspectionsPage', () => {
         },
       })
 
-    render(
-      <QualityInspectionsPage currentUser={currentUser} detailId={null} onNavigate={onNavigate} />,
-    )
+    await act(async () => {
+      render(
+        <QualityInspectionsPage currentUser={currentUser} detailId={null} onNavigate={onNavigate} />,
+      )
+    })
 
     expect(await screen.findByText('加载失败')).toBeTruthy()
     expect(
       screen.queryByText('审批采购合同后请在此创建 QC 任务，或点击“新增 QC 单”手动创建'),
     ).toBeNull()
 
+    await waitFor(() => {
+      expect(window.getComputedStyle(screen.getByRole('button', { name: /重\s*试/ })).pointerEvents)
+        .not.toBe('none')
+    })
     await user.click(screen.getByRole('button', { name: /重\s*试/ }))
     expect(await screen.findByText('QC-RETRY-001')).toBeTruthy()
   })

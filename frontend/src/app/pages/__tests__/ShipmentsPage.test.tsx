@@ -136,6 +136,25 @@ describe('ShipmentsPage', () => {
     expect(await screen.findByText('S-001')).toBeTruthy()
   })
 
+  it('已有结果时查询失败会持续说明旧数据并允许按当前条件重试', async () => {
+    const user = userEvent.setup()
+    const listSpy = vi.spyOn(api, 'listShipments').mockResolvedValue({
+      items: [shipment], total: 1, summary: emptySummary,
+    })
+    render(<ShipmentsPage currentUser={currentUser} detailId={null} onNavigate={onNavigate} />)
+    expect(await screen.findByText('S-001')).toBeTruthy()
+    listSpy.mockRejectedValueOnce(new Error('Failed to fetch'))
+    await user.type(screen.getByPlaceholderText('出货单 / 客户 / 合同 / 港口'), 'NEW')
+    await user.click(screen.getByRole('button', { name: '查询' }))
+    expect(await screen.findByText(/以下列表与统计仍为上次成功结果/)).toBeTruthy()
+    expect(screen.getByText('S-001')).toBeTruthy()
+    listSpy.mockResolvedValue({ items: [], total: 0, summary: emptySummary })
+    await user.click(screen.getByRole('button', { name: /重\s*试/ }))
+    await waitFor(() => expect(screen.queryByText(/以下列表与统计仍为上次成功结果/)).toBeNull())
+    expect(listSpy).toHaveBeenLastCalledWith(expect.objectContaining({ q: 'NEW' }))
+    expect(screen.queryByText('S-001')).toBeNull()
+  })
+
   it('按服务端分页请求且在翻页时保持后端汇总指标不变', async () => {
     const listSpy = vi.spyOn(api, 'listShipments').mockResolvedValue({
       items: [shipment],
@@ -156,7 +175,7 @@ describe('ShipmentsPage', () => {
     await waitFor(() => {
       expect(listSpy).toHaveBeenCalledWith(expect.objectContaining({ limit: 50, offset: 0 }))
     })
-    expect(metricValue('待审批')).toBe('3')
+    await waitFor(() => expect(metricValue('待审批')).toBe('3'))
     expect(metricValue('已审批')).toBe('2')
 
     await userEvent.click(screen.getByTitle('2'))
@@ -164,7 +183,7 @@ describe('ShipmentsPage', () => {
     await waitFor(() => {
       expect(listSpy).toHaveBeenCalledWith(expect.objectContaining({ limit: 50, offset: 50 }))
     })
-    expect(metricValue('待审批')).toBe('3')
+    await waitFor(() => expect(metricValue('待审批')).toBe('3'))
     expect(metricValue('已审批')).toBe('2')
   })
 

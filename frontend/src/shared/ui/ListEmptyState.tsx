@@ -1,4 +1,4 @@
-import { Button } from 'antd'
+import { Alert, Button } from 'antd'
 import type { ReactNode } from 'react'
 
 import { t } from '@/app/appI18n'
@@ -17,6 +17,24 @@ type Props = {
   onCreate?: () => void
   onClearFilters?: () => void
   icon?: ReactNode
+}
+
+/** 已有数据时 Table 不会渲染 emptyText，因此刷新失败需要独立的常驻提示。 */
+export function ListRefreshError({ error, hasData, onRetry }: {
+  error?: boolean
+  hasData: boolean
+  onRetry: () => void
+}) {
+  if (!error || !hasData) return null
+  return (
+    <Alert
+      type="error"
+      showIcon
+      title={t('common.empty.loadFailedTitle')}
+      description={t('common.empty.staleDescription')}
+      action={<Button onClick={onRetry}>{t('common.empty.retry')}</Button>}
+    />
+  )
 }
 
 /** 表格空状态：区分“加载失败”、“筛选无结果”和“尚未建档”，并给出下一步动作。 */

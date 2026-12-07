@@ -47,16 +47,18 @@ export function RemoteSelect({
   const [options, setOptions] = useState<RemoteSelectOption[]>([])
   const [loading, setLoading] = useState(false)
   const mountedRef = useRef(false)
+  const requestIdRef = useRef(0)
 
   const loadOptions = useCallback(
     async (query: string) => {
+      const requestId = ++requestIdRef.current
       setLoading(true)
       try {
         const items = await fetchOptions(query)
-        if (!mountedRef.current) return
+        if (!mountedRef.current || requestId !== requestIdRef.current) return
         setOptions(items)
       } finally {
-        if (mountedRef.current) setLoading(false)
+        if (mountedRef.current && requestId === requestIdRef.current) setLoading(false)
       }
     },
     [fetchOptions],
@@ -67,6 +69,7 @@ export function RemoteSelect({
     void loadOptions('')
     return () => {
       mountedRef.current = false
+      requestIdRef.current += 1
     }
   }, [loadOptions])
 

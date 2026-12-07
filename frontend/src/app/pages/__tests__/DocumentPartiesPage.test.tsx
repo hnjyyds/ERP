@@ -86,11 +86,13 @@ describe('DocumentPartiesPage', () => {
         expect.objectContaining({ limit: 50, offset: 50 }),
       ),
     )
-    const metrics = screen.getAllByTestId('metric').map((element) => element.textContent ?? '')
-    expect(metrics.some((text) => text.endsWith(': 120'))).toBe(true)
-    expect(metrics.some((text) => text.endsWith(': 7'))).toBe(true)
-    expect(metrics.some((text) => text.endsWith(': 5'))).toBe(true)
-    expect(metrics.some((text) => text.endsWith(': 3'))).toBe(true)
+    await waitFor(() => {
+      const metrics = screen.getAllByTestId('metric').map((element) => element.textContent ?? '')
+      expect(metrics.some((text) => text.endsWith(': 120'))).toBe(true)
+      expect(metrics.some((text) => text.endsWith(': 7'))).toBe(true)
+      expect(metrics.some((text) => text.endsWith(': 5'))).toBe(true)
+      expect(metrics.some((text) => text.endsWith(': 3'))).toBe(true)
+    })
   })
 
   it('新建空表单提交后字段旁保留必填错误并聚焦编号', async () => {

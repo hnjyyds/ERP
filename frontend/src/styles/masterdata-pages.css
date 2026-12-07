@@ -458,6 +458,37 @@
   cursor: zoom-in;
 }
 
+/* 图片预览通过 Portal 挂载，使用独立根类保证触摸目标不受详情布局影响。 */
+.product-image-preview button {
+  min-width: 44px;
+  min-height: 44px;
+}
+
+/* 上下张使用带名称的操作栏按钮；窄屏允许换行，保留键盘方向键导航。 */
+.product-image-preview .ant-image-preview-switch {
+  display: none;
+}
+
+.product-image-preview .ant-image-preview-footer {
+  width: max-content;
+  max-width: calc(100vw - 32px);
+}
+
+.product-image-preview .ant-image-preview-actions {
+  width: max-content;
+  max-width: 100%;
+}
+
+@media (max-width: 480px) {
+  .product-image-preview .ant-image-preview-actions {
+    display: grid;
+    grid-template-columns: repeat(4, 44px);
+    gap: 8px;
+    padding: 8px;
+    border-radius: 12px;
+  }
+}
+
 /* 大图预览：保留文件名，避免多图时只能凭图片内容辨认。 */
 .product-preview-figure {
   display: inline-block;

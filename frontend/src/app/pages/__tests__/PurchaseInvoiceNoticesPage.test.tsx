@@ -87,7 +87,7 @@ describe('PurchaseInvoiceNoticesPage', () => {
     await waitFor(() => {
       expect(listSpy).toHaveBeenCalledWith(expect.objectContaining({ limit: 50, offset: 0 }))
     })
-    expect(metricValue('已发送')).toBe('4')
+    await waitFor(() => expect(metricValue('已发送')).toBe('4'))
     expect(metricValue('已收票')).toBe('1')
 
     await userEvent.click(screen.getByTitle('2'))
@@ -95,7 +95,7 @@ describe('PurchaseInvoiceNoticesPage', () => {
     await waitFor(() => {
       expect(listSpy).toHaveBeenCalledWith(expect.objectContaining({ limit: 50, offset: 50 }))
     })
-    expect(metricValue('已发送')).toBe('4')
+    await waitFor(() => expect(metricValue('已发送')).toBe('4'))
     expect(metricValue('已收票')).toBe('1')
   })
 

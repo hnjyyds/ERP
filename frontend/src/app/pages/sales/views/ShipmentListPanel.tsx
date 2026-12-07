@@ -3,7 +3,7 @@ import { Plus, Search } from 'lucide-react'
 
 import type { ShipmentPlan } from '@/api'
 import { FormSelect, ListPageShell, RemoteSelect } from '@/shared/ui'
-import { ListEmptyState } from '@/shared/ui/ListEmptyState'
+import { ListEmptyState, ListRefreshError } from '@/shared/ui/ListEmptyState'
 import { fetchCustomerSelectOptions } from '@/shared/entityOptions'
 import { formatDate, formatMoney } from '@/app/pages/appHelpers'
 import { t } from '@/app/appI18n'
@@ -95,6 +95,11 @@ export function ShipmentListPanel({ model, onGenerate }: Props) {
         </form>
       }
     >
+      <ListRefreshError
+        error={model.loadError}
+        hasData={model.shipments.length > 0}
+        onRetry={() => void model.loadShipments()}
+      />
       <Table<ShipmentPlan>
         locale={{
           emptyText: (

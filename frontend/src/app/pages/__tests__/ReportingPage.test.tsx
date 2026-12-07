@@ -1,4 +1,4 @@
-import { render, screen, waitFor, within } from '@testing-library/react'
+import { act, render, screen, waitFor, within } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
 import { beforeEach, describe, expect, it, vi } from 'vitest'
 
@@ -102,7 +102,9 @@ describe('ReportingPage', () => {
 
   it('shows filtered empty state for the default pending status and can clear filters', async () => {
     const user = userEvent.setup()
-    render(<ReportingPage onNavigate={onNavigate} />)
+    await act(async () => {
+      render(<ReportingPage onNavigate={onNavigate} />)
+    })
 
     expect(screen.getAllByText('common.empty.noMatchTitle').length).toBeGreaterThan(0)
     expect(screen.getAllByText('common.empty.noMatchDescription').length).toBeGreaterThan(0)
@@ -166,7 +168,9 @@ describe('ReportingPage', () => {
       ]),
     )
 
-    render(<ReportingPage onNavigate={onNavigate} />)
+    await act(async () => {
+      render(<ReportingPage onNavigate={onNavigate} />)
+    })
 
     await user.click(await screen.findByRole('button', { name: /reporting.action.goApprove/ }))
     expect(onNavigate).toHaveBeenLastCalledWith('/sales/contracts/export-1')
