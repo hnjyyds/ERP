@@ -1,0 +1,304 @@
+root
+  container
+    container
+      container
+        container "新裴贸易 业务管理系统"
+          text "新裴贸易"
+          text "业务管理系统"
+        button "业务导航" [ref=9066, loc=css:button[aria-label="业务导航"]]
+          svg_root
+          text "导航"
+      container
+        container
+          container
+            paragraph
+              text "业务模块"
+            heading
+              text "开票通知"
+          container
+            button "通知" [ref=9067, loc=css:button[aria-label="通知"]]
+              svg_root
+              container "41"
+                text "4"
+                text "1"
+            button "系统设置" [ref=9068, loc=css:button[aria-label="系统设置"]]
+              svg_root
+        container
+          container "开票通知概览"
+            container
+              text "开票通知"
+              text "3"
+            container
+              text "已发送"
+              text "0"
+            container
+              text "已收票"
+              text "1"
+            container
+              text "通知金额"
+              text "CNY 0.01"
+            container
+              text "待催收"
+              text "0"
+          container
+            container
+              container
+                svg_root
+                heading
+                  text "开票通知列表"
+              form
+                container
+                  text "通知搜索"
+                  textbox [ref=9069, loc=css:input[placeholder="通知号 / 供应商 / 品名"]]
+                    text "通知号 / 供应商 / 品名"
+                container
+                  text "通知状态"
+                  container
+                    container "全部状态"
+                      text "全部状态"
+                      comboboxgrouping [ref=9070]
+                    image "down"
+                      svg_root
+                container
+                  text "供应商标识"
+                  textbox [ref=9071, loc=css:input[placeholder="输入供应商编号或名称"]]
+                    text "输入供应商编号或名称"
+                container
+                  text "报关单证 ID"
+                  textbox [ref=9072, loc=css:input[placeholder="输入报关单证编号"]]
+                    text "输入报关单证编号"
+                container
+                  button [ref=9073, loc=role:button[name="查询"]]
+                    svg_root
+                    text "查询"
+                  button [ref=9074]
+                    svg_root
+                    text "生成开票通知"
+            container
+              table
+                table_row
+                  table_cell
+              container [ref=9075]
+                container [ref=9076]
+                  table
+                    table_row
+                      table_cell
+                        text "开票通知"
+                      table_cell
+                        text "状态"
+                      table_cell
+                        text "供应商"
+                      table_cell
+                        text "报关单"
+                      table_cell
+                        text "金额"
+                      table_cell
+                        text "提醒"
+                      table_cell
+                        text "入口"
+                    table_row
+                      table_cell
+                        button [ref=9077, loc=role:button[name="PIN-UIQA-20261117-02-01"]]
+                          text "PIN-UIQA-20261117-02-01"
+                      table_cell
+                        text "草稿"
+                      table_cell
+                        text "UIQA-20261117-02 测试供应商A"
+                      table_cell
+                        text "UIQA-20261117-02"
+                      table_cell
+                        text "CNY 0.00"
+                      table_cell
+                        text "0 个"
+                      table_cell
+                        button [ref=9078]
+                          text "查看详情"
+                    table_row
+                      table_cell
+                        button [ref=9079, loc=role:button[name="PIN-UIQA-20261117-02-02"]]
+                          text "PIN-UIQA-20261117-02-02"
+                      table_cell
+                        text "草稿"
+                      table_cell
+                        text "UIQA-20261117-02 测试供应商B"
+                      table_cell
+                        text "UIQA-20261117-02"
+                      table_cell
+                        text "CNY 0.00"
+                      table_cell
+                        text "0 个"
+                      table_cell
+                        button [ref=9080]
+                          text "查看详情"
+                    table_row
+                      table_cell
+                        button [ref=9081, loc=role:button[name="PIN-UIQA-20261117-04-01"]]
+                          text "PIN-UIQA-20261117-04-01"
+                      table_cell
+                        text "已收票"
+                      table_cell
+                        text "QA261112 测试供应商"
+                      table_cell
+                        text "UIQA-20261117-04"
+                      table_cell
+                        text "CNY 0.01"
+                      table_cell
+                        text "0 个"
+                      table_cell
+                        button [ref=9082]
+                          text "查看详情"
+              unordered_list
+                list_item
+                  text "共 3 条"
+                list_item "上一页"
+                  button [ref=9083]
+                    image "left"
+                      svg_root
+                list_item "1" [ref=9084]
+                  anchor [ref=9085]
+                    text "1"
+                list_item "下一页"
+                  button [ref=9086]
+                    image "right"
+                      svg_root
+              table
+                table_row
+                  table_cell
+    dialog "从报关单证生成开票通知"
+      button "Close" [ref=9087, loc=css:button[aria-label="Close"]]
+        container "关闭"
+          image "close"
+            svg_root
+      text "从报关单证生成开票通知"
+      container [ref=9088]
+        container
+          svg_root
+          heading
+            text "从报关单证生成"
+        form
+          container
+            container
+              text "报关单证 ID"
+              textbox [ref=9089]
+                text "UIQA-CANCEL-20261207"
+            container
+              text "报关单号"
+              textbox [ref=9090]
+          container
+            container
+              text "报关日期"
+              textbox [ref=9091]
+                spinbutton "年" [ref=9092]
+                  text "2026"
+                text "/"
+                spinbutton "月" [ref=9093]
+                  text "12"
+                text "/"
+                spinbutton "日" [ref=9094]
+                  text "07"
+            container
+              text "通知日期"
+              textbox [ref=9095]
+                spinbutton "年" [ref=9096]
+                  text "2026"
+                text "/"
+                spinbutton "月" [ref=9097]
+                  text "12"
+                text "/"
+                spinbutton "日" [ref=9098]
+                  text "07"
+            container
+              text "币种"
+              textbox [ref=9099]
+                text "CNY"
+          container
+            text "生成备注"
+            textbox [ref=9100]
+          text "供应商 A 开票要求"
+          container
+            container
+              text "供应商"
+              container
+                container
+                  text "按供应商编号或名称搜索"
+                  comboboxgrouping "供应商" [ref=9101]
+                image "down"
+                  svg_root
+            container
+              text "采购合同号"
+              container
+                text "按合同号或供应商搜索"
+                comboboxgrouping "采购合同号" [ref=9102]
+                image "down"
+                  svg_root
+          container
+            text "商品"
+            container
+              text "按商品编号或名称搜索"
+              comboboxgrouping "商品" [ref=9103]
+              svg_root
+          container
+            text "报关品名"
+            textbox [ref=9104]
+          container
+            text "开票品名"
+            textbox [ref=9105]
+          container
+            text "开票数量"
+            spinbutton [ref=9106]
+          container
+            text "单位"
+            textbox [ref=9107]
+              text "pcs"
+          container
+            text "金额"
+            spinbutton [ref=9108]
+          container
+            text "行备注"
+            textbox [ref=9109]
+          text "供应商 B 开票要求"
+          container
+            text "供应商"
+            container
+              text "按供应商编号或名称搜索"
+              comboboxgrouping "供应商" [ref=9110]
+              svg_root
+          container
+            text "采购合同号"
+            container
+              text "按合同号或供应商搜索"
+              comboboxgrouping "采购合同号" [ref=9111]
+              svg_root
+          container
+            text "商品"
+            container
+              text "按商品编号或名称搜索"
+              comboboxgrouping "商品" [ref=9112]
+              svg_root
+          container
+            text "报关品名"
+            textbox [ref=9113]
+          container
+            text "开票品名"
+            textbox [ref=9114]
+          container
+            text "开票数量"
+            spinbutton [ref=9115]
+          container
+            text "单位"
+            textbox [ref=9116]
+              text "pcs"
+          container
+            text "金额"
+            spinbutton [ref=9117]
+          container
+            text "行备注"
+            textbox [ref=9118]
+          button [ref=9119]
+            text "生成开票通知"
+  svg_root
+  svg_root
+  svg_root
+  svg_root
+  svg_root
+  svg_root

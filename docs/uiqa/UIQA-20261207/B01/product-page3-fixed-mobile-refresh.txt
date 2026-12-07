@@ -1,0 +1,445 @@
+root
+  container
+    container
+      container "新裴贸易 业务管理系统"
+        text "新裴贸易"
+        text "业务管理系统"
+      button "业务导航" [ref=21614, loc=css:button[aria-label="业务导航"]]
+        svg_root
+        text "导航"
+    container
+      container
+        container
+          paragraph
+            text "业务模块"
+          heading
+            text "商品资料"
+        container
+          button "通知" [ref=21615, loc=css:button[aria-label="通知"]]
+            svg_root
+            container "41"
+              text "4"
+              text "1"
+          button "系统设置" [ref=21616, loc=css:button[aria-label="系统设置"]]
+            svg_root
+      container
+        container "商品资料概览"
+          container
+            text "商品"
+            text "53"
+          container
+            text "配件明细"
+            text "3"
+          container
+            text "有图商品"
+            text "4 件"
+        container
+          container
+            container
+              svg_root
+              heading
+                text "商品资料"
+            form
+              container
+                text "搜索"
+                textbox [ref=21617, loc=css:input[placeholder="编号 / 中文 / 英文 / 海关编码"]]
+                  text "编号 / 中文 / 英文 / 海关编码"
+              container
+                text "状态"
+                container
+                  container "全部状态"
+                    text "全部状态"
+                    comboboxgrouping "状态筛选" [ref=21618, loc=css:input[aria-label="状态筛选"]]
+                  image "down"
+                    svg_root
+              container
+                button "查询商品" [ref=21619, loc=css:button[aria-label="查询商品"]]
+                  svg_root
+                button [ref=21620, loc=role:button[name="新增商品"]]
+                  svg_root
+                  text "新增商品"
+                button "导入商品" [ref=21621, loc=css:button[aria-label="导入商品"]]
+                  svg_root
+                  text "导入"
+                button "导出全部商品" [ref=21622, loc=css:button[aria-label="导出全部商品"]]
+                  svg_root
+                  text "导出"
+                button "设置列视图" [ref=21623, loc=css:button[aria-label="设置列视图"]]
+                  svg_root
+          container
+            table
+              table_row
+                table_cell
+            container
+              container [ref=21624]
+                container [ref=21625]
+                  table
+                    table_row
+                      table_cell
+                        container
+                          checkbox "Select all" [ref=21626, loc=css:input[aria-label="Select all"]]
+                          table
+                            table_row
+                              table_cell
+                      table_cell
+                        text "编号"
+                      table_cell
+                        text "中文名称"
+                      table_cell
+                        text "英文名称"
+                      table_cell
+                        text "海关编码"
+                      table_cell
+                        text "单位"
+                      table_cell
+                        text "状态"
+                      table_cell
+                        text "配件"
+                      table_cell
+                        text "入口"
+                    table_row
+                      table_cell
+                        container
+                          checkbox [ref=21627]
+                          table
+                            table_row
+                              table_cell
+                      table_cell
+                        button [ref=21628, loc=role:button[name="UIQA-20261117-05-P09"]]
+                          text "UIQA-20261117-05-P09"
+                      table_cell
+                        text "UIQA分页验收商品09"
+                      table_cell
+                        text "UIQA Paging Test Product 09"
+                      table_cell
+                        text "0000000000"
+                      table_cell
+                        text "pcs"
+                      table_cell
+                        text "启用"
+                      table_cell
+                        text "0"
+                      table_cell
+                        button [ref=21629]
+                          text "查看详情"
+                    table_row
+                      table_cell
+                        container
+                          checkbox [ref=21630]
+                          table
+                            table_row
+                              table_cell
+                      table_cell
+                        button [ref=21631, loc=role:button[name="UIQA-20261117-05-P08"]]
+                          text "UIQA-20261117-05-P08"
+                      table_cell
+                        text "UIQA分页验收商品08"
+                      table_cell
+                        text "UIQA Paging Test Product 08"
+                      table_cell
+                        text "0000000000"
+                      table_cell
+                        text "pcs"
+                      table_cell
+                        text "启用"
+                      table_cell
+                        text "0"
+                      table_cell
+                        button [ref=21632]
+                          text "查看详情"
+                    table_row
+                      table_cell
+                        container
+                          checkbox [ref=21633]
+                          table
+                            table_row
+                              table_cell
+                      table_cell
+                        button [ref=21634, loc=role:button[name="UIQA-20261117-05-P07"]]
+                          text "UIQA-20261117-05-P07"
+                      table_cell
+                        text "UIQA分页验收商品07"
+                      table_cell
+                        text "UIQA Paging Test Product 07"
+                      table_cell
+                        text "0000000000"
+                      table_cell
+                        text "pcs"
+                      table_cell
+                        text "启用"
+                      table_cell
+                        text "0"
+                      table_cell
+                        button [ref=21635]
+                          text "查看详情"
+                    table_row
+                      table_cell
+                        container
+                          checkbox [ref=21636]
+                          table
+                            table_row
+                              table_cell
+                      table_cell
+                        button [ref=21637, loc=role:button[name="UIQA-20261117-05-P06"]]
+                          text "UIQA-20261117-05-P06"
+                      table_cell
+                        text "UIQA分页验收商品06"
+                      table_cell
+                        text "UIQA Paging Test Product 06"
+                      table_cell
+                        text "0000000000"
+                      table_cell
+                        text "pcs"
+                      table_cell
+                        text "启用"
+                      table_cell
+                        text "0"
+                      table_cell
+                        button [ref=21638]
+                          text "查看详情"
+                    table_row
+                      table_cell
+                        container
+                          checkbox [ref=21639]
+                          table
+                            table_row
+                              table_cell
+                      table_cell
+                        button [ref=21640, loc=role:button[name="UIQA-20261117-05-P05"]]
+                          text "UIQA-20261117-05-P05"
+                      table_cell
+                        text "UIQA分页验收商品05"
+                      table_cell
+                        text "UIQA Paging Test Product 05"
+                      table_cell
+                        text "0000000000"
+                      table_cell
+                        text "pcs"
+                      table_cell
+                        text "启用"
+                      table_cell
+                        text "0"
+                      table_cell
+                        button [ref=21641]
+                          text "查看详情"
+                    table_row
+                      table_cell
+                        container
+                          checkbox [ref=21642]
+                          table
+                            table_row
+                              table_cell
+                      table_cell
+                        button [ref=21643, loc=role:button[name="UIQA-20261117-05-P04"]]
+                          text "UIQA-20261117-05-P04"
+                      table_cell
+                        text "UIQA分页验收商品04"
+                      table_cell
+                        text "UIQA Paging Test Product 04"
+                      table_cell
+                        text "0000000000"
+                      table_cell
+                        text "pcs"
+                      table_cell
+                        text "启用"
+                      table_cell
+                        text "0"
+                      table_cell
+                        button [ref=21644]
+                          text "查看详情"
+                    table_row
+                      table_cell
+                        container
+                          checkbox [ref=21645]
+                          table
+                            table_row
+                              table_cell
+                      table_cell
+                        button [ref=21646, loc=role:button[name="UIQA-20261117-05-P03"]]
+                          text "UIQA-20261117-05-P03"
+                      table_cell
+                        text "UIQA分页验收商品03"
+                      table_cell
+                        text "UIQA Paging Test Product 03"
+                      table_cell
+                        text "0000000000"
+                      table_cell
+                        text "pcs"
+                      table_cell
+                        text "启用"
+                      table_cell
+                        text "0"
+                      table_cell
+                        button [ref=21647]
+                          text "查看详情"
+                    table_row
+                      table_cell
+                        container
+                          checkbox [ref=21648]
+                          table
+                            table_row
+                              table_cell
+                      table_cell
+                        button [ref=21649, loc=role:button[name="UIQA-20261117-05-P01"]]
+                          text "UIQA-20261117-05-P01"
+                      table_cell
+                        text "UIQA全量验收专用长名称商品｜棉麻收纳袋与图片生命周期测试样本"
+                      table_cell
+                        text "UIQA Full Acceptance Cotton Linen Storage Bag"
+                      table_cell
+                        text "0000000000"
+                      table_cell
+                        text "pcs"
+                      table_cell
+                        text "启用"
+                      table_cell
+                        text "1"
+                      table_cell
+                        button [ref=21650]
+                          text "查看详情"
+                    table_row
+                      table_cell
+                        container
+                          checkbox [ref=21651]
+                          table
+                            table_row
+                              table_cell
+                      table_cell
+                        button [ref=21652, loc=role:button[name="UI261114-IMG"]]
+                          text "UI261114-IMG"
+                      table_cell
+                        text "多图验证商品"
+                      table_cell
+                        text "Multi Image Product"
+                      table_cell
+                        text "8481804090"
+                      table_cell
+                        text "pcs"
+                      table_cell
+                        text "启用"
+                      table_cell
+                        text "0"
+                      table_cell
+                        button [ref=21653]
+                          text "查看详情"
+                    table_row
+                      table_cell
+                        container
+                          checkbox [ref=21654]
+                          table
+                            table_row
+                              table_cell
+                      table_cell
+                        button [ref=21655, loc=role:button[name="UI261114-IMG01"]]
+                          text "UI261114-IMG01"
+                      table_cell
+                        text "演示商品｜图片上传测试袋"
+                      table_cell
+                        text "Demo Image Upload Bag"
+                      table_cell
+                        text "0000000000"
+                      table_cell
+                        text "pcs"
+                      table_cell
+                        text "启用"
+                      table_cell
+                        text "0"
+                      table_cell
+                        button [ref=21656]
+                          text "查看详情"
+                    table_row
+                      table_cell
+                        container
+                          checkbox [ref=21657]
+                          table
+                            table_row
+                              table_cell
+                      table_cell
+                        button [ref=21658, loc=role:button[name="UI261114-P01"]]
+                          text "UI261114-P01"
+                      table_cell
+                        text "演示商品｜棉麻收纳袋"
+                      table_cell
+                        text "Demo Cotton Linen Storage Bag"
+                      table_cell
+                        text "0000000000"
+                      table_cell
+                        text "pcs"
+                      table_cell
+                        text "启用"
+                      table_cell
+                        text "1"
+                      table_cell
+                        button [ref=21659]
+                          text "查看详情"
+                    table_row
+                      table_cell
+                        container
+                          checkbox [ref=21660]
+                          table
+                            table_row
+                              table_cell
+                      table_cell
+                        button [ref=21661]
+                      table_cell
+                        text "QA261112 验收测试围巾"
+                      table_cell
+                        text "QA261112 Audit Scarf"
+                      table_cell
+                        text "6214300000"
+                      table_cell
+                        text "pcs"
+                      table_cell
+                        text "启用"
+                      table_cell
+                        text "0"
+                      table_cell
+                        button [ref=21662]
+                          text "查看详情"
+                    table_row
+                      table_cell
+                        container
+                          checkbox [ref=21663]
+                          table
+                            table_row
+                              table_cell
+                      table_cell
+                        button [ref=21664, loc=role:button[name="QA261112-P01"]]
+                          text "QA261112-P01"
+                      table_cell
+                        text "QA261112 验收测试围巾"
+                      table_cell
+                        text "QA261112 Audit Scarf"
+                      table_cell
+                        text "6214300000"
+                      table_cell
+                        text "pcs"
+                      table_cell
+                        text "启用"
+                      table_cell
+                        text "1"
+                      table_cell
+                        button [ref=21665]
+                          text "查看详情"
+              unordered_list
+                list_item
+                  text "共 53 条"
+                list_item "上一页" [ref=21666]
+                  button [ref=21667]
+                    svg_root
+                list_item "1" [ref=21668]
+                  anchor [ref=21669]
+                    text "1"
+                list_item "2" [ref=21670]
+                  anchor [ref=21671]
+                    text "2"
+                list_item "3" [ref=21672]
+                  anchor [ref=21673]
+                    text "3"
+                list_item "下一页"
+                  button [ref=21674]
+                    image "right"
+                      svg_root
+            table
+              table_row
+                table_cell

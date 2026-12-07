@@ -1,0 +1,253 @@
+root
+  container
+    container
+      container
+        container "新裴贸易 业务管理系统"
+          text "新裴贸易"
+          text "业务管理系统"
+        button "业务导航" [ref=30082, loc=css:button[aria-label="业务导航"]]
+          svg_root
+          text "导航"
+      container
+        container
+          paragraph
+            text "业务模块"
+          heading
+            text "入仓和库存确认"
+          button "通知" [ref=30083, loc=css:button[aria-label="通知"]]
+            svg_root
+            container "41"
+              text "4"
+              text "1"
+          button "系统设置" [ref=30084, loc=css:button[aria-label="系统设置"]]
+            svg_root
+        container
+          container "货物入库概览"
+            container
+              text "入库单"
+              text "1"
+            container
+              text "草稿"
+              text "0"
+            container
+              text "待审批"
+              text "0"
+            container
+              text "已审批"
+              text "1"
+            container
+              text "可用库存"
+              text "59.00"
+            container
+              text "待检库存"
+              text "0.00"
+          container
+            container
+              container
+                svg_root
+                heading
+                  text "入库单"
+              form
+                container
+                  text "入库搜索"
+                  textbox [ref=30085, loc=css:input[placeholder="入库单 / 采购合同 / 商品"]]
+                    text "入库单 / 采购合同 / 商品"
+                container
+                  text "单据状态"
+                  container
+                    container "全部状态"
+                      text "全部状态"
+                      comboboxgrouping [ref=30086]
+                    image "down"
+                      svg_root
+                container
+                  text "入库模式"
+                  container
+                    container "全部模式"
+                      text "全部模式"
+                      comboboxgrouping [ref=30087]
+                    image "down"
+                      svg_root
+                container
+                  text "供应商"
+                  container
+                    container
+                      text "输入供应商编号或名称"
+                      comboboxgrouping "供应商筛选" [ref=30088, loc=css:input[aria-label="供应商筛选"]]
+                    image "down"
+                      svg_root
+                container
+                  text "采购合同"
+                  container
+                    container
+                      text "输入合同号或供应商"
+                      comboboxgrouping "采购合同筛选" [ref=30089, loc=css:input[aria-label="采购合同筛选"]]
+                    image "down"
+                      svg_root
+                button [ref=30090, loc=role:button[name="查询"]]
+                  svg_root
+                  text "查询"
+                button [ref=30091, loc=role:button[name="生成/审批入库单"]]
+                  svg_root
+                  text "生成/审批入库单"
+            container
+              table
+                table_row
+                  table_cell
+              container
+                container [ref=30092]
+                  container [ref=30093]
+                    table
+                      table_row
+                        table_cell
+                          text "入库单"
+                        table_cell
+                          text "状态"
+                        table_cell
+                          text "模式"
+                        table_cell
+                          text "采购合同"
+                        table_cell
+                          text "供应商"
+                        table_cell
+                          text "入库日"
+                        table_cell
+                          text "库位"
+                        table_cell
+                          text "入口"
+                      table_row
+                        table_cell
+                          button [ref=30094, loc=role:button[name="XP-IN-MVU9CU"]]
+                            text "XP-IN-MVU9CU"
+                        table_cell
+                          text "已审批"
+                        table_cell
+                          text "正式入库"
+                        table_cell
+                          text "PC-HR36RU"
+                        table_cell
+                          text "QA261112 测试供应商"
+                        table_cell
+                          text "2026-11-12"
+                        table_cell
+                          text "QA261112 测试仓库 / QA261112-A01"
+                        table_cell
+                          button [ref=30095, loc=role:button[name="查看详情"]]
+                            text "查看详情"
+                unordered_list
+                  list_item
+                    text "共 1 条"
+                  list_item "上一页"
+                    button [ref=30096]
+                      image "left"
+                        svg_root
+                  list_item "1" [ref=30097]
+                    anchor [ref=30098]
+                      text "1"
+                  list_item "下一页"
+                    button [ref=30099]
+                      image "right"
+                        svg_root
+              table
+                table_row
+                  table_cell
+    dialog "入库单生成和审批"
+      button "Close" [ref=30100, loc=css:button[aria-label="Close"]]
+        container "关闭"
+          image "close"
+            svg_root
+      text "入库单生成和审批"
+      container [ref=30101]
+        container
+          svg_root
+          heading
+            text "入库登记"
+        form
+          text "从入库计划生成"
+          container
+            text "采购订单号"
+            container
+              container "PC-HR36RU"
+                text "PC-HR36RU"
+                comboboxgrouping "采购订单号" [ref=30102, loc=css:input[aria-label="采购订单号"]]
+              image "down"
+                svg_root
+              image "close-circle"
+                svg_root
+          container
+            text "入库单"
+            textbox [ref=30103, loc=css:input[placeholder="系统自动生成"]]
+              text "系统自动生成"
+          container
+            container
+              text "入库模式"
+              container
+                container "正式入库"
+                  text "正式入库"
+                  comboboxgrouping [ref=30104]
+                image "down"
+                  svg_root
+            container
+              text "入库日期"
+              textbox [ref=30105]
+                spinbutton "年" [ref=30106]
+                  text "2026"
+                text "/"
+                spinbutton "月" [ref=30107]
+                  text "11"
+                text "/"
+                spinbutton "日" [ref=30108]
+                  text "12"
+          container
+            container
+              text "仓库"
+              container
+                container "公司仓库"
+                  text "公司仓库"
+                  comboboxgrouping [ref=30109]
+                image "down"
+                  svg_root
+            container
+              text "库位"
+              textbox [ref=30110, loc=css:input[placeholder="填写实际库位名称，例如 A-01"]]
+                text "QA261112-A01"
+          container
+            text "经办人"
+            textbox [ref=30111]
+              text "QA261112 测试经办"
+          button [ref=30112, loc=role:button[name="生成入库单"]]
+            svg_root
+            text "生成入库单"
+        form
+          text "提交和审批"
+          button [ref=30113, loc=role:button[name="提交审批"]]
+            svg_root
+            text "提交审批"
+          container
+            text "审批人"
+            container
+              container "演示业务主管 / demo / 业务部"
+                text "演示业务主管 / demo / 业务部"
+                comboboxgrouping "审批人" [ref=30114, loc=css:input[aria-label="审批人"]]
+              image "down"
+                svg_root
+          container
+            text "审批日期"
+            textbox [ref=30115]
+              spinbutton "年" [ref=30116]
+                text "2026"
+              text "/"
+              spinbutton "月" [ref=30117]
+                text "11"
+              text "/"
+              spinbutton "日" [ref=30118]
+                text "12"
+          button [ref=30119, loc=role:button[name="审批入库"]]
+            svg_root
+            text "审批入库"
+  svg_root
+  svg_root
+  svg_root
+  svg_root
+  svg_root
+  svg_root

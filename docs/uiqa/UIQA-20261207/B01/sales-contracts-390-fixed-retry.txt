@@ -1,0 +1,105 @@
+root
+  container
+    container
+      container "新裴贸易 业务管理系统"
+        text "新裴贸易"
+        text "业务管理系统"
+      button "业务导航" [ref=15353, loc=css:button[aria-label="业务导航"]]
+        svg_root
+        text "导航"
+    container
+      container
+        paragraph
+          text "业务模块"
+        heading
+          text "出口合同"
+        button "通知" [ref=15354, loc=css:button[aria-label="通知"]]
+          svg_root
+          container "41"
+            text "4"
+            text "1"
+        button "系统设置" [ref=15355, loc=css:button[aria-label="系统设置"]]
+          svg_root
+      container
+        container "出口合同概览"
+          text "合同数"
+          text "0"
+          text "待审批"
+          text "0"
+          text "已审批"
+          text "0"
+          text "合同金额"
+          text "USD 0.00"
+          container
+            text "预收款"
+            text "USD 0.00"
+        container
+          container
+            svg_root
+            heading
+              text "合同列表"
+          form
+            container
+              text "合同搜索"
+              textbox [ref=15356, loc=css:input[placeholder="合同号 / 客户 / 产品 / 条款"]]
+                text "UIQA-FAIL-20261207"
+            container
+              text "审批状态"
+              container
+                container "全部状态"
+                  text "全部状态"
+                  comboboxgrouping [ref=15357]
+                image "down"
+                  svg_root
+            container
+              text "客户筛选"
+              container
+                container
+                  text "从客户资料筛选"
+                  comboboxgrouping [ref=15358]
+                image "down"
+                  svg_root
+            button [ref=15359, loc=role:button[name="查询"]]
+              svg_root
+              text "查询"
+            button [ref=15360, loc=role:button[name="新增合同"]]
+              svg_root
+              text "新增合同"
+          container
+            table
+              table_row
+                table_cell
+            container [ref=15361]
+              table
+                table_row
+                  table_cell
+                    text "合同号"
+                  table_cell
+                    text "状态"
+                  table_cell
+                    text "客户"
+                  table_cell
+                    text "计划出运日"
+                  table_cell
+                    text "金额"
+                  table_cell
+                    text "回签"
+                  table_cell
+                    text "入口"
+                table_row
+                  table_cell
+                    paragraph
+                      text "没有匹配的结果"
+                    paragraph
+                      text "请调整关键词或筛选条件后再试"
+                    button [ref=15372, loc=role:button[name="清空筛选"]]
+                      text "清空筛选"
+            table
+              table_row
+                table_cell
+  svg_root
+  svg_root
+  svg_root
+  svg_root
+  svg_root
+  svg_root

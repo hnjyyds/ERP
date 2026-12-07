@@ -1,0 +1,194 @@
+root
+  container
+    container
+      container "新裴贸易 业务管理系统"
+        text "新裴贸易"
+        text "业务管理系统"
+      button "业务导航" [ref=17601, loc=css:button[aria-label="业务导航"]]
+        svg_root
+        text "导航"
+    container
+      container
+        container
+          paragraph
+            text "业务模块"
+          heading
+            text "客户资料和订单要求"
+        container
+          button "通知" [ref=17602, loc=css:button[aria-label="通知"]]
+            svg_root
+            container "41"
+              text "4"
+              text "1"
+          button "系统设置" [ref=17603, loc=css:button[aria-label="系统设置"]]
+            svg_root
+      container
+        container "客户概览"
+          container
+            text "客户"
+            text "4"
+          container
+            text "启用"
+            text "3"
+          container
+            text "联系人"
+            text "4"
+          container
+            text "有信用资料"
+            text "4"
+        container
+          container
+            container
+              svg_root
+              heading
+                text "客户资料"
+            container
+              button [ref=17623, loc=role:button[name="返回列表"]]
+                svg_root
+                text "返回列表"
+              button [ref=17624, loc=role:button[name="新增联系人"]]
+                svg_root
+                text "新增联系人"
+              button [ref=17625, loc=role:button[name="编辑资料"]]
+                svg_root
+                text "编辑资料"
+              button [ref=17626, loc=role:button[name="停用"]]
+                svg_root
+                text "停用"
+          container
+            text "Q"
+            container
+              text "QA261112-C01"
+              heading
+                text "QA261112 测试客户"
+              paragraph
+                text "QA261112 Customer"
+            text "启用"
+          unordered_list
+            container
+              list_item
+                text "国家/地区"
+              list_item
+                text "DE"
+            container
+              list_item
+                text "地址"
+              list_item
+                text "未维护"
+            container
+              list_item
+                text "网站"
+              list_item
+                text "未维护"
+            container
+              list_item
+                text "信用等级"
+              list_item
+                text "A"
+            container
+              list_item
+                text "授信额度"
+              list_item
+                text "10000.00 USD"
+            container
+              list_item
+                text "账期"
+              list_item
+                text "未维护"
+            list_item
+              text "风险备注"
+            list_item
+              text "QA261112 风险备注 多行回显检查"
+            list_item
+              text "负责人"
+            list_item
+              text "系统管理员"
+          container
+            svg_root
+            heading
+              text "联系人"
+            container
+              text "QA261112 联系人"
+              text "未填写职务"
+              paragraph
+                text "qa261112@example.invalid"
+              paragraph
+                text "未填写电话"
+              text "主要联系人"
+              button [ref=17627, loc=role:button[name="编 辑"]]
+                text "编 辑"
+              button [ref=17628, loc=role:button[name="删 除"]]
+                text "删 除"
+          container
+            svg_root
+            heading
+              text "业务记录"
+            table
+              table_row
+                table_cell
+            container [ref=17629]
+              table
+                table_row
+                  table_cell
+                    text "来源"
+                  table_cell
+                    text "编号"
+                  table_cell
+                    text "摘要"
+                  table_cell
+                    text "金额"
+                  table_cell
+                    text "时间"
+                table_row
+                  table_cell
+                    text "出口报价"
+                  table_cell
+                    text "QT-A33KVZ"
+                  table_cell
+                    text "出口报价 QT-A33KVZ（USD）"
+                  table_cell
+                    text "50.00"
+                  table_cell
+                    text "2026-11-12"
+                table_row
+                  table_cell
+                    text "出口合同"
+                  table_cell
+                    text "EC-F8D7RX"
+                  table_cell
+                    text "出口合同 EC-F8D7RX（USD）"
+                  table_cell
+                    text "512.50"
+                  table_cell
+                    text "2026-11-12"
+                table_row
+                  table_cell
+                    text "出口合同"
+                  table_cell
+                    text "EC-5FW46R"
+                  table_cell
+                    text "出口合同 EC-5FW46R（USD）"
+                  table_cell
+                    text "50.00"
+                  table_cell
+                    text "2026-11-12"
+                table_row
+                  table_cell
+                    text "出货明细"
+                  table_cell
+                    text "SP-DAEPEG"
+                  table_cell
+                    text "出货明细 SP-DAEPEG（USD）"
+                  table_cell
+                    text "205.00"
+                  table_cell
+                    text "2026-11-12"
+            table
+              table_row
+                table_cell
+  svg_root
+  svg_root
+  svg_root
+  svg_root
+  svg_root
+  svg_root

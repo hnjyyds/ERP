@@ -1,0 +1,202 @@
+root
+  container
+    container
+      container
+        container "新裴贸易 业务管理系统"
+          text "新裴贸易"
+          text "业务管理系统"
+        button "业务导航" [ref=8836, loc=css:button[aria-label="业务导航"]]
+          svg_root
+          text "导航"
+      container
+        container
+          container
+            paragraph
+              text "业务模块"
+            heading
+              text "采购询价"
+          container
+            button "通知" [ref=8837, loc=css:button[aria-label="通知"]]
+              svg_root
+              container "41"
+                text "4"
+                text "1"
+            button "系统设置" [ref=8838, loc=css:button[aria-label="系统设置"]]
+              svg_root
+        container
+          container "采购询价概览"
+            container
+              text "询价单"
+              text "1"
+            container
+              text "已发模板"
+              text "0"
+            container
+              text "已报价"
+              text "1"
+            container
+              text "供应商报价"
+              text "1"
+          container
+            container
+              container
+                svg_root
+                heading
+                  text "采购询价列表"
+              form
+                container
+                  text "询价搜索"
+                  textbox [ref=8839, loc=css:input[placeholder="询价单号 / 商品 / 备注"]]
+                    text "询价单号 / 商品 / 备注"
+                container
+                  text "询价状态"
+                  container
+                    container "全部状态"
+                      text "全部状态"
+                      comboboxgrouping [ref=8840]
+                    image "down"
+                      svg_root
+                container
+                  text "商品标识"
+                  textbox [ref=8841, loc=css:input[placeholder="输入商品编号或名称"]]
+                    text "输入商品编号或名称"
+                container
+                  text "供应商标识"
+                  textbox [ref=8842, loc=css:input[placeholder="输入供应商编号或名称"]]
+                    text "输入供应商编号或名称"
+                container
+                  button [ref=8843, loc=role:button[name="查询"]]
+                    svg_root
+                    text "查询"
+                  button [ref=8844]
+                    svg_root
+                    text "新增采购询价"
+            container
+              table
+                table_row
+                  table_cell
+              container
+                container [ref=8845]
+                  container [ref=8846]
+                    table
+                      table_row
+                        table_cell
+                          text "询价单号"
+                        table_cell
+                          text "状态"
+                        table_cell
+                          text "商品"
+                        table_cell
+                          text "询价日"
+                        table_cell
+                          text "报价数"
+                        table_cell
+                          text "最低价"
+                        table_cell
+                          text "入口"
+                      table_row
+                        table_cell
+                          button [ref=8847, loc=role:button[name="PI-KTPXTU"]]
+                            text "PI-KTPXTU"
+                        table_cell
+                          text "已报价"
+                        table_cell
+                          text "QA261112-P01 / QA261112 验收测试围巾"
+                        table_cell
+                          text "2026-11-12"
+                        table_cell
+                          text "1"
+                        table_cell
+                          text "RMB 2.50"
+                        table_cell
+                          button [ref=8848, loc=role:button[name="查看详情"]]
+                            text "查看详情"
+                unordered_list
+                  list_item
+                    text "共 1 条"
+                  list_item "上一页"
+                    button [ref=8849]
+                      image "left"
+                        svg_root
+                  list_item "1" [ref=8850]
+                    anchor [ref=8851]
+                      text "1"
+                  list_item "下一页"
+                    button [ref=8852]
+                      image "right"
+                        svg_root
+              table
+                table_row
+                  table_cell
+    dialog "新增采购询价"
+      button "Close" [ref=8853, loc=css:button[aria-label="Close"]]
+        container "关闭"
+          image "close"
+            svg_root
+      text "新增采购询价"
+      container [ref=8854]
+        form
+          container
+            text "询价单号"
+            textbox [ref=8855, loc=css:input[placeholder="系统自动生成"]]
+              text "系统自动生成"
+          container
+            text "询价日期"
+            textbox [ref=8856]
+              spinbutton "年" [ref=8857]
+                text "2026"
+              text "/"
+              spinbutton "月" [ref=8858]
+                text "12"
+              text "/"
+              spinbutton "日" [ref=8859]
+                text "07"
+          container
+            container
+              text "业务员"
+              container
+                text "请选择"
+                comboboxgrouping [ref=8860]
+                svg_root
+            container
+              text "商品编号"
+              textbox [ref=8861]
+          text "询价商品"
+          container
+            text "商品"
+            container
+              container
+                text "搜索商品编号或名称"
+                comboboxgrouping "商品" [ref=8862, loc=css:input[aria-label="商品"]]
+              image "down"
+                svg_root
+          container
+            text "商品名称"
+            textbox [ref=8863]
+          container
+            container
+              text "规格"
+              textbox [ref=8864]
+            container
+              text "型号"
+              textbox [ref=8865]
+          container
+            container
+              text "询价数量"
+              spinbutton [ref=8866]
+                text "1000"
+            container
+              text "单位"
+              textbox [ref=8867]
+                text "pcs"
+          container
+            text "询价备注"
+            textbox [ref=8868]
+          button [ref=8869]
+            text "新增采购询价"
+  svg_root
+  svg_root
+  svg_root
+  svg_root
+  svg_root
+  svg_root

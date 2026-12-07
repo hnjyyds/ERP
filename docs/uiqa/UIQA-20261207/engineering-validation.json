@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-07",
+  "tests": {
+    "files": 53,
+    "passed": 489,
+    "failed": 0,
+    "unhandled_errors": 0,
+    "command": "npm test -- --maxWorkers=2",
+    "log": "tests-current-final.log",
+    "scope": "盘点空态追加前的全量；其后仅定向新增2项"
+  },
+  "typecheck": {
+    "result": "passed",
+    "log": "build-current.log",
+    "note": "npm run build includes tsc --noEmit after latest stocktake change"
+  },
+  "build": {
+    "result": "passed",
+    "log": "build-current.log",
+    "local_bundle": "index-CppHScr0.js",
+    "deployed": false
+  },
+  "ui_retest": "not completed: original ego-lite space 8 missing",
+  "warnings": [
+    "jsdom getComputedStyle pseudo-element implementation warning",
+    "Vite large chunk warning"
+  ],
+  "business_writes": 0,
+  "targeted_after_full": {
+    "files": 1,
+    "passed": 2,
+    "failed": 0,
+    "log": "B02/stocktake-empty-tests.log"
+  },
+  "lint": {
+    "result": "passed",
+    "log": "lint-current.log"
+  },
+  "latest_alignment_change": {
+    "issue": "Q1207-12",
+    "typecheck": "passed as part of npm run build",
+    "lint": "passed; lint-alignment.log",
+    "build": "passed; build-alignment.log",
+    "local_bundle": "index-BHLD9pMf.js",
+    "deployed": false,
+    "browser_verified": false,
+    "test_scope": "CSS局部覆盖和类名变更，无新增镜像式单测；UI验收待执行"
+  },
+  "precommit_full_suite": {
+    "code_commit": "11ab19c4",
+    "files": 54,
+    "passed": 491,
+    "failed": 0,
+    "unhandled_errors": 0,
+    "command": "npm test -- --maxWorkers=2",
+    "log": "tests-precommit.log"
+  }
+}

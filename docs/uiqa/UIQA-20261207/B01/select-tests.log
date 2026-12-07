@@ -1,0 +1,242 @@
+
+> xinpei-trade-frontend@0.1.0 test
+> vitest run src/shared/ui/__tests__/RemoteSelect.test.tsx src/app/pages/__tests__/PurchaseInquiriesPage.test.tsx src/app/pages/__tests__/PurchaseInvoiceNoticesPage.test.tsx
+
+
+ RUN  v4.1.9 /Users/dev/Documents/新裴贸易/frontend
+
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+ ❯ src/app/pages/__tests__/PurchaseInvoiceNoticesPage.test.tsx (10 tests | 1 failed) 10269ms
+     × 提交筛选写入 URL 并回到第一页 2549ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/app/pages/__tests__/PurchaseInvoiceNoticesPage.test.tsx > PurchaseInvoiceNoticesPage > 提交筛选写入 URL 并回到第一页
+AssertionError: expected last "Mock" call to have been called with [ ObjectContaining{…} ]
+
+Ignored nodes: comments, script, style
+[36m<html>[39m
+  [36m<head />[39m
+  [36m<body>[39m
+    [36m<div>[39m
+      [36m<section[39m
+        [33mclass[39m=[32m"purchase-invoice-page"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33maria-label[39m=[32m"开票通知概览"[39m
+          [33mclass[39m=[32m"summary-strip"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"metric-cell normal"[39m
+          [36m>[39m
+            [36m<span[39m
+              [33mclass[39m=[32m"metric-label"[39m
+            [36m>[39m
+              [0m开票通知[0m
+            [36m</span>[39m
+            [36m<strong[39m
+              [33mclass[39m=[32m"metric-value"[39m
+            [36m>[39m
+              [0m1[0m
+            [36m</strong>[39m
+          [36m</div>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"metric-cell normal"[39m
+          [36m>[39m
+            [36m<span[39m
+              [33mclass[39m=[32m"metric-label"[39m
+            [36m>[39m
+              [0m已发送[0m
+            [36m</span>[39m
+            [36m<strong[39m
+              [33mclass[39m=[32m"metric-value"[39m
+            [36m>[39m
+              [0m4[0m
+            [36m</strong>[39m
+          [36m</div>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"metric-cell normal"[39m
+          [36m>[39m
+            [36m<span[39m
+              [33mclass[39m=[32m"metric-label"[39m
+            [36m>[39m
+              [0m已收票[0m
+            [36m</span>[39m
+            [36m<strong[39m
+              [33mclass[39m=[32m"metric-value"[39m
+            [36m>[39m
+              [0m1[0m
+            [36m</strong>[39m
+          [36m</div>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"metric-cell normal"[39m
+          [36m>[39m
+            [36m<span[39m
+              [33mclass[39m=[32m"metric-label"[39m
+            [36m>[39m
+              [0m通知金额[0m
+            [36m</span>[39m
+            [36m<strong[39m
+              [33mclass[39m=[32m"metric-value"[39m
+            [36m>[39m
+              [0mUSD 300.00[0m
+            [36m</strong>[39m
+          [36m</div>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"metric-cell normal is-zero"[39m
+          [36m>[39m
+            [36m<span[39m
+              [33mclass[39m=[32m"metric-label"[39m
+            [36m>[39m
+              [0m待催收[0m
+            [36m</span>[39m
+            [36m<strong[39m
+              [33mclass[39m=[32m"metric-value"[39m
+            [36m>[39m
+              [0m0[0m
+            [36m</strong>[39m
+          [36m</div>[39m
+        [36m</div>[39m
+        [36m<section[39m
+          [33mclass[39m=[32m"business-grid purchase-invoice-grid"[39m
+        [36m>[39m
+          [36m<section[39m
+            [33mclass[39m=[32m"workspace-panel list-panel product-list-panel"[39m
+          [36m>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"panel-heading toolbar-heading"[39m
+            [36m>[39m
+              [36m<div[39m
+                [33mclass[39m=[32m"panel-title"[39m
+              [36m>[39m
+                [36m<svg[39m
+                  [33maria-hidden[39m=[32m"true"[39m
+                  [33mclass[39m=[32m"lucide lucide-search"[39m
+                  [33mfill[39m=[32m"none"[39m
+                  [33mheight[39m=[32m"18"[39m
+                  [33mstroke[39m=[32m"currentColor"[39m
+                  [33mstroke-linecap[39m=[32m"round"[39m
+                  [33mstroke-linejoin[39m=[32m"round"[39m
+                  [33mstroke-width[39m=[32m"2"[39m
+                  [33mviewBox[39m=[32m"0 0 24 24"[39m
+                  [33mwidth[39m=[32m"18"[39m
+                  [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+                [36m>[39m
+                  [36m<path[39m
+                    [33md[39m=[32m"m21 21-4.34-4.34"[39m
+                  [36m/>[39m
+                  [36m<circle[39m
+                    [33mcx[39m=[32m"11"[39m
+                    [33mcy[39m=[32m"11"[39m
+                    [33mr[39m=[32m"8"[39m
+                  [36m/>[39m
+                [36m</svg>[39m
+                [36m<h2[39m
+                  [33mclass[39m=[32m"ant-typography css-dev-only-do-not-override-xsuzon css-var-root"[39m
+                [36m>[39m
+                  [0m开票通知列表[0m
+                [36m</h2>[39m
+              [36m</div>[39m
+              [36m<form[39m
+                [33mclass[39m=[32m"inline-filters"[39m
+              [36m>[39m
+                [36m<label>[39m
+                  [0m通知搜索[0m
+                  [36m<input[39m
+                    [33mclass[39m=[32m"ant-input css-dev-only-do-not-override-xsuzon ant-input-outlined css-var-root ant-input-css-var"[39m
+                    [33mplaceholder[39m=[32m"通知号 / 供应商 / 品名"[39m
+                    [33mtype[39m=[32m"text"[39m
+                    [33mvalue[39m=[32m"PIN"[39m
+                  [36m/>[39m
+                [36m</label>[39m
+                [36m<label>[39m
+                  [0m通知状态[0m
+                  [36m<div[39m
+                    [33mclass[39m=[32m"ant-select ant-select-outlined css-var-root ant-select-css-var css-dev-only-do-not-override-xsuzon ant-select-single ant-select-show-arrow"[39m
+                  [36m>[39m
+                    [36m<div[39m
+                      [33mclass[39m=[32m"ant-select-content ant-select-content-has-value"[39m
+                      [33mtitle[39m=[32m"全部状态"[39m
+                    [36m>[39m
+                      [0m全部状态[0m
+                      [36m<input[39m
+                        [33maria-autocomplete[39m=[32m"list"[39m
+                        [33maria-expanded[39m=[32m"false"[39m
+                        [33maria-haspopup[39m=[32m"listbox"[39m
+                        [33mautocomplete[39m=[32m"off"[39m
+                        [33mclass[39m=[32m"ant-select-input"[39m
+                        [33mid[39m=[32m"test-id"[39m
+                        [33mreadonly[39m=[32m""[39m
+                        [33mrole[39m=[32m"combobox"[39m
+                        [33mtype[39m=[32m"search"[39m
+                        [33mvalue[39m=[32m""[39m
+                      [36m/>[39m
+                    [36m</div>[39m
+                    [36m<div[39m
+                      [33mclass[39m=[32m"ant-select-suffix"[39m
+                    [36m>[39m
+                      [36m<span[39m
+                        [33maria-label[39m=[32m"down"[39m
+                        [33mclass[39m=[32m"anticon anticon-down"[39m
+                        [33mrole[39m=[32m"img"[39m
+                      [36m>[39m
+                        [36m<svg[39m
+                          [33maria-hidden[39m=[32m"true"[39m
+                          [33mdata-icon[39m=[32m"down"[39m
+                          [33mfill[39m=...
+
+- Expected
++ Received
+
+@@ -2,8 +2,9 @@
+    {
+      "customs_declaration_id": "cd-9",
+      "limit": 50,
+      "offset": 0,
+      "q": "PIN",
+-     "supplier_id": "sup-1",
++     "status": undefined,
++     "supplier_id": undefined,
+    },
+  ]
+
+ ❯ src/app/pages/__tests__/PurchaseInvoiceNoticesPage.test.tsx:153:23
+    151|
+    152|     await waitFor(() => {
+    153|       expect(listSpy).toHaveBeenLastCalledWith(
+       |                       ^
+    154|         expect.objectContaining({
+    155|           q: 'PIN',
+ ❯ runWithExpensiveErrorDiagnosticsDisabled node_modules/@testing-library/dom/dist/config.js:47:12
+ ❯ checkCallback node_modules/@testing-library/dom/dist/wait-for.js:124:77
+ ❯ Timeout.checkRealTimersCallback node_modules/@testing-library/dom/dist/wait-for.js:118:16
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+
+ Test Files  1 failed | 2 passed (3)
+      Tests  1 failed | 26 passed (27)
+   Start at  15:45:28
+   Duration  14.26s (transform 1.25s, setup 5.37s, import 1.88s, tests 19.52s, environment 3.94s)
+

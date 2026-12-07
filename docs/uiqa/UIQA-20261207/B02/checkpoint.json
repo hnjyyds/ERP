@@ -1,0 +1,20 @@
+{
+  "batch": "B02",
+  "status": "in_progress",
+  "business_writes": 0,
+  "pages_with_evidence": 11,
+  "core_scene_records": 201,
+  "observed_bundle_on_inventory_and_queries": "index-CiL7LYMp.js",
+  "issues": [
+    "Q1207-09 长表单滚动残留，已写代码待UI复验",
+    "Q1207-10 跟单草稿残留，已写代码待UI复验",
+    "Q1207-11 盘点空态混淆，已写代码待UI复验"
+  ],
+  "pending": [
+    "当前构建重新打开/取消表单的三档复验",
+    "失败/重试、更多筛选、页容量恢复与关联回填",
+    "数量/状态跨页核对与逐项审定"
+  ],
+  "blocker": "原任务空间8已不存在，已询问用户登录空间",
+  "new_local_build": "index-CppHScr0.js; not deployed"
+}

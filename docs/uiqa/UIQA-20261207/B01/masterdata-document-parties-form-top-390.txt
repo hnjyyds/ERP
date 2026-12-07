@@ -1,0 +1,259 @@
+root
+  container
+    container
+      container
+        container "新裴贸易 业务管理系统"
+          text "新裴贸易"
+          text "业务管理系统"
+        button "业务导航" [ref=7657, loc=css:button[aria-label="业务导航"]]
+          svg_root
+          text "导航"
+      container
+        container
+          container
+            paragraph
+              text "业务模块"
+            heading
+              text "单证资料"
+          container
+            button "通知" [ref=7658, loc=css:button[aria-label="通知"]]
+              svg_root
+              container "41"
+                text "4"
+                text "1"
+            button "系统设置" [ref=7659, loc=css:button[aria-label="系统设置"]]
+              svg_root
+        container
+          container "单证资料概览"
+            container
+              text "单证资料"
+              text "3"
+            container
+              text "默认资料"
+              text "1"
+            container
+              text "收货人"
+              text "2"
+            container
+              text "开证行"
+              text "0"
+          container
+            container
+              container
+                svg_root
+                heading
+                  text "单证资料列表"
+              form
+                container
+                  text "搜索"
+                  textbox [ref=7660, loc=css:input[placeholder="编号 / 名称 / 客户 / 银行 / 联系人"]]
+                    text "编号 / 名称 / 客户 / 银行 / 联系人"
+                container
+                  text "类型"
+                  container
+                    container "全部类型"
+                      text "全部类型"
+                      comboboxgrouping [ref=7661]
+                    image "down"
+                      svg_root
+                container
+                  text "状态"
+                  container
+                    container "全部状态"
+                      text "全部状态"
+                      comboboxgrouping [ref=7662]
+                    image "down"
+                      svg_root
+                container
+                  button [ref=7663, loc=role:button[name="查询"]]
+                    svg_root
+                    text "查询"
+                  button [ref=7664]
+                    svg_root
+                    text "新增单证资料"
+            container
+              table
+                table_row
+                  table_cell
+              container
+                container [ref=7665]
+                  container [ref=7666]
+                    table
+                      table_row
+                        table_cell
+                          text "编号"
+                        table_cell
+                          text "名称"
+                        table_cell
+                          text "类型"
+                        table_cell
+                          text "关联客户"
+                        table_cell
+                          text "国家/地区"
+                        table_cell
+                          text "状态"
+                        table_cell
+                          text "入口"
+                      table_row
+                        table_cell
+                          button [ref=7667, loc=role:button[name="UIQA-20261117-05-DP01"]]
+                            text "UIQA-20261117-05-DP01"
+                        table_cell
+                          text "UIQA测试收货人01"
+                        table_cell
+                          text "收货人"
+                        table_cell
+                          text "QA261112 测试客户"
+                        table_cell
+                          text "中国"
+                        table_cell
+                          text "启用"
+                        table_cell
+                          button [ref=7668]
+                            text "查看详情"
+                      table_row
+                        table_cell
+                          button [ref=7669, loc=role:button[name="UIQA-20261117-05-D01"]]
+                            text "UIQA-20261117-05-D01"
+                        table_cell
+                          text "UIQA全量验收通知人"
+                        table_cell
+                          text "通知人"
+                        table_cell
+                          text "QA261112 测试客户"
+                        table_cell
+                          text "CN"
+                        table_cell
+                          text "停用"
+                        table_cell
+                          button [ref=7670]
+                            text "查看详情"
+                      table_row
+                        table_cell
+                          button [ref=7671, loc=role:button[name="QA261112-D01"]]
+                            text "QA261112-D01"
+                        table_cell
+                          text "QA261112 测试收货人"
+                        table_cell
+                          text "收货人"
+                        table_cell
+                          text "QA261112 测试客户"
+                        table_cell
+                          text "DE"
+                        table_cell
+                          text "启用"
+                        table_cell
+                          button [ref=7672]
+                            text "查看详情"
+                unordered_list
+                  list_item
+                    text "共 3 条"
+                  list_item "上一页"
+                    button [ref=7673]
+                      image "left"
+                        svg_root
+                  list_item "1" [ref=7674]
+                    anchor [ref=7675]
+                      text "1"
+                  list_item "下一页"
+                    button [ref=7676]
+                      image "right"
+                        svg_root
+              table
+                table_row
+                  table_cell
+    dialog "新增单证资料"
+      button "Close" [ref=7677, loc=css:button[aria-label="Close"]]
+        container "关闭"
+          image "close"
+            svg_root
+      text "新增单证资料"
+      form [ref=7678]
+        container
+          container
+            container
+              text "编号"
+              text "*"
+            textbox [ref=7679]
+          container
+            text "类型"
+            container
+              container "收货人"
+                text "收货人"
+                comboboxgrouping [ref=7680]
+              image "down"
+                svg_root
+          container
+            text "状态"
+            container
+              container "启用"
+                text "启用"
+                comboboxgrouping [ref=7681]
+              image "down"
+                svg_root
+          container
+            container
+              text "显示名称"
+              text "*"
+            textbox [ref=7682]
+          container
+            text "关联客户"
+            container
+              container
+                text "按客户编号或名称搜索"
+                comboboxgrouping "关联客户" [ref=7683, loc=css:input[aria-label="关联客户"]]
+              image "down"
+                svg_root
+          container
+            container
+              text "国家/地区"
+              text "*"
+            textbox [ref=7684]
+          container
+            text "地址"
+            textbox [ref=7685]
+        container
+          text "联系人与银行资料"
+          container
+            container
+              text "联系人"
+              textbox [ref=7686]
+            container
+              text "邮箱"
+              textbox [ref=7687]
+            container
+              text "电话"
+              textbox [ref=7688]
+            container
+              text "银行名称"
+              textbox [ref=7689]
+            container
+              text "SWIFT"
+              textbox [ref=7690]
+            container
+              text "账号"
+              textbox [ref=7691]
+            container
+              text "税号"
+              textbox [ref=7692]
+            container
+              container
+                checkbox [ref=7693]
+                table
+                  table_row
+                    table_cell
+              text "设为默认资料"
+            container
+              text "备注"
+              textbox [ref=7694]
+        container
+          button [ref=7695, loc=role:button[name="取消"]]
+            text "取消"
+          button [ref=7696]
+            text "新增单证资料"
+  svg_root
+  svg_root
+  svg_root
+  svg_root
+  svg_root
+  svg_root

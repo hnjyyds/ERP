@@ -1,0 +1,189 @@
+root
+  container
+    container
+      container "新裴贸易 业务管理系统"
+        text "新裴贸易"
+        text "业务管理系统"
+      button "业务导航" [ref=17394, loc=css:button[aria-label="业务导航"]]
+        svg_root
+        text "导航"
+    container
+      container
+        container
+          paragraph
+            text "业务模块"
+          heading
+            text "商品资料"
+        container
+          button "通知" [ref=17395, loc=css:button[aria-label="通知"]]
+            svg_root
+            container "41"
+              text "4"
+              text "1"
+          button "系统设置" [ref=17396, loc=css:button[aria-label="系统设置"]]
+            svg_root
+      container
+        container
+          container
+            svg_root
+            heading
+              text "商品明细"
+          container
+            button [ref=17564, loc=role:button[name="返回列表"]]
+              svg_root
+              text "返回列表"
+            button [ref=17565, loc=role:button[name="编辑商品"]]
+              svg_root
+              text "编辑商品"
+            button [ref=17566, loc=role:button[name="停用"]]
+              svg_root
+              text "停用"
+        container
+          container
+            container
+              text "商品图片"
+              text "共 3 张"
+            container
+              container
+                button "演示商品｜图片上传测试袋 图片 第 1 张 a368aa49c0694581b8967a8ace4fe18d-df1df21f9a835efb.png" [ref=17567]
+                  image
+                container "a368aa49c0694581b8967a8ace4fe18d-df1df21f9a835efb.png"
+                  text "a368aa49c0694581b8967a8ace4fe18d-df1df21f9a835efb.png"
+                text "主图"
+              container
+                button "演示商品｜图片上传测试袋 图片 第 2 张 61aeb2212c6c4c618d40aa4ba631c5ec-d15e5a3902dac332.png" [ref=17568]
+                  image
+                container "61aeb2212c6c4c618d40aa4ba631c5ec-d15e5a3902dac332.png"
+                  text "61aeb2212c6c4c618d40aa4ba631c5ec-d15e5a3902dac332.png"
+              container
+                button "演示商品｜图片上传测试袋 图片 第 3 张 dba07d104ad4403fbf2d0568d496dcee-6f912872b9990a8f.png" [ref=17569]
+                  image
+                container "dba07d104ad4403fbf2d0568d496dcee-6f912872b9990a8f.png"
+                  text "dba07d104ad4403fbf2d0568d496dcee-6f912872b9990a8f.png"
+          unordered_list
+            container
+              list_item
+                text "中文名称"
+              list_item
+                text "演示商品｜图片上传测试袋"
+            container
+              list_item
+                text "英文名称"
+              list_item
+                text "Demo Image Upload Bag"
+            container
+              list_item
+                text "规格/型号"
+              list_item
+                text "32 × 40 cm；米色"
+                text "/"
+                text "DEMO-IMAGE-01"
+            container
+              list_item
+                text "海关编码"
+              list_item
+                text "0000000000"
+            container
+              list_item
+                text "税率/退税率"
+              list_item
+                text "13%"
+                text "/"
+                text "9%"
+            list_item
+              text "状态"
+            list_item
+              text "启用"
+            list_item
+              text "包装资料"
+            list_item
+              text "仅用于前端图片上传与校验演示，不用于真实交易。"
+        button [ref=17570, loc=role:button[name="追加配件"]]
+          svg_root
+          text "追加配件"
+        table
+          table_row
+            table_cell
+        container [ref=17571]
+          table
+            table_row
+              table_cell
+                text "配件名称"
+              table_cell
+                text "单耗"
+              table_cell
+                text "单位"
+              table_cell
+                text "默认供应商"
+              table_cell
+                text "采购拆分"
+              table_cell
+                text "操作"
+            table_row
+              table_cell
+                svg_root
+                paragraph
+                  text "暂无数据"
+        table
+          table_row
+            table_cell
+        svg_root
+        heading
+          text "相关客户与交易"
+        table
+          table_row
+            table_cell
+        container [ref=17572]
+          table
+            table_row
+              table_cell
+                text "客户"
+              table_cell
+                text "合同数"
+              table_cell
+                text "累计数量"
+              table_cell
+                text "累计金额"
+              table_cell
+                text "最近合同"
+            table_row
+              table_cell
+                text "暂无关联客户，出口合同生成后自动汇总"
+        table
+          table_row
+            table_cell
+        svg_root
+        heading
+          text "业务记录"
+        table
+          table_row
+            table_cell
+        container [ref=17573]
+          table
+            table_row
+              table_cell
+                text "来源"
+              table_cell
+                text "单号"
+              table_cell
+                text "日期"
+              table_cell
+                text "往来方"
+              table_cell
+                text "数量"
+              table_cell
+                text "金额"
+              table_cell
+                text "摘要"
+            table_row
+              table_cell
+                text "暂无业务记录，报价/合同/出货/采购引用该商品后自动汇总"
+        table
+          table_row
+            table_cell
+  svg_root
+  svg_root
+  svg_root
+  svg_root
+  svg_root
+  svg_root

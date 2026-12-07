@@ -1,0 +1,74 @@
+[
+  {
+    "id": "inquiry-product-code-no-match",
+    "url": "http://localhost:8080/purchase/inquiries?product=QA261112-P01",
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n财务经营\n系统设置\n采购单据\n采购询价\n开票通知\n\n业务模块\n\n采购询价\n41\n询价单\n0\n已发模板\n0\n已报价\n0\n供应商报价\n0\n采购询价列表\n询价搜索\n询价状态\n全部状态\n商品标识\n供应商标识\n查询\n新增采购询价\n询价单号\t状态\t商品\t询价日\t报价数\t最低价\t入口\n\n\n没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选",
+    "rows": [],
+    "inputs": [
+      {
+        "placeholder": "询价单号 / 商品 / 备注",
+        "value": ""
+      },
+      {
+        "placeholder": "",
+        "value": ""
+      },
+      {
+        "placeholder": "输入商品编号或名称",
+        "value": "QA261112-P01"
+      },
+      {
+        "placeholder": "输入供应商编号或名称",
+        "value": ""
+      }
+    ]
+  },
+  {
+    "id": "inquiry-supplier-code-no-match",
+    "url": "http://localhost:8080/purchase/inquiries?supplier=QA261112-S01",
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n财务经营\n系统设置\n采购单据\n采购询价\n开票通知\n\n业务模块\n\n采购询价\n41\n询价单\n0\n已发模板\n0\n已报价\n0\n供应商报价\n0\n采购询价列表\n询价搜索\n询价状态\n全部状态\n商品标识\n供应商标识\n查询\n新增采购询价\n询价单号\t状态\t商品\t询价日\t报价数\t最低价\t入口\n\n\n没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选",
+    "rows": [],
+    "inputs": [
+      {
+        "placeholder": "询价单号 / 商品 / 备注",
+        "value": ""
+      },
+      {
+        "placeholder": "",
+        "value": ""
+      },
+      {
+        "placeholder": "输入商品编号或名称",
+        "value": ""
+      },
+      {
+        "placeholder": "输入供应商编号或名称",
+        "value": "QA261112-S01"
+      }
+    ]
+  },
+  {
+    "id": "invoice-supplier-code-no-match",
+    "url": "http://localhost:8080/purchase/invoice-notices?supplier=QA261112-S01",
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n财务经营\n系统设置\n采购单据\n采购询价\n开票通知\n\n业务模块\n\n开票通知\n41\n开票通知\n0\n已发送\n0\n已收票\n0\n通知金额\nCNY 0.00\n待催收\n0\n开票通知列表\n通知搜索\n通知状态\n全部状态\n供应商标识\n报关单证 ID\n查询\n生成开票通知\n开票通知\t状态\t供应商\t报关单\t金额\t提醒\t入口\n\n\n没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选",
+    "rows": [],
+    "inputs": [
+      {
+        "placeholder": "通知号 / 供应商 / 品名",
+        "value": ""
+      },
+      {
+        "placeholder": "",
+        "value": ""
+      },
+      {
+        "placeholder": "输入供应商编号或名称",
+        "value": "QA261112-S01"
+      },
+      {
+        "placeholder": "输入报关单证编号",
+        "value": ""
+      }
+    ]
+  }
+]

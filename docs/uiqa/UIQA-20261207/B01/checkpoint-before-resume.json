@@ -1,0 +1,44 @@
+{
+  "batch": "B01",
+  "status": "in_progress",
+  "base": "4b81c41d",
+  "old_bundle": "index-CPpW_CHW.js",
+  "current_bundle": "index-D0vraq--.js",
+  "business_writes": 0,
+  "completed_evidence": [
+    "inventory.json",
+    "queries.json",
+    "forms.json",
+    "product-edit-cycle.json",
+    "master-edit-cycles.json",
+    "advanced.json",
+    "list-selects.json",
+    "retained-failures.json",
+    "retained-reverify.json",
+    "table-ends.json",
+    "menu-return.json"
+  ],
+  "pending": [
+    "部署最新镜像并收口Q1207-02/03/06/07",
+    "关联字段A/B及商品选择子弹窗",
+    "图片预览/CSV与PDF打印渲染",
+    "逐项台账判定，B01尚未签收",
+    "B02",
+    "B03"
+  ],
+  "role": "超级管理员（系统设置界面已核实）",
+  "runtime_in_browser": "index-DQpRhLrb.js",
+  "built_not_deployed": "包含出口合同选项AX和报价打印预览的新镜像",
+  "issues": [
+    "Q1207-01已有数据失败提示（11页三档已复验）",
+    "Q1207-02合同空态对比度（已改待最终三档收口）",
+    "Q1207-03报关ID用途说明（已改待最终三档收口）",
+    "Q1207-04页容量URL恢复（11页刷新已复验）",
+    "Q1207-05业务编号筛选（3控件三档已复验）",
+    "Q1207-06出口合同客户/业务员AX（已改19用例通过，待部署UI）",
+    "Q1207-07报价PDF伪文本预览（已改真实打印预览，17用例通过，待部署UI与打印渲染）"
+  ],
+  "space": 8,
+  "page": "p1",
+  "latest_test": "tests-pagination-waits.log 51文件482用例通过，无未处理错误；新增打印测试3条另见quotation-print-tests.log"
+}

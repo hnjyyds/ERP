@@ -1,0 +1,10 @@
+ElementResolutionError: page.click timed out after 3001ms: Selector a[href="/masterdata/products"] matched 1 elements, but none can receive input; <summary> intercepts pointer events
+    at #retryElementAction (file:////[eval1]:20580:27)
+    at runNextTicks (node:internal/process/task_queues:65:5)
+    at listOnTimeout (node:internal/timers:644:9)
+    at process.processTimers (node:internal/timers:618:7)
+    at async #withPage.sessionTimeoutMs.sessionTimeoutMs (file:////[eval1]:20672:29)
+    at async file:////[eval1]:17798:28
+[ego-browser:notice] Ego Lite update is available (current 0.6.4.28). Finish the current browser task, then ask the user before running `ego-browser upgrade`; re-read the ego-browser Skill afterward.
+
+ego's nodejs process exited with code 1.

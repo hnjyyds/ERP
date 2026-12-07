@@ -1,0 +1,249 @@
+[
+  {
+    "id": "product-edit-A",
+    "url": "http://localhost:8080/masterdata/products/2fded9d3-11cd-4bb7-a6b5-b25d9d77dbed",
+    "dialogs": [
+      {
+        "text": "编辑商品\n产品编号\n*\n商品单位\n*\n中文名称\n*\n英文名称\n规格\n型号\n海关编码\n*\n税率\n%\n按百分比填写，例如 13 表示 13%\n退税率\n%\n按百分比填写，例如 13 表示 13%\n状态\n停用\n商品图片\n共 0 张\n添加图片\n\n支持 PNG、JPG，图片需小于 2MB；第一张为主图，点击缩略图可更换。\n\n包装资料\n取消\n保存商品",
+        "values": [
+          {
+            "value": "UIQA-20261117-05-P02",
+            "type": "text",
+            "disabled": false
+          },
+          {
+            "value": "pcs",
+            "type": "text",
+            "disabled": false
+          },
+          {
+            "value": "UIQA分页验收商品02",
+            "type": "text",
+            "disabled": false
+          },
+          {
+            "value": "UIQA Paging Test Product 02",
+            "type": "text",
+            "disabled": false
+          },
+          {
+            "value": "UIQA-SPEC-02",
+            "type": "text",
+            "disabled": false
+          },
+          {
+            "value": "UIQA-M02",
+            "type": "text",
+            "disabled": false
+          },
+          {
+            "value": "0000000000",
+            "type": "text",
+            "disabled": false
+          },
+          {
+            "value": "0.00",
+            "type": "text",
+            "disabled": false
+          },
+          {
+            "value": "0.00",
+            "type": "text",
+            "disabled": false
+          },
+          {
+            "value": "",
+            "type": "search",
+            "disabled": false
+          },
+          {
+            "value": "",
+            "type": "file",
+            "disabled": false
+          },
+          {
+            "value": "UIQA分页测试资料，不用于真实交易。",
+            "type": "textarea",
+            "disabled": false
+          }
+        ]
+      }
+    ],
+    "focus": "<button type=\"button\" aria-label=\"Close\" class=\"ant-modal-close\"><span class=\"ant-modal-close-x\" aria-label=\"关闭\"><span role=\"img\" aria-label=\"close\" class=\"anticon anticon-close ant-modal-close-icon\"><svg fill-rule=\"evenodd\" viewBox=\"64 64 896 896\" focusable=\"false\" data-icon=\"close\" width=\"1em\" hei"
+  },
+  {
+    "id": "product-edit-A-to-new",
+    "url": "http://localhost:8080/masterdata/products",
+    "dialogs": [
+      {
+        "text": "新增商品\n产品编号\n*\n商品单位\n*\n中文名称\n*\n英文名称\n*\n规格\n型号\n海关编码\n*\n税率\n%\n按百分比填写，例如 13 表示 13%\n退税率\n%\n按百分比填写，例如 13 表示 13%\n状态\n启用\n商品图片\n共 0 张\n添加图片\n\n支持 PNG、JPG，图片需小于 2MB；第一张为主图，点击缩略图可更换。\n\n包装资料\n*\n首个配件，可留空后续追加\n配件名称\n单耗\n配件单位\n默认供应商\n采购拆分\n按供应商分单\n取消\n新增商品",
+        "values": [
+          {
+            "value": "",
+            "type": "text",
+            "disabled": false
+          },
+          {
+            "value": "pcs",
+            "type": "text",
+            "disabled": false
+          },
+          {
+            "value": "",
+            "type": "text",
+            "disabled": false
+          },
+          {
+            "value": "",
+            "type": "text",
+            "disabled": false
+          },
+          {
+            "value": "",
+            "type": "text",
+            "disabled": false
+          },
+          {
+            "value": "",
+            "type": "text",
+            "disabled": false
+          },
+          {
+            "value": "",
+            "type": "text",
+            "disabled": false
+          },
+          {
+            "value": "13.00",
+            "type": "text",
+            "disabled": false
+          },
+          {
+            "value": "9.00",
+            "type": "text",
+            "disabled": false
+          },
+          {
+            "value": "",
+            "type": "search",
+            "disabled": false
+          },
+          {
+            "value": "",
+            "type": "file",
+            "disabled": false
+          },
+          {
+            "value": "",
+            "type": "textarea",
+            "disabled": false
+          },
+          {
+            "value": "",
+            "type": "text",
+            "disabled": false
+          },
+          {
+            "value": "1",
+            "type": "number",
+            "disabled": false
+          },
+          {
+            "value": "pcs",
+            "type": "text",
+            "disabled": false
+          },
+          {
+            "value": "",
+            "type": "text",
+            "disabled": false
+          },
+          {
+            "value": "",
+            "type": "search",
+            "disabled": false
+          }
+        ]
+      }
+    ],
+    "focus": "<button type=\"button\" aria-label=\"Close\" class=\"ant-modal-close\"><span class=\"ant-modal-close-x\" aria-label=\"关闭\"><span role=\"img\" aria-label=\"close\" class=\"anticon anticon-close ant-modal-close-icon\"><svg fill-rule=\"evenodd\" viewBox=\"64 64 896 896\" focusable=\"false\" data-icon=\"close\" width=\"1em\" hei"
+  },
+  {
+    "id": "product-edit-B",
+    "url": "http://localhost:8080/masterdata/products/e23bd3ea-b89a-46d1-baa1-620af8d509ae",
+    "dialogs": [
+      {
+        "text": "编辑商品\n产品编号\n*\n商品单位\n*\n中文名称\n*\n英文名称\n规格\n型号\n海关编码\n*\n税率\n%\n按百分比填写，例如 13 表示 13%\n退税率\n%\n按百分比填写，例如 13 表示 13%\n状态\n启用\n商品图片\n共 0 张\n添加图片\n\n支持 PNG、JPG，图片需小于 2MB；第一张为主图，点击缩略图可更换。\n\n包装资料\n取消\n保存商品",
+        "values": [
+          {
+            "value": "UIQA-ACC-01",
+            "type": "text",
+            "disabled": false
+          },
+          {
+            "value": "pcs",
+            "type": "text",
+            "disabled": false
+          },
+          {
+            "value": "验收按钮商品",
+            "type": "text",
+            "disabled": false
+          },
+          {
+            "value": "Acceptance Button Product",
+            "type": "text",
+            "disabled": false
+          },
+          {
+            "value": "",
+            "type": "text",
+            "disabled": false
+          },
+          {
+            "value": "",
+            "type": "text",
+            "disabled": false
+          },
+          {
+            "value": "0000000000",
+            "type": "text",
+            "disabled": false
+          },
+          {
+            "value": "13.00",
+            "type": "text",
+            "disabled": false
+          },
+          {
+            "value": "9.00",
+            "type": "text",
+            "disabled": false
+          },
+          {
+            "value": "",
+            "type": "search",
+            "disabled": false
+          },
+          {
+            "value": "",
+            "type": "file",
+            "disabled": false
+          },
+          {
+            "value": "验收包装",
+            "type": "textarea",
+            "disabled": false
+          }
+        ]
+      }
+    ],
+    "focus": "<button type=\"button\" aria-label=\"Close\" class=\"ant-modal-close\"><span class=\"ant-modal-close-x\" aria-label=\"关闭\"><span role=\"img\" aria-label=\"close\" class=\"anticon anticon-close ant-modal-close-icon\"><svg fill-rule=\"evenodd\" viewBox=\"64 64 896 896\" focusable=\"false\" data-icon=\"close\" width=\"1em\" hei"
+  },
+  {
+    "id": "product-edit-B-closed",
+    "url": "http://localhost:8080/masterdata/products/e23bd3ea-b89a-46d1-baa1-620af8d509ae",
+    "dialogs": [],
+    "focus": "<button type=\"button\" class=\"ant-btn css-xsuzon css-var-root ant-btn-default ant-btn-color-default ant-btn-variant-outlined\"><div style=\"position: absolute; left: 0px; top: 0px;\"><div class=\"ant-wave css-xsuzon wave-motion-appear wave-motion-appear-active wave-motion\" style=\"left: -1px; top: -1px; w"
+  }
+]

@@ -1,0 +1,51 @@
+
+> xinpei-trade-frontend@0.1.0 test
+> vitest run src/app/pages/__tests__/FollowupPage.test.tsx
+
+
+ RUN  v4.1.9 /Users/dev/Documents/新裴贸易/frontend
+
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+ ❯ src/app/pages/__tests__/FollowupPage.test.tsx (13 tests | 1 failed) 8787ms
+     × 取消配置后重开恢复保存的模板，不残留未保存的名称 1590ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/app/pages/__tests__/FollowupPage.test.tsx > FollowupPage > 取消配置后重开恢复保存的模板，不残留未保存的名称
+Error: expect(element).toHaveValue(默认模板)
+
+Expected the element to have value:
+  默认模板
+Received:
+  UIQA-CANCEL-20261207
+ ❯ src/app/pages/__tests__/FollowupPage.test.tsx:277:50
+    275|     await user.click(screen.getByRole('button', { name: 'Close' }))
+    276|     await user.click(screen.getByRole('button', { name: '配置/生成' }))
+    277|     expect(await screen.findByLabelText('模板名称')).toHaveValue('默认模板')
+       |                                                  ^
+    278|   })
+    279|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 12 passed (13)
+   Start at  19:16:51
+   Duration  11.80s (transform 706ms, setup 1.19s, import 861ms, tests 8.79s, environment 804ms)
+

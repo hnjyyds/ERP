@@ -1,0 +1,181 @@
+root
+  container
+    container
+      container "新裴贸易 业务管理系统"
+        text "新裴贸易"
+        text "业务管理系统"
+      button "业务导航" [ref=15249, loc=css:button[aria-label="业务导航"]]
+        svg_root
+        text "导航"
+    container
+      container
+        container
+          paragraph
+            text "业务模块"
+          heading
+            text "客户资料和订单要求"
+        container
+          button "通知" [ref=15250, loc=css:button[aria-label="通知"]]
+            svg_root
+            container "41"
+              text "4"
+              text "1"
+          button "系统设置" [ref=15251, loc=css:button[aria-label="系统设置"]]
+            svg_root
+      container
+        container "客户概览"
+          container
+            text "客户"
+            text "4"
+          container
+            text "启用"
+            text "3"
+          container
+            text "联系人"
+            text "4"
+          container
+            text "有信用资料"
+            text "4"
+        container
+          container
+            container
+              svg_root
+              heading
+                text "客户资料"
+            form
+              container
+                text "搜索"
+                textbox [ref=15252, loc=css:input[placeholder="客户编号 / 中英文名称 / 联系人"]]
+                  text "UIQA-FAIL-20261207"
+              container
+                button "查询客户" [ref=15253, loc=css:button[aria-label="查询客户"]]
+                  svg_root
+                button [ref=15254, loc=role:button[name="新增客户"]]
+                  svg_root
+                  text "新增客户"
+                button "高级筛选" [ref=15255, loc=css:button[aria-label="高级筛选"]]
+                  svg_root
+                button "设置列视图" [ref=15256, loc=css:button[aria-label="设置列视图"]]
+                  svg_root
+          alert
+            image "close-circle"
+              svg_root
+            container
+              text "加载失败"
+              text "当前查询未完成，以下列表与统计仍为上次成功结果，请重试更新。"
+            button [ref=15271, loc=role:button[name="重 试"]]
+              text "重 试"
+          container
+            table
+              table_row
+                table_cell
+            container
+              container [ref=15257]
+                container [ref=15258]
+                  table
+                    table_row
+                      table_cell
+                        text "编号"
+                      table_cell
+                        text "中文名称"
+                      table_cell
+                        text "英文名称"
+                      table_cell
+                        text "国家/地区"
+                      table_cell
+                        text "联系人"
+                      table_cell
+                        text "状态"
+                      table_cell
+                        text "入口"
+                    table_row
+                      table_cell
+                        button [ref=15259, loc=role:button[name="UIQA-ACC-P03"]]
+                          text "UIQA-ACC-P03"
+                      table_cell
+                        text "验收资料P03"
+                      table_cell
+                        text "Acceptance P03"
+                      table_cell
+                        text "中国"
+                      table_cell
+                        text "未维护"
+                      table_cell
+                        text "启用"
+                      table_cell
+                        button [ref=15260]
+                          text "查看详情"
+                    table_row
+                      table_cell
+                        button [ref=15261, loc=role:button[name="UIQA-20261117-05-C01"]]
+                          text "UIQA-20261117-05-C01"
+                      table_cell
+                        text "UIQA全量验收停用客户样本"
+                      table_cell
+                        text "UIQA Inactive P03 Test Record"
+                      table_cell
+                        text "CN"
+                      table_cell
+                        text "UIQA测试联系人"
+                      table_cell
+                        text "停用"
+                      table_cell
+                        button [ref=15262]
+                          text "查看详情"
+                    table_row
+                      table_cell
+                        button [ref=15263, loc=role:button[name="UI261114-C01"]]
+                          text "UI261114-C01"
+                      table_cell
+                        text "演示客户｜海湾家居贸易"
+                      table_cell
+                        text "Demo Bay Home Trading"
+                      table_cell
+                        text "荷兰"
+                      table_cell
+                        text "演示联系人陈女士"
+                      table_cell
+                        text "启用"
+                      table_cell
+                        button [ref=15264]
+                          text "查看详情"
+                    table_row
+                      table_cell
+                        button [ref=15265, loc=role:button[name="QA261112-C01"]]
+                          text "QA261112-C01"
+                      table_cell
+                        text "QA261112 测试客户"
+                      table_cell
+                        text "QA261112 Customer"
+                      table_cell
+                        text "DE"
+                      table_cell
+                        text "QA261112 联系人"
+                      table_cell
+                        text "启用"
+                      table_cell
+                        button [ref=15266]
+                          text "查看详情"
+              unordered_list
+                list_item
+                  text "共 4 条"
+                list_item "上一页"
+                  button [ref=15267]
+                    image "left"
+                      svg_root
+                list_item "1" [ref=15268]
+                  anchor [ref=15269]
+                    text "1"
+                list_item "下一页"
+                  button [ref=15270]
+                    image "right"
+                      svg_root
+            table
+              table_row
+                table_cell
+  svg_root
+  svg_root
+  svg_root
+  svg_root
+  svg_root
+  svg_root

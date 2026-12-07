@@ -1,0 +1,258 @@
+root
+  container
+    container
+      container
+        container "新裴贸易 业务管理系统"
+          text "新裴贸易"
+          text "业务管理系统"
+        button "业务导航" [ref=7242, loc=css:button[aria-label="业务导航"]]
+          svg_root
+          text "导航"
+      container
+        container
+          container
+            paragraph
+              text "业务模块"
+            heading
+              text "客户资料和订单要求"
+          container
+            button "通知" [ref=7243, loc=css:button[aria-label="通知"]]
+              svg_root
+              container "41"
+                text "4"
+                text "1"
+            button "系统设置" [ref=7244, loc=css:button[aria-label="系统设置"]]
+              svg_root
+        container
+          container "客户概览"
+            container
+              text "客户"
+              text "4"
+            container
+              text "启用"
+              text "3"
+            container
+              text "联系人"
+              text "4"
+            container
+              text "有信用资料"
+              text "4"
+          container
+            container
+              container
+                svg_root
+                heading
+                  text "客户资料"
+              form
+                container
+                  text "搜索"
+                  textbox [ref=7245, loc=css:input[placeholder="客户编号 / 中英文名称 / 联系人"]]
+                    text "客户编号 / 中英文名称 / 联系人"
+                container
+                  button "查询客户" [ref=7246, loc=css:button[aria-label="查询客户"]]
+                    svg_root
+                  button [ref=7247]
+                    svg_root
+                    text "新增客户"
+                  button "高级筛选" [ref=7248, loc=css:button[aria-label="高级筛选"]]
+                    svg_root
+                  button "设置列视图" [ref=7249, loc=css:button[aria-label="设置列视图"]]
+                    svg_root
+            container
+              table
+                table_row
+                  table_cell
+              container
+                container [ref=7250]
+                  container [ref=7251]
+                    table
+                      table_row
+                        table_cell
+                          text "编号"
+                        table_cell
+                          text "中文名称"
+                        table_cell
+                          text "英文名称"
+                        table_cell
+                          text "国家/地区"
+                        table_cell
+                          text "联系人"
+                        table_cell
+                          text "状态"
+                        table_cell
+                          text "入口"
+                      table_row
+                        table_cell
+                          button [ref=7252, loc=role:button[name="UIQA-ACC-P03"]]
+                            text "UIQA-ACC-P03"
+                        table_cell
+                          text "验收资料P03"
+                        table_cell
+                          text "Acceptance P03"
+                        table_cell
+                          text "中国"
+                        table_cell
+                          text "未维护"
+                        table_cell
+                          text "启用"
+                        table_cell
+                          button [ref=7256]
+                            text "查看详情"
+                      table_row
+                        table_cell
+                          button [ref=7253, loc=role:button[name="UIQA-20261117-05-C01"]]
+                            text "UIQA-20261117-05-C01"
+                        table_cell
+                          text "UIQA全量验收停用客户样本"
+                        table_cell
+                          text "UIQA Inactive P03 Test Record"
+                        table_cell
+                          text "CN"
+                        table_cell
+                          text "UIQA测试联系人"
+                        table_cell
+                          text "停用"
+                        table_cell
+                          button [ref=7257]
+                            text "查看详情"
+                      table_row
+                        table_cell
+                          button [ref=7254, loc=role:button[name="UI261114-C01"]]
+                            text "UI261114-C01"
+                        table_cell
+                          text "演示客户｜海湾家居贸易"
+                        table_cell
+                          text "Demo Bay Home Trading"
+                        table_cell
+                          text "荷兰"
+                        table_cell
+                          text "演示联系人陈女士"
+                        table_cell
+                          text "启用"
+                        table_cell
+                          button [ref=7258]
+                            text "查看详情"
+                      table_row
+                        table_cell
+                          button [ref=7255, loc=role:button[name="QA261112-C01"]]
+                            text "QA261112-C01"
+                        table_cell
+                          text "QA261112 测试客户"
+                        table_cell
+                          text "QA261112 Customer"
+                        table_cell
+                          text "DE"
+                        table_cell
+                          text "QA261112 联系人"
+                        table_cell
+                          text "启用"
+                        table_cell
+                          button [ref=7259]
+                            text "查看详情"
+                unordered_list
+                  list_item
+                    text "共 4 条"
+                  list_item "上一页"
+                    button [ref=7260]
+                      image "left"
+                        svg_root
+                  list_item "1" [ref=7261]
+                    anchor [ref=7262]
+                      text "1"
+                  list_item "下一页"
+                    button [ref=7263]
+                      image "right"
+                        svg_root
+              table
+                table_row
+                  table_cell
+    dialog "新增客户"
+      button "Close" [ref=7264, loc=css:button[aria-label="Close"]]
+        container "关闭"
+          image "close"
+            svg_root
+      text "新增客户"
+      form [ref=7265]
+        container
+          text "编号"
+          text "*"
+          textbox [ref=7266]
+        container
+          text "中文名称"
+          text "*"
+          textbox [ref=7267]
+        container
+          text "英文名称"
+          text "*"
+          textbox [ref=7268]
+        container
+          text "国家/地区"
+          text "*"
+          textbox [ref=7269]
+        container
+          text "状态"
+          container
+            text "启用"
+            comboboxgrouping [ref=7270]
+            svg_root
+        container
+          text "网站"
+          textbox [ref=7271]
+        container
+          text "地址"
+          textbox [ref=7272]
+        container
+          text "信用资料"
+          container
+            container
+              text "信用等级"
+              container
+                text "A"
+                comboboxgrouping [ref=7273]
+                svg_root
+            container
+              text "授信额度"
+              spinbutton [ref=7274]
+            container
+              text "币种"
+              textbox [ref=7275]
+                text "USD"
+            container
+              text "账期"
+              textbox [ref=7276]
+            container
+              text "风险备注"
+              textbox [ref=7277]
+        container
+          text "首个联系人"
+          container
+            container
+              text "姓名"
+              textbox [ref=7278]
+            container
+              text "职务"
+              textbox [ref=7279]
+            container
+              text "邮箱"
+              textbox [ref=7280]
+            container
+              text "电话"
+              textbox [ref=7281]
+            container
+              container
+                checkbox [ref=7282]
+                table
+                  table_row
+                    table_cell
+              text "主要联系人"
+        container
+          button [ref=7283, loc=role:button[name="取消"]]
+            text "取消"
+          button [ref=7284]
+            text "新增客户"
+  svg_root
+  svg_root
+  svg_root
+  svg_root
+  svg_root
+  svg_root

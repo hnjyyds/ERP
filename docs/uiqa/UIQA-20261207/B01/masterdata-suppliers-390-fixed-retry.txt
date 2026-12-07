@@ -1,0 +1,98 @@
+root
+  container
+    container
+      container "新裴贸易 业务管理系统"
+        text "新裴贸易"
+        text "业务管理系统"
+      button "业务导航" [ref=15217, loc=css:button[aria-label="业务导航"]]
+        svg_root
+        text "导航"
+    container
+      container
+        container
+          paragraph
+            text "业务模块"
+          heading
+            text "供应商资料"
+        container
+          button "通知" [ref=15218, loc=css:button[aria-label="通知"]]
+            svg_root
+            container "41"
+              text "4"
+              text "1"
+          button "系统设置" [ref=15219, loc=css:button[aria-label="系统设置"]]
+            svg_root
+      container
+        container "供应商概览"
+          container
+            text "供应商"
+            text "0"
+          container
+            text "启用"
+            text "0"
+          container
+            text "联系人"
+            text "0"
+          container
+            text "有信用资料"
+            text "0"
+        container
+          container
+            container
+              svg_root
+              heading
+                text "供应商资料"
+            form
+              container
+                text "搜索"
+                textbox [ref=15220, loc=css:input[placeholder="供应商编号 / 中英文名称 / 联系人"]]
+                  text "UIQA-FAIL-20261207"
+              container
+                button "查询供应商" [ref=15221, loc=css:button[aria-label="查询供应商"]]
+                  svg_root
+                button [ref=15222, loc=role:button[name="新增供应商"]]
+                  svg_root
+                  text "新增供应商"
+                button "高级筛选" [ref=15223, loc=css:button[aria-label="高级筛选"]]
+                  svg_root
+                button "设置列视图" [ref=15224, loc=css:button[aria-label="设置列视图"]]
+                  svg_root
+          container
+            table
+              table_row
+                table_cell
+            container [ref=15225]
+              container [ref=15226]
+                table
+                  table_row
+                    table_cell
+                      text "编号"
+                    table_cell
+                      text "中文名称"
+                    table_cell
+                      text "英文名称"
+                    table_cell
+                      text "国家/地区"
+                    table_cell
+                      text "联系人"
+                    table_cell
+                      text "状态"
+                    table_cell
+                      text "入口"
+                  table_row
+                    table_cell
+                      paragraph
+                        text "没有匹配的结果"
+                      paragraph
+                        text "请调整关键词或筛选条件后再试"
+                      button [ref=15238, loc=role:button[name="清空筛选"]]
+                        text "清空筛选"
+            table
+              table_row
+                table_cell
+  svg_root
+  svg_root
+  svg_root
+  svg_root
+  svg_root
+  svg_root

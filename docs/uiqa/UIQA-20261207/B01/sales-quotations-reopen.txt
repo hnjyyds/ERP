@@ -1,0 +1,254 @@
+root
+  container
+    container
+      container
+        container "新裴贸易 业务管理系统"
+          text "新裴贸易"
+          text "业务管理系统"
+        button "业务导航" [ref=8300, loc=css:button[aria-label="业务导航"]]
+          svg_root
+          text "导航"
+      container
+        container
+          container
+            paragraph
+              text "业务模块"
+            heading
+              text "出口报价"
+          container
+            button "通知" [ref=8301, loc=css:button[aria-label="通知"]]
+              svg_root
+              container "41"
+                text "4"
+                text "1"
+            button "系统设置" [ref=8302, loc=css:button[aria-label="系统设置"]]
+              svg_root
+        container
+          container "出口报价概览"
+            container
+              text "报价单"
+              text "1"
+            container
+              text "待审批"
+              text "0"
+            container
+              text "已审批"
+              text "1"
+            container
+              text "报价金额"
+              text "USD 50.00"
+          container
+            container
+              container
+                svg_root
+                heading
+                  text "报价单列表"
+              form
+                container
+                  text "报价搜索"
+                  textbox [ref=8303, loc=css:input[placeholder="单号 / 客户 / 产品 / 条款"]]
+                    text "单号 / 客户 / 产品 / 条款"
+                container
+                  text "审批状态"
+                  container
+                    container "全部状态"
+                      text "全部状态"
+                      comboboxgrouping [ref=8304]
+                    image "down"
+                      svg_root
+                container
+                  text "客户筛选"
+                  container
+                    container
+                      text "从客户资料筛选"
+                      comboboxgrouping [ref=8305]
+                    image "down"
+                      svg_root
+                container
+                  button [ref=8306, loc=role:button[name="查询"]]
+                    svg_root
+                    text "查询"
+                  button [ref=8307]
+                    svg_root
+                    text "新增出口报价"
+            container
+              table
+                table_row
+                  table_cell
+              container
+                container [ref=8308]
+                  container [ref=8309]
+                    table
+                      table_row
+                        table_cell
+                          text "报价单号"
+                        table_cell
+                          text "状态"
+                        table_cell
+                          text "客户"
+                        table_cell
+                          text "贸易条款"
+                        table_cell
+                          text "金额"
+                        table_cell
+                          text "合同"
+                        table_cell
+                          text "入口"
+                      table_row
+                        table_cell
+                          button [ref=8310, loc=role:button[name="QT-A33KVZ"]]
+                            text "QT-A33KVZ"
+                        table_cell
+                          text "已生成合同"
+                        table_cell
+                          text "QA261112 测试客户"
+                        table_cell
+                          text "FOB Ningbo"
+                        table_cell
+                          text "USD 50.00"
+                        table_cell
+                          text "EC-5FW46R"
+                        table_cell
+                          button [ref=8311, loc=role:button[name="查看详情"]]
+                            text "查看详情"
+                unordered_list
+                  list_item
+                    text "共 1 条"
+                  list_item "上一页"
+                    button [ref=8312]
+                      image "left"
+                        svg_root
+                  list_item "1" [ref=8313]
+                    anchor [ref=8314]
+                      text "1"
+                  list_item "下一页"
+                    button [ref=8315]
+                      image "right"
+                        svg_root
+              table
+                table_row
+                  table_cell
+    container [ref=8380]
+      dialog "新增或编辑出口报价"
+        button "Close" [ref=8381, loc=css:button[aria-label="Close"]]
+          container "关闭"
+            image "close"
+              svg_root
+        text "新增或编辑出口报价"
+        form
+          container
+            container
+              text "报价单号"
+              textbox [ref=8382, loc=css:input[placeholder="系统自动生成"]]
+                text "系统自动生成"
+            container
+              text "报价日期"
+              textbox [ref=8383]
+                spinbutton "年" [ref=8384]
+                  text "2026"
+                text "/"
+                spinbutton "月" [ref=8385]
+                  text "12"
+                text "/"
+                spinbutton "日" [ref=8386]
+                  text "07"
+          container
+            container
+              text "选择客户"
+              container
+                container
+                  text "从客户资料选择"
+                  comboboxgrouping [ref=8387]
+                image "down"
+                  svg_root
+            container
+              text "客户标识"
+              textbox [ref=8388]
+                text "选择客户后自动带出"
+          container
+            text "客户名称"
+            textbox [ref=8389]
+              text "选择客户后自动带出"
+          container
+            container
+              text "业务员"
+              textbox [ref=8390]
+            container
+              text "币种"
+              textbox [ref=8391]
+                text "USD"
+          container
+            container
+              text "贸易条款"
+              textbox [ref=8392]
+                text "FOB Ningbo"
+            container
+              text "有效期"
+              textbox [ref=8393]
+                spinbutton "年" [ref=8394]
+                  text "2026"
+                text "/"
+                spinbutton "月" [ref=8395]
+                  text "12"
+                text "/"
+                spinbutton "日" [ref=8396]
+                  text "07"
+          container
+            text "报价描述"
+            textbox [ref=8397]
+          text "报价商品明细"
+          container
+            text "商品"
+            container
+              text "按商品编号或名称搜索"
+              comboboxgrouping "商品" [ref=8398, loc=css:input[aria-label="商品"]]
+              svg_root
+          container
+            text "规格"
+            textbox [ref=8399]
+          container
+            text "型号"
+            textbox [ref=8400]
+          container
+            text "数量"
+            spinbutton [ref=8401]
+              text "1"
+          container
+            text "单位"
+            textbox [ref=8402]
+              text "pcs"
+          container
+            text "销售单价"
+            spinbutton [ref=8403]
+              text "1.00"
+          container
+            text "货运方式"
+            container
+              text "海运"
+              comboboxgrouping [ref=8404]
+              svg_root
+          container
+            text "运费"
+            spinbutton [ref=8405]
+              text "0.00"
+          container
+            text "采购参考供应商"
+            textbox [ref=8406]
+          container
+            text "采购参考价"
+            spinbutton [ref=8407]
+          container
+            text "明细备注"
+            textbox [ref=8408]
+          button [ref=8409, loc=role:button[name="取 消"]]
+            text "取 消"
+          button [ref=8410, loc=role:button[name="保存草稿编辑"]]
+            text "保存草稿编辑"
+          button [ref=8411]
+            text "新增出口报价"
+  svg_root
+  svg_root
+  svg_root
+  svg_root
+  svg_root
+  svg_root

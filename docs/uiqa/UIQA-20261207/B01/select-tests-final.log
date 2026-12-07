@@ -1,0 +1,577 @@
+
+> xinpei-trade-frontend@0.1.0 test
+> vitest run src/shared/ui/__tests__/RemoteSelect.test.tsx src/app/pages/__tests__/PurchaseInquiriesPage.test.tsx src/app/pages/__tests__/PurchaseInvoiceNoticesPage.test.tsx
+
+
+ RUN  v4.1.9 /Users/dev/Documents/新裴贸易/frontend
+
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+ ❯ src/app/pages/__tests__/PurchaseInquiriesPage.test.tsx (10 tests | 2 failed) 5398ms
+     × 翻到空页时回退上一页并清掉 URL 页码 117ms
+     × 列表加载失败显示独立错误态并可重试，重试保留筛选条件 2648ms
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 2 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/app/pages/__tests__/PurchaseInquiriesPage.test.tsx > PurchaseInquiriesPage > 翻到空页时回退上一页并清掉 URL 页码
+TestingLibraryElementError: Unable to find an element with the title: 2.
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<section[39m
+      [33mclass[39m=[32m"purchase-inquiry-page"[39m
+    [36m>[39m
+      [36m<div[39m
+        [33maria-label[39m=[32m"采购询价概览"[39m
+        [33mclass[39m=[32m"summary-strip"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"metric-cell normal is-zero"[39m
+        [36m>[39m
+          [36m<span[39m
+            [33mclass[39m=[32m"metric-label"[39m
+          [36m>[39m
+            [0m询价单[0m
+          [36m</span>[39m
+          [36m<strong[39m
+            [33mclass[39m=[32m"metric-value"[39m
+          [36m>[39m
+            [0m0[0m
+          [36m</strong>[39m
+        [36m</div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"metric-cell normal is-zero"[39m
+        [36m>[39m
+          [36m<span[39m
+            [33mclass[39m=[32m"metric-label"[39m
+          [36m>[39m
+            [0m已发模板[0m
+          [36m</span>[39m
+          [36m<strong[39m
+            [33mclass[39m=[32m"metric-value"[39m
+          [36m>[39m
+            [0m0[0m
+          [36m</strong>[39m
+        [36m</div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"metric-cell normal is-zero"[39m
+        [36m>[39m
+          [36m<span[39m
+            [33mclass[39m=[32m"metric-label"[39m
+          [36m>[39m
+            [0m已报价[0m
+          [36m</span>[39m
+          [36m<strong[39m
+            [33mclass[39m=[32m"metric-value"[39m
+          [36m>[39m
+            [0m0[0m
+          [36m</strong>[39m
+        [36m</div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"metric-cell normal is-zero"[39m
+        [36m>[39m
+          [36m<span[39m
+            [33mclass[39m=[32m"metric-label"[39m
+          [36m>[39m
+            [0m供应商报价[0m
+          [36m</span>[39m
+          [36m<strong[39m
+            [33mclass[39m=[32m"metric-value"[39m
+          [36m>[39m
+            [0m0[0m
+          [36m</strong>[39m
+        [36m</div>[39m
+      [36m</div>[39m
+      [36m<section[39m
+        [33mclass[39m=[32m"business-grid purchase-inquiry-grid"[39m
+      [36m>[39m
+        [36m<section[39m
+          [33mclass[39m=[32m"workspace-panel list-panel product-list-panel"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"panel-heading toolbar-heading"[39m
+          [36m>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"panel-title"[39m
+            [36m>[39m
+              [36m<svg[39m
+                [33maria-hidden[39m=[32m"true"[39m
+                [33mclass[39m=[32m"lucide lucide-search"[39m
+                [33mfill[39m=[32m"none"[39m
+                [33mheight[39m=[32m"18"[39m
+                [33mstroke[39m=[32m"currentColor"[39m
+                [33mstroke-linecap[39m=[32m"round"[39m
+                [33mstroke-linejoin[39m=[32m"round"[39m
+                [33mstroke-width[39m=[32m"2"[39m
+                [33mviewBox[39m=[32m"0 0 24 24"[39m
+                [33mwidth[39m=[32m"18"[39m
+                [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+              [36m>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"m21 21-4.34-4.34"[39m
+                [36m/>[39m
+                [36m<circle[39m
+                  [33mcx[39m=[32m"11"[39m
+                  [33mcy[39m=[32m"11"[39m
+                  [33mr[39m=[32m"8"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+              [36m<h2[39m
+                [33mclass[39m=[32m"ant-typography css-dev-only-do-not-override-xsuzon css-var-root"[39m
+              [36m>[39m
+                [0m采购询价列表[0m
+              [36m</h2>[39m
+            [36m</div>[39m
+            [36m<form[39m
+              [33mclass[39m=[32m"inline-filters"[39m
+            [36m>[39m
+              [36m<label>[39m
+                [0m询价搜索[0m
+                [36m<input[39m
+                  [33mclass[39m=[32m"ant-input css-dev-only-do-not-override-xsuzon ant-input-outlined css-var-root ant-input-css-var"[39m
+                  [33mplaceholder[39m=[32m"询价单号 / 商品 / 备注"[39m
+                  [33mtype[39m=[32m"text"[39m
+                  [33mvalue[39m=[32m""[39m
+                [36m/>[39m
+              [36m</label>[39m
+              [36m<label>[39m
+                [0m询价状态[0m
+                [36m<div[39m
+                  [33mclass[39m=[32m"ant-select ant-select-outlined css-var-root ant-select-css-var css-dev-only-do-not-override-xsuzon ant-select-single ant-select-show-arrow"[39m
+                [36m>[39m
+                  [36m<div[39m
+                    [33mclass[39m=[32m"ant-select-content ant-select-content-has-value"[39m
+                    [33mtitle[39m=[32m"全部状态"[39m
+                  [36m>[39m
+                    [0m全部状态[0m
+                    [36m<input[39m
+                      [33maria-autocomplete[39m=[32m"list"[39m
+                      [33maria-expanded[39m=[32m"false"[39m
+                      [33maria-haspopup[39m=[32m"listbox"[39m
+                      [33mautocomplete[39m=[32m"off"[39m
+                      [33mclass[39m=[32m"ant-select-input"[39m
+                      [33mid[39m=[32m"test-id"[39m
+                      [33mreadonly[39m=[32m""[39m
+                      [33mrole[39m=[32m"combobox"[39m
+                      [33mtype[39m=[32m"search"[39m
+                      [33mvalue[39m=[32m""[39m
+                    [36m/>[39m
+                  [36m</div>[39m
+                  [36m<div[39m
+                    [33mclass[39m=[32m"ant-select-suffix"[39m
+                  [36m>[39m
+                    [36m<span[39m
+                      [33maria-label[39m=[32m"down"[39m
+                      [33mclass[39m=[32m"anticon anticon-down"[39m
+                      [33mrole[39m=[32m"img"[39m
+                    [36m>[39m
+                      [36m<svg[39m
+                        [33maria-hidden[39m=[32m"true"[39m
+                        [33mdata-icon[39m=[32m"down"[39m
+                        [33mfill[39m=[32m"currentColor"[39m
+                        [33mfocusable[39m=[32m"false"[39m
+                        [33mheight[39m=[32m"1em"[39m
+                        [33mviewBox[39m=[32m"64 64 896 896"[39m
+                        [33mwidth[39m=[32m"1em"[39m
+                      [36m>[39m
+                        [36m<path[39m
+                          [33md[39m=[32m"M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"[39m
+                        [36m/>[39m
+                      [36m</svg>[39m
+                    [36m</span>[39m
+                  [36m</div>[39m
+                [36m</div>[39m
+              [36m</label>[39m...
+ ❯ Object.getElementError node_modules/@testing-library/dom/dist/config.js:37:19
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:76:38
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:52:17
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:95:19
+ ❯ src/app/pages/__tests__/PurchaseInquiriesPage.test.tsx:175:34
+    173|     await waitFor(() => expect(listSpy).toHaveBeenCalledTimes(1))
+    174|
+    175|     await userEvent.click(screen.getByTitle('2'))
+       |                                  ^
+    176|
+    177|     await waitFor(() => {
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/2]⎯
+
+ FAIL  src/app/pages/__tests__/PurchaseInquiriesPage.test.tsx > PurchaseInquiriesPage > 列表加载失败显示独立错误态并可重试，重试保留筛选条件
+TestingLibraryElementError: Unable to find an element with the text: PI-001. This could be because the text is broken up by multiple elements. In this case, you can provide a function for your text matcher to make your matcher more flexible.
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<section[39m
+      [33mclass[39m=[32m"purchase-inquiry-page"[39m
+    [36m>[39m
+      [36m<div[39m
+        [33maria-label[39m=[32m"采购询价概览"[39m
+        [33mclass[39m=[32m"summary-strip"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"metric-cell normal"[39m
+        [36m>[39m
+          [36m<span[39m
+            [33mclass[39m=[32m"metric-label"[39m
+          [36m>[39m
+            [0m询价单[0m
+          [36m</span>[39m
+          [36m<strong[39m
+            [33mclass[39m=[32m"metric-value"[39m
+          [36m>[39m
+            [0m120[0m
+          [36m</strong>[39m
+        [36m</div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"metric-cell normal is-zero"[39m
+        [36m>[39m
+          [36m<span[39m
+            [33mclass[39m=[32m"metric-label"[39m
+          [36m>[39m
+            [0m已发模板[0m
+          [36m</span>[39m
+          [36m<strong[39m
+            [33mclass[39m=[32m"metric-value"[39m
+          [36m>[39m
+            [0m0[0m
+          [36m</strong>[39m
+        [36m</div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"metric-cell normal is-zero"[39m
+        [36m>[39m
+          [36m<span[39m
+            [33mclass[39m=[32m"metric-label"[39m
+          [36m>[39m
+            [0m已报价[0m
+          [36m</span>[39m
+          [36m<strong[39m
+            [33mclass[39m=[32m"metric-value"[39m
+          [36m>[39m
+            [0m0[0m
+          [36m</strong>[39m
+        [36m</div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"metric-cell normal is-zero"[39m
+        [36m>[39m
+          [36m<span[39m
+            [33mclass[39m=[32m"metric-label"[39m
+          [36m>[39m
+            [0m供应商报价[0m
+          [36m</span>[39m
+          [36m<strong[39m
+            [33mclass[39m=[32m"metric-value"[39m
+          [36m>[39m
+            [0m0[0m
+          [36m</strong>[39m
+        [36m</div>[39m
+      [36m</div>[39m
+      [36m<section[39m
+        [33mclass[39m=[32m"business-grid purchase-inquiry-grid"[39m
+      [36m>[39m
+        [36m<section[39m
+          [33mclass[39m=[32m"workspace-panel list-panel product-list-panel"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"panel-heading toolbar-heading"[39m
+          [36m>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"panel-title"[39m
+            [36m>[39m
+              [36m<svg[39m
+                [33maria-hidden[39m=[32m"true"[39m
+                [33mclass[39m=[32m"lucide lucide-search"[39m
+                [33mfill[39m=[32m"none"[39m
+                [33mheight[39m=[32m"18"[39m
+                [33mstroke[39m=[32m"currentColor"[39m
+                [33mstroke-linecap[39m=[32m"round"[39m
+                [33mstroke-linejoin[39m=[32m"round"[39m
+                [33mstroke-width[39m=[32m"2"[39m
+                [33mviewBox[39m=[32m"0 0 24 24"[39m
+                [33mwidth[39m=[32m"18"[39m
+                [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+              [36m>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"m21 21-4.34-4.34"[39m
+                [36m/>[39m
+                [36m<circle[39m
+                  [33mcx[39m=[32m"11"[39m
+                  [33mcy[39m=[32m"11"[39m
+                  [33mr[39m=[32m"8"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+              [36m<h2[39m
+                [33mclass[39m=[32m"ant-typography css-dev-only-do-not-override-xsuzon css-var-root"[39m
+              [36m>[39m
+                [0m采购询价列表[0m
+              [36m</h2>[39m
+            [36m</div>[39m
+            [36m<form[39m
+              [33mclass[39m=[32m"inline-filters"[39m
+            [36m>[39m
+              [36m<label>[39m
+                [0m询价搜索[0m
+                [36m<input[39m
+                  [33mclass[39m=[32m"ant-input css-dev-only-do-not-override-xsuzon ant-input-outlined css-var-root ant-input-css-var"[39m
+                  [33mplaceholder[39m=[32m"询价单号 / 商品 / 备注"[39m
+                  [33mtype[39m=[32m"text"[39m
+                  [33mvalue[39m=[32m"PI-9"[39m
+                [36m/>[39m
+              [36m</label>[39m
+              [36m<label>[39m
+                [0m询价状态[0m
+                [36m<div[39m
+                  [33mclass[39m=[32m"ant-select ant-select-outlined css-var-root ant-select-css-var css-dev-only-do-not-override-xsuzon ant-select-single ant-select-show-arrow"[39m
+                [36m>[39m
+                  [36m<div[39m
+                    [33mclass[39m=[32m"ant-select-content ant-select-content-has-value"[39m
+                    [33mtitle[39m=[32m"全部状态"[39m
+                  [36m>[39m
+                    [0m全部状态[0m
+                    [36m<input[39m
+                      [33maria-autocomplete[39m=[32m"list"[39m
+                      [33maria-expanded[39m=[32m"false"[39m
+                      [33maria-haspopup[39m=[32m"listbox"[39m
+                      [33mautocomplete[39m=[32m"off"[39m
+                      [33mclass[39m=[32m"ant-select-input"[39m
+                      [33mid[39m=[32m"test-id"[39m
+                      [33mreadonly[39m=[32m""[39m
+                      [33mrole[39m=[32m"combobox"[39m
+                      [33mtype[39m=[32m"search"[39m
+                      [33mvalue[39m=[32m""[39m
+                    [36m/>[39m
+                  [36m</div>[39m
+                  [36m<div[39m
+                    [33mclass[39m=[32m"ant-select-suffix"[39m
+                  [36m>[39m
+                    [36m<span[39m
+                      [33maria-label[39m=[32m"down"[39m
+                      [33mclass[39m=[32m"anticon anticon-down"[39m
+                      [33mrole[39m=[32m"img"[39m
+                    [36m>[39m
+                      [36m<svg[39m
+                        [33maria-hidden[39m=[32m"true"[39m
+                        [33mdata-icon[39m=[32m"down"[39m
+                        [33mfill[39m=[32m"currentColor"[39m
+                        [33mfocusable[39m=[32m"false"[39m
+                        [33mheight[39m=[32m"1em"[39m
+                        [33mviewBox[39m=[32m"64 64 896 896"[39m
+                        [33mwidth[39m=[32m"1em"[39m
+                      [36m>[39m
+                        [36m<path[39m
+                          [33md[39m=[32m"M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"[39m
+                        [36m/>[39m
+                      [36m</svg>[39m
+                    [36m</span>[39m
+                  [36m</div>[39m
+                [36m</div>[39m
+              [36m</label>[39m
+ ...
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<section[39m
+      [33mclass[39m=[32m"purchase-inquiry-page"[39m
+    [36m>[39m
+      [36m<div[39m
+        [33maria-label[39m=[32m"采购询价概览"[39m
+        [33mclass[39m=[32m"summary-strip"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"metric-cell normal"[39m
+        [36m>[39m
+          [36m<span[39m
+            [33mclass[39m=[32m"metric-label"[39m
+          [36m>[39m
+            [0m询价单[0m
+          [36m</span>[39m
+          [36m<strong[39m
+            [33mclass[39m=[32m"metric-value"[39m
+          [36m>[39m
+            [0m120[0m
+          [36m</strong>[39m
+        [36m</div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"metric-cell normal is-zero"[39m
+        [36m>[39m
+          [36m<span[39m
+            [33mclass[39m=[32m"metric-label"[39m
+          [36m>[39m
+            [0m已发模板[0m
+          [36m</span>[39m
+          [36m<strong[39m
+            [33mclass[39m=[32m"metric-value"[39m
+          [36m>[39m
+            [0m0[0m
+          [36m</strong>[39m
+        [36m</div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"metric-cell normal is-zero"[39m
+        [36m>[39m
+          [36m<span[39m
+            [33mclass[39m=[32m"metric-label"[39m
+          [36m>[39m
+            [0m已报价[0m
+          [36m</span>[39m
+          [36m<strong[39m
+            [33mclass[39m=[32m"metric-value"[39m
+          [36m>[39m
+            [0m0[0m
+          [36m</strong>[39m
+        [36m</div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"metric-cell normal is-zero"[39m
+        [36m>[39m
+          [36m<span[39m
+            [33mclass[39m=[32m"metric-label"[39m
+          [36m>[39m
+            [0m供应商报价[0m
+          [36m</span>[39m
+          [36m<strong[39m
+            [33mclass[39m=[32m"metric-value"[39m
+          [36m>[39m
+            [0m0[0m
+          [36m</strong>[39m
+        [36m</div>[39m
+      [36m</div>[39m
+      [36m<section[39m
+        [33mclass[39m=[32m"business-grid purchase-inquiry-grid"[39m
+      [36m>[39m
+        [36m<section[39m
+          [33mclass[39m=[32m"workspace-panel list-panel product-list-panel"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"panel-heading toolbar-heading"[39m
+          [36m>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"panel-title"[39m
+            [36m>[39m
+              [36m<svg[39m
+                [33maria-hidden[39m=[32m"true"[39m
+                [33mclass[39m=[32m"lucide lucide-search"[39m
+                [33mfill[39m=[32m"none"[39m
+                [33mheight[39m=[32m"18"[39m
+                [33mstroke[39m=[32m"currentColor"[39m
+                [33mstroke-linecap[39m=[32m"round"[39m
+                [33mstroke-linejoin[39m=[32m"round"[39m
+                [33mstroke-width[39m=[32m"2"[39m
+                [33mviewBox[39m=[32m"0 0 24 24"[39m
+                [33mwidth[39m=[32m"18"[39m
+                [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+              [36m>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"m21 21-4.34-4.34"[39m
+                [36m/>[39m
+                [36m<circle[39m
+                  [33mcx[39m=[32m"11"[39m
+                  [33mcy[39m=[32m"11"[39m
+                  [33mr[39m=[32m"8"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+              [36m<h2[39m
+                [33mclass[39m=[32m"ant-typography css-dev-only-do-not-override-xsuzon css-var-root"[39m
+              [36m>[39m
+                [0m采购询价列表[0m
+              [36m</h2>[39m
+            [36m</div>[39m
+            [36m<form[39m
+              [33mclass[39m=[32m"inline-filters"[39m
+            [36m>[39m
+              [36m<label>[39m
+                [0m询价搜索[0m
+                [36m<input[39m
+                  [33mclass[39m=[32m"ant-input css-dev-only-do-not-override-xsuzon ant-input-outlined css-var-root ant-input-css-var"[39m
+                  [33mplaceholder[39m=[32m"询价单号 / 商品 / 备注"[39m
+                  [33mtype[39m=[32m"text"[39m
+                  [33mvalue[39m=[32m"PI-9"[39m
+                [36m/>[39m
+              [36m</label>[39m
+              [36m<label>[39m
+                [0m询价状态[0m
+                [36m<div[39m
+                  [33mclass[39m=[32m"ant-select ant-select-outlined css-var-root ant-select-css-var css-dev-only-do-not-override-xsuzon ant-select-single ant-select-show-arrow"[39m
+                [36m>[39m
+                  [36m<div[39m
+                    [33mclass[39m=[32m"ant-select-content ant-select-content-has-value"[39m
+                    [33mtitle[39m=[32m"全部状态"[39m
+                  [36m>[39m
+                    [0m全部状态[0m
+                    [36m<input[39m
+                      [33maria-autocomplete[39m=[32m"list"[39m
+                      [33maria-expanded[39m=[32m"false"[39m
+                      [33maria-haspopup[39m=[32m"listbox"[39m
+                      [33mautocomplete[39m=[32m"off"[39m
+                      [33mclass[39m=[32m"ant-select-input"[39m
+                      [33mid[39m=[32m"test-id"[39m
+                      [33mreadonly[39m=[32m""[39m
+                      [33mrole[39m=[32m"combobox"[39m
+                      [33mtype[39m=[32m"search"[39m
+                      [33mvalue[39m=[32m""[39m
+                    [36m/>[39m
+                  [36m</div>[39m
+                  [36m<div[39m
+                    [33mclass[39m=[32m"ant-select-suffix"[39m
+                  [36m>[39m
+                    [36m<span[39m
+                      [33maria-label[39m=[32m"down"[39m
+                      [33mclass[39m=[32m"anticon anticon-down"[39m
+                      [33mrole[39m=[32m"img"[39m
+                    [36m>[39m
+                      [36m<svg[39m
+                        [33maria-hidden[39m=[32m"true"[39m
+                        [33mdata-icon[39m=[32m"down"[39m
+                        [33mfill[39m=[32m"currentColor"[39m
+                        [33mfocusable[39m=[32m"false"[39m
+                        [33mheight[39m=[32m"1em"[39m
+                        [33mviewBox[39m=[32m"64 64 896 896"[39m
+                        [33mwidth[39m=[32m"1em"[39m
+                      [36m>[39m
+                        [36m<path[39m
+                          [33md[39m=[32m"M884 256h-75c-5.1 0-9.9 2.5-12.9 6.6L512 654.2 227.9 262.6c-3-4.1-7.8-6.6-12.9-6.6h-75c-6.5 0-10.3 7.4-6.5 12.7l352.6 486.1c12.8 17.6 39 17.6 51.7 0l352.6-486.1c3.9-5.3.1-12.7-6.4-12.7z"[39m
+                        [36m/>[39m
+                      [36m</svg>[39m
+                    [36m</span>[39m
+                  [36m</div>[39m
+                [36m</div>[39m
+              [36m</label>[39m
+ ...
+ ❯ waitForWrapper node_modules/@testing-library/dom/dist/wait-for.js:163:27
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:86:33
+ ❯ src/app/pages/__tests__/PurchaseInquiriesPage.test.tsx:210:25
+    208|       expect.objectContaining({ q: 'PI-9', offset: 0 }),
+    209|     )
+    210|     expect(await screen.findByText('PI-001')).toBeTruthy()
+       |                         ^
+    211|     expect(screen.getByLabelText('询价搜索')).toHaveValue('PI-9')
+    212|   })
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/2]⎯
+
+
+ Test Files  1 failed | 2 passed (3)
+      Tests  2 failed | 25 passed (27)
+   Start at  15:47:43
+   Duration  11.30s (transform 1.04s, setup 5.51s, import 1.36s, tests 14.08s, environment 2.82s)
+

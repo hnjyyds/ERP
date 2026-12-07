@@ -1,0 +1,106 @@
+root
+  container
+    container
+      container "新裴贸易 业务管理系统"
+        text "新裴贸易"
+        text "业务管理系统"
+      button "业务导航" [ref=15456, loc=css:button[aria-label="业务导航"]]
+        svg_root
+        text "导航"
+    container
+      container
+        paragraph
+          text "业务模块"
+        heading
+          text "采购询价"
+        button "通知" [ref=15457, loc=css:button[aria-label="通知"]]
+          svg_root
+          container "41"
+            text "4"
+            text "1"
+        button "系统设置" [ref=15458, loc=css:button[aria-label="系统设置"]]
+          svg_root
+      container
+        container "采购询价概览"
+          text "询价单"
+          text "0"
+          text "已发模板"
+          text "0"
+          container
+            text "已报价"
+            text "0"
+          container
+            text "供应商报价"
+            text "0"
+        container
+          container
+            container
+              svg_root
+              heading
+                text "采购询价列表"
+            form
+              container
+                text "询价搜索"
+                textbox [ref=15459, loc=css:input[placeholder="询价单号 / 商品 / 备注"]]
+                  text "UIQA-FAIL-20261207"
+              container
+                text "询价状态"
+                container
+                  container "全部状态"
+                    text "全部状态"
+                    comboboxgrouping [ref=15460]
+                  image "down"
+                    svg_root
+              container
+                text "商品标识"
+                textbox [ref=15461, loc=css:input[placeholder="输入商品编号或名称"]]
+                  text "输入商品编号或名称"
+              container
+                text "供应商标识"
+                textbox [ref=15462, loc=css:input[placeholder="输入供应商编号或名称"]]
+                  text "输入供应商编号或名称"
+              container
+                button [ref=15463, loc=role:button[name="查询"]]
+                  svg_root
+                  text "查询"
+                button [ref=15464, loc=role:button[name="新增采购询价"]]
+                  svg_root
+                  text "新增采购询价"
+          container
+            table
+              table_row
+                table_cell
+            container [ref=15465]
+              table
+                table_row
+                  table_cell
+                    text "询价单号"
+                  table_cell
+                    text "状态"
+                  table_cell
+                    text "商品"
+                  table_cell
+                    text "询价日"
+                  table_cell
+                    text "报价数"
+                  table_cell
+                    text "最低价"
+                  table_cell
+                    text "入口"
+                table_row
+                  table_cell
+                    paragraph
+                      text "没有匹配的结果"
+                    paragraph
+                      text "请调整关键词或筛选条件后再试"
+                    button [ref=15474, loc=role:button[name="清空筛选"]]
+                      text "清空筛选"
+            table
+              table_row
+                table_cell
+  svg_root
+  svg_root
+  svg_root
+  svg_root
+  svg_root
+  svg_root

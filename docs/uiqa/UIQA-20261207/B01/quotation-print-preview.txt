@@ -1,0 +1,67 @@
+root
+  container
+    button [ref=1, loc=role:button[name="打印 / 另存为 PDF"]]
+      text "打印 / 另存为 PDF"
+    paragraph
+      text "确认内容后打开浏览器打印窗口，可选择另存为 PDF。"
+  container
+    heading
+      text "出口报价单"
+    paragraph
+      text "QT-A33KVZ"
+    unordered_list
+      container
+        list_item
+          text "客户"
+        list_item
+          text "QA261112 测试客户"
+      container
+        list_item
+          text "报价日期"
+        list_item
+          text "2026-11-12"
+      container
+        list_item
+          text "贸易条款"
+        list_item
+          text "FOB Ningbo"
+      container
+        list_item
+          text "有效期"
+        list_item
+          text "-"
+      container
+        list_item
+          text "币种"
+        list_item
+          text "USD"
+    table
+      table_row
+        table_cell
+          text "商品"
+        table_cell
+          text "数量"
+        table_cell
+          text "单位"
+        table_cell
+          text "销售单价"
+        table_cell
+          text "运费"
+        table_cell
+          text "金额"
+      table_row
+        table_cell
+          text "QA261112 验收测试围巾"
+          text "QA261112-P01"
+        table_cell
+          text "5"
+        table_cell
+          text "pcs"
+        table_cell
+          text "USD 10"
+        table_cell
+          text "USD 0.00"
+        table_cell
+          text "USD 50.00"
+    paragraph
+      text "报价总金额 USD 50.00"

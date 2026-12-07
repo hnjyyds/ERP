@@ -1,0 +1,981 @@
+[
+  {
+    "id": "suppliers-edit-0",
+    "url": "http://localhost:8080/masterdata/suppliers/3a96df3a-848e-41be-b08a-6460a458024d",
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n商品资料\n供应商资料\n客户资料\n合作伙伴\n单证资料\n订单流程\nQC / 跟单\n仓库\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n供应商资料\n41\n供应商\n3\n启用\n2\n联系人\n4\n有信用资料\n3\n供应商资料\n返回列表\n新增联系人\n编辑资料\n停用\nU\nUIQA-20261117-05-S01\nUIQA全量验收停用供应商样本\n\nUIQA Inactive Supplier Test Record\n\n停用\n国家/地区\nCN\n地址\nUIQA测试资料，非真实地址\n网站\n未维护\n信用等级\nA\n授信额度\n0.00 USD\n账期\n未维护\n风险备注\n无\n负责人\n系统管理员\n联系人\nUIQA测试联系人\n未填写职务\n\nuiqa-supplier@example.invalid\n\n未填写电话\n\n主要联系人\n编 辑\n删 除\nUIQA-20261117-05-S01 联系人二\nUIQA S01 职务已更新\n\nuiqa-s01-02@example.invalid\n\n00000000002\n\n编 辑\n删 除\n业务记录\n来源\t编号\t摘要\t金额\t时间\n\n\n暂无数据\n\n编辑供应商\n编号\n中文名称\n*\n英文名称\n*\n国家/地区\n*\n状态\n停用\n网站\n地址\n信用资料\n信用等级\nA\n授信额度\n币种\n账期\n风险备注\n取消\n保存供应商",
+    "forms": [
+      {
+        "text": "编辑供应商\n编号\n中文名称\n*\n英文名称\n*\n国家/地区\n*\n状态\n停用\n网站\n地址\n信用资料\n信用等级\nA\n授信额度\n币种\n账期\n风险备注\n取消\n保存供应商",
+        "values": [
+          {
+            "value": "UIQA-20261117-05-S01",
+            "type": "text",
+            "disabled": true
+          },
+          {
+            "value": "UIQA全量验收停用供应商样本",
+            "type": "text",
+            "disabled": false
+          },
+          {
+            "value": "UIQA Inactive Supplier Test Record",
+            "type": "text",
+            "disabled": false
+          },
+          {
+            "value": "CN",
+            "type": "text",
+            "disabled": false
+          },
+          {
+            "value": "",
+            "type": "search",
+            "disabled": false
+          },
+          {
+            "value": "",
+            "type": "text",
+            "disabled": false
+          },
+          {
+            "value": "UIQA测试资料，非真实地址",
+            "type": "text",
+            "disabled": false
+          },
+          {
+            "value": "",
+            "type": "search",
+            "disabled": false
+          },
+          {
+            "value": "0.00",
+            "type": "number",
+            "disabled": false
+          },
+          {
+            "value": "USD",
+            "type": "text",
+            "disabled": false
+          },
+          {
+            "value": "",
+            "type": "text",
+            "disabled": false
+          },
+          {
+            "value": "",
+            "type": "textarea",
+            "disabled": false
+          }
+        ]
+      }
+    ],
+    "focus": "<button type=\"button\" aria-label=\"Close\" class=\"ant-modal-close\"><span class=\"ant-modal-close-x\" aria-label=\"关闭\"><span role=\"img\" aria-label=\"close\" class=\"anticon anticon-close ant-modal-close-icon\"><svg fill-rule=\"evenodd\" viewBox=\"64 64 896 896\" focusable=\"false\" data-icon=\"close\" width=\"1em\" hei"
+  },
+  {
+    "id": "suppliers-edit-to-new",
+    "url": "http://localhost:8080/masterdata/suppliers",
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n商品资料\n供应商资料\n客户资料\n合作伙伴\n单证资料\n订单流程\nQC / 跟单\n仓库\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n供应商资料\n41\n供应商\n3\n启用\n2\n联系人\n4\n有信用资料\n3\n供应商资料\n搜索\n新增供应商\n编号\t中文名称\t英文名称\t国家/地区\t联系人\t状态\t入口\nUIQA-20261117-05-S01\tUIQA全量验收停用供应商样本\tUIQA Inactive Supplier Test Record\tCN\tUIQA测试联系人\t停用\t\n查看详情\n\nUI261114-S01\t演示供应商｜江南织造\tDemo Jiangnan Textile\t中国\t演示联系人李先生\t启用\t\n查看详情\n\nQA261112-S01\tQA261112 测试供应商\tQA261112 Supplier\tCN\tQA261112 联系人\t启用\t\n查看详情\n共 3 条\n1\n50 条/页\n新增供应商\n编号\n*\n中文名称\n*\n英文名称\n*\n国家/地区\n*\n状态\n启用\n网站\n地址\n信用资料\n信用等级\nA\n授信额度\n币种\n账期\n风险备注\n首个联系人\n姓名\n职务\n邮箱\n电话\n主要联系人\n取消\n新增供应商",
+    "forms": [
+      {
+        "text": "新增供应商\n编号\n*\n中文名称\n*\n英文名称\n*\n国家/地区\n*\n状态\n启用\n网站\n地址\n信用资料\n信用等级\nA\n授信额度\n币种\n账期\n风险备注\n首个联系人\n姓名\n职务\n邮箱\n电话\n主要联系人\n取消\n新增供应商",
+        "values": [
+          {
+            "value": "",
+            "type": "text",
+            "disabled": false
+          },
+          {
+            "value": "",
+            "type": "text",
+            "disabled": false
+          },
+          {
+            "value": "",
+            "type": "text",
+            "disabled": false
+          },
+          {
+            "value": "",
+            "type": "text",
+            "disabled": false
+          },
+          {
+            "value": "",
+            "type": "search",
+            "disabled": false
+          },
+          {
+            "value": "",
+            "type": "text",
+            "disabled": false
+          },
+          {
+            "value": "",
+            "type": "text",
+            "disabled": false
+          },
+          {
+            "value": "",
+            "type": "search",
+            "disabled": false
+          },
+          {
+            "value": "",
+            "type": "number",
+            "disabled": false
+          },
+          {
+            "value": "USD",
+            "type": "text",
+            "disabled": false
+          },
+          {
+            "value": "",
+            "type": "text",
+            "disabled": false
+          },
+          {
+            "value": "",
+            "type": "textarea",
+            "disabled": false
+          },
+          {
+            "value": "",
+            "type": "text",
+            "disabled": false
+          },
+          {
+            "value": "",
+            "type": "text",
+            "disabled": false
+          },
+          {
+            "value": "",
+            "type": "text",
+            "disabled": false
+          },
+          {
+            "value": "",
+            "type": "text",
+            "disabled": false
+          },
+          {
+            "value": "on",
+            "type": "checkbox",
+            "disabled": false
+          }
+        ]
+      }
+    ],
+    "focus": "<div role=\"dialog\" aria-labelledby=\"_r_8_\" aria-modal=\"true\" class=\"ant-modal css-xsuzon\" tabindex=\"-1\" style=\"width: 1040px; transform-origin: 1060px 239.219px;\"><div class=\"ant-modal-container\"><button type=\"button\" aria-label=\"Close\" class=\"ant-modal-close\"><span class=\"ant-modal-close-x\" aria-la"
+  },
+  {
+    "id": "suppliers-edit-1",
+    "url": "http://localhost:8080/masterdata/suppliers/c9318639-55ac-431e-ab5b-01c53bbfb087",
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n商品资料\n供应商资料\n客户资料\n合作伙伴\n单证资料\n订单流程\nQC / 跟单\n仓库\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n供应商资料\n41\n供应商\n3\n启用\n2\n联系人\n4\n有信用资料\n3\n供应商资料\n返回列表\n新增联系人\n编辑资料\n停用\n演\nUI261114-S01\n演示供应商｜江南织造\n\nDemo Jiangnan Textile\n\n启用\n国家/地区\n中国\n地址\n演示地址：浙江省杭州市样品路88号\n网站\nhttps://supplier.example.com\n信用等级\nA\n授信额度\n0.00 RMB\n账期\n验收后30天\n风险备注\n前端演示资料，不用于真实采购。\n负责人\n系统管理员\n联系人\n演示联系人李先生\n业务经理\n\nsales@example.com\n\n000-00000001\n\n主要联系人\n编 辑\n删 除\n业务记录\n来源\t编号\t摘要\t金额\t时间\n\n\n暂无数据\n\n编辑供应商\n编号\n中文名称\n*\n英文名称\n*\n国家/地区\n*\n状态\n启用\n网站\n地址\n信用资料\n信用等级\nA\n授信额度\n币种\n账期\n风险备注\n取消\n保存供应商",
+    "forms": [
+      {
+        "text": "编辑供应商\n编号\n中文名称\n*\n英文名称\n*\n国家/地区\n*\n状态\n启用\n网站\n地址\n信用资料\n信用等级\nA\n授信额度\n币种\n账期\n风险备注\n取消\n保存供应商",
+        "values": [
+          {
+            "value": "UI261114-S01",
+            "type": "text",
+            "disabled": true
+          },
+          {
+            "value": "演示供应商｜江南织造",
+            "type": "text",
+            "disabled": false
+          },
+          {
+            "value": "Demo Jiangnan Textile",
+            "type": "text",
+            "disabled": false
+          },
+          {
+            "value": "中国",
+            "type": "text",
+            "disabled": false
+          },
+          {
+            "value": "",
+            "type": "search",
+            "disabled": false
+          },
+          {
+            "value": "https://supplier.example.com",
+            "type": "text",
+            "disabled": false
+          },
+          {
+            "value": "演示地址：浙江省杭州市样品路88号",
+            "type": "text",
+            "disabled": false
+          },
+          {
+            "value": "",
+            "type": "search",
+            "disabled": false
+          },
+          {
+            "value": "0.00",
+            "type": "number",
+            "disabled": false
+          },
+          {
+            "value": "RMB",
+            "type": "text",
+            "disabled": false
+          },
+          {
+            "value": "验收后30天",
+            "type": "text",
+            "disabled": false
+          },
+          {
+            "value": "前端演示资料，不用于真实采购。",
+            "type": "textarea",
+            "disabled": false
+          }
+        ]
+      }
+    ],
+    "focus": "<button type=\"button\" aria-label=\"Close\" class=\"ant-modal-close\"><span class=\"ant-modal-close-x\" aria-label=\"关闭\"><span role=\"img\" aria-label=\"close\" class=\"anticon anticon-close ant-modal-close-icon\"><svg fill-rule=\"evenodd\" viewBox=\"64 64 896 896\" focusable=\"false\" data-icon=\"close\" width=\"1em\" hei"
+  },
+  {
+    "id": "suppliers-edit-closed",
+    "url": "http://localhost:8080/masterdata/suppliers/c9318639-55ac-431e-ab5b-01c53bbfb087",
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n商品资料\n供应商资料\n客户资料\n合作伙伴\n单证资料\n订单流程\nQC / 跟单\n仓库\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n供应商资料\n41\n供应商\n3\n启用\n2\n联系人\n4\n有信用资料\n3\n供应商资料\n返回列表\n新增联系人\n编辑资料\n停用\n演\nUI261114-S01\n演示供应商｜江南织造\n\nDemo Jiangnan Textile\n\n启用\n国家/地区\n中国\n地址\n演示地址：浙江省杭州市样品路88号\n网站\nhttps://supplier.example.com\n信用等级\nA\n授信额度\n0.00 RMB\n账期\n验收后30天\n风险备注\n前端演示资料，不用于真实采购。\n负责人\n系统管理员\n联系人\n演示联系人李先生\n业务经理\n\nsales@example.com\n\n000-00000001\n\n主要联系人\n编 辑\n删 除\n业务记录\n来源\t编号\t摘要\t金额\t时间\n\n\n暂无数据",
+    "forms": [],
+    "focus": "<button type=\"button\" class=\"ant-btn css-xsuzon css-var-root ant-btn-default ant-btn-color-default ant-btn-variant-outlined\"><div style=\"position: absolute; left: 0px; top: 0px;\"><div class=\"ant-wave css-xsuzon wave-motion-appear wave-motion-appear-active wave-motion\" style=\"left: -1px; top: -1px; w"
+  },
+  {
+    "id": "customers-edit-0",
+    "url": "http://localhost:8080/masterdata/customers/e6fc7060-51ad-49f8-acdc-98446e555ada",
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n商品资料\n供应商资料\n客户资料\n合作伙伴\n单证资料\n订单流程\nQC / 跟单\n仓库\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n客户资料和订单要求\n41\n客户\n4\n启用\n3\n联系人\n4\n有信用资料\n4\n客户资料\n返回列表\n新增联系人\n编辑资料\n停用\n验\nUIQA-ACC-P03\n验收资料P03\n\nAcceptance P03\n\n启用\n国家/地区\n中国\n地址\n未维护\n网站\n未维护\n信用等级\nA\n授信额度\n0.00 USD\n账期\n未维护\n风险备注\n无\n负责人\n系统管理员\n联系人\n暂无联系人\n业务记录\n来源\t编号\t摘要\t金额\t时间\n\n\n暂无数据\n\n编辑客户\n编号\n中文名称\n*\n英文名称\n*\n国家/地区\n*\n状态\n启用\n网站\n地址\n信用资料\n信用等级\nA\n授信额度\n币种\n账期\n风险备注\n取消\n保存客户",
+    "forms": [
+      {
+        "text": "编辑客户\n编号\n中文名称\n*\n英文名称\n*\n国家/地区\n*\n状态\n启用\n网站\n地址\n信用资料\n信用等级\nA\n授信额度\n币种\n账期\n风险备注\n取消\n保存客户",
+        "values": [
+          {
+            "value": "UIQA-ACC-P03",
+            "type": "text",
+            "disabled": true
+          },
+          {
+            "value": "验收资料P03",
+            "type": "text",
+            "disabled": false
+          },
+          {
+            "value": "Acceptance P03",
+            "type": "text",
+            "disabled": false
+          },
+          {
+            "value": "中国",
+            "type": "text",
+            "disabled": false
+          },
+          {
+            "value": "",
+            "type": "search",
+            "disabled": false
+          },
+          {
+            "value": "",
+            "type": "text",
+            "disabled": false
+          },
+          {
+            "value": "",
+            "type": "text",
+            "disabled": false
+          },
+          {
+            "value": "",
+            "type": "search",
+            "disabled": false
+          },
+          {
+            "value": "0.00",
+            "type": "number",
+            "disabled": false
+          },
+          {
+            "value": "USD",
+            "type": "text",
+            "disabled": false
+          },
+          {
+            "value": "",
+            "type": "text",
+            "disabled": false
+          },
+          {
+            "value": "",
+            "type": "textarea",
+            "disabled": false
+          }
+        ]
+      }
+    ],
+    "focus": "<button type=\"button\" aria-label=\"Close\" class=\"ant-modal-close\"><span class=\"ant-modal-close-x\" aria-label=\"关闭\"><span role=\"img\" aria-label=\"close\" class=\"anticon anticon-close ant-modal-close-icon\"><svg fill-rule=\"evenodd\" viewBox=\"64 64 896 896\" focusable=\"false\" data-icon=\"close\" width=\"1em\" hei"
+  },
+  {
+    "id": "customers-edit-to-new",
+    "url": "http://localhost:8080/masterdata/customers",
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n商品资料\n供应商资料\n客户资料\n合作伙伴\n单证资料\n订单流程\nQC / 跟单\n仓库\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n客户资料和订单要求\n41\n客户\n4\n启用\n3\n联系人\n4\n有信用资料\n4\n客户资料\n搜索\n新增客户\n编号\t中文名称\t英文名称\t国家/地区\t联系人\t状态\t入口\nUIQA-ACC-P03\t验收资料P03\tAcceptance P03\t中国\t未维护\t启用\t\n查看详情\n\nUIQA-20261117-05-C01\tUIQA全量验收停用客户样本\tUIQA Inactive P03 Test Record\tCN\tUIQA测试联系人\t停用\t\n查看详情\n\nUI261114-C01\t演示客户｜海湾家居贸易\tDemo Bay Home Trading\t荷兰\t演示联系人陈女士\t启用\t\n查看详情\n\nQA261112-C01\tQA261112 测试客户\tQA261112 Customer\tDE\tQA261112 联系人\t启用\t\n查看详情\n共 4 条\n1\n50 条/页\n新增客户\n编号\n*\n中文名称\n*\n英文名称\n*\n国家/地区\n*\n状态\n启用\n网站\n地址\n信用资料\n信用等级\nA\n授信额度\n币种\n账期\n风险备注\n首个联系人\n姓名\n职务\n邮箱\n电话\n主要联系人\n取消\n新增客户",
+    "forms": [
+      {
+        "text": "新增客户\n编号\n*\n中文名称\n*\n英文名称\n*\n国家/地区\n*\n状态\n启用\n网站\n地址\n信用资料\n信用等级\nA\n授信额度\n币种\n账期\n风险备注\n首个联系人\n姓名\n职务\n邮箱\n电话\n主要联系人\n取消\n新增客户",
+        "values": [
+          {
+            "value": "",
+            "type": "text",
+            "disabled": false
+          },
+          {
+            "value": "",
+            "type": "text",
+            "disabled": false
+          },
+          {
+            "value": "",
+            "type": "text",
+            "disabled": false
+          },
+          {
+            "value": "",
+            "type": "text",
+            "disabled": false
+          },
+          {
+            "value": "",
+            "type": "search",
+            "disabled": false
+          },
+          {
+            "value": "",
+            "type": "text",
+            "disabled": false
+          },
+          {
+            "value": "",
+            "type": "text",
+            "disabled": false
+          },
+          {
+            "value": "",
+            "type": "search",
+            "disabled": false
+          },
+          {
+            "value": "",
+            "type": "number",
+            "disabled": false
+          },
+          {
+            "value": "USD",
+            "type": "text",
+            "disabled": false
+          },
+          {
+            "value": "",
+            "type": "text",
+            "disabled": false
+          },
+          {
+            "value": "",
+            "type": "textarea",
+            "disabled": false
+          },
+          {
+            "value": "",
+            "type": "text",
+            "disabled": false
+          },
+          {
+            "value": "",
+            "type": "text",
+            "disabled": false
+          },
+          {
+            "value": "",
+            "type": "text",
+            "disabled": false
+          },
+          {
+            "value": "",
+            "type": "text",
+            "disabled": false
+          },
+          {
+            "value": "on",
+            "type": "checkbox",
+            "disabled": false
+          }
+        ]
+      }
+    ],
+    "focus": "<div role=\"dialog\" aria-labelledby=\"_r_8_\" aria-modal=\"true\" class=\"ant-modal css-xsuzon\" tabindex=\"-1\" style=\"width: 1040px; transform-origin: 1067px 239.219px;\"><div class=\"ant-modal-container\"><button type=\"button\" aria-label=\"Close\" class=\"ant-modal-close\"><span class=\"ant-modal-close-x\" aria-la"
+  },
+  {
+    "id": "customers-edit-1",
+    "url": "http://localhost:8080/masterdata/customers/451c5b86-de27-4970-8219-5bdd0573e126",
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n商品资料\n供应商资料\n客户资料\n合作伙伴\n单证资料\n订单流程\nQC / 跟单\n仓库\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n客户资料和订单要求\n41\n客户\n4\n启用\n3\n联系人\n4\n有信用资料\n4\n客户资料\n返回列表\n新增联系人\n编辑资料\n停用\nU\nUIQA-20261117-05-C01\nUIQA全量验收停用客户样本\n\nUIQA Inactive P03 Test Record\n\n停用\n国家/地区\nCN\n地址\nUIQA测试资料，非真实地址\n网站\n未维护\n信用等级\nA\n授信额度\n0.00 USD\n账期\n未维护\n风险备注\n无\n负责人\n系统管理员\n联系人\nUIQA测试联系人\n未填写职务\n\nuiqa-p03@example.invalid\n\n未填写电话\n\n主要联系人\n编 辑\n删 除\nUIQA-20261117-05-C01 联系人二\nUIQA C01 职务已更新\n\nuiqa-c01-02@example.invalid\n\n00000000002\n\n编 辑\n删 除\n业务记录\n来源\t编号\t摘要\t金额\t时间\n\n\n暂无数据\n\n编辑客户\n编号\n中文名称\n*\n英文名称\n*\n国家/地区\n*\n状态\n停用\n网站\n地址\n信用资料\n信用等级\nA\n授信额度\n币种\n账期\n风险备注\n取消\n保存客户",
+    "forms": [
+      {
+        "text": "编辑客户\n编号\n中文名称\n*\n英文名称\n*\n国家/地区\n*\n状态\n停用\n网站\n地址\n信用资料\n信用等级\nA\n授信额度\n币种\n账期\n风险备注\n取消\n保存客户",
+        "values": [
+          {
+            "value": "UIQA-20261117-05-C01",
+            "type": "text",
+            "disabled": true
+          },
+          {
+            "value": "UIQA全量验收停用客户样本",
+            "type": "text",
+            "disabled": false
+          },
+          {
+            "value": "UIQA Inactive P03 Test Record",
+            "type": "text",
+            "disabled": false
+          },
+          {
+            "value": "CN",
+            "type": "text",
+            "disabled": false
+          },
+          {
+            "value": "",
+            "type": "search",
+            "disabled": false
+          },
+          {
+            "value": "",
+            "type": "text",
+            "disabled": false
+          },
+          {
+            "value": "UIQA测试资料，非真实地址",
+            "type": "text",
+            "disabled": false
+          },
+          {
+            "value": "",
+            "type": "search",
+            "disabled": false
+          },
+          {
+            "value": "0.00",
+            "type": "number",
+            "disabled": false
+          },
+          {
+            "value": "USD",
+            "type": "text",
+            "disabled": false
+          },
+          {
+            "value": "",
+            "type": "text",
+            "disabled": false
+          },
+          {
+            "value": "",
+            "type": "textarea",
+            "disabled": false
+          }
+        ]
+      }
+    ],
+    "focus": "<button type=\"button\" aria-label=\"Close\" class=\"ant-modal-close\"><span class=\"ant-modal-close-x\" aria-label=\"关闭\"><span role=\"img\" aria-label=\"close\" class=\"anticon anticon-close ant-modal-close-icon\"><svg fill-rule=\"evenodd\" viewBox=\"64 64 896 896\" focusable=\"false\" data-icon=\"close\" width=\"1em\" hei"
+  },
+  {
+    "id": "customers-edit-closed",
+    "url": "http://localhost:8080/masterdata/customers/451c5b86-de27-4970-8219-5bdd0573e126",
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n商品资料\n供应商资料\n客户资料\n合作伙伴\n单证资料\n订单流程\nQC / 跟单\n仓库\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n客户资料和订单要求\n41\n客户\n4\n启用\n3\n联系人\n4\n有信用资料\n4\n客户资料\n返回列表\n新增联系人\n编辑资料\n停用\nU\nUIQA-20261117-05-C01\nUIQA全量验收停用客户样本\n\nUIQA Inactive P03 Test Record\n\n停用\n国家/地区\nCN\n地址\nUIQA测试资料，非真实地址\n网站\n未维护\n信用等级\nA\n授信额度\n0.00 USD\n账期\n未维护\n风险备注\n无\n负责人\n系统管理员\n联系人\nUIQA测试联系人\n未填写职务\n\nuiqa-p03@example.invalid\n\n未填写电话\n\n主要联系人\n编 辑\n删 除\nUIQA-20261117-05-C01 联系人二\nUIQA C01 职务已更新\n\nuiqa-c01-02@example.invalid\n\n00000000002\n\n编 辑\n删 除\n业务记录\n来源\t编号\t摘要\t金额\t时间\n\n\n暂无数据",
+    "forms": [],
+    "focus": "<button type=\"button\" class=\"ant-btn css-xsuzon css-var-root ant-btn-default ant-btn-color-default ant-btn-variant-outlined\"><div style=\"position: absolute; left: 0px; top: 0px;\"><div class=\"ant-wave css-xsuzon wave-motion-appear wave-motion-appear-active wave-motion\" style=\"left: -1px; top: -1px; w"
+  },
+  {
+    "id": "partners-edit-0",
+    "url": "http://localhost:8080/masterdata/partners/2197afaf-8e79-4586-b022-43f4ae00b563",
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n商品资料\n供应商资料\n客户资料\n合作伙伴\n单证资料\n订单流程\nQC / 跟单\n仓库\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n合作伙伴\n41\n合作伙伴\n4\n启用\n3\n联系人\n3\n类型数\n2\n合作伙伴\n返回列表\n新增联系人\n编辑资料\n停用\n验\nUIQA-ACC-P04\n验收资料P04\n\nAcceptance P04\n\n启用\n国家/地区\n中国\n地址\n未维护\n网站\n未维护\n伙伴类型\n货代公司\n负责人\n系统管理员\n联系人\n暂无联系人\n费用记录\n来源\t编号\t摘要\t金额\t时间\n\n\n暂无数据\n\n编辑合作伙伴\n编号\n中文名称\n*\n英文名称\n*\n合作伙伴类型\n*\n货代公司\n国家/地区\n*\n状态\n启用\n网站\n地址\n取消\n保存合作伙伴",
+    "forms": [
+      {
+        "text": "编辑合作伙伴\n编号\n中文名称\n*\n英文名称\n*\n合作伙伴类型\n*\n货代公司\n国家/地区\n*\n状态\n启用\n网站\n地址\n取消\n保存合作伙伴",
+        "values": [
+          {
+            "value": "UIQA-ACC-P04",
+            "type": "text",
+            "disabled": true
+          },
+          {
+            "value": "验收资料P04",
+            "type": "text",
+            "disabled": false
+          },
+          {
+            "value": "Acceptance P04",
+            "type": "text",
+            "disabled": false
+          },
+          {
+            "value": "",
+            "type": "search",
+            "disabled": false
+          },
+          {
+            "value": "中国",
+            "type": "text",
+            "disabled": false
+          },
+          {
+            "value": "",
+            "type": "search",
+            "disabled": false
+          },
+          {
+            "value": "",
+            "type": "text",
+            "disabled": false
+          },
+          {
+            "value": "",
+            "type": "text",
+            "disabled": false
+          }
+        ]
+      }
+    ],
+    "focus": "<button type=\"button\" aria-label=\"Close\" class=\"ant-modal-close\"><span class=\"ant-modal-close-x\" aria-label=\"关闭\"><span role=\"img\" aria-label=\"close\" class=\"anticon anticon-close ant-modal-close-icon\"><svg fill-rule=\"evenodd\" viewBox=\"64 64 896 896\" focusable=\"false\" data-icon=\"close\" width=\"1em\" hei"
+  },
+  {
+    "id": "partners-edit-to-new",
+    "url": "http://localhost:8080/masterdata/partners",
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n商品资料\n供应商资料\n客户资料\n合作伙伴\n单证资料\n订单流程\nQC / 跟单\n仓库\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n合作伙伴\n41\n合作伙伴\n4\n启用\n3\n联系人\n3\n类型数\n2\n合作伙伴资料\n搜索\n新增合作伙伴\n编号\t中文名称\t英文名称\t类型\t国家/地区\t联系人\t状态\t入口\nUIQA-ACC-P04\t验收资料P04\tAcceptance P04\t货代公司\t中国\t未维护\t启用\t\n查看详情\n\nUIQA-20261117-05-B01\tUIQA全量验收停用合作伙伴样本\tUIQA Inactive P04 Test Record\t保险公司\tCN\tUIQA测试联系人\t停用\t\n查看详情\n\nUI261114-B01\t演示伙伴｜远帆国际物流\tDemo Far Sail Logistics\t货代公司\t中国\t演示联系人王女士\t启用\t\n查看详情\n\nQA261112-F01\tQA261112 测试货代\tQA261112 Forwarder\t货代公司\tCN\t未维护\t启用\t\n查看详情\n共 4 条\n1\n50 条/页\n新增合作伙伴\n编号\n*\n中文名称\n*\n英文名称\n*\n合作伙伴类型\n*\n货代公司\n国家/地区\n*\n状态\n启用\n网站\n地址\n首个联系人\n姓名\n职务\n邮箱\n电话\n主要联系人\n取消\n新增合作伙伴",
+    "forms": [
+      {
+        "text": "新增合作伙伴\n编号\n*\n中文名称\n*\n英文名称\n*\n合作伙伴类型\n*\n货代公司\n国家/地区\n*\n状态\n启用\n网站\n地址\n首个联系人\n姓名\n职务\n邮箱\n电话\n主要联系人\n取消\n新增合作伙伴",
+        "values": [
+          {
+            "value": "",
+            "type": "text",
+            "disabled": false
+          },
+          {
+            "value": "",
+            "type": "text",
+            "disabled": false
+          },
+          {
+            "value": "",
+            "type": "text",
+            "disabled": false
+          },
+          {
+            "value": "",
+            "type": "search",
+            "disabled": false
+          },
+          {
+            "value": "",
+            "type": "text",
+            "disabled": false
+          },
+          {
+            "value": "",
+            "type": "search",
+            "disabled": false
+          },
+          {
+            "value": "",
+            "type": "text",
+            "disabled": false
+          },
+          {
+            "value": "",
+            "type": "text",
+            "disabled": false
+          },
+          {
+            "value": "",
+            "type": "text",
+            "disabled": false
+          },
+          {
+            "value": "",
+            "type": "text",
+            "disabled": false
+          },
+          {
+            "value": "",
+            "type": "text",
+            "disabled": false
+          },
+          {
+            "value": "",
+            "type": "text",
+            "disabled": false
+          },
+          {
+            "value": "on",
+            "type": "checkbox",
+            "disabled": false
+          }
+        ]
+      }
+    ],
+    "focus": "<div role=\"dialog\" aria-labelledby=\"_r_8_\" aria-modal=\"true\" class=\"ant-modal css-xsuzon\" tabindex=\"-1\" style=\"width: 1040px; transform-origin: 1054px 204.148px;\"><div class=\"ant-modal-container\"><button type=\"button\" aria-label=\"Close\" class=\"ant-modal-close\"><span class=\"ant-modal-close-x\" aria-la"
+  },
+  {
+    "id": "partners-edit-1",
+    "url": "http://localhost:8080/masterdata/partners/3e4df6ca-23ff-41b4-a522-6afc9f2b8d3e",
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n商品资料\n供应商资料\n客户资料\n合作伙伴\n单证资料\n订单流程\nQC / 跟单\n仓库\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n合作伙伴\n41\n合作伙伴\n4\n启用\n3\n联系人\n3\n类型数\n2\n合作伙伴\n返回列表\n新增联系人\n编辑资料\n停用\nU\nUIQA-20261117-05-B01\nUIQA全量验收停用合作伙伴样本\n\nUIQA Inactive P04 Test Record\n\n停用\n国家/地区\nCN\n地址\nUIQA测试资料，非真实地址\n网站\n未维护\n伙伴类型\n保险公司\n负责人\n系统管理员\n联系人\nUIQA测试联系人\n未填写职务\n\nuiqa-p04@example.invalid\n\n未填写电话\n\n主要联系人\n编 辑\n删 除\nUIQA-20261117-05-B01 联系人二\nUIQA B01 职务已更新\n\nuiqa-b01-02@example.invalid\n\n00000000002\n\n编 辑\n删 除\n费用记录\n来源\t编号\t摘要\t金额\t时间\n\n\n暂无数据\n\n编辑合作伙伴\n编号\n中文名称\n*\n英文名称\n*\n合作伙伴类型\n*\n保险公司\n国家/地区\n*\n状态\n停用\n网站\n地址\n取消\n保存合作伙伴",
+    "forms": [
+      {
+        "text": "编辑合作伙伴\n编号\n中文名称\n*\n英文名称\n*\n合作伙伴类型\n*\n保险公司\n国家/地区\n*\n状态\n停用\n网站\n地址\n取消\n保存合作伙伴",
+        "values": [
+          {
+            "value": "UIQA-20261117-05-B01",
+            "type": "text",
+            "disabled": true
+          },
+          {
+            "value": "UIQA全量验收停用合作伙伴样本",
+            "type": "text",
+            "disabled": false
+          },
+          {
+            "value": "UIQA Inactive P04 Test Record",
+            "type": "text",
+            "disabled": false
+          },
+          {
+            "value": "",
+            "type": "search",
+            "disabled": false
+          },
+          {
+            "value": "CN",
+            "type": "text",
+            "disabled": false
+          },
+          {
+            "value": "",
+            "type": "search",
+            "disabled": false
+          },
+          {
+            "value": "",
+            "type": "text",
+            "disabled": false
+          },
+          {
+            "value": "UIQA测试资料，非真实地址",
+            "type": "text",
+            "disabled": false
+          }
+        ]
+      }
+    ],
+    "focus": "<button type=\"button\" aria-label=\"Close\" class=\"ant-modal-close\"><span class=\"ant-modal-close-x\" aria-label=\"关闭\"><span role=\"img\" aria-label=\"close\" class=\"anticon anticon-close ant-modal-close-icon\"><svg fill-rule=\"evenodd\" viewBox=\"64 64 896 896\" focusable=\"false\" data-icon=\"close\" width=\"1em\" hei"
+  },
+  {
+    "id": "partners-edit-closed",
+    "url": "http://localhost:8080/masterdata/partners/3e4df6ca-23ff-41b4-a522-6afc9f2b8d3e",
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n商品资料\n供应商资料\n客户资料\n合作伙伴\n单证资料\n订单流程\nQC / 跟单\n仓库\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n合作伙伴\n41\n合作伙伴\n4\n启用\n3\n联系人\n3\n类型数\n2\n合作伙伴\n返回列表\n新增联系人\n编辑资料\n停用\nU\nUIQA-20261117-05-B01\nUIQA全量验收停用合作伙伴样本\n\nUIQA Inactive P04 Test Record\n\n停用\n国家/地区\nCN\n地址\nUIQA测试资料，非真实地址\n网站\n未维护\n伙伴类型\n保险公司\n负责人\n系统管理员\n联系人\nUIQA测试联系人\n未填写职务\n\nuiqa-p04@example.invalid\n\n未填写电话\n\n主要联系人\n编 辑\n删 除\nUIQA-20261117-05-B01 联系人二\nUIQA B01 职务已更新\n\nuiqa-b01-02@example.invalid\n\n00000000002\n\n编 辑\n删 除\n费用记录\n来源\t编号\t摘要\t金额\t时间\n\n\n暂无数据",
+    "forms": [],
+    "focus": "<button type=\"button\" class=\"ant-btn css-xsuzon css-var-root ant-btn-default ant-btn-color-default ant-btn-variant-outlined\"><div style=\"position: absolute; left: 0px; top: 0px;\"><div class=\"ant-wave css-xsuzon wave-motion-appear wave-motion-appear-active wave-motion\" style=\"left: -1px; top: -1px; w"
+  },
+  {
+    "id": "document-parties-edit-0",
+    "url": "http://localhost:8080/masterdata/document-parties/aaf348c7-e9c7-4188-9498-ffe3fe27433d",
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n商品资料\n供应商资料\n客户资料\n合作伙伴\n单证资料\n订单流程\nQC / 跟单\n仓库\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n单证资料\n41\n单证资料\n3\n默认资料\n1\n收货人\n2\n开证行\n0\n单证资料明细\n返回列表\n编辑资料\n停用\nU\nUIQA-20261117-05-DP01\nUIQA测试收货人01\n\n收货人\n\n默认\n启用\n关联客户\nQA261112 测试客户\n国家/地区\n中国\n联系人\n未维护\n联系方式\n未维护\n地址\n未维护\n税号\n未维护\n备注\n无\n负责人\n系统管理员\n银行资料\n银行名称\n未维护\nSWIFT\n未维护\n账号\n未维护\n编辑单证资料\n编号\n类型\n收货人\n状态\n启用\n显示名称\n*\n关联客户\nQA261112 测试客户\n国家/地区\n*\n地址\n联系人与银行资料\n联系人\n邮箱\n电话\n银行名称\nSWIFT\n账号\n税号\n设为默认资料\n备注\n取消\n保存单证资料",
+    "forms": [
+      {
+        "text": "编辑单证资料\n编号\n类型\n收货人\n状态\n启用\n显示名称\n*\n关联客户\nQA261112 测试客户\n国家/地区\n*\n地址\n联系人与银行资料\n联系人\n邮箱\n电话\n银行名称\nSWIFT\n账号\n税号\n设为默认资料\n备注\n取消\n保存单证资料",
+        "values": [
+          {
+            "value": "UIQA-20261117-05-DP01",
+            "type": "text",
+            "disabled": true
+          },
+          {
+            "value": "",
+            "type": "search",
+            "disabled": false
+          },
+          {
+            "value": "",
+            "type": "search",
+            "disabled": false
+          },
+          {
+            "value": "UIQA测试收货人01",
+            "type": "text",
+            "disabled": false
+          },
+          {
+            "value": "",
+            "type": "search",
+            "disabled": false
+          },
+          {
+            "value": "中国",
+            "type": "text",
+            "disabled": false
+          },
+          {
+            "value": "",
+            "type": "text",
+            "disabled": false
+          },
+          {
+            "value": "",
+            "type": "text",
+            "disabled": false
+          },
+          {
+            "value": "",
+            "type": "text",
+            "disabled": false
+          },
+          {
+            "value": "",
+            "type": "text",
+            "disabled": false
+          },
+          {
+            "value": "",
+            "type": "text",
+            "disabled": false
+          },
+          {
+            "value": "",
+            "type": "text",
+            "disabled": false
+          },
+          {
+            "value": "",
+            "type": "text",
+            "disabled": false
+          },
+          {
+            "value": "",
+            "type": "text",
+            "disabled": false
+          },
+          {
+            "value": "on",
+            "type": "checkbox",
+            "disabled": false
+          },
+          {
+            "value": "",
+            "type": "textarea",
+            "disabled": false
+          }
+        ]
+      }
+    ],
+    "focus": "<button type=\"button\" aria-label=\"Close\" class=\"ant-modal-close\"><span class=\"ant-modal-close-x\" aria-label=\"关闭\"><span role=\"img\" aria-label=\"close\" class=\"anticon anticon-close ant-modal-close-icon\"><svg fill-rule=\"evenodd\" viewBox=\"64 64 896 896\" focusable=\"false\" data-icon=\"close\" width=\"1em\" hei"
+  },
+  {
+    "id": "document-parties-edit-to-new",
+    "url": "http://localhost:8080/masterdata/document-parties",
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n商品资料\n供应商资料\n客户资料\n合作伙伴\n单证资料\n订单流程\nQC / 跟单\n仓库\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n单证资料\n41\n单证资料\n3\n默认资料\n1\n收货人\n2\n开证行\n0\n单证资料列表\n搜索\n类型\n全部类型\n状态\n全部状态\n查询\n新增单证资料\n编号\t名称\t类型\t关联客户\t国家/地区\t状态\t入口\nUIQA-20261117-05-DP01\tUIQA测试收货人01\t收货人\tQA261112 测试客户\t中国\t启用\t\n查看详情\n\nUIQA-20261117-05-D01\tUIQA全量验收通知人\t通知人\tQA261112 测试客户\tCN\t停用\t\n查看详情\n\nQA261112-D01\tQA261112 测试收货人\t收货人\tQA261112 测试客户\tDE\t启用\t\n查看详情\n共 3 条\n1\n50 条/页\n新增单证资料\n编号\n*\n类型\n收货人\n状态\n启用\n显示名称\n*\n关联客户\n按客户编号或名称搜索\n国家/地区\n*\n地址\n联系人与银行资料\n联系人\n邮箱\n电话\n银行名称\nSWIFT\n账号\n税号\n设为默认资料\n备注\n取消\n新增单证资料",
+    "forms": [
+      {
+        "text": "新增单证资料\n编号\n*\n类型\n收货人\n状态\n启用\n显示名称\n*\n关联客户\n按客户编号或名称搜索\n国家/地区\n*\n地址\n联系人与银行资料\n联系人\n邮箱\n电话\n银行名称\nSWIFT\n账号\n税号\n设为默认资料\n备注\n取消\n新增单证资料",
+        "values": [
+          {
+            "value": "",
+            "type": "text",
+            "disabled": false
+          },
+          {
+            "value": "",
+            "type": "search",
+            "disabled": false
+          },
+          {
+            "value": "",
+            "type": "search",
+            "disabled": false
+          },
+          {
+            "value": "",
+            "type": "text",
+            "disabled": false
+          },
+          {
+            "value": "",
+            "type": "search",
+            "disabled": false
+          },
+          {
+            "value": "",
+            "type": "text",
+            "disabled": false
+          },
+          {
+            "value": "",
+            "type": "text",
+            "disabled": false
+          },
+          {
+            "value": "",
+            "type": "text",
+            "disabled": false
+          },
+          {
+            "value": "",
+            "type": "text",
+            "disabled": false
+          },
+          {
+            "value": "",
+            "type": "text",
+            "disabled": false
+          },
+          {
+            "value": "",
+            "type": "text",
+            "disabled": false
+          },
+          {
+            "value": "",
+            "type": "text",
+            "disabled": false
+          },
+          {
+            "value": "",
+            "type": "text",
+            "disabled": false
+          },
+          {
+            "value": "",
+            "type": "text",
+            "disabled": false
+          },
+          {
+            "value": "on",
+            "type": "checkbox",
+            "disabled": false
+          },
+          {
+            "value": "",
+            "type": "textarea",
+            "disabled": false
+          }
+        ]
+      }
+    ],
+    "focus": "<div role=\"dialog\" aria-labelledby=\"_r_6_\" aria-modal=\"true\" class=\"ant-modal css-xsuzon\" tabindex=\"-1\" style=\"width: 1040px; transform-origin: 1142px 239.219px;\"><div class=\"ant-modal-container\"><button type=\"button\" aria-label=\"Close\" class=\"ant-modal-close\"><span class=\"ant-modal-close-x\" aria-la"
+  },
+  {
+    "id": "document-parties-edit-1",
+    "url": "http://localhost:8080/masterdata/document-parties/5021d7c5-d1aa-4390-8d5e-e918aa1ff13c",
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n商品资料\n供应商资料\n客户资料\n合作伙伴\n单证资料\n订单流程\nQC / 跟单\n仓库\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n单证资料\n41\n单证资料\n3\n默认资料\n1\n收货人\n2\n开证行\n0\n单证资料明细\n返回列表\n编辑资料\n停用\nU\nUIQA-20261117-05-D01\nUIQA全量验收通知人\n\n通知人\n\n停用\n关联客户\nQA261112 测试客户\n国家/地区\nCN\n联系人\nUIQA单证联系人\n联系方式\nuiqa-d01@example.invalid\n地址\nUIQA测试地址，非真实地址\n税号\n未维护\n备注\nUIQA全量验收专用，不用于真实业务单证。\n负责人\n系统管理员\n银行资料\n银行名称\n未维护\nSWIFT\n未维护\n账号\n未维护\n编辑单证资料\n编号\n类型\n通知人\n状态\n停用\n显示名称\n*\n关联客户\nQA261112 测试客户\n国家/地区\n*\n地址\n联系人与银行资料\n联系人\n邮箱\n电话\n银行名称\nSWIFT\n账号\n税号\n设为默认资料\n备注\n取消\n保存单证资料",
+    "forms": [
+      {
+        "text": "编辑单证资料\n编号\n类型\n通知人\n状态\n停用\n显示名称\n*\n关联客户\nQA261112 测试客户\n国家/地区\n*\n地址\n联系人与银行资料\n联系人\n邮箱\n电话\n银行名称\nSWIFT\n账号\n税号\n设为默认资料\n备注\n取消\n保存单证资料",
+        "values": [
+          {
+            "value": "UIQA-20261117-05-D01",
+            "type": "text",
+            "disabled": true
+          },
+          {
+            "value": "",
+            "type": "search",
+            "disabled": false
+          },
+          {
+            "value": "",
+            "type": "search",
+            "disabled": false
+          },
+          {
+            "value": "UIQA全量验收通知人",
+            "type": "text",
+            "disabled": false
+          },
+          {
+            "value": "",
+            "type": "search",
+            "disabled": false
+          },
+          {
+            "value": "CN",
+            "type": "text",
+            "disabled": false
+          },
+          {
+            "value": "UIQA测试地址，非真实地址",
+            "type": "text",
+            "disabled": false
+          },
+          {
+            "value": "UIQA单证联系人",
+            "type": "text",
+            "disabled": false
+          },
+          {
+            "value": "uiqa-d01@example.invalid",
+            "type": "text",
+            "disabled": false
+          },
+          {
+            "value": "00000000003",
+            "type": "text",
+            "disabled": false
+          },
+          {
+            "value": "",
+            "type": "text",
+            "disabled": false
+          },
+          {
+            "value": "",
+            "type": "text",
+            "disabled": false
+          },
+          {
+            "value": "",
+            "type": "text",
+            "disabled": false
+          },
+          {
+            "value": "",
+            "type": "text",
+            "disabled": false
+          },
+          {
+            "value": "on",
+            "type": "checkbox",
+            "disabled": false
+          },
+          {
+            "value": "UIQA全量验收专用，不用于真实业务单证。",
+            "type": "textarea",
+            "disabled": false
+          }
+        ]
+      }
+    ],
+    "focus": "<button type=\"button\" aria-label=\"Close\" class=\"ant-modal-close\"><span class=\"ant-modal-close-x\" aria-label=\"关闭\"><span role=\"img\" aria-label=\"close\" class=\"anticon anticon-close ant-modal-close-icon\"><svg fill-rule=\"evenodd\" viewBox=\"64 64 896 896\" focusable=\"false\" data-icon=\"close\" width=\"1em\" hei"
+  },
+  {
+    "id": "document-parties-edit-closed",
+    "url": "http://localhost:8080/masterdata/document-parties/5021d7c5-d1aa-4390-8d5e-e918aa1ff13c",
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n商品资料\n供应商资料\n客户资料\n合作伙伴\n单证资料\n订单流程\nQC / 跟单\n仓库\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n单证资料\n41\n单证资料\n3\n默认资料\n1\n收货人\n2\n开证行\n0\n单证资料明细\n返回列表\n编辑资料\n停用\nU\nUIQA-20261117-05-D01\nUIQA全量验收通知人\n\n通知人\n\n停用\n关联客户\nQA261112 测试客户\n国家/地区\nCN\n联系人\nUIQA单证联系人\n联系方式\nuiqa-d01@example.invalid\n地址\nUIQA测试地址，非真实地址\n税号\n未维护\n备注\nUIQA全量验收专用，不用于真实业务单证。\n负责人\n系统管理员\n银行资料\n银行名称\n未维护\nSWIFT\n未维护\n账号\n未维护",
+    "forms": [],
+    "focus": "<button type=\"button\" class=\"ant-btn css-xsuzon css-var-root ant-btn-default ant-btn-color-default ant-btn-variant-outlined\"><div style=\"position: absolute; left: 0px; top: 0px;\"><div class=\"ant-wave css-xsuzon wave-motion-appear wave-motion-appear-active wave-motion\" style=\"left: -1px; top: -1px; w"
+  }
+]

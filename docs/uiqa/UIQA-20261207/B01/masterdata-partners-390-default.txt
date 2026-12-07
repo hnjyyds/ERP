@@ -1,0 +1,177 @@
+root
+  container
+    container
+      container "新裴贸易 业务管理系统"
+        text "新裴贸易"
+        text "业务管理系统"
+      button "业务导航" [ref=3326, loc=css:button[aria-label="业务导航"]]
+        svg_root
+        text "导航"
+    container
+      container
+        container
+          paragraph
+            text "业务模块"
+          heading
+            text "合作伙伴"
+        container
+          button "通知" [ref=3327, loc=css:button[aria-label="通知"]]
+            svg_root
+            container "41"
+              text "4"
+              text "1"
+          button "系统设置" [ref=3328, loc=css:button[aria-label="系统设置"]]
+            svg_root
+      container
+        container "合作伙伴概览"
+          container
+            text "合作伙伴"
+            text "4"
+          container
+            text "启用"
+            text "3"
+          container
+            text "联系人"
+            text "3"
+          container
+            text "类型数"
+            text "2"
+        container
+          container
+            container
+              svg_root
+              heading
+                text "合作伙伴资料"
+            form
+              container
+                text "搜索"
+                textbox [ref=3329, loc=css:input[placeholder="编号 / 名称 / 国家 / 联系人"]]
+                  text "编号 / 名称 / 国家 / 联系人"
+              container
+                button "查询合作伙伴" [ref=3330, loc=css:button[aria-label="查询合作伙伴"]]
+                  svg_root
+                button [ref=3331, loc=role:button[name="新增合作伙伴"]]
+                  svg_root
+                  text "新增合作伙伴"
+                button "高级筛选" [ref=3332, loc=css:button[aria-label="高级筛选"]]
+                  svg_root
+                button "设置列视图" [ref=3333, loc=css:button[aria-label="设置列视图"]]
+                  svg_root
+          container
+            table
+              table_row
+                table_cell
+            container
+              container [ref=3334]
+                container [ref=3335]
+                  table
+                    table_row
+                      table_cell
+                        text "编号"
+                      table_cell
+                        text "中文名称"
+                      table_cell
+                        text "英文名称"
+                      table_cell
+                        text "类型"
+                      table_cell
+                        text "国家/地区"
+                      table_cell
+                        text "联系人"
+                      table_cell
+                        text "状态"
+                      table_cell
+                        text "入口"
+                    table_row
+                      table_cell
+                        button [ref=3336, loc=role:button[name="UIQA-ACC-P04"]]
+                          text "UIQA-ACC-P04"
+                      table_cell
+                        text "验收资料P04"
+                      table_cell
+                        text "Acceptance P04"
+                      table_cell
+                        text "货代公司"
+                      table_cell
+                        text "中国"
+                      table_cell
+                        text "未维护"
+                      table_cell
+                        text "启用"
+                      table_cell
+                        button [ref=3337]
+                          text "查看详情"
+                    table_row
+                      table_cell
+                        button [ref=3338, loc=role:button[name="UIQA-20261117-05-B01"]]
+                          text "UIQA-20261117-05-B01"
+                      table_cell
+                        text "UIQA全量验收停用合作伙伴样本"
+                      table_cell
+                        text "UIQA Inactive P04 Test Record"
+                      table_cell
+                        text "保险公司"
+                      table_cell
+                        text "CN"
+                      table_cell
+                        text "UIQA测试联系人"
+                      table_cell
+                        text "停用"
+                      table_cell
+                        button [ref=3339]
+                          text "查看详情"
+                    table_row
+                      table_cell
+                        button [ref=3340, loc=role:button[name="UI261114-B01"]]
+                          text "UI261114-B01"
+                      table_cell
+                        text "演示伙伴｜远帆国际物流"
+                      table_cell
+                        text "Demo Far Sail Logistics"
+                      table_cell
+                        text "货代公司"
+                      table_cell
+                        text "中国"
+                      table_cell
+                        text "演示联系人王女士"
+                      table_cell
+                        text "启用"
+                      table_cell
+                        button [ref=3341]
+                          text "查看详情"
+                    table_row
+                      table_cell
+                        button [ref=3342, loc=role:button[name="QA261112-F01"]]
+                          text "QA261112-F01"
+                      table_cell
+                        text "QA261112 测试货代"
+                      table_cell
+                        text "QA261112 Forwarder"
+                      table_cell
+                        text "货代公司"
+                      table_cell
+                        text "CN"
+                      table_cell
+                        text "未维护"
+                      table_cell
+                        text "启用"
+                      table_cell
+                        button [ref=3343]
+                          text "查看详情"
+              unordered_list
+                list_item
+                  text "共 4 条"
+                list_item "上一页"
+                  button [ref=3344]
+                    image "left"
+                      svg_root
+                list_item "1" [ref=3345]
+                  anchor [ref=3346]
+                    text "1"
+                list_item "下一页"
+                  button [ref=3347]
+                    image "right"
+                      svg_root
+            table
+              table_row
+                table_cell

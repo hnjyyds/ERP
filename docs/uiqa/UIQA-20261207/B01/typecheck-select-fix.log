@@ -1,0 +1,7 @@
+
+> xinpei-trade-frontend@0.1.0 typecheck
+> tsc --noEmit
+
+src/shared/ui/RemoteSelect.tsx(130,7): error TS2322: Type '(RemoteSelectOption | null)[]' is not assignable to type '(BaseOptionType | DefaultOptionType)[]'.
+  Type 'RemoteSelectOption | null' is not assignable to type 'BaseOptionType | DefaultOptionType'.
+    Type 'null' is not assignable to type 'BaseOptionType | DefaultOptionType'.

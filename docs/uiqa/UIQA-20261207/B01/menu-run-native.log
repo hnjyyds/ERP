@@ -1,0 +1,17 @@
+Error: JavaScript evaluation failed at line 0, column 0: TypeError: Cannot read properties of null (reading 'getAttribute')
+    at <anonymous>:2:269
+    at __egoPageEvaluate (<anonymous>:2:301)
+    at <anonymous>:3:9; expression: route=>{const e=document.querySelector('a[href="'+route+'"]');return{url:location.href,title:document.querySelector('h1')?.innerText,selectedClass:e.classNam...
+    at runtimeValue (file:////[eval1]:9354:15)
+    at evaluateInSession (file:////[eval1]:21128:12)
+    at async file:////[eval1]:20442:24
+    at async file:////[eval1]:17798:28
+[ego-browser:notice] Ego Lite update is available (current 0.6.4.28). Finish the current browser task, then ask the user before running `ego-browser upgrade`; re-read the ego-browser Skill afterward.
+menu return 商品资料
+menu return 供应商资料
+menu return 客户资料
+menu return 合作伙伴
+menu return 单证资料
+menu return 出口合同
+
+ego's nodejs process exited with code 1.

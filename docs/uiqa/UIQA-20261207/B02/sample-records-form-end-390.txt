@@ -1,0 +1,279 @@
+root
+  container
+    container
+      container
+        container "新裴贸易 业务管理系统"
+          text "新裴贸易"
+          text "业务管理系统"
+        button "业务导航" [ref=29369, loc=css:button[aria-label="业务导航"]]
+          svg_root
+          text "导航"
+      container
+        container
+          container
+            paragraph
+              text "业务模块"
+            heading
+              text "样品登记"
+          container
+            button "通知" [ref=29370, loc=css:button[aria-label="通知"]]
+              svg_root
+              container "41"
+                text "4"
+                text "1"
+            button "系统设置" [ref=29371, loc=css:button[aria-label="系统设置"]]
+              svg_root
+        container
+          container "样品登记概览"
+            container
+              text "样品"
+              text "2"
+            container
+              text "确认样"
+              text "1"
+            container
+              text "图片（当前列表）"
+              text "1"
+            container
+              text "留样（当前列表，按单位分列）"
+              text "5 pcs"
+          container
+            container
+              container
+                svg_root
+                heading
+                  text "样品列表"
+              form
+                container
+                  text "样品搜索"
+                  textbox [ref=29372, loc=css:input[placeholder="编号 / 产品 / 客户 / 供应商"]]
+                    text "编号 / 产品 / 客户 / 供应商"
+                container
+                  text "样品分类筛选"
+                  container
+                    container "全部分类"
+                      text "全部分类"
+                      comboboxgrouping [ref=29373]
+                    image "down"
+                      svg_root
+                container
+                  text "样品客户筛选"
+                  textbox [ref=29374, loc=css:input[placeholder="输入客户编号或名称"]]
+                    text "输入客户编号或名称"
+                container
+                  text "采购合同筛选"
+                  textbox [ref=29375, loc=css:input[placeholder="输入采购合同号"]]
+                    text "输入采购合同号"
+                container
+                  button [ref=29376, loc=role:button[name="查询"]]
+                    svg_root
+                    text "查询"
+                  button [ref=29377, loc=role:button[name="导出台账"]]
+                    text "导出台账"
+                  button [ref=29378]
+                    svg_root
+                    text "新增样品"
+            container
+              table
+                table_row
+                  table_cell
+              container
+                container [ref=29379]
+                  container [ref=29380]
+                    table
+                      table_row
+                        table_cell
+                          text "样品编号"
+                        table_cell
+                          text "分类"
+                        table_cell
+                          text "来源类型"
+                        table_cell
+                          text "来源单号"
+                        table_cell
+                          text "产品"
+                        table_cell
+                          text "客户货号"
+                        table_cell
+                          text "供应商货号"
+                        table_cell
+                          text "数量"
+                        table_cell
+                          text "入口"
+                      table_row
+                        table_cell
+                          button [ref=29381, loc=role:button[name="SM-D45XDB"]]
+                            text "SM-D45XDB"
+                        table_cell
+                          text "确认样"
+                        table_cell
+                          text "打样单"
+                        table_cell
+                          text "SR-W3C3DV"
+                        table_cell
+                          text "QA261112 验收测试围巾"
+                        table_cell
+                          text "-"
+                        table_cell
+                          text "-"
+                        table_cell
+                          text "3"
+                        table_cell
+                          button [ref=29382]
+                            text "查看详情"
+                      table_row
+                        table_cell
+                          button [ref=29383, loc=role:button[name="SM-ZB334N"]]
+                            text "SM-ZB334N"
+                        table_cell
+                          text "来样"
+                        table_cell
+                        table_cell
+                          text "-"
+                        table_cell
+                          text "QA261112 验收测试围巾"
+                        table_cell
+                          text "-"
+                        table_cell
+                          text "-"
+                        table_cell
+                          text "3"
+                        table_cell
+                          button [ref=29384]
+                            text "查看详情"
+                unordered_list
+                  list_item
+                    text "共 2 条"
+                  list_item "上一页"
+                    button [ref=29385]
+                      image "left"
+                        svg_root
+                  list_item "1" [ref=29386]
+                    anchor [ref=29387]
+                      text "1"
+                  list_item "下一页"
+                    button [ref=29388]
+                      image "right"
+                        svg_root
+              table
+                table_row
+                  table_cell
+    dialog "新增样品"
+      button "Close" [ref=29389, loc=css:button[aria-label="Close"]]
+        container "关闭"
+          image "close"
+            svg_root
+      text "新增样品"
+      form [ref=29390]
+        container
+          text "样品编号"
+          textbox [ref=29391, loc=css:input[placeholder="系统自动生成"]]
+            text "系统自动生成"
+        container
+          text "样品分类"
+          container
+            text "确认样"
+            comboboxgrouping [ref=29392]
+            svg_root
+        container
+          text "样品状态"
+          container
+            text "已登记"
+            comboboxgrouping [ref=29393]
+            svg_root
+        container
+          text "收样数量"
+          spinbutton [ref=29394]
+            text "1"
+        container
+          text "收样日期"
+          textbox [ref=29395]
+            spinbutton "年" [ref=29396]
+              text "2026"
+            text "/"
+            spinbutton "月" [ref=29397]
+              text "12"
+            text "/"
+            spinbutton "日" [ref=29398]
+              text "07"
+        container
+          text "提交日期"
+          textbox [ref=29399]
+            spinbutton "年" [ref=29400]
+              text "2026"
+            text "/"
+            spinbutton "月" [ref=29401]
+              text "12"
+            text "/"
+            spinbutton "日" [ref=29402]
+              text "07"
+        container
+          text "产品"
+          container
+            text "输入关键词搜索"
+            comboboxgrouping "产品" [ref=29403, loc=css:input[aria-label="产品"]]
+            svg_root
+        container
+          text "客户货号"
+          textbox [ref=29404]
+        container
+          text "供应商货号"
+          textbox [ref=29405]
+        container
+          text "客户"
+          container
+            text "输入关键词搜索"
+            comboboxgrouping "客户" [ref=29406, loc=css:input[aria-label="客户"]]
+            svg_root
+        container
+          text "供应商"
+          container
+            text "输入关键词搜索"
+            comboboxgrouping "供应商" [ref=29407, loc=css:input[aria-label="供应商"]]
+            svg_root
+        container
+          text "采购合同号"
+          textbox [ref=29408]
+        container
+          text "单位"
+          textbox [ref=29409]
+            text "pcs"
+        container
+          text "样品来源"
+          container
+            container "打样单"
+              text "打样单"
+              comboboxgrouping [ref=29410]
+            image "down"
+              svg_root
+        container
+          text "来源单号"
+          textbox [ref=29411]
+        container
+          text "样品说明"
+          textbox [ref=29412]
+        text "样品图片"
+        container
+          container
+            text "样品图片"
+            button [ref=29413, loc=role:button[name="上传图片"]]
+              svg_root
+              text "上传图片"
+          paragraph
+            text "尚未上传样品图片"
+          container
+            text "图片说明"
+            textbox [ref=29414]
+        container
+          button [ref=29415, loc=role:button[name="取消"]]
+            text "取消"
+          button [ref=29416, loc=role:button[name="按当前表单导入"]]
+            text "按当前表单导入"
+          button [ref=29417]
+            text "新增样品"
+  svg_root
+  svg_root
+  svg_root
+  svg_root
+  svg_root
+  svg_root

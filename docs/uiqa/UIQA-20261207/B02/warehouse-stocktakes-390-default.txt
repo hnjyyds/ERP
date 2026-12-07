@@ -1,0 +1,130 @@
+root
+  container
+    container
+      container "新裴贸易 业务管理系统"
+        text "新裴贸易"
+        text "业务管理系统"
+      button "业务导航" [ref=27253, loc=css:button[aria-label="业务导航"]]
+        svg_root
+        text "导航"
+    container
+      container
+        container
+          paragraph
+            text "业务模块"
+          heading
+            text "库存盘点"
+        container
+          button "通知" [ref=27254, loc=css:button[aria-label="通知"]]
+            svg_root
+            container "41"
+              text "4"
+              text "1"
+          button "系统设置" [ref=27255, loc=css:button[aria-label="系统设置"]]
+            svg_root
+      container
+        container
+          container
+            svg_root
+            heading
+              text "库存盘点"
+          button [ref=27256, loc=role:button[name="新建盘点单"]]
+            svg_root
+            text "新建盘点单"
+        paragraph
+          text "按仓库与库位盘点，账面数为创建时快照，审批后按差异调整库存。"
+        container
+          container
+            svg_root
+            textbox "盘点单 / 仓库 / 库位" [ref=27257, loc=css:input[placeholder="盘点单 / 仓库 / 库位"]]
+              text "盘点单 / 仓库 / 库位"
+          container
+            container
+              text "全部状态"
+              comboboxgrouping "单据状态" [ref=27258, loc=css:input[aria-label="单据状态"]]
+            image "down"
+              svg_root
+          button [ref=27259, loc=role:button[name="查 询"]]
+            text "查 询"
+        container
+          table
+            table_row
+              table_cell
+          container
+            container [ref=27260]
+              container [ref=27261]
+                table
+                  table_row
+                    table_cell
+                      text "盘点单号"
+                    table_cell
+                      text "仓库"
+                    table_cell
+                      text "盘点日期"
+                    table_cell
+                      text "明细数"
+                    table_cell
+                      text "差异"
+                    table_cell
+                      text "状态"
+                    table_cell
+                      text "盘点人"
+                    table_cell
+                      text "审批人"
+                    table_cell
+                  table_row
+                    table_cell
+                      text "盘点单号"
+                    table_cell
+                      text "仓库"
+                    table_cell
+                      text "盘点日期"
+                    table_cell
+                      text "明细数"
+                    table_cell
+                      text "差异"
+                    table_cell
+                      text "状态"
+                    table_cell
+                      text "盘点人"
+                    table_cell
+                      text "审批人"
+                    table_cell
+                  table_row
+                    table_cell
+                      text "ST-Z5VPWB"
+                    table_cell
+                      text "QA261112 测试仓库 / QA261112-A01"
+                    table_cell
+                      text "2026-11-12"
+                    table_cell
+                      text "1"
+                    table_cell
+                      text "-21"
+                    table_cell
+                      text "已审批"
+                    table_cell
+                      text "QA261112 测试经办"
+                    table_cell
+                      text "演示业务主管"
+                    table_cell
+                      button [ref=27262, loc=role:button[name="查看"]]
+                        svg_root
+                        text "查看"
+            unordered_list
+              list_item
+                text "共 1 条"
+              list_item "上一页"
+                button [ref=27263]
+                  image "left"
+                    svg_root
+              list_item "1" [ref=27264]
+                anchor [ref=27265]
+                  text "1"
+              list_item "下一页"
+                button [ref=27266]
+                  image "right"
+                    svg_root
+          table
+            table_row
+              table_cell

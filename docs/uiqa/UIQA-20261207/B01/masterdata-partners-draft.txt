@@ -1,0 +1,263 @@
+root
+  container
+    container
+      container
+        container "新裴贸易 业务管理系统"
+          text "新裴贸易"
+          text "业务管理系统"
+        button "业务导航" [ref=7450, loc=css:button[aria-label="业务导航"]]
+          svg_root
+          text "导航"
+      container
+        container
+          container
+            paragraph
+              text "业务模块"
+            heading
+              text "合作伙伴"
+          container
+            button "通知" [ref=7451, loc=css:button[aria-label="通知"]]
+              svg_root
+              container "41"
+                text "4"
+                text "1"
+            button "系统设置" [ref=7452, loc=css:button[aria-label="系统设置"]]
+              svg_root
+        container
+          container "合作伙伴概览"
+            container
+              text "合作伙伴"
+              text "4"
+            container
+              text "启用"
+              text "3"
+            container
+              text "联系人"
+              text "3"
+            container
+              text "类型数"
+              text "2"
+          container
+            container
+              container
+                svg_root
+                heading
+                  text "合作伙伴资料"
+              form
+                container
+                  text "搜索"
+                  textbox [ref=7453, loc=css:input[placeholder="编号 / 名称 / 国家 / 联系人"]]
+                    text "编号 / 名称 / 国家 / 联系人"
+                container
+                  button "查询合作伙伴" [ref=7454, loc=css:button[aria-label="查询合作伙伴"]]
+                    svg_root
+                  button [ref=7455]
+                    svg_root
+                    text "新增合作伙伴"
+                  button "高级筛选" [ref=7456, loc=css:button[aria-label="高级筛选"]]
+                    svg_root
+                  button "设置列视图" [ref=7457, loc=css:button[aria-label="设置列视图"]]
+                    svg_root
+            container
+              table
+                table_row
+                  table_cell
+              container
+                container [ref=7458]
+                  container [ref=7459]
+                    table
+                      table_row
+                        table_cell
+                          text "编号"
+                        table_cell
+                          text "中文名称"
+                        table_cell
+                          text "英文名称"
+                        table_cell
+                          text "类型"
+                        table_cell
+                          text "国家/地区"
+                        table_cell
+                          text "联系人"
+                        table_cell
+                          text "状态"
+                        table_cell
+                          text "入口"
+                      table_row
+                        table_cell
+                          button [ref=7460, loc=role:button[name="UIQA-ACC-P04"]]
+                            text "UIQA-ACC-P04"
+                        table_cell
+                          text "验收资料P04"
+                        table_cell
+                          text "Acceptance P04"
+                        table_cell
+                          text "货代公司"
+                        table_cell
+                          text "中国"
+                        table_cell
+                          text "未维护"
+                        table_cell
+                          text "启用"
+                        table_cell
+                          button [ref=7464]
+                            text "查看详情"
+                      table_row
+                        table_cell
+                          button [ref=7461, loc=role:button[name="UIQA-20261117-05-B01"]]
+                            text "UIQA-20261117-05-B01"
+                        table_cell
+                          text "UIQA全量验收停用合作伙伴样本"
+                        table_cell
+                          text "UIQA Inactive P04 Test Record"
+                        table_cell
+                          text "保险公司"
+                        table_cell
+                          text "CN"
+                        table_cell
+                          text "UIQA测试联系人"
+                        table_cell
+                          text "停用"
+                        table_cell
+                          button [ref=7465]
+                            text "查看详情"
+                      table_row
+                        table_cell
+                          button [ref=7462, loc=role:button[name="UI261114-B01"]]
+                            text "UI261114-B01"
+                        table_cell
+                          text "演示伙伴｜远帆国际物流"
+                        table_cell
+                          text "Demo Far Sail Logistics"
+                        table_cell
+                          text "货代公司"
+                        table_cell
+                          text "中国"
+                        table_cell
+                          text "演示联系人王女士"
+                        table_cell
+                          text "启用"
+                        table_cell
+                          button [ref=7466]
+                            text "查看详情"
+                      table_row
+                        table_cell
+                          button [ref=7463, loc=role:button[name="QA261112-F01"]]
+                            text "QA261112-F01"
+                        table_cell
+                          text "QA261112 测试货代"
+                        table_cell
+                          text "QA261112 Forwarder"
+                        table_cell
+                          text "货代公司"
+                        table_cell
+                          text "CN"
+                        table_cell
+                          text "未维护"
+                        table_cell
+                          text "启用"
+                        table_cell
+                          button [ref=7467]
+                            text "查看详情"
+                unordered_list
+                  list_item
+                    text "共 4 条"
+                  list_item "上一页"
+                    button [ref=7468]
+                      image "left"
+                        svg_root
+                  list_item "1" [ref=7469]
+                    anchor [ref=7470]
+                      text "1"
+                  list_item "下一页"
+                    button [ref=7471]
+                      image "right"
+                        svg_root
+              table
+                table_row
+                  table_cell
+    dialog "新增合作伙伴"
+      button "Close" [ref=7472, loc=css:button[aria-label="Close"]]
+        container "关闭"
+          image "close"
+            svg_root
+      text "新增合作伙伴"
+      form [ref=7473]
+        container
+          container
+            container
+              text "编号"
+              text "*"
+            textbox [ref=7474]
+              text "UIQA-CANCEL-20261207"
+          container
+            container
+              text "中文名称"
+              text "*"
+            textbox [ref=7475]
+          container
+            container
+              text "英文名称"
+              text "*"
+            textbox [ref=7476]
+          container
+            container
+              text "合作伙伴类型"
+              text "*"
+            container
+              container "货代公司"
+                text "货代公司"
+                comboboxgrouping [ref=7477]
+              image "down"
+                svg_root
+          container
+            container
+              text "国家/地区"
+              text "*"
+            textbox [ref=7478]
+          container
+            text "状态"
+            container
+              container "启用"
+                text "启用"
+                comboboxgrouping [ref=7479]
+              image "down"
+                svg_root
+          container
+            text "网站"
+            textbox [ref=7480]
+          container
+            text "地址"
+            textbox [ref=7481]
+        container
+          text "首个联系人"
+          container
+            text "姓名"
+            textbox [ref=7482]
+          container
+            text "职务"
+            textbox [ref=7483]
+          container
+            text "邮箱"
+            textbox [ref=7484]
+          container
+            text "电话"
+            textbox [ref=7485]
+          container
+            container
+              checkbox [ref=7486]
+              table
+                table_row
+                  table_cell
+            text "主要联系人"
+        container
+          button [ref=7487, loc=role:button[name="取消"]]
+            text "取消"
+          button [ref=7488]
+            text "新增合作伙伴"
+  svg_root
+  svg_root
+  svg_root
+  svg_root
+  svg_root
+  svg_root

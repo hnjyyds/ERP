@@ -1,0 +1,414 @@
+root
+  container
+    container
+      container
+        container "新裴贸易 业务管理系统"
+          container "D-DUTCH"
+            text "D-DUTCH"
+          container
+            text "新裴贸易"
+            text "业务管理系统"
+        container "主导航"
+          anchor [ref=7573, loc=href:/, url=http://localhost:8080/]
+            svg_root
+            text "工作台"
+          container "业务模块"
+            container
+              button [ref=7574]
+                svg_root
+                text "基础资料"
+                svg_root
+              container
+                anchor [ref=7575, loc=href:/masterdata/products, url=http://localhost:8080/masterdata/products]
+                  svg_root
+                  text "商品资料"
+                anchor [ref=7576, loc=href:/masterdata/suppliers, url=http://localhost:8080/masterdata/suppliers]
+                  svg_root
+                  text "供应商资料"
+                anchor [ref=7577, loc=href:/masterdata/customers, url=http://localhost:8080/masterdata/customers]
+                  svg_root
+                  text "客户资料"
+                anchor [ref=7578, loc=href:/masterdata/partners, url=http://localhost:8080/masterdata/partners]
+                  svg_root
+                  text "合作伙伴"
+                anchor [ref=7579, loc=href:/masterdata/document-parties, url=http://localhost:8080/masterdata/document-parties]
+                  svg_root
+                  text "单证资料"
+            container
+              button [ref=7580]
+                svg_root
+                text "订单流程"
+                svg_root
+              container
+                anchor [ref=7605, loc=href:/sales/contracts, url=http://localhost:8080/sales/contracts]
+                  svg_root
+                  text "出口合同"
+                anchor [ref=7606, loc=href:/purchase/contracts, url=http://localhost:8080/purchase/contracts]
+                  svg_root
+                  text "采购合同"
+                anchor [ref=7607, loc=href:/sales/quotations, url=http://localhost:8080/sales/quotations]
+                  svg_root
+                  text "出口报价"
+                anchor [ref=7608, loc=href:/sales/shipments, url=http://localhost:8080/sales/shipments]
+                  svg_root
+                  text "出货明细"
+            container
+              button [ref=7581]
+                svg_root
+                text "QC / 跟单"
+                svg_root
+              container
+                anchor [ref=7609, loc=href:/quality/inspections, url=http://localhost:8080/quality/inspections]
+                  svg_root
+                  text "QC 中心"
+                anchor [ref=7610, loc=href:/quality/tasks, url=http://localhost:8080/quality/tasks]
+                  svg_root
+                  text "我的 QC 任务"
+                anchor [ref=7611, loc=href:/purchase/followup, url=http://localhost:8080/purchase/followup]
+                  svg_root
+                  text "跟单中心"
+                anchor [ref=7612, loc=href:/sample/records, url=http://localhost:8080/sample/records]
+                  svg_root
+                  text "样品登记"
+                anchor [ref=7613, loc=href:/sample/requests, url=http://localhost:8080/sample/requests]
+                  svg_root
+                  text "打样管理"
+                anchor [ref=7614, loc=href:/sample/deliveries, url=http://localhost:8080/sample/deliveries]
+                  svg_root
+                  text "寄样管理"
+            container
+              button [ref=7582]
+                svg_root
+                text "仓库"
+                svg_root
+              container
+                anchor [ref=7615, loc=href:/warehouse/inbound-orders, url=http://localhost:8080/warehouse/inbound-orders]
+                  svg_root
+                  text "入仓"
+                anchor [ref=7616, loc=href:/warehouse/inbound-plans, url=http://localhost:8080/warehouse/inbound-plans]
+                  svg_root
+                  text "入库计划"
+                anchor [ref=7617, loc=href:/warehouse/outbound-plans, url=http://localhost:8080/warehouse/outbound-plans]
+                  svg_root
+                  text "出库计划"
+                anchor [ref=7618, loc=href:/warehouse/outbound-orders, url=http://localhost:8080/warehouse/outbound-orders]
+                  svg_root
+                  text "货物出库"
+                anchor [ref=7619, loc=href:/warehouse/stocktakes, url=http://localhost:8080/warehouse/stocktakes]
+                  svg_root
+                  text "库存盘点"
+            container
+              button [ref=7583]
+                svg_root
+                text "财务经营"
+                svg_root
+              container
+                button [ref=7620]
+                  svg_root
+                  text "财务摘要"
+                  svg_root
+                container
+                  anchor [ref=7621, loc=href:/finance/overview, url=http://localhost:8080/finance/overview]
+                    text "经营总览"
+                  anchor [ref=7622, loc=href:/finance/receipts, url=http://localhost:8080/finance/receipts]
+                    text "收款管理"
+                  anchor [ref=7623, loc=href:/finance/payments, url=http://localhost:8080/finance/payments]
+                    text "付款管理"
+                  anchor [ref=7624, loc=href:/finance/fees, url=http://localhost:8080/finance/fees]
+                    text "付费管理"
+                  anchor [ref=7625, loc=href:/finance/tax, url=http://localhost:8080/finance/tax]
+                    text "核销退税"
+                  anchor [ref=7626, loc=href:/finance/misc, url=http://localhost:8080/finance/misc]
+                    text "杂费管理"
+                  anchor [ref=7627, loc=href:/finance/settlement, url=http://localhost:8080/finance/settlement]
+                    text "结算核算"
+                  anchor [ref=7628, loc=href:/finance/reimbursements, url=http://localhost:8080/finance/reimbursements]
+                    text "报销管理"
+                  anchor [ref=7629, loc=href:/finance/port-data, url=http://localhost:8080/finance/port-data]
+                    text "口岸数据"
+                  anchor [ref=7630, loc=href:/finance/reports, url=http://localhost:8080/finance/reports]
+                    text "财务报表"
+                anchor [ref=7631, loc=href:/reporting, url=http://localhost:8080/reporting]
+                  svg_root
+                  text "老板看板"
+            container
+              button [ref=7584]
+                svg_root
+                text "系统设置"
+                svg_root
+              container
+                anchor [ref=7632, loc=href:/organization/users, url=http://localhost:8080/organization/users]
+                  svg_root
+                  text "组织管理"
+                anchor [ref=7633, loc=href:/system/mcp, url=http://localhost:8080/system/mcp]
+                  svg_root
+                  text "MCP 接入"
+                anchor [ref=7634, loc=href:/system/audit-logs, url=http://localhost:8080/system/audit-logs]
+                  svg_root
+                  text "审计日志"
+            container
+              button [ref=7585]
+                svg_root
+                text "采购单据"
+                svg_root
+              container
+                anchor [ref=7635, loc=href:/purchase/inquiries, url=http://localhost:8080/purchase/inquiries]
+                  svg_root
+                  text "采购询价"
+                anchor [ref=7636, loc=href:/purchase/invoice-notices, url=http://localhost:8080/purchase/invoice-notices]
+                  svg_root
+                  text "开票通知"
+      container
+        container
+          container
+            paragraph
+              text "业务模块"
+            heading
+              text "单证资料"
+          container
+            button "通知" [ref=7586, loc=css:button[aria-label="通知"]]
+              svg_root
+              container "41"
+                text "4"
+                text "1"
+            button "系统设置" [ref=7587, loc=css:button[aria-label="系统设置"]]
+              svg_root
+        container
+          container "单证资料概览"
+            container
+              text "单证资料"
+              text "3"
+            container
+              text "默认资料"
+              text "1"
+            container
+              text "收货人"
+              text "2"
+            container
+              text "开证行"
+              text "0"
+          container
+            container
+              container
+                svg_root
+                heading
+                  text "单证资料列表"
+              form
+                container
+                  text "搜索"
+                  textbox [ref=7588, loc=css:input[placeholder="编号 / 名称 / 客户 / 银行 / 联系人"]]
+                    text "编号 / 名称 / 客户 / 银行 / 联系人"
+                container
+                  text "类型"
+                  container
+                    container "全部类型"
+                      text "全部类型"
+                      comboboxgrouping [ref=7589]
+                    image "down"
+                      svg_root
+                container
+                  text "状态"
+                  container
+                    container "全部状态"
+                      text "全部状态"
+                      comboboxgrouping [ref=7590]
+                    image "down"
+                      svg_root
+                container
+                  button [ref=7591, loc=role:button[name="查询"]]
+                    svg_root
+                    text "查询"
+                  button [ref=7592]
+                    svg_root
+                    text "新增单证资料"
+            container
+              table
+                table_row
+                  table_cell
+              container
+                container [ref=7593]
+                  table
+                    table_row
+                      table_cell
+                        text "编号"
+                      table_cell
+                        text "名称"
+                      table_cell
+                        text "类型"
+                      table_cell
+                        text "关联客户"
+                      table_cell
+                        text "国家/地区"
+                      table_cell
+                        text "状态"
+                      table_cell
+                        text "入口"
+                    table_row
+                      table_cell
+                        button [ref=7594, loc=role:button[name="UIQA-20261117-05-DP01"]]
+                          text "UIQA-20261117-05-DP01"
+                      table_cell
+                        text "UIQA测试收货人01"
+                      table_cell
+                        text "收货人"
+                      table_cell
+                        text "QA261112 测试客户"
+                      table_cell
+                        text "中国"
+                      table_cell
+                        text "启用"
+                      table_cell
+                        button [ref=7595]
+                          text "查看详情"
+                    table_row
+                      table_cell
+                        button [ref=7596, loc=role:button[name="UIQA-20261117-05-D01"]]
+                          text "UIQA-20261117-05-D01"
+                      table_cell
+                        text "UIQA全量验收通知人"
+                      table_cell
+                        text "通知人"
+                      table_cell
+                        text "QA261112 测试客户"
+                      table_cell
+                        text "CN"
+                      table_cell
+                        text "停用"
+                      table_cell
+                        button [ref=7597]
+                          text "查看详情"
+                    table_row
+                      table_cell
+                        button [ref=7598, loc=role:button[name="QA261112-D01"]]
+                          text "QA261112-D01"
+                      table_cell
+                        text "QA261112 测试收货人"
+                      table_cell
+                        text "收货人"
+                      table_cell
+                        text "QA261112 测试客户"
+                      table_cell
+                        text "DE"
+                      table_cell
+                        text "启用"
+                      table_cell
+                        button [ref=7599]
+                          text "查看详情"
+                unordered_list
+                  list_item
+                    text "共 3 条"
+                  list_item "上一页"
+                    button [ref=7600]
+                      image "left"
+                        svg_root
+                  list_item "1" [ref=7601]
+                    anchor [ref=7602]
+                      text "1"
+                  list_item "下一页"
+                    button [ref=7603]
+                      image "right"
+                        svg_root
+                  list_item
+                    container "50 条/页"
+                      text "50 条/页"
+                      comboboxgrouping "页码" [ref=7604, loc=css:input[aria-label="页码"]]
+                    image "down"
+                      svg_root
+              table
+                table_row
+                  table_cell
+    dialog "新增单证资料"
+      button "Close" [ref=7637, loc=css:button[aria-label="Close"]]
+        container "关闭"
+          image "close"
+            svg_root
+      text "新增单证资料"
+      form [ref=7638]
+        container
+          container
+            container
+              text "编号"
+              text "*"
+            textbox [ref=7639]
+          container
+            text "类型"
+            container
+              container "收货人"
+                text "收货人"
+                comboboxgrouping [ref=7640]
+              image "down"
+                svg_root
+          container
+            text "状态"
+            container
+              container "启用"
+                text "启用"
+                comboboxgrouping [ref=7641]
+              image "down"
+                svg_root
+          container
+            container
+              text "显示名称"
+              text "*"
+            textbox [ref=7642]
+          container
+            text "关联客户"
+            container
+              container
+                text "按客户编号或名称搜索"
+                comboboxgrouping "关联客户" [ref=7643, loc=css:input[aria-label="关联客户"]]
+              image "down"
+                svg_root
+          container
+            container
+              text "国家/地区"
+              text "*"
+            textbox [ref=7644]
+          container
+            text "地址"
+            textbox [ref=7645]
+        container
+          text "联系人与银行资料"
+          container
+            container
+              text "联系人"
+              textbox [ref=7646]
+            container
+              text "邮箱"
+              textbox [ref=7647]
+            container
+              text "电话"
+              textbox [ref=7648]
+            container
+              text "银行名称"
+              textbox [ref=7649]
+            container
+              text "SWIFT"
+              textbox [ref=7650]
+            container
+              text "账号"
+              textbox [ref=7651]
+            container
+              text "税号"
+              textbox [ref=7652]
+            container
+              container
+                checkbox [ref=7653]
+                table
+                  table_row
+                    table_cell
+              text "设为默认资料"
+            container
+              text "备注"
+              textbox [ref=7654]
+        container
+          button [ref=7655, loc=role:button[name="取消"]]
+            text "取消"
+          button [ref=7656]
+            text "新增单证资料"
+  svg_root
+  svg_root
+  svg_root
+  svg_root
+  svg_root
+  svg_root

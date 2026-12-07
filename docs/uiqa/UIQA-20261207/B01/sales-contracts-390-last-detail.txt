@@ -1,0 +1,402 @@
+root
+  container
+    container
+      container "新裴贸易 业务管理系统"
+        text "新裴贸易"
+        text "业务管理系统"
+      button "业务导航" [ref=17680, loc=css:button[aria-label="业务导航"]]
+        svg_root
+        text "导航"
+    container
+      container
+        paragraph
+          text "业务模块"
+        heading
+          text "出口合同"
+        button "通知" [ref=17681, loc=css:button[aria-label="通知"]]
+          svg_root
+          container "41"
+            text "4"
+            text "1"
+        button "系统设置" [ref=17682, loc=css:button[aria-label="系统设置"]]
+          svg_root
+      container
+        container "出口合同概览"
+          text "合同数"
+          text "2"
+          text "待审批"
+          text "0"
+          text "已审批"
+          text "1"
+          text "合同金额"
+          text "USD 562.50"
+          container
+            text "预收款"
+            text "USD 0.00"
+        container
+          container
+            container
+              svg_root
+              heading
+                text "合同明细"
+            button [ref=17698, loc=role:button[name="返回列表"]]
+              svg_root
+              text "返回列表"
+          unordered_list
+            container
+              list_item
+                text "状态/回签"
+              list_item
+                text "已审批"
+                text "/"
+                text "未回签"
+            container
+              list_item
+                text "客户"
+              list_item
+                text "QA261112 测试客户"
+            container
+              list_item
+                text "业务员"
+              list_item
+                text "系统管理员"
+            container
+              list_item
+                text "贸易条款"
+              list_item
+                text "FOB Ningbo"
+            container
+              list_item
+                text "付款条款"
+              list_item
+                text "30% deposit,70% before shipment"
+            container
+              list_item
+                text "合同金额"
+              list_item
+                text "USD 512.50"
+            container
+              list_item
+                text "已采购/已出货"
+              list_item
+                text "0"
+                text "/"
+                text "20"
+            container
+              list_item
+                text "来源报价"
+              list_item
+                text "未关联"
+          container
+            text "合同备注"
+            paragraph
+              text "QA261112 全流程测试出口合同"
+          container
+            button [ref=17699, loc=role:button[name="载入编辑"]]
+              text "载入编辑"
+            button [ref=17700, loc=role:button[name="提交审批"]]
+              text "提交审批"
+            button [ref=17701, loc=role:button[name="审批通过"]]
+              text "审批通过"
+            button [ref=17702, loc=role:button[name="导出 PDF"]]
+              text "导出 PDF"
+            button [ref=17703, loc=role:button[name="打印单据"]]
+              text "打印单据"
+            button [ref=17704, loc=role:button[name="作废合同"]]
+              text "作废合同"
+          container
+            form
+              text "客户回签"
+              container
+                text "回签人"
+                textbox [ref=17705]
+              container
+                text "回签日期"
+                textbox [ref=17706]
+                  spinbutton "年" [ref=17707]
+                    text "2026"
+                  text "/"
+                  spinbutton "月" [ref=17708]
+                    text "11"
+                  text "/"
+                  spinbutton "日" [ref=17709]
+                    text "12"
+              container
+                text "回签方式"
+                textbox [ref=17710]
+                  text "email_scan"
+              container
+                text "回签文件号"
+                textbox [ref=17711]
+              container
+                text "回签备注"
+                textbox [ref=17712]
+              button [ref=17713, loc=role:button[name="登记回签"]]
+                text "登记回签"
+            form
+              text "预收款"
+              container
+                text "水单号"
+                textbox [ref=17714]
+                  text "AR-EC-F8D7RX-1"
+              container
+                text "收款日期"
+                textbox [ref=17715]
+                  spinbutton "年" [ref=17716]
+                    text "2026"
+                  text "/"
+                  spinbutton "月" [ref=17717]
+                    text "12"
+                  text "/"
+                  spinbutton "日" [ref=17718]
+                    text "07"
+              container
+                text "金额"
+                spinbutton [ref=17719]
+              container
+                text "付款方"
+                textbox [ref=17720]
+                  text "QA261112 测试客户"
+              container
+                text "收款备注"
+                textbox [ref=17721]
+              button [ref=17722, loc=role:button[name="关联预收款"]]
+                text "关联预收款"
+          container
+            table
+              table_row
+                table_cell
+            container [ref=17723]
+              container [ref=17724]
+                table
+                  table_row
+                    table_cell
+                      text "商品编号"
+                    table_cell
+                      text "商品名称"
+                    table_cell
+                      text "条形码"
+                    table_cell
+                      text "规格"
+                    table_cell
+                      text "型号"
+                    table_cell
+                      text "数量"
+                    table_cell
+                      text "销售单价"
+                    table_cell
+                      text "金额"
+                    table_cell
+                      text "已采购"
+                    table_cell
+                      text "已出货"
+                  table_row
+                    table_cell
+                      text "QA261112-P01"
+                    table_cell
+                      text "QA261112 验收测试围巾"
+                    table_cell
+                      text "-"
+                    table_cell
+                      text "-"
+                    table_cell
+                      text "-"
+                    table_cell
+                      text "50 pcs"
+                    table_cell
+                      text "USD 10.25"
+                    table_cell
+                      text "USD 512.50"
+                    table_cell
+                      text "0"
+                    table_cell
+                      text "20"
+            table
+              table_row
+                table_cell
+          text "暂无商品图片"
+          unordered_list
+            list_item
+              text "未采购数量"
+            list_item
+              text "50"
+            list_item
+              text "未出货金额"
+            list_item
+              text "USD 307.50"
+            list_item
+              text "预收款合计"
+            list_item
+              text "USD 0.00"
+            list_item
+              text "客户回签日"
+            list_item
+              text "-"
+          text "历史询报价参考"
+          text "1 条"
+          container
+            table
+              table_row
+                table_cell
+            container [ref=17725]
+              table
+                table_row
+                  table_cell
+                    text "报价单"
+                  table_cell
+                    text "客户"
+                  table_cell
+                    text "日期"
+                  table_cell
+                    text "金额"
+                table_row
+                  table_cell
+                    text "QT-A33KVZ"
+                  table_cell
+                    text "QA261112 测试客户"
+                  table_cell
+                    text "2026-11-12"
+                  table_cell
+                    text "USD 50.00"
+            table
+              table_row
+                table_cell
+          text "合同采购情况"
+          text "1 条"
+          container
+            table
+              table_row
+                table_cell
+            container [ref=17726]
+              table
+                table_row
+                  table_cell
+                    text "商品编号"
+                  table_cell
+                    text "商品名称"
+                  table_cell
+                    text "合同数量"
+                  table_cell
+                    text "已采购"
+                  table_cell
+                    text "未采购"
+                  table_cell
+                    text "状态"
+                table_row
+                  table_cell
+                    text "QA261112-P01"
+                  table_cell
+                    text "QA261112 验收测试围巾"
+                  table_cell
+                    text "50"
+                  table_cell
+                    text "0"
+                  table_cell
+                    text "50"
+                  table_cell
+                    text "未开始"
+            table
+              table_row
+                table_cell
+          text "合同出货情况"
+          text "1 条"
+          container
+            table
+              table_row
+                table_cell
+            container [ref=17727]
+              container [ref=17728]
+                table
+                  table_row
+                    table_cell
+                      text "商品编号"
+                    table_cell
+                      text "商品名称"
+                    table_cell
+                      text "计划出运日"
+                    table_cell
+                      text "合同数量"
+                    table_cell
+                      text "已出货"
+                    table_cell
+                      text "未出货"
+                    table_cell
+                      text "未出货金额"
+                    table_cell
+                      text "状态"
+                  table_row
+                    table_cell
+                      text "QA261112-P01"
+                    table_cell
+                      text "QA261112 验收测试围巾"
+                    table_cell
+                      text "2026-11-25"
+                    table_cell
+                      text "50"
+                    table_cell
+                      text "20"
+                    table_cell
+                      text "30"
+                    table_cell
+                      text "USD 307.50"
+                    table_cell
+                      text "部分完成"
+            table
+              table_row
+                table_cell
+          text "回签记录"
+          text "0 条"
+          container
+            table
+              table_row
+                table_cell
+            container [ref=17729]
+              table
+                table_row
+                  table_cell
+                    text "回签人"
+                  table_cell
+                    text "回签日期"
+                  table_cell
+                    text "方式"
+                  table_cell
+                    text "文件号"
+                  table_cell
+                    text "备注"
+                table_row
+                  table_cell
+                    text "暂无回签记录"
+            table
+              table_row
+                table_cell
+          text "预收款记录"
+          text "0 条"
+          container
+            table
+              table_row
+                table_cell
+            container [ref=17730]
+              table
+                table_row
+                  table_cell
+                    text "水单号"
+                  table_cell
+                    text "收款日期"
+                  table_cell
+                    text "付款方"
+                  table_cell
+                    text "金额"
+                  table_cell
+                    text "备注"
+                table_row
+                  table_cell
+                    text "暂无预收款记录"
+            table
+              table_row
+                table_cell
+  svg_root
+  svg_root
+  svg_root
+  svg_root
+  svg_root
+  svg_root

@@ -1,0 +1,7 @@
+ElementResolutionError: page.click failed: Locator loc=role:button[name="基础资料"] matched 0 elements. The page has been idle for 506ms with no DOM changes and no network requests in flight, so the target is not about to appear. Check the selector against a fresh snapshot, or use page.waitForSelector() when the element is expected later.
+    at #retryElementAction (file:////[eval1]:20568:31)
+    at async #withPage.sessionTimeoutMs.sessionTimeoutMs (file:////[eval1]:20672:29)
+    at async file:////[eval1]:17798:28
+[ego-browser:notice] Ego Lite update is available (current 0.6.4.28). Finish the current browser task, then ask the user before running `ego-browser upgrade`; re-read the ego-browser Skill afterward.
+
+ego's nodejs process exited with code 1.

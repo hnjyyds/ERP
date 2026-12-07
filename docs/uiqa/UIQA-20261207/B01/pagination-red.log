@@ -1,0 +1,92 @@
+
+> xinpei-trade-frontend@0.1.0 test
+> vitest run src/app/pages/__tests__/ProductsPage.test.tsx -t 页容量
+
+
+ RUN  v4.1.9 /Users/dev/Documents/新裴贸易/frontend
+
+ ❯ src/app/pages/__tests__/ProductsPage.test.tsx (19 tests | 2 failed | 17 skipped) 2523ms
+     × 页容量随页码写入 URL，重新挂载仍查询原来的记录区间 1509ms
+     × 浏览器历史变化同时恢复页码和页容量 1009ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 2 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/app/pages/__tests__/ProductsPage.test.tsx > ProductsPage > 页容量随页码写入 URL，重新挂载仍查询原来的记录区间
+AssertionError: expected null to be '20' // Object.is equality
+
+Ignored nodes: comments, script, style
+[36m<html>[39m
+  [36m<head />[39m
+  [36m<body>[39m
+    [36m<div />[39m
+  [36m</body>[39m
+[36m</html>[39m
+
+- Expected:
+"20"
+
++ Received:
+null
+
+ ❯ src/app/pages/__tests__/ProductsPage.test.tsx:123:65
+    121|     await waitFor(() => expect(listProducts).toHaveBeenCalled())
+    122|     act(() => { first.result.current.goToPage(1, 20) })
+    123|     await waitFor(() => expect(currentQuery().get('page_size')).toBe('…
+       |                                                                 ^
+    124|     act(() => { first.result.current.goToPage(3, 20) })
+    125|     await waitFor(() => expect(listProducts).toHaveBeenLastCalledWith(
+ ❯ runWithExpensiveErrorDiagnosticsDisabled node_modules/@testing-library/dom/dist/config.js:47:12
+ ❯ checkCallback node_modules/@testing-library/dom/dist/wait-for.js:124:77
+ ❯ Timeout.checkRealTimersCallback node_modules/@testing-library/dom/dist/wait-for.js:118:16
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/2]⎯
+
+ FAIL  src/app/pages/__tests__/ProductsPage.test.tsx > ProductsPage > 浏览器历史变化同时恢复页码和页容量
+AssertionError: expected "vi.fn()" to be called with arguments: [ ObjectContaining{…} ]
+
+Received:
+
+  1st vi.fn() call:
+
+  [
+-   ObjectContaining {
+-     "limit": 20,
+-     "offset": 40,
++   {
++     "limit": 50,
++     "offset": 100,
++     "q": undefined,
++     "status": undefined,
+    },
+  ]
+
+
+Number of calls: 1
+
+
+Ignored nodes: comments, script, style
+[36m<html>[39m
+  [36m<head />[39m
+  [36m<body>[39m
+    [36m<div />[39m
+  [36m</body>[39m
+[36m</html>[39m...
+ ❯ src/app/pages/__tests__/ProductsPage.test.tsx:139:46
+    137|     window.history.replaceState({}, '', '/masterdata/products?page=3&p…
+    138|     renderHook(() => useProductsPage({ detailId: null, onNavigate }))
+    139|     await waitFor(() => expect(listProducts).toHaveBeenCalledWith(
+       |                                              ^
+    140|       expect.objectContaining({ limit: 20, offset: 40 }),
+    141|     ))
+ ❯ runWithExpensiveErrorDiagnosticsDisabled node_modules/@testing-library/dom/dist/config.js:47:12
+ ❯ checkCallback node_modules/@testing-library/dom/dist/wait-for.js:124:77
+ ❯ Timeout.checkRealTimersCallback node_modules/@testing-library/dom/dist/wait-for.js:118:16
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/2]⎯
+
+
+ Test Files  1 failed (1)
+      Tests  2 failed | 17 skipped (19)
+   Start at  15:33:38
+   Duration  8.61s (transform 1.25s, setup 2.72s, import 1.49s, tests 2.52s, environment 1.55s)
+

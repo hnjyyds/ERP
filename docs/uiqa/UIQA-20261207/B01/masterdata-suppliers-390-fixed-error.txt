@@ -1,0 +1,166 @@
+root
+  container
+    container
+      container
+        container "新裴贸易 业务管理系统"
+          text "新裴贸易"
+          text "业务管理系统"
+        button "业务导航" [ref=15217, loc=css:button[aria-label="业务导航"]]
+          svg_root
+          text "导航"
+      container
+        container
+          container
+            paragraph
+              text "业务模块"
+            heading
+              text "供应商资料"
+          container
+            button "通知" [ref=15218, loc=css:button[aria-label="通知"]]
+              svg_root
+              container "41"
+                text "4"
+                text "1"
+            button "系统设置" [ref=15219, loc=css:button[aria-label="系统设置"]]
+              svg_root
+        container
+          container "供应商概览"
+            container
+              text "供应商"
+              text "3"
+            container
+              text "启用"
+              text "2"
+            container
+              text "联系人"
+              text "4"
+            container
+              text "有信用资料"
+              text "3"
+          container
+            container
+              container
+                svg_root
+                heading
+                  text "供应商资料"
+              form
+                container
+                  text "搜索"
+                  textbox [ref=15220, loc=css:input[placeholder="供应商编号 / 中英文名称 / 联系人"]]
+                    text "UIQA-FAIL-20261207"
+                container
+                  button "查询供应商" [ref=15221, loc=css:button[aria-label="查询供应商"]]
+                    svg_root
+                  button [ref=15222, loc=role:button[name="新增供应商"]]
+                    svg_root
+                    text "新增供应商"
+                  button "高级筛选" [ref=15223, loc=css:button[aria-label="高级筛选"]]
+                    svg_root
+                  button "设置列视图" [ref=15224, loc=css:button[aria-label="设置列视图"]]
+                    svg_root
+            alert
+              image "close-circle"
+                svg_root
+              container
+                text "加载失败"
+                text "当前查询未完成，以下列表与统计仍为上次成功结果，请重试更新。"
+              button [ref=15237, loc=role:button[name="重 试"]]
+                text "重 试"
+            container
+              table
+                table_row
+                  table_cell
+              container
+                container [ref=15225]
+                  container [ref=15226]
+                    table
+                      table_row
+                        table_cell
+                          text "编号"
+                        table_cell
+                          text "中文名称"
+                        table_cell
+                          text "英文名称"
+                        table_cell
+                          text "国家/地区"
+                        table_cell
+                          text "联系人"
+                        table_cell
+                          text "状态"
+                        table_cell
+                          text "入口"
+                      table_row
+                        table_cell
+                          button [ref=15227, loc=role:button[name="UIQA-20261117-05-S01"]]
+                            text "UIQA-20261117-05-S01"
+                        table_cell
+                          text "UIQA全量验收停用供应商样本"
+                        table_cell
+                          text "UIQA Inactive Supplier Test Record"
+                        table_cell
+                          text "CN"
+                        table_cell
+                          text "UIQA测试联系人"
+                        table_cell
+                          text "停用"
+                        table_cell
+                          button [ref=15228]
+                            text "查看详情"
+                      table_row
+                        table_cell
+                          button [ref=15229, loc=role:button[name="UI261114-S01"]]
+                            text "UI261114-S01"
+                        table_cell
+                          text "演示供应商｜江南织造"
+                        table_cell
+                          text "Demo Jiangnan Textile"
+                        table_cell
+                          text "中国"
+                        table_cell
+                          text "演示联系人李先生"
+                        table_cell
+                          text "启用"
+                        table_cell
+                          button [ref=15230]
+                            text "查看详情"
+                      table_row
+                        table_cell
+                          button [ref=15231, loc=role:button[name="QA261112-S01"]]
+                            text "QA261112-S01"
+                        table_cell
+                          text "QA261112 测试供应商"
+                        table_cell
+                          text "QA261112 Supplier"
+                        table_cell
+                          text "CN"
+                        table_cell
+                          text "QA261112 联系人"
+                        table_cell
+                          text "启用"
+                        table_cell
+                          button [ref=15232]
+                            text "查看详情"
+                unordered_list
+                  list_item
+                    text "共 3 条"
+                  list_item "上一页"
+                    button [ref=15233]
+                      image "left"
+                        svg_root
+                  list_item "1" [ref=15234]
+                    anchor [ref=15235]
+                      text "1"
+                  list_item "下一页"
+                    button [ref=15236]
+                      image "right"
+                        svg_root
+              table
+                table_row
+                  table_cell
+    text "查询供应商"
+  svg_root
+  svg_root
+  svg_root
+  svg_root
+  svg_root
+  svg_root

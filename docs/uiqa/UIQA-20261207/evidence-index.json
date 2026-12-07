@@ -1,0 +1,36 @@
+{
+  "core_scenes": [
+    {
+      "batch": "B01",
+      "file": "inventory.json",
+      "scene_records": 66
+    },
+    {
+      "batch": "B01",
+      "file": "queries.json",
+      "scene_records": 55
+    },
+    {
+      "batch": "B01",
+      "file": "forms.json",
+      "scene_records": 88
+    },
+    {
+      "batch": "B02",
+      "file": "inventory.json",
+      "scene_records": 66
+    },
+    {
+      "batch": "B02",
+      "file": "queries.json",
+      "scene_records": 55
+    },
+    {
+      "batch": "B02",
+      "file": "forms.json",
+      "scene_records": 80
+    }
+  ],
+  "core_scene_records": 410,
+  "note": "仅统计默认/滚动、关键词/详情、表单生命周期的基础场景，不把页×视口当作新页面；其他专项复验见统一缺陷清单链接。记录数不等于检查项通过数。"
+}
