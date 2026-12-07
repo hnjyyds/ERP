@@ -155,7 +155,7 @@ describe('TradingPartnerPage', () => {
       expect(before.some((text) => text?.endsWith(`: ${value}`))).toBe(true)
     }
 
-    await userEvent.click(screen.getByTitle('2'))
+    await userEvent.click(await screen.findByTitle('2'))
 
     await waitFor(() =>
       expect(listEntity).toHaveBeenLastCalledWith(

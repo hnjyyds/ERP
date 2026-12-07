@@ -1,7 +1,8 @@
 import { describe, it, expect, vi, beforeEach, afterEach } from 'vitest'
-import { act, fireEvent, render, screen, waitFor, within } from '@testing-library/react'
+import { act, fireEvent, render, renderHook, screen, waitFor, within } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
 import { useState } from 'react'
+import { useProductsPage } from '@/app/pages/masterdata/products/hooks/useProductsPage'
 
 vi.mock('@/api', async (importOriginal) => {
   const actual = await importOriginal<typeof import('@/api')>()
@@ -115,6 +116,38 @@ describe('ProductsPage', () => {
     expect(screen.getByPlaceholderText('编号 / 中文 / 英文 / 海关编码')).toHaveValue('ABC')
   })
 
+  it('页容量随页码写入 URL，重新挂载仍查询原来的记录区间', async () => {
+    const first = renderHook(() => useProductsPage({ detailId: null, onNavigate }))
+    await waitFor(() => expect(listProducts).toHaveBeenCalled())
+    act(() => { first.result.current.goToPage(1, 20) })
+    await waitFor(() => expect(currentQuery().get('page_size')).toBe('20'))
+    act(() => { first.result.current.goToPage(3, 20) })
+    await waitFor(() => expect(listProducts).toHaveBeenLastCalledWith(
+      expect.objectContaining({ limit: 20, offset: 40 }),
+    ))
+    first.unmount()
+    vi.mocked(listProducts).mockClear()
+    renderHook(() => useProductsPage({ detailId: null, onNavigate }))
+    await waitFor(() => expect(listProducts).toHaveBeenCalledWith(
+      expect.objectContaining({ limit: 20, offset: 40 }),
+    ))
+  })
+
+  it('浏览器历史变化同时恢复页码和页容量', async () => {
+    window.history.replaceState({}, '', '/masterdata/products?page=3&page_size=20')
+    renderHook(() => useProductsPage({ detailId: null, onNavigate }))
+    await waitFor(() => expect(listProducts).toHaveBeenCalledWith(
+      expect.objectContaining({ limit: 20, offset: 40 }),
+    ))
+    act(() => {
+      window.history.pushState({}, '', '/masterdata/products?page=2&page_size=100')
+      window.dispatchEvent(new PopStateEvent('popstate'))
+    })
+    await waitFor(() => expect(listProducts).toHaveBeenLastCalledWith(
+      expect.objectContaining({ limit: 100, offset: 100 }),
+    ))
+  })
+
   it('提交查询时写入 URL 并回到第一页', async () => {
     window.history.replaceState({}, '', '/masterdata/products?page=3')
     const user = userEvent.setup()
@@ -139,7 +172,7 @@ describe('ProductsPage', () => {
     render(<ProductsPage detailId={null} onNavigate={onNavigate} />)
 
     await waitFor(() => expect(screen.getByTitle('2')).toBeTruthy())
-    await user.click(screen.getByTitle('2'))
+    await user.click(await screen.findByTitle('2'))
 
     await waitFor(() => {
       expect(listProducts).toHaveBeenLastCalledWith({ q: undefined, limit: 50, offset: 50 })
@@ -411,7 +444,9 @@ describe('ProductsPage', () => {
         summary: { with_image_count: 0, accessory_count: 0 },
       })
 
-    render(<ProductsPage detailId={null} onNavigate={onNavigate} />)
+    await act(async () => {
+      render(<ProductsPage detailId={null} onNavigate={onNavigate} />)
+    })
 
     expect(await screen.findByText('加载失败')).toBeTruthy()
     expect(screen.queryByText('完成首次录入后，这里会显示对应记录')).toBeNull()
@@ -483,7 +518,7 @@ describe('ProductsPage', () => {
     render(<ProductsPage detailId="product-1" onNavigate={onNavigate} />)
 
     expect(await screen.findByText('商品明细')).toBeInTheDocument()
-    expect(screen.getByText('配件一')).toBeInTheDocument()
+    expect(await screen.findByText('配件一')).toBeInTheDocument()
     expect(await screen.findByText('客户乙')).toBeInTheDocument()
     expect(await screen.findByText('出货明细')).toBeInTheDocument()
     expect(await screen.findByText('测试摘要')).toBeInTheDocument()

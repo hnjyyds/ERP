@@ -1,4 +1,3 @@
-import { Select } from 'antd'
 import type { ReactNode } from 'react'
 
 import type {
@@ -49,36 +48,34 @@ export function customerOptionLabel(customer: Customer): string {
   return [customer.code, customerDisplayName(customer), customer.country].filter(Boolean).join(' / ')
 }
 
-export function renderCustomerOptions(customers: Customer[]): ReactNode {
-  return customers.map((customer) => {
-    const displayName = customerDisplayName(customer)
-    const description = [customer.code, customer.country].filter(Boolean).join(' · ')
-    return (
-      <Select.Option key={customer.id} value={customer.id} label={displayName}>
-        <div className="remote-select-option">
-          <span className="remote-select-option-title">{displayName}</span>
-          <span className="remote-select-option-desc">{description}</span>
-        </div>
-      </Select.Option>
-    )
-  })
+export function buildCustomerOptions(customers: Customer[]) {
+  return customers.map((customer) => ({
+    value: customer.id,
+    label: customerDisplayName(customer),
+    description: [customer.code, customer.country].filter(Boolean).join(' · '),
+  }))
+}
+
+/** label 保持纯业务文本供 AX 读取，双行内容仅在可视层渲染。 */
+export function renderContractSelectOption(option: { data: { label?: ReactNode; description?: string } }) {
+  return (
+    <div className="remote-select-option">
+      <span className="remote-select-option-title">{option.data.label}</span>
+      {option.data.description ? <span className="remote-select-option-desc">{option.data.description}</span> : null}
+    </div>
+  )
 }
 
 export function assignableUserOptionLabel(user: AssignableUser): string {
   return [user.display_name, user.username, user.department_name].filter(Boolean).join(' / ')
 }
 
-export function renderAssignableUserOptions(users: AssignableUser[]): ReactNode {
-  return users.map((user) => (
-    <Select.Option key={user.id} value={user.id} label={user.display_name}>
-      <div className="remote-select-option">
-        <span className="remote-select-option-title">{user.display_name}</span>
-        <span className="remote-select-option-desc">
-          {[user.username, user.department_name].filter(Boolean).join(' · ')}
-        </span>
-      </div>
-    </Select.Option>
-  ))
+export function buildAssignableUserOptions(users: AssignableUser[]) {
+  return users.map((user) => ({
+    value: user.id,
+    label: user.display_name,
+    description: [user.username, user.department_name].filter(Boolean).join(' · '),
+  }))
 }
 
 export function contractProgressStatusLabel(value: string): string {

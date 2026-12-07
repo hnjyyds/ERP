@@ -8,8 +8,9 @@ import type { PurchaseInvoiceNotice } from '@/api'
 import { t } from '@/app/appI18n'
 import { formatMoney } from '@/app/pages/appHelpers'
 import { purchaseInvoiceNoticeStatusOptions } from '@/shared/formOptions'
-import { FormSelect, ListPageShell } from '@/shared/ui'
-import { ListEmptyState } from '@/shared/ui/ListEmptyState'
+import { FormSelect, ListPageShell, RemoteSelect } from '@/shared/ui'
+import { fetchSupplierSelectOptions, resolveSupplierSelectOption } from '@/shared/entityOptions'
+import { ListEmptyState, ListRefreshError } from '@/shared/ui/ListEmptyState'
 import {
   purchaseInvoiceNoticeStatusLabel,
 } from '../invoiceNoticeHelpers'
@@ -84,10 +85,13 @@ export function PurchaseInvoiceNoticesListView({ model }: Props) {
           </label>
           <label>
             {t('purchase.invoiceNotice.list.supplierFilter')}
-            <Input
+            <RemoteSelect
+              ariaLabel={t('purchase.invoiceNotice.list.supplierFilter')}
+              fetchOptions={fetchSupplierSelectOptions}
+              resolveOption={resolveSupplierSelectOption}
               value={supplierFilter}
               placeholder={t('purchase.invoiceNotice.list.supplierFilterPlaceholder')}
-              onChange={(event) => setSupplierFilter(event.target.value)}
+              onChange={(value) => setSupplierFilter(value)}
             />
           </label>
           <label>
@@ -109,6 +113,11 @@ export function PurchaseInvoiceNoticesListView({ model }: Props) {
         </form>
       }
     >
+      <ListRefreshError
+        error={loadError}
+        hasData={notices.length > 0}
+        onRetry={() => void model.loadNotices()}
+      />
       <Table<PurchaseInvoiceNotice>
         locale={{
           emptyText: (

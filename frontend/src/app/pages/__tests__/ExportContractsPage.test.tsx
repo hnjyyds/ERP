@@ -528,7 +528,7 @@ describe('ExportContractsPage', () => {
     expect(screen.getByText('待审批: 3')).toBeInTheDocument()
     expect(screen.getByText('已审批: 2')).toBeInTheDocument()
 
-    await userEvent.click(screen.getByTitle('2'))
+    await userEvent.click(await screen.findByTitle('2'))
 
     await waitFor(() => {
       expect(api.listExportContracts).toHaveBeenCalledWith(

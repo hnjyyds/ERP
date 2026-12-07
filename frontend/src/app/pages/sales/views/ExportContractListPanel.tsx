@@ -4,14 +4,15 @@ import type { MouseEvent } from 'react'
 
 import type { Customer, ExportContract } from '@/api'
 import { FormSelect, ListPageShell } from '@/shared/ui'
-import { ListEmptyState } from '@/shared/ui/ListEmptyState'
+import { ListEmptyState, ListRefreshError } from '@/shared/ui/ListEmptyState'
 import { exportContractStatusOptions } from '@/shared/formOptions'
 import { formatDate, formatMoney } from '@/app/pages/appHelpers'
 import { t } from '@/app/appI18n'
 
 import {
   exportContractStatusLabel,
-  renderCustomerOptions,
+  buildCustomerOptions,
+  renderContractSelectOption,
   signatureStatusLabel,
 } from '../exportContractHelpers'
 import type { ExportContractsListModel } from '../hooks/useExportContractsList'
@@ -89,15 +90,14 @@ export function ExportContractListPanel({
             popupMatchSelectWidth={360}
             onSearch={onCustomerSearch}
             onChange={(value) => model.setCustomerFilter(value ?? '')}
-          >
-            {model.customerFilter &&
-            !customers.some((customer) => customer.id === model.customerFilter) ? (
-              <Select.Option key={model.customerFilter} value={model.customerFilter}>
-                {model.customerFilter}
-              </Select.Option>
-            ) : null}
-            {renderCustomerOptions(customers)}
-          </Select>
+            optionRender={renderContractSelectOption}
+            options={[
+              ...(model.customerFilter && !customers.some((customer) => customer.id === model.customerFilter)
+                ? [{ value: model.customerFilter, label: model.customerFilter }]
+                : []),
+              ...buildCustomerOptions(customers),
+            ]}
+          />
         </label>
         <Button htmlType="submit" icon={<Search size={16} />}>
           {t('sales.contract.list.query')}
@@ -107,6 +107,11 @@ export function ExportContractListPanel({
         </Button>
       </form>
 
+      <ListRefreshError
+        error={model.loadError}
+        hasData={model.contracts.length > 0}
+        onRetry={() => void model.loadContracts()}
+      />
       <Table<ExportContract>
         locale={{
           emptyText: (

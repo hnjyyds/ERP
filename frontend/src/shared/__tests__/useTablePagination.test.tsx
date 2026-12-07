@@ -1,7 +1,7 @@
 import { act, renderHook } from '@testing-library/react'
 import { describe, expect, it } from 'vitest'
 
-import { useTablePagination } from '@/shared/useTablePagination'
+import { parsePageSizeParam, useTablePagination } from '@/shared/useTablePagination'
 
 describe('useTablePagination', () => {
   it('切换页码时保留每页条数', () => {
@@ -44,5 +44,22 @@ describe('useTablePagination', () => {
     })
 
     expect(result.current.page).toBe(1)
+  })
+})
+
+
+describe('parsePageSizeParam', () => {
+  it.each([20, 50, 100])('恢复允许的页容量 %s', (size) => {
+    expect(parsePageSizeParam(new URLSearchParams({ page_size: String(size) }))).toBe(size)
+  })
+  it.each(['', '0', '-1', '21', '100000', '20.5', 'abc', '0x14'])(
+    '非法页容量 %s 回退50条', (size) => {
+      expect(parsePageSizeParam(new URLSearchParams({ page_size: size }))).toBe(50)
+    },
+  )
+  it('区分同页的列表参数', () => {
+    const params = new URLSearchParams({ invoice_page_size: '20', payable_page_size: '100' })
+    expect(parsePageSizeParam(params, 'invoice_page_size')).toBe(20)
+    expect(parsePageSizeParam(params, 'payable_page_size')).toBe(100)
   })
 })

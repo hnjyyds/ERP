@@ -49,11 +49,15 @@ export function PurchaseInvoiceGenerateModal({ model }: Props) {
               {t('purchase.invoiceNotice.field.customsDeclarationId')}
               <Input
                 id="purchase-invoice-customs-id"
+                aria-describedby="purchase-invoice-customs-id-hint"
                 value={form.customs_declaration_id}
                 onChange={(event) =>
                   setForm({ ...form, customs_declaration_id: event.target.value })
                 }
               />
+              <span className="field-hint" id="purchase-invoice-customs-id-hint">
+                {t('purchase.invoiceNotice.field.customsDeclarationIdHint')}
+              </span>
             </label>
             <label htmlFor="purchase-invoice-customs-no">
               {t('purchase.invoiceNotice.field.customsDeclarationNo')}

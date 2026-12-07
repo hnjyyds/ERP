@@ -80,6 +80,7 @@ export function SampleRecordFormModal({
 
   return (
     <Modal
+      destroyOnHidden
       centered
       footer={null}
       open={open}

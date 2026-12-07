@@ -727,7 +727,7 @@ describe('QualityInspectionsPage', () => {
       expect(before.some((text) => text?.endsWith(`: ${value}`))).toBe(true)
     }
 
-    await user.click(screen.getByTitle('2'))
+    await user.click(await screen.findByTitle('2'))
 
     await waitFor(() =>
       expect(listQualityInspections).toHaveBeenLastCalledWith(

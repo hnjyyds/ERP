@@ -4,7 +4,7 @@ import type { MouseEvent } from 'react'
 
 import type { PurchaseContract } from '@/api'
 import { FormSelect, ListPageShell, RemoteSelect } from '@/shared/ui'
-import { ListEmptyState } from '@/shared/ui/ListEmptyState'
+import { ListEmptyState, ListRefreshError } from '@/shared/ui/ListEmptyState'
 import { fetchSupplierSelectOptions } from '@/shared/entityOptions'
 import {
   purchaseContractSourceTypeOptions,
@@ -98,6 +98,11 @@ export function PurchaseContractListPanel({ model, onCreate, onGenerate, onOpenD
         </form>
       }
     >
+      <ListRefreshError
+        error={model.loadError}
+        hasData={model.contracts.length > 0}
+        onRetry={() => void model.loadContracts()}
+      />
       <Table<PurchaseContract>
         locale={{
           emptyText: (

@@ -59,6 +59,28 @@ describe('RemoteSelect', () => {
     expect(screen.queryByRole('option', { name: '上一供应商的合同' })).toBeNull()
   })
 
+  it('URL 已选值不在候选第一页时仍解析为业务名称', async () => {
+    const fetchOptions = vi.fn().mockResolvedValue([])
+    const resolveOption = vi.fn().mockResolvedValue({ value: 'product-51', label: '历史商品51', description: 'P-051' })
+    render(<RemoteSelect ariaLabel="商品" value="product-51" fetchOptions={fetchOptions} resolveOption={resolveOption} />)
+    expect(await screen.findByText('历史商品51')).toBeTruthy()
+    expect(resolveOption).toHaveBeenCalledWith('product-51')
+  })
+
+  it('切换已选值后忽略旧名称解析结果', async () => {
+    const previous = deferredOptions()
+    const fetchOptions = vi.fn().mockResolvedValue([])
+    const resolveOption = vi.fn((id: string) => id === 'old'
+      ? previous.promise.then((items) => items[0] ?? null)
+      : Promise.resolve({ value: 'new', label: '当前商品' }))
+    const { rerender } = render(<RemoteSelect value="old" fetchOptions={fetchOptions} resolveOption={resolveOption} />)
+    rerender(<RemoteSelect value="new" fetchOptions={fetchOptions} resolveOption={resolveOption} />)
+    expect(await screen.findByText('当前商品')).toBeTruthy()
+    await act(async () => previous.resolve([{ value: 'old', label: '旧商品' }]))
+    expect(screen.getByText('当前商品')).toBeTruthy()
+    expect(screen.queryByText('旧商品')).toBeNull()
+  })
+
   it('搜索无结果时仍显示 initialOption 回填的旧值', async () => {
     const fetchOptions = vi.fn().mockResolvedValue([])
 

@@ -8,8 +8,9 @@ import { formatMoney } from '@/app/pages/appHelpers'
 import { customerPath } from '@/app/routes'
 import {
   assignableUserOptionLabel,
-  renderAssignableUserOptions,
-  renderCustomerOptions,
+  buildAssignableUserOptions,
+  renderContractSelectOption,
+  buildCustomerOptions,
   type ExportContractFormState,
   type ExportContractLineFormState,
 } from '@/app/pages/sales/exportContractHelpers'
@@ -106,22 +107,15 @@ export function ExportContractFormModal({
                   }}
                   notFoundContent={loadingAssignableUsers ? t('sales.contract.form.loadingUsers') : t('sales.contract.form.noSalespersons')}
                   onChange={applySalesUserToContractForm}
-                >
-                  {form.sales_user_id &&
-                  !assignableUsers.some((user) => user.id === form.sales_user_id) ? (
-                    <Select.Option
-                      key={form.sales_user_id}
-                      value={form.sales_user_id}
-                      label={form.sales_user_name || form.sales_user_id}
-                      disabled
-                    >
-                      {t('sales.contract.form.currentRecord', {
-                        name: form.sales_user_name || form.sales_user_id,
-                      })}
-                    </Select.Option>
-                  ) : null}
-                  {renderAssignableUserOptions(assignableUsers)}
-                </Select>
+                  optionRender={renderContractSelectOption}
+                  options={[
+                    ...(form.sales_user_id && !assignableUsers.some((user) => user.id === form.sales_user_id)
+                      ? [{ value: form.sales_user_id, label: form.sales_user_name || form.sales_user_id,
+                          description: t('sales.contract.form.currentRecord', { name: form.sales_user_name || form.sales_user_id }), disabled: true }]
+                      : []),
+                    ...buildAssignableUserOptions(assignableUsers),
+                  ]}
+                />
               </label>
             </div>
             <div className="form-row">
@@ -156,20 +150,14 @@ export function ExportContractFormModal({
                   }
                   onSearch={onCustomerSearch}
                   onChange={applyCustomerToContractForm}
-                >
-                  {form.customer_id &&
-                  !customers.some((customer) => customer.id === form.customer_id) ? (
-                    <Select.Option
-                      key={form.customer_id}
-                      value={form.customer_id}
-                      label={form.customer_name || form.customer_id}
-                      disabled
-                    >
-                      {form.customer_name || form.customer_id}
-                    </Select.Option>
-                  ) : null}
-                  {renderCustomerOptions(customers)}
-                </Select>
+                  optionRender={renderContractSelectOption}
+                  options={[
+                    ...(form.customer_id && !customers.some((customer) => customer.id === form.customer_id)
+                      ? [{ value: form.customer_id, label: form.customer_name || form.customer_id, disabled: true }]
+                      : []),
+                    ...buildCustomerOptions(customers),
+                  ]}
+                />
                 {!loadingCustomers && customers.length === 0 ? (
                   <Button
                     className="inline-create-link"

@@ -12,7 +12,7 @@ import {
 import { ApiError, showError } from '@/shared/errors'
 import { useLatestRequest } from '@/shared/hooks/useLatestRequest'
 import { parsePageParam, useUrlQuery } from '@/shared/useUrlQuery'
-import { useTablePagination } from '@/shared/useTablePagination'
+import { parsePageSizeParam, useTablePagination } from '@/shared/useTablePagination'
 import { t } from '@/app/appI18n'
 import { moduleDetailPath, purchaseContractPath } from '@/app/routes'
 
@@ -47,8 +47,8 @@ export function usePurchaseContractsList({ detailId, onNavigate }: Options) {
   const [sourceFilter, setSourceFilter] = useState(initialFilters.source)
   const [loading, setLoading] = useState(false)
   const [loadError, setLoadError] = useState(false)
-  const { page, pageSize, total, setTotal, setPage, changePage, pagination } = useTablePagination(
-    undefined,
+  const { page, pageSize, total, setTotal, setPage, setPageSize, changePage, pagination } = useTablePagination(
+    parsePageSizeParam(urlQuery.params),
     parsePageParam(urlQuery.params),
   )
 
@@ -73,8 +73,10 @@ export function usePurchaseContractsList({ detailId, onNavigate }: Options) {
     setSourceFilter(nextFilters.source)
     setSupplierFilter(nextFilters.supplier)
     const nextPage = parsePageParam(urlQuery.params)
+    const nextPageSize = parsePageSizeParam(urlQuery.params)
     setPage(nextPage)
-    void loadContracts(undefined, undefined, nextPage, pageSize, nextFilters)
+    setPageSize(nextPageSize)
+    void loadContracts(undefined, undefined, nextPage, nextPageSize, nextFilters)
   }, [urlQuery.search])
 
   // 详情按 ID 独立请求：列表只作为首屏优化，不再用“当前页是否包含”判断记录是否存在。
@@ -235,6 +237,7 @@ export function usePurchaseContractsList({ detailId, onNavigate }: Options) {
     const next = changePage(nextPage, nextPageSize)
     appliedUrlSearchRef.current = urlQuery.update({
       page: next.page === 1 ? null : next.page,
+      page_size: next.pageSize === 50 ? null : next.pageSize,
     })
     void loadContracts(undefined, undefined, next.page, next.pageSize)
   }

@@ -74,7 +74,7 @@ export function FollowupPage({
         {!detailId ? (
           <FollowupListPanel
             model={model}
-            onConfigure={() => actions.setFollowupModalOpen(true)}
+            onConfigure={actions.openFollowupModal}
             onSelectPlan={(plan) => model.setSelectedPlanId(plan.id)}
             onStopAndOpenDetail={stopAndOpenFollowupDetail}
           />

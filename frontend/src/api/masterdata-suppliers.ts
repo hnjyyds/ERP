@@ -115,6 +115,10 @@ export function listSuppliers(filters: {
   return request<SupplierList>(`/masterdata/suppliers${suffix}`)
 }
 
+export function getSupplier(supplierId: string): Promise<Supplier> {
+  return request<Supplier>(`/masterdata/suppliers/${encodeURIComponent(supplierId)}`)
+}
+
 export function createSupplier(payload: SupplierCreatePayload): Promise<Supplier> {
   return request<Supplier>('/masterdata/suppliers', {
     method: 'POST',

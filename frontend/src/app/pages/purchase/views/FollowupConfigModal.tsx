@@ -57,6 +57,7 @@ function FollowupTemplateNodeFields({
 export function FollowupConfigModal({ model }: Props) {
   return (
     <Modal
+      destroyOnHidden
       centered
       footer={null}
       open={model.followupModalOpen}

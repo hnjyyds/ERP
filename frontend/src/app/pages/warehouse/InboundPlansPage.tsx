@@ -644,6 +644,7 @@ export function InboundPlansPage({ detailId, onNavigate }: RoutedDetailPageProps
         ) : null}
 
         <Modal
+          destroyOnHidden
           centered
           footer={null}
           open={inboundPlanModalOpen}

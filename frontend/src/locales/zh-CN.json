@@ -746,7 +746,7 @@
         "approve": "审批通过",
         "reject": "驳回",
         "withdraw": "撤回",
-        "exportPdf": "导出 PDF",
+        "exportPdf": "打印 / 另存 PDF",
         "generateContract": "生成出口合同",
         "createSampleRequest": "从该报价发起打样",
         "waitingApproval": "等待 {name} 审批",
@@ -811,6 +811,12 @@
         "exportFailed": "出口报价导出失败",
         "contractGenerated": "已生成出口合同 {contractNo}",
         "contractGenerateFailed": "出口合同生成失败"
+      },
+      "print": {
+        "title": "出口报价单",
+        "action": "打印 / 另存为 PDF",
+        "hint": "确认内容后打开浏览器打印窗口，可选择另存为 PDF。",
+        "total": "报价总金额"
       }
     },
     "shipment": {
@@ -1547,9 +1553,9 @@
         "searchPlaceholder": "询价单号 / 商品 / 备注",
         "statusFilter": "询价状态",
         "allStatuses": "全部状态",
-        "productFilter": "商品标识",
+        "productFilter": "商品",
         "productFilterPlaceholder": "输入商品编号或名称",
-        "supplierFilter": "供应商标识",
+        "supplierFilter": "供应商",
         "supplierFilterPlaceholder": "输入供应商编号或名称",
         "query": "查询",
         "create": "新增采购询价",
@@ -1950,7 +1956,7 @@
         "searchPlaceholder": "通知号 / 供应商 / 品名",
         "statusFilter": "通知状态",
         "allStatuses": "全部状态",
-        "supplierFilter": "供应商标识",
+        "supplierFilter": "供应商",
         "supplierFilterPlaceholder": "输入供应商编号或名称",
         "customsFilter": "报关单证 ID",
         "customsFilterPlaceholder": "输入报关单证编号",
@@ -2004,6 +2010,7 @@
         "supplierPlaceholder": "按供应商编号或名称搜索",
         "customsDeclaration": "报关单",
         "customsDeclarationId": "报关单证 ID",
+        "customsDeclarationIdHint": "系统默认生成，用于归集同一报关单证的开票通知；业务单号请填写在“报关单号”字段。",
         "customsDeclarationNo": "报关单号",
         "declarationDate": "报关日期",
         "noticeDate": "通知日期",

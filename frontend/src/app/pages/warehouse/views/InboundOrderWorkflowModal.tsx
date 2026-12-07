@@ -32,6 +32,7 @@ export function InboundOrderWorkflowModal({
 
   return (
     <Modal
+      destroyOnHidden
       centered
       footer={null}
       open={workflow.inboundOrderModalOpen}

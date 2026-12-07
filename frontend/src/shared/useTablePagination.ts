@@ -5,6 +5,13 @@ import { t } from '@/app/appI18n'
 const DEFAULT_PAGE_SIZE = 50
 const PAGE_SIZE_OPTIONS = [20, 50, 100]
 
+/** 页容量须与 UI 选项一致；非法链接参数回退默认值。支持同页多列表使用不同键。 */
+export function parsePageSizeParam(params: URLSearchParams, key = 'page_size'): number {
+  const raw = params.get(key) ?? ''
+  const size = /^\d+$/.test(raw) ? Number(raw) : NaN
+  return PAGE_SIZE_OPTIONS.includes(size) ? size : DEFAULT_PAGE_SIZE
+}
+
 /**
  * 服务端分页状态。调用方负责用 page/pageSize 计算 limit/offset 并写入 total。
  * changePage 会返回本次变更后的页码与每页条数，避免 setState 异步导致请求用到旧值。
@@ -35,6 +42,7 @@ export function useTablePagination(
     total,
     setTotal,
     setPage,
+    setPageSize,
     resetPage,
     changePage,
     pagination: {

@@ -26,9 +26,9 @@ import {
   useColumnView,
   type ColumnOption,
 } from '@/shared/ui'
-import { ListEmptyState } from '@/shared/ui/ListEmptyState'
+import { ListEmptyState, ListRefreshError } from '@/shared/ui/ListEmptyState'
 import { parsePageParam, useUrlQuery } from '@/shared/useUrlQuery'
-import { useTablePagination } from '@/shared/useTablePagination'
+import { parsePageSizeParam, useTablePagination } from '@/shared/useTablePagination'
 import { t } from '@/app/appI18n'
 import {
   contactPayload,
@@ -141,8 +141,8 @@ export function TradingPartnerPage({
   })
   const urlQuery = useUrlQuery()
   const appliedUrlSearchRef = useRef(urlQuery.search)
-  const { page, pageSize, total, setTotal, setPage, changePage, pagination } = useTablePagination(
-    undefined,
+  const { page, pageSize, total, setTotal, setPage, setPageSize, changePage, pagination } = useTablePagination(
+    parsePageSizeParam(urlQuery.params),
     parsePageParam(urlQuery.params),
   )
   const [selectedId, setSelectedId] = useState<string | null>(null)
@@ -379,8 +379,10 @@ export function TradingPartnerPage({
     setPartnerType(urlQuery.params.get('partner_type') ?? '')
     setStatusFilter(urlQuery.params.get('status') ?? '')
     const nextPage = parsePageParam(urlQuery.params)
+    const nextPageSize = parsePageSizeParam(urlQuery.params)
     setPage(nextPage)
-    void loadRows(nextPage, pageSize, filtersFromUrl(urlQuery.params))
+    setPageSize(nextPageSize)
+    void loadRows(nextPage, nextPageSize, filtersFromUrl(urlQuery.params))
   }, [urlQuery.search])
 
   useEffect(() => {
@@ -819,6 +821,11 @@ export function TradingPartnerPage({
             </form>}
 
           >
+            <ListRefreshError
+              error={loadError}
+              hasData={rows.length > 0}
+              onRetry={() => void loadRows()}
+            />
             <Table<PartnerEntity>
             columns={columns}
             dataSource={rows}
@@ -847,6 +854,7 @@ export function TradingPartnerPage({
                 const next = changePage(nextPage, nextPageSize)
                 appliedUrlSearchRef.current = urlQuery.update({
                   page: next.page === 1 ? null : next.page,
+                  page_size: next.pageSize === 50 ? null : next.pageSize,
                 })
                 void loadRows(next.page, next.pageSize)
               },

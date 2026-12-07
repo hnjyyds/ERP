@@ -178,7 +178,7 @@ describe('ShipmentsPage', () => {
     await waitFor(() => expect(metricValue('待审批')).toBe('3'))
     expect(metricValue('已审批')).toBe('2')
 
-    await userEvent.click(screen.getByTitle('2'))
+    await userEvent.click(await screen.findByTitle('2'))
 
     await waitFor(() => {
       expect(listSpy).toHaveBeenCalledWith(expect.objectContaining({ limit: 50, offset: 50 }))
@@ -225,7 +225,7 @@ describe('ShipmentsPage', () => {
     render(<ShipmentsPage currentUser={currentUser} detailId={null} onNavigate={onNavigate} />)
     await waitFor(() => expect(listSpy).toHaveBeenCalledTimes(1))
 
-    await userEvent.click(screen.getByTitle('2'))
+    await userEvent.click(await screen.findByTitle('2'))
 
     await waitFor(() => {
       expect(listSpy).toHaveBeenCalledWith(expect.objectContaining({ offset: 50 }))

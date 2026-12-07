@@ -104,7 +104,7 @@ describe('OutboundPlansPage', () => {
     await waitFor(() => expect(screen.getByText('OP-TEST-001')).toBeTruthy())
     const before = metricTexts()
 
-    await user.click(screen.getByTitle('2'))
+    await user.click(await screen.findByTitle('2'))
 
     await waitFor(() =>
       expect(listOutboundPlans).toHaveBeenLastCalledWith(

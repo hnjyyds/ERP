@@ -15,7 +15,7 @@ import { t } from '@/app/appI18n'
 import { todayInputValue } from '@/app/pages/appHelpers'
 import { ApprovalAssigneeSelect } from '@/app/components/ApprovalAssigneeSelect'
 import { showError, showSuccess } from '@/shared/errors'
-import { FormSelect, ListPageShell, PanelTitle } from '@/shared/ui'
+import { FormSelect, ListEmptyState, ListPageShell, PanelTitle } from '@/shared/ui'
 import { useTablePagination } from '@/shared/useTablePagination'
 
 import { inboundWarehouseOptions, locationIdFromName } from './inboundOrderHelpers'
@@ -330,7 +330,22 @@ export function StocktakesPage({ currentUser }: Props) {
       <Table<StocktakeOrder>
         dataSource={items}
         loading={loading || detailLoading}
-        locale={{ emptyText: t('warehouse.stocktake.empty') }}
+        locale={{
+          emptyText: error ? null : (
+            <ListEmptyState
+              filtered={Boolean(keyword || statusFilter)}
+              emptyTitle={t('warehouse.stocktake.empty')}
+              createLabel={t('warehouse.stocktake.list.create')}
+              onCreate={() => setCreateOpen(true)}
+              onClearFilters={() => {
+                setKeywordInput('')
+                setKeyword('')
+                setStatusFilter(undefined)
+                resetPage()
+              }}
+            />
+          ),
+        }}
         pagination={{
           ...pagination,
           onChange: (nextPage, nextPageSize) => changePageTo(nextPage, nextPageSize),

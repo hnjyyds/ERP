@@ -562,6 +562,7 @@ export function SampleRequestsPage({ currentUser, detailId, onNavigate }: Props)
         ) : null}
 
         <Modal
+          destroyOnHidden
           centered
           footer={null}
           open={requestModalOpen}

@@ -640,6 +640,11 @@ h2 {
   border-radius: 10px;
 }
 
+/* 空态操作说明是普通文本，不使用 antd 的低对比度占位色。 */
+.contract-lines-table .ant-table-placeholder .ant-table-expanded-row-fixed {
+  color: var(--ui-text-secondary);
+}
+
 .contract-lines-table .ant-table-cell {
   vertical-align: middle;
 }

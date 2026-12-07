@@ -12,7 +12,7 @@ import { moduleDetailPath, shipmentPath } from '@/app/routes'
 import { showError } from '@/shared/errors'
 import { useLatestRequest } from '@/shared/hooks/useLatestRequest'
 import { t } from '@/app/appI18n'
-import { useTablePagination } from '@/shared/useTablePagination'
+import { parsePageSizeParam, useTablePagination } from '@/shared/useTablePagination'
 import { parsePageParam, useUrlQuery } from '@/shared/useUrlQuery'
 
 type Filters = { q: string; status: string; customer: string; contract: string }
@@ -52,8 +52,8 @@ export function useShipmentsList({ detailId, onNavigate }: Params) {
   const [contractFilter, setContractFilter] = useState(initialFilters.contract)
   const [loading, setLoading] = useState(false)
   const [loadError, setLoadError] = useState(false)
-  const { page, pageSize, total, setTotal, setPage, changePage, pagination } = useTablePagination(
-    undefined,
+  const { page, pageSize, total, setTotal, setPage, setPageSize, changePage, pagination } = useTablePagination(
+    parsePageSizeParam(urlQuery.params),
     parsePageParam(urlQuery.params),
   )
 
@@ -77,8 +77,10 @@ export function useShipmentsList({ detailId, onNavigate }: Params) {
     setCustomerFilter(nextFilters.customer)
     setContractFilter(nextFilters.contract)
     const nextPage = parsePageParam(urlQuery.params)
+    const nextPageSize = parsePageSizeParam(urlQuery.params)
     setPage(nextPage)
-    void loadShipments(undefined, nextPage, pageSize, nextFilters)
+    setPageSize(nextPageSize)
+    void loadShipments(undefined, nextPage, nextPageSize, nextFilters)
   }, [urlQuery.search])
 
   useEffect(() => {
@@ -207,6 +209,7 @@ export function useShipmentsList({ detailId, onNavigate }: Params) {
     const next = changePage(nextPage, nextPageSize)
     appliedUrlSearchRef.current = urlQuery.update({
       page: next.page === 1 ? null : next.page,
+      page_size: next.pageSize === 50 ? null : next.pageSize,
     })
     void loadShipments(undefined, next.page, next.pageSize)
   }

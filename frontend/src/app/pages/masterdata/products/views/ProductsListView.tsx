@@ -125,6 +125,7 @@ export function ProductsListView({ model, onCreate, onOpenImport, onExport, onOp
         onRetry={() => void model.loadProducts()}
       />
       <Table<Product>
+        className="products-list-table"
         locale={{
           emptyText: (
             <ListEmptyState

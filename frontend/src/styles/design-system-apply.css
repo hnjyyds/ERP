@@ -878,6 +878,11 @@ body .data-table td {
   padding-block: var(--ui-space-2);
 }
 
+/* 商品行混合文本、复选框、状态标签与操作按钮，按单元格垂直居中。 */
+body .products-list-table .ant-table-tbody > tr > td {
+  vertical-align: middle;
+}
+
 body .ant-table-tbody > tr:hover > td,
 body .data-table tbody tr:hover {
   background: var(--ui-bg-subtle) !important;

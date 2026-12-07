@@ -2,8 +2,9 @@ import { Button, Input, Table } from 'antd'
 import { Plus, Search } from 'lucide-react'
 
 import type { PurchaseInquiry } from '@/api'
-import { ListPageShell, FormSelect } from '@/shared/ui'
-import { ListEmptyState } from '@/shared/ui/ListEmptyState'
+import { ListPageShell, FormSelect, RemoteSelect } from '@/shared/ui'
+import { fetchProductFilterOptions, fetchSupplierSelectOptions, resolveProductSelectOption, resolveSupplierSelectOption } from '@/shared/entityOptions'
+import { ListEmptyState, ListRefreshError } from '@/shared/ui/ListEmptyState'
 import { formatDate, formatMoney } from '@/app/pages/appHelpers'
 import { t } from '@/app/appI18n'
 import { purchaseInquiryStatusOptions } from '@/shared/formOptions'
@@ -54,18 +55,24 @@ export function PurchaseInquiryListPanel({ model, onCreate }: Props) {
           </label>
           <label>
             {t('purchase.inquiry.list.productFilter')}
-            <Input
+            <RemoteSelect
+              ariaLabel={t('purchase.inquiry.list.productFilter')}
+              fetchOptions={fetchProductFilterOptions}
+              resolveOption={resolveProductSelectOption}
               value={model.productFilter}
               placeholder={t('purchase.inquiry.list.productFilterPlaceholder')}
-              onChange={(event) => model.setProductFilter(event.target.value)}
+              onChange={(value) => model.setProductFilter(value)}
             />
           </label>
           <label>
             {t('purchase.inquiry.list.supplierFilter')}
-            <Input
+            <RemoteSelect
+              ariaLabel={t('purchase.inquiry.list.supplierFilter')}
+              fetchOptions={fetchSupplierSelectOptions}
+              resolveOption={resolveSupplierSelectOption}
               value={model.supplierFilter}
               placeholder={t('purchase.inquiry.list.supplierFilterPlaceholder')}
-              onChange={(event) => model.setSupplierFilter(event.target.value)}
+              onChange={(value) => model.setSupplierFilter(value)}
             />
           </label>
           <div className="filter-actions">
@@ -79,6 +86,11 @@ export function PurchaseInquiryListPanel({ model, onCreate }: Props) {
         </form>
       }
     >
+      <ListRefreshError
+        error={model.loadError}
+        hasData={model.inquiries.length > 0}
+        onRetry={() => void model.loadInquiries()}
+      />
       <Table<PurchaseInquiry>
         columns={[
           {

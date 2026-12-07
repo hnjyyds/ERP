@@ -90,7 +90,7 @@ describe('PurchaseInvoiceNoticesPage', () => {
     await waitFor(() => expect(metricValue('已发送')).toBe('4'))
     expect(metricValue('已收票')).toBe('1')
 
-    await userEvent.click(screen.getByTitle('2'))
+    await userEvent.click(await screen.findByTitle('2'))
 
     await waitFor(() => {
       expect(listSpy).toHaveBeenCalledWith(expect.objectContaining({ limit: 50, offset: 50 }))
@@ -104,6 +104,7 @@ describe('PurchaseInvoiceNoticesPage', () => {
   })
 
   it('从 URL 恢复筛选与页码', async () => {
+    vi.spyOn(api, 'getSupplier').mockResolvedValue({ id: 'sup-1', code: 'SUP-001', cn_name: '筛选供应商' } as never)
     const listSpy = mockList()
     window.history.replaceState(
       {},
@@ -125,11 +126,13 @@ describe('PurchaseInvoiceNoticesPage', () => {
       )
     })
     expect(screen.getByPlaceholderText('通知号 / 供应商 / 品名')).toHaveValue('CD')
-    expect(screen.getByLabelText('供应商标识')).toHaveValue('sup-1')
+    expect(await screen.findByText('筛选供应商')).toBeInTheDocument()
     expect(screen.getByLabelText('报关单证 ID')).toHaveValue('cd-9')
   })
 
   it('提交筛选写入 URL 并回到第一页', async () => {
+    vi.spyOn(api, 'listSuppliers').mockResolvedValue({ items: [{ id: 'sup-1', code: 'SUP-001', cn_name: '筛选供应商' }], total: 1 } as never)
+    vi.spyOn(api, 'getSupplier').mockResolvedValue({ id: 'sup-1', code: 'SUP-001', cn_name: '筛选供应商' } as never)
     window.history.replaceState({}, '', '/purchase/invoice-notices?page=3')
     const listSpy = mockList()
     const user = userEvent.setup()
@@ -140,7 +143,8 @@ describe('PurchaseInvoiceNoticesPage', () => {
     })
 
     await user.type(screen.getByPlaceholderText('通知号 / 供应商 / 品名'), 'PIN')
-    await user.type(screen.getByLabelText('供应商标识'), 'sup-1')
+    await user.type(screen.getByRole('combobox', { name: '供应商' }), 'SUP-001')
+    await user.click(await screen.findByText('筛选供应商'))
     await user.type(screen.getByLabelText('报关单证 ID'), 'cd-9')
     await user.click(screen.getByRole('button', { name: '查询' }))
 
@@ -273,7 +277,7 @@ describe('PurchaseInvoiceNoticesPage', () => {
     render(<PurchaseInvoiceNoticesPage detailId="pin-1" onNavigate={onNavigate} />)
 
     expect(await screen.findByText('开票通知明细')).toBeInTheDocument()
-    await user.click(screen.getByRole('button', { name: '发送开票通知' }))
+    await user.click(await screen.findByRole('button', { name: '发送开票通知' }))
     const dialog = await screen.findByRole('dialog')
     await user.type(within(dialog).getByLabelText('发送人'), '张三')
     await user.click(within(dialog).getByRole('button', { name: '发送开票通知' }))

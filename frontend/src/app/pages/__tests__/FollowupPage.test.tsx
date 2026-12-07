@@ -200,7 +200,7 @@ describe('FollowupPage', () => {
     expect(metricValue('逾期计划')).toBe('2')
     expect(metricValue('完成节点')).toBe('9/12')
 
-    await userEvent.click(screen.getByTitle('2'))
+    await userEvent.click(await screen.findByTitle('2'))
 
     await waitFor(() => {
       expect(listSpy).toHaveBeenCalledWith(expect.objectContaining({ limit: 50, offset: 50 }))
@@ -260,6 +260,22 @@ describe('FollowupPage', () => {
     vi.spyOn(api, 'listFollowupOverdueNodes').mockResolvedValue({ items: [], total: 0 })
     return listSpy
   }
+
+  it('取消配置后重开恢复保存的模板，不残留未保存的名称', async () => {
+    window.history.replaceState({}, '', '/purchase/followup')
+    mockWorkspace([followupPlan])
+    const user = userEvent.setup()
+    render(<FollowupPage detailId={null} onNavigate={onNavigate} />)
+    await screen.findByText('PC-001')
+    await user.click(screen.getByRole('button', { name: '配置/生成' }))
+    const name = await screen.findByLabelText('模板名称')
+    await waitFor(() => expect(name).toHaveValue('默认模板'))
+    await user.clear(name)
+    await user.type(name, 'UIQA-CANCEL-20261207')
+    await user.click(screen.getByRole('button', { name: 'Close' }))
+    await user.click(screen.getByRole('button', { name: '配置/生成' }))
+    expect(await screen.findByLabelText('模板名称')).toHaveValue('默认模板')
+  })
 
   it('从 URL 恢复筛选与页码，并在浏览器前进后退时重新读取', async () => {
     window.history.replaceState(

@@ -18,6 +18,7 @@ type Props = {
 export function QualityTaskModal({ model }: Props) {
   return (
     <Modal
+      destroyOnHidden
       centered
       className="quality-task-modal"
       footer={[

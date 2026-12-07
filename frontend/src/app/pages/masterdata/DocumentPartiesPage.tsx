@@ -27,10 +27,10 @@ import {
 import { showError, showWarningDialog } from '@/shared/errors'
 import { documentPartyTypeOptions, type LocalizedOption } from '@/shared/formOptions'
 import { useFormModal } from '@/shared/useFormModal'
-import { useTablePagination } from '@/shared/useTablePagination'
+import { parsePageSizeParam, useTablePagination } from '@/shared/useTablePagination'
 import { parsePageParam, useUrlQuery } from '@/shared/useUrlQuery'
 import { ListPageShell, Metric, PanelTitle, RemoteSelect } from '@/shared/ui'
-import { ListEmptyState } from '@/shared/ui/ListEmptyState'
+import { ListEmptyState, ListRefreshError } from '@/shared/ui/ListEmptyState'
 import { fetchCustomerSelectOptions } from '@/shared/entityOptions'
 import { t } from '@/app/appI18n'
 import { documentPartyPath, moduleDetailPath } from '@/app/routes'
@@ -81,8 +81,8 @@ export function DocumentPartiesPage({ detailId, onNavigate }: DocumentPartiesPag
   const [message, setMessage] = useState('')
   const [editingPartyId, setEditingPartyId] = useState<string | null>(null)
   const [formError, setFormError] = useState<DocumentPartyFormError | null>(null)
-  const { page, pageSize, total, setTotal, setPage, changePage, pagination } =
-    useTablePagination(50, parsePageParam(initialParams.current))
+  const { page, pageSize, total, setTotal, setPage, setPageSize, changePage, pagination } =
+    useTablePagination(parsePageSizeParam(initialParams.current), parsePageParam(initialParams.current))
   const {
     open: partyModalOpen,
     form,
@@ -181,12 +181,15 @@ export function DocumentPartiesPage({ detailId, onNavigate }: DocumentPartiesPag
     const nextType = params.get('party_type') ?? ''
     const nextStatus = params.get('status') ?? ''
     const nextPage = parsePageParam(params)
+    const nextPageSize = parsePageSizeParam(params)
     setSearch(nextSearch)
     setTypeFilter(nextType)
     setStatusFilter(nextStatus)
     setPage(nextPage)
+    setPageSize(nextPageSize)
     void loadParties({
       pageOverride: nextPage,
+      pageSizeOverride: nextPageSize,
       filters: {
         q: nextSearch.trim() || undefined,
         party_type: nextType || undefined,
@@ -411,6 +414,11 @@ export function DocumentPartiesPage({ detailId, onNavigate }: DocumentPartiesPag
             </form>}
 
           >
+            <ListRefreshError
+              error={loadError}
+              hasData={parties.length > 0}
+              onRetry={() => void loadParties()}
+            />
             <Table<DocumentParty>
             locale={{
               emptyText: (
@@ -479,6 +487,7 @@ export function DocumentPartiesPage({ detailId, onNavigate }: DocumentPartiesPag
                 const next = changePage(nextPage, nextPageSize)
                 appliedUrlSearchRef.current = urlQuery.update({
                   page: next.page === 1 ? null : next.page,
+                  page_size: next.pageSize === 50 ? null : next.pageSize,
                 })
                 void loadParties({
                   pageOverride: next.page,

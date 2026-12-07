@@ -759,7 +759,7 @@ describe('InboundOrdersPage', () => {
 
     await waitFor(() => expect(listInboundOrders).toHaveBeenCalled())
 
-    await user.click(screen.getByTitle('2'))
+    await user.click(await screen.findByTitle('2'))
     await waitFor(() => {
       expect(new URLSearchParams(window.location.search).get('page')).toBe('2')
     })

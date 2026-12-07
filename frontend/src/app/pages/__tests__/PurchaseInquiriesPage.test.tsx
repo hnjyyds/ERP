@@ -96,16 +96,16 @@ describe('PurchaseInquiriesPage', () => {
     await waitFor(() => {
       expect(listSpy).toHaveBeenCalledWith(expect.objectContaining({ limit: 50, offset: 0 }))
     })
-    expect(metricValue('已发模板')).toBe('3')
+    await waitFor(() => expect(metricValue('已发模板')).toBe('3'))
     expect(metricValue('已报价')).toBe('2')
     expect(metricValue('供应商报价')).toBe('7')
 
-    await userEvent.click(screen.getByTitle('2'))
+    await userEvent.click(await screen.findByTitle('2'))
 
     await waitFor(() => {
       expect(listSpy).toHaveBeenCalledWith(expect.objectContaining({ limit: 50, offset: 50 }))
     })
-    expect(metricValue('已发模板')).toBe('3')
+    await waitFor(() => expect(metricValue('已发模板')).toBe('3'))
     expect(metricValue('已报价')).toBe('2')
     expect(metricValue('供应商报价')).toBe('7')
   })
@@ -172,7 +172,7 @@ describe('PurchaseInquiriesPage', () => {
     render(<PurchaseInquiriesPage detailId={null} onNavigate={onNavigate} />)
     await waitFor(() => expect(listSpy).toHaveBeenCalledTimes(1))
 
-    await userEvent.click(screen.getByTitle('2'))
+    await userEvent.click(await screen.findByTitle('2'))
 
     await waitFor(() => {
       expect(listSpy).toHaveBeenCalledWith(expect.objectContaining({ offset: 50 }))

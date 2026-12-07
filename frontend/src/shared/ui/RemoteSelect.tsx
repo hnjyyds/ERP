@@ -22,6 +22,8 @@ type RemoteSelectProps = {
   id?: string
   /** 编辑旧单时回填已选值，避免停用数据搜不到时只显示 ID。 */
   initialOption?: RemoteSelectOption
+  /** 按 ID 回显 URL 中的已选值，避免首批候选未包含该值时显示内部 ID。 */
+  resolveOption?: (value: string) => Promise<RemoteSelectOption | null>
   onChange?: (value: string, option: RemoteSelectOption | null) => void
   placeholder?: string
   required?: boolean
@@ -38,6 +40,7 @@ export function RemoteSelect({
   fetchOptions,
   id,
   initialOption,
+  resolveOption,
   onChange,
   placeholder = t('common.remoteSelect.placeholder'),
   required,
@@ -46,6 +49,7 @@ export function RemoteSelect({
 }: RemoteSelectProps) {
   const [options, setOptions] = useState<RemoteSelectOption[]>([])
   const [loading, setLoading] = useState(false)
+  const [resolvedOption, setResolvedOption] = useState<RemoteSelectOption | null>(null)
   const mountedRef = useRef(false)
   const requestIdRef = useRef(0)
 
@@ -73,16 +77,22 @@ export function RemoteSelect({
     }
   }, [loadOptions])
 
+  useEffect(() => {
+    if (!value || !resolveOption) return
+    let cancelled = false
+    void resolveOption(value)
+      .then((option) => { if (!cancelled) setResolvedOption(option) })
+      .catch(() => { if (!cancelled) setResolvedOption(null) })
+    return () => { cancelled = true }
+  }, [value, resolveOption])
+
   const baseOptions =
     initialOption && !options.some((option) => option.value === initialOption.value)
       ? [initialOption, ...options]
       : options
-  const selectedOption = value
-    ? (baseOptions.find((option) => option.value === value) ?? null)
-    : null
   const resolvedOptions =
-    selectedOption && !baseOptions.some((option) => option.value === selectedOption.value)
-      ? [selectedOption, ...baseOptions]
+    resolvedOption && resolvedOption.value === value && !baseOptions.some((option) => option.value === value)
+      ? [resolvedOption, ...baseOptions]
       : baseOptions
 
   return (

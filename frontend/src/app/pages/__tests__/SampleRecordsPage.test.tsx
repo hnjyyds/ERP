@@ -378,6 +378,10 @@ describe('SampleRecordsPage', () => {
     expect(screen.queryByText('完成首次录入后，这里会显示对应记录')).toBeNull()
     expect(screen.getByLabelText('样品搜索')).toHaveValue('SP-9')
 
+    await waitFor(() => {
+      expect(window.getComputedStyle(screen.getByRole('button', { name: /重\s*试/ })).pointerEvents)
+        .not.toBe('none')
+    })
     await userEvent.click(screen.getByRole('button', { name: /重\s*试/ }))
 
     expect(await screen.findByText('SP-001')).toBeTruthy()

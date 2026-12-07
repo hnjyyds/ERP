@@ -16,7 +16,7 @@ import { t } from '@/app/appI18n'
 import { moduleDetailPath, purchaseInvoiceNoticePath } from '@/app/routes'
 import { showError } from '@/shared/errors'
 import { useFormModal } from '@/shared/useFormModal'
-import { useTablePagination } from '@/shared/useTablePagination'
+import { parsePageSizeParam, useTablePagination } from '@/shared/useTablePagination'
 import { parsePageParam, useUrlQuery } from '@/shared/useUrlQuery'
 import {
   initialPurchaseInvoiceNoticeForm,
@@ -114,8 +114,8 @@ export function usePurchaseInvoiceNotices({
   const [customsFilter, setCustomsFilter] = useState(() => urlQuery.params.get('customs') ?? '')
   const [loading, setLoading] = useState(false)
   const [loadError, setLoadError] = useState(false)
-  const { page, pageSize, total, setTotal, setPage, changePage, pagination } = useTablePagination(
-    undefined,
+  const { page, pageSize, total, setTotal, setPage, setPageSize, changePage, pagination } = useTablePagination(
+    parsePageSizeParam(urlQuery.params),
     parsePageParam(urlQuery.params),
   )
   const [submitting, setSubmitting] = useState(false)
@@ -161,8 +161,10 @@ export function usePurchaseInvoiceNotices({
     setSupplierFilter(nextFilters.supplier)
     setCustomsFilter(nextFilters.customs)
     const nextPage = parsePageParam(urlQuery.params)
+    const nextPageSize = parsePageSizeParam(urlQuery.params)
     setPage(nextPage)
-    void loadNotices(undefined, undefined, nextPage, pageSize, nextFilters)
+    setPageSize(nextPageSize)
+    void loadNotices(undefined, undefined, nextPage, nextPageSize, nextFilters)
   }, [urlQuery.search])
 
   useEffect(() => {
@@ -379,6 +381,7 @@ export function usePurchaseInvoiceNotices({
     const next = changePage(nextPage, nextPageSize)
     appliedUrlSearchRef.current = urlQuery.update({
       page: next.page === 1 ? null : next.page,
+      page_size: next.pageSize === 50 ? null : next.pageSize,
     })
     void loadNotices(undefined, undefined, next.page, next.pageSize)
   }

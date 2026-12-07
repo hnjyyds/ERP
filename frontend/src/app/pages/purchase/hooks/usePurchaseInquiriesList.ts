@@ -13,7 +13,7 @@ import {
 import { moduleDetailPath, purchaseInquiryPath } from '@/app/routes'
 import { showError } from '@/shared/errors'
 import { t } from '@/app/appI18n'
-import { useTablePagination } from '@/shared/useTablePagination'
+import { parsePageSizeParam, useTablePagination } from '@/shared/useTablePagination'
 import { parsePageParam, useUrlQuery } from '@/shared/useUrlQuery'
 
 type Filters = { q: string; status: string; product: string; supplier: string }
@@ -51,8 +51,8 @@ export function usePurchaseInquiriesList({ detailId, onNavigate }: Params) {
   const [references, setReferences] = useState<PurchaseInquiryReference[]>([])
   const [loading, setLoading] = useState(false)
   const [loadError, setLoadError] = useState(false)
-  const { page, pageSize, total, setTotal, setPage, changePage, pagination } = useTablePagination(
-    undefined,
+  const { page, pageSize, total, setTotal, setPage, setPageSize, changePage, pagination } = useTablePagination(
+    parsePageSizeParam(urlQuery.params),
     parsePageParam(urlQuery.params),
   )
 
@@ -75,8 +75,10 @@ export function usePurchaseInquiriesList({ detailId, onNavigate }: Params) {
     setProductFilter(nextFilters.product)
     setSupplierFilter(nextFilters.supplier)
     const nextPage = parsePageParam(urlQuery.params)
+    const nextPageSize = parsePageSizeParam(urlQuery.params)
     setPage(nextPage)
-    void loadInquiries(undefined, nextPage, pageSize, nextFilters)
+    setPageSize(nextPageSize)
+    void loadInquiries(undefined, nextPage, nextPageSize, nextFilters)
   }, [urlQuery.search])
 
   useEffect(() => {
@@ -216,6 +218,7 @@ export function usePurchaseInquiriesList({ detailId, onNavigate }: Params) {
     const next = changePage(nextPage, nextPageSize)
     appliedUrlSearchRef.current = urlQuery.update({
       page: next.page === 1 ? null : next.page,
+      page_size: next.pageSize === 50 ? null : next.pageSize,
     })
     void loadInquiries(undefined, next.page, next.pageSize)
   }

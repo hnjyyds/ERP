@@ -81,6 +81,19 @@ export function useFollowupActions({
     setSourceEventForm((current) => followupSourceEventFormForPlan(selectedPlan, current))
   }, [selectedPlan?.id, selectedPlan?.overall_status])
 
+  function openFollowupModal() {
+    setTemplateForm(followupTemplateToForm(selectedTemplate))
+    setPlanForm(selectedPlan ? {
+      purchase_contract_id: selectedPlan.purchase_contract_id,
+      as_of: selectedPlan.base_date,
+    } : initialFollowupPlanForm())
+    const initialSourceEvent = initialFollowupSourceEventForm()
+    setSourceEventForm(selectedPlan
+      ? followupSourceEventFormForPlan(selectedPlan, initialSourceEvent)
+      : initialSourceEvent)
+    setFollowupModalOpen(true)
+  }
+
   async function saveFollowupTemplate(event: FormEvent<HTMLFormElement>) {
     event.preventDefault()
     setSubmitting(true)
@@ -216,6 +229,7 @@ export function useFollowupActions({
     message,
     nodeActionNode,
     nodeCompletionForm,
+    openFollowupModal,
     openNodeCompletion,
     planForm,
     saveFollowupTemplate,

@@ -17,7 +17,7 @@ import { t } from '@/app/appI18n'
 import { ApiError, showError } from '@/shared/errors'
 import { useLatestRequest } from '@/shared/hooks/useLatestRequest'
 import { useColumnView } from '@/shared/ui'
-import { useTablePagination } from '@/shared/useTablePagination'
+import { parsePageSizeParam, useTablePagination } from '@/shared/useTablePagination'
 import { parsePageParam, useUrlQuery } from '@/shared/useUrlQuery'
 import { productPath } from '@/app/routes'
 import { buildProductColumnOptions } from '../productHelpers'
@@ -87,8 +87,8 @@ export function useProductsPage({ detailId, onNavigate }: ProductsPageArgs): Pro
   const [selectedRowKeys, setSelectedRowKeys] = useState<Key[]>([])
   const [relatedCustomers, setRelatedCustomers] = useState<ProductCustomer[]>([])
   const [transactions, setTransactions] = useState<ProductTransaction[]>([])
-  const { page, pageSize, total, setTotal, setPage, changePage, pagination } = useTablePagination(
-    undefined,
+  const { page, pageSize, total, setTotal, setPage, setPageSize, changePage, pagination } = useTablePagination(
+    parsePageSizeParam(urlQuery.params),
     parsePageParam(urlQuery.params),
   )
 
@@ -115,10 +115,12 @@ export function useProductsPage({ detailId, onNavigate }: ProductsPageArgs): Pro
     const nextSearch = urlQuery.params.get('q') ?? ''
     const nextStatus = urlQuery.params.get('status') ?? ''
     const nextPage = parsePageParam(urlQuery.params)
+    const nextPageSize = parsePageSizeParam(urlQuery.params)
     setSearch(nextSearch)
     setStatusFilter(nextStatus)
     setPage(nextPage)
-    void loadProducts(undefined, nextPage, pageSize, nextSearch, nextStatus)
+    setPageSize(nextPageSize)
+    void loadProducts(undefined, nextPage, nextPageSize, nextSearch, nextStatus)
   }, [urlQuery.search])
 
   useEffect(() => {
@@ -264,6 +266,7 @@ export function useProductsPage({ detailId, onNavigate }: ProductsPageArgs): Pro
     const next = changePage(nextPage, nextPageSize)
     appliedUrlSearchRef.current = urlQuery.update({
       page: next.page === 1 ? null : next.page,
+      page_size: next.pageSize === 50 ? null : next.pageSize,
     })
     void loadProducts(undefined, next.page, next.pageSize)
   }

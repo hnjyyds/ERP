@@ -289,7 +289,7 @@ describe('MyQualityTasksPage', () => {
     render(<MyQualityTasksPage currentUser={currentUser} />)
     await waitFor(() => expect(listQualityInspections).toHaveBeenCalledTimes(1))
 
-    await user.click(screen.getByTitle('2'))
+    await user.click(await screen.findByTitle('2'))
 
     await waitFor(() => {
       expect(listQualityInspections).toHaveBeenCalledWith(
@@ -382,7 +382,7 @@ describe('MyQualityTasksPage', () => {
       expect(before.some((text) => text?.endsWith(`: ${value}`))).toBe(true)
     }
 
-    await user.click(screen.getByTitle('2'))
+    await user.click(await screen.findByTitle('2'))
 
     await waitFor(() =>
       expect(listQualityInspections).toHaveBeenLastCalledWith(

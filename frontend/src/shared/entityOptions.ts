@@ -1,4 +1,6 @@
 import {
+  getProduct,
+  getSupplier,
   listCustomers,
   listExportContracts,
   listInboundOrders,
@@ -24,6 +26,23 @@ export async function fetchSupplierSelectOptions(query: string): Promise<RemoteS
     label: supplier.cn_name || supplier.en_name || supplier.code,
     description: supplier.code,
   }))
+}
+
+/** 回显已选值不依赖搜索结果第一页，支持刷新空结果列表时显示业务名称。 */
+export async function resolveSupplierSelectOption(id: string): Promise<RemoteSelectOption> {
+  const supplier = await getSupplier(id)
+  return { value: supplier.id, label: supplier.cn_name || supplier.en_name || supplier.code, description: supplier.code }
+}
+
+export async function resolveProductSelectOption(id: string): Promise<RemoteSelectOption> {
+  const product = await getProduct(id)
+  return { value: product.id, label: product.cn_name || product.en_name || product.code, description: product.code }
+}
+
+/** 查询旧单据时允许选择停用商品；新增单据仍使用仅启用的商品选项。 */
+export async function fetchProductFilterOptions(query: string): Promise<RemoteSelectOption[]> {
+  const result = await listProducts({ q: query.trim() || undefined, limit: 20 })
+  return result.items.map((product) => ({ value: product.id, label: product.cn_name || product.en_name || product.code, description: product.code }))
 }
 
 /** 客户搜索选项：提交 UUID，编号与名称均可命中。 */

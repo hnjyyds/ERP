@@ -105,6 +105,7 @@ export function SampleDeliveryFormModal({
 
   return (
     <Modal
+      destroyOnHidden
       centered
       footer={null}
       open={open}

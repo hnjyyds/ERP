@@ -85,10 +85,12 @@ describe('ExportQuotationsPage', () => {
     await waitFor(() => {
       expect(listSpy).toHaveBeenCalledWith(expect.objectContaining({ limit: 50, offset: 0 }))
     })
-    expect(metricValue('待审批')).toBe('3')
-    expect(metricValue('已审批')).toBe('2')
+    await waitFor(() => {
+      expect(metricValue('待审批')).toBe('3')
+      expect(metricValue('已审批')).toBe('2')
+    })
 
-    await userEvent.click(screen.getByTitle('2'))
+    await userEvent.click(await screen.findByTitle('2'))
 
     await waitFor(() => {
       expect(listSpy).toHaveBeenCalledWith(expect.objectContaining({ limit: 50, offset: 50 }))

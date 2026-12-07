@@ -25,6 +25,7 @@ export function OutboundOrderWorkflowModal({
 }: Props) {
   return (
     <Modal
+      destroyOnHidden
       centered
       footer={null}
       open={workflow.outboundOrderModalOpen}

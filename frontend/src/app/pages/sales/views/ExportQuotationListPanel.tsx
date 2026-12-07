@@ -3,7 +3,7 @@ import { Plus, Search } from 'lucide-react'
 
 import { exportQuotationStatusOptions } from '@/shared/formOptions'
 import { FormSelect, ListPageShell } from '@/shared/ui'
-import { ListEmptyState } from '@/shared/ui/ListEmptyState'
+import { ListEmptyState, ListRefreshError } from '@/shared/ui/ListEmptyState'
 import { formatMoney, nullableText } from '@/app/pages/appHelpers'
 import { t } from '@/app/appI18n'
 import type { ExportQuotation } from '@/api'
@@ -93,6 +93,11 @@ export function ExportQuotationListPanel({ model, onOpenForm }: Props) {
         </form>
       }
     >
+      <ListRefreshError
+        error={model.loadError}
+        hasData={model.quotations.length > 0}
+        onRetry={() => void model.loadQuotations()}
+      />
       <Table<ExportQuotation>
         locale={{
           emptyText: (

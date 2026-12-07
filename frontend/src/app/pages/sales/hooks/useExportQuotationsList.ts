@@ -16,7 +16,7 @@ import {
 import { exportQuotationPath, moduleDetailPath } from '@/app/routes'
 import { showError } from '@/shared/errors'
 import { t } from '@/app/appI18n'
-import { useTablePagination } from '@/shared/useTablePagination'
+import { parsePageSizeParam, useTablePagination } from '@/shared/useTablePagination'
 import { parsePageParam, useUrlQuery } from '@/shared/useUrlQuery'
 
 type Filters = { q: string; status: string; customer: string }
@@ -56,8 +56,8 @@ export function useExportQuotationsList({ detailId, onNavigate }: Params) {
   const [loading, setLoading] = useState(false)
   const [loadError, setLoadError] = useState(false)
   const [loadingCustomers, setLoadingCustomers] = useState(false)
-  const { page, pageSize, total, setTotal, setPage, changePage, pagination } = useTablePagination(
-    undefined,
+  const { page, pageSize, total, setTotal, setPage, setPageSize, changePage, pagination } = useTablePagination(
+    parsePageSizeParam(urlQuery.params),
     parsePageParam(urlQuery.params),
   )
 
@@ -80,8 +80,10 @@ export function useExportQuotationsList({ detailId, onNavigate }: Params) {
     setStatusFilter(nextFilters.status)
     setCustomerFilter(nextFilters.customer)
     const nextPage = parsePageParam(urlQuery.params)
+    const nextPageSize = parsePageSizeParam(urlQuery.params)
     setPage(nextPage)
-    void loadQuotations(undefined, nextPage, pageSize, nextFilters)
+    setPageSize(nextPageSize)
+    void loadQuotations(undefined, nextPage, nextPageSize, nextFilters)
   }, [urlQuery.search])
 
   useEffect(() => {
@@ -241,6 +243,7 @@ export function useExportQuotationsList({ detailId, onNavigate }: Params) {
     const next = changePage(nextPage, nextPageSize)
     appliedUrlSearchRef.current = urlQuery.update({
       page: next.page === 1 ? null : next.page,
+      page_size: next.pageSize === 50 ? null : next.pageSize,
     })
     void loadQuotations(undefined, next.page, next.pageSize)
   }

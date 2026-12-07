@@ -1,3 +1,4 @@
+import { openQuotationPrint } from '@/shared/quotationPrint'
 import type { FormEvent } from 'react'
 import { useEffect, useState } from 'react'
 
@@ -281,6 +282,11 @@ export function useExportQuotationWorkflow({
     setSubmitting(true)
     setMessage('')
     try {
+      if (format === 'pdf') {
+        setExportPreview('')
+        openQuotationPrint(selectedQuotation)
+        return
+      }
       const result = await exportExportQuotation(selectedQuotation.id, format)
       setExportPreview(result.content.split('\n').slice(0, 10).join('\n'))
       setMessage(t('sales.quotation.message.exportPreview', { filename: result.filename }))

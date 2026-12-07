@@ -9,6 +9,7 @@ import {
 } from '@/api'
 import { showError, showWarningDialog } from '@/shared/errors'
 import { t } from '@/app/appI18n'
+import { usePendingSelection } from '@/shared/hooks/usePendingSelection'
 
 import {
   customerDisplayName,
@@ -44,7 +45,8 @@ export function useExportContractFormModal({
   )
   const [productDrawerOpen, setProductDrawerOpen] = useState(false)
   const [productSearch, setProductSearch] = useState('')
-  const [pendingProductIds, setPendingProductIds] = useState<string[]>([])
+  const pendingProducts = usePendingSelection(options.products)
+  const pendingProductIds = pendingProducts.ids
   const [submitting, setSubmitting] = useState(false)
 
   useEffect(() => {
@@ -96,25 +98,22 @@ export function useExportContractFormModal({
 
   function openProductDrawer() {
     setProductSearch('')
-    setPendingProductIds([])
+    pendingProducts.clear()
     setProductDrawerOpen(true)
   }
 
   function closeProductDrawer() {
     setProductDrawerOpen(false)
-    setPendingProductIds([])
+    pendingProducts.clear()
   }
 
   function togglePendingProduct(productId: string, checked: boolean) {
-    setPendingProductIds((current) =>
-      checked ? [...current, productId] : current.filter((id) => id !== productId),
-    )
+    pendingProducts.toggle(productId, checked)
   }
 
   function addPendingProducts() {
-    const picked = options.products.filter(
-      (product) =>
-        pendingProductIds.includes(product.id) && !selectedProductIds.has(product.id),
+    const picked = pendingProducts.getItems().filter(
+      (product) => !selectedProductIds.has(product.id),
     )
     picked.forEach(options.pinProduct)
     const additions = picked.map(productToContractLine)
