@@ -1,0 +1,597 @@
+
+ RUN  v4.1.9 /Users/dev/Documents/新裴贸易/frontend
+
+ ❯ src/shared/ui/__tests__/RemoteSelect.test.tsx (5 tests | 3 failed) 235ms
+     × 较早搜索的迟到结果不能覆盖当前关键词候选 133ms
+     × 旧请求完成时仍保持最新请求的加载状态 30ms
+     × 切换候选数据源后不再显示上一数据源的迟到结果 36ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 3 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/shared/ui/__tests__/RemoteSelect.test.tsx > RemoteSelect > 较早搜索的迟到结果不能覆盖当前关键词候选
+TestingLibraryElementError: Unable to find an accessible element with the role "option" and name "最新客户"
+
+Here are the accessible roles:
+
+  combobox:
+
+  Name "客户":
+  [36m<input[39m
+    [33maria-activedescendant[39m=[32m"test-id_list_0"[39m
+    [33maria-autocomplete[39m=[32m"list"[39m
+    [33maria-controls[39m=[32m"test-id_list"[39m
+    [33maria-expanded[39m=[32m"true"[39m
+    [33maria-haspopup[39m=[32m"listbox"[39m
+    [33maria-label[39m=[32m"客户"[39m
+    [33maria-owns[39m=[32m"test-id_list"[39m
+    [33mautocomplete[39m=[32m"off"[39m
+    [33mclass[39m=[32m"ant-select-input"[39m
+    [33mid[39m=[32m"test-id"[39m
+    [33mrole[39m=[32m"combobox"[39m
+    [33mtype[39m=[32m"search"[39m
+    [33mvalue[39m=[32m"新"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  img:
+
+  Name "search":
+  [36m<span[39m
+    [33maria-label[39m=[32m"search"[39m
+    [33mclass[39m=[32m"anticon anticon-search"[39m
+    [33mrole[39m=[32m"img"[39m
+  [36m/>[39m
+
+  Name "close-circle":
+  [36m<span[39m
+    [33maria-label[39m=[32m"close-circle"[39m
+    [33mclass[39m=[32m"anticon anticon-close-circle"[39m
+    [33mrole[39m=[32m"img"[39m
+  [36m/>[39m
+
+  --------------------------------------------------listbox:
+
+  Name "":
+  [36m<div[39m
+    [33mid[39m=[32m"test-id_list"[39m
+    [33mrole[39m=[32m"listbox"[39m
+    [33mstyle[39m=[32m"height: 0px; width: 0px; overflow: hidden;"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  option:
+
+  Name "旧客户":
+  [36m<div[39m
+    [33maria-label[39m=[32m"旧客户"[39m
+    [33maria-selected[39m=[32m"false"[39m
+    [33mid[39m=[32m"test-id_list_0"[39m
+    [33mrole[39m=[32m"option"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"ant-select ant-select-outlined css-var-root ant-select-css-var css-dev-only-do-not-override-xsuzon ant-select-focused ant-select-single ant-select-allow-clear ant-select-show-arrow ant-select-open ant-select-show-search"[39m
+      [33mstyle[39m=[32m"width: 100%; min-width: 0px;"[39m
+    [36m>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"ant-select-content ant-select-content-has-search-value"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"ant-select-placeholder"[39m
+          [33mstyle[39m=[32m"visibility: hidden;"[39m
+        [36m>[39m
+          [0m输入关键词搜索[0m
+        [36m</div>[39m
+        [36m<input[39m
+          [33maria-activedescendant[39m=[32m"test-id_list_0"[39m
+          [33maria-autocomplete[39m=[32m"list"[39m
+          [33maria-controls[39m=[32m"test-id_list"[39m
+          [33maria-expanded[39m=[32m"true"[39m
+          [33maria-haspopup[39m=[32m"listbox"[39m
+          [33maria-label[39m=[32m"客户"[39m
+          [33maria-owns[39m=[32m"test-id_list"[39m
+          [33mautocomplete[39m=[32m"off"[39m
+          [33mclass[39m=[32m"ant-select-input"[39m
+          [33mid[39m=[32m"test-id"[39m
+          [33mrole[39m=[32m"combobox"[39m
+          [33mtype[39m=[32m"search"[39m
+          [33mvalue[39m=[32m"新"[39m
+        [36m/>[39m
+      [36m</div>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"ant-select-suffix"[39m
+      [36m>[39m
+        [36m<span[39m
+          [33maria-label[39m=[32m"search"[39m
+          [33mclass[39m=[32m"anticon anticon-search"[39m
+          [33mrole[39m=[32m"img"[39m
+        [36m>[39m
+          [36m<svg[39m
+            [33maria-hidden[39m=[32m"true"[39m
+            [33mdata-icon[39m=[32m"search"[39m
+            [33mfill[39m=[32m"currentColor"[39m
+            [33mfocusable[39m=[32m"false"[39m
+            [33mheight[39m=[32m"1em"[39m
+            [33mviewBox[39m=[32m"64 64 896 896"[39m
+            [33mwidth[39m=[32m"1em"[39m
+          [36m>[39m
+            [36m<path[39m
+              [33md[39m=[32m"M909.6 854.5L649.9 594.8C690.2 542.7 712 479 712 412c0-80.2-31.3-155.4-87.9-212.1-56.6-56.7-132-87.9-212.1-87.9s-155.5 31.3-212.1 87.9C143.2 256.5 112 331.8 112 412c0 80.1 31.3 155.5 87.9 212.1C256.5 680.8 331.8 712 412 712c67 0 130.6-21.8 182.7-62l259.7 259.6a8.2 8.2 0 0011.6 0l43.6-43.5a8.2 8.2 0 000-11.6zM570.4 570.4C528 612.7 471.8 636 412 636s-116-23.3-158.4-65.6C211.3 528 188 471.8 188 412s23.3-116.1 65.6-158.4C296 211.3 352.2 188 412 188s116.1 23.2 158.4 65.6S636 352.2 636 412s-23.3 116.1-65.6 158.4z"[39m
+            [36m/>[39m
+          [36m</svg>[39m
+        [36m</span>[39m
+      [36m</div>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"ant-select-clear"[39m
+      [36m>[39m
+        [36m<span[39m
+          [33maria-label[39m=[32m"close-circle"[39m
+          [33mclass[39m=[32m"anticon anticon-close-circle"[39m
+          [33mrole[39m=[32m"img"[39m
+        [36m>[39m
+          [36m<svg[39m
+            [33maria-hidden[39m=[32m"true"[39m
+            [33mdata-icon[39m=[32m"close-circle"[39m
+            [33mfill[39m=[32m"currentColor"[39m
+            [33mfill-rule[39m=[32m"evenodd"[39m
+            [33mfocusable[39m=[32m"false"[39m
+            [33mheight[39m=[32m"1em"[39m
+            [33mviewBox[39m=[32m"64 64 896 896"[39m
+            [33mwidth[39m=[32m"1em"[39m
+          [36m>[39m
+            [36m<path[39m
+              [33md[39m=[32m"M512 64c247.4 0 448 200.6 448 448S759.4 960 512 960 64 759.4 64 512 264.6 64 512 64zm127.98 274.82h-.04l-.08.06L512 466.75 384.14 338.88c-.04-.05-.06-.06-.08-.06a.12.12 0 00-.07 0c-.03 0-.05.01-.09.05l-45.02 45.02a.2.2 0 00-.05.09.12.12 0 000 .07v.02a.27.27 0 00.06.06L466.75 512 338.88 639.86c-.05.04-.06.06-.06.08a.12.12 0 000 .07c0 .03.01.05.05.09l45.02 45.02a.2.2 0 00.09.05.12.12 0 00.07 0c.02 0 .04-.01.08-.05L512 557.25l127.86 127.87c.04.04.06.05.08.05a.12.12 0 00.07 0c.03 0 .05-.01.09-.05l45.02-45.02a.2.2 0 00.05-.09.12.12 0 000-.07v-.02a.27.27 0 00-.05-.06L557.25 512l127.87-127.86c.04-.04.05-.06.05-.08a.12.12 0 000-.07c0-.03-.01-.05-.05-.09l-45.02-45.02a.2.2 0 00-.09-.05.12.12 0 00-.07 0z"[39m
+            [36m/>[39m
+          [36m</svg>[39m
+        [36m</span>[39m
+      [36m</div>[39m
+    [36m</div>[39m
+  [36m</div>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"ant-select-dropdown ant-slide-up-appear ant-slide-up-appear-prepare ant-slide-up css-var-root ant-select-css-var css-dev-only-do-not-override-xsuzon ant-select-dropdown-placement-bottomLeft"[39m
+      [33mstyle[39m=[32m"--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"[39m
+    [36m>[39m
+      [36m<div>[39m
+        [36m<div[39m
+          [33mid[39m=[32m"test-id_list"[39m
+          [33mrole[39m=[32m"listbox"[39m
+          [33mstyle[39m=[32m"height: 0px; width: 0px; overflow: hidden;"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33maria-label[39m=[32m"旧客户"[39m
+            [33maria-selected[39m=[32m"false"[39m
+            [33mid[39m=[32m"test-id_list_0"[39m
+            [33mrole[39m=[32m"option"[39m
+          [36m>[39m
+            [0mold[0m
+          [36m</div>[39m
+        [36m</div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"rc-virtual-list"[39m
+          [33mstyle[39m=[32m"position: relative;"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"rc-virtual-list-holder"[39m
+            [33mstyle[39m=[32m"max-height: 256px; overflow-y: hidden; overflow-anchor: none;"[39m
+          [36m>[39m
+            [36m<div>[39m
+              [36m<div[39m
+                [33mclass[39m=[32m"rc-virtual-list-holder-inner"[39m
+                [33mstyle[39m=[32m"display: flex; flex-direction: column;"[39m
+              [36m>[39m
+                [36m<div[39m
+                  [33maria-disabled[39m=[32m"false"[39m
+                  [33mclass[39m=[32m"ant-select-item ant-select-item-option ant-select-item-option-active"[39m
+                  [33mtitle[39m=[32m"旧客户"[39m
+                [36m>[39m
+                  [36m<div[39m
+                    [33mclass[39m=[32m"ant-select-item-option-content"[39m
+                  [36m>[39m
+                    [36m<div[39m
+                      [33mclass[39m=[32m"remote-select-option"[39m
+                    [36m>[39m
+                      [36m<span[39m
+                        [33mclass[39m=[32m"remote-select-option-title"[39m
+                      [36m>[39m
+                        [0m旧客户[0m
+                      [36m</span>[39m
+                    [36m</div>[39m
+                  [36m</div>[39m
+                  [36m<span[39m
+                    [33maria-hidden[39m=[32m"true"[39m
+                    [33mclass[39m=[32m"ant-select-item-option-state"[39m
+                    [33mstyle[39m=[32m"user-select: none; -webkit-user-select: none;"[39m
+                    [33munselectable[39m=[32m"on"[39m
+                  [36m/>[39m
+                [36m</div>[39m
+              [36m</div>[39m
+            [36m</div>[39m
+          [36m</div>[39m
+        [36m</div>[39m
+      [36m</div>[39m
+    [36m</div>[39m
+  [36m</div>[39m
+[36m</body>[39m
+ ❯ Object.getElementError node_modules/@testing-library/dom/dist/config.js:37:19
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:76:38
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:52:17
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:95:19
+ ❯ src/shared/ui/__tests__/RemoteSelect.test.tsx:31:19
+     29|     expect(await screen.findByRole('option', { name: '最新客户' })).toBeTr…
+     30|     await act(async () => older.resolve([{ value: 'old', label: '旧客户' …
+     31|     expect(screen.getByRole('option', { name: '最新客户' })).toBeTruthy()
+       |                   ^
+     32|     expect(screen.queryByRole('option', { name: '旧客户' })).toBeNull()
+     33|   })
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/3]⎯
+
+ FAIL  src/shared/ui/__tests__/RemoteSelect.test.tsx > RemoteSelect > 旧请求完成时仍保持最新请求的加载状态
+TestingLibraryElementError: Unable to find an accessible element with the role "img" and name "loading"
+
+Here are the accessible roles:
+
+  combobox:
+
+  Name "客户":
+  [36m<input[39m
+    [33maria-activedescendant[39m=[32m"test-id_list_-1"[39m
+    [33maria-autocomplete[39m=[32m"list"[39m
+    [33maria-controls[39m=[32m"test-id_list"[39m
+    [33maria-expanded[39m=[32m"true"[39m
+    [33maria-haspopup[39m=[32m"listbox"[39m
+    [33maria-label[39m=[32m"客户"[39m
+    [33maria-owns[39m=[32m"test-id_list"[39m
+    [33mautocomplete[39m=[32m"off"[39m
+    [33mclass[39m=[32m"ant-select-input"[39m
+    [33mid[39m=[32m"test-id"[39m
+    [33mrole[39m=[32m"combobox"[39m
+    [33mtype[39m=[32m"search"[39m
+    [33mvalue[39m=[32m"新"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  img:
+
+  Name "search":
+  [36m<span[39m
+    [33maria-label[39m=[32m"search"[39m
+    [33mclass[39m=[32m"anticon anticon-search"[39m
+    [33mrole[39m=[32m"img"[39m
+  [36m/>[39m
+
+  Name "close-circle":
+  [36m<span[39m
+    [33maria-label[39m=[32m"close-circle"[39m
+    [33mclass[39m=[32m"anticon anticon-close-circle"[39m
+    [33mrole[39m=[32m"img"[39m
+  [36m/>[39m
+
+  --------------------------------------------------listbox:
+
+  Name "":
+  [36m<div[39m
+    [33mclass[39m=[32m"ant-select-item-empty"[39m
+    [33mid[39m=[32m"test-id_list"[39m
+    [33mrole[39m=[32m"listbox"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"ant-select ant-select-outlined css-var-root ant-select-css-var css-dev-only-do-not-override-xsuzon ant-select-single ant-select-allow-clear ant-select-show-arrow ant-select-open ant-select-show-search"[39m
+      [33mstyle[39m=[32m"width: 100%; min-width: 0px;"[39m
+    [36m>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"ant-select-content ant-select-content-has-search-value"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"ant-select-placeholder"[39m
+          [33mstyle[39m=[32m"visibility: hidden;"[39m
+        [36m>[39m
+          [0m输入关键词搜索[0m
+        [36m</div>[39m
+        [36m<input[39m
+          [33maria-activedescendant[39m=[32m"test-id_list_-1"[39m
+          [33maria-autocomplete[39m=[32m"list"[39m
+          [33maria-controls[39m=[32m"test-id_list"[39m
+          [33maria-expanded[39m=[32m"true"[39m
+          [33maria-haspopup[39m=[32m"listbox"[39m
+          [33maria-label[39m=[32m"客户"[39m
+          [33maria-owns[39m=[32m"test-id_list"[39m
+          [33mautocomplete[39m=[32m"off"[39m
+          [33mclass[39m=[32m"ant-select-input"[39m
+          [33mid[39m=[32m"test-id"[39m
+          [33mrole[39m=[32m"combobox"[39m
+          [33mtype[39m=[32m"search"[39m
+          [33mvalue[39m=[32m"新"[39m
+        [36m/>[39m
+      [36m</div>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"ant-select-suffix"[39m
+      [36m>[39m
+        [36m<span[39m
+          [33maria-label[39m=[32m"search"[39m
+          [33mclass[39m=[32m"anticon anticon-search"[39m
+          [33mrole[39m=[32m"img"[39m
+        [36m>[39m
+          [36m<svg[39m
+            [33maria-hidden[39m=[32m"true"[39m
+            [33mdata-icon[39m=[32m"search"[39m
+            [33mfill[39m=[32m"currentColor"[39m
+            [33mfocusable[39m=[32m"false"[39m
+            [33mheight[39m=[32m"1em"[39m
+            [33mviewBox[39m=[32m"64 64 896 896"[39m
+            [33mwidth[39m=[32m"1em"[39m
+          [36m>[39m
+            [36m<path[39m
+              [33md[39m=[32m"M909.6 854.5L649.9 594.8C690.2 542.7 712 479 712 412c0-80.2-31.3-155.4-87.9-212.1-56.6-56.7-132-87.9-212.1-87.9s-155.5 31.3-212.1 87.9C143.2 256.5 112 331.8 112 412c0 80.1 31.3 155.5 87.9 212.1C256.5 680.8 331.8 712 412 712c67 0 130.6-21.8 182.7-62l259.7 259.6a8.2 8.2 0 0011.6 0l43.6-43.5a8.2 8.2 0 000-11.6zM570.4 570.4C528 612.7 471.8 636 412 636s-116-23.3-158.4-65.6C211.3 528 188 471.8 188 412s23.3-116.1 65.6-158.4C296 211.3 352.2 188 412 188s116.1 23.2 158.4 65.6S636 352.2 636 412s-23.3 116.1-65.6 158.4z"[39m
+            [36m/>[39m
+          [36m</svg>[39m
+        [36m</span>[39m
+      [36m</div>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"ant-select-clear"[39m
+      [36m>[39m
+        [36m<span[39m
+          [33maria-label[39m=[32m"close-circle"[39m
+          [33mclass[39m=[32m"anticon anticon-close-circle"[39m
+          [33mrole[39m=[32m"img"[39m
+        [36m>[39m
+          [36m<svg[39m
+            [33maria-hidden[39m=[32m"true"[39m
+            [33mdata-icon[39m=[32m"close-circle"[39m
+            [33mfill[39m=[32m"currentColor"[39m
+            [33mfill-rule[39m=[32m"evenodd"[39m
+            [33mfocusable[39m=[32m"false"[39m
+            [33mheight[39m=[32m"1em"[39m
+            [33mviewBox[39m=[32m"64 64 896 896"[39m
+            [33mwidth[39m=[32m"1em"[39m
+          [36m>[39m
+            [36m<path[39m
+              [33md[39m=[32m"M512 64c247.4 0 448 200.6 448 448S759.4 960 512 960 64 759.4 64 512 264.6 64 512 64zm127.98 274.82h-.04l-.08.06L512 466.75 384.14 338.88c-.04-.05-.06-.06-.08-.06a.12.12 0 00-.07 0c-.03 0-.05.01-.09.05l-45.02 45.02a.2.2 0 00-.05.09.12.12 0 000 .07v.02a.27.27 0 00.06.06L466.75 512 338.88 639.86c-.05.04-.06.06-.06.08a.12.12 0 000 .07c0 .03.01.05.05.09l45.02 45.02a.2.2 0 00.09.05.12.12 0 00.07 0c.02 0 .04-.01.08-.05L512 557.25l127.86 127.87c.04.04.06.05.08.05a.12.12 0 00.07 0c.03 0 .05-.01.09-.05l45.02-45.02a.2.2 0 00.05-.09.12.12 0 000-.07v-.02a.27.27 0 00-.05-.06L557.25 512l127.87-127.86c.04-.04.05-.06.05-.08a.12.12 0 000-.07c0-.03-.01-.05-.05-.09l-45.02-45.02a.2.2 0 00-.09-.05.12.12 0 00-.07 0z"[39m
+            [36m/>[39m
+          [36m</svg>[39m
+        [36m</span>[39m
+      [36m</div>[39m
+    [36m</div>[39m
+  [36m</div>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"ant-select-dropdown ant-slide-up-appear ant-slide-up-appear-prepare ant-slide-up css-var-root ant-select-css-var css-dev-only-do-not-override-xsuzon ant-select-dropdown-empty ant-select-dropdown-placement-bottomLeft"[39m
+      [33mstyle[39m=[32m"--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"[39m
+    [36m>[39m
+      [36m<div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"ant-select-item-empty"[39m
+          [33mid[39m=[32m"test-id_list"[39m
+          [33mrole[39m=[32m"listbox"[39m
+        [36m>[39m
+          [0m无匹配结果[0m
+        [36m</div>[39m
+      [36m</div>[39m
+    [36m</div>[39m
+  [36m</div>[39m
+[36m</body>[39m
+ ❯ Object.getElementError node_modules/@testing-library/dom/dist/config.js:37:19
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:76:38
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:52:17
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:95:19
+ ❯ src/shared/ui/__tests__/RemoteSelect.test.tsx:44:19
+     42|     await waitFor(() => expect(fetchOptions).toHaveBeenCalledWith('新'))
+     43|     await act(async () => initial.resolve([]))
+     44|     expect(screen.getByRole('img', { name: 'loading' })).toBeTruthy()
+       |                   ^
+     45|     await act(async () => search.resolve([{ value: 'new', label: '最新客户…
+     46|     expect(screen.queryByRole('img', { name: 'loading' })).toBeNull()
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[2/3]⎯
+
+ FAIL  src/shared/ui/__tests__/RemoteSelect.test.tsx > RemoteSelect > 切换候选数据源后不再显示上一数据源的迟到结果
+TestingLibraryElementError: Unable to find an accessible element with the role "option" and name "当前供应商的合同"
+
+Here are the accessible roles:
+
+  combobox:
+
+  Name "合同":
+  [36m<input[39m
+    [33maria-activedescendant[39m=[32m"test-id_list_0"[39m
+    [33maria-autocomplete[39m=[32m"list"[39m
+    [33maria-controls[39m=[32m"test-id_list"[39m
+    [33maria-expanded[39m=[32m"true"[39m
+    [33maria-haspopup[39m=[32m"listbox"[39m
+    [33maria-label[39m=[32m"合同"[39m
+    [33maria-owns[39m=[32m"test-id_list"[39m
+    [33mautocomplete[39m=[32m"off"[39m
+    [33mclass[39m=[32m"ant-select-input"[39m
+    [33mid[39m=[32m"test-id"[39m
+    [33mrole[39m=[32m"combobox"[39m
+    [33mtype[39m=[32m"search"[39m
+    [33mvalue[39m=[32m""[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  img:
+
+  Name "search":
+  [36m<span[39m
+    [33maria-label[39m=[32m"search"[39m
+    [33mclass[39m=[32m"anticon anticon-search"[39m
+    [33mrole[39m=[32m"img"[39m
+  [36m/>[39m
+
+  --------------------------------------------------listbox:
+
+  Name "":
+  [36m<div[39m
+    [33mid[39m=[32m"test-id_list"[39m
+    [33mrole[39m=[32m"listbox"[39m
+    [33mstyle[39m=[32m"height: 0px; width: 0px; overflow: hidden;"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+  option:
+
+  Name "上一供应商的合同":
+  [36m<div[39m
+    [33maria-label[39m=[32m"上一供应商的合同"[39m
+    [33maria-selected[39m=[32m"false"[39m
+    [33mid[39m=[32m"test-id_list_0"[39m
+    [33mrole[39m=[32m"option"[39m
+  [36m/>[39m
+
+  --------------------------------------------------
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"ant-select ant-select-outlined css-var-root ant-select-css-var css-dev-only-do-not-override-xsuzon ant-select-focused ant-select-single ant-select-show-arrow ant-select-open ant-select-show-search"[39m
+      [33mstyle[39m=[32m"width: 100%; min-width: 0px;"[39m
+    [36m>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"ant-select-content"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"ant-select-placeholder"[39m
+          [33mstyle[39m=[32m"visibility: visible;"[39m
+        [36m>[39m
+          [0m输入关键词搜索[0m
+        [36m</div>[39m
+        [36m<input[39m
+          [33maria-activedescendant[39m=[32m"test-id_list_0"[39m
+          [33maria-autocomplete[39m=[32m"list"[39m
+          [33maria-controls[39m=[32m"test-id_list"[39m
+          [33maria-expanded[39m=[32m"true"[39m
+          [33maria-haspopup[39m=[32m"listbox"[39m
+          [33maria-label[39m=[32m"合同"[39m
+          [33maria-owns[39m=[32m"test-id_list"[39m
+          [33mautocomplete[39m=[32m"off"[39m
+          [33mclass[39m=[32m"ant-select-input"[39m
+          [33mid[39m=[32m"test-id"[39m
+          [33mrole[39m=[32m"combobox"[39m
+          [33mtype[39m=[32m"search"[39m
+          [33mvalue[39m=[32m""[39m
+        [36m/>[39m
+      [36m</div>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"ant-select-suffix"[39m
+      [36m>[39m
+        [36m<span[39m
+          [33maria-label[39m=[32m"search"[39m
+          [33mclass[39m=[32m"anticon anticon-search"[39m
+          [33mrole[39m=[32m"img"[39m
+        [36m>[39m
+          [36m<svg[39m
+            [33maria-hidden[39m=[32m"true"[39m
+            [33mdata-icon[39m=[32m"search"[39m
+            [33mfill[39m=[32m"currentColor"[39m
+            [33mfocusable[39m=[32m"false"[39m
+            [33mheight[39m=[32m"1em"[39m
+            [33mviewBox[39m=[32m"64 64 896 896"[39m
+            [33mwidth[39m=[32m"1em"[39m
+          [36m>[39m
+            [36m<path[39m
+              [33md[39m=[32m"M909.6 854.5L649.9 594.8C690.2 542.7 712 479 712 412c0-80.2-31.3-155.4-87.9-212.1-56.6-56.7-132-87.9-212.1-87.9s-155.5 31.3-212.1 87.9C143.2 256.5 112 331.8 112 412c0 80.1 31.3 155.5 87.9 212.1C256.5 680.8 331.8 712 412 712c67 0 130.6-21.8 182.7-62l259.7 259.6a8.2 8.2 0 0011.6 0l43.6-43.5a8.2 8.2 0 000-11.6zM570.4 570.4C528 612.7 471.8 636 412 636s-116-23.3-158.4-65.6C211.3 528 188 471.8 188 412s23.3-116.1 65.6-158.4C296 211.3 352.2 188 412 188s116.1 23.2 158.4 65.6S636 352.2 636 412s-23.3 116.1-65.6 158.4z"[39m
+            [36m/>[39m
+          [36m</svg>[39m
+        [36m</span>[39m
+      [36m</div>[39m
+    [36m</div>[39m
+  [36m</div>[39m
+  [36m<div>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"ant-select-dropdown ant-slide-up-appear ant-slide-up-appear-prepare ant-slide-up css-var-root ant-select-css-var css-dev-only-do-not-override-xsuzon ant-select-dropdown-placement-bottomLeft"[39m
+      [33mstyle[39m=[32m"--arrow-x: 0px; --arrow-y: 0px; left: -1000vw; top: -1000vh; right: auto; bottom: auto; box-sizing: border-box;"[39m
+    [36m>[39m
+      [36m<div>[39m
+        [36m<div[39m
+          [33mid[39m=[32m"test-id_list"[39m
+          [33mrole[39m=[32m"listbox"[39m
+          [33mstyle[39m=[32m"height: 0px; width: 0px; overflow: hidden;"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33maria-label[39m=[32m"上一供应商的合同"[39m
+            [33maria-selected[39m=[32m"false"[39m
+            [33mid[39m=[32m"test-id_list_0"[39m
+            [33mrole[39m=[32m"option"[39m
+          [36m>[39m
+            [0mprevious[0m
+          [36m</div>[39m
+        [36m</div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"rc-virtual-list"[39m
+          [33mstyle[39m=[32m"position: relative;"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"rc-virtual-list-holder"[39m
+            [33mstyle[39m=[32m"max-height: 256px; overflow-y: hidden; overflow-anchor: none;"[39m
+          [36m>[39m
+            [36m<div>[39m
+              [36m<div[39m
+                [33mclass[39m=[32m"rc-virtual-list-holder-inner"[39m
+                [33mstyle[39m=[32m"display: flex; flex-direction: column;"[39m
+              [36m>[39m
+                [36m<div[39m
+                  [33maria-disabled[39m=[32m"false"[39m
+                  [33mclass[39m=[32m"ant-select-item ant-select-item-option ant-select-item-option-active"[39m
+                  [33mtitle[39m=[32m"上一供应商的合同"[39m
+                [36m>[39m
+                  [36m<div[39m
+                    [33mclass[39m=[32m"ant-select-item-option-content"[39m
+                  [36m>[39m
+                    [36m<div[39m
+                      [33mclass[39m=[32m"remote-select-option"[39m
+                    [36m>[39m
+                      [36m<span[39m
+                        [33mclass[39m=[32m"remote-select-option-title"[39m
+                      [36m>[39m
+                        [0m上一供应商的合同[0m
+                      [36m</span>[39m
+                    [36m</div>[39m
+                  [36m</div>[39m
+                  [36m<span[39m
+                    [33maria-hidden[39m=[32m"true"[39m
+                    [33mclass[39m=[32m"ant-select-item-option-state"[39m
+                    [33mstyle[39m=[32m"user-select: none; -webkit-user-select: none;"[39m
+                    [33munselectable[39m=[32m"on"[39m
+                  [36m/>[39m
+                [36m</div>[39m
+              [36m</div>[39m
+            [36m</div>[39m
+          [36m</div>[39m
+        [36m</div>[39m
+      [36m</div>[39m
+    [36m</div>[39m
+  [36m</div>[39m
+[36m</body>[39m
+ ❯ Object.getElementError node_modules/@testing-library/dom/dist/config.js:37:19
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:76:38
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:52:17
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:95:19
+ ❯ src/shared/ui/__tests__/RemoteSelect.test.tsx:58:19
+     56|     expect(await screen.findByRole('option', { name: '当前供应商的合同' })).to…
+     57|     await act(async () => previous.resolve([{ value: 'previous', label…
+     58|     expect(screen.getByRole('option', { name: '当前供应商的合同' })).toBeTruth…
+       |                   ^
+     59|     expect(screen.queryByRole('option', { name: '上一供应商的合同' })).toBeNul…
+     60|   })
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[3/3]⎯
+
+
+ Test Files  1 failed (1)
+      Tests  3 failed | 2 passed (5)
+   Start at  17:28:23
+   Duration  1.47s (transform 76ms, setup 59ms, import 694ms, tests 235ms, environment 421ms)
+

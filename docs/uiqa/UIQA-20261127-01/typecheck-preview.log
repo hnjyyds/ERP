@@ -1,0 +1,9 @@
+
+> xinpei-trade-frontend@0.1.0 typecheck
+> tsc --noEmit
+
+src/app/pages/masterdata/products/views/ProductDetailView.tsx(81,61): error TS2345: Argument of type '"masterdata.product.preview.close"' is not assignable to parameter of type 'TranslationKey'.
+src/app/pages/masterdata/products/views/ProductDetailView.tsx(82,60): error TS2345: Argument of type '"masterdata.product.preview.prev"' is not assignable to parameter of type 'TranslationKey'.
+src/app/pages/masterdata/products/views/ProductDetailView.tsx(83,60): error TS2345: Argument of type '"masterdata.product.preview.next"' is not assignable to parameter of type 'TranslationKey'.
+src/app/pages/masterdata/products/views/ProductDetailView.tsx(89,43): error TS2345: Argument of type '"masterdata.product.preview.flipY" | "masterdata.product.preview.flipX" | "masterdata.product.preview.rotateLeft" | "masterdata.product.preview.rotateRight" | "masterdata.product.preview.zoomOut" | "masterdata.product.preview.zoomIn"' is not assignable to parameter of type 'TranslationKey'.
+  Type '"masterdata.product.preview.flipY"' is not assignable to type 'TranslationKey'. Did you mean '"masterdata.product.imagePreviewAlt"'?

@@ -1,0 +1,237 @@
+root
+  container
+    container
+      container
+        container "新裴贸易 业务管理系统"
+          text "新裴贸易"
+          text "业务管理系统"
+        button "业务导航" [ref=7494, loc=css:button[aria-label="业务导航"]]
+          svg_root
+          text "导航"
+      container
+        container
+          container
+            paragraph
+              text "业务模块"
+            heading
+              text "出货明细"
+          container
+            button "通知" [ref=7495, loc=css:button[aria-label="通知"]]
+              svg_root
+              container
+                text "2"
+                text "1"
+            button "系统设置" [ref=7496, loc=css:button[aria-label="系统设置"]]
+              svg_root
+        container
+          container "出货明细概览"
+            container
+              text "出货单"
+              text "1"
+            container
+              text "待审批"
+              text "0"
+            container
+              text "已审批"
+              text "1"
+            container
+              text "应收金额"
+              text "USD 205.00"
+            container
+              text "预计利润"
+              text "USD 210.00"
+          container
+            container
+              container
+                svg_root
+                heading
+                  text "出货计划列表"
+              form
+                container
+                  text "出货搜索"
+                  textbox [ref=7497, loc=css:input[placeholder="出货单 / 客户 / 合同 / 港口"]]
+                    text "出货单 / 客户 / 合同 / 港口"
+                container
+                  text "审批状态"
+                  container
+                    container
+                      text "全部状态"
+                      comboboxgrouping [ref=7498]
+                    image "down"
+                      svg_root
+                container
+                  text "客户编号"
+                  container
+                    container
+                      text "输入客户编号"
+                      comboboxgrouping "客户编号" [ref=7499, loc=css:input[aria-label="客户编号"]]
+                    image "down"
+                      svg_root
+                container
+                  text "出口合同编号"
+                  textbox [ref=7500, loc=css:input[placeholder="输入出口合同编号"]]
+                    text "输入出口合同编号"
+                container
+                  button [ref=7501]
+                    svg_root
+                    text "查询"
+                  button [ref=7502]
+                    svg_root
+                    text "生成出货明细"
+            container
+              table
+                table_row
+                  table_cell
+              container
+                container [ref=7503]
+                  container [ref=7504]
+                    table
+                      table_row
+                        table_cell
+                          text "出货单号"
+                        table_cell
+                          text "状态"
+                        table_cell
+                          text "客户"
+                        table_cell
+                          text "出货日期"
+                        table_cell
+                          text "计划出运日"
+                        table_cell
+                          text "应收"
+                        table_cell
+                          text "入口"
+                      table_row
+                        table_cell
+                          button [ref=7505]
+                            text "SP-DAEPEG"
+                        table_cell
+                          text "已审批"
+                        table_cell
+                          text "QA261112 测试客户"
+                        table_cell
+                          text "2026-11-12"
+                        table_cell
+                          text "2026-11-25"
+                        table_cell
+                          text "USD 205.00"
+                        table_cell
+                          button [ref=7506]
+                            text "查看详情"
+                unordered_list
+                  list_item
+                    text "共 1 条"
+                  list_item
+                    button [ref=7507]
+                      image "left"
+                        svg_root
+                  list_item [ref=7508]
+                    anchor [ref=7509]
+                      text "1"
+                  list_item
+                    button [ref=7510]
+                      image "right"
+                        svg_root
+              table
+                table_row
+                  table_cell
+    container [ref=7511]
+      dialog "从出口合同生成出货明细"
+        button "Close" [ref=7512, loc=css:button[aria-label="Close"]]
+          svg_root
+        text "从出口合同生成出货明细"
+        form
+          container
+            text "出货单号"
+            textbox [ref=7513, loc=css:input[placeholder="系统自动生成"]]
+              text "系统自动生成"
+          container
+            text "出货日期"
+            textbox [ref=7514]
+              spinbutton "年" [ref=7515]
+                text "2026"
+              text "/"
+              spinbutton "月" [ref=7516]
+                text "11"
+              text "/"
+              spinbutton "日" [ref=7517]
+                text "27"
+          container
+            text "计划出运日"
+            textbox [ref=7518]
+              spinbutton "年" [ref=7519]
+                text "2026"
+              text "/"
+              spinbutton "月" [ref=7520]
+                text "11"
+              text "/"
+              spinbutton "日" [ref=7521]
+                text "27"
+          container
+            text "运输方式"
+            container
+              text "海运"
+              comboboxgrouping [ref=7522]
+              svg_root
+          text "出口合同选择"
+          container
+            text "出口合同 A"
+            container
+              text "输入合同号或客户搜索"
+              comboboxgrouping "出口合同 A" [ref=7523, loc=css:input[aria-label="出口合同 A"]]
+              svg_root
+          container
+            text "合同 A 出货数量"
+            spinbutton [ref=7524]
+          container
+            container
+              text "出口合同 B（可选）"
+              container
+                container
+                  text "需要合并出货时选择第二份合同"
+                  comboboxgrouping "出口合同 B（可选）" [ref=7525, loc=css:input[aria-label="出口合同 B（可选）"]]
+                svg_root
+            container
+              text "合同 B 出货数量"
+              spinbutton [ref=7526]
+          text "物流单证"
+          container
+            container
+              text "起运港"
+              textbox [ref=7527]
+                text "Ningbo"
+            container
+              text "目的港"
+              textbox [ref=7528]
+          container
+            container
+              text "船名航次"
+              textbox [ref=7529]
+            container
+              text "箱号"
+              textbox [ref=7530]
+          container
+            container
+              text "订舱号"
+              textbox [ref=7531]
+            container
+              text "单证负责人"
+              textbox [ref=7532]
+          container
+            text "预计付款成本"
+            spinbutton [ref=7533]
+              text "0.00"
+          container
+            text "出货备注"
+            textbox [ref=7534]
+          container
+            button [ref=7535]
+              text "取 消"
+            button [ref=7536]
+              text "生成出货明细"
+  svg_root
+  svg_root
+  svg_root
+  svg_root
+  svg_root
+  svg_root

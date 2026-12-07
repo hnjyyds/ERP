@@ -1,0 +1,1482 @@
+root
+  container
+    container
+      container
+        container "新裴贸易 业务管理系统"
+          text "新裴贸易"
+          text "业务管理系统"
+        button "业务导航" [ref=7304, loc=css:button[aria-label="业务导航"]]
+          svg_root
+          text "导航"
+      container
+        container
+          container
+            paragraph
+              text "业务模块"
+            heading
+              text "商品资料"
+          container
+            button "通知" [ref=7305, loc=css:button[aria-label="通知"]]
+              svg_root
+              container
+                text "2"
+                text "1"
+            button "系统设置" [ref=7306, loc=css:button[aria-label="系统设置"]]
+              svg_root
+        container
+          container "商品资料概览"
+            container
+              text "商品"
+              text "53"
+            container
+              text "配件明细"
+              text "3"
+            container
+              text "有图商品"
+              text "4 件"
+          container
+            container
+              container
+                svg_root
+                heading
+                  text "商品资料"
+              form
+                container
+                  text "搜索"
+                  textbox [ref=7307, loc=css:input[placeholder="编号 / 中文 / 英文 / 海关编码"]]
+                    text "编号 / 中文 / 英文 / 海关编码"
+                container
+                  text "状态"
+                  container
+                    container
+                      text "全部状态"
+                      comboboxgrouping "状态筛选" [ref=7308, loc=css:input[aria-label="状态筛选"]]
+                    image "down"
+                      svg_root
+                container
+                  button "查询商品" [ref=7309, loc=css:button[aria-label="查询商品"]]
+                    svg_root
+                  button [ref=7310]
+                    svg_root
+                    text "新增商品"
+                  button "导入商品" [ref=7311, loc=css:button[aria-label="导入商品"]]
+                    svg_root
+                    text "导入"
+                  button "导出全部商品" [ref=7312, loc=css:button[aria-label="导出全部商品"]]
+                    svg_root
+                    text "导出"
+                  button "设置列视图" [ref=7313, loc=css:button[aria-label="设置列视图"]]
+                    svg_root
+            container
+              table
+                table_row
+                  table_cell
+              container
+                container [ref=7314]
+                  container [ref=7315]
+                    table
+                      table_row
+                        table_cell
+                          container
+                            checkbox "Select all" [ref=7316, loc=css:input[aria-label="Select all"]]
+                            table
+                              table_row
+                                table_cell
+                        table_cell
+                          text "编号"
+                        table_cell
+                          text "中文名称"
+                        table_cell
+                          text "英文名称"
+                        table_cell
+                          text "海关编码"
+                        table_cell
+                          text "单位"
+                        table_cell
+                          text "状态"
+                        table_cell
+                          text "配件"
+                        table_cell
+                          text "入口"
+                      table_row
+                        table_cell
+                          container
+                            checkbox [ref=7317]
+                            table
+                              table_row
+                                table_cell
+                        table_cell
+                          button [ref=7318]
+                            text "UIQA-ACC-01"
+                        table_cell
+                          text "验收按钮商品"
+                        table_cell
+                          text "Acceptance Button Product"
+                        table_cell
+                          text "0000000000"
+                        table_cell
+                          text "pcs"
+                        table_cell
+                          text "启用"
+                        table_cell
+                          text "0"
+                        table_cell
+                          button [ref=7321]
+                            text "查看详情"
+                      table_row
+                        table_cell
+                          container
+                            checkbox [ref=7319]
+                            table
+                              table_row
+                                table_cell
+                        table_cell
+                          button [ref=7320]
+                            text "UIQA-NAMES-01"
+                        table_cell
+                          text "UIQA图片文件名验收"
+                        table_cell
+                          text "UIQA Image Name Test"
+                        table_cell
+                          text "0000000000"
+                        table_cell
+                          text "pcs"
+                        table_cell
+                          text "启用"
+                        table_cell
+                          text "0"
+                        table_cell
+                          button [ref=7322]
+                            text "查看详情"
+                      table_row
+                        table_cell
+                          container
+                            checkbox [ref=7323]
+                            table
+                              table_row
+                                table_cell
+                        table_cell
+                          button [ref=7324]
+                            text "UIQA-20261117-05-P47"
+                        table_cell
+                          text "UIQA分页验收商品47"
+                        table_cell
+                          text "UIQA Paging Test Product 47"
+                        table_cell
+                          text "0000000000"
+                        table_cell
+                          text "pcs"
+                        table_cell
+                          text "启用"
+                        table_cell
+                          text "0"
+                        table_cell
+                          button [ref=7325]
+                            text "查看详情"
+                      table_row
+                        table_cell
+                          container
+                            checkbox [ref=7326]
+                            table
+                              table_row
+                                table_cell
+                        table_cell
+                          button [ref=7327]
+                            text "UIQA-20261117-05-P46"
+                        table_cell
+                          text "UIQA分页验收商品46"
+                        table_cell
+                          text "UIQA Paging Test Product 46"
+                        table_cell
+                          text "0000000000"
+                        table_cell
+                          text "pcs"
+                        table_cell
+                          text "启用"
+                        table_cell
+                          text "0"
+                        table_cell
+                          button [ref=7328]
+                            text "查看详情"
+                      table_row
+                        table_cell
+                          container
+                            checkbox [ref=7329]
+                            table
+                              table_row
+                                table_cell
+                        table_cell
+                          button [ref=7330]
+                            text "UIQA-20261117-05-P45"
+                        table_cell
+                          text "UIQA分页验收商品45"
+                        table_cell
+                          text "UIQA Paging Test Product 45"
+                        table_cell
+                          text "0000000000"
+                        table_cell
+                          text "pcs"
+                        table_cell
+                          text "启用"
+                        table_cell
+                          text "0"
+                        table_cell
+                          button [ref=7331]
+                            text "查看详情"
+                      table_row
+                        table_cell
+                          container
+                            checkbox [ref=7332]
+                            table
+                              table_row
+                                table_cell
+                        table_cell
+                          button [ref=7333]
+                            text "UIQA-20261117-05-P44"
+                        table_cell
+                          text "UIQA分页验收商品44"
+                        table_cell
+                          text "UIQA Paging Test Product 44"
+                        table_cell
+                          text "0000000000"
+                        table_cell
+                          text "pcs"
+                        table_cell
+                          text "启用"
+                        table_cell
+                          text "0"
+                        table_cell
+                          button [ref=7334]
+                            text "查看详情"
+                      table_row
+                        table_cell
+                          container
+                            checkbox [ref=7335]
+                            table
+                              table_row
+                                table_cell
+                        table_cell
+                          button [ref=7336]
+                            text "UIQA-20261117-05-P43"
+                        table_cell
+                          text "UIQA分页验收商品43"
+                        table_cell
+                          text "UIQA Paging Test Product 43"
+                        table_cell
+                          text "0000000000"
+                        table_cell
+                          text "pcs"
+                        table_cell
+                          text "启用"
+                        table_cell
+                          text "0"
+                        table_cell
+                          button [ref=7337]
+                            text "查看详情"
+                      table_row
+                        table_cell
+                          container
+                            checkbox [ref=7338]
+                            table
+                              table_row
+                                table_cell
+                        table_cell
+                          button [ref=7339]
+                            text "UIQA-20261117-05-P42"
+                        table_cell
+                          text "UIQA分页验收商品42"
+                        table_cell
+                          text "UIQA Paging Test Product 42"
+                        table_cell
+                          text "0000000000"
+                        table_cell
+                          text "pcs"
+                        table_cell
+                          text "启用"
+                        table_cell
+                          text "0"
+                        table_cell
+                          button [ref=7340]
+                            text "查看详情"
+                      table_row
+                        table_cell
+                          container
+                            checkbox [ref=7341]
+                            table
+                              table_row
+                                table_cell
+                        table_cell
+                          button [ref=7342]
+                            text "UIQA-20261117-05-P41"
+                        table_cell
+                          text "UIQA分页验收商品41"
+                        table_cell
+                          text "UIQA Paging Test Product 41"
+                        table_cell
+                          text "0000000000"
+                        table_cell
+                          text "pcs"
+                        table_cell
+                          text "启用"
+                        table_cell
+                          text "0"
+                        table_cell
+                          button [ref=7343]
+                            text "查看详情"
+                      table_row
+                        table_cell
+                          container
+                            checkbox [ref=7344]
+                            table
+                              table_row
+                                table_cell
+                        table_cell
+                          button [ref=7345]
+                            text "UIQA-20261117-05-P40"
+                        table_cell
+                          text "UIQA分页验收商品40"
+                        table_cell
+                          text "UIQA Paging Test Product 40"
+                        table_cell
+                          text "0000000000"
+                        table_cell
+                          text "pcs"
+                        table_cell
+                          text "启用"
+                        table_cell
+                          text "0"
+                        table_cell
+                          button [ref=7346]
+                            text "查看详情"
+                      table_row
+                        table_cell
+                          container
+                            checkbox [ref=7347]
+                            table
+                              table_row
+                                table_cell
+                        table_cell
+                          button [ref=7348]
+                            text "UIQA-20261117-05-P39"
+                        table_cell
+                          text "UIQA分页验收商品39"
+                        table_cell
+                          text "UIQA Paging Test Product 39"
+                        table_cell
+                          text "0000000000"
+                        table_cell
+                          text "pcs"
+                        table_cell
+                          text "启用"
+                        table_cell
+                          text "0"
+                        table_cell
+                          button [ref=7349]
+                            text "查看详情"
+                      table_row
+                        table_cell
+                          container
+                            checkbox [ref=7350]
+                            table
+                              table_row
+                                table_cell
+                        table_cell
+                          button [ref=7351]
+                            text "UIQA-20261117-05-P38"
+                        table_cell
+                          text "UIQA分页验收商品38"
+                        table_cell
+                          text "UIQA Paging Test Product 38"
+                        table_cell
+                          text "0000000000"
+                        table_cell
+                          text "pcs"
+                        table_cell
+                          text "启用"
+                        table_cell
+                          text "0"
+                        table_cell
+                          button [ref=7352]
+                            text "查看详情"
+                      table_row
+                        table_cell
+                          container
+                            checkbox [ref=7353]
+                            table
+                              table_row
+                                table_cell
+                        table_cell
+                          button [ref=7354]
+                            text "UIQA-20261117-05-P37"
+                        table_cell
+                          text "UIQA分页验收商品37"
+                        table_cell
+                          text "UIQA Paging Test Product 37"
+                        table_cell
+                          text "0000000000"
+                        table_cell
+                          text "pcs"
+                        table_cell
+                          text "启用"
+                        table_cell
+                          text "0"
+                        table_cell
+                          button [ref=7355]
+                            text "查看详情"
+                      table_row
+                        table_cell
+                          container
+                            checkbox [ref=7356]
+                            table
+                              table_row
+                                table_cell
+                        table_cell
+                          button [ref=7357]
+                            text "UIQA-20261117-05-P36"
+                        table_cell
+                          text "UIQA分页验收商品36"
+                        table_cell
+                          text "UIQA Paging Test Product 36"
+                        table_cell
+                          text "0000000000"
+                        table_cell
+                          text "pcs"
+                        table_cell
+                          text "启用"
+                        table_cell
+                          text "0"
+                        table_cell
+                          button [ref=7358]
+                            text "查看详情"
+                      table_row
+                        table_cell
+                          container
+                            checkbox [ref=7359]
+                            table
+                              table_row
+                                table_cell
+                        table_cell
+                          button [ref=7360]
+                            text "UIQA-20261117-05-P35"
+                        table_cell
+                          text "UIQA分页验收商品35"
+                        table_cell
+                          text "UIQA Paging Test Product 35"
+                        table_cell
+                          text "0000000000"
+                        table_cell
+                          text "pcs"
+                        table_cell
+                          text "启用"
+                        table_cell
+                          text "0"
+                        table_cell
+                          button [ref=7361]
+                            text "查看详情"
+                      table_row
+                        table_cell
+                          container
+                            checkbox [ref=7362]
+                            table
+                              table_row
+                                table_cell
+                        table_cell
+                          button [ref=7363]
+                            text "UIQA-20261117-05-P34"
+                        table_cell
+                          text "UIQA分页验收商品34"
+                        table_cell
+                          text "UIQA Paging Test Product 34"
+                        table_cell
+                          text "0000000000"
+                        table_cell
+                          text "pcs"
+                        table_cell
+                          text "启用"
+                        table_cell
+                          text "0"
+                        table_cell
+                          button [ref=7364]
+                            text "查看详情"
+                      table_row
+                        table_cell
+                          container
+                            checkbox [ref=7365]
+                            table
+                              table_row
+                                table_cell
+                        table_cell
+                          button [ref=7366]
+                            text "UIQA-20261117-05-P33"
+                        table_cell
+                          text "UIQA分页验收商品33"
+                        table_cell
+                          text "UIQA Paging Test Product 33"
+                        table_cell
+                          text "0000000000"
+                        table_cell
+                          text "pcs"
+                        table_cell
+                          text "启用"
+                        table_cell
+                          text "0"
+                        table_cell
+                          button [ref=7367]
+                            text "查看详情"
+                      table_row
+                        table_cell
+                          container
+                            checkbox [ref=7368]
+                            table
+                              table_row
+                                table_cell
+                        table_cell
+                          button [ref=7369]
+                            text "UIQA-20261117-05-P32"
+                        table_cell
+                          text "UIQA分页验收商品32"
+                        table_cell
+                          text "UIQA Paging Test Product 32"
+                        table_cell
+                          text "0000000000"
+                        table_cell
+                          text "pcs"
+                        table_cell
+                          text "启用"
+                        table_cell
+                          text "0"
+                        table_cell
+                          button [ref=7370]
+                            text "查看详情"
+                      table_row
+                        table_cell
+                          container
+                            checkbox [ref=7371]
+                            table
+                              table_row
+                                table_cell
+                        table_cell
+                          button [ref=7372]
+                            text "UIQA-20261117-05-P31"
+                        table_cell
+                          text "UIQA分页验收商品31"
+                        table_cell
+                          text "UIQA Paging Test Product 31"
+                        table_cell
+                          text "0000000000"
+                        table_cell
+                          text "pcs"
+                        table_cell
+                          text "启用"
+                        table_cell
+                          text "0"
+                        table_cell
+                          button [ref=7373]
+                            text "查看详情"
+                      table_row
+                        table_cell
+                          container
+                            checkbox [ref=7374]
+                            table
+                              table_row
+                                table_cell
+                        table_cell
+                          button [ref=7375]
+                            text "UIQA-20261117-05-P30"
+                        table_cell
+                          text "UIQA分页验收商品30"
+                        table_cell
+                          text "UIQA Paging Test Product 30"
+                        table_cell
+                          text "0000000000"
+                        table_cell
+                          text "pcs"
+                        table_cell
+                          text "启用"
+                        table_cell
+                          text "0"
+                        table_cell
+                          button [ref=7376]
+                            text "查看详情"
+                      table_row
+                        table_cell
+                          container
+                            checkbox [ref=7377]
+                            table
+                              table_row
+                                table_cell
+                        table_cell
+                          button [ref=7378]
+                            text "UIQA-20261117-05-P29"
+                        table_cell
+                          text "UIQA分页验收商品29"
+                        table_cell
+                          text "UIQA Paging Test Product 29"
+                        table_cell
+                          text "0000000000"
+                        table_cell
+                          text "pcs"
+                        table_cell
+                          text "启用"
+                        table_cell
+                          text "0"
+                        table_cell
+                          button [ref=7379]
+                            text "查看详情"
+                      table_row
+                        table_cell
+                          container
+                            checkbox [ref=7380]
+                            table
+                              table_row
+                                table_cell
+                        table_cell
+                          button [ref=7381]
+                            text "UIQA-20261117-05-P28"
+                        table_cell
+                          text "UIQA分页验收商品28"
+                        table_cell
+                          text "UIQA Paging Test Product 28"
+                        table_cell
+                          text "0000000000"
+                        table_cell
+                          text "pcs"
+                        table_cell
+                          text "启用"
+                        table_cell
+                          text "0"
+                        table_cell
+                          button [ref=7382]
+                            text "查看详情"
+                      table_row
+                        table_cell
+                          container
+                            checkbox [ref=7383]
+                            table
+                              table_row
+                                table_cell
+                        table_cell
+                          button [ref=7384]
+                            text "UIQA-20261117-05-P27"
+                        table_cell
+                          text "UIQA分页验收商品27"
+                        table_cell
+                          text "UIQA Paging Test Product 27"
+                        table_cell
+                          text "0000000000"
+                        table_cell
+                          text "pcs"
+                        table_cell
+                          text "启用"
+                        table_cell
+                          text "0"
+                        table_cell
+                          button [ref=7385]
+                            text "查看详情"
+                      table_row
+                        table_cell
+                          container
+                            checkbox [ref=7386]
+                            table
+                              table_row
+                                table_cell
+                        table_cell
+                          button [ref=7387]
+                            text "UIQA-20261117-05-P26"
+                        table_cell
+                          text "UIQA分页验收商品26"
+                        table_cell
+                          text "UIQA Paging Test Product 26"
+                        table_cell
+                          text "0000000000"
+                        table_cell
+                          text "pcs"
+                        table_cell
+                          text "启用"
+                        table_cell
+                          text "0"
+                        table_cell
+                          button [ref=7388]
+                            text "查看详情"
+                      table_row
+                        table_cell
+                          container
+                            checkbox [ref=7389]
+                            table
+                              table_row
+                                table_cell
+                        table_cell
+                          button [ref=7390]
+                            text "UIQA-20261117-05-P25"
+                        table_cell
+                          text "UIQA分页验收商品25"
+                        table_cell
+                          text "UIQA Paging Test Product 25"
+                        table_cell
+                          text "0000000000"
+                        table_cell
+                          text "pcs"
+                        table_cell
+                          text "启用"
+                        table_cell
+                          text "0"
+                        table_cell
+                          button [ref=7391]
+                            text "查看详情"
+                      table_row
+                        table_cell
+                          container
+                            checkbox [ref=7392]
+                            table
+                              table_row
+                                table_cell
+                        table_cell
+                          button [ref=7393]
+                            text "UIQA-20261117-05-P24"
+                        table_cell
+                          text "UIQA分页验收商品24"
+                        table_cell
+                          text "UIQA Paging Test Product 24"
+                        table_cell
+                          text "0000000000"
+                        table_cell
+                          text "pcs"
+                        table_cell
+                          text "启用"
+                        table_cell
+                          text "0"
+                        table_cell
+                          button [ref=7394]
+                            text "查看详情"
+                      table_row
+                        table_cell
+                          container
+                            checkbox [ref=7395]
+                            table
+                              table_row
+                                table_cell
+                        table_cell
+                          button [ref=7396]
+                            text "UIQA-20261117-05-P23"
+                        table_cell
+                          text "UIQA分页验收商品23"
+                        table_cell
+                          text "UIQA Paging Test Product 23"
+                        table_cell
+                          text "0000000000"
+                        table_cell
+                          text "pcs"
+                        table_cell
+                          text "启用"
+                        table_cell
+                          text "0"
+                        table_cell
+                          button [ref=7397]
+                            text "查看详情"
+                      table_row
+                        table_cell
+                          container
+                            checkbox [ref=7398]
+                            table
+                              table_row
+                                table_cell
+                        table_cell
+                          button [ref=7399]
+                            text "UIQA-20261117-05-P22"
+                        table_cell
+                          text "UIQA分页验收商品22"
+                        table_cell
+                          text "UIQA Paging Test Product 22"
+                        table_cell
+                          text "0000000000"
+                        table_cell
+                          text "pcs"
+                        table_cell
+                          text "启用"
+                        table_cell
+                          text "0"
+                        table_cell
+                          button [ref=7400]
+                            text "查看详情"
+                      table_row
+                        table_cell
+                          container
+                            checkbox [ref=7401]
+                            table
+                              table_row
+                                table_cell
+                        table_cell
+                          button [ref=7402]
+                            text "UIQA-20261117-05-P21"
+                        table_cell
+                          text "UIQA分页验收商品21"
+                        table_cell
+                          text "UIQA Paging Test Product 21"
+                        table_cell
+                          text "0000000000"
+                        table_cell
+                          text "pcs"
+                        table_cell
+                          text "启用"
+                        table_cell
+                          text "0"
+                        table_cell
+                          button [ref=7403]
+                            text "查看详情"
+                      table_row
+                        table_cell
+                          container
+                            checkbox [ref=7404]
+                            table
+                              table_row
+                                table_cell
+                        table_cell
+                          button [ref=7405]
+                            text "UIQA-20261117-05-P20"
+                        table_cell
+                          text "UIQA分页验收商品20"
+                        table_cell
+                          text "UIQA Paging Test Product 20"
+                        table_cell
+                          text "0000000000"
+                        table_cell
+                          text "pcs"
+                        table_cell
+                          text "启用"
+                        table_cell
+                          text "0"
+                        table_cell
+                          button [ref=7406]
+                            text "查看详情"
+                      table_row
+                        table_cell
+                          container
+                            checkbox [ref=7407]
+                            table
+                              table_row
+                                table_cell
+                        table_cell
+                          button [ref=7408]
+                            text "UIQA-20261117-05-P19"
+                        table_cell
+                          text "UIQA分页验收商品19"
+                        table_cell
+                          text "UIQA Paging Test Product 19"
+                        table_cell
+                          text "0000000000"
+                        table_cell
+                          text "pcs"
+                        table_cell
+                          text "启用"
+                        table_cell
+                          text "0"
+                        table_cell
+                          button [ref=7409]
+                            text "查看详情"
+                      table_row
+                        table_cell
+                          container
+                            checkbox [ref=7410]
+                            table
+                              table_row
+                                table_cell
+                        table_cell
+                          button [ref=7411]
+                            text "UIQA-20261117-05-P18"
+                        table_cell
+                          text "UIQA分页验收商品18"
+                        table_cell
+                          text "UIQA Paging Test Product 18"
+                        table_cell
+                          text "0000000000"
+                        table_cell
+                          text "pcs"
+                        table_cell
+                          text "启用"
+                        table_cell
+                          text "0"
+                        table_cell
+                          button [ref=7412]
+                            text "查看详情"
+                      table_row
+                        table_cell
+                          container
+                            checkbox [ref=7413]
+                            table
+                              table_row
+                                table_cell
+                        table_cell
+                          button [ref=7414]
+                            text "UIQA-20261117-05-P17"
+                        table_cell
+                          text "UIQA跨日审计与单位回填样本17"
+                        table_cell
+                          text "UIQA Date Boundary and Unit Sample 17"
+                        table_cell
+                          text "0000000000"
+                        table_cell
+                          text "box"
+                        table_cell
+                          text "启用"
+                        table_cell
+                          text "0"
+                        table_cell
+                          button [ref=7415]
+                            text "查看详情"
+                      table_row
+                        table_cell
+                          container
+                            checkbox [ref=7416]
+                            table
+                              table_row
+                                table_cell
+                        table_cell
+                          button [ref=7417]
+                            text "UIQA-20261117-05-P16"
+                        table_cell
+                          text "UIQA分页验收商品16"
+                        table_cell
+                          text "UIQA Paging Test Product 16"
+                        table_cell
+                          text "0000000000"
+                        table_cell
+                          text "pcs"
+                        table_cell
+                          text "启用"
+                        table_cell
+                          text "0"
+                        table_cell
+                          button [ref=7418]
+                            text "查看详情"
+                      table_row
+                        table_cell
+                          container
+                            checkbox [ref=7419]
+                            table
+                              table_row
+                                table_cell
+                        table_cell
+                          button [ref=7420]
+                            text "UIQA-20261117-05-P15"
+                        table_cell
+                          text "UIQA分页验收商品15"
+                        table_cell
+                          text "UIQA Paging Test Product 15"
+                        table_cell
+                          text "0000000000"
+                        table_cell
+                          text "pcs"
+                        table_cell
+                          text "启用"
+                        table_cell
+                          text "0"
+                        table_cell
+                          button [ref=7421]
+                            text "查看详情"
+                      table_row
+                        table_cell
+                          container
+                            checkbox [ref=7422]
+                            table
+                              table_row
+                                table_cell
+                        table_cell
+                          button [ref=7423]
+                            text "UIQA-20261117-05-P14"
+                        table_cell
+                          text "UIQA分页验收商品14"
+                        table_cell
+                          text "UIQA Paging Test Product 14"
+                        table_cell
+                          text "0000000000"
+                        table_cell
+                          text "pcs"
+                        table_cell
+                          text "启用"
+                        table_cell
+                          text "0"
+                        table_cell
+                          button [ref=7424]
+                            text "查看详情"
+                      table_row
+                        table_cell
+                          container
+                            checkbox [ref=7425]
+                            table
+                              table_row
+                                table_cell
+                        table_cell
+                          button [ref=7426]
+                            text "UIQA-20261117-05-P13"
+                        table_cell
+                          text "UIQA分页验收商品13"
+                        table_cell
+                          text "UIQA Paging Test Product 13"
+                        table_cell
+                          text "0000000000"
+                        table_cell
+                          text "pcs"
+                        table_cell
+                          text "启用"
+                        table_cell
+                          text "0"
+                        table_cell
+                          button [ref=7427]
+                            text "查看详情"
+                      table_row
+                        table_cell
+                          container
+                            checkbox [ref=7428]
+                            table
+                              table_row
+                                table_cell
+                        table_cell
+                          button [ref=7429]
+                            text "UIQA-20261117-05-P12"
+                        table_cell
+                          text "UIQA分页验收商品12"
+                        table_cell
+                          text "UIQA Paging Test Product 12"
+                        table_cell
+                          text "0000000000"
+                        table_cell
+                          text "pcs"
+                        table_cell
+                          text "启用"
+                        table_cell
+                          text "0"
+                        table_cell
+                          button [ref=7430]
+                            text "查看详情"
+                      table_row
+                        table_cell
+                          container
+                            checkbox [ref=7431]
+                            table
+                              table_row
+                                table_cell
+                        table_cell
+                          button [ref=7432]
+                            text "UIQA-20261117-05-P11"
+                        table_cell
+                          text "UIQA分页验收商品11"
+                        table_cell
+                          text "UIQA Paging Test Product 11"
+                        table_cell
+                          text "0000000000"
+                        table_cell
+                          text "pcs"
+                        table_cell
+                          text "启用"
+                        table_cell
+                          text "0"
+                        table_cell
+                          button [ref=7433]
+                            text "查看详情"
+                      table_row
+                        table_cell
+                          container
+                            checkbox [ref=7434]
+                            table
+                              table_row
+                                table_cell
+                        table_cell
+                          button [ref=7435]
+                            text "UIQA-20261117-05-P10"
+                        table_cell
+                          text "UIQA分页验收商品10"
+                        table_cell
+                          text "UIQA Paging Test Product 10"
+                        table_cell
+                          text "0000000000"
+                        table_cell
+                          text "pcs"
+                        table_cell
+                          text "启用"
+                        table_cell
+                          text "0"
+                        table_cell
+                          button [ref=7436]
+                            text "查看详情"
+                      table_row
+                        table_cell
+                          container
+                            checkbox [ref=7437]
+                            table
+                              table_row
+                                table_cell
+                        table_cell
+                          button [ref=7438]
+                            text "UIQA-20261117-05-P09"
+                        table_cell
+                          text "UIQA分页验收商品09"
+                        table_cell
+                          text "UIQA Paging Test Product 09"
+                        table_cell
+                          text "0000000000"
+                        table_cell
+                          text "pcs"
+                        table_cell
+                          text "启用"
+                        table_cell
+                          text "0"
+                        table_cell
+                          button [ref=7439]
+                            text "查看详情"
+                      table_row
+                        table_cell
+                          container
+                            checkbox [ref=7440]
+                            table
+                              table_row
+                                table_cell
+                        table_cell
+                          button [ref=7441]
+                            text "UIQA-20261117-05-P08"
+                        table_cell
+                          text "UIQA分页验收商品08"
+                        table_cell
+                          text "UIQA Paging Test Product 08"
+                        table_cell
+                          text "0000000000"
+                        table_cell
+                          text "pcs"
+                        table_cell
+                          text "启用"
+                        table_cell
+                          text "0"
+                        table_cell
+                          button [ref=7442]
+                            text "查看详情"
+                      table_row
+                        table_cell
+                          container
+                            checkbox [ref=7443]
+                            table
+                              table_row
+                                table_cell
+                        table_cell
+                          button [ref=7444]
+                            text "UIQA-20261117-05-P07"
+                        table_cell
+                          text "UIQA分页验收商品07"
+                        table_cell
+                          text "UIQA Paging Test Product 07"
+                        table_cell
+                          text "0000000000"
+                        table_cell
+                          text "pcs"
+                        table_cell
+                          text "启用"
+                        table_cell
+                          text "0"
+                        table_cell
+                          button [ref=7445]
+                            text "查看详情"
+                      table_row
+                        table_cell
+                          container
+                            checkbox [ref=7446]
+                            table
+                              table_row
+                                table_cell
+                        table_cell
+                          button [ref=7447]
+                            text "UIQA-20261117-05-P06"
+                        table_cell
+                          text "UIQA分页验收商品06"
+                        table_cell
+                          text "UIQA Paging Test Product 06"
+                        table_cell
+                          text "0000000000"
+                        table_cell
+                          text "pcs"
+                        table_cell
+                          text "启用"
+                        table_cell
+                          text "0"
+                        table_cell
+                          button [ref=7448]
+                            text "查看详情"
+                      table_row
+                        table_cell
+                          container
+                            checkbox [ref=7449]
+                            table
+                              table_row
+                                table_cell
+                        table_cell
+                          button [ref=7450]
+                            text "UIQA-20261117-05-P05"
+                        table_cell
+                          text "UIQA分页验收商品05"
+                        table_cell
+                          text "UIQA Paging Test Product 05"
+                        table_cell
+                          text "0000000000"
+                        table_cell
+                          text "pcs"
+                        table_cell
+                          text "启用"
+                        table_cell
+                          text "0"
+                        table_cell
+                          button [ref=7451]
+                            text "查看详情"
+                      table_row
+                        table_cell
+                          container
+                            checkbox [ref=7452]
+                            table
+                              table_row
+                                table_cell
+                        table_cell
+                          button [ref=7453]
+                            text "UIQA-20261117-05-P04"
+                        table_cell
+                          text "UIQA分页验收商品04"
+                        table_cell
+                          text "UIQA Paging Test Product 04"
+                        table_cell
+                          text "0000000000"
+                        table_cell
+                          text "pcs"
+                        table_cell
+                          text "启用"
+                        table_cell
+                          text "0"
+                        table_cell
+                          button [ref=7454]
+                            text "查看详情"
+                      table_row
+                        table_cell
+                          container
+                            checkbox [ref=7455]
+                            table
+                              table_row
+                                table_cell
+                        table_cell
+                          button [ref=7456]
+                            text "UIQA-20261117-05-P03"
+                        table_cell
+                          text "UIQA分页验收商品03"
+                        table_cell
+                          text "UIQA Paging Test Product 03"
+                        table_cell
+                          text "0000000000"
+                        table_cell
+                          text "pcs"
+                        table_cell
+                          text "启用"
+                        table_cell
+                          text "0"
+                        table_cell
+                          button [ref=7457]
+                            text "查看详情"
+                      table_row
+                        table_cell
+                          container
+                            checkbox [ref=7458]
+                            table
+                              table_row
+                                table_cell
+                        table_cell
+                          button [ref=7459]
+                            text "UIQA-20261117-05-P01"
+                        table_cell
+                          text "UIQA全量验收专用长名称商品｜棉麻收纳袋与图片生命周期测试样本"
+                        table_cell
+                          text "UIQA Full Acceptance Cotton Linen Storage Bag"
+                        table_cell
+                          text "0000000000"
+                        table_cell
+                          text "pcs"
+                        table_cell
+                          text "启用"
+                        table_cell
+                          text "1"
+                        table_cell
+                          button [ref=7460]
+                            text "查看详情"
+                      table_row
+                        table_cell
+                          container
+                            checkbox [ref=7461]
+                            table
+                              table_row
+                                table_cell
+                        table_cell
+                          button [ref=7462]
+                            text "UI261114-IMG"
+                        table_cell
+                          text "多图验证商品"
+                        table_cell
+                          text "Multi Image Product"
+                        table_cell
+                          text "8481804090"
+                        table_cell
+                          text "pcs"
+                        table_cell
+                          text "启用"
+                        table_cell
+                          text "0"
+                        table_cell
+                          button [ref=7463]
+                            text "查看详情"
+                      table_row
+                        table_cell
+                          container
+                            checkbox [ref=7464]
+                            table
+                              table_row
+                                table_cell
+                        table_cell
+                          button [ref=7465]
+                            text "UI261114-IMG01"
+                        table_cell
+                          text "演示商品｜图片上传测试袋"
+                        table_cell
+                          text "Demo Image Upload Bag"
+                        table_cell
+                          text "0000000000"
+                        table_cell
+                          text "pcs"
+                        table_cell
+                          text "启用"
+                        table_cell
+                          text "0"
+                        table_cell
+                          button [ref=7466]
+                            text "查看详情"
+                unordered_list
+                  list_item
+                    text "共 53 条"
+                  list_item
+                    button [ref=7467]
+                      image "left"
+                        svg_root
+                  list_item [ref=7468]
+                    anchor [ref=7469]
+                      text "1"
+                  list_item [ref=7470]
+                    anchor [ref=7471]
+                      text "2"
+                  list_item [ref=7472]
+                    button [ref=7473]
+                      svg_root
+              table
+                table_row
+                  table_cell
+    dialog "新增商品"
+      button "Close" [ref=7474, loc=css:button[aria-label="Close"]]
+        container "关闭"
+          image "close"
+            svg_root
+      text "新增商品"
+      form [ref=7475]
+        container
+          container
+            container
+              text "产品编号"
+              text "*"
+            textbox [ref=7476]
+          container
+            container
+              text "商品单位"
+              text "*"
+            textbox [ref=7477]
+              text "pcs"
+          container
+            container
+              text "中文名称"
+              text "*"
+            textbox [ref=7478]
+          container
+            container
+              text "英文名称"
+              text "*"
+            textbox [ref=7479]
+          container
+            text "规格"
+            textbox [ref=7480]
+          container
+            text "型号"
+            textbox [ref=7481]
+          container
+            container
+              text "海关编码"
+              text "*"
+            textbox [ref=7482]
+          container
+            text "税率"
+            container
+              spinbutton [ref=7483]
+                text "13.00"
+              text "%"
+              container
+                button "Increase Value"
+                  svg_root
+                button "Decrease Value"
+                  svg_root
+            text "按百分比填写，例如 13 表示 13%"
+          container
+            text "退税率"
+            container
+              spinbutton [ref=7484]
+                text "9.00"
+              text "%"
+              container
+                button "Increase Value"
+                  svg_root
+                button "Decrease Value"
+                  svg_root
+            text "按百分比填写，例如 13 表示 13%"
+          container
+            text "状态"
+            container
+              text "启用"
+              comboboxgrouping [ref=7485]
+              svg_root
+          text "商品图片"
+          text "共 0 张"
+          container
+            svg_root
+            text "添加图片"
+          paragraph
+            text "支持 PNG、JPG，图片需小于 2MB；第一张为主图，点击缩略图可更换。"
+          container
+            text "包装资料"
+            text "*"
+            textbox [ref=7486]
+        text "首个配件，可留空后续追加"
+        container
+          text "配件名称"
+          textbox [ref=7487]
+        container
+          text "单耗"
+          spinbutton [ref=7488]
+            text "1"
+        container
+          text "配件单位"
+          textbox [ref=7489]
+            text "pcs"
+        container
+          text "默认供应商"
+          textbox [ref=7490]
+        container
+          text "采购拆分"
+          container
+            text "按供应商分单"
+            comboboxgrouping [ref=7491]
+            svg_root
+        container
+          button [ref=7492]
+            text "取消"
+          button [ref=7493]
+            text "新增商品"
+  svg_root
+  svg_root
+  svg_root
+  svg_root
+  svg_root
+  svg_root

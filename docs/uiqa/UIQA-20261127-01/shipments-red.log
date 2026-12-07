@@ -1,0 +1,33 @@
+
+ RUN  v4.1.9 /Users/dev/Documents/新裴贸易/frontend
+
+ ❯ src/app/pages/__tests__/shipmentsListHook.test.tsx (3 tests | 1 failed) 24ms
+     × 迟到的旧查询不能覆盖新查询的记录和汇总 14ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/app/pages/__tests__/shipmentsListHook.test.tsx > useShipmentsList > 迟到的旧查询不能覆盖新查询的记录和汇总
+AssertionError: expected null to be 'USD' // Object.is equality
+
+- Expected:
+"USD"
+
++ Received:
+null
+
+ ❯ src/app/pages/__tests__/shipmentsListHook.test.tsx:44:45
+     42|     await waitFor(() => expect(result.current.summary.currency).toBe('…
+     43|     await act(async () => resolveOld(emptyResult as Result))
+     44|     expect(result.current.summary.currency).toBe('USD')
+       |                                             ^
+     45|     expect(result.current.search).toBe('NEW')
+     46|     expect(result.current.loading).toBe(false)
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 2 passed (3)
+   Start at  17:42:39
+   Duration  1.41s (transform 99ms, setup 68ms, import 776ms, tests 24ms, environment 469ms)
+

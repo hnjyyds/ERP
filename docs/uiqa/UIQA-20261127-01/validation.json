@@ -1,0 +1,73 @@
+{
+  "date": "2026-11-27",
+  "timezone": "Asia/Shanghai",
+  "base_head": "56bee27221808b356ea556ff8653b1082b0a4e5b",
+  "source_state": "uncommitted local frontend fixes",
+  "deployment": {
+    "url": "http://localhost:8080/finance/payments",
+    "scripts": [
+      "http://localhost:8080/assets/index-CPpW_CHW.js"
+    ],
+    "lang": "zh-CN",
+    "timezone": "Asia/Shanghai",
+    "viewport": [
+      390,
+      844
+    ],
+    "image_id": "sha256:0db4a80b1bb295cfb8d11cfbe71d94f5b7a5772cfb0b649984d52f1774bd331f",
+    "build_log": "docker-build-preview-layout.log",
+    "deploy_log": "deploy-preview-layout.log"
+  },
+  "checks": [
+    {
+      "command": "npm --prefix frontend test",
+      "exit_code": 0,
+      "files": 51,
+      "tests": 466,
+      "unhandled_errors": 0,
+      "log": "tests-real-root-cleanup.log"
+    },
+    {
+      "command": "npm --prefix frontend run typecheck",
+      "exit_code": 0,
+      "log": "typecheck-release-final.log"
+    },
+    {
+      "command": "npm --prefix frontend run lint",
+      "exit_code": 0,
+      "log": "lint-release-final.log"
+    },
+    {
+      "command": "docker compose build frontend (runs npm run build)",
+      "exit_code": 0,
+      "log": "docker-build-preview-layout.log"
+    },
+    {
+      "command": "git diff --check",
+      "exit_code": 0
+    }
+  ],
+  "browser": "ego-lite",
+  "business_writes": 0,
+  "acceptance": {
+    "menu_entries": 37,
+    "main_pages_exercised": 3,
+    "scene_records": 145,
+    "scene_results": {
+      "通过": 143,
+      "失败": 2,
+      "未测": 0,
+      "不适用": 0
+    },
+    "full_checklist_rows": 144,
+    "full_checklist_results": {
+      "通过": 10,
+      "失败": 0,
+      "未测": 134,
+      "不适用": 0
+    },
+    "page_acceptances": 0,
+    "note": "场景为子步骤，多构建分开保存；历史失败不能删，修复通过不能外推整页/全站"
+  },
+  "remaining": "未测项.md"
+}
