@@ -27,6 +27,7 @@ export function ExportContractDetailTables({ contract, history }: Props) {
         <span>{t('sales.contract.detail.recordCount', { count: history.length })}</span>
       </div>
       <Table<ExportQuotation>
+        scroll={{ x: 750 }}
         columns={[
           { title: t('sales.contract.field.quotation'), dataIndex: 'code' },
           { title: t('sales.contract.field.customer'), dataIndex: 'customer_name' },
@@ -54,6 +55,7 @@ export function ExportContractDetailTables({ contract, history }: Props) {
         </span>
       </div>
       <Table<ExportContractPurchaseStatus>
+        scroll={{ x: 1000 }}
         columns={[
           {
             title: t('sales.contract.field.productCode'),
@@ -91,6 +93,7 @@ export function ExportContractDetailTables({ contract, history }: Props) {
         </span>
       </div>
       <Table<ExportContractShipmentStatus>
+        scroll={{ x: 1200 }}
         columns={[
           {
             title: t('sales.contract.field.productCode'),
@@ -133,6 +136,7 @@ export function ExportContractDetailTables({ contract, history }: Props) {
         </span>
       </div>
       <Table<ExportContractSignature>
+        scroll={{ x: 900 }}
         columns={[
           { title: t('sales.contract.field.signedBy'), dataIndex: 'signed_by' },
           { title: t('sales.contract.field.signedAt'), dataIndex: 'signed_at', render: formatDate },
@@ -156,6 +160,7 @@ export function ExportContractDetailTables({ contract, history }: Props) {
         </span>
       </div>
       <Table<ExportContractAdvancePayment>
+        scroll={{ x: 900 }}
         columns={[
           { title: t('sales.contract.field.paymentNo'), dataIndex: 'payment_no' },
           {

@@ -91,7 +91,7 @@ describe('InboundPlansPage', () => {
     render(<InboundPlansPage detailId={null} onNavigate={onNavigate} />)
     expect(screen.getByPlaceholderText('计划号 / 采购合同 / 商品')).toBeTruthy()
     expect(screen.getByRole('combobox', { name: '供应商筛选' })).toBeTruthy()
-    expect(screen.getByPlaceholderText('输入采购合同号')).toBeTruthy()
+    expect(screen.getByRole('combobox', { name: '采购合同' })).toBeTruthy()
   })
 
   it('requests the first page with the default page size', async () => {

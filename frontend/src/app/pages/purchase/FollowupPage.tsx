@@ -66,6 +66,8 @@ export function FollowupPage({
         />
       </div>
 
+      <p className="field-hint">{t('purchase.followup.metric.overdueScope')}</p>
+
       {actions.message ? (
         <Alert className="workspace-alert" title={actions.message} type="success" showIcon />
       ) : null}

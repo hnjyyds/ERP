@@ -61,6 +61,8 @@ export function OutboundOrdersPage({ currentUser, detailId, onNavigate }: Props)
         />
       </div>
 
+      <p className="field-hint">{t('warehouse.common.inventoryScope')}</p>
+
       {workflow.message ? (
         <Alert className="workspace-alert" title={workflow.message} type="success" showIcon />
       ) : null}

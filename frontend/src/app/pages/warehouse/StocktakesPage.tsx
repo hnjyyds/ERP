@@ -1,6 +1,6 @@
 import { Alert, Button, Input, InputNumber, Modal, Select, Table, Tag } from 'antd'
 import { ClipboardList, Eye, Plus, Search, Trash2 } from 'lucide-react'
-import { useCallback, useEffect, useMemo, useState } from 'react'
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 
 import {
   approveStocktake,
@@ -14,9 +14,12 @@ import {
 import { t } from '@/app/appI18n'
 import { todayInputValue } from '@/app/pages/appHelpers'
 import { ApprovalAssigneeSelect } from '@/app/components/ApprovalAssigneeSelect'
-import { showError, showSuccess } from '@/shared/errors'
-import { FormSelect, ListEmptyState, ListPageShell, PanelTitle } from '@/shared/ui'
-import { useTablePagination } from '@/shared/useTablePagination'
+import { resolveErrorMessage, showError, showSuccess } from '@/shared/errors'
+import { ListEmptyState, ListPageShell, PanelTitle, RemoteSelect } from '@/shared/ui'
+import { fetchWarehouseSelectOptions, fetchLocationSelectOptions } from '@/shared/entityOptions'
+import { parsePageSizeParam, useTablePagination } from '@/shared/useTablePagination'
+import { parsePageParam, useUrlQuery } from '@/shared/useUrlQuery'
+import { useLatestRequest } from '@/shared/hooks/useLatestRequest'
 
 import { inboundWarehouseOptions, locationIdFromName } from './inboundOrderHelpers'
 
@@ -36,6 +39,7 @@ type CreateForm = {
   warehouse_name: string
   location_id: string
   location_name: string
+  manual_location: boolean
   count_date: string
   operator_name: string
   remark: string
@@ -62,6 +66,7 @@ function createInitialForm(): CreateForm {
     warehouse_name: '',
     location_id: '',
     location_name: '',
+    manual_location: false,
     count_date: todayInputValue(),
     operator_name: '',
     remark: '',
@@ -75,6 +80,15 @@ function statusColor(status: string): string {
   return 'default'
 }
 
+async function fetchStocktakeWarehouses(query: string) {
+  const existing = await fetchWarehouseSelectOptions(query)
+  const legacy = inboundWarehouseOptions
+    .map((item) => ({ value: item.value, label: t(item.labelKey) }))
+    .filter((item) => !existing.some((option) => option.value === item.value)
+      && (!query.trim() || item.label.toLocaleLowerCase().includes(query.trim().toLocaleLowerCase())))
+  return [...existing, ...legacy]
+}
+
 function totalDifference(order: StocktakeOrder): number {
   return order.lines.reduce((sum, line) => sum + Number(line.difference_quantity), 0)
 }
@@ -85,22 +99,35 @@ function differenceText(value: number): string {
 }
 
 export function StocktakesPage({ currentUser }: Props) {
-  const { page, pageSize, setTotal, resetPage, changePage, pagination } = useTablePagination()
+  const urlQuery = useUrlQuery()
+  const appliedUrlSearchRef = useRef(urlQuery.search)
+  const { begin, isLatest } = useLatestRequest()
+  const { begin: beginDetail, isLatest: isLatestDetail } = useLatestRequest()
+  const requestedDetailId = urlQuery.params.get('detail')
+  const { page, pageSize, setTotal, setPage, setPageSize, resetPage, changePage, pagination } =
+    useTablePagination(parsePageSizeParam(urlQuery.params), parsePageParam(urlQuery.params))
 
   const [items, setItems] = useState<StocktakeOrder[]>([])
   const [loading, setLoading] = useState(false)
   const [error, setError] = useState<string | null>(null)
-  const [keywordInput, setKeywordInput] = useState('')
-  const [keyword, setKeyword] = useState('')
-  const [statusFilter, setStatusFilter] = useState<string | undefined>(undefined)
+  const [keywordInput, setKeywordInput] = useState(() => urlQuery.params.get('q') ?? '')
+  const [keyword, setKeyword] = useState(() => urlQuery.params.get('q') ?? '')
+  const [statusFilter, setStatusFilter] = useState<string | undefined>(
+    () => urlQuery.params.get('status') || undefined,
+  )
 
   const [createOpen, setCreateOpen] = useState(false)
   const [createForm, setCreateForm] = useState<CreateForm>(createInitialForm)
   const [creating, setCreating] = useState(false)
   const [createError, setCreateError] = useState<string | null>(null)
+  const fetchStocktakeLocations = useCallback(
+    (query: string) => fetchLocationSelectOptions(query, createForm.warehouse_id || undefined),
+    [createForm.warehouse_id],
+  )
 
   const [detail, setDetail] = useState<StocktakeOrder | null>(null)
-  const [detailLoading, setDetailLoading] = useState(false)
+  const [detailLoading, setDetailLoading] = useState(() => Boolean(requestedDetailId))
+  const [detailError, setDetailError] = useState<string | null>(null)
 
   const [submitTarget, setSubmitTarget] = useState<StocktakeOrder | null>(null)
   const [reviewerId, setReviewerId] = useState('')
@@ -113,6 +140,7 @@ export function StocktakesPage({ currentUser }: Props) {
   const canApprove = currentUser.permissions.includes('warehouse:stocktake:approve')
 
   const load = useCallback(async () => {
+    const requestId = begin()
     setLoading(true)
     setError(null)
     try {
@@ -122,34 +150,99 @@ export function StocktakesPage({ currentUser }: Props) {
         limit: pageSize,
         offset: (page - 1) * pageSize,
       })
-      setItems(data.items)
+      if (!isLatest(requestId)) return
       setTotal(data.total)
+      if (data.items.length === 0 && page > 1) {
+        const validPage = Math.min(page - 1, Math.max(1, Math.ceil(data.total / pageSize)))
+        setPage(validPage)
+        appliedUrlSearchRef.current = urlQuery.update({ page: validPage === 1 ? null : validPage })
+        return
+      }
+      setItems(data.items)
     } catch (caught) {
-      setError(
-        caught instanceof Error
-          ? caught.message
-          : t('warehouse.stocktake.list.loadFailed'),
-      )
+      if (isLatest(requestId)) {
+        setError(resolveErrorMessage(caught, t('warehouse.stocktake.list.loadFailed')))
+      }
     } finally {
-      setLoading(false)
+      if (isLatest(requestId)) setLoading(false)
     }
-  }, [keyword, page, pageSize, setTotal, statusFilter])
+  }, [begin, isLatest, keyword, page, pageSize, setPage, setTotal, statusFilter, urlQuery.update])
 
   useEffect(() => {
     void load()
   }, [load])
 
-  const openDetail = useCallback(async (orderId: string) => {
+  useEffect(() => {
+    if (appliedUrlSearchRef.current === urlQuery.search) return
+    appliedUrlSearchRef.current = urlQuery.search
+    const nextKeyword = urlQuery.params.get('q') ?? ''
+    setKeywordInput(nextKeyword)
+    setKeyword(nextKeyword)
+    setStatusFilter(urlQuery.params.get('status') || undefined)
+    setPage(parsePageParam(urlQuery.params))
+    setPageSize(parsePageSizeParam(urlQuery.params))
+  }, [urlQuery.search])
+
+  function queryList() {
+    const nextKeyword = keywordInput.trim()
+    appliedUrlSearchRef.current = urlQuery.update({ q: nextKeyword, page: null })
+    if (nextKeyword === keyword && page === 1) void load()
+    else {
+      resetPage()
+      setKeyword(nextKeyword)
+    }
+  }
+
+  function clearListFilters() {
+    appliedUrlSearchRef.current = urlQuery.update({ q: null, status: null, page: null })
+    setKeywordInput('')
+    setKeyword('')
+    setStatusFilter(undefined)
+    resetPage()
+  }
+
+  const loadDetail = useCallback(async (orderId: string) => {
+    const requestId = beginDetail()
+    setDetail(null)
+    setDetailError(null)
     setDetailLoading(true)
     try {
       const data = await getStocktake(orderId)
-      setDetail(data)
+      if (isLatestDetail(requestId)) setDetail(data)
     } catch (caught) {
-      showError(caught, t('warehouse.stocktake.list.loadFailed'))
+      if (isLatestDetail(requestId)) {
+        setDetailError(resolveErrorMessage(caught, t('warehouse.stocktake.list.loadFailed')))
+      }
     } finally {
+      if (isLatestDetail(requestId)) setDetailLoading(false)
+    }
+  }, [beginDetail, isLatestDetail])
+
+  useEffect(() => {
+    if (requestedDetailId) {
+      void loadDetail(requestedDetailId)
+    } else {
+      beginDetail()
+      setDetail(null)
+      setDetailError(null)
       setDetailLoading(false)
     }
-  }, [])
+  }, [requestedDetailId, loadDetail, beginDetail])
+
+  function openDetail(orderId: string) {
+    setDetail(null)
+    setDetailError(null)
+    setDetailLoading(true)
+    appliedUrlSearchRef.current = urlQuery.update({ detail: orderId })
+  }
+
+  function closeDetail() {
+    beginDetail()
+    setDetail(null)
+    setDetailError(null)
+    setDetailLoading(false)
+    appliedUrlSearchRef.current = urlQuery.update({ detail: null })
+  }
 
   function patchLine(key: string, patch: Partial<LineForm>) {
     setCreateForm((current) => ({
@@ -276,7 +369,7 @@ export function StocktakesPage({ currentUser }: Props) {
   return (
     <ListPageShell
       icon={<ClipboardList size={18} />}
-      title={t('warehouse.stocktake.title')}
+      title={t('warehouse.stocktake.list.title')}
       toolbar={
         <div className="toolbar-actions">
           <Button icon={<Plus size={16} />} onClick={() => setCreateOpen(true)} type="primary">
@@ -295,10 +388,7 @@ export function StocktakesPage({ currentUser }: Props) {
           prefix={<Search size={16} />}
           value={keywordInput}
           onChange={(event) => setKeywordInput(event.target.value)}
-          onPressEnter={() => {
-            resetPage()
-            setKeyword(keywordInput.trim())
-          }}
+          onPressEnter={queryList}
         />
         <Select
           allowClear
@@ -306,6 +396,7 @@ export function StocktakesPage({ currentUser }: Props) {
           placeholder={t('warehouse.stocktake.list.allStatuses')}
           value={statusFilter}
           onChange={(value) => {
+            appliedUrlSearchRef.current = urlQuery.update({ status: value, page: null })
             resetPage()
             setStatusFilter(value)
           }}
@@ -316,16 +407,21 @@ export function StocktakesPage({ currentUser }: Props) {
           ]}
         />
         <Button
-          onClick={() => {
-            resetPage()
-            setKeyword(keywordInput.trim())
-          }}
+          onClick={queryList}
         >
           {t('warehouse.stocktake.list.search')}
         </Button>
       </div>
 
-      {error ? <Alert message={error} showIcon type="error" /> : null}
+      {error ? (
+        <Alert
+          title={t('common.empty.loadFailedTitle')}
+          description={<>{error}{items.length > 0 ? <p>{t('common.empty.staleDescription')}</p> : null}</>}
+          action={<Button onClick={() => void load()}>{t('common.empty.retry')}</Button>}
+          showIcon
+          type="error"
+        />
+      ) : null}
 
       <Table<StocktakeOrder>
         dataSource={items}
@@ -337,12 +433,7 @@ export function StocktakesPage({ currentUser }: Props) {
               emptyTitle={t('warehouse.stocktake.empty')}
               createLabel={t('warehouse.stocktake.list.create')}
               onCreate={() => setCreateOpen(true)}
-              onClearFilters={() => {
-                setKeywordInput('')
-                setKeyword('')
-                setStatusFilter(undefined)
-                resetPage()
-              }}
+              onClearFilters={clearListFilters}
             />
           ),
         }}
@@ -413,30 +504,26 @@ export function StocktakesPage({ currentUser }: Props) {
         <div className="form-grid">
           <label>
             <span className="required-label">{t('warehouse.stocktake.create.warehouse')}</span>
-            <FormSelect
+            <RemoteSelect
+              allowClear
+              ariaLabel={t('warehouse.stocktake.create.warehouse')}
+              fetchOptions={fetchStocktakeWarehouses}
               value={createForm.warehouse_id}
-              onChange={(event) => {
-                const option = inboundWarehouseOptions.find(
-                  (item) => item.value === event.target.value,
-                )
+              onChange={(id, option) => {
                 setCreateForm((current) => ({
                   ...current,
-                  warehouse_id: event.target.value,
-                  warehouse_name: option ? t(option.labelKey) : '',
+                  warehouse_id: id,
+                  warehouse_name: option?.label ?? '',
+                  location_id: '',
+                  location_name: '',
                 }))
               }}
-            >
-              <option value="">{t('common.form.selectPlaceholder')}</option>
-              {inboundWarehouseOptions.map((item) => (
-                <option key={item.value} value={item.value}>
-                  {t(item.labelKey)}
-                </option>
-              ))}
-            </FormSelect>
+            />
           </label>
           <label>
             <span className="required-label">{t('warehouse.stocktake.create.location')}</span>
-            <Input
+            {createForm.manual_location ? <Input
+              disabled={!createForm.warehouse_id}
               placeholder={t('warehouse.inboundOrder.form.locationPlaceholder')}
               value={createForm.location_name}
               onChange={(event) =>
@@ -446,7 +533,32 @@ export function StocktakesPage({ currentUser }: Props) {
                   location_id: locationIdFromName(event.target.value),
                 }))
               }
+            /> : <RemoteSelect
+              allowClear
+              ariaLabel={t('warehouse.stocktake.create.location')}
+              disabled={!createForm.warehouse_id}
+              fetchOptions={fetchStocktakeLocations}
+              value={createForm.location_id}
+              onChange={(id, option) => setCreateForm((current) => ({
+                ...current,
+                location_id: id,
+                location_name: option?.label ?? '',
+              }))}
+            />}
+          </label>
+          <label className="checkbox-label stocktake-manual-location">
+            <input
+              aria-label={t('warehouse.stocktake.create.manualLocation')}
+              type="checkbox"
+              checked={createForm.manual_location}
+              onChange={(event) => setCreateForm((current) => ({
+                ...current,
+                manual_location: event.target.checked,
+                location_id: '',
+                location_name: '',
+              }))}
             />
+            {t('warehouse.stocktake.create.manualLocation')}
           </label>
           <label>
             <span className="required-label">{t('warehouse.stocktake.create.countDate')}</span>
@@ -515,6 +627,7 @@ export function StocktakesPage({ currentUser }: Props) {
                 }
               />
               <Button
+                aria-label={t('warehouse.stocktake.action.removeLine')}
                 disabled={createForm.lines.length <= 1}
                 icon={<Trash2 size={15} />}
                 onClick={() =>
@@ -541,13 +654,23 @@ export function StocktakesPage({ currentUser }: Props) {
       </Modal>
 
       <Modal
+        destroyOnHidden
         footer={null}
-        onCancel={() => setDetail(null)}
-        open={detail !== null}
-        title={detail ? `${detail.code}` : ''}
+        loading={detailLoading}
+        onCancel={closeDetail}
+        open={Boolean(requestedDetailId)}
+        title={detail?.id === requestedDetailId ? detail.code : t('warehouse.stocktake.title')}
         width={880}
       >
-        {detail ? (
+        {detailError ? (
+          <Alert
+            title={t('common.empty.loadFailedTitle')}
+            description={detailError}
+            action={<Button onClick={() => { if (requestedDetailId) void loadDetail(requestedDetailId) }}>{t('common.empty.retry')}</Button>}
+            showIcon
+            type="error"
+          />
+        ) : detail?.id === requestedDetailId && detail ? (
           <div>
             <div className="form-grid">
               <div>
@@ -579,18 +702,21 @@ export function StocktakesPage({ currentUser }: Props) {
               pagination={false}
               rowKey="id"
               size="small"
+              scroll={{ x: 700 }}
               columns={[
-                { title: t('warehouse.stocktake.field.product'), dataIndex: 'product_name' },
-                { title: t('warehouse.stocktake.field.productCode'), dataIndex: 'product_code' },
-                { title: t('warehouse.stocktake.field.unit'), dataIndex: 'unit' },
-                { title: t('warehouse.stocktake.field.bookQuantity'), dataIndex: 'book_quantity' },
+                { title: t('warehouse.stocktake.field.product'), dataIndex: 'product_name', width: 200 },
+                { title: t('warehouse.stocktake.field.productCode'), dataIndex: 'product_code', width: 160 },
+                { title: t('warehouse.stocktake.field.unit'), dataIndex: 'unit', width: 70 },
+                { title: t('warehouse.stocktake.field.bookQuantity'), dataIndex: 'book_quantity', width: 90 },
                 {
                   title: t('warehouse.stocktake.field.actualQuantity'),
                   dataIndex: 'actual_quantity',
+                  width: 90,
                 },
                 {
                   title: t('warehouse.stocktake.field.difference'),
                   dataIndex: 'difference_quantity',
+                  width: 90,
                 },
               ]}
             />
@@ -651,6 +777,10 @@ export function StocktakesPage({ currentUser }: Props) {
   )
 
   function changePageTo(nextPage: number, nextPageSize: number) {
-    changePage(nextPage, nextPageSize)
+    const next = changePage(nextPage, nextPageSize)
+    appliedUrlSearchRef.current = urlQuery.update({
+      page: next.page === 1 ? null : next.page,
+      page_size: next.pageSize === 50 ? null : next.pageSize,
+    })
   }
 }

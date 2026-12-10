@@ -92,6 +92,7 @@ export function PurchaseInquiryListPanel({ model, onCreate }: Props) {
         onRetry={() => void model.loadInquiries()}
       />
       <Table<PurchaseInquiry>
+        scroll={{ x: 1100 }}
         columns={[
           {
             title: t('purchase.inquiry.field.code'),

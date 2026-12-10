@@ -3,7 +3,10 @@ import { render, screen, waitFor } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
 import React from 'react'
 
-vi.mock('@/api', () => ({
+vi.mock('@/api', async (importOriginal) => ({
+  ...await importOriginal<typeof import('@/api')>(),
+  listCustomers: vi.fn().mockResolvedValue({ items: [], total: 0 }),
+  getCustomer: vi.fn(async (id: string) => ({ id, code: 'C-' + id, cn_name: '回显客户' + id })),
   generateOutboundPlanFromShipment: vi.fn(),
   listOutboundPlans: vi.fn().mockResolvedValue({
     items: [],
@@ -85,8 +88,8 @@ describe('OutboundPlansPage', () => {
   it('renders filter inputs', () => {
     render(<OutboundPlansPage detailId={null} onNavigate={onNavigate} />)
     expect(screen.getByPlaceholderText('计划号 / 来源单 / 商品')).toBeTruthy()
-    expect(screen.getByPlaceholderText('输入客户编号或名称')).toBeTruthy()
-    expect(screen.getByPlaceholderText('输入出货单号')).toBeTruthy()
+    expect(screen.getByRole('combobox', { name: '客户' })).toBeTruthy()
+    expect(screen.getByRole('combobox', { name: '来源单' })).toBeTruthy()
   })
 
   it('requests the first page with the default page size', async () => {
@@ -122,9 +125,14 @@ describe('OutboundPlansPage', () => {
   it('列表加载失败显示独立错误态并可重试且保留筛选', async () => {
     window.history.replaceState({}, '', '/warehouse/outbound-plans?q=OP-9')
     const user = userEvent.setup()
-    vi.mocked(listOutboundPlans)
-      .mockRejectedValueOnce(new Error('Failed to fetch'))
-      .mockResolvedValue({ items: [planFixture], total: 1, summary: summaryFixture })
+    let listFailed = false
+    vi.mocked(listOutboundPlans).mockImplementation(async (filters = {}) => {
+      if (filters.offset !== undefined && !listFailed) {
+        listFailed = true
+        throw new Error('Failed to fetch')
+      }
+      return { items: [planFixture], total: 1, summary: summaryFixture }
+    })
 
     render(<OutboundPlansPage detailId={null} onNavigate={onNavigate} />)
 

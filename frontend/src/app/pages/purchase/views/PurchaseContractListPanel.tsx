@@ -104,6 +104,7 @@ export function PurchaseContractListPanel({ model, onCreate, onGenerate, onOpenD
         onRetry={() => void model.loadContracts()}
       />
       <Table<PurchaseContract>
+        scroll={{ x: 1200 }}
         locale={{
           emptyText: (
             <ListEmptyState

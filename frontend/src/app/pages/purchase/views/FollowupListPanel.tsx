@@ -1,10 +1,11 @@
+import { fetchPurchaseContractOptions, fetchSupplierSelectOptions, resolvePurchaseContractOption, resolveSupplierSelectOption } from '@/shared/entityOptions'
 import { Button, Input, Table } from 'antd'
 import { Search, Settings } from 'lucide-react'
 import type { MouseEvent } from 'react'
 
 import { followupStatusOptions } from '@/shared/formOptions'
-import { FormSelect, ListPageShell } from '@/shared/ui'
-import { ListEmptyState } from '@/shared/ui/ListEmptyState'
+import { FormSelect, ListPageShell, RemoteSelect } from '@/shared/ui'
+import { ListEmptyState, ListRefreshError } from '@/shared/ui/ListEmptyState'
 import { formatDate } from '@/app/pages/appHelpers'
 import { t } from '@/app/appI18n'
 import type { PurchaseFollowPlan } from '@/api'
@@ -62,18 +63,24 @@ export function FollowupListPanel({
           </label>
           <label>
             {t('purchase.followup.list.supplierFilter')}
-            <Input
+            <RemoteSelect
+              ariaLabel={t('purchase.followup.list.supplierFilter')}
+              fetchOptions={fetchSupplierSelectOptions}
+              resolveOption={resolveSupplierSelectOption}
               value={model.supplierFilter}
               placeholder={t('purchase.followup.list.supplierFilterPlaceholder')}
-              onChange={(event) => model.setSupplierFilter(event.target.value)}
+              onChange={model.setSupplierFilter}
             />
           </label>
           <label>
             {t('purchase.followup.list.contractFilter')}
-            <Input
+            <RemoteSelect
+              ariaLabel={t('purchase.followup.list.contractFilter')}
+              fetchOptions={fetchPurchaseContractOptions}
+              resolveOption={resolvePurchaseContractOption}
               value={model.contractFilter}
               placeholder={t('purchase.followup.list.contractFilterPlaceholder')}
-              onChange={(event) => model.setContractFilter(event.target.value)}
+              onChange={model.setContractFilter}
             />
           </label>
           <Button htmlType="submit" icon={<Search size={16} />}>
@@ -85,7 +92,13 @@ export function FollowupListPanel({
         </form>
       }
     >
+      <ListRefreshError
+        error={model.loadError}
+        hasData={model.plans.length > 0}
+        onRetry={() => void model.loadFollowupWorkspace()}
+      />
       <Table<PurchaseFollowPlan>
+        scroll={{ x: 1000 }}
         locale={{
           emptyText: (
             <ListEmptyState

@@ -91,6 +91,20 @@ describe('ProductsPage', () => {
     })
   })
 
+  it('列表进入详情并返回时保留筛选、页码和每页条数', async () => {
+    const query = '?q=Test&status=active&page=3&page_size=20'
+    window.history.replaceState({}, '', `/masterdata/products${query}`)
+    const user = userEvent.setup()
+    const view = render(<ProductsPage detailId={null} onNavigate={onNavigate} />)
+    await user.click(await screen.findByRole('button', { name: '查看详情' }))
+    expect(onNavigate).toHaveBeenLastCalledWith(`/masterdata/products/product-1${query}`)
+
+    window.history.pushState({}, '', `/masterdata/products/product-1${query}`)
+    view.rerender(<ProductsPage detailId="product-1" onNavigate={onNavigate} />)
+    await user.click(await screen.findByRole('button', { name: '返回列表' }))
+    expect(onNavigate).toHaveBeenLastCalledWith(`/masterdata/products${query}`)
+  })
+
   it('renders product list panel', () => {
     render(<ProductsPage detailId={null} onNavigate={onNavigate} />)
     expect(screen.getByText('商品资料')).toBeTruthy()

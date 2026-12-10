@@ -101,6 +101,7 @@ export function ShipmentListPanel({ model, onGenerate }: Props) {
         onRetry={() => void model.loadShipments()}
       />
       <Table<ShipmentPlan>
+        scroll={{ x: 1000 }}
         locale={{
           emptyText: (
             <ListEmptyState

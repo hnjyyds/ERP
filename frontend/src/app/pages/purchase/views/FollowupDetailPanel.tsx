@@ -71,8 +71,8 @@ export function FollowupDetailPanel({
               <dd>{formatDate(selectedPlan.base_date)}</dd>
             </div>
             <div>
-              <dt>{t('purchase.followup.field.purchaseContractId')}</dt>
-              <dd>{selectedPlan.purchase_contract_id}</dd>
+              <dt>{t('purchase.followup.field.purchaseContract')}</dt>
+              <dd>{selectedPlan.purchase_contract_no}</dd>
             </div>
           </dl>
 
@@ -112,7 +112,19 @@ export function FollowupDetailPanel({
                   })}
             </span>
           </div>
+          {/* Named scroll regions must be keyboard-focusable for horizontal scrolling. */}
+          {/* eslint-disable-next-line jsx-a11y/no-noninteractive-tabindex */}
+          <div className="followup-detail-table-scroll" role="region" aria-label={t('purchase.followup.detail.nodesTitle')} tabIndex={0}>
           <table className="data-table compact-table followup-node-table">
+            <colgroup>
+              <col style={{ width: 200 }} />
+              <col style={{ width: 120 }} />
+              <col style={{ width: 120 }} />
+              <col style={{ width: 120 }} />
+              <col style={{ width: 100 }} />
+              <col style={{ width: 200 }} />
+              <col style={{ width: 140 }} />
+            </colgroup>
             <thead>
               <tr>
                 <th>{t('purchase.followup.field.node')}</th>
@@ -195,6 +207,7 @@ export function FollowupDetailPanel({
               })}
             </tbody>
           </table>
+          </div>
 
           <div className="accessory-heading">
             <strong>{t('purchase.followup.detail.overdueTitle')}</strong>
@@ -215,7 +228,16 @@ export function FollowupDetailPanel({
               {t('purchase.followup.list.query')}
             </Button>
           </form>
-          <table className="data-table compact-table">
+          {/* eslint-disable-next-line jsx-a11y/no-noninteractive-tabindex -- keyboard access to the named scroll region */}
+          <div className="followup-detail-table-scroll" role="region" aria-label={t('purchase.followup.detail.overdueTitle')} tabIndex={0}>
+          <table className="data-table compact-table followup-overdue-table">
+            <colgroup>
+              <col style={{ width: 160 }} />
+              <col style={{ width: 210 }} />
+              <col style={{ width: 190 }} />
+              <col style={{ width: 130 }} />
+              <col style={{ width: 100 }} />
+            </colgroup>
             <thead>
               <tr>
                 <th>{t('purchase.followup.field.purchaseContract')}</th>
@@ -248,6 +270,7 @@ export function FollowupDetailPanel({
               ) : null}
             </tbody>
           </table>
+          </div>
         </>
       ) : (
         <div className="module-state panel-empty-state">

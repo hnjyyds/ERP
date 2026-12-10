@@ -11,7 +11,7 @@ import {
 } from '@/api'
 import { showError } from '@/shared/errors'
 import { parsePageParam, useUrlQuery } from '@/shared/useUrlQuery'
-import { useTablePagination } from '@/shared/useTablePagination'
+import { parsePageSizeParam, useTablePagination } from '@/shared/useTablePagination'
 import { t } from '@/app/appI18n'
 import { qualityInspectionPath } from '@/app/routes'
 
@@ -39,8 +39,8 @@ export function useQualityInspectionsList({
   const [summary, setSummary] = useState<QualityInspectionListSummary>(emptySummary)
   const urlQuery = useUrlQuery()
   const appliedUrlSearchRef = useRef(urlQuery.search)
-  const { page, pageSize, setTotal, setPage, changePage, pagination } = useTablePagination(
-    undefined,
+  const { page, pageSize, setTotal, setPage, setPageSize, changePage, pagination } = useTablePagination(
+    parsePageSizeParam(urlQuery.params),
     parsePageParam(urlQuery.params),
   )
   const [selectedInspectionId, setSelectedInspectionId] = useState<string | null>(null)
@@ -116,8 +116,10 @@ export function useQualityInspectionsList({
     setContractFilter(nextFilters.contract)
     setAssigneeFilter(nextFilters.assignee)
     const nextPage = parsePageParam(urlQuery.params)
+    const nextPageSize = parsePageSizeParam(urlQuery.params)
     setPage(nextPage)
-    void loadQualityInspections(undefined, nextPage, pageSize, nextFilters)
+    setPageSize(nextPageSize)
+    void loadQualityInspections(undefined, nextPage, nextPageSize, nextFilters)
   }, [urlQuery.search])
 
   useEffect(() => {
@@ -240,6 +242,7 @@ export function useQualityInspectionsList({
     const next = changePage(nextPage, nextPageSize)
     appliedUrlSearchRef.current = urlQuery.update({
       page: next.page === 1 ? null : next.page,
+      page_size: next.pageSize === 50 ? null : next.pageSize,
     })
     void loadQualityInspections(undefined, next.page, next.pageSize)
   }

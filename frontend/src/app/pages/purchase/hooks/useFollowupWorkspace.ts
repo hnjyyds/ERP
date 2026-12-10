@@ -10,7 +10,7 @@ import {
 } from '@/api'
 import { followupPath, moduleDetailPath } from '@/app/routes'
 import { parsePageParam, useUrlQuery } from '@/shared/useUrlQuery'
-import { useTablePagination } from '@/shared/useTablePagination'
+import { parsePageSizeParam, useTablePagination } from '@/shared/useTablePagination'
 import { showError } from '@/shared/errors'
 import { todayInputValue, type RoutedDetailPageProps } from '@/app/pages/appHelpers'
 import { t } from '@/app/appI18n'
@@ -47,8 +47,8 @@ export function useFollowupWorkspace({
   const [overdueAsOf, setOverdueAsOf] = useState(() => todayInputValue())
   const [loading, setLoading] = useState(false)
   const [loadError, setLoadError] = useState(false)
-  const { page, pageSize, total, setTotal, setPage, changePage, pagination } = useTablePagination(
-    undefined,
+  const { page, pageSize, total, setTotal, setPage, setPageSize, changePage, pagination } = useTablePagination(
+    parsePageSizeParam(urlQuery.params),
     parsePageParam(urlQuery.params),
   )
 
@@ -79,8 +79,10 @@ export function useFollowupWorkspace({
     setSupplierFilter(nextFilters.supplier)
     setContractFilter(nextFilters.contract)
     const nextPage = parsePageParam(urlQuery.params)
+    const nextPageSize = parsePageSizeParam(urlQuery.params)
     setPage(nextPage)
-    void loadFollowupWorkspace(undefined, undefined, nextPage, pageSize, nextFilters)
+    setPageSize(nextPageSize)
+    void loadFollowupWorkspace(undefined, undefined, nextPage, nextPageSize, nextFilters)
   }, [urlQuery.search])
 
   useEffect(() => {
@@ -206,6 +208,7 @@ export function useFollowupWorkspace({
     const next = changePage(nextPage, nextPageSize)
     appliedUrlSearchRef.current = urlQuery.update({
       page: next.page === 1 ? null : next.page,
+      page_size: next.pageSize === 50 ? null : next.pageSize,
     })
     void loadFollowupWorkspace(undefined, undefined, next.page, next.pageSize)
   }

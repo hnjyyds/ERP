@@ -11,7 +11,7 @@ import {
 import { moduleDetailPath, warehouseOutboundOrderPath } from '@/app/routes'
 import { t } from '@/app/appI18n'
 import { showError } from '@/shared/errors'
-import { useTablePagination } from '@/shared/useTablePagination'
+import { parsePageSizeParam, useTablePagination } from '@/shared/useTablePagination'
 import { parsePageParam, useUrlQuery } from '@/shared/useUrlQuery'
 
 type Filters = {
@@ -70,8 +70,8 @@ export function useOutboundOrdersList({
   const [sourceIdFilter, setSourceIdFilter] = useState(initialFilters.sourceId)
   const [loading, setLoading] = useState(false)
   const [loadError, setLoadError] = useState(false)
-  const { page, pageSize, total, setTotal, setPage, changePage, pagination } = useTablePagination(
-    undefined,
+  const { page, pageSize, total, setTotal, setPage, setPageSize, changePage, pagination } = useTablePagination(
+    parsePageSizeParam(urlQuery.params),
     parsePageParam(urlQuery.params),
   )
 
@@ -96,8 +96,10 @@ export function useOutboundOrdersList({
     setCustomerFilter(nextFilters.customer)
     setSourceIdFilter(nextFilters.sourceId)
     const nextPage = parsePageParam(urlQuery.params)
+    const nextPageSize = parsePageSizeParam(urlQuery.params)
     setPage(nextPage)
-    void loadOutboundOrders(undefined, undefined, undefined, nextPage, pageSize, nextFilters)
+    setPageSize(nextPageSize)
+    void loadOutboundOrders(undefined, undefined, undefined, nextPage, nextPageSize, nextFilters)
   }, [urlQuery.search])
 
   useEffect(() => {
@@ -266,6 +268,7 @@ export function useOutboundOrdersList({
     const next = changePage(nextPage, nextPageSize)
     appliedUrlSearchRef.current = urlQuery.update({
       page: next.page === 1 ? null : next.page,
+      page_size: next.pageSize === 50 ? null : next.pageSize,
     })
     void loadOutboundOrders(undefined, undefined, undefined, next.page, next.pageSize)
   }

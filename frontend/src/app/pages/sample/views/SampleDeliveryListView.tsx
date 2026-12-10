@@ -1,11 +1,12 @@
+import { fetchCustomerSelectOptions, resolveCustomerSelectOption } from '@/shared/entityOptions'
 import { Button, Input, Table } from 'antd'
 import type { TablePaginationConfig } from 'antd'
 import { Plus, Search } from 'lucide-react'
 import type { MouseEvent } from 'react'
 import type { SampleDelivery } from '@/api'
 import { t } from '@/app/appI18n'
-import { FormSelect, ListPageShell } from '@/shared/ui'
-import { ListEmptyState } from '@/shared/ui/ListEmptyState'
+import { FormSelect, ListPageShell, RemoteSelect } from '@/shared/ui'
+import { ListEmptyState, ListRefreshError } from '@/shared/ui/ListEmptyState'
 import { formatMoney, nullableText } from '@/app/pages/appHelpers'
 import { sampleDeliveryStatusOptions } from '@/shared/formOptions'
 import { sampleDeliveryStatusLabel } from '../sampleDeliveryHelpers'
@@ -111,10 +112,13 @@ export function SampleDeliveryListView({
           </label>
           <label className="inline-filter-compact">
             {t('sample.delivery.field.customerId')}
-            <Input
+            <RemoteSelect
+              ariaLabel={t('sample.delivery.field.customerId')}
+              fetchOptions={fetchCustomerSelectOptions}
+              resolveOption={resolveCustomerSelectOption}
               value={customerFilter}
               placeholder={t('sample.delivery.filter.customerPlaceholder')}
-              onChange={(event) => onCustomerChange(event.target.value)}
+              onChange={onCustomerChange}
             />
           </label>
           <label className="inline-filter-compact">
@@ -155,7 +159,13 @@ export function SampleDeliveryListView({
         </form>
       }
     >
+      <ListRefreshError
+        error={loadError}
+        hasData={deliveries.length > 0}
+        onRetry={onRetry}
+      />
       <Table<SampleDelivery>
+        scroll={{ x: 1100 }}
         locale={{
           emptyText: (
             <ListEmptyState

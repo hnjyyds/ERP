@@ -119,6 +119,7 @@ export function PurchaseInvoiceNoticesListView({ model }: Props) {
         onRetry={() => void model.loadNotices()}
       />
       <Table<PurchaseInvoiceNotice>
+        scroll={{ x: 1200 }}
         locale={{
           emptyText: (
             <ListEmptyState

@@ -827,6 +827,7 @@ export function TradingPartnerPage({
               onRetry={() => void loadRows()}
             />
             <Table<PartnerEntity>
+              scroll={{ x: 1200 }}
             columns={columns}
             dataSource={rows}
             locale={{
@@ -1067,6 +1068,7 @@ export function TradingPartnerPage({
       <Modal
         centered
         footer={null}
+        destroyOnHidden
         open={entityModalOpen}
         title={
           editingEntityId

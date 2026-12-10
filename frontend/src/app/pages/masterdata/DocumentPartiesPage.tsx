@@ -420,6 +420,7 @@ export function DocumentPartiesPage({ detailId, onNavigate }: DocumentPartiesPag
               onRetry={() => void loadParties()}
             />
             <Table<DocumentParty>
+              scroll={{ x: 1100 }}
             locale={{
               emptyText: (
                 <ListEmptyState
@@ -625,6 +626,7 @@ export function DocumentPartiesPage({ detailId, onNavigate }: DocumentPartiesPag
       <Modal
         centered
         footer={null}
+        destroyOnHidden
         open={partyModalOpen}
         title={
           editingPartyId

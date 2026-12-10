@@ -5,7 +5,7 @@ import type { MouseEvent } from 'react'
 
 import type { QualityInspection, QualityInspectionStatus } from '@/api'
 import { FormSelect, ListPageShell, RemoteSelect } from '@/shared/ui'
-import { ListEmptyState } from '@/shared/ui/ListEmptyState'
+import { ListEmptyState, ListRefreshError } from '@/shared/ui/ListEmptyState'
 import { t } from '@/app/appI18n'
 
 import {
@@ -166,7 +166,13 @@ export function QualityInspectionListPanel({ model, onCreate, onOpenDetail }: Pr
         </div>
       </form>
 
+      <ListRefreshError
+        error={model.loadError}
+        hasData={prioritizedInspections.length > 0}
+        onRetry={() => void model.loadQualityInspections()}
+      />
       <Table<QualityInspection>
+        scroll={{ x: 1300 }}
         locale={{
           emptyText: (
             <ListEmptyState

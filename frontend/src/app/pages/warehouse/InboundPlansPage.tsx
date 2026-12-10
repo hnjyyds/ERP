@@ -22,10 +22,10 @@ import {
 } from '@/api'
 import { warehouseInboundPlanPath, moduleDetailPath } from '@/app/routes'
 import { FormSelect, ListPageShell, Metric, PanelTitle, RemoteSelect } from '@/shared/ui'
-import { ListEmptyState } from '@/shared/ui/ListEmptyState'
-import { fetchLocationSelectOptions, fetchSupplierSelectOptions, fetchWarehouseSelectOptions } from '@/shared/entityOptions'
+import { ListEmptyState, ListRefreshError } from '@/shared/ui/ListEmptyState'
+import { fetchLocationSelectOptions, fetchSupplierSelectOptions, fetchWarehouseSelectOptions, resolvePurchaseContractOption } from '@/shared/entityOptions'
 import { parsePageParam, useUrlQuery } from '@/shared/useUrlQuery'
-import { useTablePagination } from '@/shared/useTablePagination'
+import { parsePageSizeParam, useTablePagination } from '@/shared/useTablePagination'
 import { useFormModal } from '@/shared/useFormModal'
 import { showError } from '@/shared/errors'
 import { inboundPlanStatusOptions, inboundPlanTypeOptions } from '@/shared/formOptions'
@@ -172,8 +172,8 @@ export function InboundPlansPage({ detailId, onNavigate }: RoutedDetailPageProps
   const [typeFilter, setTypeFilter] = useState(() => urlQuery.params.get('type') ?? '')
   const [supplierFilter, setSupplierFilter] = useState(() => urlQuery.params.get('supplier') ?? '')
   const [contractFilter, setContractFilter] = useState(() => urlQuery.params.get('contract') ?? '')
-  const { page, pageSize, total, setTotal, setPage, changePage, pagination } = useTablePagination(
-    undefined,
+  const { page, pageSize, total, setTotal, setPage, setPageSize, changePage, pagination } = useTablePagination(
+    parsePageSizeParam(urlQuery.params),
     parsePageParam(urlQuery.params),
   )
   const {
@@ -196,6 +196,16 @@ export function InboundPlansPage({ detailId, onNavigate }: RoutedDetailPageProps
   const [loading, setLoading] = useState(false)
   const [loadError, setLoadError] = useState(false)
   const [message, setMessage] = useState('')
+  const scheduleLocationReady = Boolean(
+    scheduleForm.warehouse_id.trim() && scheduleForm.warehouse_name.trim() &&
+    scheduleForm.location_id.trim() && scheduleForm.location_name.trim(),
+  )
+  const fetchScheduleLocationOptions = useCallback(
+    (query: string) => scheduleForm.warehouse_id
+      ? fetchLocationSelectOptions(query, scheduleForm.warehouse_id)
+      : Promise.resolve([]),
+    [scheduleForm.warehouse_id],
+  )
 
   const fetchPurchaseContractOptions = useCallback(async (query: string) => {
     const result = await listPurchaseContracts({
@@ -237,8 +247,10 @@ export function InboundPlansPage({ detailId, onNavigate }: RoutedDetailPageProps
     setSupplierFilter(nextFilters.supplier)
     setContractFilter(nextFilters.contract)
     const nextPage = parsePageParam(urlQuery.params)
+    const nextPageSize = parsePageSizeParam(urlQuery.params)
     setPage(nextPage)
-    void loadInboundPlans(undefined, nextPage, pageSize, nextFilters)
+    setPageSize(nextPageSize)
+    void loadInboundPlans(undefined, nextPage, nextPageSize, nextFilters)
   }, [urlQuery.search])
 
   useEffect(() => {
@@ -401,7 +413,7 @@ export function InboundPlansPage({ detailId, onNavigate }: RoutedDetailPageProps
 
   async function scheduleSelectedInboundPlan(event: FormEvent<HTMLFormElement>) {
     event.preventDefault()
-    if (!selectedPlan) return
+    if (!selectedPlan || !scheduleLocationReady) return
     setMessage('')
     await runScheduleSubmit(
       async () => {
@@ -528,10 +540,13 @@ export function InboundPlansPage({ detailId, onNavigate }: RoutedDetailPageProps
                 </label>
                 <label>
                   {t('warehouse.inboundPlan.list.contractFilter')}
-                  <Input
+                  <RemoteSelect
+                    ariaLabel={t('warehouse.inboundPlan.list.contractFilter')}
+                    fetchOptions={fetchPurchaseContractOptions}
+                    resolveOption={resolvePurchaseContractOption}
                     value={contractFilter}
                     placeholder={t('warehouse.inboundPlan.list.contractFilterPlaceholder')}
-                    onChange={(event) => setContractFilter(event.target.value)}
+                    onChange={setContractFilter}
                   />
                 </label>
                 <div className="filter-actions">
@@ -550,7 +565,13 @@ export function InboundPlansPage({ detailId, onNavigate }: RoutedDetailPageProps
               </form>}
             >
 
+            <ListRefreshError
+              error={loadError}
+              hasData={plans.length > 0}
+              onRetry={() => void loadInboundPlans()}
+            />
             <Table<InboundPlan>
+              scroll={{ x: 1100 }}
               locale={{
                 emptyText: (
                   <ListEmptyState
@@ -629,6 +650,7 @@ export function InboundPlansPage({ detailId, onNavigate }: RoutedDetailPageProps
                   const next = changePage(nextPage, nextPageSize)
                   appliedUrlSearchRef.current = urlQuery.update({
                     page: next.page === 1 ? null : next.page,
+                    page_size: next.pageSize === 50 ? null : next.pageSize,
                   })
                   void loadInboundPlans(undefined, next.page, next.pageSize)
                 },
@@ -744,11 +766,13 @@ export function InboundPlansPage({ detailId, onNavigate }: RoutedDetailPageProps
                     required
                     value={scheduleForm.warehouse_id}
                     onChange={(warehouseId, option) =>
-                      setScheduleForm({
-                        ...scheduleForm,
+                      setScheduleForm((current) => ({
+                        ...current,
                         warehouse_id: warehouseId,
                         warehouse_name: option?.label ?? '',
-                      })
+                        location_id: warehouseId && warehouseId === current.warehouse_id ? current.location_id : '',
+                        location_name: warehouseId && warehouseId === current.warehouse_id ? current.location_name : '',
+                      }))
                     }
                   />
                 </label>
@@ -758,7 +782,8 @@ export function InboundPlansPage({ detailId, onNavigate }: RoutedDetailPageProps
                     id="inbound-location-id"
                     allowClear
                     ariaLabel={t('warehouse.inboundPlan.field.location')}
-                    fetchOptions={fetchLocationSelectOptions}
+                    fetchOptions={fetchScheduleLocationOptions}
+                    disabled={!scheduleForm.warehouse_id}
                     initialOption={
                       scheduleForm.location_id
                         ? {
@@ -781,6 +806,7 @@ export function InboundPlansPage({ detailId, onNavigate }: RoutedDetailPageProps
                   />
                 </label>
               </div>
+              <p className="field-hint">{t('warehouse.common.locationSelectionHint')}</p>
               <label htmlFor="inbound-operator-name">
                 {t('warehouse.inboundPlan.field.operator')}
                 <Input
@@ -793,7 +819,7 @@ export function InboundPlansPage({ detailId, onNavigate }: RoutedDetailPageProps
                 />
               </label>
               <Button
-                disabled={!selectedPlan}
+                disabled={!selectedPlan || !scheduleLocationReady}
                 htmlType="submit"
                 icon={<Save size={16} />}
                 loading={scheduling}

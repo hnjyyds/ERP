@@ -26,7 +26,7 @@ import { t } from '@/app/appI18n'
 import { Metric } from '@/shared/ui'
 import { showError } from '@/shared/errors'
 import { downloadCsv } from '@/shared/print'
-import { useTablePagination } from '@/shared/useTablePagination'
+import { parsePageSizeParam, useTablePagination } from '@/shared/useTablePagination'
 import { parsePageParam, useUrlQuery } from '@/shared/useUrlQuery'
 import {
   canApproveAssignedRecord,
@@ -102,8 +102,8 @@ export function SampleDeliveriesPage({ currentUser, detailId, onNavigate }: Prop
     initialSampleDeliveryRejectForm(),
   )
   const [rejectOpen, setRejectOpen] = useState(false)
-  const { page, pageSize, total, setTotal, setPage, changePage, pagination } =
-    useTablePagination(50, parsePageParam(initialParams.current))
+  const { page, pageSize, total, setTotal, setPage, setPageSize, changePage, pagination } =
+    useTablePagination(parsePageSizeParam(initialParams.current), parsePageParam(initialParams.current))
 
   const selectedDelivery = useMemo(() => {
     if (detailId) return deliveries.find((item) => item.id === detailId) ?? null
@@ -125,6 +125,7 @@ export function SampleDeliveriesPage({ currentUser, detailId, onNavigate }: Prop
     const nextDateFrom = params.get('date_from') ?? ''
     const nextDateTo = params.get('date_to') ?? ''
     const nextPage = parsePageParam(params)
+    const nextPageSize = parsePageSizeParam(params)
     setSearch(nextSearch)
     setStatusFilter(nextStatus)
     setCustomerFilter(nextCustomer)
@@ -132,8 +133,10 @@ export function SampleDeliveriesPage({ currentUser, detailId, onNavigate }: Prop
     setDateFromFilter(nextDateFrom)
     setDateToFilter(nextDateTo)
     setPage(nextPage)
+    setPageSize(nextPageSize)
     void loadDeliveries(undefined, {
       pageOverride: nextPage,
+      pageSizeOverride: nextPageSize,
       filters: {
         q: nextSearch.trim() || undefined,
         status: nextStatus || undefined,
@@ -157,7 +160,7 @@ export function SampleDeliveriesPage({ currentUser, detailId, onNavigate }: Prop
     setRejectForm(initialSampleDeliveryRejectForm(selectedDelivery?.delivery_date))
     setRejectOpen(false)
     void loadSelectedDeliveryHistories(selectedDelivery)
-  }, [selectedDelivery?.id, selectedDelivery?.status, selectedDelivery?.tracking_no])
+  }, [detailId, selectedDelivery?.id, selectedDelivery?.status, selectedDelivery?.tracking_no])
 
   async function loadDeliveries(preferredId?: string, options?: {
     pageOverride?: number
@@ -214,6 +217,7 @@ export function SampleDeliveriesPage({ currentUser, detailId, onNavigate }: Prop
         null
       setSelectedDeliveryId(nextSelectedId)
     } catch (caught) {
+      setLoadError(true)
       showError(caught, t('sample.delivery.message.loadFailed'))
     } finally {
       setLoading(false)
@@ -553,6 +557,8 @@ export function SampleDeliveriesPage({ currentUser, detailId, onNavigate }: Prop
         />
       </div>
 
+      <p className="field-hint">{t('sample.delivery.metric.scopeHint')}</p>
+
       {message ? (
         <Alert className="workspace-alert" title={message} type="success" showIcon />
       ) : null}
@@ -594,6 +600,7 @@ export function SampleDeliveriesPage({ currentUser, detailId, onNavigate }: Prop
               const next = changePage(nextPage, nextPageSize)
               appliedUrlSearchRef.current = urlQuery.update({
                 page: next.page === 1 ? null : next.page,
+                page_size: next.pageSize === 50 ? null : next.pageSize,
               })
               void loadDeliveries(undefined, {
                 pageOverride: next.page,

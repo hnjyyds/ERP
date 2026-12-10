@@ -3,7 +3,10 @@ import { fireEvent, render, screen, waitFor, within } from '@testing-library/rea
 import userEvent from '@testing-library/user-event'
 import React from 'react'
 
-vi.mock('@/api', () => ({
+vi.mock('@/api', async (importOriginal) => ({
+  ...await importOriginal<typeof import('@/api')>(),
+  listCustomers: vi.fn().mockResolvedValue({ items: [], total: 0 }),
+  getCustomer: vi.fn(async (id: string) => ({ id, code: 'C-' + id, cn_name: '回显客户' + id })),
   approveOutboundOrder: vi.fn(),
   cancelOutboundOrder: vi.fn(),
   generateOutboundOrderFromPlan: vi.fn(),
@@ -46,7 +49,9 @@ import {
   approveOutboundOrder,
   generateOutboundOrderFromPlan,
   listOutboundOrders,
+  listInventoryBalances,
   type OutboundOrder,
+  type InventoryBalance,
 } from '@/api'
 
 const orderFixture: OutboundOrder = {
@@ -125,8 +130,8 @@ describe('OutboundOrdersPage', () => {
   it('renders filter inputs', () => {
     render(<OutboundOrdersPage currentUser={currentUser} detailId={null} onNavigate={onNavigate} />)
     expect(screen.getByPlaceholderText('出库单 / 来源单 / 商品')).toBeTruthy()
-    expect(screen.getByPlaceholderText('输入客户编号或名称')).toBeTruthy()
-    expect(screen.getByPlaceholderText('输入出货单号')).toBeTruthy()
+    expect(screen.getByRole('combobox', { name: '客户' })).toBeTruthy()
+    expect(screen.getByRole('combobox', { name: '来源单' })).toBeTruthy()
   })
 
   it('requests the first page with the default page size', async () => {
@@ -181,6 +186,23 @@ describe('OutboundOrdersPage', () => {
     })
   }
 
+  function mockLocations() {
+    const balances: InventoryBalance[] = ['A-01', 'B-02', 'C-03', 'D-04'].map((name, index) => ({
+      id: `balance-${index}`, warehouse_id: index === 3 ? 'wh-other' : 'wh-company',
+      warehouse_name: index === 3 ? '第二仓库' : '公司仓库',
+      location_id: `loc-${name.toLowerCase()}`, location_name: name,
+      product_id: 'product-1', product_code: 'P-001', product_name: '测试商品',
+      available_quantity: '20', locked_quantity: '0', pending_inspection_quantity: '0', unit: 'pcs',
+    }))
+    vi.mocked(listInventoryBalances).mockImplementation(async (filters = {}) => {
+      const items = balances.filter((item) =>
+        (!filters.warehouse_id || item.warehouse_id === filters.warehouse_id) &&
+        (!filters.q || `${item.warehouse_name} ${item.location_name}`.includes(filters.q)),
+      )
+      return { items, total: items.length, summary: { available_quantity: '80', pending_inspection_quantity: '0' } }
+    })
+  }
+
   it('从 URL 恢复搜索、状态、模式、类型与页码，并按 offset 请求', async () => {
     window.history.replaceState(
       {},
@@ -219,7 +241,7 @@ describe('OutboundOrdersPage', () => {
     window.dispatchEvent(new PopStateEvent('popstate'))
 
     await waitFor(() => {
-      expect(listOutboundOrders).toHaveBeenLastCalledWith(
+      expect(vi.mocked(listOutboundOrders).mock.calls.map(([filters]) => filters).filter((filters) => filters?.offset !== undefined).at(-1)).toEqual(
         expect.objectContaining({
           q: 'OO2',
           status: 'draft',
@@ -271,6 +293,7 @@ describe('OutboundOrdersPage', () => {
   it('关闭后重新打开弹窗时表单回到当前订单的值', async () => {
     const user = userEvent.setup()
     mockOrderList(orderWith())
+    mockLocations()
     render(<OutboundOrdersPage currentUser={currentUser} detailId={null} onNavigate={onNavigate} />)
 
     await waitFor(() => expect(screen.getByText('OO-TEST-001')).toBeTruthy())
@@ -280,22 +303,24 @@ describe('OutboundOrdersPage', () => {
     const dateInput = modal.getByLabelText('出库日期')
     const locationInput = modal.getByLabelText('库位')
     expect(dateInput).toHaveValue('2026-09-02')
-    expect(locationInput).toHaveValue('A-01')
+    expect(locationInput.closest('.ant-select')).toHaveTextContent('A-01')
 
     fireEvent.change(dateInput, { target: { value: '2026-09-09' } })
-    fireEvent.change(locationInput, { target: { value: 'B-02' } })
-    expect(locationInput).toHaveValue('B-02')
+    await user.type(locationInput, 'B-02')
+    await user.click(await screen.findByText('B-02', { selector: '.remote-select-option-title' }))
+    expect(locationInput.closest('.ant-select')).toHaveTextContent('B-02')
 
     await user.click(modal.getAllByLabelText('Close')[0])
     await user.click(screen.getByText('生成/审批出库单'))
 
     expect(modal.getByLabelText('出库日期')).toHaveValue('2026-09-02')
-    expect(modal.getByLabelText('库位')).toHaveValue('A-01')
+    expect(modal.getByLabelText('库位').closest('.ant-select')).toHaveTextContent('A-01')
   })
 
   it('生成出库单失败时保留弹窗内已填写的库位与经办人', async () => {
     const user = userEvent.setup()
     mockOrderList(orderWith())
+    mockLocations()
     vi.mocked(generateOutboundOrderFromPlan).mockRejectedValueOnce(new Error('boom'))
     render(<OutboundOrdersPage currentUser={currentUser} detailId={null} onNavigate={onNavigate} />)
 
@@ -303,14 +328,43 @@ describe('OutboundOrdersPage', () => {
     await user.click(screen.getByText('生成/审批出库单'))
 
     const modal = within(screen.getByRole('dialog'))
-    fireEvent.change(modal.getByLabelText('库位'), { target: { value: 'C-03' } })
+    await user.type(modal.getByLabelText('库位'), 'C-03')
+    await user.click(await screen.findByText('C-03', { selector: '.remote-select-option-title' }))
     fireEvent.change(modal.getByLabelText('经办人'), { target: { value: '张三' } })
 
     await user.click(modal.getByRole('button', { name: '生成出库单' }))
 
     await waitFor(() => expect(generateOutboundOrderFromPlan).toHaveBeenCalledTimes(1))
-    expect(modal.getByLabelText('库位')).toHaveValue('C-03')
+    expect(modal.getByLabelText('库位').closest('.ant-select')).toHaveTextContent('C-03')
     expect(modal.getByLabelText('经办人')).toHaveValue('张三')
+    expect(generateOutboundOrderFromPlan).toHaveBeenCalledWith(expect.objectContaining({
+      warehouse_id: 'wh-company', warehouse_name: '公司仓库', location_id: 'loc-c-03', location_name: 'C-03',
+    }))
+  })
+
+  it('切换或清空仓库后清除旧库位，候选仅来自所选仓库', async () => {
+    const user = userEvent.setup()
+    mockOrderList(orderWith())
+    mockLocations()
+    render(<OutboundOrdersPage currentUser={currentUser} detailId={null} onNavigate={onNavigate} />)
+    await screen.findByText('OO-TEST-001')
+    await user.click(screen.getByText('生成/审批出库单'))
+    const modal = within(screen.getByRole('dialog'))
+    const warehouse = modal.getByRole('combobox', { name: '仓库' })
+    await user.type(warehouse, '第二仓库')
+    await user.click(await screen.findByText('第二仓库', { selector: '.remote-select-option-title' }))
+    const location = modal.getByRole('combobox', { name: '库位' })
+    expect(location.closest('.ant-select')).not.toHaveTextContent('A-01')
+    await user.click(location)
+    expect(await screen.findByText('D-04', { selector: '.remote-select-option-title' })).toBeTruthy()
+    expect(screen.queryByText('A-01', { selector: '.remote-select-option-title' })).toBeNull()
+    expect(listInventoryBalances).toHaveBeenCalledWith(expect.objectContaining({ warehouse_id: 'wh-other' }))
+    await user.click(screen.getByText('D-04', { selector: '.remote-select-option-title' }))
+    expect(location.closest('.ant-select')).toHaveTextContent('D-04')
+    await user.click(warehouse.closest('.ant-select')!.querySelector('.ant-select-clear')!)
+    expect(location).toBeDisabled()
+    expect(location.closest('.ant-select')).not.toHaveTextContent('D-04')
+    expect(modal.getByRole('button', { name: '生成出库单' })).toBeDisabled()
   })
 
   it('待审批单的审批人不是当前用户时按钮禁用，指定审批人时可提交审批', async () => {
@@ -359,13 +413,14 @@ describe('OutboundOrdersPage', () => {
 
   it('列表加载失败显示独立错误态并可重试且保留筛选', async () => {
     window.history.replaceState({}, '', '/warehouse/outbound-orders?q=OO-9')
-    vi.mocked(listOutboundOrders)
-      .mockRejectedValueOnce(new Error('Failed to fetch'))
-      .mockResolvedValue({
-        items: [orderFixture],
-        total: 1,
-        summary: summaryFixture,
-      })
+    let listFailed = false
+    vi.mocked(listOutboundOrders).mockImplementation(async (filters = {}) => {
+      if (filters.offset !== undefined && !listFailed) {
+        listFailed = true
+        throw new Error('Failed to fetch')
+      }
+      return { items: [orderFixture], total: 1, summary: summaryFixture }
+    })
     const user = userEvent.setup()
     render(<OutboundOrdersPage currentUser={currentUser} detailId={null} onNavigate={onNavigate} />)
 

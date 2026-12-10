@@ -46,6 +46,7 @@ export function PurchaseInvoiceNoticeDetailView({ model, onBack }: Props) {
       {selectedNotice ? (
         <>
           <dl className="detail-list">
+            <div><dt>{t('purchase.invoiceNotice.field.noticeCode')}</dt><dd>{selectedNotice.code}</dd></div>
             <div>
               <dt>{t('purchase.invoiceNotice.field.statusNoticeDate')}</dt>
               <dd>

@@ -147,7 +147,7 @@ describe('TradingPartnerPage', () => {
         expect.objectContaining({ limit: 50, offset: 0 }),
       ),
     )
-    expect(screen.getByText('往来伙伴: 120')).toBeInTheDocument()
+    expect(await screen.findByText('往来伙伴: 120')).toBeInTheDocument()
     const before = metricTexts()
     expect(before).toHaveLength(4)
     // 这些数字只来自后端 summary，当前页仅 1 条数据。
@@ -196,6 +196,10 @@ describe('TradingPartnerPage', () => {
     expect(await screen.findByText('加载失败')).toBeTruthy()
     expect(screen.queryByText('还没有往来伙伴资料')).toBeNull()
 
+    await waitFor(() => {
+      expect(window.getComputedStyle(screen.getByRole('button', { name: /重\s*试/ })).pointerEvents)
+        .not.toBe('none')
+    })
     await user.click(screen.getByRole('button', { name: /重\s*试/ }))
     expect(await screen.findByText('P-FWD-001')).toBeTruthy()
   })

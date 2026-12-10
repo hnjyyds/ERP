@@ -12,7 +12,7 @@ import {
 import { moduleDetailPath, warehouseInboundOrderPath } from '@/app/routes'
 import { showError } from '@/shared/errors'
 import { t } from '@/app/appI18n'
-import { useTablePagination } from '@/shared/useTablePagination'
+import { parsePageSizeParam, useTablePagination } from '@/shared/useTablePagination'
 import { parsePageParam, useUrlQuery } from '@/shared/useUrlQuery'
 
 import { emptyInboundOrderStatusSummary } from '../inboundOrderHelpers'
@@ -73,8 +73,8 @@ export function useInboundOrdersList({
   const [loading, setLoading] = useState(false)
   const [loadError, setLoadError] = useState(false)
   const [statusSummary, setStatusSummary] = useState(emptyInboundOrderStatusSummary)
-  const { page, pageSize, total, setTotal, setPage, changePage, pagination } = useTablePagination(
-    undefined,
+  const { page, pageSize, total, setTotal, setPage, setPageSize, changePage, pagination } = useTablePagination(
+    parsePageSizeParam(urlQuery.params),
     parsePageParam(urlQuery.params),
   )
 
@@ -130,12 +130,14 @@ export function useInboundOrdersList({
     appliedUrlSearchRef.current = urlQuery.search
     const nextFilters = filtersFromParams(urlQuery.params)
     const nextPage = parsePageParam(urlQuery.params)
+    const nextPageSize = parsePageSizeParam(urlQuery.params)
     setSearch(nextFilters.q)
     setStatusFilter(nextFilters.status)
     setModeFilter(nextFilters.mode)
     setSupplierFilter(nextFilters.supplier)
     setContractFilter(nextFilters.contract)
     setPage(nextPage)
+    setPageSize(nextPageSize)
     void loadInboundOrders(undefined, undefined, undefined, {
       q: nextFilters.q,
       status: nextFilters.status,
@@ -143,6 +145,7 @@ export function useInboundOrdersList({
       supplier: nextFilters.supplier,
       contract: nextFilters.contract,
       page: nextPage,
+      pageSize: nextPageSize,
     })
   }, [urlQuery.search])
 
@@ -308,6 +311,7 @@ export function useInboundOrdersList({
     const next = changePage(nextPage, nextPageSize)
     appliedUrlSearchRef.current = urlQuery.update({
       page: next.page === 1 ? null : next.page,
+      page_size: next.pageSize === 50 ? null : next.pageSize,
     })
     void loadInboundOrders(undefined, undefined, undefined, {
       page: next.page,

@@ -58,6 +58,7 @@ export function ExportContractDetailPanel({
           icon={<LayoutDashboard size={18} />}
           title={t('sales.contract.detail.title')}
         />
+        {contract ? <span className="panel-kicker contract-code-label">{contract.code}</span> : null}
         <Button icon={<ArrowLeft size={16} />} onClick={onBack}>
           {t('sales.contract.action.backToList')}
         </Button>
@@ -355,6 +356,7 @@ export function ExportContractDetailPanel({
           </div>
 
           <Table<ExportContractLine>
+            scroll={{ x: 1350 }}
             className="compact-section"
             columns={[
               {

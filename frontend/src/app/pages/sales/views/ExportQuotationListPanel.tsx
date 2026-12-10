@@ -99,6 +99,7 @@ export function ExportQuotationListPanel({ model, onOpenForm }: Props) {
         onRetry={() => void model.loadQuotations()}
       />
       <Table<ExportQuotation>
+        scroll={{ x: 1100 }}
         locale={{
           emptyText: (
             <ListEmptyState

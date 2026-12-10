@@ -8,7 +8,7 @@ import {
 } from '@/api'
 import { showError } from '@/shared/errors'
 import { t } from '@/app/appI18n'
-import { useTablePagination } from '@/shared/useTablePagination'
+import { parsePageSizeParam, useTablePagination } from '@/shared/useTablePagination'
 import { parsePageParam, useUrlQuery } from '@/shared/useUrlQuery'
 
 import { emptySummary, filtersFromUrl, type TaskListFilters } from '../qualityTaskHelpers'
@@ -20,8 +20,8 @@ export function useQualityTasksList({ currentUser }: Params) {
   const [summary, setSummary] = useState<QualityInspectionListSummary>(emptySummary)
   const urlQuery = useUrlQuery()
   const appliedUrlSearchRef = useRef(urlQuery.search)
-  const { page, pageSize, total, setTotal, setPage, changePage, pagination } = useTablePagination(
-    undefined,
+  const { page, pageSize, total, setTotal, setPage, setPageSize, changePage, pagination } = useTablePagination(
+    parsePageSizeParam(urlQuery.params),
     parsePageParam(urlQuery.params),
   )
   const [statusFilter, setStatusFilter] = useState(() => urlQuery.params.get('status') ?? '')
@@ -39,8 +39,10 @@ export function useQualityTasksList({ currentUser }: Params) {
     setSearch(urlQuery.params.get('q') ?? '')
     setStatusFilter(urlQuery.params.get('status') ?? '')
     const nextPage = parsePageParam(urlQuery.params)
+    const nextPageSize = parsePageSizeParam(urlQuery.params)
     setPage(nextPage)
-    void loadTasks(nextPage, pageSize, filtersFromUrl(urlQuery.params))
+    setPageSize(nextPageSize)
+    void loadTasks(nextPage, nextPageSize, filtersFromUrl(urlQuery.params))
   }, [urlQuery.search])
 
   function currentFilters(): TaskListFilters {
@@ -117,6 +119,7 @@ export function useQualityTasksList({ currentUser }: Params) {
     const next = changePage(nextPage, nextPageSize)
     appliedUrlSearchRef.current = urlQuery.update({
       page: next.page === 1 ? null : next.page,
+      page_size: next.pageSize === 50 ? null : next.pageSize,
     })
     void loadTasks(next.page, next.pageSize)
   }

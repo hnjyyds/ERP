@@ -231,6 +231,7 @@ export function ExportQuotationDetailPanel({
           ) : null}
 
           <Table<ExportQuotationLine>
+            scroll={{ x: 1100 }}
             className="compact-section"
             columns={[
               {
@@ -275,6 +276,7 @@ export function ExportQuotationDetailPanel({
             <span>{t('sales.quotation.detail.recordCount', { count: history.length })}</span>
           </div>
           <Table<ExportQuotation>
+            scroll={{ x: 760 }}
             columns={[
               { title: t('sales.quotation.field.quotation'), dataIndex: 'code' },
               { title: t('sales.quotation.field.customer'), dataIndex: 'customer_name' },
@@ -305,7 +307,8 @@ export function ExportQuotationDetailPanel({
             <strong>{t('sales.quotation.detail.purchaseTitle')}</strong>
             <span>{t('sales.quotation.detail.recordCount', { count: purchaseReferences.length })}</span>
           </div>
-          <table className="data-table compact-table">
+          <div className="table-scroll" tabIndex={0} role="region" aria-label={t('sales.quotation.detail.purchaseTitle')}>
+          <table className="data-table compact-table" style={{ minWidth: 640 }}>
             <thead>
               <tr>
                 <th>{t('sales.quotation.field.supplier')}</th>
@@ -332,6 +335,7 @@ export function ExportQuotationDetailPanel({
               ) : null}
             </tbody>
           </table>
+          </div>
 
           <QuotationSampleRequestsSection quotation={quotation} />
 
@@ -340,6 +344,7 @@ export function ExportQuotationDetailPanel({
             <span>{t('sales.quotation.detail.recordCount', { count: sampleDeliveries.length })}</span>
           </div>
           <Table<SampleDelivery>
+            scroll={{ x: 800 }}
             columns={[
               { title: t('sales.quotation.field.sampleDeliveryNo'), dataIndex: 'code' },
               { title: t('sales.quotation.field.customer'), dataIndex: 'customer_name' },

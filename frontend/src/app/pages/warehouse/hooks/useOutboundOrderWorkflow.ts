@@ -60,6 +60,9 @@ export function useOutboundOrderWorkflow({
   const [cancelModalOpen, setCancelModalOpen] = useState(false)
   const [cancelReason, setCancelReason] = useState('')
   const [cancelReasonError, setCancelReasonError] = useState('')
+  const locationReady = Boolean(
+    form.warehouse_id.trim() && form.warehouse_name.trim() && form.location_id.trim() && form.location_name.trim(),
+  )
 
   const canApproveSelectedOrder = Boolean(
     selectedOrder && canApproveAssignedRecord(currentUser, selectedOrder.reviewer_id, APPROVE_PERMISSION),
@@ -117,6 +120,7 @@ export function useOutboundOrderWorkflow({
 
   async function generateOutboundOrder(event: FormEvent<HTMLFormElement>) {
     event.preventDefault()
+    if (!form.plan_id || !locationReady) return
     setGenerateSubmitting(true)
     setMessage('')
     try {
@@ -229,6 +233,7 @@ export function useOutboundOrderWorkflow({
 
   return {
     form,
+    locationReady,
     setForm,
     reviewerId,
     setReviewerId,

@@ -721,11 +721,14 @@ describe('QualityInspectionsPage', () => {
         expect.objectContaining({ limit: 50, offset: 0 }),
       ),
     )
+    await waitFor(() => {
+      const metrics = metricTexts()
+      expect(metrics).toHaveLength(5)
+      for (const value of [7, 3, 4, 6]) {
+        expect(metrics.some((text) => text?.endsWith(`: ${value}`))).toBe(true)
+      }
+    })
     const before = metricTexts()
-    expect(before).toHaveLength(5)
-    for (const value of [7, 3, 4, 6]) {
-      expect(before.some((text) => text?.endsWith(`: ${value}`))).toBe(true)
-    }
 
     await user.click(await screen.findByTitle('2'))
 

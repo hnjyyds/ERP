@@ -5,7 +5,8 @@ import type { CurrentUser, SampleFee, SampleProgress, SampleRequest } from '@/ap
 import { t } from '@/app/appI18n'
 import { formatDate, nullableText } from '@/app/pages/appHelpers'
 import { ApprovalAssigneeSelect } from '@/app/components/ApprovalAssigneeSelect'
-import { FormSelect, PanelTitle } from '@/shared/ui'
+import { FormSelect, PanelTitle, RemoteSelect } from '@/shared/ui'
+import { fetchPurchaseContractOptions, resolvePurchaseContractOption } from '@/shared/entityOptions'
 import { openSampleRequestPrint } from '@/shared/print'
 import {
   sampleFeeTypeOptions,
@@ -485,21 +486,28 @@ export function SampleRequestDetailPanel({
             </div>
             <div className="form-pair two">
               <label>
-                {t('sample.request.field.purchaseContractId')}
-                <Input
+                {t('sample.record.field.purchaseContract')}
+                <RemoteSelect
+                  allowClear
+                  ariaLabel={t('sample.record.field.purchaseContract')}
+                  fetchOptions={fetchPurchaseContractOptions}
+                  resolveOption={resolvePurchaseContractOption}
                   value={recordForm.purchase_contract_id}
-                  onChange={(event) =>
-                    setRecordForm({ ...recordForm, purchase_contract_id: event.target.value })
-                  }
+                  initialOption={recordForm.purchase_contract_id && recordForm.purchase_contract_no
+                    ? { value: recordForm.purchase_contract_id, label: recordForm.purchase_contract_no }
+                    : undefined}
+                  onChange={(id, option) => setRecordForm({
+                    ...recordForm,
+                    purchase_contract_id: id,
+                    purchase_contract_no: id ? option?.label ?? '' : '',
+                  })}
                 />
               </label>
               <label>
                 {t('sample.request.field.purchaseContractNo')}
                 <Input
+                  readOnly
                   value={recordForm.purchase_contract_no}
-                  onChange={(event) =>
-                    setRecordForm({ ...recordForm, purchase_contract_no: event.target.value })
-                  }
                 />
               </label>
             </div>

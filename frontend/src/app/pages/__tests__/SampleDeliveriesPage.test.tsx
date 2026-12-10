@@ -1,5 +1,5 @@
 import { describe, it, expect, vi, beforeEach } from 'vitest'
-import { render, screen, waitFor, within } from '@testing-library/react'
+import { fireEvent, render, screen, waitFor, within } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
 import * as api from '@/api'
 import type { SampleDelivery } from '@/api'
@@ -104,6 +104,19 @@ describe('SampleDeliveriesPage', () => {
     } as never)
   })
 
+  it('退出详情后重开物流表单恢复已保存值', async () => {
+    vi.spyOn(api, 'listSampleDeliveries').mockResolvedValue({
+      items: [{ ...delivery, status: 'shipped', tracking_no: 'TRACK-SAVED' }], total: 1,
+    })
+    const props = { currentUser, onNavigate }
+    const { rerender } = render(<SampleDeliveriesPage {...props} detailId="sd-1" />)
+    await waitFor(() => expect(screen.getByLabelText('快递单号')).toHaveValue('TRACK-SAVED'))
+    fireEvent.change(screen.getByLabelText('快递单号'), { target: { value: 'UNSAVED' } })
+    rerender(<SampleDeliveriesPage {...props} detailId={null} />)
+    rerender(<SampleDeliveriesPage {...props} detailId="sd-1" />)
+    expect(screen.getByLabelText('快递单号')).toHaveValue('TRACK-SAVED')
+  })
+
   it('renders without crashing', () => {
     const { container } = render(
       <SampleDeliveriesPage currentUser={currentUser} detailId={null} onNavigate={onNavigate} />,
@@ -175,6 +188,8 @@ describe('SampleDeliveriesPage', () => {
   })
 
   it('筛选查询同时作用于列表与报表统计', async () => {
+    vi.spyOn(api, 'listCustomers').mockResolvedValue({ items: [{ id: 'c-9', code: 'C-009', cn_name: '筛选客户九' }], total: 1 } as never)
+    vi.spyOn(api, 'getCustomer').mockResolvedValue({ id: 'c-9', code: 'C-009', cn_name: '筛选客户九' } as never)
     const listSpy = vi
       .spyOn(api, 'listSampleDeliveries')
       .mockResolvedValue({ items: [delivery], total: 1 })
@@ -183,10 +198,8 @@ describe('SampleDeliveriesPage', () => {
     await waitFor(() => expect(listSpy).toHaveBeenCalled())
 
     await userEvent.type(screen.getByLabelText('寄样搜索'), 'SD-9')
-    await userEvent.type(
-      screen.getByLabelText('客户标识'),
-      'c-9',
-    )
+    await userEvent.type(screen.getByRole('combobox', { name: '客户' }), 'C-009')
+    await userEvent.click(await screen.findByText('筛选客户九'))
     await userEvent.click(screen.getByRole('button', { name: '查询' }))
 
     await waitFor(() => {
@@ -197,6 +210,22 @@ describe('SampleDeliveriesPage', () => {
     expect(api.getSampleDeliveryStatistics).toHaveBeenLastCalledWith(
       expect.objectContaining({ customer_id: 'c-9' }),
     )
+  })
+
+  it('费用统计失败时也标明旧结果，重试仍使用当前列表关键词', async () => {
+    const list = vi.spyOn(api, 'listSampleDeliveries').mockResolvedValue({ items: [delivery], total: 1 })
+    render(<SampleDeliveriesPage currentUser={currentUser} detailId={null} onNavigate={onNavigate} />)
+    await screen.findByText('SD-001')
+    vi.mocked(api.getSampleDeliveryFeeStatistics).mockRejectedValueOnce(new TypeError('Failed to fetch'))
+    await userEvent.type(screen.getByLabelText('寄样搜索'), 'NO-MATCH')
+    await userEvent.click(screen.getByRole('button', { name: '查询' }))
+    expect(await screen.findByText(/上次成功结果/)).toBeTruthy()
+    expect(screen.getByText('SD-001')).toBeTruthy()
+    list.mockResolvedValue({ items: [], total: 0 })
+    await userEvent.click(screen.getByRole('button', { name: /重\s*试/ }))
+    expect(await screen.findByText('没有匹配的结果')).toBeTruthy()
+    expect(list).toHaveBeenLastCalledWith(expect.objectContaining({ q: 'NO-MATCH' }))
+    expect(screen.queryByText(/上次成功结果/)).toBeNull()
   })
 
   it('新增寄样单提交表头与明细并提示成功', async () => {
@@ -430,6 +459,8 @@ describe('SampleDeliveriesPage', () => {
   })
 
   it('按客户筛选导出寄样记录', async () => {
+    vi.spyOn(api, 'listCustomers').mockResolvedValue({ items: [{ id: 'c-9', code: 'C-009', cn_name: '筛选客户九' }], total: 1 } as never)
+    vi.spyOn(api, 'getCustomer').mockResolvedValue({ id: 'c-9', code: 'C-009', cn_name: '筛选客户九' } as never)
     vi.spyOn(api, 'listSampleDeliveries').mockResolvedValue({ items: [delivery], total: 1 })
     const exportSpy = vi.spyOn(api, 'exportSampleDeliveries').mockResolvedValue({
       filename: 'sample-deliveries.csv',
@@ -442,8 +473,9 @@ describe('SampleDeliveriesPage', () => {
     )
     await waitFor(() => expect(api.listSampleDeliveries).toHaveBeenCalled())
 
-    await userEvent.type(screen.getByLabelText('客户标识'), 'c-9')
-    await userEvent.click(screen.getByRole('button', { name: '导出寄样' }))
+    await userEvent.type(screen.getByRole('combobox', { name: '客户' }), 'C-009')
+    await userEvent.click(await screen.findByText('筛选客户九'))
+    await userEvent.click(screen.getByRole('button', { name: '导出寄样报表' }))
 
     await waitFor(() => {
       expect(exportSpy).toHaveBeenCalledWith(expect.objectContaining({ customer_id: 'c-9' }))
@@ -653,6 +685,10 @@ describe('SampleDeliveriesPage', () => {
     expect(screen.queryByText('完成首次录入后，这里会显示对应记录')).toBeNull()
     expect(screen.getByLabelText('寄样搜索')).toHaveValue('SD-9')
 
+    await waitFor(() => {
+      expect(window.getComputedStyle(screen.getByRole('button', { name: /重\s*试/ })).pointerEvents)
+        .not.toBe('none')
+    })
     await userEvent.click(screen.getByRole('button', { name: /重\s*试/ }))
 
     expect(await screen.findByText('SD-001')).toBeTruthy()

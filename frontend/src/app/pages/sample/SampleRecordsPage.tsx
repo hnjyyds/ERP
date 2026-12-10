@@ -1,3 +1,4 @@
+import { fetchCustomerSelectOptions, fetchPurchaseContractOptions, resolveCustomerSelectOption, resolvePurchaseContractOption } from '@/shared/entityOptions'
 import { Alert, Button, Input, Table } from 'antd'
 import { ArrowLeft, Images, LayoutDashboard, Plus, Search } from 'lucide-react'
 import type { FormEvent, MouseEvent } from 'react'
@@ -18,9 +19,9 @@ import {
 } from '@/api'
 import { sampleRecordPath, moduleDetailPath } from '@/app/routes'
 import { t } from '@/app/appI18n'
-import { FormSelect, ListPageShell, Metric, PanelTitle } from '@/shared/ui'
-import { ListEmptyState } from '@/shared/ui/ListEmptyState'
-import { useTablePagination } from '@/shared/useTablePagination'
+import { FormSelect, ListPageShell, Metric, PanelTitle, RemoteSelect } from '@/shared/ui'
+import { ListEmptyState, ListRefreshError } from '@/shared/ui/ListEmptyState'
+import { parsePageSizeParam, useTablePagination } from '@/shared/useTablePagination'
 import { parsePageParam, useUrlQuery } from '@/shared/useUrlQuery'
 import { showError } from '@/shared/errors'
 import { downloadCsv } from '@/shared/print'
@@ -194,13 +195,18 @@ export function SampleRecordsPage({ detailId, onNavigate }: RoutedDetailPageProp
   const [stockForm, setStockForm] = useState<SampleRecordStockFormState>(() =>
     initialSampleRecordStockForm(),
   )
-  const { page, pageSize, total, setTotal, setPage, changePage, pagination } =
-    useTablePagination(50, parsePageParam(initialParams.current))
+  const { page, pageSize, total, setTotal, setPage, setPageSize, changePage, pagination } =
+    useTablePagination(parsePageSizeParam(initialParams.current), parsePageParam(initialParams.current))
 
   const selectedRecord = useMemo(() => {
     if (detailId) return records.find((item) => item.id === detailId) ?? null
     return records.find((item) => item.id === selectedRecordId) ?? records[0] ?? null
   }, [detailId, records, selectedRecordId])
+
+  useEffect(() => {
+    setImageForm(initialSampleRecordImageForm())
+    setStockForm(initialSampleRecordStockForm())
+  }, [detailId])
 
   useEffect(() => {
     void loadRecords()
@@ -215,13 +221,16 @@ export function SampleRecordsPage({ detailId, onNavigate }: RoutedDetailPageProp
     const nextCustomer = params.get('customer_id') ?? ''
     const nextContract = params.get('purchase_contract_id') ?? ''
     const nextPage = parsePageParam(params)
+    const nextPageSize = parsePageSizeParam(params)
     setSearch(nextSearch)
     setTypeFilter(nextType)
     setCustomerFilter(nextCustomer)
     setPurchaseContractFilter(nextContract)
     setPage(nextPage)
+    setPageSize(nextPageSize)
     void loadRecords(undefined, {
       pageOverride: nextPage,
+      pageSizeOverride: nextPageSize,
       filters: {
         q: nextSearch.trim() || undefined,
         sample_type: nextType || undefined,
@@ -502,18 +511,24 @@ export function SampleRecordsPage({ detailId, onNavigate }: RoutedDetailPageProp
                 </label>
                 <label className="inline-filter-compact">
                   {t('sample.record.filter.customer')}
-                  <Input
+                  <RemoteSelect
+                    ariaLabel={t('sample.record.filter.customer')}
+                    fetchOptions={fetchCustomerSelectOptions}
+                    resolveOption={resolveCustomerSelectOption}
                     value={customerFilter}
                     placeholder={t('sample.record.filter.customerPlaceholder')}
-                    onChange={(event) => setCustomerFilter(event.target.value)}
+                    onChange={setCustomerFilter}
                   />
                 </label>
                 <label className="inline-filter-compact">
                   {t('sample.record.filter.purchaseContract')}
-                  <Input
+                  <RemoteSelect
+                    ariaLabel={t('sample.record.filter.purchaseContract')}
+                    fetchOptions={fetchPurchaseContractOptions}
+                    resolveOption={resolvePurchaseContractOption}
                     value={purchaseContractFilter}
                     placeholder={t('sample.record.filter.purchaseContractPlaceholder')}
-                    onChange={(event) => setPurchaseContractFilter(event.target.value)}
+                    onChange={setPurchaseContractFilter}
                   />
                 </label>
                 <div className="filter-actions">
@@ -535,7 +550,13 @@ export function SampleRecordsPage({ detailId, onNavigate }: RoutedDetailPageProp
             </form>}
 
           >
+            <ListRefreshError
+              error={loadError}
+              hasData={records.length > 0}
+              onRetry={() => void loadRecords()}
+            />
             <Table<SampleRecord>
+              scroll={{ x: 1200 }}
               locale={{
                 emptyText: (
                   <ListEmptyState
@@ -604,6 +625,7 @@ export function SampleRecordsPage({ detailId, onNavigate }: RoutedDetailPageProp
                   const next = changePage(nextPage, nextPageSize)
                   appliedUrlSearchRef.current = urlQuery.update({
                     page: next.page === 1 ? null : next.page,
+                    page_size: next.pageSize === 50 ? null : next.pageSize,
                   })
                   void loadRecords(undefined, {
                     pageOverride: next.page,

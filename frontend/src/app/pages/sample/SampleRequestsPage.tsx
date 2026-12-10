@@ -1,7 +1,8 @@
+import { fetchCustomerSelectOptions, resolveCustomerSelectOption } from '@/shared/entityOptions'
 import { Alert, Button, Input, Modal, Table } from 'antd'
 import { Plus, Search } from 'lucide-react'
 import type { FormEvent, MouseEvent } from 'react'
-import { useEffect, useMemo, useState } from 'react'
+import { useEffect, useMemo, useRef, useState } from 'react'
 import {
   createSampleRequest,
   addSampleProgress,
@@ -16,10 +17,11 @@ import {
 import { sampleRequestPath, moduleDetailPath } from '@/app/routes'
 import { t } from '@/app/appI18n'
 import { FormSelect, ListPageShell, Metric, RemoteSelect } from '@/shared/ui'
-import { ListEmptyState } from '@/shared/ui/ListEmptyState'
+import { ListEmptyState, ListRefreshError } from '@/shared/ui/ListEmptyState'
 import { showError } from '@/shared/errors'
 import { useFormModal } from '@/shared/useFormModal'
-import { useTablePagination } from '@/shared/useTablePagination'
+import { parsePageSizeParam, useTablePagination } from '@/shared/useTablePagination'
+import { parsePageParam, useUrlQuery } from '@/shared/useUrlQuery'
 import { sampleStatusOptions, sampleDestinationOptions } from '@/shared/formOptions'
 import { formatDate, nullableText, type RoutedDetailPageProps } from '@/app/pages/appHelpers'
 import {
@@ -52,14 +54,27 @@ type SampleRequestFilters = {
   dateTo: string
 }
 
+function requestFiltersFromParams(params: URLSearchParams): SampleRequestFilters {
+  return {
+    q: params.get('q') ?? '',
+    status: params.get('status') ?? '',
+    customer: params.get('customer_id') ?? '',
+    dateFrom: params.get('date_from') ?? '',
+    dateTo: params.get('date_to') ?? '',
+  }
+}
+
 export function SampleRequestsPage({ currentUser, detailId, onNavigate }: Props) {
+  const urlQuery = useUrlQuery()
+  const appliedUrlSearchRef = useRef(urlQuery.search)
+  const initialFilters = requestFiltersFromParams(urlQuery.params)
   const [requests, setRequests] = useState<SampleRequest[]>([])
   const [selectedRequestId, setSelectedRequestId] = useState<string | null>(null)
-  const [search, setSearch] = useState('')
-  const [statusFilter, setStatusFilter] = useState('')
-  const [customerFilter, setCustomerFilter] = useState('')
-  const [dateFromFilter, setDateFromFilter] = useState('')
-  const [dateToFilter, setDateToFilter] = useState('')
+  const [search, setSearch] = useState(initialFilters.q)
+  const [statusFilter, setStatusFilter] = useState(initialFilters.status)
+  const [customerFilter, setCustomerFilter] = useState(initialFilters.customer)
+  const [dateFromFilter, setDateFromFilter] = useState(initialFilters.dateFrom)
+  const [dateToFilter, setDateToFilter] = useState(initialFilters.dateTo)
   const [loading, setLoading] = useState(false)
   const [loadError, setLoadError] = useState(false)
   const [submitting, setSubmitting] = useState(false)
@@ -84,7 +99,8 @@ export function SampleRequestsPage({ currentUser, detailId, onNavigate }: Props)
   const [summary, setSummary] = useState({ in_progress_count: 0 })
   const { fetchCustomers, fetchProducts, fetchSuppliers, fetchQuotations, getCustomer, getProduct, getSupplier, getQuotation } =
     useSampleFormOptions()
-  const { page, pageSize, total, setTotal, setPage, changePage, pagination } = useTablePagination()
+  const { page, pageSize, total, setTotal, setPage, setPageSize, changePage, pagination } =
+    useTablePagination(parsePageSizeParam(urlQuery.params), parsePageParam(urlQuery.params))
 
   const selectedRequest = useMemo(() => {
     if (detailId) return requests.find((item) => item.id === detailId) ?? null
@@ -92,8 +108,31 @@ export function SampleRequestsPage({ currentUser, detailId, onNavigate }: Props)
   }, [detailId, requests, selectedRequestId])
 
   useEffect(() => {
+    setProgressForm(initialSampleProgressForm())
+    setFeeForm(initialSampleFeeForm())
+    setRecordForm(initialSampleRecordForm())
+    setPaymentReviewerId('')
+  }, [detailId])
+
+  useEffect(() => {
     void loadRequests()
   }, [])
+
+  useEffect(() => {
+    if (appliedUrlSearchRef.current === urlQuery.search) return
+    appliedUrlSearchRef.current = urlQuery.search
+    const filters = requestFiltersFromParams(urlQuery.params)
+    const nextPage = parsePageParam(urlQuery.params)
+    const nextPageSize = parsePageSizeParam(urlQuery.params)
+    setSearch(filters.q)
+    setStatusFilter(filters.status)
+    setCustomerFilter(filters.customer)
+    setDateFromFilter(filters.dateFrom)
+    setDateToFilter(filters.dateTo)
+    setPage(nextPage)
+    setPageSize(nextPageSize)
+    void loadRequests(undefined, nextPage, nextPageSize, filters)
+  }, [urlQuery.search])
 
   useEffect(() => {
     if (detailId && requests.length > 0 && !requests.some((item) => item.id === detailId)) {
@@ -139,8 +178,9 @@ export function SampleRequestsPage({ currentUser, detailId, onNavigate }: Props)
       setTotal(result.total)
       setSummary(result.summary)
       if (result.items.length === 0 && resolvedPage > 1) {
-        const prevPage = resolvedPage - 1
+        const prevPage = Math.min(resolvedPage - 1, Math.max(1, Math.ceil(result.total / resolvedPageSize)))
         setPage(prevPage)
+        appliedUrlSearchRef.current = urlQuery.update({ page: prevPage === 1 ? null : prevPage })
         await loadRequests(preferredId, prevPage, resolvedPageSize, filtersOverride)
         return
       }
@@ -166,6 +206,9 @@ export function SampleRequestsPage({ currentUser, detailId, onNavigate }: Props)
     setDateFromFilter('')
     setDateToFilter('')
     setPage(1)
+    appliedUrlSearchRef.current = urlQuery.update({
+      q: null, status: null, customer_id: null, date_from: null, date_to: null, page: null,
+    })
     void loadRequests(undefined, 1, undefined, {
       q: '',
       status: '',
@@ -405,6 +448,10 @@ export function SampleRequestsPage({ currentUser, detailId, onNavigate }: Props)
                 onSubmit={(event) => {
                   event.preventDefault()
                   setPage(1)
+                  appliedUrlSearchRef.current = urlQuery.update({
+                    q: search.trim(), status: statusFilter, customer_id: customerFilter.trim(),
+                    date_from: dateFromFilter, date_to: dateToFilter, page: null,
+                  })
                   void loadRequests(undefined, 1)
                 }}
               >
@@ -432,10 +479,13 @@ export function SampleRequestsPage({ currentUser, detailId, onNavigate }: Props)
                 </label>
                 <label className="inline-filter-compact">
                   {t('sample.request.filter.customer')}
-                  <Input
+                  <RemoteSelect
+                    ariaLabel={t('sample.request.filter.customer')}
+                    fetchOptions={fetchCustomerSelectOptions}
+                    resolveOption={resolveCustomerSelectOption}
                     value={customerFilter}
                     placeholder={t('sample.request.filter.customerPlaceholder')}
-                    onChange={(event) => setCustomerFilter(event.target.value)}
+                    onChange={setCustomerFilter}
                   />
                 </label>
                 <label className="inline-filter-compact">
@@ -470,7 +520,13 @@ export function SampleRequestsPage({ currentUser, detailId, onNavigate }: Props)
               </form>
             }
           >
+            <ListRefreshError
+              error={loadError}
+              hasData={requests.length > 0}
+              onRetry={() => void loadRequests()}
+            />
             <Table<SampleRequest>
+              scroll={{ x: 1100 }}
               locale={{
                 emptyText: (
                   <ListEmptyState
@@ -548,6 +604,10 @@ export function SampleRequestsPage({ currentUser, detailId, onNavigate }: Props)
                 ...pagination,
                 onChange: (nextPage, nextPageSize) => {
                   const next = changePage(nextPage, nextPageSize)
+                  appliedUrlSearchRef.current = urlQuery.update({
+                    page: next.page === 1 ? null : next.page,
+                    page_size: next.pageSize === 50 ? null : next.pageSize,
+                  })
                   void loadRequests(undefined, next.page, next.pageSize)
                 },
               }}

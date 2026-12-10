@@ -17,7 +17,8 @@ export function PurchaseInquiryDetailTables({ inquiry, supplierSamples, referenc
         <strong>{t('purchase.inquiry.detail.linesTitle')}</strong>
         <span>{t('purchase.inquiry.detail.lineCount', { count: inquiry.lines.length })}</span>
       </div>
-      <table className="data-table compact-table">
+      <div className="table-scroll" tabIndex={0} role="region" aria-label={t('purchase.inquiry.detail.linesTitle')}>
+      <table className="data-table compact-table" style={{ minWidth: 640 }}>
         <thead>
           <tr>
             <th>{t('purchase.inquiry.field.product')}</th>
@@ -42,6 +43,7 @@ export function PurchaseInquiryDetailTables({ inquiry, supplierSamples, referenc
           ))}
         </tbody>
       </table>
+      </div>
 
       <div className="accessory-heading">
         <strong>{t('purchase.inquiry.detail.quotationCompareTitle')}</strong>
@@ -49,7 +51,8 @@ export function PurchaseInquiryDetailTables({ inquiry, supplierSamples, referenc
           {t('purchase.inquiry.detail.quotationCount', { count: inquiry.quotations.length })}
         </span>
       </div>
-      <table className="data-table compact-table">
+      <div className="table-scroll" tabIndex={0} role="region" aria-label={t('purchase.inquiry.detail.quotationCompareTitle')}>
+      <table className="data-table compact-table" style={{ minWidth: 1000 }}>
         <thead>
           <tr>
             <th>{t('purchase.inquiry.field.supplier')}</th>
@@ -96,12 +99,14 @@ export function PurchaseInquiryDetailTables({ inquiry, supplierSamples, referenc
           ) : null}
         </tbody>
       </table>
+      </div>
 
       <div className="accessory-heading">
         <strong>{t('purchase.inquiry.detail.samplesTitle')}</strong>
         <span>{t('purchase.inquiry.detail.sampleCount', { count: supplierSamples.length })}</span>
       </div>
-      <table className="data-table compact-table">
+      <div className="table-scroll" tabIndex={0} role="region" aria-label={t('purchase.inquiry.detail.samplesTitle')}>
+      <table className="data-table compact-table" style={{ minWidth: 900 }}>
         <thead>
           <tr>
             <th>{t('purchase.inquiry.field.sampleCode')}</th>
@@ -137,12 +142,14 @@ export function PurchaseInquiryDetailTables({ inquiry, supplierSamples, referenc
           ) : null}
         </tbody>
       </table>
+      </div>
 
       <div className="accessory-heading">
         <strong>{t('purchase.inquiry.detail.referencesTitle')}</strong>
         <span>{t('purchase.inquiry.detail.referenceCount', { count: references.length })}</span>
       </div>
-      <table className="data-table compact-table">
+      <div className="table-scroll" tabIndex={0} role="region" aria-label={t('purchase.inquiry.detail.referencesTitle')}>
+      <table className="data-table compact-table" style={{ minWidth: 800 }}>
         <thead>
           <tr>
             <th>{t('purchase.inquiry.field.inquiryNo')}</th>
@@ -174,6 +181,7 @@ export function PurchaseInquiryDetailTables({ inquiry, supplierSamples, referenc
           ) : null}
         </tbody>
       </table>
+      </div>
     </>
   )
 }

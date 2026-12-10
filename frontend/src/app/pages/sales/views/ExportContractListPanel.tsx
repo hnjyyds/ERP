@@ -113,6 +113,7 @@ export function ExportContractListPanel({
         onRetry={() => void model.loadContracts()}
       />
       <Table<ExportContract>
+        scroll={{ x: 1100 }}
         locale={{
           emptyText: (
             <ListEmptyState

@@ -431,7 +431,7 @@ export function ProductsPage({ detailId, onNavigate }: ProductsPageProps) {
 
   function openProductDetail(product: Product) {
     model.setSelectedProductId(product.id)
-    onNavigate(productDetailPath(product.id))
+    onNavigate(`${productDetailPath(product.id)}${window.location.search}`)
   }
 
   return (
@@ -483,7 +483,7 @@ export function ProductsPage({ detailId, onNavigate }: ProductsPageProps) {
             product={model.selectedProduct}
             transactions={model.transactions}
             onAddAccessory={openCreateAccessory}
-            onBack={() => onNavigate(productPath)}
+            onBack={() => onNavigate(`${productPath}${window.location.search}`)}
             onDeactivate={confirmDeactivateProduct}
             onDeleteAccessory={confirmDeleteAccessory}
             onEdit={openEditProduct}

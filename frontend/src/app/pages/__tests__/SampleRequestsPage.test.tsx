@@ -1,5 +1,5 @@
 import { describe, it, expect, vi, beforeEach } from 'vitest'
-import { render, screen, waitFor, within } from '@testing-library/react'
+import { act, fireEvent, render, screen, waitFor, within } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
 import * as api from '@/api'
 import type { SampleRequest } from '@/api'
@@ -58,14 +58,47 @@ describe('SampleRequestsPage', () => {
 
   beforeEach(() => {
     vi.clearAllMocks()
+    window.history.replaceState({}, '', sampleRequestPath)
     vi.spyOn(api, 'listCustomers').mockResolvedValue({ items: [], total: 0 } as never)
     vi.spyOn(api, 'listProducts').mockResolvedValue({ items: [], total: 0 } as never)
     vi.spyOn(api, 'listSuppliers').mockResolvedValue({ items: [], total: 0 } as never)
+    vi.spyOn(api, 'listPurchaseContracts').mockResolvedValue({ items: [], total: 0 } as never)
     vi.spyOn(api, 'listExportQuotations').mockResolvedValue({
       items: [],
       total: 0,
       summary: { submitted_count: 0, approved_count: 0, total_amount: '0', currency: null },
     } as never)
+  })
+
+  it('退出详情后重开不保留进度、费用和转样品草稿', async () => {
+    vi.spyOn(api, 'listSampleRequests').mockResolvedValue(listResult([request]))
+    const props = { currentUser, onNavigate }
+    const { rerender } = render(<SampleRequestsPage {...props} detailId="sr-1" />)
+    await screen.findByText('SR-001')
+    for (const name of ['进度说明', '打样费用备注', '样品说明']) {
+      fireEvent.change(screen.getByLabelText(name), { target: { value: `未提交${name}` } })
+    }
+    rerender(<SampleRequestsPage {...props} detailId={null} />)
+    rerender(<SampleRequestsPage {...props} detailId="sr-1" />)
+    for (const name of ['进度说明', '打样费用备注', '样品说明']) {
+      expect(screen.getByLabelText(name)).toHaveValue('')
+    }
+  })
+
+  it('刷新和浏览器历史恢复筛选、日期与页容量', async () => {
+    window.history.replaceState({}, '', '/sample/requests?q=SR&status=completed&customer_id=c-1&date_from=2026-08-01&date_to=2026-08-31&page=2&page_size=20')
+    const list = vi.spyOn(api, 'listSampleRequests').mockResolvedValue(listResult([request], 1000))
+    render(<SampleRequestsPage currentUser={currentUser} detailId={null} onNavigate={onNavigate} />)
+    await waitFor(() => expect(list).toHaveBeenLastCalledWith({
+      q: 'SR', status: 'completed', customer_id: 'c-1', date_from: '2026-08-01', date_to: '2026-08-31', limit: 20, offset: 20,
+    }))
+    act(() => {
+      window.history.pushState({}, '', '/sample/requests?q=NEXT&page=3&page_size=100')
+      window.dispatchEvent(new PopStateEvent('popstate'))
+    })
+    await waitFor(() => expect(list).toHaveBeenLastCalledWith({
+      q: 'NEXT', status: undefined, customer_id: undefined, date_from: undefined, date_to: undefined, limit: 100, offset: 200,
+    }))
   })
 
   it('renders without crashing', () => {
@@ -298,6 +331,9 @@ describe('SampleRequestsPage', () => {
   })
 
   it('载入打样单并转为样品登记', async () => {
+    vi.mocked(api.listPurchaseContracts).mockResolvedValue({
+      items: [{ id: 'pc-convert', code: 'PC-CONVERT', supplier_name: '供应商A' }], total: 1,
+    } as never)
     const completed = { ...request, status: 'completed' } as SampleRequest
     vi.spyOn(api, 'listSampleRequests').mockResolvedValue(listResult([completed]))
     const convertSpy = vi.spyOn(api, 'createSampleRecordFromRequest').mockResolvedValue({
@@ -311,12 +347,16 @@ describe('SampleRequestsPage', () => {
     const quantityInput = screen.getByLabelText('收样数量')
     await userEvent.clear(quantityInput)
     await userEvent.type(quantityInput, '5')
+    await userEvent.click(screen.getByRole('combobox', { name: '采购合同' }))
+    await userEvent.click(await screen.findByText('PC-CONVERT', { selector: '.remote-select-option-title' }))
+    expect(screen.getByLabelText('采购合同号')).toHaveValue('PC-CONVERT')
+    expect(screen.getByLabelText('采购合同号')).toHaveAttribute('readonly')
     await userEvent.click(screen.getByRole('button', { name: '转为样品登记' }))
 
     await waitFor(() => {
       expect(convertSpy).toHaveBeenCalledWith(
         'sr-1',
-        expect.objectContaining({ sample_type: 'confirm_sample', quantity: '5', unit: 'pcs' }),
+        expect.objectContaining({ sample_type: 'confirm_sample', quantity: '5', unit: 'pcs', purchase_contract_id: 'pc-convert', purchase_contract_no: 'PC-CONVERT' }),
       )
     })
     expect(await screen.findByText('已转为样品 SP-009')).toBeTruthy()

@@ -99,6 +99,32 @@ describe('SampleRecordsPage', () => {
     })
   })
 
+  it('详情切换对象或退出重进时清空图片与数量事件草稿，同一对象重渲染保留草稿', async () => {
+    vi.spyOn(api, 'listSampleRecords').mockResolvedValue({
+      items: [record, { ...record, id: 'rec-2', code: 'SP-002' }],
+      total: 2,
+    })
+    const { rerender } = render(<SampleRecordsPage detailId="rec-1" onNavigate={onNavigate} />)
+    await screen.findByText('SP-001')
+    fireEvent.change(screen.getByLabelText('图片说明'), { target: { value: 'A 的图片说明' } })
+    fireEvent.change(screen.getByLabelText('接收方'), { target: { value: 'A 的接收方' } })
+    rerender(<SampleRecordsPage detailId="rec-1" onNavigate={onNavigate} />)
+    expect(screen.getByLabelText('图片说明')).toHaveValue('A 的图片说明')
+    expect(screen.getByLabelText('接收方')).toHaveValue('A 的接收方')
+
+    rerender(<SampleRecordsPage detailId="rec-2" onNavigate={onNavigate} />)
+    await screen.findByText('SP-002')
+    expect(screen.getByLabelText('图片说明')).toHaveValue('')
+    expect(screen.getByLabelText('接收方')).toHaveValue('')
+
+    fireEvent.change(screen.getByLabelText('图片说明'), { target: { value: 'B 的图片说明' } })
+    fireEvent.change(screen.getByLabelText('接收方'), { target: { value: 'B 的接收方' } })
+    rerender(<SampleRecordsPage detailId={null} onNavigate={onNavigate} />)
+    rerender(<SampleRecordsPage detailId="rec-2" onNavigate={onNavigate} />)
+    expect(screen.getByLabelText('图片说明')).toHaveValue('')
+    expect(screen.getByLabelText('接收方')).toHaveValue('')
+  })
+
   it('按 URL 页码请求服务端分页，并用后端汇总渲染指标', async () => {
     window.history.replaceState({}, '', '/sample/records?page=2')
     const listSpy = vi.spyOn(api, 'listSampleRecords').mockResolvedValue({
@@ -145,6 +171,10 @@ describe('SampleRecordsPage', () => {
   })
 
   it('提交筛选按条件重新查询', async () => {
+    vi.spyOn(api, 'listCustomers').mockResolvedValue({ items: [{ id: 'c-9', code: 'C-009', cn_name: '筛选客户九' }], total: 1 } as never)
+    vi.spyOn(api, 'getCustomer').mockResolvedValue({ id: 'c-9', code: 'C-009', cn_name: '筛选客户九' } as never)
+    vi.spyOn(api, 'listPurchaseContracts').mockResolvedValue({ items: [{ id: 'pc-9', code: 'PC-009', supplier_name: '供应商九' }], total: 1 } as never)
+    vi.spyOn(api, 'getPurchaseContract').mockResolvedValue({ id: 'pc-9', code: 'PC-009', supplier_name: '供应商九' } as never)
     const listSpy = vi
       .spyOn(api, 'listSampleRecords')
       .mockResolvedValue({ items: [record], total: 1 })
@@ -153,8 +183,10 @@ describe('SampleRecordsPage', () => {
     await waitFor(() => expect(listSpy).toHaveBeenCalled())
 
     await userEvent.type(screen.getByLabelText('样品搜索'), 'SP-9')
-    await userEvent.type(screen.getByLabelText('样品客户筛选'), 'c-9')
-    await userEvent.type(screen.getByLabelText('采购合同筛选'), 'pc-9')
+    await userEvent.type(screen.getByRole('combobox', { name: '客户' }), 'C-009')
+    await userEvent.click(await screen.findByText('筛选客户九'))
+    await userEvent.type(screen.getByRole('combobox', { name: '采购合同' }), 'PC-009')
+    await userEvent.click(await screen.findByText('PC-009'))
     await userEvent.click(screen.getByRole('button', { name: '查询' }))
 
     await waitFor(() => {

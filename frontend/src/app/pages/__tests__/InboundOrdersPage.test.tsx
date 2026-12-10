@@ -449,7 +449,7 @@ describe('InboundOrdersPage', () => {
     await waitFor(() => expect(listInboundOrders).toHaveBeenCalledWith(expect.objectContaining({ offset: 0 })))
 
     const strip = screen.getByLabelText('货物入库概览')
-    const labels = ['入库单', '草稿', '待审批', '已审批', '可用库存', '待检库存']
+    const labels = ['入库单', '草稿', '待审批', '已审批', '可用库存（库存查询）', '待检库存（库存查询）']
     const readMetrics = () =>
       labels.map(
         (label) =>

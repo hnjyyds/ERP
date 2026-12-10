@@ -525,8 +525,10 @@ describe('ExportContractsPage', () => {
         expect.objectContaining({ limit: 50, offset: 0 }),
       )
     })
-    expect(screen.getByText('待审批: 3')).toBeInTheDocument()
-    expect(screen.getByText('已审批: 2')).toBeInTheDocument()
+    await waitFor(() => {
+      expect(screen.getByText('待审批: 3')).toBeInTheDocument()
+      expect(screen.getByText('已审批: 2')).toBeInTheDocument()
+    })
 
     await userEvent.click(await screen.findByTitle('2'))
 

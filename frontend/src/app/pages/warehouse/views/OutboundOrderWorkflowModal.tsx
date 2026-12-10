@@ -1,8 +1,10 @@
 import { Alert, Button, Input, Modal } from 'antd'
 import { CheckCircle2, PackagePlus, Send, Warehouse } from 'lucide-react'
+import { useCallback } from 'react'
 
 import { outboundOrderModeOptions } from '@/shared/formOptions'
-import { FormSelect, PanelTitle } from '@/shared/ui'
+import { FormSelect, PanelTitle, RemoteSelect } from '@/shared/ui'
+import { fetchLocationSelectOptions, fetchWarehouseSelectOptions } from '@/shared/entityOptions'
 import { ApprovalAssigneeSelect } from '@/app/components/ApprovalAssigneeSelect'
 import { t } from '@/app/appI18n'
 import type { CurrentUser, OutboundOrder, OutboundPlan } from '@/api'
@@ -23,6 +25,11 @@ export function OutboundOrderWorkflowModal({
   selectedOrder,
   currentUser,
 }: Props) {
+  const warehouseId = workflow.form.warehouse_id
+  const fetchLocations = useCallback(
+    (query: string) => warehouseId ? fetchLocationSelectOptions(query, warehouseId) : Promise.resolve([]),
+    [warehouseId],
+  )
   return (
     <Modal
       destroyOnHidden
@@ -97,52 +104,49 @@ export function OutboundOrderWorkflowModal({
           </div>
           <div className="form-pair two">
             <label htmlFor="outbound-order-warehouse-id">
-              {t('warehouse.outboundOrder.field.warehouseId')}
-              <Input
+              {t('warehouse.outboundOrder.field.warehouse')}
+              <RemoteSelect
                 id="outbound-order-warehouse-id"
+                ariaLabel={t('warehouse.outboundOrder.field.warehouse')}
+                fetchOptions={fetchWarehouseSelectOptions}
+                initialOption={workflow.form.warehouse_id ? {
+                  value: workflow.form.warehouse_id,
+                  label: workflow.form.warehouse_name || t('common.form.selectPlaceholder'),
+                } : undefined}
                 required
                 value={workflow.form.warehouse_id}
-                onChange={(event) =>
-                  workflow.setForm({ ...workflow.form, warehouse_id: event.target.value })
+                onChange={(id, option) =>
+                  workflow.setForm((current) => ({
+                    ...current,
+                    warehouse_id: id,
+                    warehouse_name: option?.label ?? '',
+                    location_id: id && id === current.warehouse_id ? current.location_id : '',
+                    location_name: id && id === current.warehouse_id ? current.location_name : '',
+                  }))
                 }
               />
             </label>
-            <label htmlFor="outbound-order-warehouse-name">
-              {t('warehouse.outboundOrder.field.warehouse')}
-              <Input
-                id="outbound-order-warehouse-name"
-                required
-                value={workflow.form.warehouse_name}
-                onChange={(event) =>
-                  workflow.setForm({ ...workflow.form, warehouse_name: event.target.value })
-                }
-              />
-            </label>
-          </div>
-          <div className="form-pair two">
             <label htmlFor="outbound-order-location-id">
-              {t('warehouse.outboundOrder.field.locationId')}
-              <Input
+              {t('warehouse.outboundOrder.field.location')}
+              <RemoteSelect
                 id="outbound-order-location-id"
+                ariaLabel={t('warehouse.outboundOrder.field.location')}
+                disabled={!warehouseId}
+                fetchOptions={fetchLocations}
+                initialOption={workflow.form.location_id ? {
+                  value: workflow.form.location_id,
+                  label: workflow.form.location_name || t('common.form.selectPlaceholder'),
+                  description: workflow.form.warehouse_name,
+                } : undefined}
                 required
                 value={workflow.form.location_id}
-                onChange={(event) =>
-                  workflow.setForm({ ...workflow.form, location_id: event.target.value })
-                }
-              />
-            </label>
-            <label htmlFor="outbound-order-location-name">
-              {t('warehouse.outboundOrder.field.location')}
-              <Input
-                id="outbound-order-location-name"
-                required
-                value={workflow.form.location_name}
-                onChange={(event) =>
-                  workflow.setForm({ ...workflow.form, location_name: event.target.value })
+                onChange={(id, option) =>
+                  workflow.setForm((current) => ({ ...current, location_id: id, location_name: option?.label ?? '' }))
                 }
               />
             </label>
           </div>
+          <p className="field-hint">{t('warehouse.common.locationSelectionHint')}</p>
           <label htmlFor="outbound-order-operator">
             {t('warehouse.outboundOrder.field.operator')}
             <Input
@@ -166,7 +170,7 @@ export function OutboundOrderWorkflowModal({
             />
           </label>
           <Button
-            disabled={!workflow.form.plan_id}
+            disabled={!workflow.form.plan_id || !workflow.locationReady}
             htmlType="submit"
             icon={<PackagePlus size={16} />}
             loading={workflow.generateSubmitting}

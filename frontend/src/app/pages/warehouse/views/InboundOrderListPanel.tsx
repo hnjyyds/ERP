@@ -3,7 +3,7 @@ import { Plus, Search } from 'lucide-react'
 
 import { inboundOrderModeOptions, inboundOrderStatusOptions } from '@/shared/formOptions'
 import { FormSelect, ListPageShell, RemoteSelect } from '@/shared/ui'
-import { ListEmptyState } from '@/shared/ui/ListEmptyState'
+import { ListEmptyState, ListRefreshError } from '@/shared/ui/ListEmptyState'
 import { formatDate } from '@/app/pages/appHelpers'
 import { t } from '@/app/appI18n'
 import type { InboundOrder } from '@/api'
@@ -106,7 +106,13 @@ export function InboundOrderListPanel({ model, onOpenModal }: Props) {
         </form>
       }
     >
+      <ListRefreshError
+        error={model.loadError}
+        hasData={model.orders.length > 0}
+        onRetry={() => void model.loadInboundOrders()}
+      />
       <Table<InboundOrder>
+        scroll={{ x: 1200 }}
         locale={{
           emptyText: (
             <ListEmptyState

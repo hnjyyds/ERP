@@ -144,6 +144,7 @@ export function ProductDetailView({
               )}
             </div>
             <dl className="detail-list">
+                <div><dt>{t('masterdata.product.field.code')}</dt><dd>{product.code}</dd></div>
               <div>
                 <dt>{t('masterdata.product.field.cnName')}</dt>
                 <dd>{product.cn_name}</dd>

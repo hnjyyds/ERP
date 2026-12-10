@@ -1,3 +1,4 @@
+import { fetchCustomerSelectOptions, fetchOutboundOrderSourceOptions, resolveCustomerSelectOption, resolveOutboundOrderSourceOption } from '@/shared/entityOptions'
 import { Button, Input, Table } from 'antd'
 import { Plus, Search } from 'lucide-react'
 
@@ -6,8 +7,8 @@ import {
   outboundOrderStatusOptions,
   outboundPlanTypeOptions,
 } from '@/shared/formOptions'
-import { FormSelect, ListPageShell } from '@/shared/ui'
-import { ListEmptyState } from '@/shared/ui/ListEmptyState'
+import { FormSelect, ListPageShell, RemoteSelect } from '@/shared/ui'
+import { ListEmptyState, ListRefreshError } from '@/shared/ui/ListEmptyState'
 import { formatDate, nullableText } from '@/app/pages/appHelpers'
 import { t } from '@/app/appI18n'
 import type { OutboundOrder } from '@/api'
@@ -94,18 +95,24 @@ export function OutboundOrderListPanel({ model, onOpenModal }: Props) {
           </label>
           <label>
             {t('warehouse.outboundOrder.list.customerFilter')}
-            <Input
+            <RemoteSelect
+              ariaLabel={t('warehouse.outboundOrder.list.customerFilter')}
+              fetchOptions={fetchCustomerSelectOptions}
+              resolveOption={resolveCustomerSelectOption}
               value={model.customerFilter}
               placeholder={t('warehouse.outboundOrder.list.customerFilterPlaceholder')}
-              onChange={(event) => model.setCustomerFilter(event.target.value)}
+              onChange={model.setCustomerFilter}
             />
           </label>
           <label>
             {t('warehouse.outboundOrder.list.sourceIdFilter')}
-            <Input
+            <RemoteSelect
+              ariaLabel={t('warehouse.outboundOrder.list.sourceIdFilter')}
+              fetchOptions={fetchOutboundOrderSourceOptions}
+              resolveOption={resolveOutboundOrderSourceOption}
               value={model.sourceIdFilter}
               placeholder={t('warehouse.outboundOrder.list.sourceIdFilterPlaceholder')}
-              onChange={(event) => model.setSourceIdFilter(event.target.value)}
+              onChange={model.setSourceIdFilter}
             />
           </label>
           <div className="filter-actions">
@@ -119,7 +126,13 @@ export function OutboundOrderListPanel({ model, onOpenModal }: Props) {
         </form>
       }
     >
+      <ListRefreshError
+        error={model.loadError}
+        hasData={model.orders.length > 0}
+        onRetry={() => void model.loadOutboundOrders()}
+      />
       <Table<OutboundOrder>
+        scroll={{ x: 1200 }}
         locale={{
           emptyText: (
             <ListEmptyState

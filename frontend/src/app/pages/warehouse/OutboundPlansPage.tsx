@@ -10,7 +10,7 @@ import {
   Send,
 } from 'lucide-react'
 import type { FormEvent, MouseEvent } from 'react'
-import { useEffect, useMemo, useRef, useState } from 'react'
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import {
   generateOutboundPlanFromShipment,
   listOutboundPlans,
@@ -24,10 +24,10 @@ import {
 } from '@/api'
 import { warehouseOutboundPlanPath, moduleDetailPath } from '@/app/routes'
 import { FormSelect, ListPageShell, Metric, PanelTitle, RemoteSelect } from '@/shared/ui'
-import { ListEmptyState } from '@/shared/ui/ListEmptyState'
-import { fetchLocationSelectOptions, fetchWarehouseSelectOptions } from '@/shared/entityOptions'
+import { ListEmptyState, ListRefreshError } from '@/shared/ui/ListEmptyState'
+import { fetchCustomerSelectOptions, fetchLocationSelectOptions, fetchOutboundPlanSourceOptions, fetchWarehouseSelectOptions, resolveCustomerSelectOption, resolveOutboundPlanSourceOption } from '@/shared/entityOptions'
 import { parsePageParam, useUrlQuery } from '@/shared/useUrlQuery'
-import { useTablePagination } from '@/shared/useTablePagination'
+import { parsePageSizeParam, useTablePagination } from '@/shared/useTablePagination'
 import { useFormModal } from '@/shared/useFormModal'
 import { showError } from '@/shared/errors'
 import {
@@ -193,8 +193,8 @@ export function OutboundPlansPage({ detailId, onNavigate }: RoutedDetailPageProp
   const [sourceFilter, setSourceFilter] = useState(() => urlQuery.params.get('source') ?? '')
   const [customerFilter, setCustomerFilter] = useState(() => urlQuery.params.get('customer') ?? '')
   const [sourceIdFilter, setSourceIdFilter] = useState(() => urlQuery.params.get('source_id') ?? '')
-  const { page, pageSize, total, setTotal, setPage, changePage, pagination } = useTablePagination(
-    undefined,
+  const { page, pageSize, total, setTotal, setPage, setPageSize, changePage, pagination } = useTablePagination(
+    parsePageSizeParam(urlQuery.params),
     parsePageParam(urlQuery.params),
   )
   const {
@@ -217,6 +217,16 @@ export function OutboundPlansPage({ detailId, onNavigate }: RoutedDetailPageProp
   const [loading, setLoading] = useState(false)
   const [loadError, setLoadError] = useState(false)
   const [message, setMessage] = useState('')
+  const scheduleLocationReady = Boolean(
+    scheduleForm.warehouse_id.trim() && scheduleForm.warehouse_name.trim() &&
+    scheduleForm.location_id.trim() && scheduleForm.location_name.trim(),
+  )
+  const fetchScheduleLocationOptions = useCallback(
+    (query: string) => scheduleForm.warehouse_id
+      ? fetchLocationSelectOptions(query, scheduleForm.warehouse_id)
+      : Promise.resolve([]),
+    [scheduleForm.warehouse_id],
+  )
 
   const selectedPlan = useMemo(() => {
     if (detailId) return plans.find((item) => item.id === detailId) ?? null
@@ -245,8 +255,10 @@ export function OutboundPlansPage({ detailId, onNavigate }: RoutedDetailPageProp
     setCustomerFilter(nextFilters.customer)
     setSourceIdFilter(nextFilters.sourceId)
     const nextPage = parsePageParam(urlQuery.params)
+    const nextPageSize = parsePageSizeParam(urlQuery.params)
     setPage(nextPage)
-    void loadOutboundPlans(undefined, undefined, nextPage, pageSize, nextFilters)
+    setPageSize(nextPageSize)
+    void loadOutboundPlans(undefined, undefined, nextPage, nextPageSize, nextFilters)
   }, [urlQuery.search])
 
   useEffect(() => {
@@ -476,7 +488,7 @@ export function OutboundPlansPage({ detailId, onNavigate }: RoutedDetailPageProp
 
   async function scheduleSelectedOutboundPlan(event: FormEvent<HTMLFormElement>) {
     event.preventDefault()
-    if (!selectedPlan) return
+    if (!selectedPlan || !scheduleLocationReady) return
     setMessage('')
     await runScheduleSubmit(
       async () => {
@@ -613,18 +625,24 @@ export function OutboundPlansPage({ detailId, onNavigate }: RoutedDetailPageProp
                 </label>
                 <label>
                   {t('warehouse.outboundPlan.list.customerFilter')}
-                  <Input
+                  <RemoteSelect
+                    ariaLabel={t('warehouse.outboundPlan.list.customerFilter')}
+                    fetchOptions={fetchCustomerSelectOptions}
+                    resolveOption={resolveCustomerSelectOption}
                     value={customerFilter}
                     placeholder={t('warehouse.outboundPlan.list.customerFilterPlaceholder')}
-                    onChange={(event) => setCustomerFilter(event.target.value)}
+                    onChange={setCustomerFilter}
                   />
                 </label>
                 <label>
                   {t('warehouse.outboundPlan.list.sourceIdFilter')}
-                  <Input
+                  <RemoteSelect
+                    ariaLabel={t('warehouse.outboundPlan.list.sourceIdFilter')}
+                    fetchOptions={fetchOutboundPlanSourceOptions}
+                    resolveOption={resolveOutboundPlanSourceOption}
                     value={sourceIdFilter}
                     placeholder={t('warehouse.outboundPlan.list.sourceIdFilterPlaceholder')}
-                    onChange={(event) => setSourceIdFilter(event.target.value)}
+                    onChange={setSourceIdFilter}
                   />
                 </label>
                 <div className="filter-actions">
@@ -643,7 +661,13 @@ export function OutboundPlansPage({ detailId, onNavigate }: RoutedDetailPageProp
               </form>}
             >
 
+            <ListRefreshError
+              error={loadError}
+              hasData={plans.length > 0}
+              onRetry={() => void loadOutboundPlans()}
+            />
             <Table<OutboundPlan>
+              scroll={{ x: 1100 }}
               locale={{
                 emptyText: (
                   <ListEmptyState
@@ -724,6 +748,7 @@ export function OutboundPlansPage({ detailId, onNavigate }: RoutedDetailPageProp
                   const next = changePage(nextPage, nextPageSize)
                   appliedUrlSearchRef.current = urlQuery.update({
                     page: next.page === 1 ? null : next.page,
+                    page_size: next.pageSize === 50 ? null : next.pageSize,
                   })
                   void loadOutboundPlans(undefined, undefined, next.page, next.pageSize)
                 },
@@ -850,11 +875,13 @@ export function OutboundPlansPage({ detailId, onNavigate }: RoutedDetailPageProp
                     required
                     value={scheduleForm.warehouse_id}
                     onChange={(warehouseId, option) =>
-                      setScheduleForm({
-                        ...scheduleForm,
+                      setScheduleForm((current) => ({
+                        ...current,
                         warehouse_id: warehouseId,
                         warehouse_name: option?.label ?? '',
-                      })
+                        location_id: warehouseId && warehouseId === current.warehouse_id ? current.location_id : '',
+                        location_name: warehouseId && warehouseId === current.warehouse_id ? current.location_name : '',
+                      }))
                     }
                   />
                 </label>
@@ -864,7 +891,8 @@ export function OutboundPlansPage({ detailId, onNavigate }: RoutedDetailPageProp
                     id="outbound-location-id"
                     allowClear
                     ariaLabel={t('warehouse.outboundPlan.field.location')}
-                    fetchOptions={fetchLocationSelectOptions}
+                    fetchOptions={fetchScheduleLocationOptions}
+                    disabled={!scheduleForm.warehouse_id}
                     initialOption={
                       scheduleForm.location_id
                         ? {
@@ -887,6 +915,7 @@ export function OutboundPlansPage({ detailId, onNavigate }: RoutedDetailPageProp
                   />
                 </label>
               </div>
+              <p className="field-hint">{t('warehouse.common.locationSelectionHint')}</p>
               <label htmlFor="outbound-operator-name">
                 {t('warehouse.outboundPlan.field.operator')}
                 <Input
@@ -899,7 +928,7 @@ export function OutboundPlansPage({ detailId, onNavigate }: RoutedDetailPageProp
                 />
               </label>
               <Button
-                disabled={!selectedPlan}
+                disabled={!selectedPlan || !scheduleLocationReady}
                 htmlType="submit"
                 icon={<Save size={16} />}
                 loading={scheduling}

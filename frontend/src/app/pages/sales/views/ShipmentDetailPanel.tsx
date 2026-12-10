@@ -102,6 +102,7 @@ export function ShipmentDetailPanel({ currentUser, shipment, reminders, workflow
                 value={formatPercent(shipment.finance_overview.profit_rate)}
               />
             </div>
+            <p className="field-hint">{t('sales.shipment.detail.profitScopeHint')}</p>
           </div>
 
           <div className="delivery-action-row">

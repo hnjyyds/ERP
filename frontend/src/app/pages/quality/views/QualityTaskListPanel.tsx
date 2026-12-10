@@ -11,7 +11,7 @@ import {
 
 import type { QualityInspection, QualityInspectionStatus } from '@/api'
 import { FormSelect, ListPageShell } from '@/shared/ui'
-import { ListEmptyState } from '@/shared/ui/ListEmptyState'
+import { ListEmptyState, ListRefreshError } from '@/shared/ui/ListEmptyState'
 import { t } from '@/app/appI18n'
 
 import {
@@ -75,7 +75,13 @@ export function QualityTaskListPanel({ model, workflow, onOpenDetail }: Props) {
         </label>
       </form>
 
+      <ListRefreshError
+        error={model.loadError}
+        hasData={model.tasks.length > 0}
+        onRetry={() => void model.loadTasks()}
+      />
       <Table<QualityInspection>
+        scroll={{ x: 1180 }}
         locale={{
           emptyText: (
             <ListEmptyState
@@ -123,7 +129,7 @@ export function QualityTaskListPanel({ model, workflow, onOpenDetail }: Props) {
           {
             title: t('quality.task.table.operation'),
             key: 'actions',
-            width: 420,
+            width: 200,
             render: (_: unknown, task) => (
               <div className="table-actions">
                 <Button

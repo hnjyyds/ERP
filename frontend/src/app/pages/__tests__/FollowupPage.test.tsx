@@ -1,5 +1,5 @@
 import { describe, it, expect, vi, beforeEach } from 'vitest'
-import { render, screen, waitFor } from '@testing-library/react'
+import { render, screen, waitFor, within } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
 import * as api from '@/api'
 import type { FollowProcessTemplate, PurchaseFollowPlan } from '@/api'
@@ -114,6 +114,8 @@ describe('FollowupPage', () => {
     ]) {
       expect(await screen.findByText(label)).toBeInTheDocument()
     }
+    expect(document.querySelector('.detail-list')).toHaveTextContent('PC-001')
+    expect(document.querySelector('.detail-list')).not.toHaveTextContent('purchase-contract-1')
   })
 
   it('可以在默认模板的是否选项间切换', async () => {
@@ -370,7 +372,7 @@ describe('FollowupPage', () => {
     render(<FollowupPage detailId={null} onNavigate={onNavigate} />)
 
     await user.click(screen.getByRole('button', { name: '配置/生成' }))
-    const contractSelects = screen.getAllByRole('combobox', { name: '采购合同' })
+    const contractSelects = within(screen.getByRole('dialog')).getAllByRole('combobox', { name: '采购合同' })
     await user.click(contractSelects[0])
     const contractOption = (await screen.findAllByText('PC-009')).find((element) =>
       element.classList.contains('remote-select-option-title'),
@@ -385,7 +387,10 @@ describe('FollowupPage', () => {
         as_of: expect.stringMatching(/^\d{4}-\d{2}-\d{2}$/),
       })
     })
-    expect(screen.getByPlaceholderText('输入采购合同号')).toHaveValue('pc-9')
+    await waitFor(() => {
+      const filter = screen.getAllByRole('combobox', { name: '采购合同' }).find((node) => !node.closest('[role=dialog]'))
+      expect(filter?.closest('.ant-select')).toHaveTextContent('PC-009')
+    })
     expect(await screen.findByText('已生成跟单计划 PC-009')).toBeInTheDocument()
   })
 

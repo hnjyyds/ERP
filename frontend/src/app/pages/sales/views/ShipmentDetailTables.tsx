@@ -36,6 +36,7 @@ export function ShipmentDetailTables({ shipment, reminders }: Props) {
   return (
     <>
       <Table<ShipmentReminder>
+        scroll={{ x: 640 }}
         className="compact-section"
         columns={[
           {
@@ -67,6 +68,7 @@ export function ShipmentDetailTables({ shipment, reminders }: Props) {
         </span>
       </div>
       <Table<ShipmentLine>
+        scroll={{ x: 1100 }}
         columns={[
           { title: t('sales.shipment.field.contractNo'), dataIndex: 'contract_no' },
           {
@@ -117,6 +119,7 @@ export function ShipmentDetailTables({ shipment, reminders }: Props) {
         </span>
       </div>
       <Table<ExportContractShipmentStatus & { contract_id: string; contract_no: string }>
+        scroll={{ x: 1100 }}
         columns={[
           { title: t('sales.shipment.field.contractNo'), dataIndex: 'contract_no' },
           {
@@ -157,6 +160,7 @@ export function ShipmentDetailTables({ shipment, reminders }: Props) {
         </span>
       </div>
       <Table<ExportContractPurchaseStatus & { contract_id: string; contract_no: string }>
+        scroll={{ x: 1000 }}
         columns={[
           { title: t('sales.shipment.field.contractNo'), dataIndex: 'contract_no' },
           {
@@ -191,6 +195,7 @@ export function ShipmentDetailTables({ shipment, reminders }: Props) {
         <span>{t('sales.shipment.detail.recordCount', { count: reminders.length })}</span>
       </div>
       <Table<ShipmentReminder>
+        scroll={{ x: 640 }}
         columns={[
           {
             title: t('sales.shipment.field.reminderDate'),
