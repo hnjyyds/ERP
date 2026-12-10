@@ -633,6 +633,7 @@ export function ReceiptsView({ model, shell }: Props) {
                   <section className="finance-allocation-history">
                     <strong>{t('finance.receipt.panel.allocationHistory')}</strong>
                     <Table<BankReceipt['allocations'][number]>
+                      scroll={{ x: 700 }}
                       columns={[
                         {
                           title: t('finance.receipt.table.type'),
@@ -708,6 +709,7 @@ export function ReceiptsView({ model, shell }: Props) {
               </strong>
             </div>
             <Table<ReceivableItem>
+              scroll={{ x: 1100 }}
               locale={{
                 emptyText: (
                   <ListEmptyState

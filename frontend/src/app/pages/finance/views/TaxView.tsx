@@ -9,7 +9,8 @@ import {
   ShieldCheck,
 } from 'lucide-react'
 import { type VerificationDocument, type VerificationUsageItem } from '@/api'
-import { FormSelect, PanelTitle } from '@/shared/ui'
+import { FormSelect, PanelTitle, RemoteSelect } from '@/shared/ui'
+import { fetchShipmentSelectOptions, fetchUserSelectOptions, resolveUserSelectOption } from '@/shared/entityOptions'
 import { ListEmptyState } from '@/shared/ui/ListEmptyState'
 import { t } from '@/app/appI18n'
 import {
@@ -161,9 +162,13 @@ export function TaxView({ model, shell }: Props) {
                 </label>
                 <label>
                   {t('finance.tax.field.ownerUserId')}
-                  <Input
+                  <RemoteSelect
+                    id="tax-owner-filter"
+                    ariaLabel={t('finance.tax.field.ownerUserId')}
+                    fetchOptions={fetchUserSelectOptions}
+                    resolveOption={resolveUserSelectOption}
                     value={verificationOwnerFilter}
-                    onChange={(event) => setVerificationOwnerFilter(event.target.value)}
+                    onChange={setVerificationOwnerFilter}
                   />
                 </label>
                 <label>
@@ -312,12 +317,17 @@ export function TaxView({ model, shell }: Props) {
               <div className="form-pair two">
                 <label>
                   {t('finance.tax.field.shipmentPlanId')}
-                  <Input
+                  <RemoteSelect
+                    id="verification-shipment"
+                    ariaLabel={t('finance.tax.field.shipmentPlanId')}
+                    fetchOptions={fetchShipmentSelectOptions}
                     value={verificationDocumentForm.shipment_plan_id}
-                    onChange={(event) =>
+                    onChange={(value, option) =>
                       setVerificationDocumentForm({
                         ...verificationDocumentForm,
-                        shipment_plan_id: event.target.value,
+                        shipment_plan_id: value,
+                        shipment_no: option?.label ?? '',
+                        customer_name: option?.description ?? '',
                       })
                     }
                   />
@@ -325,6 +335,7 @@ export function TaxView({ model, shell }: Props) {
                 <label>
                   {t('finance.tax.field.shipmentNo')}
                   <Input
+                    readOnly={Boolean(verificationDocumentForm.shipment_plan_id)}
                     value={verificationDocumentForm.shipment_no}
                     onChange={(event) =>
                       setVerificationDocumentForm({
@@ -338,12 +349,17 @@ export function TaxView({ model, shell }: Props) {
               <div className="form-pair two">
                 <label>
                   {t('finance.tax.field.ownerUserId')}
-                  <Input
+                  <RemoteSelect
+                    id="verification-owner"
+                    ariaLabel={t('finance.tax.field.ownerUserId')}
+                    fetchOptions={fetchUserSelectOptions}
+                    resolveOption={resolveUserSelectOption}
                     value={verificationDocumentForm.owner_user_id}
-                    onChange={(event) =>
+                    onChange={(value, option) =>
                       setVerificationDocumentForm({
                         ...verificationDocumentForm,
-                        owner_user_id: event.target.value,
+                        owner_user_id: value,
+                        owner_user_name: option?.label ?? '',
                       })
                     }
                   />
@@ -351,6 +367,7 @@ export function TaxView({ model, shell }: Props) {
                 <label>
                   {t('finance.tax.field.ownerUserName')}
                   <Input
+                    readOnly={Boolean(verificationDocumentForm.owner_user_id)}
                     value={verificationDocumentForm.owner_user_name}
                     onChange={(event) =>
                       setVerificationDocumentForm({

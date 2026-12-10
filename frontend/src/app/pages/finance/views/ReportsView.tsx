@@ -1,4 +1,4 @@
-import { Button, Descriptions, Input, Table } from 'antd'
+import { Button, Descriptions, Input, Table, Tag } from 'antd'
 import { Search, ChevronRight, FileSpreadsheet } from 'lucide-react'
 import {
   type ReceiptUsageDetailRow,
@@ -8,8 +8,12 @@ import {
   type CustomsReceiptCollectionRow,
   type TaxRefundCurrencyTotal,
 } from '@/api'
-import { FormSelect, ListEmptyState, PanelTitle } from '@/shared/ui'
+import { FormSelect, ListEmptyState, PanelTitle, RemoteSelect } from '@/shared/ui'
+import { fetchUserSelectOptions, resolveUserSelectOption } from '@/shared/entityOptions'
+import { ListRefreshError } from '@/shared/ui/ListEmptyState'
 import { allocationTypeLabel } from '@/app/pages/finance/forms/receiptForms'
+import { optionLabel } from '@/app/pages/finance/forms/labels'
+import { feeTypeOptions, paymentRequestStatusOptions, verificationDocumentStatusOptions, verificationReminderStatusOptions } from '@/shared/formOptions'
 import { formatFinanceAmount, nullableText } from '@/app/pages/appHelpers'
 import { t, type TranslationKey } from '@/app/appI18n'
 import type { ReportsModel } from '@/app/pages/finance/hooks/useReportsModule'
@@ -22,7 +26,7 @@ type Props = {
 
 const drilldownQueryKeys: Record<string, string> = {
   'receipt-usage': 'q',
-  'goods-payment': 'payables_q',
+  'goods-payment': 'supplier_invoices_q',
   'fee-payment': 'fee_invoices_q',
   'customs-receipt-collection': 'usage_q',
 }
@@ -94,18 +98,57 @@ export function ReportsView({ model, shell }: Props) {
     taxRefundStatisticsReport,
   } = model
   const { moduleAlerts, moduleHeader } = shell
+  const currentReportRows = activeReport === 'receipt-usage' ? receiptUsageReport?.rows
+    : activeReport === 'bank-receipt-summary' ? bankReceiptSummaryReport?.currency_summaries
+      : activeReport === 'goods-payment' ? goodsPaymentReport?.rows
+        : activeReport === 'fee-payment' ? feePaymentReport?.rows
+          : activeReport === 'customs-receipt-collection' ? customsCollectionReport?.rows
+            : taxRefundStatisticsReport?.currency_totals
+
+  const drilldownSourceLabels: Record<string, string> = {
+    bank_receipt: t('finance.report.drilldown.bankReceipt'),
+    payment_request: t('finance.report.drilldown.paymentRequest'),
+    fee_payment_request: t('finance.report.drilldown.feePaymentRequest'),
+    verification_document: t('finance.report.drilldown.verificationDocument'),
+  }
+
+  function sourceHref(targetPath: string) {
+    if (!reportDrilldown) return targetPath
+    const { report_key: key, source_no: source } = reportDrilldown
+    const targetNo = key === 'goods-payment'
+      ? goodsPaymentReport?.rows.find((row) => row.request_no === source)?.supplier_invoice_no
+      : key === 'fee-payment'
+        ? feePaymentReport?.rows.find((row) => row.request_no === source)?.partner_fee_invoice_no
+        : source
+    return drilldownHref(key, targetPath, targetNo ?? '')
+  }
 
   function clearReportFilters() {
     setReportDateFrom('')
     setReportDateTo('')
     setReportCurrency('')
     setReportReceiptNo('')
+    setReportReceiptType('')
+    setReportSupplierName('')
+    setReportPartnerName('')
+    setReportFeeType('')
+    setReportSalesUserId('')
+    setReportOwnerUserId('')
+    setReportReminderStatus('')
+    setReportStatus('')
+    setReportIncludeRegistered(false)
     // 状态更新是异步的，显式传空筛选，避免清空后仍按旧条件查询。
     void loadFinanceReport(activeReport, {})
   }
 
   const reportFiltered = Boolean(
-    reportDateFrom || reportDateTo || reportCurrency || reportReceiptNo,
+    reportDateFrom || reportDateTo || (activeReport !== 'customs-receipt-collection' && reportCurrency) ||
+    (activeReport === 'receipt-usage' && reportReceiptNo) ||
+    (activeReport === 'bank-receipt-summary' && reportReceiptType) ||
+    (activeReport === 'goods-payment' && (reportSupplierName || reportStatus)) ||
+    (activeReport === 'fee-payment' && (reportPartnerName || reportFeeType || reportSalesUserId || reportStatus)) ||
+    (activeReport === 'customs-receipt-collection' && (reportOwnerUserId || reportReminderStatus || reportIncludeRegistered)) ||
+    (activeReport === 'tax-refund-statistics' && reportStatus),
   )
 
   const reportTabs: { key: string; labelKey: TranslationKey }[] = [
@@ -128,7 +171,7 @@ export function ReportsView({ model, shell }: Props) {
           />
           <form
             aria-label={t('finance.report.filter.formAria')}
-            className="inline-filters single-line-filter-toolbar"
+            className="inline-filters finance-report-filters"
             onSubmit={(event) => {
               event.preventDefault()
               void loadFinanceReport(activeReport)
@@ -150,6 +193,7 @@ export function ReportsView({ model, shell }: Props) {
                 onChange={(event) => setReportDateTo(event.target.value)}
               />
             </label>
+            {activeReport !== 'customs-receipt-collection' ? (
             <label>
               {t('finance.report.filter.currency')}
               <Input
@@ -158,6 +202,7 @@ export function ReportsView({ model, shell }: Props) {
                 onChange={(event) => setReportCurrency(event.target.value)}
               />
             </label>
+            ) : null}
             {activeReport === 'receipt-usage' ? (
               <label>
                 {t('finance.report.filter.receiptNo')}
@@ -201,16 +246,24 @@ export function ReportsView({ model, shell }: Props) {
                 </label>
                 <label>
                   {t('finance.report.filter.feeType')}
-                  <Input
+                  <FormSelect
+                    aria-label={t('finance.report.filter.feeType')}
                     value={reportFeeType}
                     onChange={(event) => setReportFeeType(event.target.value)}
-                  />
+                  >
+                    <option value="">{t('finance.report.filter.all')}</option>
+                    {feeTypeOptions.map((item) => <option key={item.value} value={item.value}>{t(item.labelKey)}</option>)}
+                  </FormSelect>
                 </label>
                 <label>
                   {t('finance.report.filter.salesperson')}
-                  <Input
+                  <RemoteSelect
+                    id="fee-report-salesperson"
+                    ariaLabel={t('finance.report.filter.salesperson')}
+                    fetchOptions={fetchUserSelectOptions}
+                    resolveOption={resolveUserSelectOption}
                     value={reportSalesUserId}
-                    onChange={(event) => setReportSalesUserId(event.target.value)}
+                    onChange={setReportSalesUserId}
                   />
                 </label>
               </>
@@ -219,9 +272,13 @@ export function ReportsView({ model, shell }: Props) {
               <>
                 <label>
                   {t('finance.report.filter.salesperson')}
-                  <Input
+                  <RemoteSelect
+                    id="customs-report-salesperson"
+                    ariaLabel={t('finance.report.filter.salesperson')}
+                    fetchOptions={fetchUserSelectOptions}
+                    resolveOption={resolveUserSelectOption}
                     value={reportOwnerUserId}
-                    onChange={(event) => setReportOwnerUserId(event.target.value)}
+                    onChange={setReportOwnerUserId}
                   />
                 </label>
                 <label>
@@ -240,37 +297,45 @@ export function ReportsView({ model, shell }: Props) {
                     </option>
                   </FormSelect>
                 </label>
-                <label>
-                  {t('finance.report.filter.includeRegistered')}
+                <label className="checkbox-line finance-report-registered-filter">
                   <input
                     aria-label={t('finance.report.filter.includeRegistered')}
                     checked={reportIncludeRegistered}
                     type="checkbox"
                     onChange={(event) => setReportIncludeRegistered(event.target.checked)}
                   />
+                  <span>{t('finance.report.filter.includeRegistered')}</span>
                 </label>
               </>
             ) : null}
             {['goods-payment', 'fee-payment', 'tax-refund-statistics'].includes(activeReport) ? (
               <label>
                 {t('finance.field.status')}
-                <Input
+                <FormSelect
+                  aria-label={t('finance.field.status')}
                   value={reportStatus}
                   onChange={(event) => setReportStatus(event.target.value)}
-                />
+                >
+                  <option value="">{t('finance.report.filter.all')}</option>
+                  {(activeReport === 'tax-refund-statistics' ? verificationDocumentStatusOptions : paymentRequestStatusOptions).map((item) => (
+                    <option key={item.value} value={item.value}>{t(item.labelKey)}</option>
+                  ))}
+                </FormSelect>
               </label>
             ) : null}
-            <Button htmlType="submit" icon={<Search size={16} />} loading={loadingReport}>
-              {t('finance.report.action.search')}
-            </Button>
-            <Button
-              htmlType="button"
-              icon={<FileSpreadsheet size={16} />}
-              loading={exportingReport}
-              onClick={() => void exportFinanceReport(activeReport)}
-            >
-              {t('finance.report.action.exportCsv')}
-            </Button>
+            <div className="filter-actions">
+              <Button htmlType="submit" icon={<Search size={16} />} loading={loadingReport}>
+                {t('finance.report.action.search')}
+              </Button>
+              <Button
+                htmlType="button"
+                icon={<FileSpreadsheet size={16} />}
+                loading={exportingReport}
+                onClick={() => void exportFinanceReport(activeReport)}
+              >
+                {t('finance.report.action.exportCsv')}
+              </Button>
+            </div>
           </form>
         </div>
 
@@ -281,15 +346,28 @@ export function ReportsView({ model, shell }: Props) {
               aria-current={tab.key === activeReport ? 'page' : undefined}
               className={tab.key === activeReport ? 'finance-tab active' : 'finance-tab'}
               type="button"
-              onClick={() => setActiveReport(tab.key)}
+              onClick={() => {
+                // 付款审批状态与核销状态属于不同业务域，不能把旧状态带到新报表。
+                if (activeReport !== tab.key && (activeReport === 'tax-refund-statistics' || tab.key === 'tax-refund-statistics')) {
+                  setReportStatus('')
+                }
+                setActiveReport(tab.key)
+              }}
             >
               {t(tab.labelKey)}
             </button>
           ))}
         </nav>
 
+        <ListRefreshError
+          error={reportLoadError}
+          hasData={Boolean(currentReportRows?.length)}
+          onRetry={() => void loadFinanceReport(activeReport)}
+        />
+
         {activeReport === 'receipt-usage' ? (
           <Table<ReceiptUsageDetailRow>
+            scroll={{ x: 1100 }}
             columns={[
               { title: t('finance.report.table.receiptNo'), dataIndex: 'receipt_no' },
               { title: t('finance.report.table.receivedAt'), dataIndex: 'received_at' },
@@ -331,7 +409,8 @@ export function ReportsView({ model, shell }: Props) {
             locale={{
               emptyText: (
                 <ListEmptyState
-                  emptyTitle={t('common.empty.noDataTitle')}
+                  emptyTitle={t('finance.report.empty.scopeTitle')}
+                  emptyDescription={t('finance.report.empty.scopeDescription')}
                   error={reportLoadError}
                   filtered={reportFiltered}
                   onClearFilters={clearReportFilters}
@@ -349,6 +428,7 @@ export function ReportsView({ model, shell }: Props) {
 
         {activeReport === 'bank-receipt-summary' ? (
           <Table<BankReceiptCurrencySummary>
+            scroll={{ x: 650 }}
             columns={[
               { title: t('finance.field.currency'), dataIndex: 'currency' },
               { title: t('finance.report.table.receiptCount'), dataIndex: 'receipt_count' },
@@ -365,13 +445,21 @@ export function ReportsView({ model, shell }: Props) {
               {
                 title: t('finance.report.table.unallocated'),
                 dataIndex: 'unallocated_amount',
-                render: (value: string, record) => formatFinanceAmount(value, record.currency),
+                render: (value: string, record) => (
+                  <>
+                    {formatFinanceAmount(value, record.currency)}
+                    {Number(value) < 0 ? (
+                      <Tag color="red" style={{ marginLeft: 8 }}>{t('finance.receipt.tag.overAllocated')}</Tag>
+                    ) : null}
+                  </>
+                ),
               },
             ]}
             locale={{
               emptyText: (
                 <ListEmptyState
-                  emptyTitle={t('common.empty.noDataTitle')}
+                  emptyTitle={t('finance.report.empty.scopeTitle')}
+                  emptyDescription={t('finance.report.empty.scopeDescription')}
                   error={reportLoadError}
                   filtered={reportFiltered}
                   onClearFilters={clearReportFilters}
@@ -389,6 +477,7 @@ export function ReportsView({ model, shell }: Props) {
 
         {activeReport === 'goods-payment' ? (
           <Table<GoodsPaymentQueryRow>
+            scroll={{ x: 1200 }}
             columns={[
               { title: t('finance.report.table.paymentRequestNo'), dataIndex: 'request_no' },
               { title: t('finance.report.table.date'), dataIndex: 'request_date' },
@@ -425,7 +514,8 @@ export function ReportsView({ model, shell }: Props) {
             locale={{
               emptyText: (
                 <ListEmptyState
-                  emptyTitle={t('common.empty.noDataTitle')}
+                  emptyTitle={t('finance.report.empty.scopeTitle')}
+                  emptyDescription={t('finance.report.empty.scopeDescription')}
                   error={reportLoadError}
                   filtered={reportFiltered}
                   onClearFilters={clearReportFilters}
@@ -443,6 +533,7 @@ export function ReportsView({ model, shell }: Props) {
 
         {activeReport === 'fee-payment' ? (
           <Table<FeePaymentQueryRow>
+            scroll={{ x: 1200 }}
             columns={[
               { title: t('finance.report.table.feeRequestNo'), dataIndex: 'request_no' },
               { title: t('finance.report.table.date'), dataIndex: 'request_date' },
@@ -479,7 +570,8 @@ export function ReportsView({ model, shell }: Props) {
             locale={{
               emptyText: (
                 <ListEmptyState
-                  emptyTitle={t('common.empty.noDataTitle')}
+                  emptyTitle={t('finance.report.empty.scopeTitle')}
+                  emptyDescription={t('finance.report.empty.scopeDescription')}
                   error={reportLoadError}
                   filtered={reportFiltered}
                   onClearFilters={clearReportFilters}
@@ -497,6 +589,7 @@ export function ReportsView({ model, shell }: Props) {
 
         {activeReport === 'customs-receipt-collection' ? (
           <Table<CustomsReceiptCollectionRow>
+            scroll={{ x: 1200 }}
             columns={[
               { title: t('finance.report.table.documentNo'), dataIndex: 'document_no' },
               { title: t('finance.report.table.issuedAt'), dataIndex: 'received_at' },
@@ -516,7 +609,11 @@ export function ReportsView({ model, shell }: Props) {
                 render: nullableText,
               },
               { title: t('finance.report.table.reminderDate'), dataIndex: 'reminder_date' },
-              { title: t('finance.report.table.reminderStatus'), dataIndex: 'reminder_status' },
+              {
+                title: t('finance.report.table.reminderStatus'),
+                dataIndex: 'reminder_status',
+                render: (value: string) => optionLabel(verificationReminderStatusOptions, value),
+              },
               {
                 title: t('finance.report.table.refundableAmount'),
                 dataIndex: 'refundable_amount',
@@ -539,7 +636,8 @@ export function ReportsView({ model, shell }: Props) {
             locale={{
               emptyText: (
                 <ListEmptyState
-                  emptyTitle={t('common.empty.noDataTitle')}
+                  emptyTitle={t('finance.report.empty.scopeTitle')}
+                  emptyDescription={t('finance.report.empty.scopeDescription')}
                   error={reportLoadError}
                   filtered={reportFiltered}
                   onClearFilters={clearReportFilters}
@@ -557,6 +655,7 @@ export function ReportsView({ model, shell }: Props) {
 
         {activeReport === 'tax-refund-statistics' ? (
           <Table<TaxRefundCurrencyTotal>
+            scroll={{ x: 700 }}
             columns={[
               { title: t('finance.field.currency'), dataIndex: 'currency' },
               { title: t('finance.report.table.documentCount'), dataIndex: 'document_count' },
@@ -579,7 +678,8 @@ export function ReportsView({ model, shell }: Props) {
             locale={{
               emptyText: (
                 <ListEmptyState
-                  emptyTitle={t('common.empty.noDataTitle')}
+                  emptyTitle={t('finance.report.empty.scopeTitle')}
+                  emptyDescription={t('finance.report.empty.scopeDescription')}
                   error={reportLoadError}
                   filtered={reportFiltered}
                   onClearFilters={clearReportFilters}
@@ -606,7 +706,7 @@ export function ReportsView({ model, shell }: Props) {
                 {reportDrilldown.source_no}
               </Descriptions.Item>
               <Descriptions.Item label={t('finance.report.drilldown.sourceType')}>
-                {reportDrilldown.source_type}
+                {drilldownSourceLabels[reportDrilldown.source_type] ?? reportDrilldown.source_type}
               </Descriptions.Item>
               <Descriptions.Item label={t('finance.report.drilldown.entry')}>
                 {reportDrilldown.items.length > 0
@@ -615,7 +715,7 @@ export function ReportsView({ model, shell }: Props) {
                         <a
                           key={`${item.label}-${index}`}
                           className="inline-link"
-                          href={drilldownHref(reportDrilldown.report_key, item.target_path, reportDrilldown.source_no)}
+                          href={sourceHref(item.target_path)}
                         >
                           {item.label}：{item.value ?? reportDrilldown.source_no}
                         </a>

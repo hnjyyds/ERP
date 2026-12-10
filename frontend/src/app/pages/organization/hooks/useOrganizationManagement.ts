@@ -117,7 +117,6 @@ export function useOrganizationManagement({ currentUser }: Params) {
 
   const activeUsers = users.filter((user) => user.is_active)
   const inactiveUsers = users.filter((user) => !user.is_active)
-  const selectedUser = users.find((user) => user.id === selectedUserId) ?? users[0] ?? null
   const selectedRole = roles.find((role) => role.id === selectedRoleId) ?? roles[0] ?? null
   const selectedDepartment =
     departments.find((department) => department.id === selectedDepartmentId) ?? departments[0] ?? null
@@ -130,6 +129,7 @@ export function useOrganizationManagement({ currentUser }: Params) {
       .toLowerCase()
       .includes(keyword)
   })
+  const selectedUser = filteredUsers.find((user) => user.id === selectedUserId) ?? filteredUsers[0] ?? null
 
   async function loadOrganization(nextSelectedId?: string, nextRoleId?: string, nextDepartmentId?: string) {
     setLoading(true)

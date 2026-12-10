@@ -178,6 +178,7 @@ export function SettlementView({ model, shell }: Props) {
               </span>
             </div>
             <Table<FinancialSettlement>
+              scroll={{ x: 1400 }}
               locale={{
                 emptyText: (
                   <ListEmptyState
@@ -223,6 +224,11 @@ export function SettlementView({ model, shell }: Props) {
                 {
                   title: t('finance.settlement.table.miscFee'),
                   dataIndex: 'misc_fee_amount',
+                  render: (value: string, record) => formatFinanceAmount(value, record.currency),
+                },
+                {
+                  title: t('finance.settlement.table.partnerFee'),
+                  dataIndex: 'partner_fee_amount',
                   render: (value: string, record) => formatFinanceAmount(value, record.currency),
                 },
                 {
@@ -555,6 +561,7 @@ export function SettlementView({ model, shell }: Props) {
               <span>{t('finance.settlement.metric.profitHint')}</span>
             </div>
             <Table<FinancialSettlement>
+              scroll={{ x: 1000 }}
               locale={{
                 emptyText: (
                   <ListEmptyState
@@ -615,6 +622,7 @@ export function SettlementView({ model, shell }: Props) {
               expandable={{
                 expandedRowRender: (record) => (
                   <Table<ProfitCostItem>
+                    scroll={{ x: 900 }}
                     columns={[
                       {
                         title: t('finance.settlement.table.costType'),

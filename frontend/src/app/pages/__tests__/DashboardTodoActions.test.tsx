@@ -132,6 +132,20 @@ describe('DashboardTodosPage actions', () => {
     expect(screen.queryByRole('button', { name: 'dashboard.cancelTodo' })).not.toBeInTheDocument()
   })
 
+  it('keeps an assignee fetch failure visible and retries without submitting a reassignment', async () => {
+    vi.mocked(listAssignableUsers).mockRejectedValueOnce(new TypeError('Failed to fetch'))
+    renderPage([manualTodo({ assignment_type: 'assigned' })])
+    await userEvent.click(screen.getByRole('button', { name: 'dashboard.reassignTodo' }))
+    const label = await screen.findByText('dashboard.reassignTarget')
+    const dialog = label.closest('[role="dialog"]') as HTMLElement
+    await within(dialog).findByText('dashboard.assigneesLoadFailed')
+    expect(within(dialog).getByRole('combobox')).toBeDisabled()
+    await userEvent.click(within(dialog).getByRole('button', { name: 'common.empty.retry' }))
+    await userEvent.click(within(dialog).getByRole('combobox'))
+    await screen.findByText('李四 · 采购部')
+    expect(updateTodoTask).not.toHaveBeenCalled()
+  })
+
   it('lets the creator reassign but not complete a todo owned by someone else', async () => {
     const user = userEvent.setup()
     renderPage([

@@ -45,6 +45,7 @@ export function FinanceOverviewView({ model, shell }: Props) {
               />
             </div>
             <Table<FinanceShipmentProfit>
+              scroll={{ x: 1200 }}
               columns={[
                 {
                   title: t('finance.overview.table.code'),
@@ -55,6 +56,7 @@ export function FinanceOverviewView({ model, shell }: Props) {
                 {
                   title: t('finance.field.status'),
                   dataIndex: 'approval_status',
+                  width: 90,
                   render: shipmentStatusLabel,
                 },
                 {

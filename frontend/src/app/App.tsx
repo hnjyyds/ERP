@@ -1,4 +1,4 @@
-import React, { Suspense, useEffect, useMemo, useRef, useState } from 'react'
+import React, { Suspense, useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react'
 import { ConfigProvider, Empty, Skeleton } from 'antd'
 import { Inbox } from 'lucide-react'
 import dayjs from 'dayjs'
@@ -63,8 +63,15 @@ export default function App() {
   const [activePath, setActivePath] = useState<string>(
     () => window.location.pathname || dashboardPath,
   )
+  const scrollResetPathRef = useRef<string | null>(null)
+  useLayoutEffect(() => {
+    const requestedPath = scrollResetPathRef.current
+    scrollResetPathRef.current = null
+    if (requestedPath === activePath) window.scrollTo({ top: 0, left: 0, behavior: 'instant' })
+  }, [activePath])
   const [booting, setBooting] = useState(true)
   const [loadingDashboard, setLoadingDashboard] = useState(false)
+  const [dashboardLoadError, setDashboardLoadError] = useState(false)
   const [error, setError] = useState('')
   const [i18nConfig, setI18nConfig] = useState<I18nConfig>(fallbackI18nConfig)
   const [appSettings, setAppSettings] = useState<AppSettings>(() => {
@@ -100,6 +107,7 @@ export default function App() {
     const nextUrl = `${nextPath}${target.search}`
     const currentUrl = `${window.location.pathname}${window.location.search}`
     if (nextUrl === currentUrl) return
+    if (nextPath !== window.location.pathname) scrollResetPathRef.current = nextPath
     window.history.pushState({}, '', nextUrl)
     setActivePath(nextPath)
     notifyUrlQueryChange()
@@ -203,9 +211,11 @@ export default function App() {
 
   async function loadDashboard() {
     setLoadingDashboard(true)
+    setDashboardLoadError(false)
     try {
       setDashboard(await getDashboard())
     } catch (e) {
+      setDashboardLoadError(true)
       showError(e, t('app.message.loadFailed'))
     } finally {
       setLoadingDashboard(false)
@@ -309,6 +319,7 @@ export default function App() {
         session={session}
         dashboard={dashboard}
         loadingDashboard={loadingDashboard}
+        dashboardLoadError={dashboardLoadError}
         activeMenu={activeMenu}
         error={error}
         sidebarMenuGroups={sidebarMenuGroups}

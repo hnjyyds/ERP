@@ -121,6 +121,7 @@ export function ReimbursementsView({ model, shell }: Props) {
             </form>
           </div>
           <Table<Reimbursement>
+            scroll={{ x: 850 }}
             locale={{
               emptyText: (
                 <ListEmptyState

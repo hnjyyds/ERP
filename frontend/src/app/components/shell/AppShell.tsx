@@ -6,6 +6,8 @@ import { AppRouter } from '@/app/components/router/AppRouter'
 import { SettingsModal } from '@/app/components/settings/SettingsModal'
 import { AppSidebar } from '@/app/components/sidebar/AppSidebar'
 import { AppTopbar } from '@/app/components/topbar/AppTopbar'
+import { ListEmptyState, ListRefreshError } from '@/shared/ui/ListEmptyState'
+import { t } from '@/app/appI18n'
 import type { SidebarGroup } from '@/app/components/sidebar/sidebarNavigation'
 
 type Props = {
@@ -13,6 +15,7 @@ type Props = {
   session: AuthSession
   dashboard: Dashboard | null
   loadingDashboard: boolean
+  dashboardLoadError: boolean
   activeMenu: MenuItem | null
   error: string
   sidebarMenuGroups: SidebarGroup[]
@@ -28,6 +31,7 @@ export function AppShell({
   session,
   dashboard,
   loadingDashboard,
+  dashboardLoadError,
   activeMenu,
   error,
   sidebarMenuGroups,
@@ -37,6 +41,7 @@ export function AppShell({
   onOpenSettings,
   settings,
 }: Props) {
+  const isWorkspace = activePath === dashboardPath || activePath.startsWith('/workspace/')
   return (
     <>
       <main
@@ -60,16 +65,34 @@ export function AppShell({
             onRefreshDashboard={onRefreshDashboard}
             onOpenSettings={onOpenSettings}
           />
-          <AppRouter
-            activePath={activePath}
-            session={session}
-            dashboard={dashboard}
-            loadingDashboard={loadingDashboard}
-            activeMenu={activeMenu}
-            onNavigate={onNavigate}
-            onRefreshDashboard={onRefreshDashboard}
-            canNavigatePath={canNavigatePath}
-          />
+          {isWorkspace && dashboardLoadError && !dashboard ? (
+            <ListEmptyState
+              error
+              filtered={false}
+              emptyTitle={t('common.empty.loadFailedTitle')}
+              onRetry={() => void onRefreshDashboard()}
+            />
+          ) : (
+            <>
+              {isWorkspace ? (
+                <ListRefreshError
+                  error={dashboardLoadError}
+                  hasData={Boolean(dashboard)}
+                  onRetry={() => void onRefreshDashboard()}
+                />
+              ) : null}
+              <AppRouter
+                activePath={activePath}
+                session={session}
+                dashboard={dashboard}
+                loadingDashboard={loadingDashboard}
+                activeMenu={activeMenu}
+                onNavigate={onNavigate}
+                onRefreshDashboard={onRefreshDashboard}
+                canNavigatePath={canNavigatePath}
+              />
+            </>
+          )}
         </section>
       </main>
 

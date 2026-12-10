@@ -77,12 +77,14 @@ export function McpSettingsPage() {
   const [settings, setSettings] = useState<McpSettings | null>(null)
   const [credential, setCredential] = useState<McpCredential | null>(null)
   const [loading, setLoading] = useState(true)
+  const [loadAttempt, setLoadAttempt] = useState(0)
   const [saving, setSaving] = useState(false)
   const [generating, setGenerating] = useState(false)
 
   useEffect(() => {
     let cancelled = false
     async function loadSettings() {
+      setLoading(true)
       try {
         const next = await getMcpSettings()
         if (!cancelled) setSettings(next)
@@ -96,7 +98,7 @@ export function McpSettingsPage() {
     return () => {
       cancelled = true
     }
-  }, [])
+  }, [loadAttempt])
 
   const language = getRuntimeSettings().language
   const connection = useMemo(() => {
@@ -223,6 +225,7 @@ export function McpSettingsPage() {
         title={t('system.mcp.message.loadFailed')}
         description={t('system.mcp.message.loadFailedDescription')}
         type="error"
+        action={<Button onClick={() => setLoadAttempt((attempt) => attempt + 1)}>{t('common.empty.retry')}</Button>}
       />
     )
   }

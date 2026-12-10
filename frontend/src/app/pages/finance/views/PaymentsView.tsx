@@ -497,15 +497,10 @@ export function PaymentsView({ model, shell }: Props) {
                     />
                   </label>
                   <label>
-                    {t('finance.payment.field.supplierInvoiceId')}
+                    {t('finance.payment.field.supplierInvoiceNo')}
                     <Input
-                      value={paymentRequestForm.supplier_invoice_id}
-                      onChange={(event) =>
-                        setPaymentRequestForm({
-                          ...paymentRequestForm,
-                          supplier_invoice_id: event.target.value,
-                        })
-                      }
+                      readOnly
+                      value={supplierInvoices.find((invoice) => invoice.id === paymentRequestForm.supplier_invoice_id)?.invoice_no ?? selectedSupplierInvoice?.invoice_no ?? ''}
                     />
                   </label>
                   <label>
@@ -679,6 +674,7 @@ export function PaymentsView({ model, shell }: Props) {
             <section className="finance-allocation-history">
               <strong>{t('finance.payment.panel.paymentRequestList')}</strong>
               <Table<SupplierPaymentRequest>
+                scroll={{ x: 1000 }}
                 columns={[
                   {
                     title: t('finance.payment.table.requestNo'),

@@ -1,8 +1,8 @@
 import { Button, DatePicker, Input, Select, Table, Tag } from 'antd'
 import type { ColumnsType } from 'antd/es/table'
-import type { Dayjs } from 'dayjs'
+import dayjs, { type Dayjs } from 'dayjs'
 import { Download, ScrollText } from 'lucide-react'
-import { useCallback, useEffect, useMemo, useState } from 'react'
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 
 import { exportAuditLogs, listAuditLogs, type AuditLogItem, type AuditLogQuery } from '@/api'
 import { t } from '@/app/appI18n'
@@ -11,7 +11,8 @@ import { showError, showSuccess } from '@/shared/errors'
 import { downloadCsv } from '@/shared/print'
 import { ListPageShell } from '@/shared/ui'
 import { ListEmptyState } from '@/shared/ui/ListEmptyState'
-import { useTablePagination } from '@/shared/useTablePagination'
+import { parsePageSizeParam, useTablePagination } from '@/shared/useTablePagination'
+import { parsePageParam, useUrlQuery } from '@/shared/useUrlQuery'
 
 type AuditFilters = {
   actor?: string
@@ -22,6 +23,22 @@ type AuditFilters = {
 }
 
 const EMPTY_FILTERS: AuditFilters = { range: null }
+
+function filtersFromUrl(params: URLSearchParams): AuditFilters {
+  const date = (key: string) => {
+    const raw = params.get(key)
+    const value = raw ? dayjs(raw) : null
+    return value?.isValid() ? value : null
+  }
+  const from = date('date_from'), to = date('date_to')
+  return {
+    actor: params.get('actor') || undefined,
+    resourceType: params.get('resource_type') || undefined,
+    action: params.get('action') || undefined,
+    keyword: params.get('keyword') || undefined,
+    range: from || to ? [from, to] : null,
+  }
+}
 
 const RESOURCE_OPTIONS = [
   { value: 'product', labelKey: 'auditLogs.resource.product' },
@@ -84,14 +101,26 @@ function toQuery(
 }
 
 export function AuditLogsPage() {
-  const [filters, setFilters] = useState<AuditFilters>(EMPTY_FILTERS)
-  const [appliedFilters, setAppliedFilters] = useState<AuditFilters>(EMPTY_FILTERS)
+  const urlQuery = useUrlQuery()
+  const appliedSearch = useRef(urlQuery.search)
+  const [filters, setFilters] = useState<AuditFilters>(() => filtersFromUrl(urlQuery.params))
+  const [appliedFilters, setAppliedFilters] = useState<AuditFilters>(() => filtersFromUrl(urlQuery.params))
   const [items, setItems] = useState<AuditLogItem[]>([])
   const [loading, setLoading] = useState(false)
   const [loadError, setLoadError] = useState(false)
   const [exporting, setExporting] = useState(false)
-  const { page, pageSize, total, setTotal, resetPage, changePage, pagination } =
-    useTablePagination()
+  const { page, pageSize, total, setTotal, setPage, setPageSize, resetPage, changePage, pagination } =
+    useTablePagination(parsePageSizeParam(urlQuery.params), parsePageParam(urlQuery.params))
+
+  useEffect(() => {
+    if (appliedSearch.current === urlQuery.search) return
+    appliedSearch.current = urlQuery.search
+    const next = filtersFromUrl(urlQuery.params)
+    setFilters(next)
+    setAppliedFilters(next)
+    setPage(parsePageParam(urlQuery.params))
+    setPageSize(parsePageSizeParam(urlQuery.params))
+  }, [urlQuery.search])
 
   const load = useCallback(async () => {
     setLoading(true)
@@ -130,12 +159,19 @@ export function AuditLogsPage() {
   function search() {
     resetPage()
     setAppliedFilters({ ...filters })
+    appliedSearch.current = urlQuery.update({
+      actor: filters.actor, resource_type: filters.resourceType, action: filters.action,
+      keyword: filters.keyword, date_from: filters.range?.[0]?.format('YYYY-MM-DD'),
+      date_to: filters.range?.[1]?.format('YYYY-MM-DD'), page: null,
+    })
   }
 
   function reset() {
     resetPage()
     setFilters(EMPTY_FILTERS)
     setAppliedFilters(EMPTY_FILTERS)
+    appliedSearch.current = urlQuery.update({ actor: null, resource_type: null, action: null,
+      keyword: null, date_from: null, date_to: null, page: null })
   }
 
   const columns = useMemo<ColumnsType<AuditLogItem>>(
@@ -254,6 +290,7 @@ export function AuditLogsPage() {
         <label className="audit-filter-field audit-filter-range">
           <span>{t('auditLogs.filter.dateRange')}</span>
           <DatePicker.RangePicker
+            classNames={{ popup: { root: 'audit-date-range-popup' } }}
             value={filters.range}
             onChange={(range) => setFilters({ ...filters, range })}
           />
@@ -293,7 +330,9 @@ export function AuditLogsPage() {
         pagination={{
           ...pagination,
           onChange: (nextPage, nextPageSize) => {
-            changePage(nextPage, nextPageSize)
+            const next = changePage(nextPage, nextPageSize)
+            appliedSearch.current = urlQuery.update({ page: next.page === 1 ? null : next.page,
+              page_size: next.pageSize === 50 ? null : next.pageSize })
           },
         }}
       />

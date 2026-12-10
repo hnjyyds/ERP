@@ -1,6 +1,7 @@
 import { describe, it, expect, vi, beforeEach } from 'vitest'
 import { render, screen, within } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
+import * as api from '@/api'
 
 // Mock the t function from appI18n
 vi.mock('@/app/appI18n', () => ({
@@ -55,6 +56,37 @@ describe('DashboardPage', () => {
   it('renders without crashing', () => {
     const { container } = render(<DashboardPage {...defaultProps} />)
     expect(container).toBeTruthy()
+  })
+
+  it('discards an unpublished announcement draft when the form is reopened', async () => {
+    render(<DashboardPage {...defaultProps} />)
+    const openForm = screen.getByRole('button', { name: 'dashboard.publishAnnouncement' })
+    await userEvent.click(openForm)
+    const dialog = screen.getByRole('dialog')
+    await userEvent.type(within(dialog).getByLabelText('dashboard.title'), 'Unpublished draft')
+    await userEvent.type(within(dialog).getByLabelText('dashboard.content'), 'Do not publish')
+    await userEvent.click(within(dialog).getByRole('button', { name: 'common.cancel' }))
+    await userEvent.click(openForm)
+    const reopened = screen.getByRole('dialog')
+    expect(within(reopened).getByLabelText('dashboard.title')).toHaveValue('')
+    expect(within(reopened).getByLabelText('dashboard.content')).toHaveValue('')
+    expect(defaultProps.onRefresh).not.toHaveBeenCalled()
+  })
+
+  it('retries assignee loading without discarding the todo draft', async () => {
+    vi.spyOn(api, 'listAssignableUsers').mockRejectedValueOnce(new TypeError('Failed to fetch')).mockResolvedValueOnce({
+      users: [{ id: 'purchaser', username: 'buyer', display_name: 'QA Purchaser', department_name: '采购部', avatar_type: 'preset', avatar_value: '' }],
+    })
+    render(<DashboardPage {...defaultProps} />)
+    await userEvent.click(screen.getAllByRole('button', { name: 'dashboard.addTodo' })[0])
+    const dialog = screen.getByRole('dialog')
+    await userEvent.type(within(dialog).getByLabelText('dashboard.title'), 'Keep this draft')
+    await userEvent.click(within(dialog).getByRole('button', { name: 'dashboard.assignees' }))
+    await screen.findByText('dashboard.assigneesLoadFailed')
+    await userEvent.click(within(dialog).getByRole('button', { name: 'common.empty.retry' }))
+    await screen.findByText('QA Purchaser')
+    expect(within(dialog).getByLabelText('dashboard.title')).toHaveValue('Keep this draft')
+    expect(defaultProps.onRefresh).not.toHaveBeenCalled()
   })
 
   it('labels super-admin business tasks as global on dashboard and full list', () => {

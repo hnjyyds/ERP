@@ -83,6 +83,9 @@ export function DashboardPage({
     initialDashboardTodoForm(currentUser),
   )
   const [assignableUsers, setAssignableUsers] = useState<AssignableUser[]>([])
+  const [loadingAssignees, setLoadingAssignees] = useState(false)
+  const [assigneesLoadError, setAssigneesLoadError] = useState(false)
+  const [assigneesLoadAttempt, setAssigneesLoadAttempt] = useState(0)
   const [assigneePickerOpen, setAssigneePickerOpen] = useState(false)
   const [createModal, setCreateModal] = useState<'todo' | 'schedule' | 'announcement' | null>(null)
   const [editingScheduleId, setEditingScheduleId] = useState<string | null>(null)
@@ -100,6 +103,8 @@ export function DashboardPage({
   useEffect(() => {
     if (createModal !== 'todo' || assignableUsers.length) return
     let isRequestCancelled = false
+    setLoadingAssignees(true)
+    setAssigneesLoadError(false)
 
     listAssignableUsers()
       .then((result) => {
@@ -107,14 +112,18 @@ export function DashboardPage({
       })
       .catch((caught) => {
         if (!isRequestCancelled) {
+          setAssigneesLoadError(true)
           showError(caught, t('dashboard.operationFailed'))
         }
+      })
+      .finally(() => {
+        if (!isRequestCancelled) setLoadingAssignees(false)
       })
 
     return () => {
       isRequestCancelled = true
     }
-  }, [assignableUsers.length, createModal])
+  }, [assignableUsers.length, createModal, assigneesLoadAttempt])
 
   if (loading && !dashboard) {
     return <Skeleton active paragraph={{ rows: 10 }} />
@@ -175,6 +184,8 @@ export function DashboardPage({
       showAnnouncementDenied()
       return
     }
+    setAnnouncementForm(initialDashboardAnnouncementForm())
+    setActionError('')
     setCreateModal('announcement')
   }
 
@@ -496,7 +507,16 @@ export function DashboardPage({
             </div>
             {assigneePickerOpen ? (
               <div className="todo-assignee-menu">
-                {assignableUsers.length ? (
+                {assigneesLoadError ? (
+                  <div className="dashboard-empty" role="alert">
+                    <span>{t('dashboard.assigneesLoadFailed')}</span>
+                    <button className="secondary-inline" type="button" onClick={() => setAssigneesLoadAttempt((attempt) => attempt + 1)}>
+                      {t('common.empty.retry')}
+                    </button>
+                  </div>
+                ) : loadingAssignees ? (
+                  <div className="dashboard-empty" role="status">{t('dashboard.assigneesLoading')}</div>
+                ) : assignableUsers.length ? (
                   assignableUsers.map((user) => {
                     const selected = todoForm.assignee_user_ids.includes(user.id)
 

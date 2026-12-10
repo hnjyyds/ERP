@@ -45,6 +45,8 @@ export function DashboardTodosPage({
   const [reassignTodo, setReassignTodo] = useState<TodoTask | null>(null)
   const [reassignTarget, setReassignTarget] = useState('')
   const [assignableUsers, setAssignableUsers] = useState<AssignableUser[]>([])
+  const [loadingAssignees, setLoadingAssignees] = useState(false)
+  const [assigneesLoadError, setAssigneesLoadError] = useState(false)
   const [busyAction, setBusyAction] = useState<string | null>(null)
   const [feedback, setFeedback] = useState('')
 
@@ -161,11 +163,20 @@ export function DashboardTodosPage({
     setReassignTodo(todo)
     setReassignTarget('')
     if (assignableUsers.length) return
+    await loadAssignees()
+  }
+
+  async function loadAssignees() {
+    setLoadingAssignees(true)
+    setAssigneesLoadError(false)
     try {
       const result = await listAssignableUsers()
       setAssignableUsers(result.users)
     } catch (caught) {
+      setAssigneesLoadError(true)
       showError(caught, t('dashboard.operationFailed'))
+    } finally {
+      setLoadingAssignees(false)
     }
   }
 
@@ -287,7 +298,6 @@ export function DashboardTodosPage({
             },
             {
               align: 'right',
-              fixed: 'right',
               key: 'action',
               title: t('dashboard.actionColumn'),
               width: 220,
@@ -380,9 +390,19 @@ export function DashboardTodosPage({
         onCancel={() => setReassignTodo(null)}
       >
         <div className="dashboard-form modal-dashboard-form">
+          {assigneesLoadError ? (
+            <div className="dashboard-empty" role="alert">
+              <span>{t('dashboard.assigneesLoadFailed')}</span>
+              <button className="secondary-inline" type="button" onClick={() => void loadAssignees()}>
+                {t('common.empty.retry')}
+              </button>
+            </div>
+          ) : null}
           <label>
             <span>{t('dashboard.reassignTarget')}</span>
             <Select
+              disabled={loadingAssignees || assigneesLoadError}
+              loading={loadingAssignees}
               showSearch
               aria-label={t('dashboard.reassignTarget')}
               optionFilterProp="label"

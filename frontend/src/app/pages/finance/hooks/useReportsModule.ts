@@ -1,4 +1,5 @@
 import { downloadCsv } from '@/shared/print'
+import { localizeFinanceReportCsv } from '../financeReportCsv'
 import { useEffect, useState } from 'react'
 import {
   getReceiptUsageReport,
@@ -120,34 +121,34 @@ export function useReportsModule(env: FinanceModuleEnv) {
       }
     }
     if (report === 'bank-receipt-summary') {
-      return { ...base, receipt_type: reportReceiptType.trim() || undefined }
+      return { ...base, receipt_type: useOverrides ? undefined : reportReceiptType.trim() || undefined }
     }
     if (report === 'goods-payment') {
       return {
         ...base,
-        supplier_name: reportSupplierName.trim() || undefined,
-        status: reportStatus.trim() || undefined,
+        supplier_name: useOverrides ? undefined : reportSupplierName.trim() || undefined,
+        status: useOverrides ? undefined : reportStatus.trim() || undefined,
       }
     }
     if (report === 'fee-payment') {
       return {
         ...base,
-        partner_name: reportPartnerName.trim() || undefined,
-        fee_type: reportFeeType.trim() || undefined,
-        sales_user_id: reportSalesUserId.trim() || undefined,
-        status: reportStatus.trim() || undefined,
+        partner_name: useOverrides ? undefined : reportPartnerName.trim() || undefined,
+        fee_type: useOverrides ? undefined : reportFeeType.trim() || undefined,
+        sales_user_id: useOverrides ? undefined : reportSalesUserId.trim() || undefined,
+        status: useOverrides ? undefined : reportStatus.trim() || undefined,
       }
     }
     if (report === 'customs-receipt-collection') {
       return {
-        date_from: reportDateFrom || undefined,
-        date_to: reportDateTo || undefined,
-        owner_user_id: reportOwnerUserId.trim() || undefined,
-        reminder_status: reportReminderStatus.trim() || undefined,
-        include_registered: reportIncludeRegistered,
+        date_from: base.date_from,
+        date_to: base.date_to,
+        owner_user_id: useOverrides ? undefined : reportOwnerUserId.trim() || undefined,
+        reminder_status: useOverrides ? undefined : reportReminderStatus.trim() || undefined,
+        include_registered: useOverrides ? false : reportIncludeRegistered,
       }
     }
-    return { ...base, status: reportStatus.trim() || undefined }
+    return { ...base, status: useOverrides ? undefined : reportStatus.trim() || undefined }
   }
 
   async function loadFinanceReport(
@@ -204,7 +205,7 @@ export function useReportsModule(env: FinanceModuleEnv) {
                 : report === 'customs-receipt-collection'
                   ? await exportCustomsReceiptCollectionReport(filters)
                   : await exportTaxRefundStatisticsReport(filters)
-      downloadCsv(exported.filename, exported.content)
+      downloadCsv(exported.filename, localizeFinanceReportCsv(report, exported.content))
       setMessage(t('finance.report.message.exported', { count: exported.total }))
     } catch (caught) {
       showError(caught, t('finance.report.message.exportFailed'))

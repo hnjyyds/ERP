@@ -18,6 +18,15 @@ vi.mock('@/api', async () => {
   }
 })
 
+vi.mock('@/shared/entityOptions', () => ({
+  fetchUserSelectOptions: vi.fn(async () => [{ value: 'sales-1', label: '测试业务员' }]),
+  resolveUserSelectOption: vi.fn(async () => ({ value: 'sales-1', label: '测试业务员' })),
+  fetchCustomerSelectOptions: vi.fn(async () => [{ value: 'customer-1', label: '测试客户' }]),
+  resolveCustomerSelectOption: vi.fn(async () => ({ value: 'customer-1', label: '测试客户' })),
+  fetchSupplierSelectOptions: vi.fn(async () => [{ value: 'supplier-1', label: '测试供应商' }]),
+  resolveSupplierSelectOption: vi.fn(async () => ({ value: 'supplier-1', label: '测试供应商' })),
+}))
+
 import { listApprovalDocuments, listReportingStatistics } from '@/api'
 import { ReportingPage } from '@/app/pages/reporting/ReportingPage'
 
@@ -130,10 +139,8 @@ describe('ReportingPage', () => {
     expect((await within(panel).findAllByText('common.empty.loadFailedTitle')).length).toBeGreaterThan(0)
     expect(within(panel).queryByText('common.empty.noDataDescription')).toBeNull()
 
-    await user.type(
-      screen.getByPlaceholderText('reporting.filter.applicantPlaceholder'),
-      'sales-1',
-    )
+    await user.click(screen.getByRole('combobox', { name: 'reporting.field.applicant' }))
+    await user.click(await screen.findByText('测试业务员'))
     await user.click(screen.getByRole('button', { name: 'reporting.action.search' }))
     await waitFor(() => {
       expect(listApprovalDocuments).toHaveBeenLastCalledWith(
@@ -145,9 +152,36 @@ describe('ReportingPage', () => {
     await user.click(within(panel).getAllByRole('button', { name: 'common.empty.retry' })[0])
 
     expect(await screen.findByText('EC-001')).toBeTruthy()
-    expect(screen.getByPlaceholderText('reporting.filter.applicantPlaceholder')).toHaveValue(
-      'sales-1',
-    )
+    expect(screen.getByRole('combobox', { name: 'reporting.field.applicant' }).closest('.ant-select')).toHaveTextContent('测试业务员')
+  })
+
+  it('按客户名称选择实际ID；读取失败常驻旧结果说明，重试保留条件，重置清空', async () => {
+    const user = userEvent.setup()
+    const populated = { ...emptyStatistics, customer_shipments: [{ customer_id: 'customer-1', customer_name: '测试客户旧结果', currency: 'USD', shipment_count: 1, receivable_amount: '20', profit_amount: '5', source_path: '/sales/shipments?customer_id=customer-1' }] }
+    vi.mocked(listReportingStatistics).mockResolvedValueOnce(populated).mockRejectedValueOnce(new Error('Failed to fetch')).mockResolvedValue(emptyStatistics)
+    render(<ReportingPage onNavigate={onNavigate} />)
+    await screen.findByText('测试客户旧结果')
+    await user.click(screen.getByRole('combobox', { name: 'reporting.statistics.filter.customer' }))
+    await user.click(await screen.findByText('测试客户', { exact: true }))
+    await user.click(screen.getByRole('button', { name: 'reporting.statistics.action.search' }))
+    expect(await screen.findByText('common.empty.staleDescription')).toBeTruthy()
+    expect(screen.getByText('测试客户旧结果')).toBeTruthy()
+    const retry = screen.getByText('common.empty.staleDescription').closest('[role="alert"]') as HTMLElement
+    await user.click(within(retry).getByRole('button', { name: 'common.empty.retry' }))
+    await waitFor(() => expect(listReportingStatistics).toHaveBeenLastCalledWith(expect.objectContaining({ customer_id: 'customer-1' })))
+    await waitFor(() => expect(screen.queryByText('common.empty.staleDescription')).toBeNull())
+    await user.click(screen.getByRole('button', { name: 'reporting.statistics.action.reset' }))
+    expect(listReportingStatistics).toHaveBeenLastCalledWith()
+    expect(screen.getByRole('combobox', { name: 'reporting.statistics.filter.customer' }).closest('.ant-select')).not.toHaveTextContent('测试客户')
+  })
+
+  it('明确说明多币种汇总未折算，不让无前缀金额被误当作同一币种', async () => {
+    vi.mocked(listReportingStatistics).mockResolvedValue({
+      ...emptyStatistics,
+      summary: { ...emptyStatistics.summary, currency_label: '多币种', export_contract_amount: '562.50', purchase_contract_amount: '250.00' },
+    })
+    render(<ReportingPage onNavigate={onNavigate} />)
+    expect(await screen.findByText('reporting.statistics.mixedCurrencyNotice')).toBeTruthy()
   })
 
   it('opens pending documents for approval and approved documents for details', async () => {

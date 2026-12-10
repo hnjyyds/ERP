@@ -227,11 +227,62 @@ describe('FinancePage', () => {
     window.history.replaceState({}, '', '/finance/receipts')
   })
 
+  it.each(['home', 'overview'] as const)('%s首次读取失败不显示零统计，重试恢复真实汇总', async (module) => {
+    const load = vi.spyOn(api, 'getFinanceOverview')
+      .mockRejectedValueOnce(new TypeError('Failed to fetch'))
+      .mockResolvedValueOnce({
+        summary: {
+          shipment_count: 7, currency_label: 'USD', receivable_amount: '123.00',
+          payable_amount: '0.00', profit_amount: '123.00', profit_rate: '100',
+          invoice_notice_count: 0, invoice_notice_amount: '0.00', sample_fee_count: 0,
+          sample_fee_amount: '0.00', partner_count: 0, active_partner_count: 0,
+        },
+        currency_summaries: [], invoice_notice_statuses: [], sample_fee_statuses: [],
+        partner_type_summaries: [], shipment_profit_items: [],
+      })
+    render(<FinancePage currentUser={currentUser} view={{ module, id: null }} onNavigate={onNavigate} />)
+    await screen.findByText('加载失败')
+    expect(screen.queryByText('出货单')).toBeNull()
+    expect(screen.queryByText('暂无数据')).toBeNull()
+    await userEvent.click(screen.getByRole('button', { name: /重\s*试/ }))
+    const labels = await screen.findAllByText('出货单')
+    const metric = labels.map((label) => label.closest('.metric-cell')).find(Boolean)
+    expect(metric).toHaveTextContent('7')
+    expect(screen.queryByText('加载失败')).toBeNull()
+    expect(load).toHaveBeenCalledTimes(2)
+  })
+
   it('renders without crashing (home view)', () => {
     const { container } = render(
       <FinancePage currentUser={currentUser} view={{ module: 'home', id: null }} onNavigate={onNavigate} />,
     )
     expect(container).toBeTruthy()
+  })
+
+  it('入口数量读取失败不冒充零，重试后使用接口总数而非当前页条数', async () => {
+    vi.spyOn(api, 'getFinanceOverview').mockResolvedValue({
+      summary: {
+        shipment_count: 0, currency_label: 'USD', receivable_amount: '0.00', payable_amount: '0.00',
+        profit_amount: '0.00', profit_rate: '0', invoice_notice_count: 0, invoice_notice_amount: '0.00',
+        sample_fee_count: 0, sample_fee_amount: '0.00', partner_count: 0, active_partner_count: 0,
+      },
+      currency_summaries: [], invoice_notice_statuses: [], sample_fee_statuses: [],
+      partner_type_summaries: [], shipment_profit_items: [],
+    })
+    vi.spyOn(api, 'listMiscFeeItems').mockResolvedValue({ items: [], total: 0 })
+    vi.spyOn(api, 'listFinancialSettlements').mockResolvedValue({ items: [], total: 0, total_sales_income: '0.00', total_gross_profit: '0.00' })
+    vi.spyOn(api, 'listReimbursements').mockResolvedValue({ items: [], total: 0, total_amount: '0.00' })
+    vi.spyOn(api, 'listPortImportBatches').mockResolvedValue({ items: [], total: 0 })
+    vi.spyOn(api, 'listVerificationDocuments').mockRejectedValueOnce(new TypeError('Failed to fetch'))
+      .mockResolvedValueOnce({ items: [verificationDocumentFixture], total: 120 })
+    render(<FinancePage currentUser={currentUser} view={{ module: 'home', id: null }} onNavigate={onNavigate} />)
+    await screen.findByText('部分入口数量未能读取')
+    const card = screen.getByRole('button', { name: /核销退税/ })
+    expect(within(card).getByText('—')).toBeInTheDocument()
+    expect(within(card).queryByText('0')).toBeNull()
+    await userEvent.click(screen.getByRole('button', { name: /重\s*试/ }))
+    await within(card).findByText('120')
+    expect(screen.queryByText('部分入口数量未能读取')).toBeNull()
   })
 
   it('renders overview view', () => {
@@ -331,8 +382,84 @@ describe('FinancePage', () => {
     )
 
     expect(screen.getByRole('form', { name: '财务报表筛选' })).toHaveClass(
-      'single-line-filter-toolbar',
+      'finance-report-filters',
     )
+  })
+
+  it('催收报表不显示无效币种筛选，也不受其他页签币种的空态影响', async () => {
+    const report = vi.spyOn(api, 'getCustomsReceiptCollectionReport').mockResolvedValue({ rows: [], total_count: 0 } as never)
+    render(<FinancePage currentUser={currentUser} view={{ module: 'reports', id: null }} onNavigate={onNavigate} />)
+    fireEvent.change(screen.getByPlaceholderText('如 USD'), { target: { value: 'ZZZ' } })
+    await userEvent.click(screen.getByRole('button', { name: '报关回单催收' }))
+    await waitFor(() => expect(report).toHaveBeenCalled())
+    expect(screen.queryByPlaceholderText('如 USD')).toBeNull()
+    expect(await screen.findByText('当前统计范围没有记录')).toBeTruthy()
+    expect(screen.queryByText('没有匹配的结果')).toBeNull()
+    await userEvent.click(screen.getByRole('button', { name: '水单使用明细' }))
+    expect(screen.getByPlaceholderText('如 USD')).toHaveValue('ZZZ')
+  })
+
+  it('货款报表专属筛选无匹配时可清空，后续查询不再沿用旧供应商', async () => {
+    const report = vi.spyOn(api, 'getGoodsPaymentReport').mockResolvedValue({ rows: [], total: 0 } as never)
+    render(<FinancePage currentUser={currentUser} view={{ module: 'reports', id: null }} onNavigate={onNavigate} />)
+    await userEvent.click(screen.getByRole('button', { name: '货款支付情况' }))
+    await waitFor(() => expect(report).toHaveBeenCalled())
+    fireEvent.change(screen.getByLabelText('供应商'), { target: { value: 'NO-MATCH' } })
+    await userEvent.click(screen.getByRole('button', { name: /查\s*询/ }))
+    await waitFor(() => expect(report).toHaveBeenLastCalledWith(expect.objectContaining({ supplier_name: 'NO-MATCH' })))
+    expect(await screen.findByText('没有匹配的结果')).toBeTruthy()
+    await waitFor(() => expect(getComputedStyle(screen.getByRole('button', { name: '清空筛选' })).pointerEvents).not.toBe('none'))
+    await userEvent.click(screen.getByRole('button', { name: '清空筛选' }))
+    await waitFor(() => expect(report).toHaveBeenLastCalledWith(expect.objectContaining({ supplier_name: undefined, status: undefined })))
+    expect(screen.getByLabelText('供应商')).toHaveValue('')
+    await userEvent.click(screen.getByRole('button', { name: /查\s*询/ }))
+    expect(report).toHaveBeenLastCalledWith(expect.objectContaining({ supplier_name: undefined }))
+  })
+
+  it('切换到退税报表时清除付款域状态，按中文选项提交原状态值', async () => {
+    const payment = vi.spyOn(api, 'getGoodsPaymentReport').mockResolvedValue({ rows: [], total_count: 0, currency_summaries: [] })
+    const tax = vi.spyOn(api, 'getTaxRefundStatisticsReport').mockResolvedValue({ rows: [], currency_totals: [] } as never)
+    render(<FinancePage currentUser={currentUser} view={{ module: 'reports', id: null }} onNavigate={onNavigate} />)
+    await userEvent.click(screen.getByRole('button', { name: '货款支付情况' }))
+    await userEvent.click(screen.getByRole('combobox', { name: '状态' }))
+    await userEvent.click(await screen.findByText('已审批'))
+    await userEvent.click(screen.getByRole('button', { name: '查询' }))
+    await waitFor(() => expect(payment).toHaveBeenLastCalledWith(expect.objectContaining({ status: 'approved' })))
+    await userEvent.click(screen.getByRole('button', { name: '申报退税统计' }))
+    await waitFor(() => expect(tax).toHaveBeenLastCalledWith(expect.objectContaining({ status: undefined })))
+    expect(screen.getByRole('combobox', { name: '状态' }).closest('.ant-select')).toHaveTextContent('全部')
+  })
+
+  it('报表刷新失败保留旧结果并常驻说明，重试使用当前筛选', async () => {
+    const report = vi.spyOn(api, 'getGoodsPaymentReport')
+      .mockResolvedValueOnce({ rows: [{ request_no: 'PR-OLD', supplier_invoice_no: 'INV-OLD', currency: 'USD', status: 'approved' }], total_count: 1, currency_summaries: [] } as never)
+      .mockRejectedValueOnce(new TypeError('Failed to fetch'))
+      .mockResolvedValue({ rows: [], total_count: 0, currency_summaries: [] } as never)
+    render(<FinancePage currentUser={currentUser} view={{ module: 'reports', id: null }} onNavigate={onNavigate} />)
+    await userEvent.click(screen.getByRole('button', { name: '货款支付情况' }))
+    await screen.findByText('PR-OLD')
+    fireEvent.change(screen.getByLabelText('供应商'), { target: { value: 'NEW-FILTER' } })
+    await userEvent.click(screen.getByRole('button', { name: /查\s*询/ }))
+    expect(await screen.findByText(/上次成功结果/)).toBeTruthy()
+    expect(screen.getByText('PR-OLD')).toBeTruthy()
+    await userEvent.click(screen.getByRole('button', { name: /重\s*试/ }))
+    await waitFor(() => expect(report).toHaveBeenLastCalledWith(expect.objectContaining({ supplier_name: 'NEW-FILTER' })))
+    expect(await screen.findByText('没有匹配的结果')).toBeTruthy()
+    expect(screen.queryByText('PR-OLD')).toBeNull()
+    expect(screen.queryByText(/上次成功结果/)).toBeNull()
+  })
+
+  it('付款和付费报表来源按关联发票号下钻，不拿申请号筛发票', async () => {
+    vi.spyOn(api, 'getGoodsPaymentReport').mockResolvedValue({ rows: [{ request_no: 'PR-1', supplier_invoice_no: 'INV-1', currency: 'USD', status: 'approved' }], total_count: 1, currency_summaries: [] } as never)
+    vi.spyOn(api, 'getFeePaymentReport').mockResolvedValue({ rows: [{ request_no: 'FPR-1', partner_fee_invoice_no: 'FEE-1', currency: 'USD', status: 'approved' }], total_count: 1, currency_summaries: [] } as never)
+    vi.spyOn(api, 'drilldownFinanceReport').mockImplementation(async (key, source) => ({ report_key: key, source_no: source, source_type: key === 'goods-payment' ? 'payment_request' : 'fee_payment_request', items: [{ label: '来源单据', value: source, target_path: key === 'goods-payment' ? '/finance/payments' : '/finance/fees' }] }))
+    render(<FinancePage currentUser={currentUser} view={{ module: 'reports', id: null }} onNavigate={onNavigate} />)
+    for (const [tab, href, label] of [['货款支付情况', '/finance/payments?supplier_invoices_q=INV-1', '付款申请'], ['费用支付情况', '/finance/fees?fee_invoices_q=FEE-1', '付费申请']]) {
+      await userEvent.click(screen.getByRole('button', { name: tab }))
+      await userEvent.click(await screen.findByRole('button', { name: /来\s*源/ }))
+      expect(await screen.findByRole('link', { name: /来源单据/ })).toHaveAttribute('href', href)
+      expect(screen.getByText(label, { exact: true })).toBeTruthy()
+    }
   })
 
   it('keeps the supplier invoice selected by the payment detail route', async () => {
@@ -407,6 +534,8 @@ describe('FinancePage', () => {
     )
 
     expect((await screen.findAllByText('SI-TARGET')).length).toBeGreaterThan(0)
+    expect(screen.getByRole('textbox', { name: '供应商发票号' })).toHaveValue('SI-TARGET')
+    expect(screen.getByRole('textbox', { name: '供应商发票号' })).toHaveAttribute('readonly')
     await waitFor(() =>
       expect(screen.getByRole('textbox', { name: '审批金额' })).toHaveValue('100.00'),
     )

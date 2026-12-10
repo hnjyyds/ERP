@@ -1,7 +1,7 @@
 import { KeyRound, Save, ShieldCheck, Trash2 } from 'lucide-react'
 
 import { t } from '@/app/appI18n'
-import { UserAvatar } from '@/shared/ui'
+import { ListEmptyState, UserAvatar } from '@/shared/ui'
 
 import { formatOrganizationDateTime } from '../organizationHelpers'
 import type { useOrganizationManagement } from '../hooks/useOrganizationManagement'
@@ -35,7 +35,11 @@ export function OrganizationUsersPanel({ model }: Props) {
             </button>
           ))
         ) : (
-          <div className="dashboard-empty">{t('organization.user.empty.noMatch')}</div>
+          <ListEmptyState
+            filtered={Boolean(model.query.trim())}
+            emptyTitle={t('organization.user.empty.noMatch')}
+            onClearFilters={() => model.setQuery('')}
+          />
         )}
       </section>
 

@@ -1,4 +1,4 @@
-import { Alert } from 'antd'
+import { Alert, Button, Skeleton } from 'antd'
 import {
   BarChart3,
   Coins,
@@ -11,7 +11,6 @@ import {
   Ship,
   Wallet,
 } from 'lucide-react'
-import type { ReactNode } from 'react'
 import { useEffect } from 'react'
 import { type CurrentUser } from '@/api'
 import {
@@ -22,6 +21,7 @@ import {
   type FinanceView,
 } from '@/app/routes'
 import { Metric } from '@/shared/ui'
+import { ListEmptyState, ListRefreshError } from '@/shared/ui/ListEmptyState'
 import { t } from '@/app/appI18n'
 import { formatFinanceAmount, type ModuleNavigationProps } from '@/app/pages/appHelpers'
 
@@ -47,7 +47,7 @@ import { SettlementView } from './views/SettlementView'
 import { ReimbursementsView } from './views/ReimbursementsView'
 import { PortDataView } from './views/PortDataView'
 import { ReportsView } from './views/ReportsView'
-import type { FinanceViewShell } from './financePageTypes'
+import type { FinanceModuleCard, FinanceViewShell } from './financePageTypes'
 
 type FinancePageProps = ModuleNavigationProps & {
   currentUser: CurrentUser
@@ -97,23 +97,20 @@ export function FinancePage({ currentUser, view, onNavigate }: FinancePageProps)
     loadVerificationDocuments,
     loadVerificationUsage,
     setSelectedVerificationDocumentId,
-    verificationDocuments,
   } = taxModule
   const {
     loadMiscFeeItems,
     loadMiscFeeAllocations,
     loadMiscFeeAllocationSummary,
     setSelectedMiscFeeItemId,
-    miscFeeItems,
   } = miscModule
   const {
     loadFinancialSettlements,
     loadProfitCalculations,
     setSelectedFinancialSettlementId,
-    financialSettlements,
   } = settlementModule
-  const { loadReimbursements, setSelectedReimbursementId, reimbursements } = reimbursementsModule
-  const { loadPortImportBatches, loadCustomsRecords, portImportBatches } = portDataModule
+  const { loadReimbursements, setSelectedReimbursementId } = reimbursementsModule
+  const { loadPortImportBatches, loadCustomsRecords } = portDataModule
 
   useEffect(() => {
     void loadOverview()
@@ -197,22 +194,50 @@ export function FinancePage({ currentUser, view, onNavigate }: FinancePageProps)
     </div>
   )
 
+  const cardCountError = taxModule.verificationDocumentsLoadError || miscModule.miscFeeItemsLoadError ||
+    settlementModule.financialSettlementsLoadError || reimbursementsModule.reimbursementsLoadError ||
+    portDataModule.portImportBatchesLoadError
+  const loadingCardCounts = taxModule.loadingVerificationDocuments || miscModule.loadingMiscFeeItems ||
+    settlementModule.loadingFinancialSettlements || reimbursementsModule.loadingReimbursements ||
+    portDataModule.loadingPortBatches
+
+  function countMetric(total: number, pending: boolean, failed: boolean, label: string) {
+    return {
+      metric: pending ? '…' : failed ? '—' : String(total),
+      metricLabel: pending ? t('finance.page.metric.countLoading') : failed ? t('finance.page.metric.countUnavailable') : label,
+      metricLoading: pending,
+    }
+  }
+
   const moduleAlerts = (
     <>
+      {activeModule === 'home' && cardCountError ? (
+        <Alert
+          className="workspace-alert"
+          type="error"
+          showIcon
+          title={t('finance.page.cardCountsLoadFailed')}
+          description={t('finance.page.cardCountsRetryHint')}
+          action={<Button loading={loadingCardCounts} onClick={() => void Promise.all([
+            loadVerificationDocuments(), loadMiscFeeItems(), loadFinancialSettlements(),
+            loadReimbursements(), loadPortImportBatches(),
+          ])}>{t('common.empty.retry')}</Button>}
+        />
+      ) : null}
+      {activeModule === 'home' || activeModule === 'overview' ? (
+        <ListRefreshError
+          error={overviewModule.loadError}
+          hasData={Boolean(overviewModule.overview)}
+          onRetry={() => void loadOverview()}
+        />
+      ) : null}
       {message ? (
         <Alert className="workspace-alert" title={message} type="success" showIcon />
       ) : null}
     </>
   )
 
-  const financeModuleCards: {
-    module: FinanceModule
-    icon: ReactNode
-    title: string
-    caption: string
-    metric: string
-    metricLabel: string
-  }[] = [
+  const financeModuleCards: FinanceModuleCard[] = [
     {
       module: 'overview',
       icon: <BarChart3 size={20} />,
@@ -250,40 +275,40 @@ export function FinancePage({ currentUser, view, onNavigate }: FinancePageProps)
       icon: <ShieldCheck size={20} />,
       title: t('finance.page.card.tax.title'),
       caption: t('finance.page.card.tax.caption'),
-      metric: String(verificationDocuments.length),
-      metricLabel: t('finance.page.card.tax.metricLabel'),
+      ...countMetric(taxModule.verificationDocumentsTotal, taxModule.loadingVerificationDocuments,
+        taxModule.verificationDocumentsLoadError, t('finance.page.card.tax.metricLabel')),
     },
     {
       module: 'misc',
       icon: <FileStack size={20} />,
       title: t('finance.page.card.misc.title'),
       caption: t('finance.page.card.misc.caption'),
-      metric: String(miscFeeItems.length),
-      metricLabel: t('finance.page.card.misc.metricLabel'),
+      ...countMetric(miscModule.miscFeeItemsTotal, miscModule.loadingMiscFeeItems,
+        miscModule.miscFeeItemsLoadError, t('finance.page.card.misc.metricLabel')),
     },
     {
       module: 'settlement',
       icon: <PackagePlus size={20} />,
       title: t('finance.page.card.settlement.title'),
       caption: t('finance.page.card.settlement.caption'),
-      metric: String(financialSettlements.length),
-      metricLabel: t('finance.page.card.settlement.metricLabel'),
+      ...countMetric(settlementModule.financialSettlementsTotal, settlementModule.loadingFinancialSettlements,
+        settlementModule.financialSettlementsLoadError, t('finance.page.card.settlement.metricLabel')),
     },
     {
       module: 'reimbursements',
       icon: <Receipt size={20} />,
       title: t('finance.page.card.reimbursements.title'),
       caption: t('finance.page.card.reimbursements.caption'),
-      metric: String(reimbursements.length),
-      metricLabel: t('finance.page.card.reimbursements.metricLabel'),
+      ...countMetric(reimbursementsModule.reimbursementsTotal, reimbursementsModule.loadingReimbursements,
+        reimbursementsModule.reimbursementsLoadError, t('finance.page.card.reimbursements.metricLabel')),
     },
     {
       module: 'portData',
       icon: <Ship size={20} />,
       title: t('finance.page.card.portData.title'),
       caption: t('finance.page.card.portData.caption'),
-      metric: String(portImportBatches.length),
-      metricLabel: t('finance.page.card.portData.metricLabel'),
+      ...countMetric(portDataModule.portImportBatchesTotal, portDataModule.loadingPortBatches,
+        portDataModule.portImportBatchesLoadError, t('finance.page.card.portData.metricLabel')),
     },
     {
       module: 'reports',
@@ -310,6 +335,22 @@ export function FinancePage({ currentUser, view, onNavigate }: FinancePageProps)
     currentUser,
   }
 
+  if ((activeModule === 'home' || activeModule === 'overview') && !overviewModule.overview) {
+    return (
+      <section className="finance-page">
+        <section className="workspace-panel">
+          {overviewModule.loadError ? (
+            <ListEmptyState
+              error
+              filtered={false}
+              emptyTitle={t('common.empty.loadFailedTitle')}
+              onRetry={() => void loadOverview()}
+            />
+          ) : <Skeleton active paragraph={{ rows: 8 }} />}
+        </section>
+      </section>
+    )
+  }
   if (activeModule === 'home') return <FinanceHomeView shell={shell} />
   if (activeModule === 'overview')
     return <FinanceOverviewView model={overviewModule} shell={shell} />

@@ -1,5 +1,5 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
-import { render, screen, waitFor } from '@testing-library/react'
+import { act, render, screen, waitFor } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
 
 vi.mock('@/api', async (importOriginal) => {
@@ -37,6 +37,7 @@ const auditFixture: AuditLogItem = {
 describe('AuditLogsPage', () => {
   beforeEach(() => {
     vi.clearAllMocks()
+    window.history.replaceState({}, '', '/system/audit-logs')
     setRuntimeSettings({ language: 'zh-CN', timeZone: 'Asia/Shanghai' })
     vi.mocked(listAuditLogs).mockResolvedValue({ items: [auditFixture], total: 1 })
     vi.mocked(exportAuditLogs).mockResolvedValue({
@@ -44,6 +45,25 @@ describe('AuditLogsPage', () => {
       content_type: 'text/csv',
       content: '时间,操作人\n2026-11-09,财务演示',
     })
+  })
+
+  it('刷新及历史恢复筛选日期页容量，重置清除筛选并回第一页', async () => {
+    window.history.replaceState({}, '', '/system/audit-logs?keyword=RB&date_from=2026-11-01&date_to=2026-11-30&page=2&page_size=20')
+    vi.mocked(listAuditLogs).mockResolvedValue({ items: [auditFixture], total: 100 })
+    render(<AuditLogsPage />)
+    await waitFor(() => expect(listAuditLogs).toHaveBeenLastCalledWith(expect.objectContaining({
+      keyword: 'RB', limit: 20, offset: 20, created_from: expect.any(String), created_to: expect.any(String),
+    })))
+    expect(screen.getByPlaceholderText('输入单号关键字')).toHaveValue('RB')
+    expect(screen.getByDisplayValue('2026-11-01')).toHaveValue('2026-11-01')
+    act(() => {
+      window.history.pushState({}, '', '/system/audit-logs?keyword=NEXT&page=3&page_size=20')
+      window.dispatchEvent(new PopStateEvent('popstate'))
+    })
+    await waitFor(() => expect(listAuditLogs).toHaveBeenLastCalledWith(expect.objectContaining({ keyword: 'NEXT', limit: 20, offset: 40 })))
+    await userEvent.click(screen.getByRole('button', { name: /重\s*置/ }))
+    await waitFor(() => expect(listAuditLogs).toHaveBeenLastCalledWith(expect.objectContaining({ keyword: undefined, limit: 20, offset: 0 })))
+    expect(location.search).toBe('?page_size=20')
   })
 
   afterEach(() => {

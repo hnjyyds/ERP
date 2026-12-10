@@ -66,7 +66,11 @@ describe('McpSettingsPage', () => {
     render(<McpSettingsPage />)
 
     expect(await screen.findByText('MCP 配置加载失败')).toBeTruthy()
-    expect(screen.getByText('请确认当前账号具备系统管理员权限后重试。')).toBeTruthy()
+    expect(screen.getByText('请检查网络连接和当前账号的系统管理权限，然后重试。')).toBeTruthy()
+    fireEvent.click(screen.getByRole('button', { name: /重\s*试/ }))
+    expect(await screen.findByText('MCP 服务未启用')).toBeTruthy()
+    expect(api.getMcpSettings).toHaveBeenCalledTimes(2)
+    expect(api.updateMcpSettings).not.toHaveBeenCalled()
   })
 
   it('generates a dedicated MCP credential before copying connection information', async () => {

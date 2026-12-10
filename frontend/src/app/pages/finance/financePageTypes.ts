@@ -20,6 +20,7 @@ export type FinanceModuleCard = {
   caption: string
   metric: string
   metricLabel: string
+  metricLoading?: boolean
 }
 
 export type FinanceViewShell = {

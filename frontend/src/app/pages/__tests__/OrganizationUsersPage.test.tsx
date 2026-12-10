@@ -191,6 +191,26 @@ describe('OrganizationUsersPage', () => {
     expect(await screen.findByPlaceholderText('搜索用户、部门或角色')).toBeTruthy()
   })
 
+  it('搜索无匹配不保留旧用户操作，命中及清空后详情跟随可见用户', async () => {
+    vi.spyOn(api, 'listOrganizationUsers').mockResolvedValue({ users: [
+      { id: 'user-a', username: 'alice', display_name: '用户A', department_name: '业务部', roles: [], is_active: true, password_set: true, created_at: '2026-01-01T08:00:00Z' },
+      { id: 'user-b', username: 'bob', display_name: '用户B', department_name: '财务部', roles: [], is_active: true, password_set: true, created_at: '2026-01-01T08:00:00Z' },
+    ] } as never)
+    render(<OrganizationUsersPage currentUser={mockCurrentUser} />)
+    await screen.findAllByText('用户A')
+    const search = screen.getByPlaceholderText('搜索用户、部门或角色')
+    fireEvent.change(search, { target: { value: 'bob' } })
+    expect(within(screen.getByRole('region', { name: '用户详情' })).getByText('用户B')).toBeTruthy()
+    expect(screen.queryByText('用户A')).toBeNull()
+    fireEvent.change(search, { target: { value: 'NO-MATCH' } })
+    expect(screen.getByText('没有匹配的结果')).toBeTruthy()
+    expect(screen.queryByRole('button', { name: '编辑资料' })).toBeNull()
+    expect(screen.queryByRole('button', { name: '重置密码' })).toBeNull()
+    await userEvent.click(screen.getByRole('button', { name: '清空筛选' }))
+    expect(search).toHaveValue('')
+    expect(await screen.findAllByText('用户A')).toHaveLength(2)
+  })
+
   it('resets the create form each time the modal opens', async () => {
     const user = userEvent.setup()
     render(<OrganizationUsersPage currentUser={mockCurrentUser} />)

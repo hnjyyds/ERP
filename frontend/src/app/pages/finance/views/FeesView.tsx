@@ -551,15 +551,10 @@ export function FeesView({ model, shell }: Props) {
                     />
                   </label>
                   <label>
-                    {t('finance.fee.field.partnerFeeInvoiceId')}
+                    {t('finance.fee.field.feeInvoiceNo')}
                     <Input
-                      value={feePaymentRequestForm.partner_fee_invoice_id}
-                      onChange={(event) =>
-                        setFeePaymentRequestForm({
-                          ...feePaymentRequestForm,
-                          partner_fee_invoice_id: event.target.value,
-                        })
-                      }
+                      readOnly
+                      value={partnerFeeInvoices.find((invoice) => invoice.id === feePaymentRequestForm.partner_fee_invoice_id)?.invoice_no ?? selectedPartnerFeeInvoice?.invoice_no ?? ''}
                     />
                   </label>
                   <label>
@@ -711,6 +706,7 @@ export function FeesView({ model, shell }: Props) {
             <section className="finance-allocation-history">
               <strong>{t('finance.fee.panel.paymentRequestList')}</strong>
               <Table<FeePaymentRequest>
+                scroll={{ x: 1000 }}
                 columns={[
                   {
                     title: t('finance.fee.table.requestNo'),

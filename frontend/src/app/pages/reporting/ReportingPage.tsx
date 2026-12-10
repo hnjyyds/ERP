@@ -19,9 +19,10 @@ import {
   reportingDocumentTypeOptions,
   reportingStatusOptions,
 } from '@/shared/formOptions'
-import { FormSelect, Metric, PanelTitle } from '@/shared/ui'
-import { ListEmptyState } from '@/shared/ui/ListEmptyState'
+import { FormSelect, Metric, PanelTitle, RemoteSelect } from '@/shared/ui'
+import { ListEmptyState, ListRefreshError } from '@/shared/ui/ListEmptyState'
 import { Button, Input, Table, Tag } from 'antd'
+import { fetchCustomerSelectOptions, resolveCustomerSelectOption, fetchSupplierSelectOptions, resolveSupplierSelectOption, fetchUserSelectOptions, resolveUserSelectOption } from '@/shared/entityOptions'
 import {
   ArrowRight,
   BarChart3,
@@ -319,6 +320,7 @@ export function ReportingPage({ onNavigate }: ModuleNavigationProps) {
   return (
     <section className="reporting-page">
       <div className="summary-strip" aria-label={t('reporting.pageAria')}>
+        {approvals ? (<>
         <Metric label={t('reporting.metric.documents')} value={approvals?.total ?? 0} />
         <Metric
           label={t('reporting.metric.pending')}
@@ -330,6 +332,7 @@ export function ReportingPage({ onNavigate }: ModuleNavigationProps) {
           label={t('reporting.metric.documentTypes')}
           value={approvals?.type_summaries.length ?? 0}
         />
+        </>) : null}
       </div>
 
 
@@ -378,10 +381,13 @@ export function ReportingPage({ onNavigate }: ModuleNavigationProps) {
             </label>
             <label>
               {t('reporting.field.applicant')}
-              <Input
+              <RemoteSelect
+                id="reporting-applicant"
+                ariaLabel={t('reporting.field.applicant')}
+                fetchOptions={fetchUserSelectOptions}
+                resolveOption={resolveUserSelectOption}
                 value={applicantUserFilter}
-                placeholder={t('reporting.filter.applicantPlaceholder')}
-                onChange={(event) => setApplicantUserFilter(event.target.value)}
+                onChange={setApplicantUserFilter}
               />
             </label>
             <label>
@@ -408,7 +414,9 @@ export function ReportingPage({ onNavigate }: ModuleNavigationProps) {
             </Button>
           </form>
 
+          <ListRefreshError error={approvalsLoadError} hasData={Boolean(approvals)} onRetry={() => void loadApprovals()} />
           <Table<ApprovalDocument>
+            scroll={{ x: 1400 }}
             locale={{
               emptyText: (
                 <ListEmptyState
@@ -576,26 +584,35 @@ export function ReportingPage({ onNavigate }: ModuleNavigationProps) {
             </label>
             <label>
               {t('reporting.statistics.filter.customer')}
-              <Input
+              <RemoteSelect
+                id="reporting-customer"
+                ariaLabel={t('reporting.statistics.filter.customer')}
+                fetchOptions={fetchCustomerSelectOptions}
+                resolveOption={resolveCustomerSelectOption}
                 value={statisticsCustomerFilter}
-                placeholder={t('reporting.statistics.filter.customerPlaceholder')}
-                onChange={(event) => setStatisticsCustomerFilter(event.target.value)}
+                onChange={setStatisticsCustomerFilter}
               />
             </label>
             <label>
               {t('reporting.statistics.filter.supplier')}
-              <Input
+              <RemoteSelect
+                id="reporting-supplier"
+                ariaLabel={t('reporting.statistics.filter.supplier')}
+                fetchOptions={fetchSupplierSelectOptions}
+                resolveOption={resolveSupplierSelectOption}
                 value={statisticsSupplierFilter}
-                placeholder={t('reporting.statistics.filter.supplierPlaceholder')}
-                onChange={(event) => setStatisticsSupplierFilter(event.target.value)}
+                onChange={setStatisticsSupplierFilter}
               />
             </label>
             <label>
               {t('reporting.statistics.filter.salesperson')}
-              <Input
+              <RemoteSelect
+                id="reporting-sales"
+                ariaLabel={t('reporting.statistics.filter.salesperson')}
+                fetchOptions={fetchUserSelectOptions}
+                resolveOption={resolveUserSelectOption}
                 value={statisticsSalesFilter}
-                placeholder={t('reporting.statistics.filter.salespersonPlaceholder')}
-                onChange={(event) => setStatisticsSalesFilter(event.target.value)}
+                onChange={setStatisticsSalesFilter}
               />
             </label>
             <Button htmlType="submit" icon={<Search size={16} />} loading={loadingStatistics}>
@@ -606,7 +623,7 @@ export function ReportingPage({ onNavigate }: ModuleNavigationProps) {
             </Button>
           </form>
 
-          <div className="summary-strip reporting-stat-strip">
+          {statistics ? <div className="summary-strip reporting-stat-strip">
             <Metric
               label={t('reporting.statistics.metric.exportContract')}
               value={formatFinanceAmount(
@@ -635,9 +652,15 @@ export function ReportingPage({ onNavigate }: ModuleNavigationProps) {
                 statisticsSummary?.currency_label,
               )}
             />
-          </div>
+          </div> : null}
 
+          {statisticsSummary && (!statisticsSummary.currency_label || ['-', '多币种'].includes(statisticsSummary.currency_label)) ? (
+            <p className="muted-text">{t('reporting.statistics.mixedCurrencyNotice')}</p>
+          ) : null}
+
+          <ListRefreshError error={statisticsLoadError} hasData={Boolean(statistics)} onRetry={() => void loadStatistics()} />
           <Table<CustomerShipmentStatistic>
+            scroll={{ x: 850 }}
             locale={{
               emptyText: (
                 <ListEmptyState
@@ -682,6 +705,7 @@ export function ReportingPage({ onNavigate }: ModuleNavigationProps) {
             title={t('reporting.statistics.salesMonthlyTitle')}
           />
           <Table<SalesMonthlyShipmentStatistic>
+            scroll={{ x: 750 }}
             locale={{
               emptyText: (
                 <ListEmptyState
@@ -801,6 +825,7 @@ export function ReportingPage({ onNavigate }: ModuleNavigationProps) {
           />
           <div className="reporting-drilldown-stack">
             <Table<ShipmentStatisticItem>
+            scroll={{ x: 1100 }}
               locale={{
                 emptyText: (
                   <ListEmptyState
@@ -852,6 +877,7 @@ export function ReportingPage({ onNavigate }: ModuleNavigationProps) {
               size="small"
             />
             <Table<ReportDocumentStatistic>
+            scroll={{ x: 1000 }}
               locale={{
                 emptyText: (
                   <ListEmptyState

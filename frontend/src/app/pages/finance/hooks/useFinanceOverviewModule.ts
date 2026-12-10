@@ -11,13 +11,16 @@ export function useFinanceOverviewModule(env: Pick<FinanceModuleEnv, 'setError'>
   const [overview, setOverview] = useState<FinanceOverview | null>(null)
 
   const [loading, setLoading] = useState(false)
+  const [loadError, setLoadError] = useState(false)
 
   async function loadOverview() {
     setLoading(true)
+    setLoadError(false)
     setError('')
     try {
       setOverview(await getFinanceOverview())
     } catch (caught) {
+      setLoadError(true)
       showError(caught, t('finance.overview.message.loadFailed'))
     } finally {
       setLoading(false)
@@ -34,6 +37,7 @@ export function useFinanceOverviewModule(env: Pick<FinanceModuleEnv, 'setError'>
     currencyLabel,
     loadOverview,
     loading,
+    loadError,
     overview,
     profitAmount,
     summary,

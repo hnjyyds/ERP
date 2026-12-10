@@ -19,6 +19,7 @@ export function FinanceHomeView({ shell }: Props) {
           <button
             key={card.module}
             className="finance-module-card"
+            aria-busy={card.metricLoading || undefined}
             type="button"
             onClick={() => goModule(card.module)}
           >
