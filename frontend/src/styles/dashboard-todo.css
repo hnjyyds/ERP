@@ -755,6 +755,13 @@
   transform: translateY(-1px);
 }
 
+@media (max-width: 768px) {
+  .todo-assignee-button {
+    min-width: 44px;
+    min-height: 44px;
+  }
+}
+
 .todo-assignee-menu {
   position: absolute;
   right: 14px;

@@ -256,6 +256,8 @@
     }
   },
   "dashboard": {
+    "assigneesLoading": "正在加载人员",
+    "assigneesLoadFailed": "人员列表加载失败，请重试。当前草稿会保留。",
     "aria": "工作台",
     "announcement": "公告",
     "todo": "待办",
@@ -911,6 +913,7 @@
         "statusDate": "状态/日期",
         "ports": "出运港口",
         "vesselContainer": "船名/箱号",
+        "profitScopeHint": "预计利润按应收金额减预计付款、加退税、减杂费分摊计算；锁定结算还包含合作伙伴费和手工成本。最终毛利请查看“结算核算”。",
         "financeOverview": "收付款和利润概览",
         "approvalSection": "出货审批",
         "reminderTitle": "出货提醒",
@@ -995,10 +998,10 @@
         "allStatuses": "全部状态",
         "typeFilter": "入库类型",
         "allTypes": "全部类型",
-        "supplierFilter": "供应商标识",
+        "supplierFilter": "供应商",
         "supplierFilterAria": "供应商筛选",
         "supplierFilterPlaceholder": "输入供应商编号或名称",
-        "contractFilter": "采购合同 ID",
+        "contractFilter": "采购合同",
         "contractFilterPlaceholder": "输入采购合同号",
         "query": "查询",
         "generateSchedule": "生成/排库位",
@@ -1084,8 +1087,8 @@
         "draftCount": "草稿",
         "submittedCount": "待审批",
         "approvedCount": "已审批",
-        "availableQuantity": "可用库存",
-        "pendingQuantity": "待检库存"
+        "availableQuantity": "可用库存（库存查询）",
+        "pendingQuantity": "待检库存（库存查询）"
       },
       "list": {
         "title": "入库单",
@@ -1248,10 +1251,10 @@
         "allTypes": "全部类型",
         "sourceTypeFilter": "来源类型",
         "allSourceTypes": "全部来源",
-        "customerFilter": "客户标识",
+        "customerFilter": "客户",
         "customerFilterPlaceholder": "输入客户编号或名称",
-        "sourceIdFilter": "来源单 ID",
-        "sourceIdFilterPlaceholder": "输入出货单号",
+        "sourceIdFilter": "来源单",
+        "sourceIdFilterPlaceholder": "按来源单号搜索",
         "query": "查询",
         "generateSchedule": "生成/排库位",
         "loadFailed": "出库计划加载失败"
@@ -1335,7 +1338,7 @@
         "submittedCount": "待审批",
         "approvedCount": "已出库",
         "outboundQuantity": "出库数量",
-        "availableQuantity": "可用库存"
+        "availableQuantity": "可用库存（库存查询）"
       },
       "list": {
         "title": "出库单",
@@ -1347,10 +1350,10 @@
         "allModes": "全部模式",
         "typeFilter": "出库类型",
         "allTypes": "全部类型",
-        "customerFilter": "客户标识",
+        "customerFilter": "客户",
         "customerFilterPlaceholder": "输入客户编号或名称",
-        "sourceIdFilter": "来源单 ID",
-        "sourceIdFilterPlaceholder": "输入出货单号",
+        "sourceIdFilter": "来源单",
+        "sourceIdFilterPlaceholder": "按来源单号搜索",
         "query": "查询",
         "generateOrApprove": "生成/审批出库单",
         "loadFailed": "货物出库加载失败"
@@ -1464,7 +1467,8 @@
         "allStatuses": "全部状态",
         "search": "查询",
         "create": "新建盘点单",
-        "loadFailed": "盘点单加载失败"
+        "loadFailed": "盘点单加载失败",
+        "title": "盘点单列表"
       },
       "status": {
         "draft": "草稿",
@@ -1503,6 +1507,7 @@
         "title": "新建盘点单",
         "warehouse": "仓库",
         "location": "库位",
+        "manualLocation": "手动填写新库位",
         "warehouseId": "仓库标识",
         "warehouseName": "仓库名称",
         "locationId": "库位标识",
@@ -1530,6 +1535,10 @@
         "success": "盘点单已审批",
         "failed": "盘点单审批失败"
       }
+    },
+    "common": {
+      "locationSelectionHint": "先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。",
+      "inventoryScope": "库存数量按库存搜索条件统计，不随单据筛选变化。"
     }
   },
   "purchase": {
@@ -2080,7 +2089,8 @@
         "completedPlans": "已完成计划",
         "overduePlans": "逾期计划",
         "completedNodes": "完成节点",
-        "overdueNodes": "逾期节点"
+        "overdueNodes": "逾期节点（可见范围）",
+        "overdueScope": "逾期节点按最近一次逾期查询的截至日期统计可见范围，不随计划列表筛选变化。"
       },
       "list": {
         "title": "采购跟单计划",
@@ -2088,9 +2098,9 @@
         "searchPlaceholder": "采购合同 / 供应商",
         "statusFilter": "整体状态",
         "allStatuses": "全部状态",
-        "supplierFilter": "供应商标识",
+        "supplierFilter": "供应商",
         "supplierFilterPlaceholder": "输入供应商编号或名称",
-        "contractFilter": "采购合同 ID",
+        "contractFilter": "采购合同",
         "contractFilterPlaceholder": "输入采购合同号",
         "query": "查询",
         "configureGenerate": "配置/生成",
@@ -2908,9 +2918,9 @@
       "field": {
         "documentNo": "核销单号",
         "receivedAt": "领用日期",
-        "shipmentPlanId": "出运单标识",
+        "shipmentPlanId": "关联出运单",
         "shipmentNo": "出运单号",
-        "ownerUserId": "业务员标识",
+        "ownerUserId": "业务员",
         "ownerUserName": "业务员姓名",
         "customerName": "客户名称",
         "validUntil": "有效期至",
@@ -3130,7 +3140,8 @@
         "customer": "客户",
         "settlementDate": "结算日",
         "salesIncome": "收入",
-        "cost": "成本",
+        "cost": "采购成本",
+        "partnerFee": "合作伙伴费",
         "taxRefund": "退税",
         "miscFee": "杂费",
         "manualCost": "手工成本",
@@ -3388,6 +3399,8 @@
         "drilldown": "下钻"
       },
       "empty": {
+        "scopeTitle": "当前统计范围没有记录",
+        "scopeDescription": "可调整筛选条件或切换报表查看",
         "drilldownSource": "未找到可下钻来源"
       },
       "message": {
@@ -3399,6 +3412,10 @@
         "drilldownFailed": "报表下钻失败"
       },
       "drilldown": {
+        "bankReceipt": "银行水单",
+        "paymentRequest": "付款申请",
+        "feePaymentRequest": "付费申请",
+        "verificationDocument": "核销单",
         "aria": "报表下钻",
         "title": "来源下钻",
         "sourceNo": "来源编号",
@@ -3476,7 +3493,9 @@
         "payableAmount": "应付成本",
         "profitAmount": "预计利润",
         "invoiceNoticeCount": "开票通知",
-        "sampleFeeAmount": "样品费用"
+        "sampleFeeAmount": "样品费用",
+        "countLoading": "读取中",
+        "countUnavailable": "数量暂不可用"
       },
       "card": {
         "overview": {
@@ -3529,7 +3548,9 @@
           "caption": "水单、收付与退税统计报表",
           "metricLabel": "报表"
         }
-      }
+      },
+      "cardCountsLoadFailed": "部分入口数量未能读取",
+      "cardCountsRetryHint": "可以重试，或进入对应模块查看。"
     }
   },
   "sample": {
@@ -3574,15 +3595,15 @@
       "metric": {
         "requestCount": "打样单",
         "inProgressCount": "进行中",
-        "progressCount": "进度记录",
-        "feeCount": "费用记录"
+        "progressCount": "进度记录（选中单据）",
+        "feeCount": "费用记录（选中单据）"
       },
       "filter": {
         "search": "打样搜索",
         "searchPlaceholder": "编号 / 报价号 / 客户 / 产品 / 供应商",
         "status": "打样状态筛选",
         "allStatuses": "全部状态",
-        "customer": "打样客户筛选",
+        "customer": "客户",
         "customerPlaceholder": "输入客户编号或名称",
         "dateFrom": "打样起始日期",
         "dateTo": "打样截止日期"
@@ -3744,17 +3765,17 @@
       "metric": {
         "sampleCount": "样品",
         "confirmSampleCount": "确认样",
-        "imageCount": "图片（当前列表）",
-        "retainedCount": "留样（当前列表，按单位分列）"
+        "imageCount": "图片（当前页）",
+        "retainedCount": "留样（当前页，按单位分列）"
       },
       "filter": {
         "search": "样品搜索",
         "searchPlaceholder": "编号 / 产品 / 客户 / 供应商",
         "type": "样品分类筛选",
         "allTypes": "全部分类",
-        "customer": "样品客户筛选",
+        "customer": "客户",
         "customerPlaceholder": "输入客户编号或名称",
-        "purchaseContract": "采购合同筛选",
+        "purchaseContract": "采购合同",
         "purchaseContractPlaceholder": "输入采购合同号"
       },
       "action": {
@@ -3904,8 +3925,9 @@
         "deliveryCount": "寄样单",
         "pendingCount": "待审核",
         "approvedCount": "已审核",
-        "totalQuantity": "寄样数量",
-        "feeTotal": "费用"
+        "totalQuantity": "寄样数量（统计范围）",
+        "feeTotal": "费用（已审核）",
+        "scopeHint": "单据指标随列表筛选变化。寄样数量与报表导出按客户、快递公司和日期覆盖各状态，不受关键词和审核状态筛选影响；导出最多 500 条。费用仅含已审核或已寄出记录，使用同一客户、快递和日期范围。"
       },
       "filter": {
         "search": "寄样搜索",
@@ -3919,7 +3941,7 @@
       },
       "action": {
         "query": "查询",
-        "export": "导出寄样",
+        "export": "导出寄样报表",
         "create": "新增寄样单",
         "viewDetail": "查看详情",
         "backToList": "返回列表",
@@ -3943,7 +3965,7 @@
       "field": {
         "code": "寄样单号",
         "deliveryDate": "寄样日期",
-        "customerId": "客户标识",
+        "customerId": "客户",
         "customerName": "客户名称",
         "supplier": "供应商",
         "factory": "工厂",
@@ -4366,7 +4388,7 @@
         "rescheduleReason": "调整原因"
       },
       "panel": {
-        "listTitle": "我的 QC 任务"
+        "listTitle": "任务列表"
       },
       "table": {
         "code": "QC 任务单号",
@@ -4850,7 +4872,7 @@
       },
       "message": {
         "loadFailed": "MCP 配置加载失败",
-        "loadFailedDescription": "请确认当前账号具备系统管理员权限后重试。",
+        "loadFailedDescription": "请检查网络连接和当前账号的系统管理权限，然后重试。",
         "copied": "{label}已复制",
         "copyFailed": "复制失败，请手动选择内容",
         "tokenHidden": "令牌已隐藏",
@@ -4899,7 +4921,7 @@
     "field": {
       "documentType": "单据类型",
       "approvalStatus": "审批状态",
-      "applicant": "申请人标识",
+      "applicant": "申请人",
       "dateFrom": "开始日期",
       "dateTo": "结束日期"
     },
@@ -4955,11 +4977,11 @@
         "dateFrom": "统计开始",
         "dateTo": "统计结束",
         "status": "统计状态",
-        "customer": "客户标识",
+        "customer": "客户",
         "customerPlaceholder": "输入客户编号或名称",
-        "supplier": "供应商标识",
+        "supplier": "供应商",
         "supplierPlaceholder": "输入供应商编号或名称",
-        "salesperson": "业务员标识",
+        "salesperson": "业务员",
         "salespersonPlaceholder": "输入业务员编号"
       },
       "action": {
@@ -4979,7 +5001,8 @@
         "exportContract": "查看出口合同",
         "purchaseContract": "查看采购合同",
         "shipment": "查看出货明细"
-      }
+      },
+      "mixedCurrencyNotice": "汇总涉及不同币种，未进行汇率折算；请按下方明细中的币种分别核对金额。"
     },
     "module": {
       "ready": "React 工作台入口已就绪"

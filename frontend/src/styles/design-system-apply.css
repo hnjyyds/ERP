@@ -1115,10 +1115,68 @@ body .ant-select-dropdown {
   }
 
   /* 手机端图标按钮宽度也要到触摸规格，不能只改高度。 */
+  body .ant-select .ant-select-clear {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: var(--ui-touch-height);
+    height: var(--ui-touch-height);
+    margin-top: calc(var(--ui-touch-height) / -2);
+    inset-inline-end: 0;
+  }
+
+  /* 扩大命中区，不放大 12px 图标或它原有的背景圆。 */
+  body .ant-select .ant-select-clear,
+  body .ant-select:hover .ant-select-clear {
+    background: transparent;
+    border-radius: 0;
+  }
+
+  body .ant-select .ant-select-clear > .anticon {
+    margin-inline-start: var(--ui-space-2);
+    border-radius: 50%;
+    background: var(--ant-color-bg-base, #fff);
+  }
+
+  body .ant-select:has(.ant-select-clear) .ant-select-content {
+    padding-inline-end: calc((var(--ui-touch-height) - 12px) / 2 + 4px);
+  }
+
+  body .ant-input-affix-wrapper:has(.ant-input-clear-icon) {
+    padding-inline-end: var(--ui-touch-height);
+  }
+
+  body .ant-input-affix-wrapper .ant-input-clear-icon {
+    position: absolute;
+    top: 50%;
+    inset-inline-end: 0;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex: none;
+    width: var(--ui-touch-height);
+    min-width: var(--ui-touch-height);
+    height: var(--ui-touch-height);
+    margin-top: calc(var(--ui-touch-height) / -2);
+    margin-inline: 0;
+    border-radius: 0;
+    background: transparent;
+  }
+
+  body .ant-input-affix-wrapper .ant-input-clear-icon > .anticon {
+    margin-inline-start: 12px;
+  }
+
   body .toolbar-icon-button.ant-btn {
     width: var(--ui-touch-height);
     min-width: var(--ui-touch-height);
     height: var(--ui-touch-height);
+  }
+
+  body section.quality-inspection-page .qc-filter-toolbar .filter-actions .ant-btn.ant-btn-icon-only,
+  body .stocktake-line > .ant-btn-icon-only {
+    min-width: var(--ui-touch-height);
+    min-height: var(--ui-touch-height);
   }
 
   /* 列设置等下拉菜单的整行可点击区域达到触摸规格。 */
@@ -1893,6 +1951,12 @@ body .audit-page .audit-filters > .filter-actions .ant-btn {
   .ant-picker-dropdown .ant-picker-panel-container {
     max-width: calc(100vw - 8px);
   }
+
+  .audit-date-range-popup .ant-picker-panel-container {
+    max-height: min(360px, calc(100dvh - 120px));
+    overflow-y: auto;
+    overscroll-behavior: contain;
+  }
 }
 
 /* 列表页辅助说明：与标题、筛选栏拉开层级和间距，不再和主内容同权重。 */
@@ -1982,4 +2046,61 @@ body .list-filters > .ant-btn {
 .inline-link:hover,
 .inline-link:focus-visible {
   color: color-mix(in srgb, var(--ui-primary) 82%, #000);
+}
+
+/* 结束日程与公告仍是可阅读业务信息，不使用禁用控件的浅色。 */
+body .dashboard-timeline .dashboard-timeline-time small,
+body .dashboard-timeline .dashboard-timeline-countdown.done,
+body .dashboard-timeline .dashboard-timeline-countdown.muted,
+body .dashboard-timeline .dashboard-timeline-note,
+body .dashboard-announcement-card p,
+body .dashboard-reminder > div:first-child > span,
+body .dashboard-assignee-option small,
+body .dashboard-shortcut-empty .dashboard-shortcut span {
+  color: var(--ui-text-secondary);
+}
+
+body .topbar-bell-button .ant-badge-count {
+  background-color: #b42318;
+}
+
+body .dashboard-reminder-actions .ant-tag.ant-tag-filled.ant-tag-gold {
+  color: #874d00;
+}
+
+/* Readable supporting copy must not inherit the table placeholder disabled color. */
+body .ui-empty-state .ui-empty-state-description,
+body .finance-page .ant-descriptions-item-label {
+  color: var(--ui-text-muted);
+}
+
+body .ant-pagination .ant-pagination-item-active a,
+body .ant-pagination .ant-pagination-item-active:hover a {
+  color: var(--ui-primary);
+}
+
+/* Match the filled/disabled states in Ant Design's own selectors. */
+body .finance-page .ant-tag.ant-tag-filled.ant-tag-gold:not(.ant-tag-disabled),
+body .finance-page .ant-tag.ant-tag-filled.ant-tag-warning:not(.ant-tag-disabled) {
+  color: #874d00;
+}
+
+body .reporting-page .ant-tag.ant-tag-filled.ant-tag-processing:not(.ant-tag-disabled) {
+  color: #0958d9;
+}
+
+body .reporting-page .ant-btn-link:not(:disabled),
+body .reporting-page .ant-btn-link:not(:disabled):hover {
+  color: var(--ui-primary);
+}
+
+body .ant-table-wrapper .ant-table-tbody > tr.ant-table-placeholder,
+body .ant-table-placeholder .ant-empty-description,
+body .ant-table-wrapper .ant-table-placeholder .ant-table-expanded-row-fixed {
+  color: var(--ui-text-muted);
+}
+
+body .ant-select.ant-select-single.ant-select-open:not(.ant-select-disabled) .ant-select-content-has-value,
+body .ant-select.ant-select-single.ant-select-open:not(.ant-select-disabled) .ant-select-selection-item {
+  color: var(--ui-text-muted);
 }

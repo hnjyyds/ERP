@@ -256,6 +256,8 @@
     }
   },
   "dashboard": {
+    "assigneesLoading": "Loading people",
+    "assigneesLoadFailed": "Could not load people. Retry without losing your draft.",
     "aria": "Dashboard",
     "announcement": "Announcements",
     "todo": "Tasks",
@@ -911,6 +913,7 @@
         "statusDate": "Status / Date",
         "ports": "Ports",
         "vesselContainer": "Vessel / Container no.",
+        "profitScopeHint": "Estimated profit equals receivables minus expected payments, plus tax refunds and minus allocated miscellaneous fees. Locked settlements also include partner fees and manual costs. See Settlement & Profit for final gross profit.",
         "financeOverview": "Receipts, payments, and profit overview",
         "approvalSection": "Shipment approval",
         "reminderTitle": "Shipment reminders",
@@ -998,7 +1001,7 @@
         "supplierFilter": "Supplier",
         "supplierFilterAria": "Supplier filter",
         "supplierFilterPlaceholder": "Enter supplier code or name",
-        "contractFilter": "Purchase contract ID",
+        "contractFilter": "Purchase contract",
         "contractFilterPlaceholder": "Enter purchase contract no.",
         "query": "Search",
         "generateSchedule": "Generate / assign location",
@@ -1084,8 +1087,8 @@
         "draftCount": "Draft",
         "submittedCount": "Pending approval",
         "approvedCount": "Approved",
-        "availableQuantity": "Available stock",
-        "pendingQuantity": "Pending inspection stock"
+        "availableQuantity": "Available stock (inventory query)",
+        "pendingQuantity": "Pending stock (inventory query)"
       },
       "list": {
         "title": "Inbound orders",
@@ -1250,8 +1253,8 @@
         "allSourceTypes": "All sources",
         "customerFilter": "Customer",
         "customerFilterPlaceholder": "Enter customer code or name",
-        "sourceIdFilter": "Source order ID",
-        "sourceIdFilterPlaceholder": "Enter shipment order no.",
+        "sourceIdFilter": "Source document",
+        "sourceIdFilterPlaceholder": "Search by source document number",
         "query": "Search",
         "generateSchedule": "Generate / assign location",
         "loadFailed": "Failed to load outbound plans"
@@ -1335,7 +1338,7 @@
         "submittedCount": "Pending approval",
         "approvedCount": "Outbound completed",
         "outboundQuantity": "Outbound quantity",
-        "availableQuantity": "Available stock"
+        "availableQuantity": "Available stock (inventory query)"
       },
       "list": {
         "title": "Outbound orders",
@@ -1347,10 +1350,10 @@
         "allModes": "All modes",
         "typeFilter": "Outbound type",
         "allTypes": "All types",
-        "customerFilter": "Customer ID",
+        "customerFilter": "Customer",
         "customerFilterPlaceholder": "Enter customer code or name",
-        "sourceIdFilter": "Source order ID",
-        "sourceIdFilterPlaceholder": "Enter shipment no.",
+        "sourceIdFilter": "Source document",
+        "sourceIdFilterPlaceholder": "Search by source document number",
         "query": "Search",
         "generateOrApprove": "Generate / approve outbound order",
         "loadFailed": "Failed to load outbound orders"
@@ -1464,7 +1467,8 @@
         "allStatuses": "All statuses",
         "search": "Search",
         "create": "New stocktake",
-        "loadFailed": "Failed to load stocktakes"
+        "loadFailed": "Failed to load stocktakes",
+        "title": "Stocktake orders"
       },
       "status": {
         "draft": "Draft",
@@ -1503,6 +1507,7 @@
         "title": "New stocktake",
         "warehouse": "Warehouse",
         "location": "Location",
+        "manualLocation": "Enter a new location manually",
         "warehouseId": "Warehouse ID",
         "warehouseName": "Warehouse name",
         "locationId": "Location ID",
@@ -1530,6 +1535,10 @@
         "success": "Stocktake approved",
         "failed": "Failed to approve stocktake"
       }
+    },
+    "common": {
+      "locationSelectionHint": "Choose a warehouse, then its location. Choose the location again after clearing or changing the warehouse.",
+      "inventoryScope": "Inventory quantities follow the inventory search, independently of document filters."
     }
   },
   "purchase": {
@@ -2080,7 +2089,8 @@
         "completedPlans": "Completed plans",
         "overduePlans": "Overdue plans",
         "completedNodes": "Completed nodes",
-        "overdueNodes": "Overdue nodes"
+        "overdueNodes": "Overdue nodes (visible scope)",
+        "overdueScope": "Overdue nodes use the visible scope and cutoff date of the most recent overdue query, independently of plan-list filters."
       },
       "list": {
         "title": "Purchase follow-up plans",
@@ -2088,9 +2098,9 @@
         "searchPlaceholder": "Purchase contract / supplier",
         "statusFilter": "Overall status",
         "allStatuses": "All statuses",
-        "supplierFilter": "Supplier ID",
+        "supplierFilter": "Supplier",
         "supplierFilterPlaceholder": "Enter supplier code or name",
-        "contractFilter": "Purchase contract ID",
+        "contractFilter": "Purchase contract",
         "contractFilterPlaceholder": "Enter purchase contract number",
         "query": "Search",
         "configureGenerate": "Configure / Generate",
@@ -2908,9 +2918,9 @@
       "field": {
         "documentNo": "Verification Doc No.",
         "receivedAt": "Issue Date",
-        "shipmentPlanId": "Shipment ID",
+        "shipmentPlanId": "Linked shipment",
         "shipmentNo": "Shipment No.",
-        "ownerUserId": "Salesperson ID",
+        "ownerUserId": "Salesperson",
         "ownerUserName": "Salesperson Name",
         "customerName": "Customer Name",
         "validUntil": "Valid Until",
@@ -3130,7 +3140,8 @@
         "customer": "Customer",
         "settlementDate": "Settlement Date",
         "salesIncome": "Income",
-        "cost": "Cost",
+        "cost": "Purchase Cost",
+        "partnerFee": "Partner Fees",
         "taxRefund": "Tax Refund",
         "miscFee": "Misc. Fee",
         "manualCost": "Manual Cost",
@@ -3388,6 +3399,8 @@
         "drilldown": "Drilldown"
       },
       "empty": {
+        "scopeTitle": "No records in this reporting scope",
+        "scopeDescription": "Adjust the filters or switch reports to view other records",
         "drilldownSource": "No drilldown source found"
       },
       "message": {
@@ -3399,6 +3412,10 @@
         "drilldownFailed": "Failed to drill down report"
       },
       "drilldown": {
+        "bankReceipt": "Bank Receipt",
+        "paymentRequest": "Payment Request",
+        "feePaymentRequest": "Fee Payment Request",
+        "verificationDocument": "Verification Document",
         "aria": "Report drilldown",
         "title": "Source Drilldown",
         "sourceNo": "Source No.",
@@ -3476,7 +3493,9 @@
         "payableAmount": "Payable Costs",
         "profitAmount": "Estimated Profit",
         "invoiceNoticeCount": "Invoice Notices",
-        "sampleFeeAmount": "Sample Fees"
+        "sampleFeeAmount": "Sample Fees",
+        "countLoading": "Loading",
+        "countUnavailable": "Count unavailable"
       },
       "card": {
         "overview": {
@@ -3529,7 +3548,9 @@
           "caption": "Receipt, payment, and tax refund statistics reports",
           "metricLabel": "Reports"
         }
-      }
+      },
+      "cardCountsLoadFailed": "Some module counts could not be loaded",
+      "cardCountsRetryHint": "Retry, or open the corresponding module."
     }
   },
   "sample": {
@@ -3574,15 +3595,15 @@
       "metric": {
         "requestCount": "Sample Requests",
         "inProgressCount": "In Progress",
-        "progressCount": "Progress Records",
-        "feeCount": "Fee Records"
+        "progressCount": "Progress records (selected order)",
+        "feeCount": "Fee records (selected order)"
       },
       "filter": {
         "search": "Sample request search",
         "searchPlaceholder": "Code / Quotation No. / Customer / Product / Supplier",
         "status": "Sample request status",
         "allStatuses": "All statuses",
-        "customer": "Sample request customer",
+        "customer": "Customer",
         "customerPlaceholder": "Enter customer code or name",
         "dateFrom": "Sample request start date",
         "dateTo": "Sample request end date"
@@ -3744,15 +3765,15 @@
       "metric": {
         "sampleCount": "Samples",
         "confirmSampleCount": "Confirmation Samples",
-        "imageCount": "Images (current list)",
-        "retainedCount": "Retained (current list, by unit)"
+        "imageCount": "Images (current page)",
+        "retainedCount": "Retained samples (current page, by unit)"
       },
       "filter": {
         "search": "Sample search",
         "searchPlaceholder": "Code / Product / Customer / Supplier",
         "type": "Sample category",
         "allTypes": "All categories",
-        "customer": "Sample customer",
+        "customer": "Customer",
         "customerPlaceholder": "Enter customer code or name",
         "purchaseContract": "Purchase contract",
         "purchaseContractPlaceholder": "Enter purchase contract no."
@@ -3904,8 +3925,9 @@
         "deliveryCount": "Sample Deliveries",
         "pendingCount": "Pending Approval",
         "approvedCount": "Approved",
-        "totalQuantity": "Delivered Qty",
-        "feeTotal": "Fees"
+        "totalQuantity": "Sample quantity (report scope)",
+        "feeTotal": "Fees (approved deliveries)",
+        "scopeHint": "Document metrics follow the list filters. Quantity and report exports cover all statuses within the customer, courier and date scope, independently of keyword and approval-status filters. Exports contain up to 500 records. Fees use the same customer, courier and date scope but include approved or shipped deliveries only."
       },
       "filter": {
         "search": "Sample delivery search",
@@ -3919,7 +3941,7 @@
       },
       "action": {
         "query": "Search",
-        "export": "Export Deliveries",
+        "export": "Export Delivery Report",
         "create": "New Sample Delivery",
         "viewDetail": "View details",
         "backToList": "Back to list",
@@ -3943,7 +3965,7 @@
       "field": {
         "code": "Sample Delivery No.",
         "deliveryDate": "Delivery Date",
-        "customerId": "Customer ID",
+        "customerId": "Customer",
         "customerName": "Customer Name",
         "supplier": "Supplier",
         "factory": "Factory",
@@ -4366,7 +4388,7 @@
         "rescheduleReason": "Reschedule Reason"
       },
       "panel": {
-        "listTitle": "My QC Tasks"
+        "listTitle": "Task list"
       },
       "table": {
         "code": "QC Task No.",
@@ -4850,7 +4872,7 @@
       },
       "message": {
         "loadFailed": "Failed to load MCP settings",
-        "loadFailedDescription": "Confirm that the current account has system administrator permission, then try again.",
+        "loadFailedDescription": "Check your network connection and system administration permissions, then retry.",
         "copied": "{label} copied",
         "copyFailed": "Copy failed. Please select the content and copy it manually",
         "tokenHidden": "Token hidden",
@@ -4899,7 +4921,7 @@
     "field": {
       "documentType": "Document Type",
       "approvalStatus": "Approval Status",
-      "applicant": "Applicant ID",
+      "applicant": "Applicant",
       "dateFrom": "Start Date",
       "dateTo": "End Date"
     },
@@ -4955,11 +4977,11 @@
         "dateFrom": "Statistics Start",
         "dateTo": "Statistics End",
         "status": "Statistics Status",
-        "customer": "Customer ID",
+        "customer": "Customer",
         "customerPlaceholder": "Enter customer ID or name",
-        "supplier": "Supplier ID",
+        "supplier": "Supplier",
         "supplierPlaceholder": "Enter supplier ID or name",
-        "salesperson": "Salesperson ID",
+        "salesperson": "Salesperson",
         "salespersonPlaceholder": "Enter salesperson ID"
       },
       "action": {
@@ -4979,7 +5001,8 @@
         "exportContract": "View Export Contract",
         "purchaseContract": "View Purchase Contract",
         "shipment": "View Shipment Details"
-      }
+      },
+      "mixedCurrencyNotice": "These summaries include different currencies without conversion. Check each amount by its currency in the details below."
     },
     "module": {
       "ready": "React workspace entry is ready"

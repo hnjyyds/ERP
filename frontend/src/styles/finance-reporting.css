@@ -137,6 +137,44 @@
   accent-color: var(--erp-primary);
 }
 
+/* Checkbox filters use one clickable line, independent of stacked field labels. */
+body .finance-page .inline-filters.finance-report-filters > label.checkbox-line.finance-report-registered-filter {
+  display: flex;
+  flex: 0 0 auto;
+  flex-direction: row;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  cursor: pointer;
+}
+
+@media (min-width: 769px) {
+  body .finance-page .inline-filters.finance-report-filters > label.checkbox-line.finance-report-registered-filter {
+    min-height: var(--ui-control-height);
+  }
+
+  body .finance-page .inline-filters.finance-report-filters > label:not(.checkbox-line) {
+    min-width: 160px;
+    max-width: 260px;
+  }
+}
+
+body .finance-page .finance-report-registered-filter input[type='checkbox'] {
+  flex: 0 0 16px;
+  width: 16px;
+  min-width: 16px;
+  height: 16px;
+  min-height: 16px;
+  margin: 0;
+}
+
+body .finance-page .finance-report-registered-filter input[type='checkbox']:focus-visible {
+  /* The global input focus reset is important; this native checkbox has no
+     surrounding control border to carry the keyboard focus indication. */
+  outline: 2px solid var(--erp-primary) !important;
+  outline-offset: 3px;
+}
+
 .finance-side-panel {
   min-width: 0;
 }
@@ -301,6 +339,32 @@
   .compact-table td {
     padding-inline: 6px;
   }
+}
+
+.followup-detail-table-scroll {
+  width: 100%;
+  min-width: 0;
+  overflow-x: auto;
+}
+
+.followup-detail-table-scroll:focus-visible {
+  outline: 2px solid var(--ui-primary);
+  outline-offset: 2px;
+}
+
+.followup-detail-table-scroll .followup-node-table {
+  min-width: 1000px;
+}
+
+.followup-detail-table-scroll .followup-overdue-table {
+  min-width: 790px;
+}
+
+.followup-detail-table-scroll .followup-node-table td:nth-child(2),
+.followup-detail-table-scroll .followup-node-table td:nth-child(3),
+.followup-detail-table-scroll .followup-node-table td:nth-child(4),
+.followup-detail-table-scroll .followup-overdue-table td:nth-child(4) {
+  white-space: nowrap;
 }
 
 .followup-node-table th:last-child,

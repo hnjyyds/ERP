@@ -122,6 +122,10 @@ export function createCustomer(payload: CustomerCreatePayload): Promise<Customer
   })
 }
 
+export function getCustomer(customerId: string): Promise<Customer> {
+  return request<Customer>(`/masterdata/customers/${encodeURIComponent(customerId)}`)
+}
+
 export function updateCustomer(
   customerId: string,
   payload: CustomerUpdatePayload,

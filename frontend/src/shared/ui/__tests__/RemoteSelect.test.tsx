@@ -11,6 +11,33 @@ function deferredOptions() {
 }
 
 describe('RemoteSelect', () => {
+  it('搜索失败移除旧候选并给出常驻错误，重试沿用当前关键词', async () => {
+    const fetchOptions = vi.fn().mockResolvedValue([{ value: 'old', label: '旧候选' }])
+    render(<RemoteSelect fetchOptions={fetchOptions} ariaLabel="客户" />)
+    const input = screen.getByRole('combobox', { name: '客户' })
+    fireEvent.mouseDown(input)
+    expect(await screen.findByRole('option', { name: '旧候选' })).toBeTruthy()
+    fetchOptions.mockRejectedValueOnce(new TypeError('Failed to fetch'))
+    fireEvent.change(input, { target: { value: '新关键词' } })
+    expect(await screen.findByRole('alert')).toHaveTextContent('网络连接异常')
+    expect(screen.queryByRole('option', { name: '旧候选' })).toBeNull()
+    fetchOptions.mockResolvedValue([{ value: 'new', label: '新候选' }])
+    fireEvent.click(screen.getByRole('button', { name: /重\s*试/ }))
+    expect(await screen.findByRole('option', { name: '新候选' })).toBeTruthy()
+    expect(fetchOptions).toHaveBeenLastCalledWith('新关键词')
+    expect(screen.queryByRole('alert')).toBeNull()
+  })
+
+  it('候选读取失败时仍可显示按 ID 解析的已选业务名称', async () => {
+    const fetchOptions = vi.fn().mockRejectedValue(new TypeError('Failed to fetch'))
+    const resolveOption = vi.fn().mockResolvedValue({ value: 'saved', label: '已选客户名称' })
+    render(<RemoteSelect fetchOptions={fetchOptions} resolveOption={resolveOption} value="saved" ariaLabel="客户" />)
+    expect(await screen.findByText('已选客户名称')).toBeTruthy()
+    fireEvent.mouseDown(screen.getByRole('combobox', { name: '客户' }))
+    expect(await screen.findByRole('alert')).toHaveTextContent('网络连接异常')
+    expect(screen.getByText('已选客户名称')).toBeTruthy()
+  })
+
   it('较早搜索的迟到结果不能覆盖当前关键词候选', async () => {
     const older = deferredOptions()
     const newer = deferredOptions()

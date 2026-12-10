@@ -1,7 +1,8 @@
-import { Select, Tag as _Tag } from 'antd'
+import { Button, Select, Tag as _Tag } from 'antd'
 import { useCallback, useEffect, useRef, useState } from 'react'
 
 import { t } from '@/app/appI18n'
+import { resolveErrorMessage } from '@/shared/errors'
 
 export type RemoteSelectOption = {
   label: string
@@ -49,18 +50,26 @@ export function RemoteSelect({
 }: RemoteSelectProps) {
   const [options, setOptions] = useState<RemoteSelectOption[]>([])
   const [loading, setLoading] = useState(false)
+  const [loadError, setLoadError] = useState<string | null>(null)
   const [resolvedOption, setResolvedOption] = useState<RemoteSelectOption | null>(null)
   const mountedRef = useRef(false)
   const requestIdRef = useRef(0)
+  const queryRef = useRef('')
 
   const loadOptions = useCallback(
     async (query: string) => {
       const requestId = ++requestIdRef.current
+      queryRef.current = query
       setLoading(true)
+      setLoadError(null)
       try {
         const items = await fetchOptions(query)
         if (!mountedRef.current || requestId !== requestIdRef.current) return
         setOptions(items)
+      } catch (caught) {
+        if (mountedRef.current && requestId === requestIdRef.current) {
+          setLoadError(resolveErrorMessage(caught, t('common.empty.loadFailedTitle')))
+        }
       } finally {
         if (mountedRef.current && requestId === requestIdRef.current) setLoading(false)
       }
@@ -106,8 +115,21 @@ export function RemoteSelect({
       filterOption={false}
       id={id}
       loading={loading}
+      labelRender={(selected) =>
+        resolvedOptions.find((option) => option.value === selected.value)?.label ?? selected.label ?? selected.value
+      }
       notFoundContent={
-        loading ? t('common.remoteSelect.searching') : t('common.remoteSelect.noResults')
+        loading ? t('common.remoteSelect.searching') : loadError ? (
+          <div role="alert">
+            <p>{loadError}</p>
+            <Button
+              onMouseDown={(event) => event.preventDefault()}
+              onClick={() => void loadOptions(queryRef.current)}
+            >
+              {t('common.empty.retry')}
+            </Button>
+          </div>
+        ) : t('common.remoteSelect.noResults')
       }
       onChange={(nextValue, option) => {
         const raw = Array.isArray(option) ? option[0] : option
@@ -127,7 +149,7 @@ export function RemoteSelect({
           </div>
         )
       }}
-      options={resolvedOptions}
+      options={loading || loadError ? [] : resolvedOptions}
       placeholder={placeholder}
       showSearch
       status={status}

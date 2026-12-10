@@ -73,12 +73,10 @@
 }
 
 .finance-module-card-body small {
-  display: -webkit-box;
-  overflow: hidden;
+  display: block;
   color: var(--erp-muted);
   font-size: 12px;
   line-height: 1.45;
-  -webkit-box-orient: vertical;
   -webkit-line-clamp: 2;
 }
 

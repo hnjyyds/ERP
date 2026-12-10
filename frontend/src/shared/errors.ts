@@ -75,7 +75,7 @@ export function friendlyMessageFor(code: string, backendMessage: string): string
 }
 
 /** 从任意捕获到的异常中取出可展示的友好文案 */
-function resolveContent(error: unknown, fallback: string): string {
+export function resolveErrorMessage(error: unknown, fallback = tr('common.error.actionFailed')): string {
   if (error instanceof ApiError) return error.friendlyMessage || fallback
   if (error instanceof Error) {
     // fetch 失败时浏览器只给出 Failed to fetch 等技术文案，需替换为可读的中文提示。
@@ -87,7 +87,7 @@ function resolveContent(error: unknown, fallback: string): string {
 
 /** 错误 toast 提示（3 秒自动消失） */
 export function showErrorDialog(error: unknown, fallback = tr('common.error.actionFailed')): void {
-  message.error(resolveContent(error, fallback), 3)
+  message.error(resolveErrorMessage(error, fallback), 3)
 }
 
 /** 警告 toast 提示（3 秒自动消失） */

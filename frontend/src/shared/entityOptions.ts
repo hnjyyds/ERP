@@ -1,4 +1,6 @@
 import {
+  getCustomer,
+  getPurchaseContract,
   getProduct,
   getSupplier,
   listCustomers,
@@ -6,6 +8,7 @@ import {
   listInboundOrders,
   listInventoryBalances,
   listOutboundOrders,
+  listOutboundPlans,
   listPartners,
   listProducts,
   listPurchaseContracts,
@@ -37,6 +40,42 @@ export async function resolveSupplierSelectOption(id: string): Promise<RemoteSel
 export async function resolveProductSelectOption(id: string): Promise<RemoteSelectOption> {
   const product = await getProduct(id)
   return { value: product.id, label: product.cn_name || product.en_name || product.code, description: product.code }
+}
+
+export async function resolveCustomerSelectOption(id: string): Promise<RemoteSelectOption> {
+  const customer = await getCustomer(id)
+  return { value: customer.id, label: customer.cn_name || customer.en_name || customer.code, description: customer.code }
+}
+
+export async function resolvePurchaseContractOption(id: string): Promise<RemoteSelectOption> {
+  const contract = await getPurchaseContract(id)
+  return { value: contract.id, label: contract.code, description: contract.supplier_name }
+}
+
+/** 从已有单据收集来源，保留出货、生产领料、加工发料等业务差异。 */
+function outboundSourceOptions(rows: { source_id: string; source_code: string; customer_name: string | null }[]): RemoteSelectOption[] {
+  const options = new Map<string, RemoteSelectOption>()
+  for (const row of rows) {
+    if (!row.source_id || !row.source_code) continue
+    options.set(row.source_id, { value: row.source_id, label: row.source_code, description: row.customer_name || undefined })
+  }
+  return [...options.values()]
+}
+
+export async function fetchOutboundPlanSourceOptions(query: string): Promise<RemoteSelectOption[]> {
+  return outboundSourceOptions((await listOutboundPlans({ q: query.trim() || undefined, limit: 20 })).items)
+}
+
+export async function resolveOutboundPlanSourceOption(id: string): Promise<RemoteSelectOption | null> {
+  return outboundSourceOptions((await listOutboundPlans({ source_id: id, limit: 1 })).items)[0] ?? null
+}
+
+export async function fetchOutboundOrderSourceOptions(query: string): Promise<RemoteSelectOption[]> {
+  return outboundSourceOptions((await listOutboundOrders({ q: query.trim() || undefined, limit: 20 })).items)
+}
+
+export async function resolveOutboundOrderSourceOption(id: string): Promise<RemoteSelectOption | null> {
+  return outboundSourceOptions((await listOutboundOrders({ source_id: id, limit: 1 })).items)[0] ?? null
 }
 
 /** 查询旧单据时允许选择停用商品；新增单据仍使用仅启用的商品选项。 */
@@ -145,6 +184,17 @@ export async function fetchUserSelectOptions(query: string): Promise<RemoteSelec
     }))
 }
 
+/** URL 回显按完整人员列表解析，不受搜索候选的前20条限制。 */
+export async function resolveUserSelectOption(id: string): Promise<RemoteSelectOption | null> {
+  const { users } = await listAssignableUsers()
+  const user = users.find((item) => item.id === id)
+  return user ? {
+    value: user.id,
+    label: user.display_name || user.username,
+    description: user.department_name || user.username,
+  } : null
+}
+
 /** 仓库选项：从库存余额与出入仓记录中汇总既有仓库。 */
 export async function fetchWarehouseSelectOptions(query: string): Promise<RemoteSelectOption[]> {
   const result = await listInventoryBalances({ q: query.trim() || undefined, limit: 100 })
@@ -163,8 +213,8 @@ export async function fetchWarehouseSelectOptions(query: string): Promise<Remote
 }
 
 /** 库位选项：从库存余额中汇总既有库位，展示所属仓库。 */
-export async function fetchLocationSelectOptions(query: string): Promise<RemoteSelectOption[]> {
-  const result = await listInventoryBalances({ q: query.trim() || undefined, limit: 100 })
+export async function fetchLocationSelectOptions(query: string, warehouseId?: string): Promise<RemoteSelectOption[]> {
+  const result = await listInventoryBalances({ q: query.trim() || undefined, warehouse_id: warehouseId, limit: 100 })
   const seen = new Set<string>()
   const options: RemoteSelectOption[] = []
   for (const balance of result.items) {
