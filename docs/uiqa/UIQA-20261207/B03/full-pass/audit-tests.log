@@ -1,0 +1,189 @@
+
+> xinpei-trade-frontend@0.1.0 test
+> vitest run src/app/pages/__tests__/AuditLogsPage.test.tsx --maxWorkers=1
+
+
+ RUN  v4.1.9 /Users/dev/Documents/新裴贸易/frontend
+
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+ ❯ src/app/pages/__tests__/AuditLogsPage.test.tsx (5 tests | 1 failed) 1239ms
+     × 刷新及历史恢复筛选日期页容量，重置清除筛选并回第一页 228ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/app/pages/__tests__/AuditLogsPage.test.tsx > AuditLogsPage > 刷新及历史恢复筛选日期页容量，重置清除筛选并回第一页
+TestingLibraryElementError: Unable to find an element with the placeholder text of: 开始日期
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div>[39m
+    [36m<section[39m
+      [33mclass[39m=[32m"workspace-panel list-panel audit-page"[39m
+    [36m>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"panel-heading toolbar-heading"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"panel-title"[39m
+        [36m>[39m
+          [36m<svg[39m
+            [33maria-hidden[39m=[32m"true"[39m
+            [33mclass[39m=[32m"lucide lucide-scroll-text"[39m
+            [33mfill[39m=[32m"none"[39m
+            [33mheight[39m=[32m"18"[39m
+            [33mstroke[39m=[32m"currentColor"[39m
+            [33mstroke-linecap[39m=[32m"round"[39m
+            [33mstroke-linejoin[39m=[32m"round"[39m
+            [33mstroke-width[39m=[32m"2"[39m
+            [33mviewBox[39m=[32m"0 0 24 24"[39m
+            [33mwidth[39m=[32m"18"[39m
+            [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+          [36m>[39m
+            [36m<path[39m
+              [33md[39m=[32m"M15 12h-5"[39m
+            [36m/>[39m
+            [36m<path[39m
+              [33md[39m=[32m"M15 8h-5"[39m
+            [36m/>[39m
+            [36m<path[39m
+              [33md[39m=[32m"M19 17V5a2 2 0 0 0-2-2H4"[39m
+            [36m/>[39m
+            [36m<path[39m
+              [33md[39m=[32m"M8 21h12a2 2 0 0 0 2-2v-1a1 1 0 0 0-1-1H11a1 1 0 0 0-1 1v1a2 2 0 1 1-4 0V5a2 2 0 1 0-4 0v2a1 1 0 0 0 1 1h3"[39m
+            [36m/>[39m
+          [36m</svg>[39m
+          [36m<h2[39m
+            [33mclass[39m=[32m"ant-typography css-dev-only-do-not-override-xsuzon css-var-root"[39m
+          [36m>[39m
+            [0m审计日志[0m
+          [36m</h2>[39m
+        [36m</div>[39m
+        [36m<button[39m
+          [33mclass[39m=[32m"ant-btn css-dev-only-do-not-override-xsuzon css-var-root ant-btn-default ant-btn-color-default ant-btn-variant-outlined"[39m
+          [33mtype[39m=[32m"button"[39m
+        [36m>[39m
+          [36m<span[39m
+            [33mclass[39m=[32m"ant-btn-icon"[39m
+          [36m>[39m
+            [36m<svg[39m
+              [33maria-hidden[39m=[32m"true"[39m
+              [33mclass[39m=[32m"lucide lucide-download"[39m
+              [33mfill[39m=[32m"none"[39m
+              [33mheight[39m=[32m"16"[39m
+              [33mstroke[39m=[32m"currentColor"[39m
+              [33mstroke-linecap[39m=[32m"round"[39m
+              [33mstroke-linejoin[39m=[32m"round"[39m
+              [33mstroke-width[39m=[32m"2"[39m
+              [33mviewBox[39m=[32m"0 0 24 24"[39m
+              [33mwidth[39m=[32m"16"[39m
+              [33mxmlns[39m=[32m"http://www.w3.org/2000/svg"[39m
+            [36m>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M12 15V3"[39m
+              [36m/>[39m
+              [36m<path[39m
+                [33md[39m=[32m"M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"[39m
+              [36m/>[39m
+              [36m<path[39m
+                [33md[39m=[32m"m7 10 5 5 5-5"[39m
+              [36m/>[39m
+            [36m</svg>[39m
+          [36m</span>[39m
+          [36m<span>[39m
+            [0m导出 CSV[0m
+          [36m</span>[39m
+        [36m</button>[39m
+      [36m</div>[39m
+      [36m<p[39m
+        [33mclass[39m=[32m"panel-subtitle"[39m
+      [36m>[39m
+        [0m仅记录写操作，查询与导出仅超级管理员可用。[0m
+      [36m</p>[39m
+      [36m<form[39m
+        [33mclass[39m=[32m"audit-filters"[39m
+      [36m>[39m
+        [36m<label[39m
+          [33mclass[39m=[32m"audit-filter-field audit-filter-actor"[39m
+        [36m>[39m
+          [36m<span>[39m
+            [0m操作人[0m
+          [36m</span>[39m
+          [36m<span[39m
+            [33mclass[39m=[32m"ant-input-affix-wrapper css-dev-only-do-not-override-xsuzon ant-input-outlined css-var-root ant-input-css-var"[39m
+          [36m>[39m
+            [36m<input[39m
+              [33mclass[39m=[32m"ant-input css-dev-only-do-not-override-xsuzon"[39m
+              [33mplaceholder[39m=[32m"操作人姓名或用户 ID"[39m
+              [33mtype[39m=[32m"text"[39m
+              [33mvalue[39m=[32m""[39m
+            [36m/>[39m
+            [36m<span[39m
+              [33mclass[39m=[32m"ant-input-suffix"[39m
+            [36m>[39m
+              [36m<button[39m
+                [33mclass[39m=[32m"ant-input-clear-icon ant-input-clear-icon-hidden"[39m
+                [33mtype[39m=[32m"button"[39m
+              [36m>[39m
+                [36m<span[39m
+                  [33maria-label[39m=[32m"close-circle"[39m
+                  [33mclass[39m=[32m"anticon anticon-close-circle"[39m
+                  [33mrole[39m=[32m"img"[39m
+                [36m>[39m
+                  [36m<svg[39m
+                    [33maria-hidden[39m=[32m"true"[39m
+                    [33mdata-icon[39m=[32m"close-circle"[39m
+                    [33mfill[39m=[32m"currentColor"[39m
+                    [33mfill-rule[39m=[32m"evenodd"[39m
+                    [33mfocusable[39m=[32m"false"[39m
+                    [33mheight[39m=[32m"1em"[39m
+                    [33mviewBox[39m=[32m"64 64 896 896"[39m
+                    [33mwidth[39m=[32m"1em"[39m
+                  [36m>[39m
+                    [36m<path[39m
+                      [33md[39m=[32m"M512 64c247.4 0 448 200.6 448 448S759.4 960 512 960 64 759.4 64 512 264.6 64 512 64zm127.98 274.82h-.04l-.08.06L512 466.75 384.14 338.88c-.04-.05-.06-.06-.08-.06a.12.12 0 00-.07 0c-.03 0-.05.01-.09.05l-45.02 45.02a.2.2 0 00-.05.09.12.12 0 000 .07v.02a.27.27 0 00.06.06L466.75 512 338.88 639.86c-.05.04-.06.06-.06.08a.12.12 0 000 .07c0 .03.01.05.05.09l45.02 45.02a.2.2 0 00.09.05.12.12 0 00.07 0c.02 0 .04-.01.08-.05L512 557.25l127.86 127.87c.04.04.06.05.08.05a.12.12 0 00.07 0c.03 0 .05-.01.09-.05l45.02-45.02a.2.2 0 00.05-.09.12.12 0 000-.07v-.02a.27.27 0 00-.05-.06L557.25 512l127.87-127.86c.04-.04.05-.06.05-.08a.12.12 0 000-.07c0-.03-.01-.05-.05-.09l-45.02-45.02a.2.2 0 00-.09-.05.12.12 0 00-.07 0z"[39m
+                    [36m/>[39m
+                  [36m</svg>[39m
+                [36m</span>[39m
+              [36m</button>[39m
+            [36m</span>[39m
+          [36m</span>[39m
+        [36m</label>[39m
+        [36m<label[39m
+          [33mclass[39m=[32m"audit-filter-field audit-filter-resource"[39m
+        [36m>[39m
+          [36m<span>[39m
+            [0m模块[0m
+          [36m</span>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"ant-select ant-select-outlined css-var-root ant-select-css-var css-dev-only-do-not-override-xsuzon ant-select-single ant-select-show-arrow"[39m
+          [36m>[39m
+            [36m<div[39m
+              [33mclass[39m=[32m"ant-select-content"[39m
+            [36m>[39m
+              [36m<div[39m
+                [33mclass[39m=[32m"ant-select-placeholder"[39m
+                [33mstyle[39m=[32m"visibility: vi...
+ ❯ Object.getElementError node_modules/@testing-library/dom/dist/config.js:37:19
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:76:38
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:52:17
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:95:19
+ ❯ src/app/pages/__tests__/AuditLogsPage.test.tsx:58:19
+     56|     })))
+     57|     expect(screen.getByPlaceholderText('输入单号关键字')).toHaveValue('RB')
+     58|     expect(screen.getByPlaceholderText('开始日期')).toHaveValue('2026-11-0…
+       |                   ^
+     59|     act(() => {
+     60|       window.history.pushState({}, '', '/system/audit-logs?keyword=NEX…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 4 passed (5)
+   Start at  14:50:29
+   Duration  2.81s (transform 182ms, setup 731ms, import 259ms, tests 1.24s, environment 510ms)
+

@@ -1,0 +1,5519 @@
+[
+  {
+    "id": "customs-drill-source-1440",
+    "url": "http://localhost:8080/finance/reports",
+    "viewport": [
+      1440,
+      900
+    ],
+    "scroll": [
+      0,
+      0
+    ],
+    "documentHeight": 900,
+    "rootOverflow": false,
+    "bodyText": "业务模块\n\n财务报表\n44\n财务统计报表\n起始日期\n结束日期\n币种\n业务员\n催收状态\n全部\n包含已登记\n查询\n导出 CSV\n水单使用明细\n银行水单汇总\n货款支付情况\n费用支付情况\n报关回单催收\n申报退税统计\n核销单号\t领用日期\t业务员\t出运单\t报关单号\t提醒日期\t催收状态\t可退税额\t下钻\n\n核销单号\n\t\n领用日期\n\t\n业务员\n\t\n出运单\n\t\n报关单号\n\t\n提醒日期\n\t\n催收状态\n\t\n可退税额\n\t\n下钻\n\nVD-DZAUMQ\t2026-11-12\t-\tSP-DAEPEG\tQA261112-CD01\t2026-12-05\t已完成\tUSD 10.00\t\n来 源\n来源下钻\n来源编号\nVD-DZAUMQ\n\n\n来源类型\n核销单\n\n\n入口\n来源单据：VD-DZAUMQ",
+    "bundle": [
+      "http://localhost:8080/assets/index-qcQJEUcH.js"
+    ],
+    "dialogs": [],
+    "fields": [
+      {
+        "label": "起始日期",
+        "value": "",
+        "type": "date",
+        "checked": false,
+        "rect": {
+          "x": 281,
+          "y": 176.6484375,
+          "width": 229.3515625,
+          "height": 36,
+          "top": 176.6484375,
+          "right": 510.3515625,
+          "bottom": 212.6484375,
+          "left": 281
+        }
+      },
+      {
+        "label": "结束日期",
+        "value": "",
+        "type": "date",
+        "checked": false,
+        "rect": {
+          "x": 522.3515625,
+          "y": 176.6484375,
+          "width": 129.9609375,
+          "height": 36,
+          "top": 176.6484375,
+          "right": 652.3125,
+          "bottom": 212.6484375,
+          "left": 522.3515625
+        }
+      },
+      {
+        "label": "币种",
+        "value": "",
+        "type": "text",
+        "checked": false,
+        "rect": {
+          "x": 664.3125,
+          "y": 176.6484375,
+          "width": 129.9609375,
+          "height": 36,
+          "top": 176.6484375,
+          "right": 794.2734375,
+          "bottom": 212.6484375,
+          "left": 664.3125
+        }
+      },
+      {
+        "label": "业务员",
+        "value": "",
+        "type": "text",
+        "checked": false,
+        "rect": {
+          "x": 806.2734375,
+          "y": 176.6484375,
+          "width": 129.9609375,
+          "height": 36,
+          "top": 176.6484375,
+          "right": 936.234375,
+          "bottom": 212.6484375,
+          "left": 806.2734375
+        }
+      },
+      {
+        "label": "催收状态\n全部",
+        "value": "",
+        "type": "search",
+        "checked": false,
+        "rect": {
+          "x": 959.234375,
+          "y": 181.6484375,
+          "width": 89.9609375,
+          "height": 26,
+          "top": 181.6484375,
+          "right": 1049.1953125,
+          "bottom": 207.6484375,
+          "left": 959.234375
+        }
+      },
+      {
+        "label": "包含已登记",
+        "value": "on",
+        "type": "checkbox",
+        "checked": true,
+        "rect": {
+          "x": 1090.1953125,
+          "y": 182.6484375,
+          "width": 16,
+          "height": 16,
+          "top": 182.6484375,
+          "right": 1106.1953125,
+          "bottom": 198.6484375,
+          "left": 1090.1953125
+        }
+      }
+    ],
+    "controls": [
+      {
+        "text": "通知",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 1340,
+          "y": 16.3203125,
+          "width": 38,
+          "height": 38,
+          "top": 16.3203125,
+          "right": 1378,
+          "bottom": 54.3203125,
+          "left": 1340
+        },
+        "color": "rgb(140, 143, 156)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(140, 143, 156) none 3px"
+      },
+      {
+        "text": "系统设置",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 1378,
+          "y": 16.3203125,
+          "width": 38,
+          "height": 38,
+          "top": 16.3203125,
+          "right": 1416,
+          "bottom": 54.3203125,
+          "left": 1378
+        },
+        "color": "rgb(140, 143, 156)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(140, 143, 156) none 3px"
+      },
+      {
+        "text": "INPUT",
+        "tag": "INPUT",
+        "type": "date",
+        "disabled": false,
+        "rect": {
+          "x": 281,
+          "y": 176.6484375,
+          "width": 229.3515625,
+          "height": 36,
+          "top": 176.6484375,
+          "right": 510.3515625,
+          "bottom": 212.6484375,
+          "left": 281
+        },
+        "color": "rgb(32, 36, 44)",
+        "background": "rgb(255, 255, 255)",
+        "opacity": "1",
+        "outline": "rgb(32, 36, 44) none 3px"
+      },
+      {
+        "text": "INPUT",
+        "tag": "INPUT",
+        "type": "date",
+        "disabled": false,
+        "rect": {
+          "x": 522.3515625,
+          "y": 176.6484375,
+          "width": 129.9609375,
+          "height": 36,
+          "top": 176.6484375,
+          "right": 652.3125,
+          "bottom": 212.6484375,
+          "left": 522.3515625
+        },
+        "color": "rgb(32, 36, 44)",
+        "background": "rgb(255, 255, 255)",
+        "opacity": "1",
+        "outline": "rgb(32, 36, 44) none 3px"
+      },
+      {
+        "text": "如 USD",
+        "tag": "INPUT",
+        "type": "text",
+        "disabled": false,
+        "rect": {
+          "x": 664.3125,
+          "y": 176.6484375,
+          "width": 129.9609375,
+          "height": 36,
+          "top": 176.6484375,
+          "right": 794.2734375,
+          "bottom": 212.6484375,
+          "left": 664.3125
+        },
+        "color": "rgb(32, 36, 44)",
+        "background": "rgb(255, 255, 255)",
+        "opacity": "1",
+        "outline": "rgb(32, 36, 44) none 3px"
+      },
+      {
+        "text": "INPUT",
+        "tag": "INPUT",
+        "type": "text",
+        "disabled": false,
+        "rect": {
+          "x": 806.2734375,
+          "y": 176.6484375,
+          "width": 129.9609375,
+          "height": 36,
+          "top": 176.6484375,
+          "right": 936.234375,
+          "bottom": 212.6484375,
+          "left": 806.2734375
+        },
+        "color": "rgb(32, 36, 44)",
+        "background": "rgb(255, 255, 255)",
+        "opacity": "1",
+        "outline": "rgb(32, 36, 44) none 3px"
+      },
+      {
+        "text": "INPUT",
+        "tag": "INPUT",
+        "type": "search",
+        "disabled": false,
+        "rect": {
+          "x": 959.234375,
+          "y": 181.6484375,
+          "width": 89.9609375,
+          "height": 26,
+          "top": 181.6484375,
+          "right": 1049.1953125,
+          "bottom": 207.6484375,
+          "left": 959.234375
+        },
+        "color": "rgba(0, 0, 0, 0.88)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgba(0, 0, 0, 0.88) none 0px"
+      },
+      {
+        "text": "包含已登记",
+        "tag": "INPUT",
+        "type": "checkbox",
+        "disabled": false,
+        "rect": {
+          "x": 1090.1953125,
+          "y": 182.6484375,
+          "width": 16,
+          "height": 16,
+          "top": 182.6484375,
+          "right": 1106.1953125,
+          "bottom": 198.6484375,
+          "left": 1090.1953125
+        },
+        "color": "rgb(95, 104, 117)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(95, 104, 117) none 3px"
+      },
+      {
+        "text": "查询",
+        "tag": "BUTTON",
+        "type": "submit",
+        "disabled": false,
+        "rect": {
+          "x": 1187.4609375,
+          "y": 176.6484375,
+          "width": 84.5234375,
+          "height": 36,
+          "top": 176.6484375,
+          "right": 1271.984375,
+          "bottom": 212.6484375,
+          "left": 1187.4609375
+        },
+        "color": "rgb(32, 36, 44)",
+        "background": "rgb(255, 255, 255)",
+        "opacity": "1",
+        "outline": "rgb(32, 36, 44) none 3px"
+      },
+      {
+        "text": "导出 CSV",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 1283.984375,
+          "y": 176.6484375,
+          "width": 115.015625,
+          "height": 36,
+          "top": 176.6484375,
+          "right": 1399,
+          "bottom": 212.6484375,
+          "left": 1283.984375
+        },
+        "color": "rgb(32, 36, 44)",
+        "background": "rgb(255, 255, 255)",
+        "opacity": "1",
+        "outline": "rgb(32, 36, 44) none 3px"
+      },
+      {
+        "text": "水单使用明细",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 286,
+          "y": 245.6484375,
+          "width": 109.5625,
+          "height": 28.9453125,
+          "top": 245.6484375,
+          "right": 395.5625,
+          "bottom": 274.59375,
+          "left": 286
+        },
+        "color": "rgb(95, 104, 117)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(95, 104, 117) none 3px"
+      },
+      {
+        "text": "银行水单汇总",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 401.5625,
+          "y": 245.6484375,
+          "width": 109.5625,
+          "height": 28.9453125,
+          "top": 245.6484375,
+          "right": 511.125,
+          "bottom": 274.59375,
+          "left": 401.5625
+        },
+        "color": "rgb(95, 104, 117)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(95, 104, 117) none 3px"
+      },
+      {
+        "text": "货款支付情况",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 517.125,
+          "y": 245.6484375,
+          "width": 109.5625,
+          "height": 28.9453125,
+          "top": 245.6484375,
+          "right": 626.6875,
+          "bottom": 274.59375,
+          "left": 517.125
+        },
+        "color": "rgb(95, 104, 117)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(95, 104, 117) none 3px"
+      },
+      {
+        "text": "费用支付情况",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 632.6875,
+          "y": 245.6484375,
+          "width": 109.5625,
+          "height": 28.9453125,
+          "top": 245.6484375,
+          "right": 742.25,
+          "bottom": 274.59375,
+          "left": 632.6875
+        },
+        "color": "rgb(95, 104, 117)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(95, 104, 117) none 3px"
+      },
+      {
+        "text": "报关回单催收",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 748.25,
+          "y": 245.6484375,
+          "width": 109.5625,
+          "height": 28.9453125,
+          "top": 245.6484375,
+          "right": 857.8125,
+          "bottom": 274.59375,
+          "left": 748.25
+        },
+        "color": "rgb(40, 76, 184)",
+        "background": "rgb(255, 255, 255)",
+        "opacity": "1",
+        "outline": "rgb(40, 76, 184) none 3px"
+      },
+      {
+        "text": "申报退税统计",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 863.8125,
+          "y": 245.6484375,
+          "width": 109.5625,
+          "height": 28.9453125,
+          "top": 245.6484375,
+          "right": 973.375,
+          "bottom": 274.59375,
+          "left": 863.8125
+        },
+        "color": "rgb(95, 104, 117)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(95, 104, 117) none 3px"
+      },
+      {
+        "text": "来 源",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 1307.2890625,
+          "y": 329.59375,
+          "width": 45.6484375,
+          "height": 28,
+          "top": 329.59375,
+          "right": 1352.9375,
+          "bottom": 357.59375,
+          "left": 1307.2890625
+        },
+        "color": "rgb(40, 76, 184)",
+        "background": "rgb(247, 248, 250)",
+        "opacity": "1",
+        "outline": "rgb(40, 76, 184) none 3px"
+      },
+      {
+        "text": "来源单据：VD-DZAUMQ",
+        "tag": "A",
+        "type": "",
+        "rect": {
+          "x": 324.5703125,
+          "y": 508.59375,
+          "width": 159.03125,
+          "height": 22,
+          "top": 508.59375,
+          "right": 483.6015625,
+          "bottom": 530.59375,
+          "left": 324.5703125
+        },
+        "color": "rgb(49, 91, 214)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(49, 91, 214) none 0px"
+      }
+    ],
+    "active": {
+      "tag": "A",
+      "name": "来源单据：VD-DZAUMQ",
+      "outline": "rgb(49, 91, 214) none 0px"
+    },
+    "rows": [
+      "VD-DZAUMQ\t2026-11-12\t-\tSP-DAEPEG\tQA261112-CD01\t2026-12-05\t已完成\tUSD 10.00\t\n来 源"
+    ],
+    "cards": []
+  },
+  {
+    "id": "customs-drill-target-1440",
+    "url": "http://localhost:8080/finance/tax?usage_q=VD-DZAUMQ",
+    "viewport": [
+      1440,
+      900
+    ],
+    "scroll": [
+      0,
+      0
+    ],
+    "documentHeight": 900,
+    "rootOverflow": false,
+    "bodyText": "业务模块\n\n核销退税\n44\n核销单列表\n核销单搜索\n进度状态\n全部状态\n提醒状态\n全部提醒\n业务员标识\n出运单号\n查询\n领用核销单\n核销单\t状态\t提醒\t出运单\t有效期\t可退税\t已退税\nVD-DZAUMQ\t已退税\t已完成\tSP-DAEPEG\t2026-12-12\tUSD 10.00\tUSD 10.00\n共 1 条\n1\n50 条/页\n核销单使用情况查询\n使用情况搜索\n进度状态\n全部状态\n提醒状态\n全部提醒\n出运单号\n查询\n核销单\t出运单\t业务员\t状态\t提醒\t可退税\t已退税\t回单号\t核销编号\nVD-DZAUMQ\tSP-DAEPEG\t-\t已退税\t已完成\tUSD 10.00\tUSD 10.00\tQA261112-CR01\tVERIFY-WY9VXB",
+    "bundle": [
+      "http://localhost:8080/assets/index-qcQJEUcH.js"
+    ],
+    "dialogs": [],
+    "fields": [
+      {
+        "label": "核销单搜索",
+        "value": "",
+        "type": "text",
+        "checked": false,
+        "rect": {
+          "x": 281,
+          "y": 176.6484375,
+          "width": 259.0546875,
+          "height": 36,
+          "top": 176.6484375,
+          "right": 540.0546875,
+          "bottom": 212.6484375,
+          "left": 281
+        }
+      },
+      {
+        "label": "进度状态\n全部状态",
+        "value": "",
+        "type": "search",
+        "checked": false,
+        "rect": {
+          "x": 563.0546875,
+          "y": 181.6484375,
+          "width": 105.5234375,
+          "height": 26,
+          "top": 181.6484375,
+          "right": 668.578125,
+          "bottom": 207.6484375,
+          "left": 563.0546875
+        }
+      },
+      {
+        "label": "提醒状态\n全部提醒",
+        "value": "",
+        "type": "search",
+        "checked": false,
+        "rect": {
+          "x": 720.578125,
+          "y": 181.6484375,
+          "width": 105.53125,
+          "height": 26,
+          "top": 181.6484375,
+          "right": 826.109375,
+          "bottom": 207.6484375,
+          "left": 720.578125
+        }
+      },
+      {
+        "label": "业务员标识",
+        "value": "",
+        "type": "text",
+        "checked": false,
+        "rect": {
+          "x": 867.109375,
+          "y": 176.6484375,
+          "width": 145.53125,
+          "height": 36,
+          "top": 176.6484375,
+          "right": 1012.640625,
+          "bottom": 212.6484375,
+          "left": 867.109375
+        }
+      },
+      {
+        "label": "出运单号",
+        "value": "",
+        "type": "text",
+        "checked": false,
+        "rect": {
+          "x": 1024.640625,
+          "y": 176.6484375,
+          "width": 145.53125,
+          "height": 36,
+          "top": 176.6484375,
+          "right": 1170.171875,
+          "bottom": 212.6484375,
+          "left": 1024.640625
+        }
+      },
+      {
+        "label": "页码",
+        "value": "",
+        "type": "search",
+        "checked": false,
+        "rect": {
+          "x": 1319.9375,
+          "y": 346.6484375,
+          "width": 50.0625,
+          "height": 26,
+          "top": 346.6484375,
+          "right": 1370,
+          "bottom": 372.6484375,
+          "left": 1319.9375
+        }
+      },
+      {
+        "label": "使用情况搜索",
+        "value": "VD-DZAUMQ",
+        "type": "text",
+        "checked": false,
+        "rect": {
+          "x": 281,
+          "y": 515.6484375,
+          "width": 356.6640625,
+          "height": 36,
+          "top": 515.6484375,
+          "right": 637.6640625,
+          "bottom": 551.6484375,
+          "left": 281
+        }
+      },
+      {
+        "label": "进度状态\n全部状态",
+        "value": "",
+        "type": "search",
+        "checked": false,
+        "rect": {
+          "x": 660.6640625,
+          "y": 520.6484375,
+          "width": 138.328125,
+          "height": 26,
+          "top": 520.6484375,
+          "right": 798.9921875,
+          "bottom": 546.6484375,
+          "left": 660.6640625
+        }
+      },
+      {
+        "label": "提醒状态\n全部提醒",
+        "value": "",
+        "type": "search",
+        "checked": false,
+        "rect": {
+          "x": 850.9921875,
+          "y": 520.6484375,
+          "width": 138.3359375,
+          "height": 26,
+          "top": 520.6484375,
+          "right": 989.328125,
+          "bottom": 546.6484375,
+          "left": 850.9921875
+        }
+      },
+      {
+        "label": "出运单号",
+        "value": "",
+        "type": "text",
+        "checked": false,
+        "rect": {
+          "x": 1030.328125,
+          "y": 515.6484375,
+          "width": 178.3359375,
+          "height": 36,
+          "top": 515.6484375,
+          "right": 1208.6640625,
+          "bottom": 551.6484375,
+          "left": 1030.328125
+        }
+      }
+    ],
+    "controls": [
+      {
+        "text": "通知",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 1340,
+          "y": 16.3203125,
+          "width": 38,
+          "height": 38,
+          "top": 16.3203125,
+          "right": 1378,
+          "bottom": 54.3203125,
+          "left": 1340
+        },
+        "color": "rgb(140, 143, 156)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(140, 143, 156) none 3px"
+      },
+      {
+        "text": "系统设置",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 1378,
+          "y": 16.3203125,
+          "width": 38,
+          "height": 38,
+          "top": 16.3203125,
+          "right": 1416,
+          "bottom": 54.3203125,
+          "left": 1378
+        },
+        "color": "rgb(140, 143, 156)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(140, 143, 156) none 3px"
+      },
+      {
+        "text": "INPUT",
+        "tag": "INPUT",
+        "type": "text",
+        "disabled": false,
+        "rect": {
+          "x": 281,
+          "y": 176.6484375,
+          "width": 259.0546875,
+          "height": 36,
+          "top": 176.6484375,
+          "right": 540.0546875,
+          "bottom": 212.6484375,
+          "left": 281
+        },
+        "color": "rgb(32, 36, 44)",
+        "background": "rgb(255, 255, 255)",
+        "opacity": "1",
+        "outline": "rgb(32, 36, 44) none 3px"
+      },
+      {
+        "text": "INPUT",
+        "tag": "INPUT",
+        "type": "search",
+        "disabled": false,
+        "rect": {
+          "x": 563.0546875,
+          "y": 181.6484375,
+          "width": 105.5234375,
+          "height": 26,
+          "top": 181.6484375,
+          "right": 668.578125,
+          "bottom": 207.6484375,
+          "left": 563.0546875
+        },
+        "color": "rgba(0, 0, 0, 0.88)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgba(0, 0, 0, 0.88) none 0px"
+      },
+      {
+        "text": "INPUT",
+        "tag": "INPUT",
+        "type": "search",
+        "disabled": false,
+        "rect": {
+          "x": 720.578125,
+          "y": 181.6484375,
+          "width": 105.53125,
+          "height": 26,
+          "top": 181.6484375,
+          "right": 826.109375,
+          "bottom": 207.6484375,
+          "left": 720.578125
+        },
+        "color": "rgba(0, 0, 0, 0.88)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgba(0, 0, 0, 0.88) none 0px"
+      },
+      {
+        "text": "INPUT",
+        "tag": "INPUT",
+        "type": "text",
+        "disabled": false,
+        "rect": {
+          "x": 867.109375,
+          "y": 176.6484375,
+          "width": 145.53125,
+          "height": 36,
+          "top": 176.6484375,
+          "right": 1012.640625,
+          "bottom": 212.6484375,
+          "left": 867.109375
+        },
+        "color": "rgb(32, 36, 44)",
+        "background": "rgb(255, 255, 255)",
+        "opacity": "1",
+        "outline": "rgb(32, 36, 44) none 3px"
+      },
+      {
+        "text": "INPUT",
+        "tag": "INPUT",
+        "type": "text",
+        "disabled": false,
+        "rect": {
+          "x": 1024.640625,
+          "y": 176.6484375,
+          "width": 145.53125,
+          "height": 36,
+          "top": 176.6484375,
+          "right": 1170.171875,
+          "bottom": 212.6484375,
+          "left": 1024.640625
+        },
+        "color": "rgb(32, 36, 44)",
+        "background": "rgb(255, 255, 255)",
+        "opacity": "1",
+        "outline": "rgb(32, 36, 44) none 3px"
+      },
+      {
+        "text": "查询",
+        "tag": "BUTTON",
+        "type": "submit",
+        "disabled": false,
+        "rect": {
+          "x": 1182.171875,
+          "y": 176.6484375,
+          "width": 84.5234375,
+          "height": 36,
+          "top": 176.6484375,
+          "right": 1266.6953125,
+          "bottom": 212.6484375,
+          "left": 1182.171875
+        },
+        "color": "rgb(32, 36, 44)",
+        "background": "rgb(255, 255, 255)",
+        "opacity": "1",
+        "outline": "rgb(32, 36, 44) none 3px"
+      },
+      {
+        "text": "领用核销单",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 1274.6953125,
+          "y": 176.6484375,
+          "width": 124.3046875,
+          "height": 36,
+          "top": 176.6484375,
+          "right": 1399,
+          "bottom": 212.6484375,
+          "left": 1274.6953125
+        },
+        "color": "rgb(255, 255, 255)",
+        "background": "rgb(49, 91, 214)",
+        "opacity": "1",
+        "outline": "rgb(255, 255, 255) none 3px"
+      },
+      {
+        "text": "VD-DZAUMQ",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 289,
+          "y": 293.7265625,
+          "width": 83.53125,
+          "height": 18.84375,
+          "top": 293.7265625,
+          "right": 372.53125,
+          "bottom": 312.5703125,
+          "left": 289
+        },
+        "color": "rgb(49, 91, 214)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(49, 91, 214) none 3px"
+      },
+      {
+        "text": "BUTTON",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": true,
+        "rect": {
+          "x": 1226.9375,
+          "y": 347.6484375,
+          "width": 24,
+          "height": 24,
+          "top": 347.6484375,
+          "right": 1250.9375,
+          "bottom": 371.6484375,
+          "left": 1226.9375
+        },
+        "color": "rgba(0, 0, 0, 0.25)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgba(0, 0, 0, 0.25) none 3px"
+      },
+      {
+        "text": "1",
+        "tag": "A",
+        "type": "",
+        "rect": {
+          "x": 1255.9375,
+          "y": 348.6484375,
+          "width": 22,
+          "height": 22,
+          "top": 348.6484375,
+          "right": 1277.9375,
+          "bottom": 370.6484375,
+          "left": 1255.9375
+        },
+        "color": "rgb(22, 119, 255)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(22, 119, 255) none 3px"
+      },
+      {
+        "text": "BUTTON",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": true,
+        "rect": {
+          "x": 1282.9375,
+          "y": 347.6484375,
+          "width": 24,
+          "height": 24,
+          "top": 347.6484375,
+          "right": 1306.9375,
+          "bottom": 371.6484375,
+          "left": 1282.9375
+        },
+        "color": "rgba(0, 0, 0, 0.25)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgba(0, 0, 0, 0.25) none 3px"
+      },
+      {
+        "text": "页码",
+        "tag": "INPUT",
+        "type": "search",
+        "disabled": false,
+        "rect": {
+          "x": 1319.9375,
+          "y": 346.6484375,
+          "width": 50.0625,
+          "height": 26,
+          "top": 346.6484375,
+          "right": 1370,
+          "bottom": 372.6484375,
+          "left": 1319.9375
+        },
+        "color": "rgba(0, 0, 0, 0.88)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgba(0, 0, 0, 0.88) none 0px"
+      },
+      {
+        "text": "INPUT",
+        "tag": "INPUT",
+        "type": "text",
+        "disabled": false,
+        "rect": {
+          "x": 281,
+          "y": 515.6484375,
+          "width": 356.6640625,
+          "height": 36,
+          "top": 515.6484375,
+          "right": 637.6640625,
+          "bottom": 551.6484375,
+          "left": 281
+        },
+        "color": "rgb(32, 36, 44)",
+        "background": "rgb(255, 255, 255)",
+        "opacity": "1",
+        "outline": "rgb(32, 36, 44) none 3px"
+      },
+      {
+        "text": "INPUT",
+        "tag": "INPUT",
+        "type": "search",
+        "disabled": false,
+        "rect": {
+          "x": 660.6640625,
+          "y": 520.6484375,
+          "width": 138.328125,
+          "height": 26,
+          "top": 520.6484375,
+          "right": 798.9921875,
+          "bottom": 546.6484375,
+          "left": 660.6640625
+        },
+        "color": "rgba(0, 0, 0, 0.88)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgba(0, 0, 0, 0.88) none 0px"
+      },
+      {
+        "text": "INPUT",
+        "tag": "INPUT",
+        "type": "search",
+        "disabled": false,
+        "rect": {
+          "x": 850.9921875,
+          "y": 520.6484375,
+          "width": 138.3359375,
+          "height": 26,
+          "top": 520.6484375,
+          "right": 989.328125,
+          "bottom": 546.6484375,
+          "left": 850.9921875
+        },
+        "color": "rgba(0, 0, 0, 0.88)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgba(0, 0, 0, 0.88) none 0px"
+      },
+      {
+        "text": "INPUT",
+        "tag": "INPUT",
+        "type": "text",
+        "disabled": false,
+        "rect": {
+          "x": 1030.328125,
+          "y": 515.6484375,
+          "width": 178.3359375,
+          "height": 36,
+          "top": 515.6484375,
+          "right": 1208.6640625,
+          "bottom": 551.6484375,
+          "left": 1030.328125
+        },
+        "color": "rgb(32, 36, 44)",
+        "background": "rgb(255, 255, 255)",
+        "opacity": "1",
+        "outline": "rgb(32, 36, 44) none 3px"
+      },
+      {
+        "text": "查询",
+        "tag": "BUTTON",
+        "type": "submit",
+        "disabled": false,
+        "rect": {
+          "x": 1314.46875,
+          "y": 515.6484375,
+          "width": 84.5234375,
+          "height": 36,
+          "top": 515.6484375,
+          "right": 1398.9921875,
+          "bottom": 551.6484375,
+          "left": 1314.46875
+        },
+        "color": "rgb(32, 36, 44)",
+        "background": "rgb(255, 255, 255)",
+        "opacity": "1",
+        "outline": "rgb(32, 36, 44) none 3px"
+      }
+    ],
+    "active": {
+      "tag": "BODY",
+      "name": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n财务经营\n财务摘要\n经营总览\n收款管理\n付款管理\n付费管理\n核销退税\n",
+      "outline": "rgb(32, 36, 44) none 3px"
+    },
+    "rows": [
+      "VD-DZAUMQ\t已退税\t已完成\tSP-DAEPEG\t2026-12-12\tUSD 10.00\tUSD 10.00",
+      "VD-DZAUMQ\tSP-DAEPEG\t-\t已退税\t已完成\tUSD 10.00\tUSD 10.00\tQA261112-CR01\tVERIFY-WY9VXB"
+    ],
+    "cards": []
+  },
+  {
+    "id": "customs-drill-refresh-1440",
+    "url": "http://localhost:8080/finance/tax?usage_q=VD-DZAUMQ",
+    "viewport": [
+      1440,
+      900
+    ],
+    "scroll": [
+      0,
+      0
+    ],
+    "documentHeight": 900,
+    "rootOverflow": false,
+    "bodyText": "业务模块\n\n核销退税\n44\n核销单列表\n核销单搜索\n进度状态\n全部状态\n提醒状态\n全部提醒\n业务员标识\n出运单号\n查询\n领用核销单\n核销单\t状态\t提醒\t出运单\t有效期\t可退税\t已退税\nVD-DZAUMQ\t已退税\t已完成\tSP-DAEPEG\t2026-12-12\tUSD 10.00\tUSD 10.00\n共 1 条\n1\n50 条/页\n核销单使用情况查询\n使用情况搜索\n进度状态\n全部状态\n提醒状态\n全部提醒\n出运单号\n查询\n核销单\t出运单\t业务员\t状态\t提醒\t可退税\t已退税\t回单号\t核销编号\nVD-DZAUMQ\tSP-DAEPEG\t-\t已退税\t已完成\tUSD 10.00\tUSD 10.00\tQA261112-CR01\tVERIFY-WY9VXB",
+    "bundle": [
+      "http://localhost:8080/assets/index-qcQJEUcH.js"
+    ],
+    "dialogs": [],
+    "fields": [
+      {
+        "label": "核销单搜索",
+        "value": "",
+        "type": "text",
+        "checked": false,
+        "rect": {
+          "x": 281,
+          "y": 176.6484375,
+          "width": 259.0546875,
+          "height": 36,
+          "top": 176.6484375,
+          "right": 540.0546875,
+          "bottom": 212.6484375,
+          "left": 281
+        }
+      },
+      {
+        "label": "进度状态\n全部状态",
+        "value": "",
+        "type": "search",
+        "checked": false,
+        "rect": {
+          "x": 563.0546875,
+          "y": 181.6484375,
+          "width": 105.5234375,
+          "height": 26,
+          "top": 181.6484375,
+          "right": 668.578125,
+          "bottom": 207.6484375,
+          "left": 563.0546875
+        }
+      },
+      {
+        "label": "提醒状态\n全部提醒",
+        "value": "",
+        "type": "search",
+        "checked": false,
+        "rect": {
+          "x": 720.578125,
+          "y": 181.6484375,
+          "width": 105.53125,
+          "height": 26,
+          "top": 181.6484375,
+          "right": 826.109375,
+          "bottom": 207.6484375,
+          "left": 720.578125
+        }
+      },
+      {
+        "label": "业务员标识",
+        "value": "",
+        "type": "text",
+        "checked": false,
+        "rect": {
+          "x": 867.109375,
+          "y": 176.6484375,
+          "width": 145.53125,
+          "height": 36,
+          "top": 176.6484375,
+          "right": 1012.640625,
+          "bottom": 212.6484375,
+          "left": 867.109375
+        }
+      },
+      {
+        "label": "出运单号",
+        "value": "",
+        "type": "text",
+        "checked": false,
+        "rect": {
+          "x": 1024.640625,
+          "y": 176.6484375,
+          "width": 145.53125,
+          "height": 36,
+          "top": 176.6484375,
+          "right": 1170.171875,
+          "bottom": 212.6484375,
+          "left": 1024.640625
+        }
+      },
+      {
+        "label": "页码",
+        "value": "",
+        "type": "search",
+        "checked": false,
+        "rect": {
+          "x": 1319.9375,
+          "y": 346.6484375,
+          "width": 50.0625,
+          "height": 26,
+          "top": 346.6484375,
+          "right": 1370,
+          "bottom": 372.6484375,
+          "left": 1319.9375
+        }
+      },
+      {
+        "label": "使用情况搜索",
+        "value": "VD-DZAUMQ",
+        "type": "text",
+        "checked": false,
+        "rect": {
+          "x": 281,
+          "y": 515.6484375,
+          "width": 356.6640625,
+          "height": 36,
+          "top": 515.6484375,
+          "right": 637.6640625,
+          "bottom": 551.6484375,
+          "left": 281
+        }
+      },
+      {
+        "label": "进度状态\n全部状态",
+        "value": "",
+        "type": "search",
+        "checked": false,
+        "rect": {
+          "x": 660.6640625,
+          "y": 520.6484375,
+          "width": 138.328125,
+          "height": 26,
+          "top": 520.6484375,
+          "right": 798.9921875,
+          "bottom": 546.6484375,
+          "left": 660.6640625
+        }
+      },
+      {
+        "label": "提醒状态\n全部提醒",
+        "value": "",
+        "type": "search",
+        "checked": false,
+        "rect": {
+          "x": 850.9921875,
+          "y": 520.6484375,
+          "width": 138.3359375,
+          "height": 26,
+          "top": 520.6484375,
+          "right": 989.328125,
+          "bottom": 546.6484375,
+          "left": 850.9921875
+        }
+      },
+      {
+        "label": "出运单号",
+        "value": "",
+        "type": "text",
+        "checked": false,
+        "rect": {
+          "x": 1030.328125,
+          "y": 515.6484375,
+          "width": 178.3359375,
+          "height": 36,
+          "top": 515.6484375,
+          "right": 1208.6640625,
+          "bottom": 551.6484375,
+          "left": 1030.328125
+        }
+      }
+    ],
+    "controls": [
+      {
+        "text": "通知",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 1340,
+          "y": 16.3203125,
+          "width": 38,
+          "height": 38,
+          "top": 16.3203125,
+          "right": 1378,
+          "bottom": 54.3203125,
+          "left": 1340
+        },
+        "color": "rgb(140, 143, 156)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(140, 143, 156) none 3px"
+      },
+      {
+        "text": "系统设置",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 1378,
+          "y": 16.3203125,
+          "width": 38,
+          "height": 38,
+          "top": 16.3203125,
+          "right": 1416,
+          "bottom": 54.3203125,
+          "left": 1378
+        },
+        "color": "rgb(140, 143, 156)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(140, 143, 156) none 3px"
+      },
+      {
+        "text": "INPUT",
+        "tag": "INPUT",
+        "type": "text",
+        "disabled": false,
+        "rect": {
+          "x": 281,
+          "y": 176.6484375,
+          "width": 259.0546875,
+          "height": 36,
+          "top": 176.6484375,
+          "right": 540.0546875,
+          "bottom": 212.6484375,
+          "left": 281
+        },
+        "color": "rgb(32, 36, 44)",
+        "background": "rgb(255, 255, 255)",
+        "opacity": "1",
+        "outline": "rgb(32, 36, 44) none 3px"
+      },
+      {
+        "text": "INPUT",
+        "tag": "INPUT",
+        "type": "search",
+        "disabled": false,
+        "rect": {
+          "x": 563.0546875,
+          "y": 181.6484375,
+          "width": 105.5234375,
+          "height": 26,
+          "top": 181.6484375,
+          "right": 668.578125,
+          "bottom": 207.6484375,
+          "left": 563.0546875
+        },
+        "color": "rgba(0, 0, 0, 0.88)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgba(0, 0, 0, 0.88) none 0px"
+      },
+      {
+        "text": "INPUT",
+        "tag": "INPUT",
+        "type": "search",
+        "disabled": false,
+        "rect": {
+          "x": 720.578125,
+          "y": 181.6484375,
+          "width": 105.53125,
+          "height": 26,
+          "top": 181.6484375,
+          "right": 826.109375,
+          "bottom": 207.6484375,
+          "left": 720.578125
+        },
+        "color": "rgba(0, 0, 0, 0.88)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgba(0, 0, 0, 0.88) none 0px"
+      },
+      {
+        "text": "INPUT",
+        "tag": "INPUT",
+        "type": "text",
+        "disabled": false,
+        "rect": {
+          "x": 867.109375,
+          "y": 176.6484375,
+          "width": 145.53125,
+          "height": 36,
+          "top": 176.6484375,
+          "right": 1012.640625,
+          "bottom": 212.6484375,
+          "left": 867.109375
+        },
+        "color": "rgb(32, 36, 44)",
+        "background": "rgb(255, 255, 255)",
+        "opacity": "1",
+        "outline": "rgb(32, 36, 44) none 3px"
+      },
+      {
+        "text": "INPUT",
+        "tag": "INPUT",
+        "type": "text",
+        "disabled": false,
+        "rect": {
+          "x": 1024.640625,
+          "y": 176.6484375,
+          "width": 145.53125,
+          "height": 36,
+          "top": 176.6484375,
+          "right": 1170.171875,
+          "bottom": 212.6484375,
+          "left": 1024.640625
+        },
+        "color": "rgb(32, 36, 44)",
+        "background": "rgb(255, 255, 255)",
+        "opacity": "1",
+        "outline": "rgb(32, 36, 44) none 3px"
+      },
+      {
+        "text": "查询",
+        "tag": "BUTTON",
+        "type": "submit",
+        "disabled": false,
+        "rect": {
+          "x": 1182.171875,
+          "y": 176.6484375,
+          "width": 84.5234375,
+          "height": 36,
+          "top": 176.6484375,
+          "right": 1266.6953125,
+          "bottom": 212.6484375,
+          "left": 1182.171875
+        },
+        "color": "rgb(32, 36, 44)",
+        "background": "rgb(255, 255, 255)",
+        "opacity": "1",
+        "outline": "rgb(32, 36, 44) none 3px"
+      },
+      {
+        "text": "领用核销单",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 1274.6953125,
+          "y": 176.6484375,
+          "width": 124.3046875,
+          "height": 36,
+          "top": 176.6484375,
+          "right": 1399,
+          "bottom": 212.6484375,
+          "left": 1274.6953125
+        },
+        "color": "rgb(255, 255, 255)",
+        "background": "rgb(49, 91, 214)",
+        "opacity": "1",
+        "outline": "rgb(255, 255, 255) none 3px"
+      },
+      {
+        "text": "VD-DZAUMQ",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 289,
+          "y": 293.7265625,
+          "width": 83.53125,
+          "height": 18.84375,
+          "top": 293.7265625,
+          "right": 372.53125,
+          "bottom": 312.5703125,
+          "left": 289
+        },
+        "color": "rgb(49, 91, 214)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(49, 91, 214) none 3px"
+      },
+      {
+        "text": "BUTTON",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": true,
+        "rect": {
+          "x": 1226.9375,
+          "y": 347.6484375,
+          "width": 24,
+          "height": 24,
+          "top": 347.6484375,
+          "right": 1250.9375,
+          "bottom": 371.6484375,
+          "left": 1226.9375
+        },
+        "color": "rgba(0, 0, 0, 0.25)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgba(0, 0, 0, 0.25) none 3px"
+      },
+      {
+        "text": "1",
+        "tag": "A",
+        "type": "",
+        "rect": {
+          "x": 1255.9375,
+          "y": 348.6484375,
+          "width": 22,
+          "height": 22,
+          "top": 348.6484375,
+          "right": 1277.9375,
+          "bottom": 370.6484375,
+          "left": 1255.9375
+        },
+        "color": "rgb(22, 119, 255)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(22, 119, 255) none 3px"
+      },
+      {
+        "text": "BUTTON",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": true,
+        "rect": {
+          "x": 1282.9375,
+          "y": 347.6484375,
+          "width": 24,
+          "height": 24,
+          "top": 347.6484375,
+          "right": 1306.9375,
+          "bottom": 371.6484375,
+          "left": 1282.9375
+        },
+        "color": "rgba(0, 0, 0, 0.25)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgba(0, 0, 0, 0.25) none 3px"
+      },
+      {
+        "text": "页码",
+        "tag": "INPUT",
+        "type": "search",
+        "disabled": false,
+        "rect": {
+          "x": 1319.9375,
+          "y": 346.6484375,
+          "width": 50.0625,
+          "height": 26,
+          "top": 346.6484375,
+          "right": 1370,
+          "bottom": 372.6484375,
+          "left": 1319.9375
+        },
+        "color": "rgba(0, 0, 0, 0.88)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgba(0, 0, 0, 0.88) none 0px"
+      },
+      {
+        "text": "INPUT",
+        "tag": "INPUT",
+        "type": "text",
+        "disabled": false,
+        "rect": {
+          "x": 281,
+          "y": 515.6484375,
+          "width": 356.6640625,
+          "height": 36,
+          "top": 515.6484375,
+          "right": 637.6640625,
+          "bottom": 551.6484375,
+          "left": 281
+        },
+        "color": "rgb(32, 36, 44)",
+        "background": "rgb(255, 255, 255)",
+        "opacity": "1",
+        "outline": "rgb(32, 36, 44) none 3px"
+      },
+      {
+        "text": "INPUT",
+        "tag": "INPUT",
+        "type": "search",
+        "disabled": false,
+        "rect": {
+          "x": 660.6640625,
+          "y": 520.6484375,
+          "width": 138.328125,
+          "height": 26,
+          "top": 520.6484375,
+          "right": 798.9921875,
+          "bottom": 546.6484375,
+          "left": 660.6640625
+        },
+        "color": "rgba(0, 0, 0, 0.88)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgba(0, 0, 0, 0.88) none 0px"
+      },
+      {
+        "text": "INPUT",
+        "tag": "INPUT",
+        "type": "search",
+        "disabled": false,
+        "rect": {
+          "x": 850.9921875,
+          "y": 520.6484375,
+          "width": 138.3359375,
+          "height": 26,
+          "top": 520.6484375,
+          "right": 989.328125,
+          "bottom": 546.6484375,
+          "left": 850.9921875
+        },
+        "color": "rgba(0, 0, 0, 0.88)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgba(0, 0, 0, 0.88) none 0px"
+      },
+      {
+        "text": "INPUT",
+        "tag": "INPUT",
+        "type": "text",
+        "disabled": false,
+        "rect": {
+          "x": 1030.328125,
+          "y": 515.6484375,
+          "width": 178.3359375,
+          "height": 36,
+          "top": 515.6484375,
+          "right": 1208.6640625,
+          "bottom": 551.6484375,
+          "left": 1030.328125
+        },
+        "color": "rgb(32, 36, 44)",
+        "background": "rgb(255, 255, 255)",
+        "opacity": "1",
+        "outline": "rgb(32, 36, 44) none 3px"
+      },
+      {
+        "text": "查询",
+        "tag": "BUTTON",
+        "type": "submit",
+        "disabled": false,
+        "rect": {
+          "x": 1314.46875,
+          "y": 515.6484375,
+          "width": 84.5234375,
+          "height": 36,
+          "top": 515.6484375,
+          "right": 1398.9921875,
+          "bottom": 551.6484375,
+          "left": 1314.46875
+        },
+        "color": "rgb(32, 36, 44)",
+        "background": "rgb(255, 255, 255)",
+        "opacity": "1",
+        "outline": "rgb(32, 36, 44) none 3px"
+      }
+    ],
+    "active": {
+      "tag": "BODY",
+      "name": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n财务经营\n财务摘要\n经营总览\n收款管理\n付款管理\n付费管理\n核销退税\n",
+      "outline": "rgb(32, 36, 44) none 3px"
+    },
+    "rows": [
+      "VD-DZAUMQ\t已退税\t已完成\tSP-DAEPEG\t2026-12-12\tUSD 10.00\tUSD 10.00",
+      "VD-DZAUMQ\tSP-DAEPEG\t-\t已退税\t已完成\tUSD 10.00\tUSD 10.00\tQA261112-CR01\tVERIFY-WY9VXB"
+    ],
+    "cards": [],
+    "requests": [
+      "http://localhost:8080/api/v1/finance/overview",
+      "http://localhost:8080/api/v1/finance/payment-requests?limit=50&offset=0",
+      "http://localhost:8080/api/v1/finance/receivables?limit=50&offset=0",
+      "http://localhost:8080/api/v1/finance/payables?limit=50&offset=0",
+      "http://localhost:8080/api/v1/finance/supplier-invoices?limit=50&offset=0",
+      "http://localhost:8080/api/v1/finance/receipts?limit=50&offset=0",
+      "http://localhost:8080/api/v1/finance/fee-payment-requests?limit=50&offset=0",
+      "http://localhost:8080/api/v1/finance/partner-fee-invoices?limit=50&offset=0",
+      "http://localhost:8080/api/v1/finance/fee-payables?limit=50&offset=0",
+      "http://localhost:8080/api/v1/finance/verification-usage?q=VD-DZAUMQ",
+      "http://localhost:8080/api/v1/finance/verification-documents?limit=50&offset=0",
+      "http://localhost:8080/api/v1/finance/misc-fee-items?limit=50&offset=0",
+      "http://localhost:8080/api/v1/finance/misc-fee-allocations?limit=50&offset=0",
+      "http://localhost:8080/api/v1/finance/misc-fee-allocations/summary",
+      "http://localhost:8080/api/v1/finance/settlements?status=locked&limit=50&offset=0",
+      "http://localhost:8080/api/v1/finance/port-import-batches?limit=50&offset=0",
+      "http://localhost:8080/api/v1/finance/profit-calculations?limit=50&offset=0",
+      "http://localhost:8080/api/v1/finance/reimbursements?limit=50&offset=0",
+      "http://localhost:8080/api/v1/finance/customs-declaration-records?limit=50&offset=0"
+    ]
+  },
+  {
+    "id": "finance-overview-middle-1440",
+    "url": "http://localhost:8080/finance/overview",
+    "viewport": [
+      1440,
+      900
+    ],
+    "scroll": [
+      0,
+      0
+    ],
+    "documentHeight": 1372,
+    "rootOverflow": false,
+    "bodyText": "业务模块\n\n经营总览\n44\n出货单\n1\n应收金额\nUSD 205.00\n应付成本\nUSD 0.00\n预计利润\nUSD 210.00\n开票通知\n3\n样品费用\n0.00\n出运利润明细\n出货单\t客户\t状态\t出货日期\t计划出运\t应收\t应付\t利润\t利润率\n\n出货单\n\t\n客户\n\t\n状态\n\t\n出货日期\n\t\n计划出运\n\t\n应收\n\t\n应付\n\t\n利润\n\t\n利润率\n\nSP-DAEPEG\tQA261112 测试客户\t已审批\t2026-11-12\t2026-11-25\tUSD 205.00\tUSD 0.00\tUSD 210.00\t102.4%\n分币种汇总\n币种\t出货\t应收\t利润\t利润率\nUSD\t1\tUSD 205.00\tUSD 210.00\t102.4%\n开票和付款状态\n采购开票通知\n状态\t数量\t金额\n草稿\t2\tCNY 0.00\n已收票\t1\tCNY 0.01\n样品费用付款\n状态\t数量\t金额\n\n\n暂无数据\n\n合作伙伴费用入口\n合作伙伴\n4\n启用伙伴\n3\n待收税票金额\n0.00\n伙伴类型\t数量\n货代公司\t3",
+    "bundle": [
+      "http://localhost:8080/assets/index-qcQJEUcH.js"
+    ],
+    "dialogs": [],
+    "fields": [],
+    "controls": [
+      {
+        "text": "通知",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 1340,
+          "y": 16.3203125,
+          "width": 38,
+          "height": 38,
+          "top": 16.3203125,
+          "right": 1378,
+          "bottom": 54.3203125,
+          "left": 1340
+        },
+        "color": "rgb(140, 143, 156)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(140, 143, 156) none 3px"
+      },
+      {
+        "text": "系统设置",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 1378,
+          "y": 16.3203125,
+          "width": 38,
+          "height": 38,
+          "top": 16.3203125,
+          "right": 1416,
+          "bottom": 54.3203125,
+          "left": 1378
+        },
+        "color": "rgb(140, 143, 156)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(140, 143, 156) none 3px"
+      }
+    ],
+    "active": {
+      "tag": "A",
+      "name": "经营总览",
+      "outline": "rgb(49, 91, 214) none 3px"
+    },
+    "rows": [
+      "SP-DAEPEG\tQA261112 测试客户\t已审批\t2026-11-12\t2026-11-25\tUSD 205.00\tUSD 0.00\tUSD 210.00\t102.4%",
+      "USD\t1\tUSD 205.00\tUSD 210.00\t102.4%",
+      "草稿\t2\tCNY 0.00",
+      "已收票\t1\tCNY 0.01",
+      "货代公司\t3"
+    ],
+    "cards": [],
+    "tables": [
+      {
+        "rect": {
+          "x": 199,
+          "y": 248.4453125,
+          "width": 1200,
+          "height": 85,
+          "top": 248.4453125,
+          "right": 1399,
+          "bottom": 333.4453125,
+          "left": 199
+        },
+        "heads": [
+          {
+            "text": "出货单",
+            "rect": {
+              "x": 199,
+              "y": 248.4453125,
+              "width": 144.9609375,
+              "height": 40,
+              "top": 248.4453125,
+              "right": 343.9609375,
+              "bottom": 288.4453125,
+              "left": 199
+            }
+          },
+          {
+            "text": "客户",
+            "rect": {
+              "x": 343.9609375,
+              "y": 248.4453125,
+              "width": 206.859375,
+              "height": 40,
+              "top": 248.4453125,
+              "right": 550.8203125,
+              "bottom": 288.4453125,
+              "left": 343.9609375
+            }
+          },
+          {
+            "text": "状态",
+            "rect": {
+              "x": 550.8203125,
+              "y": 248.4453125,
+              "width": 90,
+              "height": 40,
+              "top": 248.4453125,
+              "right": 640.8203125,
+              "bottom": 288.4453125,
+              "left": 550.8203125
+            }
+          },
+          {
+            "text": "出货日期",
+            "rect": {
+              "x": 640.8203125,
+              "y": 248.4453125,
+              "width": 133.71875,
+              "height": 40,
+              "top": 248.4453125,
+              "right": 774.5390625,
+              "bottom": 288.4453125,
+              "left": 640.8203125
+            }
+          },
+          {
+            "text": "计划出运",
+            "rect": {
+              "x": 774.5390625,
+              "y": 248.4453125,
+              "width": 136.84375,
+              "height": 40,
+              "top": 248.4453125,
+              "right": 911.3828125,
+              "bottom": 288.4453125,
+              "left": 774.5390625
+            }
+          },
+          {
+            "text": "应收",
+            "rect": {
+              "x": 911.3828125,
+              "y": 248.4453125,
+              "width": 139.9140625,
+              "height": 40,
+              "top": 248.4453125,
+              "right": 1051.296875,
+              "bottom": 288.4453125,
+              "left": 911.3828125
+            }
+          },
+          {
+            "text": "应付",
+            "rect": {
+              "x": 1051.296875,
+              "y": 248.4453125,
+              "width": 115.2421875,
+              "height": 40,
+              "top": 248.4453125,
+              "right": 1166.5390625,
+              "bottom": 288.4453125,
+              "left": 1051.296875
+            }
+          },
+          {
+            "text": "利润",
+            "rect": {
+              "x": 1166.5390625,
+              "y": 248.4453125,
+              "width": 136.6796875,
+              "height": 40,
+              "top": 248.4453125,
+              "right": 1303.21875,
+              "bottom": 288.4453125,
+              "left": 1166.5390625
+            }
+          },
+          {
+            "text": "利润率",
+            "rect": {
+              "x": 1303.21875,
+              "y": 248.4453125,
+              "width": 95.78125,
+              "height": 40,
+              "top": 248.4453125,
+              "right": 1399,
+              "bottom": 288.4453125,
+              "left": 1303.21875
+            }
+          }
+        ],
+        "rows": [
+          "SP-DAEPEG\tQA261112 测试客户\t已审批\t2026-11-12\t2026-11-25\tUSD 205.00\tUSD 0.00\tUSD 210.00\t102.4%"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "customs-drill-source-1280",
+    "url": "http://localhost:8080/finance/reports",
+    "viewport": [
+      1280,
+      720
+    ],
+    "scroll": [
+      0,
+      0
+    ],
+    "documentHeight": 720,
+    "rootOverflow": false,
+    "bodyText": "业务模块\n\n财务报表\n44\n财务统计报表\n起始日期\n结束日期\n币种\n业务员\n催收状态\n全部\n包含已登记\n查询\n导出 CSV\n水单使用明细\n银行水单汇总\n货款支付情况\n费用支付情况\n报关回单催收\n申报退税统计\n核销单号\t领用日期\t业务员\t出运单\t报关单号\t提醒日期\t催收状态\t可退税额\t下钻\n\n核销单号\n\t\n领用日期\n\t\n业务员\n\t\n出运单\n\t\n报关单号\n\t\n提醒日期\n\t\n催收状态\n\t\n可退税额\n\t\n下钻\n\nVD-DZAUMQ\t2026-11-12\t-\tSP-DAEPEG\tQA261112-CD01\t2026-12-05\t已完成\tUSD 10.00\t\n来 源\n来源下钻\n来源编号\nVD-DZAUMQ\n\n\n来源类型\n核销单\n\n\n入口\n来源单据：VD-DZAUMQ",
+    "bundle": [
+      "http://localhost:8080/assets/index-qcQJEUcH.js"
+    ],
+    "dialogs": [],
+    "fields": [
+      {
+        "label": "起始日期",
+        "value": "",
+        "type": "date",
+        "checked": false,
+        "rect": {
+          "x": 281,
+          "y": 176.6484375,
+          "width": 180.3671875,
+          "height": 36,
+          "top": 176.6484375,
+          "right": 461.3671875,
+          "bottom": 212.6484375,
+          "left": 281
+        }
+      },
+      {
+        "label": "结束日期",
+        "value": "",
+        "type": "date",
+        "checked": false,
+        "rect": {
+          "x": 473.3671875,
+          "y": 176.6484375,
+          "width": 102.203125,
+          "height": 36,
+          "top": 176.6484375,
+          "right": 575.5703125,
+          "bottom": 212.6484375,
+          "left": 473.3671875
+        }
+      },
+      {
+        "label": "币种",
+        "value": "",
+        "type": "text",
+        "checked": false,
+        "rect": {
+          "x": 587.5703125,
+          "y": 176.6484375,
+          "width": 102.2109375,
+          "height": 36,
+          "top": 176.6484375,
+          "right": 689.78125,
+          "bottom": 212.6484375,
+          "left": 587.5703125
+        }
+      },
+      {
+        "label": "业务员",
+        "value": "",
+        "type": "text",
+        "checked": false,
+        "rect": {
+          "x": 701.78125,
+          "y": 176.6484375,
+          "width": 102.203125,
+          "height": 36,
+          "top": 176.6484375,
+          "right": 803.984375,
+          "bottom": 212.6484375,
+          "left": 701.78125
+        }
+      },
+      {
+        "label": "催收状态\n全部",
+        "value": "",
+        "type": "search",
+        "checked": false,
+        "rect": {
+          "x": 826.984375,
+          "y": 181.6484375,
+          "width": 62.2109375,
+          "height": 26,
+          "top": 181.6484375,
+          "right": 889.1953125,
+          "bottom": 207.6484375,
+          "left": 826.984375
+        }
+      },
+      {
+        "label": "包含已登记",
+        "value": "on",
+        "type": "checkbox",
+        "checked": true,
+        "rect": {
+          "x": 930.1953125,
+          "y": 182.6484375,
+          "width": 16,
+          "height": 16,
+          "top": 182.6484375,
+          "right": 946.1953125,
+          "bottom": 198.6484375,
+          "left": 930.1953125
+        }
+      }
+    ],
+    "controls": [
+      {
+        "text": "通知",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 1180,
+          "y": 16.3203125,
+          "width": 38,
+          "height": 38,
+          "top": 16.3203125,
+          "right": 1218,
+          "bottom": 54.3203125,
+          "left": 1180
+        },
+        "color": "rgb(140, 143, 156)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(140, 143, 156) none 3px"
+      },
+      {
+        "text": "系统设置",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 1218,
+          "y": 16.3203125,
+          "width": 38,
+          "height": 38,
+          "top": 16.3203125,
+          "right": 1256,
+          "bottom": 54.3203125,
+          "left": 1218
+        },
+        "color": "rgb(140, 143, 156)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(140, 143, 156) none 3px"
+      },
+      {
+        "text": "INPUT",
+        "tag": "INPUT",
+        "type": "date",
+        "disabled": false,
+        "rect": {
+          "x": 281,
+          "y": 176.6484375,
+          "width": 180.3671875,
+          "height": 36,
+          "top": 176.6484375,
+          "right": 461.3671875,
+          "bottom": 212.6484375,
+          "left": 281
+        },
+        "color": "rgb(32, 36, 44)",
+        "background": "rgb(255, 255, 255)",
+        "opacity": "1",
+        "outline": "rgb(32, 36, 44) none 3px"
+      },
+      {
+        "text": "INPUT",
+        "tag": "INPUT",
+        "type": "date",
+        "disabled": false,
+        "rect": {
+          "x": 473.3671875,
+          "y": 176.6484375,
+          "width": 102.203125,
+          "height": 36,
+          "top": 176.6484375,
+          "right": 575.5703125,
+          "bottom": 212.6484375,
+          "left": 473.3671875
+        },
+        "color": "rgb(32, 36, 44)",
+        "background": "rgb(255, 255, 255)",
+        "opacity": "1",
+        "outline": "rgb(32, 36, 44) none 3px"
+      },
+      {
+        "text": "如 USD",
+        "tag": "INPUT",
+        "type": "text",
+        "disabled": false,
+        "rect": {
+          "x": 587.5703125,
+          "y": 176.6484375,
+          "width": 102.2109375,
+          "height": 36,
+          "top": 176.6484375,
+          "right": 689.78125,
+          "bottom": 212.6484375,
+          "left": 587.5703125
+        },
+        "color": "rgb(32, 36, 44)",
+        "background": "rgb(255, 255, 255)",
+        "opacity": "1",
+        "outline": "rgb(32, 36, 44) none 3px"
+      },
+      {
+        "text": "INPUT",
+        "tag": "INPUT",
+        "type": "text",
+        "disabled": false,
+        "rect": {
+          "x": 701.78125,
+          "y": 176.6484375,
+          "width": 102.203125,
+          "height": 36,
+          "top": 176.6484375,
+          "right": 803.984375,
+          "bottom": 212.6484375,
+          "left": 701.78125
+        },
+        "color": "rgb(32, 36, 44)",
+        "background": "rgb(255, 255, 255)",
+        "opacity": "1",
+        "outline": "rgb(32, 36, 44) none 3px"
+      },
+      {
+        "text": "INPUT",
+        "tag": "INPUT",
+        "type": "search",
+        "disabled": false,
+        "rect": {
+          "x": 826.984375,
+          "y": 181.6484375,
+          "width": 62.2109375,
+          "height": 26,
+          "top": 181.6484375,
+          "right": 889.1953125,
+          "bottom": 207.6484375,
+          "left": 826.984375
+        },
+        "color": "rgba(0, 0, 0, 0.88)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgba(0, 0, 0, 0.88) none 0px"
+      },
+      {
+        "text": "包含已登记",
+        "tag": "INPUT",
+        "type": "checkbox",
+        "disabled": false,
+        "rect": {
+          "x": 930.1953125,
+          "y": 182.6484375,
+          "width": 16,
+          "height": 16,
+          "top": 182.6484375,
+          "right": 946.1953125,
+          "bottom": 198.6484375,
+          "left": 930.1953125
+        },
+        "color": "rgb(95, 104, 117)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(95, 104, 117) none 3px"
+      },
+      {
+        "text": "查询",
+        "tag": "BUTTON",
+        "type": "submit",
+        "disabled": false,
+        "rect": {
+          "x": 1027.4609375,
+          "y": 176.6484375,
+          "width": 84.5234375,
+          "height": 36,
+          "top": 176.6484375,
+          "right": 1111.984375,
+          "bottom": 212.6484375,
+          "left": 1027.4609375
+        },
+        "color": "rgb(32, 36, 44)",
+        "background": "rgb(255, 255, 255)",
+        "opacity": "1",
+        "outline": "rgb(32, 36, 44) none 3px"
+      },
+      {
+        "text": "导出 CSV",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 1123.984375,
+          "y": 176.6484375,
+          "width": 115.015625,
+          "height": 36,
+          "top": 176.6484375,
+          "right": 1239,
+          "bottom": 212.6484375,
+          "left": 1123.984375
+        },
+        "color": "rgb(32, 36, 44)",
+        "background": "rgb(255, 255, 255)",
+        "opacity": "1",
+        "outline": "rgb(32, 36, 44) none 3px"
+      },
+      {
+        "text": "水单使用明细",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 286,
+          "y": 245.6484375,
+          "width": 109.5625,
+          "height": 28.9453125,
+          "top": 245.6484375,
+          "right": 395.5625,
+          "bottom": 274.59375,
+          "left": 286
+        },
+        "color": "rgb(95, 104, 117)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(95, 104, 117) none 3px"
+      },
+      {
+        "text": "银行水单汇总",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 401.5625,
+          "y": 245.6484375,
+          "width": 109.5625,
+          "height": 28.9453125,
+          "top": 245.6484375,
+          "right": 511.125,
+          "bottom": 274.59375,
+          "left": 401.5625
+        },
+        "color": "rgb(95, 104, 117)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(95, 104, 117) none 3px"
+      },
+      {
+        "text": "货款支付情况",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 517.125,
+          "y": 245.6484375,
+          "width": 109.5625,
+          "height": 28.9453125,
+          "top": 245.6484375,
+          "right": 626.6875,
+          "bottom": 274.59375,
+          "left": 517.125
+        },
+        "color": "rgb(95, 104, 117)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(95, 104, 117) none 3px"
+      },
+      {
+        "text": "费用支付情况",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 632.6875,
+          "y": 245.6484375,
+          "width": 109.5625,
+          "height": 28.9453125,
+          "top": 245.6484375,
+          "right": 742.25,
+          "bottom": 274.59375,
+          "left": 632.6875
+        },
+        "color": "rgb(95, 104, 117)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(95, 104, 117) none 3px"
+      },
+      {
+        "text": "报关回单催收",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 748.25,
+          "y": 245.6484375,
+          "width": 109.5625,
+          "height": 28.9453125,
+          "top": 245.6484375,
+          "right": 857.8125,
+          "bottom": 274.59375,
+          "left": 748.25
+        },
+        "color": "rgb(40, 76, 184)",
+        "background": "rgb(255, 255, 255)",
+        "opacity": "1",
+        "outline": "rgb(40, 76, 184) none 3px"
+      },
+      {
+        "text": "申报退税统计",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 863.8125,
+          "y": 245.6484375,
+          "width": 109.5625,
+          "height": 28.9453125,
+          "top": 245.6484375,
+          "right": 973.375,
+          "bottom": 274.59375,
+          "left": 863.8125
+        },
+        "color": "rgb(95, 104, 117)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(95, 104, 117) none 3px"
+      },
+      {
+        "text": "来 源",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 1147.2890625,
+          "y": 329.59375,
+          "width": 45.6484375,
+          "height": 28,
+          "top": 329.59375,
+          "right": 1192.9375,
+          "bottom": 357.59375,
+          "left": 1147.2890625
+        },
+        "color": "rgb(40, 76, 184)",
+        "background": "rgb(247, 248, 250)",
+        "opacity": "1",
+        "outline": "rgb(40, 76, 184) none 3px"
+      },
+      {
+        "text": "来源单据：VD-DZAUMQ",
+        "tag": "A",
+        "type": "",
+        "rect": {
+          "x": 324.5703125,
+          "y": 508.59375,
+          "width": 159.03125,
+          "height": 22,
+          "top": 508.59375,
+          "right": 483.6015625,
+          "bottom": 530.59375,
+          "left": 324.5703125
+        },
+        "color": "rgb(49, 91, 214)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(49, 91, 214) none 0px"
+      }
+    ],
+    "active": {
+      "tag": "A",
+      "name": "来源单据：VD-DZAUMQ",
+      "outline": "rgb(49, 91, 214) none 0px"
+    },
+    "rows": [
+      "VD-DZAUMQ\t2026-11-12\t-\tSP-DAEPEG\tQA261112-CD01\t2026-12-05\t已完成\tUSD 10.00\t\n来 源"
+    ],
+    "cards": []
+  },
+  {
+    "id": "customs-drill-target-1280",
+    "url": "http://localhost:8080/finance/tax?usage_q=VD-DZAUMQ",
+    "viewport": [
+      1280,
+      720
+    ],
+    "scroll": [
+      0,
+      0
+    ],
+    "documentHeight": 720,
+    "rootOverflow": false,
+    "bodyText": "业务模块\n\n核销退税\n44\n核销单列表\n核销单搜索\n进度状态\n全部状态\n提醒状态\n全部提醒\n业务员标识\n出运单号\n查询\n领用核销单\n核销单\t状态\t提醒\t出运单\t有效期\t可退税\t已退税\nVD-DZAUMQ\t已退税\t已完成\tSP-DAEPEG\t2026-12-12\tUSD 10.00\tUSD 10.00\n共 1 条\n1\n50 条/页\n核销单使用情况查询\n使用情况搜索\n进度状态\n全部状态\n提醒状态\n全部提醒\n出运单号\n查询\n核销单\t出运单\t业务员\t状态\t提醒\t可退税\t已退税\t回单号\t核销编号\nVD-DZAUMQ\tSP-DAEPEG\t-\t已退税\t已完成\tUSD 10.00\tUSD 10.00\tQA261112-CR01\tVERIFY-WY9VXB",
+    "bundle": [
+      "http://localhost:8080/assets/index-qcQJEUcH.js"
+    ],
+    "dialogs": [],
+    "fields": [
+      {
+        "label": "核销单搜索",
+        "value": "",
+        "type": "text",
+        "checked": false,
+        "rect": {
+          "x": 281,
+          "y": 176.6484375,
+          "width": 208.515625,
+          "height": 36,
+          "top": 176.6484375,
+          "right": 489.515625,
+          "bottom": 212.6484375,
+          "left": 281
+        }
+      },
+      {
+        "label": "进度状态\n全部状态",
+        "value": "",
+        "type": "search",
+        "checked": false,
+        "rect": {
+          "x": 512.515625,
+          "y": 181.6484375,
+          "width": 78.1640625,
+          "height": 26,
+          "top": 181.6484375,
+          "right": 590.6796875,
+          "bottom": 207.6484375,
+          "left": 512.515625
+        }
+      },
+      {
+        "label": "提醒状态\n全部提醒",
+        "value": "",
+        "type": "search",
+        "checked": false,
+        "rect": {
+          "x": 642.6796875,
+          "y": 181.6484375,
+          "width": 78.1640625,
+          "height": 26,
+          "top": 181.6484375,
+          "right": 720.84375,
+          "bottom": 207.6484375,
+          "left": 642.6796875
+        }
+      },
+      {
+        "label": "业务员标识",
+        "value": "",
+        "type": "text",
+        "checked": false,
+        "rect": {
+          "x": 761.84375,
+          "y": 176.6484375,
+          "width": 118.1640625,
+          "height": 36,
+          "top": 176.6484375,
+          "right": 880.0078125,
+          "bottom": 212.6484375,
+          "left": 761.84375
+        }
+      },
+      {
+        "label": "出运单号",
+        "value": "",
+        "type": "text",
+        "checked": false,
+        "rect": {
+          "x": 892.0078125,
+          "y": 176.6484375,
+          "width": 118.1640625,
+          "height": 36,
+          "top": 176.6484375,
+          "right": 1010.171875,
+          "bottom": 212.6484375,
+          "left": 892.0078125
+        }
+      },
+      {
+        "label": "页码",
+        "value": "",
+        "type": "search",
+        "checked": false,
+        "rect": {
+          "x": 1159.9375,
+          "y": 346.6484375,
+          "width": 50.0625,
+          "height": 26,
+          "top": 346.6484375,
+          "right": 1210,
+          "bottom": 372.6484375,
+          "left": 1159.9375
+        }
+      },
+      {
+        "label": "使用情况搜索",
+        "value": "VD-DZAUMQ",
+        "type": "text",
+        "checked": false,
+        "rect": {
+          "x": 281,
+          "y": 515.6484375,
+          "width": 303.328125,
+          "height": 36,
+          "top": 515.6484375,
+          "right": 584.328125,
+          "bottom": 551.6484375,
+          "left": 281
+        }
+      },
+      {
+        "label": "进度状态\n全部状态",
+        "value": "",
+        "type": "search",
+        "checked": false,
+        "rect": {
+          "x": 607.328125,
+          "y": 520.6484375,
+          "width": 111.671875,
+          "height": 26,
+          "top": 520.6484375,
+          "right": 719,
+          "bottom": 546.6484375,
+          "left": 607.328125
+        }
+      },
+      {
+        "label": "提醒状态\n全部提醒",
+        "value": "",
+        "type": "search",
+        "checked": false,
+        "rect": {
+          "x": 771,
+          "y": 520.6484375,
+          "width": 111.6640625,
+          "height": 26,
+          "top": 520.6484375,
+          "right": 882.6640625,
+          "bottom": 546.6484375,
+          "left": 771
+        }
+      },
+      {
+        "label": "出运单号",
+        "value": "",
+        "type": "text",
+        "checked": false,
+        "rect": {
+          "x": 923.6640625,
+          "y": 515.6484375,
+          "width": 151.6640625,
+          "height": 36,
+          "top": 515.6484375,
+          "right": 1075.328125,
+          "bottom": 551.6484375,
+          "left": 923.6640625
+        }
+      }
+    ],
+    "controls": [
+      {
+        "text": "通知",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 1180,
+          "y": 16.3203125,
+          "width": 38,
+          "height": 38,
+          "top": 16.3203125,
+          "right": 1218,
+          "bottom": 54.3203125,
+          "left": 1180
+        },
+        "color": "rgb(140, 143, 156)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(140, 143, 156) none 3px"
+      },
+      {
+        "text": "系统设置",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 1218,
+          "y": 16.3203125,
+          "width": 38,
+          "height": 38,
+          "top": 16.3203125,
+          "right": 1256,
+          "bottom": 54.3203125,
+          "left": 1218
+        },
+        "color": "rgb(140, 143, 156)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(140, 143, 156) none 3px"
+      },
+      {
+        "text": "INPUT",
+        "tag": "INPUT",
+        "type": "text",
+        "disabled": false,
+        "rect": {
+          "x": 281,
+          "y": 176.6484375,
+          "width": 208.515625,
+          "height": 36,
+          "top": 176.6484375,
+          "right": 489.515625,
+          "bottom": 212.6484375,
+          "left": 281
+        },
+        "color": "rgb(32, 36, 44)",
+        "background": "rgb(255, 255, 255)",
+        "opacity": "1",
+        "outline": "rgb(32, 36, 44) none 3px"
+      },
+      {
+        "text": "INPUT",
+        "tag": "INPUT",
+        "type": "search",
+        "disabled": false,
+        "rect": {
+          "x": 512.515625,
+          "y": 181.6484375,
+          "width": 78.1640625,
+          "height": 26,
+          "top": 181.6484375,
+          "right": 590.6796875,
+          "bottom": 207.6484375,
+          "left": 512.515625
+        },
+        "color": "rgba(0, 0, 0, 0.88)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgba(0, 0, 0, 0.88) none 0px"
+      },
+      {
+        "text": "INPUT",
+        "tag": "INPUT",
+        "type": "search",
+        "disabled": false,
+        "rect": {
+          "x": 642.6796875,
+          "y": 181.6484375,
+          "width": 78.1640625,
+          "height": 26,
+          "top": 181.6484375,
+          "right": 720.84375,
+          "bottom": 207.6484375,
+          "left": 642.6796875
+        },
+        "color": "rgba(0, 0, 0, 0.88)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgba(0, 0, 0, 0.88) none 0px"
+      },
+      {
+        "text": "INPUT",
+        "tag": "INPUT",
+        "type": "text",
+        "disabled": false,
+        "rect": {
+          "x": 761.84375,
+          "y": 176.6484375,
+          "width": 118.1640625,
+          "height": 36,
+          "top": 176.6484375,
+          "right": 880.0078125,
+          "bottom": 212.6484375,
+          "left": 761.84375
+        },
+        "color": "rgb(32, 36, 44)",
+        "background": "rgb(255, 255, 255)",
+        "opacity": "1",
+        "outline": "rgb(32, 36, 44) none 3px"
+      },
+      {
+        "text": "INPUT",
+        "tag": "INPUT",
+        "type": "text",
+        "disabled": false,
+        "rect": {
+          "x": 892.0078125,
+          "y": 176.6484375,
+          "width": 118.1640625,
+          "height": 36,
+          "top": 176.6484375,
+          "right": 1010.171875,
+          "bottom": 212.6484375,
+          "left": 892.0078125
+        },
+        "color": "rgb(32, 36, 44)",
+        "background": "rgb(255, 255, 255)",
+        "opacity": "1",
+        "outline": "rgb(32, 36, 44) none 3px"
+      },
+      {
+        "text": "查询",
+        "tag": "BUTTON",
+        "type": "submit",
+        "disabled": false,
+        "rect": {
+          "x": 1022.171875,
+          "y": 176.6484375,
+          "width": 84.5234375,
+          "height": 36,
+          "top": 176.6484375,
+          "right": 1106.6953125,
+          "bottom": 212.6484375,
+          "left": 1022.171875
+        },
+        "color": "rgb(32, 36, 44)",
+        "background": "rgb(255, 255, 255)",
+        "opacity": "1",
+        "outline": "rgb(32, 36, 44) none 3px"
+      },
+      {
+        "text": "领用核销单",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 1114.6953125,
+          "y": 176.6484375,
+          "width": 124.3046875,
+          "height": 36,
+          "top": 176.6484375,
+          "right": 1239,
+          "bottom": 212.6484375,
+          "left": 1114.6953125
+        },
+        "color": "rgb(255, 255, 255)",
+        "background": "rgb(49, 91, 214)",
+        "opacity": "1",
+        "outline": "rgb(255, 255, 255) none 3px"
+      },
+      {
+        "text": "VD-DZAUMQ",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 289,
+          "y": 293.7265625,
+          "width": 83.53125,
+          "height": 18.84375,
+          "top": 293.7265625,
+          "right": 372.53125,
+          "bottom": 312.5703125,
+          "left": 289
+        },
+        "color": "rgb(49, 91, 214)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(49, 91, 214) none 3px"
+      },
+      {
+        "text": "BUTTON",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": true,
+        "rect": {
+          "x": 1066.9375,
+          "y": 347.6484375,
+          "width": 24,
+          "height": 24,
+          "top": 347.6484375,
+          "right": 1090.9375,
+          "bottom": 371.6484375,
+          "left": 1066.9375
+        },
+        "color": "rgba(0, 0, 0, 0.25)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgba(0, 0, 0, 0.25) none 3px"
+      },
+      {
+        "text": "1",
+        "tag": "A",
+        "type": "",
+        "rect": {
+          "x": 1095.9375,
+          "y": 348.6484375,
+          "width": 22,
+          "height": 22,
+          "top": 348.6484375,
+          "right": 1117.9375,
+          "bottom": 370.6484375,
+          "left": 1095.9375
+        },
+        "color": "rgb(22, 119, 255)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(22, 119, 255) none 3px"
+      },
+      {
+        "text": "BUTTON",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": true,
+        "rect": {
+          "x": 1122.9375,
+          "y": 347.6484375,
+          "width": 24,
+          "height": 24,
+          "top": 347.6484375,
+          "right": 1146.9375,
+          "bottom": 371.6484375,
+          "left": 1122.9375
+        },
+        "color": "rgba(0, 0, 0, 0.25)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgba(0, 0, 0, 0.25) none 3px"
+      },
+      {
+        "text": "页码",
+        "tag": "INPUT",
+        "type": "search",
+        "disabled": false,
+        "rect": {
+          "x": 1159.9375,
+          "y": 346.6484375,
+          "width": 50.0625,
+          "height": 26,
+          "top": 346.6484375,
+          "right": 1210,
+          "bottom": 372.6484375,
+          "left": 1159.9375
+        },
+        "color": "rgba(0, 0, 0, 0.88)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgba(0, 0, 0, 0.88) none 0px"
+      },
+      {
+        "text": "INPUT",
+        "tag": "INPUT",
+        "type": "text",
+        "disabled": false,
+        "rect": {
+          "x": 281,
+          "y": 515.6484375,
+          "width": 303.328125,
+          "height": 36,
+          "top": 515.6484375,
+          "right": 584.328125,
+          "bottom": 551.6484375,
+          "left": 281
+        },
+        "color": "rgb(32, 36, 44)",
+        "background": "rgb(255, 255, 255)",
+        "opacity": "1",
+        "outline": "rgb(32, 36, 44) none 3px"
+      },
+      {
+        "text": "INPUT",
+        "tag": "INPUT",
+        "type": "search",
+        "disabled": false,
+        "rect": {
+          "x": 607.328125,
+          "y": 520.6484375,
+          "width": 111.671875,
+          "height": 26,
+          "top": 520.6484375,
+          "right": 719,
+          "bottom": 546.6484375,
+          "left": 607.328125
+        },
+        "color": "rgba(0, 0, 0, 0.88)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgba(0, 0, 0, 0.88) none 0px"
+      },
+      {
+        "text": "INPUT",
+        "tag": "INPUT",
+        "type": "search",
+        "disabled": false,
+        "rect": {
+          "x": 771,
+          "y": 520.6484375,
+          "width": 111.6640625,
+          "height": 26,
+          "top": 520.6484375,
+          "right": 882.6640625,
+          "bottom": 546.6484375,
+          "left": 771
+        },
+        "color": "rgba(0, 0, 0, 0.88)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgba(0, 0, 0, 0.88) none 0px"
+      },
+      {
+        "text": "INPUT",
+        "tag": "INPUT",
+        "type": "text",
+        "disabled": false,
+        "rect": {
+          "x": 923.6640625,
+          "y": 515.6484375,
+          "width": 151.6640625,
+          "height": 36,
+          "top": 515.6484375,
+          "right": 1075.328125,
+          "bottom": 551.6484375,
+          "left": 923.6640625
+        },
+        "color": "rgb(32, 36, 44)",
+        "background": "rgb(255, 255, 255)",
+        "opacity": "1",
+        "outline": "rgb(32, 36, 44) none 3px"
+      },
+      {
+        "text": "查询",
+        "tag": "BUTTON",
+        "type": "submit",
+        "disabled": false,
+        "rect": {
+          "x": 1154.4765625,
+          "y": 515.6484375,
+          "width": 84.5234375,
+          "height": 36,
+          "top": 515.6484375,
+          "right": 1239,
+          "bottom": 551.6484375,
+          "left": 1154.4765625
+        },
+        "color": "rgb(32, 36, 44)",
+        "background": "rgb(255, 255, 255)",
+        "opacity": "1",
+        "outline": "rgb(32, 36, 44) none 3px"
+      }
+    ],
+    "active": {
+      "tag": "BODY",
+      "name": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n财务经营\n财务摘要\n经营总览\n收款管理\n付款管理\n付费管理\n核销退税\n",
+      "outline": "rgb(32, 36, 44) none 3px"
+    },
+    "rows": [
+      "VD-DZAUMQ\t已退税\t已完成\tSP-DAEPEG\t2026-12-12\tUSD 10.00\tUSD 10.00",
+      "VD-DZAUMQ\tSP-DAEPEG\t-\t已退税\t已完成\tUSD 10.00\tUSD 10.00\tQA261112-CR01\tVERIFY-WY9VXB"
+    ],
+    "cards": []
+  },
+  {
+    "id": "customs-drill-refresh-1280",
+    "url": "http://localhost:8080/finance/tax?usage_q=VD-DZAUMQ",
+    "viewport": [
+      1280,
+      720
+    ],
+    "scroll": [
+      0,
+      0
+    ],
+    "documentHeight": 720,
+    "rootOverflow": false,
+    "bodyText": "业务模块\n\n核销退税\n44\n核销单列表\n核销单搜索\n进度状态\n全部状态\n提醒状态\n全部提醒\n业务员标识\n出运单号\n查询\n领用核销单\n核销单\t状态\t提醒\t出运单\t有效期\t可退税\t已退税\nVD-DZAUMQ\t已退税\t已完成\tSP-DAEPEG\t2026-12-12\tUSD 10.00\tUSD 10.00\n共 1 条\n1\n50 条/页\n核销单使用情况查询\n使用情况搜索\n进度状态\n全部状态\n提醒状态\n全部提醒\n出运单号\n查询\n核销单\t出运单\t业务员\t状态\t提醒\t可退税\t已退税\t回单号\t核销编号\nVD-DZAUMQ\tSP-DAEPEG\t-\t已退税\t已完成\tUSD 10.00\tUSD 10.00\tQA261112-CR01\tVERIFY-WY9VXB",
+    "bundle": [
+      "http://localhost:8080/assets/index-qcQJEUcH.js"
+    ],
+    "dialogs": [],
+    "fields": [
+      {
+        "label": "核销单搜索",
+        "value": "",
+        "type": "text",
+        "checked": false,
+        "rect": {
+          "x": 281,
+          "y": 176.6484375,
+          "width": 208.515625,
+          "height": 36,
+          "top": 176.6484375,
+          "right": 489.515625,
+          "bottom": 212.6484375,
+          "left": 281
+        }
+      },
+      {
+        "label": "进度状态\n全部状态",
+        "value": "",
+        "type": "search",
+        "checked": false,
+        "rect": {
+          "x": 512.515625,
+          "y": 181.6484375,
+          "width": 78.1640625,
+          "height": 26,
+          "top": 181.6484375,
+          "right": 590.6796875,
+          "bottom": 207.6484375,
+          "left": 512.515625
+        }
+      },
+      {
+        "label": "提醒状态\n全部提醒",
+        "value": "",
+        "type": "search",
+        "checked": false,
+        "rect": {
+          "x": 642.6796875,
+          "y": 181.6484375,
+          "width": 78.1640625,
+          "height": 26,
+          "top": 181.6484375,
+          "right": 720.84375,
+          "bottom": 207.6484375,
+          "left": 642.6796875
+        }
+      },
+      {
+        "label": "业务员标识",
+        "value": "",
+        "type": "text",
+        "checked": false,
+        "rect": {
+          "x": 761.84375,
+          "y": 176.6484375,
+          "width": 118.1640625,
+          "height": 36,
+          "top": 176.6484375,
+          "right": 880.0078125,
+          "bottom": 212.6484375,
+          "left": 761.84375
+        }
+      },
+      {
+        "label": "出运单号",
+        "value": "",
+        "type": "text",
+        "checked": false,
+        "rect": {
+          "x": 892.0078125,
+          "y": 176.6484375,
+          "width": 118.1640625,
+          "height": 36,
+          "top": 176.6484375,
+          "right": 1010.171875,
+          "bottom": 212.6484375,
+          "left": 892.0078125
+        }
+      },
+      {
+        "label": "页码",
+        "value": "",
+        "type": "search",
+        "checked": false,
+        "rect": {
+          "x": 1159.9375,
+          "y": 346.6484375,
+          "width": 50.0625,
+          "height": 26,
+          "top": 346.6484375,
+          "right": 1210,
+          "bottom": 372.6484375,
+          "left": 1159.9375
+        }
+      },
+      {
+        "label": "使用情况搜索",
+        "value": "VD-DZAUMQ",
+        "type": "text",
+        "checked": false,
+        "rect": {
+          "x": 281,
+          "y": 515.6484375,
+          "width": 303.328125,
+          "height": 36,
+          "top": 515.6484375,
+          "right": 584.328125,
+          "bottom": 551.6484375,
+          "left": 281
+        }
+      },
+      {
+        "label": "进度状态\n全部状态",
+        "value": "",
+        "type": "search",
+        "checked": false,
+        "rect": {
+          "x": 607.328125,
+          "y": 520.6484375,
+          "width": 111.671875,
+          "height": 26,
+          "top": 520.6484375,
+          "right": 719,
+          "bottom": 546.6484375,
+          "left": 607.328125
+        }
+      },
+      {
+        "label": "提醒状态\n全部提醒",
+        "value": "",
+        "type": "search",
+        "checked": false,
+        "rect": {
+          "x": 771,
+          "y": 520.6484375,
+          "width": 111.6640625,
+          "height": 26,
+          "top": 520.6484375,
+          "right": 882.6640625,
+          "bottom": 546.6484375,
+          "left": 771
+        }
+      },
+      {
+        "label": "出运单号",
+        "value": "",
+        "type": "text",
+        "checked": false,
+        "rect": {
+          "x": 923.6640625,
+          "y": 515.6484375,
+          "width": 151.6640625,
+          "height": 36,
+          "top": 515.6484375,
+          "right": 1075.328125,
+          "bottom": 551.6484375,
+          "left": 923.6640625
+        }
+      }
+    ],
+    "controls": [
+      {
+        "text": "通知",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 1180,
+          "y": 16.3203125,
+          "width": 38,
+          "height": 38,
+          "top": 16.3203125,
+          "right": 1218,
+          "bottom": 54.3203125,
+          "left": 1180
+        },
+        "color": "rgb(140, 143, 156)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(140, 143, 156) none 3px"
+      },
+      {
+        "text": "系统设置",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 1218,
+          "y": 16.3203125,
+          "width": 38,
+          "height": 38,
+          "top": 16.3203125,
+          "right": 1256,
+          "bottom": 54.3203125,
+          "left": 1218
+        },
+        "color": "rgb(140, 143, 156)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(140, 143, 156) none 3px"
+      },
+      {
+        "text": "INPUT",
+        "tag": "INPUT",
+        "type": "text",
+        "disabled": false,
+        "rect": {
+          "x": 281,
+          "y": 176.6484375,
+          "width": 208.515625,
+          "height": 36,
+          "top": 176.6484375,
+          "right": 489.515625,
+          "bottom": 212.6484375,
+          "left": 281
+        },
+        "color": "rgb(32, 36, 44)",
+        "background": "rgb(255, 255, 255)",
+        "opacity": "1",
+        "outline": "rgb(32, 36, 44) none 3px"
+      },
+      {
+        "text": "INPUT",
+        "tag": "INPUT",
+        "type": "search",
+        "disabled": false,
+        "rect": {
+          "x": 512.515625,
+          "y": 181.6484375,
+          "width": 78.1640625,
+          "height": 26,
+          "top": 181.6484375,
+          "right": 590.6796875,
+          "bottom": 207.6484375,
+          "left": 512.515625
+        },
+        "color": "rgba(0, 0, 0, 0.88)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgba(0, 0, 0, 0.88) none 0px"
+      },
+      {
+        "text": "INPUT",
+        "tag": "INPUT",
+        "type": "search",
+        "disabled": false,
+        "rect": {
+          "x": 642.6796875,
+          "y": 181.6484375,
+          "width": 78.1640625,
+          "height": 26,
+          "top": 181.6484375,
+          "right": 720.84375,
+          "bottom": 207.6484375,
+          "left": 642.6796875
+        },
+        "color": "rgba(0, 0, 0, 0.88)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgba(0, 0, 0, 0.88) none 0px"
+      },
+      {
+        "text": "INPUT",
+        "tag": "INPUT",
+        "type": "text",
+        "disabled": false,
+        "rect": {
+          "x": 761.84375,
+          "y": 176.6484375,
+          "width": 118.1640625,
+          "height": 36,
+          "top": 176.6484375,
+          "right": 880.0078125,
+          "bottom": 212.6484375,
+          "left": 761.84375
+        },
+        "color": "rgb(32, 36, 44)",
+        "background": "rgb(255, 255, 255)",
+        "opacity": "1",
+        "outline": "rgb(32, 36, 44) none 3px"
+      },
+      {
+        "text": "INPUT",
+        "tag": "INPUT",
+        "type": "text",
+        "disabled": false,
+        "rect": {
+          "x": 892.0078125,
+          "y": 176.6484375,
+          "width": 118.1640625,
+          "height": 36,
+          "top": 176.6484375,
+          "right": 1010.171875,
+          "bottom": 212.6484375,
+          "left": 892.0078125
+        },
+        "color": "rgb(32, 36, 44)",
+        "background": "rgb(255, 255, 255)",
+        "opacity": "1",
+        "outline": "rgb(32, 36, 44) none 3px"
+      },
+      {
+        "text": "查询",
+        "tag": "BUTTON",
+        "type": "submit",
+        "disabled": false,
+        "rect": {
+          "x": 1022.171875,
+          "y": 176.6484375,
+          "width": 84.5234375,
+          "height": 36,
+          "top": 176.6484375,
+          "right": 1106.6953125,
+          "bottom": 212.6484375,
+          "left": 1022.171875
+        },
+        "color": "rgb(32, 36, 44)",
+        "background": "rgb(255, 255, 255)",
+        "opacity": "1",
+        "outline": "rgb(32, 36, 44) none 3px"
+      },
+      {
+        "text": "领用核销单",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 1114.6953125,
+          "y": 176.6484375,
+          "width": 124.3046875,
+          "height": 36,
+          "top": 176.6484375,
+          "right": 1239,
+          "bottom": 212.6484375,
+          "left": 1114.6953125
+        },
+        "color": "rgb(255, 255, 255)",
+        "background": "rgb(49, 91, 214)",
+        "opacity": "1",
+        "outline": "rgb(255, 255, 255) none 3px"
+      },
+      {
+        "text": "VD-DZAUMQ",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 289,
+          "y": 293.7265625,
+          "width": 83.53125,
+          "height": 18.84375,
+          "top": 293.7265625,
+          "right": 372.53125,
+          "bottom": 312.5703125,
+          "left": 289
+        },
+        "color": "rgb(49, 91, 214)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(49, 91, 214) none 3px"
+      },
+      {
+        "text": "BUTTON",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": true,
+        "rect": {
+          "x": 1066.9375,
+          "y": 347.6484375,
+          "width": 24,
+          "height": 24,
+          "top": 347.6484375,
+          "right": 1090.9375,
+          "bottom": 371.6484375,
+          "left": 1066.9375
+        },
+        "color": "rgba(0, 0, 0, 0.25)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgba(0, 0, 0, 0.25) none 3px"
+      },
+      {
+        "text": "1",
+        "tag": "A",
+        "type": "",
+        "rect": {
+          "x": 1095.9375,
+          "y": 348.6484375,
+          "width": 22,
+          "height": 22,
+          "top": 348.6484375,
+          "right": 1117.9375,
+          "bottom": 370.6484375,
+          "left": 1095.9375
+        },
+        "color": "rgb(22, 119, 255)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(22, 119, 255) none 3px"
+      },
+      {
+        "text": "BUTTON",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": true,
+        "rect": {
+          "x": 1122.9375,
+          "y": 347.6484375,
+          "width": 24,
+          "height": 24,
+          "top": 347.6484375,
+          "right": 1146.9375,
+          "bottom": 371.6484375,
+          "left": 1122.9375
+        },
+        "color": "rgba(0, 0, 0, 0.25)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgba(0, 0, 0, 0.25) none 3px"
+      },
+      {
+        "text": "页码",
+        "tag": "INPUT",
+        "type": "search",
+        "disabled": false,
+        "rect": {
+          "x": 1159.9375,
+          "y": 346.6484375,
+          "width": 50.0625,
+          "height": 26,
+          "top": 346.6484375,
+          "right": 1210,
+          "bottom": 372.6484375,
+          "left": 1159.9375
+        },
+        "color": "rgba(0, 0, 0, 0.88)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgba(0, 0, 0, 0.88) none 0px"
+      },
+      {
+        "text": "INPUT",
+        "tag": "INPUT",
+        "type": "text",
+        "disabled": false,
+        "rect": {
+          "x": 281,
+          "y": 515.6484375,
+          "width": 303.328125,
+          "height": 36,
+          "top": 515.6484375,
+          "right": 584.328125,
+          "bottom": 551.6484375,
+          "left": 281
+        },
+        "color": "rgb(32, 36, 44)",
+        "background": "rgb(255, 255, 255)",
+        "opacity": "1",
+        "outline": "rgb(32, 36, 44) none 3px"
+      },
+      {
+        "text": "INPUT",
+        "tag": "INPUT",
+        "type": "search",
+        "disabled": false,
+        "rect": {
+          "x": 607.328125,
+          "y": 520.6484375,
+          "width": 111.671875,
+          "height": 26,
+          "top": 520.6484375,
+          "right": 719,
+          "bottom": 546.6484375,
+          "left": 607.328125
+        },
+        "color": "rgba(0, 0, 0, 0.88)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgba(0, 0, 0, 0.88) none 0px"
+      },
+      {
+        "text": "INPUT",
+        "tag": "INPUT",
+        "type": "search",
+        "disabled": false,
+        "rect": {
+          "x": 771,
+          "y": 520.6484375,
+          "width": 111.6640625,
+          "height": 26,
+          "top": 520.6484375,
+          "right": 882.6640625,
+          "bottom": 546.6484375,
+          "left": 771
+        },
+        "color": "rgba(0, 0, 0, 0.88)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgba(0, 0, 0, 0.88) none 0px"
+      },
+      {
+        "text": "INPUT",
+        "tag": "INPUT",
+        "type": "text",
+        "disabled": false,
+        "rect": {
+          "x": 923.6640625,
+          "y": 515.6484375,
+          "width": 151.6640625,
+          "height": 36,
+          "top": 515.6484375,
+          "right": 1075.328125,
+          "bottom": 551.6484375,
+          "left": 923.6640625
+        },
+        "color": "rgb(32, 36, 44)",
+        "background": "rgb(255, 255, 255)",
+        "opacity": "1",
+        "outline": "rgb(32, 36, 44) none 3px"
+      },
+      {
+        "text": "查询",
+        "tag": "BUTTON",
+        "type": "submit",
+        "disabled": false,
+        "rect": {
+          "x": 1154.4765625,
+          "y": 515.6484375,
+          "width": 84.5234375,
+          "height": 36,
+          "top": 515.6484375,
+          "right": 1239,
+          "bottom": 551.6484375,
+          "left": 1154.4765625
+        },
+        "color": "rgb(32, 36, 44)",
+        "background": "rgb(255, 255, 255)",
+        "opacity": "1",
+        "outline": "rgb(32, 36, 44) none 3px"
+      }
+    ],
+    "active": {
+      "tag": "BODY",
+      "name": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n财务经营\n财务摘要\n经营总览\n收款管理\n付款管理\n付费管理\n核销退税\n",
+      "outline": "rgb(32, 36, 44) none 3px"
+    },
+    "rows": [
+      "VD-DZAUMQ\t已退税\t已完成\tSP-DAEPEG\t2026-12-12\tUSD 10.00\tUSD 10.00",
+      "VD-DZAUMQ\tSP-DAEPEG\t-\t已退税\t已完成\tUSD 10.00\tUSD 10.00\tQA261112-CR01\tVERIFY-WY9VXB"
+    ],
+    "cards": [],
+    "requests": [
+      "http://localhost:8080/api/v1/finance/receivables?limit=50&offset=0",
+      "http://localhost:8080/api/v1/finance/receipts?limit=50&offset=0",
+      "http://localhost:8080/api/v1/finance/overview",
+      "http://localhost:8080/api/v1/finance/payment-requests?limit=50&offset=0",
+      "http://localhost:8080/api/v1/finance/supplier-invoices?limit=50&offset=0",
+      "http://localhost:8080/api/v1/finance/payables?limit=50&offset=0",
+      "http://localhost:8080/api/v1/finance/fee-payment-requests?limit=50&offset=0",
+      "http://localhost:8080/api/v1/finance/fee-payables?limit=50&offset=0",
+      "http://localhost:8080/api/v1/finance/partner-fee-invoices?limit=50&offset=0",
+      "http://localhost:8080/api/v1/finance/verification-usage?q=VD-DZAUMQ",
+      "http://localhost:8080/api/v1/finance/misc-fee-items?limit=50&offset=0",
+      "http://localhost:8080/api/v1/finance/verification-documents?limit=50&offset=0",
+      "http://localhost:8080/api/v1/finance/misc-fee-allocations?limit=50&offset=0",
+      "http://localhost:8080/api/v1/finance/misc-fee-allocations/summary",
+      "http://localhost:8080/api/v1/finance/settlements?status=locked&limit=50&offset=0",
+      "http://localhost:8080/api/v1/finance/reimbursements?limit=50&offset=0",
+      "http://localhost:8080/api/v1/finance/port-import-batches?limit=50&offset=0",
+      "http://localhost:8080/api/v1/finance/profit-calculations?limit=50&offset=0",
+      "http://localhost:8080/api/v1/finance/customs-declaration-records?limit=50&offset=0"
+    ]
+  },
+  {
+    "id": "finance-overview-middle-1280",
+    "url": "http://localhost:8080/finance/overview",
+    "viewport": [
+      1280,
+      720
+    ],
+    "scroll": [
+      0,
+      0
+    ],
+    "documentHeight": 1372,
+    "rootOverflow": false,
+    "bodyText": "业务模块\n\n经营总览\n44\n出货单\n1\n应收金额\nUSD 205.00\n应付成本\nUSD 0.00\n预计利润\nUSD 210.00\n开票通知\n3\n样品费用\n0.00\n出运利润明细\n出货单\t客户\t状态\t出货日期\t计划出运\t应收\t应付\t利润\t利润率\n\n出货单\n\t\n客户\n\t\n状态\n\t\n出货日期\n\t\n计划出运\n\t\n应收\n\t\n应付\n\t\n利润\n\t\n利润率\n\nSP-DAEPEG\tQA261112 测试客户\t已审批\t2026-11-12\t2026-11-25\tUSD 205.00\tUSD 0.00\tUSD 210.00\t102.4%\n分币种汇总\n币种\t出货\t应收\t利润\t利润率\nUSD\t1\tUSD 205.00\tUSD 210.00\t102.4%\n开票和付款状态\n采购开票通知\n状态\t数量\t金额\n草稿\t2\tCNY 0.00\n已收票\t1\tCNY 0.01\n样品费用付款\n状态\t数量\t金额\n\n\n暂无数据\n\n合作伙伴费用入口\n合作伙伴\n4\n启用伙伴\n3\n待收税票金额\n0.00\n伙伴类型\t数量\n货代公司\t3",
+    "bundle": [
+      "http://localhost:8080/assets/index-qcQJEUcH.js"
+    ],
+    "dialogs": [],
+    "fields": [],
+    "controls": [
+      {
+        "text": "通知",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 1180,
+          "y": 16.3203125,
+          "width": 38,
+          "height": 38,
+          "top": 16.3203125,
+          "right": 1218,
+          "bottom": 54.3203125,
+          "left": 1180
+        },
+        "color": "rgb(140, 143, 156)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(140, 143, 156) none 3px"
+      },
+      {
+        "text": "系统设置",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 1218,
+          "y": 16.3203125,
+          "width": 38,
+          "height": 38,
+          "top": 16.3203125,
+          "right": 1256,
+          "bottom": 54.3203125,
+          "left": 1218
+        },
+        "color": "rgb(140, 143, 156)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(140, 143, 156) none 3px"
+      }
+    ],
+    "active": {
+      "tag": "A",
+      "name": "经营总览",
+      "outline": "rgb(49, 91, 214) none 3px"
+    },
+    "rows": [
+      "SP-DAEPEG\tQA261112 测试客户\t已审批\t2026-11-12\t2026-11-25\tUSD 205.00\tUSD 0.00\tUSD 210.00\t102.4%",
+      "USD\t1\tUSD 205.00\tUSD 210.00\t102.4%",
+      "草稿\t2\tCNY 0.00",
+      "已收票\t1\tCNY 0.01",
+      "货代公司\t3"
+    ],
+    "cards": [],
+    "tables": [
+      {
+        "rect": {
+          "x": 39,
+          "y": 248.4453125,
+          "width": 1200,
+          "height": 85,
+          "top": 248.4453125,
+          "right": 1239,
+          "bottom": 333.4453125,
+          "left": 39
+        },
+        "heads": [
+          {
+            "text": "出货单",
+            "rect": {
+              "x": 39,
+              "y": 248.4453125,
+              "width": 144.9609375,
+              "height": 40,
+              "top": 248.4453125,
+              "right": 183.9609375,
+              "bottom": 288.4453125,
+              "left": 39
+            }
+          },
+          {
+            "text": "客户",
+            "rect": {
+              "x": 183.9609375,
+              "y": 248.4453125,
+              "width": 206.859375,
+              "height": 40,
+              "top": 248.4453125,
+              "right": 390.8203125,
+              "bottom": 288.4453125,
+              "left": 183.9609375
+            }
+          },
+          {
+            "text": "状态",
+            "rect": {
+              "x": 390.8203125,
+              "y": 248.4453125,
+              "width": 90,
+              "height": 40,
+              "top": 248.4453125,
+              "right": 480.8203125,
+              "bottom": 288.4453125,
+              "left": 390.8203125
+            }
+          },
+          {
+            "text": "出货日期",
+            "rect": {
+              "x": 480.8203125,
+              "y": 248.4453125,
+              "width": 133.71875,
+              "height": 40,
+              "top": 248.4453125,
+              "right": 614.5390625,
+              "bottom": 288.4453125,
+              "left": 480.8203125
+            }
+          },
+          {
+            "text": "计划出运",
+            "rect": {
+              "x": 614.5390625,
+              "y": 248.4453125,
+              "width": 136.84375,
+              "height": 40,
+              "top": 248.4453125,
+              "right": 751.3828125,
+              "bottom": 288.4453125,
+              "left": 614.5390625
+            }
+          },
+          {
+            "text": "应收",
+            "rect": {
+              "x": 751.3828125,
+              "y": 248.4453125,
+              "width": 139.9140625,
+              "height": 40,
+              "top": 248.4453125,
+              "right": 891.296875,
+              "bottom": 288.4453125,
+              "left": 751.3828125
+            }
+          },
+          {
+            "text": "应付",
+            "rect": {
+              "x": 891.296875,
+              "y": 248.4453125,
+              "width": 115.2421875,
+              "height": 40,
+              "top": 248.4453125,
+              "right": 1006.5390625,
+              "bottom": 288.4453125,
+              "left": 891.296875
+            }
+          },
+          {
+            "text": "利润",
+            "rect": {
+              "x": 1006.5390625,
+              "y": 248.4453125,
+              "width": 136.6796875,
+              "height": 40,
+              "top": 248.4453125,
+              "right": 1143.21875,
+              "bottom": 288.4453125,
+              "left": 1006.5390625
+            }
+          },
+          {
+            "text": "利润率",
+            "rect": {
+              "x": 1143.21875,
+              "y": 248.4453125,
+              "width": 95.78125,
+              "height": 40,
+              "top": 248.4453125,
+              "right": 1239,
+              "bottom": 288.4453125,
+              "left": 1143.21875
+            }
+          }
+        ],
+        "rows": [
+          "SP-DAEPEG\tQA261112 测试客户\t已审批\t2026-11-12\t2026-11-25\tUSD 205.00\tUSD 0.00\tUSD 210.00\t102.4%"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "customs-drill-source-390",
+    "url": "http://localhost:8080/finance/reports",
+    "viewport": [
+      390,
+      844
+    ],
+    "scroll": [
+      0,
+      296.5
+    ],
+    "documentHeight": 1140,
+    "rootOverflow": false,
+    "bodyText": "业务模块\n\n财务报表\n44\n财务统计报表\n起始日期\n结束日期\n币种\n业务员\n催收状态\n全部\n包含已登记\n查询\n导出 CSV\n水单使用明细\n银行水单汇总\n货款支付情况\n费用支付情况\n报关回单催收\n申报退税统计\n核销单号\t领用日期\t业务员\t出运单\t报关单号\t提醒日期\t催收状态\t可退税额\t下钻\n\n核销单号\n\t\n领用日期\n\t\n业务员\n\t\n出运单\n\t\n报关单号\n\t\n提醒日期\n\t\n催收状态\n\t\n可退税额\n\t\n下钻\n\nVD-DZAUMQ\t2026-11-12\t-\tSP-DAEPEG\tQA261112-CD01\t2026-12-05\t已完成\tUSD 10.00\t\n来 源\n来源下钻\n来源编号\nVD-DZAUMQ\n\n\n来源类型\n核销单\n\n\n入口\n来源单据：VD-DZAUMQ",
+    "bundle": [
+      "http://localhost:8080/assets/index-qcQJEUcH.js"
+    ],
+    "dialogs": [],
+    "fields": [
+      {
+        "label": "起始日期",
+        "value": "",
+        "type": "date",
+        "checked": false,
+        "rect": {
+          "x": 31,
+          "y": -59.8046875,
+          "width": 328,
+          "height": 44,
+          "top": -59.8046875,
+          "right": 359,
+          "bottom": -15.8046875,
+          "left": 31
+        }
+      },
+      {
+        "label": "结束日期",
+        "value": "",
+        "type": "date",
+        "checked": false,
+        "rect": {
+          "x": 31,
+          "y": 18.1953125,
+          "width": 328,
+          "height": 44,
+          "top": 18.1953125,
+          "right": 359,
+          "bottom": 62.1953125,
+          "left": 31
+        }
+      },
+      {
+        "label": "币种",
+        "value": "",
+        "type": "text",
+        "checked": false,
+        "rect": {
+          "x": 31,
+          "y": 96.1953125,
+          "width": 328,
+          "height": 44,
+          "top": 96.1953125,
+          "right": 359,
+          "bottom": 140.1953125,
+          "left": 31
+        }
+      },
+      {
+        "label": "业务员",
+        "value": "",
+        "type": "text",
+        "checked": false,
+        "rect": {
+          "x": 31,
+          "y": 174.1953125,
+          "width": 328,
+          "height": 44,
+          "top": 174.1953125,
+          "right": 359,
+          "bottom": 218.1953125,
+          "left": 31
+        }
+      },
+      {
+        "label": "催收状态\n全部",
+        "value": "",
+        "type": "search",
+        "checked": false,
+        "rect": {
+          "x": 42,
+          "y": 257.1953125,
+          "width": 288,
+          "height": 34,
+          "top": 257.1953125,
+          "right": 330,
+          "bottom": 291.1953125,
+          "left": 42
+        }
+      },
+      {
+        "label": "包含已登记",
+        "value": "on",
+        "type": "checkbox",
+        "checked": true,
+        "rect": {
+          "x": 31,
+          "y": 322.1953125,
+          "width": 16,
+          "height": 16,
+          "top": 322.1953125,
+          "right": 47,
+          "bottom": 338.1953125,
+          "left": 31
+        }
+      }
+    ],
+    "controls": [
+      {
+        "text": "通知",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 288,
+          "y": -217.8046875,
+          "width": 44,
+          "height": 44,
+          "top": -217.8046875,
+          "right": 332,
+          "bottom": -173.8046875,
+          "left": 288
+        },
+        "color": "rgb(140, 143, 156)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(140, 143, 156) none 3px"
+      },
+      {
+        "text": "系统设置",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 332,
+          "y": -217.8046875,
+          "width": 44,
+          "height": 44,
+          "top": -217.8046875,
+          "right": 376,
+          "bottom": -173.8046875,
+          "left": 332
+        },
+        "color": "rgb(140, 143, 156)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(140, 143, 156) none 3px"
+      },
+      {
+        "text": "INPUT",
+        "tag": "INPUT",
+        "type": "date",
+        "disabled": false,
+        "rect": {
+          "x": 31,
+          "y": -59.8046875,
+          "width": 328,
+          "height": 44,
+          "top": -59.8046875,
+          "right": 359,
+          "bottom": -15.8046875,
+          "left": 31
+        },
+        "color": "rgb(32, 36, 44)",
+        "background": "rgb(255, 255, 255)",
+        "opacity": "1",
+        "outline": "rgb(32, 36, 44) none 3px"
+      },
+      {
+        "text": "INPUT",
+        "tag": "INPUT",
+        "type": "date",
+        "disabled": false,
+        "rect": {
+          "x": 31,
+          "y": 18.1953125,
+          "width": 328,
+          "height": 44,
+          "top": 18.1953125,
+          "right": 359,
+          "bottom": 62.1953125,
+          "left": 31
+        },
+        "color": "rgb(32, 36, 44)",
+        "background": "rgb(255, 255, 255)",
+        "opacity": "1",
+        "outline": "rgb(32, 36, 44) none 3px"
+      },
+      {
+        "text": "如 USD",
+        "tag": "INPUT",
+        "type": "text",
+        "disabled": false,
+        "rect": {
+          "x": 31,
+          "y": 96.1953125,
+          "width": 328,
+          "height": 44,
+          "top": 96.1953125,
+          "right": 359,
+          "bottom": 140.1953125,
+          "left": 31
+        },
+        "color": "rgb(32, 36, 44)",
+        "background": "rgb(255, 255, 255)",
+        "opacity": "1",
+        "outline": "rgb(32, 36, 44) none 3px"
+      },
+      {
+        "text": "INPUT",
+        "tag": "INPUT",
+        "type": "text",
+        "disabled": false,
+        "rect": {
+          "x": 31,
+          "y": 174.1953125,
+          "width": 328,
+          "height": 44,
+          "top": 174.1953125,
+          "right": 359,
+          "bottom": 218.1953125,
+          "left": 31
+        },
+        "color": "rgb(32, 36, 44)",
+        "background": "rgb(255, 255, 255)",
+        "opacity": "1",
+        "outline": "rgb(32, 36, 44) none 3px"
+      },
+      {
+        "text": "INPUT",
+        "tag": "INPUT",
+        "type": "search",
+        "disabled": false,
+        "rect": {
+          "x": 42,
+          "y": 257.1953125,
+          "width": 288,
+          "height": 34,
+          "top": 257.1953125,
+          "right": 330,
+          "bottom": 291.1953125,
+          "left": 42
+        },
+        "color": "rgba(0, 0, 0, 0.88)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgba(0, 0, 0, 0.88) none 0px"
+      },
+      {
+        "text": "包含已登记",
+        "tag": "INPUT",
+        "type": "checkbox",
+        "disabled": false,
+        "rect": {
+          "x": 31,
+          "y": 322.1953125,
+          "width": 16,
+          "height": 16,
+          "top": 322.1953125,
+          "right": 47,
+          "bottom": 338.1953125,
+          "left": 31
+        },
+        "color": "rgb(95, 104, 117)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(95, 104, 117) none 3px"
+      },
+      {
+        "text": "查询",
+        "tag": "BUTTON",
+        "type": "submit",
+        "disabled": false,
+        "rect": {
+          "x": 274.4765625,
+          "y": 364.1953125,
+          "width": 84.5234375,
+          "height": 44,
+          "top": 364.1953125,
+          "right": 359,
+          "bottom": 408.1953125,
+          "left": 274.4765625
+        },
+        "color": "rgb(32, 36, 44)",
+        "background": "rgb(255, 255, 255)",
+        "opacity": "1",
+        "outline": "rgb(32, 36, 44) none 3px"
+      },
+      {
+        "text": "导出 CSV",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 243.984375,
+          "y": 420.1953125,
+          "width": 115.015625,
+          "height": 44,
+          "top": 420.1953125,
+          "right": 359,
+          "bottom": 464.1953125,
+          "left": 243.984375
+        },
+        "color": "rgb(32, 36, 44)",
+        "background": "rgb(255, 255, 255)",
+        "opacity": "1",
+        "outline": "rgb(32, 36, 44) none 3px"
+      },
+      {
+        "text": "水单使用明细",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": -322,
+          "y": 497.1953125,
+          "width": 109.5625,
+          "height": 44,
+          "top": 497.1953125,
+          "right": -212.4375,
+          "bottom": 541.1953125,
+          "left": -322
+        },
+        "color": "rgb(95, 104, 117)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(95, 104, 117) none 3px"
+      },
+      {
+        "text": "银行水单汇总",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": -206.4375,
+          "y": 497.1953125,
+          "width": 109.5625,
+          "height": 44,
+          "top": 497.1953125,
+          "right": -96.875,
+          "bottom": 541.1953125,
+          "left": -206.4375
+        },
+        "color": "rgb(95, 104, 117)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(95, 104, 117) none 3px"
+      },
+      {
+        "text": "货款支付情况",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": -90.875,
+          "y": 497.1953125,
+          "width": 109.5625,
+          "height": 44,
+          "top": 497.1953125,
+          "right": 18.6875,
+          "bottom": 541.1953125,
+          "left": -90.875
+        },
+        "color": "rgb(95, 104, 117)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(95, 104, 117) none 3px"
+      },
+      {
+        "text": "费用支付情况",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 24.6875,
+          "y": 497.1953125,
+          "width": 109.5625,
+          "height": 44,
+          "top": 497.1953125,
+          "right": 134.25,
+          "bottom": 541.1953125,
+          "left": 24.6875
+        },
+        "color": "rgb(95, 104, 117)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(95, 104, 117) none 3px"
+      },
+      {
+        "text": "报关回单催收",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 140.25,
+          "y": 497.1953125,
+          "width": 109.5625,
+          "height": 44,
+          "top": 497.1953125,
+          "right": 249.8125,
+          "bottom": 541.1953125,
+          "left": 140.25
+        },
+        "color": "rgb(40, 76, 184)",
+        "background": "rgb(255, 255, 255)",
+        "opacity": "1",
+        "outline": "rgb(40, 76, 184) none 3px"
+      },
+      {
+        "text": "申报退税统计",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 255.8125,
+          "y": 497.1953125,
+          "width": 109.5625,
+          "height": 44,
+          "top": 497.1953125,
+          "right": 365.375,
+          "bottom": 541.1953125,
+          "left": 255.8125
+        },
+        "color": "rgb(95, 104, 117)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(95, 104, 117) none 3px"
+      },
+      {
+        "text": "来 源",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 267.2890625,
+          "y": 596.1953125,
+          "width": 45.6484375,
+          "height": 44,
+          "top": 596.1953125,
+          "right": 312.9375,
+          "bottom": 640.1953125,
+          "left": 267.2890625
+        },
+        "color": "rgb(32, 36, 44)",
+        "background": "rgb(255, 255, 255)",
+        "opacity": "1",
+        "outline": "rgb(32, 36, 44) none 3px"
+      },
+      {
+        "text": "来源单据：VD-DZAUMQ",
+        "tag": "A",
+        "type": "",
+        "rect": {
+          "x": 74.5703125,
+          "y": 791.1953125,
+          "width": 159.03125,
+          "height": 22,
+          "top": 791.1953125,
+          "right": 233.6015625,
+          "bottom": 813.1953125,
+          "left": 74.5703125
+        },
+        "color": "rgb(49, 91, 214)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(49, 91, 214) none 0px"
+      }
+    ],
+    "active": {
+      "tag": "A",
+      "name": "来源单据：VD-DZAUMQ",
+      "outline": "rgb(49, 91, 214) none 0px"
+    },
+    "rows": [
+      "VD-DZAUMQ\t2026-11-12\t-\tSP-DAEPEG\tQA261112-CD01\t2026-12-05\t已完成\tUSD 10.00\t\n来 源"
+    ],
+    "cards": []
+  },
+  {
+    "id": "customs-drill-target-390",
+    "url": "http://localhost:8080/finance/tax?usage_q=VD-DZAUMQ",
+    "viewport": [
+      390,
+      844
+    ],
+    "scroll": [
+      0,
+      0
+    ],
+    "documentHeight": 1515,
+    "rootOverflow": false,
+    "bodyText": "业务模块\n\n核销退税\n44\n核销单列表\n核销单搜索\n进度状态\n全部状态\n提醒状态\n全部提醒\n业务员标识\n出运单号\n查询\n领用核销单\n核销单\t状态\t提醒\t出运单\t有效期\t可退税\t已退税\nVD-DZAUMQ\t已退税\t已完成\tSP-DAEPEG\t2026-12-12\tUSD 10.00\tUSD 10.00\n共 1 条\n1\n核销单使用情况查询\n使用情况搜索\n进度状态\n全部状态\n提醒状态\n全部提醒\n出运单号\n查询\n核销单\t出运单\t业务员\t状态\t提醒\t可退税\t已退税\t回单号\t核销编号\nVD-DZAUMQ\tSP-DAEPEG\t-\t已退税\t已完成\tUSD 10.00\tUSD 10.00\tQA261112-CR01\tVERIFY-WY9VXB",
+    "bundle": [
+      "http://localhost:8080/assets/index-qcQJEUcH.js"
+    ],
+    "dialogs": [],
+    "fields": [
+      {
+        "label": "核销单搜索",
+        "value": "",
+        "type": "text",
+        "checked": false,
+        "rect": {
+          "x": 31,
+          "y": 238.6953125,
+          "width": 328,
+          "height": 44,
+          "top": 238.6953125,
+          "right": 359,
+          "bottom": 282.6953125,
+          "left": 31
+        }
+      },
+      {
+        "label": "进度状态\n全部状态",
+        "value": "",
+        "type": "search",
+        "checked": false,
+        "rect": {
+          "x": 42,
+          "y": 321.6953125,
+          "width": 288,
+          "height": 34,
+          "top": 321.6953125,
+          "right": 330,
+          "bottom": 355.6953125,
+          "left": 42
+        }
+      },
+      {
+        "label": "提醒状态\n全部提醒",
+        "value": "",
+        "type": "search",
+        "checked": false,
+        "rect": {
+          "x": 42,
+          "y": 399.6953125,
+          "width": 288,
+          "height": 34,
+          "top": 399.6953125,
+          "right": 330,
+          "bottom": 433.6953125,
+          "left": 42
+        }
+      },
+      {
+        "label": "业务员标识",
+        "value": "",
+        "type": "text",
+        "checked": false,
+        "rect": {
+          "x": 31,
+          "y": 472.6953125,
+          "width": 328,
+          "height": 44,
+          "top": 472.6953125,
+          "right": 359,
+          "bottom": 516.6953125,
+          "left": 31
+        }
+      },
+      {
+        "label": "出运单号",
+        "value": "",
+        "type": "text",
+        "checked": false,
+        "rect": {
+          "x": 31,
+          "y": 550.6953125,
+          "width": 328,
+          "height": 44,
+          "top": 550.6953125,
+          "right": 359,
+          "bottom": 594.6953125,
+          "left": 31
+        }
+      },
+      {
+        "label": "使用情况搜索",
+        "value": "VD-DZAUMQ",
+        "type": "text",
+        "checked": false,
+        "rect": {
+          "x": 31,
+          "y": 993.3984375,
+          "width": 328,
+          "height": 44,
+          "top": 993.3984375,
+          "right": 359,
+          "bottom": 1037.3984375,
+          "left": 31
+        }
+      },
+      {
+        "label": "进度状态\n全部状态",
+        "value": "",
+        "type": "search",
+        "checked": false,
+        "rect": {
+          "x": 42,
+          "y": 1076.3984375,
+          "width": 288,
+          "height": 34,
+          "top": 1076.3984375,
+          "right": 330,
+          "bottom": 1110.3984375,
+          "left": 42
+        }
+      },
+      {
+        "label": "提醒状态\n全部提醒",
+        "value": "",
+        "type": "search",
+        "checked": false,
+        "rect": {
+          "x": 42,
+          "y": 1154.3984375,
+          "width": 288,
+          "height": 34,
+          "top": 1154.3984375,
+          "right": 330,
+          "bottom": 1188.3984375,
+          "left": 42
+        }
+      },
+      {
+        "label": "出运单号",
+        "value": "",
+        "type": "text",
+        "checked": false,
+        "rect": {
+          "x": 31,
+          "y": 1227.3984375,
+          "width": 328,
+          "height": 44,
+          "top": 1227.3984375,
+          "right": 359,
+          "bottom": 1271.3984375,
+          "left": 31
+        }
+      }
+    ],
+    "controls": [
+      {
+        "text": "通知",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 288,
+          "y": 78.6953125,
+          "width": 44,
+          "height": 44,
+          "top": 78.6953125,
+          "right": 332,
+          "bottom": 122.6953125,
+          "left": 288
+        },
+        "color": "rgb(140, 143, 156)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(140, 143, 156) none 3px"
+      },
+      {
+        "text": "系统设置",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 332,
+          "y": 78.6953125,
+          "width": 44,
+          "height": 44,
+          "top": 78.6953125,
+          "right": 376,
+          "bottom": 122.6953125,
+          "left": 332
+        },
+        "color": "rgb(140, 143, 156)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(140, 143, 156) none 3px"
+      },
+      {
+        "text": "INPUT",
+        "tag": "INPUT",
+        "type": "text",
+        "disabled": false,
+        "rect": {
+          "x": 31,
+          "y": 238.6953125,
+          "width": 328,
+          "height": 44,
+          "top": 238.6953125,
+          "right": 359,
+          "bottom": 282.6953125,
+          "left": 31
+        },
+        "color": "rgb(32, 36, 44)",
+        "background": "rgb(255, 255, 255)",
+        "opacity": "1",
+        "outline": "rgb(32, 36, 44) none 3px"
+      },
+      {
+        "text": "INPUT",
+        "tag": "INPUT",
+        "type": "search",
+        "disabled": false,
+        "rect": {
+          "x": 42,
+          "y": 321.6953125,
+          "width": 288,
+          "height": 34,
+          "top": 321.6953125,
+          "right": 330,
+          "bottom": 355.6953125,
+          "left": 42
+        },
+        "color": "rgba(0, 0, 0, 0.88)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgba(0, 0, 0, 0.88) none 0px"
+      },
+      {
+        "text": "INPUT",
+        "tag": "INPUT",
+        "type": "search",
+        "disabled": false,
+        "rect": {
+          "x": 42,
+          "y": 399.6953125,
+          "width": 288,
+          "height": 34,
+          "top": 399.6953125,
+          "right": 330,
+          "bottom": 433.6953125,
+          "left": 42
+        },
+        "color": "rgba(0, 0, 0, 0.88)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgba(0, 0, 0, 0.88) none 0px"
+      },
+      {
+        "text": "INPUT",
+        "tag": "INPUT",
+        "type": "text",
+        "disabled": false,
+        "rect": {
+          "x": 31,
+          "y": 472.6953125,
+          "width": 328,
+          "height": 44,
+          "top": 472.6953125,
+          "right": 359,
+          "bottom": 516.6953125,
+          "left": 31
+        },
+        "color": "rgb(32, 36, 44)",
+        "background": "rgb(255, 255, 255)",
+        "opacity": "1",
+        "outline": "rgb(32, 36, 44) none 3px"
+      },
+      {
+        "text": "INPUT",
+        "tag": "INPUT",
+        "type": "text",
+        "disabled": false,
+        "rect": {
+          "x": 31,
+          "y": 550.6953125,
+          "width": 328,
+          "height": 44,
+          "top": 550.6953125,
+          "right": 359,
+          "bottom": 594.6953125,
+          "left": 31
+        },
+        "color": "rgb(32, 36, 44)",
+        "background": "rgb(255, 255, 255)",
+        "opacity": "1",
+        "outline": "rgb(32, 36, 44) none 3px"
+      },
+      {
+        "text": "查询",
+        "tag": "BUTTON",
+        "type": "submit",
+        "disabled": false,
+        "rect": {
+          "x": 31,
+          "y": 606.6953125,
+          "width": 160,
+          "height": 44,
+          "top": 606.6953125,
+          "right": 191,
+          "bottom": 650.6953125,
+          "left": 31
+        },
+        "color": "rgb(32, 36, 44)",
+        "background": "rgb(255, 255, 255)",
+        "opacity": "1",
+        "outline": "rgb(32, 36, 44) none 3px"
+      },
+      {
+        "text": "领用核销单",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 199,
+          "y": 606.6953125,
+          "width": 160,
+          "height": 44,
+          "top": 606.6953125,
+          "right": 359,
+          "bottom": 650.6953125,
+          "left": 199
+        },
+        "color": "rgb(255, 255, 255)",
+        "background": "rgb(49, 91, 214)",
+        "opacity": "1",
+        "outline": "rgb(255, 255, 255) none 3px"
+      },
+      {
+        "text": "VD-DZAUMQ",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 39,
+          "y": 742.3984375,
+          "width": 83.53125,
+          "height": 44,
+          "top": 742.3984375,
+          "right": 122.53125,
+          "bottom": 786.3984375,
+          "left": 39
+        },
+        "color": "rgb(49, 91, 214)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(49, 91, 214) none 3px"
+      },
+      {
+        "text": "BUTTON",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": true,
+        "rect": {
+          "x": 217,
+          "y": 811.3984375,
+          "width": 44,
+          "height": 44,
+          "top": 811.3984375,
+          "right": 261,
+          "bottom": 855.3984375,
+          "left": 217
+        },
+        "color": "rgba(0, 0, 0, 0.25)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgba(0, 0, 0, 0.25) none 3px"
+      },
+      {
+        "text": "1",
+        "tag": "A",
+        "type": "",
+        "rect": {
+          "x": 266,
+          "y": 812.3984375,
+          "width": 44,
+          "height": 44,
+          "top": 812.3984375,
+          "right": 310,
+          "bottom": 856.3984375,
+          "left": 266
+        },
+        "color": "rgb(22, 119, 255)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(22, 119, 255) none 3px"
+      },
+      {
+        "text": "BUTTON",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": true,
+        "rect": {
+          "x": 315,
+          "y": 811.3984375,
+          "width": 44,
+          "height": 44,
+          "top": 811.3984375,
+          "right": 359,
+          "bottom": 855.3984375,
+          "left": 315
+        },
+        "color": "rgba(0, 0, 0, 0.25)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgba(0, 0, 0, 0.25) none 3px"
+      },
+      {
+        "text": "INPUT",
+        "tag": "INPUT",
+        "type": "text",
+        "disabled": false,
+        "rect": {
+          "x": 31,
+          "y": 993.3984375,
+          "width": 328,
+          "height": 44,
+          "top": 993.3984375,
+          "right": 359,
+          "bottom": 1037.3984375,
+          "left": 31
+        },
+        "color": "rgb(32, 36, 44)",
+        "background": "rgb(255, 255, 255)",
+        "opacity": "1",
+        "outline": "rgb(32, 36, 44) none 3px"
+      },
+      {
+        "text": "INPUT",
+        "tag": "INPUT",
+        "type": "search",
+        "disabled": false,
+        "rect": {
+          "x": 42,
+          "y": 1076.3984375,
+          "width": 288,
+          "height": 34,
+          "top": 1076.3984375,
+          "right": 330,
+          "bottom": 1110.3984375,
+          "left": 42
+        },
+        "color": "rgba(0, 0, 0, 0.88)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgba(0, 0, 0, 0.88) none 0px"
+      },
+      {
+        "text": "INPUT",
+        "tag": "INPUT",
+        "type": "search",
+        "disabled": false,
+        "rect": {
+          "x": 42,
+          "y": 1154.3984375,
+          "width": 288,
+          "height": 34,
+          "top": 1154.3984375,
+          "right": 330,
+          "bottom": 1188.3984375,
+          "left": 42
+        },
+        "color": "rgba(0, 0, 0, 0.88)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgba(0, 0, 0, 0.88) none 0px"
+      },
+      {
+        "text": "INPUT",
+        "tag": "INPUT",
+        "type": "text",
+        "disabled": false,
+        "rect": {
+          "x": 31,
+          "y": 1227.3984375,
+          "width": 328,
+          "height": 44,
+          "top": 1227.3984375,
+          "right": 359,
+          "bottom": 1271.3984375,
+          "left": 31
+        },
+        "color": "rgb(32, 36, 44)",
+        "background": "rgb(255, 255, 255)",
+        "opacity": "1",
+        "outline": "rgb(32, 36, 44) none 3px"
+      },
+      {
+        "text": "查询",
+        "tag": "BUTTON",
+        "type": "submit",
+        "disabled": false,
+        "rect": {
+          "x": 274.4765625,
+          "y": 1283.3984375,
+          "width": 84.5234375,
+          "height": 44,
+          "top": 1283.3984375,
+          "right": 359,
+          "bottom": 1327.3984375,
+          "left": 274.4765625
+        },
+        "color": "rgb(32, 36, 44)",
+        "background": "rgb(255, 255, 255)",
+        "opacity": "1",
+        "outline": "rgb(32, 36, 44) none 3px"
+      }
+    ],
+    "active": {
+      "tag": "BODY",
+      "name": "新裴贸易\n业务管理系统\n导航\n\n业务模块\n\n核销退税\n44\n核销单列表\n核销单搜索\n进度状态\n全部状态\n提醒状态\n全部提醒\n业务员标识\n出运单号\n查询\n领用核销",
+      "outline": "rgb(32, 36, 44) none 3px"
+    },
+    "rows": [
+      "VD-DZAUMQ\t已退税\t已完成\tSP-DAEPEG\t2026-12-12\tUSD 10.00\tUSD 10.00",
+      "VD-DZAUMQ\tSP-DAEPEG\t-\t已退税\t已完成\tUSD 10.00\tUSD 10.00\tQA261112-CR01\tVERIFY-WY9VXB"
+    ],
+    "cards": []
+  },
+  {
+    "id": "customs-drill-refresh-390",
+    "url": "http://localhost:8080/finance/tax?usage_q=VD-DZAUMQ",
+    "viewport": [
+      390,
+      844
+    ],
+    "scroll": [
+      0,
+      0
+    ],
+    "documentHeight": 1515,
+    "rootOverflow": false,
+    "bodyText": "业务模块\n\n核销退税\n44\n核销单列表\n核销单搜索\n进度状态\n全部状态\n提醒状态\n全部提醒\n业务员标识\n出运单号\n查询\n领用核销单\n核销单\t状态\t提醒\t出运单\t有效期\t可退税\t已退税\nVD-DZAUMQ\t已退税\t已完成\tSP-DAEPEG\t2026-12-12\tUSD 10.00\tUSD 10.00\n共 1 条\n1\n核销单使用情况查询\n使用情况搜索\n进度状态\n全部状态\n提醒状态\n全部提醒\n出运单号\n查询\n核销单\t出运单\t业务员\t状态\t提醒\t可退税\t已退税\t回单号\t核销编号\nVD-DZAUMQ\tSP-DAEPEG\t-\t已退税\t已完成\tUSD 10.00\tUSD 10.00\tQA261112-CR01\tVERIFY-WY9VXB",
+    "bundle": [
+      "http://localhost:8080/assets/index-qcQJEUcH.js"
+    ],
+    "dialogs": [],
+    "fields": [
+      {
+        "label": "核销单搜索",
+        "value": "",
+        "type": "text",
+        "checked": false,
+        "rect": {
+          "x": 31,
+          "y": 238.6953125,
+          "width": 328,
+          "height": 44,
+          "top": 238.6953125,
+          "right": 359,
+          "bottom": 282.6953125,
+          "left": 31
+        }
+      },
+      {
+        "label": "进度状态\n全部状态",
+        "value": "",
+        "type": "search",
+        "checked": false,
+        "rect": {
+          "x": 42,
+          "y": 321.6953125,
+          "width": 288,
+          "height": 34,
+          "top": 321.6953125,
+          "right": 330,
+          "bottom": 355.6953125,
+          "left": 42
+        }
+      },
+      {
+        "label": "提醒状态\n全部提醒",
+        "value": "",
+        "type": "search",
+        "checked": false,
+        "rect": {
+          "x": 42,
+          "y": 399.6953125,
+          "width": 288,
+          "height": 34,
+          "top": 399.6953125,
+          "right": 330,
+          "bottom": 433.6953125,
+          "left": 42
+        }
+      },
+      {
+        "label": "业务员标识",
+        "value": "",
+        "type": "text",
+        "checked": false,
+        "rect": {
+          "x": 31,
+          "y": 472.6953125,
+          "width": 328,
+          "height": 44,
+          "top": 472.6953125,
+          "right": 359,
+          "bottom": 516.6953125,
+          "left": 31
+        }
+      },
+      {
+        "label": "出运单号",
+        "value": "",
+        "type": "text",
+        "checked": false,
+        "rect": {
+          "x": 31,
+          "y": 550.6953125,
+          "width": 328,
+          "height": 44,
+          "top": 550.6953125,
+          "right": 359,
+          "bottom": 594.6953125,
+          "left": 31
+        }
+      },
+      {
+        "label": "使用情况搜索",
+        "value": "VD-DZAUMQ",
+        "type": "text",
+        "checked": false,
+        "rect": {
+          "x": 31,
+          "y": 993.3984375,
+          "width": 328,
+          "height": 44,
+          "top": 993.3984375,
+          "right": 359,
+          "bottom": 1037.3984375,
+          "left": 31
+        }
+      },
+      {
+        "label": "进度状态\n全部状态",
+        "value": "",
+        "type": "search",
+        "checked": false,
+        "rect": {
+          "x": 42,
+          "y": 1076.3984375,
+          "width": 288,
+          "height": 34,
+          "top": 1076.3984375,
+          "right": 330,
+          "bottom": 1110.3984375,
+          "left": 42
+        }
+      },
+      {
+        "label": "提醒状态\n全部提醒",
+        "value": "",
+        "type": "search",
+        "checked": false,
+        "rect": {
+          "x": 42,
+          "y": 1154.3984375,
+          "width": 288,
+          "height": 34,
+          "top": 1154.3984375,
+          "right": 330,
+          "bottom": 1188.3984375,
+          "left": 42
+        }
+      },
+      {
+        "label": "出运单号",
+        "value": "",
+        "type": "text",
+        "checked": false,
+        "rect": {
+          "x": 31,
+          "y": 1227.3984375,
+          "width": 328,
+          "height": 44,
+          "top": 1227.3984375,
+          "right": 359,
+          "bottom": 1271.3984375,
+          "left": 31
+        }
+      }
+    ],
+    "controls": [
+      {
+        "text": "通知",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 288,
+          "y": 78.6953125,
+          "width": 44,
+          "height": 44,
+          "top": 78.6953125,
+          "right": 332,
+          "bottom": 122.6953125,
+          "left": 288
+        },
+        "color": "rgb(140, 143, 156)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(140, 143, 156) none 3px"
+      },
+      {
+        "text": "系统设置",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 332,
+          "y": 78.6953125,
+          "width": 44,
+          "height": 44,
+          "top": 78.6953125,
+          "right": 376,
+          "bottom": 122.6953125,
+          "left": 332
+        },
+        "color": "rgb(140, 143, 156)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(140, 143, 156) none 3px"
+      },
+      {
+        "text": "INPUT",
+        "tag": "INPUT",
+        "type": "text",
+        "disabled": false,
+        "rect": {
+          "x": 31,
+          "y": 238.6953125,
+          "width": 328,
+          "height": 44,
+          "top": 238.6953125,
+          "right": 359,
+          "bottom": 282.6953125,
+          "left": 31
+        },
+        "color": "rgb(32, 36, 44)",
+        "background": "rgb(255, 255, 255)",
+        "opacity": "1",
+        "outline": "rgb(32, 36, 44) none 3px"
+      },
+      {
+        "text": "INPUT",
+        "tag": "INPUT",
+        "type": "search",
+        "disabled": false,
+        "rect": {
+          "x": 42,
+          "y": 321.6953125,
+          "width": 288,
+          "height": 34,
+          "top": 321.6953125,
+          "right": 330,
+          "bottom": 355.6953125,
+          "left": 42
+        },
+        "color": "rgba(0, 0, 0, 0.88)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgba(0, 0, 0, 0.88) none 0px"
+      },
+      {
+        "text": "INPUT",
+        "tag": "INPUT",
+        "type": "search",
+        "disabled": false,
+        "rect": {
+          "x": 42,
+          "y": 399.6953125,
+          "width": 288,
+          "height": 34,
+          "top": 399.6953125,
+          "right": 330,
+          "bottom": 433.6953125,
+          "left": 42
+        },
+        "color": "rgba(0, 0, 0, 0.88)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgba(0, 0, 0, 0.88) none 0px"
+      },
+      {
+        "text": "INPUT",
+        "tag": "INPUT",
+        "type": "text",
+        "disabled": false,
+        "rect": {
+          "x": 31,
+          "y": 472.6953125,
+          "width": 328,
+          "height": 44,
+          "top": 472.6953125,
+          "right": 359,
+          "bottom": 516.6953125,
+          "left": 31
+        },
+        "color": "rgb(32, 36, 44)",
+        "background": "rgb(255, 255, 255)",
+        "opacity": "1",
+        "outline": "rgb(32, 36, 44) none 3px"
+      },
+      {
+        "text": "INPUT",
+        "tag": "INPUT",
+        "type": "text",
+        "disabled": false,
+        "rect": {
+          "x": 31,
+          "y": 550.6953125,
+          "width": 328,
+          "height": 44,
+          "top": 550.6953125,
+          "right": 359,
+          "bottom": 594.6953125,
+          "left": 31
+        },
+        "color": "rgb(32, 36, 44)",
+        "background": "rgb(255, 255, 255)",
+        "opacity": "1",
+        "outline": "rgb(32, 36, 44) none 3px"
+      },
+      {
+        "text": "查询",
+        "tag": "BUTTON",
+        "type": "submit",
+        "disabled": false,
+        "rect": {
+          "x": 31,
+          "y": 606.6953125,
+          "width": 160,
+          "height": 44,
+          "top": 606.6953125,
+          "right": 191,
+          "bottom": 650.6953125,
+          "left": 31
+        },
+        "color": "rgb(32, 36, 44)",
+        "background": "rgb(255, 255, 255)",
+        "opacity": "1",
+        "outline": "rgb(32, 36, 44) none 3px"
+      },
+      {
+        "text": "领用核销单",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 199,
+          "y": 606.6953125,
+          "width": 160,
+          "height": 44,
+          "top": 606.6953125,
+          "right": 359,
+          "bottom": 650.6953125,
+          "left": 199
+        },
+        "color": "rgb(255, 255, 255)",
+        "background": "rgb(49, 91, 214)",
+        "opacity": "1",
+        "outline": "rgb(255, 255, 255) none 3px"
+      },
+      {
+        "text": "VD-DZAUMQ",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 39,
+          "y": 742.3984375,
+          "width": 83.53125,
+          "height": 44,
+          "top": 742.3984375,
+          "right": 122.53125,
+          "bottom": 786.3984375,
+          "left": 39
+        },
+        "color": "rgb(49, 91, 214)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(49, 91, 214) none 3px"
+      },
+      {
+        "text": "BUTTON",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": true,
+        "rect": {
+          "x": 217,
+          "y": 811.3984375,
+          "width": 44,
+          "height": 44,
+          "top": 811.3984375,
+          "right": 261,
+          "bottom": 855.3984375,
+          "left": 217
+        },
+        "color": "rgba(0, 0, 0, 0.25)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgba(0, 0, 0, 0.25) none 3px"
+      },
+      {
+        "text": "1",
+        "tag": "A",
+        "type": "",
+        "rect": {
+          "x": 266,
+          "y": 812.3984375,
+          "width": 44,
+          "height": 44,
+          "top": 812.3984375,
+          "right": 310,
+          "bottom": 856.3984375,
+          "left": 266
+        },
+        "color": "rgb(22, 119, 255)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(22, 119, 255) none 3px"
+      },
+      {
+        "text": "BUTTON",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": true,
+        "rect": {
+          "x": 315,
+          "y": 811.3984375,
+          "width": 44,
+          "height": 44,
+          "top": 811.3984375,
+          "right": 359,
+          "bottom": 855.3984375,
+          "left": 315
+        },
+        "color": "rgba(0, 0, 0, 0.25)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgba(0, 0, 0, 0.25) none 3px"
+      },
+      {
+        "text": "INPUT",
+        "tag": "INPUT",
+        "type": "text",
+        "disabled": false,
+        "rect": {
+          "x": 31,
+          "y": 993.3984375,
+          "width": 328,
+          "height": 44,
+          "top": 993.3984375,
+          "right": 359,
+          "bottom": 1037.3984375,
+          "left": 31
+        },
+        "color": "rgb(32, 36, 44)",
+        "background": "rgb(255, 255, 255)",
+        "opacity": "1",
+        "outline": "rgb(32, 36, 44) none 3px"
+      },
+      {
+        "text": "INPUT",
+        "tag": "INPUT",
+        "type": "search",
+        "disabled": false,
+        "rect": {
+          "x": 42,
+          "y": 1076.3984375,
+          "width": 288,
+          "height": 34,
+          "top": 1076.3984375,
+          "right": 330,
+          "bottom": 1110.3984375,
+          "left": 42
+        },
+        "color": "rgba(0, 0, 0, 0.88)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgba(0, 0, 0, 0.88) none 0px"
+      },
+      {
+        "text": "INPUT",
+        "tag": "INPUT",
+        "type": "search",
+        "disabled": false,
+        "rect": {
+          "x": 42,
+          "y": 1154.3984375,
+          "width": 288,
+          "height": 34,
+          "top": 1154.3984375,
+          "right": 330,
+          "bottom": 1188.3984375,
+          "left": 42
+        },
+        "color": "rgba(0, 0, 0, 0.88)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgba(0, 0, 0, 0.88) none 0px"
+      },
+      {
+        "text": "INPUT",
+        "tag": "INPUT",
+        "type": "text",
+        "disabled": false,
+        "rect": {
+          "x": 31,
+          "y": 1227.3984375,
+          "width": 328,
+          "height": 44,
+          "top": 1227.3984375,
+          "right": 359,
+          "bottom": 1271.3984375,
+          "left": 31
+        },
+        "color": "rgb(32, 36, 44)",
+        "background": "rgb(255, 255, 255)",
+        "opacity": "1",
+        "outline": "rgb(32, 36, 44) none 3px"
+      },
+      {
+        "text": "查询",
+        "tag": "BUTTON",
+        "type": "submit",
+        "disabled": false,
+        "rect": {
+          "x": 274.4765625,
+          "y": 1283.3984375,
+          "width": 84.5234375,
+          "height": 44,
+          "top": 1283.3984375,
+          "right": 359,
+          "bottom": 1327.3984375,
+          "left": 274.4765625
+        },
+        "color": "rgb(32, 36, 44)",
+        "background": "rgb(255, 255, 255)",
+        "opacity": "1",
+        "outline": "rgb(32, 36, 44) none 3px"
+      }
+    ],
+    "active": {
+      "tag": "BODY",
+      "name": "新裴贸易\n业务管理系统\n导航\n\n业务模块\n\n核销退税\n44\n核销单列表\n核销单搜索\n进度状态\n全部状态\n提醒状态\n全部提醒\n业务员标识\n出运单号\n查询\n领用核销",
+      "outline": "rgb(32, 36, 44) none 3px"
+    },
+    "rows": [
+      "VD-DZAUMQ\t已退税\t已完成\tSP-DAEPEG\t2026-12-12\tUSD 10.00\tUSD 10.00",
+      "VD-DZAUMQ\tSP-DAEPEG\t-\t已退税\t已完成\tUSD 10.00\tUSD 10.00\tQA261112-CR01\tVERIFY-WY9VXB"
+    ],
+    "cards": [],
+    "requests": [
+      "http://localhost:8080/api/v1/finance/supplier-invoices?limit=50&offset=0",
+      "http://localhost:8080/api/v1/finance/receivables?limit=50&offset=0",
+      "http://localhost:8080/api/v1/finance/receipts?limit=50&offset=0",
+      "http://localhost:8080/api/v1/finance/overview",
+      "http://localhost:8080/api/v1/finance/payment-requests?limit=50&offset=0",
+      "http://localhost:8080/api/v1/finance/payables?limit=50&offset=0",
+      "http://localhost:8080/api/v1/finance/fee-payment-requests?limit=50&offset=0",
+      "http://localhost:8080/api/v1/finance/partner-fee-invoices?limit=50&offset=0",
+      "http://localhost:8080/api/v1/finance/fee-payables?limit=50&offset=0",
+      "http://localhost:8080/api/v1/finance/verification-documents?limit=50&offset=0",
+      "http://localhost:8080/api/v1/finance/verification-usage?q=VD-DZAUMQ",
+      "http://localhost:8080/api/v1/finance/misc-fee-items?limit=50&offset=0",
+      "http://localhost:8080/api/v1/finance/misc-fee-allocations/summary",
+      "http://localhost:8080/api/v1/finance/misc-fee-allocations?limit=50&offset=0",
+      "http://localhost:8080/api/v1/finance/settlements?status=locked&limit=50&offset=0",
+      "http://localhost:8080/api/v1/finance/profit-calculations?limit=50&offset=0",
+      "http://localhost:8080/api/v1/finance/reimbursements?limit=50&offset=0",
+      "http://localhost:8080/api/v1/finance/port-import-batches?limit=50&offset=0",
+      "http://localhost:8080/api/v1/finance/customs-declaration-records?limit=50&offset=0"
+    ]
+  },
+  {
+    "id": "finance-overview-middle-390",
+    "url": "http://localhost:8080/finance/overview",
+    "viewport": [
+      390,
+      844
+    ],
+    "scroll": [
+      0,
+      0
+    ],
+    "documentHeight": 1564,
+    "rootOverflow": false,
+    "bodyText": "业务模块\n\n经营总览\n44\n出货单\n1\n应收金额\nUSD 205.00\n应付成本\nUSD 0.00\n预计利润\nUSD 210.00\n开票通知\n3\n样品费用\n0.00\n出运利润明细\n出货单\t客户\t状态\t出货日期\t计划出运\t应收\t应付\t利润\t利润率\n\n出货单\n\t\n客户\n\t\n状态\n\t\n出货日期\n\t\n计划出运\n\t\n应收\n\t\n应付\n\t\n利润\n\t\n利润率\n\nSP-DAEPEG\tQA261112 测试客户\t已审批\t2026-11-12\t2026-11-25\tUSD 205.00\tUSD 0.00\tUSD 210.00\t102.4%\n分币种汇总\n币种\t出货\t应收\t利润\t利润率\nUSD\t1\tUSD 205.00\tUSD 210.00\t102.4%\n开票和付款状态\n采购开票通知\n状态\t数量\t金额\n草稿\t2\tCNY 0.00\n已收票\t1\tCNY 0.01\n样品费用付款\n状态\t数量\t金额\n\n\n暂无数据\n\n合作伙伴费用入口\n合作伙伴\n4\n启用伙伴\n3\n待收税票金额\n0.00\n伙伴类型\t数量\n货代公司\t3",
+    "bundle": [
+      "http://localhost:8080/assets/index-qcQJEUcH.js"
+    ],
+    "dialogs": [],
+    "fields": [],
+    "controls": [
+      {
+        "text": "通知",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 288,
+          "y": 78.6953125,
+          "width": 44,
+          "height": 44,
+          "top": 78.6953125,
+          "right": 332,
+          "bottom": 122.6953125,
+          "left": 288
+        },
+        "color": "rgb(140, 143, 156)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(140, 143, 156) none 3px"
+      },
+      {
+        "text": "系统设置",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 332,
+          "y": 78.6953125,
+          "width": 44,
+          "height": 44,
+          "top": 78.6953125,
+          "right": 376,
+          "bottom": 122.6953125,
+          "left": 332
+        },
+        "color": "rgb(140, 143, 156)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(140, 143, 156) none 3px"
+      }
+    ],
+    "active": {
+      "tag": "BODY",
+      "name": "新裴贸易\n业务管理系统\n导航\n\n业务模块\n\n经营总览\n44\n出货单\n1\n应收金额\nUSD 205.00\n应付成本\nUSD 0.00\n预计利润\nUSD 210.0",
+      "outline": "rgb(32, 36, 44) none 3px"
+    },
+    "rows": [
+      "SP-DAEPEG\tQA261112 测试客户\t已审批\t2026-11-12\t2026-11-25\tUSD 205.00\tUSD 0.00\tUSD 210.00\t102.4%",
+      "USD\t1\tUSD 205.00\tUSD 210.00\t102.4%",
+      "草稿\t2\tCNY 0.00",
+      "已收票\t1\tCNY 0.01",
+      "货代公司\t3"
+    ],
+    "cards": [],
+    "tables": [
+      {
+        "rect": {
+          "x": -269,
+          "y": 459.0859375,
+          "width": 1200,
+          "height": 85,
+          "top": 459.0859375,
+          "right": 931,
+          "bottom": 544.0859375,
+          "left": -269
+        },
+        "heads": [
+          {
+            "text": "出货单",
+            "rect": {
+              "x": -269,
+              "y": 459.0859375,
+              "width": 144.9609375,
+              "height": 40,
+              "top": 459.0859375,
+              "right": -124.0390625,
+              "bottom": 499.0859375,
+              "left": -269
+            }
+          },
+          {
+            "text": "客户",
+            "rect": {
+              "x": -124.0390625,
+              "y": 459.0859375,
+              "width": 206.859375,
+              "height": 40,
+              "top": 459.0859375,
+              "right": 82.8203125,
+              "bottom": 499.0859375,
+              "left": -124.0390625
+            }
+          },
+          {
+            "text": "状态",
+            "rect": {
+              "x": 82.8203125,
+              "y": 459.0859375,
+              "width": 90,
+              "height": 40,
+              "top": 459.0859375,
+              "right": 172.8203125,
+              "bottom": 499.0859375,
+              "left": 82.8203125
+            }
+          },
+          {
+            "text": "出货日期",
+            "rect": {
+              "x": 172.8203125,
+              "y": 459.0859375,
+              "width": 133.71875,
+              "height": 40,
+              "top": 459.0859375,
+              "right": 306.5390625,
+              "bottom": 499.0859375,
+              "left": 172.8203125
+            }
+          },
+          {
+            "text": "计划出运",
+            "rect": {
+              "x": 306.5390625,
+              "y": 459.0859375,
+              "width": 136.84375,
+              "height": 40,
+              "top": 459.0859375,
+              "right": 443.3828125,
+              "bottom": 499.0859375,
+              "left": 306.5390625
+            }
+          },
+          {
+            "text": "应收",
+            "rect": {
+              "x": 443.3828125,
+              "y": 459.0859375,
+              "width": 139.9140625,
+              "height": 40,
+              "top": 459.0859375,
+              "right": 583.296875,
+              "bottom": 499.0859375,
+              "left": 443.3828125
+            }
+          },
+          {
+            "text": "应付",
+            "rect": {
+              "x": 583.296875,
+              "y": 459.0859375,
+              "width": 115.2421875,
+              "height": 40,
+              "top": 459.0859375,
+              "right": 698.5390625,
+              "bottom": 499.0859375,
+              "left": 583.296875
+            }
+          },
+          {
+            "text": "利润",
+            "rect": {
+              "x": 698.5390625,
+              "y": 459.0859375,
+              "width": 136.6796875,
+              "height": 40,
+              "top": 459.0859375,
+              "right": 835.21875,
+              "bottom": 499.0859375,
+              "left": 698.5390625
+            }
+          },
+          {
+            "text": "利润率",
+            "rect": {
+              "x": 835.21875,
+              "y": 459.0859375,
+              "width": 95.78125,
+              "height": 40,
+              "top": 459.0859375,
+              "right": 931,
+              "bottom": 499.0859375,
+              "left": 835.21875
+            }
+          }
+        ],
+        "rows": [
+          "SP-DAEPEG\tQA261112 测试客户\t已审批\t2026-11-12\t2026-11-25\tUSD 205.00\tUSD 0.00\tUSD 210.00\t102.4%"
+        ]
+      }
+    ]
+  }
+]

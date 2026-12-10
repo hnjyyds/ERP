@@ -1,0 +1,2321 @@
+[
+  {
+    "id": "qc-reset-target-1440",
+    "url": "http://localhost:8080/quality/inspections?q=UIQA-TOUCH-NOMATCH",
+    "viewport": [
+      1440,
+      900
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-BRT_ed_1.js"
+    ],
+    "rootOverflow": false,
+    "fields": [],
+    "lines": 0,
+    "targets": [
+      {
+        "text": "重置筛选",
+        "rect": {
+          "x": 1190.953125,
+          "y": 283.4453125,
+          "width": 34,
+          "height": 36,
+          "top": 283.4453125,
+          "right": 1224.953125,
+          "bottom": 319.4453125,
+          "left": 1190.953125
+        },
+        "centerHit": true
+      },
+      {
+        "text": "刷新列表",
+        "rect": {
+          "x": 1232.953125,
+          "y": 283.4453125,
+          "width": 34,
+          "height": 36,
+          "top": 283.4453125,
+          "right": 1266.953125,
+          "bottom": 319.4453125,
+          "left": 1232.953125
+        },
+        "centerHit": true
+      }
+    ]
+  },
+  {
+    "id": "qc-refreshed-target-1440",
+    "url": "http://localhost:8080/quality/inspections",
+    "viewport": [
+      1440,
+      900
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-BRT_ed_1.js"
+    ],
+    "rootOverflow": false,
+    "fields": [],
+    "lines": 0,
+    "targets": [
+      {
+        "text": "重置筛选",
+        "rect": {
+          "x": 1190.953125,
+          "y": 283.4453125,
+          "width": 34,
+          "height": 36,
+          "top": 283.4453125,
+          "right": 1224.953125,
+          "bottom": 319.4453125,
+          "left": 1190.953125
+        },
+        "centerHit": true
+      },
+      {
+        "text": "刷新列表",
+        "rect": {
+          "x": 1232.953125,
+          "y": 283.4453125,
+          "width": 34,
+          "height": 36,
+          "top": 283.4453125,
+          "right": 1266.953125,
+          "bottom": 319.4453125,
+          "left": 1232.953125
+        },
+        "centerHit": true
+      }
+    ]
+  },
+  {
+    "id": "stock-location-selected-1440",
+    "url": "http://localhost:8080/warehouse/stocktakes",
+    "viewport": [
+      1440,
+      900
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-BRT_ed_1.js"
+    ],
+    "rootOverflow": false,
+    "dialogText": "新建盘点单\n仓库\nQA261112 测试仓库\n库位\nQA261112-A01\n手动填写新库位\n盘点日期\n盘点人\n备注\n盘点明细\n添加明细\n取 消\n创 建",
+    "fields": [
+      {
+        "label": "仓库",
+        "value": "",
+        "checked": false,
+        "disabled": false,
+        "selection": "QA261112 测试仓库"
+      },
+      {
+        "label": "库位",
+        "value": "",
+        "checked": false,
+        "disabled": false,
+        "selection": "QA261112-A01"
+      },
+      {
+        "label": "手动填写新库位",
+        "value": "on",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "盘点日期",
+        "value": "2026-12-08",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "盘点人",
+        "value": "",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "备注",
+        "value": "",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "商品",
+        "value": "",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "商品编码",
+        "value": "",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "单位",
+        "value": "pcs",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "实盘数",
+        "value": "",
+        "checked": false,
+        "disabled": false
+      }
+    ],
+    "lines": 1,
+    "targets": [
+      {
+        "text": "手动填写新库位",
+        "rect": {
+          "x": 304,
+          "y": 224,
+          "width": 831.9921875,
+          "height": 36,
+          "top": 224,
+          "right": 1135.9921875,
+          "bottom": 260,
+          "left": 304
+        },
+        "centerHit": true
+      },
+      {
+        "text": "删除",
+        "rect": {
+          "x": 1099.9921875,
+          "y": 388,
+          "width": 36,
+          "height": 36,
+          "top": 388,
+          "right": 1135.9921875,
+          "bottom": 424,
+          "left": 1099.9921875
+        },
+        "centerHit": true
+      }
+    ]
+  },
+  {
+    "id": "stock-warehouse-cleared-1440",
+    "url": "http://localhost:8080/warehouse/stocktakes",
+    "viewport": [
+      1440,
+      900
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-BRT_ed_1.js"
+    ],
+    "rootOverflow": false,
+    "dialogText": "新建盘点单\n仓库\n输入关键词搜索\n库位\n输入关键词搜索\n手动填写新库位\n盘点日期\n盘点人\n备注\n盘点明细\n添加明细\n取 消\n创 建",
+    "fields": [
+      {
+        "label": "仓库",
+        "value": "",
+        "checked": false,
+        "disabled": false,
+        "selection": "输入关键词搜索"
+      },
+      {
+        "label": "库位",
+        "value": "",
+        "checked": false,
+        "disabled": true,
+        "selection": "输入关键词搜索"
+      },
+      {
+        "label": "手动填写新库位",
+        "value": "on",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "盘点日期",
+        "value": "2026-12-08",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "盘点人",
+        "value": "",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "备注",
+        "value": "",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "商品",
+        "value": "",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "商品编码",
+        "value": "",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "单位",
+        "value": "pcs",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "实盘数",
+        "value": "",
+        "checked": false,
+        "disabled": false
+      }
+    ],
+    "lines": 1,
+    "targets": [
+      {
+        "text": "手动填写新库位",
+        "rect": {
+          "x": 304,
+          "y": 224,
+          "width": 831.9921875,
+          "height": 36,
+          "top": 224,
+          "right": 1135.9921875,
+          "bottom": 260,
+          "left": 304
+        },
+        "centerHit": true
+      },
+      {
+        "text": "删除",
+        "rect": {
+          "x": 1099.9921875,
+          "y": 388,
+          "width": 36,
+          "height": 36,
+          "top": 388,
+          "right": 1135.9921875,
+          "bottom": 424,
+          "left": 1099.9921875
+        },
+        "centerHit": true
+      }
+    ]
+  },
+  {
+    "id": "stock-manual-location-1440",
+    "url": "http://localhost:8080/warehouse/stocktakes",
+    "viewport": [
+      1440,
+      900
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-BRT_ed_1.js"
+    ],
+    "rootOverflow": false,
+    "dialogText": "新建盘点单\n仓库\nQA261112 测试仓库\n库位\n手动填写新库位\n盘点日期\n盘点人\n备注\n盘点明细\n添加明细\n取 消\n创 建",
+    "fields": [
+      {
+        "label": "仓库",
+        "value": "",
+        "checked": false,
+        "disabled": false,
+        "selection": "QA261112 测试仓库"
+      },
+      {
+        "label": "库位",
+        "value": "UIQA-NEW-LOCATION",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "手动填写新库位",
+        "value": "on",
+        "checked": true,
+        "disabled": false
+      },
+      {
+        "label": "盘点日期",
+        "value": "2026-12-08",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "盘点人",
+        "value": "",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "备注",
+        "value": "",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "商品",
+        "value": "",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "商品编码",
+        "value": "",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "单位",
+        "value": "pcs",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "实盘数",
+        "value": "",
+        "checked": false,
+        "disabled": false
+      }
+    ],
+    "lines": 1,
+    "targets": [
+      {
+        "text": "手动填写新库位",
+        "rect": {
+          "x": 304,
+          "y": 224,
+          "width": 831.9921875,
+          "height": 36,
+          "top": 224,
+          "right": 1135.9921875,
+          "bottom": 260,
+          "left": 304
+        },
+        "centerHit": true
+      },
+      {
+        "text": "删除",
+        "rect": {
+          "x": 1099.9921875,
+          "y": 388,
+          "width": 36,
+          "height": 36,
+          "top": 388,
+          "right": 1135.9921875,
+          "bottom": 424,
+          "left": 1099.9921875
+        },
+        "centerHit": true
+      }
+    ]
+  },
+  {
+    "id": "stock-existing-location-mode-1440",
+    "url": "http://localhost:8080/warehouse/stocktakes",
+    "viewport": [
+      1440,
+      900
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-BRT_ed_1.js"
+    ],
+    "rootOverflow": false,
+    "dialogText": "新建盘点单\n仓库\nQA261112 测试仓库\n库位\n输入关键词搜索\n手动填写新库位\n盘点日期\n盘点人\n备注\n盘点明细\n添加明细\n取 消\n创 建",
+    "fields": [
+      {
+        "label": "仓库",
+        "value": "",
+        "checked": false,
+        "disabled": false,
+        "selection": "QA261112 测试仓库"
+      },
+      {
+        "label": "库位",
+        "value": "",
+        "checked": false,
+        "disabled": false,
+        "selection": "输入关键词搜索"
+      },
+      {
+        "label": "手动填写新库位",
+        "value": "on",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "盘点日期",
+        "value": "2026-12-08",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "盘点人",
+        "value": "",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "备注",
+        "value": "",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "商品",
+        "value": "",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "商品编码",
+        "value": "",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "单位",
+        "value": "pcs",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "实盘数",
+        "value": "",
+        "checked": false,
+        "disabled": false
+      }
+    ],
+    "lines": 1,
+    "targets": [
+      {
+        "text": "手动填写新库位",
+        "rect": {
+          "x": 304,
+          "y": 224,
+          "width": 831.9921875,
+          "height": 36,
+          "top": 224,
+          "right": 1135.9921875,
+          "bottom": 260,
+          "left": 304
+        },
+        "centerHit": true
+      },
+      {
+        "text": "删除",
+        "rect": {
+          "x": 1099.9921875,
+          "y": 388,
+          "width": 36,
+          "height": 36,
+          "top": 388,
+          "right": 1135.9921875,
+          "bottom": 424,
+          "left": 1099.9921875
+        },
+        "centerHit": true
+      }
+    ]
+  },
+  {
+    "id": "stock-delete-target-1440",
+    "url": "http://localhost:8080/warehouse/stocktakes",
+    "viewport": [
+      1440,
+      900
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-BRT_ed_1.js"
+    ],
+    "rootOverflow": false,
+    "dialogText": "新建盘点单\n仓库\nQA261112 测试仓库\n库位\n输入关键词搜索\n手动填写新库位\n盘点日期\n盘点人\n备注\n盘点明细\n添加明细\n取 消\n创 建",
+    "fields": [
+      {
+        "label": "仓库",
+        "value": "",
+        "checked": false,
+        "disabled": false,
+        "selection": "QA261112 测试仓库"
+      },
+      {
+        "label": "库位",
+        "value": "",
+        "checked": false,
+        "disabled": false,
+        "selection": "输入关键词搜索"
+      },
+      {
+        "label": "手动填写新库位",
+        "value": "on",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "盘点日期",
+        "value": "2026-12-08",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "盘点人",
+        "value": "",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "备注",
+        "value": "",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "商品",
+        "value": "",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "商品编码",
+        "value": "",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "单位",
+        "value": "pcs",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "实盘数",
+        "value": "",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "商品",
+        "value": "UIQA-REMOVE-DRAFT",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "商品编码",
+        "value": "",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "单位",
+        "value": "pcs",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "实盘数",
+        "value": "",
+        "checked": false,
+        "disabled": false
+      }
+    ],
+    "lines": 2,
+    "targets": [
+      {
+        "text": "手动填写新库位",
+        "rect": {
+          "x": 304,
+          "y": 224,
+          "width": 831.9921875,
+          "height": 36,
+          "top": 224,
+          "right": 1135.9921875,
+          "bottom": 260,
+          "left": 304
+        },
+        "centerHit": true
+      },
+      {
+        "text": "删除",
+        "rect": {
+          "x": 1099.9921875,
+          "y": 388,
+          "width": 36,
+          "height": 36,
+          "top": 388,
+          "right": 1135.9921875,
+          "bottom": 424,
+          "left": 1099.9921875
+        },
+        "centerHit": true
+      },
+      {
+        "text": "删除",
+        "rect": {
+          "x": 1099.9921875,
+          "y": 432,
+          "width": 36,
+          "height": 36,
+          "top": 432,
+          "right": 1135.9921875,
+          "bottom": 468,
+          "left": 1099.9921875
+        },
+        "centerHit": true
+      }
+    ]
+  },
+  {
+    "id": "stock-draft-row-removed-1440",
+    "url": "http://localhost:8080/warehouse/stocktakes",
+    "viewport": [
+      1440,
+      900
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-BRT_ed_1.js"
+    ],
+    "rootOverflow": false,
+    "dialogText": "新建盘点单\n仓库\nQA261112 测试仓库\n库位\n输入关键词搜索\n手动填写新库位\n盘点日期\n盘点人\n备注\n盘点明细\n添加明细\n取 消\n创 建",
+    "fields": [
+      {
+        "label": "仓库",
+        "value": "",
+        "checked": false,
+        "disabled": false,
+        "selection": "QA261112 测试仓库"
+      },
+      {
+        "label": "库位",
+        "value": "",
+        "checked": false,
+        "disabled": false,
+        "selection": "输入关键词搜索"
+      },
+      {
+        "label": "手动填写新库位",
+        "value": "on",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "盘点日期",
+        "value": "2026-12-08",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "盘点人",
+        "value": "",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "备注",
+        "value": "",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "商品",
+        "value": "",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "商品编码",
+        "value": "",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "单位",
+        "value": "pcs",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "实盘数",
+        "value": "",
+        "checked": false,
+        "disabled": false
+      }
+    ],
+    "lines": 1,
+    "targets": [
+      {
+        "text": "手动填写新库位",
+        "rect": {
+          "x": 304,
+          "y": 224,
+          "width": 831.9921875,
+          "height": 36,
+          "top": 224,
+          "right": 1135.9921875,
+          "bottom": 260,
+          "left": 304
+        },
+        "centerHit": true
+      },
+      {
+        "text": "删除",
+        "rect": {
+          "x": 1099.9921875,
+          "y": 388,
+          "width": 36,
+          "height": 36,
+          "top": 388,
+          "right": 1135.9921875,
+          "bottom": 424,
+          "left": 1099.9921875
+        },
+        "centerHit": true
+      }
+    ]
+  },
+  {
+    "id": "qc-reset-target-1280",
+    "url": "http://localhost:8080/quality/inspections?q=UIQA-TOUCH-NOMATCH",
+    "viewport": [
+      1280,
+      720
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-BRT_ed_1.js"
+    ],
+    "rootOverflow": false,
+    "fields": [],
+    "lines": 0,
+    "targets": [
+      {
+        "text": "重置筛选",
+        "rect": {
+          "x": 1030.953125,
+          "y": 331.4453125,
+          "width": 34,
+          "height": 36,
+          "top": 331.4453125,
+          "right": 1064.953125,
+          "bottom": 367.4453125,
+          "left": 1030.953125
+        },
+        "centerHit": true
+      },
+      {
+        "text": "刷新列表",
+        "rect": {
+          "x": 1072.953125,
+          "y": 331.4453125,
+          "width": 34,
+          "height": 36,
+          "top": 331.4453125,
+          "right": 1106.953125,
+          "bottom": 367.4453125,
+          "left": 1072.953125
+        },
+        "centerHit": true
+      }
+    ]
+  },
+  {
+    "id": "qc-refreshed-target-1280",
+    "url": "http://localhost:8080/quality/inspections",
+    "viewport": [
+      1280,
+      720
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-BRT_ed_1.js"
+    ],
+    "rootOverflow": false,
+    "fields": [],
+    "lines": 0,
+    "targets": [
+      {
+        "text": "重置筛选",
+        "rect": {
+          "x": 1030.953125,
+          "y": 331.4453125,
+          "width": 34,
+          "height": 36,
+          "top": 331.4453125,
+          "right": 1064.953125,
+          "bottom": 367.4453125,
+          "left": 1030.953125
+        },
+        "centerHit": true
+      },
+      {
+        "text": "刷新列表",
+        "rect": {
+          "x": 1072.953125,
+          "y": 331.4453125,
+          "width": 34,
+          "height": 36,
+          "top": 331.4453125,
+          "right": 1106.953125,
+          "bottom": 367.4453125,
+          "left": 1072.953125
+        },
+        "centerHit": true
+      }
+    ]
+  },
+  {
+    "id": "stock-location-selected-1280",
+    "url": "http://localhost:8080/warehouse/stocktakes",
+    "viewport": [
+      1280,
+      720
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-BRT_ed_1.js"
+    ],
+    "rootOverflow": false,
+    "dialogText": "新建盘点单\n仓库\nQA261112 测试仓库\n库位\nQA261112-A01\n手动填写新库位\n盘点日期\n盘点人\n备注\n盘点明细\n添加明细\n取 消\n创 建",
+    "fields": [
+      {
+        "label": "仓库",
+        "value": "",
+        "checked": false,
+        "disabled": false,
+        "selection": "QA261112 测试仓库"
+      },
+      {
+        "label": "库位",
+        "value": "",
+        "checked": false,
+        "disabled": false,
+        "selection": "QA261112-A01"
+      },
+      {
+        "label": "手动填写新库位",
+        "value": "on",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "盘点日期",
+        "value": "2026-12-08",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "盘点人",
+        "value": "",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "备注",
+        "value": "",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "商品",
+        "value": "",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "商品编码",
+        "value": "",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "单位",
+        "value": "pcs",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "实盘数",
+        "value": "",
+        "checked": false,
+        "disabled": false
+      }
+    ],
+    "lines": 1,
+    "targets": [
+      {
+        "text": "手动填写新库位",
+        "rect": {
+          "x": 224,
+          "y": 224,
+          "width": 831.9921875,
+          "height": 36,
+          "top": 224,
+          "right": 1055.9921875,
+          "bottom": 260,
+          "left": 224
+        },
+        "centerHit": true
+      },
+      {
+        "text": "删除",
+        "rect": {
+          "x": 1019.9921875,
+          "y": 388,
+          "width": 36,
+          "height": 36,
+          "top": 388,
+          "right": 1055.9921875,
+          "bottom": 424,
+          "left": 1019.9921875
+        },
+        "centerHit": true
+      }
+    ]
+  },
+  {
+    "id": "stock-warehouse-cleared-1280",
+    "url": "http://localhost:8080/warehouse/stocktakes",
+    "viewport": [
+      1280,
+      720
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-BRT_ed_1.js"
+    ],
+    "rootOverflow": false,
+    "dialogText": "新建盘点单\n仓库\n输入关键词搜索\n库位\n输入关键词搜索\n手动填写新库位\n盘点日期\n盘点人\n备注\n盘点明细\n添加明细\n取 消\n创 建",
+    "fields": [
+      {
+        "label": "仓库",
+        "value": "",
+        "checked": false,
+        "disabled": false,
+        "selection": "输入关键词搜索"
+      },
+      {
+        "label": "库位",
+        "value": "",
+        "checked": false,
+        "disabled": true,
+        "selection": "输入关键词搜索"
+      },
+      {
+        "label": "手动填写新库位",
+        "value": "on",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "盘点日期",
+        "value": "2026-12-08",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "盘点人",
+        "value": "",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "备注",
+        "value": "",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "商品",
+        "value": "",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "商品编码",
+        "value": "",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "单位",
+        "value": "pcs",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "实盘数",
+        "value": "",
+        "checked": false,
+        "disabled": false
+      }
+    ],
+    "lines": 1,
+    "targets": [
+      {
+        "text": "手动填写新库位",
+        "rect": {
+          "x": 224,
+          "y": 224,
+          "width": 831.9921875,
+          "height": 36,
+          "top": 224,
+          "right": 1055.9921875,
+          "bottom": 260,
+          "left": 224
+        },
+        "centerHit": true
+      },
+      {
+        "text": "删除",
+        "rect": {
+          "x": 1019.9921875,
+          "y": 388,
+          "width": 36,
+          "height": 36,
+          "top": 388,
+          "right": 1055.9921875,
+          "bottom": 424,
+          "left": 1019.9921875
+        },
+        "centerHit": true
+      }
+    ]
+  },
+  {
+    "id": "stock-manual-location-1280",
+    "url": "http://localhost:8080/warehouse/stocktakes",
+    "viewport": [
+      1280,
+      720
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-BRT_ed_1.js"
+    ],
+    "rootOverflow": false,
+    "dialogText": "新建盘点单\n仓库\nQA261112 测试仓库\n库位\n手动填写新库位\n盘点日期\n盘点人\n备注\n盘点明细\n添加明细\n取 消\n创 建",
+    "fields": [
+      {
+        "label": "仓库",
+        "value": "",
+        "checked": false,
+        "disabled": false,
+        "selection": "QA261112 测试仓库"
+      },
+      {
+        "label": "库位",
+        "value": "UIQA-NEW-LOCATION",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "手动填写新库位",
+        "value": "on",
+        "checked": true,
+        "disabled": false
+      },
+      {
+        "label": "盘点日期",
+        "value": "2026-12-08",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "盘点人",
+        "value": "",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "备注",
+        "value": "",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "商品",
+        "value": "",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "商品编码",
+        "value": "",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "单位",
+        "value": "pcs",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "实盘数",
+        "value": "",
+        "checked": false,
+        "disabled": false
+      }
+    ],
+    "lines": 1,
+    "targets": [
+      {
+        "text": "手动填写新库位",
+        "rect": {
+          "x": 224,
+          "y": 224,
+          "width": 831.9921875,
+          "height": 36,
+          "top": 224,
+          "right": 1055.9921875,
+          "bottom": 260,
+          "left": 224
+        },
+        "centerHit": true
+      },
+      {
+        "text": "删除",
+        "rect": {
+          "x": 1019.9921875,
+          "y": 388,
+          "width": 36,
+          "height": 36,
+          "top": 388,
+          "right": 1055.9921875,
+          "bottom": 424,
+          "left": 1019.9921875
+        },
+        "centerHit": true
+      }
+    ]
+  },
+  {
+    "id": "stock-existing-location-mode-1280",
+    "url": "http://localhost:8080/warehouse/stocktakes",
+    "viewport": [
+      1280,
+      720
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-BRT_ed_1.js"
+    ],
+    "rootOverflow": false,
+    "dialogText": "新建盘点单\n仓库\nQA261112 测试仓库\n库位\n输入关键词搜索\n手动填写新库位\n盘点日期\n盘点人\n备注\n盘点明细\n添加明细\n取 消\n创 建",
+    "fields": [
+      {
+        "label": "仓库",
+        "value": "",
+        "checked": false,
+        "disabled": false,
+        "selection": "QA261112 测试仓库"
+      },
+      {
+        "label": "库位",
+        "value": "",
+        "checked": false,
+        "disabled": false,
+        "selection": "输入关键词搜索"
+      },
+      {
+        "label": "手动填写新库位",
+        "value": "on",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "盘点日期",
+        "value": "2026-12-08",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "盘点人",
+        "value": "",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "备注",
+        "value": "",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "商品",
+        "value": "",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "商品编码",
+        "value": "",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "单位",
+        "value": "pcs",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "实盘数",
+        "value": "",
+        "checked": false,
+        "disabled": false
+      }
+    ],
+    "lines": 1,
+    "targets": [
+      {
+        "text": "手动填写新库位",
+        "rect": {
+          "x": 224,
+          "y": 224,
+          "width": 831.9921875,
+          "height": 36,
+          "top": 224,
+          "right": 1055.9921875,
+          "bottom": 260,
+          "left": 224
+        },
+        "centerHit": true
+      },
+      {
+        "text": "删除",
+        "rect": {
+          "x": 1019.9921875,
+          "y": 388,
+          "width": 36,
+          "height": 36,
+          "top": 388,
+          "right": 1055.9921875,
+          "bottom": 424,
+          "left": 1019.9921875
+        },
+        "centerHit": true
+      }
+    ]
+  },
+  {
+    "id": "stock-delete-target-1280",
+    "url": "http://localhost:8080/warehouse/stocktakes",
+    "viewport": [
+      1280,
+      720
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-BRT_ed_1.js"
+    ],
+    "rootOverflow": false,
+    "dialogText": "新建盘点单\n仓库\nQA261112 测试仓库\n库位\n输入关键词搜索\n手动填写新库位\n盘点日期\n盘点人\n备注\n盘点明细\n添加明细\n取 消\n创 建",
+    "fields": [
+      {
+        "label": "仓库",
+        "value": "",
+        "checked": false,
+        "disabled": false,
+        "selection": "QA261112 测试仓库"
+      },
+      {
+        "label": "库位",
+        "value": "",
+        "checked": false,
+        "disabled": false,
+        "selection": "输入关键词搜索"
+      },
+      {
+        "label": "手动填写新库位",
+        "value": "on",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "盘点日期",
+        "value": "2026-12-08",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "盘点人",
+        "value": "",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "备注",
+        "value": "",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "商品",
+        "value": "",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "商品编码",
+        "value": "",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "单位",
+        "value": "pcs",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "实盘数",
+        "value": "",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "商品",
+        "value": "UIQA-REMOVE-DRAFT",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "商品编码",
+        "value": "",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "单位",
+        "value": "pcs",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "实盘数",
+        "value": "",
+        "checked": false,
+        "disabled": false
+      }
+    ],
+    "lines": 2,
+    "targets": [
+      {
+        "text": "手动填写新库位",
+        "rect": {
+          "x": 224,
+          "y": 224,
+          "width": 831.9921875,
+          "height": 36,
+          "top": 224,
+          "right": 1055.9921875,
+          "bottom": 260,
+          "left": 224
+        },
+        "centerHit": true
+      },
+      {
+        "text": "删除",
+        "rect": {
+          "x": 1019.9921875,
+          "y": 388,
+          "width": 36,
+          "height": 36,
+          "top": 388,
+          "right": 1055.9921875,
+          "bottom": 424,
+          "left": 1019.9921875
+        },
+        "centerHit": true
+      },
+      {
+        "text": "删除",
+        "rect": {
+          "x": 1019.9921875,
+          "y": 432,
+          "width": 36,
+          "height": 36,
+          "top": 432,
+          "right": 1055.9921875,
+          "bottom": 468,
+          "left": 1019.9921875
+        },
+        "centerHit": true
+      }
+    ]
+  },
+  {
+    "id": "stock-draft-row-removed-1280",
+    "url": "http://localhost:8080/warehouse/stocktakes",
+    "viewport": [
+      1280,
+      720
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-BRT_ed_1.js"
+    ],
+    "rootOverflow": false,
+    "dialogText": "新建盘点单\n仓库\nQA261112 测试仓库\n库位\n输入关键词搜索\n手动填写新库位\n盘点日期\n盘点人\n备注\n盘点明细\n添加明细\n取 消\n创 建",
+    "fields": [
+      {
+        "label": "仓库",
+        "value": "",
+        "checked": false,
+        "disabled": false,
+        "selection": "QA261112 测试仓库"
+      },
+      {
+        "label": "库位",
+        "value": "",
+        "checked": false,
+        "disabled": false,
+        "selection": "输入关键词搜索"
+      },
+      {
+        "label": "手动填写新库位",
+        "value": "on",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "盘点日期",
+        "value": "2026-12-08",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "盘点人",
+        "value": "",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "备注",
+        "value": "",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "商品",
+        "value": "",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "商品编码",
+        "value": "",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "单位",
+        "value": "pcs",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "实盘数",
+        "value": "",
+        "checked": false,
+        "disabled": false
+      }
+    ],
+    "lines": 1,
+    "targets": [
+      {
+        "text": "手动填写新库位",
+        "rect": {
+          "x": 224,
+          "y": 224,
+          "width": 831.9921875,
+          "height": 36,
+          "top": 224,
+          "right": 1055.9921875,
+          "bottom": 260,
+          "left": 224
+        },
+        "centerHit": true
+      },
+      {
+        "text": "删除",
+        "rect": {
+          "x": 1019.9921875,
+          "y": 388,
+          "width": 36,
+          "height": 36,
+          "top": 388,
+          "right": 1055.9921875,
+          "bottom": 424,
+          "left": 1019.9921875
+        },
+        "centerHit": true
+      }
+    ]
+  },
+  {
+    "id": "qc-reset-target-390",
+    "url": "http://localhost:8080/quality/inspections?q=UIQA-TOUCH-NOMATCH",
+    "viewport": [
+      390,
+      844
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-BRT_ed_1.js"
+    ],
+    "rootOverflow": false,
+    "fields": [],
+    "lines": 0,
+    "targets": [
+      {
+        "text": "重置筛选",
+        "rect": {
+          "x": 267,
+          "y": 706.0859375,
+          "width": 42,
+          "height": 44,
+          "top": 706.0859375,
+          "right": 309,
+          "bottom": 750.0859375,
+          "left": 267
+        },
+        "centerHit": true
+      },
+      {
+        "text": "刷新列表",
+        "rect": {
+          "x": 317,
+          "y": 706.0859375,
+          "width": 42,
+          "height": 44,
+          "top": 706.0859375,
+          "right": 359,
+          "bottom": 750.0859375,
+          "left": 317
+        },
+        "centerHit": true
+      }
+    ]
+  },
+  {
+    "id": "qc-refreshed-target-390",
+    "url": "http://localhost:8080/quality/inspections",
+    "viewport": [
+      390,
+      844
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-BRT_ed_1.js"
+    ],
+    "rootOverflow": false,
+    "fields": [],
+    "lines": 0,
+    "targets": [
+      {
+        "text": "重置筛选",
+        "rect": {
+          "x": 267,
+          "y": 706.0859375,
+          "width": 42,
+          "height": 44,
+          "top": 706.0859375,
+          "right": 309,
+          "bottom": 750.0859375,
+          "left": 267
+        },
+        "centerHit": true
+      },
+      {
+        "text": "刷新列表",
+        "rect": {
+          "x": 317,
+          "y": 706.0859375,
+          "width": 42,
+          "height": 44,
+          "top": 706.0859375,
+          "right": 359,
+          "bottom": 750.0859375,
+          "left": 317
+        },
+        "centerHit": true
+      }
+    ]
+  },
+  {
+    "id": "stock-location-selected-390",
+    "url": "http://localhost:8080/warehouse/stocktakes",
+    "viewport": [
+      390,
+      844
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-BRT_ed_1.js"
+    ],
+    "rootOverflow": false,
+    "dialogText": "新建盘点单\n仓库\nQA261112 测试仓库\n库位\nQA261112-A01\n手动填写新库位\n盘点日期\n盘点人\n备注\n盘点明细\n添加明细\n取 消\n创 建",
+    "fields": [
+      {
+        "label": "仓库",
+        "value": "",
+        "checked": false,
+        "disabled": false,
+        "selection": "QA261112 测试仓库"
+      },
+      {
+        "label": "库位",
+        "value": "",
+        "checked": false,
+        "disabled": false,
+        "selection": "QA261112-A01"
+      },
+      {
+        "label": "手动填写新库位",
+        "value": "on",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "盘点日期",
+        "value": "2026-12-08",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "盘点人",
+        "value": "",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "备注",
+        "value": "",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "商品",
+        "value": "",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "商品编码",
+        "value": "",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "单位",
+        "value": "pcs",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "实盘数",
+        "value": "",
+        "checked": false,
+        "disabled": false
+      }
+    ],
+    "lines": 1,
+    "targets": [
+      {
+        "text": "手动填写新库位",
+        "rect": {
+          "x": 32,
+          "y": 320,
+          "width": 326,
+          "height": 36,
+          "top": 320,
+          "right": 358,
+          "bottom": 356,
+          "left": 32
+        },
+        "centerHit": true
+      },
+      {
+        "text": "删除",
+        "rect": {
+          "x": 314,
+          "y": 860,
+          "width": 44,
+          "height": 44,
+          "top": 860,
+          "right": 358,
+          "bottom": 904,
+          "left": 314
+        },
+        "centerHit": null
+      }
+    ]
+  },
+  {
+    "id": "stock-warehouse-cleared-390",
+    "url": "http://localhost:8080/warehouse/stocktakes",
+    "viewport": [
+      390,
+      844
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-BRT_ed_1.js"
+    ],
+    "rootOverflow": false,
+    "dialogText": "新建盘点单\n仓库\n输入关键词搜索\n库位\n输入关键词搜索\n手动填写新库位\n盘点日期\n盘点人\n备注\n盘点明细\n添加明细\n取 消\n创 建",
+    "fields": [
+      {
+        "label": "仓库",
+        "value": "",
+        "checked": false,
+        "disabled": false,
+        "selection": "输入关键词搜索"
+      },
+      {
+        "label": "库位",
+        "value": "",
+        "checked": false,
+        "disabled": true,
+        "selection": "输入关键词搜索"
+      },
+      {
+        "label": "手动填写新库位",
+        "value": "on",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "盘点日期",
+        "value": "2026-12-08",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "盘点人",
+        "value": "",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "备注",
+        "value": "",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "商品",
+        "value": "",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "商品编码",
+        "value": "",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "单位",
+        "value": "pcs",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "实盘数",
+        "value": "",
+        "checked": false,
+        "disabled": false
+      }
+    ],
+    "lines": 1,
+    "targets": [
+      {
+        "text": "手动填写新库位",
+        "rect": {
+          "x": 32,
+          "y": 320,
+          "width": 326,
+          "height": 36,
+          "top": 320,
+          "right": 358,
+          "bottom": 356,
+          "left": 32
+        },
+        "centerHit": true
+      },
+      {
+        "text": "删除",
+        "rect": {
+          "x": 314,
+          "y": 860,
+          "width": 44,
+          "height": 44,
+          "top": 860,
+          "right": 358,
+          "bottom": 904,
+          "left": 314
+        },
+        "centerHit": null
+      }
+    ]
+  },
+  {
+    "id": "stock-manual-location-390",
+    "url": "http://localhost:8080/warehouse/stocktakes",
+    "viewport": [
+      390,
+      844
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-BRT_ed_1.js"
+    ],
+    "rootOverflow": false,
+    "dialogText": "新建盘点单\n仓库\nQA261112 测试仓库\n库位\n手动填写新库位\n盘点日期\n盘点人\n备注\n盘点明细\n添加明细\n取 消\n创 建",
+    "fields": [
+      {
+        "label": "仓库",
+        "value": "",
+        "checked": false,
+        "disabled": false,
+        "selection": "QA261112 测试仓库"
+      },
+      {
+        "label": "库位",
+        "value": "UIQA-NEW-LOCATION",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "手动填写新库位",
+        "value": "on",
+        "checked": true,
+        "disabled": false
+      },
+      {
+        "label": "盘点日期",
+        "value": "2026-12-08",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "盘点人",
+        "value": "",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "备注",
+        "value": "",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "商品",
+        "value": "",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "商品编码",
+        "value": "",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "单位",
+        "value": "pcs",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "实盘数",
+        "value": "",
+        "checked": false,
+        "disabled": false
+      }
+    ],
+    "lines": 1,
+    "targets": [
+      {
+        "text": "手动填写新库位",
+        "rect": {
+          "x": 32,
+          "y": 320,
+          "width": 326,
+          "height": 36,
+          "top": 320,
+          "right": 358,
+          "bottom": 356,
+          "left": 32
+        },
+        "centerHit": true
+      },
+      {
+        "text": "删除",
+        "rect": {
+          "x": 314,
+          "y": 860,
+          "width": 44,
+          "height": 44,
+          "top": 860,
+          "right": 358,
+          "bottom": 904,
+          "left": 314
+        },
+        "centerHit": null
+      }
+    ]
+  },
+  {
+    "id": "stock-existing-location-mode-390",
+    "url": "http://localhost:8080/warehouse/stocktakes",
+    "viewport": [
+      390,
+      844
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-BRT_ed_1.js"
+    ],
+    "rootOverflow": false,
+    "dialogText": "新建盘点单\n仓库\nQA261112 测试仓库\n库位\n输入关键词搜索\n手动填写新库位\n盘点日期\n盘点人\n备注\n盘点明细\n添加明细\n取 消\n创 建",
+    "fields": [
+      {
+        "label": "仓库",
+        "value": "",
+        "checked": false,
+        "disabled": false,
+        "selection": "QA261112 测试仓库"
+      },
+      {
+        "label": "库位",
+        "value": "",
+        "checked": false,
+        "disabled": false,
+        "selection": "输入关键词搜索"
+      },
+      {
+        "label": "手动填写新库位",
+        "value": "on",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "盘点日期",
+        "value": "2026-12-08",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "盘点人",
+        "value": "",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "备注",
+        "value": "",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "商品",
+        "value": "",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "商品编码",
+        "value": "",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "单位",
+        "value": "pcs",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "实盘数",
+        "value": "",
+        "checked": false,
+        "disabled": false
+      }
+    ],
+    "lines": 1,
+    "targets": [
+      {
+        "text": "手动填写新库位",
+        "rect": {
+          "x": 32,
+          "y": 320,
+          "width": 326,
+          "height": 36,
+          "top": 320,
+          "right": 358,
+          "bottom": 356,
+          "left": 32
+        },
+        "centerHit": true
+      },
+      {
+        "text": "删除",
+        "rect": {
+          "x": 314,
+          "y": 860,
+          "width": 44,
+          "height": 44,
+          "top": 860,
+          "right": 358,
+          "bottom": 904,
+          "left": 314
+        },
+        "centerHit": null
+      }
+    ]
+  },
+  {
+    "id": "stock-delete-target-390",
+    "url": "http://localhost:8080/warehouse/stocktakes",
+    "viewport": [
+      390,
+      844
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-BRT_ed_1.js"
+    ],
+    "rootOverflow": false,
+    "dialogText": "新建盘点单\n仓库\nQA261112 测试仓库\n库位\n输入关键词搜索\n手动填写新库位\n盘点日期\n盘点人\n备注\n盘点明细\n添加明细\n取 消\n创 建",
+    "fields": [
+      {
+        "label": "仓库",
+        "value": "",
+        "checked": false,
+        "disabled": false,
+        "selection": "QA261112 测试仓库"
+      },
+      {
+        "label": "库位",
+        "value": "",
+        "checked": false,
+        "disabled": false,
+        "selection": "输入关键词搜索"
+      },
+      {
+        "label": "手动填写新库位",
+        "value": "on",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "盘点日期",
+        "value": "2026-12-08",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "盘点人",
+        "value": "",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "备注",
+        "value": "",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "商品",
+        "value": "",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "商品编码",
+        "value": "",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "单位",
+        "value": "pcs",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "实盘数",
+        "value": "",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "商品",
+        "value": "UIQA-REMOVE-DRAFT",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "商品编码",
+        "value": "",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "单位",
+        "value": "pcs",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "实盘数",
+        "value": "",
+        "checked": false,
+        "disabled": false
+      }
+    ],
+    "lines": 2,
+    "targets": [
+      {
+        "text": "手动填写新库位",
+        "rect": {
+          "x": 32,
+          "y": -128,
+          "width": 326,
+          "height": 36,
+          "top": -128,
+          "right": 358,
+          "bottom": -92,
+          "left": 32
+        },
+        "centerHit": null
+      },
+      {
+        "text": "删除",
+        "rect": {
+          "x": 314,
+          "y": 412,
+          "width": 44,
+          "height": 44,
+          "top": 412,
+          "right": 358,
+          "bottom": 456,
+          "left": 314
+        },
+        "centerHit": true
+      },
+      {
+        "text": "删除",
+        "rect": {
+          "x": 314,
+          "y": 672,
+          "width": 44,
+          "height": 44,
+          "top": 672,
+          "right": 358,
+          "bottom": 716,
+          "left": 314
+        },
+        "centerHit": true
+      }
+    ]
+  },
+  {
+    "id": "stock-draft-row-removed-390",
+    "url": "http://localhost:8080/warehouse/stocktakes",
+    "viewport": [
+      390,
+      844
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-BRT_ed_1.js"
+    ],
+    "rootOverflow": false,
+    "dialogText": "新建盘点单\n仓库\nQA261112 测试仓库\n库位\n输入关键词搜索\n手动填写新库位\n盘点日期\n盘点人\n备注\n盘点明细\n添加明细\n取 消\n创 建",
+    "fields": [
+      {
+        "label": "仓库",
+        "value": "",
+        "checked": false,
+        "disabled": false,
+        "selection": "QA261112 测试仓库"
+      },
+      {
+        "label": "库位",
+        "value": "",
+        "checked": false,
+        "disabled": false,
+        "selection": "输入关键词搜索"
+      },
+      {
+        "label": "手动填写新库位",
+        "value": "on",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "盘点日期",
+        "value": "2026-12-08",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "盘点人",
+        "value": "",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "备注",
+        "value": "",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "商品",
+        "value": "",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "商品编码",
+        "value": "",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "单位",
+        "value": "pcs",
+        "checked": false,
+        "disabled": false
+      },
+      {
+        "label": "实盘数",
+        "value": "",
+        "checked": false,
+        "disabled": false
+      }
+    ],
+    "lines": 1,
+    "targets": [
+      {
+        "text": "手动填写新库位",
+        "rect": {
+          "x": 32,
+          "y": 132,
+          "width": 326,
+          "height": 36,
+          "top": 132,
+          "right": 358,
+          "bottom": 168,
+          "left": 32
+        },
+        "centerHit": true
+      },
+      {
+        "text": "删除",
+        "rect": {
+          "x": 314,
+          "y": 672,
+          "width": 44,
+          "height": 44,
+          "top": 672,
+          "right": 358,
+          "bottom": 716,
+          "left": 314
+        },
+        "centerHit": true
+      }
+    ]
+  }
+]

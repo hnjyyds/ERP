@@ -1,0 +1,1925 @@
+[
+  {
+    "id": "finance-receipts-query-0-match",
+    "route": "/finance/receipts",
+    "formIndex": 0,
+    "label": "水单搜索",
+    "mode": "match",
+    "expected": "已有单号应命中",
+    "result": "通过",
+    "baseline": [
+      1,
+      1
+    ],
+    "url": "http://localhost:8080/finance/receipts?receipts_q=BR-MWYV53",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n财务经营\n财务摘要\n经营总览\n收款管理\n付款管理\n付费管理\n核销退税\n杂费管理\n结算核算\n报销管理\n口岸数据\n财务报表\n老板看板\n系统设置\n采购单据\n\n业务模块\n\n收款管理\n44\n银行水单列表\n水单搜索\n水单状态\n全部状态\n客户标识\n输入客户编号或名称\n查询\n水单录入\n本次列表 1 条\nUSD 100.00\n未分摊 USD -20.00\n水单号\t状态\t性质\t收款日\t付款人\t客户\t金额\t未分摊\nBR-MWYV53\t已分摊\t普通收款\t2026-11-12\tQA261112 测试客户\tQA261112 测试客户\tUSD 100.00\tUSD -20.00超额分摊\n共 1 条\n1\n50 条/页\n应收账款查询\n应收搜索\n出口合同号\n发票号\n查询\n本次列表 1 条\nUSD 392.50\n出口合同\t客户\t业务员\t合同金额\t已收款\t应收余额\t状态\nEC-F8D7RX\tQA261112 测试客户\t系统管理员\tUSD 512.50\tUSD 120.00\tUSD 392.50\t部分收款\n共 1 条\n1\n50 条/页",
+    "forms": [
+      "水单搜索\n水单状态\n全部状态\n客户标识\n输入客户编号或名称\n查询\n水单录入",
+      "应收搜索\n出口合同号\n发票号\n查询"
+    ],
+    "tables": [
+      {
+        "text": "水单号\t状态\t性质\t收款日\t付款人\t客户\t金额\t未分摊\nBR-MWYV53\t已分摊\t普通收款\t2026-11-12\tQA261112 测试客户\tQA261112 测试客户\tUSD 100.00\tUSD -20.00超额分摊",
+        "rows": [
+          "BR-MWYV53\t已分摊\t普通收款\t2026-11-12\tQA261112 测试客户\tQA261112 测试客户\tUSD 100.00\tUSD -20.00超额分摊"
+        ]
+      },
+      {
+        "text": "出口合同\t客户\t业务员\t合同金额\t已收款\t应收余额\t状态\nEC-F8D7RX\tQA261112 测试客户\t系统管理员\tUSD 512.50\tUSD 120.00\tUSD 392.50\t部分收款",
+        "rows": [
+          "EC-F8D7RX\tQA261112 测试客户\t系统管理员\tUSD 512.50\tUSD 120.00\tUSD 392.50\t部分收款"
+        ]
+      }
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-BpBAGB_6.js"
+    ],
+    "targetTable": 0
+  },
+  {
+    "id": "finance-receipts-query-0-empty",
+    "route": "/finance/receipts",
+    "formIndex": 0,
+    "label": "水单搜索",
+    "mode": "empty",
+    "expected": "目标表0行且显示无匹配与恢复入口",
+    "result": "通过",
+    "baseline": [
+      1,
+      1
+    ],
+    "url": "http://localhost:8080/finance/receipts?receipts_q=UIQA-NOMATCH-B03",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n财务经营\n财务摘要\n经营总览\n收款管理\n付款管理\n付费管理\n核销退税\n杂费管理\n结算核算\n报销管理\n口岸数据\n财务报表\n老板看板\n系统设置\n采购单据\n\n业务模块\n\n收款管理\n44\n银行水单列表\n水单搜索\n水单状态\n全部状态\n客户标识\n输入客户编号或名称\n查询\n水单录入\n本次列表 0 条\nUSD 0.00\n未分摊 USD 0.00\n水单号\t状态\t性质\t收款日\t付款人\t客户\t金额\t未分摊\n\n\n没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选\n应收账款查询\n应收搜索\n出口合同号\n发票号\n查询\n本次列表 1 条\nUSD 392.50\n出口合同\t客户\t业务员\t合同金额\t已收款\t应收余额\t状态\nEC-F8D7RX\tQA261112 测试客户\t系统管理员\tUSD 512.50\tUSD 120.00\tUSD 392.50\t部分收款\n共 1 条\n1\n50 条/页",
+    "forms": [
+      "水单搜索\n水单状态\n全部状态\n客户标识\n输入客户编号或名称\n查询\n水单录入",
+      "应收搜索\n出口合同号\n发票号\n查询"
+    ],
+    "tables": [
+      {
+        "text": "水单号\t状态\t性质\t收款日\t付款人\t客户\t金额\t未分摊\n\n\n没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选",
+        "rows": []
+      },
+      {
+        "text": "出口合同\t客户\t业务员\t合同金额\t已收款\t应收余额\t状态\nEC-F8D7RX\tQA261112 测试客户\t系统管理员\tUSD 512.50\tUSD 120.00\tUSD 392.50\t部分收款",
+        "rows": [
+          "EC-F8D7RX\tQA261112 测试客户\t系统管理员\tUSD 512.50\tUSD 120.00\tUSD 392.50\t部分收款"
+        ]
+      }
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-BpBAGB_6.js"
+    ],
+    "targetTable": 0
+  },
+  {
+    "id": "finance-receipts-query-0-restore",
+    "route": "/finance/receipts",
+    "formIndex": 0,
+    "label": "水单搜索",
+    "mode": "restore",
+    "expected": "目标表恢复原结果",
+    "result": "通过",
+    "baseline": [
+      1,
+      1
+    ],
+    "url": "http://localhost:8080/finance/receipts",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n财务经营\n财务摘要\n经营总览\n收款管理\n付款管理\n付费管理\n核销退税\n杂费管理\n结算核算\n报销管理\n口岸数据\n财务报表\n老板看板\n系统设置\n采购单据\n\n业务模块\n\n收款管理\n44\n银行水单列表\n水单搜索\n水单状态\n全部状态\n客户标识\n输入客户编号或名称\n查询\n水单录入\n本次列表 1 条\nUSD 100.00\n未分摊 USD -20.00\n水单号\t状态\t性质\t收款日\t付款人\t客户\t金额\t未分摊\nBR-MWYV53\t已分摊\t普通收款\t2026-11-12\tQA261112 测试客户\tQA261112 测试客户\tUSD 100.00\tUSD -20.00超额分摊\n共 1 条\n1\n50 条/页\n应收账款查询\n应收搜索\n出口合同号\n发票号\n查询\n本次列表 1 条\nUSD 392.50\n出口合同\t客户\t业务员\t合同金额\t已收款\t应收余额\t状态\nEC-F8D7RX\tQA261112 测试客户\t系统管理员\tUSD 512.50\tUSD 120.00\tUSD 392.50\t部分收款\n共 1 条\n1\n50 条/页",
+    "forms": [
+      "水单搜索\n水单状态\n全部状态\n客户标识\n输入客户编号或名称\n查询\n水单录入",
+      "应收搜索\n出口合同号\n发票号\n查询"
+    ],
+    "tables": [
+      {
+        "text": "水单号\t状态\t性质\t收款日\t付款人\t客户\t金额\t未分摊\nBR-MWYV53\t已分摊\t普通收款\t2026-11-12\tQA261112 测试客户\tQA261112 测试客户\tUSD 100.00\tUSD -20.00超额分摊",
+        "rows": [
+          "BR-MWYV53\t已分摊\t普通收款\t2026-11-12\tQA261112 测试客户\tQA261112 测试客户\tUSD 100.00\tUSD -20.00超额分摊"
+        ]
+      },
+      {
+        "text": "出口合同\t客户\t业务员\t合同金额\t已收款\t应收余额\t状态\nEC-F8D7RX\tQA261112 测试客户\t系统管理员\tUSD 512.50\tUSD 120.00\tUSD 392.50\t部分收款",
+        "rows": [
+          "EC-F8D7RX\tQA261112 测试客户\t系统管理员\tUSD 512.50\tUSD 120.00\tUSD 392.50\t部分收款"
+        ]
+      }
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-BpBAGB_6.js"
+    ],
+    "targetTable": 0
+  },
+  {
+    "id": "finance-receipts-query-1-match",
+    "route": "/finance/receipts",
+    "formIndex": 1,
+    "label": "应收搜索",
+    "mode": "match",
+    "expected": "已有单号应命中",
+    "result": "通过",
+    "baseline": [
+      1,
+      1
+    ],
+    "url": "http://localhost:8080/finance/receipts?receivables_q=EC-F8D7RX",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n财务经营\n财务摘要\n经营总览\n收款管理\n付款管理\n付费管理\n核销退税\n杂费管理\n结算核算\n报销管理\n口岸数据\n财务报表\n老板看板\n系统设置\n采购单据\n\n业务模块\n\n收款管理\n44\n银行水单列表\n水单搜索\n水单状态\n全部状态\n客户标识\n输入客户编号或名称\n查询\n水单录入\n本次列表 1 条\nUSD 100.00\n未分摊 USD -20.00\n水单号\t状态\t性质\t收款日\t付款人\t客户\t金额\t未分摊\nBR-MWYV53\t已分摊\t普通收款\t2026-11-12\tQA261112 测试客户\tQA261112 测试客户\tUSD 100.00\tUSD -20.00超额分摊\n共 1 条\n1\n50 条/页\n应收账款查询\n应收搜索\n出口合同号\n发票号\n查询\n本次列表 1 条\nUSD 392.50\n出口合同\t客户\t业务员\t合同金额\t已收款\t应收余额\t状态\nEC-F8D7RX\tQA261112 测试客户\t系统管理员\tUSD 512.50\tUSD 120.00\tUSD 392.50\t部分收款\n共 1 条\n1\n50 条/页",
+    "forms": [
+      "水单搜索\n水单状态\n全部状态\n客户标识\n输入客户编号或名称\n查询\n水单录入",
+      "应收搜索\n出口合同号\n发票号\n查询"
+    ],
+    "tables": [
+      {
+        "text": "水单号\t状态\t性质\t收款日\t付款人\t客户\t金额\t未分摊\nBR-MWYV53\t已分摊\t普通收款\t2026-11-12\tQA261112 测试客户\tQA261112 测试客户\tUSD 100.00\tUSD -20.00超额分摊",
+        "rows": [
+          "BR-MWYV53\t已分摊\t普通收款\t2026-11-12\tQA261112 测试客户\tQA261112 测试客户\tUSD 100.00\tUSD -20.00超额分摊"
+        ]
+      },
+      {
+        "text": "出口合同\t客户\t业务员\t合同金额\t已收款\t应收余额\t状态\nEC-F8D7RX\tQA261112 测试客户\t系统管理员\tUSD 512.50\tUSD 120.00\tUSD 392.50\t部分收款",
+        "rows": [
+          "EC-F8D7RX\tQA261112 测试客户\t系统管理员\tUSD 512.50\tUSD 120.00\tUSD 392.50\t部分收款"
+        ]
+      }
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-BpBAGB_6.js"
+    ],
+    "targetTable": 1
+  },
+  {
+    "id": "finance-receipts-query-1-empty",
+    "route": "/finance/receipts",
+    "formIndex": 1,
+    "label": "应收搜索",
+    "mode": "empty",
+    "expected": "目标表0行且显示无匹配与恢复入口",
+    "result": "通过",
+    "baseline": [
+      1,
+      1
+    ],
+    "url": "http://localhost:8080/finance/receipts?receivables_q=UIQA-NOMATCH-B03",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n财务经营\n财务摘要\n经营总览\n收款管理\n付款管理\n付费管理\n核销退税\n杂费管理\n结算核算\n报销管理\n口岸数据\n财务报表\n老板看板\n系统设置\n采购单据\n\n业务模块\n\n收款管理\n44\n银行水单列表\n水单搜索\n水单状态\n全部状态\n客户标识\n输入客户编号或名称\n查询\n水单录入\n本次列表 1 条\nUSD 100.00\n未分摊 USD -20.00\n水单号\t状态\t性质\t收款日\t付款人\t客户\t金额\t未分摊\nBR-MWYV53\t已分摊\t普通收款\t2026-11-12\tQA261112 测试客户\tQA261112 测试客户\tUSD 100.00\tUSD -20.00超额分摊\n共 1 条\n1\n50 条/页\n应收账款查询\n应收搜索\n出口合同号\n发票号\n查询\n本次列表 0 条\n0.00\n出口合同\t客户\t业务员\t合同金额\t已收款\t应收余额\t状态\n\n\n没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选",
+    "forms": [
+      "水单搜索\n水单状态\n全部状态\n客户标识\n输入客户编号或名称\n查询\n水单录入",
+      "应收搜索\n出口合同号\n发票号\n查询"
+    ],
+    "tables": [
+      {
+        "text": "水单号\t状态\t性质\t收款日\t付款人\t客户\t金额\t未分摊\nBR-MWYV53\t已分摊\t普通收款\t2026-11-12\tQA261112 测试客户\tQA261112 测试客户\tUSD 100.00\tUSD -20.00超额分摊",
+        "rows": [
+          "BR-MWYV53\t已分摊\t普通收款\t2026-11-12\tQA261112 测试客户\tQA261112 测试客户\tUSD 100.00\tUSD -20.00超额分摊"
+        ]
+      },
+      {
+        "text": "出口合同\t客户\t业务员\t合同金额\t已收款\t应收余额\t状态\n\n\n没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选",
+        "rows": []
+      }
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-BpBAGB_6.js"
+    ],
+    "targetTable": 1
+  },
+  {
+    "id": "finance-receipts-query-1-restore",
+    "route": "/finance/receipts",
+    "formIndex": 1,
+    "label": "应收搜索",
+    "mode": "restore",
+    "expected": "目标表恢复原结果",
+    "result": "通过",
+    "baseline": [
+      1,
+      1
+    ],
+    "url": "http://localhost:8080/finance/receipts",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n财务经营\n财务摘要\n经营总览\n收款管理\n付款管理\n付费管理\n核销退税\n杂费管理\n结算核算\n报销管理\n口岸数据\n财务报表\n老板看板\n系统设置\n采购单据\n\n业务模块\n\n收款管理\n44\n银行水单列表\n水单搜索\n水单状态\n全部状态\n客户标识\n输入客户编号或名称\n查询\n水单录入\n本次列表 1 条\nUSD 100.00\n未分摊 USD -20.00\n水单号\t状态\t性质\t收款日\t付款人\t客户\t金额\t未分摊\nBR-MWYV53\t已分摊\t普通收款\t2026-11-12\tQA261112 测试客户\tQA261112 测试客户\tUSD 100.00\tUSD -20.00超额分摊\n共 1 条\n1\n50 条/页\n应收账款查询\n应收搜索\n出口合同号\n发票号\n查询\n本次列表 1 条\nUSD 392.50\n出口合同\t客户\t业务员\t合同金额\t已收款\t应收余额\t状态\nEC-F8D7RX\tQA261112 测试客户\t系统管理员\tUSD 512.50\tUSD 120.00\tUSD 392.50\t部分收款\n共 1 条\n1\n50 条/页",
+    "forms": [
+      "水单搜索\n水单状态\n全部状态\n客户标识\n输入客户编号或名称\n查询\n水单录入",
+      "应收搜索\n出口合同号\n发票号\n查询"
+    ],
+    "tables": [
+      {
+        "text": "水单号\t状态\t性质\t收款日\t付款人\t客户\t金额\t未分摊\nBR-MWYV53\t已分摊\t普通收款\t2026-11-12\tQA261112 测试客户\tQA261112 测试客户\tUSD 100.00\tUSD -20.00超额分摊",
+        "rows": [
+          "BR-MWYV53\t已分摊\t普通收款\t2026-11-12\tQA261112 测试客户\tQA261112 测试客户\tUSD 100.00\tUSD -20.00超额分摊"
+        ]
+      },
+      {
+        "text": "出口合同\t客户\t业务员\t合同金额\t已收款\t应收余额\t状态\nEC-F8D7RX\tQA261112 测试客户\t系统管理员\tUSD 512.50\tUSD 120.00\tUSD 392.50\t部分收款",
+        "rows": [
+          "EC-F8D7RX\tQA261112 测试客户\t系统管理员\tUSD 512.50\tUSD 120.00\tUSD 392.50\t部分收款"
+        ]
+      }
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-BpBAGB_6.js"
+    ],
+    "targetTable": 1
+  },
+  {
+    "id": "finance-payments-query-0-match",
+    "route": "/finance/payments",
+    "formIndex": 0,
+    "label": "发票搜索",
+    "mode": "match",
+    "expected": "已有单号应命中",
+    "result": "通过",
+    "baseline": [
+      2,
+      2
+    ],
+    "url": "http://localhost:8080/finance/payments?supplier_invoices_q=UIQA-20261117-04-INV01",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n财务经营\n财务摘要\n经营总览\n收款管理\n付款管理\n付费管理\n核销退税\n杂费管理\n结算核算\n报销管理\n口岸数据\n财务报表\n老板看板\n系统设置\n采购单据\n\n业务模块\n\n付款管理\n44\n供应商发票列表\n发票搜索\n付款状态\n全部状态\n供应商\n输入供应商编号或名称\n采购合同号\n查询\n发票登记\n供应商发票\t状态\t供应商\t采购合同\t发票金额\t已付\t未付\t超付\nUIQA-20261117-04-INV01\t已付清\tQA261112 测试供应商\tPC-HR36RU\tCNY 0.01\tCNY 0.01\tCNY 0.00\t-\n共 1 条\n1\n50 条/页\n应付账款查询\n应付搜索\n应付状态\n全部状态\n供应商\n输入供应商编号或名称\n采购合同号\n查询\n供应商发票\t供应商\t采购合同\t发票金额\t已付款\t应付余额\t超付\t状态\nQA261112-INV01\tQA261112 测试供应商\tPC-HR36RU\tRMB 100.00\tRMB 120.00\tRMB 0.00\tRMB 20.00\t已付清\nUIQA-20261117-04-INV01\tQA261112 测试供应商\tPC-HR36RU\tCNY 0.01\tCNY 0.01\tCNY 0.00\t-\t已付清\n共 2 条\n1\n50 条/页",
+    "forms": [
+      "发票搜索\n付款状态\n全部状态\n供应商\n输入供应商编号或名称\n采购合同号\n查询\n发票登记",
+      "应付搜索\n应付状态\n全部状态\n供应商\n输入供应商编号或名称\n采购合同号\n查询"
+    ],
+    "tables": [
+      {
+        "text": "供应商发票\t状态\t供应商\t采购合同\t发票金额\t已付\t未付\t超付\nUIQA-20261117-04-INV01\t已付清\tQA261112 测试供应商\tPC-HR36RU\tCNY 0.01\tCNY 0.01\tCNY 0.00\t-",
+        "rows": [
+          "UIQA-20261117-04-INV01\t已付清\tQA261112 测试供应商\tPC-HR36RU\tCNY 0.01\tCNY 0.01\tCNY 0.00\t-"
+        ]
+      },
+      {
+        "text": "供应商发票\t供应商\t采购合同\t发票金额\t已付款\t应付余额\t超付\t状态\nQA261112-INV01\tQA261112 测试供应商\tPC-HR36RU\tRMB 100.00\tRMB 120.00\tRMB 0.00\tRMB 20.00\t已付清\nUIQA-20261117-04-INV01\tQA261112 测试供应商\tPC-HR36RU\tCNY 0.01\tCNY 0.01\tCNY 0.00\t-\t已付清",
+        "rows": [
+          "QA261112-INV01\tQA261112 测试供应商\tPC-HR36RU\tRMB 100.00\tRMB 120.00\tRMB 0.00\tRMB 20.00\t已付清",
+          "UIQA-20261117-04-INV01\tQA261112 测试供应商\tPC-HR36RU\tCNY 0.01\tCNY 0.01\tCNY 0.00\t-\t已付清"
+        ]
+      }
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-BpBAGB_6.js"
+    ],
+    "targetTable": 0
+  },
+  {
+    "id": "finance-payments-query-0-empty",
+    "route": "/finance/payments",
+    "formIndex": 0,
+    "label": "发票搜索",
+    "mode": "empty",
+    "expected": "目标表0行且显示无匹配与恢复入口",
+    "result": "通过",
+    "baseline": [
+      2,
+      2
+    ],
+    "url": "http://localhost:8080/finance/payments?supplier_invoices_q=UIQA-NOMATCH-B03",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n财务经营\n财务摘要\n经营总览\n收款管理\n付款管理\n付费管理\n核销退税\n杂费管理\n结算核算\n报销管理\n口岸数据\n财务报表\n老板看板\n系统设置\n采购单据\n\n业务模块\n\n付款管理\n44\n供应商发票列表\n发票搜索\n付款状态\n全部状态\n供应商\n输入供应商编号或名称\n采购合同号\n查询\n发票登记\n供应商发票\t状态\t供应商\t采购合同\t发票金额\t已付\t未付\t超付\n\n\n没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选\n应付账款查询\n应付搜索\n应付状态\n全部状态\n供应商\n输入供应商编号或名称\n采购合同号\n查询\n供应商发票\t供应商\t采购合同\t发票金额\t已付款\t应付余额\t超付\t状态\nQA261112-INV01\tQA261112 测试供应商\tPC-HR36RU\tRMB 100.00\tRMB 120.00\tRMB 0.00\tRMB 20.00\t已付清\nUIQA-20261117-04-INV01\tQA261112 测试供应商\tPC-HR36RU\tCNY 0.01\tCNY 0.01\tCNY 0.00\t-\t已付清\n共 2 条\n1\n50 条/页",
+    "forms": [
+      "发票搜索\n付款状态\n全部状态\n供应商\n输入供应商编号或名称\n采购合同号\n查询\n发票登记",
+      "应付搜索\n应付状态\n全部状态\n供应商\n输入供应商编号或名称\n采购合同号\n查询"
+    ],
+    "tables": [
+      {
+        "text": "供应商发票\t状态\t供应商\t采购合同\t发票金额\t已付\t未付\t超付\n\n\n没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选",
+        "rows": []
+      },
+      {
+        "text": "供应商发票\t供应商\t采购合同\t发票金额\t已付款\t应付余额\t超付\t状态\nQA261112-INV01\tQA261112 测试供应商\tPC-HR36RU\tRMB 100.00\tRMB 120.00\tRMB 0.00\tRMB 20.00\t已付清\nUIQA-20261117-04-INV01\tQA261112 测试供应商\tPC-HR36RU\tCNY 0.01\tCNY 0.01\tCNY 0.00\t-\t已付清",
+        "rows": [
+          "QA261112-INV01\tQA261112 测试供应商\tPC-HR36RU\tRMB 100.00\tRMB 120.00\tRMB 0.00\tRMB 20.00\t已付清",
+          "UIQA-20261117-04-INV01\tQA261112 测试供应商\tPC-HR36RU\tCNY 0.01\tCNY 0.01\tCNY 0.00\t-\t已付清"
+        ]
+      }
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-BpBAGB_6.js"
+    ],
+    "targetTable": 0
+  },
+  {
+    "id": "finance-payments-query-0-restore",
+    "route": "/finance/payments",
+    "formIndex": 0,
+    "label": "发票搜索",
+    "mode": "restore",
+    "expected": "目标表恢复原结果",
+    "result": "通过",
+    "baseline": [
+      2,
+      2
+    ],
+    "url": "http://localhost:8080/finance/payments",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n财务经营\n财务摘要\n经营总览\n收款管理\n付款管理\n付费管理\n核销退税\n杂费管理\n结算核算\n报销管理\n口岸数据\n财务报表\n老板看板\n系统设置\n采购单据\n\n业务模块\n\n付款管理\n44\n供应商发票列表\n发票搜索\n付款状态\n全部状态\n供应商\n输入供应商编号或名称\n采购合同号\n查询\n发票登记\n供应商发票\t状态\t供应商\t采购合同\t发票金额\t已付\t未付\t超付\nUIQA-20261117-04-INV01\t已付清\tQA261112 测试供应商\tPC-HR36RU\tCNY 0.01\tCNY 0.01\tCNY 0.00\t-\nQA261112-INV01\t已付清\tQA261112 测试供应商\tPC-HR36RU\tRMB 100.00\tRMB 120.00\tRMB 0.00\tRMB 20.00\n共 2 条\n1\n50 条/页\n应付账款查询\n应付搜索\n应付状态\n全部状态\n供应商\n输入供应商编号或名称\n采购合同号\n查询\n供应商发票\t供应商\t采购合同\t发票金额\t已付款\t应付余额\t超付\t状态\nQA261112-INV01\tQA261112 测试供应商\tPC-HR36RU\tRMB 100.00\tRMB 120.00\tRMB 0.00\tRMB 20.00\t已付清\nUIQA-20261117-04-INV01\tQA261112 测试供应商\tPC-HR36RU\tCNY 0.01\tCNY 0.01\tCNY 0.00\t-\t已付清\n共 2 条\n1\n50 条/页",
+    "forms": [
+      "发票搜索\n付款状态\n全部状态\n供应商\n输入供应商编号或名称\n采购合同号\n查询\n发票登记",
+      "应付搜索\n应付状态\n全部状态\n供应商\n输入供应商编号或名称\n采购合同号\n查询"
+    ],
+    "tables": [
+      {
+        "text": "供应商发票\t状态\t供应商\t采购合同\t发票金额\t已付\t未付\t超付\nUIQA-20261117-04-INV01\t已付清\tQA261112 测试供应商\tPC-HR36RU\tCNY 0.01\tCNY 0.01\tCNY 0.00\t-\nQA261112-INV01\t已付清\tQA261112 测试供应商\tPC-HR36RU\tRMB 100.00\tRMB 120.00\tRMB 0.00\tRMB 20.00",
+        "rows": [
+          "UIQA-20261117-04-INV01\t已付清\tQA261112 测试供应商\tPC-HR36RU\tCNY 0.01\tCNY 0.01\tCNY 0.00\t-",
+          "QA261112-INV01\t已付清\tQA261112 测试供应商\tPC-HR36RU\tRMB 100.00\tRMB 120.00\tRMB 0.00\tRMB 20.00"
+        ]
+      },
+      {
+        "text": "供应商发票\t供应商\t采购合同\t发票金额\t已付款\t应付余额\t超付\t状态\nQA261112-INV01\tQA261112 测试供应商\tPC-HR36RU\tRMB 100.00\tRMB 120.00\tRMB 0.00\tRMB 20.00\t已付清\nUIQA-20261117-04-INV01\tQA261112 测试供应商\tPC-HR36RU\tCNY 0.01\tCNY 0.01\tCNY 0.00\t-\t已付清",
+        "rows": [
+          "QA261112-INV01\tQA261112 测试供应商\tPC-HR36RU\tRMB 100.00\tRMB 120.00\tRMB 0.00\tRMB 20.00\t已付清",
+          "UIQA-20261117-04-INV01\tQA261112 测试供应商\tPC-HR36RU\tCNY 0.01\tCNY 0.01\tCNY 0.00\t-\t已付清"
+        ]
+      }
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-BpBAGB_6.js"
+    ],
+    "targetTable": 0
+  },
+  {
+    "id": "finance-payments-query-1-match",
+    "route": "/finance/payments",
+    "formIndex": 1,
+    "label": "应付搜索",
+    "mode": "match",
+    "expected": "已有单号应命中",
+    "result": "通过",
+    "baseline": [
+      2,
+      2
+    ],
+    "url": "http://localhost:8080/finance/payments?payables_q=QA261112-INV01",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n财务经营\n财务摘要\n经营总览\n收款管理\n付款管理\n付费管理\n核销退税\n杂费管理\n结算核算\n报销管理\n口岸数据\n财务报表\n老板看板\n系统设置\n采购单据\n\n业务模块\n\n付款管理\n44\n供应商发票列表\n发票搜索\n付款状态\n全部状态\n供应商\n输入供应商编号或名称\n采购合同号\n查询\n发票登记\n供应商发票\t状态\t供应商\t采购合同\t发票金额\t已付\t未付\t超付\nUIQA-20261117-04-INV01\t已付清\tQA261112 测试供应商\tPC-HR36RU\tCNY 0.01\tCNY 0.01\tCNY 0.00\t-\nQA261112-INV01\t已付清\tQA261112 测试供应商\tPC-HR36RU\tRMB 100.00\tRMB 120.00\tRMB 0.00\tRMB 20.00\n共 2 条\n1\n50 条/页\n应付账款查询\n应付搜索\n应付状态\n全部状态\n供应商\n输入供应商编号或名称\n采购合同号\n查询\n供应商发票\t供应商\t采购合同\t发票金额\t已付款\t应付余额\t超付\t状态\nQA261112-INV01\tQA261112 测试供应商\tPC-HR36RU\tRMB 100.00\tRMB 120.00\tRMB 0.00\tRMB 20.00\t已付清\n共 1 条\n1\n50 条/页",
+    "forms": [
+      "发票搜索\n付款状态\n全部状态\n供应商\n输入供应商编号或名称\n采购合同号\n查询\n发票登记",
+      "应付搜索\n应付状态\n全部状态\n供应商\n输入供应商编号或名称\n采购合同号\n查询"
+    ],
+    "tables": [
+      {
+        "text": "供应商发票\t状态\t供应商\t采购合同\t发票金额\t已付\t未付\t超付\nUIQA-20261117-04-INV01\t已付清\tQA261112 测试供应商\tPC-HR36RU\tCNY 0.01\tCNY 0.01\tCNY 0.00\t-\nQA261112-INV01\t已付清\tQA261112 测试供应商\tPC-HR36RU\tRMB 100.00\tRMB 120.00\tRMB 0.00\tRMB 20.00",
+        "rows": [
+          "UIQA-20261117-04-INV01\t已付清\tQA261112 测试供应商\tPC-HR36RU\tCNY 0.01\tCNY 0.01\tCNY 0.00\t-",
+          "QA261112-INV01\t已付清\tQA261112 测试供应商\tPC-HR36RU\tRMB 100.00\tRMB 120.00\tRMB 0.00\tRMB 20.00"
+        ]
+      },
+      {
+        "text": "供应商发票\t供应商\t采购合同\t发票金额\t已付款\t应付余额\t超付\t状态\nQA261112-INV01\tQA261112 测试供应商\tPC-HR36RU\tRMB 100.00\tRMB 120.00\tRMB 0.00\tRMB 20.00\t已付清",
+        "rows": [
+          "QA261112-INV01\tQA261112 测试供应商\tPC-HR36RU\tRMB 100.00\tRMB 120.00\tRMB 0.00\tRMB 20.00\t已付清"
+        ]
+      }
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-BpBAGB_6.js"
+    ],
+    "targetTable": 1
+  },
+  {
+    "id": "finance-payments-query-1-empty",
+    "route": "/finance/payments",
+    "formIndex": 1,
+    "label": "应付搜索",
+    "mode": "empty",
+    "expected": "目标表0行且显示无匹配与恢复入口",
+    "result": "通过",
+    "baseline": [
+      2,
+      2
+    ],
+    "url": "http://localhost:8080/finance/payments?payables_q=UIQA-NOMATCH-B03",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n财务经营\n财务摘要\n经营总览\n收款管理\n付款管理\n付费管理\n核销退税\n杂费管理\n结算核算\n报销管理\n口岸数据\n财务报表\n老板看板\n系统设置\n采购单据\n\n业务模块\n\n付款管理\n44\n供应商发票列表\n发票搜索\n付款状态\n全部状态\n供应商\n输入供应商编号或名称\n采购合同号\n查询\n发票登记\n供应商发票\t状态\t供应商\t采购合同\t发票金额\t已付\t未付\t超付\nUIQA-20261117-04-INV01\t已付清\tQA261112 测试供应商\tPC-HR36RU\tCNY 0.01\tCNY 0.01\tCNY 0.00\t-\nQA261112-INV01\t已付清\tQA261112 测试供应商\tPC-HR36RU\tRMB 100.00\tRMB 120.00\tRMB 0.00\tRMB 20.00\n共 2 条\n1\n50 条/页\n应付账款查询\n应付搜索\n应付状态\n全部状态\n供应商\n输入供应商编号或名称\n采购合同号\n查询\n供应商发票\t供应商\t采购合同\t发票金额\t已付款\t应付余额\t超付\t状态\n\n\n没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选",
+    "forms": [
+      "发票搜索\n付款状态\n全部状态\n供应商\n输入供应商编号或名称\n采购合同号\n查询\n发票登记",
+      "应付搜索\n应付状态\n全部状态\n供应商\n输入供应商编号或名称\n采购合同号\n查询"
+    ],
+    "tables": [
+      {
+        "text": "供应商发票\t状态\t供应商\t采购合同\t发票金额\t已付\t未付\t超付\nUIQA-20261117-04-INV01\t已付清\tQA261112 测试供应商\tPC-HR36RU\tCNY 0.01\tCNY 0.01\tCNY 0.00\t-\nQA261112-INV01\t已付清\tQA261112 测试供应商\tPC-HR36RU\tRMB 100.00\tRMB 120.00\tRMB 0.00\tRMB 20.00",
+        "rows": [
+          "UIQA-20261117-04-INV01\t已付清\tQA261112 测试供应商\tPC-HR36RU\tCNY 0.01\tCNY 0.01\tCNY 0.00\t-",
+          "QA261112-INV01\t已付清\tQA261112 测试供应商\tPC-HR36RU\tRMB 100.00\tRMB 120.00\tRMB 0.00\tRMB 20.00"
+        ]
+      },
+      {
+        "text": "供应商发票\t供应商\t采购合同\t发票金额\t已付款\t应付余额\t超付\t状态\n\n\n没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选",
+        "rows": []
+      }
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-BpBAGB_6.js"
+    ],
+    "targetTable": 1
+  },
+  {
+    "id": "finance-payments-query-1-restore",
+    "route": "/finance/payments",
+    "formIndex": 1,
+    "label": "应付搜索",
+    "mode": "restore",
+    "expected": "目标表恢复原结果",
+    "result": "通过",
+    "baseline": [
+      2,
+      2
+    ],
+    "url": "http://localhost:8080/finance/payments",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n财务经营\n财务摘要\n经营总览\n收款管理\n付款管理\n付费管理\n核销退税\n杂费管理\n结算核算\n报销管理\n口岸数据\n财务报表\n老板看板\n系统设置\n采购单据\n\n业务模块\n\n付款管理\n44\n供应商发票列表\n发票搜索\n付款状态\n全部状态\n供应商\n输入供应商编号或名称\n采购合同号\n查询\n发票登记\n供应商发票\t状态\t供应商\t采购合同\t发票金额\t已付\t未付\t超付\nUIQA-20261117-04-INV01\t已付清\tQA261112 测试供应商\tPC-HR36RU\tCNY 0.01\tCNY 0.01\tCNY 0.00\t-\nQA261112-INV01\t已付清\tQA261112 测试供应商\tPC-HR36RU\tRMB 100.00\tRMB 120.00\tRMB 0.00\tRMB 20.00\n共 2 条\n1\n50 条/页\n应付账款查询\n应付搜索\n应付状态\n全部状态\n供应商\n输入供应商编号或名称\n采购合同号\n查询\n供应商发票\t供应商\t采购合同\t发票金额\t已付款\t应付余额\t超付\t状态\nQA261112-INV01\tQA261112 测试供应商\tPC-HR36RU\tRMB 100.00\tRMB 120.00\tRMB 0.00\tRMB 20.00\t已付清\nUIQA-20261117-04-INV01\tQA261112 测试供应商\tPC-HR36RU\tCNY 0.01\tCNY 0.01\tCNY 0.00\t-\t已付清\n共 2 条\n1\n50 条/页",
+    "forms": [
+      "发票搜索\n付款状态\n全部状态\n供应商\n输入供应商编号或名称\n采购合同号\n查询\n发票登记",
+      "应付搜索\n应付状态\n全部状态\n供应商\n输入供应商编号或名称\n采购合同号\n查询"
+    ],
+    "tables": [
+      {
+        "text": "供应商发票\t状态\t供应商\t采购合同\t发票金额\t已付\t未付\t超付\nUIQA-20261117-04-INV01\t已付清\tQA261112 测试供应商\tPC-HR36RU\tCNY 0.01\tCNY 0.01\tCNY 0.00\t-\nQA261112-INV01\t已付清\tQA261112 测试供应商\tPC-HR36RU\tRMB 100.00\tRMB 120.00\tRMB 0.00\tRMB 20.00",
+        "rows": [
+          "UIQA-20261117-04-INV01\t已付清\tQA261112 测试供应商\tPC-HR36RU\tCNY 0.01\tCNY 0.01\tCNY 0.00\t-",
+          "QA261112-INV01\t已付清\tQA261112 测试供应商\tPC-HR36RU\tRMB 100.00\tRMB 120.00\tRMB 0.00\tRMB 20.00"
+        ]
+      },
+      {
+        "text": "供应商发票\t供应商\t采购合同\t发票金额\t已付款\t应付余额\t超付\t状态\nQA261112-INV01\tQA261112 测试供应商\tPC-HR36RU\tRMB 100.00\tRMB 120.00\tRMB 0.00\tRMB 20.00\t已付清\nUIQA-20261117-04-INV01\tQA261112 测试供应商\tPC-HR36RU\tCNY 0.01\tCNY 0.01\tCNY 0.00\t-\t已付清",
+        "rows": [
+          "QA261112-INV01\tQA261112 测试供应商\tPC-HR36RU\tRMB 100.00\tRMB 120.00\tRMB 0.00\tRMB 20.00\t已付清",
+          "UIQA-20261117-04-INV01\tQA261112 测试供应商\tPC-HR36RU\tCNY 0.01\tCNY 0.01\tCNY 0.00\t-\t已付清"
+        ]
+      }
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-BpBAGB_6.js"
+    ],
+    "targetTable": 1
+  },
+  {
+    "id": "finance-fees-query-0-match",
+    "route": "/finance/fees",
+    "formIndex": 0,
+    "label": "费用发票搜索",
+    "mode": "match",
+    "expected": "已有单号应命中",
+    "result": "通过",
+    "baseline": [
+      1,
+      1
+    ],
+    "url": "http://localhost:8080/finance/fees?fee_invoices_q=QA261112-FEE01",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n财务经营\n财务摘要\n经营总览\n收款管理\n付款管理\n付费管理\n核销退税\n杂费管理\n结算核算\n报销管理\n口岸数据\n财务报表\n老板看板\n系统设置\n采购单据\n\n业务模块\n\n付费管理\n44\n合作伙伴费用发票\n费用发票搜索\n发票状态\n全部状态\n费用类型\n全部类型\n合作伙伴标识\n出运单号\n查询\n发票登记\n费用发票\t状态\t合作伙伴\t出运单\t费用类型\t发票金额\t未付\nQA261112-FEE01\t已付清\tQA261112 测试货代\tSP-DAEPEG\t货代费\tUSD 20.00\tUSD 0.00\n共 1 条\n1\n50 条/页\n应付费用查询\n应付费用搜索\n应付状态\n全部状态\n费用类型\n全部类型\n合作伙伴标识\n出运单号\n查询\n费用发票\t合作伙伴\t出运单\t费用类型\t发票金额\t已付费\t应付余额\t状态\nQA261112-FEE01\tQA261112 测试货代\tSP-DAEPEG\t货代费\tUSD 20.00\tUSD 20.00\tUSD 0.00\t已付清\n共 1 条\n1\n50 条/页",
+    "forms": [
+      "费用发票搜索\n发票状态\n全部状态\n费用类型\n全部类型\n合作伙伴标识\n出运单号\n查询\n发票登记",
+      "应付费用搜索\n应付状态\n全部状态\n费用类型\n全部类型\n合作伙伴标识\n出运单号\n查询"
+    ],
+    "tables": [
+      {
+        "text": "费用发票\t状态\t合作伙伴\t出运单\t费用类型\t发票金额\t未付\nQA261112-FEE01\t已付清\tQA261112 测试货代\tSP-DAEPEG\t货代费\tUSD 20.00\tUSD 0.00",
+        "rows": [
+          "QA261112-FEE01\t已付清\tQA261112 测试货代\tSP-DAEPEG\t货代费\tUSD 20.00\tUSD 0.00"
+        ]
+      },
+      {
+        "text": "费用发票\t合作伙伴\t出运单\t费用类型\t发票金额\t已付费\t应付余额\t状态\nQA261112-FEE01\tQA261112 测试货代\tSP-DAEPEG\t货代费\tUSD 20.00\tUSD 20.00\tUSD 0.00\t已付清",
+        "rows": [
+          "QA261112-FEE01\tQA261112 测试货代\tSP-DAEPEG\t货代费\tUSD 20.00\tUSD 20.00\tUSD 0.00\t已付清"
+        ]
+      }
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-BpBAGB_6.js"
+    ],
+    "targetTable": 0
+  },
+  {
+    "id": "finance-fees-query-0-empty",
+    "route": "/finance/fees",
+    "formIndex": 0,
+    "label": "费用发票搜索",
+    "mode": "empty",
+    "expected": "目标表0行且显示无匹配与恢复入口",
+    "result": "通过",
+    "baseline": [
+      1,
+      1
+    ],
+    "url": "http://localhost:8080/finance/fees?fee_invoices_q=UIQA-NOMATCH-B03",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n财务经营\n财务摘要\n经营总览\n收款管理\n付款管理\n付费管理\n核销退税\n杂费管理\n结算核算\n报销管理\n口岸数据\n财务报表\n老板看板\n系统设置\n采购单据\n\n业务模块\n\n付费管理\n44\n合作伙伴费用发票\n费用发票搜索\n发票状态\n全部状态\n费用类型\n全部类型\n合作伙伴标识\n出运单号\n查询\n发票登记\n费用发票\t状态\t合作伙伴\t出运单\t费用类型\t发票金额\t未付\n\n\n没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选\n应付费用查询\n应付费用搜索\n应付状态\n全部状态\n费用类型\n全部类型\n合作伙伴标识\n出运单号\n查询\n费用发票\t合作伙伴\t出运单\t费用类型\t发票金额\t已付费\t应付余额\t状态\nQA261112-FEE01\tQA261112 测试货代\tSP-DAEPEG\t货代费\tUSD 20.00\tUSD 20.00\tUSD 0.00\t已付清\n共 1 条\n1\n50 条/页",
+    "forms": [
+      "费用发票搜索\n发票状态\n全部状态\n费用类型\n全部类型\n合作伙伴标识\n出运单号\n查询\n发票登记",
+      "应付费用搜索\n应付状态\n全部状态\n费用类型\n全部类型\n合作伙伴标识\n出运单号\n查询"
+    ],
+    "tables": [
+      {
+        "text": "费用发票\t状态\t合作伙伴\t出运单\t费用类型\t发票金额\t未付\n\n\n没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选",
+        "rows": []
+      },
+      {
+        "text": "费用发票\t合作伙伴\t出运单\t费用类型\t发票金额\t已付费\t应付余额\t状态\nQA261112-FEE01\tQA261112 测试货代\tSP-DAEPEG\t货代费\tUSD 20.00\tUSD 20.00\tUSD 0.00\t已付清",
+        "rows": [
+          "QA261112-FEE01\tQA261112 测试货代\tSP-DAEPEG\t货代费\tUSD 20.00\tUSD 20.00\tUSD 0.00\t已付清"
+        ]
+      }
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-BpBAGB_6.js"
+    ],
+    "targetTable": 0
+  },
+  {
+    "id": "finance-fees-query-0-restore",
+    "route": "/finance/fees",
+    "formIndex": 0,
+    "label": "费用发票搜索",
+    "mode": "restore",
+    "expected": "目标表恢复原结果",
+    "result": "通过",
+    "baseline": [
+      1,
+      1
+    ],
+    "url": "http://localhost:8080/finance/fees",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n财务经营\n财务摘要\n经营总览\n收款管理\n付款管理\n付费管理\n核销退税\n杂费管理\n结算核算\n报销管理\n口岸数据\n财务报表\n老板看板\n系统设置\n采购单据\n\n业务模块\n\n付费管理\n44\n合作伙伴费用发票\n费用发票搜索\n发票状态\n全部状态\n费用类型\n全部类型\n合作伙伴标识\n出运单号\n查询\n发票登记\n费用发票\t状态\t合作伙伴\t出运单\t费用类型\t发票金额\t未付\nQA261112-FEE01\t已付清\tQA261112 测试货代\tSP-DAEPEG\t货代费\tUSD 20.00\tUSD 0.00\n共 1 条\n1\n50 条/页\n应付费用查询\n应付费用搜索\n应付状态\n全部状态\n费用类型\n全部类型\n合作伙伴标识\n出运单号\n查询\n费用发票\t合作伙伴\t出运单\t费用类型\t发票金额\t已付费\t应付余额\t状态\nQA261112-FEE01\tQA261112 测试货代\tSP-DAEPEG\t货代费\tUSD 20.00\tUSD 20.00\tUSD 0.00\t已付清\n共 1 条\n1\n50 条/页",
+    "forms": [
+      "费用发票搜索\n发票状态\n全部状态\n费用类型\n全部类型\n合作伙伴标识\n出运单号\n查询\n发票登记",
+      "应付费用搜索\n应付状态\n全部状态\n费用类型\n全部类型\n合作伙伴标识\n出运单号\n查询"
+    ],
+    "tables": [
+      {
+        "text": "费用发票\t状态\t合作伙伴\t出运单\t费用类型\t发票金额\t未付\nQA261112-FEE01\t已付清\tQA261112 测试货代\tSP-DAEPEG\t货代费\tUSD 20.00\tUSD 0.00",
+        "rows": [
+          "QA261112-FEE01\t已付清\tQA261112 测试货代\tSP-DAEPEG\t货代费\tUSD 20.00\tUSD 0.00"
+        ]
+      },
+      {
+        "text": "费用发票\t合作伙伴\t出运单\t费用类型\t发票金额\t已付费\t应付余额\t状态\nQA261112-FEE01\tQA261112 测试货代\tSP-DAEPEG\t货代费\tUSD 20.00\tUSD 20.00\tUSD 0.00\t已付清",
+        "rows": [
+          "QA261112-FEE01\tQA261112 测试货代\tSP-DAEPEG\t货代费\tUSD 20.00\tUSD 20.00\tUSD 0.00\t已付清"
+        ]
+      }
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-BpBAGB_6.js"
+    ],
+    "targetTable": 0
+  },
+  {
+    "id": "finance-fees-query-1-match",
+    "route": "/finance/fees",
+    "formIndex": 1,
+    "label": "应付费用搜索",
+    "mode": "match",
+    "expected": "已有单号应命中",
+    "result": "通过",
+    "baseline": [
+      1,
+      1
+    ],
+    "url": "http://localhost:8080/finance/fees?fee_payables_q=QA261112-FEE01",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n财务经营\n财务摘要\n经营总览\n收款管理\n付款管理\n付费管理\n核销退税\n杂费管理\n结算核算\n报销管理\n口岸数据\n财务报表\n老板看板\n系统设置\n采购单据\n\n业务模块\n\n付费管理\n44\n合作伙伴费用发票\n费用发票搜索\n发票状态\n全部状态\n费用类型\n全部类型\n合作伙伴标识\n出运单号\n查询\n发票登记\n费用发票\t状态\t合作伙伴\t出运单\t费用类型\t发票金额\t未付\nQA261112-FEE01\t已付清\tQA261112 测试货代\tSP-DAEPEG\t货代费\tUSD 20.00\tUSD 0.00\n共 1 条\n1\n50 条/页\n应付费用查询\n应付费用搜索\n应付状态\n全部状态\n费用类型\n全部类型\n合作伙伴标识\n出运单号\n查询\n费用发票\t合作伙伴\t出运单\t费用类型\t发票金额\t已付费\t应付余额\t状态\nQA261112-FEE01\tQA261112 测试货代\tSP-DAEPEG\t货代费\tUSD 20.00\tUSD 20.00\tUSD 0.00\t已付清\n共 1 条\n1\n50 条/页",
+    "forms": [
+      "费用发票搜索\n发票状态\n全部状态\n费用类型\n全部类型\n合作伙伴标识\n出运单号\n查询\n发票登记",
+      "应付费用搜索\n应付状态\n全部状态\n费用类型\n全部类型\n合作伙伴标识\n出运单号\n查询"
+    ],
+    "tables": [
+      {
+        "text": "费用发票\t状态\t合作伙伴\t出运单\t费用类型\t发票金额\t未付\nQA261112-FEE01\t已付清\tQA261112 测试货代\tSP-DAEPEG\t货代费\tUSD 20.00\tUSD 0.00",
+        "rows": [
+          "QA261112-FEE01\t已付清\tQA261112 测试货代\tSP-DAEPEG\t货代费\tUSD 20.00\tUSD 0.00"
+        ]
+      },
+      {
+        "text": "费用发票\t合作伙伴\t出运单\t费用类型\t发票金额\t已付费\t应付余额\t状态\nQA261112-FEE01\tQA261112 测试货代\tSP-DAEPEG\t货代费\tUSD 20.00\tUSD 20.00\tUSD 0.00\t已付清",
+        "rows": [
+          "QA261112-FEE01\tQA261112 测试货代\tSP-DAEPEG\t货代费\tUSD 20.00\tUSD 20.00\tUSD 0.00\t已付清"
+        ]
+      }
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-BpBAGB_6.js"
+    ],
+    "targetTable": 1
+  },
+  {
+    "id": "finance-fees-query-1-empty",
+    "route": "/finance/fees",
+    "formIndex": 1,
+    "label": "应付费用搜索",
+    "mode": "empty",
+    "expected": "目标表0行且显示无匹配与恢复入口",
+    "result": "通过",
+    "baseline": [
+      1,
+      1
+    ],
+    "url": "http://localhost:8080/finance/fees?fee_payables_q=UIQA-NOMATCH-B03",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n财务经营\n财务摘要\n经营总览\n收款管理\n付款管理\n付费管理\n核销退税\n杂费管理\n结算核算\n报销管理\n口岸数据\n财务报表\n老板看板\n系统设置\n采购单据\n\n业务模块\n\n付费管理\n44\n合作伙伴费用发票\n费用发票搜索\n发票状态\n全部状态\n费用类型\n全部类型\n合作伙伴标识\n出运单号\n查询\n发票登记\n费用发票\t状态\t合作伙伴\t出运单\t费用类型\t发票金额\t未付\nQA261112-FEE01\t已付清\tQA261112 测试货代\tSP-DAEPEG\t货代费\tUSD 20.00\tUSD 0.00\n共 1 条\n1\n50 条/页\n应付费用查询\n应付费用搜索\n应付状态\n全部状态\n费用类型\n全部类型\n合作伙伴标识\n出运单号\n查询\n费用发票\t合作伙伴\t出运单\t费用类型\t发票金额\t已付费\t应付余额\t状态\n\n\n没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选",
+    "forms": [
+      "费用发票搜索\n发票状态\n全部状态\n费用类型\n全部类型\n合作伙伴标识\n出运单号\n查询\n发票登记",
+      "应付费用搜索\n应付状态\n全部状态\n费用类型\n全部类型\n合作伙伴标识\n出运单号\n查询"
+    ],
+    "tables": [
+      {
+        "text": "费用发票\t状态\t合作伙伴\t出运单\t费用类型\t发票金额\t未付\nQA261112-FEE01\t已付清\tQA261112 测试货代\tSP-DAEPEG\t货代费\tUSD 20.00\tUSD 0.00",
+        "rows": [
+          "QA261112-FEE01\t已付清\tQA261112 测试货代\tSP-DAEPEG\t货代费\tUSD 20.00\tUSD 0.00"
+        ]
+      },
+      {
+        "text": "费用发票\t合作伙伴\t出运单\t费用类型\t发票金额\t已付费\t应付余额\t状态\n\n\n没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选",
+        "rows": []
+      }
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-BpBAGB_6.js"
+    ],
+    "targetTable": 1
+  },
+  {
+    "id": "finance-fees-query-1-restore",
+    "route": "/finance/fees",
+    "formIndex": 1,
+    "label": "应付费用搜索",
+    "mode": "restore",
+    "expected": "目标表恢复原结果",
+    "result": "通过",
+    "baseline": [
+      1,
+      1
+    ],
+    "url": "http://localhost:8080/finance/fees",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n财务经营\n财务摘要\n经营总览\n收款管理\n付款管理\n付费管理\n核销退税\n杂费管理\n结算核算\n报销管理\n口岸数据\n财务报表\n老板看板\n系统设置\n采购单据\n\n业务模块\n\n付费管理\n44\n合作伙伴费用发票\n费用发票搜索\n发票状态\n全部状态\n费用类型\n全部类型\n合作伙伴标识\n出运单号\n查询\n发票登记\n费用发票\t状态\t合作伙伴\t出运单\t费用类型\t发票金额\t未付\nQA261112-FEE01\t已付清\tQA261112 测试货代\tSP-DAEPEG\t货代费\tUSD 20.00\tUSD 0.00\n共 1 条\n1\n50 条/页\n应付费用查询\n应付费用搜索\n应付状态\n全部状态\n费用类型\n全部类型\n合作伙伴标识\n出运单号\n查询\n费用发票\t合作伙伴\t出运单\t费用类型\t发票金额\t已付费\t应付余额\t状态\nQA261112-FEE01\tQA261112 测试货代\tSP-DAEPEG\t货代费\tUSD 20.00\tUSD 20.00\tUSD 0.00\t已付清\n共 1 条\n1\n50 条/页",
+    "forms": [
+      "费用发票搜索\n发票状态\n全部状态\n费用类型\n全部类型\n合作伙伴标识\n出运单号\n查询\n发票登记",
+      "应付费用搜索\n应付状态\n全部状态\n费用类型\n全部类型\n合作伙伴标识\n出运单号\n查询"
+    ],
+    "tables": [
+      {
+        "text": "费用发票\t状态\t合作伙伴\t出运单\t费用类型\t发票金额\t未付\nQA261112-FEE01\t已付清\tQA261112 测试货代\tSP-DAEPEG\t货代费\tUSD 20.00\tUSD 0.00",
+        "rows": [
+          "QA261112-FEE01\t已付清\tQA261112 测试货代\tSP-DAEPEG\t货代费\tUSD 20.00\tUSD 0.00"
+        ]
+      },
+      {
+        "text": "费用发票\t合作伙伴\t出运单\t费用类型\t发票金额\t已付费\t应付余额\t状态\nQA261112-FEE01\tQA261112 测试货代\tSP-DAEPEG\t货代费\tUSD 20.00\tUSD 20.00\tUSD 0.00\t已付清",
+        "rows": [
+          "QA261112-FEE01\tQA261112 测试货代\tSP-DAEPEG\t货代费\tUSD 20.00\tUSD 20.00\tUSD 0.00\t已付清"
+        ]
+      }
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-BpBAGB_6.js"
+    ],
+    "targetTable": 1
+  },
+  {
+    "id": "finance-tax-query-0-match",
+    "route": "/finance/tax",
+    "formIndex": 0,
+    "label": "核销单搜索",
+    "mode": "match",
+    "expected": "已有单号应命中",
+    "result": "通过",
+    "baseline": [
+      1,
+      1
+    ],
+    "url": "http://localhost:8080/finance/tax?documents_q=VD-DZAUMQ",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n财务经营\n财务摘要\n经营总览\n收款管理\n付款管理\n付费管理\n核销退税\n杂费管理\n结算核算\n报销管理\n口岸数据\n财务报表\n老板看板\n系统设置\n采购单据\n\n业务模块\n\n核销退税\n44\n核销单列表\n核销单搜索\n进度状态\n全部状态\n提醒状态\n全部提醒\n业务员标识\n出运单号\n查询\n领用核销单\n核销单\t状态\t提醒\t出运单\t有效期\t可退税\t已退税\nVD-DZAUMQ\t已退税\t已完成\tSP-DAEPEG\t2026-12-12\tUSD 10.00\tUSD 10.00\n共 1 条\n1\n50 条/页\n核销单使用情况查询\n使用情况搜索\n进度状态\n全部状态\n提醒状态\n全部提醒\n出运单号\n查询\n核销单\t出运单\t业务员\t状态\t提醒\t可退税\t已退税\t回单号\t核销编号\nVD-DZAUMQ\tSP-DAEPEG\t-\t已退税\t已完成\tUSD 10.00\tUSD 10.00\tQA261112-CR01\tVERIFY-WY9VXB",
+    "forms": [
+      "核销单搜索\n进度状态\n全部状态\n提醒状态\n全部提醒\n业务员标识\n出运单号\n查询\n领用核销单",
+      "使用情况搜索\n进度状态\n全部状态\n提醒状态\n全部提醒\n出运单号\n查询"
+    ],
+    "tables": [
+      {
+        "text": "核销单\t状态\t提醒\t出运单\t有效期\t可退税\t已退税\nVD-DZAUMQ\t已退税\t已完成\tSP-DAEPEG\t2026-12-12\tUSD 10.00\tUSD 10.00",
+        "rows": [
+          "VD-DZAUMQ\t已退税\t已完成\tSP-DAEPEG\t2026-12-12\tUSD 10.00\tUSD 10.00"
+        ]
+      },
+      {
+        "text": "核销单\t出运单\t业务员\t状态\t提醒\t可退税\t已退税\t回单号\t核销编号\nVD-DZAUMQ\tSP-DAEPEG\t-\t已退税\t已完成\tUSD 10.00\tUSD 10.00\tQA261112-CR01\tVERIFY-WY9VXB",
+        "rows": [
+          "VD-DZAUMQ\tSP-DAEPEG\t-\t已退税\t已完成\tUSD 10.00\tUSD 10.00\tQA261112-CR01\tVERIFY-WY9VXB"
+        ]
+      }
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-BpBAGB_6.js"
+    ],
+    "targetTable": 0
+  },
+  {
+    "id": "finance-tax-query-0-empty",
+    "route": "/finance/tax",
+    "formIndex": 0,
+    "label": "核销单搜索",
+    "mode": "empty",
+    "expected": "目标表0行且显示无匹配与恢复入口",
+    "result": "通过",
+    "baseline": [
+      1,
+      1
+    ],
+    "url": "http://localhost:8080/finance/tax?documents_q=UIQA-NOMATCH-B03",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n财务经营\n财务摘要\n经营总览\n收款管理\n付款管理\n付费管理\n核销退税\n杂费管理\n结算核算\n报销管理\n口岸数据\n财务报表\n老板看板\n系统设置\n采购单据\n\n业务模块\n\n核销退税\n44\n核销单列表\n核销单搜索\n进度状态\n全部状态\n提醒状态\n全部提醒\n业务员标识\n出运单号\n查询\n领用核销单\n核销单\t状态\t提醒\t出运单\t有效期\t可退税\t已退税\n\n\n没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选\n核销单使用情况查询\n使用情况搜索\n进度状态\n全部状态\n提醒状态\n全部提醒\n出运单号\n查询\n核销单\t出运单\t业务员\t状态\t提醒\t可退税\t已退税\t回单号\t核销编号\nVD-DZAUMQ\tSP-DAEPEG\t-\t已退税\t已完成\tUSD 10.00\tUSD 10.00\tQA261112-CR01\tVERIFY-WY9VXB",
+    "forms": [
+      "核销单搜索\n进度状态\n全部状态\n提醒状态\n全部提醒\n业务员标识\n出运单号\n查询\n领用核销单",
+      "使用情况搜索\n进度状态\n全部状态\n提醒状态\n全部提醒\n出运单号\n查询"
+    ],
+    "tables": [
+      {
+        "text": "核销单\t状态\t提醒\t出运单\t有效期\t可退税\t已退税\n\n\n没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选",
+        "rows": []
+      },
+      {
+        "text": "核销单\t出运单\t业务员\t状态\t提醒\t可退税\t已退税\t回单号\t核销编号\nVD-DZAUMQ\tSP-DAEPEG\t-\t已退税\t已完成\tUSD 10.00\tUSD 10.00\tQA261112-CR01\tVERIFY-WY9VXB",
+        "rows": [
+          "VD-DZAUMQ\tSP-DAEPEG\t-\t已退税\t已完成\tUSD 10.00\tUSD 10.00\tQA261112-CR01\tVERIFY-WY9VXB"
+        ]
+      }
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-BpBAGB_6.js"
+    ],
+    "targetTable": 0
+  },
+  {
+    "id": "finance-tax-query-0-restore",
+    "route": "/finance/tax",
+    "formIndex": 0,
+    "label": "核销单搜索",
+    "mode": "restore",
+    "expected": "目标表恢复原结果",
+    "result": "通过",
+    "baseline": [
+      1,
+      1
+    ],
+    "url": "http://localhost:8080/finance/tax",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n财务经营\n财务摘要\n经营总览\n收款管理\n付款管理\n付费管理\n核销退税\n杂费管理\n结算核算\n报销管理\n口岸数据\n财务报表\n老板看板\n系统设置\n采购单据\n\n业务模块\n\n核销退税\n44\n核销单列表\n核销单搜索\n进度状态\n全部状态\n提醒状态\n全部提醒\n业务员标识\n出运单号\n查询\n领用核销单\n核销单\t状态\t提醒\t出运单\t有效期\t可退税\t已退税\nVD-DZAUMQ\t已退税\t已完成\tSP-DAEPEG\t2026-12-12\tUSD 10.00\tUSD 10.00\n共 1 条\n1\n50 条/页\n核销单使用情况查询\n使用情况搜索\n进度状态\n全部状态\n提醒状态\n全部提醒\n出运单号\n查询\n核销单\t出运单\t业务员\t状态\t提醒\t可退税\t已退税\t回单号\t核销编号\nVD-DZAUMQ\tSP-DAEPEG\t-\t已退税\t已完成\tUSD 10.00\tUSD 10.00\tQA261112-CR01\tVERIFY-WY9VXB",
+    "forms": [
+      "核销单搜索\n进度状态\n全部状态\n提醒状态\n全部提醒\n业务员标识\n出运单号\n查询\n领用核销单",
+      "使用情况搜索\n进度状态\n全部状态\n提醒状态\n全部提醒\n出运单号\n查询"
+    ],
+    "tables": [
+      {
+        "text": "核销单\t状态\t提醒\t出运单\t有效期\t可退税\t已退税\nVD-DZAUMQ\t已退税\t已完成\tSP-DAEPEG\t2026-12-12\tUSD 10.00\tUSD 10.00",
+        "rows": [
+          "VD-DZAUMQ\t已退税\t已完成\tSP-DAEPEG\t2026-12-12\tUSD 10.00\tUSD 10.00"
+        ]
+      },
+      {
+        "text": "核销单\t出运单\t业务员\t状态\t提醒\t可退税\t已退税\t回单号\t核销编号\nVD-DZAUMQ\tSP-DAEPEG\t-\t已退税\t已完成\tUSD 10.00\tUSD 10.00\tQA261112-CR01\tVERIFY-WY9VXB",
+        "rows": [
+          "VD-DZAUMQ\tSP-DAEPEG\t-\t已退税\t已完成\tUSD 10.00\tUSD 10.00\tQA261112-CR01\tVERIFY-WY9VXB"
+        ]
+      }
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-BpBAGB_6.js"
+    ],
+    "targetTable": 0
+  },
+  {
+    "id": "finance-tax-query-1-match",
+    "route": "/finance/tax",
+    "formIndex": 1,
+    "label": "使用情况搜索",
+    "mode": "match",
+    "expected": "已有单号应命中",
+    "result": "通过",
+    "baseline": [
+      1,
+      1
+    ],
+    "url": "http://localhost:8080/finance/tax?usage_q=VD-DZAUMQ",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n财务经营\n财务摘要\n经营总览\n收款管理\n付款管理\n付费管理\n核销退税\n杂费管理\n结算核算\n报销管理\n口岸数据\n财务报表\n老板看板\n系统设置\n采购单据\n\n业务模块\n\n核销退税\n44\n核销单列表\n核销单搜索\n进度状态\n全部状态\n提醒状态\n全部提醒\n业务员标识\n出运单号\n查询\n领用核销单\n核销单\t状态\t提醒\t出运单\t有效期\t可退税\t已退税\nVD-DZAUMQ\t已退税\t已完成\tSP-DAEPEG\t2026-12-12\tUSD 10.00\tUSD 10.00\n共 1 条\n1\n50 条/页\n核销单使用情况查询\n使用情况搜索\n进度状态\n全部状态\n提醒状态\n全部提醒\n出运单号\n查询\n核销单\t出运单\t业务员\t状态\t提醒\t可退税\t已退税\t回单号\t核销编号\nVD-DZAUMQ\tSP-DAEPEG\t-\t已退税\t已完成\tUSD 10.00\tUSD 10.00\tQA261112-CR01\tVERIFY-WY9VXB",
+    "forms": [
+      "核销单搜索\n进度状态\n全部状态\n提醒状态\n全部提醒\n业务员标识\n出运单号\n查询\n领用核销单",
+      "使用情况搜索\n进度状态\n全部状态\n提醒状态\n全部提醒\n出运单号\n查询"
+    ],
+    "tables": [
+      {
+        "text": "核销单\t状态\t提醒\t出运单\t有效期\t可退税\t已退税\nVD-DZAUMQ\t已退税\t已完成\tSP-DAEPEG\t2026-12-12\tUSD 10.00\tUSD 10.00",
+        "rows": [
+          "VD-DZAUMQ\t已退税\t已完成\tSP-DAEPEG\t2026-12-12\tUSD 10.00\tUSD 10.00"
+        ]
+      },
+      {
+        "text": "核销单\t出运单\t业务员\t状态\t提醒\t可退税\t已退税\t回单号\t核销编号\nVD-DZAUMQ\tSP-DAEPEG\t-\t已退税\t已完成\tUSD 10.00\tUSD 10.00\tQA261112-CR01\tVERIFY-WY9VXB",
+        "rows": [
+          "VD-DZAUMQ\tSP-DAEPEG\t-\t已退税\t已完成\tUSD 10.00\tUSD 10.00\tQA261112-CR01\tVERIFY-WY9VXB"
+        ]
+      }
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-BpBAGB_6.js"
+    ],
+    "targetTable": 1
+  },
+  {
+    "id": "finance-tax-query-1-empty",
+    "route": "/finance/tax",
+    "formIndex": 1,
+    "label": "使用情况搜索",
+    "mode": "empty",
+    "expected": "目标表0行且显示无匹配与恢复入口",
+    "result": "通过",
+    "baseline": [
+      1,
+      1
+    ],
+    "url": "http://localhost:8080/finance/tax?usage_q=UIQA-NOMATCH-B03",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n财务经营\n财务摘要\n经营总览\n收款管理\n付款管理\n付费管理\n核销退税\n杂费管理\n结算核算\n报销管理\n口岸数据\n财务报表\n老板看板\n系统设置\n采购单据\n\n业务模块\n\n核销退税\n44\n核销单列表\n核销单搜索\n进度状态\n全部状态\n提醒状态\n全部提醒\n业务员标识\n出运单号\n查询\n领用核销单\n核销单\t状态\t提醒\t出运单\t有效期\t可退税\t已退税\nVD-DZAUMQ\t已退税\t已完成\tSP-DAEPEG\t2026-12-12\tUSD 10.00\tUSD 10.00\n共 1 条\n1\n50 条/页\n核销单使用情况查询\n使用情况搜索\n进度状态\n全部状态\n提醒状态\n全部提醒\n出运单号\n查询\n核销单\t出运单\t业务员\t状态\t提醒\t可退税\t已退税\t回单号\t核销编号\n\n\n没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选",
+    "forms": [
+      "核销单搜索\n进度状态\n全部状态\n提醒状态\n全部提醒\n业务员标识\n出运单号\n查询\n领用核销单",
+      "使用情况搜索\n进度状态\n全部状态\n提醒状态\n全部提醒\n出运单号\n查询"
+    ],
+    "tables": [
+      {
+        "text": "核销单\t状态\t提醒\t出运单\t有效期\t可退税\t已退税\nVD-DZAUMQ\t已退税\t已完成\tSP-DAEPEG\t2026-12-12\tUSD 10.00\tUSD 10.00",
+        "rows": [
+          "VD-DZAUMQ\t已退税\t已完成\tSP-DAEPEG\t2026-12-12\tUSD 10.00\tUSD 10.00"
+        ]
+      },
+      {
+        "text": "核销单\t出运单\t业务员\t状态\t提醒\t可退税\t已退税\t回单号\t核销编号\n\n\n没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选",
+        "rows": []
+      }
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-BpBAGB_6.js"
+    ],
+    "targetTable": 1
+  },
+  {
+    "id": "finance-tax-query-1-restore",
+    "route": "/finance/tax",
+    "formIndex": 1,
+    "label": "使用情况搜索",
+    "mode": "restore",
+    "expected": "目标表恢复原结果",
+    "result": "通过",
+    "baseline": [
+      1,
+      1
+    ],
+    "url": "http://localhost:8080/finance/tax",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n财务经营\n财务摘要\n经营总览\n收款管理\n付款管理\n付费管理\n核销退税\n杂费管理\n结算核算\n报销管理\n口岸数据\n财务报表\n老板看板\n系统设置\n采购单据\n\n业务模块\n\n核销退税\n44\n核销单列表\n核销单搜索\n进度状态\n全部状态\n提醒状态\n全部提醒\n业务员标识\n出运单号\n查询\n领用核销单\n核销单\t状态\t提醒\t出运单\t有效期\t可退税\t已退税\nVD-DZAUMQ\t已退税\t已完成\tSP-DAEPEG\t2026-12-12\tUSD 10.00\tUSD 10.00\n共 1 条\n1\n50 条/页\n核销单使用情况查询\n使用情况搜索\n进度状态\n全部状态\n提醒状态\n全部提醒\n出运单号\n查询\n核销单\t出运单\t业务员\t状态\t提醒\t可退税\t已退税\t回单号\t核销编号\nVD-DZAUMQ\tSP-DAEPEG\t-\t已退税\t已完成\tUSD 10.00\tUSD 10.00\tQA261112-CR01\tVERIFY-WY9VXB",
+    "forms": [
+      "核销单搜索\n进度状态\n全部状态\n提醒状态\n全部提醒\n业务员标识\n出运单号\n查询\n领用核销单",
+      "使用情况搜索\n进度状态\n全部状态\n提醒状态\n全部提醒\n出运单号\n查询"
+    ],
+    "tables": [
+      {
+        "text": "核销单\t状态\t提醒\t出运单\t有效期\t可退税\t已退税\nVD-DZAUMQ\t已退税\t已完成\tSP-DAEPEG\t2026-12-12\tUSD 10.00\tUSD 10.00",
+        "rows": [
+          "VD-DZAUMQ\t已退税\t已完成\tSP-DAEPEG\t2026-12-12\tUSD 10.00\tUSD 10.00"
+        ]
+      },
+      {
+        "text": "核销单\t出运单\t业务员\t状态\t提醒\t可退税\t已退税\t回单号\t核销编号\nVD-DZAUMQ\tSP-DAEPEG\t-\t已退税\t已完成\tUSD 10.00\tUSD 10.00\tQA261112-CR01\tVERIFY-WY9VXB",
+        "rows": [
+          "VD-DZAUMQ\tSP-DAEPEG\t-\t已退税\t已完成\tUSD 10.00\tUSD 10.00\tQA261112-CR01\tVERIFY-WY9VXB"
+        ]
+      }
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-BpBAGB_6.js"
+    ],
+    "targetTable": 1
+  },
+  {
+    "id": "finance-misc-query-0-match",
+    "route": "/finance/misc",
+    "formIndex": 0,
+    "label": "项目搜索",
+    "mode": "match",
+    "expected": "已有单号应命中",
+    "result": "通过",
+    "baseline": [
+      1,
+      1
+    ],
+    "url": "http://localhost:8080/finance/misc?misc_items_q=QA261112-MISC01",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n财务经营\n财务摘要\n经营总览\n收款管理\n付款管理\n付费管理\n核销退税\n杂费管理\n结算核算\n报销管理\n口岸数据\n财务报表\n老板看板\n系统设置\n采购单据\n\n业务模块\n\n杂费管理\n44\n杂费项目配置\n项目搜索\n项目分类\n全部分类\n启停状态\n全部状态\n查询\n新增杂费\n项目编码\t项目名称\t分类\t默认分摊\t状态\nQA261112-MISC01\tQA261112 测试杂费\t其他杂费\t手工分摊\t启用\n共 1 条\n1\n50 条/页\n杂费分摊查询\n分摊搜索\n分类\n全部分类\n出运单号\n业务员标识\n查询\n分摊记录 1 条\nUSD 5.00\n已进入单票利润成本\n分摊单号\t杂费项目\t分类\t出运单\t客户\t业务员\t分摊日\t金额\t方式\nMFA-SN2JDU\tQA261112 测试杂费\t其他杂费\tSP-DAEPEG\tQA261112 测试客户\t-\t2026-11-12\tUSD 5.00\t手工分摊\n共 1 条\n1\n50 条/页",
+    "forms": [
+      "项目搜索\n项目分类\n全部分类\n启停状态\n全部状态\n查询\n新增杂费",
+      "分摊搜索\n分类\n全部分类\n出运单号\n业务员标识\n查询"
+    ],
+    "tables": [
+      {
+        "text": "项目编码\t项目名称\t分类\t默认分摊\t状态\nQA261112-MISC01\tQA261112 测试杂费\t其他杂费\t手工分摊\t启用",
+        "rows": [
+          "QA261112-MISC01\tQA261112 测试杂费\t其他杂费\t手工分摊\t启用"
+        ]
+      },
+      {
+        "text": "分摊单号\t杂费项目\t分类\t出运单\t客户\t业务员\t分摊日\t金额\t方式\nMFA-SN2JDU\tQA261112 测试杂费\t其他杂费\tSP-DAEPEG\tQA261112 测试客户\t-\t2026-11-12\tUSD 5.00\t手工分摊",
+        "rows": [
+          "MFA-SN2JDU\tQA261112 测试杂费\t其他杂费\tSP-DAEPEG\tQA261112 测试客户\t-\t2026-11-12\tUSD 5.00\t手工分摊"
+        ]
+      }
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-BpBAGB_6.js"
+    ],
+    "targetTable": 0
+  },
+  {
+    "id": "finance-misc-query-0-empty",
+    "route": "/finance/misc",
+    "formIndex": 0,
+    "label": "项目搜索",
+    "mode": "empty",
+    "expected": "目标表0行且显示无匹配与恢复入口",
+    "result": "通过",
+    "baseline": [
+      1,
+      1
+    ],
+    "url": "http://localhost:8080/finance/misc?misc_items_q=UIQA-NOMATCH-B03",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n财务经营\n财务摘要\n经营总览\n收款管理\n付款管理\n付费管理\n核销退税\n杂费管理\n结算核算\n报销管理\n口岸数据\n财务报表\n老板看板\n系统设置\n采购单据\n\n业务模块\n\n杂费管理\n44\n杂费项目配置\n项目搜索\n项目分类\n全部分类\n启停状态\n全部状态\n查询\n新增杂费\n项目编码\t项目名称\t分类\t默认分摊\t状态\n\n\n没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选\n杂费分摊查询\n分摊搜索\n分类\n全部分类\n出运单号\n业务员标识\n查询\n分摊记录 1 条\nUSD 5.00\n已进入单票利润成本\n分摊单号\t杂费项目\t分类\t出运单\t客户\t业务员\t分摊日\t金额\t方式\nMFA-SN2JDU\tQA261112 测试杂费\t其他杂费\tSP-DAEPEG\tQA261112 测试客户\t-\t2026-11-12\tUSD 5.00\t手工分摊\n共 1 条\n1\n50 条/页",
+    "forms": [
+      "项目搜索\n项目分类\n全部分类\n启停状态\n全部状态\n查询\n新增杂费",
+      "分摊搜索\n分类\n全部分类\n出运单号\n业务员标识\n查询"
+    ],
+    "tables": [
+      {
+        "text": "项目编码\t项目名称\t分类\t默认分摊\t状态\n\n\n没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选",
+        "rows": []
+      },
+      {
+        "text": "分摊单号\t杂费项目\t分类\t出运单\t客户\t业务员\t分摊日\t金额\t方式\nMFA-SN2JDU\tQA261112 测试杂费\t其他杂费\tSP-DAEPEG\tQA261112 测试客户\t-\t2026-11-12\tUSD 5.00\t手工分摊",
+        "rows": [
+          "MFA-SN2JDU\tQA261112 测试杂费\t其他杂费\tSP-DAEPEG\tQA261112 测试客户\t-\t2026-11-12\tUSD 5.00\t手工分摊"
+        ]
+      }
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-BpBAGB_6.js"
+    ],
+    "targetTable": 0
+  },
+  {
+    "id": "finance-misc-query-0-restore",
+    "route": "/finance/misc",
+    "formIndex": 0,
+    "label": "项目搜索",
+    "mode": "restore",
+    "expected": "目标表恢复原结果",
+    "result": "通过",
+    "baseline": [
+      1,
+      1
+    ],
+    "url": "http://localhost:8080/finance/misc",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n财务经营\n财务摘要\n经营总览\n收款管理\n付款管理\n付费管理\n核销退税\n杂费管理\n结算核算\n报销管理\n口岸数据\n财务报表\n老板看板\n系统设置\n采购单据\n\n业务模块\n\n杂费管理\n44\n杂费项目配置\n项目搜索\n项目分类\n全部分类\n启停状态\n全部状态\n查询\n新增杂费\n项目编码\t项目名称\t分类\t默认分摊\t状态\nQA261112-MISC01\tQA261112 测试杂费\t其他杂费\t手工分摊\t启用\n共 1 条\n1\n50 条/页\n杂费分摊查询\n分摊搜索\n分类\n全部分类\n出运单号\n业务员标识\n查询\n分摊记录 1 条\nUSD 5.00\n已进入单票利润成本\n分摊单号\t杂费项目\t分类\t出运单\t客户\t业务员\t分摊日\t金额\t方式\nMFA-SN2JDU\tQA261112 测试杂费\t其他杂费\tSP-DAEPEG\tQA261112 测试客户\t-\t2026-11-12\tUSD 5.00\t手工分摊\n共 1 条\n1\n50 条/页",
+    "forms": [
+      "项目搜索\n项目分类\n全部分类\n启停状态\n全部状态\n查询\n新增杂费",
+      "分摊搜索\n分类\n全部分类\n出运单号\n业务员标识\n查询"
+    ],
+    "tables": [
+      {
+        "text": "项目编码\t项目名称\t分类\t默认分摊\t状态\nQA261112-MISC01\tQA261112 测试杂费\t其他杂费\t手工分摊\t启用",
+        "rows": [
+          "QA261112-MISC01\tQA261112 测试杂费\t其他杂费\t手工分摊\t启用"
+        ]
+      },
+      {
+        "text": "分摊单号\t杂费项目\t分类\t出运单\t客户\t业务员\t分摊日\t金额\t方式\nMFA-SN2JDU\tQA261112 测试杂费\t其他杂费\tSP-DAEPEG\tQA261112 测试客户\t-\t2026-11-12\tUSD 5.00\t手工分摊",
+        "rows": [
+          "MFA-SN2JDU\tQA261112 测试杂费\t其他杂费\tSP-DAEPEG\tQA261112 测试客户\t-\t2026-11-12\tUSD 5.00\t手工分摊"
+        ]
+      }
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-BpBAGB_6.js"
+    ],
+    "targetTable": 0
+  },
+  {
+    "id": "finance-misc-query-1-match",
+    "route": "/finance/misc",
+    "formIndex": 1,
+    "label": "分摊搜索",
+    "mode": "match",
+    "expected": "已有单号应命中",
+    "result": "通过",
+    "baseline": [
+      1,
+      1
+    ],
+    "url": "http://localhost:8080/finance/misc?misc_allocations_q=MFA-SN2JDU",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n财务经营\n财务摘要\n经营总览\n收款管理\n付款管理\n付费管理\n核销退税\n杂费管理\n结算核算\n报销管理\n口岸数据\n财务报表\n老板看板\n系统设置\n采购单据\n\n业务模块\n\n杂费管理\n44\n杂费项目配置\n项目搜索\n项目分类\n全部分类\n启停状态\n全部状态\n查询\n新增杂费\n项目编码\t项目名称\t分类\t默认分摊\t状态\nQA261112-MISC01\tQA261112 测试杂费\t其他杂费\t手工分摊\t启用\n共 1 条\n1\n50 条/页\n杂费分摊查询\n分摊搜索\n分类\n全部分类\n出运单号\n业务员标识\n查询\n分摊记录 1 条\nUSD 5.00\n已进入单票利润成本\n分摊单号\t杂费项目\t分类\t出运单\t客户\t业务员\t分摊日\t金额\t方式\nMFA-SN2JDU\tQA261112 测试杂费\t其他杂费\tSP-DAEPEG\tQA261112 测试客户\t-\t2026-11-12\tUSD 5.00\t手工分摊\n共 1 条\n1\n50 条/页",
+    "forms": [
+      "项目搜索\n项目分类\n全部分类\n启停状态\n全部状态\n查询\n新增杂费",
+      "分摊搜索\n分类\n全部分类\n出运单号\n业务员标识\n查询"
+    ],
+    "tables": [
+      {
+        "text": "项目编码\t项目名称\t分类\t默认分摊\t状态\nQA261112-MISC01\tQA261112 测试杂费\t其他杂费\t手工分摊\t启用",
+        "rows": [
+          "QA261112-MISC01\tQA261112 测试杂费\t其他杂费\t手工分摊\t启用"
+        ]
+      },
+      {
+        "text": "分摊单号\t杂费项目\t分类\t出运单\t客户\t业务员\t分摊日\t金额\t方式\nMFA-SN2JDU\tQA261112 测试杂费\t其他杂费\tSP-DAEPEG\tQA261112 测试客户\t-\t2026-11-12\tUSD 5.00\t手工分摊",
+        "rows": [
+          "MFA-SN2JDU\tQA261112 测试杂费\t其他杂费\tSP-DAEPEG\tQA261112 测试客户\t-\t2026-11-12\tUSD 5.00\t手工分摊"
+        ]
+      }
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-BpBAGB_6.js"
+    ],
+    "targetTable": 1
+  },
+  {
+    "id": "finance-misc-query-1-empty",
+    "route": "/finance/misc",
+    "formIndex": 1,
+    "label": "分摊搜索",
+    "mode": "empty",
+    "expected": "目标表0行且显示无匹配与恢复入口",
+    "result": "通过",
+    "baseline": [
+      1,
+      1
+    ],
+    "url": "http://localhost:8080/finance/misc?misc_allocations_q=UIQA-NOMATCH-B03",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n财务经营\n财务摘要\n经营总览\n收款管理\n付款管理\n付费管理\n核销退税\n杂费管理\n结算核算\n报销管理\n口岸数据\n财务报表\n老板看板\n系统设置\n采购单据\n\n业务模块\n\n杂费管理\n44\n杂费项目配置\n项目搜索\n项目分类\n全部分类\n启停状态\n全部状态\n查询\n新增杂费\n项目编码\t项目名称\t分类\t默认分摊\t状态\nQA261112-MISC01\tQA261112 测试杂费\t其他杂费\t手工分摊\t启用\n共 1 条\n1\n50 条/页\n杂费分摊查询\n分摊搜索\n分类\n全部分类\n出运单号\n业务员标识\n查询\n分摊记录 0 条\nUSD 5.00\n已进入单票利润成本\n分摊单号\t杂费项目\t分类\t出运单\t客户\t业务员\t分摊日\t金额\t方式\n\n\n没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选",
+    "forms": [
+      "项目搜索\n项目分类\n全部分类\n启停状态\n全部状态\n查询\n新增杂费",
+      "分摊搜索\n分类\n全部分类\n出运单号\n业务员标识\n查询"
+    ],
+    "tables": [
+      {
+        "text": "项目编码\t项目名称\t分类\t默认分摊\t状态\nQA261112-MISC01\tQA261112 测试杂费\t其他杂费\t手工分摊\t启用",
+        "rows": [
+          "QA261112-MISC01\tQA261112 测试杂费\t其他杂费\t手工分摊\t启用"
+        ]
+      },
+      {
+        "text": "分摊单号\t杂费项目\t分类\t出运单\t客户\t业务员\t分摊日\t金额\t方式\n\n\n没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选",
+        "rows": []
+      }
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-BpBAGB_6.js"
+    ],
+    "targetTable": 1
+  },
+  {
+    "id": "finance-misc-query-1-restore",
+    "route": "/finance/misc",
+    "formIndex": 1,
+    "label": "分摊搜索",
+    "mode": "restore",
+    "expected": "目标表恢复原结果",
+    "result": "通过",
+    "baseline": [
+      1,
+      1
+    ],
+    "url": "http://localhost:8080/finance/misc",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n财务经营\n财务摘要\n经营总览\n收款管理\n付款管理\n付费管理\n核销退税\n杂费管理\n结算核算\n报销管理\n口岸数据\n财务报表\n老板看板\n系统设置\n采购单据\n\n业务模块\n\n杂费管理\n44\n杂费项目配置\n项目搜索\n项目分类\n全部分类\n启停状态\n全部状态\n查询\n新增杂费\n项目编码\t项目名称\t分类\t默认分摊\t状态\nQA261112-MISC01\tQA261112 测试杂费\t其他杂费\t手工分摊\t启用\n共 1 条\n1\n50 条/页\n杂费分摊查询\n分摊搜索\n分类\n全部分类\n出运单号\n业务员标识\n查询\n分摊记录 1 条\nUSD 5.00\n已进入单票利润成本\n分摊单号\t杂费项目\t分类\t出运单\t客户\t业务员\t分摊日\t金额\t方式\nMFA-SN2JDU\tQA261112 测试杂费\t其他杂费\tSP-DAEPEG\tQA261112 测试客户\t-\t2026-11-12\tUSD 5.00\t手工分摊\n共 1 条\n1\n50 条/页",
+    "forms": [
+      "项目搜索\n项目分类\n全部分类\n启停状态\n全部状态\n查询\n新增杂费",
+      "分摊搜索\n分类\n全部分类\n出运单号\n业务员标识\n查询"
+    ],
+    "tables": [
+      {
+        "text": "项目编码\t项目名称\t分类\t默认分摊\t状态\nQA261112-MISC01\tQA261112 测试杂费\t其他杂费\t手工分摊\t启用",
+        "rows": [
+          "QA261112-MISC01\tQA261112 测试杂费\t其他杂费\t手工分摊\t启用"
+        ]
+      },
+      {
+        "text": "分摊单号\t杂费项目\t分类\t出运单\t客户\t业务员\t分摊日\t金额\t方式\nMFA-SN2JDU\tQA261112 测试杂费\t其他杂费\tSP-DAEPEG\tQA261112 测试客户\t-\t2026-11-12\tUSD 5.00\t手工分摊",
+        "rows": [
+          "MFA-SN2JDU\tQA261112 测试杂费\t其他杂费\tSP-DAEPEG\tQA261112 测试客户\t-\t2026-11-12\tUSD 5.00\t手工分摊"
+        ]
+      }
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-BpBAGB_6.js"
+    ],
+    "targetTable": 1
+  },
+  {
+    "id": "finance-settlement-query-0-match",
+    "route": "/finance/settlement",
+    "formIndex": 0,
+    "label": "结算搜索",
+    "mode": "match",
+    "expected": "已有单号应命中",
+    "result": "通过",
+    "baseline": [
+      1,
+      1
+    ],
+    "url": "http://localhost:8080/finance/settlement?settlements_q=FS-PT3G9T",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n财务经营\n财务摘要\n经营总览\n收款管理\n付款管理\n付费管理\n核销退税\n杂费管理\n结算核算\n报销管理\n口岸数据\n财务报表\n老板看板\n系统设置\n采购单据\n\n业务模块\n\n结算核算\n44\n财务结算列表\n结算搜索\n出运单号\n查询\n新增结算\n锁定结算 1 单\nUSD 205.00\n毛利 USD 188.00\n结算单\t出运单\t客户\t结算日\t收入\t采购成本\t退税\t杂费\t合作伙伴费\t手工成本\t毛利\t毛利率\t状态\n\n结算单\n\t\n出运单\n\t\n客户\n\t\n结算日\n\t\n收入\n\t\n采购成本\n\t\n退税\n\t\n杂费\n\t\n合作伙伴费\n\t\n手工成本\n\t\n毛利\n\t\n毛利率\n\t\n状态\n\nFS-PT3G9T\tSP-DAEPEG\tQA261112 测试客户\t2026-11-12\tUSD 205.00\tUSD 0.00\tUSD 10.00\tUSD 5.00\tUSD 20.00\tUSD 2.00\tUSD 188.00\t91.7%\t已锁定\n共 1 条\n1\n50 条/页\n利润核算表\n核算搜索\n出运单号\n查询\n核算单票 1 单\nUSD 188.00\n按结算锁定口径展开成本明细\n\t结算单\t出运单\t客户\t收入\t总成本\t退税\t毛利\t毛利率\n\n \n\t\n结算单\n\t\n出运单\n\t\n客户\n\t\n收入\n\t\n总成本\n\t\n退税\n\t\n毛利\n\t\n毛利率\n\n\tFS-PT3G9T\tSP-DAEPEG\tQA261112 测试客户\tUSD 205.00\tUSD 27.00\tUSD 10.00\tUSD 188.00\t91.7%\n共 1 条\n1\n50 条/页",
+    "forms": [
+      "结算搜索\n出运单号\n查询\n新增结算",
+      "核算搜索\n出运单号\n查询"
+    ],
+    "tables": [
+      {
+        "text": "结算单\t出运单\t客户\t结算日\t收入\t采购成本\t退税\t杂费\t合作伙伴费\t手工成本\t毛利\t毛利率\t状态\n\n结算单\n\t\n出运单\n\t\n客户\n\t\n结算日\n\t\n收入\n\t\n采购成本\n\t\n退税\n\t\n杂费\n\t\n合作伙伴费\n\t\n手工成本\n\t\n毛利\n\t\n毛利率\n\t\n状态\n\nFS-PT3G9T\tSP-DAEPEG\tQA261112 测试客户\t2026-11-12\tUSD 205.00\tUSD 0.00\tUSD 10.00\tUSD 5.00\tUSD 20.00\tUSD 2.00\tUSD 188.00\t91.7%\t已锁定",
+        "rows": [
+          "FS-PT3G9T\tSP-DAEPEG\tQA261112 测试客户\t2026-11-12\tUSD 205.00\tUSD 0.00\tUSD 10.00\tUSD 5.00\tUSD 20.00\tUSD 2.00\tUSD 188.00\t91.7%\t已锁定"
+        ]
+      },
+      {
+        "text": "\t结算单\t出运单\t客户\t收入\t总成本\t退税\t毛利\t毛利率\n\n \n\t\n结算单\n\t\n出运单\n\t\n客户\n\t\n收入\n\t\n总成本\n\t\n退税\n\t\n毛利\n\t\n毛利率\n\n\tFS-PT3G9T\tSP-DAEPEG\tQA261112 测试客户\tUSD 205.00\tUSD 27.00\tUSD 10.00\tUSD 188.00\t91.7%",
+        "rows": [
+          "\tFS-PT3G9T\tSP-DAEPEG\tQA261112 测试客户\tUSD 205.00\tUSD 27.00\tUSD 10.00\tUSD 188.00\t91.7%"
+        ]
+      }
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-BpBAGB_6.js"
+    ],
+    "targetTable": 0
+  },
+  {
+    "id": "finance-settlement-query-0-empty",
+    "route": "/finance/settlement",
+    "formIndex": 0,
+    "label": "结算搜索",
+    "mode": "empty",
+    "expected": "目标表0行且显示无匹配与恢复入口",
+    "result": "通过",
+    "baseline": [
+      1,
+      1
+    ],
+    "url": "http://localhost:8080/finance/settlement?settlements_q=UIQA-NOMATCH-B03",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n财务经营\n财务摘要\n经营总览\n收款管理\n付款管理\n付费管理\n核销退税\n杂费管理\n结算核算\n报销管理\n口岸数据\n财务报表\n老板看板\n系统设置\n采购单据\n\n业务模块\n\n结算核算\n44\n财务结算列表\n结算搜索\n出运单号\n查询\n新增结算\n锁定结算 0 单\nUSD 0.00\n毛利 USD 0.00\n结算单\t出运单\t客户\t结算日\t收入\t采购成本\t退税\t杂费\t合作伙伴费\t手工成本\t毛利\t毛利率\t状态\n\n结算单\n\t\n出运单\n\t\n客户\n\t\n结算日\n\t\n收入\n\t\n采购成本\n\t\n退税\n\t\n杂费\n\t\n合作伙伴费\n\t\n手工成本\n\t\n毛利\n\t\n毛利率\n\t\n状态\n\n\n\n没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选\n利润核算表\n核算搜索\n出运单号\n查询\n核算单票 1 单\nUSD 188.00\n按结算锁定口径展开成本明细\n\t结算单\t出运单\t客户\t收入\t总成本\t退税\t毛利\t毛利率\n\n \n\t\n结算单\n\t\n出运单\n\t\n客户\n\t\n收入\n\t\n总成本\n\t\n退税\n\t\n毛利\n\t\n毛利率\n\n\tFS-PT3G9T\tSP-DAEPEG\tQA261112 测试客户\tUSD 205.00\tUSD 27.00\tUSD 10.00\tUSD 188.00\t91.7%\n共 1 条\n1\n50 条/页",
+    "forms": [
+      "结算搜索\n出运单号\n查询\n新增结算",
+      "核算搜索\n出运单号\n查询"
+    ],
+    "tables": [
+      {
+        "text": "结算单\t出运单\t客户\t结算日\t收入\t采购成本\t退税\t杂费\t合作伙伴费\t手工成本\t毛利\t毛利率\t状态\n\n结算单\n\t\n出运单\n\t\n客户\n\t\n结算日\n\t\n收入\n\t\n采购成本\n\t\n退税\n\t\n杂费\n\t\n合作伙伴费\n\t\n手工成本\n\t\n毛利\n\t\n毛利率\n\t\n状态\n\n\n\n没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选",
+        "rows": []
+      },
+      {
+        "text": "\t结算单\t出运单\t客户\t收入\t总成本\t退税\t毛利\t毛利率\n\n \n\t\n结算单\n\t\n出运单\n\t\n客户\n\t\n收入\n\t\n总成本\n\t\n退税\n\t\n毛利\n\t\n毛利率\n\n\tFS-PT3G9T\tSP-DAEPEG\tQA261112 测试客户\tUSD 205.00\tUSD 27.00\tUSD 10.00\tUSD 188.00\t91.7%",
+        "rows": [
+          "\tFS-PT3G9T\tSP-DAEPEG\tQA261112 测试客户\tUSD 205.00\tUSD 27.00\tUSD 10.00\tUSD 188.00\t91.7%"
+        ]
+      }
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-BpBAGB_6.js"
+    ],
+    "targetTable": 0
+  },
+  {
+    "id": "finance-settlement-query-0-restore",
+    "route": "/finance/settlement",
+    "formIndex": 0,
+    "label": "结算搜索",
+    "mode": "restore",
+    "expected": "目标表恢复原结果",
+    "result": "通过",
+    "baseline": [
+      1,
+      1
+    ],
+    "url": "http://localhost:8080/finance/settlement",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n财务经营\n财务摘要\n经营总览\n收款管理\n付款管理\n付费管理\n核销退税\n杂费管理\n结算核算\n报销管理\n口岸数据\n财务报表\n老板看板\n系统设置\n采购单据\n\n业务模块\n\n结算核算\n44\n财务结算列表\n结算搜索\n出运单号\n查询\n新增结算\n锁定结算 1 单\nUSD 205.00\n毛利 USD 188.00\n结算单\t出运单\t客户\t结算日\t收入\t采购成本\t退税\t杂费\t合作伙伴费\t手工成本\t毛利\t毛利率\t状态\n\n结算单\n\t\n出运单\n\t\n客户\n\t\n结算日\n\t\n收入\n\t\n采购成本\n\t\n退税\n\t\n杂费\n\t\n合作伙伴费\n\t\n手工成本\n\t\n毛利\n\t\n毛利率\n\t\n状态\n\nFS-PT3G9T\tSP-DAEPEG\tQA261112 测试客户\t2026-11-12\tUSD 205.00\tUSD 0.00\tUSD 10.00\tUSD 5.00\tUSD 20.00\tUSD 2.00\tUSD 188.00\t91.7%\t已锁定\n共 1 条\n1\n50 条/页\n利润核算表\n核算搜索\n出运单号\n查询\n核算单票 1 单\nUSD 188.00\n按结算锁定口径展开成本明细\n\t结算单\t出运单\t客户\t收入\t总成本\t退税\t毛利\t毛利率\n\n \n\t\n结算单\n\t\n出运单\n\t\n客户\n\t\n收入\n\t\n总成本\n\t\n退税\n\t\n毛利\n\t\n毛利率\n\n\tFS-PT3G9T\tSP-DAEPEG\tQA261112 测试客户\tUSD 205.00\tUSD 27.00\tUSD 10.00\tUSD 188.00\t91.7%\n共 1 条\n1\n50 条/页",
+    "forms": [
+      "结算搜索\n出运单号\n查询\n新增结算",
+      "核算搜索\n出运单号\n查询"
+    ],
+    "tables": [
+      {
+        "text": "结算单\t出运单\t客户\t结算日\t收入\t采购成本\t退税\t杂费\t合作伙伴费\t手工成本\t毛利\t毛利率\t状态\n\n结算单\n\t\n出运单\n\t\n客户\n\t\n结算日\n\t\n收入\n\t\n采购成本\n\t\n退税\n\t\n杂费\n\t\n合作伙伴费\n\t\n手工成本\n\t\n毛利\n\t\n毛利率\n\t\n状态\n\nFS-PT3G9T\tSP-DAEPEG\tQA261112 测试客户\t2026-11-12\tUSD 205.00\tUSD 0.00\tUSD 10.00\tUSD 5.00\tUSD 20.00\tUSD 2.00\tUSD 188.00\t91.7%\t已锁定",
+        "rows": [
+          "FS-PT3G9T\tSP-DAEPEG\tQA261112 测试客户\t2026-11-12\tUSD 205.00\tUSD 0.00\tUSD 10.00\tUSD 5.00\tUSD 20.00\tUSD 2.00\tUSD 188.00\t91.7%\t已锁定"
+        ]
+      },
+      {
+        "text": "\t结算单\t出运单\t客户\t收入\t总成本\t退税\t毛利\t毛利率\n\n \n\t\n结算单\n\t\n出运单\n\t\n客户\n\t\n收入\n\t\n总成本\n\t\n退税\n\t\n毛利\n\t\n毛利率\n\n\tFS-PT3G9T\tSP-DAEPEG\tQA261112 测试客户\tUSD 205.00\tUSD 27.00\tUSD 10.00\tUSD 188.00\t91.7%",
+        "rows": [
+          "\tFS-PT3G9T\tSP-DAEPEG\tQA261112 测试客户\tUSD 205.00\tUSD 27.00\tUSD 10.00\tUSD 188.00\t91.7%"
+        ]
+      }
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-BpBAGB_6.js"
+    ],
+    "targetTable": 0
+  },
+  {
+    "id": "finance-settlement-query-1-match",
+    "route": "/finance/settlement",
+    "formIndex": 1,
+    "label": "核算搜索",
+    "mode": "match",
+    "expected": "已有单号应命中",
+    "result": "通过",
+    "baseline": [
+      1,
+      1
+    ],
+    "url": "http://localhost:8080/finance/settlement?profits_q=FS-PT3G9T",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n财务经营\n财务摘要\n经营总览\n收款管理\n付款管理\n付费管理\n核销退税\n杂费管理\n结算核算\n报销管理\n口岸数据\n财务报表\n老板看板\n系统设置\n采购单据\n\n业务模块\n\n结算核算\n44\n财务结算列表\n结算搜索\n出运单号\n查询\n新增结算\n锁定结算 1 单\nUSD 205.00\n毛利 USD 188.00\n结算单\t出运单\t客户\t结算日\t收入\t采购成本\t退税\t杂费\t合作伙伴费\t手工成本\t毛利\t毛利率\t状态\n\n结算单\n\t\n出运单\n\t\n客户\n\t\n结算日\n\t\n收入\n\t\n采购成本\n\t\n退税\n\t\n杂费\n\t\n合作伙伴费\n\t\n手工成本\n\t\n毛利\n\t\n毛利率\n\t\n状态\n\nFS-PT3G9T\tSP-DAEPEG\tQA261112 测试客户\t2026-11-12\tUSD 205.00\tUSD 0.00\tUSD 10.00\tUSD 5.00\tUSD 20.00\tUSD 2.00\tUSD 188.00\t91.7%\t已锁定\n共 1 条\n1\n50 条/页\n利润核算表\n核算搜索\n出运单号\n查询\n核算单票 1 单\nUSD 188.00\n按结算锁定口径展开成本明细\n\t结算单\t出运单\t客户\t收入\t总成本\t退税\t毛利\t毛利率\n\n \n\t\n结算单\n\t\n出运单\n\t\n客户\n\t\n收入\n\t\n总成本\n\t\n退税\n\t\n毛利\n\t\n毛利率\n\n\tFS-PT3G9T\tSP-DAEPEG\tQA261112 测试客户\tUSD 205.00\tUSD 27.00\tUSD 10.00\tUSD 188.00\t91.7%\n共 1 条\n1\n50 条/页",
+    "forms": [
+      "结算搜索\n出运单号\n查询\n新增结算",
+      "核算搜索\n出运单号\n查询"
+    ],
+    "tables": [
+      {
+        "text": "结算单\t出运单\t客户\t结算日\t收入\t采购成本\t退税\t杂费\t合作伙伴费\t手工成本\t毛利\t毛利率\t状态\n\n结算单\n\t\n出运单\n\t\n客户\n\t\n结算日\n\t\n收入\n\t\n采购成本\n\t\n退税\n\t\n杂费\n\t\n合作伙伴费\n\t\n手工成本\n\t\n毛利\n\t\n毛利率\n\t\n状态\n\nFS-PT3G9T\tSP-DAEPEG\tQA261112 测试客户\t2026-11-12\tUSD 205.00\tUSD 0.00\tUSD 10.00\tUSD 5.00\tUSD 20.00\tUSD 2.00\tUSD 188.00\t91.7%\t已锁定",
+        "rows": [
+          "FS-PT3G9T\tSP-DAEPEG\tQA261112 测试客户\t2026-11-12\tUSD 205.00\tUSD 0.00\tUSD 10.00\tUSD 5.00\tUSD 20.00\tUSD 2.00\tUSD 188.00\t91.7%\t已锁定"
+        ]
+      },
+      {
+        "text": "\t结算单\t出运单\t客户\t收入\t总成本\t退税\t毛利\t毛利率\n\n \n\t\n结算单\n\t\n出运单\n\t\n客户\n\t\n收入\n\t\n总成本\n\t\n退税\n\t\n毛利\n\t\n毛利率\n\n\tFS-PT3G9T\tSP-DAEPEG\tQA261112 测试客户\tUSD 205.00\tUSD 27.00\tUSD 10.00\tUSD 188.00\t91.7%",
+        "rows": [
+          "\tFS-PT3G9T\tSP-DAEPEG\tQA261112 测试客户\tUSD 205.00\tUSD 27.00\tUSD 10.00\tUSD 188.00\t91.7%"
+        ]
+      }
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-BpBAGB_6.js"
+    ],
+    "targetTable": 1
+  },
+  {
+    "id": "finance-settlement-query-1-empty",
+    "route": "/finance/settlement",
+    "formIndex": 1,
+    "label": "核算搜索",
+    "mode": "empty",
+    "expected": "目标表0行且显示无匹配与恢复入口",
+    "result": "通过",
+    "baseline": [
+      1,
+      1
+    ],
+    "url": "http://localhost:8080/finance/settlement?profits_q=UIQA-NOMATCH-B03",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n财务经营\n财务摘要\n经营总览\n收款管理\n付款管理\n付费管理\n核销退税\n杂费管理\n结算核算\n报销管理\n口岸数据\n财务报表\n老板看板\n系统设置\n采购单据\n\n业务模块\n\n结算核算\n44\n财务结算列表\n结算搜索\n出运单号\n查询\n新增结算\n锁定结算 1 单\nUSD 205.00\n毛利 USD 188.00\n结算单\t出运单\t客户\t结算日\t收入\t采购成本\t退税\t杂费\t合作伙伴费\t手工成本\t毛利\t毛利率\t状态\n\n结算单\n\t\n出运单\n\t\n客户\n\t\n结算日\n\t\n收入\n\t\n采购成本\n\t\n退税\n\t\n杂费\n\t\n合作伙伴费\n\t\n手工成本\n\t\n毛利\n\t\n毛利率\n\t\n状态\n\nFS-PT3G9T\tSP-DAEPEG\tQA261112 测试客户\t2026-11-12\tUSD 205.00\tUSD 0.00\tUSD 10.00\tUSD 5.00\tUSD 20.00\tUSD 2.00\tUSD 188.00\t91.7%\t已锁定\n共 1 条\n1\n50 条/页\n利润核算表\n核算搜索\n出运单号\n查询\n核算单票 0 单\nUSD 0.00\n按结算锁定口径展开成本明细\n\t结算单\t出运单\t客户\t收入\t总成本\t退税\t毛利\t毛利率\n\n \n\t\n结算单\n\t\n出运单\n\t\n客户\n\t\n收入\n\t\n总成本\n\t\n退税\n\t\n毛利\n\t\n毛利率\n\n\n\n没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选",
+    "forms": [
+      "结算搜索\n出运单号\n查询\n新增结算",
+      "核算搜索\n出运单号\n查询"
+    ],
+    "tables": [
+      {
+        "text": "结算单\t出运单\t客户\t结算日\t收入\t采购成本\t退税\t杂费\t合作伙伴费\t手工成本\t毛利\t毛利率\t状态\n\n结算单\n\t\n出运单\n\t\n客户\n\t\n结算日\n\t\n收入\n\t\n采购成本\n\t\n退税\n\t\n杂费\n\t\n合作伙伴费\n\t\n手工成本\n\t\n毛利\n\t\n毛利率\n\t\n状态\n\nFS-PT3G9T\tSP-DAEPEG\tQA261112 测试客户\t2026-11-12\tUSD 205.00\tUSD 0.00\tUSD 10.00\tUSD 5.00\tUSD 20.00\tUSD 2.00\tUSD 188.00\t91.7%\t已锁定",
+        "rows": [
+          "FS-PT3G9T\tSP-DAEPEG\tQA261112 测试客户\t2026-11-12\tUSD 205.00\tUSD 0.00\tUSD 10.00\tUSD 5.00\tUSD 20.00\tUSD 2.00\tUSD 188.00\t91.7%\t已锁定"
+        ]
+      },
+      {
+        "text": "\t结算单\t出运单\t客户\t收入\t总成本\t退税\t毛利\t毛利率\n\n \n\t\n结算单\n\t\n出运单\n\t\n客户\n\t\n收入\n\t\n总成本\n\t\n退税\n\t\n毛利\n\t\n毛利率\n\n\n\n没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选",
+        "rows": []
+      }
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-BpBAGB_6.js"
+    ],
+    "targetTable": 1
+  },
+  {
+    "id": "finance-settlement-query-1-restore",
+    "route": "/finance/settlement",
+    "formIndex": 1,
+    "label": "核算搜索",
+    "mode": "restore",
+    "expected": "目标表恢复原结果",
+    "result": "通过",
+    "baseline": [
+      1,
+      1
+    ],
+    "url": "http://localhost:8080/finance/settlement",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n财务经营\n财务摘要\n经营总览\n收款管理\n付款管理\n付费管理\n核销退税\n杂费管理\n结算核算\n报销管理\n口岸数据\n财务报表\n老板看板\n系统设置\n采购单据\n\n业务模块\n\n结算核算\n44\n财务结算列表\n结算搜索\n出运单号\n查询\n新增结算\n锁定结算 1 单\nUSD 205.00\n毛利 USD 188.00\n结算单\t出运单\t客户\t结算日\t收入\t采购成本\t退税\t杂费\t合作伙伴费\t手工成本\t毛利\t毛利率\t状态\n\n结算单\n\t\n出运单\n\t\n客户\n\t\n结算日\n\t\n收入\n\t\n采购成本\n\t\n退税\n\t\n杂费\n\t\n合作伙伴费\n\t\n手工成本\n\t\n毛利\n\t\n毛利率\n\t\n状态\n\nFS-PT3G9T\tSP-DAEPEG\tQA261112 测试客户\t2026-11-12\tUSD 205.00\tUSD 0.00\tUSD 10.00\tUSD 5.00\tUSD 20.00\tUSD 2.00\tUSD 188.00\t91.7%\t已锁定\n共 1 条\n1\n50 条/页\n利润核算表\n核算搜索\n出运单号\n查询\n核算单票 1 单\nUSD 188.00\n按结算锁定口径展开成本明细\n\t结算单\t出运单\t客户\t收入\t总成本\t退税\t毛利\t毛利率\n\n \n\t\n结算单\n\t\n出运单\n\t\n客户\n\t\n收入\n\t\n总成本\n\t\n退税\n\t\n毛利\n\t\n毛利率\n\n\tFS-PT3G9T\tSP-DAEPEG\tQA261112 测试客户\tUSD 205.00\tUSD 27.00\tUSD 10.00\tUSD 188.00\t91.7%\n共 1 条\n1\n50 条/页",
+    "forms": [
+      "结算搜索\n出运单号\n查询\n新增结算",
+      "核算搜索\n出运单号\n查询"
+    ],
+    "tables": [
+      {
+        "text": "结算单\t出运单\t客户\t结算日\t收入\t采购成本\t退税\t杂费\t合作伙伴费\t手工成本\t毛利\t毛利率\t状态\n\n结算单\n\t\n出运单\n\t\n客户\n\t\n结算日\n\t\n收入\n\t\n采购成本\n\t\n退税\n\t\n杂费\n\t\n合作伙伴费\n\t\n手工成本\n\t\n毛利\n\t\n毛利率\n\t\n状态\n\nFS-PT3G9T\tSP-DAEPEG\tQA261112 测试客户\t2026-11-12\tUSD 205.00\tUSD 0.00\tUSD 10.00\tUSD 5.00\tUSD 20.00\tUSD 2.00\tUSD 188.00\t91.7%\t已锁定",
+        "rows": [
+          "FS-PT3G9T\tSP-DAEPEG\tQA261112 测试客户\t2026-11-12\tUSD 205.00\tUSD 0.00\tUSD 10.00\tUSD 5.00\tUSD 20.00\tUSD 2.00\tUSD 188.00\t91.7%\t已锁定"
+        ]
+      },
+      {
+        "text": "\t结算单\t出运单\t客户\t收入\t总成本\t退税\t毛利\t毛利率\n\n \n\t\n结算单\n\t\n出运单\n\t\n客户\n\t\n收入\n\t\n总成本\n\t\n退税\n\t\n毛利\n\t\n毛利率\n\n\tFS-PT3G9T\tSP-DAEPEG\tQA261112 测试客户\tUSD 205.00\tUSD 27.00\tUSD 10.00\tUSD 188.00\t91.7%",
+        "rows": [
+          "\tFS-PT3G9T\tSP-DAEPEG\tQA261112 测试客户\tUSD 205.00\tUSD 27.00\tUSD 10.00\tUSD 188.00\t91.7%"
+        ]
+      }
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-BpBAGB_6.js"
+    ],
+    "targetTable": 1
+  },
+  {
+    "id": "finance-reimbursements-query-0-match",
+    "route": "/finance/reimbursements",
+    "formIndex": 0,
+    "label": "搜索",
+    "mode": "match",
+    "expected": "已有单号应命中",
+    "result": "通过",
+    "baseline": [
+      1
+    ],
+    "url": "http://localhost:8080/finance/reimbursements?reimbursements_q=QA261112-RB01",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n财务经营\n财务摘要\n经营总览\n收款管理\n付款管理\n付费管理\n核销退税\n杂费管理\n结算核算\n报销管理\n口岸数据\n财务报表\n老板看板\n系统设置\n采购单据\n\n业务模块\n\n报销管理\n44\n报销单列表\n搜索\n状态\n全部状态\n分类\n全部分类\n查询\n新增报销\n报销单号\t申请人\t部门\t分类\t金额\t状态\nQA261112-RB01\t系统管理员\t管理部\t差旅\tCNY 10.00\t已付款\n共 1 条\n1\n50 条/页\n报销单 1 条\nCNY 10.00\n审批与付款\n报销单号\nQA261112-RB01\n\n\n当前状态\n已付款\n\n\n金额\nCNY 10.00\n\n\n审批人\n演示财务主管\n审批通过\n驳 回\n银行转账\n确认付款",
+    "forms": [
+      "搜索\n状态\n全部状态\n分类\n全部分类\n查询\n新增报销"
+    ],
+    "tables": [
+      {
+        "text": "报销单号\t申请人\t部门\t分类\t金额\t状态\nQA261112-RB01\t系统管理员\t管理部\t差旅\tCNY 10.00\t已付款",
+        "rows": [
+          "QA261112-RB01\t系统管理员\t管理部\t差旅\tCNY 10.00\t已付款"
+        ]
+      }
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-BpBAGB_6.js"
+    ],
+    "targetTable": 0
+  },
+  {
+    "id": "finance-reimbursements-query-0-empty",
+    "route": "/finance/reimbursements",
+    "formIndex": 0,
+    "label": "搜索",
+    "mode": "empty",
+    "expected": "目标表0行且显示无匹配与恢复入口",
+    "result": "通过",
+    "baseline": [
+      1
+    ],
+    "url": "http://localhost:8080/finance/reimbursements?reimbursements_q=UIQA-NOMATCH-B03",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n财务经营\n财务摘要\n经营总览\n收款管理\n付款管理\n付费管理\n核销退税\n杂费管理\n结算核算\n报销管理\n口岸数据\n财务报表\n老板看板\n系统设置\n采购单据\n\n业务模块\n\n报销管理\n44\n报销单列表\n搜索\n状态\n全部状态\n分类\n全部分类\n查询\n新增报销\n报销单号\t申请人\t部门\t分类\t金额\t状态\n\n\n没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选\n报销单 0 条\nCNY 0.00",
+    "forms": [
+      "搜索\n状态\n全部状态\n分类\n全部分类\n查询\n新增报销"
+    ],
+    "tables": [
+      {
+        "text": "报销单号\t申请人\t部门\t分类\t金额\t状态\n\n\n没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选",
+        "rows": []
+      }
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-BpBAGB_6.js"
+    ],
+    "targetTable": 0
+  },
+  {
+    "id": "finance-reimbursements-query-0-restore",
+    "route": "/finance/reimbursements",
+    "formIndex": 0,
+    "label": "搜索",
+    "mode": "restore",
+    "expected": "目标表恢复原结果",
+    "result": "通过",
+    "baseline": [
+      1
+    ],
+    "url": "http://localhost:8080/finance/reimbursements",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n财务经营\n财务摘要\n经营总览\n收款管理\n付款管理\n付费管理\n核销退税\n杂费管理\n结算核算\n报销管理\n口岸数据\n财务报表\n老板看板\n系统设置\n采购单据\n\n业务模块\n\n报销管理\n44\n报销单列表\n搜索\n状态\n全部状态\n分类\n全部分类\n查询\n新增报销\n报销单号\t申请人\t部门\t分类\t金额\t状态\nQA261112-RB01\t系统管理员\t管理部\t差旅\tCNY 10.00\t已付款\n共 1 条\n1\n50 条/页\n报销单 1 条\nCNY 10.00\n审批与付款\n报销单号\nQA261112-RB01\n\n\n当前状态\n已付款\n\n\n金额\nCNY 10.00\n\n\n审批人\n演示财务主管\n审批通过\n驳 回\n银行转账\n确认付款",
+    "forms": [
+      "搜索\n状态\n全部状态\n分类\n全部分类\n查询\n新增报销"
+    ],
+    "tables": [
+      {
+        "text": "报销单号\t申请人\t部门\t分类\t金额\t状态\nQA261112-RB01\t系统管理员\t管理部\t差旅\tCNY 10.00\t已付款",
+        "rows": [
+          "QA261112-RB01\t系统管理员\t管理部\t差旅\tCNY 10.00\t已付款"
+        ]
+      }
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-BpBAGB_6.js"
+    ],
+    "targetTable": 0
+  },
+  {
+    "id": "finance-port-data-query-0-match",
+    "route": "/finance/port-data",
+    "formIndex": 0,
+    "label": "报关单号",
+    "mode": "match",
+    "expected": "已有单号应命中",
+    "result": "通过",
+    "baseline": [
+      1,
+      1
+    ],
+    "url": "http://localhost:8080/finance/port-data?port_records_q=QA261112-CD01",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n财务经营\n财务摘要\n经营总览\n收款管理\n付款管理\n付费管理\n核销退税\n杂费管理\n结算核算\n报销管理\n口岸数据\n财务报表\n老板看板\n系统设置\n采购单据\n\n业务模块\n\n口岸数据\n44\n进出口报关数据查询\n报关单号\n报关回单号\n进出口\n全部\n查询\n自动匹配回单\n报关单号\t回单号\t进出口\t商品\t匹配\t核销单\t报关日期\t金额\nQA261112-CD01\tQA261112-CR01\t出口\tQA261112 验收测试围巾\t未匹配\t-\t2026-11-12\tUSD 205.00\n共 1 条\n1\n50 条/页\n报关数据 1 条\n导入批次记录\n批次号\t来源\t导入日期\t记录数\t状态\nQA261112-PORT01\tQA261112\t2026-11-12\t1\t已导入\n共 1 条\n1\n50 条/页\n导入口岸数据\n批次号\n数据来源\n导入日期\n报关数据明细\n报关单号\n报关回单号\n进出口类型\n出口\n商品名称\n报关金额\n币种\n导入数据",
+    "forms": [
+      "报关单号\n报关回单号\n进出口\n全部\n查询\n自动匹配回单",
+      "批次号\n数据来源\n导入日期\n报关数据明细\n报关单号\n报关回单号\n进出口类型\n出口\n商品名称\n报关金额\n币种\n导入数据"
+    ],
+    "tables": [
+      {
+        "text": "报关单号\t回单号\t进出口\t商品\t匹配\t核销单\t报关日期\t金额\nQA261112-CD01\tQA261112-CR01\t出口\tQA261112 验收测试围巾\t未匹配\t-\t2026-11-12\tUSD 205.00",
+        "rows": [
+          "QA261112-CD01\tQA261112-CR01\t出口\tQA261112 验收测试围巾\t未匹配\t-\t2026-11-12\tUSD 205.00"
+        ]
+      },
+      {
+        "text": "批次号\t来源\t导入日期\t记录数\t状态\nQA261112-PORT01\tQA261112\t2026-11-12\t1\t已导入",
+        "rows": [
+          "QA261112-PORT01\tQA261112\t2026-11-12\t1\t已导入"
+        ]
+      }
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-BpBAGB_6.js"
+    ],
+    "targetTable": 0
+  },
+  {
+    "id": "finance-port-data-query-0-empty",
+    "route": "/finance/port-data",
+    "formIndex": 0,
+    "label": "报关单号",
+    "mode": "empty",
+    "expected": "目标表0行且显示无匹配与恢复入口",
+    "result": "通过",
+    "baseline": [
+      1,
+      1
+    ],
+    "url": "http://localhost:8080/finance/port-data?port_records_q=UIQA-NOMATCH-B03",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n财务经营\n财务摘要\n经营总览\n收款管理\n付款管理\n付费管理\n核销退税\n杂费管理\n结算核算\n报销管理\n口岸数据\n财务报表\n老板看板\n系统设置\n采购单据\n\n业务模块\n\n口岸数据\n44\n进出口报关数据查询\n报关单号\n报关回单号\n进出口\n全部\n查询\n自动匹配回单\n报关单号\t回单号\t进出口\t商品\t匹配\t核销单\t报关日期\t金额\n\n\n没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选\n报关数据 0 条\n导入批次记录\n批次号\t来源\t导入日期\t记录数\t状态\nQA261112-PORT01\tQA261112\t2026-11-12\t1\t已导入\n共 1 条\n1\n50 条/页\n导入口岸数据\n批次号\n数据来源\n导入日期\n报关数据明细\n报关单号\n报关回单号\n进出口类型\n出口\n商品名称\n报关金额\n币种\n导入数据",
+    "forms": [
+      "报关单号\n报关回单号\n进出口\n全部\n查询\n自动匹配回单",
+      "批次号\n数据来源\n导入日期\n报关数据明细\n报关单号\n报关回单号\n进出口类型\n出口\n商品名称\n报关金额\n币种\n导入数据"
+    ],
+    "tables": [
+      {
+        "text": "报关单号\t回单号\t进出口\t商品\t匹配\t核销单\t报关日期\t金额\n\n\n没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选",
+        "rows": []
+      },
+      {
+        "text": "批次号\t来源\t导入日期\t记录数\t状态\nQA261112-PORT01\tQA261112\t2026-11-12\t1\t已导入",
+        "rows": [
+          "QA261112-PORT01\tQA261112\t2026-11-12\t1\t已导入"
+        ]
+      }
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-BpBAGB_6.js"
+    ],
+    "targetTable": 0
+  },
+  {
+    "id": "finance-port-data-query-0-restore",
+    "route": "/finance/port-data",
+    "formIndex": 0,
+    "label": "报关单号",
+    "mode": "restore",
+    "expected": "目标表恢复原结果",
+    "result": "通过",
+    "baseline": [
+      1,
+      1
+    ],
+    "url": "http://localhost:8080/finance/port-data",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n财务经营\n财务摘要\n经营总览\n收款管理\n付款管理\n付费管理\n核销退税\n杂费管理\n结算核算\n报销管理\n口岸数据\n财务报表\n老板看板\n系统设置\n采购单据\n\n业务模块\n\n口岸数据\n44\n进出口报关数据查询\n报关单号\n报关回单号\n进出口\n全部\n查询\n自动匹配回单\n报关单号\t回单号\t进出口\t商品\t匹配\t核销单\t报关日期\t金额\nQA261112-CD01\tQA261112-CR01\t出口\tQA261112 验收测试围巾\t未匹配\t-\t2026-11-12\tUSD 205.00\n共 1 条\n1\n50 条/页\n报关数据 1 条\n导入批次记录\n批次号\t来源\t导入日期\t记录数\t状态\nQA261112-PORT01\tQA261112\t2026-11-12\t1\t已导入\n共 1 条\n1\n50 条/页\n导入口岸数据\n批次号\n数据来源\n导入日期\n报关数据明细\n报关单号\n报关回单号\n进出口类型\n出口\n商品名称\n报关金额\n币种\n导入数据",
+    "forms": [
+      "报关单号\n报关回单号\n进出口\n全部\n查询\n自动匹配回单",
+      "批次号\n数据来源\n导入日期\n报关数据明细\n报关单号\n报关回单号\n进出口类型\n出口\n商品名称\n报关金额\n币种\n导入数据"
+    ],
+    "tables": [
+      {
+        "text": "报关单号\t回单号\t进出口\t商品\t匹配\t核销单\t报关日期\t金额\nQA261112-CD01\tQA261112-CR01\t出口\tQA261112 验收测试围巾\t未匹配\t-\t2026-11-12\tUSD 205.00",
+        "rows": [
+          "QA261112-CD01\tQA261112-CR01\t出口\tQA261112 验收测试围巾\t未匹配\t-\t2026-11-12\tUSD 205.00"
+        ]
+      },
+      {
+        "text": "批次号\t来源\t导入日期\t记录数\t状态\nQA261112-PORT01\tQA261112\t2026-11-12\t1\t已导入",
+        "rows": [
+          "QA261112-PORT01\tQA261112\t2026-11-12\t1\t已导入"
+        ]
+      }
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-BpBAGB_6.js"
+    ],
+    "targetTable": 0
+  },
+  {
+    "id": "finance-reports-query-0-match",
+    "route": "/finance/reports",
+    "formIndex": 0,
+    "label": "水单号",
+    "mode": "match",
+    "expected": "已有单号应命中",
+    "result": "通过",
+    "baseline": [
+      2
+    ],
+    "url": "http://localhost:8080/finance/reports",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n财务经营\n财务摘要\n经营总览\n收款管理\n付款管理\n付费管理\n核销退税\n杂费管理\n结算核算\n报销管理\n口岸数据\n财务报表\n老板看板\n系统设置\n采购单据\n\n业务模块\n\n财务报表\n44\n财务统计报表\n起始日期\n结束日期\n币种\n水单号\n查询\n导出 CSV\n水单使用明细\n银行水单汇总\n货款支付情况\n费用支付情况\n报关回单催收\n申报退税统计\n水单号\t收款日期\t付款方\t分摊类型\t合同号\t发票号\t分摊金额\t下钻\nBR-MWYV53\t2026-11-12\tQA261112 测试客户\t合同分摊\tEC-F8D7RX\t-\tUSD 60.00\t\n来 源\n\nBR-MWYV53\t2026-11-12\tQA261112 测试客户\t合同分摊\tEC-F8D7RX\t-\tUSD 60.00\t\n来 源",
+    "forms": [
+      "起始日期\n结束日期\n币种\n水单号\n查询\n导出 CSV"
+    ],
+    "tables": [
+      {
+        "text": "水单号\t收款日期\t付款方\t分摊类型\t合同号\t发票号\t分摊金额\t下钻\nBR-MWYV53\t2026-11-12\tQA261112 测试客户\t合同分摊\tEC-F8D7RX\t-\tUSD 60.00\t\n来 源\n\nBR-MWYV53\t2026-11-12\tQA261112 测试客户\t合同分摊\tEC-F8D7RX\t-\tUSD 60.00\t\n来 源",
+        "rows": [
+          "BR-MWYV53\t2026-11-12\tQA261112 测试客户\t合同分摊\tEC-F8D7RX\t-\tUSD 60.00\t\n来 源",
+          "BR-MWYV53\t2026-11-12\tQA261112 测试客户\t合同分摊\tEC-F8D7RX\t-\tUSD 60.00\t\n来 源"
+        ]
+      }
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-BpBAGB_6.js"
+    ],
+    "targetTable": 0
+  },
+  {
+    "id": "finance-reports-query-0-empty",
+    "route": "/finance/reports",
+    "formIndex": 0,
+    "label": "水单号",
+    "mode": "empty",
+    "expected": "目标表0行且显示无匹配与恢复入口",
+    "result": "通过",
+    "baseline": [
+      2
+    ],
+    "url": "http://localhost:8080/finance/reports",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n财务经营\n财务摘要\n经营总览\n收款管理\n付款管理\n付费管理\n核销退税\n杂费管理\n结算核算\n报销管理\n口岸数据\n财务报表\n老板看板\n系统设置\n采购单据\n\n业务模块\n\n财务报表\n44\n财务统计报表\n起始日期\n结束日期\n币种\n水单号\n查询\n导出 CSV\n水单使用明细\n银行水单汇总\n货款支付情况\n费用支付情况\n报关回单催收\n申报退税统计\n水单号\t收款日期\t付款方\t分摊类型\t合同号\t发票号\t分摊金额\t下钻\n\n\n没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选",
+    "forms": [
+      "起始日期\n结束日期\n币种\n水单号\n查询\n导出 CSV"
+    ],
+    "tables": [
+      {
+        "text": "水单号\t收款日期\t付款方\t分摊类型\t合同号\t发票号\t分摊金额\t下钻\n\n\n没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选",
+        "rows": []
+      }
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-BpBAGB_6.js"
+    ],
+    "targetTable": 0
+  },
+  {
+    "id": "finance-reports-query-0-restore",
+    "route": "/finance/reports",
+    "formIndex": 0,
+    "label": "水单号",
+    "mode": "restore",
+    "expected": "目标表恢复原结果",
+    "result": "通过",
+    "baseline": [
+      2
+    ],
+    "url": "http://localhost:8080/finance/reports",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n财务经营\n财务摘要\n经营总览\n收款管理\n付款管理\n付费管理\n核销退税\n杂费管理\n结算核算\n报销管理\n口岸数据\n财务报表\n老板看板\n系统设置\n采购单据\n\n业务模块\n\n财务报表\n44\n财务统计报表\n起始日期\n结束日期\n币种\n水单号\n查询\n导出 CSV\n水单使用明细\n银行水单汇总\n货款支付情况\n费用支付情况\n报关回单催收\n申报退税统计\n水单号\t收款日期\t付款方\t分摊类型\t合同号\t发票号\t分摊金额\t下钻\nBR-MWYV53\t2026-11-12\tQA261112 测试客户\t合同分摊\tEC-F8D7RX\t-\tUSD 60.00\t\n来 源\n\nBR-MWYV53\t2026-11-12\tQA261112 测试客户\t合同分摊\tEC-F8D7RX\t-\tUSD 60.00\t\n来 源",
+    "forms": [
+      "起始日期\n结束日期\n币种\n水单号\n查询\n导出 CSV"
+    ],
+    "tables": [
+      {
+        "text": "水单号\t收款日期\t付款方\t分摊类型\t合同号\t发票号\t分摊金额\t下钻\nBR-MWYV53\t2026-11-12\tQA261112 测试客户\t合同分摊\tEC-F8D7RX\t-\tUSD 60.00\t\n来 源\n\nBR-MWYV53\t2026-11-12\tQA261112 测试客户\t合同分摊\tEC-F8D7RX\t-\tUSD 60.00\t\n来 源",
+        "rows": [
+          "BR-MWYV53\t2026-11-12\tQA261112 测试客户\t合同分摊\tEC-F8D7RX\t-\tUSD 60.00\t\n来 源",
+          "BR-MWYV53\t2026-11-12\tQA261112 测试客户\t合同分摊\tEC-F8D7RX\t-\tUSD 60.00\t\n来 源"
+        ]
+      }
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-BpBAGB_6.js"
+    ],
+    "targetTable": 0
+  },
+  {
+    "id": "system-audit-logs-query-0-match",
+    "route": "/system/audit-logs",
+    "formIndex": 0,
+    "label": "单号 / 关键字",
+    "mode": "match",
+    "expected": "已有单号应命中",
+    "result": "通过",
+    "baseline": [
+      50
+    ],
+    "url": "http://localhost:8080/system/audit-logs",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n财务经营\n系统设置\n组织管理\nMCP 接入\n审计日志\n采购单据\n\n业务模块\n\n写操作审计流水\n44\n审计日志\n导出 CSV\n\n仅记录写操作，查询与导出仅超级管理员可用。\n\n操作人\n模块\n全部模块\n动作\n全部动作\n单号 / 关键字\n日期范围\n查 询\n重 置\n时间\t操作人\t模块\t动作\t单号\t摘要\n\n时间\n\t\n操作人\n\t\n模块\n\t\n动作\n\t\n单号\n\t\n摘要\n\n2026-11-19 15:20\t\n系统管理员\nu-baeac30b5127ebdb\n\t合作伙伴\t新增\tUIQA-ACC-P04\t新增合作伙伴\n共 1 条\n1\n50 条/页",
+    "forms": [
+      "操作人\n模块\n全部模块\n动作\n全部动作\n单号 / 关键字\n日期范围\n查 询\n重 置"
+    ],
+    "tables": [
+      {
+        "text": "时间\t操作人\t模块\t动作\t单号\t摘要\n\n时间\n\t\n操作人\n\t\n模块\n\t\n动作\n\t\n单号\n\t\n摘要\n\n2026-11-19 15:20\t\n系统管理员\nu-baeac30b5127ebdb\n\t合作伙伴\t新增\tUIQA-ACC-P04\t新增合作伙伴",
+        "rows": [
+          "2026-11-19 15:20\t\n系统管理员\nu-baeac30b5127ebdb\n\t合作伙伴\t新增\tUIQA-ACC-P04\t新增合作伙伴"
+        ]
+      }
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-BpBAGB_6.js"
+    ],
+    "targetTable": 0
+  },
+  {
+    "id": "system-audit-logs-query-0-empty",
+    "route": "/system/audit-logs",
+    "formIndex": 0,
+    "label": "单号 / 关键字",
+    "mode": "empty",
+    "expected": "目标表0行且显示无匹配与恢复入口",
+    "result": "通过",
+    "baseline": [
+      50
+    ],
+    "url": "http://localhost:8080/system/audit-logs",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n财务经营\n系统设置\n组织管理\nMCP 接入\n审计日志\n采购单据\n\n业务模块\n\n写操作审计流水\n44\n审计日志\n导出 CSV\n\n仅记录写操作，查询与导出仅超级管理员可用。\n\n操作人\n模块\n全部模块\n动作\n全部动作\n单号 / 关键字\n日期范围\n查 询\n重 置\n时间\t操作人\t模块\t动作\t单号\t摘要\n\n时间\n\t\n操作人\n\t\n模块\n\t\n动作\n\t\n单号\n\t\n摘要\n\n\n\n没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选",
+    "forms": [
+      "操作人\n模块\n全部模块\n动作\n全部动作\n单号 / 关键字\n日期范围\n查 询\n重 置"
+    ],
+    "tables": [
+      {
+        "text": "时间\t操作人\t模块\t动作\t单号\t摘要\n\n时间\n\t\n操作人\n\t\n模块\n\t\n动作\n\t\n单号\n\t\n摘要\n\n\n\n没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选",
+        "rows": []
+      }
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-BpBAGB_6.js"
+    ],
+    "targetTable": 0
+  },
+  {
+    "id": "system-audit-logs-query-0-restore",
+    "route": "/system/audit-logs",
+    "formIndex": 0,
+    "label": "单号 / 关键字",
+    "mode": "restore",
+    "expected": "目标表恢复原结果",
+    "result": "通过",
+    "baseline": [
+      50
+    ],
+    "url": "http://localhost:8080/system/audit-logs",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n财务经营\n系统设置\n组织管理\nMCP 接入\n审计日志\n采购单据\n\n业务模块\n\n写操作审计流水\n44\n审计日志\n导出 CSV\n\n仅记录写操作，查询与导出仅超级管理员可用。\n\n操作人\n模块\n全部模块\n动作\n全部动作\n单号 / 关键字\n日期范围\n查 询\n重 置\n时间\t操作人\t模块\t动作\t单号\t摘要\n\n时间\n\t\n操作人\n\t\n模块\n\t\n动作\n\t\n单号\n\t\n摘要\n\n2026-11-19 15:20\t\n系统管理员\nu-baeac30b5127ebdb\n\t合作伙伴\t新增\tUIQA-ACC-P04\t新增合作伙伴\n2026-11-19 15:20\t\n系统管理员\nu-baeac30b5127ebdb\n\t客户\t新增\tUIQA-ACC-P03\t新增客户\n2026-11-19 11:02\t\n系统管理员\nu-baeac30b5127ebdb\n\t商品\t修改\tUIQA-NAMES-01\t修改商品\n2026-11-18 20:10\t\n系统管理员\nu-baeac30b5127ebdb\n\t商品\t修改\tUIQA-20261117-05-P01\t修改商品\n2026-11-18 20:08\t\n系统管理员\nu-baeac30b5127ebdb\n\t商品\t新增\tUIQA-ACC-01\t新增商品\n2026-11-18 19:36\t\n系统管理员\nu-baeac30b5127ebdb\n\t商品\t新增\tUIQA-NAMES-01\t新增商品\n2026-11-18 01:36\t\n系统管理员\nu-baeac30b5127ebdb\n\t商品\t新增\tUIQA-20261117-05-P17\t新增商品\n2026-11-17 19:45\t\n系统管理员\nu-baeac30b5127ebdb\n\t商品\t修改\tUIQA-20261117-05-P02\t修改商品\n2026-11-17 16:51\t\n系统管理员\nu-baeac30b5127ebdb\n\t合作伙伴\t修改\tUIQA-20261117-05-B01\t修改合作伙伴\n2026-11-17 16:47\t\n系统管理员\nu-baeac30b5127ebdb\n\t合作伙伴\t新增\tUIQA-20261117-05-B01\t新增合作伙伴\n2026-11-17 16:47\t\n系统管理员\nu-baeac30b5127ebdb\n\t客户\t新增\tUIQA-20261117-05-C01\t新增客户\n2026-11-17 16:39\t\n系统管理员\nu-baeac30b5127ebdb\n\t供应商\t新增\tUIQA-20261117-05-S01\t新增供应商\n2026-11-17 15:57\t\n演示财务主管\nu-finance-manager\n\t付款\t通过\tPR-PG3X2P\t审批通过付款申请\n2026-11-17 15:41\t\n系统管理员\nu-baeac30b5127ebdb\n\t付款\t提交\tPR-PG3X2P\t提交付款申请\n2026-11-17 15:14\t\n系统管理员\nu-baeac30b5127ebdb\n\t商品\t修改\tUIQA-20261117-05-P01\t修改商品\n2026-11-17 15:12\t\n系统管理员\nu-baeac30b5127ebdb\n\t商品\t修改\tUIQA-20261117-05-P01\t修改商品\n2026-11-17 15:11\t\n系统管理员\nu-baeac30b5127ebdb\n\t商品\t修改\tUIQA-20261117-05-P01\t修改商品\n2026-11-17 15:10\t\n系统管理员\nu-baeac30b5127ebdb\n\t商品\t修改\tUIQA-20261117-05-P01\t修改商品\n2026-11-17 15:06\t\n系统管理员\nu-baeac30b5127ebdb\n\t商品\t新增\tUIQA-20261117-05-P01\t新增商品\n2026-11-14 20:29\t\n系统管理员\nu-baeac30b5127ebdb\n\t商品\t修改\tUI261114-IMG01\t修改商品\n2026-11-14 20:29\t\n系统管理员\nu-baeac30b5127ebdb\n\t商品\t修改\tUI261114-IMG01\t修改商品\n2026-11-14 20:05\t\n系统管理员\nu-baeac30b5127ebdb\n\t商品\t新增\tUI261114-IMG\t新增商品\n2026-11-14 18:58\t\n系统管理员\nu-baeac30b5127ebdb\n\t商品\t新增\tUI261114-IMG01\t新增商品\n2026-11-14 18:16\t\n系统管理员\nu-baeac30b5127ebdb\n\t商品\t新增\tUI261114-P01\t新增商品\n2026-11-14 18:14\t\n系统管理员\nu-baeac30b5127ebdb\n\t合作伙伴\t新增\tUI261114-B01\t新增合作伙伴\n2026-11-14 18:12\t\n系统管理员\nu-baeac30b5127ebdb\n\t供应商\t新增\tUI261114-S01\t新增供应商\n2026-11-14 18:11\t\n系统管理员\nu-baeac30b5127ebdb\n\t客户\t新增\tUI261114-C01\t新增客户\n2026-11-12 19:28\t\n演示业务主管\nu-001\n\t报价\t通过\tQT-A33KVZ\t审批通过报价\n2026-11-12 19:28\t\n系统管理员\nu-baeac30b5127ebdb\n\t报价\t提交\tQT-A33KVZ\t提交报价\n2026-11-12 19:28\t\n演示业务主管\nu-001\n\t报价\t驳回\tQT-A33KVZ\t驳回报价\n2026-11-12 19:28\t\n系统管理员\nu-baeac30b5127ebdb\n\t报价\t提交\tQT-A33KVZ\t提交报价\n2026-11-12 19:26\t\n演示财务主管\nu-finance-manager\n\t报销\t通过\tQA261112-RB01\t审批通过报销单\n2026-11-12 19:26\t\n系统管理员\nu-baeac30b5127ebdb\n\t报销\t提交\tQA261112-RB01\t提交报销单\n2026-11-12 19:26\t\n演示财务主管\nu-finance-manager\n\t付费\t通过\tFPR-G7WTAX\t审批通过付费申请\n2026-11-12 19:26\t\n系统管理员\nu-baeac30b5127ebdb\n\t付费\t提交\tFPR-G7WTAX\t提交付费申请\n2026-11-12 19:26\t\n系统管理员\nu-baeac30b5127ebdb\n\t合作伙伴\t新增\tQA261112-F01\t新增合作伙伴\n2026-11-12 19:24\t\n演示业务主管\nu-001\n\t寄样\t通过\tSD-CXE849\t审批通过寄样单\n2026-11-12 19:24\t\n系统管理员\nu-baeac30b5127ebdb\n\t寄样\t提交\tSD-CXE849\t提交寄样单\n2026-11-12 19:21\t\n演示财务主管\nu-finance-manager\n\t付款\t通过\tPR-ZAWWF6\t审批通过付款申请\n2026-11-12 19:21\t\n演示财务主管\nu-finance-manager\n\t付款\t通过\tPR-GZN8H6\t审批通过付款申请\n2026-11-12 19:21\t\n系统管理员\nu-baeac30b5127ebdb\n\t付款\t提交\tPR-ZAWWF6\t提交付款申请\n2026-11-12 19:21\t\n系统管理员\nu-baeac30b5127ebdb\n\t付款\t提交\tPR-GZN8H6\t提交付款申请\n2026-11-12 19:20\t\n演示业务主管\nu-001\n\t出库\t通过\tXP-OUT-33A95C\t审批通过出库单\n2026-11-12 19:20\t\n系统管理员\nu-baeac30b5127ebdb\n\t出库\t提交\tXP-OUT-33A95C\t提交出库单\n2026-11-12 19:18\t\n演示业务主管\nu-001\n\t盘点单\t通过\tST-Z5VPWB\t审批盘点单并调整库存\n2026-11-12 19:18\t\n系统管理员\nu-baeac30b5127ebdb\n\t盘点单\t提交\tST-Z5VPWB\t提交盘点单\n2026-11-12 19:17\t\n演示业务主管\nu-001\n\t出货\t通过\tSP-DAEPEG\t审批通过出货明细\n2026-11-12 19:17\t\n系统管理员\nu-baeac30b5127ebdb\n\t出货\t提交\tSP-DAEPEG\t提交出货明细\n2026-11-12 19:17\t\n演示业务主管\nu-001\n\t入库\t通过\tXP-IN-MVU9CU\t审批通过入库单\n2026-11-12 19:17\t\n系统管理员\nu-baeac30b5127ebdb\n\t入库\t提交\tXP-IN-MVU9CU\t提交入库单\n共 58 条\n1\n2\n50 条/页",
+    "forms": [
+      "操作人\n模块\n全部模块\n动作\n全部动作\n单号 / 关键字\n日期范围\n查 询\n重 置"
+    ],
+    "tables": [
+      {
+        "text": "时间\t操作人\t模块\t动作\t单号\t摘要\n\n时间\n\t\n操作人\n\t\n模块\n\t\n动作\n\t\n单号\n\t\n摘要\n\n2026-11-19 15:20\t\n系统管理员\nu-baeac30b5127ebdb\n\t合作伙伴\t新增\tUIQA-ACC-P04\t新增合作伙伴\n2026-11-19 15:20\t\n系统管理员\nu-baeac30b5127ebdb\n\t客户\t新增\tUIQA-ACC-P03\t新增客户\n2026-11-19 11:02\t\n系统管理员\nu-baeac30b5127ebdb\n\t商品\t修改\tUIQA-NAMES-01\t修改商品\n2026-11-18 20:10\t\n系统管理员\nu-baeac30b5127ebdb\n\t商品\t修改\tUIQA-20261117-05-P01\t修改商品\n2026-11-18 20:08\t\n系统管理员\nu-baeac30b5127ebdb\n\t商品\t新增\tUIQA-ACC-01\t新增商品\n2026-11-18 19:36\t\n系统管理员\nu-baeac30b5127ebdb\n\t商品\t新增\tUIQA-NAMES-01\t新增商品\n2026-11-18 01:36\t\n系统管理员\nu-baeac30b5127ebdb\n\t商品\t新增\tUIQA-20261117-05-P17\t新增商品\n2026-11-17 19:45\t\n系统管理员\nu-baeac30b5127ebdb\n\t商品\t修改\tUIQA-20261117-05-P02\t修改商品\n2026-11-17 16:51\t\n系统管理员\nu-baeac30b5127ebdb\n\t合作伙伴\t修改\tUIQA-20261117-05-B01\t修改合作伙伴\n2026-11-17 16:47\t\n系统管理员\nu-baeac30b5127ebdb\n\t合作伙伴\t新增\tUIQA-20261117-05-B01\t新增合作伙伴\n2026-11-17 16:47\t\n系统管理员\nu-baeac30b5127ebdb\n\t客户\t新增\tUIQA-20261117-05-C01\t新增客户\n2026-11-17 16:39\t\n系统管理员\nu-baeac30b5127ebdb\n\t供应商\t新增\tUIQA-20261117-05-S01\t新增供应商\n2026-11-17 15:57\t\n演示财务主管\nu-finance-manager\n\t付款\t通过\tPR-PG3X2P\t审批通过付款申请\n2026-11-17 15:41\t\n系统管理员\nu-baeac30b5127ebdb\n\t付款\t提交\tPR-PG3X2P\t提交付款申请\n2026-11-17 15:14\t\n系统管理员\nu-baeac30b5127ebdb\n\t商品\t修改\tUIQA-20261117-05-P01\t修改商品\n2026-11-17 15:12\t\n系统管理员\nu-baeac30b5127ebdb\n\t商品\t修改\tUIQA-20261117-05-P01\t修改商品\n2026-11-17 15:11\t\n系统管理员\nu-baeac30b5127ebdb\n\t商品\t修改\tUIQA-20261117-05-P01\t修改商品\n2026-11-17 15:10\t\n系统管理员\nu-baeac30b5127ebdb\n\t商品\t修改\tUIQA-20261117-05-P01\t修改商品\n2026-11-17 15:06\t\n系统管理员\nu-baeac30b5127ebdb\n\t商品\t新增\tUIQA-20261117-05-P01\t新增商品\n2026-11-14 20:29\t\n系统管理员\nu-baeac30b5127ebdb\n\t商品\t修改\tUI261114-IMG01\t修改商品\n2026-11-14 20:29\t\n系统管理员\nu-baeac30b5127ebdb\n\t商品\t修改\tUI261114-IMG01\t修改商品\n2026-11-14 20:05\t\n系统管理员\nu-baeac30b5127ebdb\n\t商品\t新增\tUI261114-IMG\t新增商品\n2026-11-14 18:58\t\n系统管理员\nu-baeac30b5127ebdb\n\t商品\t新增\tUI261114-IMG01\t新增商品\n2026-11-14 18:16\t\n系统管理员\nu-baeac30b5127ebdb\n\t商品\t新增\tUI261114-P01\t新增商品\n2026-11-14 18:14\t\n系统管理员\nu-baeac30b5127ebdb\n\t合作伙伴\t新增\tUI261114-B01\t新增合作伙伴\n2026-11-14 18:12\t\n系统管理员\nu-baeac30b5127ebdb\n\t供应商\t新增\tUI261114-S01\t新增供应商\n2026-11-14 18:11\t\n系统管理员\nu-baeac30b5127ebdb\n\t客户\t新增\tUI261114-C01\t新增客户\n2026-11-12 19:28\t\n演示业务主管\nu-001\n\t报价\t通过\tQT-A33KVZ\t审批通过报价\n2026-11-12 19:28\t\n系统管理员\nu-baeac30b5127ebdb\n\t报价\t提交\tQT-A33KVZ\t提交报价\n2026-11-12 19:28\t\n演示业务主管\nu-001\n\t报价\t驳回\tQT-A33KVZ\t驳回报价\n2026-11-12 19:28\t\n系统管理员\nu-baeac30b5127ebdb\n\t报价\t提交\tQT-A33KVZ\t提交报价\n2026-11-12 19:26\t\n演示财务主管\nu-finance-manager\n\t报销\t通过\tQA261112-RB01\t审批通过报销单\n2026-11-12 19:26\t\n系统管理员\nu-baeac30b5127ebdb\n\t报销\t提交\tQA261112-RB01\t提交报销单\n2026-11-12 19:26\t\n演示财务主管\nu-finance-manager\n\t付费\t通过\tFPR-G7WTAX\t审批通过付费申请\n2026-11-12 19:26\t\n系统管理员\nu-baeac30b5127ebdb\n\t付费\t提交\tFPR-G7WTAX\t提交付费申请\n2026-11-12 19:26\t\n系统管理员\nu-baeac30b5127ebdb\n\t合作伙伴\t新增\tQA261112-F01\t新增合作伙伴\n2026-11-12 19:24\t\n演示业务主管\nu-001\n\t寄样\t通过\tSD-CXE849\t审批通过寄样单\n2026-11-12 19:24\t\n系统管理员\nu-baeac30b5127ebdb\n\t寄样\t提交\tSD-CXE849\t提交寄样单\n2026-11-12 19:21\t\n演示财务主管\nu-finance-manager\n\t付款\t通过\tPR-ZAWWF6\t审批通过付款申请\n2026-11-12 19:21\t\n演示财务主管\nu-finance-manager\n\t付款\t通过\tPR-GZN8H6\t审批通过付款申请\n2026-11-12 19:21\t\n系统管理员\nu-baeac30b5127ebdb\n\t付款\t提交\tPR-ZAWWF6\t提交付款申请\n2026-11-12 19:21\t\n系统管理员\nu-baeac30b5127ebdb\n\t付款\t提交\tPR-GZN8H6\t提交付款申请\n2026-11-12 19:20\t\n演示业务主管\nu-001\n\t出库\t通过\tXP-OUT-33A95C\t审批通过出库单\n2026-11-12 19:20\t\n系统管理员\nu-baeac30b5127ebdb\n\t出库\t提交\tXP-OUT-33A95C\t提交出库单\n2026-11-12 19:18\t\n演示业务主管\nu-001\n\t盘点单\t通过\tST-Z5VPWB\t审批盘点单并调整库存\n2026-11-12 19:18\t\n系统管理员\nu-baeac30b5127ebdb\n\t盘点单\t提交\tST-Z5VPWB\t提交盘点单\n2026-11-12 19:17\t\n演示业务主管\nu-001\n\t出货\t通过\tSP-DAEPEG\t审批通过出货明细\n2026-11-12 19:17\t\n系统管理员\nu-baeac30b5127ebdb\n\t出货\t提交\tSP-DAEPEG\t提交出货明细\n2026-11-12 19:17\t\n演示业务主管\nu-001\n\t入库\t通过\tXP-IN-MVU9CU\t审批通过入库单\n2026-11-12 19:17\t\n系统管理员\nu-baeac30b5127ebdb\n\t入库\t提交\tXP-IN-MVU9CU\t提交入库单",
+        "rows": [
+          "2026-11-19 15:20\t\n系统管理员\nu-baeac30b5127ebdb\n\t合作伙伴\t新增\tUIQA-ACC-P04\t新增合作伙伴",
+          "2026-11-19 15:20\t\n系统管理员\nu-baeac30b5127ebdb\n\t客户\t新增\tUIQA-ACC-P03\t新增客户",
+          "2026-11-19 11:02\t\n系统管理员\nu-baeac30b5127ebdb\n\t商品\t修改\tUIQA-NAMES-01\t修改商品",
+          "2026-11-18 20:10\t\n系统管理员\nu-baeac30b5127ebdb\n\t商品\t修改\tUIQA-20261117-05-P01\t修改商品",
+          "2026-11-18 20:08\t\n系统管理员\nu-baeac30b5127ebdb\n\t商品\t新增\tUIQA-ACC-01\t新增商品",
+          "2026-11-18 19:36\t\n系统管理员\nu-baeac30b5127ebdb\n\t商品\t新增\tUIQA-NAMES-01\t新增商品",
+          "2026-11-18 01:36\t\n系统管理员\nu-baeac30b5127ebdb\n\t商品\t新增\tUIQA-20261117-05-P17\t新增商品",
+          "2026-11-17 19:45\t\n系统管理员\nu-baeac30b5127ebdb\n\t商品\t修改\tUIQA-20261117-05-P02\t修改商品",
+          "2026-11-17 16:51\t\n系统管理员\nu-baeac30b5127ebdb\n\t合作伙伴\t修改\tUIQA-20261117-05-B01\t修改合作伙伴",
+          "2026-11-17 16:47\t\n系统管理员\nu-baeac30b5127ebdb\n\t合作伙伴\t新增\tUIQA-20261117-05-B01\t新增合作伙伴",
+          "2026-11-17 16:47\t\n系统管理员\nu-baeac30b5127ebdb\n\t客户\t新增\tUIQA-20261117-05-C01\t新增客户",
+          "2026-11-17 16:39\t\n系统管理员\nu-baeac30b5127ebdb\n\t供应商\t新增\tUIQA-20261117-05-S01\t新增供应商",
+          "2026-11-17 15:57\t\n演示财务主管\nu-finance-manager\n\t付款\t通过\tPR-PG3X2P\t审批通过付款申请",
+          "2026-11-17 15:41\t\n系统管理员\nu-baeac30b5127ebdb\n\t付款\t提交\tPR-PG3X2P\t提交付款申请",
+          "2026-11-17 15:14\t\n系统管理员\nu-baeac30b5127ebdb\n\t商品\t修改\tUIQA-20261117-05-P01\t修改商品",
+          "2026-11-17 15:12\t\n系统管理员\nu-baeac30b5127ebdb\n\t商品\t修改\tUIQA-20261117-05-P01\t修改商品",
+          "2026-11-17 15:11\t\n系统管理员\nu-baeac30b5127ebdb\n\t商品\t修改\tUIQA-20261117-05-P01\t修改商品",
+          "2026-11-17 15:10\t\n系统管理员\nu-baeac30b5127ebdb\n\t商品\t修改\tUIQA-20261117-05-P01\t修改商品",
+          "2026-11-17 15:06\t\n系统管理员\nu-baeac30b5127ebdb\n\t商品\t新增\tUIQA-20261117-05-P01\t新增商品",
+          "2026-11-14 20:29\t\n系统管理员\nu-baeac30b5127ebdb\n\t商品\t修改\tUI261114-IMG01\t修改商品",
+          "2026-11-14 20:29\t\n系统管理员\nu-baeac30b5127ebdb\n\t商品\t修改\tUI261114-IMG01\t修改商品",
+          "2026-11-14 20:05\t\n系统管理员\nu-baeac30b5127ebdb\n\t商品\t新增\tUI261114-IMG\t新增商品",
+          "2026-11-14 18:58\t\n系统管理员\nu-baeac30b5127ebdb\n\t商品\t新增\tUI261114-IMG01\t新增商品",
+          "2026-11-14 18:16\t\n系统管理员\nu-baeac30b5127ebdb\n\t商品\t新增\tUI261114-P01\t新增商品",
+          "2026-11-14 18:14\t\n系统管理员\nu-baeac30b5127ebdb\n\t合作伙伴\t新增\tUI261114-B01\t新增合作伙伴",
+          "2026-11-14 18:12\t\n系统管理员\nu-baeac30b5127ebdb\n\t供应商\t新增\tUI261114-S01\t新增供应商",
+          "2026-11-14 18:11\t\n系统管理员\nu-baeac30b5127ebdb\n\t客户\t新增\tUI261114-C01\t新增客户",
+          "2026-11-12 19:28\t\n演示业务主管\nu-001\n\t报价\t通过\tQT-A33KVZ\t审批通过报价",
+          "2026-11-12 19:28\t\n系统管理员\nu-baeac30b5127ebdb\n\t报价\t提交\tQT-A33KVZ\t提交报价",
+          "2026-11-12 19:28\t\n演示业务主管\nu-001\n\t报价\t驳回\tQT-A33KVZ\t驳回报价",
+          "2026-11-12 19:28\t\n系统管理员\nu-baeac30b5127ebdb\n\t报价\t提交\tQT-A33KVZ\t提交报价",
+          "2026-11-12 19:26\t\n演示财务主管\nu-finance-manager\n\t报销\t通过\tQA261112-RB01\t审批通过报销单",
+          "2026-11-12 19:26\t\n系统管理员\nu-baeac30b5127ebdb\n\t报销\t提交\tQA261112-RB01\t提交报销单",
+          "2026-11-12 19:26\t\n演示财务主管\nu-finance-manager\n\t付费\t通过\tFPR-G7WTAX\t审批通过付费申请",
+          "2026-11-12 19:26\t\n系统管理员\nu-baeac30b5127ebdb\n\t付费\t提交\tFPR-G7WTAX\t提交付费申请",
+          "2026-11-12 19:26\t\n系统管理员\nu-baeac30b5127ebdb\n\t合作伙伴\t新增\tQA261112-F01\t新增合作伙伴",
+          "2026-11-12 19:24\t\n演示业务主管\nu-001\n\t寄样\t通过\tSD-CXE849\t审批通过寄样单",
+          "2026-11-12 19:24\t\n系统管理员\nu-baeac30b5127ebdb\n\t寄样\t提交\tSD-CXE849\t提交寄样单",
+          "2026-11-12 19:21\t\n演示财务主管\nu-finance-manager\n\t付款\t通过\tPR-ZAWWF6\t审批通过付款申请",
+          "2026-11-12 19:21\t\n演示财务主管\nu-finance-manager\n\t付款\t通过\tPR-GZN8H6\t审批通过付款申请",
+          "2026-11-12 19:21\t\n系统管理员\nu-baeac30b5127ebdb\n\t付款\t提交\tPR-ZAWWF6\t提交付款申请",
+          "2026-11-12 19:21\t\n系统管理员\nu-baeac30b5127ebdb\n\t付款\t提交\tPR-GZN8H6\t提交付款申请",
+          "2026-11-12 19:20\t\n演示业务主管\nu-001\n\t出库\t通过\tXP-OUT-33A95C\t审批通过出库单",
+          "2026-11-12 19:20\t\n系统管理员\nu-baeac30b5127ebdb\n\t出库\t提交\tXP-OUT-33A95C\t提交出库单",
+          "2026-11-12 19:18\t\n演示业务主管\nu-001\n\t盘点单\t通过\tST-Z5VPWB\t审批盘点单并调整库存",
+          "2026-11-12 19:18\t\n系统管理员\nu-baeac30b5127ebdb\n\t盘点单\t提交\tST-Z5VPWB\t提交盘点单",
+          "2026-11-12 19:17\t\n演示业务主管\nu-001\n\t出货\t通过\tSP-DAEPEG\t审批通过出货明细",
+          "2026-11-12 19:17\t\n系统管理员\nu-baeac30b5127ebdb\n\t出货\t提交\tSP-DAEPEG\t提交出货明细",
+          "2026-11-12 19:17\t\n演示业务主管\nu-001\n\t入库\t通过\tXP-IN-MVU9CU\t审批通过入库单",
+          "2026-11-12 19:17\t\n系统管理员\nu-baeac30b5127ebdb\n\t入库\t提交\tXP-IN-MVU9CU\t提交入库单"
+        ]
+      }
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-BpBAGB_6.js"
+    ],
+    "targetTable": 0
+  }
+]

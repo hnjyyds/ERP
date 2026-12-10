@@ -1,0 +1,129 @@
+dialog "新增样品"
+      button "Close" [ref=13849, loc=css:button[aria-label="Close"]]
+        container "关闭"
+          image "close"
+            svg_root
+      text "新增样品"
+      form [ref=13850]
+        container
+          text "样品编号"
+          textbox [ref=13851, loc=css:input[placeholder="系统自动生成"]]
+            text "系统自动生成"
+        container
+          text "样品分类"
+          container
+            container "确认样"
+              text "确认样"
+              comboboxgrouping [ref=13852]
+            image "down"
+              svg_root
+        container
+          text "样品状态"
+          container
+            container "已登记"
+              text "已登记"
+              comboboxgrouping [ref=13853]
+            image "down"
+              svg_root
+        container
+          text "收样数量"
+          spinbutton [ref=13854]
+            text "1"
+        container
+          text "收样日期"
+          textbox [ref=13855]
+            spinbutton "年" [ref=13856]
+              text "2026"
+            text "/"
+            spinbutton "月" [ref=13857]
+              text "12"
+            text "/"
+            spinbutton "日" [ref=13858]
+              text "07"
+        container
+          text "提交日期"
+          textbox [ref=13859]
+            spinbutton "年" [ref=13860]
+              text "2026"
+            text "/"
+            spinbutton "月" [ref=13861]
+              text "12"
+            text "/"
+            spinbutton "日" [ref=13862]
+              text "07"
+        container
+          text "产品"
+          container
+            container
+              text "输入关键词搜索"
+              comboboxgrouping "产品" [ref=13863, loc=css:input[aria-label="产品"]]
+            image "down"
+              svg_root
+        container
+          text "客户货号"
+          textbox [ref=13864]
+        container
+          text "供应商货号"
+          textbox [ref=13865]
+        container
+          text "客户"
+          container
+            container
+              text "输入关键词搜索"
+              comboboxgrouping "客户" [ref=13866]
+            image "down"
+              svg_root
+        container
+          text "供应商"
+          container
+            container
+              text "输入关键词搜索"
+              comboboxgrouping "供应商" [ref=13867, loc=css:input[aria-label="供应商"]]
+            image "down"
+              svg_root
+        container
+          text "采购合同号"
+          textbox [ref=13868]
+        container
+          text "单位"
+          textbox [ref=13869]
+            text "pcs"
+        container
+          text "样品来源"
+          container
+            container "打样单"
+              text "打样单"
+              comboboxgrouping [ref=13870]
+            image "down"
+              svg_root
+        container
+          text "来源单号"
+          textbox [ref=13871]
+        container
+          text "样品说明"
+          textbox [ref=13872]
+        text "样品图片"
+        container
+          container
+            text "样品图片"
+            button [ref=13873, loc=role:button[name="上传图片"]]
+              svg_root
+              text "上传图片"
+          paragraph
+            text "尚未上传样品图片"
+          container
+            text "图片说明"
+            textbox [ref=13874]
+        container
+          button [ref=13875, loc=role:button[name="取消"]]
+            text "取消"
+          button [ref=13876, loc=role:button[name="按当前表单导入"]]
+            text "按当前表单导入"
+          button [ref=13877]
+            text "新增样品"
+  svg_root
+  svg_root
+  svg_root
+  svg_root
+  svg_root
+  svg_root

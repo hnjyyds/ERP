@@ -1,0 +1,414 @@
+
+> xinpei-trade-frontend@0.1.0 test
+> vitest run src/app/pages/__tests__/FinancePage.test.tsx src/app/pages/__tests__/DashboardPage.test.tsx src/app/pages/__tests__/DashboardScheduleEdit.test.tsx src/app/pages/__tests__/DashboardShortcuts.test.tsx src/app/pages/__tests__/DashboardTodoActions.test.tsx src/app/__tests__/App.navigation.test.tsx --maxWorkers=2
+
+
+ RUN  v4.1.9 /Users/dev/Documents/新裴贸易/frontend
+
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+ ❯ src/app/pages/__tests__/FinancePage.test.tsx (30 tests | 1 failed) 9159ms
+     × overview首次读取失败不显示零统计，重试恢复真实汇总 1120ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/app/pages/__tests__/FinancePage.test.tsx > FinancePage > overview首次读取失败不显示零统计，重试恢复真实汇总
+TestingLibraryElementError: Found multiple elements with the text: 出货单
+
+Here are the matching elements:
+
+Ignored nodes: comments, script, style
+[36m<span[39m
+  [33mclass[39m=[32m"metric-label"[39m
+[36m>[39m
+  [0m出货单[0m
+[36m</span>[39m
+
+Ignored nodes: comments, script, style
+[36m<th[39m
+  [33mclass[39m=[32m"ant-table-cell"[39m
+  [33mscope[39m=[32m"col"[39m
+[36m>[39m
+  [0m出货单[0m
+[36m</th>[39m
+
+Ignored nodes: comments, script, style
+[36m<div[39m
+  [33mstyle[39m=[32m"height: 0px; overflow: hidden; font-weight: bold;"[39m
+[36m>[39m
+  [0m出货单[0m
+[36m</div>[39m
+
+(If this is intentional, then use the `*AllBy*` variant of the query (like `queryAllByText`, `getAllByText`, or `findAllByText`)).
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div[39m
+    [33mclass[39m=[32m"ant-message ant-message-list ant-message-top css-dev-only-do-not-override-xsuzon css-var-root ant-message-css-var"[39m
+    [33mstyle[39m=[32m"--notification-top: 8px;"[39m
+  [36m>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"ant-message-list-content ant-message-list-content-increase"[39m
+      [33mstyle[39m=[32m"height: 0px; --top-notificiation-height: 0px; --top-notificiation-width: 0px;"[39m
+    [36m>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"ant-message-notice ant-message-notice-error ant-message-fade-leave ant-message-fade-leave-active ant-message-fade"[39m
+        [33mdata-notification-index[39m=[32m"0"[39m
+        [33mrole[39m=[32m"alert"[39m
+        [33mstyle[39m=[32m"--notification-index: 0; --notification-y: 0px;"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"ant-message-notice-wrapper ant-message-error"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"ant-message-notice-icon ant-message-notice-icon-error"[39m
+          [36m>[39m
+            [36m<span[39m
+              [33maria-label[39m=[32m"close-circle"[39m
+              [33mclass[39m=[32m"anticon anticon-close-circle"[39m
+              [33mrole[39m=[32m"img"[39m
+            [36m>[39m
+              [36m<svg[39m
+                [33maria-hidden[39m=[32m"true"[39m
+                [33mdata-icon[39m=[32m"close-circle"[39m
+                [33mfill[39m=[32m"currentColor"[39m
+                [33mfill-rule[39m=[32m"evenodd"[39m
+                [33mfocusable[39m=[32m"false"[39m
+                [33mheight[39m=[32m"1em"[39m
+                [33mviewBox[39m=[32m"64 64 896 896"[39m
+                [33mwidth[39m=[32m"1em"[39m
+              [36m>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"M512 64c247.4 0 448 200.6 448 448S759.4 960 512 960 64 759.4 64 512 264.6 64 512 64zm127.98 274.82h-.04l-.08.06L512 466.75 384.14 338.88c-.04-.05-.06-.06-.08-.06a.12.12 0 00-.07 0c-.03 0-.05.01-.09.05l-45.02 45.02a.2.2 0 00-.05.09.12.12 0 000 .07v.02a.27.27 0 00.06.06L466.75 512 338.88 639.86c-.05.04-.06.06-.06.08a.12.12 0 000 .07c0 .03.01.05.05.09l45.02 45.02a.2.2 0 00.09.05.12.12 0 00.07 0c.02 0 .04-.01.08-.05L512 557.25l127.86 127.87c.04.04.06.05.08.05a.12.12 0 00.07 0c.03 0 .05-.01.09-.05l45.02-45.02a.2.2 0 00.05-.09.12.12 0 000-.07v-.02a.27.27 0 00-.05-.06L557.25 512l127.87-127.86c.04-.04.05-.06.05-.08a.12.12 0 000-.07c0-.03-.01-.05-.05-.09l-45.02-45.02a.2.2 0 00-.09-.05.12.12 0 00-.07 0z"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+            [36m</span>[39m
+          [36m</div>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"ant-message-notice-title"[39m
+          [36m>[39m
+            [0m网络连接异常，请检查网络后重试[0m
+          [36m</div>[39m
+        [36m</div>[39m
+      [36m</div>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"ant-message-notice ant-message-notice-error ant-message-fade-appear ant-message-fade-appear-active ant-message-fade"[39m
+        [33mdata-notification-index[39m=[32m"0"[39m
+        [33mrole[39m=[32m"alert"[39m
+        [33mstyle[39m=[32m"--notification-index: 0; --notification-y: 0px;"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"ant-message-notice-wrapper ant-message-error"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"ant-message-notice-icon ant-message-notice-icon-error"[39m
+          [36m>[39m
+            [36m<span[39m
+              [33maria-label[39m=[32m"close-circle"[39m
+              [33mclass[39m=[32m"anticon anticon-close-circle"[39m
+              [33mrole[39m=[32m"img"[39m
+            [36m>[39m
+              [36m<svg[39m
+                [33maria-hidden[39m=[32m"true"[39m
+                [33mdata-icon[39m=[32m"close-circle"[39m
+                [33mfill[39m=[32m"currentColor"[39m
+                [33mfill-rule[39m=[32m"evenodd"[39m
+                [33mfocusable[39m=[32m"false"[39m
+                [33mheight[39m=[32m"1em"[39m
+                [33mviewBox[39m=[32m"64 64 896 896"[39m
+                [33mwidth[39m=[32m"1em"[39m
+              [36m>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"M512 64c247.4 0 448 200.6 448 448S759.4 960 512 960 64 759.4 64 512 264.6 64 512 64zm127.98 274.82h-.04l-.08.06L512 466.75 384.14 338.88c-.04-.05-.06-.06-.08-.06a.12.12 0 00-.07 0c-.03 0-.05.01-.09.05l-45.02 45.02a.2.2 0 00-.05.09.12.12 0 000 .07v.02a.27.27 0 00.06.06L466.75 512 338.88 639.86c-.05.04-.06.06-.06.08a.12.12 0 000 .07c0 .03.01.05.05.09l45.02 45.02a.2.2 0 00.09.05.12.12 0 00.07 0c.02 0 .04-.01.08-.05L512 557.25l127.86 127.87c.04.04.06.05.08.05a.12.12 0 00.07 0c.03 0 .05-.01.09-.05l45.02-45.02a.2.2 0 00.05-.09.12.12 0 000-.07v-.02a.27.27 0 00-.05-.06L557.25 512l127.87-127.86c.04-.04.05-.06.05-.08a.12.12 0 000-.07c0-.03-.01-.05-.05-.09l-45.02-45.02a.2.2 0 00-.09-.05.12.12 0 00-.07 0z"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+            [36m</span>[39m
+          [36m</div>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"ant-message-notice-title"[39m
+          [36m>[39m
+            [0m网络连接异常，请检查网络后重试[0m
+          [36m</div>[39m
+        [36m</div>[39m
+      [36m</div>[39m
+    [36m</div>[39m
+  [36m</div>[39m
+  [36m<div>[39m
+    [36m<section[39m
+      [33mclass[39m=[32m"finance-page"[39m
+    [36m>[39m
+      [36m<div[39m
+        [33maria-label[39m=[32m"财务管理概览"[39m
+        [33mclass[39m=[32m"summary-strip"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"metric-cell normal"[39m
+        [36m>[39m
+          [36m<span[39m
+            [33mclass[39m=[32m"metric-label"[39m
+          [36m>[39m
+            [0m出货单[0m
+          [36m</span>[39m
+          [36m<strong[39m
+            [33mclass[39m=[32m"metric-value"[39m
+          [36m>[39m
+            [0m7[0m
+          [36m</strong>[39m
+        [36m</div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"metric-cell normal"[39m
+        [36m>[39m
+          [36m<span[39m
+            [33mclass[39m=[32m"metric-label"[39m
+          [36m>[39m
+            [0m应收金额[0m
+          [36m</span>[39m
+          [36m<strong[39m
+            [33mclass[39m=[32m"metric-value"[39m
+          [36m>[39m
+            [0mUSD 123.00[0m
+          [36m</strong>[39m
+        [36m</div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"metric-cell normal"[39m
+        [36m>[39m
+          [36m<span[39m
+            [33mclass[39m=[32m"metric-label"[39m
+          [36m>[39m
+            [0m应付成本[0m
+          [36m</span>[39m
+          [36m<strong[39m
+            [33mclass[39m=[32m"metric-value"[39m
+          [36m>[39m
+            [0mUSD 0.00[0m
+          [...
+
+Ignored nodes: comments, script, style
+[36m<body>[39m
+  [36m<div[39m
+    [33mclass[39m=[32m"ant-message ant-message-list ant-message-top css-dev-only-do-not-override-xsuzon css-var-root ant-message-css-var"[39m
+    [33mstyle[39m=[32m"--notification-top: 8px;"[39m
+  [36m>[39m
+    [36m<div[39m
+      [33mclass[39m=[32m"ant-message-list-content ant-message-list-content-increase"[39m
+      [33mstyle[39m=[32m"height: 0px; --top-notificiation-height: 0px; --top-notificiation-width: 0px;"[39m
+    [36m>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"ant-message-notice ant-message-notice-error ant-message-fade-leave ant-message-fade-leave-active ant-message-fade"[39m
+        [33mdata-notification-index[39m=[32m"0"[39m
+        [33mrole[39m=[32m"alert"[39m
+        [33mstyle[39m=[32m"--notification-index: 0; --notification-y: 0px;"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"ant-message-notice-wrapper ant-message-error"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"ant-message-notice-icon ant-message-notice-icon-error"[39m
+          [36m>[39m
+            [36m<span[39m
+              [33maria-label[39m=[32m"close-circle"[39m
+              [33mclass[39m=[32m"anticon anticon-close-circle"[39m
+              [33mrole[39m=[32m"img"[39m
+            [36m>[39m
+              [36m<svg[39m
+                [33maria-hidden[39m=[32m"true"[39m
+                [33mdata-icon[39m=[32m"close-circle"[39m
+                [33mfill[39m=[32m"currentColor"[39m
+                [33mfill-rule[39m=[32m"evenodd"[39m
+                [33mfocusable[39m=[32m"false"[39m
+                [33mheight[39m=[32m"1em"[39m
+                [33mviewBox[39m=[32m"64 64 896 896"[39m
+                [33mwidth[39m=[32m"1em"[39m
+              [36m>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"M512 64c247.4 0 448 200.6 448 448S759.4 960 512 960 64 759.4 64 512 264.6 64 512 64zm127.98 274.82h-.04l-.08.06L512 466.75 384.14 338.88c-.04-.05-.06-.06-.08-.06a.12.12 0 00-.07 0c-.03 0-.05.01-.09.05l-45.02 45.02a.2.2 0 00-.05.09.12.12 0 000 .07v.02a.27.27 0 00.06.06L466.75 512 338.88 639.86c-.05.04-.06.06-.06.08a.12.12 0 000 .07c0 .03.01.05.05.09l45.02 45.02a.2.2 0 00.09.05.12.12 0 00.07 0c.02 0 .04-.01.08-.05L512 557.25l127.86 127.87c.04.04.06.05.08.05a.12.12 0 00.07 0c.03 0 .05-.01.09-.05l45.02-45.02a.2.2 0 00.05-.09.12.12 0 000-.07v-.02a.27.27 0 00-.05-.06L557.25 512l127.87-127.86c.04-.04.05-.06.05-.08a.12.12 0 000-.07c0-.03-.01-.05-.05-.09l-45.02-45.02a.2.2 0 00-.09-.05.12.12 0 00-.07 0z"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+            [36m</span>[39m
+          [36m</div>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"ant-message-notice-title"[39m
+          [36m>[39m
+            [0m网络连接异常，请检查网络后重试[0m
+          [36m</div>[39m
+        [36m</div>[39m
+      [36m</div>[39m
+      [36m<div[39m
+        [33mclass[39m=[32m"ant-message-notice ant-message-notice-error ant-message-fade-appear ant-message-fade-appear-active ant-message-fade"[39m
+        [33mdata-notification-index[39m=[32m"0"[39m
+        [33mrole[39m=[32m"alert"[39m
+        [33mstyle[39m=[32m"--notification-index: 0; --notification-y: 0px;"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"ant-message-notice-wrapper ant-message-error"[39m
+        [36m>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"ant-message-notice-icon ant-message-notice-icon-error"[39m
+          [36m>[39m
+            [36m<span[39m
+              [33maria-label[39m=[32m"close-circle"[39m
+              [33mclass[39m=[32m"anticon anticon-close-circle"[39m
+              [33mrole[39m=[32m"img"[39m
+            [36m>[39m
+              [36m<svg[39m
+                [33maria-hidden[39m=[32m"true"[39m
+                [33mdata-icon[39m=[32m"close-circle"[39m
+                [33mfill[39m=[32m"currentColor"[39m
+                [33mfill-rule[39m=[32m"evenodd"[39m
+                [33mfocusable[39m=[32m"false"[39m
+                [33mheight[39m=[32m"1em"[39m
+                [33mviewBox[39m=[32m"64 64 896 896"[39m
+                [33mwidth[39m=[32m"1em"[39m
+              [36m>[39m
+                [36m<path[39m
+                  [33md[39m=[32m"M512 64c247.4 0 448 200.6 448 448S759.4 960 512 960 64 759.4 64 512 264.6 64 512 64zm127.98 274.82h-.04l-.08.06L512 466.75 384.14 338.88c-.04-.05-.06-.06-.08-.06a.12.12 0 00-.07 0c-.03 0-.05.01-.09.05l-45.02 45.02a.2.2 0 00-.05.09.12.12 0 000 .07v.02a.27.27 0 00.06.06L466.75 512 338.88 639.86c-.05.04-.06.06-.06.08a.12.12 0 000 .07c0 .03.01.05.05.09l45.02 45.02a.2.2 0 00.09.05.12.12 0 00.07 0c.02 0 .04-.01.08-.05L512 557.25l127.86 127.87c.04.04.06.05.08.05a.12.12 0 00.07 0c.03 0 .05-.01.09-.05l45.02-45.02a.2.2 0 00.05-.09.12.12 0 000-.07v-.02a.27.27 0 00-.05-.06L557.25 512l127.87-127.86c.04-.04.05-.06.05-.08a.12.12 0 000-.07c0-.03-.01-.05-.05-.09l-45.02-45.02a.2.2 0 00-.09-.05.12.12 0 00-.07 0z"[39m
+                [36m/>[39m
+              [36m</svg>[39m
+            [36m</span>[39m
+          [36m</div>[39m
+          [36m<div[39m
+            [33mclass[39m=[32m"ant-message-notice-title"[39m
+          [36m>[39m
+            [0m网络连接异常，请检查网络后重试[0m
+          [36m</div>[39m
+        [36m</div>[39m
+      [36m</div>[39m
+    [36m</div>[39m
+  [36m</div>[39m
+  [36m<div>[39m
+    [36m<section[39m
+      [33mclass[39m=[32m"finance-page"[39m
+    [36m>[39m
+      [36m<div[39m
+        [33maria-label[39m=[32m"财务管理概览"[39m
+        [33mclass[39m=[32m"summary-strip"[39m
+      [36m>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"metric-cell normal"[39m
+        [36m>[39m
+          [36m<span[39m
+            [33mclass[39m=[32m"metric-label"[39m
+          [36m>[39m
+            [0m出货单[0m
+          [36m</span>[39m
+          [36m<strong[39m
+            [33mclass[39m=[32m"metric-value"[39m
+          [36m>[39m
+            [0m7[0m
+          [36m</strong>[39m
+        [36m</div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"metric-cell normal"[39m
+        [36m>[39m
+          [36m<span[39m
+            [33mclass[39m=[32m"metric-label"[39m
+          [36m>[39m
+            [0m应收金额[0m
+          [36m</span>[39m
+          [36m<strong[39m
+            [33mclass[39m=[32m"metric-value"[39m
+          [36m>[39m
+            [0mUSD 123.00[0m
+          [36m</strong>[39m
+        [36m</div>[39m
+        [36m<div[39m
+          [33mclass[39m=[32m"metric-cell normal"[39m
+        [36m>[39m
+          [36m<span[39m
+            [33mclass[39m=[32m"metric-label"[39m
+          [36m>[39m
+            [0m应付成本[0m
+          [36m</span>[39m
+          [36m<strong[39m
+            [33mclass[39m=[32m"metric-value"[39m
+          [36m>[39m
+            [0mUSD 0.00[0m
+          [...
+ ❯ waitForWrapper node_modules/@testing-library/dom/dist/wait-for.js:163:27
+ ❯ node_modules/@testing-library/dom/dist/query-helpers.js:86:33
+ ❯ src/app/pages/__tests__/FinancePage.test.tsx:248:32
+    246|     expect(screen.queryByText('暂无数据')).toBeNull()
+    247|     await userEvent.click(screen.getByRole('button', { name: /重\s*试/ }…
+    248|     const label = await screen.findByText('出货单')
+       |                                ^
+    249|     expect(label.closest('.metric-cell')).toHaveTextContent('7')
+    250|     expect(screen.queryByText('加载失败')).toBeNull()
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+
+ Test Files  1 failed | 5 passed (6)
+      Tests  1 failed | 66 passed (67)
+   Start at  17:17:21
+   Duration  11.15s (transform 727ms, setup 3.39s, import 1.32s, tests 11.65s, environment 1.95s)
+

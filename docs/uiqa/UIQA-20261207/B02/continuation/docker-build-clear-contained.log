@@ -1,0 +1,172 @@
+ Image xinpei-frontend:latest Building 
+ Image xinpei-backend:latest Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 986B done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Dockerfile
+#2 transferring dockerfile: 492B done
+#2 WARN: InvalidBaseImagePlatform: Base image swr.cn-north-4.myhuaweicloud.com/ddn-k8s/docker.io/node:22-alpine was pulled with platform "linux/amd64", expected "linux/arm64" for current build (line 1)
+#2 WARN: InvalidBaseImagePlatform: Base image swr.cn-north-4.myhuaweicloud.com/ddn-k8s/docker.io/nginx:1.29-alpine was pulled with platform "linux/amd64", expected "linux/arm64" for current build (line 12)
+#2 DONE 0.0s
+
+#3 [internal] load metadata for swr.cn-north-4.myhuaweicloud.com/ddn-k8s/docker.io/node:22-alpine
+#3 DONE 0.0s
+
+#4 [internal] load metadata for swr.cn-north-4.myhuaweicloud.com/ddn-k8s/docker.io/nginx:1.29-alpine
+#4 DONE 0.0s
+
+#5 [internal] load .dockerignore
+#5 transferring context: 91B done
+#5 DONE 0.0s
+
+#6 [runtime 1/4] FROM swr.cn-north-4.myhuaweicloud.com/ddn-k8s/docker.io/nginx:1.29-alpine@sha256:00e053577693e0ee5f7f8b433cdb249624af188622d0da5df20eef4e25a0881c
+#6 resolve swr.cn-north-4.myhuaweicloud.com/ddn-k8s/docker.io/nginx:1.29-alpine@sha256:00e053577693e0ee5f7f8b433cdb249624af188622d0da5df20eef4e25a0881c done
+#6 DONE 0.0s
+
+#7 [build 1/6] FROM swr.cn-north-4.myhuaweicloud.com/ddn-k8s/docker.io/node:22-alpine@sha256:a83449b63a4febc1652e454fb31831aaf52b71de6c1131b1ce00425d048b0e02
+#7 resolve swr.cn-north-4.myhuaweicloud.com/ddn-k8s/docker.io/node:22-alpine@sha256:a83449b63a4febc1652e454fb31831aaf52b71de6c1131b1ce00425d048b0e02 done
+#7 DONE 0.0s
+
+#8 [internal] load build context
+#8 transferring context: 159.53kB 0.1s done
+#8 DONE 0.1s
+
+#9 [build 3/6] COPY package.json package-lock.json ./
+#9 CACHED
+
+#10 [build 2/6] WORKDIR /app
+#10 CACHED
+
+#11 [build 4/6] RUN npm ci
+#11 CACHED
+
+#12 [build 5/6] COPY . .
+#12 DONE 0.5s
+
+#13 [build 6/6] RUN npm run build
+#13 0.926 
+#13 0.926 > xinpei-trade-frontend@0.1.0 build
+#13 0.926 > npm run typecheck && vite build
+#13 0.926 
+#13 1.310 
+#13 1.310 > xinpei-trade-frontend@0.1.0 typecheck
+#13 1.310 > tsc --noEmit
+#13 1.310 
+#13 25.08 vite v8.0.16 building client environment for production...
+#13 25.18 [2Ktransforming...✓ 3423 modules transformed.
+#13 25.78 rendering chunks...
+#13 26.03 computing gzip size...
+#13 26.06 dist/index.html                                       0.49 kB │ gzip:   0.34 kB
+#13 26.06 dist/assets/index-wOItynRu.css                      220.53 kB │ gzip:  36.53 kB
+#13 26.06 dist/assets/plus-NAmhn1_8.js                          0.14 kB │ gzip:   0.14 kB
+#13 26.06 dist/assets/arrow-left-BwCctc8f.js                    0.15 kB │ gzip:   0.15 kB
+#13 26.06 dist/assets/arrow-right-B8mDy2JN.js                   0.15 kB │ gzip:   0.15 kB
+#13 26.06 dist/assets/circle-check-C_i_rLRB.js                  0.17 kB │ gzip:   0.16 kB
+#13 26.06 dist/assets/user-round-DL-yg5OQ.js                    0.17 kB │ gzip:   0.17 kB
+#13 26.06 dist/assets/download-DyFAuQHY.js                      0.22 kB │ gzip:   0.18 kB
+#13 26.06 dist/assets/paperclip-B5w3_XeD.js                     0.22 kB │ gzip:   0.19 kB
+#13 26.06 dist/assets/copy-DduQzWHJ.js                          0.22 kB │ gzip:   0.20 kB
+#13 26.06 dist/assets/users-round-BU4gVkBf.js                   0.24 kB │ gzip:   0.21 kB
+#13 26.06 dist/assets/eye-BQ7px6bW.js                           0.24 kB │ gzip:   0.19 kB
+#13 26.06 dist/assets/pencil-DTCcNV5k.js                        0.26 kB │ gzip:   0.22 kB
+#13 26.06 dist/assets/useLatestRequest-CYS-Tzrb.js              0.27 kB │ gzip:   0.20 kB
+#13 26.06 dist/assets/receipt-B1NESjpm.js                       0.28 kB │ gzip:   0.20 kB
+#13 26.06 dist/assets/refresh-cw-CfmgxjUd.js                    0.31 kB │ gzip:   0.22 kB
+#13 26.06 dist/assets/save-DciJPo1W.js                          0.31 kB │ gzip:   0.22 kB
+#13 26.06 dist/assets/trash-2-isLHtfxl.js                       0.32 kB │ gzip:   0.21 kB
+#13 26.06 dist/assets/key-round-Cw4c6ieB.js                     0.34 kB │ gzip:   0.25 kB
+#13 26.06 dist/assets/building-2-D4d1qmCb.js                    0.37 kB │ gzip:   0.23 kB
+#13 26.06 dist/assets/rotate-ccw-FZjwZmI6.js                    0.39 kB │ gzip:   0.27 kB
+#13 26.06 dist/assets/file-spreadsheet-CylWsbnB.js              0.42 kB │ gzip:   0.25 kB
+#13 26.06 dist/assets/package-plus-Csoqda0Y.js                  0.44 kB │ gzip:   0.29 kB
+#13 26.06 dist/assets/useFormModal-CdRoovEo.js                  0.46 kB │ gzip:   0.30 kB
+#13 26.06 dist/assets/ship-LP5SOSuf.js                          0.47 kB │ gzip:   0.27 kB
+#13 26.06 dist/assets/useTablePagination-DgJycXzE.js            0.62 kB │ gzip:   0.39 kB
+#13 26.06 dist/assets/PlusOutlined-BBGn_jOM.js                  0.75 kB │ gzip:   0.51 kB
+#13 26.06 dist/assets/CustomersPage-DyDdbSuq.js                 0.83 kB │ gzip:   0.44 kB
+#13 26.06 dist/assets/SuppliersPage-DYAjeezk.js                 0.83 kB │ gzip:   0.45 kB
+#13 26.06 dist/assets/PartnersPage-xfgYym4q.js                  0.93 kB │ gzip:   0.49 kB
+#13 26.06 dist/assets/ApprovalAssigneeSelect-DIJvuFNu.js        1.02 kB │ gzip:   0.61 kB
+#13 26.06 dist/assets/DashboardAnnouncementsPage-DI_AJaE6.js    1.15 kB │ gzip:   0.50 kB
+#13 26.06 dist/assets/print-DuIEm2Ux.js                         1.20 kB │ gzip:   0.60 kB
+#13 26.06 dist/assets/DashboardScheduleTimeline-B6AdLYcJ.js     1.53 kB │ gzip:   0.54 kB
+#13 26.06 dist/assets/inboundOrderHelpers-28mM3oL4.js           2.59 kB │ gzip:   0.93 kB
+#13 26.06 dist/assets/DashboardNotificationsPage-BwuXYIZb.js    2.76 kB │ gzip:   0.97 kB
+#13 26.06 dist/assets/LoginPage-7A721qkS.js                     2.93 kB │ gzip:   1.16 kB
+#13 26.06 dist/assets/sampleRequestHelpers-ClZKQEsw.js          3.92 kB │ gzip:   1.18 kB
+#13 26.06 dist/assets/entityOptions-gi7OgXrc.js                 4.37 kB │ gzip:   1.11 kB
+#13 26.06 dist/assets/dashboardHelpers-LDO78qtE.js              4.64 kB │ gzip:   1.66 kB
+#13 26.06 dist/assets/DashboardSchedulesPage-BaitB6o9.js        5.62 kB │ gzip:   1.68 kB
+#13 26.06 dist/assets/useSampleFormOptions-B6hoPyCw.js          5.73 kB │ gzip:   1.75 kB
+#13 26.06 dist/assets/DashboardTodosPage-CPEYMU7h.js            7.60 kB │ gzip:   2.56 kB
+#13 26.06 dist/assets/segmented-CJ59tIlg.js                     9.06 kB │ gzip:   3.47 kB
+#13 26.06 dist/assets/input-DxmswXSJ.js                        10.87 kB │ gzip:   4.89 kB
+#13 26.06 dist/assets/StocktakesPage-Bfw--tfE.js               13.49 kB │ gzip:   3.92 kB
+#13 26.06 dist/assets/usePendingSelection-GomA8ZBP.js          14.75 kB │ gzip:   5.79 kB
+#13 26.06 dist/assets/ReportingPage-YRk5sZM6.js                14.83 kB │ gzip:   3.01 kB
+#13 26.06 dist/assets/McpSettingsPage-C3asGT4y.js              17.31 kB │ gzip:   5.34 kB
+#13 26.06 dist/assets/InboundPlansPage-DcH80rWD.js             17.42 kB │ gzip:   4.59 kB
+#13 26.06 dist/assets/DocumentPartiesPage-DtwhkpEI.js          18.00 kB │ gzip:   5.00 kB
+#13 26.06 dist/assets/OutboundPlansPage-DdkULdm-.js            18.89 kB │ gzip:   4.98 kB
+#13 26.06 dist/assets/input-number-BHHSe475.js                 20.74 kB │ gzip:   7.51 kB
+#13 26.06 dist/assets/MyQualityTasksPage-DsE6wJ26.js           23.22 kB │ gzip:   6.21 kB
+#13 26.06 dist/assets/SampleRequestsPage-Dra7609p.js           24.26 kB │ gzip:   5.66 kB
+#13 26.06 dist/assets/DashboardPage-DTdD_tDs.js                24.48 kB │ gzip:   5.71 kB
+#13 26.06 dist/assets/SampleRecordsPage-BKHMW2gE.js            24.93 kB │ gzip:   6.08 kB
+#13 26.06 dist/assets/PurchaseInvoiceNoticesPage-BDGLWwB6.js   26.80 kB │ gzip:   5.98 kB
+#13 26.06 dist/assets/TradingPartnerPage-CHvv8AQT.js           27.87 kB │ gzip:   6.66 kB
+#13 26.06 dist/assets/PurchaseInquiriesPage-Dnaqpv4h.js        27.95 kB │ gzip:   6.53 kB
+#13 26.06 dist/assets/ShipmentsPage-Drz6DaSE.js                29.31 kB │ gzip:   6.78 kB
+#13 26.06 dist/assets/InboundOrdersPage-BhIzkOyP.js            30.38 kB │ gzip:   7.25 kB
+#13 26.06 dist/assets/OutboundOrdersPage-B7rGDmPt.js           31.05 kB │ gzip:   7.34 kB
+#13 26.06 dist/assets/SampleDeliveriesPage-BN42Pmtc.js         31.48 kB │ gzip:   7.02 kB
+#13 26.06 dist/assets/FollowupPage-uwPQnn81.js                 31.84 kB │ gzip:   7.36 kB
+#13 26.06 dist/assets/QualityInspectionsPage-CV6rBbS5.js       38.95 kB │ gzip:   9.27 kB
+#13 26.06 dist/assets/ExportQuotationsPage-T5CINziu.js         39.73 kB │ gzip:   9.73 kB
+#13 26.06 dist/assets/ExportContractsPage-CtKfuqjz.js          47.50 kB │ gzip:  11.00 kB
+#13 26.06 dist/assets/PurchaseContractsPage-Cez_OlES.js        55.03 kB │ gzip:  11.57 kB
+#13 26.06 dist/assets/OrganizationUsersPage-Cgw9MufD.js        83.01 kB │ gzip:  20.70 kB
+#13 26.06 dist/assets/ProductsPage-Bg6Ff0da.js                119.13 kB │ gzip:  35.79 kB
+#13 26.06 dist/assets/AuditLogsPage-prBRPoSo.js               184.77 kB │ gzip:  41.96 kB
+#13 26.06 dist/assets/table-CKdtbZU7.js                       189.14 kB │ gzip:  58.95 kB
+#13 26.06 dist/assets/FinancePage-CjKJ1-68.js                 193.86 kB │ gzip:  34.31 kB
+#13 26.06 dist/assets/index-BB57-7bN.js                       384.34 kB │ gzip: 112.82 kB
+#13 26.06 dist/assets/appI18n-Qdc-DdJR.js                     751.68 kB │ gzip: 223.51 kB
+#13 26.06 
+#13 26.06 ✓ built in 980ms
+#13 26.06 [plugin builtin:vite-reporter] 
+#13 26.06 (!) Some chunks are larger than 500 kB after minification. Consider:
+#13 26.06 - Using dynamic import() to code-split the application
+#13 26.06 - Use build.rolldownOptions.output.codeSplitting to improve chunking: https://rolldown.rs/reference/OutputOptions.codeSplitting
+#13 26.06 - Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+#13 26.13 npm notice
+#13 26.13 npm notice New major version of npm available! 10.9.2 -> 12.2.3
+#13 26.13 npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3
+#13 26.13 npm notice To update run: npm install -g npm@12.2.3
+#13 26.13 npm notice
+#13 DONE 26.2s
+
+#14 [runtime 2/4] RUN rm -rf /usr/share/nginx/html/*
+#14 CACHED
+
+#15 [runtime 3/4] COPY nginx.conf /etc/nginx/nginx.conf
+#15 CACHED
+
+#16 [runtime 4/4] COPY --from=build /app/dist /usr/share/nginx/html
+#16 DONE 0.0s
+
+#17 exporting to image
+#17 exporting layers 0.1s done
+#17 exporting manifest sha256:6505a3d85fd4d06c50642f211535fba6ff3a915d577f7a35cf11166b78352118 done
+#17 exporting config sha256:fd43cc1b6cbf4376fec1bec91030212fe14a9fd1a8fbf9c80d33b149bc5080ab done
+#17 exporting attestation manifest sha256:95ae78cf20bb01bcf65905764d9d2e47daf3850879e1efe2d776074ab2186d7f done
+#17 exporting manifest list sha256:6327f77cb09286cf705a24edb6cdaa09a1954fc497d7096057588bbe4c89a53b done
+#17 naming to docker.io/library/xinpei-frontend:latest
+#17 naming to docker.io/library/xinpei-frontend:latest done
+#17 unpacking to docker.io/library/xinpei-frontend:latest 0.0s done
+#17 DONE 0.1s
+
+#18 resolving provenance for metadata file
+#18 DONE 0.0s
+ Image xinpei-frontend:latest Built 

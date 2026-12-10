@@ -1,0 +1,116 @@
+dialog "新增打样单"
+      button "Close" [ref=13946, loc=css:button[aria-label="Close"]]
+        container "关闭"
+          image "close"
+            svg_root
+      text "新增打样单"
+      form [ref=13947]
+        container
+          text "打样单号"
+          textbox [ref=13948, loc=css:input[placeholder="系统自动生成"]]
+            text "系统自动生成"
+        container
+          text "打样状态"
+          container
+            container "草稿"
+              text "草稿"
+              comboboxgrouping [ref=13949]
+            image "down"
+              svg_root
+        container
+          text "关联报价"
+          container
+            container
+              text "输入关键词搜索"
+              comboboxgrouping "关联报价" [ref=13950, loc=css:input[aria-label="关联报价"]]
+            image "down"
+              svg_root
+        container
+          text "打样日期"
+          textbox [ref=13951]
+            spinbutton "年" [ref=13952]
+              text "2026"
+            text "/"
+            spinbutton "月" [ref=13953]
+              text "12"
+            text "/"
+            spinbutton "日" [ref=13954]
+              text "07"
+        container
+          text "要求完成日期"
+          textbox [ref=13955]
+            spinbutton "年" [ref=13956]
+              text "2026"
+            text "/"
+            spinbutton "月" [ref=13957]
+              text "12"
+            text "/"
+            spinbutton "日" [ref=13958]
+              text "07"
+        container
+          text "打样客户"
+          container
+            container
+              text "输入关键词搜索"
+              comboboxgrouping "打样客户" [ref=13959, loc=css:input[aria-label="打样客户"]]
+            image "down"
+              svg_root
+        container
+          text "打样产品"
+          container
+            container
+              text "输入关键词搜索"
+              comboboxgrouping "打样产品" [ref=13960, loc=css:input[aria-label="打样产品"]]
+            image "down"
+              svg_root
+        container
+          text "供应商"
+          container
+            container
+              text "输入关键词搜索"
+              comboboxgrouping "供应商" [ref=13961, loc=css:input[aria-label="供应商"]]
+            image "down"
+              svg_root
+        container
+          text "打样去向"
+          container
+            container "内部打样"
+              text "内部打样"
+              comboboxgrouping [ref=13962]
+            image "down"
+              svg_root
+        container
+          text "客户打样要求"
+          textbox [ref=13963]
+        text "内部打样单明细"
+        container
+          text "明细产品编号"
+          textbox [ref=13964]
+        container
+          text "明细产品名称"
+          textbox [ref=13965]
+        container
+          text "明细规格"
+          textbox [ref=13966]
+        container
+          text "明细数量"
+          spinbutton [ref=13967]
+            text "1"
+        container
+          text "明细单位"
+          textbox [ref=13968]
+            text "pcs"
+        container
+          text "明细要求"
+          textbox [ref=13969]
+        container
+          button [ref=13970, loc=role:button[name="取消"]]
+            text "取消"
+          button [ref=13971]
+            text "新增打样单"
+  svg_root
+  svg_root
+  svg_root
+  svg_root
+  svg_root
+  svg_root

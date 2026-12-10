@@ -1,0 +1,58 @@
+[
+  {
+    "id": "sample-records-export-all",
+    "filename": "sample-records-u-baeac30b5127ebdb.csv",
+    "filter": "",
+    "url": "http://localhost:8080/sample/records",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\nQC 中心\n我的 QC 任务\n跟单中心\n样品登记\n打样管理\n寄样管理\n仓库\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n样品登记\n44\n样品\n2\n确认样\n1\n图片（当前页）\n1\n留样（当前页，按单位分列）\n5 pcs\n已导出 2 条样品台账\n样品列表\n样品搜索\n样品分类筛选\n全部分类\n客户\n输入客户编号或名称\n采购合同\n输入采购合同号\n查询\n导出台账\n新增样品\n样品编号\t分类\t来源类型\t来源单号\t产品\t客户货号\t供应商货号\t数量\t入口\n\n样品编号\n\t\n分类\n\t\n来源类型\n\t\n来源单号\n\t\n产品\n\t\n客户货号\n\t\n供应商货号\n\t\n数量\n\t\n入口\n\nSM-D45XDB\t确认样\t打样单\tSR-W3C3DV\tQA261112 验收测试围巾\t-\t-\t3\t\n查看详情\n\nSM-ZB334N\t来样\t\t-\tQA261112 验收测试围巾\t-\t-\t3\t\n查看详情\n共 2 条\n1\n50 条/页",
+    "bundle": [
+      "http://localhost:8080/assets/index-Ch0KInpf.js"
+    ]
+  },
+  {
+    "id": "sample-records-export-empty",
+    "filename": "sample-records-u-baeac30b5127ebdb.csv",
+    "filter": "UIQA-EXPORT-NOMATCH",
+    "url": "http://localhost:8080/sample/records?q=UIQA-EXPORT-NOMATCH",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\nQC 中心\n我的 QC 任务\n跟单中心\n样品登记\n打样管理\n寄样管理\n仓库\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n样品登记\n44\n样品\n0\n确认样\n0\n图片（当前页）\n0\n留样（当前页，按单位分列）\n0\n已导出 0 条样品台账\n样品列表\n样品搜索\n样品分类筛选\n全部分类\n客户\n输入客户编号或名称\n采购合同\n输入采购合同号\n查询\n导出台账\n新增样品\n样品编号\t分类\t来源类型\t来源单号\t产品\t客户货号\t供应商货号\t数量\t入口\n\n样品编号\n\t\n分类\n\t\n来源类型\n\t\n来源单号\n\t\n产品\n\t\n客户货号\n\t\n供应商货号\n\t\n数量\n\t\n入口\n\n\n\n没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选",
+    "bundle": [
+      "http://localhost:8080/assets/index-Ch0KInpf.js"
+    ]
+  },
+  {
+    "id": "sample-deliveries-export-all",
+    "filename": "sample-deliveries-u-baeac30b5127ebdb.csv",
+    "filter": "",
+    "url": "http://localhost:8080/sample/deliveries",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\nQC 中心\n我的 QC 任务\n跟单中心\n样品登记\n打样管理\n寄样管理\n仓库\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n寄样管理\n44\n寄样单\n1\n待审核\n0\n已审核\n1\n寄样数量（统计范围）\n1\n费用（已审核）\nUSD 0.00\n\n单据指标随列表筛选变化；寄样数量按客户、快递公司和日期汇总各状态单据。费用仅含已审核或已寄出记录；这两项汇总不受单号和审核状态筛选影响。\n\n已导出 1 条寄样记录\n寄样单列表\n寄样搜索\n审核状态\n全部状态\n客户\n输入客户编号或名称\n快递公司\n寄样起始日期\n寄样截止日期\n查询\n导出寄样\n新增寄样单\n寄样单号\t状态\t客户\t快递\t报价单\t费用\t入口\n\n寄样单号\n\t\n状态\n\t\n客户\n\t\n快递\n\t\n报价单\n\t\n费用\n\t\n入口\n\nSD-CXE849\t已寄出\tQA261112 测试客户\tQA261112-MOCK / QA261112-NOT-SHIPPED\t-\tUSD 0.00\t\n查看详情\n共 1 条\n1\n50 条/页",
+    "bundle": [
+      "http://localhost:8080/assets/index-Ch0KInpf.js"
+    ]
+  },
+  {
+    "id": "sample-deliveries-export-empty",
+    "filename": "sample-deliveries-u-baeac30b5127ebdb.csv",
+    "filter": "UIQA-EXPORT-NOMATCH",
+    "url": "http://localhost:8080/sample/deliveries?q=UIQA-EXPORT-NOMATCH",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\nQC 中心\n我的 QC 任务\n跟单中心\n样品登记\n打样管理\n寄样管理\n仓库\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n寄样管理\n44\n寄样单\n0\n待审核\n0\n已审核\n0\n寄样数量（统计范围）\n1\n费用（已审核）\nUSD 0.00\n\n单据指标随列表筛选变化；寄样数量按客户、快递公司和日期汇总各状态单据。费用仅含已审核或已寄出记录；这两项汇总不受单号和审核状态筛选影响。\n\n已导出 1 条寄样记录\n寄样单列表\n寄样搜索\n审核状态\n全部状态\n客户\n输入客户编号或名称\n快递公司\n寄样起始日期\n寄样截止日期\n查询\n导出寄样\n新增寄样单\n寄样单号\t状态\t客户\t快递\t报价单\t费用\t入口\n\n寄样单号\n\t\n状态\n\t\n客户\n\t\n快递\n\t\n报价单\n\t\n费用\n\t\n入口\n\n\n\n没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选",
+    "bundle": [
+      "http://localhost:8080/assets/index-Ch0KInpf.js"
+    ]
+  }
+]

@@ -1,0 +1,2662 @@
+[
+  {
+    "id": "warehouse-inbound-plans-location-1440-selected",
+    "url": "http://localhost:8080/warehouse/inbound-plans",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "入库计划生成和排库位\n计划生成和排库位\n从采购合同生成\n采购合同\nPC-HR36RU / QA261112 测试供应商\n入库类型\n采购入库\n计划入库日\n生成入库计划\n库位预安排\n计划入库日\n仓库\nQA261112 测试仓库\n库位\nQA261112-A01\nQA261112-A01\n\n先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。\n\n经办人\n保存库位安排",
+    "fields": [
+      {
+        "label": "仓库",
+        "disabled": false,
+        "text": "QA261112 测试仓库",
+        "rect": {
+          "x": 283,
+          "y": 619.25,
+          "width": 429,
+          "height": 36,
+          "top": 619.25,
+          "right": 712,
+          "bottom": 655.25,
+          "left": 283
+        }
+      },
+      {
+        "label": "库位",
+        "disabled": false,
+        "text": "QA261112-A01",
+        "rect": {
+          "x": 728,
+          "y": 618.25,
+          "width": 429,
+          "height": 36,
+          "top": 618.25,
+          "right": 1157,
+          "bottom": 654.25,
+          "left": 728
+        }
+      }
+    ],
+    "buttons": [
+      {
+        "text": "",
+        "disabled": false
+      },
+      {
+        "text": "生成入库计划",
+        "disabled": false
+      },
+      {
+        "text": "保存库位安排",
+        "disabled": false
+      }
+    ],
+    "hints": [
+      {
+        "text": "先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。",
+        "fontSize": "9.75px",
+        "color": "rgb(95, 104, 117)"
+      }
+    ],
+    "requests": [
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112+%E6%B5%8B%E8%AF%95%E4%BB%93%E5%BA%93&limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?warehouse_id=wh-QA261112&limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112-A01&warehouse_id=wh-QA261112&limit=100"
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-CJDfoSzB.js"
+    ]
+  },
+  {
+    "id": "warehouse-inbound-plans-location-1440-warehouse-cleared",
+    "url": "http://localhost:8080/warehouse/inbound-plans",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "入库计划生成和排库位\n计划生成和排库位\n从采购合同生成\n采购合同\nPC-HR36RU / QA261112 测试供应商\n入库类型\n采购入库\n计划入库日\n生成入库计划\n库位预安排\n计划入库日\n仓库\n按仓库名称选择\n库位\n按库位名称选择\n\n先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。\n\n经办人\n保存库位安排",
+    "fields": [
+      {
+        "label": "仓库",
+        "disabled": false,
+        "text": "按仓库名称选择",
+        "rect": {
+          "x": 283,
+          "y": 619.25,
+          "width": 429,
+          "height": 36,
+          "top": 619.25,
+          "right": 712,
+          "bottom": 655.25,
+          "left": 283
+        }
+      },
+      {
+        "label": "库位",
+        "disabled": true,
+        "text": "按库位名称选择",
+        "rect": {
+          "x": 728,
+          "y": 619.242919921875,
+          "width": 429,
+          "height": 36,
+          "top": 619.242919921875,
+          "right": 1157,
+          "bottom": 655.242919921875,
+          "left": 728
+        }
+      }
+    ],
+    "buttons": [
+      {
+        "text": "",
+        "disabled": false
+      },
+      {
+        "text": "生成入库计划",
+        "disabled": false
+      },
+      {
+        "text": "保存库位安排",
+        "disabled": true
+      }
+    ],
+    "hints": [
+      {
+        "text": "先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。",
+        "fontSize": "9.75px",
+        "color": "rgb(95, 104, 117)"
+      }
+    ],
+    "requests": [
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112+%E6%B5%8B%E8%AF%95%E4%BB%93%E5%BA%93&limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?warehouse_id=wh-QA261112&limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112-A01&warehouse_id=wh-QA261112&limit=100"
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-CJDfoSzB.js"
+    ]
+  },
+  {
+    "id": "warehouse-inbound-plans-location-1440-warehouse-reselected",
+    "url": "http://localhost:8080/warehouse/inbound-plans",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "入库计划生成和排库位\n计划生成和排库位\n从采购合同生成\n采购合同\nPC-HR36RU / QA261112 测试供应商\n入库类型\n采购入库\n计划入库日\n生成入库计划\n库位预安排\n计划入库日\n仓库\nQA261112 测试仓库\nQA261112 测试仓库\n库位\n按库位名称选择\n\n先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。\n\n经办人\n保存库位安排",
+    "fields": [
+      {
+        "label": "仓库",
+        "disabled": false,
+        "text": "QA261112 测试仓库",
+        "rect": {
+          "x": 283,
+          "y": 618.25,
+          "width": 429,
+          "height": 36,
+          "top": 618.25,
+          "right": 712,
+          "bottom": 654.25,
+          "left": 283
+        }
+      },
+      {
+        "label": "库位",
+        "disabled": false,
+        "text": "按库位名称选择",
+        "rect": {
+          "x": 728,
+          "y": 619.25,
+          "width": 429,
+          "height": 36,
+          "top": 619.25,
+          "right": 1157,
+          "bottom": 655.25,
+          "left": 728
+        }
+      }
+    ],
+    "buttons": [
+      {
+        "text": "",
+        "disabled": false
+      },
+      {
+        "text": "生成入库计划",
+        "disabled": false
+      },
+      {
+        "text": "保存库位安排",
+        "disabled": true
+      }
+    ],
+    "hints": [
+      {
+        "text": "先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。",
+        "fontSize": "9.75px",
+        "color": "rgb(95, 104, 117)"
+      }
+    ],
+    "requests": [
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112+%E6%B5%8B%E8%AF%95%E4%BB%93%E5%BA%93&limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?warehouse_id=wh-QA261112&limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112-A01&warehouse_id=wh-QA261112&limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112+%E6%B5%8B%E8%AF%95%E4%BB%93%E5%BA%93&limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?warehouse_id=wh-QA261112&limit=100"
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-CJDfoSzB.js"
+    ]
+  },
+  {
+    "id": "warehouse-inbound-plans-location-1440-location-reselected",
+    "url": "http://localhost:8080/warehouse/inbound-plans",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "入库计划生成和排库位\n计划生成和排库位\n从采购合同生成\n采购合同\nPC-HR36RU / QA261112 测试供应商\n入库类型\n采购入库\n计划入库日\n生成入库计划\n库位预安排\n计划入库日\n仓库\nQA261112 测试仓库\n库位\nQA261112-A01\nQA261112-A01\n\n先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。\n\n经办人\n保存库位安排",
+    "fields": [
+      {
+        "label": "仓库",
+        "disabled": false,
+        "text": "QA261112 测试仓库",
+        "rect": {
+          "x": 283,
+          "y": 619.25,
+          "width": 429,
+          "height": 36,
+          "top": 619.25,
+          "right": 712,
+          "bottom": 655.25,
+          "left": 283
+        }
+      },
+      {
+        "label": "库位",
+        "disabled": false,
+        "text": "QA261112-A01",
+        "rect": {
+          "x": 728,
+          "y": 618.25,
+          "width": 429,
+          "height": 36,
+          "top": 618.25,
+          "right": 1157,
+          "bottom": 654.25,
+          "left": 728
+        }
+      }
+    ],
+    "buttons": [
+      {
+        "text": "",
+        "disabled": false
+      },
+      {
+        "text": "生成入库计划",
+        "disabled": false
+      },
+      {
+        "text": "保存库位安排",
+        "disabled": false
+      }
+    ],
+    "hints": [
+      {
+        "text": "先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。",
+        "fontSize": "9.75px",
+        "color": "rgb(95, 104, 117)"
+      }
+    ],
+    "requests": [
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112+%E6%B5%8B%E8%AF%95%E4%BB%93%E5%BA%93&limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?warehouse_id=wh-QA261112&limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112-A01&warehouse_id=wh-QA261112&limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112+%E6%B5%8B%E8%AF%95%E4%BB%93%E5%BA%93&limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?warehouse_id=wh-QA261112&limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112-A01&warehouse_id=wh-QA261112&limit=100"
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-CJDfoSzB.js"
+    ]
+  },
+  {
+    "id": "warehouse-inbound-plans-location-1280-selected",
+    "url": "http://localhost:8080/warehouse/inbound-plans",
+    "viewport": [
+      1280,
+      720
+    ],
+    "text": "入库计划生成和排库位\n计划生成和排库位\n从采购合同生成\n采购合同\nPC-HR36RU / QA261112 测试供应商\n入库类型\n采购入库\n计划入库日\n生成入库计划\n库位预安排\n计划入库日\n仓库\nQA261112 测试仓库\n库位\nQA261112-A01\nQA261112-A01\n\n先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。\n\n经办人\n保存库位安排",
+    "fields": [
+      {
+        "label": "仓库",
+        "disabled": false,
+        "text": "QA261112 测试仓库",
+        "rect": {
+          "x": 203,
+          "y": 580.328125,
+          "width": 429,
+          "height": 36,
+          "top": 580.328125,
+          "right": 632,
+          "bottom": 616.328125,
+          "left": 203
+        }
+      },
+      {
+        "label": "库位",
+        "disabled": false,
+        "text": "QA261112-A01",
+        "rect": {
+          "x": 648,
+          "y": 579.328125,
+          "width": 429,
+          "height": 36,
+          "top": 579.328125,
+          "right": 1077,
+          "bottom": 615.328125,
+          "left": 648
+        }
+      }
+    ],
+    "buttons": [
+      {
+        "text": "",
+        "disabled": false
+      },
+      {
+        "text": "生成入库计划",
+        "disabled": false
+      },
+      {
+        "text": "保存库位安排",
+        "disabled": false
+      }
+    ],
+    "hints": [
+      {
+        "text": "先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。",
+        "fontSize": "9.75px",
+        "color": "rgb(95, 104, 117)"
+      }
+    ],
+    "requests": [
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112+%E6%B5%8B%E8%AF%95%E4%BB%93%E5%BA%93&limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?warehouse_id=wh-QA261112&limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112-A01&warehouse_id=wh-QA261112&limit=100"
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-CJDfoSzB.js"
+    ]
+  },
+  {
+    "id": "warehouse-inbound-plans-location-1280-warehouse-cleared",
+    "url": "http://localhost:8080/warehouse/inbound-plans",
+    "viewport": [
+      1280,
+      720
+    ],
+    "text": "入库计划生成和排库位\n计划生成和排库位\n从采购合同生成\n采购合同\nPC-HR36RU / QA261112 测试供应商\n入库类型\n采购入库\n计划入库日\n生成入库计划\n库位预安排\n计划入库日\n仓库\n按仓库名称选择\n库位\n按库位名称选择\n\n先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。\n\n经办人\n保存库位安排",
+    "fields": [
+      {
+        "label": "仓库",
+        "disabled": false,
+        "text": "按仓库名称选择",
+        "rect": {
+          "x": 203,
+          "y": 580.328125,
+          "width": 429,
+          "height": 36,
+          "top": 580.328125,
+          "right": 632,
+          "bottom": 616.328125,
+          "left": 203
+        }
+      },
+      {
+        "label": "库位",
+        "disabled": true,
+        "text": "按库位名称选择",
+        "rect": {
+          "x": 648,
+          "y": 580.3275146484375,
+          "width": 429,
+          "height": 36,
+          "top": 580.3275146484375,
+          "right": 1077,
+          "bottom": 616.3275146484375,
+          "left": 648
+        }
+      }
+    ],
+    "buttons": [
+      {
+        "text": "",
+        "disabled": false
+      },
+      {
+        "text": "生成入库计划",
+        "disabled": false
+      },
+      {
+        "text": "保存库位安排",
+        "disabled": true
+      }
+    ],
+    "hints": [
+      {
+        "text": "先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。",
+        "fontSize": "9.75px",
+        "color": "rgb(95, 104, 117)"
+      }
+    ],
+    "requests": [
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112+%E6%B5%8B%E8%AF%95%E4%BB%93%E5%BA%93&limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?warehouse_id=wh-QA261112&limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112-A01&warehouse_id=wh-QA261112&limit=100"
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-CJDfoSzB.js"
+    ]
+  },
+  {
+    "id": "warehouse-inbound-plans-location-1280-warehouse-reselected",
+    "url": "http://localhost:8080/warehouse/inbound-plans",
+    "viewport": [
+      1280,
+      720
+    ],
+    "text": "入库计划生成和排库位\n计划生成和排库位\n从采购合同生成\n采购合同\nPC-HR36RU / QA261112 测试供应商\n入库类型\n采购入库\n计划入库日\n生成入库计划\n库位预安排\n计划入库日\n仓库\nQA261112 测试仓库\nQA261112 测试仓库\n库位\n按库位名称选择\n\n先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。\n\n经办人\n保存库位安排",
+    "fields": [
+      {
+        "label": "仓库",
+        "disabled": false,
+        "text": "QA261112 测试仓库",
+        "rect": {
+          "x": 203,
+          "y": 579.328125,
+          "width": 429,
+          "height": 36,
+          "top": 579.328125,
+          "right": 632,
+          "bottom": 615.328125,
+          "left": 203
+        }
+      },
+      {
+        "label": "库位",
+        "disabled": false,
+        "text": "按库位名称选择",
+        "rect": {
+          "x": 648,
+          "y": 580.328125,
+          "width": 429,
+          "height": 36,
+          "top": 580.328125,
+          "right": 1077,
+          "bottom": 616.328125,
+          "left": 648
+        }
+      }
+    ],
+    "buttons": [
+      {
+        "text": "",
+        "disabled": false
+      },
+      {
+        "text": "生成入库计划",
+        "disabled": false
+      },
+      {
+        "text": "保存库位安排",
+        "disabled": true
+      }
+    ],
+    "hints": [
+      {
+        "text": "先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。",
+        "fontSize": "9.75px",
+        "color": "rgb(95, 104, 117)"
+      }
+    ],
+    "requests": [
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112+%E6%B5%8B%E8%AF%95%E4%BB%93%E5%BA%93&limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?warehouse_id=wh-QA261112&limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112-A01&warehouse_id=wh-QA261112&limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112+%E6%B5%8B%E8%AF%95%E4%BB%93%E5%BA%93&limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?warehouse_id=wh-QA261112&limit=100"
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-CJDfoSzB.js"
+    ]
+  },
+  {
+    "id": "warehouse-inbound-plans-location-1280-location-reselected",
+    "url": "http://localhost:8080/warehouse/inbound-plans",
+    "viewport": [
+      1280,
+      720
+    ],
+    "text": "入库计划生成和排库位\n计划生成和排库位\n从采购合同生成\n采购合同\nPC-HR36RU / QA261112 测试供应商\n入库类型\n采购入库\n计划入库日\n生成入库计划\n库位预安排\n计划入库日\n仓库\nQA261112 测试仓库\n库位\nQA261112-A01\nQA261112-A01\n\n先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。\n\n经办人\n保存库位安排",
+    "fields": [
+      {
+        "label": "仓库",
+        "disabled": false,
+        "text": "QA261112 测试仓库",
+        "rect": {
+          "x": 203,
+          "y": 580.328125,
+          "width": 429,
+          "height": 36,
+          "top": 580.328125,
+          "right": 632,
+          "bottom": 616.328125,
+          "left": 203
+        }
+      },
+      {
+        "label": "库位",
+        "disabled": false,
+        "text": "QA261112-A01",
+        "rect": {
+          "x": 648,
+          "y": 579.328125,
+          "width": 429,
+          "height": 36,
+          "top": 579.328125,
+          "right": 1077,
+          "bottom": 615.328125,
+          "left": 648
+        }
+      }
+    ],
+    "buttons": [
+      {
+        "text": "",
+        "disabled": false
+      },
+      {
+        "text": "生成入库计划",
+        "disabled": false
+      },
+      {
+        "text": "保存库位安排",
+        "disabled": false
+      }
+    ],
+    "hints": [
+      {
+        "text": "先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。",
+        "fontSize": "9.75px",
+        "color": "rgb(95, 104, 117)"
+      }
+    ],
+    "requests": [
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112+%E6%B5%8B%E8%AF%95%E4%BB%93%E5%BA%93&limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?warehouse_id=wh-QA261112&limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112-A01&warehouse_id=wh-QA261112&limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112+%E6%B5%8B%E8%AF%95%E4%BB%93%E5%BA%93&limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?warehouse_id=wh-QA261112&limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112-A01&warehouse_id=wh-QA261112&limit=100"
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-CJDfoSzB.js"
+    ]
+  },
+  {
+    "id": "warehouse-inbound-plans-location-390-selected",
+    "url": "http://localhost:8080/warehouse/inbound-plans",
+    "viewport": [
+      390,
+      844
+    ],
+    "text": "入库计划生成和排库位\n计划生成和排库位\n从采购合同生成\n采购合同\nPC-HR36RU / QA261112 测试供应商\n入库类型\n采购入库\n计划入库日\n生成入库计划\n库位预安排\n计划入库日\n仓库\nQA261112 测试仓库\n库位\nQA261112-A01\nQA261112-A01\n\n先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。\n\n经办人\n保存库位安排",
+    "fields": [
+      {
+        "label": "仓库",
+        "disabled": false,
+        "text": "QA261112 测试仓库",
+        "rect": {
+          "x": 61,
+          "y": 471.7109375,
+          "width": 268,
+          "height": 44,
+          "top": 471.7109375,
+          "right": 329,
+          "bottom": 515.7109375,
+          "left": 61
+        }
+      },
+      {
+        "label": "库位",
+        "disabled": false,
+        "text": "QA261112-A01",
+        "rect": {
+          "x": 61,
+          "y": 548.7109375,
+          "width": 268,
+          "height": 44,
+          "top": 548.7109375,
+          "right": 329,
+          "bottom": 592.7109375,
+          "left": 61
+        }
+      }
+    ],
+    "buttons": [
+      {
+        "text": "",
+        "disabled": false
+      },
+      {
+        "text": "生成入库计划",
+        "disabled": false
+      },
+      {
+        "text": "保存库位安排",
+        "disabled": false
+      }
+    ],
+    "hints": [
+      {
+        "text": "先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。",
+        "fontSize": "9.75px",
+        "color": "rgb(95, 104, 117)"
+      }
+    ],
+    "requests": [
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112+%E6%B5%8B%E8%AF%95%E4%BB%93%E5%BA%93&limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?warehouse_id=wh-QA261112&limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112-A01&warehouse_id=wh-QA261112&limit=100"
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-CJDfoSzB.js"
+    ]
+  },
+  {
+    "id": "warehouse-inbound-plans-location-390-warehouse-cleared",
+    "url": "http://localhost:8080/warehouse/inbound-plans",
+    "viewport": [
+      390,
+      844
+    ],
+    "text": "入库计划生成和排库位\n计划生成和排库位\n从采购合同生成\n采购合同\nPC-HR36RU / QA261112 测试供应商\n入库类型\n采购入库\n计划入库日\n生成入库计划\n库位预安排\n计划入库日\n仓库\n按仓库名称选择\n库位\n按库位名称选择\n\n先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。\n\n经办人\n保存库位安排",
+    "fields": [
+      {
+        "label": "仓库",
+        "disabled": false,
+        "text": "按仓库名称选择",
+        "rect": {
+          "x": 61,
+          "y": 471.7109375,
+          "width": 268,
+          "height": 44,
+          "top": 471.7109375,
+          "right": 329,
+          "bottom": 515.7109375,
+          "left": 61
+        }
+      },
+      {
+        "label": "库位",
+        "disabled": true,
+        "text": "按库位名称选择",
+        "rect": {
+          "x": 61,
+          "y": 549.6820068359375,
+          "width": 268,
+          "height": 44,
+          "top": 549.6820068359375,
+          "right": 329,
+          "bottom": 593.6820068359375,
+          "left": 61
+        }
+      }
+    ],
+    "buttons": [
+      {
+        "text": "",
+        "disabled": false
+      },
+      {
+        "text": "生成入库计划",
+        "disabled": false
+      },
+      {
+        "text": "保存库位安排",
+        "disabled": true
+      }
+    ],
+    "hints": [
+      {
+        "text": "先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。",
+        "fontSize": "9.75px",
+        "color": "rgb(95, 104, 117)"
+      }
+    ],
+    "requests": [
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112+%E6%B5%8B%E8%AF%95%E4%BB%93%E5%BA%93&limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?warehouse_id=wh-QA261112&limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112-A01&warehouse_id=wh-QA261112&limit=100"
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-CJDfoSzB.js"
+    ]
+  },
+  {
+    "id": "warehouse-inbound-plans-location-390-warehouse-reselected",
+    "url": "http://localhost:8080/warehouse/inbound-plans",
+    "viewport": [
+      390,
+      844
+    ],
+    "text": "入库计划生成和排库位\n计划生成和排库位\n从采购合同生成\n采购合同\nPC-HR36RU / QA261112 测试供应商\n入库类型\n采购入库\n计划入库日\n生成入库计划\n库位预安排\n计划入库日\n仓库\nQA261112 测试仓库\nQA261112 测试仓库\n库位\n按库位名称选择\n\n先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。\n\n经办人\n保存库位安排",
+    "fields": [
+      {
+        "label": "仓库",
+        "disabled": false,
+        "text": "QA261112 测试仓库",
+        "rect": {
+          "x": 61,
+          "y": 470.7109375,
+          "width": 268,
+          "height": 44,
+          "top": 470.7109375,
+          "right": 329,
+          "bottom": 514.7109375,
+          "left": 61
+        }
+      },
+      {
+        "label": "库位",
+        "disabled": false,
+        "text": "按库位名称选择",
+        "rect": {
+          "x": 61,
+          "y": 549.7109375,
+          "width": 268,
+          "height": 44,
+          "top": 549.7109375,
+          "right": 329,
+          "bottom": 593.7109375,
+          "left": 61
+        }
+      }
+    ],
+    "buttons": [
+      {
+        "text": "",
+        "disabled": false
+      },
+      {
+        "text": "生成入库计划",
+        "disabled": false
+      },
+      {
+        "text": "保存库位安排",
+        "disabled": true
+      }
+    ],
+    "hints": [
+      {
+        "text": "先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。",
+        "fontSize": "9.75px",
+        "color": "rgb(95, 104, 117)"
+      }
+    ],
+    "requests": [
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112+%E6%B5%8B%E8%AF%95%E4%BB%93%E5%BA%93&limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?warehouse_id=wh-QA261112&limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112-A01&warehouse_id=wh-QA261112&limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112+%E6%B5%8B%E8%AF%95%E4%BB%93%E5%BA%93&limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?warehouse_id=wh-QA261112&limit=100"
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-CJDfoSzB.js"
+    ]
+  },
+  {
+    "id": "warehouse-inbound-plans-location-390-location-reselected",
+    "url": "http://localhost:8080/warehouse/inbound-plans",
+    "viewport": [
+      390,
+      844
+    ],
+    "text": "入库计划生成和排库位\n计划生成和排库位\n从采购合同生成\n采购合同\nPC-HR36RU / QA261112 测试供应商\n入库类型\n采购入库\n计划入库日\n生成入库计划\n库位预安排\n计划入库日\n仓库\nQA261112 测试仓库\n库位\nQA261112-A01\nQA261112-A01\n\n先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。\n\n经办人\n保存库位安排",
+    "fields": [
+      {
+        "label": "仓库",
+        "disabled": false,
+        "text": "QA261112 测试仓库",
+        "rect": {
+          "x": 61,
+          "y": 471.7109375,
+          "width": 268,
+          "height": 44,
+          "top": 471.7109375,
+          "right": 329,
+          "bottom": 515.7109375,
+          "left": 61
+        }
+      },
+      {
+        "label": "库位",
+        "disabled": false,
+        "text": "QA261112-A01",
+        "rect": {
+          "x": 61,
+          "y": 548.7109375,
+          "width": 268,
+          "height": 44,
+          "top": 548.7109375,
+          "right": 329,
+          "bottom": 592.7109375,
+          "left": 61
+        }
+      }
+    ],
+    "buttons": [
+      {
+        "text": "",
+        "disabled": false
+      },
+      {
+        "text": "生成入库计划",
+        "disabled": false
+      },
+      {
+        "text": "保存库位安排",
+        "disabled": false
+      }
+    ],
+    "hints": [
+      {
+        "text": "先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。",
+        "fontSize": "9.75px",
+        "color": "rgb(95, 104, 117)"
+      }
+    ],
+    "requests": [
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112+%E6%B5%8B%E8%AF%95%E4%BB%93%E5%BA%93&limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?warehouse_id=wh-QA261112&limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112-A01&warehouse_id=wh-QA261112&limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112+%E6%B5%8B%E8%AF%95%E4%BB%93%E5%BA%93&limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?warehouse_id=wh-QA261112&limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112-A01&warehouse_id=wh-QA261112&limit=100"
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-CJDfoSzB.js"
+    ]
+  },
+  {
+    "id": "warehouse-outbound-plans-location-1440-selected",
+    "url": "http://localhost:8080/warehouse/outbound-plans",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "出库计划生成和排库位\n计划生成和排库位\n从发货计划生成\n发货计划\nSP-DAEPEG / QA261112 测试客户 / 2026-11-25\n出库类型\n成品出库\n计划出库日\n生成出库计划\n库位预安排\n计划出库日\n仓库\nQA261112 测试仓库\n库位\nQA261112-A01\nQA261112-A01\n\n先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。\n\n经办人\n保存库位安排",
+    "fields": [
+      {
+        "label": "仓库",
+        "disabled": false,
+        "text": "QA261112 测试仓库",
+        "rect": {
+          "x": 283,
+          "y": 619.25,
+          "width": 429,
+          "height": 36,
+          "top": 619.25,
+          "right": 712,
+          "bottom": 655.25,
+          "left": 283
+        }
+      },
+      {
+        "label": "库位",
+        "disabled": false,
+        "text": "QA261112-A01",
+        "rect": {
+          "x": 728,
+          "y": 618.25,
+          "width": 429,
+          "height": 36,
+          "top": 618.25,
+          "right": 1157,
+          "bottom": 654.25,
+          "left": 728
+        }
+      }
+    ],
+    "buttons": [
+      {
+        "text": "",
+        "disabled": false
+      },
+      {
+        "text": "生成出库计划",
+        "disabled": false
+      },
+      {
+        "text": "保存库位安排",
+        "disabled": false
+      }
+    ],
+    "hints": [
+      {
+        "text": "先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。",
+        "fontSize": "9.75px",
+        "color": "rgb(95, 104, 117)"
+      }
+    ],
+    "requests": [
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112+%E6%B5%8B%E8%AF%95%E4%BB%93%E5%BA%93&limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?warehouse_id=wh-QA261112&limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112-A01&warehouse_id=wh-QA261112&limit=100"
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-CJDfoSzB.js"
+    ]
+  },
+  {
+    "id": "warehouse-outbound-plans-location-1440-warehouse-cleared",
+    "url": "http://localhost:8080/warehouse/outbound-plans",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "出库计划生成和排库位\n计划生成和排库位\n从发货计划生成\n发货计划\nSP-DAEPEG / QA261112 测试客户 / 2026-11-25\n出库类型\n成品出库\n计划出库日\n生成出库计划\n库位预安排\n计划出库日\n仓库\n按仓库名称选择\n库位\n按库位名称选择\n\n先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。\n\n经办人\n保存库位安排",
+    "fields": [
+      {
+        "label": "仓库",
+        "disabled": false,
+        "text": "按仓库名称选择",
+        "rect": {
+          "x": 283,
+          "y": 619.25,
+          "width": 429,
+          "height": 36,
+          "top": 619.25,
+          "right": 712,
+          "bottom": 655.25,
+          "left": 283
+        }
+      },
+      {
+        "label": "库位",
+        "disabled": true,
+        "text": "按库位名称选择",
+        "rect": {
+          "x": 728,
+          "y": 619.2330322265625,
+          "width": 429,
+          "height": 36,
+          "top": 619.2330322265625,
+          "right": 1157,
+          "bottom": 655.2330322265625,
+          "left": 728
+        }
+      }
+    ],
+    "buttons": [
+      {
+        "text": "",
+        "disabled": false
+      },
+      {
+        "text": "生成出库计划",
+        "disabled": false
+      },
+      {
+        "text": "保存库位安排",
+        "disabled": true
+      }
+    ],
+    "hints": [
+      {
+        "text": "先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。",
+        "fontSize": "9.75px",
+        "color": "rgb(95, 104, 117)"
+      }
+    ],
+    "requests": [
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112+%E6%B5%8B%E8%AF%95%E4%BB%93%E5%BA%93&limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?warehouse_id=wh-QA261112&limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112-A01&warehouse_id=wh-QA261112&limit=100"
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-CJDfoSzB.js"
+    ]
+  },
+  {
+    "id": "warehouse-outbound-plans-location-1440-warehouse-reselected",
+    "url": "http://localhost:8080/warehouse/outbound-plans",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "出库计划生成和排库位\n计划生成和排库位\n从发货计划生成\n发货计划\nSP-DAEPEG / QA261112 测试客户 / 2026-11-25\n出库类型\n成品出库\n计划出库日\n生成出库计划\n库位预安排\n计划出库日\n仓库\nQA261112 测试仓库\nQA261112 测试仓库\n库位\n按库位名称选择\n\n先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。\n\n经办人\n保存库位安排",
+    "fields": [
+      {
+        "label": "仓库",
+        "disabled": false,
+        "text": "QA261112 测试仓库",
+        "rect": {
+          "x": 283,
+          "y": 618.25,
+          "width": 429,
+          "height": 36,
+          "top": 618.25,
+          "right": 712,
+          "bottom": 654.25,
+          "left": 283
+        }
+      },
+      {
+        "label": "库位",
+        "disabled": false,
+        "text": "按库位名称选择",
+        "rect": {
+          "x": 728,
+          "y": 619.25,
+          "width": 429,
+          "height": 36,
+          "top": 619.25,
+          "right": 1157,
+          "bottom": 655.25,
+          "left": 728
+        }
+      }
+    ],
+    "buttons": [
+      {
+        "text": "",
+        "disabled": false
+      },
+      {
+        "text": "生成出库计划",
+        "disabled": false
+      },
+      {
+        "text": "保存库位安排",
+        "disabled": true
+      }
+    ],
+    "hints": [
+      {
+        "text": "先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。",
+        "fontSize": "9.75px",
+        "color": "rgb(95, 104, 117)"
+      }
+    ],
+    "requests": [
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112+%E6%B5%8B%E8%AF%95%E4%BB%93%E5%BA%93&limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?warehouse_id=wh-QA261112&limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112-A01&warehouse_id=wh-QA261112&limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112+%E6%B5%8B%E8%AF%95%E4%BB%93%E5%BA%93&limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?warehouse_id=wh-QA261112&limit=100"
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-CJDfoSzB.js"
+    ]
+  },
+  {
+    "id": "warehouse-outbound-plans-location-1440-location-reselected",
+    "url": "http://localhost:8080/warehouse/outbound-plans",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "出库计划生成和排库位\n计划生成和排库位\n从发货计划生成\n发货计划\nSP-DAEPEG / QA261112 测试客户 / 2026-11-25\n出库类型\n成品出库\n计划出库日\n生成出库计划\n库位预安排\n计划出库日\n仓库\nQA261112 测试仓库\n库位\nQA261112-A01\nQA261112-A01\n\n先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。\n\n经办人\n保存库位安排",
+    "fields": [
+      {
+        "label": "仓库",
+        "disabled": false,
+        "text": "QA261112 测试仓库",
+        "rect": {
+          "x": 283,
+          "y": 619.25,
+          "width": 429,
+          "height": 36,
+          "top": 619.25,
+          "right": 712,
+          "bottom": 655.25,
+          "left": 283
+        }
+      },
+      {
+        "label": "库位",
+        "disabled": false,
+        "text": "QA261112-A01",
+        "rect": {
+          "x": 728,
+          "y": 618.25,
+          "width": 429,
+          "height": 36,
+          "top": 618.25,
+          "right": 1157,
+          "bottom": 654.25,
+          "left": 728
+        }
+      }
+    ],
+    "buttons": [
+      {
+        "text": "",
+        "disabled": false
+      },
+      {
+        "text": "生成出库计划",
+        "disabled": false
+      },
+      {
+        "text": "保存库位安排",
+        "disabled": false
+      }
+    ],
+    "hints": [
+      {
+        "text": "先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。",
+        "fontSize": "9.75px",
+        "color": "rgb(95, 104, 117)"
+      }
+    ],
+    "requests": [
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112+%E6%B5%8B%E8%AF%95%E4%BB%93%E5%BA%93&limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?warehouse_id=wh-QA261112&limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112-A01&warehouse_id=wh-QA261112&limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112+%E6%B5%8B%E8%AF%95%E4%BB%93%E5%BA%93&limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?warehouse_id=wh-QA261112&limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112-A01&warehouse_id=wh-QA261112&limit=100"
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-CJDfoSzB.js"
+    ]
+  },
+  {
+    "id": "warehouse-outbound-plans-location-1280-selected",
+    "url": "http://localhost:8080/warehouse/outbound-plans",
+    "viewport": [
+      1280,
+      720
+    ],
+    "text": "出库计划生成和排库位\n计划生成和排库位\n从发货计划生成\n发货计划\nSP-DAEPEG / QA261112 测试客户 / 2026-11-25\n出库类型\n成品出库\n计划出库日\n生成出库计划\n库位预安排\n计划出库日\n仓库\nQA261112 测试仓库\n库位\nQA261112-A01\nQA261112-A01\n\n先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。\n\n经办人\n保存库位安排",
+    "fields": [
+      {
+        "label": "仓库",
+        "disabled": false,
+        "text": "QA261112 测试仓库",
+        "rect": {
+          "x": 203,
+          "y": 580.328125,
+          "width": 429,
+          "height": 36,
+          "top": 580.328125,
+          "right": 632,
+          "bottom": 616.328125,
+          "left": 203
+        }
+      },
+      {
+        "label": "库位",
+        "disabled": false,
+        "text": "QA261112-A01",
+        "rect": {
+          "x": 648,
+          "y": 579.328125,
+          "width": 429,
+          "height": 36,
+          "top": 579.328125,
+          "right": 1077,
+          "bottom": 615.328125,
+          "left": 648
+        }
+      }
+    ],
+    "buttons": [
+      {
+        "text": "",
+        "disabled": false
+      },
+      {
+        "text": "生成出库计划",
+        "disabled": false
+      },
+      {
+        "text": "保存库位安排",
+        "disabled": false
+      }
+    ],
+    "hints": [
+      {
+        "text": "先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。",
+        "fontSize": "9.75px",
+        "color": "rgb(95, 104, 117)"
+      }
+    ],
+    "requests": [
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112+%E6%B5%8B%E8%AF%95%E4%BB%93%E5%BA%93&limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?warehouse_id=wh-QA261112&limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112-A01&warehouse_id=wh-QA261112&limit=100"
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-CJDfoSzB.js"
+    ]
+  },
+  {
+    "id": "warehouse-outbound-plans-location-1280-warehouse-cleared",
+    "url": "http://localhost:8080/warehouse/outbound-plans",
+    "viewport": [
+      1280,
+      720
+    ],
+    "text": "出库计划生成和排库位\n计划生成和排库位\n从发货计划生成\n发货计划\nSP-DAEPEG / QA261112 测试客户 / 2026-11-25\n出库类型\n成品出库\n计划出库日\n生成出库计划\n库位预安排\n计划出库日\n仓库\n按仓库名称选择\n库位\n按库位名称选择\n\n先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。\n\n经办人\n保存库位安排",
+    "fields": [
+      {
+        "label": "仓库",
+        "disabled": false,
+        "text": "按仓库名称选择",
+        "rect": {
+          "x": 203,
+          "y": 580.328125,
+          "width": 429,
+          "height": 36,
+          "top": 580.328125,
+          "right": 632,
+          "bottom": 616.328125,
+          "left": 203
+        }
+      },
+      {
+        "label": "库位",
+        "disabled": true,
+        "text": "按库位名称选择",
+        "rect": {
+          "x": 648,
+          "y": 580.317138671875,
+          "width": 429,
+          "height": 36,
+          "top": 580.317138671875,
+          "right": 1077,
+          "bottom": 616.317138671875,
+          "left": 648
+        }
+      }
+    ],
+    "buttons": [
+      {
+        "text": "",
+        "disabled": false
+      },
+      {
+        "text": "生成出库计划",
+        "disabled": false
+      },
+      {
+        "text": "保存库位安排",
+        "disabled": true
+      }
+    ],
+    "hints": [
+      {
+        "text": "先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。",
+        "fontSize": "9.75px",
+        "color": "rgb(95, 104, 117)"
+      }
+    ],
+    "requests": [
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112+%E6%B5%8B%E8%AF%95%E4%BB%93%E5%BA%93&limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?warehouse_id=wh-QA261112&limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112-A01&warehouse_id=wh-QA261112&limit=100"
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-CJDfoSzB.js"
+    ]
+  },
+  {
+    "id": "warehouse-outbound-plans-location-1280-warehouse-reselected",
+    "url": "http://localhost:8080/warehouse/outbound-plans",
+    "viewport": [
+      1280,
+      720
+    ],
+    "text": "出库计划生成和排库位\n计划生成和排库位\n从发货计划生成\n发货计划\nSP-DAEPEG / QA261112 测试客户 / 2026-11-25\n出库类型\n成品出库\n计划出库日\n生成出库计划\n库位预安排\n计划出库日\n仓库\nQA261112 测试仓库\nQA261112 测试仓库\n库位\n按库位名称选择\n\n先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。\n\n经办人\n保存库位安排",
+    "fields": [
+      {
+        "label": "仓库",
+        "disabled": false,
+        "text": "QA261112 测试仓库",
+        "rect": {
+          "x": 203,
+          "y": 579.328125,
+          "width": 429,
+          "height": 36,
+          "top": 579.328125,
+          "right": 632,
+          "bottom": 615.328125,
+          "left": 203
+        }
+      },
+      {
+        "label": "库位",
+        "disabled": false,
+        "text": "按库位名称选择",
+        "rect": {
+          "x": 648,
+          "y": 580.328125,
+          "width": 429,
+          "height": 36,
+          "top": 580.328125,
+          "right": 1077,
+          "bottom": 616.328125,
+          "left": 648
+        }
+      }
+    ],
+    "buttons": [
+      {
+        "text": "",
+        "disabled": false
+      },
+      {
+        "text": "生成出库计划",
+        "disabled": false
+      },
+      {
+        "text": "保存库位安排",
+        "disabled": true
+      }
+    ],
+    "hints": [
+      {
+        "text": "先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。",
+        "fontSize": "9.75px",
+        "color": "rgb(95, 104, 117)"
+      }
+    ],
+    "requests": [
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112+%E6%B5%8B%E8%AF%95%E4%BB%93%E5%BA%93&limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?warehouse_id=wh-QA261112&limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112-A01&warehouse_id=wh-QA261112&limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112+%E6%B5%8B%E8%AF%95%E4%BB%93%E5%BA%93&limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?warehouse_id=wh-QA261112&limit=100"
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-CJDfoSzB.js"
+    ]
+  },
+  {
+    "id": "warehouse-outbound-plans-location-1280-location-reselected",
+    "url": "http://localhost:8080/warehouse/outbound-plans",
+    "viewport": [
+      1280,
+      720
+    ],
+    "text": "出库计划生成和排库位\n计划生成和排库位\n从发货计划生成\n发货计划\nSP-DAEPEG / QA261112 测试客户 / 2026-11-25\n出库类型\n成品出库\n计划出库日\n生成出库计划\n库位预安排\n计划出库日\n仓库\nQA261112 测试仓库\n库位\nQA261112-A01\nQA261112-A01\n\n先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。\n\n经办人\n保存库位安排",
+    "fields": [
+      {
+        "label": "仓库",
+        "disabled": false,
+        "text": "QA261112 测试仓库",
+        "rect": {
+          "x": 203,
+          "y": 580.328125,
+          "width": 429,
+          "height": 36,
+          "top": 580.328125,
+          "right": 632,
+          "bottom": 616.328125,
+          "left": 203
+        }
+      },
+      {
+        "label": "库位",
+        "disabled": false,
+        "text": "QA261112-A01",
+        "rect": {
+          "x": 648,
+          "y": 579.328125,
+          "width": 429,
+          "height": 36,
+          "top": 579.328125,
+          "right": 1077,
+          "bottom": 615.328125,
+          "left": 648
+        }
+      }
+    ],
+    "buttons": [
+      {
+        "text": "",
+        "disabled": false
+      },
+      {
+        "text": "生成出库计划",
+        "disabled": false
+      },
+      {
+        "text": "保存库位安排",
+        "disabled": false
+      }
+    ],
+    "hints": [
+      {
+        "text": "先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。",
+        "fontSize": "9.75px",
+        "color": "rgb(95, 104, 117)"
+      }
+    ],
+    "requests": [
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112+%E6%B5%8B%E8%AF%95%E4%BB%93%E5%BA%93&limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?warehouse_id=wh-QA261112&limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112-A01&warehouse_id=wh-QA261112&limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112+%E6%B5%8B%E8%AF%95%E4%BB%93%E5%BA%93&limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?warehouse_id=wh-QA261112&limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112-A01&warehouse_id=wh-QA261112&limit=100"
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-CJDfoSzB.js"
+    ]
+  },
+  {
+    "id": "warehouse-outbound-plans-location-390-selected",
+    "url": "http://localhost:8080/warehouse/outbound-plans",
+    "viewport": [
+      390,
+      844
+    ],
+    "text": "出库计划生成和排库位\n计划生成和排库位\n从发货计划生成\n发货计划\nSP-DAEPEG / QA261112 测试客户 / 2026-11-25\n出库类型\n成品出库\n计划出库日\n生成出库计划\n库位预安排\n计划出库日\n仓库\nQA261112 测试仓库\n库位\nQA261112-A01\nQA261112-A01\n\n先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。\n\n经办人\n保存库位安排",
+    "fields": [
+      {
+        "label": "仓库",
+        "disabled": false,
+        "text": "QA261112 测试仓库",
+        "rect": {
+          "x": 61,
+          "y": 471.7109375,
+          "width": 268,
+          "height": 44,
+          "top": 471.7109375,
+          "right": 329,
+          "bottom": 515.7109375,
+          "left": 61
+        }
+      },
+      {
+        "label": "库位",
+        "disabled": false,
+        "text": "QA261112-A01",
+        "rect": {
+          "x": 61,
+          "y": 548.7109375,
+          "width": 268,
+          "height": 44,
+          "top": 548.7109375,
+          "right": 329,
+          "bottom": 592.7109375,
+          "left": 61
+        }
+      }
+    ],
+    "buttons": [
+      {
+        "text": "",
+        "disabled": false
+      },
+      {
+        "text": "生成出库计划",
+        "disabled": false
+      },
+      {
+        "text": "保存库位安排",
+        "disabled": false
+      }
+    ],
+    "hints": [
+      {
+        "text": "先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。",
+        "fontSize": "9.75px",
+        "color": "rgb(95, 104, 117)"
+      }
+    ],
+    "requests": [
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112+%E6%B5%8B%E8%AF%95%E4%BB%93%E5%BA%93&limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?warehouse_id=wh-QA261112&limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112-A01&warehouse_id=wh-QA261112&limit=100"
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-CJDfoSzB.js"
+    ]
+  },
+  {
+    "id": "warehouse-outbound-plans-location-390-warehouse-cleared",
+    "url": "http://localhost:8080/warehouse/outbound-plans",
+    "viewport": [
+      390,
+      844
+    ],
+    "text": "出库计划生成和排库位\n计划生成和排库位\n从发货计划生成\n发货计划\nSP-DAEPEG / QA261112 测试客户 / 2026-11-25\n出库类型\n成品出库\n计划出库日\n生成出库计划\n库位预安排\n计划出库日\n仓库\n按仓库名称选择\n库位\n按库位名称选择\n\n先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。\n\n经办人\n保存库位安排",
+    "fields": [
+      {
+        "label": "仓库",
+        "disabled": false,
+        "text": "按仓库名称选择",
+        "rect": {
+          "x": 61,
+          "y": 471.7109375,
+          "width": 268,
+          "height": 44,
+          "top": 471.7109375,
+          "right": 329,
+          "bottom": 515.7109375,
+          "left": 61
+        }
+      },
+      {
+        "label": "库位",
+        "disabled": true,
+        "text": "按库位名称选择",
+        "rect": {
+          "x": 61,
+          "y": 549.6997680664062,
+          "width": 268,
+          "height": 44,
+          "top": 549.6997680664062,
+          "right": 329,
+          "bottom": 593.6997680664062,
+          "left": 61
+        }
+      }
+    ],
+    "buttons": [
+      {
+        "text": "",
+        "disabled": false
+      },
+      {
+        "text": "生成出库计划",
+        "disabled": false
+      },
+      {
+        "text": "保存库位安排",
+        "disabled": true
+      }
+    ],
+    "hints": [
+      {
+        "text": "先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。",
+        "fontSize": "9.75px",
+        "color": "rgb(95, 104, 117)"
+      }
+    ],
+    "requests": [
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112+%E6%B5%8B%E8%AF%95%E4%BB%93%E5%BA%93&limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?warehouse_id=wh-QA261112&limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112-A01&warehouse_id=wh-QA261112&limit=100"
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-CJDfoSzB.js"
+    ]
+  },
+  {
+    "id": "warehouse-outbound-plans-location-390-warehouse-reselected",
+    "url": "http://localhost:8080/warehouse/outbound-plans",
+    "viewport": [
+      390,
+      844
+    ],
+    "text": "出库计划生成和排库位\n计划生成和排库位\n从发货计划生成\n发货计划\nSP-DAEPEG / QA261112 测试客户 / 2026-11-25\n出库类型\n成品出库\n计划出库日\n生成出库计划\n库位预安排\n计划出库日\n仓库\nQA261112 测试仓库\nQA261112 测试仓库\n库位\n按库位名称选择\n\n先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。\n\n经办人\n保存库位安排",
+    "fields": [
+      {
+        "label": "仓库",
+        "disabled": false,
+        "text": "QA261112 测试仓库",
+        "rect": {
+          "x": 61,
+          "y": 470.7109375,
+          "width": 268,
+          "height": 44,
+          "top": 470.7109375,
+          "right": 329,
+          "bottom": 514.7109375,
+          "left": 61
+        }
+      },
+      {
+        "label": "库位",
+        "disabled": false,
+        "text": "按库位名称选择",
+        "rect": {
+          "x": 61,
+          "y": 549.7109375,
+          "width": 268,
+          "height": 44,
+          "top": 549.7109375,
+          "right": 329,
+          "bottom": 593.7109375,
+          "left": 61
+        }
+      }
+    ],
+    "buttons": [
+      {
+        "text": "",
+        "disabled": false
+      },
+      {
+        "text": "生成出库计划",
+        "disabled": false
+      },
+      {
+        "text": "保存库位安排",
+        "disabled": true
+      }
+    ],
+    "hints": [
+      {
+        "text": "先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。",
+        "fontSize": "9.75px",
+        "color": "rgb(95, 104, 117)"
+      }
+    ],
+    "requests": [
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112+%E6%B5%8B%E8%AF%95%E4%BB%93%E5%BA%93&limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?warehouse_id=wh-QA261112&limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112-A01&warehouse_id=wh-QA261112&limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112+%E6%B5%8B%E8%AF%95%E4%BB%93%E5%BA%93&limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?warehouse_id=wh-QA261112&limit=100"
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-CJDfoSzB.js"
+    ]
+  },
+  {
+    "id": "warehouse-outbound-plans-location-390-location-reselected",
+    "url": "http://localhost:8080/warehouse/outbound-plans",
+    "viewport": [
+      390,
+      844
+    ],
+    "text": "出库计划生成和排库位\n计划生成和排库位\n从发货计划生成\n发货计划\nSP-DAEPEG / QA261112 测试客户 / 2026-11-25\n出库类型\n成品出库\n计划出库日\n生成出库计划\n库位预安排\n计划出库日\n仓库\nQA261112 测试仓库\n库位\nQA261112-A01\nQA261112-A01\n\n先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。\n\n经办人\n保存库位安排",
+    "fields": [
+      {
+        "label": "仓库",
+        "disabled": false,
+        "text": "QA261112 测试仓库",
+        "rect": {
+          "x": 61,
+          "y": 471.7109375,
+          "width": 268,
+          "height": 44,
+          "top": 471.7109375,
+          "right": 329,
+          "bottom": 515.7109375,
+          "left": 61
+        }
+      },
+      {
+        "label": "库位",
+        "disabled": false,
+        "text": "QA261112-A01",
+        "rect": {
+          "x": 61,
+          "y": 548.7109375,
+          "width": 268,
+          "height": 44,
+          "top": 548.7109375,
+          "right": 329,
+          "bottom": 592.7109375,
+          "left": 61
+        }
+      }
+    ],
+    "buttons": [
+      {
+        "text": "",
+        "disabled": false
+      },
+      {
+        "text": "生成出库计划",
+        "disabled": false
+      },
+      {
+        "text": "保存库位安排",
+        "disabled": false
+      }
+    ],
+    "hints": [
+      {
+        "text": "先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。",
+        "fontSize": "9.75px",
+        "color": "rgb(95, 104, 117)"
+      }
+    ],
+    "requests": [
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112+%E6%B5%8B%E8%AF%95%E4%BB%93%E5%BA%93&limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?warehouse_id=wh-QA261112&limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112-A01&warehouse_id=wh-QA261112&limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112+%E6%B5%8B%E8%AF%95%E4%BB%93%E5%BA%93&limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?warehouse_id=wh-QA261112&limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112-A01&warehouse_id=wh-QA261112&limit=100"
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-CJDfoSzB.js"
+    ]
+  },
+  {
+    "id": "warehouse-outbound-orders-location-1440-selected",
+    "url": "http://localhost:8080/warehouse/outbound-orders",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "出库单生成和审批\n出库登记\n从出库计划生成\n出库计划\nOP-SP-DAEPEG / SP-DAEPEG / 已关闭\n出库单号\n出库模式\n正式出库\n出库日期\n仓库\nQA261112 测试仓库\n库位\nQA261112-A01\nQA261112-A01\n\n先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。\n\n经办人\n异常原因\n生成出库单\n提交和审批\n提交审批\n审批人\n审批日期\n授权负库存出库\n审批出库",
+    "fields": [
+      {
+        "label": "仓库",
+        "disabled": false,
+        "text": "QA261112 测试仓库",
+        "rect": {
+          "x": 282,
+          "y": 471.078125,
+          "width": 430,
+          "height": 36,
+          "top": 471.078125,
+          "right": 712,
+          "bottom": 507.078125,
+          "left": 282
+        }
+      },
+      {
+        "label": "库位",
+        "disabled": false,
+        "text": "QA261112-A01",
+        "rect": {
+          "x": 728,
+          "y": 470.078125,
+          "width": 430,
+          "height": 36,
+          "top": 470.078125,
+          "right": 1158,
+          "bottom": 506.078125,
+          "left": 728
+        }
+      }
+    ],
+    "buttons": [
+      {
+        "text": "",
+        "disabled": false
+      },
+      {
+        "text": "生成出库单",
+        "disabled": false
+      },
+      {
+        "text": "提交审批",
+        "disabled": true
+      },
+      {
+        "text": "审批出库",
+        "disabled": true
+      }
+    ],
+    "hints": [
+      {
+        "text": "先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。",
+        "fontSize": "9.75px",
+        "color": "rgb(95, 104, 117)"
+      }
+    ],
+    "requests": [
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112-P01&limit=50",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?warehouse_id=wh-QA261112&limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112+%E6%B5%8B%E8%AF%95%E4%BB%93%E5%BA%93&limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112-A01&warehouse_id=wh-QA261112&limit=100"
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-CJDfoSzB.js"
+    ]
+  },
+  {
+    "id": "warehouse-outbound-orders-location-1440-warehouse-cleared",
+    "url": "http://localhost:8080/warehouse/outbound-orders",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "出库单生成和审批\n出库登记\n从出库计划生成\n出库计划\nOP-SP-DAEPEG / SP-DAEPEG / 已关闭\n出库单号\n出库模式\n正式出库\n出库日期\n仓库\n输入关键词搜索\n库位\n输入关键词搜索\n\n先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。\n\n经办人\n异常原因\n生成出库单\n提交和审批\n提交审批\n审批人\n审批日期\n授权负库存出库\n审批出库",
+    "fields": [
+      {
+        "label": "仓库",
+        "disabled": false,
+        "text": "输入关键词搜索",
+        "rect": {
+          "x": 282,
+          "y": 471.078125,
+          "width": 430,
+          "height": 36,
+          "top": 471.078125,
+          "right": 712,
+          "bottom": 507.078125,
+          "left": 282
+        }
+      },
+      {
+        "label": "库位",
+        "disabled": true,
+        "text": "输入关键词搜索",
+        "rect": {
+          "x": 728,
+          "y": 471.0682373046875,
+          "width": 430,
+          "height": 36,
+          "top": 471.0682373046875,
+          "right": 1158,
+          "bottom": 507.0682373046875,
+          "left": 728
+        }
+      }
+    ],
+    "buttons": [
+      {
+        "text": "",
+        "disabled": false
+      },
+      {
+        "text": "生成出库单",
+        "disabled": true
+      },
+      {
+        "text": "提交审批",
+        "disabled": true
+      },
+      {
+        "text": "审批出库",
+        "disabled": true
+      }
+    ],
+    "hints": [
+      {
+        "text": "先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。",
+        "fontSize": "9.75px",
+        "color": "rgb(95, 104, 117)"
+      }
+    ],
+    "requests": [
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112-P01&limit=50",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?warehouse_id=wh-QA261112&limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112+%E6%B5%8B%E8%AF%95%E4%BB%93%E5%BA%93&limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112-A01&warehouse_id=wh-QA261112&limit=100"
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-CJDfoSzB.js"
+    ]
+  },
+  {
+    "id": "warehouse-outbound-orders-location-1440-warehouse-reselected",
+    "url": "http://localhost:8080/warehouse/outbound-orders",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "出库单生成和审批\n出库登记\n从出库计划生成\n出库计划\nOP-SP-DAEPEG / SP-DAEPEG / 已关闭\n出库单号\n出库模式\n正式出库\n出库日期\n仓库\nQA261112 测试仓库\nQA261112 测试仓库\n库位\n输入关键词搜索\n\n先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。\n\n经办人\n异常原因\n生成出库单\n提交和审批\n提交审批\n审批人\n审批日期\n授权负库存出库\n审批出库",
+    "fields": [
+      {
+        "label": "仓库",
+        "disabled": false,
+        "text": "QA261112 测试仓库",
+        "rect": {
+          "x": 282,
+          "y": 470.078125,
+          "width": 430,
+          "height": 36,
+          "top": 470.078125,
+          "right": 712,
+          "bottom": 506.078125,
+          "left": 282
+        }
+      },
+      {
+        "label": "库位",
+        "disabled": false,
+        "text": "输入关键词搜索",
+        "rect": {
+          "x": 728,
+          "y": 471.078125,
+          "width": 430,
+          "height": 36,
+          "top": 471.078125,
+          "right": 1158,
+          "bottom": 507.078125,
+          "left": 728
+        }
+      }
+    ],
+    "buttons": [
+      {
+        "text": "",
+        "disabled": false
+      },
+      {
+        "text": "生成出库单",
+        "disabled": true
+      },
+      {
+        "text": "提交审批",
+        "disabled": true
+      },
+      {
+        "text": "审批出库",
+        "disabled": true
+      }
+    ],
+    "hints": [
+      {
+        "text": "先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。",
+        "fontSize": "9.75px",
+        "color": "rgb(95, 104, 117)"
+      }
+    ],
+    "requests": [
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112-P01&limit=50",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?warehouse_id=wh-QA261112&limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112+%E6%B5%8B%E8%AF%95%E4%BB%93%E5%BA%93&limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112-A01&warehouse_id=wh-QA261112&limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112+%E6%B5%8B%E8%AF%95%E4%BB%93%E5%BA%93&limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?warehouse_id=wh-QA261112&limit=100"
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-CJDfoSzB.js"
+    ]
+  },
+  {
+    "id": "warehouse-outbound-orders-location-1440-location-reselected",
+    "url": "http://localhost:8080/warehouse/outbound-orders",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "出库单生成和审批\n出库登记\n从出库计划生成\n出库计划\nOP-SP-DAEPEG / SP-DAEPEG / 已关闭\n出库单号\n出库模式\n正式出库\n出库日期\n仓库\nQA261112 测试仓库\n库位\nQA261112-A01\nQA261112-A01\n\n先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。\n\n经办人\n异常原因\n生成出库单\n提交和审批\n提交审批\n审批人\n审批日期\n授权负库存出库\n审批出库",
+    "fields": [
+      {
+        "label": "仓库",
+        "disabled": false,
+        "text": "QA261112 测试仓库",
+        "rect": {
+          "x": 282,
+          "y": 471.078125,
+          "width": 430,
+          "height": 36,
+          "top": 471.078125,
+          "right": 712,
+          "bottom": 507.078125,
+          "left": 282
+        }
+      },
+      {
+        "label": "库位",
+        "disabled": false,
+        "text": "QA261112-A01",
+        "rect": {
+          "x": 728,
+          "y": 470.078125,
+          "width": 430,
+          "height": 36,
+          "top": 470.078125,
+          "right": 1158,
+          "bottom": 506.078125,
+          "left": 728
+        }
+      }
+    ],
+    "buttons": [
+      {
+        "text": "",
+        "disabled": false
+      },
+      {
+        "text": "生成出库单",
+        "disabled": false
+      },
+      {
+        "text": "提交审批",
+        "disabled": true
+      },
+      {
+        "text": "审批出库",
+        "disabled": true
+      }
+    ],
+    "hints": [
+      {
+        "text": "先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。",
+        "fontSize": "9.75px",
+        "color": "rgb(95, 104, 117)"
+      }
+    ],
+    "requests": [
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112-P01&limit=50",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?warehouse_id=wh-QA261112&limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112+%E6%B5%8B%E8%AF%95%E4%BB%93%E5%BA%93&limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112-A01&warehouse_id=wh-QA261112&limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112+%E6%B5%8B%E8%AF%95%E4%BB%93%E5%BA%93&limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?warehouse_id=wh-QA261112&limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112-A01&warehouse_id=wh-QA261112&limit=100"
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-CJDfoSzB.js"
+    ]
+  },
+  {
+    "id": "warehouse-outbound-orders-location-1280-selected",
+    "url": "http://localhost:8080/warehouse/outbound-orders",
+    "viewport": [
+      1280,
+      720
+    ],
+    "text": "出库单生成和审批\n出库登记\n从出库计划生成\n出库计划\nOP-SP-DAEPEG / SP-DAEPEG / 已关闭\n出库单号\n出库模式\n正式出库\n出库日期\n仓库\nQA261112 测试仓库\n库位\nQA261112-A01\nQA261112-A01\n\n先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。\n\n经办人\n异常原因\n生成出库单\n提交和审批\n提交审批\n审批人\n审批日期\n授权负库存出库\n审批出库",
+    "fields": [
+      {
+        "label": "仓库",
+        "disabled": false,
+        "text": "QA261112 测试仓库",
+        "rect": {
+          "x": 202,
+          "y": 449.4765625,
+          "width": 430,
+          "height": 36,
+          "top": 449.4765625,
+          "right": 632,
+          "bottom": 485.4765625,
+          "left": 202
+        }
+      },
+      {
+        "label": "库位",
+        "disabled": false,
+        "text": "QA261112-A01",
+        "rect": {
+          "x": 648,
+          "y": 448.4765625,
+          "width": 430,
+          "height": 36,
+          "top": 448.4765625,
+          "right": 1078,
+          "bottom": 484.4765625,
+          "left": 648
+        }
+      }
+    ],
+    "buttons": [
+      {
+        "text": "",
+        "disabled": false
+      },
+      {
+        "text": "生成出库单",
+        "disabled": false
+      },
+      {
+        "text": "提交审批",
+        "disabled": true
+      },
+      {
+        "text": "审批出库",
+        "disabled": true
+      }
+    ],
+    "hints": [
+      {
+        "text": "先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。",
+        "fontSize": "9.75px",
+        "color": "rgb(95, 104, 117)"
+      }
+    ],
+    "requests": [
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112-P01&limit=50",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?warehouse_id=wh-QA261112&limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112+%E6%B5%8B%E8%AF%95%E4%BB%93%E5%BA%93&limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112-A01&warehouse_id=wh-QA261112&limit=100"
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-CJDfoSzB.js"
+    ]
+  },
+  {
+    "id": "warehouse-outbound-orders-location-1280-warehouse-cleared",
+    "url": "http://localhost:8080/warehouse/outbound-orders",
+    "viewport": [
+      1280,
+      720
+    ],
+    "text": "出库单生成和审批\n出库登记\n从出库计划生成\n出库计划\nOP-SP-DAEPEG / SP-DAEPEG / 已关闭\n出库单号\n出库模式\n正式出库\n出库日期\n仓库\n输入关键词搜索\n库位\n输入关键词搜索\n\n先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。\n\n经办人\n异常原因\n生成出库单\n提交和审批\n提交审批\n审批人\n审批日期\n授权负库存出库\n审批出库",
+    "fields": [
+      {
+        "label": "仓库",
+        "disabled": false,
+        "text": "输入关键词搜索",
+        "rect": {
+          "x": 202,
+          "y": 449.4765625,
+          "width": 430,
+          "height": 36,
+          "top": 449.4765625,
+          "right": 632,
+          "bottom": 485.4765625,
+          "left": 202
+        }
+      },
+      {
+        "label": "库位",
+        "disabled": true,
+        "text": "输入关键词搜索",
+        "rect": {
+          "x": 648,
+          "y": 449.4349060058594,
+          "width": 430,
+          "height": 36,
+          "top": 449.4349060058594,
+          "right": 1078,
+          "bottom": 485.4349060058594,
+          "left": 648
+        }
+      }
+    ],
+    "buttons": [
+      {
+        "text": "",
+        "disabled": false
+      },
+      {
+        "text": "生成出库单",
+        "disabled": true
+      },
+      {
+        "text": "提交审批",
+        "disabled": true
+      },
+      {
+        "text": "审批出库",
+        "disabled": true
+      }
+    ],
+    "hints": [
+      {
+        "text": "先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。",
+        "fontSize": "9.75px",
+        "color": "rgb(95, 104, 117)"
+      }
+    ],
+    "requests": [
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112-P01&limit=50",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?warehouse_id=wh-QA261112&limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112+%E6%B5%8B%E8%AF%95%E4%BB%93%E5%BA%93&limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112-A01&warehouse_id=wh-QA261112&limit=100"
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-CJDfoSzB.js"
+    ]
+  },
+  {
+    "id": "warehouse-outbound-orders-location-1280-warehouse-reselected",
+    "url": "http://localhost:8080/warehouse/outbound-orders",
+    "viewport": [
+      1280,
+      720
+    ],
+    "text": "出库单生成和审批\n出库登记\n从出库计划生成\n出库计划\nOP-SP-DAEPEG / SP-DAEPEG / 已关闭\n出库单号\n出库模式\n正式出库\n出库日期\n仓库\nQA261112 测试仓库\nQA261112 测试仓库\n库位\n输入关键词搜索\n\n先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。\n\n经办人\n异常原因\n生成出库单\n提交和审批\n提交审批\n审批人\n审批日期\n授权负库存出库\n审批出库",
+    "fields": [
+      {
+        "label": "仓库",
+        "disabled": false,
+        "text": "QA261112 测试仓库",
+        "rect": {
+          "x": 202,
+          "y": 448.4765625,
+          "width": 430,
+          "height": 36,
+          "top": 448.4765625,
+          "right": 632,
+          "bottom": 484.4765625,
+          "left": 202
+        }
+      },
+      {
+        "label": "库位",
+        "disabled": false,
+        "text": "输入关键词搜索",
+        "rect": {
+          "x": 648,
+          "y": 449.4765625,
+          "width": 430,
+          "height": 36,
+          "top": 449.4765625,
+          "right": 1078,
+          "bottom": 485.4765625,
+          "left": 648
+        }
+      }
+    ],
+    "buttons": [
+      {
+        "text": "",
+        "disabled": false
+      },
+      {
+        "text": "生成出库单",
+        "disabled": true
+      },
+      {
+        "text": "提交审批",
+        "disabled": true
+      },
+      {
+        "text": "审批出库",
+        "disabled": true
+      }
+    ],
+    "hints": [
+      {
+        "text": "先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。",
+        "fontSize": "9.75px",
+        "color": "rgb(95, 104, 117)"
+      }
+    ],
+    "requests": [
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112-P01&limit=50",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?warehouse_id=wh-QA261112&limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112+%E6%B5%8B%E8%AF%95%E4%BB%93%E5%BA%93&limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112-A01&warehouse_id=wh-QA261112&limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112+%E6%B5%8B%E8%AF%95%E4%BB%93%E5%BA%93&limit=100"
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-CJDfoSzB.js"
+    ]
+  },
+  {
+    "id": "warehouse-outbound-orders-location-1280-location-reselected",
+    "url": "http://localhost:8080/warehouse/outbound-orders",
+    "viewport": [
+      1280,
+      720
+    ],
+    "text": "出库单生成和审批\n出库登记\n从出库计划生成\n出库计划\nOP-SP-DAEPEG / SP-DAEPEG / 已关闭\n出库单号\n出库模式\n正式出库\n出库日期\n仓库\nQA261112 测试仓库\n库位\nQA261112-A01\nQA261112-A01\n\n先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。\n\n经办人\n异常原因\n生成出库单\n提交和审批\n提交审批\n审批人\n审批日期\n授权负库存出库\n审批出库",
+    "fields": [
+      {
+        "label": "仓库",
+        "disabled": false,
+        "text": "QA261112 测试仓库",
+        "rect": {
+          "x": 202,
+          "y": 449.4765625,
+          "width": 430,
+          "height": 36,
+          "top": 449.4765625,
+          "right": 632,
+          "bottom": 485.4765625,
+          "left": 202
+        }
+      },
+      {
+        "label": "库位",
+        "disabled": false,
+        "text": "QA261112-A01",
+        "rect": {
+          "x": 648,
+          "y": 448.4765625,
+          "width": 430,
+          "height": 36,
+          "top": 448.4765625,
+          "right": 1078,
+          "bottom": 484.4765625,
+          "left": 648
+        }
+      }
+    ],
+    "buttons": [
+      {
+        "text": "",
+        "disabled": false
+      },
+      {
+        "text": "生成出库单",
+        "disabled": false
+      },
+      {
+        "text": "提交审批",
+        "disabled": true
+      },
+      {
+        "text": "审批出库",
+        "disabled": true
+      }
+    ],
+    "hints": [
+      {
+        "text": "先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。",
+        "fontSize": "9.75px",
+        "color": "rgb(95, 104, 117)"
+      }
+    ],
+    "requests": [
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112-P01&limit=50",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?warehouse_id=wh-QA261112&limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112+%E6%B5%8B%E8%AF%95%E4%BB%93%E5%BA%93&limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112-A01&warehouse_id=wh-QA261112&limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112+%E6%B5%8B%E8%AF%95%E4%BB%93%E5%BA%93&limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?warehouse_id=wh-QA261112&limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112-A01&warehouse_id=wh-QA261112&limit=100"
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-CJDfoSzB.js"
+    ]
+  },
+  {
+    "id": "warehouse-outbound-orders-location-390-selected",
+    "url": "http://localhost:8080/warehouse/outbound-orders",
+    "viewport": [
+      390,
+      844
+    ],
+    "text": "出库单生成和审批\n出库登记\n从出库计划生成\n出库计划\nOP-SP-DAEPEG / SP-DAEPEG / 已关闭\n出库单号\n出库模式\n正式出库\n出库日期\n仓库\nQA261112 测试仓库\n库位\nQA261112-A01\nQA261112-A01\n\n先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。\n\n经办人\n异常原因\n生成出库单\n提交和审批\n提交审批\n审批人\n审批日期\n授权负库存出库\n审批出库",
+    "fields": [
+      {
+        "label": "仓库",
+        "disabled": false,
+        "text": "QA261112 测试仓库",
+        "rect": {
+          "x": 60,
+          "y": 566.359375,
+          "width": 270,
+          "height": 44,
+          "top": 566.359375,
+          "right": 330,
+          "bottom": 610.359375,
+          "left": 60
+        }
+      },
+      {
+        "label": "库位",
+        "disabled": false,
+        "text": "QA261112-A01",
+        "rect": {
+          "x": 60,
+          "y": 643.359375,
+          "width": 270,
+          "height": 44,
+          "top": 643.359375,
+          "right": 330,
+          "bottom": 687.359375,
+          "left": 60
+        }
+      }
+    ],
+    "buttons": [
+      {
+        "text": "",
+        "disabled": false
+      },
+      {
+        "text": "生成出库单",
+        "disabled": false
+      },
+      {
+        "text": "提交审批",
+        "disabled": true
+      },
+      {
+        "text": "审批出库",
+        "disabled": true
+      }
+    ],
+    "hints": [
+      {
+        "text": "先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。",
+        "fontSize": "9.75px",
+        "color": "rgb(95, 104, 117)"
+      }
+    ],
+    "requests": [
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112-P01&limit=50",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?warehouse_id=wh-QA261112&limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112+%E6%B5%8B%E8%AF%95%E4%BB%93%E5%BA%93&limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112-A01&warehouse_id=wh-QA261112&limit=100"
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-CJDfoSzB.js"
+    ]
+  },
+  {
+    "id": "warehouse-outbound-orders-location-390-warehouse-cleared",
+    "url": "http://localhost:8080/warehouse/outbound-orders",
+    "viewport": [
+      390,
+      844
+    ],
+    "text": "出库单生成和审批\n出库登记\n从出库计划生成\n出库计划\nOP-SP-DAEPEG / SP-DAEPEG / 已关闭\n出库单号\n出库模式\n正式出库\n出库日期\n仓库\n输入关键词搜索\n库位\n输入关键词搜索\n\n先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。\n\n经办人\n异常原因\n生成出库单\n提交和审批\n提交审批\n审批人\n审批日期\n授权负库存出库\n审批出库",
+    "fields": [
+      {
+        "label": "仓库",
+        "disabled": false,
+        "text": "输入关键词搜索",
+        "rect": {
+          "x": 60,
+          "y": 566.359375,
+          "width": 270,
+          "height": 44,
+          "top": 566.359375,
+          "right": 330,
+          "bottom": 610.359375,
+          "left": 60
+        }
+      },
+      {
+        "label": "库位",
+        "disabled": true,
+        "text": "输入关键词搜索",
+        "rect": {
+          "x": 60,
+          "y": 644.3377685546875,
+          "width": 270,
+          "height": 44,
+          "top": 644.3377685546875,
+          "right": 330,
+          "bottom": 688.3377685546875,
+          "left": 60
+        }
+      }
+    ],
+    "buttons": [
+      {
+        "text": "",
+        "disabled": false
+      },
+      {
+        "text": "生成出库单",
+        "disabled": true
+      },
+      {
+        "text": "提交审批",
+        "disabled": true
+      },
+      {
+        "text": "审批出库",
+        "disabled": true
+      }
+    ],
+    "hints": [
+      {
+        "text": "先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。",
+        "fontSize": "9.75px",
+        "color": "rgb(95, 104, 117)"
+      }
+    ],
+    "requests": [
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112-P01&limit=50",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?warehouse_id=wh-QA261112&limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112+%E6%B5%8B%E8%AF%95%E4%BB%93%E5%BA%93&limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112-A01&warehouse_id=wh-QA261112&limit=100"
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-CJDfoSzB.js"
+    ]
+  },
+  {
+    "id": "warehouse-outbound-orders-location-390-warehouse-reselected",
+    "url": "http://localhost:8080/warehouse/outbound-orders",
+    "viewport": [
+      390,
+      844
+    ],
+    "text": "出库单生成和审批\n出库登记\n从出库计划生成\n出库计划\nOP-SP-DAEPEG / SP-DAEPEG / 已关闭\n出库单号\n出库模式\n正式出库\n出库日期\n仓库\nQA261112 测试仓库\nQA261112 测试仓库\n库位\n输入关键词搜索\n\n先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。\n\n经办人\n异常原因\n生成出库单\n提交和审批\n提交审批\n审批人\n审批日期\n授权负库存出库\n审批出库",
+    "fields": [
+      {
+        "label": "仓库",
+        "disabled": false,
+        "text": "QA261112 测试仓库",
+        "rect": {
+          "x": 60,
+          "y": 565.359375,
+          "width": 270,
+          "height": 44,
+          "top": 565.359375,
+          "right": 330,
+          "bottom": 609.359375,
+          "left": 60
+        }
+      },
+      {
+        "label": "库位",
+        "disabled": false,
+        "text": "输入关键词搜索",
+        "rect": {
+          "x": 60,
+          "y": 644.359375,
+          "width": 270,
+          "height": 44,
+          "top": 644.359375,
+          "right": 330,
+          "bottom": 688.359375,
+          "left": 60
+        }
+      }
+    ],
+    "buttons": [
+      {
+        "text": "",
+        "disabled": false
+      },
+      {
+        "text": "生成出库单",
+        "disabled": true
+      },
+      {
+        "text": "提交审批",
+        "disabled": true
+      },
+      {
+        "text": "审批出库",
+        "disabled": true
+      }
+    ],
+    "hints": [
+      {
+        "text": "先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。",
+        "fontSize": "9.75px",
+        "color": "rgb(95, 104, 117)"
+      }
+    ],
+    "requests": [
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112-P01&limit=50",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?warehouse_id=wh-QA261112&limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112+%E6%B5%8B%E8%AF%95%E4%BB%93%E5%BA%93&limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112-A01&warehouse_id=wh-QA261112&limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112+%E6%B5%8B%E8%AF%95%E4%BB%93%E5%BA%93&limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?warehouse_id=wh-QA261112&limit=100"
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-CJDfoSzB.js"
+    ]
+  },
+  {
+    "id": "warehouse-outbound-orders-location-390-location-reselected",
+    "url": "http://localhost:8080/warehouse/outbound-orders",
+    "viewport": [
+      390,
+      844
+    ],
+    "text": "出库单生成和审批\n出库登记\n从出库计划生成\n出库计划\nOP-SP-DAEPEG / SP-DAEPEG / 已关闭\n出库单号\n出库模式\n正式出库\n出库日期\n仓库\nQA261112 测试仓库\n库位\nQA261112-A01\nQA261112-A01\n\n先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。\n\n经办人\n异常原因\n生成出库单\n提交和审批\n提交审批\n审批人\n审批日期\n授权负库存出库\n审批出库",
+    "fields": [
+      {
+        "label": "仓库",
+        "disabled": false,
+        "text": "QA261112 测试仓库",
+        "rect": {
+          "x": 60,
+          "y": 566.359375,
+          "width": 270,
+          "height": 44,
+          "top": 566.359375,
+          "right": 330,
+          "bottom": 610.359375,
+          "left": 60
+        }
+      },
+      {
+        "label": "库位",
+        "disabled": false,
+        "text": "QA261112-A01",
+        "rect": {
+          "x": 60,
+          "y": 643.359375,
+          "width": 270,
+          "height": 44,
+          "top": 643.359375,
+          "right": 330,
+          "bottom": 687.359375,
+          "left": 60
+        }
+      }
+    ],
+    "buttons": [
+      {
+        "text": "",
+        "disabled": false
+      },
+      {
+        "text": "生成出库单",
+        "disabled": false
+      },
+      {
+        "text": "提交审批",
+        "disabled": true
+      },
+      {
+        "text": "审批出库",
+        "disabled": true
+      }
+    ],
+    "hints": [
+      {
+        "text": "先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。",
+        "fontSize": "9.75px",
+        "color": "rgb(95, 104, 117)"
+      }
+    ],
+    "requests": [
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112-P01&limit=50",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?warehouse_id=wh-QA261112&limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112+%E6%B5%8B%E8%AF%95%E4%BB%93%E5%BA%93&limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112-A01&warehouse_id=wh-QA261112&limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112+%E6%B5%8B%E8%AF%95%E4%BB%93%E5%BA%93&limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?warehouse_id=wh-QA261112&limit=100",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112-A01&warehouse_id=wh-QA261112&limit=100"
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-CJDfoSzB.js"
+    ]
+  }
+]

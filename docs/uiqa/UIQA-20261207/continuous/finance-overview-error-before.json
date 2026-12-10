@@ -1,0 +1,338 @@
+[
+  {
+    "id": "finance-overview-initial-failure-before",
+    "url": "http://localhost:8080/finance/overview",
+    "viewport": [
+      1440,
+      900
+    ],
+    "scroll": [
+      0,
+      0
+    ],
+    "rootOverflow": false,
+    "bodyText": "业务模块\n\n经营总览\n44\n出货单\n0\n应收金额\n-\n应付成本\n-\n预计利润\n-\n开票通知\n0\n样品费用\n-\n出运利润明细\n出货单\t客户\t状态\t出货日期\t计划出运\t应收\t应付\t利润\t利润率\n\n\n暂无数据\n\n分币种汇总\n币种\t出货\t应收\t利润\t利润率\n\n\n暂无数据\n\n开票和付款状态\n采购开票通知\n状态\t数量\t金额\n\n\n暂无数据\n\n样品费用付款\n状态\t数量\t金额\n\n\n暂无数据\n\n合作伙伴费用入口\n合作伙伴\n0\n启用伙伴\n0\n待收税票金额\n-\n伙伴类型\t数量\n\n\n暂无数据",
+    "bundle": [
+      "http://localhost:8080/assets/index-ytrBJ8FA.js"
+    ],
+    "dialogs": [],
+    "fields": [],
+    "controls": [
+      {
+        "text": "通知",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 1340,
+          "y": 16.3203125,
+          "width": 38,
+          "height": 38,
+          "top": 16.3203125,
+          "right": 1378,
+          "bottom": 54.3203125,
+          "left": 1340
+        },
+        "color": "rgb(140, 143, 156)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(140, 143, 156) none 3px"
+      },
+      {
+        "text": "系统设置",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 1378,
+          "y": 16.3203125,
+          "width": 38,
+          "height": 38,
+          "top": 16.3203125,
+          "right": 1416,
+          "bottom": 54.3203125,
+          "left": 1378
+        },
+        "color": "rgb(140, 143, 156)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(140, 143, 156) none 3px"
+      }
+    ],
+    "active": {
+      "tag": "BODY",
+      "name": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n财务经营\n财务摘要\n经营总览\n收款管理\n付款管理\n付费管理\n核销退税\n",
+      "outline": "rgb(32, 36, 44) none 3px"
+    },
+    "rows": [],
+    "cards": []
+  },
+  {
+    "id": "finance-home-initial-failure-before",
+    "url": "http://localhost:8080/finance",
+    "viewport": [
+      1440,
+      900
+    ],
+    "scroll": [
+      0,
+      0
+    ],
+    "rootOverflow": false,
+    "bodyText": "业务模块\n\n财务摘要和订单利润\n44\n出货单\n0\n应收金额\n-\n应付成本\n-\n预计利润\n-\n开票通知\n0\n样品费用\n-\n经营总览\n出运利润 / 分币种 / 状态汇总\n-\n预计利润\n收款管理\n银行水单认领、分摊与应收账款\n-\n应收金额\n付款管理\n供应商发票、付款申请与应付账款\n-\n应付成本\n付费管理\n合作伙伴费用发票、付费申请与审批\n0\n启用伙伴\n核销退税\n核销单领用、回单核销与退税登记\n1\n核销单\n杂费管理\n杂费项目配置与单票分摊查询\n1\n杂费项目\n结算核算\n单票结算锁定、手工成本与利润核算\n1\n锁定结算\n报销管理\n员工报销单登记、审批与付款\n1\n报销单\n口岸数据导入\n进出口报关数据导入与查询\n1\n导入批次\n财务报表\n水单、收付与退税统计报表\n6\n报表",
+    "bundle": [
+      "http://localhost:8080/assets/index-ytrBJ8FA.js"
+    ],
+    "dialogs": [],
+    "fields": [],
+    "controls": [
+      {
+        "text": "通知",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 1340,
+          "y": 16.3203125,
+          "width": 38,
+          "height": 38,
+          "top": 16.3203125,
+          "right": 1378,
+          "bottom": 54.3203125,
+          "left": 1340
+        },
+        "color": "rgb(140, 143, 156)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(140, 143, 156) none 3px"
+      },
+      {
+        "text": "系统设置",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 1378,
+          "y": 16.3203125,
+          "width": 38,
+          "height": 38,
+          "top": 16.3203125,
+          "right": 1416,
+          "bottom": 54.3203125,
+          "left": 1378
+        },
+        "color": "rgb(140, 143, 156)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(140, 143, 156) none 3px"
+      },
+      {
+        "text": "经营总览\n出运利润 / 分币种 / 状态汇总\n-\n预计利润",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 264,
+          "y": 178.4453125,
+          "width": 374.6640625,
+          "height": 84,
+          "top": 178.4453125,
+          "right": 638.6640625,
+          "bottom": 262.4453125,
+          "left": 264
+        },
+        "color": "rgb(32, 36, 44)",
+        "background": "rgb(255, 255, 255)",
+        "opacity": "1",
+        "outline": "rgb(32, 36, 44) none 3px"
+      },
+      {
+        "text": "收款管理\n银行水单认领、分摊与应收账款\n-\n应收金额",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 652.6640625,
+          "y": 178.4453125,
+          "width": 374.6640625,
+          "height": 84,
+          "top": 178.4453125,
+          "right": 1027.328125,
+          "bottom": 262.4453125,
+          "left": 652.6640625
+        },
+        "color": "rgb(32, 36, 44)",
+        "background": "rgb(255, 255, 255)",
+        "opacity": "1",
+        "outline": "rgb(32, 36, 44) none 3px"
+      },
+      {
+        "text": "付款管理\n供应商发票、付款申请与应付账款\n-\n应付成本",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 1041.328125,
+          "y": 178.4453125,
+          "width": 374.6640625,
+          "height": 84,
+          "top": 178.4453125,
+          "right": 1415.9921875,
+          "bottom": 262.4453125,
+          "left": 1041.328125
+        },
+        "color": "rgb(32, 36, 44)",
+        "background": "rgb(255, 255, 255)",
+        "opacity": "1",
+        "outline": "rgb(32, 36, 44) none 3px"
+      },
+      {
+        "text": "付费管理\n合作伙伴费用发票、付费申请与审批\n0\n启用伙伴",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 264,
+          "y": 276.4453125,
+          "width": 374.6640625,
+          "height": 90.046875,
+          "top": 276.4453125,
+          "right": 638.6640625,
+          "bottom": 366.4921875,
+          "left": 264
+        },
+        "color": "rgb(32, 36, 44)",
+        "background": "rgb(255, 255, 255)",
+        "opacity": "1",
+        "outline": "rgb(32, 36, 44) none 3px"
+      },
+      {
+        "text": "核销退税\n核销单领用、回单核销与退税登记\n1\n核销单",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 652.6640625,
+          "y": 276.4453125,
+          "width": 374.6640625,
+          "height": 90.046875,
+          "top": 276.4453125,
+          "right": 1027.328125,
+          "bottom": 366.4921875,
+          "left": 652.6640625
+        },
+        "color": "rgb(32, 36, 44)",
+        "background": "rgb(255, 255, 255)",
+        "opacity": "1",
+        "outline": "rgb(32, 36, 44) none 3px"
+      },
+      {
+        "text": "杂费管理\n杂费项目配置与单票分摊查询\n1\n杂费项目",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 1041.328125,
+          "y": 276.4453125,
+          "width": 374.6640625,
+          "height": 90.046875,
+          "top": 276.4453125,
+          "right": 1415.9921875,
+          "bottom": 366.4921875,
+          "left": 1041.328125
+        },
+        "color": "rgb(32, 36, 44)",
+        "background": "rgb(255, 255, 255)",
+        "opacity": "1",
+        "outline": "rgb(32, 36, 44) none 3px"
+      },
+      {
+        "text": "结算核算\n单票结算锁定、手工成本与利润核算\n1\n锁定结算",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 264,
+          "y": 380.4921875,
+          "width": 374.6640625,
+          "height": 90.046875,
+          "top": 380.4921875,
+          "right": 638.6640625,
+          "bottom": 470.5390625,
+          "left": 264
+        },
+        "color": "rgb(32, 36, 44)",
+        "background": "rgb(255, 255, 255)",
+        "opacity": "1",
+        "outline": "rgb(32, 36, 44) none 3px"
+      },
+      {
+        "text": "报销管理\n员工报销单登记、审批与付款\n1\n报销单",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 652.6640625,
+          "y": 380.4921875,
+          "width": 374.6640625,
+          "height": 90.046875,
+          "top": 380.4921875,
+          "right": 1027.328125,
+          "bottom": 470.5390625,
+          "left": 652.6640625
+        },
+        "color": "rgb(32, 36, 44)",
+        "background": "rgb(255, 255, 255)",
+        "opacity": "1",
+        "outline": "rgb(32, 36, 44) none 3px"
+      },
+      {
+        "text": "口岸数据导入\n进出口报关数据导入与查询\n1\n导入批次",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 1041.328125,
+          "y": 380.4921875,
+          "width": 374.6640625,
+          "height": 90.046875,
+          "top": 380.4921875,
+          "right": 1415.9921875,
+          "bottom": 470.5390625,
+          "left": 1041.328125
+        },
+        "color": "rgb(32, 36, 44)",
+        "background": "rgb(255, 255, 255)",
+        "opacity": "1",
+        "outline": "rgb(32, 36, 44) none 3px"
+      },
+      {
+        "text": "财务报表\n水单、收付与退税统计报表\n6\n报表",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 264,
+          "y": 484.5390625,
+          "width": 374.6640625,
+          "height": 84,
+          "top": 484.5390625,
+          "right": 638.6640625,
+          "bottom": 568.5390625,
+          "left": 264
+        },
+        "color": "rgb(32, 36, 44)",
+        "background": "rgb(255, 255, 255)",
+        "opacity": "1",
+        "outline": "rgb(32, 36, 44) none 3px"
+      }
+    ],
+    "active": {
+      "tag": "BODY",
+      "name": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n财务经营\n财务摘要\n老板看板\n系统设置\n采购单据\n\n业务模块\n\n财务摘",
+      "outline": "rgb(32, 36, 44) none 3px"
+    },
+    "rows": [],
+    "cards": []
+  }
+]

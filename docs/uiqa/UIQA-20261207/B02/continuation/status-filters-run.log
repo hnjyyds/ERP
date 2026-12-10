@@ -1,0 +1,159 @@
+[ego-browser:notice] Ego Lite update is available (current 0.6.4.28). Finish the current browser task, then ask the user before running `ego-browser upgrade`; re-read the ego-browser Skill afterward.
+status filters QC 中心
+status filters 我的 QC 任务
+status filters 跟单中心
+status filters 样品登记
+status filters 打样管理
+status filters 寄样管理
+status filters 入仓
+status filters 入库计划
+status filters 出库计划
+status filters 货物出库
+status filters 库存盘点
+[p1 "新裴贸易业务管理系统" | space "新裴贸易 三批验收 1207"(12): 1 managed, 0 untracked — p1* "新裴贸易业务管理系统"]
+root
+  container
+    container
+      container "新裴贸易 业务管理系统"
+        container "D-DUTCH"
+          text "D-DUTCH"
+        container
+          text "新裴贸易"
+          text "业务管理系统"
+      container "主导航"
+        anchor [ref=11583, loc=href:/, url=http://localhost:8080/]
+          svg_root
+          text "工作台"
+        container "业务模块"
+          button [ref=11584]
+            svg_root
+            text "基础资料"
+            svg_root
+          button [ref=11585]
+            svg_root
+            text "订单流程"
+            svg_root
+          button [ref=11586]
+            svg_root
+            text "QC / 跟单"
+            svg_root
+          container
+            button [ref=11587]
+              svg_root
+              text "仓库"
+              svg_root
+            container
+              anchor [ref=11588, loc=href:/warehouse/inbound-orders, url=http://localhost:8080/warehouse/inbound-orders]
+                svg_root
+                text "入仓"
+              anchor [ref=11589, loc=href:/warehouse/inbound-plans, url=http://localhost:8080/warehouse/inbound-plans]
+                svg_root
+                text "入库计划"
+              anchor [ref=11590, loc=href:/warehouse/outbound-plans, url=http://localhost:8080/warehouse/outbound-plans]
+                svg_root
+                text "出库计划"
+              anchor [ref=11591, loc=href:/warehouse/outbound-orders, url=http://localhost:8080/warehouse/outbound-orders]
+                svg_root
+                text "货物出库"
+              anchor [ref=11592, loc=href:/warehouse/stocktakes, url=http://localhost:8080/warehouse/stocktakes]
+                svg_root
+                text "库存盘点"
+          button [ref=11593]
+            svg_root
+            text "财务经营"
+            svg_root
+          button [ref=11594]
+            svg_root
+            text "系统设置"
+            svg_root
+          button [ref=11595]
+            svg_root
+            text "采购单据"
+            svg_root
+    container
+      container
+        container
+          paragraph
+            text "业务模块"
+          heading
+            text "库存盘点"
+        container
+          button "通知" [ref=11596, loc=css:button[aria-label="通知"]]
+            svg_root
+            container "41"
+              text "4"
+              text "1"
+          button "系统设置" [ref=11597, loc=css:button[aria-label="系统设置"]]
+            svg_root
+      container
+        container
+          container
+            svg_root
+            heading
+              text "库存盘点"
+          button [ref=11598, loc=role:button[name="新建盘点单"]]
+            svg_root
+            text "新建盘点单"
+        paragraph
+          text "按仓库与库位盘点，账面数为创建时快照，审批后按差异调整库存。"
+        container
+          container
+            svg_root
+            textbox "盘点单 / 仓库 / 库位" [ref=11599, loc=css:input[placeholder="盘点单 / 仓库 / 库位"]]
+              text "盘点单 / 仓库 / 库位"
+          container
+            container "草稿"
+              text "草稿"
+              comboboxgrouping "单据状态" [ref=11600, loc=css:input[aria-label="单据状态"]]
+            image "down"
+              svg_root
+            image "close-circle"
+              svg_root
+          button [ref=11601, loc=role:button[name="查 询"]]
+            text "查 询"
+        container [ref=11602]
+          table
+            table_row
+              table_cell
+                text "盘点单号"
+              table_cell
+                text "仓库"
+              table_cell
+                text "盘点日期"
+              table_cell
+                text "明细数"
+              table_cell
+                text "差异"
+              table_cell
+                text "状态"
+              table_cell
+                text "盘点人"
+              table_cell
+                text "审批人"
+              table_cell
+            table_row
+              table_cell
+              table_cell
+              table_cell
+              table_cell
+              table_cell
+              table_cell
+              table_cell
+              table_cell
+              table_cell
+            table_row
+              table_cell
+                paragraph
+                  text "没有匹配的结果"
+                paragraph
+                  text "请调整关键词或筛选条件后再试"
+                button [ref=11609, loc=role:button[name="清空筛选"]]
+                  text "清空筛选"
+  svg_root
+  svg_root
+  svg_root
+  svg_root
+  svg_root
+  svg_root
+
+

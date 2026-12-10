@@ -1,0 +1,917 @@
+[
+  {
+    "id": "finance-receipts-1440-detail",
+    "check": "A01/A06/F04",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "菜单进入已完成记录详情→刷新同一对象→滚到下段→返回列表",
+    "expected": "当前对象保持，现有异常金额展示一致；不提交",
+    "actual": "URL http://localhost:8080/finance/receipts/50b2abe7-16ec-489d-830f-c09d7e8572d6；当前数据与操作状态已记录",
+    "result": "通过",
+    "evidence": "completed-details.json",
+    "screenshot": "screenshots/finance-receipts-1440-detail.png",
+    "limit": "仅指定状态，不等于整页通过；修复前截图中的布局问题另列复验"
+  },
+  {
+    "id": "finance-receipts-1440-refresh",
+    "check": "A01/A06/F04",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "菜单进入已完成记录详情→刷新同一对象→滚到下段→返回列表",
+    "expected": "当前对象保持，现有异常金额展示一致；不提交",
+    "actual": "URL http://localhost:8080/finance/receipts/50b2abe7-16ec-489d-830f-c09d7e8572d6；当前数据与操作状态已记录",
+    "result": "通过",
+    "evidence": "completed-details.json",
+    "screenshot": "screenshots/finance-receipts-1440-refresh.png",
+    "limit": "仅指定状态，不等于整页通过；修复前截图中的布局问题另列复验"
+  },
+  {
+    "id": "finance-receipts-1440-bottom",
+    "check": "A01/A06/F04",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "菜单进入已完成记录详情→刷新同一对象→滚到下段→返回列表",
+    "expected": "当前对象保持，现有异常金额展示一致；不提交",
+    "actual": "URL http://localhost:8080/finance/receipts/50b2abe7-16ec-489d-830f-c09d7e8572d6；当前数据与操作状态已记录",
+    "result": "通过",
+    "evidence": "completed-details.json",
+    "screenshot": "screenshots/finance-receipts-1440-bottom.png",
+    "limit": "仅指定状态，不等于整页通过；修复前截图中的布局问题另列复验"
+  },
+  {
+    "id": "finance-payments-1440-detail",
+    "check": "A01/A06/F04",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "菜单进入已完成记录详情→刷新同一对象→滚到下段→返回列表",
+    "expected": "当前对象保持，现有异常金额展示一致；不提交",
+    "actual": "URL http://localhost:8080/finance/payments/015bcc0d-58cf-47cb-a10d-a0747860fd18；当前数据与操作状态已记录",
+    "result": "通过",
+    "evidence": "completed-details.json",
+    "screenshot": "screenshots/finance-payments-1440-detail.png",
+    "limit": "仅指定状态，不等于整页通过；修复前截图中的布局问题另列复验"
+  },
+  {
+    "id": "finance-payments-1440-refresh",
+    "check": "A01/A06/F04",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "菜单进入已完成记录详情→刷新同一对象→滚到下段→返回列表",
+    "expected": "当前对象保持，现有异常金额展示一致；不提交",
+    "actual": "URL http://localhost:8080/finance/payments/015bcc0d-58cf-47cb-a10d-a0747860fd18；当前数据与操作状态已记录",
+    "result": "通过",
+    "evidence": "completed-details.json",
+    "screenshot": "screenshots/finance-payments-1440-refresh.png",
+    "limit": "仅指定状态，不等于整页通过；修复前截图中的布局问题另列复验"
+  },
+  {
+    "id": "finance-payments-1440-bottom",
+    "check": "A01/A06/F04",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "菜单进入已完成记录详情→刷新同一对象→滚到下段→返回列表",
+    "expected": "当前对象保持，现有异常金额展示一致；不提交",
+    "actual": "URL http://localhost:8080/finance/payments/015bcc0d-58cf-47cb-a10d-a0747860fd18；当前数据与操作状态已记录",
+    "result": "通过",
+    "evidence": "completed-details.json",
+    "screenshot": "screenshots/finance-payments-1440-bottom.png",
+    "limit": "仅指定状态，不等于整页通过；修复前截图中的布局问题另列复验"
+  },
+  {
+    "id": "finance-fees-1440-detail",
+    "check": "A01/A06/F04",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "菜单进入已完成记录详情→刷新同一对象→滚到下段→返回列表",
+    "expected": "当前对象保持，现有异常金额展示一致；不提交",
+    "actual": "URL http://localhost:8080/finance/fees/75ef17ef-1a7d-42a9-b16d-3bc0ef341993；当前数据与操作状态已记录",
+    "result": "通过",
+    "evidence": "completed-details.json",
+    "screenshot": "screenshots/finance-fees-1440-detail.png",
+    "limit": "仅指定状态，不等于整页通过；修复前截图中的布局问题另列复验"
+  },
+  {
+    "id": "finance-fees-1440-refresh",
+    "check": "A01/A06/F04",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "菜单进入已完成记录详情→刷新同一对象→滚到下段→返回列表",
+    "expected": "当前对象保持，现有异常金额展示一致；不提交",
+    "actual": "URL http://localhost:8080/finance/fees/75ef17ef-1a7d-42a9-b16d-3bc0ef341993；当前数据与操作状态已记录",
+    "result": "通过",
+    "evidence": "completed-details.json",
+    "screenshot": "screenshots/finance-fees-1440-refresh.png",
+    "limit": "仅指定状态，不等于整页通过；修复前截图中的布局问题另列复验"
+  },
+  {
+    "id": "finance-fees-1440-bottom",
+    "check": "A01/A06/F04",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "菜单进入已完成记录详情→刷新同一对象→滚到下段→返回列表",
+    "expected": "当前对象保持，现有异常金额展示一致；不提交",
+    "actual": "URL http://localhost:8080/finance/fees/75ef17ef-1a7d-42a9-b16d-3bc0ef341993；当前数据与操作状态已记录",
+    "result": "通过",
+    "evidence": "completed-details.json",
+    "screenshot": "screenshots/finance-fees-1440-bottom.png",
+    "limit": "仅指定状态，不等于整页通过；修复前截图中的布局问题另列复验"
+  },
+  {
+    "id": "finance-tax-1440-detail",
+    "check": "A01/A06/F04",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "菜单进入已完成记录详情→刷新同一对象→滚到下段→返回列表",
+    "expected": "当前对象保持，现有异常金额展示一致；不提交",
+    "actual": "URL http://localhost:8080/finance/tax/a62d4ddc-3045-4d8f-9678-1d204e74d3ac；当前数据与操作状态已记录",
+    "result": "通过",
+    "evidence": "completed-details.json",
+    "screenshot": "screenshots/finance-tax-1440-detail.png",
+    "limit": "仅指定状态，不等于整页通过；修复前截图中的布局问题另列复验"
+  },
+  {
+    "id": "finance-tax-1440-refresh",
+    "check": "A01/A06/F04",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "菜单进入已完成记录详情→刷新同一对象→滚到下段→返回列表",
+    "expected": "当前对象保持，现有异常金额展示一致；不提交",
+    "actual": "URL http://localhost:8080/finance/tax/a62d4ddc-3045-4d8f-9678-1d204e74d3ac；当前数据与操作状态已记录",
+    "result": "通过",
+    "evidence": "completed-details.json",
+    "screenshot": "screenshots/finance-tax-1440-refresh.png",
+    "limit": "仅指定状态，不等于整页通过；修复前截图中的布局问题另列复验"
+  },
+  {
+    "id": "finance-tax-1440-bottom",
+    "check": "A01/A06/F04",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "菜单进入已完成记录详情→刷新同一对象→滚到下段→返回列表",
+    "expected": "当前对象保持，现有异常金额展示一致；不提交",
+    "actual": "URL http://localhost:8080/finance/tax/a62d4ddc-3045-4d8f-9678-1d204e74d3ac；当前数据与操作状态已记录",
+    "result": "通过",
+    "evidence": "completed-details.json",
+    "screenshot": "screenshots/finance-tax-1440-bottom.png",
+    "limit": "仅指定状态，不等于整页通过；修复前截图中的布局问题另列复验"
+  },
+  {
+    "id": "finance-receipts-1280-detail",
+    "check": "A01/A06/F04",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "菜单进入已完成记录详情→刷新同一对象→滚到下段→返回列表",
+    "expected": "当前对象保持，现有异常金额展示一致；不提交",
+    "actual": "URL http://localhost:8080/finance/receipts/50b2abe7-16ec-489d-830f-c09d7e8572d6；当前数据与操作状态已记录",
+    "result": "通过",
+    "evidence": "completed-details.json",
+    "screenshot": "screenshots/finance-receipts-1280-detail.png",
+    "limit": "仅指定状态，不等于整页通过；修复前截图中的布局问题另列复验"
+  },
+  {
+    "id": "finance-receipts-1280-refresh",
+    "check": "A01/A06/F04",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "菜单进入已完成记录详情→刷新同一对象→滚到下段→返回列表",
+    "expected": "当前对象保持，现有异常金额展示一致；不提交",
+    "actual": "URL http://localhost:8080/finance/receipts/50b2abe7-16ec-489d-830f-c09d7e8572d6；当前数据与操作状态已记录",
+    "result": "通过",
+    "evidence": "completed-details.json",
+    "screenshot": "screenshots/finance-receipts-1280-refresh.png",
+    "limit": "仅指定状态，不等于整页通过；修复前截图中的布局问题另列复验"
+  },
+  {
+    "id": "finance-receipts-1280-bottom",
+    "check": "A01/A06/F04",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "菜单进入已完成记录详情→刷新同一对象→滚到下段→返回列表",
+    "expected": "当前对象保持，现有异常金额展示一致；不提交",
+    "actual": "URL http://localhost:8080/finance/receipts/50b2abe7-16ec-489d-830f-c09d7e8572d6；当前数据与操作状态已记录",
+    "result": "通过",
+    "evidence": "completed-details.json",
+    "screenshot": "screenshots/finance-receipts-1280-bottom.png",
+    "limit": "仅指定状态，不等于整页通过；修复前截图中的布局问题另列复验"
+  },
+  {
+    "id": "finance-payments-1280-detail",
+    "check": "A01/A06/F04",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "菜单进入已完成记录详情→刷新同一对象→滚到下段→返回列表",
+    "expected": "当前对象保持，现有异常金额展示一致；不提交",
+    "actual": "URL http://localhost:8080/finance/payments/015bcc0d-58cf-47cb-a10d-a0747860fd18；当前数据与操作状态已记录",
+    "result": "通过",
+    "evidence": "completed-details.json",
+    "screenshot": "screenshots/finance-payments-1280-detail.png",
+    "limit": "仅指定状态，不等于整页通过；修复前截图中的布局问题另列复验"
+  },
+  {
+    "id": "finance-payments-1280-refresh",
+    "check": "A01/A06/F04",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "菜单进入已完成记录详情→刷新同一对象→滚到下段→返回列表",
+    "expected": "当前对象保持，现有异常金额展示一致；不提交",
+    "actual": "URL http://localhost:8080/finance/payments/015bcc0d-58cf-47cb-a10d-a0747860fd18；当前数据与操作状态已记录",
+    "result": "通过",
+    "evidence": "completed-details.json",
+    "screenshot": "screenshots/finance-payments-1280-refresh.png",
+    "limit": "仅指定状态，不等于整页通过；修复前截图中的布局问题另列复验"
+  },
+  {
+    "id": "finance-payments-1280-bottom",
+    "check": "A01/A06/F04",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "菜单进入已完成记录详情→刷新同一对象→滚到下段→返回列表",
+    "expected": "当前对象保持，现有异常金额展示一致；不提交",
+    "actual": "URL http://localhost:8080/finance/payments/015bcc0d-58cf-47cb-a10d-a0747860fd18；当前数据与操作状态已记录",
+    "result": "通过",
+    "evidence": "completed-details.json",
+    "screenshot": "screenshots/finance-payments-1280-bottom.png",
+    "limit": "仅指定状态，不等于整页通过；修复前截图中的布局问题另列复验"
+  },
+  {
+    "id": "finance-fees-1280-detail",
+    "check": "A01/A06/F04",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "菜单进入已完成记录详情→刷新同一对象→滚到下段→返回列表",
+    "expected": "当前对象保持，现有异常金额展示一致；不提交",
+    "actual": "URL http://localhost:8080/finance/fees/75ef17ef-1a7d-42a9-b16d-3bc0ef341993；当前数据与操作状态已记录",
+    "result": "通过",
+    "evidence": "completed-details.json",
+    "screenshot": "screenshots/finance-fees-1280-detail.png",
+    "limit": "仅指定状态，不等于整页通过；修复前截图中的布局问题另列复验"
+  },
+  {
+    "id": "finance-fees-1280-refresh",
+    "check": "A01/A06/F04",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "菜单进入已完成记录详情→刷新同一对象→滚到下段→返回列表",
+    "expected": "当前对象保持，现有异常金额展示一致；不提交",
+    "actual": "URL http://localhost:8080/finance/fees/75ef17ef-1a7d-42a9-b16d-3bc0ef341993；当前数据与操作状态已记录",
+    "result": "通过",
+    "evidence": "completed-details.json",
+    "screenshot": "screenshots/finance-fees-1280-refresh.png",
+    "limit": "仅指定状态，不等于整页通过；修复前截图中的布局问题另列复验"
+  },
+  {
+    "id": "finance-fees-1280-bottom",
+    "check": "A01/A06/F04",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "菜单进入已完成记录详情→刷新同一对象→滚到下段→返回列表",
+    "expected": "当前对象保持，现有异常金额展示一致；不提交",
+    "actual": "URL http://localhost:8080/finance/fees/75ef17ef-1a7d-42a9-b16d-3bc0ef341993；当前数据与操作状态已记录",
+    "result": "通过",
+    "evidence": "completed-details.json",
+    "screenshot": "screenshots/finance-fees-1280-bottom.png",
+    "limit": "仅指定状态，不等于整页通过；修复前截图中的布局问题另列复验"
+  },
+  {
+    "id": "finance-tax-1280-detail",
+    "check": "A01/A06/F04",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "菜单进入已完成记录详情→刷新同一对象→滚到下段→返回列表",
+    "expected": "当前对象保持，现有异常金额展示一致；不提交",
+    "actual": "URL http://localhost:8080/finance/tax/a62d4ddc-3045-4d8f-9678-1d204e74d3ac；当前数据与操作状态已记录",
+    "result": "通过",
+    "evidence": "completed-details.json",
+    "screenshot": "screenshots/finance-tax-1280-detail.png",
+    "limit": "仅指定状态，不等于整页通过；修复前截图中的布局问题另列复验"
+  },
+  {
+    "id": "finance-tax-1280-refresh",
+    "check": "A01/A06/F04",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "菜单进入已完成记录详情→刷新同一对象→滚到下段→返回列表",
+    "expected": "当前对象保持，现有异常金额展示一致；不提交",
+    "actual": "URL http://localhost:8080/finance/tax/a62d4ddc-3045-4d8f-9678-1d204e74d3ac；当前数据与操作状态已记录",
+    "result": "通过",
+    "evidence": "completed-details.json",
+    "screenshot": "screenshots/finance-tax-1280-refresh.png",
+    "limit": "仅指定状态，不等于整页通过；修复前截图中的布局问题另列复验"
+  },
+  {
+    "id": "finance-tax-1280-bottom",
+    "check": "A01/A06/F04",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "菜单进入已完成记录详情→刷新同一对象→滚到下段→返回列表",
+    "expected": "当前对象保持，现有异常金额展示一致；不提交",
+    "actual": "URL http://localhost:8080/finance/tax/a62d4ddc-3045-4d8f-9678-1d204e74d3ac；当前数据与操作状态已记录",
+    "result": "通过",
+    "evidence": "completed-details.json",
+    "screenshot": "screenshots/finance-tax-1280-bottom.png",
+    "limit": "仅指定状态，不等于整页通过；修复前截图中的布局问题另列复验"
+  },
+  {
+    "id": "finance-receipts-390-detail",
+    "check": "A01/A06/F04",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "菜单进入已完成记录详情→刷新同一对象→滚到下段→返回列表",
+    "expected": "当前对象保持，现有异常金额展示一致；不提交",
+    "actual": "URL http://localhost:8080/finance/receipts/50b2abe7-16ec-489d-830f-c09d7e8572d6；当前数据与操作状态已记录",
+    "result": "通过",
+    "evidence": "completed-details.json",
+    "screenshot": "screenshots/finance-receipts-390-detail.png",
+    "limit": "仅指定状态，不等于整页通过；修复前截图中的布局问题另列复验"
+  },
+  {
+    "id": "finance-receipts-390-refresh",
+    "check": "A01/A06/F04",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "菜单进入已完成记录详情→刷新同一对象→滚到下段→返回列表",
+    "expected": "当前对象保持，现有异常金额展示一致；不提交",
+    "actual": "URL http://localhost:8080/finance/receipts/50b2abe7-16ec-489d-830f-c09d7e8572d6；当前数据与操作状态已记录",
+    "result": "通过",
+    "evidence": "completed-details.json",
+    "screenshot": "screenshots/finance-receipts-390-refresh.png",
+    "limit": "仅指定状态，不等于整页通过；修复前截图中的布局问题另列复验"
+  },
+  {
+    "id": "finance-receipts-390-bottom",
+    "check": "A01/A06/F04",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "菜单进入已完成记录详情→刷新同一对象→滚到下段→返回列表",
+    "expected": "当前对象保持，现有异常金额展示一致；不提交",
+    "actual": "URL http://localhost:8080/finance/receipts/50b2abe7-16ec-489d-830f-c09d7e8572d6；当前数据与操作状态已记录",
+    "result": "通过",
+    "evidence": "completed-details.json",
+    "screenshot": "screenshots/finance-receipts-390-bottom.png",
+    "limit": "仅指定状态，不等于整页通过；修复前截图中的布局问题另列复验"
+  },
+  {
+    "id": "finance-payments-390-detail",
+    "check": "A01/A06/F04",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "菜单进入已完成记录详情→刷新同一对象→滚到下段→返回列表",
+    "expected": "当前对象保持，现有异常金额展示一致；不提交",
+    "actual": "URL http://localhost:8080/finance/payments/015bcc0d-58cf-47cb-a10d-a0747860fd18；当前数据与操作状态已记录",
+    "result": "通过",
+    "evidence": "completed-details.json",
+    "screenshot": "screenshots/finance-payments-390-detail.png",
+    "limit": "仅指定状态，不等于整页通过；修复前截图中的布局问题另列复验"
+  },
+  {
+    "id": "finance-payments-390-refresh",
+    "check": "A01/A06/F04",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "菜单进入已完成记录详情→刷新同一对象→滚到下段→返回列表",
+    "expected": "当前对象保持，现有异常金额展示一致；不提交",
+    "actual": "URL http://localhost:8080/finance/payments/015bcc0d-58cf-47cb-a10d-a0747860fd18；当前数据与操作状态已记录",
+    "result": "通过",
+    "evidence": "completed-details.json",
+    "screenshot": "screenshots/finance-payments-390-refresh.png",
+    "limit": "仅指定状态，不等于整页通过；修复前截图中的布局问题另列复验"
+  },
+  {
+    "id": "finance-payments-390-bottom",
+    "check": "A01/A06/F04",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "菜单进入已完成记录详情→刷新同一对象→滚到下段→返回列表",
+    "expected": "当前对象保持，现有异常金额展示一致；不提交",
+    "actual": "URL http://localhost:8080/finance/payments/015bcc0d-58cf-47cb-a10d-a0747860fd18；当前数据与操作状态已记录",
+    "result": "通过",
+    "evidence": "completed-details.json",
+    "screenshot": "screenshots/finance-payments-390-bottom.png",
+    "limit": "仅指定状态，不等于整页通过；修复前截图中的布局问题另列复验"
+  },
+  {
+    "id": "finance-fees-390-detail",
+    "check": "A01/A06/F04",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "菜单进入已完成记录详情→刷新同一对象→滚到下段→返回列表",
+    "expected": "当前对象保持，现有异常金额展示一致；不提交",
+    "actual": "URL http://localhost:8080/finance/fees/75ef17ef-1a7d-42a9-b16d-3bc0ef341993；当前数据与操作状态已记录",
+    "result": "通过",
+    "evidence": "completed-details.json",
+    "screenshot": "screenshots/finance-fees-390-detail.png",
+    "limit": "仅指定状态，不等于整页通过；修复前截图中的布局问题另列复验"
+  },
+  {
+    "id": "finance-fees-390-refresh",
+    "check": "A01/A06/F04",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "菜单进入已完成记录详情→刷新同一对象→滚到下段→返回列表",
+    "expected": "当前对象保持，现有异常金额展示一致；不提交",
+    "actual": "URL http://localhost:8080/finance/fees/75ef17ef-1a7d-42a9-b16d-3bc0ef341993；当前数据与操作状态已记录",
+    "result": "通过",
+    "evidence": "completed-details.json",
+    "screenshot": "screenshots/finance-fees-390-refresh.png",
+    "limit": "仅指定状态，不等于整页通过；修复前截图中的布局问题另列复验"
+  },
+  {
+    "id": "finance-fees-390-bottom",
+    "check": "A01/A06/F04",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "菜单进入已完成记录详情→刷新同一对象→滚到下段→返回列表",
+    "expected": "当前对象保持，现有异常金额展示一致；不提交",
+    "actual": "URL http://localhost:8080/finance/fees/75ef17ef-1a7d-42a9-b16d-3bc0ef341993；当前数据与操作状态已记录",
+    "result": "通过",
+    "evidence": "completed-details.json",
+    "screenshot": "screenshots/finance-fees-390-bottom.png",
+    "limit": "仅指定状态，不等于整页通过；修复前截图中的布局问题另列复验"
+  },
+  {
+    "id": "finance-tax-390-detail",
+    "check": "A01/A06/F04",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "菜单进入已完成记录详情→刷新同一对象→滚到下段→返回列表",
+    "expected": "当前对象保持，现有异常金额展示一致；不提交",
+    "actual": "URL http://localhost:8080/finance/tax/a62d4ddc-3045-4d8f-9678-1d204e74d3ac；当前数据与操作状态已记录",
+    "result": "通过",
+    "evidence": "completed-details.json",
+    "screenshot": "screenshots/finance-tax-390-detail.png",
+    "limit": "仅指定状态，不等于整页通过；修复前截图中的布局问题另列复验"
+  },
+  {
+    "id": "finance-tax-390-refresh",
+    "check": "A01/A06/F04",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "菜单进入已完成记录详情→刷新同一对象→滚到下段→返回列表",
+    "expected": "当前对象保持，现有异常金额展示一致；不提交",
+    "actual": "URL http://localhost:8080/finance/tax/a62d4ddc-3045-4d8f-9678-1d204e74d3ac；当前数据与操作状态已记录",
+    "result": "通过",
+    "evidence": "completed-details.json",
+    "screenshot": "screenshots/finance-tax-390-refresh.png",
+    "limit": "仅指定状态，不等于整页通过；修复前截图中的布局问题另列复验"
+  },
+  {
+    "id": "finance-tax-390-bottom",
+    "check": "A01/A06/F04",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "菜单进入已完成记录详情→刷新同一对象→滚到下段→返回列表",
+    "expected": "当前对象保持，现有异常金额展示一致；不提交",
+    "actual": "URL http://localhost:8080/finance/tax/a62d4ddc-3045-4d8f-9678-1d204e74d3ac；当前数据与操作状态已记录",
+    "result": "通过",
+    "evidence": "completed-details.json",
+    "screenshot": "screenshots/finance-tax-390-bottom.png",
+    "limit": "仅指定状态，不等于整页通过；修复前截图中的布局问题另列复验"
+  },
+  {
+    "id": "reimbursement-paid-1440",
+    "check": "A06/F01",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "选择已付款报销记录并检查审批/付款区域",
+    "expected": "CNY10.00、已付款，审批/驳回/确认付款均禁用",
+    "actual": "审批/驳回/确认付款按钮禁用；CNY 10.00 已付款",
+    "result": "通过",
+    "evidence": "reimbursement-paid.json",
+    "screenshot": "screenshots/reimbursement-paid-1440.png",
+    "limit": "仅指定状态，不等于整页通过；修复前截图中的布局问题另列复验"
+  },
+  {
+    "id": "reimbursement-paid-1280",
+    "check": "A06/F01",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "选择已付款报销记录并检查审批/付款区域",
+    "expected": "CNY10.00、已付款，审批/驳回/确认付款均禁用",
+    "actual": "审批/驳回/确认付款按钮禁用；CNY 10.00 已付款",
+    "result": "通过",
+    "evidence": "reimbursement-paid.json",
+    "screenshot": "screenshots/reimbursement-paid-1280.png",
+    "limit": "仅指定状态，不等于整页通过；修复前截图中的布局问题另列复验"
+  },
+  {
+    "id": "reimbursement-paid-390",
+    "check": "A06/F01",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "选择已付款报销记录并检查审批/付款区域",
+    "expected": "CNY10.00、已付款，审批/驳回/确认付款均禁用",
+    "actual": "审批/驳回/确认付款按钮禁用；CNY 10.00 已付款",
+    "result": "通过",
+    "evidence": "reimbursement-paid.json",
+    "screenshot": "screenshots/reimbursement-paid-390.png",
+    "limit": "仅指定状态，不等于整页通过；修复前截图中的布局问题另列复验"
+  },
+  {
+    "id": "invoice-reference-QA261112-INV01-1440",
+    "check": "A02/D02/D03",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "依次进入两张供应商发票及一张费用发票，核对只读关联编号",
+    "expected": "显示对应业务编号，未改内部关联值",
+    "actual": "只读业务编号：QA261112-INV01",
+    "result": "通过",
+    "evidence": "invoice-reference-reverify.json",
+    "screenshot": "screenshots/invoice-reference-QA261112-INV01-1440.png",
+    "limit": "仅指定状态，不等于整页通过；修复前截图中的布局问题另列复验"
+  },
+  {
+    "id": "invoice-reference-UIQA-20261117-04-INV01-1440",
+    "check": "A02/D02/D03",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "依次进入两张供应商发票及一张费用发票，核对只读关联编号",
+    "expected": "显示对应业务编号，未改内部关联值",
+    "actual": "只读业务编号：UIQA-20261117-04-INV01",
+    "result": "通过",
+    "evidence": "invoice-reference-reverify.json",
+    "screenshot": "screenshots/invoice-reference-UIQA-20261117-04-INV01-1440.png",
+    "limit": "仅指定状态，不等于整页通过；修复前截图中的布局问题另列复验"
+  },
+  {
+    "id": "invoice-reference-QA261112-FEE01-1440",
+    "check": "A02/D02/D03",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "依次进入两张供应商发票及一张费用发票，核对只读关联编号",
+    "expected": "显示对应业务编号，未改内部关联值",
+    "actual": "只读业务编号：QA261112-FEE01",
+    "result": "通过",
+    "evidence": "invoice-reference-reverify.json",
+    "screenshot": "screenshots/invoice-reference-QA261112-FEE01-1440.png",
+    "limit": "仅指定状态，不等于整页通过；修复前截图中的布局问题另列复验"
+  },
+  {
+    "id": "invoice-reference-QA261112-INV01-1280",
+    "check": "A02/D02/D03",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "依次进入两张供应商发票及一张费用发票，核对只读关联编号",
+    "expected": "显示对应业务编号，未改内部关联值",
+    "actual": "只读业务编号：QA261112-INV01",
+    "result": "通过",
+    "evidence": "invoice-reference-reverify.json",
+    "screenshot": "screenshots/invoice-reference-QA261112-INV01-1280.png",
+    "limit": "仅指定状态，不等于整页通过；修复前截图中的布局问题另列复验"
+  },
+  {
+    "id": "invoice-reference-UIQA-20261117-04-INV01-1280",
+    "check": "A02/D02/D03",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "依次进入两张供应商发票及一张费用发票，核对只读关联编号",
+    "expected": "显示对应业务编号，未改内部关联值",
+    "actual": "只读业务编号：UIQA-20261117-04-INV01",
+    "result": "通过",
+    "evidence": "invoice-reference-reverify.json",
+    "screenshot": "screenshots/invoice-reference-UIQA-20261117-04-INV01-1280.png",
+    "limit": "仅指定状态，不等于整页通过；修复前截图中的布局问题另列复验"
+  },
+  {
+    "id": "invoice-reference-QA261112-FEE01-1280",
+    "check": "A02/D02/D03",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "依次进入两张供应商发票及一张费用发票，核对只读关联编号",
+    "expected": "显示对应业务编号，未改内部关联值",
+    "actual": "只读业务编号：QA261112-FEE01",
+    "result": "通过",
+    "evidence": "invoice-reference-reverify.json",
+    "screenshot": "screenshots/invoice-reference-QA261112-FEE01-1280.png",
+    "limit": "仅指定状态，不等于整页通过；修复前截图中的布局问题另列复验"
+  },
+  {
+    "id": "invoice-reference-QA261112-INV01-390",
+    "check": "A02/D02/D03",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "依次进入两张供应商发票及一张费用发票，核对只读关联编号",
+    "expected": "显示对应业务编号，未改内部关联值",
+    "actual": "只读业务编号：QA261112-INV01",
+    "result": "通过",
+    "evidence": "invoice-reference-reverify.json",
+    "screenshot": "screenshots/invoice-reference-QA261112-INV01-390.png",
+    "limit": "仅指定状态，不等于整页通过；修复前截图中的布局问题另列复验"
+  },
+  {
+    "id": "invoice-reference-UIQA-20261117-04-INV01-390",
+    "check": "A02/D02/D03",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "依次进入两张供应商发票及一张费用发票，核对只读关联编号",
+    "expected": "显示对应业务编号，未改内部关联值",
+    "actual": "只读业务编号：UIQA-20261117-04-INV01",
+    "result": "通过",
+    "evidence": "invoice-reference-reverify.json",
+    "screenshot": "screenshots/invoice-reference-UIQA-20261117-04-INV01-390.png",
+    "limit": "仅指定状态，不等于整页通过；修复前截图中的布局问题另列复验"
+  },
+  {
+    "id": "invoice-reference-QA261112-FEE01-390",
+    "check": "A02/D02/D03",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "依次进入两张供应商发票及一张费用发票，核对只读关联编号",
+    "expected": "显示对应业务编号，未改内部关联值",
+    "actual": "只读业务编号：QA261112-FEE01",
+    "result": "通过",
+    "evidence": "invoice-reference-reverify.json",
+    "screenshot": "screenshots/invoice-reference-QA261112-FEE01-390.png",
+    "limit": "仅指定状态，不等于整页通过；修复前截图中的布局问题另列复验"
+  },
+  {
+    "id": "finance-receipts-detail-table-end-1440",
+    "check": "B08/C07/G01",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "实际水平滚动至收款分摊/付款申请/付费申请末列",
+    "expected": "表头横排、末列可见，整页无横向溢出",
+    "actual": "表内滚动0/0；表头高度[40, 40, 40, 40, 40]",
+    "result": "通过",
+    "evidence": "detail-tables-reverify.json",
+    "screenshot": "screenshots/finance-receipts-detail-table-end-1440.png",
+    "limit": "仅指定状态，不等于整页通过；修复前截图中的布局问题另列复验"
+  },
+  {
+    "id": "finance-payments-detail-table-end-1440",
+    "check": "B08/C07/G01",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "实际水平滚动至收款分摊/付款申请/付费申请末列",
+    "expected": "表头横排、末列可见，整页无横向溢出",
+    "actual": "表内滚动0/0；表头高度[40, 40, 40, 40, 40, 40, 40]",
+    "result": "通过",
+    "evidence": "detail-tables-reverify.json",
+    "screenshot": "screenshots/finance-payments-detail-table-end-1440.png",
+    "limit": "仅指定状态，不等于整页通过；修复前截图中的布局问题另列复验"
+  },
+  {
+    "id": "finance-fees-detail-table-end-1440",
+    "check": "B08/C07/G01",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "实际水平滚动至收款分摊/付款申请/付费申请末列",
+    "expected": "表头横排、末列可见，整页无横向溢出",
+    "actual": "表内滚动0/0；表头高度[40, 40, 40, 40, 40, 40, 40]",
+    "result": "通过",
+    "evidence": "detail-tables-reverify.json",
+    "screenshot": "screenshots/finance-fees-detail-table-end-1440.png",
+    "limit": "仅指定状态，不等于整页通过；修复前截图中的布局问题另列复验"
+  },
+  {
+    "id": "finance-receipts-detail-table-end-1280",
+    "check": "B08/C07/G01",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "实际水平滚动至收款分摊/付款申请/付费申请末列",
+    "expected": "表头横排、末列可见，整页无横向溢出",
+    "actual": "表内滚动0/0；表头高度[40, 40, 40, 40, 40]",
+    "result": "通过",
+    "evidence": "detail-tables-reverify.json",
+    "screenshot": "screenshots/finance-receipts-detail-table-end-1280.png",
+    "limit": "仅指定状态，不等于整页通过；修复前截图中的布局问题另列复验"
+  },
+  {
+    "id": "finance-payments-detail-table-end-1280",
+    "check": "B08/C07/G01",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "实际水平滚动至收款分摊/付款申请/付费申请末列",
+    "expected": "表头横排、末列可见，整页无横向溢出",
+    "actual": "表内滚动42/42；表头高度[40, 40, 40, 40, 40, 40, 40]",
+    "result": "通过",
+    "evidence": "detail-tables-reverify.json",
+    "screenshot": "screenshots/finance-payments-detail-table-end-1280.png",
+    "limit": "仅指定状态，不等于整页通过；修复前截图中的布局问题另列复验"
+  },
+  {
+    "id": "finance-fees-detail-table-end-1280",
+    "check": "B08/C07/G01",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "实际水平滚动至收款分摊/付款申请/付费申请末列",
+    "expected": "表头横排、末列可见，整页无横向溢出",
+    "actual": "表内滚动42/42；表头高度[40, 40, 40, 40, 40, 40, 40]",
+    "result": "通过",
+    "evidence": "detail-tables-reverify.json",
+    "screenshot": "screenshots/finance-fees-detail-table-end-1280.png",
+    "limit": "仅指定状态，不等于整页通过；修复前截图中的布局问题另列复验"
+  },
+  {
+    "id": "finance-receipts-detail-table-end-390",
+    "check": "B08/C07/G01",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "实际水平滚动至收款分摊/付款申请/付费申请末列",
+    "expected": "表头横排、末列可见，整页无横向溢出",
+    "actual": "表内滚动372/372；表头高度[40, 40, 40, 40, 40]",
+    "result": "通过",
+    "evidence": "detail-tables-reverify.json",
+    "screenshot": "screenshots/finance-receipts-detail-table-end-390.png",
+    "limit": "仅指定状态，不等于整页通过；修复前截图中的布局问题另列复验"
+  },
+  {
+    "id": "finance-payments-detail-table-end-390",
+    "check": "B08/C07/G01",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "实际水平滚动至收款分摊/付款申请/付费申请末列",
+    "expected": "表头横排、末列可见，整页无横向溢出",
+    "actual": "表内滚动672/672；表头高度[40, 40, 40, 40, 40, 40, 40]",
+    "result": "通过",
+    "evidence": "detail-tables-reverify.json",
+    "screenshot": "screenshots/finance-payments-detail-table-end-390.png",
+    "limit": "仅指定状态，不等于整页通过；修复前截图中的布局问题另列复验"
+  },
+  {
+    "id": "finance-fees-detail-table-end-390",
+    "check": "B08/C07/G01",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "实际水平滚动至收款分摊/付款申请/付费申请末列",
+    "expected": "表头横排、末列可见，整页无横向溢出",
+    "actual": "表内滚动672/672；表头高度[40, 40, 40, 40, 40, 40, 40]",
+    "result": "通过",
+    "evidence": "detail-tables-reverify.json",
+    "screenshot": "screenshots/finance-fees-detail-table-end-390.png",
+    "limit": "仅指定状态，不等于整页通过；修复前截图中的布局问题另列复验"
+  },
+  {
+    "id": "finance-reimbursements-detail-table-end-1440",
+    "check": "B08/C07/G01",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "报销表内水平滚到最后状态列，核对已付款数据",
+    "expected": "表头与金额可读，整页无横向溢出",
+    "actual": "表内滚动0/0；表头高度[40, 40, 40, 40, 40, 40]",
+    "result": "通过",
+    "evidence": "reimbursement-table-reverify.json",
+    "screenshot": "screenshots/finance-reimbursements-detail-table-end-1440.png",
+    "limit": "仅指定状态，不等于整页通过；修复前截图中的布局问题另列复验"
+  },
+  {
+    "id": "finance-reimbursements-detail-table-end-1280",
+    "check": "B08/C07/G01",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "报销表内水平滚到最后状态列，核对已付款数据",
+    "expected": "表头与金额可读，整页无横向溢出",
+    "actual": "表内滚动0/0；表头高度[40, 40, 40, 40, 40, 40]",
+    "result": "通过",
+    "evidence": "reimbursement-table-reverify.json",
+    "screenshot": "screenshots/finance-reimbursements-detail-table-end-1280.png",
+    "limit": "仅指定状态，不等于整页通过；修复前截图中的布局问题另列复验"
+  },
+  {
+    "id": "finance-reimbursements-detail-table-end-390",
+    "check": "B08/C07/G01",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "报销表内水平滚到最后状态列，核对已付款数据",
+    "expected": "表头与金额可读，整页无横向溢出",
+    "actual": "表内滚动522/522；表头高度[40, 40, 40, 40, 40, 40]",
+    "result": "通过",
+    "evidence": "reimbursement-table-reverify.json",
+    "screenshot": "screenshots/finance-reimbursements-detail-table-end-390.png",
+    "limit": "仅指定状态，不等于整页通过；修复前截图中的布局问题另列复验"
+  },
+  {
+    "id": "stocktake-checkbox-label",
+    "check": "B07/G03",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "聚焦手动新库位复选框并按Space，不保存",
+    "expected": "有明确可访问名称并可键盘切换；图标与命中区域分开",
+    "actual": "名称手动填写新库位，Space后选中，图形16×16，外层高44",
+    "result": "通过",
+    "evidence": "stocktake-checkbox-label.json",
+    "screenshot": "screenshots/stocktake-checkbox-label.png",
+    "limit": "只操作未提交草稿，关闭取消"
+  }
+]

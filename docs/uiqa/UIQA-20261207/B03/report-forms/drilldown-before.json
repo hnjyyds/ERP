@@ -1,0 +1,41 @@
+[
+  {
+    "tab": "水单使用明细",
+    "text": "来源下钻\n来源编号\nBR-MWYV53\n\n\n来源类型\nbank_receipt\n\n\n入口\n来源单据：BR-MWYV53",
+    "links": [
+      {
+        "text": "来源单据：BR-MWYV53",
+        "href": "/finance/receipts?q=BR-MWYV53"
+      }
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-DVCHG9bR.js"
+    ]
+  },
+  {
+    "tab": "货款支付情况",
+    "text": "来源下钻\n来源编号\nPR-PG3X2P\n\n\n来源类型\npayment_request\n\n\n入口\n来源单据：PR-PG3X2P",
+    "links": [
+      {
+        "text": "来源单据：PR-PG3X2P",
+        "href": "/finance/payments?payables_q=PR-PG3X2P"
+      }
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-DVCHG9bR.js"
+    ]
+  },
+  {
+    "tab": "费用支付情况",
+    "text": "来源下钻\n来源编号\nFPR-G7WTAX\n\n\n来源类型\nfee_payment_request\n\n\n入口\n来源单据：FPR-G7WTAX",
+    "links": [
+      {
+        "text": "来源单据：FPR-G7WTAX",
+        "href": "/finance/fees?fee_invoices_q=FPR-G7WTAX"
+      }
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-DVCHG9bR.js"
+    ]
+  }
+]

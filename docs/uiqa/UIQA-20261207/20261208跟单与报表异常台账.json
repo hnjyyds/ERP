@@ -1,0 +1,899 @@
+[
+  {
+    "id": "followup-node-start-1440",
+    "check": "B08/C07/D07",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "实际查看首列、滚动至末列，节点表单填写取消重开",
+    "actual": "进度/逾期表在容器内可滚动，整页不溢出",
+    "result": "通过",
+    "evidence": "B02/followup-layout/reverify.json",
+    "screenshot": "B02/followup-layout/screenshots/followup-node-start-1440.png"
+  },
+  {
+    "id": "followup-table-0-end-1440",
+    "check": "B08/C07/D07",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "实际查看首列、滚动至末列，节点表单填写取消重开",
+    "actual": "表内滚动 0/0，末列可达",
+    "result": "通过",
+    "evidence": "B02/followup-layout/reverify.json",
+    "screenshot": "B02/followup-layout/screenshots/followup-table-0-end-1440.png"
+  },
+  {
+    "id": "followup-table-1-end-1440",
+    "check": "B08/C07/D07",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "实际查看首列、滚动至末列，节点表单填写取消重开",
+    "actual": "表内滚动 0/0，末列可达",
+    "result": "通过",
+    "evidence": "B02/followup-layout/reverify.json",
+    "screenshot": "B02/followup-layout/screenshots/followup-table-1-end-1440.png"
+  },
+  {
+    "id": "followup-node-draft-1440",
+    "check": "B08/C07/D07",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "实际查看首列、滚动至末列，节点表单填写取消重开",
+    "actual": "中心点击登记提交打开表单，填写说明草稿，不保存",
+    "result": "通过",
+    "evidence": "B02/followup-layout/reverify.json",
+    "screenshot": "B02/followup-layout/screenshots/followup-node-draft-1440.png"
+  },
+  {
+    "id": "followup-node-reopen-1440",
+    "check": "B08/C07/D07",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "实际查看首列、滚动至末列，节点表单填写取消重开",
+    "actual": "登记节点弹窗关闭重开，UIQA-CANCEL-NODE草稿已清空；未提交",
+    "result": "通过",
+    "evidence": "B02/followup-layout/reverify.json",
+    "screenshot": "B02/followup-layout/screenshots/followup-node-reopen-1440.png"
+  },
+  {
+    "id": "followup-node-start-1280",
+    "check": "B08/C07/D07",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "实际查看首列、滚动至末列，节点表单填写取消重开",
+    "actual": "进度/逾期表在容器内可滚动，整页不溢出",
+    "result": "通过",
+    "evidence": "B02/followup-layout/reverify.json",
+    "screenshot": "B02/followup-layout/screenshots/followup-node-start-1280.png"
+  },
+  {
+    "id": "followup-table-0-end-1280",
+    "check": "B08/C07/D07",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "实际查看首列、滚动至末列，节点表单填写取消重开",
+    "actual": "表内滚动 46/46，末列可达",
+    "result": "通过",
+    "evidence": "B02/followup-layout/reverify.json",
+    "screenshot": "B02/followup-layout/screenshots/followup-table-0-end-1280.png"
+  },
+  {
+    "id": "followup-table-1-end-1280",
+    "check": "B08/C07/D07",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "实际查看首列、滚动至末列，节点表单填写取消重开",
+    "actual": "表内滚动 0/0，末列可达",
+    "result": "通过",
+    "evidence": "B02/followup-layout/reverify.json",
+    "screenshot": "B02/followup-layout/screenshots/followup-table-1-end-1280.png"
+  },
+  {
+    "id": "followup-node-draft-1280",
+    "check": "B08/C07/D07",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "实际查看首列、滚动至末列，节点表单填写取消重开",
+    "actual": "中心点击登记提交打开表单，填写说明草稿，不保存",
+    "result": "通过",
+    "evidence": "B02/followup-layout/reverify.json",
+    "screenshot": "B02/followup-layout/screenshots/followup-node-draft-1280.png"
+  },
+  {
+    "id": "followup-node-reopen-1280",
+    "check": "B08/C07/D07",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "实际查看首列、滚动至末列，节点表单填写取消重开",
+    "actual": "登记节点弹窗关闭重开，UIQA-CANCEL-NODE草稿已清空；未提交",
+    "result": "通过",
+    "evidence": "B02/followup-layout/reverify.json",
+    "screenshot": "B02/followup-layout/screenshots/followup-node-reopen-1280.png"
+  },
+  {
+    "id": "followup-node-start-390",
+    "check": "B08/C07/D07",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "实际查看首列、滚动至末列，节点表单填写取消重开",
+    "actual": "进度/逾期表在容器内可滚动，整页不溢出",
+    "result": "通过",
+    "evidence": "B02/followup-layout/reverify.json",
+    "screenshot": "B02/followup-layout/screenshots/followup-node-start-390.png"
+  },
+  {
+    "id": "followup-table-0-end-390",
+    "check": "B08/C07/D07",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "实际查看首列、滚动至末列，节点表单填写取消重开",
+    "actual": "表内滚动 676/676，末列可达",
+    "result": "通过",
+    "evidence": "B02/followup-layout/reverify.json",
+    "screenshot": "B02/followup-layout/screenshots/followup-table-0-end-390.png"
+  },
+  {
+    "id": "followup-table-1-end-390",
+    "check": "B08/C07/D07",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "实际查看首列、滚动至末列，节点表单填写取消重开",
+    "actual": "表内滚动 466/466，末列可达",
+    "result": "通过",
+    "evidence": "B02/followup-layout/reverify.json",
+    "screenshot": "B02/followup-layout/screenshots/followup-table-1-end-390.png"
+  },
+  {
+    "id": "followup-node-draft-390",
+    "check": "B08/C07/D07",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "实际查看首列、滚动至末列，节点表单填写取消重开",
+    "actual": "中心点击登记提交打开表单，填写说明草稿，不保存",
+    "result": "通过",
+    "evidence": "B02/followup-layout/reverify.json",
+    "screenshot": "B02/followup-layout/screenshots/followup-node-draft-390.png"
+  },
+  {
+    "id": "followup-node-reopen-390",
+    "check": "B08/C07/D07",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "实际查看首列、滚动至末列，节点表单填写取消重开",
+    "actual": "登记节点弹窗关闭重开，UIQA-CANCEL-NODE草稿已清空；未提交",
+    "result": "通过",
+    "evidence": "B02/followup-layout/reverify.json",
+    "screenshot": "B02/followup-layout/screenshots/followup-node-reopen-390.png"
+  },
+  {
+    "id": "report-error-receipt-usage-1440",
+    "check": "A05/C01/C02",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "阻断当前报表GET→查询→等待toast消失→恢复网络→重试→清空",
+    "actual": "保留旧结果并常驻解释；2行",
+    "result": "通过",
+    "evidence": "B03/report-forms/report-error-reverify.json",
+    "screenshot": "B03/report-forms/screenshots/report-error-receipt-usage-1440.png"
+  },
+  {
+    "id": "report-retry-receipt-usage-1440",
+    "check": "A05/C01/C02",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "阻断当前报表GET→查询→等待toast消失→恢复网络→重试→清空",
+    "actual": "重试当前条件得到无匹配，随后清空恢复原范围；0行",
+    "result": "通过",
+    "evidence": "B03/report-forms/report-error-reverify.json",
+    "screenshot": "B03/report-forms/screenshots/report-retry-receipt-usage-1440.png"
+  },
+  {
+    "id": "report-restored-receipt-usage-1440",
+    "check": "A05/C01/C02",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "阻断当前报表GET→查询→等待toast消失→恢复网络→重试→清空",
+    "actual": "清空后恢复当前默认报表范围；2行",
+    "result": "通过",
+    "evidence": "B03/report-forms/report-error-reverify.json",
+    "screenshot": "B03/report-forms/screenshots/report-restored-receipt-usage-1440.png"
+  },
+  {
+    "id": "report-error-bank-receipt-summary-1440",
+    "check": "A05/C01/C02",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "阻断当前报表GET→查询→等待toast消失→恢复网络→重试→清空",
+    "actual": "保留旧结果并常驻解释；1行",
+    "result": "通过",
+    "evidence": "B03/report-forms/report-error-reverify.json",
+    "screenshot": "B03/report-forms/screenshots/report-error-bank-receipt-summary-1440.png"
+  },
+  {
+    "id": "report-retry-bank-receipt-summary-1440",
+    "check": "A05/C01/C02",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "阻断当前报表GET→查询→等待toast消失→恢复网络→重试→清空",
+    "actual": "重试当前条件得到无匹配，随后清空恢复原范围；0行",
+    "result": "通过",
+    "evidence": "B03/report-forms/report-error-reverify.json",
+    "screenshot": "B03/report-forms/screenshots/report-retry-bank-receipt-summary-1440.png"
+  },
+  {
+    "id": "report-restored-bank-receipt-summary-1440",
+    "check": "A05/C01/C02",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "阻断当前报表GET→查询→等待toast消失→恢复网络→重试→清空",
+    "actual": "清空后恢复当前默认报表范围；1行",
+    "result": "通过",
+    "evidence": "B03/report-forms/report-error-reverify.json",
+    "screenshot": "B03/report-forms/screenshots/report-restored-bank-receipt-summary-1440.png"
+  },
+  {
+    "id": "report-error-goods-payment-1440",
+    "check": "A05/C01/C02",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "阻断当前报表GET→查询→等待toast消失→恢复网络→重试→清空",
+    "actual": "保留旧结果并常驻解释；3行",
+    "result": "通过",
+    "evidence": "B03/report-forms/report-error-reverify.json",
+    "screenshot": "B03/report-forms/screenshots/report-error-goods-payment-1440.png"
+  },
+  {
+    "id": "report-retry-goods-payment-1440",
+    "check": "A05/C01/C02",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "阻断当前报表GET→查询→等待toast消失→恢复网络→重试→清空",
+    "actual": "重试当前条件得到无匹配，随后清空恢复原范围；0行",
+    "result": "通过",
+    "evidence": "B03/report-forms/report-error-reverify.json",
+    "screenshot": "B03/report-forms/screenshots/report-retry-goods-payment-1440.png"
+  },
+  {
+    "id": "report-restored-goods-payment-1440",
+    "check": "A05/C01/C02",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "阻断当前报表GET→查询→等待toast消失→恢复网络→重试→清空",
+    "actual": "清空后恢复当前默认报表范围；3行",
+    "result": "通过",
+    "evidence": "B03/report-forms/report-error-reverify.json",
+    "screenshot": "B03/report-forms/screenshots/report-restored-goods-payment-1440.png"
+  },
+  {
+    "id": "report-error-fee-payment-1440",
+    "check": "A05/C01/C02",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "阻断当前报表GET→查询→等待toast消失→恢复网络→重试→清空",
+    "actual": "保留旧结果并常驻解释；1行",
+    "result": "通过",
+    "evidence": "B03/report-forms/report-error-reverify.json",
+    "screenshot": "B03/report-forms/screenshots/report-error-fee-payment-1440.png"
+  },
+  {
+    "id": "report-retry-fee-payment-1440",
+    "check": "A05/C01/C02",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "阻断当前报表GET→查询→等待toast消失→恢复网络→重试→清空",
+    "actual": "重试当前条件得到无匹配，随后清空恢复原范围；0行",
+    "result": "通过",
+    "evidence": "B03/report-forms/report-error-reverify.json",
+    "screenshot": "B03/report-forms/screenshots/report-retry-fee-payment-1440.png"
+  },
+  {
+    "id": "report-restored-fee-payment-1440",
+    "check": "A05/C01/C02",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "阻断当前报表GET→查询→等待toast消失→恢复网络→重试→清空",
+    "actual": "清空后恢复当前默认报表范围；1行",
+    "result": "通过",
+    "evidence": "B03/report-forms/report-error-reverify.json",
+    "screenshot": "B03/report-forms/screenshots/report-restored-fee-payment-1440.png"
+  },
+  {
+    "id": "report-error-customs-receipt-collection-1440",
+    "check": "A05/C01/C02",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "阻断当前报表GET→查询→等待toast消失→恢复网络→重试→清空",
+    "actual": "无旧结果，显示独立加载失败与重试；0行",
+    "result": "通过",
+    "evidence": "B03/report-forms/report-error-reverify.json",
+    "screenshot": "B03/report-forms/screenshots/report-error-customs-receipt-collection-1440.png"
+  },
+  {
+    "id": "report-retry-customs-receipt-collection-1440",
+    "check": "A05/C01/C02",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "阻断当前报表GET→查询→等待toast消失→恢复网络→重试→清空",
+    "actual": "重试当前条件得到无匹配，随后清空恢复原范围；0行",
+    "result": "通过",
+    "evidence": "B03/report-forms/report-error-reverify.json",
+    "screenshot": "B03/report-forms/screenshots/report-retry-customs-receipt-collection-1440.png"
+  },
+  {
+    "id": "report-restored-customs-receipt-collection-1440",
+    "check": "A05/C01/C02",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "阻断当前报表GET→查询→等待toast消失→恢复网络→重试→清空",
+    "actual": "清空后恢复当前默认报表范围；0行",
+    "result": "通过",
+    "evidence": "B03/report-forms/report-error-reverify.json",
+    "screenshot": "B03/report-forms/screenshots/report-restored-customs-receipt-collection-1440.png"
+  },
+  {
+    "id": "report-error-tax-refund-statistics-1440",
+    "check": "A05/C01/C02",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "阻断当前报表GET→查询→等待toast消失→恢复网络→重试→清空",
+    "actual": "保留旧结果并常驻解释；1行",
+    "result": "通过",
+    "evidence": "B03/report-forms/report-error-reverify.json",
+    "screenshot": "B03/report-forms/screenshots/report-error-tax-refund-statistics-1440.png"
+  },
+  {
+    "id": "report-retry-tax-refund-statistics-1440",
+    "check": "A05/C01/C02",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "阻断当前报表GET→查询→等待toast消失→恢复网络→重试→清空",
+    "actual": "重试当前条件得到无匹配，随后清空恢复原范围；0行",
+    "result": "通过",
+    "evidence": "B03/report-forms/report-error-reverify.json",
+    "screenshot": "B03/report-forms/screenshots/report-retry-tax-refund-statistics-1440.png"
+  },
+  {
+    "id": "report-restored-tax-refund-statistics-1440",
+    "check": "A05/C01/C02",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "阻断当前报表GET→查询→等待toast消失→恢复网络→重试→清空",
+    "actual": "清空后恢复当前默认报表范围；1行",
+    "result": "通过",
+    "evidence": "B03/report-forms/report-error-reverify.json",
+    "screenshot": "B03/report-forms/screenshots/report-restored-tax-refund-statistics-1440.png"
+  },
+  {
+    "id": "report-error-receipt-usage-1280",
+    "check": "A05/C01/C02",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "阻断当前报表GET→查询→等待toast消失→恢复网络→重试→清空",
+    "actual": "保留旧结果并常驻解释；2行",
+    "result": "通过",
+    "evidence": "B03/report-forms/report-error-reverify.json",
+    "screenshot": "B03/report-forms/screenshots/report-error-receipt-usage-1280.png"
+  },
+  {
+    "id": "report-retry-receipt-usage-1280",
+    "check": "A05/C01/C02",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "阻断当前报表GET→查询→等待toast消失→恢复网络→重试→清空",
+    "actual": "重试当前条件得到无匹配，随后清空恢复原范围；0行",
+    "result": "通过",
+    "evidence": "B03/report-forms/report-error-reverify.json",
+    "screenshot": "B03/report-forms/screenshots/report-retry-receipt-usage-1280.png"
+  },
+  {
+    "id": "report-restored-receipt-usage-1280",
+    "check": "A05/C01/C02",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "阻断当前报表GET→查询→等待toast消失→恢复网络→重试→清空",
+    "actual": "清空后恢复当前默认报表范围；2行",
+    "result": "通过",
+    "evidence": "B03/report-forms/report-error-reverify.json",
+    "screenshot": "B03/report-forms/screenshots/report-restored-receipt-usage-1280.png"
+  },
+  {
+    "id": "report-error-bank-receipt-summary-1280",
+    "check": "A05/C01/C02",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "阻断当前报表GET→查询→等待toast消失→恢复网络→重试→清空",
+    "actual": "保留旧结果并常驻解释；1行",
+    "result": "通过",
+    "evidence": "B03/report-forms/report-error-reverify.json",
+    "screenshot": "B03/report-forms/screenshots/report-error-bank-receipt-summary-1280.png"
+  },
+  {
+    "id": "report-retry-bank-receipt-summary-1280",
+    "check": "A05/C01/C02",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "阻断当前报表GET→查询→等待toast消失→恢复网络→重试→清空",
+    "actual": "重试当前条件得到无匹配，随后清空恢复原范围；0行",
+    "result": "通过",
+    "evidence": "B03/report-forms/report-error-reverify.json",
+    "screenshot": "B03/report-forms/screenshots/report-retry-bank-receipt-summary-1280.png"
+  },
+  {
+    "id": "report-restored-bank-receipt-summary-1280",
+    "check": "A05/C01/C02",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "阻断当前报表GET→查询→等待toast消失→恢复网络→重试→清空",
+    "actual": "清空后恢复当前默认报表范围；1行",
+    "result": "通过",
+    "evidence": "B03/report-forms/report-error-reverify.json",
+    "screenshot": "B03/report-forms/screenshots/report-restored-bank-receipt-summary-1280.png"
+  },
+  {
+    "id": "report-error-goods-payment-1280",
+    "check": "A05/C01/C02",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "阻断当前报表GET→查询→等待toast消失→恢复网络→重试→清空",
+    "actual": "保留旧结果并常驻解释；3行",
+    "result": "通过",
+    "evidence": "B03/report-forms/report-error-reverify.json",
+    "screenshot": "B03/report-forms/screenshots/report-error-goods-payment-1280.png"
+  },
+  {
+    "id": "report-retry-goods-payment-1280",
+    "check": "A05/C01/C02",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "阻断当前报表GET→查询→等待toast消失→恢复网络→重试→清空",
+    "actual": "重试当前条件得到无匹配，随后清空恢复原范围；0行",
+    "result": "通过",
+    "evidence": "B03/report-forms/report-error-reverify.json",
+    "screenshot": "B03/report-forms/screenshots/report-retry-goods-payment-1280.png"
+  },
+  {
+    "id": "report-restored-goods-payment-1280",
+    "check": "A05/C01/C02",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "阻断当前报表GET→查询→等待toast消失→恢复网络→重试→清空",
+    "actual": "清空后恢复当前默认报表范围；3行",
+    "result": "通过",
+    "evidence": "B03/report-forms/report-error-reverify.json",
+    "screenshot": "B03/report-forms/screenshots/report-restored-goods-payment-1280.png"
+  },
+  {
+    "id": "report-error-fee-payment-1280",
+    "check": "A05/C01/C02",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "阻断当前报表GET→查询→等待toast消失→恢复网络→重试→清空",
+    "actual": "保留旧结果并常驻解释；1行",
+    "result": "通过",
+    "evidence": "B03/report-forms/report-error-reverify.json",
+    "screenshot": "B03/report-forms/screenshots/report-error-fee-payment-1280.png"
+  },
+  {
+    "id": "report-retry-fee-payment-1280",
+    "check": "A05/C01/C02",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "阻断当前报表GET→查询→等待toast消失→恢复网络→重试→清空",
+    "actual": "重试当前条件得到无匹配，随后清空恢复原范围；0行",
+    "result": "通过",
+    "evidence": "B03/report-forms/report-error-reverify.json",
+    "screenshot": "B03/report-forms/screenshots/report-retry-fee-payment-1280.png"
+  },
+  {
+    "id": "report-restored-fee-payment-1280",
+    "check": "A05/C01/C02",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "阻断当前报表GET→查询→等待toast消失→恢复网络→重试→清空",
+    "actual": "清空后恢复当前默认报表范围；1行",
+    "result": "通过",
+    "evidence": "B03/report-forms/report-error-reverify.json",
+    "screenshot": "B03/report-forms/screenshots/report-restored-fee-payment-1280.png"
+  },
+  {
+    "id": "report-error-customs-receipt-collection-1280",
+    "check": "A05/C01/C02",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "阻断当前报表GET→查询→等待toast消失→恢复网络→重试→清空",
+    "actual": "无旧结果，显示独立加载失败与重试；0行",
+    "result": "通过",
+    "evidence": "B03/report-forms/report-error-reverify.json",
+    "screenshot": "B03/report-forms/screenshots/report-error-customs-receipt-collection-1280.png"
+  },
+  {
+    "id": "report-retry-customs-receipt-collection-1280",
+    "check": "A05/C01/C02",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "阻断当前报表GET→查询→等待toast消失→恢复网络→重试→清空",
+    "actual": "重试当前条件得到无匹配，随后清空恢复原范围；0行",
+    "result": "通过",
+    "evidence": "B03/report-forms/report-error-reverify.json",
+    "screenshot": "B03/report-forms/screenshots/report-retry-customs-receipt-collection-1280.png"
+  },
+  {
+    "id": "report-restored-customs-receipt-collection-1280",
+    "check": "A05/C01/C02",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "阻断当前报表GET→查询→等待toast消失→恢复网络→重试→清空",
+    "actual": "清空后恢复当前默认报表范围；0行",
+    "result": "通过",
+    "evidence": "B03/report-forms/report-error-reverify.json",
+    "screenshot": "B03/report-forms/screenshots/report-restored-customs-receipt-collection-1280.png"
+  },
+  {
+    "id": "report-error-tax-refund-statistics-1280",
+    "check": "A05/C01/C02",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "阻断当前报表GET→查询→等待toast消失→恢复网络→重试→清空",
+    "actual": "保留旧结果并常驻解释；1行",
+    "result": "通过",
+    "evidence": "B03/report-forms/report-error-reverify.json",
+    "screenshot": "B03/report-forms/screenshots/report-error-tax-refund-statistics-1280.png"
+  },
+  {
+    "id": "report-retry-tax-refund-statistics-1280",
+    "check": "A05/C01/C02",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "阻断当前报表GET→查询→等待toast消失→恢复网络→重试→清空",
+    "actual": "重试当前条件得到无匹配，随后清空恢复原范围；0行",
+    "result": "通过",
+    "evidence": "B03/report-forms/report-error-reverify.json",
+    "screenshot": "B03/report-forms/screenshots/report-retry-tax-refund-statistics-1280.png"
+  },
+  {
+    "id": "report-restored-tax-refund-statistics-1280",
+    "check": "A05/C01/C02",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "阻断当前报表GET→查询→等待toast消失→恢复网络→重试→清空",
+    "actual": "清空后恢复当前默认报表范围；1行",
+    "result": "通过",
+    "evidence": "B03/report-forms/report-error-reverify.json",
+    "screenshot": "B03/report-forms/screenshots/report-restored-tax-refund-statistics-1280.png"
+  },
+  {
+    "id": "report-error-receipt-usage-390",
+    "check": "A05/C01/C02",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "阻断当前报表GET→查询→等待toast消失→恢复网络→重试→清空",
+    "actual": "保留旧结果并常驻解释；2行",
+    "result": "通过",
+    "evidence": "B03/report-forms/report-error-reverify.json",
+    "screenshot": "B03/report-forms/screenshots/report-error-receipt-usage-390.png"
+  },
+  {
+    "id": "report-retry-receipt-usage-390",
+    "check": "A05/C01/C02",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "阻断当前报表GET→查询→等待toast消失→恢复网络→重试→清空",
+    "actual": "重试当前条件得到无匹配，随后清空恢复原范围；0行",
+    "result": "通过",
+    "evidence": "B03/report-forms/report-error-reverify.json",
+    "screenshot": "B03/report-forms/screenshots/report-retry-receipt-usage-390.png"
+  },
+  {
+    "id": "report-restored-receipt-usage-390",
+    "check": "A05/C01/C02",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "阻断当前报表GET→查询→等待toast消失→恢复网络→重试→清空",
+    "actual": "清空后恢复当前默认报表范围；2行",
+    "result": "通过",
+    "evidence": "B03/report-forms/report-error-reverify.json",
+    "screenshot": "B03/report-forms/screenshots/report-restored-receipt-usage-390.png"
+  },
+  {
+    "id": "report-error-bank-receipt-summary-390",
+    "check": "A05/C01/C02",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "阻断当前报表GET→查询→等待toast消失→恢复网络→重试→清空",
+    "actual": "保留旧结果并常驻解释；1行",
+    "result": "通过",
+    "evidence": "B03/report-forms/report-error-reverify.json",
+    "screenshot": "B03/report-forms/screenshots/report-error-bank-receipt-summary-390.png"
+  },
+  {
+    "id": "report-retry-bank-receipt-summary-390",
+    "check": "A05/C01/C02",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "阻断当前报表GET→查询→等待toast消失→恢复网络→重试→清空",
+    "actual": "重试当前条件得到无匹配，随后清空恢复原范围；0行",
+    "result": "通过",
+    "evidence": "B03/report-forms/report-error-reverify.json",
+    "screenshot": "B03/report-forms/screenshots/report-retry-bank-receipt-summary-390.png"
+  },
+  {
+    "id": "report-restored-bank-receipt-summary-390",
+    "check": "A05/C01/C02",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "阻断当前报表GET→查询→等待toast消失→恢复网络→重试→清空",
+    "actual": "清空后恢复当前默认报表范围；1行",
+    "result": "通过",
+    "evidence": "B03/report-forms/report-error-reverify.json",
+    "screenshot": "B03/report-forms/screenshots/report-restored-bank-receipt-summary-390.png"
+  },
+  {
+    "id": "report-error-goods-payment-390",
+    "check": "A05/C01/C02",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "阻断当前报表GET→查询→等待toast消失→恢复网络→重试→清空",
+    "actual": "保留旧结果并常驻解释；3行",
+    "result": "通过",
+    "evidence": "B03/report-forms/report-error-reverify.json",
+    "screenshot": "B03/report-forms/screenshots/report-error-goods-payment-390.png"
+  },
+  {
+    "id": "report-retry-goods-payment-390",
+    "check": "A05/C01/C02",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "阻断当前报表GET→查询→等待toast消失→恢复网络→重试→清空",
+    "actual": "重试当前条件得到无匹配，随后清空恢复原范围；0行",
+    "result": "通过",
+    "evidence": "B03/report-forms/report-error-reverify.json",
+    "screenshot": "B03/report-forms/screenshots/report-retry-goods-payment-390.png"
+  },
+  {
+    "id": "report-restored-goods-payment-390",
+    "check": "A05/C01/C02",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "阻断当前报表GET→查询→等待toast消失→恢复网络→重试→清空",
+    "actual": "清空后恢复当前默认报表范围；3行",
+    "result": "通过",
+    "evidence": "B03/report-forms/report-error-reverify.json",
+    "screenshot": "B03/report-forms/screenshots/report-restored-goods-payment-390.png"
+  },
+  {
+    "id": "report-error-fee-payment-390",
+    "check": "A05/C01/C02",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "阻断当前报表GET→查询→等待toast消失→恢复网络→重试→清空",
+    "actual": "保留旧结果并常驻解释；1行",
+    "result": "通过",
+    "evidence": "B03/report-forms/report-error-reverify.json",
+    "screenshot": "B03/report-forms/screenshots/report-error-fee-payment-390.png"
+  },
+  {
+    "id": "report-retry-fee-payment-390",
+    "check": "A05/C01/C02",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "阻断当前报表GET→查询→等待toast消失→恢复网络→重试→清空",
+    "actual": "重试当前条件得到无匹配，随后清空恢复原范围；0行",
+    "result": "通过",
+    "evidence": "B03/report-forms/report-error-reverify.json",
+    "screenshot": "B03/report-forms/screenshots/report-retry-fee-payment-390.png"
+  },
+  {
+    "id": "report-restored-fee-payment-390",
+    "check": "A05/C01/C02",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "阻断当前报表GET→查询→等待toast消失→恢复网络→重试→清空",
+    "actual": "清空后恢复当前默认报表范围；1行",
+    "result": "通过",
+    "evidence": "B03/report-forms/report-error-reverify.json",
+    "screenshot": "B03/report-forms/screenshots/report-restored-fee-payment-390.png"
+  },
+  {
+    "id": "report-error-customs-receipt-collection-390",
+    "check": "A05/C01/C02",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "阻断当前报表GET→查询→等待toast消失→恢复网络→重试→清空",
+    "actual": "无旧结果，显示独立加载失败与重试；0行",
+    "result": "通过",
+    "evidence": "B03/report-forms/report-error-reverify.json",
+    "screenshot": "B03/report-forms/screenshots/report-error-customs-receipt-collection-390.png"
+  },
+  {
+    "id": "report-retry-customs-receipt-collection-390",
+    "check": "A05/C01/C02",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "阻断当前报表GET→查询→等待toast消失→恢复网络→重试→清空",
+    "actual": "重试当前条件得到无匹配，随后清空恢复原范围；0行",
+    "result": "通过",
+    "evidence": "B03/report-forms/report-error-reverify.json",
+    "screenshot": "B03/report-forms/screenshots/report-retry-customs-receipt-collection-390.png"
+  },
+  {
+    "id": "report-restored-customs-receipt-collection-390",
+    "check": "A05/C01/C02",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "阻断当前报表GET→查询→等待toast消失→恢复网络→重试→清空",
+    "actual": "清空后恢复当前默认报表范围；0行",
+    "result": "通过",
+    "evidence": "B03/report-forms/report-error-reverify.json",
+    "screenshot": "B03/report-forms/screenshots/report-restored-customs-receipt-collection-390.png"
+  },
+  {
+    "id": "report-error-tax-refund-statistics-390",
+    "check": "A05/C01/C02",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "阻断当前报表GET→查询→等待toast消失→恢复网络→重试→清空",
+    "actual": "保留旧结果并常驻解释；1行",
+    "result": "通过",
+    "evidence": "B03/report-forms/report-error-reverify.json",
+    "screenshot": "B03/report-forms/screenshots/report-error-tax-refund-statistics-390.png"
+  },
+  {
+    "id": "report-retry-tax-refund-statistics-390",
+    "check": "A05/C01/C02",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "阻断当前报表GET→查询→等待toast消失→恢复网络→重试→清空",
+    "actual": "重试当前条件得到无匹配，随后清空恢复原范围；0行",
+    "result": "通过",
+    "evidence": "B03/report-forms/report-error-reverify.json",
+    "screenshot": "B03/report-forms/screenshots/report-retry-tax-refund-statistics-390.png"
+  },
+  {
+    "id": "report-restored-tax-refund-statistics-390",
+    "check": "A05/C01/C02",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "阻断当前报表GET→查询→等待toast消失→恢复网络→重试→清空",
+    "actual": "清空后恢复当前默认报表范围；1行",
+    "result": "通过",
+    "evidence": "B03/report-forms/report-error-reverify.json",
+    "screenshot": "B03/report-forms/screenshots/report-restored-tax-refund-statistics-390.png"
+  }
+]

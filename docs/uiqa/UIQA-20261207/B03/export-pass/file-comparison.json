@@ -1,0 +1,186 @@
+[
+  {
+    "file": "export-bank-receipt-summary-default.csv",
+    "rows": 2,
+    "same_shape": true,
+    "differences": [],
+    "before_sha256": "3009dec4bd85c9ba4b37831c2cdc6f1beca31b5c32f34f5b0f6f13a53a746bab",
+    "after_sha256": "3009dec4bd85c9ba4b37831c2cdc6f1beca31b5c32f34f5b0f6f13a53a746bab"
+  },
+  {
+    "file": "export-bank-receipt-summary-empty.csv",
+    "rows": 0,
+    "same_shape": true,
+    "differences": [],
+    "before_sha256": "66502c4a50bca4e5300069ef041472000242c682117ccc5861dbd3c05aa92bb0",
+    "after_sha256": "66502c4a50bca4e5300069ef041472000242c682117ccc5861dbd3c05aa92bb0"
+  },
+  {
+    "file": "export-customs-receipt-collection-default.csv",
+    "rows": 0,
+    "same_shape": true,
+    "differences": [],
+    "before_sha256": "6be6b73b2e4a38d70f8a392ca5f4a73728d5ba2ed590626e7ea59c800d783265",
+    "after_sha256": "6be6b73b2e4a38d70f8a392ca5f4a73728d5ba2ed590626e7ea59c800d783265"
+  },
+  {
+    "file": "export-customs-receipt-collection-empty.csv",
+    "rows": 0,
+    "same_shape": true,
+    "differences": [],
+    "before_sha256": "6be6b73b2e4a38d70f8a392ca5f4a73728d5ba2ed590626e7ea59c800d783265",
+    "after_sha256": "6be6b73b2e4a38d70f8a392ca5f4a73728d5ba2ed590626e7ea59c800d783265"
+  },
+  {
+    "file": "export-fee-payment-default.csv",
+    "rows": 1,
+    "same_shape": true,
+    "differences": [
+      {
+        "row": 1,
+        "column": 4,
+        "header": "伙伴类型",
+        "before": "freight_forwarder",
+        "after": "货代公司"
+      },
+      {
+        "row": 1,
+        "column": 5,
+        "header": "费用类型",
+        "before": "freight",
+        "after": "货代费"
+      },
+      {
+        "row": 1,
+        "column": 13,
+        "header": "状态",
+        "before": "approved",
+        "after": "已审批"
+      }
+    ],
+    "before_sha256": "11e72020ca605bab97b0d884cf368cc5f2fb0a4fb2b1fda1b3f74d1a937cc7b9",
+    "after_sha256": "cc1cfa57dc36ec981313be53aa4e352f673d91af14326ddaf554a3f21a05d761"
+  },
+  {
+    "file": "export-fee-payment-empty.csv",
+    "rows": 0,
+    "same_shape": true,
+    "differences": [],
+    "before_sha256": "3955b3dc71c30c5ef0fe36bdb7b3efde4c25147034b9a6ec4391871d2ce68f40",
+    "after_sha256": "3955b3dc71c30c5ef0fe36bdb7b3efde4c25147034b9a6ec4391871d2ce68f40"
+  },
+  {
+    "file": "export-goods-payment-default.csv",
+    "rows": 3,
+    "same_shape": true,
+    "differences": [
+      {
+        "row": 1,
+        "column": 5,
+        "header": "付款类型",
+        "before": "goods_payment",
+        "after": "货款"
+      },
+      {
+        "row": 1,
+        "column": 11,
+        "header": "状态",
+        "before": "approved",
+        "after": "已审批"
+      },
+      {
+        "row": 2,
+        "column": 5,
+        "header": "付款类型",
+        "before": "goods_payment",
+        "after": "货款"
+      },
+      {
+        "row": 2,
+        "column": 11,
+        "header": "状态",
+        "before": "approved",
+        "after": "已审批"
+      },
+      {
+        "row": 3,
+        "column": 5,
+        "header": "付款类型",
+        "before": "goods_payment",
+        "after": "货款"
+      },
+      {
+        "row": 3,
+        "column": 11,
+        "header": "状态",
+        "before": "approved",
+        "after": "已审批"
+      }
+    ],
+    "before_sha256": "dcba9c1c6e5b2fc06ffc9db6b7b92adf160a9948310f1828fd91ce0400c51cd3",
+    "after_sha256": "5897e42f40b640cd02938373e8eaa4f2109ecb7a711500b001d0326bf3ec2ca9"
+  },
+  {
+    "file": "export-goods-payment-empty.csv",
+    "rows": 0,
+    "same_shape": true,
+    "differences": [],
+    "before_sha256": "52d3a7605194c526a78c073dc3539775ba9d486ad590af47481ff46d68ae6aef",
+    "after_sha256": "52d3a7605194c526a78c073dc3539775ba9d486ad590af47481ff46d68ae6aef"
+  },
+  {
+    "file": "export-receipt-usage-default.csv",
+    "rows": 2,
+    "same_shape": true,
+    "differences": [
+      {
+        "row": 1,
+        "column": 4,
+        "header": "分摊类型",
+        "before": "contract",
+        "after": "合同分摊"
+      },
+      {
+        "row": 2,
+        "column": 4,
+        "header": "分摊类型",
+        "before": "contract",
+        "after": "合同分摊"
+      }
+    ],
+    "before_sha256": "7f8f9bb28bdc53572d592b0979614d2f0f5980980d7f90cb176bbaf8d843113d",
+    "after_sha256": "29ceaf3eadfb3749d086f1ee94e4b493cbe1da683dc22b850ab8f36ae43e0f5b"
+  },
+  {
+    "file": "export-receipt-usage-empty.csv",
+    "rows": 0,
+    "same_shape": true,
+    "differences": [],
+    "before_sha256": "0918be339a74db55fa0ab7e403927ee35d7580e1bff40ba53fa68d1758f7ed4f",
+    "after_sha256": "0918be339a74db55fa0ab7e403927ee35d7580e1bff40ba53fa68d1758f7ed4f"
+  },
+  {
+    "file": "export-tax-refund-statistics-default.csv",
+    "rows": 2,
+    "same_shape": true,
+    "differences": [
+      {
+        "row": 1,
+        "column": 1,
+        "header": "状态",
+        "before": "refunded",
+        "after": "已退税"
+      }
+    ],
+    "before_sha256": "7c7077ed17c2cbe1affc3feeb24f5700850bf5583132f2de027c7045c4789375",
+    "after_sha256": "777bea3ee17ada855e5bcc7aa9d8e38aac19a88c987d59b43a82df68d3beabe0"
+  },
+  {
+    "file": "export-tax-refund-statistics-empty.csv",
+    "rows": 0,
+    "same_shape": true,
+    "differences": [],
+    "before_sha256": "f899dc02992851fbffcca0a07065ed6ebe49087b93c45c0de75cdc6315cd4215",
+    "after_sha256": "f899dc02992851fbffcca0a07065ed6ebe49087b93c45c0de75cdc6315cd4215"
+  }
+]

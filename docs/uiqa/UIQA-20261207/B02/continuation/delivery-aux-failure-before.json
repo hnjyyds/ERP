@@ -1,0 +1,16 @@
+{
+  "url": "http://localhost:8080/sample/deliveries?q=UIQA-AUX-FAIL",
+  "query": "UIQA-AUX-FAIL",
+  "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\nQC 中心\n我的 QC 任务\n跟单中心\n样品登记\n打样管理\n寄样管理\n仓库\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n寄样管理\n41\n寄样单\n1\n待审核\n0\n已审核\n1\n寄样数量\n1\n费用\nUSD 0.00\n寄样单列表\n寄样搜索\n审核状态\n全部状态\n客户\n输入客户编号或名称\n快递公司\n寄样起始日期\n寄样截止日期\n查询\n导出寄样\n新增寄样单\n寄样单号\t状态\t客户\t快递\t报价单\t费用\t入口\nSD-CXE849\t已寄出\tQA261112 测试客户\tQA261112-MOCK / QA261112-NOT-SHIPPED\t-\tUSD 0.00\t\n查看详情\n共 1 条\n1\n50 条/页",
+  "rows": 1,
+  "requests": [
+    "http://localhost:8080/api/v1/sample/deliveries/fee-statistics",
+    "http://localhost:8080/api/v1/sample/deliveries?limit=50&offset=0",
+    "http://localhost:8080/api/v1/sample/deliveries/statistics",
+    "http://localhost:8080/api/v1/sample/deliveries/history/sample/46e58577-8651-45a6-b60d-984d2ab9be83",
+    "http://localhost:8080/api/v1/sample/deliveries/quote-history?customer_id=9d46eb62-a60a-49c1-92e2-bf4f4240884d&product_id=cc65c401-22e4-4a77-8b77-eab59be3e228",
+    "http://localhost:8080/api/v1/sample/deliveries?q=UIQA-AUX-FAIL&limit=50&offset=0",
+    "http://localhost:8080/api/v1/sample/deliveries/fee-statistics",
+    "http://localhost:8080/api/v1/sample/deliveries/statistics"
+  ]
+}

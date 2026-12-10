@@ -1,0 +1,150 @@
+[
+  {
+    "id": "finance-home-top-1440",
+    "url": "http://localhost:8080/finance/overview",
+    "viewport": [
+      1440,
+      900
+    ],
+    "scroll": [
+      0,
+      0
+    ],
+    "rootOverflow": false,
+    "bodyText": "业务模块\n\n经营总览\n44\n出货单\n1\n应收金额\nUSD 205.00\n应付成本\nUSD 0.00\n预计利润\nUSD 210.00\n开票通知\n3\n样品费用\n0.00\n出运利润明细\n出货单\t客户\t状态\t出货日期\t计划出运\t应收\t应付\t利润\t利润率\nSP-DAEPEG\tQA261112 测试客户\t已审批\t2026-11-12\t2026-11-25\tUSD 205.00\tUSD 0.00\tUSD 210.00\t102.4%\n分币种汇总\n币种\t出货\t应收\t利润\t利润率\nUSD\t1\tUSD 205.00\tUSD 210.00\t102.4%\n开票和付款状态\n采购开票通知\n状态\t数量\t金额\n草稿\t2\tCNY 0.00\n已收票\t1\tCNY 0.01\n样品费用付款\n状态\t数量\t金额\n\n\n暂无数据\n\n合作伙伴费用入口\n合作伙伴\n4\n启用伙伴\n3\n待收税票金额\n0.00\n伙伴类型\t数量\n货代公司\t3",
+    "bundle": [
+      "http://localhost:8080/assets/index-ytrBJ8FA.js"
+    ],
+    "dialogs": [],
+    "fields": [],
+    "controls": [
+      {
+        "text": "通知",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 1340,
+          "y": 16.3203125,
+          "width": 38,
+          "height": 38,
+          "top": 16.3203125,
+          "right": 1378,
+          "bottom": 54.3203125,
+          "left": 1340
+        },
+        "color": "rgb(140, 143, 156)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(140, 143, 156) none 3px"
+      },
+      {
+        "text": "系统设置",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 1378,
+          "y": 16.3203125,
+          "width": 38,
+          "height": 38,
+          "top": 16.3203125,
+          "right": 1416,
+          "bottom": 54.3203125,
+          "left": 1378
+        },
+        "color": "rgb(140, 143, 156)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(140, 143, 156) none 3px"
+      }
+    ],
+    "active": {
+      "tag": "SUMMARY",
+      "name": "财务摘要",
+      "outline": "color(srgb 0.192157 0.356863 0.839216 / 0.18) solid 2px"
+    },
+    "rows": [
+      "SP-DAEPEG\tQA261112 测试客户\t已审批\t2026-11-12\t2026-11-25\tUSD 205.00\tUSD 0.00\tUSD 210.00\t102.4%",
+      "USD\t1\tUSD 205.00\tUSD 210.00\t102.4%",
+      "草稿\t2\tCNY 0.00",
+      "已收票\t1\tCNY 0.01",
+      "货代公司\t3"
+    ],
+    "cards": []
+  },
+  {
+    "id": "finance-home-bottom-1440",
+    "url": "http://localhost:8080/finance/overview",
+    "viewport": [
+      1440,
+      900
+    ],
+    "scroll": [
+      0,
+      436
+    ],
+    "rootOverflow": false,
+    "bodyText": "业务模块\n\n经营总览\n44\n出货单\n1\n应收金额\nUSD 205.00\n应付成本\nUSD 0.00\n预计利润\nUSD 210.00\n开票通知\n3\n样品费用\n0.00\n出运利润明细\n出货单\t客户\t状态\t出货日期\t计划出运\t应收\t应付\t利润\t利润率\nSP-DAEPEG\tQA261112 测试客户\t已审批\t2026-11-12\t2026-11-25\tUSD 205.00\tUSD 0.00\tUSD 210.00\t102.4%\n分币种汇总\n币种\t出货\t应收\t利润\t利润率\nUSD\t1\tUSD 205.00\tUSD 210.00\t102.4%\n开票和付款状态\n采购开票通知\n状态\t数量\t金额\n草稿\t2\tCNY 0.00\n已收票\t1\tCNY 0.01\n样品费用付款\n状态\t数量\t金额\n\n\n暂无数据\n\n合作伙伴费用入口\n合作伙伴\n4\n启用伙伴\n3\n待收税票金额\n0.00\n伙伴类型\t数量\n货代公司\t3",
+    "bundle": [
+      "http://localhost:8080/assets/index-ytrBJ8FA.js"
+    ],
+    "dialogs": [],
+    "fields": [],
+    "controls": [
+      {
+        "text": "通知",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 1340,
+          "y": 16.3203125,
+          "width": 38,
+          "height": 38,
+          "top": 16.3203125,
+          "right": 1378,
+          "bottom": 54.3203125,
+          "left": 1340
+        },
+        "color": "rgb(140, 143, 156)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(140, 143, 156) none 3px"
+      },
+      {
+        "text": "系统设置",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 1378,
+          "y": 16.3203125,
+          "width": 38,
+          "height": 38,
+          "top": 16.3203125,
+          "right": 1416,
+          "bottom": 54.3203125,
+          "left": 1378
+        },
+        "color": "rgb(140, 143, 156)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(140, 143, 156) none 3px"
+      }
+    ],
+    "active": {
+      "tag": "SUMMARY",
+      "name": "财务摘要",
+      "outline": "rgb(29, 33, 41) none 3px"
+    },
+    "rows": [
+      "SP-DAEPEG\tQA261112 测试客户\t已审批\t2026-11-12\t2026-11-25\tUSD 205.00\tUSD 0.00\tUSD 210.00\t102.4%",
+      "USD\t1\tUSD 205.00\tUSD 210.00\t102.4%",
+      "草稿\t2\tCNY 0.00",
+      "已收票\t1\tCNY 0.01",
+      "货代公司\t3"
+    ],
+    "cards": []
+  }
+]

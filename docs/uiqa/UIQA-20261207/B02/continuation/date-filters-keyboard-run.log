@@ -1,0 +1,134 @@
+[ego-browser:notice] Ego Lite update is available (current 0.6.4.28). Finish the current browser task, then ask the user before running `ego-browser upgrade`; re-read the ego-browser Skill afterward.
+dates /sample/requests
+dates /sample/deliveries
+[p1 "新裴贸易业务管理系统" | space "新裴贸易 三批验收 1207"(12): 1 managed, 0 untracked — p1* "新裴贸易业务管理系统"]
+root
+  container
+    container
+      container "新裴贸易 业务管理系统"
+        text "新裴贸易"
+        text "业务管理系统"
+      button "业务导航" [ref=12296, loc=css:button[aria-label="业务导航"]]
+        svg_root
+        text "导航"
+    container
+      container "寄样管理概览"
+        text "1"
+        text "1"
+        container
+          text "费用"
+          text "USD 0.00"
+      container
+        container
+          container
+            svg_root
+            heading
+              text "寄样单列表"
+          form
+            container
+              text "寄样搜索"
+              textbox [ref=12299, loc=css:input[placeholder="单号 / 客户 / 样品 / 快递"]]
+                text "单号 / 客户 / 样品 / 快递"
+            container
+              text "审核状态"
+              container
+                container "全部状态"
+                  text "全部状态"
+                  comboboxgrouping [ref=12300]
+                image "down"
+                  svg_root
+            container
+              text "客户"
+              container
+                container
+                  text "输入客户编号或名称"
+                  comboboxgrouping "客户" [ref=12301, loc=css:input[aria-label="客户"]]
+                image "down"
+                  svg_root
+            container
+              text "快递公司"
+              textbox [ref=12302, loc=css:input[placeholder="DHL / FedEx"]]
+                text "DHL / FedEx"
+            container
+              text "寄样起始日期"
+              textbox [ref=12303]
+                spinbutton "年" [ref=12324]
+                  text "年"
+                text "/"
+                spinbutton "月" [ref=12325]
+                  text "月"
+                text "/"
+                spinbutton "日" [ref=12326]
+                  text "日"
+            container
+              text "寄样截止日期"
+              textbox [ref=12307]
+                spinbutton "年" [ref=12327]
+                  text "年"
+                text "/"
+                spinbutton "月" [ref=12328]
+                  text "月"
+                text "/"
+                spinbutton "日" [ref=12329]
+                  text "日"
+            container
+              button [ref=12311, loc=role:button[name="查询"]]
+                svg_root
+                text "查询"
+              button [ref=12312, loc=role:button[name="导出寄样"]]
+                text "导出寄样"
+              button [ref=12313, loc=role:button[name="新增寄样单"]]
+                svg_root
+                text "新增寄样单"
+        container
+          container [ref=12314]
+            container [ref=12315]
+              table
+                table_row
+                  table_cell
+                    text "状态"
+                  table_cell
+                    text "客户"
+                  table_cell
+                    text "快递"
+                  table_cell
+                    text "报价单"
+                  table_cell
+                    text "费用"
+                  table_cell
+                    text "入口"
+                table_row
+                  table_cell
+                    text "已寄出"
+                  table_cell
+                    text "QA261112 测试客户"
+                  table_cell
+                    text "QA261112-MOCK / QA261112-NOT-SHIPPED"
+                  table_cell
+                    text "-"
+                  table_cell
+                    text "USD 0.00"
+                  table_cell
+                    button [ref=12330, loc=role:button[name="查看详情"]]
+          unordered_list
+            list_item
+              text "共 1 条"
+            list_item "上一页"
+              button [ref=12331]
+                image "left"
+                  svg_root
+            list_item "1" [ref=12332]
+              anchor [ref=12333]
+                text "1"
+            list_item "下一页"
+              button [ref=12334]
+                image "right"
+                  svg_root
+  svg_root
+  svg_root
+  svg_root
+  svg_root
+  svg_root
+  svg_root
+[more content above the viewport: scrollY=260, viewport 844 / page 1104 px; scroll or use snapshot({ scope: "full_page" })]
+

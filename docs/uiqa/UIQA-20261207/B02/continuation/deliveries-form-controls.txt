@@ -1,0 +1,134 @@
+dialog "新增寄样单"
+      button "Close" [ref=14042, loc=css:button[aria-label="Close"]]
+        container "关闭"
+          image "close"
+            svg_root
+      text "新增寄样单"
+      form [ref=14043]
+        container
+          text "寄样单号"
+          textbox [ref=14044, loc=css:input[placeholder="系统自动生成"]]
+            text "系统自动生成"
+        container
+          text "寄样日期"
+          textbox [ref=14045]
+            spinbutton "年" [ref=14046]
+              text "2026"
+            text "/"
+            spinbutton "月" [ref=14047]
+              text "12"
+            text "/"
+            spinbutton "日" [ref=14048]
+              text "07"
+        container
+          text "客户"
+          container
+            container
+              text "搜索客户编号或名称"
+              comboboxgrouping "客户" [ref=14049]
+            image "down"
+              svg_root
+        container
+          text "供应商"
+          textbox [ref=14050]
+        container
+          text "工厂"
+          textbox [ref=14051]
+        container
+          text "收件人"
+          textbox [ref=14052]
+        container
+          text "收件公司"
+          textbox [ref=14053]
+        container
+          text "收件地址"
+          textbox [ref=14054]
+        container
+          text "快递公司"
+          textbox [ref=14055]
+            text "DHL"
+        container
+          text "快递单号"
+          textbox [ref=14056]
+        container
+          text "关联报价"
+          container
+            container
+              text "输入关键词搜索"
+              comboboxgrouping "关联报价" [ref=14057, loc=css:input[aria-label="关联报价"]]
+            image "down"
+              svg_root
+        text "寄样明细"
+        container
+          text "样品登记"
+          container
+            container
+              text "输入关键词搜索"
+              comboboxgrouping "样品登记" [ref=14058, loc=css:input[aria-label="样品登记"]]
+            image "down"
+              svg_root
+        container
+          text "样品编号"
+          textbox [ref=14059]
+        container
+          text "样品分类"
+          textbox [ref=14060]
+            text "确认样"
+        container
+          text "产品编号"
+          textbox [ref=14061]
+        container
+          text "产品名称"
+          textbox [ref=14062]
+        container
+          text "寄样数量"
+          spinbutton [ref=14063]
+            text "1"
+        container
+          text "单位"
+          textbox [ref=14064]
+            text "pcs"
+        container
+          text "明细备注"
+          textbox [ref=14065]
+        text "费用登记"
+        container
+          text "费用类型"
+          container
+            container "快递费"
+              text "快递费"
+              comboboxgrouping [ref=14066]
+            image "down"
+              svg_root
+        container
+          text "金额"
+          spinbutton [ref=14067]
+            text "0.00"
+        container
+          text "币种"
+          textbox [ref=14068]
+            text "USD"
+        container
+          text "承担方"
+          container
+            text "公司承担"
+            comboboxgrouping [ref=14069]
+            image "down"
+              svg_root
+        container
+          text "费用备注"
+          textbox [ref=14070]
+        container
+          text "寄样备注"
+          textbox [ref=14071]
+        container
+          button [ref=14072, loc=role:button[name="取消"]]
+            text "取消"
+          button [ref=14073]
+            text "新增寄样单"
+  svg_root
+  svg_root
+  svg_root
+  svg_root
+  svg_root
+  svg_root

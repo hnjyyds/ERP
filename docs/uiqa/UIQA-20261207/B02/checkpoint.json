@@ -1,24 +1,57 @@
 {
   "batch": "B02",
-  "status": "in_progress",
-  "business_writes": 0,
-  "pages_with_evidence": 11,
-  "core_scene_records": 201,
-  "observed_bundle_on_inventory_and_queries": "index-CiL7LYMp.js",
-  "issues": [
-    "Q1207-09 长表单滚动残留，已写代码待UI复验",
-    "Q1207-10 跟单草稿残留，已写代码待UI复验",
-    "Q1207-11 盘点空态混淆，已写代码待UI复验"
-  ],
-  "pending": [
-    "当前构建重新打开/取消表单的三档复验",
-    "失败/重试、更多筛选、页容量恢复与关联回填",
-    "数量/状态跨页核对与逐项审定"
-  ],
-  "blocker": null,
-  "new_local_build": "index-CppHScr0.js; not deployed",
+  "status": "in_progress_with_unmeasured_items",
   "space": 12,
-  "space_state": "restored, authenticated",
-  "latest_observed_bundle": "index-Blq3kvfu.js",
-  "global_alignment_report": "../全站表格对齐复验.md"
+  "page": "p1",
+  "ownership": "user",
+  "last_committed_head": "19ccd0a2",
+  "last_successful_ui_bundle": "index-CACS5fY1.js",
+  "container_asset_verified_from_filesystem": "index-BL0qyp-x.js",
+  "new_bundle_ui_acceptance": "sample detail draft resets, conversion contract selector and export scope verified; full pages incomplete",
+  "business_submissions": 0,
+  "business_write_caveat": "指未提交业务保存/审批/资金库存操作，不等于证明服务端零写入；跟单普通 GET 含逾期状态维护，未主动变更截至日期扫描",
+  "completed_datasets": {
+    "lifecycle-reverify.json": 90,
+    "errors-reverify.json": 99,
+    "business-filters-reverify.json": 132,
+    "page-size-reverify.json": 44,
+    "detail-consistency.json": 11,
+    "remote-select-error-reverify.json": 72,
+    "clear-hitbox-final.json": 15,
+    "warehouse-location-reverify.json": 36,
+    "date-filters.json": 24,
+    "status-filters.json": 62,
+    "menu-reverify.json": 11
+  },
+  "standard_results": {
+    "通过": 71,
+    "未测": 449,
+    "不适用": 8
+  },
+  "tests": {
+    "scope": "targeted: three sample page test files",
+    "files": 3,
+    "passed": 55,
+    "unhandled_errors": 0,
+    "log": "detail-pass/tests-final.log",
+    "lint_exit_code": 0,
+    "build": "detail-pass/build-final.log",
+    "previous_full_suite": "continuation/tests-1208-complete.log (503 tests, earlier version)"
+  },
+  "remaining": [
+    "其他节点表单/对象/内容与控件状态",
+    "原生日历及数据/角色不足、未授权写入"
+  ],
+  "unmeasured_due_to_scope": [
+    "真实保存、上传、删除、审批、资金和库存提交",
+    "其他角色登录",
+    "跨日逾期扫描（GET会更新业务状态）",
+    "缺少其他状态和超过20条记录的分页样本"
+  ],
+  "uncommitted": true,
+  "resume_note": "下一轮以B03/checkpoint.json为主，同时保留本批未测队列。",
+  "latest_report": "../20261208跟单表格与报表异常复验.md",
+  "new_observation_count_1208": 184,
+  "detail_observation_count": 102,
+  "next_active_batch": "B03"
 }

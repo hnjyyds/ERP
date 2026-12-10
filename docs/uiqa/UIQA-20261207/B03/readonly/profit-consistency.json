@@ -1,0 +1,38 @@
+[
+  {
+    "id": "misc-shipment-query",
+    "url": "http://localhost:8080/finance/misc?misc_allocations_shipment=SP-DAEPEG",
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n财务经营\n财务摘要\n经营总览\n收款管理\n付款管理\n付费管理\n核销退税\n杂费管理\n结算核算\n报销管理\n口岸数据\n财务报表\n老板看板\n系统设置\n采购单据\n\n业务模块\n\n杂费管理\n44\n杂费项目配置\n项目搜索\n项目分类\n全部分类\n启停状态\n全部状态\n查询\n新增杂费\n项目编码\t项目名称\t分类\t默认分摊\t状态\nQA261112-MISC01\tQA261112 测试杂费\t其他杂费\t手工分摊\t启用\n共 1 条\n1\n50 条/页\n杂费分摊查询\n分摊搜索\n分类\n全部分类\n出运单号\n业务员标识\n查询\n分摊记录 1 条\nUSD 5.00\n已进入单票利润成本\n分摊单号\t杂费项目\t分类\t出运单\t客户\t业务员\t分摊日\t金额\t方式\nMFA-SN2JDU\tQA261112 测试杂费\t其他杂费\tSP-DAEPEG\tQA261112 测试客户\t-\t2026-11-12\tUSD 5.00\t手工分摊\n共 1 条\n1\n50 条/页",
+    "viewport": [
+      1440,
+      900
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-DMhu1ECC.js"
+    ]
+  },
+  {
+    "id": "shipment-profit-detail",
+    "url": "http://localhost:8080/sales/shipments/d6fc976b-09f5-41e4-a3b3-7aba1f636621",
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\n出口合同\n采购合同\n出口报价\n出货明细\nQC / 跟单\n仓库\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n出货明细\n44\n出货单\n1\n待审批\n0\n已审批\n1\n应收金额\nUSD 205.00\n预计利润\nUSD 210.00\n出货明细\n返回列表\n状态/日期\n已审批 / 2026-11-12\n客户\nQA261112 测试客户\n运输方式\n海运\n出运港口\nNingbo -> Hamburg\n船名/箱号\n未填 / 未填\n订舱号\n未填\n单证负责人\n未填\n审批人\n演示业务主管\n收付款和利润概览\n应收金额\nUSD 205.00\n预计付款\nUSD 0.00\n预计利润\nUSD 210.00\n利润率\n102.44%\n提交审批\n出货审批\n审批人\n审批日期\n审批通过\n出货提醒\n\nSP-DAEPEG 计划于 2026-11-25 出运\n\n提醒日期\t出货单\t状态\t提醒内容\n2026-11-18\tSP-DAEPEG\t已处理\tSP-DAEPEG 计划于 2026-11-25 出运\n出货商品明细\n1 条\n合同号\t商品编号\t商品名称\t规格\t型号\t出货数量\t金额\t计划出运日\nEC-F8D7RX\tQA261112-P01\tQA261112 验收测试围巾\t-\t-\t20 pcs\tUSD 205.00\t2026-11-25\n出口合同出货情况\n1 条\n合同号\t商品编号\t商品名称\t合同数量\t已出货\t未出货\t未出货金额\t状态\nEC-F8D7RX\tQA261112-P01\tQA261112 验收测试围巾\t50\t20\t30\tUSD 307.50\t部分完成\n出口合同采购情况\n1 条\n合同号\t商品编号\t商品名称\t合同数量\t已采购\t未采购\t状态\nEC-F8D7RX\tQA261112-P01\tQA261112 验收测试围巾\t50\t0\t50\t未开始\n出货提醒列表\n1 条\n提醒日期\t出货单\t状态\t提醒内容\n2026-11-18\tSP-DAEPEG\t已处理\tSP-DAEPEG 计划于 2026-11-25 出运",
+    "viewport": [
+      1500,
+      801
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-DMhu1ECC.js"
+    ]
+  },
+  {
+    "id": "settlement-profit-expanded",
+    "url": "http://localhost:8080/finance/settlement",
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n财务经营\n财务摘要\n经营总览\n收款管理\n付款管理\n付费管理\n核销退税\n杂费管理\n结算核算\n报销管理\n口岸数据\n财务报表\n老板看板\n系统设置\n采购单据\n\n业务模块\n\n结算核算\n44\n财务结算列表\n结算搜索\n出运单号\n查询\n新增结算\n锁定结算 1 单\nUSD 205.00\n毛利 USD 188.00\n结算单\t出运单\t客户\t结算日\t收入\t成本\t退税\t杂费\t手工成本\t毛利\t毛利率\t状态\nFS-PT3G9T\tSP-DAEPEG\tQA261112 测试客户\t2026-11-12\tUSD 205.00\tUSD 0.00\tUSD 10.00\tUSD 5.00\tUSD 2.00\tUSD 188.00\t91.7%\t已锁定\n共 1 条\n1\n50 条/页\n利润核算表\n核算搜索\n出运单号\n查询\n核算单票 1 单\nUSD 188.00\n按结算锁定口径展开成本明细\n\t结算单\t出运单\t客户\t收入\t总成本\t退税\t毛利\t毛利率\n\tFS-PT3G9T\tSP-DAEPEG\tQA261112 测试客户\tUSD 205.00\tUSD 27.00\tUSD 10.00\tUSD 188.00\t91.7%\n\n类型\t方向\t来源\t日期\t金额\t原因\n销售收入\t收入\tSP-DAEPEG\t2026-11-12\tUSD 205.00\t结算销售收入快照\n退税收入\t收入\tSP-DAEPEG\t2026-11-12\tUSD 10.00\t结算退税收入汇总\n杂费分摊\t成本\tSP-DAEPEG\t2026-11-12\tUSD 5.00\t结算杂费分摊汇总\n合作伙伴费\t成本\tSP-DAEPEG\t2026-11-12\tUSD 20.00\t结算合作伙伴费用汇总\n采购成本\t成本\tSP-DAEPEG\t2026-11-12\tUSD 0.00\t结算采购成本快照\n其他成本\t成本\t-\t2026-11-12\tUSD 2.00\tQA261112 手工成本测试\n共 1 条\n1\n50 条/页",
+    "viewport": [
+      1500,
+      801
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-DMhu1ECC.js"
+    ]
+  }
+]

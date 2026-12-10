@@ -1,0 +1,5921 @@
+[
+  {
+    "id": "assignees-error-final-1440",
+    "url": "http://localhost:8080/",
+    "viewport": [
+      1440,
+      900
+    ],
+    "scroll": [
+      0,
+      0
+    ],
+    "documentHeight": 1109,
+    "rootOverflow": false,
+    "bodyText": "新增待办\n截止时间（可选）\n系统管理员\n人员列表加载失败，请重试。当前草稿会保留。\n重试\n取消\n新增待办",
+    "bundle": [
+      "http://localhost:8080/assets/index-CZeJiUSp.js"
+    ],
+    "dialogs": [
+      {
+        "name": "_r_f_",
+        "rect": {
+          "x": 330,
+          "y": 159.8515625,
+          "width": 780,
+          "height": 580.296875,
+          "top": 159.8515625,
+          "right": 1110,
+          "bottom": 740.1484375,
+          "left": 330
+        },
+        "scrolls": []
+      }
+    ],
+    "fields": [
+      {
+        "label": "标题",
+        "value": "UIQA-CONTINUE-保留草稿-1440",
+        "type": "text",
+        "checked": false,
+        "rect": {
+          "x": 355,
+          "y": 218.8515625,
+          "width": 730,
+          "height": 62,
+          "top": 218.8515625,
+          "right": 1085,
+          "bottom": 280.8515625,
+          "left": 355
+        }
+      },
+      {
+        "label": "内容",
+        "value": "",
+        "type": "textarea",
+        "rect": {
+          "x": 355,
+          "y": 280.8515625,
+          "width": 730,
+          "height": 260,
+          "top": 280.8515625,
+          "right": 1085,
+          "bottom": 540.8515625,
+          "left": 355
+        }
+      },
+      {
+        "label": "截止时间",
+        "value": "",
+        "type": "datetime-local",
+        "checked": false,
+        "rect": {
+          "x": 355,
+          "y": 564.7265625,
+          "width": 730,
+          "height": 38.421875,
+          "top": 564.7265625,
+          "right": 1085,
+          "bottom": 603.1484375,
+          "left": 355
+        }
+      }
+    ],
+    "controls": [
+      {
+        "text": "Close",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 1066,
+          "y": 171.8515625,
+          "width": 32,
+          "height": 32,
+          "top": 171.8515625,
+          "right": 1098,
+          "bottom": 203.8515625,
+          "left": 1066
+        },
+        "color": "rgba(0, 0, 0, 0.45)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgba(0, 0, 0, 0.45) none 0px"
+      },
+      {
+        "text": "标题",
+        "tag": "INPUT",
+        "type": "text",
+        "disabled": false,
+        "rect": {
+          "x": 355,
+          "y": 218.8515625,
+          "width": 730,
+          "height": 62,
+          "top": 218.8515625,
+          "right": 1085,
+          "bottom": 280.8515625,
+          "left": 355
+        },
+        "color": "rgb(29, 37, 33)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(29, 37, 33) none 3px"
+      },
+      {
+        "text": "内容",
+        "tag": "TEXTAREA",
+        "type": "textarea",
+        "disabled": false,
+        "rect": {
+          "x": 355,
+          "y": 280.8515625,
+          "width": 730,
+          "height": 260,
+          "top": 280.8515625,
+          "right": 1085,
+          "bottom": 540.8515625,
+          "left": 355
+        },
+        "color": "rgb(63, 59, 52)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(63, 59, 52) none 3px"
+      },
+      {
+        "text": "截止时间",
+        "tag": "INPUT",
+        "type": "datetime-local",
+        "disabled": false,
+        "rect": {
+          "x": 355,
+          "y": 564.7265625,
+          "width": 730,
+          "height": 38.421875,
+          "top": 564.7265625,
+          "right": 1085,
+          "bottom": 603.1484375,
+          "left": 355
+        },
+        "color": "rgb(32, 36, 44)",
+        "background": "rgba(255, 254, 251, 0.82)",
+        "opacity": "1",
+        "outline": "rgb(32, 36, 44) none 3px"
+      },
+      {
+        "text": "指派人",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 1033,
+          "y": 614.6484375,
+          "width": 38,
+          "height": 38,
+          "top": 614.6484375,
+          "right": 1071,
+          "bottom": 652.6484375,
+          "left": 1033
+        },
+        "color": "rgb(127, 102, 33)",
+        "background": "rgba(140, 143, 156, 0.14)",
+        "opacity": "1",
+        "outline": "rgb(127, 102, 33) none 3px"
+      },
+      {
+        "text": "重试",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 733,
+          "y": 551.1484375,
+          "width": 316,
+          "height": 36,
+          "top": 551.1484375,
+          "right": 1049,
+          "bottom": 587.1484375,
+          "left": 733
+        },
+        "color": "rgb(95, 104, 117)",
+        "background": "rgba(255, 255, 255, 0.84)",
+        "opacity": "1",
+        "outline": "rgb(95, 104, 117) none 3px"
+      },
+      {
+        "text": "取消",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 918.3125,
+          "y": 684.1484375,
+          "width": 62.5625,
+          "height": 36,
+          "top": 684.1484375,
+          "right": 980.875,
+          "bottom": 720.1484375,
+          "left": 918.3125
+        },
+        "color": "rgb(95, 104, 117)",
+        "background": "rgba(255, 255, 255, 0.84)",
+        "opacity": "1",
+        "outline": "rgb(95, 104, 117) none 3px"
+      },
+      {
+        "text": "新增待办",
+        "tag": "BUTTON",
+        "type": "submit",
+        "disabled": false,
+        "rect": {
+          "x": 988.875,
+          "y": 684.1484375,
+          "width": 97.125,
+          "height": 36,
+          "top": 684.1484375,
+          "right": 1086,
+          "bottom": 720.1484375,
+          "left": 988.875
+        },
+        "color": "rgb(255, 255, 255)",
+        "background": "rgb(49, 91, 214)",
+        "opacity": "1",
+        "outline": "rgb(255, 255, 255) none 3px"
+      }
+    ],
+    "active": {
+      "tag": "BUTTON",
+      "name": "指派人",
+      "outline": "rgb(127, 102, 33) none 3px"
+    },
+    "rows": [],
+    "cards": []
+  },
+  {
+    "id": "assignees-retry-final-1440",
+    "url": "http://localhost:8080/",
+    "viewport": [
+      1440,
+      900
+    ],
+    "scroll": [
+      0,
+      0
+    ],
+    "documentHeight": 1109,
+    "rootOverflow": false,
+    "bodyText": "新增待办\n截止时间（可选）\n系统管理员\n系统管理员\nadmin · 管理部\n演示业务主管\ndemo · 业务部\n演示采购专员\npurchase · 采购部\n演示财务\nfinance · 财务部\n演示财务主管\nfinance_manager · 财务部\n演示仓库专员\nwarehouse · 仓储部\n演示 QC 专员\nqc · 品质部\n取消\n新增待办",
+    "bundle": [
+      "http://localhost:8080/assets/index-CZeJiUSp.js"
+    ],
+    "dialogs": [
+      {
+        "name": "_r_f_",
+        "rect": {
+          "x": 330,
+          "y": 159.8515625,
+          "width": 780,
+          "height": 580.296875,
+          "top": 159.8515625,
+          "right": 1110,
+          "bottom": 740.1484375,
+          "left": 330
+        },
+        "scrolls": [
+          {
+            "class": "todo-assignee-menu",
+            "top": 0,
+            "height": 258,
+            "total": 430
+          }
+        ]
+      }
+    ],
+    "fields": [
+      {
+        "label": "标题",
+        "value": "UIQA-CONTINUE-保留草稿-1440",
+        "type": "text",
+        "checked": false,
+        "rect": {
+          "x": 355,
+          "y": 218.8515625,
+          "width": 730,
+          "height": 62,
+          "top": 218.8515625,
+          "right": 1085,
+          "bottom": 280.8515625,
+          "left": 355
+        }
+      },
+      {
+        "label": "内容",
+        "value": "",
+        "type": "textarea",
+        "rect": {
+          "x": 355,
+          "y": 280.8515625,
+          "width": 730,
+          "height": 260,
+          "top": 280.8515625,
+          "right": 1085,
+          "bottom": 540.8515625,
+          "left": 355
+        }
+      },
+      {
+        "label": "截止时间",
+        "value": "",
+        "type": "datetime-local",
+        "checked": false,
+        "rect": {
+          "x": 355,
+          "y": 564.7265625,
+          "width": 730,
+          "height": 38.421875,
+          "top": 564.7265625,
+          "right": 1085,
+          "bottom": 603.1484375,
+          "left": 355
+        }
+      }
+    ],
+    "controls": [
+      {
+        "text": "Close",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 1066,
+          "y": 171.8515625,
+          "width": 32,
+          "height": 32,
+          "top": 171.8515625,
+          "right": 1098,
+          "bottom": 203.8515625,
+          "left": 1066
+        },
+        "color": "rgba(0, 0, 0, 0.45)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgba(0, 0, 0, 0.45) none 0px"
+      },
+      {
+        "text": "标题",
+        "tag": "INPUT",
+        "type": "text",
+        "disabled": false,
+        "rect": {
+          "x": 355,
+          "y": 218.8515625,
+          "width": 730,
+          "height": 62,
+          "top": 218.8515625,
+          "right": 1085,
+          "bottom": 280.8515625,
+          "left": 355
+        },
+        "color": "rgb(29, 37, 33)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(29, 37, 33) none 3px"
+      },
+      {
+        "text": "内容",
+        "tag": "TEXTAREA",
+        "type": "textarea",
+        "disabled": false,
+        "rect": {
+          "x": 355,
+          "y": 280.8515625,
+          "width": 730,
+          "height": 260,
+          "top": 280.8515625,
+          "right": 1085,
+          "bottom": 540.8515625,
+          "left": 355
+        },
+        "color": "rgb(63, 59, 52)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(63, 59, 52) none 3px"
+      },
+      {
+        "text": "截止时间",
+        "tag": "INPUT",
+        "type": "datetime-local",
+        "disabled": false,
+        "rect": {
+          "x": 355,
+          "y": 564.7265625,
+          "width": 730,
+          "height": 38.421875,
+          "top": 564.7265625,
+          "right": 1085,
+          "bottom": 603.1484375,
+          "left": 355
+        },
+        "color": "rgb(32, 36, 44)",
+        "background": "rgba(255, 254, 251, 0.82)",
+        "opacity": "1",
+        "outline": "rgb(32, 36, 44) none 3px"
+      },
+      {
+        "text": "指派人",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 1033,
+          "y": 614.6484375,
+          "width": 38,
+          "height": 38,
+          "top": 614.6484375,
+          "right": 1071,
+          "bottom": 652.6484375,
+          "left": 1033
+        },
+        "color": "rgb(127, 102, 33)",
+        "background": "rgba(140, 143, 156, 0.14)",
+        "opacity": "1",
+        "outline": "rgb(127, 102, 33) none 3px"
+      },
+      {
+        "text": "系统管理员\nadmin · 管理部",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 720,
+          "y": 346.1484375,
+          "width": 342,
+          "height": 54,
+          "top": 346.1484375,
+          "right": 1062,
+          "bottom": 400.1484375,
+          "left": 720
+        },
+        "color": "rgb(29, 33, 41)",
+        "background": "rgba(250, 246, 236, 0.86)",
+        "opacity": "1",
+        "outline": "rgb(29, 33, 41) none 3px"
+      },
+      {
+        "text": "演示业务主管\ndemo · 业务部",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 720,
+          "y": 406.1484375,
+          "width": 342,
+          "height": 54,
+          "top": 406.1484375,
+          "right": 1062,
+          "bottom": 460.1484375,
+          "left": 720
+        },
+        "color": "rgb(29, 33, 41)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(29, 33, 41) none 3px"
+      },
+      {
+        "text": "演示采购专员\npurchase · 采购部",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 720,
+          "y": 466.1484375,
+          "width": 342,
+          "height": 54,
+          "top": 466.1484375,
+          "right": 1062,
+          "bottom": 520.1484375,
+          "left": 720
+        },
+        "color": "rgb(29, 33, 41)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(29, 33, 41) none 3px"
+      },
+      {
+        "text": "演示财务\nfinance · 财务部",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 720,
+          "y": 526.1484375,
+          "width": 342,
+          "height": 54,
+          "top": 526.1484375,
+          "right": 1062,
+          "bottom": 580.1484375,
+          "left": 720
+        },
+        "color": "rgb(29, 33, 41)",
+        "background": "rgba(250, 246, 236, 0.86)",
+        "opacity": "1",
+        "outline": "rgb(29, 33, 41) none 3px"
+      },
+      {
+        "text": "演示财务主管\nfinance_manager · 财务部",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 720,
+          "y": 586.1484375,
+          "width": 342,
+          "height": 54,
+          "top": 586.1484375,
+          "right": 1062,
+          "bottom": 640.1484375,
+          "left": 720
+        },
+        "color": "rgb(29, 33, 41)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(29, 33, 41) none 3px"
+      },
+      {
+        "text": "演示仓库专员\nwarehouse · 仓储部",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 720,
+          "y": 646.1484375,
+          "width": 342,
+          "height": 54,
+          "top": 646.1484375,
+          "right": 1062,
+          "bottom": 700.1484375,
+          "left": 720
+        },
+        "color": "rgb(29, 33, 41)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(29, 33, 41) none 3px"
+      },
+      {
+        "text": "演示 QC 专员\nqc · 品质部",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 720,
+          "y": 706.1484375,
+          "width": 342,
+          "height": 54,
+          "top": 706.1484375,
+          "right": 1062,
+          "bottom": 760.1484375,
+          "left": 720
+        },
+        "color": "rgb(29, 33, 41)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(29, 33, 41) none 3px"
+      },
+      {
+        "text": "取消",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 918.3125,
+          "y": 684.1484375,
+          "width": 62.5625,
+          "height": 36,
+          "top": 684.1484375,
+          "right": 980.875,
+          "bottom": 720.1484375,
+          "left": 918.3125
+        },
+        "color": "rgb(95, 104, 117)",
+        "background": "rgba(255, 255, 255, 0.84)",
+        "opacity": "1",
+        "outline": "rgb(95, 104, 117) none 3px"
+      },
+      {
+        "text": "新增待办",
+        "tag": "BUTTON",
+        "type": "submit",
+        "disabled": false,
+        "rect": {
+          "x": 988.875,
+          "y": 684.1484375,
+          "width": 97.125,
+          "height": 36,
+          "top": 684.1484375,
+          "right": 1086,
+          "bottom": 720.1484375,
+          "left": 988.875
+        },
+        "color": "rgb(255, 255, 255)",
+        "background": "rgb(49, 91, 214)",
+        "opacity": "1",
+        "outline": "rgb(255, 255, 255) none 3px"
+      }
+    ],
+    "active": {
+      "tag": "BODY",
+      "name": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n工作台\n44\n待办\n4\n今",
+      "outline": "rgb(32, 36, 44) none 3px"
+    },
+    "rows": [],
+    "cards": []
+  },
+  {
+    "id": "assignees-selected-final-1440",
+    "url": "http://localhost:8080/",
+    "viewport": [
+      1440,
+      900
+    ],
+    "scroll": [
+      0,
+      0
+    ],
+    "documentHeight": 1109,
+    "rootOverflow": false,
+    "bodyText": "新增待办\n截止时间（可选）\n系统管理员\n演示采购专员\n系统管理员\nadmin · 管理部\n演示业务主管\ndemo · 业务部\n演示采购专员\npurchase · 采购部\n演示财务\nfinance · 财务部\n演示财务主管\nfinance_manager · 财务部\n演示仓库专员\nwarehouse · 仓储部\n演示 QC 专员\nqc · 品质部\n取消\n新增待办",
+    "bundle": [
+      "http://localhost:8080/assets/index-CZeJiUSp.js"
+    ],
+    "dialogs": [
+      {
+        "name": "_r_f_",
+        "rect": {
+          "x": 330,
+          "y": 159.8515625,
+          "width": 780,
+          "height": 580.296875,
+          "top": 159.8515625,
+          "right": 1110,
+          "bottom": 740.1484375,
+          "left": 330
+        },
+        "scrolls": [
+          {
+            "class": "todo-assignee-menu",
+            "top": 0,
+            "height": 258,
+            "total": 430
+          }
+        ]
+      }
+    ],
+    "fields": [
+      {
+        "label": "标题",
+        "value": "UIQA-CONTINUE-保留草稿-1440",
+        "type": "text",
+        "checked": false,
+        "rect": {
+          "x": 355,
+          "y": 218.8515625,
+          "width": 730,
+          "height": 62,
+          "top": 218.8515625,
+          "right": 1085,
+          "bottom": 280.8515625,
+          "left": 355
+        }
+      },
+      {
+        "label": "内容",
+        "value": "",
+        "type": "textarea",
+        "rect": {
+          "x": 355,
+          "y": 280.8515625,
+          "width": 730,
+          "height": 260,
+          "top": 280.8515625,
+          "right": 1085,
+          "bottom": 540.8515625,
+          "left": 355
+        }
+      },
+      {
+        "label": "截止时间",
+        "value": "",
+        "type": "datetime-local",
+        "checked": false,
+        "rect": {
+          "x": 355,
+          "y": 564.7265625,
+          "width": 730,
+          "height": 38.421875,
+          "top": 564.7265625,
+          "right": 1085,
+          "bottom": 603.1484375,
+          "left": 355
+        }
+      }
+    ],
+    "controls": [
+      {
+        "text": "Close",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 1066,
+          "y": 171.8515625,
+          "width": 32,
+          "height": 32,
+          "top": 171.8515625,
+          "right": 1098,
+          "bottom": 203.8515625,
+          "left": 1066
+        },
+        "color": "rgba(0, 0, 0, 0.45)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgba(0, 0, 0, 0.45) none 0px"
+      },
+      {
+        "text": "标题",
+        "tag": "INPUT",
+        "type": "text",
+        "disabled": false,
+        "rect": {
+          "x": 355,
+          "y": 218.8515625,
+          "width": 730,
+          "height": 62,
+          "top": 218.8515625,
+          "right": 1085,
+          "bottom": 280.8515625,
+          "left": 355
+        },
+        "color": "rgb(29, 37, 33)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(29, 37, 33) none 3px"
+      },
+      {
+        "text": "内容",
+        "tag": "TEXTAREA",
+        "type": "textarea",
+        "disabled": false,
+        "rect": {
+          "x": 355,
+          "y": 280.8515625,
+          "width": 730,
+          "height": 260,
+          "top": 280.8515625,
+          "right": 1085,
+          "bottom": 540.8515625,
+          "left": 355
+        },
+        "color": "rgb(63, 59, 52)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(63, 59, 52) none 3px"
+      },
+      {
+        "text": "截止时间",
+        "tag": "INPUT",
+        "type": "datetime-local",
+        "disabled": false,
+        "rect": {
+          "x": 355,
+          "y": 564.7265625,
+          "width": 730,
+          "height": 38.421875,
+          "top": 564.7265625,
+          "right": 1085,
+          "bottom": 603.1484375,
+          "left": 355
+        },
+        "color": "rgb(32, 36, 44)",
+        "background": "rgba(255, 254, 251, 0.82)",
+        "opacity": "1",
+        "outline": "rgb(32, 36, 44) none 3px"
+      },
+      {
+        "text": "指派人",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 1033,
+          "y": 614.6484375,
+          "width": 38,
+          "height": 38,
+          "top": 614.6484375,
+          "right": 1071,
+          "bottom": 652.6484375,
+          "left": 1033
+        },
+        "color": "rgb(127, 102, 33)",
+        "background": "rgba(140, 143, 156, 0.14)",
+        "opacity": "1",
+        "outline": "rgb(127, 102, 33) none 3px"
+      },
+      {
+        "text": "系统管理员\nadmin · 管理部",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 720,
+          "y": 346.1484375,
+          "width": 342,
+          "height": 54,
+          "top": 346.1484375,
+          "right": 1062,
+          "bottom": 400.1484375,
+          "left": 720
+        },
+        "color": "rgb(29, 33, 41)",
+        "background": "rgba(250, 246, 236, 0.86)",
+        "opacity": "1",
+        "outline": "rgb(29, 33, 41) none 3px"
+      },
+      {
+        "text": "演示业务主管\ndemo · 业务部",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 720,
+          "y": 406.1484375,
+          "width": 342,
+          "height": 54,
+          "top": 406.1484375,
+          "right": 1062,
+          "bottom": 460.1484375,
+          "left": 720
+        },
+        "color": "rgb(29, 33, 41)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(29, 33, 41) none 3px"
+      },
+      {
+        "text": "演示采购专员\npurchase · 采购部",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 720,
+          "y": 466.1484375,
+          "width": 342,
+          "height": 54,
+          "top": 466.1484375,
+          "right": 1062,
+          "bottom": 520.1484375,
+          "left": 720
+        },
+        "color": "rgb(29, 33, 41)",
+        "background": "rgba(250, 246, 236, 0.86)",
+        "opacity": "1",
+        "outline": "rgb(29, 33, 41) none 3px"
+      },
+      {
+        "text": "演示财务\nfinance · 财务部",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 720,
+          "y": 526.1484375,
+          "width": 342,
+          "height": 54,
+          "top": 526.1484375,
+          "right": 1062,
+          "bottom": 580.1484375,
+          "left": 720
+        },
+        "color": "rgb(29, 33, 41)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(29, 33, 41) none 3px"
+      },
+      {
+        "text": "演示财务主管\nfinance_manager · 财务部",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 720,
+          "y": 586.1484375,
+          "width": 342,
+          "height": 54,
+          "top": 586.1484375,
+          "right": 1062,
+          "bottom": 640.1484375,
+          "left": 720
+        },
+        "color": "rgb(29, 33, 41)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(29, 33, 41) none 3px"
+      },
+      {
+        "text": "演示仓库专员\nwarehouse · 仓储部",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 720,
+          "y": 646.1484375,
+          "width": 342,
+          "height": 54,
+          "top": 646.1484375,
+          "right": 1062,
+          "bottom": 700.1484375,
+          "left": 720
+        },
+        "color": "rgb(29, 33, 41)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(29, 33, 41) none 3px"
+      },
+      {
+        "text": "演示 QC 专员\nqc · 品质部",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 720,
+          "y": 706.1484375,
+          "width": 342,
+          "height": 54,
+          "top": 706.1484375,
+          "right": 1062,
+          "bottom": 760.1484375,
+          "left": 720
+        },
+        "color": "rgb(29, 33, 41)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(29, 33, 41) none 3px"
+      },
+      {
+        "text": "取消",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 918.3125,
+          "y": 684.1484375,
+          "width": 62.5625,
+          "height": 36,
+          "top": 684.1484375,
+          "right": 980.875,
+          "bottom": 720.1484375,
+          "left": 918.3125
+        },
+        "color": "rgb(95, 104, 117)",
+        "background": "rgba(255, 255, 255, 0.84)",
+        "opacity": "1",
+        "outline": "rgb(95, 104, 117) none 3px"
+      },
+      {
+        "text": "新增待办",
+        "tag": "BUTTON",
+        "type": "submit",
+        "disabled": false,
+        "rect": {
+          "x": 988.875,
+          "y": 684.1484375,
+          "width": 97.125,
+          "height": 36,
+          "top": 684.1484375,
+          "right": 1086,
+          "bottom": 720.1484375,
+          "left": 988.875
+        },
+        "color": "rgb(255, 255, 255)",
+        "background": "rgb(49, 91, 214)",
+        "opacity": "1",
+        "outline": "rgb(255, 255, 255) none 3px"
+      }
+    ],
+    "active": {
+      "tag": "BUTTON",
+      "name": "演示采购专员\npurchase · 采购部",
+      "outline": "rgb(29, 33, 41) none 3px"
+    },
+    "rows": [],
+    "cards": []
+  },
+  {
+    "id": "assignees-cleared-final-1440",
+    "url": "http://localhost:8080/",
+    "viewport": [
+      1440,
+      900
+    ],
+    "scroll": [
+      0,
+      0
+    ],
+    "documentHeight": 1109,
+    "rootOverflow": false,
+    "bodyText": "新增待办\n截止时间（可选）\n系统管理员\n系统管理员\nadmin · 管理部\n演示业务主管\ndemo · 业务部\n演示采购专员\npurchase · 采购部\n演示财务\nfinance · 财务部\n演示财务主管\nfinance_manager · 财务部\n演示仓库专员\nwarehouse · 仓储部\n演示 QC 专员\nqc · 品质部\n取消\n新增待办",
+    "bundle": [
+      "http://localhost:8080/assets/index-CZeJiUSp.js"
+    ],
+    "dialogs": [
+      {
+        "name": "_r_f_",
+        "rect": {
+          "x": 330,
+          "y": 159.8515625,
+          "width": 780,
+          "height": 580.296875,
+          "top": 159.8515625,
+          "right": 1110,
+          "bottom": 740.1484375,
+          "left": 330
+        },
+        "scrolls": [
+          {
+            "class": "todo-assignee-menu",
+            "top": 0,
+            "height": 258,
+            "total": 430
+          }
+        ]
+      }
+    ],
+    "fields": [
+      {
+        "label": "标题",
+        "value": "UIQA-CONTINUE-保留草稿-1440",
+        "type": "text",
+        "checked": false,
+        "rect": {
+          "x": 355,
+          "y": 218.8515625,
+          "width": 730,
+          "height": 62,
+          "top": 218.8515625,
+          "right": 1085,
+          "bottom": 280.8515625,
+          "left": 355
+        }
+      },
+      {
+        "label": "内容",
+        "value": "",
+        "type": "textarea",
+        "rect": {
+          "x": 355,
+          "y": 280.8515625,
+          "width": 730,
+          "height": 260,
+          "top": 280.8515625,
+          "right": 1085,
+          "bottom": 540.8515625,
+          "left": 355
+        }
+      },
+      {
+        "label": "截止时间",
+        "value": "",
+        "type": "datetime-local",
+        "checked": false,
+        "rect": {
+          "x": 355,
+          "y": 564.7265625,
+          "width": 730,
+          "height": 38.421875,
+          "top": 564.7265625,
+          "right": 1085,
+          "bottom": 603.1484375,
+          "left": 355
+        }
+      }
+    ],
+    "controls": [
+      {
+        "text": "Close",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 1066,
+          "y": 171.8515625,
+          "width": 32,
+          "height": 32,
+          "top": 171.8515625,
+          "right": 1098,
+          "bottom": 203.8515625,
+          "left": 1066
+        },
+        "color": "rgba(0, 0, 0, 0.45)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgba(0, 0, 0, 0.45) none 0px"
+      },
+      {
+        "text": "标题",
+        "tag": "INPUT",
+        "type": "text",
+        "disabled": false,
+        "rect": {
+          "x": 355,
+          "y": 218.8515625,
+          "width": 730,
+          "height": 62,
+          "top": 218.8515625,
+          "right": 1085,
+          "bottom": 280.8515625,
+          "left": 355
+        },
+        "color": "rgb(29, 37, 33)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(29, 37, 33) none 3px"
+      },
+      {
+        "text": "内容",
+        "tag": "TEXTAREA",
+        "type": "textarea",
+        "disabled": false,
+        "rect": {
+          "x": 355,
+          "y": 280.8515625,
+          "width": 730,
+          "height": 260,
+          "top": 280.8515625,
+          "right": 1085,
+          "bottom": 540.8515625,
+          "left": 355
+        },
+        "color": "rgb(63, 59, 52)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(63, 59, 52) none 3px"
+      },
+      {
+        "text": "截止时间",
+        "tag": "INPUT",
+        "type": "datetime-local",
+        "disabled": false,
+        "rect": {
+          "x": 355,
+          "y": 564.7265625,
+          "width": 730,
+          "height": 38.421875,
+          "top": 564.7265625,
+          "right": 1085,
+          "bottom": 603.1484375,
+          "left": 355
+        },
+        "color": "rgb(32, 36, 44)",
+        "background": "rgba(255, 254, 251, 0.82)",
+        "opacity": "1",
+        "outline": "rgb(32, 36, 44) none 3px"
+      },
+      {
+        "text": "指派人",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 1033,
+          "y": 614.6484375,
+          "width": 38,
+          "height": 38,
+          "top": 614.6484375,
+          "right": 1071,
+          "bottom": 652.6484375,
+          "left": 1033
+        },
+        "color": "rgb(127, 102, 33)",
+        "background": "rgba(140, 143, 156, 0.14)",
+        "opacity": "1",
+        "outline": "rgb(127, 102, 33) none 3px"
+      },
+      {
+        "text": "系统管理员\nadmin · 管理部",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 720,
+          "y": 346.1484375,
+          "width": 342,
+          "height": 54,
+          "top": 346.1484375,
+          "right": 1062,
+          "bottom": 400.1484375,
+          "left": 720
+        },
+        "color": "rgb(29, 33, 41)",
+        "background": "rgba(250, 246, 236, 0.86)",
+        "opacity": "1",
+        "outline": "rgb(29, 33, 41) none 3px"
+      },
+      {
+        "text": "演示业务主管\ndemo · 业务部",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 720,
+          "y": 406.1484375,
+          "width": 342,
+          "height": 54,
+          "top": 406.1484375,
+          "right": 1062,
+          "bottom": 460.1484375,
+          "left": 720
+        },
+        "color": "rgb(29, 33, 41)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(29, 33, 41) none 3px"
+      },
+      {
+        "text": "演示采购专员\npurchase · 采购部",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 720,
+          "y": 466.1484375,
+          "width": 342,
+          "height": 54,
+          "top": 466.1484375,
+          "right": 1062,
+          "bottom": 520.1484375,
+          "left": 720
+        },
+        "color": "rgb(29, 33, 41)",
+        "background": "rgba(250, 246, 236, 0.86)",
+        "opacity": "1",
+        "outline": "rgb(29, 33, 41) none 3px"
+      },
+      {
+        "text": "演示财务\nfinance · 财务部",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 720,
+          "y": 526.1484375,
+          "width": 342,
+          "height": 54,
+          "top": 526.1484375,
+          "right": 1062,
+          "bottom": 580.1484375,
+          "left": 720
+        },
+        "color": "rgb(29, 33, 41)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(29, 33, 41) none 3px"
+      },
+      {
+        "text": "演示财务主管\nfinance_manager · 财务部",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 720,
+          "y": 586.1484375,
+          "width": 342,
+          "height": 54,
+          "top": 586.1484375,
+          "right": 1062,
+          "bottom": 640.1484375,
+          "left": 720
+        },
+        "color": "rgb(29, 33, 41)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(29, 33, 41) none 3px"
+      },
+      {
+        "text": "演示仓库专员\nwarehouse · 仓储部",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 720,
+          "y": 646.1484375,
+          "width": 342,
+          "height": 54,
+          "top": 646.1484375,
+          "right": 1062,
+          "bottom": 700.1484375,
+          "left": 720
+        },
+        "color": "rgb(29, 33, 41)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(29, 33, 41) none 3px"
+      },
+      {
+        "text": "演示 QC 专员\nqc · 品质部",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 720,
+          "y": 706.1484375,
+          "width": 342,
+          "height": 54,
+          "top": 706.1484375,
+          "right": 1062,
+          "bottom": 760.1484375,
+          "left": 720
+        },
+        "color": "rgb(29, 33, 41)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(29, 33, 41) none 3px"
+      },
+      {
+        "text": "取消",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 918.3125,
+          "y": 684.1484375,
+          "width": 62.5625,
+          "height": 36,
+          "top": 684.1484375,
+          "right": 980.875,
+          "bottom": 720.1484375,
+          "left": 918.3125
+        },
+        "color": "rgb(95, 104, 117)",
+        "background": "rgba(255, 255, 255, 0.84)",
+        "opacity": "1",
+        "outline": "rgb(95, 104, 117) none 3px"
+      },
+      {
+        "text": "新增待办",
+        "tag": "BUTTON",
+        "type": "submit",
+        "disabled": false,
+        "rect": {
+          "x": 988.875,
+          "y": 684.1484375,
+          "width": 97.125,
+          "height": 36,
+          "top": 684.1484375,
+          "right": 1086,
+          "bottom": 720.1484375,
+          "left": 988.875
+        },
+        "color": "rgb(255, 255, 255)",
+        "background": "rgb(49, 91, 214)",
+        "opacity": "1",
+        "outline": "rgb(255, 255, 255) none 3px"
+      }
+    ],
+    "active": {
+      "tag": "BUTTON",
+      "name": "演示采购专员\npurchase · 采购部",
+      "outline": "rgb(29, 33, 41) none 3px"
+    },
+    "rows": [],
+    "cards": []
+  },
+  {
+    "id": "reassign-error-final-1440",
+    "url": "http://localhost:8080/workspace/todos",
+    "viewport": [
+      1440,
+      900
+    ],
+    "scroll": [
+      0,
+      0
+    ],
+    "documentHeight": 900,
+    "rootOverflow": false,
+    "bodyText": "改派\n人员列表加载失败，请重试。当前草稿会保留。\n重试\n新负责人\n取消\n改派",
+    "bundle": [
+      "http://localhost:8080/assets/index-CZeJiUSp.js"
+    ],
+    "dialogs": [
+      {
+        "name": "_r_v_",
+        "rect": {
+          "x": 480,
+          "y": 321.8515625,
+          "width": 480,
+          "height": 256.296875,
+          "top": 321.8515625,
+          "right": 960,
+          "bottom": 578.1484375,
+          "left": 480
+        },
+        "scrolls": []
+      }
+    ],
+    "fields": [
+      {
+        "label": "新负责人",
+        "value": "",
+        "type": "search",
+        "checked": false,
+        "rect": {
+          "x": 515,
+          "y": 477.1484375,
+          "width": 260,
+          "height": 26,
+          "top": 477.1484375,
+          "right": 775,
+          "bottom": 503.1484375,
+          "left": 515
+        }
+      }
+    ],
+    "controls": [
+      {
+        "text": "Close",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 916,
+          "y": 333.8515625,
+          "width": 32,
+          "height": 32,
+          "top": 333.8515625,
+          "right": 948,
+          "bottom": 365.8515625,
+          "left": 916
+        },
+        "color": "rgba(0, 0, 0, 0.45)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgba(0, 0, 0, 0.45) none 0px"
+      },
+      {
+        "text": "重试",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 517,
+          "y": 401.2734375,
+          "width": 406,
+          "height": 36,
+          "top": 401.2734375,
+          "right": 923,
+          "bottom": 437.2734375,
+          "left": 517
+        },
+        "color": "rgb(95, 104, 117)",
+        "background": "rgba(255, 255, 255, 0.84)",
+        "opacity": "1",
+        "outline": "rgb(95, 104, 117) none 3px"
+      },
+      {
+        "text": "新负责人",
+        "tag": "INPUT",
+        "type": "search",
+        "disabled": true,
+        "rect": {
+          "x": 515,
+          "y": 477.1484375,
+          "width": 260,
+          "height": 26,
+          "top": 477.1484375,
+          "right": 775,
+          "bottom": 503.1484375,
+          "left": 515
+        },
+        "color": "rgba(0, 0, 0, 0.88)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgba(0, 0, 0, 0.88) none 0px"
+      },
+      {
+        "text": "取消",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 796.875,
+          "y": 522.1484375,
+          "width": 62.5625,
+          "height": 36,
+          "top": 522.1484375,
+          "right": 859.4375,
+          "bottom": 558.1484375,
+          "left": 796.875
+        },
+        "color": "rgb(95, 104, 117)",
+        "background": "rgba(255, 255, 255, 0.84)",
+        "opacity": "1",
+        "outline": "rgb(95, 104, 117) none 3px"
+      },
+      {
+        "text": "改派",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": true,
+        "rect": {
+          "x": 867.4375,
+          "y": 522.1484375,
+          "width": 68.5625,
+          "height": 36,
+          "top": 522.1484375,
+          "right": 936,
+          "bottom": 558.1484375,
+          "left": 867.4375
+        },
+        "color": "rgb(255, 255, 255)",
+        "background": "rgb(49, 91, 214)",
+        "opacity": "0.45",
+        "outline": "rgb(255, 255, 255) none 3px"
+      }
+    ],
+    "active": {
+      "tag": "BUTTON",
+      "name": "Close",
+      "outline": "rgba(0, 0, 0, 0.45) none 0px"
+    },
+    "rows": [],
+    "cards": []
+  },
+  {
+    "id": "reassign-retry-final-1440",
+    "url": "http://localhost:8080/workspace/todos",
+    "viewport": [
+      1440,
+      900
+    ],
+    "scroll": [
+      0,
+      0
+    ],
+    "documentHeight": 900,
+    "rootOverflow": false,
+    "bodyText": "改派\n新负责人\n取消\n改派",
+    "bundle": [
+      "http://localhost:8080/assets/index-CZeJiUSp.js"
+    ],
+    "dialogs": [
+      {
+        "name": "_r_v_",
+        "rect": {
+          "x": 480,
+          "y": 356.0625,
+          "width": 480,
+          "height": 187.875,
+          "top": 356.0625,
+          "right": 960,
+          "bottom": 543.9375,
+          "left": 480
+        },
+        "scrolls": []
+      }
+    ],
+    "fields": [
+      {
+        "label": "新负责人",
+        "value": "",
+        "type": "search",
+        "checked": false,
+        "rect": {
+          "x": 515,
+          "y": 442.9375,
+          "width": 260,
+          "height": 26,
+          "top": 442.9375,
+          "right": 775,
+          "bottom": 468.9375,
+          "left": 515
+        }
+      }
+    ],
+    "controls": [
+      {
+        "text": "Close",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 916,
+          "y": 368.0625,
+          "width": 32,
+          "height": 32,
+          "top": 368.0625,
+          "right": 948,
+          "bottom": 400.0625,
+          "left": 916
+        },
+        "color": "rgba(0, 0, 0, 0.45)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgba(0, 0, 0, 0.45) none 0px"
+      },
+      {
+        "text": "新负责人",
+        "tag": "INPUT",
+        "type": "search",
+        "disabled": false,
+        "rect": {
+          "x": 515,
+          "y": 442.9375,
+          "width": 260,
+          "height": 26,
+          "top": 442.9375,
+          "right": 775,
+          "bottom": 468.9375,
+          "left": 515
+        },
+        "color": "rgba(0, 0, 0, 0.88)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgba(0, 0, 0, 0.88) none 0px"
+      },
+      {
+        "text": "取消",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 796.875,
+          "y": 487.9375,
+          "width": 62.5625,
+          "height": 36,
+          "top": 487.9375,
+          "right": 859.4375,
+          "bottom": 523.9375,
+          "left": 796.875
+        },
+        "color": "rgb(95, 104, 117)",
+        "background": "rgba(255, 255, 255, 0.84)",
+        "opacity": "1",
+        "outline": "rgb(95, 104, 117) none 3px"
+      },
+      {
+        "text": "改派",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": true,
+        "rect": {
+          "x": 867.4375,
+          "y": 487.9375,
+          "width": 68.5625,
+          "height": 36,
+          "top": 487.9375,
+          "right": 936,
+          "bottom": 523.9375,
+          "left": 867.4375
+        },
+        "color": "rgb(255, 255, 255)",
+        "background": "rgb(49, 91, 214)",
+        "opacity": "0.45",
+        "outline": "rgb(255, 255, 255) none 3px"
+      }
+    ],
+    "active": {
+      "tag": "BODY",
+      "name": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n工作台\n44\n全局待办\n全",
+      "outline": "rgb(32, 36, 44) none 3px"
+    },
+    "rows": [],
+    "cards": []
+  },
+  {
+    "id": "reassign-selected-final-1440",
+    "url": "http://localhost:8080/workspace/todos",
+    "viewport": [
+      1440,
+      900
+    ],
+    "scroll": [
+      0,
+      0
+    ],
+    "documentHeight": 900,
+    "rootOverflow": false,
+    "bodyText": "改派\n新负责人\n演示采购专员 · 采购部\n演示采购专员 · 采购部\n取消\n改派",
+    "bundle": [
+      "http://localhost:8080/assets/index-CZeJiUSp.js"
+    ],
+    "dialogs": [
+      {
+        "name": "_r_v_",
+        "rect": {
+          "x": 480,
+          "y": 356.0625,
+          "width": 480,
+          "height": 187.875,
+          "top": 356.0625,
+          "right": 960,
+          "bottom": 543.9375,
+          "left": 480
+        },
+        "scrolls": []
+      }
+    ],
+    "fields": [
+      {
+        "label": "新负责人",
+        "value": "",
+        "type": "search",
+        "checked": false,
+        "rect": {
+          "x": 515,
+          "y": 442.9375,
+          "width": 260,
+          "height": 26,
+          "top": 442.9375,
+          "right": 775,
+          "bottom": 468.9375,
+          "left": 515
+        }
+      }
+    ],
+    "controls": [
+      {
+        "text": "Close",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 916,
+          "y": 368.0625,
+          "width": 32,
+          "height": 32,
+          "top": 368.0625,
+          "right": 948,
+          "bottom": 400.0625,
+          "left": 916
+        },
+        "color": "rgba(0, 0, 0, 0.45)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgba(0, 0, 0, 0.45) none 0px"
+      },
+      {
+        "text": "新负责人",
+        "tag": "INPUT",
+        "type": "search",
+        "disabled": false,
+        "rect": {
+          "x": 515,
+          "y": 442.9375,
+          "width": 260,
+          "height": 26,
+          "top": 442.9375,
+          "right": 775,
+          "bottom": 468.9375,
+          "left": 515
+        },
+        "color": "rgba(0, 0, 0, 0.88)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgba(0, 0, 0, 0.88) none 0px"
+      },
+      {
+        "text": "取消",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 796.875,
+          "y": 487.9375,
+          "width": 62.5625,
+          "height": 36,
+          "top": 487.9375,
+          "right": 859.4375,
+          "bottom": 523.9375,
+          "left": 796.875
+        },
+        "color": "rgb(95, 104, 117)",
+        "background": "rgba(255, 255, 255, 0.84)",
+        "opacity": "1",
+        "outline": "rgb(95, 104, 117) none 3px"
+      },
+      {
+        "text": "改派",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 867.4375,
+          "y": 487.9375,
+          "width": 68.5625,
+          "height": 36,
+          "top": 487.9375,
+          "right": 936,
+          "bottom": 523.9375,
+          "left": 867.4375
+        },
+        "color": "rgb(255, 255, 255)",
+        "background": "rgb(49, 91, 214)",
+        "opacity": "1",
+        "outline": "rgb(255, 255, 255) none 3px"
+      }
+    ],
+    "active": {
+      "tag": "INPUT",
+      "name": "新负责人",
+      "outline": "rgba(0, 0, 0, 0.88) none 0px"
+    },
+    "rows": [],
+    "cards": []
+  },
+  {
+    "id": "reassign-reopen-final-1440",
+    "url": "http://localhost:8080/workspace/todos",
+    "viewport": [
+      1440,
+      900
+    ],
+    "scroll": [
+      0,
+      0
+    ],
+    "documentHeight": 900,
+    "rootOverflow": false,
+    "bodyText": "改派\n新负责人\n取消\n改派",
+    "bundle": [
+      "http://localhost:8080/assets/index-CZeJiUSp.js"
+    ],
+    "dialogs": [
+      {
+        "name": "_r_v_",
+        "rect": {
+          "x": 480,
+          "y": 356.0625,
+          "width": 480,
+          "height": 187.875,
+          "top": 356.0625,
+          "right": 960,
+          "bottom": 543.9375,
+          "left": 480
+        },
+        "scrolls": []
+      }
+    ],
+    "fields": [
+      {
+        "label": "新负责人",
+        "value": "",
+        "type": "search",
+        "checked": false,
+        "rect": {
+          "x": 515,
+          "y": 442.9375,
+          "width": 260,
+          "height": 26,
+          "top": 442.9375,
+          "right": 775,
+          "bottom": 468.9375,
+          "left": 515
+        }
+      }
+    ],
+    "controls": [
+      {
+        "text": "Close",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 916,
+          "y": 368.0625,
+          "width": 32,
+          "height": 32,
+          "top": 368.0625,
+          "right": 948,
+          "bottom": 400.0625,
+          "left": 916
+        },
+        "color": "rgba(0, 0, 0, 0.45)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgba(0, 0, 0, 0.45) none 0px"
+      },
+      {
+        "text": "新负责人",
+        "tag": "INPUT",
+        "type": "search",
+        "disabled": false,
+        "rect": {
+          "x": 515,
+          "y": 442.9375,
+          "width": 260,
+          "height": 26,
+          "top": 442.9375,
+          "right": 775,
+          "bottom": 468.9375,
+          "left": 515
+        },
+        "color": "rgba(0, 0, 0, 0.88)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgba(0, 0, 0, 0.88) none 0px"
+      },
+      {
+        "text": "取消",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 796.875,
+          "y": 487.9375,
+          "width": 62.5625,
+          "height": 36,
+          "top": 487.9375,
+          "right": 859.4375,
+          "bottom": 523.9375,
+          "left": 796.875
+        },
+        "color": "rgb(95, 104, 117)",
+        "background": "rgba(255, 255, 255, 0.84)",
+        "opacity": "1",
+        "outline": "rgb(95, 104, 117) none 3px"
+      },
+      {
+        "text": "改派",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": true,
+        "rect": {
+          "x": 867.4375,
+          "y": 487.9375,
+          "width": 68.5625,
+          "height": 36,
+          "top": 487.9375,
+          "right": 936,
+          "bottom": 523.9375,
+          "left": 867.4375
+        },
+        "color": "rgb(255, 255, 255)",
+        "background": "rgb(49, 91, 214)",
+        "opacity": "0.45",
+        "outline": "rgb(255, 255, 255) none 3px"
+      }
+    ],
+    "active": {
+      "tag": "DIV",
+      "name": "改派\n新负责人\n取消\n改派",
+      "outline": "rgba(0, 0, 0, 0.88) none 3px"
+    },
+    "rows": [],
+    "cards": []
+  },
+  {
+    "id": "assignees-error-final-1280",
+    "url": "http://localhost:8080/",
+    "viewport": [
+      1280,
+      720
+    ],
+    "scroll": [
+      0,
+      0
+    ],
+    "documentHeight": 1109,
+    "rootOverflow": false,
+    "bodyText": "新增待办\n截止时间（可选）\n系统管理员\n人员列表加载失败，请重试。当前草稿会保留。\n重试\n取消\n新增待办",
+    "bundle": [
+      "http://localhost:8080/assets/index-CZeJiUSp.js"
+    ],
+    "dialogs": [
+      {
+        "name": "_r_19_",
+        "rect": {
+          "x": 250,
+          "y": 69.8515625,
+          "width": 780,
+          "height": 580.296875,
+          "top": 69.8515625,
+          "right": 1030,
+          "bottom": 650.1484375,
+          "left": 250
+        },
+        "scrolls": []
+      }
+    ],
+    "fields": [
+      {
+        "label": "标题",
+        "value": "UIQA-CONTINUE-保留草稿-1280",
+        "type": "text",
+        "checked": false,
+        "rect": {
+          "x": 275,
+          "y": 128.8515625,
+          "width": 730,
+          "height": 62,
+          "top": 128.8515625,
+          "right": 1005,
+          "bottom": 190.8515625,
+          "left": 275
+        }
+      },
+      {
+        "label": "内容",
+        "value": "",
+        "type": "textarea",
+        "rect": {
+          "x": 275,
+          "y": 190.8515625,
+          "width": 730,
+          "height": 260,
+          "top": 190.8515625,
+          "right": 1005,
+          "bottom": 450.8515625,
+          "left": 275
+        }
+      },
+      {
+        "label": "截止时间",
+        "value": "",
+        "type": "datetime-local",
+        "checked": false,
+        "rect": {
+          "x": 275,
+          "y": 474.7265625,
+          "width": 730,
+          "height": 38.421875,
+          "top": 474.7265625,
+          "right": 1005,
+          "bottom": 513.1484375,
+          "left": 275
+        }
+      }
+    ],
+    "controls": [
+      {
+        "text": "Close",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 986,
+          "y": 81.8515625,
+          "width": 32,
+          "height": 32,
+          "top": 81.8515625,
+          "right": 1018,
+          "bottom": 113.8515625,
+          "left": 986
+        },
+        "color": "rgba(0, 0, 0, 0.45)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgba(0, 0, 0, 0.45) none 0px"
+      },
+      {
+        "text": "标题",
+        "tag": "INPUT",
+        "type": "text",
+        "disabled": false,
+        "rect": {
+          "x": 275,
+          "y": 128.8515625,
+          "width": 730,
+          "height": 62,
+          "top": 128.8515625,
+          "right": 1005,
+          "bottom": 190.8515625,
+          "left": 275
+        },
+        "color": "rgb(29, 37, 33)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(29, 37, 33) none 3px"
+      },
+      {
+        "text": "内容",
+        "tag": "TEXTAREA",
+        "type": "textarea",
+        "disabled": false,
+        "rect": {
+          "x": 275,
+          "y": 190.8515625,
+          "width": 730,
+          "height": 260,
+          "top": 190.8515625,
+          "right": 1005,
+          "bottom": 450.8515625,
+          "left": 275
+        },
+        "color": "rgb(63, 59, 52)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(63, 59, 52) none 3px"
+      },
+      {
+        "text": "截止时间",
+        "tag": "INPUT",
+        "type": "datetime-local",
+        "disabled": false,
+        "rect": {
+          "x": 275,
+          "y": 474.7265625,
+          "width": 730,
+          "height": 38.421875,
+          "top": 474.7265625,
+          "right": 1005,
+          "bottom": 513.1484375,
+          "left": 275
+        },
+        "color": "rgb(32, 36, 44)",
+        "background": "rgba(255, 254, 251, 0.82)",
+        "opacity": "1",
+        "outline": "rgb(32, 36, 44) none 3px"
+      },
+      {
+        "text": "指派人",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 953,
+          "y": 524.6484375,
+          "width": 38,
+          "height": 38,
+          "top": 524.6484375,
+          "right": 991,
+          "bottom": 562.6484375,
+          "left": 953
+        },
+        "color": "rgb(127, 102, 33)",
+        "background": "rgba(140, 143, 156, 0.14)",
+        "opacity": "1",
+        "outline": "rgb(127, 102, 33) none 3px"
+      },
+      {
+        "text": "重试",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 653,
+          "y": 461.1484375,
+          "width": 316,
+          "height": 36,
+          "top": 461.1484375,
+          "right": 969,
+          "bottom": 497.1484375,
+          "left": 653
+        },
+        "color": "rgb(95, 104, 117)",
+        "background": "rgba(255, 255, 255, 0.84)",
+        "opacity": "1",
+        "outline": "rgb(95, 104, 117) none 3px"
+      },
+      {
+        "text": "取消",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 838.3125,
+          "y": 594.1484375,
+          "width": 62.5625,
+          "height": 36,
+          "top": 594.1484375,
+          "right": 900.875,
+          "bottom": 630.1484375,
+          "left": 838.3125
+        },
+        "color": "rgb(95, 104, 117)",
+        "background": "rgba(255, 255, 255, 0.84)",
+        "opacity": "1",
+        "outline": "rgb(95, 104, 117) none 3px"
+      },
+      {
+        "text": "新增待办",
+        "tag": "BUTTON",
+        "type": "submit",
+        "disabled": false,
+        "rect": {
+          "x": 908.875,
+          "y": 594.1484375,
+          "width": 97.125,
+          "height": 36,
+          "top": 594.1484375,
+          "right": 1006,
+          "bottom": 630.1484375,
+          "left": 908.875
+        },
+        "color": "rgb(255, 255, 255)",
+        "background": "rgb(49, 91, 214)",
+        "opacity": "1",
+        "outline": "rgb(255, 255, 255) none 3px"
+      }
+    ],
+    "active": {
+      "tag": "BUTTON",
+      "name": "指派人",
+      "outline": "rgb(127, 102, 33) none 3px"
+    },
+    "rows": [],
+    "cards": []
+  },
+  {
+    "id": "assignees-retry-final-1280",
+    "url": "http://localhost:8080/",
+    "viewport": [
+      1280,
+      720
+    ],
+    "scroll": [
+      0,
+      0
+    ],
+    "documentHeight": 1109,
+    "rootOverflow": false,
+    "bodyText": "新增待办\n截止时间（可选）\n系统管理员\n系统管理员\nadmin · 管理部\n演示业务主管\ndemo · 业务部\n演示采购专员\npurchase · 采购部\n演示财务\nfinance · 财务部\n演示财务主管\nfinance_manager · 财务部\n演示仓库专员\nwarehouse · 仓储部\n演示 QC 专员\nqc · 品质部\n取消\n新增待办",
+    "bundle": [
+      "http://localhost:8080/assets/index-CZeJiUSp.js"
+    ],
+    "dialogs": [
+      {
+        "name": "_r_19_",
+        "rect": {
+          "x": 250,
+          "y": 69.8515625,
+          "width": 780,
+          "height": 580.296875,
+          "top": 69.8515625,
+          "right": 1030,
+          "bottom": 650.1484375,
+          "left": 250
+        },
+        "scrolls": [
+          {
+            "class": "todo-assignee-menu",
+            "top": 0,
+            "height": 258,
+            "total": 430
+          }
+        ]
+      }
+    ],
+    "fields": [
+      {
+        "label": "标题",
+        "value": "UIQA-CONTINUE-保留草稿-1280",
+        "type": "text",
+        "checked": false,
+        "rect": {
+          "x": 275,
+          "y": 128.8515625,
+          "width": 730,
+          "height": 62,
+          "top": 128.8515625,
+          "right": 1005,
+          "bottom": 190.8515625,
+          "left": 275
+        }
+      },
+      {
+        "label": "内容",
+        "value": "",
+        "type": "textarea",
+        "rect": {
+          "x": 275,
+          "y": 190.8515625,
+          "width": 730,
+          "height": 260,
+          "top": 190.8515625,
+          "right": 1005,
+          "bottom": 450.8515625,
+          "left": 275
+        }
+      },
+      {
+        "label": "截止时间",
+        "value": "",
+        "type": "datetime-local",
+        "checked": false,
+        "rect": {
+          "x": 275,
+          "y": 474.7265625,
+          "width": 730,
+          "height": 38.421875,
+          "top": 474.7265625,
+          "right": 1005,
+          "bottom": 513.1484375,
+          "left": 275
+        }
+      }
+    ],
+    "controls": [
+      {
+        "text": "Close",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 986,
+          "y": 81.8515625,
+          "width": 32,
+          "height": 32,
+          "top": 81.8515625,
+          "right": 1018,
+          "bottom": 113.8515625,
+          "left": 986
+        },
+        "color": "rgba(0, 0, 0, 0.45)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgba(0, 0, 0, 0.45) none 0px"
+      },
+      {
+        "text": "标题",
+        "tag": "INPUT",
+        "type": "text",
+        "disabled": false,
+        "rect": {
+          "x": 275,
+          "y": 128.8515625,
+          "width": 730,
+          "height": 62,
+          "top": 128.8515625,
+          "right": 1005,
+          "bottom": 190.8515625,
+          "left": 275
+        },
+        "color": "rgb(29, 37, 33)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(29, 37, 33) none 3px"
+      },
+      {
+        "text": "内容",
+        "tag": "TEXTAREA",
+        "type": "textarea",
+        "disabled": false,
+        "rect": {
+          "x": 275,
+          "y": 190.8515625,
+          "width": 730,
+          "height": 260,
+          "top": 190.8515625,
+          "right": 1005,
+          "bottom": 450.8515625,
+          "left": 275
+        },
+        "color": "rgb(63, 59, 52)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(63, 59, 52) none 3px"
+      },
+      {
+        "text": "截止时间",
+        "tag": "INPUT",
+        "type": "datetime-local",
+        "disabled": false,
+        "rect": {
+          "x": 275,
+          "y": 474.7265625,
+          "width": 730,
+          "height": 38.421875,
+          "top": 474.7265625,
+          "right": 1005,
+          "bottom": 513.1484375,
+          "left": 275
+        },
+        "color": "rgb(32, 36, 44)",
+        "background": "rgba(255, 254, 251, 0.82)",
+        "opacity": "1",
+        "outline": "rgb(32, 36, 44) none 3px"
+      },
+      {
+        "text": "指派人",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 953,
+          "y": 524.6484375,
+          "width": 38,
+          "height": 38,
+          "top": 524.6484375,
+          "right": 991,
+          "bottom": 562.6484375,
+          "left": 953
+        },
+        "color": "rgb(127, 102, 33)",
+        "background": "rgba(140, 143, 156, 0.14)",
+        "opacity": "1",
+        "outline": "rgb(127, 102, 33) none 3px"
+      },
+      {
+        "text": "系统管理员\nadmin · 管理部",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 640,
+          "y": 256.1484375,
+          "width": 342,
+          "height": 54,
+          "top": 256.1484375,
+          "right": 982,
+          "bottom": 310.1484375,
+          "left": 640
+        },
+        "color": "rgb(29, 33, 41)",
+        "background": "rgba(250, 246, 236, 0.86)",
+        "opacity": "1",
+        "outline": "rgb(29, 33, 41) none 3px"
+      },
+      {
+        "text": "演示业务主管\ndemo · 业务部",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 640,
+          "y": 316.1484375,
+          "width": 342,
+          "height": 54,
+          "top": 316.1484375,
+          "right": 982,
+          "bottom": 370.1484375,
+          "left": 640
+        },
+        "color": "rgb(29, 33, 41)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(29, 33, 41) none 3px"
+      },
+      {
+        "text": "演示采购专员\npurchase · 采购部",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 640,
+          "y": 376.1484375,
+          "width": 342,
+          "height": 54,
+          "top": 376.1484375,
+          "right": 982,
+          "bottom": 430.1484375,
+          "left": 640
+        },
+        "color": "rgb(29, 33, 41)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(29, 33, 41) none 3px"
+      },
+      {
+        "text": "演示财务\nfinance · 财务部",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 640,
+          "y": 436.1484375,
+          "width": 342,
+          "height": 54,
+          "top": 436.1484375,
+          "right": 982,
+          "bottom": 490.1484375,
+          "left": 640
+        },
+        "color": "rgb(29, 33, 41)",
+        "background": "rgba(250, 246, 236, 0.86)",
+        "opacity": "1",
+        "outline": "rgb(29, 33, 41) none 3px"
+      },
+      {
+        "text": "演示财务主管\nfinance_manager · 财务部",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 640,
+          "y": 496.1484375,
+          "width": 342,
+          "height": 54,
+          "top": 496.1484375,
+          "right": 982,
+          "bottom": 550.1484375,
+          "left": 640
+        },
+        "color": "rgb(29, 33, 41)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(29, 33, 41) none 3px"
+      },
+      {
+        "text": "演示仓库专员\nwarehouse · 仓储部",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 640,
+          "y": 556.1484375,
+          "width": 342,
+          "height": 54,
+          "top": 556.1484375,
+          "right": 982,
+          "bottom": 610.1484375,
+          "left": 640
+        },
+        "color": "rgb(29, 33, 41)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(29, 33, 41) none 3px"
+      },
+      {
+        "text": "演示 QC 专员\nqc · 品质部",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 640,
+          "y": 616.1484375,
+          "width": 342,
+          "height": 54,
+          "top": 616.1484375,
+          "right": 982,
+          "bottom": 670.1484375,
+          "left": 640
+        },
+        "color": "rgb(29, 33, 41)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(29, 33, 41) none 3px"
+      },
+      {
+        "text": "取消",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 838.3125,
+          "y": 594.1484375,
+          "width": 62.5625,
+          "height": 36,
+          "top": 594.1484375,
+          "right": 900.875,
+          "bottom": 630.1484375,
+          "left": 838.3125
+        },
+        "color": "rgb(95, 104, 117)",
+        "background": "rgba(255, 255, 255, 0.84)",
+        "opacity": "1",
+        "outline": "rgb(95, 104, 117) none 3px"
+      },
+      {
+        "text": "新增待办",
+        "tag": "BUTTON",
+        "type": "submit",
+        "disabled": false,
+        "rect": {
+          "x": 908.875,
+          "y": 594.1484375,
+          "width": 97.125,
+          "height": 36,
+          "top": 594.1484375,
+          "right": 1006,
+          "bottom": 630.1484375,
+          "left": 908.875
+        },
+        "color": "rgb(255, 255, 255)",
+        "background": "rgb(49, 91, 214)",
+        "opacity": "1",
+        "outline": "rgb(255, 255, 255) none 3px"
+      }
+    ],
+    "active": {
+      "tag": "BODY",
+      "name": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n工作台\n44\n待办\n4\n今",
+      "outline": "rgb(32, 36, 44) none 3px"
+    },
+    "rows": [],
+    "cards": []
+  },
+  {
+    "id": "assignees-selected-final-1280",
+    "url": "http://localhost:8080/",
+    "viewport": [
+      1280,
+      720
+    ],
+    "scroll": [
+      0,
+      0
+    ],
+    "documentHeight": 1109,
+    "rootOverflow": false,
+    "bodyText": "新增待办\n截止时间（可选）\n系统管理员\n演示采购专员\n系统管理员\nadmin · 管理部\n演示业务主管\ndemo · 业务部\n演示采购专员\npurchase · 采购部\n演示财务\nfinance · 财务部\n演示财务主管\nfinance_manager · 财务部\n演示仓库专员\nwarehouse · 仓储部\n演示 QC 专员\nqc · 品质部\n取消\n新增待办",
+    "bundle": [
+      "http://localhost:8080/assets/index-CZeJiUSp.js"
+    ],
+    "dialogs": [
+      {
+        "name": "_r_19_",
+        "rect": {
+          "x": 250,
+          "y": 69.8515625,
+          "width": 780,
+          "height": 580.296875,
+          "top": 69.8515625,
+          "right": 1030,
+          "bottom": 650.1484375,
+          "left": 250
+        },
+        "scrolls": [
+          {
+            "class": "todo-assignee-menu",
+            "top": 0,
+            "height": 258,
+            "total": 430
+          }
+        ]
+      }
+    ],
+    "fields": [
+      {
+        "label": "标题",
+        "value": "UIQA-CONTINUE-保留草稿-1280",
+        "type": "text",
+        "checked": false,
+        "rect": {
+          "x": 275,
+          "y": 128.8515625,
+          "width": 730,
+          "height": 62,
+          "top": 128.8515625,
+          "right": 1005,
+          "bottom": 190.8515625,
+          "left": 275
+        }
+      },
+      {
+        "label": "内容",
+        "value": "",
+        "type": "textarea",
+        "rect": {
+          "x": 275,
+          "y": 190.8515625,
+          "width": 730,
+          "height": 260,
+          "top": 190.8515625,
+          "right": 1005,
+          "bottom": 450.8515625,
+          "left": 275
+        }
+      },
+      {
+        "label": "截止时间",
+        "value": "",
+        "type": "datetime-local",
+        "checked": false,
+        "rect": {
+          "x": 275,
+          "y": 474.7265625,
+          "width": 730,
+          "height": 38.421875,
+          "top": 474.7265625,
+          "right": 1005,
+          "bottom": 513.1484375,
+          "left": 275
+        }
+      }
+    ],
+    "controls": [
+      {
+        "text": "Close",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 986,
+          "y": 81.8515625,
+          "width": 32,
+          "height": 32,
+          "top": 81.8515625,
+          "right": 1018,
+          "bottom": 113.8515625,
+          "left": 986
+        },
+        "color": "rgba(0, 0, 0, 0.45)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgba(0, 0, 0, 0.45) none 0px"
+      },
+      {
+        "text": "标题",
+        "tag": "INPUT",
+        "type": "text",
+        "disabled": false,
+        "rect": {
+          "x": 275,
+          "y": 128.8515625,
+          "width": 730,
+          "height": 62,
+          "top": 128.8515625,
+          "right": 1005,
+          "bottom": 190.8515625,
+          "left": 275
+        },
+        "color": "rgb(29, 37, 33)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(29, 37, 33) none 3px"
+      },
+      {
+        "text": "内容",
+        "tag": "TEXTAREA",
+        "type": "textarea",
+        "disabled": false,
+        "rect": {
+          "x": 275,
+          "y": 190.8515625,
+          "width": 730,
+          "height": 260,
+          "top": 190.8515625,
+          "right": 1005,
+          "bottom": 450.8515625,
+          "left": 275
+        },
+        "color": "rgb(63, 59, 52)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(63, 59, 52) none 3px"
+      },
+      {
+        "text": "截止时间",
+        "tag": "INPUT",
+        "type": "datetime-local",
+        "disabled": false,
+        "rect": {
+          "x": 275,
+          "y": 474.7265625,
+          "width": 730,
+          "height": 38.421875,
+          "top": 474.7265625,
+          "right": 1005,
+          "bottom": 513.1484375,
+          "left": 275
+        },
+        "color": "rgb(32, 36, 44)",
+        "background": "rgba(255, 254, 251, 0.82)",
+        "opacity": "1",
+        "outline": "rgb(32, 36, 44) none 3px"
+      },
+      {
+        "text": "指派人",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 953,
+          "y": 524.6484375,
+          "width": 38,
+          "height": 38,
+          "top": 524.6484375,
+          "right": 991,
+          "bottom": 562.6484375,
+          "left": 953
+        },
+        "color": "rgb(127, 102, 33)",
+        "background": "rgba(140, 143, 156, 0.14)",
+        "opacity": "1",
+        "outline": "rgb(127, 102, 33) none 3px"
+      },
+      {
+        "text": "系统管理员\nadmin · 管理部",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 640,
+          "y": 256.1484375,
+          "width": 342,
+          "height": 54,
+          "top": 256.1484375,
+          "right": 982,
+          "bottom": 310.1484375,
+          "left": 640
+        },
+        "color": "rgb(29, 33, 41)",
+        "background": "rgba(250, 246, 236, 0.86)",
+        "opacity": "1",
+        "outline": "rgb(29, 33, 41) none 3px"
+      },
+      {
+        "text": "演示业务主管\ndemo · 业务部",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 640,
+          "y": 316.1484375,
+          "width": 342,
+          "height": 54,
+          "top": 316.1484375,
+          "right": 982,
+          "bottom": 370.1484375,
+          "left": 640
+        },
+        "color": "rgb(29, 33, 41)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(29, 33, 41) none 3px"
+      },
+      {
+        "text": "演示采购专员\npurchase · 采购部",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 640,
+          "y": 376.1484375,
+          "width": 342,
+          "height": 54,
+          "top": 376.1484375,
+          "right": 982,
+          "bottom": 430.1484375,
+          "left": 640
+        },
+        "color": "rgb(29, 33, 41)",
+        "background": "rgba(250, 246, 236, 0.86)",
+        "opacity": "1",
+        "outline": "rgb(29, 33, 41) none 3px"
+      },
+      {
+        "text": "演示财务\nfinance · 财务部",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 640,
+          "y": 436.1484375,
+          "width": 342,
+          "height": 54,
+          "top": 436.1484375,
+          "right": 982,
+          "bottom": 490.1484375,
+          "left": 640
+        },
+        "color": "rgb(29, 33, 41)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(29, 33, 41) none 3px"
+      },
+      {
+        "text": "演示财务主管\nfinance_manager · 财务部",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 640,
+          "y": 496.1484375,
+          "width": 342,
+          "height": 54,
+          "top": 496.1484375,
+          "right": 982,
+          "bottom": 550.1484375,
+          "left": 640
+        },
+        "color": "rgb(29, 33, 41)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(29, 33, 41) none 3px"
+      },
+      {
+        "text": "演示仓库专员\nwarehouse · 仓储部",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 640,
+          "y": 556.1484375,
+          "width": 342,
+          "height": 54,
+          "top": 556.1484375,
+          "right": 982,
+          "bottom": 610.1484375,
+          "left": 640
+        },
+        "color": "rgb(29, 33, 41)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(29, 33, 41) none 3px"
+      },
+      {
+        "text": "演示 QC 专员\nqc · 品质部",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 640,
+          "y": 616.1484375,
+          "width": 342,
+          "height": 54,
+          "top": 616.1484375,
+          "right": 982,
+          "bottom": 670.1484375,
+          "left": 640
+        },
+        "color": "rgb(29, 33, 41)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(29, 33, 41) none 3px"
+      },
+      {
+        "text": "取消",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 838.3125,
+          "y": 594.1484375,
+          "width": 62.5625,
+          "height": 36,
+          "top": 594.1484375,
+          "right": 900.875,
+          "bottom": 630.1484375,
+          "left": 838.3125
+        },
+        "color": "rgb(95, 104, 117)",
+        "background": "rgba(255, 255, 255, 0.84)",
+        "opacity": "1",
+        "outline": "rgb(95, 104, 117) none 3px"
+      },
+      {
+        "text": "新增待办",
+        "tag": "BUTTON",
+        "type": "submit",
+        "disabled": false,
+        "rect": {
+          "x": 908.875,
+          "y": 594.1484375,
+          "width": 97.125,
+          "height": 36,
+          "top": 594.1484375,
+          "right": 1006,
+          "bottom": 630.1484375,
+          "left": 908.875
+        },
+        "color": "rgb(255, 255, 255)",
+        "background": "rgb(49, 91, 214)",
+        "opacity": "1",
+        "outline": "rgb(255, 255, 255) none 3px"
+      }
+    ],
+    "active": {
+      "tag": "BUTTON",
+      "name": "演示采购专员\npurchase · 采购部",
+      "outline": "rgb(29, 33, 41) none 3px"
+    },
+    "rows": [],
+    "cards": []
+  },
+  {
+    "id": "assignees-cleared-final-1280",
+    "url": "http://localhost:8080/",
+    "viewport": [
+      1280,
+      720
+    ],
+    "scroll": [
+      0,
+      0
+    ],
+    "documentHeight": 1109,
+    "rootOverflow": false,
+    "bodyText": "新增待办\n截止时间（可选）\n系统管理员\n系统管理员\nadmin · 管理部\n演示业务主管\ndemo · 业务部\n演示采购专员\npurchase · 采购部\n演示财务\nfinance · 财务部\n演示财务主管\nfinance_manager · 财务部\n演示仓库专员\nwarehouse · 仓储部\n演示 QC 专员\nqc · 品质部\n取消\n新增待办",
+    "bundle": [
+      "http://localhost:8080/assets/index-CZeJiUSp.js"
+    ],
+    "dialogs": [
+      {
+        "name": "_r_19_",
+        "rect": {
+          "x": 250,
+          "y": 69.8515625,
+          "width": 780,
+          "height": 580.296875,
+          "top": 69.8515625,
+          "right": 1030,
+          "bottom": 650.1484375,
+          "left": 250
+        },
+        "scrolls": [
+          {
+            "class": "todo-assignee-menu",
+            "top": 0,
+            "height": 258,
+            "total": 430
+          }
+        ]
+      }
+    ],
+    "fields": [
+      {
+        "label": "标题",
+        "value": "UIQA-CONTINUE-保留草稿-1280",
+        "type": "text",
+        "checked": false,
+        "rect": {
+          "x": 275,
+          "y": 128.8515625,
+          "width": 730,
+          "height": 62,
+          "top": 128.8515625,
+          "right": 1005,
+          "bottom": 190.8515625,
+          "left": 275
+        }
+      },
+      {
+        "label": "内容",
+        "value": "",
+        "type": "textarea",
+        "rect": {
+          "x": 275,
+          "y": 190.8515625,
+          "width": 730,
+          "height": 260,
+          "top": 190.8515625,
+          "right": 1005,
+          "bottom": 450.8515625,
+          "left": 275
+        }
+      },
+      {
+        "label": "截止时间",
+        "value": "",
+        "type": "datetime-local",
+        "checked": false,
+        "rect": {
+          "x": 275,
+          "y": 474.7265625,
+          "width": 730,
+          "height": 38.421875,
+          "top": 474.7265625,
+          "right": 1005,
+          "bottom": 513.1484375,
+          "left": 275
+        }
+      }
+    ],
+    "controls": [
+      {
+        "text": "Close",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 986,
+          "y": 81.8515625,
+          "width": 32,
+          "height": 32,
+          "top": 81.8515625,
+          "right": 1018,
+          "bottom": 113.8515625,
+          "left": 986
+        },
+        "color": "rgba(0, 0, 0, 0.45)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgba(0, 0, 0, 0.45) none 0px"
+      },
+      {
+        "text": "标题",
+        "tag": "INPUT",
+        "type": "text",
+        "disabled": false,
+        "rect": {
+          "x": 275,
+          "y": 128.8515625,
+          "width": 730,
+          "height": 62,
+          "top": 128.8515625,
+          "right": 1005,
+          "bottom": 190.8515625,
+          "left": 275
+        },
+        "color": "rgb(29, 37, 33)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(29, 37, 33) none 3px"
+      },
+      {
+        "text": "内容",
+        "tag": "TEXTAREA",
+        "type": "textarea",
+        "disabled": false,
+        "rect": {
+          "x": 275,
+          "y": 190.8515625,
+          "width": 730,
+          "height": 260,
+          "top": 190.8515625,
+          "right": 1005,
+          "bottom": 450.8515625,
+          "left": 275
+        },
+        "color": "rgb(63, 59, 52)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(63, 59, 52) none 3px"
+      },
+      {
+        "text": "截止时间",
+        "tag": "INPUT",
+        "type": "datetime-local",
+        "disabled": false,
+        "rect": {
+          "x": 275,
+          "y": 474.7265625,
+          "width": 730,
+          "height": 38.421875,
+          "top": 474.7265625,
+          "right": 1005,
+          "bottom": 513.1484375,
+          "left": 275
+        },
+        "color": "rgb(32, 36, 44)",
+        "background": "rgba(255, 254, 251, 0.82)",
+        "opacity": "1",
+        "outline": "rgb(32, 36, 44) none 3px"
+      },
+      {
+        "text": "指派人",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 953,
+          "y": 524.6484375,
+          "width": 38,
+          "height": 38,
+          "top": 524.6484375,
+          "right": 991,
+          "bottom": 562.6484375,
+          "left": 953
+        },
+        "color": "rgb(127, 102, 33)",
+        "background": "rgba(140, 143, 156, 0.14)",
+        "opacity": "1",
+        "outline": "rgb(127, 102, 33) none 3px"
+      },
+      {
+        "text": "系统管理员\nadmin · 管理部",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 640,
+          "y": 256.1484375,
+          "width": 342,
+          "height": 54,
+          "top": 256.1484375,
+          "right": 982,
+          "bottom": 310.1484375,
+          "left": 640
+        },
+        "color": "rgb(29, 33, 41)",
+        "background": "rgba(250, 246, 236, 0.86)",
+        "opacity": "1",
+        "outline": "rgb(29, 33, 41) none 3px"
+      },
+      {
+        "text": "演示业务主管\ndemo · 业务部",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 640,
+          "y": 316.1484375,
+          "width": 342,
+          "height": 54,
+          "top": 316.1484375,
+          "right": 982,
+          "bottom": 370.1484375,
+          "left": 640
+        },
+        "color": "rgb(29, 33, 41)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(29, 33, 41) none 3px"
+      },
+      {
+        "text": "演示采购专员\npurchase · 采购部",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 640,
+          "y": 376.1484375,
+          "width": 342,
+          "height": 54,
+          "top": 376.1484375,
+          "right": 982,
+          "bottom": 430.1484375,
+          "left": 640
+        },
+        "color": "rgb(29, 33, 41)",
+        "background": "rgba(250, 246, 236, 0.86)",
+        "opacity": "1",
+        "outline": "rgb(29, 33, 41) none 3px"
+      },
+      {
+        "text": "演示财务\nfinance · 财务部",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 640,
+          "y": 436.1484375,
+          "width": 342,
+          "height": 54,
+          "top": 436.1484375,
+          "right": 982,
+          "bottom": 490.1484375,
+          "left": 640
+        },
+        "color": "rgb(29, 33, 41)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(29, 33, 41) none 3px"
+      },
+      {
+        "text": "演示财务主管\nfinance_manager · 财务部",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 640,
+          "y": 496.1484375,
+          "width": 342,
+          "height": 54,
+          "top": 496.1484375,
+          "right": 982,
+          "bottom": 550.1484375,
+          "left": 640
+        },
+        "color": "rgb(29, 33, 41)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(29, 33, 41) none 3px"
+      },
+      {
+        "text": "演示仓库专员\nwarehouse · 仓储部",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 640,
+          "y": 556.1484375,
+          "width": 342,
+          "height": 54,
+          "top": 556.1484375,
+          "right": 982,
+          "bottom": 610.1484375,
+          "left": 640
+        },
+        "color": "rgb(29, 33, 41)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(29, 33, 41) none 3px"
+      },
+      {
+        "text": "演示 QC 专员\nqc · 品质部",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 640,
+          "y": 616.1484375,
+          "width": 342,
+          "height": 54,
+          "top": 616.1484375,
+          "right": 982,
+          "bottom": 670.1484375,
+          "left": 640
+        },
+        "color": "rgb(29, 33, 41)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(29, 33, 41) none 3px"
+      },
+      {
+        "text": "取消",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 838.3125,
+          "y": 594.1484375,
+          "width": 62.5625,
+          "height": 36,
+          "top": 594.1484375,
+          "right": 900.875,
+          "bottom": 630.1484375,
+          "left": 838.3125
+        },
+        "color": "rgb(95, 104, 117)",
+        "background": "rgba(255, 255, 255, 0.84)",
+        "opacity": "1",
+        "outline": "rgb(95, 104, 117) none 3px"
+      },
+      {
+        "text": "新增待办",
+        "tag": "BUTTON",
+        "type": "submit",
+        "disabled": false,
+        "rect": {
+          "x": 908.875,
+          "y": 594.1484375,
+          "width": 97.125,
+          "height": 36,
+          "top": 594.1484375,
+          "right": 1006,
+          "bottom": 630.1484375,
+          "left": 908.875
+        },
+        "color": "rgb(255, 255, 255)",
+        "background": "rgb(49, 91, 214)",
+        "opacity": "1",
+        "outline": "rgb(255, 255, 255) none 3px"
+      }
+    ],
+    "active": {
+      "tag": "BUTTON",
+      "name": "演示采购专员\npurchase · 采购部",
+      "outline": "rgb(29, 33, 41) none 3px"
+    },
+    "rows": [],
+    "cards": []
+  },
+  {
+    "id": "reassign-error-final-1280",
+    "url": "http://localhost:8080/workspace/todos",
+    "viewport": [
+      1280,
+      720
+    ],
+    "scroll": [
+      0,
+      0
+    ],
+    "documentHeight": 720,
+    "rootOverflow": false,
+    "bodyText": "改派\n人员列表加载失败，请重试。当前草稿会保留。\n重试\n新负责人\n取消\n改派",
+    "bundle": [
+      "http://localhost:8080/assets/index-CZeJiUSp.js"
+    ],
+    "dialogs": [
+      {
+        "name": "_r_1i_",
+        "rect": {
+          "x": 400,
+          "y": 231.8515625,
+          "width": 480,
+          "height": 256.296875,
+          "top": 231.8515625,
+          "right": 880,
+          "bottom": 488.1484375,
+          "left": 400
+        },
+        "scrolls": []
+      }
+    ],
+    "fields": [
+      {
+        "label": "新负责人",
+        "value": "",
+        "type": "search",
+        "checked": false,
+        "rect": {
+          "x": 435,
+          "y": 387.1484375,
+          "width": 260,
+          "height": 26,
+          "top": 387.1484375,
+          "right": 695,
+          "bottom": 413.1484375,
+          "left": 435
+        }
+      }
+    ],
+    "controls": [
+      {
+        "text": "Close",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 836,
+          "y": 243.8515625,
+          "width": 32,
+          "height": 32,
+          "top": 243.8515625,
+          "right": 868,
+          "bottom": 275.8515625,
+          "left": 836
+        },
+        "color": "rgba(0, 0, 0, 0.45)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgba(0, 0, 0, 0.45) none 0px"
+      },
+      {
+        "text": "重试",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 437,
+          "y": 311.2734375,
+          "width": 406,
+          "height": 36,
+          "top": 311.2734375,
+          "right": 843,
+          "bottom": 347.2734375,
+          "left": 437
+        },
+        "color": "rgb(95, 104, 117)",
+        "background": "rgba(255, 255, 255, 0.84)",
+        "opacity": "1",
+        "outline": "rgb(95, 104, 117) none 3px"
+      },
+      {
+        "text": "新负责人",
+        "tag": "INPUT",
+        "type": "search",
+        "disabled": true,
+        "rect": {
+          "x": 435,
+          "y": 387.1484375,
+          "width": 260,
+          "height": 26,
+          "top": 387.1484375,
+          "right": 695,
+          "bottom": 413.1484375,
+          "left": 435
+        },
+        "color": "rgba(0, 0, 0, 0.88)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgba(0, 0, 0, 0.88) none 0px"
+      },
+      {
+        "text": "取消",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 716.875,
+          "y": 432.1484375,
+          "width": 62.5625,
+          "height": 36,
+          "top": 432.1484375,
+          "right": 779.4375,
+          "bottom": 468.1484375,
+          "left": 716.875
+        },
+        "color": "rgb(95, 104, 117)",
+        "background": "rgba(255, 255, 255, 0.84)",
+        "opacity": "1",
+        "outline": "rgb(95, 104, 117) none 3px"
+      },
+      {
+        "text": "改派",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": true,
+        "rect": {
+          "x": 787.4375,
+          "y": 432.1484375,
+          "width": 68.5625,
+          "height": 36,
+          "top": 432.1484375,
+          "right": 856,
+          "bottom": 468.1484375,
+          "left": 787.4375
+        },
+        "color": "rgb(255, 255, 255)",
+        "background": "rgb(49, 91, 214)",
+        "opacity": "0.45",
+        "outline": "rgb(255, 255, 255) none 3px"
+      }
+    ],
+    "active": {
+      "tag": "BUTTON",
+      "name": "Close",
+      "outline": "rgba(0, 0, 0, 0.45) none 0px"
+    },
+    "rows": [],
+    "cards": []
+  },
+  {
+    "id": "reassign-retry-final-1280",
+    "url": "http://localhost:8080/workspace/todos",
+    "viewport": [
+      1280,
+      720
+    ],
+    "scroll": [
+      0,
+      0
+    ],
+    "documentHeight": 720,
+    "rootOverflow": false,
+    "bodyText": "改派\n新负责人\n取消\n改派",
+    "bundle": [
+      "http://localhost:8080/assets/index-CZeJiUSp.js"
+    ],
+    "dialogs": [
+      {
+        "name": "_r_1i_",
+        "rect": {
+          "x": 400,
+          "y": 266.0625,
+          "width": 480,
+          "height": 187.875,
+          "top": 266.0625,
+          "right": 880,
+          "bottom": 453.9375,
+          "left": 400
+        },
+        "scrolls": []
+      }
+    ],
+    "fields": [
+      {
+        "label": "新负责人",
+        "value": "",
+        "type": "search",
+        "checked": false,
+        "rect": {
+          "x": 435,
+          "y": 352.9375,
+          "width": 260,
+          "height": 26,
+          "top": 352.9375,
+          "right": 695,
+          "bottom": 378.9375,
+          "left": 435
+        }
+      }
+    ],
+    "controls": [
+      {
+        "text": "Close",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 836,
+          "y": 278.0625,
+          "width": 32,
+          "height": 32,
+          "top": 278.0625,
+          "right": 868,
+          "bottom": 310.0625,
+          "left": 836
+        },
+        "color": "rgba(0, 0, 0, 0.45)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgba(0, 0, 0, 0.45) none 0px"
+      },
+      {
+        "text": "新负责人",
+        "tag": "INPUT",
+        "type": "search",
+        "disabled": false,
+        "rect": {
+          "x": 435,
+          "y": 352.9375,
+          "width": 260,
+          "height": 26,
+          "top": 352.9375,
+          "right": 695,
+          "bottom": 378.9375,
+          "left": 435
+        },
+        "color": "rgba(0, 0, 0, 0.88)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgba(0, 0, 0, 0.88) none 0px"
+      },
+      {
+        "text": "取消",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 716.875,
+          "y": 397.9375,
+          "width": 62.5625,
+          "height": 36,
+          "top": 397.9375,
+          "right": 779.4375,
+          "bottom": 433.9375,
+          "left": 716.875
+        },
+        "color": "rgb(95, 104, 117)",
+        "background": "rgba(255, 255, 255, 0.84)",
+        "opacity": "1",
+        "outline": "rgb(95, 104, 117) none 3px"
+      },
+      {
+        "text": "改派",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": true,
+        "rect": {
+          "x": 787.4375,
+          "y": 397.9375,
+          "width": 68.5625,
+          "height": 36,
+          "top": 397.9375,
+          "right": 856,
+          "bottom": 433.9375,
+          "left": 787.4375
+        },
+        "color": "rgb(255, 255, 255)",
+        "background": "rgb(49, 91, 214)",
+        "opacity": "0.45",
+        "outline": "rgb(255, 255, 255) none 3px"
+      }
+    ],
+    "active": {
+      "tag": "BODY",
+      "name": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n工作台\n44\n全局待办\n全",
+      "outline": "rgb(32, 36, 44) none 3px"
+    },
+    "rows": [],
+    "cards": []
+  },
+  {
+    "id": "reassign-selected-final-1280",
+    "url": "http://localhost:8080/workspace/todos",
+    "viewport": [
+      1280,
+      720
+    ],
+    "scroll": [
+      0,
+      0
+    ],
+    "documentHeight": 720,
+    "rootOverflow": false,
+    "bodyText": "改派\n新负责人\n演示采购专员 · 采购部\n演示采购专员 · 采购部\n取消\n改派",
+    "bundle": [
+      "http://localhost:8080/assets/index-CZeJiUSp.js"
+    ],
+    "dialogs": [
+      {
+        "name": "_r_1i_",
+        "rect": {
+          "x": 400,
+          "y": 266.0625,
+          "width": 480,
+          "height": 187.875,
+          "top": 266.0625,
+          "right": 880,
+          "bottom": 453.9375,
+          "left": 400
+        },
+        "scrolls": []
+      }
+    ],
+    "fields": [
+      {
+        "label": "新负责人",
+        "value": "",
+        "type": "search",
+        "checked": false,
+        "rect": {
+          "x": 435,
+          "y": 352.9375,
+          "width": 260,
+          "height": 26,
+          "top": 352.9375,
+          "right": 695,
+          "bottom": 378.9375,
+          "left": 435
+        }
+      }
+    ],
+    "controls": [
+      {
+        "text": "Close",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 836,
+          "y": 278.0625,
+          "width": 32,
+          "height": 32,
+          "top": 278.0625,
+          "right": 868,
+          "bottom": 310.0625,
+          "left": 836
+        },
+        "color": "rgba(0, 0, 0, 0.45)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgba(0, 0, 0, 0.45) none 0px"
+      },
+      {
+        "text": "新负责人",
+        "tag": "INPUT",
+        "type": "search",
+        "disabled": false,
+        "rect": {
+          "x": 435,
+          "y": 352.9375,
+          "width": 260,
+          "height": 26,
+          "top": 352.9375,
+          "right": 695,
+          "bottom": 378.9375,
+          "left": 435
+        },
+        "color": "rgba(0, 0, 0, 0.88)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgba(0, 0, 0, 0.88) none 0px"
+      },
+      {
+        "text": "取消",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 716.875,
+          "y": 397.9375,
+          "width": 62.5625,
+          "height": 36,
+          "top": 397.9375,
+          "right": 779.4375,
+          "bottom": 433.9375,
+          "left": 716.875
+        },
+        "color": "rgb(95, 104, 117)",
+        "background": "rgba(255, 255, 255, 0.84)",
+        "opacity": "1",
+        "outline": "rgb(95, 104, 117) none 3px"
+      },
+      {
+        "text": "改派",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 787.4375,
+          "y": 397.9375,
+          "width": 68.5625,
+          "height": 36,
+          "top": 397.9375,
+          "right": 856,
+          "bottom": 433.9375,
+          "left": 787.4375
+        },
+        "color": "rgb(255, 255, 255)",
+        "background": "rgb(49, 91, 214)",
+        "opacity": "1",
+        "outline": "rgb(255, 255, 255) none 3px"
+      }
+    ],
+    "active": {
+      "tag": "INPUT",
+      "name": "新负责人",
+      "outline": "rgba(0, 0, 0, 0.88) none 0px"
+    },
+    "rows": [],
+    "cards": []
+  },
+  {
+    "id": "reassign-reopen-final-1280",
+    "url": "http://localhost:8080/workspace/todos",
+    "viewport": [
+      1280,
+      720
+    ],
+    "scroll": [
+      0,
+      0
+    ],
+    "documentHeight": 720,
+    "rootOverflow": false,
+    "bodyText": "改派\n新负责人\n取消\n改派",
+    "bundle": [
+      "http://localhost:8080/assets/index-CZeJiUSp.js"
+    ],
+    "dialogs": [
+      {
+        "name": "_r_1i_",
+        "rect": {
+          "x": 400,
+          "y": 266.0625,
+          "width": 480,
+          "height": 187.875,
+          "top": 266.0625,
+          "right": 880,
+          "bottom": 453.9375,
+          "left": 400
+        },
+        "scrolls": []
+      }
+    ],
+    "fields": [
+      {
+        "label": "新负责人",
+        "value": "",
+        "type": "search",
+        "checked": false,
+        "rect": {
+          "x": 435,
+          "y": 352.9375,
+          "width": 260,
+          "height": 26,
+          "top": 352.9375,
+          "right": 695,
+          "bottom": 378.9375,
+          "left": 435
+        }
+      }
+    ],
+    "controls": [
+      {
+        "text": "Close",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 836,
+          "y": 278.0625,
+          "width": 32,
+          "height": 32,
+          "top": 278.0625,
+          "right": 868,
+          "bottom": 310.0625,
+          "left": 836
+        },
+        "color": "rgba(0, 0, 0, 0.45)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgba(0, 0, 0, 0.45) none 0px"
+      },
+      {
+        "text": "新负责人",
+        "tag": "INPUT",
+        "type": "search",
+        "disabled": false,
+        "rect": {
+          "x": 435,
+          "y": 352.9375,
+          "width": 260,
+          "height": 26,
+          "top": 352.9375,
+          "right": 695,
+          "bottom": 378.9375,
+          "left": 435
+        },
+        "color": "rgba(0, 0, 0, 0.88)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgba(0, 0, 0, 0.88) none 0px"
+      },
+      {
+        "text": "取消",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 716.875,
+          "y": 397.9375,
+          "width": 62.5625,
+          "height": 36,
+          "top": 397.9375,
+          "right": 779.4375,
+          "bottom": 433.9375,
+          "left": 716.875
+        },
+        "color": "rgb(95, 104, 117)",
+        "background": "rgba(255, 255, 255, 0.84)",
+        "opacity": "1",
+        "outline": "rgb(95, 104, 117) none 3px"
+      },
+      {
+        "text": "改派",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": true,
+        "rect": {
+          "x": 787.4375,
+          "y": 397.9375,
+          "width": 68.5625,
+          "height": 36,
+          "top": 397.9375,
+          "right": 856,
+          "bottom": 433.9375,
+          "left": 787.4375
+        },
+        "color": "rgb(255, 255, 255)",
+        "background": "rgb(49, 91, 214)",
+        "opacity": "0.45",
+        "outline": "rgb(255, 255, 255) none 3px"
+      }
+    ],
+    "active": {
+      "tag": "DIV",
+      "name": "改派\n新负责人\n取消\n改派",
+      "outline": "rgba(0, 0, 0, 0.88) none 3px"
+    },
+    "rows": [],
+    "cards": []
+  },
+  {
+    "id": "assignees-error-final-390",
+    "url": "http://localhost:8080/",
+    "viewport": [
+      390,
+      844
+    ],
+    "scroll": [
+      0,
+      0
+    ],
+    "documentHeight": 2201,
+    "rootOverflow": false,
+    "bodyText": "新增待办\n截止时间（可选）\n系统管理员\n人员列表加载失败，请重试。当前草稿会保留。\n重试\n取消\n新增待办",
+    "bundle": [
+      "http://localhost:8080/assets/index-CZeJiUSp.js"
+    ],
+    "dialogs": [
+      {
+        "name": "_r_1s_",
+        "rect": {
+          "x": 8,
+          "y": 126.3515625,
+          "width": 374,
+          "height": 591.296875,
+          "top": 126.3515625,
+          "right": 382,
+          "bottom": 717.6484375,
+          "left": 8
+        },
+        "scrolls": []
+      }
+    ],
+    "fields": [
+      {
+        "label": "标题",
+        "value": "UIQA-CONTINUE-保留草稿-390",
+        "type": "text",
+        "checked": false,
+        "rect": {
+          "x": 33,
+          "y": 185.3515625,
+          "width": 324,
+          "height": 62,
+          "top": 185.3515625,
+          "right": 357,
+          "bottom": 247.3515625,
+          "left": 33
+        }
+      },
+      {
+        "label": "内容",
+        "value": "",
+        "type": "textarea",
+        "rect": {
+          "x": 33,
+          "y": 247.3515625,
+          "width": 324,
+          "height": 260,
+          "top": 247.3515625,
+          "right": 357,
+          "bottom": 507.3515625,
+          "left": 33
+        }
+      },
+      {
+        "label": "截止时间",
+        "value": "",
+        "type": "datetime-local",
+        "checked": false,
+        "rect": {
+          "x": 33,
+          "y": 531.2265625,
+          "width": 324,
+          "height": 38.421875,
+          "top": 531.2265625,
+          "right": 357,
+          "bottom": 569.6484375,
+          "left": 33
+        }
+      }
+    ],
+    "controls": [
+      {
+        "text": "Close",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 326,
+          "y": 138.3515625,
+          "width": 44,
+          "height": 44,
+          "top": 138.3515625,
+          "right": 370,
+          "bottom": 182.3515625,
+          "left": 326
+        },
+        "color": "rgba(0, 0, 0, 0.45)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgba(0, 0, 0, 0.45) none 0px"
+      },
+      {
+        "text": "标题",
+        "tag": "INPUT",
+        "type": "text",
+        "disabled": false,
+        "rect": {
+          "x": 33,
+          "y": 185.3515625,
+          "width": 324,
+          "height": 62,
+          "top": 185.3515625,
+          "right": 357,
+          "bottom": 247.3515625,
+          "left": 33
+        },
+        "color": "rgb(29, 37, 33)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(29, 37, 33) none 3px"
+      },
+      {
+        "text": "内容",
+        "tag": "TEXTAREA",
+        "type": "textarea",
+        "disabled": false,
+        "rect": {
+          "x": 33,
+          "y": 247.3515625,
+          "width": 324,
+          "height": 260,
+          "top": 247.3515625,
+          "right": 357,
+          "bottom": 507.3515625,
+          "left": 33
+        },
+        "color": "rgb(63, 59, 52)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(63, 59, 52) none 3px"
+      },
+      {
+        "text": "截止时间",
+        "tag": "INPUT",
+        "type": "datetime-local",
+        "disabled": false,
+        "rect": {
+          "x": 33,
+          "y": 531.2265625,
+          "width": 324,
+          "height": 38.421875,
+          "top": 531.2265625,
+          "right": 357,
+          "bottom": 569.6484375,
+          "left": 33
+        },
+        "color": "rgb(32, 36, 44)",
+        "background": "rgba(255, 254, 251, 0.82)",
+        "opacity": "1",
+        "outline": "rgb(32, 36, 44) none 3px"
+      },
+      {
+        "text": "指派人",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 299,
+          "y": 579.6484375,
+          "width": 44,
+          "height": 44,
+          "top": 579.6484375,
+          "right": 343,
+          "bottom": 623.6484375,
+          "left": 299
+        },
+        "color": "rgb(127, 102, 33)",
+        "background": "rgba(140, 143, 156, 0.14)",
+        "opacity": "1",
+        "outline": "rgb(127, 102, 33) none 3px"
+      },
+      {
+        "text": "重试",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 69,
+          "y": 512.6484375,
+          "width": 252,
+          "height": 44,
+          "top": 512.6484375,
+          "right": 321,
+          "bottom": 556.6484375,
+          "left": 69
+        },
+        "color": "rgb(95, 104, 117)",
+        "background": "rgba(255, 255, 255, 0.84)",
+        "opacity": "1",
+        "outline": "rgb(95, 104, 117) none 3px"
+      },
+      {
+        "text": "取消",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 190.3125,
+          "y": 653.6484375,
+          "width": 62.5625,
+          "height": 44,
+          "top": 653.6484375,
+          "right": 252.875,
+          "bottom": 697.6484375,
+          "left": 190.3125
+        },
+        "color": "rgb(95, 104, 117)",
+        "background": "rgba(255, 255, 255, 0.84)",
+        "opacity": "1",
+        "outline": "rgb(95, 104, 117) none 3px"
+      },
+      {
+        "text": "新增待办",
+        "tag": "BUTTON",
+        "type": "submit",
+        "disabled": false,
+        "rect": {
+          "x": 260.875,
+          "y": 653.6484375,
+          "width": 97.125,
+          "height": 44,
+          "top": 653.6484375,
+          "right": 358,
+          "bottom": 697.6484375,
+          "left": 260.875
+        },
+        "color": "rgb(255, 255, 255)",
+        "background": "rgb(49, 91, 214)",
+        "opacity": "1",
+        "outline": "rgb(255, 255, 255) none 3px"
+      }
+    ],
+    "active": {
+      "tag": "BUTTON",
+      "name": "指派人",
+      "outline": "rgb(127, 102, 33) none 3px"
+    },
+    "rows": [],
+    "cards": []
+  },
+  {
+    "id": "assignees-retry-final-390",
+    "url": "http://localhost:8080/",
+    "viewport": [
+      390,
+      844
+    ],
+    "scroll": [
+      0,
+      0
+    ],
+    "documentHeight": 2201,
+    "rootOverflow": false,
+    "bodyText": "新增待办\n截止时间（可选）\n系统管理员\n系统管理员\nadmin · 管理部\n演示业务主管\ndemo · 业务部\n演示采购专员\npurchase · 采购部\n演示财务\nfinance · 财务部\n演示财务主管\nfinance_manager · 财务部\n演示仓库专员\nwarehouse · 仓储部\n演示 QC 专员\nqc · 品质部\n取消\n新增待办",
+    "bundle": [
+      "http://localhost:8080/assets/index-CZeJiUSp.js"
+    ],
+    "dialogs": [
+      {
+        "name": "_r_1s_",
+        "rect": {
+          "x": 8,
+          "y": 126.3515625,
+          "width": 374,
+          "height": 591.296875,
+          "top": 126.3515625,
+          "right": 382,
+          "bottom": 717.6484375,
+          "left": 8
+        },
+        "scrolls": [
+          {
+            "class": "todo-assignee-menu",
+            "top": 0,
+            "height": 258,
+            "total": 428
+          }
+        ]
+      }
+    ],
+    "fields": [
+      {
+        "label": "标题",
+        "value": "UIQA-CONTINUE-保留草稿-390",
+        "type": "text",
+        "checked": false,
+        "rect": {
+          "x": 33,
+          "y": 185.3515625,
+          "width": 324,
+          "height": 62,
+          "top": 185.3515625,
+          "right": 357,
+          "bottom": 247.3515625,
+          "left": 33
+        }
+      },
+      {
+        "label": "内容",
+        "value": "",
+        "type": "textarea",
+        "rect": {
+          "x": 33,
+          "y": 247.3515625,
+          "width": 324,
+          "height": 260,
+          "top": 247.3515625,
+          "right": 357,
+          "bottom": 507.3515625,
+          "left": 33
+        }
+      },
+      {
+        "label": "截止时间",
+        "value": "",
+        "type": "datetime-local",
+        "checked": false,
+        "rect": {
+          "x": 33,
+          "y": 531.2265625,
+          "width": 324,
+          "height": 38.421875,
+          "top": 531.2265625,
+          "right": 357,
+          "bottom": 569.6484375,
+          "left": 33
+        }
+      }
+    ],
+    "controls": [
+      {
+        "text": "Close",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 326,
+          "y": 138.3515625,
+          "width": 44,
+          "height": 44,
+          "top": 138.3515625,
+          "right": 370,
+          "bottom": 182.3515625,
+          "left": 326
+        },
+        "color": "rgba(0, 0, 0, 0.45)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgba(0, 0, 0, 0.45) none 0px"
+      },
+      {
+        "text": "标题",
+        "tag": "INPUT",
+        "type": "text",
+        "disabled": false,
+        "rect": {
+          "x": 33,
+          "y": 185.3515625,
+          "width": 324,
+          "height": 62,
+          "top": 185.3515625,
+          "right": 357,
+          "bottom": 247.3515625,
+          "left": 33
+        },
+        "color": "rgb(29, 37, 33)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(29, 37, 33) none 3px"
+      },
+      {
+        "text": "内容",
+        "tag": "TEXTAREA",
+        "type": "textarea",
+        "disabled": false,
+        "rect": {
+          "x": 33,
+          "y": 247.3515625,
+          "width": 324,
+          "height": 260,
+          "top": 247.3515625,
+          "right": 357,
+          "bottom": 507.3515625,
+          "left": 33
+        },
+        "color": "rgb(63, 59, 52)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(63, 59, 52) none 3px"
+      },
+      {
+        "text": "截止时间",
+        "tag": "INPUT",
+        "type": "datetime-local",
+        "disabled": false,
+        "rect": {
+          "x": 33,
+          "y": 531.2265625,
+          "width": 324,
+          "height": 38.421875,
+          "top": 531.2265625,
+          "right": 357,
+          "bottom": 569.6484375,
+          "left": 33
+        },
+        "color": "rgb(32, 36, 44)",
+        "background": "rgba(255, 254, 251, 0.82)",
+        "opacity": "1",
+        "outline": "rgb(32, 36, 44) none 3px"
+      },
+      {
+        "text": "指派人",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 299,
+          "y": 579.6484375,
+          "width": 44,
+          "height": 44,
+          "top": 579.6484375,
+          "right": 343,
+          "bottom": 623.6484375,
+          "left": 299
+        },
+        "color": "rgb(127, 102, 33)",
+        "background": "rgba(140, 143, 156, 0.14)",
+        "opacity": "1",
+        "outline": "rgb(127, 102, 33) none 3px"
+      },
+      {
+        "text": "系统管理员\nadmin · 管理部",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 56,
+          "y": 315.6484375,
+          "width": 278,
+          "height": 53.7734375,
+          "top": 315.6484375,
+          "right": 334,
+          "bottom": 369.421875,
+          "left": 56
+        },
+        "color": "rgb(29, 33, 41)",
+        "background": "rgba(250, 246, 236, 0.86)",
+        "opacity": "1",
+        "outline": "rgb(29, 33, 41) none 3px"
+      },
+      {
+        "text": "演示业务主管\ndemo · 业务部",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 56,
+          "y": 375.421875,
+          "width": 278,
+          "height": 53.7734375,
+          "top": 375.421875,
+          "right": 334,
+          "bottom": 429.1953125,
+          "left": 56
+        },
+        "color": "rgb(29, 33, 41)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(29, 33, 41) none 3px"
+      },
+      {
+        "text": "演示采购专员\npurchase · 采购部",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 56,
+          "y": 435.1953125,
+          "width": 278,
+          "height": 53.7734375,
+          "top": 435.1953125,
+          "right": 334,
+          "bottom": 488.96875,
+          "left": 56
+        },
+        "color": "rgb(29, 33, 41)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(29, 33, 41) none 3px"
+      },
+      {
+        "text": "演示财务\nfinance · 财务部",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 56,
+          "y": 494.96875,
+          "width": 278,
+          "height": 53.7734375,
+          "top": 494.96875,
+          "right": 334,
+          "bottom": 548.7421875,
+          "left": 56
+        },
+        "color": "rgb(29, 33, 41)",
+        "background": "rgba(250, 246, 236, 0.86)",
+        "opacity": "1",
+        "outline": "rgb(29, 33, 41) none 3px"
+      },
+      {
+        "text": "演示财务主管\nfinance_manager · 财务部",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 56,
+          "y": 554.7421875,
+          "width": 278,
+          "height": 53.7734375,
+          "top": 554.7421875,
+          "right": 334,
+          "bottom": 608.515625,
+          "left": 56
+        },
+        "color": "rgb(29, 33, 41)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(29, 33, 41) none 3px"
+      },
+      {
+        "text": "演示仓库专员\nwarehouse · 仓储部",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 56,
+          "y": 614.515625,
+          "width": 278,
+          "height": 53.7734375,
+          "top": 614.515625,
+          "right": 334,
+          "bottom": 668.2890625,
+          "left": 56
+        },
+        "color": "rgb(29, 33, 41)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(29, 33, 41) none 3px"
+      },
+      {
+        "text": "演示 QC 专员\nqc · 品质部",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 56,
+          "y": 674.2890625,
+          "width": 278,
+          "height": 53.7734375,
+          "top": 674.2890625,
+          "right": 334,
+          "bottom": 728.0625,
+          "left": 56
+        },
+        "color": "rgb(29, 33, 41)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(29, 33, 41) none 3px"
+      },
+      {
+        "text": "取消",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 190.3125,
+          "y": 653.6484375,
+          "width": 62.5625,
+          "height": 44,
+          "top": 653.6484375,
+          "right": 252.875,
+          "bottom": 697.6484375,
+          "left": 190.3125
+        },
+        "color": "rgb(95, 104, 117)",
+        "background": "rgba(255, 255, 255, 0.84)",
+        "opacity": "1",
+        "outline": "rgb(95, 104, 117) none 3px"
+      },
+      {
+        "text": "新增待办",
+        "tag": "BUTTON",
+        "type": "submit",
+        "disabled": false,
+        "rect": {
+          "x": 260.875,
+          "y": 653.6484375,
+          "width": 97.125,
+          "height": 44,
+          "top": 653.6484375,
+          "right": 358,
+          "bottom": 697.6484375,
+          "left": 260.875
+        },
+        "color": "rgb(255, 255, 255)",
+        "background": "rgb(49, 91, 214)",
+        "opacity": "1",
+        "outline": "rgb(255, 255, 255) none 3px"
+      }
+    ],
+    "active": {
+      "tag": "BODY",
+      "name": "新裴贸易\n业务管理系统\n导航\n\n业务模块\n\n工作台\n44\n待办\n4\n今日日程\n0\n未读消息\n44\n公告\n1\n快捷入口\n管理快捷入口\n推荐入口\n商品资料\n供应商资",
+      "outline": "rgb(32, 36, 44) none 3px"
+    },
+    "rows": [],
+    "cards": []
+  },
+  {
+    "id": "assignees-selected-final-390",
+    "url": "http://localhost:8080/",
+    "viewport": [
+      390,
+      844
+    ],
+    "scroll": [
+      0,
+      0
+    ],
+    "documentHeight": 2201,
+    "rootOverflow": false,
+    "bodyText": "新增待办\n截止时间（可选）\n系统管理员\n演示采购专员\n系统管理员\nadmin · 管理部\n演示业务主管\ndemo · 业务部\n演示采购专员\npurchase · 采购部\n演示财务\nfinance · 财务部\n演示财务主管\nfinance_manager · 财务部\n演示仓库专员\nwarehouse · 仓储部\n演示 QC 专员\nqc · 品质部\n取消\n新增待办",
+    "bundle": [
+      "http://localhost:8080/assets/index-CZeJiUSp.js"
+    ],
+    "dialogs": [
+      {
+        "name": "_r_1s_",
+        "rect": {
+          "x": 8,
+          "y": 126.3515625,
+          "width": 374,
+          "height": 591.296875,
+          "top": 126.3515625,
+          "right": 382,
+          "bottom": 717.6484375,
+          "left": 8
+        },
+        "scrolls": [
+          {
+            "class": "todo-assignee-menu",
+            "top": 0,
+            "height": 258,
+            "total": 428
+          }
+        ]
+      }
+    ],
+    "fields": [
+      {
+        "label": "标题",
+        "value": "UIQA-CONTINUE-保留草稿-390",
+        "type": "text",
+        "checked": false,
+        "rect": {
+          "x": 33,
+          "y": 185.3515625,
+          "width": 324,
+          "height": 62,
+          "top": 185.3515625,
+          "right": 357,
+          "bottom": 247.3515625,
+          "left": 33
+        }
+      },
+      {
+        "label": "内容",
+        "value": "",
+        "type": "textarea",
+        "rect": {
+          "x": 33,
+          "y": 247.3515625,
+          "width": 324,
+          "height": 260,
+          "top": 247.3515625,
+          "right": 357,
+          "bottom": 507.3515625,
+          "left": 33
+        }
+      },
+      {
+        "label": "截止时间",
+        "value": "",
+        "type": "datetime-local",
+        "checked": false,
+        "rect": {
+          "x": 33,
+          "y": 531.2265625,
+          "width": 324,
+          "height": 38.421875,
+          "top": 531.2265625,
+          "right": 357,
+          "bottom": 569.6484375,
+          "left": 33
+        }
+      }
+    ],
+    "controls": [
+      {
+        "text": "Close",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 326,
+          "y": 138.3515625,
+          "width": 44,
+          "height": 44,
+          "top": 138.3515625,
+          "right": 370,
+          "bottom": 182.3515625,
+          "left": 326
+        },
+        "color": "rgba(0, 0, 0, 0.45)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgba(0, 0, 0, 0.45) none 0px"
+      },
+      {
+        "text": "标题",
+        "tag": "INPUT",
+        "type": "text",
+        "disabled": false,
+        "rect": {
+          "x": 33,
+          "y": 185.3515625,
+          "width": 324,
+          "height": 62,
+          "top": 185.3515625,
+          "right": 357,
+          "bottom": 247.3515625,
+          "left": 33
+        },
+        "color": "rgb(29, 37, 33)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(29, 37, 33) none 3px"
+      },
+      {
+        "text": "内容",
+        "tag": "TEXTAREA",
+        "type": "textarea",
+        "disabled": false,
+        "rect": {
+          "x": 33,
+          "y": 247.3515625,
+          "width": 324,
+          "height": 260,
+          "top": 247.3515625,
+          "right": 357,
+          "bottom": 507.3515625,
+          "left": 33
+        },
+        "color": "rgb(63, 59, 52)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(63, 59, 52) none 3px"
+      },
+      {
+        "text": "截止时间",
+        "tag": "INPUT",
+        "type": "datetime-local",
+        "disabled": false,
+        "rect": {
+          "x": 33,
+          "y": 531.2265625,
+          "width": 324,
+          "height": 38.421875,
+          "top": 531.2265625,
+          "right": 357,
+          "bottom": 569.6484375,
+          "left": 33
+        },
+        "color": "rgb(32, 36, 44)",
+        "background": "rgba(255, 254, 251, 0.82)",
+        "opacity": "1",
+        "outline": "rgb(32, 36, 44) none 3px"
+      },
+      {
+        "text": "指派人",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 299,
+          "y": 579.6484375,
+          "width": 44,
+          "height": 44,
+          "top": 579.6484375,
+          "right": 343,
+          "bottom": 623.6484375,
+          "left": 299
+        },
+        "color": "rgb(127, 102, 33)",
+        "background": "rgba(140, 143, 156, 0.14)",
+        "opacity": "1",
+        "outline": "rgb(127, 102, 33) none 3px"
+      },
+      {
+        "text": "系统管理员\nadmin · 管理部",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 56,
+          "y": 315.6484375,
+          "width": 278,
+          "height": 53.7734375,
+          "top": 315.6484375,
+          "right": 334,
+          "bottom": 369.421875,
+          "left": 56
+        },
+        "color": "rgb(29, 33, 41)",
+        "background": "rgba(250, 246, 236, 0.86)",
+        "opacity": "1",
+        "outline": "rgb(29, 33, 41) none 3px"
+      },
+      {
+        "text": "演示业务主管\ndemo · 业务部",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 56,
+          "y": 375.421875,
+          "width": 278,
+          "height": 53.7734375,
+          "top": 375.421875,
+          "right": 334,
+          "bottom": 429.1953125,
+          "left": 56
+        },
+        "color": "rgb(29, 33, 41)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(29, 33, 41) none 3px"
+      },
+      {
+        "text": "演示采购专员\npurchase · 采购部",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 56,
+          "y": 435.1953125,
+          "width": 278,
+          "height": 53.7734375,
+          "top": 435.1953125,
+          "right": 334,
+          "bottom": 488.96875,
+          "left": 56
+        },
+        "color": "rgb(29, 33, 41)",
+        "background": "rgba(250, 246, 236, 0.86)",
+        "opacity": "1",
+        "outline": "rgb(29, 33, 41) none 3px"
+      },
+      {
+        "text": "演示财务\nfinance · 财务部",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 56,
+          "y": 494.96875,
+          "width": 278,
+          "height": 53.7734375,
+          "top": 494.96875,
+          "right": 334,
+          "bottom": 548.7421875,
+          "left": 56
+        },
+        "color": "rgb(29, 33, 41)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(29, 33, 41) none 3px"
+      },
+      {
+        "text": "演示财务主管\nfinance_manager · 财务部",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 56,
+          "y": 554.7421875,
+          "width": 278,
+          "height": 53.7734375,
+          "top": 554.7421875,
+          "right": 334,
+          "bottom": 608.515625,
+          "left": 56
+        },
+        "color": "rgb(29, 33, 41)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(29, 33, 41) none 3px"
+      },
+      {
+        "text": "演示仓库专员\nwarehouse · 仓储部",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 56,
+          "y": 614.515625,
+          "width": 278,
+          "height": 53.7734375,
+          "top": 614.515625,
+          "right": 334,
+          "bottom": 668.2890625,
+          "left": 56
+        },
+        "color": "rgb(29, 33, 41)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(29, 33, 41) none 3px"
+      },
+      {
+        "text": "演示 QC 专员\nqc · 品质部",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 56,
+          "y": 674.2890625,
+          "width": 278,
+          "height": 53.7734375,
+          "top": 674.2890625,
+          "right": 334,
+          "bottom": 728.0625,
+          "left": 56
+        },
+        "color": "rgb(29, 33, 41)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(29, 33, 41) none 3px"
+      },
+      {
+        "text": "取消",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 190.3125,
+          "y": 653.6484375,
+          "width": 62.5625,
+          "height": 44,
+          "top": 653.6484375,
+          "right": 252.875,
+          "bottom": 697.6484375,
+          "left": 190.3125
+        },
+        "color": "rgb(95, 104, 117)",
+        "background": "rgba(255, 255, 255, 0.84)",
+        "opacity": "1",
+        "outline": "rgb(95, 104, 117) none 3px"
+      },
+      {
+        "text": "新增待办",
+        "tag": "BUTTON",
+        "type": "submit",
+        "disabled": false,
+        "rect": {
+          "x": 260.875,
+          "y": 653.6484375,
+          "width": 97.125,
+          "height": 44,
+          "top": 653.6484375,
+          "right": 358,
+          "bottom": 697.6484375,
+          "left": 260.875
+        },
+        "color": "rgb(255, 255, 255)",
+        "background": "rgb(49, 91, 214)",
+        "opacity": "1",
+        "outline": "rgb(255, 255, 255) none 3px"
+      }
+    ],
+    "active": {
+      "tag": "BUTTON",
+      "name": "演示采购专员\npurchase · 采购部",
+      "outline": "rgb(29, 33, 41) none 3px"
+    },
+    "rows": [],
+    "cards": []
+  },
+  {
+    "id": "assignees-cleared-final-390",
+    "url": "http://localhost:8080/",
+    "viewport": [
+      390,
+      844
+    ],
+    "scroll": [
+      0,
+      0
+    ],
+    "documentHeight": 2201,
+    "rootOverflow": false,
+    "bodyText": "新增待办\n截止时间（可选）\n系统管理员\n系统管理员\nadmin · 管理部\n演示业务主管\ndemo · 业务部\n演示采购专员\npurchase · 采购部\n演示财务\nfinance · 财务部\n演示财务主管\nfinance_manager · 财务部\n演示仓库专员\nwarehouse · 仓储部\n演示 QC 专员\nqc · 品质部\n取消\n新增待办",
+    "bundle": [
+      "http://localhost:8080/assets/index-CZeJiUSp.js"
+    ],
+    "dialogs": [
+      {
+        "name": "_r_1s_",
+        "rect": {
+          "x": 8,
+          "y": 126.3515625,
+          "width": 374,
+          "height": 591.296875,
+          "top": 126.3515625,
+          "right": 382,
+          "bottom": 717.6484375,
+          "left": 8
+        },
+        "scrolls": [
+          {
+            "class": "todo-assignee-menu",
+            "top": 0,
+            "height": 258,
+            "total": 428
+          }
+        ]
+      }
+    ],
+    "fields": [
+      {
+        "label": "标题",
+        "value": "UIQA-CONTINUE-保留草稿-390",
+        "type": "text",
+        "checked": false,
+        "rect": {
+          "x": 33,
+          "y": 185.3515625,
+          "width": 324,
+          "height": 62,
+          "top": 185.3515625,
+          "right": 357,
+          "bottom": 247.3515625,
+          "left": 33
+        }
+      },
+      {
+        "label": "内容",
+        "value": "",
+        "type": "textarea",
+        "rect": {
+          "x": 33,
+          "y": 247.3515625,
+          "width": 324,
+          "height": 260,
+          "top": 247.3515625,
+          "right": 357,
+          "bottom": 507.3515625,
+          "left": 33
+        }
+      },
+      {
+        "label": "截止时间",
+        "value": "",
+        "type": "datetime-local",
+        "checked": false,
+        "rect": {
+          "x": 33,
+          "y": 531.2265625,
+          "width": 324,
+          "height": 38.421875,
+          "top": 531.2265625,
+          "right": 357,
+          "bottom": 569.6484375,
+          "left": 33
+        }
+      }
+    ],
+    "controls": [
+      {
+        "text": "Close",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 326,
+          "y": 138.3515625,
+          "width": 44,
+          "height": 44,
+          "top": 138.3515625,
+          "right": 370,
+          "bottom": 182.3515625,
+          "left": 326
+        },
+        "color": "rgba(0, 0, 0, 0.45)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgba(0, 0, 0, 0.45) none 0px"
+      },
+      {
+        "text": "标题",
+        "tag": "INPUT",
+        "type": "text",
+        "disabled": false,
+        "rect": {
+          "x": 33,
+          "y": 185.3515625,
+          "width": 324,
+          "height": 62,
+          "top": 185.3515625,
+          "right": 357,
+          "bottom": 247.3515625,
+          "left": 33
+        },
+        "color": "rgb(29, 37, 33)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(29, 37, 33) none 3px"
+      },
+      {
+        "text": "内容",
+        "tag": "TEXTAREA",
+        "type": "textarea",
+        "disabled": false,
+        "rect": {
+          "x": 33,
+          "y": 247.3515625,
+          "width": 324,
+          "height": 260,
+          "top": 247.3515625,
+          "right": 357,
+          "bottom": 507.3515625,
+          "left": 33
+        },
+        "color": "rgb(63, 59, 52)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(63, 59, 52) none 3px"
+      },
+      {
+        "text": "截止时间",
+        "tag": "INPUT",
+        "type": "datetime-local",
+        "disabled": false,
+        "rect": {
+          "x": 33,
+          "y": 531.2265625,
+          "width": 324,
+          "height": 38.421875,
+          "top": 531.2265625,
+          "right": 357,
+          "bottom": 569.6484375,
+          "left": 33
+        },
+        "color": "rgb(32, 36, 44)",
+        "background": "rgba(255, 254, 251, 0.82)",
+        "opacity": "1",
+        "outline": "rgb(32, 36, 44) none 3px"
+      },
+      {
+        "text": "指派人",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 299,
+          "y": 579.6484375,
+          "width": 44,
+          "height": 44,
+          "top": 579.6484375,
+          "right": 343,
+          "bottom": 623.6484375,
+          "left": 299
+        },
+        "color": "rgb(127, 102, 33)",
+        "background": "rgba(140, 143, 156, 0.14)",
+        "opacity": "1",
+        "outline": "rgb(127, 102, 33) none 3px"
+      },
+      {
+        "text": "系统管理员\nadmin · 管理部",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 56,
+          "y": 315.6484375,
+          "width": 278,
+          "height": 53.7734375,
+          "top": 315.6484375,
+          "right": 334,
+          "bottom": 369.421875,
+          "left": 56
+        },
+        "color": "rgb(29, 33, 41)",
+        "background": "rgba(250, 246, 236, 0.86)",
+        "opacity": "1",
+        "outline": "rgb(29, 33, 41) none 3px"
+      },
+      {
+        "text": "演示业务主管\ndemo · 业务部",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 56,
+          "y": 375.421875,
+          "width": 278,
+          "height": 53.7734375,
+          "top": 375.421875,
+          "right": 334,
+          "bottom": 429.1953125,
+          "left": 56
+        },
+        "color": "rgb(29, 33, 41)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(29, 33, 41) none 3px"
+      },
+      {
+        "text": "演示采购专员\npurchase · 采购部",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 56,
+          "y": 435.1953125,
+          "width": 278,
+          "height": 53.7734375,
+          "top": 435.1953125,
+          "right": 334,
+          "bottom": 488.96875,
+          "left": 56
+        },
+        "color": "rgb(29, 33, 41)",
+        "background": "rgba(250, 246, 236, 0.86)",
+        "opacity": "1",
+        "outline": "rgb(29, 33, 41) none 3px"
+      },
+      {
+        "text": "演示财务\nfinance · 财务部",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 56,
+          "y": 494.96875,
+          "width": 278,
+          "height": 53.7734375,
+          "top": 494.96875,
+          "right": 334,
+          "bottom": 548.7421875,
+          "left": 56
+        },
+        "color": "rgb(29, 33, 41)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(29, 33, 41) none 3px"
+      },
+      {
+        "text": "演示财务主管\nfinance_manager · 财务部",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 56,
+          "y": 554.7421875,
+          "width": 278,
+          "height": 53.7734375,
+          "top": 554.7421875,
+          "right": 334,
+          "bottom": 608.515625,
+          "left": 56
+        },
+        "color": "rgb(29, 33, 41)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(29, 33, 41) none 3px"
+      },
+      {
+        "text": "演示仓库专员\nwarehouse · 仓储部",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 56,
+          "y": 614.515625,
+          "width": 278,
+          "height": 53.7734375,
+          "top": 614.515625,
+          "right": 334,
+          "bottom": 668.2890625,
+          "left": 56
+        },
+        "color": "rgb(29, 33, 41)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(29, 33, 41) none 3px"
+      },
+      {
+        "text": "演示 QC 专员\nqc · 品质部",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 56,
+          "y": 674.2890625,
+          "width": 278,
+          "height": 53.7734375,
+          "top": 674.2890625,
+          "right": 334,
+          "bottom": 728.0625,
+          "left": 56
+        },
+        "color": "rgb(29, 33, 41)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(29, 33, 41) none 3px"
+      },
+      {
+        "text": "取消",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 190.3125,
+          "y": 653.6484375,
+          "width": 62.5625,
+          "height": 44,
+          "top": 653.6484375,
+          "right": 252.875,
+          "bottom": 697.6484375,
+          "left": 190.3125
+        },
+        "color": "rgb(95, 104, 117)",
+        "background": "rgba(255, 255, 255, 0.84)",
+        "opacity": "1",
+        "outline": "rgb(95, 104, 117) none 3px"
+      },
+      {
+        "text": "新增待办",
+        "tag": "BUTTON",
+        "type": "submit",
+        "disabled": false,
+        "rect": {
+          "x": 260.875,
+          "y": 653.6484375,
+          "width": 97.125,
+          "height": 44,
+          "top": 653.6484375,
+          "right": 358,
+          "bottom": 697.6484375,
+          "left": 260.875
+        },
+        "color": "rgb(255, 255, 255)",
+        "background": "rgb(49, 91, 214)",
+        "opacity": "1",
+        "outline": "rgb(255, 255, 255) none 3px"
+      }
+    ],
+    "active": {
+      "tag": "BUTTON",
+      "name": "演示采购专员\npurchase · 采购部",
+      "outline": "rgb(29, 33, 41) none 3px"
+    },
+    "rows": [],
+    "cards": []
+  },
+  {
+    "id": "reassign-error-final-390",
+    "url": "http://localhost:8080/workspace/todos",
+    "viewport": [
+      390,
+      844
+    ],
+    "scroll": [
+      0,
+      0
+    ],
+    "documentHeight": 855,
+    "rootOverflow": false,
+    "bodyText": "改派\n人员列表加载失败，请重试。当前草稿会保留。\n重试\n新负责人\n取消\n改派",
+    "bundle": [
+      "http://localhost:8080/assets/index-CZeJiUSp.js"
+    ],
+    "dialogs": [
+      {
+        "name": "_r_25_",
+        "rect": {
+          "x": 8,
+          "y": 281.8515625,
+          "width": 374,
+          "height": 280.296875,
+          "top": 281.8515625,
+          "right": 382,
+          "bottom": 562.1484375,
+          "left": 8
+        },
+        "scrolls": []
+      }
+    ],
+    "fields": [
+      {
+        "label": "新负责人",
+        "value": "",
+        "type": "search",
+        "checked": false,
+        "rect": {
+          "x": 43,
+          "y": 445.1484375,
+          "width": 260,
+          "height": 34,
+          "top": 445.1484375,
+          "right": 303,
+          "bottom": 479.1484375,
+          "left": 43
+        }
+      }
+    ],
+    "controls": [
+      {
+        "text": "Close",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 326,
+          "y": 293.8515625,
+          "width": 44,
+          "height": 44,
+          "top": 293.8515625,
+          "right": 370,
+          "bottom": 337.8515625,
+          "left": 326
+        },
+        "color": "rgba(0, 0, 0, 0.45)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgba(0, 0, 0, 0.45) none 0px"
+      },
+      {
+        "text": "重试",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 45,
+          "y": 361.2734375,
+          "width": 300,
+          "height": 44,
+          "top": 361.2734375,
+          "right": 345,
+          "bottom": 405.2734375,
+          "left": 45
+        },
+        "color": "rgb(95, 104, 117)",
+        "background": "rgba(255, 255, 255, 0.84)",
+        "opacity": "1",
+        "outline": "rgb(95, 104, 117) none 3px"
+      },
+      {
+        "text": "新负责人",
+        "tag": "INPUT",
+        "type": "search",
+        "disabled": true,
+        "rect": {
+          "x": 43,
+          "y": 445.1484375,
+          "width": 260,
+          "height": 34,
+          "top": 445.1484375,
+          "right": 303,
+          "bottom": 479.1484375,
+          "left": 43
+        },
+        "color": "rgba(0, 0, 0, 0.88)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgba(0, 0, 0, 0.88) none 0px"
+      },
+      {
+        "text": "取消",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 218.875,
+          "y": 498.1484375,
+          "width": 62.5625,
+          "height": 44,
+          "top": 498.1484375,
+          "right": 281.4375,
+          "bottom": 542.1484375,
+          "left": 218.875
+        },
+        "color": "rgb(95, 104, 117)",
+        "background": "rgba(255, 255, 255, 0.84)",
+        "opacity": "1",
+        "outline": "rgb(95, 104, 117) none 3px"
+      },
+      {
+        "text": "改派",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": true,
+        "rect": {
+          "x": 289.4375,
+          "y": 498.1484375,
+          "width": 68.5625,
+          "height": 44,
+          "top": 498.1484375,
+          "right": 358,
+          "bottom": 542.1484375,
+          "left": 289.4375
+        },
+        "color": "rgb(255, 255, 255)",
+        "background": "rgb(49, 91, 214)",
+        "opacity": "0.45",
+        "outline": "rgb(255, 255, 255) none 3px"
+      }
+    ],
+    "active": {
+      "tag": "BUTTON",
+      "name": "Close",
+      "outline": "rgba(0, 0, 0, 0.45) none 0px"
+    },
+    "rows": [],
+    "cards": []
+  },
+  {
+    "id": "reassign-retry-final-390",
+    "url": "http://localhost:8080/workspace/todos",
+    "viewport": [
+      390,
+      844
+    ],
+    "scroll": [
+      0,
+      0
+    ],
+    "documentHeight": 855,
+    "rootOverflow": false,
+    "bodyText": "改派\n新负责人\n取消\n改派",
+    "bundle": [
+      "http://localhost:8080/assets/index-CZeJiUSp.js"
+    ],
+    "dialogs": [
+      {
+        "name": "_r_25_",
+        "rect": {
+          "x": 8,
+          "y": 320.0625,
+          "width": 374,
+          "height": 203.875,
+          "top": 320.0625,
+          "right": 382,
+          "bottom": 523.9375,
+          "left": 8
+        },
+        "scrolls": []
+      }
+    ],
+    "fields": [
+      {
+        "label": "新负责人",
+        "value": "",
+        "type": "search",
+        "checked": false,
+        "rect": {
+          "x": 43,
+          "y": 406.9375,
+          "width": 260,
+          "height": 34,
+          "top": 406.9375,
+          "right": 303,
+          "bottom": 440.9375,
+          "left": 43
+        }
+      }
+    ],
+    "controls": [
+      {
+        "text": "Close",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 326,
+          "y": 332.0625,
+          "width": 44,
+          "height": 44,
+          "top": 332.0625,
+          "right": 370,
+          "bottom": 376.0625,
+          "left": 326
+        },
+        "color": "rgba(0, 0, 0, 0.45)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgba(0, 0, 0, 0.45) none 0px"
+      },
+      {
+        "text": "新负责人",
+        "tag": "INPUT",
+        "type": "search",
+        "disabled": false,
+        "rect": {
+          "x": 43,
+          "y": 406.9375,
+          "width": 260,
+          "height": 34,
+          "top": 406.9375,
+          "right": 303,
+          "bottom": 440.9375,
+          "left": 43
+        },
+        "color": "rgba(0, 0, 0, 0.88)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgba(0, 0, 0, 0.88) none 0px"
+      },
+      {
+        "text": "取消",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 218.875,
+          "y": 459.9375,
+          "width": 62.5625,
+          "height": 44,
+          "top": 459.9375,
+          "right": 281.4375,
+          "bottom": 503.9375,
+          "left": 218.875
+        },
+        "color": "rgb(95, 104, 117)",
+        "background": "rgba(255, 255, 255, 0.84)",
+        "opacity": "1",
+        "outline": "rgb(95, 104, 117) none 3px"
+      },
+      {
+        "text": "改派",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": true,
+        "rect": {
+          "x": 289.4375,
+          "y": 459.9375,
+          "width": 68.5625,
+          "height": 44,
+          "top": 459.9375,
+          "right": 358,
+          "bottom": 503.9375,
+          "left": 289.4375
+        },
+        "color": "rgb(255, 255, 255)",
+        "background": "rgb(49, 91, 214)",
+        "opacity": "0.45",
+        "outline": "rgb(255, 255, 255) none 3px"
+      }
+    ],
+    "active": {
+      "tag": "BODY",
+      "name": "新裴贸易\n业务管理系统\n导航\n\n业务模块\n\n工作台\n44\n全局待办\n全局业务待办 3\n我创建的 1\n全部类型\n全部时效\n当前结果 1\n任务\t类型\t负责人\t截止时",
+      "outline": "rgb(32, 36, 44) none 3px"
+    },
+    "rows": [],
+    "cards": []
+  },
+  {
+    "id": "reassign-selected-final-390",
+    "url": "http://localhost:8080/workspace/todos",
+    "viewport": [
+      390,
+      844
+    ],
+    "scroll": [
+      0,
+      0
+    ],
+    "documentHeight": 855,
+    "rootOverflow": false,
+    "bodyText": "改派\n新负责人\n演示采购专员 · 采购部\n演示采购专员 · 采购部\n取消\n改派",
+    "bundle": [
+      "http://localhost:8080/assets/index-CZeJiUSp.js"
+    ],
+    "dialogs": [
+      {
+        "name": "_r_25_",
+        "rect": {
+          "x": 8,
+          "y": 320.0625,
+          "width": 374,
+          "height": 203.875,
+          "top": 320.0625,
+          "right": 382,
+          "bottom": 523.9375,
+          "left": 8
+        },
+        "scrolls": []
+      }
+    ],
+    "fields": [
+      {
+        "label": "新负责人",
+        "value": "",
+        "type": "search",
+        "checked": false,
+        "rect": {
+          "x": 43,
+          "y": 406.9375,
+          "width": 260,
+          "height": 34,
+          "top": 406.9375,
+          "right": 303,
+          "bottom": 440.9375,
+          "left": 43
+        }
+      }
+    ],
+    "controls": [
+      {
+        "text": "Close",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 326,
+          "y": 332.0625,
+          "width": 44,
+          "height": 44,
+          "top": 332.0625,
+          "right": 370,
+          "bottom": 376.0625,
+          "left": 326
+        },
+        "color": "rgba(0, 0, 0, 0.45)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgba(0, 0, 0, 0.45) none 0px"
+      },
+      {
+        "text": "新负责人",
+        "tag": "INPUT",
+        "type": "search",
+        "disabled": false,
+        "rect": {
+          "x": 43,
+          "y": 406.9375,
+          "width": 260,
+          "height": 34,
+          "top": 406.9375,
+          "right": 303,
+          "bottom": 440.9375,
+          "left": 43
+        },
+        "color": "rgba(0, 0, 0, 0.88)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgba(0, 0, 0, 0.88) none 0px"
+      },
+      {
+        "text": "取消",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 218.875,
+          "y": 459.9375,
+          "width": 62.5625,
+          "height": 44,
+          "top": 459.9375,
+          "right": 281.4375,
+          "bottom": 503.9375,
+          "left": 218.875
+        },
+        "color": "rgb(95, 104, 117)",
+        "background": "rgba(255, 255, 255, 0.84)",
+        "opacity": "1",
+        "outline": "rgb(95, 104, 117) none 3px"
+      },
+      {
+        "text": "改派",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 289.4375,
+          "y": 459.9375,
+          "width": 68.5625,
+          "height": 44,
+          "top": 459.9375,
+          "right": 358,
+          "bottom": 503.9375,
+          "left": 289.4375
+        },
+        "color": "rgb(255, 255, 255)",
+        "background": "rgb(49, 91, 214)",
+        "opacity": "1",
+        "outline": "rgb(255, 255, 255) none 3px"
+      }
+    ],
+    "active": {
+      "tag": "INPUT",
+      "name": "新负责人",
+      "outline": "rgba(0, 0, 0, 0.88) none 0px"
+    },
+    "rows": [],
+    "cards": []
+  },
+  {
+    "id": "reassign-reopen-final-390",
+    "url": "http://localhost:8080/workspace/todos",
+    "viewport": [
+      390,
+      844
+    ],
+    "scroll": [
+      0,
+      0
+    ],
+    "documentHeight": 855,
+    "rootOverflow": false,
+    "bodyText": "改派\n新负责人\n取消\n改派",
+    "bundle": [
+      "http://localhost:8080/assets/index-CZeJiUSp.js"
+    ],
+    "dialogs": [
+      {
+        "name": "_r_25_",
+        "rect": {
+          "x": 8,
+          "y": 320.0625,
+          "width": 374,
+          "height": 203.875,
+          "top": 320.0625,
+          "right": 382,
+          "bottom": 523.9375,
+          "left": 8
+        },
+        "scrolls": []
+      }
+    ],
+    "fields": [
+      {
+        "label": "新负责人",
+        "value": "",
+        "type": "search",
+        "checked": false,
+        "rect": {
+          "x": 43,
+          "y": 406.9375,
+          "width": 260,
+          "height": 34,
+          "top": 406.9375,
+          "right": 303,
+          "bottom": 440.9375,
+          "left": 43
+        }
+      }
+    ],
+    "controls": [
+      {
+        "text": "Close",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 326,
+          "y": 332.0625,
+          "width": 44,
+          "height": 44,
+          "top": 332.0625,
+          "right": 370,
+          "bottom": 376.0625,
+          "left": 326
+        },
+        "color": "rgba(0, 0, 0, 0.45)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgba(0, 0, 0, 0.45) none 0px"
+      },
+      {
+        "text": "新负责人",
+        "tag": "INPUT",
+        "type": "search",
+        "disabled": false,
+        "rect": {
+          "x": 43,
+          "y": 406.9375,
+          "width": 260,
+          "height": 34,
+          "top": 406.9375,
+          "right": 303,
+          "bottom": 440.9375,
+          "left": 43
+        },
+        "color": "rgba(0, 0, 0, 0.88)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgba(0, 0, 0, 0.88) none 0px"
+      },
+      {
+        "text": "取消",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 218.875,
+          "y": 459.9375,
+          "width": 62.5625,
+          "height": 44,
+          "top": 459.9375,
+          "right": 281.4375,
+          "bottom": 503.9375,
+          "left": 218.875
+        },
+        "color": "rgb(95, 104, 117)",
+        "background": "rgba(255, 255, 255, 0.84)",
+        "opacity": "1",
+        "outline": "rgb(95, 104, 117) none 3px"
+      },
+      {
+        "text": "改派",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": true,
+        "rect": {
+          "x": 289.4375,
+          "y": 459.9375,
+          "width": 68.5625,
+          "height": 44,
+          "top": 459.9375,
+          "right": 358,
+          "bottom": 503.9375,
+          "left": 289.4375
+        },
+        "color": "rgb(255, 255, 255)",
+        "background": "rgb(49, 91, 214)",
+        "opacity": "0.45",
+        "outline": "rgb(255, 255, 255) none 3px"
+      }
+    ],
+    "active": {
+      "tag": "DIV",
+      "name": "改派\n新负责人\n取消\n改派",
+      "outline": "rgba(0, 0, 0, 0.88) none 3px"
+    },
+    "rows": [],
+    "cards": []
+  }
+]

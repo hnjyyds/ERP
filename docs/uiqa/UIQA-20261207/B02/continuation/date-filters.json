@@ -1,0 +1,1244 @@
+[
+  {
+    "id": "sample-requests-date-1440-match",
+    "url": "http://localhost:8080/sample/requests?date_from=2026-11-01&date_to=2026-11-30",
+    "viewport": [
+      1440,
+      900
+    ],
+    "dates": [
+      {
+        "value": "2026-11-01",
+        "label": "打样起始日期",
+        "rect": {
+          "x": 850.25,
+          "y": 257.4453125,
+          "width": 152.9609375,
+          "height": 36,
+          "top": 257.4453125,
+          "right": 1003.2109375,
+          "bottom": 293.4453125,
+          "left": 850.25
+        }
+      },
+      {
+        "value": "2026-11-30",
+        "label": "打样截止日期",
+        "rect": {
+          "x": 1015.2109375,
+          "y": 257.4453125,
+          "width": 152.9609375,
+          "height": 36,
+          "top": 257.4453125,
+          "right": 1168.171875,
+          "bottom": 293.4453125,
+          "left": 1015.2109375
+        }
+      }
+    ],
+    "rows": [
+      "SR-W3C3DV\t-\tQA261112 测试客户\tQA261112 验收测试围巾\t内部打样\t已完成\t2026-11-20\t\n查看详情"
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\nQC 中心\n我的 QC 任务\n跟单中心\n样品登记\n打样管理\n寄样管理\n仓库\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n打样管理\n41\n打样单\n1\n进行中\n0\n进度记录\n2\n费用记录\n0\n打样单列表\n打样搜索\n打样状态筛选\n全部状态\n客户\n输入客户编号或名称\n打样起始日期\n打样截止日期\n查询\n新增打样单\n打样单号\t报价号\t客户\t产品\t去向\t状态\t要求完成\t入口\nSR-W3C3DV\t-\tQA261112 测试客户\tQA261112 验收测试围巾\t内部打样\t已完成\t2026-11-20\t\n查看详情\n共 1 条\n1\n50 条/页",
+    "requests": [
+      "http://localhost:8080/api/v1/sample/requests?limit=50&offset=0",
+      "http://localhost:8080/api/v1/sample/requests?date_from=2026-11-01&date_to=2026-11-30&limit=50&offset=0"
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-CvHlVXWm.js"
+    ]
+  },
+  {
+    "id": "sample-requests-date-1440-refresh",
+    "url": "http://localhost:8080/sample/requests?date_from=2026-11-01&date_to=2026-11-30",
+    "viewport": [
+      1440,
+      900
+    ],
+    "dates": [
+      {
+        "value": "2026-11-01",
+        "label": "打样起始日期",
+        "rect": {
+          "x": 850.25,
+          "y": 257.4453125,
+          "width": 152.9609375,
+          "height": 36,
+          "top": 257.4453125,
+          "right": 1003.2109375,
+          "bottom": 293.4453125,
+          "left": 850.25
+        }
+      },
+      {
+        "value": "2026-11-30",
+        "label": "打样截止日期",
+        "rect": {
+          "x": 1015.2109375,
+          "y": 257.4453125,
+          "width": 152.9609375,
+          "height": 36,
+          "top": 257.4453125,
+          "right": 1168.171875,
+          "bottom": 293.4453125,
+          "left": 1015.2109375
+        }
+      }
+    ],
+    "rows": [
+      "SR-W3C3DV\t-\tQA261112 测试客户\tQA261112 验收测试围巾\t内部打样\t已完成\t2026-11-20\t\n查看详情"
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\nQC 中心\n我的 QC 任务\n跟单中心\n样品登记\n打样管理\n寄样管理\n仓库\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n打样管理\n41\n打样单\n1\n进行中\n0\n进度记录\n2\n费用记录\n0\n打样单列表\n打样搜索\n打样状态筛选\n全部状态\n客户\n输入客户编号或名称\n打样起始日期\n打样截止日期\n查询\n新增打样单\n打样单号\t报价号\t客户\t产品\t去向\t状态\t要求完成\t入口\nSR-W3C3DV\t-\tQA261112 测试客户\tQA261112 验收测试围巾\t内部打样\t已完成\t2026-11-20\t\n查看详情\n共 1 条\n1\n50 条/页",
+    "requests": [
+      "http://localhost:8080/api/v1/sample/requests?date_from=2026-11-01&date_to=2026-11-30&limit=50&offset=0"
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-CvHlVXWm.js"
+    ]
+  },
+  {
+    "id": "sample-requests-date-1440-empty",
+    "url": "http://localhost:8080/sample/requests?date_from=2026-12-01&date_to=2026-12-31",
+    "viewport": [
+      1440,
+      900
+    ],
+    "dates": [
+      {
+        "value": "2026-12-01",
+        "label": "打样起始日期",
+        "rect": {
+          "x": 850.25,
+          "y": 257.4453125,
+          "width": 152.9609375,
+          "height": 36,
+          "top": 257.4453125,
+          "right": 1003.2109375,
+          "bottom": 293.4453125,
+          "left": 850.25
+        }
+      },
+      {
+        "value": "2026-12-31",
+        "label": "打样截止日期",
+        "rect": {
+          "x": 1015.2109375,
+          "y": 257.4453125,
+          "width": 152.9609375,
+          "height": 36,
+          "top": 257.4453125,
+          "right": 1168.171875,
+          "bottom": 293.4453125,
+          "left": 1015.2109375
+        }
+      }
+    ],
+    "rows": [],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\nQC 中心\n我的 QC 任务\n跟单中心\n样品登记\n打样管理\n寄样管理\n仓库\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n打样管理\n41\n打样单\n0\n进行中\n0\n进度记录\n0\n费用记录\n0\n打样单列表\n打样搜索\n打样状态筛选\n全部状态\n客户\n输入客户编号或名称\n打样起始日期\n打样截止日期\n查询\n新增打样单\n打样单号\t报价号\t客户\t产品\t去向\t状态\t要求完成\t入口\n\n\n没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选",
+    "requests": [
+      "http://localhost:8080/api/v1/sample/requests?date_from=2026-11-01&date_to=2026-11-30&limit=50&offset=0",
+      "http://localhost:8080/api/v1/sample/requests?date_from=2026-12-01&date_to=2026-12-31&limit=50&offset=0"
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-CvHlVXWm.js"
+    ]
+  },
+  {
+    "id": "sample-requests-date-1440-reset",
+    "url": "http://localhost:8080/sample/requests",
+    "viewport": [
+      1440,
+      900
+    ],
+    "dates": [
+      {
+        "value": "",
+        "label": "打样起始日期",
+        "rect": {
+          "x": 850.25,
+          "y": 257.4453125,
+          "width": 152.9609375,
+          "height": 36,
+          "top": 257.4453125,
+          "right": 1003.2109375,
+          "bottom": 293.4453125,
+          "left": 850.25
+        }
+      },
+      {
+        "value": "",
+        "label": "打样截止日期",
+        "rect": {
+          "x": 1015.2109375,
+          "y": 257.4453125,
+          "width": 152.9609375,
+          "height": 36,
+          "top": 257.4453125,
+          "right": 1168.171875,
+          "bottom": 293.4453125,
+          "left": 1015.2109375
+        }
+      }
+    ],
+    "rows": [
+      "SR-W3C3DV\t-\tQA261112 测试客户\tQA261112 验收测试围巾\t内部打样\t已完成\t2026-11-20\t\n查看详情"
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\nQC 中心\n我的 QC 任务\n跟单中心\n样品登记\n打样管理\n寄样管理\n仓库\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n打样管理\n41\n打样单\n1\n进行中\n0\n进度记录\n2\n费用记录\n0\n打样单列表\n打样搜索\n打样状态筛选\n全部状态\n客户\n输入客户编号或名称\n打样起始日期\n打样截止日期\n查询\n新增打样单\n打样单号\t报价号\t客户\t产品\t去向\t状态\t要求完成\t入口\nSR-W3C3DV\t-\tQA261112 测试客户\tQA261112 验收测试围巾\t内部打样\t已完成\t2026-11-20\t\n查看详情\n共 1 条\n1\n50 条/页",
+    "requests": [
+      "http://localhost:8080/api/v1/sample/requests?date_from=2026-11-01&date_to=2026-11-30&limit=50&offset=0",
+      "http://localhost:8080/api/v1/sample/requests?date_from=2026-12-01&date_to=2026-12-31&limit=50&offset=0",
+      "http://localhost:8080/api/v1/sample/requests?limit=50&offset=0"
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-CvHlVXWm.js"
+    ]
+  },
+  {
+    "id": "sample-requests-date-1280-match",
+    "url": "http://localhost:8080/sample/requests?date_from=2026-11-01&date_to=2026-11-30",
+    "viewport": [
+      1280,
+      720
+    ],
+    "dates": [
+      {
+        "value": "2026-11-01",
+        "label": "打样起始日期",
+        "rect": {
+          "x": 895.34375,
+          "y": 257.4453125,
+          "width": 164.828125,
+          "height": 36,
+          "top": 257.4453125,
+          "right": 1060.171875,
+          "bottom": 293.4453125,
+          "left": 895.34375
+        }
+      },
+      {
+        "value": "2026-11-30",
+        "label": "打样截止日期",
+        "rect": {
+          "x": 1072.171875,
+          "y": 257.4453125,
+          "width": 164.828125,
+          "height": 36,
+          "top": 257.4453125,
+          "right": 1237,
+          "bottom": 293.4453125,
+          "left": 1072.171875
+        }
+      }
+    ],
+    "rows": [
+      "SR-W3C3DV\t-\tQA261112 测试客户\tQA261112 验收测试围巾\t内部打样\t已完成\t2026-11-20\t\n查看详情"
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\nQC 中心\n我的 QC 任务\n跟单中心\n样品登记\n打样管理\n寄样管理\n仓库\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n打样管理\n41\n打样单\n1\n进行中\n0\n进度记录\n2\n费用记录\n0\n打样单列表\n打样搜索\n打样状态筛选\n全部状态\n客户\n输入客户编号或名称\n打样起始日期\n打样截止日期\n查询\n新增打样单\n打样单号\t报价号\t客户\t产品\t去向\t状态\t要求完成\t入口\nSR-W3C3DV\t-\tQA261112 测试客户\tQA261112 验收测试围巾\t内部打样\t已完成\t2026-11-20\t\n查看详情\n共 1 条\n1\n50 条/页",
+    "requests": [
+      "http://localhost:8080/api/v1/sample/requests?limit=50&offset=0",
+      "http://localhost:8080/api/v1/sample/requests?date_from=2026-11-01&date_to=2026-11-30&limit=50&offset=0"
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-CvHlVXWm.js"
+    ]
+  },
+  {
+    "id": "sample-requests-date-1280-refresh",
+    "url": "http://localhost:8080/sample/requests?date_from=2026-11-01&date_to=2026-11-30",
+    "viewport": [
+      1280,
+      720
+    ],
+    "dates": [
+      {
+        "value": "2026-11-01",
+        "label": "打样起始日期",
+        "rect": {
+          "x": 895.34375,
+          "y": 257.4453125,
+          "width": 164.828125,
+          "height": 36,
+          "top": 257.4453125,
+          "right": 1060.171875,
+          "bottom": 293.4453125,
+          "left": 895.34375
+        }
+      },
+      {
+        "value": "2026-11-30",
+        "label": "打样截止日期",
+        "rect": {
+          "x": 1072.171875,
+          "y": 257.4453125,
+          "width": 164.828125,
+          "height": 36,
+          "top": 257.4453125,
+          "right": 1237,
+          "bottom": 293.4453125,
+          "left": 1072.171875
+        }
+      }
+    ],
+    "rows": [
+      "SR-W3C3DV\t-\tQA261112 测试客户\tQA261112 验收测试围巾\t内部打样\t已完成\t2026-11-20\t\n查看详情"
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\nQC 中心\n我的 QC 任务\n跟单中心\n样品登记\n打样管理\n寄样管理\n仓库\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n打样管理\n41\n打样单\n1\n进行中\n0\n进度记录\n2\n费用记录\n0\n打样单列表\n打样搜索\n打样状态筛选\n全部状态\n客户\n输入客户编号或名称\n打样起始日期\n打样截止日期\n查询\n新增打样单\n打样单号\t报价号\t客户\t产品\t去向\t状态\t要求完成\t入口\nSR-W3C3DV\t-\tQA261112 测试客户\tQA261112 验收测试围巾\t内部打样\t已完成\t2026-11-20\t\n查看详情\n共 1 条\n1\n50 条/页",
+    "requests": [
+      "http://localhost:8080/api/v1/sample/requests?date_from=2026-11-01&date_to=2026-11-30&limit=50&offset=0"
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-CvHlVXWm.js"
+    ]
+  },
+  {
+    "id": "sample-requests-date-1280-empty",
+    "url": "http://localhost:8080/sample/requests?date_from=2026-12-01&date_to=2026-12-31",
+    "viewport": [
+      1280,
+      720
+    ],
+    "dates": [
+      {
+        "value": "2026-12-01",
+        "label": "打样起始日期",
+        "rect": {
+          "x": 895.34375,
+          "y": 257.4453125,
+          "width": 164.828125,
+          "height": 36,
+          "top": 257.4453125,
+          "right": 1060.171875,
+          "bottom": 293.4453125,
+          "left": 895.34375
+        }
+      },
+      {
+        "value": "2026-12-31",
+        "label": "打样截止日期",
+        "rect": {
+          "x": 1072.171875,
+          "y": 257.4453125,
+          "width": 164.828125,
+          "height": 36,
+          "top": 257.4453125,
+          "right": 1237,
+          "bottom": 293.4453125,
+          "left": 1072.171875
+        }
+      }
+    ],
+    "rows": [],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\nQC 中心\n我的 QC 任务\n跟单中心\n样品登记\n打样管理\n寄样管理\n仓库\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n打样管理\n41\n打样单\n0\n进行中\n0\n进度记录\n0\n费用记录\n0\n打样单列表\n打样搜索\n打样状态筛选\n全部状态\n客户\n输入客户编号或名称\n打样起始日期\n打样截止日期\n查询\n新增打样单\n打样单号\t报价号\t客户\t产品\t去向\t状态\t要求完成\t入口\n\n\n没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选",
+    "requests": [
+      "http://localhost:8080/api/v1/sample/requests?date_from=2026-11-01&date_to=2026-11-30&limit=50&offset=0",
+      "http://localhost:8080/api/v1/sample/requests?date_from=2026-12-01&date_to=2026-12-31&limit=50&offset=0"
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-CvHlVXWm.js"
+    ]
+  },
+  {
+    "id": "sample-requests-date-1280-reset",
+    "url": "http://localhost:8080/sample/requests",
+    "viewport": [
+      1280,
+      720
+    ],
+    "dates": [
+      {
+        "value": "",
+        "label": "打样起始日期",
+        "rect": {
+          "x": 895.34375,
+          "y": 257.4453125,
+          "width": 164.828125,
+          "height": 36,
+          "top": 257.4453125,
+          "right": 1060.171875,
+          "bottom": 293.4453125,
+          "left": 895.34375
+        }
+      },
+      {
+        "value": "",
+        "label": "打样截止日期",
+        "rect": {
+          "x": 1072.171875,
+          "y": 257.4453125,
+          "width": 164.828125,
+          "height": 36,
+          "top": 257.4453125,
+          "right": 1237,
+          "bottom": 293.4453125,
+          "left": 1072.171875
+        }
+      }
+    ],
+    "rows": [
+      "SR-W3C3DV\t-\tQA261112 测试客户\tQA261112 验收测试围巾\t内部打样\t已完成\t2026-11-20\t\n查看详情"
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\nQC 中心\n我的 QC 任务\n跟单中心\n样品登记\n打样管理\n寄样管理\n仓库\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n打样管理\n41\n打样单\n1\n进行中\n0\n进度记录\n2\n费用记录\n0\n打样单列表\n打样搜索\n打样状态筛选\n全部状态\n客户\n输入客户编号或名称\n打样起始日期\n打样截止日期\n查询\n新增打样单\n打样单号\t报价号\t客户\t产品\t去向\t状态\t要求完成\t入口\nSR-W3C3DV\t-\tQA261112 测试客户\tQA261112 验收测试围巾\t内部打样\t已完成\t2026-11-20\t\n查看详情\n共 1 条\n1\n50 条/页",
+    "requests": [
+      "http://localhost:8080/api/v1/sample/requests?date_from=2026-11-01&date_to=2026-11-30&limit=50&offset=0",
+      "http://localhost:8080/api/v1/sample/requests?date_from=2026-12-01&date_to=2026-12-31&limit=50&offset=0",
+      "http://localhost:8080/api/v1/sample/requests?limit=50&offset=0"
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-CvHlVXWm.js"
+    ]
+  },
+  {
+    "id": "sample-requests-date-390-match",
+    "url": "http://localhost:8080/sample/requests?date_from=2026-11-01&date_to=2026-11-30",
+    "viewport": [
+      390,
+      844
+    ],
+    "dates": [
+      {
+        "value": "2026-11-01",
+        "label": "打样起始日期",
+        "rect": {
+          "x": 33,
+          "y": 549.2890625,
+          "width": 156,
+          "height": 44,
+          "top": 549.2890625,
+          "right": 189,
+          "bottom": 593.2890625,
+          "left": 33
+        }
+      },
+      {
+        "value": "2026-11-30",
+        "label": "打样截止日期",
+        "rect": {
+          "x": 201,
+          "y": 549.2890625,
+          "width": 156,
+          "height": 44,
+          "top": 549.2890625,
+          "right": 357,
+          "bottom": 593.2890625,
+          "left": 201
+        }
+      }
+    ],
+    "rows": [
+      "SR-W3C3DV\t-\tQA261112 测试客户\tQA261112 验收测试围巾\t内部打样\t已完成\t2026-11-20\t\n查看详情"
+    ],
+    "text": "新裴贸易\n业务管理系统\n导航\n\n业务模块\n\n打样管理\n41\n打样单\n1\n进行中\n0\n进度记录\n2\n费用记录\n0\n打样单列表\n打样搜索\n打样状态筛选\n全部状态\n客户\n输入客户编号或名称\n打样起始日期\n打样截止日期\n查询\n新增打样单\n打样单号\t报价号\t客户\t产品\t去向\t状态\t要求完成\t入口\nSR-W3C3DV\t-\tQA261112 测试客户\tQA261112 验收测试围巾\t内部打样\t已完成\t2026-11-20\t\n查看详情\n共 1 条\n1",
+    "requests": [
+      "http://localhost:8080/api/v1/sample/requests?limit=50&offset=0",
+      "http://localhost:8080/api/v1/sample/requests?date_from=2026-11-01&date_to=2026-11-30&limit=50&offset=0"
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-CvHlVXWm.js"
+    ]
+  },
+  {
+    "id": "sample-requests-date-390-refresh",
+    "url": "http://localhost:8080/sample/requests?date_from=2026-11-01&date_to=2026-11-30",
+    "viewport": [
+      390,
+      844
+    ],
+    "dates": [
+      {
+        "value": "2026-11-01",
+        "label": "打样起始日期",
+        "rect": {
+          "x": 33,
+          "y": 549.2890625,
+          "width": 156,
+          "height": 44,
+          "top": 549.2890625,
+          "right": 189,
+          "bottom": 593.2890625,
+          "left": 33
+        }
+      },
+      {
+        "value": "2026-11-30",
+        "label": "打样截止日期",
+        "rect": {
+          "x": 201,
+          "y": 549.2890625,
+          "width": 156,
+          "height": 44,
+          "top": 549.2890625,
+          "right": 357,
+          "bottom": 593.2890625,
+          "left": 201
+        }
+      }
+    ],
+    "rows": [
+      "SR-W3C3DV\t-\tQA261112 测试客户\tQA261112 验收测试围巾\t内部打样\t已完成\t2026-11-20\t\n查看详情"
+    ],
+    "text": "新裴贸易\n业务管理系统\n导航\n\n业务模块\n\n打样管理\n41\n打样单\n1\n进行中\n0\n进度记录\n2\n费用记录\n0\n打样单列表\n打样搜索\n打样状态筛选\n全部状态\n客户\n输入客户编号或名称\n打样起始日期\n打样截止日期\n查询\n新增打样单\n打样单号\t报价号\t客户\t产品\t去向\t状态\t要求完成\t入口\nSR-W3C3DV\t-\tQA261112 测试客户\tQA261112 验收测试围巾\t内部打样\t已完成\t2026-11-20\t\n查看详情\n共 1 条\n1",
+    "requests": [
+      "http://localhost:8080/api/v1/sample/requests?date_from=2026-11-01&date_to=2026-11-30&limit=50&offset=0"
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-CvHlVXWm.js"
+    ]
+  },
+  {
+    "id": "sample-requests-date-390-empty",
+    "url": "http://localhost:8080/sample/requests?date_from=2026-12-01&date_to=2026-12-31",
+    "viewport": [
+      390,
+      844
+    ],
+    "dates": [
+      {
+        "value": "2026-12-01",
+        "label": "打样起始日期",
+        "rect": {
+          "x": 33,
+          "y": 549.2890625,
+          "width": 156,
+          "height": 44,
+          "top": 549.2890625,
+          "right": 189,
+          "bottom": 593.2890625,
+          "left": 33
+        }
+      },
+      {
+        "value": "2026-12-31",
+        "label": "打样截止日期",
+        "rect": {
+          "x": 201,
+          "y": 549.2890625,
+          "width": 156,
+          "height": 44,
+          "top": 549.2890625,
+          "right": 357,
+          "bottom": 593.2890625,
+          "left": 201
+        }
+      }
+    ],
+    "rows": [],
+    "text": "新裴贸易\n业务管理系统\n导航\n\n业务模块\n\n打样管理\n41\n打样单\n0\n进行中\n0\n进度记录\n0\n费用记录\n0\n打样单列表\n打样搜索\n打样状态筛选\n全部状态\n客户\n输入客户编号或名称\n打样起始日期\n打样截止日期\n查询\n新增打样单\n打样单号\t报价号\t客户\t产品\t去向\t状态\t要求完成\t入口\n\n\n没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选",
+    "requests": [
+      "http://localhost:8080/api/v1/sample/requests?date_from=2026-11-01&date_to=2026-11-30&limit=50&offset=0",
+      "http://localhost:8080/api/v1/sample/requests?date_from=2026-12-01&date_to=2026-12-31&limit=50&offset=0"
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-CvHlVXWm.js"
+    ]
+  },
+  {
+    "id": "sample-requests-date-390-reset",
+    "url": "http://localhost:8080/sample/requests",
+    "viewport": [
+      390,
+      844
+    ],
+    "dates": [
+      {
+        "value": "",
+        "label": "打样起始日期",
+        "rect": {
+          "x": 33,
+          "y": 442.2890625,
+          "width": 156,
+          "height": 44,
+          "top": 442.2890625,
+          "right": 189,
+          "bottom": 486.2890625,
+          "left": 33
+        }
+      },
+      {
+        "value": "",
+        "label": "打样截止日期",
+        "rect": {
+          "x": 201,
+          "y": 442.2890625,
+          "width": 156,
+          "height": 44,
+          "top": 442.2890625,
+          "right": 357,
+          "bottom": 486.2890625,
+          "left": 201
+        }
+      }
+    ],
+    "rows": [
+      "SR-W3C3DV\t-\tQA261112 测试客户\tQA261112 验收测试围巾\t内部打样\t已完成\t2026-11-20\t\n查看详情"
+    ],
+    "text": "新裴贸易\n业务管理系统\n导航\n\n业务模块\n\n打样管理\n41\n打样单\n1\n进行中\n0\n进度记录\n2\n费用记录\n0\n打样单列表\n打样搜索\n打样状态筛选\n全部状态\n客户\n输入客户编号或名称\n打样起始日期\n打样截止日期\n查询\n新增打样单\n打样单号\t报价号\t客户\t产品\t去向\t状态\t要求完成\t入口\nSR-W3C3DV\t-\tQA261112 测试客户\tQA261112 验收测试围巾\t内部打样\t已完成\t2026-11-20\t\n查看详情\n共 1 条\n1",
+    "requests": [
+      "http://localhost:8080/api/v1/sample/requests?date_from=2026-11-01&date_to=2026-11-30&limit=50&offset=0",
+      "http://localhost:8080/api/v1/sample/requests?date_from=2026-12-01&date_to=2026-12-31&limit=50&offset=0",
+      "http://localhost:8080/api/v1/sample/requests?limit=50&offset=0"
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-CvHlVXWm.js"
+    ]
+  },
+  {
+    "id": "sample-deliveries-date-1440-match",
+    "url": "http://localhost:8080/sample/deliveries?date_from=2026-11-01&date_to=2026-11-30",
+    "viewport": [
+      1440,
+      900
+    ],
+    "dates": [
+      {
+        "value": "2026-11-01",
+        "label": "寄样起始日期",
+        "rect": {
+          "x": 1060.296875,
+          "y": 257.4453125,
+          "width": 162.3515625,
+          "height": 36,
+          "top": 257.4453125,
+          "right": 1222.6484375,
+          "bottom": 293.4453125,
+          "left": 1060.296875
+        }
+      },
+      {
+        "value": "2026-11-30",
+        "label": "寄样截止日期",
+        "rect": {
+          "x": 1234.6484375,
+          "y": 257.4453125,
+          "width": 162.3515625,
+          "height": 36,
+          "top": 257.4453125,
+          "right": 1397,
+          "bottom": 293.4453125,
+          "left": 1234.6484375
+        }
+      }
+    ],
+    "rows": [
+      "SD-CXE849\t已寄出\tQA261112 测试客户\tQA261112-MOCK / QA261112-NOT-SHIPPED\t-\tUSD 0.00\t\n查看详情"
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\nQC 中心\n我的 QC 任务\n跟单中心\n样品登记\n打样管理\n寄样管理\n仓库\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n寄样管理\n41\n寄样单\n1\n待审核\n0\n已审核\n1\n寄样数量\n1\n费用\nUSD 0.00\n寄样单列表\n寄样搜索\n审核状态\n全部状态\n客户\n输入客户编号或名称\n快递公司\n寄样起始日期\n寄样截止日期\n查询\n导出寄样\n新增寄样单\n寄样单号\t状态\t客户\t快递\t报价单\t费用\t入口\nSD-CXE849\t已寄出\tQA261112 测试客户\tQA261112-MOCK / QA261112-NOT-SHIPPED\t-\tUSD 0.00\t\n查看详情\n共 1 条\n1\n50 条/页",
+    "requests": [
+      "http://localhost:8080/api/v1/sample/deliveries/fee-statistics",
+      "http://localhost:8080/api/v1/sample/deliveries?limit=50&offset=0",
+      "http://localhost:8080/api/v1/sample/deliveries/statistics",
+      "http://localhost:8080/api/v1/sample/deliveries/history/sample/46e58577-8651-45a6-b60d-984d2ab9be83",
+      "http://localhost:8080/api/v1/sample/deliveries/quote-history?customer_id=9d46eb62-a60a-49c1-92e2-bf4f4240884d&product_id=cc65c401-22e4-4a77-8b77-eab59be3e228",
+      "http://localhost:8080/api/v1/sample/deliveries?date_from=2026-11-01&date_to=2026-11-30&limit=50&offset=0",
+      "http://localhost:8080/api/v1/sample/deliveries/fee-statistics?date_from=2026-11-01&date_to=2026-11-30",
+      "http://localhost:8080/api/v1/sample/deliveries/statistics?date_from=2026-11-01&date_to=2026-11-30"
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-CvHlVXWm.js"
+    ]
+  },
+  {
+    "id": "sample-deliveries-date-1440-refresh",
+    "url": "http://localhost:8080/sample/deliveries?date_from=2026-11-01&date_to=2026-11-30",
+    "viewport": [
+      1440,
+      900
+    ],
+    "dates": [
+      {
+        "value": "2026-11-01",
+        "label": "寄样起始日期",
+        "rect": {
+          "x": 1060.296875,
+          "y": 257.4453125,
+          "width": 162.3515625,
+          "height": 36,
+          "top": 257.4453125,
+          "right": 1222.6484375,
+          "bottom": 293.4453125,
+          "left": 1060.296875
+        }
+      },
+      {
+        "value": "2026-11-30",
+        "label": "寄样截止日期",
+        "rect": {
+          "x": 1234.6484375,
+          "y": 257.4453125,
+          "width": 162.3515625,
+          "height": 36,
+          "top": 257.4453125,
+          "right": 1397,
+          "bottom": 293.4453125,
+          "left": 1234.6484375
+        }
+      }
+    ],
+    "rows": [
+      "SD-CXE849\t已寄出\tQA261112 测试客户\tQA261112-MOCK / QA261112-NOT-SHIPPED\t-\tUSD 0.00\t\n查看详情"
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\nQC 中心\n我的 QC 任务\n跟单中心\n样品登记\n打样管理\n寄样管理\n仓库\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n寄样管理\n41\n寄样单\n1\n待审核\n0\n已审核\n1\n寄样数量\n1\n费用\nUSD 0.00\n寄样单列表\n寄样搜索\n审核状态\n全部状态\n客户\n输入客户编号或名称\n快递公司\n寄样起始日期\n寄样截止日期\n查询\n导出寄样\n新增寄样单\n寄样单号\t状态\t客户\t快递\t报价单\t费用\t入口\nSD-CXE849\t已寄出\tQA261112 测试客户\tQA261112-MOCK / QA261112-NOT-SHIPPED\t-\tUSD 0.00\t\n查看详情\n共 1 条\n1\n50 条/页",
+    "requests": [
+      "http://localhost:8080/api/v1/sample/deliveries/fee-statistics?date_from=2026-11-01&date_to=2026-11-30",
+      "http://localhost:8080/api/v1/sample/deliveries/statistics?date_from=2026-11-01&date_to=2026-11-30",
+      "http://localhost:8080/api/v1/sample/deliveries?date_from=2026-11-01&date_to=2026-11-30&limit=50&offset=0",
+      "http://localhost:8080/api/v1/sample/deliveries/history/sample/46e58577-8651-45a6-b60d-984d2ab9be83",
+      "http://localhost:8080/api/v1/sample/deliveries/quote-history?customer_id=9d46eb62-a60a-49c1-92e2-bf4f4240884d&product_id=cc65c401-22e4-4a77-8b77-eab59be3e228"
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-CvHlVXWm.js"
+    ]
+  },
+  {
+    "id": "sample-deliveries-date-1440-empty",
+    "url": "http://localhost:8080/sample/deliveries?date_from=2026-12-01&date_to=2026-12-31",
+    "viewport": [
+      1440,
+      900
+    ],
+    "dates": [
+      {
+        "value": "2026-12-01",
+        "label": "寄样起始日期",
+        "rect": {
+          "x": 1060.296875,
+          "y": 257.4453125,
+          "width": 162.3515625,
+          "height": 36,
+          "top": 257.4453125,
+          "right": 1222.6484375,
+          "bottom": 293.4453125,
+          "left": 1060.296875
+        }
+      },
+      {
+        "value": "2026-12-31",
+        "label": "寄样截止日期",
+        "rect": {
+          "x": 1234.6484375,
+          "y": 257.4453125,
+          "width": 162.3515625,
+          "height": 36,
+          "top": 257.4453125,
+          "right": 1397,
+          "bottom": 293.4453125,
+          "left": 1234.6484375
+        }
+      }
+    ],
+    "rows": [],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\nQC 中心\n我的 QC 任务\n跟单中心\n样品登记\n打样管理\n寄样管理\n仓库\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n寄样管理\n41\n寄样单\n0\n待审核\n0\n已审核\n0\n寄样数量\n0\n费用\nUSD 0.00\n寄样单列表\n寄样搜索\n审核状态\n全部状态\n客户\n输入客户编号或名称\n快递公司\n寄样起始日期\n寄样截止日期\n查询\n导出寄样\n新增寄样单\n寄样单号\t状态\t客户\t快递\t报价单\t费用\t入口\n\n\n没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选",
+    "requests": [
+      "http://localhost:8080/api/v1/sample/deliveries/fee-statistics?date_from=2026-11-01&date_to=2026-11-30",
+      "http://localhost:8080/api/v1/sample/deliveries/statistics?date_from=2026-11-01&date_to=2026-11-30",
+      "http://localhost:8080/api/v1/sample/deliveries?date_from=2026-11-01&date_to=2026-11-30&limit=50&offset=0",
+      "http://localhost:8080/api/v1/sample/deliveries/history/sample/46e58577-8651-45a6-b60d-984d2ab9be83",
+      "http://localhost:8080/api/v1/sample/deliveries/quote-history?customer_id=9d46eb62-a60a-49c1-92e2-bf4f4240884d&product_id=cc65c401-22e4-4a77-8b77-eab59be3e228",
+      "http://localhost:8080/api/v1/sample/deliveries?date_from=2026-12-01&date_to=2026-12-31&limit=50&offset=0",
+      "http://localhost:8080/api/v1/sample/deliveries/fee-statistics?date_from=2026-12-01&date_to=2026-12-31",
+      "http://localhost:8080/api/v1/sample/deliveries/statistics?date_from=2026-12-01&date_to=2026-12-31"
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-CvHlVXWm.js"
+    ]
+  },
+  {
+    "id": "sample-deliveries-date-1440-reset",
+    "url": "http://localhost:8080/sample/deliveries",
+    "viewport": [
+      1440,
+      900
+    ],
+    "dates": [
+      {
+        "value": "",
+        "label": "寄样起始日期",
+        "rect": {
+          "x": 1060.296875,
+          "y": 257.4453125,
+          "width": 162.3515625,
+          "height": 36,
+          "top": 257.4453125,
+          "right": 1222.6484375,
+          "bottom": 293.4453125,
+          "left": 1060.296875
+        }
+      },
+      {
+        "value": "",
+        "label": "寄样截止日期",
+        "rect": {
+          "x": 1234.6484375,
+          "y": 257.4453125,
+          "width": 162.3515625,
+          "height": 36,
+          "top": 257.4453125,
+          "right": 1397,
+          "bottom": 293.4453125,
+          "left": 1234.6484375
+        }
+      }
+    ],
+    "rows": [
+      "SD-CXE849\t已寄出\tQA261112 测试客户\tQA261112-MOCK / QA261112-NOT-SHIPPED\t-\tUSD 0.00\t\n查看详情"
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\nQC 中心\n我的 QC 任务\n跟单中心\n样品登记\n打样管理\n寄样管理\n仓库\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n寄样管理\n41\n寄样单\n1\n待审核\n0\n已审核\n1\n寄样数量\n1\n费用\nUSD 0.00\n寄样单列表\n寄样搜索\n审核状态\n全部状态\n客户\n输入客户编号或名称\n快递公司\n寄样起始日期\n寄样截止日期\n查询\n导出寄样\n新增寄样单\n寄样单号\t状态\t客户\t快递\t报价单\t费用\t入口\nSD-CXE849\t已寄出\tQA261112 测试客户\tQA261112-MOCK / QA261112-NOT-SHIPPED\t-\tUSD 0.00\t\n查看详情\n共 1 条\n1\n50 条/页",
+    "requests": [
+      "http://localhost:8080/api/v1/sample/deliveries/fee-statistics?date_from=2026-11-01&date_to=2026-11-30",
+      "http://localhost:8080/api/v1/sample/deliveries/statistics?date_from=2026-11-01&date_to=2026-11-30",
+      "http://localhost:8080/api/v1/sample/deliveries?date_from=2026-11-01&date_to=2026-11-30&limit=50&offset=0",
+      "http://localhost:8080/api/v1/sample/deliveries/history/sample/46e58577-8651-45a6-b60d-984d2ab9be83",
+      "http://localhost:8080/api/v1/sample/deliveries/quote-history?customer_id=9d46eb62-a60a-49c1-92e2-bf4f4240884d&product_id=cc65c401-22e4-4a77-8b77-eab59be3e228",
+      "http://localhost:8080/api/v1/sample/deliveries?date_from=2026-12-01&date_to=2026-12-31&limit=50&offset=0",
+      "http://localhost:8080/api/v1/sample/deliveries/fee-statistics?date_from=2026-12-01&date_to=2026-12-31",
+      "http://localhost:8080/api/v1/sample/deliveries/statistics?date_from=2026-12-01&date_to=2026-12-31",
+      "http://localhost:8080/api/v1/sample/deliveries?limit=50&offset=0",
+      "http://localhost:8080/api/v1/sample/deliveries/fee-statistics",
+      "http://localhost:8080/api/v1/sample/deliveries/statistics",
+      "http://localhost:8080/api/v1/sample/deliveries/history/sample/46e58577-8651-45a6-b60d-984d2ab9be83",
+      "http://localhost:8080/api/v1/sample/deliveries/quote-history?customer_id=9d46eb62-a60a-49c1-92e2-bf4f4240884d&product_id=cc65c401-22e4-4a77-8b77-eab59be3e228"
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-CvHlVXWm.js"
+    ]
+  },
+  {
+    "id": "sample-deliveries-date-1280-match",
+    "url": "http://localhost:8080/sample/deliveries?date_from=2026-11-01&date_to=2026-11-30",
+    "viewport": [
+      1280,
+      720
+    ],
+    "dates": [
+      {
+        "value": "2026-11-01",
+        "label": "寄样起始日期",
+        "rect": {
+          "x": 1072.171875,
+          "y": 257.4453125,
+          "width": 164.828125,
+          "height": 36,
+          "top": 257.4453125,
+          "right": 1237,
+          "bottom": 293.4453125,
+          "left": 1072.171875
+        }
+      },
+      {
+        "value": "2026-11-30",
+        "label": "寄样截止日期",
+        "rect": {
+          "x": 283,
+          "y": 327.4453125,
+          "width": 630.125,
+          "height": 36,
+          "top": 327.4453125,
+          "right": 913.125,
+          "bottom": 363.4453125,
+          "left": 283
+        }
+      }
+    ],
+    "rows": [
+      "SD-CXE849\t已寄出\tQA261112 测试客户\tQA261112-MOCK / QA261112-NOT-SHIPPED\t-\tUSD 0.00\t\n查看详情"
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\nQC 中心\n我的 QC 任务\n跟单中心\n样品登记\n打样管理\n寄样管理\n仓库\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n寄样管理\n41\n寄样单\n1\n待审核\n0\n已审核\n1\n寄样数量\n1\n费用\nUSD 0.00\n寄样单列表\n寄样搜索\n审核状态\n全部状态\n客户\n输入客户编号或名称\n快递公司\n寄样起始日期\n寄样截止日期\n查询\n导出寄样\n新增寄样单\n寄样单号\t状态\t客户\t快递\t报价单\t费用\t入口\nSD-CXE849\t已寄出\tQA261112 测试客户\tQA261112-MOCK / QA261112-NOT-SHIPPED\t-\tUSD 0.00\t\n查看详情\n共 1 条\n1\n50 条/页",
+    "requests": [
+      "http://localhost:8080/api/v1/sample/deliveries?limit=50&offset=0",
+      "http://localhost:8080/api/v1/sample/deliveries/fee-statistics",
+      "http://localhost:8080/api/v1/sample/deliveries/statistics",
+      "http://localhost:8080/api/v1/sample/deliveries/quote-history?customer_id=9d46eb62-a60a-49c1-92e2-bf4f4240884d&product_id=cc65c401-22e4-4a77-8b77-eab59be3e228",
+      "http://localhost:8080/api/v1/sample/deliveries/history/sample/46e58577-8651-45a6-b60d-984d2ab9be83",
+      "http://localhost:8080/api/v1/sample/deliveries/fee-statistics?date_from=2026-11-01&date_to=2026-11-30",
+      "http://localhost:8080/api/v1/sample/deliveries?date_from=2026-11-01&date_to=2026-11-30&limit=50&offset=0",
+      "http://localhost:8080/api/v1/sample/deliveries/statistics?date_from=2026-11-01&date_to=2026-11-30"
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-CvHlVXWm.js"
+    ]
+  },
+  {
+    "id": "sample-deliveries-date-1280-refresh",
+    "url": "http://localhost:8080/sample/deliveries?date_from=2026-11-01&date_to=2026-11-30",
+    "viewport": [
+      1280,
+      720
+    ],
+    "dates": [
+      {
+        "value": "2026-11-01",
+        "label": "寄样起始日期",
+        "rect": {
+          "x": 1072.171875,
+          "y": 257.4453125,
+          "width": 164.828125,
+          "height": 36,
+          "top": 257.4453125,
+          "right": 1237,
+          "bottom": 293.4453125,
+          "left": 1072.171875
+        }
+      },
+      {
+        "value": "2026-11-30",
+        "label": "寄样截止日期",
+        "rect": {
+          "x": 283,
+          "y": 327.4453125,
+          "width": 630.125,
+          "height": 36,
+          "top": 327.4453125,
+          "right": 913.125,
+          "bottom": 363.4453125,
+          "left": 283
+        }
+      }
+    ],
+    "rows": [
+      "SD-CXE849\t已寄出\tQA261112 测试客户\tQA261112-MOCK / QA261112-NOT-SHIPPED\t-\tUSD 0.00\t\n查看详情"
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\nQC 中心\n我的 QC 任务\n跟单中心\n样品登记\n打样管理\n寄样管理\n仓库\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n寄样管理\n41\n寄样单\n1\n待审核\n0\n已审核\n1\n寄样数量\n1\n费用\nUSD 0.00\n寄样单列表\n寄样搜索\n审核状态\n全部状态\n客户\n输入客户编号或名称\n快递公司\n寄样起始日期\n寄样截止日期\n查询\n导出寄样\n新增寄样单\n寄样单号\t状态\t客户\t快递\t报价单\t费用\t入口\nSD-CXE849\t已寄出\tQA261112 测试客户\tQA261112-MOCK / QA261112-NOT-SHIPPED\t-\tUSD 0.00\t\n查看详情\n共 1 条\n1\n50 条/页",
+    "requests": [
+      "http://localhost:8080/api/v1/sample/deliveries/fee-statistics?date_from=2026-11-01&date_to=2026-11-30",
+      "http://localhost:8080/api/v1/sample/deliveries?date_from=2026-11-01&date_to=2026-11-30&limit=50&offset=0",
+      "http://localhost:8080/api/v1/sample/deliveries/statistics?date_from=2026-11-01&date_to=2026-11-30",
+      "http://localhost:8080/api/v1/sample/deliveries/history/sample/46e58577-8651-45a6-b60d-984d2ab9be83",
+      "http://localhost:8080/api/v1/sample/deliveries/quote-history?customer_id=9d46eb62-a60a-49c1-92e2-bf4f4240884d&product_id=cc65c401-22e4-4a77-8b77-eab59be3e228"
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-CvHlVXWm.js"
+    ]
+  },
+  {
+    "id": "sample-deliveries-date-1280-empty",
+    "url": "http://localhost:8080/sample/deliveries?date_from=2026-12-01&date_to=2026-12-31",
+    "viewport": [
+      1280,
+      720
+    ],
+    "dates": [
+      {
+        "value": "2026-12-01",
+        "label": "寄样起始日期",
+        "rect": {
+          "x": 1072.171875,
+          "y": 257.4453125,
+          "width": 164.828125,
+          "height": 36,
+          "top": 257.4453125,
+          "right": 1237,
+          "bottom": 293.4453125,
+          "left": 1072.171875
+        }
+      },
+      {
+        "value": "2026-12-31",
+        "label": "寄样截止日期",
+        "rect": {
+          "x": 283,
+          "y": 327.4453125,
+          "width": 630.125,
+          "height": 36,
+          "top": 327.4453125,
+          "right": 913.125,
+          "bottom": 363.4453125,
+          "left": 283
+        }
+      }
+    ],
+    "rows": [],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\nQC 中心\n我的 QC 任务\n跟单中心\n样品登记\n打样管理\n寄样管理\n仓库\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n寄样管理\n41\n寄样单\n0\n待审核\n0\n已审核\n0\n寄样数量\n0\n费用\nUSD 0.00\n寄样单列表\n寄样搜索\n审核状态\n全部状态\n客户\n输入客户编号或名称\n快递公司\n寄样起始日期\n寄样截止日期\n查询\n导出寄样\n新增寄样单\n寄样单号\t状态\t客户\t快递\t报价单\t费用\t入口\n\n\n没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选",
+    "requests": [
+      "http://localhost:8080/api/v1/sample/deliveries/fee-statistics?date_from=2026-11-01&date_to=2026-11-30",
+      "http://localhost:8080/api/v1/sample/deliveries?date_from=2026-11-01&date_to=2026-11-30&limit=50&offset=0",
+      "http://localhost:8080/api/v1/sample/deliveries/statistics?date_from=2026-11-01&date_to=2026-11-30",
+      "http://localhost:8080/api/v1/sample/deliveries/history/sample/46e58577-8651-45a6-b60d-984d2ab9be83",
+      "http://localhost:8080/api/v1/sample/deliveries/quote-history?customer_id=9d46eb62-a60a-49c1-92e2-bf4f4240884d&product_id=cc65c401-22e4-4a77-8b77-eab59be3e228",
+      "http://localhost:8080/api/v1/sample/deliveries?date_from=2026-12-01&date_to=2026-12-31&limit=50&offset=0",
+      "http://localhost:8080/api/v1/sample/deliveries/fee-statistics?date_from=2026-12-01&date_to=2026-12-31",
+      "http://localhost:8080/api/v1/sample/deliveries/statistics?date_from=2026-12-01&date_to=2026-12-31"
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-CvHlVXWm.js"
+    ]
+  },
+  {
+    "id": "sample-deliveries-date-1280-reset",
+    "url": "http://localhost:8080/sample/deliveries",
+    "viewport": [
+      1280,
+      720
+    ],
+    "dates": [
+      {
+        "value": "",
+        "label": "寄样起始日期",
+        "rect": {
+          "x": 1072.171875,
+          "y": 257.4453125,
+          "width": 164.828125,
+          "height": 36,
+          "top": 257.4453125,
+          "right": 1237,
+          "bottom": 293.4453125,
+          "left": 1072.171875
+        }
+      },
+      {
+        "value": "",
+        "label": "寄样截止日期",
+        "rect": {
+          "x": 283,
+          "y": 327.4453125,
+          "width": 630.125,
+          "height": 36,
+          "top": 327.4453125,
+          "right": 913.125,
+          "bottom": 363.4453125,
+          "left": 283
+        }
+      }
+    ],
+    "rows": [
+      "SD-CXE849\t已寄出\tQA261112 测试客户\tQA261112-MOCK / QA261112-NOT-SHIPPED\t-\tUSD 0.00\t\n查看详情"
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\nQC 中心\n我的 QC 任务\n跟单中心\n样品登记\n打样管理\n寄样管理\n仓库\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n寄样管理\n41\n寄样单\n1\n待审核\n0\n已审核\n1\n寄样数量\n1\n费用\nUSD 0.00\n寄样单列表\n寄样搜索\n审核状态\n全部状态\n客户\n输入客户编号或名称\n快递公司\n寄样起始日期\n寄样截止日期\n查询\n导出寄样\n新增寄样单\n寄样单号\t状态\t客户\t快递\t报价单\t费用\t入口\nSD-CXE849\t已寄出\tQA261112 测试客户\tQA261112-MOCK / QA261112-NOT-SHIPPED\t-\tUSD 0.00\t\n查看详情\n共 1 条\n1\n50 条/页",
+    "requests": [
+      "http://localhost:8080/api/v1/sample/deliveries/fee-statistics?date_from=2026-11-01&date_to=2026-11-30",
+      "http://localhost:8080/api/v1/sample/deliveries?date_from=2026-11-01&date_to=2026-11-30&limit=50&offset=0",
+      "http://localhost:8080/api/v1/sample/deliveries/statistics?date_from=2026-11-01&date_to=2026-11-30",
+      "http://localhost:8080/api/v1/sample/deliveries/history/sample/46e58577-8651-45a6-b60d-984d2ab9be83",
+      "http://localhost:8080/api/v1/sample/deliveries/quote-history?customer_id=9d46eb62-a60a-49c1-92e2-bf4f4240884d&product_id=cc65c401-22e4-4a77-8b77-eab59be3e228",
+      "http://localhost:8080/api/v1/sample/deliveries?date_from=2026-12-01&date_to=2026-12-31&limit=50&offset=0",
+      "http://localhost:8080/api/v1/sample/deliveries/fee-statistics?date_from=2026-12-01&date_to=2026-12-31",
+      "http://localhost:8080/api/v1/sample/deliveries/statistics?date_from=2026-12-01&date_to=2026-12-31",
+      "http://localhost:8080/api/v1/sample/deliveries?limit=50&offset=0",
+      "http://localhost:8080/api/v1/sample/deliveries/fee-statistics",
+      "http://localhost:8080/api/v1/sample/deliveries/statistics",
+      "http://localhost:8080/api/v1/sample/deliveries/history/sample/46e58577-8651-45a6-b60d-984d2ab9be83",
+      "http://localhost:8080/api/v1/sample/deliveries/quote-history?customer_id=9d46eb62-a60a-49c1-92e2-bf4f4240884d&product_id=cc65c401-22e4-4a77-8b77-eab59be3e228"
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-CvHlVXWm.js"
+    ]
+  },
+  {
+    "id": "sample-deliveries-date-390-match",
+    "url": "http://localhost:8080/sample/deliveries?date_from=2026-11-01&date_to=2026-11-30",
+    "viewport": [
+      390,
+      844
+    ],
+    "dates": [
+      {
+        "value": "2026-11-01",
+        "label": "寄样起始日期",
+        "rect": {
+          "x": 201,
+          "y": 624.0859375,
+          "width": 156,
+          "height": 44,
+          "top": 624.0859375,
+          "right": 357,
+          "bottom": 668.0859375,
+          "left": 201
+        }
+      },
+      {
+        "value": "2026-11-30",
+        "label": "寄样截止日期",
+        "rect": {
+          "x": 33,
+          "y": 702.0859375,
+          "width": 156,
+          "height": 44,
+          "top": 702.0859375,
+          "right": 189,
+          "bottom": 746.0859375,
+          "left": 33
+        }
+      }
+    ],
+    "rows": [
+      "SD-CXE849\t已寄出\tQA261112 测试客户\tQA261112-MOCK / QA261112-NOT-SHIPPED\t-\tUSD 0.00\t\n查看详情"
+    ],
+    "text": "新裴贸易\n业务管理系统\n导航\n\n业务模块\n\n寄样管理\n41\n寄样单\n1\n待审核\n0\n已审核\n1\n寄样数量\n1\n费用\nUSD 0.00\n寄样单列表\n寄样搜索\n审核状态\n全部状态\n客户\n输入客户编号或名称\n快递公司\n寄样起始日期\n寄样截止日期\n查询\n导出寄样\n新增寄样单\n寄样单号\t状态\t客户\t快递\t报价单\t费用\t入口\nSD-CXE849\t已寄出\tQA261112 测试客户\tQA261112-MOCK / QA261112-NOT-SHIPPED\t-\tUSD 0.00\t\n查看详情\n共 1 条\n1",
+    "requests": [
+      "http://localhost:8080/api/v1/sample/deliveries/fee-statistics",
+      "http://localhost:8080/api/v1/sample/deliveries/statistics",
+      "http://localhost:8080/api/v1/sample/deliveries?limit=50&offset=0",
+      "http://localhost:8080/api/v1/sample/deliveries/history/sample/46e58577-8651-45a6-b60d-984d2ab9be83",
+      "http://localhost:8080/api/v1/sample/deliveries/quote-history?customer_id=9d46eb62-a60a-49c1-92e2-bf4f4240884d&product_id=cc65c401-22e4-4a77-8b77-eab59be3e228",
+      "http://localhost:8080/api/v1/sample/deliveries?date_from=2026-11-01&date_to=2026-11-30&limit=50&offset=0",
+      "http://localhost:8080/api/v1/sample/deliveries/fee-statistics?date_from=2026-11-01&date_to=2026-11-30",
+      "http://localhost:8080/api/v1/sample/deliveries/statistics?date_from=2026-11-01&date_to=2026-11-30"
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-CvHlVXWm.js"
+    ]
+  },
+  {
+    "id": "sample-deliveries-date-390-refresh",
+    "url": "http://localhost:8080/sample/deliveries?date_from=2026-11-01&date_to=2026-11-30",
+    "viewport": [
+      390,
+      844
+    ],
+    "dates": [
+      {
+        "value": "2026-11-01",
+        "label": "寄样起始日期",
+        "rect": {
+          "x": 201,
+          "y": 624.0859375,
+          "width": 156,
+          "height": 44,
+          "top": 624.0859375,
+          "right": 357,
+          "bottom": 668.0859375,
+          "left": 201
+        }
+      },
+      {
+        "value": "2026-11-30",
+        "label": "寄样截止日期",
+        "rect": {
+          "x": 33,
+          "y": 702.0859375,
+          "width": 156,
+          "height": 44,
+          "top": 702.0859375,
+          "right": 189,
+          "bottom": 746.0859375,
+          "left": 33
+        }
+      }
+    ],
+    "rows": [
+      "SD-CXE849\t已寄出\tQA261112 测试客户\tQA261112-MOCK / QA261112-NOT-SHIPPED\t-\tUSD 0.00\t\n查看详情"
+    ],
+    "text": "新裴贸易\n业务管理系统\n导航\n\n业务模块\n\n寄样管理\n41\n寄样单\n1\n待审核\n0\n已审核\n1\n寄样数量\n1\n费用\nUSD 0.00\n寄样单列表\n寄样搜索\n审核状态\n全部状态\n客户\n输入客户编号或名称\n快递公司\n寄样起始日期\n寄样截止日期\n查询\n导出寄样\n新增寄样单\n寄样单号\t状态\t客户\t快递\t报价单\t费用\t入口\nSD-CXE849\t已寄出\tQA261112 测试客户\tQA261112-MOCK / QA261112-NOT-SHIPPED\t-\tUSD 0.00\t\n查看详情\n共 1 条\n1",
+    "requests": [
+      "http://localhost:8080/api/v1/sample/deliveries/fee-statistics?date_from=2026-11-01&date_to=2026-11-30",
+      "http://localhost:8080/api/v1/sample/deliveries/statistics?date_from=2026-11-01&date_to=2026-11-30",
+      "http://localhost:8080/api/v1/sample/deliveries?date_from=2026-11-01&date_to=2026-11-30&limit=50&offset=0",
+      "http://localhost:8080/api/v1/sample/deliveries/history/sample/46e58577-8651-45a6-b60d-984d2ab9be83",
+      "http://localhost:8080/api/v1/sample/deliveries/quote-history?customer_id=9d46eb62-a60a-49c1-92e2-bf4f4240884d&product_id=cc65c401-22e4-4a77-8b77-eab59be3e228"
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-CvHlVXWm.js"
+    ]
+  },
+  {
+    "id": "sample-deliveries-date-390-empty",
+    "url": "http://localhost:8080/sample/deliveries?date_from=2026-12-01&date_to=2026-12-31",
+    "viewport": [
+      390,
+      844
+    ],
+    "dates": [
+      {
+        "value": "2026-12-01",
+        "label": "寄样起始日期",
+        "rect": {
+          "x": 201,
+          "y": 624.0859375,
+          "width": 156,
+          "height": 44,
+          "top": 624.0859375,
+          "right": 357,
+          "bottom": 668.0859375,
+          "left": 201
+        }
+      },
+      {
+        "value": "2026-12-31",
+        "label": "寄样截止日期",
+        "rect": {
+          "x": 33,
+          "y": 702.0859375,
+          "width": 156,
+          "height": 44,
+          "top": 702.0859375,
+          "right": 189,
+          "bottom": 746.0859375,
+          "left": 33
+        }
+      }
+    ],
+    "rows": [],
+    "text": "新裴贸易\n业务管理系统\n导航\n\n业务模块\n\n寄样管理\n41\n寄样单\n0\n待审核\n0\n已审核\n0\n寄样数量\n0\n费用\nUSD 0.00\n寄样单列表\n寄样搜索\n审核状态\n全部状态\n客户\n输入客户编号或名称\n快递公司\n寄样起始日期\n寄样截止日期\n查询\n导出寄样\n新增寄样单\n寄样单号\t状态\t客户\t快递\t报价单\t费用\t入口\n\n\n没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选",
+    "requests": [
+      "http://localhost:8080/api/v1/sample/deliveries/fee-statistics?date_from=2026-11-01&date_to=2026-11-30",
+      "http://localhost:8080/api/v1/sample/deliveries/statistics?date_from=2026-11-01&date_to=2026-11-30",
+      "http://localhost:8080/api/v1/sample/deliveries?date_from=2026-11-01&date_to=2026-11-30&limit=50&offset=0",
+      "http://localhost:8080/api/v1/sample/deliveries/history/sample/46e58577-8651-45a6-b60d-984d2ab9be83",
+      "http://localhost:8080/api/v1/sample/deliveries/quote-history?customer_id=9d46eb62-a60a-49c1-92e2-bf4f4240884d&product_id=cc65c401-22e4-4a77-8b77-eab59be3e228",
+      "http://localhost:8080/api/v1/sample/deliveries/fee-statistics?date_from=2026-12-01&date_to=2026-12-31",
+      "http://localhost:8080/api/v1/sample/deliveries/statistics?date_from=2026-12-01&date_to=2026-12-31",
+      "http://localhost:8080/api/v1/sample/deliveries?date_from=2026-12-01&date_to=2026-12-31&limit=50&offset=0"
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-CvHlVXWm.js"
+    ]
+  },
+  {
+    "id": "sample-deliveries-date-390-reset",
+    "url": "http://localhost:8080/sample/deliveries",
+    "viewport": [
+      390,
+      844
+    ],
+    "dates": [
+      {
+        "value": "",
+        "label": "寄样起始日期",
+        "rect": {
+          "x": 201,
+          "y": 364.0859375,
+          "width": 156,
+          "height": 44,
+          "top": 364.0859375,
+          "right": 357,
+          "bottom": 408.0859375,
+          "left": 201
+        }
+      },
+      {
+        "value": "",
+        "label": "寄样截止日期",
+        "rect": {
+          "x": 33,
+          "y": 442.0859375,
+          "width": 156,
+          "height": 44,
+          "top": 442.0859375,
+          "right": 189,
+          "bottom": 486.0859375,
+          "left": 33
+        }
+      }
+    ],
+    "rows": [
+      "SD-CXE849\t已寄出\tQA261112 测试客户\tQA261112-MOCK / QA261112-NOT-SHIPPED\t-\tUSD 0.00\t\n查看详情"
+    ],
+    "text": "新裴贸易\n业务管理系统\n导航\n\n业务模块\n\n寄样管理\n41\n寄样单\n1\n待审核\n0\n已审核\n1\n寄样数量\n1\n费用\nUSD 0.00\n寄样单列表\n寄样搜索\n审核状态\n全部状态\n客户\n输入客户编号或名称\n快递公司\n寄样起始日期\n寄样截止日期\n查询\n导出寄样\n新增寄样单\n寄样单号\t状态\t客户\t快递\t报价单\t费用\t入口\nSD-CXE849\t已寄出\tQA261112 测试客户\tQA261112-MOCK / QA261112-NOT-SHIPPED\t-\tUSD 0.00\t\n查看详情\n共 1 条\n1",
+    "requests": [
+      "http://localhost:8080/api/v1/sample/deliveries/fee-statistics?date_from=2026-11-01&date_to=2026-11-30",
+      "http://localhost:8080/api/v1/sample/deliveries/statistics?date_from=2026-11-01&date_to=2026-11-30",
+      "http://localhost:8080/api/v1/sample/deliveries?date_from=2026-11-01&date_to=2026-11-30&limit=50&offset=0",
+      "http://localhost:8080/api/v1/sample/deliveries/history/sample/46e58577-8651-45a6-b60d-984d2ab9be83",
+      "http://localhost:8080/api/v1/sample/deliveries/quote-history?customer_id=9d46eb62-a60a-49c1-92e2-bf4f4240884d&product_id=cc65c401-22e4-4a77-8b77-eab59be3e228",
+      "http://localhost:8080/api/v1/sample/deliveries/fee-statistics?date_from=2026-12-01&date_to=2026-12-31",
+      "http://localhost:8080/api/v1/sample/deliveries/statistics?date_from=2026-12-01&date_to=2026-12-31",
+      "http://localhost:8080/api/v1/sample/deliveries?date_from=2026-12-01&date_to=2026-12-31&limit=50&offset=0",
+      "http://localhost:8080/api/v1/sample/deliveries?limit=50&offset=0",
+      "http://localhost:8080/api/v1/sample/deliveries/fee-statistics",
+      "http://localhost:8080/api/v1/sample/deliveries/statistics",
+      "http://localhost:8080/api/v1/sample/deliveries/history/sample/46e58577-8651-45a6-b60d-984d2ab9be83",
+      "http://localhost:8080/api/v1/sample/deliveries/quote-history?customer_id=9d46eb62-a60a-49c1-92e2-bf4f4240884d&product_id=cc65c401-22e4-4a77-8b77-eab59be3e228"
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-CvHlVXWm.js"
+    ]
+  }
+]

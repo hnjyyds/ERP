@@ -1,0 +1,290 @@
+[
+  {
+    "id": "report-tab-0",
+    "tab": "水单使用明细",
+    "url": "http://localhost:8080/finance/reports",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n财务经营\n财务摘要\n经营总览\n收款管理\n付款管理\n付费管理\n核销退税\n杂费管理\n结算核算\n报销管理\n口岸数据\n财务报表\n老板看板\n系统设置\n采购单据\n\n业务模块\n\n财务报表\n44\n财务统计报表\n起始日期\n结束日期\n币种\n水单号\n查询\n导出 CSV\n水单使用明细\n银行水单汇总\n货款支付情况\n费用支付情况\n报关回单催收\n申报退税统计\n水单号\t收款日期\t付款方\t分摊类型\t合同号\t发票号\t分摊金额\t下钻\nBR-MWYV53\t2026-11-12\tQA261112 测试客户\t合同分摊\tEC-F8D7RX\t-\tUSD 60.00\t\n来 源\n\nBR-MWYV53\t2026-11-12\tQA261112 测试客户\t合同分摊\tEC-F8D7RX\t-\tUSD 60.00\t\n来 源",
+    "fields": [
+      {
+        "label": "起始日期",
+        "aria": null,
+        "type": "date",
+        "value": ""
+      },
+      {
+        "label": "结束日期",
+        "aria": null,
+        "type": "date",
+        "value": ""
+      },
+      {
+        "label": "币种",
+        "aria": null,
+        "type": "text",
+        "value": ""
+      },
+      {
+        "label": "水单号",
+        "aria": null,
+        "type": "text",
+        "value": ""
+      }
+    ],
+    "tables": [
+      "水单号\t收款日期\t付款方\t分摊类型\t合同号\t发票号\t分摊金额\t下钻\nBR-MWYV53\t2026-11-12\tQA261112 测试客户\t合同分摊\tEC-F8D7RX\t-\tUSD 60.00\t\n来 源\n\nBR-MWYV53\t2026-11-12\tQA261112 测试客户\t合同分摊\tEC-F8D7RX\t-\tUSD 60.00\t\n来 源"
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-DVCHG9bR.js"
+    ]
+  },
+  {
+    "id": "report-tab-1",
+    "tab": "银行水单汇总",
+    "url": "http://localhost:8080/finance/reports",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n财务经营\n财务摘要\n经营总览\n收款管理\n付款管理\n付费管理\n核销退税\n杂费管理\n结算核算\n报销管理\n口岸数据\n财务报表\n老板看板\n系统设置\n采购单据\n\n业务模块\n\n财务报表\n44\n财务统计报表\n起始日期\n结束日期\n币种\n收款性质\n全部\n查询\n导出 CSV\n水单使用明细\n银行水单汇总\n货款支付情况\n费用支付情况\n报关回单催收\n申报退税统计\n币种\t水单数\t合计金额\t已分摊\t未分摊\nUSD\t1\tUSD 100.00\tUSD 120.00\tUSD -20.00",
+    "fields": [
+      {
+        "label": "起始日期",
+        "aria": null,
+        "type": "date",
+        "value": ""
+      },
+      {
+        "label": "结束日期",
+        "aria": null,
+        "type": "date",
+        "value": ""
+      },
+      {
+        "label": "币种",
+        "aria": null,
+        "type": "text",
+        "value": ""
+      },
+      {
+        "label": "收款性质\n全部",
+        "aria": null,
+        "type": "search",
+        "value": ""
+      }
+    ],
+    "tables": [
+      "币种\t水单数\t合计金额\t已分摊\t未分摊\nUSD\t1\tUSD 100.00\tUSD 120.00\tUSD -20.00"
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-DVCHG9bR.js"
+    ]
+  },
+  {
+    "id": "report-tab-2",
+    "tab": "货款支付情况",
+    "url": "http://localhost:8080/finance/reports",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n财务经营\n财务摘要\n经营总览\n收款管理\n付款管理\n付费管理\n核销退税\n杂费管理\n结算核算\n报销管理\n口岸数据\n财务报表\n老板看板\n系统设置\n采购单据\n\n业务模块\n\n财务报表\n44\n财务统计报表\n起始日期\n结束日期\n币种\n供应商\n状态\n查询\n导出 CSV\n水单使用明细\n银行水单汇总\n货款支付情况\n费用支付情况\n报关回单催收\n申报退税统计\n付款单号\t日期\t供应商\t发票号\t申请金额\t已付\t未付\t状态\t下钻\nPR-PG3X2P\t2026-11-17\tQA261112 测试供应商\tUIQA-20261117-04-INV01\tCNY 0.01\tCNY 0.01\tCNY 0.00\t已审批\t\n来 源\n\nPR-GZN8H6\t2026-11-12\tQA261112 测试供应商\tQA261112-INV01\tRMB 60.00\tRMB 60.00\tRMB 0.00\t已审批\t\n来 源\n\nPR-ZAWWF6\t2026-11-12\tQA261112 测试供应商\tQA261112-INV01\tRMB 60.00\tRMB 60.00\tRMB 0.00\t已审批\t\n来 源",
+    "fields": [
+      {
+        "label": "起始日期",
+        "aria": null,
+        "type": "date",
+        "value": ""
+      },
+      {
+        "label": "结束日期",
+        "aria": null,
+        "type": "date",
+        "value": ""
+      },
+      {
+        "label": "币种",
+        "aria": null,
+        "type": "text",
+        "value": ""
+      },
+      {
+        "label": "供应商",
+        "aria": null,
+        "type": "text",
+        "value": ""
+      },
+      {
+        "label": "状态",
+        "aria": null,
+        "type": "text",
+        "value": ""
+      }
+    ],
+    "tables": [
+      "付款单号\t日期\t供应商\t发票号\t申请金额\t已付\t未付\t状态\t下钻\nPR-PG3X2P\t2026-11-17\tQA261112 测试供应商\tUIQA-20261117-04-INV01\tCNY 0.01\tCNY 0.01\tCNY 0.00\t已审批\t\n来 源\n\nPR-GZN8H6\t2026-11-12\tQA261112 测试供应商\tQA261112-INV01\tRMB 60.00\tRMB 60.00\tRMB 0.00\t已审批\t\n来 源\n\nPR-ZAWWF6\t2026-11-12\tQA261112 测试供应商\tQA261112-INV01\tRMB 60.00\tRMB 60.00\tRMB 0.00\t已审批\t\n来 源"
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-DVCHG9bR.js"
+    ]
+  },
+  {
+    "id": "report-tab-3",
+    "tab": "费用支付情况",
+    "url": "http://localhost:8080/finance/reports",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n财务经营\n财务摘要\n经营总览\n收款管理\n付款管理\n付费管理\n核销退税\n杂费管理\n结算核算\n报销管理\n口岸数据\n财务报表\n老板看板\n系统设置\n采购单据\n\n业务模块\n\n财务报表\n44\n财务统计报表\n起始日期\n结束日期\n币种\n合作伙伴\n费用类型\n业务员\n状态\n查询\n导出 CSV\n水单使用明细\n银行水单汇总\n货款支付情况\n费用支付情况\n报关回单催收\n申报退税统计\n付费单号\t日期\t合作伙伴\t费用类型\t出运单\t申请金额\t未付\t状态\t下钻\nFPR-G7WTAX\t2026-11-12\tQA261112 测试货代\t货代费\tSP-DAEPEG\tUSD 20.00\tUSD 0.00\t已审批\t\n来 源",
+    "fields": [
+      {
+        "label": "起始日期",
+        "aria": null,
+        "type": "date",
+        "value": ""
+      },
+      {
+        "label": "结束日期",
+        "aria": null,
+        "type": "date",
+        "value": ""
+      },
+      {
+        "label": "币种",
+        "aria": null,
+        "type": "text",
+        "value": ""
+      },
+      {
+        "label": "合作伙伴",
+        "aria": null,
+        "type": "text",
+        "value": ""
+      },
+      {
+        "label": "费用类型",
+        "aria": null,
+        "type": "text",
+        "value": ""
+      },
+      {
+        "label": "业务员",
+        "aria": null,
+        "type": "text",
+        "value": ""
+      },
+      {
+        "label": "状态",
+        "aria": null,
+        "type": "text",
+        "value": ""
+      }
+    ],
+    "tables": [
+      "付费单号\t日期\t合作伙伴\t费用类型\t出运单\t申请金额\t未付\t状态\t下钻\nFPR-G7WTAX\t2026-11-12\tQA261112 测试货代\t货代费\tSP-DAEPEG\tUSD 20.00\tUSD 0.00\t已审批\t\n来 源"
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-DVCHG9bR.js"
+    ]
+  },
+  {
+    "id": "report-tab-4",
+    "tab": "报关回单催收",
+    "url": "http://localhost:8080/finance/reports",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n财务经营\n财务摘要\n经营总览\n收款管理\n付款管理\n付费管理\n核销退税\n杂费管理\n结算核算\n报销管理\n口岸数据\n财务报表\n老板看板\n系统设置\n采购单据\n\n业务模块\n\n财务报表\n44\n财务统计报表\n起始日期\n结束日期\n币种\n业务员\n催收状态\n全部\n包含已登记\n查询\n导出 CSV\n水单使用明细\n银行水单汇总\n货款支付情况\n费用支付情况\n报关回单催收\n申报退税统计\n核销单号\t领用日期\t业务员\t出运单\t报关单号\t提醒日期\t催收状态\t可退税额\t下钻\n\n\n暂无数据\n\n完成首次录入后，这里会显示对应记录",
+    "fields": [
+      {
+        "label": "起始日期",
+        "aria": null,
+        "type": "date",
+        "value": ""
+      },
+      {
+        "label": "结束日期",
+        "aria": null,
+        "type": "date",
+        "value": ""
+      },
+      {
+        "label": "币种",
+        "aria": null,
+        "type": "text",
+        "value": ""
+      },
+      {
+        "label": "业务员",
+        "aria": null,
+        "type": "text",
+        "value": ""
+      },
+      {
+        "label": "催收状态\n全部",
+        "aria": null,
+        "type": "search",
+        "value": ""
+      },
+      {
+        "label": "包含已登记",
+        "aria": "包含已登记",
+        "type": "checkbox",
+        "value": "on"
+      }
+    ],
+    "tables": [
+      "核销单号\t领用日期\t业务员\t出运单\t报关单号\t提醒日期\t催收状态\t可退税额\t下钻\n\n\n暂无数据\n\n完成首次录入后，这里会显示对应记录"
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-DVCHG9bR.js"
+    ]
+  },
+  {
+    "id": "report-tab-5",
+    "tab": "申报退税统计",
+    "url": "http://localhost:8080/finance/reports",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n财务经营\n财务摘要\n经营总览\n收款管理\n付款管理\n付费管理\n核销退税\n杂费管理\n结算核算\n报销管理\n口岸数据\n财务报表\n老板看板\n系统设置\n采购单据\n\n业务模块\n\n财务报表\n44\n财务统计报表\n起始日期\n结束日期\n币种\n状态\n查询\n导出 CSV\n水单使用明细\n银行水单汇总\n货款支付情况\n费用支付情况\n报关回单催收\n申报退税统计\n币种\t核销单数\t可退税额\t已退税额\t待退税额\nUSD\t1\tUSD 10.00\tUSD 10.00\tUSD 0.00",
+    "fields": [
+      {
+        "label": "起始日期",
+        "aria": null,
+        "type": "date",
+        "value": ""
+      },
+      {
+        "label": "结束日期",
+        "aria": null,
+        "type": "date",
+        "value": ""
+      },
+      {
+        "label": "币种",
+        "aria": null,
+        "type": "text",
+        "value": ""
+      },
+      {
+        "label": "状态",
+        "aria": null,
+        "type": "text",
+        "value": ""
+      }
+    ],
+    "tables": [
+      "币种\t核销单数\t可退税额\t已退税额\t待退税额\nUSD\t1\tUSD 10.00\tUSD 10.00\tUSD 0.00"
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-DVCHG9bR.js"
+    ]
+  }
+]

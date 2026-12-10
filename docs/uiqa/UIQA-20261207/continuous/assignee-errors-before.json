@@ -1,0 +1,373 @@
+[
+  {
+    "id": "todo-assignee-load-failure-before",
+    "url": "http://localhost:8080/",
+    "viewport": [
+      1440,
+      900
+    ],
+    "scroll": [
+      0,
+      0
+    ],
+    "rootOverflow": false,
+    "bodyText": "新增待办\n截止时间（可选）\n系统管理员\n选择指派人\n取消\n新增待办",
+    "bundle": [
+      "http://localhost:8080/assets/index-ytrBJ8FA.js"
+    ],
+    "dialogs": [
+      {
+        "name": "_r_e_",
+        "rect": {
+          "x": 330,
+          "y": 159.8515625,
+          "width": 780,
+          "height": 580.296875,
+          "top": 159.8515625,
+          "right": 1110,
+          "bottom": 740.1484375,
+          "left": 330
+        },
+        "scrolls": []
+      }
+    ],
+    "fields": [
+      {
+        "label": "标题",
+        "value": "UIQA-CONTINUE-保留草稿",
+        "type": "text",
+        "checked": false,
+        "rect": {
+          "x": 355,
+          "y": 218.8515625,
+          "width": 730,
+          "height": 62,
+          "top": 218.8515625,
+          "right": 1085,
+          "bottom": 280.8515625,
+          "left": 355
+        }
+      },
+      {
+        "label": "内容",
+        "value": "",
+        "type": "textarea",
+        "rect": {
+          "x": 355,
+          "y": 280.8515625,
+          "width": 730,
+          "height": 260,
+          "top": 280.8515625,
+          "right": 1085,
+          "bottom": 540.8515625,
+          "left": 355
+        }
+      },
+      {
+        "label": "截止时间",
+        "value": "",
+        "type": "datetime-local",
+        "checked": false,
+        "rect": {
+          "x": 355,
+          "y": 564.7265625,
+          "width": 730,
+          "height": 38.421875,
+          "top": 564.7265625,
+          "right": 1085,
+          "bottom": 603.1484375,
+          "left": 355
+        }
+      }
+    ],
+    "controls": [
+      {
+        "text": "Close",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 1066,
+          "y": 171.8515625,
+          "width": 32,
+          "height": 32,
+          "top": 171.8515625,
+          "right": 1098,
+          "bottom": 203.8515625,
+          "left": 1066
+        },
+        "color": "rgba(0, 0, 0, 0.45)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgba(0, 0, 0, 0.45) none 0px"
+      },
+      {
+        "text": "标题",
+        "tag": "INPUT",
+        "type": "text",
+        "disabled": false,
+        "rect": {
+          "x": 355,
+          "y": 218.8515625,
+          "width": 730,
+          "height": 62,
+          "top": 218.8515625,
+          "right": 1085,
+          "bottom": 280.8515625,
+          "left": 355
+        },
+        "color": "rgb(29, 37, 33)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(29, 37, 33) none 3px"
+      },
+      {
+        "text": "内容",
+        "tag": "TEXTAREA",
+        "type": "textarea",
+        "disabled": false,
+        "rect": {
+          "x": 355,
+          "y": 280.8515625,
+          "width": 730,
+          "height": 260,
+          "top": 280.8515625,
+          "right": 1085,
+          "bottom": 540.8515625,
+          "left": 355
+        },
+        "color": "rgb(63, 59, 52)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(63, 59, 52) none 3px"
+      },
+      {
+        "text": "截止时间",
+        "tag": "INPUT",
+        "type": "datetime-local",
+        "disabled": false,
+        "rect": {
+          "x": 355,
+          "y": 564.7265625,
+          "width": 730,
+          "height": 38.421875,
+          "top": 564.7265625,
+          "right": 1085,
+          "bottom": 603.1484375,
+          "left": 355
+        },
+        "color": "rgb(32, 36, 44)",
+        "background": "rgba(255, 254, 251, 0.82)",
+        "opacity": "1",
+        "outline": "rgb(32, 36, 44) none 3px"
+      },
+      {
+        "text": "指派人",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 1033,
+          "y": 614.6484375,
+          "width": 38,
+          "height": 38,
+          "top": 614.6484375,
+          "right": 1071,
+          "bottom": 652.6484375,
+          "left": 1033
+        },
+        "color": "rgb(127, 102, 33)",
+        "background": "rgba(140, 143, 156, 0.14)",
+        "opacity": "1",
+        "outline": "rgb(127, 102, 33) none 3px"
+      },
+      {
+        "text": "取消",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 918.3125,
+          "y": 684.1484375,
+          "width": 62.5625,
+          "height": 36,
+          "top": 684.1484375,
+          "right": 980.875,
+          "bottom": 720.1484375,
+          "left": 918.3125
+        },
+        "color": "rgb(95, 104, 117)",
+        "background": "rgba(255, 255, 255, 0.84)",
+        "opacity": "1",
+        "outline": "rgb(95, 104, 117) none 3px"
+      },
+      {
+        "text": "新增待办",
+        "tag": "BUTTON",
+        "type": "submit",
+        "disabled": false,
+        "rect": {
+          "x": 988.875,
+          "y": 684.1484375,
+          "width": 97.125,
+          "height": 36,
+          "top": 684.1484375,
+          "right": 1086,
+          "bottom": 720.1484375,
+          "left": 988.875
+        },
+        "color": "rgb(255, 255, 255)",
+        "background": "rgb(49, 91, 214)",
+        "opacity": "1",
+        "outline": "rgb(255, 255, 255) none 3px"
+      }
+    ],
+    "active": {
+      "tag": "BUTTON",
+      "name": "指派人",
+      "outline": "rgb(127, 102, 33) none 3px"
+    },
+    "rows": [],
+    "cards": []
+  },
+  {
+    "id": "todo-reassign-load-failure-before",
+    "url": "http://localhost:8080/workspace/todos",
+    "viewport": [
+      1440,
+      900
+    ],
+    "scroll": [
+      0,
+      0
+    ],
+    "rootOverflow": false,
+    "bodyText": "改派\n新负责人\n取消\n改派",
+    "bundle": [
+      "http://localhost:8080/assets/index-ytrBJ8FA.js"
+    ],
+    "dialogs": [
+      {
+        "name": "_r_v_",
+        "rect": {
+          "x": 480,
+          "y": 356.0625,
+          "width": 480,
+          "height": 187.875,
+          "top": 356.0625,
+          "right": 960,
+          "bottom": 543.9375,
+          "left": 480
+        },
+        "scrolls": []
+      }
+    ],
+    "fields": [
+      {
+        "label": "新负责人",
+        "value": "",
+        "type": "search",
+        "checked": false,
+        "rect": {
+          "x": 515,
+          "y": 442.9375,
+          "width": 260,
+          "height": 26,
+          "top": 442.9375,
+          "right": 775,
+          "bottom": 468.9375,
+          "left": 515
+        }
+      }
+    ],
+    "controls": [
+      {
+        "text": "Close",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 916,
+          "y": 368.0625,
+          "width": 32,
+          "height": 32,
+          "top": 368.0625,
+          "right": 948,
+          "bottom": 400.0625,
+          "left": 916
+        },
+        "color": "rgba(0, 0, 0, 0.45)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgba(0, 0, 0, 0.45) none 0px"
+      },
+      {
+        "text": "新负责人",
+        "tag": "INPUT",
+        "type": "search",
+        "disabled": false,
+        "rect": {
+          "x": 515,
+          "y": 442.9375,
+          "width": 260,
+          "height": 26,
+          "top": 442.9375,
+          "right": 775,
+          "bottom": 468.9375,
+          "left": 515
+        },
+        "color": "rgba(0, 0, 0, 0.88)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgba(0, 0, 0, 0.88) none 0px"
+      },
+      {
+        "text": "取消",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 796.875,
+          "y": 487.9375,
+          "width": 62.5625,
+          "height": 36,
+          "top": 487.9375,
+          "right": 859.4375,
+          "bottom": 523.9375,
+          "left": 796.875
+        },
+        "color": "rgb(95, 104, 117)",
+        "background": "rgba(255, 255, 255, 0.84)",
+        "opacity": "1",
+        "outline": "rgb(95, 104, 117) none 3px"
+      },
+      {
+        "text": "改派",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": true,
+        "rect": {
+          "x": 867.4375,
+          "y": 487.9375,
+          "width": 68.5625,
+          "height": 36,
+          "top": 487.9375,
+          "right": 936,
+          "bottom": 523.9375,
+          "left": 867.4375
+        },
+        "color": "rgb(255, 255, 255)",
+        "background": "rgb(49, 91, 214)",
+        "opacity": "0.45",
+        "outline": "rgb(255, 255, 255) none 3px"
+      }
+    ],
+    "active": {
+      "tag": "INPUT",
+      "name": "新负责人",
+      "outline": "rgba(0, 0, 0, 0.88) none 0px"
+    },
+    "rows": [],
+    "cards": []
+  }
+]

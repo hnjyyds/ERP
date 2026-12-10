@@ -1,0 +1,160 @@
+root
+  container
+    container
+      container "新裴贸易 业务管理系统"
+        text "新裴贸易"
+        text "业务管理系统"
+      button "业务导航" [ref=7457, loc=css:button[aria-label="业务导航"]]
+        svg_root
+        text "导航"
+    container
+      container
+        container
+          paragraph
+            text "业务模块"
+          heading
+            text "寄样管理"
+        container
+          button "通知" [ref=7458, loc=css:button[aria-label="通知"]]
+            svg_root
+            container "41"
+              text "4"
+              text "1"
+          button "系统设置" [ref=7459, loc=css:button[aria-label="系统设置"]]
+            svg_root
+      container
+        container "寄样管理概览"
+          container
+            text "寄样单"
+            text "1"
+          container
+            text "待审核"
+            text "0"
+          container
+            text "已审核"
+            text "1"
+          container
+            text "寄样数量"
+            text "1"
+          container
+            text "费用"
+            text "USD 0.00"
+        container
+          container
+            container
+              svg_root
+              heading
+                text "寄样单列表"
+            form
+              container
+                text "寄样搜索"
+                textbox [ref=7460, loc=css:input[placeholder="单号 / 客户 / 样品 / 快递"]]
+                  text "单号 / 客户 / 样品 / 快递"
+              container
+                text "审核状态"
+                container
+                  container "全部状态"
+                    text "全部状态"
+                    comboboxgrouping [ref=7461]
+                  image "down"
+                    svg_root
+              container
+                text "客户"
+                container
+                  container
+                    text "输入客户编号或名称"
+                    comboboxgrouping "客户" [ref=7462, loc=css:input[aria-label="客户"]]
+                  image "down"
+                    svg_root
+              container
+                text "快递公司"
+                textbox [ref=7463, loc=css:input[placeholder="DHL / FedEx"]]
+                  text "DHL / FedEx"
+              container
+                text "寄样起始日期"
+                textbox [ref=7464]
+                  spinbutton "年" [ref=7465]
+                    text "年"
+                  text "/"
+                  spinbutton "月" [ref=7466]
+                    text "月"
+                  text "/"
+                  spinbutton "日" [ref=7467]
+                    text "日"
+              container
+                text "寄样截止日期"
+                textbox [ref=7468]
+                  spinbutton "年" [ref=7469]
+                    text "年"
+                  text "/"
+                  spinbutton "月" [ref=7470]
+                    text "月"
+                  text "/"
+                  spinbutton "日" [ref=7471]
+                    text "日"
+              container
+                button [ref=7472, loc=role:button[name="查询"]]
+                  svg_root
+                  text "查询"
+                button [ref=7473, loc=role:button[name="导出寄样"]]
+                  text "导出寄样"
+                button [ref=7474, loc=role:button[name="新增寄样单"]]
+                  svg_root
+                  text "新增寄样单"
+          container
+            table
+              table_row
+                table_cell
+            container
+              container [ref=7475]
+                container [ref=7476]
+                  table
+                    table_row
+                      table_cell
+                        text "寄样单号"
+                      table_cell
+                        text "状态"
+                      table_cell
+                        text "客户"
+                      table_cell
+                        text "快递"
+                      table_cell
+                        text "报价单"
+                      table_cell
+                        text "费用"
+                      table_cell
+                        text "入口"
+                    table_row
+                      table_cell
+                        button [ref=7477, loc=role:button[name="SD-CXE849"]]
+                          text "SD-CXE849"
+                      table_cell
+                        text "已寄出"
+                      table_cell
+                        text "QA261112 测试客户"
+                      table_cell
+                        text "QA261112-MOCK / QA261112-NOT-SHIPPED"
+                      table_cell
+                        text "-"
+                      table_cell
+                        text "USD 0.00"
+                      table_cell
+                        button [ref=7478, loc=role:button[name="查看详情"]]
+                          text "查看详情"
+              unordered_list
+                list_item
+                  text "共 1 条"
+                list_item "上一页"
+                  button [ref=7479]
+                    image "left"
+                      svg_root
+                list_item "1" [ref=7480]
+                  anchor [ref=7481]
+                    text "1"
+                list_item "下一页"
+                  button [ref=7482]
+                    image "right"
+                      svg_root
+            table
+              table_row
+                table_cell

@@ -1,0 +1,719 @@
+[
+  {
+    "id": "finance-receipts-detail-table-end-1440",
+    "url": "http://localhost:8080/finance/receipts/50b2abe7-16ec-489d-830f-c09d7e8572d6",
+    "viewport": [
+      1440,
+      900
+    ],
+    "title": "收款管理",
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n财务经营\n财务摘要\n经营总览\n收款管理\n付款管理\n付费管理\n核销退税\n杂费管理\n结算核算\n报销管理\n口岸数据\n财务报表\n老板看板\n系统设置\n采购单据\n\n业务模块\n\n收款管理\n44\n收款管理\n认领和分摊\n当前水单\nBR-MWYV53\n状态\n已分摊\n已分摊\nUSD 120.00\n未分摊\nUSD -20.00超额分摊\n水单认领\n认领日期\n业务员姓名\n按姓名或账号检索业务员\n认领说明\n确认认领\n收款分摊\n分摊类型\n合同分摊\n分摊日期\n出口合同号\n按合同号或客户检索\n发票号\n分摊金额\n币种\n分摊备注\n保存分摊\n分摊记录\n类型\t合同号\t发票号\t金额\t日期\n\n类型\n\t\n合同号\n\t\n发票号\n\t\n金额\n\t\n日期\n\n合同分摊\tEC-F8D7RX\t-\tUSD 60.00\t2026-11-12\n合同分摊\tEC-F8D7RX\t-\tUSD 60.00\t2026-11-12",
+    "rootOverflow": false,
+    "buttons": [
+      {
+        "text": "44",
+        "disabled": false
+      },
+      {
+        "text": "",
+        "disabled": false
+      },
+      {
+        "text": "收款管理",
+        "disabled": false
+      },
+      {
+        "text": "确认认领",
+        "disabled": true
+      },
+      {
+        "text": "保存分摊",
+        "disabled": true
+      }
+    ],
+    "tables": [
+      {
+        "text": "类型\t合同号\t发票号\t金额\t日期\n\n类型\n\t\n合同号\n\t\n发票号\n\t\n金额\n\t\n日期\n\n合同分摊\tEC-F8D7RX\t-\tUSD 60.00\t2026-11-12\n合同分摊\tEC-F8D7RX\t-\tUSD 60.00\t2026-11-12",
+        "width": 1118,
+        "scrollWidth": 1118
+      }
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-C5DjBAy9.js"
+    ],
+    "measure": {
+      "scrollLeft": 0,
+      "max": 0,
+      "headers": [
+        {
+          "text": "类型",
+          "height": 40
+        },
+        {
+          "text": "合同号",
+          "height": 40
+        },
+        {
+          "text": "发票号",
+          "height": 40
+        },
+        {
+          "text": "金额",
+          "height": 40
+        },
+        {
+          "text": "日期",
+          "height": 40
+        }
+      ]
+    }
+  },
+  {
+    "id": "finance-payments-detail-table-end-1440",
+    "url": "http://localhost:8080/finance/payments/015bcc0d-58cf-47cb-a10d-a0747860fd18",
+    "viewport": [
+      1440,
+      900
+    ],
+    "title": "付款管理",
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n财务经营\n财务摘要\n经营总览\n收款管理\n付款管理\n付费管理\n核销退税\n杂费管理\n结算核算\n报销管理\n口岸数据\n财务报表\n老板看板\n系统设置\n采购单据\n\n业务模块\n\n付款管理\n44\n付款管理\n付款申请和审批\n当前发票\nQA261112-INV01\n状态\n已付清\n已付\nRMB 120.00\n未付\nRMB 0.00\n超付\nRMB 20.00\n该发票已付款超过发票金额 RMB 20.00，应付余额按 0 显示；超付部分请在付款分配中核对。\n付款申请新增\n付款申请号\n供应商发票号\n付款类别\n货款\n申请日期\n申请金额\n币种\n申请备注\n审批人\n选择审批人\n新增付款申请\n付款审批\n审批金额\n审批日期\n审批人\n付款账号\n审批备注\n审批付款\n付款申请列表\n申请号\t状态\t类别\t供应商\t发票号\t申请金额\t已付\n\n申请号\n\t\n状态\n\t\n类别\n\t\n供应商\n\t\n发票号\n\t\n申请金额\n\t\n已付\n\nPR-GZN8H6\t已审批\t货款\tQA261112 测试供应商\tQA261112-INV01\tRMB 60.00\tRMB 60.00\nPR-ZAWWF6\t已审批\t货款\tQA261112 测试供应商\tQA261112-INV01\tRMB 60.00\tRMB 60.00",
+    "rootOverflow": false,
+    "buttons": [
+      {
+        "text": "44",
+        "disabled": false
+      },
+      {
+        "text": "",
+        "disabled": false
+      },
+      {
+        "text": "付款管理",
+        "disabled": false
+      },
+      {
+        "text": "新增付款申请",
+        "disabled": true
+      },
+      {
+        "text": "审批付款",
+        "disabled": true
+      },
+      {
+        "text": "PR-GZN8H6",
+        "disabled": false
+      },
+      {
+        "text": "PR-ZAWWF6",
+        "disabled": false
+      }
+    ],
+    "tables": [
+      {
+        "text": "申请号\t状态\t类别\t供应商\t发票号\t申请金额\t已付\n\n申请号\n\t\n状态\n\t\n类别\n\t\n供应商\n\t\n发票号\n\t\n申请金额\n\t\n已付\n\nPR-GZN8H6\t已审批\t货款\tQA261112 测试供应商\tQA261112-INV01\tRMB 60.00\tRMB 60.00\nPR-ZAWWF6\t已审批\t货款\tQA261112 测试供应商\tQA261112-INV01\tRMB 60.00\tRMB 60.00",
+        "width": 1118,
+        "scrollWidth": 1118
+      }
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-C5DjBAy9.js"
+    ],
+    "measure": {
+      "scrollLeft": 0,
+      "max": 0,
+      "headers": [
+        {
+          "text": "申请号",
+          "height": 40
+        },
+        {
+          "text": "状态",
+          "height": 40
+        },
+        {
+          "text": "类别",
+          "height": 40
+        },
+        {
+          "text": "供应商",
+          "height": 40
+        },
+        {
+          "text": "发票号",
+          "height": 40
+        },
+        {
+          "text": "申请金额",
+          "height": 40
+        },
+        {
+          "text": "已付",
+          "height": 40
+        }
+      ]
+    }
+  },
+  {
+    "id": "finance-fees-detail-table-end-1440",
+    "url": "http://localhost:8080/finance/fees/75ef17ef-1a7d-42a9-b16d-3bc0ef341993",
+    "viewport": [
+      1440,
+      900
+    ],
+    "title": "付费管理",
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n财务经营\n财务摘要\n经营总览\n收款管理\n付款管理\n付费管理\n核销退税\n杂费管理\n结算核算\n报销管理\n口岸数据\n财务报表\n老板看板\n系统设置\n采购单据\n\n业务模块\n\n付费管理\n44\n付费管理\n付费申请和审批\n当前费用发票\nQA261112-FEE01\n费用类型\n货代费\n已付\nUSD 20.00\n未付\nUSD 0.00\n付费申请新增\n付费申请号\n费用发票号\n申请日期\n申请金额\n币种\n申请备注\n审批人\n选择审批人\n新增付费申请\n付费审批\n审批金额\n审批日期\n审批人\n付款账号\n审批备注\n审批付费\n付费申请列表\n申请号\t状态\t费用类型\t合作伙伴\t出运单\t申请金额\t已付\n\n申请号\n\t\n状态\n\t\n费用类型\n\t\n合作伙伴\n\t\n出运单\n\t\n申请金额\n\t\n已付\n\nFPR-G7WTAX\t已审批\t货代费\tQA261112 测试货代\tSP-DAEPEG\tUSD 20.00\tUSD 20.00",
+    "rootOverflow": false,
+    "buttons": [
+      {
+        "text": "44",
+        "disabled": false
+      },
+      {
+        "text": "",
+        "disabled": false
+      },
+      {
+        "text": "付费管理",
+        "disabled": false
+      },
+      {
+        "text": "新增付费申请",
+        "disabled": true
+      },
+      {
+        "text": "审批付费",
+        "disabled": true
+      },
+      {
+        "text": "FPR-G7WTAX",
+        "disabled": false
+      }
+    ],
+    "tables": [
+      {
+        "text": "申请号\t状态\t费用类型\t合作伙伴\t出运单\t申请金额\t已付\n\n申请号\n\t\n状态\n\t\n费用类型\n\t\n合作伙伴\n\t\n出运单\n\t\n申请金额\n\t\n已付\n\nFPR-G7WTAX\t已审批\t货代费\tQA261112 测试货代\tSP-DAEPEG\tUSD 20.00\tUSD 20.00",
+        "width": 1118,
+        "scrollWidth": 1118
+      }
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-C5DjBAy9.js"
+    ],
+    "measure": {
+      "scrollLeft": 0,
+      "max": 0,
+      "headers": [
+        {
+          "text": "申请号",
+          "height": 40
+        },
+        {
+          "text": "状态",
+          "height": 40
+        },
+        {
+          "text": "费用类型",
+          "height": 40
+        },
+        {
+          "text": "合作伙伴",
+          "height": 40
+        },
+        {
+          "text": "出运单",
+          "height": 40
+        },
+        {
+          "text": "申请金额",
+          "height": 40
+        },
+        {
+          "text": "已付",
+          "height": 40
+        }
+      ]
+    }
+  },
+  {
+    "id": "finance-receipts-detail-table-end-1280",
+    "url": "http://localhost:8080/finance/receipts/50b2abe7-16ec-489d-830f-c09d7e8572d6",
+    "viewport": [
+      1280,
+      720
+    ],
+    "title": "收款管理",
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n财务经营\n财务摘要\n经营总览\n收款管理\n付款管理\n付费管理\n核销退税\n杂费管理\n结算核算\n报销管理\n口岸数据\n财务报表\n老板看板\n系统设置\n采购单据\n\n业务模块\n\n收款管理\n44\n收款管理\n认领和分摊\n当前水单\nBR-MWYV53\n状态\n已分摊\n已分摊\nUSD 120.00\n未分摊\nUSD -20.00超额分摊\n水单认领\n认领日期\n业务员姓名\n按姓名或账号检索业务员\n认领说明\n确认认领\n收款分摊\n分摊类型\n合同分摊\n分摊日期\n出口合同号\n按合同号或客户检索\n发票号\n分摊金额\n币种\n分摊备注\n保存分摊\n分摊记录\n类型\t合同号\t发票号\t金额\t日期\n\n类型\n\t\n合同号\n\t\n发票号\n\t\n金额\n\t\n日期\n\n合同分摊\tEC-F8D7RX\t-\tUSD 60.00\t2026-11-12\n合同分摊\tEC-F8D7RX\t-\tUSD 60.00\t2026-11-12",
+    "rootOverflow": false,
+    "buttons": [
+      {
+        "text": "44",
+        "disabled": false
+      },
+      {
+        "text": "",
+        "disabled": false
+      },
+      {
+        "text": "收款管理",
+        "disabled": false
+      },
+      {
+        "text": "确认认领",
+        "disabled": true
+      },
+      {
+        "text": "保存分摊",
+        "disabled": true
+      }
+    ],
+    "tables": [
+      {
+        "text": "类型\t合同号\t发票号\t金额\t日期\n\n类型\n\t\n合同号\n\t\n发票号\n\t\n金额\n\t\n日期\n\n合同分摊\tEC-F8D7RX\t-\tUSD 60.00\t2026-11-12\n合同分摊\tEC-F8D7RX\t-\tUSD 60.00\t2026-11-12",
+        "width": 958,
+        "scrollWidth": 958
+      }
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-C5DjBAy9.js"
+    ],
+    "measure": {
+      "scrollLeft": 0,
+      "max": 0,
+      "headers": [
+        {
+          "text": "类型",
+          "height": 40
+        },
+        {
+          "text": "合同号",
+          "height": 40
+        },
+        {
+          "text": "发票号",
+          "height": 40
+        },
+        {
+          "text": "金额",
+          "height": 40
+        },
+        {
+          "text": "日期",
+          "height": 40
+        }
+      ]
+    }
+  },
+  {
+    "id": "finance-payments-detail-table-end-1280",
+    "url": "http://localhost:8080/finance/payments/015bcc0d-58cf-47cb-a10d-a0747860fd18",
+    "viewport": [
+      1280,
+      720
+    ],
+    "title": "付款管理",
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n财务经营\n财务摘要\n经营总览\n收款管理\n付款管理\n付费管理\n核销退税\n杂费管理\n结算核算\n报销管理\n口岸数据\n财务报表\n老板看板\n系统设置\n采购单据\n\n业务模块\n\n付款管理\n44\n付款管理\n付款申请和审批\n当前发票\nQA261112-INV01\n状态\n已付清\n已付\nRMB 120.00\n未付\nRMB 0.00\n超付\nRMB 20.00\n该发票已付款超过发票金额 RMB 20.00，应付余额按 0 显示；超付部分请在付款分配中核对。\n付款申请新增\n付款申请号\n供应商发票号\n付款类别\n货款\n申请日期\n申请金额\n币种\n申请备注\n审批人\n选择审批人\n新增付款申请\n付款审批\n审批金额\n审批日期\n审批人\n付款账号\n审批备注\n审批付款\n付款申请列表\n申请号\t状态\t类别\t供应商\t发票号\t申请金额\t已付\n\n申请号\n\t\n状态\n\t\n类别\n\t\n供应商\n\t\n发票号\n\t\n申请金额\n\t\n已付\n\nPR-GZN8H6\t已审批\t货款\tQA261112 测试供应商\tQA261112-INV01\tRMB 60.00\tRMB 60.00\nPR-ZAWWF6\t已审批\t货款\tQA261112 测试供应商\tQA261112-INV01\tRMB 60.00\tRMB 60.00",
+    "rootOverflow": false,
+    "buttons": [
+      {
+        "text": "44",
+        "disabled": false
+      },
+      {
+        "text": "",
+        "disabled": false
+      },
+      {
+        "text": "付款管理",
+        "disabled": false
+      },
+      {
+        "text": "新增付款申请",
+        "disabled": true
+      },
+      {
+        "text": "审批付款",
+        "disabled": true
+      },
+      {
+        "text": "PR-GZN8H6",
+        "disabled": false
+      },
+      {
+        "text": "PR-ZAWWF6",
+        "disabled": false
+      }
+    ],
+    "tables": [
+      {
+        "text": "申请号\t状态\t类别\t供应商\t发票号\t申请金额\t已付\n\n申请号\n\t\n状态\n\t\n类别\n\t\n供应商\n\t\n发票号\n\t\n申请金额\n\t\n已付\n\nPR-GZN8H6\t已审批\t货款\tQA261112 测试供应商\tQA261112-INV01\tRMB 60.00\tRMB 60.00\nPR-ZAWWF6\t已审批\t货款\tQA261112 测试供应商\tQA261112-INV01\tRMB 60.00\tRMB 60.00",
+        "width": 958,
+        "scrollWidth": 1000
+      }
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-C5DjBAy9.js"
+    ],
+    "measure": {
+      "scrollLeft": 42,
+      "max": 42,
+      "headers": [
+        {
+          "text": "申请号",
+          "height": 40
+        },
+        {
+          "text": "状态",
+          "height": 40
+        },
+        {
+          "text": "类别",
+          "height": 40
+        },
+        {
+          "text": "供应商",
+          "height": 40
+        },
+        {
+          "text": "发票号",
+          "height": 40
+        },
+        {
+          "text": "申请金额",
+          "height": 40
+        },
+        {
+          "text": "已付",
+          "height": 40
+        }
+      ]
+    }
+  },
+  {
+    "id": "finance-fees-detail-table-end-1280",
+    "url": "http://localhost:8080/finance/fees/75ef17ef-1a7d-42a9-b16d-3bc0ef341993",
+    "viewport": [
+      1280,
+      720
+    ],
+    "title": "付费管理",
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n财务经营\n财务摘要\n经营总览\n收款管理\n付款管理\n付费管理\n核销退税\n杂费管理\n结算核算\n报销管理\n口岸数据\n财务报表\n老板看板\n系统设置\n采购单据\n\n业务模块\n\n付费管理\n44\n付费管理\n付费申请和审批\n当前费用发票\nQA261112-FEE01\n费用类型\n货代费\n已付\nUSD 20.00\n未付\nUSD 0.00\n付费申请新增\n付费申请号\n费用发票号\n申请日期\n申请金额\n币种\n申请备注\n审批人\n选择审批人\n新增付费申请\n付费审批\n审批金额\n审批日期\n审批人\n付款账号\n审批备注\n审批付费\n付费申请列表\n申请号\t状态\t费用类型\t合作伙伴\t出运单\t申请金额\t已付\n\n申请号\n\t\n状态\n\t\n费用类型\n\t\n合作伙伴\n\t\n出运单\n\t\n申请金额\n\t\n已付\n\nFPR-G7WTAX\t已审批\t货代费\tQA261112 测试货代\tSP-DAEPEG\tUSD 20.00\tUSD 20.00",
+    "rootOverflow": false,
+    "buttons": [
+      {
+        "text": "44",
+        "disabled": false
+      },
+      {
+        "text": "",
+        "disabled": false
+      },
+      {
+        "text": "付费管理",
+        "disabled": false
+      },
+      {
+        "text": "新增付费申请",
+        "disabled": true
+      },
+      {
+        "text": "审批付费",
+        "disabled": true
+      },
+      {
+        "text": "FPR-G7WTAX",
+        "disabled": false
+      }
+    ],
+    "tables": [
+      {
+        "text": "申请号\t状态\t费用类型\t合作伙伴\t出运单\t申请金额\t已付\n\n申请号\n\t\n状态\n\t\n费用类型\n\t\n合作伙伴\n\t\n出运单\n\t\n申请金额\n\t\n已付\n\nFPR-G7WTAX\t已审批\t货代费\tQA261112 测试货代\tSP-DAEPEG\tUSD 20.00\tUSD 20.00",
+        "width": 958,
+        "scrollWidth": 1000
+      }
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-C5DjBAy9.js"
+    ],
+    "measure": {
+      "scrollLeft": 42,
+      "max": 42,
+      "headers": [
+        {
+          "text": "申请号",
+          "height": 40
+        },
+        {
+          "text": "状态",
+          "height": 40
+        },
+        {
+          "text": "费用类型",
+          "height": 40
+        },
+        {
+          "text": "合作伙伴",
+          "height": 40
+        },
+        {
+          "text": "出运单",
+          "height": 40
+        },
+        {
+          "text": "申请金额",
+          "height": 40
+        },
+        {
+          "text": "已付",
+          "height": 40
+        }
+      ]
+    }
+  },
+  {
+    "id": "finance-receipts-detail-table-end-390",
+    "url": "http://localhost:8080/finance/receipts/50b2abe7-16ec-489d-830f-c09d7e8572d6",
+    "viewport": [
+      390,
+      844
+    ],
+    "title": "收款管理",
+    "text": "新裴贸易\n业务管理系统\n导航\n\n业务模块\n\n收款管理\n44\n收款管理\n认领和分摊\n当前水单\nBR-MWYV53\n状态\n已分摊\n已分摊\nUSD 120.00\n未分摊\nUSD -20.00超额分摊\n水单认领\n认领日期\n业务员姓名\n按姓名或账号检索业务员\n认领说明\n确认认领\n收款分摊\n分摊类型\n合同分摊\n分摊日期\n出口合同号\n按合同号或客户检索\n发票号\n分摊金额\n币种\n分摊备注\n保存分摊\n分摊记录\n类型\t合同号\t发票号\t金额\t日期\n\n类型\n\t\n合同号\n\t\n发票号\n\t\n金额\n\t\n日期\n\n合同分摊\tEC-F8D7RX\t-\tUSD 60.00\t2026-11-12\n合同分摊\tEC-F8D7RX\t-\tUSD 60.00\t2026-11-12",
+    "rootOverflow": false,
+    "buttons": [
+      {
+        "text": "导航",
+        "disabled": false
+      },
+      {
+        "text": "44",
+        "disabled": false
+      },
+      {
+        "text": "",
+        "disabled": false
+      },
+      {
+        "text": "收款管理",
+        "disabled": false
+      },
+      {
+        "text": "确认认领",
+        "disabled": true
+      },
+      {
+        "text": "保存分摊",
+        "disabled": true
+      }
+    ],
+    "tables": [
+      {
+        "text": "类型\t合同号\t发票号\t金额\t日期\n\n类型\n\t\n合同号\n\t\n发票号\n\t\n金额\n\t\n日期\n\n合同分摊\tEC-F8D7RX\t-\tUSD 60.00\t2026-11-12\n合同分摊\tEC-F8D7RX\t-\tUSD 60.00\t2026-11-12",
+        "width": 328,
+        "scrollWidth": 700
+      }
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-C5DjBAy9.js"
+    ],
+    "measure": {
+      "scrollLeft": 372,
+      "max": 372,
+      "headers": [
+        {
+          "text": "类型",
+          "height": 40
+        },
+        {
+          "text": "合同号",
+          "height": 40
+        },
+        {
+          "text": "发票号",
+          "height": 40
+        },
+        {
+          "text": "金额",
+          "height": 40
+        },
+        {
+          "text": "日期",
+          "height": 40
+        }
+      ]
+    }
+  },
+  {
+    "id": "finance-payments-detail-table-end-390",
+    "url": "http://localhost:8080/finance/payments/015bcc0d-58cf-47cb-a10d-a0747860fd18",
+    "viewport": [
+      390,
+      844
+    ],
+    "title": "付款管理",
+    "text": "新裴贸易\n业务管理系统\n导航\n\n业务模块\n\n付款管理\n44\n付款管理\n付款申请和审批\n当前发票\nQA261112-INV01\n状态\n已付清\n已付\nRMB 120.00\n未付\nRMB 0.00\n超付\nRMB 20.00\n该发票已付款超过发票金额 RMB 20.00，应付余额按 0 显示；超付部分请在付款分配中核对。\n付款申请新增\n付款申请号\n供应商发票号\n付款类别\n货款\n申请日期\n申请金额\n币种\n申请备注\n审批人\n选择审批人\n新增付款申请\n付款审批\n审批金额\n审批日期\n审批人\n付款账号\n审批备注\n审批付款\n付款申请列表\n申请号\t状态\t类别\t供应商\t发票号\t申请金额\t已付\n\n申请号\n\t\n状态\n\t\n类别\n\t\n供应商\n\t\n发票号\n\t\n申请金额\n\t\n已付\n\nPR-GZN8H6\t已审批\t货款\tQA261112 测试供应商\tQA261112-INV01\tRMB 60.00\tRMB 60.00\nPR-ZAWWF6\t已审批\t货款\tQA261112 测试供应商\tQA261112-INV01\tRMB 60.00\tRMB 60.00",
+    "rootOverflow": false,
+    "buttons": [
+      {
+        "text": "导航",
+        "disabled": false
+      },
+      {
+        "text": "44",
+        "disabled": false
+      },
+      {
+        "text": "",
+        "disabled": false
+      },
+      {
+        "text": "付款管理",
+        "disabled": false
+      },
+      {
+        "text": "新增付款申请",
+        "disabled": true
+      },
+      {
+        "text": "审批付款",
+        "disabled": true
+      },
+      {
+        "text": "PR-GZN8H6",
+        "disabled": false
+      },
+      {
+        "text": "PR-ZAWWF6",
+        "disabled": false
+      }
+    ],
+    "tables": [
+      {
+        "text": "申请号\t状态\t类别\t供应商\t发票号\t申请金额\t已付\n\n申请号\n\t\n状态\n\t\n类别\n\t\n供应商\n\t\n发票号\n\t\n申请金额\n\t\n已付\n\nPR-GZN8H6\t已审批\t货款\tQA261112 测试供应商\tQA261112-INV01\tRMB 60.00\tRMB 60.00\nPR-ZAWWF6\t已审批\t货款\tQA261112 测试供应商\tQA261112-INV01\tRMB 60.00\tRMB 60.00",
+        "width": 328,
+        "scrollWidth": 1000
+      }
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-C5DjBAy9.js"
+    ],
+    "measure": {
+      "scrollLeft": 672,
+      "max": 672,
+      "headers": [
+        {
+          "text": "申请号",
+          "height": 40
+        },
+        {
+          "text": "状态",
+          "height": 40
+        },
+        {
+          "text": "类别",
+          "height": 40
+        },
+        {
+          "text": "供应商",
+          "height": 40
+        },
+        {
+          "text": "发票号",
+          "height": 40
+        },
+        {
+          "text": "申请金额",
+          "height": 40
+        },
+        {
+          "text": "已付",
+          "height": 40
+        }
+      ]
+    }
+  },
+  {
+    "id": "finance-fees-detail-table-end-390",
+    "url": "http://localhost:8080/finance/fees/75ef17ef-1a7d-42a9-b16d-3bc0ef341993",
+    "viewport": [
+      390,
+      844
+    ],
+    "title": "付费管理",
+    "text": "新裴贸易\n业务管理系统\n导航\n\n业务模块\n\n付费管理\n44\n付费管理\n付费申请和审批\n当前费用发票\nQA261112-FEE01\n费用类型\n货代费\n已付\nUSD 20.00\n未付\nUSD 0.00\n付费申请新增\n付费申请号\n费用发票号\n申请日期\n申请金额\n币种\n申请备注\n审批人\n选择审批人\n新增付费申请\n付费审批\n审批金额\n审批日期\n审批人\n付款账号\n审批备注\n审批付费\n付费申请列表\n申请号\t状态\t费用类型\t合作伙伴\t出运单\t申请金额\t已付\n\n申请号\n\t\n状态\n\t\n费用类型\n\t\n合作伙伴\n\t\n出运单\n\t\n申请金额\n\t\n已付\n\nFPR-G7WTAX\t已审批\t货代费\tQA261112 测试货代\tSP-DAEPEG\tUSD 20.00\tUSD 20.00",
+    "rootOverflow": false,
+    "buttons": [
+      {
+        "text": "导航",
+        "disabled": false
+      },
+      {
+        "text": "44",
+        "disabled": false
+      },
+      {
+        "text": "",
+        "disabled": false
+      },
+      {
+        "text": "付费管理",
+        "disabled": false
+      },
+      {
+        "text": "新增付费申请",
+        "disabled": true
+      },
+      {
+        "text": "审批付费",
+        "disabled": true
+      },
+      {
+        "text": "FPR-G7WTAX",
+        "disabled": false
+      }
+    ],
+    "tables": [
+      {
+        "text": "申请号\t状态\t费用类型\t合作伙伴\t出运单\t申请金额\t已付\n\n申请号\n\t\n状态\n\t\n费用类型\n\t\n合作伙伴\n\t\n出运单\n\t\n申请金额\n\t\n已付\n\nFPR-G7WTAX\t已审批\t货代费\tQA261112 测试货代\tSP-DAEPEG\tUSD 20.00\tUSD 20.00",
+        "width": 328,
+        "scrollWidth": 1000
+      }
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-C5DjBAy9.js"
+    ],
+    "measure": {
+      "scrollLeft": 672,
+      "max": 672,
+      "headers": [
+        {
+          "text": "申请号",
+          "height": 40
+        },
+        {
+          "text": "状态",
+          "height": 40
+        },
+        {
+          "text": "费用类型",
+          "height": 40
+        },
+        {
+          "text": "合作伙伴",
+          "height": 40
+        },
+        {
+          "text": "出运单",
+          "height": 40
+        },
+        {
+          "text": "申请金额",
+          "height": 40
+        },
+        {
+          "text": "已付",
+          "height": 40
+        }
+      ]
+    }
+  }
+]

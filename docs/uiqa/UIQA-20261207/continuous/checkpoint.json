@@ -1,0 +1,70 @@
+{
+  "status": "in_progress",
+  "space": 17,
+  "page": "p1",
+  "ownership": "user",
+  "deployed_bundle": "index-D-5ce3kW.js",
+  "next_image_built_not_deployed": null,
+  "completed_datasets": {
+    "workspace-before.json": 93,
+    "workspace-errors-final.json": 60,
+    "todos-controls.json": 42,
+    "workspace-visual-final.json": 24,
+    "assignees-final.json": 24,
+    "todo-due-filters.json": 33,
+    "finance-overview-final.json": 57,
+    "customs-drill-final.json": 12,
+    "workspace-modal-contrast-layout-final.json": 12,
+    "finance-associations-final.json": 57,
+    "finance-picker-errors-final.json": 45,
+    "read-notices-final.json": 24,
+    "notice-contrast-final.json": 3,
+    "../../UIQA-20261209/table-readonly.json": 198,
+    "../../UIQA-20261209/card-counts.json": 30,
+    "../../UIQA-20261209/shortcut-draft.json": 10,
+    "../../UIQA-20261209/tax-draft.json": 9,
+    "../../UIQA-20261209/report-checkbox.json": 6,
+    "../../UIQA-20261209/announcement-inventory.json": 3
+  },
+  "pending": [
+    "集中六页剩余43项，逐条原因见concentrated/未测项.md",
+    "其他B01/B02/B03未完成控件、表单、共享区域及状态",
+    "未授权写入/审批/资金库存/权限和其他角色流程"
+  ],
+  "business_submissions": 2,
+  "uncommitted": true,
+  "tests": {
+    "latest_full": {
+      "files": 58,
+      "passed": 529,
+      "log": "../../UIQA-20261209/concentrated/full-tests-delivery.log",
+      "note": "之后仅表格scroll宽度变更，已Lint/typecheck/build及UI复验"
+    },
+    "latest_targeted": {
+      "files": 1,
+      "passed": 32,
+      "log": "card-count-tests.log"
+    }
+  },
+  "current_activity": "图片只读预览完成，商品详情查询串修复已复验；原三批尚未完成",
+  "defect_extensions": {
+    "Q1207-01": "工作台5路由/财务概览2路由/待办2人员选择读取失败",
+    "Q1207-02": "日程日期状态备注、公告正文、快捷入口、通知徽标、人员附属信息对比度",
+    "Q1207-09": "公告取消重开残留草稿",
+    "Q1207-14": "待办指派按钮手机38px→44px",
+    "Q1207-18": "经营总览出运利润9列表格手机挤压"
+  },
+  "browser_blocker": null,
+  "resumed_after_login": "2026-12-09",
+  "incident": "shortcut-write-incident.json",
+  "safety_driver": "safe-dialog-driver.mjs",
+  "old_driver_disabled": true,
+  "resume_note": "单条恢复授权已执行完毕，不得扩大为其他新增/删除授权。原三批验收仍未完成；后续只能使用完成安全接入的驱动或逐步核对的只读操作，禁止旧完整草稿驱动。",
+  "business_mutations": {
+    "unintended_shortcut_creates": 1,
+    "authorized_shortcut_deletes": 1,
+    "shortcut_net_change": 0
+  },
+  "latest_report": "../../UIQA-20261210/images/验收报告.md",
+  "login_verified_at": "2026-12-10"
+}

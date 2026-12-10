@@ -1,0 +1,41 @@
+{
+  "batch": "B03",
+  "status": "in_progress",
+  "space": 13,
+  "page": "p1",
+  "ownership": "user",
+  "bundle": "index-D23EWYHK.js",
+  "last_committed_head": "19ccd0a2",
+  "business_submissions": 0,
+  "latest_report": "../../UIQA-20261209/concentrated/集中验收报告.md",
+  "completed_scoped_datasets": {
+    "customer-drill-scroll-fixed.json": 15,
+    "profit-scope-reverify.json": 15,
+    "route-scroll-regression.json": 24,
+    "browser-back-scroll.json": 1
+  },
+  "new_page": "/finance 财务摘要父入口，已纳入矩阵，未完整验收",
+  "remaining": [
+    "组织其他关联与弹窗分支、MCP开启后场景（未授权）",
+    "工作台四子页其余控件/状态、写入边界",
+    "财务及报表其他筛选组合、异常、导出及生命周期",
+    "其他角色/缺样本与前两批未测"
+  ],
+  "tests": {
+    "scope": "FinancePage + financeReportCsv targeted",
+    "files": 2,
+    "passed": 31,
+    "log": "export-pass/tests-final.log",
+    "lint": "0 errors, 0 warnings",
+    "build": "export-pass/build-focus-final.log"
+  },
+  "uncommitted": true,
+  "resume_note": "空间13，下一轮claim并adopt；当前催收报表包含已登记已取消，未设置网络阻断。导出、催收状态和复选框已复验，继续其余规范项/来源下钻；不要重复六报表基本下载。",
+  "new_pages": [
+    "/workspace/todos",
+    "/workspace/schedules",
+    "/workspace/notifications",
+    "/workspace/announcements"
+  ],
+  "observed_bundle": "index-DYcfvB1Q.js"
+}

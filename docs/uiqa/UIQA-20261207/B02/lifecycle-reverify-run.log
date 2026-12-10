@@ -1,0 +1,99 @@
+[ego-browser:notice] Ego Lite update is available (current 0.6.4.28). Finish the current browser task, then ask the user before running `ego-browser upgrade`; re-read the ego-browser Skill afterward.
+reverified QC 中心
+reverified 跟单中心
+reverified 样品登记
+reverified 打样管理
+reverified 寄样管理
+reverified 入仓
+reverified 入库计划
+reverified 出库计划
+reverified 货物出库
+reverified 库存盘点
+[p1 "新裴贸易业务管理系统" | space "新裴贸易 三批验收 1207"(12): 1 managed, 0 untracked — p1* "新裴贸易业务管理系统"]
+root
+  container
+    container
+      container "新裴贸易 业务管理系统"
+        text "新裴贸易"
+        text "业务管理系统"
+      button "业务导航" [ref=2167, loc=css:button[aria-label="业务导航"]]
+        svg_root
+        text "导航"
+    container
+      container
+        container
+          paragraph
+            text "业务模块"
+          heading
+            text "库存盘点"
+        container
+          button "通知" [ref=2168, loc=css:button[aria-label="通知"]]
+            svg_root
+            container "41"
+              text "4"
+              text "1"
+          button "系统设置" [ref=2169, loc=css:button[aria-label="系统设置"]]
+            svg_root
+      container
+        container
+          container
+            svg_root
+            heading
+              text "库存盘点"
+          button [ref=2170, loc=role:button[name="新建盘点单"]]
+            svg_root
+            text "新建盘点单"
+        paragraph
+          text "按仓库与库位盘点，账面数为创建时快照，审批后按差异调整库存。"
+        container
+          container
+            svg_root
+            textbox "盘点单 / 仓库 / 库位" [ref=2171, loc=css:input[placeholder="盘点单 / 仓库 / 库位"]]
+              text "盘点单 / 仓库 / 库位"
+          container
+            container
+              text "全部状态"
+              comboboxgrouping "单据状态" [ref=2172, loc=css:input[aria-label="单据状态"]]
+            image "down"
+              svg_root
+          button [ref=2173, loc=role:button[name="查 询"]]
+            text "查 询"
+        container
+          container [ref=2174]
+            container [ref=2175]
+              table
+                table_row
+                  table_cell
+                    text "盘点单号"
+                  table_cell
+                    text "仓库"
+                table_row
+                  table_cell
+                  table_cell
+                table_row
+                  table_cell
+                    text "ST-Z5VPWB"
+                  table_cell
+                    text "QA261112 测试仓库 / QA261112-A01"
+          unordered_list
+            list_item
+              text "共 1 条"
+            list_item "上一页"
+              button [ref=2176]
+                image "left"
+                  svg_root
+            list_item "1" [ref=2177]
+              anchor [ref=2178]
+                text "1"
+            list_item "下一页"
+              button [ref=2179]
+                image "right"
+                  svg_root
+  svg_root
+  svg_root
+  svg_root
+  svg_root
+  svg_root
+  svg_root
+[more content below the viewport: scrollY=0, viewport 844 / page 855 px; scroll or use snapshot({ scope: "full_page" })]
+

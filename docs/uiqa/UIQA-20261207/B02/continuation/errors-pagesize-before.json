@@ -1,0 +1,1412 @@
+[
+  {
+    "id": "quality-inspections-retained-failure",
+    "page": "QC 中心",
+    "url": "http://localhost:8080/quality/inspections?q=UIQA-FAIL-20261207",
+    "bundle": [
+      "http://localhost:8080/assets/index-Blq3kvfu.js"
+    ],
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\nQC 中心\n我的 QC 任务\n跟单中心\n样品登记\n打样管理\n寄样管理\n仓库\n财务经营\n系统设置\n采购单据\n\n业务模块\n\nQC 任务中心\n41\n我的待处理\n0\n待查验\n0\n查验中\n0\n已逾期\n0\n异常待关闭\n0\nQC 任务列表\n任务搜索\n任务状态\n全部状态\n查验结果\n全部结果\n更多筛选\n查询\n新增 QC 单\nQC 任务单号\t任务状态\t查验结果\t采购合同\t供应商\t负责人\t排期时间\t下一步\t入口\nQC-8TXV57\t已完成\t通过\tPC-HR36RU\tQA261112 测试供应商\t系统管理员\t2026/11/13 09:00\t查看结果\t\n查看详情\n共 1 条\n1\n50 条/页",
+    "persistentFailure": false,
+    "staleExplanation": false,
+    "rows": 1,
+    "pageSize": "50 条/页",
+    "requests": [
+      "http://localhost:8080/api/v1/system/i18n",
+      "http://localhost:8080/api/v1/auth/me",
+      "http://localhost:8080/api/v1/dashboard",
+      "http://localhost:8080/api/v1/quality/inspections?limit=50&offset=0",
+      "http://localhost:8080/api/v1/quality/inspections?q=UIQA-FAIL-20261207&limit=50&offset=0"
+    ]
+  },
+  {
+    "id": "quality-inspections-failure-cleared",
+    "page": "QC 中心",
+    "url": "http://localhost:8080/quality/inspections",
+    "bundle": [
+      "http://localhost:8080/assets/index-Blq3kvfu.js"
+    ],
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\nQC 中心\n我的 QC 任务\n跟单中心\n样品登记\n打样管理\n寄样管理\n仓库\n财务经营\n系统设置\n采购单据\n\n业务模块\n\nQC 任务中心\n41\n我的待处理\n0\n待查验\n0\n查验中\n0\n已逾期\n0\n异常待关闭\n0\nQC 任务列表\n任务搜索\n任务状态\n全部状态\n查验结果\n全部结果\n更多筛选\n查询\n新增 QC 单\nQC 任务单号\t任务状态\t查验结果\t采购合同\t供应商\t负责人\t排期时间\t下一步\t入口\nQC-8TXV57\t已完成\t通过\tPC-HR36RU\tQA261112 测试供应商\t系统管理员\t2026/11/13 09:00\t查看结果\t\n查看详情\n共 1 条\n1\n50 条/页",
+    "persistentFailure": false,
+    "staleExplanation": false,
+    "rows": 1,
+    "pageSize": "50 条/页",
+    "requests": [
+      "http://localhost:8080/api/v1/system/i18n",
+      "http://localhost:8080/api/v1/auth/me",
+      "http://localhost:8080/api/v1/dashboard",
+      "http://localhost:8080/api/v1/quality/inspections?limit=50&offset=0",
+      "http://localhost:8080/api/v1/quality/inspections?q=UIQA-FAIL-20261207&limit=50&offset=0",
+      "http://localhost:8080/api/v1/quality/inspections?limit=50&offset=0"
+    ]
+  },
+  {
+    "id": "quality-inspections-size20",
+    "page": "QC 中心",
+    "url": "http://localhost:8080/quality/inspections",
+    "bundle": [
+      "http://localhost:8080/assets/index-Blq3kvfu.js"
+    ],
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\nQC 中心\n我的 QC 任务\n跟单中心\n样品登记\n打样管理\n寄样管理\n仓库\n财务经营\n系统设置\n采购单据\n\n业务模块\n\nQC 任务中心\n41\n我的待处理\n0\n待查验\n0\n查验中\n0\n已逾期\n0\n异常待关闭\n0\nQC 任务列表\n任务搜索\n任务状态\n全部状态\n查验结果\n全部结果\n更多筛选\n查询\n新增 QC 单\nQC 任务单号\t任务状态\t查验结果\t采购合同\t供应商\t负责人\t排期时间\t下一步\t入口\nQC-8TXV57\t已完成\t通过\tPC-HR36RU\tQA261112 测试供应商\t系统管理员\t2026/11/13 09:00\t查看结果\t\n查看详情\n共 1 条\n1\n20 条/页\n20 条/页\n20 条/页\n50 条/页\n100 条/页",
+    "persistentFailure": false,
+    "staleExplanation": false,
+    "rows": 1,
+    "pageSize": "20 条/页\n20 条/页\n20 条/页\n50 条/页\n100 条/页",
+    "requests": [
+      "http://localhost:8080/api/v1/system/i18n",
+      "http://localhost:8080/api/v1/auth/me",
+      "http://localhost:8080/api/v1/dashboard",
+      "http://localhost:8080/api/v1/quality/inspections?limit=50&offset=0",
+      "http://localhost:8080/api/v1/quality/inspections?q=UIQA-FAIL-20261207&limit=50&offset=0",
+      "http://localhost:8080/api/v1/quality/inspections?limit=50&offset=0",
+      "http://localhost:8080/api/v1/quality/inspections?limit=20&offset=0"
+    ]
+  },
+  {
+    "id": "quality-inspections-size-after-refresh",
+    "page": "QC 中心",
+    "url": "http://localhost:8080/quality/inspections",
+    "bundle": [
+      "http://localhost:8080/assets/index-Blq3kvfu.js"
+    ],
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\nQC 中心\n我的 QC 任务\n跟单中心\n样品登记\n打样管理\n寄样管理\n仓库\n财务经营\n系统设置\n采购单据\n\n业务模块\n\nQC 任务中心\n41\n我的待处理\n0\n待查验\n0\n查验中\n0\n已逾期\n0\n异常待关闭\n0\nQC 任务列表\n任务搜索\n任务状态\n全部状态\n查验结果\n全部结果\n更多筛选\n查询\n新增 QC 单\nQC 任务单号\t任务状态\t查验结果\t采购合同\t供应商\t负责人\t排期时间\t下一步\t入口\nQC-8TXV57\t已完成\t通过\tPC-HR36RU\tQA261112 测试供应商\t系统管理员\t2026/11/13 09:00\t查看结果\t\n查看详情\n共 1 条\n1\n50 条/页",
+    "persistentFailure": false,
+    "staleExplanation": false,
+    "rows": 1,
+    "pageSize": "50 条/页",
+    "requests": [
+      "http://localhost:8080/api/v1/system/i18n",
+      "http://localhost:8080/api/v1/auth/me",
+      "http://localhost:8080/api/v1/dashboard",
+      "http://localhost:8080/api/v1/quality/inspections?limit=50&offset=0"
+    ]
+  },
+  {
+    "id": "quality-tasks-retained-failure",
+    "page": "我的 QC 任务",
+    "url": "http://localhost:8080/quality/tasks?q=UIQA-FAIL-20261207",
+    "bundle": [
+      "http://localhost:8080/assets/index-Blq3kvfu.js"
+    ],
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\nQC 中心\n我的 QC 任务\n跟单中心\n样品登记\n打样管理\n寄样管理\n仓库\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n我的 QC 任务\n41\n我的任务\n1\n待查验\n0\n查验中\n0\n已完成\n1\n已逾期\n0\n我的 QC 任务\n任务搜索\n任务状态\n全部状态\n \n查询\nQC 任务单号\t采购合同\t供应商\t排期时间\t状态\t结果\t操作\nQC-8TXV57\tPC-HR36RU\tQA261112 测试供应商\t2026/11/13 09:00\t已完成\t通过\t\n查看详情\n共 1 条\n1\n50 条/页",
+    "persistentFailure": false,
+    "staleExplanation": false,
+    "rows": 1,
+    "pageSize": "50 条/页",
+    "requests": [
+      "http://localhost:8080/api/v1/system/i18n",
+      "http://localhost:8080/api/v1/auth/me",
+      "http://localhost:8080/api/v1/dashboard",
+      "http://localhost:8080/api/v1/quality/inspections?inspector_user_id=u-baeac30b5127ebdb&limit=50&offset=0",
+      "http://localhost:8080/api/v1/quality/inspections?q=UIQA-FAIL-20261207&inspector_user_id=u-baeac30b5127ebdb&limit=50&offset=0"
+    ]
+  },
+  {
+    "id": "quality-tasks-failure-cleared",
+    "page": "我的 QC 任务",
+    "url": "http://localhost:8080/quality/tasks",
+    "bundle": [
+      "http://localhost:8080/assets/index-Blq3kvfu.js"
+    ],
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\nQC 中心\n我的 QC 任务\n跟单中心\n样品登记\n打样管理\n寄样管理\n仓库\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n我的 QC 任务\n41\n我的任务\n1\n待查验\n0\n查验中\n0\n已完成\n1\n已逾期\n0\n我的 QC 任务\n任务搜索\n任务状态\n全部状态\n \n查询\nQC 任务单号\t采购合同\t供应商\t排期时间\t状态\t结果\t操作\nQC-8TXV57\tPC-HR36RU\tQA261112 测试供应商\t2026/11/13 09:00\t已完成\t通过\t\n查看详情\n共 1 条\n1\n50 条/页",
+    "persistentFailure": false,
+    "staleExplanation": false,
+    "rows": 1,
+    "pageSize": "50 条/页",
+    "requests": [
+      "http://localhost:8080/api/v1/system/i18n",
+      "http://localhost:8080/api/v1/auth/me",
+      "http://localhost:8080/api/v1/dashboard",
+      "http://localhost:8080/api/v1/quality/inspections?inspector_user_id=u-baeac30b5127ebdb&limit=50&offset=0",
+      "http://localhost:8080/api/v1/quality/inspections?q=UIQA-FAIL-20261207&inspector_user_id=u-baeac30b5127ebdb&limit=50&offset=0",
+      "http://localhost:8080/api/v1/quality/inspections?inspector_user_id=u-baeac30b5127ebdb&limit=50&offset=0"
+    ]
+  },
+  {
+    "id": "quality-tasks-size20",
+    "page": "我的 QC 任务",
+    "url": "http://localhost:8080/quality/tasks",
+    "bundle": [
+      "http://localhost:8080/assets/index-Blq3kvfu.js"
+    ],
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\nQC 中心\n我的 QC 任务\n跟单中心\n样品登记\n打样管理\n寄样管理\n仓库\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n我的 QC 任务\n41\n我的任务\n1\n待查验\n0\n查验中\n0\n已完成\n1\n已逾期\n0\n我的 QC 任务\n任务搜索\n任务状态\n全部状态\n \n查询\nQC 任务单号\t采购合同\t供应商\t排期时间\t状态\t结果\t操作\nQC-8TXV57\tPC-HR36RU\tQA261112 测试供应商\t2026/11/13 09:00\t已完成\t通过\t\n查看详情\n共 1 条\n1\n20 条/页\n20 条/页\n20 条/页\n50 条/页\n100 条/页",
+    "persistentFailure": false,
+    "staleExplanation": false,
+    "rows": 1,
+    "pageSize": "20 条/页\n20 条/页\n20 条/页\n50 条/页\n100 条/页",
+    "requests": [
+      "http://localhost:8080/api/v1/system/i18n",
+      "http://localhost:8080/api/v1/auth/me",
+      "http://localhost:8080/api/v1/dashboard",
+      "http://localhost:8080/api/v1/quality/inspections?inspector_user_id=u-baeac30b5127ebdb&limit=50&offset=0",
+      "http://localhost:8080/api/v1/quality/inspections?q=UIQA-FAIL-20261207&inspector_user_id=u-baeac30b5127ebdb&limit=50&offset=0",
+      "http://localhost:8080/api/v1/quality/inspections?inspector_user_id=u-baeac30b5127ebdb&limit=50&offset=0",
+      "http://localhost:8080/api/v1/quality/inspections?inspector_user_id=u-baeac30b5127ebdb&limit=20&offset=0"
+    ]
+  },
+  {
+    "id": "quality-tasks-size-after-refresh",
+    "page": "我的 QC 任务",
+    "url": "http://localhost:8080/quality/tasks",
+    "bundle": [
+      "http://localhost:8080/assets/index-Blq3kvfu.js"
+    ],
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\nQC 中心\n我的 QC 任务\n跟单中心\n样品登记\n打样管理\n寄样管理\n仓库\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n我的 QC 任务\n41\n我的任务\n1\n待查验\n0\n查验中\n0\n已完成\n1\n已逾期\n0\n我的 QC 任务\n任务搜索\n任务状态\n全部状态\n \n查询\nQC 任务单号\t采购合同\t供应商\t排期时间\t状态\t结果\t操作\nQC-8TXV57\tPC-HR36RU\tQA261112 测试供应商\t2026/11/13 09:00\t已完成\t通过\t\n查看详情\n共 1 条\n1\n50 条/页",
+    "persistentFailure": false,
+    "staleExplanation": false,
+    "rows": 1,
+    "pageSize": "50 条/页",
+    "requests": [
+      "http://localhost:8080/api/v1/system/i18n",
+      "http://localhost:8080/api/v1/auth/me",
+      "http://localhost:8080/api/v1/dashboard",
+      "http://localhost:8080/api/v1/quality/inspections?inspector_user_id=u-baeac30b5127ebdb&limit=50&offset=0"
+    ]
+  },
+  {
+    "id": "purchase-followup-retained-failure",
+    "page": "跟单中心",
+    "url": "http://localhost:8080/purchase/followup?q=UIQA-FAIL-20261207",
+    "bundle": [
+      "http://localhost:8080/assets/index-Blq3kvfu.js"
+    ],
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\nQC 中心\n我的 QC 任务\n跟单中心\n样品登记\n打样管理\n寄样管理\n仓库\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n跟单任务中心\n41\n跟单计划\n1\n已完成计划\n0\n逾期计划\n1\n完成节点\n3/6\n逾期节点\n2\n采购跟单计划\n计划搜索\n整体状态\n全部状态\n供应商标识\n采购合同 ID\n查询\n配置/生成\n采购合同\t状态\t供应商\t基准日\t节点\t入口\nPC-HR36RU\t已逾期\tQA261112 测试供应商\t2026-11-12\t3/6\t\n查看详情\n共 1 条\n1\n50 条/页",
+    "persistentFailure": false,
+    "staleExplanation": false,
+    "rows": 1,
+    "pageSize": "50 条/页",
+    "requests": [
+      "http://localhost:8080/api/v1/system/i18n",
+      "http://localhost:8080/api/v1/auth/me",
+      "http://localhost:8080/api/v1/dashboard",
+      "http://localhost:8080/api/v1/followup/templates",
+      "http://localhost:8080/api/v1/followup/plans?limit=50&offset=0",
+      "http://localhost:8080/api/v1/followup/overdue-nodes?as_of=2026-12-07",
+      "http://localhost:8080/api/v1/followup/plans?q=UIQA-FAIL-20261207&limit=50&offset=0",
+      "http://localhost:8080/api/v1/followup/templates",
+      "http://localhost:8080/api/v1/followup/overdue-nodes?as_of=2026-12-07"
+    ]
+  },
+  {
+    "id": "purchase-followup-failure-cleared",
+    "page": "跟单中心",
+    "url": "http://localhost:8080/purchase/followup",
+    "bundle": [
+      "http://localhost:8080/assets/index-Blq3kvfu.js"
+    ],
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\nQC 中心\n我的 QC 任务\n跟单中心\n样品登记\n打样管理\n寄样管理\n仓库\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n跟单任务中心\n41\n跟单计划\n1\n已完成计划\n0\n逾期计划\n1\n完成节点\n3/6\n逾期节点\n2\n采购跟单计划\n计划搜索\n整体状态\n全部状态\n供应商标识\n采购合同 ID\n查询\n配置/生成\n采购合同\t状态\t供应商\t基准日\t节点\t入口\nPC-HR36RU\t已逾期\tQA261112 测试供应商\t2026-11-12\t3/6\t\n查看详情\n共 1 条\n1\n50 条/页",
+    "persistentFailure": false,
+    "staleExplanation": false,
+    "rows": 1,
+    "pageSize": "50 条/页",
+    "requests": [
+      "http://localhost:8080/api/v1/system/i18n",
+      "http://localhost:8080/api/v1/auth/me",
+      "http://localhost:8080/api/v1/dashboard",
+      "http://localhost:8080/api/v1/followup/templates",
+      "http://localhost:8080/api/v1/followup/plans?limit=50&offset=0",
+      "http://localhost:8080/api/v1/followup/overdue-nodes?as_of=2026-12-07",
+      "http://localhost:8080/api/v1/followup/plans?q=UIQA-FAIL-20261207&limit=50&offset=0",
+      "http://localhost:8080/api/v1/followup/templates",
+      "http://localhost:8080/api/v1/followup/overdue-nodes?as_of=2026-12-07",
+      "http://localhost:8080/api/v1/followup/templates",
+      "http://localhost:8080/api/v1/followup/plans?limit=50&offset=0",
+      "http://localhost:8080/api/v1/followup/overdue-nodes?as_of=2026-12-07"
+    ]
+  },
+  {
+    "id": "purchase-followup-size20",
+    "page": "跟单中心",
+    "url": "http://localhost:8080/purchase/followup",
+    "bundle": [
+      "http://localhost:8080/assets/index-Blq3kvfu.js"
+    ],
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\nQC 中心\n我的 QC 任务\n跟单中心\n样品登记\n打样管理\n寄样管理\n仓库\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n跟单任务中心\n41\n跟单计划\n1\n已完成计划\n0\n逾期计划\n1\n完成节点\n3/6\n逾期节点\n2\n采购跟单计划\n计划搜索\n整体状态\n全部状态\n供应商标识\n采购合同 ID\n查询\n配置/生成\n采购合同\t状态\t供应商\t基准日\t节点\t入口\nPC-HR36RU\t已逾期\tQA261112 测试供应商\t2026-11-12\t3/6\t\n查看详情\n共 1 条\n1\n20 条/页\n20 条/页\n20 条/页\n50 条/页\n100 条/页",
+    "persistentFailure": false,
+    "staleExplanation": false,
+    "rows": 1,
+    "pageSize": "20 条/页\n20 条/页\n20 条/页\n50 条/页\n100 条/页",
+    "requests": [
+      "http://localhost:8080/api/v1/system/i18n",
+      "http://localhost:8080/api/v1/auth/me",
+      "http://localhost:8080/api/v1/dashboard",
+      "http://localhost:8080/api/v1/followup/templates",
+      "http://localhost:8080/api/v1/followup/plans?limit=50&offset=0",
+      "http://localhost:8080/api/v1/followup/overdue-nodes?as_of=2026-12-07",
+      "http://localhost:8080/api/v1/followup/plans?q=UIQA-FAIL-20261207&limit=50&offset=0",
+      "http://localhost:8080/api/v1/followup/templates",
+      "http://localhost:8080/api/v1/followup/overdue-nodes?as_of=2026-12-07",
+      "http://localhost:8080/api/v1/followup/templates",
+      "http://localhost:8080/api/v1/followup/plans?limit=50&offset=0",
+      "http://localhost:8080/api/v1/followup/overdue-nodes?as_of=2026-12-07",
+      "http://localhost:8080/api/v1/followup/templates",
+      "http://localhost:8080/api/v1/followup/plans?limit=20&offset=0",
+      "http://localhost:8080/api/v1/followup/overdue-nodes?as_of=2026-12-07"
+    ]
+  },
+  {
+    "id": "purchase-followup-size-after-refresh",
+    "page": "跟单中心",
+    "url": "http://localhost:8080/purchase/followup",
+    "bundle": [
+      "http://localhost:8080/assets/index-Blq3kvfu.js"
+    ],
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\nQC 中心\n我的 QC 任务\n跟单中心\n样品登记\n打样管理\n寄样管理\n仓库\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n跟单任务中心\n41\n跟单计划\n1\n已完成计划\n0\n逾期计划\n1\n完成节点\n3/6\n逾期节点\n2\n采购跟单计划\n计划搜索\n整体状态\n全部状态\n供应商标识\n采购合同 ID\n查询\n配置/生成\n采购合同\t状态\t供应商\t基准日\t节点\t入口\nPC-HR36RU\t已逾期\tQA261112 测试供应商\t2026-11-12\t3/6\t\n查看详情\n共 1 条\n1\n50 条/页",
+    "persistentFailure": false,
+    "staleExplanation": false,
+    "rows": 1,
+    "pageSize": "50 条/页",
+    "requests": [
+      "http://localhost:8080/api/v1/system/i18n",
+      "http://localhost:8080/api/v1/auth/me",
+      "http://localhost:8080/api/v1/dashboard",
+      "http://localhost:8080/api/v1/followup/overdue-nodes?as_of=2026-12-07",
+      "http://localhost:8080/api/v1/followup/templates",
+      "http://localhost:8080/api/v1/followup/plans?limit=50&offset=0"
+    ]
+  },
+  {
+    "id": "sample-records-retained-failure",
+    "page": "样品登记",
+    "url": "http://localhost:8080/sample/records?q=UIQA-FAIL-20261207",
+    "bundle": [
+      "http://localhost:8080/assets/index-Blq3kvfu.js"
+    ],
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\nQC 中心\n我的 QC 任务\n跟单中心\n样品登记\n打样管理\n寄样管理\n仓库\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n样品登记\n41\n样品\n2\n确认样\n1\n图片（当前列表）\n1\n留样（当前列表，按单位分列）\n5 pcs\n样品列表\n样品搜索\n样品分类筛选\n全部分类\n样品客户筛选\n采购合同筛选\n查询\n导出台账\n新增样品\n样品编号\t分类\t来源类型\t来源单号\t产品\t客户货号\t供应商货号\t数量\t入口\nSM-D45XDB\t确认样\t打样单\tSR-W3C3DV\tQA261112 验收测试围巾\t-\t-\t3\t\n查看详情\n\nSM-ZB334N\t来样\t\t-\tQA261112 验收测试围巾\t-\t-\t3\t\n查看详情\n共 2 条\n1\n50 条/页",
+    "persistentFailure": false,
+    "staleExplanation": false,
+    "rows": 2,
+    "pageSize": "50 条/页",
+    "requests": [
+      "http://localhost:8080/api/v1/system/i18n",
+      "http://localhost:8080/api/v1/auth/me",
+      "http://localhost:8080/api/v1/dashboard",
+      "http://localhost:8080/api/v1/sample/records?limit=50&offset=0",
+      "http://localhost:8080/api/v1/sample/records?q=UIQA-FAIL-20261207&limit=50&offset=0"
+    ]
+  },
+  {
+    "id": "sample-records-failure-cleared",
+    "page": "样品登记",
+    "url": "http://localhost:8080/sample/records",
+    "bundle": [
+      "http://localhost:8080/assets/index-Blq3kvfu.js"
+    ],
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\nQC 中心\n我的 QC 任务\n跟单中心\n样品登记\n打样管理\n寄样管理\n仓库\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n样品登记\n41\n样品\n2\n确认样\n1\n图片（当前列表）\n1\n留样（当前列表，按单位分列）\n5 pcs\n样品列表\n样品搜索\n样品分类筛选\n全部分类\n样品客户筛选\n采购合同筛选\n查询\n导出台账\n新增样品\n样品编号\t分类\t来源类型\t来源单号\t产品\t客户货号\t供应商货号\t数量\t入口\nSM-D45XDB\t确认样\t打样单\tSR-W3C3DV\tQA261112 验收测试围巾\t-\t-\t3\t\n查看详情\n\nSM-ZB334N\t来样\t\t-\tQA261112 验收测试围巾\t-\t-\t3\t\n查看详情\n共 2 条\n1\n50 条/页",
+    "persistentFailure": false,
+    "staleExplanation": false,
+    "rows": 2,
+    "pageSize": "50 条/页",
+    "requests": [
+      "http://localhost:8080/api/v1/system/i18n",
+      "http://localhost:8080/api/v1/auth/me",
+      "http://localhost:8080/api/v1/dashboard",
+      "http://localhost:8080/api/v1/sample/records?limit=50&offset=0",
+      "http://localhost:8080/api/v1/sample/records?q=UIQA-FAIL-20261207&limit=50&offset=0",
+      "http://localhost:8080/api/v1/sample/records?limit=50&offset=0"
+    ]
+  },
+  {
+    "id": "sample-records-size20",
+    "page": "样品登记",
+    "url": "http://localhost:8080/sample/records",
+    "bundle": [
+      "http://localhost:8080/assets/index-Blq3kvfu.js"
+    ],
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\nQC 中心\n我的 QC 任务\n跟单中心\n样品登记\n打样管理\n寄样管理\n仓库\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n样品登记\n41\n样品\n2\n确认样\n1\n图片（当前列表）\n1\n留样（当前列表，按单位分列）\n5 pcs\n样品列表\n样品搜索\n样品分类筛选\n全部分类\n样品客户筛选\n采购合同筛选\n查询\n导出台账\n新增样品\n样品编号\t分类\t来源类型\t来源单号\t产品\t客户货号\t供应商货号\t数量\t入口\nSM-D45XDB\t确认样\t打样单\tSR-W3C3DV\tQA261112 验收测试围巾\t-\t-\t3\t\n查看详情\n\nSM-ZB334N\t来样\t\t-\tQA261112 验收测试围巾\t-\t-\t3\t\n查看详情\n共 2 条\n1\n20 条/页\n20 条/页\n20 条/页\n50 条/页\n100 条/页",
+    "persistentFailure": false,
+    "staleExplanation": false,
+    "rows": 2,
+    "pageSize": "20 条/页\n20 条/页\n20 条/页\n50 条/页\n100 条/页",
+    "requests": [
+      "http://localhost:8080/api/v1/system/i18n",
+      "http://localhost:8080/api/v1/auth/me",
+      "http://localhost:8080/api/v1/dashboard",
+      "http://localhost:8080/api/v1/sample/records?limit=50&offset=0",
+      "http://localhost:8080/api/v1/sample/records?q=UIQA-FAIL-20261207&limit=50&offset=0",
+      "http://localhost:8080/api/v1/sample/records?limit=50&offset=0",
+      "http://localhost:8080/api/v1/sample/records?limit=20&offset=0"
+    ]
+  },
+  {
+    "id": "sample-records-size-after-refresh",
+    "page": "样品登记",
+    "url": "http://localhost:8080/sample/records",
+    "bundle": [
+      "http://localhost:8080/assets/index-Blq3kvfu.js"
+    ],
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\nQC 中心\n我的 QC 任务\n跟单中心\n样品登记\n打样管理\n寄样管理\n仓库\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n样品登记\n41\n样品\n2\n确认样\n1\n图片（当前列表）\n1\n留样（当前列表，按单位分列）\n5 pcs\n样品列表\n样品搜索\n样品分类筛选\n全部分类\n样品客户筛选\n采购合同筛选\n查询\n导出台账\n新增样品\n样品编号\t分类\t来源类型\t来源单号\t产品\t客户货号\t供应商货号\t数量\t入口\nSM-D45XDB\t确认样\t打样单\tSR-W3C3DV\tQA261112 验收测试围巾\t-\t-\t3\t\n查看详情\n\nSM-ZB334N\t来样\t\t-\tQA261112 验收测试围巾\t-\t-\t3\t\n查看详情\n共 2 条\n1\n50 条/页",
+    "persistentFailure": false,
+    "staleExplanation": false,
+    "rows": 2,
+    "pageSize": "50 条/页",
+    "requests": [
+      "http://localhost:8080/api/v1/system/i18n",
+      "http://localhost:8080/api/v1/auth/me",
+      "http://localhost:8080/api/v1/dashboard",
+      "http://localhost:8080/api/v1/sample/records?limit=50&offset=0"
+    ]
+  },
+  {
+    "id": "sample-requests-retained-failure",
+    "page": "打样管理",
+    "url": "http://localhost:8080/sample/requests",
+    "bundle": [
+      "http://localhost:8080/assets/index-Blq3kvfu.js"
+    ],
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\nQC 中心\n我的 QC 任务\n跟单中心\n样品登记\n打样管理\n寄样管理\n仓库\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n打样管理\n41\n打样单\n1\n进行中\n0\n进度记录\n2\n费用记录\n0\n打样单列表\n打样搜索\n打样状态筛选\n全部状态\n打样客户筛选\n打样起始日期\n打样截止日期\n查询\n新增打样单\n打样单号\t报价号\t客户\t产品\t去向\t状态\t要求完成\t入口\nSR-W3C3DV\t-\tQA261112 测试客户\tQA261112 验收测试围巾\t内部打样\t已完成\t2026-11-20\t\n查看详情\n共 1 条\n1\n50 条/页",
+    "persistentFailure": false,
+    "staleExplanation": false,
+    "rows": 1,
+    "pageSize": "50 条/页",
+    "requests": [
+      "http://localhost:8080/api/v1/system/i18n",
+      "http://localhost:8080/api/v1/auth/me",
+      "http://localhost:8080/api/v1/dashboard",
+      "http://localhost:8080/api/v1/sample/requests?limit=50&offset=0",
+      "http://localhost:8080/api/v1/sample/requests?q=UIQA-FAIL-20261207&limit=50&offset=0"
+    ]
+  },
+  {
+    "id": "sample-requests-failure-cleared",
+    "page": "打样管理",
+    "url": "http://localhost:8080/sample/requests",
+    "bundle": [
+      "http://localhost:8080/assets/index-Blq3kvfu.js"
+    ],
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\nQC 中心\n我的 QC 任务\n跟单中心\n样品登记\n打样管理\n寄样管理\n仓库\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n打样管理\n41\n打样单\n1\n进行中\n0\n进度记录\n2\n费用记录\n0\n打样单列表\n打样搜索\n打样状态筛选\n全部状态\n打样客户筛选\n打样起始日期\n打样截止日期\n查询\n新增打样单\n打样单号\t报价号\t客户\t产品\t去向\t状态\t要求完成\t入口\nSR-W3C3DV\t-\tQA261112 测试客户\tQA261112 验收测试围巾\t内部打样\t已完成\t2026-11-20\t\n查看详情\n共 1 条\n1\n50 条/页",
+    "persistentFailure": false,
+    "staleExplanation": false,
+    "rows": 1,
+    "pageSize": "50 条/页",
+    "requests": [
+      "http://localhost:8080/api/v1/system/i18n",
+      "http://localhost:8080/api/v1/auth/me",
+      "http://localhost:8080/api/v1/dashboard",
+      "http://localhost:8080/api/v1/sample/requests?limit=50&offset=0",
+      "http://localhost:8080/api/v1/sample/requests?q=UIQA-FAIL-20261207&limit=50&offset=0",
+      "http://localhost:8080/api/v1/sample/requests?limit=50&offset=0"
+    ]
+  },
+  {
+    "id": "sample-requests-size20",
+    "page": "打样管理",
+    "url": "http://localhost:8080/sample/requests",
+    "bundle": [
+      "http://localhost:8080/assets/index-Blq3kvfu.js"
+    ],
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\nQC 中心\n我的 QC 任务\n跟单中心\n样品登记\n打样管理\n寄样管理\n仓库\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n打样管理\n41\n打样单\n1\n进行中\n0\n进度记录\n2\n费用记录\n0\n打样单列表\n打样搜索\n打样状态筛选\n全部状态\n打样客户筛选\n打样起始日期\n打样截止日期\n查询\n新增打样单\n打样单号\t报价号\t客户\t产品\t去向\t状态\t要求完成\t入口\nSR-W3C3DV\t-\tQA261112 测试客户\tQA261112 验收测试围巾\t内部打样\t已完成\t2026-11-20\t\n查看详情\n共 1 条\n1\n20 条/页\n20 条/页\n20 条/页\n50 条/页\n100 条/页",
+    "persistentFailure": false,
+    "staleExplanation": false,
+    "rows": 1,
+    "pageSize": "20 条/页\n20 条/页\n20 条/页\n50 条/页\n100 条/页",
+    "requests": [
+      "http://localhost:8080/api/v1/system/i18n",
+      "http://localhost:8080/api/v1/auth/me",
+      "http://localhost:8080/api/v1/dashboard",
+      "http://localhost:8080/api/v1/sample/requests?limit=50&offset=0",
+      "http://localhost:8080/api/v1/sample/requests?q=UIQA-FAIL-20261207&limit=50&offset=0",
+      "http://localhost:8080/api/v1/sample/requests?limit=50&offset=0",
+      "http://localhost:8080/api/v1/sample/requests?limit=20&offset=0"
+    ]
+  },
+  {
+    "id": "sample-requests-size-after-refresh",
+    "page": "打样管理",
+    "url": "http://localhost:8080/sample/requests",
+    "bundle": [
+      "http://localhost:8080/assets/index-Blq3kvfu.js"
+    ],
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\nQC 中心\n我的 QC 任务\n跟单中心\n样品登记\n打样管理\n寄样管理\n仓库\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n打样管理\n41\n打样单\n1\n进行中\n0\n进度记录\n2\n费用记录\n0\n打样单列表\n打样搜索\n打样状态筛选\n全部状态\n打样客户筛选\n打样起始日期\n打样截止日期\n查询\n新增打样单\n打样单号\t报价号\t客户\t产品\t去向\t状态\t要求完成\t入口\nSR-W3C3DV\t-\tQA261112 测试客户\tQA261112 验收测试围巾\t内部打样\t已完成\t2026-11-20\t\n查看详情\n共 1 条\n1\n50 条/页",
+    "persistentFailure": false,
+    "staleExplanation": false,
+    "rows": 1,
+    "pageSize": "50 条/页",
+    "requests": [
+      "http://localhost:8080/api/v1/system/i18n",
+      "http://localhost:8080/api/v1/auth/me",
+      "http://localhost:8080/api/v1/dashboard",
+      "http://localhost:8080/api/v1/sample/requests?limit=50&offset=0"
+    ]
+  },
+  {
+    "id": "sample-deliveries-retained-failure",
+    "page": "寄样管理",
+    "url": "http://localhost:8080/sample/deliveries?q=UIQA-FAIL-20261207",
+    "bundle": [
+      "http://localhost:8080/assets/index-Blq3kvfu.js"
+    ],
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\nQC 中心\n我的 QC 任务\n跟单中心\n样品登记\n打样管理\n寄样管理\n仓库\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n寄样管理\n41\n寄样单\n1\n待审核\n0\n已审核\n1\n寄样数量\n1\n费用\nUSD 0.00\n寄样单列表\n寄样搜索\n审核状态\n全部状态\n客户标识\n快递公司\n寄样起始日期\n寄样截止日期\n查询\n导出寄样\n新增寄样单\n寄样单号\t状态\t客户\t快递\t报价单\t费用\t入口\nSD-CXE849\t已寄出\tQA261112 测试客户\tQA261112-MOCK / QA261112-NOT-SHIPPED\t-\tUSD 0.00\t\n查看详情\n共 1 条\n1\n50 条/页",
+    "persistentFailure": false,
+    "staleExplanation": false,
+    "rows": 1,
+    "pageSize": "50 条/页",
+    "requests": [
+      "http://localhost:8080/api/v1/system/i18n",
+      "http://localhost:8080/api/v1/auth/me",
+      "http://localhost:8080/api/v1/dashboard",
+      "http://localhost:8080/api/v1/sample/deliveries/fee-statistics",
+      "http://localhost:8080/api/v1/sample/deliveries/statistics",
+      "http://localhost:8080/api/v1/sample/deliveries?limit=50&offset=0",
+      "http://localhost:8080/api/v1/sample/deliveries/history/sample/46e58577-8651-45a6-b60d-984d2ab9be83",
+      "http://localhost:8080/api/v1/sample/deliveries/quote-history?customer_id=9d46eb62-a60a-49c1-92e2-bf4f4240884d&product_id=cc65c401-22e4-4a77-8b77-eab59be3e228",
+      "http://localhost:8080/api/v1/sample/deliveries?q=UIQA-FAIL-20261207&limit=50&offset=0",
+      "http://localhost:8080/api/v1/sample/deliveries/fee-statistics",
+      "http://localhost:8080/api/v1/sample/deliveries/statistics"
+    ]
+  },
+  {
+    "id": "sample-deliveries-failure-cleared",
+    "page": "寄样管理",
+    "url": "http://localhost:8080/sample/deliveries",
+    "bundle": [
+      "http://localhost:8080/assets/index-Blq3kvfu.js"
+    ],
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\nQC 中心\n我的 QC 任务\n跟单中心\n样品登记\n打样管理\n寄样管理\n仓库\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n寄样管理\n41\n寄样单\n1\n待审核\n0\n已审核\n1\n寄样数量\n1\n费用\nUSD 0.00\n寄样单列表\n寄样搜索\n审核状态\n全部状态\n客户标识\n快递公司\n寄样起始日期\n寄样截止日期\n查询\n导出寄样\n新增寄样单\n寄样单号\t状态\t客户\t快递\t报价单\t费用\t入口\nSD-CXE849\t已寄出\tQA261112 测试客户\tQA261112-MOCK / QA261112-NOT-SHIPPED\t-\tUSD 0.00\t\n查看详情\n共 1 条\n1\n50 条/页",
+    "persistentFailure": false,
+    "staleExplanation": false,
+    "rows": 1,
+    "pageSize": "50 条/页",
+    "requests": [
+      "http://localhost:8080/api/v1/system/i18n",
+      "http://localhost:8080/api/v1/auth/me",
+      "http://localhost:8080/api/v1/dashboard",
+      "http://localhost:8080/api/v1/sample/deliveries/fee-statistics",
+      "http://localhost:8080/api/v1/sample/deliveries/statistics",
+      "http://localhost:8080/api/v1/sample/deliveries?limit=50&offset=0",
+      "http://localhost:8080/api/v1/sample/deliveries/history/sample/46e58577-8651-45a6-b60d-984d2ab9be83",
+      "http://localhost:8080/api/v1/sample/deliveries/quote-history?customer_id=9d46eb62-a60a-49c1-92e2-bf4f4240884d&product_id=cc65c401-22e4-4a77-8b77-eab59be3e228",
+      "http://localhost:8080/api/v1/sample/deliveries?q=UIQA-FAIL-20261207&limit=50&offset=0",
+      "http://localhost:8080/api/v1/sample/deliveries/fee-statistics",
+      "http://localhost:8080/api/v1/sample/deliveries/statistics",
+      "http://localhost:8080/api/v1/sample/deliveries?limit=50&offset=0",
+      "http://localhost:8080/api/v1/sample/deliveries/fee-statistics",
+      "http://localhost:8080/api/v1/sample/deliveries/statistics"
+    ]
+  },
+  {
+    "id": "sample-deliveries-size20",
+    "page": "寄样管理",
+    "url": "http://localhost:8080/sample/deliveries",
+    "bundle": [
+      "http://localhost:8080/assets/index-Blq3kvfu.js"
+    ],
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\nQC 中心\n我的 QC 任务\n跟单中心\n样品登记\n打样管理\n寄样管理\n仓库\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n寄样管理\n41\n寄样单\n1\n待审核\n0\n已审核\n1\n寄样数量\n1\n费用\nUSD 0.00\n寄样单列表\n寄样搜索\n审核状态\n全部状态\n客户标识\n快递公司\n寄样起始日期\n寄样截止日期\n查询\n导出寄样\n新增寄样单\n寄样单号\t状态\t客户\t快递\t报价单\t费用\t入口\nSD-CXE849\t已寄出\tQA261112 测试客户\tQA261112-MOCK / QA261112-NOT-SHIPPED\t-\tUSD 0.00\t\n查看详情\n共 1 条\n1\n20 条/页\n20 条/页\n20 条/页\n50 条/页\n100 条/页",
+    "persistentFailure": false,
+    "staleExplanation": false,
+    "rows": 1,
+    "pageSize": "20 条/页\n20 条/页\n20 条/页\n50 条/页\n100 条/页",
+    "requests": [
+      "http://localhost:8080/api/v1/system/i18n",
+      "http://localhost:8080/api/v1/auth/me",
+      "http://localhost:8080/api/v1/dashboard",
+      "http://localhost:8080/api/v1/sample/deliveries/fee-statistics",
+      "http://localhost:8080/api/v1/sample/deliveries/statistics",
+      "http://localhost:8080/api/v1/sample/deliveries?limit=50&offset=0",
+      "http://localhost:8080/api/v1/sample/deliveries/history/sample/46e58577-8651-45a6-b60d-984d2ab9be83",
+      "http://localhost:8080/api/v1/sample/deliveries/quote-history?customer_id=9d46eb62-a60a-49c1-92e2-bf4f4240884d&product_id=cc65c401-22e4-4a77-8b77-eab59be3e228",
+      "http://localhost:8080/api/v1/sample/deliveries?q=UIQA-FAIL-20261207&limit=50&offset=0",
+      "http://localhost:8080/api/v1/sample/deliveries/fee-statistics",
+      "http://localhost:8080/api/v1/sample/deliveries/statistics",
+      "http://localhost:8080/api/v1/sample/deliveries?limit=50&offset=0",
+      "http://localhost:8080/api/v1/sample/deliveries/fee-statistics",
+      "http://localhost:8080/api/v1/sample/deliveries/statistics",
+      "http://localhost:8080/api/v1/sample/deliveries?limit=20&offset=0",
+      "http://localhost:8080/api/v1/sample/deliveries/fee-statistics",
+      "http://localhost:8080/api/v1/sample/deliveries/statistics"
+    ]
+  },
+  {
+    "id": "sample-deliveries-size-after-refresh",
+    "page": "寄样管理",
+    "url": "http://localhost:8080/sample/deliveries",
+    "bundle": [
+      "http://localhost:8080/assets/index-Blq3kvfu.js"
+    ],
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\nQC 中心\n我的 QC 任务\n跟单中心\n样品登记\n打样管理\n寄样管理\n仓库\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n寄样管理\n41\n寄样单\n1\n待审核\n0\n已审核\n1\n寄样数量\n1\n费用\nUSD 0.00\n寄样单列表\n寄样搜索\n审核状态\n全部状态\n客户标识\n快递公司\n寄样起始日期\n寄样截止日期\n查询\n导出寄样\n新增寄样单\n寄样单号\t状态\t客户\t快递\t报价单\t费用\t入口\nSD-CXE849\t已寄出\tQA261112 测试客户\tQA261112-MOCK / QA261112-NOT-SHIPPED\t-\tUSD 0.00\t\n查看详情\n共 1 条\n1\n50 条/页",
+    "persistentFailure": false,
+    "staleExplanation": false,
+    "rows": 1,
+    "pageSize": "50 条/页",
+    "requests": [
+      "http://localhost:8080/api/v1/system/i18n",
+      "http://localhost:8080/api/v1/auth/me",
+      "http://localhost:8080/api/v1/dashboard",
+      "http://localhost:8080/api/v1/sample/deliveries?limit=50&offset=0",
+      "http://localhost:8080/api/v1/sample/deliveries/fee-statistics",
+      "http://localhost:8080/api/v1/sample/deliveries/statistics"
+    ]
+  },
+  {
+    "id": "warehouse-inbound-orders-retained-failure",
+    "page": "入仓",
+    "url": "http://localhost:8080/warehouse/inbound-orders?q=UIQA-FAIL-20261207",
+    "bundle": [
+      "http://localhost:8080/assets/index-Blq3kvfu.js"
+    ],
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n入仓\n入库计划\n出库计划\n货物出库\n库存盘点\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n入仓和库存确认\n41\n入库单\n1\n草稿\n0\n待审批\n0\n已审批\n1\n可用库存\n59.00\n待检库存\n0.00\n入库单\n入库搜索\n单据状态\n全部状态\n入库模式\n全部模式\n供应商\n输入供应商编号或名称\n采购合同\n输入合同号或供应商\n查询\n生成/审批入库单\n入库单\t状态\t模式\t采购合同\t供应商\t入库日\t库位\t入口\nXP-IN-MVU9CU\t已审批\t正式入库\tPC-HR36RU\tQA261112 测试供应商\t2026-11-12\tQA261112 测试仓库 / QA261112-A01\t\n查看详情\n共 1 条\n1\n50 条/页",
+    "persistentFailure": false,
+    "staleExplanation": false,
+    "rows": 1,
+    "pageSize": "50 条/页",
+    "requests": [
+      "http://localhost:8080/api/v1/system/i18n",
+      "http://localhost:8080/api/v1/auth/me",
+      "http://localhost:8080/api/v1/dashboard",
+      "http://localhost:8080/api/v1/purchase/contracts?approval_status=approved",
+      "http://localhost:8080/api/v1/purchase/contracts?approval_status=approved",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders?limit=50&offset=0",
+      "http://localhost:8080/api/v1/warehouse/inbound-plans?status=scheduled",
+      "http://localhost:8080/api/v1/warehouse/inbound-plans?status=planned",
+      "http://localhost:8080/api/v1/warehouse/inbound-plans",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?limit=1",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-ledgers?q=QA261112-P01&source_id=5bf1413c-53e6-466a-805d-199a515a81aa",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112-P01",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders?q=UIQA-FAIL-20261207&limit=50&offset=0",
+      "http://localhost:8080/api/v1/warehouse/inbound-plans",
+      "http://localhost:8080/api/v1/warehouse/inbound-plans?status=scheduled",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?limit=1",
+      "http://localhost:8080/api/v1/warehouse/inbound-plans?status=planned"
+    ]
+  },
+  {
+    "id": "warehouse-inbound-orders-failure-cleared",
+    "page": "入仓",
+    "url": "http://localhost:8080/warehouse/inbound-orders",
+    "bundle": [
+      "http://localhost:8080/assets/index-Blq3kvfu.js"
+    ],
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n入仓\n入库计划\n出库计划\n货物出库\n库存盘点\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n入仓和库存确认\n41\n入库单\n1\n草稿\n0\n待审批\n0\n已审批\n1\n可用库存\n59.00\n待检库存\n0.00\n入库单\n入库搜索\n单据状态\n全部状态\n入库模式\n全部模式\n供应商\n输入供应商编号或名称\n采购合同\n输入合同号或供应商\n查询\n生成/审批入库单\n入库单\t状态\t模式\t采购合同\t供应商\t入库日\t库位\t入口\nXP-IN-MVU9CU\t已审批\t正式入库\tPC-HR36RU\tQA261112 测试供应商\t2026-11-12\tQA261112 测试仓库 / QA261112-A01\t\n查看详情\n共 1 条\n1\n50 条/页",
+    "persistentFailure": false,
+    "staleExplanation": false,
+    "rows": 1,
+    "pageSize": "50 条/页",
+    "requests": [
+      "http://localhost:8080/api/v1/system/i18n",
+      "http://localhost:8080/api/v1/auth/me",
+      "http://localhost:8080/api/v1/dashboard",
+      "http://localhost:8080/api/v1/purchase/contracts?approval_status=approved",
+      "http://localhost:8080/api/v1/purchase/contracts?approval_status=approved",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders?limit=50&offset=0",
+      "http://localhost:8080/api/v1/warehouse/inbound-plans?status=scheduled",
+      "http://localhost:8080/api/v1/warehouse/inbound-plans?status=planned",
+      "http://localhost:8080/api/v1/warehouse/inbound-plans",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?limit=1",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-ledgers?q=QA261112-P01&source_id=5bf1413c-53e6-466a-805d-199a515a81aa",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112-P01",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders?q=UIQA-FAIL-20261207&limit=50&offset=0",
+      "http://localhost:8080/api/v1/warehouse/inbound-plans",
+      "http://localhost:8080/api/v1/warehouse/inbound-plans?status=scheduled",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?limit=1",
+      "http://localhost:8080/api/v1/warehouse/inbound-plans?status=planned",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders?limit=50&offset=0",
+      "http://localhost:8080/api/v1/warehouse/inbound-plans",
+      "http://localhost:8080/api/v1/warehouse/inbound-plans?status=scheduled",
+      "http://localhost:8080/api/v1/warehouse/inbound-plans?status=planned",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?limit=1",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112-P01",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-ledgers?q=QA261112-P01&source_id=5bf1413c-53e6-466a-805d-199a515a81aa"
+    ]
+  },
+  {
+    "id": "warehouse-inbound-orders-size20",
+    "page": "入仓",
+    "url": "http://localhost:8080/warehouse/inbound-orders",
+    "bundle": [
+      "http://localhost:8080/assets/index-Blq3kvfu.js"
+    ],
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n入仓\n入库计划\n出库计划\n货物出库\n库存盘点\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n入仓和库存确认\n41\n入库单\n1\n草稿\n0\n待审批\n0\n已审批\n1\n可用库存\n59.00\n待检库存\n0.00\n入库单\n入库搜索\n单据状态\n全部状态\n入库模式\n全部模式\n供应商\n输入供应商编号或名称\n采购合同\n输入合同号或供应商\n查询\n生成/审批入库单\n入库单\t状态\t模式\t采购合同\t供应商\t入库日\t库位\t入口\nXP-IN-MVU9CU\t已审批\t正式入库\tPC-HR36RU\tQA261112 测试供应商\t2026-11-12\tQA261112 测试仓库 / QA261112-A01\t\n查看详情\n共 1 条\n1\n20 条/页\n20 条/页",
+    "persistentFailure": false,
+    "staleExplanation": false,
+    "rows": 1,
+    "pageSize": "20 条/页\n20 条/页",
+    "requests": [
+      "http://localhost:8080/api/v1/system/i18n",
+      "http://localhost:8080/api/v1/auth/me",
+      "http://localhost:8080/api/v1/dashboard",
+      "http://localhost:8080/api/v1/purchase/contracts?approval_status=approved",
+      "http://localhost:8080/api/v1/purchase/contracts?approval_status=approved",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders?limit=50&offset=0",
+      "http://localhost:8080/api/v1/warehouse/inbound-plans?status=scheduled",
+      "http://localhost:8080/api/v1/warehouse/inbound-plans?status=planned",
+      "http://localhost:8080/api/v1/warehouse/inbound-plans",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?limit=1",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-ledgers?q=QA261112-P01&source_id=5bf1413c-53e6-466a-805d-199a515a81aa",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112-P01",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders?q=UIQA-FAIL-20261207&limit=50&offset=0",
+      "http://localhost:8080/api/v1/warehouse/inbound-plans",
+      "http://localhost:8080/api/v1/warehouse/inbound-plans?status=scheduled",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?limit=1",
+      "http://localhost:8080/api/v1/warehouse/inbound-plans?status=planned",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders?limit=50&offset=0",
+      "http://localhost:8080/api/v1/warehouse/inbound-plans",
+      "http://localhost:8080/api/v1/warehouse/inbound-plans?status=scheduled",
+      "http://localhost:8080/api/v1/warehouse/inbound-plans?status=planned",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?limit=1",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112-P01",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-ledgers?q=QA261112-P01&source_id=5bf1413c-53e6-466a-805d-199a515a81aa",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders?limit=20&offset=0",
+      "http://localhost:8080/api/v1/warehouse/inbound-plans",
+      "http://localhost:8080/api/v1/warehouse/inbound-plans?status=scheduled",
+      "http://localhost:8080/api/v1/warehouse/inbound-plans?status=planned",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?limit=1",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112-P01",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-ledgers?q=QA261112-P01&source_id=5bf1413c-53e6-466a-805d-199a515a81aa"
+    ]
+  },
+  {
+    "id": "warehouse-inbound-orders-size-after-refresh",
+    "page": "入仓",
+    "url": "http://localhost:8080/warehouse/inbound-orders",
+    "bundle": [
+      "http://localhost:8080/assets/index-Blq3kvfu.js"
+    ],
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n入仓\n入库计划\n出库计划\n货物出库\n库存盘点\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n入仓和库存确认\n41\n入库单\n1\n草稿\n0\n待审批\n0\n已审批\n1\n可用库存\n59.00\n待检库存\n0.00\n入库单\n入库搜索\n单据状态\n全部状态\n入库模式\n全部模式\n供应商\n输入供应商编号或名称\n采购合同\n输入合同号或供应商\n查询\n生成/审批入库单\n入库单\t状态\t模式\t采购合同\t供应商\t入库日\t库位\t入口\nXP-IN-MVU9CU\t已审批\t正式入库\tPC-HR36RU\tQA261112 测试供应商\t2026-11-12\tQA261112 测试仓库 / QA261112-A01\t\n查看详情\n共 1 条\n1\n50 条/页",
+    "persistentFailure": false,
+    "staleExplanation": false,
+    "rows": 1,
+    "pageSize": "50 条/页",
+    "requests": [
+      "http://localhost:8080/api/v1/system/i18n",
+      "http://localhost:8080/api/v1/auth/me",
+      "http://localhost:8080/api/v1/dashboard",
+      "http://localhost:8080/api/v1/purchase/contracts?approval_status=approved",
+      "http://localhost:8080/api/v1/purchase/contracts?approval_status=approved",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders?limit=50&offset=0",
+      "http://localhost:8080/api/v1/warehouse/inbound-plans?status=scheduled",
+      "http://localhost:8080/api/v1/warehouse/inbound-plans?status=planned",
+      "http://localhost:8080/api/v1/warehouse/inbound-plans",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?limit=1",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112-P01",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-ledgers?q=QA261112-P01&source_id=5bf1413c-53e6-466a-805d-199a515a81aa"
+    ]
+  },
+  {
+    "id": "warehouse-inbound-plans-retained-failure",
+    "page": "入库计划",
+    "url": "http://localhost:8080/warehouse/inbound-plans?q=UIQA-FAIL-20261207",
+    "bundle": [
+      "http://localhost:8080/assets/index-Blq3kvfu.js"
+    ],
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n入仓\n入库计划\n出库计划\n货物出库\n库存盘点\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n入库计划\n41\n入库计划\n1\n待安排\n0\n已排库位\n0\n待入库数量\n0.00\n入库类型\n1\n待入库计划\n计划搜索\n入库状态\n全部状态\n入库类型\n全部类型\n供应商标识\n输入供应商编号或名称\n采购合同 ID\n查询\n生成/排库位\n计划号\t状态\t类型\t采购合同\t供应商\t计划入库日\t数量\t入口\nIP-PC-HR36RU\t已关闭\t采购入库\tPC-HR36RU\tQA261112 测试供应商\t2026-11-12\t100.00\t\n查看详情\n共 1 条\n1\n50 条/页",
+    "persistentFailure": false,
+    "staleExplanation": false,
+    "rows": 1,
+    "pageSize": "50 条/页",
+    "requests": [
+      "http://localhost:8080/api/v1/system/i18n",
+      "http://localhost:8080/api/v1/auth/me",
+      "http://localhost:8080/api/v1/dashboard",
+      "http://localhost:8080/api/v1/masterdata/suppliers?limit=20",
+      "http://localhost:8080/api/v1/warehouse/inbound-plans?limit=50&offset=0",
+      "http://localhost:8080/api/v1/warehouse/inbound-plans?q=UIQA-FAIL-20261207&limit=50&offset=0"
+    ]
+  },
+  {
+    "id": "warehouse-inbound-plans-failure-cleared",
+    "page": "入库计划",
+    "url": "http://localhost:8080/warehouse/inbound-plans",
+    "bundle": [
+      "http://localhost:8080/assets/index-Blq3kvfu.js"
+    ],
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n入仓\n入库计划\n出库计划\n货物出库\n库存盘点\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n入库计划\n41\n入库计划\n1\n待安排\n0\n已排库位\n0\n待入库数量\n0.00\n入库类型\n1\n待入库计划\n计划搜索\n入库状态\n全部状态\n入库类型\n全部类型\n供应商标识\n输入供应商编号或名称\n采购合同 ID\n查询\n生成/排库位\n计划号\t状态\t类型\t采购合同\t供应商\t计划入库日\t数量\t入口\nIP-PC-HR36RU\t已关闭\t采购入库\tPC-HR36RU\tQA261112 测试供应商\t2026-11-12\t100.00\t\n查看详情\n共 1 条\n1\n50 条/页",
+    "persistentFailure": false,
+    "staleExplanation": false,
+    "rows": 1,
+    "pageSize": "50 条/页",
+    "requests": [
+      "http://localhost:8080/api/v1/system/i18n",
+      "http://localhost:8080/api/v1/auth/me",
+      "http://localhost:8080/api/v1/dashboard",
+      "http://localhost:8080/api/v1/masterdata/suppliers?limit=20",
+      "http://localhost:8080/api/v1/warehouse/inbound-plans?limit=50&offset=0",
+      "http://localhost:8080/api/v1/warehouse/inbound-plans?q=UIQA-FAIL-20261207&limit=50&offset=0",
+      "http://localhost:8080/api/v1/warehouse/inbound-plans?limit=50&offset=0"
+    ]
+  },
+  {
+    "id": "warehouse-inbound-plans-size20",
+    "page": "入库计划",
+    "url": "http://localhost:8080/warehouse/inbound-plans",
+    "bundle": [
+      "http://localhost:8080/assets/index-Blq3kvfu.js"
+    ],
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n入仓\n入库计划\n出库计划\n货物出库\n库存盘点\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n入库计划\n41\n入库计划\n1\n待安排\n0\n已排库位\n0\n待入库数量\n0.00\n入库类型\n1\n待入库计划\n计划搜索\n入库状态\n全部状态\n入库类型\n全部类型\n供应商标识\n输入供应商编号或名称\n采购合同 ID\n查询\n生成/排库位\n计划号\t状态\t类型\t采购合同\t供应商\t计划入库日\t数量\t入口\nIP-PC-HR36RU\t已关闭\t采购入库\tPC-HR36RU\tQA261112 测试供应商\t2026-11-12\t100.00\t\n查看详情\n共 1 条\n1\n20 条/页\n20 条/页\n20 条/页\n50 条/页\n100 条/页",
+    "persistentFailure": false,
+    "staleExplanation": false,
+    "rows": 1,
+    "pageSize": "20 条/页\n20 条/页\n20 条/页\n50 条/页\n100 条/页",
+    "requests": [
+      "http://localhost:8080/api/v1/system/i18n",
+      "http://localhost:8080/api/v1/auth/me",
+      "http://localhost:8080/api/v1/dashboard",
+      "http://localhost:8080/api/v1/masterdata/suppliers?limit=20",
+      "http://localhost:8080/api/v1/warehouse/inbound-plans?limit=50&offset=0",
+      "http://localhost:8080/api/v1/warehouse/inbound-plans?q=UIQA-FAIL-20261207&limit=50&offset=0",
+      "http://localhost:8080/api/v1/warehouse/inbound-plans?limit=50&offset=0",
+      "http://localhost:8080/api/v1/warehouse/inbound-plans?limit=20&offset=0"
+    ]
+  },
+  {
+    "id": "warehouse-inbound-plans-size-after-refresh",
+    "page": "入库计划",
+    "url": "http://localhost:8080/warehouse/inbound-plans",
+    "bundle": [
+      "http://localhost:8080/assets/index-Blq3kvfu.js"
+    ],
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n入仓\n入库计划\n出库计划\n货物出库\n库存盘点\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n入库计划\n41\n入库计划\n1\n待安排\n0\n已排库位\n0\n待入库数量\n0.00\n入库类型\n1\n待入库计划\n计划搜索\n入库状态\n全部状态\n入库类型\n全部类型\n供应商标识\n输入供应商编号或名称\n采购合同 ID\n查询\n生成/排库位\n计划号\t状态\t类型\t采购合同\t供应商\t计划入库日\t数量\t入口\nIP-PC-HR36RU\t已关闭\t采购入库\tPC-HR36RU\tQA261112 测试供应商\t2026-11-12\t100.00\t\n查看详情\n共 1 条\n1\n50 条/页",
+    "persistentFailure": false,
+    "staleExplanation": false,
+    "rows": 1,
+    "pageSize": "50 条/页",
+    "requests": [
+      "http://localhost:8080/api/v1/system/i18n",
+      "http://localhost:8080/api/v1/auth/me",
+      "http://localhost:8080/api/v1/dashboard",
+      "http://localhost:8080/api/v1/masterdata/suppliers?limit=20",
+      "http://localhost:8080/api/v1/warehouse/inbound-plans?limit=50&offset=0"
+    ]
+  },
+  {
+    "id": "warehouse-outbound-plans-retained-failure",
+    "page": "出库计划",
+    "url": "http://localhost:8080/warehouse/outbound-plans?q=UIQA-FAIL-20261207",
+    "bundle": [
+      "http://localhost:8080/assets/index-Blq3kvfu.js"
+    ],
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n入仓\n入库计划\n出库计划\n货物出库\n库存盘点\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n出库计划\n41\n出库计划\n1\n待安排\n0\n已排库位\n0\n待出库数量\n0.00\n发货来源\n1\n出库计划\n计划搜索\n出库状态\n全部状态\n出库类型\n全部类型\n来源类型\n全部来源\n客户标识\n来源单 ID\n查询\n生成/排库位\n计划号\t状态\t类型\t来源单\t客户\t计划出库日\t数量\t入口\nOP-SP-DAEPEG\t已关闭\t成品出库\tSP-DAEPEG\tQA261112 测试客户\t2026-11-12\t20.00\t\n查看详情\n共 1 条\n1\n50 条/页",
+    "persistentFailure": false,
+    "staleExplanation": false,
+    "rows": 1,
+    "pageSize": "50 条/页",
+    "requests": [
+      "http://localhost:8080/api/v1/system/i18n",
+      "http://localhost:8080/api/v1/auth/me",
+      "http://localhost:8080/api/v1/dashboard",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans?limit=50&offset=0",
+      "http://localhost:8080/api/v1/sales/shipments",
+      "http://localhost:8080/api/v1/sales/shipments?approval_status=approved",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans?q=UIQA-FAIL-20261207&limit=50&offset=0",
+      "http://localhost:8080/api/v1/sales/shipments?approval_status=approved",
+      "http://localhost:8080/api/v1/sales/shipments"
+    ]
+  },
+  {
+    "id": "warehouse-outbound-plans-failure-cleared",
+    "page": "出库计划",
+    "url": "http://localhost:8080/warehouse/outbound-plans",
+    "bundle": [
+      "http://localhost:8080/assets/index-Blq3kvfu.js"
+    ],
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n入仓\n入库计划\n出库计划\n货物出库\n库存盘点\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n出库计划\n41\n出库计划\n1\n待安排\n0\n已排库位\n0\n待出库数量\n0.00\n发货来源\n1\n出库计划\n计划搜索\n出库状态\n全部状态\n出库类型\n全部类型\n来源类型\n全部来源\n客户标识\n来源单 ID\n查询\n生成/排库位\n计划号\t状态\t类型\t来源单\t客户\t计划出库日\t数量\t入口\nOP-SP-DAEPEG\t已关闭\t成品出库\tSP-DAEPEG\tQA261112 测试客户\t2026-11-12\t20.00\t\n查看详情\n共 1 条\n1\n50 条/页",
+    "persistentFailure": false,
+    "staleExplanation": false,
+    "rows": 1,
+    "pageSize": "50 条/页",
+    "requests": [
+      "http://localhost:8080/api/v1/system/i18n",
+      "http://localhost:8080/api/v1/auth/me",
+      "http://localhost:8080/api/v1/dashboard",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans?limit=50&offset=0",
+      "http://localhost:8080/api/v1/sales/shipments",
+      "http://localhost:8080/api/v1/sales/shipments?approval_status=approved",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans?q=UIQA-FAIL-20261207&limit=50&offset=0",
+      "http://localhost:8080/api/v1/sales/shipments?approval_status=approved",
+      "http://localhost:8080/api/v1/sales/shipments",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans?limit=50&offset=0",
+      "http://localhost:8080/api/v1/sales/shipments?approval_status=approved",
+      "http://localhost:8080/api/v1/sales/shipments"
+    ]
+  },
+  {
+    "id": "warehouse-outbound-plans-size20",
+    "page": "出库计划",
+    "url": "http://localhost:8080/warehouse/outbound-plans",
+    "bundle": [
+      "http://localhost:8080/assets/index-Blq3kvfu.js"
+    ],
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n入仓\n入库计划\n出库计划\n货物出库\n库存盘点\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n出库计划\n41\n出库计划\n1\n待安排\n0\n已排库位\n0\n待出库数量\n0.00\n发货来源\n1\n出库计划\n计划搜索\n出库状态\n全部状态\n出库类型\n全部类型\n来源类型\n全部来源\n客户标识\n来源单 ID\n查询\n生成/排库位\n计划号\t状态\t类型\t来源单\t客户\t计划出库日\t数量\t入口\nOP-SP-DAEPEG\t已关闭\t成品出库\tSP-DAEPEG\tQA261112 测试客户\t2026-11-12\t20.00\t\n查看详情\n共 1 条\n1\n20 条/页\n20 条/页",
+    "persistentFailure": false,
+    "staleExplanation": false,
+    "rows": 1,
+    "pageSize": "20 条/页\n20 条/页",
+    "requests": [
+      "http://localhost:8080/api/v1/system/i18n",
+      "http://localhost:8080/api/v1/auth/me",
+      "http://localhost:8080/api/v1/dashboard",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans?limit=50&offset=0",
+      "http://localhost:8080/api/v1/sales/shipments",
+      "http://localhost:8080/api/v1/sales/shipments?approval_status=approved",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans?q=UIQA-FAIL-20261207&limit=50&offset=0",
+      "http://localhost:8080/api/v1/sales/shipments?approval_status=approved",
+      "http://localhost:8080/api/v1/sales/shipments",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans?limit=50&offset=0",
+      "http://localhost:8080/api/v1/sales/shipments?approval_status=approved",
+      "http://localhost:8080/api/v1/sales/shipments",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans?limit=20&offset=0",
+      "http://localhost:8080/api/v1/sales/shipments?approval_status=approved",
+      "http://localhost:8080/api/v1/sales/shipments"
+    ]
+  },
+  {
+    "id": "warehouse-outbound-plans-size-after-refresh",
+    "page": "出库计划",
+    "url": "http://localhost:8080/warehouse/outbound-plans",
+    "bundle": [
+      "http://localhost:8080/assets/index-Blq3kvfu.js"
+    ],
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n入仓\n入库计划\n出库计划\n货物出库\n库存盘点\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n出库计划\n41\n出库计划\n1\n待安排\n0\n已排库位\n0\n待出库数量\n0.00\n发货来源\n1\n出库计划\n计划搜索\n出库状态\n全部状态\n出库类型\n全部类型\n来源类型\n全部来源\n客户标识\n来源单 ID\n查询\n生成/排库位\n计划号\t状态\t类型\t来源单\t客户\t计划出库日\t数量\t入口\nOP-SP-DAEPEG\t已关闭\t成品出库\tSP-DAEPEG\tQA261112 测试客户\t2026-11-12\t20.00\t\n查看详情\n共 1 条\n1\n50 条/页",
+    "persistentFailure": false,
+    "staleExplanation": false,
+    "rows": 1,
+    "pageSize": "50 条/页",
+    "requests": [
+      "http://localhost:8080/api/v1/system/i18n",
+      "http://localhost:8080/api/v1/auth/me",
+      "http://localhost:8080/api/v1/dashboard",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans?limit=50&offset=0",
+      "http://localhost:8080/api/v1/sales/shipments",
+      "http://localhost:8080/api/v1/sales/shipments?approval_status=approved"
+    ]
+  },
+  {
+    "id": "warehouse-outbound-orders-retained-failure",
+    "page": "货物出库",
+    "url": "http://localhost:8080/warehouse/outbound-orders?q=UIQA-FAIL-20261207",
+    "bundle": [
+      "http://localhost:8080/assets/index-Blq3kvfu.js"
+    ],
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n入仓\n入库计划\n出库计划\n货物出库\n库存盘点\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n货物出库\n41\n出库单\n1\n草稿\n0\n待审批\n0\n已出库\n1\n出库数量\n20.00\n可用库存\n59.00\n出库单\n出库搜索\n单据状态\n全部状态\n出库模式\n全部模式\n出库类型\n全部类型\n客户标识\n来源单 ID\n查询\n生成/审批出库单\n出库单\t状态\t模式\t出库类型\t来源单\t客户\t出库日\t数量\t入口\nXP-OUT-33A95C\t已出库\t正式出库\t成品出库\tSP-DAEPEG\tQA261112 测试客户\t2026-11-12\t20.00\t\n查看详情\n共 1 条\n1\n50 条/页",
+    "persistentFailure": false,
+    "staleExplanation": false,
+    "rows": 1,
+    "pageSize": "50 条/页",
+    "requests": [
+      "http://localhost:8080/api/v1/system/i18n",
+      "http://localhost:8080/api/v1/auth/me",
+      "http://localhost:8080/api/v1/dashboard",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans?status=scheduled",
+      "http://localhost:8080/api/v1/warehouse/outbound-orders?limit=50&offset=0",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans?status=planned",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112-P01&limit=50",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-ledgers?q=QA261112-P01&source_id=d720a3af-84c3-40ee-b51c-e896fb43e75c",
+      "http://localhost:8080/api/v1/warehouse/outbound-orders?q=UIQA-FAIL-20261207&limit=50&offset=0",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans?status=planned",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans?status=scheduled",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans"
+    ]
+  },
+  {
+    "id": "warehouse-outbound-orders-failure-cleared",
+    "page": "货物出库",
+    "url": "http://localhost:8080/warehouse/outbound-orders",
+    "bundle": [
+      "http://localhost:8080/assets/index-Blq3kvfu.js"
+    ],
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n入仓\n入库计划\n出库计划\n货物出库\n库存盘点\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n货物出库\n41\n出库单\n1\n草稿\n0\n待审批\n0\n已出库\n1\n出库数量\n20.00\n可用库存\n59.00\n出库单\n出库搜索\n单据状态\n全部状态\n出库模式\n全部模式\n出库类型\n全部类型\n客户标识\n来源单 ID\n查询\n生成/审批出库单\n出库单\t状态\t模式\t出库类型\t来源单\t客户\t出库日\t数量\t入口\nXP-OUT-33A95C\t已出库\t正式出库\t成品出库\tSP-DAEPEG\tQA261112 测试客户\t2026-11-12\t20.00\t\n查看详情\n共 1 条\n1\n50 条/页",
+    "persistentFailure": false,
+    "staleExplanation": false,
+    "rows": 1,
+    "pageSize": "50 条/页",
+    "requests": [
+      "http://localhost:8080/api/v1/system/i18n",
+      "http://localhost:8080/api/v1/auth/me",
+      "http://localhost:8080/api/v1/dashboard",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans?status=scheduled",
+      "http://localhost:8080/api/v1/warehouse/outbound-orders?limit=50&offset=0",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans?status=planned",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112-P01&limit=50",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-ledgers?q=QA261112-P01&source_id=d720a3af-84c3-40ee-b51c-e896fb43e75c",
+      "http://localhost:8080/api/v1/warehouse/outbound-orders?q=UIQA-FAIL-20261207&limit=50&offset=0",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans?status=planned",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans?status=scheduled",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans",
+      "http://localhost:8080/api/v1/warehouse/outbound-orders?limit=50&offset=0",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans?status=scheduled",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans?status=planned",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112-P01&limit=50",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-ledgers?q=QA261112-P01&source_id=d720a3af-84c3-40ee-b51c-e896fb43e75c"
+    ]
+  },
+  {
+    "id": "warehouse-outbound-orders-size20",
+    "page": "货物出库",
+    "url": "http://localhost:8080/warehouse/outbound-orders",
+    "bundle": [
+      "http://localhost:8080/assets/index-Blq3kvfu.js"
+    ],
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n入仓\n入库计划\n出库计划\n货物出库\n库存盘点\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n货物出库\n41\n出库单\n1\n草稿\n0\n待审批\n0\n已出库\n1\n出库数量\n20.00\n可用库存\n59.00\n出库单\n出库搜索\n单据状态\n全部状态\n出库模式\n全部模式\n出库类型\n全部类型\n客户标识\n来源单 ID\n查询\n生成/审批出库单\n出库单\t状态\t模式\t出库类型\t来源单\t客户\t出库日\t数量\t入口\nXP-OUT-33A95C\t已出库\t正式出库\t成品出库\tSP-DAEPEG\tQA261112 测试客户\t2026-11-12\t20.00\t\n查看详情\n共 1 条\n1\n20 条/页\n20 条/页",
+    "persistentFailure": false,
+    "staleExplanation": false,
+    "rows": 1,
+    "pageSize": "20 条/页\n20 条/页",
+    "requests": [
+      "http://localhost:8080/api/v1/system/i18n",
+      "http://localhost:8080/api/v1/auth/me",
+      "http://localhost:8080/api/v1/dashboard",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans?status=scheduled",
+      "http://localhost:8080/api/v1/warehouse/outbound-orders?limit=50&offset=0",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans?status=planned",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112-P01&limit=50",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-ledgers?q=QA261112-P01&source_id=d720a3af-84c3-40ee-b51c-e896fb43e75c",
+      "http://localhost:8080/api/v1/warehouse/outbound-orders?q=UIQA-FAIL-20261207&limit=50&offset=0",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans?status=planned",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans?status=scheduled",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans",
+      "http://localhost:8080/api/v1/warehouse/outbound-orders?limit=50&offset=0",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans?status=scheduled",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans?status=planned",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112-P01&limit=50",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-ledgers?q=QA261112-P01&source_id=d720a3af-84c3-40ee-b51c-e896fb43e75c",
+      "http://localhost:8080/api/v1/warehouse/outbound-orders?limit=20&offset=0",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans?status=scheduled",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans?status=planned",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112-P01&limit=50",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-ledgers?q=QA261112-P01&source_id=d720a3af-84c3-40ee-b51c-e896fb43e75c"
+    ]
+  },
+  {
+    "id": "warehouse-outbound-orders-size-after-refresh",
+    "page": "货物出库",
+    "url": "http://localhost:8080/warehouse/outbound-orders",
+    "bundle": [
+      "http://localhost:8080/assets/index-Blq3kvfu.js"
+    ],
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n入仓\n入库计划\n出库计划\n货物出库\n库存盘点\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n货物出库\n41\n出库单\n1\n草稿\n0\n待审批\n0\n已出库\n1\n出库数量\n20.00\n可用库存\n59.00\n出库单\n出库搜索\n单据状态\n全部状态\n出库模式\n全部模式\n出库类型\n全部类型\n客户标识\n来源单 ID\n查询\n生成/审批出库单\n出库单\t状态\t模式\t出库类型\t来源单\t客户\t出库日\t数量\t入口\nXP-OUT-33A95C\t已出库\t正式出库\t成品出库\tSP-DAEPEG\tQA261112 测试客户\t2026-11-12\t20.00\t\n查看详情\n共 1 条\n1\n50 条/页",
+    "persistentFailure": false,
+    "staleExplanation": false,
+    "rows": 1,
+    "pageSize": "50 条/页",
+    "requests": [
+      "http://localhost:8080/api/v1/system/i18n",
+      "http://localhost:8080/api/v1/auth/me",
+      "http://localhost:8080/api/v1/dashboard",
+      "http://localhost:8080/api/v1/warehouse/outbound-orders?limit=50&offset=0",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans?status=scheduled",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans?status=planned",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112-P01&limit=50",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-ledgers?q=QA261112-P01&source_id=d720a3af-84c3-40ee-b51c-e896fb43e75c"
+    ]
+  },
+  {
+    "id": "warehouse-stocktakes-retained-failure",
+    "page": "库存盘点",
+    "url": "http://localhost:8080/warehouse/stocktakes",
+    "bundle": [
+      "http://localhost:8080/assets/index-Blq3kvfu.js"
+    ],
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n入仓\n入库计划\n出库计划\n货物出库\n库存盘点\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n库存盘点\n41\n库存盘点\n新建盘点单\n\n按仓库与库位盘点，账面数为创建时快照，审批后按差异调整库存。\n\n全部状态\n查 询\nFailed to fetch\n盘点单号\t仓库\t盘点日期\t明细数\t差异\t状态\t盘点人\t审批人\t\n\n盘点单号\n\t\n仓库\n\t\n盘点日期\n\t\n明细数\n\t\n差异\n\t\n状态\n\t\n盘点人\n\t\n审批人\n\t\n \n\nST-Z5VPWB\tQA261112 测试仓库 / QA261112-A01\t2026-11-12\t1\t-21\t已审批\tQA261112 测试经办\t演示业务主管\t\n查看\n共 1 条\n1\n50 条/页",
+    "persistentFailure": false,
+    "staleExplanation": false,
+    "rows": 1,
+    "pageSize": "50 条/页",
+    "requests": [
+      "http://localhost:8080/api/v1/system/i18n",
+      "http://localhost:8080/api/v1/auth/me",
+      "http://localhost:8080/api/v1/dashboard",
+      "http://localhost:8080/api/v1/warehouse/stocktakes?limit=50&offset=0",
+      "http://localhost:8080/api/v1/warehouse/stocktakes?q=UIQA-FAIL-20261207&limit=50&offset=0"
+    ]
+  },
+  {
+    "id": "warehouse-stocktakes-failure-cleared",
+    "page": "库存盘点",
+    "url": "http://localhost:8080/warehouse/stocktakes",
+    "bundle": [
+      "http://localhost:8080/assets/index-Blq3kvfu.js"
+    ],
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n入仓\n入库计划\n出库计划\n货物出库\n库存盘点\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n库存盘点\n41\n库存盘点\n新建盘点单\n\n按仓库与库位盘点，账面数为创建时快照，审批后按差异调整库存。\n\n全部状态\n查 询\n盘点单号\t仓库\t盘点日期\t明细数\t差异\t状态\t盘点人\t审批人\t\n\n盘点单号\n\t\n仓库\n\t\n盘点日期\n\t\n明细数\n\t\n差异\n\t\n状态\n\t\n盘点人\n\t\n审批人\n\t\n \n\nST-Z5VPWB\tQA261112 测试仓库 / QA261112-A01\t2026-11-12\t1\t-21\t已审批\tQA261112 测试经办\t演示业务主管\t\n查看\n共 1 条\n1\n50 条/页",
+    "persistentFailure": false,
+    "staleExplanation": false,
+    "rows": 1,
+    "pageSize": "50 条/页",
+    "requests": [
+      "http://localhost:8080/api/v1/system/i18n",
+      "http://localhost:8080/api/v1/auth/me",
+      "http://localhost:8080/api/v1/dashboard",
+      "http://localhost:8080/api/v1/warehouse/stocktakes?limit=50&offset=0",
+      "http://localhost:8080/api/v1/warehouse/stocktakes?q=UIQA-FAIL-20261207&limit=50&offset=0",
+      "http://localhost:8080/api/v1/warehouse/stocktakes?limit=50&offset=0"
+    ]
+  },
+  {
+    "id": "warehouse-stocktakes-size20",
+    "page": "库存盘点",
+    "url": "http://localhost:8080/warehouse/stocktakes",
+    "bundle": [
+      "http://localhost:8080/assets/index-Blq3kvfu.js"
+    ],
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n入仓\n入库计划\n出库计划\n货物出库\n库存盘点\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n库存盘点\n41\n库存盘点\n新建盘点单\n\n按仓库与库位盘点，账面数为创建时快照，审批后按差异调整库存。\n\n全部状态\n查 询\n盘点单号\t仓库\t盘点日期\t明细数\t差异\t状态\t盘点人\t审批人\t\n\n盘点单号\n\t\n仓库\n\t\n盘点日期\n\t\n明细数\n\t\n差异\n\t\n状态\n\t\n盘点人\n\t\n审批人\n\t\n \n\nST-Z5VPWB\tQA261112 测试仓库 / QA261112-A01\t2026-11-12\t1\t-21\t已审批\tQA261112 测试经办\t演示业务主管\t\n查看\n共 1 条\n1\n20 条/页\n20 条/页\n20 条/页\n50 条/页\n100 条/页",
+    "persistentFailure": false,
+    "staleExplanation": false,
+    "rows": 1,
+    "pageSize": "20 条/页\n20 条/页\n20 条/页\n50 条/页\n100 条/页",
+    "requests": [
+      "http://localhost:8080/api/v1/system/i18n",
+      "http://localhost:8080/api/v1/auth/me",
+      "http://localhost:8080/api/v1/dashboard",
+      "http://localhost:8080/api/v1/warehouse/stocktakes?limit=50&offset=0",
+      "http://localhost:8080/api/v1/warehouse/stocktakes?q=UIQA-FAIL-20261207&limit=50&offset=0",
+      "http://localhost:8080/api/v1/warehouse/stocktakes?limit=50&offset=0",
+      "http://localhost:8080/api/v1/warehouse/stocktakes?limit=20&offset=0"
+    ]
+  },
+  {
+    "id": "warehouse-stocktakes-size-after-refresh",
+    "page": "库存盘点",
+    "url": "http://localhost:8080/warehouse/stocktakes",
+    "bundle": [
+      "http://localhost:8080/assets/index-Blq3kvfu.js"
+    ],
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n入仓\n入库计划\n出库计划\n货物出库\n库存盘点\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n库存盘点\n41\n库存盘点\n新建盘点单\n\n按仓库与库位盘点，账面数为创建时快照，审批后按差异调整库存。\n\n全部状态\n查 询\n盘点单号\t仓库\t盘点日期\t明细数\t差异\t状态\t盘点人\t审批人\t\n\n盘点单号\n\t\n仓库\n\t\n盘点日期\n\t\n明细数\n\t\n差异\n\t\n状态\n\t\n盘点人\n\t\n审批人\n\t\n \n\nST-Z5VPWB\tQA261112 测试仓库 / QA261112-A01\t2026-11-12\t1\t-21\t已审批\tQA261112 测试经办\t演示业务主管\t\n查看\n共 1 条\n1\n50 条/页",
+    "persistentFailure": false,
+    "staleExplanation": false,
+    "rows": 1,
+    "pageSize": "50 条/页",
+    "requests": [
+      "http://localhost:8080/api/v1/system/i18n",
+      "http://localhost:8080/api/v1/auth/me",
+      "http://localhost:8080/api/v1/dashboard",
+      "http://localhost:8080/api/v1/warehouse/stocktakes?limit=50&offset=0"
+    ]
+  },
+  {
+    "id": "warehouse-stocktakes-empty-1440",
+    "page": "库存盘点",
+    "url": "http://localhost:8080/warehouse/stocktakes",
+    "bundle": [
+      "http://localhost:8080/assets/index-Blq3kvfu.js"
+    ],
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n入仓\n入库计划\n出库计划\n货物出库\n库存盘点\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n库存盘点\n41\n库存盘点\n新建盘点单\n\n按仓库与库位盘点，账面数为创建时快照，审批后按差异调整库存。\n\n全部状态\n查 询\n盘点单号\t仓库\t盘点日期\t明细数\t差异\t状态\t盘点人\t审批人\t\n\n盘点单号\n\t\n仓库\n\t\n盘点日期\n\t\n明细数\n\t\n差异\n\t\n状态\n\t\n盘点人\n\t\n审批人\n\t\n \n\n\n\n没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选",
+    "persistentFailure": false,
+    "staleExplanation": false,
+    "rows": 0,
+    "requests": [
+      "http://localhost:8080/api/v1/system/i18n",
+      "http://localhost:8080/api/v1/auth/me",
+      "http://localhost:8080/api/v1/dashboard",
+      "http://localhost:8080/api/v1/warehouse/stocktakes?limit=50&offset=0",
+      "http://localhost:8080/api/v1/warehouse/stocktakes?q=UIQA-NOMATCH-20261207&limit=50&offset=0"
+    ]
+  },
+  {
+    "id": "warehouse-stocktakes-empty-cleared-1440",
+    "page": "库存盘点",
+    "url": "http://localhost:8080/warehouse/stocktakes",
+    "bundle": [
+      "http://localhost:8080/assets/index-Blq3kvfu.js"
+    ],
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n入仓\n入库计划\n出库计划\n货物出库\n库存盘点\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n库存盘点\n41\n库存盘点\n新建盘点单\n\n按仓库与库位盘点，账面数为创建时快照，审批后按差异调整库存。\n\n全部状态\n查 询\n盘点单号\t仓库\t盘点日期\t明细数\t差异\t状态\t盘点人\t审批人\t\n\n盘点单号\n\t\n仓库\n\t\n盘点日期\n\t\n明细数\n\t\n差异\n\t\n状态\n\t\n盘点人\n\t\n审批人\n\t\n \n\nST-Z5VPWB\tQA261112 测试仓库 / QA261112-A01\t2026-11-12\t1\t-21\t已审批\tQA261112 测试经办\t演示业务主管\t\n查看\n共 1 条\n1\n50 条/页",
+    "persistentFailure": false,
+    "staleExplanation": false,
+    "rows": 1,
+    "pageSize": "50 条/页",
+    "requests": [
+      "http://localhost:8080/api/v1/system/i18n",
+      "http://localhost:8080/api/v1/auth/me",
+      "http://localhost:8080/api/v1/dashboard",
+      "http://localhost:8080/api/v1/warehouse/stocktakes?limit=50&offset=0",
+      "http://localhost:8080/api/v1/warehouse/stocktakes?q=UIQA-NOMATCH-20261207&limit=50&offset=0",
+      "http://localhost:8080/api/v1/warehouse/stocktakes?limit=50&offset=0"
+    ]
+  },
+  {
+    "id": "warehouse-stocktakes-empty-1280",
+    "page": "库存盘点",
+    "url": "http://localhost:8080/warehouse/stocktakes",
+    "bundle": [
+      "http://localhost:8080/assets/index-Blq3kvfu.js"
+    ],
+    "viewport": [
+      1280,
+      720
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n入仓\n入库计划\n出库计划\n货物出库\n库存盘点\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n库存盘点\n41\n库存盘点\n新建盘点单\n\n按仓库与库位盘点，账面数为创建时快照，审批后按差异调整库存。\n\n全部状态\n查 询\n盘点单号\t仓库\t盘点日期\t明细数\t差异\t状态\t盘点人\t审批人\t\n\n盘点单号\n\t\n仓库\n\t\n盘点日期\n\t\n明细数\n\t\n差异\n\t\n状态\n\t\n盘点人\n\t\n审批人\n\t\n \n\n\n\n没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选",
+    "persistentFailure": false,
+    "staleExplanation": false,
+    "rows": 0,
+    "requests": [
+      "http://localhost:8080/api/v1/system/i18n",
+      "http://localhost:8080/api/v1/auth/me",
+      "http://localhost:8080/api/v1/dashboard",
+      "http://localhost:8080/api/v1/warehouse/stocktakes?limit=50&offset=0",
+      "http://localhost:8080/api/v1/warehouse/stocktakes?q=UIQA-NOMATCH-20261207&limit=50&offset=0",
+      "http://localhost:8080/api/v1/warehouse/stocktakes?limit=50&offset=0",
+      "http://localhost:8080/api/v1/warehouse/stocktakes?q=UIQA-NOMATCH-20261207&limit=50&offset=0"
+    ]
+  },
+  {
+    "id": "warehouse-stocktakes-empty-cleared-1280",
+    "page": "库存盘点",
+    "url": "http://localhost:8080/warehouse/stocktakes",
+    "bundle": [
+      "http://localhost:8080/assets/index-Blq3kvfu.js"
+    ],
+    "viewport": [
+      1280,
+      720
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n入仓\n入库计划\n出库计划\n货物出库\n库存盘点\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n库存盘点\n41\n库存盘点\n新建盘点单\n\n按仓库与库位盘点，账面数为创建时快照，审批后按差异调整库存。\n\n全部状态\n查 询\n盘点单号\t仓库\t盘点日期\t明细数\t差异\t状态\t盘点人\t审批人\t\n\n盘点单号\n\t\n仓库\n\t\n盘点日期\n\t\n明细数\n\t\n差异\n\t\n状态\n\t\n盘点人\n\t\n审批人\n\t\n \n\nST-Z5VPWB\tQA261112 测试仓库 / QA261112-A01\t2026-11-12\t1\t-21\t已审批\tQA261112 测试经办\t演示业务主管\t\n查看\n共 1 条\n1\n50 条/页",
+    "persistentFailure": false,
+    "staleExplanation": false,
+    "rows": 1,
+    "pageSize": "50 条/页",
+    "requests": [
+      "http://localhost:8080/api/v1/system/i18n",
+      "http://localhost:8080/api/v1/auth/me",
+      "http://localhost:8080/api/v1/dashboard",
+      "http://localhost:8080/api/v1/warehouse/stocktakes?limit=50&offset=0",
+      "http://localhost:8080/api/v1/warehouse/stocktakes?q=UIQA-NOMATCH-20261207&limit=50&offset=0",
+      "http://localhost:8080/api/v1/warehouse/stocktakes?limit=50&offset=0",
+      "http://localhost:8080/api/v1/warehouse/stocktakes?q=UIQA-NOMATCH-20261207&limit=50&offset=0",
+      "http://localhost:8080/api/v1/warehouse/stocktakes?limit=50&offset=0"
+    ]
+  },
+  {
+    "id": "warehouse-stocktakes-empty-390",
+    "page": "库存盘点",
+    "url": "http://localhost:8080/warehouse/stocktakes",
+    "bundle": [
+      "http://localhost:8080/assets/index-Blq3kvfu.js"
+    ],
+    "viewport": [
+      390,
+      844
+    ],
+    "text": "新裴贸易\n业务管理系统\n导航\n\n业务模块\n\n库存盘点\n41\n库存盘点\n新建盘点单\n\n按仓库与库位盘点，账面数为创建时快照，审批后按差异调整库存。\n\n全部状态\n查 询\n盘点单号\t仓库\t盘点日期\t明细数\t差异\t状态\t盘点人\t审批人\t\n\n盘点单号\n\t\n仓库\n\t\n盘点日期\n\t\n明细数\n\t\n差异\n\t\n状态\n\t\n盘点人\n\t\n审批人\n\t\n \n\n\n\n没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选",
+    "persistentFailure": false,
+    "staleExplanation": false,
+    "rows": 0,
+    "requests": [
+      "http://localhost:8080/api/v1/system/i18n",
+      "http://localhost:8080/api/v1/auth/me",
+      "http://localhost:8080/api/v1/dashboard",
+      "http://localhost:8080/api/v1/warehouse/stocktakes?limit=50&offset=0",
+      "http://localhost:8080/api/v1/warehouse/stocktakes?q=UIQA-NOMATCH-20261207&limit=50&offset=0",
+      "http://localhost:8080/api/v1/warehouse/stocktakes?limit=50&offset=0",
+      "http://localhost:8080/api/v1/warehouse/stocktakes?q=UIQA-NOMATCH-20261207&limit=50&offset=0",
+      "http://localhost:8080/api/v1/warehouse/stocktakes?limit=50&offset=0",
+      "http://localhost:8080/api/v1/warehouse/stocktakes?q=UIQA-NOMATCH-20261207&limit=50&offset=0"
+    ]
+  },
+  {
+    "id": "warehouse-stocktakes-empty-cleared-390",
+    "page": "库存盘点",
+    "url": "http://localhost:8080/warehouse/stocktakes",
+    "bundle": [
+      "http://localhost:8080/assets/index-Blq3kvfu.js"
+    ],
+    "viewport": [
+      390,
+      844
+    ],
+    "text": "新裴贸易\n业务管理系统\n导航\n\n业务模块\n\n库存盘点\n41\n库存盘点\n新建盘点单\n\n按仓库与库位盘点，账面数为创建时快照，审批后按差异调整库存。\n\n全部状态\n查 询\n盘点单号\t仓库\t盘点日期\t明细数\t差异\t状态\t盘点人\t审批人\t\n\n盘点单号\n\t\n仓库\n\t\n盘点日期\n\t\n明细数\n\t\n差异\n\t\n状态\n\t\n盘点人\n\t\n审批人\n\t\n \n\nST-Z5VPWB\tQA261112 测试仓库 / QA261112-A01\t2026-11-12\t1\t-21\t已审批\tQA261112 测试经办\t演示业务主管\t\n查看\n共 1 条\n1",
+    "persistentFailure": false,
+    "staleExplanation": false,
+    "rows": 1,
+    "pageSize": "50 条/页",
+    "requests": [
+      "http://localhost:8080/api/v1/system/i18n",
+      "http://localhost:8080/api/v1/auth/me",
+      "http://localhost:8080/api/v1/dashboard",
+      "http://localhost:8080/api/v1/warehouse/stocktakes?limit=50&offset=0",
+      "http://localhost:8080/api/v1/warehouse/stocktakes?q=UIQA-NOMATCH-20261207&limit=50&offset=0",
+      "http://localhost:8080/api/v1/warehouse/stocktakes?limit=50&offset=0",
+      "http://localhost:8080/api/v1/warehouse/stocktakes?q=UIQA-NOMATCH-20261207&limit=50&offset=0",
+      "http://localhost:8080/api/v1/warehouse/stocktakes?limit=50&offset=0",
+      "http://localhost:8080/api/v1/warehouse/stocktakes?q=UIQA-NOMATCH-20261207&limit=50&offset=0",
+      "http://localhost:8080/api/v1/warehouse/stocktakes?limit=50&offset=0"
+    ]
+  }
+]

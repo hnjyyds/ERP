@@ -1,0 +1,78 @@
+
+> xinpei-trade-frontend@0.1.0 test
+> vitest run src/app/pages/__tests__/OutboundOrdersPage.test.tsx src/app/pages/__tests__/InboundPlansPage.test.tsx src/app/pages/__tests__/OutboundPlansPage.test.tsx --maxWorkers=2
+
+
+ RUN  v4.1.9 /Users/dev/Documents/新裴贸易/frontend
+
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+ ❯ src/app/pages/__tests__/OutboundOrdersPage.test.tsx (14 tests | 1 failed) 2223ms
+     × 切换或清空仓库后清除旧库位，候选仅来自所选仓库 247ms
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/app/pages/__tests__/OutboundOrdersPage.test.tsx > OutboundOrdersPage > 切换或清空仓库后清除旧库位，候选仅来自所选仓库
+Error: Unable to perform pointer interaction as the element has `pointer-events: none`:
+
+DIV
+ ❯ assertPointerEvents ../../%E6%96%B0%E8%A3%B4%E8%B4%B8%E6%98%93/frontend/node_modules/@testing-library/user-event/dist/esm/utils/pointer/cssPointerEvents.js:45:15
+ ❯ Object.enter ../../%E6%96%B0%E8%A3%B4%E8%B4%B8%E6%98%93/frontend/node_modules/@testing-library/user-event/dist/esm/system/pointer/pointer.js:50:17
+ ❯ PointerHost.move ../../%E6%96%B0%E8%A3%B4%E8%B4%B8%E6%98%93/frontend/node_modules/@testing-library/user-event/dist/esm/system/pointer/index.js:51:85
+ ❯ pointerAction ../../%E6%96%B0%E8%A3%B4%E8%B4%B8%E6%98%93/frontend/node_modules/@testing-library/user-event/dist/esm/pointer/index.js:57:39
+ ❯ Object.pointer ../../%E6%96%B0%E8%A3%B4%E8%B4%B8%E6%98%93/frontend/node_modules/@testing-library/user-event/dist/esm/pointer/index.js:25:15
+ ❯ Object.asyncWrapper node_modules/@testing-library/react/dist/pure.js:87:22
+ ❯ src/app/pages/__tests__/OutboundOrdersPage.test.tsx:363:5
+    361|     expect(listInventoryBalances).toHaveBeenCalledWith(expect.objectCo…
+    362|     await user.keyboard('{Escape}')
+    363|     await user.click(warehouse.closest('.ant-select')!.querySelector('…
+       |     ^
+    364|     expect(location).toBeDisabled()
+    365|     expect(location.closest('.ant-select')).not.toHaveTextContent('D-0…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+
+ Test Files  1 failed | 2 passed (3)
+      Tests  1 failed | 30 passed (31)
+   Start at  21:00:53
+   Duration  4.44s (transform 361ms, setup 2.06s, import 623ms, tests 4.34s, environment 1.13s)
+

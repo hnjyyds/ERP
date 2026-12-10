@@ -1,18 +1,68 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-10",
   "status": "in_progress",
   "batches": 3,
   "sidebar_entries": 37,
-  "pages_with_evidence": 37,
+  "pages_with_evidence": 42,
   "pages_accepted": 0,
-  "check_count": 1776,
+  "check_count": 2016,
   "results": {
-    "通过": 44,
-    "未测": 1720,
-    "失败": 12
+    "通过": 251,
+    "未测": 1612,
+    "不适用": 153
   },
-  "business_writes": 0,
+  "business_writes": 2,
   "browser_blocker": null,
-  "note": "37入口已有行内对齐专项证据；48项完整验收仍进行中，其他子项不由本次专项自动通过",
-  "space": 12
+  "note": "42模板：37叶级菜单、财务摘要父入口及4工作台子页；仍为3批。规范整项与局部场景分别记账。",
+  "space": 17,
+  "business_write_note": "累计误新增1条快捷入口，经用户明确授权删除1条；2026-12-09刷新确认该配置净变化0。保留事故记录，不能称无写入。",
+  "login_verified_at": "2026-12-10",
+  "observed_bundle_after_login": "index-D-5ce3kW.js",
+  "latest_report": "../UIQA-20261210/images/验收报告.md",
+  "active_batch": "B01续检（保持原三批）",
+  "page_templates": 42,
+  "additional_entries": [
+    {
+      "route": "/finance",
+      "page": "财务摘要父入口"
+    },
+    {
+      "route": "/workspace/todos",
+      "page": "待办工作区"
+    },
+    {
+      "route": "/workspace/schedules",
+      "page": "日程工作区"
+    },
+    {
+      "route": "/workspace/notifications",
+      "page": "消息工作区"
+    },
+    {
+      "route": "/workspace/announcements",
+      "page": "公告工作区"
+    }
+  ],
+  "latest_incident": "continuous/执行事故与恢复记录.md",
+  "business_mutations": {
+    "unintended_shortcut_creates": 1,
+    "authorized_shortcut_deletes": 1,
+    "shortcut_net_change": 0
+  },
+  "incident_status": "recovered",
+  "latest_scenario_ledger": "../UIQA-20261210/images/逐项台账.md",
+  "latest_scenario_rows": 18,
+  "last_concentrated_review": {
+    "pages": 6,
+    "checks": 288,
+    "results": {
+      "通过": 100,
+      "未测": 43,
+      "不适用": 145
+    },
+    "before_unmeasured": 1823,
+    "after_unmeasured": 1627,
+    "business_submissions": 0
+  },
+  "ownership": "user"
 }

@@ -1,0 +1,954 @@
+[
+  {
+    "id": "finance-receipts-query-0-match",
+    "check": "C01/C02",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "水单搜索：match",
+    "expected": "已有单号应命中",
+    "actual": "目标表 1 行；记录与已知单号/原结果对应",
+    "result": "通过",
+    "evidence": "keyword-queries.json",
+    "screenshot": "screenshots/finance-receipts-query-0-match.png"
+  },
+  {
+    "id": "finance-receipts-query-0-empty",
+    "check": "C01/C02",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "水单搜索：empty",
+    "expected": "目标表0行且显示无匹配与恢复入口",
+    "actual": "目标表 0 行；无匹配空态可见",
+    "result": "通过",
+    "evidence": "keyword-queries.json",
+    "screenshot": "screenshots/finance-receipts-query-0-empty.png"
+  },
+  {
+    "id": "finance-receipts-query-0-restore",
+    "check": "C01/C02",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "水单搜索：restore",
+    "expected": "目标表恢复原结果",
+    "actual": "目标表 1 行；记录与已知单号/原结果对应",
+    "result": "通过",
+    "evidence": "keyword-queries.json",
+    "screenshot": "screenshots/finance-receipts-query-0-restore.png"
+  },
+  {
+    "id": "finance-receipts-query-1-match",
+    "check": "C01/C02",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "应收搜索：match",
+    "expected": "已有单号应命中",
+    "actual": "目标表 1 行；记录与已知单号/原结果对应",
+    "result": "通过",
+    "evidence": "keyword-queries.json",
+    "screenshot": "screenshots/finance-receipts-query-1-match.png"
+  },
+  {
+    "id": "finance-receipts-query-1-empty",
+    "check": "C01/C02",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "应收搜索：empty",
+    "expected": "目标表0行且显示无匹配与恢复入口",
+    "actual": "目标表 0 行；无匹配空态可见",
+    "result": "通过",
+    "evidence": "keyword-queries.json",
+    "screenshot": "screenshots/finance-receipts-query-1-empty.png"
+  },
+  {
+    "id": "finance-receipts-query-1-restore",
+    "check": "C01/C02",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "应收搜索：restore",
+    "expected": "目标表恢复原结果",
+    "actual": "目标表 1 行；记录与已知单号/原结果对应",
+    "result": "通过",
+    "evidence": "keyword-queries.json",
+    "screenshot": "screenshots/finance-receipts-query-1-restore.png"
+  },
+  {
+    "id": "finance-payments-query-0-match",
+    "check": "C01/C02",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "发票搜索：match",
+    "expected": "已有单号应命中",
+    "actual": "目标表 1 行；记录与已知单号/原结果对应",
+    "result": "通过",
+    "evidence": "keyword-queries.json",
+    "screenshot": "screenshots/finance-payments-query-0-match.png"
+  },
+  {
+    "id": "finance-payments-query-0-empty",
+    "check": "C01/C02",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "发票搜索：empty",
+    "expected": "目标表0行且显示无匹配与恢复入口",
+    "actual": "目标表 0 行；无匹配空态可见",
+    "result": "通过",
+    "evidence": "keyword-queries.json",
+    "screenshot": "screenshots/finance-payments-query-0-empty.png"
+  },
+  {
+    "id": "finance-payments-query-0-restore",
+    "check": "C01/C02",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "发票搜索：restore",
+    "expected": "目标表恢复原结果",
+    "actual": "目标表 2 行；记录与已知单号/原结果对应",
+    "result": "通过",
+    "evidence": "keyword-queries.json",
+    "screenshot": "screenshots/finance-payments-query-0-restore.png"
+  },
+  {
+    "id": "finance-payments-query-1-match",
+    "check": "C01/C02",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "应付搜索：match",
+    "expected": "已有单号应命中",
+    "actual": "目标表 1 行；记录与已知单号/原结果对应",
+    "result": "通过",
+    "evidence": "keyword-queries.json",
+    "screenshot": "screenshots/finance-payments-query-1-match.png"
+  },
+  {
+    "id": "finance-payments-query-1-empty",
+    "check": "C01/C02",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "应付搜索：empty",
+    "expected": "目标表0行且显示无匹配与恢复入口",
+    "actual": "目标表 0 行；无匹配空态可见",
+    "result": "通过",
+    "evidence": "keyword-queries.json",
+    "screenshot": "screenshots/finance-payments-query-1-empty.png"
+  },
+  {
+    "id": "finance-payments-query-1-restore",
+    "check": "C01/C02",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "应付搜索：restore",
+    "expected": "目标表恢复原结果",
+    "actual": "目标表 2 行；记录与已知单号/原结果对应",
+    "result": "通过",
+    "evidence": "keyword-queries.json",
+    "screenshot": "screenshots/finance-payments-query-1-restore.png"
+  },
+  {
+    "id": "finance-fees-query-0-match",
+    "check": "C01/C02",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "费用发票搜索：match",
+    "expected": "已有单号应命中",
+    "actual": "目标表 1 行；记录与已知单号/原结果对应",
+    "result": "通过",
+    "evidence": "keyword-queries.json",
+    "screenshot": "screenshots/finance-fees-query-0-match.png"
+  },
+  {
+    "id": "finance-fees-query-0-empty",
+    "check": "C01/C02",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "费用发票搜索：empty",
+    "expected": "目标表0行且显示无匹配与恢复入口",
+    "actual": "目标表 0 行；无匹配空态可见",
+    "result": "通过",
+    "evidence": "keyword-queries.json",
+    "screenshot": "screenshots/finance-fees-query-0-empty.png"
+  },
+  {
+    "id": "finance-fees-query-0-restore",
+    "check": "C01/C02",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "费用发票搜索：restore",
+    "expected": "目标表恢复原结果",
+    "actual": "目标表 1 行；记录与已知单号/原结果对应",
+    "result": "通过",
+    "evidence": "keyword-queries.json",
+    "screenshot": "screenshots/finance-fees-query-0-restore.png"
+  },
+  {
+    "id": "finance-fees-query-1-match",
+    "check": "C01/C02",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "应付费用搜索：match",
+    "expected": "已有单号应命中",
+    "actual": "目标表 1 行；记录与已知单号/原结果对应",
+    "result": "通过",
+    "evidence": "keyword-queries.json",
+    "screenshot": "screenshots/finance-fees-query-1-match.png"
+  },
+  {
+    "id": "finance-fees-query-1-empty",
+    "check": "C01/C02",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "应付费用搜索：empty",
+    "expected": "目标表0行且显示无匹配与恢复入口",
+    "actual": "目标表 0 行；无匹配空态可见",
+    "result": "通过",
+    "evidence": "keyword-queries.json",
+    "screenshot": "screenshots/finance-fees-query-1-empty.png"
+  },
+  {
+    "id": "finance-fees-query-1-restore",
+    "check": "C01/C02",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "应付费用搜索：restore",
+    "expected": "目标表恢复原结果",
+    "actual": "目标表 1 行；记录与已知单号/原结果对应",
+    "result": "通过",
+    "evidence": "keyword-queries.json",
+    "screenshot": "screenshots/finance-fees-query-1-restore.png"
+  },
+  {
+    "id": "finance-tax-query-0-match",
+    "check": "C01/C02",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "核销单搜索：match",
+    "expected": "已有单号应命中",
+    "actual": "目标表 1 行；记录与已知单号/原结果对应",
+    "result": "通过",
+    "evidence": "keyword-queries.json",
+    "screenshot": "screenshots/finance-tax-query-0-match.png"
+  },
+  {
+    "id": "finance-tax-query-0-empty",
+    "check": "C01/C02",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "核销单搜索：empty",
+    "expected": "目标表0行且显示无匹配与恢复入口",
+    "actual": "目标表 0 行；无匹配空态可见",
+    "result": "通过",
+    "evidence": "keyword-queries.json",
+    "screenshot": "screenshots/finance-tax-query-0-empty.png"
+  },
+  {
+    "id": "finance-tax-query-0-restore",
+    "check": "C01/C02",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "核销单搜索：restore",
+    "expected": "目标表恢复原结果",
+    "actual": "目标表 1 行；记录与已知单号/原结果对应",
+    "result": "通过",
+    "evidence": "keyword-queries.json",
+    "screenshot": "screenshots/finance-tax-query-0-restore.png"
+  },
+  {
+    "id": "finance-tax-query-1-match",
+    "check": "C01/C02",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "使用情况搜索：match",
+    "expected": "已有单号应命中",
+    "actual": "目标表 1 行；记录与已知单号/原结果对应",
+    "result": "通过",
+    "evidence": "keyword-queries.json",
+    "screenshot": "screenshots/finance-tax-query-1-match.png"
+  },
+  {
+    "id": "finance-tax-query-1-empty",
+    "check": "C01/C02",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "使用情况搜索：empty",
+    "expected": "目标表0行且显示无匹配与恢复入口",
+    "actual": "目标表 0 行；无匹配空态可见",
+    "result": "通过",
+    "evidence": "keyword-queries.json",
+    "screenshot": "screenshots/finance-tax-query-1-empty.png"
+  },
+  {
+    "id": "finance-tax-query-1-restore",
+    "check": "C01/C02",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "使用情况搜索：restore",
+    "expected": "目标表恢复原结果",
+    "actual": "目标表 1 行；记录与已知单号/原结果对应",
+    "result": "通过",
+    "evidence": "keyword-queries.json",
+    "screenshot": "screenshots/finance-tax-query-1-restore.png"
+  },
+  {
+    "id": "finance-misc-query-0-match",
+    "check": "C01/C02",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "项目搜索：match",
+    "expected": "已有单号应命中",
+    "actual": "目标表 1 行；记录与已知单号/原结果对应",
+    "result": "通过",
+    "evidence": "keyword-queries.json",
+    "screenshot": "screenshots/finance-misc-query-0-match.png"
+  },
+  {
+    "id": "finance-misc-query-0-empty",
+    "check": "C01/C02",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "项目搜索：empty",
+    "expected": "目标表0行且显示无匹配与恢复入口",
+    "actual": "目标表 0 行；无匹配空态可见",
+    "result": "通过",
+    "evidence": "keyword-queries.json",
+    "screenshot": "screenshots/finance-misc-query-0-empty.png"
+  },
+  {
+    "id": "finance-misc-query-0-restore",
+    "check": "C01/C02",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "项目搜索：restore",
+    "expected": "目标表恢复原结果",
+    "actual": "目标表 1 行；记录与已知单号/原结果对应",
+    "result": "通过",
+    "evidence": "keyword-queries.json",
+    "screenshot": "screenshots/finance-misc-query-0-restore.png"
+  },
+  {
+    "id": "finance-misc-query-1-match",
+    "check": "C01/C02",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "分摊搜索：match",
+    "expected": "已有单号应命中",
+    "actual": "目标表 1 行；记录与已知单号/原结果对应",
+    "result": "通过",
+    "evidence": "keyword-queries.json",
+    "screenshot": "screenshots/finance-misc-query-1-match.png"
+  },
+  {
+    "id": "finance-misc-query-1-empty",
+    "check": "C01/C02",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "分摊搜索：empty",
+    "expected": "目标表0行且显示无匹配与恢复入口",
+    "actual": "目标表 0 行；无匹配空态可见",
+    "result": "通过",
+    "evidence": "keyword-queries.json",
+    "screenshot": "screenshots/finance-misc-query-1-empty.png"
+  },
+  {
+    "id": "finance-misc-query-1-restore",
+    "check": "C01/C02",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "分摊搜索：restore",
+    "expected": "目标表恢复原结果",
+    "actual": "目标表 1 行；记录与已知单号/原结果对应",
+    "result": "通过",
+    "evidence": "keyword-queries.json",
+    "screenshot": "screenshots/finance-misc-query-1-restore.png"
+  },
+  {
+    "id": "finance-settlement-query-0-match",
+    "check": "C01/C02",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "结算搜索：match",
+    "expected": "已有单号应命中",
+    "actual": "目标表 1 行；记录与已知单号/原结果对应",
+    "result": "通过",
+    "evidence": "keyword-queries.json",
+    "screenshot": "screenshots/finance-settlement-query-0-match.png"
+  },
+  {
+    "id": "finance-settlement-query-0-empty",
+    "check": "C01/C02",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "结算搜索：empty",
+    "expected": "目标表0行且显示无匹配与恢复入口",
+    "actual": "目标表 0 行；无匹配空态可见",
+    "result": "通过",
+    "evidence": "keyword-queries.json",
+    "screenshot": "screenshots/finance-settlement-query-0-empty.png"
+  },
+  {
+    "id": "finance-settlement-query-0-restore",
+    "check": "C01/C02",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "结算搜索：restore",
+    "expected": "目标表恢复原结果",
+    "actual": "目标表 1 行；记录与已知单号/原结果对应",
+    "result": "通过",
+    "evidence": "keyword-queries.json",
+    "screenshot": "screenshots/finance-settlement-query-0-restore.png"
+  },
+  {
+    "id": "finance-settlement-query-1-match",
+    "check": "C01/C02",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "核算搜索：match",
+    "expected": "已有单号应命中",
+    "actual": "目标表 1 行；记录与已知单号/原结果对应",
+    "result": "通过",
+    "evidence": "keyword-queries.json",
+    "screenshot": "screenshots/finance-settlement-query-1-match.png"
+  },
+  {
+    "id": "finance-settlement-query-1-empty",
+    "check": "C01/C02",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "核算搜索：empty",
+    "expected": "目标表0行且显示无匹配与恢复入口",
+    "actual": "目标表 0 行；无匹配空态可见",
+    "result": "通过",
+    "evidence": "keyword-queries.json",
+    "screenshot": "screenshots/finance-settlement-query-1-empty.png"
+  },
+  {
+    "id": "finance-settlement-query-1-restore",
+    "check": "C01/C02",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "核算搜索：restore",
+    "expected": "目标表恢复原结果",
+    "actual": "目标表 1 行；记录与已知单号/原结果对应",
+    "result": "通过",
+    "evidence": "keyword-queries.json",
+    "screenshot": "screenshots/finance-settlement-query-1-restore.png"
+  },
+  {
+    "id": "finance-reimbursements-query-0-match",
+    "check": "C01/C02",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "搜索：match",
+    "expected": "已有单号应命中",
+    "actual": "目标表 1 行；记录与已知单号/原结果对应",
+    "result": "通过",
+    "evidence": "keyword-queries.json",
+    "screenshot": "screenshots/finance-reimbursements-query-0-match.png"
+  },
+  {
+    "id": "finance-reimbursements-query-0-empty",
+    "check": "C01/C02",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "搜索：empty",
+    "expected": "目标表0行且显示无匹配与恢复入口",
+    "actual": "目标表 0 行；无匹配空态可见",
+    "result": "通过",
+    "evidence": "keyword-queries.json",
+    "screenshot": "screenshots/finance-reimbursements-query-0-empty.png"
+  },
+  {
+    "id": "finance-reimbursements-query-0-restore",
+    "check": "C01/C02",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "搜索：restore",
+    "expected": "目标表恢复原结果",
+    "actual": "目标表 1 行；记录与已知单号/原结果对应",
+    "result": "通过",
+    "evidence": "keyword-queries.json",
+    "screenshot": "screenshots/finance-reimbursements-query-0-restore.png"
+  },
+  {
+    "id": "finance-port-data-query-0-match",
+    "check": "C01/C02",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "报关单号：match",
+    "expected": "已有单号应命中",
+    "actual": "目标表 1 行；记录与已知单号/原结果对应",
+    "result": "通过",
+    "evidence": "keyword-queries.json",
+    "screenshot": "screenshots/finance-port-data-query-0-match.png"
+  },
+  {
+    "id": "finance-port-data-query-0-empty",
+    "check": "C01/C02",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "报关单号：empty",
+    "expected": "目标表0行且显示无匹配与恢复入口",
+    "actual": "目标表 0 行；无匹配空态可见",
+    "result": "通过",
+    "evidence": "keyword-queries.json",
+    "screenshot": "screenshots/finance-port-data-query-0-empty.png"
+  },
+  {
+    "id": "finance-port-data-query-0-restore",
+    "check": "C01/C02",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "报关单号：restore",
+    "expected": "目标表恢复原结果",
+    "actual": "目标表 1 行；记录与已知单号/原结果对应",
+    "result": "通过",
+    "evidence": "keyword-queries.json",
+    "screenshot": "screenshots/finance-port-data-query-0-restore.png"
+  },
+  {
+    "id": "finance-reports-query-0-match",
+    "check": "C01/C02",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "水单号：match",
+    "expected": "已有单号应命中",
+    "actual": "目标表 2 行；记录与已知单号/原结果对应",
+    "result": "通过",
+    "evidence": "keyword-queries.json",
+    "screenshot": "screenshots/finance-reports-query-0-match.png"
+  },
+  {
+    "id": "finance-reports-query-0-empty",
+    "check": "C01/C02",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "水单号：empty",
+    "expected": "目标表0行且显示无匹配与恢复入口",
+    "actual": "目标表 0 行；无匹配空态可见",
+    "result": "通过",
+    "evidence": "keyword-queries.json",
+    "screenshot": "screenshots/finance-reports-query-0-empty.png"
+  },
+  {
+    "id": "finance-reports-query-0-restore",
+    "check": "C01/C02",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "水单号：restore",
+    "expected": "目标表恢复原结果",
+    "actual": "目标表 2 行；记录与已知单号/原结果对应",
+    "result": "通过",
+    "evidence": "keyword-queries.json",
+    "screenshot": "screenshots/finance-reports-query-0-restore.png"
+  },
+  {
+    "id": "system-audit-logs-query-0-match",
+    "check": "C01/C02",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "单号 / 关键字：match",
+    "expected": "已有单号应命中",
+    "actual": "目标表 1 行；记录与已知单号/原结果对应",
+    "result": "通过",
+    "evidence": "keyword-queries.json",
+    "screenshot": "screenshots/system-audit-logs-query-0-match.png"
+  },
+  {
+    "id": "system-audit-logs-query-0-empty",
+    "check": "C01/C02",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "单号 / 关键字：empty",
+    "expected": "目标表0行且显示无匹配与恢复入口",
+    "actual": "目标表 0 行；无匹配空态可见",
+    "result": "通过",
+    "evidence": "keyword-queries.json",
+    "screenshot": "screenshots/system-audit-logs-query-0-empty.png"
+  },
+  {
+    "id": "system-audit-logs-query-0-restore",
+    "check": "C01/C02",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "单号 / 关键字：restore",
+    "expected": "目标表恢复原结果",
+    "actual": "目标表 50 行；记录与已知单号/原结果对应",
+    "result": "通过",
+    "evidence": "keyword-queries.json",
+    "screenshot": "screenshots/system-audit-logs-query-0-restore.png"
+  },
+  {
+    "id": "audit-page1-20-fixed",
+    "check": "C04/C05/C06",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "分页/日期选择、查询、刷新或重置（按场景名）",
+    "expected": "页码、记录顺序、日期与URL一致；弹层在视口内",
+    "actual": "第1页，20行，日期 ['', '']；URL http://localhost:8080/system/audit-logs?page_size=20",
+    "result": "通过",
+    "evidence": "audit-reverify.json",
+    "screenshot": "screenshots/audit-page1-20-fixed.png"
+  },
+  {
+    "id": "audit-page2-20-fixed",
+    "check": "C04/C05/C06",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "分页/日期选择、查询、刷新或重置（按场景名）",
+    "expected": "页码、记录顺序、日期与URL一致；弹层在视口内",
+    "actual": "第2页，20行，日期 ['', '']；URL http://localhost:8080/system/audit-logs?page_size=20&page=2",
+    "result": "通过",
+    "evidence": "audit-reverify.json",
+    "screenshot": "screenshots/audit-page2-20-fixed.png"
+  },
+  {
+    "id": "audit-page3-20-fixed",
+    "check": "C04/C05/C06",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "分页/日期选择、查询、刷新或重置（按场景名）",
+    "expected": "页码、记录顺序、日期与URL一致；弹层在视口内",
+    "actual": "第3页，18行，日期 ['', '']；URL http://localhost:8080/system/audit-logs?page_size=20&page=3",
+    "result": "通过",
+    "evidence": "audit-reverify.json",
+    "screenshot": "screenshots/audit-page3-20-fixed.png"
+  },
+  {
+    "id": "audit-page3-refresh-1440",
+    "check": "C04/C05/C06",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "分页/日期选择、查询、刷新或重置（按场景名）",
+    "expected": "页码、记录顺序、日期与URL一致；弹层在视口内",
+    "actual": "第3页，18行，日期 ['', '']；URL http://localhost:8080/system/audit-logs?page_size=20&page=3",
+    "result": "通过",
+    "evidence": "audit-reverify.json",
+    "screenshot": "screenshots/audit-page3-refresh-1440.png"
+  },
+  {
+    "id": "audit-page3-refresh-1280",
+    "check": "C04/C05/C06",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "分页/日期选择、查询、刷新或重置（按场景名）",
+    "expected": "页码、记录顺序、日期与URL一致；弹层在视口内",
+    "actual": "第3页，18行，日期 ['', '']；URL http://localhost:8080/system/audit-logs?page_size=20&page=3",
+    "result": "通过",
+    "evidence": "audit-reverify.json",
+    "screenshot": "screenshots/audit-page3-refresh-1280.png"
+  },
+  {
+    "id": "audit-page3-refresh-390",
+    "check": "C04/C05/C06",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "分页/日期选择、查询、刷新或重置（按场景名）",
+    "expected": "页码、记录顺序、日期与URL一致；弹层在视口内",
+    "actual": "第3页，18行，日期 ['', '']；URL http://localhost:8080/system/audit-logs?page_size=20&page=3",
+    "result": "通过",
+    "evidence": "audit-reverify.json",
+    "screenshot": "screenshots/audit-page3-refresh-390.png"
+  },
+  {
+    "id": "audit-calendar-fixed-1440",
+    "check": "C04/C05/C06",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "分页/日期选择、查询、刷新或重置（按场景名）",
+    "expected": "页码、记录顺序、日期与URL一致；弹层在视口内",
+    "actual": "第3页，18行，日期 ['', '']；URL http://localhost:8080/system/audit-logs?page_size=20&page=3",
+    "result": "通过",
+    "evidence": "audit-reverify.json",
+    "screenshot": "screenshots/audit-calendar-fixed-1440.png"
+  },
+  {
+    "id": "audit-date-query-1440",
+    "check": "C04/C05/C06",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "分页/日期选择、查询、刷新或重置（按场景名）",
+    "expected": "页码、记录顺序、日期与URL一致；弹层在视口内",
+    "actual": "第1页，20行，日期 ['2026-11-12', '2026-11-19']；URL http://localhost:8080/system/audit-logs?page_size=20&date_from=2026-11-12&date_to=2026-11-19",
+    "result": "通过",
+    "evidence": "audit-reverify.json",
+    "screenshot": "screenshots/audit-date-query-1440.png"
+  },
+  {
+    "id": "audit-date-refresh-1440",
+    "check": "C04/C05/C06",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "分页/日期选择、查询、刷新或重置（按场景名）",
+    "expected": "页码、记录顺序、日期与URL一致；弹层在视口内",
+    "actual": "第1页，20行，日期 ['2026-11-12', '2026-11-19']；URL http://localhost:8080/system/audit-logs?page_size=20&date_from=2026-11-12&date_to=2026-11-19",
+    "result": "通过",
+    "evidence": "audit-reverify.json",
+    "screenshot": "screenshots/audit-date-refresh-1440.png"
+  },
+  {
+    "id": "audit-date-reset-1440",
+    "check": "C04/C05/C06",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "分页/日期选择、查询、刷新或重置（按场景名）",
+    "expected": "页码、记录顺序、日期与URL一致；弹层在视口内",
+    "actual": "第1页，20行，日期 ['', '']；URL http://localhost:8080/system/audit-logs?page_size=20",
+    "result": "通过",
+    "evidence": "audit-reverify.json",
+    "screenshot": "screenshots/audit-date-reset-1440.png"
+  },
+  {
+    "id": "audit-calendar-fixed-1280",
+    "check": "C04/C05/C06",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "分页/日期选择、查询、刷新或重置（按场景名）",
+    "expected": "页码、记录顺序、日期与URL一致；弹层在视口内",
+    "actual": "第1页，20行，日期 ['', '']；URL http://localhost:8080/system/audit-logs?page_size=20",
+    "result": "通过",
+    "evidence": "audit-reverify.json",
+    "screenshot": "screenshots/audit-calendar-fixed-1280.png"
+  },
+  {
+    "id": "audit-date-query-1280",
+    "check": "C04/C05/C06",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "分页/日期选择、查询、刷新或重置（按场景名）",
+    "expected": "页码、记录顺序、日期与URL一致；弹层在视口内",
+    "actual": "第1页，20行，日期 ['2026-11-12', '2026-11-19']；URL http://localhost:8080/system/audit-logs?page_size=20&date_from=2026-11-12&date_to=2026-11-19",
+    "result": "通过",
+    "evidence": "audit-reverify.json",
+    "screenshot": "screenshots/audit-date-query-1280.png"
+  },
+  {
+    "id": "audit-date-refresh-1280",
+    "check": "C04/C05/C06",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "分页/日期选择、查询、刷新或重置（按场景名）",
+    "expected": "页码、记录顺序、日期与URL一致；弹层在视口内",
+    "actual": "第1页，20行，日期 ['2026-11-12', '2026-11-19']；URL http://localhost:8080/system/audit-logs?page_size=20&date_from=2026-11-12&date_to=2026-11-19",
+    "result": "通过",
+    "evidence": "audit-reverify.json",
+    "screenshot": "screenshots/audit-date-refresh-1280.png"
+  },
+  {
+    "id": "audit-date-reset-1280",
+    "check": "C04/C05/C06",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "分页/日期选择、查询、刷新或重置（按场景名）",
+    "expected": "页码、记录顺序、日期与URL一致；弹层在视口内",
+    "actual": "第1页，20行，日期 ['', '']；URL http://localhost:8080/system/audit-logs?page_size=20",
+    "result": "通过",
+    "evidence": "audit-reverify.json",
+    "screenshot": "screenshots/audit-date-reset-1280.png"
+  },
+  {
+    "id": "audit-calendar-fixed-390",
+    "check": "C04/C05/C06",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "分页/日期选择、查询、刷新或重置（按场景名）",
+    "expected": "页码、记录顺序、日期与URL一致；弹层在视口内",
+    "actual": "第1页，20行，日期 ['', '']；URL http://localhost:8080/system/audit-logs?page_size=20",
+    "result": "通过",
+    "evidence": "audit-reverify.json",
+    "screenshot": "screenshots/audit-calendar-fixed-390.png"
+  },
+  {
+    "id": "audit-date-query-390",
+    "check": "C04/C05/C06",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "分页/日期选择、查询、刷新或重置（按场景名）",
+    "expected": "页码、记录顺序、日期与URL一致；弹层在视口内",
+    "actual": "第1页，20行，日期 ['2026-11-12', '2026-11-19']；URL http://localhost:8080/system/audit-logs?page_size=20&date_from=2026-11-12&date_to=2026-11-19",
+    "result": "通过",
+    "evidence": "audit-reverify.json",
+    "screenshot": "screenshots/audit-date-query-390.png"
+  },
+  {
+    "id": "audit-date-refresh-390",
+    "check": "C04/C05/C06",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "分页/日期选择、查询、刷新或重置（按场景名）",
+    "expected": "页码、记录顺序、日期与URL一致；弹层在视口内",
+    "actual": "第1页，20行，日期 ['2026-11-12', '2026-11-19']；URL http://localhost:8080/system/audit-logs?page_size=20&date_from=2026-11-12&date_to=2026-11-19",
+    "result": "通过",
+    "evidence": "audit-reverify.json",
+    "screenshot": "screenshots/audit-date-refresh-390.png"
+  },
+  {
+    "id": "audit-date-reset-390",
+    "check": "C04/C05/C06",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "分页/日期选择、查询、刷新或重置（按场景名）",
+    "expected": "页码、记录顺序、日期与URL一致；弹层在视口内",
+    "actual": "第1页，20行，日期 ['', '']；URL http://localhost:8080/system/audit-logs?page_size=20",
+    "result": "通过",
+    "evidence": "audit-reverify.json",
+    "screenshot": "screenshots/audit-date-reset-390.png"
+  },
+  {
+    "id": "audit-calendar-second-month",
+    "check": "C04/C05",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "在手机弹层内滚到第二个月并选择2027-01-05至2027-01-12后查询",
+    "expected": "末月可达、可选，结果匹配日期",
+    "actual": "内部滚动266/266px；日期回填正确，查询0行，再重置恢复20行",
+    "result": "通过",
+    "evidence": "audit-calendar-scroll.json",
+    "screenshot": "screenshots/audit-calendar-bottom-390.png"
+  },
+  {
+    "id": "audit-page-size-100",
+    "check": "C06",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "切换100条/页，刷新后核对顺序，再恢复50条",
+    "expected": "58条完整显示，刷新保持页容量与顺序",
+    "actual": "58条且刷新前后ID顺序一致；最终恢复50条/页、URL清理",
+    "result": "通过",
+    "evidence": "audit-size-100.json",
+    "screenshot": "screenshots/audit-size-100.png"
+  }
+]

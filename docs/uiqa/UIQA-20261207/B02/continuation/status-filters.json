@@ -1,0 +1,2553 @@
+[
+  {
+    "id": "quality-inspections-status-0-1440-a",
+    "field": {
+      "index": 0,
+      "label": "任务状态\n全部状态"
+    },
+    "selected": "已完成",
+    "options": [
+      "全部状态",
+      "待查验",
+      "查验中",
+      "已完成",
+      "已取消"
+    ],
+    "url": "http://localhost:8080/quality/inspections?status=completed",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\nQC 中心\n我的 QC 任务\n跟单中心\n样品登记\n打样管理\n寄样管理\n仓库\n财务经营\n系统设置\n采购单据\n\n业务模块\n\nQC 任务中心\n41\n我的待处理\n0\n待查验\n0\n查验中\n0\n已逾期\n0\n异常待关闭\n0\nQC 任务列表\n任务搜索\n任务状态\n已完成\n查验结果\n全部结果\n供应商\n输入供应商编号或名称\n采购合同\n输入合同号或供应商\n负责人范围\n看全部\n更多筛选\n查询\n新增 QC 单\nQC 任务单号\t任务状态\t查验结果\t采购合同\t供应商\t负责人\t排期时间\t下一步\t入口\nQC-8TXV57\t已完成\t通过\tPC-HR36RU\tQA261112 测试供应商\t系统管理员\t2026/11/13 09:00\t查看结果\t\n查看详情\n共 1 条\n1\n50 条/页",
+    "rows": [
+      "QC-8TXV57\t已完成\t通过\tPC-HR36RU\tQA261112 测试供应商\t系统管理员\t2026/11/13 09:00\t查看结果\t\n查看详情"
+    ],
+    "requests": [
+      "http://localhost:8080/api/v1/system/i18n",
+      "http://localhost:8080/api/v1/auth/me",
+      "http://localhost:8080/api/v1/dashboard",
+      "http://localhost:8080/api/v1/quality/inspections?limit=50&offset=0",
+      "http://localhost:8080/api/v1/purchase/contracts?approval_status=approved",
+      "http://localhost:8080/api/v1/purchase/contracts?approval_status=approved",
+      "http://localhost:8080/api/v1/quality/inspections?status=completed&limit=50&offset=0"
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-CqM8oFBR.js"
+    ]
+  },
+  {
+    "id": "quality-inspections-status-0-1440-b",
+    "field": {
+      "index": 0,
+      "label": "任务状态\n全部状态"
+    },
+    "selected": "已取消",
+    "options": [
+      "全部状态",
+      "待查验",
+      "查验中",
+      "已完成",
+      "已取消"
+    ],
+    "url": "http://localhost:8080/quality/inspections?status=cancelled",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\nQC 中心\n我的 QC 任务\n跟单中心\n样品登记\n打样管理\n寄样管理\n仓库\n财务经营\n系统设置\n采购单据\n\n业务模块\n\nQC 任务中心\n41\n我的待处理\n0\n待查验\n0\n查验中\n0\n已逾期\n0\n异常待关闭\n0\nQC 任务列表\n任务搜索\n任务状态\n已取消\n查验结果\n全部结果\n供应商\n输入供应商编号或名称\n采购合同\n输入合同号或供应商\n负责人范围\n看全部\n更多筛选\n查询\n新增 QC 单\nQC 任务单号\t任务状态\t查验结果\t采购合同\t供应商\t负责人\t排期时间\t下一步\t入口\n\n\n没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选",
+    "rows": [],
+    "requests": [
+      "http://localhost:8080/api/v1/system/i18n",
+      "http://localhost:8080/api/v1/auth/me",
+      "http://localhost:8080/api/v1/dashboard",
+      "http://localhost:8080/api/v1/quality/inspections?limit=50&offset=0",
+      "http://localhost:8080/api/v1/purchase/contracts?approval_status=approved",
+      "http://localhost:8080/api/v1/purchase/contracts?approval_status=approved",
+      "http://localhost:8080/api/v1/quality/inspections?status=completed&limit=50&offset=0",
+      "http://localhost:8080/api/v1/quality/inspections?status=cancelled&limit=50&offset=0"
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-CqM8oFBR.js"
+    ]
+  },
+  {
+    "id": "quality-inspections-status-0-1440-reset",
+    "field": {
+      "index": 0,
+      "label": "任务状态\n全部状态"
+    },
+    "selected": "全部状态",
+    "options": [
+      "全部状态",
+      "待查验",
+      "查验中",
+      "已完成",
+      "已取消"
+    ],
+    "url": "http://localhost:8080/quality/inspections",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\nQC 中心\n我的 QC 任务\n跟单中心\n样品登记\n打样管理\n寄样管理\n仓库\n财务经营\n系统设置\n采购单据\n\n业务模块\n\nQC 任务中心\n41\n我的待处理\n0\n待查验\n0\n查验中\n0\n已逾期\n0\n异常待关闭\n0\nQC 任务列表\n任务搜索\n任务状态\n全部状态\n查验结果\n全部结果\n供应商\n输入供应商编号或名称\n采购合同\n输入合同号或供应商\n负责人范围\n看全部\n更多筛选\n查询\n新增 QC 单\nQC 任务单号\t任务状态\t查验结果\t采购合同\t供应商\t负责人\t排期时间\t下一步\t入口\nQC-8TXV57\t已完成\t通过\tPC-HR36RU\tQA261112 测试供应商\t系统管理员\t2026/11/13 09:00\t查看结果\t\n查看详情\n共 1 条\n1\n50 条/页\npending\n全部状态\n待查验\n查验中\n已完成\n已取消",
+    "rows": [
+      "QC-8TXV57\t已完成\t通过\tPC-HR36RU\tQA261112 测试供应商\t系统管理员\t2026/11/13 09:00\t查看结果\t\n查看详情"
+    ],
+    "requests": [
+      "http://localhost:8080/api/v1/system/i18n",
+      "http://localhost:8080/api/v1/auth/me",
+      "http://localhost:8080/api/v1/dashboard",
+      "http://localhost:8080/api/v1/quality/inspections?limit=50&offset=0",
+      "http://localhost:8080/api/v1/purchase/contracts?approval_status=approved",
+      "http://localhost:8080/api/v1/purchase/contracts?approval_status=approved",
+      "http://localhost:8080/api/v1/quality/inspections?status=completed&limit=50&offset=0",
+      "http://localhost:8080/api/v1/quality/inspections?status=cancelled&limit=50&offset=0",
+      "http://localhost:8080/api/v1/quality/inspections?limit=50&offset=0"
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-CqM8oFBR.js"
+    ]
+  },
+  {
+    "id": "quality-inspections-status-1-1440-a",
+    "field": {
+      "index": 1,
+      "label": "查验结果\n全部结果"
+    },
+    "selected": "通过",
+    "options": [
+      "全部结果",
+      "通过",
+      "不通过",
+      "部分通过",
+      "待复检"
+    ],
+    "url": "http://localhost:8080/quality/inspections?result=passed",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\nQC 中心\n我的 QC 任务\n跟单中心\n样品登记\n打样管理\n寄样管理\n仓库\n财务经营\n系统设置\n采购单据\n\n业务模块\n\nQC 任务中心\n41\n我的待处理\n0\n待查验\n0\n查验中\n0\n已逾期\n0\n异常待关闭\n0\nQC 任务列表\n任务搜索\n任务状态\n全部状态\n查验结果\n通过\n供应商\n输入供应商编号或名称\n采购合同\n输入合同号或供应商\n负责人范围\n看全部\n更多筛选\n查询\n新增 QC 单\nQC 任务单号\t任务状态\t查验结果\t采购合同\t供应商\t负责人\t排期时间\t下一步\t入口\nQC-8TXV57\t已完成\t通过\tPC-HR36RU\tQA261112 测试供应商\t系统管理员\t2026/11/13 09:00\t查看结果\t\n查看详情\n共 1 条\n1\n50 条/页",
+    "rows": [
+      "QC-8TXV57\t已完成\t通过\tPC-HR36RU\tQA261112 测试供应商\t系统管理员\t2026/11/13 09:00\t查看结果\t\n查看详情"
+    ],
+    "requests": [
+      "http://localhost:8080/api/v1/system/i18n",
+      "http://localhost:8080/api/v1/auth/me",
+      "http://localhost:8080/api/v1/dashboard",
+      "http://localhost:8080/api/v1/quality/inspections?limit=50&offset=0",
+      "http://localhost:8080/api/v1/purchase/contracts?approval_status=approved",
+      "http://localhost:8080/api/v1/purchase/contracts?approval_status=approved",
+      "http://localhost:8080/api/v1/quality/inspections?result=passed&limit=50&offset=0"
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-CqM8oFBR.js"
+    ]
+  },
+  {
+    "id": "quality-inspections-status-1-1440-b",
+    "field": {
+      "index": 1,
+      "label": "查验结果\n全部结果"
+    },
+    "selected": "待复检",
+    "options": [
+      "全部结果",
+      "通过",
+      "不通过",
+      "部分通过",
+      "待复检"
+    ],
+    "url": "http://localhost:8080/quality/inspections?result=recheck_required",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\nQC 中心\n我的 QC 任务\n跟单中心\n样品登记\n打样管理\n寄样管理\n仓库\n财务经营\n系统设置\n采购单据\n\n业务模块\n\nQC 任务中心\n41\n我的待处理\n0\n待查验\n0\n查验中\n0\n已逾期\n0\n异常待关闭\n0\nQC 任务列表\n任务搜索\n任务状态\n全部状态\n查验结果\n待复检\n供应商\n输入供应商编号或名称\n采购合同\n输入合同号或供应商\n负责人范围\n看全部\n更多筛选\n查询\n新增 QC 单\nQC 任务单号\t任务状态\t查验结果\t采购合同\t供应商\t负责人\t排期时间\t下一步\t入口\n\n\n没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选",
+    "rows": [],
+    "requests": [
+      "http://localhost:8080/api/v1/system/i18n",
+      "http://localhost:8080/api/v1/auth/me",
+      "http://localhost:8080/api/v1/dashboard",
+      "http://localhost:8080/api/v1/quality/inspections?limit=50&offset=0",
+      "http://localhost:8080/api/v1/purchase/contracts?approval_status=approved",
+      "http://localhost:8080/api/v1/purchase/contracts?approval_status=approved",
+      "http://localhost:8080/api/v1/quality/inspections?result=passed&limit=50&offset=0",
+      "http://localhost:8080/api/v1/quality/inspections?result=recheck_required&limit=50&offset=0"
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-CqM8oFBR.js"
+    ]
+  },
+  {
+    "id": "quality-inspections-status-1-1440-reset",
+    "field": {
+      "index": 1,
+      "label": "查验结果\n全部结果"
+    },
+    "selected": "全部结果",
+    "options": [
+      "全部结果",
+      "通过",
+      "不通过",
+      "部分通过",
+      "待复检"
+    ],
+    "url": "http://localhost:8080/quality/inspections",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\nQC 中心\n我的 QC 任务\n跟单中心\n样品登记\n打样管理\n寄样管理\n仓库\n财务经营\n系统设置\n采购单据\n\n业务模块\n\nQC 任务中心\n41\n我的待处理\n0\n待查验\n0\n查验中\n0\n已逾期\n0\n异常待关闭\n0\nQC 任务列表\n任务搜索\n任务状态\n全部状态\n查验结果\n全部结果\n供应商\n输入供应商编号或名称\n采购合同\n输入合同号或供应商\n负责人范围\n看全部\n更多筛选\n查询\n新增 QC 单\nQC 任务单号\t任务状态\t查验结果\t采购合同\t供应商\t负责人\t排期时间\t下一步\t入口\nQC-8TXV57\t已完成\t通过\tPC-HR36RU\tQA261112 测试供应商\t系统管理员\t2026/11/13 09:00\t查看结果\t\n查看详情\n共 1 条\n1\n50 条/页",
+    "rows": [
+      "QC-8TXV57\t已完成\t通过\tPC-HR36RU\tQA261112 测试供应商\t系统管理员\t2026/11/13 09:00\t查看结果\t\n查看详情"
+    ],
+    "requests": [
+      "http://localhost:8080/api/v1/system/i18n",
+      "http://localhost:8080/api/v1/auth/me",
+      "http://localhost:8080/api/v1/dashboard",
+      "http://localhost:8080/api/v1/quality/inspections?limit=50&offset=0",
+      "http://localhost:8080/api/v1/purchase/contracts?approval_status=approved",
+      "http://localhost:8080/api/v1/purchase/contracts?approval_status=approved",
+      "http://localhost:8080/api/v1/quality/inspections?result=passed&limit=50&offset=0",
+      "http://localhost:8080/api/v1/quality/inspections?result=recheck_required&limit=50&offset=0",
+      "http://localhost:8080/api/v1/quality/inspections?limit=50&offset=0"
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-CqM8oFBR.js"
+    ]
+  },
+  {
+    "id": "quality-inspections-status-4-1440-a",
+    "field": {
+      "index": 4,
+      "label": "负责人范围\n看全部"
+    },
+    "selected": "只看我的",
+    "options": [
+      "看全部",
+      "只看我的"
+    ],
+    "url": "http://localhost:8080/quality/inspections?assignee=mine",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\nQC 中心\n我的 QC 任务\n跟单中心\n样品登记\n打样管理\n寄样管理\n仓库\n财务经营\n系统设置\n采购单据\n\n业务模块\n\nQC 任务中心\n41\n我的待处理\n0\n待查验\n0\n查验中\n0\n已逾期\n0\n异常待关闭\n0\nQC 任务列表\n任务搜索\n任务状态\n全部状态\n查验结果\n全部结果\n供应商\n输入供应商编号或名称\n采购合同\n输入合同号或供应商\n负责人范围\n只看我的\n更多筛选 (1)\n查询\n新增 QC 单\nQC 任务单号\t任务状态\t查验结果\t采购合同\t供应商\t负责人\t排期时间\t下一步\t入口\nQC-8TXV57\t已完成\t通过\tPC-HR36RU\tQA261112 测试供应商\t系统管理员\t2026/11/13 09:00\t查看结果\t\n查看详情\n共 1 条\n1\n50 条/页",
+    "rows": [
+      "QC-8TXV57\t已完成\t通过\tPC-HR36RU\tQA261112 测试供应商\t系统管理员\t2026/11/13 09:00\t查看结果\t\n查看详情"
+    ],
+    "requests": [
+      "http://localhost:8080/api/v1/system/i18n",
+      "http://localhost:8080/api/v1/auth/me",
+      "http://localhost:8080/api/v1/dashboard",
+      "http://localhost:8080/api/v1/quality/inspections?limit=50&offset=0",
+      "http://localhost:8080/api/v1/purchase/contracts?approval_status=approved",
+      "http://localhost:8080/api/v1/purchase/contracts?approval_status=approved",
+      "http://localhost:8080/api/v1/quality/inspections?inspector_user_id=u-baeac30b5127ebdb&limit=50&offset=0"
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-CqM8oFBR.js"
+    ]
+  },
+  {
+    "id": "quality-inspections-status-4-1440-reset",
+    "field": {
+      "index": 4,
+      "label": "负责人范围\n看全部"
+    },
+    "selected": "看全部",
+    "options": [
+      "看全部",
+      "只看我的"
+    ],
+    "url": "http://localhost:8080/quality/inspections",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\nQC 中心\n我的 QC 任务\n跟单中心\n样品登记\n打样管理\n寄样管理\n仓库\n财务经营\n系统设置\n采购单据\n\n业务模块\n\nQC 任务中心\n41\n我的待处理\n0\n待查验\n0\n查验中\n0\n已逾期\n0\n异常待关闭\n0\nQC 任务列表\n任务搜索\n任务状态\n全部状态\n查验结果\n全部结果\n供应商\n输入供应商编号或名称\n采购合同\n输入合同号或供应商\n负责人范围\n看全部\n更多筛选\n查询\n新增 QC 单\nQC 任务单号\t任务状态\t查验结果\t采购合同\t供应商\t负责人\t排期时间\t下一步\t入口\nQC-8TXV57\t已完成\t通过\tPC-HR36RU\tQA261112 测试供应商\t系统管理员\t2026/11/13 09:00\t查看结果\t\n查看详情\n共 1 条\n1\n50 条/页",
+    "rows": [
+      "QC-8TXV57\t已完成\t通过\tPC-HR36RU\tQA261112 测试供应商\t系统管理员\t2026/11/13 09:00\t查看结果\t\n查看详情"
+    ],
+    "requests": [
+      "http://localhost:8080/api/v1/system/i18n",
+      "http://localhost:8080/api/v1/auth/me",
+      "http://localhost:8080/api/v1/dashboard",
+      "http://localhost:8080/api/v1/quality/inspections?limit=50&offset=0",
+      "http://localhost:8080/api/v1/purchase/contracts?approval_status=approved",
+      "http://localhost:8080/api/v1/purchase/contracts?approval_status=approved",
+      "http://localhost:8080/api/v1/quality/inspections?inspector_user_id=u-baeac30b5127ebdb&limit=50&offset=0",
+      "http://localhost:8080/api/v1/quality/inspections?limit=50&offset=0"
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-CqM8oFBR.js"
+    ]
+  },
+  {
+    "id": "quality-tasks-status-0-1440-a",
+    "field": {
+      "index": 0,
+      "label": "任务状态\n全部状态"
+    },
+    "selected": "已完成",
+    "options": [
+      "全部状态",
+      "待查验",
+      "查验中",
+      "已完成",
+      "已取消"
+    ],
+    "url": "http://localhost:8080/quality/tasks?status=completed",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\nQC 中心\n我的 QC 任务\n跟单中心\n样品登记\n打样管理\n寄样管理\n仓库\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n我的 QC 任务\n41\n我的任务\n1\n待查验\n0\n查验中\n0\n已完成\n1\n已逾期\n0\n我的 QC 任务\n任务搜索\n任务状态\n已完成\n \n查询\nQC 任务单号\t采购合同\t供应商\t排期时间\t状态\t结果\t操作\nQC-8TXV57\tPC-HR36RU\tQA261112 测试供应商\t2026/11/13 09:00\t已完成\t通过\t\n查看详情\n共 1 条\n1\n50 条/页",
+    "rows": [
+      "QC-8TXV57\tPC-HR36RU\tQA261112 测试供应商\t2026/11/13 09:00\t已完成\t通过\t\n查看详情"
+    ],
+    "requests": [
+      "http://localhost:8080/api/v1/system/i18n",
+      "http://localhost:8080/api/v1/auth/me",
+      "http://localhost:8080/api/v1/dashboard",
+      "http://localhost:8080/api/v1/quality/inspections?inspector_user_id=u-baeac30b5127ebdb&limit=50&offset=0",
+      "http://localhost:8080/api/v1/quality/inspections?status=completed&inspector_user_id=u-baeac30b5127ebdb&limit=50&offset=0"
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-CqM8oFBR.js"
+    ]
+  },
+  {
+    "id": "quality-tasks-status-0-1440-b",
+    "field": {
+      "index": 0,
+      "label": "任务状态\n全部状态"
+    },
+    "selected": "已取消",
+    "options": [
+      "全部状态",
+      "待查验",
+      "查验中",
+      "已完成",
+      "已取消"
+    ],
+    "url": "http://localhost:8080/quality/tasks?status=cancelled",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\nQC 中心\n我的 QC 任务\n跟单中心\n样品登记\n打样管理\n寄样管理\n仓库\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n我的 QC 任务\n41\n我的任务\n0\n待查验\n0\n查验中\n0\n已完成\n0\n已逾期\n0\n我的 QC 任务\n任务搜索\n任务状态\n已取消\n \n查询\nQC 任务单号\t采购合同\t供应商\t排期时间\t状态\t结果\t操作\n\n\n没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选",
+    "rows": [],
+    "requests": [
+      "http://localhost:8080/api/v1/system/i18n",
+      "http://localhost:8080/api/v1/auth/me",
+      "http://localhost:8080/api/v1/dashboard",
+      "http://localhost:8080/api/v1/quality/inspections?inspector_user_id=u-baeac30b5127ebdb&limit=50&offset=0",
+      "http://localhost:8080/api/v1/quality/inspections?status=completed&inspector_user_id=u-baeac30b5127ebdb&limit=50&offset=0",
+      "http://localhost:8080/api/v1/quality/inspections?status=cancelled&inspector_user_id=u-baeac30b5127ebdb&limit=50&offset=0"
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-CqM8oFBR.js"
+    ]
+  },
+  {
+    "id": "quality-tasks-status-0-1440-reset",
+    "field": {
+      "index": 0,
+      "label": "任务状态\n全部状态"
+    },
+    "selected": "全部状态",
+    "options": [
+      "全部状态",
+      "待查验",
+      "查验中",
+      "已完成",
+      "已取消"
+    ],
+    "url": "http://localhost:8080/quality/tasks",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\nQC 中心\n我的 QC 任务\n跟单中心\n样品登记\n打样管理\n寄样管理\n仓库\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n我的 QC 任务\n41\n我的任务\n1\n待查验\n0\n查验中\n0\n已完成\n1\n已逾期\n0\n我的 QC 任务\n任务搜索\n任务状态\n全部状态\n \n查询\nQC 任务单号\t采购合同\t供应商\t排期时间\t状态\t结果\t操作\nQC-8TXV57\tPC-HR36RU\tQA261112 测试供应商\t2026/11/13 09:00\t已完成\t通过\t\n查看详情\n共 1 条\n1\n50 条/页",
+    "rows": [
+      "QC-8TXV57\tPC-HR36RU\tQA261112 测试供应商\t2026/11/13 09:00\t已完成\t通过\t\n查看详情"
+    ],
+    "requests": [
+      "http://localhost:8080/api/v1/system/i18n",
+      "http://localhost:8080/api/v1/auth/me",
+      "http://localhost:8080/api/v1/dashboard",
+      "http://localhost:8080/api/v1/quality/inspections?inspector_user_id=u-baeac30b5127ebdb&limit=50&offset=0",
+      "http://localhost:8080/api/v1/quality/inspections?status=completed&inspector_user_id=u-baeac30b5127ebdb&limit=50&offset=0",
+      "http://localhost:8080/api/v1/quality/inspections?status=cancelled&inspector_user_id=u-baeac30b5127ebdb&limit=50&offset=0",
+      "http://localhost:8080/api/v1/quality/inspections?inspector_user_id=u-baeac30b5127ebdb&limit=50&offset=0"
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-CqM8oFBR.js"
+    ]
+  },
+  {
+    "id": "quality-tasks-status-0-1280-a",
+    "field": {
+      "index": 0,
+      "label": "任务状态\n全部状态"
+    },
+    "selected": "已完成",
+    "options": [
+      "全部状态",
+      "待查验",
+      "查验中",
+      "已完成",
+      "已取消"
+    ],
+    "url": "http://localhost:8080/quality/tasks?status=completed",
+    "viewport": [
+      1280,
+      720
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\nQC 中心\n我的 QC 任务\n跟单中心\n样品登记\n打样管理\n寄样管理\n仓库\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n我的 QC 任务\n41\n我的任务\n1\n待查验\n0\n查验中\n0\n已完成\n1\n已逾期\n0\n我的 QC 任务\n任务搜索\n任务状态\n已完成\n \n查询\nQC 任务单号\t采购合同\t供应商\t排期时间\t状态\t结果\t操作\nQC-8TXV57\tPC-HR36RU\tQA261112 测试供应商\t2026/11/13 09:00\t已完成\t通过\t\n查看详情\n共 1 条\n1\n50 条/页",
+    "rows": [
+      "QC-8TXV57\tPC-HR36RU\tQA261112 测试供应商\t2026/11/13 09:00\t已完成\t通过\t\n查看详情"
+    ],
+    "requests": [
+      "http://localhost:8080/api/v1/system/i18n",
+      "http://localhost:8080/api/v1/auth/me",
+      "http://localhost:8080/api/v1/dashboard",
+      "http://localhost:8080/api/v1/quality/inspections?inspector_user_id=u-baeac30b5127ebdb&limit=50&offset=0",
+      "http://localhost:8080/api/v1/quality/inspections?status=completed&inspector_user_id=u-baeac30b5127ebdb&limit=50&offset=0"
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-CqM8oFBR.js"
+    ]
+  },
+  {
+    "id": "quality-tasks-status-0-1280-b",
+    "field": {
+      "index": 0,
+      "label": "任务状态\n全部状态"
+    },
+    "selected": "已取消",
+    "options": [
+      "全部状态",
+      "待查验",
+      "查验中",
+      "已完成",
+      "已取消"
+    ],
+    "url": "http://localhost:8080/quality/tasks?status=cancelled",
+    "viewport": [
+      1280,
+      720
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\nQC 中心\n我的 QC 任务\n跟单中心\n样品登记\n打样管理\n寄样管理\n仓库\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n我的 QC 任务\n41\n我的任务\n0\n待查验\n0\n查验中\n0\n已完成\n0\n已逾期\n0\n我的 QC 任务\n任务搜索\n任务状态\n已取消\n \n查询\nQC 任务单号\t采购合同\t供应商\t排期时间\t状态\t结果\t操作\n\n\n没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选",
+    "rows": [],
+    "requests": [
+      "http://localhost:8080/api/v1/system/i18n",
+      "http://localhost:8080/api/v1/auth/me",
+      "http://localhost:8080/api/v1/dashboard",
+      "http://localhost:8080/api/v1/quality/inspections?inspector_user_id=u-baeac30b5127ebdb&limit=50&offset=0",
+      "http://localhost:8080/api/v1/quality/inspections?status=completed&inspector_user_id=u-baeac30b5127ebdb&limit=50&offset=0",
+      "http://localhost:8080/api/v1/quality/inspections?status=cancelled&inspector_user_id=u-baeac30b5127ebdb&limit=50&offset=0"
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-CqM8oFBR.js"
+    ]
+  },
+  {
+    "id": "quality-tasks-status-0-1280-reset",
+    "field": {
+      "index": 0,
+      "label": "任务状态\n全部状态"
+    },
+    "selected": "全部状态",
+    "options": [
+      "全部状态",
+      "待查验",
+      "查验中",
+      "已完成",
+      "已取消"
+    ],
+    "url": "http://localhost:8080/quality/tasks",
+    "viewport": [
+      1280,
+      720
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\nQC 中心\n我的 QC 任务\n跟单中心\n样品登记\n打样管理\n寄样管理\n仓库\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n我的 QC 任务\n41\n我的任务\n1\n待查验\n0\n查验中\n0\n已完成\n1\n已逾期\n0\n我的 QC 任务\n任务搜索\n任务状态\n全部状态\n \n查询\nQC 任务单号\t采购合同\t供应商\t排期时间\t状态\t结果\t操作\nQC-8TXV57\tPC-HR36RU\tQA261112 测试供应商\t2026/11/13 09:00\t已完成\t通过\t\n查看详情\n共 1 条\n1\n50 条/页",
+    "rows": [
+      "QC-8TXV57\tPC-HR36RU\tQA261112 测试供应商\t2026/11/13 09:00\t已完成\t通过\t\n查看详情"
+    ],
+    "requests": [
+      "http://localhost:8080/api/v1/system/i18n",
+      "http://localhost:8080/api/v1/auth/me",
+      "http://localhost:8080/api/v1/dashboard",
+      "http://localhost:8080/api/v1/quality/inspections?inspector_user_id=u-baeac30b5127ebdb&limit=50&offset=0",
+      "http://localhost:8080/api/v1/quality/inspections?status=completed&inspector_user_id=u-baeac30b5127ebdb&limit=50&offset=0",
+      "http://localhost:8080/api/v1/quality/inspections?status=cancelled&inspector_user_id=u-baeac30b5127ebdb&limit=50&offset=0",
+      "http://localhost:8080/api/v1/quality/inspections?inspector_user_id=u-baeac30b5127ebdb&limit=50&offset=0"
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-CqM8oFBR.js"
+    ]
+  },
+  {
+    "id": "quality-tasks-status-0-390-a",
+    "field": {
+      "index": 0,
+      "label": "任务状态\n全部状态"
+    },
+    "selected": "已完成",
+    "options": [
+      "全部状态",
+      "待查验",
+      "查验中",
+      "已完成",
+      "已取消"
+    ],
+    "url": "http://localhost:8080/quality/tasks?status=completed",
+    "viewport": [
+      390,
+      844
+    ],
+    "text": "新裴贸易\n业务管理系统\n导航\n\n业务模块\n\n我的 QC 任务\n41\n我的任务\n1\n待查验\n0\n查验中\n0\n已完成\n1\n已逾期\n0\n我的 QC 任务\n任务搜索\n任务状态\n已完成\n \n查询\nQC 任务单号\t采购合同\t供应商\t排期时间\t状态\t结果\t操作\nQC-8TXV57\tPC-HR36RU\tQA261112 测试供应商\t2026/11/13 09:00\t已完成\t通过\t\n查看详情\n共 1 条\n1",
+    "rows": [
+      "QC-8TXV57\tPC-HR36RU\tQA261112 测试供应商\t2026/11/13 09:00\t已完成\t通过\t\n查看详情"
+    ],
+    "requests": [
+      "http://localhost:8080/api/v1/system/i18n",
+      "http://localhost:8080/api/v1/auth/me",
+      "http://localhost:8080/api/v1/dashboard",
+      "http://localhost:8080/api/v1/quality/inspections?inspector_user_id=u-baeac30b5127ebdb&limit=50&offset=0",
+      "http://localhost:8080/api/v1/quality/inspections?status=completed&inspector_user_id=u-baeac30b5127ebdb&limit=50&offset=0"
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-CqM8oFBR.js"
+    ]
+  },
+  {
+    "id": "quality-tasks-status-0-390-b",
+    "field": {
+      "index": 0,
+      "label": "任务状态\n全部状态"
+    },
+    "selected": "已取消",
+    "options": [
+      "全部状态",
+      "待查验",
+      "查验中",
+      "已完成",
+      "已取消"
+    ],
+    "url": "http://localhost:8080/quality/tasks?status=cancelled",
+    "viewport": [
+      390,
+      844
+    ],
+    "text": "新裴贸易\n业务管理系统\n导航\n\n业务模块\n\n我的 QC 任务\n41\n我的任务\n0\n待查验\n0\n查验中\n0\n已完成\n0\n已逾期\n0\n我的 QC 任务\n任务搜索\n任务状态\n已取消\n \n查询\nQC 任务单号\t采购合同\t供应商\t排期时间\t状态\t结果\t操作\n\n\n没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选",
+    "rows": [],
+    "requests": [
+      "http://localhost:8080/api/v1/system/i18n",
+      "http://localhost:8080/api/v1/auth/me",
+      "http://localhost:8080/api/v1/dashboard",
+      "http://localhost:8080/api/v1/quality/inspections?inspector_user_id=u-baeac30b5127ebdb&limit=50&offset=0",
+      "http://localhost:8080/api/v1/quality/inspections?status=completed&inspector_user_id=u-baeac30b5127ebdb&limit=50&offset=0",
+      "http://localhost:8080/api/v1/quality/inspections?status=cancelled&inspector_user_id=u-baeac30b5127ebdb&limit=50&offset=0"
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-CqM8oFBR.js"
+    ]
+  },
+  {
+    "id": "quality-tasks-status-0-390-reset",
+    "field": {
+      "index": 0,
+      "label": "任务状态\n全部状态"
+    },
+    "selected": "全部状态",
+    "options": [
+      "全部状态",
+      "待查验",
+      "查验中",
+      "已完成",
+      "已取消"
+    ],
+    "url": "http://localhost:8080/quality/tasks",
+    "viewport": [
+      390,
+      844
+    ],
+    "text": "新裴贸易\n业务管理系统\n导航\n\n业务模块\n\n我的 QC 任务\n41\n我的任务\n1\n待查验\n0\n查验中\n0\n已完成\n1\n已逾期\n0\n我的 QC 任务\n任务搜索\n任务状态\n全部状态\n \n查询\nQC 任务单号\t采购合同\t供应商\t排期时间\t状态\t结果\t操作\nQC-8TXV57\tPC-HR36RU\tQA261112 测试供应商\t2026/11/13 09:00\t已完成\t通过\t\n查看详情\n共 1 条\n1",
+    "rows": [
+      "QC-8TXV57\tPC-HR36RU\tQA261112 测试供应商\t2026/11/13 09:00\t已完成\t通过\t\n查看详情"
+    ],
+    "requests": [
+      "http://localhost:8080/api/v1/system/i18n",
+      "http://localhost:8080/api/v1/auth/me",
+      "http://localhost:8080/api/v1/dashboard",
+      "http://localhost:8080/api/v1/quality/inspections?inspector_user_id=u-baeac30b5127ebdb&limit=50&offset=0",
+      "http://localhost:8080/api/v1/quality/inspections?status=completed&inspector_user_id=u-baeac30b5127ebdb&limit=50&offset=0",
+      "http://localhost:8080/api/v1/quality/inspections?status=cancelled&inspector_user_id=u-baeac30b5127ebdb&limit=50&offset=0",
+      "http://localhost:8080/api/v1/quality/inspections?inspector_user_id=u-baeac30b5127ebdb&limit=50&offset=0"
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-CqM8oFBR.js"
+    ]
+  },
+  {
+    "id": "purchase-followup-status-0-1440-a",
+    "field": {
+      "index": 0,
+      "label": "整体状态\n全部状态"
+    },
+    "selected": "已逾期",
+    "options": [
+      "全部状态",
+      "待跟进",
+      "进行中",
+      "已逾期",
+      "已完成"
+    ],
+    "url": "http://localhost:8080/purchase/followup?status=overdue",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\nQC 中心\n我的 QC 任务\n跟单中心\n样品登记\n打样管理\n寄样管理\n仓库\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n跟单任务中心\n41\n跟单计划\n1\n已完成计划\n0\n逾期计划\n1\n完成节点\n3/6\n逾期节点\n2\n采购跟单计划\n计划搜索\n整体状态\n已逾期\n供应商\n输入供应商编号或名称\n采购合同\n输入采购合同号\n查询\n配置/生成\n采购合同\t状态\t供应商\t基准日\t节点\t入口\nPC-HR36RU\t已逾期\tQA261112 测试供应商\t2026-11-12\t3/6\t\n查看详情\n共 1 条\n1\n50 条/页",
+    "rows": [
+      "PC-HR36RU\t已逾期\tQA261112 测试供应商\t2026-11-12\t3/6\t\n查看详情"
+    ],
+    "requests": [
+      "http://localhost:8080/api/v1/system/i18n",
+      "http://localhost:8080/api/v1/auth/me",
+      "http://localhost:8080/api/v1/dashboard",
+      "http://localhost:8080/api/v1/masterdata/suppliers?limit=20",
+      "http://localhost:8080/api/v1/purchase/contracts?limit=20",
+      "http://localhost:8080/api/v1/followup/plans?limit=50&offset=0",
+      "http://localhost:8080/api/v1/followup/templates",
+      "http://localhost:8080/api/v1/followup/overdue-nodes?as_of=2026-12-07",
+      "http://localhost:8080/api/v1/followup/templates",
+      "http://localhost:8080/api/v1/followup/overdue-nodes?as_of=2026-12-07",
+      "http://localhost:8080/api/v1/followup/plans?overall_status=overdue&limit=50&offset=0"
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-CqM8oFBR.js"
+    ]
+  },
+  {
+    "id": "purchase-followup-status-0-1440-b",
+    "field": {
+      "index": 0,
+      "label": "整体状态\n全部状态"
+    },
+    "selected": "已完成",
+    "options": [
+      "全部状态",
+      "待跟进",
+      "进行中",
+      "已逾期",
+      "已完成"
+    ],
+    "url": "http://localhost:8080/purchase/followup?status=completed",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\nQC 中心\n我的 QC 任务\n跟单中心\n样品登记\n打样管理\n寄样管理\n仓库\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n跟单任务中心\n41\n跟单计划\n0\n已完成计划\n0\n逾期计划\n0\n完成节点\n0/0\n逾期节点\n2\n采购跟单计划\n计划搜索\n整体状态\n已完成\n供应商\n输入供应商编号或名称\n采购合同\n输入采购合同号\n查询\n配置/生成\n采购合同\t状态\t供应商\t基准日\t节点\t入口\n\n\n没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选",
+    "rows": [],
+    "requests": [
+      "http://localhost:8080/api/v1/system/i18n",
+      "http://localhost:8080/api/v1/auth/me",
+      "http://localhost:8080/api/v1/dashboard",
+      "http://localhost:8080/api/v1/masterdata/suppliers?limit=20",
+      "http://localhost:8080/api/v1/purchase/contracts?limit=20",
+      "http://localhost:8080/api/v1/followup/plans?limit=50&offset=0",
+      "http://localhost:8080/api/v1/followup/templates",
+      "http://localhost:8080/api/v1/followup/overdue-nodes?as_of=2026-12-07",
+      "http://localhost:8080/api/v1/followup/templates",
+      "http://localhost:8080/api/v1/followup/overdue-nodes?as_of=2026-12-07",
+      "http://localhost:8080/api/v1/followup/plans?overall_status=overdue&limit=50&offset=0",
+      "http://localhost:8080/api/v1/followup/templates",
+      "http://localhost:8080/api/v1/followup/plans?overall_status=completed&limit=50&offset=0",
+      "http://localhost:8080/api/v1/followup/overdue-nodes?as_of=2026-12-07"
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-CqM8oFBR.js"
+    ]
+  },
+  {
+    "id": "purchase-followup-status-0-1440-reset",
+    "field": {
+      "index": 0,
+      "label": "整体状态\n全部状态"
+    },
+    "selected": "全部状态",
+    "options": [
+      "全部状态",
+      "待跟进",
+      "进行中",
+      "已逾期",
+      "已完成"
+    ],
+    "url": "http://localhost:8080/purchase/followup",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\nQC 中心\n我的 QC 任务\n跟单中心\n样品登记\n打样管理\n寄样管理\n仓库\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n跟单任务中心\n41\n跟单计划\n1\n已完成计划\n0\n逾期计划\n1\n完成节点\n3/6\n逾期节点\n2\n采购跟单计划\n计划搜索\n整体状态\n全部状态\n供应商\n输入供应商编号或名称\n采购合同\n输入采购合同号\n查询\n配置/生成\n采购合同\t状态\t供应商\t基准日\t节点\t入口\nPC-HR36RU\t已逾期\tQA261112 测试供应商\t2026-11-12\t3/6\t\n查看详情\n共 1 条\n1\n50 条/页",
+    "rows": [
+      "PC-HR36RU\t已逾期\tQA261112 测试供应商\t2026-11-12\t3/6\t\n查看详情"
+    ],
+    "requests": [
+      "http://localhost:8080/api/v1/system/i18n",
+      "http://localhost:8080/api/v1/auth/me",
+      "http://localhost:8080/api/v1/dashboard",
+      "http://localhost:8080/api/v1/masterdata/suppliers?limit=20",
+      "http://localhost:8080/api/v1/purchase/contracts?limit=20",
+      "http://localhost:8080/api/v1/followup/plans?limit=50&offset=0",
+      "http://localhost:8080/api/v1/followup/templates",
+      "http://localhost:8080/api/v1/followup/overdue-nodes?as_of=2026-12-07",
+      "http://localhost:8080/api/v1/followup/templates",
+      "http://localhost:8080/api/v1/followup/overdue-nodes?as_of=2026-12-07",
+      "http://localhost:8080/api/v1/followup/plans?overall_status=overdue&limit=50&offset=0",
+      "http://localhost:8080/api/v1/followup/templates",
+      "http://localhost:8080/api/v1/followup/plans?overall_status=completed&limit=50&offset=0",
+      "http://localhost:8080/api/v1/followup/overdue-nodes?as_of=2026-12-07",
+      "http://localhost:8080/api/v1/followup/templates",
+      "http://localhost:8080/api/v1/followup/plans?limit=50&offset=0",
+      "http://localhost:8080/api/v1/followup/overdue-nodes?as_of=2026-12-07"
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-CqM8oFBR.js"
+    ]
+  },
+  {
+    "id": "sample-records-status-0-1440-a",
+    "field": {
+      "index": 0,
+      "label": "样品分类筛选\n全部分类"
+    },
+    "selected": "来样",
+    "options": [
+      "全部分类",
+      "来样",
+      "确认样",
+      "大货样",
+      "留样"
+    ],
+    "url": "http://localhost:8080/sample/records?sample_type=incoming",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\nQC 中心\n我的 QC 任务\n跟单中心\n样品登记\n打样管理\n寄样管理\n仓库\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n样品登记\n41\n样品\n1\n确认样\n0\n图片（当前列表）\n1\n留样（当前列表，按单位分列）\n2 pcs\n样品列表\n样品搜索\n样品分类筛选\n来样\n客户\n输入客户编号或名称\n采购合同\n输入采购合同号\n查询\n导出台账\n新增样品\n样品编号\t分类\t来源类型\t来源单号\t产品\t客户货号\t供应商货号\t数量\t入口\nSM-ZB334N\t来样\t\t-\tQA261112 验收测试围巾\t-\t-\t3\t\n查看详情\n共 1 条\n1\n50 条/页",
+    "rows": [
+      "SM-ZB334N\t来样\t\t-\tQA261112 验收测试围巾\t-\t-\t3\t\n查看详情"
+    ],
+    "requests": [
+      "http://localhost:8080/api/v1/system/i18n",
+      "http://localhost:8080/api/v1/auth/me",
+      "http://localhost:8080/api/v1/dashboard",
+      "http://localhost:8080/api/v1/masterdata/customers?limit=20",
+      "http://localhost:8080/api/v1/purchase/contracts?limit=20",
+      "http://localhost:8080/api/v1/sample/records?limit=50&offset=0",
+      "http://localhost:8080/api/v1/sample/records?sample_type=incoming&limit=50&offset=0"
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-CqM8oFBR.js"
+    ]
+  },
+  {
+    "id": "sample-records-status-0-1440-b",
+    "field": {
+      "index": 0,
+      "label": "样品分类筛选\n全部分类"
+    },
+    "selected": "留样",
+    "options": [
+      "全部分类",
+      "来样",
+      "确认样",
+      "大货样",
+      "留样"
+    ],
+    "url": "http://localhost:8080/sample/records?sample_type=retained_sample",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\nQC 中心\n我的 QC 任务\n跟单中心\n样品登记\n打样管理\n寄样管理\n仓库\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n样品登记\n41\n样品\n0\n确认样\n0\n图片（当前列表）\n0\n留样（当前列表，按单位分列）\n0\n样品列表\n样品搜索\n样品分类筛选\n留样\n客户\n输入客户编号或名称\n采购合同\n输入采购合同号\n查询\n导出台账\n新增样品\n样品编号\t分类\t来源类型\t来源单号\t产品\t客户货号\t供应商货号\t数量\t入口\n\n\n没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选\nbulk_sample\nretained_sample\n全部分类\n来样\n确认样\n大货样\n留样",
+    "rows": [],
+    "requests": [
+      "http://localhost:8080/api/v1/system/i18n",
+      "http://localhost:8080/api/v1/auth/me",
+      "http://localhost:8080/api/v1/dashboard",
+      "http://localhost:8080/api/v1/masterdata/customers?limit=20",
+      "http://localhost:8080/api/v1/purchase/contracts?limit=20",
+      "http://localhost:8080/api/v1/sample/records?limit=50&offset=0",
+      "http://localhost:8080/api/v1/sample/records?sample_type=incoming&limit=50&offset=0",
+      "http://localhost:8080/api/v1/sample/records?sample_type=retained_sample&limit=50&offset=0"
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-CqM8oFBR.js"
+    ]
+  },
+  {
+    "id": "sample-records-status-0-1440-reset",
+    "field": {
+      "index": 0,
+      "label": "样品分类筛选\n全部分类"
+    },
+    "selected": "全部分类",
+    "options": [
+      "全部分类",
+      "来样",
+      "确认样",
+      "大货样",
+      "留样"
+    ],
+    "url": "http://localhost:8080/sample/records",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\nQC 中心\n我的 QC 任务\n跟单中心\n样品登记\n打样管理\n寄样管理\n仓库\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n样品登记\n41\n样品\n2\n确认样\n1\n图片（当前列表）\n1\n留样（当前列表，按单位分列）\n5 pcs\n样品列表\n样品搜索\n样品分类筛选\n全部分类\n客户\n输入客户编号或名称\n采购合同\n输入采购合同号\n查询\n导出台账\n新增样品\n样品编号\t分类\t来源类型\t来源单号\t产品\t客户货号\t供应商货号\t数量\t入口\nSM-D45XDB\t确认样\t打样单\tSR-W3C3DV\tQA261112 验收测试围巾\t-\t-\t3\t\n查看详情\n\nSM-ZB334N\t来样\t\t-\tQA261112 验收测试围巾\t-\t-\t3\t\n查看详情\n共 2 条\n1\n50 条/页",
+    "rows": [
+      "SM-D45XDB\t确认样\t打样单\tSR-W3C3DV\tQA261112 验收测试围巾\t-\t-\t3\t\n查看详情",
+      "SM-ZB334N\t来样\t\t-\tQA261112 验收测试围巾\t-\t-\t3\t\n查看详情"
+    ],
+    "requests": [
+      "http://localhost:8080/api/v1/system/i18n",
+      "http://localhost:8080/api/v1/auth/me",
+      "http://localhost:8080/api/v1/dashboard",
+      "http://localhost:8080/api/v1/masterdata/customers?limit=20",
+      "http://localhost:8080/api/v1/purchase/contracts?limit=20",
+      "http://localhost:8080/api/v1/sample/records?limit=50&offset=0",
+      "http://localhost:8080/api/v1/sample/records?sample_type=incoming&limit=50&offset=0",
+      "http://localhost:8080/api/v1/sample/records?sample_type=retained_sample&limit=50&offset=0",
+      "http://localhost:8080/api/v1/sample/records?limit=50&offset=0"
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-CqM8oFBR.js"
+    ]
+  },
+  {
+    "id": "sample-requests-status-0-1440-a",
+    "field": {
+      "index": 0,
+      "label": "打样状态筛选\n全部状态"
+    },
+    "selected": "已完成",
+    "options": [
+      "全部状态",
+      "草稿",
+      "已发送",
+      "进行中",
+      "已完成",
+      "已取消"
+    ],
+    "url": "http://localhost:8080/sample/requests?status=completed",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\nQC 中心\n我的 QC 任务\n跟单中心\n样品登记\n打样管理\n寄样管理\n仓库\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n打样管理\n41\n打样单\n1\n进行中\n0\n进度记录\n2\n费用记录\n0\n打样单列表\n打样搜索\n打样状态筛选\n已完成\n客户\n输入客户编号或名称\n打样起始日期\n打样截止日期\n查询\n新增打样单\n打样单号\t报价号\t客户\t产品\t去向\t状态\t要求完成\t入口\nSR-W3C3DV\t-\tQA261112 测试客户\tQA261112 验收测试围巾\t内部打样\t已完成\t2026-11-20\t\n查看详情\n共 1 条\n1\n50 条/页",
+    "rows": [
+      "SR-W3C3DV\t-\tQA261112 测试客户\tQA261112 验收测试围巾\t内部打样\t已完成\t2026-11-20\t\n查看详情"
+    ],
+    "requests": [
+      "http://localhost:8080/api/v1/system/i18n",
+      "http://localhost:8080/api/v1/auth/me",
+      "http://localhost:8080/api/v1/dashboard",
+      "http://localhost:8080/api/v1/masterdata/customers?limit=20",
+      "http://localhost:8080/api/v1/sample/requests?limit=50&offset=0",
+      "http://localhost:8080/api/v1/sample/requests?status=completed&limit=50&offset=0"
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-CqM8oFBR.js"
+    ]
+  },
+  {
+    "id": "sample-requests-status-0-1440-b",
+    "field": {
+      "index": 0,
+      "label": "打样状态筛选\n全部状态"
+    },
+    "selected": "已取消",
+    "options": [
+      "全部状态",
+      "草稿",
+      "已发送",
+      "进行中",
+      "已完成",
+      "已取消"
+    ],
+    "url": "http://localhost:8080/sample/requests?status=cancelled",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\nQC 中心\n我的 QC 任务\n跟单中心\n样品登记\n打样管理\n寄样管理\n仓库\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n打样管理\n41\n打样单\n0\n进行中\n0\n进度记录\n0\n费用记录\n0\n打样单列表\n打样搜索\n打样状态筛选\n已取消\n客户\n输入客户编号或名称\n打样起始日期\n打样截止日期\n查询\n新增打样单\n打样单号\t报价号\t客户\t产品\t去向\t状态\t要求完成\t入口\n\n\n没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选",
+    "rows": [],
+    "requests": [
+      "http://localhost:8080/api/v1/system/i18n",
+      "http://localhost:8080/api/v1/auth/me",
+      "http://localhost:8080/api/v1/dashboard",
+      "http://localhost:8080/api/v1/masterdata/customers?limit=20",
+      "http://localhost:8080/api/v1/sample/requests?limit=50&offset=0",
+      "http://localhost:8080/api/v1/sample/requests?status=completed&limit=50&offset=0",
+      "http://localhost:8080/api/v1/sample/requests?status=cancelled&limit=50&offset=0"
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-CqM8oFBR.js"
+    ]
+  },
+  {
+    "id": "sample-requests-status-0-1440-reset",
+    "field": {
+      "index": 0,
+      "label": "打样状态筛选\n全部状态"
+    },
+    "selected": "全部状态",
+    "options": [
+      "全部状态",
+      "草稿",
+      "已发送",
+      "进行中",
+      "已完成",
+      "已取消"
+    ],
+    "url": "http://localhost:8080/sample/requests",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\nQC 中心\n我的 QC 任务\n跟单中心\n样品登记\n打样管理\n寄样管理\n仓库\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n打样管理\n41\n打样单\n1\n进行中\n0\n进度记录\n2\n费用记录\n0\n打样单列表\n打样搜索\n打样状态筛选\n全部状态\n客户\n输入客户编号或名称\n打样起始日期\n打样截止日期\n查询\n新增打样单\n打样单号\t报价号\t客户\t产品\t去向\t状态\t要求完成\t入口\nSR-W3C3DV\t-\tQA261112 测试客户\tQA261112 验收测试围巾\t内部打样\t已完成\t2026-11-20\t\n查看详情\n共 1 条\n1\n50 条/页\ndraft\n全部状态\n草稿\n已发送\n进行中\n已完成\n已取消",
+    "rows": [
+      "SR-W3C3DV\t-\tQA261112 测试客户\tQA261112 验收测试围巾\t内部打样\t已完成\t2026-11-20\t\n查看详情"
+    ],
+    "requests": [
+      "http://localhost:8080/api/v1/system/i18n",
+      "http://localhost:8080/api/v1/auth/me",
+      "http://localhost:8080/api/v1/dashboard",
+      "http://localhost:8080/api/v1/masterdata/customers?limit=20",
+      "http://localhost:8080/api/v1/sample/requests?limit=50&offset=0",
+      "http://localhost:8080/api/v1/sample/requests?status=completed&limit=50&offset=0",
+      "http://localhost:8080/api/v1/sample/requests?status=cancelled&limit=50&offset=0",
+      "http://localhost:8080/api/v1/sample/requests?limit=50&offset=0"
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-CqM8oFBR.js"
+    ]
+  },
+  {
+    "id": "sample-deliveries-status-0-1440-a",
+    "field": {
+      "index": 0,
+      "label": "审核状态\n全部状态"
+    },
+    "selected": "已寄出",
+    "options": [
+      "全部状态",
+      "草稿",
+      "待审核",
+      "已审核",
+      "已寄出"
+    ],
+    "url": "http://localhost:8080/sample/deliveries?status=shipped",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\nQC 中心\n我的 QC 任务\n跟单中心\n样品登记\n打样管理\n寄样管理\n仓库\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n寄样管理\n41\n寄样单\n1\n待审核\n0\n已审核\n1\n寄样数量\n1\n费用\nUSD 0.00\n寄样单列表\n寄样搜索\n审核状态\n已寄出\n客户\n输入客户编号或名称\n快递公司\n寄样起始日期\n寄样截止日期\n查询\n导出寄样\n新增寄样单\n寄样单号\t状态\t客户\t快递\t报价单\t费用\t入口\nSD-CXE849\t已寄出\tQA261112 测试客户\tQA261112-MOCK / QA261112-NOT-SHIPPED\t-\tUSD 0.00\t\n查看详情\n共 1 条\n1\n50 条/页",
+    "rows": [
+      "SD-CXE849\t已寄出\tQA261112 测试客户\tQA261112-MOCK / QA261112-NOT-SHIPPED\t-\tUSD 0.00\t\n查看详情"
+    ],
+    "requests": [
+      "http://localhost:8080/api/v1/system/i18n",
+      "http://localhost:8080/api/v1/auth/me",
+      "http://localhost:8080/api/v1/dashboard",
+      "http://localhost:8080/api/v1/masterdata/customers?limit=20",
+      "http://localhost:8080/api/v1/sample/deliveries?limit=50&offset=0",
+      "http://localhost:8080/api/v1/sample/deliveries/fee-statistics",
+      "http://localhost:8080/api/v1/sample/deliveries/statistics",
+      "http://localhost:8080/api/v1/sample/deliveries/history/sample/46e58577-8651-45a6-b60d-984d2ab9be83",
+      "http://localhost:8080/api/v1/sample/deliveries/quote-history?customer_id=9d46eb62-a60a-49c1-92e2-bf4f4240884d&product_id=cc65c401-22e4-4a77-8b77-eab59be3e228",
+      "http://localhost:8080/api/v1/sample/deliveries?status=shipped&limit=50&offset=0",
+      "http://localhost:8080/api/v1/sample/deliveries/fee-statistics",
+      "http://localhost:8080/api/v1/sample/deliveries/statistics"
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-CqM8oFBR.js"
+    ]
+  },
+  {
+    "id": "sample-deliveries-status-0-1440-b",
+    "field": {
+      "index": 0,
+      "label": "审核状态\n全部状态"
+    },
+    "selected": "已审核",
+    "options": [
+      "全部状态",
+      "草稿",
+      "待审核",
+      "已审核",
+      "已寄出"
+    ],
+    "url": "http://localhost:8080/sample/deliveries?status=approved",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\nQC 中心\n我的 QC 任务\n跟单中心\n样品登记\n打样管理\n寄样管理\n仓库\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n寄样管理\n41\n寄样单\n0\n待审核\n0\n已审核\n0\n寄样数量\n1\n费用\nUSD 0.00\n寄样单列表\n寄样搜索\n审核状态\n已审核\n客户\n输入客户编号或名称\n快递公司\n寄样起始日期\n寄样截止日期\n查询\n导出寄样\n新增寄样单\n寄样单号\t状态\t客户\t快递\t报价单\t费用\t入口\n\n\n没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选",
+    "rows": [],
+    "requests": [
+      "http://localhost:8080/api/v1/system/i18n",
+      "http://localhost:8080/api/v1/auth/me",
+      "http://localhost:8080/api/v1/dashboard",
+      "http://localhost:8080/api/v1/masterdata/customers?limit=20",
+      "http://localhost:8080/api/v1/sample/deliveries?limit=50&offset=0",
+      "http://localhost:8080/api/v1/sample/deliveries/fee-statistics",
+      "http://localhost:8080/api/v1/sample/deliveries/statistics",
+      "http://localhost:8080/api/v1/sample/deliveries/history/sample/46e58577-8651-45a6-b60d-984d2ab9be83",
+      "http://localhost:8080/api/v1/sample/deliveries/quote-history?customer_id=9d46eb62-a60a-49c1-92e2-bf4f4240884d&product_id=cc65c401-22e4-4a77-8b77-eab59be3e228",
+      "http://localhost:8080/api/v1/sample/deliveries?status=shipped&limit=50&offset=0",
+      "http://localhost:8080/api/v1/sample/deliveries/fee-statistics",
+      "http://localhost:8080/api/v1/sample/deliveries/statistics",
+      "http://localhost:8080/api/v1/sample/deliveries?status=approved&limit=50&offset=0",
+      "http://localhost:8080/api/v1/sample/deliveries/fee-statistics",
+      "http://localhost:8080/api/v1/sample/deliveries/statistics"
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-CqM8oFBR.js"
+    ]
+  },
+  {
+    "id": "sample-deliveries-status-0-1440-reset",
+    "field": {
+      "index": 0,
+      "label": "审核状态\n全部状态"
+    },
+    "selected": "全部状态",
+    "options": [
+      "全部状态",
+      "草稿",
+      "待审核",
+      "已审核",
+      "已寄出"
+    ],
+    "url": "http://localhost:8080/sample/deliveries",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\nQC 中心\n我的 QC 任务\n跟单中心\n样品登记\n打样管理\n寄样管理\n仓库\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n寄样管理\n41\n寄样单\n1\n待审核\n0\n已审核\n1\n寄样数量\n1\n费用\nUSD 0.00\n寄样单列表\n寄样搜索\n审核状态\n全部状态\n客户\n输入客户编号或名称\n快递公司\n寄样起始日期\n寄样截止日期\n查询\n导出寄样\n新增寄样单\n寄样单号\t状态\t客户\t快递\t报价单\t费用\t入口\nSD-CXE849\t已寄出\tQA261112 测试客户\tQA261112-MOCK / QA261112-NOT-SHIPPED\t-\tUSD 0.00\t\n查看详情\n共 1 条\n1\n50 条/页",
+    "rows": [
+      "SD-CXE849\t已寄出\tQA261112 测试客户\tQA261112-MOCK / QA261112-NOT-SHIPPED\t-\tUSD 0.00\t\n查看详情"
+    ],
+    "requests": [
+      "http://localhost:8080/api/v1/system/i18n",
+      "http://localhost:8080/api/v1/auth/me",
+      "http://localhost:8080/api/v1/dashboard",
+      "http://localhost:8080/api/v1/masterdata/customers?limit=20",
+      "http://localhost:8080/api/v1/sample/deliveries?limit=50&offset=0",
+      "http://localhost:8080/api/v1/sample/deliveries/fee-statistics",
+      "http://localhost:8080/api/v1/sample/deliveries/statistics",
+      "http://localhost:8080/api/v1/sample/deliveries/history/sample/46e58577-8651-45a6-b60d-984d2ab9be83",
+      "http://localhost:8080/api/v1/sample/deliveries/quote-history?customer_id=9d46eb62-a60a-49c1-92e2-bf4f4240884d&product_id=cc65c401-22e4-4a77-8b77-eab59be3e228",
+      "http://localhost:8080/api/v1/sample/deliveries?status=shipped&limit=50&offset=0",
+      "http://localhost:8080/api/v1/sample/deliveries/fee-statistics",
+      "http://localhost:8080/api/v1/sample/deliveries/statistics",
+      "http://localhost:8080/api/v1/sample/deliveries?status=approved&limit=50&offset=0",
+      "http://localhost:8080/api/v1/sample/deliveries/fee-statistics",
+      "http://localhost:8080/api/v1/sample/deliveries/statistics",
+      "http://localhost:8080/api/v1/sample/deliveries?limit=50&offset=0",
+      "http://localhost:8080/api/v1/sample/deliveries/fee-statistics",
+      "http://localhost:8080/api/v1/sample/deliveries/statistics",
+      "http://localhost:8080/api/v1/sample/deliveries/history/sample/46e58577-8651-45a6-b60d-984d2ab9be83",
+      "http://localhost:8080/api/v1/sample/deliveries/quote-history?customer_id=9d46eb62-a60a-49c1-92e2-bf4f4240884d&product_id=cc65c401-22e4-4a77-8b77-eab59be3e228"
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-CqM8oFBR.js"
+    ]
+  },
+  {
+    "id": "warehouse-inbound-orders-status-0-1440-a",
+    "field": {
+      "index": 0,
+      "label": "单据状态\n全部状态"
+    },
+    "selected": "已审批",
+    "options": [
+      "全部状态",
+      "草稿",
+      "待审批",
+      "已审批",
+      "已作废"
+    ],
+    "url": "http://localhost:8080/warehouse/inbound-orders?status=approved",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n入仓\n入库计划\n出库计划\n货物出库\n库存盘点\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n入仓和库存确认\n41\n入库单\n1\n草稿\n0\n待审批\n0\n已审批\n1\n可用库存\n59.00\n待检库存\n0.00\n入库单\n入库搜索\n单据状态\n已审批\n入库模式\n全部模式\n供应商\n输入供应商编号或名称\n采购合同\n输入合同号或供应商\n查询\n生成/审批入库单\n入库单\t状态\t模式\t采购合同\t供应商\t入库日\t库位\t入口\nXP-IN-MVU9CU\t已审批\t正式入库\tPC-HR36RU\tQA261112 测试供应商\t2026-11-12\tQA261112 测试仓库 / QA261112-A01\t\n查看详情\n共 1 条\n1\n50 条/页",
+    "rows": [
+      "XP-IN-MVU9CU\t已审批\t正式入库\tPC-HR36RU\tQA261112 测试供应商\t2026-11-12\tQA261112 测试仓库 / QA261112-A01\t\n查看详情"
+    ],
+    "requests": [
+      "http://localhost:8080/api/v1/system/i18n",
+      "http://localhost:8080/api/v1/auth/me",
+      "http://localhost:8080/api/v1/dashboard",
+      "http://localhost:8080/api/v1/purchase/contracts?approval_status=approved",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders?limit=50&offset=0",
+      "http://localhost:8080/api/v1/purchase/contracts?approval_status=approved",
+      "http://localhost:8080/api/v1/warehouse/inbound-plans?status=scheduled",
+      "http://localhost:8080/api/v1/warehouse/inbound-plans?status=planned",
+      "http://localhost:8080/api/v1/warehouse/inbound-plans",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?limit=1",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112-P01",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-ledgers?q=QA261112-P01&source_id=5bf1413c-53e6-466a-805d-199a515a81aa",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders?status=approved&limit=50&offset=0",
+      "http://localhost:8080/api/v1/warehouse/inbound-plans?status=scheduled",
+      "http://localhost:8080/api/v1/warehouse/inbound-plans",
+      "http://localhost:8080/api/v1/warehouse/inbound-plans?status=planned",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?limit=1",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-ledgers?q=QA261112-P01&source_id=5bf1413c-53e6-466a-805d-199a515a81aa",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112-P01"
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-CqM8oFBR.js"
+    ]
+  },
+  {
+    "id": "warehouse-inbound-orders-status-0-1440-b",
+    "field": {
+      "index": 0,
+      "label": "单据状态\n全部状态"
+    },
+    "selected": "已作废",
+    "options": [
+      "全部状态",
+      "草稿",
+      "待审批",
+      "已审批",
+      "已作废"
+    ],
+    "url": "http://localhost:8080/warehouse/inbound-orders?status=cancelled",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n入仓\n入库计划\n出库计划\n货物出库\n库存盘点\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n入仓和库存确认\n41\n入库单\n0\n草稿\n0\n待审批\n0\n已审批\n0\n可用库存\n59.00\n待检库存\n0.00\n入库单\n入库搜索\n单据状态\n已作废\n入库模式\n全部模式\n供应商\n输入供应商编号或名称\n采购合同\n输入合同号或供应商\n查询\n生成/审批入库单\n入库单\t状态\t模式\t采购合同\t供应商\t入库日\t库位\t入口\n\n\n没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选",
+    "rows": [],
+    "requests": [
+      "http://localhost:8080/api/v1/system/i18n",
+      "http://localhost:8080/api/v1/auth/me",
+      "http://localhost:8080/api/v1/dashboard",
+      "http://localhost:8080/api/v1/purchase/contracts?approval_status=approved",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders?limit=50&offset=0",
+      "http://localhost:8080/api/v1/purchase/contracts?approval_status=approved",
+      "http://localhost:8080/api/v1/warehouse/inbound-plans?status=scheduled",
+      "http://localhost:8080/api/v1/warehouse/inbound-plans?status=planned",
+      "http://localhost:8080/api/v1/warehouse/inbound-plans",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?limit=1",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112-P01",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-ledgers?q=QA261112-P01&source_id=5bf1413c-53e6-466a-805d-199a515a81aa",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders?status=approved&limit=50&offset=0",
+      "http://localhost:8080/api/v1/warehouse/inbound-plans?status=scheduled",
+      "http://localhost:8080/api/v1/warehouse/inbound-plans",
+      "http://localhost:8080/api/v1/warehouse/inbound-plans?status=planned",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?limit=1",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-ledgers?q=QA261112-P01&source_id=5bf1413c-53e6-466a-805d-199a515a81aa",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112-P01",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders?status=cancelled&limit=50&offset=0",
+      "http://localhost:8080/api/v1/warehouse/inbound-plans",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?limit=1",
+      "http://localhost:8080/api/v1/warehouse/inbound-plans?status=scheduled",
+      "http://localhost:8080/api/v1/warehouse/inbound-plans?status=planned",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-ledgers"
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-CqM8oFBR.js"
+    ]
+  },
+  {
+    "id": "warehouse-inbound-orders-status-0-1440-reset",
+    "field": {
+      "index": 0,
+      "label": "单据状态\n全部状态"
+    },
+    "selected": "全部状态",
+    "options": [
+      "全部状态",
+      "草稿",
+      "待审批",
+      "已审批",
+      "已作废"
+    ],
+    "url": "http://localhost:8080/warehouse/inbound-orders",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n入仓\n入库计划\n出库计划\n货物出库\n库存盘点\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n入仓和库存确认\n41\n入库单\n1\n草稿\n0\n待审批\n0\n已审批\n1\n可用库存\n59.00\n待检库存\n0.00\n入库单\n入库搜索\n单据状态\n全部状态\n入库模式\n全部模式\n供应商\n输入供应商编号或名称\n采购合同\n输入合同号或供应商\n查询\n生成/审批入库单\n入库单\t状态\t模式\t采购合同\t供应商\t入库日\t库位\t入口\nXP-IN-MVU9CU\t已审批\t正式入库\tPC-HR36RU\tQA261112 测试供应商\t2026-11-12\tQA261112 测试仓库 / QA261112-A01\t\n查看详情\n共 1 条\n1\n50 条/页",
+    "rows": [
+      "XP-IN-MVU9CU\t已审批\t正式入库\tPC-HR36RU\tQA261112 测试供应商\t2026-11-12\tQA261112 测试仓库 / QA261112-A01\t\n查看详情"
+    ],
+    "requests": [
+      "http://localhost:8080/api/v1/system/i18n",
+      "http://localhost:8080/api/v1/auth/me",
+      "http://localhost:8080/api/v1/dashboard",
+      "http://localhost:8080/api/v1/purchase/contracts?approval_status=approved",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders?limit=50&offset=0",
+      "http://localhost:8080/api/v1/purchase/contracts?approval_status=approved",
+      "http://localhost:8080/api/v1/warehouse/inbound-plans?status=scheduled",
+      "http://localhost:8080/api/v1/warehouse/inbound-plans?status=planned",
+      "http://localhost:8080/api/v1/warehouse/inbound-plans",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?limit=1",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112-P01",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-ledgers?q=QA261112-P01&source_id=5bf1413c-53e6-466a-805d-199a515a81aa",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders?status=approved&limit=50&offset=0",
+      "http://localhost:8080/api/v1/warehouse/inbound-plans?status=scheduled",
+      "http://localhost:8080/api/v1/warehouse/inbound-plans",
+      "http://localhost:8080/api/v1/warehouse/inbound-plans?status=planned",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?limit=1",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-ledgers?q=QA261112-P01&source_id=5bf1413c-53e6-466a-805d-199a515a81aa",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112-P01",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders?status=cancelled&limit=50&offset=0",
+      "http://localhost:8080/api/v1/warehouse/inbound-plans",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?limit=1",
+      "http://localhost:8080/api/v1/warehouse/inbound-plans?status=scheduled",
+      "http://localhost:8080/api/v1/warehouse/inbound-plans?status=planned",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-ledgers",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders?limit=50&offset=0",
+      "http://localhost:8080/api/v1/warehouse/inbound-plans",
+      "http://localhost:8080/api/v1/warehouse/inbound-plans?status=scheduled",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?limit=1",
+      "http://localhost:8080/api/v1/warehouse/inbound-plans?status=planned",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112-P01",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-ledgers?q=QA261112-P01&source_id=5bf1413c-53e6-466a-805d-199a515a81aa"
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-CqM8oFBR.js"
+    ]
+  },
+  {
+    "id": "warehouse-inbound-orders-status-1-1440-a",
+    "field": {
+      "index": 1,
+      "label": "入库模式\n全部模式"
+    },
+    "selected": "正式入库",
+    "options": [
+      "全部模式",
+      "正式入库",
+      "待检入库"
+    ],
+    "url": "http://localhost:8080/warehouse/inbound-orders?mode=formal",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n入仓\n入库计划\n出库计划\n货物出库\n库存盘点\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n入仓和库存确认\n41\n入库单\n1\n草稿\n0\n待审批\n0\n已审批\n1\n可用库存\n59.00\n待检库存\n0.00\n入库单\n入库搜索\n单据状态\n全部状态\n入库模式\n正式入库\n供应商\n输入供应商编号或名称\n采购合同\n输入合同号或供应商\n查询\n生成/审批入库单\n入库单\t状态\t模式\t采购合同\t供应商\t入库日\t库位\t入口\nXP-IN-MVU9CU\t已审批\t正式入库\tPC-HR36RU\tQA261112 测试供应商\t2026-11-12\tQA261112 测试仓库 / QA261112-A01\t\n查看详情\n共 1 条\n1\n50 条/页",
+    "rows": [
+      "XP-IN-MVU9CU\t已审批\t正式入库\tPC-HR36RU\tQA261112 测试供应商\t2026-11-12\tQA261112 测试仓库 / QA261112-A01\t\n查看详情"
+    ],
+    "requests": [
+      "http://localhost:8080/api/v1/system/i18n",
+      "http://localhost:8080/api/v1/auth/me",
+      "http://localhost:8080/api/v1/dashboard",
+      "http://localhost:8080/api/v1/purchase/contracts?approval_status=approved",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders?limit=50&offset=0",
+      "http://localhost:8080/api/v1/warehouse/inbound-plans",
+      "http://localhost:8080/api/v1/purchase/contracts?approval_status=approved",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?limit=1",
+      "http://localhost:8080/api/v1/warehouse/inbound-plans?status=planned",
+      "http://localhost:8080/api/v1/warehouse/inbound-plans?status=scheduled",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112-P01",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-ledgers?q=QA261112-P01&source_id=5bf1413c-53e6-466a-805d-199a515a81aa",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders?inbound_mode=formal&limit=50&offset=0",
+      "http://localhost:8080/api/v1/warehouse/inbound-plans",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?limit=1",
+      "http://localhost:8080/api/v1/warehouse/inbound-plans?status=planned",
+      "http://localhost:8080/api/v1/warehouse/inbound-plans?status=scheduled",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112-P01",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-ledgers?q=QA261112-P01&source_id=5bf1413c-53e6-466a-805d-199a515a81aa"
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-CqM8oFBR.js"
+    ]
+  },
+  {
+    "id": "warehouse-inbound-orders-status-1-1440-b",
+    "field": {
+      "index": 1,
+      "label": "入库模式\n全部模式"
+    },
+    "selected": "待检入库",
+    "options": [
+      "全部模式",
+      "正式入库",
+      "待检入库"
+    ],
+    "url": "http://localhost:8080/warehouse/inbound-orders?mode=pending_inspection",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n入仓\n入库计划\n出库计划\n货物出库\n库存盘点\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n入仓和库存确认\n41\n入库单\n0\n草稿\n0\n待审批\n0\n已审批\n0\n可用库存\n59.00\n待检库存\n0.00\n入库单\n入库搜索\n单据状态\n全部状态\n入库模式\n待检入库\n供应商\n输入供应商编号或名称\n采购合同\n输入合同号或供应商\n查询\n生成/审批入库单\n入库单\t状态\t模式\t采购合同\t供应商\t入库日\t库位\t入口\n\n\n没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选",
+    "rows": [],
+    "requests": [
+      "http://localhost:8080/api/v1/system/i18n",
+      "http://localhost:8080/api/v1/auth/me",
+      "http://localhost:8080/api/v1/dashboard",
+      "http://localhost:8080/api/v1/purchase/contracts?approval_status=approved",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders?limit=50&offset=0",
+      "http://localhost:8080/api/v1/warehouse/inbound-plans",
+      "http://localhost:8080/api/v1/purchase/contracts?approval_status=approved",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?limit=1",
+      "http://localhost:8080/api/v1/warehouse/inbound-plans?status=planned",
+      "http://localhost:8080/api/v1/warehouse/inbound-plans?status=scheduled",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112-P01",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-ledgers?q=QA261112-P01&source_id=5bf1413c-53e6-466a-805d-199a515a81aa",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders?inbound_mode=formal&limit=50&offset=0",
+      "http://localhost:8080/api/v1/warehouse/inbound-plans",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?limit=1",
+      "http://localhost:8080/api/v1/warehouse/inbound-plans?status=planned",
+      "http://localhost:8080/api/v1/warehouse/inbound-plans?status=scheduled",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112-P01",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-ledgers?q=QA261112-P01&source_id=5bf1413c-53e6-466a-805d-199a515a81aa",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders?inbound_mode=pending_inspection&limit=50&offset=0",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?limit=1",
+      "http://localhost:8080/api/v1/warehouse/inbound-plans?status=planned",
+      "http://localhost:8080/api/v1/warehouse/inbound-plans?status=scheduled",
+      "http://localhost:8080/api/v1/warehouse/inbound-plans",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-ledgers"
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-CqM8oFBR.js"
+    ]
+  },
+  {
+    "id": "warehouse-inbound-orders-status-1-1440-reset",
+    "field": {
+      "index": 1,
+      "label": "入库模式\n全部模式"
+    },
+    "selected": "全部模式",
+    "options": [
+      "全部模式",
+      "正式入库",
+      "待检入库"
+    ],
+    "url": "http://localhost:8080/warehouse/inbound-orders",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n入仓\n入库计划\n出库计划\n货物出库\n库存盘点\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n入仓和库存确认\n41\n入库单\n1\n草稿\n0\n待审批\n0\n已审批\n1\n可用库存\n59.00\n待检库存\n0.00\n入库单\n入库搜索\n单据状态\n全部状态\n入库模式\n全部模式\n供应商\n输入供应商编号或名称\n采购合同\n输入合同号或供应商\n查询\n生成/审批入库单\n入库单\t状态\t模式\t采购合同\t供应商\t入库日\t库位\t入口\nXP-IN-MVU9CU\t已审批\t正式入库\tPC-HR36RU\tQA261112 测试供应商\t2026-11-12\tQA261112 测试仓库 / QA261112-A01\t\n查看详情\n共 1 条\n1\n50 条/页",
+    "rows": [
+      "XP-IN-MVU9CU\t已审批\t正式入库\tPC-HR36RU\tQA261112 测试供应商\t2026-11-12\tQA261112 测试仓库 / QA261112-A01\t\n查看详情"
+    ],
+    "requests": [
+      "http://localhost:8080/api/v1/system/i18n",
+      "http://localhost:8080/api/v1/auth/me",
+      "http://localhost:8080/api/v1/dashboard",
+      "http://localhost:8080/api/v1/purchase/contracts?approval_status=approved",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders?limit=50&offset=0",
+      "http://localhost:8080/api/v1/warehouse/inbound-plans",
+      "http://localhost:8080/api/v1/purchase/contracts?approval_status=approved",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?limit=1",
+      "http://localhost:8080/api/v1/warehouse/inbound-plans?status=planned",
+      "http://localhost:8080/api/v1/warehouse/inbound-plans?status=scheduled",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112-P01",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-ledgers?q=QA261112-P01&source_id=5bf1413c-53e6-466a-805d-199a515a81aa",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders?inbound_mode=formal&limit=50&offset=0",
+      "http://localhost:8080/api/v1/warehouse/inbound-plans",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?limit=1",
+      "http://localhost:8080/api/v1/warehouse/inbound-plans?status=planned",
+      "http://localhost:8080/api/v1/warehouse/inbound-plans?status=scheduled",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112-P01",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-ledgers?q=QA261112-P01&source_id=5bf1413c-53e6-466a-805d-199a515a81aa",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders?inbound_mode=pending_inspection&limit=50&offset=0",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?limit=1",
+      "http://localhost:8080/api/v1/warehouse/inbound-plans?status=planned",
+      "http://localhost:8080/api/v1/warehouse/inbound-plans?status=scheduled",
+      "http://localhost:8080/api/v1/warehouse/inbound-plans",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-ledgers",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders?limit=50&offset=0",
+      "http://localhost:8080/api/v1/warehouse/inbound-plans?status=scheduled",
+      "http://localhost:8080/api/v1/warehouse/inbound-plans",
+      "http://localhost:8080/api/v1/warehouse/inbound-plans?status=planned",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?limit=1",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112-P01",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-ledgers?q=QA261112-P01&source_id=5bf1413c-53e6-466a-805d-199a515a81aa"
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-CqM8oFBR.js"
+    ]
+  },
+  {
+    "id": "warehouse-inbound-plans-status-0-1440-a",
+    "field": {
+      "index": 0,
+      "label": "入库状态\n全部状态"
+    },
+    "selected": "已关闭",
+    "options": [
+      "全部状态",
+      "待安排",
+      "已排库位",
+      "已关闭",
+      "已取消"
+    ],
+    "url": "http://localhost:8080/warehouse/inbound-plans?status=closed",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n入仓\n入库计划\n出库计划\n货物出库\n库存盘点\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n入库计划\n41\n入库计划\n1\n待安排\n0\n已排库位\n0\n待入库数量\n0.00\n入库类型\n1\n待入库计划\n计划搜索\n入库状态\n已关闭\n入库类型\n全部类型\n供应商\n输入供应商编号或名称\n采购合同\n输入采购合同号\n查询\n生成/排库位\n计划号\t状态\t类型\t采购合同\t供应商\t计划入库日\t数量\t入口\nIP-PC-HR36RU\t已关闭\t采购入库\tPC-HR36RU\tQA261112 测试供应商\t2026-11-12\t100.00\t\n查看详情\n共 1 条\n1\n50 条/页",
+    "rows": [
+      "IP-PC-HR36RU\t已关闭\t采购入库\tPC-HR36RU\tQA261112 测试供应商\t2026-11-12\t100.00\t\n查看详情"
+    ],
+    "requests": [
+      "http://localhost:8080/api/v1/system/i18n",
+      "http://localhost:8080/api/v1/auth/me",
+      "http://localhost:8080/api/v1/dashboard",
+      "http://localhost:8080/api/v1/masterdata/suppliers?limit=20",
+      "http://localhost:8080/api/v1/purchase/contracts?approval_status=approved",
+      "http://localhost:8080/api/v1/warehouse/inbound-plans?limit=50&offset=0",
+      "http://localhost:8080/api/v1/warehouse/inbound-plans?status=closed&limit=50&offset=0"
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-CqM8oFBR.js"
+    ]
+  },
+  {
+    "id": "warehouse-inbound-plans-status-0-1440-b",
+    "field": {
+      "index": 0,
+      "label": "入库状态\n全部状态"
+    },
+    "selected": "已取消",
+    "options": [
+      "全部状态",
+      "待安排",
+      "已排库位",
+      "已关闭",
+      "已取消"
+    ],
+    "url": "http://localhost:8080/warehouse/inbound-plans?status=cancelled",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n入仓\n入库计划\n出库计划\n货物出库\n库存盘点\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n入库计划\n41\n入库计划\n0\n待安排\n0\n已排库位\n0\n待入库数量\n0.00\n入库类型\n0\n待入库计划\n计划搜索\n入库状态\n已取消\n入库类型\n全部类型\n供应商\n输入供应商编号或名称\n采购合同\n输入采购合同号\n查询\n生成/排库位\n计划号\t状态\t类型\t采购合同\t供应商\t计划入库日\t数量\t入口\n\n\n没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选",
+    "rows": [],
+    "requests": [
+      "http://localhost:8080/api/v1/system/i18n",
+      "http://localhost:8080/api/v1/auth/me",
+      "http://localhost:8080/api/v1/dashboard",
+      "http://localhost:8080/api/v1/masterdata/suppliers?limit=20",
+      "http://localhost:8080/api/v1/purchase/contracts?approval_status=approved",
+      "http://localhost:8080/api/v1/warehouse/inbound-plans?limit=50&offset=0",
+      "http://localhost:8080/api/v1/warehouse/inbound-plans?status=closed&limit=50&offset=0",
+      "http://localhost:8080/api/v1/warehouse/inbound-plans?status=cancelled&limit=50&offset=0"
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-CqM8oFBR.js"
+    ]
+  },
+  {
+    "id": "warehouse-inbound-plans-status-0-1440-reset",
+    "field": {
+      "index": 0,
+      "label": "入库状态\n全部状态"
+    },
+    "selected": "全部状态",
+    "options": [
+      "全部状态",
+      "待安排",
+      "已排库位",
+      "已关闭",
+      "已取消"
+    ],
+    "url": "http://localhost:8080/warehouse/inbound-plans",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n入仓\n入库计划\n出库计划\n货物出库\n库存盘点\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n入库计划\n41\n入库计划\n1\n待安排\n0\n已排库位\n0\n待入库数量\n0.00\n入库类型\n1\n待入库计划\n计划搜索\n入库状态\n全部状态\n入库类型\n全部类型\n供应商\n输入供应商编号或名称\n采购合同\n输入采购合同号\n查询\n生成/排库位\n计划号\t状态\t类型\t采购合同\t供应商\t计划入库日\t数量\t入口\nIP-PC-HR36RU\t已关闭\t采购入库\tPC-HR36RU\tQA261112 测试供应商\t2026-11-12\t100.00\t\n查看详情\n共 1 条\n1\n50 条/页\nplanned\n全部状态\n待安排\n已排库位\n已关闭\n已取消",
+    "rows": [
+      "IP-PC-HR36RU\t已关闭\t采购入库\tPC-HR36RU\tQA261112 测试供应商\t2026-11-12\t100.00\t\n查看详情"
+    ],
+    "requests": [
+      "http://localhost:8080/api/v1/system/i18n",
+      "http://localhost:8080/api/v1/auth/me",
+      "http://localhost:8080/api/v1/dashboard",
+      "http://localhost:8080/api/v1/masterdata/suppliers?limit=20",
+      "http://localhost:8080/api/v1/purchase/contracts?approval_status=approved",
+      "http://localhost:8080/api/v1/warehouse/inbound-plans?limit=50&offset=0",
+      "http://localhost:8080/api/v1/warehouse/inbound-plans?status=closed&limit=50&offset=0",
+      "http://localhost:8080/api/v1/warehouse/inbound-plans?status=cancelled&limit=50&offset=0",
+      "http://localhost:8080/api/v1/warehouse/inbound-plans?limit=50&offset=0"
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-CqM8oFBR.js"
+    ]
+  },
+  {
+    "id": "warehouse-inbound-plans-status-1-1440-a",
+    "field": {
+      "index": 1,
+      "label": "入库类型\n全部类型"
+    },
+    "selected": "采购入库",
+    "options": [
+      "全部类型",
+      "配料入库",
+      "采购入库",
+      "加工入库",
+      "生产入库",
+      "包装入库",
+      "灭菌入库"
+    ],
+    "url": "http://localhost:8080/warehouse/inbound-plans?type=purchase_inbound",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n入仓\n入库计划\n出库计划\n货物出库\n库存盘点\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n入库计划\n41\n入库计划\n1\n待安排\n0\n已排库位\n0\n待入库数量\n0.00\n入库类型\n1\n待入库计划\n计划搜索\n入库状态\n全部状态\n入库类型\n采购入库\n供应商\n输入供应商编号或名称\n采购合同\n输入采购合同号\n查询\n生成/排库位\n计划号\t状态\t类型\t采购合同\t供应商\t计划入库日\t数量\t入口\nIP-PC-HR36RU\t已关闭\t采购入库\tPC-HR36RU\tQA261112 测试供应商\t2026-11-12\t100.00\t\n查看详情\n共 1 条\n1\n50 条/页",
+    "rows": [
+      "IP-PC-HR36RU\t已关闭\t采购入库\tPC-HR36RU\tQA261112 测试供应商\t2026-11-12\t100.00\t\n查看详情"
+    ],
+    "requests": [
+      "http://localhost:8080/api/v1/system/i18n",
+      "http://localhost:8080/api/v1/auth/me",
+      "http://localhost:8080/api/v1/dashboard",
+      "http://localhost:8080/api/v1/masterdata/suppliers?limit=20",
+      "http://localhost:8080/api/v1/purchase/contracts?approval_status=approved",
+      "http://localhost:8080/api/v1/warehouse/inbound-plans?limit=50&offset=0",
+      "http://localhost:8080/api/v1/warehouse/inbound-plans?inbound_type=purchase_inbound&limit=50&offset=0"
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-CqM8oFBR.js"
+    ]
+  },
+  {
+    "id": "warehouse-inbound-plans-status-1-1440-b",
+    "field": {
+      "index": 1,
+      "label": "入库类型\n全部类型"
+    },
+    "selected": "灭菌入库",
+    "options": [
+      "全部类型",
+      "配料入库",
+      "采购入库",
+      "加工入库",
+      "生产入库",
+      "包装入库",
+      "灭菌入库"
+    ],
+    "url": "http://localhost:8080/warehouse/inbound-plans?type=sterilization_inbound",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n入仓\n入库计划\n出库计划\n货物出库\n库存盘点\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n入库计划\n41\n入库计划\n0\n待安排\n0\n已排库位\n0\n待入库数量\n0.00\n入库类型\n0\n待入库计划\n计划搜索\n入库状态\n全部状态\n入库类型\n灭菌入库\n供应商\n输入供应商编号或名称\n采购合同\n输入采购合同号\n查询\n生成/排库位\n计划号\t状态\t类型\t采购合同\t供应商\t计划入库日\t数量\t入口\n\n\n没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选",
+    "rows": [],
+    "requests": [
+      "http://localhost:8080/api/v1/system/i18n",
+      "http://localhost:8080/api/v1/auth/me",
+      "http://localhost:8080/api/v1/dashboard",
+      "http://localhost:8080/api/v1/masterdata/suppliers?limit=20",
+      "http://localhost:8080/api/v1/purchase/contracts?approval_status=approved",
+      "http://localhost:8080/api/v1/warehouse/inbound-plans?limit=50&offset=0",
+      "http://localhost:8080/api/v1/warehouse/inbound-plans?inbound_type=purchase_inbound&limit=50&offset=0",
+      "http://localhost:8080/api/v1/warehouse/inbound-plans?inbound_type=sterilization_inbound&limit=50&offset=0"
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-CqM8oFBR.js"
+    ]
+  },
+  {
+    "id": "warehouse-inbound-plans-status-1-1440-reset",
+    "field": {
+      "index": 1,
+      "label": "入库类型\n全部类型"
+    },
+    "selected": "全部类型",
+    "options": [
+      "全部类型",
+      "配料入库",
+      "采购入库",
+      "加工入库",
+      "生产入库",
+      "包装入库",
+      "灭菌入库"
+    ],
+    "url": "http://localhost:8080/warehouse/inbound-plans",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n入仓\n入库计划\n出库计划\n货物出库\n库存盘点\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n入库计划\n41\n入库计划\n1\n待安排\n0\n已排库位\n0\n待入库数量\n0.00\n入库类型\n1\n待入库计划\n计划搜索\n入库状态\n全部状态\n入库类型\n全部类型\n供应商\n输入供应商编号或名称\n采购合同\n输入采购合同号\n查询\n生成/排库位\n计划号\t状态\t类型\t采购合同\t供应商\t计划入库日\t数量\t入口\nIP-PC-HR36RU\t已关闭\t采购入库\tPC-HR36RU\tQA261112 测试供应商\t2026-11-12\t100.00\t\n查看详情\n共 1 条\n1\n50 条/页",
+    "rows": [
+      "IP-PC-HR36RU\t已关闭\t采购入库\tPC-HR36RU\tQA261112 测试供应商\t2026-11-12\t100.00\t\n查看详情"
+    ],
+    "requests": [
+      "http://localhost:8080/api/v1/system/i18n",
+      "http://localhost:8080/api/v1/auth/me",
+      "http://localhost:8080/api/v1/dashboard",
+      "http://localhost:8080/api/v1/masterdata/suppliers?limit=20",
+      "http://localhost:8080/api/v1/purchase/contracts?approval_status=approved",
+      "http://localhost:8080/api/v1/warehouse/inbound-plans?limit=50&offset=0",
+      "http://localhost:8080/api/v1/warehouse/inbound-plans?inbound_type=purchase_inbound&limit=50&offset=0",
+      "http://localhost:8080/api/v1/warehouse/inbound-plans?inbound_type=sterilization_inbound&limit=50&offset=0",
+      "http://localhost:8080/api/v1/warehouse/inbound-plans?limit=50&offset=0"
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-CqM8oFBR.js"
+    ]
+  },
+  {
+    "id": "warehouse-outbound-plans-status-0-1440-a",
+    "field": {
+      "index": 0,
+      "label": "出库状态\n全部状态"
+    },
+    "selected": "已关闭",
+    "options": [
+      "全部状态",
+      "待安排",
+      "已排库位",
+      "已关闭",
+      "已取消"
+    ],
+    "url": "http://localhost:8080/warehouse/outbound-plans?status=closed",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n入仓\n入库计划\n出库计划\n货物出库\n库存盘点\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n出库计划\n41\n出库计划\n1\n待安排\n0\n已排库位\n0\n待出库数量\n0.00\n发货来源\n1\n出库计划\n计划搜索\n出库状态\n已关闭\n出库类型\n全部类型\n来源类型\n全部来源\n客户\n输入客户编号或名称\n来源单\n按来源单号搜索\n查询\n生成/排库位\n计划号\t状态\t类型\t来源单\t客户\t计划出库日\t数量\t入口\nOP-SP-DAEPEG\t已关闭\t成品出库\tSP-DAEPEG\tQA261112 测试客户\t2026-11-12\t20.00\t\n查看详情\n共 1 条\n1\n50 条/页",
+    "rows": [
+      "OP-SP-DAEPEG\t已关闭\t成品出库\tSP-DAEPEG\tQA261112 测试客户\t2026-11-12\t20.00\t\n查看详情"
+    ],
+    "requests": [
+      "http://localhost:8080/api/v1/system/i18n",
+      "http://localhost:8080/api/v1/auth/me",
+      "http://localhost:8080/api/v1/dashboard",
+      "http://localhost:8080/api/v1/masterdata/customers?limit=20",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans?limit=20",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans?limit=50&offset=0",
+      "http://localhost:8080/api/v1/sales/shipments?approval_status=approved",
+      "http://localhost:8080/api/v1/sales/shipments",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans?status=closed&limit=50&offset=0",
+      "http://localhost:8080/api/v1/sales/shipments?approval_status=approved",
+      "http://localhost:8080/api/v1/sales/shipments"
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-CqM8oFBR.js"
+    ]
+  },
+  {
+    "id": "warehouse-outbound-plans-status-0-1440-b",
+    "field": {
+      "index": 0,
+      "label": "出库状态\n全部状态"
+    },
+    "selected": "已取消",
+    "options": [
+      "全部状态",
+      "待安排",
+      "已排库位",
+      "已关闭",
+      "已取消"
+    ],
+    "url": "http://localhost:8080/warehouse/outbound-plans?status=cancelled",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n入仓\n入库计划\n出库计划\n货物出库\n库存盘点\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n出库计划\n41\n出库计划\n0\n待安排\n0\n已排库位\n0\n待出库数量\n0.00\n发货来源\n0\n出库计划\n计划搜索\n出库状态\n已取消\n出库类型\n全部类型\n来源类型\n全部来源\n客户\n输入客户编号或名称\n来源单\n按来源单号搜索\n查询\n生成/排库位\n计划号\t状态\t类型\t来源单\t客户\t计划出库日\t数量\t入口\n\n\n没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选",
+    "rows": [],
+    "requests": [
+      "http://localhost:8080/api/v1/system/i18n",
+      "http://localhost:8080/api/v1/auth/me",
+      "http://localhost:8080/api/v1/dashboard",
+      "http://localhost:8080/api/v1/masterdata/customers?limit=20",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans?limit=20",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans?limit=50&offset=0",
+      "http://localhost:8080/api/v1/sales/shipments?approval_status=approved",
+      "http://localhost:8080/api/v1/sales/shipments",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans?status=closed&limit=50&offset=0",
+      "http://localhost:8080/api/v1/sales/shipments?approval_status=approved",
+      "http://localhost:8080/api/v1/sales/shipments",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans?status=cancelled&limit=50&offset=0",
+      "http://localhost:8080/api/v1/sales/shipments?approval_status=approved",
+      "http://localhost:8080/api/v1/sales/shipments"
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-CqM8oFBR.js"
+    ]
+  },
+  {
+    "id": "warehouse-outbound-plans-status-0-1440-reset",
+    "field": {
+      "index": 0,
+      "label": "出库状态\n全部状态"
+    },
+    "selected": "全部状态",
+    "options": [
+      "全部状态",
+      "待安排",
+      "已排库位",
+      "已关闭",
+      "已取消"
+    ],
+    "url": "http://localhost:8080/warehouse/outbound-plans",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n入仓\n入库计划\n出库计划\n货物出库\n库存盘点\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n出库计划\n41\n出库计划\n1\n待安排\n0\n已排库位\n0\n待出库数量\n0.00\n发货来源\n1\n出库计划\n计划搜索\n出库状态\n全部状态\n出库类型\n全部类型\n来源类型\n全部来源\n客户\n输入客户编号或名称\n来源单\n按来源单号搜索\n查询\n生成/排库位\n计划号\t状态\t类型\t来源单\t客户\t计划出库日\t数量\t入口\nOP-SP-DAEPEG\t已关闭\t成品出库\tSP-DAEPEG\tQA261112 测试客户\t2026-11-12\t20.00\t\n查看详情\n共 1 条\n1\n50 条/页",
+    "rows": [
+      "OP-SP-DAEPEG\t已关闭\t成品出库\tSP-DAEPEG\tQA261112 测试客户\t2026-11-12\t20.00\t\n查看详情"
+    ],
+    "requests": [
+      "http://localhost:8080/api/v1/system/i18n",
+      "http://localhost:8080/api/v1/auth/me",
+      "http://localhost:8080/api/v1/dashboard",
+      "http://localhost:8080/api/v1/masterdata/customers?limit=20",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans?limit=20",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans?limit=50&offset=0",
+      "http://localhost:8080/api/v1/sales/shipments?approval_status=approved",
+      "http://localhost:8080/api/v1/sales/shipments",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans?status=closed&limit=50&offset=0",
+      "http://localhost:8080/api/v1/sales/shipments?approval_status=approved",
+      "http://localhost:8080/api/v1/sales/shipments",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans?status=cancelled&limit=50&offset=0",
+      "http://localhost:8080/api/v1/sales/shipments?approval_status=approved",
+      "http://localhost:8080/api/v1/sales/shipments",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans?limit=50&offset=0",
+      "http://localhost:8080/api/v1/sales/shipments?approval_status=approved",
+      "http://localhost:8080/api/v1/sales/shipments"
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-CqM8oFBR.js"
+    ]
+  },
+  {
+    "id": "warehouse-outbound-plans-status-1-1440-a",
+    "field": {
+      "index": 1,
+      "label": "出库类型\n全部类型"
+    },
+    "selected": "成品出库",
+    "options": [
+      "全部类型",
+      "配料出库",
+      "生产出库",
+      "成品出库",
+      "加工发料"
+    ],
+    "url": "http://localhost:8080/warehouse/outbound-plans?type=finished_goods_outbound",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n入仓\n入库计划\n出库计划\n货物出库\n库存盘点\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n出库计划\n41\n出库计划\n1\n待安排\n0\n已排库位\n0\n待出库数量\n0.00\n发货来源\n1\n出库计划\n计划搜索\n出库状态\n全部状态\n出库类型\n成品出库\n来源类型\n全部来源\n客户\n输入客户编号或名称\n来源单\n按来源单号搜索\n查询\n生成/排库位\n计划号\t状态\t类型\t来源单\t客户\t计划出库日\t数量\t入口\nOP-SP-DAEPEG\t已关闭\t成品出库\tSP-DAEPEG\tQA261112 测试客户\t2026-11-12\t20.00\t\n查看详情\n共 1 条\n1\n50 条/页",
+    "rows": [
+      "OP-SP-DAEPEG\t已关闭\t成品出库\tSP-DAEPEG\tQA261112 测试客户\t2026-11-12\t20.00\t\n查看详情"
+    ],
+    "requests": [
+      "http://localhost:8080/api/v1/system/i18n",
+      "http://localhost:8080/api/v1/auth/me",
+      "http://localhost:8080/api/v1/dashboard",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans?limit=20",
+      "http://localhost:8080/api/v1/masterdata/customers?limit=20",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans?limit=50&offset=0",
+      "http://localhost:8080/api/v1/sales/shipments",
+      "http://localhost:8080/api/v1/sales/shipments?approval_status=approved",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans?outbound_type=finished_goods_outbound&limit=50&offset=0",
+      "http://localhost:8080/api/v1/sales/shipments?approval_status=approved",
+      "http://localhost:8080/api/v1/sales/shipments"
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-CqM8oFBR.js"
+    ]
+  },
+  {
+    "id": "warehouse-outbound-plans-status-1-1440-b",
+    "field": {
+      "index": 1,
+      "label": "出库类型\n全部类型"
+    },
+    "selected": "加工发料",
+    "options": [
+      "全部类型",
+      "配料出库",
+      "生产出库",
+      "成品出库",
+      "加工发料"
+    ],
+    "url": "http://localhost:8080/warehouse/outbound-plans?type=processing_outbound",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n入仓\n入库计划\n出库计划\n货物出库\n库存盘点\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n出库计划\n41\n出库计划\n0\n待安排\n0\n已排库位\n0\n待出库数量\n0.00\n发货来源\n0\n出库计划\n计划搜索\n出库状态\n全部状态\n出库类型\n加工发料\n来源类型\n全部来源\n客户\n输入客户编号或名称\n来源单\n按来源单号搜索\n查询\n生成/排库位\n计划号\t状态\t类型\t来源单\t客户\t计划出库日\t数量\t入口\n\n\n没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选",
+    "rows": [],
+    "requests": [
+      "http://localhost:8080/api/v1/system/i18n",
+      "http://localhost:8080/api/v1/auth/me",
+      "http://localhost:8080/api/v1/dashboard",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans?limit=20",
+      "http://localhost:8080/api/v1/masterdata/customers?limit=20",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans?limit=50&offset=0",
+      "http://localhost:8080/api/v1/sales/shipments",
+      "http://localhost:8080/api/v1/sales/shipments?approval_status=approved",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans?outbound_type=finished_goods_outbound&limit=50&offset=0",
+      "http://localhost:8080/api/v1/sales/shipments?approval_status=approved",
+      "http://localhost:8080/api/v1/sales/shipments",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans?outbound_type=processing_outbound&limit=50&offset=0",
+      "http://localhost:8080/api/v1/sales/shipments?approval_status=approved",
+      "http://localhost:8080/api/v1/sales/shipments"
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-CqM8oFBR.js"
+    ]
+  },
+  {
+    "id": "warehouse-outbound-plans-status-1-1440-reset",
+    "field": {
+      "index": 1,
+      "label": "出库类型\n全部类型"
+    },
+    "selected": "全部类型",
+    "options": [
+      "全部类型",
+      "配料出库",
+      "生产出库",
+      "成品出库",
+      "加工发料"
+    ],
+    "url": "http://localhost:8080/warehouse/outbound-plans",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n入仓\n入库计划\n出库计划\n货物出库\n库存盘点\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n出库计划\n41\n出库计划\n1\n待安排\n0\n已排库位\n0\n待出库数量\n0.00\n发货来源\n1\n出库计划\n计划搜索\n出库状态\n全部状态\n出库类型\n全部类型\n来源类型\n全部来源\n客户\n输入客户编号或名称\n来源单\n按来源单号搜索\n查询\n生成/排库位\n计划号\t状态\t类型\t来源单\t客户\t计划出库日\t数量\t入口\nOP-SP-DAEPEG\t已关闭\t成品出库\tSP-DAEPEG\tQA261112 测试客户\t2026-11-12\t20.00\t\n查看详情\n共 1 条\n1\n50 条/页",
+    "rows": [
+      "OP-SP-DAEPEG\t已关闭\t成品出库\tSP-DAEPEG\tQA261112 测试客户\t2026-11-12\t20.00\t\n查看详情"
+    ],
+    "requests": [
+      "http://localhost:8080/api/v1/system/i18n",
+      "http://localhost:8080/api/v1/auth/me",
+      "http://localhost:8080/api/v1/dashboard",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans?limit=20",
+      "http://localhost:8080/api/v1/masterdata/customers?limit=20",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans?limit=50&offset=0",
+      "http://localhost:8080/api/v1/sales/shipments",
+      "http://localhost:8080/api/v1/sales/shipments?approval_status=approved",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans?outbound_type=finished_goods_outbound&limit=50&offset=0",
+      "http://localhost:8080/api/v1/sales/shipments?approval_status=approved",
+      "http://localhost:8080/api/v1/sales/shipments",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans?outbound_type=processing_outbound&limit=50&offset=0",
+      "http://localhost:8080/api/v1/sales/shipments?approval_status=approved",
+      "http://localhost:8080/api/v1/sales/shipments",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans?limit=50&offset=0",
+      "http://localhost:8080/api/v1/sales/shipments?approval_status=approved",
+      "http://localhost:8080/api/v1/sales/shipments"
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-CqM8oFBR.js"
+    ]
+  },
+  {
+    "id": "warehouse-outbound-plans-status-2-1440-a",
+    "field": {
+      "index": 2,
+      "label": "来源类型\n全部来源"
+    },
+    "selected": "发货计划",
+    "options": [
+      "全部来源",
+      "发货计划",
+      "生产领料",
+      "加工发料"
+    ],
+    "url": "http://localhost:8080/warehouse/outbound-plans?source=shipment_plan",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n入仓\n入库计划\n出库计划\n货物出库\n库存盘点\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n出库计划\n41\n出库计划\n1\n待安排\n0\n已排库位\n0\n待出库数量\n0.00\n发货来源\n1\n出库计划\n计划搜索\n出库状态\n全部状态\n出库类型\n全部类型\n来源类型\n发货计划\n客户\n输入客户编号或名称\n来源单\n按来源单号搜索\n查询\n生成/排库位\n计划号\t状态\t类型\t来源单\t客户\t计划出库日\t数量\t入口\nOP-SP-DAEPEG\t已关闭\t成品出库\tSP-DAEPEG\tQA261112 测试客户\t2026-11-12\t20.00\t\n查看详情\n共 1 条\n1\n50 条/页",
+    "rows": [
+      "OP-SP-DAEPEG\t已关闭\t成品出库\tSP-DAEPEG\tQA261112 测试客户\t2026-11-12\t20.00\t\n查看详情"
+    ],
+    "requests": [
+      "http://localhost:8080/api/v1/system/i18n",
+      "http://localhost:8080/api/v1/auth/me",
+      "http://localhost:8080/api/v1/dashboard",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans?limit=20",
+      "http://localhost:8080/api/v1/masterdata/customers?limit=20",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans?limit=50&offset=0",
+      "http://localhost:8080/api/v1/sales/shipments?approval_status=approved",
+      "http://localhost:8080/api/v1/sales/shipments",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans?source_type=shipment_plan&limit=50&offset=0",
+      "http://localhost:8080/api/v1/sales/shipments?approval_status=approved",
+      "http://localhost:8080/api/v1/sales/shipments"
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-CqM8oFBR.js"
+    ]
+  },
+  {
+    "id": "warehouse-outbound-plans-status-2-1440-b",
+    "field": {
+      "index": 2,
+      "label": "来源类型\n全部来源"
+    },
+    "selected": "加工发料",
+    "options": [
+      "全部来源",
+      "发货计划",
+      "生产领料",
+      "加工发料"
+    ],
+    "url": "http://localhost:8080/warehouse/outbound-plans?source=processing_issue",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n入仓\n入库计划\n出库计划\n货物出库\n库存盘点\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n出库计划\n41\n出库计划\n0\n待安排\n0\n已排库位\n0\n待出库数量\n0.00\n发货来源\n0\n出库计划\n计划搜索\n出库状态\n全部状态\n出库类型\n全部类型\n来源类型\n加工发料\n客户\n输入客户编号或名称\n来源单\n按来源单号搜索\n查询\n生成/排库位\n计划号\t状态\t类型\t来源单\t客户\t计划出库日\t数量\t入口\n\n\n没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选",
+    "rows": [],
+    "requests": [
+      "http://localhost:8080/api/v1/system/i18n",
+      "http://localhost:8080/api/v1/auth/me",
+      "http://localhost:8080/api/v1/dashboard",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans?limit=20",
+      "http://localhost:8080/api/v1/masterdata/customers?limit=20",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans?limit=50&offset=0",
+      "http://localhost:8080/api/v1/sales/shipments?approval_status=approved",
+      "http://localhost:8080/api/v1/sales/shipments",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans?source_type=shipment_plan&limit=50&offset=0",
+      "http://localhost:8080/api/v1/sales/shipments?approval_status=approved",
+      "http://localhost:8080/api/v1/sales/shipments",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans?source_type=processing_issue&limit=50&offset=0",
+      "http://localhost:8080/api/v1/sales/shipments?approval_status=approved",
+      "http://localhost:8080/api/v1/sales/shipments"
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-CqM8oFBR.js"
+    ]
+  },
+  {
+    "id": "warehouse-outbound-plans-status-2-1440-reset",
+    "field": {
+      "index": 2,
+      "label": "来源类型\n全部来源"
+    },
+    "selected": "全部来源",
+    "options": [
+      "全部来源",
+      "发货计划",
+      "生产领料",
+      "加工发料"
+    ],
+    "url": "http://localhost:8080/warehouse/outbound-plans",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n入仓\n入库计划\n出库计划\n货物出库\n库存盘点\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n出库计划\n41\n出库计划\n1\n待安排\n0\n已排库位\n0\n待出库数量\n0.00\n发货来源\n1\n出库计划\n计划搜索\n出库状态\n全部状态\n出库类型\n全部类型\n来源类型\n全部来源\n客户\n输入客户编号或名称\n来源单\n按来源单号搜索\n查询\n生成/排库位\n计划号\t状态\t类型\t来源单\t客户\t计划出库日\t数量\t入口\nOP-SP-DAEPEG\t已关闭\t成品出库\tSP-DAEPEG\tQA261112 测试客户\t2026-11-12\t20.00\t\n查看详情\n共 1 条\n1\n50 条/页",
+    "rows": [
+      "OP-SP-DAEPEG\t已关闭\t成品出库\tSP-DAEPEG\tQA261112 测试客户\t2026-11-12\t20.00\t\n查看详情"
+    ],
+    "requests": [
+      "http://localhost:8080/api/v1/system/i18n",
+      "http://localhost:8080/api/v1/auth/me",
+      "http://localhost:8080/api/v1/dashboard",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans?limit=20",
+      "http://localhost:8080/api/v1/masterdata/customers?limit=20",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans?limit=50&offset=0",
+      "http://localhost:8080/api/v1/sales/shipments?approval_status=approved",
+      "http://localhost:8080/api/v1/sales/shipments",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans?source_type=shipment_plan&limit=50&offset=0",
+      "http://localhost:8080/api/v1/sales/shipments?approval_status=approved",
+      "http://localhost:8080/api/v1/sales/shipments",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans?source_type=processing_issue&limit=50&offset=0",
+      "http://localhost:8080/api/v1/sales/shipments?approval_status=approved",
+      "http://localhost:8080/api/v1/sales/shipments",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans?limit=50&offset=0",
+      "http://localhost:8080/api/v1/sales/shipments?approval_status=approved",
+      "http://localhost:8080/api/v1/sales/shipments"
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-CqM8oFBR.js"
+    ]
+  },
+  {
+    "id": "warehouse-outbound-orders-status-0-1440-a",
+    "field": {
+      "index": 0,
+      "label": "单据状态\n全部状态"
+    },
+    "selected": "已出库",
+    "options": [
+      "全部状态",
+      "草稿",
+      "待审批",
+      "已出库",
+      "已作废"
+    ],
+    "url": "http://localhost:8080/warehouse/outbound-orders?status=approved",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n入仓\n入库计划\n出库计划\n货物出库\n库存盘点\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n货物出库\n41\n出库单\n1\n草稿\n0\n待审批\n0\n已出库\n1\n出库数量\n20.00\n可用库存\n59.00\n出库单\n出库搜索\n单据状态\n已出库\n出库模式\n全部模式\n出库类型\n全部类型\n客户\n输入客户编号或名称\n来源单\n按来源单号搜索\n查询\n生成/审批出库单\n出库单\t状态\t模式\t出库类型\t来源单\t客户\t出库日\t数量\t入口\nXP-OUT-33A95C\t已出库\t正式出库\t成品出库\tSP-DAEPEG\tQA261112 测试客户\t2026-11-12\t20.00\t\n查看详情\n共 1 条\n1\n50 条/页",
+    "rows": [
+      "XP-OUT-33A95C\t已出库\t正式出库\t成品出库\tSP-DAEPEG\tQA261112 测试客户\t2026-11-12\t20.00\t\n查看详情"
+    ],
+    "requests": [
+      "http://localhost:8080/api/v1/system/i18n",
+      "http://localhost:8080/api/v1/auth/me",
+      "http://localhost:8080/api/v1/dashboard",
+      "http://localhost:8080/api/v1/masterdata/customers?limit=20",
+      "http://localhost:8080/api/v1/warehouse/outbound-orders?limit=50&offset=0",
+      "http://localhost:8080/api/v1/warehouse/outbound-orders?limit=20",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans?status=scheduled",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans?status=planned",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112-P01&limit=50",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-ledgers?q=QA261112-P01&source_id=d720a3af-84c3-40ee-b51c-e896fb43e75c",
+      "http://localhost:8080/api/v1/warehouse/outbound-orders?status=approved&limit=50&offset=0",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans?status=planned",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans?status=scheduled",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112-P01&limit=50",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-ledgers?q=QA261112-P01&source_id=d720a3af-84c3-40ee-b51c-e896fb43e75c"
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-CqM8oFBR.js"
+    ]
+  },
+  {
+    "id": "warehouse-outbound-orders-status-0-1440-b",
+    "field": {
+      "index": 0,
+      "label": "单据状态\n全部状态"
+    },
+    "selected": "已作废",
+    "options": [
+      "全部状态",
+      "草稿",
+      "待审批",
+      "已出库",
+      "已作废"
+    ],
+    "url": "http://localhost:8080/warehouse/outbound-orders?status=cancelled",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n入仓\n入库计划\n出库计划\n货物出库\n库存盘点\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n货物出库\n41\n出库单\n0\n草稿\n0\n待审批\n0\n已出库\n0\n出库数量\n0.00\n可用库存\n59.00\n出库单\n出库搜索\n单据状态\n已作废\n出库模式\n全部模式\n出库类型\n全部类型\n客户\n输入客户编号或名称\n来源单\n按来源单号搜索\n查询\n生成/审批出库单\n出库单\t状态\t模式\t出库类型\t来源单\t客户\t出库日\t数量\t入口\n\n\n没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选",
+    "rows": [],
+    "requests": [
+      "http://localhost:8080/api/v1/system/i18n",
+      "http://localhost:8080/api/v1/auth/me",
+      "http://localhost:8080/api/v1/dashboard",
+      "http://localhost:8080/api/v1/masterdata/customers?limit=20",
+      "http://localhost:8080/api/v1/warehouse/outbound-orders?limit=50&offset=0",
+      "http://localhost:8080/api/v1/warehouse/outbound-orders?limit=20",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans?status=scheduled",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans?status=planned",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112-P01&limit=50",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-ledgers?q=QA261112-P01&source_id=d720a3af-84c3-40ee-b51c-e896fb43e75c",
+      "http://localhost:8080/api/v1/warehouse/outbound-orders?status=approved&limit=50&offset=0",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans?status=planned",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans?status=scheduled",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112-P01&limit=50",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-ledgers?q=QA261112-P01&source_id=d720a3af-84c3-40ee-b51c-e896fb43e75c",
+      "http://localhost:8080/api/v1/warehouse/outbound-orders?status=cancelled&limit=50&offset=0",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans?status=scheduled",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans?status=planned",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?limit=50",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-ledgers"
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-CqM8oFBR.js"
+    ]
+  },
+  {
+    "id": "warehouse-outbound-orders-status-0-1440-reset",
+    "field": {
+      "index": 0,
+      "label": "单据状态\n全部状态"
+    },
+    "selected": "全部状态",
+    "options": [
+      "全部状态",
+      "草稿",
+      "待审批",
+      "已出库",
+      "已作废"
+    ],
+    "url": "http://localhost:8080/warehouse/outbound-orders",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n入仓\n入库计划\n出库计划\n货物出库\n库存盘点\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n货物出库\n41\n出库单\n1\n草稿\n0\n待审批\n0\n已出库\n1\n出库数量\n20.00\n可用库存\n59.00\n出库单\n出库搜索\n单据状态\n全部状态\n出库模式\n全部模式\n出库类型\n全部类型\n客户\n输入客户编号或名称\n来源单\n按来源单号搜索\n查询\n生成/审批出库单\n出库单\t状态\t模式\t出库类型\t来源单\t客户\t出库日\t数量\t入口\nXP-OUT-33A95C\t已出库\t正式出库\t成品出库\tSP-DAEPEG\tQA261112 测试客户\t2026-11-12\t20.00\t\n查看详情\n共 1 条\n1\n50 条/页",
+    "rows": [
+      "XP-OUT-33A95C\t已出库\t正式出库\t成品出库\tSP-DAEPEG\tQA261112 测试客户\t2026-11-12\t20.00\t\n查看详情"
+    ],
+    "requests": [
+      "http://localhost:8080/api/v1/system/i18n",
+      "http://localhost:8080/api/v1/auth/me",
+      "http://localhost:8080/api/v1/dashboard",
+      "http://localhost:8080/api/v1/masterdata/customers?limit=20",
+      "http://localhost:8080/api/v1/warehouse/outbound-orders?limit=50&offset=0",
+      "http://localhost:8080/api/v1/warehouse/outbound-orders?limit=20",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans?status=scheduled",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans?status=planned",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112-P01&limit=50",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-ledgers?q=QA261112-P01&source_id=d720a3af-84c3-40ee-b51c-e896fb43e75c",
+      "http://localhost:8080/api/v1/warehouse/outbound-orders?status=approved&limit=50&offset=0",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans?status=planned",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans?status=scheduled",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112-P01&limit=50",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-ledgers?q=QA261112-P01&source_id=d720a3af-84c3-40ee-b51c-e896fb43e75c",
+      "http://localhost:8080/api/v1/warehouse/outbound-orders?status=cancelled&limit=50&offset=0",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans?status=scheduled",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans?status=planned",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?limit=50",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-ledgers",
+      "http://localhost:8080/api/v1/warehouse/outbound-orders?limit=50&offset=0",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans?status=scheduled",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans?status=planned",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112-P01&limit=50",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-ledgers?q=QA261112-P01&source_id=d720a3af-84c3-40ee-b51c-e896fb43e75c"
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-CqM8oFBR.js"
+    ]
+  },
+  {
+    "id": "warehouse-outbound-orders-status-1-1440-a",
+    "field": {
+      "index": 1,
+      "label": "出库模式\n全部模式"
+    },
+    "selected": "正式出库",
+    "options": [
+      "全部模式",
+      "正式出库",
+      "异常出库"
+    ],
+    "url": "http://localhost:8080/warehouse/outbound-orders?mode=formal",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n入仓\n入库计划\n出库计划\n货物出库\n库存盘点\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n货物出库\n41\n出库单\n1\n草稿\n0\n待审批\n0\n已出库\n1\n出库数量\n20.00\n可用库存\n59.00\n出库单\n出库搜索\n单据状态\n全部状态\n出库模式\n正式出库\n出库类型\n全部类型\n客户\n输入客户编号或名称\n来源单\n按来源单号搜索\n查询\n生成/审批出库单\n出库单\t状态\t模式\t出库类型\t来源单\t客户\t出库日\t数量\t入口\nXP-OUT-33A95C\t已出库\t正式出库\t成品出库\tSP-DAEPEG\tQA261112 测试客户\t2026-11-12\t20.00\t\n查看详情\n共 1 条\n1\n50 条/页",
+    "rows": [
+      "XP-OUT-33A95C\t已出库\t正式出库\t成品出库\tSP-DAEPEG\tQA261112 测试客户\t2026-11-12\t20.00\t\n查看详情"
+    ],
+    "requests": [
+      "http://localhost:8080/api/v1/system/i18n",
+      "http://localhost:8080/api/v1/auth/me",
+      "http://localhost:8080/api/v1/dashboard",
+      "http://localhost:8080/api/v1/masterdata/customers?limit=20",
+      "http://localhost:8080/api/v1/warehouse/outbound-orders?limit=20",
+      "http://localhost:8080/api/v1/warehouse/outbound-orders?limit=50&offset=0",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans?status=planned",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans?status=scheduled",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112-P01&limit=50",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-ledgers?q=QA261112-P01&source_id=d720a3af-84c3-40ee-b51c-e896fb43e75c",
+      "http://localhost:8080/api/v1/warehouse/outbound-orders?outbound_mode=formal&limit=50&offset=0",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans?status=planned",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans?status=scheduled",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-ledgers?q=QA261112-P01&source_id=d720a3af-84c3-40ee-b51c-e896fb43e75c",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112-P01&limit=50"
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-CqM8oFBR.js"
+    ]
+  },
+  {
+    "id": "warehouse-outbound-orders-status-1-1440-b",
+    "field": {
+      "index": 1,
+      "label": "出库模式\n全部模式"
+    },
+    "selected": "异常出库",
+    "options": [
+      "全部模式",
+      "正式出库",
+      "异常出库"
+    ],
+    "url": "http://localhost:8080/warehouse/outbound-orders?mode=exception",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n入仓\n入库计划\n出库计划\n货物出库\n库存盘点\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n货物出库\n41\n出库单\n0\n草稿\n0\n待审批\n0\n已出库\n0\n出库数量\n0.00\n可用库存\n59.00\n出库单\n出库搜索\n单据状态\n全部状态\n出库模式\n异常出库\n出库类型\n全部类型\n客户\n输入客户编号或名称\n来源单\n按来源单号搜索\n查询\n生成/审批出库单\n出库单\t状态\t模式\t出库类型\t来源单\t客户\t出库日\t数量\t入口\n\n\n没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选",
+    "rows": [],
+    "requests": [
+      "http://localhost:8080/api/v1/system/i18n",
+      "http://localhost:8080/api/v1/auth/me",
+      "http://localhost:8080/api/v1/dashboard",
+      "http://localhost:8080/api/v1/masterdata/customers?limit=20",
+      "http://localhost:8080/api/v1/warehouse/outbound-orders?limit=20",
+      "http://localhost:8080/api/v1/warehouse/outbound-orders?limit=50&offset=0",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans?status=planned",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans?status=scheduled",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112-P01&limit=50",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-ledgers?q=QA261112-P01&source_id=d720a3af-84c3-40ee-b51c-e896fb43e75c",
+      "http://localhost:8080/api/v1/warehouse/outbound-orders?outbound_mode=formal&limit=50&offset=0",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans?status=planned",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans?status=scheduled",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-ledgers?q=QA261112-P01&source_id=d720a3af-84c3-40ee-b51c-e896fb43e75c",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112-P01&limit=50",
+      "http://localhost:8080/api/v1/warehouse/outbound-orders?outbound_mode=exception&limit=50&offset=0",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans?status=scheduled",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans?status=planned",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-ledgers",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?limit=50"
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-CqM8oFBR.js"
+    ]
+  },
+  {
+    "id": "warehouse-outbound-orders-status-1-1440-reset",
+    "field": {
+      "index": 1,
+      "label": "出库模式\n全部模式"
+    },
+    "selected": "全部模式",
+    "options": [
+      "全部模式",
+      "正式出库",
+      "异常出库"
+    ],
+    "url": "http://localhost:8080/warehouse/outbound-orders",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n入仓\n入库计划\n出库计划\n货物出库\n库存盘点\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n货物出库\n41\n出库单\n1\n草稿\n0\n待审批\n0\n已出库\n1\n出库数量\n20.00\n可用库存\n59.00\n出库单\n出库搜索\n单据状态\n全部状态\n出库模式\n全部模式\n出库类型\n全部类型\n客户\n输入客户编号或名称\n来源单\n按来源单号搜索\n查询\n生成/审批出库单\n出库单\t状态\t模式\t出库类型\t来源单\t客户\t出库日\t数量\t入口\nXP-OUT-33A95C\t已出库\t正式出库\t成品出库\tSP-DAEPEG\tQA261112 测试客户\t2026-11-12\t20.00\t\n查看详情\n共 1 条\n1\n50 条/页",
+    "rows": [
+      "XP-OUT-33A95C\t已出库\t正式出库\t成品出库\tSP-DAEPEG\tQA261112 测试客户\t2026-11-12\t20.00\t\n查看详情"
+    ],
+    "requests": [
+      "http://localhost:8080/api/v1/system/i18n",
+      "http://localhost:8080/api/v1/auth/me",
+      "http://localhost:8080/api/v1/dashboard",
+      "http://localhost:8080/api/v1/masterdata/customers?limit=20",
+      "http://localhost:8080/api/v1/warehouse/outbound-orders?limit=20",
+      "http://localhost:8080/api/v1/warehouse/outbound-orders?limit=50&offset=0",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans?status=planned",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans?status=scheduled",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112-P01&limit=50",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-ledgers?q=QA261112-P01&source_id=d720a3af-84c3-40ee-b51c-e896fb43e75c",
+      "http://localhost:8080/api/v1/warehouse/outbound-orders?outbound_mode=formal&limit=50&offset=0",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans?status=planned",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans?status=scheduled",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-ledgers?q=QA261112-P01&source_id=d720a3af-84c3-40ee-b51c-e896fb43e75c",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112-P01&limit=50",
+      "http://localhost:8080/api/v1/warehouse/outbound-orders?outbound_mode=exception&limit=50&offset=0",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans?status=scheduled",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans?status=planned",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-ledgers",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?limit=50",
+      "http://localhost:8080/api/v1/warehouse/outbound-orders?limit=50&offset=0",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans?status=scheduled",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans?status=planned",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112-P01&limit=50",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-ledgers?q=QA261112-P01&source_id=d720a3af-84c3-40ee-b51c-e896fb43e75c"
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-CqM8oFBR.js"
+    ]
+  },
+  {
+    "id": "warehouse-outbound-orders-status-2-1440-a",
+    "field": {
+      "index": 2,
+      "label": "出库类型\n全部类型"
+    },
+    "selected": "成品出库",
+    "options": [
+      "全部类型",
+      "配料出库",
+      "生产出库",
+      "成品出库",
+      "加工发料"
+    ],
+    "url": "http://localhost:8080/warehouse/outbound-orders?type=finished_goods_outbound",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n入仓\n入库计划\n出库计划\n货物出库\n库存盘点\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n货物出库\n41\n出库单\n1\n草稿\n0\n待审批\n0\n已出库\n1\n出库数量\n20.00\n可用库存\n59.00\n出库单\n出库搜索\n单据状态\n全部状态\n出库模式\n全部模式\n出库类型\n成品出库\n客户\n输入客户编号或名称\n来源单\n按来源单号搜索\n查询\n生成/审批出库单\n出库单\t状态\t模式\t出库类型\t来源单\t客户\t出库日\t数量\t入口\nXP-OUT-33A95C\t已出库\t正式出库\t成品出库\tSP-DAEPEG\tQA261112 测试客户\t2026-11-12\t20.00\t\n查看详情\n共 1 条\n1\n50 条/页",
+    "rows": [
+      "XP-OUT-33A95C\t已出库\t正式出库\t成品出库\tSP-DAEPEG\tQA261112 测试客户\t2026-11-12\t20.00\t\n查看详情"
+    ],
+    "requests": [
+      "http://localhost:8080/api/v1/system/i18n",
+      "http://localhost:8080/api/v1/auth/me",
+      "http://localhost:8080/api/v1/dashboard",
+      "http://localhost:8080/api/v1/masterdata/customers?limit=20",
+      "http://localhost:8080/api/v1/warehouse/outbound-orders?limit=20",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans?status=scheduled",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans?status=planned",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans",
+      "http://localhost:8080/api/v1/warehouse/outbound-orders?limit=50&offset=0",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112-P01&limit=50",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-ledgers?q=QA261112-P01&source_id=d720a3af-84c3-40ee-b51c-e896fb43e75c",
+      "http://localhost:8080/api/v1/warehouse/outbound-orders?outbound_type=finished_goods_outbound&limit=50&offset=0",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans?status=scheduled",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans?status=planned",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112-P01&limit=50",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-ledgers?q=QA261112-P01&source_id=d720a3af-84c3-40ee-b51c-e896fb43e75c"
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-CqM8oFBR.js"
+    ]
+  },
+  {
+    "id": "warehouse-outbound-orders-status-2-1440-b",
+    "field": {
+      "index": 2,
+      "label": "出库类型\n全部类型"
+    },
+    "selected": "加工发料",
+    "options": [
+      "全部类型",
+      "配料出库",
+      "生产出库",
+      "成品出库",
+      "加工发料"
+    ],
+    "url": "http://localhost:8080/warehouse/outbound-orders?type=processing_outbound",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n入仓\n入库计划\n出库计划\n货物出库\n库存盘点\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n货物出库\n41\n出库单\n0\n草稿\n0\n待审批\n0\n已出库\n0\n出库数量\n0.00\n可用库存\n59.00\n出库单\n出库搜索\n单据状态\n全部状态\n出库模式\n全部模式\n出库类型\n加工发料\n客户\n输入客户编号或名称\n来源单\n按来源单号搜索\n查询\n生成/审批出库单\n出库单\t状态\t模式\t出库类型\t来源单\t客户\t出库日\t数量\t入口\n\n\n没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选",
+    "rows": [],
+    "requests": [
+      "http://localhost:8080/api/v1/system/i18n",
+      "http://localhost:8080/api/v1/auth/me",
+      "http://localhost:8080/api/v1/dashboard",
+      "http://localhost:8080/api/v1/masterdata/customers?limit=20",
+      "http://localhost:8080/api/v1/warehouse/outbound-orders?limit=20",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans?status=scheduled",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans?status=planned",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans",
+      "http://localhost:8080/api/v1/warehouse/outbound-orders?limit=50&offset=0",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112-P01&limit=50",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-ledgers?q=QA261112-P01&source_id=d720a3af-84c3-40ee-b51c-e896fb43e75c",
+      "http://localhost:8080/api/v1/warehouse/outbound-orders?outbound_type=finished_goods_outbound&limit=50&offset=0",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans?status=scheduled",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans?status=planned",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112-P01&limit=50",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-ledgers?q=QA261112-P01&source_id=d720a3af-84c3-40ee-b51c-e896fb43e75c",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans",
+      "http://localhost:8080/api/v1/warehouse/outbound-orders?outbound_type=processing_outbound&limit=50&offset=0",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans?status=scheduled",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans?status=planned",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?limit=50",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-ledgers"
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-CqM8oFBR.js"
+    ]
+  },
+  {
+    "id": "warehouse-outbound-orders-status-2-1440-reset",
+    "field": {
+      "index": 2,
+      "label": "出库类型\n全部类型"
+    },
+    "selected": "全部类型",
+    "options": [
+      "全部类型",
+      "配料出库",
+      "生产出库",
+      "成品出库",
+      "加工发料"
+    ],
+    "url": "http://localhost:8080/warehouse/outbound-orders",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n入仓\n入库计划\n出库计划\n货物出库\n库存盘点\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n货物出库\n41\n出库单\n1\n草稿\n0\n待审批\n0\n已出库\n1\n出库数量\n20.00\n可用库存\n59.00\n出库单\n出库搜索\n单据状态\n全部状态\n出库模式\n全部模式\n出库类型\n全部类型\n客户\n输入客户编号或名称\n来源单\n按来源单号搜索\n查询\n生成/审批出库单\n出库单\t状态\t模式\t出库类型\t来源单\t客户\t出库日\t数量\t入口\nXP-OUT-33A95C\t已出库\t正式出库\t成品出库\tSP-DAEPEG\tQA261112 测试客户\t2026-11-12\t20.00\t\n查看详情\n共 1 条\n1\n50 条/页",
+    "rows": [
+      "XP-OUT-33A95C\t已出库\t正式出库\t成品出库\tSP-DAEPEG\tQA261112 测试客户\t2026-11-12\t20.00\t\n查看详情"
+    ],
+    "requests": [
+      "http://localhost:8080/api/v1/system/i18n",
+      "http://localhost:8080/api/v1/auth/me",
+      "http://localhost:8080/api/v1/dashboard",
+      "http://localhost:8080/api/v1/masterdata/customers?limit=20",
+      "http://localhost:8080/api/v1/warehouse/outbound-orders?limit=20",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans?status=scheduled",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans?status=planned",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans",
+      "http://localhost:8080/api/v1/warehouse/outbound-orders?limit=50&offset=0",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112-P01&limit=50",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-ledgers?q=QA261112-P01&source_id=d720a3af-84c3-40ee-b51c-e896fb43e75c",
+      "http://localhost:8080/api/v1/warehouse/outbound-orders?outbound_type=finished_goods_outbound&limit=50&offset=0",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans?status=scheduled",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans?status=planned",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112-P01&limit=50",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-ledgers?q=QA261112-P01&source_id=d720a3af-84c3-40ee-b51c-e896fb43e75c",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans",
+      "http://localhost:8080/api/v1/warehouse/outbound-orders?outbound_type=processing_outbound&limit=50&offset=0",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans?status=scheduled",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans?status=planned",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?limit=50",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-ledgers",
+      "http://localhost:8080/api/v1/warehouse/outbound-orders?limit=50&offset=0",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans?status=scheduled",
+      "http://localhost:8080/api/v1/warehouse/outbound-plans?status=planned",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-balances?q=QA261112-P01&limit=50",
+      "http://localhost:8080/api/v1/warehouse/inbound-orders/inventory-ledgers?q=QA261112-P01&source_id=d720a3af-84c3-40ee-b51c-e896fb43e75c"
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-CqM8oFBR.js"
+    ]
+  },
+  {
+    "id": "warehouse-stocktakes-status-0-1440-a",
+    "field": {
+      "index": 0,
+      "label": "单据状态"
+    },
+    "selected": "已审批",
+    "options": [
+      "草稿",
+      "待审批",
+      "已审批"
+    ],
+    "url": "http://localhost:8080/warehouse/stocktakes?status=approved",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n入仓\n入库计划\n出库计划\n货物出库\n库存盘点\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n库存盘点\n41\n库存盘点\n新建盘点单\n\n按仓库与库位盘点，账面数为创建时快照，审批后按差异调整库存。\n\n已审批\n查 询\n盘点单号\t仓库\t盘点日期\t明细数\t差异\t状态\t盘点人\t审批人\t\n\n盘点单号\n\t\n仓库\n\t\n盘点日期\n\t\n明细数\n\t\n差异\n\t\n状态\n\t\n盘点人\n\t\n审批人\n\t\n \n\nST-Z5VPWB\tQA261112 测试仓库 / QA261112-A01\t2026-11-12\t1\t-21\t已审批\tQA261112 测试经办\t演示业务主管\t\n查看\n共 1 条\n1\n50 条/页",
+    "rows": [
+      "ST-Z5VPWB\tQA261112 测试仓库 / QA261112-A01\t2026-11-12\t1\t-21\t已审批\tQA261112 测试经办\t演示业务主管\t\n查看"
+    ],
+    "requests": [
+      "http://localhost:8080/api/v1/system/i18n",
+      "http://localhost:8080/api/v1/auth/me",
+      "http://localhost:8080/api/v1/dashboard",
+      "http://localhost:8080/api/v1/warehouse/stocktakes?limit=50&offset=0",
+      "http://localhost:8080/api/v1/warehouse/stocktakes?status=approved&limit=50&offset=0",
+      "http://localhost:8080/api/v1/warehouse/stocktakes?status=approved&limit=50&offset=0"
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-CqM8oFBR.js"
+    ]
+  },
+  {
+    "id": "warehouse-stocktakes-status-0-1440-b",
+    "field": {
+      "index": 0,
+      "label": "单据状态"
+    },
+    "selected": "待审批",
+    "options": [
+      "草稿",
+      "待审批",
+      "已审批"
+    ],
+    "url": "http://localhost:8080/warehouse/stocktakes?status=submitted",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n入仓\n入库计划\n出库计划\n货物出库\n库存盘点\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n库存盘点\n41\n库存盘点\n新建盘点单\n\n按仓库与库位盘点，账面数为创建时快照，审批后按差异调整库存。\n\n待审批\n查 询\n盘点单号\t仓库\t盘点日期\t明细数\t差异\t状态\t盘点人\t审批人\t\n\n盘点单号\n\t\n仓库\n\t\n盘点日期\n\t\n明细数\n\t\n差异\n\t\n状态\n\t\n盘点人\n\t\n审批人\n\t\n \n\n\n\n没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选",
+    "rows": [],
+    "requests": [
+      "http://localhost:8080/api/v1/system/i18n",
+      "http://localhost:8080/api/v1/auth/me",
+      "http://localhost:8080/api/v1/dashboard",
+      "http://localhost:8080/api/v1/warehouse/stocktakes?limit=50&offset=0",
+      "http://localhost:8080/api/v1/warehouse/stocktakes?status=approved&limit=50&offset=0",
+      "http://localhost:8080/api/v1/warehouse/stocktakes?status=approved&limit=50&offset=0",
+      "http://localhost:8080/api/v1/warehouse/stocktakes?status=submitted&limit=50&offset=0",
+      "http://localhost:8080/api/v1/warehouse/stocktakes?status=submitted&limit=50&offset=0"
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-CqM8oFBR.js"
+    ]
+  },
+  {
+    "id": "warehouse-stocktakes-status-0-1440-reset",
+    "field": {
+      "index": 0,
+      "label": "单据状态"
+    },
+    "selected": "草稿",
+    "options": [
+      "草稿",
+      "待审批",
+      "已审批"
+    ],
+    "url": "http://localhost:8080/warehouse/stocktakes?status=draft",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n入仓\n入库计划\n出库计划\n货物出库\n库存盘点\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n库存盘点\n41\n库存盘点\n新建盘点单\n\n按仓库与库位盘点，账面数为创建时快照，审批后按差异调整库存。\n\n草稿\n查 询\n盘点单号\t仓库\t盘点日期\t明细数\t差异\t状态\t盘点人\t审批人\t\n\n盘点单号\n\t\n仓库\n\t\n盘点日期\n\t\n明细数\n\t\n差异\n\t\n状态\n\t\n盘点人\n\t\n审批人\n\t\n \n\n\n\n没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选",
+    "rows": [],
+    "requests": [
+      "http://localhost:8080/api/v1/system/i18n",
+      "http://localhost:8080/api/v1/auth/me",
+      "http://localhost:8080/api/v1/dashboard",
+      "http://localhost:8080/api/v1/warehouse/stocktakes?limit=50&offset=0",
+      "http://localhost:8080/api/v1/warehouse/stocktakes?status=approved&limit=50&offset=0",
+      "http://localhost:8080/api/v1/warehouse/stocktakes?status=approved&limit=50&offset=0",
+      "http://localhost:8080/api/v1/warehouse/stocktakes?status=submitted&limit=50&offset=0",
+      "http://localhost:8080/api/v1/warehouse/stocktakes?status=submitted&limit=50&offset=0",
+      "http://localhost:8080/api/v1/warehouse/stocktakes?status=draft&limit=50&offset=0",
+      "http://localhost:8080/api/v1/warehouse/stocktakes?status=draft&limit=50&offset=0"
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-CqM8oFBR.js"
+    ]
+  }
+]

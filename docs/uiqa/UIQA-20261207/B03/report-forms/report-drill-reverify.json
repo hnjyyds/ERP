@@ -1,0 +1,956 @@
+[
+  {
+    "id": "report-source-水单使用明细-1440",
+    "url": "http://localhost:8080/finance/reports",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n财务经营\n财务摘要\n经营总览\n收款管理\n付款管理\n付费管理\n核销退税\n杂费管理\n结算核算\n报销管理\n口岸数据\n财务报表\n老板看板\n系统设置\n采购单据\n\n业务模块\n\n财务报表\n44\n财务统计报表\n起始日期\n结束日期\n币种\n水单号\n查询\n导出 CSV\n水单使用明细\n银行水单汇总\n货款支付情况\n费用支付情况\n报关回单催收\n申报退税统计\n水单号\t收款日期\t付款方\t分摊类型\t合同号\t发票号\t分摊金额\t下钻\n\n水单号\n\t\n收款日期\n\t\n付款方\n\t\n分摊类型\n\t\n合同号\n\t\n发票号\n\t\n分摊金额\n\t\n下钻\n\nBR-MWYV53\t2026-11-12\tQA261112 测试客户\t合同分摊\tEC-F8D7RX\t-\tUSD 60.00\t\n来 源\n\nBR-MWYV53\t2026-11-12\tQA261112 测试客户\t合同分摊\tEC-F8D7RX\t-\tUSD 60.00\t\n来 源\n来源下钻\n来源编号\nBR-MWYV53\n\n\n来源类型\n银行水单\n\n\n入口\n来源单据：BR-MWYV53",
+    "tab": "水单使用明细",
+    "fields": [
+      {
+        "label": "起始日期",
+        "value": "",
+        "checked": false
+      },
+      {
+        "label": "结束日期",
+        "value": "",
+        "checked": false
+      },
+      {
+        "label": "币种",
+        "value": "",
+        "checked": false
+      },
+      {
+        "label": "水单号",
+        "value": "",
+        "checked": false
+      }
+    ],
+    "rows": [
+      "BR-MWYV53\t2026-11-12\tQA261112 测试客户\t合同分摊\tEC-F8D7RX\t-\tUSD 60.00\t\n来 源",
+      "BR-MWYV53\t2026-11-12\tQA261112 测试客户\t合同分摊\tEC-F8D7RX\t-\tUSD 60.00\t\n来 源"
+    ],
+    "rootOverflow": false,
+    "bundle": [
+      "http://localhost:8080/assets/index-DGfrbHCv.js"
+    ]
+  },
+  {
+    "id": "report-target-水单使用明细-1440",
+    "url": "http://localhost:8080/finance/receipts?q=BR-MWYV53",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n财务经营\n财务摘要\n经营总览\n收款管理\n付款管理\n付费管理\n核销退税\n杂费管理\n结算核算\n报销管理\n口岸数据\n财务报表\n老板看板\n系统设置\n采购单据\n\n业务模块\n\n收款管理\n44\n银行水单列表\n水单搜索\n水单状态\n全部状态\n客户标识\n输入客户编号或名称\n查询\n水单录入\n本次列表 1 条\nUSD 100.00\n未分摊 USD -20.00\n水单号\t状态\t性质\t收款日\t付款人\t客户\t金额\t未分摊\nBR-MWYV53\t已分摊\t普通收款\t2026-11-12\tQA261112 测试客户\tQA261112 测试客户\tUSD 100.00\tUSD -20.00超额分摊\n共 1 条\n1\n50 条/页\n应收账款查询\n应收搜索\n出口合同号\n发票号\n查询\n本次列表 1 条\nUSD 392.50\n出口合同\t客户\t业务员\t合同金额\t已收款\t应收余额\t状态\nEC-F8D7RX\tQA261112 测试客户\t系统管理员\tUSD 512.50\tUSD 120.00\tUSD 392.50\t部分收款\n共 1 条\n1\n50 条/页",
+    "fields": [
+      {
+        "label": "水单搜索",
+        "value": "",
+        "checked": false
+      },
+      {
+        "label": "水单状态\n全部状态",
+        "value": "",
+        "checked": false
+      },
+      {
+        "label": "客户标识\n输入客户编号或名称",
+        "value": "",
+        "checked": false
+      },
+      {
+        "label": "应收搜索",
+        "value": "",
+        "checked": false
+      },
+      {
+        "label": "出口合同号",
+        "value": "",
+        "checked": false
+      },
+      {
+        "label": "发票号",
+        "value": "",
+        "checked": false
+      }
+    ],
+    "rows": [
+      "BR-MWYV53\t已分摊\t普通收款\t2026-11-12\tQA261112 测试客户\tQA261112 测试客户\tUSD 100.00\tUSD -20.00超额分摊",
+      "EC-F8D7RX\tQA261112 测试客户\t系统管理员\tUSD 512.50\tUSD 120.00\tUSD 392.50\t部分收款"
+    ],
+    "rootOverflow": false,
+    "bundle": [
+      "http://localhost:8080/assets/index-DGfrbHCv.js"
+    ]
+  },
+  {
+    "id": "report-source-货款支付情况-1440",
+    "url": "http://localhost:8080/finance/reports",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n财务经营\n财务摘要\n经营总览\n收款管理\n付款管理\n付费管理\n核销退税\n杂费管理\n结算核算\n报销管理\n口岸数据\n财务报表\n老板看板\n系统设置\n采购单据\n\n业务模块\n\n财务报表\n44\n财务统计报表\n起始日期\n结束日期\n币种\n供应商\n状态\n查询\n导出 CSV\n水单使用明细\n银行水单汇总\n货款支付情况\n费用支付情况\n报关回单催收\n申报退税统计\n付款单号\t日期\t供应商\t发票号\t申请金额\t已付\t未付\t状态\t下钻\n\n付款单号\n\t\n日期\n\t\n供应商\n\t\n发票号\n\t\n申请金额\n\t\n已付\n\t\n未付\n\t\n状态\n\t\n下钻\n\nPR-PG3X2P\t2026-11-17\tQA261112 测试供应商\tUIQA-20261117-04-INV01\tCNY 0.01\tCNY 0.01\tCNY 0.00\t已审批\t\n来 源\n\nPR-GZN8H6\t2026-11-12\tQA261112 测试供应商\tQA261112-INV01\tRMB 60.00\tRMB 60.00\tRMB 0.00\t已审批\t\n来 源\n\nPR-ZAWWF6\t2026-11-12\tQA261112 测试供应商\tQA261112-INV01\tRMB 60.00\tRMB 60.00\tRMB 0.00\t已审批\t\n来 源\n来源下钻\n来源编号\nPR-PG3X2P\n\n\n来源类型\n付款申请\n\n\n入口\n来源单据：PR-PG3X2P",
+    "tab": "货款支付情况",
+    "fields": [
+      {
+        "label": "起始日期",
+        "value": "",
+        "checked": false
+      },
+      {
+        "label": "结束日期",
+        "value": "",
+        "checked": false
+      },
+      {
+        "label": "币种",
+        "value": "",
+        "checked": false
+      },
+      {
+        "label": "供应商",
+        "value": "",
+        "checked": false
+      },
+      {
+        "label": "状态",
+        "value": "",
+        "checked": false
+      }
+    ],
+    "rows": [
+      "PR-PG3X2P\t2026-11-17\tQA261112 测试供应商\tUIQA-20261117-04-INV01\tCNY 0.01\tCNY 0.01\tCNY 0.00\t已审批\t\n来 源",
+      "PR-GZN8H6\t2026-11-12\tQA261112 测试供应商\tQA261112-INV01\tRMB 60.00\tRMB 60.00\tRMB 0.00\t已审批\t\n来 源",
+      "PR-ZAWWF6\t2026-11-12\tQA261112 测试供应商\tQA261112-INV01\tRMB 60.00\tRMB 60.00\tRMB 0.00\t已审批\t\n来 源"
+    ],
+    "rootOverflow": false,
+    "bundle": [
+      "http://localhost:8080/assets/index-DGfrbHCv.js"
+    ]
+  },
+  {
+    "id": "report-target-货款支付情况-1440",
+    "url": "http://localhost:8080/finance/payments?supplier_invoices_q=UIQA-20261117-04-INV01",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n财务经营\n财务摘要\n经营总览\n收款管理\n付款管理\n付费管理\n核销退税\n杂费管理\n结算核算\n报销管理\n口岸数据\n财务报表\n老板看板\n系统设置\n采购单据\n\n业务模块\n\n付款管理\n44\n供应商发票列表\n发票搜索\n付款状态\n全部状态\n供应商\n输入供应商编号或名称\n采购合同号\n查询\n发票登记\n供应商发票\t状态\t供应商\t采购合同\t发票金额\t已付\t未付\t超付\nUIQA-20261117-04-INV01\t已付清\tQA261112 测试供应商\tPC-HR36RU\tCNY 0.01\tCNY 0.01\tCNY 0.00\t-\n共 1 条\n1\n50 条/页\n应付账款查询\n应付搜索\n应付状态\n全部状态\n供应商\n输入供应商编号或名称\n采购合同号\n查询\n供应商发票\t供应商\t采购合同\t发票金额\t已付款\t应付余额\t超付\t状态\nQA261112-INV01\tQA261112 测试供应商\tPC-HR36RU\tRMB 100.00\tRMB 120.00\tRMB 0.00\tRMB 20.00\t已付清\nUIQA-20261117-04-INV01\tQA261112 测试供应商\tPC-HR36RU\tCNY 0.01\tCNY 0.01\tCNY 0.00\t-\t已付清\n共 2 条\n1\n50 条/页",
+    "fields": [
+      {
+        "label": "发票搜索",
+        "value": "UIQA-20261117-04-INV01",
+        "checked": false
+      },
+      {
+        "label": "付款状态\n全部状态",
+        "value": "",
+        "checked": false
+      },
+      {
+        "label": "供应商\n输入供应商编号或名称",
+        "value": "",
+        "checked": false
+      },
+      {
+        "label": "采购合同号",
+        "value": "",
+        "checked": false
+      },
+      {
+        "label": "应付搜索",
+        "value": "",
+        "checked": false
+      },
+      {
+        "label": "应付状态\n全部状态",
+        "value": "",
+        "checked": false
+      },
+      {
+        "label": "供应商\n输入供应商编号或名称",
+        "value": "",
+        "checked": false
+      },
+      {
+        "label": "采购合同号",
+        "value": "",
+        "checked": false
+      }
+    ],
+    "rows": [
+      "UIQA-20261117-04-INV01\t已付清\tQA261112 测试供应商\tPC-HR36RU\tCNY 0.01\tCNY 0.01\tCNY 0.00\t-",
+      "QA261112-INV01\tQA261112 测试供应商\tPC-HR36RU\tRMB 100.00\tRMB 120.00\tRMB 0.00\tRMB 20.00\t已付清",
+      "UIQA-20261117-04-INV01\tQA261112 测试供应商\tPC-HR36RU\tCNY 0.01\tCNY 0.01\tCNY 0.00\t-\t已付清"
+    ],
+    "rootOverflow": false,
+    "bundle": [
+      "http://localhost:8080/assets/index-DGfrbHCv.js"
+    ]
+  },
+  {
+    "id": "report-source-费用支付情况-1440",
+    "url": "http://localhost:8080/finance/reports",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n财务经营\n财务摘要\n经营总览\n收款管理\n付款管理\n付费管理\n核销退税\n杂费管理\n结算核算\n报销管理\n口岸数据\n财务报表\n老板看板\n系统设置\n采购单据\n\n业务模块\n\n财务报表\n44\n财务统计报表\n起始日期\n结束日期\n币种\n合作伙伴\n费用类型\n业务员\n状态\n查询\n导出 CSV\n水单使用明细\n银行水单汇总\n货款支付情况\n费用支付情况\n报关回单催收\n申报退税统计\n付费单号\t日期\t合作伙伴\t费用类型\t出运单\t申请金额\t未付\t状态\t下钻\n\n付费单号\n\t\n日期\n\t\n合作伙伴\n\t\n费用类型\n\t\n出运单\n\t\n申请金额\n\t\n未付\n\t\n状态\n\t\n下钻\n\nFPR-G7WTAX\t2026-11-12\tQA261112 测试货代\t货代费\tSP-DAEPEG\tUSD 20.00\tUSD 0.00\t已审批\t\n来 源\n来源下钻\n来源编号\nFPR-G7WTAX\n\n\n来源类型\n付费申请\n\n\n入口\n来源单据：FPR-G7WTAX",
+    "tab": "费用支付情况",
+    "fields": [
+      {
+        "label": "起始日期",
+        "value": "",
+        "checked": false
+      },
+      {
+        "label": "结束日期",
+        "value": "",
+        "checked": false
+      },
+      {
+        "label": "币种",
+        "value": "",
+        "checked": false
+      },
+      {
+        "label": "合作伙伴",
+        "value": "",
+        "checked": false
+      },
+      {
+        "label": "费用类型",
+        "value": "",
+        "checked": false
+      },
+      {
+        "label": "业务员",
+        "value": "",
+        "checked": false
+      },
+      {
+        "label": "状态",
+        "value": "",
+        "checked": false
+      }
+    ],
+    "rows": [
+      "FPR-G7WTAX\t2026-11-12\tQA261112 测试货代\t货代费\tSP-DAEPEG\tUSD 20.00\tUSD 0.00\t已审批\t\n来 源"
+    ],
+    "rootOverflow": false,
+    "bundle": [
+      "http://localhost:8080/assets/index-DGfrbHCv.js"
+    ]
+  },
+  {
+    "id": "report-target-费用支付情况-1440",
+    "url": "http://localhost:8080/finance/fees?fee_invoices_q=QA261112-FEE01",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n财务经营\n财务摘要\n经营总览\n收款管理\n付款管理\n付费管理\n核销退税\n杂费管理\n结算核算\n报销管理\n口岸数据\n财务报表\n老板看板\n系统设置\n采购单据\n\n业务模块\n\n付费管理\n44\n合作伙伴费用发票\n费用发票搜索\n发票状态\n全部状态\n费用类型\n全部类型\n合作伙伴标识\n出运单号\n查询\n发票登记\n费用发票\t状态\t合作伙伴\t出运单\t费用类型\t发票金额\t未付\nQA261112-FEE01\t已付清\tQA261112 测试货代\tSP-DAEPEG\t货代费\tUSD 20.00\tUSD 0.00\n共 1 条\n1\n50 条/页\n应付费用查询\n应付费用搜索\n应付状态\n全部状态\n费用类型\n全部类型\n合作伙伴标识\n出运单号\n查询\n费用发票\t合作伙伴\t出运单\t费用类型\t发票金额\t已付费\t应付余额\t状态\nQA261112-FEE01\tQA261112 测试货代\tSP-DAEPEG\t货代费\tUSD 20.00\tUSD 20.00\tUSD 0.00\t已付清\n共 1 条\n1\n50 条/页",
+    "fields": [
+      {
+        "label": "费用发票搜索",
+        "value": "QA261112-FEE01",
+        "checked": false
+      },
+      {
+        "label": "发票状态\n全部状态",
+        "value": "",
+        "checked": false
+      },
+      {
+        "label": "费用类型\n全部类型",
+        "value": "",
+        "checked": false
+      },
+      {
+        "label": "合作伙伴标识",
+        "value": "",
+        "checked": false
+      },
+      {
+        "label": "出运单号",
+        "value": "",
+        "checked": false
+      },
+      {
+        "label": "应付费用搜索",
+        "value": "",
+        "checked": false
+      },
+      {
+        "label": "应付状态\n全部状态",
+        "value": "",
+        "checked": false
+      },
+      {
+        "label": "费用类型\n全部类型",
+        "value": "",
+        "checked": false
+      },
+      {
+        "label": "合作伙伴标识",
+        "value": "",
+        "checked": false
+      },
+      {
+        "label": "出运单号",
+        "value": "",
+        "checked": false
+      }
+    ],
+    "rows": [
+      "QA261112-FEE01\t已付清\tQA261112 测试货代\tSP-DAEPEG\t货代费\tUSD 20.00\tUSD 0.00",
+      "QA261112-FEE01\tQA261112 测试货代\tSP-DAEPEG\t货代费\tUSD 20.00\tUSD 20.00\tUSD 0.00\t已付清"
+    ],
+    "rootOverflow": false,
+    "bundle": [
+      "http://localhost:8080/assets/index-DGfrbHCv.js"
+    ]
+  },
+  {
+    "id": "report-source-水单使用明细-1280",
+    "url": "http://localhost:8080/finance/reports",
+    "viewport": [
+      1280,
+      720
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n财务经营\n财务摘要\n经营总览\n收款管理\n付款管理\n付费管理\n核销退税\n杂费管理\n结算核算\n报销管理\n口岸数据\n财务报表\n老板看板\n系统设置\n采购单据\n\n业务模块\n\n财务报表\n44\n财务统计报表\n起始日期\n结束日期\n币种\n水单号\n查询\n导出 CSV\n水单使用明细\n银行水单汇总\n货款支付情况\n费用支付情况\n报关回单催收\n申报退税统计\n水单号\t收款日期\t付款方\t分摊类型\t合同号\t发票号\t分摊金额\t下钻\n\n水单号\n\t\n收款日期\n\t\n付款方\n\t\n分摊类型\n\t\n合同号\n\t\n发票号\n\t\n分摊金额\n\t\n下钻\n\nBR-MWYV53\t2026-11-12\tQA261112 测试客户\t合同分摊\tEC-F8D7RX\t-\tUSD 60.00\t\n来 源\n\nBR-MWYV53\t2026-11-12\tQA261112 测试客户\t合同分摊\tEC-F8D7RX\t-\tUSD 60.00\t\n来 源\n来源下钻\n来源编号\nBR-MWYV53\n\n\n来源类型\n银行水单\n\n\n入口\n来源单据：BR-MWYV53",
+    "tab": "水单使用明细",
+    "fields": [
+      {
+        "label": "起始日期",
+        "value": "",
+        "checked": false
+      },
+      {
+        "label": "结束日期",
+        "value": "",
+        "checked": false
+      },
+      {
+        "label": "币种",
+        "value": "",
+        "checked": false
+      },
+      {
+        "label": "水单号",
+        "value": "",
+        "checked": false
+      }
+    ],
+    "rows": [
+      "BR-MWYV53\t2026-11-12\tQA261112 测试客户\t合同分摊\tEC-F8D7RX\t-\tUSD 60.00\t\n来 源",
+      "BR-MWYV53\t2026-11-12\tQA261112 测试客户\t合同分摊\tEC-F8D7RX\t-\tUSD 60.00\t\n来 源"
+    ],
+    "rootOverflow": false,
+    "bundle": [
+      "http://localhost:8080/assets/index-DGfrbHCv.js"
+    ]
+  },
+  {
+    "id": "report-target-水单使用明细-1280",
+    "url": "http://localhost:8080/finance/receipts?q=BR-MWYV53",
+    "viewport": [
+      1280,
+      720
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n财务经营\n财务摘要\n经营总览\n收款管理\n付款管理\n付费管理\n核销退税\n杂费管理\n结算核算\n报销管理\n口岸数据\n财务报表\n老板看板\n系统设置\n采购单据\n\n业务模块\n\n收款管理\n44\n银行水单列表\n水单搜索\n水单状态\n全部状态\n客户标识\n输入客户编号或名称\n查询\n水单录入\n本次列表 1 条\nUSD 100.00\n未分摊 USD -20.00\n水单号\t状态\t性质\t收款日\t付款人\t客户\t金额\t未分摊\nBR-MWYV53\t已分摊\t普通收款\t2026-11-12\tQA261112 测试客户\tQA261112 测试客户\tUSD 100.00\tUSD -20.00超额分摊\n共 1 条\n1\n50 条/页\n应收账款查询\n应收搜索\n出口合同号\n发票号\n查询\n本次列表 1 条\nUSD 392.50\n出口合同\t客户\t业务员\t合同金额\t已收款\t应收余额\t状态\nEC-F8D7RX\tQA261112 测试客户\t系统管理员\tUSD 512.50\tUSD 120.00\tUSD 392.50\t部分收款\n共 1 条\n1\n50 条/页",
+    "fields": [
+      {
+        "label": "水单搜索",
+        "value": "",
+        "checked": false
+      },
+      {
+        "label": "水单状态\n全部状态",
+        "value": "",
+        "checked": false
+      },
+      {
+        "label": "客户标识\n输入客户编号或名称",
+        "value": "",
+        "checked": false
+      },
+      {
+        "label": "应收搜索",
+        "value": "",
+        "checked": false
+      },
+      {
+        "label": "出口合同号",
+        "value": "",
+        "checked": false
+      },
+      {
+        "label": "发票号",
+        "value": "",
+        "checked": false
+      }
+    ],
+    "rows": [
+      "BR-MWYV53\t已分摊\t普通收款\t2026-11-12\tQA261112 测试客户\tQA261112 测试客户\tUSD 100.00\tUSD -20.00超额分摊",
+      "EC-F8D7RX\tQA261112 测试客户\t系统管理员\tUSD 512.50\tUSD 120.00\tUSD 392.50\t部分收款"
+    ],
+    "rootOverflow": false,
+    "bundle": [
+      "http://localhost:8080/assets/index-DGfrbHCv.js"
+    ]
+  },
+  {
+    "id": "report-source-货款支付情况-1280",
+    "url": "http://localhost:8080/finance/reports",
+    "viewport": [
+      1280,
+      720
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n财务经营\n财务摘要\n经营总览\n收款管理\n付款管理\n付费管理\n核销退税\n杂费管理\n结算核算\n报销管理\n口岸数据\n财务报表\n老板看板\n系统设置\n采购单据\n\n业务模块\n\n财务报表\n44\n财务统计报表\n起始日期\n结束日期\n币种\n供应商\n状态\n查询\n导出 CSV\n水单使用明细\n银行水单汇总\n货款支付情况\n费用支付情况\n报关回单催收\n申报退税统计\n付款单号\t日期\t供应商\t发票号\t申请金额\t已付\t未付\t状态\t下钻\n\n付款单号\n\t\n日期\n\t\n供应商\n\t\n发票号\n\t\n申请金额\n\t\n已付\n\t\n未付\n\t\n状态\n\t\n下钻\n\nPR-PG3X2P\t2026-11-17\tQA261112 测试供应商\tUIQA-20261117-04-INV01\tCNY 0.01\tCNY 0.01\tCNY 0.00\t已审批\t\n来 源\n\nPR-GZN8H6\t2026-11-12\tQA261112 测试供应商\tQA261112-INV01\tRMB 60.00\tRMB 60.00\tRMB 0.00\t已审批\t\n来 源\n\nPR-ZAWWF6\t2026-11-12\tQA261112 测试供应商\tQA261112-INV01\tRMB 60.00\tRMB 60.00\tRMB 0.00\t已审批\t\n来 源\n来源下钻\n来源编号\nPR-PG3X2P\n\n\n来源类型\n付款申请\n\n\n入口\n来源单据：PR-PG3X2P",
+    "tab": "货款支付情况",
+    "fields": [
+      {
+        "label": "起始日期",
+        "value": "",
+        "checked": false
+      },
+      {
+        "label": "结束日期",
+        "value": "",
+        "checked": false
+      },
+      {
+        "label": "币种",
+        "value": "",
+        "checked": false
+      },
+      {
+        "label": "供应商",
+        "value": "",
+        "checked": false
+      },
+      {
+        "label": "状态",
+        "value": "",
+        "checked": false
+      }
+    ],
+    "rows": [
+      "PR-PG3X2P\t2026-11-17\tQA261112 测试供应商\tUIQA-20261117-04-INV01\tCNY 0.01\tCNY 0.01\tCNY 0.00\t已审批\t\n来 源",
+      "PR-GZN8H6\t2026-11-12\tQA261112 测试供应商\tQA261112-INV01\tRMB 60.00\tRMB 60.00\tRMB 0.00\t已审批\t\n来 源",
+      "PR-ZAWWF6\t2026-11-12\tQA261112 测试供应商\tQA261112-INV01\tRMB 60.00\tRMB 60.00\tRMB 0.00\t已审批\t\n来 源"
+    ],
+    "rootOverflow": false,
+    "bundle": [
+      "http://localhost:8080/assets/index-DGfrbHCv.js"
+    ]
+  },
+  {
+    "id": "report-target-货款支付情况-1280",
+    "url": "http://localhost:8080/finance/payments?supplier_invoices_q=UIQA-20261117-04-INV01",
+    "viewport": [
+      1280,
+      720
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n财务经营\n财务摘要\n经营总览\n收款管理\n付款管理\n付费管理\n核销退税\n杂费管理\n结算核算\n报销管理\n口岸数据\n财务报表\n老板看板\n系统设置\n采购单据\n\n业务模块\n\n付款管理\n44\n供应商发票列表\n发票搜索\n付款状态\n全部状态\n供应商\n输入供应商编号或名称\n采购合同号\n查询\n发票登记\n供应商发票\t状态\t供应商\t采购合同\t发票金额\t已付\t未付\t超付\nUIQA-20261117-04-INV01\t已付清\tQA261112 测试供应商\tPC-HR36RU\tCNY 0.01\tCNY 0.01\tCNY 0.00\t-\n共 1 条\n1\n50 条/页\n应付账款查询\n应付搜索\n应付状态\n全部状态\n供应商\n输入供应商编号或名称\n采购合同号\n查询\n供应商发票\t供应商\t采购合同\t发票金额\t已付款\t应付余额\t超付\t状态\nQA261112-INV01\tQA261112 测试供应商\tPC-HR36RU\tRMB 100.00\tRMB 120.00\tRMB 0.00\tRMB 20.00\t已付清\nUIQA-20261117-04-INV01\tQA261112 测试供应商\tPC-HR36RU\tCNY 0.01\tCNY 0.01\tCNY 0.00\t-\t已付清\n共 2 条\n1\n50 条/页",
+    "fields": [
+      {
+        "label": "发票搜索",
+        "value": "UIQA-20261117-04-INV01",
+        "checked": false
+      },
+      {
+        "label": "付款状态\n全部状态",
+        "value": "",
+        "checked": false
+      },
+      {
+        "label": "供应商\n输入供应商编号或名称",
+        "value": "",
+        "checked": false
+      },
+      {
+        "label": "采购合同号",
+        "value": "",
+        "checked": false
+      },
+      {
+        "label": "应付搜索",
+        "value": "",
+        "checked": false
+      },
+      {
+        "label": "应付状态\n全部状态",
+        "value": "",
+        "checked": false
+      },
+      {
+        "label": "供应商\n输入供应商编号或名称",
+        "value": "",
+        "checked": false
+      },
+      {
+        "label": "采购合同号",
+        "value": "",
+        "checked": false
+      }
+    ],
+    "rows": [
+      "UIQA-20261117-04-INV01\t已付清\tQA261112 测试供应商\tPC-HR36RU\tCNY 0.01\tCNY 0.01\tCNY 0.00\t-",
+      "QA261112-INV01\tQA261112 测试供应商\tPC-HR36RU\tRMB 100.00\tRMB 120.00\tRMB 0.00\tRMB 20.00\t已付清",
+      "UIQA-20261117-04-INV01\tQA261112 测试供应商\tPC-HR36RU\tCNY 0.01\tCNY 0.01\tCNY 0.00\t-\t已付清"
+    ],
+    "rootOverflow": false,
+    "bundle": [
+      "http://localhost:8080/assets/index-DGfrbHCv.js"
+    ]
+  },
+  {
+    "id": "report-source-费用支付情况-1280",
+    "url": "http://localhost:8080/finance/reports",
+    "viewport": [
+      1280,
+      720
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n财务经营\n财务摘要\n经营总览\n收款管理\n付款管理\n付费管理\n核销退税\n杂费管理\n结算核算\n报销管理\n口岸数据\n财务报表\n老板看板\n系统设置\n采购单据\n\n业务模块\n\n财务报表\n44\n财务统计报表\n起始日期\n结束日期\n币种\n合作伙伴\n费用类型\n业务员\n状态\n查询\n导出 CSV\n水单使用明细\n银行水单汇总\n货款支付情况\n费用支付情况\n报关回单催收\n申报退税统计\n付费单号\t日期\t合作伙伴\t费用类型\t出运单\t申请金额\t未付\t状态\t下钻\n\n付费单号\n\t\n日期\n\t\n合作伙伴\n\t\n费用类型\n\t\n出运单\n\t\n申请金额\n\t\n未付\n\t\n状态\n\t\n下钻\n\nFPR-G7WTAX\t2026-11-12\tQA261112 测试货代\t货代费\tSP-DAEPEG\tUSD 20.00\tUSD 0.00\t已审批\t\n来 源\n来源下钻\n来源编号\nFPR-G7WTAX\n\n\n来源类型\n付费申请\n\n\n入口\n来源单据：FPR-G7WTAX",
+    "tab": "费用支付情况",
+    "fields": [
+      {
+        "label": "起始日期",
+        "value": "",
+        "checked": false
+      },
+      {
+        "label": "结束日期",
+        "value": "",
+        "checked": false
+      },
+      {
+        "label": "币种",
+        "value": "",
+        "checked": false
+      },
+      {
+        "label": "合作伙伴",
+        "value": "",
+        "checked": false
+      },
+      {
+        "label": "费用类型",
+        "value": "",
+        "checked": false
+      },
+      {
+        "label": "业务员",
+        "value": "",
+        "checked": false
+      },
+      {
+        "label": "状态",
+        "value": "",
+        "checked": false
+      }
+    ],
+    "rows": [
+      "FPR-G7WTAX\t2026-11-12\tQA261112 测试货代\t货代费\tSP-DAEPEG\tUSD 20.00\tUSD 0.00\t已审批\t\n来 源"
+    ],
+    "rootOverflow": false,
+    "bundle": [
+      "http://localhost:8080/assets/index-DGfrbHCv.js"
+    ]
+  },
+  {
+    "id": "report-target-费用支付情况-1280",
+    "url": "http://localhost:8080/finance/fees?fee_invoices_q=QA261112-FEE01",
+    "viewport": [
+      1280,
+      720
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n财务经营\n财务摘要\n经营总览\n收款管理\n付款管理\n付费管理\n核销退税\n杂费管理\n结算核算\n报销管理\n口岸数据\n财务报表\n老板看板\n系统设置\n采购单据\n\n业务模块\n\n付费管理\n44\n合作伙伴费用发票\n费用发票搜索\n发票状态\n全部状态\n费用类型\n全部类型\n合作伙伴标识\n出运单号\n查询\n发票登记\n费用发票\t状态\t合作伙伴\t出运单\t费用类型\t发票金额\t未付\nQA261112-FEE01\t已付清\tQA261112 测试货代\tSP-DAEPEG\t货代费\tUSD 20.00\tUSD 0.00\n共 1 条\n1\n50 条/页\n应付费用查询\n应付费用搜索\n应付状态\n全部状态\n费用类型\n全部类型\n合作伙伴标识\n出运单号\n查询\n费用发票\t合作伙伴\t出运单\t费用类型\t发票金额\t已付费\t应付余额\t状态\nQA261112-FEE01\tQA261112 测试货代\tSP-DAEPEG\t货代费\tUSD 20.00\tUSD 20.00\tUSD 0.00\t已付清\n共 1 条\n1\n50 条/页",
+    "fields": [
+      {
+        "label": "费用发票搜索",
+        "value": "QA261112-FEE01",
+        "checked": false
+      },
+      {
+        "label": "发票状态\n全部状态",
+        "value": "",
+        "checked": false
+      },
+      {
+        "label": "费用类型\n全部类型",
+        "value": "",
+        "checked": false
+      },
+      {
+        "label": "合作伙伴标识",
+        "value": "",
+        "checked": false
+      },
+      {
+        "label": "出运单号",
+        "value": "",
+        "checked": false
+      },
+      {
+        "label": "应付费用搜索",
+        "value": "",
+        "checked": false
+      },
+      {
+        "label": "应付状态\n全部状态",
+        "value": "",
+        "checked": false
+      },
+      {
+        "label": "费用类型\n全部类型",
+        "value": "",
+        "checked": false
+      },
+      {
+        "label": "合作伙伴标识",
+        "value": "",
+        "checked": false
+      },
+      {
+        "label": "出运单号",
+        "value": "",
+        "checked": false
+      }
+    ],
+    "rows": [
+      "QA261112-FEE01\t已付清\tQA261112 测试货代\tSP-DAEPEG\t货代费\tUSD 20.00\tUSD 0.00",
+      "QA261112-FEE01\tQA261112 测试货代\tSP-DAEPEG\t货代费\tUSD 20.00\tUSD 20.00\tUSD 0.00\t已付清"
+    ],
+    "rootOverflow": false,
+    "bundle": [
+      "http://localhost:8080/assets/index-DGfrbHCv.js"
+    ]
+  },
+  {
+    "id": "report-source-水单使用明细-390",
+    "url": "http://localhost:8080/finance/reports",
+    "viewport": [
+      390,
+      844
+    ],
+    "text": "新裴贸易\n业务管理系统\n导航\n\n业务模块\n\n财务报表\n44\n财务统计报表\n起始日期\n结束日期\n币种\n水单号\n查询\n导出 CSV\n水单使用明细\n银行水单汇总\n货款支付情况\n费用支付情况\n报关回单催收\n申报退税统计\n水单号\t收款日期\t付款方\t分摊类型\t合同号\t发票号\t分摊金额\t下钻\n\n水单号\n\t\n收款日期\n\t\n付款方\n\t\n分摊类型\n\t\n合同号\n\t\n发票号\n\t\n分摊金额\n\t\n下钻\n\nBR-MWYV53\t2026-11-12\tQA261112 测试客户\t合同分摊\tEC-F8D7RX\t-\tUSD 60.00\t\n来 源\n\nBR-MWYV53\t2026-11-12\tQA261112 测试客户\t合同分摊\tEC-F8D7RX\t-\tUSD 60.00\t\n来 源\n来源下钻\n来源编号\nBR-MWYV53\n\n\n来源类型\n银行水单\n\n\n入口\n来源单据：BR-MWYV53",
+    "tab": "水单使用明细",
+    "fields": [
+      {
+        "label": "起始日期",
+        "value": "",
+        "checked": false
+      },
+      {
+        "label": "结束日期",
+        "value": "",
+        "checked": false
+      },
+      {
+        "label": "币种",
+        "value": "",
+        "checked": false
+      },
+      {
+        "label": "水单号",
+        "value": "",
+        "checked": false
+      }
+    ],
+    "rows": [
+      "BR-MWYV53\t2026-11-12\tQA261112 测试客户\t合同分摊\tEC-F8D7RX\t-\tUSD 60.00\t\n来 源",
+      "BR-MWYV53\t2026-11-12\tQA261112 测试客户\t合同分摊\tEC-F8D7RX\t-\tUSD 60.00\t\n来 源"
+    ],
+    "rootOverflow": false,
+    "bundle": [
+      "http://localhost:8080/assets/index-DGfrbHCv.js"
+    ]
+  },
+  {
+    "id": "report-target-水单使用明细-390",
+    "url": "http://localhost:8080/finance/receipts?q=BR-MWYV53",
+    "viewport": [
+      390,
+      844
+    ],
+    "text": "新裴贸易\n业务管理系统\n导航\n\n业务模块\n\n收款管理\n44\n银行水单列表\n水单搜索\n水单状态\n全部状态\n客户标识\n输入客户编号或名称\n查询\n水单录入\n本次列表 1 条\nUSD 100.00\n未分摊 USD -20.00\n水单号\t状态\t性质\t收款日\t付款人\t客户\t金额\t未分摊\nBR-MWYV53\t已分摊\t普通收款\t2026-11-12\tQA261112 测试客户\tQA261112 测试客户\tUSD 100.00\tUSD -20.00超额分摊\n共 1 条\n1\n应收账款查询\n应收搜索\n出口合同号\n发票号\n查询\n本次列表 1 条\nUSD 392.50\n出口合同\t客户\t业务员\t合同金额\t已收款\t应收余额\t状态\nEC-F8D7RX\tQA261112 测试客户\t系统管理员\tUSD 512.50\tUSD 120.00\tUSD 392.50\t部分收款\n共 1 条\n1",
+    "fields": [
+      {
+        "label": "水单搜索",
+        "value": "",
+        "checked": false
+      },
+      {
+        "label": "水单状态\n全部状态",
+        "value": "",
+        "checked": false
+      },
+      {
+        "label": "客户标识\n输入客户编号或名称",
+        "value": "",
+        "checked": false
+      },
+      {
+        "label": "应收搜索",
+        "value": "",
+        "checked": false
+      },
+      {
+        "label": "出口合同号",
+        "value": "",
+        "checked": false
+      },
+      {
+        "label": "发票号",
+        "value": "",
+        "checked": false
+      }
+    ],
+    "rows": [
+      "BR-MWYV53\t已分摊\t普通收款\t2026-11-12\tQA261112 测试客户\tQA261112 测试客户\tUSD 100.00\tUSD -20.00超额分摊",
+      "EC-F8D7RX\tQA261112 测试客户\t系统管理员\tUSD 512.50\tUSD 120.00\tUSD 392.50\t部分收款"
+    ],
+    "rootOverflow": false,
+    "bundle": [
+      "http://localhost:8080/assets/index-DGfrbHCv.js"
+    ]
+  },
+  {
+    "id": "report-source-货款支付情况-390",
+    "url": "http://localhost:8080/finance/reports",
+    "viewport": [
+      390,
+      844
+    ],
+    "text": "新裴贸易\n业务管理系统\n导航\n\n业务模块\n\n财务报表\n44\n财务统计报表\n起始日期\n结束日期\n币种\n供应商\n状态\n查询\n导出 CSV\n水单使用明细\n银行水单汇总\n货款支付情况\n费用支付情况\n报关回单催收\n申报退税统计\n付款单号\t日期\t供应商\t发票号\t申请金额\t已付\t未付\t状态\t下钻\n\n付款单号\n\t\n日期\n\t\n供应商\n\t\n发票号\n\t\n申请金额\n\t\n已付\n\t\n未付\n\t\n状态\n\t\n下钻\n\nPR-PG3X2P\t2026-11-17\tQA261112 测试供应商\tUIQA-20261117-04-INV01\tCNY 0.01\tCNY 0.01\tCNY 0.00\t已审批\t\n来 源\n\nPR-GZN8H6\t2026-11-12\tQA261112 测试供应商\tQA261112-INV01\tRMB 60.00\tRMB 60.00\tRMB 0.00\t已审批\t\n来 源\n\nPR-ZAWWF6\t2026-11-12\tQA261112 测试供应商\tQA261112-INV01\tRMB 60.00\tRMB 60.00\tRMB 0.00\t已审批\t\n来 源\n来源下钻\n来源编号\nPR-PG3X2P\n\n\n来源类型\n付款申请\n\n\n入口\n来源单据：PR-PG3X2P",
+    "tab": "货款支付情况",
+    "fields": [
+      {
+        "label": "起始日期",
+        "value": "",
+        "checked": false
+      },
+      {
+        "label": "结束日期",
+        "value": "",
+        "checked": false
+      },
+      {
+        "label": "币种",
+        "value": "",
+        "checked": false
+      },
+      {
+        "label": "供应商",
+        "value": "",
+        "checked": false
+      },
+      {
+        "label": "状态",
+        "value": "",
+        "checked": false
+      }
+    ],
+    "rows": [
+      "PR-PG3X2P\t2026-11-17\tQA261112 测试供应商\tUIQA-20261117-04-INV01\tCNY 0.01\tCNY 0.01\tCNY 0.00\t已审批\t\n来 源",
+      "PR-GZN8H6\t2026-11-12\tQA261112 测试供应商\tQA261112-INV01\tRMB 60.00\tRMB 60.00\tRMB 0.00\t已审批\t\n来 源",
+      "PR-ZAWWF6\t2026-11-12\tQA261112 测试供应商\tQA261112-INV01\tRMB 60.00\tRMB 60.00\tRMB 0.00\t已审批\t\n来 源"
+    ],
+    "rootOverflow": false,
+    "bundle": [
+      "http://localhost:8080/assets/index-DGfrbHCv.js"
+    ]
+  },
+  {
+    "id": "report-target-货款支付情况-390",
+    "url": "http://localhost:8080/finance/payments?supplier_invoices_q=UIQA-20261117-04-INV01",
+    "viewport": [
+      390,
+      844
+    ],
+    "text": "新裴贸易\n业务管理系统\n导航\n\n业务模块\n\n付款管理\n44\n供应商发票列表\n发票搜索\n付款状态\n全部状态\n供应商\n输入供应商编号或名称\n采购合同号\n查询\n发票登记\n供应商发票\t状态\t供应商\t采购合同\t发票金额\t已付\t未付\t超付\nUIQA-20261117-04-INV01\t已付清\tQA261112 测试供应商\tPC-HR36RU\tCNY 0.01\tCNY 0.01\tCNY 0.00\t-\n共 1 条\n1\n应付账款查询\n应付搜索\n应付状态\n全部状态\n供应商\n输入供应商编号或名称\n采购合同号\n查询\n供应商发票\t供应商\t采购合同\t发票金额\t已付款\t应付余额\t超付\t状态\nQA261112-INV01\tQA261112 测试供应商\tPC-HR36RU\tRMB 100.00\tRMB 120.00\tRMB 0.00\tRMB 20.00\t已付清\nUIQA-20261117-04-INV01\tQA261112 测试供应商\tPC-HR36RU\tCNY 0.01\tCNY 0.01\tCNY 0.00\t-\t已付清\n共 2 条\n1",
+    "fields": [
+      {
+        "label": "发票搜索",
+        "value": "UIQA-20261117-04-INV01",
+        "checked": false
+      },
+      {
+        "label": "付款状态\n全部状态",
+        "value": "",
+        "checked": false
+      },
+      {
+        "label": "供应商\n输入供应商编号或名称",
+        "value": "",
+        "checked": false
+      },
+      {
+        "label": "采购合同号",
+        "value": "",
+        "checked": false
+      },
+      {
+        "label": "应付搜索",
+        "value": "",
+        "checked": false
+      },
+      {
+        "label": "应付状态\n全部状态",
+        "value": "",
+        "checked": false
+      },
+      {
+        "label": "供应商\n输入供应商编号或名称",
+        "value": "",
+        "checked": false
+      },
+      {
+        "label": "采购合同号",
+        "value": "",
+        "checked": false
+      }
+    ],
+    "rows": [
+      "UIQA-20261117-04-INV01\t已付清\tQA261112 测试供应商\tPC-HR36RU\tCNY 0.01\tCNY 0.01\tCNY 0.00\t-",
+      "QA261112-INV01\tQA261112 测试供应商\tPC-HR36RU\tRMB 100.00\tRMB 120.00\tRMB 0.00\tRMB 20.00\t已付清",
+      "UIQA-20261117-04-INV01\tQA261112 测试供应商\tPC-HR36RU\tCNY 0.01\tCNY 0.01\tCNY 0.00\t-\t已付清"
+    ],
+    "rootOverflow": false,
+    "bundle": [
+      "http://localhost:8080/assets/index-DGfrbHCv.js"
+    ]
+  },
+  {
+    "id": "report-source-费用支付情况-390",
+    "url": "http://localhost:8080/finance/reports",
+    "viewport": [
+      390,
+      844
+    ],
+    "text": "新裴贸易\n业务管理系统\n导航\n\n业务模块\n\n财务报表\n44\n财务统计报表\n起始日期\n结束日期\n币种\n合作伙伴\n费用类型\n业务员\n状态\n查询\n导出 CSV\n水单使用明细\n银行水单汇总\n货款支付情况\n费用支付情况\n报关回单催收\n申报退税统计\n付费单号\t日期\t合作伙伴\t费用类型\t出运单\t申请金额\t未付\t状态\t下钻\n\n付费单号\n\t\n日期\n\t\n合作伙伴\n\t\n费用类型\n\t\n出运单\n\t\n申请金额\n\t\n未付\n\t\n状态\n\t\n下钻\n\nFPR-G7WTAX\t2026-11-12\tQA261112 测试货代\t货代费\tSP-DAEPEG\tUSD 20.00\tUSD 0.00\t已审批\t\n来 源\n来源下钻\n来源编号\nFPR-G7WTAX\n\n\n来源类型\n付费申请\n\n\n入口\n来源单据：FPR-G7WTAX",
+    "tab": "费用支付情况",
+    "fields": [
+      {
+        "label": "起始日期",
+        "value": "",
+        "checked": false
+      },
+      {
+        "label": "结束日期",
+        "value": "",
+        "checked": false
+      },
+      {
+        "label": "币种",
+        "value": "",
+        "checked": false
+      },
+      {
+        "label": "合作伙伴",
+        "value": "",
+        "checked": false
+      },
+      {
+        "label": "费用类型",
+        "value": "",
+        "checked": false
+      },
+      {
+        "label": "业务员",
+        "value": "",
+        "checked": false
+      },
+      {
+        "label": "状态",
+        "value": "",
+        "checked": false
+      }
+    ],
+    "rows": [
+      "FPR-G7WTAX\t2026-11-12\tQA261112 测试货代\t货代费\tSP-DAEPEG\tUSD 20.00\tUSD 0.00\t已审批\t\n来 源"
+    ],
+    "rootOverflow": false,
+    "bundle": [
+      "http://localhost:8080/assets/index-DGfrbHCv.js"
+    ]
+  },
+  {
+    "id": "report-target-费用支付情况-390",
+    "url": "http://localhost:8080/finance/fees?fee_invoices_q=QA261112-FEE01",
+    "viewport": [
+      390,
+      844
+    ],
+    "text": "新裴贸易\n业务管理系统\n导航\n\n业务模块\n\n付费管理\n44\n合作伙伴费用发票\n费用发票搜索\n发票状态\n全部状态\n费用类型\n全部类型\n合作伙伴标识\n出运单号\n查询\n发票登记\n费用发票\t状态\t合作伙伴\t出运单\t费用类型\t发票金额\t未付\nQA261112-FEE01\t已付清\tQA261112 测试货代\tSP-DAEPEG\t货代费\tUSD 20.00\tUSD 0.00\n共 1 条\n1\n应付费用查询\n应付费用搜索\n应付状态\n全部状态\n费用类型\n全部类型\n合作伙伴标识\n出运单号\n查询\n费用发票\t合作伙伴\t出运单\t费用类型\t发票金额\t已付费\t应付余额\t状态\nQA261112-FEE01\tQA261112 测试货代\tSP-DAEPEG\t货代费\tUSD 20.00\tUSD 20.00\tUSD 0.00\t已付清\n共 1 条\n1",
+    "fields": [
+      {
+        "label": "费用发票搜索",
+        "value": "QA261112-FEE01",
+        "checked": false
+      },
+      {
+        "label": "发票状态\n全部状态",
+        "value": "",
+        "checked": false
+      },
+      {
+        "label": "费用类型\n全部类型",
+        "value": "",
+        "checked": false
+      },
+      {
+        "label": "合作伙伴标识",
+        "value": "",
+        "checked": false
+      },
+      {
+        "label": "出运单号",
+        "value": "",
+        "checked": false
+      },
+      {
+        "label": "应付费用搜索",
+        "value": "",
+        "checked": false
+      },
+      {
+        "label": "应付状态\n全部状态",
+        "value": "",
+        "checked": false
+      },
+      {
+        "label": "费用类型\n全部类型",
+        "value": "",
+        "checked": false
+      },
+      {
+        "label": "合作伙伴标识",
+        "value": "",
+        "checked": false
+      },
+      {
+        "label": "出运单号",
+        "value": "",
+        "checked": false
+      }
+    ],
+    "rows": [
+      "QA261112-FEE01\t已付清\tQA261112 测试货代\tSP-DAEPEG\t货代费\tUSD 20.00\tUSD 0.00",
+      "QA261112-FEE01\tQA261112 测试货代\tSP-DAEPEG\t货代费\tUSD 20.00\tUSD 20.00\tUSD 0.00\t已付清"
+    ],
+    "rootOverflow": false,
+    "bundle": [
+      "http://localhost:8080/assets/index-DGfrbHCv.js"
+    ]
+  }
+]

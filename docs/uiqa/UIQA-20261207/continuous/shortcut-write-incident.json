@@ -1,0 +1,33 @@
+{
+  "url": "http://localhost:8080/",
+  "dialogs": [
+    "管理快捷入口\n快捷入口已添加\nUIQA 全字段未保存草稿 1440\n/masterdata/products\n删除\n名称\n目标页面\n选择目标页面\n商品资料\n供应商资料\n客户资料\n出口合同\n采购合同\nQC 中心\n我的 QC 任务\n跟单中心\n入仓\n财务摘要\n经营总览\n收款管理\n付款管理\n付费管理\n核销退税\n杂费管理\n结算核算\n报销管理\n口岸数据\n老板看板\n财务报表\n出口报价\n样品登记\n打样管理\n寄样管理\n合作伙伴\n单证资料\n出货明细\n采购询价\n开票通知\n入库计划\n组织管理\n出库计划\n货物出库\nMCP 接入\n库存盘点\n审计日志\n出口合同 · 待审批\n出口报价 · 待审批\n出货明细 · 待审批\n图标\n工作台\n待办\n单据\n日程\n包裹\n物流\n人员\n财务\n报表\n提醒\n排序\n关闭\n添加快捷入口"
+  ],
+  "shortcutRows": [
+    "UIQA 全字段未保存草稿 1440\n/masterdata/products\n删除"
+  ],
+  "shortcutButtons": [
+    "UIQA 全字段未保存草稿 1440"
+  ],
+  "status": "recovered_after_explicit_authorization",
+  "name": "UIQA 全字段未保存草稿 1440",
+  "target": "/masterdata/products",
+  "known_persisted_changes": 1,
+  "original_script_sha256": "06e778170f889b1c74e59235b458ca81d1359d3c2a8aae1b573fac74323c7832",
+  "root_cause": "未找到取消按钮时 findIndex 返回 -1，选择器 nth=-1 命中最后的添加快捷入口；通用 hidden 等待又被旧隐藏弹窗满足。",
+  "recovery": "仅在用户明确授权后，通过前端删除这一条；不批量清理。",
+  "recovery_date": "2026-12-09",
+  "recovery_authorization": {
+    "user_message": "允许",
+    "scope": "仅删除 UIQA 全字段未保存草稿 1440，目标 /masterdata/products，恢复原列表",
+    "consumed": true
+  },
+  "authorized_recovery_deletions": 1,
+  "shortcut_net_change": 0,
+  "recovery_evidence": [
+    "shortcut-recovery-before.json",
+    "shortcut-recovery-after.json",
+    "shortcut-recovery-refreshed.json",
+    "screenshots/shortcut-recovery-refreshed.png"
+  ]
+}

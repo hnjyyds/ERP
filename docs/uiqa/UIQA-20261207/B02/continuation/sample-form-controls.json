@@ -1,0 +1,606 @@
+[
+  {
+    "route": "/sample/records",
+    "fields": [
+      {
+        "index": 0,
+        "id": "",
+        "role": null,
+        "aria": null,
+        "label": "样品编号",
+        "type": "text",
+        "value": "",
+        "readonly": true
+      },
+      {
+        "index": 1,
+        "id": "sample-record-type",
+        "role": "combobox",
+        "aria": null,
+        "label": "样品分类\n确认样",
+        "type": "search",
+        "value": "",
+        "readonly": true
+      },
+      {
+        "index": 2,
+        "id": "sample-record-status",
+        "role": "combobox",
+        "aria": null,
+        "label": "样品状态\n已登记",
+        "type": "search",
+        "value": "",
+        "readonly": true
+      },
+      {
+        "index": 3,
+        "id": "",
+        "role": null,
+        "aria": null,
+        "label": "收样数量",
+        "type": "number",
+        "value": "1",
+        "readonly": false
+      },
+      {
+        "index": 4,
+        "id": "",
+        "role": null,
+        "aria": null,
+        "label": "收样日期",
+        "type": "date",
+        "value": "2026-12-07",
+        "readonly": false
+      },
+      {
+        "index": 5,
+        "id": "",
+        "role": null,
+        "aria": null,
+        "label": "提交日期",
+        "type": "date",
+        "value": "2026-12-07",
+        "readonly": false
+      },
+      {
+        "index": 6,
+        "id": "_r_p_",
+        "role": "combobox",
+        "aria": "产品",
+        "label": "产品\n输入关键词搜索",
+        "type": "search",
+        "value": "",
+        "readonly": false
+      },
+      {
+        "index": 7,
+        "id": "",
+        "role": null,
+        "aria": null,
+        "label": "客户货号",
+        "type": "text",
+        "value": "",
+        "readonly": false
+      },
+      {
+        "index": 8,
+        "id": "",
+        "role": null,
+        "aria": null,
+        "label": "供应商货号",
+        "type": "text",
+        "value": "",
+        "readonly": false
+      },
+      {
+        "index": 9,
+        "id": "_r_r_",
+        "role": "combobox",
+        "aria": "客户",
+        "label": "客户\n输入关键词搜索",
+        "type": "search",
+        "value": "",
+        "readonly": false
+      },
+      {
+        "index": 10,
+        "id": "_r_t_",
+        "role": "combobox",
+        "aria": "供应商",
+        "label": "供应商\n输入关键词搜索",
+        "type": "search",
+        "value": "",
+        "readonly": false
+      },
+      {
+        "index": 11,
+        "id": "",
+        "role": null,
+        "aria": null,
+        "label": "采购合同号",
+        "type": "text",
+        "value": "",
+        "readonly": false
+      },
+      {
+        "index": 12,
+        "id": "",
+        "role": null,
+        "aria": null,
+        "label": "单位",
+        "type": "text",
+        "value": "pcs",
+        "readonly": false
+      },
+      {
+        "index": 13,
+        "id": "sample-record-source-type",
+        "role": "combobox",
+        "aria": null,
+        "label": "样品来源\n打样单",
+        "type": "search",
+        "value": "",
+        "readonly": true
+      },
+      {
+        "index": 14,
+        "id": "",
+        "role": null,
+        "aria": null,
+        "label": "来源单号",
+        "type": "text",
+        "value": "",
+        "readonly": false
+      },
+      {
+        "index": 15,
+        "id": "",
+        "role": null,
+        "aria": null,
+        "label": "样品说明",
+        "type": "textarea",
+        "value": "",
+        "readonly": false
+      },
+      {
+        "index": 16,
+        "id": "",
+        "role": null,
+        "aria": "上传图片",
+        "type": "file",
+        "value": "",
+        "readonly": false
+      },
+      {
+        "index": 17,
+        "id": "",
+        "role": null,
+        "aria": null,
+        "label": "图片说明",
+        "type": "text",
+        "value": "",
+        "readonly": false
+      }
+    ]
+  },
+  {
+    "route": "/sample/requests",
+    "fields": [
+      {
+        "index": 0,
+        "id": "",
+        "role": null,
+        "aria": null,
+        "label": "打样单号",
+        "type": "text",
+        "value": "",
+        "readonly": true
+      },
+      {
+        "index": 1,
+        "id": "sample-request-status",
+        "role": "combobox",
+        "aria": null,
+        "label": "打样状态\n草稿",
+        "type": "search",
+        "value": "",
+        "readonly": true
+      },
+      {
+        "index": 2,
+        "id": "_r_j_",
+        "role": "combobox",
+        "aria": "关联报价",
+        "label": "关联报价\n输入关键词搜索",
+        "type": "search",
+        "value": "",
+        "readonly": false
+      },
+      {
+        "index": 3,
+        "id": "",
+        "role": null,
+        "aria": null,
+        "label": "打样日期",
+        "type": "date",
+        "value": "2026-12-07",
+        "readonly": false
+      },
+      {
+        "index": 4,
+        "id": "",
+        "role": null,
+        "aria": null,
+        "label": "要求完成日期",
+        "type": "date",
+        "value": "2026-12-07",
+        "readonly": false
+      },
+      {
+        "index": 5,
+        "id": "_r_l_",
+        "role": "combobox",
+        "aria": "打样客户",
+        "label": "打样客户\n输入关键词搜索",
+        "type": "search",
+        "value": "",
+        "readonly": false
+      },
+      {
+        "index": 6,
+        "id": "_r_n_",
+        "role": "combobox",
+        "aria": "打样产品",
+        "label": "打样产品\n输入关键词搜索",
+        "type": "search",
+        "value": "",
+        "readonly": false
+      },
+      {
+        "index": 7,
+        "id": "_r_p_",
+        "role": "combobox",
+        "aria": "供应商",
+        "label": "供应商\n输入关键词搜索",
+        "type": "search",
+        "value": "",
+        "readonly": false
+      },
+      {
+        "index": 8,
+        "id": "sample-request-destination",
+        "role": "combobox",
+        "aria": null,
+        "label": "打样去向\n内部打样",
+        "type": "search",
+        "value": "",
+        "readonly": true
+      },
+      {
+        "index": 9,
+        "id": "",
+        "role": null,
+        "aria": null,
+        "label": "客户打样要求",
+        "type": "textarea",
+        "value": "",
+        "readonly": false
+      },
+      {
+        "index": 10,
+        "id": "",
+        "role": null,
+        "aria": null,
+        "label": "明细产品编号",
+        "type": "text",
+        "value": "",
+        "readonly": false
+      },
+      {
+        "index": 11,
+        "id": "",
+        "role": null,
+        "aria": null,
+        "label": "明细产品名称",
+        "type": "text",
+        "value": "",
+        "readonly": false
+      },
+      {
+        "index": 12,
+        "id": "",
+        "role": null,
+        "aria": null,
+        "label": "明细规格",
+        "type": "text",
+        "value": "",
+        "readonly": false
+      },
+      {
+        "index": 13,
+        "id": "",
+        "role": null,
+        "aria": null,
+        "label": "明细数量",
+        "type": "number",
+        "value": "1",
+        "readonly": false
+      },
+      {
+        "index": 14,
+        "id": "",
+        "role": null,
+        "aria": null,
+        "label": "明细单位",
+        "type": "text",
+        "value": "pcs",
+        "readonly": false
+      },
+      {
+        "index": 15,
+        "id": "",
+        "role": null,
+        "aria": null,
+        "label": "明细要求",
+        "type": "textarea",
+        "value": "",
+        "readonly": false
+      }
+    ]
+  },
+  {
+    "route": "/sample/deliveries",
+    "fields": [
+      {
+        "index": 0,
+        "id": "",
+        "role": null,
+        "aria": null,
+        "label": "寄样单号",
+        "type": "text",
+        "value": "",
+        "readonly": true
+      },
+      {
+        "index": 1,
+        "id": "",
+        "role": null,
+        "aria": null,
+        "label": "寄样日期",
+        "type": "date",
+        "value": "2026-12-07",
+        "readonly": false
+      },
+      {
+        "index": 2,
+        "id": "_r_h_",
+        "role": "combobox",
+        "aria": "客户",
+        "label": "客户\n搜索客户编号或名称",
+        "type": "search",
+        "value": "",
+        "readonly": false
+      },
+      {
+        "index": 3,
+        "id": "",
+        "role": null,
+        "aria": null,
+        "label": "供应商",
+        "type": "text",
+        "value": "",
+        "readonly": false
+      },
+      {
+        "index": 4,
+        "id": "",
+        "role": null,
+        "aria": null,
+        "label": "工厂",
+        "type": "text",
+        "value": "",
+        "readonly": false
+      },
+      {
+        "index": 5,
+        "id": "",
+        "role": null,
+        "aria": null,
+        "label": "收件人",
+        "type": "text",
+        "value": "",
+        "readonly": false
+      },
+      {
+        "index": 6,
+        "id": "",
+        "role": null,
+        "aria": null,
+        "label": "收件公司",
+        "type": "text",
+        "value": "",
+        "readonly": false
+      },
+      {
+        "index": 7,
+        "id": "",
+        "role": null,
+        "aria": null,
+        "label": "收件地址",
+        "type": "text",
+        "value": "",
+        "readonly": false
+      },
+      {
+        "index": 8,
+        "id": "",
+        "role": null,
+        "aria": null,
+        "label": "快递公司",
+        "type": "text",
+        "value": "DHL",
+        "readonly": false
+      },
+      {
+        "index": 9,
+        "id": "",
+        "role": null,
+        "aria": null,
+        "label": "快递单号",
+        "type": "text",
+        "value": "",
+        "readonly": false
+      },
+      {
+        "index": 10,
+        "id": "_r_j_",
+        "role": "combobox",
+        "aria": "关联报价",
+        "label": "关联报价\n输入关键词搜索",
+        "type": "search",
+        "value": "",
+        "readonly": false
+      },
+      {
+        "index": 11,
+        "id": "_r_l_",
+        "role": "combobox",
+        "aria": "样品登记",
+        "label": "样品登记\n输入关键词搜索",
+        "type": "search",
+        "value": "",
+        "readonly": false
+      },
+      {
+        "index": 12,
+        "id": "",
+        "role": null,
+        "aria": null,
+        "label": "样品编号",
+        "type": "text",
+        "value": "",
+        "readonly": true
+      },
+      {
+        "index": 13,
+        "id": "",
+        "role": null,
+        "aria": null,
+        "label": "样品分类",
+        "type": "text",
+        "value": "确认样",
+        "readonly": true
+      },
+      {
+        "index": 14,
+        "id": "",
+        "role": null,
+        "aria": null,
+        "label": "产品编号",
+        "type": "text",
+        "value": "",
+        "readonly": true
+      },
+      {
+        "index": 15,
+        "id": "",
+        "role": null,
+        "aria": null,
+        "label": "产品名称",
+        "type": "text",
+        "value": "",
+        "readonly": true
+      },
+      {
+        "index": 16,
+        "id": "",
+        "role": null,
+        "aria": null,
+        "label": "寄样数量",
+        "type": "number",
+        "value": "1",
+        "readonly": false
+      },
+      {
+        "index": 17,
+        "id": "",
+        "role": null,
+        "aria": null,
+        "label": "单位",
+        "type": "text",
+        "value": "pcs",
+        "readonly": true
+      },
+      {
+        "index": 18,
+        "id": "",
+        "role": null,
+        "aria": null,
+        "label": "明细备注",
+        "type": "text",
+        "value": "",
+        "readonly": false
+      },
+      {
+        "index": 19,
+        "id": "sample-delivery-fee-type",
+        "role": "combobox",
+        "aria": null,
+        "label": "费用类型\n快递费",
+        "type": "search",
+        "value": "",
+        "readonly": true
+      },
+      {
+        "index": 20,
+        "id": "",
+        "role": null,
+        "aria": null,
+        "label": "金额",
+        "type": "number",
+        "value": "0.00",
+        "readonly": false
+      },
+      {
+        "index": 21,
+        "id": "",
+        "role": null,
+        "aria": null,
+        "label": "币种",
+        "type": "text",
+        "value": "USD",
+        "readonly": false
+      },
+      {
+        "index": 22,
+        "id": "sample-delivery-fee-payer",
+        "role": "combobox",
+        "aria": null,
+        "label": "承担方\n公司承担",
+        "type": "search",
+        "value": "",
+        "readonly": true
+      },
+      {
+        "index": 23,
+        "id": "",
+        "role": null,
+        "aria": null,
+        "label": "费用备注",
+        "type": "text",
+        "value": "",
+        "readonly": false
+      },
+      {
+        "index": 24,
+        "id": "sample-delivery-remark",
+        "role": null,
+        "aria": null,
+        "label": "寄样备注",
+        "type": "textarea",
+        "value": "",
+        "readonly": false
+      }
+    ]
+  }
+]

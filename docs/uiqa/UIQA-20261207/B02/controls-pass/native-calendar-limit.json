@@ -1,0 +1,19 @@
+{
+  "result": "未测",
+  "route": "/sample/requests",
+  "viewport": [
+    1440,
+    900
+  ],
+  "actions": [
+    "聚焦日期输入并按 Alt+ArrowDown",
+    "尝试使用可访问树中的显示日期选择器入口",
+    "按实际输入框右侧日历图标位置点击"
+  ],
+  "observed": "日期输入获得焦点；未可靠取得原生日历弹层的月份、星期和边界。未确认是独立浏览器表面还是未展开，不判定为产品缺陷。",
+  "prior_evidence": "../continuation/date-filters.json：日期分段键盘输入、查询、刷新及重置已实际验证",
+  "screenshots": [
+    "screenshots/native-calendar-initial.png",
+    "screenshots/native-calendar-open.png"
+  ]
+}

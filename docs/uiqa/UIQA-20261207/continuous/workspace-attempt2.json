@@ -1,0 +1,2334 @@
+[
+  {
+    "id": "home-default-1440",
+    "url": "http://localhost:8080/",
+    "viewport": [
+      1440,
+      900
+    ],
+    "scroll": [
+      0,
+      209
+    ],
+    "rootOverflow": false,
+    "bodyText": "业务模块\n\n工作台\n44\n待办\n4\n今日日程\n0\n未读消息\n44\n公告\n1\n快捷入口\n管理快捷入口\n推荐入口\n商品资料\n供应商资料\n客户资料\n出口合同\n今日优先处理\n全局待办\n逾期 3\n查看全部\n采购跟单 PC-HR36RU · 确认样提交日期\n已逾期\n\nQA261112 测试供应商\n\n来源：跟单\n截止：2026-11-15 17:00\n去处理\n采购跟单 PC-HR36RU · 大货样提交日期\n已逾期\n\nQA261112 测试供应商\n\n来源：跟单\n截止：2026-11-19 17:00\n去处理\n采购跟单 PC-HR36RU · 出库日期\n已逾期\n\nQA261112 测试供应商\n\n来源：跟单\n截止：2026-12-07 17:00\n去处理\n我的日程\n新增日程\n查看全部\n19:00\n2026-11-12\n已结束\nQA261112 测试日程\nQA261112\n12:00\n2026-11-13\n已结束\n测试日程\n12:00 至 13:00\n04:00\n2026-11-15\n已结束\n测试\n04:00 至 05:00\n消息\n查看全部\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「出库日期」已逾期 1 天，请尽快更新进度\n高优先级\n处理\n公司公告\n发布公告\n查看全部\n外贸业务系统启动\n\n请关注采购跟单、QC 查验和仓库入出库提醒。",
+    "bundle": [
+      "http://localhost:8080/assets/index-D23EWYHK.js"
+    ],
+    "dialogs": [],
+    "fields": [],
+    "controls": [
+      {
+        "text": "通知",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 1340,
+          "y": 13.3203125,
+          "width": 38,
+          "height": 38,
+          "top": 13.3203125,
+          "right": 1378,
+          "bottom": 51.3203125,
+          "left": 1340
+        },
+        "color": "rgb(140, 143, 156)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(140, 143, 156) none 3px"
+      },
+      {
+        "text": "系统设置",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 1378,
+          "y": 13.3203125,
+          "width": 38,
+          "height": 38,
+          "top": 13.3203125,
+          "right": 1416,
+          "bottom": 51.3203125,
+          "left": 1378
+        },
+        "color": "rgb(140, 143, 156)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(140, 143, 156) none 3px"
+      },
+      {
+        "text": "待办\n4",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 265,
+          "y": -130.3515625,
+          "width": 286.75,
+          "height": 72,
+          "top": -130.3515625,
+          "right": 551.75,
+          "bottom": -58.3515625,
+          "left": 265
+        },
+        "color": "rgb(32, 36, 44)",
+        "background": "rgb(255, 255, 255)",
+        "opacity": "1",
+        "outline": "rgb(32, 36, 44) none 3px"
+      },
+      {
+        "text": "今日日程\n0",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 552.75,
+          "y": -130.3515625,
+          "width": 286.75,
+          "height": 72,
+          "top": -130.3515625,
+          "right": 839.5,
+          "bottom": -58.3515625,
+          "left": 552.75
+        },
+        "color": "rgb(32, 36, 44)",
+        "background": "rgb(255, 255, 255)",
+        "opacity": "1",
+        "outline": "rgb(32, 36, 44) none 3px"
+      },
+      {
+        "text": "未读消息\n44",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 840.5,
+          "y": -130.3515625,
+          "width": 286.75,
+          "height": 72,
+          "top": -130.3515625,
+          "right": 1127.25,
+          "bottom": -58.3515625,
+          "left": 840.5
+        },
+        "color": "rgb(32, 36, 44)",
+        "background": "rgb(255, 255, 255)",
+        "opacity": "1",
+        "outline": "rgb(32, 36, 44) none 3px"
+      },
+      {
+        "text": "公告\n1",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 1128.25,
+          "y": -130.3515625,
+          "width": 286.75,
+          "height": 72,
+          "top": -130.3515625,
+          "right": 1415,
+          "bottom": -58.3515625,
+          "left": 1128.25
+        },
+        "color": "rgb(32, 36, 44)",
+        "background": "rgb(255, 255, 255)",
+        "opacity": "1",
+        "outline": "rgb(32, 36, 44) none 3px"
+      },
+      {
+        "text": "管理快捷入口",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 1288.484375,
+          "y": -14.3515625,
+          "width": 110.515625,
+          "height": 28,
+          "top": -14.3515625,
+          "right": 1399,
+          "bottom": 13.6484375,
+          "left": 1288.484375
+        },
+        "color": "rgb(49, 91, 214)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(49, 91, 214) none 3px"
+      },
+      {
+        "text": "商品资料",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 281,
+          "y": 61.4453125,
+          "width": 80.484375,
+          "height": 44,
+          "top": 61.4453125,
+          "right": 361.484375,
+          "bottom": 105.4453125,
+          "left": 281
+        },
+        "color": "rgb(29, 33, 41)",
+        "background": "rgba(255, 254, 251, 0.86)",
+        "opacity": "1",
+        "outline": "rgb(29, 33, 41) none 3px"
+      },
+      {
+        "text": "供应商资料",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 371.484375,
+          "y": 61.4453125,
+          "width": 92.109375,
+          "height": 44,
+          "top": 61.4453125,
+          "right": 463.59375,
+          "bottom": 105.4453125,
+          "left": 371.484375
+        },
+        "color": "rgb(29, 33, 41)",
+        "background": "rgba(255, 254, 251, 0.86)",
+        "opacity": "1",
+        "outline": "rgb(29, 33, 41) none 3px"
+      },
+      {
+        "text": "客户资料",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 473.59375,
+          "y": 61.4453125,
+          "width": 80.484375,
+          "height": 44,
+          "top": 61.4453125,
+          "right": 554.078125,
+          "bottom": 105.4453125,
+          "left": 473.59375
+        },
+        "color": "rgb(29, 33, 41)",
+        "background": "rgba(255, 254, 251, 0.86)",
+        "opacity": "1",
+        "outline": "rgb(29, 33, 41) none 3px"
+      },
+      {
+        "text": "出口合同",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 564.078125,
+          "y": 61.4453125,
+          "width": 80.484375,
+          "height": 44,
+          "top": 61.4453125,
+          "right": 644.5625,
+          "bottom": 105.4453125,
+          "left": 564.078125
+        },
+        "color": "rgb(29, 33, 41)",
+        "background": "rgba(255, 254, 251, 0.86)",
+        "opacity": "1",
+        "outline": "rgb(29, 33, 41) none 3px"
+      },
+      {
+        "text": "新增待办",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 882.78125,
+          "y": 164.4453125,
+          "width": 30,
+          "height": 30,
+          "top": 164.4453125,
+          "right": 912.78125,
+          "bottom": 194.4453125,
+          "left": 882.78125
+        },
+        "color": "rgb(140, 143, 156)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(140, 143, 156) none 3px"
+      },
+      {
+        "text": "查看全部",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 920.78125,
+          "y": 165.4453125,
+          "width": 65.015625,
+          "height": 28,
+          "top": 165.4453125,
+          "right": 985.796875,
+          "bottom": 193.4453125,
+          "left": 920.78125
+        },
+        "color": "rgb(49, 91, 214)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(49, 91, 214) none 3px"
+      },
+      {
+        "text": "去处理",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 911.0390625,
+          "y": 244.4453125,
+          "width": 62.7578125,
+          "height": 32,
+          "top": 244.4453125,
+          "right": 973.796875,
+          "bottom": 276.4453125,
+          "left": 911.0390625
+        },
+        "color": "rgb(40, 76, 184)",
+        "background": "rgb(255, 255, 255)",
+        "opacity": "1",
+        "outline": "rgb(40, 76, 184) none 3px"
+      },
+      {
+        "text": "去处理",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 911.0390625,
+          "y": 335.4453125,
+          "width": 62.7578125,
+          "height": 32,
+          "top": 335.4453125,
+          "right": 973.796875,
+          "bottom": 367.4453125,
+          "left": 911.0390625
+        },
+        "color": "rgb(40, 76, 184)",
+        "background": "rgb(255, 255, 255)",
+        "opacity": "1",
+        "outline": "rgb(40, 76, 184) none 3px"
+      },
+      {
+        "text": "去处理",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 911.0390625,
+          "y": 426.4453125,
+          "width": 62.7578125,
+          "height": 32,
+          "top": 426.4453125,
+          "right": 973.796875,
+          "bottom": 458.4453125,
+          "left": 911.0390625
+        },
+        "color": "rgb(40, 76, 184)",
+        "background": "rgb(255, 255, 255)",
+        "opacity": "1",
+        "outline": "rgb(40, 76, 184) none 3px"
+      },
+      {
+        "text": "新增日程",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 826.765625,
+          "y": 547.4453125,
+          "width": 86.015625,
+          "height": 28,
+          "top": 547.4453125,
+          "right": 912.78125,
+          "bottom": 575.4453125,
+          "left": 826.765625
+        },
+        "color": "rgb(49, 91, 214)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(49, 91, 214) none 3px"
+      },
+      {
+        "text": "查看全部",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 920.78125,
+          "y": 547.4453125,
+          "width": 65.015625,
+          "height": 28,
+          "top": 547.4453125,
+          "right": 985.796875,
+          "bottom": 575.4453125,
+          "left": 920.78125
+        },
+        "color": "rgb(49, 91, 214)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(49, 91, 214) none 3px"
+      },
+      {
+        "text": "QA261112 测试日程",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 283,
+          "y": 597.4453125,
+          "width": 702.796875,
+          "height": 86,
+          "top": 597.4453125,
+          "right": 985.796875,
+          "bottom": 683.4453125,
+          "left": 283
+        },
+        "color": "rgb(32, 36, 44)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(32, 36, 44) none 3px"
+      },
+      {
+        "text": "测试日程",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 283,
+          "y": 685.4453125,
+          "width": 702.796875,
+          "height": 86,
+          "top": 685.4453125,
+          "right": 985.796875,
+          "bottom": 771.4453125,
+          "left": 283
+        },
+        "color": "rgb(32, 36, 44)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(32, 36, 44) none 3px"
+      },
+      {
+        "text": "测试",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 283,
+          "y": 773.4453125,
+          "width": 702.796875,
+          "height": 86,
+          "top": 773.4453125,
+          "right": 985.796875,
+          "bottom": 859.4453125,
+          "left": 283
+        },
+        "color": "rgb(32, 36, 44)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(32, 36, 44) none 3px"
+      },
+      {
+        "text": "查看全部",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 1333.9765625,
+          "y": 165.4453125,
+          "width": 65.015625,
+          "height": 28,
+          "top": 165.4453125,
+          "right": 1398.9921875,
+          "bottom": 193.4453125,
+          "left": 1333.9765625
+        },
+        "color": "rgb(49, 91, 214)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(49, 91, 214) none 3px"
+      },
+      {
+        "text": "处理",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 1335.484375,
+          "y": 228.4453125,
+          "width": 50.5078125,
+          "height": 34,
+          "top": 228.4453125,
+          "right": 1385.9921875,
+          "bottom": 262.4453125,
+          "left": 1335.484375
+        },
+        "color": "rgb(123, 92, 34)",
+        "background": "rgba(255, 255, 255, 0.9)",
+        "opacity": "1",
+        "outline": "rgb(123, 92, 34) none 3px"
+      },
+      {
+        "text": "发布公告",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 1239.9609375,
+          "y": 547.4453125,
+          "width": 86.015625,
+          "height": 28,
+          "top": 547.4453125,
+          "right": 1325.9765625,
+          "bottom": 575.4453125,
+          "left": 1239.9609375
+        },
+        "color": "rgb(49, 91, 214)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(49, 91, 214) none 3px"
+      },
+      {
+        "text": "查看全部",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 1333.9765625,
+          "y": 547.4453125,
+          "width": 65.015625,
+          "height": 28,
+          "top": 547.4453125,
+          "right": 1398.9921875,
+          "bottom": 575.4453125,
+          "left": 1333.9765625
+        },
+        "color": "rgb(49, 91, 214)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(49, 91, 214) none 3px"
+      }
+    ],
+    "active": {
+      "tag": "A",
+      "name": "工作台",
+      "outline": "color(srgb 0.192157 0.356863 0.839216 / 0.18) solid 2px"
+    },
+    "rows": [],
+    "cards": [
+      "采购跟单 PC-HR36RU · 确认样提交日期\n已逾期\n\nQA261112 测试供应商\n\n来源：跟单\n截止：2026-11-15 17:00\n去处理",
+      "采购跟单 PC-HR36RU · 大货样提交日期\n已逾期\n\nQA261112 测试供应商\n\n来源：跟单\n截止：2026-11-19 17:00\n去处理",
+      "采购跟单 PC-HR36RU · 出库日期\n已逾期\n\nQA261112 测试供应商\n\n来源：跟单\n截止：2026-12-07 17:00\n去处理",
+      "外贸业务系统启动\n\n请关注采购跟单、QC 查验和仓库入出库提醒。"
+    ]
+  },
+  {
+    "id": "home-bottom-1440",
+    "url": "http://localhost:8080/",
+    "viewport": [
+      1440,
+      900
+    ],
+    "scroll": [
+      0,
+      209
+    ],
+    "rootOverflow": false,
+    "bodyText": "业务模块\n\n工作台\n44\n待办\n4\n今日日程\n0\n未读消息\n44\n公告\n1\n快捷入口\n管理快捷入口\n推荐入口\n商品资料\n供应商资料\n客户资料\n出口合同\n今日优先处理\n全局待办\n逾期 3\n查看全部\n采购跟单 PC-HR36RU · 确认样提交日期\n已逾期\n\nQA261112 测试供应商\n\n来源：跟单\n截止：2026-11-15 17:00\n去处理\n采购跟单 PC-HR36RU · 大货样提交日期\n已逾期\n\nQA261112 测试供应商\n\n来源：跟单\n截止：2026-11-19 17:00\n去处理\n采购跟单 PC-HR36RU · 出库日期\n已逾期\n\nQA261112 测试供应商\n\n来源：跟单\n截止：2026-12-07 17:00\n去处理\n我的日程\n新增日程\n查看全部\n19:00\n2026-11-12\n已结束\nQA261112 测试日程\nQA261112\n12:00\n2026-11-13\n已结束\n测试日程\n12:00 至 13:00\n04:00\n2026-11-15\n已结束\n测试\n04:00 至 05:00\n消息\n查看全部\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「出库日期」已逾期 1 天，请尽快更新进度\n高优先级\n处理\n公司公告\n发布公告\n查看全部\n外贸业务系统启动\n\n请关注采购跟单、QC 查验和仓库入出库提醒。",
+    "bundle": [
+      "http://localhost:8080/assets/index-D23EWYHK.js"
+    ],
+    "dialogs": [],
+    "fields": [],
+    "controls": [
+      {
+        "text": "通知",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 1340,
+          "y": 13.3203125,
+          "width": 38,
+          "height": 38,
+          "top": 13.3203125,
+          "right": 1378,
+          "bottom": 51.3203125,
+          "left": 1340
+        },
+        "color": "rgb(140, 143, 156)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(140, 143, 156) none 3px"
+      },
+      {
+        "text": "系统设置",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 1378,
+          "y": 13.3203125,
+          "width": 38,
+          "height": 38,
+          "top": 13.3203125,
+          "right": 1416,
+          "bottom": 51.3203125,
+          "left": 1378
+        },
+        "color": "rgb(140, 143, 156)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(140, 143, 156) none 3px"
+      },
+      {
+        "text": "待办\n4",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 265,
+          "y": -130.3515625,
+          "width": 286.75,
+          "height": 72,
+          "top": -130.3515625,
+          "right": 551.75,
+          "bottom": -58.3515625,
+          "left": 265
+        },
+        "color": "rgb(32, 36, 44)",
+        "background": "rgb(255, 255, 255)",
+        "opacity": "1",
+        "outline": "rgb(32, 36, 44) none 3px"
+      },
+      {
+        "text": "今日日程\n0",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 552.75,
+          "y": -130.3515625,
+          "width": 286.75,
+          "height": 72,
+          "top": -130.3515625,
+          "right": 839.5,
+          "bottom": -58.3515625,
+          "left": 552.75
+        },
+        "color": "rgb(32, 36, 44)",
+        "background": "rgb(255, 255, 255)",
+        "opacity": "1",
+        "outline": "rgb(32, 36, 44) none 3px"
+      },
+      {
+        "text": "未读消息\n44",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 840.5,
+          "y": -130.3515625,
+          "width": 286.75,
+          "height": 72,
+          "top": -130.3515625,
+          "right": 1127.25,
+          "bottom": -58.3515625,
+          "left": 840.5
+        },
+        "color": "rgb(32, 36, 44)",
+        "background": "rgb(255, 255, 255)",
+        "opacity": "1",
+        "outline": "rgb(32, 36, 44) none 3px"
+      },
+      {
+        "text": "公告\n1",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 1128.25,
+          "y": -130.3515625,
+          "width": 286.75,
+          "height": 72,
+          "top": -130.3515625,
+          "right": 1415,
+          "bottom": -58.3515625,
+          "left": 1128.25
+        },
+        "color": "rgb(32, 36, 44)",
+        "background": "rgb(255, 255, 255)",
+        "opacity": "1",
+        "outline": "rgb(32, 36, 44) none 3px"
+      },
+      {
+        "text": "管理快捷入口",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 1288.484375,
+          "y": -14.3515625,
+          "width": 110.515625,
+          "height": 28,
+          "top": -14.3515625,
+          "right": 1399,
+          "bottom": 13.6484375,
+          "left": 1288.484375
+        },
+        "color": "rgb(49, 91, 214)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(49, 91, 214) none 3px"
+      },
+      {
+        "text": "商品资料",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 281,
+          "y": 61.4453125,
+          "width": 80.484375,
+          "height": 44,
+          "top": 61.4453125,
+          "right": 361.484375,
+          "bottom": 105.4453125,
+          "left": 281
+        },
+        "color": "rgb(29, 33, 41)",
+        "background": "rgba(255, 254, 251, 0.86)",
+        "opacity": "1",
+        "outline": "rgb(29, 33, 41) none 3px"
+      },
+      {
+        "text": "供应商资料",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 371.484375,
+          "y": 61.4453125,
+          "width": 92.109375,
+          "height": 44,
+          "top": 61.4453125,
+          "right": 463.59375,
+          "bottom": 105.4453125,
+          "left": 371.484375
+        },
+        "color": "rgb(29, 33, 41)",
+        "background": "rgba(255, 254, 251, 0.86)",
+        "opacity": "1",
+        "outline": "rgb(29, 33, 41) none 3px"
+      },
+      {
+        "text": "客户资料",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 473.59375,
+          "y": 61.4453125,
+          "width": 80.484375,
+          "height": 44,
+          "top": 61.4453125,
+          "right": 554.078125,
+          "bottom": 105.4453125,
+          "left": 473.59375
+        },
+        "color": "rgb(29, 33, 41)",
+        "background": "rgba(255, 254, 251, 0.86)",
+        "opacity": "1",
+        "outline": "rgb(29, 33, 41) none 3px"
+      },
+      {
+        "text": "出口合同",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 564.078125,
+          "y": 61.4453125,
+          "width": 80.484375,
+          "height": 44,
+          "top": 61.4453125,
+          "right": 644.5625,
+          "bottom": 105.4453125,
+          "left": 564.078125
+        },
+        "color": "rgb(29, 33, 41)",
+        "background": "rgba(255, 254, 251, 0.86)",
+        "opacity": "1",
+        "outline": "rgb(29, 33, 41) none 3px"
+      },
+      {
+        "text": "新增待办",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 882.78125,
+          "y": 164.4453125,
+          "width": 30,
+          "height": 30,
+          "top": 164.4453125,
+          "right": 912.78125,
+          "bottom": 194.4453125,
+          "left": 882.78125
+        },
+        "color": "rgb(140, 143, 156)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(140, 143, 156) none 3px"
+      },
+      {
+        "text": "查看全部",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 920.78125,
+          "y": 165.4453125,
+          "width": 65.015625,
+          "height": 28,
+          "top": 165.4453125,
+          "right": 985.796875,
+          "bottom": 193.4453125,
+          "left": 920.78125
+        },
+        "color": "rgb(49, 91, 214)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(49, 91, 214) none 3px"
+      },
+      {
+        "text": "去处理",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 911.0390625,
+          "y": 244.4453125,
+          "width": 62.7578125,
+          "height": 32,
+          "top": 244.4453125,
+          "right": 973.796875,
+          "bottom": 276.4453125,
+          "left": 911.0390625
+        },
+        "color": "rgb(40, 76, 184)",
+        "background": "rgb(255, 255, 255)",
+        "opacity": "1",
+        "outline": "rgb(40, 76, 184) none 3px"
+      },
+      {
+        "text": "去处理",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 911.0390625,
+          "y": 335.4453125,
+          "width": 62.7578125,
+          "height": 32,
+          "top": 335.4453125,
+          "right": 973.796875,
+          "bottom": 367.4453125,
+          "left": 911.0390625
+        },
+        "color": "rgb(40, 76, 184)",
+        "background": "rgb(255, 255, 255)",
+        "opacity": "1",
+        "outline": "rgb(40, 76, 184) none 3px"
+      },
+      {
+        "text": "去处理",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 911.0390625,
+          "y": 426.4453125,
+          "width": 62.7578125,
+          "height": 32,
+          "top": 426.4453125,
+          "right": 973.796875,
+          "bottom": 458.4453125,
+          "left": 911.0390625
+        },
+        "color": "rgb(40, 76, 184)",
+        "background": "rgb(255, 255, 255)",
+        "opacity": "1",
+        "outline": "rgb(40, 76, 184) none 3px"
+      },
+      {
+        "text": "新增日程",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 826.765625,
+          "y": 547.4453125,
+          "width": 86.015625,
+          "height": 28,
+          "top": 547.4453125,
+          "right": 912.78125,
+          "bottom": 575.4453125,
+          "left": 826.765625
+        },
+        "color": "rgb(49, 91, 214)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(49, 91, 214) none 3px"
+      },
+      {
+        "text": "查看全部",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 920.78125,
+          "y": 547.4453125,
+          "width": 65.015625,
+          "height": 28,
+          "top": 547.4453125,
+          "right": 985.796875,
+          "bottom": 575.4453125,
+          "left": 920.78125
+        },
+        "color": "rgb(49, 91, 214)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(49, 91, 214) none 3px"
+      },
+      {
+        "text": "QA261112 测试日程",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 283,
+          "y": 597.4453125,
+          "width": 702.796875,
+          "height": 86,
+          "top": 597.4453125,
+          "right": 985.796875,
+          "bottom": 683.4453125,
+          "left": 283
+        },
+        "color": "rgb(32, 36, 44)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(32, 36, 44) none 3px"
+      },
+      {
+        "text": "测试日程",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 283,
+          "y": 685.4453125,
+          "width": 702.796875,
+          "height": 86,
+          "top": 685.4453125,
+          "right": 985.796875,
+          "bottom": 771.4453125,
+          "left": 283
+        },
+        "color": "rgb(32, 36, 44)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(32, 36, 44) none 3px"
+      },
+      {
+        "text": "测试",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 283,
+          "y": 773.4453125,
+          "width": 702.796875,
+          "height": 86,
+          "top": 773.4453125,
+          "right": 985.796875,
+          "bottom": 859.4453125,
+          "left": 283
+        },
+        "color": "rgb(32, 36, 44)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(32, 36, 44) none 3px"
+      },
+      {
+        "text": "查看全部",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 1333.9765625,
+          "y": 165.4453125,
+          "width": 65.015625,
+          "height": 28,
+          "top": 165.4453125,
+          "right": 1398.9921875,
+          "bottom": 193.4453125,
+          "left": 1333.9765625
+        },
+        "color": "rgb(49, 91, 214)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(49, 91, 214) none 3px"
+      },
+      {
+        "text": "处理",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 1335.484375,
+          "y": 228.4453125,
+          "width": 50.5078125,
+          "height": 34,
+          "top": 228.4453125,
+          "right": 1385.9921875,
+          "bottom": 262.4453125,
+          "left": 1335.484375
+        },
+        "color": "rgb(123, 92, 34)",
+        "background": "rgba(255, 255, 255, 0.9)",
+        "opacity": "1",
+        "outline": "rgb(123, 92, 34) none 3px"
+      },
+      {
+        "text": "发布公告",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 1239.9609375,
+          "y": 547.4453125,
+          "width": 86.015625,
+          "height": 28,
+          "top": 547.4453125,
+          "right": 1325.9765625,
+          "bottom": 575.4453125,
+          "left": 1239.9609375
+        },
+        "color": "rgb(49, 91, 214)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(49, 91, 214) none 3px"
+      },
+      {
+        "text": "查看全部",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 1333.9765625,
+          "y": 547.4453125,
+          "width": 65.015625,
+          "height": 28,
+          "top": 547.4453125,
+          "right": 1398.9921875,
+          "bottom": 575.4453125,
+          "left": 1333.9765625
+        },
+        "color": "rgb(49, 91, 214)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgb(49, 91, 214) none 3px"
+      }
+    ],
+    "active": {
+      "tag": "A",
+      "name": "工作台",
+      "outline": "rgb(40, 76, 184) none 3px"
+    },
+    "rows": [],
+    "cards": [
+      "采购跟单 PC-HR36RU · 确认样提交日期\n已逾期\n\nQA261112 测试供应商\n\n来源：跟单\n截止：2026-11-15 17:00\n去处理",
+      "采购跟单 PC-HR36RU · 大货样提交日期\n已逾期\n\nQA261112 测试供应商\n\n来源：跟单\n截止：2026-11-19 17:00\n去处理",
+      "采购跟单 PC-HR36RU · 出库日期\n已逾期\n\nQA261112 测试供应商\n\n来源：跟单\n截止：2026-12-07 17:00\n去处理",
+      "外贸业务系统启动\n\n请关注采购跟单、QC 查验和仓库入出库提醒。"
+    ]
+  },
+  {
+    "id": "新增日程-open-1440",
+    "url": "http://localhost:8080/",
+    "viewport": [
+      1440,
+      900
+    ],
+    "scroll": [
+      0,
+      209
+    ],
+    "rootOverflow": false,
+    "bodyText": "新增日程\n标题\n开始\n结束\n备注\n取消\n新增日程",
+    "bundle": [
+      "http://localhost:8080/assets/index-D23EWYHK.js"
+    ],
+    "dialogs": [
+      {
+        "name": "_r_10_",
+        "rect": {
+          "x": 410,
+          "y": 264.1328125,
+          "width": 620,
+          "height": 371.734375,
+          "top": 264.1328125,
+          "right": 1030,
+          "bottom": 635.8671875,
+          "left": 410
+        },
+        "scrolls": []
+      }
+    ],
+    "fields": [
+      {
+        "label": "标题",
+        "value": "",
+        "type": "text",
+        "checked": false,
+        "rect": {
+          "x": 434,
+          "y": 346.0078125,
+          "width": 572,
+          "height": 36.421875,
+          "top": 346.0078125,
+          "right": 1006,
+          "bottom": 382.4296875,
+          "left": 434
+        }
+      },
+      {
+        "label": "开始",
+        "value": "2026-12-08T17:00",
+        "type": "datetime-local",
+        "checked": false,
+        "rect": {
+          "x": 434,
+          "y": 416.3046875,
+          "width": 281,
+          "height": 38.421875,
+          "top": 416.3046875,
+          "right": 715,
+          "bottom": 454.7265625,
+          "left": 434
+        }
+      },
+      {
+        "label": "结束",
+        "value": "2026-12-08T18:00",
+        "type": "datetime-local",
+        "checked": false,
+        "rect": {
+          "x": 725,
+          "y": 416.3046875,
+          "width": 281,
+          "height": 38.421875,
+          "top": 416.3046875,
+          "right": 1006,
+          "bottom": 454.7265625,
+          "left": 725
+        }
+      },
+      {
+        "label": "备注",
+        "value": "",
+        "type": "textarea",
+        "rect": {
+          "x": 434,
+          "y": 488.6015625,
+          "width": 572,
+          "height": 77.265625,
+          "top": 488.6015625,
+          "right": 1006,
+          "bottom": 565.8671875,
+          "left": 434
+        }
+      }
+    ],
+    "controls": [
+      {
+        "text": "Close",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 986,
+          "y": 276.1328125,
+          "width": 32,
+          "height": 32,
+          "top": 276.1328125,
+          "right": 1018,
+          "bottom": 308.1328125,
+          "left": 986
+        },
+        "color": "rgba(0, 0, 0, 0.45)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgba(0, 0, 0, 0.45) none 0px"
+      },
+      {
+        "text": "标题",
+        "tag": "INPUT",
+        "type": "text",
+        "disabled": false,
+        "rect": {
+          "x": 434,
+          "y": 346.0078125,
+          "width": 572,
+          "height": 36.421875,
+          "top": 346.0078125,
+          "right": 1006,
+          "bottom": 382.4296875,
+          "left": 434
+        },
+        "color": "rgb(32, 36, 44)",
+        "background": "rgba(255, 254, 251, 0.82)",
+        "opacity": "1",
+        "outline": "rgb(32, 36, 44) none 3px"
+      },
+      {
+        "text": "开始",
+        "tag": "INPUT",
+        "type": "datetime-local",
+        "disabled": false,
+        "rect": {
+          "x": 434,
+          "y": 416.3046875,
+          "width": 281,
+          "height": 38.421875,
+          "top": 416.3046875,
+          "right": 715,
+          "bottom": 454.7265625,
+          "left": 434
+        },
+        "color": "rgb(32, 36, 44)",
+        "background": "rgba(255, 254, 251, 0.82)",
+        "opacity": "1",
+        "outline": "rgb(32, 36, 44) none 3px"
+      },
+      {
+        "text": "结束",
+        "tag": "INPUT",
+        "type": "datetime-local",
+        "disabled": false,
+        "rect": {
+          "x": 725,
+          "y": 416.3046875,
+          "width": 281,
+          "height": 38.421875,
+          "top": 416.3046875,
+          "right": 1006,
+          "bottom": 454.7265625,
+          "left": 725
+        },
+        "color": "rgb(32, 36, 44)",
+        "background": "rgba(255, 254, 251, 0.82)",
+        "opacity": "1",
+        "outline": "rgb(32, 36, 44) none 3px"
+      },
+      {
+        "text": "备注",
+        "tag": "TEXTAREA",
+        "type": "textarea",
+        "disabled": false,
+        "rect": {
+          "x": 434,
+          "y": 488.6015625,
+          "width": 572,
+          "height": 77.265625,
+          "top": 488.6015625,
+          "right": 1006,
+          "bottom": 565.8671875,
+          "left": 434
+        },
+        "color": "rgb(32, 36, 44)",
+        "background": "rgba(255, 254, 251, 0.82)",
+        "opacity": "1",
+        "outline": "rgb(32, 36, 44) none 3px"
+      },
+      {
+        "text": "取消",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 838.3125,
+          "y": 579.8671875,
+          "width": 62.5625,
+          "height": 36,
+          "top": 579.8671875,
+          "right": 900.875,
+          "bottom": 615.8671875,
+          "left": 838.3125
+        },
+        "color": "rgb(95, 104, 117)",
+        "background": "rgba(255, 255, 255, 0.84)",
+        "opacity": "1",
+        "outline": "rgb(95, 104, 117) none 3px"
+      },
+      {
+        "text": "新增日程",
+        "tag": "BUTTON",
+        "type": "submit",
+        "disabled": false,
+        "rect": {
+          "x": 908.875,
+          "y": 579.8671875,
+          "width": 97.125,
+          "height": 36,
+          "top": 579.8671875,
+          "right": 1006,
+          "bottom": 615.8671875,
+          "left": 908.875
+        },
+        "color": "rgb(255, 255, 255)",
+        "background": "rgb(49, 91, 214)",
+        "opacity": "1",
+        "outline": "rgb(255, 255, 255) none 3px"
+      }
+    ],
+    "active": {
+      "tag": "DIV",
+      "name": "新增日程\n标题\n开始\n结束\n备注\n取消\n新增日程",
+      "outline": "rgba(0, 0, 0, 0.88) none 3px"
+    },
+    "rows": [],
+    "cards": []
+  },
+  {
+    "id": "新增日程-draft-1440",
+    "url": "http://localhost:8080/",
+    "viewport": [
+      1440,
+      900
+    ],
+    "scroll": [
+      0,
+      209
+    ],
+    "rootOverflow": false,
+    "bodyText": "新增日程\n标题\n开始\n结束\n备注\n取消\n新增日程",
+    "bundle": [
+      "http://localhost:8080/assets/index-D23EWYHK.js"
+    ],
+    "dialogs": [
+      {
+        "name": "_r_10_",
+        "rect": {
+          "x": 410,
+          "y": 264.1328125,
+          "width": 620,
+          "height": 371.734375,
+          "top": 264.1328125,
+          "right": 1030,
+          "bottom": 635.8671875,
+          "left": 410
+        },
+        "scrolls": []
+      }
+    ],
+    "fields": [
+      {
+        "label": "标题",
+        "value": "UIQA-CONTINUE-未提交-1440",
+        "type": "text",
+        "checked": false,
+        "rect": {
+          "x": 434,
+          "y": 346.0078125,
+          "width": 572,
+          "height": 36.421875,
+          "top": 346.0078125,
+          "right": 1006,
+          "bottom": 382.4296875,
+          "left": 434
+        }
+      },
+      {
+        "label": "开始",
+        "value": "2026-12-08T17:00",
+        "type": "datetime-local",
+        "checked": false,
+        "rect": {
+          "x": 434,
+          "y": 416.3046875,
+          "width": 281,
+          "height": 38.421875,
+          "top": 416.3046875,
+          "right": 715,
+          "bottom": 454.7265625,
+          "left": 434
+        }
+      },
+      {
+        "label": "结束",
+        "value": "2026-12-08T18:00",
+        "type": "datetime-local",
+        "checked": false,
+        "rect": {
+          "x": 725,
+          "y": 416.3046875,
+          "width": 281,
+          "height": 38.421875,
+          "top": 416.3046875,
+          "right": 1006,
+          "bottom": 454.7265625,
+          "left": 725
+        }
+      },
+      {
+        "label": "备注",
+        "value": "",
+        "type": "textarea",
+        "rect": {
+          "x": 434,
+          "y": 488.6015625,
+          "width": 572,
+          "height": 77.265625,
+          "top": 488.6015625,
+          "right": 1006,
+          "bottom": 565.8671875,
+          "left": 434
+        }
+      }
+    ],
+    "controls": [
+      {
+        "text": "Close",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 986,
+          "y": 276.1328125,
+          "width": 32,
+          "height": 32,
+          "top": 276.1328125,
+          "right": 1018,
+          "bottom": 308.1328125,
+          "left": 986
+        },
+        "color": "rgba(0, 0, 0, 0.45)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgba(0, 0, 0, 0.45) none 0px"
+      },
+      {
+        "text": "标题",
+        "tag": "INPUT",
+        "type": "text",
+        "disabled": false,
+        "rect": {
+          "x": 434,
+          "y": 346.0078125,
+          "width": 572,
+          "height": 36.421875,
+          "top": 346.0078125,
+          "right": 1006,
+          "bottom": 382.4296875,
+          "left": 434
+        },
+        "color": "rgb(32, 36, 44)",
+        "background": "rgba(255, 254, 251, 0.82)",
+        "opacity": "1",
+        "outline": "rgba(154, 91, 22, 0.18) solid 2px"
+      },
+      {
+        "text": "开始",
+        "tag": "INPUT",
+        "type": "datetime-local",
+        "disabled": false,
+        "rect": {
+          "x": 434,
+          "y": 416.3046875,
+          "width": 281,
+          "height": 38.421875,
+          "top": 416.3046875,
+          "right": 715,
+          "bottom": 454.7265625,
+          "left": 434
+        },
+        "color": "rgb(32, 36, 44)",
+        "background": "rgba(255, 254, 251, 0.82)",
+        "opacity": "1",
+        "outline": "rgb(32, 36, 44) none 3px"
+      },
+      {
+        "text": "结束",
+        "tag": "INPUT",
+        "type": "datetime-local",
+        "disabled": false,
+        "rect": {
+          "x": 725,
+          "y": 416.3046875,
+          "width": 281,
+          "height": 38.421875,
+          "top": 416.3046875,
+          "right": 1006,
+          "bottom": 454.7265625,
+          "left": 725
+        },
+        "color": "rgb(32, 36, 44)",
+        "background": "rgba(255, 254, 251, 0.82)",
+        "opacity": "1",
+        "outline": "rgb(32, 36, 44) none 3px"
+      },
+      {
+        "text": "备注",
+        "tag": "TEXTAREA",
+        "type": "textarea",
+        "disabled": false,
+        "rect": {
+          "x": 434,
+          "y": 488.6015625,
+          "width": 572,
+          "height": 77.265625,
+          "top": 488.6015625,
+          "right": 1006,
+          "bottom": 565.8671875,
+          "left": 434
+        },
+        "color": "rgb(32, 36, 44)",
+        "background": "rgba(255, 254, 251, 0.82)",
+        "opacity": "1",
+        "outline": "rgb(32, 36, 44) none 3px"
+      },
+      {
+        "text": "取消",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 838.3125,
+          "y": 579.8671875,
+          "width": 62.5625,
+          "height": 36,
+          "top": 579.8671875,
+          "right": 900.875,
+          "bottom": 615.8671875,
+          "left": 838.3125
+        },
+        "color": "rgb(95, 104, 117)",
+        "background": "rgba(255, 255, 255, 0.84)",
+        "opacity": "1",
+        "outline": "rgb(95, 104, 117) none 3px"
+      },
+      {
+        "text": "新增日程",
+        "tag": "BUTTON",
+        "type": "submit",
+        "disabled": false,
+        "rect": {
+          "x": 908.875,
+          "y": 579.8671875,
+          "width": 97.125,
+          "height": 36,
+          "top": 579.8671875,
+          "right": 1006,
+          "bottom": 615.8671875,
+          "left": 908.875
+        },
+        "color": "rgb(255, 255, 255)",
+        "background": "rgb(49, 91, 214)",
+        "opacity": "1",
+        "outline": "rgb(255, 255, 255) none 3px"
+      }
+    ],
+    "active": {
+      "tag": "INPUT",
+      "name": "标题",
+      "outline": "rgba(154, 91, 22, 0.18) solid 2px"
+    },
+    "rows": [],
+    "cards": []
+  },
+  {
+    "id": "新增日程-reopen-1440",
+    "url": "http://localhost:8080/",
+    "viewport": [
+      1440,
+      900
+    ],
+    "scroll": [
+      0,
+      209
+    ],
+    "rootOverflow": false,
+    "bodyText": "新增日程\n标题\n开始\n结束\n备注\n取消\n新增日程",
+    "bundle": [
+      "http://localhost:8080/assets/index-D23EWYHK.js"
+    ],
+    "dialogs": [
+      {
+        "name": "_r_10_",
+        "rect": {
+          "x": 410,
+          "y": 264.1328125,
+          "width": 620,
+          "height": 371.734375,
+          "top": 264.1328125,
+          "right": 1030,
+          "bottom": 635.8671875,
+          "left": 410
+        },
+        "scrolls": []
+      }
+    ],
+    "fields": [
+      {
+        "label": "标题",
+        "value": "",
+        "type": "text",
+        "checked": false,
+        "rect": {
+          "x": 434,
+          "y": 346.0078125,
+          "width": 572,
+          "height": 36.421875,
+          "top": 346.0078125,
+          "right": 1006,
+          "bottom": 382.4296875,
+          "left": 434
+        }
+      },
+      {
+        "label": "开始",
+        "value": "2026-12-08T17:00",
+        "type": "datetime-local",
+        "checked": false,
+        "rect": {
+          "x": 434,
+          "y": 416.3046875,
+          "width": 281,
+          "height": 38.421875,
+          "top": 416.3046875,
+          "right": 715,
+          "bottom": 454.7265625,
+          "left": 434
+        }
+      },
+      {
+        "label": "结束",
+        "value": "2026-12-08T18:00",
+        "type": "datetime-local",
+        "checked": false,
+        "rect": {
+          "x": 725,
+          "y": 416.3046875,
+          "width": 281,
+          "height": 38.421875,
+          "top": 416.3046875,
+          "right": 1006,
+          "bottom": 454.7265625,
+          "left": 725
+        }
+      },
+      {
+        "label": "备注",
+        "value": "",
+        "type": "textarea",
+        "rect": {
+          "x": 434,
+          "y": 488.6015625,
+          "width": 572,
+          "height": 77.265625,
+          "top": 488.6015625,
+          "right": 1006,
+          "bottom": 565.8671875,
+          "left": 434
+        }
+      }
+    ],
+    "controls": [
+      {
+        "text": "Close",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 986,
+          "y": 276.1328125,
+          "width": 32,
+          "height": 32,
+          "top": 276.1328125,
+          "right": 1018,
+          "bottom": 308.1328125,
+          "left": 986
+        },
+        "color": "rgba(0, 0, 0, 0.45)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgba(0, 0, 0, 0.45) none 0px"
+      },
+      {
+        "text": "标题",
+        "tag": "INPUT",
+        "type": "text",
+        "disabled": false,
+        "rect": {
+          "x": 434,
+          "y": 346.0078125,
+          "width": 572,
+          "height": 36.421875,
+          "top": 346.0078125,
+          "right": 1006,
+          "bottom": 382.4296875,
+          "left": 434
+        },
+        "color": "rgb(32, 36, 44)",
+        "background": "rgba(255, 254, 251, 0.82)",
+        "opacity": "1",
+        "outline": "rgb(32, 36, 44) none 3px"
+      },
+      {
+        "text": "开始",
+        "tag": "INPUT",
+        "type": "datetime-local",
+        "disabled": false,
+        "rect": {
+          "x": 434,
+          "y": 416.3046875,
+          "width": 281,
+          "height": 38.421875,
+          "top": 416.3046875,
+          "right": 715,
+          "bottom": 454.7265625,
+          "left": 434
+        },
+        "color": "rgb(32, 36, 44)",
+        "background": "rgba(255, 254, 251, 0.82)",
+        "opacity": "1",
+        "outline": "rgb(32, 36, 44) none 3px"
+      },
+      {
+        "text": "结束",
+        "tag": "INPUT",
+        "type": "datetime-local",
+        "disabled": false,
+        "rect": {
+          "x": 725,
+          "y": 416.3046875,
+          "width": 281,
+          "height": 38.421875,
+          "top": 416.3046875,
+          "right": 1006,
+          "bottom": 454.7265625,
+          "left": 725
+        },
+        "color": "rgb(32, 36, 44)",
+        "background": "rgba(255, 254, 251, 0.82)",
+        "opacity": "1",
+        "outline": "rgb(32, 36, 44) none 3px"
+      },
+      {
+        "text": "备注",
+        "tag": "TEXTAREA",
+        "type": "textarea",
+        "disabled": false,
+        "rect": {
+          "x": 434,
+          "y": 488.6015625,
+          "width": 572,
+          "height": 77.265625,
+          "top": 488.6015625,
+          "right": 1006,
+          "bottom": 565.8671875,
+          "left": 434
+        },
+        "color": "rgb(32, 36, 44)",
+        "background": "rgba(255, 254, 251, 0.82)",
+        "opacity": "1",
+        "outline": "rgb(32, 36, 44) none 3px"
+      },
+      {
+        "text": "取消",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 838.3125,
+          "y": 579.8671875,
+          "width": 62.5625,
+          "height": 36,
+          "top": 579.8671875,
+          "right": 900.875,
+          "bottom": 615.8671875,
+          "left": 838.3125
+        },
+        "color": "rgb(95, 104, 117)",
+        "background": "rgba(255, 255, 255, 0.84)",
+        "opacity": "1",
+        "outline": "rgb(95, 104, 117) none 3px"
+      },
+      {
+        "text": "新增日程",
+        "tag": "BUTTON",
+        "type": "submit",
+        "disabled": false,
+        "rect": {
+          "x": 908.875,
+          "y": 579.8671875,
+          "width": 97.125,
+          "height": 36,
+          "top": 579.8671875,
+          "right": 1006,
+          "bottom": 615.8671875,
+          "left": 908.875
+        },
+        "color": "rgb(255, 255, 255)",
+        "background": "rgb(49, 91, 214)",
+        "opacity": "1",
+        "outline": "rgb(255, 255, 255) none 3px"
+      }
+    ],
+    "active": {
+      "tag": "DIV",
+      "name": "新增日程\n标题\n开始\n结束\n备注\n取消\n新增日程",
+      "outline": "rgba(0, 0, 0, 0.88) none 3px"
+    },
+    "rows": [],
+    "cards": []
+  },
+  {
+    "id": "发布公告-open-1440",
+    "url": "http://localhost:8080/",
+    "viewport": [
+      1440,
+      900
+    ],
+    "scroll": [
+      0,
+      209
+    ],
+    "rootOverflow": false,
+    "bodyText": "发布公告\n标题\n内容\n取消\n发布公告",
+    "bundle": [
+      "http://localhost:8080/assets/index-D23EWYHK.js"
+    ],
+    "dialogs": [
+      {
+        "name": "_r_12_",
+        "rect": {
+          "x": 410,
+          "y": 290.0703125,
+          "width": 620,
+          "height": 319.859375,
+          "top": 290.0703125,
+          "right": 1030,
+          "bottom": 609.9296875,
+          "left": 410
+        },
+        "scrolls": []
+      }
+    ],
+    "fields": [
+      {
+        "label": "标题",
+        "value": "",
+        "type": "text",
+        "checked": false,
+        "rect": {
+          "x": 434,
+          "y": 371.9453125,
+          "width": 572,
+          "height": 36.421875,
+          "top": 371.9453125,
+          "right": 1006,
+          "bottom": 408.3671875,
+          "left": 434
+        }
+      },
+      {
+        "label": "内容",
+        "value": "",
+        "type": "textarea",
+        "rect": {
+          "x": 434,
+          "y": 442.2421875,
+          "width": 572,
+          "height": 97.6875,
+          "top": 442.2421875,
+          "right": 1006,
+          "bottom": 539.9296875,
+          "left": 434
+        }
+      }
+    ],
+    "controls": [
+      {
+        "text": "Close",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 986,
+          "y": 302.0703125,
+          "width": 32,
+          "height": 32,
+          "top": 302.0703125,
+          "right": 1018,
+          "bottom": 334.0703125,
+          "left": 986
+        },
+        "color": "rgba(0, 0, 0, 0.45)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgba(0, 0, 0, 0.45) none 0px"
+      },
+      {
+        "text": "标题",
+        "tag": "INPUT",
+        "type": "text",
+        "disabled": false,
+        "rect": {
+          "x": 434,
+          "y": 371.9453125,
+          "width": 572,
+          "height": 36.421875,
+          "top": 371.9453125,
+          "right": 1006,
+          "bottom": 408.3671875,
+          "left": 434
+        },
+        "color": "rgb(32, 36, 44)",
+        "background": "rgba(255, 254, 251, 0.82)",
+        "opacity": "1",
+        "outline": "rgb(32, 36, 44) none 3px"
+      },
+      {
+        "text": "内容",
+        "tag": "TEXTAREA",
+        "type": "textarea",
+        "disabled": false,
+        "rect": {
+          "x": 434,
+          "y": 442.2421875,
+          "width": 572,
+          "height": 97.6875,
+          "top": 442.2421875,
+          "right": 1006,
+          "bottom": 539.9296875,
+          "left": 434
+        },
+        "color": "rgb(32, 36, 44)",
+        "background": "rgba(255, 254, 251, 0.82)",
+        "opacity": "1",
+        "outline": "rgb(32, 36, 44) none 3px"
+      },
+      {
+        "text": "取消",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 838.3125,
+          "y": 553.9296875,
+          "width": 62.5625,
+          "height": 36,
+          "top": 553.9296875,
+          "right": 900.875,
+          "bottom": 589.9296875,
+          "left": 838.3125
+        },
+        "color": "rgb(95, 104, 117)",
+        "background": "rgba(255, 255, 255, 0.84)",
+        "opacity": "1",
+        "outline": "rgb(95, 104, 117) none 3px"
+      },
+      {
+        "text": "发布公告",
+        "tag": "BUTTON",
+        "type": "submit",
+        "disabled": false,
+        "rect": {
+          "x": 908.875,
+          "y": 553.9296875,
+          "width": 97.125,
+          "height": 36,
+          "top": 553.9296875,
+          "right": 1006,
+          "bottom": 589.9296875,
+          "left": 908.875
+        },
+        "color": "rgb(255, 255, 255)",
+        "background": "rgb(49, 91, 214)",
+        "opacity": "1",
+        "outline": "rgb(255, 255, 255) none 3px"
+      }
+    ],
+    "active": {
+      "tag": "DIV",
+      "name": "发布公告\n标题\n内容\n取消\n发布公告",
+      "outline": "rgba(0, 0, 0, 0.88) none 3px"
+    },
+    "rows": [],
+    "cards": []
+  },
+  {
+    "id": "发布公告-draft-1440",
+    "url": "http://localhost:8080/",
+    "viewport": [
+      1440,
+      900
+    ],
+    "scroll": [
+      0,
+      209
+    ],
+    "rootOverflow": false,
+    "bodyText": "发布公告\n标题\n内容\n取消\n发布公告",
+    "bundle": [
+      "http://localhost:8080/assets/index-D23EWYHK.js"
+    ],
+    "dialogs": [
+      {
+        "name": "_r_12_",
+        "rect": {
+          "x": 410,
+          "y": 290.0703125,
+          "width": 620,
+          "height": 319.859375,
+          "top": 290.0703125,
+          "right": 1030,
+          "bottom": 609.9296875,
+          "left": 410
+        },
+        "scrolls": []
+      }
+    ],
+    "fields": [
+      {
+        "label": "标题",
+        "value": "UIQA-CONTINUE-未提交-1440",
+        "type": "text",
+        "checked": false,
+        "rect": {
+          "x": 434,
+          "y": 371.9453125,
+          "width": 572,
+          "height": 36.421875,
+          "top": 371.9453125,
+          "right": 1006,
+          "bottom": 408.3671875,
+          "left": 434
+        }
+      },
+      {
+        "label": "内容",
+        "value": "",
+        "type": "textarea",
+        "rect": {
+          "x": 434,
+          "y": 442.2421875,
+          "width": 572,
+          "height": 97.6875,
+          "top": 442.2421875,
+          "right": 1006,
+          "bottom": 539.9296875,
+          "left": 434
+        }
+      }
+    ],
+    "controls": [
+      {
+        "text": "Close",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 986,
+          "y": 302.0703125,
+          "width": 32,
+          "height": 32,
+          "top": 302.0703125,
+          "right": 1018,
+          "bottom": 334.0703125,
+          "left": 986
+        },
+        "color": "rgba(0, 0, 0, 0.45)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgba(0, 0, 0, 0.45) none 0px"
+      },
+      {
+        "text": "标题",
+        "tag": "INPUT",
+        "type": "text",
+        "disabled": false,
+        "rect": {
+          "x": 434,
+          "y": 371.9453125,
+          "width": 572,
+          "height": 36.421875,
+          "top": 371.9453125,
+          "right": 1006,
+          "bottom": 408.3671875,
+          "left": 434
+        },
+        "color": "rgb(32, 36, 44)",
+        "background": "rgba(255, 254, 251, 0.82)",
+        "opacity": "1",
+        "outline": "rgba(154, 91, 22, 0.18) solid 2px"
+      },
+      {
+        "text": "内容",
+        "tag": "TEXTAREA",
+        "type": "textarea",
+        "disabled": false,
+        "rect": {
+          "x": 434,
+          "y": 442.2421875,
+          "width": 572,
+          "height": 97.6875,
+          "top": 442.2421875,
+          "right": 1006,
+          "bottom": 539.9296875,
+          "left": 434
+        },
+        "color": "rgb(32, 36, 44)",
+        "background": "rgba(255, 254, 251, 0.82)",
+        "opacity": "1",
+        "outline": "rgb(32, 36, 44) none 3px"
+      },
+      {
+        "text": "取消",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 838.3125,
+          "y": 553.9296875,
+          "width": 62.5625,
+          "height": 36,
+          "top": 553.9296875,
+          "right": 900.875,
+          "bottom": 589.9296875,
+          "left": 838.3125
+        },
+        "color": "rgb(95, 104, 117)",
+        "background": "rgba(255, 255, 255, 0.84)",
+        "opacity": "1",
+        "outline": "rgb(95, 104, 117) none 3px"
+      },
+      {
+        "text": "发布公告",
+        "tag": "BUTTON",
+        "type": "submit",
+        "disabled": false,
+        "rect": {
+          "x": 908.875,
+          "y": 553.9296875,
+          "width": 97.125,
+          "height": 36,
+          "top": 553.9296875,
+          "right": 1006,
+          "bottom": 589.9296875,
+          "left": 908.875
+        },
+        "color": "rgb(255, 255, 255)",
+        "background": "rgb(49, 91, 214)",
+        "opacity": "1",
+        "outline": "rgb(255, 255, 255) none 3px"
+      }
+    ],
+    "active": {
+      "tag": "INPUT",
+      "name": "标题",
+      "outline": "rgba(154, 91, 22, 0.18) solid 2px"
+    },
+    "rows": [],
+    "cards": []
+  },
+  {
+    "id": "发布公告-reopen-1440",
+    "url": "http://localhost:8080/",
+    "viewport": [
+      1440,
+      900
+    ],
+    "scroll": [
+      0,
+      209
+    ],
+    "rootOverflow": false,
+    "bodyText": "发布公告\n标题\n内容\n取消\n发布公告",
+    "bundle": [
+      "http://localhost:8080/assets/index-D23EWYHK.js"
+    ],
+    "dialogs": [
+      {
+        "name": "_r_12_",
+        "rect": {
+          "x": 410,
+          "y": 290.0703125,
+          "width": 620,
+          "height": 319.859375,
+          "top": 290.0703125,
+          "right": 1030,
+          "bottom": 609.9296875,
+          "left": 410
+        },
+        "scrolls": []
+      }
+    ],
+    "fields": [
+      {
+        "label": "标题",
+        "value": "UIQA-CONTINUE-未提交-1440",
+        "type": "text",
+        "checked": false,
+        "rect": {
+          "x": 434,
+          "y": 371.9453125,
+          "width": 572,
+          "height": 36.421875,
+          "top": 371.9453125,
+          "right": 1006,
+          "bottom": 408.3671875,
+          "left": 434
+        }
+      },
+      {
+        "label": "内容",
+        "value": "",
+        "type": "textarea",
+        "rect": {
+          "x": 434,
+          "y": 442.2421875,
+          "width": 572,
+          "height": 97.6875,
+          "top": 442.2421875,
+          "right": 1006,
+          "bottom": 539.9296875,
+          "left": 434
+        }
+      }
+    ],
+    "controls": [
+      {
+        "text": "Close",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 986,
+          "y": 302.0703125,
+          "width": 32,
+          "height": 32,
+          "top": 302.0703125,
+          "right": 1018,
+          "bottom": 334.0703125,
+          "left": 986
+        },
+        "color": "rgba(0, 0, 0, 0.45)",
+        "background": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "outline": "rgba(0, 0, 0, 0.45) none 0px"
+      },
+      {
+        "text": "标题",
+        "tag": "INPUT",
+        "type": "text",
+        "disabled": false,
+        "rect": {
+          "x": 434,
+          "y": 371.9453125,
+          "width": 572,
+          "height": 36.421875,
+          "top": 371.9453125,
+          "right": 1006,
+          "bottom": 408.3671875,
+          "left": 434
+        },
+        "color": "rgb(32, 36, 44)",
+        "background": "rgba(255, 254, 251, 0.82)",
+        "opacity": "1",
+        "outline": "rgb(32, 36, 44) none 3px"
+      },
+      {
+        "text": "内容",
+        "tag": "TEXTAREA",
+        "type": "textarea",
+        "disabled": false,
+        "rect": {
+          "x": 434,
+          "y": 442.2421875,
+          "width": 572,
+          "height": 97.6875,
+          "top": 442.2421875,
+          "right": 1006,
+          "bottom": 539.9296875,
+          "left": 434
+        },
+        "color": "rgb(32, 36, 44)",
+        "background": "rgba(255, 254, 251, 0.82)",
+        "opacity": "1",
+        "outline": "rgb(32, 36, 44) none 3px"
+      },
+      {
+        "text": "取消",
+        "tag": "BUTTON",
+        "type": "button",
+        "disabled": false,
+        "rect": {
+          "x": 838.3125,
+          "y": 553.9296875,
+          "width": 62.5625,
+          "height": 36,
+          "top": 553.9296875,
+          "right": 900.875,
+          "bottom": 589.9296875,
+          "left": 838.3125
+        },
+        "color": "rgb(95, 104, 117)",
+        "background": "rgba(255, 255, 255, 0.84)",
+        "opacity": "1",
+        "outline": "rgb(95, 104, 117) none 3px"
+      },
+      {
+        "text": "发布公告",
+        "tag": "BUTTON",
+        "type": "submit",
+        "disabled": false,
+        "rect": {
+          "x": 908.875,
+          "y": 553.9296875,
+          "width": 97.125,
+          "height": 36,
+          "top": 553.9296875,
+          "right": 1006,
+          "bottom": 589.9296875,
+          "left": 908.875
+        },
+        "color": "rgb(255, 255, 255)",
+        "background": "rgb(49, 91, 214)",
+        "opacity": "1",
+        "outline": "rgb(255, 255, 255) none 3px"
+      }
+    ],
+    "active": {
+      "tag": "DIV",
+      "name": "发布公告\n标题\n内容\n取消\n发布公告",
+      "outline": "rgba(0, 0, 0, 0.88) none 3px"
+    },
+    "rows": [],
+    "cards": []
+  }
+]

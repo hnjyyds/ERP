@@ -1,0 +1,39 @@
+{
+  "before": {
+    "url": "http://localhost:8080/reporting",
+    "scrollY": 2141.5
+  },
+  "entered": {
+    "url": "http://localhost:8080/sales/shipments?customer_id=9d46eb62-a60a-49c1-92e2-bf4f4240884d",
+    "scrollY": 0
+  },
+  "returned": false,
+  "after": {
+    "url": "http://localhost:8080/sales/shipments?customer_id=9d46eb62-a60a-49c1-92e2-bf4f4240884d",
+    "scrollY": 0,
+    "viewport": [
+      390,
+      844
+    ],
+    "title": "出货明细",
+    "bundle": [
+      "http://localhost:8080/assets/index-BpBAGB_6.js"
+    ]
+  },
+  "nativeHistoryReturn": {
+    "method": "Page.navigateToHistoryEntry",
+    "after": {
+      "url": "http://localhost:8080/reporting",
+      "scrollY": 2141.5,
+      "viewport": [
+        390,
+        844
+      ],
+      "title": "老板看板和经营分析",
+      "bundle": [
+        "http://localhost:8080/assets/index-BpBAGB_6.js"
+      ]
+    },
+    "restored": true
+  }
+}

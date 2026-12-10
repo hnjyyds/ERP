@@ -1,0 +1,698 @@
+[
+  {
+    "id": "sample-records-route-top-1440",
+    "before": {
+      "url": "http://localhost:8080/reporting",
+      "scrollY": 1399
+    },
+    "url": "http://localhost:8080/sample/records",
+    "scrollY": 0,
+    "viewport": [
+      1440,
+      900
+    ],
+    "title": "样品登记",
+    "heading": {
+      "x": 264,
+      "y": 26.6484375,
+      "width": 97.25,
+      "height": 32,
+      "top": 26.6484375,
+      "right": 361.25,
+      "bottom": 58.6484375,
+      "left": 264
+    },
+    "rootOverflow": false,
+    "bundle": [
+      "http://localhost:8080/assets/index-BpBAGB_6.js"
+    ],
+    "targetPath": "/sample/records"
+  },
+  {
+    "id": "warehouse-stocktakes-route-top-1440",
+    "before": {
+      "url": "http://localhost:8080/reporting",
+      "scrollY": 1371.5
+    },
+    "url": "http://localhost:8080/warehouse/stocktakes",
+    "scrollY": 0,
+    "viewport": [
+      1440,
+      900
+    ],
+    "title": "库存盘点",
+    "heading": {
+      "x": 264,
+      "y": 26.6484375,
+      "width": 97.25,
+      "height": 32,
+      "top": 26.6484375,
+      "right": 361.25,
+      "bottom": 58.6484375,
+      "left": 264
+    },
+    "rootOverflow": false,
+    "bundle": [
+      "http://localhost:8080/assets/index-BpBAGB_6.js"
+    ],
+    "targetPath": "/warehouse/stocktakes"
+  },
+  {
+    "id": "quality-inspections-route-top-1440",
+    "before": {
+      "url": "http://localhost:8080/reporting",
+      "scrollY": 1371.5
+    },
+    "url": "http://localhost:8080/quality/inspections",
+    "scrollY": 0,
+    "viewport": [
+      1440,
+      900
+    ],
+    "title": "QC 任务中心",
+    "heading": {
+      "x": 264,
+      "y": 26.6484375,
+      "width": 140.5234375,
+      "height": 32,
+      "top": 26.6484375,
+      "right": 404.5234375,
+      "bottom": 58.6484375,
+      "left": 264
+    },
+    "rootOverflow": false,
+    "bundle": [
+      "http://localhost:8080/assets/index-BpBAGB_6.js"
+    ],
+    "targetPath": "/quality/inspections"
+  },
+  {
+    "id": "organization-users-route-top-1440",
+    "before": {
+      "url": "http://localhost:8080/reporting",
+      "scrollY": 1399
+    },
+    "url": "http://localhost:8080/organization/users",
+    "scrollY": 0,
+    "viewport": [
+      1440,
+      900
+    ],
+    "title": "组织管理",
+    "heading": {
+      "x": 264,
+      "y": 26.6484375,
+      "width": 97.25,
+      "height": 32,
+      "top": 26.6484375,
+      "right": 361.25,
+      "bottom": 58.6484375,
+      "left": 264
+    },
+    "rootOverflow": false,
+    "bundle": [
+      "http://localhost:8080/assets/index-BpBAGB_6.js"
+    ],
+    "targetPath": "/organization/users"
+  },
+  {
+    "id": "system-mcp-route-top-1440",
+    "before": {
+      "url": "http://localhost:8080/reporting",
+      "scrollY": 1371.5
+    },
+    "url": "http://localhost:8080/system/mcp",
+    "scrollY": 0,
+    "viewport": [
+      1440,
+      900
+    ],
+    "title": "MCP 与 AI 数据接入",
+    "heading": {
+      "x": 264,
+      "y": 26.6484375,
+      "width": 219.6796875,
+      "height": 32,
+      "top": 26.6484375,
+      "right": 483.6796875,
+      "bottom": 58.6484375,
+      "left": 264
+    },
+    "rootOverflow": false,
+    "bundle": [
+      "http://localhost:8080/assets/index-BpBAGB_6.js"
+    ],
+    "targetPath": "/system/mcp"
+  },
+  {
+    "id": "dashboard-route-top-1440",
+    "before": {
+      "url": "http://localhost:8080/reporting",
+      "scrollY": 1371.5
+    },
+    "url": "http://localhost:8080/",
+    "scrollY": 0,
+    "viewport": [
+      1440,
+      900
+    ],
+    "title": "工作台",
+    "heading": {
+      "x": 264,
+      "y": 24.6484375,
+      "width": 72.9375,
+      "height": 30,
+      "top": 24.6484375,
+      "right": 336.9375,
+      "bottom": 54.6484375,
+      "left": 264
+    },
+    "rootOverflow": false,
+    "bundle": [
+      "http://localhost:8080/assets/index-BpBAGB_6.js"
+    ],
+    "targetPath": "/"
+  },
+  {
+    "id": "finance-overview-route-top-1440",
+    "before": {
+      "url": "http://localhost:8080/reporting",
+      "scrollY": 1371.5
+    },
+    "url": "http://localhost:8080/finance/overview",
+    "scrollY": 0,
+    "viewport": [
+      1440,
+      900
+    ],
+    "title": "经营总览",
+    "heading": {
+      "x": 264,
+      "y": 26.6484375,
+      "width": 97.25,
+      "height": 32,
+      "top": 26.6484375,
+      "right": 361.25,
+      "bottom": 58.6484375,
+      "left": 264
+    },
+    "rootOverflow": false,
+    "bundle": [
+      "http://localhost:8080/assets/index-BpBAGB_6.js"
+    ],
+    "targetPath": "/finance/overview"
+  },
+  {
+    "id": "reporting-route-top-1440",
+    "before": {
+      "url": "http://localhost:8080/sample/deliveries/06a298c2-6b07-4263-9ddc-1e67db6f6067",
+      "scrollY": 790
+    },
+    "url": "http://localhost:8080/reporting",
+    "scrollY": 0,
+    "viewport": [
+      1440,
+      900
+    ],
+    "title": "老板看板和经营分析",
+    "heading": {
+      "x": 264,
+      "y": 26.6484375,
+      "width": 218.8125,
+      "height": 32,
+      "top": 26.6484375,
+      "right": 482.8125,
+      "bottom": 58.6484375,
+      "left": 264
+    },
+    "rootOverflow": false,
+    "bundle": [
+      "http://localhost:8080/assets/index-BpBAGB_6.js"
+    ],
+    "targetPath": "/reporting"
+  },
+  {
+    "id": "sample-records-route-top-1280",
+    "before": {
+      "url": "http://localhost:8080/reporting",
+      "scrollY": 1548
+    },
+    "url": "http://localhost:8080/sample/records",
+    "scrollY": 0,
+    "viewport": [
+      1280,
+      720
+    ],
+    "title": "样品登记",
+    "heading": {
+      "x": 264,
+      "y": 26.6484375,
+      "width": 97.25,
+      "height": 32,
+      "top": 26.6484375,
+      "right": 361.25,
+      "bottom": 58.6484375,
+      "left": 264
+    },
+    "rootOverflow": false,
+    "bundle": [
+      "http://localhost:8080/assets/index-BpBAGB_6.js"
+    ],
+    "targetPath": "/sample/records"
+  },
+  {
+    "id": "warehouse-stocktakes-route-top-1280",
+    "before": {
+      "url": "http://localhost:8080/reporting",
+      "scrollY": 1548
+    },
+    "url": "http://localhost:8080/warehouse/stocktakes",
+    "scrollY": 0,
+    "viewport": [
+      1280,
+      720
+    ],
+    "title": "库存盘点",
+    "heading": {
+      "x": 264,
+      "y": 26.6484375,
+      "width": 97.25,
+      "height": 32,
+      "top": 26.6484375,
+      "right": 361.25,
+      "bottom": 58.6484375,
+      "left": 264
+    },
+    "rootOverflow": false,
+    "bundle": [
+      "http://localhost:8080/assets/index-BpBAGB_6.js"
+    ],
+    "targetPath": "/warehouse/stocktakes"
+  },
+  {
+    "id": "quality-inspections-route-top-1280",
+    "before": {
+      "url": "http://localhost:8080/reporting",
+      "scrollY": 1548
+    },
+    "url": "http://localhost:8080/quality/inspections",
+    "scrollY": 0,
+    "viewport": [
+      1280,
+      720
+    ],
+    "title": "QC 任务中心",
+    "heading": {
+      "x": 264,
+      "y": 26.6484375,
+      "width": 140.5234375,
+      "height": 32,
+      "top": 26.6484375,
+      "right": 404.5234375,
+      "bottom": 58.6484375,
+      "left": 264
+    },
+    "rootOverflow": false,
+    "bundle": [
+      "http://localhost:8080/assets/index-BpBAGB_6.js"
+    ],
+    "targetPath": "/quality/inspections"
+  },
+  {
+    "id": "organization-users-route-top-1280",
+    "before": {
+      "url": "http://localhost:8080/reporting",
+      "scrollY": 1548
+    },
+    "url": "http://localhost:8080/organization/users",
+    "scrollY": 0,
+    "viewport": [
+      1280,
+      720
+    ],
+    "title": "组织管理",
+    "heading": {
+      "x": 264,
+      "y": 26.6484375,
+      "width": 97.25,
+      "height": 32,
+      "top": 26.6484375,
+      "right": 361.25,
+      "bottom": 58.6484375,
+      "left": 264
+    },
+    "rootOverflow": false,
+    "bundle": [
+      "http://localhost:8080/assets/index-BpBAGB_6.js"
+    ],
+    "targetPath": "/organization/users"
+  },
+  {
+    "id": "system-mcp-route-top-1280",
+    "before": {
+      "url": "http://localhost:8080/reporting",
+      "scrollY": 1548
+    },
+    "url": "http://localhost:8080/system/mcp",
+    "scrollY": 0,
+    "viewport": [
+      1280,
+      720
+    ],
+    "title": "MCP 与 AI 数据接入",
+    "heading": {
+      "x": 264,
+      "y": 26.6484375,
+      "width": 219.6796875,
+      "height": 32,
+      "top": 26.6484375,
+      "right": 483.6796875,
+      "bottom": 58.6484375,
+      "left": 264
+    },
+    "rootOverflow": false,
+    "bundle": [
+      "http://localhost:8080/assets/index-BpBAGB_6.js"
+    ],
+    "targetPath": "/system/mcp"
+  },
+  {
+    "id": "dashboard-route-top-1280",
+    "before": {
+      "url": "http://localhost:8080/reporting",
+      "scrollY": 1579
+    },
+    "url": "http://localhost:8080/",
+    "scrollY": 0,
+    "viewport": [
+      1280,
+      720
+    ],
+    "title": "工作台",
+    "heading": {
+      "x": 264,
+      "y": 24.6484375,
+      "width": 72.9375,
+      "height": 30,
+      "top": 24.6484375,
+      "right": 336.9375,
+      "bottom": 54.6484375,
+      "left": 264
+    },
+    "rootOverflow": false,
+    "bundle": [
+      "http://localhost:8080/assets/index-BpBAGB_6.js"
+    ],
+    "targetPath": "/"
+  },
+  {
+    "id": "finance-overview-route-top-1280",
+    "before": {
+      "url": "http://localhost:8080/reporting",
+      "scrollY": 1548
+    },
+    "url": "http://localhost:8080/finance/overview",
+    "scrollY": 0,
+    "viewport": [
+      1280,
+      720
+    ],
+    "title": "经营总览",
+    "heading": {
+      "x": 264,
+      "y": 26.6484375,
+      "width": 97.25,
+      "height": 32,
+      "top": 26.6484375,
+      "right": 361.25,
+      "bottom": 58.6484375,
+      "left": 264
+    },
+    "rootOverflow": false,
+    "bundle": [
+      "http://localhost:8080/assets/index-BpBAGB_6.js"
+    ],
+    "targetPath": "/finance/overview"
+  },
+  {
+    "id": "reporting-route-top-1280",
+    "before": {
+      "url": "http://localhost:8080/sample/deliveries/06a298c2-6b07-4263-9ddc-1e67db6f6067",
+      "scrollY": 1006
+    },
+    "url": "http://localhost:8080/reporting",
+    "scrollY": 0,
+    "viewport": [
+      1280,
+      720
+    ],
+    "title": "老板看板和经营分析",
+    "heading": {
+      "x": 264,
+      "y": 26.6484375,
+      "width": 218.8125,
+      "height": 32,
+      "top": 26.6484375,
+      "right": 482.8125,
+      "bottom": 58.6484375,
+      "left": 264
+    },
+    "rootOverflow": false,
+    "bundle": [
+      "http://localhost:8080/assets/index-BpBAGB_6.js"
+    ],
+    "targetPath": "/reporting"
+  },
+  {
+    "id": "sample-records-route-top-390",
+    "before": {
+      "url": "http://localhost:8080/reporting",
+      "scrollY": 2716.5
+    },
+    "url": "http://localhost:8080/sample/records",
+    "scrollY": 0,
+    "viewport": [
+      390,
+      844
+    ],
+    "title": "样品登记",
+    "heading": {
+      "x": 14,
+      "y": 94.015625,
+      "width": 81.5234375,
+      "height": 28,
+      "top": 94.015625,
+      "right": 95.5234375,
+      "bottom": 122.015625,
+      "left": 14
+    },
+    "rootOverflow": false,
+    "bundle": [
+      "http://localhost:8080/assets/index-BpBAGB_6.js"
+    ],
+    "targetPath": "/sample/records"
+  },
+  {
+    "id": "warehouse-stocktakes-route-top-390",
+    "before": {
+      "url": "http://localhost:8080/reporting",
+      "scrollY": 2773
+    },
+    "url": "http://localhost:8080/warehouse/stocktakes",
+    "scrollY": 0,
+    "viewport": [
+      390,
+      844
+    ],
+    "title": "库存盘点",
+    "heading": {
+      "x": 14,
+      "y": 94.015625,
+      "width": 81.5234375,
+      "height": 28,
+      "top": 94.015625,
+      "right": 95.5234375,
+      "bottom": 122.015625,
+      "left": 14
+    },
+    "rootOverflow": false,
+    "bundle": [
+      "http://localhost:8080/assets/index-BpBAGB_6.js"
+    ],
+    "targetPath": "/warehouse/stocktakes"
+  },
+  {
+    "id": "quality-inspections-route-top-390",
+    "before": {
+      "url": "http://localhost:8080/reporting",
+      "scrollY": 2718.5
+    },
+    "url": "http://localhost:8080/quality/inspections",
+    "scrollY": 0,
+    "viewport": [
+      390,
+      844
+    ],
+    "title": "QC 任务中心",
+    "heading": {
+      "x": 14,
+      "y": 94.015625,
+      "width": 117.5859375,
+      "height": 28,
+      "top": 94.015625,
+      "right": 131.5859375,
+      "bottom": 122.015625,
+      "left": 14
+    },
+    "rootOverflow": false,
+    "bundle": [
+      "http://localhost:8080/assets/index-BpBAGB_6.js"
+    ],
+    "targetPath": "/quality/inspections"
+  },
+  {
+    "id": "organization-users-route-top-390",
+    "before": {
+      "url": "http://localhost:8080/reporting",
+      "scrollY": 2718.5
+    },
+    "url": "http://localhost:8080/organization/users",
+    "scrollY": 0,
+    "viewport": [
+      390,
+      844
+    ],
+    "title": "组织管理",
+    "heading": {
+      "x": 14,
+      "y": 94.015625,
+      "width": 81.5234375,
+      "height": 28,
+      "top": 94.015625,
+      "right": 95.5234375,
+      "bottom": 122.015625,
+      "left": 14
+    },
+    "rootOverflow": false,
+    "bundle": [
+      "http://localhost:8080/assets/index-BpBAGB_6.js"
+    ],
+    "targetPath": "/organization/users"
+  },
+  {
+    "id": "system-mcp-route-top-390",
+    "before": {
+      "url": "http://localhost:8080/reporting",
+      "scrollY": 2773
+    },
+    "url": "http://localhost:8080/system/mcp",
+    "scrollY": 0,
+    "viewport": [
+      390,
+      844
+    ],
+    "title": "MCP 与 AI 数据接入",
+    "heading": {
+      "x": 14,
+      "y": 94.015625,
+      "width": 183.6640625,
+      "height": 28,
+      "top": 94.015625,
+      "right": 197.6640625,
+      "bottom": 122.015625,
+      "left": 14
+    },
+    "rootOverflow": false,
+    "bundle": [
+      "http://localhost:8080/assets/index-BpBAGB_6.js"
+    ],
+    "targetPath": "/system/mcp"
+  },
+  {
+    "id": "dashboard-route-top-390",
+    "before": {
+      "url": "http://localhost:8080/reporting",
+      "scrollY": 2773
+    },
+    "url": "http://localhost:8080/",
+    "scrollY": 0,
+    "viewport": [
+      390,
+      844
+    ],
+    "title": "工作台",
+    "heading": {
+      "x": 14,
+      "y": 94.015625,
+      "width": 61.140625,
+      "height": 28,
+      "top": 94.015625,
+      "right": 75.140625,
+      "bottom": 122.015625,
+      "left": 14
+    },
+    "rootOverflow": false,
+    "bundle": [
+      "http://localhost:8080/assets/index-BpBAGB_6.js"
+    ],
+    "targetPath": "/"
+  },
+  {
+    "id": "finance-overview-route-top-390",
+    "before": {
+      "url": "http://localhost:8080/reporting",
+      "scrollY": 2718.5
+    },
+    "url": "http://localhost:8080/finance/overview",
+    "scrollY": 0,
+    "viewport": [
+      390,
+      844
+    ],
+    "title": "经营总览",
+    "heading": {
+      "x": 14,
+      "y": 94.015625,
+      "width": 81.5234375,
+      "height": 28,
+      "top": 94.015625,
+      "right": 95.5234375,
+      "bottom": 122.015625,
+      "left": 14
+    },
+    "rootOverflow": false,
+    "bundle": [
+      "http://localhost:8080/assets/index-BpBAGB_6.js"
+    ],
+    "targetPath": "/finance/overview"
+  },
+  {
+    "id": "reporting-route-top-390",
+    "before": {
+      "url": "http://localhost:8080/sample/deliveries/06a298c2-6b07-4263-9ddc-1e67db6f6067",
+      "scrollY": 1582
+    },
+    "url": "http://localhost:8080/reporting",
+    "scrollY": 0,
+    "viewport": [
+      390,
+      844
+    ],
+    "title": "老板看板和经营分析",
+    "heading": {
+      "x": 14,
+      "y": 94.015625,
+      "width": 183.421875,
+      "height": 28,
+      "top": 94.015625,
+      "right": 197.421875,
+      "bottom": 122.015625,
+      "left": 14
+    },
+    "rootOverflow": false,
+    "bundle": [
+      "http://localhost:8080/assets/index-BpBAGB_6.js"
+    ],
+    "targetPath": "/reporting"
+  }
+]

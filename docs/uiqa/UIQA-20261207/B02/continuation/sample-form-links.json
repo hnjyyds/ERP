@@ -1,0 +1,8151 @@
+[
+  {
+    "id": "sample-records-link-0-a-options",
+    "url": "http://localhost:8080/sample/records",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "新增样品\n样品编号\n样品分类\n确认样\n样品状态\n已登记\n收样数量\n收样日期\n提交日期\n产品\n客户货号\n供应商货号\n客户\n输入关键词搜索\n供应商\n输入关键词搜索\n采购合同号\n单位\n样品来源\n打样单\n来源单号\n样品说明\n样品图片\n样品图片\n上传图片\n\n尚未上传样品图片\n\n图片说明\n取消\n按当前表单导入\n新增样品",
+    "fields": [
+      {
+        "label": "样品编号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "样品分类\n确认样",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "确认样",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "样品状态\n已登记",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "已登记",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "收样数量",
+        "type": "number",
+        "role": null,
+        "value": "1",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "收样日期",
+        "type": "date",
+        "role": null,
+        "value": "2026-12-08",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "提交日期",
+        "type": "date",
+        "role": null,
+        "value": "2026-12-08",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "产品",
+        "type": "search",
+        "role": "combobox",
+        "value": "QA261112-P01",
+        "selectedText": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "客户货号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "供应商货号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "客户",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "输入关键词搜索",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "供应商",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "输入关键词搜索",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "采购合同号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "单位",
+        "type": "text",
+        "role": null,
+        "value": "pcs",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "样品来源\n打样单",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "打样单",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "来源单号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "样品说明",
+        "type": "textarea",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "图片说明",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      }
+    ],
+    "popups": [
+      {
+        "text": "cc65c401-22e4-4a77-8b77-eab59be3e228\nQA261112-P01 / QA261112 验收测试围巾\n180×70cm / 含中文与符号 · QA-M01",
+        "rect": {
+          "x": 252,
+          "y": 338,
+          "width": 304,
+          "height": 62,
+          "top": 338,
+          "right": 556,
+          "bottom": 400,
+          "left": 252
+        }
+      }
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-S1oiyH9G.js"
+    ]
+  },
+  {
+    "id": "sample-records-link-0-a-selected",
+    "url": "http://localhost:8080/sample/records",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "新增样品\n样品编号\n样品分类\n确认样\n样品状态\n已登记\n收样数量\n收样日期\n提交日期\n产品\nQA261112-P01 / QA261112 验收测试围巾\n客户货号\n供应商货号\n客户\n输入关键词搜索\n供应商\n输入关键词搜索\n采购合同号\n单位\n样品来源\n打样单\n来源单号\n样品说明\n样品图片\n样品图片\n上传图片\n\n尚未上传样品图片\n\n图片说明\n取消\n按当前表单导入\n新增样品",
+    "fields": [
+      {
+        "label": "样品编号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "样品分类\n确认样",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "确认样",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "样品状态\n已登记",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "已登记",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "收样数量",
+        "type": "number",
+        "role": null,
+        "value": "1",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "收样日期",
+        "type": "date",
+        "role": null,
+        "value": "2026-12-08",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "提交日期",
+        "type": "date",
+        "role": null,
+        "value": "2026-12-08",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "产品",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "QA261112-P01 / QA261112 验收测试围巾",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "客户货号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "供应商货号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "客户",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "输入关键词搜索",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "供应商",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "输入关键词搜索",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "采购合同号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "单位",
+        "type": "text",
+        "role": null,
+        "value": "pcs",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "样品来源\n打样单",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "打样单",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "来源单号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "样品说明",
+        "type": "textarea",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "图片说明",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      }
+    ],
+    "popups": [],
+    "bundle": [
+      "http://localhost:8080/assets/index-S1oiyH9G.js"
+    ]
+  },
+  {
+    "id": "sample-records-link-0-b-options",
+    "url": "http://localhost:8080/sample/records",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "新增样品\n样品编号\n样品分类\n确认样\n样品状态\n已登记\n收样数量\n收样日期\n提交日期\n产品\nQA261112-P01 / QA261112 验收测试围巾\n客户货号\n供应商货号\n客户\n输入关键词搜索\n供应商\n输入关键词搜索\n采购合同号\n单位\n样品来源\n打样单\n来源单号\n样品说明\n样品图片\n样品图片\n上传图片\n\n尚未上传样品图片\n\n图片说明\n取消\n按当前表单导入\n新增样品",
+    "fields": [
+      {
+        "label": "样品编号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "样品分类\n确认样",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "确认样",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "样品状态\n已登记",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "已登记",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "收样数量",
+        "type": "number",
+        "role": null,
+        "value": "1",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "收样日期",
+        "type": "date",
+        "role": null,
+        "value": "2026-12-08",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "提交日期",
+        "type": "date",
+        "role": null,
+        "value": "2026-12-08",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "产品",
+        "type": "search",
+        "role": "combobox",
+        "value": "UIQA-20261117-05-P17",
+        "selectedText": "QA261112-P01 / QA261112 验收测试围巾",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "客户货号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "供应商货号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "客户",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "输入关键词搜索",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "供应商",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "输入关键词搜索",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "采购合同号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "单位",
+        "type": "text",
+        "role": null,
+        "value": "pcs",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "样品来源\n打样单",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "打样单",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "来源单号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "样品说明",
+        "type": "textarea",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "图片说明",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      }
+    ],
+    "popups": [
+      {
+        "text": "cc65c401-22e4-4a77-8b77-eab59be3e228\nc46a02d4-a4a3-4b50-833d-dfcbfe6ca4d1\nQA261112-P01 / QA261112 验收测试围巾\nUIQA-20261117-05-P17 / UIQA跨日审计与单位回填样本17\nUIQA-AUDIT-BOX-17 · UIQA-M17",
+        "rect": {
+          "x": 252,
+          "y": 338,
+          "width": 304,
+          "height": 96,
+          "top": 338,
+          "right": 556,
+          "bottom": 434,
+          "left": 252
+        }
+      }
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-S1oiyH9G.js"
+    ]
+  },
+  {
+    "id": "sample-records-link-0-b-selected",
+    "url": "http://localhost:8080/sample/records",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "新增样品\n样品编号\n样品分类\n确认样\n样品状态\n已登记\n收样数量\n收样日期\n提交日期\n产品\nUIQA-20261117-05-P17 / UIQA跨日审计与单位回填样本17\n客户货号\n供应商货号\n客户\n输入关键词搜索\n供应商\n输入关键词搜索\n采购合同号\n单位\n样品来源\n打样单\n来源单号\n样品说明\n样品图片\n样品图片\n上传图片\n\n尚未上传样品图片\n\n图片说明\n取消\n按当前表单导入\n新增样品",
+    "fields": [
+      {
+        "label": "样品编号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "样品分类\n确认样",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "确认样",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "样品状态\n已登记",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "已登记",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "收样数量",
+        "type": "number",
+        "role": null,
+        "value": "1",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "收样日期",
+        "type": "date",
+        "role": null,
+        "value": "2026-12-08",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "提交日期",
+        "type": "date",
+        "role": null,
+        "value": "2026-12-08",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "产品",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "UIQA-20261117-05-P17 / UIQA跨日审计与单位回填样本17",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "客户货号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "供应商货号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "客户",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "输入关键词搜索",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "供应商",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "输入关键词搜索",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "采购合同号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "单位",
+        "type": "text",
+        "role": null,
+        "value": "box",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "样品来源\n打样单",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "打样单",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "来源单号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "样品说明",
+        "type": "textarea",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "图片说明",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      }
+    ],
+    "popups": [],
+    "bundle": [
+      "http://localhost:8080/assets/index-S1oiyH9G.js"
+    ]
+  },
+  {
+    "id": "sample-records-link-0-clear",
+    "url": "http://localhost:8080/sample/records",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "新增样品\n样品编号\n样品分类\n确认样\n样品状态\n已登记\n收样数量\n收样日期\n提交日期\n产品\n输入关键词搜索\n客户货号\n供应商货号\n客户\n输入关键词搜索\n供应商\n输入关键词搜索\n采购合同号\n单位\n样品来源\n打样单\n来源单号\n样品说明\n样品图片\n样品图片\n上传图片\n\n尚未上传样品图片\n\n图片说明\n取消\n按当前表单导入\n新增样品",
+    "fields": [
+      {
+        "label": "样品编号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "样品分类\n确认样",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "确认样",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "样品状态\n已登记",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "已登记",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "收样数量",
+        "type": "number",
+        "role": null,
+        "value": "1",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "收样日期",
+        "type": "date",
+        "role": null,
+        "value": "2026-12-08",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "提交日期",
+        "type": "date",
+        "role": null,
+        "value": "2026-12-08",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "产品",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "输入关键词搜索",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "客户货号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "供应商货号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "客户",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "输入关键词搜索",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "供应商",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "输入关键词搜索",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "采购合同号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "单位",
+        "type": "text",
+        "role": null,
+        "value": "box",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "样品来源\n打样单",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "打样单",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "来源单号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "样品说明",
+        "type": "textarea",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "图片说明",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      }
+    ],
+    "popups": [],
+    "bundle": [
+      "http://localhost:8080/assets/index-S1oiyH9G.js"
+    ]
+  },
+  {
+    "id": "sample-records-link-1-a-options",
+    "url": "http://localhost:8080/sample/records",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "新增样品\n样品编号\n样品分类\n确认样\n样品状态\n已登记\n收样数量\n收样日期\n提交日期\n产品\n输入关键词搜索\n客户货号\n供应商货号\n客户\n供应商\n输入关键词搜索\n采购合同号\n单位\n样品来源\n打样单\n来源单号\n样品说明\n样品图片\n样品图片\n上传图片\n\n尚未上传样品图片\n\n图片说明\n取消\n按当前表单导入\n新增样品",
+    "fields": [
+      {
+        "label": "样品编号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "样品分类\n确认样",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "确认样",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "样品状态\n已登记",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "已登记",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "收样数量",
+        "type": "number",
+        "role": null,
+        "value": "1",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "收样日期",
+        "type": "date",
+        "role": null,
+        "value": "2026-12-08",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "提交日期",
+        "type": "date",
+        "role": null,
+        "value": "2026-12-08",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "产品",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "输入关键词搜索",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "客户货号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "供应商货号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "客户",
+        "type": "search",
+        "role": "combobox",
+        "value": "QA261112",
+        "selectedText": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "供应商",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "输入关键词搜索",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "采购合同号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "单位",
+        "type": "text",
+        "role": null,
+        "value": "box",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "样品来源\n打样单",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "打样单",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "来源单号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "样品说明",
+        "type": "textarea",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "图片说明",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      }
+    ],
+    "popups": [
+      {
+        "text": "9d46eb62-a60a-49c1-92e2-bf4f4240884d\nQA261112 测试客户\nQA261112-C01 · DE",
+        "rect": {
+          "x": 252,
+          "y": 408,
+          "width": 304,
+          "height": 62,
+          "top": 408,
+          "right": 556,
+          "bottom": 470,
+          "left": 252
+        }
+      }
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-S1oiyH9G.js"
+    ]
+  },
+  {
+    "id": "sample-records-link-1-a-selected",
+    "url": "http://localhost:8080/sample/records",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "新增样品\n样品编号\n样品分类\n确认样\n样品状态\n已登记\n收样数量\n收样日期\n提交日期\n产品\n输入关键词搜索\n客户货号\n供应商货号\n客户\nQA261112 测试客户\n供应商\n输入关键词搜索\n采购合同号\n单位\n样品来源\n打样单\n来源单号\n样品说明\n样品图片\n样品图片\n上传图片\n\n尚未上传样品图片\n\n图片说明\n取消\n按当前表单导入\n新增样品",
+    "fields": [
+      {
+        "label": "样品编号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "样品分类\n确认样",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "确认样",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "样品状态\n已登记",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "已登记",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "收样数量",
+        "type": "number",
+        "role": null,
+        "value": "1",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "收样日期",
+        "type": "date",
+        "role": null,
+        "value": "2026-12-08",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "提交日期",
+        "type": "date",
+        "role": null,
+        "value": "2026-12-08",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "产品",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "输入关键词搜索",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "客户货号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "供应商货号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "客户",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "QA261112 测试客户",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "供应商",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "输入关键词搜索",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "采购合同号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "单位",
+        "type": "text",
+        "role": null,
+        "value": "box",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "样品来源\n打样单",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "打样单",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "来源单号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "样品说明",
+        "type": "textarea",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "图片说明",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      }
+    ],
+    "popups": [],
+    "bundle": [
+      "http://localhost:8080/assets/index-S1oiyH9G.js"
+    ]
+  },
+  {
+    "id": "sample-records-link-1-b-options",
+    "url": "http://localhost:8080/sample/records",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "新增样品\n样品编号\n样品分类\n确认样\n样品状态\n已登记\n收样数量\n收样日期\n提交日期\n产品\n输入关键词搜索\n客户货号\n供应商货号\n客户\nQA261112 测试客户\n供应商\n输入关键词搜索\n采购合同号\n单位\n样品来源\n打样单\n来源单号\n样品说明\n样品图片\n样品图片\n上传图片\n\n尚未上传样品图片\n\n图片说明\n取消\n按当前表单导入\n新增样品",
+    "fields": [
+      {
+        "label": "样品编号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "样品分类\n确认样",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "确认样",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "样品状态\n已登记",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "已登记",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "收样数量",
+        "type": "number",
+        "role": null,
+        "value": "1",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "收样日期",
+        "type": "date",
+        "role": null,
+        "value": "2026-12-08",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "提交日期",
+        "type": "date",
+        "role": null,
+        "value": "2026-12-08",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "产品",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "输入关键词搜索",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "客户货号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "供应商货号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "客户",
+        "type": "search",
+        "role": "combobox",
+        "value": "演示客户",
+        "selectedText": "QA261112 测试客户",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "供应商",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "输入关键词搜索",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "采购合同号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "单位",
+        "type": "text",
+        "role": null,
+        "value": "box",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "样品来源\n打样单",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "打样单",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "来源单号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "样品说明",
+        "type": "textarea",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "图片说明",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      }
+    ],
+    "popups": [
+      {
+        "text": "9d46eb62-a60a-49c1-92e2-bf4f4240884d\na8898417-0e7b-4573-a6c4-8400733e9fcd\nQA261112 测试客户\n演示客户｜海湾家居贸易\nUI261114-C01 · 荷兰",
+        "rect": {
+          "x": 252,
+          "y": 408,
+          "width": 304,
+          "height": 96,
+          "top": 408,
+          "right": 556,
+          "bottom": 504,
+          "left": 252
+        }
+      }
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-S1oiyH9G.js"
+    ]
+  },
+  {
+    "id": "sample-records-link-1-b-selected",
+    "url": "http://localhost:8080/sample/records",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "新增样品\n样品编号\n样品分类\n确认样\n样品状态\n已登记\n收样数量\n收样日期\n提交日期\n产品\n输入关键词搜索\n客户货号\n供应商货号\n客户\n演示客户｜海湾家居贸易\n供应商\n输入关键词搜索\n采购合同号\n单位\n样品来源\n打样单\n来源单号\n样品说明\n样品图片\n样品图片\n上传图片\n\n尚未上传样品图片\n\n图片说明\n取消\n按当前表单导入\n新增样品",
+    "fields": [
+      {
+        "label": "样品编号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "样品分类\n确认样",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "确认样",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "样品状态\n已登记",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "已登记",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "收样数量",
+        "type": "number",
+        "role": null,
+        "value": "1",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "收样日期",
+        "type": "date",
+        "role": null,
+        "value": "2026-12-08",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "提交日期",
+        "type": "date",
+        "role": null,
+        "value": "2026-12-08",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "产品",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "输入关键词搜索",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "客户货号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "供应商货号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "客户",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "演示客户｜海湾家居贸易",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "供应商",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "输入关键词搜索",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "采购合同号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "单位",
+        "type": "text",
+        "role": null,
+        "value": "box",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "样品来源\n打样单",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "打样单",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "来源单号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "样品说明",
+        "type": "textarea",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "图片说明",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      }
+    ],
+    "popups": [],
+    "bundle": [
+      "http://localhost:8080/assets/index-S1oiyH9G.js"
+    ]
+  },
+  {
+    "id": "sample-records-link-1-clear",
+    "url": "http://localhost:8080/sample/records",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "新增样品\n样品编号\n样品分类\n确认样\n样品状态\n已登记\n收样数量\n收样日期\n提交日期\n产品\n输入关键词搜索\n客户货号\n供应商货号\n客户\n输入关键词搜索\n供应商\n输入关键词搜索\n采购合同号\n单位\n样品来源\n打样单\n来源单号\n样品说明\n样品图片\n样品图片\n上传图片\n\n尚未上传样品图片\n\n图片说明\n取消\n按当前表单导入\n新增样品",
+    "fields": [
+      {
+        "label": "样品编号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "样品分类\n确认样",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "确认样",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "样品状态\n已登记",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "已登记",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "收样数量",
+        "type": "number",
+        "role": null,
+        "value": "1",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "收样日期",
+        "type": "date",
+        "role": null,
+        "value": "2026-12-08",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "提交日期",
+        "type": "date",
+        "role": null,
+        "value": "2026-12-08",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "产品",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "输入关键词搜索",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "客户货号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "供应商货号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "客户",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "输入关键词搜索",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "供应商",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "输入关键词搜索",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "采购合同号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "单位",
+        "type": "text",
+        "role": null,
+        "value": "box",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "样品来源\n打样单",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "打样单",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "来源单号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "样品说明",
+        "type": "textarea",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "图片说明",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      }
+    ],
+    "popups": [],
+    "bundle": [
+      "http://localhost:8080/assets/index-S1oiyH9G.js"
+    ]
+  },
+  {
+    "id": "sample-records-link-2-a-options",
+    "url": "http://localhost:8080/sample/records",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "新增样品\n样品编号\n样品分类\n确认样\n样品状态\n已登记\n收样数量\n收样日期\n提交日期\n产品\n输入关键词搜索\n客户货号\n供应商货号\n客户\n输入关键词搜索\n供应商\n采购合同号\n单位\n样品来源\n打样单\n来源单号\n样品说明\n样品图片\n样品图片\n上传图片\n\n尚未上传样品图片\n\n图片说明\n取消\n按当前表单导入\n新增样品",
+    "fields": [
+      {
+        "label": "样品编号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "样品分类\n确认样",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "确认样",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "样品状态\n已登记",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "已登记",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "收样数量",
+        "type": "number",
+        "role": null,
+        "value": "1",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "收样日期",
+        "type": "date",
+        "role": null,
+        "value": "2026-12-08",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "提交日期",
+        "type": "date",
+        "role": null,
+        "value": "2026-12-08",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "产品",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "输入关键词搜索",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "客户货号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "供应商货号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "客户",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "输入关键词搜索",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "供应商",
+        "type": "search",
+        "role": "combobox",
+        "value": "QA261112",
+        "selectedText": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "采购合同号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "单位",
+        "type": "text",
+        "role": null,
+        "value": "box",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "样品来源\n打样单",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "打样单",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "来源单号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "样品说明",
+        "type": "textarea",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "图片说明",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      }
+    ],
+    "popups": [
+      {
+        "text": "c6d43566-694f-41d0-85f0-6631c6478d52\nQA261112 测试供应商\nQA261112-S01 · CN",
+        "rect": {
+          "x": 568,
+          "y": 408,
+          "width": 304,
+          "height": 62,
+          "top": 408,
+          "right": 872,
+          "bottom": 470,
+          "left": 568
+        }
+      }
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-S1oiyH9G.js"
+    ]
+  },
+  {
+    "id": "sample-records-link-2-a-selected",
+    "url": "http://localhost:8080/sample/records",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "新增样品\n样品编号\n样品分类\n确认样\n样品状态\n已登记\n收样数量\n收样日期\n提交日期\n产品\n输入关键词搜索\n客户货号\n供应商货号\n客户\n输入关键词搜索\n供应商\nQA261112 测试供应商\n采购合同号\n单位\n样品来源\n打样单\n来源单号\n样品说明\n样品图片\n样品图片\n上传图片\n\n尚未上传样品图片\n\n图片说明\n取消\n按当前表单导入\n新增样品",
+    "fields": [
+      {
+        "label": "样品编号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "样品分类\n确认样",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "确认样",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "样品状态\n已登记",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "已登记",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "收样数量",
+        "type": "number",
+        "role": null,
+        "value": "1",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "收样日期",
+        "type": "date",
+        "role": null,
+        "value": "2026-12-08",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "提交日期",
+        "type": "date",
+        "role": null,
+        "value": "2026-12-08",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "产品",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "输入关键词搜索",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "客户货号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "供应商货号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "客户",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "输入关键词搜索",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "供应商",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "QA261112 测试供应商",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "采购合同号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "单位",
+        "type": "text",
+        "role": null,
+        "value": "box",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "样品来源\n打样单",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "打样单",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "来源单号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "样品说明",
+        "type": "textarea",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "图片说明",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      }
+    ],
+    "popups": [],
+    "bundle": [
+      "http://localhost:8080/assets/index-S1oiyH9G.js"
+    ]
+  },
+  {
+    "id": "sample-records-link-2-b-options",
+    "url": "http://localhost:8080/sample/records",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "新增样品\n样品编号\n样品分类\n确认样\n样品状态\n已登记\n收样数量\n收样日期\n提交日期\n产品\n输入关键词搜索\n客户货号\n供应商货号\n客户\n输入关键词搜索\n供应商\nQA261112 测试供应商\n采购合同号\n单位\n样品来源\n打样单\n来源单号\n样品说明\n样品图片\n样品图片\n上传图片\n\n尚未上传样品图片\n\n图片说明\n取消\n按当前表单导入\n新增样品",
+    "fields": [
+      {
+        "label": "样品编号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "样品分类\n确认样",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "确认样",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "样品状态\n已登记",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "已登记",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "收样数量",
+        "type": "number",
+        "role": null,
+        "value": "1",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "收样日期",
+        "type": "date",
+        "role": null,
+        "value": "2026-12-08",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "提交日期",
+        "type": "date",
+        "role": null,
+        "value": "2026-12-08",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "产品",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "输入关键词搜索",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "客户货号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "供应商货号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "客户",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "输入关键词搜索",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "供应商",
+        "type": "search",
+        "role": "combobox",
+        "value": "演示供应商",
+        "selectedText": "QA261112 测试供应商",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "采购合同号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "单位",
+        "type": "text",
+        "role": null,
+        "value": "box",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "样品来源\n打样单",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "打样单",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "来源单号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "样品说明",
+        "type": "textarea",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "图片说明",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      }
+    ],
+    "popups": [
+      {
+        "text": "c6d43566-694f-41d0-85f0-6631c6478d52\nc9318639-55ac-431e-ab5b-01c53bbfb087\nQA261112 测试供应商\n演示供应商｜江南织造\nUI261114-S01 · 中国",
+        "rect": {
+          "x": 568,
+          "y": 408,
+          "width": 304,
+          "height": 96,
+          "top": 408,
+          "right": 872,
+          "bottom": 504,
+          "left": 568
+        }
+      }
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-S1oiyH9G.js"
+    ]
+  },
+  {
+    "id": "sample-records-link-2-b-selected",
+    "url": "http://localhost:8080/sample/records",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "新增样品\n样品编号\n样品分类\n确认样\n样品状态\n已登记\n收样数量\n收样日期\n提交日期\n产品\n输入关键词搜索\n客户货号\n供应商货号\n客户\n输入关键词搜索\n供应商\n演示供应商｜江南织造\n采购合同号\n单位\n样品来源\n打样单\n来源单号\n样品说明\n样品图片\n样品图片\n上传图片\n\n尚未上传样品图片\n\n图片说明\n取消\n按当前表单导入\n新增样品",
+    "fields": [
+      {
+        "label": "样品编号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "样品分类\n确认样",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "确认样",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "样品状态\n已登记",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "已登记",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "收样数量",
+        "type": "number",
+        "role": null,
+        "value": "1",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "收样日期",
+        "type": "date",
+        "role": null,
+        "value": "2026-12-08",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "提交日期",
+        "type": "date",
+        "role": null,
+        "value": "2026-12-08",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "产品",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "输入关键词搜索",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "客户货号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "供应商货号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "客户",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "输入关键词搜索",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "供应商",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "演示供应商｜江南织造",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "采购合同号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "单位",
+        "type": "text",
+        "role": null,
+        "value": "box",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "样品来源\n打样单",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "打样单",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "来源单号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "样品说明",
+        "type": "textarea",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "图片说明",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      }
+    ],
+    "popups": [],
+    "bundle": [
+      "http://localhost:8080/assets/index-S1oiyH9G.js"
+    ]
+  },
+  {
+    "id": "sample-records-link-2-clear",
+    "url": "http://localhost:8080/sample/records",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "新增样品\n样品编号\n样品分类\n确认样\n样品状态\n已登记\n收样数量\n收样日期\n提交日期\n产品\n输入关键词搜索\n客户货号\n供应商货号\n客户\n输入关键词搜索\n供应商\n输入关键词搜索\n采购合同号\n单位\n样品来源\n打样单\n来源单号\n样品说明\n样品图片\n样品图片\n上传图片\n\n尚未上传样品图片\n\n图片说明\n取消\n按当前表单导入\n新增样品",
+    "fields": [
+      {
+        "label": "样品编号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "样品分类\n确认样",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "确认样",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "样品状态\n已登记",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "已登记",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "收样数量",
+        "type": "number",
+        "role": null,
+        "value": "1",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "收样日期",
+        "type": "date",
+        "role": null,
+        "value": "2026-12-08",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "提交日期",
+        "type": "date",
+        "role": null,
+        "value": "2026-12-08",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "产品",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "输入关键词搜索",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "客户货号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "供应商货号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "客户",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "输入关键词搜索",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "供应商",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "输入关键词搜索",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "采购合同号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "单位",
+        "type": "text",
+        "role": null,
+        "value": "box",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "样品来源\n打样单",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "打样单",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "来源单号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "样品说明",
+        "type": "textarea",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "图片说明",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      }
+    ],
+    "popups": [],
+    "bundle": [
+      "http://localhost:8080/assets/index-S1oiyH9G.js"
+    ]
+  },
+  {
+    "id": "sample-requests-link-0-a-options",
+    "url": "http://localhost:8080/sample/requests",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "新增打样单\n打样单号\n打样状态\n草稿\n关联报价\n输入关键词搜索\n打样日期\n要求完成日期\n打样客户\n输入关键词搜索\n打样产品\n供应商\n输入关键词搜索\n打样去向\n内部打样\n客户打样要求\n内部打样单明细\n明细产品编号\n明细产品名称\n明细规格\n明细数量\n明细单位\n明细要求\n取消\n新增打样单",
+    "fields": [
+      {
+        "label": "打样单号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "打样状态\n草稿",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "草稿",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "关联报价",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "输入关键词搜索",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "打样日期",
+        "type": "date",
+        "role": null,
+        "value": "2026-12-08",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "要求完成日期",
+        "type": "date",
+        "role": null,
+        "value": "2026-12-08",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "打样客户",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "输入关键词搜索",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "打样产品",
+        "type": "search",
+        "role": "combobox",
+        "value": "QA261112-P01",
+        "selectedText": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "供应商",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "输入关键词搜索",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "打样去向\n内部打样",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "内部打样",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "客户打样要求",
+        "type": "textarea",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "明细产品编号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "明细产品名称",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "明细规格",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "明细数量",
+        "type": "number",
+        "role": null,
+        "value": "1",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "明细单位",
+        "type": "text",
+        "role": null,
+        "value": "pcs",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "明细要求",
+        "type": "textarea",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      }
+    ],
+    "popups": [
+      {
+        "text": "cc65c401-22e4-4a77-8b77-eab59be3e228\nQA261112-P01 / QA261112 验收测试围巾\n180×70cm / 含中文与符号 · QA-M01",
+        "rect": {
+          "x": 282,
+          "y": 338,
+          "width": 284,
+          "height": 62,
+          "top": 338,
+          "right": 566,
+          "bottom": 400,
+          "left": 282
+        }
+      }
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-S1oiyH9G.js"
+    ]
+  },
+  {
+    "id": "sample-requests-link-0-a-selected",
+    "url": "http://localhost:8080/sample/requests",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "新增打样单\n打样单号\n打样状态\n草稿\n关联报价\n输入关键词搜索\n打样日期\n要求完成日期\n打样客户\n输入关键词搜索\n打样产品\nQA261112-P01 / QA261112 验收测试围巾\n供应商\n输入关键词搜索\n打样去向\n内部打样\n客户打样要求\n内部打样单明细\n明细产品编号\n明细产品名称\n明细规格\n明细数量\n明细单位\n明细要求\n取消\n新增打样单",
+    "fields": [
+      {
+        "label": "打样单号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "打样状态\n草稿",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "草稿",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "关联报价",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "输入关键词搜索",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "打样日期",
+        "type": "date",
+        "role": null,
+        "value": "2026-12-08",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "要求完成日期",
+        "type": "date",
+        "role": null,
+        "value": "2026-12-08",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "打样客户",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "输入关键词搜索",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "打样产品",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "QA261112-P01 / QA261112 验收测试围巾",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "供应商",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "输入关键词搜索",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "打样去向\n内部打样",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "内部打样",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "客户打样要求",
+        "type": "textarea",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "明细产品编号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "明细产品名称",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "明细规格",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "明细数量",
+        "type": "number",
+        "role": null,
+        "value": "1",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "明细单位",
+        "type": "text",
+        "role": null,
+        "value": "pcs",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "明细要求",
+        "type": "textarea",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      }
+    ],
+    "popups": [],
+    "bundle": [
+      "http://localhost:8080/assets/index-S1oiyH9G.js"
+    ]
+  },
+  {
+    "id": "sample-requests-link-0-b-options",
+    "url": "http://localhost:8080/sample/requests",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "新增打样单\n打样单号\n打样状态\n草稿\n关联报价\n输入关键词搜索\n打样日期\n要求完成日期\n打样客户\n输入关键词搜索\n打样产品\nQA261112-P01 / QA261112 验收测试围巾\n供应商\n输入关键词搜索\n打样去向\n内部打样\n客户打样要求\n内部打样单明细\n明细产品编号\n明细产品名称\n明细规格\n明细数量\n明细单位\n明细要求\n取消\n新增打样单",
+    "fields": [
+      {
+        "label": "打样单号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "打样状态\n草稿",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "草稿",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "关联报价",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "输入关键词搜索",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "打样日期",
+        "type": "date",
+        "role": null,
+        "value": "2026-12-08",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "要求完成日期",
+        "type": "date",
+        "role": null,
+        "value": "2026-12-08",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "打样客户",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "输入关键词搜索",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "打样产品",
+        "type": "search",
+        "role": "combobox",
+        "value": "UIQA-20261117-05-P17",
+        "selectedText": "QA261112-P01 / QA261112 验收测试围巾",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "供应商",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "输入关键词搜索",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "打样去向\n内部打样",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "内部打样",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "客户打样要求",
+        "type": "textarea",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "明细产品编号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "明细产品名称",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "明细规格",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "明细数量",
+        "type": "number",
+        "role": null,
+        "value": "1",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "明细单位",
+        "type": "text",
+        "role": null,
+        "value": "pcs",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "明细要求",
+        "type": "textarea",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      }
+    ],
+    "popups": [
+      {
+        "text": "cc65c401-22e4-4a77-8b77-eab59be3e228\nc46a02d4-a4a3-4b50-833d-dfcbfe6ca4d1\nQA261112-P01 / QA261112 验收测试围巾\nUIQA-20261117-05-P17 / UIQA跨日审计与单位回填样本17\nUIQA-AUDIT-BOX-17 · UIQA-M17",
+        "rect": {
+          "x": 282,
+          "y": 338,
+          "width": 284,
+          "height": 96,
+          "top": 338,
+          "right": 566,
+          "bottom": 434,
+          "left": 282
+        }
+      }
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-S1oiyH9G.js"
+    ]
+  },
+  {
+    "id": "sample-requests-link-0-b-selected",
+    "url": "http://localhost:8080/sample/requests",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "新增打样单\n打样单号\n打样状态\n草稿\n关联报价\n输入关键词搜索\n打样日期\n要求完成日期\n打样客户\n输入关键词搜索\n打样产品\nUIQA-20261117-05-P17 / UIQA跨日审计与单位回填样本17\n供应商\n输入关键词搜索\n打样去向\n内部打样\n客户打样要求\n内部打样单明细\n明细产品编号\n明细产品名称\n明细规格\n明细数量\n明细单位\n明细要求\n取消\n新增打样单",
+    "fields": [
+      {
+        "label": "打样单号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "打样状态\n草稿",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "草稿",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "关联报价",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "输入关键词搜索",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "打样日期",
+        "type": "date",
+        "role": null,
+        "value": "2026-12-08",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "要求完成日期",
+        "type": "date",
+        "role": null,
+        "value": "2026-12-08",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "打样客户",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "输入关键词搜索",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "打样产品",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "UIQA-20261117-05-P17 / UIQA跨日审计与单位回填样本17",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "供应商",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "输入关键词搜索",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "打样去向\n内部打样",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "内部打样",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "客户打样要求",
+        "type": "textarea",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "明细产品编号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "明细产品名称",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "明细规格",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "明细数量",
+        "type": "number",
+        "role": null,
+        "value": "1",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "明细单位",
+        "type": "text",
+        "role": null,
+        "value": "pcs",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "明细要求",
+        "type": "textarea",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      }
+    ],
+    "popups": [],
+    "bundle": [
+      "http://localhost:8080/assets/index-S1oiyH9G.js"
+    ]
+  },
+  {
+    "id": "sample-requests-link-0-clear",
+    "url": "http://localhost:8080/sample/requests",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "新增打样单\n打样单号\n打样状态\n草稿\n关联报价\n输入关键词搜索\n打样日期\n要求完成日期\n打样客户\n输入关键词搜索\n打样产品\n输入关键词搜索\n供应商\n输入关键词搜索\n打样去向\n内部打样\n客户打样要求\n内部打样单明细\n明细产品编号\n明细产品名称\n明细规格\n明细数量\n明细单位\n明细要求\n取消\n新增打样单",
+    "fields": [
+      {
+        "label": "打样单号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "打样状态\n草稿",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "草稿",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "关联报价",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "输入关键词搜索",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "打样日期",
+        "type": "date",
+        "role": null,
+        "value": "2026-12-08",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "要求完成日期",
+        "type": "date",
+        "role": null,
+        "value": "2026-12-08",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "打样客户",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "输入关键词搜索",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "打样产品",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "输入关键词搜索",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "供应商",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "输入关键词搜索",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "打样去向\n内部打样",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "内部打样",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "客户打样要求",
+        "type": "textarea",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "明细产品编号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "明细产品名称",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "明细规格",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "明细数量",
+        "type": "number",
+        "role": null,
+        "value": "1",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "明细单位",
+        "type": "text",
+        "role": null,
+        "value": "pcs",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "明细要求",
+        "type": "textarea",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      }
+    ],
+    "popups": [],
+    "bundle": [
+      "http://localhost:8080/assets/index-S1oiyH9G.js"
+    ]
+  },
+  {
+    "id": "sample-requests-link-1-a-options",
+    "url": "http://localhost:8080/sample/requests",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "新增打样单\n打样单号\n打样状态\n草稿\n关联报价\n输入关键词搜索\n打样日期\n要求完成日期\n打样客户\n打样产品\n输入关键词搜索\n供应商\n输入关键词搜索\n打样去向\n内部打样\n客户打样要求\n内部打样单明细\n明细产品编号\n明细产品名称\n明细规格\n明细数量\n明细单位\n明细要求\n取消\n新增打样单",
+    "fields": [
+      {
+        "label": "打样单号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "打样状态\n草稿",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "草稿",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "关联报价",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "输入关键词搜索",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "打样日期",
+        "type": "date",
+        "role": null,
+        "value": "2026-12-08",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "要求完成日期",
+        "type": "date",
+        "role": null,
+        "value": "2026-12-08",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "打样客户",
+        "type": "search",
+        "role": "combobox",
+        "value": "QA261112",
+        "selectedText": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "打样产品",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "输入关键词搜索",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "供应商",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "输入关键词搜索",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "打样去向\n内部打样",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "内部打样",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "客户打样要求",
+        "type": "textarea",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "明细产品编号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "明细产品名称",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "明细规格",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "明细数量",
+        "type": "number",
+        "role": null,
+        "value": "1",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "明细单位",
+        "type": "text",
+        "role": null,
+        "value": "pcs",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "明细要求",
+        "type": "textarea",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      }
+    ],
+    "popups": [
+      {
+        "text": "9d46eb62-a60a-49c1-92e2-bf4f4240884d\nQA261112 测试客户\nQA261112-C01 · DE",
+        "rect": {
+          "x": 874,
+          "y": 268,
+          "width": 284,
+          "height": 62,
+          "top": 268,
+          "right": 1158,
+          "bottom": 330,
+          "left": 874
+        }
+      }
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-S1oiyH9G.js"
+    ]
+  },
+  {
+    "id": "sample-requests-link-1-a-selected",
+    "url": "http://localhost:8080/sample/requests",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "新增打样单\n打样单号\n打样状态\n草稿\n关联报价\n输入关键词搜索\n打样日期\n要求完成日期\n打样客户\nQA261112 测试客户\n打样产品\n输入关键词搜索\n供应商\n输入关键词搜索\n打样去向\n内部打样\n客户打样要求\n内部打样单明细\n明细产品编号\n明细产品名称\n明细规格\n明细数量\n明细单位\n明细要求\n取消\n新增打样单",
+    "fields": [
+      {
+        "label": "打样单号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "打样状态\n草稿",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "草稿",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "关联报价",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "输入关键词搜索",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "打样日期",
+        "type": "date",
+        "role": null,
+        "value": "2026-12-08",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "要求完成日期",
+        "type": "date",
+        "role": null,
+        "value": "2026-12-08",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "打样客户",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "QA261112 测试客户",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "打样产品",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "输入关键词搜索",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "供应商",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "输入关键词搜索",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "打样去向\n内部打样",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "内部打样",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "客户打样要求",
+        "type": "textarea",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "明细产品编号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "明细产品名称",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "明细规格",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "明细数量",
+        "type": "number",
+        "role": null,
+        "value": "1",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "明细单位",
+        "type": "text",
+        "role": null,
+        "value": "pcs",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "明细要求",
+        "type": "textarea",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      }
+    ],
+    "popups": [],
+    "bundle": [
+      "http://localhost:8080/assets/index-S1oiyH9G.js"
+    ]
+  },
+  {
+    "id": "sample-requests-link-1-b-options",
+    "url": "http://localhost:8080/sample/requests",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "新增打样单\n打样单号\n打样状态\n草稿\n关联报价\n输入关键词搜索\n打样日期\n要求完成日期\n打样客户\nQA261112 测试客户\n打样产品\n输入关键词搜索\n供应商\n输入关键词搜索\n打样去向\n内部打样\n客户打样要求\n内部打样单明细\n明细产品编号\n明细产品名称\n明细规格\n明细数量\n明细单位\n明细要求\n取消\n新增打样单",
+    "fields": [
+      {
+        "label": "打样单号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "打样状态\n草稿",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "草稿",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "关联报价",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "输入关键词搜索",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "打样日期",
+        "type": "date",
+        "role": null,
+        "value": "2026-12-08",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "要求完成日期",
+        "type": "date",
+        "role": null,
+        "value": "2026-12-08",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "打样客户",
+        "type": "search",
+        "role": "combobox",
+        "value": "演示客户",
+        "selectedText": "QA261112 测试客户",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "打样产品",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "输入关键词搜索",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "供应商",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "输入关键词搜索",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "打样去向\n内部打样",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "内部打样",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "客户打样要求",
+        "type": "textarea",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "明细产品编号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "明细产品名称",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "明细规格",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "明细数量",
+        "type": "number",
+        "role": null,
+        "value": "1",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "明细单位",
+        "type": "text",
+        "role": null,
+        "value": "pcs",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "明细要求",
+        "type": "textarea",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      }
+    ],
+    "popups": [
+      {
+        "text": "9d46eb62-a60a-49c1-92e2-bf4f4240884d\na8898417-0e7b-4573-a6c4-8400733e9fcd\nQA261112 测试客户\n演示客户｜海湾家居贸易\nUI261114-C01 · 荷兰",
+        "rect": {
+          "x": 874,
+          "y": 268,
+          "width": 284,
+          "height": 96,
+          "top": 268,
+          "right": 1158,
+          "bottom": 364,
+          "left": 874
+        }
+      }
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-S1oiyH9G.js"
+    ]
+  },
+  {
+    "id": "sample-requests-link-1-b-selected",
+    "url": "http://localhost:8080/sample/requests",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "新增打样单\n打样单号\n打样状态\n草稿\n关联报价\n输入关键词搜索\n打样日期\n要求完成日期\n打样客户\n演示客户｜海湾家居贸易\n打样产品\n输入关键词搜索\n供应商\n输入关键词搜索\n打样去向\n内部打样\n客户打样要求\n内部打样单明细\n明细产品编号\n明细产品名称\n明细规格\n明细数量\n明细单位\n明细要求\n取消\n新增打样单",
+    "fields": [
+      {
+        "label": "打样单号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "打样状态\n草稿",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "草稿",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "关联报价",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "输入关键词搜索",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "打样日期",
+        "type": "date",
+        "role": null,
+        "value": "2026-12-08",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "要求完成日期",
+        "type": "date",
+        "role": null,
+        "value": "2026-12-08",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "打样客户",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "演示客户｜海湾家居贸易",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "打样产品",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "输入关键词搜索",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "供应商",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "输入关键词搜索",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "打样去向\n内部打样",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "内部打样",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "客户打样要求",
+        "type": "textarea",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "明细产品编号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "明细产品名称",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "明细规格",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "明细数量",
+        "type": "number",
+        "role": null,
+        "value": "1",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "明细单位",
+        "type": "text",
+        "role": null,
+        "value": "pcs",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "明细要求",
+        "type": "textarea",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      }
+    ],
+    "popups": [],
+    "bundle": [
+      "http://localhost:8080/assets/index-S1oiyH9G.js"
+    ]
+  },
+  {
+    "id": "sample-requests-link-1-clear",
+    "url": "http://localhost:8080/sample/requests",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "新增打样单\n打样单号\n打样状态\n草稿\n关联报价\n输入关键词搜索\n打样日期\n要求完成日期\n打样客户\n输入关键词搜索\n打样产品\n输入关键词搜索\n供应商\n输入关键词搜索\n打样去向\n内部打样\n客户打样要求\n内部打样单明细\n明细产品编号\n明细产品名称\n明细规格\n明细数量\n明细单位\n明细要求\n取消\n新增打样单",
+    "fields": [
+      {
+        "label": "打样单号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "打样状态\n草稿",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "草稿",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "关联报价",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "输入关键词搜索",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "打样日期",
+        "type": "date",
+        "role": null,
+        "value": "2026-12-08",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "要求完成日期",
+        "type": "date",
+        "role": null,
+        "value": "2026-12-08",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "打样客户",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "输入关键词搜索",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "打样产品",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "输入关键词搜索",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "供应商",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "输入关键词搜索",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "打样去向\n内部打样",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "内部打样",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "客户打样要求",
+        "type": "textarea",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "明细产品编号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "明细产品名称",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "明细规格",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "明细数量",
+        "type": "number",
+        "role": null,
+        "value": "1",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "明细单位",
+        "type": "text",
+        "role": null,
+        "value": "pcs",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "明细要求",
+        "type": "textarea",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      }
+    ],
+    "popups": [],
+    "bundle": [
+      "http://localhost:8080/assets/index-S1oiyH9G.js"
+    ]
+  },
+  {
+    "id": "sample-requests-link-2-a-options",
+    "url": "http://localhost:8080/sample/requests",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "新增打样单\n打样单号\n打样状态\n草稿\n关联报价\n输入关键词搜索\n打样日期\n要求完成日期\n打样客户\n输入关键词搜索\n打样产品\n输入关键词搜索\n供应商\n打样去向\n内部打样\n客户打样要求\n内部打样单明细\n明细产品编号\n明细产品名称\n明细规格\n明细数量\n明细单位\n明细要求\n取消\n新增打样单",
+    "fields": [
+      {
+        "label": "打样单号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "打样状态\n草稿",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "草稿",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "关联报价",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "输入关键词搜索",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "打样日期",
+        "type": "date",
+        "role": null,
+        "value": "2026-12-08",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "要求完成日期",
+        "type": "date",
+        "role": null,
+        "value": "2026-12-08",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "打样客户",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "输入关键词搜索",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "打样产品",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "输入关键词搜索",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "供应商",
+        "type": "search",
+        "role": "combobox",
+        "value": "QA261112",
+        "selectedText": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "打样去向\n内部打样",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "内部打样",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "客户打样要求",
+        "type": "textarea",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "明细产品编号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "明细产品名称",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "明细规格",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "明细数量",
+        "type": "number",
+        "role": null,
+        "value": "1",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "明细单位",
+        "type": "text",
+        "role": null,
+        "value": "pcs",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "明细要求",
+        "type": "textarea",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      }
+    ],
+    "popups": [
+      {
+        "text": "c6d43566-694f-41d0-85f0-6631c6478d52\nQA261112 测试供应商\nQA261112-S01 · CN",
+        "rect": {
+          "x": 578,
+          "y": 338,
+          "width": 284,
+          "height": 62,
+          "top": 338,
+          "right": 862,
+          "bottom": 400,
+          "left": 578
+        }
+      }
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-S1oiyH9G.js"
+    ]
+  },
+  {
+    "id": "sample-requests-link-2-a-selected",
+    "url": "http://localhost:8080/sample/requests",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "新增打样单\n打样单号\n打样状态\n草稿\n关联报价\n输入关键词搜索\n打样日期\n要求完成日期\n打样客户\n输入关键词搜索\n打样产品\n输入关键词搜索\n供应商\nQA261112 测试供应商\n打样去向\n内部打样\n客户打样要求\n内部打样单明细\n明细产品编号\n明细产品名称\n明细规格\n明细数量\n明细单位\n明细要求\n取消\n新增打样单",
+    "fields": [
+      {
+        "label": "打样单号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "打样状态\n草稿",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "草稿",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "关联报价",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "输入关键词搜索",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "打样日期",
+        "type": "date",
+        "role": null,
+        "value": "2026-12-08",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "要求完成日期",
+        "type": "date",
+        "role": null,
+        "value": "2026-12-08",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "打样客户",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "输入关键词搜索",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "打样产品",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "输入关键词搜索",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "供应商",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "QA261112 测试供应商",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "打样去向\n内部打样",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "内部打样",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "客户打样要求",
+        "type": "textarea",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "明细产品编号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "明细产品名称",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "明细规格",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "明细数量",
+        "type": "number",
+        "role": null,
+        "value": "1",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "明细单位",
+        "type": "text",
+        "role": null,
+        "value": "pcs",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "明细要求",
+        "type": "textarea",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      }
+    ],
+    "popups": [],
+    "bundle": [
+      "http://localhost:8080/assets/index-S1oiyH9G.js"
+    ]
+  },
+  {
+    "id": "sample-requests-link-2-b-options",
+    "url": "http://localhost:8080/sample/requests",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "新增打样单\n打样单号\n打样状态\n草稿\n关联报价\n输入关键词搜索\n打样日期\n要求完成日期\n打样客户\n输入关键词搜索\n打样产品\n输入关键词搜索\n供应商\nQA261112 测试供应商\n打样去向\n内部打样\n客户打样要求\n内部打样单明细\n明细产品编号\n明细产品名称\n明细规格\n明细数量\n明细单位\n明细要求\n取消\n新增打样单",
+    "fields": [
+      {
+        "label": "打样单号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "打样状态\n草稿",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "草稿",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "关联报价",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "输入关键词搜索",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "打样日期",
+        "type": "date",
+        "role": null,
+        "value": "2026-12-08",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "要求完成日期",
+        "type": "date",
+        "role": null,
+        "value": "2026-12-08",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "打样客户",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "输入关键词搜索",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "打样产品",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "输入关键词搜索",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "供应商",
+        "type": "search",
+        "role": "combobox",
+        "value": "演示供应商",
+        "selectedText": "QA261112 测试供应商",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "打样去向\n内部打样",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "内部打样",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "客户打样要求",
+        "type": "textarea",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "明细产品编号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "明细产品名称",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "明细规格",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "明细数量",
+        "type": "number",
+        "role": null,
+        "value": "1",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "明细单位",
+        "type": "text",
+        "role": null,
+        "value": "pcs",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "明细要求",
+        "type": "textarea",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      }
+    ],
+    "popups": [
+      {
+        "text": "c6d43566-694f-41d0-85f0-6631c6478d52\nc9318639-55ac-431e-ab5b-01c53bbfb087\nQA261112 测试供应商\n演示供应商｜江南织造\nUI261114-S01 · 中国",
+        "rect": {
+          "x": 578,
+          "y": 338,
+          "width": 284,
+          "height": 96,
+          "top": 338,
+          "right": 862,
+          "bottom": 434,
+          "left": 578
+        }
+      }
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-S1oiyH9G.js"
+    ]
+  },
+  {
+    "id": "sample-requests-link-2-b-selected",
+    "url": "http://localhost:8080/sample/requests",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "新增打样单\n打样单号\n打样状态\n草稿\n关联报价\n输入关键词搜索\n打样日期\n要求完成日期\n打样客户\n输入关键词搜索\n打样产品\n输入关键词搜索\n供应商\n演示供应商｜江南织造\n打样去向\n内部打样\n客户打样要求\n内部打样单明细\n明细产品编号\n明细产品名称\n明细规格\n明细数量\n明细单位\n明细要求\n取消\n新增打样单",
+    "fields": [
+      {
+        "label": "打样单号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "打样状态\n草稿",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "草稿",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "关联报价",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "输入关键词搜索",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "打样日期",
+        "type": "date",
+        "role": null,
+        "value": "2026-12-08",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "要求完成日期",
+        "type": "date",
+        "role": null,
+        "value": "2026-12-08",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "打样客户",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "输入关键词搜索",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "打样产品",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "输入关键词搜索",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "供应商",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "演示供应商｜江南织造",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "打样去向\n内部打样",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "内部打样",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "客户打样要求",
+        "type": "textarea",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "明细产品编号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "明细产品名称",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "明细规格",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "明细数量",
+        "type": "number",
+        "role": null,
+        "value": "1",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "明细单位",
+        "type": "text",
+        "role": null,
+        "value": "pcs",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "明细要求",
+        "type": "textarea",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      }
+    ],
+    "popups": [],
+    "bundle": [
+      "http://localhost:8080/assets/index-S1oiyH9G.js"
+    ]
+  },
+  {
+    "id": "sample-requests-link-2-clear",
+    "url": "http://localhost:8080/sample/requests",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "新增打样单\n打样单号\n打样状态\n草稿\n关联报价\n输入关键词搜索\n打样日期\n要求完成日期\n打样客户\n输入关键词搜索\n打样产品\n输入关键词搜索\n供应商\n输入关键词搜索\n打样去向\n内部打样\n客户打样要求\n内部打样单明细\n明细产品编号\n明细产品名称\n明细规格\n明细数量\n明细单位\n明细要求\n取消\n新增打样单",
+    "fields": [
+      {
+        "label": "打样单号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "打样状态\n草稿",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "草稿",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "关联报价",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "输入关键词搜索",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "打样日期",
+        "type": "date",
+        "role": null,
+        "value": "2026-12-08",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "要求完成日期",
+        "type": "date",
+        "role": null,
+        "value": "2026-12-08",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "打样客户",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "输入关键词搜索",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "打样产品",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "输入关键词搜索",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "供应商",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "输入关键词搜索",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "打样去向\n内部打样",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "内部打样",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "客户打样要求",
+        "type": "textarea",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "明细产品编号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "明细产品名称",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "明细规格",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "明细数量",
+        "type": "number",
+        "role": null,
+        "value": "1",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "明细单位",
+        "type": "text",
+        "role": null,
+        "value": "pcs",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "明细要求",
+        "type": "textarea",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      }
+    ],
+    "popups": [],
+    "bundle": [
+      "http://localhost:8080/assets/index-S1oiyH9G.js"
+    ]
+  },
+  {
+    "id": "sample-requests-link-3-a-options",
+    "url": "http://localhost:8080/sample/requests",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "新增打样单\n打样单号\n打样状态\n草稿\n关联报价\n打样日期\n要求完成日期\n打样客户\n输入关键词搜索\n打样产品\n输入关键词搜索\n供应商\n输入关键词搜索\n打样去向\n内部打样\n客户打样要求\n内部打样单明细\n明细产品编号\n明细产品名称\n明细规格\n明细数量\n明细单位\n明细要求\n取消\n新增打样单",
+    "fields": [
+      {
+        "label": "打样单号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "打样状态\n草稿",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "草稿",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "关联报价",
+        "type": "search",
+        "role": "combobox",
+        "value": "QT-A33KVZ",
+        "selectedText": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "打样日期",
+        "type": "date",
+        "role": null,
+        "value": "2026-12-08",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "要求完成日期",
+        "type": "date",
+        "role": null,
+        "value": "2026-12-08",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "打样客户",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "输入关键词搜索",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "打样产品",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "输入关键词搜索",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "供应商",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "输入关键词搜索",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "打样去向\n内部打样",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "内部打样",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "客户打样要求",
+        "type": "textarea",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "明细产品编号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "明细产品名称",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "明细规格",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "明细数量",
+        "type": "number",
+        "role": null,
+        "value": "1",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "明细单位",
+        "type": "text",
+        "role": null,
+        "value": "pcs",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "明细要求",
+        "type": "textarea",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      }
+    ],
+    "popups": [
+      {
+        "text": "ccdbe6c2-efee-40ca-be09-fc4ee1092365\nQT-A33KVZ / QA261112 测试客户",
+        "rect": {
+          "x": 874,
+          "y": 198,
+          "width": 284,
+          "height": 44,
+          "top": 198,
+          "right": 1158,
+          "bottom": 242,
+          "left": 874
+        }
+      }
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-S1oiyH9G.js"
+    ]
+  },
+  {
+    "id": "sample-requests-link-3-a-selected",
+    "url": "http://localhost:8080/sample/requests",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "新增打样单\n打样单号\n打样状态\n草稿\n关联报价\nQT-A33KVZ / QA261112 测试客户\n打样日期\n要求完成日期\n打样客户\nQA261112 测试客户\n打样产品\nQA261112-P01 / QA261112 验收测试围巾\n供应商\n输入关键词搜索\n打样去向\n内部打样\n客户打样要求\n内部打样单明细\n明细产品编号\n明细产品名称\n明细规格\n明细数量\n明细单位\n明细要求\n取消\n新增打样单",
+    "fields": [
+      {
+        "label": "打样单号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "打样状态\n草稿",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "草稿",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "关联报价",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "QT-A33KVZ / QA261112 测试客户",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "打样日期",
+        "type": "date",
+        "role": null,
+        "value": "2026-12-08",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "要求完成日期",
+        "type": "date",
+        "role": null,
+        "value": "2026-12-08",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "打样客户",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "QA261112 测试客户",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "打样产品",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "QA261112-P01 / QA261112 验收测试围巾",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "供应商",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "输入关键词搜索",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "打样去向\n内部打样",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "内部打样",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "客户打样要求",
+        "type": "textarea",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "明细产品编号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "明细产品名称",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "明细规格",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "明细数量",
+        "type": "number",
+        "role": null,
+        "value": "1",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "明细单位",
+        "type": "text",
+        "role": null,
+        "value": "pcs",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "明细要求",
+        "type": "textarea",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      }
+    ],
+    "popups": [],
+    "bundle": [
+      "http://localhost:8080/assets/index-S1oiyH9G.js"
+    ]
+  },
+  {
+    "id": "sample-requests-link-3-clear",
+    "url": "http://localhost:8080/sample/requests",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "新增打样单\n打样单号\n打样状态\n草稿\n关联报价\n输入关键词搜索\n打样日期\n要求完成日期\n打样客户\nQA261112 测试客户\n打样产品\nQA261112-P01 / QA261112 验收测试围巾\n供应商\n输入关键词搜索\n打样去向\n内部打样\n客户打样要求\n内部打样单明细\n明细产品编号\n明细产品名称\n明细规格\n明细数量\n明细单位\n明细要求\n取消\n新增打样单",
+    "fields": [
+      {
+        "label": "打样单号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "打样状态\n草稿",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "草稿",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "关联报价",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "输入关键词搜索",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "打样日期",
+        "type": "date",
+        "role": null,
+        "value": "2026-12-08",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "要求完成日期",
+        "type": "date",
+        "role": null,
+        "value": "2026-12-08",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "打样客户",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "QA261112 测试客户",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "打样产品",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "QA261112-P01 / QA261112 验收测试围巾",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "供应商",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "输入关键词搜索",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "打样去向\n内部打样",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "内部打样",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "客户打样要求",
+        "type": "textarea",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "明细产品编号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "明细产品名称",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "明细规格",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "明细数量",
+        "type": "number",
+        "role": null,
+        "value": "1",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "明细单位",
+        "type": "text",
+        "role": null,
+        "value": "pcs",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "明细要求",
+        "type": "textarea",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      }
+    ],
+    "popups": [],
+    "bundle": [
+      "http://localhost:8080/assets/index-S1oiyH9G.js"
+    ]
+  },
+  {
+    "id": "sample-deliveries-link-0-a-options",
+    "url": "http://localhost:8080/sample/deliveries",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "新增寄样单\n寄样单号\n寄样日期\n客户\n供应商\n工厂\n收件人\n收件公司\n收件地址\n快递公司\n快递单号\n关联报价\n输入关键词搜索\n寄样明细\n样品登记\n输入关键词搜索\n样品编号\n样品分类\n产品编号\n产品名称\n寄样数量\n单位\n明细备注\n费用登记\n费用类型\n快递费\n金额\n币种\n承担方\n公司承担\n费用备注\n寄样备注\n取消\n新增寄样单",
+    "fields": [
+      {
+        "label": "寄样单号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "寄样日期",
+        "type": "date",
+        "role": null,
+        "value": "2026-12-08",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "客户",
+        "type": "search",
+        "role": "combobox",
+        "value": "QA261112",
+        "selectedText": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "供应商",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "工厂",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "收件人",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "收件公司",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "收件地址",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "快递公司",
+        "type": "text",
+        "role": null,
+        "value": "DHL",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "快递单号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "关联报价",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "输入关键词搜索",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "样品登记",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "输入关键词搜索",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "样品编号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "样品分类",
+        "type": "text",
+        "role": null,
+        "value": "确认样",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "产品编号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "产品名称",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "寄样数量",
+        "type": "number",
+        "role": null,
+        "value": "1",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "单位",
+        "type": "text",
+        "role": null,
+        "value": "pcs",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "明细备注",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "费用类型\n快递费",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "快递费",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "金额",
+        "type": "number",
+        "role": null,
+        "value": "0.00",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "币种",
+        "type": "text",
+        "role": null,
+        "value": "USD",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "承担方\n公司承担",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "公司承担",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "费用备注",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "寄样备注",
+        "type": "textarea",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      }
+    ],
+    "popups": [
+      {
+        "text": "9d46eb62-a60a-49c1-92e2-bf4f4240884d\nQA261112 测试客户\nQA261112-C01 · DE",
+        "rect": {
+          "x": 884,
+          "y": 198,
+          "width": 304,
+          "height": 62,
+          "top": 198,
+          "right": 1188,
+          "bottom": 260,
+          "left": 884
+        }
+      }
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-S1oiyH9G.js"
+    ]
+  },
+  {
+    "id": "sample-deliveries-link-0-a-selected",
+    "url": "http://localhost:8080/sample/deliveries",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "新增寄样单\n寄样单号\n寄样日期\n客户\nQA261112 测试客户\n供应商\n工厂\n收件人\n收件公司\n收件地址\n快递公司\n快递单号\n关联报价\n输入关键词搜索\n寄样明细\n样品登记\n输入关键词搜索\n样品编号\n样品分类\n产品编号\n产品名称\n寄样数量\n单位\n明细备注\n费用登记\n费用类型\n快递费\n金额\n币种\n承担方\n公司承担\n费用备注\n寄样备注\n取消\n新增寄样单",
+    "fields": [
+      {
+        "label": "寄样单号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "寄样日期",
+        "type": "date",
+        "role": null,
+        "value": "2026-12-08",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "客户",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "QA261112 测试客户",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "供应商",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "工厂",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "收件人",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "收件公司",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "收件地址",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "快递公司",
+        "type": "text",
+        "role": null,
+        "value": "DHL",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "快递单号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "关联报价",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "输入关键词搜索",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "样品登记",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "输入关键词搜索",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "样品编号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "样品分类",
+        "type": "text",
+        "role": null,
+        "value": "确认样",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "产品编号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "产品名称",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "寄样数量",
+        "type": "number",
+        "role": null,
+        "value": "1",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "单位",
+        "type": "text",
+        "role": null,
+        "value": "pcs",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "明细备注",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "费用类型\n快递费",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "快递费",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "金额",
+        "type": "number",
+        "role": null,
+        "value": "0.00",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "币种",
+        "type": "text",
+        "role": null,
+        "value": "USD",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "承担方\n公司承担",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "公司承担",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "费用备注",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "寄样备注",
+        "type": "textarea",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      }
+    ],
+    "popups": [],
+    "bundle": [
+      "http://localhost:8080/assets/index-S1oiyH9G.js"
+    ]
+  },
+  {
+    "id": "sample-deliveries-link-0-b-options",
+    "url": "http://localhost:8080/sample/deliveries",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "新增寄样单\n寄样单号\n寄样日期\n客户\nQA261112 测试客户\n供应商\n工厂\n收件人\n收件公司\n收件地址\n快递公司\n快递单号\n关联报价\n输入关键词搜索\n寄样明细\n样品登记\n输入关键词搜索\n样品编号\n样品分类\n产品编号\n产品名称\n寄样数量\n单位\n明细备注\n费用登记\n费用类型\n快递费\n金额\n币种\n承担方\n公司承担\n费用备注\n寄样备注\n取消\n新增寄样单",
+    "fields": [
+      {
+        "label": "寄样单号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "寄样日期",
+        "type": "date",
+        "role": null,
+        "value": "2026-12-08",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "客户",
+        "type": "search",
+        "role": "combobox",
+        "value": "演示客户",
+        "selectedText": "QA261112 测试客户",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "供应商",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "工厂",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "收件人",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "收件公司",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "收件地址",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "快递公司",
+        "type": "text",
+        "role": null,
+        "value": "DHL",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "快递单号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "关联报价",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "输入关键词搜索",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "样品登记",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "输入关键词搜索",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "样品编号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "样品分类",
+        "type": "text",
+        "role": null,
+        "value": "确认样",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "产品编号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "产品名称",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "寄样数量",
+        "type": "number",
+        "role": null,
+        "value": "1",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "单位",
+        "type": "text",
+        "role": null,
+        "value": "pcs",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "明细备注",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "费用类型\n快递费",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "快递费",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "金额",
+        "type": "number",
+        "role": null,
+        "value": "0.00",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "币种",
+        "type": "text",
+        "role": null,
+        "value": "USD",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "承担方\n公司承担",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "公司承担",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "费用备注",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "寄样备注",
+        "type": "textarea",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      }
+    ],
+    "popups": [
+      {
+        "text": "9d46eb62-a60a-49c1-92e2-bf4f4240884d\na8898417-0e7b-4573-a6c4-8400733e9fcd\nQA261112 测试客户\n演示客户｜海湾家居贸易\nUI261114-C01 · 荷兰",
+        "rect": {
+          "x": 884,
+          "y": 198,
+          "width": 304,
+          "height": 96,
+          "top": 198,
+          "right": 1188,
+          "bottom": 294,
+          "left": 884
+        }
+      }
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-S1oiyH9G.js"
+    ]
+  },
+  {
+    "id": "sample-deliveries-link-0-b-selected",
+    "url": "http://localhost:8080/sample/deliveries",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "新增寄样单\n寄样单号\n寄样日期\n客户\n演示客户｜海湾家居贸易\n供应商\n工厂\n收件人\n收件公司\n收件地址\n快递公司\n快递单号\n关联报价\n输入关键词搜索\n寄样明细\n样品登记\n输入关键词搜索\n样品编号\n样品分类\n产品编号\n产品名称\n寄样数量\n单位\n明细备注\n费用登记\n费用类型\n快递费\n金额\n币种\n承担方\n公司承担\n费用备注\n寄样备注\n取消\n新增寄样单",
+    "fields": [
+      {
+        "label": "寄样单号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "寄样日期",
+        "type": "date",
+        "role": null,
+        "value": "2026-12-08",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "客户",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "演示客户｜海湾家居贸易",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "供应商",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "工厂",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "收件人",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "收件公司",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "收件地址",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "快递公司",
+        "type": "text",
+        "role": null,
+        "value": "DHL",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "快递单号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "关联报价",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "输入关键词搜索",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "样品登记",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "输入关键词搜索",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "样品编号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "样品分类",
+        "type": "text",
+        "role": null,
+        "value": "确认样",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "产品编号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "产品名称",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "寄样数量",
+        "type": "number",
+        "role": null,
+        "value": "1",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "单位",
+        "type": "text",
+        "role": null,
+        "value": "pcs",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "明细备注",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "费用类型\n快递费",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "快递费",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "金额",
+        "type": "number",
+        "role": null,
+        "value": "0.00",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "币种",
+        "type": "text",
+        "role": null,
+        "value": "USD",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "承担方\n公司承担",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "公司承担",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "费用备注",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "寄样备注",
+        "type": "textarea",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      }
+    ],
+    "popups": [],
+    "bundle": [
+      "http://localhost:8080/assets/index-S1oiyH9G.js"
+    ]
+  },
+  {
+    "id": "sample-deliveries-link-0-clear",
+    "url": "http://localhost:8080/sample/deliveries",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "新增寄样单\n寄样单号\n寄样日期\n客户\n搜索客户编号或名称\n供应商\n工厂\n收件人\n收件公司\n收件地址\n快递公司\n快递单号\n关联报价\n输入关键词搜索\n寄样明细\n样品登记\n输入关键词搜索\n样品编号\n样品分类\n产品编号\n产品名称\n寄样数量\n单位\n明细备注\n费用登记\n费用类型\n快递费\n金额\n币种\n承担方\n公司承担\n费用备注\n寄样备注\n取消\n新增寄样单",
+    "fields": [
+      {
+        "label": "寄样单号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "寄样日期",
+        "type": "date",
+        "role": null,
+        "value": "2026-12-08",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "客户",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "搜索客户编号或名称",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "供应商",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "工厂",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "收件人",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "收件公司",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "收件地址",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "快递公司",
+        "type": "text",
+        "role": null,
+        "value": "DHL",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "快递单号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "关联报价",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "输入关键词搜索",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "样品登记",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "输入关键词搜索",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "样品编号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "样品分类",
+        "type": "text",
+        "role": null,
+        "value": "确认样",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "产品编号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "产品名称",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "寄样数量",
+        "type": "number",
+        "role": null,
+        "value": "1",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "单位",
+        "type": "text",
+        "role": null,
+        "value": "pcs",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "明细备注",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "费用类型\n快递费",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "快递费",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "金额",
+        "type": "number",
+        "role": null,
+        "value": "0.00",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "币种",
+        "type": "text",
+        "role": null,
+        "value": "USD",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "承担方\n公司承担",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "公司承担",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "费用备注",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "寄样备注",
+        "type": "textarea",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      }
+    ],
+    "popups": [],
+    "bundle": [
+      "http://localhost:8080/assets/index-S1oiyH9G.js"
+    ]
+  },
+  {
+    "id": "sample-deliveries-link-1-a-options",
+    "url": "http://localhost:8080/sample/deliveries",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "新增寄样单\n寄样单号\n寄样日期\n客户\n搜索客户编号或名称\n供应商\n工厂\n收件人\n收件公司\n收件地址\n快递公司\n快递单号\n关联报价\n输入关键词搜索\n寄样明细\n样品登记\n样品编号\n样品分类\n产品编号\n产品名称\n寄样数量\n单位\n明细备注\n费用登记\n费用类型\n快递费\n金额\n币种\n承担方\n公司承担\n费用备注\n寄样备注\n取消\n新增寄样单",
+    "fields": [
+      {
+        "label": "寄样单号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "寄样日期",
+        "type": "date",
+        "role": null,
+        "value": "2026-12-08",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "客户",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "搜索客户编号或名称",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "供应商",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "工厂",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "收件人",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "收件公司",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "收件地址",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "快递公司",
+        "type": "text",
+        "role": null,
+        "value": "DHL",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "快递单号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "关联报价",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "输入关键词搜索",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "样品登记",
+        "type": "search",
+        "role": "combobox",
+        "value": "SM-D45XDB",
+        "selectedText": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "样品编号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "样品分类",
+        "type": "text",
+        "role": null,
+        "value": "确认样",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "产品编号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "产品名称",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "寄样数量",
+        "type": "number",
+        "role": null,
+        "value": "1",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "单位",
+        "type": "text",
+        "role": null,
+        "value": "pcs",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "明细备注",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "费用类型\n快递费",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "快递费",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "金额",
+        "type": "number",
+        "role": null,
+        "value": "0.00",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "币种",
+        "type": "text",
+        "role": null,
+        "value": "USD",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "承担方\n公司承担",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "公司承担",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "费用备注",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "寄样备注",
+        "type": "textarea",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      }
+    ],
+    "popups": [
+      {
+        "text": "dbb51664-8f59-4075-af85-782117615fb7\nSM-D45XDB / QA261112 验收测试围巾\n确认样 · QA261112-P01 · pcs · 留样数量 3",
+        "rect": {
+          "x": 252,
+          "y": 538,
+          "width": 304,
+          "height": 62,
+          "top": 538,
+          "right": 556,
+          "bottom": 600,
+          "left": 252
+        }
+      }
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-S1oiyH9G.js"
+    ]
+  },
+  {
+    "id": "sample-deliveries-link-1-a-selected",
+    "url": "http://localhost:8080/sample/deliveries",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "新增寄样单\n寄样单号\n寄样日期\n客户\n搜索客户编号或名称\n供应商\n工厂\n收件人\n收件公司\n收件地址\n快递公司\n快递单号\n关联报价\n输入关键词搜索\n寄样明细\n样品登记\nSM-D45XDB / QA261112 验收测试围巾\n样品编号\n样品分类\n产品编号\n产品名称\n寄样数量\n单位\n留样数量: 3 pcs\n明细备注\n费用登记\n费用类型\n快递费\n金额\n币种\n承担方\n公司承担\n费用备注\n寄样备注\n取消\n新增寄样单",
+    "fields": [
+      {
+        "label": "寄样单号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "寄样日期",
+        "type": "date",
+        "role": null,
+        "value": "2026-12-08",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "客户",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "搜索客户编号或名称",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "供应商",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "工厂",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "收件人",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "收件公司",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "收件地址",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "快递公司",
+        "type": "text",
+        "role": null,
+        "value": "DHL",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "快递单号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "关联报价",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "输入关键词搜索",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "样品登记",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "SM-D45XDB / QA261112 验收测试围巾",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "样品编号",
+        "type": "text",
+        "role": null,
+        "value": "SM-D45XDB",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "样品分类",
+        "type": "text",
+        "role": null,
+        "value": "确认样",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "产品编号",
+        "type": "text",
+        "role": null,
+        "value": "QA261112-P01",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "产品名称",
+        "type": "text",
+        "role": null,
+        "value": "QA261112 验收测试围巾",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "寄样数量",
+        "type": "number",
+        "role": null,
+        "value": "1",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "单位",
+        "type": "text",
+        "role": null,
+        "value": "pcs",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "明细备注",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "费用类型\n快递费",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "快递费",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "金额",
+        "type": "number",
+        "role": null,
+        "value": "0.00",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "币种",
+        "type": "text",
+        "role": null,
+        "value": "USD",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "承担方\n公司承担",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "公司承担",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "费用备注",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "寄样备注",
+        "type": "textarea",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      }
+    ],
+    "popups": [],
+    "bundle": [
+      "http://localhost:8080/assets/index-S1oiyH9G.js"
+    ]
+  },
+  {
+    "id": "sample-deliveries-link-1-b-options",
+    "url": "http://localhost:8080/sample/deliveries",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "新增寄样单\n寄样单号\n寄样日期\n客户\n搜索客户编号或名称\n供应商\n工厂\n收件人\n收件公司\n收件地址\n快递公司\n快递单号\n关联报价\n输入关键词搜索\n寄样明细\n样品登记\nSM-D45XDB / QA261112 验收测试围巾\n样品编号\n样品分类\n产品编号\n产品名称\n寄样数量\n单位\n留样数量: 3 pcs\n明细备注\n费用登记\n费用类型\n快递费\n金额\n币种\n承担方\n公司承担\n费用备注\n寄样备注\n取消\n新增寄样单",
+    "fields": [
+      {
+        "label": "寄样单号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "寄样日期",
+        "type": "date",
+        "role": null,
+        "value": "2026-12-08",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "客户",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "搜索客户编号或名称",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "供应商",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "工厂",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "收件人",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "收件公司",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "收件地址",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "快递公司",
+        "type": "text",
+        "role": null,
+        "value": "DHL",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "快递单号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "关联报价",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "输入关键词搜索",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "样品登记",
+        "type": "search",
+        "role": "combobox",
+        "value": "SM-ZB334N",
+        "selectedText": "SM-D45XDB / QA261112 验收测试围巾",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "样品编号",
+        "type": "text",
+        "role": null,
+        "value": "SM-D45XDB",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "样品分类",
+        "type": "text",
+        "role": null,
+        "value": "确认样",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "产品编号",
+        "type": "text",
+        "role": null,
+        "value": "QA261112-P01",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "产品名称",
+        "type": "text",
+        "role": null,
+        "value": "QA261112 验收测试围巾",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "寄样数量",
+        "type": "number",
+        "role": null,
+        "value": "1",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "单位",
+        "type": "text",
+        "role": null,
+        "value": "pcs",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "明细备注",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "费用类型\n快递费",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "快递费",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "金额",
+        "type": "number",
+        "role": null,
+        "value": "0.00",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "币种",
+        "type": "text",
+        "role": null,
+        "value": "USD",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "承担方\n公司承担",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "公司承担",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "费用备注",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "寄样备注",
+        "type": "textarea",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      }
+    ],
+    "popups": [
+      {
+        "text": "dbb51664-8f59-4075-af85-782117615fb7\n46e58577-8651-45a6-b60d-984d2ab9be83\nSM-D45XDB / QA261112 验收测试围巾\nSM-ZB334N / QA261112 验收测试围巾\n来样 · QA261112-P01 · pcs · 留样数量 2",
+        "rect": {
+          "x": 252,
+          "y": 538,
+          "width": 304,
+          "height": 96,
+          "top": 538,
+          "right": 556,
+          "bottom": 634,
+          "left": 252
+        }
+      }
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-S1oiyH9G.js"
+    ]
+  },
+  {
+    "id": "sample-deliveries-link-1-b-selected",
+    "url": "http://localhost:8080/sample/deliveries",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "新增寄样单\n寄样单号\n寄样日期\n客户\n搜索客户编号或名称\n供应商\n工厂\n收件人\n收件公司\n收件地址\n快递公司\n快递单号\n关联报价\n输入关键词搜索\n寄样明细\n样品登记\nSM-ZB334N / QA261112 验收测试围巾\n样品编号\n样品分类\n产品编号\n产品名称\n寄样数量\n单位\n留样数量: 2 pcs\n明细备注\n费用登记\n费用类型\n快递费\n金额\n币种\n承担方\n公司承担\n费用备注\n寄样备注\n取消\n新增寄样单",
+    "fields": [
+      {
+        "label": "寄样单号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "寄样日期",
+        "type": "date",
+        "role": null,
+        "value": "2026-12-08",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "客户",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "搜索客户编号或名称",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "供应商",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "工厂",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "收件人",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "收件公司",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "收件地址",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "快递公司",
+        "type": "text",
+        "role": null,
+        "value": "DHL",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "快递单号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "关联报价",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "输入关键词搜索",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "样品登记",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "SM-ZB334N / QA261112 验收测试围巾",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "样品编号",
+        "type": "text",
+        "role": null,
+        "value": "SM-ZB334N",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "样品分类",
+        "type": "text",
+        "role": null,
+        "value": "来样",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "产品编号",
+        "type": "text",
+        "role": null,
+        "value": "QA261112-P01",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "产品名称",
+        "type": "text",
+        "role": null,
+        "value": "QA261112 验收测试围巾",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "寄样数量",
+        "type": "number",
+        "role": null,
+        "value": "1",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "单位",
+        "type": "text",
+        "role": null,
+        "value": "pcs",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "明细备注",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "费用类型\n快递费",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "快递费",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "金额",
+        "type": "number",
+        "role": null,
+        "value": "0.00",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "币种",
+        "type": "text",
+        "role": null,
+        "value": "USD",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "承担方\n公司承担",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "公司承担",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "费用备注",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "寄样备注",
+        "type": "textarea",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      }
+    ],
+    "popups": [],
+    "bundle": [
+      "http://localhost:8080/assets/index-S1oiyH9G.js"
+    ]
+  },
+  {
+    "id": "sample-deliveries-link-1-clear",
+    "url": "http://localhost:8080/sample/deliveries",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "新增寄样单\n寄样单号\n寄样日期\n客户\n搜索客户编号或名称\n供应商\n工厂\n收件人\n收件公司\n收件地址\n快递公司\n快递单号\n关联报价\n输入关键词搜索\n寄样明细\n样品登记\n输入关键词搜索\n样品编号\n样品分类\n产品编号\n产品名称\n寄样数量\n单位\n明细备注\n费用登记\n费用类型\n快递费\n金额\n币种\n承担方\n公司承担\n费用备注\n寄样备注\n取消\n新增寄样单",
+    "fields": [
+      {
+        "label": "寄样单号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "寄样日期",
+        "type": "date",
+        "role": null,
+        "value": "2026-12-08",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "客户",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "搜索客户编号或名称",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "供应商",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "工厂",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "收件人",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "收件公司",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "收件地址",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "快递公司",
+        "type": "text",
+        "role": null,
+        "value": "DHL",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "快递单号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "关联报价",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "输入关键词搜索",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "样品登记",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "输入关键词搜索",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "样品编号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "样品分类",
+        "type": "text",
+        "role": null,
+        "value": "确认样",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "产品编号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "产品名称",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "寄样数量",
+        "type": "number",
+        "role": null,
+        "value": "1",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "单位",
+        "type": "text",
+        "role": null,
+        "value": "pcs",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "明细备注",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "费用类型\n快递费",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "快递费",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "金额",
+        "type": "number",
+        "role": null,
+        "value": "0.00",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "币种",
+        "type": "text",
+        "role": null,
+        "value": "USD",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "承担方\n公司承担",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "公司承担",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "费用备注",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "寄样备注",
+        "type": "textarea",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      }
+    ],
+    "popups": [],
+    "bundle": [
+      "http://localhost:8080/assets/index-S1oiyH9G.js"
+    ]
+  },
+  {
+    "id": "sample-deliveries-link-2-a-options",
+    "url": "http://localhost:8080/sample/deliveries",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "新增寄样单\n寄样单号\n寄样日期\n客户\n搜索客户编号或名称\n供应商\n工厂\n收件人\n收件公司\n收件地址\n快递公司\n快递单号\n关联报价\n寄样明细\n样品登记\n输入关键词搜索\n样品编号\n样品分类\n产品编号\n产品名称\n寄样数量\n单位\n明细备注\n费用登记\n费用类型\n快递费\n金额\n币种\n承担方\n公司承担\n费用备注\n寄样备注\n取消\n新增寄样单",
+    "fields": [
+      {
+        "label": "寄样单号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "寄样日期",
+        "type": "date",
+        "role": null,
+        "value": "2026-12-08",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "客户",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "搜索客户编号或名称",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "供应商",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "工厂",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "收件人",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "收件公司",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "收件地址",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "快递公司",
+        "type": "text",
+        "role": null,
+        "value": "DHL",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "快递单号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "关联报价",
+        "type": "search",
+        "role": "combobox",
+        "value": "QT-A33KVZ",
+        "selectedText": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "样品登记",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "输入关键词搜索",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "样品编号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "样品分类",
+        "type": "text",
+        "role": null,
+        "value": "确认样",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "产品编号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "产品名称",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "寄样数量",
+        "type": "number",
+        "role": null,
+        "value": "1",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "单位",
+        "type": "text",
+        "role": null,
+        "value": "pcs",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "明细备注",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "费用类型\n快递费",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "快递费",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "金额",
+        "type": "number",
+        "role": null,
+        "value": "0.00",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "币种",
+        "type": "text",
+        "role": null,
+        "value": "USD",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "承担方\n公司承担",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "公司承担",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "费用备注",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "寄样备注",
+        "type": "textarea",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      }
+    ],
+    "popups": [
+      {
+        "text": "ccdbe6c2-efee-40ca-be09-fc4ee1092365\nQT-A33KVZ / QA261112 测试客户",
+        "rect": {
+          "x": 568,
+          "y": 408,
+          "width": 304,
+          "height": 44,
+          "top": 408,
+          "right": 872,
+          "bottom": 452,
+          "left": 568
+        }
+      }
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-S1oiyH9G.js"
+    ]
+  },
+  {
+    "id": "sample-deliveries-link-2-a-selected",
+    "url": "http://localhost:8080/sample/deliveries",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "新增寄样单\n寄样单号\n寄样日期\n客户\n搜索客户编号或名称\n供应商\n工厂\n收件人\n收件公司\n收件地址\n快递公司\n快递单号\n关联报价\nQT-A33KVZ / QA261112 测试客户\n寄样明细\n样品登记\n输入关键词搜索\n样品编号\n样品分类\n产品编号\n产品名称\n寄样数量\n单位\n明细备注\n费用登记\n费用类型\n快递费\n金额\n币种\n承担方\n公司承担\n费用备注\n寄样备注\n取消\n新增寄样单",
+    "fields": [
+      {
+        "label": "寄样单号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "寄样日期",
+        "type": "date",
+        "role": null,
+        "value": "2026-12-08",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "客户",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "搜索客户编号或名称",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "供应商",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "工厂",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "收件人",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "收件公司",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "收件地址",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "快递公司",
+        "type": "text",
+        "role": null,
+        "value": "DHL",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "快递单号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "关联报价",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "QT-A33KVZ / QA261112 测试客户",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "样品登记",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "输入关键词搜索",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "样品编号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "样品分类",
+        "type": "text",
+        "role": null,
+        "value": "确认样",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "产品编号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "产品名称",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "寄样数量",
+        "type": "number",
+        "role": null,
+        "value": "1",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "单位",
+        "type": "text",
+        "role": null,
+        "value": "pcs",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "明细备注",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "费用类型\n快递费",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "快递费",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "金额",
+        "type": "number",
+        "role": null,
+        "value": "0.00",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "币种",
+        "type": "text",
+        "role": null,
+        "value": "USD",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "承担方\n公司承担",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "公司承担",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "费用备注",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "寄样备注",
+        "type": "textarea",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      }
+    ],
+    "popups": [],
+    "bundle": [
+      "http://localhost:8080/assets/index-S1oiyH9G.js"
+    ]
+  },
+  {
+    "id": "sample-deliveries-link-2-clear",
+    "url": "http://localhost:8080/sample/deliveries",
+    "viewport": [
+      1440,
+      900
+    ],
+    "text": "新增寄样单\n寄样单号\n寄样日期\n客户\n搜索客户编号或名称\n供应商\n工厂\n收件人\n收件公司\n收件地址\n快递公司\n快递单号\n关联报价\n输入关键词搜索\n寄样明细\n样品登记\n输入关键词搜索\n样品编号\n样品分类\n产品编号\n产品名称\n寄样数量\n单位\n明细备注\n费用登记\n费用类型\n快递费\n金额\n币种\n承担方\n公司承担\n费用备注\n寄样备注\n取消\n新增寄样单",
+    "fields": [
+      {
+        "label": "寄样单号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "寄样日期",
+        "type": "date",
+        "role": null,
+        "value": "2026-12-08",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "客户",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "搜索客户编号或名称",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "供应商",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "工厂",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "收件人",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "收件公司",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "收件地址",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "快递公司",
+        "type": "text",
+        "role": null,
+        "value": "DHL",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "快递单号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "关联报价",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "输入关键词搜索",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "样品登记",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "输入关键词搜索",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "样品编号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "样品分类",
+        "type": "text",
+        "role": null,
+        "value": "确认样",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "产品编号",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "产品名称",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "寄样数量",
+        "type": "number",
+        "role": null,
+        "value": "1",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "单位",
+        "type": "text",
+        "role": null,
+        "value": "pcs",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "明细备注",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "费用类型\n快递费",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "快递费",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "金额",
+        "type": "number",
+        "role": null,
+        "value": "0.00",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "币种",
+        "type": "text",
+        "role": null,
+        "value": "USD",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "承担方\n公司承担",
+        "type": "search",
+        "role": "combobox",
+        "value": "",
+        "selectedText": "公司承担",
+        "readonly": true,
+        "disabled": false
+      },
+      {
+        "label": "费用备注",
+        "type": "text",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      },
+      {
+        "label": "寄样备注",
+        "type": "textarea",
+        "role": null,
+        "value": "",
+        "readonly": false,
+        "disabled": false
+      }
+    ],
+    "popups": [],
+    "bundle": [
+      "http://localhost:8080/assets/index-S1oiyH9G.js"
+    ]
+  }
+]

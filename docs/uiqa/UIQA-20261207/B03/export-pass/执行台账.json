@@ -1,0 +1,1379 @@
+[
+  {
+    "id": "export-receipt-usage-default-1440",
+    "route": "/finance/reports",
+    "tab": "水单使用明细",
+    "checks": "A02/E06/F02/F03",
+    "state": "默认范围",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "切换报表，按所列条件实际查询，点击导出CSV并保存下载文件",
+    "expected": "文件表头、记录范围、币种与金额符合查询结果；已知枚举可读",
+    "actual": "页面2条展示行，CSV 2条数据行；按汇总维度分别核对，无匹配均为仅表头。",
+    "result": "通过",
+    "evidence": "exports-reverify.json",
+    "file": "exports-after/export-receipt-usage-default.csv",
+    "screenshot": "screenshots/export-receipt-usage-default-localized.png",
+    "bundle": [
+      "http://localhost:8080/assets/index-DSyZjhXI.js"
+    ],
+    "note": "仅本子场景；默认催收0行不证明正向路径，正向见包含已登记。"
+  },
+  {
+    "id": "export-receipt-usage-empty-1440",
+    "route": "/finance/reports",
+    "tab": "水单使用明细",
+    "checks": "A02/E06/F02/F03",
+    "state": "无匹配",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "切换报表，按所列条件实际查询，点击导出CSV并保存下载文件",
+    "expected": "文件表头、记录范围、币种与金额符合查询结果；已知枚举可读",
+    "actual": "页面0条展示行，CSV 0条数据行；按汇总维度分别核对，无匹配均为仅表头。",
+    "result": "通过",
+    "evidence": "exports-reverify.json",
+    "file": "exports-after/export-receipt-usage-empty.csv",
+    "screenshot": "screenshots/export-receipt-usage-empty-localized.png",
+    "bundle": [
+      "http://localhost:8080/assets/index-DSyZjhXI.js"
+    ],
+    "note": "仅本子场景；默认催收0行不证明正向路径，正向见包含已登记。"
+  },
+  {
+    "id": "export-bank-receipt-summary-default-1440",
+    "route": "/finance/reports",
+    "tab": "银行水单汇总",
+    "checks": "A02/E06/F02/F03",
+    "state": "默认范围",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "切换报表，按所列条件实际查询，点击导出CSV并保存下载文件",
+    "expected": "文件表头、记录范围、币种与金额符合查询结果；已知枚举可读",
+    "actual": "页面1条展示行，CSV 2条数据行；按汇总维度分别核对，无匹配均为仅表头。",
+    "result": "通过",
+    "evidence": "exports-reverify.json",
+    "file": "exports-after/export-bank-receipt-summary-default.csv",
+    "screenshot": "screenshots/export-bank-receipt-summary-default-localized.png",
+    "bundle": [
+      "http://localhost:8080/assets/index-DSyZjhXI.js"
+    ],
+    "note": "仅本子场景；默认催收0行不证明正向路径，正向见包含已登记。"
+  },
+  {
+    "id": "export-bank-receipt-summary-empty-1440",
+    "route": "/finance/reports",
+    "tab": "银行水单汇总",
+    "checks": "A02/E06/F02/F03",
+    "state": "无匹配",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "切换报表，按所列条件实际查询，点击导出CSV并保存下载文件",
+    "expected": "文件表头、记录范围、币种与金额符合查询结果；已知枚举可读",
+    "actual": "页面0条展示行，CSV 0条数据行；按汇总维度分别核对，无匹配均为仅表头。",
+    "result": "通过",
+    "evidence": "exports-reverify.json",
+    "file": "exports-after/export-bank-receipt-summary-empty.csv",
+    "screenshot": "screenshots/export-bank-receipt-summary-empty-localized.png",
+    "bundle": [
+      "http://localhost:8080/assets/index-DSyZjhXI.js"
+    ],
+    "note": "仅本子场景；默认催收0行不证明正向路径，正向见包含已登记。"
+  },
+  {
+    "id": "export-goods-payment-default-1440",
+    "route": "/finance/reports",
+    "tab": "货款支付情况",
+    "checks": "A02/E06/F02/F03",
+    "state": "默认范围",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "切换报表，按所列条件实际查询，点击导出CSV并保存下载文件",
+    "expected": "文件表头、记录范围、币种与金额符合查询结果；已知枚举可读",
+    "actual": "页面3条展示行，CSV 3条数据行；按汇总维度分别核对，无匹配均为仅表头。",
+    "result": "通过",
+    "evidence": "exports-reverify.json",
+    "file": "exports-after/export-goods-payment-default.csv",
+    "screenshot": "screenshots/export-goods-payment-default-localized.png",
+    "bundle": [
+      "http://localhost:8080/assets/index-DSyZjhXI.js"
+    ],
+    "note": "仅本子场景；默认催收0行不证明正向路径，正向见包含已登记。"
+  },
+  {
+    "id": "export-goods-payment-empty-1440",
+    "route": "/finance/reports",
+    "tab": "货款支付情况",
+    "checks": "A02/E06/F02/F03",
+    "state": "无匹配",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "切换报表，按所列条件实际查询，点击导出CSV并保存下载文件",
+    "expected": "文件表头、记录范围、币种与金额符合查询结果；已知枚举可读",
+    "actual": "页面0条展示行，CSV 0条数据行；按汇总维度分别核对，无匹配均为仅表头。",
+    "result": "通过",
+    "evidence": "exports-reverify.json",
+    "file": "exports-after/export-goods-payment-empty.csv",
+    "screenshot": "screenshots/export-goods-payment-empty-localized.png",
+    "bundle": [
+      "http://localhost:8080/assets/index-DSyZjhXI.js"
+    ],
+    "note": "仅本子场景；默认催收0行不证明正向路径，正向见包含已登记。"
+  },
+  {
+    "id": "export-fee-payment-default-1440",
+    "route": "/finance/reports",
+    "tab": "费用支付情况",
+    "checks": "A02/E06/F02/F03",
+    "state": "默认范围",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "切换报表，按所列条件实际查询，点击导出CSV并保存下载文件",
+    "expected": "文件表头、记录范围、币种与金额符合查询结果；已知枚举可读",
+    "actual": "页面1条展示行，CSV 1条数据行；按汇总维度分别核对，无匹配均为仅表头。",
+    "result": "通过",
+    "evidence": "exports-reverify.json",
+    "file": "exports-after/export-fee-payment-default.csv",
+    "screenshot": "screenshots/export-fee-payment-default-localized.png",
+    "bundle": [
+      "http://localhost:8080/assets/index-DSyZjhXI.js"
+    ],
+    "note": "仅本子场景；默认催收0行不证明正向路径，正向见包含已登记。"
+  },
+  {
+    "id": "export-fee-payment-empty-1440",
+    "route": "/finance/reports",
+    "tab": "费用支付情况",
+    "checks": "A02/E06/F02/F03",
+    "state": "无匹配",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "切换报表，按所列条件实际查询，点击导出CSV并保存下载文件",
+    "expected": "文件表头、记录范围、币种与金额符合查询结果；已知枚举可读",
+    "actual": "页面0条展示行，CSV 0条数据行；按汇总维度分别核对，无匹配均为仅表头。",
+    "result": "通过",
+    "evidence": "exports-reverify.json",
+    "file": "exports-after/export-fee-payment-empty.csv",
+    "screenshot": "screenshots/export-fee-payment-empty-localized.png",
+    "bundle": [
+      "http://localhost:8080/assets/index-DSyZjhXI.js"
+    ],
+    "note": "仅本子场景；默认催收0行不证明正向路径，正向见包含已登记。"
+  },
+  {
+    "id": "export-customs-receipt-collection-default-1440",
+    "route": "/finance/reports",
+    "tab": "报关回单催收",
+    "checks": "A02/E06/F02/F03",
+    "state": "默认范围",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "切换报表，按所列条件实际查询，点击导出CSV并保存下载文件",
+    "expected": "文件表头、记录范围、币种与金额符合查询结果；已知枚举可读",
+    "actual": "页面0条展示行，CSV 0条数据行；按汇总维度分别核对，无匹配均为仅表头。",
+    "result": "通过",
+    "evidence": "exports-reverify.json",
+    "file": "exports-after/export-customs-receipt-collection-default.csv",
+    "screenshot": "screenshots/export-customs-receipt-collection-default-localized.png",
+    "bundle": [
+      "http://localhost:8080/assets/index-DSyZjhXI.js"
+    ],
+    "note": "仅本子场景；默认催收0行不证明正向路径，正向见包含已登记。"
+  },
+  {
+    "id": "export-customs-receipt-collection-empty-1440",
+    "route": "/finance/reports",
+    "tab": "报关回单催收",
+    "checks": "A02/E06/F02/F03",
+    "state": "无匹配",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "切换报表，按所列条件实际查询，点击导出CSV并保存下载文件",
+    "expected": "文件表头、记录范围、币种与金额符合查询结果；已知枚举可读",
+    "actual": "页面0条展示行，CSV 0条数据行；按汇总维度分别核对，无匹配均为仅表头。",
+    "result": "通过",
+    "evidence": "exports-reverify.json",
+    "file": "exports-after/export-customs-receipt-collection-empty.csv",
+    "screenshot": "screenshots/export-customs-receipt-collection-empty-localized.png",
+    "bundle": [
+      "http://localhost:8080/assets/index-DSyZjhXI.js"
+    ],
+    "note": "仅本子场景；默认催收0行不证明正向路径，正向见包含已登记。"
+  },
+  {
+    "id": "export-tax-refund-statistics-default-1440",
+    "route": "/finance/reports",
+    "tab": "申报退税统计",
+    "checks": "A02/E06/F02/F03",
+    "state": "默认范围",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "切换报表，按所列条件实际查询，点击导出CSV并保存下载文件",
+    "expected": "文件表头、记录范围、币种与金额符合查询结果；已知枚举可读",
+    "actual": "页面1条展示行，CSV 2条数据行；按汇总维度分别核对，无匹配均为仅表头。",
+    "result": "通过",
+    "evidence": "exports-reverify.json",
+    "file": "exports-after/export-tax-refund-statistics-default.csv",
+    "screenshot": "screenshots/export-tax-refund-statistics-default-localized.png",
+    "bundle": [
+      "http://localhost:8080/assets/index-DSyZjhXI.js"
+    ],
+    "note": "仅本子场景；默认催收0行不证明正向路径，正向见包含已登记。"
+  },
+  {
+    "id": "export-tax-refund-statistics-empty-1440",
+    "route": "/finance/reports",
+    "tab": "申报退税统计",
+    "checks": "A02/E06/F02/F03",
+    "state": "无匹配",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "切换报表，按所列条件实际查询，点击导出CSV并保存下载文件",
+    "expected": "文件表头、记录范围、币种与金额符合查询结果；已知枚举可读",
+    "actual": "页面0条展示行，CSV 0条数据行；按汇总维度分别核对，无匹配均为仅表头。",
+    "result": "通过",
+    "evidence": "exports-reverify.json",
+    "file": "exports-after/export-tax-refund-statistics-empty.csv",
+    "screenshot": "screenshots/export-tax-refund-statistics-empty-localized.png",
+    "bundle": [
+      "http://localhost:8080/assets/index-DSyZjhXI.js"
+    ],
+    "note": "仅本子场景；默认催收0行不证明正向路径，正向见包含已登记。"
+  },
+  {
+    "id": "export-receipt-usage-default-1280",
+    "route": "/finance/reports",
+    "tab": "水单使用明细",
+    "checks": "A02/E06/F02/F03",
+    "state": "默认范围",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "切换报表，按所列条件实际查询，点击导出CSV并保存下载文件",
+    "expected": "文件表头、记录范围、币种与金额符合查询结果；已知枚举可读",
+    "actual": "页面2条展示行，CSV 2条数据行；按汇总维度分别核对，无匹配均为仅表头。",
+    "result": "通过",
+    "evidence": "exports-reverify-1280.json",
+    "file": "exports-after-1280/export-receipt-usage-default.csv",
+    "screenshot": "screenshots/export-receipt-usage-default-localized-1280.png",
+    "bundle": [
+      "http://localhost:8080/assets/index-DSyZjhXI.js"
+    ],
+    "note": "仅本子场景；默认催收0行不证明正向路径，正向见包含已登记。"
+  },
+  {
+    "id": "export-receipt-usage-empty-1280",
+    "route": "/finance/reports",
+    "tab": "水单使用明细",
+    "checks": "A02/E06/F02/F03",
+    "state": "无匹配",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "切换报表，按所列条件实际查询，点击导出CSV并保存下载文件",
+    "expected": "文件表头、记录范围、币种与金额符合查询结果；已知枚举可读",
+    "actual": "页面0条展示行，CSV 0条数据行；按汇总维度分别核对，无匹配均为仅表头。",
+    "result": "通过",
+    "evidence": "exports-reverify-1280.json",
+    "file": "exports-after-1280/export-receipt-usage-empty.csv",
+    "screenshot": "screenshots/export-receipt-usage-empty-localized-1280.png",
+    "bundle": [
+      "http://localhost:8080/assets/index-DSyZjhXI.js"
+    ],
+    "note": "仅本子场景；默认催收0行不证明正向路径，正向见包含已登记。"
+  },
+  {
+    "id": "export-bank-receipt-summary-default-1280",
+    "route": "/finance/reports",
+    "tab": "银行水单汇总",
+    "checks": "A02/E06/F02/F03",
+    "state": "默认范围",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "切换报表，按所列条件实际查询，点击导出CSV并保存下载文件",
+    "expected": "文件表头、记录范围、币种与金额符合查询结果；已知枚举可读",
+    "actual": "页面1条展示行，CSV 2条数据行；按汇总维度分别核对，无匹配均为仅表头。",
+    "result": "通过",
+    "evidence": "exports-reverify-1280.json",
+    "file": "exports-after-1280/export-bank-receipt-summary-default.csv",
+    "screenshot": "screenshots/export-bank-receipt-summary-default-localized-1280.png",
+    "bundle": [
+      "http://localhost:8080/assets/index-DSyZjhXI.js"
+    ],
+    "note": "仅本子场景；默认催收0行不证明正向路径，正向见包含已登记。"
+  },
+  {
+    "id": "export-bank-receipt-summary-empty-1280",
+    "route": "/finance/reports",
+    "tab": "银行水单汇总",
+    "checks": "A02/E06/F02/F03",
+    "state": "无匹配",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "切换报表，按所列条件实际查询，点击导出CSV并保存下载文件",
+    "expected": "文件表头、记录范围、币种与金额符合查询结果；已知枚举可读",
+    "actual": "页面0条展示行，CSV 0条数据行；按汇总维度分别核对，无匹配均为仅表头。",
+    "result": "通过",
+    "evidence": "exports-reverify-1280.json",
+    "file": "exports-after-1280/export-bank-receipt-summary-empty.csv",
+    "screenshot": "screenshots/export-bank-receipt-summary-empty-localized-1280.png",
+    "bundle": [
+      "http://localhost:8080/assets/index-DSyZjhXI.js"
+    ],
+    "note": "仅本子场景；默认催收0行不证明正向路径，正向见包含已登记。"
+  },
+  {
+    "id": "export-goods-payment-default-1280",
+    "route": "/finance/reports",
+    "tab": "货款支付情况",
+    "checks": "A02/E06/F02/F03",
+    "state": "默认范围",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "切换报表，按所列条件实际查询，点击导出CSV并保存下载文件",
+    "expected": "文件表头、记录范围、币种与金额符合查询结果；已知枚举可读",
+    "actual": "页面3条展示行，CSV 3条数据行；按汇总维度分别核对，无匹配均为仅表头。",
+    "result": "通过",
+    "evidence": "exports-reverify-1280.json",
+    "file": "exports-after-1280/export-goods-payment-default.csv",
+    "screenshot": "screenshots/export-goods-payment-default-localized-1280.png",
+    "bundle": [
+      "http://localhost:8080/assets/index-DSyZjhXI.js"
+    ],
+    "note": "仅本子场景；默认催收0行不证明正向路径，正向见包含已登记。"
+  },
+  {
+    "id": "export-goods-payment-empty-1280",
+    "route": "/finance/reports",
+    "tab": "货款支付情况",
+    "checks": "A02/E06/F02/F03",
+    "state": "无匹配",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "切换报表，按所列条件实际查询，点击导出CSV并保存下载文件",
+    "expected": "文件表头、记录范围、币种与金额符合查询结果；已知枚举可读",
+    "actual": "页面0条展示行，CSV 0条数据行；按汇总维度分别核对，无匹配均为仅表头。",
+    "result": "通过",
+    "evidence": "exports-reverify-1280.json",
+    "file": "exports-after-1280/export-goods-payment-empty.csv",
+    "screenshot": "screenshots/export-goods-payment-empty-localized-1280.png",
+    "bundle": [
+      "http://localhost:8080/assets/index-DSyZjhXI.js"
+    ],
+    "note": "仅本子场景；默认催收0行不证明正向路径，正向见包含已登记。"
+  },
+  {
+    "id": "export-fee-payment-default-1280",
+    "route": "/finance/reports",
+    "tab": "费用支付情况",
+    "checks": "A02/E06/F02/F03",
+    "state": "默认范围",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "切换报表，按所列条件实际查询，点击导出CSV并保存下载文件",
+    "expected": "文件表头、记录范围、币种与金额符合查询结果；已知枚举可读",
+    "actual": "页面1条展示行，CSV 1条数据行；按汇总维度分别核对，无匹配均为仅表头。",
+    "result": "通过",
+    "evidence": "exports-reverify-1280.json",
+    "file": "exports-after-1280/export-fee-payment-default.csv",
+    "screenshot": "screenshots/export-fee-payment-default-localized-1280.png",
+    "bundle": [
+      "http://localhost:8080/assets/index-DSyZjhXI.js"
+    ],
+    "note": "仅本子场景；默认催收0行不证明正向路径，正向见包含已登记。"
+  },
+  {
+    "id": "export-fee-payment-empty-1280",
+    "route": "/finance/reports",
+    "tab": "费用支付情况",
+    "checks": "A02/E06/F02/F03",
+    "state": "无匹配",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "切换报表，按所列条件实际查询，点击导出CSV并保存下载文件",
+    "expected": "文件表头、记录范围、币种与金额符合查询结果；已知枚举可读",
+    "actual": "页面0条展示行，CSV 0条数据行；按汇总维度分别核对，无匹配均为仅表头。",
+    "result": "通过",
+    "evidence": "exports-reverify-1280.json",
+    "file": "exports-after-1280/export-fee-payment-empty.csv",
+    "screenshot": "screenshots/export-fee-payment-empty-localized-1280.png",
+    "bundle": [
+      "http://localhost:8080/assets/index-DSyZjhXI.js"
+    ],
+    "note": "仅本子场景；默认催收0行不证明正向路径，正向见包含已登记。"
+  },
+  {
+    "id": "export-customs-receipt-collection-default-1280",
+    "route": "/finance/reports",
+    "tab": "报关回单催收",
+    "checks": "A02/E06/F02/F03",
+    "state": "默认范围",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "切换报表，按所列条件实际查询，点击导出CSV并保存下载文件",
+    "expected": "文件表头、记录范围、币种与金额符合查询结果；已知枚举可读",
+    "actual": "页面0条展示行，CSV 0条数据行；按汇总维度分别核对，无匹配均为仅表头。",
+    "result": "通过",
+    "evidence": "exports-reverify-1280.json",
+    "file": "exports-after-1280/export-customs-receipt-collection-default.csv",
+    "screenshot": "screenshots/export-customs-receipt-collection-default-localized-1280.png",
+    "bundle": [
+      "http://localhost:8080/assets/index-DSyZjhXI.js"
+    ],
+    "note": "仅本子场景；默认催收0行不证明正向路径，正向见包含已登记。"
+  },
+  {
+    "id": "export-customs-receipt-collection-empty-1280",
+    "route": "/finance/reports",
+    "tab": "报关回单催收",
+    "checks": "A02/E06/F02/F03",
+    "state": "无匹配",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "切换报表，按所列条件实际查询，点击导出CSV并保存下载文件",
+    "expected": "文件表头、记录范围、币种与金额符合查询结果；已知枚举可读",
+    "actual": "页面0条展示行，CSV 0条数据行；按汇总维度分别核对，无匹配均为仅表头。",
+    "result": "通过",
+    "evidence": "exports-reverify-1280.json",
+    "file": "exports-after-1280/export-customs-receipt-collection-empty.csv",
+    "screenshot": "screenshots/export-customs-receipt-collection-empty-localized-1280.png",
+    "bundle": [
+      "http://localhost:8080/assets/index-DSyZjhXI.js"
+    ],
+    "note": "仅本子场景；默认催收0行不证明正向路径，正向见包含已登记。"
+  },
+  {
+    "id": "export-tax-refund-statistics-default-1280",
+    "route": "/finance/reports",
+    "tab": "申报退税统计",
+    "checks": "A02/E06/F02/F03",
+    "state": "默认范围",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "切换报表，按所列条件实际查询，点击导出CSV并保存下载文件",
+    "expected": "文件表头、记录范围、币种与金额符合查询结果；已知枚举可读",
+    "actual": "页面1条展示行，CSV 2条数据行；按汇总维度分别核对，无匹配均为仅表头。",
+    "result": "通过",
+    "evidence": "exports-reverify-1280.json",
+    "file": "exports-after-1280/export-tax-refund-statistics-default.csv",
+    "screenshot": "screenshots/export-tax-refund-statistics-default-localized-1280.png",
+    "bundle": [
+      "http://localhost:8080/assets/index-DSyZjhXI.js"
+    ],
+    "note": "仅本子场景；默认催收0行不证明正向路径，正向见包含已登记。"
+  },
+  {
+    "id": "export-tax-refund-statistics-empty-1280",
+    "route": "/finance/reports",
+    "tab": "申报退税统计",
+    "checks": "A02/E06/F02/F03",
+    "state": "无匹配",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "切换报表，按所列条件实际查询，点击导出CSV并保存下载文件",
+    "expected": "文件表头、记录范围、币种与金额符合查询结果；已知枚举可读",
+    "actual": "页面0条展示行，CSV 0条数据行；按汇总维度分别核对，无匹配均为仅表头。",
+    "result": "通过",
+    "evidence": "exports-reverify-1280.json",
+    "file": "exports-after-1280/export-tax-refund-statistics-empty.csv",
+    "screenshot": "screenshots/export-tax-refund-statistics-empty-localized-1280.png",
+    "bundle": [
+      "http://localhost:8080/assets/index-DSyZjhXI.js"
+    ],
+    "note": "仅本子场景；默认催收0行不证明正向路径，正向见包含已登记。"
+  },
+  {
+    "id": "export-receipt-usage-default-390",
+    "route": "/finance/reports",
+    "tab": "水单使用明细",
+    "checks": "A02/E06/F02/F03",
+    "state": "默认范围",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "切换报表，按所列条件实际查询，点击导出CSV并保存下载文件",
+    "expected": "文件表头、记录范围、币种与金额符合查询结果；已知枚举可读",
+    "actual": "页面2条展示行，CSV 2条数据行；按汇总维度分别核对，无匹配均为仅表头。",
+    "result": "通过",
+    "evidence": "exports-reverify-390.json",
+    "file": "exports-after-390/export-receipt-usage-default.csv",
+    "screenshot": "screenshots/export-receipt-usage-default-localized-390.png",
+    "bundle": [
+      "http://localhost:8080/assets/index-DSyZjhXI.js"
+    ],
+    "note": "仅本子场景；默认催收0行不证明正向路径，正向见包含已登记。"
+  },
+  {
+    "id": "export-receipt-usage-empty-390",
+    "route": "/finance/reports",
+    "tab": "水单使用明细",
+    "checks": "A02/E06/F02/F03",
+    "state": "无匹配",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "切换报表，按所列条件实际查询，点击导出CSV并保存下载文件",
+    "expected": "文件表头、记录范围、币种与金额符合查询结果；已知枚举可读",
+    "actual": "页面0条展示行，CSV 0条数据行；按汇总维度分别核对，无匹配均为仅表头。",
+    "result": "通过",
+    "evidence": "exports-reverify-390.json",
+    "file": "exports-after-390/export-receipt-usage-empty.csv",
+    "screenshot": "screenshots/export-receipt-usage-empty-localized-390.png",
+    "bundle": [
+      "http://localhost:8080/assets/index-DSyZjhXI.js"
+    ],
+    "note": "仅本子场景；默认催收0行不证明正向路径，正向见包含已登记。"
+  },
+  {
+    "id": "export-bank-receipt-summary-default-390",
+    "route": "/finance/reports",
+    "tab": "银行水单汇总",
+    "checks": "A02/E06/F02/F03",
+    "state": "默认范围",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "切换报表，按所列条件实际查询，点击导出CSV并保存下载文件",
+    "expected": "文件表头、记录范围、币种与金额符合查询结果；已知枚举可读",
+    "actual": "页面1条展示行，CSV 2条数据行；按汇总维度分别核对，无匹配均为仅表头。",
+    "result": "通过",
+    "evidence": "exports-reverify-390.json",
+    "file": "exports-after-390/export-bank-receipt-summary-default.csv",
+    "screenshot": "screenshots/export-bank-receipt-summary-default-localized-390.png",
+    "bundle": [
+      "http://localhost:8080/assets/index-DSyZjhXI.js"
+    ],
+    "note": "仅本子场景；默认催收0行不证明正向路径，正向见包含已登记。"
+  },
+  {
+    "id": "export-bank-receipt-summary-empty-390",
+    "route": "/finance/reports",
+    "tab": "银行水单汇总",
+    "checks": "A02/E06/F02/F03",
+    "state": "无匹配",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "切换报表，按所列条件实际查询，点击导出CSV并保存下载文件",
+    "expected": "文件表头、记录范围、币种与金额符合查询结果；已知枚举可读",
+    "actual": "页面0条展示行，CSV 0条数据行；按汇总维度分别核对，无匹配均为仅表头。",
+    "result": "通过",
+    "evidence": "exports-reverify-390.json",
+    "file": "exports-after-390/export-bank-receipt-summary-empty.csv",
+    "screenshot": "screenshots/export-bank-receipt-summary-empty-localized-390.png",
+    "bundle": [
+      "http://localhost:8080/assets/index-DSyZjhXI.js"
+    ],
+    "note": "仅本子场景；默认催收0行不证明正向路径，正向见包含已登记。"
+  },
+  {
+    "id": "export-goods-payment-default-390",
+    "route": "/finance/reports",
+    "tab": "货款支付情况",
+    "checks": "A02/E06/F02/F03",
+    "state": "默认范围",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "切换报表，按所列条件实际查询，点击导出CSV并保存下载文件",
+    "expected": "文件表头、记录范围、币种与金额符合查询结果；已知枚举可读",
+    "actual": "页面3条展示行，CSV 3条数据行；按汇总维度分别核对，无匹配均为仅表头。",
+    "result": "通过",
+    "evidence": "exports-reverify-390.json",
+    "file": "exports-after-390/export-goods-payment-default.csv",
+    "screenshot": "screenshots/export-goods-payment-default-localized-390.png",
+    "bundle": [
+      "http://localhost:8080/assets/index-DSyZjhXI.js"
+    ],
+    "note": "仅本子场景；默认催收0行不证明正向路径，正向见包含已登记。"
+  },
+  {
+    "id": "export-goods-payment-empty-390",
+    "route": "/finance/reports",
+    "tab": "货款支付情况",
+    "checks": "A02/E06/F02/F03",
+    "state": "无匹配",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "切换报表，按所列条件实际查询，点击导出CSV并保存下载文件",
+    "expected": "文件表头、记录范围、币种与金额符合查询结果；已知枚举可读",
+    "actual": "页面0条展示行，CSV 0条数据行；按汇总维度分别核对，无匹配均为仅表头。",
+    "result": "通过",
+    "evidence": "exports-reverify-390.json",
+    "file": "exports-after-390/export-goods-payment-empty.csv",
+    "screenshot": "screenshots/export-goods-payment-empty-localized-390.png",
+    "bundle": [
+      "http://localhost:8080/assets/index-DSyZjhXI.js"
+    ],
+    "note": "仅本子场景；默认催收0行不证明正向路径，正向见包含已登记。"
+  },
+  {
+    "id": "export-fee-payment-default-390",
+    "route": "/finance/reports",
+    "tab": "费用支付情况",
+    "checks": "A02/E06/F02/F03",
+    "state": "默认范围",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "切换报表，按所列条件实际查询，点击导出CSV并保存下载文件",
+    "expected": "文件表头、记录范围、币种与金额符合查询结果；已知枚举可读",
+    "actual": "页面1条展示行，CSV 1条数据行；按汇总维度分别核对，无匹配均为仅表头。",
+    "result": "通过",
+    "evidence": "exports-reverify-390.json",
+    "file": "exports-after-390/export-fee-payment-default.csv",
+    "screenshot": "screenshots/export-fee-payment-default-localized-390.png",
+    "bundle": [
+      "http://localhost:8080/assets/index-DSyZjhXI.js"
+    ],
+    "note": "仅本子场景；默认催收0行不证明正向路径，正向见包含已登记。"
+  },
+  {
+    "id": "export-fee-payment-empty-390",
+    "route": "/finance/reports",
+    "tab": "费用支付情况",
+    "checks": "A02/E06/F02/F03",
+    "state": "无匹配",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "切换报表，按所列条件实际查询，点击导出CSV并保存下载文件",
+    "expected": "文件表头、记录范围、币种与金额符合查询结果；已知枚举可读",
+    "actual": "页面0条展示行，CSV 0条数据行；按汇总维度分别核对，无匹配均为仅表头。",
+    "result": "通过",
+    "evidence": "exports-reverify-390.json",
+    "file": "exports-after-390/export-fee-payment-empty.csv",
+    "screenshot": "screenshots/export-fee-payment-empty-localized-390.png",
+    "bundle": [
+      "http://localhost:8080/assets/index-DSyZjhXI.js"
+    ],
+    "note": "仅本子场景；默认催收0行不证明正向路径，正向见包含已登记。"
+  },
+  {
+    "id": "export-customs-receipt-collection-default-390",
+    "route": "/finance/reports",
+    "tab": "报关回单催收",
+    "checks": "A02/E06/F02/F03",
+    "state": "默认范围",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "切换报表，按所列条件实际查询，点击导出CSV并保存下载文件",
+    "expected": "文件表头、记录范围、币种与金额符合查询结果；已知枚举可读",
+    "actual": "页面0条展示行，CSV 0条数据行；按汇总维度分别核对，无匹配均为仅表头。",
+    "result": "通过",
+    "evidence": "exports-reverify-390.json",
+    "file": "exports-after-390/export-customs-receipt-collection-default.csv",
+    "screenshot": "screenshots/export-customs-receipt-collection-default-localized-390.png",
+    "bundle": [
+      "http://localhost:8080/assets/index-DSyZjhXI.js"
+    ],
+    "note": "仅本子场景；默认催收0行不证明正向路径，正向见包含已登记。"
+  },
+  {
+    "id": "export-customs-receipt-collection-empty-390",
+    "route": "/finance/reports",
+    "tab": "报关回单催收",
+    "checks": "A02/E06/F02/F03",
+    "state": "无匹配",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "切换报表，按所列条件实际查询，点击导出CSV并保存下载文件",
+    "expected": "文件表头、记录范围、币种与金额符合查询结果；已知枚举可读",
+    "actual": "页面0条展示行，CSV 0条数据行；按汇总维度分别核对，无匹配均为仅表头。",
+    "result": "通过",
+    "evidence": "exports-reverify-390.json",
+    "file": "exports-after-390/export-customs-receipt-collection-empty.csv",
+    "screenshot": "screenshots/export-customs-receipt-collection-empty-localized-390.png",
+    "bundle": [
+      "http://localhost:8080/assets/index-DSyZjhXI.js"
+    ],
+    "note": "仅本子场景；默认催收0行不证明正向路径，正向见包含已登记。"
+  },
+  {
+    "id": "export-tax-refund-statistics-default-390",
+    "route": "/finance/reports",
+    "tab": "申报退税统计",
+    "checks": "A02/E06/F02/F03",
+    "state": "默认范围",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "切换报表，按所列条件实际查询，点击导出CSV并保存下载文件",
+    "expected": "文件表头、记录范围、币种与金额符合查询结果；已知枚举可读",
+    "actual": "页面1条展示行，CSV 2条数据行；按汇总维度分别核对，无匹配均为仅表头。",
+    "result": "通过",
+    "evidence": "exports-reverify-390.json",
+    "file": "exports-after-390/export-tax-refund-statistics-default.csv",
+    "screenshot": "screenshots/export-tax-refund-statistics-default-localized-390.png",
+    "bundle": [
+      "http://localhost:8080/assets/index-DSyZjhXI.js"
+    ],
+    "note": "仅本子场景；默认催收0行不证明正向路径，正向见包含已登记。"
+  },
+  {
+    "id": "export-tax-refund-statistics-empty-390",
+    "route": "/finance/reports",
+    "tab": "申报退税统计",
+    "checks": "A02/E06/F02/F03",
+    "state": "无匹配",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "切换报表，按所列条件实际查询，点击导出CSV并保存下载文件",
+    "expected": "文件表头、记录范围、币种与金额符合查询结果；已知枚举可读",
+    "actual": "页面0条展示行，CSV 0条数据行；按汇总维度分别核对，无匹配均为仅表头。",
+    "result": "通过",
+    "evidence": "exports-reverify-390.json",
+    "file": "exports-after-390/export-tax-refund-statistics-empty.csv",
+    "screenshot": "screenshots/export-tax-refund-statistics-empty-localized-390.png",
+    "bundle": [
+      "http://localhost:8080/assets/index-DSyZjhXI.js"
+    ],
+    "note": "仅本子场景；默认催收0行不证明正向路径，正向见包含已登记。"
+  },
+  {
+    "id": "export-receipt-usage-matched-1440",
+    "route": "/finance/reports",
+    "tab": "水单使用明细",
+    "checks": "A02/E06/F02/F03",
+    "state": "筛选命中",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "切换报表，按所列条件实际查询，点击导出CSV并保存下载文件",
+    "expected": "文件表头、记录范围、币种与金额符合查询结果；已知枚举可读",
+    "actual": "页面2条展示行，CSV 2条数据行；按汇总维度分别核对，无匹配均为仅表头。",
+    "result": "通过",
+    "evidence": "exports-final-1440.json",
+    "file": "exports-final-1440/export-receipt-usage-matched.csv",
+    "screenshot": "screenshots/export-receipt-usage-matched-final-1440.png",
+    "bundle": [
+      "http://localhost:8080/assets/index-CLWkDm8B.js"
+    ],
+    "note": "仅本子场景；默认催收0行不证明正向路径，正向见包含已登记。"
+  },
+  {
+    "id": "export-bank-receipt-summary-matched-1440",
+    "route": "/finance/reports",
+    "tab": "银行水单汇总",
+    "checks": "A02/E06/F02/F03",
+    "state": "筛选命中",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "切换报表，按所列条件实际查询，点击导出CSV并保存下载文件",
+    "expected": "文件表头、记录范围、币种与金额符合查询结果；已知枚举可读",
+    "actual": "页面1条展示行，CSV 2条数据行；按汇总维度分别核对，无匹配均为仅表头。",
+    "result": "通过",
+    "evidence": "exports-final-1440.json",
+    "file": "exports-final-1440/export-bank-receipt-summary-matched.csv",
+    "screenshot": "screenshots/export-bank-receipt-summary-matched-final-1440.png",
+    "bundle": [
+      "http://localhost:8080/assets/index-CLWkDm8B.js"
+    ],
+    "note": "仅本子场景；默认催收0行不证明正向路径，正向见包含已登记。"
+  },
+  {
+    "id": "export-goods-payment-matched-1440",
+    "route": "/finance/reports",
+    "tab": "货款支付情况",
+    "checks": "A02/E06/F02/F03",
+    "state": "筛选命中",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "切换报表，按所列条件实际查询，点击导出CSV并保存下载文件",
+    "expected": "文件表头、记录范围、币种与金额符合查询结果；已知枚举可读",
+    "actual": "页面2条展示行，CSV 2条数据行；按汇总维度分别核对，无匹配均为仅表头。",
+    "result": "通过",
+    "evidence": "exports-final-1440.json",
+    "file": "exports-final-1440/export-goods-payment-matched.csv",
+    "screenshot": "screenshots/export-goods-payment-matched-final-1440.png",
+    "bundle": [
+      "http://localhost:8080/assets/index-CLWkDm8B.js"
+    ],
+    "note": "仅本子场景；默认催收0行不证明正向路径，正向见包含已登记。"
+  },
+  {
+    "id": "export-fee-payment-matched-1440",
+    "route": "/finance/reports",
+    "tab": "费用支付情况",
+    "checks": "A02/E06/F02/F03",
+    "state": "筛选命中",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "切换报表，按所列条件实际查询，点击导出CSV并保存下载文件",
+    "expected": "文件表头、记录范围、币种与金额符合查询结果；已知枚举可读",
+    "actual": "页面1条展示行，CSV 1条数据行；按汇总维度分别核对，无匹配均为仅表头。",
+    "result": "通过",
+    "evidence": "exports-final-1440.json",
+    "file": "exports-final-1440/export-fee-payment-matched.csv",
+    "screenshot": "screenshots/export-fee-payment-matched-final-1440.png",
+    "bundle": [
+      "http://localhost:8080/assets/index-CLWkDm8B.js"
+    ],
+    "note": "仅本子场景；默认催收0行不证明正向路径，正向见包含已登记。"
+  },
+  {
+    "id": "export-customs-receipt-collection-matched-1440",
+    "route": "/finance/reports",
+    "tab": "报关回单催收",
+    "checks": "A02/E06/F02/F03",
+    "state": "筛选命中",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "切换报表，按所列条件实际查询，点击导出CSV并保存下载文件",
+    "expected": "文件表头、记录范围、币种与金额符合查询结果；已知枚举可读",
+    "actual": "页面1条展示行，CSV 1条数据行；按汇总维度分别核对，无匹配均为仅表头。",
+    "result": "通过",
+    "evidence": "exports-final-1440.json",
+    "file": "exports-final-1440/export-customs-receipt-collection-matched.csv",
+    "screenshot": "screenshots/export-customs-receipt-collection-matched-final-1440.png",
+    "bundle": [
+      "http://localhost:8080/assets/index-CLWkDm8B.js"
+    ],
+    "note": "仅本子场景；默认催收0行不证明正向路径，正向见包含已登记。"
+  },
+  {
+    "id": "export-tax-refund-statistics-matched-1440",
+    "route": "/finance/reports",
+    "tab": "申报退税统计",
+    "checks": "A02/E06/F02/F03",
+    "state": "筛选命中",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "切换报表，按所列条件实际查询，点击导出CSV并保存下载文件",
+    "expected": "文件表头、记录范围、币种与金额符合查询结果；已知枚举可读",
+    "actual": "页面1条展示行，CSV 2条数据行；按汇总维度分别核对，无匹配均为仅表头。",
+    "result": "通过",
+    "evidence": "exports-final-1440.json",
+    "file": "exports-final-1440/export-tax-refund-statistics-matched.csv",
+    "screenshot": "screenshots/export-tax-refund-statistics-matched-final-1440.png",
+    "bundle": [
+      "http://localhost:8080/assets/index-CLWkDm8B.js"
+    ],
+    "note": "仅本子场景；默认催收0行不证明正向路径，正向见包含已登记。"
+  },
+  {
+    "id": "export-receipt-usage-matched-1280",
+    "route": "/finance/reports",
+    "tab": "水单使用明细",
+    "checks": "A02/E06/F02/F03",
+    "state": "筛选命中",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "切换报表，按所列条件实际查询，点击导出CSV并保存下载文件",
+    "expected": "文件表头、记录范围、币种与金额符合查询结果；已知枚举可读",
+    "actual": "页面2条展示行，CSV 2条数据行；按汇总维度分别核对，无匹配均为仅表头。",
+    "result": "通过",
+    "evidence": "exports-final-1280.json",
+    "file": "exports-final-1280/export-receipt-usage-matched.csv",
+    "screenshot": "screenshots/export-receipt-usage-matched-final-1280.png",
+    "bundle": [
+      "http://localhost:8080/assets/index-CLWkDm8B.js"
+    ],
+    "note": "仅本子场景；默认催收0行不证明正向路径，正向见包含已登记。"
+  },
+  {
+    "id": "export-bank-receipt-summary-matched-1280",
+    "route": "/finance/reports",
+    "tab": "银行水单汇总",
+    "checks": "A02/E06/F02/F03",
+    "state": "筛选命中",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "切换报表，按所列条件实际查询，点击导出CSV并保存下载文件",
+    "expected": "文件表头、记录范围、币种与金额符合查询结果；已知枚举可读",
+    "actual": "页面1条展示行，CSV 2条数据行；按汇总维度分别核对，无匹配均为仅表头。",
+    "result": "通过",
+    "evidence": "exports-final-1280.json",
+    "file": "exports-final-1280/export-bank-receipt-summary-matched.csv",
+    "screenshot": "screenshots/export-bank-receipt-summary-matched-final-1280.png",
+    "bundle": [
+      "http://localhost:8080/assets/index-CLWkDm8B.js"
+    ],
+    "note": "仅本子场景；默认催收0行不证明正向路径，正向见包含已登记。"
+  },
+  {
+    "id": "export-goods-payment-matched-1280",
+    "route": "/finance/reports",
+    "tab": "货款支付情况",
+    "checks": "A02/E06/F02/F03",
+    "state": "筛选命中",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "切换报表，按所列条件实际查询，点击导出CSV并保存下载文件",
+    "expected": "文件表头、记录范围、币种与金额符合查询结果；已知枚举可读",
+    "actual": "页面2条展示行，CSV 2条数据行；按汇总维度分别核对，无匹配均为仅表头。",
+    "result": "通过",
+    "evidence": "exports-final-1280.json",
+    "file": "exports-final-1280/export-goods-payment-matched.csv",
+    "screenshot": "screenshots/export-goods-payment-matched-final-1280.png",
+    "bundle": [
+      "http://localhost:8080/assets/index-CLWkDm8B.js"
+    ],
+    "note": "仅本子场景；默认催收0行不证明正向路径，正向见包含已登记。"
+  },
+  {
+    "id": "export-fee-payment-matched-1280",
+    "route": "/finance/reports",
+    "tab": "费用支付情况",
+    "checks": "A02/E06/F02/F03",
+    "state": "筛选命中",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "切换报表，按所列条件实际查询，点击导出CSV并保存下载文件",
+    "expected": "文件表头、记录范围、币种与金额符合查询结果；已知枚举可读",
+    "actual": "页面1条展示行，CSV 1条数据行；按汇总维度分别核对，无匹配均为仅表头。",
+    "result": "通过",
+    "evidence": "exports-final-1280.json",
+    "file": "exports-final-1280/export-fee-payment-matched.csv",
+    "screenshot": "screenshots/export-fee-payment-matched-final-1280.png",
+    "bundle": [
+      "http://localhost:8080/assets/index-CLWkDm8B.js"
+    ],
+    "note": "仅本子场景；默认催收0行不证明正向路径，正向见包含已登记。"
+  },
+  {
+    "id": "export-customs-receipt-collection-matched-1280",
+    "route": "/finance/reports",
+    "tab": "报关回单催收",
+    "checks": "A02/E06/F02/F03",
+    "state": "筛选命中",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "切换报表，按所列条件实际查询，点击导出CSV并保存下载文件",
+    "expected": "文件表头、记录范围、币种与金额符合查询结果；已知枚举可读",
+    "actual": "页面1条展示行，CSV 1条数据行；按汇总维度分别核对，无匹配均为仅表头。",
+    "result": "通过",
+    "evidence": "exports-final-1280.json",
+    "file": "exports-final-1280/export-customs-receipt-collection-matched.csv",
+    "screenshot": "screenshots/export-customs-receipt-collection-matched-final-1280.png",
+    "bundle": [
+      "http://localhost:8080/assets/index-CLWkDm8B.js"
+    ],
+    "note": "仅本子场景；默认催收0行不证明正向路径，正向见包含已登记。"
+  },
+  {
+    "id": "export-tax-refund-statistics-matched-1280",
+    "route": "/finance/reports",
+    "tab": "申报退税统计",
+    "checks": "A02/E06/F02/F03",
+    "state": "筛选命中",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "切换报表，按所列条件实际查询，点击导出CSV并保存下载文件",
+    "expected": "文件表头、记录范围、币种与金额符合查询结果；已知枚举可读",
+    "actual": "页面1条展示行，CSV 2条数据行；按汇总维度分别核对，无匹配均为仅表头。",
+    "result": "通过",
+    "evidence": "exports-final-1280.json",
+    "file": "exports-final-1280/export-tax-refund-statistics-matched.csv",
+    "screenshot": "screenshots/export-tax-refund-statistics-matched-final-1280.png",
+    "bundle": [
+      "http://localhost:8080/assets/index-CLWkDm8B.js"
+    ],
+    "note": "仅本子场景；默认催收0行不证明正向路径，正向见包含已登记。"
+  },
+  {
+    "id": "export-receipt-usage-matched-390",
+    "route": "/finance/reports",
+    "tab": "水单使用明细",
+    "checks": "A02/E06/F02/F03",
+    "state": "筛选命中",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "切换报表，按所列条件实际查询，点击导出CSV并保存下载文件",
+    "expected": "文件表头、记录范围、币种与金额符合查询结果；已知枚举可读",
+    "actual": "页面2条展示行，CSV 2条数据行；按汇总维度分别核对，无匹配均为仅表头。",
+    "result": "通过",
+    "evidence": "exports-final-390.json",
+    "file": "exports-final-390/export-receipt-usage-matched.csv",
+    "screenshot": "screenshots/export-receipt-usage-matched-final-390.png",
+    "bundle": [
+      "http://localhost:8080/assets/index-CLWkDm8B.js"
+    ],
+    "note": "仅本子场景；默认催收0行不证明正向路径，正向见包含已登记。"
+  },
+  {
+    "id": "export-bank-receipt-summary-matched-390",
+    "route": "/finance/reports",
+    "tab": "银行水单汇总",
+    "checks": "A02/E06/F02/F03",
+    "state": "筛选命中",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "切换报表，按所列条件实际查询，点击导出CSV并保存下载文件",
+    "expected": "文件表头、记录范围、币种与金额符合查询结果；已知枚举可读",
+    "actual": "页面1条展示行，CSV 2条数据行；按汇总维度分别核对，无匹配均为仅表头。",
+    "result": "通过",
+    "evidence": "exports-final-390.json",
+    "file": "exports-final-390/export-bank-receipt-summary-matched.csv",
+    "screenshot": "screenshots/export-bank-receipt-summary-matched-final-390.png",
+    "bundle": [
+      "http://localhost:8080/assets/index-CLWkDm8B.js"
+    ],
+    "note": "仅本子场景；默认催收0行不证明正向路径，正向见包含已登记。"
+  },
+  {
+    "id": "export-goods-payment-matched-390",
+    "route": "/finance/reports",
+    "tab": "货款支付情况",
+    "checks": "A02/E06/F02/F03",
+    "state": "筛选命中",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "切换报表，按所列条件实际查询，点击导出CSV并保存下载文件",
+    "expected": "文件表头、记录范围、币种与金额符合查询结果；已知枚举可读",
+    "actual": "页面2条展示行，CSV 2条数据行；按汇总维度分别核对，无匹配均为仅表头。",
+    "result": "通过",
+    "evidence": "exports-final-390.json",
+    "file": "exports-final-390/export-goods-payment-matched.csv",
+    "screenshot": "screenshots/export-goods-payment-matched-final-390.png",
+    "bundle": [
+      "http://localhost:8080/assets/index-CLWkDm8B.js"
+    ],
+    "note": "仅本子场景；默认催收0行不证明正向路径，正向见包含已登记。"
+  },
+  {
+    "id": "export-fee-payment-matched-390",
+    "route": "/finance/reports",
+    "tab": "费用支付情况",
+    "checks": "A02/E06/F02/F03",
+    "state": "筛选命中",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "切换报表，按所列条件实际查询，点击导出CSV并保存下载文件",
+    "expected": "文件表头、记录范围、币种与金额符合查询结果；已知枚举可读",
+    "actual": "页面1条展示行，CSV 1条数据行；按汇总维度分别核对，无匹配均为仅表头。",
+    "result": "通过",
+    "evidence": "exports-final-390.json",
+    "file": "exports-final-390/export-fee-payment-matched.csv",
+    "screenshot": "screenshots/export-fee-payment-matched-final-390.png",
+    "bundle": [
+      "http://localhost:8080/assets/index-CLWkDm8B.js"
+    ],
+    "note": "仅本子场景；默认催收0行不证明正向路径，正向见包含已登记。"
+  },
+  {
+    "id": "export-customs-receipt-collection-matched-390",
+    "route": "/finance/reports",
+    "tab": "报关回单催收",
+    "checks": "A02/E06/F02/F03",
+    "state": "筛选命中",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "切换报表，按所列条件实际查询，点击导出CSV并保存下载文件",
+    "expected": "文件表头、记录范围、币种与金额符合查询结果；已知枚举可读",
+    "actual": "页面1条展示行，CSV 1条数据行；按汇总维度分别核对，无匹配均为仅表头。",
+    "result": "通过",
+    "evidence": "exports-final-390.json",
+    "file": "exports-final-390/export-customs-receipt-collection-matched.csv",
+    "screenshot": "screenshots/export-customs-receipt-collection-matched-final-390.png",
+    "bundle": [
+      "http://localhost:8080/assets/index-CLWkDm8B.js"
+    ],
+    "note": "仅本子场景；默认催收0行不证明正向路径，正向见包含已登记。"
+  },
+  {
+    "id": "export-tax-refund-statistics-matched-390",
+    "route": "/finance/reports",
+    "tab": "申报退税统计",
+    "checks": "A02/E06/F02/F03",
+    "state": "筛选命中",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "切换报表，按所列条件实际查询，点击导出CSV并保存下载文件",
+    "expected": "文件表头、记录范围、币种与金额符合查询结果；已知枚举可读",
+    "actual": "页面1条展示行，CSV 2条数据行；按汇总维度分别核对，无匹配均为仅表头。",
+    "result": "通过",
+    "evidence": "exports-final-390.json",
+    "file": "exports-final-390/export-tax-refund-statistics-matched.csv",
+    "screenshot": "screenshots/export-tax-refund-statistics-matched-final-390.png",
+    "bundle": [
+      "http://localhost:8080/assets/index-CLWkDm8B.js"
+    ],
+    "note": "仅本子场景；默认催收0行不证明正向路径，正向见包含已登记。"
+  },
+  {
+    "id": "checkbox-default-1440",
+    "route": "/finance/reports",
+    "tab": "报关回单催收",
+    "checks": "B07/G02/G03",
+    "state": "默认/键盘聚焦",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "Shift+Tab进入、点击整行勾选、查询、Space取消、再查询",
+    "expected": "同行居中，点击区域≥44px高，焦点可见，筛选切换正确",
+    "actual": "中心差0.00px；图标16×16；点击行85.27×44px；选中=False；结果0行；焦点rgb(49, 91, 214) solid 2px",
+    "result": "通过",
+    "evidence": "checkbox-final.json",
+    "screenshot": "screenshots/checkbox-default-1440.png",
+    "bundle": [
+      "http://localhost:8080/assets/index-D23EWYHK.js"
+    ],
+    "note": "原有单据VD-DZAUMQ，只更改查询条件，无业务提交。"
+  },
+  {
+    "id": "checkbox-checked-1440",
+    "route": "/finance/reports",
+    "tab": "报关回单催收",
+    "checks": "B07/G02/G03",
+    "state": "已选中并查询",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "Shift+Tab进入、点击整行勾选、查询、Space取消、再查询",
+    "expected": "同行居中，点击区域≥44px高，焦点可见，筛选切换正确",
+    "actual": "中心差0.00px；图标16×16；点击行85.27×44px；选中=True；结果1行；焦点rgb(95, 104, 117) none 3px",
+    "result": "通过",
+    "evidence": "checkbox-final.json",
+    "screenshot": "screenshots/checkbox-checked-1440.png",
+    "bundle": [
+      "http://localhost:8080/assets/index-D23EWYHK.js"
+    ],
+    "note": "原有单据VD-DZAUMQ，只更改查询条件，无业务提交。"
+  },
+  {
+    "id": "checkbox-keyboard-clear-1440",
+    "route": "/finance/reports",
+    "tab": "报关回单催收",
+    "checks": "B07/G02/G03",
+    "state": "键盘取消并查询",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "Shift+Tab进入、点击整行勾选、查询、Space取消、再查询",
+    "expected": "同行居中，点击区域≥44px高，焦点可见，筛选切换正确",
+    "actual": "中心差0.00px；图标16×16；点击行85.27×44px；选中=False；结果0行；焦点rgb(49, 91, 214) solid 2px",
+    "result": "通过",
+    "evidence": "checkbox-final.json",
+    "screenshot": "screenshots/checkbox-keyboard-clear-1440.png",
+    "bundle": [
+      "http://localhost:8080/assets/index-D23EWYHK.js"
+    ],
+    "note": "原有单据VD-DZAUMQ，只更改查询条件，无业务提交。"
+  },
+  {
+    "id": "checkbox-default-1280",
+    "route": "/finance/reports",
+    "tab": "报关回单催收",
+    "checks": "B07/G02/G03",
+    "state": "默认/键盘聚焦",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "Shift+Tab进入、点击整行勾选、查询、Space取消、再查询",
+    "expected": "同行居中，点击区域≥44px高，焦点可见，筛选切换正确",
+    "actual": "中心差0.00px；图标16×16；点击行85.27×44px；选中=False；结果0行；焦点rgb(49, 91, 214) solid 2px",
+    "result": "通过",
+    "evidence": "checkbox-final.json",
+    "screenshot": "screenshots/checkbox-default-1280.png",
+    "bundle": [
+      "http://localhost:8080/assets/index-D23EWYHK.js"
+    ],
+    "note": "原有单据VD-DZAUMQ，只更改查询条件，无业务提交。"
+  },
+  {
+    "id": "checkbox-checked-1280",
+    "route": "/finance/reports",
+    "tab": "报关回单催收",
+    "checks": "B07/G02/G03",
+    "state": "已选中并查询",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "Shift+Tab进入、点击整行勾选、查询、Space取消、再查询",
+    "expected": "同行居中，点击区域≥44px高，焦点可见，筛选切换正确",
+    "actual": "中心差0.00px；图标16×16；点击行85.27×44px；选中=True；结果1行；焦点rgb(95, 104, 117) none 3px",
+    "result": "通过",
+    "evidence": "checkbox-final.json",
+    "screenshot": "screenshots/checkbox-checked-1280.png",
+    "bundle": [
+      "http://localhost:8080/assets/index-D23EWYHK.js"
+    ],
+    "note": "原有单据VD-DZAUMQ，只更改查询条件，无业务提交。"
+  },
+  {
+    "id": "checkbox-keyboard-clear-1280",
+    "route": "/finance/reports",
+    "tab": "报关回单催收",
+    "checks": "B07/G02/G03",
+    "state": "键盘取消并查询",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "Shift+Tab进入、点击整行勾选、查询、Space取消、再查询",
+    "expected": "同行居中，点击区域≥44px高，焦点可见，筛选切换正确",
+    "actual": "中心差0.00px；图标16×16；点击行85.27×44px；选中=False；结果0行；焦点rgb(49, 91, 214) solid 2px",
+    "result": "通过",
+    "evidence": "checkbox-final.json",
+    "screenshot": "screenshots/checkbox-keyboard-clear-1280.png",
+    "bundle": [
+      "http://localhost:8080/assets/index-D23EWYHK.js"
+    ],
+    "note": "原有单据VD-DZAUMQ，只更改查询条件，无业务提交。"
+  },
+  {
+    "id": "checkbox-default-390",
+    "route": "/finance/reports",
+    "tab": "报关回单催收",
+    "checks": "B07/G02/G03",
+    "state": "默认/键盘聚焦",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "Shift+Tab进入、点击整行勾选、查询、Space取消、再查询",
+    "expected": "同行居中，点击区域≥44px高，焦点可见，筛选切换正确",
+    "actual": "中心差0.00px；图标16×16；点击行328.00×44px；选中=False；结果0行；焦点rgb(49, 91, 214) solid 2px",
+    "result": "通过",
+    "evidence": "checkbox-final.json",
+    "screenshot": "screenshots/checkbox-default-390.png",
+    "bundle": [
+      "http://localhost:8080/assets/index-D23EWYHK.js"
+    ],
+    "note": "原有单据VD-DZAUMQ，只更改查询条件，无业务提交。"
+  },
+  {
+    "id": "checkbox-checked-390",
+    "route": "/finance/reports",
+    "tab": "报关回单催收",
+    "checks": "B07/G02/G03",
+    "state": "已选中并查询",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "Shift+Tab进入、点击整行勾选、查询、Space取消、再查询",
+    "expected": "同行居中，点击区域≥44px高，焦点可见，筛选切换正确",
+    "actual": "中心差0.00px；图标16×16；点击行328.00×44px；选中=True；结果1行；焦点rgb(95, 104, 117) none 3px",
+    "result": "通过",
+    "evidence": "checkbox-final.json",
+    "screenshot": "screenshots/checkbox-checked-390.png",
+    "bundle": [
+      "http://localhost:8080/assets/index-D23EWYHK.js"
+    ],
+    "note": "原有单据VD-DZAUMQ，只更改查询条件，无业务提交。"
+  },
+  {
+    "id": "checkbox-keyboard-clear-390",
+    "route": "/finance/reports",
+    "tab": "报关回单催收",
+    "checks": "B07/G02/G03",
+    "state": "键盘取消并查询",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "Shift+Tab进入、点击整行勾选、查询、Space取消、再查询",
+    "expected": "同行居中，点击区域≥44px高，焦点可见，筛选切换正确",
+    "actual": "中心差0.00px；图标16×16；点击行328.00×44px；选中=False；结果0行；焦点rgb(49, 91, 214) solid 2px",
+    "result": "通过",
+    "evidence": "checkbox-final.json",
+    "screenshot": "screenshots/checkbox-keyboard-clear-390.png",
+    "bundle": [
+      "http://localhost:8080/assets/index-D23EWYHK.js"
+    ],
+    "note": "原有单据VD-DZAUMQ，只更改查询条件，无业务提交。"
+  }
+]

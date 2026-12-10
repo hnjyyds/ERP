@@ -1,0 +1,10 @@
+{
+  "before": {
+    "url": "http://localhost:8080/warehouse/stocktakes",
+    "dialog": "ST-Z5VPWB\n仓库：QA261112 测试仓库 / QA261112-A01\n盘点日期：2026-11-12\n状态：已审批\n盘点人：QA261112 测试经办\n审批人：演示业务主管\n差异：-21\n商品\t商品编码\t单位\t账面数\t实盘数\t差异\nQA261112 验收测试围巾\tQA261112-P01\tpcs\t100\t79\t-21"
+  },
+  "after": {
+    "url": "http://localhost:8080/warehouse/stocktakes",
+    "dialog": null
+  }
+}

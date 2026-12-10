@@ -1,0 +1,40 @@
+
+ RUN  v4.1.9 /Users/dev/Documents/新裴贸易/frontend
+
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+stderr | src/app/pages/__tests__/SampleRecordsPage.test.tsx > SampleRecordsPage > 详情切换对象或退出重进时清空图片与数量事件草稿，同一对象重渲染保留草稿
+Each child in a list should have a unique "key" prop.
+
+Check the render method of `tbody`. It was passed a child from Body. See https://react.dev/link/warning-keys for more information.
+
+ ❯ src/app/pages/__tests__/SampleRecordsPage.test.tsx (15 tests | 1 failed | 14 skipped) 264ms
+     × 详情切换对象或退出重进时清空图片与数量事件草稿，同一对象重渲染保留草稿 263ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/app/pages/__tests__/SampleRecordsPage.test.tsx > SampleRecordsPage > 详情切换对象或退出重进时清空图片与数量事件草稿，同一对象重渲染保留草稿
+Error: expect(element).toHaveValue()
+
+Expected the element to have value:
+
+Received:
+  A 的图片说明
+ ❯ src/app/pages/__tests__/SampleRecordsPage.test.tsx:117:43
+    115|     rerender(<SampleRecordsPage detailId="rec-2" onNavigate={onNavigat…
+    116|     await screen.findByText('SP-002')
+    117|     expect(screen.getByLabelText('图片说明')).toHaveValue('')
+       |                                           ^
+    118|     expect(screen.getByLabelText('接收方')).toHaveValue('')
+    119|
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 14 skipped (15)
+   Start at  11:27:21
+   Duration  2.39s (transform 244ms, setup 973ms, import 332ms, tests 264ms, environment 731ms)
+

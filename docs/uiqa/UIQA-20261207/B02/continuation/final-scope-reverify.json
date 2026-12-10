@@ -1,0 +1,518 @@
+[
+  {
+    "id": "delivery-scope-1440",
+    "url": "http://localhost:8080/sample/deliveries",
+    "viewport": [
+      1440,
+      900
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-Cbx1DdJw.js"
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\nQC 中心\n我的 QC 任务\n跟单中心\n样品登记\n打样管理\n寄样管理\n仓库\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n寄样管理\n44\n寄样单\n1\n待审核\n0\n已审核\n1\n寄样数量（统计范围）\n1\n费用（已审核）\nUSD 0.00\n\n单据指标随列表筛选变化；寄样数量按客户、快递公司和日期汇总各状态单据。费用仅含已审核或已寄出记录；这两项汇总不受单号和审核状态筛选影响。\n\n寄样单列表\n寄样搜索\n审核状态\n全部状态\n客户\n输入客户编号或名称\n快递公司\n寄样起始日期\n寄样截止日期\n查询\n导出寄样\n新增寄样单\n寄样单号\t状态\t客户\t快递\t报价单\t费用\t入口\nSD-CXE849\t已寄出\tQA261112 测试客户\tQA261112-MOCK / QA261112-NOT-SHIPPED\t-\tUSD 0.00\t\n查看详情\n共 1 条\n1\n50 条/页",
+    "rootOverflow": false,
+    "hints": [
+      {
+        "text": "单据指标随列表筛选变化；寄样数量按客户、快递公司和日期汇总各状态单据。费用仅含已审核或已寄出记录；这两项汇总不受单号和审核状态筛选影响。",
+        "rect": {
+          "x": 264,
+          "y": 176.4453125,
+          "width": 1152,
+          "height": 16.796875,
+          "top": 176.4453125,
+          "right": 1416,
+          "bottom": 193.2421875,
+          "left": 264
+        },
+        "font": "12px",
+        "color": "rgb(95, 104, 117)"
+      }
+    ],
+    "alerts": []
+  },
+  {
+    "id": "delivery-aux-failure-fixed-1440",
+    "url": "http://localhost:8080/sample/deliveries?q=UIQA-AUX-FAIL",
+    "viewport": [
+      1440,
+      900
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-Cbx1DdJw.js"
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\nQC 中心\n我的 QC 任务\n跟单中心\n样品登记\n打样管理\n寄样管理\n仓库\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n寄样管理\n44\n寄样单\n1\n待审核\n0\n已审核\n1\n寄样数量（统计范围）\n1\n费用（已审核）\nUSD 0.00\n\n单据指标随列表筛选变化；寄样数量按客户、快递公司和日期汇总各状态单据。费用仅含已审核或已寄出记录；这两项汇总不受单号和审核状态筛选影响。\n\n寄样单列表\n寄样搜索\n审核状态\n全部状态\n客户\n输入客户编号或名称\n快递公司\n寄样起始日期\n寄样截止日期\n查询\n导出寄样\n新增寄样单\n加载失败\n当前查询未完成，以下列表与统计仍为上次成功结果，请重试更新。\n重 试\n寄样单号\t状态\t客户\t快递\t报价单\t费用\t入口\nSD-CXE849\t已寄出\tQA261112 测试客户\tQA261112-MOCK / QA261112-NOT-SHIPPED\t-\tUSD 0.00\t\n查看详情\n共 1 条\n1\n50 条/页",
+    "rootOverflow": false,
+    "hints": [
+      {
+        "text": "单据指标随列表筛选变化；寄样数量按客户、快递公司和日期汇总各状态单据。费用仅含已审核或已寄出记录；这两项汇总不受单号和审核状态筛选影响。",
+        "rect": {
+          "x": 264,
+          "y": 176.4453125,
+          "width": 1152,
+          "height": 16.796875,
+          "top": 176.4453125,
+          "right": 1416,
+          "bottom": 193.2421875,
+          "left": 264
+        },
+        "font": "12px",
+        "color": "rgb(95, 104, 117)"
+      }
+    ],
+    "alerts": [
+      "加载失败\n当前查询未完成，以下列表与统计仍为上次成功结果，请重试更新。\n重 试"
+    ]
+  },
+  {
+    "id": "delivery-aux-retry-1440",
+    "url": "http://localhost:8080/sample/deliveries?q=UIQA-AUX-FAIL",
+    "viewport": [
+      1440,
+      900
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-Cbx1DdJw.js"
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\nQC 中心\n我的 QC 任务\n跟单中心\n样品登记\n打样管理\n寄样管理\n仓库\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n寄样管理\n44\n寄样单\n0\n待审核\n0\n已审核\n0\n寄样数量（统计范围）\n1\n费用（已审核）\nUSD 0.00\n\n单据指标随列表筛选变化；寄样数量按客户、快递公司和日期汇总各状态单据。费用仅含已审核或已寄出记录；这两项汇总不受单号和审核状态筛选影响。\n\n寄样单列表\n寄样搜索\n审核状态\n全部状态\n客户\n输入客户编号或名称\n快递公司\n寄样起始日期\n寄样截止日期\n查询\n导出寄样\n新增寄样单\n寄样单号\t状态\t客户\t快递\t报价单\t费用\t入口\n\n\n没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选",
+    "rootOverflow": false,
+    "hints": [
+      {
+        "text": "单据指标随列表筛选变化；寄样数量按客户、快递公司和日期汇总各状态单据。费用仅含已审核或已寄出记录；这两项汇总不受单号和审核状态筛选影响。",
+        "rect": {
+          "x": 264,
+          "y": 176.4453125,
+          "width": 1152,
+          "height": 16.796875,
+          "top": 176.4453125,
+          "right": 1416,
+          "bottom": 193.2421875,
+          "left": 264
+        },
+        "font": "12px",
+        "color": "rgb(95, 104, 117)"
+      }
+    ],
+    "alerts": []
+  },
+  {
+    "id": "stocktake-detail-error-1440",
+    "url": "http://localhost:8080/warehouse/stocktakes?detail=baf4fb86-410e-4f0c-8d9c-7bd518f29553",
+    "viewport": [
+      1440,
+      900
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-Cbx1DdJw.js"
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n入仓\n入库计划\n出库计划\n货物出库\n库存盘点\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n库存盘点\n44\n盘点单列表\n新建盘点单\n\n按仓库与库位盘点，账面数为创建时快照，审批后按差异调整库存。\n\n全部状态\n查 询\n盘点单号\t仓库\t盘点日期\t明细数\t差异\t状态\t盘点人\t审批人\t\n\n盘点单号\n\t\n仓库\n\t\n盘点日期\n\t\n明细数\n\t\n差异\n\t\n状态\n\t\n盘点人\n\t\n审批人\n\t\n \n\nST-Z5VPWB\tQA261112 测试仓库 / QA261112-A01\t2026-11-12\t1\t-21\t已审批\tQA261112 测试经办\t演示业务主管\t\n查看\n共 1 条\n1\n50 条/页\n库存盘点\n加载失败\n网络连接异常，请检查网络后重试\n重 试",
+    "rootOverflow": false,
+    "dialog": {
+      "x": 280,
+      "y": 100,
+      "width": 880,
+      "height": 169.140625,
+      "top": 100,
+      "right": 1160,
+      "bottom": 269.140625,
+      "left": 280
+    },
+    "hints": [],
+    "alerts": [
+      "加载失败\n网络连接异常，请检查网络后重试\n重 试"
+    ]
+  },
+  {
+    "id": "stocktake-detail-retry-1440",
+    "url": "http://localhost:8080/warehouse/stocktakes?detail=baf4fb86-410e-4f0c-8d9c-7bd518f29553",
+    "viewport": [
+      1440,
+      900
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-Cbx1DdJw.js"
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n入仓\n入库计划\n出库计划\n货物出库\n库存盘点\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n库存盘点\n44\n盘点单列表\n新建盘点单\n\n按仓库与库位盘点，账面数为创建时快照，审批后按差异调整库存。\n\n全部状态\n查 询\n盘点单号\t仓库\t盘点日期\t明细数\t差异\t状态\t盘点人\t审批人\t\n\n盘点单号\n\t\n仓库\n\t\n盘点日期\n\t\n明细数\n\t\n差异\n\t\n状态\n\t\n盘点人\n\t\n审批人\n\t\n \n\nST-Z5VPWB\tQA261112 测试仓库 / QA261112-A01\t2026-11-12\t1\t-21\t已审批\tQA261112 测试经办\t演示业务主管\t\n查看\n共 1 条\n1\n50 条/页\nST-Z5VPWB\n仓库：QA261112 测试仓库 / QA261112-A01\n盘点日期：2026-11-12\n状态：已审批\n盘点人：QA261112 测试经办\n审批人：演示业务主管\n差异：-21\n商品\t商品编码\t单位\t账面数\t实盘数\t差异\nQA261112 验收测试围巾\tQA261112-P01\tpcs\t100\t79\t-21",
+    "rootOverflow": false,
+    "dialog": {
+      "x": 280,
+      "y": 100,
+      "width": 880,
+      "height": 227.796875,
+      "top": 100,
+      "right": 1160,
+      "bottom": 327.796875,
+      "left": 280
+    },
+    "hints": [],
+    "alerts": []
+  },
+  {
+    "id": "stocktake-detail-refresh-1440",
+    "url": "http://localhost:8080/warehouse/stocktakes?detail=baf4fb86-410e-4f0c-8d9c-7bd518f29553",
+    "viewport": [
+      1440,
+      900
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-Cbx1DdJw.js"
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n入仓\n入库计划\n出库计划\n货物出库\n库存盘点\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n库存盘点\n44\n盘点单列表\n新建盘点单\n\n按仓库与库位盘点，账面数为创建时快照，审批后按差异调整库存。\n\n全部状态\n查 询\n盘点单号\t仓库\t盘点日期\t明细数\t差异\t状态\t盘点人\t审批人\t\n\n盘点单号\n\t\n仓库\n\t\n盘点日期\n\t\n明细数\n\t\n差异\n\t\n状态\n\t\n盘点人\n\t\n审批人\n\t\n \n\nST-Z5VPWB\tQA261112 测试仓库 / QA261112-A01\t2026-11-12\t1\t-21\t已审批\tQA261112 测试经办\t演示业务主管\t\n查看\n共 1 条\n1\n50 条/页\nST-Z5VPWB\n仓库：QA261112 测试仓库 / QA261112-A01\n盘点日期：2026-11-12\n状态：已审批\n盘点人：QA261112 测试经办\n审批人：演示业务主管\n差异：-21\n商品\t商品编码\t单位\t账面数\t实盘数\t差异\nQA261112 验收测试围巾\tQA261112-P01\tpcs\t100\t79\t-21",
+    "rootOverflow": false,
+    "dialog": {
+      "x": 280,
+      "y": 100,
+      "width": 880,
+      "height": 227.796875,
+      "top": 100,
+      "right": 1160,
+      "bottom": 327.796875,
+      "left": 280
+    },
+    "hints": [],
+    "alerts": []
+  },
+  {
+    "id": "delivery-scope-1280",
+    "url": "http://localhost:8080/sample/deliveries",
+    "viewport": [
+      1280,
+      720
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-Cbx1DdJw.js"
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\nQC 中心\n我的 QC 任务\n跟单中心\n样品登记\n打样管理\n寄样管理\n仓库\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n寄样管理\n44\n寄样单\n1\n待审核\n0\n已审核\n1\n寄样数量（统计范围）\n1\n费用（已审核）\nUSD 0.00\n\n单据指标随列表筛选变化；寄样数量按客户、快递公司和日期汇总各状态单据。费用仅含已审核或已寄出记录；这两项汇总不受单号和审核状态筛选影响。\n\n寄样单列表\n寄样搜索\n审核状态\n全部状态\n客户\n输入客户编号或名称\n快递公司\n寄样起始日期\n寄样截止日期\n查询\n导出寄样\n新增寄样单\n寄样单号\t状态\t客户\t快递\t报价单\t费用\t入口\nSD-CXE849\t已寄出\tQA261112 测试客户\tQA261112-MOCK / QA261112-NOT-SHIPPED\t-\tUSD 0.00\t\n查看详情\n共 1 条\n1\n50 条/页",
+    "rootOverflow": false,
+    "hints": [
+      {
+        "text": "单据指标随列表筛选变化；寄样数量按客户、快递公司和日期汇总各状态单据。费用仅含已审核或已寄出记录；这两项汇总不受单号和审核状态筛选影响。",
+        "rect": {
+          "x": 264,
+          "y": 176.4453125,
+          "width": 992,
+          "height": 16.796875,
+          "top": 176.4453125,
+          "right": 1256,
+          "bottom": 193.2421875,
+          "left": 264
+        },
+        "font": "12px",
+        "color": "rgb(95, 104, 117)"
+      }
+    ],
+    "alerts": []
+  },
+  {
+    "id": "delivery-aux-failure-fixed-1280",
+    "url": "http://localhost:8080/sample/deliveries?q=UIQA-AUX-FAIL",
+    "viewport": [
+      1280,
+      720
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-Cbx1DdJw.js"
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\nQC 中心\n我的 QC 任务\n跟单中心\n样品登记\n打样管理\n寄样管理\n仓库\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n寄样管理\n44\n寄样单\n1\n待审核\n0\n已审核\n1\n寄样数量（统计范围）\n1\n费用（已审核）\nUSD 0.00\n\n单据指标随列表筛选变化；寄样数量按客户、快递公司和日期汇总各状态单据。费用仅含已审核或已寄出记录；这两项汇总不受单号和审核状态筛选影响。\n\n寄样单列表\n寄样搜索\n审核状态\n全部状态\n客户\n输入客户编号或名称\n快递公司\n寄样起始日期\n寄样截止日期\n查询\n导出寄样\n新增寄样单\n加载失败\n当前查询未完成，以下列表与统计仍为上次成功结果，请重试更新。\n重 试\n寄样单号\t状态\t客户\t快递\t报价单\t费用\t入口\nSD-CXE849\t已寄出\tQA261112 测试客户\tQA261112-MOCK / QA261112-NOT-SHIPPED\t-\tUSD 0.00\t\n查看详情\n共 1 条\n1\n50 条/页",
+    "rootOverflow": false,
+    "hints": [
+      {
+        "text": "单据指标随列表筛选变化；寄样数量按客户、快递公司和日期汇总各状态单据。费用仅含已审核或已寄出记录；这两项汇总不受单号和审核状态筛选影响。",
+        "rect": {
+          "x": 264,
+          "y": 173.9453125,
+          "width": 992,
+          "height": 16.796875,
+          "top": 173.9453125,
+          "right": 1256,
+          "bottom": 190.7421875,
+          "left": 264
+        },
+        "font": "12px",
+        "color": "rgb(95, 104, 117)"
+      }
+    ],
+    "alerts": [
+      "加载失败\n当前查询未完成，以下列表与统计仍为上次成功结果，请重试更新。\n重 试"
+    ]
+  },
+  {
+    "id": "delivery-aux-retry-1280",
+    "url": "http://localhost:8080/sample/deliveries?q=UIQA-AUX-FAIL",
+    "viewport": [
+      1280,
+      720
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-Cbx1DdJw.js"
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\nQC 中心\n我的 QC 任务\n跟单中心\n样品登记\n打样管理\n寄样管理\n仓库\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n寄样管理\n44\n寄样单\n0\n待审核\n0\n已审核\n0\n寄样数量（统计范围）\n1\n费用（已审核）\nUSD 0.00\n\n单据指标随列表筛选变化；寄样数量按客户、快递公司和日期汇总各状态单据。费用仅含已审核或已寄出记录；这两项汇总不受单号和审核状态筛选影响。\n\n寄样单列表\n寄样搜索\n审核状态\n全部状态\n客户\n输入客户编号或名称\n快递公司\n寄样起始日期\n寄样截止日期\n查询\n导出寄样\n新增寄样单\n寄样单号\t状态\t客户\t快递\t报价单\t费用\t入口\n\n\n没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选",
+    "rootOverflow": false,
+    "hints": [
+      {
+        "text": "单据指标随列表筛选变化；寄样数量按客户、快递公司和日期汇总各状态单据。费用仅含已审核或已寄出记录；这两项汇总不受单号和审核状态筛选影响。",
+        "rect": {
+          "x": 264,
+          "y": 171.4453125,
+          "width": 992,
+          "height": 16.796875,
+          "top": 171.4453125,
+          "right": 1256,
+          "bottom": 188.2421875,
+          "left": 264
+        },
+        "font": "12px",
+        "color": "rgb(95, 104, 117)"
+      }
+    ],
+    "alerts": []
+  },
+  {
+    "id": "stocktake-detail-error-1280",
+    "url": "http://localhost:8080/warehouse/stocktakes?detail=baf4fb86-410e-4f0c-8d9c-7bd518f29553",
+    "viewport": [
+      1280,
+      720
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-Cbx1DdJw.js"
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n入仓\n入库计划\n出库计划\n货物出库\n库存盘点\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n库存盘点\n44\n盘点单列表\n新建盘点单\n\n按仓库与库位盘点，账面数为创建时快照，审批后按差异调整库存。\n\n全部状态\n查 询\n盘点单号\t仓库\t盘点日期\t明细数\t差异\t状态\t盘点人\t审批人\t\n\n盘点单号\n\t\n仓库\n\t\n盘点日期\n\t\n明细数\n\t\n差异\n\t\n状态\n\t\n盘点人\n\t\n审批人\n\t\n \n\nST-Z5VPWB\tQA261112 测试仓库 / QA261112-A01\t2026-11-12\t1\t-21\t已审批\tQA261112 测试经办\t演示业务主管\t\n查看\n共 1 条\n1\n50 条/页\n库存盘点\n加载失败\n网络连接异常，请检查网络后重试\n重 试",
+    "rootOverflow": false,
+    "dialog": {
+      "x": 200,
+      "y": 100,
+      "width": 880,
+      "height": 169.140625,
+      "top": 100,
+      "right": 1080,
+      "bottom": 269.140625,
+      "left": 200
+    },
+    "hints": [],
+    "alerts": [
+      "加载失败\n网络连接异常，请检查网络后重试\n重 试"
+    ]
+  },
+  {
+    "id": "stocktake-detail-retry-1280",
+    "url": "http://localhost:8080/warehouse/stocktakes?detail=baf4fb86-410e-4f0c-8d9c-7bd518f29553",
+    "viewport": [
+      1280,
+      720
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-Cbx1DdJw.js"
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n入仓\n入库计划\n出库计划\n货物出库\n库存盘点\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n库存盘点\n44\n盘点单列表\n新建盘点单\n\n按仓库与库位盘点，账面数为创建时快照，审批后按差异调整库存。\n\n全部状态\n查 询\n盘点单号\t仓库\t盘点日期\t明细数\t差异\t状态\t盘点人\t审批人\t\n\n盘点单号\n\t\n仓库\n\t\n盘点日期\n\t\n明细数\n\t\n差异\n\t\n状态\n\t\n盘点人\n\t\n审批人\n\t\n \n\nST-Z5VPWB\tQA261112 测试仓库 / QA261112-A01\t2026-11-12\t1\t-21\t已审批\tQA261112 测试经办\t演示业务主管\t\n查看\n共 1 条\n1\n50 条/页\nST-Z5VPWB\n仓库：QA261112 测试仓库 / QA261112-A01\n盘点日期：2026-11-12\n状态：已审批\n盘点人：QA261112 测试经办\n审批人：演示业务主管\n差异：-21\n商品\t商品编码\t单位\t账面数\t实盘数\t差异\nQA261112 验收测试围巾\tQA261112-P01\tpcs\t100\t79\t-21",
+    "rootOverflow": false,
+    "dialog": {
+      "x": 200,
+      "y": 100,
+      "width": 880,
+      "height": 227.796875,
+      "top": 100,
+      "right": 1080,
+      "bottom": 327.796875,
+      "left": 200
+    },
+    "hints": [],
+    "alerts": []
+  },
+  {
+    "id": "stocktake-detail-refresh-1280",
+    "url": "http://localhost:8080/warehouse/stocktakes?detail=baf4fb86-410e-4f0c-8d9c-7bd518f29553",
+    "viewport": [
+      1280,
+      720
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-Cbx1DdJw.js"
+    ],
+    "text": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟单\n仓库\n入仓\n入库计划\n出库计划\n货物出库\n库存盘点\n财务经营\n系统设置\n采购单据\n\n业务模块\n\n库存盘点\n44\n盘点单列表\n新建盘点单\n\n按仓库与库位盘点，账面数为创建时快照，审批后按差异调整库存。\n\n全部状态\n查 询\n盘点单号\t仓库\t盘点日期\t明细数\t差异\t状态\t盘点人\t审批人\t\n\n盘点单号\n\t\n仓库\n\t\n盘点日期\n\t\n明细数\n\t\n差异\n\t\n状态\n\t\n盘点人\n\t\n审批人\n\t\n \n\nST-Z5VPWB\tQA261112 测试仓库 / QA261112-A01\t2026-11-12\t1\t-21\t已审批\tQA261112 测试经办\t演示业务主管\t\n查看\n共 1 条\n1\n50 条/页\nST-Z5VPWB\n仓库：QA261112 测试仓库 / QA261112-A01\n盘点日期：2026-11-12\n状态：已审批\n盘点人：QA261112 测试经办\n审批人：演示业务主管\n差异：-21\n商品\t商品编码\t单位\t账面数\t实盘数\t差异\nQA261112 验收测试围巾\tQA261112-P01\tpcs\t100\t79\t-21",
+    "rootOverflow": false,
+    "dialog": {
+      "x": 200,
+      "y": 100,
+      "width": 880,
+      "height": 227.796875,
+      "top": 100,
+      "right": 1080,
+      "bottom": 327.796875,
+      "left": 200
+    },
+    "hints": [],
+    "alerts": []
+  },
+  {
+    "id": "delivery-scope-390",
+    "url": "http://localhost:8080/sample/deliveries",
+    "viewport": [
+      390,
+      844
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-Cbx1DdJw.js"
+    ],
+    "text": "新裴贸易\n业务管理系统\n导航\n\n业务模块\n\n寄样管理\n44\n寄样单\n1\n待审核\n0\n已审核\n1\n寄样数量（统计范围）\n1\n费用（已审核）\nUSD 0.00\n\n单据指标随列表筛选变化；寄样数量按客户、快递公司和日期汇总各状态单据。费用仅含已审核或已寄出记录；这两项汇总不受单号和审核状态筛选影响。\n\n寄样单列表\n寄样搜索\n审核状态\n全部状态\n客户\n输入客户编号或名称\n快递公司\n寄样起始日期\n寄样截止日期\n查询\n导出寄样\n新增寄样单\n寄样单号\t状态\t客户\t快递\t报价单\t费用\t入口\nSD-CXE849\t已寄出\tQA261112 测试客户\tQA261112-MOCK / QA261112-NOT-SHIPPED\t-\tUSD 0.00\t\n查看详情\n共 1 条\n1",
+    "rootOverflow": false,
+    "hints": [
+      {
+        "text": "单据指标随列表筛选变化；寄样数量按客户、快递公司和日期汇总各状态单据。费用仅含已审核或已寄出记录；这两项汇总不受单号和审核状态筛选影响。",
+        "rect": {
+          "x": 14,
+          "y": 387.0859375,
+          "width": 362,
+          "height": 50.390625,
+          "top": 387.0859375,
+          "right": 376,
+          "bottom": 437.4765625,
+          "left": 14
+        },
+        "font": "12px",
+        "color": "rgb(95, 104, 117)"
+      }
+    ],
+    "alerts": []
+  },
+  {
+    "id": "delivery-aux-failure-fixed-390",
+    "url": "http://localhost:8080/sample/deliveries?q=UIQA-AUX-FAIL",
+    "viewport": [
+      390,
+      844
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-Cbx1DdJw.js"
+    ],
+    "text": "新裴贸易\n业务管理系统\n导航\n\n业务模块\n\n寄样管理\n44\n寄样单\n1\n待审核\n0\n已审核\n1\n寄样数量（统计范围）\n1\n费用（已审核）\nUSD 0.00\n\n单据指标随列表筛选变化；寄样数量按客户、快递公司和日期汇总各状态单据。费用仅含已审核或已寄出记录；这两项汇总不受单号和审核状态筛选影响。\n\n寄样单列表\n寄样搜索\n审核状态\n全部状态\n客户\n输入客户编号或名称\n快递公司\n寄样起始日期\n寄样截止日期\n查询\n导出寄样\n新增寄样单\n加载失败\n当前查询未完成，以下列表与统计仍为上次成功结果，请重试更新。\n重 试\n寄样单号\t状态\t客户\t快递\t报价单\t费用\t入口\nSD-CXE849\t已寄出\tQA261112 测试客户\tQA261112-MOCK / QA261112-NOT-SHIPPED\t-\tUSD 0.00\t\n查看详情\n共 1 条\n1",
+    "rootOverflow": false,
+    "hints": [
+      {
+        "text": "单据指标随列表筛选变化；寄样数量按客户、快递公司和日期汇总各状态单据。费用仅含已审核或已寄出记录；这两项汇总不受单号和审核状态筛选影响。",
+        "rect": {
+          "x": 14,
+          "y": -78.4140625,
+          "width": 362,
+          "height": 50.390625,
+          "top": -78.4140625,
+          "right": 376,
+          "bottom": -28.0234375,
+          "left": 14
+        },
+        "font": "12px",
+        "color": "rgb(95, 104, 117)"
+      }
+    ],
+    "alerts": [
+      "加载失败\n当前查询未完成，以下列表与统计仍为上次成功结果，请重试更新。\n重 试"
+    ]
+  },
+  {
+    "id": "delivery-aux-retry-390",
+    "url": "http://localhost:8080/sample/deliveries?q=UIQA-AUX-FAIL",
+    "viewport": [
+      390,
+      844
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-Cbx1DdJw.js"
+    ],
+    "text": "新裴贸易\n业务管理系统\n导航\n\n业务模块\n\n寄样管理\n44\n寄样单\n0\n待审核\n0\n已审核\n0\n寄样数量（统计范围）\n1\n费用（已审核）\nUSD 0.00\n\n单据指标随列表筛选变化；寄样数量按客户、快递公司和日期汇总各状态单据。费用仅含已审核或已寄出记录；这两项汇总不受单号和审核状态筛选影响。\n\n寄样单列表\n寄样搜索\n审核状态\n全部状态\n客户\n输入客户编号或名称\n快递公司\n寄样起始日期\n寄样截止日期\n查询\n导出寄样\n新增寄样单\n寄样单号\t状态\t客户\t快递\t报价单\t费用\t入口\n\n\n没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选",
+    "rootOverflow": false,
+    "hints": [
+      {
+        "text": "单据指标随列表筛选变化；寄样数量按客户、快递公司和日期汇总各状态单据。费用仅含已审核或已寄出记录；这两项汇总不受单号和审核状态筛选影响。",
+        "rect": {
+          "x": 14,
+          "y": 27.5859375,
+          "width": 362,
+          "height": 50.390625,
+          "top": 27.5859375,
+          "right": 376,
+          "bottom": 77.9765625,
+          "left": 14
+        },
+        "font": "12px",
+        "color": "rgb(95, 104, 117)"
+      }
+    ],
+    "alerts": []
+  },
+  {
+    "id": "stocktake-detail-error-390",
+    "url": "http://localhost:8080/warehouse/stocktakes?detail=baf4fb86-410e-4f0c-8d9c-7bd518f29553",
+    "viewport": [
+      390,
+      844
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-Cbx1DdJw.js"
+    ],
+    "text": "新裴贸易\n业务管理系统\n导航\n\n业务模块\n\n库存盘点\n44\n盘点单列表\n新建盘点单\n\n按仓库与库位盘点，账面数为创建时快照，审批后按差异调整库存。\n\n全部状态\n查 询\n盘点单号\t仓库\t盘点日期\t明细数\t差异\t状态\t盘点人\t审批人\t\n\n盘点单号\n\t\n仓库\n\t\n盘点日期\n\t\n明细数\n\t\n差异\n\t\n状态\n\t\n盘点人\n\t\n审批人\n\t\n \n\nST-Z5VPWB\tQA261112 测试仓库 / QA261112-A01\t2026-11-12\t1\t-21\t已审批\tQA261112 测试经办\t演示业务主管\t\n查看\n共 1 条\n1\n库存盘点\n加载失败\n网络连接异常，请检查网络后重试\n重 试",
+    "rootOverflow": false,
+    "dialog": {
+      "x": 8,
+      "y": 108,
+      "width": 374,
+      "height": 191.140625,
+      "top": 108,
+      "right": 382,
+      "bottom": 299.140625,
+      "left": 8
+    },
+    "hints": [],
+    "alerts": [
+      "加载失败\n网络连接异常，请检查网络后重试\n重 试"
+    ]
+  },
+  {
+    "id": "stocktake-detail-retry-390",
+    "url": "http://localhost:8080/warehouse/stocktakes?detail=baf4fb86-410e-4f0c-8d9c-7bd518f29553",
+    "viewport": [
+      390,
+      844
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-Cbx1DdJw.js"
+    ],
+    "text": "新裴贸易\n业务管理系统\n导航\n\n业务模块\n\n库存盘点\n44\n盘点单列表\n新建盘点单\n\n按仓库与库位盘点，账面数为创建时快照，审批后按差异调整库存。\n\n全部状态\n查 询\n盘点单号\t仓库\t盘点日期\t明细数\t差异\t状态\t盘点人\t审批人\t\n\n盘点单号\n\t\n仓库\n\t\n盘点日期\n\t\n明细数\n\t\n差异\n\t\n状态\n\t\n盘点人\n\t\n审批人\n\t\n \n\nST-Z5VPWB\tQA261112 测试仓库 / QA261112-A01\t2026-11-12\t1\t-21\t已审批\tQA261112 测试经办\t演示业务主管\t\n查看\n共 1 条\n1\nST-Z5VPWB\n仓库：QA261112 测试仓库 / QA261112-A01\n盘点日期：2026-11-12\n状态：已审批\n盘点人：QA261112 测试经办\n审批人：演示业务主管\n差异：-21\n商品\t商品编码\t单位\t账面数\t实盘数\t差异\nQA261112 验收测试围巾\tQA261112-P01\tpcs\t100\t79\t-21",
+    "rootOverflow": false,
+    "dialog": {
+      "x": 8,
+      "y": 108,
+      "width": 374,
+      "height": 422.0703125,
+      "top": 108,
+      "right": 382,
+      "bottom": 530.0703125,
+      "left": 8
+    },
+    "hints": [],
+    "alerts": []
+  },
+  {
+    "id": "stocktake-detail-refresh-390",
+    "url": "http://localhost:8080/warehouse/stocktakes?detail=baf4fb86-410e-4f0c-8d9c-7bd518f29553",
+    "viewport": [
+      390,
+      844
+    ],
+    "bundle": [
+      "http://localhost:8080/assets/index-Cbx1DdJw.js"
+    ],
+    "text": "新裴贸易\n业务管理系统\n导航\n\n业务模块\n\n库存盘点\n44\n盘点单列表\n新建盘点单\n\n按仓库与库位盘点，账面数为创建时快照，审批后按差异调整库存。\n\n全部状态\n查 询\n盘点单号\t仓库\t盘点日期\t明细数\t差异\t状态\t盘点人\t审批人\t\n\n盘点单号\n\t\n仓库\n\t\n盘点日期\n\t\n明细数\n\t\n差异\n\t\n状态\n\t\n盘点人\n\t\n审批人\n\t\n \n\nST-Z5VPWB\tQA261112 测试仓库 / QA261112-A01\t2026-11-12\t1\t-21\t已审批\tQA261112 测试经办\t演示业务主管\t\n查看\n共 1 条\n1\nST-Z5VPWB\n仓库：QA261112 测试仓库 / QA261112-A01\n盘点日期：2026-11-12\n状态：已审批\n盘点人：QA261112 测试经办\n审批人：演示业务主管\n差异：-21\n商品\t商品编码\t单位\t账面数\t实盘数\t差异\nQA261112 验收测试围巾\tQA261112-P01\tpcs\t100\t79\t-21",
+    "rootOverflow": false,
+    "dialog": {
+      "x": 8,
+      "y": 108,
+      "width": 374,
+      "height": 422.0703125,
+      "top": 108,
+      "right": 382,
+      "bottom": 530.0703125,
+      "left": 8
+    },
+    "hints": [],
+    "alerts": []
+  }
+]

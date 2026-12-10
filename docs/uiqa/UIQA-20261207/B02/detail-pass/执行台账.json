@@ -1,0 +1,1532 @@
+[
+  {
+    "id": "sample-image-focus-1440",
+    "check": "D07/E06/G03",
+    "action": "样品 A 填写说明与接收方→返回列表→样品 B；B 填草稿后退出重开；焦点到原图链接并 Enter 打开",
+    "expected": "新对象/重开无旧草稿；原图正确加载",
+    "actual": "新对象/重开无旧草稿；原图正确加载",
+    "result": "通过",
+    "viewport": [
+      1440,
+      900
+    ],
+    "evidence": "draft-image-reverify.json",
+    "screenshot": "screenshots/sample-image-focus-1440.png",
+    "scope": "仅指定状态；不等于规范整项或整页通过"
+  },
+  {
+    "id": "sample-original-keyboard-1440",
+    "check": "D07/E06/G03",
+    "action": "样品 A 填写说明与接收方→返回列表→样品 B；B 填草稿后退出重开；焦点到原图链接并 Enter 打开",
+    "expected": "新对象/重开无旧草稿；原图正确加载",
+    "actual": "真实原图 640×640 已加载；手机显示 390×390，未上传/替换",
+    "result": "通过",
+    "viewport": [
+      1440,
+      900
+    ],
+    "evidence": "draft-image-reverify.json",
+    "screenshot": "screenshots/sample-original-keyboard-1440.png",
+    "scope": "仅指定状态；不等于规范整项或整页通过"
+  },
+  {
+    "id": "record-a-draft-1440",
+    "check": "D07/E06/G03",
+    "action": "样品 A 填写说明与接收方→返回列表→样品 B；B 填草稿后退出重开；焦点到原图链接并 Enter 打开",
+    "expected": "新对象/重开无旧草稿；原图正确加载",
+    "actual": "新对象/重开无旧草稿；原图正确加载",
+    "result": "通过",
+    "viewport": [
+      1440,
+      900
+    ],
+    "evidence": "draft-image-reverify.json",
+    "screenshot": "screenshots/record-a-draft-1440.png",
+    "scope": "仅指定状态；不等于规范整项或整页通过"
+  },
+  {
+    "id": "record-b-clean-1440",
+    "check": "D07/E06/G03",
+    "action": "样品 A 填写说明与接收方→返回列表→样品 B；B 填草稿后退出重开；焦点到原图链接并 Enter 打开",
+    "expected": "新对象/重开无旧草稿；原图正确加载",
+    "actual": "新对象/重开无旧草稿；原图正确加载",
+    "result": "通过",
+    "viewport": [
+      1440,
+      900
+    ],
+    "evidence": "draft-image-reverify.json",
+    "screenshot": "screenshots/record-b-clean-1440.png",
+    "scope": "仅指定状态；不等于规范整项或整页通过"
+  },
+  {
+    "id": "record-b-reopen-clean-1440",
+    "check": "D07/E06/G03",
+    "action": "样品 A 填写说明与接收方→返回列表→样品 B；B 填草稿后退出重开；焦点到原图链接并 Enter 打开",
+    "expected": "新对象/重开无旧草稿；原图正确加载",
+    "actual": "新对象/重开无旧草稿；原图正确加载",
+    "result": "通过",
+    "viewport": [
+      1440,
+      900
+    ],
+    "evidence": "draft-image-reverify.json",
+    "screenshot": "screenshots/record-b-reopen-clean-1440.png",
+    "scope": "仅指定状态；不等于规范整项或整页通过"
+  },
+  {
+    "id": "sample-image-focus-1280",
+    "check": "D07/E06/G03",
+    "action": "样品 A 填写说明与接收方→返回列表→样品 B；B 填草稿后退出重开；焦点到原图链接并 Enter 打开",
+    "expected": "新对象/重开无旧草稿；原图正确加载",
+    "actual": "新对象/重开无旧草稿；原图正确加载",
+    "result": "通过",
+    "viewport": [
+      1280,
+      720
+    ],
+    "evidence": "draft-image-reverify.json",
+    "screenshot": "screenshots/sample-image-focus-1280.png",
+    "scope": "仅指定状态；不等于规范整项或整页通过"
+  },
+  {
+    "id": "sample-original-keyboard-1280",
+    "check": "D07/E06/G03",
+    "action": "样品 A 填写说明与接收方→返回列表→样品 B；B 填草稿后退出重开；焦点到原图链接并 Enter 打开",
+    "expected": "新对象/重开无旧草稿；原图正确加载",
+    "actual": "真实原图 640×640 已加载；手机显示 390×390，未上传/替换",
+    "result": "通过",
+    "viewport": [
+      1280,
+      720
+    ],
+    "evidence": "draft-image-reverify.json",
+    "screenshot": "screenshots/sample-original-keyboard-1280.png",
+    "scope": "仅指定状态；不等于规范整项或整页通过"
+  },
+  {
+    "id": "record-a-draft-1280",
+    "check": "D07/E06/G03",
+    "action": "样品 A 填写说明与接收方→返回列表→样品 B；B 填草稿后退出重开；焦点到原图链接并 Enter 打开",
+    "expected": "新对象/重开无旧草稿；原图正确加载",
+    "actual": "新对象/重开无旧草稿；原图正确加载",
+    "result": "通过",
+    "viewport": [
+      1280,
+      720
+    ],
+    "evidence": "draft-image-reverify.json",
+    "screenshot": "screenshots/record-a-draft-1280.png",
+    "scope": "仅指定状态；不等于规范整项或整页通过"
+  },
+  {
+    "id": "record-b-clean-1280",
+    "check": "D07/E06/G03",
+    "action": "样品 A 填写说明与接收方→返回列表→样品 B；B 填草稿后退出重开；焦点到原图链接并 Enter 打开",
+    "expected": "新对象/重开无旧草稿；原图正确加载",
+    "actual": "新对象/重开无旧草稿；原图正确加载",
+    "result": "通过",
+    "viewport": [
+      1280,
+      720
+    ],
+    "evidence": "draft-image-reverify.json",
+    "screenshot": "screenshots/record-b-clean-1280.png",
+    "scope": "仅指定状态；不等于规范整项或整页通过"
+  },
+  {
+    "id": "record-b-reopen-clean-1280",
+    "check": "D07/E06/G03",
+    "action": "样品 A 填写说明与接收方→返回列表→样品 B；B 填草稿后退出重开；焦点到原图链接并 Enter 打开",
+    "expected": "新对象/重开无旧草稿；原图正确加载",
+    "actual": "新对象/重开无旧草稿；原图正确加载",
+    "result": "通过",
+    "viewport": [
+      1280,
+      720
+    ],
+    "evidence": "draft-image-reverify.json",
+    "screenshot": "screenshots/record-b-reopen-clean-1280.png",
+    "scope": "仅指定状态；不等于规范整项或整页通过"
+  },
+  {
+    "id": "sample-image-focus-390",
+    "check": "D07/E06/G03",
+    "action": "样品 A 填写说明与接收方→返回列表→样品 B；B 填草稿后退出重开；焦点到原图链接并 Enter 打开",
+    "expected": "新对象/重开无旧草稿；原图正确加载",
+    "actual": "新对象/重开无旧草稿；原图正确加载",
+    "result": "通过",
+    "viewport": [
+      390,
+      844
+    ],
+    "evidence": "draft-image-reverify.json",
+    "screenshot": "screenshots/sample-image-focus-390.png",
+    "scope": "仅指定状态；不等于规范整项或整页通过"
+  },
+  {
+    "id": "sample-original-keyboard-390",
+    "check": "D07/E06/G03",
+    "action": "样品 A 填写说明与接收方→返回列表→样品 B；B 填草稿后退出重开；焦点到原图链接并 Enter 打开",
+    "expected": "新对象/重开无旧草稿；原图正确加载",
+    "actual": "真实原图 640×640 已加载；手机显示 390×390，未上传/替换",
+    "result": "通过",
+    "viewport": [
+      390,
+      844
+    ],
+    "evidence": "draft-image-reverify.json",
+    "screenshot": "screenshots/sample-original-keyboard-390.png",
+    "scope": "仅指定状态；不等于规范整项或整页通过"
+  },
+  {
+    "id": "record-a-draft-390",
+    "check": "D07/E06/G03",
+    "action": "样品 A 填写说明与接收方→返回列表→样品 B；B 填草稿后退出重开；焦点到原图链接并 Enter 打开",
+    "expected": "新对象/重开无旧草稿；原图正确加载",
+    "actual": "新对象/重开无旧草稿；原图正确加载",
+    "result": "通过",
+    "viewport": [
+      390,
+      844
+    ],
+    "evidence": "draft-image-reverify.json",
+    "screenshot": "screenshots/record-a-draft-390.png",
+    "scope": "仅指定状态；不等于规范整项或整页通过"
+  },
+  {
+    "id": "record-b-clean-390",
+    "check": "D07/E06/G03",
+    "action": "样品 A 填写说明与接收方→返回列表→样品 B；B 填草稿后退出重开；焦点到原图链接并 Enter 打开",
+    "expected": "新对象/重开无旧草稿；原图正确加载",
+    "actual": "新对象/重开无旧草稿；原图正确加载",
+    "result": "通过",
+    "viewport": [
+      390,
+      844
+    ],
+    "evidence": "draft-image-reverify.json",
+    "screenshot": "screenshots/record-b-clean-390.png",
+    "scope": "仅指定状态；不等于规范整项或整页通过"
+  },
+  {
+    "id": "record-b-reopen-clean-390",
+    "check": "D07/E06/G03",
+    "action": "样品 A 填写说明与接收方→返回列表→样品 B；B 填草稿后退出重开；焦点到原图链接并 Enter 打开",
+    "expected": "新对象/重开无旧草稿；原图正确加载",
+    "actual": "新对象/重开无旧草稿；原图正确加载",
+    "result": "通过",
+    "viewport": [
+      390,
+      844
+    ],
+    "evidence": "draft-image-reverify.json",
+    "screenshot": "screenshots/record-b-reopen-clean-390.png",
+    "scope": "仅指定状态；不等于规范整项或整页通过"
+  },
+  {
+    "id": "conversion-contract-selected-1440",
+    "check": "D02/D03/D07",
+    "action": "选择与清空采购合同；打样三组草稿、寄样物流草稿填写后返回列表重开",
+    "expected": "合同号同步清空；打样草稿清空，物流恢复保存值",
+    "actual": "合同号同步清空；打样草稿清空，物流恢复保存值",
+    "result": "通过",
+    "viewport": [
+      1440,
+      900
+    ],
+    "evidence": "other-drafts-reverify.json",
+    "screenshot": "screenshots/conversion-contract-selected-1440.png",
+    "scope": "仅指定状态；不等于规范整项或整页通过"
+  },
+  {
+    "id": "conversion-contract-cleared-1440",
+    "check": "D02/D03/D07",
+    "action": "选择与清空采购合同；打样三组草稿、寄样物流草稿填写后返回列表重开",
+    "expected": "合同号同步清空；打样草稿清空，物流恢复保存值",
+    "actual": "合同号同步清空；打样草稿清空，物流恢复保存值",
+    "result": "通过",
+    "viewport": [
+      1440,
+      900
+    ],
+    "evidence": "other-drafts-reverify.json",
+    "screenshot": "screenshots/conversion-contract-cleared-1440.png",
+    "scope": "仅指定状态；不等于规范整项或整页通过"
+  },
+  {
+    "id": "request-drafts-entered-1440",
+    "check": "D02/D03/D07",
+    "action": "选择与清空采购合同；打样三组草稿、寄样物流草稿填写后返回列表重开",
+    "expected": "合同号同步清空；打样草稿清空，物流恢复保存值",
+    "actual": "合同号同步清空；打样草稿清空，物流恢复保存值",
+    "result": "通过",
+    "viewport": [
+      1440,
+      900
+    ],
+    "evidence": "other-drafts-reverify.json",
+    "screenshot": "screenshots/request-drafts-entered-1440.png",
+    "scope": "仅指定状态；不等于规范整项或整页通过"
+  },
+  {
+    "id": "request-drafts-cleared-1440",
+    "check": "D02/D03/D07",
+    "action": "选择与清空采购合同；打样三组草稿、寄样物流草稿填写后返回列表重开",
+    "expected": "合同号同步清空；打样草稿清空，物流恢复保存值",
+    "actual": "合同号同步清空；打样草稿清空，物流恢复保存值",
+    "result": "通过",
+    "viewport": [
+      1440,
+      900
+    ],
+    "evidence": "other-drafts-reverify.json",
+    "screenshot": "screenshots/request-drafts-cleared-1440.png",
+    "scope": "仅指定状态；不等于规范整项或整页通过"
+  },
+  {
+    "id": "delivery-tracking-draft-1440",
+    "check": "D02/D03/D07",
+    "action": "选择与清空采购合同；打样三组草稿、寄样物流草稿填写后返回列表重开",
+    "expected": "合同号同步清空；打样草稿清空，物流恢复保存值",
+    "actual": "合同号同步清空；打样草稿清空，物流恢复保存值",
+    "result": "通过",
+    "viewport": [
+      1440,
+      900
+    ],
+    "evidence": "other-drafts-reverify.json",
+    "screenshot": "screenshots/delivery-tracking-draft-1440.png",
+    "scope": "仅指定状态；不等于规范整项或整页通过"
+  },
+  {
+    "id": "delivery-tracking-restored-1440",
+    "check": "D02/D03/D07",
+    "action": "选择与清空采购合同；打样三组草稿、寄样物流草稿填写后返回列表重开",
+    "expected": "合同号同步清空；打样草稿清空，物流恢复保存值",
+    "actual": "合同号同步清空；打样草稿清空，物流恢复保存值",
+    "result": "通过",
+    "viewport": [
+      1440,
+      900
+    ],
+    "evidence": "other-drafts-reverify.json",
+    "screenshot": "screenshots/delivery-tracking-restored-1440.png",
+    "scope": "仅指定状态；不等于规范整项或整页通过"
+  },
+  {
+    "id": "conversion-contract-selected-1280",
+    "check": "D02/D03/D07",
+    "action": "选择与清空采购合同；打样三组草稿、寄样物流草稿填写后返回列表重开",
+    "expected": "合同号同步清空；打样草稿清空，物流恢复保存值",
+    "actual": "合同号同步清空；打样草稿清空，物流恢复保存值",
+    "result": "通过",
+    "viewport": [
+      1280,
+      720
+    ],
+    "evidence": "other-drafts-reverify.json",
+    "screenshot": "screenshots/conversion-contract-selected-1280.png",
+    "scope": "仅指定状态；不等于规范整项或整页通过"
+  },
+  {
+    "id": "conversion-contract-cleared-1280",
+    "check": "D02/D03/D07",
+    "action": "选择与清空采购合同；打样三组草稿、寄样物流草稿填写后返回列表重开",
+    "expected": "合同号同步清空；打样草稿清空，物流恢复保存值",
+    "actual": "合同号同步清空；打样草稿清空，物流恢复保存值",
+    "result": "通过",
+    "viewport": [
+      1280,
+      720
+    ],
+    "evidence": "other-drafts-reverify.json",
+    "screenshot": "screenshots/conversion-contract-cleared-1280.png",
+    "scope": "仅指定状态；不等于规范整项或整页通过"
+  },
+  {
+    "id": "request-drafts-entered-1280",
+    "check": "D02/D03/D07",
+    "action": "选择与清空采购合同；打样三组草稿、寄样物流草稿填写后返回列表重开",
+    "expected": "合同号同步清空；打样草稿清空，物流恢复保存值",
+    "actual": "合同号同步清空；打样草稿清空，物流恢复保存值",
+    "result": "通过",
+    "viewport": [
+      1280,
+      720
+    ],
+    "evidence": "other-drafts-reverify.json",
+    "screenshot": "screenshots/request-drafts-entered-1280.png",
+    "scope": "仅指定状态；不等于规范整项或整页通过"
+  },
+  {
+    "id": "request-drafts-cleared-1280",
+    "check": "D02/D03/D07",
+    "action": "选择与清空采购合同；打样三组草稿、寄样物流草稿填写后返回列表重开",
+    "expected": "合同号同步清空；打样草稿清空，物流恢复保存值",
+    "actual": "合同号同步清空；打样草稿清空，物流恢复保存值",
+    "result": "通过",
+    "viewport": [
+      1280,
+      720
+    ],
+    "evidence": "other-drafts-reverify.json",
+    "screenshot": "screenshots/request-drafts-cleared-1280.png",
+    "scope": "仅指定状态；不等于规范整项或整页通过"
+  },
+  {
+    "id": "delivery-tracking-draft-1280",
+    "check": "D02/D03/D07",
+    "action": "选择与清空采购合同；打样三组草稿、寄样物流草稿填写后返回列表重开",
+    "expected": "合同号同步清空；打样草稿清空，物流恢复保存值",
+    "actual": "合同号同步清空；打样草稿清空，物流恢复保存值",
+    "result": "通过",
+    "viewport": [
+      1280,
+      720
+    ],
+    "evidence": "other-drafts-reverify.json",
+    "screenshot": "screenshots/delivery-tracking-draft-1280.png",
+    "scope": "仅指定状态；不等于规范整项或整页通过"
+  },
+  {
+    "id": "delivery-tracking-restored-1280",
+    "check": "D02/D03/D07",
+    "action": "选择与清空采购合同；打样三组草稿、寄样物流草稿填写后返回列表重开",
+    "expected": "合同号同步清空；打样草稿清空，物流恢复保存值",
+    "actual": "合同号同步清空；打样草稿清空，物流恢复保存值",
+    "result": "通过",
+    "viewport": [
+      1280,
+      720
+    ],
+    "evidence": "other-drafts-reverify.json",
+    "screenshot": "screenshots/delivery-tracking-restored-1280.png",
+    "scope": "仅指定状态；不等于规范整项或整页通过"
+  },
+  {
+    "id": "conversion-contract-selected-390",
+    "check": "D02/D03/D07",
+    "action": "选择与清空采购合同；打样三组草稿、寄样物流草稿填写后返回列表重开",
+    "expected": "合同号同步清空；打样草稿清空，物流恢复保存值",
+    "actual": "合同号同步清空；打样草稿清空，物流恢复保存值",
+    "result": "通过",
+    "viewport": [
+      390,
+      844
+    ],
+    "evidence": "other-drafts-reverify.json",
+    "screenshot": "screenshots/conversion-contract-selected-390.png",
+    "scope": "仅指定状态；不等于规范整项或整页通过"
+  },
+  {
+    "id": "conversion-contract-cleared-390",
+    "check": "D02/D03/D07",
+    "action": "选择与清空采购合同；打样三组草稿、寄样物流草稿填写后返回列表重开",
+    "expected": "合同号同步清空；打样草稿清空，物流恢复保存值",
+    "actual": "合同号同步清空；打样草稿清空，物流恢复保存值",
+    "result": "通过",
+    "viewport": [
+      390,
+      844
+    ],
+    "evidence": "other-drafts-reverify.json",
+    "screenshot": "screenshots/conversion-contract-cleared-390.png",
+    "scope": "仅指定状态；不等于规范整项或整页通过"
+  },
+  {
+    "id": "request-drafts-entered-390",
+    "check": "D02/D03/D07",
+    "action": "选择与清空采购合同；打样三组草稿、寄样物流草稿填写后返回列表重开",
+    "expected": "合同号同步清空；打样草稿清空，物流恢复保存值",
+    "actual": "合同号同步清空；打样草稿清空，物流恢复保存值",
+    "result": "通过",
+    "viewport": [
+      390,
+      844
+    ],
+    "evidence": "other-drafts-reverify.json",
+    "screenshot": "screenshots/request-drafts-entered-390.png",
+    "scope": "仅指定状态；不等于规范整项或整页通过"
+  },
+  {
+    "id": "request-drafts-cleared-390",
+    "check": "D02/D03/D07",
+    "action": "选择与清空采购合同；打样三组草稿、寄样物流草稿填写后返回列表重开",
+    "expected": "合同号同步清空；打样草稿清空，物流恢复保存值",
+    "actual": "合同号同步清空；打样草稿清空，物流恢复保存值",
+    "result": "通过",
+    "viewport": [
+      390,
+      844
+    ],
+    "evidence": "other-drafts-reverify.json",
+    "screenshot": "screenshots/request-drafts-cleared-390.png",
+    "scope": "仅指定状态；不等于规范整项或整页通过"
+  },
+  {
+    "id": "delivery-tracking-draft-390",
+    "check": "D02/D03/D07",
+    "action": "选择与清空采购合同；打样三组草稿、寄样物流草稿填写后返回列表重开",
+    "expected": "合同号同步清空；打样草稿清空，物流恢复保存值",
+    "actual": "合同号同步清空；打样草稿清空，物流恢复保存值",
+    "result": "通过",
+    "viewport": [
+      390,
+      844
+    ],
+    "evidence": "other-drafts-reverify.json",
+    "screenshot": "screenshots/delivery-tracking-draft-390.png",
+    "scope": "仅指定状态；不等于规范整项或整页通过"
+  },
+  {
+    "id": "delivery-tracking-restored-390",
+    "check": "D02/D03/D07",
+    "action": "选择与清空采购合同；打样三组草稿、寄样物流草稿填写后返回列表重开",
+    "expected": "合同号同步清空；打样草稿清空，物流恢复保存值",
+    "actual": "合同号同步清空；打样草稿清空，物流恢复保存值",
+    "result": "通过",
+    "viewport": [
+      390,
+      844
+    ],
+    "evidence": "other-drafts-reverify.json",
+    "screenshot": "screenshots/delivery-tracking-restored-390.png",
+    "scope": "仅指定状态；不等于规范整项或整页通过"
+  },
+  {
+    "id": "delivery-export-scope-1440-keyword-independent",
+    "check": "A03/F02",
+    "action": "关键词无匹配时导出；再加无匹配快递条件导出；清空恢复",
+    "expected": "范围说明明确，文件与指定导出范围相符",
+    "actual": "下载 CSV 1 行数据；当前界面明确说明关键词独立、快递条件参与导出",
+    "result": "通过",
+    "viewport": [
+      1440,
+      900
+    ],
+    "evidence": "export-scope-reverify.json",
+    "screenshot": "screenshots/delivery-export-scope-1440-keyword-independent.png",
+    "scope": "仅指定状态；不等于规范整项或整页通过"
+  },
+  {
+    "id": "delivery-export-scope-1440-courier-empty",
+    "check": "A03/F02",
+    "action": "关键词无匹配时导出；再加无匹配快递条件导出；清空恢复",
+    "expected": "范围说明明确，文件与指定导出范围相符",
+    "actual": "下载 CSV 0 行数据；当前界面明确说明关键词独立、快递条件参与导出",
+    "result": "通过",
+    "viewport": [
+      1440,
+      900
+    ],
+    "evidence": "export-scope-reverify.json",
+    "screenshot": "screenshots/delivery-export-scope-1440-courier-empty.png",
+    "scope": "仅指定状态；不等于规范整项或整页通过"
+  },
+  {
+    "id": "delivery-export-scope-1280-keyword-independent",
+    "check": "A03/F02",
+    "action": "关键词无匹配时导出；再加无匹配快递条件导出；清空恢复",
+    "expected": "范围说明明确，文件与指定导出范围相符",
+    "actual": "下载 CSV 1 行数据；当前界面明确说明关键词独立、快递条件参与导出",
+    "result": "通过",
+    "viewport": [
+      1280,
+      720
+    ],
+    "evidence": "export-scope-reverify.json",
+    "screenshot": "screenshots/delivery-export-scope-1280-keyword-independent.png",
+    "scope": "仅指定状态；不等于规范整项或整页通过"
+  },
+  {
+    "id": "delivery-export-scope-1280-courier-empty",
+    "check": "A03/F02",
+    "action": "关键词无匹配时导出；再加无匹配快递条件导出；清空恢复",
+    "expected": "范围说明明确，文件与指定导出范围相符",
+    "actual": "下载 CSV 0 行数据；当前界面明确说明关键词独立、快递条件参与导出",
+    "result": "通过",
+    "viewport": [
+      1280,
+      720
+    ],
+    "evidence": "export-scope-reverify.json",
+    "screenshot": "screenshots/delivery-export-scope-1280-courier-empty.png",
+    "scope": "仅指定状态；不等于规范整项或整页通过"
+  },
+  {
+    "id": "delivery-export-scope-390-keyword-independent",
+    "check": "A03/F02",
+    "action": "关键词无匹配时导出；再加无匹配快递条件导出；清空恢复",
+    "expected": "范围说明明确，文件与指定导出范围相符",
+    "actual": "下载 CSV 1 行数据；当前界面明确说明关键词独立、快递条件参与导出",
+    "result": "通过",
+    "viewport": [
+      390,
+      844
+    ],
+    "evidence": "export-scope-reverify.json",
+    "screenshot": "screenshots/delivery-export-scope-390-keyword-independent.png",
+    "scope": "仅指定状态；不等于规范整项或整页通过"
+  },
+  {
+    "id": "delivery-export-scope-390-courier-empty",
+    "check": "A03/F02",
+    "action": "关键词无匹配时导出；再加无匹配快递条件导出；清空恢复",
+    "expected": "范围说明明确，文件与指定导出范围相符",
+    "actual": "下载 CSV 0 行数据；当前界面明确说明关键词独立、快递条件参与导出",
+    "result": "通过",
+    "viewport": [
+      390,
+      844
+    ],
+    "evidence": "export-scope-reverify.json",
+    "screenshot": "screenshots/delivery-export-scope-390-courier-empty.png",
+    "scope": "仅指定状态；不等于规范整项或整页通过"
+  },
+  {
+    "id": "sample-records-secondary-end-0-1440",
+    "check": "C07/G01",
+    "action": "三档进入详情，逐个滚到二级表格末列与页面下段",
+    "expected": "末列可见，无整页横向溢出",
+    "actual": "末列已达；当前宽度无需横向滚动；整页未横向溢出",
+    "result": "通过",
+    "viewport": [
+      1440,
+      900
+    ],
+    "evidence": "secondary-tables-reverify.json",
+    "screenshot": "screenshots/sample-records-secondary-end-0-1440.png",
+    "scope": "仅指定状态；不等于规范整项或整页通过"
+  },
+  {
+    "id": "sample-records-secondary-end-1-1440",
+    "check": "C07/G01",
+    "action": "三档进入详情，逐个滚到二级表格末列与页面下段",
+    "expected": "末列可见，无整页横向溢出",
+    "actual": "末列已达；当前宽度无需横向滚动；整页未横向溢出",
+    "result": "通过",
+    "viewport": [
+      1440,
+      900
+    ],
+    "evidence": "secondary-tables-reverify.json",
+    "screenshot": "screenshots/sample-records-secondary-end-1-1440.png",
+    "scope": "仅指定状态；不等于规范整项或整页通过"
+  },
+  {
+    "id": "sample-records-secondary-end-2-1440",
+    "check": "C07/G01",
+    "action": "三档进入详情，逐个滚到二级表格末列与页面下段",
+    "expected": "末列可见，无整页横向溢出",
+    "actual": "末列已达；当前宽度无需横向滚动；整页未横向溢出",
+    "result": "通过",
+    "viewport": [
+      1440,
+      900
+    ],
+    "evidence": "secondary-tables-reverify.json",
+    "screenshot": "screenshots/sample-records-secondary-end-2-1440.png",
+    "scope": "仅指定状态；不等于规范整项或整页通过"
+  },
+  {
+    "id": "sample-records-secondary-end-3-1440",
+    "check": "C07/G01",
+    "action": "三档进入详情，逐个滚到二级表格末列与页面下段",
+    "expected": "末列可见，无整页横向溢出",
+    "actual": "末列已达；当前宽度无需横向滚动；整页未横向溢出",
+    "result": "通过",
+    "viewport": [
+      1440,
+      900
+    ],
+    "evidence": "secondary-tables-reverify.json",
+    "screenshot": "screenshots/sample-records-secondary-end-3-1440.png",
+    "scope": "仅指定状态；不等于规范整项或整页通过"
+  },
+  {
+    "id": "sample-requests-secondary-end-0-1440",
+    "check": "C07/G01",
+    "action": "三档进入详情，逐个滚到二级表格末列与页面下段",
+    "expected": "末列可见，无整页横向溢出",
+    "actual": "末列已达；当前宽度无需横向滚动；整页未横向溢出",
+    "result": "通过",
+    "viewport": [
+      1440,
+      900
+    ],
+    "evidence": "secondary-tables-reverify.json",
+    "screenshot": "screenshots/sample-requests-secondary-end-0-1440.png",
+    "scope": "仅指定状态；不等于规范整项或整页通过"
+  },
+  {
+    "id": "sample-requests-secondary-end-1-1440",
+    "check": "C07/G01",
+    "action": "三档进入详情，逐个滚到二级表格末列与页面下段",
+    "expected": "末列可见，无整页横向溢出",
+    "actual": "末列已达；当前宽度无需横向滚动；整页未横向溢出",
+    "result": "通过",
+    "viewport": [
+      1440,
+      900
+    ],
+    "evidence": "secondary-tables-reverify.json",
+    "screenshot": "screenshots/sample-requests-secondary-end-1-1440.png",
+    "scope": "仅指定状态；不等于规范整项或整页通过"
+  },
+  {
+    "id": "sample-requests-secondary-end-2-1440",
+    "check": "C07/G01",
+    "action": "三档进入详情，逐个滚到二级表格末列与页面下段",
+    "expected": "末列可见，无整页横向溢出",
+    "actual": "末列已达；当前宽度无需横向滚动；整页未横向溢出",
+    "result": "通过",
+    "viewport": [
+      1440,
+      900
+    ],
+    "evidence": "secondary-tables-reverify.json",
+    "screenshot": "screenshots/sample-requests-secondary-end-2-1440.png",
+    "scope": "仅指定状态；不等于规范整项或整页通过"
+  },
+  {
+    "id": "sample-deliveries-secondary-end-0-1440",
+    "check": "C07/G01",
+    "action": "三档进入详情，逐个滚到二级表格末列与页面下段",
+    "expected": "末列可见，无整页横向溢出",
+    "actual": "末列已达；当前宽度无需横向滚动；整页未横向溢出",
+    "result": "通过",
+    "viewport": [
+      1440,
+      900
+    ],
+    "evidence": "secondary-tables-reverify.json",
+    "screenshot": "screenshots/sample-deliveries-secondary-end-0-1440.png",
+    "scope": "仅指定状态；不等于规范整项或整页通过"
+  },
+  {
+    "id": "sample-deliveries-secondary-end-1-1440",
+    "check": "C07/G01",
+    "action": "三档进入详情，逐个滚到二级表格末列与页面下段",
+    "expected": "末列可见，无整页横向溢出",
+    "actual": "末列已达；当前宽度无需横向滚动；整页未横向溢出",
+    "result": "通过",
+    "viewport": [
+      1440,
+      900
+    ],
+    "evidence": "secondary-tables-reverify.json",
+    "screenshot": "screenshots/sample-deliveries-secondary-end-1-1440.png",
+    "scope": "仅指定状态；不等于规范整项或整页通过"
+  },
+  {
+    "id": "sample-deliveries-secondary-end-2-1440",
+    "check": "C07/G01",
+    "action": "三档进入详情，逐个滚到二级表格末列与页面下段",
+    "expected": "末列可见，无整页横向溢出",
+    "actual": "末列已达；当前宽度无需横向滚动；整页未横向溢出",
+    "result": "通过",
+    "viewport": [
+      1440,
+      900
+    ],
+    "evidence": "secondary-tables-reverify.json",
+    "screenshot": "screenshots/sample-deliveries-secondary-end-2-1440.png",
+    "scope": "仅指定状态；不等于规范整项或整页通过"
+  },
+  {
+    "id": "sample-deliveries-secondary-end-3-1440",
+    "check": "C07/G01",
+    "action": "三档进入详情，逐个滚到二级表格末列与页面下段",
+    "expected": "末列可见，无整页横向溢出",
+    "actual": "末列已达；当前宽度无需横向滚动；整页未横向溢出",
+    "result": "通过",
+    "viewport": [
+      1440,
+      900
+    ],
+    "evidence": "secondary-tables-reverify.json",
+    "screenshot": "screenshots/sample-deliveries-secondary-end-3-1440.png",
+    "scope": "仅指定状态；不等于规范整项或整页通过"
+  },
+  {
+    "id": "sample-deliveries-secondary-end-4-1440",
+    "check": "C07/G01",
+    "action": "三档进入详情，逐个滚到二级表格末列与页面下段",
+    "expected": "末列可见，无整页横向溢出",
+    "actual": "末列已达；当前宽度无需横向滚动；整页未横向溢出",
+    "result": "通过",
+    "viewport": [
+      1440,
+      900
+    ],
+    "evidence": "secondary-tables-reverify.json",
+    "screenshot": "screenshots/sample-deliveries-secondary-end-4-1440.png",
+    "scope": "仅指定状态；不等于规范整项或整页通过"
+  },
+  {
+    "id": "sample-deliveries-secondary-end-5-1440",
+    "check": "C07/G01",
+    "action": "三档进入详情，逐个滚到二级表格末列与页面下段",
+    "expected": "末列可见，无整页横向溢出",
+    "actual": "末列已达；当前宽度无需横向滚动；整页未横向溢出",
+    "result": "通过",
+    "viewport": [
+      1440,
+      900
+    ],
+    "evidence": "secondary-tables-reverify.json",
+    "screenshot": "screenshots/sample-deliveries-secondary-end-5-1440.png",
+    "scope": "仅指定状态；不等于规范整项或整页通过"
+  },
+  {
+    "id": "sample-deliveries-secondary-end-6-1440",
+    "check": "C07/G01",
+    "action": "三档进入详情，逐个滚到二级表格末列与页面下段",
+    "expected": "末列可见，无整页横向溢出",
+    "actual": "末列已达；当前宽度无需横向滚动；整页未横向溢出",
+    "result": "通过",
+    "viewport": [
+      1440,
+      900
+    ],
+    "evidence": "secondary-tables-reverify.json",
+    "screenshot": "screenshots/sample-deliveries-secondary-end-6-1440.png",
+    "scope": "仅指定状态；不等于规范整项或整页通过"
+  },
+  {
+    "id": "sample-deliveries-secondary-end-7-1440",
+    "check": "C07/G01",
+    "action": "三档进入详情，逐个滚到二级表格末列与页面下段",
+    "expected": "末列可见，无整页横向溢出",
+    "actual": "末列已达；当前宽度无需横向滚动；整页未横向溢出",
+    "result": "通过",
+    "viewport": [
+      1440,
+      900
+    ],
+    "evidence": "secondary-tables-reverify.json",
+    "screenshot": "screenshots/sample-deliveries-secondary-end-7-1440.png",
+    "scope": "仅指定状态；不等于规范整项或整页通过"
+  },
+  {
+    "id": "sample-records-secondary-end-0-1280",
+    "check": "C07/G01",
+    "action": "三档进入详情，逐个滚到二级表格末列与页面下段",
+    "expected": "末列可见，无整页横向溢出",
+    "actual": "末列已达；当前宽度无需横向滚动；整页未横向溢出",
+    "result": "通过",
+    "viewport": [
+      1280,
+      720
+    ],
+    "evidence": "secondary-tables-reverify.json",
+    "screenshot": "screenshots/sample-records-secondary-end-0-1280.png",
+    "scope": "仅指定状态；不等于规范整项或整页通过"
+  },
+  {
+    "id": "sample-records-secondary-end-1-1280",
+    "check": "C07/G01",
+    "action": "三档进入详情，逐个滚到二级表格末列与页面下段",
+    "expected": "末列可见，无整页横向溢出",
+    "actual": "末列已达；当前宽度无需横向滚动；整页未横向溢出",
+    "result": "通过",
+    "viewport": [
+      1280,
+      720
+    ],
+    "evidence": "secondary-tables-reverify.json",
+    "screenshot": "screenshots/sample-records-secondary-end-1-1280.png",
+    "scope": "仅指定状态；不等于规范整项或整页通过"
+  },
+  {
+    "id": "sample-records-secondary-end-2-1280",
+    "check": "C07/G01",
+    "action": "三档进入详情，逐个滚到二级表格末列与页面下段",
+    "expected": "末列可见，无整页横向溢出",
+    "actual": "末列已达；当前宽度无需横向滚动；整页未横向溢出",
+    "result": "通过",
+    "viewport": [
+      1280,
+      720
+    ],
+    "evidence": "secondary-tables-reverify.json",
+    "screenshot": "screenshots/sample-records-secondary-end-2-1280.png",
+    "scope": "仅指定状态；不等于规范整项或整页通过"
+  },
+  {
+    "id": "sample-records-secondary-end-3-1280",
+    "check": "C07/G01",
+    "action": "三档进入详情，逐个滚到二级表格末列与页面下段",
+    "expected": "末列可见，无整页横向溢出",
+    "actual": "末列已达；当前宽度无需横向滚动；整页未横向溢出",
+    "result": "通过",
+    "viewport": [
+      1280,
+      720
+    ],
+    "evidence": "secondary-tables-reverify.json",
+    "screenshot": "screenshots/sample-records-secondary-end-3-1280.png",
+    "scope": "仅指定状态；不等于规范整项或整页通过"
+  },
+  {
+    "id": "sample-requests-secondary-end-0-1280",
+    "check": "C07/G01",
+    "action": "三档进入详情，逐个滚到二级表格末列与页面下段",
+    "expected": "末列可见，无整页横向溢出",
+    "actual": "末列已达；当前宽度无需横向滚动；整页未横向溢出",
+    "result": "通过",
+    "viewport": [
+      1280,
+      720
+    ],
+    "evidence": "secondary-tables-reverify.json",
+    "screenshot": "screenshots/sample-requests-secondary-end-0-1280.png",
+    "scope": "仅指定状态；不等于规范整项或整页通过"
+  },
+  {
+    "id": "sample-requests-secondary-end-1-1280",
+    "check": "C07/G01",
+    "action": "三档进入详情，逐个滚到二级表格末列与页面下段",
+    "expected": "末列可见，无整页横向溢出",
+    "actual": "末列已达；当前宽度无需横向滚动；整页未横向溢出",
+    "result": "通过",
+    "viewport": [
+      1280,
+      720
+    ],
+    "evidence": "secondary-tables-reverify.json",
+    "screenshot": "screenshots/sample-requests-secondary-end-1-1280.png",
+    "scope": "仅指定状态；不等于规范整项或整页通过"
+  },
+  {
+    "id": "sample-requests-secondary-end-2-1280",
+    "check": "C07/G01",
+    "action": "三档进入详情，逐个滚到二级表格末列与页面下段",
+    "expected": "末列可见，无整页横向溢出",
+    "actual": "末列已达；当前宽度无需横向滚动；整页未横向溢出",
+    "result": "通过",
+    "viewport": [
+      1280,
+      720
+    ],
+    "evidence": "secondary-tables-reverify.json",
+    "screenshot": "screenshots/sample-requests-secondary-end-2-1280.png",
+    "scope": "仅指定状态；不等于规范整项或整页通过"
+  },
+  {
+    "id": "sample-deliveries-secondary-end-0-1280",
+    "check": "C07/G01",
+    "action": "三档进入详情，逐个滚到二级表格末列与页面下段",
+    "expected": "末列可见，无整页横向溢出",
+    "actual": "末列已达；当前宽度无需横向滚动；整页未横向溢出",
+    "result": "通过",
+    "viewport": [
+      1280,
+      720
+    ],
+    "evidence": "secondary-tables-reverify.json",
+    "screenshot": "screenshots/sample-deliveries-secondary-end-0-1280.png",
+    "scope": "仅指定状态；不等于规范整项或整页通过"
+  },
+  {
+    "id": "sample-deliveries-secondary-end-1-1280",
+    "check": "C07/G01",
+    "action": "三档进入详情，逐个滚到二级表格末列与页面下段",
+    "expected": "末列可见，无整页横向溢出",
+    "actual": "末列已达；当前宽度无需横向滚动；整页未横向溢出",
+    "result": "通过",
+    "viewport": [
+      1280,
+      720
+    ],
+    "evidence": "secondary-tables-reverify.json",
+    "screenshot": "screenshots/sample-deliveries-secondary-end-1-1280.png",
+    "scope": "仅指定状态；不等于规范整项或整页通过"
+  },
+  {
+    "id": "sample-deliveries-secondary-end-2-1280",
+    "check": "C07/G01",
+    "action": "三档进入详情，逐个滚到二级表格末列与页面下段",
+    "expected": "末列可见，无整页横向溢出",
+    "actual": "末列已达；当前宽度无需横向滚动；整页未横向溢出",
+    "result": "通过",
+    "viewport": [
+      1280,
+      720
+    ],
+    "evidence": "secondary-tables-reverify.json",
+    "screenshot": "screenshots/sample-deliveries-secondary-end-2-1280.png",
+    "scope": "仅指定状态；不等于规范整项或整页通过"
+  },
+  {
+    "id": "sample-deliveries-secondary-end-3-1280",
+    "check": "C07/G01",
+    "action": "三档进入详情，逐个滚到二级表格末列与页面下段",
+    "expected": "末列可见，无整页横向溢出",
+    "actual": "末列已达；当前宽度无需横向滚动；整页未横向溢出",
+    "result": "通过",
+    "viewport": [
+      1280,
+      720
+    ],
+    "evidence": "secondary-tables-reverify.json",
+    "screenshot": "screenshots/sample-deliveries-secondary-end-3-1280.png",
+    "scope": "仅指定状态；不等于规范整项或整页通过"
+  },
+  {
+    "id": "sample-deliveries-secondary-end-4-1280",
+    "check": "C07/G01",
+    "action": "三档进入详情，逐个滚到二级表格末列与页面下段",
+    "expected": "末列可见，无整页横向溢出",
+    "actual": "末列已达；当前宽度无需横向滚动；整页未横向溢出",
+    "result": "通过",
+    "viewport": [
+      1280,
+      720
+    ],
+    "evidence": "secondary-tables-reverify.json",
+    "screenshot": "screenshots/sample-deliveries-secondary-end-4-1280.png",
+    "scope": "仅指定状态；不等于规范整项或整页通过"
+  },
+  {
+    "id": "sample-deliveries-secondary-end-5-1280",
+    "check": "C07/G01",
+    "action": "三档进入详情，逐个滚到二级表格末列与页面下段",
+    "expected": "末列可见，无整页横向溢出",
+    "actual": "末列已达；当前宽度无需横向滚动；整页未横向溢出",
+    "result": "通过",
+    "viewport": [
+      1280,
+      720
+    ],
+    "evidence": "secondary-tables-reverify.json",
+    "screenshot": "screenshots/sample-deliveries-secondary-end-5-1280.png",
+    "scope": "仅指定状态；不等于规范整项或整页通过"
+  },
+  {
+    "id": "sample-deliveries-secondary-end-6-1280",
+    "check": "C07/G01",
+    "action": "三档进入详情，逐个滚到二级表格末列与页面下段",
+    "expected": "末列可见，无整页横向溢出",
+    "actual": "末列已达；当前宽度无需横向滚动；整页未横向溢出",
+    "result": "通过",
+    "viewport": [
+      1280,
+      720
+    ],
+    "evidence": "secondary-tables-reverify.json",
+    "screenshot": "screenshots/sample-deliveries-secondary-end-6-1280.png",
+    "scope": "仅指定状态；不等于规范整项或整页通过"
+  },
+  {
+    "id": "sample-deliveries-secondary-end-7-1280",
+    "check": "C07/G01",
+    "action": "三档进入详情，逐个滚到二级表格末列与页面下段",
+    "expected": "末列可见，无整页横向溢出",
+    "actual": "末列已达；当前宽度无需横向滚动；整页未横向溢出",
+    "result": "通过",
+    "viewport": [
+      1280,
+      720
+    ],
+    "evidence": "secondary-tables-reverify.json",
+    "screenshot": "screenshots/sample-deliveries-secondary-end-7-1280.png",
+    "scope": "仅指定状态；不等于规范整项或整页通过"
+  },
+  {
+    "id": "sample-records-secondary-end-0-390",
+    "check": "C07/G01",
+    "action": "三档进入详情，逐个滚到二级表格末列与页面下段",
+    "expected": "末列可见，无整页横向溢出",
+    "actual": "末列已达；局部横向滚动 196/196；整页未横向溢出",
+    "result": "通过",
+    "viewport": [
+      390,
+      844
+    ],
+    "evidence": "secondary-tables-reverify.json",
+    "screenshot": "screenshots/sample-records-secondary-end-0-390.png",
+    "scope": "仅指定状态；不等于规范整项或整页通过"
+  },
+  {
+    "id": "sample-records-secondary-end-1-390",
+    "check": "C07/G01",
+    "action": "三档进入详情，逐个滚到二级表格末列与页面下段",
+    "expected": "末列可见，无整页横向溢出",
+    "actual": "末列已达；局部横向滚动 196/196；整页未横向溢出",
+    "result": "通过",
+    "viewport": [
+      390,
+      844
+    ],
+    "evidence": "secondary-tables-reverify.json",
+    "screenshot": "screenshots/sample-records-secondary-end-1-390.png",
+    "scope": "仅指定状态；不等于规范整项或整页通过"
+  },
+  {
+    "id": "sample-records-secondary-end-2-390",
+    "check": "C07/G01",
+    "action": "三档进入详情，逐个滚到二级表格末列与页面下段",
+    "expected": "末列可见，无整页横向溢出",
+    "actual": "末列已达；局部横向滚动 196/196；整页未横向溢出",
+    "result": "通过",
+    "viewport": [
+      390,
+      844
+    ],
+    "evidence": "secondary-tables-reverify.json",
+    "screenshot": "screenshots/sample-records-secondary-end-2-390.png",
+    "scope": "仅指定状态；不等于规范整项或整页通过"
+  },
+  {
+    "id": "sample-records-secondary-end-3-390",
+    "check": "C07/G01",
+    "action": "三档进入详情，逐个滚到二级表格末列与页面下段",
+    "expected": "末列可见，无整页横向溢出",
+    "actual": "末列已达；局部横向滚动 196/196；整页未横向溢出",
+    "result": "通过",
+    "viewport": [
+      390,
+      844
+    ],
+    "evidence": "secondary-tables-reverify.json",
+    "screenshot": "screenshots/sample-records-secondary-end-3-390.png",
+    "scope": "仅指定状态；不等于规范整项或整页通过"
+  },
+  {
+    "id": "sample-requests-secondary-end-0-390",
+    "check": "C07/G01",
+    "action": "三档进入详情，逐个滚到二级表格末列与页面下段",
+    "expected": "末列可见，无整页横向溢出",
+    "actual": "末列已达；局部横向滚动 196/196；整页未横向溢出",
+    "result": "通过",
+    "viewport": [
+      390,
+      844
+    ],
+    "evidence": "secondary-tables-reverify.json",
+    "screenshot": "screenshots/sample-requests-secondary-end-0-390.png",
+    "scope": "仅指定状态；不等于规范整项或整页通过"
+  },
+  {
+    "id": "sample-requests-secondary-end-1-390",
+    "check": "C07/G01",
+    "action": "三档进入详情，逐个滚到二级表格末列与页面下段",
+    "expected": "末列可见，无整页横向溢出",
+    "actual": "末列已达；局部横向滚动 196/196；整页未横向溢出",
+    "result": "通过",
+    "viewport": [
+      390,
+      844
+    ],
+    "evidence": "secondary-tables-reverify.json",
+    "screenshot": "screenshots/sample-requests-secondary-end-1-390.png",
+    "scope": "仅指定状态；不等于规范整项或整页通过"
+  },
+  {
+    "id": "sample-requests-secondary-end-2-390",
+    "check": "C07/G01",
+    "action": "三档进入详情，逐个滚到二级表格末列与页面下段",
+    "expected": "末列可见，无整页横向溢出",
+    "actual": "末列已达；局部横向滚动 196/196；整页未横向溢出",
+    "result": "通过",
+    "viewport": [
+      390,
+      844
+    ],
+    "evidence": "secondary-tables-reverify.json",
+    "screenshot": "screenshots/sample-requests-secondary-end-2-390.png",
+    "scope": "仅指定状态；不等于规范整项或整页通过"
+  },
+  {
+    "id": "sample-deliveries-secondary-end-0-390",
+    "check": "C07/G01",
+    "action": "三档进入详情，逐个滚到二级表格末列与页面下段",
+    "expected": "末列可见，无整页横向溢出",
+    "actual": "末列已达；局部横向滚动 196/196；整页未横向溢出",
+    "result": "通过",
+    "viewport": [
+      390,
+      844
+    ],
+    "evidence": "secondary-tables-reverify.json",
+    "screenshot": "screenshots/sample-deliveries-secondary-end-0-390.png",
+    "scope": "仅指定状态；不等于规范整项或整页通过"
+  },
+  {
+    "id": "sample-deliveries-secondary-end-1-390",
+    "check": "C07/G01",
+    "action": "三档进入详情，逐个滚到二级表格末列与页面下段",
+    "expected": "末列可见，无整页横向溢出",
+    "actual": "末列已达；局部横向滚动 196/196；整页未横向溢出",
+    "result": "通过",
+    "viewport": [
+      390,
+      844
+    ],
+    "evidence": "secondary-tables-reverify.json",
+    "screenshot": "screenshots/sample-deliveries-secondary-end-1-390.png",
+    "scope": "仅指定状态；不等于规范整项或整页通过"
+  },
+  {
+    "id": "sample-deliveries-secondary-end-2-390",
+    "check": "C07/G01",
+    "action": "三档进入详情，逐个滚到二级表格末列与页面下段",
+    "expected": "末列可见，无整页横向溢出",
+    "actual": "末列已达；局部横向滚动 196/196；整页未横向溢出",
+    "result": "通过",
+    "viewport": [
+      390,
+      844
+    ],
+    "evidence": "secondary-tables-reverify.json",
+    "screenshot": "screenshots/sample-deliveries-secondary-end-2-390.png",
+    "scope": "仅指定状态；不等于规范整项或整页通过"
+  },
+  {
+    "id": "sample-deliveries-secondary-end-3-390",
+    "check": "C07/G01",
+    "action": "三档进入详情，逐个滚到二级表格末列与页面下段",
+    "expected": "末列可见，无整页横向溢出",
+    "actual": "末列已达；局部横向滚动 196/196；整页未横向溢出",
+    "result": "通过",
+    "viewport": [
+      390,
+      844
+    ],
+    "evidence": "secondary-tables-reverify.json",
+    "screenshot": "screenshots/sample-deliveries-secondary-end-3-390.png",
+    "scope": "仅指定状态；不等于规范整项或整页通过"
+  },
+  {
+    "id": "sample-deliveries-secondary-end-4-390",
+    "check": "C07/G01",
+    "action": "三档进入详情，逐个滚到二级表格末列与页面下段",
+    "expected": "末列可见，无整页横向溢出",
+    "actual": "末列已达；局部横向滚动 196/196；整页未横向溢出",
+    "result": "通过",
+    "viewport": [
+      390,
+      844
+    ],
+    "evidence": "secondary-tables-reverify.json",
+    "screenshot": "screenshots/sample-deliveries-secondary-end-4-390.png",
+    "scope": "仅指定状态；不等于规范整项或整页通过"
+  },
+  {
+    "id": "sample-deliveries-secondary-end-5-390",
+    "check": "C07/G01",
+    "action": "三档进入详情，逐个滚到二级表格末列与页面下段",
+    "expected": "末列可见，无整页横向溢出",
+    "actual": "末列已达；局部横向滚动 196/196；整页未横向溢出",
+    "result": "通过",
+    "viewport": [
+      390,
+      844
+    ],
+    "evidence": "secondary-tables-reverify.json",
+    "screenshot": "screenshots/sample-deliveries-secondary-end-5-390.png",
+    "scope": "仅指定状态；不等于规范整项或整页通过"
+  },
+  {
+    "id": "sample-deliveries-secondary-end-6-390",
+    "check": "C07/G01",
+    "action": "三档进入详情，逐个滚到二级表格末列与页面下段",
+    "expected": "末列可见，无整页横向溢出",
+    "actual": "末列已达；局部横向滚动 196/196；整页未横向溢出",
+    "result": "通过",
+    "viewport": [
+      390,
+      844
+    ],
+    "evidence": "secondary-tables-reverify.json",
+    "screenshot": "screenshots/sample-deliveries-secondary-end-6-390.png",
+    "scope": "仅指定状态；不等于规范整项或整页通过"
+  },
+  {
+    "id": "sample-deliveries-secondary-end-7-390",
+    "check": "C07/G01",
+    "action": "三档进入详情，逐个滚到二级表格末列与页面下段",
+    "expected": "末列可见，无整页横向溢出",
+    "actual": "末列已达；局部横向滚动 196/196；整页未横向溢出",
+    "result": "通过",
+    "viewport": [
+      390,
+      844
+    ],
+    "evidence": "secondary-tables-reverify.json",
+    "screenshot": "screenshots/sample-deliveries-secondary-end-7-390.png",
+    "scope": "仅指定状态；不等于规范整项或整页通过"
+  },
+  {
+    "id": "sample-records-clean-focus-0-1440",
+    "check": "G03/D07",
+    "action": "重新进入详情，聚焦字段后 Tab、Shift+Tab",
+    "expected": "焦点返回目标字段且可见，值为空或已保存的物流值",
+    "actual": "Tab/Shift+Tab 后焦点：图片说明；值：空",
+    "result": "通过",
+    "viewport": [
+      1440,
+      900
+    ],
+    "evidence": "clean-fields-keyboard.json",
+    "screenshot": "screenshots/sample-records-clean-focus-0-1440.png",
+    "scope": "仅指定状态；不等于规范整项或整页通过"
+  },
+  {
+    "id": "sample-records-clean-focus-1-1440",
+    "check": "G03/D07",
+    "action": "重新进入详情，聚焦字段后 Tab、Shift+Tab",
+    "expected": "焦点返回目标字段且可见，值为空或已保存的物流值",
+    "actual": "Tab/Shift+Tab 后焦点：接收方；值：空",
+    "result": "通过",
+    "viewport": [
+      1440,
+      900
+    ],
+    "evidence": "clean-fields-keyboard.json",
+    "screenshot": "screenshots/sample-records-clean-focus-1-1440.png",
+    "scope": "仅指定状态；不等于规范整项或整页通过"
+  },
+  {
+    "id": "sample-requests-clean-focus-0-1440",
+    "check": "G03/D07",
+    "action": "重新进入详情，聚焦字段后 Tab、Shift+Tab",
+    "expected": "焦点返回目标字段且可见，值为空或已保存的物流值",
+    "actual": "Tab/Shift+Tab 后焦点：进度说明；值：空",
+    "result": "通过",
+    "viewport": [
+      1440,
+      900
+    ],
+    "evidence": "clean-fields-keyboard.json",
+    "screenshot": "screenshots/sample-requests-clean-focus-0-1440.png",
+    "scope": "仅指定状态；不等于规范整项或整页通过"
+  },
+  {
+    "id": "sample-requests-clean-focus-1-1440",
+    "check": "G03/D07",
+    "action": "重新进入详情，聚焦字段后 Tab、Shift+Tab",
+    "expected": "焦点返回目标字段且可见，值为空或已保存的物流值",
+    "actual": "Tab/Shift+Tab 后焦点：打样费用备注；值：空",
+    "result": "通过",
+    "viewport": [
+      1440,
+      900
+    ],
+    "evidence": "clean-fields-keyboard.json",
+    "screenshot": "screenshots/sample-requests-clean-focus-1-1440.png",
+    "scope": "仅指定状态；不等于规范整项或整页通过"
+  },
+  {
+    "id": "sample-requests-clean-focus-2-1440",
+    "check": "G03/D07",
+    "action": "重新进入详情，聚焦字段后 Tab、Shift+Tab",
+    "expected": "焦点返回目标字段且可见，值为空或已保存的物流值",
+    "actual": "Tab/Shift+Tab 后焦点：样品说明；值：空",
+    "result": "通过",
+    "viewport": [
+      1440,
+      900
+    ],
+    "evidence": "clean-fields-keyboard.json",
+    "screenshot": "screenshots/sample-requests-clean-focus-2-1440.png",
+    "scope": "仅指定状态；不等于规范整项或整页通过"
+  },
+  {
+    "id": "sample-deliveries-clean-focus-0-1440",
+    "check": "G03/D07",
+    "action": "重新进入详情，聚焦字段后 Tab、Shift+Tab",
+    "expected": "焦点返回目标字段且可见，值为空或已保存的物流值",
+    "actual": "Tab/Shift+Tab 后焦点：快递单号；值：QA261112-NOT-SHIPPED",
+    "result": "通过",
+    "viewport": [
+      1440,
+      900
+    ],
+    "evidence": "clean-fields-keyboard.json",
+    "screenshot": "screenshots/sample-deliveries-clean-focus-0-1440.png",
+    "scope": "仅指定状态；不等于规范整项或整页通过"
+  },
+  {
+    "id": "sample-records-clean-focus-0-1280",
+    "check": "G03/D07",
+    "action": "重新进入详情，聚焦字段后 Tab、Shift+Tab",
+    "expected": "焦点返回目标字段且可见，值为空或已保存的物流值",
+    "actual": "Tab/Shift+Tab 后焦点：图片说明；值：空",
+    "result": "通过",
+    "viewport": [
+      1280,
+      720
+    ],
+    "evidence": "clean-fields-keyboard.json",
+    "screenshot": "screenshots/sample-records-clean-focus-0-1280.png",
+    "scope": "仅指定状态；不等于规范整项或整页通过"
+  },
+  {
+    "id": "sample-records-clean-focus-1-1280",
+    "check": "G03/D07",
+    "action": "重新进入详情，聚焦字段后 Tab、Shift+Tab",
+    "expected": "焦点返回目标字段且可见，值为空或已保存的物流值",
+    "actual": "Tab/Shift+Tab 后焦点：接收方；值：空",
+    "result": "通过",
+    "viewport": [
+      1280,
+      720
+    ],
+    "evidence": "clean-fields-keyboard.json",
+    "screenshot": "screenshots/sample-records-clean-focus-1-1280.png",
+    "scope": "仅指定状态；不等于规范整项或整页通过"
+  },
+  {
+    "id": "sample-requests-clean-focus-0-1280",
+    "check": "G03/D07",
+    "action": "重新进入详情，聚焦字段后 Tab、Shift+Tab",
+    "expected": "焦点返回目标字段且可见，值为空或已保存的物流值",
+    "actual": "Tab/Shift+Tab 后焦点：进度说明；值：空",
+    "result": "通过",
+    "viewport": [
+      1280,
+      720
+    ],
+    "evidence": "clean-fields-keyboard.json",
+    "screenshot": "screenshots/sample-requests-clean-focus-0-1280.png",
+    "scope": "仅指定状态；不等于规范整项或整页通过"
+  },
+  {
+    "id": "sample-requests-clean-focus-1-1280",
+    "check": "G03/D07",
+    "action": "重新进入详情，聚焦字段后 Tab、Shift+Tab",
+    "expected": "焦点返回目标字段且可见，值为空或已保存的物流值",
+    "actual": "Tab/Shift+Tab 后焦点：打样费用备注；值：空",
+    "result": "通过",
+    "viewport": [
+      1280,
+      720
+    ],
+    "evidence": "clean-fields-keyboard.json",
+    "screenshot": "screenshots/sample-requests-clean-focus-1-1280.png",
+    "scope": "仅指定状态；不等于规范整项或整页通过"
+  },
+  {
+    "id": "sample-requests-clean-focus-2-1280",
+    "check": "G03/D07",
+    "action": "重新进入详情，聚焦字段后 Tab、Shift+Tab",
+    "expected": "焦点返回目标字段且可见，值为空或已保存的物流值",
+    "actual": "Tab/Shift+Tab 后焦点：样品说明；值：空",
+    "result": "通过",
+    "viewport": [
+      1280,
+      720
+    ],
+    "evidence": "clean-fields-keyboard.json",
+    "screenshot": "screenshots/sample-requests-clean-focus-2-1280.png",
+    "scope": "仅指定状态；不等于规范整项或整页通过"
+  },
+  {
+    "id": "sample-deliveries-clean-focus-0-1280",
+    "check": "G03/D07",
+    "action": "重新进入详情，聚焦字段后 Tab、Shift+Tab",
+    "expected": "焦点返回目标字段且可见，值为空或已保存的物流值",
+    "actual": "Tab/Shift+Tab 后焦点：快递单号；值：QA261112-NOT-SHIPPED",
+    "result": "通过",
+    "viewport": [
+      1280,
+      720
+    ],
+    "evidence": "clean-fields-keyboard.json",
+    "screenshot": "screenshots/sample-deliveries-clean-focus-0-1280.png",
+    "scope": "仅指定状态；不等于规范整项或整页通过"
+  },
+  {
+    "id": "sample-records-clean-focus-0-390",
+    "check": "G03/D07",
+    "action": "重新进入详情，聚焦字段后 Tab、Shift+Tab",
+    "expected": "焦点返回目标字段且可见，值为空或已保存的物流值",
+    "actual": "Tab/Shift+Tab 后焦点：图片说明；值：空",
+    "result": "通过",
+    "viewport": [
+      390,
+      844
+    ],
+    "evidence": "clean-fields-keyboard.json",
+    "screenshot": "screenshots/sample-records-clean-focus-0-390.png",
+    "scope": "仅指定状态；不等于规范整项或整页通过"
+  },
+  {
+    "id": "sample-records-clean-focus-1-390",
+    "check": "G03/D07",
+    "action": "重新进入详情，聚焦字段后 Tab、Shift+Tab",
+    "expected": "焦点返回目标字段且可见，值为空或已保存的物流值",
+    "actual": "Tab/Shift+Tab 后焦点：接收方；值：空",
+    "result": "通过",
+    "viewport": [
+      390,
+      844
+    ],
+    "evidence": "clean-fields-keyboard.json",
+    "screenshot": "screenshots/sample-records-clean-focus-1-390.png",
+    "scope": "仅指定状态；不等于规范整项或整页通过"
+  },
+  {
+    "id": "sample-requests-clean-focus-0-390",
+    "check": "G03/D07",
+    "action": "重新进入详情，聚焦字段后 Tab、Shift+Tab",
+    "expected": "焦点返回目标字段且可见，值为空或已保存的物流值",
+    "actual": "Tab/Shift+Tab 后焦点：进度说明；值：空",
+    "result": "通过",
+    "viewport": [
+      390,
+      844
+    ],
+    "evidence": "clean-fields-keyboard.json",
+    "screenshot": "screenshots/sample-requests-clean-focus-0-390.png",
+    "scope": "仅指定状态；不等于规范整项或整页通过"
+  },
+  {
+    "id": "sample-requests-clean-focus-1-390",
+    "check": "G03/D07",
+    "action": "重新进入详情，聚焦字段后 Tab、Shift+Tab",
+    "expected": "焦点返回目标字段且可见，值为空或已保存的物流值",
+    "actual": "Tab/Shift+Tab 后焦点：打样费用备注；值：空",
+    "result": "通过",
+    "viewport": [
+      390,
+      844
+    ],
+    "evidence": "clean-fields-keyboard.json",
+    "screenshot": "screenshots/sample-requests-clean-focus-1-390.png",
+    "scope": "仅指定状态；不等于规范整项或整页通过"
+  },
+  {
+    "id": "sample-requests-clean-focus-2-390",
+    "check": "G03/D07",
+    "action": "重新进入详情，聚焦字段后 Tab、Shift+Tab",
+    "expected": "焦点返回目标字段且可见，值为空或已保存的物流值",
+    "actual": "Tab/Shift+Tab 后焦点：样品说明；值：空",
+    "result": "通过",
+    "viewport": [
+      390,
+      844
+    ],
+    "evidence": "clean-fields-keyboard.json",
+    "screenshot": "screenshots/sample-requests-clean-focus-2-390.png",
+    "scope": "仅指定状态；不等于规范整项或整页通过"
+  },
+  {
+    "id": "sample-deliveries-clean-focus-0-390",
+    "check": "G03/D07",
+    "action": "重新进入详情，聚焦字段后 Tab、Shift+Tab",
+    "expected": "焦点返回目标字段且可见，值为空或已保存的物流值",
+    "actual": "Tab/Shift+Tab 后焦点：快递单号；值：QA261112-NOT-SHIPPED",
+    "result": "通过",
+    "viewport": [
+      390,
+      844
+    ],
+    "evidence": "clean-fields-keyboard.json",
+    "screenshot": "screenshots/sample-deliveries-clean-focus-0-390.png",
+    "scope": "仅指定状态；不等于规范整项或整页通过"
+  }
+]

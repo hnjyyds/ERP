@@ -1,0 +1,1360 @@
+[
+  {
+    "id": "finance-receipts-cancel-before",
+    "check": "D07/D10",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "填写代表草稿字段→Escape关闭→重开，核对字段与滚动",
+    "actual": "测试草稿未残留，内部滚动为0；仅手机代表字段",
+    "result": "通过",
+    "evidence": "modal-cancel-before.json",
+    "screenshot": "screenshots/finance-receipts-cancel-before.png",
+    "limit": "仅指定场景，不等于整项/整页通过；真实保存与审批未测"
+  },
+  {
+    "id": "finance-payments-cancel-before",
+    "check": "D07/D10",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "填写代表草稿字段→Escape关闭→重开，核对字段与滚动",
+    "actual": "测试草稿未残留，内部滚动为0；仅手机代表字段",
+    "result": "通过",
+    "evidence": "modal-cancel-before.json",
+    "screenshot": "screenshots/finance-payments-cancel-before.png",
+    "limit": "仅指定场景，不等于整项/整页通过；真实保存与审批未测"
+  },
+  {
+    "id": "finance-fees-cancel-before",
+    "check": "D07/D10",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "填写代表草稿字段→Escape关闭→重开，核对字段与滚动",
+    "actual": "测试草稿未残留，内部滚动为0；仅手机代表字段",
+    "result": "通过",
+    "evidence": "modal-cancel-before.json",
+    "screenshot": "screenshots/finance-fees-cancel-before.png",
+    "limit": "仅指定场景，不等于整项/整页通过；真实保存与审批未测"
+  },
+  {
+    "id": "finance-misc-cancel-before",
+    "check": "D07/D10",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "填写代表草稿字段→Escape关闭→重开，核对字段与滚动",
+    "actual": "测试草稿未残留，内部滚动为0；仅手机代表字段",
+    "result": "通过",
+    "evidence": "modal-cancel-before.json",
+    "screenshot": "screenshots/finance-misc-cancel-before.png",
+    "limit": "仅指定场景，不等于整项/整页通过；真实保存与审批未测"
+  },
+  {
+    "id": "finance-reimbursements-cancel-before",
+    "check": "D07/D10",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "填写代表草稿字段→Escape关闭→重开，核对字段与滚动",
+    "actual": "测试草稿未残留，内部滚动为0；仅手机代表字段",
+    "result": "通过",
+    "evidence": "modal-cancel-before.json",
+    "screenshot": "screenshots/finance-reimbursements-cancel-before.png",
+    "limit": "仅指定场景，不等于整项/整页通过；真实保存与审批未测"
+  },
+  {
+    "id": "finance-settlement-cancel-before",
+    "check": "D07/D10",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "填写代表草稿字段→Escape关闭→重开，核对字段与滚动",
+    "actual": "测试草稿未残留，内部滚动为0；仅手机代表字段",
+    "result": "通过",
+    "evidence": "modal-cancel-before.json",
+    "screenshot": "screenshots/finance-settlement-cancel-before.png",
+    "limit": "仅指定场景，不等于整项/整页通过；真实保存与审批未测"
+  },
+  {
+    "id": "finance-tax-cancel-before",
+    "check": "D07/D10",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "填写代表草稿字段→Escape关闭→重开，核对字段与滚动",
+    "actual": "测试草稿未残留，内部滚动为0；仅手机代表字段",
+    "result": "通过",
+    "evidence": "modal-cancel-before.json",
+    "screenshot": "screenshots/finance-tax-cancel-before.png",
+    "limit": "仅指定场景，不等于整项/整页通过；真实保存与审批未测"
+  },
+  {
+    "id": "report-水单使用明细-empty-1440",
+    "check": "C01/C02",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "各页签输入无匹配条件→清空→再次查询",
+    "actual": "当前页签 水单使用明细；0 行；字段值及清空后再次查询均记录",
+    "result": "通过",
+    "evidence": "report-filter-reverify.json",
+    "screenshot": "screenshots/report-水单使用明细-empty-1440.png",
+    "limit": "仅指定场景，不等于整项/整页通过；真实保存与审批未测"
+  },
+  {
+    "id": "report-水单使用明细-clear-1440",
+    "check": "C01/C02",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "各页签输入无匹配条件→清空→再次查询",
+    "actual": "当前页签 水单使用明细；2 行；字段值及清空后再次查询均记录",
+    "result": "通过",
+    "evidence": "report-filter-reverify.json",
+    "screenshot": "screenshots/report-水单使用明细-clear-1440.png",
+    "limit": "仅指定场景，不等于整项/整页通过；真实保存与审批未测"
+  },
+  {
+    "id": "report-水单使用明细-repeat-1440",
+    "check": "C01/C02",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "各页签输入无匹配条件→清空→再次查询",
+    "actual": "当前页签 水单使用明细；2 行；字段值及清空后再次查询均记录",
+    "result": "通过",
+    "evidence": "report-filter-reverify.json",
+    "screenshot": "screenshots/report-水单使用明细-repeat-1440.png",
+    "limit": "仅指定场景，不等于整项/整页通过；真实保存与审批未测"
+  },
+  {
+    "id": "report-银行水单汇总-empty-1440",
+    "check": "C01/C02",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "各页签输入无匹配条件→清空→再次查询",
+    "actual": "当前页签 银行水单汇总；0 行；字段值及清空后再次查询均记录",
+    "result": "通过",
+    "evidence": "report-filter-reverify.json",
+    "screenshot": "screenshots/report-银行水单汇总-empty-1440.png",
+    "limit": "仅指定场景，不等于整项/整页通过；真实保存与审批未测"
+  },
+  {
+    "id": "report-银行水单汇总-clear-1440",
+    "check": "C01/C02",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "各页签输入无匹配条件→清空→再次查询",
+    "actual": "当前页签 银行水单汇总；1 行；字段值及清空后再次查询均记录",
+    "result": "通过",
+    "evidence": "report-filter-reverify.json",
+    "screenshot": "screenshots/report-银行水单汇总-clear-1440.png",
+    "limit": "仅指定场景，不等于整项/整页通过；真实保存与审批未测"
+  },
+  {
+    "id": "report-银行水单汇总-repeat-1440",
+    "check": "C01/C02",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "各页签输入无匹配条件→清空→再次查询",
+    "actual": "当前页签 银行水单汇总；1 行；字段值及清空后再次查询均记录",
+    "result": "通过",
+    "evidence": "report-filter-reverify.json",
+    "screenshot": "screenshots/report-银行水单汇总-repeat-1440.png",
+    "limit": "仅指定场景，不等于整项/整页通过；真实保存与审批未测"
+  },
+  {
+    "id": "report-货款支付情况-empty-1440",
+    "check": "C01/C02",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "各页签输入无匹配条件→清空→再次查询",
+    "actual": "当前页签 货款支付情况；0 行；字段值及清空后再次查询均记录",
+    "result": "通过",
+    "evidence": "report-filter-reverify.json",
+    "screenshot": "screenshots/report-货款支付情况-empty-1440.png",
+    "limit": "仅指定场景，不等于整项/整页通过；真实保存与审批未测"
+  },
+  {
+    "id": "report-货款支付情况-clear-1440",
+    "check": "C01/C02",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "各页签输入无匹配条件→清空→再次查询",
+    "actual": "当前页签 货款支付情况；3 行；字段值及清空后再次查询均记录",
+    "result": "通过",
+    "evidence": "report-filter-reverify.json",
+    "screenshot": "screenshots/report-货款支付情况-clear-1440.png",
+    "limit": "仅指定场景，不等于整项/整页通过；真实保存与审批未测"
+  },
+  {
+    "id": "report-货款支付情况-repeat-1440",
+    "check": "C01/C02",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "各页签输入无匹配条件→清空→再次查询",
+    "actual": "当前页签 货款支付情况；3 行；字段值及清空后再次查询均记录",
+    "result": "通过",
+    "evidence": "report-filter-reverify.json",
+    "screenshot": "screenshots/report-货款支付情况-repeat-1440.png",
+    "limit": "仅指定场景，不等于整项/整页通过；真实保存与审批未测"
+  },
+  {
+    "id": "report-费用支付情况-empty-1440",
+    "check": "C01/C02",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "各页签输入无匹配条件→清空→再次查询",
+    "actual": "当前页签 费用支付情况；0 行；字段值及清空后再次查询均记录",
+    "result": "通过",
+    "evidence": "report-filter-reverify.json",
+    "screenshot": "screenshots/report-费用支付情况-empty-1440.png",
+    "limit": "仅指定场景，不等于整项/整页通过；真实保存与审批未测"
+  },
+  {
+    "id": "report-费用支付情况-clear-1440",
+    "check": "C01/C02",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "各页签输入无匹配条件→清空→再次查询",
+    "actual": "当前页签 费用支付情况；1 行；字段值及清空后再次查询均记录",
+    "result": "通过",
+    "evidence": "report-filter-reverify.json",
+    "screenshot": "screenshots/report-费用支付情况-clear-1440.png",
+    "limit": "仅指定场景，不等于整项/整页通过；真实保存与审批未测"
+  },
+  {
+    "id": "report-费用支付情况-repeat-1440",
+    "check": "C01/C02",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "各页签输入无匹配条件→清空→再次查询",
+    "actual": "当前页签 费用支付情况；1 行；字段值及清空后再次查询均记录",
+    "result": "通过",
+    "evidence": "report-filter-reverify.json",
+    "screenshot": "screenshots/report-费用支付情况-repeat-1440.png",
+    "limit": "仅指定场景，不等于整项/整页通过；真实保存与审批未测"
+  },
+  {
+    "id": "report-报关回单催收-empty-1440",
+    "check": "C01/C02",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "各页签输入无匹配条件→清空→再次查询",
+    "actual": "当前页签 报关回单催收；0 行；字段值及清空后再次查询均记录",
+    "result": "通过",
+    "evidence": "report-filter-reverify.json",
+    "screenshot": "screenshots/report-报关回单催收-empty-1440.png",
+    "limit": "仅指定场景，不等于整项/整页通过；真实保存与审批未测"
+  },
+  {
+    "id": "report-报关回单催收-clear-1440",
+    "check": "C01/C02",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "各页签输入无匹配条件→清空→再次查询",
+    "actual": "当前页签 报关回单催收；0 行；字段值及清空后再次查询均记录",
+    "result": "通过",
+    "evidence": "report-filter-reverify.json",
+    "screenshot": "screenshots/report-报关回单催收-clear-1440.png",
+    "limit": "仅指定场景，不等于整项/整页通过；真实保存与审批未测"
+  },
+  {
+    "id": "report-报关回单催收-repeat-1440",
+    "check": "C01/C02",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "各页签输入无匹配条件→清空→再次查询",
+    "actual": "当前页签 报关回单催收；0 行；字段值及清空后再次查询均记录",
+    "result": "通过",
+    "evidence": "report-filter-reverify.json",
+    "screenshot": "screenshots/report-报关回单催收-repeat-1440.png",
+    "limit": "仅指定场景，不等于整项/整页通过；真实保存与审批未测"
+  },
+  {
+    "id": "report-申报退税统计-empty-1440",
+    "check": "C01/C02",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "各页签输入无匹配条件→清空→再次查询",
+    "actual": "当前页签 申报退税统计；0 行；字段值及清空后再次查询均记录",
+    "result": "通过",
+    "evidence": "report-filter-reverify.json",
+    "screenshot": "screenshots/report-申报退税统计-empty-1440.png",
+    "limit": "仅指定场景，不等于整项/整页通过；真实保存与审批未测"
+  },
+  {
+    "id": "report-申报退税统计-clear-1440",
+    "check": "C01/C02",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "各页签输入无匹配条件→清空→再次查询",
+    "actual": "当前页签 申报退税统计；1 行；字段值及清空后再次查询均记录",
+    "result": "通过",
+    "evidence": "report-filter-reverify.json",
+    "screenshot": "screenshots/report-申报退税统计-clear-1440.png",
+    "limit": "仅指定场景，不等于整项/整页通过；真实保存与审批未测"
+  },
+  {
+    "id": "report-申报退税统计-repeat-1440",
+    "check": "C01/C02",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "各页签输入无匹配条件→清空→再次查询",
+    "actual": "当前页签 申报退税统计；1 行；字段值及清空后再次查询均记录",
+    "result": "通过",
+    "evidence": "report-filter-reverify.json",
+    "screenshot": "screenshots/report-申报退税统计-repeat-1440.png",
+    "limit": "仅指定场景，不等于整项/整页通过；真实保存与审批未测"
+  },
+  {
+    "id": "report-水单使用明细-empty-1280",
+    "check": "C01/C02",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "各页签输入无匹配条件→清空→再次查询",
+    "actual": "当前页签 水单使用明细；0 行；字段值及清空后再次查询均记录",
+    "result": "通过",
+    "evidence": "report-filter-reverify.json",
+    "screenshot": "screenshots/report-水单使用明细-empty-1280.png",
+    "limit": "仅指定场景，不等于整项/整页通过；真实保存与审批未测"
+  },
+  {
+    "id": "report-水单使用明细-clear-1280",
+    "check": "C01/C02",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "各页签输入无匹配条件→清空→再次查询",
+    "actual": "当前页签 水单使用明细；2 行；字段值及清空后再次查询均记录",
+    "result": "通过",
+    "evidence": "report-filter-reverify.json",
+    "screenshot": "screenshots/report-水单使用明细-clear-1280.png",
+    "limit": "仅指定场景，不等于整项/整页通过；真实保存与审批未测"
+  },
+  {
+    "id": "report-水单使用明细-repeat-1280",
+    "check": "C01/C02",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "各页签输入无匹配条件→清空→再次查询",
+    "actual": "当前页签 水单使用明细；2 行；字段值及清空后再次查询均记录",
+    "result": "通过",
+    "evidence": "report-filter-reverify.json",
+    "screenshot": "screenshots/report-水单使用明细-repeat-1280.png",
+    "limit": "仅指定场景，不等于整项/整页通过；真实保存与审批未测"
+  },
+  {
+    "id": "report-银行水单汇总-empty-1280",
+    "check": "C01/C02",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "各页签输入无匹配条件→清空→再次查询",
+    "actual": "当前页签 银行水单汇总；0 行；字段值及清空后再次查询均记录",
+    "result": "通过",
+    "evidence": "report-filter-reverify.json",
+    "screenshot": "screenshots/report-银行水单汇总-empty-1280.png",
+    "limit": "仅指定场景，不等于整项/整页通过；真实保存与审批未测"
+  },
+  {
+    "id": "report-银行水单汇总-clear-1280",
+    "check": "C01/C02",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "各页签输入无匹配条件→清空→再次查询",
+    "actual": "当前页签 银行水单汇总；1 行；字段值及清空后再次查询均记录",
+    "result": "通过",
+    "evidence": "report-filter-reverify.json",
+    "screenshot": "screenshots/report-银行水单汇总-clear-1280.png",
+    "limit": "仅指定场景，不等于整项/整页通过；真实保存与审批未测"
+  },
+  {
+    "id": "report-银行水单汇总-repeat-1280",
+    "check": "C01/C02",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "各页签输入无匹配条件→清空→再次查询",
+    "actual": "当前页签 银行水单汇总；1 行；字段值及清空后再次查询均记录",
+    "result": "通过",
+    "evidence": "report-filter-reverify.json",
+    "screenshot": "screenshots/report-银行水单汇总-repeat-1280.png",
+    "limit": "仅指定场景，不等于整项/整页通过；真实保存与审批未测"
+  },
+  {
+    "id": "report-货款支付情况-empty-1280",
+    "check": "C01/C02",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "各页签输入无匹配条件→清空→再次查询",
+    "actual": "当前页签 货款支付情况；0 行；字段值及清空后再次查询均记录",
+    "result": "通过",
+    "evidence": "report-filter-reverify.json",
+    "screenshot": "screenshots/report-货款支付情况-empty-1280.png",
+    "limit": "仅指定场景，不等于整项/整页通过；真实保存与审批未测"
+  },
+  {
+    "id": "report-货款支付情况-clear-1280",
+    "check": "C01/C02",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "各页签输入无匹配条件→清空→再次查询",
+    "actual": "当前页签 货款支付情况；3 行；字段值及清空后再次查询均记录",
+    "result": "通过",
+    "evidence": "report-filter-reverify.json",
+    "screenshot": "screenshots/report-货款支付情况-clear-1280.png",
+    "limit": "仅指定场景，不等于整项/整页通过；真实保存与审批未测"
+  },
+  {
+    "id": "report-货款支付情况-repeat-1280",
+    "check": "C01/C02",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "各页签输入无匹配条件→清空→再次查询",
+    "actual": "当前页签 货款支付情况；3 行；字段值及清空后再次查询均记录",
+    "result": "通过",
+    "evidence": "report-filter-reverify.json",
+    "screenshot": "screenshots/report-货款支付情况-repeat-1280.png",
+    "limit": "仅指定场景，不等于整项/整页通过；真实保存与审批未测"
+  },
+  {
+    "id": "report-费用支付情况-empty-1280",
+    "check": "C01/C02",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "各页签输入无匹配条件→清空→再次查询",
+    "actual": "当前页签 费用支付情况；0 行；字段值及清空后再次查询均记录",
+    "result": "通过",
+    "evidence": "report-filter-reverify.json",
+    "screenshot": "screenshots/report-费用支付情况-empty-1280.png",
+    "limit": "仅指定场景，不等于整项/整页通过；真实保存与审批未测"
+  },
+  {
+    "id": "report-费用支付情况-clear-1280",
+    "check": "C01/C02",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "各页签输入无匹配条件→清空→再次查询",
+    "actual": "当前页签 费用支付情况；1 行；字段值及清空后再次查询均记录",
+    "result": "通过",
+    "evidence": "report-filter-reverify.json",
+    "screenshot": "screenshots/report-费用支付情况-clear-1280.png",
+    "limit": "仅指定场景，不等于整项/整页通过；真实保存与审批未测"
+  },
+  {
+    "id": "report-费用支付情况-repeat-1280",
+    "check": "C01/C02",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "各页签输入无匹配条件→清空→再次查询",
+    "actual": "当前页签 费用支付情况；1 行；字段值及清空后再次查询均记录",
+    "result": "通过",
+    "evidence": "report-filter-reverify.json",
+    "screenshot": "screenshots/report-费用支付情况-repeat-1280.png",
+    "limit": "仅指定场景，不等于整项/整页通过；真实保存与审批未测"
+  },
+  {
+    "id": "report-报关回单催收-empty-1280",
+    "check": "C01/C02",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "各页签输入无匹配条件→清空→再次查询",
+    "actual": "当前页签 报关回单催收；0 行；字段值及清空后再次查询均记录",
+    "result": "通过",
+    "evidence": "report-filter-reverify.json",
+    "screenshot": "screenshots/report-报关回单催收-empty-1280.png",
+    "limit": "仅指定场景，不等于整项/整页通过；真实保存与审批未测"
+  },
+  {
+    "id": "report-报关回单催收-clear-1280",
+    "check": "C01/C02",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "各页签输入无匹配条件→清空→再次查询",
+    "actual": "当前页签 报关回单催收；0 行；字段值及清空后再次查询均记录",
+    "result": "通过",
+    "evidence": "report-filter-reverify.json",
+    "screenshot": "screenshots/report-报关回单催收-clear-1280.png",
+    "limit": "仅指定场景，不等于整项/整页通过；真实保存与审批未测"
+  },
+  {
+    "id": "report-报关回单催收-repeat-1280",
+    "check": "C01/C02",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "各页签输入无匹配条件→清空→再次查询",
+    "actual": "当前页签 报关回单催收；0 行；字段值及清空后再次查询均记录",
+    "result": "通过",
+    "evidence": "report-filter-reverify.json",
+    "screenshot": "screenshots/report-报关回单催收-repeat-1280.png",
+    "limit": "仅指定场景，不等于整项/整页通过；真实保存与审批未测"
+  },
+  {
+    "id": "report-申报退税统计-empty-1280",
+    "check": "C01/C02",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "各页签输入无匹配条件→清空→再次查询",
+    "actual": "当前页签 申报退税统计；0 行；字段值及清空后再次查询均记录",
+    "result": "通过",
+    "evidence": "report-filter-reverify.json",
+    "screenshot": "screenshots/report-申报退税统计-empty-1280.png",
+    "limit": "仅指定场景，不等于整项/整页通过；真实保存与审批未测"
+  },
+  {
+    "id": "report-申报退税统计-clear-1280",
+    "check": "C01/C02",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "各页签输入无匹配条件→清空→再次查询",
+    "actual": "当前页签 申报退税统计；1 行；字段值及清空后再次查询均记录",
+    "result": "通过",
+    "evidence": "report-filter-reverify.json",
+    "screenshot": "screenshots/report-申报退税统计-clear-1280.png",
+    "limit": "仅指定场景，不等于整项/整页通过；真实保存与审批未测"
+  },
+  {
+    "id": "report-申报退税统计-repeat-1280",
+    "check": "C01/C02",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "各页签输入无匹配条件→清空→再次查询",
+    "actual": "当前页签 申报退税统计；1 行；字段值及清空后再次查询均记录",
+    "result": "通过",
+    "evidence": "report-filter-reverify.json",
+    "screenshot": "screenshots/report-申报退税统计-repeat-1280.png",
+    "limit": "仅指定场景，不等于整项/整页通过；真实保存与审批未测"
+  },
+  {
+    "id": "report-水单使用明细-empty-390",
+    "check": "C01/C02",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "各页签输入无匹配条件→清空→再次查询",
+    "actual": "当前页签 水单使用明细；0 行；字段值及清空后再次查询均记录",
+    "result": "通过",
+    "evidence": "report-filter-reverify.json",
+    "screenshot": "screenshots/report-水单使用明细-empty-390.png",
+    "limit": "仅指定场景，不等于整项/整页通过；真实保存与审批未测"
+  },
+  {
+    "id": "report-水单使用明细-clear-390",
+    "check": "C01/C02",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "各页签输入无匹配条件→清空→再次查询",
+    "actual": "当前页签 水单使用明细；2 行；字段值及清空后再次查询均记录",
+    "result": "通过",
+    "evidence": "report-filter-reverify.json",
+    "screenshot": "screenshots/report-水单使用明细-clear-390.png",
+    "limit": "仅指定场景，不等于整项/整页通过；真实保存与审批未测"
+  },
+  {
+    "id": "report-水单使用明细-repeat-390",
+    "check": "C01/C02",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "各页签输入无匹配条件→清空→再次查询",
+    "actual": "当前页签 水单使用明细；2 行；字段值及清空后再次查询均记录",
+    "result": "通过",
+    "evidence": "report-filter-reverify.json",
+    "screenshot": "screenshots/report-水单使用明细-repeat-390.png",
+    "limit": "仅指定场景，不等于整项/整页通过；真实保存与审批未测"
+  },
+  {
+    "id": "report-银行水单汇总-empty-390",
+    "check": "C01/C02",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "各页签输入无匹配条件→清空→再次查询",
+    "actual": "当前页签 银行水单汇总；0 行；字段值及清空后再次查询均记录",
+    "result": "通过",
+    "evidence": "report-filter-reverify.json",
+    "screenshot": "screenshots/report-银行水单汇总-empty-390.png",
+    "limit": "仅指定场景，不等于整项/整页通过；真实保存与审批未测"
+  },
+  {
+    "id": "report-银行水单汇总-clear-390",
+    "check": "C01/C02",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "各页签输入无匹配条件→清空→再次查询",
+    "actual": "当前页签 银行水单汇总；1 行；字段值及清空后再次查询均记录",
+    "result": "通过",
+    "evidence": "report-filter-reverify.json",
+    "screenshot": "screenshots/report-银行水单汇总-clear-390.png",
+    "limit": "仅指定场景，不等于整项/整页通过；真实保存与审批未测"
+  },
+  {
+    "id": "report-银行水单汇总-repeat-390",
+    "check": "C01/C02",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "各页签输入无匹配条件→清空→再次查询",
+    "actual": "当前页签 银行水单汇总；1 行；字段值及清空后再次查询均记录",
+    "result": "通过",
+    "evidence": "report-filter-reverify.json",
+    "screenshot": "screenshots/report-银行水单汇总-repeat-390.png",
+    "limit": "仅指定场景，不等于整项/整页通过；真实保存与审批未测"
+  },
+  {
+    "id": "report-货款支付情况-empty-390",
+    "check": "C01/C02",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "各页签输入无匹配条件→清空→再次查询",
+    "actual": "当前页签 货款支付情况；0 行；字段值及清空后再次查询均记录",
+    "result": "通过",
+    "evidence": "report-filter-reverify.json",
+    "screenshot": "screenshots/report-货款支付情况-empty-390.png",
+    "limit": "仅指定场景，不等于整项/整页通过；真实保存与审批未测"
+  },
+  {
+    "id": "report-货款支付情况-clear-390",
+    "check": "C01/C02",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "各页签输入无匹配条件→清空→再次查询",
+    "actual": "当前页签 货款支付情况；3 行；字段值及清空后再次查询均记录",
+    "result": "通过",
+    "evidence": "report-filter-reverify.json",
+    "screenshot": "screenshots/report-货款支付情况-clear-390.png",
+    "limit": "仅指定场景，不等于整项/整页通过；真实保存与审批未测"
+  },
+  {
+    "id": "report-货款支付情况-repeat-390",
+    "check": "C01/C02",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "各页签输入无匹配条件→清空→再次查询",
+    "actual": "当前页签 货款支付情况；3 行；字段值及清空后再次查询均记录",
+    "result": "通过",
+    "evidence": "report-filter-reverify.json",
+    "screenshot": "screenshots/report-货款支付情况-repeat-390.png",
+    "limit": "仅指定场景，不等于整项/整页通过；真实保存与审批未测"
+  },
+  {
+    "id": "report-费用支付情况-empty-390",
+    "check": "C01/C02",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "各页签输入无匹配条件→清空→再次查询",
+    "actual": "当前页签 费用支付情况；0 行；字段值及清空后再次查询均记录",
+    "result": "通过",
+    "evidence": "report-filter-reverify.json",
+    "screenshot": "screenshots/report-费用支付情况-empty-390.png",
+    "limit": "仅指定场景，不等于整项/整页通过；真实保存与审批未测"
+  },
+  {
+    "id": "report-费用支付情况-clear-390",
+    "check": "C01/C02",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "各页签输入无匹配条件→清空→再次查询",
+    "actual": "当前页签 费用支付情况；1 行；字段值及清空后再次查询均记录",
+    "result": "通过",
+    "evidence": "report-filter-reverify.json",
+    "screenshot": "screenshots/report-费用支付情况-clear-390.png",
+    "limit": "仅指定场景，不等于整项/整页通过；真实保存与审批未测"
+  },
+  {
+    "id": "report-费用支付情况-repeat-390",
+    "check": "C01/C02",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "各页签输入无匹配条件→清空→再次查询",
+    "actual": "当前页签 费用支付情况；1 行；字段值及清空后再次查询均记录",
+    "result": "通过",
+    "evidence": "report-filter-reverify.json",
+    "screenshot": "screenshots/report-费用支付情况-repeat-390.png",
+    "limit": "仅指定场景，不等于整项/整页通过；真实保存与审批未测"
+  },
+  {
+    "id": "report-报关回单催收-empty-390",
+    "check": "C01/C02",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "各页签输入无匹配条件→清空→再次查询",
+    "actual": "当前页签 报关回单催收；0 行；字段值及清空后再次查询均记录",
+    "result": "通过",
+    "evidence": "report-filter-reverify.json",
+    "screenshot": "screenshots/report-报关回单催收-empty-390.png",
+    "limit": "仅指定场景，不等于整项/整页通过；真实保存与审批未测"
+  },
+  {
+    "id": "report-报关回单催收-clear-390",
+    "check": "C01/C02",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "各页签输入无匹配条件→清空→再次查询",
+    "actual": "当前页签 报关回单催收；0 行；字段值及清空后再次查询均记录",
+    "result": "通过",
+    "evidence": "report-filter-reverify.json",
+    "screenshot": "screenshots/report-报关回单催收-clear-390.png",
+    "limit": "仅指定场景，不等于整项/整页通过；真实保存与审批未测"
+  },
+  {
+    "id": "report-报关回单催收-repeat-390",
+    "check": "C01/C02",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "各页签输入无匹配条件→清空→再次查询",
+    "actual": "当前页签 报关回单催收；0 行；字段值及清空后再次查询均记录",
+    "result": "通过",
+    "evidence": "report-filter-reverify.json",
+    "screenshot": "screenshots/report-报关回单催收-repeat-390.png",
+    "limit": "仅指定场景，不等于整项/整页通过；真实保存与审批未测"
+  },
+  {
+    "id": "report-申报退税统计-empty-390",
+    "check": "C01/C02",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "各页签输入无匹配条件→清空→再次查询",
+    "actual": "当前页签 申报退税统计；0 行；字段值及清空后再次查询均记录",
+    "result": "通过",
+    "evidence": "report-filter-reverify.json",
+    "screenshot": "screenshots/report-申报退税统计-empty-390.png",
+    "limit": "仅指定场景，不等于整项/整页通过；真实保存与审批未测"
+  },
+  {
+    "id": "report-申报退税统计-clear-390",
+    "check": "C01/C02",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "各页签输入无匹配条件→清空→再次查询",
+    "actual": "当前页签 申报退税统计；1 行；字段值及清空后再次查询均记录",
+    "result": "通过",
+    "evidence": "report-filter-reverify.json",
+    "screenshot": "screenshots/report-申报退税统计-clear-390.png",
+    "limit": "仅指定场景，不等于整项/整页通过；真实保存与审批未测"
+  },
+  {
+    "id": "report-申报退税统计-repeat-390",
+    "check": "C01/C02",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "各页签输入无匹配条件→清空→再次查询",
+    "actual": "当前页签 申报退税统计；1 行；字段值及清空后再次查询均记录",
+    "result": "通过",
+    "evidence": "report-filter-reverify.json",
+    "screenshot": "screenshots/report-申报退税统计-repeat-390.png",
+    "limit": "仅指定场景，不等于整项/整页通过；真实保存与审批未测"
+  },
+  {
+    "id": "report-source-水单使用明细-1440",
+    "check": "A01/F05",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "点击来源查看编号与类型→实际点击目标链接",
+    "actual": "来源编号、中文类型与入口已显示",
+    "result": "通过",
+    "evidence": "report-drill-reverify.json",
+    "screenshot": "screenshots/report-source-水单使用明细-1440.png",
+    "limit": "仅指定场景，不等于整项/整页通过；真实保存与审批未测"
+  },
+  {
+    "id": "report-target-水单使用明细-1440",
+    "check": "A01/F05",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "点击来源查看编号与类型→实际点击目标链接",
+    "actual": "实际目标 http://localhost:8080/finance/receipts?q=BR-MWYV53",
+    "result": "通过",
+    "evidence": "report-drill-reverify.json",
+    "screenshot": "screenshots/report-target-水单使用明细-1440.png",
+    "limit": "仅指定场景，不等于整项/整页通过；真实保存与审批未测"
+  },
+  {
+    "id": "report-source-货款支付情况-1440",
+    "check": "A01/F05",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "点击来源查看编号与类型→实际点击目标链接",
+    "actual": "来源编号、中文类型与入口已显示",
+    "result": "通过",
+    "evidence": "report-drill-reverify.json",
+    "screenshot": "screenshots/report-source-货款支付情况-1440.png",
+    "limit": "仅指定场景，不等于整项/整页通过；真实保存与审批未测"
+  },
+  {
+    "id": "report-target-货款支付情况-1440",
+    "check": "A01/F05",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "点击来源查看编号与类型→实际点击目标链接",
+    "actual": "实际目标 http://localhost:8080/finance/payments?supplier_invoices_q=UIQA-20261117-04-INV01",
+    "result": "通过",
+    "evidence": "report-drill-reverify.json",
+    "screenshot": "screenshots/report-target-货款支付情况-1440.png",
+    "limit": "仅指定场景，不等于整项/整页通过；真实保存与审批未测"
+  },
+  {
+    "id": "report-source-费用支付情况-1440",
+    "check": "A01/F05",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "点击来源查看编号与类型→实际点击目标链接",
+    "actual": "来源编号、中文类型与入口已显示",
+    "result": "通过",
+    "evidence": "report-drill-reverify.json",
+    "screenshot": "screenshots/report-source-费用支付情况-1440.png",
+    "limit": "仅指定场景，不等于整项/整页通过；真实保存与审批未测"
+  },
+  {
+    "id": "report-target-费用支付情况-1440",
+    "check": "A01/F05",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "点击来源查看编号与类型→实际点击目标链接",
+    "actual": "实际目标 http://localhost:8080/finance/fees?fee_invoices_q=QA261112-FEE01",
+    "result": "通过",
+    "evidence": "report-drill-reverify.json",
+    "screenshot": "screenshots/report-target-费用支付情况-1440.png",
+    "limit": "仅指定场景，不等于整项/整页通过；真实保存与审批未测"
+  },
+  {
+    "id": "report-source-水单使用明细-1280",
+    "check": "A01/F05",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "点击来源查看编号与类型→实际点击目标链接",
+    "actual": "来源编号、中文类型与入口已显示",
+    "result": "通过",
+    "evidence": "report-drill-reverify.json",
+    "screenshot": "screenshots/report-source-水单使用明细-1280.png",
+    "limit": "仅指定场景，不等于整项/整页通过；真实保存与审批未测"
+  },
+  {
+    "id": "report-target-水单使用明细-1280",
+    "check": "A01/F05",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "点击来源查看编号与类型→实际点击目标链接",
+    "actual": "实际目标 http://localhost:8080/finance/receipts?q=BR-MWYV53",
+    "result": "通过",
+    "evidence": "report-drill-reverify.json",
+    "screenshot": "screenshots/report-target-水单使用明细-1280.png",
+    "limit": "仅指定场景，不等于整项/整页通过；真实保存与审批未测"
+  },
+  {
+    "id": "report-source-货款支付情况-1280",
+    "check": "A01/F05",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "点击来源查看编号与类型→实际点击目标链接",
+    "actual": "来源编号、中文类型与入口已显示",
+    "result": "通过",
+    "evidence": "report-drill-reverify.json",
+    "screenshot": "screenshots/report-source-货款支付情况-1280.png",
+    "limit": "仅指定场景，不等于整项/整页通过；真实保存与审批未测"
+  },
+  {
+    "id": "report-target-货款支付情况-1280",
+    "check": "A01/F05",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "点击来源查看编号与类型→实际点击目标链接",
+    "actual": "实际目标 http://localhost:8080/finance/payments?supplier_invoices_q=UIQA-20261117-04-INV01",
+    "result": "通过",
+    "evidence": "report-drill-reverify.json",
+    "screenshot": "screenshots/report-target-货款支付情况-1280.png",
+    "limit": "仅指定场景，不等于整项/整页通过；真实保存与审批未测"
+  },
+  {
+    "id": "report-source-费用支付情况-1280",
+    "check": "A01/F05",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "点击来源查看编号与类型→实际点击目标链接",
+    "actual": "来源编号、中文类型与入口已显示",
+    "result": "通过",
+    "evidence": "report-drill-reverify.json",
+    "screenshot": "screenshots/report-source-费用支付情况-1280.png",
+    "limit": "仅指定场景，不等于整项/整页通过；真实保存与审批未测"
+  },
+  {
+    "id": "report-target-费用支付情况-1280",
+    "check": "A01/F05",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "点击来源查看编号与类型→实际点击目标链接",
+    "actual": "实际目标 http://localhost:8080/finance/fees?fee_invoices_q=QA261112-FEE01",
+    "result": "通过",
+    "evidence": "report-drill-reverify.json",
+    "screenshot": "screenshots/report-target-费用支付情况-1280.png",
+    "limit": "仅指定场景，不等于整项/整页通过；真实保存与审批未测"
+  },
+  {
+    "id": "report-source-水单使用明细-390",
+    "check": "A01/F05",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "点击来源查看编号与类型→实际点击目标链接",
+    "actual": "来源编号、中文类型与入口已显示",
+    "result": "通过",
+    "evidence": "report-drill-reverify.json",
+    "screenshot": "screenshots/report-source-水单使用明细-390.png",
+    "limit": "仅指定场景，不等于整项/整页通过；真实保存与审批未测"
+  },
+  {
+    "id": "report-target-水单使用明细-390",
+    "check": "A01/F05",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "点击来源查看编号与类型→实际点击目标链接",
+    "actual": "实际目标 http://localhost:8080/finance/receipts?q=BR-MWYV53",
+    "result": "通过",
+    "evidence": "report-drill-reverify.json",
+    "screenshot": "screenshots/report-target-水单使用明细-390.png",
+    "limit": "仅指定场景，不等于整项/整页通过；真实保存与审批未测"
+  },
+  {
+    "id": "report-source-货款支付情况-390",
+    "check": "A01/F05",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "点击来源查看编号与类型→实际点击目标链接",
+    "actual": "来源编号、中文类型与入口已显示",
+    "result": "通过",
+    "evidence": "report-drill-reverify.json",
+    "screenshot": "screenshots/report-source-货款支付情况-390.png",
+    "limit": "仅指定场景，不等于整项/整页通过；真实保存与审批未测"
+  },
+  {
+    "id": "report-target-货款支付情况-390",
+    "check": "A01/F05",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "点击来源查看编号与类型→实际点击目标链接",
+    "actual": "实际目标 http://localhost:8080/finance/payments?supplier_invoices_q=UIQA-20261117-04-INV01",
+    "result": "通过",
+    "evidence": "report-drill-reverify.json",
+    "screenshot": "screenshots/report-target-货款支付情况-390.png",
+    "limit": "仅指定场景，不等于整项/整页通过；真实保存与审批未测"
+  },
+  {
+    "id": "report-source-费用支付情况-390",
+    "check": "A01/F05",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "点击来源查看编号与类型→实际点击目标链接",
+    "actual": "来源编号、中文类型与入口已显示",
+    "result": "通过",
+    "evidence": "report-drill-reverify.json",
+    "screenshot": "screenshots/report-source-费用支付情况-390.png",
+    "limit": "仅指定场景，不等于整项/整页通过；真实保存与审批未测"
+  },
+  {
+    "id": "report-target-费用支付情况-390",
+    "check": "A01/F05",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "点击来源查看编号与类型→实际点击目标链接",
+    "actual": "实际目标 http://localhost:8080/finance/fees?fee_invoices_q=QA261112-FEE01",
+    "result": "通过",
+    "evidence": "report-drill-reverify.json",
+    "screenshot": "screenshots/report-target-费用支付情况-390.png",
+    "limit": "仅指定场景，不等于整项/整页通过；真实保存与审批未测"
+  },
+  {
+    "id": "report-layout-水单使用明细-1440",
+    "check": "B08/C07/G01",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "三档切换六报表并水平滚到表内末列",
+    "actual": "表内滚动 0/0；整页横向溢出=False",
+    "result": "通过",
+    "evidence": "report-layout-reverify.json",
+    "screenshot": "screenshots/report-layout-水单使用明细-1440.png",
+    "limit": "仅指定场景，不等于整项/整页通过；真实保存与审批未测"
+  },
+  {
+    "id": "report-layout-银行水单汇总-1440",
+    "check": "B08/C07/G01",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "三档切换六报表并水平滚到表内末列",
+    "actual": "表内滚动 0/0；整页横向溢出=False",
+    "result": "通过",
+    "evidence": "report-layout-reverify.json",
+    "screenshot": "screenshots/report-layout-银行水单汇总-1440.png",
+    "limit": "仅指定场景，不等于整项/整页通过；真实保存与审批未测"
+  },
+  {
+    "id": "report-layout-货款支付情况-1440",
+    "check": "B08/C07/G01",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "三档切换六报表并水平滚到表内末列",
+    "actual": "表内滚动 82/82；整页横向溢出=False",
+    "result": "通过",
+    "evidence": "report-layout-reverify.json",
+    "screenshot": "screenshots/report-layout-货款支付情况-1440.png",
+    "limit": "仅指定场景，不等于整项/整页通过；真实保存与审批未测"
+  },
+  {
+    "id": "report-layout-费用支付情况-1440",
+    "check": "B08/C07/G01",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "三档切换六报表并水平滚到表内末列",
+    "actual": "表内滚动 82/82；整页横向溢出=False",
+    "result": "通过",
+    "evidence": "report-layout-reverify.json",
+    "screenshot": "screenshots/report-layout-费用支付情况-1440.png",
+    "limit": "仅指定场景，不等于整项/整页通过；真实保存与审批未测"
+  },
+  {
+    "id": "report-layout-报关回单催收-1440",
+    "check": "B08/C07/G01",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "三档切换六报表并水平滚到表内末列",
+    "actual": "表内滚动 82/82；整页横向溢出=False",
+    "result": "通过",
+    "evidence": "report-layout-reverify.json",
+    "screenshot": "screenshots/report-layout-报关回单催收-1440.png",
+    "limit": "仅指定场景，不等于整项/整页通过；真实保存与审批未测"
+  },
+  {
+    "id": "report-layout-申报退税统计-1440",
+    "check": "B08/C07/G01",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "三档切换六报表并水平滚到表内末列",
+    "actual": "表内滚动 0/0；整页横向溢出=False",
+    "result": "通过",
+    "evidence": "report-layout-reverify.json",
+    "screenshot": "screenshots/report-layout-申报退税统计-1440.png",
+    "limit": "仅指定场景，不等于整项/整页通过；真实保存与审批未测"
+  },
+  {
+    "id": "report-layout-水单使用明细-1280",
+    "check": "B08/C07/G01",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "三档切换六报表并水平滚到表内末列",
+    "actual": "表内滚动 142/142；整页横向溢出=False",
+    "result": "通过",
+    "evidence": "report-layout-reverify.json",
+    "screenshot": "screenshots/report-layout-水单使用明细-1280.png",
+    "limit": "仅指定场景，不等于整项/整页通过；真实保存与审批未测"
+  },
+  {
+    "id": "report-layout-银行水单汇总-1280",
+    "check": "B08/C07/G01",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "三档切换六报表并水平滚到表内末列",
+    "actual": "表内滚动 0/0；整页横向溢出=False",
+    "result": "通过",
+    "evidence": "report-layout-reverify.json",
+    "screenshot": "screenshots/report-layout-银行水单汇总-1280.png",
+    "limit": "仅指定场景，不等于整项/整页通过；真实保存与审批未测"
+  },
+  {
+    "id": "report-layout-货款支付情况-1280",
+    "check": "B08/C07/G01",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "三档切换六报表并水平滚到表内末列",
+    "actual": "表内滚动 242/242；整页横向溢出=False",
+    "result": "通过",
+    "evidence": "report-layout-reverify.json",
+    "screenshot": "screenshots/report-layout-货款支付情况-1280.png",
+    "limit": "仅指定场景，不等于整项/整页通过；真实保存与审批未测"
+  },
+  {
+    "id": "report-layout-费用支付情况-1280",
+    "check": "B08/C07/G01",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "三档切换六报表并水平滚到表内末列",
+    "actual": "表内滚动 242/242；整页横向溢出=False",
+    "result": "通过",
+    "evidence": "report-layout-reverify.json",
+    "screenshot": "screenshots/report-layout-费用支付情况-1280.png",
+    "limit": "仅指定场景，不等于整项/整页通过；真实保存与审批未测"
+  },
+  {
+    "id": "report-layout-报关回单催收-1280",
+    "check": "B08/C07/G01",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "三档切换六报表并水平滚到表内末列",
+    "actual": "表内滚动 242/242；整页横向溢出=False",
+    "result": "通过",
+    "evidence": "report-layout-reverify.json",
+    "screenshot": "screenshots/report-layout-报关回单催收-1280.png",
+    "limit": "仅指定场景，不等于整项/整页通过；真实保存与审批未测"
+  },
+  {
+    "id": "report-layout-申报退税统计-1280",
+    "check": "B08/C07/G01",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "三档切换六报表并水平滚到表内末列",
+    "actual": "表内滚动 0/0；整页横向溢出=False",
+    "result": "通过",
+    "evidence": "report-layout-reverify.json",
+    "screenshot": "screenshots/report-layout-申报退税统计-1280.png",
+    "limit": "仅指定场景，不等于整项/整页通过；真实保存与审批未测"
+  },
+  {
+    "id": "report-layout-水单使用明细-390",
+    "check": "B08/C07/G01",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "三档切换六报表并水平滚到表内末列",
+    "actual": "表内滚动 772/772；整页横向溢出=False",
+    "result": "通过",
+    "evidence": "report-layout-reverify.json",
+    "screenshot": "screenshots/report-layout-水单使用明细-390.png",
+    "limit": "仅指定场景，不等于整项/整页通过；真实保存与审批未测"
+  },
+  {
+    "id": "report-layout-银行水单汇总-390",
+    "check": "B08/C07/G01",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "三档切换六报表并水平滚到表内末列",
+    "actual": "表内滚动 322/322；整页横向溢出=False",
+    "result": "通过",
+    "evidence": "report-layout-reverify.json",
+    "screenshot": "screenshots/report-layout-银行水单汇总-390.png",
+    "limit": "仅指定场景，不等于整项/整页通过；真实保存与审批未测"
+  },
+  {
+    "id": "report-layout-货款支付情况-390",
+    "check": "B08/C07/G01",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "三档切换六报表并水平滚到表内末列",
+    "actual": "表内滚动 872/872；整页横向溢出=False",
+    "result": "通过",
+    "evidence": "report-layout-reverify.json",
+    "screenshot": "screenshots/report-layout-货款支付情况-390.png",
+    "limit": "仅指定场景，不等于整项/整页通过；真实保存与审批未测"
+  },
+  {
+    "id": "report-layout-费用支付情况-390",
+    "check": "B08/C07/G01",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "三档切换六报表并水平滚到表内末列",
+    "actual": "表内滚动 872/872；整页横向溢出=False",
+    "result": "通过",
+    "evidence": "report-layout-reverify.json",
+    "screenshot": "screenshots/report-layout-费用支付情况-390.png",
+    "limit": "仅指定场景，不等于整项/整页通过；真实保存与审批未测"
+  },
+  {
+    "id": "report-layout-报关回单催收-390",
+    "check": "B08/C07/G01",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "三档切换六报表并水平滚到表内末列",
+    "actual": "表内滚动 872/872；整页横向溢出=False",
+    "result": "通过",
+    "evidence": "report-layout-reverify.json",
+    "screenshot": "screenshots/report-layout-报关回单催收-390.png",
+    "limit": "仅指定场景，不等于整项/整页通过；真实保存与审批未测"
+  },
+  {
+    "id": "report-layout-申报退税统计-390",
+    "check": "B08/C07/G01",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "三档切换六报表并水平滚到表内末列",
+    "actual": "表内滚动 372/372；整页横向溢出=False",
+    "result": "通过",
+    "evidence": "report-layout-reverify.json",
+    "screenshot": "screenshots/report-layout-申报退税统计-390.png",
+    "limit": "仅指定场景，不等于整项/整页通过；真实保存与审批未测"
+  }
+]
