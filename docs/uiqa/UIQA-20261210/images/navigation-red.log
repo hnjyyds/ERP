@@ -1,0 +1,75 @@
+
+> xinpei-trade-frontend@0.1.0 test
+> vitest run ProductsPage
+
+
+ RUN  v4.1.9 /Users/dev/Documents/新裴贸易/frontend
+
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+stderr | src/app/pages/__tests__/ProductsPage.test.tsx > ProductsPage > 列表进入详情并返回时保留筛选、页码和每页条数
+Warning: [antd: Dropdown] `dropdownRender` is deprecated. Please use `popupRender` instead.
+Warning: [antd: Dropdown] `dropdownRender` is deprecated. Please use `popupRender` instead.
+
+stderr | src/app/pages/__tests__/ProductsPage.test.tsx > ProductsPage > 列表进入详情并返回时保留筛选、页码和每页条数
+Warning: [antd: Dropdown] `dropdownRender` is deprecated. Please use `popupRender` instead.
+
+stderr | src/app/pages/__tests__/ProductsPage.test.tsx > ProductsPage > 列表进入详情并返回时保留筛选、页码和每页条数
+Warning: [antd: Dropdown] `dropdownRender` is deprecated. Please use `popupRender` instead.
+
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+Not implemented: Window's getComputedStyle() method: with pseudo-elements
+ ❯ src/app/pages/__tests__/ProductsPage.test.tsx (20 tests | 1 failed) 5852ms
+     × 列表进入详情并返回时保留筛选、页码和每页条数 367ms
+
+⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  src/app/pages/__tests__/ProductsPage.test.tsx > ProductsPage > 列表进入详情并返回时保留筛选、页码和每页条数
+AssertionError: expected last "vi.fn()" call to have been called with [ Array(1) ]
+
+- Expected
++ Received
+
+  [
+-   "/masterdata/products/product-1?q=Test&status=active&page=3&page_size=20",
++   "/masterdata/products/product-1",
+  ]
+
+ ❯ src/app/pages/__tests__/ProductsPage.test.tsx:100:24
+     98|     const view = render(<ProductsPage detailId={null} onNavigate={onNa…
+     99|     await user.click(await screen.findByRole('button', { name: '查看详情' …
+    100|     expect(onNavigate).toHaveBeenLastCalledWith(`/masterdata/products/…
+       |                        ^
+    101|
+    102|     window.history.pushState({}, '', `/masterdata/products/product-1${…
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+
+ Test Files  1 failed (1)
+      Tests  1 failed | 19 passed (20)
+   Start at  04:24:31
+   Duration  7.30s (transform 198ms, setup 668ms, import 276ms, tests 5.85s, environment 441ms)
+
