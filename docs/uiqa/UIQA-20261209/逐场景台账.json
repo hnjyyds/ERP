@@ -1,0 +1,2198 @@
+[
+  {
+    "page": "/finance",
+    "region": "核销退税入口计数",
+    "checks": "A05/F02",
+    "scene": "独立读取失败",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "仅阻断该GET→刷新→解除阻断→点击重试",
+    "expected": "失败显示不可用并常驻提示；成功恢复真实计数",
+    "actual": "—、数量暂不可用、部分入口数量未能读取",
+    "result": "通过",
+    "evidence": [
+      "card-counts.json",
+      "screenshots/count-tax-failed-1440.png"
+    ],
+    "reason": "仅这5个来源的失败/恢复；大数据total仍缺真实UI样本"
+  },
+  {
+    "page": "/finance",
+    "region": "核销退税入口计数",
+    "checks": "A05/F02",
+    "scene": "恢复重试",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "仅阻断该GET→刷新→解除阻断→点击重试",
+    "expected": "失败显示不可用并常驻提示；成功恢复真实计数",
+    "actual": "数量恢复1，提示消失；金额摘要保持",
+    "result": "通过",
+    "evidence": [
+      "card-counts.json",
+      "screenshots/count-tax-retried-1440.png"
+    ],
+    "reason": "仅这5个来源的失败/恢复；大数据total仍缺真实UI样本"
+  },
+  {
+    "page": "/finance",
+    "region": "杂费管理入口计数",
+    "checks": "A05/F02",
+    "scene": "独立读取失败",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "仅阻断该GET→刷新→解除阻断→点击重试",
+    "expected": "失败显示不可用并常驻提示；成功恢复真实计数",
+    "actual": "—、数量暂不可用、部分入口数量未能读取",
+    "result": "通过",
+    "evidence": [
+      "card-counts.json",
+      "screenshots/count-misc-failed-1440.png"
+    ],
+    "reason": "仅这5个来源的失败/恢复；大数据total仍缺真实UI样本"
+  },
+  {
+    "page": "/finance",
+    "region": "杂费管理入口计数",
+    "checks": "A05/F02",
+    "scene": "恢复重试",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "仅阻断该GET→刷新→解除阻断→点击重试",
+    "expected": "失败显示不可用并常驻提示；成功恢复真实计数",
+    "actual": "数量恢复1，提示消失；金额摘要保持",
+    "result": "通过",
+    "evidence": [
+      "card-counts.json",
+      "screenshots/count-misc-retried-1440.png"
+    ],
+    "reason": "仅这5个来源的失败/恢复；大数据total仍缺真实UI样本"
+  },
+  {
+    "page": "/finance",
+    "region": "结算核算入口计数",
+    "checks": "A05/F02",
+    "scene": "独立读取失败",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "仅阻断该GET→刷新→解除阻断→点击重试",
+    "expected": "失败显示不可用并常驻提示；成功恢复真实计数",
+    "actual": "—、数量暂不可用、部分入口数量未能读取",
+    "result": "通过",
+    "evidence": [
+      "card-counts.json",
+      "screenshots/count-settlement-failed-1440.png"
+    ],
+    "reason": "仅这5个来源的失败/恢复；大数据total仍缺真实UI样本"
+  },
+  {
+    "page": "/finance",
+    "region": "结算核算入口计数",
+    "checks": "A05/F02",
+    "scene": "恢复重试",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "仅阻断该GET→刷新→解除阻断→点击重试",
+    "expected": "失败显示不可用并常驻提示；成功恢复真实计数",
+    "actual": "数量恢复1，提示消失；金额摘要保持",
+    "result": "通过",
+    "evidence": [
+      "card-counts.json",
+      "screenshots/count-settlement-retried-1440.png"
+    ],
+    "reason": "仅这5个来源的失败/恢复；大数据total仍缺真实UI样本"
+  },
+  {
+    "page": "/finance",
+    "region": "报销管理入口计数",
+    "checks": "A05/F02",
+    "scene": "独立读取失败",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "仅阻断该GET→刷新→解除阻断→点击重试",
+    "expected": "失败显示不可用并常驻提示；成功恢复真实计数",
+    "actual": "—、数量暂不可用、部分入口数量未能读取",
+    "result": "通过",
+    "evidence": [
+      "card-counts.json",
+      "screenshots/count-reimbursements-failed-1440.png"
+    ],
+    "reason": "仅这5个来源的失败/恢复；大数据total仍缺真实UI样本"
+  },
+  {
+    "page": "/finance",
+    "region": "报销管理入口计数",
+    "checks": "A05/F02",
+    "scene": "恢复重试",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "仅阻断该GET→刷新→解除阻断→点击重试",
+    "expected": "失败显示不可用并常驻提示；成功恢复真实计数",
+    "actual": "数量恢复1，提示消失；金额摘要保持",
+    "result": "通过",
+    "evidence": [
+      "card-counts.json",
+      "screenshots/count-reimbursements-retried-1440.png"
+    ],
+    "reason": "仅这5个来源的失败/恢复；大数据total仍缺真实UI样本"
+  },
+  {
+    "page": "/finance",
+    "region": "口岸数据导入入口计数",
+    "checks": "A05/F02",
+    "scene": "独立读取失败",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "仅阻断该GET→刷新→解除阻断→点击重试",
+    "expected": "失败显示不可用并常驻提示；成功恢复真实计数",
+    "actual": "—、数量暂不可用、部分入口数量未能读取",
+    "result": "通过",
+    "evidence": [
+      "card-counts.json",
+      "screenshots/count-port-failed-1440.png"
+    ],
+    "reason": "仅这5个来源的失败/恢复；大数据total仍缺真实UI样本"
+  },
+  {
+    "page": "/finance",
+    "region": "口岸数据导入入口计数",
+    "checks": "A05/F02",
+    "scene": "恢复重试",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "仅阻断该GET→刷新→解除阻断→点击重试",
+    "expected": "失败显示不可用并常驻提示；成功恢复真实计数",
+    "actual": "数量恢复1，提示消失；金额摘要保持",
+    "result": "通过",
+    "evidence": [
+      "card-counts.json",
+      "screenshots/count-port-retried-1440.png"
+    ],
+    "reason": "仅这5个来源的失败/恢复；大数据total仍缺真实UI样本"
+  },
+  {
+    "page": "/finance",
+    "region": "核销退税入口计数",
+    "checks": "A05/F02",
+    "scene": "独立读取失败",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "仅阻断该GET→刷新→解除阻断→点击重试",
+    "expected": "失败显示不可用并常驻提示；成功恢复真实计数",
+    "actual": "—、数量暂不可用、部分入口数量未能读取",
+    "result": "通过",
+    "evidence": [
+      "card-counts.json",
+      "screenshots/count-tax-failed-1280.png"
+    ],
+    "reason": "仅这5个来源的失败/恢复；大数据total仍缺真实UI样本"
+  },
+  {
+    "page": "/finance",
+    "region": "核销退税入口计数",
+    "checks": "A05/F02",
+    "scene": "恢复重试",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "仅阻断该GET→刷新→解除阻断→点击重试",
+    "expected": "失败显示不可用并常驻提示；成功恢复真实计数",
+    "actual": "数量恢复1，提示消失；金额摘要保持",
+    "result": "通过",
+    "evidence": [
+      "card-counts.json",
+      "screenshots/count-tax-retried-1280.png"
+    ],
+    "reason": "仅这5个来源的失败/恢复；大数据total仍缺真实UI样本"
+  },
+  {
+    "page": "/finance",
+    "region": "杂费管理入口计数",
+    "checks": "A05/F02",
+    "scene": "独立读取失败",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "仅阻断该GET→刷新→解除阻断→点击重试",
+    "expected": "失败显示不可用并常驻提示；成功恢复真实计数",
+    "actual": "—、数量暂不可用、部分入口数量未能读取",
+    "result": "通过",
+    "evidence": [
+      "card-counts.json",
+      "screenshots/count-misc-failed-1280.png"
+    ],
+    "reason": "仅这5个来源的失败/恢复；大数据total仍缺真实UI样本"
+  },
+  {
+    "page": "/finance",
+    "region": "杂费管理入口计数",
+    "checks": "A05/F02",
+    "scene": "恢复重试",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "仅阻断该GET→刷新→解除阻断→点击重试",
+    "expected": "失败显示不可用并常驻提示；成功恢复真实计数",
+    "actual": "数量恢复1，提示消失；金额摘要保持",
+    "result": "通过",
+    "evidence": [
+      "card-counts.json",
+      "screenshots/count-misc-retried-1280.png"
+    ],
+    "reason": "仅这5个来源的失败/恢复；大数据total仍缺真实UI样本"
+  },
+  {
+    "page": "/finance",
+    "region": "结算核算入口计数",
+    "checks": "A05/F02",
+    "scene": "独立读取失败",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "仅阻断该GET→刷新→解除阻断→点击重试",
+    "expected": "失败显示不可用并常驻提示；成功恢复真实计数",
+    "actual": "—、数量暂不可用、部分入口数量未能读取",
+    "result": "通过",
+    "evidence": [
+      "card-counts.json",
+      "screenshots/count-settlement-failed-1280.png"
+    ],
+    "reason": "仅这5个来源的失败/恢复；大数据total仍缺真实UI样本"
+  },
+  {
+    "page": "/finance",
+    "region": "结算核算入口计数",
+    "checks": "A05/F02",
+    "scene": "恢复重试",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "仅阻断该GET→刷新→解除阻断→点击重试",
+    "expected": "失败显示不可用并常驻提示；成功恢复真实计数",
+    "actual": "数量恢复1，提示消失；金额摘要保持",
+    "result": "通过",
+    "evidence": [
+      "card-counts.json",
+      "screenshots/count-settlement-retried-1280.png"
+    ],
+    "reason": "仅这5个来源的失败/恢复；大数据total仍缺真实UI样本"
+  },
+  {
+    "page": "/finance",
+    "region": "报销管理入口计数",
+    "checks": "A05/F02",
+    "scene": "独立读取失败",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "仅阻断该GET→刷新→解除阻断→点击重试",
+    "expected": "失败显示不可用并常驻提示；成功恢复真实计数",
+    "actual": "—、数量暂不可用、部分入口数量未能读取",
+    "result": "通过",
+    "evidence": [
+      "card-counts.json",
+      "screenshots/count-reimbursements-failed-1280.png"
+    ],
+    "reason": "仅这5个来源的失败/恢复；大数据total仍缺真实UI样本"
+  },
+  {
+    "page": "/finance",
+    "region": "报销管理入口计数",
+    "checks": "A05/F02",
+    "scene": "恢复重试",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "仅阻断该GET→刷新→解除阻断→点击重试",
+    "expected": "失败显示不可用并常驻提示；成功恢复真实计数",
+    "actual": "数量恢复1，提示消失；金额摘要保持",
+    "result": "通过",
+    "evidence": [
+      "card-counts.json",
+      "screenshots/count-reimbursements-retried-1280.png"
+    ],
+    "reason": "仅这5个来源的失败/恢复；大数据total仍缺真实UI样本"
+  },
+  {
+    "page": "/finance",
+    "region": "口岸数据导入入口计数",
+    "checks": "A05/F02",
+    "scene": "独立读取失败",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "仅阻断该GET→刷新→解除阻断→点击重试",
+    "expected": "失败显示不可用并常驻提示；成功恢复真实计数",
+    "actual": "—、数量暂不可用、部分入口数量未能读取",
+    "result": "通过",
+    "evidence": [
+      "card-counts.json",
+      "screenshots/count-port-failed-1280.png"
+    ],
+    "reason": "仅这5个来源的失败/恢复；大数据total仍缺真实UI样本"
+  },
+  {
+    "page": "/finance",
+    "region": "口岸数据导入入口计数",
+    "checks": "A05/F02",
+    "scene": "恢复重试",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "仅阻断该GET→刷新→解除阻断→点击重试",
+    "expected": "失败显示不可用并常驻提示；成功恢复真实计数",
+    "actual": "数量恢复1，提示消失；金额摘要保持",
+    "result": "通过",
+    "evidence": [
+      "card-counts.json",
+      "screenshots/count-port-retried-1280.png"
+    ],
+    "reason": "仅这5个来源的失败/恢复；大数据total仍缺真实UI样本"
+  },
+  {
+    "page": "/finance",
+    "region": "核销退税入口计数",
+    "checks": "A05/F02",
+    "scene": "独立读取失败",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "仅阻断该GET→刷新→解除阻断→点击重试",
+    "expected": "失败显示不可用并常驻提示；成功恢复真实计数",
+    "actual": "—、数量暂不可用、部分入口数量未能读取",
+    "result": "通过",
+    "evidence": [
+      "card-counts.json",
+      "screenshots/count-tax-failed-390.png"
+    ],
+    "reason": "仅这5个来源的失败/恢复；大数据total仍缺真实UI样本"
+  },
+  {
+    "page": "/finance",
+    "region": "核销退税入口计数",
+    "checks": "A05/F02",
+    "scene": "恢复重试",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "仅阻断该GET→刷新→解除阻断→点击重试",
+    "expected": "失败显示不可用并常驻提示；成功恢复真实计数",
+    "actual": "数量恢复1，提示消失；金额摘要保持",
+    "result": "通过",
+    "evidence": [
+      "card-counts.json",
+      "screenshots/count-tax-retried-390.png"
+    ],
+    "reason": "仅这5个来源的失败/恢复；大数据total仍缺真实UI样本"
+  },
+  {
+    "page": "/finance",
+    "region": "杂费管理入口计数",
+    "checks": "A05/F02",
+    "scene": "独立读取失败",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "仅阻断该GET→刷新→解除阻断→点击重试",
+    "expected": "失败显示不可用并常驻提示；成功恢复真实计数",
+    "actual": "—、数量暂不可用、部分入口数量未能读取",
+    "result": "通过",
+    "evidence": [
+      "card-counts.json",
+      "screenshots/count-misc-failed-390.png"
+    ],
+    "reason": "仅这5个来源的失败/恢复；大数据total仍缺真实UI样本"
+  },
+  {
+    "page": "/finance",
+    "region": "杂费管理入口计数",
+    "checks": "A05/F02",
+    "scene": "恢复重试",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "仅阻断该GET→刷新→解除阻断→点击重试",
+    "expected": "失败显示不可用并常驻提示；成功恢复真实计数",
+    "actual": "数量恢复1，提示消失；金额摘要保持",
+    "result": "通过",
+    "evidence": [
+      "card-counts.json",
+      "screenshots/count-misc-retried-390.png"
+    ],
+    "reason": "仅这5个来源的失败/恢复；大数据total仍缺真实UI样本"
+  },
+  {
+    "page": "/finance",
+    "region": "结算核算入口计数",
+    "checks": "A05/F02",
+    "scene": "独立读取失败",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "仅阻断该GET→刷新→解除阻断→点击重试",
+    "expected": "失败显示不可用并常驻提示；成功恢复真实计数",
+    "actual": "—、数量暂不可用、部分入口数量未能读取",
+    "result": "通过",
+    "evidence": [
+      "card-counts.json",
+      "screenshots/count-settlement-failed-390.png"
+    ],
+    "reason": "仅这5个来源的失败/恢复；大数据total仍缺真实UI样本"
+  },
+  {
+    "page": "/finance",
+    "region": "结算核算入口计数",
+    "checks": "A05/F02",
+    "scene": "恢复重试",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "仅阻断该GET→刷新→解除阻断→点击重试",
+    "expected": "失败显示不可用并常驻提示；成功恢复真实计数",
+    "actual": "数量恢复1，提示消失；金额摘要保持",
+    "result": "通过",
+    "evidence": [
+      "card-counts.json",
+      "screenshots/count-settlement-retried-390.png"
+    ],
+    "reason": "仅这5个来源的失败/恢复；大数据total仍缺真实UI样本"
+  },
+  {
+    "page": "/finance",
+    "region": "报销管理入口计数",
+    "checks": "A05/F02",
+    "scene": "独立读取失败",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "仅阻断该GET→刷新→解除阻断→点击重试",
+    "expected": "失败显示不可用并常驻提示；成功恢复真实计数",
+    "actual": "—、数量暂不可用、部分入口数量未能读取",
+    "result": "通过",
+    "evidence": [
+      "card-counts.json",
+      "screenshots/count-reimbursements-failed-390.png"
+    ],
+    "reason": "仅这5个来源的失败/恢复；大数据total仍缺真实UI样本"
+  },
+  {
+    "page": "/finance",
+    "region": "报销管理入口计数",
+    "checks": "A05/F02",
+    "scene": "恢复重试",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "仅阻断该GET→刷新→解除阻断→点击重试",
+    "expected": "失败显示不可用并常驻提示；成功恢复真实计数",
+    "actual": "数量恢复1，提示消失；金额摘要保持",
+    "result": "通过",
+    "evidence": [
+      "card-counts.json",
+      "screenshots/count-reimbursements-retried-390.png"
+    ],
+    "reason": "仅这5个来源的失败/恢复；大数据total仍缺真实UI样本"
+  },
+  {
+    "page": "/finance",
+    "region": "口岸数据导入入口计数",
+    "checks": "A05/F02",
+    "scene": "独立读取失败",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "仅阻断该GET→刷新→解除阻断→点击重试",
+    "expected": "失败显示不可用并常驻提示；成功恢复真实计数",
+    "actual": "—、数量暂不可用、部分入口数量未能读取",
+    "result": "通过",
+    "evidence": [
+      "card-counts.json",
+      "screenshots/count-port-failed-390.png"
+    ],
+    "reason": "仅这5个来源的失败/恢复；大数据total仍缺真实UI样本"
+  },
+  {
+    "page": "/finance",
+    "region": "口岸数据导入入口计数",
+    "checks": "A05/F02",
+    "scene": "恢复重试",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "仅阻断该GET→刷新→解除阻断→点击重试",
+    "expected": "失败显示不可用并常驻提示；成功恢复真实计数",
+    "actual": "数量恢复1，提示消失；金额摘要保持",
+    "result": "通过",
+    "evidence": [
+      "card-counts.json",
+      "screenshots/count-port-retried-390.png"
+    ],
+    "reason": "仅这5个来源的失败/恢复；大数据total仍缺真实UI样本"
+  },
+  {
+    "page": "/",
+    "region": "管理快捷入口",
+    "checks": "D01/D06/D07",
+    "scene": "完整可编辑草稿→取消→重开",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "填写各可编辑字段，仅点击明确的关闭/取消，重新打开",
+    "expected": "恢复默认字段与顶部位置；末尾按钮可达",
+    "actual": "名称和目标清空，图标layout-dashboard，排序100；刷新配置仍0条",
+    "result": "通过",
+    "evidence": [
+      "shortcut-draft.json",
+      "screenshots/shortcut-default-1440.png",
+      "screenshots/shortcut-filled-1440.png",
+      "screenshots/shortcut-reopened-1440.png"
+    ],
+    "reason": "仅新增草稿取消路径；未提交、未验证编辑切换记录及所有退出方式"
+  },
+  {
+    "page": "/",
+    "region": "管理快捷入口",
+    "checks": "D01/D06/D07",
+    "scene": "完整可编辑草稿→取消→重开",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "填写各可编辑字段，仅点击明确的关闭/取消，重新打开",
+    "expected": "恢复默认字段与顶部位置；末尾按钮可达",
+    "actual": "名称和目标清空，图标layout-dashboard，排序100；刷新配置仍0条",
+    "result": "通过",
+    "evidence": [
+      "shortcut-draft.json",
+      "screenshots/shortcut-default-1280.png",
+      "screenshots/shortcut-filled-1280.png",
+      "screenshots/shortcut-reopened-1280.png"
+    ],
+    "reason": "仅新增草稿取消路径；未提交、未验证编辑切换记录及所有退出方式"
+  },
+  {
+    "page": "/",
+    "region": "管理快捷入口",
+    "checks": "D01/D06/D07",
+    "scene": "完整可编辑草稿→取消→重开",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "填写各可编辑字段，仅点击明确的关闭/取消，重新打开",
+    "expected": "恢复默认字段与顶部位置；末尾按钮可达",
+    "actual": "名称和目标清空，图标layout-dashboard，排序100；刷新配置仍0条",
+    "result": "通过",
+    "evidence": [
+      "shortcut-draft.json",
+      "screenshots/shortcut-default-390.png",
+      "screenshots/shortcut-filled-390.png",
+      "screenshots/shortcut-reopened-390.png"
+    ],
+    "reason": "仅新增草稿取消路径；未提交、未验证编辑切换记录及所有退出方式"
+  },
+  {
+    "page": "/finance/tax",
+    "region": "核销单领用",
+    "checks": "D01/D06/D07",
+    "scene": "完整可编辑草稿→取消→重开",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "填写各可编辑字段，仅点击明确的关闭/取消，重新打开",
+    "expected": "恢复默认字段与顶部位置；末尾按钮可达",
+    "actual": "字段恢复默认；390px核销通过外层modal-wrap滚动到末尾，再开回顶部",
+    "result": "通过",
+    "evidence": [
+      "tax-draft.json",
+      "screenshots/tax-draft-default-1440.png",
+      "screenshots/tax-draft-filled-bottom-1440.png",
+      "screenshots/tax-draft-reopened-1440.png"
+    ],
+    "reason": "仅新增草稿取消路径；未提交、未验证编辑切换记录及所有退出方式"
+  },
+  {
+    "page": "/finance/tax",
+    "region": "核销单领用",
+    "checks": "D01/D06/D07",
+    "scene": "完整可编辑草稿→取消→重开",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "填写各可编辑字段，仅点击明确的关闭/取消，重新打开",
+    "expected": "恢复默认字段与顶部位置；末尾按钮可达",
+    "actual": "字段恢复默认；390px核销通过外层modal-wrap滚动到末尾，再开回顶部",
+    "result": "通过",
+    "evidence": [
+      "tax-draft.json",
+      "screenshots/tax-draft-default-1280.png",
+      "screenshots/tax-draft-filled-bottom-1280.png",
+      "screenshots/tax-draft-reopened-1280.png"
+    ],
+    "reason": "仅新增草稿取消路径；未提交、未验证编辑切换记录及所有退出方式"
+  },
+  {
+    "page": "/finance/tax",
+    "region": "核销单领用",
+    "checks": "D01/D06/D07",
+    "scene": "完整可编辑草稿→取消→重开",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "填写各可编辑字段，仅点击明确的关闭/取消，重新打开",
+    "expected": "恢复默认字段与顶部位置；末尾按钮可达",
+    "actual": "字段恢复默认；390px核销通过外层modal-wrap滚动到末尾，再开回顶部",
+    "result": "通过",
+    "evidence": [
+      "tax-draft.json",
+      "screenshots/tax-draft-default-390.png",
+      "screenshots/tax-draft-filled-bottom-390.png",
+      "screenshots/tax-draft-reopened-390.png"
+    ],
+    "reason": "仅新增草稿取消路径；未提交、未验证编辑切换记录及所有退出方式"
+  },
+  {
+    "page": "/finance/reports",
+    "region": "包含已登记",
+    "checks": "B07/G03",
+    "scene": "Space勾选并查询",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "键盘Space切换，实际点击查询",
+    "expected": "选中1条，取消0条；复选框与文字同行居中",
+    "actual": "选中=True，结果1条；图形16px，标签36px",
+    "result": "通过",
+    "evidence": [
+      "report-checkbox.json",
+      "screenshots/checkbox-1440-checked.png"
+    ],
+    "reason": "仅该控件；不是整页所有键盘路径通过"
+  },
+  {
+    "page": "/finance/reports",
+    "region": "包含已登记",
+    "checks": "B07/G03",
+    "scene": "Space取消并查询",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "键盘Space切换，实际点击查询",
+    "expected": "选中1条，取消0条；复选框与文字同行居中",
+    "actual": "选中=False，结果0条；图形16px，标签36px",
+    "result": "通过",
+    "evidence": [
+      "report-checkbox.json",
+      "screenshots/checkbox-1440-cleared.png"
+    ],
+    "reason": "仅该控件；不是整页所有键盘路径通过"
+  },
+  {
+    "page": "/finance/reports",
+    "region": "包含已登记",
+    "checks": "B07/G03",
+    "scene": "Space勾选并查询",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "键盘Space切换，实际点击查询",
+    "expected": "选中1条，取消0条；复选框与文字同行居中",
+    "actual": "选中=True，结果1条；图形16px，标签36px",
+    "result": "通过",
+    "evidence": [
+      "report-checkbox.json",
+      "screenshots/checkbox-1280-checked.png"
+    ],
+    "reason": "仅该控件；不是整页所有键盘路径通过"
+  },
+  {
+    "page": "/finance/reports",
+    "region": "包含已登记",
+    "checks": "B07/G03",
+    "scene": "Space取消并查询",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "键盘Space切换，实际点击查询",
+    "expected": "选中1条，取消0条；复选框与文字同行居中",
+    "actual": "选中=False，结果0条；图形16px，标签36px",
+    "result": "通过",
+    "evidence": [
+      "report-checkbox.json",
+      "screenshots/checkbox-1280-cleared.png"
+    ],
+    "reason": "仅该控件；不是整页所有键盘路径通过"
+  },
+  {
+    "page": "/finance/reports",
+    "region": "包含已登记",
+    "checks": "B07/G03",
+    "scene": "Space勾选并查询",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "键盘Space切换，实际点击查询",
+    "expected": "选中1条，取消0条；复选框与文字同行居中",
+    "actual": "选中=True，结果1条；图形16px，标签44px",
+    "result": "通过",
+    "evidence": [
+      "report-checkbox.json",
+      "screenshots/checkbox-390-checked.png"
+    ],
+    "reason": "仅该控件；不是整页所有键盘路径通过"
+  },
+  {
+    "page": "/finance/reports",
+    "region": "包含已登记",
+    "checks": "B07/G03",
+    "scene": "Space取消并查询",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "键盘Space切换，实际点击查询",
+    "expected": "选中1条，取消0条；复选框与文字同行居中",
+    "actual": "选中=False，结果0条；图形16px，标签44px",
+    "result": "通过",
+    "evidence": [
+      "report-checkbox.json",
+      "screenshots/checkbox-390-cleared.png"
+    ],
+    "reason": "仅该控件；不是整页所有键盘路径通过"
+  },
+  {
+    "page": "/masterdata/products",
+    "region": "主列表首/末列、末行和分页",
+    "checks": "B02/B08/C07/G01/G04",
+    "scene": "当前有数据列表",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "侧栏进入→实际滚到表首→表内横滚末列→纵滚末行及分页",
+    "expected": "同一行内容垂直居中，状态/日期可读；末列操作及分页可见，整页不横溢",
+    "actual": "已查看三状态截图；当前样本行内对齐、列宽与滚动通过",
+    "result": "通过",
+    "evidence": [
+      "table-readonly.json",
+      "screenshots/masterdata-products-1440-first.png",
+      "screenshots/masterdata-products-1440-last-columns.png",
+      "screenshots/masterdata-products-1440-bottom.png"
+    ],
+    "reason": "当前主列表与样本；详情/弹窗/其他状态、大数据与分页切换不据此签收"
+  },
+  {
+    "page": "/masterdata/products",
+    "region": "主列表首/末列、末行和分页",
+    "checks": "B02/B08/C07/G01/G04",
+    "scene": "当前有数据列表",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "侧栏进入→实际滚到表首→表内横滚末列→纵滚末行及分页",
+    "expected": "同一行内容垂直居中，状态/日期可读；末列操作及分页可见，整页不横溢",
+    "actual": "已查看三状态截图；当前样本行内对齐、列宽与滚动通过",
+    "result": "通过",
+    "evidence": [
+      "table-readonly.json",
+      "screenshots/masterdata-products-1280-first.png",
+      "screenshots/masterdata-products-1280-last-columns.png",
+      "screenshots/masterdata-products-1280-bottom.png"
+    ],
+    "reason": "当前主列表与样本；详情/弹窗/其他状态、大数据与分页切换不据此签收"
+  },
+  {
+    "page": "/masterdata/products",
+    "region": "主列表首/末列、末行和分页",
+    "checks": "B02/B08/C07/G01/G04",
+    "scene": "当前有数据列表",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "侧栏进入→实际滚到表首→表内横滚末列→纵滚末行及分页",
+    "expected": "同一行内容垂直居中，状态/日期可读；末列操作及分页可见，整页不横溢",
+    "actual": "已查看三状态截图；当前样本行内对齐、列宽与滚动通过",
+    "result": "通过",
+    "evidence": [
+      "table-readonly.json",
+      "screenshots/masterdata-products-390-first.png",
+      "screenshots/masterdata-products-390-last-columns.png",
+      "screenshots/masterdata-products-390-bottom.png"
+    ],
+    "reason": "当前主列表与样本；详情/弹窗/其他状态、大数据与分页切换不据此签收"
+  },
+  {
+    "page": "/masterdata/suppliers",
+    "region": "主列表首/末列、末行和分页",
+    "checks": "B02/B08/C07/G01/G04",
+    "scene": "当前有数据列表",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "侧栏进入→实际滚到表首→表内横滚末列→纵滚末行及分页",
+    "expected": "同一行内容垂直居中，状态/日期可读；末列操作及分页可见，整页不横溢",
+    "actual": "已查看三状态截图；当前样本行内对齐、列宽与滚动通过",
+    "result": "通过",
+    "evidence": [
+      "table-readonly.json",
+      "screenshots/masterdata-suppliers-1440-first.png",
+      "screenshots/masterdata-suppliers-1440-last-columns.png",
+      "screenshots/masterdata-suppliers-1440-bottom.png"
+    ],
+    "reason": "当前主列表与样本；详情/弹窗/其他状态、大数据与分页切换不据此签收"
+  },
+  {
+    "page": "/masterdata/suppliers",
+    "region": "主列表首/末列、末行和分页",
+    "checks": "B02/B08/C07/G01/G04",
+    "scene": "当前有数据列表",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "侧栏进入→实际滚到表首→表内横滚末列→纵滚末行及分页",
+    "expected": "同一行内容垂直居中，状态/日期可读；末列操作及分页可见，整页不横溢",
+    "actual": "已查看三状态截图；当前样本行内对齐、列宽与滚动通过",
+    "result": "通过",
+    "evidence": [
+      "table-readonly.json",
+      "screenshots/masterdata-suppliers-1280-first.png",
+      "screenshots/masterdata-suppliers-1280-last-columns.png",
+      "screenshots/masterdata-suppliers-1280-bottom.png"
+    ],
+    "reason": "当前主列表与样本；详情/弹窗/其他状态、大数据与分页切换不据此签收"
+  },
+  {
+    "page": "/masterdata/suppliers",
+    "region": "主列表首/末列、末行和分页",
+    "checks": "B02/B08/C07/G01/G04",
+    "scene": "当前有数据列表",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "侧栏进入→实际滚到表首→表内横滚末列→纵滚末行及分页",
+    "expected": "同一行内容垂直居中，状态/日期可读；末列操作及分页可见，整页不横溢",
+    "actual": "已查看三状态截图；当前样本行内对齐、列宽与滚动通过",
+    "result": "通过",
+    "evidence": [
+      "table-readonly.json",
+      "screenshots/masterdata-suppliers-390-first.png",
+      "screenshots/masterdata-suppliers-390-last-columns.png",
+      "screenshots/masterdata-suppliers-390-bottom.png"
+    ],
+    "reason": "当前主列表与样本；详情/弹窗/其他状态、大数据与分页切换不据此签收"
+  },
+  {
+    "page": "/masterdata/customers",
+    "region": "主列表首/末列、末行和分页",
+    "checks": "B02/B08/C07/G01/G04",
+    "scene": "当前有数据列表",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "侧栏进入→实际滚到表首→表内横滚末列→纵滚末行及分页",
+    "expected": "同一行内容垂直居中，状态/日期可读；末列操作及分页可见，整页不横溢",
+    "actual": "已查看三状态截图；当前样本行内对齐、列宽与滚动通过",
+    "result": "通过",
+    "evidence": [
+      "table-readonly.json",
+      "screenshots/masterdata-customers-1440-first.png",
+      "screenshots/masterdata-customers-1440-last-columns.png",
+      "screenshots/masterdata-customers-1440-bottom.png"
+    ],
+    "reason": "当前主列表与样本；详情/弹窗/其他状态、大数据与分页切换不据此签收"
+  },
+  {
+    "page": "/masterdata/customers",
+    "region": "主列表首/末列、末行和分页",
+    "checks": "B02/B08/C07/G01/G04",
+    "scene": "当前有数据列表",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "侧栏进入→实际滚到表首→表内横滚末列→纵滚末行及分页",
+    "expected": "同一行内容垂直居中，状态/日期可读；末列操作及分页可见，整页不横溢",
+    "actual": "已查看三状态截图；当前样本行内对齐、列宽与滚动通过",
+    "result": "通过",
+    "evidence": [
+      "table-readonly.json",
+      "screenshots/masterdata-customers-1280-first.png",
+      "screenshots/masterdata-customers-1280-last-columns.png",
+      "screenshots/masterdata-customers-1280-bottom.png"
+    ],
+    "reason": "当前主列表与样本；详情/弹窗/其他状态、大数据与分页切换不据此签收"
+  },
+  {
+    "page": "/masterdata/customers",
+    "region": "主列表首/末列、末行和分页",
+    "checks": "B02/B08/C07/G01/G04",
+    "scene": "当前有数据列表",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "侧栏进入→实际滚到表首→表内横滚末列→纵滚末行及分页",
+    "expected": "同一行内容垂直居中，状态/日期可读；末列操作及分页可见，整页不横溢",
+    "actual": "已查看三状态截图；当前样本行内对齐、列宽与滚动通过",
+    "result": "通过",
+    "evidence": [
+      "table-readonly.json",
+      "screenshots/masterdata-customers-390-first.png",
+      "screenshots/masterdata-customers-390-last-columns.png",
+      "screenshots/masterdata-customers-390-bottom.png"
+    ],
+    "reason": "当前主列表与样本；详情/弹窗/其他状态、大数据与分页切换不据此签收"
+  },
+  {
+    "page": "/masterdata/partners",
+    "region": "主列表首/末列、末行和分页",
+    "checks": "B02/B08/C07/G01/G04",
+    "scene": "当前有数据列表",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "侧栏进入→实际滚到表首→表内横滚末列→纵滚末行及分页",
+    "expected": "同一行内容垂直居中，状态/日期可读；末列操作及分页可见，整页不横溢",
+    "actual": "已查看三状态截图；当前样本行内对齐、列宽与滚动通过",
+    "result": "通过",
+    "evidence": [
+      "table-readonly.json",
+      "screenshots/masterdata-partners-1440-first.png",
+      "screenshots/masterdata-partners-1440-last-columns.png",
+      "screenshots/masterdata-partners-1440-bottom.png"
+    ],
+    "reason": "当前主列表与样本；详情/弹窗/其他状态、大数据与分页切换不据此签收"
+  },
+  {
+    "page": "/masterdata/partners",
+    "region": "主列表首/末列、末行和分页",
+    "checks": "B02/B08/C07/G01/G04",
+    "scene": "当前有数据列表",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "侧栏进入→实际滚到表首→表内横滚末列→纵滚末行及分页",
+    "expected": "同一行内容垂直居中，状态/日期可读；末列操作及分页可见，整页不横溢",
+    "actual": "已查看三状态截图；当前样本行内对齐、列宽与滚动通过",
+    "result": "通过",
+    "evidence": [
+      "table-readonly.json",
+      "screenshots/masterdata-partners-1280-first.png",
+      "screenshots/masterdata-partners-1280-last-columns.png",
+      "screenshots/masterdata-partners-1280-bottom.png"
+    ],
+    "reason": "当前主列表与样本；详情/弹窗/其他状态、大数据与分页切换不据此签收"
+  },
+  {
+    "page": "/masterdata/partners",
+    "region": "主列表首/末列、末行和分页",
+    "checks": "B02/B08/C07/G01/G04",
+    "scene": "当前有数据列表",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "侧栏进入→实际滚到表首→表内横滚末列→纵滚末行及分页",
+    "expected": "同一行内容垂直居中，状态/日期可读；末列操作及分页可见，整页不横溢",
+    "actual": "已查看三状态截图；当前样本行内对齐、列宽与滚动通过",
+    "result": "通过",
+    "evidence": [
+      "table-readonly.json",
+      "screenshots/masterdata-partners-390-first.png",
+      "screenshots/masterdata-partners-390-last-columns.png",
+      "screenshots/masterdata-partners-390-bottom.png"
+    ],
+    "reason": "当前主列表与样本；详情/弹窗/其他状态、大数据与分页切换不据此签收"
+  },
+  {
+    "page": "/masterdata/document-parties",
+    "region": "主列表首/末列、末行和分页",
+    "checks": "B02/B08/C07/G01/G04",
+    "scene": "当前有数据列表",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "侧栏进入→实际滚到表首→表内横滚末列→纵滚末行及分页",
+    "expected": "同一行内容垂直居中，状态/日期可读；末列操作及分页可见，整页不横溢",
+    "actual": "已查看三状态截图；当前样本行内对齐、列宽与滚动通过",
+    "result": "通过",
+    "evidence": [
+      "table-readonly.json",
+      "screenshots/masterdata-document-parties-1440-first.png",
+      "screenshots/masterdata-document-parties-1440-last-columns.png",
+      "screenshots/masterdata-document-parties-1440-bottom.png"
+    ],
+    "reason": "当前主列表与样本；详情/弹窗/其他状态、大数据与分页切换不据此签收"
+  },
+  {
+    "page": "/masterdata/document-parties",
+    "region": "主列表首/末列、末行和分页",
+    "checks": "B02/B08/C07/G01/G04",
+    "scene": "当前有数据列表",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "侧栏进入→实际滚到表首→表内横滚末列→纵滚末行及分页",
+    "expected": "同一行内容垂直居中，状态/日期可读；末列操作及分页可见，整页不横溢",
+    "actual": "已查看三状态截图；当前样本行内对齐、列宽与滚动通过",
+    "result": "通过",
+    "evidence": [
+      "table-readonly.json",
+      "screenshots/masterdata-document-parties-1280-first.png",
+      "screenshots/masterdata-document-parties-1280-last-columns.png",
+      "screenshots/masterdata-document-parties-1280-bottom.png"
+    ],
+    "reason": "当前主列表与样本；详情/弹窗/其他状态、大数据与分页切换不据此签收"
+  },
+  {
+    "page": "/masterdata/document-parties",
+    "region": "主列表首/末列、末行和分页",
+    "checks": "B02/B08/C07/G01/G04",
+    "scene": "当前有数据列表",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "侧栏进入→实际滚到表首→表内横滚末列→纵滚末行及分页",
+    "expected": "同一行内容垂直居中，状态/日期可读；末列操作及分页可见，整页不横溢",
+    "actual": "已查看三状态截图；当前样本行内对齐、列宽与滚动通过",
+    "result": "通过",
+    "evidence": [
+      "table-readonly.json",
+      "screenshots/masterdata-document-parties-390-first.png",
+      "screenshots/masterdata-document-parties-390-last-columns.png",
+      "screenshots/masterdata-document-parties-390-bottom.png"
+    ],
+    "reason": "当前主列表与样本；详情/弹窗/其他状态、大数据与分页切换不据此签收"
+  },
+  {
+    "page": "/sales/contracts",
+    "region": "主列表首/末列、末行和分页",
+    "checks": "B02/B08/C07/G01/G04",
+    "scene": "当前有数据列表",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "侧栏进入→实际滚到表首→表内横滚末列→纵滚末行及分页",
+    "expected": "同一行内容垂直居中，状态/日期可读；末列操作及分页可见，整页不横溢",
+    "actual": "已查看三状态截图；当前样本行内对齐、列宽与滚动通过",
+    "result": "通过",
+    "evidence": [
+      "table-readonly.json",
+      "screenshots/sales-contracts-1440-first.png",
+      "screenshots/sales-contracts-1440-last-columns.png",
+      "screenshots/sales-contracts-1440-bottom.png"
+    ],
+    "reason": "当前主列表与样本；详情/弹窗/其他状态、大数据与分页切换不据此签收"
+  },
+  {
+    "page": "/sales/contracts",
+    "region": "主列表首/末列、末行和分页",
+    "checks": "B02/B08/C07/G01/G04",
+    "scene": "当前有数据列表",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "侧栏进入→实际滚到表首→表内横滚末列→纵滚末行及分页",
+    "expected": "同一行内容垂直居中，状态/日期可读；末列操作及分页可见，整页不横溢",
+    "actual": "已查看三状态截图；当前样本行内对齐、列宽与滚动通过",
+    "result": "通过",
+    "evidence": [
+      "table-readonly.json",
+      "screenshots/sales-contracts-1280-first.png",
+      "screenshots/sales-contracts-1280-last-columns.png",
+      "screenshots/sales-contracts-1280-bottom.png"
+    ],
+    "reason": "当前主列表与样本；详情/弹窗/其他状态、大数据与分页切换不据此签收"
+  },
+  {
+    "page": "/sales/contracts",
+    "region": "主列表首/末列、末行和分页",
+    "checks": "B02/B08/C07/G01/G04",
+    "scene": "当前有数据列表",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "侧栏进入→实际滚到表首→表内横滚末列→纵滚末行及分页",
+    "expected": "同一行内容垂直居中，状态/日期可读；末列操作及分页可见，整页不横溢",
+    "actual": "已查看三状态截图；当前样本行内对齐、列宽与滚动通过",
+    "result": "通过",
+    "evidence": [
+      "table-readonly.json",
+      "screenshots/sales-contracts-390-first.png",
+      "screenshots/sales-contracts-390-last-columns.png",
+      "screenshots/sales-contracts-390-bottom.png"
+    ],
+    "reason": "当前主列表与样本；详情/弹窗/其他状态、大数据与分页切换不据此签收"
+  },
+  {
+    "page": "/purchase/contracts",
+    "region": "主列表首/末列、末行和分页",
+    "checks": "B02/B08/C07/G01/G04",
+    "scene": "当前有数据列表",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "侧栏进入→实际滚到表首→表内横滚末列→纵滚末行及分页",
+    "expected": "同一行内容垂直居中，状态/日期可读；末列操作及分页可见，整页不横溢",
+    "actual": "已查看三状态截图；当前样本行内对齐、列宽与滚动通过",
+    "result": "通过",
+    "evidence": [
+      "table-readonly.json",
+      "screenshots/purchase-contracts-1440-first.png",
+      "screenshots/purchase-contracts-1440-last-columns.png",
+      "screenshots/purchase-contracts-1440-bottom.png"
+    ],
+    "reason": "当前主列表与样本；详情/弹窗/其他状态、大数据与分页切换不据此签收"
+  },
+  {
+    "page": "/purchase/contracts",
+    "region": "主列表首/末列、末行和分页",
+    "checks": "B02/B08/C07/G01/G04",
+    "scene": "当前有数据列表",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "侧栏进入→实际滚到表首→表内横滚末列→纵滚末行及分页",
+    "expected": "同一行内容垂直居中，状态/日期可读；末列操作及分页可见，整页不横溢",
+    "actual": "已查看三状态截图；当前样本行内对齐、列宽与滚动通过",
+    "result": "通过",
+    "evidence": [
+      "table-readonly.json",
+      "screenshots/purchase-contracts-1280-first.png",
+      "screenshots/purchase-contracts-1280-last-columns.png",
+      "screenshots/purchase-contracts-1280-bottom.png"
+    ],
+    "reason": "当前主列表与样本；详情/弹窗/其他状态、大数据与分页切换不据此签收"
+  },
+  {
+    "page": "/purchase/contracts",
+    "region": "主列表首/末列、末行和分页",
+    "checks": "B02/B08/C07/G01/G04",
+    "scene": "当前有数据列表",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "侧栏进入→实际滚到表首→表内横滚末列→纵滚末行及分页",
+    "expected": "同一行内容垂直居中，状态/日期可读；末列操作及分页可见，整页不横溢",
+    "actual": "已查看三状态截图；当前样本行内对齐、列宽与滚动通过",
+    "result": "通过",
+    "evidence": [
+      "table-readonly.json",
+      "screenshots/purchase-contracts-390-first.png",
+      "screenshots/purchase-contracts-390-last-columns.png",
+      "screenshots/purchase-contracts-390-bottom.png"
+    ],
+    "reason": "当前主列表与样本；详情/弹窗/其他状态、大数据与分页切换不据此签收"
+  },
+  {
+    "page": "/sales/quotations",
+    "region": "主列表首/末列、末行和分页",
+    "checks": "B02/B08/C07/G01/G04",
+    "scene": "当前有数据列表",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "侧栏进入→实际滚到表首→表内横滚末列→纵滚末行及分页",
+    "expected": "同一行内容垂直居中，状态/日期可读；末列操作及分页可见，整页不横溢",
+    "actual": "已查看三状态截图；当前样本行内对齐、列宽与滚动通过",
+    "result": "通过",
+    "evidence": [
+      "table-readonly.json",
+      "screenshots/sales-quotations-1440-first.png",
+      "screenshots/sales-quotations-1440-last-columns.png",
+      "screenshots/sales-quotations-1440-bottom.png"
+    ],
+    "reason": "当前主列表与样本；详情/弹窗/其他状态、大数据与分页切换不据此签收"
+  },
+  {
+    "page": "/sales/quotations",
+    "region": "主列表首/末列、末行和分页",
+    "checks": "B02/B08/C07/G01/G04",
+    "scene": "当前有数据列表",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "侧栏进入→实际滚到表首→表内横滚末列→纵滚末行及分页",
+    "expected": "同一行内容垂直居中，状态/日期可读；末列操作及分页可见，整页不横溢",
+    "actual": "已查看三状态截图；当前样本行内对齐、列宽与滚动通过",
+    "result": "通过",
+    "evidence": [
+      "table-readonly.json",
+      "screenshots/sales-quotations-1280-first.png",
+      "screenshots/sales-quotations-1280-last-columns.png",
+      "screenshots/sales-quotations-1280-bottom.png"
+    ],
+    "reason": "当前主列表与样本；详情/弹窗/其他状态、大数据与分页切换不据此签收"
+  },
+  {
+    "page": "/sales/quotations",
+    "region": "主列表首/末列、末行和分页",
+    "checks": "B02/B08/C07/G01/G04",
+    "scene": "当前有数据列表",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "侧栏进入→实际滚到表首→表内横滚末列→纵滚末行及分页",
+    "expected": "同一行内容垂直居中，状态/日期可读；末列操作及分页可见，整页不横溢",
+    "actual": "已查看三状态截图；当前样本行内对齐、列宽与滚动通过",
+    "result": "通过",
+    "evidence": [
+      "table-readonly.json",
+      "screenshots/sales-quotations-390-first.png",
+      "screenshots/sales-quotations-390-last-columns.png",
+      "screenshots/sales-quotations-390-bottom.png"
+    ],
+    "reason": "当前主列表与样本；详情/弹窗/其他状态、大数据与分页切换不据此签收"
+  },
+  {
+    "page": "/sales/shipments",
+    "region": "主列表首/末列、末行和分页",
+    "checks": "B02/B08/C07/G01/G04",
+    "scene": "当前有数据列表",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "侧栏进入→实际滚到表首→表内横滚末列→纵滚末行及分页",
+    "expected": "同一行内容垂直居中，状态/日期可读；末列操作及分页可见，整页不横溢",
+    "actual": "已查看三状态截图；当前样本行内对齐、列宽与滚动通过",
+    "result": "通过",
+    "evidence": [
+      "table-readonly.json",
+      "screenshots/sales-shipments-1440-first.png",
+      "screenshots/sales-shipments-1440-last-columns.png",
+      "screenshots/sales-shipments-1440-bottom.png"
+    ],
+    "reason": "当前主列表与样本；详情/弹窗/其他状态、大数据与分页切换不据此签收"
+  },
+  {
+    "page": "/sales/shipments",
+    "region": "主列表首/末列、末行和分页",
+    "checks": "B02/B08/C07/G01/G04",
+    "scene": "当前有数据列表",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "侧栏进入→实际滚到表首→表内横滚末列→纵滚末行及分页",
+    "expected": "同一行内容垂直居中，状态/日期可读；末列操作及分页可见，整页不横溢",
+    "actual": "已查看三状态截图；当前样本行内对齐、列宽与滚动通过",
+    "result": "通过",
+    "evidence": [
+      "table-readonly.json",
+      "screenshots/sales-shipments-1280-first.png",
+      "screenshots/sales-shipments-1280-last-columns.png",
+      "screenshots/sales-shipments-1280-bottom.png"
+    ],
+    "reason": "当前主列表与样本；详情/弹窗/其他状态、大数据与分页切换不据此签收"
+  },
+  {
+    "page": "/sales/shipments",
+    "region": "主列表首/末列、末行和分页",
+    "checks": "B02/B08/C07/G01/G04",
+    "scene": "当前有数据列表",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "侧栏进入→实际滚到表首→表内横滚末列→纵滚末行及分页",
+    "expected": "同一行内容垂直居中，状态/日期可读；末列操作及分页可见，整页不横溢",
+    "actual": "已查看三状态截图；当前样本行内对齐、列宽与滚动通过",
+    "result": "通过",
+    "evidence": [
+      "table-readonly.json",
+      "screenshots/sales-shipments-390-first.png",
+      "screenshots/sales-shipments-390-last-columns.png",
+      "screenshots/sales-shipments-390-bottom.png"
+    ],
+    "reason": "当前主列表与样本；详情/弹窗/其他状态、大数据与分页切换不据此签收"
+  },
+  {
+    "page": "/purchase/inquiries",
+    "region": "主列表首/末列、末行和分页",
+    "checks": "B02/B08/C07/G01/G04",
+    "scene": "当前有数据列表",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "侧栏进入→实际滚到表首→表内横滚末列→纵滚末行及分页",
+    "expected": "同一行内容垂直居中，状态/日期可读；末列操作及分页可见，整页不横溢",
+    "actual": "已查看三状态截图；当前样本行内对齐、列宽与滚动通过",
+    "result": "通过",
+    "evidence": [
+      "table-readonly.json",
+      "screenshots/purchase-inquiries-1440-first.png",
+      "screenshots/purchase-inquiries-1440-last-columns.png",
+      "screenshots/purchase-inquiries-1440-bottom.png"
+    ],
+    "reason": "当前主列表与样本；详情/弹窗/其他状态、大数据与分页切换不据此签收"
+  },
+  {
+    "page": "/purchase/inquiries",
+    "region": "主列表首/末列、末行和分页",
+    "checks": "B02/B08/C07/G01/G04",
+    "scene": "当前有数据列表",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "侧栏进入→实际滚到表首→表内横滚末列→纵滚末行及分页",
+    "expected": "同一行内容垂直居中，状态/日期可读；末列操作及分页可见，整页不横溢",
+    "actual": "已查看三状态截图；当前样本行内对齐、列宽与滚动通过",
+    "result": "通过",
+    "evidence": [
+      "table-readonly.json",
+      "screenshots/purchase-inquiries-1280-first.png",
+      "screenshots/purchase-inquiries-1280-last-columns.png",
+      "screenshots/purchase-inquiries-1280-bottom.png"
+    ],
+    "reason": "当前主列表与样本；详情/弹窗/其他状态、大数据与分页切换不据此签收"
+  },
+  {
+    "page": "/purchase/inquiries",
+    "region": "主列表首/末列、末行和分页",
+    "checks": "B02/B08/C07/G01/G04",
+    "scene": "当前有数据列表",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "侧栏进入→实际滚到表首→表内横滚末列→纵滚末行及分页",
+    "expected": "同一行内容垂直居中，状态/日期可读；末列操作及分页可见，整页不横溢",
+    "actual": "已查看三状态截图；当前样本行内对齐、列宽与滚动通过",
+    "result": "通过",
+    "evidence": [
+      "table-readonly.json",
+      "screenshots/purchase-inquiries-390-first.png",
+      "screenshots/purchase-inquiries-390-last-columns.png",
+      "screenshots/purchase-inquiries-390-bottom.png"
+    ],
+    "reason": "当前主列表与样本；详情/弹窗/其他状态、大数据与分页切换不据此签收"
+  },
+  {
+    "page": "/purchase/invoice-notices",
+    "region": "主列表首/末列、末行和分页",
+    "checks": "B02/B08/C07/G01/G04",
+    "scene": "当前有数据列表",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "侧栏进入→实际滚到表首→表内横滚末列→纵滚末行及分页",
+    "expected": "同一行内容垂直居中，状态/日期可读；末列操作及分页可见，整页不横溢",
+    "actual": "已查看三状态截图；当前样本行内对齐、列宽与滚动通过",
+    "result": "通过",
+    "evidence": [
+      "table-readonly.json",
+      "screenshots/purchase-invoice-notices-1440-first.png",
+      "screenshots/purchase-invoice-notices-1440-last-columns.png",
+      "screenshots/purchase-invoice-notices-1440-bottom.png"
+    ],
+    "reason": "当前主列表与样本；详情/弹窗/其他状态、大数据与分页切换不据此签收"
+  },
+  {
+    "page": "/purchase/invoice-notices",
+    "region": "主列表首/末列、末行和分页",
+    "checks": "B02/B08/C07/G01/G04",
+    "scene": "当前有数据列表",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "侧栏进入→实际滚到表首→表内横滚末列→纵滚末行及分页",
+    "expected": "同一行内容垂直居中，状态/日期可读；末列操作及分页可见，整页不横溢",
+    "actual": "已查看三状态截图；当前样本行内对齐、列宽与滚动通过",
+    "result": "通过",
+    "evidence": [
+      "table-readonly.json",
+      "screenshots/purchase-invoice-notices-1280-first.png",
+      "screenshots/purchase-invoice-notices-1280-last-columns.png",
+      "screenshots/purchase-invoice-notices-1280-bottom.png"
+    ],
+    "reason": "当前主列表与样本；详情/弹窗/其他状态、大数据与分页切换不据此签收"
+  },
+  {
+    "page": "/purchase/invoice-notices",
+    "region": "主列表首/末列、末行和分页",
+    "checks": "B02/B08/C07/G01/G04",
+    "scene": "当前有数据列表",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "侧栏进入→实际滚到表首→表内横滚末列→纵滚末行及分页",
+    "expected": "同一行内容垂直居中，状态/日期可读；末列操作及分页可见，整页不横溢",
+    "actual": "已查看三状态截图；当前样本行内对齐、列宽与滚动通过",
+    "result": "通过",
+    "evidence": [
+      "table-readonly.json",
+      "screenshots/purchase-invoice-notices-390-first.png",
+      "screenshots/purchase-invoice-notices-390-last-columns.png",
+      "screenshots/purchase-invoice-notices-390-bottom.png"
+    ],
+    "reason": "当前主列表与样本；详情/弹窗/其他状态、大数据与分页切换不据此签收"
+  },
+  {
+    "page": "/quality/inspections",
+    "region": "主列表首/末列、末行和分页",
+    "checks": "B02/B08/C07/G01/G04",
+    "scene": "当前有数据列表",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "侧栏进入→实际滚到表首→表内横滚末列→纵滚末行及分页",
+    "expected": "同一行内容垂直居中，状态/日期可读；末列操作及分页可见，整页不横溢",
+    "actual": "已查看三状态截图；当前样本行内对齐、列宽与滚动通过",
+    "result": "通过",
+    "evidence": [
+      "table-readonly.json",
+      "screenshots/quality-inspections-1440-first.png",
+      "screenshots/quality-inspections-1440-last-columns.png",
+      "screenshots/quality-inspections-1440-bottom.png"
+    ],
+    "reason": "当前主列表与样本；详情/弹窗/其他状态、大数据与分页切换不据此签收"
+  },
+  {
+    "page": "/quality/inspections",
+    "region": "主列表首/末列、末行和分页",
+    "checks": "B02/B08/C07/G01/G04",
+    "scene": "当前有数据列表",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "侧栏进入→实际滚到表首→表内横滚末列→纵滚末行及分页",
+    "expected": "同一行内容垂直居中，状态/日期可读；末列操作及分页可见，整页不横溢",
+    "actual": "已查看三状态截图；当前样本行内对齐、列宽与滚动通过",
+    "result": "通过",
+    "evidence": [
+      "table-readonly.json",
+      "screenshots/quality-inspections-1280-first.png",
+      "screenshots/quality-inspections-1280-last-columns.png",
+      "screenshots/quality-inspections-1280-bottom.png"
+    ],
+    "reason": "当前主列表与样本；详情/弹窗/其他状态、大数据与分页切换不据此签收"
+  },
+  {
+    "page": "/quality/inspections",
+    "region": "主列表首/末列、末行和分页",
+    "checks": "B02/B08/C07/G01/G04",
+    "scene": "当前有数据列表",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "侧栏进入→实际滚到表首→表内横滚末列→纵滚末行及分页",
+    "expected": "同一行内容垂直居中，状态/日期可读；末列操作及分页可见，整页不横溢",
+    "actual": "已查看三状态截图；当前样本行内对齐、列宽与滚动通过",
+    "result": "通过",
+    "evidence": [
+      "table-readonly.json",
+      "screenshots/quality-inspections-390-first.png",
+      "screenshots/quality-inspections-390-last-columns.png",
+      "screenshots/quality-inspections-390-bottom.png"
+    ],
+    "reason": "当前主列表与样本；详情/弹窗/其他状态、大数据与分页切换不据此签收"
+  },
+  {
+    "page": "/quality/tasks",
+    "region": "主列表首/末列、末行和分页",
+    "checks": "B02/B08/C07/G01/G04",
+    "scene": "当前有数据列表",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "侧栏进入→实际滚到表首→表内横滚末列→纵滚末行及分页",
+    "expected": "同一行内容垂直居中，状态/日期可读；末列操作及分页可见，整页不横溢",
+    "actual": "已查看三状态截图；当前样本行内对齐、列宽与滚动通过",
+    "result": "通过",
+    "evidence": [
+      "table-readonly.json",
+      "screenshots/quality-tasks-1440-first.png",
+      "screenshots/quality-tasks-1440-last-columns.png",
+      "screenshots/quality-tasks-1440-bottom.png"
+    ],
+    "reason": "当前主列表与样本；详情/弹窗/其他状态、大数据与分页切换不据此签收"
+  },
+  {
+    "page": "/quality/tasks",
+    "region": "主列表首/末列、末行和分页",
+    "checks": "B02/B08/C07/G01/G04",
+    "scene": "当前有数据列表",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "侧栏进入→实际滚到表首→表内横滚末列→纵滚末行及分页",
+    "expected": "同一行内容垂直居中，状态/日期可读；末列操作及分页可见，整页不横溢",
+    "actual": "已查看三状态截图；当前样本行内对齐、列宽与滚动通过",
+    "result": "通过",
+    "evidence": [
+      "table-readonly.json",
+      "screenshots/quality-tasks-1280-first.png",
+      "screenshots/quality-tasks-1280-last-columns.png",
+      "screenshots/quality-tasks-1280-bottom.png"
+    ],
+    "reason": "当前主列表与样本；详情/弹窗/其他状态、大数据与分页切换不据此签收"
+  },
+  {
+    "page": "/quality/tasks",
+    "region": "主列表首/末列、末行和分页",
+    "checks": "B02/B08/C07/G01/G04",
+    "scene": "当前有数据列表",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "侧栏进入→实际滚到表首→表内横滚末列→纵滚末行及分页",
+    "expected": "同一行内容垂直居中，状态/日期可读；末列操作及分页可见，整页不横溢",
+    "actual": "已查看三状态截图；当前样本行内对齐、列宽与滚动通过",
+    "result": "通过",
+    "evidence": [
+      "table-readonly.json",
+      "screenshots/quality-tasks-390-first.png",
+      "screenshots/quality-tasks-390-last-columns.png",
+      "screenshots/quality-tasks-390-bottom.png"
+    ],
+    "reason": "当前主列表与样本；详情/弹窗/其他状态、大数据与分页切换不据此签收"
+  },
+  {
+    "page": "/purchase/followup",
+    "region": "主列表首/末列、末行和分页",
+    "checks": "B02/B08/C07/G01/G04",
+    "scene": "当前有数据列表",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "侧栏进入→实际滚到表首→表内横滚末列→纵滚末行及分页",
+    "expected": "同一行内容垂直居中，状态/日期可读；末列操作及分页可见，整页不横溢",
+    "actual": "已查看三状态截图；当前样本行内对齐、列宽与滚动通过",
+    "result": "通过",
+    "evidence": [
+      "table-readonly.json",
+      "screenshots/purchase-followup-1440-first.png",
+      "screenshots/purchase-followup-1440-last-columns.png",
+      "screenshots/purchase-followup-1440-bottom.png"
+    ],
+    "reason": "当前主列表与样本；详情/弹窗/其他状态、大数据与分页切换不据此签收"
+  },
+  {
+    "page": "/purchase/followup",
+    "region": "主列表首/末列、末行和分页",
+    "checks": "B02/B08/C07/G01/G04",
+    "scene": "当前有数据列表",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "侧栏进入→实际滚到表首→表内横滚末列→纵滚末行及分页",
+    "expected": "同一行内容垂直居中，状态/日期可读；末列操作及分页可见，整页不横溢",
+    "actual": "已查看三状态截图；当前样本行内对齐、列宽与滚动通过",
+    "result": "通过",
+    "evidence": [
+      "table-readonly.json",
+      "screenshots/purchase-followup-1280-first.png",
+      "screenshots/purchase-followup-1280-last-columns.png",
+      "screenshots/purchase-followup-1280-bottom.png"
+    ],
+    "reason": "当前主列表与样本；详情/弹窗/其他状态、大数据与分页切换不据此签收"
+  },
+  {
+    "page": "/purchase/followup",
+    "region": "主列表首/末列、末行和分页",
+    "checks": "B02/B08/C07/G01/G04",
+    "scene": "当前有数据列表",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "侧栏进入→实际滚到表首→表内横滚末列→纵滚末行及分页",
+    "expected": "同一行内容垂直居中，状态/日期可读；末列操作及分页可见，整页不横溢",
+    "actual": "已查看三状态截图；当前样本行内对齐、列宽与滚动通过",
+    "result": "通过",
+    "evidence": [
+      "table-readonly.json",
+      "screenshots/purchase-followup-390-first.png",
+      "screenshots/purchase-followup-390-last-columns.png",
+      "screenshots/purchase-followup-390-bottom.png"
+    ],
+    "reason": "当前主列表与样本；详情/弹窗/其他状态、大数据与分页切换不据此签收"
+  },
+  {
+    "page": "/sample/records",
+    "region": "主列表首/末列、末行和分页",
+    "checks": "B02/B08/C07/G01/G04",
+    "scene": "当前有数据列表",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "侧栏进入→实际滚到表首→表内横滚末列→纵滚末行及分页",
+    "expected": "同一行内容垂直居中，状态/日期可读；末列操作及分页可见，整页不横溢",
+    "actual": "已查看三状态截图；当前样本行内对齐、列宽与滚动通过",
+    "result": "通过",
+    "evidence": [
+      "table-readonly.json",
+      "screenshots/sample-records-1440-first.png",
+      "screenshots/sample-records-1440-last-columns.png",
+      "screenshots/sample-records-1440-bottom.png"
+    ],
+    "reason": "当前主列表与样本；详情/弹窗/其他状态、大数据与分页切换不据此签收"
+  },
+  {
+    "page": "/sample/records",
+    "region": "主列表首/末列、末行和分页",
+    "checks": "B02/B08/C07/G01/G04",
+    "scene": "当前有数据列表",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "侧栏进入→实际滚到表首→表内横滚末列→纵滚末行及分页",
+    "expected": "同一行内容垂直居中，状态/日期可读；末列操作及分页可见，整页不横溢",
+    "actual": "已查看三状态截图；当前样本行内对齐、列宽与滚动通过",
+    "result": "通过",
+    "evidence": [
+      "table-readonly.json",
+      "screenshots/sample-records-1280-first.png",
+      "screenshots/sample-records-1280-last-columns.png",
+      "screenshots/sample-records-1280-bottom.png"
+    ],
+    "reason": "当前主列表与样本；详情/弹窗/其他状态、大数据与分页切换不据此签收"
+  },
+  {
+    "page": "/sample/records",
+    "region": "主列表首/末列、末行和分页",
+    "checks": "B02/B08/C07/G01/G04",
+    "scene": "当前有数据列表",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "侧栏进入→实际滚到表首→表内横滚末列→纵滚末行及分页",
+    "expected": "同一行内容垂直居中，状态/日期可读；末列操作及分页可见，整页不横溢",
+    "actual": "已查看三状态截图；当前样本行内对齐、列宽与滚动通过",
+    "result": "通过",
+    "evidence": [
+      "table-readonly.json",
+      "screenshots/sample-records-390-first.png",
+      "screenshots/sample-records-390-last-columns.png",
+      "screenshots/sample-records-390-bottom.png"
+    ],
+    "reason": "当前主列表与样本；详情/弹窗/其他状态、大数据与分页切换不据此签收"
+  },
+  {
+    "page": "/sample/requests",
+    "region": "主列表首/末列、末行和分页",
+    "checks": "B02/B08/C07/G01/G04",
+    "scene": "当前有数据列表",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "侧栏进入→实际滚到表首→表内横滚末列→纵滚末行及分页",
+    "expected": "同一行内容垂直居中，状态/日期可读；末列操作及分页可见，整页不横溢",
+    "actual": "已查看三状态截图；当前样本行内对齐、列宽与滚动通过",
+    "result": "通过",
+    "evidence": [
+      "table-readonly.json",
+      "screenshots/sample-requests-1440-first.png",
+      "screenshots/sample-requests-1440-last-columns.png",
+      "screenshots/sample-requests-1440-bottom.png"
+    ],
+    "reason": "当前主列表与样本；详情/弹窗/其他状态、大数据与分页切换不据此签收"
+  },
+  {
+    "page": "/sample/requests",
+    "region": "主列表首/末列、末行和分页",
+    "checks": "B02/B08/C07/G01/G04",
+    "scene": "当前有数据列表",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "侧栏进入→实际滚到表首→表内横滚末列→纵滚末行及分页",
+    "expected": "同一行内容垂直居中，状态/日期可读；末列操作及分页可见，整页不横溢",
+    "actual": "已查看三状态截图；当前样本行内对齐、列宽与滚动通过",
+    "result": "通过",
+    "evidence": [
+      "table-readonly.json",
+      "screenshots/sample-requests-1280-first.png",
+      "screenshots/sample-requests-1280-last-columns.png",
+      "screenshots/sample-requests-1280-bottom.png"
+    ],
+    "reason": "当前主列表与样本；详情/弹窗/其他状态、大数据与分页切换不据此签收"
+  },
+  {
+    "page": "/sample/requests",
+    "region": "主列表首/末列、末行和分页",
+    "checks": "B02/B08/C07/G01/G04",
+    "scene": "当前有数据列表",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "侧栏进入→实际滚到表首→表内横滚末列→纵滚末行及分页",
+    "expected": "同一行内容垂直居中，状态/日期可读；末列操作及分页可见，整页不横溢",
+    "actual": "已查看三状态截图；当前样本行内对齐、列宽与滚动通过",
+    "result": "通过",
+    "evidence": [
+      "table-readonly.json",
+      "screenshots/sample-requests-390-first.png",
+      "screenshots/sample-requests-390-last-columns.png",
+      "screenshots/sample-requests-390-bottom.png"
+    ],
+    "reason": "当前主列表与样本；详情/弹窗/其他状态、大数据与分页切换不据此签收"
+  },
+  {
+    "page": "/sample/deliveries",
+    "region": "主列表首/末列、末行和分页",
+    "checks": "B02/B08/C07/G01/G04",
+    "scene": "当前有数据列表",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "侧栏进入→实际滚到表首→表内横滚末列→纵滚末行及分页",
+    "expected": "同一行内容垂直居中，状态/日期可读；末列操作及分页可见，整页不横溢",
+    "actual": "已查看三状态截图；当前样本行内对齐、列宽与滚动通过",
+    "result": "通过",
+    "evidence": [
+      "table-readonly.json",
+      "screenshots/sample-deliveries-1440-first.png",
+      "screenshots/sample-deliveries-1440-last-columns.png",
+      "screenshots/sample-deliveries-1440-bottom.png"
+    ],
+    "reason": "当前主列表与样本；详情/弹窗/其他状态、大数据与分页切换不据此签收"
+  },
+  {
+    "page": "/sample/deliveries",
+    "region": "主列表首/末列、末行和分页",
+    "checks": "B02/B08/C07/G01/G04",
+    "scene": "当前有数据列表",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "侧栏进入→实际滚到表首→表内横滚末列→纵滚末行及分页",
+    "expected": "同一行内容垂直居中，状态/日期可读；末列操作及分页可见，整页不横溢",
+    "actual": "已查看三状态截图；当前样本行内对齐、列宽与滚动通过",
+    "result": "通过",
+    "evidence": [
+      "table-readonly.json",
+      "screenshots/sample-deliveries-1280-first.png",
+      "screenshots/sample-deliveries-1280-last-columns.png",
+      "screenshots/sample-deliveries-1280-bottom.png"
+    ],
+    "reason": "当前主列表与样本；详情/弹窗/其他状态、大数据与分页切换不据此签收"
+  },
+  {
+    "page": "/sample/deliveries",
+    "region": "主列表首/末列、末行和分页",
+    "checks": "B02/B08/C07/G01/G04",
+    "scene": "当前有数据列表",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "侧栏进入→实际滚到表首→表内横滚末列→纵滚末行及分页",
+    "expected": "同一行内容垂直居中，状态/日期可读；末列操作及分页可见，整页不横溢",
+    "actual": "已查看三状态截图；当前样本行内对齐、列宽与滚动通过",
+    "result": "通过",
+    "evidence": [
+      "table-readonly.json",
+      "screenshots/sample-deliveries-390-first.png",
+      "screenshots/sample-deliveries-390-last-columns.png",
+      "screenshots/sample-deliveries-390-bottom.png"
+    ],
+    "reason": "当前主列表与样本；详情/弹窗/其他状态、大数据与分页切换不据此签收"
+  },
+  {
+    "page": "/warehouse/inbound-orders",
+    "region": "主列表首/末列、末行和分页",
+    "checks": "B02/B08/C07/G01/G04",
+    "scene": "当前有数据列表",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "侧栏进入→实际滚到表首→表内横滚末列→纵滚末行及分页",
+    "expected": "同一行内容垂直居中，状态/日期可读；末列操作及分页可见，整页不横溢",
+    "actual": "已查看三状态截图；当前样本行内对齐、列宽与滚动通过",
+    "result": "通过",
+    "evidence": [
+      "table-readonly.json",
+      "screenshots/warehouse-inbound-orders-1440-first.png",
+      "screenshots/warehouse-inbound-orders-1440-last-columns.png",
+      "screenshots/warehouse-inbound-orders-1440-bottom.png"
+    ],
+    "reason": "当前主列表与样本；详情/弹窗/其他状态、大数据与分页切换不据此签收"
+  },
+  {
+    "page": "/warehouse/inbound-orders",
+    "region": "主列表首/末列、末行和分页",
+    "checks": "B02/B08/C07/G01/G04",
+    "scene": "当前有数据列表",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "侧栏进入→实际滚到表首→表内横滚末列→纵滚末行及分页",
+    "expected": "同一行内容垂直居中，状态/日期可读；末列操作及分页可见，整页不横溢",
+    "actual": "已查看三状态截图；当前样本行内对齐、列宽与滚动通过",
+    "result": "通过",
+    "evidence": [
+      "table-readonly.json",
+      "screenshots/warehouse-inbound-orders-1280-first.png",
+      "screenshots/warehouse-inbound-orders-1280-last-columns.png",
+      "screenshots/warehouse-inbound-orders-1280-bottom.png"
+    ],
+    "reason": "当前主列表与样本；详情/弹窗/其他状态、大数据与分页切换不据此签收"
+  },
+  {
+    "page": "/warehouse/inbound-orders",
+    "region": "主列表首/末列、末行和分页",
+    "checks": "B02/B08/C07/G01/G04",
+    "scene": "当前有数据列表",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "侧栏进入→实际滚到表首→表内横滚末列→纵滚末行及分页",
+    "expected": "同一行内容垂直居中，状态/日期可读；末列操作及分页可见，整页不横溢",
+    "actual": "已查看三状态截图；当前样本行内对齐、列宽与滚动通过",
+    "result": "通过",
+    "evidence": [
+      "table-readonly.json",
+      "screenshots/warehouse-inbound-orders-390-first.png",
+      "screenshots/warehouse-inbound-orders-390-last-columns.png",
+      "screenshots/warehouse-inbound-orders-390-bottom.png"
+    ],
+    "reason": "当前主列表与样本；详情/弹窗/其他状态、大数据与分页切换不据此签收"
+  },
+  {
+    "page": "/warehouse/inbound-plans",
+    "region": "主列表首/末列、末行和分页",
+    "checks": "B02/B08/C07/G01/G04",
+    "scene": "当前有数据列表",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "侧栏进入→实际滚到表首→表内横滚末列→纵滚末行及分页",
+    "expected": "同一行内容垂直居中，状态/日期可读；末列操作及分页可见，整页不横溢",
+    "actual": "已查看三状态截图；当前样本行内对齐、列宽与滚动通过",
+    "result": "通过",
+    "evidence": [
+      "table-readonly.json",
+      "screenshots/warehouse-inbound-plans-1440-first.png",
+      "screenshots/warehouse-inbound-plans-1440-last-columns.png",
+      "screenshots/warehouse-inbound-plans-1440-bottom.png"
+    ],
+    "reason": "当前主列表与样本；详情/弹窗/其他状态、大数据与分页切换不据此签收"
+  },
+  {
+    "page": "/warehouse/inbound-plans",
+    "region": "主列表首/末列、末行和分页",
+    "checks": "B02/B08/C07/G01/G04",
+    "scene": "当前有数据列表",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "侧栏进入→实际滚到表首→表内横滚末列→纵滚末行及分页",
+    "expected": "同一行内容垂直居中，状态/日期可读；末列操作及分页可见，整页不横溢",
+    "actual": "已查看三状态截图；当前样本行内对齐、列宽与滚动通过",
+    "result": "通过",
+    "evidence": [
+      "table-readonly.json",
+      "screenshots/warehouse-inbound-plans-1280-first.png",
+      "screenshots/warehouse-inbound-plans-1280-last-columns.png",
+      "screenshots/warehouse-inbound-plans-1280-bottom.png"
+    ],
+    "reason": "当前主列表与样本；详情/弹窗/其他状态、大数据与分页切换不据此签收"
+  },
+  {
+    "page": "/warehouse/inbound-plans",
+    "region": "主列表首/末列、末行和分页",
+    "checks": "B02/B08/C07/G01/G04",
+    "scene": "当前有数据列表",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "侧栏进入→实际滚到表首→表内横滚末列→纵滚末行及分页",
+    "expected": "同一行内容垂直居中，状态/日期可读；末列操作及分页可见，整页不横溢",
+    "actual": "已查看三状态截图；当前样本行内对齐、列宽与滚动通过",
+    "result": "通过",
+    "evidence": [
+      "table-readonly.json",
+      "screenshots/warehouse-inbound-plans-390-first.png",
+      "screenshots/warehouse-inbound-plans-390-last-columns.png",
+      "screenshots/warehouse-inbound-plans-390-bottom.png"
+    ],
+    "reason": "当前主列表与样本；详情/弹窗/其他状态、大数据与分页切换不据此签收"
+  },
+  {
+    "page": "/warehouse/outbound-plans",
+    "region": "主列表首/末列、末行和分页",
+    "checks": "B02/B08/C07/G01/G04",
+    "scene": "当前有数据列表",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "侧栏进入→实际滚到表首→表内横滚末列→纵滚末行及分页",
+    "expected": "同一行内容垂直居中，状态/日期可读；末列操作及分页可见，整页不横溢",
+    "actual": "已查看三状态截图；当前样本行内对齐、列宽与滚动通过",
+    "result": "通过",
+    "evidence": [
+      "table-readonly.json",
+      "screenshots/warehouse-outbound-plans-1440-first.png",
+      "screenshots/warehouse-outbound-plans-1440-last-columns.png",
+      "screenshots/warehouse-outbound-plans-1440-bottom.png"
+    ],
+    "reason": "当前主列表与样本；详情/弹窗/其他状态、大数据与分页切换不据此签收"
+  },
+  {
+    "page": "/warehouse/outbound-plans",
+    "region": "主列表首/末列、末行和分页",
+    "checks": "B02/B08/C07/G01/G04",
+    "scene": "当前有数据列表",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "侧栏进入→实际滚到表首→表内横滚末列→纵滚末行及分页",
+    "expected": "同一行内容垂直居中，状态/日期可读；末列操作及分页可见，整页不横溢",
+    "actual": "已查看三状态截图；当前样本行内对齐、列宽与滚动通过",
+    "result": "通过",
+    "evidence": [
+      "table-readonly.json",
+      "screenshots/warehouse-outbound-plans-1280-first.png",
+      "screenshots/warehouse-outbound-plans-1280-last-columns.png",
+      "screenshots/warehouse-outbound-plans-1280-bottom.png"
+    ],
+    "reason": "当前主列表与样本；详情/弹窗/其他状态、大数据与分页切换不据此签收"
+  },
+  {
+    "page": "/warehouse/outbound-plans",
+    "region": "主列表首/末列、末行和分页",
+    "checks": "B02/B08/C07/G01/G04",
+    "scene": "当前有数据列表",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "侧栏进入→实际滚到表首→表内横滚末列→纵滚末行及分页",
+    "expected": "同一行内容垂直居中，状态/日期可读；末列操作及分页可见，整页不横溢",
+    "actual": "已查看三状态截图；当前样本行内对齐、列宽与滚动通过",
+    "result": "通过",
+    "evidence": [
+      "table-readonly.json",
+      "screenshots/warehouse-outbound-plans-390-first.png",
+      "screenshots/warehouse-outbound-plans-390-last-columns.png",
+      "screenshots/warehouse-outbound-plans-390-bottom.png"
+    ],
+    "reason": "当前主列表与样本；详情/弹窗/其他状态、大数据与分页切换不据此签收"
+  },
+  {
+    "page": "/warehouse/outbound-orders",
+    "region": "主列表首/末列、末行和分页",
+    "checks": "B02/B08/C07/G01/G04",
+    "scene": "当前有数据列表",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "侧栏进入→实际滚到表首→表内横滚末列→纵滚末行及分页",
+    "expected": "同一行内容垂直居中，状态/日期可读；末列操作及分页可见，整页不横溢",
+    "actual": "已查看三状态截图；当前样本行内对齐、列宽与滚动通过",
+    "result": "通过",
+    "evidence": [
+      "table-readonly.json",
+      "screenshots/warehouse-outbound-orders-1440-first.png",
+      "screenshots/warehouse-outbound-orders-1440-last-columns.png",
+      "screenshots/warehouse-outbound-orders-1440-bottom.png"
+    ],
+    "reason": "当前主列表与样本；详情/弹窗/其他状态、大数据与分页切换不据此签收"
+  },
+  {
+    "page": "/warehouse/outbound-orders",
+    "region": "主列表首/末列、末行和分页",
+    "checks": "B02/B08/C07/G01/G04",
+    "scene": "当前有数据列表",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "侧栏进入→实际滚到表首→表内横滚末列→纵滚末行及分页",
+    "expected": "同一行内容垂直居中，状态/日期可读；末列操作及分页可见，整页不横溢",
+    "actual": "已查看三状态截图；当前样本行内对齐、列宽与滚动通过",
+    "result": "通过",
+    "evidence": [
+      "table-readonly.json",
+      "screenshots/warehouse-outbound-orders-1280-first.png",
+      "screenshots/warehouse-outbound-orders-1280-last-columns.png",
+      "screenshots/warehouse-outbound-orders-1280-bottom.png"
+    ],
+    "reason": "当前主列表与样本；详情/弹窗/其他状态、大数据与分页切换不据此签收"
+  },
+  {
+    "page": "/warehouse/outbound-orders",
+    "region": "主列表首/末列、末行和分页",
+    "checks": "B02/B08/C07/G01/G04",
+    "scene": "当前有数据列表",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "侧栏进入→实际滚到表首→表内横滚末列→纵滚末行及分页",
+    "expected": "同一行内容垂直居中，状态/日期可读；末列操作及分页可见，整页不横溢",
+    "actual": "已查看三状态截图；当前样本行内对齐、列宽与滚动通过",
+    "result": "通过",
+    "evidence": [
+      "table-readonly.json",
+      "screenshots/warehouse-outbound-orders-390-first.png",
+      "screenshots/warehouse-outbound-orders-390-last-columns.png",
+      "screenshots/warehouse-outbound-orders-390-bottom.png"
+    ],
+    "reason": "当前主列表与样本；详情/弹窗/其他状态、大数据与分页切换不据此签收"
+  },
+  {
+    "page": "/warehouse/stocktakes",
+    "region": "主列表首/末列、末行和分页",
+    "checks": "B02/B08/C07/G01/G04",
+    "scene": "当前有数据列表",
+    "viewport": [
+      1440,
+      900
+    ],
+    "action": "侧栏进入→实际滚到表首→表内横滚末列→纵滚末行及分页",
+    "expected": "同一行内容垂直居中，状态/日期可读；末列操作及分页可见，整页不横溢",
+    "actual": "已查看三状态截图；当前样本行内对齐、列宽与滚动通过",
+    "result": "通过",
+    "evidence": [
+      "table-readonly.json",
+      "screenshots/warehouse-stocktakes-1440-first.png",
+      "screenshots/warehouse-stocktakes-1440-last-columns.png",
+      "screenshots/warehouse-stocktakes-1440-bottom.png"
+    ],
+    "reason": "当前主列表与样本；详情/弹窗/其他状态、大数据与分页切换不据此签收"
+  },
+  {
+    "page": "/warehouse/stocktakes",
+    "region": "主列表首/末列、末行和分页",
+    "checks": "B02/B08/C07/G01/G04",
+    "scene": "当前有数据列表",
+    "viewport": [
+      1280,
+      720
+    ],
+    "action": "侧栏进入→实际滚到表首→表内横滚末列→纵滚末行及分页",
+    "expected": "同一行内容垂直居中，状态/日期可读；末列操作及分页可见，整页不横溢",
+    "actual": "已查看三状态截图；当前样本行内对齐、列宽与滚动通过",
+    "result": "通过",
+    "evidence": [
+      "table-readonly.json",
+      "screenshots/warehouse-stocktakes-1280-first.png",
+      "screenshots/warehouse-stocktakes-1280-last-columns.png",
+      "screenshots/warehouse-stocktakes-1280-bottom.png"
+    ],
+    "reason": "当前主列表与样本；详情/弹窗/其他状态、大数据与分页切换不据此签收"
+  },
+  {
+    "page": "/warehouse/stocktakes",
+    "region": "主列表首/末列、末行和分页",
+    "checks": "B02/B08/C07/G01/G04",
+    "scene": "当前有数据列表",
+    "viewport": [
+      390,
+      844
+    ],
+    "action": "侧栏进入→实际滚到表首→表内横滚末列→纵滚末行及分页",
+    "expected": "同一行内容垂直居中，状态/日期可读；末列操作及分页可见，整页不横溢",
+    "actual": "已查看三状态截图；当前样本行内对齐、列宽与滚动通过",
+    "result": "通过",
+    "evidence": [
+      "table-readonly.json",
+      "screenshots/warehouse-stocktakes-390-first.png",
+      "screenshots/warehouse-stocktakes-390-last-columns.png",
+      "screenshots/warehouse-stocktakes-390-bottom.png"
+    ],
+    "reason": "当前主列表与样本；详情/弹窗/其他状态、大数据与分页切换不据此签收"
+  }
+]

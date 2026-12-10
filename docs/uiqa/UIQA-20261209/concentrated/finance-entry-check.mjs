@@ -1,0 +1,9 @@
+const p=(await taskSpace(13)).page('p1'),r=await import('/Users/dev/Documents/新裴贸易/docs/uiqa/UIQA-20261209/concentrated/readonly.mjs'),fs=await import('node:fs/promises'),out=[];
+const cards=[['经营总览','overview'],['收款管理','receipts'],['付款管理','payments'],['付费管理','fees'],['核销退税','tax'],['杂费管理','misc'],['结算核算','settlement'],['报销管理','reimbursements'],['口岸数据导入','port-data'],['财务报表','reports']];
+for(const[w,h]of[[1440,900],[1280,720],[390,844]]){
+ await p.cdp('Emulation.setDeviceMetricsOverride',{width:w,height:h,deviceScaleFactor:1,mobile:false});await r.navigate(p,'/finance');await r.scrollPage(p,'top');await r.capture(p,'home-top-'+w,out,'.finance-home');await r.scrollPage(p,'bottom');await r.capture(p,'home-bottom-'+w,out,'.finance-home');
+ for(const[name,module]of cards){await r.noDialog(p);await p.snapshot({scope:'full_page'});const selector='xpath=//button[contains(@class,"finance-module-card") and .//strong[normalize-space(.)='+JSON.stringify(name)+']]';
+  await p.focus(selector);await p.keyboard.press('Shift+Tab');await p.keyboard.press('Tab');const current=await p.evaluate(()=>({text:document.activeElement?.querySelector('strong')?.innerText,tag:document.activeElement?.tagName,type:document.activeElement?.type}));if(current.text!==name||current.tag!=='BUTTON'||current.type!=='button')throw Error('Unexpected keyboard target');await r.capture(p,'home-focus-'+module+'-'+w,out,'.finance-home');await p.keyboard.press('Enter');await r.ready(p);if(new URL(await p.url()).pathname!=='/finance/'+module)throw Error('Wrong card destination');await r.capture(p,'home-target-'+module+'-'+w,out,'.finance-page');await r.navigate(p,'/finance');}
+ await p.reload();await r.ready(p);await r.capture(p,'home-refreshed-'+w,out,'.finance-home');
+}
+await fs.writeFile(r.dir+'/finance-entry.json',JSON.stringify(out,null,2));console.log({records:out.length});console.log((await p.snapshot()).slice(-300));

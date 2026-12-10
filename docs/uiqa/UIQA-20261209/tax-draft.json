@@ -1,0 +1,947 @@
+[
+  {
+    "id": "tax-draft-default-1440",
+    "url": "http://localhost:8080/finance/tax",
+    "viewport": [
+      1440,
+      900
+    ],
+    "dialog": {
+      "x": 340,
+      "y": 184,
+      "width": 760,
+      "height": 532,
+      "top": 184,
+      "right": 1100,
+      "bottom": 716,
+      "left": 340
+    },
+    "fields": [
+      {
+        "label": "核销单号",
+        "type": "text",
+        "value": "",
+        "readOnly": true,
+        "scrollTop": 0
+      },
+      {
+        "label": "领用日期",
+        "type": "date",
+        "value": "2026-12-09",
+        "readOnly": false,
+        "scrollTop": 0
+      },
+      {
+        "label": "关联出运单",
+        "type": "search",
+        "value": "",
+        "readOnly": false,
+        "scrollTop": 0
+      },
+      {
+        "label": "出运单号",
+        "type": "text",
+        "value": "",
+        "readOnly": false,
+        "scrollTop": 0
+      },
+      {
+        "label": "业务员",
+        "type": "search",
+        "value": "",
+        "readOnly": false,
+        "scrollTop": 0
+      },
+      {
+        "label": "业务员姓名",
+        "type": "text",
+        "value": "",
+        "readOnly": false,
+        "scrollTop": 0
+      },
+      {
+        "label": "客户名称",
+        "type": "text",
+        "value": "",
+        "readOnly": false,
+        "scrollTop": 0
+      },
+      {
+        "label": "有效期至",
+        "type": "date",
+        "value": "2027-01-08",
+        "readOnly": false,
+        "scrollTop": 0
+      },
+      {
+        "label": "可退税金额",
+        "type": "text",
+        "value": "",
+        "readOnly": false,
+        "scrollTop": 0
+      },
+      {
+        "label": "币种",
+        "type": "text",
+        "value": "USD",
+        "readOnly": false,
+        "scrollTop": 0
+      },
+      {
+        "label": "备注",
+        "type": "text",
+        "value": "",
+        "readOnly": false,
+        "scrollTop": 0
+      }
+    ],
+    "selections": [
+      "输入关键词搜索",
+      "输入关键词搜索"
+    ],
+    "scrolls": [],
+    "bundle": [
+      "http://localhost:8080/assets/index-Bqvsj5Mn.js"
+    ]
+  },
+  {
+    "id": "tax-draft-filled-bottom-1440",
+    "url": "http://localhost:8080/finance/tax",
+    "viewport": [
+      1440,
+      900
+    ],
+    "dialog": {
+      "x": 340,
+      "y": 184,
+      "width": 760,
+      "height": 532,
+      "top": 184,
+      "right": 1100,
+      "bottom": 716,
+      "left": 340
+    },
+    "fields": [
+      {
+        "label": "核销单号",
+        "type": "text",
+        "value": "",
+        "readOnly": true,
+        "scrollTop": 0
+      },
+      {
+        "label": "领用日期",
+        "type": "date",
+        "value": "2026-11-12",
+        "readOnly": false,
+        "scrollTop": 0
+      },
+      {
+        "label": "关联出运单",
+        "type": "search",
+        "value": "",
+        "readOnly": false,
+        "scrollTop": 0
+      },
+      {
+        "label": "出运单号",
+        "type": "text",
+        "value": "SP-DAEPEG",
+        "readOnly": true,
+        "scrollTop": 0
+      },
+      {
+        "label": "业务员",
+        "type": "search",
+        "value": "",
+        "readOnly": false,
+        "scrollTop": 0
+      },
+      {
+        "label": "业务员姓名",
+        "type": "text",
+        "value": "演示采购专员",
+        "readOnly": true,
+        "scrollTop": 0
+      },
+      {
+        "label": "客户名称",
+        "type": "text",
+        "value": "UIQA 未提交客户草稿",
+        "readOnly": false,
+        "scrollTop": 0
+      },
+      {
+        "label": "有效期至",
+        "type": "date",
+        "value": "2026-12-12",
+        "readOnly": false,
+        "scrollTop": 0
+      },
+      {
+        "label": "可退税金额",
+        "type": "text",
+        "value": "0.02",
+        "readOnly": false,
+        "scrollTop": 0
+      },
+      {
+        "label": "币种",
+        "type": "text",
+        "value": "CNY",
+        "readOnly": false,
+        "scrollTop": 0
+      },
+      {
+        "label": "备注",
+        "type": "text",
+        "value": "UIQA 未提交核销备注，仅验证取消恢复。UIQA 未提交核销备注，仅验证取消恢复。UIQA 未提交核销备注，仅验证取消恢复。UIQA 未提交核销备注，仅验证取消恢复。UIQA 未提交核销备注，仅验证取消恢复。UIQA 未提交核销备注，仅验证取消恢复。UIQA 未提交核销备注，仅验证取消恢复。UIQA 未提交核销备注，仅验证取消恢复。UIQA 未提交核销备注，仅验证取消恢复。UIQA 未提交核销备注，仅验证取消恢复。UIQA 未提交核销备注，仅验证取消恢复。UIQA 未提交核销备注，仅验证取消恢复。",
+        "readOnly": false,
+        "scrollTop": 0
+      }
+    ],
+    "selections": [
+      "SP-DAEPEG",
+      "演示采购专员"
+    ],
+    "scrolls": [],
+    "bundle": [
+      "http://localhost:8080/assets/index-Bqvsj5Mn.js"
+    ]
+  },
+  {
+    "id": "tax-draft-reopened-1440",
+    "url": "http://localhost:8080/finance/tax",
+    "viewport": [
+      1440,
+      900
+    ],
+    "dialog": {
+      "x": 340,
+      "y": 184,
+      "width": 760,
+      "height": 532,
+      "top": 184,
+      "right": 1100,
+      "bottom": 716,
+      "left": 340
+    },
+    "fields": [
+      {
+        "label": "核销单号",
+        "type": "text",
+        "value": "",
+        "readOnly": true,
+        "scrollTop": 0
+      },
+      {
+        "label": "领用日期",
+        "type": "date",
+        "value": "2026-12-09",
+        "readOnly": false,
+        "scrollTop": 0
+      },
+      {
+        "label": "关联出运单",
+        "type": "search",
+        "value": "",
+        "readOnly": false,
+        "scrollTop": 0
+      },
+      {
+        "label": "出运单号",
+        "type": "text",
+        "value": "",
+        "readOnly": false,
+        "scrollTop": 0
+      },
+      {
+        "label": "业务员",
+        "type": "search",
+        "value": "",
+        "readOnly": false,
+        "scrollTop": 0
+      },
+      {
+        "label": "业务员姓名",
+        "type": "text",
+        "value": "",
+        "readOnly": false,
+        "scrollTop": 0
+      },
+      {
+        "label": "客户名称",
+        "type": "text",
+        "value": "",
+        "readOnly": false,
+        "scrollTop": 0
+      },
+      {
+        "label": "有效期至",
+        "type": "date",
+        "value": "2027-01-08",
+        "readOnly": false,
+        "scrollTop": 0
+      },
+      {
+        "label": "可退税金额",
+        "type": "text",
+        "value": "",
+        "readOnly": false,
+        "scrollTop": 0
+      },
+      {
+        "label": "币种",
+        "type": "text",
+        "value": "USD",
+        "readOnly": false,
+        "scrollTop": 0
+      },
+      {
+        "label": "备注",
+        "type": "text",
+        "value": "",
+        "readOnly": false,
+        "scrollTop": 0
+      }
+    ],
+    "selections": [
+      "输入关键词搜索",
+      "输入关键词搜索"
+    ],
+    "scrolls": [],
+    "bundle": [
+      "http://localhost:8080/assets/index-Bqvsj5Mn.js"
+    ]
+  },
+  {
+    "id": "tax-draft-default-1280",
+    "url": "http://localhost:8080/finance/tax",
+    "viewport": [
+      1280,
+      720
+    ],
+    "dialog": {
+      "x": 260,
+      "y": 94,
+      "width": 760,
+      "height": 532,
+      "top": 94,
+      "right": 1020,
+      "bottom": 626,
+      "left": 260
+    },
+    "fields": [
+      {
+        "label": "核销单号",
+        "type": "text",
+        "value": "",
+        "readOnly": true,
+        "scrollTop": 0
+      },
+      {
+        "label": "领用日期",
+        "type": "date",
+        "value": "2026-12-09",
+        "readOnly": false,
+        "scrollTop": 0
+      },
+      {
+        "label": "关联出运单",
+        "type": "search",
+        "value": "",
+        "readOnly": false,
+        "scrollTop": 0
+      },
+      {
+        "label": "出运单号",
+        "type": "text",
+        "value": "",
+        "readOnly": false,
+        "scrollTop": 0
+      },
+      {
+        "label": "业务员",
+        "type": "search",
+        "value": "",
+        "readOnly": false,
+        "scrollTop": 0
+      },
+      {
+        "label": "业务员姓名",
+        "type": "text",
+        "value": "",
+        "readOnly": false,
+        "scrollTop": 0
+      },
+      {
+        "label": "客户名称",
+        "type": "text",
+        "value": "",
+        "readOnly": false,
+        "scrollTop": 0
+      },
+      {
+        "label": "有效期至",
+        "type": "date",
+        "value": "2027-01-08",
+        "readOnly": false,
+        "scrollTop": 0
+      },
+      {
+        "label": "可退税金额",
+        "type": "text",
+        "value": "",
+        "readOnly": false,
+        "scrollTop": 0
+      },
+      {
+        "label": "币种",
+        "type": "text",
+        "value": "USD",
+        "readOnly": false,
+        "scrollTop": 0
+      },
+      {
+        "label": "备注",
+        "type": "text",
+        "value": "",
+        "readOnly": false,
+        "scrollTop": 0
+      }
+    ],
+    "selections": [
+      "输入关键词搜索",
+      "输入关键词搜索"
+    ],
+    "scrolls": [],
+    "bundle": [
+      "http://localhost:8080/assets/index-Bqvsj5Mn.js"
+    ]
+  },
+  {
+    "id": "tax-draft-filled-bottom-1280",
+    "url": "http://localhost:8080/finance/tax",
+    "viewport": [
+      1280,
+      720
+    ],
+    "dialog": {
+      "x": 260,
+      "y": 94,
+      "width": 760,
+      "height": 532,
+      "top": 94,
+      "right": 1020,
+      "bottom": 626,
+      "left": 260
+    },
+    "fields": [
+      {
+        "label": "核销单号",
+        "type": "text",
+        "value": "",
+        "readOnly": true,
+        "scrollTop": 0
+      },
+      {
+        "label": "领用日期",
+        "type": "date",
+        "value": "2026-11-12",
+        "readOnly": false,
+        "scrollTop": 0
+      },
+      {
+        "label": "关联出运单",
+        "type": "search",
+        "value": "",
+        "readOnly": false,
+        "scrollTop": 0
+      },
+      {
+        "label": "出运单号",
+        "type": "text",
+        "value": "SP-DAEPEG",
+        "readOnly": true,
+        "scrollTop": 0
+      },
+      {
+        "label": "业务员",
+        "type": "search",
+        "value": "",
+        "readOnly": false,
+        "scrollTop": 0
+      },
+      {
+        "label": "业务员姓名",
+        "type": "text",
+        "value": "演示采购专员",
+        "readOnly": true,
+        "scrollTop": 0
+      },
+      {
+        "label": "客户名称",
+        "type": "text",
+        "value": "UIQA 未提交客户草稿",
+        "readOnly": false,
+        "scrollTop": 0
+      },
+      {
+        "label": "有效期至",
+        "type": "date",
+        "value": "2026-12-12",
+        "readOnly": false,
+        "scrollTop": 0
+      },
+      {
+        "label": "可退税金额",
+        "type": "text",
+        "value": "0.02",
+        "readOnly": false,
+        "scrollTop": 0
+      },
+      {
+        "label": "币种",
+        "type": "text",
+        "value": "CNY",
+        "readOnly": false,
+        "scrollTop": 0
+      },
+      {
+        "label": "备注",
+        "type": "text",
+        "value": "UIQA 未提交核销备注，仅验证取消恢复。UIQA 未提交核销备注，仅验证取消恢复。UIQA 未提交核销备注，仅验证取消恢复。UIQA 未提交核销备注，仅验证取消恢复。UIQA 未提交核销备注，仅验证取消恢复。UIQA 未提交核销备注，仅验证取消恢复。UIQA 未提交核销备注，仅验证取消恢复。UIQA 未提交核销备注，仅验证取消恢复。UIQA 未提交核销备注，仅验证取消恢复。UIQA 未提交核销备注，仅验证取消恢复。UIQA 未提交核销备注，仅验证取消恢复。UIQA 未提交核销备注，仅验证取消恢复。",
+        "readOnly": false,
+        "scrollTop": 0
+      }
+    ],
+    "selections": [
+      "SP-DAEPEG",
+      "演示采购专员"
+    ],
+    "scrolls": [],
+    "bundle": [
+      "http://localhost:8080/assets/index-Bqvsj5Mn.js"
+    ]
+  },
+  {
+    "id": "tax-draft-reopened-1280",
+    "url": "http://localhost:8080/finance/tax",
+    "viewport": [
+      1280,
+      720
+    ],
+    "dialog": {
+      "x": 260,
+      "y": 94,
+      "width": 760,
+      "height": 532,
+      "top": 94,
+      "right": 1020,
+      "bottom": 626,
+      "left": 260
+    },
+    "fields": [
+      {
+        "label": "核销单号",
+        "type": "text",
+        "value": "",
+        "readOnly": true,
+        "scrollTop": 0
+      },
+      {
+        "label": "领用日期",
+        "type": "date",
+        "value": "2026-12-09",
+        "readOnly": false,
+        "scrollTop": 0
+      },
+      {
+        "label": "关联出运单",
+        "type": "search",
+        "value": "",
+        "readOnly": false,
+        "scrollTop": 0
+      },
+      {
+        "label": "出运单号",
+        "type": "text",
+        "value": "",
+        "readOnly": false,
+        "scrollTop": 0
+      },
+      {
+        "label": "业务员",
+        "type": "search",
+        "value": "",
+        "readOnly": false,
+        "scrollTop": 0
+      },
+      {
+        "label": "业务员姓名",
+        "type": "text",
+        "value": "",
+        "readOnly": false,
+        "scrollTop": 0
+      },
+      {
+        "label": "客户名称",
+        "type": "text",
+        "value": "",
+        "readOnly": false,
+        "scrollTop": 0
+      },
+      {
+        "label": "有效期至",
+        "type": "date",
+        "value": "2027-01-08",
+        "readOnly": false,
+        "scrollTop": 0
+      },
+      {
+        "label": "可退税金额",
+        "type": "text",
+        "value": "",
+        "readOnly": false,
+        "scrollTop": 0
+      },
+      {
+        "label": "币种",
+        "type": "text",
+        "value": "USD",
+        "readOnly": false,
+        "scrollTop": 0
+      },
+      {
+        "label": "备注",
+        "type": "text",
+        "value": "",
+        "readOnly": false,
+        "scrollTop": 0
+      }
+    ],
+    "selections": [
+      "输入关键词搜索",
+      "输入关键词搜索"
+    ],
+    "scrolls": [],
+    "bundle": [
+      "http://localhost:8080/assets/index-Bqvsj5Mn.js"
+    ]
+  },
+  {
+    "id": "tax-draft-default-390",
+    "url": "http://localhost:8080/finance/tax",
+    "viewport": [
+      390,
+      844
+    ],
+    "dialog": {
+      "x": 8,
+      "y": 8,
+      "width": 374,
+      "height": 978,
+      "top": 8,
+      "right": 382,
+      "bottom": 986,
+      "left": 8
+    },
+    "fields": [
+      {
+        "label": "核销单号",
+        "type": "text",
+        "value": "",
+        "readOnly": true,
+        "scrollTop": 0
+      },
+      {
+        "label": "领用日期",
+        "type": "date",
+        "value": "2026-12-09",
+        "readOnly": false,
+        "scrollTop": 0
+      },
+      {
+        "label": "关联出运单",
+        "type": "search",
+        "value": "",
+        "readOnly": false,
+        "scrollTop": 0
+      },
+      {
+        "label": "出运单号",
+        "type": "text",
+        "value": "",
+        "readOnly": false,
+        "scrollTop": 0
+      },
+      {
+        "label": "业务员",
+        "type": "search",
+        "value": "",
+        "readOnly": false,
+        "scrollTop": 0
+      },
+      {
+        "label": "业务员姓名",
+        "type": "text",
+        "value": "",
+        "readOnly": false,
+        "scrollTop": 0
+      },
+      {
+        "label": "客户名称",
+        "type": "text",
+        "value": "",
+        "readOnly": false,
+        "scrollTop": 0
+      },
+      {
+        "label": "有效期至",
+        "type": "date",
+        "value": "2027-01-08",
+        "readOnly": false,
+        "scrollTop": 0
+      },
+      {
+        "label": "可退税金额",
+        "type": "text",
+        "value": "",
+        "readOnly": false,
+        "scrollTop": 0
+      },
+      {
+        "label": "币种",
+        "type": "text",
+        "value": "USD",
+        "readOnly": false,
+        "scrollTop": 0
+      },
+      {
+        "label": "备注",
+        "type": "text",
+        "value": "",
+        "readOnly": false,
+        "scrollTop": 0
+      }
+    ],
+    "selections": [
+      "输入关键词搜索",
+      "输入关键词搜索"
+    ],
+    "scrolls": [],
+    "bundle": [
+      "http://localhost:8080/assets/index-Bqvsj5Mn.js"
+    ]
+  },
+  {
+    "id": "tax-draft-filled-bottom-390",
+    "url": "http://localhost:8080/finance/tax",
+    "viewport": [
+      390,
+      844
+    ],
+    "dialog": {
+      "x": 8,
+      "y": -142,
+      "width": 374,
+      "height": 978,
+      "top": -142,
+      "right": 382,
+      "bottom": 836,
+      "left": 8
+    },
+    "fields": [
+      {
+        "label": "核销单号",
+        "type": "text",
+        "value": "",
+        "readOnly": true,
+        "scrollTop": 0
+      },
+      {
+        "label": "领用日期",
+        "type": "date",
+        "value": "2026-11-12",
+        "readOnly": false,
+        "scrollTop": 0
+      },
+      {
+        "label": "关联出运单",
+        "type": "search",
+        "value": "",
+        "readOnly": false,
+        "scrollTop": 0
+      },
+      {
+        "label": "出运单号",
+        "type": "text",
+        "value": "SP-DAEPEG",
+        "readOnly": true,
+        "scrollTop": 0
+      },
+      {
+        "label": "业务员",
+        "type": "search",
+        "value": "",
+        "readOnly": false,
+        "scrollTop": 0
+      },
+      {
+        "label": "业务员姓名",
+        "type": "text",
+        "value": "演示采购专员",
+        "readOnly": true,
+        "scrollTop": 0
+      },
+      {
+        "label": "客户名称",
+        "type": "text",
+        "value": "UIQA 未提交客户草稿",
+        "readOnly": false,
+        "scrollTop": 0
+      },
+      {
+        "label": "有效期至",
+        "type": "date",
+        "value": "2026-12-12",
+        "readOnly": false,
+        "scrollTop": 0
+      },
+      {
+        "label": "可退税金额",
+        "type": "text",
+        "value": "0.02",
+        "readOnly": false,
+        "scrollTop": 0
+      },
+      {
+        "label": "币种",
+        "type": "text",
+        "value": "CNY",
+        "readOnly": false,
+        "scrollTop": 0
+      },
+      {
+        "label": "备注",
+        "type": "text",
+        "value": "UIQA 未提交核销备注，仅验证取消恢复。UIQA 未提交核销备注，仅验证取消恢复。UIQA 未提交核销备注，仅验证取消恢复。UIQA 未提交核销备注，仅验证取消恢复。UIQA 未提交核销备注，仅验证取消恢复。UIQA 未提交核销备注，仅验证取消恢复。UIQA 未提交核销备注，仅验证取消恢复。UIQA 未提交核销备注，仅验证取消恢复。UIQA 未提交核销备注，仅验证取消恢复。UIQA 未提交核销备注，仅验证取消恢复。UIQA 未提交核销备注，仅验证取消恢复。UIQA 未提交核销备注，仅验证取消恢复。",
+        "readOnly": false,
+        "scrollTop": 0
+      }
+    ],
+    "selections": [
+      "SP-DAEPEG",
+      "演示采购专员"
+    ],
+    "scrolls": [],
+    "bundle": [
+      "http://localhost:8080/assets/index-Bqvsj5Mn.js"
+    ]
+  },
+  {
+    "id": "tax-draft-reopened-390",
+    "url": "http://localhost:8080/finance/tax",
+    "viewport": [
+      390,
+      844
+    ],
+    "dialog": {
+      "x": 8,
+      "y": 8,
+      "width": 374,
+      "height": 978,
+      "top": 8,
+      "right": 382,
+      "bottom": 986,
+      "left": 8
+    },
+    "fields": [
+      {
+        "label": "核销单号",
+        "type": "text",
+        "value": "",
+        "readOnly": true,
+        "scrollTop": 0
+      },
+      {
+        "label": "领用日期",
+        "type": "date",
+        "value": "2026-12-09",
+        "readOnly": false,
+        "scrollTop": 0
+      },
+      {
+        "label": "关联出运单",
+        "type": "search",
+        "value": "",
+        "readOnly": false,
+        "scrollTop": 0
+      },
+      {
+        "label": "出运单号",
+        "type": "text",
+        "value": "",
+        "readOnly": false,
+        "scrollTop": 0
+      },
+      {
+        "label": "业务员",
+        "type": "search",
+        "value": "",
+        "readOnly": false,
+        "scrollTop": 0
+      },
+      {
+        "label": "业务员姓名",
+        "type": "text",
+        "value": "",
+        "readOnly": false,
+        "scrollTop": 0
+      },
+      {
+        "label": "客户名称",
+        "type": "text",
+        "value": "",
+        "readOnly": false,
+        "scrollTop": 0
+      },
+      {
+        "label": "有效期至",
+        "type": "date",
+        "value": "2027-01-08",
+        "readOnly": false,
+        "scrollTop": 0
+      },
+      {
+        "label": "可退税金额",
+        "type": "text",
+        "value": "",
+        "readOnly": false,
+        "scrollTop": 0
+      },
+      {
+        "label": "币种",
+        "type": "text",
+        "value": "USD",
+        "readOnly": false,
+        "scrollTop": 0
+      },
+      {
+        "label": "备注",
+        "type": "text",
+        "value": "",
+        "readOnly": false,
+        "scrollTop": 0
+      }
+    ],
+    "selections": [
+      "输入关键词搜索",
+      "输入关键词搜索"
+    ],
+    "scrolls": [],
+    "bundle": [
+      "http://localhost:8080/assets/index-Bqvsj5Mn.js"
+    ]
+  }
+]

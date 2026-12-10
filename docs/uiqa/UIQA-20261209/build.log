@@ -1,0 +1,95 @@
+
+> xinpei-trade-frontend@0.1.0 build
+> npm run typecheck && vite build
+
+
+> xinpei-trade-frontend@0.1.0 typecheck
+> tsc --noEmit
+
+vite v8.0.16 building client environment for production...
+[2Ktransforming...✓ 3424 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                                       0.49 kB │ gzip:   0.34 kB
+dist/assets/index-Czb4sJZr.css                      223.29 kB │ gzip:  37.05 kB
+dist/assets/plus-CwtDXnU2.js                          0.14 kB │ gzip:   0.14 kB
+dist/assets/arrow-left-BBO9gO9F.js                    0.15 kB │ gzip:   0.15 kB
+dist/assets/arrow-right-BG-4yNtY.js                   0.15 kB │ gzip:   0.15 kB
+dist/assets/circle-check-CNElUmMr.js                  0.17 kB │ gzip:   0.16 kB
+dist/assets/user-round-CpzLKtH4.js                    0.17 kB │ gzip:   0.17 kB
+dist/assets/download-BtCIVJmB.js                      0.22 kB │ gzip:   0.18 kB
+dist/assets/paperclip-CHxEx9ba.js                     0.22 kB │ gzip:   0.19 kB
+dist/assets/copy-0Un_65Co.js                          0.22 kB │ gzip:   0.20 kB
+dist/assets/users-round-COdSHmu3.js                   0.24 kB │ gzip:   0.21 kB
+dist/assets/eye-CiEC8bRo.js                           0.24 kB │ gzip:   0.19 kB
+dist/assets/pencil-CdkRkfjc.js                        0.26 kB │ gzip:   0.21 kB
+dist/assets/useLatestRequest-D5-7HjTU.js              0.27 kB │ gzip:   0.20 kB
+dist/assets/receipt-BzOy6R-1.js                       0.28 kB │ gzip:   0.20 kB
+dist/assets/refresh-cw-CV0Z0oww.js                    0.31 kB │ gzip:   0.22 kB
+dist/assets/save-CWmSJ7uF.js                          0.31 kB │ gzip:   0.21 kB
+dist/assets/trash-2-BRHyn39M.js                       0.32 kB │ gzip:   0.20 kB
+dist/assets/key-round-B4RDQLJq.js                     0.34 kB │ gzip:   0.25 kB
+dist/assets/building-2-CmOZzD5Q.js                    0.37 kB │ gzip:   0.23 kB
+dist/assets/rotate-ccw-74B21TQF.js                    0.39 kB │ gzip:   0.27 kB
+dist/assets/file-spreadsheet-B601vh7E.js              0.42 kB │ gzip:   0.25 kB
+dist/assets/package-plus-1VvA0x05.js                  0.44 kB │ gzip:   0.29 kB
+dist/assets/useFormModal-JaqY3B9t.js                  0.46 kB │ gzip:   0.30 kB
+dist/assets/ship-CSczWL8q.js                          0.47 kB │ gzip:   0.27 kB
+dist/assets/useTablePagination-RcUpzSew.js            0.62 kB │ gzip:   0.38 kB
+dist/assets/PlusOutlined-BNdBPB9W.js                  0.75 kB │ gzip:   0.51 kB
+dist/assets/CustomersPage-B6xtp_4I.js                 0.83 kB │ gzip:   0.44 kB
+dist/assets/SuppliersPage-Cl5h031l.js                 0.83 kB │ gzip:   0.45 kB
+dist/assets/PartnersPage-Cel5HS3P.js                  0.93 kB │ gzip:   0.48 kB
+dist/assets/ApprovalAssigneeSelect-2n-951x4.js        1.02 kB │ gzip:   0.61 kB
+dist/assets/DashboardAnnouncementsPage-D--EBfFN.js    1.15 kB │ gzip:   0.50 kB
+dist/assets/print-DNTihaKI.js                         1.20 kB │ gzip:   0.60 kB
+dist/assets/DashboardScheduleTimeline-CWNacIxJ.js     1.53 kB │ gzip:   0.55 kB
+dist/assets/inboundOrderHelpers-CHStvX3u.js           2.59 kB │ gzip:   0.93 kB
+dist/assets/DashboardNotificationsPage-DaKMlMKU.js    2.76 kB │ gzip:   0.97 kB
+dist/assets/LoginPage-7z4Hlx-k.js                     2.93 kB │ gzip:   1.16 kB
+dist/assets/sampleRequestHelpers-DsYE90-4.js          3.92 kB │ gzip:   1.18 kB
+dist/assets/entityOptions-DEyFRW-q.js                 4.55 kB │ gzip:   1.16 kB
+dist/assets/dashboardHelpers-553KO95V.js              4.64 kB │ gzip:   1.66 kB
+dist/assets/DashboardSchedulesPage-CgggKlaI.js        5.62 kB │ gzip:   1.68 kB
+dist/assets/useSampleFormOptions-DlpafCjy.js          5.73 kB │ gzip:   1.74 kB
+dist/assets/DashboardTodosPage-CYXa5aQW.js            7.99 kB │ gzip:   2.66 kB
+dist/assets/segmented-CH6uc-Yt.js                     9.06 kB │ gzip:   3.47 kB
+dist/assets/input-DWGe0KyO.js                        10.87 kB │ gzip:   4.89 kB
+dist/assets/usePendingSelection-Cp-aWsC9.js          14.75 kB │ gzip:   5.79 kB
+dist/assets/ReportingPage-DuYPHag2.js                14.83 kB │ gzip:   3.01 kB
+dist/assets/StocktakesPage-CMisKtww.js               15.09 kB │ gzip:   4.34 kB
+dist/assets/McpSettingsPage-BzE6_pwC.js              17.42 kB │ gzip:   5.37 kB
+dist/assets/InboundPlansPage-BKOQDDHe.js             17.44 kB │ gzip:   4.61 kB
+dist/assets/DocumentPartiesPage-BFJBlSu7.js          18.02 kB │ gzip:   5.02 kB
+dist/assets/OutboundPlansPage-Ce9lvq_8.js            18.91 kB │ gzip:   5.00 kB
+dist/assets/input-number-qY53DdBQ.js                 20.74 kB │ gzip:   7.51 kB
+dist/assets/MyQualityTasksPage-xf-XUIK9.js           23.24 kB │ gzip:   6.22 kB
+dist/assets/SampleRequestsPage-CYT-333S.js           24.56 kB │ gzip:   5.75 kB
+dist/assets/SampleRecordsPage-CH6ZK_Hw.js            24.99 kB │ gzip:   6.10 kB
+dist/assets/DashboardPage-BIMBp5hQ.js                25.00 kB │ gzip:   5.84 kB
+dist/assets/PurchaseInvoiceNoticesPage-Cwqa_yQ4.js   26.89 kB │ gzip:   6.00 kB
+dist/assets/TradingPartnerPage-CJAIBieH.js           27.89 kB │ gzip:   6.67 kB
+dist/assets/PurchaseInquiriesPage-DZTTKPHe.js        27.97 kB │ gzip:   6.55 kB
+dist/assets/ShipmentsPage-n4Cc91Sa.js                29.41 kB │ gzip:   6.81 kB
+dist/assets/InboundOrdersPage-B57bdhVj.js            30.48 kB │ gzip:   7.28 kB
+dist/assets/OutboundOrdersPage-Bj7h4HWx.js           31.16 kB │ gzip:   7.37 kB
+dist/assets/SampleDeliveriesPage-D5AuD38q.js         31.59 kB │ gzip:   7.07 kB
+dist/assets/FollowupPage-BtDsPqQW.js                 32.78 kB │ gzip:   7.51 kB
+dist/assets/QualityInspectionsPage-D6mE-EAq.js       38.97 kB │ gzip:   9.29 kB
+dist/assets/ExportQuotationsPage-D12yzzPt.js         39.75 kB │ gzip:   9.75 kB
+dist/assets/ExportContractsPage-DTjyHftL.js          47.52 kB │ gzip:  11.01 kB
+dist/assets/PurchaseContractsPage-Brh3MlSR.js        55.05 kB │ gzip:  11.59 kB
+dist/assets/OrganizationUsersPage-_6rmCMVx.js        83.05 kB │ gzip:  20.75 kB
+dist/assets/ProductsPage-B17JdCEp.js                119.14 kB │ gzip:  35.80 kB
+dist/assets/AuditLogsPage-BsIOOg1m.js               185.82 kB │ gzip:  42.40 kB
+dist/assets/table-DJSWjcgP.js                       189.14 kB │ gzip:  58.95 kB
+dist/assets/FinancePage-DET57fJW.js                 199.18 kB │ gzip:  35.75 kB
+dist/assets/index-BHj8hpfR.js                       384.85 kB │ gzip: 113.02 kB
+dist/assets/appI18n-C0Muo213.js                     754.86 kB │ gzip: 224.72 kB
+
+✓ built in 353ms
+[plugin builtin:vite-reporter] 
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rolldownOptions.output.codeSplitting to improve chunking: https://rolldown.rs/reference/OutputOptions.codeSplitting
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.

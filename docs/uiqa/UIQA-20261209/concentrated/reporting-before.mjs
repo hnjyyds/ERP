@@ -1,0 +1,8 @@
+const p=(await taskSpace(13)).page('p1'),r=await import('/Users/dev/Documents/新裴贸易/docs/uiqa/UIQA-20261209/concentrated/readonly.mjs'),fs=await import('node:fs/promises'),out=[];
+async function cap(id){return r.capture(p,id,out,'.reporting-page')}
+async function statsQuery(){await r.noDialog(p);await p.snapshot();await p.click('.reporting-statistics-panel form button[type="submit"]');await r.ready(p)}
+for(const[w,h]of[[1440,900],[1280,720],[390,844]]){await p.cdp('Emulation.setDeviceMetricsOverride',{width:w,height:h,deviceScaleFactor:1,mobile:false});await r.navigate(p,'/reporting');await p.reload();await r.ready(p);await cap('reporting-before-default-'+w);
+ await p.fill('input[placeholder="输入客户编号或名称"]','QA261112 测试客户');await statsQuery();await cap('reporting-before-customer-name-'+w);await p.snapshot();await p.click('loc=role:button[name="重置统计"]');await r.ready(p);
+ const ep=await p.evaluate(()=>performance.getEntriesByType('resource').map(e=>e.name).filter(x=>x.includes('/api/v1/reporting/')&&x.includes('statistics')).at(-1));if(!ep)throw Error('Statistics endpoint not observed');try{await p.cdp('Network.enable');await p.cdp('Network.setBlockedURLs',{urls:[ep.split('?')[0]+'*']});await statsQuery();await p.waitForFunction(()=>!document.querySelector('.ant-message-notice'));await cap('reporting-before-stale-error-'+w);await p.reload();await r.ready(p);await p.waitForFunction(()=>!document.querySelector('.ant-message-notice'));await cap('reporting-before-initial-error-'+w)}finally{await p.cdp('Network.setBlockedURLs',{urls:[]})}await p.reload();await r.ready(p);
+}
+await fs.writeFile(r.dir+'/reporting-before.json',JSON.stringify(out,null,2));console.log({records:out.length});console.log((await p.snapshot()).slice(-300));

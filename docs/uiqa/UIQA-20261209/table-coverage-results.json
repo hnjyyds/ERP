@@ -1,0 +1,882 @@
+[
+  {
+    "batch": "B01",
+    "page": "商品资料",
+    "route": "/masterdata/products",
+    "checks": [
+      "B02",
+      "B08",
+      "C07",
+      "G01",
+      "G04"
+    ],
+    "scope": "当前有数据列表的首行内容、标签/按钮对齐；实际横向滚至末列；不是整页验收",
+    "viewports": [
+      [
+        1440,
+        900
+      ],
+      [
+        1280,
+        720
+      ],
+      [
+        390,
+        844
+      ]
+    ],
+    "result": "通过",
+    "result_scope": "仅当前主列表对齐、列宽、首末列/当页末行可达；规范整项与整页不自动通过",
+    "evidence": [
+      "masterdata-products-1440-first",
+      "masterdata-products-1440-last-columns",
+      "masterdata-products-1440-bottom",
+      "masterdata-products-1280-first",
+      "masterdata-products-1280-last-columns",
+      "masterdata-products-1280-bottom",
+      "masterdata-products-390-first",
+      "masterdata-products-390-last-columns",
+      "masterdata-products-390-bottom"
+    ]
+  },
+  {
+    "batch": "B01",
+    "page": "供应商资料",
+    "route": "/masterdata/suppliers",
+    "checks": [
+      "B02",
+      "B08",
+      "C07",
+      "G01",
+      "G04"
+    ],
+    "scope": "当前有数据列表的首行内容、标签/按钮对齐；实际横向滚至末列；不是整页验收",
+    "viewports": [
+      [
+        1440,
+        900
+      ],
+      [
+        1280,
+        720
+      ],
+      [
+        390,
+        844
+      ]
+    ],
+    "result": "通过",
+    "result_scope": "仅当前主列表对齐、列宽、首末列/当页末行可达；规范整项与整页不自动通过",
+    "evidence": [
+      "masterdata-suppliers-1440-first",
+      "masterdata-suppliers-1440-last-columns",
+      "masterdata-suppliers-1440-bottom",
+      "masterdata-suppliers-1280-first",
+      "masterdata-suppliers-1280-last-columns",
+      "masterdata-suppliers-1280-bottom",
+      "masterdata-suppliers-390-first",
+      "masterdata-suppliers-390-last-columns",
+      "masterdata-suppliers-390-bottom"
+    ]
+  },
+  {
+    "batch": "B01",
+    "page": "客户资料",
+    "route": "/masterdata/customers",
+    "checks": [
+      "B02",
+      "B08",
+      "C07",
+      "G01",
+      "G04"
+    ],
+    "scope": "当前有数据列表的首行内容、标签/按钮对齐；实际横向滚至末列；不是整页验收",
+    "viewports": [
+      [
+        1440,
+        900
+      ],
+      [
+        1280,
+        720
+      ],
+      [
+        390,
+        844
+      ]
+    ],
+    "result": "通过",
+    "result_scope": "仅当前主列表对齐、列宽、首末列/当页末行可达；规范整项与整页不自动通过",
+    "evidence": [
+      "masterdata-customers-1440-first",
+      "masterdata-customers-1440-last-columns",
+      "masterdata-customers-1440-bottom",
+      "masterdata-customers-1280-first",
+      "masterdata-customers-1280-last-columns",
+      "masterdata-customers-1280-bottom",
+      "masterdata-customers-390-first",
+      "masterdata-customers-390-last-columns",
+      "masterdata-customers-390-bottom"
+    ]
+  },
+  {
+    "batch": "B01",
+    "page": "合作伙伴",
+    "route": "/masterdata/partners",
+    "checks": [
+      "B02",
+      "B08",
+      "C07",
+      "G01",
+      "G04"
+    ],
+    "scope": "当前有数据列表的首行内容、标签/按钮对齐；实际横向滚至末列；不是整页验收",
+    "viewports": [
+      [
+        1440,
+        900
+      ],
+      [
+        1280,
+        720
+      ],
+      [
+        390,
+        844
+      ]
+    ],
+    "result": "通过",
+    "result_scope": "仅当前主列表对齐、列宽、首末列/当页末行可达；规范整项与整页不自动通过",
+    "evidence": [
+      "masterdata-partners-1440-first",
+      "masterdata-partners-1440-last-columns",
+      "masterdata-partners-1440-bottom",
+      "masterdata-partners-1280-first",
+      "masterdata-partners-1280-last-columns",
+      "masterdata-partners-1280-bottom",
+      "masterdata-partners-390-first",
+      "masterdata-partners-390-last-columns",
+      "masterdata-partners-390-bottom"
+    ]
+  },
+  {
+    "batch": "B01",
+    "page": "单证资料",
+    "route": "/masterdata/document-parties",
+    "checks": [
+      "B02",
+      "B08",
+      "C07",
+      "G01",
+      "G04"
+    ],
+    "scope": "当前有数据列表的首行内容、标签/按钮对齐；实际横向滚至末列；不是整页验收",
+    "viewports": [
+      [
+        1440,
+        900
+      ],
+      [
+        1280,
+        720
+      ],
+      [
+        390,
+        844
+      ]
+    ],
+    "result": "通过",
+    "result_scope": "仅当前主列表对齐、列宽、首末列/当页末行可达；规范整项与整页不自动通过",
+    "evidence": [
+      "masterdata-document-parties-1440-first",
+      "masterdata-document-parties-1440-last-columns",
+      "masterdata-document-parties-1440-bottom",
+      "masterdata-document-parties-1280-first",
+      "masterdata-document-parties-1280-last-columns",
+      "masterdata-document-parties-1280-bottom",
+      "masterdata-document-parties-390-first",
+      "masterdata-document-parties-390-last-columns",
+      "masterdata-document-parties-390-bottom"
+    ]
+  },
+  {
+    "batch": "B01",
+    "page": "出口合同",
+    "route": "/sales/contracts",
+    "checks": [
+      "B02",
+      "B08",
+      "C07",
+      "G01",
+      "G04"
+    ],
+    "scope": "当前有数据列表的首行内容、标签/按钮对齐；实际横向滚至末列；不是整页验收",
+    "viewports": [
+      [
+        1440,
+        900
+      ],
+      [
+        1280,
+        720
+      ],
+      [
+        390,
+        844
+      ]
+    ],
+    "result": "通过",
+    "result_scope": "仅当前主列表对齐、列宽、首末列/当页末行可达；规范整项与整页不自动通过",
+    "evidence": [
+      "sales-contracts-1440-first",
+      "sales-contracts-1440-last-columns",
+      "sales-contracts-1440-bottom",
+      "sales-contracts-1280-first",
+      "sales-contracts-1280-last-columns",
+      "sales-contracts-1280-bottom",
+      "sales-contracts-390-first",
+      "sales-contracts-390-last-columns",
+      "sales-contracts-390-bottom"
+    ]
+  },
+  {
+    "batch": "B01",
+    "page": "采购合同",
+    "route": "/purchase/contracts",
+    "checks": [
+      "B02",
+      "B08",
+      "C07",
+      "G01",
+      "G04"
+    ],
+    "scope": "当前有数据列表的首行内容、标签/按钮对齐；实际横向滚至末列；不是整页验收",
+    "viewports": [
+      [
+        1440,
+        900
+      ],
+      [
+        1280,
+        720
+      ],
+      [
+        390,
+        844
+      ]
+    ],
+    "result": "通过",
+    "result_scope": "仅当前主列表对齐、列宽、首末列/当页末行可达；规范整项与整页不自动通过",
+    "evidence": [
+      "purchase-contracts-1440-first",
+      "purchase-contracts-1440-last-columns",
+      "purchase-contracts-1440-bottom",
+      "purchase-contracts-1280-first",
+      "purchase-contracts-1280-last-columns",
+      "purchase-contracts-1280-bottom",
+      "purchase-contracts-390-first",
+      "purchase-contracts-390-last-columns",
+      "purchase-contracts-390-bottom"
+    ]
+  },
+  {
+    "batch": "B01",
+    "page": "出口报价",
+    "route": "/sales/quotations",
+    "checks": [
+      "B02",
+      "B08",
+      "C07",
+      "G01",
+      "G04"
+    ],
+    "scope": "当前有数据列表的首行内容、标签/按钮对齐；实际横向滚至末列；不是整页验收",
+    "viewports": [
+      [
+        1440,
+        900
+      ],
+      [
+        1280,
+        720
+      ],
+      [
+        390,
+        844
+      ]
+    ],
+    "result": "通过",
+    "result_scope": "仅当前主列表对齐、列宽、首末列/当页末行可达；规范整项与整页不自动通过",
+    "evidence": [
+      "sales-quotations-1440-first",
+      "sales-quotations-1440-last-columns",
+      "sales-quotations-1440-bottom",
+      "sales-quotations-1280-first",
+      "sales-quotations-1280-last-columns",
+      "sales-quotations-1280-bottom",
+      "sales-quotations-390-first",
+      "sales-quotations-390-last-columns",
+      "sales-quotations-390-bottom"
+    ]
+  },
+  {
+    "batch": "B01",
+    "page": "出货明细",
+    "route": "/sales/shipments",
+    "checks": [
+      "B02",
+      "B08",
+      "C07",
+      "G01",
+      "G04"
+    ],
+    "scope": "当前有数据列表的首行内容、标签/按钮对齐；实际横向滚至末列；不是整页验收",
+    "viewports": [
+      [
+        1440,
+        900
+      ],
+      [
+        1280,
+        720
+      ],
+      [
+        390,
+        844
+      ]
+    ],
+    "result": "通过",
+    "result_scope": "仅当前主列表对齐、列宽、首末列/当页末行可达；规范整项与整页不自动通过",
+    "evidence": [
+      "sales-shipments-1440-first",
+      "sales-shipments-1440-last-columns",
+      "sales-shipments-1440-bottom",
+      "sales-shipments-1280-first",
+      "sales-shipments-1280-last-columns",
+      "sales-shipments-1280-bottom",
+      "sales-shipments-390-first",
+      "sales-shipments-390-last-columns",
+      "sales-shipments-390-bottom"
+    ]
+  },
+  {
+    "batch": "B01",
+    "page": "采购询价",
+    "route": "/purchase/inquiries",
+    "checks": [
+      "B02",
+      "B08",
+      "C07",
+      "G01",
+      "G04"
+    ],
+    "scope": "当前有数据列表的首行内容、标签/按钮对齐；实际横向滚至末列；不是整页验收",
+    "viewports": [
+      [
+        1440,
+        900
+      ],
+      [
+        1280,
+        720
+      ],
+      [
+        390,
+        844
+      ]
+    ],
+    "result": "通过",
+    "result_scope": "仅当前主列表对齐、列宽、首末列/当页末行可达；规范整项与整页不自动通过",
+    "evidence": [
+      "purchase-inquiries-1440-first",
+      "purchase-inquiries-1440-last-columns",
+      "purchase-inquiries-1440-bottom",
+      "purchase-inquiries-1280-first",
+      "purchase-inquiries-1280-last-columns",
+      "purchase-inquiries-1280-bottom",
+      "purchase-inquiries-390-first",
+      "purchase-inquiries-390-last-columns",
+      "purchase-inquiries-390-bottom"
+    ]
+  },
+  {
+    "batch": "B01",
+    "page": "开票通知",
+    "route": "/purchase/invoice-notices",
+    "checks": [
+      "B02",
+      "B08",
+      "C07",
+      "G01",
+      "G04"
+    ],
+    "scope": "当前有数据列表的首行内容、标签/按钮对齐；实际横向滚至末列；不是整页验收",
+    "viewports": [
+      [
+        1440,
+        900
+      ],
+      [
+        1280,
+        720
+      ],
+      [
+        390,
+        844
+      ]
+    ],
+    "result": "通过",
+    "result_scope": "仅当前主列表对齐、列宽、首末列/当页末行可达；规范整项与整页不自动通过",
+    "evidence": [
+      "purchase-invoice-notices-1440-first",
+      "purchase-invoice-notices-1440-last-columns",
+      "purchase-invoice-notices-1440-bottom",
+      "purchase-invoice-notices-1280-first",
+      "purchase-invoice-notices-1280-last-columns",
+      "purchase-invoice-notices-1280-bottom",
+      "purchase-invoice-notices-390-first",
+      "purchase-invoice-notices-390-last-columns",
+      "purchase-invoice-notices-390-bottom"
+    ]
+  },
+  {
+    "batch": "B02",
+    "page": "QC 中心",
+    "route": "/quality/inspections",
+    "checks": [
+      "B02",
+      "B08",
+      "C07",
+      "G01",
+      "G04"
+    ],
+    "scope": "当前有数据列表的首行内容、标签/按钮对齐；实际横向滚至末列；不是整页验收",
+    "viewports": [
+      [
+        1440,
+        900
+      ],
+      [
+        1280,
+        720
+      ],
+      [
+        390,
+        844
+      ]
+    ],
+    "result": "通过",
+    "result_scope": "仅当前主列表对齐、列宽、首末列/当页末行可达；规范整项与整页不自动通过",
+    "evidence": [
+      "quality-inspections-1440-first",
+      "quality-inspections-1440-last-columns",
+      "quality-inspections-1440-bottom",
+      "quality-inspections-1280-first",
+      "quality-inspections-1280-last-columns",
+      "quality-inspections-1280-bottom",
+      "quality-inspections-390-first",
+      "quality-inspections-390-last-columns",
+      "quality-inspections-390-bottom"
+    ]
+  },
+  {
+    "batch": "B02",
+    "page": "我的 QC 任务",
+    "route": "/quality/tasks",
+    "checks": [
+      "B02",
+      "B08",
+      "C07",
+      "G01",
+      "G04"
+    ],
+    "scope": "当前有数据列表的首行内容、标签/按钮对齐；实际横向滚至末列；不是整页验收",
+    "viewports": [
+      [
+        1440,
+        900
+      ],
+      [
+        1280,
+        720
+      ],
+      [
+        390,
+        844
+      ]
+    ],
+    "result": "通过",
+    "result_scope": "仅当前主列表对齐、列宽、首末列/当页末行可达；规范整项与整页不自动通过",
+    "evidence": [
+      "quality-tasks-1440-first",
+      "quality-tasks-1440-last-columns",
+      "quality-tasks-1440-bottom",
+      "quality-tasks-1280-first",
+      "quality-tasks-1280-last-columns",
+      "quality-tasks-1280-bottom",
+      "quality-tasks-390-first",
+      "quality-tasks-390-last-columns",
+      "quality-tasks-390-bottom"
+    ]
+  },
+  {
+    "batch": "B02",
+    "page": "跟单中心",
+    "route": "/purchase/followup",
+    "checks": [
+      "B02",
+      "B08",
+      "C07",
+      "G01",
+      "G04"
+    ],
+    "scope": "当前有数据列表的首行内容、标签/按钮对齐；实际横向滚至末列；不是整页验收",
+    "viewports": [
+      [
+        1440,
+        900
+      ],
+      [
+        1280,
+        720
+      ],
+      [
+        390,
+        844
+      ]
+    ],
+    "result": "通过",
+    "result_scope": "仅当前主列表对齐、列宽、首末列/当页末行可达；规范整项与整页不自动通过",
+    "evidence": [
+      "purchase-followup-1440-first",
+      "purchase-followup-1440-last-columns",
+      "purchase-followup-1440-bottom",
+      "purchase-followup-1280-first",
+      "purchase-followup-1280-last-columns",
+      "purchase-followup-1280-bottom",
+      "purchase-followup-390-first",
+      "purchase-followup-390-last-columns",
+      "purchase-followup-390-bottom"
+    ]
+  },
+  {
+    "batch": "B02",
+    "page": "样品登记",
+    "route": "/sample/records",
+    "checks": [
+      "B02",
+      "B08",
+      "C07",
+      "G01",
+      "G04"
+    ],
+    "scope": "当前有数据列表的首行内容、标签/按钮对齐；实际横向滚至末列；不是整页验收",
+    "viewports": [
+      [
+        1440,
+        900
+      ],
+      [
+        1280,
+        720
+      ],
+      [
+        390,
+        844
+      ]
+    ],
+    "result": "通过",
+    "result_scope": "仅当前主列表对齐、列宽、首末列/当页末行可达；规范整项与整页不自动通过",
+    "evidence": [
+      "sample-records-1440-first",
+      "sample-records-1440-last-columns",
+      "sample-records-1440-bottom",
+      "sample-records-1280-first",
+      "sample-records-1280-last-columns",
+      "sample-records-1280-bottom",
+      "sample-records-390-first",
+      "sample-records-390-last-columns",
+      "sample-records-390-bottom"
+    ]
+  },
+  {
+    "batch": "B02",
+    "page": "打样管理",
+    "route": "/sample/requests",
+    "checks": [
+      "B02",
+      "B08",
+      "C07",
+      "G01",
+      "G04"
+    ],
+    "scope": "当前有数据列表的首行内容、标签/按钮对齐；实际横向滚至末列；不是整页验收",
+    "viewports": [
+      [
+        1440,
+        900
+      ],
+      [
+        1280,
+        720
+      ],
+      [
+        390,
+        844
+      ]
+    ],
+    "result": "通过",
+    "result_scope": "仅当前主列表对齐、列宽、首末列/当页末行可达；规范整项与整页不自动通过",
+    "evidence": [
+      "sample-requests-1440-first",
+      "sample-requests-1440-last-columns",
+      "sample-requests-1440-bottom",
+      "sample-requests-1280-first",
+      "sample-requests-1280-last-columns",
+      "sample-requests-1280-bottom",
+      "sample-requests-390-first",
+      "sample-requests-390-last-columns",
+      "sample-requests-390-bottom"
+    ]
+  },
+  {
+    "batch": "B02",
+    "page": "寄样管理",
+    "route": "/sample/deliveries",
+    "checks": [
+      "B02",
+      "B08",
+      "C07",
+      "G01",
+      "G04"
+    ],
+    "scope": "当前有数据列表的首行内容、标签/按钮对齐；实际横向滚至末列；不是整页验收",
+    "viewports": [
+      [
+        1440,
+        900
+      ],
+      [
+        1280,
+        720
+      ],
+      [
+        390,
+        844
+      ]
+    ],
+    "result": "通过",
+    "result_scope": "仅当前主列表对齐、列宽、首末列/当页末行可达；规范整项与整页不自动通过",
+    "evidence": [
+      "sample-deliveries-1440-first",
+      "sample-deliveries-1440-last-columns",
+      "sample-deliveries-1440-bottom",
+      "sample-deliveries-1280-first",
+      "sample-deliveries-1280-last-columns",
+      "sample-deliveries-1280-bottom",
+      "sample-deliveries-390-first",
+      "sample-deliveries-390-last-columns",
+      "sample-deliveries-390-bottom"
+    ]
+  },
+  {
+    "batch": "B02",
+    "page": "入仓",
+    "route": "/warehouse/inbound-orders",
+    "checks": [
+      "B02",
+      "B08",
+      "C07",
+      "G01",
+      "G04"
+    ],
+    "scope": "当前有数据列表的首行内容、标签/按钮对齐；实际横向滚至末列；不是整页验收",
+    "viewports": [
+      [
+        1440,
+        900
+      ],
+      [
+        1280,
+        720
+      ],
+      [
+        390,
+        844
+      ]
+    ],
+    "result": "通过",
+    "result_scope": "仅当前主列表对齐、列宽、首末列/当页末行可达；规范整项与整页不自动通过",
+    "evidence": [
+      "warehouse-inbound-orders-1440-first",
+      "warehouse-inbound-orders-1440-last-columns",
+      "warehouse-inbound-orders-1440-bottom",
+      "warehouse-inbound-orders-1280-first",
+      "warehouse-inbound-orders-1280-last-columns",
+      "warehouse-inbound-orders-1280-bottom",
+      "warehouse-inbound-orders-390-first",
+      "warehouse-inbound-orders-390-last-columns",
+      "warehouse-inbound-orders-390-bottom"
+    ]
+  },
+  {
+    "batch": "B02",
+    "page": "入库计划",
+    "route": "/warehouse/inbound-plans",
+    "checks": [
+      "B02",
+      "B08",
+      "C07",
+      "G01",
+      "G04"
+    ],
+    "scope": "当前有数据列表的首行内容、标签/按钮对齐；实际横向滚至末列；不是整页验收",
+    "viewports": [
+      [
+        1440,
+        900
+      ],
+      [
+        1280,
+        720
+      ],
+      [
+        390,
+        844
+      ]
+    ],
+    "result": "通过",
+    "result_scope": "仅当前主列表对齐、列宽、首末列/当页末行可达；规范整项与整页不自动通过",
+    "evidence": [
+      "warehouse-inbound-plans-1440-first",
+      "warehouse-inbound-plans-1440-last-columns",
+      "warehouse-inbound-plans-1440-bottom",
+      "warehouse-inbound-plans-1280-first",
+      "warehouse-inbound-plans-1280-last-columns",
+      "warehouse-inbound-plans-1280-bottom",
+      "warehouse-inbound-plans-390-first",
+      "warehouse-inbound-plans-390-last-columns",
+      "warehouse-inbound-plans-390-bottom"
+    ]
+  },
+  {
+    "batch": "B02",
+    "page": "出库计划",
+    "route": "/warehouse/outbound-plans",
+    "checks": [
+      "B02",
+      "B08",
+      "C07",
+      "G01",
+      "G04"
+    ],
+    "scope": "当前有数据列表的首行内容、标签/按钮对齐；实际横向滚至末列；不是整页验收",
+    "viewports": [
+      [
+        1440,
+        900
+      ],
+      [
+        1280,
+        720
+      ],
+      [
+        390,
+        844
+      ]
+    ],
+    "result": "通过",
+    "result_scope": "仅当前主列表对齐、列宽、首末列/当页末行可达；规范整项与整页不自动通过",
+    "evidence": [
+      "warehouse-outbound-plans-1440-first",
+      "warehouse-outbound-plans-1440-last-columns",
+      "warehouse-outbound-plans-1440-bottom",
+      "warehouse-outbound-plans-1280-first",
+      "warehouse-outbound-plans-1280-last-columns",
+      "warehouse-outbound-plans-1280-bottom",
+      "warehouse-outbound-plans-390-first",
+      "warehouse-outbound-plans-390-last-columns",
+      "warehouse-outbound-plans-390-bottom"
+    ]
+  },
+  {
+    "batch": "B02",
+    "page": "货物出库",
+    "route": "/warehouse/outbound-orders",
+    "checks": [
+      "B02",
+      "B08",
+      "C07",
+      "G01",
+      "G04"
+    ],
+    "scope": "当前有数据列表的首行内容、标签/按钮对齐；实际横向滚至末列；不是整页验收",
+    "viewports": [
+      [
+        1440,
+        900
+      ],
+      [
+        1280,
+        720
+      ],
+      [
+        390,
+        844
+      ]
+    ],
+    "result": "通过",
+    "result_scope": "仅当前主列表对齐、列宽、首末列/当页末行可达；规范整项与整页不自动通过",
+    "evidence": [
+      "warehouse-outbound-orders-1440-first",
+      "warehouse-outbound-orders-1440-last-columns",
+      "warehouse-outbound-orders-1440-bottom",
+      "warehouse-outbound-orders-1280-first",
+      "warehouse-outbound-orders-1280-last-columns",
+      "warehouse-outbound-orders-1280-bottom",
+      "warehouse-outbound-orders-390-first",
+      "warehouse-outbound-orders-390-last-columns",
+      "warehouse-outbound-orders-390-bottom"
+    ]
+  },
+  {
+    "batch": "B02",
+    "page": "库存盘点",
+    "route": "/warehouse/stocktakes",
+    "checks": [
+      "B02",
+      "B08",
+      "C07",
+      "G01",
+      "G04"
+    ],
+    "scope": "当前有数据列表的首行内容、标签/按钮对齐；实际横向滚至末列；不是整页验收",
+    "viewports": [
+      [
+        1440,
+        900
+      ],
+      [
+        1280,
+        720
+      ],
+      [
+        390,
+        844
+      ]
+    ],
+    "result": "通过",
+    "result_scope": "仅当前主列表对齐、列宽、首末列/当页末行可达；规范整项与整页不自动通过",
+    "evidence": [
+      "warehouse-stocktakes-1440-first",
+      "warehouse-stocktakes-1440-last-columns",
+      "warehouse-stocktakes-1440-bottom",
+      "warehouse-stocktakes-1280-first",
+      "warehouse-stocktakes-1280-last-columns",
+      "warehouse-stocktakes-1280-bottom",
+      "warehouse-stocktakes-390-first",
+      "warehouse-stocktakes-390-last-columns",
+      "warehouse-stocktakes-390-bottom"
+    ]
+  }
+]

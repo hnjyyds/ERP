@@ -1,0 +1,277 @@
+[
+  {
+    "report": 0,
+    "files": [
+      "exports/report-0-dates-1440.csv",
+      "exports/report-0-dates-1280.csv",
+      "exports/report-0-dates-390.csv"
+    ],
+    "same_content_three_viewports": true,
+    "headers": [
+      "水单号",
+      "收款日期",
+      "付款方",
+      "客户",
+      "分摊类型",
+      "合同号",
+      "发票号",
+      "分摊日期",
+      "币种",
+      "金额"
+    ],
+    "data_and_total_rows": 2,
+    "rows": [
+      [
+        "BR-MWYV53",
+        "2026-11-12",
+        "QA261112 测试客户",
+        "QA261112 测试客户",
+        "合同分摊",
+        "EC-F8D7RX",
+        "",
+        "2026-11-12",
+        "USD",
+        "60.00"
+      ],
+      [
+        "BR-MWYV53",
+        "2026-11-12",
+        "QA261112 测试客户",
+        "QA261112 测试客户",
+        "合同分摊",
+        "EC-F8D7RX",
+        "",
+        "2026-11-12",
+        "USD",
+        "60.00"
+      ]
+    ]
+  },
+  {
+    "report": 1,
+    "files": [
+      "exports/report-1-dates-1440.csv",
+      "exports/report-1-dates-1280.csv",
+      "exports/report-1-dates-390.csv"
+    ],
+    "same_content_three_viewports": true,
+    "headers": [
+      "汇总类型",
+      "币种",
+      "经办人",
+      "水单数",
+      "总金额",
+      "已分摊",
+      "未分摊"
+    ],
+    "data_and_total_rows": 2,
+    "rows": [
+      [
+        "币种汇总",
+        "USD",
+        "",
+        "1",
+        "100.00",
+        "120.00",
+        "'-20.00"
+      ],
+      [
+        "经办人汇总",
+        "USD",
+        "系统管理员",
+        "1",
+        "100.00",
+        "",
+        ""
+      ]
+    ]
+  },
+  {
+    "report": 2,
+    "files": [
+      "exports/report-2-dates-1440.csv",
+      "exports/report-2-dates-1280.csv",
+      "exports/report-2-dates-390.csv"
+    ],
+    "same_content_three_viewports": true,
+    "headers": [
+      "付款单号",
+      "日期",
+      "供应商发票号",
+      "供应商",
+      "采购合同号",
+      "付款类型",
+      "币种",
+      "申请金额",
+      "审批金额",
+      "已付金额",
+      "未付金额",
+      "状态"
+    ],
+    "data_and_total_rows": 2,
+    "rows": [
+      [
+        "PR-GZN8H6",
+        "2026-11-12",
+        "QA261112-INV01",
+        "QA261112 测试供应商",
+        "PC-HR36RU",
+        "货款",
+        "RMB",
+        "60.00",
+        "60.00",
+        "60.00",
+        "0.00",
+        "已审批"
+      ],
+      [
+        "PR-ZAWWF6",
+        "2026-11-12",
+        "QA261112-INV01",
+        "QA261112 测试供应商",
+        "PC-HR36RU",
+        "货款",
+        "RMB",
+        "60.00",
+        "60.00",
+        "60.00",
+        "0.00",
+        "已审批"
+      ]
+    ]
+  },
+  {
+    "report": 3,
+    "files": [
+      "exports/report-3-dates-1440.csv",
+      "exports/report-3-dates-1280.csv",
+      "exports/report-3-dates-390.csv"
+    ],
+    "same_content_three_viewports": true,
+    "headers": [
+      "付费单号",
+      "日期",
+      "合作伙伴发票号",
+      "合作伙伴",
+      "伙伴类型",
+      "费用类型",
+      "出运单",
+      "业务员",
+      "币种",
+      "申请金额",
+      "审批金额",
+      "已付金额",
+      "未付金额",
+      "状态"
+    ],
+    "data_and_total_rows": 1,
+    "rows": [
+      [
+        "FPR-G7WTAX",
+        "2026-11-12",
+        "QA261112-FEE01",
+        "QA261112 测试货代",
+        "货代公司",
+        "货代费",
+        "SP-DAEPEG",
+        "",
+        "USD",
+        "20.00",
+        "20.00",
+        "20.00",
+        "0.00",
+        "已审批"
+      ]
+    ]
+  },
+  {
+    "report": 4,
+    "files": [
+      "exports/report-4-dates-1440.csv",
+      "exports/report-4-dates-1280.csv",
+      "exports/report-4-dates-390.csv"
+    ],
+    "same_content_three_viewports": true,
+    "headers": [
+      "核销单号",
+      "领用日期",
+      "业务员",
+      "出运单",
+      "客户",
+      "报关单号",
+      "报关回单号",
+      "提醒日期",
+      "催收状态",
+      "有效期",
+      "币种",
+      "可退税额"
+    ],
+    "data_and_total_rows": 1,
+    "rows": [
+      [
+        "VD-DZAUMQ",
+        "2026-11-12",
+        "",
+        "SP-DAEPEG",
+        "QA261112 测试客户",
+        "QA261112-CD01",
+        "QA261112-CR01",
+        "2026-12-05",
+        "已完成",
+        "2026-12-12",
+        "USD",
+        "10.00"
+      ]
+    ]
+  },
+  {
+    "report": 5,
+    "files": [
+      "exports/report-5-dates-1440.csv",
+      "exports/report-5-dates-1280.csv",
+      "exports/report-5-dates-390.csv"
+    ],
+    "same_content_three_viewports": true,
+    "headers": [
+      "汇总类型",
+      "状态",
+      "币种",
+      "核销单数",
+      "可退税额",
+      "已退税额",
+      "待退税额"
+    ],
+    "data_and_total_rows": 2,
+    "rows": [
+      [
+        "状态汇总",
+        "已退税",
+        "USD",
+        "1",
+        "10.00",
+        "10.00",
+        "0.00"
+      ],
+      [
+        "币种汇总",
+        "",
+        "USD",
+        "1",
+        "10.00",
+        "10.00",
+        "0.00"
+      ]
+    ]
+  },
+  {
+    "report": "audit",
+    "files": [
+      "exports/audit-filtered-1280.csv",
+      "exports/audit-filtered-1440.csv",
+      "exports/audit-filtered-390.csv"
+    ],
+    "same_content_three_viewports": true,
+    "rows": 7,
+    "note": "原始审计动作/模块代码保留，不把机器可读审计字段误作中文页面显示；资源ID为审计用途。"
+  }
+]

@@ -1,0 +1,4827 @@
+[
+  {
+    "page": "财务摘要父入口",
+    "route": "/finance",
+    "scope": "页面正文与实际可达下钻；共享页头控件另映射，未授权业务写操作保留未测",
+    "viewports": [
+      [
+        1440,
+        900
+      ],
+      [
+        1280,
+        720
+      ],
+      [
+        390,
+        844
+      ]
+    ],
+    "checks": [
+      {
+        "id": "A01",
+        "action": "从菜单进入页面、返回列表、刷新详情",
+        "expected": "标题、选中菜单、URL、内容对应；没有跳错页、空白页或无故丢失当前对象",
+        "result": "通过",
+        "reason": "实际从菜单或工作台入口进入；三档标题/内容/URL对应，刷新和返回路径见记录。",
+        "evidence": [
+          "finance-entry.json",
+          "overview.json",
+          "final-colors.json",
+          "final-shared.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "A02",
+        "action": "阅读标题、字段、按钮、说明",
+        "expected": "使用一致业务术语；无无意义重复标题、未翻译状态码；内部ID不替代姓名/编号。确有审计用途的ID可保留并说明用途",
+        "result": "通过",
+        "reason": "实际阅读当前页面标题、字段、状态、按钮；业务选择显示名称，审计ID明确作为追溯信息保留。",
+        "evidence": [
+          "finance-entry.json",
+          "overview.json",
+          "final-colors.json",
+          "final-shared.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "A03",
+        "action": "区分列表统计与单条详情",
+        "expected": "统计注明范围、单位；全库数、筛选结果数、当前对象数不混用，例如有图商品件数与图片张数",
+        "result": "通过",
+        "reason": "当前查询计数与可见条目/分组核对；币种、金额与数量分开，混合币种说明已核对。",
+        "evidence": [
+          "finance-entry.json",
+          "overview.json",
+          "final-colors.json",
+          "final-shared.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "A04",
+        "action": "找到页面主操作",
+        "expected": "新增/生成入口明确；筛选与主操作有合理分组；没有按钮意外落入某个字段列下方",
+        "result": "通过",
+        "reason": "三档主操作/查询/重置或导航入口分组明确，实际使用后返回，未发生字段下错位。",
+        "evidence": [
+          "finance-entry.json",
+          "overview.json",
+          "final-colors.json",
+          "final-shared.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "A05",
+        "action": "比较有数据、未建档、筛选无结果、加载失败",
+        "expected": "文案准确区分原因；分别提供创建、清空条件、重试等适当入口，不一律显示暂无数据",
+        "result": "未测",
+        "reason": "缺真实未建档/全空样本；已测的读取失败和筛选空态不替代它。",
+        "evidence": [
+          "finance-entry.json",
+          "overview.json",
+          "final-colors.json",
+          "final-shared.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "A06",
+        "action": "查看已完成、已关闭、停用对象",
+        "expected": "主标题和明细标题与状态一致；仍能执行被允许的只读查看；无需绕到别的模块找结果",
+        "result": "不适用",
+        "reason": "本页没有可完成、关闭或停用的业务对象生命周期；不把下钻目标的状态算作本页功能。",
+        "evidence": [
+          "finance-entry.json",
+          "overview.json",
+          "final-colors.json",
+          "final-shared.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "B01",
+        "action": "对照同一工具栏的输入、选择、日期、按钮",
+        "expected": "同类控件高度与上下边缘一致；差异有明确设计目的；不能只检查外框而忽略内容",
+        "result": "不适用",
+        "reason": "正文没有输入/日期/选择工具栏，故不适用同排输入控件高度比较。",
+        "evidence": [
+          "finance-entry.json",
+          "overview.json",
+          "final-colors.json",
+          "final-shared.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "B02",
+        "action": "查看普通、聚焦、填写后的控件内容",
+        "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下",
+        "result": "通过",
+        "reason": "三档当前控件普通、焦点或填写后内容已查看，文字/图标/日期分隔没有明显垂直错位。",
+        "evidence": [
+          "finance-entry.json",
+          "overview.json",
+          "final-colors.json",
+          "final-shared.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "B03",
+        "action": "查看数字+单位、百分号、搜索前缀等组合控件",
+        "expected": "只有清晰完整的外框，无框套框、双重圆角或不协调的接缝；后缀不会挤压数值",
+        "result": "不适用",
+        "reason": "没有数字+单位、百分号或搜索前缀等组合输入控件。",
+        "evidence": [
+          "finance-entry.json",
+          "overview.json",
+          "final-colors.json",
+          "final-shared.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "B04",
+        "action": "检查字段宽度和按钮宽度",
+        "expected": "字段按内容与布局分配；按钮不被无意拉成长条，也不因等分导致文字裁切；关联字段相邻",
+        "result": "通过",
+        "reason": "三档字段和按钮宽度按当前内容分配，主要操作可达；列表局部横向滚动，不撑宽整页。",
+        "evidence": [
+          "finance-entry.json",
+          "overview.json",
+          "final-colors.json",
+          "final-shared.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "B05",
+        "action": "比较标题→说明→工具栏→表格间距",
+        "expected": "间距有统一层级；不出现上方大片空白、下方贴在一起的失衡布局",
+        "result": "通过",
+        "reason": "三档标题、说明、工具栏、表格/文章间距与底部区域已实际滚动查看。",
+        "evidence": [
+          "finance-entry.json",
+          "overview.json",
+          "final-colors.json",
+          "final-shared.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "B06",
+        "action": "查看帮助文字、placeholder、状态和禁用态",
+        "expected": "正常文字可读，禁用态单独区分。普通文字对比度以4.5:1为检查目标；记录实际颜色、背景和透明度，不凭截图猜数值",
+        "result": "通过",
+        "reason": "正文实际颜色/背景/透明度及修复后对照记录见颜色数据；正常内容不继承表格禁用灰色。",
+        "evidence": [
+          "finance-entry.json",
+          "overview.json",
+          "final-colors.json",
+          "final-shared.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "B07",
+        "action": "查看复选框、单选框、开关与标签",
+        "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查",
+        "result": "不适用",
+        "reason": "正文没有复选框、单选、开关或状态标签组件。",
+        "evidence": [
+          "finance-entry.json",
+          "overview.json",
+          "final-colors.json",
+          "final-shared.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "B08",
+        "action": "用正常长度及较长测试文字观察字段/表格",
+        "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式",
+        "result": "通过",
+        "reason": "本页文案固定，已遍历全部10张入口卡片，修复两行截断后说明完整，无不可查看的省略。",
+        "evidence": [
+          "finance-entry.json",
+          "overview.json",
+          "final-colors.json",
+          "final-shared.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "C01",
+        "action": "输入已有记录关键词→查询→清空/重置",
+        "expected": "结果正确变化；清空恢复原结果；不把只填写未查询误当作查询成功",
+        "result": "不适用",
+        "reason": "本页没有关键词查询/重置控件。",
+        "evidence": [
+          "finance-entry.json",
+          "overview.json",
+          "final-colors.json",
+          "final-shared.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "C02",
+        "action": "查询不存在的安全关键词",
+        "expected": "明确显示没有匹配结果，提供恢复入口；统计范围表达正确",
+        "result": "不适用",
+        "reason": "本页没有筛选条件；真实无数据状态仍单列A05，不假冒筛选空态。",
+        "evidence": [
+          "finance-entry.json",
+          "overview.json",
+          "final-colors.json",
+          "final-shared.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "C03",
+        "action": "打开下拉、搜索选择、选中、点击外部",
+        "expected": "选项可读可选；选中值保留；关联字段正确回填；没有残留空白标签或浮层遮挡",
+        "result": "不适用",
+        "reason": "本页没有业务下拉/搜索选择器。",
+        "evidence": [
+          "finance-entry.json",
+          "overview.json",
+          "final-colors.json",
+          "final-shared.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "C04",
+        "action": "选择开始/结束日期→查询→重置",
+        "expected": "日期范围显示与查询一致；中文月份/星期统一；分隔符居中；重置真正清空",
+        "result": "不适用",
+        "reason": "本页没有日期范围查询控件。",
+        "evidence": [
+          "finance-entry.json",
+          "overview.json",
+          "final-colors.json",
+          "final-shared.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "C05",
+        "action": "打开日期、选择、通知、列设置浮层",
+        "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误",
+        "result": "不适用",
+        "reason": "本页正文没有日期/选择/列设置浮层；共享页头通知另映射到工作台。",
+        "evidence": [
+          "finance-entry.json",
+          "overview.json",
+          "final-colors.json",
+          "final-shared.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "C06",
+        "action": "操作分页、每页条数、排序（存在时）",
+        "expected": "页码、总数、行顺序正确；变化后不会停在没有结果的失效页；无测试数据则记未测",
+        "result": "不适用",
+        "reason": "本页正文没有可操作的分页、页容量或排序控件。",
+        "evidence": [
+          "finance-entry.json",
+          "overview.json",
+          "final-colors.json",
+          "final-shared.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "C07",
+        "action": "横向滚到表格最后一列，纵向滚到最后一行",
+        "expected": "末列、行操作、分页可达；区分合理的表格局部滚动与整页被撑宽",
+        "result": "不适用",
+        "reason": "本页没有表格，纵向页面滚动按G01记录。",
+        "evidence": [
+          "finance-entry.json",
+          "overview.json",
+          "final-colors.json",
+          "final-shared.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "C08",
+        "action": "点击不同状态记录的编号/查看入口",
+        "expected": "进入正确对象；已完成状态也保留允许的查看入口，不只有空操作列",
+        "result": "不适用",
+        "reason": "本页没有记录级编号/详情入口；跨模块导航仍按A01/F05记录。",
+        "evidence": [
+          "finance-entry.json",
+          "overview.json",
+          "final-colors.json",
+          "final-shared.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "D01",
+        "action": "首次打开新增/编辑",
+        "expected": "标题与模式正确；新增从顶部开始；默认值合理；编辑加载的是当前记录",
+        "result": "不适用",
+        "reason": "本页正文只有导航、统计或查询，不提供业务资料新增/编辑/保存表单；查询筛选按C类核验。下钻目标的业务表单仍由目标页单独验收。",
+        "evidence": [
+          "finance-entry.json",
+          "overview.json",
+          "final-colors.json",
+          "final-shared.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "D02",
+        "action": "按业务名称或编号选择关联资料",
+        "expected": "无需用户手填内部ID；名称、规格、单位等正确带出；不能把仅显示选择器当作回填已验证",
+        "result": "不适用",
+        "reason": "本页正文只有导航、统计或查询，不提供业务资料新增/编辑/保存表单；查询筛选按C类核验。下钻目标的业务表单仍由目标页单独验收。",
+        "evidence": [
+          "finance-entry.json",
+          "overview.json",
+          "final-colors.json",
+          "final-shared.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "D03",
+        "action": "切换关联对象、清空选择",
+        "expected": "旧对象的派生字段随之更新或清空；不会留下上一客户/商品的资料",
+        "result": "不适用",
+        "reason": "本页正文只有导航、统计或查询，不提供业务资料新增/编辑/保存表单；查询筛选按C类核验。下钻目标的业务表单仍由目标页单独验收。",
+        "evidence": [
+          "finance-entry.json",
+          "overview.json",
+          "final-colors.json",
+          "final-shared.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "D04",
+        "action": "在已授权范围内留空必填后触发校验",
+        "expected": "星号明确，字段旁错误常驻，红框及aria-invalid匹配，焦点到错误字段；toast不能作为唯一反馈",
+        "result": "不适用",
+        "reason": "本页正文只有导航、统计或查询，不提供业务资料新增/编辑/保存表单；查询筛选按C类核验。下钻目标的业务表单仍由目标页单独验收。",
+        "evidence": [
+          "finance-entry.json",
+          "overview.json",
+          "final-colors.json",
+          "final-shared.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "D05",
+        "action": "触发错误后等待toast消失、移焦、补填",
+        "expected": "未修正的字段仍有错误；聚焦蓝框不能覆盖错误色；补填后错误正确清除",
+        "result": "不适用",
+        "reason": "本页正文只有导航、统计或查询，不提供业务资料新增/编辑/保存表单；查询筛选按C类核验。下钻目标的业务表单仍由目标页单独验收。",
+        "evidence": [
+          "finance-entry.json",
+          "overview.json",
+          "final-colors.json",
+          "final-shared.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "D06",
+        "action": "滚动长表单和多段操作区",
+        "expected": "所有字段、帮助文字和每段按钮可达；固定标题/底栏不遮住最终可操作内容",
+        "result": "不适用",
+        "reason": "本页正文只有导航、统计或查询，不提供业务资料新增/编辑/保存表单；查询筛选按C类核验。下钻目标的业务表单仍由目标页单独验收。",
+        "evidence": [
+          "finance-entry.json",
+          "overview.json",
+          "final-colors.json",
+          "final-shared.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "D07",
+        "action": "填写草稿→取消→重开；编辑→取消→新增；切换记录",
+        "expected": "滚动位置重置符合预期；不串用上一条数据；若保留草稿需有明确设计，不暗中残留",
+        "result": "不适用",
+        "reason": "本页正文只有导航、统计或查询，不提供业务资料新增/编辑/保存表单；查询筛选按C类核验。下钻目标的业务表单仍由目标页单独验收。",
+        "evidence": [
+          "finance-entry.json",
+          "overview.json",
+          "final-colors.json",
+          "final-shared.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "D08",
+        "action": "已授权保存→成功反馈→返回列表→刷新→打开详情",
+        "expected": "保存内容正确且持久；记录数变化合理；不能用关闭弹窗或瞬时成功提示单独证明保存成功",
+        "result": "不适用",
+        "reason": "本页正文只有导航、统计或查询，不提供业务资料新增/编辑/保存表单；查询筛选按C类核验。下钻目标的业务表单仍由目标页单独验收。",
+        "evidence": [
+          "finance-entry.json",
+          "overview.json",
+          "final-colors.json",
+          "final-shared.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "D09",
+        "action": "查看提交中、失败后恢复（可安全复现时）",
+        "expected": "提交中避免重复动作；失败不丢草稿、不误报成功；无法安全触发时记未测，不制造破坏性故障",
+        "result": "不适用",
+        "reason": "本页正文只有导航、统计或查询，不提供业务资料新增/编辑/保存表单；查询筛选按C类核验。下钻目标的业务表单仍由目标页单独验收。",
+        "evidence": [
+          "finance-entry.json",
+          "overview.json",
+          "final-colors.json",
+          "final-shared.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "D10",
+        "action": "点击取消、关闭、Escape并观察焦点",
+        "expected": "行为符合设计；退出后焦点合理返回；没有留下遮罩、锁滚动或无法操作的页面",
+        "result": "不适用",
+        "reason": "本页正文只有导航、统计或查询，不提供业务资料新增/编辑/保存表单；查询筛选按C类核验。下钻目标的业务表单仍由目标页单独验收。",
+        "evidence": [
+          "finance-entry.json",
+          "overview.json",
+          "final-colors.json",
+          "final-shared.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "E01",
+        "action": "用页面上传入口选择真实测试文件",
+        "expected": "实际选择文件并得到上传结果；不能填图片URL或只检查按钮存在来代替上传",
+        "result": "不适用",
+        "reason": "本页没有图片/附件上传、替换、排序或保存功能；缺少功能与缺少授权分别处理。",
+        "evidence": [
+          "finance-entry.json",
+          "overview.json",
+          "final-colors.json",
+          "final-shared.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "E02",
+        "action": "看预览，再保存并刷新查看",
+        "expected": "图片能加载、比例正确、文件名可读；保存后提供缩略图/查看入口，不退化为两列内部长路径",
+        "result": "不适用",
+        "reason": "本页没有图片/附件上传、替换、排序或保存功能；缺少功能与缺少授权分别处理。",
+        "evidence": [
+          "finance-entry.json",
+          "overview.json",
+          "final-colors.json",
+          "final-shared.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "E03",
+        "action": "点击已有缩略图替换（该产品约定如此时）",
+        "expected": "入口可发现；仅替换目标图片，其他图片不丢失；详情页点击图片用于查看，不误触编辑",
+        "result": "不适用",
+        "reason": "本页没有图片/附件上传、替换、排序或保存功能；缺少功能与缺少授权分别处理。",
+        "evidence": [
+          "finance-entry.json",
+          "overview.json",
+          "final-colors.json",
+          "final-shared.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "E04",
+        "action": "多选添加、删除、主图与顺序（功能存在时）",
+        "expected": "数量正确、添加入口持续可用，删除作用于目标图；主图规则明确，保存刷新后状态保留",
+        "result": "不适用",
+        "reason": "本页没有图片/附件上传、替换、排序或保存功能；缺少功能与缺少授权分别处理。",
+        "evidence": [
+          "finance-entry.json",
+          "overview.json",
+          "final-colors.json",
+          "final-shared.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "E05",
+        "action": "选择超限/不支持的无害测试文件",
+        "expected": "明确拒绝并就地提示；原图保留，表单数据不丢失。不得上传恶意文件或真实敏感资料",
+        "result": "不适用",
+        "reason": "本页没有图片/附件上传、替换、排序或保存功能；缺少功能与缺少授权分别处理。",
+        "evidence": [
+          "finance-entry.json",
+          "overview.json",
+          "final-colors.json",
+          "final-shared.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "E06",
+        "action": "点击缩略图、“查看原图”或附件下载",
+        "expected": "实际打开/下载的是预期文件；没有404、空白页或只打开登录页；只读文件打开与上传权限分开",
+        "result": "不适用",
+        "reason": "本页没有图片/附件查看或下载入口；财务摘要的报表入口属于导航，实际CSV在报表页单独核验。",
+        "evidence": [
+          "finance-entry.json",
+          "overview.json",
+          "final-colors.json",
+          "final-shared.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "F01",
+        "action": "对照同一记录的首页、列表、详情、提醒",
+        "expected": "状态、负责人、截止时间和逾期标签一致；时区与自然日含义明确",
+        "result": "不适用",
+        "reason": "本页无任务状态、负责人、截止日及逾期提醒的跨视图对应；审计是历史事件而非当前业务状态。",
+        "evidence": [
+          "finance-entry.json",
+          "overview.json",
+          "final-colors.json",
+          "final-shared.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "F02",
+        "action": "对照汇总与明细",
+        "expected": "件数、剩余数量、余额、图片数口径一致；已完成任务不误计为待处理，筛选范围明确",
+        "result": "通过",
+        "reason": "10张入口的计数/金额与目标模块、经营总览当前样本核对；启用伙伴3与总伙伴4区分。",
+        "evidence": [
+          "finance-entry.json",
+          "overview.json",
+          "final-colors.json",
+          "final-shared.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "F03",
+        "action": "用页面现有金额核算比例、单位和舍入",
+        "expected": "比例只转换一次；百分号、币种和小数位正确；不同币种不无说明相加",
+        "result": "通过",
+        "reason": "现有币种/小数/比例核算：USD205应收、利润210、102.4%；混合币种汇总明确未折算，按下方币种核对。",
+        "evidence": [
+          "finance-entry.json",
+          "overview.json",
+          "final-colors.json",
+          "final-shared.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "F04",
+        "action": "查看异常数据展示",
+        "expected": "超额/负值等异常得到一致解释；不在一处显示负数、另一处截成0。不得为了测试再次制造异常账务",
+        "result": "未测",
+        "reason": "本页其余超额/负值异常缺现有样本，未主动制造异常。",
+        "evidence": [
+          "finance-entry.json",
+          "overview.json",
+          "final-colors.json",
+          "final-shared.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "F05",
+        "action": "从业务起点走到目标结果（仅授权动作）",
+        "expected": "路径有下一步，缺少基础资料时有合理入口；中途取消不会丢失不该丢的内容",
+        "result": "通过",
+        "reason": "完成当前只读任务：入口导航/读取汇总/公告返回/审计筛选导出；没有提交业务写入。",
+        "evidence": [
+          "finance-entry.json",
+          "overview.json",
+          "final-colors.json",
+          "final-shared.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "G01",
+        "action": "三档视口分别打开并操作同一目标区域",
+        "expected": "无整页无意横向溢出；换行有规则；手机单列/多列选择合理，不能只把桌面整体缩小",
+        "result": "通过",
+        "reason": "三档分别操作和滚动，当前布局没有整页横向溢出，表格有独立横向滚动。",
+        "evidence": [
+          "finance-entry.json",
+          "overview.json",
+          "final-colors.json",
+          "final-shared.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "G02",
+        "action": "手机下测主要按钮、图标按钮和删除/关闭入口",
+        "expected": "按项目规范检查实际点击区域至少44×44px；不把图标尺寸当作点击区域；检查中心命中和遮挡",
+        "result": "通过",
+        "reason": "财务入口卡片及公告/经营总览的重试按钮在手机达到44px规格，目标区域可达；只涵盖本页实际主要控件。",
+        "evidence": [
+          "finance-entry.json",
+          "overview.json",
+          "final-colors.json",
+          "final-shared.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "G03",
+        "action": "用Tab、Shift+Tab、Enter、Escape操作代表性控件",
+        "expected": "焦点可见、顺序合理；弹窗焦点受控；关闭后可恢复操作；工具链疑点另记待复核",
+        "result": "通过",
+        "reason": "财务10张入口卡片逐个Tab/Shift+Tab定位并Enter导航；公告错误重试实际键盘聚焦/Enter恢复，焦点可见。",
+        "evidence": [
+          "finance-entry.json",
+          "overview.json",
+          "final-colors.json",
+          "final-shared.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "G04",
+        "action": "共享CSS/组件修复后检查使用页面",
+        "expected": "先列出已知使用页；每个受影响布局至少验证一次，覆盖列表、详情、弹窗和移动端，不从单页通过推断全站",
+        "result": "未测",
+        "reason": "已验证本轮列出的父布局；共享组件其他父布局和状态不能从本页外推。",
+        "evidence": [
+          "finance-entry.json",
+          "overview.json",
+          "final-colors.json",
+          "final-shared.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "G05",
+        "action": "加载完成、动画结束后再次观察可疑尺寸",
+        "expected": "确认缺陷在稳定状态仍存在；不得把骨架屏、动画缩放或插件遮罩当成最终布局",
+        "result": "通过",
+        "reason": "所有证据等待网络及有限动画稳定，再截图与测量；测试脚本失败/部署切换帧不作通过证据。",
+        "evidence": [
+          "finance-entry.json",
+          "overview.json",
+          "final-colors.json",
+          "final-shared.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      }
+    ],
+    "page_result": "未完成整页验收",
+    "shared_regions": "共享页头/通知/账号设置按工作台矩阵追踪，未全部签收。",
+    "results": {
+      "通过": 16,
+      "未测": 3,
+      "不适用": 29
+    }
+  },
+  {
+    "page": "经营总览",
+    "route": "/finance/overview",
+    "scope": "页面正文与实际可达下钻；共享页头控件另映射，未授权业务写操作保留未测",
+    "viewports": [
+      [
+        1440,
+        900
+      ],
+      [
+        1280,
+        720
+      ],
+      [
+        390,
+        844
+      ]
+    ],
+    "checks": [
+      {
+        "id": "A01",
+        "action": "从菜单进入页面、返回列表、刷新详情",
+        "expected": "标题、选中菜单、URL、内容对应；没有跳错页、空白页或无故丢失当前对象",
+        "result": "通过",
+        "reason": "实际从菜单或工作台入口进入；三档标题/内容/URL对应，刷新和返回路径见记录。",
+        "evidence": [
+          "overview.json",
+          "finance-entry.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "A02",
+        "action": "阅读标题、字段、按钮、说明",
+        "expected": "使用一致业务术语；无无意义重复标题、未翻译状态码；内部ID不替代姓名/编号。确有审计用途的ID可保留并说明用途",
+        "result": "通过",
+        "reason": "实际阅读当前页面标题、字段、状态、按钮；业务选择显示名称，审计ID明确作为追溯信息保留。",
+        "evidence": [
+          "overview.json",
+          "finance-entry.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "A03",
+        "action": "区分列表统计与单条详情",
+        "expected": "统计注明范围、单位；全库数、筛选结果数、当前对象数不混用，例如有图商品件数与图片张数",
+        "result": "未测",
+        "reason": "统计范围和所有单位口径仍需逐项核对，包括零值/多币种边界。",
+        "evidence": [
+          "overview.json",
+          "finance-entry.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "A04",
+        "action": "找到页面主操作",
+        "expected": "新增/生成入口明确；筛选与主操作有合理分组；没有按钮意外落入某个字段列下方",
+        "result": "不适用",
+        "reason": "本页正文是只读文章/统计展示，没有新增或生成主操作；读取失败的重试另按A05/G类核验。",
+        "evidence": [
+          "overview.json",
+          "finance-entry.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "A05",
+        "action": "比较有数据、未建档、筛选无结果、加载失败",
+        "expected": "文案准确区分原因；分别提供创建、清空条件、重试等适当入口，不一律显示暂无数据",
+        "result": "通过",
+        "reason": "真实数据、现有空范围/无匹配与实际阻断读取后的错误/重试已区分；无业务建档入口的统计页不强行提供新建按钮。",
+        "evidence": [
+          "overview.json",
+          "finance-entry.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "A06",
+        "action": "查看已完成、已关闭、停用对象",
+        "expected": "主标题和明细标题与状态一致；仍能执行被允许的只读查看；无需绕到别的模块找结果",
+        "result": "未测",
+        "reason": "缺少全部完成/关闭/停用状态组合的现有样本。",
+        "evidence": [
+          "overview.json",
+          "finance-entry.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "B01",
+        "action": "对照同一工具栏的输入、选择、日期、按钮",
+        "expected": "同类控件高度与上下边缘一致；差异有明确设计目的；不能只检查外框而忽略内容",
+        "result": "不适用",
+        "reason": "正文没有输入/日期/选择工具栏，故不适用同排输入控件高度比较。",
+        "evidence": [
+          "overview.json",
+          "finance-entry.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "B02",
+        "action": "查看普通、聚焦、填写后的控件内容",
+        "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下",
+        "result": "通过",
+        "reason": "三档当前控件普通、焦点或填写后内容已查看，文字/图标/日期分隔没有明显垂直错位。",
+        "evidence": [
+          "overview.json",
+          "finance-entry.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "B03",
+        "action": "查看数字+单位、百分号、搜索前缀等组合控件",
+        "expected": "只有清晰完整的外框，无框套框、双重圆角或不协调的接缝；后缀不会挤压数值",
+        "result": "不适用",
+        "reason": "没有数字+单位、百分号或搜索前缀等组合输入控件。",
+        "evidence": [
+          "overview.json",
+          "finance-entry.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "B04",
+        "action": "检查字段宽度和按钮宽度",
+        "expected": "字段按内容与布局分配；按钮不被无意拉成长条，也不因等分导致文字裁切；关联字段相邻",
+        "result": "通过",
+        "reason": "三档字段和按钮宽度按当前内容分配，主要操作可达；列表局部横向滚动，不撑宽整页。",
+        "evidence": [
+          "overview.json",
+          "finance-entry.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "B05",
+        "action": "比较标题→说明→工具栏→表格间距",
+        "expected": "间距有统一层级；不出现上方大片空白、下方贴在一起的失衡布局",
+        "result": "通过",
+        "reason": "三档标题、说明、工具栏、表格/文章间距与底部区域已实际滚动查看。",
+        "evidence": [
+          "overview.json",
+          "finance-entry.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "B06",
+        "action": "查看帮助文字、placeholder、状态和禁用态",
+        "expected": "正常文字可读，禁用态单独区分。普通文字对比度以4.5:1为检查目标；记录实际颜色、背景和透明度，不凭截图猜数值",
+        "result": "通过",
+        "reason": "正文实际颜色/背景/透明度及修复后对照记录见颜色数据；正常内容不继承表格禁用灰色。",
+        "evidence": [
+          "overview.json",
+          "finance-entry.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "B07",
+        "action": "查看复选框、单选框、开关与标签",
+        "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查",
+        "result": "不适用",
+        "reason": "正文没有复选框、单选、开关或状态标签组件。",
+        "evidence": [
+          "overview.json",
+          "finance-entry.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "B08",
+        "action": "用正常长度及较长测试文字观察字段/表格",
+        "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式",
+        "result": "未测",
+        "reason": "缺更长名称/说明及异常文本的完整查看样本，当前记录正常长度不能替代。",
+        "evidence": [
+          "overview.json",
+          "finance-entry.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "C01",
+        "action": "输入已有记录关键词→查询→清空/重置",
+        "expected": "结果正确变化；清空恢复原结果；不把只填写未查询误当作查询成功",
+        "result": "不适用",
+        "reason": "本页没有关键词查询/重置控件。",
+        "evidence": [
+          "overview.json",
+          "finance-entry.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "C02",
+        "action": "查询不存在的安全关键词",
+        "expected": "明确显示没有匹配结果，提供恢复入口；统计范围表达正确",
+        "result": "不适用",
+        "reason": "本页没有筛选条件；真实无数据状态仍单列A05，不假冒筛选空态。",
+        "evidence": [
+          "overview.json",
+          "finance-entry.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "C03",
+        "action": "打开下拉、搜索选择、选中、点击外部",
+        "expected": "选项可读可选；选中值保留；关联字段正确回填；没有残留空白标签或浮层遮挡",
+        "result": "不适用",
+        "reason": "本页没有业务下拉/搜索选择器。",
+        "evidence": [
+          "overview.json",
+          "finance-entry.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "C04",
+        "action": "选择开始/结束日期→查询→重置",
+        "expected": "日期范围显示与查询一致；中文月份/星期统一；分隔符居中；重置真正清空",
+        "result": "不适用",
+        "reason": "本页没有日期范围查询控件。",
+        "evidence": [
+          "overview.json",
+          "finance-entry.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "C05",
+        "action": "打开日期、选择、通知、列设置浮层",
+        "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误",
+        "result": "不适用",
+        "reason": "本页正文没有日期/选择/列设置浮层；共享页头通知另映射到工作台。",
+        "evidence": [
+          "overview.json",
+          "finance-entry.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "C06",
+        "action": "操作分页、每页条数、排序（存在时）",
+        "expected": "页码、总数、行顺序正确；变化后不会停在没有结果的失效页；无测试数据则记未测",
+        "result": "不适用",
+        "reason": "本页正文没有可操作的分页、页容量或排序控件。",
+        "evidence": [
+          "overview.json",
+          "finance-entry.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "C07",
+        "action": "横向滚到表格最后一列，纵向滚到最后一行",
+        "expected": "末列、行操作、分页可达；区分合理的表格局部滚动与整页被撑宽",
+        "result": "通过",
+        "reason": "逐表实际横向到末列并纵向到当页末行；审计单独滚动表体到第50行，分页可见，无根节点横溢。",
+        "evidence": [
+          "overview.json",
+          "finance-entry.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "C08",
+        "action": "点击不同状态记录的编号/查看入口",
+        "expected": "进入正确对象；已完成状态也保留允许的查看入口，不只有空操作列",
+        "result": "不适用",
+        "reason": "本页没有记录级编号/详情入口；跨模块导航仍按A01/F05记录。",
+        "evidence": [
+          "overview.json",
+          "finance-entry.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "D01",
+        "action": "首次打开新增/编辑",
+        "expected": "标题与模式正确；新增从顶部开始；默认值合理；编辑加载的是当前记录",
+        "result": "不适用",
+        "reason": "本页正文只有导航、统计或查询，不提供业务资料新增/编辑/保存表单；查询筛选按C类核验。下钻目标的业务表单仍由目标页单独验收。",
+        "evidence": [
+          "overview.json",
+          "finance-entry.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "D02",
+        "action": "按业务名称或编号选择关联资料",
+        "expected": "无需用户手填内部ID；名称、规格、单位等正确带出；不能把仅显示选择器当作回填已验证",
+        "result": "不适用",
+        "reason": "本页正文只有导航、统计或查询，不提供业务资料新增/编辑/保存表单；查询筛选按C类核验。下钻目标的业务表单仍由目标页单独验收。",
+        "evidence": [
+          "overview.json",
+          "finance-entry.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "D03",
+        "action": "切换关联对象、清空选择",
+        "expected": "旧对象的派生字段随之更新或清空；不会留下上一客户/商品的资料",
+        "result": "不适用",
+        "reason": "本页正文只有导航、统计或查询，不提供业务资料新增/编辑/保存表单；查询筛选按C类核验。下钻目标的业务表单仍由目标页单独验收。",
+        "evidence": [
+          "overview.json",
+          "finance-entry.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "D04",
+        "action": "在已授权范围内留空必填后触发校验",
+        "expected": "星号明确，字段旁错误常驻，红框及aria-invalid匹配，焦点到错误字段；toast不能作为唯一反馈",
+        "result": "不适用",
+        "reason": "本页正文只有导航、统计或查询，不提供业务资料新增/编辑/保存表单；查询筛选按C类核验。下钻目标的业务表单仍由目标页单独验收。",
+        "evidence": [
+          "overview.json",
+          "finance-entry.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "D05",
+        "action": "触发错误后等待toast消失、移焦、补填",
+        "expected": "未修正的字段仍有错误；聚焦蓝框不能覆盖错误色；补填后错误正确清除",
+        "result": "不适用",
+        "reason": "本页正文只有导航、统计或查询，不提供业务资料新增/编辑/保存表单；查询筛选按C类核验。下钻目标的业务表单仍由目标页单独验收。",
+        "evidence": [
+          "overview.json",
+          "finance-entry.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "D06",
+        "action": "滚动长表单和多段操作区",
+        "expected": "所有字段、帮助文字和每段按钮可达；固定标题/底栏不遮住最终可操作内容",
+        "result": "不适用",
+        "reason": "本页正文只有导航、统计或查询，不提供业务资料新增/编辑/保存表单；查询筛选按C类核验。下钻目标的业务表单仍由目标页单独验收。",
+        "evidence": [
+          "overview.json",
+          "finance-entry.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "D07",
+        "action": "填写草稿→取消→重开；编辑→取消→新增；切换记录",
+        "expected": "滚动位置重置符合预期；不串用上一条数据；若保留草稿需有明确设计，不暗中残留",
+        "result": "不适用",
+        "reason": "本页正文只有导航、统计或查询，不提供业务资料新增/编辑/保存表单；查询筛选按C类核验。下钻目标的业务表单仍由目标页单独验收。",
+        "evidence": [
+          "overview.json",
+          "finance-entry.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "D08",
+        "action": "已授权保存→成功反馈→返回列表→刷新→打开详情",
+        "expected": "保存内容正确且持久；记录数变化合理；不能用关闭弹窗或瞬时成功提示单独证明保存成功",
+        "result": "不适用",
+        "reason": "本页正文只有导航、统计或查询，不提供业务资料新增/编辑/保存表单；查询筛选按C类核验。下钻目标的业务表单仍由目标页单独验收。",
+        "evidence": [
+          "overview.json",
+          "finance-entry.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "D09",
+        "action": "查看提交中、失败后恢复（可安全复现时）",
+        "expected": "提交中避免重复动作；失败不丢草稿、不误报成功；无法安全触发时记未测，不制造破坏性故障",
+        "result": "不适用",
+        "reason": "本页正文只有导航、统计或查询，不提供业务资料新增/编辑/保存表单；查询筛选按C类核验。下钻目标的业务表单仍由目标页单独验收。",
+        "evidence": [
+          "overview.json",
+          "finance-entry.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "D10",
+        "action": "点击取消、关闭、Escape并观察焦点",
+        "expected": "行为符合设计；退出后焦点合理返回；没有留下遮罩、锁滚动或无法操作的页面",
+        "result": "不适用",
+        "reason": "本页正文只有导航、统计或查询，不提供业务资料新增/编辑/保存表单；查询筛选按C类核验。下钻目标的业务表单仍由目标页单独验收。",
+        "evidence": [
+          "overview.json",
+          "finance-entry.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "E01",
+        "action": "用页面上传入口选择真实测试文件",
+        "expected": "实际选择文件并得到上传结果；不能填图片URL或只检查按钮存在来代替上传",
+        "result": "不适用",
+        "reason": "本页没有图片/附件上传、替换、排序或保存功能；缺少功能与缺少授权分别处理。",
+        "evidence": [
+          "overview.json",
+          "finance-entry.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "E02",
+        "action": "看预览，再保存并刷新查看",
+        "expected": "图片能加载、比例正确、文件名可读；保存后提供缩略图/查看入口，不退化为两列内部长路径",
+        "result": "不适用",
+        "reason": "本页没有图片/附件上传、替换、排序或保存功能；缺少功能与缺少授权分别处理。",
+        "evidence": [
+          "overview.json",
+          "finance-entry.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "E03",
+        "action": "点击已有缩略图替换（该产品约定如此时）",
+        "expected": "入口可发现；仅替换目标图片，其他图片不丢失；详情页点击图片用于查看，不误触编辑",
+        "result": "不适用",
+        "reason": "本页没有图片/附件上传、替换、排序或保存功能；缺少功能与缺少授权分别处理。",
+        "evidence": [
+          "overview.json",
+          "finance-entry.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "E04",
+        "action": "多选添加、删除、主图与顺序（功能存在时）",
+        "expected": "数量正确、添加入口持续可用，删除作用于目标图；主图规则明确，保存刷新后状态保留",
+        "result": "不适用",
+        "reason": "本页没有图片/附件上传、替换、排序或保存功能；缺少功能与缺少授权分别处理。",
+        "evidence": [
+          "overview.json",
+          "finance-entry.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "E05",
+        "action": "选择超限/不支持的无害测试文件",
+        "expected": "明确拒绝并就地提示；原图保留，表单数据不丢失。不得上传恶意文件或真实敏感资料",
+        "result": "不适用",
+        "reason": "本页没有图片/附件上传、替换、排序或保存功能；缺少功能与缺少授权分别处理。",
+        "evidence": [
+          "overview.json",
+          "finance-entry.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "E06",
+        "action": "点击缩略图、“查看原图”或附件下载",
+        "expected": "实际打开/下载的是预期文件；没有404、空白页或只打开登录页；只读文件打开与上传权限分开",
+        "result": "不适用",
+        "reason": "本页没有图片/附件查看或下载入口；财务摘要的报表入口属于导航，实际CSV在报表页单独核验。",
+        "evidence": [
+          "overview.json",
+          "finance-entry.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "F01",
+        "action": "对照同一记录的首页、列表、详情、提醒",
+        "expected": "状态、负责人、截止时间和逾期标签一致；时区与自然日含义明确",
+        "result": "未测",
+        "reason": "尚未把所有字段与上游/列表/详情/提醒逐项对照。",
+        "evidence": [
+          "overview.json",
+          "finance-entry.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "F02",
+        "action": "对照汇总与明细",
+        "expected": "件数、剩余数量、余额、图片数口径一致；已完成任务不误计为待处理，筛选范围明确",
+        "result": "通过",
+        "reason": "出货1与USD行1对应；发票草稿2+已收票1=3，伙伴总4/启用3区分。",
+        "evidence": [
+          "overview.json",
+          "finance-entry.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "F03",
+        "action": "用页面现有金额核算比例、单位和舍入",
+        "expected": "比例只转换一次；百分号、币种和小数位正确；不同币种不无说明相加",
+        "result": "通过",
+        "reason": "现有币种/小数/比例核算：USD205应收、利润210、102.4%；混合币种汇总明确未折算，按下方币种核对。",
+        "evidence": [
+          "overview.json",
+          "finance-entry.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "F04",
+        "action": "查看异常数据展示",
+        "expected": "超额/负值等异常得到一致解释；不在一处显示负数、另一处截成0。不得为了测试再次制造异常账务",
+        "result": "未测",
+        "reason": "本页其余超额/负值异常缺现有样本，未主动制造异常。",
+        "evidence": [
+          "overview.json",
+          "finance-entry.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "F05",
+        "action": "从业务起点走到目标结果（仅授权动作）",
+        "expected": "路径有下一步，缺少基础资料时有合理入口；中途取消不会丢失不该丢的内容",
+        "result": "通过",
+        "reason": "完成当前只读任务：入口导航/读取汇总/公告返回/审计筛选导出；没有提交业务写入。",
+        "evidence": [
+          "overview.json",
+          "finance-entry.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "G01",
+        "action": "三档视口分别打开并操作同一目标区域",
+        "expected": "无整页无意横向溢出；换行有规则；手机单列/多列选择合理，不能只把桌面整体缩小",
+        "result": "通过",
+        "reason": "三档分别操作和滚动，当前布局没有整页横向溢出，表格有独立横向滚动。",
+        "evidence": [
+          "overview.json",
+          "finance-entry.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "G02",
+        "action": "手机下测主要按钮、图标按钮和删除/关闭入口",
+        "expected": "按项目规范检查实际点击区域至少44×44px；不把图标尺寸当作点击区域；检查中心命中和遮挡",
+        "result": "通过",
+        "reason": "财务入口卡片及公告/经营总览的重试按钮在手机达到44px规格，目标区域可达；只涵盖本页实际主要控件。",
+        "evidence": [
+          "overview.json",
+          "finance-entry.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "G03",
+        "action": "用Tab、Shift+Tab、Enter、Escape操作代表性控件",
+        "expected": "焦点可见、顺序合理；弹窗焦点受控；关闭后可恢复操作；工具链疑点另记待复核",
+        "result": "未测",
+        "reason": "部分键盘路径已操作；全部代表控件的Tab/Shift+Tab/Enter/Escape组合未齐。",
+        "evidence": [
+          "overview.json",
+          "finance-entry.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "G04",
+        "action": "共享CSS/组件修复后检查使用页面",
+        "expected": "先列出已知使用页；每个受影响布局至少验证一次，覆盖列表、详情、弹窗和移动端，不从单页通过推断全站",
+        "result": "未测",
+        "reason": "已验证本轮列出的父布局；共享组件其他父布局和状态不能从本页外推。",
+        "evidence": [
+          "overview.json",
+          "finance-entry.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "G05",
+        "action": "加载完成、动画结束后再次观察可疑尺寸",
+        "expected": "确认缺陷在稳定状态仍存在；不得把骨架屏、动画缩放或插件遮罩当成最终布局",
+        "result": "通过",
+        "reason": "所有证据等待网络及有限动画稳定，再截图与测量；测试脚本失败/部署切换帧不作通过证据。",
+        "evidence": [
+          "overview.json",
+          "finance-entry.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      }
+    ],
+    "page_result": "未完成整页验收",
+    "shared_regions": "共享页头/通知/账号设置按工作台矩阵追踪，未全部签收。",
+    "results": {
+      "通过": 14,
+      "未测": 7,
+      "不适用": 27
+    }
+  },
+  {
+    "page": "财务报表",
+    "route": "/finance/reports",
+    "scope": "页面正文与实际可达下钻；共享页头控件另映射，未授权业务写操作保留未测",
+    "viewports": [
+      [
+        1440,
+        900
+      ],
+      [
+        1280,
+        720
+      ],
+      [
+        390,
+        844
+      ]
+    ],
+    "checks": [
+      {
+        "id": "A01",
+        "action": "从菜单进入页面、返回列表、刷新详情",
+        "expected": "标题、选中菜单、URL、内容对应；没有跳错页、空白页或无故丢失当前对象",
+        "result": "通过",
+        "reason": "实际从菜单或工作台入口进入；三档标题/内容/URL对应，刷新和返回路径见记录。",
+        "evidence": [
+          "reports.json",
+          "final-shared.json",
+          "final-colors.json",
+          "csv-verification.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "A02",
+        "action": "阅读标题、字段、按钮、说明",
+        "expected": "使用一致业务术语；无无意义重复标题、未翻译状态码；内部ID不替代姓名/编号。确有审计用途的ID可保留并说明用途",
+        "result": "通过",
+        "reason": "实际阅读当前页面标题、字段、状态、按钮；业务选择显示名称，审计ID明确作为追溯信息保留。",
+        "evidence": [
+          "reports.json",
+          "final-shared.json",
+          "final-colors.json",
+          "csv-verification.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "A03",
+        "action": "区分列表统计与单条详情",
+        "expected": "统计注明范围、单位；全库数、筛选结果数、当前对象数不混用，例如有图商品件数与图片张数",
+        "result": "未测",
+        "reason": "统计范围和所有单位口径仍需逐项核对，包括零值/多币种边界。",
+        "evidence": [
+          "reports.json",
+          "final-shared.json",
+          "final-colors.json",
+          "csv-verification.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "A04",
+        "action": "找到页面主操作",
+        "expected": "新增/生成入口明确；筛选与主操作有合理分组；没有按钮意外落入某个字段列下方",
+        "result": "通过",
+        "reason": "三档主操作/查询/重置或导航入口分组明确，实际使用后返回，未发生字段下错位。",
+        "evidence": [
+          "reports.json",
+          "final-shared.json",
+          "final-colors.json",
+          "csv-verification.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "A05",
+        "action": "比较有数据、未建档、筛选无结果、加载失败",
+        "expected": "文案准确区分原因；分别提供创建、清空条件、重试等适当入口，不一律显示暂无数据",
+        "result": "通过",
+        "reason": "真实数据、现有空范围/无匹配与实际阻断读取后的错误/重试已区分；无业务建档入口的统计页不强行提供新建按钮。",
+        "evidence": [
+          "reports.json",
+          "final-shared.json",
+          "final-colors.json",
+          "csv-verification.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "A06",
+        "action": "查看已完成、已关闭、停用对象",
+        "expected": "主标题和明细标题与状态一致；仍能执行被允许的只读查看；无需绕到别的模块找结果",
+        "result": "未测",
+        "reason": "缺少全部完成/关闭/停用状态组合的现有样本。",
+        "evidence": [
+          "reports.json",
+          "final-shared.json",
+          "final-colors.json",
+          "csv-verification.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "B01",
+        "action": "对照同一工具栏的输入、选择、日期、按钮",
+        "expected": "同类控件高度与上下边缘一致；差异有明确设计目的；不能只检查外框而忽略内容",
+        "result": "通过",
+        "reason": "三档默认、查询后与选中状态的工具栏外框已逐图核对；有序换行，没有错误挤占字段列。",
+        "evidence": [
+          "reports.json",
+          "final-shared.json",
+          "final-colors.json",
+          "csv-verification.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "B02",
+        "action": "查看普通、聚焦、填写后的控件内容",
+        "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下",
+        "result": "通过",
+        "reason": "三档当前控件普通、焦点或填写后内容已查看，文字/图标/日期分隔没有明显垂直错位。",
+        "evidence": [
+          "reports.json",
+          "final-shared.json",
+          "final-colors.json",
+          "csv-verification.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "B03",
+        "action": "查看数字+单位、百分号、搜索前缀等组合控件",
+        "expected": "只有清晰完整的外框，无框套框、双重圆角或不协调的接缝；后缀不会挤压数值",
+        "result": "不适用",
+        "reason": "没有数字+单位、百分号或搜索前缀等组合输入控件。",
+        "evidence": [
+          "reports.json",
+          "final-shared.json",
+          "final-colors.json",
+          "csv-verification.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "B04",
+        "action": "检查字段宽度和按钮宽度",
+        "expected": "字段按内容与布局分配；按钮不被无意拉成长条，也不因等分导致文字裁切；关联字段相邻",
+        "result": "通过",
+        "reason": "三档字段和按钮宽度按当前内容分配，主要操作可达；列表局部横向滚动，不撑宽整页。",
+        "evidence": [
+          "reports.json",
+          "final-shared.json",
+          "final-colors.json",
+          "csv-verification.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "B05",
+        "action": "比较标题→说明→工具栏→表格间距",
+        "expected": "间距有统一层级；不出现上方大片空白、下方贴在一起的失衡布局",
+        "result": "通过",
+        "reason": "三档标题、说明、工具栏、表格/文章间距与底部区域已实际滚动查看。",
+        "evidence": [
+          "reports.json",
+          "final-shared.json",
+          "final-colors.json",
+          "csv-verification.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "B06",
+        "action": "查看帮助文字、placeholder、状态和禁用态",
+        "expected": "正常文字可读，禁用态单独区分。普通文字对比度以4.5:1为检查目标；记录实际颜色、背景和透明度，不凭截图猜数值",
+        "result": "未测",
+        "reason": "未覆盖全部placeholder、禁用和加载状态的颜色/背景/透明度测量；已修复的颜色点单独通过。",
+        "evidence": [
+          "reports.json",
+          "final-shared.json",
+          "final-colors.json",
+          "csv-verification.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "B07",
+        "action": "查看复选框、单选框、开关与标签",
+        "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查",
+        "result": "通过",
+        "reason": "当前复选框/状态标签的实际图形与文本布局已核对；报表复选框选中1条、取消/清空后恢复默认范围。",
+        "evidence": [
+          "reports.json",
+          "final-shared.json",
+          "final-colors.json",
+          "csv-verification.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "B08",
+        "action": "用正常长度及较长测试文字观察字段/表格",
+        "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式",
+        "result": "未测",
+        "reason": "缺更长名称/说明及异常文本的完整查看样本，当前记录正常长度不能替代。",
+        "evidence": [
+          "reports.json",
+          "final-shared.json",
+          "final-colors.json",
+          "csv-verification.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "C01",
+        "action": "输入已有记录关键词→查询→清空/重置",
+        "expected": "结果正确变化；清空恢复原结果；不把只填写未查询误当作查询成功",
+        "result": "通过",
+        "reason": "实际执行当前可用查询、命中/变化、清空或重置并重新查询；结果随已应用条件恢复。",
+        "evidence": [
+          "reports.json",
+          "final-shared.json",
+          "final-colors.json",
+          "csv-verification.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "C02",
+        "action": "查询不存在的安全关键词",
+        "expected": "明确显示没有匹配结果，提供恢复入口；统计范围表达正确",
+        "result": "通过",
+        "reason": "实际无匹配条件出现明确文案及清空恢复；无匹配不再混称未建档。",
+        "evidence": [
+          "reports.json",
+          "final-shared.json",
+          "final-colors.json",
+          "csv-verification.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "C03",
+        "action": "打开下拉、搜索选择、选中、点击外部",
+        "expected": "选项可读可选；选中值保留；关联字段正确回填；没有残留空白标签或浮层遮挡",
+        "result": "未测",
+        "reason": "尚未遍历全部选择器的无匹配、读取失败、选中、清空与键盘状态。",
+        "evidence": [
+          "reports.json",
+          "final-shared.json",
+          "final-colors.json",
+          "csv-verification.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "C04",
+        "action": "选择开始/结束日期→查询→重置",
+        "expected": "日期范围显示与查询一致；中文月份/星期统一；分隔符居中；重置真正清空",
+        "result": "通过",
+        "reason": "三档真实操作日期控件并查询；日期为2026-11-12范围，审计还检查范围回显/刷新和重置清空。",
+        "evidence": [
+          "reports.json",
+          "final-shared.json",
+          "final-colors.json",
+          "csv-verification.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "C05",
+        "action": "打开日期、选择、通知、列设置浮层",
+        "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误",
+        "result": "未测",
+        "reason": "原生日期弹层/其他浮层及跨月末端选项尚未全部覆盖。",
+        "evidence": [
+          "reports.json",
+          "final-shared.json",
+          "final-colors.json",
+          "csv-verification.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "C06",
+        "action": "操作分页、每页条数、排序（存在时）",
+        "expected": "页码、总数、行顺序正确；变化后不会停在没有结果的失效页；无测试数据则记未测",
+        "result": "不适用",
+        "reason": "本页正文没有可操作的分页、页容量或排序控件。",
+        "evidence": [
+          "reports.json",
+          "final-shared.json",
+          "final-colors.json",
+          "csv-verification.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "C07",
+        "action": "横向滚到表格最后一列，纵向滚到最后一行",
+        "expected": "末列、行操作、分页可达；区分合理的表格局部滚动与整页被撑宽",
+        "result": "通过",
+        "reason": "逐表实际横向到末列并纵向到当页末行；审计单独滚动表体到第50行，分页可见，无根节点横溢。",
+        "evidence": [
+          "reports.json",
+          "final-shared.json",
+          "final-colors.json",
+          "csv-verification.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "C08",
+        "action": "点击不同状态记录的编号/查看入口",
+        "expected": "进入正确对象；已完成状态也保留允许的查看入口，不只有空操作列",
+        "result": "未测",
+        "reason": "已审批出口/采购详情及客户下钻已操作；草稿、待审批等其他状态未齐，业务员/月度下钻尚未接入，不按通过处理。",
+        "evidence": [
+          "reports.json",
+          "final-shared.json",
+          "final-colors.json",
+          "csv-verification.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "D01",
+        "action": "首次打开新增/编辑",
+        "expected": "标题与模式正确；新增从顶部开始；默认值合理；编辑加载的是当前记录",
+        "result": "不适用",
+        "reason": "本页正文只有导航、统计或查询，不提供业务资料新增/编辑/保存表单；查询筛选按C类核验。下钻目标的业务表单仍由目标页单独验收。",
+        "evidence": [
+          "reports.json",
+          "final-shared.json",
+          "final-colors.json",
+          "csv-verification.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "D02",
+        "action": "按业务名称或编号选择关联资料",
+        "expected": "无需用户手填内部ID；名称、规格、单位等正确带出；不能把仅显示选择器当作回填已验证",
+        "result": "不适用",
+        "reason": "本页正文只有导航、统计或查询，不提供业务资料新增/编辑/保存表单；查询筛选按C类核验。下钻目标的业务表单仍由目标页单独验收。",
+        "evidence": [
+          "reports.json",
+          "final-shared.json",
+          "final-colors.json",
+          "csv-verification.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "D03",
+        "action": "切换关联对象、清空选择",
+        "expected": "旧对象的派生字段随之更新或清空；不会留下上一客户/商品的资料",
+        "result": "不适用",
+        "reason": "本页正文只有导航、统计或查询，不提供业务资料新增/编辑/保存表单；查询筛选按C类核验。下钻目标的业务表单仍由目标页单独验收。",
+        "evidence": [
+          "reports.json",
+          "final-shared.json",
+          "final-colors.json",
+          "csv-verification.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "D04",
+        "action": "在已授权范围内留空必填后触发校验",
+        "expected": "星号明确，字段旁错误常驻，红框及aria-invalid匹配，焦点到错误字段；toast不能作为唯一反馈",
+        "result": "不适用",
+        "reason": "本页正文只有导航、统计或查询，不提供业务资料新增/编辑/保存表单；查询筛选按C类核验。下钻目标的业务表单仍由目标页单独验收。",
+        "evidence": [
+          "reports.json",
+          "final-shared.json",
+          "final-colors.json",
+          "csv-verification.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "D05",
+        "action": "触发错误后等待toast消失、移焦、补填",
+        "expected": "未修正的字段仍有错误；聚焦蓝框不能覆盖错误色；补填后错误正确清除",
+        "result": "不适用",
+        "reason": "本页正文只有导航、统计或查询，不提供业务资料新增/编辑/保存表单；查询筛选按C类核验。下钻目标的业务表单仍由目标页单独验收。",
+        "evidence": [
+          "reports.json",
+          "final-shared.json",
+          "final-colors.json",
+          "csv-verification.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "D06",
+        "action": "滚动长表单和多段操作区",
+        "expected": "所有字段、帮助文字和每段按钮可达；固定标题/底栏不遮住最终可操作内容",
+        "result": "不适用",
+        "reason": "本页正文只有导航、统计或查询，不提供业务资料新增/编辑/保存表单；查询筛选按C类核验。下钻目标的业务表单仍由目标页单独验收。",
+        "evidence": [
+          "reports.json",
+          "final-shared.json",
+          "final-colors.json",
+          "csv-verification.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "D07",
+        "action": "填写草稿→取消→重开；编辑→取消→新增；切换记录",
+        "expected": "滚动位置重置符合预期；不串用上一条数据；若保留草稿需有明确设计，不暗中残留",
+        "result": "不适用",
+        "reason": "本页正文只有导航、统计或查询，不提供业务资料新增/编辑/保存表单；查询筛选按C类核验。下钻目标的业务表单仍由目标页单独验收。",
+        "evidence": [
+          "reports.json",
+          "final-shared.json",
+          "final-colors.json",
+          "csv-verification.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "D08",
+        "action": "已授权保存→成功反馈→返回列表→刷新→打开详情",
+        "expected": "保存内容正确且持久；记录数变化合理；不能用关闭弹窗或瞬时成功提示单独证明保存成功",
+        "result": "不适用",
+        "reason": "本页正文只有导航、统计或查询，不提供业务资料新增/编辑/保存表单；查询筛选按C类核验。下钻目标的业务表单仍由目标页单独验收。",
+        "evidence": [
+          "reports.json",
+          "final-shared.json",
+          "final-colors.json",
+          "csv-verification.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "D09",
+        "action": "查看提交中、失败后恢复（可安全复现时）",
+        "expected": "提交中避免重复动作；失败不丢草稿、不误报成功；无法安全触发时记未测，不制造破坏性故障",
+        "result": "不适用",
+        "reason": "本页正文只有导航、统计或查询，不提供业务资料新增/编辑/保存表单；查询筛选按C类核验。下钻目标的业务表单仍由目标页单独验收。",
+        "evidence": [
+          "reports.json",
+          "final-shared.json",
+          "final-colors.json",
+          "csv-verification.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "D10",
+        "action": "点击取消、关闭、Escape并观察焦点",
+        "expected": "行为符合设计；退出后焦点合理返回；没有留下遮罩、锁滚动或无法操作的页面",
+        "result": "不适用",
+        "reason": "本页正文只有导航、统计或查询，不提供业务资料新增/编辑/保存表单；查询筛选按C类核验。下钻目标的业务表单仍由目标页单独验收。",
+        "evidence": [
+          "reports.json",
+          "final-shared.json",
+          "final-colors.json",
+          "csv-verification.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "E01",
+        "action": "用页面上传入口选择真实测试文件",
+        "expected": "实际选择文件并得到上传结果；不能填图片URL或只检查按钮存在来代替上传",
+        "result": "不适用",
+        "reason": "本页没有图片/附件上传、替换、排序或保存功能；缺少功能与缺少授权分别处理。",
+        "evidence": [
+          "reports.json",
+          "final-shared.json",
+          "final-colors.json",
+          "csv-verification.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "E02",
+        "action": "看预览，再保存并刷新查看",
+        "expected": "图片能加载、比例正确、文件名可读；保存后提供缩略图/查看入口，不退化为两列内部长路径",
+        "result": "不适用",
+        "reason": "本页没有图片/附件上传、替换、排序或保存功能；缺少功能与缺少授权分别处理。",
+        "evidence": [
+          "reports.json",
+          "final-shared.json",
+          "final-colors.json",
+          "csv-verification.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "E03",
+        "action": "点击已有缩略图替换（该产品约定如此时）",
+        "expected": "入口可发现；仅替换目标图片，其他图片不丢失；详情页点击图片用于查看，不误触编辑",
+        "result": "不适用",
+        "reason": "本页没有图片/附件上传、替换、排序或保存功能；缺少功能与缺少授权分别处理。",
+        "evidence": [
+          "reports.json",
+          "final-shared.json",
+          "final-colors.json",
+          "csv-verification.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "E04",
+        "action": "多选添加、删除、主图与顺序（功能存在时）",
+        "expected": "数量正确、添加入口持续可用，删除作用于目标图；主图规则明确，保存刷新后状态保留",
+        "result": "不适用",
+        "reason": "本页没有图片/附件上传、替换、排序或保存功能；缺少功能与缺少授权分别处理。",
+        "evidence": [
+          "reports.json",
+          "final-shared.json",
+          "final-colors.json",
+          "csv-verification.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "E05",
+        "action": "选择超限/不支持的无害测试文件",
+        "expected": "明确拒绝并就地提示；原图保留，表单数据不丢失。不得上传恶意文件或真实敏感资料",
+        "result": "不适用",
+        "reason": "本页没有图片/附件上传、替换、排序或保存功能；缺少功能与缺少授权分别处理。",
+        "evidence": [
+          "reports.json",
+          "final-shared.json",
+          "final-colors.json",
+          "csv-verification.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "E06",
+        "action": "点击缩略图、“查看原图”或附件下载",
+        "expected": "实际打开/下载的是预期文件；没有404、空白页或只打开登录页；只读文件打开与上传权限分开",
+        "result": "通过",
+        "reason": "六报表三档实际下载18份日期限定CSV，逐单元格核对三档内容一致，负值安全前缀保留。",
+        "evidence": [
+          "reports.json",
+          "final-shared.json",
+          "final-colors.json",
+          "csv-verification.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "F01",
+        "action": "对照同一记录的首页、列表、详情、提醒",
+        "expected": "状态、负责人、截止时间和逾期标签一致；时区与自然日含义明确",
+        "result": "未测",
+        "reason": "尚未把所有字段与上游/列表/详情/提醒逐项对照。",
+        "evidence": [
+          "reports.json",
+          "final-shared.json",
+          "final-colors.json",
+          "csv-verification.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "F02",
+        "action": "对照汇总与明细",
+        "expected": "件数、剩余数量、余额、图片数口径一致；已完成任务不误计为待处理，筛选范围明确",
+        "result": "通过",
+        "reason": "当前样本分组计数/金额与导出核对；USD水单100、已分摊120、未分摊-20一致，未截成0。",
+        "evidence": [
+          "reports.json",
+          "final-shared.json",
+          "final-colors.json",
+          "csv-verification.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "F03",
+        "action": "用页面现有金额核算比例、单位和舍入",
+        "expected": "比例只转换一次；百分号、币种和小数位正确；不同币种不无说明相加",
+        "result": "通过",
+        "reason": "现有币种/小数/比例核算：USD205应收、利润210、102.4%；混合币种汇总明确未折算，按下方币种核对。",
+        "evidence": [
+          "reports.json",
+          "final-shared.json",
+          "final-colors.json",
+          "csv-verification.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "F04",
+        "action": "查看异常数据展示",
+        "expected": "超额/负值等异常得到一致解释；不在一处显示负数、另一处截成0。不得为了测试再次制造异常账务",
+        "result": "通过",
+        "reason": "银行水单汇总保持USD-20并增加超额分摊，与水单列表一致；未截成0，CSV安全前缀与原金额保留。",
+        "evidence": [
+          "reports.json",
+          "final-shared.json",
+          "final-colors.json",
+          "csv-verification.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "F05",
+        "action": "从业务起点走到目标结果（仅授权动作）",
+        "expected": "路径有下一步，缺少基础资料时有合理入口；中途取消不会丢失不该丢的内容",
+        "result": "未测",
+        "reason": "其余业务链或下钻路径尚未完整；未授权业务写入不执行。",
+        "evidence": [
+          "reports.json",
+          "final-shared.json",
+          "final-colors.json",
+          "csv-verification.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "G01",
+        "action": "三档视口分别打开并操作同一目标区域",
+        "expected": "无整页无意横向溢出；换行有规则；手机单列/多列选择合理，不能只把桌面整体缩小",
+        "result": "通过",
+        "reason": "三档分别操作和滚动，当前布局没有整页横向溢出，表格有独立横向滚动。",
+        "evidence": [
+          "reports.json",
+          "final-shared.json",
+          "final-colors.json",
+          "csv-verification.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "G02",
+        "action": "手机下测主要按钮、图标按钮和删除/关闭入口",
+        "expected": "按项目规范检查实际点击区域至少44×44px；不把图标尺寸当作点击区域；检查中心命中和遮挡",
+        "result": "未测",
+        "reason": "主要操作已测，剩余图标/清除/日期箭头等全部命中区域尚未逐一完成。",
+        "evidence": [
+          "reports.json",
+          "final-shared.json",
+          "final-colors.json",
+          "csv-verification.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "G03",
+        "action": "用Tab、Shift+Tab、Enter、Escape操作代表性控件",
+        "expected": "焦点可见、顺序合理；弹窗焦点受控；关闭后可恢复操作；工具链疑点另记待复核",
+        "result": "未测",
+        "reason": "部分键盘路径已操作；全部代表控件的Tab/Shift+Tab/Enter/Escape组合未齐。",
+        "evidence": [
+          "reports.json",
+          "final-shared.json",
+          "final-colors.json",
+          "csv-verification.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "G04",
+        "action": "共享CSS/组件修复后检查使用页面",
+        "expected": "先列出已知使用页；每个受影响布局至少验证一次，覆盖列表、详情、弹窗和移动端，不从单页通过推断全站",
+        "result": "未测",
+        "reason": "已验证本轮列出的父布局；共享组件其他父布局和状态不能从本页外推。",
+        "evidence": [
+          "reports.json",
+          "final-shared.json",
+          "final-colors.json",
+          "csv-verification.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "G05",
+        "action": "加载完成、动画结束后再次观察可疑尺寸",
+        "expected": "确认缺陷在稳定状态仍存在；不得把骨架屏、动画缩放或插件遮罩当成最终布局",
+        "result": "通过",
+        "reason": "所有证据等待网络及有限动画稳定，再截图与测量；测试脚本失败/部署切换帧不作通过证据。",
+        "evidence": [
+          "reports.json",
+          "final-shared.json",
+          "final-colors.json",
+          "csv-verification.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      }
+    ],
+    "page_result": "未完成整页验收",
+    "shared_regions": "共享页头/通知/账号设置按工作台矩阵追踪，未全部签收。",
+    "results": {
+      "通过": 19,
+      "未测": 12,
+      "不适用": 17
+    }
+  },
+  {
+    "page": "老板看板",
+    "route": "/reporting",
+    "scope": "页面正文与实际可达下钻；共享页头控件另映射，未授权业务写操作保留未测",
+    "viewports": [
+      [
+        1440,
+        900
+      ],
+      [
+        1280,
+        720
+      ],
+      [
+        390,
+        844
+      ]
+    ],
+    "checks": [
+      {
+        "id": "A01",
+        "action": "从菜单进入页面、返回列表、刷新详情",
+        "expected": "标题、选中菜单、URL、内容对应；没有跳错页、空白页或无故丢失当前对象",
+        "result": "通过",
+        "reason": "实际从菜单或工作台入口进入；三档标题/内容/URL对应，刷新和返回路径见记录。",
+        "evidence": [
+          "reporting.json",
+          "reporting-initial-empty.json",
+          "final-colors.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "A02",
+        "action": "阅读标题、字段、按钮、说明",
+        "expected": "使用一致业务术语；无无意义重复标题、未翻译状态码；内部ID不替代姓名/编号。确有审计用途的ID可保留并说明用途",
+        "result": "通过",
+        "reason": "实际阅读当前页面标题、字段、状态、按钮；业务选择显示名称，审计ID明确作为追溯信息保留。",
+        "evidence": [
+          "reporting.json",
+          "reporting-initial-empty.json",
+          "final-colors.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "A03",
+        "action": "区分列表统计与单条详情",
+        "expected": "统计注明范围、单位；全库数、筛选结果数、当前对象数不混用，例如有图商品件数与图片张数",
+        "result": "通过",
+        "reason": "当前查询计数与可见条目/分组核对；币种、金额与数量分开，混合币种说明已核对。",
+        "evidence": [
+          "reporting.json",
+          "reporting-initial-empty.json",
+          "final-colors.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "A04",
+        "action": "找到页面主操作",
+        "expected": "新增/生成入口明确；筛选与主操作有合理分组；没有按钮意外落入某个字段列下方",
+        "result": "通过",
+        "reason": "三档主操作/查询/重置或导航入口分组明确，实际使用后返回，未发生字段下错位。",
+        "evidence": [
+          "reporting.json",
+          "reporting-initial-empty.json",
+          "final-colors.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "A05",
+        "action": "比较有数据、未建档、筛选无结果、加载失败",
+        "expected": "文案准确区分原因；分别提供创建、清空条件、重试等适当入口，不一律显示暂无数据",
+        "result": "通过",
+        "reason": "真实数据、现有空范围/无匹配与实际阻断读取后的错误/重试已区分；无业务建档入口的统计页不强行提供新建按钮。",
+        "evidence": [
+          "reporting.json",
+          "reporting-initial-empty.json",
+          "final-colors.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "A06",
+        "action": "查看已完成、已关闭、停用对象",
+        "expected": "主标题和明细标题与状态一致；仍能执行被允许的只读查看；无需绕到别的模块找结果",
+        "result": "未测",
+        "reason": "缺少全部完成/关闭/停用状态组合的现有样本。",
+        "evidence": [
+          "reporting.json",
+          "reporting-initial-empty.json",
+          "final-colors.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "B01",
+        "action": "对照同一工具栏的输入、选择、日期、按钮",
+        "expected": "同类控件高度与上下边缘一致；差异有明确设计目的；不能只检查外框而忽略内容",
+        "result": "通过",
+        "reason": "三档默认、查询后与选中状态的工具栏外框已逐图核对；有序换行，没有错误挤占字段列。",
+        "evidence": [
+          "reporting.json",
+          "reporting-initial-empty.json",
+          "final-colors.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "B02",
+        "action": "查看普通、聚焦、填写后的控件内容",
+        "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下",
+        "result": "通过",
+        "reason": "三档当前控件普通、焦点或填写后内容已查看，文字/图标/日期分隔没有明显垂直错位。",
+        "evidence": [
+          "reporting.json",
+          "reporting-initial-empty.json",
+          "final-colors.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "B03",
+        "action": "查看数字+单位、百分号、搜索前缀等组合控件",
+        "expected": "只有清晰完整的外框，无框套框、双重圆角或不协调的接缝；后缀不会挤压数值",
+        "result": "不适用",
+        "reason": "没有数字+单位、百分号或搜索前缀等组合输入控件。",
+        "evidence": [
+          "reporting.json",
+          "reporting-initial-empty.json",
+          "final-colors.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "B04",
+        "action": "检查字段宽度和按钮宽度",
+        "expected": "字段按内容与布局分配；按钮不被无意拉成长条，也不因等分导致文字裁切；关联字段相邻",
+        "result": "通过",
+        "reason": "三档字段和按钮宽度按当前内容分配，主要操作可达；列表局部横向滚动，不撑宽整页。",
+        "evidence": [
+          "reporting.json",
+          "reporting-initial-empty.json",
+          "final-colors.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "B05",
+        "action": "比较标题→说明→工具栏→表格间距",
+        "expected": "间距有统一层级；不出现上方大片空白、下方贴在一起的失衡布局",
+        "result": "通过",
+        "reason": "三档标题、说明、工具栏、表格/文章间距与底部区域已实际滚动查看。",
+        "evidence": [
+          "reporting.json",
+          "reporting-initial-empty.json",
+          "final-colors.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "B06",
+        "action": "查看帮助文字、placeholder、状态和禁用态",
+        "expected": "正常文字可读，禁用态单独区分。普通文字对比度以4.5:1为检查目标；记录实际颜色、背景和透明度，不凭截图猜数值",
+        "result": "通过",
+        "reason": "正文实际颜色/背景/透明度及修复后对照记录见颜色数据；正常内容不继承表格禁用灰色。",
+        "evidence": [
+          "reporting.json",
+          "reporting-initial-empty.json",
+          "final-colors.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "B07",
+        "action": "查看复选框、单选框、开关与标签",
+        "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查",
+        "result": "通过",
+        "reason": "当前复选框/状态标签的实际图形与文本布局已核对；报表复选框选中1条、取消/清空后恢复默认范围。",
+        "evidence": [
+          "reporting.json",
+          "reporting-initial-empty.json",
+          "final-colors.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "B08",
+        "action": "用正常长度及较长测试文字观察字段/表格",
+        "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式",
+        "result": "未测",
+        "reason": "缺更长名称/说明及异常文本的完整查看样本，当前记录正常长度不能替代。",
+        "evidence": [
+          "reporting.json",
+          "reporting-initial-empty.json",
+          "final-colors.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "C01",
+        "action": "输入已有记录关键词→查询→清空/重置",
+        "expected": "结果正确变化；清空恢复原结果；不把只填写未查询误当作查询成功",
+        "result": "通过",
+        "reason": "实际执行当前可用查询、命中/变化、清空或重置并重新查询；结果随已应用条件恢复。",
+        "evidence": [
+          "reporting.json",
+          "reporting-initial-empty.json",
+          "final-colors.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "C02",
+        "action": "查询不存在的安全关键词",
+        "expected": "明确显示没有匹配结果，提供恢复入口；统计范围表达正确",
+        "result": "通过",
+        "reason": "实际无匹配条件出现明确文案及清空恢复；无匹配不再混称未建档。",
+        "evidence": [
+          "reporting.json",
+          "reporting-initial-empty.json",
+          "final-colors.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "C03",
+        "action": "打开下拉、搜索选择、选中、点击外部",
+        "expected": "选项可读可选；选中值保留；关联字段正确回填；没有残留空白标签或浮层遮挡",
+        "result": "未测",
+        "reason": "尚未遍历全部选择器的无匹配、读取失败、选中、清空与键盘状态。",
+        "evidence": [
+          "reporting.json",
+          "reporting-initial-empty.json",
+          "final-colors.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "C04",
+        "action": "选择开始/结束日期→查询→重置",
+        "expected": "日期范围显示与查询一致；中文月份/星期统一；分隔符居中；重置真正清空",
+        "result": "通过",
+        "reason": "三档真实操作日期控件并查询；日期为2026-11-12范围，审计还检查范围回显/刷新和重置清空。",
+        "evidence": [
+          "reporting.json",
+          "reporting-initial-empty.json",
+          "final-colors.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "C05",
+        "action": "打开日期、选择、通知、列设置浮层",
+        "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误",
+        "result": "未测",
+        "reason": "原生日期弹层/其他浮层及跨月末端选项尚未全部覆盖。",
+        "evidence": [
+          "reporting.json",
+          "reporting-initial-empty.json",
+          "final-colors.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "C06",
+        "action": "操作分页、每页条数、排序（存在时）",
+        "expected": "页码、总数、行顺序正确；变化后不会停在没有结果的失效页；无测试数据则记未测",
+        "result": "不适用",
+        "reason": "本页正文没有可操作的分页、页容量或排序控件。",
+        "evidence": [
+          "reporting.json",
+          "reporting-initial-empty.json",
+          "final-colors.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "C07",
+        "action": "横向滚到表格最后一列，纵向滚到最后一行",
+        "expected": "末列、行操作、分页可达；区分合理的表格局部滚动与整页被撑宽",
+        "result": "通过",
+        "reason": "逐表实际横向到末列并纵向到当页末行；审计单独滚动表体到第50行，分页可见，无根节点横溢。",
+        "evidence": [
+          "reporting.json",
+          "reporting-initial-empty.json",
+          "final-colors.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "C08",
+        "action": "点击不同状态记录的编号/查看入口",
+        "expected": "进入正确对象；已完成状态也保留允许的查看入口，不只有空操作列",
+        "result": "未测",
+        "reason": "已审批出口/采购详情及客户下钻已操作；草稿、待审批等其他状态未齐，业务员/月度下钻尚未接入，不按通过处理。",
+        "evidence": [
+          "reporting.json",
+          "reporting-initial-empty.json",
+          "final-colors.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "D01",
+        "action": "首次打开新增/编辑",
+        "expected": "标题与模式正确；新增从顶部开始；默认值合理；编辑加载的是当前记录",
+        "result": "不适用",
+        "reason": "本页正文只有导航、统计或查询，不提供业务资料新增/编辑/保存表单；查询筛选按C类核验。下钻目标的业务表单仍由目标页单独验收。",
+        "evidence": [
+          "reporting.json",
+          "reporting-initial-empty.json",
+          "final-colors.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "D02",
+        "action": "按业务名称或编号选择关联资料",
+        "expected": "无需用户手填内部ID；名称、规格、单位等正确带出；不能把仅显示选择器当作回填已验证",
+        "result": "不适用",
+        "reason": "本页正文只有导航、统计或查询，不提供业务资料新增/编辑/保存表单；查询筛选按C类核验。下钻目标的业务表单仍由目标页单独验收。",
+        "evidence": [
+          "reporting.json",
+          "reporting-initial-empty.json",
+          "final-colors.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "D03",
+        "action": "切换关联对象、清空选择",
+        "expected": "旧对象的派生字段随之更新或清空；不会留下上一客户/商品的资料",
+        "result": "不适用",
+        "reason": "本页正文只有导航、统计或查询，不提供业务资料新增/编辑/保存表单；查询筛选按C类核验。下钻目标的业务表单仍由目标页单独验收。",
+        "evidence": [
+          "reporting.json",
+          "reporting-initial-empty.json",
+          "final-colors.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "D04",
+        "action": "在已授权范围内留空必填后触发校验",
+        "expected": "星号明确，字段旁错误常驻，红框及aria-invalid匹配，焦点到错误字段；toast不能作为唯一反馈",
+        "result": "不适用",
+        "reason": "本页正文只有导航、统计或查询，不提供业务资料新增/编辑/保存表单；查询筛选按C类核验。下钻目标的业务表单仍由目标页单独验收。",
+        "evidence": [
+          "reporting.json",
+          "reporting-initial-empty.json",
+          "final-colors.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "D05",
+        "action": "触发错误后等待toast消失、移焦、补填",
+        "expected": "未修正的字段仍有错误；聚焦蓝框不能覆盖错误色；补填后错误正确清除",
+        "result": "不适用",
+        "reason": "本页正文只有导航、统计或查询，不提供业务资料新增/编辑/保存表单；查询筛选按C类核验。下钻目标的业务表单仍由目标页单独验收。",
+        "evidence": [
+          "reporting.json",
+          "reporting-initial-empty.json",
+          "final-colors.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "D06",
+        "action": "滚动长表单和多段操作区",
+        "expected": "所有字段、帮助文字和每段按钮可达；固定标题/底栏不遮住最终可操作内容",
+        "result": "不适用",
+        "reason": "本页正文只有导航、统计或查询，不提供业务资料新增/编辑/保存表单；查询筛选按C类核验。下钻目标的业务表单仍由目标页单独验收。",
+        "evidence": [
+          "reporting.json",
+          "reporting-initial-empty.json",
+          "final-colors.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "D07",
+        "action": "填写草稿→取消→重开；编辑→取消→新增；切换记录",
+        "expected": "滚动位置重置符合预期；不串用上一条数据；若保留草稿需有明确设计，不暗中残留",
+        "result": "不适用",
+        "reason": "本页正文只有导航、统计或查询，不提供业务资料新增/编辑/保存表单；查询筛选按C类核验。下钻目标的业务表单仍由目标页单独验收。",
+        "evidence": [
+          "reporting.json",
+          "reporting-initial-empty.json",
+          "final-colors.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "D08",
+        "action": "已授权保存→成功反馈→返回列表→刷新→打开详情",
+        "expected": "保存内容正确且持久；记录数变化合理；不能用关闭弹窗或瞬时成功提示单独证明保存成功",
+        "result": "不适用",
+        "reason": "本页正文只有导航、统计或查询，不提供业务资料新增/编辑/保存表单；查询筛选按C类核验。下钻目标的业务表单仍由目标页单独验收。",
+        "evidence": [
+          "reporting.json",
+          "reporting-initial-empty.json",
+          "final-colors.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "D09",
+        "action": "查看提交中、失败后恢复（可安全复现时）",
+        "expected": "提交中避免重复动作；失败不丢草稿、不误报成功；无法安全触发时记未测，不制造破坏性故障",
+        "result": "不适用",
+        "reason": "本页正文只有导航、统计或查询，不提供业务资料新增/编辑/保存表单；查询筛选按C类核验。下钻目标的业务表单仍由目标页单独验收。",
+        "evidence": [
+          "reporting.json",
+          "reporting-initial-empty.json",
+          "final-colors.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "D10",
+        "action": "点击取消、关闭、Escape并观察焦点",
+        "expected": "行为符合设计；退出后焦点合理返回；没有留下遮罩、锁滚动或无法操作的页面",
+        "result": "不适用",
+        "reason": "本页正文只有导航、统计或查询，不提供业务资料新增/编辑/保存表单；查询筛选按C类核验。下钻目标的业务表单仍由目标页单独验收。",
+        "evidence": [
+          "reporting.json",
+          "reporting-initial-empty.json",
+          "final-colors.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "E01",
+        "action": "用页面上传入口选择真实测试文件",
+        "expected": "实际选择文件并得到上传结果；不能填图片URL或只检查按钮存在来代替上传",
+        "result": "不适用",
+        "reason": "本页没有图片/附件上传、替换、排序或保存功能；缺少功能与缺少授权分别处理。",
+        "evidence": [
+          "reporting.json",
+          "reporting-initial-empty.json",
+          "final-colors.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "E02",
+        "action": "看预览，再保存并刷新查看",
+        "expected": "图片能加载、比例正确、文件名可读；保存后提供缩略图/查看入口，不退化为两列内部长路径",
+        "result": "不适用",
+        "reason": "本页没有图片/附件上传、替换、排序或保存功能；缺少功能与缺少授权分别处理。",
+        "evidence": [
+          "reporting.json",
+          "reporting-initial-empty.json",
+          "final-colors.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "E03",
+        "action": "点击已有缩略图替换（该产品约定如此时）",
+        "expected": "入口可发现；仅替换目标图片，其他图片不丢失；详情页点击图片用于查看，不误触编辑",
+        "result": "不适用",
+        "reason": "本页没有图片/附件上传、替换、排序或保存功能；缺少功能与缺少授权分别处理。",
+        "evidence": [
+          "reporting.json",
+          "reporting-initial-empty.json",
+          "final-colors.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "E04",
+        "action": "多选添加、删除、主图与顺序（功能存在时）",
+        "expected": "数量正确、添加入口持续可用，删除作用于目标图；主图规则明确，保存刷新后状态保留",
+        "result": "不适用",
+        "reason": "本页没有图片/附件上传、替换、排序或保存功能；缺少功能与缺少授权分别处理。",
+        "evidence": [
+          "reporting.json",
+          "reporting-initial-empty.json",
+          "final-colors.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "E05",
+        "action": "选择超限/不支持的无害测试文件",
+        "expected": "明确拒绝并就地提示；原图保留，表单数据不丢失。不得上传恶意文件或真实敏感资料",
+        "result": "不适用",
+        "reason": "本页没有图片/附件上传、替换、排序或保存功能；缺少功能与缺少授权分别处理。",
+        "evidence": [
+          "reporting.json",
+          "reporting-initial-empty.json",
+          "final-colors.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "E06",
+        "action": "点击缩略图、“查看原图”或附件下载",
+        "expected": "实际打开/下载的是预期文件；没有404、空白页或只打开登录页；只读文件打开与上传权限分开",
+        "result": "不适用",
+        "reason": "本页没有图片/附件查看或下载入口；财务摘要的报表入口属于导航，实际CSV在报表页单独核验。",
+        "evidence": [
+          "reporting.json",
+          "reporting-initial-empty.json",
+          "final-colors.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "F01",
+        "action": "对照同一记录的首页、列表、详情、提醒",
+        "expected": "状态、负责人、截止时间和逾期标签一致；时区与自然日含义明确",
+        "result": "未测",
+        "reason": "尚未把所有字段与上游/列表/详情/提醒逐项对照。",
+        "evidence": [
+          "reporting.json",
+          "reporting-initial-empty.json",
+          "final-colors.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "F02",
+        "action": "对照汇总与明细",
+        "expected": "件数、剩余数量、余额、图片数口径一致；已完成任务不误计为待处理，筛选范围明确",
+        "result": "通过",
+        "reason": "审批从全部2条到申请人1条并恢复；统计当前客户出货1与对应明细一致，筛选与重置已执行。",
+        "evidence": [
+          "reporting.json",
+          "reporting-initial-empty.json",
+          "final-colors.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "F03",
+        "action": "用页面现有金额核算比例、单位和舍入",
+        "expected": "比例只转换一次；百分号、币种和小数位正确；不同币种不无说明相加",
+        "result": "通过",
+        "reason": "现有币种/小数/比例核算：USD205应收、利润210、102.4%；混合币种汇总明确未折算，按下方币种核对。",
+        "evidence": [
+          "reporting.json",
+          "reporting-initial-empty.json",
+          "final-colors.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "F04",
+        "action": "查看异常数据展示",
+        "expected": "超额/负值等异常得到一致解释；不在一处显示负数、另一处截成0。不得为了测试再次制造异常账务",
+        "result": "未测",
+        "reason": "本页其余超额/负值异常缺现有样本，未主动制造异常。",
+        "evidence": [
+          "reporting.json",
+          "reporting-initial-empty.json",
+          "final-colors.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "F05",
+        "action": "从业务起点走到目标结果（仅授权动作）",
+        "expected": "路径有下一步，缺少基础资料时有合理入口；中途取消不会丢失不该丢的内容",
+        "result": "未测",
+        "reason": "其余业务链或下钻路径尚未完整；未授权业务写入不执行。",
+        "evidence": [
+          "reporting.json",
+          "reporting-initial-empty.json",
+          "final-colors.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "G01",
+        "action": "三档视口分别打开并操作同一目标区域",
+        "expected": "无整页无意横向溢出；换行有规则；手机单列/多列选择合理，不能只把桌面整体缩小",
+        "result": "通过",
+        "reason": "三档分别操作和滚动，当前布局没有整页横向溢出，表格有独立横向滚动。",
+        "evidence": [
+          "reporting.json",
+          "reporting-initial-empty.json",
+          "final-colors.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "G02",
+        "action": "手机下测主要按钮、图标按钮和删除/关闭入口",
+        "expected": "按项目规范检查实际点击区域至少44×44px；不把图标尺寸当作点击区域；检查中心命中和遮挡",
+        "result": "未测",
+        "reason": "主要操作已测，剩余图标/清除/日期箭头等全部命中区域尚未逐一完成。",
+        "evidence": [
+          "reporting.json",
+          "reporting-initial-empty.json",
+          "final-colors.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "G03",
+        "action": "用Tab、Shift+Tab、Enter、Escape操作代表性控件",
+        "expected": "焦点可见、顺序合理；弹窗焦点受控；关闭后可恢复操作；工具链疑点另记待复核",
+        "result": "未测",
+        "reason": "部分键盘路径已操作；全部代表控件的Tab/Shift+Tab/Enter/Escape组合未齐。",
+        "evidence": [
+          "reporting.json",
+          "reporting-initial-empty.json",
+          "final-colors.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "G04",
+        "action": "共享CSS/组件修复后检查使用页面",
+        "expected": "先列出已知使用页；每个受影响布局至少验证一次，覆盖列表、详情、弹窗和移动端，不从单页通过推断全站",
+        "result": "未测",
+        "reason": "已验证本轮列出的父布局；共享组件其他父布局和状态不能从本页外推。",
+        "evidence": [
+          "reporting.json",
+          "reporting-initial-empty.json",
+          "final-colors.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "G05",
+        "action": "加载完成、动画结束后再次观察可疑尺寸",
+        "expected": "确认缺陷在稳定状态仍存在；不得把骨架屏、动画缩放或插件遮罩当成最终布局",
+        "result": "通过",
+        "reason": "所有证据等待网络及有限动画稳定，再截图与测量；测试脚本失败/部署切换帧不作通过证据。",
+        "evidence": [
+          "reporting.json",
+          "reporting-initial-empty.json",
+          "final-colors.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      }
+    ],
+    "page_result": "未完成整页验收",
+    "shared_regions": "共享页头/通知/账号设置按工作台矩阵追踪，未全部签收。",
+    "results": {
+      "通过": 19,
+      "未测": 11,
+      "不适用": 18
+    }
+  },
+  {
+    "page": "审计日志",
+    "route": "/system/audit-logs",
+    "scope": "页面正文与实际可达下钻；共享页头控件另映射，未授权业务写操作保留未测",
+    "viewports": [
+      [
+        1440,
+        900
+      ],
+      [
+        1280,
+        720
+      ],
+      [
+        390,
+        844
+      ]
+    ],
+    "checks": [
+      {
+        "id": "A01",
+        "action": "从菜单进入页面、返回列表、刷新详情",
+        "expected": "标题、选中菜单、URL、内容对应；没有跳错页、空白页或无故丢失当前对象",
+        "result": "通过",
+        "reason": "实际从菜单或工作台入口进入；三档标题/内容/URL对应，刷新和返回路径见记录。",
+        "evidence": [
+          "audit.json",
+          "final-shared.json",
+          "final-colors.json",
+          "csv-verification.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "A02",
+        "action": "阅读标题、字段、按钮、说明",
+        "expected": "使用一致业务术语；无无意义重复标题、未翻译状态码；内部ID不替代姓名/编号。确有审计用途的ID可保留并说明用途",
+        "result": "通过",
+        "reason": "实际阅读当前页面标题、字段、状态、按钮；业务选择显示名称，审计ID明确作为追溯信息保留。",
+        "evidence": [
+          "audit.json",
+          "final-shared.json",
+          "final-colors.json",
+          "csv-verification.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "A03",
+        "action": "区分列表统计与单条详情",
+        "expected": "统计注明范围、单位；全库数、筛选结果数、当前对象数不混用，例如有图商品件数与图片张数",
+        "result": "通过",
+        "reason": "当前查询计数与可见条目/分组核对；币种、金额与数量分开，混合币种说明已核对。",
+        "evidence": [
+          "audit.json",
+          "final-shared.json",
+          "final-colors.json",
+          "csv-verification.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "A04",
+        "action": "找到页面主操作",
+        "expected": "新增/生成入口明确；筛选与主操作有合理分组；没有按钮意外落入某个字段列下方",
+        "result": "通过",
+        "reason": "三档主操作/查询/重置或导航入口分组明确，实际使用后返回，未发生字段下错位。",
+        "evidence": [
+          "audit.json",
+          "final-shared.json",
+          "final-colors.json",
+          "csv-verification.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "A05",
+        "action": "比较有数据、未建档、筛选无结果、加载失败",
+        "expected": "文案准确区分原因；分别提供创建、清空条件、重试等适当入口，不一律显示暂无数据",
+        "result": "未测",
+        "reason": "缺真实未建档/全空样本；已测的读取失败和筛选空态不替代它。",
+        "evidence": [
+          "audit.json",
+          "final-shared.json",
+          "final-colors.json",
+          "csv-verification.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "A06",
+        "action": "查看已完成、已关闭、停用对象",
+        "expected": "主标题和明细标题与状态一致；仍能执行被允许的只读查看；无需绕到别的模块找结果",
+        "result": "不适用",
+        "reason": "本页没有可完成、关闭或停用的业务对象生命周期；不把下钻目标的状态算作本页功能。",
+        "evidence": [
+          "audit.json",
+          "final-shared.json",
+          "final-colors.json",
+          "csv-verification.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "B01",
+        "action": "对照同一工具栏的输入、选择、日期、按钮",
+        "expected": "同类控件高度与上下边缘一致；差异有明确设计目的；不能只检查外框而忽略内容",
+        "result": "通过",
+        "reason": "三档默认、查询后与选中状态的工具栏外框已逐图核对；有序换行，没有错误挤占字段列。",
+        "evidence": [
+          "audit.json",
+          "final-shared.json",
+          "final-colors.json",
+          "csv-verification.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "B02",
+        "action": "查看普通、聚焦、填写后的控件内容",
+        "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下",
+        "result": "通过",
+        "reason": "三档当前控件普通、焦点或填写后内容已查看，文字/图标/日期分隔没有明显垂直错位。",
+        "evidence": [
+          "audit.json",
+          "final-shared.json",
+          "final-colors.json",
+          "csv-verification.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "B03",
+        "action": "查看数字+单位、百分号、搜索前缀等组合控件",
+        "expected": "只有清晰完整的外框，无框套框、双重圆角或不协调的接缝；后缀不会挤压数值",
+        "result": "不适用",
+        "reason": "没有数字+单位、百分号或搜索前缀等组合输入控件。",
+        "evidence": [
+          "audit.json",
+          "final-shared.json",
+          "final-colors.json",
+          "csv-verification.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "B04",
+        "action": "检查字段宽度和按钮宽度",
+        "expected": "字段按内容与布局分配；按钮不被无意拉成长条，也不因等分导致文字裁切；关联字段相邻",
+        "result": "通过",
+        "reason": "三档字段和按钮宽度按当前内容分配，主要操作可达；列表局部横向滚动，不撑宽整页。",
+        "evidence": [
+          "audit.json",
+          "final-shared.json",
+          "final-colors.json",
+          "csv-verification.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "B05",
+        "action": "比较标题→说明→工具栏→表格间距",
+        "expected": "间距有统一层级；不出现上方大片空白、下方贴在一起的失衡布局",
+        "result": "通过",
+        "reason": "三档标题、说明、工具栏、表格/文章间距与底部区域已实际滚动查看。",
+        "evidence": [
+          "audit.json",
+          "final-shared.json",
+          "final-colors.json",
+          "csv-verification.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "B06",
+        "action": "查看帮助文字、placeholder、状态和禁用态",
+        "expected": "正常文字可读，禁用态单独区分。普通文字对比度以4.5:1为检查目标；记录实际颜色、背景和透明度，不凭截图猜数值",
+        "result": "通过",
+        "reason": "实际测量正文和空态、页码及三档输入placeholder；placeholder为rgb(104,112,125)、opacity1，白底约4.98:1；状态/禁用态分别核对。",
+        "evidence": [
+          "audit.json",
+          "final-shared.json",
+          "final-colors.json",
+          "csv-verification.json",
+          "delivery.json",
+          "contrast-results.json",
+          "placeholder-measurements.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "B07",
+        "action": "查看复选框、单选框、开关与标签",
+        "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查",
+        "result": "通过",
+        "reason": "当前复选框/状态标签的实际图形与文本布局已核对；报表复选框选中1条、取消/清空后恢复默认范围。",
+        "evidence": [
+          "audit.json",
+          "final-shared.json",
+          "final-colors.json",
+          "csv-verification.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "B08",
+        "action": "用正常长度及较长测试文字观察字段/表格",
+        "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式",
+        "result": "未测",
+        "reason": "缺更长名称/说明及异常文本的完整查看样本，当前记录正常长度不能替代。",
+        "evidence": [
+          "audit.json",
+          "final-shared.json",
+          "final-colors.json",
+          "csv-verification.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "C01",
+        "action": "输入已有记录关键词→查询→清空/重置",
+        "expected": "结果正确变化；清空恢复原结果；不把只填写未查询误当作查询成功",
+        "result": "通过",
+        "reason": "实际执行当前可用查询、命中/变化、清空或重置并重新查询；结果随已应用条件恢复。",
+        "evidence": [
+          "audit.json",
+          "final-shared.json",
+          "final-colors.json",
+          "csv-verification.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "C02",
+        "action": "查询不存在的安全关键词",
+        "expected": "明确显示没有匹配结果，提供恢复入口；统计范围表达正确",
+        "result": "通过",
+        "reason": "实际无匹配条件出现明确文案及清空恢复；无匹配不再混称未建档。",
+        "evidence": [
+          "audit.json",
+          "final-shared.json",
+          "final-colors.json",
+          "csv-verification.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "C03",
+        "action": "打开下拉、搜索选择、选中、点击外部",
+        "expected": "选项可读可选；选中值保留；关联字段正确回填；没有残留空白标签或浮层遮挡",
+        "result": "未测",
+        "reason": "尚未遍历全部选择器的无匹配、读取失败、选中、清空与键盘状态。",
+        "evidence": [
+          "audit.json",
+          "final-shared.json",
+          "final-colors.json",
+          "csv-verification.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "C04",
+        "action": "选择开始/结束日期→查询→重置",
+        "expected": "日期范围显示与查询一致；中文月份/星期统一；分隔符居中；重置真正清空",
+        "result": "通过",
+        "reason": "三档真实操作日期控件并查询；日期为2026-11-12范围，审计还检查范围回显/刷新和重置清空。",
+        "evidence": [
+          "audit.json",
+          "final-shared.json",
+          "final-colors.json",
+          "csv-verification.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "C05",
+        "action": "打开日期、选择、通知、列设置浮层",
+        "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误",
+        "result": "未测",
+        "reason": "原生日期弹层/其他浮层及跨月末端选项尚未全部覆盖。",
+        "evidence": [
+          "audit.json",
+          "final-shared.json",
+          "final-colors.json",
+          "csv-verification.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "C06",
+        "action": "操作分页、每页条数、排序（存在时）",
+        "expected": "页码、总数、行顺序正确；变化后不会停在没有结果的失效页；无测试数据则记未测",
+        "result": "通过",
+        "reason": "审计在20条/页时逐页核对20/20/18，58个ID无重复，第三页刷新保持；手机页容量隐藏，先在桌面设置再验证手机分页。",
+        "evidence": [
+          "audit.json",
+          "final-shared.json",
+          "final-colors.json",
+          "csv-verification.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "C07",
+        "action": "横向滚到表格最后一列，纵向滚到最后一行",
+        "expected": "末列、行操作、分页可达；区分合理的表格局部滚动与整页被撑宽",
+        "result": "通过",
+        "reason": "逐表实际横向到末列并纵向到当页末行；审计单独滚动表体到第50行，分页可见，无根节点横溢。",
+        "evidence": [
+          "audit.json",
+          "final-shared.json",
+          "final-colors.json",
+          "csv-verification.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "C08",
+        "action": "点击不同状态记录的编号/查看入口",
+        "expected": "进入正确对象；已完成状态也保留允许的查看入口，不只有空操作列",
+        "result": "不适用",
+        "reason": "本页没有记录级编号/详情入口；跨模块导航仍按A01/F05记录。",
+        "evidence": [
+          "audit.json",
+          "final-shared.json",
+          "final-colors.json",
+          "csv-verification.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "D01",
+        "action": "首次打开新增/编辑",
+        "expected": "标题与模式正确；新增从顶部开始；默认值合理；编辑加载的是当前记录",
+        "result": "不适用",
+        "reason": "本页正文只有导航、统计或查询，不提供业务资料新增/编辑/保存表单；查询筛选按C类核验。下钻目标的业务表单仍由目标页单独验收。",
+        "evidence": [
+          "audit.json",
+          "final-shared.json",
+          "final-colors.json",
+          "csv-verification.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "D02",
+        "action": "按业务名称或编号选择关联资料",
+        "expected": "无需用户手填内部ID；名称、规格、单位等正确带出；不能把仅显示选择器当作回填已验证",
+        "result": "不适用",
+        "reason": "本页正文只有导航、统计或查询，不提供业务资料新增/编辑/保存表单；查询筛选按C类核验。下钻目标的业务表单仍由目标页单独验收。",
+        "evidence": [
+          "audit.json",
+          "final-shared.json",
+          "final-colors.json",
+          "csv-verification.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "D03",
+        "action": "切换关联对象、清空选择",
+        "expected": "旧对象的派生字段随之更新或清空；不会留下上一客户/商品的资料",
+        "result": "不适用",
+        "reason": "本页正文只有导航、统计或查询，不提供业务资料新增/编辑/保存表单；查询筛选按C类核验。下钻目标的业务表单仍由目标页单独验收。",
+        "evidence": [
+          "audit.json",
+          "final-shared.json",
+          "final-colors.json",
+          "csv-verification.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "D04",
+        "action": "在已授权范围内留空必填后触发校验",
+        "expected": "星号明确，字段旁错误常驻，红框及aria-invalid匹配，焦点到错误字段；toast不能作为唯一反馈",
+        "result": "不适用",
+        "reason": "本页正文只有导航、统计或查询，不提供业务资料新增/编辑/保存表单；查询筛选按C类核验。下钻目标的业务表单仍由目标页单独验收。",
+        "evidence": [
+          "audit.json",
+          "final-shared.json",
+          "final-colors.json",
+          "csv-verification.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "D05",
+        "action": "触发错误后等待toast消失、移焦、补填",
+        "expected": "未修正的字段仍有错误；聚焦蓝框不能覆盖错误色；补填后错误正确清除",
+        "result": "不适用",
+        "reason": "本页正文只有导航、统计或查询，不提供业务资料新增/编辑/保存表单；查询筛选按C类核验。下钻目标的业务表单仍由目标页单独验收。",
+        "evidence": [
+          "audit.json",
+          "final-shared.json",
+          "final-colors.json",
+          "csv-verification.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "D06",
+        "action": "滚动长表单和多段操作区",
+        "expected": "所有字段、帮助文字和每段按钮可达；固定标题/底栏不遮住最终可操作内容",
+        "result": "不适用",
+        "reason": "本页正文只有导航、统计或查询，不提供业务资料新增/编辑/保存表单；查询筛选按C类核验。下钻目标的业务表单仍由目标页单独验收。",
+        "evidence": [
+          "audit.json",
+          "final-shared.json",
+          "final-colors.json",
+          "csv-verification.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "D07",
+        "action": "填写草稿→取消→重开；编辑→取消→新增；切换记录",
+        "expected": "滚动位置重置符合预期；不串用上一条数据；若保留草稿需有明确设计，不暗中残留",
+        "result": "不适用",
+        "reason": "本页正文只有导航、统计或查询，不提供业务资料新增/编辑/保存表单；查询筛选按C类核验。下钻目标的业务表单仍由目标页单独验收。",
+        "evidence": [
+          "audit.json",
+          "final-shared.json",
+          "final-colors.json",
+          "csv-verification.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "D08",
+        "action": "已授权保存→成功反馈→返回列表→刷新→打开详情",
+        "expected": "保存内容正确且持久；记录数变化合理；不能用关闭弹窗或瞬时成功提示单独证明保存成功",
+        "result": "不适用",
+        "reason": "本页正文只有导航、统计或查询，不提供业务资料新增/编辑/保存表单；查询筛选按C类核验。下钻目标的业务表单仍由目标页单独验收。",
+        "evidence": [
+          "audit.json",
+          "final-shared.json",
+          "final-colors.json",
+          "csv-verification.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "D09",
+        "action": "查看提交中、失败后恢复（可安全复现时）",
+        "expected": "提交中避免重复动作；失败不丢草稿、不误报成功；无法安全触发时记未测，不制造破坏性故障",
+        "result": "不适用",
+        "reason": "本页正文只有导航、统计或查询，不提供业务资料新增/编辑/保存表单；查询筛选按C类核验。下钻目标的业务表单仍由目标页单独验收。",
+        "evidence": [
+          "audit.json",
+          "final-shared.json",
+          "final-colors.json",
+          "csv-verification.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "D10",
+        "action": "点击取消、关闭、Escape并观察焦点",
+        "expected": "行为符合设计；退出后焦点合理返回；没有留下遮罩、锁滚动或无法操作的页面",
+        "result": "不适用",
+        "reason": "本页正文只有导航、统计或查询，不提供业务资料新增/编辑/保存表单；查询筛选按C类核验。下钻目标的业务表单仍由目标页单独验收。",
+        "evidence": [
+          "audit.json",
+          "final-shared.json",
+          "final-colors.json",
+          "csv-verification.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "E01",
+        "action": "用页面上传入口选择真实测试文件",
+        "expected": "实际选择文件并得到上传结果；不能填图片URL或只检查按钮存在来代替上传",
+        "result": "不适用",
+        "reason": "本页没有图片/附件上传、替换、排序或保存功能；缺少功能与缺少授权分别处理。",
+        "evidence": [
+          "audit.json",
+          "final-shared.json",
+          "final-colors.json",
+          "csv-verification.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "E02",
+        "action": "看预览，再保存并刷新查看",
+        "expected": "图片能加载、比例正确、文件名可读；保存后提供缩略图/查看入口，不退化为两列内部长路径",
+        "result": "不适用",
+        "reason": "本页没有图片/附件上传、替换、排序或保存功能；缺少功能与缺少授权分别处理。",
+        "evidence": [
+          "audit.json",
+          "final-shared.json",
+          "final-colors.json",
+          "csv-verification.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "E03",
+        "action": "点击已有缩略图替换（该产品约定如此时）",
+        "expected": "入口可发现；仅替换目标图片，其他图片不丢失；详情页点击图片用于查看，不误触编辑",
+        "result": "不适用",
+        "reason": "本页没有图片/附件上传、替换、排序或保存功能；缺少功能与缺少授权分别处理。",
+        "evidence": [
+          "audit.json",
+          "final-shared.json",
+          "final-colors.json",
+          "csv-verification.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "E04",
+        "action": "多选添加、删除、主图与顺序（功能存在时）",
+        "expected": "数量正确、添加入口持续可用，删除作用于目标图；主图规则明确，保存刷新后状态保留",
+        "result": "不适用",
+        "reason": "本页没有图片/附件上传、替换、排序或保存功能；缺少功能与缺少授权分别处理。",
+        "evidence": [
+          "audit.json",
+          "final-shared.json",
+          "final-colors.json",
+          "csv-verification.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "E05",
+        "action": "选择超限/不支持的无害测试文件",
+        "expected": "明确拒绝并就地提示；原图保留，表单数据不丢失。不得上传恶意文件或真实敏感资料",
+        "result": "不适用",
+        "reason": "本页没有图片/附件上传、替换、排序或保存功能；缺少功能与缺少授权分别处理。",
+        "evidence": [
+          "audit.json",
+          "final-shared.json",
+          "final-colors.json",
+          "csv-verification.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "E06",
+        "action": "点击缩略图、“查看原图”或附件下载",
+        "expected": "实际打开/下载的是预期文件；没有404、空白页或只打开登录页；只读文件打开与上传权限分开",
+        "result": "通过",
+        "reason": "审计三档真实下载组合筛选7条CSV，三份内容一致；原始动作/模块代码保留，未将导出中文化记为通过。",
+        "evidence": [
+          "audit.json",
+          "final-shared.json",
+          "final-colors.json",
+          "csv-verification.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "F01",
+        "action": "对照同一记录的首页、列表、详情、提醒",
+        "expected": "状态、负责人、截止时间和逾期标签一致；时区与自然日含义明确",
+        "result": "不适用",
+        "reason": "本页无任务状态、负责人、截止日及逾期提醒的跨视图对应；审计是历史事件而非当前业务状态。",
+        "evidence": [
+          "audit.json",
+          "final-shared.json",
+          "final-colors.json",
+          "csv-verification.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "F02",
+        "action": "对照汇总与明细",
+        "expected": "件数、剩余数量、余额、图片数口径一致；已完成任务不误计为待处理，筛选范围明确",
+        "result": "通过",
+        "reason": "组合筛选7条与7条CSV一致；分页20/20/18合计58且ID无重复。",
+        "evidence": [
+          "audit.json",
+          "final-shared.json",
+          "final-colors.json",
+          "csv-verification.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "F03",
+        "action": "用页面现有金额核算比例、单位和舍入",
+        "expected": "比例只转换一次；百分号、币种和小数位正确；不同币种不无说明相加",
+        "result": "不适用",
+        "reason": "本页无金额/比例计算或币种汇总。",
+        "evidence": [
+          "audit.json",
+          "final-shared.json",
+          "final-colors.json",
+          "csv-verification.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "F04",
+        "action": "查看异常数据展示",
+        "expected": "超额/负值等异常得到一致解释；不在一处显示负数、另一处截成0。不得为了测试再次制造异常账务",
+        "result": "不适用",
+        "reason": "本页没有资金超额/负余额等异常数据展示。",
+        "evidence": [
+          "audit.json",
+          "final-shared.json",
+          "final-colors.json",
+          "csv-verification.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "F05",
+        "action": "从业务起点走到目标结果（仅授权动作）",
+        "expected": "路径有下一步，缺少基础资料时有合理入口；中途取消不会丢失不该丢的内容",
+        "result": "通过",
+        "reason": "完成当前只读任务：入口导航/读取汇总/公告返回/审计筛选导出；没有提交业务写入。",
+        "evidence": [
+          "audit.json",
+          "final-shared.json",
+          "final-colors.json",
+          "csv-verification.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "G01",
+        "action": "三档视口分别打开并操作同一目标区域",
+        "expected": "无整页无意横向溢出；换行有规则；手机单列/多列选择合理，不能只把桌面整体缩小",
+        "result": "通过",
+        "reason": "三档分别操作和滚动，当前布局没有整页横向溢出，表格有独立横向滚动。",
+        "evidence": [
+          "audit.json",
+          "final-shared.json",
+          "final-colors.json",
+          "csv-verification.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "G02",
+        "action": "手机下测主要按钮、图标按钮和删除/关闭入口",
+        "expected": "按项目规范检查实际点击区域至少44×44px；不把图标尺寸当作点击区域；检查中心命中和遮挡",
+        "result": "未测",
+        "reason": "主要操作已测，剩余图标/清除/日期箭头等全部命中区域尚未逐一完成。",
+        "evidence": [
+          "audit.json",
+          "final-shared.json",
+          "final-colors.json",
+          "csv-verification.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "G03",
+        "action": "用Tab、Shift+Tab、Enter、Escape操作代表性控件",
+        "expected": "焦点可见、顺序合理；弹窗焦点受控；关闭后可恢复操作；工具链疑点另记待复核",
+        "result": "未测",
+        "reason": "部分键盘路径已操作；全部代表控件的Tab/Shift+Tab/Enter/Escape组合未齐。",
+        "evidence": [
+          "audit.json",
+          "final-shared.json",
+          "final-colors.json",
+          "csv-verification.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "G04",
+        "action": "共享CSS/组件修复后检查使用页面",
+        "expected": "先列出已知使用页；每个受影响布局至少验证一次，覆盖列表、详情、弹窗和移动端，不从单页通过推断全站",
+        "result": "未测",
+        "reason": "已验证本轮列出的父布局；共享组件其他父布局和状态不能从本页外推。",
+        "evidence": [
+          "audit.json",
+          "final-shared.json",
+          "final-colors.json",
+          "csv-verification.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "G05",
+        "action": "加载完成、动画结束后再次观察可疑尺寸",
+        "expected": "确认缺陷在稳定状态仍存在；不得把骨架屏、动画缩放或插件遮罩当成最终布局",
+        "result": "通过",
+        "reason": "所有证据等待网络及有限动画稳定，再截图与测量；测试脚本失败/部署切换帧不作通过证据。",
+        "evidence": [
+          "audit.json",
+          "final-shared.json",
+          "final-colors.json",
+          "csv-verification.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      }
+    ],
+    "page_result": "未完成整页验收",
+    "shared_regions": "共享页头/通知/账号设置按工作台矩阵追踪，未全部签收。",
+    "results": {
+      "通过": 20,
+      "未测": 7,
+      "不适用": 21
+    }
+  },
+  {
+    "page": "公告工作区",
+    "route": "/workspace/announcements",
+    "scope": "页面正文与实际可达下钻；共享页头控件另映射，未授权业务写操作保留未测",
+    "viewports": [
+      [
+        1440,
+        900
+      ],
+      [
+        1280,
+        720
+      ],
+      [
+        390,
+        844
+      ]
+    ],
+    "checks": [
+      {
+        "id": "A01",
+        "action": "从菜单进入页面、返回列表、刷新详情",
+        "expected": "标题、选中菜单、URL、内容对应；没有跳错页、空白页或无故丢失当前对象",
+        "result": "通过",
+        "reason": "实际从菜单或工作台入口进入；三档标题/内容/URL对应，刷新和返回路径见记录。",
+        "evidence": [
+          "announcement.json",
+          "final-colors.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "A02",
+        "action": "阅读标题、字段、按钮、说明",
+        "expected": "使用一致业务术语；无无意义重复标题、未翻译状态码；内部ID不替代姓名/编号。确有审计用途的ID可保留并说明用途",
+        "result": "通过",
+        "reason": "实际阅读当前页面标题、字段、状态、按钮；业务选择显示名称，审计ID明确作为追溯信息保留。",
+        "evidence": [
+          "announcement.json",
+          "final-colors.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "A03",
+        "action": "区分列表统计与单条详情",
+        "expected": "统计注明范围、单位；全库数、筛选结果数、当前对象数不混用，例如有图商品件数与图片张数",
+        "result": "通过",
+        "reason": "当前查询计数与可见条目/分组核对；币种、金额与数量分开，混合币种说明已核对。",
+        "evidence": [
+          "announcement.json",
+          "final-colors.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "A04",
+        "action": "找到页面主操作",
+        "expected": "新增/生成入口明确；筛选与主操作有合理分组；没有按钮意外落入某个字段列下方",
+        "result": "不适用",
+        "reason": "本页正文是只读文章/统计展示，没有新增或生成主操作；读取失败的重试另按A05/G类核验。",
+        "evidence": [
+          "announcement.json",
+          "final-colors.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "A05",
+        "action": "比较有数据、未建档、筛选无结果、加载失败",
+        "expected": "文案准确区分原因；分别提供创建、清空条件、重试等适当入口，不一律显示暂无数据",
+        "result": "未测",
+        "reason": "缺真实未建档/全空样本；已测的读取失败和筛选空态不替代它。",
+        "evidence": [
+          "announcement.json",
+          "final-colors.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "A06",
+        "action": "查看已完成、已关闭、停用对象",
+        "expected": "主标题和明细标题与状态一致；仍能执行被允许的只读查看；无需绕到别的模块找结果",
+        "result": "不适用",
+        "reason": "本页没有可完成、关闭或停用的业务对象生命周期；不把下钻目标的状态算作本页功能。",
+        "evidence": [
+          "announcement.json",
+          "final-colors.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "B01",
+        "action": "对照同一工具栏的输入、选择、日期、按钮",
+        "expected": "同类控件高度与上下边缘一致；差异有明确设计目的；不能只检查外框而忽略内容",
+        "result": "不适用",
+        "reason": "正文没有输入/日期/选择工具栏，故不适用同排输入控件高度比较。",
+        "evidence": [
+          "announcement.json",
+          "final-colors.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "B02",
+        "action": "查看普通、聚焦、填写后的控件内容",
+        "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下",
+        "result": "不适用",
+        "reason": "公告正文无输入或选择控件的填写状态；文章排版按B05/B06/G01核验。",
+        "evidence": [
+          "announcement.json",
+          "final-colors.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "B03",
+        "action": "查看数字+单位、百分号、搜索前缀等组合控件",
+        "expected": "只有清晰完整的外框，无框套框、双重圆角或不协调的接缝；后缀不会挤压数值",
+        "result": "不适用",
+        "reason": "没有数字+单位、百分号或搜索前缀等组合输入控件。",
+        "evidence": [
+          "announcement.json",
+          "final-colors.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "B04",
+        "action": "检查字段宽度和按钮宽度",
+        "expected": "字段按内容与布局分配；按钮不被无意拉成长条，也不因等分导致文字裁切；关联字段相邻",
+        "result": "不适用",
+        "reason": "公告正文无字段与业务操作组，故不适用输入字段/主按钮宽度检查；读取失败重试另列。",
+        "evidence": [
+          "announcement.json",
+          "final-colors.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "B05",
+        "action": "比较标题→说明→工具栏→表格间距",
+        "expected": "间距有统一层级；不出现上方大片空白、下方贴在一起的失衡布局",
+        "result": "通过",
+        "reason": "三档标题、说明、工具栏、表格/文章间距与底部区域已实际滚动查看。",
+        "evidence": [
+          "announcement.json",
+          "final-colors.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "B06",
+        "action": "查看帮助文字、placeholder、状态和禁用态",
+        "expected": "正常文字可读，禁用态单独区分。普通文字对比度以4.5:1为检查目标；记录实际颜色、背景和透明度，不凭截图猜数值",
+        "result": "通过",
+        "reason": "正文实际颜色/背景/透明度及修复后对照记录见颜色数据；正常内容不继承表格禁用灰色。",
+        "evidence": [
+          "announcement.json",
+          "final-colors.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "B07",
+        "action": "查看复选框、单选框、开关与标签",
+        "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查",
+        "result": "不适用",
+        "reason": "正文没有复选框、单选、开关或状态标签组件。",
+        "evidence": [
+          "announcement.json",
+          "final-colors.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "B08",
+        "action": "用正常长度及较长测试文字观察字段/表格",
+        "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式",
+        "result": "未测",
+        "reason": "缺更长名称/说明及异常文本的完整查看样本，当前记录正常长度不能替代。",
+        "evidence": [
+          "announcement.json",
+          "final-colors.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "C01",
+        "action": "输入已有记录关键词→查询→清空/重置",
+        "expected": "结果正确变化；清空恢复原结果；不把只填写未查询误当作查询成功",
+        "result": "不适用",
+        "reason": "本页没有关键词查询/重置控件。",
+        "evidence": [
+          "announcement.json",
+          "final-colors.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "C02",
+        "action": "查询不存在的安全关键词",
+        "expected": "明确显示没有匹配结果，提供恢复入口；统计范围表达正确",
+        "result": "不适用",
+        "reason": "本页没有筛选条件；真实无数据状态仍单列A05，不假冒筛选空态。",
+        "evidence": [
+          "announcement.json",
+          "final-colors.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "C03",
+        "action": "打开下拉、搜索选择、选中、点击外部",
+        "expected": "选项可读可选；选中值保留；关联字段正确回填；没有残留空白标签或浮层遮挡",
+        "result": "不适用",
+        "reason": "本页没有业务下拉/搜索选择器。",
+        "evidence": [
+          "announcement.json",
+          "final-colors.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "C04",
+        "action": "选择开始/结束日期→查询→重置",
+        "expected": "日期范围显示与查询一致；中文月份/星期统一；分隔符居中；重置真正清空",
+        "result": "不适用",
+        "reason": "本页没有日期范围查询控件。",
+        "evidence": [
+          "announcement.json",
+          "final-colors.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "C05",
+        "action": "打开日期、选择、通知、列设置浮层",
+        "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误",
+        "result": "不适用",
+        "reason": "本页正文没有日期/选择/列设置浮层；共享页头通知另映射到工作台。",
+        "evidence": [
+          "announcement.json",
+          "final-colors.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "C06",
+        "action": "操作分页、每页条数、排序（存在时）",
+        "expected": "页码、总数、行顺序正确；变化后不会停在没有结果的失效页；无测试数据则记未测",
+        "result": "不适用",
+        "reason": "本页正文没有可操作的分页、页容量或排序控件。",
+        "evidence": [
+          "announcement.json",
+          "final-colors.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "C07",
+        "action": "横向滚到表格最后一列，纵向滚到最后一行",
+        "expected": "末列、行操作、分页可达；区分合理的表格局部滚动与整页被撑宽",
+        "result": "不适用",
+        "reason": "本页没有表格，纵向页面滚动按G01记录。",
+        "evidence": [
+          "announcement.json",
+          "final-colors.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "C08",
+        "action": "点击不同状态记录的编号/查看入口",
+        "expected": "进入正确对象；已完成状态也保留允许的查看入口，不只有空操作列",
+        "result": "不适用",
+        "reason": "本页没有记录级编号/详情入口；跨模块导航仍按A01/F05记录。",
+        "evidence": [
+          "announcement.json",
+          "final-colors.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "D01",
+        "action": "首次打开新增/编辑",
+        "expected": "标题与模式正确；新增从顶部开始；默认值合理；编辑加载的是当前记录",
+        "result": "不适用",
+        "reason": "本页正文只有导航、统计或查询，不提供业务资料新增/编辑/保存表单；查询筛选按C类核验。下钻目标的业务表单仍由目标页单独验收。",
+        "evidence": [
+          "announcement.json",
+          "final-colors.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "D02",
+        "action": "按业务名称或编号选择关联资料",
+        "expected": "无需用户手填内部ID；名称、规格、单位等正确带出；不能把仅显示选择器当作回填已验证",
+        "result": "不适用",
+        "reason": "本页正文只有导航、统计或查询，不提供业务资料新增/编辑/保存表单；查询筛选按C类核验。下钻目标的业务表单仍由目标页单独验收。",
+        "evidence": [
+          "announcement.json",
+          "final-colors.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "D03",
+        "action": "切换关联对象、清空选择",
+        "expected": "旧对象的派生字段随之更新或清空；不会留下上一客户/商品的资料",
+        "result": "不适用",
+        "reason": "本页正文只有导航、统计或查询，不提供业务资料新增/编辑/保存表单；查询筛选按C类核验。下钻目标的业务表单仍由目标页单独验收。",
+        "evidence": [
+          "announcement.json",
+          "final-colors.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "D04",
+        "action": "在已授权范围内留空必填后触发校验",
+        "expected": "星号明确，字段旁错误常驻，红框及aria-invalid匹配，焦点到错误字段；toast不能作为唯一反馈",
+        "result": "不适用",
+        "reason": "本页正文只有导航、统计或查询，不提供业务资料新增/编辑/保存表单；查询筛选按C类核验。下钻目标的业务表单仍由目标页单独验收。",
+        "evidence": [
+          "announcement.json",
+          "final-colors.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "D05",
+        "action": "触发错误后等待toast消失、移焦、补填",
+        "expected": "未修正的字段仍有错误；聚焦蓝框不能覆盖错误色；补填后错误正确清除",
+        "result": "不适用",
+        "reason": "本页正文只有导航、统计或查询，不提供业务资料新增/编辑/保存表单；查询筛选按C类核验。下钻目标的业务表单仍由目标页单独验收。",
+        "evidence": [
+          "announcement.json",
+          "final-colors.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "D06",
+        "action": "滚动长表单和多段操作区",
+        "expected": "所有字段、帮助文字和每段按钮可达；固定标题/底栏不遮住最终可操作内容",
+        "result": "不适用",
+        "reason": "本页正文只有导航、统计或查询，不提供业务资料新增/编辑/保存表单；查询筛选按C类核验。下钻目标的业务表单仍由目标页单独验收。",
+        "evidence": [
+          "announcement.json",
+          "final-colors.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "D07",
+        "action": "填写草稿→取消→重开；编辑→取消→新增；切换记录",
+        "expected": "滚动位置重置符合预期；不串用上一条数据；若保留草稿需有明确设计，不暗中残留",
+        "result": "不适用",
+        "reason": "本页正文只有导航、统计或查询，不提供业务资料新增/编辑/保存表单；查询筛选按C类核验。下钻目标的业务表单仍由目标页单独验收。",
+        "evidence": [
+          "announcement.json",
+          "final-colors.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "D08",
+        "action": "已授权保存→成功反馈→返回列表→刷新→打开详情",
+        "expected": "保存内容正确且持久；记录数变化合理；不能用关闭弹窗或瞬时成功提示单独证明保存成功",
+        "result": "不适用",
+        "reason": "本页正文只有导航、统计或查询，不提供业务资料新增/编辑/保存表单；查询筛选按C类核验。下钻目标的业务表单仍由目标页单独验收。",
+        "evidence": [
+          "announcement.json",
+          "final-colors.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "D09",
+        "action": "查看提交中、失败后恢复（可安全复现时）",
+        "expected": "提交中避免重复动作；失败不丢草稿、不误报成功；无法安全触发时记未测，不制造破坏性故障",
+        "result": "不适用",
+        "reason": "本页正文只有导航、统计或查询，不提供业务资料新增/编辑/保存表单；查询筛选按C类核验。下钻目标的业务表单仍由目标页单独验收。",
+        "evidence": [
+          "announcement.json",
+          "final-colors.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "D10",
+        "action": "点击取消、关闭、Escape并观察焦点",
+        "expected": "行为符合设计；退出后焦点合理返回；没有留下遮罩、锁滚动或无法操作的页面",
+        "result": "不适用",
+        "reason": "本页正文只有导航、统计或查询，不提供业务资料新增/编辑/保存表单；查询筛选按C类核验。下钻目标的业务表单仍由目标页单独验收。",
+        "evidence": [
+          "announcement.json",
+          "final-colors.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "E01",
+        "action": "用页面上传入口选择真实测试文件",
+        "expected": "实际选择文件并得到上传结果；不能填图片URL或只检查按钮存在来代替上传",
+        "result": "不适用",
+        "reason": "本页没有图片/附件上传、替换、排序或保存功能；缺少功能与缺少授权分别处理。",
+        "evidence": [
+          "announcement.json",
+          "final-colors.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "E02",
+        "action": "看预览，再保存并刷新查看",
+        "expected": "图片能加载、比例正确、文件名可读；保存后提供缩略图/查看入口，不退化为两列内部长路径",
+        "result": "不适用",
+        "reason": "本页没有图片/附件上传、替换、排序或保存功能；缺少功能与缺少授权分别处理。",
+        "evidence": [
+          "announcement.json",
+          "final-colors.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "E03",
+        "action": "点击已有缩略图替换（该产品约定如此时）",
+        "expected": "入口可发现；仅替换目标图片，其他图片不丢失；详情页点击图片用于查看，不误触编辑",
+        "result": "不适用",
+        "reason": "本页没有图片/附件上传、替换、排序或保存功能；缺少功能与缺少授权分别处理。",
+        "evidence": [
+          "announcement.json",
+          "final-colors.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "E04",
+        "action": "多选添加、删除、主图与顺序（功能存在时）",
+        "expected": "数量正确、添加入口持续可用，删除作用于目标图；主图规则明确，保存刷新后状态保留",
+        "result": "不适用",
+        "reason": "本页没有图片/附件上传、替换、排序或保存功能；缺少功能与缺少授权分别处理。",
+        "evidence": [
+          "announcement.json",
+          "final-colors.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "E05",
+        "action": "选择超限/不支持的无害测试文件",
+        "expected": "明确拒绝并就地提示；原图保留，表单数据不丢失。不得上传恶意文件或真实敏感资料",
+        "result": "不适用",
+        "reason": "本页没有图片/附件上传、替换、排序或保存功能；缺少功能与缺少授权分别处理。",
+        "evidence": [
+          "announcement.json",
+          "final-colors.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "E06",
+        "action": "点击缩略图、“查看原图”或附件下载",
+        "expected": "实际打开/下载的是预期文件；没有404、空白页或只打开登录页；只读文件打开与上传权限分开",
+        "result": "不适用",
+        "reason": "本页没有图片/附件查看或下载入口；财务摘要的报表入口属于导航，实际CSV在报表页单独核验。",
+        "evidence": [
+          "announcement.json",
+          "final-colors.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "F01",
+        "action": "对照同一记录的首页、列表、详情、提醒",
+        "expected": "状态、负责人、截止时间和逾期标签一致；时区与自然日含义明确",
+        "result": "通过",
+        "reason": "公告工作区与工作台预览的标题/内容一致，工作区发布日期清楚；无额外业务状态字段。",
+        "evidence": [
+          "announcement.json",
+          "final-colors.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "F02",
+        "action": "对照汇总与明细",
+        "expected": "件数、剩余数量、余额、图片数口径一致；已完成任务不误计为待处理，筛选范围明确",
+        "result": "通过",
+        "reason": "实际公告文章1条与页头计数1及工作台预览对应。",
+        "evidence": [
+          "announcement.json",
+          "final-colors.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "F03",
+        "action": "用页面现有金额核算比例、单位和舍入",
+        "expected": "比例只转换一次；百分号、币种和小数位正确；不同币种不无说明相加",
+        "result": "不适用",
+        "reason": "本页无金额/比例计算或币种汇总。",
+        "evidence": [
+          "announcement.json",
+          "final-colors.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "F04",
+        "action": "查看异常数据展示",
+        "expected": "超额/负值等异常得到一致解释；不在一处显示负数、另一处截成0。不得为了测试再次制造异常账务",
+        "result": "不适用",
+        "reason": "本页没有资金超额/负余额等异常数据展示。",
+        "evidence": [
+          "announcement.json",
+          "final-colors.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "F05",
+        "action": "从业务起点走到目标结果（仅授权动作）",
+        "expected": "路径有下一步，缺少基础资料时有合理入口；中途取消不会丢失不该丢的内容",
+        "result": "通过",
+        "reason": "完成当前只读任务：入口导航/读取汇总/公告返回/审计筛选导出；没有提交业务写入。",
+        "evidence": [
+          "announcement.json",
+          "final-colors.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "G01",
+        "action": "三档视口分别打开并操作同一目标区域",
+        "expected": "无整页无意横向溢出；换行有规则；手机单列/多列选择合理，不能只把桌面整体缩小",
+        "result": "通过",
+        "reason": "三档分别操作和滚动，当前布局没有整页横向溢出，表格有独立横向滚动。",
+        "evidence": [
+          "announcement.json",
+          "final-colors.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "G02",
+        "action": "手机下测主要按钮、图标按钮和删除/关闭入口",
+        "expected": "按项目规范检查实际点击区域至少44×44px；不把图标尺寸当作点击区域；检查中心命中和遮挡",
+        "result": "通过",
+        "reason": "财务入口卡片及公告/经营总览的重试按钮在手机达到44px规格，目标区域可达；只涵盖本页实际主要控件。",
+        "evidence": [
+          "announcement.json",
+          "final-colors.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "G03",
+        "action": "用Tab、Shift+Tab、Enter、Escape操作代表性控件",
+        "expected": "焦点可见、顺序合理；弹窗焦点受控；关闭后可恢复操作；工具链疑点另记待复核",
+        "result": "通过",
+        "reason": "财务10张入口卡片逐个Tab/Shift+Tab定位并Enter导航；公告错误重试实际键盘聚焦/Enter恢复，焦点可见。",
+        "evidence": [
+          "announcement.json",
+          "final-colors.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "G04",
+        "action": "共享CSS/组件修复后检查使用页面",
+        "expected": "先列出已知使用页；每个受影响布局至少验证一次，覆盖列表、详情、弹窗和移动端，不从单页通过推断全站",
+        "result": "未测",
+        "reason": "已验证本轮列出的父布局；共享组件其他父布局和状态不能从本页外推。",
+        "evidence": [
+          "announcement.json",
+          "final-colors.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      },
+      {
+        "id": "G05",
+        "action": "加载完成、动画结束后再次观察可疑尺寸",
+        "expected": "确认缺陷在稳定状态仍存在；不得把骨架屏、动画缩放或插件遮罩当成最终布局",
+        "result": "通过",
+        "reason": "所有证据等待网络及有限动画稳定，再截图与测量；测试脚本失败/部署切换帧不作通过证据。",
+        "evidence": [
+          "announcement.json",
+          "final-colors.json",
+          "delivery.json",
+          "contrast-results.json"
+        ],
+        "viewport": "1440×900 / 1280×720 / 390×844",
+        "region": "页面正文及本页只读任务；共享导航/通知/账号设置另记"
+      }
+    ],
+    "page_result": "未完成整页验收",
+    "shared_regions": "共享页头/通知/账号设置按工作台矩阵追踪，未全部签收。",
+    "results": {
+      "通过": 12,
+      "不适用": 33,
+      "未测": 3
+    }
+  }
+]

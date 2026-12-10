@@ -1,0 +1,8 @@
+const p=(await taskSpace(13)).page('p1'),r=await import('/Users/dev/Documents/新裴贸易/docs/uiqa/UIQA-20261209/concentrated/readonly.mjs'),fs=await import('node:fs/promises'),out=[];
+for(const[w,h]of[[1440,900],[1280,720],[390,844]]){
+ await p.cdp('Emulation.setDeviceMetricsOverride',{width:w,height:h,deviceScaleFactor:1,mobile:false});await r.navigate(p,'/finance/receipts');await p.snapshot({scope:'full_page'});await p.hover('.finance-page .ant-tag-warning');await r.capture(p,'confirmed-receipt-warning-'+w,out,'.finance-page');
+ await r.navigate(p,'/reporting');await p.snapshot();await p.click('.reporting-approval-list-panel .ui-empty-state-action button');await r.ready(p);await p.hover('.reporting-approval-list-panel .ant-tag-processing');await r.capture(p,'confirmed-reporting-tag-'+w,out,'.reporting-page');await p.hover('.reporting-statistics-panel button:has-text("查看出货明细")');await r.capture(p,'confirmed-reporting-link-'+w,out,'.reporting-page');
+ await p.snapshot();await p.click('xpath=//section[contains(@class,"reporting-approval-list-panel")]//tr[.//td[normalize-space(.)="EC-F8D7RX"]]//button[normalize-space(.)="查看详情"]');await r.ready(p);await r.scrollPage(p,'bottom');await r.capture(p,'confirmed-contract-empty-'+w,out,'.react-workspace');
+ await r.navigate(p,'/finance/reports');await r.readButton(p,'申报退税统计');await p.snapshot();await p.click('input[aria-label="状态"]');await r.ready(p);await r.capture(p,'confirmed-select-open-'+w,out,'.finance-page');await p.keyboard.press('Escape');await r.ready(p);
+}
+await fs.writeFile(r.dir+'/final-colors-confirmed.json',JSON.stringify(out,null,2));console.log({records:out.length});console.log((await p.snapshot()).slice(-150));
