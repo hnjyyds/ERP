@@ -1,0 +1,96 @@
+{
+  "route": "/finance/tax",
+  "value": "2026-12-12",
+  "build": "index-DnV-oDtP.js",
+  "views": [
+    {
+      "view": [
+        1440,
+        900
+      ],
+      "measure": {
+        "text": "2026-12-12",
+        "box": [
+          914.0390625,
+          281.6484375,
+          171.71875,
+          44
+        ],
+        "lines": [
+          295
+        ],
+        "heads": "核销单 状态 提醒 出运单 有效期 可退税 已退税"
+      },
+      "shot": "screenshots/finance-tax-due-date-1440.png"
+    },
+    {
+      "view": [
+        1280,
+        720
+      ],
+      "measure": {
+        "text": "2026-12-12",
+        "box": [
+          823.4296875,
+          281.6484375,
+          147.140625,
+          44
+        ],
+        "lines": [
+          295
+        ],
+        "heads": "核销单 状态 提醒 出运单 有效期 可退税 已退税"
+      },
+      "shot": "screenshots/finance-tax-due-date-1280.png"
+    },
+    {
+      "view": [
+        390,
+        844
+      ],
+      "measure": {
+        "text": "2026-12-12",
+        "box": [
+          330.8046875,
+          734.3984375,
+          53.9140625,
+          61
+        ],
+        "lines": [
+          747,
+          766
+        ],
+        "heads": "核销单 状态 提醒 出运单 有效期 可退税 已退税"
+      },
+      "shot": "screenshots/finance-tax-due-date-390.png"
+    }
+  ],
+  "mobileAfterScroll": {
+    "view": [
+      390,
+      844
+    ],
+    "measure": {
+      "text": "2026-12-12",
+      "box": [
+        244.8046875,
+        734.3984375,
+        298.71875,
+        795.3984375
+      ],
+      "host": [
+        31,
+        679.6953125,
+        359,
+        795.3984375
+      ],
+      "position": 86,
+      "limits": 124,
+      "lines": [
+        747,
+        766
+      ]
+    },
+    "shot": "screenshots/finance-tax-due-date-390-visible.png"
+  }
+}

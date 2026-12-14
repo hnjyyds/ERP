@@ -1,0 +1,4002 @@
+[
+  {
+    "batch": "B01",
+    "page": "商品资料",
+    "route": "/masterdata/products",
+    "id": "A02",
+    "action": "阅读标题、字段、按钮、说明",
+    "expected": "使用一致业务术语；无无意义重复标题、未翻译状态码；内部ID不替代姓名/编号。确有审计用途的ID可保留并说明用途"
+  },
+  {
+    "batch": "B01",
+    "page": "商品资料",
+    "route": "/masterdata/products",
+    "id": "A03",
+    "action": "区分列表统计与单条详情",
+    "expected": "统计注明范围、单位；全库数、筛选结果数、当前对象数不混用，例如有图商品件数与图片张数"
+  },
+  {
+    "batch": "B01",
+    "page": "商品资料",
+    "route": "/masterdata/products",
+    "id": "A06",
+    "action": "查看已完成、已关闭、停用对象",
+    "expected": "主标题和明细标题与状态一致；仍能执行被允许的只读查看；无需绕到别的模块找结果"
+  },
+  {
+    "batch": "B01",
+    "page": "商品资料",
+    "route": "/masterdata/products",
+    "id": "B02",
+    "action": "查看普通、聚焦、填写后的控件内容",
+    "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下"
+  },
+  {
+    "batch": "B01",
+    "page": "商品资料",
+    "route": "/masterdata/products",
+    "id": "B07",
+    "action": "查看复选框、单选框、开关与标签",
+    "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查"
+  },
+  {
+    "batch": "B01",
+    "page": "商品资料",
+    "route": "/masterdata/products",
+    "id": "B08",
+    "action": "用正常长度及较长测试文字观察字段/表格",
+    "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式"
+  },
+  {
+    "batch": "B01",
+    "page": "商品资料",
+    "route": "/masterdata/products",
+    "id": "C03",
+    "action": "打开下拉、搜索选择、选中、点击外部",
+    "expected": "选项可读可选；选中值保留；关联字段正确回填；没有残留空白标签或浮层遮挡"
+  },
+  {
+    "batch": "B01",
+    "page": "商品资料",
+    "route": "/masterdata/products",
+    "id": "C05",
+    "action": "打开日期、选择、通知、列设置浮层",
+    "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误"
+  },
+  {
+    "batch": "B01",
+    "page": "商品资料",
+    "route": "/masterdata/products",
+    "id": "C07",
+    "action": "横向滚到表格最后一列，纵向滚到最后一行",
+    "expected": "末列、行操作、分页可达；区分合理的表格局部滚动与整页被撑宽"
+  },
+  {
+    "batch": "B01",
+    "page": "商品资料",
+    "route": "/masterdata/products",
+    "id": "D01",
+    "action": "首次打开新增/编辑",
+    "expected": "标题与模式正确；新增从顶部开始；默认值合理；编辑加载的是当前记录"
+  },
+  {
+    "batch": "B01",
+    "page": "商品资料",
+    "route": "/masterdata/products",
+    "id": "D10",
+    "action": "点击取消、关闭、Escape并观察焦点",
+    "expected": "行为符合设计；退出后焦点合理返回；没有留下遮罩、锁滚动或无法操作的页面"
+  },
+  {
+    "batch": "B01",
+    "page": "商品资料",
+    "route": "/masterdata/products",
+    "id": "G01",
+    "action": "三档视口分别打开并操作同一目标区域",
+    "expected": "无整页无意横向溢出；换行有规则；手机单列/多列选择合理，不能只把桌面整体缩小"
+  },
+  {
+    "batch": "B01",
+    "page": "商品资料",
+    "route": "/masterdata/products",
+    "id": "G03",
+    "action": "用Tab、Shift+Tab、Enter、Escape操作代表性控件",
+    "expected": "焦点可见、顺序合理；弹窗焦点受控；关闭后可恢复操作；工具链疑点另记待复核"
+  },
+  {
+    "batch": "B01",
+    "page": "供应商资料",
+    "route": "/masterdata/suppliers",
+    "id": "A02",
+    "action": "阅读标题、字段、按钮、说明",
+    "expected": "使用一致业务术语；无无意义重复标题、未翻译状态码；内部ID不替代姓名/编号。确有审计用途的ID可保留并说明用途"
+  },
+  {
+    "batch": "B01",
+    "page": "供应商资料",
+    "route": "/masterdata/suppliers",
+    "id": "A03",
+    "action": "区分列表统计与单条详情",
+    "expected": "统计注明范围、单位；全库数、筛选结果数、当前对象数不混用，例如有图商品件数与图片张数"
+  },
+  {
+    "batch": "B01",
+    "page": "供应商资料",
+    "route": "/masterdata/suppliers",
+    "id": "B02",
+    "action": "查看普通、聚焦、填写后的控件内容",
+    "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下"
+  },
+  {
+    "batch": "B01",
+    "page": "供应商资料",
+    "route": "/masterdata/suppliers",
+    "id": "B07",
+    "action": "查看复选框、单选框、开关与标签",
+    "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查"
+  },
+  {
+    "batch": "B01",
+    "page": "供应商资料",
+    "route": "/masterdata/suppliers",
+    "id": "B08",
+    "action": "用正常长度及较长测试文字观察字段/表格",
+    "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式"
+  },
+  {
+    "batch": "B01",
+    "page": "供应商资料",
+    "route": "/masterdata/suppliers",
+    "id": "C03",
+    "action": "打开下拉、搜索选择、选中、点击外部",
+    "expected": "选项可读可选；选中值保留；关联字段正确回填；没有残留空白标签或浮层遮挡"
+  },
+  {
+    "batch": "B01",
+    "page": "供应商资料",
+    "route": "/masterdata/suppliers",
+    "id": "C05",
+    "action": "打开日期、选择、通知、列设置浮层",
+    "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误"
+  },
+  {
+    "batch": "B01",
+    "page": "供应商资料",
+    "route": "/masterdata/suppliers",
+    "id": "C06",
+    "action": "操作分页、每页条数、排序（存在时）",
+    "expected": "页码、总数、行顺序正确；变化后不会停在没有结果的失效页；无测试数据则记未测"
+  },
+  {
+    "batch": "B01",
+    "page": "供应商资料",
+    "route": "/masterdata/suppliers",
+    "id": "G01",
+    "action": "三档视口分别打开并操作同一目标区域",
+    "expected": "无整页无意横向溢出；换行有规则；手机单列/多列选择合理，不能只把桌面整体缩小"
+  },
+  {
+    "batch": "B01",
+    "page": "供应商资料",
+    "route": "/masterdata/suppliers",
+    "id": "G03",
+    "action": "用Tab、Shift+Tab、Enter、Escape操作代表性控件",
+    "expected": "焦点可见、顺序合理；弹窗焦点受控；关闭后可恢复操作；工具链疑点另记待复核"
+  },
+  {
+    "batch": "B01",
+    "page": "客户资料",
+    "route": "/masterdata/customers",
+    "id": "A02",
+    "action": "阅读标题、字段、按钮、说明",
+    "expected": "使用一致业务术语；无无意义重复标题、未翻译状态码；内部ID不替代姓名/编号。确有审计用途的ID可保留并说明用途"
+  },
+  {
+    "batch": "B01",
+    "page": "客户资料",
+    "route": "/masterdata/customers",
+    "id": "A03",
+    "action": "区分列表统计与单条详情",
+    "expected": "统计注明范围、单位；全库数、筛选结果数、当前对象数不混用，例如有图商品件数与图片张数"
+  },
+  {
+    "batch": "B01",
+    "page": "客户资料",
+    "route": "/masterdata/customers",
+    "id": "B02",
+    "action": "查看普通、聚焦、填写后的控件内容",
+    "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下"
+  },
+  {
+    "batch": "B01",
+    "page": "客户资料",
+    "route": "/masterdata/customers",
+    "id": "B07",
+    "action": "查看复选框、单选框、开关与标签",
+    "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查"
+  },
+  {
+    "batch": "B01",
+    "page": "客户资料",
+    "route": "/masterdata/customers",
+    "id": "B08",
+    "action": "用正常长度及较长测试文字观察字段/表格",
+    "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式"
+  },
+  {
+    "batch": "B01",
+    "page": "客户资料",
+    "route": "/masterdata/customers",
+    "id": "C03",
+    "action": "打开下拉、搜索选择、选中、点击外部",
+    "expected": "选项可读可选；选中值保留；关联字段正确回填；没有残留空白标签或浮层遮挡"
+  },
+  {
+    "batch": "B01",
+    "page": "客户资料",
+    "route": "/masterdata/customers",
+    "id": "C05",
+    "action": "打开日期、选择、通知、列设置浮层",
+    "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误"
+  },
+  {
+    "batch": "B01",
+    "page": "客户资料",
+    "route": "/masterdata/customers",
+    "id": "C06",
+    "action": "操作分页、每页条数、排序（存在时）",
+    "expected": "页码、总数、行顺序正确；变化后不会停在没有结果的失效页；无测试数据则记未测"
+  },
+  {
+    "batch": "B01",
+    "page": "客户资料",
+    "route": "/masterdata/customers",
+    "id": "G01",
+    "action": "三档视口分别打开并操作同一目标区域",
+    "expected": "无整页无意横向溢出；换行有规则；手机单列/多列选择合理，不能只把桌面整体缩小"
+  },
+  {
+    "batch": "B01",
+    "page": "客户资料",
+    "route": "/masterdata/customers",
+    "id": "G03",
+    "action": "用Tab、Shift+Tab、Enter、Escape操作代表性控件",
+    "expected": "焦点可见、顺序合理；弹窗焦点受控；关闭后可恢复操作；工具链疑点另记待复核"
+  },
+  {
+    "batch": "B01",
+    "page": "合作伙伴",
+    "route": "/masterdata/partners",
+    "id": "A02",
+    "action": "阅读标题、字段、按钮、说明",
+    "expected": "使用一致业务术语；无无意义重复标题、未翻译状态码；内部ID不替代姓名/编号。确有审计用途的ID可保留并说明用途"
+  },
+  {
+    "batch": "B01",
+    "page": "合作伙伴",
+    "route": "/masterdata/partners",
+    "id": "A03",
+    "action": "区分列表统计与单条详情",
+    "expected": "统计注明范围、单位；全库数、筛选结果数、当前对象数不混用，例如有图商品件数与图片张数"
+  },
+  {
+    "batch": "B01",
+    "page": "合作伙伴",
+    "route": "/masterdata/partners",
+    "id": "B02",
+    "action": "查看普通、聚焦、填写后的控件内容",
+    "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下"
+  },
+  {
+    "batch": "B01",
+    "page": "合作伙伴",
+    "route": "/masterdata/partners",
+    "id": "B07",
+    "action": "查看复选框、单选框、开关与标签",
+    "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查"
+  },
+  {
+    "batch": "B01",
+    "page": "合作伙伴",
+    "route": "/masterdata/partners",
+    "id": "B08",
+    "action": "用正常长度及较长测试文字观察字段/表格",
+    "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式"
+  },
+  {
+    "batch": "B01",
+    "page": "合作伙伴",
+    "route": "/masterdata/partners",
+    "id": "C03",
+    "action": "打开下拉、搜索选择、选中、点击外部",
+    "expected": "选项可读可选；选中值保留；关联字段正确回填；没有残留空白标签或浮层遮挡"
+  },
+  {
+    "batch": "B01",
+    "page": "合作伙伴",
+    "route": "/masterdata/partners",
+    "id": "C04",
+    "action": "选择开始/结束日期→查询→重置",
+    "expected": "日期范围显示与查询一致；中文月份/星期统一；分隔符居中；重置真正清空"
+  },
+  {
+    "batch": "B01",
+    "page": "合作伙伴",
+    "route": "/masterdata/partners",
+    "id": "C05",
+    "action": "打开日期、选择、通知、列设置浮层",
+    "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误"
+  },
+  {
+    "batch": "B01",
+    "page": "合作伙伴",
+    "route": "/masterdata/partners",
+    "id": "C06",
+    "action": "操作分页、每页条数、排序（存在时）",
+    "expected": "页码、总数、行顺序正确；变化后不会停在没有结果的失效页；无测试数据则记未测"
+  },
+  {
+    "batch": "B01",
+    "page": "合作伙伴",
+    "route": "/masterdata/partners",
+    "id": "G01",
+    "action": "三档视口分别打开并操作同一目标区域",
+    "expected": "无整页无意横向溢出；换行有规则；手机单列/多列选择合理，不能只把桌面整体缩小"
+  },
+  {
+    "batch": "B01",
+    "page": "合作伙伴",
+    "route": "/masterdata/partners",
+    "id": "G03",
+    "action": "用Tab、Shift+Tab、Enter、Escape操作代表性控件",
+    "expected": "焦点可见、顺序合理；弹窗焦点受控；关闭后可恢复操作；工具链疑点另记待复核"
+  },
+  {
+    "batch": "B01",
+    "page": "单证资料",
+    "route": "/masterdata/document-parties",
+    "id": "A02",
+    "action": "阅读标题、字段、按钮、说明",
+    "expected": "使用一致业务术语；无无意义重复标题、未翻译状态码；内部ID不替代姓名/编号。确有审计用途的ID可保留并说明用途"
+  },
+  {
+    "batch": "B01",
+    "page": "单证资料",
+    "route": "/masterdata/document-parties",
+    "id": "A03",
+    "action": "区分列表统计与单条详情",
+    "expected": "统计注明范围、单位；全库数、筛选结果数、当前对象数不混用，例如有图商品件数与图片张数"
+  },
+  {
+    "batch": "B01",
+    "page": "单证资料",
+    "route": "/masterdata/document-parties",
+    "id": "B02",
+    "action": "查看普通、聚焦、填写后的控件内容",
+    "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下"
+  },
+  {
+    "batch": "B01",
+    "page": "单证资料",
+    "route": "/masterdata/document-parties",
+    "id": "B07",
+    "action": "查看复选框、单选框、开关与标签",
+    "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查"
+  },
+  {
+    "batch": "B01",
+    "page": "单证资料",
+    "route": "/masterdata/document-parties",
+    "id": "B08",
+    "action": "用正常长度及较长测试文字观察字段/表格",
+    "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式"
+  },
+  {
+    "batch": "B01",
+    "page": "单证资料",
+    "route": "/masterdata/document-parties",
+    "id": "C04",
+    "action": "选择开始/结束日期→查询→重置",
+    "expected": "日期范围显示与查询一致；中文月份/星期统一；分隔符居中；重置真正清空"
+  },
+  {
+    "batch": "B01",
+    "page": "单证资料",
+    "route": "/masterdata/document-parties",
+    "id": "C05",
+    "action": "打开日期、选择、通知、列设置浮层",
+    "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误"
+  },
+  {
+    "batch": "B01",
+    "page": "单证资料",
+    "route": "/masterdata/document-parties",
+    "id": "C06",
+    "action": "操作分页、每页条数、排序（存在时）",
+    "expected": "页码、总数、行顺序正确；变化后不会停在没有结果的失效页；无测试数据则记未测"
+  },
+  {
+    "batch": "B01",
+    "page": "单证资料",
+    "route": "/masterdata/document-parties",
+    "id": "G01",
+    "action": "三档视口分别打开并操作同一目标区域",
+    "expected": "无整页无意横向溢出；换行有规则；手机单列/多列选择合理，不能只把桌面整体缩小"
+  },
+  {
+    "batch": "B01",
+    "page": "单证资料",
+    "route": "/masterdata/document-parties",
+    "id": "G03",
+    "action": "用Tab、Shift+Tab、Enter、Escape操作代表性控件",
+    "expected": "焦点可见、顺序合理；弹窗焦点受控；关闭后可恢复操作；工具链疑点另记待复核"
+  },
+  {
+    "batch": "B01",
+    "page": "出口合同",
+    "route": "/sales/contracts",
+    "id": "A02",
+    "action": "阅读标题、字段、按钮、说明",
+    "expected": "使用一致业务术语；无无意义重复标题、未翻译状态码；内部ID不替代姓名/编号。确有审计用途的ID可保留并说明用途"
+  },
+  {
+    "batch": "B01",
+    "page": "出口合同",
+    "route": "/sales/contracts",
+    "id": "A03",
+    "action": "区分列表统计与单条详情",
+    "expected": "统计注明范围、单位；全库数、筛选结果数、当前对象数不混用，例如有图商品件数与图片张数"
+  },
+  {
+    "batch": "B01",
+    "page": "出口合同",
+    "route": "/sales/contracts",
+    "id": "B02",
+    "action": "查看普通、聚焦、填写后的控件内容",
+    "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下"
+  },
+  {
+    "batch": "B01",
+    "page": "出口合同",
+    "route": "/sales/contracts",
+    "id": "B07",
+    "action": "查看复选框、单选框、开关与标签",
+    "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查"
+  },
+  {
+    "batch": "B01",
+    "page": "出口合同",
+    "route": "/sales/contracts",
+    "id": "B08",
+    "action": "用正常长度及较长测试文字观察字段/表格",
+    "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式"
+  },
+  {
+    "batch": "B01",
+    "page": "出口合同",
+    "route": "/sales/contracts",
+    "id": "C03",
+    "action": "打开下拉、搜索选择、选中、点击外部",
+    "expected": "选项可读可选；选中值保留；关联字段正确回填；没有残留空白标签或浮层遮挡"
+  },
+  {
+    "batch": "B01",
+    "page": "出口合同",
+    "route": "/sales/contracts",
+    "id": "C04",
+    "action": "选择开始/结束日期→查询→重置",
+    "expected": "日期范围显示与查询一致；中文月份/星期统一；分隔符居中；重置真正清空"
+  },
+  {
+    "batch": "B01",
+    "page": "出口合同",
+    "route": "/sales/contracts",
+    "id": "C05",
+    "action": "打开日期、选择、通知、列设置浮层",
+    "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误"
+  },
+  {
+    "batch": "B01",
+    "page": "出口合同",
+    "route": "/sales/contracts",
+    "id": "C06",
+    "action": "操作分页、每页条数、排序（存在时）",
+    "expected": "页码、总数、行顺序正确；变化后不会停在没有结果的失效页；无测试数据则记未测"
+  },
+  {
+    "batch": "B01",
+    "page": "出口合同",
+    "route": "/sales/contracts",
+    "id": "D01",
+    "action": "首次打开新增/编辑",
+    "expected": "标题与模式正确；新增从顶部开始；默认值合理；编辑加载的是当前记录"
+  },
+  {
+    "batch": "B01",
+    "page": "出口合同",
+    "route": "/sales/contracts",
+    "id": "D10",
+    "action": "点击取消、关闭、Escape并观察焦点",
+    "expected": "行为符合设计；退出后焦点合理返回；没有留下遮罩、锁滚动或无法操作的页面"
+  },
+  {
+    "batch": "B01",
+    "page": "出口合同",
+    "route": "/sales/contracts",
+    "id": "G01",
+    "action": "三档视口分别打开并操作同一目标区域",
+    "expected": "无整页无意横向溢出；换行有规则；手机单列/多列选择合理，不能只把桌面整体缩小"
+  },
+  {
+    "batch": "B01",
+    "page": "出口合同",
+    "route": "/sales/contracts",
+    "id": "G03",
+    "action": "用Tab、Shift+Tab、Enter、Escape操作代表性控件",
+    "expected": "焦点可见、顺序合理；弹窗焦点受控；关闭后可恢复操作；工具链疑点另记待复核"
+  },
+  {
+    "batch": "B01",
+    "page": "采购合同",
+    "route": "/purchase/contracts",
+    "id": "A02",
+    "action": "阅读标题、字段、按钮、说明",
+    "expected": "使用一致业务术语；无无意义重复标题、未翻译状态码；内部ID不替代姓名/编号。确有审计用途的ID可保留并说明用途"
+  },
+  {
+    "batch": "B01",
+    "page": "采购合同",
+    "route": "/purchase/contracts",
+    "id": "A03",
+    "action": "区分列表统计与单条详情",
+    "expected": "统计注明范围、单位；全库数、筛选结果数、当前对象数不混用，例如有图商品件数与图片张数"
+  },
+  {
+    "batch": "B01",
+    "page": "采购合同",
+    "route": "/purchase/contracts",
+    "id": "B02",
+    "action": "查看普通、聚焦、填写后的控件内容",
+    "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下"
+  },
+  {
+    "batch": "B01",
+    "page": "采购合同",
+    "route": "/purchase/contracts",
+    "id": "B07",
+    "action": "查看复选框、单选框、开关与标签",
+    "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查"
+  },
+  {
+    "batch": "B01",
+    "page": "采购合同",
+    "route": "/purchase/contracts",
+    "id": "B08",
+    "action": "用正常长度及较长测试文字观察字段/表格",
+    "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式"
+  },
+  {
+    "batch": "B01",
+    "page": "采购合同",
+    "route": "/purchase/contracts",
+    "id": "C03",
+    "action": "打开下拉、搜索选择、选中、点击外部",
+    "expected": "选项可读可选；选中值保留；关联字段正确回填；没有残留空白标签或浮层遮挡"
+  },
+  {
+    "batch": "B01",
+    "page": "采购合同",
+    "route": "/purchase/contracts",
+    "id": "C04",
+    "action": "选择开始/结束日期→查询→重置",
+    "expected": "日期范围显示与查询一致；中文月份/星期统一；分隔符居中；重置真正清空"
+  },
+  {
+    "batch": "B01",
+    "page": "采购合同",
+    "route": "/purchase/contracts",
+    "id": "C05",
+    "action": "打开日期、选择、通知、列设置浮层",
+    "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误"
+  },
+  {
+    "batch": "B01",
+    "page": "采购合同",
+    "route": "/purchase/contracts",
+    "id": "C06",
+    "action": "操作分页、每页条数、排序（存在时）",
+    "expected": "页码、总数、行顺序正确；变化后不会停在没有结果的失效页；无测试数据则记未测"
+  },
+  {
+    "batch": "B01",
+    "page": "采购合同",
+    "route": "/purchase/contracts",
+    "id": "C08",
+    "action": "点击不同状态记录的编号/查看入口",
+    "expected": "进入正确对象；已完成状态也保留允许的查看入口，不只有空操作列"
+  },
+  {
+    "batch": "B01",
+    "page": "采购合同",
+    "route": "/purchase/contracts",
+    "id": "D01",
+    "action": "首次打开新增/编辑",
+    "expected": "标题与模式正确；新增从顶部开始；默认值合理；编辑加载的是当前记录"
+  },
+  {
+    "batch": "B01",
+    "page": "采购合同",
+    "route": "/purchase/contracts",
+    "id": "D10",
+    "action": "点击取消、关闭、Escape并观察焦点",
+    "expected": "行为符合设计；退出后焦点合理返回；没有留下遮罩、锁滚动或无法操作的页面"
+  },
+  {
+    "batch": "B01",
+    "page": "采购合同",
+    "route": "/purchase/contracts",
+    "id": "G01",
+    "action": "三档视口分别打开并操作同一目标区域",
+    "expected": "无整页无意横向溢出；换行有规则；手机单列/多列选择合理，不能只把桌面整体缩小"
+  },
+  {
+    "batch": "B01",
+    "page": "采购合同",
+    "route": "/purchase/contracts",
+    "id": "G03",
+    "action": "用Tab、Shift+Tab、Enter、Escape操作代表性控件",
+    "expected": "焦点可见、顺序合理；弹窗焦点受控；关闭后可恢复操作；工具链疑点另记待复核"
+  },
+  {
+    "batch": "B01",
+    "page": "出口报价",
+    "route": "/sales/quotations",
+    "id": "A02",
+    "action": "阅读标题、字段、按钮、说明",
+    "expected": "使用一致业务术语；无无意义重复标题、未翻译状态码；内部ID不替代姓名/编号。确有审计用途的ID可保留并说明用途"
+  },
+  {
+    "batch": "B01",
+    "page": "出口报价",
+    "route": "/sales/quotations",
+    "id": "A03",
+    "action": "区分列表统计与单条详情",
+    "expected": "统计注明范围、单位；全库数、筛选结果数、当前对象数不混用，例如有图商品件数与图片张数"
+  },
+  {
+    "batch": "B01",
+    "page": "出口报价",
+    "route": "/sales/quotations",
+    "id": "B02",
+    "action": "查看普通、聚焦、填写后的控件内容",
+    "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下"
+  },
+  {
+    "batch": "B01",
+    "page": "出口报价",
+    "route": "/sales/quotations",
+    "id": "B07",
+    "action": "查看复选框、单选框、开关与标签",
+    "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查"
+  },
+  {
+    "batch": "B01",
+    "page": "出口报价",
+    "route": "/sales/quotations",
+    "id": "B08",
+    "action": "用正常长度及较长测试文字观察字段/表格",
+    "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式"
+  },
+  {
+    "batch": "B01",
+    "page": "出口报价",
+    "route": "/sales/quotations",
+    "id": "C03",
+    "action": "打开下拉、搜索选择、选中、点击外部",
+    "expected": "选项可读可选；选中值保留；关联字段正确回填；没有残留空白标签或浮层遮挡"
+  },
+  {
+    "batch": "B01",
+    "page": "出口报价",
+    "route": "/sales/quotations",
+    "id": "C04",
+    "action": "选择开始/结束日期→查询→重置",
+    "expected": "日期范围显示与查询一致；中文月份/星期统一；分隔符居中；重置真正清空"
+  },
+  {
+    "batch": "B01",
+    "page": "出口报价",
+    "route": "/sales/quotations",
+    "id": "C05",
+    "action": "打开日期、选择、通知、列设置浮层",
+    "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误"
+  },
+  {
+    "batch": "B01",
+    "page": "出口报价",
+    "route": "/sales/quotations",
+    "id": "C06",
+    "action": "操作分页、每页条数、排序（存在时）",
+    "expected": "页码、总数、行顺序正确；变化后不会停在没有结果的失效页；无测试数据则记未测"
+  },
+  {
+    "batch": "B01",
+    "page": "出口报价",
+    "route": "/sales/quotations",
+    "id": "C07",
+    "action": "横向滚到表格最后一列，纵向滚到最后一行",
+    "expected": "末列、行操作、分页可达；区分合理的表格局部滚动与整页被撑宽"
+  },
+  {
+    "batch": "B01",
+    "page": "出口报价",
+    "route": "/sales/quotations",
+    "id": "C08",
+    "action": "点击不同状态记录的编号/查看入口",
+    "expected": "进入正确对象；已完成状态也保留允许的查看入口，不只有空操作列"
+  },
+  {
+    "batch": "B01",
+    "page": "出口报价",
+    "route": "/sales/quotations",
+    "id": "D01",
+    "action": "首次打开新增/编辑",
+    "expected": "标题与模式正确；新增从顶部开始；默认值合理；编辑加载的是当前记录"
+  },
+  {
+    "batch": "B01",
+    "page": "出口报价",
+    "route": "/sales/quotations",
+    "id": "D10",
+    "action": "点击取消、关闭、Escape并观察焦点",
+    "expected": "行为符合设计；退出后焦点合理返回；没有留下遮罩、锁滚动或无法操作的页面"
+  },
+  {
+    "batch": "B01",
+    "page": "出口报价",
+    "route": "/sales/quotations",
+    "id": "G01",
+    "action": "三档视口分别打开并操作同一目标区域",
+    "expected": "无整页无意横向溢出；换行有规则；手机单列/多列选择合理，不能只把桌面整体缩小"
+  },
+  {
+    "batch": "B01",
+    "page": "出口报价",
+    "route": "/sales/quotations",
+    "id": "G03",
+    "action": "用Tab、Shift+Tab、Enter、Escape操作代表性控件",
+    "expected": "焦点可见、顺序合理；弹窗焦点受控；关闭后可恢复操作；工具链疑点另记待复核"
+  },
+  {
+    "batch": "B01",
+    "page": "出货明细",
+    "route": "/sales/shipments",
+    "id": "A02",
+    "action": "阅读标题、字段、按钮、说明",
+    "expected": "使用一致业务术语；无无意义重复标题、未翻译状态码；内部ID不替代姓名/编号。确有审计用途的ID可保留并说明用途"
+  },
+  {
+    "batch": "B01",
+    "page": "出货明细",
+    "route": "/sales/shipments",
+    "id": "A03",
+    "action": "区分列表统计与单条详情",
+    "expected": "统计注明范围、单位；全库数、筛选结果数、当前对象数不混用，例如有图商品件数与图片张数"
+  },
+  {
+    "batch": "B01",
+    "page": "出货明细",
+    "route": "/sales/shipments",
+    "id": "B02",
+    "action": "查看普通、聚焦、填写后的控件内容",
+    "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下"
+  },
+  {
+    "batch": "B01",
+    "page": "出货明细",
+    "route": "/sales/shipments",
+    "id": "B07",
+    "action": "查看复选框、单选框、开关与标签",
+    "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查"
+  },
+  {
+    "batch": "B01",
+    "page": "出货明细",
+    "route": "/sales/shipments",
+    "id": "B08",
+    "action": "用正常长度及较长测试文字观察字段/表格",
+    "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式"
+  },
+  {
+    "batch": "B01",
+    "page": "出货明细",
+    "route": "/sales/shipments",
+    "id": "C03",
+    "action": "打开下拉、搜索选择、选中、点击外部",
+    "expected": "选项可读可选；选中值保留；关联字段正确回填；没有残留空白标签或浮层遮挡"
+  },
+  {
+    "batch": "B01",
+    "page": "出货明细",
+    "route": "/sales/shipments",
+    "id": "C04",
+    "action": "选择开始/结束日期→查询→重置",
+    "expected": "日期范围显示与查询一致；中文月份/星期统一；分隔符居中；重置真正清空"
+  },
+  {
+    "batch": "B01",
+    "page": "出货明细",
+    "route": "/sales/shipments",
+    "id": "C05",
+    "action": "打开日期、选择、通知、列设置浮层",
+    "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误"
+  },
+  {
+    "batch": "B01",
+    "page": "出货明细",
+    "route": "/sales/shipments",
+    "id": "C06",
+    "action": "操作分页、每页条数、排序（存在时）",
+    "expected": "页码、总数、行顺序正确；变化后不会停在没有结果的失效页；无测试数据则记未测"
+  },
+  {
+    "batch": "B01",
+    "page": "出货明细",
+    "route": "/sales/shipments",
+    "id": "C08",
+    "action": "点击不同状态记录的编号/查看入口",
+    "expected": "进入正确对象；已完成状态也保留允许的查看入口，不只有空操作列"
+  },
+  {
+    "batch": "B01",
+    "page": "出货明细",
+    "route": "/sales/shipments",
+    "id": "D01",
+    "action": "首次打开新增/编辑",
+    "expected": "标题与模式正确；新增从顶部开始；默认值合理；编辑加载的是当前记录"
+  },
+  {
+    "batch": "B01",
+    "page": "出货明细",
+    "route": "/sales/shipments",
+    "id": "D10",
+    "action": "点击取消、关闭、Escape并观察焦点",
+    "expected": "行为符合设计；退出后焦点合理返回；没有留下遮罩、锁滚动或无法操作的页面"
+  },
+  {
+    "batch": "B01",
+    "page": "出货明细",
+    "route": "/sales/shipments",
+    "id": "G01",
+    "action": "三档视口分别打开并操作同一目标区域",
+    "expected": "无整页无意横向溢出；换行有规则；手机单列/多列选择合理，不能只把桌面整体缩小"
+  },
+  {
+    "batch": "B01",
+    "page": "出货明细",
+    "route": "/sales/shipments",
+    "id": "G03",
+    "action": "用Tab、Shift+Tab、Enter、Escape操作代表性控件",
+    "expected": "焦点可见、顺序合理；弹窗焦点受控；关闭后可恢复操作；工具链疑点另记待复核"
+  },
+  {
+    "batch": "B01",
+    "page": "采购询价",
+    "route": "/purchase/inquiries",
+    "id": "A02",
+    "action": "阅读标题、字段、按钮、说明",
+    "expected": "使用一致业务术语；无无意义重复标题、未翻译状态码；内部ID不替代姓名/编号。确有审计用途的ID可保留并说明用途"
+  },
+  {
+    "batch": "B01",
+    "page": "采购询价",
+    "route": "/purchase/inquiries",
+    "id": "A03",
+    "action": "区分列表统计与单条详情",
+    "expected": "统计注明范围、单位；全库数、筛选结果数、当前对象数不混用，例如有图商品件数与图片张数"
+  },
+  {
+    "batch": "B01",
+    "page": "采购询价",
+    "route": "/purchase/inquiries",
+    "id": "B02",
+    "action": "查看普通、聚焦、填写后的控件内容",
+    "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下"
+  },
+  {
+    "batch": "B01",
+    "page": "采购询价",
+    "route": "/purchase/inquiries",
+    "id": "B07",
+    "action": "查看复选框、单选框、开关与标签",
+    "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查"
+  },
+  {
+    "batch": "B01",
+    "page": "采购询价",
+    "route": "/purchase/inquiries",
+    "id": "B08",
+    "action": "用正常长度及较长测试文字观察字段/表格",
+    "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式"
+  },
+  {
+    "batch": "B01",
+    "page": "采购询价",
+    "route": "/purchase/inquiries",
+    "id": "C03",
+    "action": "打开下拉、搜索选择、选中、点击外部",
+    "expected": "选项可读可选；选中值保留；关联字段正确回填；没有残留空白标签或浮层遮挡"
+  },
+  {
+    "batch": "B01",
+    "page": "采购询价",
+    "route": "/purchase/inquiries",
+    "id": "C04",
+    "action": "选择开始/结束日期→查询→重置",
+    "expected": "日期范围显示与查询一致；中文月份/星期统一；分隔符居中；重置真正清空"
+  },
+  {
+    "batch": "B01",
+    "page": "采购询价",
+    "route": "/purchase/inquiries",
+    "id": "C05",
+    "action": "打开日期、选择、通知、列设置浮层",
+    "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误"
+  },
+  {
+    "batch": "B01",
+    "page": "采购询价",
+    "route": "/purchase/inquiries",
+    "id": "C06",
+    "action": "操作分页、每页条数、排序（存在时）",
+    "expected": "页码、总数、行顺序正确；变化后不会停在没有结果的失效页；无测试数据则记未测"
+  },
+  {
+    "batch": "B01",
+    "page": "采购询价",
+    "route": "/purchase/inquiries",
+    "id": "C07",
+    "action": "横向滚到表格最后一列，纵向滚到最后一行",
+    "expected": "末列、行操作、分页可达；区分合理的表格局部滚动与整页被撑宽"
+  },
+  {
+    "batch": "B01",
+    "page": "采购询价",
+    "route": "/purchase/inquiries",
+    "id": "C08",
+    "action": "点击不同状态记录的编号/查看入口",
+    "expected": "进入正确对象；已完成状态也保留允许的查看入口，不只有空操作列"
+  },
+  {
+    "batch": "B01",
+    "page": "采购询价",
+    "route": "/purchase/inquiries",
+    "id": "D01",
+    "action": "首次打开新增/编辑",
+    "expected": "标题与模式正确；新增从顶部开始；默认值合理；编辑加载的是当前记录"
+  },
+  {
+    "batch": "B01",
+    "page": "采购询价",
+    "route": "/purchase/inquiries",
+    "id": "D10",
+    "action": "点击取消、关闭、Escape并观察焦点",
+    "expected": "行为符合设计；退出后焦点合理返回；没有留下遮罩、锁滚动或无法操作的页面"
+  },
+  {
+    "batch": "B01",
+    "page": "采购询价",
+    "route": "/purchase/inquiries",
+    "id": "G01",
+    "action": "三档视口分别打开并操作同一目标区域",
+    "expected": "无整页无意横向溢出；换行有规则；手机单列/多列选择合理，不能只把桌面整体缩小"
+  },
+  {
+    "batch": "B01",
+    "page": "采购询价",
+    "route": "/purchase/inquiries",
+    "id": "G03",
+    "action": "用Tab、Shift+Tab、Enter、Escape操作代表性控件",
+    "expected": "焦点可见、顺序合理；弹窗焦点受控；关闭后可恢复操作；工具链疑点另记待复核"
+  },
+  {
+    "batch": "B01",
+    "page": "开票通知",
+    "route": "/purchase/invoice-notices",
+    "id": "A02",
+    "action": "阅读标题、字段、按钮、说明",
+    "expected": "使用一致业务术语；无无意义重复标题、未翻译状态码；内部ID不替代姓名/编号。确有审计用途的ID可保留并说明用途"
+  },
+  {
+    "batch": "B01",
+    "page": "开票通知",
+    "route": "/purchase/invoice-notices",
+    "id": "A03",
+    "action": "区分列表统计与单条详情",
+    "expected": "统计注明范围、单位；全库数、筛选结果数、当前对象数不混用，例如有图商品件数与图片张数"
+  },
+  {
+    "batch": "B01",
+    "page": "开票通知",
+    "route": "/purchase/invoice-notices",
+    "id": "B02",
+    "action": "查看普通、聚焦、填写后的控件内容",
+    "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下"
+  },
+  {
+    "batch": "B01",
+    "page": "开票通知",
+    "route": "/purchase/invoice-notices",
+    "id": "B07",
+    "action": "查看复选框、单选框、开关与标签",
+    "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查"
+  },
+  {
+    "batch": "B01",
+    "page": "开票通知",
+    "route": "/purchase/invoice-notices",
+    "id": "B08",
+    "action": "用正常长度及较长测试文字观察字段/表格",
+    "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式"
+  },
+  {
+    "batch": "B01",
+    "page": "开票通知",
+    "route": "/purchase/invoice-notices",
+    "id": "C03",
+    "action": "打开下拉、搜索选择、选中、点击外部",
+    "expected": "选项可读可选；选中值保留；关联字段正确回填；没有残留空白标签或浮层遮挡"
+  },
+  {
+    "batch": "B01",
+    "page": "开票通知",
+    "route": "/purchase/invoice-notices",
+    "id": "C04",
+    "action": "选择开始/结束日期→查询→重置",
+    "expected": "日期范围显示与查询一致；中文月份/星期统一；分隔符居中；重置真正清空"
+  },
+  {
+    "batch": "B01",
+    "page": "开票通知",
+    "route": "/purchase/invoice-notices",
+    "id": "C05",
+    "action": "打开日期、选择、通知、列设置浮层",
+    "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误"
+  },
+  {
+    "batch": "B01",
+    "page": "开票通知",
+    "route": "/purchase/invoice-notices",
+    "id": "C06",
+    "action": "操作分页、每页条数、排序（存在时）",
+    "expected": "页码、总数、行顺序正确；变化后不会停在没有结果的失效页；无测试数据则记未测"
+  },
+  {
+    "batch": "B01",
+    "page": "开票通知",
+    "route": "/purchase/invoice-notices",
+    "id": "D01",
+    "action": "首次打开新增/编辑",
+    "expected": "标题与模式正确；新增从顶部开始；默认值合理；编辑加载的是当前记录"
+  },
+  {
+    "batch": "B01",
+    "page": "开票通知",
+    "route": "/purchase/invoice-notices",
+    "id": "D10",
+    "action": "点击取消、关闭、Escape并观察焦点",
+    "expected": "行为符合设计；退出后焦点合理返回；没有留下遮罩、锁滚动或无法操作的页面"
+  },
+  {
+    "batch": "B01",
+    "page": "开票通知",
+    "route": "/purchase/invoice-notices",
+    "id": "G01",
+    "action": "三档视口分别打开并操作同一目标区域",
+    "expected": "无整页无意横向溢出；换行有规则；手机单列/多列选择合理，不能只把桌面整体缩小"
+  },
+  {
+    "batch": "B01",
+    "page": "开票通知",
+    "route": "/purchase/invoice-notices",
+    "id": "G03",
+    "action": "用Tab、Shift+Tab、Enter、Escape操作代表性控件",
+    "expected": "焦点可见、顺序合理；弹窗焦点受控；关闭后可恢复操作；工具链疑点另记待复核"
+  },
+  {
+    "batch": "B02",
+    "page": "QC 中心",
+    "route": "/quality/inspections",
+    "id": "A02",
+    "action": "阅读标题、字段、按钮、说明",
+    "expected": "使用一致业务术语；无无意义重复标题、未翻译状态码；内部ID不替代姓名/编号。确有审计用途的ID可保留并说明用途"
+  },
+  {
+    "batch": "B02",
+    "page": "QC 中心",
+    "route": "/quality/inspections",
+    "id": "A03",
+    "action": "区分列表统计与单条详情",
+    "expected": "统计注明范围、单位；全库数、筛选结果数、当前对象数不混用，例如有图商品件数与图片张数"
+  },
+  {
+    "batch": "B02",
+    "page": "QC 中心",
+    "route": "/quality/inspections",
+    "id": "B02",
+    "action": "查看普通、聚焦、填写后的控件内容",
+    "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下"
+  },
+  {
+    "batch": "B02",
+    "page": "QC 中心",
+    "route": "/quality/inspections",
+    "id": "B07",
+    "action": "查看复选框、单选框、开关与标签",
+    "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查"
+  },
+  {
+    "batch": "B02",
+    "page": "QC 中心",
+    "route": "/quality/inspections",
+    "id": "B08",
+    "action": "用正常长度及较长测试文字观察字段/表格",
+    "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式"
+  },
+  {
+    "batch": "B02",
+    "page": "QC 中心",
+    "route": "/quality/inspections",
+    "id": "C03",
+    "action": "打开下拉、搜索选择、选中、点击外部",
+    "expected": "选项可读可选；选中值保留；关联字段正确回填；没有残留空白标签或浮层遮挡"
+  },
+  {
+    "batch": "B02",
+    "page": "QC 中心",
+    "route": "/quality/inspections",
+    "id": "C05",
+    "action": "打开日期、选择、通知、列设置浮层",
+    "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误"
+  },
+  {
+    "batch": "B02",
+    "page": "QC 中心",
+    "route": "/quality/inspections",
+    "id": "C06",
+    "action": "操作分页、每页条数、排序（存在时）",
+    "expected": "页码、总数、行顺序正确；变化后不会停在没有结果的失效页；无测试数据则记未测"
+  },
+  {
+    "batch": "B02",
+    "page": "QC 中心",
+    "route": "/quality/inspections",
+    "id": "C08",
+    "action": "点击不同状态记录的编号/查看入口",
+    "expected": "进入正确对象；已完成状态也保留允许的查看入口，不只有空操作列"
+  },
+  {
+    "batch": "B02",
+    "page": "QC 中心",
+    "route": "/quality/inspections",
+    "id": "D01",
+    "action": "首次打开新增/编辑",
+    "expected": "标题与模式正确；新增从顶部开始；默认值合理；编辑加载的是当前记录"
+  },
+  {
+    "batch": "B02",
+    "page": "QC 中心",
+    "route": "/quality/inspections",
+    "id": "D10",
+    "action": "点击取消、关闭、Escape并观察焦点",
+    "expected": "行为符合设计；退出后焦点合理返回；没有留下遮罩、锁滚动或无法操作的页面"
+  },
+  {
+    "batch": "B02",
+    "page": "QC 中心",
+    "route": "/quality/inspections",
+    "id": "G01",
+    "action": "三档视口分别打开并操作同一目标区域",
+    "expected": "无整页无意横向溢出；换行有规则；手机单列/多列选择合理，不能只把桌面整体缩小"
+  },
+  {
+    "batch": "B02",
+    "page": "QC 中心",
+    "route": "/quality/inspections",
+    "id": "G03",
+    "action": "用Tab、Shift+Tab、Enter、Escape操作代表性控件",
+    "expected": "焦点可见、顺序合理；弹窗焦点受控；关闭后可恢复操作；工具链疑点另记待复核"
+  },
+  {
+    "batch": "B02",
+    "page": "我的 QC 任务",
+    "route": "/quality/tasks",
+    "id": "A02",
+    "action": "阅读标题、字段、按钮、说明",
+    "expected": "使用一致业务术语；无无意义重复标题、未翻译状态码；内部ID不替代姓名/编号。确有审计用途的ID可保留并说明用途"
+  },
+  {
+    "batch": "B02",
+    "page": "我的 QC 任务",
+    "route": "/quality/tasks",
+    "id": "A03",
+    "action": "区分列表统计与单条详情",
+    "expected": "统计注明范围、单位；全库数、筛选结果数、当前对象数不混用，例如有图商品件数与图片张数"
+  },
+  {
+    "batch": "B02",
+    "page": "我的 QC 任务",
+    "route": "/quality/tasks",
+    "id": "B02",
+    "action": "查看普通、聚焦、填写后的控件内容",
+    "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下"
+  },
+  {
+    "batch": "B02",
+    "page": "我的 QC 任务",
+    "route": "/quality/tasks",
+    "id": "B07",
+    "action": "查看复选框、单选框、开关与标签",
+    "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查"
+  },
+  {
+    "batch": "B02",
+    "page": "我的 QC 任务",
+    "route": "/quality/tasks",
+    "id": "B08",
+    "action": "用正常长度及较长测试文字观察字段/表格",
+    "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式"
+  },
+  {
+    "batch": "B02",
+    "page": "我的 QC 任务",
+    "route": "/quality/tasks",
+    "id": "C05",
+    "action": "打开日期、选择、通知、列设置浮层",
+    "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误"
+  },
+  {
+    "batch": "B02",
+    "page": "我的 QC 任务",
+    "route": "/quality/tasks",
+    "id": "C06",
+    "action": "操作分页、每页条数、排序（存在时）",
+    "expected": "页码、总数、行顺序正确；变化后不会停在没有结果的失效页；无测试数据则记未测"
+  },
+  {
+    "batch": "B02",
+    "page": "我的 QC 任务",
+    "route": "/quality/tasks",
+    "id": "C08",
+    "action": "点击不同状态记录的编号/查看入口",
+    "expected": "进入正确对象；已完成状态也保留允许的查看入口，不只有空操作列"
+  },
+  {
+    "batch": "B02",
+    "page": "我的 QC 任务",
+    "route": "/quality/tasks",
+    "id": "D10",
+    "action": "点击取消、关闭、Escape并观察焦点",
+    "expected": "行为符合设计；退出后焦点合理返回；没有留下遮罩、锁滚动或无法操作的页面"
+  },
+  {
+    "batch": "B02",
+    "page": "我的 QC 任务",
+    "route": "/quality/tasks",
+    "id": "G01",
+    "action": "三档视口分别打开并操作同一目标区域",
+    "expected": "无整页无意横向溢出；换行有规则；手机单列/多列选择合理，不能只把桌面整体缩小"
+  },
+  {
+    "batch": "B02",
+    "page": "我的 QC 任务",
+    "route": "/quality/tasks",
+    "id": "G03",
+    "action": "用Tab、Shift+Tab、Enter、Escape操作代表性控件",
+    "expected": "焦点可见、顺序合理；弹窗焦点受控；关闭后可恢复操作；工具链疑点另记待复核"
+  },
+  {
+    "batch": "B02",
+    "page": "跟单中心",
+    "route": "/purchase/followup",
+    "id": "A02",
+    "action": "阅读标题、字段、按钮、说明",
+    "expected": "使用一致业务术语；无无意义重复标题、未翻译状态码；内部ID不替代姓名/编号。确有审计用途的ID可保留并说明用途"
+  },
+  {
+    "batch": "B02",
+    "page": "跟单中心",
+    "route": "/purchase/followup",
+    "id": "A06",
+    "action": "查看已完成、已关闭、停用对象",
+    "expected": "主标题和明细标题与状态一致；仍能执行被允许的只读查看；无需绕到别的模块找结果"
+  },
+  {
+    "batch": "B02",
+    "page": "跟单中心",
+    "route": "/purchase/followup",
+    "id": "B02",
+    "action": "查看普通、聚焦、填写后的控件内容",
+    "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下"
+  },
+  {
+    "batch": "B02",
+    "page": "跟单中心",
+    "route": "/purchase/followup",
+    "id": "B07",
+    "action": "查看复选框、单选框、开关与标签",
+    "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查"
+  },
+  {
+    "batch": "B02",
+    "page": "跟单中心",
+    "route": "/purchase/followup",
+    "id": "B08",
+    "action": "用正常长度及较长测试文字观察字段/表格",
+    "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式"
+  },
+  {
+    "batch": "B02",
+    "page": "跟单中心",
+    "route": "/purchase/followup",
+    "id": "C04",
+    "action": "选择开始/结束日期→查询→重置",
+    "expected": "日期范围显示与查询一致；中文月份/星期统一；分隔符居中；重置真正清空"
+  },
+  {
+    "batch": "B02",
+    "page": "跟单中心",
+    "route": "/purchase/followup",
+    "id": "C05",
+    "action": "打开日期、选择、通知、列设置浮层",
+    "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误"
+  },
+  {
+    "batch": "B02",
+    "page": "跟单中心",
+    "route": "/purchase/followup",
+    "id": "C06",
+    "action": "操作分页、每页条数、排序（存在时）",
+    "expected": "页码、总数、行顺序正确；变化后不会停在没有结果的失效页；无测试数据则记未测"
+  },
+  {
+    "batch": "B02",
+    "page": "跟单中心",
+    "route": "/purchase/followup",
+    "id": "C08",
+    "action": "点击不同状态记录的编号/查看入口",
+    "expected": "进入正确对象；已完成状态也保留允许的查看入口，不只有空操作列"
+  },
+  {
+    "batch": "B02",
+    "page": "跟单中心",
+    "route": "/purchase/followup",
+    "id": "D10",
+    "action": "点击取消、关闭、Escape并观察焦点",
+    "expected": "行为符合设计；退出后焦点合理返回；没有留下遮罩、锁滚动或无法操作的页面"
+  },
+  {
+    "batch": "B02",
+    "page": "跟单中心",
+    "route": "/purchase/followup",
+    "id": "G01",
+    "action": "三档视口分别打开并操作同一目标区域",
+    "expected": "无整页无意横向溢出；换行有规则；手机单列/多列选择合理，不能只把桌面整体缩小"
+  },
+  {
+    "batch": "B02",
+    "page": "跟单中心",
+    "route": "/purchase/followup",
+    "id": "G03",
+    "action": "用Tab、Shift+Tab、Enter、Escape操作代表性控件",
+    "expected": "焦点可见、顺序合理；弹窗焦点受控；关闭后可恢复操作；工具链疑点另记待复核"
+  },
+  {
+    "batch": "B02",
+    "page": "样品登记",
+    "route": "/sample/records",
+    "id": "A02",
+    "action": "阅读标题、字段、按钮、说明",
+    "expected": "使用一致业务术语；无无意义重复标题、未翻译状态码；内部ID不替代姓名/编号。确有审计用途的ID可保留并说明用途"
+  },
+  {
+    "batch": "B02",
+    "page": "样品登记",
+    "route": "/sample/records",
+    "id": "A06",
+    "action": "查看已完成、已关闭、停用对象",
+    "expected": "主标题和明细标题与状态一致；仍能执行被允许的只读查看；无需绕到别的模块找结果"
+  },
+  {
+    "batch": "B02",
+    "page": "样品登记",
+    "route": "/sample/records",
+    "id": "B02",
+    "action": "查看普通、聚焦、填写后的控件内容",
+    "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下"
+  },
+  {
+    "batch": "B02",
+    "page": "样品登记",
+    "route": "/sample/records",
+    "id": "B07",
+    "action": "查看复选框、单选框、开关与标签",
+    "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查"
+  },
+  {
+    "batch": "B02",
+    "page": "样品登记",
+    "route": "/sample/records",
+    "id": "B08",
+    "action": "用正常长度及较长测试文字观察字段/表格",
+    "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式"
+  },
+  {
+    "batch": "B02",
+    "page": "样品登记",
+    "route": "/sample/records",
+    "id": "C05",
+    "action": "打开日期、选择、通知、列设置浮层",
+    "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误"
+  },
+  {
+    "batch": "B02",
+    "page": "样品登记",
+    "route": "/sample/records",
+    "id": "C06",
+    "action": "操作分页、每页条数、排序（存在时）",
+    "expected": "页码、总数、行顺序正确；变化后不会停在没有结果的失效页；无测试数据则记未测"
+  },
+  {
+    "batch": "B02",
+    "page": "样品登记",
+    "route": "/sample/records",
+    "id": "C08",
+    "action": "点击不同状态记录的编号/查看入口",
+    "expected": "进入正确对象；已完成状态也保留允许的查看入口，不只有空操作列"
+  },
+  {
+    "batch": "B02",
+    "page": "样品登记",
+    "route": "/sample/records",
+    "id": "D01",
+    "action": "首次打开新增/编辑",
+    "expected": "标题与模式正确；新增从顶部开始；默认值合理；编辑加载的是当前记录"
+  },
+  {
+    "batch": "B02",
+    "page": "样品登记",
+    "route": "/sample/records",
+    "id": "D10",
+    "action": "点击取消、关闭、Escape并观察焦点",
+    "expected": "行为符合设计；退出后焦点合理返回；没有留下遮罩、锁滚动或无法操作的页面"
+  },
+  {
+    "batch": "B02",
+    "page": "样品登记",
+    "route": "/sample/records",
+    "id": "G01",
+    "action": "三档视口分别打开并操作同一目标区域",
+    "expected": "无整页无意横向溢出；换行有规则；手机单列/多列选择合理，不能只把桌面整体缩小"
+  },
+  {
+    "batch": "B02",
+    "page": "样品登记",
+    "route": "/sample/records",
+    "id": "G03",
+    "action": "用Tab、Shift+Tab、Enter、Escape操作代表性控件",
+    "expected": "焦点可见、顺序合理；弹窗焦点受控；关闭后可恢复操作；工具链疑点另记待复核"
+  },
+  {
+    "batch": "B02",
+    "page": "打样管理",
+    "route": "/sample/requests",
+    "id": "A02",
+    "action": "阅读标题、字段、按钮、说明",
+    "expected": "使用一致业务术语；无无意义重复标题、未翻译状态码；内部ID不替代姓名/编号。确有审计用途的ID可保留并说明用途"
+  },
+  {
+    "batch": "B02",
+    "page": "打样管理",
+    "route": "/sample/requests",
+    "id": "B02",
+    "action": "查看普通、聚焦、填写后的控件内容",
+    "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下"
+  },
+  {
+    "batch": "B02",
+    "page": "打样管理",
+    "route": "/sample/requests",
+    "id": "B07",
+    "action": "查看复选框、单选框、开关与标签",
+    "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查"
+  },
+  {
+    "batch": "B02",
+    "page": "打样管理",
+    "route": "/sample/requests",
+    "id": "B08",
+    "action": "用正常长度及较长测试文字观察字段/表格",
+    "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式"
+  },
+  {
+    "batch": "B02",
+    "page": "打样管理",
+    "route": "/sample/requests",
+    "id": "C04",
+    "action": "选择开始/结束日期→查询→重置",
+    "expected": "日期范围显示与查询一致；中文月份/星期统一；分隔符居中；重置真正清空"
+  },
+  {
+    "batch": "B02",
+    "page": "打样管理",
+    "route": "/sample/requests",
+    "id": "C05",
+    "action": "打开日期、选择、通知、列设置浮层",
+    "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误"
+  },
+  {
+    "batch": "B02",
+    "page": "打样管理",
+    "route": "/sample/requests",
+    "id": "C06",
+    "action": "操作分页、每页条数、排序（存在时）",
+    "expected": "页码、总数、行顺序正确；变化后不会停在没有结果的失效页；无测试数据则记未测"
+  },
+  {
+    "batch": "B02",
+    "page": "打样管理",
+    "route": "/sample/requests",
+    "id": "C08",
+    "action": "点击不同状态记录的编号/查看入口",
+    "expected": "进入正确对象；已完成状态也保留允许的查看入口，不只有空操作列"
+  },
+  {
+    "batch": "B02",
+    "page": "打样管理",
+    "route": "/sample/requests",
+    "id": "D01",
+    "action": "首次打开新增/编辑",
+    "expected": "标题与模式正确；新增从顶部开始；默认值合理；编辑加载的是当前记录"
+  },
+  {
+    "batch": "B02",
+    "page": "打样管理",
+    "route": "/sample/requests",
+    "id": "D10",
+    "action": "点击取消、关闭、Escape并观察焦点",
+    "expected": "行为符合设计；退出后焦点合理返回；没有留下遮罩、锁滚动或无法操作的页面"
+  },
+  {
+    "batch": "B02",
+    "page": "打样管理",
+    "route": "/sample/requests",
+    "id": "G01",
+    "action": "三档视口分别打开并操作同一目标区域",
+    "expected": "无整页无意横向溢出；换行有规则；手机单列/多列选择合理，不能只把桌面整体缩小"
+  },
+  {
+    "batch": "B02",
+    "page": "打样管理",
+    "route": "/sample/requests",
+    "id": "G03",
+    "action": "用Tab、Shift+Tab、Enter、Escape操作代表性控件",
+    "expected": "焦点可见、顺序合理；弹窗焦点受控；关闭后可恢复操作；工具链疑点另记待复核"
+  },
+  {
+    "batch": "B02",
+    "page": "寄样管理",
+    "route": "/sample/deliveries",
+    "id": "A02",
+    "action": "阅读标题、字段、按钮、说明",
+    "expected": "使用一致业务术语；无无意义重复标题、未翻译状态码；内部ID不替代姓名/编号。确有审计用途的ID可保留并说明用途"
+  },
+  {
+    "batch": "B02",
+    "page": "寄样管理",
+    "route": "/sample/deliveries",
+    "id": "B02",
+    "action": "查看普通、聚焦、填写后的控件内容",
+    "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下"
+  },
+  {
+    "batch": "B02",
+    "page": "寄样管理",
+    "route": "/sample/deliveries",
+    "id": "B07",
+    "action": "查看复选框、单选框、开关与标签",
+    "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查"
+  },
+  {
+    "batch": "B02",
+    "page": "寄样管理",
+    "route": "/sample/deliveries",
+    "id": "B08",
+    "action": "用正常长度及较长测试文字观察字段/表格",
+    "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式"
+  },
+  {
+    "batch": "B02",
+    "page": "寄样管理",
+    "route": "/sample/deliveries",
+    "id": "C04",
+    "action": "选择开始/结束日期→查询→重置",
+    "expected": "日期范围显示与查询一致；中文月份/星期统一；分隔符居中；重置真正清空"
+  },
+  {
+    "batch": "B02",
+    "page": "寄样管理",
+    "route": "/sample/deliveries",
+    "id": "C05",
+    "action": "打开日期、选择、通知、列设置浮层",
+    "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误"
+  },
+  {
+    "batch": "B02",
+    "page": "寄样管理",
+    "route": "/sample/deliveries",
+    "id": "C06",
+    "action": "操作分页、每页条数、排序（存在时）",
+    "expected": "页码、总数、行顺序正确；变化后不会停在没有结果的失效页；无测试数据则记未测"
+  },
+  {
+    "batch": "B02",
+    "page": "寄样管理",
+    "route": "/sample/deliveries",
+    "id": "C08",
+    "action": "点击不同状态记录的编号/查看入口",
+    "expected": "进入正确对象；已完成状态也保留允许的查看入口，不只有空操作列"
+  },
+  {
+    "batch": "B02",
+    "page": "寄样管理",
+    "route": "/sample/deliveries",
+    "id": "D01",
+    "action": "首次打开新增/编辑",
+    "expected": "标题与模式正确；新增从顶部开始；默认值合理；编辑加载的是当前记录"
+  },
+  {
+    "batch": "B02",
+    "page": "寄样管理",
+    "route": "/sample/deliveries",
+    "id": "D10",
+    "action": "点击取消、关闭、Escape并观察焦点",
+    "expected": "行为符合设计；退出后焦点合理返回；没有留下遮罩、锁滚动或无法操作的页面"
+  },
+  {
+    "batch": "B02",
+    "page": "寄样管理",
+    "route": "/sample/deliveries",
+    "id": "G01",
+    "action": "三档视口分别打开并操作同一目标区域",
+    "expected": "无整页无意横向溢出；换行有规则；手机单列/多列选择合理，不能只把桌面整体缩小"
+  },
+  {
+    "batch": "B02",
+    "page": "寄样管理",
+    "route": "/sample/deliveries",
+    "id": "G03",
+    "action": "用Tab、Shift+Tab、Enter、Escape操作代表性控件",
+    "expected": "焦点可见、顺序合理；弹窗焦点受控；关闭后可恢复操作；工具链疑点另记待复核"
+  },
+  {
+    "batch": "B02",
+    "page": "入仓",
+    "route": "/warehouse/inbound-orders",
+    "id": "A02",
+    "action": "阅读标题、字段、按钮、说明",
+    "expected": "使用一致业务术语；无无意义重复标题、未翻译状态码；内部ID不替代姓名/编号。确有审计用途的ID可保留并说明用途"
+  },
+  {
+    "batch": "B02",
+    "page": "入仓",
+    "route": "/warehouse/inbound-orders",
+    "id": "B02",
+    "action": "查看普通、聚焦、填写后的控件内容",
+    "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下"
+  },
+  {
+    "batch": "B02",
+    "page": "入仓",
+    "route": "/warehouse/inbound-orders",
+    "id": "B07",
+    "action": "查看复选框、单选框、开关与标签",
+    "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查"
+  },
+  {
+    "batch": "B02",
+    "page": "入仓",
+    "route": "/warehouse/inbound-orders",
+    "id": "B08",
+    "action": "用正常长度及较长测试文字观察字段/表格",
+    "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式"
+  },
+  {
+    "batch": "B02",
+    "page": "入仓",
+    "route": "/warehouse/inbound-orders",
+    "id": "C03",
+    "action": "打开下拉、搜索选择、选中、点击外部",
+    "expected": "选项可读可选；选中值保留；关联字段正确回填；没有残留空白标签或浮层遮挡"
+  },
+  {
+    "batch": "B02",
+    "page": "入仓",
+    "route": "/warehouse/inbound-orders",
+    "id": "C05",
+    "action": "打开日期、选择、通知、列设置浮层",
+    "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误"
+  },
+  {
+    "batch": "B02",
+    "page": "入仓",
+    "route": "/warehouse/inbound-orders",
+    "id": "C06",
+    "action": "操作分页、每页条数、排序（存在时）",
+    "expected": "页码、总数、行顺序正确；变化后不会停在没有结果的失效页；无测试数据则记未测"
+  },
+  {
+    "batch": "B02",
+    "page": "入仓",
+    "route": "/warehouse/inbound-orders",
+    "id": "C07",
+    "action": "横向滚到表格最后一列，纵向滚到最后一行",
+    "expected": "末列、行操作、分页可达；区分合理的表格局部滚动与整页被撑宽"
+  },
+  {
+    "batch": "B02",
+    "page": "入仓",
+    "route": "/warehouse/inbound-orders",
+    "id": "C08",
+    "action": "点击不同状态记录的编号/查看入口",
+    "expected": "进入正确对象；已完成状态也保留允许的查看入口，不只有空操作列"
+  },
+  {
+    "batch": "B02",
+    "page": "入仓",
+    "route": "/warehouse/inbound-orders",
+    "id": "D01",
+    "action": "首次打开新增/编辑",
+    "expected": "标题与模式正确；新增从顶部开始；默认值合理；编辑加载的是当前记录"
+  },
+  {
+    "batch": "B02",
+    "page": "入仓",
+    "route": "/warehouse/inbound-orders",
+    "id": "D10",
+    "action": "点击取消、关闭、Escape并观察焦点",
+    "expected": "行为符合设计；退出后焦点合理返回；没有留下遮罩、锁滚动或无法操作的页面"
+  },
+  {
+    "batch": "B02",
+    "page": "入仓",
+    "route": "/warehouse/inbound-orders",
+    "id": "G01",
+    "action": "三档视口分别打开并操作同一目标区域",
+    "expected": "无整页无意横向溢出；换行有规则；手机单列/多列选择合理，不能只把桌面整体缩小"
+  },
+  {
+    "batch": "B02",
+    "page": "入仓",
+    "route": "/warehouse/inbound-orders",
+    "id": "G03",
+    "action": "用Tab、Shift+Tab、Enter、Escape操作代表性控件",
+    "expected": "焦点可见、顺序合理；弹窗焦点受控；关闭后可恢复操作；工具链疑点另记待复核"
+  },
+  {
+    "batch": "B02",
+    "page": "入库计划",
+    "route": "/warehouse/inbound-plans",
+    "id": "A02",
+    "action": "阅读标题、字段、按钮、说明",
+    "expected": "使用一致业务术语；无无意义重复标题、未翻译状态码；内部ID不替代姓名/编号。确有审计用途的ID可保留并说明用途"
+  },
+  {
+    "batch": "B02",
+    "page": "入库计划",
+    "route": "/warehouse/inbound-plans",
+    "id": "A03",
+    "action": "区分列表统计与单条详情",
+    "expected": "统计注明范围、单位；全库数、筛选结果数、当前对象数不混用，例如有图商品件数与图片张数"
+  },
+  {
+    "batch": "B02",
+    "page": "入库计划",
+    "route": "/warehouse/inbound-plans",
+    "id": "B02",
+    "action": "查看普通、聚焦、填写后的控件内容",
+    "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下"
+  },
+  {
+    "batch": "B02",
+    "page": "入库计划",
+    "route": "/warehouse/inbound-plans",
+    "id": "B07",
+    "action": "查看复选框、单选框、开关与标签",
+    "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查"
+  },
+  {
+    "batch": "B02",
+    "page": "入库计划",
+    "route": "/warehouse/inbound-plans",
+    "id": "B08",
+    "action": "用正常长度及较长测试文字观察字段/表格",
+    "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式"
+  },
+  {
+    "batch": "B02",
+    "page": "入库计划",
+    "route": "/warehouse/inbound-plans",
+    "id": "C03",
+    "action": "打开下拉、搜索选择、选中、点击外部",
+    "expected": "选项可读可选；选中值保留；关联字段正确回填；没有残留空白标签或浮层遮挡"
+  },
+  {
+    "batch": "B02",
+    "page": "入库计划",
+    "route": "/warehouse/inbound-plans",
+    "id": "C05",
+    "action": "打开日期、选择、通知、列设置浮层",
+    "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误"
+  },
+  {
+    "batch": "B02",
+    "page": "入库计划",
+    "route": "/warehouse/inbound-plans",
+    "id": "C06",
+    "action": "操作分页、每页条数、排序（存在时）",
+    "expected": "页码、总数、行顺序正确；变化后不会停在没有结果的失效页；无测试数据则记未测"
+  },
+  {
+    "batch": "B02",
+    "page": "入库计划",
+    "route": "/warehouse/inbound-plans",
+    "id": "C07",
+    "action": "横向滚到表格最后一列，纵向滚到最后一行",
+    "expected": "末列、行操作、分页可达；区分合理的表格局部滚动与整页被撑宽"
+  },
+  {
+    "batch": "B02",
+    "page": "入库计划",
+    "route": "/warehouse/inbound-plans",
+    "id": "C08",
+    "action": "点击不同状态记录的编号/查看入口",
+    "expected": "进入正确对象；已完成状态也保留允许的查看入口，不只有空操作列"
+  },
+  {
+    "batch": "B02",
+    "page": "入库计划",
+    "route": "/warehouse/inbound-plans",
+    "id": "D01",
+    "action": "首次打开新增/编辑",
+    "expected": "标题与模式正确；新增从顶部开始；默认值合理；编辑加载的是当前记录"
+  },
+  {
+    "batch": "B02",
+    "page": "入库计划",
+    "route": "/warehouse/inbound-plans",
+    "id": "G01",
+    "action": "三档视口分别打开并操作同一目标区域",
+    "expected": "无整页无意横向溢出；换行有规则；手机单列/多列选择合理，不能只把桌面整体缩小"
+  },
+  {
+    "batch": "B02",
+    "page": "入库计划",
+    "route": "/warehouse/inbound-plans",
+    "id": "G03",
+    "action": "用Tab、Shift+Tab、Enter、Escape操作代表性控件",
+    "expected": "焦点可见、顺序合理；弹窗焦点受控；关闭后可恢复操作；工具链疑点另记待复核"
+  },
+  {
+    "batch": "B02",
+    "page": "出库计划",
+    "route": "/warehouse/outbound-plans",
+    "id": "A02",
+    "action": "阅读标题、字段、按钮、说明",
+    "expected": "使用一致业务术语；无无意义重复标题、未翻译状态码；内部ID不替代姓名/编号。确有审计用途的ID可保留并说明用途"
+  },
+  {
+    "batch": "B02",
+    "page": "出库计划",
+    "route": "/warehouse/outbound-plans",
+    "id": "A03",
+    "action": "区分列表统计与单条详情",
+    "expected": "统计注明范围、单位；全库数、筛选结果数、当前对象数不混用，例如有图商品件数与图片张数"
+  },
+  {
+    "batch": "B02",
+    "page": "出库计划",
+    "route": "/warehouse/outbound-plans",
+    "id": "B02",
+    "action": "查看普通、聚焦、填写后的控件内容",
+    "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下"
+  },
+  {
+    "batch": "B02",
+    "page": "出库计划",
+    "route": "/warehouse/outbound-plans",
+    "id": "B07",
+    "action": "查看复选框、单选框、开关与标签",
+    "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查"
+  },
+  {
+    "batch": "B02",
+    "page": "出库计划",
+    "route": "/warehouse/outbound-plans",
+    "id": "B08",
+    "action": "用正常长度及较长测试文字观察字段/表格",
+    "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式"
+  },
+  {
+    "batch": "B02",
+    "page": "出库计划",
+    "route": "/warehouse/outbound-plans",
+    "id": "C05",
+    "action": "打开日期、选择、通知、列设置浮层",
+    "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误"
+  },
+  {
+    "batch": "B02",
+    "page": "出库计划",
+    "route": "/warehouse/outbound-plans",
+    "id": "C06",
+    "action": "操作分页、每页条数、排序（存在时）",
+    "expected": "页码、总数、行顺序正确；变化后不会停在没有结果的失效页；无测试数据则记未测"
+  },
+  {
+    "batch": "B02",
+    "page": "出库计划",
+    "route": "/warehouse/outbound-plans",
+    "id": "C07",
+    "action": "横向滚到表格最后一列，纵向滚到最后一行",
+    "expected": "末列、行操作、分页可达；区分合理的表格局部滚动与整页被撑宽"
+  },
+  {
+    "batch": "B02",
+    "page": "出库计划",
+    "route": "/warehouse/outbound-plans",
+    "id": "C08",
+    "action": "点击不同状态记录的编号/查看入口",
+    "expected": "进入正确对象；已完成状态也保留允许的查看入口，不只有空操作列"
+  },
+  {
+    "batch": "B02",
+    "page": "出库计划",
+    "route": "/warehouse/outbound-plans",
+    "id": "D01",
+    "action": "首次打开新增/编辑",
+    "expected": "标题与模式正确；新增从顶部开始；默认值合理；编辑加载的是当前记录"
+  },
+  {
+    "batch": "B02",
+    "page": "出库计划",
+    "route": "/warehouse/outbound-plans",
+    "id": "G01",
+    "action": "三档视口分别打开并操作同一目标区域",
+    "expected": "无整页无意横向溢出；换行有规则；手机单列/多列选择合理，不能只把桌面整体缩小"
+  },
+  {
+    "batch": "B02",
+    "page": "出库计划",
+    "route": "/warehouse/outbound-plans",
+    "id": "G03",
+    "action": "用Tab、Shift+Tab、Enter、Escape操作代表性控件",
+    "expected": "焦点可见、顺序合理；弹窗焦点受控；关闭后可恢复操作；工具链疑点另记待复核"
+  },
+  {
+    "batch": "B02",
+    "page": "货物出库",
+    "route": "/warehouse/outbound-orders",
+    "id": "A02",
+    "action": "阅读标题、字段、按钮、说明",
+    "expected": "使用一致业务术语；无无意义重复标题、未翻译状态码；内部ID不替代姓名/编号。确有审计用途的ID可保留并说明用途"
+  },
+  {
+    "batch": "B02",
+    "page": "货物出库",
+    "route": "/warehouse/outbound-orders",
+    "id": "B02",
+    "action": "查看普通、聚焦、填写后的控件内容",
+    "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下"
+  },
+  {
+    "batch": "B02",
+    "page": "货物出库",
+    "route": "/warehouse/outbound-orders",
+    "id": "B07",
+    "action": "查看复选框、单选框、开关与标签",
+    "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查"
+  },
+  {
+    "batch": "B02",
+    "page": "货物出库",
+    "route": "/warehouse/outbound-orders",
+    "id": "B08",
+    "action": "用正常长度及较长测试文字观察字段/表格",
+    "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式"
+  },
+  {
+    "batch": "B02",
+    "page": "货物出库",
+    "route": "/warehouse/outbound-orders",
+    "id": "C05",
+    "action": "打开日期、选择、通知、列设置浮层",
+    "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误"
+  },
+  {
+    "batch": "B02",
+    "page": "货物出库",
+    "route": "/warehouse/outbound-orders",
+    "id": "C06",
+    "action": "操作分页、每页条数、排序（存在时）",
+    "expected": "页码、总数、行顺序正确；变化后不会停在没有结果的失效页；无测试数据则记未测"
+  },
+  {
+    "batch": "B02",
+    "page": "货物出库",
+    "route": "/warehouse/outbound-orders",
+    "id": "C07",
+    "action": "横向滚到表格最后一列，纵向滚到最后一行",
+    "expected": "末列、行操作、分页可达；区分合理的表格局部滚动与整页被撑宽"
+  },
+  {
+    "batch": "B02",
+    "page": "货物出库",
+    "route": "/warehouse/outbound-orders",
+    "id": "C08",
+    "action": "点击不同状态记录的编号/查看入口",
+    "expected": "进入正确对象；已完成状态也保留允许的查看入口，不只有空操作列"
+  },
+  {
+    "batch": "B02",
+    "page": "货物出库",
+    "route": "/warehouse/outbound-orders",
+    "id": "D01",
+    "action": "首次打开新增/编辑",
+    "expected": "标题与模式正确；新增从顶部开始；默认值合理；编辑加载的是当前记录"
+  },
+  {
+    "batch": "B02",
+    "page": "货物出库",
+    "route": "/warehouse/outbound-orders",
+    "id": "D10",
+    "action": "点击取消、关闭、Escape并观察焦点",
+    "expected": "行为符合设计；退出后焦点合理返回；没有留下遮罩、锁滚动或无法操作的页面"
+  },
+  {
+    "batch": "B02",
+    "page": "货物出库",
+    "route": "/warehouse/outbound-orders",
+    "id": "G01",
+    "action": "三档视口分别打开并操作同一目标区域",
+    "expected": "无整页无意横向溢出；换行有规则；手机单列/多列选择合理，不能只把桌面整体缩小"
+  },
+  {
+    "batch": "B02",
+    "page": "货物出库",
+    "route": "/warehouse/outbound-orders",
+    "id": "G03",
+    "action": "用Tab、Shift+Tab、Enter、Escape操作代表性控件",
+    "expected": "焦点可见、顺序合理；弹窗焦点受控；关闭后可恢复操作；工具链疑点另记待复核"
+  },
+  {
+    "batch": "B02",
+    "page": "库存盘点",
+    "route": "/warehouse/stocktakes",
+    "id": "A02",
+    "action": "阅读标题、字段、按钮、说明",
+    "expected": "使用一致业务术语；无无意义重复标题、未翻译状态码；内部ID不替代姓名/编号。确有审计用途的ID可保留并说明用途"
+  },
+  {
+    "batch": "B02",
+    "page": "库存盘点",
+    "route": "/warehouse/stocktakes",
+    "id": "A03",
+    "action": "区分列表统计与单条详情",
+    "expected": "统计注明范围、单位；全库数、筛选结果数、当前对象数不混用，例如有图商品件数与图片张数"
+  },
+  {
+    "batch": "B02",
+    "page": "库存盘点",
+    "route": "/warehouse/stocktakes",
+    "id": "B02",
+    "action": "查看普通、聚焦、填写后的控件内容",
+    "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下"
+  },
+  {
+    "batch": "B02",
+    "page": "库存盘点",
+    "route": "/warehouse/stocktakes",
+    "id": "B08",
+    "action": "用正常长度及较长测试文字观察字段/表格",
+    "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式"
+  },
+  {
+    "batch": "B02",
+    "page": "库存盘点",
+    "route": "/warehouse/stocktakes",
+    "id": "C05",
+    "action": "打开日期、选择、通知、列设置浮层",
+    "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误"
+  },
+  {
+    "batch": "B02",
+    "page": "库存盘点",
+    "route": "/warehouse/stocktakes",
+    "id": "C06",
+    "action": "操作分页、每页条数、排序（存在时）",
+    "expected": "页码、总数、行顺序正确；变化后不会停在没有结果的失效页；无测试数据则记未测"
+  },
+  {
+    "batch": "B02",
+    "page": "库存盘点",
+    "route": "/warehouse/stocktakes",
+    "id": "C07",
+    "action": "横向滚到表格最后一列，纵向滚到最后一行",
+    "expected": "末列、行操作、分页可达；区分合理的表格局部滚动与整页被撑宽"
+  },
+  {
+    "batch": "B02",
+    "page": "库存盘点",
+    "route": "/warehouse/stocktakes",
+    "id": "C08",
+    "action": "点击不同状态记录的编号/查看入口",
+    "expected": "进入正确对象；已完成状态也保留允许的查看入口，不只有空操作列"
+  },
+  {
+    "batch": "B02",
+    "page": "库存盘点",
+    "route": "/warehouse/stocktakes",
+    "id": "D01",
+    "action": "首次打开新增/编辑",
+    "expected": "标题与模式正确；新增从顶部开始；默认值合理；编辑加载的是当前记录"
+  },
+  {
+    "batch": "B02",
+    "page": "库存盘点",
+    "route": "/warehouse/stocktakes",
+    "id": "D10",
+    "action": "点击取消、关闭、Escape并观察焦点",
+    "expected": "行为符合设计；退出后焦点合理返回；没有留下遮罩、锁滚动或无法操作的页面"
+  },
+  {
+    "batch": "B02",
+    "page": "库存盘点",
+    "route": "/warehouse/stocktakes",
+    "id": "G01",
+    "action": "三档视口分别打开并操作同一目标区域",
+    "expected": "无整页无意横向溢出；换行有规则；手机单列/多列选择合理，不能只把桌面整体缩小"
+  },
+  {
+    "batch": "B02",
+    "page": "库存盘点",
+    "route": "/warehouse/stocktakes",
+    "id": "G03",
+    "action": "用Tab、Shift+Tab、Enter、Escape操作代表性控件",
+    "expected": "焦点可见、顺序合理；弹窗焦点受控；关闭后可恢复操作；工具链疑点另记待复核"
+  },
+  {
+    "batch": "B03",
+    "page": "工作台",
+    "route": "/",
+    "id": "A01",
+    "action": "从菜单进入页面、返回列表、刷新详情",
+    "expected": "标题、选中菜单、URL、内容对应；没有跳错页、空白页或无故丢失当前对象"
+  },
+  {
+    "batch": "B03",
+    "page": "工作台",
+    "route": "/",
+    "id": "A02",
+    "action": "阅读标题、字段、按钮、说明",
+    "expected": "使用一致业务术语；无无意义重复标题、未翻译状态码；内部ID不替代姓名/编号。确有审计用途的ID可保留并说明用途"
+  },
+  {
+    "batch": "B03",
+    "page": "工作台",
+    "route": "/",
+    "id": "A03",
+    "action": "区分列表统计与单条详情",
+    "expected": "统计注明范围、单位；全库数、筛选结果数、当前对象数不混用，例如有图商品件数与图片张数"
+  },
+  {
+    "batch": "B03",
+    "page": "工作台",
+    "route": "/",
+    "id": "A04",
+    "action": "找到页面主操作",
+    "expected": "新增/生成入口明确；筛选与主操作有合理分组；没有按钮意外落入某个字段列下方"
+  },
+  {
+    "batch": "B03",
+    "page": "工作台",
+    "route": "/",
+    "id": "A06",
+    "action": "查看已完成、已关闭、停用对象",
+    "expected": "主标题和明细标题与状态一致；仍能执行被允许的只读查看；无需绕到别的模块找结果"
+  },
+  {
+    "batch": "B03",
+    "page": "工作台",
+    "route": "/",
+    "id": "B02",
+    "action": "查看普通、聚焦、填写后的控件内容",
+    "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下"
+  },
+  {
+    "batch": "B03",
+    "page": "工作台",
+    "route": "/",
+    "id": "B07",
+    "action": "查看复选框、单选框、开关与标签",
+    "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查"
+  },
+  {
+    "batch": "B03",
+    "page": "工作台",
+    "route": "/",
+    "id": "B08",
+    "action": "用正常长度及较长测试文字观察字段/表格",
+    "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式"
+  },
+  {
+    "batch": "B03",
+    "page": "工作台",
+    "route": "/",
+    "id": "C01",
+    "action": "输入已有记录关键词→查询→清空/重置",
+    "expected": "结果正确变化；清空恢复原结果；不把只填写未查询误当作查询成功"
+  },
+  {
+    "batch": "B03",
+    "page": "工作台",
+    "route": "/",
+    "id": "C03",
+    "action": "打开下拉、搜索选择、选中、点击外部",
+    "expected": "选项可读可选；选中值保留；关联字段正确回填；没有残留空白标签或浮层遮挡"
+  },
+  {
+    "batch": "B03",
+    "page": "工作台",
+    "route": "/",
+    "id": "C04",
+    "action": "选择开始/结束日期→查询→重置",
+    "expected": "日期范围显示与查询一致；中文月份/星期统一；分隔符居中；重置真正清空"
+  },
+  {
+    "batch": "B03",
+    "page": "工作台",
+    "route": "/",
+    "id": "C05",
+    "action": "打开日期、选择、通知、列设置浮层",
+    "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误"
+  },
+  {
+    "batch": "B03",
+    "page": "工作台",
+    "route": "/",
+    "id": "C06",
+    "action": "操作分页、每页条数、排序（存在时）",
+    "expected": "页码、总数、行顺序正确；变化后不会停在没有结果的失效页；无测试数据则记未测"
+  },
+  {
+    "batch": "B03",
+    "page": "工作台",
+    "route": "/",
+    "id": "C08",
+    "action": "点击不同状态记录的编号/查看入口",
+    "expected": "进入正确对象；已完成状态也保留允许的查看入口，不只有空操作列"
+  },
+  {
+    "batch": "B03",
+    "page": "工作台",
+    "route": "/",
+    "id": "D01",
+    "action": "首次打开新增/编辑",
+    "expected": "标题与模式正确；新增从顶部开始；默认值合理；编辑加载的是当前记录"
+  },
+  {
+    "batch": "B03",
+    "page": "工作台",
+    "route": "/",
+    "id": "D10",
+    "action": "点击取消、关闭、Escape并观察焦点",
+    "expected": "行为符合设计；退出后焦点合理返回；没有留下遮罩、锁滚动或无法操作的页面"
+  },
+  {
+    "batch": "B03",
+    "page": "工作台",
+    "route": "/",
+    "id": "G01",
+    "action": "三档视口分别打开并操作同一目标区域",
+    "expected": "无整页无意横向溢出；换行有规则；手机单列/多列选择合理，不能只把桌面整体缩小"
+  },
+  {
+    "batch": "B03",
+    "page": "工作台",
+    "route": "/",
+    "id": "G03",
+    "action": "用Tab、Shift+Tab、Enter、Escape操作代表性控件",
+    "expected": "焦点可见、顺序合理；弹窗焦点受控；关闭后可恢复操作；工具链疑点另记待复核"
+  },
+  {
+    "batch": "B03",
+    "page": "经营总览",
+    "route": "/finance/overview",
+    "id": "A03",
+    "action": "区分列表统计与单条详情",
+    "expected": "统计注明范围、单位；全库数、筛选结果数、当前对象数不混用，例如有图商品件数与图片张数"
+  },
+  {
+    "batch": "B03",
+    "page": "经营总览",
+    "route": "/finance/overview",
+    "id": "A06",
+    "action": "查看已完成、已关闭、停用对象",
+    "expected": "主标题和明细标题与状态一致；仍能执行被允许的只读查看；无需绕到别的模块找结果"
+  },
+  {
+    "batch": "B03",
+    "page": "经营总览",
+    "route": "/finance/overview",
+    "id": "B08",
+    "action": "用正常长度及较长测试文字观察字段/表格",
+    "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式"
+  },
+  {
+    "batch": "B03",
+    "page": "经营总览",
+    "route": "/finance/overview",
+    "id": "G03",
+    "action": "用Tab、Shift+Tab、Enter、Escape操作代表性控件",
+    "expected": "焦点可见、顺序合理；弹窗焦点受控；关闭后可恢复操作；工具链疑点另记待复核"
+  },
+  {
+    "batch": "B03",
+    "page": "收款管理",
+    "route": "/finance/receipts",
+    "id": "A02",
+    "action": "阅读标题、字段、按钮、说明",
+    "expected": "使用一致业务术语；无无意义重复标题、未翻译状态码；内部ID不替代姓名/编号。确有审计用途的ID可保留并说明用途"
+  },
+  {
+    "batch": "B03",
+    "page": "收款管理",
+    "route": "/finance/receipts",
+    "id": "A03",
+    "action": "区分列表统计与单条详情",
+    "expected": "统计注明范围、单位；全库数、筛选结果数、当前对象数不混用，例如有图商品件数与图片张数"
+  },
+  {
+    "batch": "B03",
+    "page": "收款管理",
+    "route": "/finance/receipts",
+    "id": "B02",
+    "action": "查看普通、聚焦、填写后的控件内容",
+    "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下"
+  },
+  {
+    "batch": "B03",
+    "page": "收款管理",
+    "route": "/finance/receipts",
+    "id": "B07",
+    "action": "查看复选框、单选框、开关与标签",
+    "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查"
+  },
+  {
+    "batch": "B03",
+    "page": "收款管理",
+    "route": "/finance/receipts",
+    "id": "B08",
+    "action": "用正常长度及较长测试文字观察字段/表格",
+    "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式"
+  },
+  {
+    "batch": "B03",
+    "page": "收款管理",
+    "route": "/finance/receipts",
+    "id": "C03",
+    "action": "打开下拉、搜索选择、选中、点击外部",
+    "expected": "选项可读可选；选中值保留；关联字段正确回填；没有残留空白标签或浮层遮挡"
+  },
+  {
+    "batch": "B03",
+    "page": "收款管理",
+    "route": "/finance/receipts",
+    "id": "C04",
+    "action": "选择开始/结束日期→查询→重置",
+    "expected": "日期范围显示与查询一致；中文月份/星期统一；分隔符居中；重置真正清空"
+  },
+  {
+    "batch": "B03",
+    "page": "收款管理",
+    "route": "/finance/receipts",
+    "id": "C05",
+    "action": "打开日期、选择、通知、列设置浮层",
+    "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误"
+  },
+  {
+    "batch": "B03",
+    "page": "收款管理",
+    "route": "/finance/receipts",
+    "id": "C06",
+    "action": "操作分页、每页条数、排序（存在时）",
+    "expected": "页码、总数、行顺序正确；变化后不会停在没有结果的失效页；无测试数据则记未测"
+  },
+  {
+    "batch": "B03",
+    "page": "收款管理",
+    "route": "/finance/receipts",
+    "id": "C08",
+    "action": "点击不同状态记录的编号/查看入口",
+    "expected": "进入正确对象；已完成状态也保留允许的查看入口，不只有空操作列"
+  },
+  {
+    "batch": "B03",
+    "page": "收款管理",
+    "route": "/finance/receipts",
+    "id": "D01",
+    "action": "首次打开新增/编辑",
+    "expected": "标题与模式正确；新增从顶部开始；默认值合理；编辑加载的是当前记录"
+  },
+  {
+    "batch": "B03",
+    "page": "收款管理",
+    "route": "/finance/receipts",
+    "id": "D10",
+    "action": "点击取消、关闭、Escape并观察焦点",
+    "expected": "行为符合设计；退出后焦点合理返回；没有留下遮罩、锁滚动或无法操作的页面"
+  },
+  {
+    "batch": "B03",
+    "page": "收款管理",
+    "route": "/finance/receipts",
+    "id": "G01",
+    "action": "三档视口分别打开并操作同一目标区域",
+    "expected": "无整页无意横向溢出；换行有规则；手机单列/多列选择合理，不能只把桌面整体缩小"
+  },
+  {
+    "batch": "B03",
+    "page": "收款管理",
+    "route": "/finance/receipts",
+    "id": "G03",
+    "action": "用Tab、Shift+Tab、Enter、Escape操作代表性控件",
+    "expected": "焦点可见、顺序合理；弹窗焦点受控；关闭后可恢复操作；工具链疑点另记待复核"
+  },
+  {
+    "batch": "B03",
+    "page": "付款管理",
+    "route": "/finance/payments",
+    "id": "A02",
+    "action": "阅读标题、字段、按钮、说明",
+    "expected": "使用一致业务术语；无无意义重复标题、未翻译状态码；内部ID不替代姓名/编号。确有审计用途的ID可保留并说明用途"
+  },
+  {
+    "batch": "B03",
+    "page": "付款管理",
+    "route": "/finance/payments",
+    "id": "A03",
+    "action": "区分列表统计与单条详情",
+    "expected": "统计注明范围、单位；全库数、筛选结果数、当前对象数不混用，例如有图商品件数与图片张数"
+  },
+  {
+    "batch": "B03",
+    "page": "付款管理",
+    "route": "/finance/payments",
+    "id": "B02",
+    "action": "查看普通、聚焦、填写后的控件内容",
+    "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下"
+  },
+  {
+    "batch": "B03",
+    "page": "付款管理",
+    "route": "/finance/payments",
+    "id": "B07",
+    "action": "查看复选框、单选框、开关与标签",
+    "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查"
+  },
+  {
+    "batch": "B03",
+    "page": "付款管理",
+    "route": "/finance/payments",
+    "id": "B08",
+    "action": "用正常长度及较长测试文字观察字段/表格",
+    "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式"
+  },
+  {
+    "batch": "B03",
+    "page": "付款管理",
+    "route": "/finance/payments",
+    "id": "C03",
+    "action": "打开下拉、搜索选择、选中、点击外部",
+    "expected": "选项可读可选；选中值保留；关联字段正确回填；没有残留空白标签或浮层遮挡"
+  },
+  {
+    "batch": "B03",
+    "page": "付款管理",
+    "route": "/finance/payments",
+    "id": "C04",
+    "action": "选择开始/结束日期→查询→重置",
+    "expected": "日期范围显示与查询一致；中文月份/星期统一；分隔符居中；重置真正清空"
+  },
+  {
+    "batch": "B03",
+    "page": "付款管理",
+    "route": "/finance/payments",
+    "id": "C05",
+    "action": "打开日期、选择、通知、列设置浮层",
+    "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误"
+  },
+  {
+    "batch": "B03",
+    "page": "付款管理",
+    "route": "/finance/payments",
+    "id": "C06",
+    "action": "操作分页、每页条数、排序（存在时）",
+    "expected": "页码、总数、行顺序正确；变化后不会停在没有结果的失效页；无测试数据则记未测"
+  },
+  {
+    "batch": "B03",
+    "page": "付款管理",
+    "route": "/finance/payments",
+    "id": "C08",
+    "action": "点击不同状态记录的编号/查看入口",
+    "expected": "进入正确对象；已完成状态也保留允许的查看入口，不只有空操作列"
+  },
+  {
+    "batch": "B03",
+    "page": "付款管理",
+    "route": "/finance/payments",
+    "id": "D01",
+    "action": "首次打开新增/编辑",
+    "expected": "标题与模式正确；新增从顶部开始；默认值合理；编辑加载的是当前记录"
+  },
+  {
+    "batch": "B03",
+    "page": "付款管理",
+    "route": "/finance/payments",
+    "id": "D10",
+    "action": "点击取消、关闭、Escape并观察焦点",
+    "expected": "行为符合设计；退出后焦点合理返回；没有留下遮罩、锁滚动或无法操作的页面"
+  },
+  {
+    "batch": "B03",
+    "page": "付款管理",
+    "route": "/finance/payments",
+    "id": "G01",
+    "action": "三档视口分别打开并操作同一目标区域",
+    "expected": "无整页无意横向溢出；换行有规则；手机单列/多列选择合理，不能只把桌面整体缩小"
+  },
+  {
+    "batch": "B03",
+    "page": "付款管理",
+    "route": "/finance/payments",
+    "id": "G03",
+    "action": "用Tab、Shift+Tab、Enter、Escape操作代表性控件",
+    "expected": "焦点可见、顺序合理；弹窗焦点受控；关闭后可恢复操作；工具链疑点另记待复核"
+  },
+  {
+    "batch": "B03",
+    "page": "付费管理",
+    "route": "/finance/fees",
+    "id": "A02",
+    "action": "阅读标题、字段、按钮、说明",
+    "expected": "使用一致业务术语；无无意义重复标题、未翻译状态码；内部ID不替代姓名/编号。确有审计用途的ID可保留并说明用途"
+  },
+  {
+    "batch": "B03",
+    "page": "付费管理",
+    "route": "/finance/fees",
+    "id": "A03",
+    "action": "区分列表统计与单条详情",
+    "expected": "统计注明范围、单位；全库数、筛选结果数、当前对象数不混用，例如有图商品件数与图片张数"
+  },
+  {
+    "batch": "B03",
+    "page": "付费管理",
+    "route": "/finance/fees",
+    "id": "B02",
+    "action": "查看普通、聚焦、填写后的控件内容",
+    "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下"
+  },
+  {
+    "batch": "B03",
+    "page": "付费管理",
+    "route": "/finance/fees",
+    "id": "B07",
+    "action": "查看复选框、单选框、开关与标签",
+    "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查"
+  },
+  {
+    "batch": "B03",
+    "page": "付费管理",
+    "route": "/finance/fees",
+    "id": "B08",
+    "action": "用正常长度及较长测试文字观察字段/表格",
+    "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式"
+  },
+  {
+    "batch": "B03",
+    "page": "付费管理",
+    "route": "/finance/fees",
+    "id": "C03",
+    "action": "打开下拉、搜索选择、选中、点击外部",
+    "expected": "选项可读可选；选中值保留；关联字段正确回填；没有残留空白标签或浮层遮挡"
+  },
+  {
+    "batch": "B03",
+    "page": "付费管理",
+    "route": "/finance/fees",
+    "id": "C04",
+    "action": "选择开始/结束日期→查询→重置",
+    "expected": "日期范围显示与查询一致；中文月份/星期统一；分隔符居中；重置真正清空"
+  },
+  {
+    "batch": "B03",
+    "page": "付费管理",
+    "route": "/finance/fees",
+    "id": "C05",
+    "action": "打开日期、选择、通知、列设置浮层",
+    "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误"
+  },
+  {
+    "batch": "B03",
+    "page": "付费管理",
+    "route": "/finance/fees",
+    "id": "C06",
+    "action": "操作分页、每页条数、排序（存在时）",
+    "expected": "页码、总数、行顺序正确；变化后不会停在没有结果的失效页；无测试数据则记未测"
+  },
+  {
+    "batch": "B03",
+    "page": "付费管理",
+    "route": "/finance/fees",
+    "id": "C08",
+    "action": "点击不同状态记录的编号/查看入口",
+    "expected": "进入正确对象；已完成状态也保留允许的查看入口，不只有空操作列"
+  },
+  {
+    "batch": "B03",
+    "page": "付费管理",
+    "route": "/finance/fees",
+    "id": "D01",
+    "action": "首次打开新增/编辑",
+    "expected": "标题与模式正确；新增从顶部开始；默认值合理；编辑加载的是当前记录"
+  },
+  {
+    "batch": "B03",
+    "page": "付费管理",
+    "route": "/finance/fees",
+    "id": "G01",
+    "action": "三档视口分别打开并操作同一目标区域",
+    "expected": "无整页无意横向溢出；换行有规则；手机单列/多列选择合理，不能只把桌面整体缩小"
+  },
+  {
+    "batch": "B03",
+    "page": "付费管理",
+    "route": "/finance/fees",
+    "id": "G03",
+    "action": "用Tab、Shift+Tab、Enter、Escape操作代表性控件",
+    "expected": "焦点可见、顺序合理；弹窗焦点受控；关闭后可恢复操作；工具链疑点另记待复核"
+  },
+  {
+    "batch": "B03",
+    "page": "核销退税",
+    "route": "/finance/tax",
+    "id": "A02",
+    "action": "阅读标题、字段、按钮、说明",
+    "expected": "使用一致业务术语；无无意义重复标题、未翻译状态码；内部ID不替代姓名/编号。确有审计用途的ID可保留并说明用途"
+  },
+  {
+    "batch": "B03",
+    "page": "核销退税",
+    "route": "/finance/tax",
+    "id": "A03",
+    "action": "区分列表统计与单条详情",
+    "expected": "统计注明范围、单位；全库数、筛选结果数、当前对象数不混用，例如有图商品件数与图片张数"
+  },
+  {
+    "batch": "B03",
+    "page": "核销退税",
+    "route": "/finance/tax",
+    "id": "B02",
+    "action": "查看普通、聚焦、填写后的控件内容",
+    "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下"
+  },
+  {
+    "batch": "B03",
+    "page": "核销退税",
+    "route": "/finance/tax",
+    "id": "B07",
+    "action": "查看复选框、单选框、开关与标签",
+    "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查"
+  },
+  {
+    "batch": "B03",
+    "page": "核销退税",
+    "route": "/finance/tax",
+    "id": "B08",
+    "action": "用正常长度及较长测试文字观察字段/表格",
+    "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式"
+  },
+  {
+    "batch": "B03",
+    "page": "核销退税",
+    "route": "/finance/tax",
+    "id": "C03",
+    "action": "打开下拉、搜索选择、选中、点击外部",
+    "expected": "选项可读可选；选中值保留；关联字段正确回填；没有残留空白标签或浮层遮挡"
+  },
+  {
+    "batch": "B03",
+    "page": "核销退税",
+    "route": "/finance/tax",
+    "id": "C04",
+    "action": "选择开始/结束日期→查询→重置",
+    "expected": "日期范围显示与查询一致；中文月份/星期统一；分隔符居中；重置真正清空"
+  },
+  {
+    "batch": "B03",
+    "page": "核销退税",
+    "route": "/finance/tax",
+    "id": "C05",
+    "action": "打开日期、选择、通知、列设置浮层",
+    "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误"
+  },
+  {
+    "batch": "B03",
+    "page": "核销退税",
+    "route": "/finance/tax",
+    "id": "C06",
+    "action": "操作分页、每页条数、排序（存在时）",
+    "expected": "页码、总数、行顺序正确；变化后不会停在没有结果的失效页；无测试数据则记未测"
+  },
+  {
+    "batch": "B03",
+    "page": "核销退税",
+    "route": "/finance/tax",
+    "id": "C08",
+    "action": "点击不同状态记录的编号/查看入口",
+    "expected": "进入正确对象；已完成状态也保留允许的查看入口，不只有空操作列"
+  },
+  {
+    "batch": "B03",
+    "page": "核销退税",
+    "route": "/finance/tax",
+    "id": "D01",
+    "action": "首次打开新增/编辑",
+    "expected": "标题与模式正确；新增从顶部开始；默认值合理；编辑加载的是当前记录"
+  },
+  {
+    "batch": "B03",
+    "page": "核销退税",
+    "route": "/finance/tax",
+    "id": "D10",
+    "action": "点击取消、关闭、Escape并观察焦点",
+    "expected": "行为符合设计；退出后焦点合理返回；没有留下遮罩、锁滚动或无法操作的页面"
+  },
+  {
+    "batch": "B03",
+    "page": "核销退税",
+    "route": "/finance/tax",
+    "id": "G01",
+    "action": "三档视口分别打开并操作同一目标区域",
+    "expected": "无整页无意横向溢出；换行有规则；手机单列/多列选择合理，不能只把桌面整体缩小"
+  },
+  {
+    "batch": "B03",
+    "page": "核销退税",
+    "route": "/finance/tax",
+    "id": "G03",
+    "action": "用Tab、Shift+Tab、Enter、Escape操作代表性控件",
+    "expected": "焦点可见、顺序合理；弹窗焦点受控；关闭后可恢复操作；工具链疑点另记待复核"
+  },
+  {
+    "batch": "B03",
+    "page": "杂费管理",
+    "route": "/finance/misc",
+    "id": "A02",
+    "action": "阅读标题、字段、按钮、说明",
+    "expected": "使用一致业务术语；无无意义重复标题、未翻译状态码；内部ID不替代姓名/编号。确有审计用途的ID可保留并说明用途"
+  },
+  {
+    "batch": "B03",
+    "page": "杂费管理",
+    "route": "/finance/misc",
+    "id": "A03",
+    "action": "区分列表统计与单条详情",
+    "expected": "统计注明范围、单位；全库数、筛选结果数、当前对象数不混用，例如有图商品件数与图片张数"
+  },
+  {
+    "batch": "B03",
+    "page": "杂费管理",
+    "route": "/finance/misc",
+    "id": "A06",
+    "action": "查看已完成、已关闭、停用对象",
+    "expected": "主标题和明细标题与状态一致；仍能执行被允许的只读查看；无需绕到别的模块找结果"
+  },
+  {
+    "batch": "B03",
+    "page": "杂费管理",
+    "route": "/finance/misc",
+    "id": "B02",
+    "action": "查看普通、聚焦、填写后的控件内容",
+    "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下"
+  },
+  {
+    "batch": "B03",
+    "page": "杂费管理",
+    "route": "/finance/misc",
+    "id": "B07",
+    "action": "查看复选框、单选框、开关与标签",
+    "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查"
+  },
+  {
+    "batch": "B03",
+    "page": "杂费管理",
+    "route": "/finance/misc",
+    "id": "B08",
+    "action": "用正常长度及较长测试文字观察字段/表格",
+    "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式"
+  },
+  {
+    "batch": "B03",
+    "page": "杂费管理",
+    "route": "/finance/misc",
+    "id": "C03",
+    "action": "打开下拉、搜索选择、选中、点击外部",
+    "expected": "选项可读可选；选中值保留；关联字段正确回填；没有残留空白标签或浮层遮挡"
+  },
+  {
+    "batch": "B03",
+    "page": "杂费管理",
+    "route": "/finance/misc",
+    "id": "C04",
+    "action": "选择开始/结束日期→查询→重置",
+    "expected": "日期范围显示与查询一致；中文月份/星期统一；分隔符居中；重置真正清空"
+  },
+  {
+    "batch": "B03",
+    "page": "杂费管理",
+    "route": "/finance/misc",
+    "id": "C05",
+    "action": "打开日期、选择、通知、列设置浮层",
+    "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误"
+  },
+  {
+    "batch": "B03",
+    "page": "杂费管理",
+    "route": "/finance/misc",
+    "id": "C06",
+    "action": "操作分页、每页条数、排序（存在时）",
+    "expected": "页码、总数、行顺序正确；变化后不会停在没有结果的失效页；无测试数据则记未测"
+  },
+  {
+    "batch": "B03",
+    "page": "杂费管理",
+    "route": "/finance/misc",
+    "id": "C08",
+    "action": "点击不同状态记录的编号/查看入口",
+    "expected": "进入正确对象；已完成状态也保留允许的查看入口，不只有空操作列"
+  },
+  {
+    "batch": "B03",
+    "page": "杂费管理",
+    "route": "/finance/misc",
+    "id": "D01",
+    "action": "首次打开新增/编辑",
+    "expected": "标题与模式正确；新增从顶部开始；默认值合理；编辑加载的是当前记录"
+  },
+  {
+    "batch": "B03",
+    "page": "杂费管理",
+    "route": "/finance/misc",
+    "id": "D10",
+    "action": "点击取消、关闭、Escape并观察焦点",
+    "expected": "行为符合设计；退出后焦点合理返回；没有留下遮罩、锁滚动或无法操作的页面"
+  },
+  {
+    "batch": "B03",
+    "page": "杂费管理",
+    "route": "/finance/misc",
+    "id": "G01",
+    "action": "三档视口分别打开并操作同一目标区域",
+    "expected": "无整页无意横向溢出；换行有规则；手机单列/多列选择合理，不能只把桌面整体缩小"
+  },
+  {
+    "batch": "B03",
+    "page": "杂费管理",
+    "route": "/finance/misc",
+    "id": "G03",
+    "action": "用Tab、Shift+Tab、Enter、Escape操作代表性控件",
+    "expected": "焦点可见、顺序合理；弹窗焦点受控；关闭后可恢复操作；工具链疑点另记待复核"
+  },
+  {
+    "batch": "B03",
+    "page": "结算核算",
+    "route": "/finance/settlement",
+    "id": "A02",
+    "action": "阅读标题、字段、按钮、说明",
+    "expected": "使用一致业务术语；无无意义重复标题、未翻译状态码；内部ID不替代姓名/编号。确有审计用途的ID可保留并说明用途"
+  },
+  {
+    "batch": "B03",
+    "page": "结算核算",
+    "route": "/finance/settlement",
+    "id": "A03",
+    "action": "区分列表统计与单条详情",
+    "expected": "统计注明范围、单位；全库数、筛选结果数、当前对象数不混用，例如有图商品件数与图片张数"
+  },
+  {
+    "batch": "B03",
+    "page": "结算核算",
+    "route": "/finance/settlement",
+    "id": "B02",
+    "action": "查看普通、聚焦、填写后的控件内容",
+    "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下"
+  },
+  {
+    "batch": "B03",
+    "page": "结算核算",
+    "route": "/finance/settlement",
+    "id": "B07",
+    "action": "查看复选框、单选框、开关与标签",
+    "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查"
+  },
+  {
+    "batch": "B03",
+    "page": "结算核算",
+    "route": "/finance/settlement",
+    "id": "B08",
+    "action": "用正常长度及较长测试文字观察字段/表格",
+    "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式"
+  },
+  {
+    "batch": "B03",
+    "page": "结算核算",
+    "route": "/finance/settlement",
+    "id": "C03",
+    "action": "打开下拉、搜索选择、选中、点击外部",
+    "expected": "选项可读可选；选中值保留；关联字段正确回填；没有残留空白标签或浮层遮挡"
+  },
+  {
+    "batch": "B03",
+    "page": "结算核算",
+    "route": "/finance/settlement",
+    "id": "C04",
+    "action": "选择开始/结束日期→查询→重置",
+    "expected": "日期范围显示与查询一致；中文月份/星期统一；分隔符居中；重置真正清空"
+  },
+  {
+    "batch": "B03",
+    "page": "结算核算",
+    "route": "/finance/settlement",
+    "id": "C05",
+    "action": "打开日期、选择、通知、列设置浮层",
+    "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误"
+  },
+  {
+    "batch": "B03",
+    "page": "结算核算",
+    "route": "/finance/settlement",
+    "id": "C06",
+    "action": "操作分页、每页条数、排序（存在时）",
+    "expected": "页码、总数、行顺序正确；变化后不会停在没有结果的失效页；无测试数据则记未测"
+  },
+  {
+    "batch": "B03",
+    "page": "结算核算",
+    "route": "/finance/settlement",
+    "id": "C08",
+    "action": "点击不同状态记录的编号/查看入口",
+    "expected": "进入正确对象；已完成状态也保留允许的查看入口，不只有空操作列"
+  },
+  {
+    "batch": "B03",
+    "page": "结算核算",
+    "route": "/finance/settlement",
+    "id": "D01",
+    "action": "首次打开新增/编辑",
+    "expected": "标题与模式正确；新增从顶部开始；默认值合理；编辑加载的是当前记录"
+  },
+  {
+    "batch": "B03",
+    "page": "结算核算",
+    "route": "/finance/settlement",
+    "id": "D10",
+    "action": "点击取消、关闭、Escape并观察焦点",
+    "expected": "行为符合设计；退出后焦点合理返回；没有留下遮罩、锁滚动或无法操作的页面"
+  },
+  {
+    "batch": "B03",
+    "page": "结算核算",
+    "route": "/finance/settlement",
+    "id": "G01",
+    "action": "三档视口分别打开并操作同一目标区域",
+    "expected": "无整页无意横向溢出；换行有规则；手机单列/多列选择合理，不能只把桌面整体缩小"
+  },
+  {
+    "batch": "B03",
+    "page": "结算核算",
+    "route": "/finance/settlement",
+    "id": "G03",
+    "action": "用Tab、Shift+Tab、Enter、Escape操作代表性控件",
+    "expected": "焦点可见、顺序合理；弹窗焦点受控；关闭后可恢复操作；工具链疑点另记待复核"
+  },
+  {
+    "batch": "B03",
+    "page": "报销管理",
+    "route": "/finance/reimbursements",
+    "id": "A01",
+    "action": "从菜单进入页面、返回列表、刷新详情",
+    "expected": "标题、选中菜单、URL、内容对应；没有跳错页、空白页或无故丢失当前对象"
+  },
+  {
+    "batch": "B03",
+    "page": "报销管理",
+    "route": "/finance/reimbursements",
+    "id": "A02",
+    "action": "阅读标题、字段、按钮、说明",
+    "expected": "使用一致业务术语；无无意义重复标题、未翻译状态码；内部ID不替代姓名/编号。确有审计用途的ID可保留并说明用途"
+  },
+  {
+    "batch": "B03",
+    "page": "报销管理",
+    "route": "/finance/reimbursements",
+    "id": "A03",
+    "action": "区分列表统计与单条详情",
+    "expected": "统计注明范围、单位；全库数、筛选结果数、当前对象数不混用，例如有图商品件数与图片张数"
+  },
+  {
+    "batch": "B03",
+    "page": "报销管理",
+    "route": "/finance/reimbursements",
+    "id": "B02",
+    "action": "查看普通、聚焦、填写后的控件内容",
+    "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下"
+  },
+  {
+    "batch": "B03",
+    "page": "报销管理",
+    "route": "/finance/reimbursements",
+    "id": "B07",
+    "action": "查看复选框、单选框、开关与标签",
+    "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查"
+  },
+  {
+    "batch": "B03",
+    "page": "报销管理",
+    "route": "/finance/reimbursements",
+    "id": "B08",
+    "action": "用正常长度及较长测试文字观察字段/表格",
+    "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式"
+  },
+  {
+    "batch": "B03",
+    "page": "报销管理",
+    "route": "/finance/reimbursements",
+    "id": "C03",
+    "action": "打开下拉、搜索选择、选中、点击外部",
+    "expected": "选项可读可选；选中值保留；关联字段正确回填；没有残留空白标签或浮层遮挡"
+  },
+  {
+    "batch": "B03",
+    "page": "报销管理",
+    "route": "/finance/reimbursements",
+    "id": "C04",
+    "action": "选择开始/结束日期→查询→重置",
+    "expected": "日期范围显示与查询一致；中文月份/星期统一；分隔符居中；重置真正清空"
+  },
+  {
+    "batch": "B03",
+    "page": "报销管理",
+    "route": "/finance/reimbursements",
+    "id": "C05",
+    "action": "打开日期、选择、通知、列设置浮层",
+    "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误"
+  },
+  {
+    "batch": "B03",
+    "page": "报销管理",
+    "route": "/finance/reimbursements",
+    "id": "C06",
+    "action": "操作分页、每页条数、排序（存在时）",
+    "expected": "页码、总数、行顺序正确；变化后不会停在没有结果的失效页；无测试数据则记未测"
+  },
+  {
+    "batch": "B03",
+    "page": "报销管理",
+    "route": "/finance/reimbursements",
+    "id": "C08",
+    "action": "点击不同状态记录的编号/查看入口",
+    "expected": "进入正确对象；已完成状态也保留允许的查看入口，不只有空操作列"
+  },
+  {
+    "batch": "B03",
+    "page": "报销管理",
+    "route": "/finance/reimbursements",
+    "id": "D01",
+    "action": "首次打开新增/编辑",
+    "expected": "标题与模式正确；新增从顶部开始；默认值合理；编辑加载的是当前记录"
+  },
+  {
+    "batch": "B03",
+    "page": "报销管理",
+    "route": "/finance/reimbursements",
+    "id": "G01",
+    "action": "三档视口分别打开并操作同一目标区域",
+    "expected": "无整页无意横向溢出；换行有规则；手机单列/多列选择合理，不能只把桌面整体缩小"
+  },
+  {
+    "batch": "B03",
+    "page": "报销管理",
+    "route": "/finance/reimbursements",
+    "id": "G03",
+    "action": "用Tab、Shift+Tab、Enter、Escape操作代表性控件",
+    "expected": "焦点可见、顺序合理；弹窗焦点受控；关闭后可恢复操作；工具链疑点另记待复核"
+  },
+  {
+    "batch": "B03",
+    "page": "口岸数据",
+    "route": "/finance/port-data",
+    "id": "A03",
+    "action": "区分列表统计与单条详情",
+    "expected": "统计注明范围、单位；全库数、筛选结果数、当前对象数不混用，例如有图商品件数与图片张数"
+  },
+  {
+    "batch": "B03",
+    "page": "口岸数据",
+    "route": "/finance/port-data",
+    "id": "A06",
+    "action": "查看已完成、已关闭、停用对象",
+    "expected": "主标题和明细标题与状态一致；仍能执行被允许的只读查看；无需绕到别的模块找结果"
+  },
+  {
+    "batch": "B03",
+    "page": "口岸数据",
+    "route": "/finance/port-data",
+    "id": "B02",
+    "action": "查看普通、聚焦、填写后的控件内容",
+    "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下"
+  },
+  {
+    "batch": "B03",
+    "page": "口岸数据",
+    "route": "/finance/port-data",
+    "id": "B07",
+    "action": "查看复选框、单选框、开关与标签",
+    "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查"
+  },
+  {
+    "batch": "B03",
+    "page": "口岸数据",
+    "route": "/finance/port-data",
+    "id": "B08",
+    "action": "用正常长度及较长测试文字观察字段/表格",
+    "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式"
+  },
+  {
+    "batch": "B03",
+    "page": "口岸数据",
+    "route": "/finance/port-data",
+    "id": "C02",
+    "action": "查询不存在的安全关键词",
+    "expected": "明确显示没有匹配结果，提供恢复入口；统计范围表达正确"
+  },
+  {
+    "batch": "B03",
+    "page": "口岸数据",
+    "route": "/finance/port-data",
+    "id": "C04",
+    "action": "选择开始/结束日期→查询→重置",
+    "expected": "日期范围显示与查询一致；中文月份/星期统一；分隔符居中；重置真正清空"
+  },
+  {
+    "batch": "B03",
+    "page": "口岸数据",
+    "route": "/finance/port-data",
+    "id": "C05",
+    "action": "打开日期、选择、通知、列设置浮层",
+    "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误"
+  },
+  {
+    "batch": "B03",
+    "page": "口岸数据",
+    "route": "/finance/port-data",
+    "id": "C06",
+    "action": "操作分页、每页条数、排序（存在时）",
+    "expected": "页码、总数、行顺序正确；变化后不会停在没有结果的失效页；无测试数据则记未测"
+  },
+  {
+    "batch": "B03",
+    "page": "口岸数据",
+    "route": "/finance/port-data",
+    "id": "G03",
+    "action": "用Tab、Shift+Tab、Enter、Escape操作代表性控件",
+    "expected": "焦点可见、顺序合理；弹窗焦点受控；关闭后可恢复操作；工具链疑点另记待复核"
+  },
+  {
+    "batch": "B03",
+    "page": "财务报表",
+    "route": "/finance/reports",
+    "id": "A03",
+    "action": "区分列表统计与单条详情",
+    "expected": "统计注明范围、单位；全库数、筛选结果数、当前对象数不混用，例如有图商品件数与图片张数"
+  },
+  {
+    "batch": "B03",
+    "page": "财务报表",
+    "route": "/finance/reports",
+    "id": "A06",
+    "action": "查看已完成、已关闭、停用对象",
+    "expected": "主标题和明细标题与状态一致；仍能执行被允许的只读查看；无需绕到别的模块找结果"
+  },
+  {
+    "batch": "B03",
+    "page": "财务报表",
+    "route": "/finance/reports",
+    "id": "B08",
+    "action": "用正常长度及较长测试文字观察字段/表格",
+    "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式"
+  },
+  {
+    "batch": "B03",
+    "page": "财务报表",
+    "route": "/finance/reports",
+    "id": "C03",
+    "action": "打开下拉、搜索选择、选中、点击外部",
+    "expected": "选项可读可选；选中值保留；关联字段正确回填；没有残留空白标签或浮层遮挡"
+  },
+  {
+    "batch": "B03",
+    "page": "财务报表",
+    "route": "/finance/reports",
+    "id": "C05",
+    "action": "打开日期、选择、通知、列设置浮层",
+    "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误"
+  },
+  {
+    "batch": "B03",
+    "page": "财务报表",
+    "route": "/finance/reports",
+    "id": "C08",
+    "action": "点击不同状态记录的编号/查看入口",
+    "expected": "进入正确对象；已完成状态也保留允许的查看入口，不只有空操作列"
+  },
+  {
+    "batch": "B03",
+    "page": "财务报表",
+    "route": "/finance/reports",
+    "id": "G03",
+    "action": "用Tab、Shift+Tab、Enter、Escape操作代表性控件",
+    "expected": "焦点可见、顺序合理；弹窗焦点受控；关闭后可恢复操作；工具链疑点另记待复核"
+  },
+  {
+    "batch": "B03",
+    "page": "老板看板",
+    "route": "/reporting",
+    "id": "A06",
+    "action": "查看已完成、已关闭、停用对象",
+    "expected": "主标题和明细标题与状态一致；仍能执行被允许的只读查看；无需绕到别的模块找结果"
+  },
+  {
+    "batch": "B03",
+    "page": "老板看板",
+    "route": "/reporting",
+    "id": "B08",
+    "action": "用正常长度及较长测试文字观察字段/表格",
+    "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式"
+  },
+  {
+    "batch": "B03",
+    "page": "老板看板",
+    "route": "/reporting",
+    "id": "C03",
+    "action": "打开下拉、搜索选择、选中、点击外部",
+    "expected": "选项可读可选；选中值保留；关联字段正确回填；没有残留空白标签或浮层遮挡"
+  },
+  {
+    "batch": "B03",
+    "page": "老板看板",
+    "route": "/reporting",
+    "id": "C05",
+    "action": "打开日期、选择、通知、列设置浮层",
+    "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误"
+  },
+  {
+    "batch": "B03",
+    "page": "老板看板",
+    "route": "/reporting",
+    "id": "C08",
+    "action": "点击不同状态记录的编号/查看入口",
+    "expected": "进入正确对象；已完成状态也保留允许的查看入口，不只有空操作列"
+  },
+  {
+    "batch": "B03",
+    "page": "老板看板",
+    "route": "/reporting",
+    "id": "G03",
+    "action": "用Tab、Shift+Tab、Enter、Escape操作代表性控件",
+    "expected": "焦点可见、顺序合理；弹窗焦点受控；关闭后可恢复操作；工具链疑点另记待复核"
+  },
+  {
+    "batch": "B03",
+    "page": "组织管理",
+    "route": "/organization/users",
+    "id": "A01",
+    "action": "从菜单进入页面、返回列表、刷新详情",
+    "expected": "标题、选中菜单、URL、内容对应；没有跳错页、空白页或无故丢失当前对象"
+  },
+  {
+    "batch": "B03",
+    "page": "组织管理",
+    "route": "/organization/users",
+    "id": "A02",
+    "action": "阅读标题、字段、按钮、说明",
+    "expected": "使用一致业务术语；无无意义重复标题、未翻译状态码；内部ID不替代姓名/编号。确有审计用途的ID可保留并说明用途"
+  },
+  {
+    "batch": "B03",
+    "page": "组织管理",
+    "route": "/organization/users",
+    "id": "A03",
+    "action": "区分列表统计与单条详情",
+    "expected": "统计注明范围、单位；全库数、筛选结果数、当前对象数不混用，例如有图商品件数与图片张数"
+  },
+  {
+    "batch": "B03",
+    "page": "组织管理",
+    "route": "/organization/users",
+    "id": "A04",
+    "action": "找到页面主操作",
+    "expected": "新增/生成入口明确；筛选与主操作有合理分组；没有按钮意外落入某个字段列下方"
+  },
+  {
+    "batch": "B03",
+    "page": "组织管理",
+    "route": "/organization/users",
+    "id": "A06",
+    "action": "查看已完成、已关闭、停用对象",
+    "expected": "主标题和明细标题与状态一致；仍能执行被允许的只读查看；无需绕到别的模块找结果"
+  },
+  {
+    "batch": "B03",
+    "page": "组织管理",
+    "route": "/organization/users",
+    "id": "B02",
+    "action": "查看普通、聚焦、填写后的控件内容",
+    "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下"
+  },
+  {
+    "batch": "B03",
+    "page": "组织管理",
+    "route": "/organization/users",
+    "id": "B07",
+    "action": "查看复选框、单选框、开关与标签",
+    "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查"
+  },
+  {
+    "batch": "B03",
+    "page": "组织管理",
+    "route": "/organization/users",
+    "id": "B08",
+    "action": "用正常长度及较长测试文字观察字段/表格",
+    "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式"
+  },
+  {
+    "batch": "B03",
+    "page": "组织管理",
+    "route": "/organization/users",
+    "id": "C03",
+    "action": "打开下拉、搜索选择、选中、点击外部",
+    "expected": "选项可读可选；选中值保留；关联字段正确回填；没有残留空白标签或浮层遮挡"
+  },
+  {
+    "batch": "B03",
+    "page": "组织管理",
+    "route": "/organization/users",
+    "id": "C04",
+    "action": "选择开始/结束日期→查询→重置",
+    "expected": "日期范围显示与查询一致；中文月份/星期统一；分隔符居中；重置真正清空"
+  },
+  {
+    "batch": "B03",
+    "page": "组织管理",
+    "route": "/organization/users",
+    "id": "C05",
+    "action": "打开日期、选择、通知、列设置浮层",
+    "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误"
+  },
+  {
+    "batch": "B03",
+    "page": "组织管理",
+    "route": "/organization/users",
+    "id": "C06",
+    "action": "操作分页、每页条数、排序（存在时）",
+    "expected": "页码、总数、行顺序正确；变化后不会停在没有结果的失效页；无测试数据则记未测"
+  },
+  {
+    "batch": "B03",
+    "page": "组织管理",
+    "route": "/organization/users",
+    "id": "C07",
+    "action": "横向滚到表格最后一列，纵向滚到最后一行",
+    "expected": "末列、行操作、分页可达；区分合理的表格局部滚动与整页被撑宽"
+  },
+  {
+    "batch": "B03",
+    "page": "组织管理",
+    "route": "/organization/users",
+    "id": "C08",
+    "action": "点击不同状态记录的编号/查看入口",
+    "expected": "进入正确对象；已完成状态也保留允许的查看入口，不只有空操作列"
+  },
+  {
+    "batch": "B03",
+    "page": "组织管理",
+    "route": "/organization/users",
+    "id": "D01",
+    "action": "首次打开新增/编辑",
+    "expected": "标题与模式正确；新增从顶部开始；默认值合理；编辑加载的是当前记录"
+  },
+  {
+    "batch": "B03",
+    "page": "组织管理",
+    "route": "/organization/users",
+    "id": "D10",
+    "action": "点击取消、关闭、Escape并观察焦点",
+    "expected": "行为符合设计；退出后焦点合理返回；没有留下遮罩、锁滚动或无法操作的页面"
+  },
+  {
+    "batch": "B03",
+    "page": "组织管理",
+    "route": "/organization/users",
+    "id": "G01",
+    "action": "三档视口分别打开并操作同一目标区域",
+    "expected": "无整页无意横向溢出；换行有规则；手机单列/多列选择合理，不能只把桌面整体缩小"
+  },
+  {
+    "batch": "B03",
+    "page": "组织管理",
+    "route": "/organization/users",
+    "id": "G03",
+    "action": "用Tab、Shift+Tab、Enter、Escape操作代表性控件",
+    "expected": "焦点可见、顺序合理；弹窗焦点受控；关闭后可恢复操作；工具链疑点另记待复核"
+  },
+  {
+    "batch": "B03",
+    "page": "MCP 接入",
+    "route": "/system/mcp",
+    "id": "A03",
+    "action": "区分列表统计与单条详情",
+    "expected": "统计注明范围、单位；全库数、筛选结果数、当前对象数不混用，例如有图商品件数与图片张数"
+  },
+  {
+    "batch": "B03",
+    "page": "MCP 接入",
+    "route": "/system/mcp",
+    "id": "A04",
+    "action": "找到页面主操作",
+    "expected": "新增/生成入口明确；筛选与主操作有合理分组；没有按钮意外落入某个字段列下方"
+  },
+  {
+    "batch": "B03",
+    "page": "MCP 接入",
+    "route": "/system/mcp",
+    "id": "B02",
+    "action": "查看普通、聚焦、填写后的控件内容",
+    "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下"
+  },
+  {
+    "batch": "B03",
+    "page": "MCP 接入",
+    "route": "/system/mcp",
+    "id": "B07",
+    "action": "查看复选框、单选框、开关与标签",
+    "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查"
+  },
+  {
+    "batch": "B03",
+    "page": "MCP 接入",
+    "route": "/system/mcp",
+    "id": "B08",
+    "action": "用正常长度及较长测试文字观察字段/表格",
+    "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式"
+  },
+  {
+    "batch": "B03",
+    "page": "MCP 接入",
+    "route": "/system/mcp",
+    "id": "C01",
+    "action": "输入已有记录关键词→查询→清空/重置",
+    "expected": "结果正确变化；清空恢复原结果；不把只填写未查询误当作查询成功"
+  },
+  {
+    "batch": "B03",
+    "page": "MCP 接入",
+    "route": "/system/mcp",
+    "id": "C04",
+    "action": "选择开始/结束日期→查询→重置",
+    "expected": "日期范围显示与查询一致；中文月份/星期统一；分隔符居中；重置真正清空"
+  },
+  {
+    "batch": "B03",
+    "page": "MCP 接入",
+    "route": "/system/mcp",
+    "id": "C05",
+    "action": "打开日期、选择、通知、列设置浮层",
+    "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误"
+  },
+  {
+    "batch": "B03",
+    "page": "MCP 接入",
+    "route": "/system/mcp",
+    "id": "C06",
+    "action": "操作分页、每页条数、排序（存在时）",
+    "expected": "页码、总数、行顺序正确；变化后不会停在没有结果的失效页；无测试数据则记未测"
+  },
+  {
+    "batch": "B03",
+    "page": "MCP 接入",
+    "route": "/system/mcp",
+    "id": "D10",
+    "action": "点击取消、关闭、Escape并观察焦点",
+    "expected": "行为符合设计；退出后焦点合理返回；没有留下遮罩、锁滚动或无法操作的页面"
+  },
+  {
+    "batch": "B03",
+    "page": "MCP 接入",
+    "route": "/system/mcp",
+    "id": "G01",
+    "action": "三档视口分别打开并操作同一目标区域",
+    "expected": "无整页无意横向溢出；换行有规则；手机单列/多列选择合理，不能只把桌面整体缩小"
+  },
+  {
+    "batch": "B03",
+    "page": "MCP 接入",
+    "route": "/system/mcp",
+    "id": "G03",
+    "action": "用Tab、Shift+Tab、Enter、Escape操作代表性控件",
+    "expected": "焦点可见、顺序合理；弹窗焦点受控；关闭后可恢复操作；工具链疑点另记待复核"
+  },
+  {
+    "batch": "B03",
+    "page": "审计日志",
+    "route": "/system/audit-logs",
+    "id": "B08",
+    "action": "用正常长度及较长测试文字观察字段/表格",
+    "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式"
+  },
+  {
+    "batch": "B03",
+    "page": "审计日志",
+    "route": "/system/audit-logs",
+    "id": "C03",
+    "action": "打开下拉、搜索选择、选中、点击外部",
+    "expected": "选项可读可选；选中值保留；关联字段正确回填；没有残留空白标签或浮层遮挡"
+  },
+  {
+    "batch": "B03",
+    "page": "审计日志",
+    "route": "/system/audit-logs",
+    "id": "C05",
+    "action": "打开日期、选择、通知、列设置浮层",
+    "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误"
+  },
+  {
+    "batch": "B03",
+    "page": "审计日志",
+    "route": "/system/audit-logs",
+    "id": "G03",
+    "action": "用Tab、Shift+Tab、Enter、Escape操作代表性控件",
+    "expected": "焦点可见、顺序合理；弹窗焦点受控；关闭后可恢复操作；工具链疑点另记待复核"
+  },
+  {
+    "batch": "B03",
+    "page": "待办工作区",
+    "route": "/workspace/todos",
+    "id": "A01",
+    "action": "从菜单进入页面、返回列表、刷新详情",
+    "expected": "标题、选中菜单、URL、内容对应；没有跳错页、空白页或无故丢失当前对象"
+  },
+  {
+    "batch": "B03",
+    "page": "待办工作区",
+    "route": "/workspace/todos",
+    "id": "A02",
+    "action": "阅读标题、字段、按钮、说明",
+    "expected": "使用一致业务术语；无无意义重复标题、未翻译状态码；内部ID不替代姓名/编号。确有审计用途的ID可保留并说明用途"
+  },
+  {
+    "batch": "B03",
+    "page": "待办工作区",
+    "route": "/workspace/todos",
+    "id": "A03",
+    "action": "区分列表统计与单条详情",
+    "expected": "统计注明范围、单位；全库数、筛选结果数、当前对象数不混用，例如有图商品件数与图片张数"
+  },
+  {
+    "batch": "B03",
+    "page": "待办工作区",
+    "route": "/workspace/todos",
+    "id": "A04",
+    "action": "找到页面主操作",
+    "expected": "新增/生成入口明确；筛选与主操作有合理分组；没有按钮意外落入某个字段列下方"
+  },
+  {
+    "batch": "B03",
+    "page": "待办工作区",
+    "route": "/workspace/todos",
+    "id": "A06",
+    "action": "查看已完成、已关闭、停用对象",
+    "expected": "主标题和明细标题与状态一致；仍能执行被允许的只读查看；无需绕到别的模块找结果"
+  },
+  {
+    "batch": "B03",
+    "page": "待办工作区",
+    "route": "/workspace/todos",
+    "id": "B02",
+    "action": "查看普通、聚焦、填写后的控件内容",
+    "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下"
+  },
+  {
+    "batch": "B03",
+    "page": "待办工作区",
+    "route": "/workspace/todos",
+    "id": "B07",
+    "action": "查看复选框、单选框、开关与标签",
+    "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查"
+  },
+  {
+    "batch": "B03",
+    "page": "待办工作区",
+    "route": "/workspace/todos",
+    "id": "B08",
+    "action": "用正常长度及较长测试文字观察字段/表格",
+    "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式"
+  },
+  {
+    "batch": "B03",
+    "page": "待办工作区",
+    "route": "/workspace/todos",
+    "id": "C03",
+    "action": "打开下拉、搜索选择、选中、点击外部",
+    "expected": "选项可读可选；选中值保留；关联字段正确回填；没有残留空白标签或浮层遮挡"
+  },
+  {
+    "batch": "B03",
+    "page": "待办工作区",
+    "route": "/workspace/todos",
+    "id": "C04",
+    "action": "选择开始/结束日期→查询→重置",
+    "expected": "日期范围显示与查询一致；中文月份/星期统一；分隔符居中；重置真正清空"
+  },
+  {
+    "batch": "B03",
+    "page": "待办工作区",
+    "route": "/workspace/todos",
+    "id": "C05",
+    "action": "打开日期、选择、通知、列设置浮层",
+    "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误"
+  },
+  {
+    "batch": "B03",
+    "page": "待办工作区",
+    "route": "/workspace/todos",
+    "id": "C06",
+    "action": "操作分页、每页条数、排序（存在时）",
+    "expected": "页码、总数、行顺序正确；变化后不会停在没有结果的失效页；无测试数据则记未测"
+  },
+  {
+    "batch": "B03",
+    "page": "待办工作区",
+    "route": "/workspace/todos",
+    "id": "C07",
+    "action": "横向滚到表格最后一列，纵向滚到最后一行",
+    "expected": "末列、行操作、分页可达；区分合理的表格局部滚动与整页被撑宽"
+  },
+  {
+    "batch": "B03",
+    "page": "待办工作区",
+    "route": "/workspace/todos",
+    "id": "C08",
+    "action": "点击不同状态记录的编号/查看入口",
+    "expected": "进入正确对象；已完成状态也保留允许的查看入口，不只有空操作列"
+  },
+  {
+    "batch": "B03",
+    "page": "待办工作区",
+    "route": "/workspace/todos",
+    "id": "D10",
+    "action": "点击取消、关闭、Escape并观察焦点",
+    "expected": "行为符合设计；退出后焦点合理返回；没有留下遮罩、锁滚动或无法操作的页面"
+  },
+  {
+    "batch": "B03",
+    "page": "待办工作区",
+    "route": "/workspace/todos",
+    "id": "G01",
+    "action": "三档视口分别打开并操作同一目标区域",
+    "expected": "无整页无意横向溢出；换行有规则；手机单列/多列选择合理，不能只把桌面整体缩小"
+  },
+  {
+    "batch": "B03",
+    "page": "待办工作区",
+    "route": "/workspace/todos",
+    "id": "G03",
+    "action": "用Tab、Shift+Tab、Enter、Escape操作代表性控件",
+    "expected": "焦点可见、顺序合理；弹窗焦点受控；关闭后可恢复操作；工具链疑点另记待复核"
+  },
+  {
+    "batch": "B03",
+    "page": "日程工作区",
+    "route": "/workspace/schedules",
+    "id": "A01",
+    "action": "从菜单进入页面、返回列表、刷新详情",
+    "expected": "标题、选中菜单、URL、内容对应；没有跳错页、空白页或无故丢失当前对象"
+  },
+  {
+    "batch": "B03",
+    "page": "日程工作区",
+    "route": "/workspace/schedules",
+    "id": "A03",
+    "action": "区分列表统计与单条详情",
+    "expected": "统计注明范围、单位；全库数、筛选结果数、当前对象数不混用，例如有图商品件数与图片张数"
+  },
+  {
+    "batch": "B03",
+    "page": "日程工作区",
+    "route": "/workspace/schedules",
+    "id": "A04",
+    "action": "找到页面主操作",
+    "expected": "新增/生成入口明确；筛选与主操作有合理分组；没有按钮意外落入某个字段列下方"
+  },
+  {
+    "batch": "B03",
+    "page": "日程工作区",
+    "route": "/workspace/schedules",
+    "id": "A06",
+    "action": "查看已完成、已关闭、停用对象",
+    "expected": "主标题和明细标题与状态一致；仍能执行被允许的只读查看；无需绕到别的模块找结果"
+  },
+  {
+    "batch": "B03",
+    "page": "日程工作区",
+    "route": "/workspace/schedules",
+    "id": "B02",
+    "action": "查看普通、聚焦、填写后的控件内容",
+    "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下"
+  },
+  {
+    "batch": "B03",
+    "page": "日程工作区",
+    "route": "/workspace/schedules",
+    "id": "B07",
+    "action": "查看复选框、单选框、开关与标签",
+    "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查"
+  },
+  {
+    "batch": "B03",
+    "page": "日程工作区",
+    "route": "/workspace/schedules",
+    "id": "B08",
+    "action": "用正常长度及较长测试文字观察字段/表格",
+    "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式"
+  },
+  {
+    "batch": "B03",
+    "page": "日程工作区",
+    "route": "/workspace/schedules",
+    "id": "C01",
+    "action": "输入已有记录关键词→查询→清空/重置",
+    "expected": "结果正确变化；清空恢复原结果；不把只填写未查询误当作查询成功"
+  },
+  {
+    "batch": "B03",
+    "page": "日程工作区",
+    "route": "/workspace/schedules",
+    "id": "C03",
+    "action": "打开下拉、搜索选择、选中、点击外部",
+    "expected": "选项可读可选；选中值保留；关联字段正确回填；没有残留空白标签或浮层遮挡"
+  },
+  {
+    "batch": "B03",
+    "page": "日程工作区",
+    "route": "/workspace/schedules",
+    "id": "C04",
+    "action": "选择开始/结束日期→查询→重置",
+    "expected": "日期范围显示与查询一致；中文月份/星期统一；分隔符居中；重置真正清空"
+  },
+  {
+    "batch": "B03",
+    "page": "日程工作区",
+    "route": "/workspace/schedules",
+    "id": "C05",
+    "action": "打开日期、选择、通知、列设置浮层",
+    "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误"
+  },
+  {
+    "batch": "B03",
+    "page": "日程工作区",
+    "route": "/workspace/schedules",
+    "id": "C06",
+    "action": "操作分页、每页条数、排序（存在时）",
+    "expected": "页码、总数、行顺序正确；变化后不会停在没有结果的失效页；无测试数据则记未测"
+  },
+  {
+    "batch": "B03",
+    "page": "日程工作区",
+    "route": "/workspace/schedules",
+    "id": "C08",
+    "action": "点击不同状态记录的编号/查看入口",
+    "expected": "进入正确对象；已完成状态也保留允许的查看入口，不只有空操作列"
+  },
+  {
+    "batch": "B03",
+    "page": "日程工作区",
+    "route": "/workspace/schedules",
+    "id": "D10",
+    "action": "点击取消、关闭、Escape并观察焦点",
+    "expected": "行为符合设计；退出后焦点合理返回；没有留下遮罩、锁滚动或无法操作的页面"
+  },
+  {
+    "batch": "B03",
+    "page": "日程工作区",
+    "route": "/workspace/schedules",
+    "id": "G01",
+    "action": "三档视口分别打开并操作同一目标区域",
+    "expected": "无整页无意横向溢出；换行有规则；手机单列/多列选择合理，不能只把桌面整体缩小"
+  },
+  {
+    "batch": "B03",
+    "page": "日程工作区",
+    "route": "/workspace/schedules",
+    "id": "G03",
+    "action": "用Tab、Shift+Tab、Enter、Escape操作代表性控件",
+    "expected": "焦点可见、顺序合理；弹窗焦点受控；关闭后可恢复操作；工具链疑点另记待复核"
+  },
+  {
+    "batch": "B03",
+    "page": "消息工作区",
+    "route": "/workspace/notifications",
+    "id": "A01",
+    "action": "从菜单进入页面、返回列表、刷新详情",
+    "expected": "标题、选中菜单、URL、内容对应；没有跳错页、空白页或无故丢失当前对象"
+  },
+  {
+    "batch": "B03",
+    "page": "消息工作区",
+    "route": "/workspace/notifications",
+    "id": "A02",
+    "action": "阅读标题、字段、按钮、说明",
+    "expected": "使用一致业务术语；无无意义重复标题、未翻译状态码；内部ID不替代姓名/编号。确有审计用途的ID可保留并说明用途"
+  },
+  {
+    "batch": "B03",
+    "page": "消息工作区",
+    "route": "/workspace/notifications",
+    "id": "A03",
+    "action": "区分列表统计与单条详情",
+    "expected": "统计注明范围、单位；全库数、筛选结果数、当前对象数不混用，例如有图商品件数与图片张数"
+  },
+  {
+    "batch": "B03",
+    "page": "消息工作区",
+    "route": "/workspace/notifications",
+    "id": "A04",
+    "action": "找到页面主操作",
+    "expected": "新增/生成入口明确；筛选与主操作有合理分组；没有按钮意外落入某个字段列下方"
+  },
+  {
+    "batch": "B03",
+    "page": "消息工作区",
+    "route": "/workspace/notifications",
+    "id": "A06",
+    "action": "查看已完成、已关闭、停用对象",
+    "expected": "主标题和明细标题与状态一致；仍能执行被允许的只读查看；无需绕到别的模块找结果"
+  },
+  {
+    "batch": "B03",
+    "page": "消息工作区",
+    "route": "/workspace/notifications",
+    "id": "B02",
+    "action": "查看普通、聚焦、填写后的控件内容",
+    "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下"
+  },
+  {
+    "batch": "B03",
+    "page": "消息工作区",
+    "route": "/workspace/notifications",
+    "id": "B07",
+    "action": "查看复选框、单选框、开关与标签",
+    "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查"
+  },
+  {
+    "batch": "B03",
+    "page": "消息工作区",
+    "route": "/workspace/notifications",
+    "id": "B08",
+    "action": "用正常长度及较长测试文字观察字段/表格",
+    "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式"
+  },
+  {
+    "batch": "B03",
+    "page": "消息工作区",
+    "route": "/workspace/notifications",
+    "id": "C01",
+    "action": "输入已有记录关键词→查询→清空/重置",
+    "expected": "结果正确变化；清空恢复原结果；不把只填写未查询误当作查询成功"
+  },
+  {
+    "batch": "B03",
+    "page": "消息工作区",
+    "route": "/workspace/notifications",
+    "id": "C03",
+    "action": "打开下拉、搜索选择、选中、点击外部",
+    "expected": "选项可读可选；选中值保留；关联字段正确回填；没有残留空白标签或浮层遮挡"
+  },
+  {
+    "batch": "B03",
+    "page": "消息工作区",
+    "route": "/workspace/notifications",
+    "id": "C04",
+    "action": "选择开始/结束日期→查询→重置",
+    "expected": "日期范围显示与查询一致；中文月份/星期统一；分隔符居中；重置真正清空"
+  },
+  {
+    "batch": "B03",
+    "page": "消息工作区",
+    "route": "/workspace/notifications",
+    "id": "C05",
+    "action": "打开日期、选择、通知、列设置浮层",
+    "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误"
+  },
+  {
+    "batch": "B03",
+    "page": "消息工作区",
+    "route": "/workspace/notifications",
+    "id": "C06",
+    "action": "操作分页、每页条数、排序（存在时）",
+    "expected": "页码、总数、行顺序正确；变化后不会停在没有结果的失效页；无测试数据则记未测"
+  },
+  {
+    "batch": "B03",
+    "page": "消息工作区",
+    "route": "/workspace/notifications",
+    "id": "C08",
+    "action": "点击不同状态记录的编号/查看入口",
+    "expected": "进入正确对象；已完成状态也保留允许的查看入口，不只有空操作列"
+  },
+  {
+    "batch": "B03",
+    "page": "消息工作区",
+    "route": "/workspace/notifications",
+    "id": "D10",
+    "action": "点击取消、关闭、Escape并观察焦点",
+    "expected": "行为符合设计；退出后焦点合理返回；没有留下遮罩、锁滚动或无法操作的页面"
+  },
+  {
+    "batch": "B03",
+    "page": "消息工作区",
+    "route": "/workspace/notifications",
+    "id": "G01",
+    "action": "三档视口分别打开并操作同一目标区域",
+    "expected": "无整页无意横向溢出；换行有规则；手机单列/多列选择合理，不能只把桌面整体缩小"
+  },
+  {
+    "batch": "B03",
+    "page": "消息工作区",
+    "route": "/workspace/notifications",
+    "id": "G03",
+    "action": "用Tab、Shift+Tab、Enter、Escape操作代表性控件",
+    "expected": "焦点可见、顺序合理；弹窗焦点受控；关闭后可恢复操作；工具链疑点另记待复核"
+  },
+  {
+    "batch": "B03",
+    "page": "公告工作区",
+    "route": "/workspace/announcements",
+    "id": "B08",
+    "action": "用正常长度及较长测试文字观察字段/表格",
+    "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式"
+  }
+]

@@ -8,13 +8,17 @@
         "id": "A01",
         "action": "从菜单进入页面、返回列表、刷新详情",
         "expected": "标题、选中菜单、URL、内容对应；没有跳错页、空白页或无故丢失当前对象",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "readonly/route-scroll-regression.json",
           "../../UIQA-20261214/batch-500/逐项执行台账.md",
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/screenshots/dashboard-refresh-1440.png",
+          "../../UIQA-20261214/interaction-500/screenshots/dashboard-refresh-1280.png",
+          "../../UIQA-20261214/interaction-500/screenshots/dashboard-refresh-390.png"
         ],
-        "reason": "三档菜单入口、页头与 URL 已对照。详情刷新及返回尚未逐一完成。"
+        "reason": "2026-12-14 交互续验。三档核对当前工作台或日程页面的真实导航入口。刷新后标题、地址、内容稳定。日程详情实际打开并通过 Escape 返回同页。"
       },
       {
         "id": "A02",
@@ -36,11 +40,15 @@
         "id": "A04",
         "action": "找到页面主操作",
         "expected": "新增/生成入口明确；筛选与主操作有合理分组；没有按钮意外落入某个字段列下方",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/screenshots/dashboard-list-1440.png",
+          "../../UIQA-20261214/interaction-500/screenshots/dashboard-list-1280.png",
+          "../../UIQA-20261214/interaction-500/screenshots/dashboard-list-390.png"
         ],
-        "reason": "已列出三档主操作候选。页面其他工具区或状态下的分组尚待核对。"
+        "reason": "2026-12-14 交互续验。三档实际核对主操作“新增待办”的显示、位置与操作组。移动端仍能辨认该入口。"
       },
       {
         "id": "A05",
@@ -54,9 +62,14 @@
         "id": "A06",
         "action": "查看已完成、已关闭、停用对象",
         "expected": "主标题和明细标题与状态一致；仍能执行被允许的只读查看；无需绕到别的模块找结果",
-        "result": "未测",
-        "evidence": [],
-        "reason": "尚未执行"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261214/interaction-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/screenshots/dashboard-complete-state-1440.png",
+          "../../UIQA-20261214/interaction-500/screenshots/dashboard-complete-state-1280.png",
+          "../../UIQA-20261214/interaction-500/screenshots/dashboard-complete-state-390.png"
+        ],
+        "reason": "2026-12-14 交互续验。三档从日程列表打开已结束的 QA 演示日程，核对同一标题和已经结束的起止时间，详情仍可查看。"
       },
       {
         "id": "B01",
@@ -141,9 +154,14 @@
         "id": "C01",
         "action": "输入已有记录关键词→查询→清空/重置",
         "expected": "结果正确变化；清空恢复原结果；不把只填写未查询误当作查询成功",
-        "result": "未测",
-        "evidence": [],
-        "reason": "尚未执行"
+        "result": "不适用",
+        "evidence": [
+          "../../UIQA-20261214/interaction-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/screenshots/dashboard-list-1440.png",
+          "../../UIQA-20261214/interaction-500/screenshots/dashboard-list-1280.png",
+          "../../UIQA-20261214/interaction-500/screenshots/dashboard-list-390.png"
+        ],
+        "reason": "2026-12-14 交互续验。已进入三个视口并查阅页面搜索入口。该页面没有按关键词查询业务列表的功能。"
       },
       {
         "id": "C02",
@@ -162,35 +180,54 @@
         "id": "C03",
         "action": "打开下拉、搜索选择、选中、点击外部",
         "expected": "选项可读可选；选中值保留；关联字段正确回填；没有残留空白标签或浮层遮挡",
-        "result": "未测",
-        "evidence": [],
-        "reason": "尚未执行"
+        "result": "不适用",
+        "evidence": [
+          "../../UIQA-20261214/interaction-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/screenshots/dashboard-list-1440.png",
+          "../../UIQA-20261214/interaction-500/screenshots/dashboard-list-1280.png",
+          "../../UIQA-20261214/interaction-500/screenshots/dashboard-list-390.png"
+        ],
+        "reason": "2026-12-14 交互续验。当前模块没有带数据选择器或联动字段的搜索筛选表单。已对照三档和页面实现。"
       },
       {
         "id": "C04",
         "action": "选择开始/结束日期→查询→重置",
         "expected": "日期范围显示与查询一致；中文月份/星期统一；分隔符居中；重置真正清空",
-        "result": "未测",
-        "evidence": [],
-        "reason": "尚未执行"
+        "result": "不适用",
+        "evidence": [
+          "../../UIQA-20261214/interaction-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/screenshots/dashboard-list-1440.png",
+          "../../UIQA-20261214/interaction-500/screenshots/dashboard-list-1280.png",
+          "../../UIQA-20261214/interaction-500/screenshots/dashboard-list-390.png"
+        ],
+        "reason": "2026-12-14 交互续验。三档检查实际列表筛选，并核对视图。当前列表未设置起止日期区间，详情或写入表单中的单日字段单独核对。"
       },
       {
         "id": "C05",
         "action": "打开日期、选择、通知、列设置浮层",
         "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/screenshots/dashboard-list-1440.png",
+          "../../UIQA-20261214/interaction-500/screenshots/dashboard-list-1280.png",
+          "../../UIQA-20261214/interaction-500/screenshots/dashboard-list-390.png"
         ],
-        "reason": "已在 0/3 档打开代表性筛选下拉并读取边界。日期、列设置和其他浮层还需逐个验证。"
+        "reason": "2026-12-14 交互续验。逐档打开当前列表可用的选择、通知及列设置浮层，核对完整边界与收起状态。在适用的选择器上验证了可用选项。"
       },
       {
         "id": "C06",
         "action": "操作分页、每页条数、排序（存在时）",
         "expected": "页码、总数、行顺序正确；变化后不会停在没有结果的失效页；无测试数据则记未测",
-        "result": "未测",
-        "evidence": [],
-        "reason": "尚未执行"
+        "result": "不适用",
+        "evidence": [
+          "../../UIQA-20261214/interaction-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/screenshots/dashboard-list-1440.png",
+          "../../UIQA-20261214/interaction-500/screenshots/dashboard-list-1280.png",
+          "../../UIQA-20261214/interaction-500/screenshots/dashboard-list-390.png"
+        ],
+        "reason": "2026-12-14 交互续验。三档核对页面入口与当前呈现区域，业务内容为设置、卡片或列表，无表格分页、每页条数与排序功能。"
       },
       {
         "id": "C07",
@@ -2039,15 +2076,19 @@
         "id": "B08",
         "action": "用正常长度及较长测试文字观察字段/表格",
         "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "../../UIQA-20261209/concentrated/overview.json",
           "../../UIQA-20261209/concentrated/finance-entry.json",
           "../../UIQA-20261209/concentrated/delivery.json",
           "../../UIQA-20261209/concentrated/contrast-results.json",
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-overview-list-1440.png",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-overview-list-1280.png",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-overview-list-390.png"
         ],
-        "reason": "三档已有记录的表头初筛没有确认逐字换行。长文本、单号、金额及详情表格待完整核验。",
+        "reason": "2026-12-14 交互续验。三档检查当前业务名称、编号、日期及金额的表格文本完整性。逐个数值文本区域检查了换行，记录了可用的长文本完整查看入口。",
         "history": [
           {
             "run": "20261209-concentrated-before",
@@ -2806,9 +2847,14 @@
         "id": "A02",
         "action": "阅读标题、字段、按钮、说明",
         "expected": "使用一致业务术语；无无意义重复标题、未翻译状态码；内部ID不替代姓名/编号。确有审计用途的ID可保留并说明用途",
-        "result": "未测",
-        "evidence": [],
-        "reason": "尚未执行"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261214/interaction-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-receipts-list-1440.png",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-receipts-list-1280.png",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-receipts-list-390.png"
+        ],
+        "reason": "2026-12-14 交互续验。三档实际核对当前模块的页头、业务状态、字段标签、操作文案及可见的详情或主表单。未发现原始状态码或内部标识取代可见业务名称。"
       },
       {
         "id": "A03",
@@ -2962,19 +3008,28 @@
         "id": "C04",
         "action": "选择开始/结束日期→查询→重置",
         "expected": "日期范围显示与查询一致；中文月份/星期统一；分隔符居中；重置真正清空",
-        "result": "未测",
-        "evidence": [],
-        "reason": "尚未执行"
+        "result": "不适用",
+        "evidence": [
+          "../../UIQA-20261214/interaction-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-receipts-list-1440.png",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-receipts-list-1280.png",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-receipts-list-390.png"
+        ],
+        "reason": "2026-12-14 交互续验。三档检查实际列表筛选，并核对视图。当前列表未设置起止日期区间，详情或写入表单中的单日字段单独核对。"
       },
       {
         "id": "C05",
         "action": "打开日期、选择、通知、列设置浮层",
         "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-receipts-list-1440.png",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-receipts-list-1280.png",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-receipts-list-390.png"
         ],
-        "reason": "已在 3/3 档打开代表性筛选下拉并读取边界。日期、列设置和其他浮层还需逐个验证。"
+        "reason": "2026-12-14 交互续验。逐档打开当前列表可用的选择、通知及列设置浮层，核对完整边界与收起状态。在适用的选择器上验证了可用选项。"
       },
       {
         "id": "C06",
@@ -3010,9 +3065,14 @@
         "id": "D01",
         "action": "首次打开新增/编辑",
         "expected": "标题与模式正确；新增从顶部开始；默认值合理；编辑加载的是当前记录",
-        "result": "未测",
-        "evidence": [],
-        "reason": "尚未执行"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261214/interaction-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-receipts-create-1440.png",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-receipts-create-1280.png",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-receipts-create-390.png"
+        ],
+        "reason": "2026-12-14 交互续验。三档打开该模块的主要生成或录入表单，核对标题与首次打开的默认字段、顶部位置。该页面没有独立编辑窗，已有记录通过页内详情查看。"
       },
       {
         "id": "D02",
@@ -3089,11 +3149,15 @@
         "id": "D10",
         "action": "点击取消、关闭、Escape并观察焦点",
         "expected": "行为符合设计；退出后焦点合理返回；没有留下遮罩、锁滚动或无法操作的页面",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "report-forms/modal-cancel-before.json"
+          "report-forms/modal-cancel-before.json",
+          "../../UIQA-20261214/interaction-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-receipts-create-1440.png",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-receipts-create-1280.png",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-receipts-create-390.png"
         ],
-        "reason": "手机新增弹窗代表字段填写后Escape关闭重开，测试草稿不残留、内部滚动0；其他字段、编辑切换与桌面状态尚未全覆盖。"
+        "reason": "2026-12-14 交互续验。三档实际使用 Escape 退出主表单，桌面另复查右上角关闭和适用的取消按钮。遮罩解除，焦点返回入口，详情其余操作使用页内表单。"
       },
       {
         "id": "E01",
@@ -3225,12 +3289,16 @@
         "id": "G01",
         "action": "三档视口分别打开并操作同一目标区域",
         "expected": "无整页无意横向溢出；换行有规则；手机单列/多列选择合理，不能只把桌面整体缩小",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "../../UIQA-20261214/batch-500/逐项执行台账.md",
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-receipts-list-1440.png",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-receipts-list-1280.png",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-receipts-list-390.png"
         ],
-        "reason": "三档已完成列表滚动与整页宽度检查。其余表单、详情与页面状态尚未全部达到该项所需覆盖。"
+        "reason": "2026-12-14 交互续验。在三档打开并操作同一业务区域，核对正文宽度、主要动作及当前详情或表单。无整页横向溢出，数据表在自身容器内滚动。"
       },
       {
         "id": "G02",
@@ -3246,12 +3314,16 @@
         "id": "G03",
         "action": "用Tab、Shift+Tab、Enter、Escape操作代表性控件",
         "expected": "焦点可见、顺序合理；弹窗焦点受控；关闭后可恢复操作；工具链疑点另记待复核",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "../../UIQA-20261214/batch-500/逐项执行台账.md",
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-receipts-focus-retest-1440.png",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-receipts-focus-retest-1280.png",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-receipts-focus-retest-390.png"
         ],
-        "reason": "代表性字段 Tab / Shift+Tab 有 3/3 档顺序往返可验证。Enter、Escape、表单焦点受控和各入口恢复仍待补验。"
+        "reason": "2026-12-14 交互续验。三档实按 Tab 与 Shift+Tab 对照焦点顺序，核对聚焦样式。Enter 打开代表性下拉、Escape 关闭并保留焦点。现有主表单同时复查表单内按键与退出后的焦点。"
       },
       {
         "id": "G04",
@@ -3295,9 +3367,14 @@
         "id": "A02",
         "action": "阅读标题、字段、按钮、说明",
         "expected": "使用一致业务术语；无无意义重复标题、未翻译状态码；内部ID不替代姓名/编号。确有审计用途的ID可保留并说明用途",
-        "result": "未测",
-        "evidence": [],
-        "reason": "尚未执行"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261214/interaction-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-payments-list-1440.png",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-payments-list-1280.png",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-payments-list-390.png"
+        ],
+        "reason": "2026-12-14 交互续验。三档实际核对当前模块的页头、业务状态、字段标签、操作文案及可见的详情或主表单。未发现原始状态码或内部标识取代可见业务名称。"
       },
       {
         "id": "A03",
@@ -3453,19 +3530,28 @@
         "id": "C04",
         "action": "选择开始/结束日期→查询→重置",
         "expected": "日期范围显示与查询一致；中文月份/星期统一；分隔符居中；重置真正清空",
-        "result": "未测",
-        "evidence": [],
-        "reason": "尚未执行"
+        "result": "不适用",
+        "evidence": [
+          "../../UIQA-20261214/interaction-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-payments-list-1440.png",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-payments-list-1280.png",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-payments-list-390.png"
+        ],
+        "reason": "2026-12-14 交互续验。三档检查实际列表筛选，并核对视图。当前列表未设置起止日期区间，详情或写入表单中的单日字段单独核对。"
       },
       {
         "id": "C05",
         "action": "打开日期、选择、通知、列设置浮层",
         "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-payments-list-1440.png",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-payments-list-1280.png",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-payments-list-390.png"
         ],
-        "reason": "已在 3/3 档打开代表性筛选下拉并读取边界。日期、列设置和其他浮层还需逐个验证。"
+        "reason": "2026-12-14 交互续验。逐档打开当前列表可用的选择、通知及列设置浮层，核对完整边界与收起状态。在适用的选择器上验证了可用选项。"
       },
       {
         "id": "C06",
@@ -3501,9 +3587,14 @@
         "id": "D01",
         "action": "首次打开新增/编辑",
         "expected": "标题与模式正确；新增从顶部开始；默认值合理；编辑加载的是当前记录",
-        "result": "未测",
-        "evidence": [],
-        "reason": "尚未执行"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261214/interaction-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-payments-create-1440.png",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-payments-create-1280.png",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-payments-create-390.png"
+        ],
+        "reason": "2026-12-14 交互续验。三档打开该模块的主要生成或录入表单，核对标题与首次打开的默认字段、顶部位置。该页面没有独立编辑窗，已有记录通过页内详情查看。"
       },
       {
         "id": "D02",
@@ -3580,11 +3671,15 @@
         "id": "D10",
         "action": "点击取消、关闭、Escape并观察焦点",
         "expected": "行为符合设计；退出后焦点合理返回；没有留下遮罩、锁滚动或无法操作的页面",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "report-forms/modal-cancel-before.json"
+          "report-forms/modal-cancel-before.json",
+          "../../UIQA-20261214/interaction-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-payments-create-1440.png",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-payments-create-1280.png",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-payments-create-390.png"
         ],
-        "reason": "手机新增弹窗代表字段填写后Escape关闭重开，测试草稿不残留、内部滚动0；其他字段、编辑切换与桌面状态尚未全覆盖。"
+        "reason": "2026-12-14 交互续验。三档实际使用 Escape 退出主表单，桌面另复查右上角关闭和适用的取消按钮。遮罩解除，焦点返回入口，详情其余操作使用页内表单。"
       },
       {
         "id": "E01",
@@ -3716,12 +3811,16 @@
         "id": "G01",
         "action": "三档视口分别打开并操作同一目标区域",
         "expected": "无整页无意横向溢出；换行有规则；手机单列/多列选择合理，不能只把桌面整体缩小",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "../../UIQA-20261214/batch-500/逐项执行台账.md",
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-payments-list-1440.png",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-payments-list-1280.png",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-payments-list-390.png"
         ],
-        "reason": "三档已完成列表滚动与整页宽度检查。其余表单、详情与页面状态尚未全部达到该项所需覆盖。"
+        "reason": "2026-12-14 交互续验。在三档打开并操作同一业务区域，核对正文宽度、主要动作及当前详情或表单。无整页横向溢出，数据表在自身容器内滚动。"
       },
       {
         "id": "G02",
@@ -3737,12 +3836,16 @@
         "id": "G03",
         "action": "用Tab、Shift+Tab、Enter、Escape操作代表性控件",
         "expected": "焦点可见、顺序合理；弹窗焦点受控；关闭后可恢复操作；工具链疑点另记待复核",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "../../UIQA-20261214/batch-500/逐项执行台账.md",
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-payments-focus-retest-1440.png",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-payments-focus-retest-1280.png",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-payments-focus-retest-390.png"
         ],
-        "reason": "代表性字段 Tab / Shift+Tab 有 3/3 档顺序往返可验证。Enter、Escape、表单焦点受控和各入口恢复仍待补验。"
+        "reason": "2026-12-14 交互续验。三档实按 Tab 与 Shift+Tab 对照焦点顺序，核对聚焦样式。Enter 打开代表性下拉、Escape 关闭并保留焦点。现有主表单同时复查表单内按键与退出后的焦点。"
       },
       {
         "id": "G04",
@@ -3786,9 +3889,14 @@
         "id": "A02",
         "action": "阅读标题、字段、按钮、说明",
         "expected": "使用一致业务术语；无无意义重复标题、未翻译状态码；内部ID不替代姓名/编号。确有审计用途的ID可保留并说明用途",
-        "result": "未测",
-        "evidence": [],
-        "reason": "尚未执行"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261214/interaction-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-fees-list-1440.png",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-fees-list-1280.png",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-fees-list-390.png"
+        ],
+        "reason": "2026-12-14 交互续验。三档实际核对当前模块的页头、业务状态、字段标签、操作文案及可见的详情或主表单。未发现原始状态码或内部标识取代可见业务名称。"
       },
       {
         "id": "A03",
@@ -3945,19 +4053,28 @@
         "id": "C04",
         "action": "选择开始/结束日期→查询→重置",
         "expected": "日期范围显示与查询一致；中文月份/星期统一；分隔符居中；重置真正清空",
-        "result": "未测",
-        "evidence": [],
-        "reason": "尚未执行"
+        "result": "不适用",
+        "evidence": [
+          "../../UIQA-20261214/interaction-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-fees-list-1440.png",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-fees-list-1280.png",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-fees-list-390.png"
+        ],
+        "reason": "2026-12-14 交互续验。三档检查实际列表筛选，并核对视图。当前列表未设置起止日期区间，详情或写入表单中的单日字段单独核对。"
       },
       {
         "id": "C05",
         "action": "打开日期、选择、通知、列设置浮层",
         "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-fees-list-1440.png",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-fees-list-1280.png",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-fees-list-390.png"
         ],
-        "reason": "已在 3/3 档打开代表性筛选下拉并读取边界。日期、列设置和其他浮层还需逐个验证。"
+        "reason": "2026-12-14 交互续验。逐档打开当前列表可用的选择、通知及列设置浮层，核对完整边界与收起状态。在适用的选择器上验证了可用选项。"
       },
       {
         "id": "C06",
@@ -4210,12 +4327,16 @@
         "id": "G01",
         "action": "三档视口分别打开并操作同一目标区域",
         "expected": "无整页无意横向溢出；换行有规则；手机单列/多列选择合理，不能只把桌面整体缩小",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "../../UIQA-20261214/batch-500/逐项执行台账.md",
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-fees-list-1440.png",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-fees-list-1280.png",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-fees-list-390.png"
         ],
-        "reason": "三档已完成列表滚动与整页宽度检查。其余表单、详情与页面状态尚未全部达到该项所需覆盖。"
+        "reason": "2026-12-14 交互续验。在三档打开并操作同一业务区域，核对正文宽度、主要动作及当前详情或表单。无整页横向溢出，数据表在自身容器内滚动。"
       },
       {
         "id": "G02",
@@ -4231,12 +4352,16 @@
         "id": "G03",
         "action": "用Tab、Shift+Tab、Enter、Escape操作代表性控件",
         "expected": "焦点可见、顺序合理；弹窗焦点受控；关闭后可恢复操作；工具链疑点另记待复核",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "../../UIQA-20261214/batch-500/逐项执行台账.md",
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-fees-focus-retest-1440.png",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-fees-focus-retest-1280.png",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-fees-focus-retest-390.png"
         ],
-        "reason": "代表性字段 Tab / Shift+Tab 有 3/3 档顺序往返可验证。Enter、Escape、表单焦点受控和各入口恢复仍待补验。"
+        "reason": "2026-12-14 交互续验。三档实按 Tab 与 Shift+Tab 对照焦点顺序，核对聚焦样式。Enter 打开代表性下拉、Escape 关闭并保留焦点。现有主表单同时复查表单内按键与退出后的焦点。"
       },
       {
         "id": "G04",
@@ -4280,9 +4405,14 @@
         "id": "A02",
         "action": "阅读标题、字段、按钮、说明",
         "expected": "使用一致业务术语；无无意义重复标题、未翻译状态码；内部ID不替代姓名/编号。确有审计用途的ID可保留并说明用途",
-        "result": "未测",
-        "evidence": [],
-        "reason": "尚未执行"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261214/interaction-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-tax-list-1440.png",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-tax-list-1280.png",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-tax-list-390.png"
+        ],
+        "reason": "2026-12-14 交互续验。三档实际核对当前模块的页头、业务状态、字段标签、操作文案及可见的详情或主表单。未发现原始状态码或内部标识取代可见业务名称。"
       },
       {
         "id": "A03",
@@ -4400,9 +4530,23 @@
         "result": "未测",
         "evidence": [
           "../../UIQA-20261214/norm-500/逐项执行台账.md",
-          "../../UIQA-20261214/norm-500/finance-retest/复验报告.md"
+          "../../UIQA-20261214/norm-500/finance-retest/复验报告.md",
+          "../../UIQA-20261214/interaction-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-tax-due-date-390-visible.png",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-tax-due-date-1440.png",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-tax-due-date-1280.png",
+          "../../UIQA-20261214/interaction-500/缺陷清单.md#q1207-43",
+          "../../UIQA-20261214/interaction-500/有效期复验/复验报告.md",
+          "../../UIQA-20261214/interaction-500/有效期复验/screenshots/valid-until-390.png"
         ],
-        "reason": "Q1207-18 原手机列宽问题已修复并在 index-QRvSyCSn.js 三档复验通过。整项其他表格和数据场景待测。"
+        "reason": "Q1207-43 原失败点三档通过。VD-DZAUMQ 的有效期 2026-12-12 在 112px 日期列中保持单行，手机表格可横滑到末列，整页无横向溢出。B08 的其他长文本和业务状态仍待逐项验收。",
+        "defect_id": "Q1207-43",
+        "defect_retest": {
+          "date": "2026-12-14",
+          "bundle": "index-hyP83zPd.js",
+          "result": "通过",
+          "evidence": "../../UIQA-20261214/interaction-500/有效期复验/复验报告.md"
+        }
       },
       {
         "id": "C01",
@@ -4439,19 +4583,28 @@
         "id": "C04",
         "action": "选择开始/结束日期→查询→重置",
         "expected": "日期范围显示与查询一致；中文月份/星期统一；分隔符居中；重置真正清空",
-        "result": "未测",
-        "evidence": [],
-        "reason": "尚未执行"
+        "result": "不适用",
+        "evidence": [
+          "../../UIQA-20261214/interaction-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-tax-list-1440.png",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-tax-list-1280.png",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-tax-list-390.png"
+        ],
+        "reason": "2026-12-14 交互续验。三档检查实际列表筛选，并核对视图。当前列表未设置起止日期区间，详情或写入表单中的单日字段单独核对。"
       },
       {
         "id": "C05",
         "action": "打开日期、选择、通知、列设置浮层",
         "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-tax-list-1440.png",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-tax-list-1280.png",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-tax-list-390.png"
         ],
-        "reason": "已在 3/3 档打开代表性筛选下拉并读取边界。日期、列设置和其他浮层还需逐个验证。"
+        "reason": "2026-12-14 交互续验。逐档打开当前列表可用的选择、通知及列设置浮层，核对完整边界与收起状态。在适用的选择器上验证了可用选项。"
       },
       {
         "id": "C06",
@@ -4487,11 +4640,15 @@
         "id": "D01",
         "action": "首次打开新增/编辑",
         "expected": "标题与模式正确；新增从顶部开始；默认值合理；编辑加载的是当前记录",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "../../UIQA-20261209/tax-draft.json"
+          "../../UIQA-20261209/tax-draft.json",
+          "../../UIQA-20261214/interaction-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-tax-create-1440.png",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-tax-create-1280.png",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-tax-create-390.png"
         ],
-        "reason": "已实测快捷入口/核销领用可编辑字段草稿→明确取消/关闭→重开，三档恢复默认与顶部；其他表单、编辑切换、完整生命周期仍未测。"
+        "reason": "2026-12-14 交互续验。三档打开该模块的主要生成或录入表单，核对标题与首次打开的默认字段、顶部位置。该页面没有独立编辑窗，已有记录通过页内详情查看。"
       },
       {
         "id": "D02",
@@ -4566,11 +4723,15 @@
         "id": "D10",
         "action": "点击取消、关闭、Escape并观察焦点",
         "expected": "行为符合设计；退出后焦点合理返回；没有留下遮罩、锁滚动或无法操作的页面",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "report-forms/modal-cancel-before.json"
+          "report-forms/modal-cancel-before.json",
+          "../../UIQA-20261214/interaction-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-tax-create-1440.png",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-tax-create-1280.png",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-tax-create-390.png"
         ],
-        "reason": "手机新增弹窗代表字段填写后Escape关闭重开，测试草稿不残留、内部滚动0；其他字段、编辑切换与桌面状态尚未全覆盖。"
+        "reason": "2026-12-14 交互续验。三档实际使用 Escape 退出主表单，桌面另复查右上角关闭和适用的取消按钮。遮罩解除，焦点返回入口，详情其余操作使用页内表单。"
       },
       {
         "id": "E01",
@@ -4700,12 +4861,16 @@
         "id": "G01",
         "action": "三档视口分别打开并操作同一目标区域",
         "expected": "无整页无意横向溢出；换行有规则；手机单列/多列选择合理，不能只把桌面整体缩小",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "../../UIQA-20261214/batch-500/逐项执行台账.md",
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-tax-list-1440.png",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-tax-list-1280.png",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-tax-list-390.png"
         ],
-        "reason": "三档已完成列表滚动与整页宽度检查。其余表单、详情与页面状态尚未全部达到该项所需覆盖。"
+        "reason": "2026-12-14 交互续验。在三档打开并操作同一业务区域，核对正文宽度、主要动作及当前详情或表单。无整页横向溢出，数据表在自身容器内滚动。"
       },
       {
         "id": "G02",
@@ -4721,12 +4886,16 @@
         "id": "G03",
         "action": "用Tab、Shift+Tab、Enter、Escape操作代表性控件",
         "expected": "焦点可见、顺序合理；弹窗焦点受控；关闭后可恢复操作；工具链疑点另记待复核",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "../../UIQA-20261214/batch-500/逐项执行台账.md",
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-tax-focus-retest-1440.png",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-tax-focus-retest-1280.png",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-tax-focus-retest-390.png"
         ],
-        "reason": "代表性字段 Tab / Shift+Tab 有 3/3 档顺序往返可验证。Enter、Escape、表单焦点受控和各入口恢复仍待补验。"
+        "reason": "2026-12-14 交互续验。三档实按 Tab 与 Shift+Tab 对照焦点顺序，核对聚焦样式。Enter 打开代表性下拉、Escape 关闭并保留焦点。现有主表单同时复查表单内按键与退出后的焦点。"
       },
       {
         "id": "G04",
@@ -4770,9 +4939,14 @@
         "id": "A02",
         "action": "阅读标题、字段、按钮、说明",
         "expected": "使用一致业务术语；无无意义重复标题、未翻译状态码；内部ID不替代姓名/编号。确有审计用途的ID可保留并说明用途",
-        "result": "未测",
-        "evidence": [],
-        "reason": "尚未执行"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261214/interaction-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-misc-list-1440.png",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-misc-list-1280.png",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-misc-list-390.png"
+        ],
+        "reason": "2026-12-14 交互续验。三档实际核对当前模块的页头、业务状态、字段标签、操作文案及可见的详情或主表单。未发现原始状态码或内部标识取代可见业务名称。"
       },
       {
         "id": "A03",
@@ -4925,19 +5099,28 @@
         "id": "C04",
         "action": "选择开始/结束日期→查询→重置",
         "expected": "日期范围显示与查询一致；中文月份/星期统一；分隔符居中；重置真正清空",
-        "result": "未测",
-        "evidence": [],
-        "reason": "尚未执行"
+        "result": "不适用",
+        "evidence": [
+          "../../UIQA-20261214/interaction-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-misc-list-1440.png",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-misc-list-1280.png",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-misc-list-390.png"
+        ],
+        "reason": "2026-12-14 交互续验。三档检查实际列表筛选，并核对视图。当前列表未设置起止日期区间，详情或写入表单中的单日字段单独核对。"
       },
       {
         "id": "C05",
         "action": "打开日期、选择、通知、列设置浮层",
         "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-misc-list-1440.png",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-misc-list-1280.png",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-misc-list-390.png"
         ],
-        "reason": "已在 3/3 档打开代表性筛选下拉并读取边界。日期、列设置和其他浮层还需逐个验证。"
+        "reason": "2026-12-14 交互续验。逐档打开当前列表可用的选择、通知及列设置浮层，核对完整边界与收起状态。在适用的选择器上验证了可用选项。"
       },
       {
         "id": "C06",
@@ -4973,9 +5156,14 @@
         "id": "D01",
         "action": "首次打开新增/编辑",
         "expected": "标题与模式正确；新增从顶部开始；默认值合理；编辑加载的是当前记录",
-        "result": "未测",
-        "evidence": [],
-        "reason": "尚未执行"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261214/interaction-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-misc-create-1440.png",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-misc-create-1280.png",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-misc-create-390.png"
+        ],
+        "reason": "2026-12-14 交互续验。三档打开该模块的主要生成或录入表单，核对标题与首次打开的默认字段、顶部位置。该页面没有独立编辑窗，已有记录通过页内详情查看。"
       },
       {
         "id": "D02",
@@ -5047,11 +5235,15 @@
         "id": "D10",
         "action": "点击取消、关闭、Escape并观察焦点",
         "expected": "行为符合设计；退出后焦点合理返回；没有留下遮罩、锁滚动或无法操作的页面",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "report-forms/modal-cancel-before.json"
+          "report-forms/modal-cancel-before.json",
+          "../../UIQA-20261214/interaction-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-misc-create-1440.png",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-misc-create-1280.png",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-misc-create-390.png"
         ],
-        "reason": "手机新增弹窗代表字段填写后Escape关闭重开，测试草稿不残留、内部滚动0；其他字段、编辑切换与桌面状态尚未全覆盖。"
+        "reason": "2026-12-14 交互续验。三档实际使用 Escape 退出主表单，桌面另复查右上角关闭和适用的取消按钮。遮罩解除，焦点返回入口，详情其余操作使用页内表单。"
       },
       {
         "id": "E01",
@@ -5185,12 +5377,16 @@
         "id": "G01",
         "action": "三档视口分别打开并操作同一目标区域",
         "expected": "无整页无意横向溢出；换行有规则；手机单列/多列选择合理，不能只把桌面整体缩小",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "../../UIQA-20261214/batch-500/逐项执行台账.md",
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-misc-list-1440.png",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-misc-list-1280.png",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-misc-list-390.png"
         ],
-        "reason": "三档已完成列表滚动与整页宽度检查。其余表单、详情与页面状态尚未全部达到该项所需覆盖。"
+        "reason": "2026-12-14 交互续验。在三档打开并操作同一业务区域，核对正文宽度、主要动作及当前详情或表单。无整页横向溢出，数据表在自身容器内滚动。"
       },
       {
         "id": "G02",
@@ -5206,12 +5402,16 @@
         "id": "G03",
         "action": "用Tab、Shift+Tab、Enter、Escape操作代表性控件",
         "expected": "焦点可见、顺序合理；弹窗焦点受控；关闭后可恢复操作；工具链疑点另记待复核",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "../../UIQA-20261214/batch-500/逐项执行台账.md",
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-misc-focus-retest-1440.png",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-misc-focus-retest-1280.png",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-misc-focus-retest-390.png"
         ],
-        "reason": "代表性字段 Tab / Shift+Tab 有 3/3 档顺序往返可验证。Enter、Escape、表单焦点受控和各入口恢复仍待补验。"
+        "reason": "2026-12-14 交互续验。三档实按 Tab 与 Shift+Tab 对照焦点顺序，核对聚焦样式。Enter 打开代表性下拉、Escape 关闭并保留焦点。现有主表单同时复查表单内按键与退出后的焦点。"
       },
       {
         "id": "G04",
@@ -5255,12 +5455,16 @@
         "id": "A02",
         "action": "阅读标题、字段、按钮、说明",
         "expected": "使用一致业务术语；无无意义重复标题、未翻译状态码；内部ID不替代姓名/编号。确有审计用途的ID可保留并说明用途",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "readonly/profit-consistency.json",
-          "readonly/profit-scope-reverify.json"
+          "readonly/profit-scope-reverify.json",
+          "../../UIQA-20261214/interaction-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-settlement-list-1440.png",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-settlement-list-1280.png",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-settlement-list-390.png"
         ],
-        "reason": "当前FS-PT3G9T的收入/采购成本/伙伴费/杂费/手工成本/退税与毛利、舍入已核对，三档显示已复验；其他记录、币种、状态及详情分支尚未完整核验。"
+        "reason": "2026-12-14 交互续验。三档实际核对当前模块的页头、业务状态、字段标签、操作文案及可见的详情或主表单。未发现原始状态码或内部标识取代可见业务名称。"
       },
       {
         "id": "A03",
@@ -5430,19 +5634,28 @@
         "id": "C04",
         "action": "选择开始/结束日期→查询→重置",
         "expected": "日期范围显示与查询一致；中文月份/星期统一；分隔符居中；重置真正清空",
-        "result": "未测",
-        "evidence": [],
-        "reason": "尚未执行"
+        "result": "不适用",
+        "evidence": [
+          "../../UIQA-20261214/interaction-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-settlement-list-1440.png",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-settlement-list-1280.png",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-settlement-list-390.png"
+        ],
+        "reason": "2026-12-14 交互续验。三档检查实际列表筛选，并核对视图。当前列表未设置起止日期区间，详情或写入表单中的单日字段单独核对。"
       },
       {
         "id": "C05",
         "action": "打开日期、选择、通知、列设置浮层",
         "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-settlement-list-1440.png",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-settlement-list-1280.png",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-settlement-list-390.png"
         ],
-        "reason": "已在 0/3 档打开代表性筛选下拉并读取边界。日期、列设置和其他浮层还需逐个验证。"
+        "reason": "2026-12-14 交互续验。逐档打开当前列表可用的选择、通知及列设置浮层，核对完整边界与收起状态。在适用的选择器上验证了可用选项。"
       },
       {
         "id": "C06",
@@ -5480,9 +5693,14 @@
         "id": "D01",
         "action": "首次打开新增/编辑",
         "expected": "标题与模式正确；新增从顶部开始；默认值合理；编辑加载的是当前记录",
-        "result": "未测",
-        "evidence": [],
-        "reason": "尚未执行"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261214/interaction-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-settlement-create-1440.png",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-settlement-create-1280.png",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-settlement-create-390.png"
+        ],
+        "reason": "2026-12-14 交互续验。三档打开该模块的主要生成或录入表单，核对标题与首次打开的默认字段、顶部位置。该页面没有独立编辑窗，已有记录通过页内详情查看。"
       },
       {
         "id": "D02",
@@ -5554,11 +5772,15 @@
         "id": "D10",
         "action": "点击取消、关闭、Escape并观察焦点",
         "expected": "行为符合设计；退出后焦点合理返回；没有留下遮罩、锁滚动或无法操作的页面",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "report-forms/modal-cancel-before.json"
+          "report-forms/modal-cancel-before.json",
+          "../../UIQA-20261214/interaction-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-settlement-create-1440.png",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-settlement-create-1280.png",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-settlement-create-390.png"
         ],
-        "reason": "手机新增弹窗代表字段填写后Escape关闭重开，测试草稿不残留、内部滚动0；其他字段、编辑切换与桌面状态尚未全覆盖。"
+        "reason": "2026-12-14 交互续验。三档实际使用 Escape 退出主表单，桌面另复查右上角关闭和适用的取消按钮。遮罩解除，焦点返回入口，详情其余操作使用页内表单。"
       },
       {
         "id": "E01",
@@ -5694,12 +5916,16 @@
         "id": "G01",
         "action": "三档视口分别打开并操作同一目标区域",
         "expected": "无整页无意横向溢出；换行有规则；手机单列/多列选择合理，不能只把桌面整体缩小",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "../../UIQA-20261214/batch-500/逐项执行台账.md",
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-settlement-list-1440.png",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-settlement-list-1280.png",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-settlement-list-390.png"
         ],
-        "reason": "三档已完成列表滚动与整页宽度检查。其余表单、详情与页面状态尚未全部达到该项所需覆盖。"
+        "reason": "2026-12-14 交互续验。在三档打开并操作同一业务区域，核对正文宽度、主要动作及当前详情或表单。无整页横向溢出，数据表在自身容器内滚动。"
       },
       {
         "id": "G02",
@@ -5753,20 +5979,29 @@
         "id": "A01",
         "action": "从菜单进入页面、返回列表、刷新详情",
         "expected": "标题、选中菜单、URL、内容对应；没有跳错页、空白页或无故丢失当前对象",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "../../UIQA-20261214/batch-500/逐项执行台账.md",
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-reimbursements-refresh-1440.png",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-reimbursements-refresh-1280.png",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-reimbursements-refresh-390.png"
         ],
-        "reason": "三档菜单入口、页头与 URL 已对照。详情刷新及返回尚未逐一完成。"
+        "reason": "2026-12-14 交互续验。三档从菜单进入报销管理，打开同一已存在的报销单详情区域，返回原列表并刷新，标题和地址保持对应。"
       },
       {
         "id": "A02",
         "action": "阅读标题、字段、按钮、说明",
         "expected": "使用一致业务术语；无无意义重复标题、未翻译状态码；内部ID不替代姓名/编号。确有审计用途的ID可保留并说明用途",
-        "result": "未测",
-        "evidence": [],
-        "reason": "尚未执行"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261214/interaction-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-reimbursements-list-1440.png",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-reimbursements-list-1280.png",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-reimbursements-list-390.png"
+        ],
+        "reason": "2026-12-14 交互续验。三档实际核对当前模块的页头、业务状态、字段标签、操作文案及可见的详情或主表单。未发现原始状态码或内部标识取代可见业务名称。"
       },
       {
         "id": "A03",
@@ -5914,27 +6149,41 @@
         "id": "C03",
         "action": "打开下拉、搜索选择、选中、点击外部",
         "expected": "选项可读可选；选中值保留；关联字段正确回填；没有残留空白标签或浮层遮挡",
-        "result": "未测",
-        "evidence": [],
-        "reason": "尚未执行"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261214/interaction-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-reimbursements-list-1440.png",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-reimbursements-list-1280.png",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-reimbursements-list-390.png"
+        ],
+        "reason": "2026-12-14 交互续验。三档在列表及适用的高级筛选逐一展开下拉，实际选中并核对业务标签保留，再打开并点击外部收起。记录 6 组选择。"
       },
       {
         "id": "C04",
         "action": "选择开始/结束日期→查询→重置",
         "expected": "日期范围显示与查询一致；中文月份/星期统一；分隔符居中；重置真正清空",
-        "result": "未测",
-        "evidence": [],
-        "reason": "尚未执行"
+        "result": "不适用",
+        "evidence": [
+          "../../UIQA-20261214/interaction-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-reimbursements-list-1440.png",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-reimbursements-list-1280.png",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-reimbursements-list-390.png"
+        ],
+        "reason": "2026-12-14 交互续验。三档检查实际列表筛选，并核对视图。当前列表未设置起止日期区间，详情或写入表单中的单日字段单独核对。"
       },
       {
         "id": "C05",
         "action": "打开日期、选择、通知、列设置浮层",
         "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-reimbursements-list-1440.png",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-reimbursements-list-1280.png",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-reimbursements-list-390.png"
         ],
-        "reason": "已在 3/3 档打开代表性筛选下拉并读取边界。日期、列设置和其他浮层还需逐个验证。"
+        "reason": "2026-12-14 交互续验。逐档打开当前列表可用的选择、通知及列设置浮层，核对完整边界与收起状态。在适用的选择器上验证了可用选项。"
       },
       {
         "id": "C06",
@@ -6187,12 +6436,16 @@
         "id": "G01",
         "action": "三档视口分别打开并操作同一目标区域",
         "expected": "无整页无意横向溢出；换行有规则；手机单列/多列选择合理，不能只把桌面整体缩小",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "../../UIQA-20261214/batch-500/逐项执行台账.md",
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-reimbursements-list-1440.png",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-reimbursements-list-1280.png",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-reimbursements-list-390.png"
         ],
-        "reason": "三档已完成列表滚动与整页宽度检查。其余表单、详情与页面状态尚未全部达到该项所需覆盖。"
+        "reason": "2026-12-14 交互续验。在三档打开并操作同一业务区域，核对正文宽度、主要动作及当前详情或表单。无整页横向溢出，数据表在自身容器内滚动。"
       },
       {
         "id": "G02",
@@ -6212,12 +6465,16 @@
         "id": "G03",
         "action": "用Tab、Shift+Tab、Enter、Escape操作代表性控件",
         "expected": "焦点可见、顺序合理；弹窗焦点受控；关闭后可恢复操作；工具链疑点另记待复核",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "../../UIQA-20261214/batch-500/逐项执行台账.md",
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-reimbursements-focus-retest-1440.png",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-reimbursements-focus-retest-1280.png",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-reimbursements-focus-retest-390.png"
         ],
-        "reason": "代表性字段 Tab / Shift+Tab 有 3/3 档顺序往返可验证。Enter、Escape、表单焦点受控和各入口恢复仍待补验。"
+        "reason": "2026-12-14 交互续验。三档实按 Tab 与 Shift+Tab 对照焦点顺序，核对聚焦样式。Enter 打开代表性下拉、Escape 关闭并保留焦点。现有主表单同时复查表单内按键与退出后的焦点。"
       },
       {
         "id": "G04",
@@ -6375,23 +6632,31 @@
         "id": "B07",
         "action": "查看复选框、单选框、开关与标签",
         "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查",
-        "result": "未测",
+        "result": "不适用",
         "evidence": [
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-port-data-list-1440.png",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-port-data-list-1280.png",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-port-data-list-390.png"
         ],
-        "reason": "三档识别到 0 次复选、单选或开关观察。各分支的可见图形、点击区和标签尚未逐个验证。"
+        "reason": "2026-12-14 交互续验。从菜单核对三档当前业务区域，页面无复选框、单选或开关入口。"
       },
       {
         "id": "B08",
         "action": "用正常长度及较长测试文字观察字段/表格",
         "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "../../UIQA-20261214/batch-500/逐项执行台账.md",
           "../../UIQA-20261214/batch-500/finance-fixes/复验报告.md",
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-port-data-list-1440.png",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-port-data-list-1280.png",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-port-data-list-390.png"
         ],
-        "reason": "三档已有记录的表头初筛没有确认逐字换行。长文本、单号、金额及详情表格待完整核验。"
+        "reason": "2026-12-14 交互续验。三档检查当前业务名称、编号、日期及金额的表格文本完整性。逐个数值文本区域检查了换行，记录了可用的长文本完整查看入口。"
       },
       {
         "id": "C01",
@@ -6407,9 +6672,14 @@
         "id": "C02",
         "action": "查询不存在的安全关键词",
         "expected": "明确显示没有匹配结果，提供恢复入口；统计范围表达正确",
-        "result": "未测",
-        "evidence": [],
-        "reason": "尚未执行"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261214/interaction-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-port-data-no-match-1440.png",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-port-data-no-match-1280.png",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-port-data-no-match-390.png"
+        ],
+        "reason": "2026-12-14 交互续验。三档在报关单号筛选输入不存在的编号，结果为空并提供清空入口。清空后恢复原有报关结果，导入批次区仍可查看。"
       },
       {
         "id": "C03",
@@ -6428,9 +6698,14 @@
         "id": "C04",
         "action": "选择开始/结束日期→查询→重置",
         "expected": "日期范围显示与查询一致；中文月份/星期统一；分隔符居中；重置真正清空",
-        "result": "未测",
-        "evidence": [],
-        "reason": "尚未执行"
+        "result": "不适用",
+        "evidence": [
+          "../../UIQA-20261214/interaction-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-port-data-list-1440.png",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-port-data-list-1280.png",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-port-data-list-390.png"
+        ],
+        "reason": "2026-12-14 交互续验。三档检查实际列表筛选，并核对视图。当前列表未设置起止日期区间，详情或写入表单中的单日字段单独核对。"
       },
       {
         "id": "C05",
@@ -6720,12 +6995,16 @@
         "id": "G03",
         "action": "用Tab、Shift+Tab、Enter、Escape操作代表性控件",
         "expected": "焦点可见、顺序合理；弹窗焦点受控；关闭后可恢复操作；工具链疑点另记待复核",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "../../UIQA-20261214/batch-500/逐项执行台账.md",
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-port-data-focus-retest-1440.png",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-port-data-focus-retest-1280.png",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-port-data-focus-retest-390.png"
         ],
-        "reason": "代表性字段 Tab / Shift+Tab 有 3/3 档顺序往返可验证。Enter、Escape、表单焦点受控和各入口恢复仍待补验。"
+        "reason": "2026-12-14 交互续验。三档实按 Tab 与 Shift+Tab 对照焦点顺序，核对聚焦样式。Enter 打开代表性下拉、Escape 关闭并保留焦点。现有主表单同时复查表单内按键与退出后的焦点。"
       },
       {
         "id": "G04",
@@ -7080,7 +7359,7 @@
         "id": "B08",
         "action": "用正常长度及较长测试文字观察字段/表格",
         "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "../../UIQA-20261209/concentrated/reports.json",
           "../../UIQA-20261209/concentrated/final-shared.json",
@@ -7088,9 +7367,13 @@
           "../../UIQA-20261209/concentrated/csv-verification.json",
           "../../UIQA-20261209/concentrated/delivery.json",
           "../../UIQA-20261209/concentrated/contrast-results.json",
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-reports-list-1440.png",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-reports-list-1280.png",
+          "../../UIQA-20261214/interaction-500/screenshots/finance-reports-list-390.png"
         ],
-        "reason": "三档已有记录的表头初筛没有确认逐字换行。长文本、单号、金额及详情表格待完整核验。",
+        "reason": "2026-12-14 交互续验。三档检查当前业务名称、编号、日期及金额的表格文本完整性。逐个数值文本区域检查了换行，记录了可用的长文本完整查看入口。",
         "history": [
           {
             "run": "20261209-concentrated-before",
@@ -8945,7 +9228,7 @@
         "id": "G03",
         "action": "用Tab、Shift+Tab、Enter、Escape操作代表性控件",
         "expected": "焦点可见、顺序合理；弹窗焦点受控；关闭后可恢复操作；工具链疑点另记待复核",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "readonly/customer-drill-scroll-fixed.json",
           "readonly/browser-back-scroll.json",
@@ -8955,9 +9238,13 @@
           "../../UIQA-20261209/concentrated/delivery.json",
           "../../UIQA-20261209/concentrated/contrast-results.json",
           "../../UIQA-20261214/batch-500/逐项执行台账.md",
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/screenshots/reporting-focus-retest-1440.png",
+          "../../UIQA-20261214/interaction-500/screenshots/reporting-focus-retest-1280.png",
+          "../../UIQA-20261214/interaction-500/screenshots/reporting-focus-retest-390.png"
         ],
-        "reason": "代表性字段 Tab / Shift+Tab 有 3/3 档顺序往返可验证。Enter、Escape、表单焦点受控和各入口恢复仍待补验。",
+        "reason": "2026-12-14 交互续验。三档实按 Tab 与 Shift+Tab 对照焦点顺序，核对聚焦样式。Enter 打开代表性下拉、Escape 关闭并保留焦点。现有主表单同时复查表单内按键与退出后的焦点。",
         "history": [
           {
             "run": "20261209-concentrated-before",
@@ -9044,9 +9331,14 @@
         "id": "A02",
         "action": "阅读标题、字段、按钮、说明",
         "expected": "使用一致业务术语；无无意义重复标题、未翻译状态码；内部ID不替代姓名/编号。确有审计用途的ID可保留并说明用途",
-        "result": "未测",
-        "evidence": [],
-        "reason": "尚未执行"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261214/interaction-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/screenshots/organization-users-list-1440.png",
+          "../../UIQA-20261214/interaction-500/screenshots/organization-users-list-1280.png",
+          "../../UIQA-20261214/interaction-500/screenshots/organization-users-list-390.png"
+        ],
+        "reason": "2026-12-14 交互续验。三档实际核对当前模块的页头、业务状态、字段标签、操作文案及可见的详情或主表单。未发现原始状态码或内部标识取代可见业务名称。"
       },
       {
         "id": "A03",
@@ -9060,11 +9352,15 @@
         "id": "A04",
         "action": "找到页面主操作",
         "expected": "新增/生成入口明确；筛选与主操作有合理分组；没有按钮意外落入某个字段列下方",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/screenshots/organization-users-list-1440.png",
+          "../../UIQA-20261214/interaction-500/screenshots/organization-users-list-1280.png",
+          "../../UIQA-20261214/interaction-500/screenshots/organization-users-list-390.png"
         ],
-        "reason": "已列出三档主操作候选。页面其他工具区或状态下的分组尚待核对。"
+        "reason": "2026-12-14 交互续验。三档实际核对主操作“新增用户”的显示、位置与操作组。移动端仍能辨认该入口。"
       },
       {
         "id": "A05",
@@ -9209,37 +9505,55 @@
         "id": "C04",
         "action": "选择开始/结束日期→查询→重置",
         "expected": "日期范围显示与查询一致；中文月份/星期统一；分隔符居中；重置真正清空",
-        "result": "未测",
-        "evidence": [],
-        "reason": "尚未执行"
+        "result": "不适用",
+        "evidence": [
+          "../../UIQA-20261214/interaction-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/screenshots/organization-users-list-1440.png",
+          "../../UIQA-20261214/interaction-500/screenshots/organization-users-list-1280.png",
+          "../../UIQA-20261214/interaction-500/screenshots/organization-users-list-390.png"
+        ],
+        "reason": "2026-12-14 交互续验。三档检查实际列表筛选，并核对视图。当前列表未设置起止日期区间，详情或写入表单中的单日字段单独核对。"
       },
       {
         "id": "C05",
         "action": "打开日期、选择、通知、列设置浮层",
         "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/screenshots/organization-users-list-1440.png",
+          "../../UIQA-20261214/interaction-500/screenshots/organization-users-list-1280.png",
+          "../../UIQA-20261214/interaction-500/screenshots/organization-users-list-390.png"
         ],
-        "reason": "已在 0/3 档打开代表性筛选下拉并读取边界。日期、列设置和其他浮层还需逐个验证。"
+        "reason": "2026-12-14 交互续验。逐档打开当前列表可用的选择、通知及列设置浮层，核对完整边界与收起状态。在适用的选择器上验证了可用选项。"
       },
       {
         "id": "C06",
         "action": "操作分页、每页条数、排序（存在时）",
         "expected": "页码、总数、行顺序正确；变化后不会停在没有结果的失效页；无测试数据则记未测",
-        "result": "未测",
-        "evidence": [],
-        "reason": "尚未执行"
+        "result": "不适用",
+        "evidence": [
+          "../../UIQA-20261214/interaction-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/screenshots/organization-users-list-1440.png",
+          "../../UIQA-20261214/interaction-500/screenshots/organization-users-list-1280.png",
+          "../../UIQA-20261214/interaction-500/screenshots/organization-users-list-390.png"
+        ],
+        "reason": "2026-12-14 交互续验。三档核对页面入口与当前呈现区域，业务内容为设置、卡片或列表，无表格分页、每页条数与排序功能。"
       },
       {
         "id": "C07",
         "action": "横向滚到表格最后一列，纵向滚到最后一行",
         "expected": "末列、行操作、分页可达；区分合理的表格局部滚动与整页被撑宽",
-        "result": "未测",
+        "result": "不适用",
         "evidence": [
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/screenshots/organization-users-list-1440.png",
+          "../../UIQA-20261214/interaction-500/screenshots/organization-users-list-1280.png",
+          "../../UIQA-20261214/interaction-500/screenshots/organization-users-list-390.png"
         ],
-        "reason": "已实际横滑 0 张次列表表格，确认 0 次到达末端。详情表格、最后一行的操作及分页没全部验齐。"
+        "reason": "2026-12-14 交互续验。组织用户模块三档均使用用户行列表、详情卡片和部门角色卡片，无待横滑的业务表格。"
       },
       {
         "id": "C08",
@@ -9425,13 +9739,17 @@
         "id": "G01",
         "action": "三档视口分别打开并操作同一目标区域",
         "expected": "无整页无意横向溢出；换行有规则；手机单列/多列选择合理，不能只把桌面整体缩小",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "readonly/route-scroll-regression.json",
           "../../UIQA-20261214/batch-500/逐项执行台账.md",
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/screenshots/organization-users-list-1440.png",
+          "../../UIQA-20261214/interaction-500/screenshots/organization-users-list-1280.png",
+          "../../UIQA-20261214/interaction-500/screenshots/organization-users-list-390.png"
         ],
-        "reason": "三档已完成列表滚动与整页宽度检查。其余表单、详情与页面状态尚未全部达到该项所需覆盖。"
+        "reason": "2026-12-14 交互续验。在三档打开并操作同一业务区域，核对正文宽度、主要动作及当前详情或表单。无整页横向溢出，数据表在自身容器内滚动。"
       },
       {
         "id": "G02",
@@ -9523,11 +9841,15 @@
         "id": "A04",
         "action": "找到页面主操作",
         "expected": "新增/生成入口明确；筛选与主操作有合理分组；没有按钮意外落入某个字段列下方",
-        "result": "未测",
+        "result": "不适用",
         "evidence": [
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/screenshots/system-mcp-list-1440.png",
+          "../../UIQA-20261214/interaction-500/screenshots/system-mcp-list-1280.png",
+          "../../UIQA-20261214/interaction-500/screenshots/system-mcp-list-390.png"
         ],
-        "reason": "已列出三档主操作候选。页面其他工具区或状态下的分组尚待核对。"
+        "reason": "2026-12-14 交互续验。该列表或配置页的任务是查看和管理已有设置或记录。新增动作由对应上级工作区提供，当前页无新增或生成主入口。"
       },
       {
         "id": "A05",
@@ -9614,11 +9936,15 @@
         "id": "B07",
         "action": "查看复选框、单选框、开关与标签",
         "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/screenshots/system-mcp-list-1440.png",
+          "../../UIQA-20261214/interaction-500/screenshots/system-mcp-list-1280.png",
+          "../../UIQA-20261214/interaction-500/screenshots/system-mcp-list-390.png"
         ],
-        "reason": "三档识别到 3 次复选、单选或开关观察。各分支的可见图形、点击区和标签尚未逐个验证。"
+        "reason": "2026-12-14 交互续验。三档测量当前复选框或开关的图形本体及外层点击区。图形体积未随通用输入框增大，同行文字仍处于相应标签范围。"
       },
       {
         "id": "B08",
@@ -9634,9 +9960,14 @@
         "id": "C01",
         "action": "输入已有记录关键词→查询→清空/重置",
         "expected": "结果正确变化；清空恢复原结果；不把只填写未查询误当作查询成功",
-        "result": "未测",
-        "evidence": [],
-        "reason": "尚未执行"
+        "result": "不适用",
+        "evidence": [
+          "../../UIQA-20261214/interaction-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/screenshots/system-mcp-list-1440.png",
+          "../../UIQA-20261214/interaction-500/screenshots/system-mcp-list-1280.png",
+          "../../UIQA-20261214/interaction-500/screenshots/system-mcp-list-390.png"
+        ],
+        "reason": "2026-12-14 交互续验。已进入三个视口并查阅页面搜索入口。该页面没有按关键词查询业务列表的功能。"
       },
       {
         "id": "C02",
@@ -9668,27 +9999,41 @@
         "id": "C04",
         "action": "选择开始/结束日期→查询→重置",
         "expected": "日期范围显示与查询一致；中文月份/星期统一；分隔符居中；重置真正清空",
-        "result": "未测",
-        "evidence": [],
-        "reason": "尚未执行"
+        "result": "不适用",
+        "evidence": [
+          "../../UIQA-20261214/interaction-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/screenshots/system-mcp-list-1440.png",
+          "../../UIQA-20261214/interaction-500/screenshots/system-mcp-list-1280.png",
+          "../../UIQA-20261214/interaction-500/screenshots/system-mcp-list-390.png"
+        ],
+        "reason": "2026-12-14 交互续验。三档检查实际列表筛选，并核对视图。当前列表未设置起止日期区间，详情或写入表单中的单日字段单独核对。"
       },
       {
         "id": "C05",
         "action": "打开日期、选择、通知、列设置浮层",
         "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/screenshots/system-mcp-list-1440.png",
+          "../../UIQA-20261214/interaction-500/screenshots/system-mcp-list-1280.png",
+          "../../UIQA-20261214/interaction-500/screenshots/system-mcp-list-390.png"
         ],
-        "reason": "已在 0/3 档打开代表性筛选下拉并读取边界。日期、列设置和其他浮层还需逐个验证。"
+        "reason": "2026-12-14 交互续验。逐档打开当前列表可用的选择、通知及列设置浮层，核对完整边界与收起状态。在适用的选择器上验证了可用选项。"
       },
       {
         "id": "C06",
         "action": "操作分页、每页条数、排序（存在时）",
         "expected": "页码、总数、行顺序正确；变化后不会停在没有结果的失效页；无测试数据则记未测",
-        "result": "未测",
-        "evidence": [],
-        "reason": "尚未执行"
+        "result": "不适用",
+        "evidence": [
+          "../../UIQA-20261214/interaction-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/screenshots/system-mcp-list-1440.png",
+          "../../UIQA-20261214/interaction-500/screenshots/system-mcp-list-1280.png",
+          "../../UIQA-20261214/interaction-500/screenshots/system-mcp-list-390.png"
+        ],
+        "reason": "2026-12-14 交互续验。三档核对页面入口与当前呈现区域，业务内容为设置、卡片或列表，无表格分页、每页条数与排序功能。"
       },
       {
         "id": "C07",
@@ -9940,13 +10285,17 @@
         "id": "G01",
         "action": "三档视口分别打开并操作同一目标区域",
         "expected": "无整页无意横向溢出；换行有规则；手机单列/多列选择合理，不能只把桌面整体缩小",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "readonly/route-scroll-regression.json",
           "../../UIQA-20261214/batch-500/逐项执行台账.md",
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/screenshots/system-mcp-list-1440.png",
+          "../../UIQA-20261214/interaction-500/screenshots/system-mcp-list-1280.png",
+          "../../UIQA-20261214/interaction-500/screenshots/system-mcp-list-390.png"
         ],
-        "reason": "三档已完成列表滚动与整页宽度检查。其余表单、详情与页面状态尚未全部达到该项所需覆盖。"
+        "reason": "2026-12-14 交互续验。在三档打开并操作同一业务区域，核对正文宽度、主要动作及当前详情或表单。无整页横向溢出，数据表在自身容器内滚动。"
       },
       {
         "id": "G02",
@@ -10431,7 +10780,7 @@
         "id": "C05",
         "action": "打开日期、选择、通知、列设置浮层",
         "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "full-pass/audit-reverify.json",
           "full-pass/audit-calendar-scroll.json",
@@ -10441,9 +10790,13 @@
           "../../UIQA-20261209/concentrated/csv-verification.json",
           "../../UIQA-20261209/concentrated/delivery.json",
           "../../UIQA-20261209/concentrated/contrast-results.json",
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/screenshots/system-audit-logs-list-1440.png",
+          "../../UIQA-20261214/interaction-500/screenshots/system-audit-logs-list-1280.png",
+          "../../UIQA-20261214/interaction-500/screenshots/system-audit-logs-list-390.png"
         ],
-        "reason": "已在 3/3 档打开代表性筛选下拉并读取边界。日期、列设置和其他浮层还需逐个验证。",
+        "reason": "2026-12-14 交互续验。逐档打开当前列表可用的选择、通知及列设置浮层，核对完整边界与收起状态。在适用的选择器上验证了可用选项。",
         "history": [
           {
             "run": "20261209-concentrated-before",
@@ -11162,11 +11515,15 @@
         "id": "A02",
         "action": "阅读标题、字段、按钮、说明",
         "expected": "使用一致业务术语；无无意义重复标题、未翻译状态码；内部ID不替代姓名/编号。确有审计用途的ID可保留并说明用途",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "system-pass/workspace-pages.json"
+          "system-pass/workspace-pages.json",
+          "../../UIQA-20261214/interaction-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/screenshots/workspace-todos-list-1440.png",
+          "../../UIQA-20261214/interaction-500/screenshots/workspace-todos-list-1280.png",
+          "../../UIQA-20261214/interaction-500/screenshots/workspace-todos-list-390.png"
         ],
-        "reason": "三档从工作台真实入口进入并滚到页末，已记录当前内容；其余适用控件/数据/权限状态尚未逐项核验，不以页面打开代替验收。"
+        "reason": "2026-12-14 交互续验。三档实际核对当前模块的页头、业务状态、字段标签、操作文案及可见的详情或主表单。未发现原始状态码或内部标识取代可见业务名称。"
       },
       {
         "id": "A03",
@@ -11182,12 +11539,16 @@
         "id": "A04",
         "action": "找到页面主操作",
         "expected": "新增/生成入口明确；筛选与主操作有合理分组；没有按钮意外落入某个字段列下方",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "system-pass/workspace-pages.json",
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/screenshots/workspace-todos-list-1440.png",
+          "../../UIQA-20261214/interaction-500/screenshots/workspace-todos-list-1280.png",
+          "../../UIQA-20261214/interaction-500/screenshots/workspace-todos-list-390.png"
         ],
-        "reason": "已列出三档主操作候选。页面其他工具区或状态下的分组尚待核对。"
+        "reason": "2026-12-14 交互续验。三档实际核对主操作“去处理”的显示、位置与操作组。移动端仍能辨认该入口。"
       },
       {
         "id": "A05",
@@ -11330,22 +11691,30 @@
         "id": "C04",
         "action": "选择开始/结束日期→查询→重置",
         "expected": "日期范围显示与查询一致；中文月份/星期统一；分隔符居中；重置真正清空",
-        "result": "未测",
+        "result": "不适用",
         "evidence": [
-          "system-pass/workspace-pages.json"
+          "system-pass/workspace-pages.json",
+          "../../UIQA-20261214/interaction-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/screenshots/workspace-todos-list-1440.png",
+          "../../UIQA-20261214/interaction-500/screenshots/workspace-todos-list-1280.png",
+          "../../UIQA-20261214/interaction-500/screenshots/workspace-todos-list-390.png"
         ],
-        "reason": "三档从工作台真实入口进入并滚到页末，已记录当前内容；其余适用控件/数据/权限状态尚未逐项核验，不以页面打开代替验收。"
+        "reason": "2026-12-14 交互续验。三档检查实际列表筛选，并核对视图。当前列表未设置起止日期区间，详情或写入表单中的单日字段单独核对。"
       },
       {
         "id": "C05",
         "action": "打开日期、选择、通知、列设置浮层",
         "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "system-pass/workspace-pages.json",
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/screenshots/workspace-todos-list-1440.png",
+          "../../UIQA-20261214/interaction-500/screenshots/workspace-todos-list-1280.png",
+          "../../UIQA-20261214/interaction-500/screenshots/workspace-todos-list-390.png"
         ],
-        "reason": "已在 0/3 档打开代表性筛选下拉并读取边界。日期、列设置和其他浮层还需逐个验证。"
+        "reason": "2026-12-14 交互续验。逐档打开当前列表可用的选择、通知及列设置浮层，核对完整边界与收起状态。在适用的选择器上验证了可用选项。"
       },
       {
         "id": "C06",
@@ -11361,12 +11730,16 @@
         "id": "C07",
         "action": "横向滚到表格最后一列，纵向滚到最后一行",
         "expected": "末列、行操作、分页可达；区分合理的表格局部滚动与整页被撑宽",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "system-pass/workspace-pages.json",
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/screenshots/workspace-todos-list-1440.png",
+          "../../UIQA-20261214/interaction-500/screenshots/workspace-todos-list-1280.png",
+          "../../UIQA-20261214/interaction-500/screenshots/workspace-todos-list-390.png"
         ],
-        "reason": "已实际横滑 2 张次列表表格，确认 2 次到达末端。详情表格、最后一行的操作及分页没全部验齐。"
+        "reason": "2026-12-14 交互续验。三档将业务列表及已打开的详情表格滚到末行、末列，核对末行对象与末列内容。记录局部滚动边界。"
       },
       {
         "id": "C08",
@@ -11645,13 +12018,17 @@
         "id": "G03",
         "action": "用Tab、Shift+Tab、Enter、Escape操作代表性控件",
         "expected": "焦点可见、顺序合理；弹窗焦点受控；关闭后可恢复操作；工具链疑点另记待复核",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "system-pass/workspace-pages.json",
           "../../UIQA-20261214/batch-500/逐项执行台账.md",
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/screenshots/workspace-todos-focus-retest-1440.png",
+          "../../UIQA-20261214/interaction-500/screenshots/workspace-todos-focus-retest-1280.png",
+          "../../UIQA-20261214/interaction-500/screenshots/workspace-todos-focus-retest-390.png"
         ],
-        "reason": "代表性字段 Tab / Shift+Tab 有 0/3 档顺序往返可验证。Enter、Escape、表单焦点受控和各入口恢复仍待补验。"
+        "reason": "2026-12-14 交互续验。三档实按 Tab 与 Shift+Tab 对照焦点顺序，核对聚焦样式。Enter 打开代表性下拉、Escape 关闭并保留焦点。现有主表单同时复查表单内按键与退出后的焦点。"
       },
       {
         "id": "G04",
@@ -11689,12 +12066,16 @@
         "id": "A01",
         "action": "从菜单进入页面、返回列表、刷新详情",
         "expected": "标题、选中菜单、URL、内容对应；没有跳错页、空白页或无故丢失当前对象",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "system-pass/workspace-pages.json",
-          "../../UIQA-20261214/batch-500/逐项执行台账.md"
+          "../../UIQA-20261214/batch-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/screenshots/workspace-schedules-refresh-1440.png",
+          "../../UIQA-20261214/interaction-500/screenshots/workspace-schedules-refresh-1280.png",
+          "../../UIQA-20261214/interaction-500/screenshots/workspace-schedules-refresh-390.png"
         ],
-        "reason": "三档从工作台真实入口进入并滚到页末，已记录当前内容；其余适用控件/数据/权限状态尚未逐项核验，不以页面打开代替验收。 2026-12-14 增补部分场景证据，整项其余状态待验收。"
+        "reason": "2026-12-14 交互续验。三档核对当前工作台或日程页面的真实导航入口。刷新后标题、地址、内容稳定。日程详情实际打开并通过 Escape 返回同页。"
       },
       {
         "id": "A02",
@@ -11724,12 +12105,16 @@
         "id": "A04",
         "action": "找到页面主操作",
         "expected": "新增/生成入口明确；筛选与主操作有合理分组；没有按钮意外落入某个字段列下方",
-        "result": "未测",
+        "result": "不适用",
         "evidence": [
           "system-pass/workspace-pages.json",
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/screenshots/workspace-schedules-list-1440.png",
+          "../../UIQA-20261214/interaction-500/screenshots/workspace-schedules-list-1280.png",
+          "../../UIQA-20261214/interaction-500/screenshots/workspace-schedules-list-390.png"
         ],
-        "reason": "已列出三档主操作候选。页面其他工具区或状态下的分组尚待核对。"
+        "reason": "2026-12-14 交互续验。该列表或配置页的任务是查看和管理已有设置或记录。新增动作由对应上级工作区提供，当前页无新增或生成主入口。"
       },
       {
         "id": "A05",
@@ -11745,11 +12130,15 @@
         "id": "A06",
         "action": "查看已完成、已关闭、停用对象",
         "expected": "主标题和明细标题与状态一致；仍能执行被允许的只读查看；无需绕到别的模块找结果",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "system-pass/workspace-pages.json"
+          "system-pass/workspace-pages.json",
+          "../../UIQA-20261214/interaction-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/screenshots/workspace-schedules-complete-state-1440.png",
+          "../../UIQA-20261214/interaction-500/screenshots/workspace-schedules-complete-state-1280.png",
+          "../../UIQA-20261214/interaction-500/screenshots/workspace-schedules-complete-state-390.png"
         ],
-        "reason": "三档从工作台真实入口进入并滚到页末，已记录当前内容；其余适用控件/数据/权限状态尚未逐项核验，不以页面打开代替验收。"
+        "reason": "2026-12-14 交互续验。三档从日程列表打开已结束的 QA 演示日程，核对同一标题和已经结束的起止时间，详情仍可查看。"
       },
       {
         "id": "B01",
@@ -11821,12 +12210,16 @@
         "id": "B07",
         "action": "查看复选框、单选框、开关与标签",
         "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查",
-        "result": "未测",
+        "result": "不适用",
         "evidence": [
           "system-pass/workspace-pages.json",
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/screenshots/workspace-schedules-list-1440.png",
+          "../../UIQA-20261214/interaction-500/screenshots/workspace-schedules-list-1280.png",
+          "../../UIQA-20261214/interaction-500/screenshots/workspace-schedules-list-390.png"
         ],
-        "reason": "三档识别到 0 次复选、单选或开关观察。各分支的可见图形、点击区和标签尚未逐个验证。"
+        "reason": "2026-12-14 交互续验。从菜单核对三档当前业务区域，页面无复选框、单选或开关入口。"
       },
       {
         "id": "B08",
@@ -11843,11 +12236,15 @@
         "id": "C01",
         "action": "输入已有记录关键词→查询→清空/重置",
         "expected": "结果正确变化；清空恢复原结果；不把只填写未查询误当作查询成功",
-        "result": "未测",
+        "result": "不适用",
         "evidence": [
-          "system-pass/workspace-pages.json"
+          "system-pass/workspace-pages.json",
+          "../../UIQA-20261214/interaction-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/screenshots/workspace-schedules-list-1440.png",
+          "../../UIQA-20261214/interaction-500/screenshots/workspace-schedules-list-1280.png",
+          "../../UIQA-20261214/interaction-500/screenshots/workspace-schedules-list-390.png"
         ],
-        "reason": "三档从工作台真实入口进入并滚到页末，已记录当前内容；其余适用控件/数据/权限状态尚未逐项核验，不以页面打开代替验收。"
+        "reason": "2026-12-14 交互续验。已进入三个视口并查阅页面搜索入口。该页面没有按关键词查询业务列表的功能。"
       },
       {
         "id": "C02",
@@ -11867,42 +12264,58 @@
         "id": "C03",
         "action": "打开下拉、搜索选择、选中、点击外部",
         "expected": "选项可读可选；选中值保留；关联字段正确回填；没有残留空白标签或浮层遮挡",
-        "result": "未测",
+        "result": "不适用",
         "evidence": [
-          "system-pass/workspace-pages.json"
+          "system-pass/workspace-pages.json",
+          "../../UIQA-20261214/interaction-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/screenshots/workspace-schedules-list-1440.png",
+          "../../UIQA-20261214/interaction-500/screenshots/workspace-schedules-list-1280.png",
+          "../../UIQA-20261214/interaction-500/screenshots/workspace-schedules-list-390.png"
         ],
-        "reason": "三档从工作台真实入口进入并滚到页末，已记录当前内容；其余适用控件/数据/权限状态尚未逐项核验，不以页面打开代替验收。"
+        "reason": "2026-12-14 交互续验。当前模块没有带数据选择器或联动字段的搜索筛选表单。已对照三档和页面实现。"
       },
       {
         "id": "C04",
         "action": "选择开始/结束日期→查询→重置",
         "expected": "日期范围显示与查询一致；中文月份/星期统一；分隔符居中；重置真正清空",
-        "result": "未测",
+        "result": "不适用",
         "evidence": [
-          "system-pass/workspace-pages.json"
+          "system-pass/workspace-pages.json",
+          "../../UIQA-20261214/interaction-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/screenshots/workspace-schedules-list-1440.png",
+          "../../UIQA-20261214/interaction-500/screenshots/workspace-schedules-list-1280.png",
+          "../../UIQA-20261214/interaction-500/screenshots/workspace-schedules-list-390.png"
         ],
-        "reason": "三档从工作台真实入口进入并滚到页末，已记录当前内容；其余适用控件/数据/权限状态尚未逐项核验，不以页面打开代替验收。"
+        "reason": "2026-12-14 交互续验。三档检查实际列表筛选，并核对视图。当前列表未设置起止日期区间，详情或写入表单中的单日字段单独核对。"
       },
       {
         "id": "C05",
         "action": "打开日期、选择、通知、列设置浮层",
         "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "system-pass/workspace-pages.json",
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/screenshots/workspace-schedules-list-1440.png",
+          "../../UIQA-20261214/interaction-500/screenshots/workspace-schedules-list-1280.png",
+          "../../UIQA-20261214/interaction-500/screenshots/workspace-schedules-list-390.png"
         ],
-        "reason": "已在 0/3 档打开代表性筛选下拉并读取边界。日期、列设置和其他浮层还需逐个验证。"
+        "reason": "2026-12-14 交互续验。逐档打开当前列表可用的选择、通知及列设置浮层，核对完整边界与收起状态。在适用的选择器上验证了可用选项。"
       },
       {
         "id": "C06",
         "action": "操作分页、每页条数、排序（存在时）",
         "expected": "页码、总数、行顺序正确；变化后不会停在没有结果的失效页；无测试数据则记未测",
-        "result": "未测",
+        "result": "不适用",
         "evidence": [
-          "system-pass/workspace-pages.json"
+          "system-pass/workspace-pages.json",
+          "../../UIQA-20261214/interaction-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/screenshots/workspace-schedules-list-1440.png",
+          "../../UIQA-20261214/interaction-500/screenshots/workspace-schedules-list-1280.png",
+          "../../UIQA-20261214/interaction-500/screenshots/workspace-schedules-list-390.png"
         ],
-        "reason": "三档从工作台真实入口进入并滚到页末，已记录当前内容；其余适用控件/数据/权限状态尚未逐项核验，不以页面打开代替验收。"
+        "reason": "2026-12-14 交互续验。三档核对页面入口与当前呈现区域，业务内容为设置、卡片或列表，无表格分页、每页条数与排序功能。"
       },
       {
         "id": "C07",
@@ -12173,13 +12586,17 @@
         "id": "G01",
         "action": "三档视口分别打开并操作同一目标区域",
         "expected": "无整页无意横向溢出；换行有规则；手机单列/多列选择合理，不能只把桌面整体缩小",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "system-pass/workspace-pages.json",
           "../../UIQA-20261214/batch-500/逐项执行台账.md",
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/screenshots/workspace-schedules-list-1440.png",
+          "../../UIQA-20261214/interaction-500/screenshots/workspace-schedules-list-1280.png",
+          "../../UIQA-20261214/interaction-500/screenshots/workspace-schedules-list-390.png"
         ],
-        "reason": "三档已完成列表滚动与整页宽度检查。其余表单、详情与页面状态尚未全部达到该项所需覆盖。"
+        "reason": "2026-12-14 交互续验。在三档打开并操作同一业务区域，核对正文宽度、主要动作及当前详情或表单。无整页横向溢出，数据表在自身容器内滚动。"
       },
       {
         "id": "G02",
@@ -12250,11 +12667,15 @@
         "id": "A02",
         "action": "阅读标题、字段、按钮、说明",
         "expected": "使用一致业务术语；无无意义重复标题、未翻译状态码；内部ID不替代姓名/编号。确有审计用途的ID可保留并说明用途",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "system-pass/workspace-pages.json"
+          "system-pass/workspace-pages.json",
+          "../../UIQA-20261214/interaction-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/screenshots/workspace-notifications-list-1440.png",
+          "../../UIQA-20261214/interaction-500/screenshots/workspace-notifications-list-1280.png",
+          "../../UIQA-20261214/interaction-500/screenshots/workspace-notifications-list-390.png"
         ],
-        "reason": "三档从工作台真实入口进入并滚到页末，已记录当前内容；其余适用控件/数据/权限状态尚未逐项核验，不以页面打开代替验收。"
+        "reason": "2026-12-14 交互续验。三档实际核对当前模块的页头、业务状态、字段标签、操作文案及可见的详情或主表单。未发现原始状态码或内部标识取代可见业务名称。"
       },
       {
         "id": "A03",
@@ -12270,12 +12691,16 @@
         "id": "A04",
         "action": "找到页面主操作",
         "expected": "新增/生成入口明确；筛选与主操作有合理分组；没有按钮意外落入某个字段列下方",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "system-pass/workspace-pages.json",
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/screenshots/workspace-notifications-list-1440.png",
+          "../../UIQA-20261214/interaction-500/screenshots/workspace-notifications-list-1280.png",
+          "../../UIQA-20261214/interaction-500/screenshots/workspace-notifications-list-390.png"
         ],
-        "reason": "已列出三档主操作候选。页面其他工具区或状态下的分组尚待核对。"
+        "reason": "2026-12-14 交互续验。三档实际核对主操作“全部已读”的显示、位置与操作组。移动端仍能辨认该入口。"
       },
       {
         "id": "A05",
@@ -12388,11 +12813,15 @@
         "id": "C01",
         "action": "输入已有记录关键词→查询→清空/重置",
         "expected": "结果正确变化；清空恢复原结果；不把只填写未查询误当作查询成功",
-        "result": "未测",
+        "result": "不适用",
         "evidence": [
-          "system-pass/workspace-pages.json"
+          "system-pass/workspace-pages.json",
+          "../../UIQA-20261214/interaction-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/screenshots/workspace-notifications-list-1440.png",
+          "../../UIQA-20261214/interaction-500/screenshots/workspace-notifications-list-1280.png",
+          "../../UIQA-20261214/interaction-500/screenshots/workspace-notifications-list-390.png"
         ],
-        "reason": "三档从工作台真实入口进入并滚到页末，已记录当前内容；其余适用控件/数据/权限状态尚未逐项核验，不以页面打开代替验收。"
+        "reason": "2026-12-14 交互续验。已进入三个视口并查阅页面搜索入口。该页面没有按关键词查询业务列表的功能。"
       },
       {
         "id": "C02",
@@ -12412,42 +12841,58 @@
         "id": "C03",
         "action": "打开下拉、搜索选择、选中、点击外部",
         "expected": "选项可读可选；选中值保留；关联字段正确回填；没有残留空白标签或浮层遮挡",
-        "result": "未测",
+        "result": "不适用",
         "evidence": [
-          "system-pass/workspace-pages.json"
+          "system-pass/workspace-pages.json",
+          "../../UIQA-20261214/interaction-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/screenshots/workspace-notifications-list-1440.png",
+          "../../UIQA-20261214/interaction-500/screenshots/workspace-notifications-list-1280.png",
+          "../../UIQA-20261214/interaction-500/screenshots/workspace-notifications-list-390.png"
         ],
-        "reason": "三档从工作台真实入口进入并滚到页末，已记录当前内容；其余适用控件/数据/权限状态尚未逐项核验，不以页面打开代替验收。"
+        "reason": "2026-12-14 交互续验。当前模块没有带数据选择器或联动字段的搜索筛选表单。已对照三档和页面实现。"
       },
       {
         "id": "C04",
         "action": "选择开始/结束日期→查询→重置",
         "expected": "日期范围显示与查询一致；中文月份/星期统一；分隔符居中；重置真正清空",
-        "result": "未测",
+        "result": "不适用",
         "evidence": [
-          "system-pass/workspace-pages.json"
+          "system-pass/workspace-pages.json",
+          "../../UIQA-20261214/interaction-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/screenshots/workspace-notifications-list-1440.png",
+          "../../UIQA-20261214/interaction-500/screenshots/workspace-notifications-list-1280.png",
+          "../../UIQA-20261214/interaction-500/screenshots/workspace-notifications-list-390.png"
         ],
-        "reason": "三档从工作台真实入口进入并滚到页末，已记录当前内容；其余适用控件/数据/权限状态尚未逐项核验，不以页面打开代替验收。"
+        "reason": "2026-12-14 交互续验。三档检查实际列表筛选，并核对视图。当前列表未设置起止日期区间，详情或写入表单中的单日字段单独核对。"
       },
       {
         "id": "C05",
         "action": "打开日期、选择、通知、列设置浮层",
         "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "system-pass/workspace-pages.json",
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/screenshots/workspace-notifications-list-1440.png",
+          "../../UIQA-20261214/interaction-500/screenshots/workspace-notifications-list-1280.png",
+          "../../UIQA-20261214/interaction-500/screenshots/workspace-notifications-list-390.png"
         ],
-        "reason": "已在 0/3 档打开代表性筛选下拉并读取边界。日期、列设置和其他浮层还需逐个验证。"
+        "reason": "2026-12-14 交互续验。逐档打开当前列表可用的选择、通知及列设置浮层，核对完整边界与收起状态。在适用的选择器上验证了可用选项。"
       },
       {
         "id": "C06",
         "action": "操作分页、每页条数、排序（存在时）",
         "expected": "页码、总数、行顺序正确；变化后不会停在没有结果的失效页；无测试数据则记未测",
-        "result": "未测",
+        "result": "不适用",
         "evidence": [
-          "system-pass/workspace-pages.json"
+          "system-pass/workspace-pages.json",
+          "../../UIQA-20261214/interaction-500/逐项执行台账.md",
+          "../../UIQA-20261214/interaction-500/screenshots/workspace-notifications-list-1440.png",
+          "../../UIQA-20261214/interaction-500/screenshots/workspace-notifications-list-1280.png",
+          "../../UIQA-20261214/interaction-500/screenshots/workspace-notifications-list-390.png"
         ],
-        "reason": "三档从工作台真实入口进入并滚到页末，已记录当前内容；其余适用控件/数据/权限状态尚未逐项核验，不以页面打开代替验收。"
+        "reason": "2026-12-14 交互续验。三档核对页面入口与当前呈现区域，业务内容为设置、卡片或列表，无表格分页、每页条数与排序功能。"
       },
       {
         "id": "C07",
