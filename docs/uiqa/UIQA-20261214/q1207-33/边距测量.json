@@ -1,0 +1,1772 @@
+[
+  {
+    "key": "outbound-plans-1440",
+    "route": "/warehouse/outbound-plans",
+    "build": "index-BHhe-CjR.js",
+    "forms": [
+      {
+        "viewport": [
+          1440,
+          900
+        ],
+        "title": "库位预安排",
+        "padding": "14px",
+        "client": 874,
+        "scroll": 874,
+        "hostExtra": 0,
+        "hostLeft": 0,
+        "inset": [
+          19,
+          15,
+          15,
+          15
+        ],
+        "lastBottom": 804.4765625,
+        "visibleBottom": 819.4765625,
+        "lastVisible": true,
+        "controls": [
+          {
+            "id": "outbound-schedule-date",
+            "left": 15,
+            "right": 15
+          },
+          {
+            "id": "按仓库名称选择",
+            "left": 15,
+            "right": 446
+          },
+          {
+            "id": "outbound-warehouse-id",
+            "left": 26,
+            "right": 475
+          },
+          {
+            "id": "按库位名称选择",
+            "left": 446,
+            "right": 15
+          },
+          {
+            "id": "outbound-location-id",
+            "left": 457,
+            "right": 44
+          },
+          {
+            "id": "outbound-operator-name",
+            "left": 15,
+            "right": 15
+          },
+          {
+            "id": "保存库位安排",
+            "left": 15,
+            "right": 719.4375
+          }
+        ],
+        "shot": "outbound-plans-1440-0.png"
+      }
+    ],
+    "folded": {
+      "extra": 0,
+      "left": 0,
+      "width": 876,
+      "value": "SP-DAEPEG / QA261112 测试客户 / 2026-11-25",
+      "contentOverflow": 0,
+      "arrowRight": 1147,
+      "bodyRight": 1158
+    },
+    "opened": {
+      "extra": 0,
+      "left": 0,
+      "width": 876,
+      "value": "SP-DAEPEG / QA261112 测试客户 / 2026-11-25",
+      "contentOverflow": 0,
+      "arrowRight": 1147,
+      "bodyRight": 1158,
+      "popup": {
+        "x": 282,
+        "y": 301,
+        "width": 876,
+        "height": 74,
+        "top": 301,
+        "right": 1158,
+        "bottom": 375,
+        "left": 282
+      },
+      "selected": "SP-DAEPEG / QA261112 测试客户 / 2026-11-25",
+      "optionOverflow": 0
+    },
+    "dismissed": {
+      "extra": 0,
+      "left": 0,
+      "width": 876,
+      "value": "SP-DAEPEG / QA261112 测试客户 / 2026-11-25",
+      "contentOverflow": 0,
+      "arrowRight": 1147,
+      "bodyRight": 1158
+    }
+  },
+  {
+    "key": "inbound-plans-1440",
+    "route": "/warehouse/inbound-plans",
+    "build": "index-BHhe-CjR.js",
+    "forms": [
+      {
+        "viewport": [
+          1440,
+          900
+        ],
+        "title": "库位预安排",
+        "padding": "14px",
+        "client": 874,
+        "scroll": 874,
+        "hostExtra": 0,
+        "hostLeft": 0,
+        "inset": [
+          19,
+          15,
+          15,
+          15
+        ],
+        "lastBottom": 804.4765625,
+        "visibleBottom": 819.4765625,
+        "lastVisible": true,
+        "controls": [
+          {
+            "id": "inbound-schedule-date",
+            "left": 15,
+            "right": 15
+          },
+          {
+            "id": "按仓库名称选择",
+            "left": 15,
+            "right": 446
+          },
+          {
+            "id": "inbound-warehouse-id",
+            "left": 26,
+            "right": 475
+          },
+          {
+            "id": "按库位名称选择",
+            "left": 446,
+            "right": 15
+          },
+          {
+            "id": "inbound-location-id",
+            "left": 457,
+            "right": 44
+          },
+          {
+            "id": "inbound-operator-name",
+            "left": 15,
+            "right": 15
+          },
+          {
+            "id": "保存库位安排",
+            "left": 15,
+            "right": 719.4375
+          }
+        ],
+        "shot": "inbound-plans-1440-0.png"
+      }
+    ]
+  },
+  {
+    "key": "inbound-orders-1440",
+    "route": "/warehouse/inbound-orders",
+    "build": "index-BHhe-CjR.js",
+    "forms": [
+      {
+        "viewport": [
+          1440,
+          900
+        ],
+        "title": "提交和审批",
+        "padding": "14px",
+        "client": 874,
+        "scroll": 874,
+        "hostExtra": 0,
+        "hostLeft": 0,
+        "inset": [
+          19,
+          15,
+          15,
+          15
+        ],
+        "lastBottom": 806.4296875,
+        "visibleBottom": 821.2265625,
+        "lastVisible": true,
+        "controls": [
+          {
+            "id": "提交审批",
+            "left": 15,
+            "right": 745.953125
+          },
+          {
+            "id": "演示业务主管 / demo / 业务部",
+            "left": 15,
+            "right": 446
+          },
+          {
+            "id": "inbound-order-reviewer",
+            "left": 26,
+            "right": 475
+          },
+          {
+            "id": "inbound-order-approved-at",
+            "left": 446,
+            "right": 15
+          },
+          {
+            "id": "审批入库",
+            "left": 15,
+            "right": 745.953125
+          }
+        ],
+        "shot": "inbound-orders-1440-0.png"
+      }
+    ]
+  },
+  {
+    "key": "outbound-orders-1440",
+    "route": "/warehouse/outbound-orders",
+    "build": "index-BHhe-CjR.js",
+    "forms": [
+      {
+        "viewport": [
+          1440,
+          900
+        ],
+        "title": "提交和审批",
+        "padding": "14px",
+        "client": 874,
+        "scroll": 874,
+        "hostExtra": 0,
+        "hostLeft": 0,
+        "inset": [
+          19,
+          15,
+          15,
+          15
+        ],
+        "lastBottom": 806.171875,
+        "visibleBottom": 821.2265625,
+        "lastVisible": true,
+        "controls": [
+          {
+            "id": "提交审批",
+            "left": 15,
+            "right": 745.953125
+          },
+          {
+            "id": "outbound-reviewer-name",
+            "left": 15,
+            "right": 446
+          },
+          {
+            "id": "outbound-approved-at",
+            "left": 446,
+            "right": 15
+          },
+          {
+            "id": "outbound-allow-negative",
+            "left": 15,
+            "right": 845
+          },
+          {
+            "id": "审批出库",
+            "left": 15,
+            "right": 745.953125
+          }
+        ],
+        "shot": "outbound-orders-1440-0.png"
+      }
+    ],
+    "folded": {
+      "extra": 0,
+      "left": 0,
+      "width": 876,
+      "value": "OP-SP-DAEPEG / SP-DAEPEG / 已关闭",
+      "contentOverflow": 0,
+      "arrowRight": 1147,
+      "bodyRight": 1158
+    },
+    "opened": {
+      "extra": 0,
+      "left": 0,
+      "width": 876,
+      "value": "OP-SP-DAEPEG / SP-DAEPEG / 已关闭",
+      "contentOverflow": 0,
+      "arrowRight": 1147,
+      "bodyRight": 1158,
+      "popup": {
+        "x": 282,
+        "y": 300,
+        "width": 876,
+        "height": 74,
+        "top": 300,
+        "right": 1158,
+        "bottom": 374,
+        "left": 282
+      },
+      "selected": "OP-SP-DAEPEG / SP-DAEPEG / 已关闭",
+      "optionOverflow": 0
+    },
+    "dismissed": {
+      "extra": 0,
+      "left": 0,
+      "width": 876,
+      "value": "OP-SP-DAEPEG / SP-DAEPEG / 已关闭",
+      "contentOverflow": 0,
+      "arrowRight": 1147,
+      "bodyRight": 1158
+    }
+  },
+  {
+    "key": "followup-1440",
+    "route": "/purchase/followup",
+    "build": "index-BHhe-CjR.js",
+    "forms": [
+      {
+        "viewport": [
+          1440,
+          900
+        ],
+        "title": "采购合同生成跟单计划",
+        "padding": "14px",
+        "client": 934,
+        "scroll": 934,
+        "hostExtra": 0,
+        "hostLeft": 0,
+        "inset": [
+          19,
+          15,
+          15,
+          15
+        ],
+        "lastBottom": 497.4296875,
+        "visibleBottom": 821.2265625,
+        "lastVisible": true,
+        "controls": [
+          {
+            "id": "PC-HR36RU",
+            "left": 15,
+            "right": 15
+          },
+          {
+            "id": "followup-contract-id",
+            "left": 26,
+            "right": 44
+          },
+          {
+            "id": "followup-base-date",
+            "left": 15,
+            "right": 15
+          },
+          {
+            "id": "生成跟单计划",
+            "left": 15,
+            "right": 803.4375
+          }
+        ],
+        "shot": "followup-1440-0.png"
+      },
+      {
+        "viewport": [
+          1440,
+          900
+        ],
+        "title": "业务来源回写",
+        "padding": "14px",
+        "client": 934,
+        "scroll": 934,
+        "hostExtra": 0,
+        "hostLeft": 0,
+        "inset": [
+          19,
+          15,
+          15,
+          15
+        ],
+        "lastBottom": 806.28125,
+        "visibleBottom": 821.2265625,
+        "lastVisible": true,
+        "controls": [
+          {
+            "id": "PC-HR36RU",
+            "left": 15,
+            "right": 15
+          },
+          {
+            "id": "followup-source-contract-id",
+            "left": 26,
+            "right": 44
+          },
+          {
+            "id": "确认样提交日期",
+            "left": 15,
+            "right": 476
+          },
+          {
+            "id": "_r_66_",
+            "left": 26,
+            "right": 505
+          },
+          {
+            "id": "样品事件",
+            "left": 476,
+            "right": 15
+          },
+          {
+            "id": "_r_68_",
+            "left": 487,
+            "right": 44
+          },
+          {
+            "id": "按编号或名称检索来源记录",
+            "left": 15,
+            "right": 476
+          },
+          {
+            "id": "followup-source-id",
+            "left": 26,
+            "right": 505
+          },
+          {
+            "id": "followup-actual-date",
+            "left": 476,
+            "right": 15
+          },
+          {
+            "id": "followup-source-summary",
+            "left": 15,
+            "right": 15
+          },
+          {
+            "id": "回写实际日期",
+            "left": 15,
+            "right": 803.4375
+          }
+        ],
+        "shot": "followup-1440-1.png"
+      }
+    ]
+  },
+  {
+    "key": "shipments-1440",
+    "route": "/sales/shipments",
+    "build": "index-BHhe-CjR.js",
+    "forms": [
+      {
+        "viewport": [
+          1440,
+          900
+        ],
+        "title": "出货审批",
+        "padding": "14px",
+        "client": 1116,
+        "scroll": 1116,
+        "hostExtra": 0,
+        "hostLeft": 0,
+        "inset": [
+          21,
+          15,
+          15,
+          15
+        ],
+        "lastBottom": 771.046875,
+        "visibleBottom": 900,
+        "lastVisible": true,
+        "controls": [
+          {
+            "id": "",
+            "left": 15,
+            "right": 567
+          },
+          {
+            "id": "",
+            "left": 567,
+            "right": 15
+          },
+          {
+            "id": "审批通过",
+            "left": 15,
+            "right": 1015.953125
+          }
+        ],
+        "shot": "shipments-1440-0.png"
+      }
+    ]
+  },
+  {
+    "key": "invoice-notices-1440-发送开票通知",
+    "route": "/purchase/invoice-notices",
+    "build": "index-BHhe-CjR.js",
+    "forms": [
+      {
+        "viewport": [
+          1440,
+          900
+        ],
+        "title": "发送开票通知",
+        "padding": "14px",
+        "client": 614,
+        "scroll": 614,
+        "hostExtra": 0,
+        "hostLeft": 0,
+        "inset": [
+          19,
+          15,
+          15,
+          15
+        ],
+        "lastBottom": 571.1484375,
+        "visibleBottom": 586.1484375,
+        "lastVisible": true,
+        "controls": [
+          {
+            "id": "purchase-invoice-sender",
+            "left": 15,
+            "right": 316
+          },
+          {
+            "id": "purchase-invoice-sent-at",
+            "left": 316,
+            "right": 15
+          },
+          {
+            "id": "发送开票通知",
+            "left": 15,
+            "right": 483.4375
+          }
+        ],
+        "shot": "invoice-notices-1440-发送开票通知-0.png"
+      }
+    ]
+  },
+  {
+    "key": "invoice-notices-1440-登记税票",
+    "route": "/purchase/invoice-notices",
+    "build": "index-BHhe-CjR.js",
+    "forms": [
+      {
+        "viewport": [
+          1440,
+          900
+        ],
+        "title": "登记供应商税票",
+        "padding": "14px",
+        "client": 614,
+        "scroll": 614,
+        "hostExtra": 0,
+        "hostLeft": 0,
+        "inset": [
+          19,
+          15,
+          15,
+          15
+        ],
+        "lastBottom": 571.1484375,
+        "visibleBottom": 586.1484375,
+        "lastVisible": true,
+        "controls": [
+          {
+            "id": "purchase-invoice-tax-no",
+            "left": 15,
+            "right": 316
+          },
+          {
+            "id": "purchase-invoice-received-at",
+            "left": 316,
+            "right": 15
+          },
+          {
+            "id": "登记税票",
+            "left": 15,
+            "right": 509.953125
+          }
+        ],
+        "shot": "invoice-notices-1440-登记税票-0.png"
+      }
+    ]
+  },
+  {
+    "key": "outbound-plans-1280",
+    "route": "/warehouse/outbound-plans",
+    "build": "index-BHhe-CjR.js",
+    "forms": [
+      {
+        "viewport": [
+          1280,
+          720
+        ],
+        "title": "库位预安排",
+        "padding": "14px",
+        "client": 874,
+        "scroll": 874,
+        "hostExtra": 0,
+        "hostLeft": 0,
+        "inset": [
+          19,
+          15,
+          15,
+          15
+        ],
+        "lastBottom": 648.125,
+        "visibleBottom": 662.8203125,
+        "lastVisible": true,
+        "controls": [
+          {
+            "id": "outbound-schedule-date",
+            "left": 15,
+            "right": 15
+          },
+          {
+            "id": "按仓库名称选择",
+            "left": 15,
+            "right": 446
+          },
+          {
+            "id": "outbound-warehouse-id",
+            "left": 26,
+            "right": 475
+          },
+          {
+            "id": "按库位名称选择",
+            "left": 446,
+            "right": 15
+          },
+          {
+            "id": "outbound-location-id",
+            "left": 457,
+            "right": 44
+          },
+          {
+            "id": "outbound-operator-name",
+            "left": 15,
+            "right": 15
+          },
+          {
+            "id": "保存库位安排",
+            "left": 15,
+            "right": 719.4375
+          }
+        ],
+        "shot": "outbound-plans-1280-0.png"
+      }
+    ],
+    "folded": {
+      "extra": 0,
+      "left": 0,
+      "width": 876,
+      "value": "SP-DAEPEG / QA261112 测试客户 / 2026-11-25",
+      "contentOverflow": 0,
+      "arrowRight": 1067,
+      "bodyRight": 1078
+    },
+    "opened": {
+      "extra": 0,
+      "left": 0,
+      "width": 876,
+      "value": "SP-DAEPEG / QA261112 测试客户 / 2026-11-25",
+      "contentOverflow": 0,
+      "arrowRight": 1067,
+      "bodyRight": 1078,
+      "popup": {
+        "x": 202,
+        "y": 278,
+        "width": 876,
+        "height": 74,
+        "top": 278,
+        "right": 1078,
+        "bottom": 352,
+        "left": 202
+      },
+      "selected": "SP-DAEPEG / QA261112 测试客户 / 2026-11-25",
+      "optionOverflow": 0
+    },
+    "dismissed": {
+      "extra": 0,
+      "left": 0,
+      "width": 876,
+      "value": "SP-DAEPEG / QA261112 测试客户 / 2026-11-25",
+      "contentOverflow": 0,
+      "arrowRight": 1067,
+      "bodyRight": 1078
+    }
+  },
+  {
+    "key": "inbound-plans-1280",
+    "route": "/warehouse/inbound-plans",
+    "build": "index-BHhe-CjR.js",
+    "forms": [
+      {
+        "viewport": [
+          1280,
+          720
+        ],
+        "title": "库位预安排",
+        "padding": "14px",
+        "client": 874,
+        "scroll": 874,
+        "hostExtra": 0,
+        "hostLeft": 0,
+        "inset": [
+          19,
+          15,
+          15,
+          15
+        ],
+        "lastBottom": 648.125,
+        "visibleBottom": 662.8203125,
+        "lastVisible": true,
+        "controls": [
+          {
+            "id": "inbound-schedule-date",
+            "left": 15,
+            "right": 15
+          },
+          {
+            "id": "按仓库名称选择",
+            "left": 15,
+            "right": 446
+          },
+          {
+            "id": "inbound-warehouse-id",
+            "left": 26,
+            "right": 475
+          },
+          {
+            "id": "按库位名称选择",
+            "left": 446,
+            "right": 15
+          },
+          {
+            "id": "inbound-location-id",
+            "left": 457,
+            "right": 44
+          },
+          {
+            "id": "inbound-operator-name",
+            "left": 15,
+            "right": 15
+          },
+          {
+            "id": "保存库位安排",
+            "left": 15,
+            "right": 719.4375
+          }
+        ],
+        "shot": "inbound-plans-1280-0.png"
+      }
+    ]
+  },
+  {
+    "key": "inbound-orders-1280",
+    "route": "/warehouse/inbound-orders",
+    "build": "index-BHhe-CjR.js",
+    "forms": [
+      {
+        "viewport": [
+          1280,
+          720
+        ],
+        "title": "提交和审批",
+        "padding": "14px",
+        "client": 874,
+        "scroll": 874,
+        "hostExtra": 0,
+        "hostLeft": 0,
+        "inset": [
+          19,
+          15,
+          15,
+          15
+        ],
+        "lastBottom": 647.828125,
+        "visibleBottom": 662.8203125,
+        "lastVisible": true,
+        "controls": [
+          {
+            "id": "提交审批",
+            "left": 15,
+            "right": 745.953125
+          },
+          {
+            "id": "演示业务主管 / demo / 业务部",
+            "left": 15,
+            "right": 446
+          },
+          {
+            "id": "inbound-order-reviewer",
+            "left": 26,
+            "right": 475
+          },
+          {
+            "id": "inbound-order-approved-at",
+            "left": 446,
+            "right": 15
+          },
+          {
+            "id": "审批入库",
+            "left": 15,
+            "right": 745.953125
+          }
+        ],
+        "shot": "inbound-orders-1280-0.png"
+      }
+    ]
+  },
+  {
+    "key": "outbound-orders-1280",
+    "route": "/warehouse/outbound-orders",
+    "build": "index-BHhe-CjR.js",
+    "forms": [
+      {
+        "viewport": [
+          1280,
+          720
+        ],
+        "title": "提交和审批",
+        "padding": "14px",
+        "client": 874,
+        "scroll": 874,
+        "hostExtra": 0,
+        "hostLeft": 0,
+        "inset": [
+          19,
+          15,
+          15,
+          15
+        ],
+        "lastBottom": 648.0703125,
+        "visibleBottom": 662.8203125,
+        "lastVisible": true,
+        "controls": [
+          {
+            "id": "提交审批",
+            "left": 15,
+            "right": 745.953125
+          },
+          {
+            "id": "outbound-reviewer-name",
+            "left": 15,
+            "right": 446
+          },
+          {
+            "id": "outbound-approved-at",
+            "left": 446,
+            "right": 15
+          },
+          {
+            "id": "outbound-allow-negative",
+            "left": 15,
+            "right": 845
+          },
+          {
+            "id": "审批出库",
+            "left": 15,
+            "right": 745.953125
+          }
+        ],
+        "shot": "outbound-orders-1280-0.png"
+      }
+    ],
+    "folded": {
+      "extra": 0,
+      "left": 0,
+      "width": 876,
+      "value": "OP-SP-DAEPEG / SP-DAEPEG / 已关闭",
+      "contentOverflow": 0,
+      "arrowRight": 1067,
+      "bodyRight": 1078
+    },
+    "opened": {
+      "extra": 0,
+      "left": 0,
+      "width": 876,
+      "value": "OP-SP-DAEPEG / SP-DAEPEG / 已关闭",
+      "contentOverflow": 0,
+      "arrowRight": 1067,
+      "bodyRight": 1078,
+      "popup": {
+        "x": 202,
+        "y": 278,
+        "width": 876,
+        "height": 74,
+        "top": 278,
+        "right": 1078,
+        "bottom": 352,
+        "left": 202
+      },
+      "selected": "OP-SP-DAEPEG / SP-DAEPEG / 已关闭",
+      "optionOverflow": 0
+    },
+    "dismissed": {
+      "extra": 0,
+      "left": 0,
+      "width": 876,
+      "value": "OP-SP-DAEPEG / SP-DAEPEG / 已关闭",
+      "contentOverflow": 0,
+      "arrowRight": 1067,
+      "bodyRight": 1078
+    }
+  },
+  {
+    "key": "followup-1280",
+    "route": "/purchase/followup",
+    "build": "index-BHhe-CjR.js",
+    "forms": [
+      {
+        "viewport": [
+          1280,
+          720
+        ],
+        "title": "采购合同生成跟单计划",
+        "padding": "14px",
+        "client": 934,
+        "scroll": 934,
+        "hostExtra": 0,
+        "hostLeft": 0,
+        "inset": [
+          19,
+          15,
+          15,
+          15
+        ],
+        "lastBottom": 407.328125,
+        "visibleBottom": 662.8203125,
+        "lastVisible": true,
+        "controls": [
+          {
+            "id": "PC-HR36RU",
+            "left": 15,
+            "right": 15
+          },
+          {
+            "id": "followup-contract-id",
+            "left": 26,
+            "right": 44
+          },
+          {
+            "id": "followup-base-date",
+            "left": 15,
+            "right": 15
+          },
+          {
+            "id": "生成跟单计划",
+            "left": 15,
+            "right": 803.4375
+          }
+        ],
+        "shot": "followup-1280-0.png"
+      },
+      {
+        "viewport": [
+          1280,
+          720
+        ],
+        "title": "业务来源回写",
+        "padding": "14px",
+        "client": 934,
+        "scroll": 934,
+        "hostExtra": 0,
+        "hostLeft": 0,
+        "inset": [
+          19,
+          15,
+          15,
+          15
+        ],
+        "lastBottom": 648.1796875,
+        "visibleBottom": 662.8203125,
+        "lastVisible": true,
+        "controls": [
+          {
+            "id": "PC-HR36RU",
+            "left": 15,
+            "right": 15
+          },
+          {
+            "id": "followup-source-contract-id",
+            "left": 26,
+            "right": 44
+          },
+          {
+            "id": "确认样提交日期",
+            "left": 15,
+            "right": 476
+          },
+          {
+            "id": "_r_bh_",
+            "left": 26,
+            "right": 505
+          },
+          {
+            "id": "样品事件",
+            "left": 476,
+            "right": 15
+          },
+          {
+            "id": "_r_bj_",
+            "left": 487,
+            "right": 44
+          },
+          {
+            "id": "按编号或名称检索来源记录",
+            "left": 15,
+            "right": 476
+          },
+          {
+            "id": "followup-source-id",
+            "left": 26,
+            "right": 505
+          },
+          {
+            "id": "followup-actual-date",
+            "left": 476,
+            "right": 15
+          },
+          {
+            "id": "followup-source-summary",
+            "left": 15,
+            "right": 15
+          },
+          {
+            "id": "回写实际日期",
+            "left": 15,
+            "right": 803.4375
+          }
+        ],
+        "shot": "followup-1280-1.png"
+      }
+    ]
+  },
+  {
+    "key": "shipments-1280",
+    "route": "/sales/shipments",
+    "build": "index-BHhe-CjR.js",
+    "forms": [
+      {
+        "viewport": [
+          1280,
+          720
+        ],
+        "title": "出货审批",
+        "padding": "14px",
+        "client": 956,
+        "scroll": 956,
+        "hostExtra": 0,
+        "hostLeft": 0,
+        "inset": [
+          21,
+          15,
+          15,
+          15
+        ],
+        "lastBottom": 475.546875,
+        "visibleBottom": 720,
+        "lastVisible": true,
+        "controls": [
+          {
+            "id": "",
+            "left": 15,
+            "right": 487
+          },
+          {
+            "id": "",
+            "left": 487,
+            "right": 15
+          },
+          {
+            "id": "审批通过",
+            "left": 15,
+            "right": 855.953125
+          }
+        ],
+        "shot": "shipments-1280-0.png"
+      }
+    ]
+  },
+  {
+    "key": "invoice-notices-1280-发送开票通知",
+    "route": "/purchase/invoice-notices",
+    "build": "index-BHhe-CjR.js",
+    "forms": [
+      {
+        "viewport": [
+          1280,
+          720
+        ],
+        "title": "发送开票通知",
+        "padding": "14px",
+        "client": 614,
+        "scroll": 614,
+        "hostExtra": 0,
+        "hostLeft": 0,
+        "inset": [
+          19,
+          15,
+          15,
+          15
+        ],
+        "lastBottom": 481.1484375,
+        "visibleBottom": 496.1484375,
+        "lastVisible": true,
+        "controls": [
+          {
+            "id": "purchase-invoice-sender",
+            "left": 15,
+            "right": 316
+          },
+          {
+            "id": "purchase-invoice-sent-at",
+            "left": 316,
+            "right": 15
+          },
+          {
+            "id": "发送开票通知",
+            "left": 15,
+            "right": 483.4375
+          }
+        ],
+        "shot": "invoice-notices-1280-发送开票通知-0.png"
+      }
+    ]
+  },
+  {
+    "key": "invoice-notices-1280-登记税票",
+    "route": "/purchase/invoice-notices",
+    "build": "index-BHhe-CjR.js",
+    "forms": [
+      {
+        "viewport": [
+          1280,
+          720
+        ],
+        "title": "登记供应商税票",
+        "padding": "14px",
+        "client": 614,
+        "scroll": 614,
+        "hostExtra": 0,
+        "hostLeft": 0,
+        "inset": [
+          19,
+          15,
+          15,
+          15
+        ],
+        "lastBottom": 481.1484375,
+        "visibleBottom": 496.1484375,
+        "lastVisible": true,
+        "controls": [
+          {
+            "id": "purchase-invoice-tax-no",
+            "left": 15,
+            "right": 316
+          },
+          {
+            "id": "purchase-invoice-received-at",
+            "left": 316,
+            "right": 15
+          },
+          {
+            "id": "登记税票",
+            "left": 15,
+            "right": 509.953125
+          }
+        ],
+        "shot": "invoice-notices-1280-登记税票-0.png"
+      }
+    ]
+  },
+  {
+    "key": "outbound-plans-390",
+    "route": "/warehouse/outbound-plans",
+    "build": "index-BHhe-CjR.js",
+    "forms": [
+      {
+        "viewport": [
+          390,
+          844
+        ],
+        "title": "库位预安排",
+        "padding": "14px",
+        "client": 268,
+        "scroll": 268,
+        "hostExtra": 0,
+        "hostLeft": 0,
+        "inset": [
+          19,
+          15,
+          15,
+          15
+        ],
+        "lastBottom": 756.8046875,
+        "visibleBottom": 771.9453125,
+        "lastVisible": true,
+        "controls": [
+          {
+            "id": "outbound-schedule-date",
+            "left": 15,
+            "right": 15
+          },
+          {
+            "id": "按仓库名称选择",
+            "left": 15,
+            "right": 15
+          },
+          {
+            "id": "outbound-warehouse-id",
+            "left": 26,
+            "right": 44
+          },
+          {
+            "id": "按库位名称选择",
+            "left": 15,
+            "right": 15
+          },
+          {
+            "id": "outbound-location-id",
+            "left": 26,
+            "right": 44
+          },
+          {
+            "id": "outbound-operator-name",
+            "left": 15,
+            "right": 15
+          },
+          {
+            "id": "保存库位安排",
+            "left": 15,
+            "right": 113.4375
+          }
+        ],
+        "shot": "outbound-plans-390-0.png"
+      }
+    ],
+    "folded": {
+      "extra": 0,
+      "left": 0,
+      "width": 270,
+      "value": "SP-DAEPEG / QA261112 测试客户 / 2026-11-25",
+      "contentOverflow": 0,
+      "arrowRight": 319,
+      "bodyRight": 330
+    },
+    "opened": {
+      "extra": 0,
+      "left": 0,
+      "width": 270,
+      "value": "SP-DAEPEG / QA261112 测试客户 / 2026-11-25",
+      "contentOverflow": 0,
+      "arrowRight": 319,
+      "bodyRight": 330,
+      "popup": {
+        "x": 60,
+        "y": 312.5,
+        "width": 270,
+        "height": 96,
+        "top": 312.5,
+        "right": 330,
+        "bottom": 408.5,
+        "left": 60
+      },
+      "selected": "SP-DAEPEG / QA261112 测试客户 / 2026-11-25",
+      "optionOverflow": 0
+    },
+    "dismissed": {
+      "extra": 0,
+      "left": 0,
+      "width": 270,
+      "value": "SP-DAEPEG / QA261112 测试客户 / 2026-11-25",
+      "contentOverflow": 0,
+      "arrowRight": 319,
+      "bodyRight": 330
+    }
+  },
+  {
+    "key": "inbound-plans-390",
+    "route": "/warehouse/inbound-plans",
+    "build": "index-BHhe-CjR.js",
+    "forms": [
+      {
+        "viewport": [
+          390,
+          844
+        ],
+        "title": "库位预安排",
+        "padding": "14px",
+        "client": 268,
+        "scroll": 268,
+        "hostExtra": 0,
+        "hostLeft": 0,
+        "inset": [
+          19,
+          15,
+          15,
+          15
+        ],
+        "lastBottom": 756.8046875,
+        "visibleBottom": 771.9453125,
+        "lastVisible": true,
+        "controls": [
+          {
+            "id": "inbound-schedule-date",
+            "left": 15,
+            "right": 15
+          },
+          {
+            "id": "按仓库名称选择",
+            "left": 15,
+            "right": 15
+          },
+          {
+            "id": "inbound-warehouse-id",
+            "left": 26,
+            "right": 44
+          },
+          {
+            "id": "按库位名称选择",
+            "left": 15,
+            "right": 15
+          },
+          {
+            "id": "inbound-location-id",
+            "left": 26,
+            "right": 44
+          },
+          {
+            "id": "inbound-operator-name",
+            "left": 15,
+            "right": 15
+          },
+          {
+            "id": "保存库位安排",
+            "left": 15,
+            "right": 113.4375
+          }
+        ],
+        "shot": "inbound-plans-390-0.png"
+      }
+    ]
+  },
+  {
+    "key": "inbound-orders-390",
+    "route": "/warehouse/inbound-orders",
+    "build": "index-BHhe-CjR.js",
+    "forms": [
+      {
+        "viewport": [
+          390,
+          844
+        ],
+        "title": "提交和审批",
+        "padding": "14px",
+        "client": 268,
+        "scroll": 268,
+        "hostExtra": 0,
+        "hostLeft": 0,
+        "inset": [
+          19,
+          15,
+          15,
+          15
+        ],
+        "lastBottom": 757.2109375,
+        "visibleBottom": 771.9453125,
+        "lastVisible": true,
+        "controls": [
+          {
+            "id": "提交审批",
+            "left": 15,
+            "right": 139.953125
+          },
+          {
+            "id": "演示业务主管 / demo / 业务部",
+            "left": 15,
+            "right": 15
+          },
+          {
+            "id": "inbound-order-reviewer",
+            "left": 26,
+            "right": 44
+          },
+          {
+            "id": "inbound-order-approved-at",
+            "left": 15,
+            "right": 15
+          },
+          {
+            "id": "审批入库",
+            "left": 15,
+            "right": 139.953125
+          }
+        ],
+        "shot": "inbound-orders-390-0.png"
+      }
+    ]
+  },
+  {
+    "key": "outbound-orders-390",
+    "route": "/warehouse/outbound-orders",
+    "build": "index-BHhe-CjR.js",
+    "forms": [
+      {
+        "viewport": [
+          390,
+          844
+        ],
+        "title": "提交和审批",
+        "padding": "14px",
+        "client": 268,
+        "scroll": 268,
+        "hostExtra": 0,
+        "hostLeft": 0,
+        "inset": [
+          19,
+          15,
+          15,
+          15
+        ],
+        "lastBottom": 757.25,
+        "visibleBottom": 771.9453125,
+        "lastVisible": true,
+        "controls": [
+          {
+            "id": "提交审批",
+            "left": 15,
+            "right": 139.953125
+          },
+          {
+            "id": "outbound-reviewer-name",
+            "left": 15,
+            "right": 15
+          },
+          {
+            "id": "outbound-approved-at",
+            "left": 15,
+            "right": 15
+          },
+          {
+            "id": "outbound-allow-negative",
+            "left": 15,
+            "right": 239
+          },
+          {
+            "id": "审批出库",
+            "left": 15,
+            "right": 139.953125
+          }
+        ],
+        "shot": "outbound-orders-390-0.png"
+      }
+    ],
+    "folded": {
+      "extra": 0,
+      "left": 0,
+      "width": 270,
+      "value": "OP-SP-DAEPEG / SP-DAEPEG / 已关闭",
+      "contentOverflow": 0,
+      "arrowRight": 319,
+      "bodyRight": 330
+    },
+    "opened": {
+      "extra": 0,
+      "left": 0,
+      "width": 270,
+      "value": "OP-SP-DAEPEG / SP-DAEPEG / 已关闭",
+      "contentOverflow": 0,
+      "arrowRight": 319,
+      "bodyRight": 330,
+      "popup": {
+        "x": 60,
+        "y": 312.5,
+        "width": 270,
+        "height": 96,
+        "top": 312.5,
+        "right": 330,
+        "bottom": 408.5,
+        "left": 60
+      },
+      "selected": "OP-SP-DAEPEG / SP-DAEPEG / 已关闭",
+      "optionOverflow": 0
+    },
+    "dismissed": {
+      "extra": 0,
+      "left": 0,
+      "width": 270,
+      "value": "OP-SP-DAEPEG / SP-DAEPEG / 已关闭",
+      "contentOverflow": 0,
+      "arrowRight": 319,
+      "bodyRight": 330
+    }
+  },
+  {
+    "key": "followup-390",
+    "route": "/purchase/followup",
+    "build": "index-BHhe-CjR.js",
+    "forms": [
+      {
+        "viewport": [
+          390,
+          844
+        ],
+        "title": "采购合同生成跟单计划",
+        "padding": "14px",
+        "client": 268,
+        "scroll": 268,
+        "hostExtra": 0,
+        "hostLeft": 0,
+        "inset": [
+          19,
+          15,
+          15,
+          15
+        ],
+        "lastBottom": 473.2109375,
+        "visibleBottom": 771.9453125,
+        "lastVisible": true,
+        "controls": [
+          {
+            "id": "PC-HR36RU",
+            "left": 15,
+            "right": 15
+          },
+          {
+            "id": "followup-contract-id",
+            "left": 26,
+            "right": 44
+          },
+          {
+            "id": "followup-base-date",
+            "left": 15,
+            "right": 15
+          },
+          {
+            "id": "生成跟单计划",
+            "left": 15,
+            "right": 137.4375
+          }
+        ],
+        "shot": "followup-390-0.png"
+      },
+      {
+        "viewport": [
+          390,
+          844
+        ],
+        "title": "业务来源回写",
+        "padding": "14px",
+        "client": 268,
+        "scroll": 268,
+        "hostExtra": 0,
+        "hostLeft": 0,
+        "inset": [
+          19,
+          15,
+          15,
+          15
+        ],
+        "lastBottom": 757.0625,
+        "visibleBottom": 771.9453125,
+        "lastVisible": true,
+        "controls": [
+          {
+            "id": "PC-HR36RU",
+            "left": 15,
+            "right": 15
+          },
+          {
+            "id": "followup-source-contract-id",
+            "left": 26,
+            "right": 44
+          },
+          {
+            "id": "确认样提交日期",
+            "left": 15,
+            "right": 15
+          },
+          {
+            "id": "_r_gc_",
+            "left": 26,
+            "right": 44
+          },
+          {
+            "id": "样品事件",
+            "left": 15,
+            "right": 15
+          },
+          {
+            "id": "_r_ge_",
+            "left": 26,
+            "right": 44
+          },
+          {
+            "id": "按编号或名称检索来源记录",
+            "left": 15,
+            "right": 15
+          },
+          {
+            "id": "followup-source-id",
+            "left": 26,
+            "right": 44
+          },
+          {
+            "id": "followup-actual-date",
+            "left": 15,
+            "right": 15
+          },
+          {
+            "id": "followup-source-summary",
+            "left": 15,
+            "right": 15
+          },
+          {
+            "id": "回写实际日期",
+            "left": 15,
+            "right": 137.4375
+          }
+        ],
+        "shot": "followup-390-1.png"
+      }
+    ]
+  },
+  {
+    "key": "shipments-390",
+    "route": "/sales/shipments",
+    "build": "index-BHhe-CjR.js",
+    "forms": [
+      {
+        "viewport": [
+          390,
+          844
+        ],
+        "title": "出货审批",
+        "padding": "14px",
+        "client": 326,
+        "scroll": 326,
+        "hostExtra": 0,
+        "hostLeft": 0,
+        "inset": [
+          21,
+          15,
+          15,
+          15
+        ],
+        "lastBottom": 643.53125,
+        "visibleBottom": 844,
+        "lastVisible": true,
+        "controls": [
+          {
+            "id": "",
+            "left": 15,
+            "right": 15
+          },
+          {
+            "id": "",
+            "left": 15,
+            "right": 15
+          },
+          {
+            "id": "审批通过",
+            "left": 15,
+            "right": 225.953125
+          }
+        ],
+        "shot": "shipments-390-0.png"
+      }
+    ]
+  },
+  {
+    "key": "invoice-notices-390-发送开票通知",
+    "route": "/purchase/invoice-notices",
+    "build": "index-BHhe-CjR.js",
+    "forms": [
+      {
+        "viewport": [
+          390,
+          844
+        ],
+        "title": "发送开票通知",
+        "padding": "14px",
+        "client": 268,
+        "scroll": 268,
+        "hostExtra": 0,
+        "hostLeft": 0,
+        "inset": [
+          19,
+          15,
+          15,
+          15
+        ],
+        "lastBottom": 590.1484375,
+        "visibleBottom": 605.1484375,
+        "lastVisible": true,
+        "controls": [
+          {
+            "id": "purchase-invoice-sender",
+            "left": 15,
+            "right": 15
+          },
+          {
+            "id": "purchase-invoice-sent-at",
+            "left": 15,
+            "right": 15
+          },
+          {
+            "id": "发送开票通知",
+            "left": 15,
+            "right": 137.4375
+          }
+        ],
+        "shot": "invoice-notices-390-发送开票通知-0.png"
+      }
+    ]
+  },
+  {
+    "key": "invoice-notices-390-登记税票",
+    "route": "/purchase/invoice-notices",
+    "build": "index-BHhe-CjR.js",
+    "forms": [
+      {
+        "viewport": [
+          390,
+          844
+        ],
+        "title": "登记供应商税票",
+        "padding": "14px",
+        "client": 268,
+        "scroll": 268,
+        "hostExtra": 0,
+        "hostLeft": 0,
+        "inset": [
+          19,
+          15,
+          15,
+          15
+        ],
+        "lastBottom": 590.1484375,
+        "visibleBottom": 605.1484375,
+        "lastVisible": true,
+        "controls": [
+          {
+            "id": "purchase-invoice-tax-no",
+            "left": 15,
+            "right": 15
+          },
+          {
+            "id": "purchase-invoice-received-at",
+            "left": 15,
+            "right": 15
+          },
+          {
+            "id": "登记税票",
+            "left": 15,
+            "right": 163.953125
+          }
+        ],
+        "shot": "invoice-notices-390-登记税票-0.png"
+      }
+    ]
+  }
+]

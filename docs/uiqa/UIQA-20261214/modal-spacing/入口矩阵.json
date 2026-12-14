@@ -1,0 +1,754 @@
+[
+  {
+    "route": "/purchase/contracts",
+    "cases": [
+      {
+        "id": 44,
+        "action": "从出口合同生成",
+        "steps": [],
+        "key": "44-contracts-0"
+      },
+      {
+        "id": 44,
+        "action": "新增采购合同",
+        "steps": [],
+        "key": "44-contracts-1"
+      },
+      {
+        "id": 45,
+        "action": "新增采购合同",
+        "steps": [
+          "添加商品"
+        ],
+        "key": "45-contracts-2"
+      },
+      {
+        "id": 53,
+        "action": "@PC-HR36RU",
+        "steps": [
+          "作废合同"
+        ],
+        "key": "53-contracts-3"
+      }
+    ]
+  },
+  {
+    "route": "/sales/contracts",
+    "cases": [
+      {
+        "id": 63,
+        "action": "新增合同",
+        "steps": [],
+        "key": "63-contracts-0"
+      },
+      {
+        "id": 65,
+        "action": "新增合同",
+        "steps": [
+          "添加商品"
+        ],
+        "key": "65-contracts-1"
+      },
+      {
+        "id": 64,
+        "action": "@EC-5FW46R",
+        "steps": [
+          "作废合同"
+        ],
+        "key": "64-contracts-2"
+      },
+      {
+        "id": 63,
+        "action": "@EC-5FW46R",
+        "steps": [
+          "载入编辑"
+        ],
+        "key": "63-contracts-3"
+      }
+    ]
+  },
+  {
+    "route": "/masterdata/products",
+    "cases": [
+      {
+        "id": 31,
+        "action": "新增商品",
+        "steps": [],
+        "key": "31-products-0"
+      },
+      {
+        "id": 32,
+        "action": "导入",
+        "steps": [],
+        "key": "32-products-1"
+      },
+      {
+        "id": 30,
+        "action": "@UIQA-20261117-05-P01",
+        "steps": [
+          "追加配件"
+        ],
+        "key": "30-products-2"
+      },
+      {
+        "id": 25,
+        "action": "@UIQA-20261117-05-P01",
+        "steps": [
+          "删除"
+        ],
+        "key": "25-products-3"
+      },
+      {
+        "id": 24,
+        "action": "@UIQA-20261117-05-P01",
+        "steps": [
+          "停用"
+        ],
+        "key": "24-products-4"
+      },
+      {
+        "id": 31,
+        "action": "@UIQA-20261117-05-P01",
+        "steps": [
+          "编辑商品"
+        ],
+        "key": "31-products-5"
+      },
+      {
+        "id": 33,
+        "action": "@UIQA-NAMES-01",
+        "steps": [
+          "图片预览"
+        ],
+        "key": "33-products-6"
+      }
+    ]
+  },
+  {
+    "route": "/masterdata/suppliers",
+    "cases": [
+      {
+        "id": 28,
+        "action": "新增供应商",
+        "steps": [],
+        "key": "28-suppliers-0"
+      },
+      {
+        "id": 29,
+        "action": "@UIQA-20261117-05-S01",
+        "steps": [
+          "新增联系人"
+        ],
+        "key": "29-suppliers-1"
+      },
+      {
+        "id": 28,
+        "action": "@UIQA-20261117-05-S01",
+        "steps": [
+          "编辑资料"
+        ],
+        "key": "28-suppliers-2"
+      },
+      {
+        "id": 26,
+        "action": "@UIQA-20261117-05-S01",
+        "steps": [
+          "删除"
+        ],
+        "key": "26-suppliers-3"
+      },
+      {
+        "id": 27,
+        "action": "@UIQA-20261117-05-S01",
+        "steps": [
+          "停用"
+        ],
+        "key": "27-suppliers-4"
+      }
+    ]
+  },
+  {
+    "route": "/masterdata/customers",
+    "cases": [
+      {
+        "id": 28,
+        "action": "新增客户",
+        "steps": [],
+        "key": "28-customers-0"
+      },
+      {
+        "id": 29,
+        "action": "@UIQA-20261117-05-C01",
+        "steps": [
+          "新增联系人"
+        ],
+        "key": "29-customers-1"
+      },
+      {
+        "id": 28,
+        "action": "@UIQA-20261117-05-C01",
+        "steps": [
+          "编辑资料"
+        ],
+        "key": "28-customers-2"
+      },
+      {
+        "id": 26,
+        "action": "@UIQA-20261117-05-C01",
+        "steps": [
+          "删除"
+        ],
+        "key": "26-customers-3"
+      },
+      {
+        "id": 27,
+        "action": "@UIQA-20261117-05-C01",
+        "steps": [
+          "停用"
+        ],
+        "key": "27-customers-4"
+      }
+    ]
+  },
+  {
+    "route": "/masterdata/partners",
+    "cases": [
+      {
+        "id": 28,
+        "action": "新增合作伙伴",
+        "steps": [],
+        "key": "28-partners-0"
+      },
+      {
+        "id": 29,
+        "action": "@UIQA-20261117-05-B01",
+        "steps": [
+          "新增联系人"
+        ],
+        "key": "29-partners-1"
+      },
+      {
+        "id": 28,
+        "action": "@UIQA-20261117-05-B01",
+        "steps": [
+          "编辑资料"
+        ],
+        "key": "28-partners-2"
+      },
+      {
+        "id": 26,
+        "action": "@UIQA-20261117-05-B01",
+        "steps": [
+          "删除"
+        ],
+        "key": "26-partners-3"
+      },
+      {
+        "id": 27,
+        "action": "@UIQA-20261117-05-B01",
+        "steps": [
+          "停用"
+        ],
+        "key": "27-partners-4"
+      }
+    ]
+  },
+  {
+    "route": "/masterdata/document-parties",
+    "cases": [
+      {
+        "id": 23,
+        "action": "新增单证资料",
+        "steps": [],
+        "key": "23-document-parties-0"
+      },
+      {
+        "id": 23,
+        "action": "@UIQA-20261117-05-DP01",
+        "steps": [
+          "编辑资料"
+        ],
+        "key": "23-document-parties-1"
+      },
+      {
+        "id": 22,
+        "action": "@UIQA-20261117-05-DP01",
+        "steps": [
+          "停用"
+        ],
+        "key": "22-document-parties-2"
+      }
+    ]
+  },
+  {
+    "route": "/organization/users",
+    "cases": [
+      {
+        "id": 38,
+        "action": "编辑公司信息",
+        "steps": [],
+        "key": "38-users-0"
+      },
+      {
+        "id": 43,
+        "action": "新增用户",
+        "steps": [],
+        "key": "43-users-1"
+      },
+      {
+        "id": 43,
+        "action": "编辑资料",
+        "steps": [],
+        "key": "43-users-2"
+      },
+      {
+        "id": 41,
+        "action": "编辑所属角色权限",
+        "steps": [],
+        "key": "41-users-3"
+      },
+      {
+        "id": 37,
+        "action": "重置密码",
+        "steps": [],
+        "key": "37-users-4"
+      },
+      {
+        "id": 35,
+        "action": "删除用户",
+        "steps": [],
+        "key": "35-users-5"
+      },
+      {
+        "id": 39,
+        "action": "#部门与角色",
+        "steps": [
+          "新增部门"
+        ],
+        "key": "39-users-6"
+      },
+      {
+        "id": 42,
+        "action": "#部门与角色",
+        "steps": [
+          "新增角色"
+        ],
+        "key": "42-users-7"
+      },
+      {
+        "id": 36,
+        "action": "#部门与角色",
+        "steps": [
+          "部门删除确认"
+        ],
+        "key": "36-users-8"
+      },
+      {
+        "id": 34,
+        "action": "#部门与角色",
+        "steps": [
+          "角色删除确认"
+        ],
+        "key": "34-users-9"
+      }
+    ]
+  },
+  {
+    "route": "/",
+    "cases": [
+      {
+        "id": 1,
+        "action": "系统设置",
+        "steps": [],
+        "key": "1--0"
+      },
+      {
+        "id": 4,
+        "action": "新增待办",
+        "steps": [],
+        "key": "4--1"
+      },
+      {
+        "id": 5,
+        "action": "新增日程",
+        "steps": [],
+        "key": "5--2"
+      },
+      {
+        "id": 6,
+        "action": "发布公告",
+        "steps": [],
+        "key": "6--3"
+      },
+      {
+        "id": 11,
+        "action": "管理快捷入口",
+        "steps": [],
+        "key": "11--4"
+      },
+      {
+        "id": 7,
+        "action": "日程示例",
+        "steps": [],
+        "key": "7--5"
+      },
+      {
+        "id": 5,
+        "action": "日程示例",
+        "steps": [
+          "编辑日程"
+        ],
+        "key": "5--6"
+      },
+      {
+        "id": 3,
+        "action": "日程示例",
+        "steps": [
+          "删除日程"
+        ],
+        "key": "3--7"
+      }
+    ]
+  },
+  {
+    "route": "/workspace/schedules",
+    "cases": [
+      {
+        "id": 9,
+        "action": "日程示例",
+        "steps": [],
+        "key": "9-schedules-0"
+      },
+      {
+        "id": 10,
+        "action": "日程示例",
+        "steps": [
+          "编辑日程"
+        ],
+        "key": "10-schedules-1"
+      },
+      {
+        "id": 8,
+        "action": "日程示例",
+        "steps": [
+          "删除日程"
+        ],
+        "key": "8-schedules-2"
+      }
+    ]
+  },
+  {
+    "route": "/workspace/todos",
+    "cases": [
+      {
+        "id": 12,
+        "action": "#我创建的",
+        "steps": [
+          "完成"
+        ],
+        "key": "12-todos-0"
+      },
+      {
+        "id": 13,
+        "action": "#我创建的",
+        "steps": [
+          "取消"
+        ],
+        "key": "13-todos-1"
+      },
+      {
+        "id": 14,
+        "action": "#我创建的",
+        "steps": [
+          "改派"
+        ],
+        "key": "14-todos-2"
+      }
+    ]
+  },
+  {
+    "route": "/quality/inspections",
+    "cases": [
+      {
+        "id": 61,
+        "action": "新增 QC 单",
+        "steps": [],
+        "key": "61-inspections-0"
+      }
+    ]
+  },
+  {
+    "route": "/sales/quotations",
+    "cases": [
+      {
+        "id": 67,
+        "action": "新增出口报价",
+        "steps": [],
+        "key": "67-quotations-0"
+      },
+      {
+        "id": 69,
+        "action": "@QT-A33KVZ",
+        "steps": [
+          "从该报价发起打样"
+        ],
+        "key": "69-quotations-1"
+      }
+    ]
+  },
+  {
+    "route": "/sales/shipments",
+    "cases": [
+      {
+        "id": 70,
+        "action": "生成出货明细",
+        "steps": [],
+        "key": "70-shipments-0"
+      }
+    ]
+  },
+  {
+    "route": "/purchase/inquiries",
+    "cases": [
+      {
+        "id": 55,
+        "action": "新增采购询价",
+        "steps": [],
+        "key": "55-inquiries-0"
+      },
+      {
+        "id": 56,
+        "action": "@PI-KTPXTU",
+        "steps": [
+          "发送询价模板"
+        ],
+        "key": "56-inquiries-1"
+      },
+      {
+        "id": 57,
+        "action": "@PI-KTPXTU",
+        "steps": [
+          "登记供应商报价"
+        ],
+        "key": "57-inquiries-2"
+      }
+    ]
+  },
+  {
+    "route": "/purchase/invoice-notices",
+    "cases": [
+      {
+        "id": 47,
+        "action": "生成开票通知",
+        "steps": [],
+        "key": "47-invoice-notices-0"
+      },
+      {
+        "id": 48,
+        "action": "@PIN-UIQA-20261117-02-01",
+        "steps": [
+          "发送开票通知"
+        ],
+        "key": "48-invoice-notices-1"
+      },
+      {
+        "id": 49,
+        "action": "@PIN-UIQA-20261117-02-01",
+        "steps": [
+          "登记税票"
+        ],
+        "key": "49-invoice-notices-2"
+      }
+    ]
+  },
+  {
+    "route": "/purchase/followup",
+    "cases": [
+      {
+        "id": 50,
+        "action": "配置/生成",
+        "steps": [],
+        "key": "50-followup-0"
+      },
+      {
+        "id": 51,
+        "action": "@PC-HR36RU",
+        "steps": [
+          "登记提交"
+        ],
+        "key": "51-followup-1"
+      }
+    ]
+  },
+  {
+    "route": "/warehouse/stocktakes",
+    "cases": [
+      {
+        "id": 79,
+        "action": "新建盘点单",
+        "steps": [],
+        "key": "79-stocktakes-0"
+      },
+      {
+        "id": 80,
+        "action": "@ST-Z5VPWB",
+        "steps": [],
+        "key": "80-stocktakes-1"
+      }
+    ]
+  },
+  {
+    "route": "/finance/fees",
+    "cases": [
+      {
+        "id": 15,
+        "action": "发票登记",
+        "steps": [],
+        "key": "15-fees-0"
+      }
+    ]
+  },
+  {
+    "route": "/finance/misc",
+    "cases": [
+      {
+        "id": 16,
+        "action": "新增杂费",
+        "steps": [],
+        "key": "16-misc-0"
+      }
+    ]
+  },
+  {
+    "route": "/finance/payments",
+    "cases": [
+      {
+        "id": 17,
+        "action": "发票登记",
+        "steps": [],
+        "key": "17-payments-0"
+      }
+    ]
+  },
+  {
+    "route": "/finance/receipts",
+    "cases": [
+      {
+        "id": 18,
+        "action": "水单录入",
+        "steps": [],
+        "key": "18-receipts-0"
+      }
+    ]
+  },
+  {
+    "route": "/finance/reimbursements",
+    "cases": [
+      {
+        "id": 19,
+        "action": "新增报销",
+        "steps": [],
+        "key": "19-reimbursements-0"
+      }
+    ]
+  },
+  {
+    "route": "/finance/settlement",
+    "cases": [
+      {
+        "id": 20,
+        "action": "新增结算",
+        "steps": [],
+        "key": "20-settlement-0"
+      }
+    ]
+  },
+  {
+    "route": "/finance/tax",
+    "cases": [
+      {
+        "id": 21,
+        "action": "领用核销单",
+        "steps": [],
+        "key": "21-tax-0"
+      }
+    ]
+  },
+  {
+    "route": "/sample/requests",
+    "cases": [
+      {
+        "id": 72,
+        "action": "新增打样单",
+        "steps": [],
+        "key": "72-requests-0"
+      }
+    ]
+  },
+  {
+    "route": "/sample/deliveries",
+    "cases": [
+      {
+        "id": 73,
+        "action": "新增寄样单",
+        "steps": [],
+        "key": "73-deliveries-0"
+      }
+    ]
+  },
+  {
+    "route": "/sample/records",
+    "cases": [
+      {
+        "id": 75,
+        "action": "新增样品",
+        "steps": [],
+        "key": "75-records-0"
+      }
+    ]
+  },
+  {
+    "route": "/warehouse/inbound-plans",
+    "cases": [
+      {
+        "id": 77,
+        "action": "生成/排库位",
+        "steps": [],
+        "key": "77-inbound-plans-0"
+      }
+    ]
+  },
+  {
+    "route": "/warehouse/outbound-plans",
+    "cases": [
+      {
+        "id": 78,
+        "action": "生成/排库位",
+        "steps": [],
+        "key": "78-outbound-plans-0"
+      }
+    ]
+  },
+  {
+    "route": "/warehouse/inbound-orders",
+    "cases": [
+      {
+        "id": 84,
+        "action": "生成/审批入库单",
+        "steps": [],
+        "key": "84-inbound-orders-0"
+      }
+    ]
+  },
+  {
+    "route": "/warehouse/outbound-orders",
+    "cases": [
+      {
+        "id": 86,
+        "action": "生成/审批出库单",
+        "steps": [],
+        "key": "86-outbound-orders-0"
+      }
+    ]
+  }
+]

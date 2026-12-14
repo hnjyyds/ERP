@@ -1,0 +1,75 @@
+[
+  {
+    "route": "/organization/users",
+    "cases": [
+      {
+        "id": 39,
+        "action": "#部门与角色",
+        "steps": [
+          "编辑部门"
+        ],
+        "key": "39-dept-edit"
+      },
+      {
+        "id": 42,
+        "action": "#部门与角色",
+        "steps": [
+          "编辑角色"
+        ],
+        "key": "42-role-edit"
+      }
+    ]
+  },
+  {
+    "route": "/masterdata/products",
+    "cases": [
+      {
+        "id": 30,
+        "action": "@UIQA-20261117-05-P01",
+        "steps": [
+          "编辑"
+        ],
+        "key": "30-products-edit"
+      }
+    ]
+  },
+  {
+    "route": "/masterdata/suppliers",
+    "cases": [
+      {
+        "id": 29,
+        "action": "@UIQA-20261117-05-S01",
+        "steps": [
+          "编辑"
+        ],
+        "key": "29-suppliers-edit"
+      }
+    ]
+  },
+  {
+    "route": "/masterdata/customers",
+    "cases": [
+      {
+        "id": 29,
+        "action": "@UIQA-20261117-05-C01",
+        "steps": [
+          "编辑"
+        ],
+        "key": "29-customers-edit"
+      }
+    ]
+  },
+  {
+    "route": "/masterdata/partners",
+    "cases": [
+      {
+        "id": 29,
+        "action": "@UIQA-20261117-05-B01",
+        "steps": [
+          "编辑"
+        ],
+        "key": "29-partners-edit"
+      }
+    ]
+  }
+]

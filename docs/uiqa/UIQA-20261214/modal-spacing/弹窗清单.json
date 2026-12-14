@@ -1,0 +1,604 @@
+[
+  {
+    "id": 1,
+    "src": "frontend/src/app/components/settings/SettingsModal.tsx",
+    "line": 33,
+    "kind": "Modal",
+    "title": "<Modal centered footer={null} open={open} title={t('settings.title')} width={720} onCancel={onClose}>"
+  },
+  {
+    "id": 2,
+    "src": "frontend/src/app/pages/dashboard/DashboardPage.tsx",
+    "line": 161,
+    "kind": "warning",
+    "title": "title: t('dashboard.announcementDeniedTitle'),"
+  },
+  {
+    "id": 3,
+    "src": "frontend/src/app/pages/dashboard/DashboardPage.tsx",
+    "line": 340,
+    "kind": "confirm",
+    "title": "title: t('dashboard.deleteScheduleTitle'),"
+  },
+  {
+    "id": 4,
+    "src": "frontend/src/app/pages/dashboard/DashboardPage.tsx",
+    "line": 447,
+    "kind": "Modal",
+    "title": "title={t('dashboard.addTodo')}"
+  },
+  {
+    "id": 5,
+    "src": "frontend/src/app/pages/dashboard/DashboardPage.tsx",
+    "line": 572,
+    "kind": "Modal",
+    "title": "title={editingScheduleId ? t('dashboard.editSchedule') : t('dashboard.addSchedule')}"
+  },
+  {
+    "id": 6,
+    "src": "frontend/src/app/pages/dashboard/DashboardPage.tsx",
+    "line": 649,
+    "kind": "Modal",
+    "title": "title={t('dashboard.publishAnnouncement')}"
+  },
+  {
+    "id": 7,
+    "src": "frontend/src/app/pages/dashboard/views/DashboardScheduleDetailModal.tsx",
+    "line": 21,
+    "kind": "Modal",
+    "title": "title={t('dashboard.scheduleDetail')}"
+  },
+  {
+    "id": 8,
+    "src": "frontend/src/app/pages/dashboard/views/DashboardSchedulesPage.tsx",
+    "line": 56,
+    "kind": "confirm",
+    "title": "title: t('dashboard.deleteScheduleTitle'),"
+  },
+  {
+    "id": 9,
+    "src": "frontend/src/app/pages/dashboard/views/DashboardSchedulesPage.tsx",
+    "line": 147,
+    "kind": "Modal",
+    "title": "title={t('dashboard.scheduleDetail')}"
+  },
+  {
+    "id": 10,
+    "src": "frontend/src/app/pages/dashboard/views/DashboardSchedulesPage.tsx",
+    "line": 216,
+    "kind": "Modal",
+    "title": "title={t('dashboard.editSchedule')}"
+  },
+  {
+    "id": 11,
+    "src": "frontend/src/app/pages/dashboard/views/DashboardShortcutsPanel.tsx",
+    "line": 176,
+    "kind": "Modal",
+    "title": "title={t('dashboard.manageShortcuts')}"
+  },
+  {
+    "id": 12,
+    "src": "frontend/src/app/pages/dashboard/views/DashboardTodosPage.tsx",
+    "line": 130,
+    "kind": "confirm",
+    "title": "title: t('dashboard.completeTodoConfirm'),"
+  },
+  {
+    "id": 13,
+    "src": "frontend/src/app/pages/dashboard/views/DashboardTodosPage.tsx",
+    "line": 147,
+    "kind": "confirm",
+    "title": "title: t('dashboard.cancelTodoConfirm'),"
+  },
+  {
+    "id": 14,
+    "src": "frontend/src/app/pages/dashboard/views/DashboardTodosPage.tsx",
+    "line": 384,
+    "kind": "Modal",
+    "title": "title={t('dashboard.reassignTodo')}"
+  },
+  {
+    "id": 15,
+    "src": "frontend/src/app/pages/finance/views/FeesView.tsx",
+    "line": 269,
+    "kind": "Modal",
+    "title": "title={t('finance.fee.modal.registerInvoiceTitle')}"
+  },
+  {
+    "id": 16,
+    "src": "frontend/src/app/pages/finance/views/MiscView.tsx",
+    "line": 234,
+    "kind": "Modal",
+    "title": "title={t('finance.misc.modal.createTitle')}"
+  },
+  {
+    "id": 17,
+    "src": "frontend/src/app/pages/finance/views/PaymentsView.tsx",
+    "line": 276,
+    "kind": "Modal",
+    "title": "title={t('finance.payment.modal.supplierInvoiceTitle')}"
+  },
+  {
+    "id": 18,
+    "src": "frontend/src/app/pages/finance/views/ReceiptsView.tsx",
+    "line": 280,
+    "kind": "Modal",
+    "title": "title={t('finance.receipt.modal.registerReceiptTitle')}"
+  },
+  {
+    "id": 19,
+    "src": "frontend/src/app/pages/finance/views/ReimbursementsView.tsx",
+    "line": 190,
+    "kind": "Modal",
+    "title": "title={t('finance.reimbursement.modal.createTitle')}"
+  },
+  {
+    "id": 20,
+    "src": "frontend/src/app/pages/finance/views/SettlementView.tsx",
+    "line": 282,
+    "kind": "Modal",
+    "title": "title={t('finance.settlement.modal.lockTitle')}"
+  },
+  {
+    "id": 21,
+    "src": "frontend/src/app/pages/finance/views/TaxView.tsx",
+    "line": 279,
+    "kind": "Modal",
+    "title": "title={t('finance.tax.modal.issueTitle')}"
+  },
+  {
+    "id": 22,
+    "src": "frontend/src/app/pages/masterdata/DocumentPartiesPage.tsx",
+    "line": 325,
+    "kind": "confirm",
+    "title": "title: t('masterdata.documentParty.deactivateTitle', { name: selectedParty.display_name }),"
+  },
+  {
+    "id": 23,
+    "src": "frontend/src/app/pages/masterdata/DocumentPartiesPage.tsx",
+    "line": 626,
+    "kind": "Modal",
+    "title": "title={"
+  },
+  {
+    "id": 24,
+    "src": "frontend/src/app/pages/masterdata/ProductsPage.tsx",
+    "line": 312,
+    "kind": "confirm",
+    "title": "title: t('masterdata.product.deactivateTitle', { code: selectedProduct.code }),"
+  },
+  {
+    "id": 25,
+    "src": "frontend/src/app/pages/masterdata/ProductsPage.tsx",
+    "line": 333,
+    "kind": "confirm",
+    "title": "title: t('masterdata.product.accessory.deleteTitle', { name: accessory.accessory_name }),"
+  },
+  {
+    "id": 26,
+    "src": "frontend/src/app/pages/masterdata/TradingPartnerPage.tsx",
+    "line": 603,
+    "kind": "confirm",
+    "title": "title: t('masterdata.tradingPartner.contactDeleteTitle', { name: contact.name }),"
+  },
+  {
+    "id": 27,
+    "src": "frontend/src/app/pages/masterdata/TradingPartnerPage.tsx",
+    "line": 623,
+    "kind": "confirm",
+    "title": "title: t('masterdata.tradingPartner.deactivateTitle', {"
+  },
+  {
+    "id": 28,
+    "src": "frontend/src/app/pages/masterdata/TradingPartnerPage.tsx",
+    "line": 1068,
+    "kind": "Modal",
+    "title": "title={"
+  },
+  {
+    "id": 29,
+    "src": "frontend/src/app/pages/masterdata/TradingPartnerPage.tsx",
+    "line": 1276,
+    "kind": "Modal",
+    "title": "title={"
+  },
+  {
+    "id": 30,
+    "src": "frontend/src/app/pages/masterdata/products/forms/ProductAccessoryModal.tsx",
+    "line": 54,
+    "kind": "Modal",
+    "title": "title={"
+  },
+  {
+    "id": 31,
+    "src": "frontend/src/app/pages/masterdata/products/forms/ProductFormModal.tsx",
+    "line": 99,
+    "kind": "Modal",
+    "title": "title={mode === 'edit' ? t('masterdata.product.edit') : t('masterdata.product.create')}"
+  },
+  {
+    "id": 32,
+    "src": "frontend/src/app/pages/masterdata/products/forms/ProductImportModal.tsx",
+    "line": 19,
+    "kind": "Modal",
+    "title": "title={t('masterdata.product.import.title')}"
+  },
+  {
+    "id": 33,
+    "src": "frontend/src/app/pages/masterdata/products/views/ProductDetailView.tsx",
+    "line": 77,
+    "kind": "Image.PreviewGroup",
+    "title": ""
+  },
+  {
+    "id": 34,
+    "src": "frontend/src/app/pages/organization/hooks/useOrganizationManagement.ts",
+    "line": 547,
+    "kind": "confirm",
+    "title": "title: t('organization.role.modal.deleteTitle'),"
+  },
+  {
+    "id": 35,
+    "src": "frontend/src/app/pages/organization/hooks/useOrganizationManagement.ts",
+    "line": 575,
+    "kind": "confirm",
+    "title": "title: t('organization.user.modal.deleteTitle'),"
+  },
+  {
+    "id": 36,
+    "src": "frontend/src/app/pages/organization/hooks/useOrganizationManagement.ts",
+    "line": 601,
+    "kind": "confirm",
+    "title": "title: t('organization.department.modal.deleteTitle'),"
+  },
+  {
+    "id": 37,
+    "src": "frontend/src/app/pages/organization/hooks/useOrganizationManagement.ts",
+    "line": 629,
+    "kind": "confirm",
+    "title": "title: t('organization.user.modal.resetPasswordTitle'),"
+  },
+  {
+    "id": 38,
+    "src": "frontend/src/app/pages/organization/views/OrganizationCompanyModal.tsx",
+    "line": 13,
+    "kind": "Modal",
+    "title": "title={t('organization.company.modal.editTitle')}"
+  },
+  {
+    "id": 39,
+    "src": "frontend/src/app/pages/organization/views/OrganizationDepartmentModal.tsx",
+    "line": 12,
+    "kind": "Modal",
+    "title": "title={"
+  },
+  {
+    "id": 40,
+    "src": "frontend/src/app/pages/organization/views/OrganizationPasswordModal.tsx",
+    "line": 13,
+    "kind": "Modal",
+    "title": "title={passwordReveal?.title ?? t('organization.user.field.password')}"
+  },
+  {
+    "id": 41,
+    "src": "frontend/src/app/pages/organization/views/OrganizationPermissionModal.tsx",
+    "line": 14,
+    "kind": "Modal",
+    "title": "title={t('organization.permission.modal.title')}"
+  },
+  {
+    "id": 42,
+    "src": "frontend/src/app/pages/organization/views/OrganizationRoleModal.tsx",
+    "line": 13,
+    "kind": "Modal",
+    "title": "title={"
+  },
+  {
+    "id": 43,
+    "src": "frontend/src/app/pages/organization/views/OrganizationUserModal.tsx",
+    "line": 13,
+    "kind": "Modal",
+    "title": "title={"
+  },
+  {
+    "id": 44,
+    "src": "frontend/src/app/pages/purchase/components/PurchaseContractFormModal.tsx",
+    "line": 180,
+    "kind": "Modal",
+    "title": ""
+  },
+  {
+    "id": 45,
+    "src": "frontend/src/app/pages/purchase/components/PurchaseContractProductDrawer.tsx",
+    "line": 34,
+    "kind": "Drawer",
+    "title": "title={t('purchase.contract.form.productDrawerTitle')}"
+  },
+  {
+    "id": 46,
+    "src": "frontend/src/app/pages/purchase/hooks/usePurchaseContractApproval.ts",
+    "line": 116,
+    "kind": "confirm",
+    "title": "title: t('purchase.contract.action.confirmRejectTitle'),"
+  },
+  {
+    "id": 47,
+    "src": "frontend/src/app/pages/purchase/invoiceNotices/forms/PurchaseInvoiceGenerateModal.tsx",
+    "line": 33,
+    "kind": "Modal",
+    "title": "title={t('purchase.invoiceNotice.form.generateTitle')}"
+  },
+  {
+    "id": 48,
+    "src": "frontend/src/app/pages/purchase/invoiceNotices/views/PurchaseInvoiceNoticeDetailView.tsx",
+    "line": 110,
+    "kind": "Modal",
+    "title": "title={t('purchase.invoiceNotice.form.sendTitle')}"
+  },
+  {
+    "id": 49,
+    "src": "frontend/src/app/pages/purchase/invoiceNotices/views/PurchaseInvoiceNoticeDetailView.tsx",
+    "line": 161,
+    "kind": "Modal",
+    "title": "title={t('purchase.invoiceNotice.form.receiveTitle')}"
+  },
+  {
+    "id": 50,
+    "src": "frontend/src/app/pages/purchase/views/FollowupConfigModal.tsx",
+    "line": 59,
+    "kind": "Modal",
+    "title": "title={t('purchase.followup.form.modalTitle')}"
+  },
+  {
+    "id": 51,
+    "src": "frontend/src/app/pages/purchase/views/FollowupNodeCompletionModal.tsx",
+    "line": 16,
+    "kind": "Modal",
+    "title": "title={"
+  },
+  {
+    "id": 52,
+    "src": "frontend/src/app/pages/purchase/views/PurchaseContractApprovalModal.tsx",
+    "line": 21,
+    "kind": "Modal",
+    "title": "title={t('purchase.contract.action.approveContract')}"
+  },
+  {
+    "id": 53,
+    "src": "frontend/src/app/pages/purchase/views/PurchaseContractCancelModal.tsx",
+    "line": 12,
+    "kind": "FormModal",
+    "title": "title={t('purchase.contract.cancel.title')}"
+  },
+  {
+    "id": 54,
+    "src": "frontend/src/app/pages/purchase/views/PurchaseContractReissueModal.tsx",
+    "line": 12,
+    "kind": "FormModal",
+    "title": "title={t('purchase.contract.cancel.reissueTitle')}"
+  },
+  {
+    "id": 55,
+    "src": "frontend/src/app/pages/purchase/views/PurchaseInquiryFormModal.tsx",
+    "line": 64,
+    "kind": "Modal",
+    "title": "title={"
+  },
+  {
+    "id": 56,
+    "src": "frontend/src/app/pages/purchase/views/PurchaseInquiryTemplateModal.tsx",
+    "line": 16,
+    "kind": "Modal",
+    "title": "title={t('purchase.inquiry.action.sendTemplate')}"
+  },
+  {
+    "id": 57,
+    "src": "frontend/src/app/pages/purchase/views/PurchaseQuotationModal.tsx",
+    "line": 16,
+    "kind": "Modal",
+    "title": "title={t('purchase.inquiry.action.addQuotation')}"
+  },
+  {
+    "id": 58,
+    "src": "frontend/src/app/pages/quality/views/IssueResolutionModal.tsx",
+    "line": 15,
+    "kind": "Modal",
+    "title": "title={t('quality.inspection.modal.resolveTitle')}"
+  },
+  {
+    "id": 59,
+    "src": "frontend/src/app/pages/quality/views/QualityTaskActionModal.tsx",
+    "line": 17,
+    "kind": "Modal",
+    "title": "title={"
+  },
+  {
+    "id": 60,
+    "src": "frontend/src/app/pages/quality/views/QualityTaskCompletionModal.tsx",
+    "line": 25,
+    "kind": "Modal",
+    "title": "title={"
+  },
+  {
+    "id": 61,
+    "src": "frontend/src/app/pages/quality/views/QualityTaskModal.tsx",
+    "line": 20,
+    "kind": "Modal",
+    "title": "title={t('quality.inspection.modal.createTitle')}"
+  },
+  {
+    "id": 62,
+    "src": "frontend/src/app/pages/quality/views/ReinspectionModal.tsx",
+    "line": 14,
+    "kind": "Modal",
+    "title": "title={t('quality.inspection.modal.reinspectionTitle')}"
+  },
+  {
+    "id": 63,
+    "src": "frontend/src/app/pages/sales/components/ExportContractFormModal.tsx",
+    "line": 64,
+    "kind": "Modal",
+    "title": "title={editingContractId ? t('sales.contract.form.editTitle') : t('sales.contract.form.createTitle')}"
+  },
+  {
+    "id": 64,
+    "src": "frontend/src/app/pages/sales/views/ExportContractCancelModal.tsx",
+    "line": 12,
+    "kind": "FormModal",
+    "title": "title={t('sales.contract.cancel.title')}"
+  },
+  {
+    "id": 65,
+    "src": "frontend/src/app/pages/sales/views/ExportContractProductDrawer.tsx",
+    "line": 13,
+    "kind": "Drawer",
+    "title": ""
+  },
+  {
+    "id": 66,
+    "src": "frontend/src/app/pages/sales/views/ExportContractReissueModal.tsx",
+    "line": 12,
+    "kind": "FormModal",
+    "title": "title={t('sales.contract.cancel.reissueTitle')}"
+  },
+  {
+    "id": 67,
+    "src": "frontend/src/app/pages/sales/views/ExportQuotationFormModal.tsx",
+    "line": 30,
+    "kind": "Modal",
+    "title": "title={t('sales.quotation.form.title')}"
+  },
+  {
+    "id": 68,
+    "src": "frontend/src/app/pages/sales/views/ExportQuotationRejectModal.tsx",
+    "line": 15,
+    "kind": "Modal",
+    "title": "title={t('sales.quotation.reject.title')}"
+  },
+  {
+    "id": 69,
+    "src": "frontend/src/app/pages/sales/views/QuotationSampleRequestsSection.tsx",
+    "line": 166,
+    "kind": "Modal",
+    "title": "title={t('sales.quotation.detail.sampleRequestFormTitle')}"
+  },
+  {
+    "id": 70,
+    "src": "frontend/src/app/pages/sales/views/ShipmentGenerateModal.tsx",
+    "line": 18,
+    "kind": "Modal",
+    "title": "title={t('sales.shipment.form.generateTitle')}"
+  },
+  {
+    "id": 71,
+    "src": "frontend/src/app/pages/sales/views/ShipmentRejectModal.tsx",
+    "line": 25,
+    "kind": "Modal",
+    "title": "title={t('sales.shipment.reject.title')}"
+  },
+  {
+    "id": 72,
+    "src": "frontend/src/app/pages/sample/SampleRequestsPage.tsx",
+    "line": 624,
+    "kind": "Modal",
+    "title": "title={t('sample.request.modal.createTitle')}"
+  },
+  {
+    "id": 73,
+    "src": "frontend/src/app/pages/sample/views/SampleDeliveryFormModal.tsx",
+    "line": 107,
+    "kind": "Modal",
+    "title": "title={"
+  },
+  {
+    "id": 74,
+    "src": "frontend/src/app/pages/sample/views/SampleDeliveryRejectModal.tsx",
+    "line": 25,
+    "kind": "Modal",
+    "title": "title={t('sample.delivery.reject.title')}"
+  },
+  {
+    "id": 75,
+    "src": "frontend/src/app/pages/sample/views/SampleRecordFormModal.tsx",
+    "line": 82,
+    "kind": "Modal",
+    "title": "title={t('sample.record.modal.createTitle')}"
+  },
+  {
+    "id": 76,
+    "src": "frontend/src/app/pages/system/McpSettingsPage.tsx",
+    "line": 158,
+    "kind": "confirm",
+    "title": "title: rotating"
+  },
+  {
+    "id": 77,
+    "src": "frontend/src/app/pages/warehouse/InboundPlansPage.tsx",
+    "line": 668,
+    "kind": "Modal",
+    "title": "title={t('warehouse.inboundPlan.form.modalTitle')}"
+  },
+  {
+    "id": 78,
+    "src": "frontend/src/app/pages/warehouse/OutboundPlansPage.tsx",
+    "line": 766,
+    "kind": "Modal",
+    "title": "title={t('warehouse.outboundPlan.form.modalTitle')}"
+  },
+  {
+    "id": 79,
+    "src": "frontend/src/app/pages/warehouse/StocktakesPage.tsx",
+    "line": 490,
+    "kind": "Modal",
+    "title": "title={t('warehouse.stocktake.create.title')}"
+  },
+  {
+    "id": 80,
+    "src": "frontend/src/app/pages/warehouse/StocktakesPage.tsx",
+    "line": 656,
+    "kind": "Modal",
+    "title": "title={detail?.id === requestedDetailId ? detail.code : t('warehouse.stocktake.title')}"
+  },
+  {
+    "id": 81,
+    "src": "frontend/src/app/pages/warehouse/StocktakesPage.tsx",
+    "line": 748,
+    "kind": "Modal",
+    "title": "title={t('warehouse.stocktake.submit.title')}"
+  },
+  {
+    "id": 82,
+    "src": "frontend/src/app/pages/warehouse/StocktakesPage.tsx",
+    "line": 766,
+    "kind": "Modal",
+    "title": "title={t('warehouse.stocktake.approve.title')}"
+  },
+  {
+    "id": 83,
+    "src": "frontend/src/app/pages/warehouse/views/InboundOrderCancelModal.tsx",
+    "line": 27,
+    "kind": "FormModal",
+    "title": "title={t('warehouse.inboundOrder.action.cancel')}"
+  },
+  {
+    "id": 84,
+    "src": "frontend/src/app/pages/warehouse/views/InboundOrderWorkflowModal.tsx",
+    "line": 45,
+    "kind": "Modal",
+    "title": "title={t('warehouse.inboundOrder.form.modalTitle')}"
+  },
+  {
+    "id": 85,
+    "src": "frontend/src/app/pages/warehouse/views/OutboundOrderCancelModal.tsx",
+    "line": 27,
+    "kind": "FormModal",
+    "title": "title={t('warehouse.outboundOrder.action.cancel')}"
+  },
+  {
+    "id": 86,
+    "src": "frontend/src/app/pages/warehouse/views/OutboundOrderWorkflowModal.tsx",
+    "line": 34,
+    "kind": "Modal",
+    "title": "title={t('warehouse.outboundOrder.form.modalTitle')}"
+  }
+]
