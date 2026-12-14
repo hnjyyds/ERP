@@ -353,6 +353,9 @@ body,
 .purchase-contract-modal .contract-modal-form.entity-modal-form {
   max-height: min(66vh, 680px);
   overflow: auto;
+}
+
+.purchase-contract-modal .contract-modal-form:not(.generation-form) {
   padding-right: 4px;
 }
 

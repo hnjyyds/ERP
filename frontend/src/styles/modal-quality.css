@@ -74,8 +74,14 @@
   padding: 20px 28px 24px;
 }
 
-.entity-modal-form {
+.entity-modal-form:where(:not(.generation-form)) {
   padding: 0;
+}
+
+/* 将滚动条放入正文已有的右侧留白，避免盖住固定操作栏和输入框。 */
+.ant-modal-body > .record-form.entity-modal-form:has(> .modal-actions) {
+  margin-inline-end: calc(-1 * var(--ui-space-3));
+  padding-inline-end: var(--ui-space-3);
 }
 
 /* 关闭按钮 */

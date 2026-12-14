@@ -564,6 +564,28 @@
   background: rgba(255, 254, 251, 0.78) !important;
 }
 
+@media (max-width: 760px) {
+  .organization-permissions-head {
+    flex-direction: column;
+    align-items: stretch;
+    gap: var(--ui-space-3);
+  }
+
+  .organization-permission-actions {
+    flex-wrap: wrap;
+  }
+
+  .organization-permission-role-select {
+    flex: 1 1 140px;
+    min-width: 0;
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .organization-permissions.in-modal .organization-permission-groups {
+    max-height: min(52vh, 480px);
+  }
+}
+
 .organization-permission-layout {
   display: grid;
   grid-template-columns: 1fr;

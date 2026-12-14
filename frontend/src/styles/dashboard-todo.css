@@ -704,6 +704,11 @@
   resize: none;
 }
 
+.todo-composer > label {
+  min-width: 0;
+  padding: 0 var(--ui-space-5) var(--ui-space-4);
+}
+
 .todo-composer .todo-composer-title:focus,
 .todo-composer .todo-composer-body:focus {
   outline: 0;

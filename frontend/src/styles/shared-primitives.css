@@ -725,6 +725,10 @@ h2 {
   min-width: 0;
 }
 
+.product-picker-item .ant-checkbox-label {
+  min-width: 0;
+}
+
 .product-picker-item-main {
   gap: 4px;
   margin-left: 4px;
@@ -732,9 +736,8 @@ h2 {
 
 .product-picker-item-main strong,
 .product-picker-item-main span {
-  overflow: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap;
+  overflow-wrap: anywhere;
+  white-space: normal;
 }
 
 .product-picker-item-main span,
