@@ -59,32 +59,40 @@ export function PurchaseContractDetailTables({ contract, reminders }: Props) {
           })}
         </span>
       </div>
-      <table className="data-table compact-table">
-        <thead>
-          <tr>
-            <th>{t('purchase.contract.field.reminderType')}</th>
-            <th>{t('purchase.contract.field.reminderTitle')}</th>
-            <th>{t('purchase.contract.field.dueDate')}</th>
-            <th>{t('purchase.contract.field.amount')}</th>
-            <th>{t('purchase.contract.field.reminderStatus')}</th>
-          </tr>
-        </thead>
-        <tbody>
-          {contract.reminders.map((reminder) => (
-            <tr key={reminder.id}>
-              <td>{purchaseReminderTypeLabel(reminder.reminder_type)}</td>
-              <td>{reminder.title}</td>
-              <td>{formatDate(reminder.due_date)}</td>
-              <td>
-                {reminder.amount
-                  ? formatMoney(reminder.amount, reminder.currency)
-                  : t('purchase.contract.detail.noAmount')}
-              </td>
-              <td>{purchaseReminderStatusLabel(reminder.status)}</td>
+      <div
+        className="table-scroll"
+        role="region"
+        aria-label={t('purchase.contract.detail.remindersTitle')}
+        // eslint-disable-next-line jsx-a11y/no-noninteractive-tabindex -- Allow keyboard scrolling within the table region.
+        tabIndex={0}
+      >
+        <table className="data-table compact-table purchase-contract-reminders-table">
+          <thead>
+            <tr>
+              <th>{t('purchase.contract.field.reminderType')}</th>
+              <th>{t('purchase.contract.field.reminderTitle')}</th>
+              <th className="table-cell-date">{t('purchase.contract.field.dueDate')}</th>
+              <th>{t('purchase.contract.field.amount')}</th>
+              <th>{t('purchase.contract.field.reminderStatus')}</th>
             </tr>
-          ))}
-        </tbody>
-      </table>
+          </thead>
+          <tbody>
+            {contract.reminders.map((reminder) => (
+              <tr key={reminder.id}>
+                <td>{purchaseReminderTypeLabel(reminder.reminder_type)}</td>
+                <td>{reminder.title}</td>
+                <td className="table-cell-date">{formatDate(reminder.due_date)}</td>
+                <td>
+                  {reminder.amount
+                    ? formatMoney(reminder.amount, reminder.currency)
+                    : t('purchase.contract.detail.noAmount')}
+                </td>
+                <td>{purchaseReminderStatusLabel(reminder.status)}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
 
       <div className="accessory-heading">
         <strong>{t('purchase.contract.detail.progressTitle')}</strong>
@@ -122,37 +130,45 @@ export function PurchaseContractDetailTables({ contract, reminders }: Props) {
           {t('purchase.contract.detail.reminderCount', { count: reminders.length })}
         </span>
       </div>
-      <table className="data-table compact-table">
-        <thead>
-          <tr>
-            <th>{t('purchase.contract.field.reminderType')}</th>
-            <th>{t('purchase.contract.field.reminderTitle')}</th>
-            <th>{t('purchase.contract.field.dueDate')}</th>
-            <th>{t('purchase.contract.field.amount')}</th>
-          </tr>
-        </thead>
-        <tbody>
-          {reminders.map((reminder) => (
-            <tr key={reminder.id}>
-              <td>{purchaseReminderTypeLabel(reminder.reminder_type)}</td>
-              <td>{reminder.title}</td>
-              <td>{formatDate(reminder.due_date)}</td>
-              <td>
-                {reminder.amount
-                  ? formatMoney(reminder.amount, reminder.currency)
-                  : t('purchase.contract.detail.noAmount')}
-              </td>
-            </tr>
-          ))}
-          {reminders.length === 0 ? (
+      <div
+        className="table-scroll"
+        role="region"
+        aria-label={t('purchase.contract.detail.globalRemindersTitle')}
+        // eslint-disable-next-line jsx-a11y/no-noninteractive-tabindex -- Allow keyboard scrolling within the table region.
+        tabIndex={0}
+      >
+        <table className="data-table compact-table purchase-contract-reminders-table">
+          <thead>
             <tr>
-              <td className="empty-cell" colSpan={4}>
-                {t('purchase.contract.detail.noReminders')}
-              </td>
+              <th>{t('purchase.contract.field.reminderType')}</th>
+              <th>{t('purchase.contract.field.reminderTitle')}</th>
+              <th className="table-cell-date">{t('purchase.contract.field.dueDate')}</th>
+              <th>{t('purchase.contract.field.amount')}</th>
             </tr>
-          ) : null}
-        </tbody>
-      </table>
+          </thead>
+          <tbody>
+            {reminders.map((reminder) => (
+              <tr key={reminder.id}>
+                <td>{purchaseReminderTypeLabel(reminder.reminder_type)}</td>
+                <td>{reminder.title}</td>
+                <td className="table-cell-date">{formatDate(reminder.due_date)}</td>
+                <td>
+                  {reminder.amount
+                    ? formatMoney(reminder.amount, reminder.currency)
+                    : t('purchase.contract.detail.noAmount')}
+                </td>
+              </tr>
+            ))}
+            {reminders.length === 0 ? (
+              <tr>
+                <td className="empty-cell" colSpan={4}>
+                  {t('purchase.contract.detail.noReminders')}
+                </td>
+              </tr>
+            ) : null}
+          </tbody>
+        </table>
+      </div>
     </>
   )
 }

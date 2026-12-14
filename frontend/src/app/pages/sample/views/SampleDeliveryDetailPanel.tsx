@@ -457,6 +457,8 @@ export function SampleDeliveryDetailPanel({
               {
                 title: t('sample.delivery.table.date'),
                 dataIndex: 'delivery_date',
+                width: 112,
+                className: 'table-cell-date',
                 render: formatDate,
               },
               {
@@ -475,6 +477,7 @@ export function SampleDeliveryDetailPanel({
             locale={{ emptyText: t('sample.delivery.panel.noSampleHistory') }}
             pagination={false}
             rowKey="id"
+            scroll={{ x: 540 }}
             size="small"
           />
 

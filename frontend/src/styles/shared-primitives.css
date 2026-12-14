@@ -428,6 +428,11 @@ h2 {
   overflow-x: auto;
 }
 
+.data-table .table-cell-date,
+.ant-table .table-cell-date {
+  white-space: nowrap;
+}
+
 .data-table {
   width: 100%;
   min-width: 760px;

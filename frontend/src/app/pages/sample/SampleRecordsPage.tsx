@@ -893,7 +893,13 @@ export function SampleRecordsPage({ detailId, onNavigate }: RoutedDetailPageProp
                     },
                     { title: t('sample.record.table.quantity'), dataIndex: 'quantity' },
                     { title: t('sample.record.table.unit'), dataIndex: 'unit' },
-                    { title: t('sample.record.table.date'), dataIndex: 'occurred_at', render: formatDate },
+                    {
+                      title: t('sample.record.table.date'),
+                      dataIndex: 'occurred_at',
+                      width: 112,
+                      className: 'table-cell-date',
+                      render: formatDate,
+                    },
                     { title: t('sample.record.table.deliveryNo'), dataIndex: 'delivery_no', render: nullableText },
                     { title: t('sample.record.table.recipient'), dataIndex: 'recipient', render: nullableText },
                     { title: t('sample.record.table.note'), dataIndex: 'note', render: nullableText },
@@ -901,6 +907,7 @@ export function SampleRecordsPage({ detailId, onNavigate }: RoutedDetailPageProp
                   dataSource={selectedRecord.stock_events}
                   pagination={false}
                   rowKey="id"
+                  scroll={{ x: 640 }}
                   size="small"
                 />
               </>
