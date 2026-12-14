@@ -760,6 +760,7 @@ export function TaxView({ model, shell }: Props) {
               </form>
             </div>
             <Table<VerificationUsageItem>
+              scroll={{ x: 1200 }}
               locale={{
                 emptyText: (
                   <ListEmptyState
@@ -790,6 +791,7 @@ export function TaxView({ model, shell }: Props) {
                 {
                   title: t('finance.tax.table.salesUser'),
                   dataIndex: 'owner_user_name',
+                  width: 140,
                   render: nullableText,
                 },
                 {

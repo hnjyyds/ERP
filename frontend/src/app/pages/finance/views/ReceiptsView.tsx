@@ -203,6 +203,7 @@ export function ReceiptsView({ model, shell }: Props) {
             </div>
 
             <Table<BankReceipt>
+              scroll={{ x: 1100 }}
               locale={{
                 emptyText: (
                   <ListEmptyState
@@ -229,8 +230,8 @@ export function ReceiptsView({ model, shell }: Props) {
                   ),
                 },
                 { title: t('finance.field.status'), dataIndex: 'status', render: receiptStatusTag },
-                { title: t('finance.receipt.table.nature'), dataIndex: 'receipt_type', render: receiptTypeLabel },
-                { title: t('finance.receipt.table.receivedAt'), dataIndex: 'received_at', render: formatDate },
+                { title: t('finance.receipt.table.nature'), dataIndex: 'receipt_type', width: 120, render: receiptTypeLabel },
+                { title: t('finance.receipt.table.receivedAt'), dataIndex: 'received_at', width: 120, render: formatDate },
                 { title: t('finance.receipt.field.payerName'), dataIndex: 'payer_name' },
                 { title: t('finance.receipt.table.customer'), dataIndex: 'customer_name', render: nullableText },
                 {

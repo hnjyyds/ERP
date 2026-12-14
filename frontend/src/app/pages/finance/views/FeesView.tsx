@@ -195,6 +195,7 @@ export function FeesView({ model, shell }: Props) {
               </form>
             </div>
             <Table<PartnerFeeInvoice>
+              scroll={{ x: 1000 }}
               locale={{
                 emptyText: (
                   <ListEmptyState
@@ -225,7 +226,7 @@ export function FeesView({ model, shell }: Props) {
                 { title: t('finance.field.status'), dataIndex: 'status', render: partnerFeeInvoiceStatusTag },
                 { title: t('finance.fee.table.partner'), dataIndex: 'partner_name' },
                 { title: t('finance.fee.table.shipment'), dataIndex: 'shipment_no', render: nullableText },
-                { title: t('finance.fee.field.feeType'), dataIndex: 'fee_type', render: feeTypeLabel },
+                { title: t('finance.fee.field.feeType'), dataIndex: 'fee_type', width: 120, render: feeTypeLabel },
                 {
                   title: t('finance.fee.field.invoiceAmount'),
                   dataIndex: 'total_amount',
@@ -825,6 +826,7 @@ export function FeesView({ model, shell }: Props) {
               </form>
             </div>
             <Table<FeePayableItem>
+              scroll={{ x: 1100 }}
               locale={{
                 emptyText: (
                   <ListEmptyState
@@ -850,7 +852,7 @@ export function FeesView({ model, shell }: Props) {
                 },
                 { title: t('finance.fee.table.partner'), dataIndex: 'partner_name' },
                 { title: t('finance.fee.table.shipment'), dataIndex: 'shipment_no', render: nullableText },
-                { title: t('finance.fee.field.feeType'), dataIndex: 'fee_type', render: feeTypeLabel },
+                { title: t('finance.fee.field.feeType'), dataIndex: 'fee_type', width: 120, render: feeTypeLabel },
                 {
                   title: t('finance.fee.field.invoiceAmount'),
                   dataIndex: 'total_amount',

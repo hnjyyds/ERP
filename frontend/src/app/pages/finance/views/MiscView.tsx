@@ -161,6 +161,7 @@ export function MiscView({ model, shell }: Props) {
               </form>
             </div>
             <Table<MiscFeeItem>
+              scroll={{ x: 720 }}
               locale={{
                 emptyText: (
                   <ListEmptyState
@@ -190,11 +191,13 @@ export function MiscView({ model, shell }: Props) {
                 {
                   title: t('finance.misc.table.category'),
                   dataIndex: 'category',
+                  width: 120,
                   render: miscFeeCategoryLabel,
                 },
                 {
                   title: t('finance.misc.table.defaultAllocation'),
                   dataIndex: 'default_allocation_method',
+                  width: 160,
                   render: miscFeeAllocationMethodLabel,
                 },
                 {
@@ -613,6 +616,7 @@ export function MiscView({ model, shell }: Props) {
               <span>{t('finance.misc.metric.allocationHint')}</span>
             </div>
             <Table<MiscFeeAllocation>
+              scroll={{ x: 1200 }}
               locale={{
                 emptyText: (
                   <ListEmptyState
@@ -639,6 +643,7 @@ export function MiscView({ model, shell }: Props) {
                 {
                   title: t('finance.misc.table.category'),
                   dataIndex: 'item_category',
+                  width: 120,
                   render: miscFeeCategoryLabel,
                 },
                 { title: t('finance.misc.table.shipment'), dataIndex: 'shipment_no' },

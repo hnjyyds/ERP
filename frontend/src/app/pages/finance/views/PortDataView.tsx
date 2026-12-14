@@ -102,6 +102,7 @@ export function PortDataView({ model, shell }: Props) {
             </form>
           </div>
           <Table<CustomsDeclarationRecord>
+            scroll={{ x: 1100 }}
             locale={{
               emptyText: (
                 <ListEmptyState
@@ -127,6 +128,7 @@ export function PortDataView({ model, shell }: Props) {
               {
                 title: t('finance.portData.table.tradeType'),
                 dataIndex: 'trade_type',
+                width: 120,
                 render: (value: string) =>
                   value === 'import'
                     ? t('finance.portData.tradeType.import')
@@ -181,6 +183,7 @@ export function PortDataView({ model, shell }: Props) {
             />
           </div>
           <Table<PortImportBatch>
+            scroll={{ x: 720 }}
             locale={{
               emptyText: (
                 <ListEmptyState
@@ -195,7 +198,7 @@ export function PortDataView({ model, shell }: Props) {
               { title: t('finance.portData.table.batchNo'), dataIndex: 'batch_no' },
               { title: t('finance.portData.table.source'), dataIndex: 'source' },
               { title: t('finance.portData.table.importedAt'), dataIndex: 'imported_at' },
-              { title: t('finance.portData.table.recordCount'), dataIndex: 'record_count' },
+              { title: t('finance.portData.table.recordCount'), dataIndex: 'record_count', width: 120 },
               {
                 title: t('finance.field.status'),
                 dataIndex: 'status',
