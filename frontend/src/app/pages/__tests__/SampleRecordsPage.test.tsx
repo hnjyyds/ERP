@@ -140,9 +140,11 @@ describe('SampleRecordsPage', () => {
         expect.objectContaining({ limit: 50, offset: 50 }),
       ),
     )
-    const metrics = screen.getAllByTestId('metric').map((element) => element.textContent ?? '')
-    expect(metrics.some((text) => text.endsWith(': 120'))).toBe(true)
-    expect(metrics.some((text) => text.endsWith(': 37'))).toBe(true)
+    await waitFor(() => {
+      const metrics = screen.getAllByTestId('metric').map((element) => element.textContent ?? '')
+      expect(metrics.some((text) => text.endsWith(': 120'))).toBe(true)
+      expect(metrics.some((text) => text.endsWith(': 37'))).toBe(true)
+    })
   })
 
   it('URL 筛选参数进入服务端请求', async () => {
