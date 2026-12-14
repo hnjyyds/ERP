@@ -1,0 +1,1274 @@
+{
+  "build": "index-Ch30npn5.js",
+  "results": [
+    {
+      "id": "Q1207-44-A03",
+      "view": [
+        1440,
+        900
+      ],
+      "ok": true,
+      "before": {
+        "totals": {
+          "采购合同": "1",
+          "待审批": "0",
+          "已审批": "1",
+          "合同金额": "RMB 250.00",
+          "全局待办提醒": "2"
+        },
+        "rows": [
+          "PC-HR36RU 已审批 手工采购 QA261112 测试供应商 演示 QC 专员 2026-11-12 RMB 250.00 查看详情"
+        ],
+        "empty": "",
+        "url": "/purchase/contracts"
+      },
+      "matched": {
+        "totals": {
+          "采购合同": "1",
+          "待审批": "0",
+          "已审批": "1",
+          "合同金额": "RMB 250.00",
+          "全局待办提醒": "2"
+        },
+        "rows": [
+          "PC-HR36RU 已审批 手工采购 QA261112 测试供应商 演示 QC 专员 2026-11-12 RMB 250.00 查看详情"
+        ],
+        "empty": "",
+        "url": "/purchase/contracts?q=PC-HR36RU"
+      },
+      "missing": {
+        "totals": {
+          "采购合同": "0",
+          "待审批": "0",
+          "已审批": "0",
+          "合同金额": "USD 0.00",
+          "全局待办提醒": "2"
+        },
+        "rows": [],
+        "empty": "没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选",
+        "url": "/purchase/contracts?q=UIQA-NO-MATCH-20261214-SCOPE"
+      },
+      "restored": {
+        "totals": {
+          "采购合同": "1",
+          "待审批": "0",
+          "已审批": "1",
+          "合同金额": "RMB 250.00",
+          "全局待办提醒": "2"
+        },
+        "rows": [
+          "PC-HR36RU 已审批 手工采购 QA261112 测试供应商 演示 QC 专员 2026-11-12 RMB 250.00 查看详情"
+        ],
+        "empty": "",
+        "url": "/purchase/contracts"
+      },
+      "matchingShot": "screenshots/Q1207-44-matching-1440.png",
+      "emptyShot": "screenshots/Q1207-44-empty-state-1440.png",
+      "shot": "screenshots/Q1207-44-empty-1440.png"
+    },
+    {
+      "id": "Q1207-45-B08-purchase-contracts",
+      "view": [
+        1440,
+        900
+      ],
+      "ok": true,
+      "detail": "PC-HR36RU",
+      "dates": [
+        {
+          "target": "xpath=(//section[contains(@class,\"react-workspace\")]//table[thead//th[normalize-space(.)=\"状态\"] and thead//th[normalize-space(.)=\"到期日\"]]//td[contains(concat(\" \", normalize-space(@class), \" \"), \" table-cell-date \") and normalize-space(.)=\"2026-11-12\"])[1]",
+          "text": "2026-11-12",
+          "box": [
+            864.58,
+            449.48,
+            1066.06,
+            493.48
+          ],
+          "textBounds": [
+            876.58,
+            462.01,
+            945.22,
+            480.01
+          ],
+          "bounds": [
+            283,
+            409.48,
+            1397,
+            538.48
+          ],
+          "lines": [
+            462
+          ],
+          "textVisible": true,
+          "scrollHosts": [],
+          "nowrap": "nowrap",
+          "rootWidth": 1440,
+          "shot": "screenshots/Q1207-45-purchase-contracts-date-1-1440.png"
+        },
+        {
+          "target": "xpath=(//section[contains(@class,\"react-workspace\")]//table[thead//th[normalize-space(.)=\"状态\"] and thead//th[normalize-space(.)=\"到期日\"]]//td[contains(concat(\" \", normalize-space(@class), \" \"), \" table-cell-date \") and normalize-space(.)=\"2026-11-19\"])[1]",
+          "text": "2026-11-19",
+          "box": [
+            864.58,
+            493.48,
+            1066.06,
+            537.48
+          ],
+          "textBounds": [
+            876.58,
+            506.01,
+            945.22,
+            524.01
+          ],
+          "bounds": [
+            283,
+            409.48,
+            1397,
+            538.48
+          ],
+          "lines": [
+            506
+          ],
+          "textVisible": true,
+          "scrollHosts": [],
+          "nowrap": "nowrap",
+          "rootWidth": 1440,
+          "shot": "screenshots/Q1207-45-purchase-contracts-date-2-1440.png"
+        }
+      ],
+      "end": {
+        "target": "xpath=(//section[contains(@class,\"react-workspace\")]//table[thead//th[normalize-space(.)=\"状态\"] and thead//th[normalize-space(.)=\"到期日\"]]/tbody/tr[td[contains(@class,\"table-cell-date\")]])[1]/td[last()]",
+        "text": "待处理",
+        "box": [
+          1258.26,
+          449.48,
+          1397,
+          493.48
+        ],
+        "textBounds": [
+          1270.26,
+          462.01,
+          1310.04,
+          480.01
+        ],
+        "bounds": [
+          283,
+          409.48,
+          1397,
+          538.48
+        ],
+        "lines": [
+          462
+        ],
+        "textVisible": true,
+        "scrollHosts": [],
+        "nowrap": "normal",
+        "rootWidth": 1440,
+        "shot": "screenshots/Q1207-45-purchase-contracts-last-column-1440.png"
+      }
+    },
+    {
+      "id": "Q1207-45-B08-sample-records",
+      "view": [
+        1440,
+        900
+      ],
+      "ok": true,
+      "detail": "SM-D45XDB",
+      "dates": [
+        {
+          "target": "xpath=(//section[contains(@class,\"react-workspace\")]//table[thead//th[normalize-space(.)=\"寄样单号\"] and thead//th[normalize-space(.)=\"日期\"]]//td[contains(concat(\" \", normalize-space(@class), \" \"), \" table-cell-date \") and normalize-space(.)=\"2026-11-12\"])[1]",
+          "text": "2026-11-12",
+          "box": [
+            551.27,
+            806.79,
+            663.27,
+            850.79
+          ],
+          "textBounds": [
+            559.27,
+            820.37,
+            628.87,
+            835.37
+          ],
+          "bounds": [
+            283,
+            765.79,
+            1397,
+            850.79
+          ],
+          "lines": [
+            820
+          ],
+          "textVisible": true,
+          "scrollHosts": [],
+          "nowrap": "nowrap",
+          "rootWidth": 1440,
+          "shot": "screenshots/Q1207-45-sample-records-date-1-1440.png"
+        }
+      ],
+      "end": {
+        "target": "xpath=(//section[contains(@class,\"react-workspace\")]//table[thead//th[normalize-space(.)=\"寄样单号\"] and thead//th[normalize-space(.)=\"日期\"]]/tbody/tr[td[contains(@class,\"table-cell-date\")]])[1]/td[last()]",
+        "text": "打样单 SR-W3C3DV 转样品登记",
+        "box": [
+          1037.09,
+          806.79,
+          1397,
+          850.79
+        ],
+        "textBounds": [
+          1045.09,
+          820.37,
+          1235.8,
+          835.37
+        ],
+        "bounds": [
+          283,
+          765.79,
+          1397,
+          850.79
+        ],
+        "lines": [
+          820
+        ],
+        "textVisible": true,
+        "scrollHosts": [],
+        "nowrap": "normal",
+        "rootWidth": 1440,
+        "shot": "screenshots/Q1207-45-sample-records-last-column-1440.png"
+      }
+    },
+    {
+      "id": "Q1207-45-B08-sample-deliveries",
+      "view": [
+        1440,
+        900
+      ],
+      "ok": true,
+      "detail": "SD-CXE849",
+      "dates": [
+        {
+          "target": "xpath=(//section[contains(@class,\"react-workspace\")]//table[thead//th[normalize-space(.)=\"快递\"] and thead//th[normalize-space(.)=\"日期\"]]//td[contains(concat(\" \", normalize-space(@class), \" \"), \" table-cell-date \") and normalize-space(.)=\"2026-11-12\"])[1]",
+          "text": "2026-11-12",
+          "box": [
+            678.7,
+            680.83,
+            790.7,
+            724.83
+          ],
+          "textBounds": [
+            686.7,
+            694.41,
+            756.3,
+            709.41
+          ],
+          "bounds": [
+            283,
+            639.83,
+            1397,
+            724.83
+          ],
+          "lines": [
+            694
+          ],
+          "textVisible": true,
+          "scrollHosts": [],
+          "nowrap": "nowrap",
+          "rootWidth": 1440,
+          "shot": "screenshots/Q1207-45-sample-deliveries-date-1-1440.png"
+        }
+      ],
+      "end": {
+        "target": "xpath=(//section[contains(@class,\"react-workspace\")]//table[thead//th[normalize-space(.)=\"快递\"] and thead//th[normalize-space(.)=\"日期\"]]/tbody/tr[td[contains(@class,\"table-cell-date\")]])[1]/td[last()]",
+        "text": "QA261112-MOCK / QA261112-NOT-SHIPPED",
+        "box": [
+          890.02,
+          680.83,
+          1397,
+          724.83
+        ],
+        "textBounds": [
+          898.02,
+          694.41,
+          1166.73,
+          709.41
+        ],
+        "bounds": [
+          283,
+          639.83,
+          1397,
+          724.83
+        ],
+        "lines": [
+          694
+        ],
+        "textVisible": true,
+        "scrollHosts": [],
+        "nowrap": "normal",
+        "rootWidth": 1440,
+        "shot": "screenshots/Q1207-45-sample-deliveries-last-column-1440.png"
+      }
+    },
+    {
+      "id": "Q1207-46-B06",
+      "view": [
+        1440,
+        900
+      ],
+      "ok": true,
+      "findings": [
+        {
+          "name": "qc · 品质部",
+          "selected": true,
+          "foreground": "rgb(95, 104, 117)",
+          "background": [
+            249,
+            245,
+            239
+          ],
+          "opacity": 1,
+          "ratio": 5.2,
+          "fontSize": "11.375px",
+          "weight": "640",
+          "state": {
+            "target": "xpath=//button[contains(@class,\"organization-user-row\")][.//small[normalize-space(.)=\"qc · 品质部\"]]//small",
+            "text": "qc · 品质部",
+            "box": [
+              330,
+              489.56,
+              756,
+              507.44
+            ],
+            "textBounds": [
+              330,
+              491.56,
+              388.8,
+              505.06
+            ],
+            "bounds": [
+              265,
+              448.29,
+              833,
+              900
+            ],
+            "lines": [
+              492
+            ],
+            "textVisible": true,
+            "scrollHosts": [],
+            "nowrap": "nowrap",
+            "rootWidth": 1440
+          },
+          "shot": "screenshots/Q1207-46-selected-1440.png"
+        },
+        {
+          "name": "warehouse · 仓储部",
+          "selected": false,
+          "foreground": "rgb(95, 104, 117)",
+          "background": [
+            251,
+            251,
+            249
+          ],
+          "opacity": 1,
+          "ratio": 5.43,
+          "fontSize": "11.375px",
+          "weight": "640",
+          "state": {
+            "target": "xpath=//button[contains(@class,\"organization-user-row\")][.//small[normalize-space(.)=\"warehouse · 仓储部\"]]//small",
+            "text": "warehouse · 仓储部",
+            "box": [
+              330,
+              556.25,
+              756,
+              574.12
+            ],
+            "textBounds": [
+              330,
+              558.25,
+              436.78,
+              571.75
+            ],
+            "bounds": [
+              265,
+              448.29,
+              833,
+              900
+            ],
+            "lines": [
+              558
+            ],
+            "textVisible": true,
+            "scrollHosts": [],
+            "nowrap": "nowrap",
+            "rootWidth": 1440
+          },
+          "shot": "screenshots/Q1207-46-unselected-1440.png"
+        }
+      ]
+    },
+    {
+      "id": "Q1207-44-A03",
+      "view": [
+        1280,
+        720
+      ],
+      "ok": true,
+      "before": {
+        "totals": {
+          "采购合同": "1",
+          "待审批": "0",
+          "已审批": "1",
+          "合同金额": "RMB 250.00",
+          "全局待办提醒": "2"
+        },
+        "rows": [
+          "PC-HR36RU 已审批 手工采购 QA261112 测试供应商 演示 QC 专员 2026-11-12 RMB 250.00 查看详情"
+        ],
+        "empty": "",
+        "url": "/purchase/contracts"
+      },
+      "matched": {
+        "totals": {
+          "采购合同": "1",
+          "待审批": "0",
+          "已审批": "1",
+          "合同金额": "RMB 250.00",
+          "全局待办提醒": "2"
+        },
+        "rows": [
+          "PC-HR36RU 已审批 手工采购 QA261112 测试供应商 演示 QC 专员 2026-11-12 RMB 250.00 查看详情"
+        ],
+        "empty": "",
+        "url": "/purchase/contracts?q=PC-HR36RU"
+      },
+      "missing": {
+        "totals": {
+          "采购合同": "0",
+          "待审批": "0",
+          "已审批": "0",
+          "合同金额": "USD 0.00",
+          "全局待办提醒": "2"
+        },
+        "rows": [],
+        "empty": "没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选",
+        "url": "/purchase/contracts?q=UIQA-NO-MATCH-20261214-SCOPE"
+      },
+      "restored": {
+        "totals": {
+          "采购合同": "1",
+          "待审批": "0",
+          "已审批": "1",
+          "合同金额": "RMB 250.00",
+          "全局待办提醒": "2"
+        },
+        "rows": [
+          "PC-HR36RU 已审批 手工采购 QA261112 测试供应商 演示 QC 专员 2026-11-12 RMB 250.00 查看详情"
+        ],
+        "empty": "",
+        "url": "/purchase/contracts"
+      },
+      "matchingShot": "screenshots/Q1207-44-matching-1280.png",
+      "emptyShot": "screenshots/Q1207-44-empty-state-1280.png",
+      "shot": "screenshots/Q1207-44-empty-1280.png"
+    },
+    {
+      "id": "Q1207-45-B08-purchase-contracts",
+      "view": [
+        1280,
+        720
+      ],
+      "ok": true,
+      "detail": "PC-HR36RU",
+      "dates": [
+        {
+          "target": "xpath=(//section[contains(@class,\"react-workspace\")]//table[thead//th[normalize-space(.)=\"状态\"] and thead//th[normalize-space(.)=\"到期日\"]]//td[contains(concat(\" \", normalize-space(@class), \" \"), \" table-cell-date \") and normalize-space(.)=\"2026-11-12\"])[1]",
+          "text": "2026-11-12",
+          "box": [
+            781.05,
+            337.93,
+            953.59,
+            381.93
+          ],
+          "textBounds": [
+            793.05,
+            350.45,
+            861.69,
+            368.45
+          ],
+          "bounds": [
+            283,
+            297.93,
+            1237,
+            426.93
+          ],
+          "lines": [
+            350
+          ],
+          "textVisible": true,
+          "scrollHosts": [],
+          "nowrap": "nowrap",
+          "rootWidth": 1280,
+          "shot": "screenshots/Q1207-45-purchase-contracts-date-1-1280.png"
+        },
+        {
+          "target": "xpath=(//section[contains(@class,\"react-workspace\")]//table[thead//th[normalize-space(.)=\"状态\"] and thead//th[normalize-space(.)=\"到期日\"]]//td[contains(concat(\" \", normalize-space(@class), \" \"), \" table-cell-date \") and normalize-space(.)=\"2026-11-19\"])[1]",
+          "text": "2026-11-19",
+          "box": [
+            781.05,
+            381.93,
+            953.59,
+            425.93
+          ],
+          "textBounds": [
+            793.05,
+            394.45,
+            861.69,
+            412.45
+          ],
+          "bounds": [
+            283,
+            297.93,
+            1237,
+            426.93
+          ],
+          "lines": [
+            394
+          ],
+          "textVisible": true,
+          "scrollHosts": [],
+          "nowrap": "nowrap",
+          "rootWidth": 1280,
+          "shot": "screenshots/Q1207-45-purchase-contracts-date-2-1280.png"
+        }
+      ],
+      "end": {
+        "target": "xpath=(//section[contains(@class,\"react-workspace\")]//table[thead//th[normalize-space(.)=\"状态\"] and thead//th[normalize-space(.)=\"到期日\"]]/tbody/tr[td[contains(@class,\"table-cell-date\")]])[1]/td[last()]",
+        "text": "待处理",
+        "box": [
+          1118.18,
+          337.93,
+          1237,
+          381.93
+        ],
+        "textBounds": [
+          1130.18,
+          350.45,
+          1169.96,
+          368.45
+        ],
+        "bounds": [
+          283,
+          297.93,
+          1237,
+          426.93
+        ],
+        "lines": [
+          350
+        ],
+        "textVisible": true,
+        "scrollHosts": [],
+        "nowrap": "normal",
+        "rootWidth": 1280,
+        "shot": "screenshots/Q1207-45-purchase-contracts-last-column-1280.png"
+      }
+    },
+    {
+      "id": "Q1207-45-B08-sample-records",
+      "view": [
+        1280,
+        720
+      ],
+      "ok": true,
+      "detail": "SM-D45XDB",
+      "dates": [
+        {
+          "target": "xpath=(//section[contains(@class,\"react-workspace\")]//table[thead//th[normalize-space(.)=\"寄样单号\"] and thead//th[normalize-space(.)=\"日期\"]]//td[contains(concat(\" \", normalize-space(@class), \" \"), \" table-cell-date \") and normalize-space(.)=\"2026-11-12\"])[1]",
+          "text": "2026-11-12",
+          "box": [
+            508.41,
+            626.79,
+            620.41,
+            670.79
+          ],
+          "textBounds": [
+            516.41,
+            640.37,
+            586.02,
+            655.37
+          ],
+          "bounds": [
+            283,
+            585.79,
+            1237,
+            670.79
+          ],
+          "lines": [
+            640
+          ],
+          "textVisible": true,
+          "scrollHosts": [],
+          "nowrap": "nowrap",
+          "rootWidth": 1280,
+          "shot": "screenshots/Q1207-45-sample-records-date-1-1280.png"
+        }
+      ],
+      "end": {
+        "target": "xpath=(//section[contains(@class,\"react-workspace\")]//table[thead//th[normalize-space(.)=\"寄样单号\"] and thead//th[normalize-space(.)=\"日期\"]]/tbody/tr[td[contains(@class,\"table-cell-date\")]])[1]/td[last()]",
+        "text": "打样单 SR-W3C3DV 转样品登记",
+        "box": [
+          934.55,
+          626.79,
+          1237,
+          670.79
+        ],
+        "textBounds": [
+          942.55,
+          640.37,
+          1133.27,
+          655.37
+        ],
+        "bounds": [
+          283,
+          585.79,
+          1237,
+          670.79
+        ],
+        "lines": [
+          640
+        ],
+        "textVisible": true,
+        "scrollHosts": [],
+        "nowrap": "normal",
+        "rootWidth": 1280,
+        "shot": "screenshots/Q1207-45-sample-records-last-column-1280.png"
+      }
+    },
+    {
+      "id": "Q1207-45-B08-sample-deliveries",
+      "view": [
+        1280,
+        720
+      ],
+      "ok": true,
+      "detail": "SD-CXE849",
+      "dates": [
+        {
+          "target": "xpath=(//section[contains(@class,\"react-workspace\")]//table[thead//th[normalize-space(.)=\"快递\"] and thead//th[normalize-space(.)=\"日期\"]]//td[contains(concat(\" \", normalize-space(@class), \" \"), \" table-cell-date \") and normalize-space(.)=\"2026-11-12\"])[1]",
+          "text": "2026-11-12",
+          "box": [
+            615.52,
+            501.13,
+            727.52,
+            545.13
+          ],
+          "textBounds": [
+            623.52,
+            514.7,
+            693.12,
+            529.7
+          ],
+          "bounds": [
+            283,
+            460.13,
+            1237,
+            545.13
+          ],
+          "lines": [
+            515
+          ],
+          "textVisible": true,
+          "scrollHosts": [],
+          "nowrap": "nowrap",
+          "rootWidth": 1280,
+          "shot": "screenshots/Q1207-45-sample-deliveries-date-1-1280.png"
+        }
+      ],
+      "end": {
+        "target": "xpath=(//section[contains(@class,\"react-workspace\")]//table[thead//th[normalize-space(.)=\"快递\"] and thead//th[normalize-space(.)=\"日期\"]]/tbody/tr[td[contains(@class,\"table-cell-date\")]])[1]/td[last()]",
+        "text": "QA261112-MOCK / QA261112-NOT-SHIPPED",
+        "box": [
+          810.98,
+          501.13,
+          1237,
+          545.13
+        ],
+        "textBounds": [
+          818.98,
+          514.7,
+          1087.68,
+          529.7
+        ],
+        "bounds": [
+          283,
+          460.13,
+          1237,
+          545.13
+        ],
+        "lines": [
+          515
+        ],
+        "textVisible": true,
+        "scrollHosts": [],
+        "nowrap": "normal",
+        "rootWidth": 1280,
+        "shot": "screenshots/Q1207-45-sample-deliveries-last-column-1280.png"
+      }
+    },
+    {
+      "id": "Q1207-46-B06",
+      "view": [
+        1280,
+        720
+      ],
+      "ok": true,
+      "findings": [
+        {
+          "name": "qc · 品质部",
+          "selected": true,
+          "foreground": "rgb(95, 104, 117)",
+          "background": [
+            249,
+            245,
+            239
+          ],
+          "opacity": 1,
+          "ratio": 5.2,
+          "fontSize": "11.375px",
+          "weight": "640",
+          "state": {
+            "target": "xpath=//button[contains(@class,\"organization-user-row\")][.//small[normalize-space(.)=\"qc · 品质部\"]]//small",
+            "text": "qc · 品质部",
+            "box": [
+              330,
+              489.56,
+              676,
+              507.44
+            ],
+            "textBounds": [
+              330,
+              491.56,
+              388.8,
+              505.06
+            ],
+            "bounds": [
+              265,
+              448.29,
+              753,
+              720
+            ],
+            "lines": [
+              492
+            ],
+            "textVisible": true,
+            "scrollHosts": [],
+            "nowrap": "nowrap",
+            "rootWidth": 1280
+          },
+          "shot": "screenshots/Q1207-46-selected-1280.png"
+        },
+        {
+          "name": "warehouse · 仓储部",
+          "selected": false,
+          "foreground": "rgb(95, 104, 117)",
+          "background": [
+            251,
+            251,
+            249
+          ],
+          "opacity": 1,
+          "ratio": 5.43,
+          "fontSize": "11.375px",
+          "weight": "640",
+          "state": {
+            "target": "xpath=//button[contains(@class,\"organization-user-row\")][.//small[normalize-space(.)=\"warehouse · 仓储部\"]]//small",
+            "text": "warehouse · 仓储部",
+            "box": [
+              330,
+              556.24,
+              676,
+              574.11
+            ],
+            "textBounds": [
+              330,
+              558.24,
+              436.78,
+              571.74
+            ],
+            "bounds": [
+              265,
+              448.29,
+              753,
+              720
+            ],
+            "lines": [
+              558
+            ],
+            "textVisible": true,
+            "scrollHosts": [],
+            "nowrap": "nowrap",
+            "rootWidth": 1280
+          },
+          "shot": "screenshots/Q1207-46-unselected-1280.png"
+        }
+      ]
+    },
+    {
+      "id": "Q1207-44-A03",
+      "view": [
+        390,
+        844
+      ],
+      "ok": true,
+      "before": {
+        "totals": {
+          "采购合同": "1",
+          "待审批": "0",
+          "已审批": "1",
+          "合同金额": "RMB 250.00",
+          "全局待办提醒": "2"
+        },
+        "rows": [
+          "PC-HR36RU 已审批 手工采购 QA261112 测试供应商 演示 QC 专员 2026-11-12 RMB 250.00 查看详情"
+        ],
+        "empty": "",
+        "url": "/purchase/contracts"
+      },
+      "matched": {
+        "totals": {
+          "采购合同": "1",
+          "待审批": "0",
+          "已审批": "1",
+          "合同金额": "RMB 250.00",
+          "全局待办提醒": "2"
+        },
+        "rows": [
+          "PC-HR36RU 已审批 手工采购 QA261112 测试供应商 演示 QC 专员 2026-11-12 RMB 250.00 查看详情"
+        ],
+        "empty": "",
+        "url": "/purchase/contracts?q=PC-HR36RU"
+      },
+      "missing": {
+        "totals": {
+          "采购合同": "0",
+          "待审批": "0",
+          "已审批": "0",
+          "合同金额": "USD 0.00",
+          "全局待办提醒": "2"
+        },
+        "rows": [],
+        "empty": "没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选",
+        "url": "/purchase/contracts?q=UIQA-NO-MATCH-20261214-SCOPE"
+      },
+      "restored": {
+        "totals": {
+          "采购合同": "1",
+          "待审批": "0",
+          "已审批": "1",
+          "合同金额": "RMB 250.00",
+          "全局待办提醒": "2"
+        },
+        "rows": [
+          "PC-HR36RU 已审批 手工采购 QA261112 测试供应商 演示 QC 专员 2026-11-12 RMB 250.00 查看详情"
+        ],
+        "empty": "",
+        "url": "/purchase/contracts"
+      },
+      "matchingShot": "screenshots/Q1207-44-matching-390.png",
+      "emptyShot": "screenshots/Q1207-44-empty-state-390.png",
+      "shot": "screenshots/Q1207-44-empty-390.png"
+    },
+    {
+      "id": "Q1207-45-B08-purchase-contracts",
+      "view": [
+        390,
+        844
+      ],
+      "ok": true,
+      "detail": "PC-HR36RU",
+      "dates": [
+        {
+          "target": "xpath=(//section[contains(@class,\"react-workspace\")]//table[thead//th[normalize-space(.)=\"状态\"] and thead//th[normalize-space(.)=\"到期日\"]]//td[contains(concat(\" \", normalize-space(@class), \" \"), \" table-cell-date \") and normalize-space(.)=\"2026-11-12\"])[1]",
+          "text": "2026-11-12",
+          "box": [
+            187.73,
+            399.86,
+            263.09,
+            444.45
+          ],
+          "textBounds": [
+            193.73,
+            413.76,
+            257.09,
+            430.26
+          ],
+          "bounds": [
+            33,
+            359.86,
+            357,
+            489.86
+          ],
+          "lines": [
+            414
+          ],
+          "textVisible": true,
+          "scrollHosts": [],
+          "nowrap": "nowrap",
+          "rootWidth": 390,
+          "shot": "screenshots/Q1207-45-purchase-contracts-date-1-390.png"
+        },
+        {
+          "target": "xpath=(//section[contains(@class,\"react-workspace\")]//table[thead//th[normalize-space(.)=\"状态\"] and thead//th[normalize-space(.)=\"到期日\"]]//td[contains(concat(\" \", normalize-space(@class), \" \"), \" table-cell-date \") and normalize-space(.)=\"2026-11-19\"])[1]",
+          "text": "2026-11-19",
+          "box": [
+            187.73,
+            444.45,
+            263.09,
+            489.05
+          ],
+          "textBounds": [
+            193.73,
+            458.35,
+            257.09,
+            474.85
+          ],
+          "bounds": [
+            33,
+            359.86,
+            357,
+            489.86
+          ],
+          "lines": [
+            458
+          ],
+          "textVisible": true,
+          "scrollHosts": [],
+          "nowrap": "nowrap",
+          "rootWidth": 390,
+          "shot": "screenshots/Q1207-45-purchase-contracts-date-2-390.png"
+        }
+      ],
+      "end": {
+        "target": "xpath=(//section[contains(@class,\"react-workspace\")]//table[thead//th[normalize-space(.)=\"状态\"] and thead//th[normalize-space(.)=\"到期日\"]]/tbody/tr[td[contains(@class,\"table-cell-date\")]])[1]/td[last()]",
+        "text": "待处理",
+        "box": [
+          320.39,
+          399.86,
+          357,
+          444.45
+        ],
+        "textBounds": [
+          326.39,
+          406.86,
+          350.9,
+          437.16
+        ],
+        "bounds": [
+          33,
+          359.86,
+          357,
+          489.86
+        ],
+        "lines": [
+          407,
+          421
+        ],
+        "textVisible": true,
+        "scrollHosts": [],
+        "nowrap": "normal",
+        "rootWidth": 390,
+        "shot": "screenshots/Q1207-45-purchase-contracts-last-column-390.png"
+      }
+    },
+    {
+      "id": "Q1207-45-B08-sample-records",
+      "view": [
+        390,
+        844
+      ],
+      "ok": true,
+      "detail": "SM-D45XDB",
+      "dates": [
+        {
+          "target": "xpath=(//section[contains(@class,\"react-workspace\")]//table[thead//th[normalize-space(.)=\"寄样单号\"] and thead//th[normalize-space(.)=\"日期\"]]//td[contains(concat(\" \", normalize-space(@class), \" \"), \" table-cell-date \") and normalize-space(.)=\"2026-11-12\"])[1]",
+          "text": "2026-11-12",
+          "box": [
+            178.01,
+            758.38,
+            290.01,
+            813.07
+          ],
+          "textBounds": [
+            186.01,
+            777.3,
+            255.61,
+            792.3
+          ],
+          "bounds": [
+            33,
+            702.68,
+            357,
+            812.68
+          ],
+          "lines": [
+            777
+          ],
+          "textVisible": true,
+          "scrollHosts": [
+            {
+              "className": "ant-table-content",
+              "bounds": [
+                33,
+                702.68,
+                357,
+                813.07
+              ],
+              "x": 0,
+              "maxX": 316
+            }
+          ],
+          "nowrap": "nowrap",
+          "rootWidth": 390,
+          "shot": "screenshots/Q1207-45-sample-records-date-1-390.png"
+        }
+      ],
+      "end": {
+        "target": "xpath=(//section[contains(@class,\"react-workspace\")]//table[thead//th[normalize-space(.)=\"寄样单号\"] and thead//th[normalize-space(.)=\"日期\"]]/tbody/tr[td[contains(@class,\"table-cell-date\")]])[1]/td[last()]",
+        "text": "打样单 SR-W3C3DV 转样品登记",
+        "box": [
+          171.51,
+          758.38,
+          357,
+          813.07
+        ],
+        "textBounds": [
+          179.51,
+          767.88,
+          343.7,
+          801.73
+        ],
+        "bounds": [
+          33,
+          702.68,
+          357,
+          812.68
+        ],
+        "lines": [
+          768,
+          787
+        ],
+        "textVisible": true,
+        "scrollHosts": [
+          {
+            "className": "ant-table-content",
+            "bounds": [
+              33,
+              702.68,
+              357,
+              813.07
+            ],
+            "x": 316,
+            "maxX": 316
+          }
+        ],
+        "nowrap": "normal",
+        "rootWidth": 390,
+        "shot": "screenshots/Q1207-45-sample-records-last-column-390.png"
+      }
+    },
+    {
+      "id": "Q1207-45-B08-sample-deliveries",
+      "view": [
+        390,
+        844
+      ],
+      "ok": true,
+      "detail": "SD-CXE849",
+      "dates": [
+        {
+          "target": "xpath=(//section[contains(@class,\"react-workspace\")]//table[thead//th[normalize-space(.)=\"快递\"] and thead//th[normalize-space(.)=\"日期\"]]//td[contains(concat(\" \", normalize-space(@class), \" \"), \" table-cell-date \") and normalize-space(.)=\"2026-11-12\"])[1]",
+          "text": "2026-11-12",
+          "box": [
+            220.3,
+            632.37,
+            332.3,
+            687.05
+          ],
+          "textBounds": [
+            228.3,
+            651.29,
+            297.9,
+            666.29
+          ],
+          "bounds": [
+            33,
+            591.37,
+            357,
+            687.37
+          ],
+          "lines": [
+            651
+          ],
+          "textVisible": true,
+          "scrollHosts": [
+            {
+              "className": "ant-table-content",
+              "bounds": [
+                33,
+                591.37,
+                357,
+                687.05
+              ],
+              "x": 0,
+              "maxX": 216
+            }
+          ],
+          "nowrap": "nowrap",
+          "rootWidth": 390,
+          "shot": "screenshots/Q1207-45-sample-deliveries-date-1-390.png"
+        }
+      ],
+      "end": {
+        "target": "xpath=(//section[contains(@class,\"react-workspace\")]//table[thead//th[normalize-space(.)=\"快递\"] and thead//th[normalize-space(.)=\"日期\"]]/tbody/tr[td[contains(@class,\"table-cell-date\")]])[1]/td[last()]",
+        "text": "QA261112-MOCK / QA261112-NOT-SHIPPED",
+        "box": [
+          188.04,
+          632.37,
+          384.5,
+          687.05
+        ],
+        "textBounds": [
+          196.04,
+          641.87,
+          348.89,
+          675.71
+        ],
+        "bounds": [
+          33,
+          591.37,
+          357,
+          687.37
+        ],
+        "lines": [
+          642,
+          661
+        ],
+        "textVisible": true,
+        "scrollHosts": [
+          {
+            "className": "ant-table-content",
+            "bounds": [
+              33,
+              591.37,
+              357,
+              687.05
+            ],
+            "x": 188.5,
+            "maxX": 216
+          }
+        ],
+        "nowrap": "normal",
+        "rootWidth": 390,
+        "shot": "screenshots/Q1207-45-sample-deliveries-last-column-390.png"
+      }
+    },
+    {
+      "id": "Q1207-46-B06",
+      "view": [
+        390,
+        844
+      ],
+      "ok": true,
+      "findings": [
+        {
+          "name": "qc · 品质部",
+          "selected": true,
+          "foreground": "rgb(95, 104, 117)",
+          "background": [
+            249,
+            245,
+            239
+          ],
+          "opacity": 1,
+          "ratio": 5.2,
+          "fontSize": "11.375px",
+          "weight": "640",
+          "state": {
+            "target": "xpath=//button[contains(@class,\"organization-user-row\")][.//small[normalize-space(.)=\"qc · 品质部\"]]//small",
+            "text": "qc · 品质部",
+            "box": [
+              80,
+              412.15,
+              298,
+              430.02
+            ],
+            "textBounds": [
+              80,
+              414.15,
+              138.8,
+              427.65
+            ],
+            "bounds": [
+              15,
+              370.88,
+              375,
+              844
+            ],
+            "lines": [
+              414
+            ],
+            "textVisible": true,
+            "scrollHosts": [],
+            "nowrap": "nowrap",
+            "rootWidth": 390
+          },
+          "shot": "screenshots/Q1207-46-selected-390.png"
+        },
+        {
+          "name": "warehouse · 仓储部",
+          "selected": false,
+          "foreground": "rgb(95, 104, 117)",
+          "background": [
+            251,
+            251,
+            249
+          ],
+          "opacity": 1,
+          "ratio": 5.43,
+          "fontSize": "11.375px",
+          "weight": "640",
+          "state": {
+            "target": "xpath=//button[contains(@class,\"organization-user-row\")][.//small[normalize-space(.)=\"warehouse · 仓储部\"]]//small",
+            "text": "warehouse · 仓储部",
+            "box": [
+              80,
+              478.83,
+              298,
+              496.71
+            ],
+            "textBounds": [
+              80,
+              480.83,
+              186.78,
+              494.33
+            ],
+            "bounds": [
+              15,
+              370.88,
+              375,
+              844
+            ],
+            "lines": [
+              481
+            ],
+            "textVisible": true,
+            "scrollHosts": [],
+            "nowrap": "nowrap",
+            "rootWidth": 390
+          },
+          "shot": "screenshots/Q1207-46-unselected-390.png"
+        }
+      ]
+    }
+  ]
+}

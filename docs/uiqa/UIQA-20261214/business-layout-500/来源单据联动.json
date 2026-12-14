@@ -1,0 +1,293 @@
+[
+  {
+    "route": "/warehouse/inbound-plans",
+    "build": "index-hyP83zPd.js",
+    "views": [
+      {
+        "view": [
+          1440,
+          900
+        ],
+        "expected": null,
+        "ref": "PC-HR36RU",
+        "before": {
+          "source": "PC-HR36RU / QA261112 测试供应商",
+          "date": "2026-11-12",
+          "dateEditable": true
+        },
+        "option": {
+          "i": 0,
+          "text": "PC-HR36RU / QA261112 测试供应商\n签订 2026-11-12 交货 2026-11-12",
+          "title": "PC-HR36RU / QA261112 测试供应商",
+          "disabled": false
+        },
+        "after": {
+          "source": "PC-HR36RU / QA261112 测试供应商",
+          "date": "2026-11-12",
+          "dateEditable": true
+        },
+        "shot": "screenshots/warehouse-inbound-plans-source-1440.png"
+      },
+      {
+        "view": [
+          1280,
+          720
+        ],
+        "expected": null,
+        "ref": "PC-HR36RU",
+        "before": {
+          "source": "PC-HR36RU / QA261112 测试供应商",
+          "date": "2026-11-12",
+          "dateEditable": true
+        },
+        "option": {
+          "i": 0,
+          "text": "PC-HR36RU / QA261112 测试供应商\n签订 2026-11-12 交货 2026-11-12",
+          "title": "PC-HR36RU / QA261112 测试供应商",
+          "disabled": false
+        },
+        "after": {
+          "source": "PC-HR36RU / QA261112 测试供应商",
+          "date": "2026-11-12",
+          "dateEditable": true
+        },
+        "shot": "screenshots/warehouse-inbound-plans-source-1280.png"
+      },
+      {
+        "view": [
+          390,
+          844
+        ],
+        "expected": null,
+        "ref": "PC-HR36RU",
+        "before": {
+          "source": "PC-HR36RU / QA261112 测试供应商",
+          "date": "2026-11-12",
+          "dateEditable": true
+        },
+        "option": {
+          "i": 0,
+          "text": "PC-HR36RU / QA261112 测试供应商\n签订 2026-11-12 交货 2026-11-12",
+          "title": "PC-HR36RU / QA261112 测试供应商",
+          "disabled": false
+        },
+        "after": {
+          "source": "PC-HR36RU / QA261112 测试供应商",
+          "date": "2026-11-12",
+          "dateEditable": true
+        },
+        "shot": "screenshots/warehouse-inbound-plans-source-390.png"
+      }
+    ]
+  },
+  {
+    "route": "/warehouse/outbound-plans",
+    "build": "index-hyP83zPd.js",
+    "views": [
+      {
+        "view": [
+          1440,
+          900
+        ],
+        "expected": "2026-11-25",
+        "ref": "SP-DAEPEG",
+        "before": {
+          "source": "SP-DAEPEG / QA261112 测试客户 / 2026-11-25",
+          "date": "2026-11-12",
+          "dateEditable": true
+        },
+        "option": {
+          "i": 1,
+          "text": "SP-DAEPEG / QA261112 测试客户 / 2026-11-25",
+          "title": "SP-DAEPEG / QA261112 测试客户 / 2026-11-25",
+          "disabled": false
+        },
+        "after": {
+          "source": "SP-DAEPEG / QA261112 测试客户 / 2026-11-25",
+          "date": "2026-11-12",
+          "dateEditable": true
+        },
+        "shot": "screenshots/warehouse-outbound-plans-source-1440.png"
+      },
+      {
+        "view": [
+          1280,
+          720
+        ],
+        "expected": "2026-11-25",
+        "ref": "SP-DAEPEG",
+        "before": {
+          "source": "SP-DAEPEG / QA261112 测试客户 / 2026-11-25",
+          "date": "2026-11-12",
+          "dateEditable": true
+        },
+        "option": {
+          "i": 1,
+          "text": "SP-DAEPEG / QA261112 测试客户 / 2026-11-25",
+          "title": "SP-DAEPEG / QA261112 测试客户 / 2026-11-25",
+          "disabled": false
+        },
+        "after": {
+          "source": "SP-DAEPEG / QA261112 测试客户 / 2026-11-25",
+          "date": "2026-11-12",
+          "dateEditable": true
+        },
+        "shot": "screenshots/warehouse-outbound-plans-source-1280.png"
+      },
+      {
+        "view": [
+          390,
+          844
+        ],
+        "expected": "2026-11-25",
+        "ref": "SP-DAEPEG",
+        "before": {
+          "source": "SP-DAEPEG / QA261112 测试客户 / 2026-11-25",
+          "date": "2026-11-12",
+          "dateEditable": true
+        },
+        "option": {
+          "i": 1,
+          "text": "SP-DAEPEG / QA261112 测试客户 / 2026-11-25",
+          "title": "SP-DAEPEG / QA261112 测试客户 / 2026-11-25",
+          "disabled": false
+        },
+        "after": {
+          "source": "SP-DAEPEG / QA261112 测试客户 / 2026-11-25",
+          "date": "2026-11-12",
+          "dateEditable": true
+        },
+        "shot": "screenshots/warehouse-outbound-plans-source-390.png"
+      }
+    ]
+  },
+  {
+    "route": "/warehouse/inbound-orders",
+    "build": "index-hyP83zPd.js",
+    "views": [
+      {
+        "view": [
+          1440,
+          900
+        ],
+        "expected": "2026-11-12",
+        "ref": "PC-HR36RU",
+        "before": {
+          "source": "PC-HR36RU",
+          "date": "2026-11-12",
+          "dateEditable": true
+        },
+        "error": "Error: 未找到已知的可选业务单据 PC-HR36RU"
+      },
+      {
+        "view": [
+          1280,
+          720
+        ],
+        "expected": "2026-11-12",
+        "ref": "PC-HR36RU",
+        "before": {
+          "source": "PC-HR36RU",
+          "date": "2026-11-12",
+          "dateEditable": true
+        },
+        "error": "Error: 未找到已知的可选业务单据 PC-HR36RU"
+      },
+      {
+        "view": [
+          390,
+          844
+        ],
+        "expected": "2026-11-12",
+        "ref": "PC-HR36RU",
+        "before": {
+          "source": "PC-HR36RU",
+          "date": "2026-11-12",
+          "dateEditable": true
+        },
+        "error": "Error: 未找到已知的可选业务单据 PC-HR36RU"
+      }
+    ]
+  },
+  {
+    "route": "/warehouse/outbound-orders",
+    "build": "index-hyP83zPd.js",
+    "views": [
+      {
+        "view": [
+          1440,
+          900
+        ],
+        "expected": "2026-11-12",
+        "ref": "OP-SP-DAEPEG",
+        "before": {
+          "source": "OP-SP-DAEPEG / SP-DAEPEG / 已关闭",
+          "date": "2026-11-12",
+          "dateEditable": true
+        },
+        "option": {
+          "i": 1,
+          "text": "OP-SP-DAEPEG / SP-DAEPEG / 已关闭",
+          "title": "OP-SP-DAEPEG / SP-DAEPEG / 已关闭",
+          "disabled": false
+        },
+        "after": {
+          "source": "OP-SP-DAEPEG / SP-DAEPEG / 已关闭",
+          "date": "2026-11-12",
+          "dateEditable": true
+        },
+        "shot": "screenshots/warehouse-outbound-orders-source-1440.png"
+      },
+      {
+        "view": [
+          1280,
+          720
+        ],
+        "expected": "2026-11-12",
+        "ref": "OP-SP-DAEPEG",
+        "before": {
+          "source": "OP-SP-DAEPEG / SP-DAEPEG / 已关闭",
+          "date": "2026-11-12",
+          "dateEditable": true
+        },
+        "option": {
+          "i": 1,
+          "text": "OP-SP-DAEPEG / SP-DAEPEG / 已关闭",
+          "title": "OP-SP-DAEPEG / SP-DAEPEG / 已关闭",
+          "disabled": false
+        },
+        "after": {
+          "source": "OP-SP-DAEPEG / SP-DAEPEG / 已关闭",
+          "date": "2026-11-12",
+          "dateEditable": true
+        },
+        "shot": "screenshots/warehouse-outbound-orders-source-1280.png"
+      },
+      {
+        "view": [
+          390,
+          844
+        ],
+        "expected": "2026-11-12",
+        "ref": "OP-SP-DAEPEG",
+        "before": {
+          "source": "OP-SP-DAEPEG / SP-DAEPEG / 已关闭",
+          "date": "2026-11-12",
+          "dateEditable": true
+        },
+        "option": {
+          "i": 1,
+          "text": "OP-SP-DAEPEG / SP-DAEPEG / 已关闭",
+          "title": "OP-SP-DAEPEG / SP-DAEPEG / 已关闭",
+          "disabled": false
+        },
+        "after": {
+          "source": "OP-SP-DAEPEG / SP-DAEPEG / 已关闭",
+          "date": "2026-11-12",
+          "dateEditable": true
+        },
+        "shot": "screenshots/warehouse-outbound-orders-source-390.png"
+      }
+    ]
+  }
+]

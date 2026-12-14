@@ -1,0 +1,2218 @@
+[
+  {
+    "route": "/warehouse/inbound-plans",
+    "build": "index-hyP83zPd.js",
+    "views": [
+      {
+        "view": [
+          1440,
+          900
+        ],
+        "start": {
+          "view": [
+            1440,
+            900
+          ],
+          "title": "入库计划生成和排库位",
+          "warehouse": {
+            "input": "inbound-warehouse-id",
+            "value": "按仓库名称选择",
+            "disabled": false,
+            "placeholder": "",
+            "source": "select"
+          },
+          "location": {
+            "input": "inbound-location-id",
+            "value": "按库位名称选择",
+            "disabled": true,
+            "placeholder": "",
+            "source": "select"
+          }
+        },
+        "warehouse": {
+          "option": {
+            "i": 0,
+            "name": "QA261112 测试仓库",
+            "text": "QA261112 测试仓库",
+            "disabled": false
+          },
+          "opts": [
+            {
+              "i": 0,
+              "name": "QA261112 测试仓库",
+              "text": "QA261112 测试仓库",
+              "disabled": false
+            }
+          ]
+        },
+        "warehouseState": {
+          "view": [
+            1440,
+            900
+          ],
+          "title": "入库计划生成和排库位",
+          "warehouse": {
+            "input": "inbound-warehouse-id",
+            "value": "QA261112 测试仓库",
+            "disabled": false,
+            "placeholder": "",
+            "source": "select"
+          },
+          "location": {
+            "input": "inbound-location-id",
+            "value": "按库位名称选择",
+            "disabled": false,
+            "placeholder": "",
+            "source": "select"
+          }
+        },
+        "location": {
+          "option": {
+            "i": 0,
+            "name": "QA261112-A01",
+            "text": "QA261112-A01\nQA261112 测试仓库",
+            "disabled": false
+          },
+          "opts": [
+            {
+              "i": 0,
+              "name": "QA261112-A01",
+              "text": "QA261112-A01\nQA261112 测试仓库",
+              "disabled": false
+            }
+          ]
+        },
+        "selected": {
+          "view": [
+            1440,
+            900
+          ],
+          "title": "入库计划生成和排库位",
+          "warehouse": {
+            "input": "inbound-warehouse-id",
+            "value": "QA261112 测试仓库",
+            "disabled": false,
+            "placeholder": "",
+            "source": "select"
+          },
+          "location": {
+            "input": "inbound-location-id",
+            "value": "QA261112-A01",
+            "disabled": false,
+            "placeholder": "",
+            "source": "select"
+          }
+        },
+        "selectedShot": "screenshots/warehouse-inbound-plans-link-1440-selected.png",
+        "switched": {
+          "option": null,
+          "opts": [
+            {
+              "i": 0,
+              "name": "QA261112 测试仓库",
+              "text": "QA261112 测试仓库",
+              "disabled": false
+            }
+          ]
+        },
+        "didClear": true,
+        "clearState": {
+          "view": [
+            1440,
+            900
+          ],
+          "title": "入库计划生成和排库位",
+          "warehouse": {
+            "input": "inbound-warehouse-id",
+            "value": "按仓库名称选择",
+            "disabled": false,
+            "placeholder": "",
+            "source": "select"
+          },
+          "location": {
+            "input": "inbound-location-id",
+            "value": "按库位名称选择",
+            "disabled": true,
+            "placeholder": "",
+            "source": "select"
+          }
+        },
+        "clearShot": "screenshots/warehouse-inbound-plans-link-1440-clear.png"
+      },
+      {
+        "view": [
+          1280,
+          720
+        ],
+        "start": {
+          "view": [
+            1280,
+            720
+          ],
+          "title": "入库计划生成和排库位",
+          "warehouse": {
+            "input": "inbound-warehouse-id",
+            "value": "按仓库名称选择",
+            "disabled": false,
+            "placeholder": "",
+            "source": "select"
+          },
+          "location": {
+            "input": "inbound-location-id",
+            "value": "按库位名称选择",
+            "disabled": true,
+            "placeholder": "",
+            "source": "select"
+          }
+        },
+        "warehouse": {
+          "option": {
+            "i": 0,
+            "name": "QA261112 测试仓库",
+            "text": "QA261112 测试仓库",
+            "disabled": false
+          },
+          "opts": [
+            {
+              "i": 0,
+              "name": "QA261112 测试仓库",
+              "text": "QA261112 测试仓库",
+              "disabled": false
+            }
+          ]
+        },
+        "warehouseState": {
+          "view": [
+            1280,
+            720
+          ],
+          "title": "入库计划生成和排库位",
+          "warehouse": {
+            "input": "inbound-warehouse-id",
+            "value": "QA261112 测试仓库",
+            "disabled": false,
+            "placeholder": "",
+            "source": "select"
+          },
+          "location": {
+            "input": "inbound-location-id",
+            "value": "按库位名称选择",
+            "disabled": false,
+            "placeholder": "",
+            "source": "select"
+          }
+        },
+        "location": {
+          "option": {
+            "i": 0,
+            "name": "QA261112-A01",
+            "text": "QA261112-A01\nQA261112 测试仓库",
+            "disabled": false
+          },
+          "opts": [
+            {
+              "i": 0,
+              "name": "QA261112-A01",
+              "text": "QA261112-A01\nQA261112 测试仓库",
+              "disabled": false
+            }
+          ]
+        },
+        "selected": {
+          "view": [
+            1280,
+            720
+          ],
+          "title": "入库计划生成和排库位",
+          "warehouse": {
+            "input": "inbound-warehouse-id",
+            "value": "QA261112 测试仓库",
+            "disabled": false,
+            "placeholder": "",
+            "source": "select"
+          },
+          "location": {
+            "input": "inbound-location-id",
+            "value": "QA261112-A01",
+            "disabled": false,
+            "placeholder": "",
+            "source": "select"
+          }
+        },
+        "selectedShot": "screenshots/warehouse-inbound-plans-link-1280-selected.png",
+        "switched": {
+          "option": null,
+          "opts": [
+            {
+              "i": 0,
+              "name": "QA261112 测试仓库",
+              "text": "QA261112 测试仓库",
+              "disabled": false
+            }
+          ]
+        },
+        "didClear": true,
+        "clearState": {
+          "view": [
+            1280,
+            720
+          ],
+          "title": "入库计划生成和排库位",
+          "warehouse": {
+            "input": "inbound-warehouse-id",
+            "value": "按仓库名称选择",
+            "disabled": false,
+            "placeholder": "",
+            "source": "select"
+          },
+          "location": {
+            "input": "inbound-location-id",
+            "value": "按库位名称选择",
+            "disabled": true,
+            "placeholder": "",
+            "source": "select"
+          }
+        },
+        "clearShot": "screenshots/warehouse-inbound-plans-link-1280-clear.png"
+      },
+      {
+        "view": [
+          390,
+          844
+        ],
+        "start": {
+          "view": [
+            390,
+            844
+          ],
+          "title": "入库计划生成和排库位",
+          "warehouse": {
+            "input": "inbound-warehouse-id",
+            "value": "按仓库名称选择",
+            "disabled": false,
+            "placeholder": "",
+            "source": "select"
+          },
+          "location": {
+            "input": "inbound-location-id",
+            "value": "按库位名称选择",
+            "disabled": true,
+            "placeholder": "",
+            "source": "select"
+          }
+        },
+        "warehouse": {
+          "option": {
+            "i": 0,
+            "name": "QA261112 测试仓库",
+            "text": "QA261112 测试仓库",
+            "disabled": false
+          },
+          "opts": [
+            {
+              "i": 0,
+              "name": "QA261112 测试仓库",
+              "text": "QA261112 测试仓库",
+              "disabled": false
+            }
+          ]
+        },
+        "warehouseState": {
+          "view": [
+            390,
+            844
+          ],
+          "title": "入库计划生成和排库位",
+          "warehouse": {
+            "input": "inbound-warehouse-id",
+            "value": "QA261112 测试仓库",
+            "disabled": false,
+            "placeholder": "",
+            "source": "select"
+          },
+          "location": {
+            "input": "inbound-location-id",
+            "value": "按库位名称选择",
+            "disabled": false,
+            "placeholder": "",
+            "source": "select"
+          }
+        },
+        "location": {
+          "option": {
+            "i": 0,
+            "name": "QA261112-A01",
+            "text": "QA261112-A01\nQA261112 测试仓库",
+            "disabled": false
+          },
+          "opts": [
+            {
+              "i": 0,
+              "name": "QA261112-A01",
+              "text": "QA261112-A01\nQA261112 测试仓库",
+              "disabled": false
+            }
+          ]
+        },
+        "selected": {
+          "view": [
+            390,
+            844
+          ],
+          "title": "入库计划生成和排库位",
+          "warehouse": {
+            "input": "inbound-warehouse-id",
+            "value": "QA261112 测试仓库",
+            "disabled": false,
+            "placeholder": "",
+            "source": "select"
+          },
+          "location": {
+            "input": "inbound-location-id",
+            "value": "QA261112-A01",
+            "disabled": false,
+            "placeholder": "",
+            "source": "select"
+          }
+        },
+        "selectedShot": "screenshots/warehouse-inbound-plans-link-390-selected.png",
+        "switched": {
+          "option": null,
+          "opts": [
+            {
+              "i": 0,
+              "name": "QA261112 测试仓库",
+              "text": "QA261112 测试仓库",
+              "disabled": false
+            }
+          ]
+        },
+        "didClear": true,
+        "clearState": {
+          "view": [
+            390,
+            844
+          ],
+          "title": "入库计划生成和排库位",
+          "warehouse": {
+            "input": "inbound-warehouse-id",
+            "value": "按仓库名称选择",
+            "disabled": false,
+            "placeholder": "",
+            "source": "select"
+          },
+          "location": {
+            "input": "inbound-location-id",
+            "value": "按库位名称选择",
+            "disabled": true,
+            "placeholder": "",
+            "source": "select"
+          }
+        },
+        "clearShot": "screenshots/warehouse-inbound-plans-link-390-clear.png"
+      }
+    ],
+    "errors": []
+  },
+  {
+    "route": "/warehouse/outbound-plans",
+    "build": "index-hyP83zPd.js",
+    "views": [
+      {
+        "view": [
+          1440,
+          900
+        ],
+        "start": {
+          "view": [
+            1440,
+            900
+          ],
+          "title": "出库计划生成和排库位",
+          "warehouse": {
+            "input": "outbound-warehouse-id",
+            "value": "按仓库名称选择",
+            "disabled": false,
+            "placeholder": "",
+            "source": "select"
+          },
+          "location": {
+            "input": "outbound-location-id",
+            "value": "按库位名称选择",
+            "disabled": true,
+            "placeholder": "",
+            "source": "select"
+          }
+        },
+        "warehouse": {
+          "option": {
+            "i": 0,
+            "name": "QA261112 测试仓库",
+            "text": "QA261112 测试仓库",
+            "disabled": false
+          },
+          "opts": [
+            {
+              "i": 0,
+              "name": "QA261112 测试仓库",
+              "text": "QA261112 测试仓库",
+              "disabled": false
+            }
+          ]
+        },
+        "warehouseState": {
+          "view": [
+            1440,
+            900
+          ],
+          "title": "出库计划生成和排库位",
+          "warehouse": {
+            "input": "outbound-warehouse-id",
+            "value": "QA261112 测试仓库",
+            "disabled": false,
+            "placeholder": "",
+            "source": "select"
+          },
+          "location": {
+            "input": "outbound-location-id",
+            "value": "按库位名称选择",
+            "disabled": false,
+            "placeholder": "",
+            "source": "select"
+          }
+        },
+        "location": {
+          "option": {
+            "i": 0,
+            "name": "QA261112-A01",
+            "text": "QA261112-A01\nQA261112 测试仓库",
+            "disabled": false
+          },
+          "opts": [
+            {
+              "i": 0,
+              "name": "QA261112-A01",
+              "text": "QA261112-A01\nQA261112 测试仓库",
+              "disabled": false
+            }
+          ]
+        },
+        "selected": {
+          "view": [
+            1440,
+            900
+          ],
+          "title": "出库计划生成和排库位",
+          "warehouse": {
+            "input": "outbound-warehouse-id",
+            "value": "QA261112 测试仓库",
+            "disabled": false,
+            "placeholder": "",
+            "source": "select"
+          },
+          "location": {
+            "input": "outbound-location-id",
+            "value": "QA261112-A01",
+            "disabled": false,
+            "placeholder": "",
+            "source": "select"
+          }
+        },
+        "selectedShot": "screenshots/warehouse-outbound-plans-link-1440-selected.png",
+        "switched": {
+          "option": null,
+          "opts": [
+            {
+              "i": 0,
+              "name": "QA261112 测试仓库",
+              "text": "QA261112 测试仓库",
+              "disabled": false
+            }
+          ]
+        },
+        "didClear": true,
+        "clearState": {
+          "view": [
+            1440,
+            900
+          ],
+          "title": "出库计划生成和排库位",
+          "warehouse": {
+            "input": "outbound-warehouse-id",
+            "value": "按仓库名称选择",
+            "disabled": false,
+            "placeholder": "",
+            "source": "select"
+          },
+          "location": {
+            "input": "outbound-location-id",
+            "value": "按库位名称选择",
+            "disabled": true,
+            "placeholder": "",
+            "source": "select"
+          }
+        },
+        "clearShot": "screenshots/warehouse-outbound-plans-link-1440-clear.png"
+      },
+      {
+        "view": [
+          1280,
+          720
+        ],
+        "start": {
+          "view": [
+            1280,
+            720
+          ],
+          "title": "出库计划生成和排库位",
+          "warehouse": {
+            "input": "outbound-warehouse-id",
+            "value": "按仓库名称选择",
+            "disabled": false,
+            "placeholder": "",
+            "source": "select"
+          },
+          "location": {
+            "input": "outbound-location-id",
+            "value": "按库位名称选择",
+            "disabled": true,
+            "placeholder": "",
+            "source": "select"
+          }
+        },
+        "warehouse": {
+          "option": {
+            "i": 0,
+            "name": "QA261112 测试仓库",
+            "text": "QA261112 测试仓库",
+            "disabled": false
+          },
+          "opts": [
+            {
+              "i": 0,
+              "name": "QA261112 测试仓库",
+              "text": "QA261112 测试仓库",
+              "disabled": false
+            }
+          ]
+        },
+        "warehouseState": {
+          "view": [
+            1280,
+            720
+          ],
+          "title": "出库计划生成和排库位",
+          "warehouse": {
+            "input": "outbound-warehouse-id",
+            "value": "QA261112 测试仓库",
+            "disabled": false,
+            "placeholder": "",
+            "source": "select"
+          },
+          "location": {
+            "input": "outbound-location-id",
+            "value": "按库位名称选择",
+            "disabled": false,
+            "placeholder": "",
+            "source": "select"
+          }
+        },
+        "location": {
+          "option": {
+            "i": 0,
+            "name": "QA261112-A01",
+            "text": "QA261112-A01\nQA261112 测试仓库",
+            "disabled": false
+          },
+          "opts": [
+            {
+              "i": 0,
+              "name": "QA261112-A01",
+              "text": "QA261112-A01\nQA261112 测试仓库",
+              "disabled": false
+            }
+          ]
+        },
+        "selected": {
+          "view": [
+            1280,
+            720
+          ],
+          "title": "出库计划生成和排库位",
+          "warehouse": {
+            "input": "outbound-warehouse-id",
+            "value": "QA261112 测试仓库",
+            "disabled": false,
+            "placeholder": "",
+            "source": "select"
+          },
+          "location": {
+            "input": "outbound-location-id",
+            "value": "QA261112-A01",
+            "disabled": false,
+            "placeholder": "",
+            "source": "select"
+          }
+        },
+        "selectedShot": "screenshots/warehouse-outbound-plans-link-1280-selected.png",
+        "switched": {
+          "option": null,
+          "opts": [
+            {
+              "i": 0,
+              "name": "QA261112 测试仓库",
+              "text": "QA261112 测试仓库",
+              "disabled": false
+            }
+          ]
+        },
+        "didClear": true,
+        "clearState": {
+          "view": [
+            1280,
+            720
+          ],
+          "title": "出库计划生成和排库位",
+          "warehouse": {
+            "input": "outbound-warehouse-id",
+            "value": "按仓库名称选择",
+            "disabled": false,
+            "placeholder": "",
+            "source": "select"
+          },
+          "location": {
+            "input": "outbound-location-id",
+            "value": "按库位名称选择",
+            "disabled": true,
+            "placeholder": "",
+            "source": "select"
+          }
+        },
+        "clearShot": "screenshots/warehouse-outbound-plans-link-1280-clear.png"
+      },
+      {
+        "view": [
+          390,
+          844
+        ],
+        "start": {
+          "view": [
+            390,
+            844
+          ],
+          "title": "出库计划生成和排库位",
+          "warehouse": {
+            "input": "outbound-warehouse-id",
+            "value": "按仓库名称选择",
+            "disabled": false,
+            "placeholder": "",
+            "source": "select"
+          },
+          "location": {
+            "input": "outbound-location-id",
+            "value": "按库位名称选择",
+            "disabled": true,
+            "placeholder": "",
+            "source": "select"
+          }
+        },
+        "warehouse": {
+          "option": {
+            "i": 0,
+            "name": "QA261112 测试仓库",
+            "text": "QA261112 测试仓库",
+            "disabled": false
+          },
+          "opts": [
+            {
+              "i": 0,
+              "name": "QA261112 测试仓库",
+              "text": "QA261112 测试仓库",
+              "disabled": false
+            }
+          ]
+        },
+        "warehouseState": {
+          "view": [
+            390,
+            844
+          ],
+          "title": "出库计划生成和排库位",
+          "warehouse": {
+            "input": "outbound-warehouse-id",
+            "value": "QA261112 测试仓库",
+            "disabled": false,
+            "placeholder": "",
+            "source": "select"
+          },
+          "location": {
+            "input": "outbound-location-id",
+            "value": "按库位名称选择",
+            "disabled": false,
+            "placeholder": "",
+            "source": "select"
+          }
+        },
+        "location": {
+          "option": {
+            "i": 0,
+            "name": "QA261112-A01",
+            "text": "QA261112-A01\nQA261112 测试仓库",
+            "disabled": false
+          },
+          "opts": [
+            {
+              "i": 0,
+              "name": "QA261112-A01",
+              "text": "QA261112-A01\nQA261112 测试仓库",
+              "disabled": false
+            }
+          ]
+        },
+        "selected": {
+          "view": [
+            390,
+            844
+          ],
+          "title": "出库计划生成和排库位",
+          "warehouse": {
+            "input": "outbound-warehouse-id",
+            "value": "QA261112 测试仓库",
+            "disabled": false,
+            "placeholder": "",
+            "source": "select"
+          },
+          "location": {
+            "input": "outbound-location-id",
+            "value": "QA261112-A01",
+            "disabled": false,
+            "placeholder": "",
+            "source": "select"
+          }
+        },
+        "selectedShot": "screenshots/warehouse-outbound-plans-link-390-selected.png",
+        "switched": {
+          "option": null,
+          "opts": [
+            {
+              "i": 0,
+              "name": "QA261112 测试仓库",
+              "text": "QA261112 测试仓库",
+              "disabled": false
+            }
+          ]
+        },
+        "didClear": true,
+        "clearState": {
+          "view": [
+            390,
+            844
+          ],
+          "title": "出库计划生成和排库位",
+          "warehouse": {
+            "input": "outbound-warehouse-id",
+            "value": "按仓库名称选择",
+            "disabled": false,
+            "placeholder": "",
+            "source": "select"
+          },
+          "location": {
+            "input": "outbound-location-id",
+            "value": "按库位名称选择",
+            "disabled": true,
+            "placeholder": "",
+            "source": "select"
+          }
+        },
+        "clearShot": "screenshots/warehouse-outbound-plans-link-390-clear.png"
+      }
+    ],
+    "errors": []
+  },
+  {
+    "route": "/warehouse/inbound-orders",
+    "build": "index-hyP83zPd.js",
+    "views": [
+      {
+        "view": [
+          1440,
+          900
+        ],
+        "start": {
+          "view": [
+            1440,
+            900
+          ],
+          "title": "入库单生成和审批",
+          "warehouse": {
+            "input": "inbound-order-warehouse-name",
+            "value": "QA261112 测试仓库",
+            "disabled": false,
+            "placeholder": "",
+            "source": "select"
+          },
+          "location": {
+            "input": "inbound-order-location-name",
+            "value": "QA261112-A01",
+            "disabled": false,
+            "placeholder": "填写实际库位名称，例如 A-01",
+            "source": "input"
+          }
+        },
+        "warehouse": {
+          "option": {
+            "i": 0,
+            "name": "QA261112 测试仓库",
+            "text": "QA261112 测试仓库",
+            "disabled": false
+          },
+          "opts": [
+            {
+              "i": 0,
+              "name": "QA261112 测试仓库",
+              "text": "QA261112 测试仓库",
+              "disabled": false
+            }
+          ]
+        },
+        "warehouseState": {
+          "view": [
+            1440,
+            900
+          ],
+          "title": "入库单生成和审批",
+          "warehouse": {
+            "input": "inbound-order-warehouse-name",
+            "value": "QA261112 测试仓库",
+            "disabled": false,
+            "placeholder": "",
+            "source": "select"
+          },
+          "location": {
+            "input": "inbound-order-location-name",
+            "value": "QA261112-A01",
+            "disabled": false,
+            "placeholder": "填写实际库位名称，例如 A-01",
+            "source": "input"
+          }
+        },
+        "location": {
+          "draft": "UIQA 未提交库位草稿"
+        },
+        "selected": {
+          "view": [
+            1440,
+            900
+          ],
+          "title": "入库单生成和审批",
+          "warehouse": {
+            "input": "inbound-order-warehouse-name",
+            "value": "QA261112 测试仓库",
+            "disabled": false,
+            "placeholder": "",
+            "source": "select"
+          },
+          "location": {
+            "input": "inbound-order-location-name",
+            "value": "UIQA 未提交库位草稿",
+            "disabled": false,
+            "placeholder": "填写实际库位名称，例如 A-01",
+            "source": "input"
+          }
+        },
+        "selectedShot": "screenshots/warehouse-inbound-orders-link-1440-selected.png",
+        "switched": {
+          "option": {
+            "i": 1,
+            "name": "工厂",
+            "text": "工厂",
+            "disabled": false
+          },
+          "opts": [
+            {
+              "i": 0,
+              "name": "QA261112 测试仓库",
+              "text": "QA261112 测试仓库",
+              "disabled": false
+            },
+            {
+              "i": 1,
+              "name": "工厂",
+              "text": "工厂",
+              "disabled": false
+            }
+          ]
+        },
+        "switchState": {
+          "view": [
+            1440,
+            900
+          ],
+          "title": "入库单生成和审批",
+          "warehouse": {
+            "input": "inbound-order-warehouse-name",
+            "value": "工厂",
+            "disabled": false,
+            "placeholder": "",
+            "source": "select"
+          },
+          "location": {
+            "input": "inbound-order-location-name",
+            "value": "",
+            "disabled": false,
+            "placeholder": "填写实际库位名称，例如 A-01",
+            "source": "input"
+          }
+        },
+        "switchShot": "screenshots/warehouse-inbound-orders-link-1440-switch.png",
+        "didClear": true,
+        "clearState": {
+          "view": [
+            1440,
+            900
+          ],
+          "title": "入库单生成和审批",
+          "warehouse": {
+            "input": "inbound-order-warehouse-name",
+            "value": "输入关键词搜索",
+            "disabled": false,
+            "placeholder": "",
+            "source": "select"
+          },
+          "location": {
+            "input": "inbound-order-location-name",
+            "value": "",
+            "disabled": false,
+            "placeholder": "填写实际库位名称，例如 A-01",
+            "source": "input"
+          }
+        },
+        "clearShot": "screenshots/warehouse-inbound-orders-link-1440-clear.png"
+      },
+      {
+        "view": [
+          1280,
+          720
+        ],
+        "start": {
+          "view": [
+            1280,
+            720
+          ],
+          "title": "入库单生成和审批",
+          "warehouse": {
+            "input": "inbound-order-warehouse-name",
+            "value": "QA261112 测试仓库",
+            "disabled": false,
+            "placeholder": "",
+            "source": "select"
+          },
+          "location": {
+            "input": "inbound-order-location-name",
+            "value": "QA261112-A01",
+            "disabled": false,
+            "placeholder": "填写实际库位名称，例如 A-01",
+            "source": "input"
+          }
+        },
+        "warehouse": {
+          "option": {
+            "i": 0,
+            "name": "QA261112 测试仓库",
+            "text": "QA261112 测试仓库",
+            "disabled": false
+          },
+          "opts": [
+            {
+              "i": 0,
+              "name": "QA261112 测试仓库",
+              "text": "QA261112 测试仓库",
+              "disabled": false
+            }
+          ]
+        },
+        "warehouseState": {
+          "view": [
+            1280,
+            720
+          ],
+          "title": "入库单生成和审批",
+          "warehouse": {
+            "input": "inbound-order-warehouse-name",
+            "value": "QA261112 测试仓库",
+            "disabled": false,
+            "placeholder": "",
+            "source": "select"
+          },
+          "location": {
+            "input": "inbound-order-location-name",
+            "value": "QA261112-A01",
+            "disabled": false,
+            "placeholder": "填写实际库位名称，例如 A-01",
+            "source": "input"
+          }
+        },
+        "location": {
+          "draft": "UIQA 未提交库位草稿"
+        },
+        "selected": {
+          "view": [
+            1280,
+            720
+          ],
+          "title": "入库单生成和审批",
+          "warehouse": {
+            "input": "inbound-order-warehouse-name",
+            "value": "QA261112 测试仓库",
+            "disabled": false,
+            "placeholder": "",
+            "source": "select"
+          },
+          "location": {
+            "input": "inbound-order-location-name",
+            "value": "UIQA 未提交库位草稿",
+            "disabled": false,
+            "placeholder": "填写实际库位名称，例如 A-01",
+            "source": "input"
+          }
+        },
+        "selectedShot": "screenshots/warehouse-inbound-orders-link-1280-selected.png",
+        "switched": {
+          "option": {
+            "i": 1,
+            "name": "工厂",
+            "text": "工厂",
+            "disabled": false
+          },
+          "opts": [
+            {
+              "i": 0,
+              "name": "QA261112 测试仓库",
+              "text": "QA261112 测试仓库",
+              "disabled": false
+            },
+            {
+              "i": 1,
+              "name": "工厂",
+              "text": "工厂",
+              "disabled": false
+            }
+          ]
+        },
+        "switchState": {
+          "view": [
+            1280,
+            720
+          ],
+          "title": "入库单生成和审批",
+          "warehouse": {
+            "input": "inbound-order-warehouse-name",
+            "value": "工厂",
+            "disabled": false,
+            "placeholder": "",
+            "source": "select"
+          },
+          "location": {
+            "input": "inbound-order-location-name",
+            "value": "",
+            "disabled": false,
+            "placeholder": "填写实际库位名称，例如 A-01",
+            "source": "input"
+          }
+        },
+        "switchShot": "screenshots/warehouse-inbound-orders-link-1280-switch.png",
+        "didClear": true,
+        "clearState": {
+          "view": [
+            1280,
+            720
+          ],
+          "title": "入库单生成和审批",
+          "warehouse": {
+            "input": "inbound-order-warehouse-name",
+            "value": "输入关键词搜索",
+            "disabled": false,
+            "placeholder": "",
+            "source": "select"
+          },
+          "location": {
+            "input": "inbound-order-location-name",
+            "value": "",
+            "disabled": false,
+            "placeholder": "填写实际库位名称，例如 A-01",
+            "source": "input"
+          }
+        },
+        "clearShot": "screenshots/warehouse-inbound-orders-link-1280-clear.png"
+      },
+      {
+        "view": [
+          390,
+          844
+        ],
+        "start": {
+          "view": [
+            390,
+            844
+          ],
+          "title": "入库单生成和审批",
+          "warehouse": {
+            "input": "inbound-order-warehouse-name",
+            "value": "QA261112 测试仓库",
+            "disabled": false,
+            "placeholder": "",
+            "source": "select"
+          },
+          "location": {
+            "input": "inbound-order-location-name",
+            "value": "QA261112-A01",
+            "disabled": false,
+            "placeholder": "填写实际库位名称，例如 A-01",
+            "source": "input"
+          }
+        },
+        "warehouse": {
+          "option": {
+            "i": 0,
+            "name": "QA261112 测试仓库",
+            "text": "QA261112 测试仓库",
+            "disabled": false
+          },
+          "opts": [
+            {
+              "i": 0,
+              "name": "QA261112 测试仓库",
+              "text": "QA261112 测试仓库",
+              "disabled": false
+            }
+          ]
+        },
+        "warehouseState": {
+          "view": [
+            390,
+            844
+          ],
+          "title": "入库单生成和审批",
+          "warehouse": {
+            "input": "inbound-order-warehouse-name",
+            "value": "QA261112 测试仓库",
+            "disabled": false,
+            "placeholder": "",
+            "source": "select"
+          },
+          "location": {
+            "input": "inbound-order-location-name",
+            "value": "QA261112-A01",
+            "disabled": false,
+            "placeholder": "填写实际库位名称，例如 A-01",
+            "source": "input"
+          }
+        },
+        "location": {
+          "draft": "UIQA 未提交库位草稿"
+        },
+        "selected": {
+          "view": [
+            390,
+            844
+          ],
+          "title": "入库单生成和审批",
+          "warehouse": {
+            "input": "inbound-order-warehouse-name",
+            "value": "QA261112 测试仓库",
+            "disabled": false,
+            "placeholder": "",
+            "source": "select"
+          },
+          "location": {
+            "input": "inbound-order-location-name",
+            "value": "UIQA 未提交库位草稿",
+            "disabled": false,
+            "placeholder": "填写实际库位名称，例如 A-01",
+            "source": "input"
+          }
+        },
+        "selectedShot": "screenshots/warehouse-inbound-orders-link-390-selected.png",
+        "switched": {
+          "option": {
+            "i": 1,
+            "name": "工厂",
+            "text": "工厂",
+            "disabled": false
+          },
+          "opts": [
+            {
+              "i": 0,
+              "name": "QA261112 测试仓库",
+              "text": "QA261112 测试仓库",
+              "disabled": false
+            },
+            {
+              "i": 1,
+              "name": "工厂",
+              "text": "工厂",
+              "disabled": false
+            }
+          ]
+        },
+        "switchState": {
+          "view": [
+            390,
+            844
+          ],
+          "title": "入库单生成和审批",
+          "warehouse": {
+            "input": "inbound-order-warehouse-name",
+            "value": "工厂",
+            "disabled": false,
+            "placeholder": "",
+            "source": "select"
+          },
+          "location": {
+            "input": "inbound-order-location-name",
+            "value": "",
+            "disabled": false,
+            "placeholder": "填写实际库位名称，例如 A-01",
+            "source": "input"
+          }
+        },
+        "switchShot": "screenshots/warehouse-inbound-orders-link-390-switch.png",
+        "didClear": true,
+        "clearState": {
+          "view": [
+            390,
+            844
+          ],
+          "title": "入库单生成和审批",
+          "warehouse": {
+            "input": "inbound-order-warehouse-name",
+            "value": "输入关键词搜索",
+            "disabled": false,
+            "placeholder": "",
+            "source": "select"
+          },
+          "location": {
+            "input": "inbound-order-location-name",
+            "value": "",
+            "disabled": false,
+            "placeholder": "填写实际库位名称，例如 A-01",
+            "source": "input"
+          }
+        },
+        "clearShot": "screenshots/warehouse-inbound-orders-link-390-clear.png"
+      }
+    ],
+    "errors": []
+  },
+  {
+    "route": "/warehouse/outbound-orders",
+    "build": "index-hyP83zPd.js",
+    "views": [
+      {
+        "view": [
+          1440,
+          900
+        ],
+        "start": {
+          "view": [
+            1440,
+            900
+          ],
+          "title": "出库单生成和审批",
+          "warehouse": {
+            "input": "outbound-order-warehouse-id",
+            "value": "QA261112 测试仓库",
+            "disabled": false,
+            "placeholder": "",
+            "source": "select"
+          },
+          "location": {
+            "input": "outbound-order-location-id",
+            "value": "QA261112-A01",
+            "disabled": false,
+            "placeholder": "",
+            "source": "select"
+          }
+        },
+        "warehouse": {
+          "option": {
+            "i": 0,
+            "name": "QA261112 测试仓库",
+            "text": "QA261112 测试仓库",
+            "disabled": false
+          },
+          "opts": [
+            {
+              "i": 0,
+              "name": "QA261112 测试仓库",
+              "text": "QA261112 测试仓库",
+              "disabled": false
+            }
+          ]
+        },
+        "warehouseState": {
+          "view": [
+            1440,
+            900
+          ],
+          "title": "出库单生成和审批",
+          "warehouse": {
+            "input": "outbound-order-warehouse-id",
+            "value": "QA261112 测试仓库",
+            "disabled": false,
+            "placeholder": "",
+            "source": "select"
+          },
+          "location": {
+            "input": "outbound-order-location-id",
+            "value": "QA261112-A01",
+            "disabled": false,
+            "placeholder": "",
+            "source": "select"
+          }
+        },
+        "location": {
+          "option": {
+            "i": 0,
+            "name": "QA261112-A01",
+            "text": "QA261112-A01\nQA261112 测试仓库",
+            "disabled": false
+          },
+          "opts": [
+            {
+              "i": 0,
+              "name": "QA261112-A01",
+              "text": "QA261112-A01\nQA261112 测试仓库",
+              "disabled": false
+            }
+          ]
+        },
+        "selected": {
+          "view": [
+            1440,
+            900
+          ],
+          "title": "出库单生成和审批",
+          "warehouse": {
+            "input": "outbound-order-warehouse-id",
+            "value": "QA261112 测试仓库",
+            "disabled": false,
+            "placeholder": "",
+            "source": "select"
+          },
+          "location": {
+            "input": "outbound-order-location-id",
+            "value": "QA261112-A01",
+            "disabled": false,
+            "placeholder": "",
+            "source": "select"
+          }
+        },
+        "selectedShot": "screenshots/warehouse-outbound-orders-link-1440-selected.png",
+        "switched": {
+          "option": null,
+          "opts": [
+            {
+              "i": 0,
+              "name": "QA261112 测试仓库",
+              "text": "QA261112 测试仓库",
+              "disabled": false
+            }
+          ]
+        },
+        "didClear": true,
+        "clearState": {
+          "view": [
+            1440,
+            900
+          ],
+          "title": "出库单生成和审批",
+          "warehouse": {
+            "input": "outbound-order-warehouse-id",
+            "value": "输入关键词搜索",
+            "disabled": false,
+            "placeholder": "",
+            "source": "select"
+          },
+          "location": {
+            "input": "outbound-order-location-id",
+            "value": "输入关键词搜索",
+            "disabled": true,
+            "placeholder": "",
+            "source": "select"
+          }
+        },
+        "clearShot": "screenshots/warehouse-outbound-orders-link-1440-clear.png"
+      },
+      {
+        "view": [
+          1280,
+          720
+        ],
+        "start": {
+          "view": [
+            1280,
+            720
+          ],
+          "title": "出库单生成和审批",
+          "warehouse": {
+            "input": "outbound-order-warehouse-id",
+            "value": "QA261112 测试仓库",
+            "disabled": false,
+            "placeholder": "",
+            "source": "select"
+          },
+          "location": {
+            "input": "outbound-order-location-id",
+            "value": "QA261112-A01",
+            "disabled": false,
+            "placeholder": "",
+            "source": "select"
+          }
+        },
+        "warehouse": {
+          "option": {
+            "i": 0,
+            "name": "QA261112 测试仓库",
+            "text": "QA261112 测试仓库",
+            "disabled": false
+          },
+          "opts": [
+            {
+              "i": 0,
+              "name": "QA261112 测试仓库",
+              "text": "QA261112 测试仓库",
+              "disabled": false
+            }
+          ]
+        },
+        "warehouseState": {
+          "view": [
+            1280,
+            720
+          ],
+          "title": "出库单生成和审批",
+          "warehouse": {
+            "input": "outbound-order-warehouse-id",
+            "value": "QA261112 测试仓库",
+            "disabled": false,
+            "placeholder": "",
+            "source": "select"
+          },
+          "location": {
+            "input": "outbound-order-location-id",
+            "value": "QA261112-A01",
+            "disabled": false,
+            "placeholder": "",
+            "source": "select"
+          }
+        },
+        "location": {
+          "option": {
+            "i": 0,
+            "name": "QA261112-A01",
+            "text": "QA261112-A01\nQA261112 测试仓库",
+            "disabled": false
+          },
+          "opts": [
+            {
+              "i": 0,
+              "name": "QA261112-A01",
+              "text": "QA261112-A01\nQA261112 测试仓库",
+              "disabled": false
+            }
+          ]
+        },
+        "selected": {
+          "view": [
+            1280,
+            720
+          ],
+          "title": "出库单生成和审批",
+          "warehouse": {
+            "input": "outbound-order-warehouse-id",
+            "value": "QA261112 测试仓库",
+            "disabled": false,
+            "placeholder": "",
+            "source": "select"
+          },
+          "location": {
+            "input": "outbound-order-location-id",
+            "value": "QA261112-A01",
+            "disabled": false,
+            "placeholder": "",
+            "source": "select"
+          }
+        },
+        "selectedShot": "screenshots/warehouse-outbound-orders-link-1280-selected.png",
+        "switched": {
+          "option": null,
+          "opts": [
+            {
+              "i": 0,
+              "name": "QA261112 测试仓库",
+              "text": "QA261112 测试仓库",
+              "disabled": false
+            }
+          ]
+        },
+        "didClear": true,
+        "clearState": {
+          "view": [
+            1280,
+            720
+          ],
+          "title": "出库单生成和审批",
+          "warehouse": {
+            "input": "outbound-order-warehouse-id",
+            "value": "输入关键词搜索",
+            "disabled": false,
+            "placeholder": "",
+            "source": "select"
+          },
+          "location": {
+            "input": "outbound-order-location-id",
+            "value": "输入关键词搜索",
+            "disabled": true,
+            "placeholder": "",
+            "source": "select"
+          }
+        },
+        "clearShot": "screenshots/warehouse-outbound-orders-link-1280-clear.png"
+      },
+      {
+        "view": [
+          390,
+          844
+        ],
+        "start": {
+          "view": [
+            390,
+            844
+          ],
+          "title": "出库单生成和审批",
+          "warehouse": {
+            "input": "outbound-order-warehouse-id",
+            "value": "QA261112 测试仓库",
+            "disabled": false,
+            "placeholder": "",
+            "source": "select"
+          },
+          "location": {
+            "input": "outbound-order-location-id",
+            "value": "QA261112-A01",
+            "disabled": false,
+            "placeholder": "",
+            "source": "select"
+          }
+        },
+        "warehouse": {
+          "option": {
+            "i": 0,
+            "name": "QA261112 测试仓库",
+            "text": "QA261112 测试仓库",
+            "disabled": false
+          },
+          "opts": [
+            {
+              "i": 0,
+              "name": "QA261112 测试仓库",
+              "text": "QA261112 测试仓库",
+              "disabled": false
+            }
+          ]
+        },
+        "warehouseState": {
+          "view": [
+            390,
+            844
+          ],
+          "title": "出库单生成和审批",
+          "warehouse": {
+            "input": "outbound-order-warehouse-id",
+            "value": "QA261112 测试仓库",
+            "disabled": false,
+            "placeholder": "",
+            "source": "select"
+          },
+          "location": {
+            "input": "outbound-order-location-id",
+            "value": "QA261112-A01",
+            "disabled": false,
+            "placeholder": "",
+            "source": "select"
+          }
+        },
+        "location": {
+          "option": {
+            "i": 0,
+            "name": "QA261112-A01",
+            "text": "QA261112-A01\nQA261112 测试仓库",
+            "disabled": false
+          },
+          "opts": [
+            {
+              "i": 0,
+              "name": "QA261112-A01",
+              "text": "QA261112-A01\nQA261112 测试仓库",
+              "disabled": false
+            }
+          ]
+        },
+        "selected": {
+          "view": [
+            390,
+            844
+          ],
+          "title": "出库单生成和审批",
+          "warehouse": {
+            "input": "outbound-order-warehouse-id",
+            "value": "QA261112 测试仓库",
+            "disabled": false,
+            "placeholder": "",
+            "source": "select"
+          },
+          "location": {
+            "input": "outbound-order-location-id",
+            "value": "QA261112-A01",
+            "disabled": false,
+            "placeholder": "",
+            "source": "select"
+          }
+        },
+        "selectedShot": "screenshots/warehouse-outbound-orders-link-390-selected.png",
+        "switched": {
+          "option": null,
+          "opts": [
+            {
+              "i": 0,
+              "name": "QA261112 测试仓库",
+              "text": "QA261112 测试仓库",
+              "disabled": false
+            }
+          ]
+        },
+        "didClear": true,
+        "clearState": {
+          "view": [
+            390,
+            844
+          ],
+          "title": "出库单生成和审批",
+          "warehouse": {
+            "input": "outbound-order-warehouse-id",
+            "value": "输入关键词搜索",
+            "disabled": false,
+            "placeholder": "",
+            "source": "select"
+          },
+          "location": {
+            "input": "outbound-order-location-id",
+            "value": "输入关键词搜索",
+            "disabled": true,
+            "placeholder": "",
+            "source": "select"
+          }
+        },
+        "clearShot": "screenshots/warehouse-outbound-orders-link-390-clear.png"
+      }
+    ],
+    "errors": []
+  },
+  {
+    "route": "/warehouse/stocktakes",
+    "build": "index-hyP83zPd.js",
+    "views": [
+      {
+        "view": [
+          1440,
+          900
+        ],
+        "start": {
+          "view": [
+            1440,
+            900
+          ],
+          "title": "新建盘点单",
+          "warehouse": {
+            "input": "_r_8k_",
+            "value": "输入关键词搜索",
+            "disabled": false,
+            "placeholder": "",
+            "source": "select"
+          },
+          "location": {
+            "input": "_r_8m_",
+            "value": "输入关键词搜索",
+            "disabled": true,
+            "placeholder": "",
+            "source": "select"
+          }
+        },
+        "warehouse": {
+          "option": {
+            "i": 0,
+            "name": "QA261112 测试仓库",
+            "text": "QA261112 测试仓库",
+            "disabled": false
+          },
+          "opts": [
+            {
+              "i": 0,
+              "name": "QA261112 测试仓库",
+              "text": "QA261112 测试仓库",
+              "disabled": false
+            }
+          ]
+        },
+        "warehouseState": {
+          "view": [
+            1440,
+            900
+          ],
+          "title": "新建盘点单",
+          "warehouse": {
+            "input": "_r_8k_",
+            "value": "QA261112 测试仓库",
+            "disabled": false,
+            "placeholder": "",
+            "source": "select"
+          },
+          "location": {
+            "input": "_r_8m_",
+            "value": "输入关键词搜索",
+            "disabled": false,
+            "placeholder": "",
+            "source": "select"
+          }
+        },
+        "location": {
+          "option": {
+            "i": 0,
+            "name": "QA261112-A01",
+            "text": "QA261112-A01\nQA261112 测试仓库",
+            "disabled": false
+          },
+          "opts": [
+            {
+              "i": 0,
+              "name": "QA261112-A01",
+              "text": "QA261112-A01\nQA261112 测试仓库",
+              "disabled": false
+            }
+          ]
+        },
+        "selected": {
+          "view": [
+            1440,
+            900
+          ],
+          "title": "新建盘点单",
+          "warehouse": {
+            "input": "_r_8k_",
+            "value": "QA261112 测试仓库",
+            "disabled": false,
+            "placeholder": "",
+            "source": "select"
+          },
+          "location": {
+            "input": "_r_8m_",
+            "value": "QA261112-A01",
+            "disabled": false,
+            "placeholder": "",
+            "source": "select"
+          }
+        },
+        "selectedShot": "screenshots/warehouse-stocktakes-link-1440-selected.png",
+        "switched": {
+          "option": {
+            "i": 0,
+            "name": "工厂",
+            "text": "工厂",
+            "disabled": false
+          },
+          "opts": [
+            {
+              "i": 0,
+              "name": "工厂",
+              "text": "工厂",
+              "disabled": false
+            }
+          ]
+        },
+        "switchState": {
+          "view": [
+            1440,
+            900
+          ],
+          "title": "新建盘点单",
+          "warehouse": {
+            "input": "_r_8k_",
+            "value": "工厂",
+            "disabled": false,
+            "placeholder": "",
+            "source": "select"
+          },
+          "location": {
+            "input": "_r_8m_",
+            "value": "输入关键词搜索",
+            "disabled": false,
+            "placeholder": "",
+            "source": "select"
+          }
+        },
+        "switchShot": "screenshots/warehouse-stocktakes-link-1440-switch.png",
+        "didClear": true,
+        "clearState": {
+          "view": [
+            1440,
+            900
+          ],
+          "title": "新建盘点单",
+          "warehouse": {
+            "input": "_r_8k_",
+            "value": "输入关键词搜索",
+            "disabled": false,
+            "placeholder": "",
+            "source": "select"
+          },
+          "location": {
+            "input": "_r_8m_",
+            "value": "输入关键词搜索",
+            "disabled": true,
+            "placeholder": "",
+            "source": "select"
+          }
+        },
+        "clearShot": "screenshots/warehouse-stocktakes-link-1440-clear.png"
+      },
+      {
+        "view": [
+          1280,
+          720
+        ],
+        "start": {
+          "view": [
+            1280,
+            720
+          ],
+          "title": "新建盘点单",
+          "warehouse": {
+            "input": "_r_8k_",
+            "value": "输入关键词搜索",
+            "disabled": false,
+            "placeholder": "",
+            "source": "select"
+          },
+          "location": {
+            "input": "_r_8m_",
+            "value": "输入关键词搜索",
+            "disabled": true,
+            "placeholder": "",
+            "source": "select"
+          }
+        },
+        "warehouse": {
+          "option": {
+            "i": 0,
+            "name": "QA261112 测试仓库",
+            "text": "QA261112 测试仓库",
+            "disabled": false
+          },
+          "opts": [
+            {
+              "i": 0,
+              "name": "QA261112 测试仓库",
+              "text": "QA261112 测试仓库",
+              "disabled": false
+            }
+          ]
+        },
+        "warehouseState": {
+          "view": [
+            1280,
+            720
+          ],
+          "title": "新建盘点单",
+          "warehouse": {
+            "input": "_r_8k_",
+            "value": "QA261112 测试仓库",
+            "disabled": false,
+            "placeholder": "",
+            "source": "select"
+          },
+          "location": {
+            "input": "_r_8m_",
+            "value": "输入关键词搜索",
+            "disabled": false,
+            "placeholder": "",
+            "source": "select"
+          }
+        },
+        "location": {
+          "option": {
+            "i": 0,
+            "name": "QA261112-A01",
+            "text": "QA261112-A01\nQA261112 测试仓库",
+            "disabled": false
+          },
+          "opts": [
+            {
+              "i": 0,
+              "name": "QA261112-A01",
+              "text": "QA261112-A01\nQA261112 测试仓库",
+              "disabled": false
+            }
+          ]
+        },
+        "selected": {
+          "view": [
+            1280,
+            720
+          ],
+          "title": "新建盘点单",
+          "warehouse": {
+            "input": "_r_8k_",
+            "value": "QA261112 测试仓库",
+            "disabled": false,
+            "placeholder": "",
+            "source": "select"
+          },
+          "location": {
+            "input": "_r_8m_",
+            "value": "QA261112-A01",
+            "disabled": false,
+            "placeholder": "",
+            "source": "select"
+          }
+        },
+        "selectedShot": "screenshots/warehouse-stocktakes-link-1280-selected.png",
+        "switched": {
+          "option": {
+            "i": 0,
+            "name": "工厂",
+            "text": "工厂",
+            "disabled": false
+          },
+          "opts": [
+            {
+              "i": 0,
+              "name": "工厂",
+              "text": "工厂",
+              "disabled": false
+            }
+          ]
+        },
+        "switchState": {
+          "view": [
+            1280,
+            720
+          ],
+          "title": "新建盘点单",
+          "warehouse": {
+            "input": "_r_8k_",
+            "value": "工厂",
+            "disabled": false,
+            "placeholder": "",
+            "source": "select"
+          },
+          "location": {
+            "input": "_r_8m_",
+            "value": "输入关键词搜索",
+            "disabled": false,
+            "placeholder": "",
+            "source": "select"
+          }
+        },
+        "switchShot": "screenshots/warehouse-stocktakes-link-1280-switch.png",
+        "didClear": true,
+        "clearState": {
+          "view": [
+            1280,
+            720
+          ],
+          "title": "新建盘点单",
+          "warehouse": {
+            "input": "_r_8k_",
+            "value": "输入关键词搜索",
+            "disabled": false,
+            "placeholder": "",
+            "source": "select"
+          },
+          "location": {
+            "input": "_r_8m_",
+            "value": "输入关键词搜索",
+            "disabled": true,
+            "placeholder": "",
+            "source": "select"
+          }
+        },
+        "clearShot": "screenshots/warehouse-stocktakes-link-1280-clear.png"
+      },
+      {
+        "view": [
+          390,
+          844
+        ],
+        "start": {
+          "view": [
+            390,
+            844
+          ],
+          "title": "新建盘点单",
+          "warehouse": {
+            "input": "_r_8k_",
+            "value": "输入关键词搜索",
+            "disabled": false,
+            "placeholder": "",
+            "source": "select"
+          },
+          "location": {
+            "input": "_r_8m_",
+            "value": "输入关键词搜索",
+            "disabled": true,
+            "placeholder": "",
+            "source": "select"
+          }
+        },
+        "warehouse": {
+          "option": {
+            "i": 0,
+            "name": "QA261112 测试仓库",
+            "text": "QA261112 测试仓库",
+            "disabled": false
+          },
+          "opts": [
+            {
+              "i": 0,
+              "name": "QA261112 测试仓库",
+              "text": "QA261112 测试仓库",
+              "disabled": false
+            }
+          ]
+        },
+        "warehouseState": {
+          "view": [
+            390,
+            844
+          ],
+          "title": "新建盘点单",
+          "warehouse": {
+            "input": "_r_8k_",
+            "value": "QA261112 测试仓库",
+            "disabled": false,
+            "placeholder": "",
+            "source": "select"
+          },
+          "location": {
+            "input": "_r_8m_",
+            "value": "输入关键词搜索",
+            "disabled": false,
+            "placeholder": "",
+            "source": "select"
+          }
+        },
+        "location": {
+          "option": {
+            "i": 0,
+            "name": "QA261112-A01",
+            "text": "QA261112-A01\nQA261112 测试仓库",
+            "disabled": false
+          },
+          "opts": [
+            {
+              "i": 0,
+              "name": "QA261112-A01",
+              "text": "QA261112-A01\nQA261112 测试仓库",
+              "disabled": false
+            }
+          ]
+        },
+        "selected": {
+          "view": [
+            390,
+            844
+          ],
+          "title": "新建盘点单",
+          "warehouse": {
+            "input": "_r_8k_",
+            "value": "QA261112 测试仓库",
+            "disabled": false,
+            "placeholder": "",
+            "source": "select"
+          },
+          "location": {
+            "input": "_r_8m_",
+            "value": "QA261112-A01",
+            "disabled": false,
+            "placeholder": "",
+            "source": "select"
+          }
+        },
+        "selectedShot": "screenshots/warehouse-stocktakes-link-390-selected.png",
+        "switched": {
+          "option": {
+            "i": 0,
+            "name": "工厂",
+            "text": "工厂",
+            "disabled": false
+          },
+          "opts": [
+            {
+              "i": 0,
+              "name": "工厂",
+              "text": "工厂",
+              "disabled": false
+            }
+          ]
+        },
+        "switchState": {
+          "view": [
+            390,
+            844
+          ],
+          "title": "新建盘点单",
+          "warehouse": {
+            "input": "_r_8k_",
+            "value": "工厂",
+            "disabled": false,
+            "placeholder": "",
+            "source": "select"
+          },
+          "location": {
+            "input": "_r_8m_",
+            "value": "输入关键词搜索",
+            "disabled": false,
+            "placeholder": "",
+            "source": "select"
+          }
+        },
+        "switchShot": "screenshots/warehouse-stocktakes-link-390-switch.png",
+        "didClear": true,
+        "clearState": {
+          "view": [
+            390,
+            844
+          ],
+          "title": "新建盘点单",
+          "warehouse": {
+            "input": "_r_8k_",
+            "value": "输入关键词搜索",
+            "disabled": false,
+            "placeholder": "",
+            "source": "select"
+          },
+          "location": {
+            "input": "_r_8m_",
+            "value": "输入关键词搜索",
+            "disabled": true,
+            "placeholder": "",
+            "source": "select"
+          }
+        },
+        "clearShot": "screenshots/warehouse-stocktakes-link-390-clear.png"
+      }
+    ],
+    "errors": []
+  }
+]

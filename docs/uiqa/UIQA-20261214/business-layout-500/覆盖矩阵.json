@@ -1,0 +1,4002 @@
+[
+  {
+    "batch": "B01",
+    "route": "/masterdata/products",
+    "page": "商品资料",
+    "id": "B04",
+    "action": "检查字段宽度和按钮宽度",
+    "expected": "字段按内容与布局分配；按钮不被无意拉成长条，也不因等分导致文字裁切；关联字段相邻"
+  },
+  {
+    "batch": "B01",
+    "route": "/masterdata/products",
+    "page": "商品资料",
+    "id": "B06",
+    "action": "查看帮助文字、placeholder、状态和禁用态",
+    "expected": "正常文字可读，禁用态单独区分。普通文字对比度以4.5:1为检查目标；记录实际颜色、背景和透明度，不凭截图猜数值"
+  },
+  {
+    "batch": "B01",
+    "route": "/masterdata/products",
+    "page": "商品资料",
+    "id": "B08",
+    "action": "用正常长度及较长测试文字观察字段/表格",
+    "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式"
+  },
+  {
+    "batch": "B01",
+    "route": "/masterdata/products",
+    "page": "商品资料",
+    "id": "D06",
+    "action": "滚动长表单和多段操作区",
+    "expected": "所有字段、帮助文字和每段按钮可达；固定标题/底栏不遮住最终可操作内容"
+  },
+  {
+    "batch": "B01",
+    "route": "/masterdata/products",
+    "page": "商品资料",
+    "id": "F01",
+    "action": "对照同一记录的首页、列表、详情、提醒",
+    "expected": "状态、负责人、截止时间和逾期标签一致；时区与自然日含义明确"
+  },
+  {
+    "batch": "B01",
+    "route": "/masterdata/products",
+    "page": "商品资料",
+    "id": "F02",
+    "action": "对照汇总与明细",
+    "expected": "件数、剩余数量、余额、图片数口径一致；已完成任务不误计为待处理，筛选范围明确"
+  },
+  {
+    "batch": "B01",
+    "route": "/masterdata/products",
+    "page": "商品资料",
+    "id": "F03",
+    "action": "用页面现有金额核算比例、单位和舍入",
+    "expected": "比例只转换一次；百分号、币种和小数位正确；不同币种不无说明相加"
+  },
+  {
+    "batch": "B01",
+    "route": "/masterdata/products",
+    "page": "商品资料",
+    "id": "F04",
+    "action": "查看异常数据展示",
+    "expected": "超额/负值等异常得到一致解释；不在一处显示负数、另一处截成0。不得为了测试再次制造异常账务"
+  },
+  {
+    "batch": "B01",
+    "route": "/masterdata/suppliers",
+    "page": "供应商资料",
+    "id": "A03",
+    "action": "区分列表统计与单条详情",
+    "expected": "统计注明范围、单位；全库数、筛选结果数、当前对象数不混用，例如有图商品件数与图片张数"
+  },
+  {
+    "batch": "B01",
+    "route": "/masterdata/suppliers",
+    "page": "供应商资料",
+    "id": "B01",
+    "action": "对照同一工具栏的输入、选择、日期、按钮",
+    "expected": "同类控件高度与上下边缘一致；差异有明确设计目的；不能只检查外框而忽略内容"
+  },
+  {
+    "batch": "B01",
+    "route": "/masterdata/suppliers",
+    "page": "供应商资料",
+    "id": "B03",
+    "action": "查看数字+单位、百分号、搜索前缀等组合控件",
+    "expected": "只有清晰完整的外框，无框套框、双重圆角或不协调的接缝；后缀不会挤压数值"
+  },
+  {
+    "batch": "B01",
+    "route": "/masterdata/suppliers",
+    "page": "供应商资料",
+    "id": "B04",
+    "action": "检查字段宽度和按钮宽度",
+    "expected": "字段按内容与布局分配；按钮不被无意拉成长条，也不因等分导致文字裁切；关联字段相邻"
+  },
+  {
+    "batch": "B01",
+    "route": "/masterdata/suppliers",
+    "page": "供应商资料",
+    "id": "B06",
+    "action": "查看帮助文字、placeholder、状态和禁用态",
+    "expected": "正常文字可读，禁用态单独区分。普通文字对比度以4.5:1为检查目标；记录实际颜色、背景和透明度，不凭截图猜数值"
+  },
+  {
+    "batch": "B01",
+    "route": "/masterdata/suppliers",
+    "page": "供应商资料",
+    "id": "B07",
+    "action": "查看复选框、单选框、开关与标签",
+    "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查"
+  },
+  {
+    "batch": "B01",
+    "route": "/masterdata/suppliers",
+    "page": "供应商资料",
+    "id": "B08",
+    "action": "用正常长度及较长测试文字观察字段/表格",
+    "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式"
+  },
+  {
+    "batch": "B01",
+    "route": "/masterdata/suppliers",
+    "page": "供应商资料",
+    "id": "D06",
+    "action": "滚动长表单和多段操作区",
+    "expected": "所有字段、帮助文字和每段按钮可达；固定标题/底栏不遮住最终可操作内容"
+  },
+  {
+    "batch": "B01",
+    "route": "/masterdata/suppliers",
+    "page": "供应商资料",
+    "id": "F01",
+    "action": "对照同一记录的首页、列表、详情、提醒",
+    "expected": "状态、负责人、截止时间和逾期标签一致；时区与自然日含义明确"
+  },
+  {
+    "batch": "B01",
+    "route": "/masterdata/suppliers",
+    "page": "供应商资料",
+    "id": "F02",
+    "action": "对照汇总与明细",
+    "expected": "件数、剩余数量、余额、图片数口径一致；已完成任务不误计为待处理，筛选范围明确"
+  },
+  {
+    "batch": "B01",
+    "route": "/masterdata/suppliers",
+    "page": "供应商资料",
+    "id": "F03",
+    "action": "用页面现有金额核算比例、单位和舍入",
+    "expected": "比例只转换一次；百分号、币种和小数位正确；不同币种不无说明相加"
+  },
+  {
+    "batch": "B01",
+    "route": "/masterdata/suppliers",
+    "page": "供应商资料",
+    "id": "F04",
+    "action": "查看异常数据展示",
+    "expected": "超额/负值等异常得到一致解释；不在一处显示负数、另一处截成0。不得为了测试再次制造异常账务"
+  },
+  {
+    "batch": "B01",
+    "route": "/masterdata/suppliers",
+    "page": "供应商资料",
+    "id": "G02",
+    "action": "手机下测主要按钮、图标按钮和删除/关闭入口",
+    "expected": "按项目规范检查实际点击区域至少44×44px；不把图标尺寸当作点击区域；检查中心命中和遮挡"
+  },
+  {
+    "batch": "B01",
+    "route": "/masterdata/customers",
+    "page": "客户资料",
+    "id": "A03",
+    "action": "区分列表统计与单条详情",
+    "expected": "统计注明范围、单位；全库数、筛选结果数、当前对象数不混用，例如有图商品件数与图片张数"
+  },
+  {
+    "batch": "B01",
+    "route": "/masterdata/customers",
+    "page": "客户资料",
+    "id": "B01",
+    "action": "对照同一工具栏的输入、选择、日期、按钮",
+    "expected": "同类控件高度与上下边缘一致；差异有明确设计目的；不能只检查外框而忽略内容"
+  },
+  {
+    "batch": "B01",
+    "route": "/masterdata/customers",
+    "page": "客户资料",
+    "id": "B03",
+    "action": "查看数字+单位、百分号、搜索前缀等组合控件",
+    "expected": "只有清晰完整的外框，无框套框、双重圆角或不协调的接缝；后缀不会挤压数值"
+  },
+  {
+    "batch": "B01",
+    "route": "/masterdata/customers",
+    "page": "客户资料",
+    "id": "B04",
+    "action": "检查字段宽度和按钮宽度",
+    "expected": "字段按内容与布局分配；按钮不被无意拉成长条，也不因等分导致文字裁切；关联字段相邻"
+  },
+  {
+    "batch": "B01",
+    "route": "/masterdata/customers",
+    "page": "客户资料",
+    "id": "B06",
+    "action": "查看帮助文字、placeholder、状态和禁用态",
+    "expected": "正常文字可读，禁用态单独区分。普通文字对比度以4.5:1为检查目标；记录实际颜色、背景和透明度，不凭截图猜数值"
+  },
+  {
+    "batch": "B01",
+    "route": "/masterdata/customers",
+    "page": "客户资料",
+    "id": "B07",
+    "action": "查看复选框、单选框、开关与标签",
+    "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查"
+  },
+  {
+    "batch": "B01",
+    "route": "/masterdata/customers",
+    "page": "客户资料",
+    "id": "B08",
+    "action": "用正常长度及较长测试文字观察字段/表格",
+    "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式"
+  },
+  {
+    "batch": "B01",
+    "route": "/masterdata/customers",
+    "page": "客户资料",
+    "id": "D06",
+    "action": "滚动长表单和多段操作区",
+    "expected": "所有字段、帮助文字和每段按钮可达；固定标题/底栏不遮住最终可操作内容"
+  },
+  {
+    "batch": "B01",
+    "route": "/masterdata/customers",
+    "page": "客户资料",
+    "id": "F01",
+    "action": "对照同一记录的首页、列表、详情、提醒",
+    "expected": "状态、负责人、截止时间和逾期标签一致；时区与自然日含义明确"
+  },
+  {
+    "batch": "B01",
+    "route": "/masterdata/customers",
+    "page": "客户资料",
+    "id": "F02",
+    "action": "对照汇总与明细",
+    "expected": "件数、剩余数量、余额、图片数口径一致；已完成任务不误计为待处理，筛选范围明确"
+  },
+  {
+    "batch": "B01",
+    "route": "/masterdata/customers",
+    "page": "客户资料",
+    "id": "F03",
+    "action": "用页面现有金额核算比例、单位和舍入",
+    "expected": "比例只转换一次；百分号、币种和小数位正确；不同币种不无说明相加"
+  },
+  {
+    "batch": "B01",
+    "route": "/masterdata/customers",
+    "page": "客户资料",
+    "id": "F04",
+    "action": "查看异常数据展示",
+    "expected": "超额/负值等异常得到一致解释；不在一处显示负数、另一处截成0。不得为了测试再次制造异常账务"
+  },
+  {
+    "batch": "B01",
+    "route": "/masterdata/customers",
+    "page": "客户资料",
+    "id": "G02",
+    "action": "手机下测主要按钮、图标按钮和删除/关闭入口",
+    "expected": "按项目规范检查实际点击区域至少44×44px；不把图标尺寸当作点击区域；检查中心命中和遮挡"
+  },
+  {
+    "batch": "B01",
+    "route": "/masterdata/partners",
+    "page": "合作伙伴",
+    "id": "A03",
+    "action": "区分列表统计与单条详情",
+    "expected": "统计注明范围、单位；全库数、筛选结果数、当前对象数不混用，例如有图商品件数与图片张数"
+  },
+  {
+    "batch": "B01",
+    "route": "/masterdata/partners",
+    "page": "合作伙伴",
+    "id": "B01",
+    "action": "对照同一工具栏的输入、选择、日期、按钮",
+    "expected": "同类控件高度与上下边缘一致；差异有明确设计目的；不能只检查外框而忽略内容"
+  },
+  {
+    "batch": "B01",
+    "route": "/masterdata/partners",
+    "page": "合作伙伴",
+    "id": "B03",
+    "action": "查看数字+单位、百分号、搜索前缀等组合控件",
+    "expected": "只有清晰完整的外框，无框套框、双重圆角或不协调的接缝；后缀不会挤压数值"
+  },
+  {
+    "batch": "B01",
+    "route": "/masterdata/partners",
+    "page": "合作伙伴",
+    "id": "B04",
+    "action": "检查字段宽度和按钮宽度",
+    "expected": "字段按内容与布局分配；按钮不被无意拉成长条，也不因等分导致文字裁切；关联字段相邻"
+  },
+  {
+    "batch": "B01",
+    "route": "/masterdata/partners",
+    "page": "合作伙伴",
+    "id": "B06",
+    "action": "查看帮助文字、placeholder、状态和禁用态",
+    "expected": "正常文字可读，禁用态单独区分。普通文字对比度以4.5:1为检查目标；记录实际颜色、背景和透明度，不凭截图猜数值"
+  },
+  {
+    "batch": "B01",
+    "route": "/masterdata/partners",
+    "page": "合作伙伴",
+    "id": "B07",
+    "action": "查看复选框、单选框、开关与标签",
+    "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查"
+  },
+  {
+    "batch": "B01",
+    "route": "/masterdata/partners",
+    "page": "合作伙伴",
+    "id": "B08",
+    "action": "用正常长度及较长测试文字观察字段/表格",
+    "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式"
+  },
+  {
+    "batch": "B01",
+    "route": "/masterdata/partners",
+    "page": "合作伙伴",
+    "id": "D06",
+    "action": "滚动长表单和多段操作区",
+    "expected": "所有字段、帮助文字和每段按钮可达；固定标题/底栏不遮住最终可操作内容"
+  },
+  {
+    "batch": "B01",
+    "route": "/masterdata/partners",
+    "page": "合作伙伴",
+    "id": "F01",
+    "action": "对照同一记录的首页、列表、详情、提醒",
+    "expected": "状态、负责人、截止时间和逾期标签一致；时区与自然日含义明确"
+  },
+  {
+    "batch": "B01",
+    "route": "/masterdata/partners",
+    "page": "合作伙伴",
+    "id": "F02",
+    "action": "对照汇总与明细",
+    "expected": "件数、剩余数量、余额、图片数口径一致；已完成任务不误计为待处理，筛选范围明确"
+  },
+  {
+    "batch": "B01",
+    "route": "/masterdata/partners",
+    "page": "合作伙伴",
+    "id": "F03",
+    "action": "用页面现有金额核算比例、单位和舍入",
+    "expected": "比例只转换一次；百分号、币种和小数位正确；不同币种不无说明相加"
+  },
+  {
+    "batch": "B01",
+    "route": "/masterdata/partners",
+    "page": "合作伙伴",
+    "id": "F04",
+    "action": "查看异常数据展示",
+    "expected": "超额/负值等异常得到一致解释；不在一处显示负数、另一处截成0。不得为了测试再次制造异常账务"
+  },
+  {
+    "batch": "B01",
+    "route": "/masterdata/partners",
+    "page": "合作伙伴",
+    "id": "G02",
+    "action": "手机下测主要按钮、图标按钮和删除/关闭入口",
+    "expected": "按项目规范检查实际点击区域至少44×44px；不把图标尺寸当作点击区域；检查中心命中和遮挡"
+  },
+  {
+    "batch": "B01",
+    "route": "/masterdata/document-parties",
+    "page": "单证资料",
+    "id": "A03",
+    "action": "区分列表统计与单条详情",
+    "expected": "统计注明范围、单位；全库数、筛选结果数、当前对象数不混用，例如有图商品件数与图片张数"
+  },
+  {
+    "batch": "B01",
+    "route": "/masterdata/document-parties",
+    "page": "单证资料",
+    "id": "B03",
+    "action": "查看数字+单位、百分号、搜索前缀等组合控件",
+    "expected": "只有清晰完整的外框，无框套框、双重圆角或不协调的接缝；后缀不会挤压数值"
+  },
+  {
+    "batch": "B01",
+    "route": "/masterdata/document-parties",
+    "page": "单证资料",
+    "id": "B04",
+    "action": "检查字段宽度和按钮宽度",
+    "expected": "字段按内容与布局分配；按钮不被无意拉成长条，也不因等分导致文字裁切；关联字段相邻"
+  },
+  {
+    "batch": "B01",
+    "route": "/masterdata/document-parties",
+    "page": "单证资料",
+    "id": "B06",
+    "action": "查看帮助文字、placeholder、状态和禁用态",
+    "expected": "正常文字可读，禁用态单独区分。普通文字对比度以4.5:1为检查目标；记录实际颜色、背景和透明度，不凭截图猜数值"
+  },
+  {
+    "batch": "B01",
+    "route": "/masterdata/document-parties",
+    "page": "单证资料",
+    "id": "B07",
+    "action": "查看复选框、单选框、开关与标签",
+    "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查"
+  },
+  {
+    "batch": "B01",
+    "route": "/masterdata/document-parties",
+    "page": "单证资料",
+    "id": "B08",
+    "action": "用正常长度及较长测试文字观察字段/表格",
+    "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式"
+  },
+  {
+    "batch": "B01",
+    "route": "/masterdata/document-parties",
+    "page": "单证资料",
+    "id": "D06",
+    "action": "滚动长表单和多段操作区",
+    "expected": "所有字段、帮助文字和每段按钮可达；固定标题/底栏不遮住最终可操作内容"
+  },
+  {
+    "batch": "B01",
+    "route": "/masterdata/document-parties",
+    "page": "单证资料",
+    "id": "F01",
+    "action": "对照同一记录的首页、列表、详情、提醒",
+    "expected": "状态、负责人、截止时间和逾期标签一致；时区与自然日含义明确"
+  },
+  {
+    "batch": "B01",
+    "route": "/masterdata/document-parties",
+    "page": "单证资料",
+    "id": "F02",
+    "action": "对照汇总与明细",
+    "expected": "件数、剩余数量、余额、图片数口径一致；已完成任务不误计为待处理，筛选范围明确"
+  },
+  {
+    "batch": "B01",
+    "route": "/masterdata/document-parties",
+    "page": "单证资料",
+    "id": "F03",
+    "action": "用页面现有金额核算比例、单位和舍入",
+    "expected": "比例只转换一次；百分号、币种和小数位正确；不同币种不无说明相加"
+  },
+  {
+    "batch": "B01",
+    "route": "/masterdata/document-parties",
+    "page": "单证资料",
+    "id": "F04",
+    "action": "查看异常数据展示",
+    "expected": "超额/负值等异常得到一致解释；不在一处显示负数、另一处截成0。不得为了测试再次制造异常账务"
+  },
+  {
+    "batch": "B01",
+    "route": "/masterdata/document-parties",
+    "page": "单证资料",
+    "id": "G02",
+    "action": "手机下测主要按钮、图标按钮和删除/关闭入口",
+    "expected": "按项目规范检查实际点击区域至少44×44px；不把图标尺寸当作点击区域；检查中心命中和遮挡"
+  },
+  {
+    "batch": "B01",
+    "route": "/sales/contracts",
+    "page": "出口合同",
+    "id": "A03",
+    "action": "区分列表统计与单条详情",
+    "expected": "统计注明范围、单位；全库数、筛选结果数、当前对象数不混用，例如有图商品件数与图片张数"
+  },
+  {
+    "batch": "B01",
+    "route": "/sales/contracts",
+    "page": "出口合同",
+    "id": "B01",
+    "action": "对照同一工具栏的输入、选择、日期、按钮",
+    "expected": "同类控件高度与上下边缘一致；差异有明确设计目的；不能只检查外框而忽略内容"
+  },
+  {
+    "batch": "B01",
+    "route": "/sales/contracts",
+    "page": "出口合同",
+    "id": "B02",
+    "action": "查看普通、聚焦、填写后的控件内容",
+    "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下"
+  },
+  {
+    "batch": "B01",
+    "route": "/sales/contracts",
+    "page": "出口合同",
+    "id": "B03",
+    "action": "查看数字+单位、百分号、搜索前缀等组合控件",
+    "expected": "只有清晰完整的外框，无框套框、双重圆角或不协调的接缝；后缀不会挤压数值"
+  },
+  {
+    "batch": "B01",
+    "route": "/sales/contracts",
+    "page": "出口合同",
+    "id": "B04",
+    "action": "检查字段宽度和按钮宽度",
+    "expected": "字段按内容与布局分配；按钮不被无意拉成长条，也不因等分导致文字裁切；关联字段相邻"
+  },
+  {
+    "batch": "B01",
+    "route": "/sales/contracts",
+    "page": "出口合同",
+    "id": "B06",
+    "action": "查看帮助文字、placeholder、状态和禁用态",
+    "expected": "正常文字可读，禁用态单独区分。普通文字对比度以4.5:1为检查目标；记录实际颜色、背景和透明度，不凭截图猜数值"
+  },
+  {
+    "batch": "B01",
+    "route": "/sales/contracts",
+    "page": "出口合同",
+    "id": "B07",
+    "action": "查看复选框、单选框、开关与标签",
+    "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查"
+  },
+  {
+    "batch": "B01",
+    "route": "/sales/contracts",
+    "page": "出口合同",
+    "id": "B08",
+    "action": "用正常长度及较长测试文字观察字段/表格",
+    "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式"
+  },
+  {
+    "batch": "B01",
+    "route": "/sales/contracts",
+    "page": "出口合同",
+    "id": "D06",
+    "action": "滚动长表单和多段操作区",
+    "expected": "所有字段、帮助文字和每段按钮可达；固定标题/底栏不遮住最终可操作内容"
+  },
+  {
+    "batch": "B01",
+    "route": "/sales/contracts",
+    "page": "出口合同",
+    "id": "F01",
+    "action": "对照同一记录的首页、列表、详情、提醒",
+    "expected": "状态、负责人、截止时间和逾期标签一致；时区与自然日含义明确"
+  },
+  {
+    "batch": "B01",
+    "route": "/sales/contracts",
+    "page": "出口合同",
+    "id": "F02",
+    "action": "对照汇总与明细",
+    "expected": "件数、剩余数量、余额、图片数口径一致；已完成任务不误计为待处理，筛选范围明确"
+  },
+  {
+    "batch": "B01",
+    "route": "/sales/contracts",
+    "page": "出口合同",
+    "id": "F03",
+    "action": "用页面现有金额核算比例、单位和舍入",
+    "expected": "比例只转换一次；百分号、币种和小数位正确；不同币种不无说明相加"
+  },
+  {
+    "batch": "B01",
+    "route": "/sales/contracts",
+    "page": "出口合同",
+    "id": "F04",
+    "action": "查看异常数据展示",
+    "expected": "超额/负值等异常得到一致解释；不在一处显示负数、另一处截成0。不得为了测试再次制造异常账务"
+  },
+  {
+    "batch": "B01",
+    "route": "/purchase/contracts",
+    "page": "采购合同",
+    "id": "A03",
+    "action": "区分列表统计与单条详情",
+    "expected": "统计注明范围、单位；全库数、筛选结果数、当前对象数不混用，例如有图商品件数与图片张数"
+  },
+  {
+    "batch": "B01",
+    "route": "/purchase/contracts",
+    "page": "采购合同",
+    "id": "B01",
+    "action": "对照同一工具栏的输入、选择、日期、按钮",
+    "expected": "同类控件高度与上下边缘一致；差异有明确设计目的；不能只检查外框而忽略内容"
+  },
+  {
+    "batch": "B01",
+    "route": "/purchase/contracts",
+    "page": "采购合同",
+    "id": "B02",
+    "action": "查看普通、聚焦、填写后的控件内容",
+    "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下"
+  },
+  {
+    "batch": "B01",
+    "route": "/purchase/contracts",
+    "page": "采购合同",
+    "id": "B03",
+    "action": "查看数字+单位、百分号、搜索前缀等组合控件",
+    "expected": "只有清晰完整的外框，无框套框、双重圆角或不协调的接缝；后缀不会挤压数值"
+  },
+  {
+    "batch": "B01",
+    "route": "/purchase/contracts",
+    "page": "采购合同",
+    "id": "B04",
+    "action": "检查字段宽度和按钮宽度",
+    "expected": "字段按内容与布局分配；按钮不被无意拉成长条，也不因等分导致文字裁切；关联字段相邻"
+  },
+  {
+    "batch": "B01",
+    "route": "/purchase/contracts",
+    "page": "采购合同",
+    "id": "B06",
+    "action": "查看帮助文字、placeholder、状态和禁用态",
+    "expected": "正常文字可读，禁用态单独区分。普通文字对比度以4.5:1为检查目标；记录实际颜色、背景和透明度，不凭截图猜数值"
+  },
+  {
+    "batch": "B01",
+    "route": "/purchase/contracts",
+    "page": "采购合同",
+    "id": "B07",
+    "action": "查看复选框、单选框、开关与标签",
+    "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查"
+  },
+  {
+    "batch": "B01",
+    "route": "/purchase/contracts",
+    "page": "采购合同",
+    "id": "B08",
+    "action": "用正常长度及较长测试文字观察字段/表格",
+    "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式"
+  },
+  {
+    "batch": "B01",
+    "route": "/purchase/contracts",
+    "page": "采购合同",
+    "id": "D06",
+    "action": "滚动长表单和多段操作区",
+    "expected": "所有字段、帮助文字和每段按钮可达；固定标题/底栏不遮住最终可操作内容"
+  },
+  {
+    "batch": "B01",
+    "route": "/purchase/contracts",
+    "page": "采购合同",
+    "id": "F01",
+    "action": "对照同一记录的首页、列表、详情、提醒",
+    "expected": "状态、负责人、截止时间和逾期标签一致；时区与自然日含义明确"
+  },
+  {
+    "batch": "B01",
+    "route": "/purchase/contracts",
+    "page": "采购合同",
+    "id": "F02",
+    "action": "对照汇总与明细",
+    "expected": "件数、剩余数量、余额、图片数口径一致；已完成任务不误计为待处理，筛选范围明确"
+  },
+  {
+    "batch": "B01",
+    "route": "/purchase/contracts",
+    "page": "采购合同",
+    "id": "F03",
+    "action": "用页面现有金额核算比例、单位和舍入",
+    "expected": "比例只转换一次；百分号、币种和小数位正确；不同币种不无说明相加"
+  },
+  {
+    "batch": "B01",
+    "route": "/purchase/contracts",
+    "page": "采购合同",
+    "id": "F04",
+    "action": "查看异常数据展示",
+    "expected": "超额/负值等异常得到一致解释；不在一处显示负数、另一处截成0。不得为了测试再次制造异常账务"
+  },
+  {
+    "batch": "B01",
+    "route": "/sales/quotations",
+    "page": "出口报价",
+    "id": "A03",
+    "action": "区分列表统计与单条详情",
+    "expected": "统计注明范围、单位；全库数、筛选结果数、当前对象数不混用，例如有图商品件数与图片张数"
+  },
+  {
+    "batch": "B01",
+    "route": "/sales/quotations",
+    "page": "出口报价",
+    "id": "B01",
+    "action": "对照同一工具栏的输入、选择、日期、按钮",
+    "expected": "同类控件高度与上下边缘一致；差异有明确设计目的；不能只检查外框而忽略内容"
+  },
+  {
+    "batch": "B01",
+    "route": "/sales/quotations",
+    "page": "出口报价",
+    "id": "B02",
+    "action": "查看普通、聚焦、填写后的控件内容",
+    "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下"
+  },
+  {
+    "batch": "B01",
+    "route": "/sales/quotations",
+    "page": "出口报价",
+    "id": "B03",
+    "action": "查看数字+单位、百分号、搜索前缀等组合控件",
+    "expected": "只有清晰完整的外框，无框套框、双重圆角或不协调的接缝；后缀不会挤压数值"
+  },
+  {
+    "batch": "B01",
+    "route": "/sales/quotations",
+    "page": "出口报价",
+    "id": "B04",
+    "action": "检查字段宽度和按钮宽度",
+    "expected": "字段按内容与布局分配；按钮不被无意拉成长条，也不因等分导致文字裁切；关联字段相邻"
+  },
+  {
+    "batch": "B01",
+    "route": "/sales/quotations",
+    "page": "出口报价",
+    "id": "B06",
+    "action": "查看帮助文字、placeholder、状态和禁用态",
+    "expected": "正常文字可读，禁用态单独区分。普通文字对比度以4.5:1为检查目标；记录实际颜色、背景和透明度，不凭截图猜数值"
+  },
+  {
+    "batch": "B01",
+    "route": "/sales/quotations",
+    "page": "出口报价",
+    "id": "B07",
+    "action": "查看复选框、单选框、开关与标签",
+    "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查"
+  },
+  {
+    "batch": "B01",
+    "route": "/sales/quotations",
+    "page": "出口报价",
+    "id": "B08",
+    "action": "用正常长度及较长测试文字观察字段/表格",
+    "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式"
+  },
+  {
+    "batch": "B01",
+    "route": "/sales/quotations",
+    "page": "出口报价",
+    "id": "D06",
+    "action": "滚动长表单和多段操作区",
+    "expected": "所有字段、帮助文字和每段按钮可达；固定标题/底栏不遮住最终可操作内容"
+  },
+  {
+    "batch": "B01",
+    "route": "/sales/quotations",
+    "page": "出口报价",
+    "id": "F01",
+    "action": "对照同一记录的首页、列表、详情、提醒",
+    "expected": "状态、负责人、截止时间和逾期标签一致；时区与自然日含义明确"
+  },
+  {
+    "batch": "B01",
+    "route": "/sales/quotations",
+    "page": "出口报价",
+    "id": "F02",
+    "action": "对照汇总与明细",
+    "expected": "件数、剩余数量、余额、图片数口径一致；已完成任务不误计为待处理，筛选范围明确"
+  },
+  {
+    "batch": "B01",
+    "route": "/sales/quotations",
+    "page": "出口报价",
+    "id": "F03",
+    "action": "用页面现有金额核算比例、单位和舍入",
+    "expected": "比例只转换一次；百分号、币种和小数位正确；不同币种不无说明相加"
+  },
+  {
+    "batch": "B01",
+    "route": "/sales/quotations",
+    "page": "出口报价",
+    "id": "F04",
+    "action": "查看异常数据展示",
+    "expected": "超额/负值等异常得到一致解释；不在一处显示负数、另一处截成0。不得为了测试再次制造异常账务"
+  },
+  {
+    "batch": "B01",
+    "route": "/sales/quotations",
+    "page": "出口报价",
+    "id": "G02",
+    "action": "手机下测主要按钮、图标按钮和删除/关闭入口",
+    "expected": "按项目规范检查实际点击区域至少44×44px；不把图标尺寸当作点击区域；检查中心命中和遮挡"
+  },
+  {
+    "batch": "B01",
+    "route": "/sales/shipments",
+    "page": "出货明细",
+    "id": "A03",
+    "action": "区分列表统计与单条详情",
+    "expected": "统计注明范围、单位；全库数、筛选结果数、当前对象数不混用，例如有图商品件数与图片张数"
+  },
+  {
+    "batch": "B01",
+    "route": "/sales/shipments",
+    "page": "出货明细",
+    "id": "B01",
+    "action": "对照同一工具栏的输入、选择、日期、按钮",
+    "expected": "同类控件高度与上下边缘一致；差异有明确设计目的；不能只检查外框而忽略内容"
+  },
+  {
+    "batch": "B01",
+    "route": "/sales/shipments",
+    "page": "出货明细",
+    "id": "B02",
+    "action": "查看普通、聚焦、填写后的控件内容",
+    "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下"
+  },
+  {
+    "batch": "B01",
+    "route": "/sales/shipments",
+    "page": "出货明细",
+    "id": "B03",
+    "action": "查看数字+单位、百分号、搜索前缀等组合控件",
+    "expected": "只有清晰完整的外框，无框套框、双重圆角或不协调的接缝；后缀不会挤压数值"
+  },
+  {
+    "batch": "B01",
+    "route": "/sales/shipments",
+    "page": "出货明细",
+    "id": "B04",
+    "action": "检查字段宽度和按钮宽度",
+    "expected": "字段按内容与布局分配；按钮不被无意拉成长条，也不因等分导致文字裁切；关联字段相邻"
+  },
+  {
+    "batch": "B01",
+    "route": "/sales/shipments",
+    "page": "出货明细",
+    "id": "B06",
+    "action": "查看帮助文字、placeholder、状态和禁用态",
+    "expected": "正常文字可读，禁用态单独区分。普通文字对比度以4.5:1为检查目标；记录实际颜色、背景和透明度，不凭截图猜数值"
+  },
+  {
+    "batch": "B01",
+    "route": "/sales/shipments",
+    "page": "出货明细",
+    "id": "B07",
+    "action": "查看复选框、单选框、开关与标签",
+    "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查"
+  },
+  {
+    "batch": "B01",
+    "route": "/sales/shipments",
+    "page": "出货明细",
+    "id": "B08",
+    "action": "用正常长度及较长测试文字观察字段/表格",
+    "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式"
+  },
+  {
+    "batch": "B01",
+    "route": "/sales/shipments",
+    "page": "出货明细",
+    "id": "D06",
+    "action": "滚动长表单和多段操作区",
+    "expected": "所有字段、帮助文字和每段按钮可达；固定标题/底栏不遮住最终可操作内容"
+  },
+  {
+    "batch": "B01",
+    "route": "/sales/shipments",
+    "page": "出货明细",
+    "id": "F01",
+    "action": "对照同一记录的首页、列表、详情、提醒",
+    "expected": "状态、负责人、截止时间和逾期标签一致；时区与自然日含义明确"
+  },
+  {
+    "batch": "B01",
+    "route": "/sales/shipments",
+    "page": "出货明细",
+    "id": "F02",
+    "action": "对照汇总与明细",
+    "expected": "件数、剩余数量、余额、图片数口径一致；已完成任务不误计为待处理，筛选范围明确"
+  },
+  {
+    "batch": "B01",
+    "route": "/sales/shipments",
+    "page": "出货明细",
+    "id": "F03",
+    "action": "用页面现有金额核算比例、单位和舍入",
+    "expected": "比例只转换一次；百分号、币种和小数位正确；不同币种不无说明相加"
+  },
+  {
+    "batch": "B01",
+    "route": "/sales/shipments",
+    "page": "出货明细",
+    "id": "F04",
+    "action": "查看异常数据展示",
+    "expected": "超额/负值等异常得到一致解释；不在一处显示负数、另一处截成0。不得为了测试再次制造异常账务"
+  },
+  {
+    "batch": "B01",
+    "route": "/sales/shipments",
+    "page": "出货明细",
+    "id": "G02",
+    "action": "手机下测主要按钮、图标按钮和删除/关闭入口",
+    "expected": "按项目规范检查实际点击区域至少44×44px；不把图标尺寸当作点击区域；检查中心命中和遮挡"
+  },
+  {
+    "batch": "B01",
+    "route": "/purchase/inquiries",
+    "page": "采购询价",
+    "id": "A03",
+    "action": "区分列表统计与单条详情",
+    "expected": "统计注明范围、单位；全库数、筛选结果数、当前对象数不混用，例如有图商品件数与图片张数"
+  },
+  {
+    "batch": "B01",
+    "route": "/purchase/inquiries",
+    "page": "采购询价",
+    "id": "B01",
+    "action": "对照同一工具栏的输入、选择、日期、按钮",
+    "expected": "同类控件高度与上下边缘一致；差异有明确设计目的；不能只检查外框而忽略内容"
+  },
+  {
+    "batch": "B01",
+    "route": "/purchase/inquiries",
+    "page": "采购询价",
+    "id": "B02",
+    "action": "查看普通、聚焦、填写后的控件内容",
+    "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下"
+  },
+  {
+    "batch": "B01",
+    "route": "/purchase/inquiries",
+    "page": "采购询价",
+    "id": "B03",
+    "action": "查看数字+单位、百分号、搜索前缀等组合控件",
+    "expected": "只有清晰完整的外框，无框套框、双重圆角或不协调的接缝；后缀不会挤压数值"
+  },
+  {
+    "batch": "B01",
+    "route": "/purchase/inquiries",
+    "page": "采购询价",
+    "id": "B04",
+    "action": "检查字段宽度和按钮宽度",
+    "expected": "字段按内容与布局分配；按钮不被无意拉成长条，也不因等分导致文字裁切；关联字段相邻"
+  },
+  {
+    "batch": "B01",
+    "route": "/purchase/inquiries",
+    "page": "采购询价",
+    "id": "B06",
+    "action": "查看帮助文字、placeholder、状态和禁用态",
+    "expected": "正常文字可读，禁用态单独区分。普通文字对比度以4.5:1为检查目标；记录实际颜色、背景和透明度，不凭截图猜数值"
+  },
+  {
+    "batch": "B01",
+    "route": "/purchase/inquiries",
+    "page": "采购询价",
+    "id": "B07",
+    "action": "查看复选框、单选框、开关与标签",
+    "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查"
+  },
+  {
+    "batch": "B01",
+    "route": "/purchase/inquiries",
+    "page": "采购询价",
+    "id": "B08",
+    "action": "用正常长度及较长测试文字观察字段/表格",
+    "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式"
+  },
+  {
+    "batch": "B01",
+    "route": "/purchase/inquiries",
+    "page": "采购询价",
+    "id": "D06",
+    "action": "滚动长表单和多段操作区",
+    "expected": "所有字段、帮助文字和每段按钮可达；固定标题/底栏不遮住最终可操作内容"
+  },
+  {
+    "batch": "B01",
+    "route": "/purchase/inquiries",
+    "page": "采购询价",
+    "id": "F01",
+    "action": "对照同一记录的首页、列表、详情、提醒",
+    "expected": "状态、负责人、截止时间和逾期标签一致；时区与自然日含义明确"
+  },
+  {
+    "batch": "B01",
+    "route": "/purchase/inquiries",
+    "page": "采购询价",
+    "id": "F02",
+    "action": "对照汇总与明细",
+    "expected": "件数、剩余数量、余额、图片数口径一致；已完成任务不误计为待处理，筛选范围明确"
+  },
+  {
+    "batch": "B01",
+    "route": "/purchase/inquiries",
+    "page": "采购询价",
+    "id": "F03",
+    "action": "用页面现有金额核算比例、单位和舍入",
+    "expected": "比例只转换一次；百分号、币种和小数位正确；不同币种不无说明相加"
+  },
+  {
+    "batch": "B01",
+    "route": "/purchase/inquiries",
+    "page": "采购询价",
+    "id": "F04",
+    "action": "查看异常数据展示",
+    "expected": "超额/负值等异常得到一致解释；不在一处显示负数、另一处截成0。不得为了测试再次制造异常账务"
+  },
+  {
+    "batch": "B01",
+    "route": "/purchase/inquiries",
+    "page": "采购询价",
+    "id": "G02",
+    "action": "手机下测主要按钮、图标按钮和删除/关闭入口",
+    "expected": "按项目规范检查实际点击区域至少44×44px；不把图标尺寸当作点击区域；检查中心命中和遮挡"
+  },
+  {
+    "batch": "B01",
+    "route": "/purchase/invoice-notices",
+    "page": "开票通知",
+    "id": "A03",
+    "action": "区分列表统计与单条详情",
+    "expected": "统计注明范围、单位；全库数、筛选结果数、当前对象数不混用，例如有图商品件数与图片张数"
+  },
+  {
+    "batch": "B01",
+    "route": "/purchase/invoice-notices",
+    "page": "开票通知",
+    "id": "B01",
+    "action": "对照同一工具栏的输入、选择、日期、按钮",
+    "expected": "同类控件高度与上下边缘一致；差异有明确设计目的；不能只检查外框而忽略内容"
+  },
+  {
+    "batch": "B01",
+    "route": "/purchase/invoice-notices",
+    "page": "开票通知",
+    "id": "B02",
+    "action": "查看普通、聚焦、填写后的控件内容",
+    "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下"
+  },
+  {
+    "batch": "B01",
+    "route": "/purchase/invoice-notices",
+    "page": "开票通知",
+    "id": "B03",
+    "action": "查看数字+单位、百分号、搜索前缀等组合控件",
+    "expected": "只有清晰完整的外框，无框套框、双重圆角或不协调的接缝；后缀不会挤压数值"
+  },
+  {
+    "batch": "B01",
+    "route": "/purchase/invoice-notices",
+    "page": "开票通知",
+    "id": "B04",
+    "action": "检查字段宽度和按钮宽度",
+    "expected": "字段按内容与布局分配；按钮不被无意拉成长条，也不因等分导致文字裁切；关联字段相邻"
+  },
+  {
+    "batch": "B01",
+    "route": "/purchase/invoice-notices",
+    "page": "开票通知",
+    "id": "B06",
+    "action": "查看帮助文字、placeholder、状态和禁用态",
+    "expected": "正常文字可读，禁用态单独区分。普通文字对比度以4.5:1为检查目标；记录实际颜色、背景和透明度，不凭截图猜数值"
+  },
+  {
+    "batch": "B01",
+    "route": "/purchase/invoice-notices",
+    "page": "开票通知",
+    "id": "B07",
+    "action": "查看复选框、单选框、开关与标签",
+    "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查"
+  },
+  {
+    "batch": "B01",
+    "route": "/purchase/invoice-notices",
+    "page": "开票通知",
+    "id": "B08",
+    "action": "用正常长度及较长测试文字观察字段/表格",
+    "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式"
+  },
+  {
+    "batch": "B01",
+    "route": "/purchase/invoice-notices",
+    "page": "开票通知",
+    "id": "D06",
+    "action": "滚动长表单和多段操作区",
+    "expected": "所有字段、帮助文字和每段按钮可达；固定标题/底栏不遮住最终可操作内容"
+  },
+  {
+    "batch": "B01",
+    "route": "/purchase/invoice-notices",
+    "page": "开票通知",
+    "id": "F01",
+    "action": "对照同一记录的首页、列表、详情、提醒",
+    "expected": "状态、负责人、截止时间和逾期标签一致；时区与自然日含义明确"
+  },
+  {
+    "batch": "B01",
+    "route": "/purchase/invoice-notices",
+    "page": "开票通知",
+    "id": "F02",
+    "action": "对照汇总与明细",
+    "expected": "件数、剩余数量、余额、图片数口径一致；已完成任务不误计为待处理，筛选范围明确"
+  },
+  {
+    "batch": "B01",
+    "route": "/purchase/invoice-notices",
+    "page": "开票通知",
+    "id": "F03",
+    "action": "用页面现有金额核算比例、单位和舍入",
+    "expected": "比例只转换一次；百分号、币种和小数位正确；不同币种不无说明相加"
+  },
+  {
+    "batch": "B01",
+    "route": "/purchase/invoice-notices",
+    "page": "开票通知",
+    "id": "F04",
+    "action": "查看异常数据展示",
+    "expected": "超额/负值等异常得到一致解释；不在一处显示负数、另一处截成0。不得为了测试再次制造异常账务"
+  },
+  {
+    "batch": "B01",
+    "route": "/purchase/invoice-notices",
+    "page": "开票通知",
+    "id": "G02",
+    "action": "手机下测主要按钮、图标按钮和删除/关闭入口",
+    "expected": "按项目规范检查实际点击区域至少44×44px；不把图标尺寸当作点击区域；检查中心命中和遮挡"
+  },
+  {
+    "batch": "B02",
+    "route": "/quality/inspections",
+    "page": "QC 中心",
+    "id": "A03",
+    "action": "区分列表统计与单条详情",
+    "expected": "统计注明范围、单位；全库数、筛选结果数、当前对象数不混用，例如有图商品件数与图片张数"
+  },
+  {
+    "batch": "B02",
+    "route": "/quality/inspections",
+    "page": "QC 中心",
+    "id": "B01",
+    "action": "对照同一工具栏的输入、选择、日期、按钮",
+    "expected": "同类控件高度与上下边缘一致；差异有明确设计目的；不能只检查外框而忽略内容"
+  },
+  {
+    "batch": "B02",
+    "route": "/quality/inspections",
+    "page": "QC 中心",
+    "id": "B02",
+    "action": "查看普通、聚焦、填写后的控件内容",
+    "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下"
+  },
+  {
+    "batch": "B02",
+    "route": "/quality/inspections",
+    "page": "QC 中心",
+    "id": "B03",
+    "action": "查看数字+单位、百分号、搜索前缀等组合控件",
+    "expected": "只有清晰完整的外框，无框套框、双重圆角或不协调的接缝；后缀不会挤压数值"
+  },
+  {
+    "batch": "B02",
+    "route": "/quality/inspections",
+    "page": "QC 中心",
+    "id": "B04",
+    "action": "检查字段宽度和按钮宽度",
+    "expected": "字段按内容与布局分配；按钮不被无意拉成长条，也不因等分导致文字裁切；关联字段相邻"
+  },
+  {
+    "batch": "B02",
+    "route": "/quality/inspections",
+    "page": "QC 中心",
+    "id": "B06",
+    "action": "查看帮助文字、placeholder、状态和禁用态",
+    "expected": "正常文字可读，禁用态单独区分。普通文字对比度以4.5:1为检查目标；记录实际颜色、背景和透明度，不凭截图猜数值"
+  },
+  {
+    "batch": "B02",
+    "route": "/quality/inspections",
+    "page": "QC 中心",
+    "id": "B07",
+    "action": "查看复选框、单选框、开关与标签",
+    "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查"
+  },
+  {
+    "batch": "B02",
+    "route": "/quality/inspections",
+    "page": "QC 中心",
+    "id": "B08",
+    "action": "用正常长度及较长测试文字观察字段/表格",
+    "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式"
+  },
+  {
+    "batch": "B02",
+    "route": "/quality/inspections",
+    "page": "QC 中心",
+    "id": "D06",
+    "action": "滚动长表单和多段操作区",
+    "expected": "所有字段、帮助文字和每段按钮可达；固定标题/底栏不遮住最终可操作内容"
+  },
+  {
+    "batch": "B02",
+    "route": "/quality/inspections",
+    "page": "QC 中心",
+    "id": "F01",
+    "action": "对照同一记录的首页、列表、详情、提醒",
+    "expected": "状态、负责人、截止时间和逾期标签一致；时区与自然日含义明确"
+  },
+  {
+    "batch": "B02",
+    "route": "/quality/inspections",
+    "page": "QC 中心",
+    "id": "F02",
+    "action": "对照汇总与明细",
+    "expected": "件数、剩余数量、余额、图片数口径一致；已完成任务不误计为待处理，筛选范围明确"
+  },
+  {
+    "batch": "B02",
+    "route": "/quality/inspections",
+    "page": "QC 中心",
+    "id": "F03",
+    "action": "用页面现有金额核算比例、单位和舍入",
+    "expected": "比例只转换一次；百分号、币种和小数位正确；不同币种不无说明相加"
+  },
+  {
+    "batch": "B02",
+    "route": "/quality/inspections",
+    "page": "QC 中心",
+    "id": "F04",
+    "action": "查看异常数据展示",
+    "expected": "超额/负值等异常得到一致解释；不在一处显示负数、另一处截成0。不得为了测试再次制造异常账务"
+  },
+  {
+    "batch": "B02",
+    "route": "/quality/inspections",
+    "page": "QC 中心",
+    "id": "G02",
+    "action": "手机下测主要按钮、图标按钮和删除/关闭入口",
+    "expected": "按项目规范检查实际点击区域至少44×44px；不把图标尺寸当作点击区域；检查中心命中和遮挡"
+  },
+  {
+    "batch": "B02",
+    "route": "/quality/tasks",
+    "page": "我的 QC 任务",
+    "id": "A03",
+    "action": "区分列表统计与单条详情",
+    "expected": "统计注明范围、单位；全库数、筛选结果数、当前对象数不混用，例如有图商品件数与图片张数"
+  },
+  {
+    "batch": "B02",
+    "route": "/quality/tasks",
+    "page": "我的 QC 任务",
+    "id": "B01",
+    "action": "对照同一工具栏的输入、选择、日期、按钮",
+    "expected": "同类控件高度与上下边缘一致；差异有明确设计目的；不能只检查外框而忽略内容"
+  },
+  {
+    "batch": "B02",
+    "route": "/quality/tasks",
+    "page": "我的 QC 任务",
+    "id": "B02",
+    "action": "查看普通、聚焦、填写后的控件内容",
+    "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下"
+  },
+  {
+    "batch": "B02",
+    "route": "/quality/tasks",
+    "page": "我的 QC 任务",
+    "id": "B03",
+    "action": "查看数字+单位、百分号、搜索前缀等组合控件",
+    "expected": "只有清晰完整的外框，无框套框、双重圆角或不协调的接缝；后缀不会挤压数值"
+  },
+  {
+    "batch": "B02",
+    "route": "/quality/tasks",
+    "page": "我的 QC 任务",
+    "id": "B04",
+    "action": "检查字段宽度和按钮宽度",
+    "expected": "字段按内容与布局分配；按钮不被无意拉成长条，也不因等分导致文字裁切；关联字段相邻"
+  },
+  {
+    "batch": "B02",
+    "route": "/quality/tasks",
+    "page": "我的 QC 任务",
+    "id": "B06",
+    "action": "查看帮助文字、placeholder、状态和禁用态",
+    "expected": "正常文字可读，禁用态单独区分。普通文字对比度以4.5:1为检查目标；记录实际颜色、背景和透明度，不凭截图猜数值"
+  },
+  {
+    "batch": "B02",
+    "route": "/quality/tasks",
+    "page": "我的 QC 任务",
+    "id": "B07",
+    "action": "查看复选框、单选框、开关与标签",
+    "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查"
+  },
+  {
+    "batch": "B02",
+    "route": "/quality/tasks",
+    "page": "我的 QC 任务",
+    "id": "B08",
+    "action": "用正常长度及较长测试文字观察字段/表格",
+    "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式"
+  },
+  {
+    "batch": "B02",
+    "route": "/quality/tasks",
+    "page": "我的 QC 任务",
+    "id": "D06",
+    "action": "滚动长表单和多段操作区",
+    "expected": "所有字段、帮助文字和每段按钮可达；固定标题/底栏不遮住最终可操作内容"
+  },
+  {
+    "batch": "B02",
+    "route": "/quality/tasks",
+    "page": "我的 QC 任务",
+    "id": "F01",
+    "action": "对照同一记录的首页、列表、详情、提醒",
+    "expected": "状态、负责人、截止时间和逾期标签一致；时区与自然日含义明确"
+  },
+  {
+    "batch": "B02",
+    "route": "/quality/tasks",
+    "page": "我的 QC 任务",
+    "id": "F02",
+    "action": "对照汇总与明细",
+    "expected": "件数、剩余数量、余额、图片数口径一致；已完成任务不误计为待处理，筛选范围明确"
+  },
+  {
+    "batch": "B02",
+    "route": "/quality/tasks",
+    "page": "我的 QC 任务",
+    "id": "F03",
+    "action": "用页面现有金额核算比例、单位和舍入",
+    "expected": "比例只转换一次；百分号、币种和小数位正确；不同币种不无说明相加"
+  },
+  {
+    "batch": "B02",
+    "route": "/quality/tasks",
+    "page": "我的 QC 任务",
+    "id": "F04",
+    "action": "查看异常数据展示",
+    "expected": "超额/负值等异常得到一致解释；不在一处显示负数、另一处截成0。不得为了测试再次制造异常账务"
+  },
+  {
+    "batch": "B02",
+    "route": "/quality/tasks",
+    "page": "我的 QC 任务",
+    "id": "G02",
+    "action": "手机下测主要按钮、图标按钮和删除/关闭入口",
+    "expected": "按项目规范检查实际点击区域至少44×44px；不把图标尺寸当作点击区域；检查中心命中和遮挡"
+  },
+  {
+    "batch": "B02",
+    "route": "/purchase/followup",
+    "page": "跟单中心",
+    "id": "B01",
+    "action": "对照同一工具栏的输入、选择、日期、按钮",
+    "expected": "同类控件高度与上下边缘一致；差异有明确设计目的；不能只检查外框而忽略内容"
+  },
+  {
+    "batch": "B02",
+    "route": "/purchase/followup",
+    "page": "跟单中心",
+    "id": "B02",
+    "action": "查看普通、聚焦、填写后的控件内容",
+    "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下"
+  },
+  {
+    "batch": "B02",
+    "route": "/purchase/followup",
+    "page": "跟单中心",
+    "id": "B03",
+    "action": "查看数字+单位、百分号、搜索前缀等组合控件",
+    "expected": "只有清晰完整的外框，无框套框、双重圆角或不协调的接缝；后缀不会挤压数值"
+  },
+  {
+    "batch": "B02",
+    "route": "/purchase/followup",
+    "page": "跟单中心",
+    "id": "B04",
+    "action": "检查字段宽度和按钮宽度",
+    "expected": "字段按内容与布局分配；按钮不被无意拉成长条，也不因等分导致文字裁切；关联字段相邻"
+  },
+  {
+    "batch": "B02",
+    "route": "/purchase/followup",
+    "page": "跟单中心",
+    "id": "B06",
+    "action": "查看帮助文字、placeholder、状态和禁用态",
+    "expected": "正常文字可读，禁用态单独区分。普通文字对比度以4.5:1为检查目标；记录实际颜色、背景和透明度，不凭截图猜数值"
+  },
+  {
+    "batch": "B02",
+    "route": "/purchase/followup",
+    "page": "跟单中心",
+    "id": "B07",
+    "action": "查看复选框、单选框、开关与标签",
+    "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查"
+  },
+  {
+    "batch": "B02",
+    "route": "/purchase/followup",
+    "page": "跟单中心",
+    "id": "B08",
+    "action": "用正常长度及较长测试文字观察字段/表格",
+    "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式"
+  },
+  {
+    "batch": "B02",
+    "route": "/purchase/followup",
+    "page": "跟单中心",
+    "id": "D06",
+    "action": "滚动长表单和多段操作区",
+    "expected": "所有字段、帮助文字和每段按钮可达；固定标题/底栏不遮住最终可操作内容"
+  },
+  {
+    "batch": "B02",
+    "route": "/purchase/followup",
+    "page": "跟单中心",
+    "id": "F01",
+    "action": "对照同一记录的首页、列表、详情、提醒",
+    "expected": "状态、负责人、截止时间和逾期标签一致；时区与自然日含义明确"
+  },
+  {
+    "batch": "B02",
+    "route": "/purchase/followup",
+    "page": "跟单中心",
+    "id": "F02",
+    "action": "对照汇总与明细",
+    "expected": "件数、剩余数量、余额、图片数口径一致；已完成任务不误计为待处理，筛选范围明确"
+  },
+  {
+    "batch": "B02",
+    "route": "/purchase/followup",
+    "page": "跟单中心",
+    "id": "F03",
+    "action": "用页面现有金额核算比例、单位和舍入",
+    "expected": "比例只转换一次；百分号、币种和小数位正确；不同币种不无说明相加"
+  },
+  {
+    "batch": "B02",
+    "route": "/purchase/followup",
+    "page": "跟单中心",
+    "id": "F04",
+    "action": "查看异常数据展示",
+    "expected": "超额/负值等异常得到一致解释；不在一处显示负数、另一处截成0。不得为了测试再次制造异常账务"
+  },
+  {
+    "batch": "B02",
+    "route": "/purchase/followup",
+    "page": "跟单中心",
+    "id": "G02",
+    "action": "手机下测主要按钮、图标按钮和删除/关闭入口",
+    "expected": "按项目规范检查实际点击区域至少44×44px；不把图标尺寸当作点击区域；检查中心命中和遮挡"
+  },
+  {
+    "batch": "B02",
+    "route": "/sample/records",
+    "page": "样品登记",
+    "id": "B01",
+    "action": "对照同一工具栏的输入、选择、日期、按钮",
+    "expected": "同类控件高度与上下边缘一致；差异有明确设计目的；不能只检查外框而忽略内容"
+  },
+  {
+    "batch": "B02",
+    "route": "/sample/records",
+    "page": "样品登记",
+    "id": "B02",
+    "action": "查看普通、聚焦、填写后的控件内容",
+    "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下"
+  },
+  {
+    "batch": "B02",
+    "route": "/sample/records",
+    "page": "样品登记",
+    "id": "B03",
+    "action": "查看数字+单位、百分号、搜索前缀等组合控件",
+    "expected": "只有清晰完整的外框，无框套框、双重圆角或不协调的接缝；后缀不会挤压数值"
+  },
+  {
+    "batch": "B02",
+    "route": "/sample/records",
+    "page": "样品登记",
+    "id": "B04",
+    "action": "检查字段宽度和按钮宽度",
+    "expected": "字段按内容与布局分配；按钮不被无意拉成长条，也不因等分导致文字裁切；关联字段相邻"
+  },
+  {
+    "batch": "B02",
+    "route": "/sample/records",
+    "page": "样品登记",
+    "id": "B06",
+    "action": "查看帮助文字、placeholder、状态和禁用态",
+    "expected": "正常文字可读，禁用态单独区分。普通文字对比度以4.5:1为检查目标；记录实际颜色、背景和透明度，不凭截图猜数值"
+  },
+  {
+    "batch": "B02",
+    "route": "/sample/records",
+    "page": "样品登记",
+    "id": "B07",
+    "action": "查看复选框、单选框、开关与标签",
+    "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查"
+  },
+  {
+    "batch": "B02",
+    "route": "/sample/records",
+    "page": "样品登记",
+    "id": "B08",
+    "action": "用正常长度及较长测试文字观察字段/表格",
+    "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式"
+  },
+  {
+    "batch": "B02",
+    "route": "/sample/records",
+    "page": "样品登记",
+    "id": "F01",
+    "action": "对照同一记录的首页、列表、详情、提醒",
+    "expected": "状态、负责人、截止时间和逾期标签一致；时区与自然日含义明确"
+  },
+  {
+    "batch": "B02",
+    "route": "/sample/records",
+    "page": "样品登记",
+    "id": "F02",
+    "action": "对照汇总与明细",
+    "expected": "件数、剩余数量、余额、图片数口径一致；已完成任务不误计为待处理，筛选范围明确"
+  },
+  {
+    "batch": "B02",
+    "route": "/sample/records",
+    "page": "样品登记",
+    "id": "F03",
+    "action": "用页面现有金额核算比例、单位和舍入",
+    "expected": "比例只转换一次；百分号、币种和小数位正确；不同币种不无说明相加"
+  },
+  {
+    "batch": "B02",
+    "route": "/sample/records",
+    "page": "样品登记",
+    "id": "F04",
+    "action": "查看异常数据展示",
+    "expected": "超额/负值等异常得到一致解释；不在一处显示负数、另一处截成0。不得为了测试再次制造异常账务"
+  },
+  {
+    "batch": "B02",
+    "route": "/sample/records",
+    "page": "样品登记",
+    "id": "G02",
+    "action": "手机下测主要按钮、图标按钮和删除/关闭入口",
+    "expected": "按项目规范检查实际点击区域至少44×44px；不把图标尺寸当作点击区域；检查中心命中和遮挡"
+  },
+  {
+    "batch": "B02",
+    "route": "/sample/requests",
+    "page": "打样管理",
+    "id": "B01",
+    "action": "对照同一工具栏的输入、选择、日期、按钮",
+    "expected": "同类控件高度与上下边缘一致；差异有明确设计目的；不能只检查外框而忽略内容"
+  },
+  {
+    "batch": "B02",
+    "route": "/sample/requests",
+    "page": "打样管理",
+    "id": "B02",
+    "action": "查看普通、聚焦、填写后的控件内容",
+    "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下"
+  },
+  {
+    "batch": "B02",
+    "route": "/sample/requests",
+    "page": "打样管理",
+    "id": "B03",
+    "action": "查看数字+单位、百分号、搜索前缀等组合控件",
+    "expected": "只有清晰完整的外框，无框套框、双重圆角或不协调的接缝；后缀不会挤压数值"
+  },
+  {
+    "batch": "B02",
+    "route": "/sample/requests",
+    "page": "打样管理",
+    "id": "B04",
+    "action": "检查字段宽度和按钮宽度",
+    "expected": "字段按内容与布局分配；按钮不被无意拉成长条，也不因等分导致文字裁切；关联字段相邻"
+  },
+  {
+    "batch": "B02",
+    "route": "/sample/requests",
+    "page": "打样管理",
+    "id": "B06",
+    "action": "查看帮助文字、placeholder、状态和禁用态",
+    "expected": "正常文字可读，禁用态单独区分。普通文字对比度以4.5:1为检查目标；记录实际颜色、背景和透明度，不凭截图猜数值"
+  },
+  {
+    "batch": "B02",
+    "route": "/sample/requests",
+    "page": "打样管理",
+    "id": "B07",
+    "action": "查看复选框、单选框、开关与标签",
+    "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查"
+  },
+  {
+    "batch": "B02",
+    "route": "/sample/requests",
+    "page": "打样管理",
+    "id": "B08",
+    "action": "用正常长度及较长测试文字观察字段/表格",
+    "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式"
+  },
+  {
+    "batch": "B02",
+    "route": "/sample/requests",
+    "page": "打样管理",
+    "id": "F01",
+    "action": "对照同一记录的首页、列表、详情、提醒",
+    "expected": "状态、负责人、截止时间和逾期标签一致；时区与自然日含义明确"
+  },
+  {
+    "batch": "B02",
+    "route": "/sample/requests",
+    "page": "打样管理",
+    "id": "F02",
+    "action": "对照汇总与明细",
+    "expected": "件数、剩余数量、余额、图片数口径一致；已完成任务不误计为待处理，筛选范围明确"
+  },
+  {
+    "batch": "B02",
+    "route": "/sample/requests",
+    "page": "打样管理",
+    "id": "F03",
+    "action": "用页面现有金额核算比例、单位和舍入",
+    "expected": "比例只转换一次；百分号、币种和小数位正确；不同币种不无说明相加"
+  },
+  {
+    "batch": "B02",
+    "route": "/sample/requests",
+    "page": "打样管理",
+    "id": "F04",
+    "action": "查看异常数据展示",
+    "expected": "超额/负值等异常得到一致解释；不在一处显示负数、另一处截成0。不得为了测试再次制造异常账务"
+  },
+  {
+    "batch": "B02",
+    "route": "/sample/requests",
+    "page": "打样管理",
+    "id": "G02",
+    "action": "手机下测主要按钮、图标按钮和删除/关闭入口",
+    "expected": "按项目规范检查实际点击区域至少44×44px；不把图标尺寸当作点击区域；检查中心命中和遮挡"
+  },
+  {
+    "batch": "B02",
+    "route": "/sample/deliveries",
+    "page": "寄样管理",
+    "id": "B01",
+    "action": "对照同一工具栏的输入、选择、日期、按钮",
+    "expected": "同类控件高度与上下边缘一致；差异有明确设计目的；不能只检查外框而忽略内容"
+  },
+  {
+    "batch": "B02",
+    "route": "/sample/deliveries",
+    "page": "寄样管理",
+    "id": "B02",
+    "action": "查看普通、聚焦、填写后的控件内容",
+    "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下"
+  },
+  {
+    "batch": "B02",
+    "route": "/sample/deliveries",
+    "page": "寄样管理",
+    "id": "B03",
+    "action": "查看数字+单位、百分号、搜索前缀等组合控件",
+    "expected": "只有清晰完整的外框，无框套框、双重圆角或不协调的接缝；后缀不会挤压数值"
+  },
+  {
+    "batch": "B02",
+    "route": "/sample/deliveries",
+    "page": "寄样管理",
+    "id": "B04",
+    "action": "检查字段宽度和按钮宽度",
+    "expected": "字段按内容与布局分配；按钮不被无意拉成长条，也不因等分导致文字裁切；关联字段相邻"
+  },
+  {
+    "batch": "B02",
+    "route": "/sample/deliveries",
+    "page": "寄样管理",
+    "id": "B06",
+    "action": "查看帮助文字、placeholder、状态和禁用态",
+    "expected": "正常文字可读，禁用态单独区分。普通文字对比度以4.5:1为检查目标；记录实际颜色、背景和透明度，不凭截图猜数值"
+  },
+  {
+    "batch": "B02",
+    "route": "/sample/deliveries",
+    "page": "寄样管理",
+    "id": "B07",
+    "action": "查看复选框、单选框、开关与标签",
+    "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查"
+  },
+  {
+    "batch": "B02",
+    "route": "/sample/deliveries",
+    "page": "寄样管理",
+    "id": "B08",
+    "action": "用正常长度及较长测试文字观察字段/表格",
+    "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式"
+  },
+  {
+    "batch": "B02",
+    "route": "/sample/deliveries",
+    "page": "寄样管理",
+    "id": "D06",
+    "action": "滚动长表单和多段操作区",
+    "expected": "所有字段、帮助文字和每段按钮可达；固定标题/底栏不遮住最终可操作内容"
+  },
+  {
+    "batch": "B02",
+    "route": "/sample/deliveries",
+    "page": "寄样管理",
+    "id": "F01",
+    "action": "对照同一记录的首页、列表、详情、提醒",
+    "expected": "状态、负责人、截止时间和逾期标签一致；时区与自然日含义明确"
+  },
+  {
+    "batch": "B02",
+    "route": "/sample/deliveries",
+    "page": "寄样管理",
+    "id": "F02",
+    "action": "对照汇总与明细",
+    "expected": "件数、剩余数量、余额、图片数口径一致；已完成任务不误计为待处理，筛选范围明确"
+  },
+  {
+    "batch": "B02",
+    "route": "/sample/deliveries",
+    "page": "寄样管理",
+    "id": "F03",
+    "action": "用页面现有金额核算比例、单位和舍入",
+    "expected": "比例只转换一次；百分号、币种和小数位正确；不同币种不无说明相加"
+  },
+  {
+    "batch": "B02",
+    "route": "/sample/deliveries",
+    "page": "寄样管理",
+    "id": "F04",
+    "action": "查看异常数据展示",
+    "expected": "超额/负值等异常得到一致解释；不在一处显示负数、另一处截成0。不得为了测试再次制造异常账务"
+  },
+  {
+    "batch": "B02",
+    "route": "/sample/deliveries",
+    "page": "寄样管理",
+    "id": "G02",
+    "action": "手机下测主要按钮、图标按钮和删除/关闭入口",
+    "expected": "按项目规范检查实际点击区域至少44×44px；不把图标尺寸当作点击区域；检查中心命中和遮挡"
+  },
+  {
+    "batch": "B02",
+    "route": "/warehouse/inbound-orders",
+    "page": "入仓",
+    "id": "B01",
+    "action": "对照同一工具栏的输入、选择、日期、按钮",
+    "expected": "同类控件高度与上下边缘一致；差异有明确设计目的；不能只检查外框而忽略内容"
+  },
+  {
+    "batch": "B02",
+    "route": "/warehouse/inbound-orders",
+    "page": "入仓",
+    "id": "B02",
+    "action": "查看普通、聚焦、填写后的控件内容",
+    "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下"
+  },
+  {
+    "batch": "B02",
+    "route": "/warehouse/inbound-orders",
+    "page": "入仓",
+    "id": "B03",
+    "action": "查看数字+单位、百分号、搜索前缀等组合控件",
+    "expected": "只有清晰完整的外框，无框套框、双重圆角或不协调的接缝；后缀不会挤压数值"
+  },
+  {
+    "batch": "B02",
+    "route": "/warehouse/inbound-orders",
+    "page": "入仓",
+    "id": "B04",
+    "action": "检查字段宽度和按钮宽度",
+    "expected": "字段按内容与布局分配；按钮不被无意拉成长条，也不因等分导致文字裁切；关联字段相邻"
+  },
+  {
+    "batch": "B02",
+    "route": "/warehouse/inbound-orders",
+    "page": "入仓",
+    "id": "B06",
+    "action": "查看帮助文字、placeholder、状态和禁用态",
+    "expected": "正常文字可读，禁用态单独区分。普通文字对比度以4.5:1为检查目标；记录实际颜色、背景和透明度，不凭截图猜数值"
+  },
+  {
+    "batch": "B02",
+    "route": "/warehouse/inbound-orders",
+    "page": "入仓",
+    "id": "B07",
+    "action": "查看复选框、单选框、开关与标签",
+    "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查"
+  },
+  {
+    "batch": "B02",
+    "route": "/warehouse/inbound-orders",
+    "page": "入仓",
+    "id": "B08",
+    "action": "用正常长度及较长测试文字观察字段/表格",
+    "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式"
+  },
+  {
+    "batch": "B02",
+    "route": "/warehouse/inbound-orders",
+    "page": "入仓",
+    "id": "D02",
+    "action": "按业务名称或编号选择关联资料",
+    "expected": "无需用户手填内部ID；名称、规格、单位等正确带出；不能把仅显示选择器当作回填已验证"
+  },
+  {
+    "batch": "B02",
+    "route": "/warehouse/inbound-orders",
+    "page": "入仓",
+    "id": "D03",
+    "action": "切换关联对象、清空选择",
+    "expected": "旧对象的派生字段随之更新或清空；不会留下上一客户/商品的资料"
+  },
+  {
+    "batch": "B02",
+    "route": "/warehouse/inbound-orders",
+    "page": "入仓",
+    "id": "D06",
+    "action": "滚动长表单和多段操作区",
+    "expected": "所有字段、帮助文字和每段按钮可达；固定标题/底栏不遮住最终可操作内容"
+  },
+  {
+    "batch": "B02",
+    "route": "/warehouse/inbound-orders",
+    "page": "入仓",
+    "id": "F01",
+    "action": "对照同一记录的首页、列表、详情、提醒",
+    "expected": "状态、负责人、截止时间和逾期标签一致；时区与自然日含义明确"
+  },
+  {
+    "batch": "B02",
+    "route": "/warehouse/inbound-orders",
+    "page": "入仓",
+    "id": "F02",
+    "action": "对照汇总与明细",
+    "expected": "件数、剩余数量、余额、图片数口径一致；已完成任务不误计为待处理，筛选范围明确"
+  },
+  {
+    "batch": "B02",
+    "route": "/warehouse/inbound-orders",
+    "page": "入仓",
+    "id": "F03",
+    "action": "用页面现有金额核算比例、单位和舍入",
+    "expected": "比例只转换一次；百分号、币种和小数位正确；不同币种不无说明相加"
+  },
+  {
+    "batch": "B02",
+    "route": "/warehouse/inbound-orders",
+    "page": "入仓",
+    "id": "F04",
+    "action": "查看异常数据展示",
+    "expected": "超额/负值等异常得到一致解释；不在一处显示负数、另一处截成0。不得为了测试再次制造异常账务"
+  },
+  {
+    "batch": "B02",
+    "route": "/warehouse/inbound-orders",
+    "page": "入仓",
+    "id": "G02",
+    "action": "手机下测主要按钮、图标按钮和删除/关闭入口",
+    "expected": "按项目规范检查实际点击区域至少44×44px；不把图标尺寸当作点击区域；检查中心命中和遮挡"
+  },
+  {
+    "batch": "B02",
+    "route": "/warehouse/inbound-plans",
+    "page": "入库计划",
+    "id": "A03",
+    "action": "区分列表统计与单条详情",
+    "expected": "统计注明范围、单位；全库数、筛选结果数、当前对象数不混用，例如有图商品件数与图片张数"
+  },
+  {
+    "batch": "B02",
+    "route": "/warehouse/inbound-plans",
+    "page": "入库计划",
+    "id": "B02",
+    "action": "查看普通、聚焦、填写后的控件内容",
+    "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下"
+  },
+  {
+    "batch": "B02",
+    "route": "/warehouse/inbound-plans",
+    "page": "入库计划",
+    "id": "B03",
+    "action": "查看数字+单位、百分号、搜索前缀等组合控件",
+    "expected": "只有清晰完整的外框，无框套框、双重圆角或不协调的接缝；后缀不会挤压数值"
+  },
+  {
+    "batch": "B02",
+    "route": "/warehouse/inbound-plans",
+    "page": "入库计划",
+    "id": "B04",
+    "action": "检查字段宽度和按钮宽度",
+    "expected": "字段按内容与布局分配；按钮不被无意拉成长条，也不因等分导致文字裁切；关联字段相邻"
+  },
+  {
+    "batch": "B02",
+    "route": "/warehouse/inbound-plans",
+    "page": "入库计划",
+    "id": "B06",
+    "action": "查看帮助文字、placeholder、状态和禁用态",
+    "expected": "正常文字可读，禁用态单独区分。普通文字对比度以4.5:1为检查目标；记录实际颜色、背景和透明度，不凭截图猜数值"
+  },
+  {
+    "batch": "B02",
+    "route": "/warehouse/inbound-plans",
+    "page": "入库计划",
+    "id": "B07",
+    "action": "查看复选框、单选框、开关与标签",
+    "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查"
+  },
+  {
+    "batch": "B02",
+    "route": "/warehouse/inbound-plans",
+    "page": "入库计划",
+    "id": "B08",
+    "action": "用正常长度及较长测试文字观察字段/表格",
+    "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式"
+  },
+  {
+    "batch": "B02",
+    "route": "/warehouse/inbound-plans",
+    "page": "入库计划",
+    "id": "D02",
+    "action": "按业务名称或编号选择关联资料",
+    "expected": "无需用户手填内部ID；名称、规格、单位等正确带出；不能把仅显示选择器当作回填已验证"
+  },
+  {
+    "batch": "B02",
+    "route": "/warehouse/inbound-plans",
+    "page": "入库计划",
+    "id": "D03",
+    "action": "切换关联对象、清空选择",
+    "expected": "旧对象的派生字段随之更新或清空；不会留下上一客户/商品的资料"
+  },
+  {
+    "batch": "B02",
+    "route": "/warehouse/inbound-plans",
+    "page": "入库计划",
+    "id": "F01",
+    "action": "对照同一记录的首页、列表、详情、提醒",
+    "expected": "状态、负责人、截止时间和逾期标签一致；时区与自然日含义明确"
+  },
+  {
+    "batch": "B02",
+    "route": "/warehouse/inbound-plans",
+    "page": "入库计划",
+    "id": "F02",
+    "action": "对照汇总与明细",
+    "expected": "件数、剩余数量、余额、图片数口径一致；已完成任务不误计为待处理，筛选范围明确"
+  },
+  {
+    "batch": "B02",
+    "route": "/warehouse/inbound-plans",
+    "page": "入库计划",
+    "id": "F03",
+    "action": "用页面现有金额核算比例、单位和舍入",
+    "expected": "比例只转换一次；百分号、币种和小数位正确；不同币种不无说明相加"
+  },
+  {
+    "batch": "B02",
+    "route": "/warehouse/inbound-plans",
+    "page": "入库计划",
+    "id": "F04",
+    "action": "查看异常数据展示",
+    "expected": "超额/负值等异常得到一致解释；不在一处显示负数、另一处截成0。不得为了测试再次制造异常账务"
+  },
+  {
+    "batch": "B02",
+    "route": "/warehouse/inbound-plans",
+    "page": "入库计划",
+    "id": "G02",
+    "action": "手机下测主要按钮、图标按钮和删除/关闭入口",
+    "expected": "按项目规范检查实际点击区域至少44×44px；不把图标尺寸当作点击区域；检查中心命中和遮挡"
+  },
+  {
+    "batch": "B02",
+    "route": "/warehouse/outbound-plans",
+    "page": "出库计划",
+    "id": "A03",
+    "action": "区分列表统计与单条详情",
+    "expected": "统计注明范围、单位；全库数、筛选结果数、当前对象数不混用，例如有图商品件数与图片张数"
+  },
+  {
+    "batch": "B02",
+    "route": "/warehouse/outbound-plans",
+    "page": "出库计划",
+    "id": "B02",
+    "action": "查看普通、聚焦、填写后的控件内容",
+    "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下"
+  },
+  {
+    "batch": "B02",
+    "route": "/warehouse/outbound-plans",
+    "page": "出库计划",
+    "id": "B03",
+    "action": "查看数字+单位、百分号、搜索前缀等组合控件",
+    "expected": "只有清晰完整的外框，无框套框、双重圆角或不协调的接缝；后缀不会挤压数值"
+  },
+  {
+    "batch": "B02",
+    "route": "/warehouse/outbound-plans",
+    "page": "出库计划",
+    "id": "B04",
+    "action": "检查字段宽度和按钮宽度",
+    "expected": "字段按内容与布局分配；按钮不被无意拉成长条，也不因等分导致文字裁切；关联字段相邻"
+  },
+  {
+    "batch": "B02",
+    "route": "/warehouse/outbound-plans",
+    "page": "出库计划",
+    "id": "B06",
+    "action": "查看帮助文字、placeholder、状态和禁用态",
+    "expected": "正常文字可读，禁用态单独区分。普通文字对比度以4.5:1为检查目标；记录实际颜色、背景和透明度，不凭截图猜数值"
+  },
+  {
+    "batch": "B02",
+    "route": "/warehouse/outbound-plans",
+    "page": "出库计划",
+    "id": "B07",
+    "action": "查看复选框、单选框、开关与标签",
+    "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查"
+  },
+  {
+    "batch": "B02",
+    "route": "/warehouse/outbound-plans",
+    "page": "出库计划",
+    "id": "B08",
+    "action": "用正常长度及较长测试文字观察字段/表格",
+    "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式"
+  },
+  {
+    "batch": "B02",
+    "route": "/warehouse/outbound-plans",
+    "page": "出库计划",
+    "id": "D02",
+    "action": "按业务名称或编号选择关联资料",
+    "expected": "无需用户手填内部ID；名称、规格、单位等正确带出；不能把仅显示选择器当作回填已验证"
+  },
+  {
+    "batch": "B02",
+    "route": "/warehouse/outbound-plans",
+    "page": "出库计划",
+    "id": "D03",
+    "action": "切换关联对象、清空选择",
+    "expected": "旧对象的派生字段随之更新或清空；不会留下上一客户/商品的资料"
+  },
+  {
+    "batch": "B02",
+    "route": "/warehouse/outbound-plans",
+    "page": "出库计划",
+    "id": "F01",
+    "action": "对照同一记录的首页、列表、详情、提醒",
+    "expected": "状态、负责人、截止时间和逾期标签一致；时区与自然日含义明确"
+  },
+  {
+    "batch": "B02",
+    "route": "/warehouse/outbound-plans",
+    "page": "出库计划",
+    "id": "F02",
+    "action": "对照汇总与明细",
+    "expected": "件数、剩余数量、余额、图片数口径一致；已完成任务不误计为待处理，筛选范围明确"
+  },
+  {
+    "batch": "B02",
+    "route": "/warehouse/outbound-plans",
+    "page": "出库计划",
+    "id": "F03",
+    "action": "用页面现有金额核算比例、单位和舍入",
+    "expected": "比例只转换一次；百分号、币种和小数位正确；不同币种不无说明相加"
+  },
+  {
+    "batch": "B02",
+    "route": "/warehouse/outbound-plans",
+    "page": "出库计划",
+    "id": "F04",
+    "action": "查看异常数据展示",
+    "expected": "超额/负值等异常得到一致解释；不在一处显示负数、另一处截成0。不得为了测试再次制造异常账务"
+  },
+  {
+    "batch": "B02",
+    "route": "/warehouse/outbound-plans",
+    "page": "出库计划",
+    "id": "G02",
+    "action": "手机下测主要按钮、图标按钮和删除/关闭入口",
+    "expected": "按项目规范检查实际点击区域至少44×44px；不把图标尺寸当作点击区域；检查中心命中和遮挡"
+  },
+  {
+    "batch": "B02",
+    "route": "/warehouse/outbound-orders",
+    "page": "货物出库",
+    "id": "B01",
+    "action": "对照同一工具栏的输入、选择、日期、按钮",
+    "expected": "同类控件高度与上下边缘一致；差异有明确设计目的；不能只检查外框而忽略内容"
+  },
+  {
+    "batch": "B02",
+    "route": "/warehouse/outbound-orders",
+    "page": "货物出库",
+    "id": "B02",
+    "action": "查看普通、聚焦、填写后的控件内容",
+    "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下"
+  },
+  {
+    "batch": "B02",
+    "route": "/warehouse/outbound-orders",
+    "page": "货物出库",
+    "id": "B03",
+    "action": "查看数字+单位、百分号、搜索前缀等组合控件",
+    "expected": "只有清晰完整的外框，无框套框、双重圆角或不协调的接缝；后缀不会挤压数值"
+  },
+  {
+    "batch": "B02",
+    "route": "/warehouse/outbound-orders",
+    "page": "货物出库",
+    "id": "B04",
+    "action": "检查字段宽度和按钮宽度",
+    "expected": "字段按内容与布局分配；按钮不被无意拉成长条，也不因等分导致文字裁切；关联字段相邻"
+  },
+  {
+    "batch": "B02",
+    "route": "/warehouse/outbound-orders",
+    "page": "货物出库",
+    "id": "B06",
+    "action": "查看帮助文字、placeholder、状态和禁用态",
+    "expected": "正常文字可读，禁用态单独区分。普通文字对比度以4.5:1为检查目标；记录实际颜色、背景和透明度，不凭截图猜数值"
+  },
+  {
+    "batch": "B02",
+    "route": "/warehouse/outbound-orders",
+    "page": "货物出库",
+    "id": "B07",
+    "action": "查看复选框、单选框、开关与标签",
+    "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查"
+  },
+  {
+    "batch": "B02",
+    "route": "/warehouse/outbound-orders",
+    "page": "货物出库",
+    "id": "B08",
+    "action": "用正常长度及较长测试文字观察字段/表格",
+    "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式"
+  },
+  {
+    "batch": "B02",
+    "route": "/warehouse/outbound-orders",
+    "page": "货物出库",
+    "id": "D02",
+    "action": "按业务名称或编号选择关联资料",
+    "expected": "无需用户手填内部ID；名称、规格、单位等正确带出；不能把仅显示选择器当作回填已验证"
+  },
+  {
+    "batch": "B02",
+    "route": "/warehouse/outbound-orders",
+    "page": "货物出库",
+    "id": "D03",
+    "action": "切换关联对象、清空选择",
+    "expected": "旧对象的派生字段随之更新或清空；不会留下上一客户/商品的资料"
+  },
+  {
+    "batch": "B02",
+    "route": "/warehouse/outbound-orders",
+    "page": "货物出库",
+    "id": "D06",
+    "action": "滚动长表单和多段操作区",
+    "expected": "所有字段、帮助文字和每段按钮可达；固定标题/底栏不遮住最终可操作内容"
+  },
+  {
+    "batch": "B02",
+    "route": "/warehouse/outbound-orders",
+    "page": "货物出库",
+    "id": "F01",
+    "action": "对照同一记录的首页、列表、详情、提醒",
+    "expected": "状态、负责人、截止时间和逾期标签一致；时区与自然日含义明确"
+  },
+  {
+    "batch": "B02",
+    "route": "/warehouse/outbound-orders",
+    "page": "货物出库",
+    "id": "F02",
+    "action": "对照汇总与明细",
+    "expected": "件数、剩余数量、余额、图片数口径一致；已完成任务不误计为待处理，筛选范围明确"
+  },
+  {
+    "batch": "B02",
+    "route": "/warehouse/outbound-orders",
+    "page": "货物出库",
+    "id": "F03",
+    "action": "用页面现有金额核算比例、单位和舍入",
+    "expected": "比例只转换一次；百分号、币种和小数位正确；不同币种不无说明相加"
+  },
+  {
+    "batch": "B02",
+    "route": "/warehouse/outbound-orders",
+    "page": "货物出库",
+    "id": "F04",
+    "action": "查看异常数据展示",
+    "expected": "超额/负值等异常得到一致解释；不在一处显示负数、另一处截成0。不得为了测试再次制造异常账务"
+  },
+  {
+    "batch": "B02",
+    "route": "/warehouse/outbound-orders",
+    "page": "货物出库",
+    "id": "G02",
+    "action": "手机下测主要按钮、图标按钮和删除/关闭入口",
+    "expected": "按项目规范检查实际点击区域至少44×44px；不把图标尺寸当作点击区域；检查中心命中和遮挡"
+  },
+  {
+    "batch": "B02",
+    "route": "/warehouse/stocktakes",
+    "page": "库存盘点",
+    "id": "A03",
+    "action": "区分列表统计与单条详情",
+    "expected": "统计注明范围、单位；全库数、筛选结果数、当前对象数不混用，例如有图商品件数与图片张数"
+  },
+  {
+    "batch": "B02",
+    "route": "/warehouse/stocktakes",
+    "page": "库存盘点",
+    "id": "B01",
+    "action": "对照同一工具栏的输入、选择、日期、按钮",
+    "expected": "同类控件高度与上下边缘一致；差异有明确设计目的；不能只检查外框而忽略内容"
+  },
+  {
+    "batch": "B02",
+    "route": "/warehouse/stocktakes",
+    "page": "库存盘点",
+    "id": "B02",
+    "action": "查看普通、聚焦、填写后的控件内容",
+    "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下"
+  },
+  {
+    "batch": "B02",
+    "route": "/warehouse/stocktakes",
+    "page": "库存盘点",
+    "id": "B03",
+    "action": "查看数字+单位、百分号、搜索前缀等组合控件",
+    "expected": "只有清晰完整的外框，无框套框、双重圆角或不协调的接缝；后缀不会挤压数值"
+  },
+  {
+    "batch": "B02",
+    "route": "/warehouse/stocktakes",
+    "page": "库存盘点",
+    "id": "B04",
+    "action": "检查字段宽度和按钮宽度",
+    "expected": "字段按内容与布局分配；按钮不被无意拉成长条，也不因等分导致文字裁切；关联字段相邻"
+  },
+  {
+    "batch": "B02",
+    "route": "/warehouse/stocktakes",
+    "page": "库存盘点",
+    "id": "B05",
+    "action": "比较标题→说明→工具栏→表格间距",
+    "expected": "间距有统一层级；不出现上方大片空白、下方贴在一起的失衡布局"
+  },
+  {
+    "batch": "B02",
+    "route": "/warehouse/stocktakes",
+    "page": "库存盘点",
+    "id": "B06",
+    "action": "查看帮助文字、placeholder、状态和禁用态",
+    "expected": "正常文字可读，禁用态单独区分。普通文字对比度以4.5:1为检查目标；记录实际颜色、背景和透明度，不凭截图猜数值"
+  },
+  {
+    "batch": "B02",
+    "route": "/warehouse/stocktakes",
+    "page": "库存盘点",
+    "id": "B08",
+    "action": "用正常长度及较长测试文字观察字段/表格",
+    "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式"
+  },
+  {
+    "batch": "B02",
+    "route": "/warehouse/stocktakes",
+    "page": "库存盘点",
+    "id": "D02",
+    "action": "按业务名称或编号选择关联资料",
+    "expected": "无需用户手填内部ID；名称、规格、单位等正确带出；不能把仅显示选择器当作回填已验证"
+  },
+  {
+    "batch": "B02",
+    "route": "/warehouse/stocktakes",
+    "page": "库存盘点",
+    "id": "D03",
+    "action": "切换关联对象、清空选择",
+    "expected": "旧对象的派生字段随之更新或清空；不会留下上一客户/商品的资料"
+  },
+  {
+    "batch": "B02",
+    "route": "/warehouse/stocktakes",
+    "page": "库存盘点",
+    "id": "D06",
+    "action": "滚动长表单和多段操作区",
+    "expected": "所有字段、帮助文字和每段按钮可达；固定标题/底栏不遮住最终可操作内容"
+  },
+  {
+    "batch": "B02",
+    "route": "/warehouse/stocktakes",
+    "page": "库存盘点",
+    "id": "F01",
+    "action": "对照同一记录的首页、列表、详情、提醒",
+    "expected": "状态、负责人、截止时间和逾期标签一致；时区与自然日含义明确"
+  },
+  {
+    "batch": "B02",
+    "route": "/warehouse/stocktakes",
+    "page": "库存盘点",
+    "id": "F02",
+    "action": "对照汇总与明细",
+    "expected": "件数、剩余数量、余额、图片数口径一致；已完成任务不误计为待处理，筛选范围明确"
+  },
+  {
+    "batch": "B02",
+    "route": "/warehouse/stocktakes",
+    "page": "库存盘点",
+    "id": "F03",
+    "action": "用页面现有金额核算比例、单位和舍入",
+    "expected": "比例只转换一次；百分号、币种和小数位正确；不同币种不无说明相加"
+  },
+  {
+    "batch": "B02",
+    "route": "/warehouse/stocktakes",
+    "page": "库存盘点",
+    "id": "F04",
+    "action": "查看异常数据展示",
+    "expected": "超额/负值等异常得到一致解释；不在一处显示负数、另一处截成0。不得为了测试再次制造异常账务"
+  },
+  {
+    "batch": "B02",
+    "route": "/warehouse/stocktakes",
+    "page": "库存盘点",
+    "id": "G02",
+    "action": "手机下测主要按钮、图标按钮和删除/关闭入口",
+    "expected": "按项目规范检查实际点击区域至少44×44px；不把图标尺寸当作点击区域；检查中心命中和遮挡"
+  },
+  {
+    "batch": "B03",
+    "route": "/",
+    "page": "工作台",
+    "id": "A03",
+    "action": "区分列表统计与单条详情",
+    "expected": "统计注明范围、单位；全库数、筛选结果数、当前对象数不混用，例如有图商品件数与图片张数"
+  },
+  {
+    "batch": "B03",
+    "route": "/",
+    "page": "工作台",
+    "id": "B01",
+    "action": "对照同一工具栏的输入、选择、日期、按钮",
+    "expected": "同类控件高度与上下边缘一致；差异有明确设计目的；不能只检查外框而忽略内容"
+  },
+  {
+    "batch": "B03",
+    "route": "/",
+    "page": "工作台",
+    "id": "B02",
+    "action": "查看普通、聚焦、填写后的控件内容",
+    "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下"
+  },
+  {
+    "batch": "B03",
+    "route": "/",
+    "page": "工作台",
+    "id": "B03",
+    "action": "查看数字+单位、百分号、搜索前缀等组合控件",
+    "expected": "只有清晰完整的外框，无框套框、双重圆角或不协调的接缝；后缀不会挤压数值"
+  },
+  {
+    "batch": "B03",
+    "route": "/",
+    "page": "工作台",
+    "id": "B04",
+    "action": "检查字段宽度和按钮宽度",
+    "expected": "字段按内容与布局分配；按钮不被无意拉成长条，也不因等分导致文字裁切；关联字段相邻"
+  },
+  {
+    "batch": "B03",
+    "route": "/",
+    "page": "工作台",
+    "id": "B05",
+    "action": "比较标题→说明→工具栏→表格间距",
+    "expected": "间距有统一层级；不出现上方大片空白、下方贴在一起的失衡布局"
+  },
+  {
+    "batch": "B03",
+    "route": "/",
+    "page": "工作台",
+    "id": "B06",
+    "action": "查看帮助文字、placeholder、状态和禁用态",
+    "expected": "正常文字可读，禁用态单独区分。普通文字对比度以4.5:1为检查目标；记录实际颜色、背景和透明度，不凭截图猜数值"
+  },
+  {
+    "batch": "B03",
+    "route": "/",
+    "page": "工作台",
+    "id": "B07",
+    "action": "查看复选框、单选框、开关与标签",
+    "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查"
+  },
+  {
+    "batch": "B03",
+    "route": "/",
+    "page": "工作台",
+    "id": "B08",
+    "action": "用正常长度及较长测试文字观察字段/表格",
+    "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式"
+  },
+  {
+    "batch": "B03",
+    "route": "/",
+    "page": "工作台",
+    "id": "D06",
+    "action": "滚动长表单和多段操作区",
+    "expected": "所有字段、帮助文字和每段按钮可达；固定标题/底栏不遮住最终可操作内容"
+  },
+  {
+    "batch": "B03",
+    "route": "/",
+    "page": "工作台",
+    "id": "F01",
+    "action": "对照同一记录的首页、列表、详情、提醒",
+    "expected": "状态、负责人、截止时间和逾期标签一致；时区与自然日含义明确"
+  },
+  {
+    "batch": "B03",
+    "route": "/",
+    "page": "工作台",
+    "id": "F02",
+    "action": "对照汇总与明细",
+    "expected": "件数、剩余数量、余额、图片数口径一致；已完成任务不误计为待处理，筛选范围明确"
+  },
+  {
+    "batch": "B03",
+    "route": "/",
+    "page": "工作台",
+    "id": "F03",
+    "action": "用页面现有金额核算比例、单位和舍入",
+    "expected": "比例只转换一次；百分号、币种和小数位正确；不同币种不无说明相加"
+  },
+  {
+    "batch": "B03",
+    "route": "/",
+    "page": "工作台",
+    "id": "F04",
+    "action": "查看异常数据展示",
+    "expected": "超额/负值等异常得到一致解释；不在一处显示负数、另一处截成0。不得为了测试再次制造异常账务"
+  },
+  {
+    "batch": "B03",
+    "route": "/",
+    "page": "工作台",
+    "id": "G02",
+    "action": "手机下测主要按钮、图标按钮和删除/关闭入口",
+    "expected": "按项目规范检查实际点击区域至少44×44px；不把图标尺寸当作点击区域；检查中心命中和遮挡"
+  },
+  {
+    "batch": "B03",
+    "route": "/finance",
+    "page": "财务摘要父入口",
+    "id": "F04",
+    "action": "查看异常数据展示",
+    "expected": "超额/负值等异常得到一致解释；不在一处显示负数、另一处截成0。不得为了测试再次制造异常账务"
+  },
+  {
+    "batch": "B03",
+    "route": "/finance/overview",
+    "page": "经营总览",
+    "id": "A03",
+    "action": "区分列表统计与单条详情",
+    "expected": "统计注明范围、单位；全库数、筛选结果数、当前对象数不混用，例如有图商品件数与图片张数"
+  },
+  {
+    "batch": "B03",
+    "route": "/finance/overview",
+    "page": "经营总览",
+    "id": "F01",
+    "action": "对照同一记录的首页、列表、详情、提醒",
+    "expected": "状态、负责人、截止时间和逾期标签一致；时区与自然日含义明确"
+  },
+  {
+    "batch": "B03",
+    "route": "/finance/overview",
+    "page": "经营总览",
+    "id": "F04",
+    "action": "查看异常数据展示",
+    "expected": "超额/负值等异常得到一致解释；不在一处显示负数、另一处截成0。不得为了测试再次制造异常账务"
+  },
+  {
+    "batch": "B03",
+    "route": "/finance/receipts",
+    "page": "收款管理",
+    "id": "A03",
+    "action": "区分列表统计与单条详情",
+    "expected": "统计注明范围、单位；全库数、筛选结果数、当前对象数不混用，例如有图商品件数与图片张数"
+  },
+  {
+    "batch": "B03",
+    "route": "/finance/receipts",
+    "page": "收款管理",
+    "id": "B01",
+    "action": "对照同一工具栏的输入、选择、日期、按钮",
+    "expected": "同类控件高度与上下边缘一致；差异有明确设计目的；不能只检查外框而忽略内容"
+  },
+  {
+    "batch": "B03",
+    "route": "/finance/receipts",
+    "page": "收款管理",
+    "id": "B02",
+    "action": "查看普通、聚焦、填写后的控件内容",
+    "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下"
+  },
+  {
+    "batch": "B03",
+    "route": "/finance/receipts",
+    "page": "收款管理",
+    "id": "B03",
+    "action": "查看数字+单位、百分号、搜索前缀等组合控件",
+    "expected": "只有清晰完整的外框，无框套框、双重圆角或不协调的接缝；后缀不会挤压数值"
+  },
+  {
+    "batch": "B03",
+    "route": "/finance/receipts",
+    "page": "收款管理",
+    "id": "B04",
+    "action": "检查字段宽度和按钮宽度",
+    "expected": "字段按内容与布局分配；按钮不被无意拉成长条，也不因等分导致文字裁切；关联字段相邻"
+  },
+  {
+    "batch": "B03",
+    "route": "/finance/receipts",
+    "page": "收款管理",
+    "id": "B05",
+    "action": "比较标题→说明→工具栏→表格间距",
+    "expected": "间距有统一层级；不出现上方大片空白、下方贴在一起的失衡布局"
+  },
+  {
+    "batch": "B03",
+    "route": "/finance/receipts",
+    "page": "收款管理",
+    "id": "B06",
+    "action": "查看帮助文字、placeholder、状态和禁用态",
+    "expected": "正常文字可读，禁用态单独区分。普通文字对比度以4.5:1为检查目标；记录实际颜色、背景和透明度，不凭截图猜数值"
+  },
+  {
+    "batch": "B03",
+    "route": "/finance/receipts",
+    "page": "收款管理",
+    "id": "B07",
+    "action": "查看复选框、单选框、开关与标签",
+    "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查"
+  },
+  {
+    "batch": "B03",
+    "route": "/finance/receipts",
+    "page": "收款管理",
+    "id": "B08",
+    "action": "用正常长度及较长测试文字观察字段/表格",
+    "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式"
+  },
+  {
+    "batch": "B03",
+    "route": "/finance/receipts",
+    "page": "收款管理",
+    "id": "F01",
+    "action": "对照同一记录的首页、列表、详情、提醒",
+    "expected": "状态、负责人、截止时间和逾期标签一致；时区与自然日含义明确"
+  },
+  {
+    "batch": "B03",
+    "route": "/finance/receipts",
+    "page": "收款管理",
+    "id": "F02",
+    "action": "对照汇总与明细",
+    "expected": "件数、剩余数量、余额、图片数口径一致；已完成任务不误计为待处理，筛选范围明确"
+  },
+  {
+    "batch": "B03",
+    "route": "/finance/receipts",
+    "page": "收款管理",
+    "id": "F03",
+    "action": "用页面现有金额核算比例、单位和舍入",
+    "expected": "比例只转换一次；百分号、币种和小数位正确；不同币种不无说明相加"
+  },
+  {
+    "batch": "B03",
+    "route": "/finance/receipts",
+    "page": "收款管理",
+    "id": "F04",
+    "action": "查看异常数据展示",
+    "expected": "超额/负值等异常得到一致解释；不在一处显示负数、另一处截成0。不得为了测试再次制造异常账务"
+  },
+  {
+    "batch": "B03",
+    "route": "/finance/receipts",
+    "page": "收款管理",
+    "id": "G02",
+    "action": "手机下测主要按钮、图标按钮和删除/关闭入口",
+    "expected": "按项目规范检查实际点击区域至少44×44px；不把图标尺寸当作点击区域；检查中心命中和遮挡"
+  },
+  {
+    "batch": "B03",
+    "route": "/finance/payments",
+    "page": "付款管理",
+    "id": "A03",
+    "action": "区分列表统计与单条详情",
+    "expected": "统计注明范围、单位；全库数、筛选结果数、当前对象数不混用，例如有图商品件数与图片张数"
+  },
+  {
+    "batch": "B03",
+    "route": "/finance/payments",
+    "page": "付款管理",
+    "id": "B01",
+    "action": "对照同一工具栏的输入、选择、日期、按钮",
+    "expected": "同类控件高度与上下边缘一致；差异有明确设计目的；不能只检查外框而忽略内容"
+  },
+  {
+    "batch": "B03",
+    "route": "/finance/payments",
+    "page": "付款管理",
+    "id": "B02",
+    "action": "查看普通、聚焦、填写后的控件内容",
+    "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下"
+  },
+  {
+    "batch": "B03",
+    "route": "/finance/payments",
+    "page": "付款管理",
+    "id": "B03",
+    "action": "查看数字+单位、百分号、搜索前缀等组合控件",
+    "expected": "只有清晰完整的外框，无框套框、双重圆角或不协调的接缝；后缀不会挤压数值"
+  },
+  {
+    "batch": "B03",
+    "route": "/finance/payments",
+    "page": "付款管理",
+    "id": "B04",
+    "action": "检查字段宽度和按钮宽度",
+    "expected": "字段按内容与布局分配；按钮不被无意拉成长条，也不因等分导致文字裁切；关联字段相邻"
+  },
+  {
+    "batch": "B03",
+    "route": "/finance/payments",
+    "page": "付款管理",
+    "id": "B06",
+    "action": "查看帮助文字、placeholder、状态和禁用态",
+    "expected": "正常文字可读，禁用态单独区分。普通文字对比度以4.5:1为检查目标；记录实际颜色、背景和透明度，不凭截图猜数值"
+  },
+  {
+    "batch": "B03",
+    "route": "/finance/payments",
+    "page": "付款管理",
+    "id": "B07",
+    "action": "查看复选框、单选框、开关与标签",
+    "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查"
+  },
+  {
+    "batch": "B03",
+    "route": "/finance/payments",
+    "page": "付款管理",
+    "id": "B08",
+    "action": "用正常长度及较长测试文字观察字段/表格",
+    "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式"
+  },
+  {
+    "batch": "B03",
+    "route": "/finance/payments",
+    "page": "付款管理",
+    "id": "F01",
+    "action": "对照同一记录的首页、列表、详情、提醒",
+    "expected": "状态、负责人、截止时间和逾期标签一致；时区与自然日含义明确"
+  },
+  {
+    "batch": "B03",
+    "route": "/finance/payments",
+    "page": "付款管理",
+    "id": "F02",
+    "action": "对照汇总与明细",
+    "expected": "件数、剩余数量、余额、图片数口径一致；已完成任务不误计为待处理，筛选范围明确"
+  },
+  {
+    "batch": "B03",
+    "route": "/finance/payments",
+    "page": "付款管理",
+    "id": "F03",
+    "action": "用页面现有金额核算比例、单位和舍入",
+    "expected": "比例只转换一次；百分号、币种和小数位正确；不同币种不无说明相加"
+  },
+  {
+    "batch": "B03",
+    "route": "/finance/payments",
+    "page": "付款管理",
+    "id": "F04",
+    "action": "查看异常数据展示",
+    "expected": "超额/负值等异常得到一致解释；不在一处显示负数、另一处截成0。不得为了测试再次制造异常账务"
+  },
+  {
+    "batch": "B03",
+    "route": "/finance/payments",
+    "page": "付款管理",
+    "id": "G02",
+    "action": "手机下测主要按钮、图标按钮和删除/关闭入口",
+    "expected": "按项目规范检查实际点击区域至少44×44px；不把图标尺寸当作点击区域；检查中心命中和遮挡"
+  },
+  {
+    "batch": "B03",
+    "route": "/finance/fees",
+    "page": "付费管理",
+    "id": "A03",
+    "action": "区分列表统计与单条详情",
+    "expected": "统计注明范围、单位；全库数、筛选结果数、当前对象数不混用，例如有图商品件数与图片张数"
+  },
+  {
+    "batch": "B03",
+    "route": "/finance/fees",
+    "page": "付费管理",
+    "id": "B01",
+    "action": "对照同一工具栏的输入、选择、日期、按钮",
+    "expected": "同类控件高度与上下边缘一致；差异有明确设计目的；不能只检查外框而忽略内容"
+  },
+  {
+    "batch": "B03",
+    "route": "/finance/fees",
+    "page": "付费管理",
+    "id": "B02",
+    "action": "查看普通、聚焦、填写后的控件内容",
+    "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下"
+  },
+  {
+    "batch": "B03",
+    "route": "/finance/fees",
+    "page": "付费管理",
+    "id": "B03",
+    "action": "查看数字+单位、百分号、搜索前缀等组合控件",
+    "expected": "只有清晰完整的外框，无框套框、双重圆角或不协调的接缝；后缀不会挤压数值"
+  },
+  {
+    "batch": "B03",
+    "route": "/finance/fees",
+    "page": "付费管理",
+    "id": "B04",
+    "action": "检查字段宽度和按钮宽度",
+    "expected": "字段按内容与布局分配；按钮不被无意拉成长条，也不因等分导致文字裁切；关联字段相邻"
+  },
+  {
+    "batch": "B03",
+    "route": "/finance/fees",
+    "page": "付费管理",
+    "id": "B06",
+    "action": "查看帮助文字、placeholder、状态和禁用态",
+    "expected": "正常文字可读，禁用态单独区分。普通文字对比度以4.5:1为检查目标；记录实际颜色、背景和透明度，不凭截图猜数值"
+  },
+  {
+    "batch": "B03",
+    "route": "/finance/fees",
+    "page": "付费管理",
+    "id": "B07",
+    "action": "查看复选框、单选框、开关与标签",
+    "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查"
+  },
+  {
+    "batch": "B03",
+    "route": "/finance/fees",
+    "page": "付费管理",
+    "id": "B08",
+    "action": "用正常长度及较长测试文字观察字段/表格",
+    "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式"
+  },
+  {
+    "batch": "B03",
+    "route": "/finance/fees",
+    "page": "付费管理",
+    "id": "F01",
+    "action": "对照同一记录的首页、列表、详情、提醒",
+    "expected": "状态、负责人、截止时间和逾期标签一致；时区与自然日含义明确"
+  },
+  {
+    "batch": "B03",
+    "route": "/finance/fees",
+    "page": "付费管理",
+    "id": "F02",
+    "action": "对照汇总与明细",
+    "expected": "件数、剩余数量、余额、图片数口径一致；已完成任务不误计为待处理，筛选范围明确"
+  },
+  {
+    "batch": "B03",
+    "route": "/finance/fees",
+    "page": "付费管理",
+    "id": "F03",
+    "action": "用页面现有金额核算比例、单位和舍入",
+    "expected": "比例只转换一次；百分号、币种和小数位正确；不同币种不无说明相加"
+  },
+  {
+    "batch": "B03",
+    "route": "/finance/fees",
+    "page": "付费管理",
+    "id": "F04",
+    "action": "查看异常数据展示",
+    "expected": "超额/负值等异常得到一致解释；不在一处显示负数、另一处截成0。不得为了测试再次制造异常账务"
+  },
+  {
+    "batch": "B03",
+    "route": "/finance/fees",
+    "page": "付费管理",
+    "id": "G02",
+    "action": "手机下测主要按钮、图标按钮和删除/关闭入口",
+    "expected": "按项目规范检查实际点击区域至少44×44px；不把图标尺寸当作点击区域；检查中心命中和遮挡"
+  },
+  {
+    "batch": "B03",
+    "route": "/finance/tax",
+    "page": "核销退税",
+    "id": "A03",
+    "action": "区分列表统计与单条详情",
+    "expected": "统计注明范围、单位；全库数、筛选结果数、当前对象数不混用，例如有图商品件数与图片张数"
+  },
+  {
+    "batch": "B03",
+    "route": "/finance/tax",
+    "page": "核销退税",
+    "id": "B01",
+    "action": "对照同一工具栏的输入、选择、日期、按钮",
+    "expected": "同类控件高度与上下边缘一致；差异有明确设计目的；不能只检查外框而忽略内容"
+  },
+  {
+    "batch": "B03",
+    "route": "/finance/tax",
+    "page": "核销退税",
+    "id": "B02",
+    "action": "查看普通、聚焦、填写后的控件内容",
+    "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下"
+  },
+  {
+    "batch": "B03",
+    "route": "/finance/tax",
+    "page": "核销退税",
+    "id": "B03",
+    "action": "查看数字+单位、百分号、搜索前缀等组合控件",
+    "expected": "只有清晰完整的外框，无框套框、双重圆角或不协调的接缝；后缀不会挤压数值"
+  },
+  {
+    "batch": "B03",
+    "route": "/finance/tax",
+    "page": "核销退税",
+    "id": "B04",
+    "action": "检查字段宽度和按钮宽度",
+    "expected": "字段按内容与布局分配；按钮不被无意拉成长条，也不因等分导致文字裁切；关联字段相邻"
+  },
+  {
+    "batch": "B03",
+    "route": "/finance/tax",
+    "page": "核销退税",
+    "id": "B06",
+    "action": "查看帮助文字、placeholder、状态和禁用态",
+    "expected": "正常文字可读，禁用态单独区分。普通文字对比度以4.5:1为检查目标；记录实际颜色、背景和透明度，不凭截图猜数值"
+  },
+  {
+    "batch": "B03",
+    "route": "/finance/tax",
+    "page": "核销退税",
+    "id": "B07",
+    "action": "查看复选框、单选框、开关与标签",
+    "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查"
+  },
+  {
+    "batch": "B03",
+    "route": "/finance/tax",
+    "page": "核销退税",
+    "id": "B08",
+    "action": "用正常长度及较长测试文字观察字段/表格",
+    "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式"
+  },
+  {
+    "batch": "B03",
+    "route": "/finance/tax",
+    "page": "核销退税",
+    "id": "D06",
+    "action": "滚动长表单和多段操作区",
+    "expected": "所有字段、帮助文字和每段按钮可达；固定标题/底栏不遮住最终可操作内容"
+  },
+  {
+    "batch": "B03",
+    "route": "/finance/tax",
+    "page": "核销退税",
+    "id": "F01",
+    "action": "对照同一记录的首页、列表、详情、提醒",
+    "expected": "状态、负责人、截止时间和逾期标签一致；时区与自然日含义明确"
+  },
+  {
+    "batch": "B03",
+    "route": "/finance/tax",
+    "page": "核销退税",
+    "id": "F02",
+    "action": "对照汇总与明细",
+    "expected": "件数、剩余数量、余额、图片数口径一致；已完成任务不误计为待处理，筛选范围明确"
+  },
+  {
+    "batch": "B03",
+    "route": "/finance/tax",
+    "page": "核销退税",
+    "id": "F03",
+    "action": "用页面现有金额核算比例、单位和舍入",
+    "expected": "比例只转换一次；百分号、币种和小数位正确；不同币种不无说明相加"
+  },
+  {
+    "batch": "B03",
+    "route": "/finance/tax",
+    "page": "核销退税",
+    "id": "F04",
+    "action": "查看异常数据展示",
+    "expected": "超额/负值等异常得到一致解释；不在一处显示负数、另一处截成0。不得为了测试再次制造异常账务"
+  },
+  {
+    "batch": "B03",
+    "route": "/finance/tax",
+    "page": "核销退税",
+    "id": "G02",
+    "action": "手机下测主要按钮、图标按钮和删除/关闭入口",
+    "expected": "按项目规范检查实际点击区域至少44×44px；不把图标尺寸当作点击区域；检查中心命中和遮挡"
+  },
+  {
+    "batch": "B03",
+    "route": "/finance/misc",
+    "page": "杂费管理",
+    "id": "A03",
+    "action": "区分列表统计与单条详情",
+    "expected": "统计注明范围、单位；全库数、筛选结果数、当前对象数不混用，例如有图商品件数与图片张数"
+  },
+  {
+    "batch": "B03",
+    "route": "/finance/misc",
+    "page": "杂费管理",
+    "id": "B01",
+    "action": "对照同一工具栏的输入、选择、日期、按钮",
+    "expected": "同类控件高度与上下边缘一致；差异有明确设计目的；不能只检查外框而忽略内容"
+  },
+  {
+    "batch": "B03",
+    "route": "/finance/misc",
+    "page": "杂费管理",
+    "id": "B02",
+    "action": "查看普通、聚焦、填写后的控件内容",
+    "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下"
+  },
+  {
+    "batch": "B03",
+    "route": "/finance/misc",
+    "page": "杂费管理",
+    "id": "B03",
+    "action": "查看数字+单位、百分号、搜索前缀等组合控件",
+    "expected": "只有清晰完整的外框，无框套框、双重圆角或不协调的接缝；后缀不会挤压数值"
+  },
+  {
+    "batch": "B03",
+    "route": "/finance/misc",
+    "page": "杂费管理",
+    "id": "B04",
+    "action": "检查字段宽度和按钮宽度",
+    "expected": "字段按内容与布局分配；按钮不被无意拉成长条，也不因等分导致文字裁切；关联字段相邻"
+  },
+  {
+    "batch": "B03",
+    "route": "/finance/misc",
+    "page": "杂费管理",
+    "id": "B05",
+    "action": "比较标题→说明→工具栏→表格间距",
+    "expected": "间距有统一层级；不出现上方大片空白、下方贴在一起的失衡布局"
+  },
+  {
+    "batch": "B03",
+    "route": "/finance/misc",
+    "page": "杂费管理",
+    "id": "B06",
+    "action": "查看帮助文字、placeholder、状态和禁用态",
+    "expected": "正常文字可读，禁用态单独区分。普通文字对比度以4.5:1为检查目标；记录实际颜色、背景和透明度，不凭截图猜数值"
+  },
+  {
+    "batch": "B03",
+    "route": "/finance/misc",
+    "page": "杂费管理",
+    "id": "B07",
+    "action": "查看复选框、单选框、开关与标签",
+    "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查"
+  },
+  {
+    "batch": "B03",
+    "route": "/finance/misc",
+    "page": "杂费管理",
+    "id": "B08",
+    "action": "用正常长度及较长测试文字观察字段/表格",
+    "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式"
+  },
+  {
+    "batch": "B03",
+    "route": "/finance/misc",
+    "page": "杂费管理",
+    "id": "D06",
+    "action": "滚动长表单和多段操作区",
+    "expected": "所有字段、帮助文字和每段按钮可达；固定标题/底栏不遮住最终可操作内容"
+  },
+  {
+    "batch": "B03",
+    "route": "/finance/misc",
+    "page": "杂费管理",
+    "id": "F01",
+    "action": "对照同一记录的首页、列表、详情、提醒",
+    "expected": "状态、负责人、截止时间和逾期标签一致；时区与自然日含义明确"
+  },
+  {
+    "batch": "B03",
+    "route": "/finance/misc",
+    "page": "杂费管理",
+    "id": "F02",
+    "action": "对照汇总与明细",
+    "expected": "件数、剩余数量、余额、图片数口径一致；已完成任务不误计为待处理，筛选范围明确"
+  },
+  {
+    "batch": "B03",
+    "route": "/finance/misc",
+    "page": "杂费管理",
+    "id": "F03",
+    "action": "用页面现有金额核算比例、单位和舍入",
+    "expected": "比例只转换一次；百分号、币种和小数位正确；不同币种不无说明相加"
+  },
+  {
+    "batch": "B03",
+    "route": "/finance/misc",
+    "page": "杂费管理",
+    "id": "F04",
+    "action": "查看异常数据展示",
+    "expected": "超额/负值等异常得到一致解释；不在一处显示负数、另一处截成0。不得为了测试再次制造异常账务"
+  },
+  {
+    "batch": "B03",
+    "route": "/finance/misc",
+    "page": "杂费管理",
+    "id": "G02",
+    "action": "手机下测主要按钮、图标按钮和删除/关闭入口",
+    "expected": "按项目规范检查实际点击区域至少44×44px；不把图标尺寸当作点击区域；检查中心命中和遮挡"
+  },
+  {
+    "batch": "B03",
+    "route": "/finance/settlement",
+    "page": "结算核算",
+    "id": "A03",
+    "action": "区分列表统计与单条详情",
+    "expected": "统计注明范围、单位；全库数、筛选结果数、当前对象数不混用，例如有图商品件数与图片张数"
+  },
+  {
+    "batch": "B03",
+    "route": "/finance/settlement",
+    "page": "结算核算",
+    "id": "B01",
+    "action": "对照同一工具栏的输入、选择、日期、按钮",
+    "expected": "同类控件高度与上下边缘一致；差异有明确设计目的；不能只检查外框而忽略内容"
+  },
+  {
+    "batch": "B03",
+    "route": "/finance/settlement",
+    "page": "结算核算",
+    "id": "B02",
+    "action": "查看普通、聚焦、填写后的控件内容",
+    "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下"
+  },
+  {
+    "batch": "B03",
+    "route": "/finance/settlement",
+    "page": "结算核算",
+    "id": "B03",
+    "action": "查看数字+单位、百分号、搜索前缀等组合控件",
+    "expected": "只有清晰完整的外框，无框套框、双重圆角或不协调的接缝；后缀不会挤压数值"
+  },
+  {
+    "batch": "B03",
+    "route": "/finance/settlement",
+    "page": "结算核算",
+    "id": "B04",
+    "action": "检查字段宽度和按钮宽度",
+    "expected": "字段按内容与布局分配；按钮不被无意拉成长条，也不因等分导致文字裁切；关联字段相邻"
+  },
+  {
+    "batch": "B03",
+    "route": "/finance/settlement",
+    "page": "结算核算",
+    "id": "B05",
+    "action": "比较标题→说明→工具栏→表格间距",
+    "expected": "间距有统一层级；不出现上方大片空白、下方贴在一起的失衡布局"
+  },
+  {
+    "batch": "B03",
+    "route": "/finance/settlement",
+    "page": "结算核算",
+    "id": "B06",
+    "action": "查看帮助文字、placeholder、状态和禁用态",
+    "expected": "正常文字可读，禁用态单独区分。普通文字对比度以4.5:1为检查目标；记录实际颜色、背景和透明度，不凭截图猜数值"
+  },
+  {
+    "batch": "B03",
+    "route": "/finance/settlement",
+    "page": "结算核算",
+    "id": "B07",
+    "action": "查看复选框、单选框、开关与标签",
+    "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查"
+  },
+  {
+    "batch": "B03",
+    "route": "/finance/settlement",
+    "page": "结算核算",
+    "id": "B08",
+    "action": "用正常长度及较长测试文字观察字段/表格",
+    "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式"
+  },
+  {
+    "batch": "B03",
+    "route": "/finance/settlement",
+    "page": "结算核算",
+    "id": "D06",
+    "action": "滚动长表单和多段操作区",
+    "expected": "所有字段、帮助文字和每段按钮可达；固定标题/底栏不遮住最终可操作内容"
+  },
+  {
+    "batch": "B03",
+    "route": "/finance/settlement",
+    "page": "结算核算",
+    "id": "F01",
+    "action": "对照同一记录的首页、列表、详情、提醒",
+    "expected": "状态、负责人、截止时间和逾期标签一致；时区与自然日含义明确"
+  },
+  {
+    "batch": "B03",
+    "route": "/finance/settlement",
+    "page": "结算核算",
+    "id": "F02",
+    "action": "对照汇总与明细",
+    "expected": "件数、剩余数量、余额、图片数口径一致；已完成任务不误计为待处理，筛选范围明确"
+  },
+  {
+    "batch": "B03",
+    "route": "/finance/settlement",
+    "page": "结算核算",
+    "id": "F03",
+    "action": "用页面现有金额核算比例、单位和舍入",
+    "expected": "比例只转换一次；百分号、币种和小数位正确；不同币种不无说明相加"
+  },
+  {
+    "batch": "B03",
+    "route": "/finance/settlement",
+    "page": "结算核算",
+    "id": "F04",
+    "action": "查看异常数据展示",
+    "expected": "超额/负值等异常得到一致解释；不在一处显示负数、另一处截成0。不得为了测试再次制造异常账务"
+  },
+  {
+    "batch": "B03",
+    "route": "/finance/settlement",
+    "page": "结算核算",
+    "id": "G02",
+    "action": "手机下测主要按钮、图标按钮和删除/关闭入口",
+    "expected": "按项目规范检查实际点击区域至少44×44px；不把图标尺寸当作点击区域；检查中心命中和遮挡"
+  },
+  {
+    "batch": "B03",
+    "route": "/finance/reimbursements",
+    "page": "报销管理",
+    "id": "A03",
+    "action": "区分列表统计与单条详情",
+    "expected": "统计注明范围、单位；全库数、筛选结果数、当前对象数不混用，例如有图商品件数与图片张数"
+  },
+  {
+    "batch": "B03",
+    "route": "/finance/reimbursements",
+    "page": "报销管理",
+    "id": "B01",
+    "action": "对照同一工具栏的输入、选择、日期、按钮",
+    "expected": "同类控件高度与上下边缘一致；差异有明确设计目的；不能只检查外框而忽略内容"
+  },
+  {
+    "batch": "B03",
+    "route": "/finance/reimbursements",
+    "page": "报销管理",
+    "id": "B02",
+    "action": "查看普通、聚焦、填写后的控件内容",
+    "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下"
+  },
+  {
+    "batch": "B03",
+    "route": "/finance/reimbursements",
+    "page": "报销管理",
+    "id": "B03",
+    "action": "查看数字+单位、百分号、搜索前缀等组合控件",
+    "expected": "只有清晰完整的外框，无框套框、双重圆角或不协调的接缝；后缀不会挤压数值"
+  },
+  {
+    "batch": "B03",
+    "route": "/finance/reimbursements",
+    "page": "报销管理",
+    "id": "B04",
+    "action": "检查字段宽度和按钮宽度",
+    "expected": "字段按内容与布局分配；按钮不被无意拉成长条，也不因等分导致文字裁切；关联字段相邻"
+  },
+  {
+    "batch": "B03",
+    "route": "/finance/reimbursements",
+    "page": "报销管理",
+    "id": "B06",
+    "action": "查看帮助文字、placeholder、状态和禁用态",
+    "expected": "正常文字可读，禁用态单独区分。普通文字对比度以4.5:1为检查目标；记录实际颜色、背景和透明度，不凭截图猜数值"
+  },
+  {
+    "batch": "B03",
+    "route": "/finance/reimbursements",
+    "page": "报销管理",
+    "id": "B07",
+    "action": "查看复选框、单选框、开关与标签",
+    "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查"
+  },
+  {
+    "batch": "B03",
+    "route": "/finance/reimbursements",
+    "page": "报销管理",
+    "id": "B08",
+    "action": "用正常长度及较长测试文字观察字段/表格",
+    "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式"
+  },
+  {
+    "batch": "B03",
+    "route": "/finance/reimbursements",
+    "page": "报销管理",
+    "id": "F01",
+    "action": "对照同一记录的首页、列表、详情、提醒",
+    "expected": "状态、负责人、截止时间和逾期标签一致；时区与自然日含义明确"
+  },
+  {
+    "batch": "B03",
+    "route": "/finance/reimbursements",
+    "page": "报销管理",
+    "id": "F02",
+    "action": "对照汇总与明细",
+    "expected": "件数、剩余数量、余额、图片数口径一致；已完成任务不误计为待处理，筛选范围明确"
+  },
+  {
+    "batch": "B03",
+    "route": "/finance/reimbursements",
+    "page": "报销管理",
+    "id": "F03",
+    "action": "用页面现有金额核算比例、单位和舍入",
+    "expected": "比例只转换一次；百分号、币种和小数位正确；不同币种不无说明相加"
+  },
+  {
+    "batch": "B03",
+    "route": "/finance/reimbursements",
+    "page": "报销管理",
+    "id": "F04",
+    "action": "查看异常数据展示",
+    "expected": "超额/负值等异常得到一致解释；不在一处显示负数、另一处截成0。不得为了测试再次制造异常账务"
+  },
+  {
+    "batch": "B03",
+    "route": "/finance/port-data",
+    "page": "口岸数据",
+    "id": "A03",
+    "action": "区分列表统计与单条详情",
+    "expected": "统计注明范围、单位；全库数、筛选结果数、当前对象数不混用，例如有图商品件数与图片张数"
+  },
+  {
+    "batch": "B03",
+    "route": "/finance/port-data",
+    "page": "口岸数据",
+    "id": "B01",
+    "action": "对照同一工具栏的输入、选择、日期、按钮",
+    "expected": "同类控件高度与上下边缘一致；差异有明确设计目的；不能只检查外框而忽略内容"
+  },
+  {
+    "batch": "B03",
+    "route": "/finance/port-data",
+    "page": "口岸数据",
+    "id": "B02",
+    "action": "查看普通、聚焦、填写后的控件内容",
+    "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下"
+  },
+  {
+    "batch": "B03",
+    "route": "/finance/port-data",
+    "page": "口岸数据",
+    "id": "B03",
+    "action": "查看数字+单位、百分号、搜索前缀等组合控件",
+    "expected": "只有清晰完整的外框，无框套框、双重圆角或不协调的接缝；后缀不会挤压数值"
+  },
+  {
+    "batch": "B03",
+    "route": "/finance/port-data",
+    "page": "口岸数据",
+    "id": "B04",
+    "action": "检查字段宽度和按钮宽度",
+    "expected": "字段按内容与布局分配；按钮不被无意拉成长条，也不因等分导致文字裁切；关联字段相邻"
+  },
+  {
+    "batch": "B03",
+    "route": "/finance/port-data",
+    "page": "口岸数据",
+    "id": "B06",
+    "action": "查看帮助文字、placeholder、状态和禁用态",
+    "expected": "正常文字可读，禁用态单独区分。普通文字对比度以4.5:1为检查目标；记录实际颜色、背景和透明度，不凭截图猜数值"
+  },
+  {
+    "batch": "B03",
+    "route": "/finance/port-data",
+    "page": "口岸数据",
+    "id": "F01",
+    "action": "对照同一记录的首页、列表、详情、提醒",
+    "expected": "状态、负责人、截止时间和逾期标签一致；时区与自然日含义明确"
+  },
+  {
+    "batch": "B03",
+    "route": "/finance/port-data",
+    "page": "口岸数据",
+    "id": "F02",
+    "action": "对照汇总与明细",
+    "expected": "件数、剩余数量、余额、图片数口径一致；已完成任务不误计为待处理，筛选范围明确"
+  },
+  {
+    "batch": "B03",
+    "route": "/finance/port-data",
+    "page": "口岸数据",
+    "id": "F03",
+    "action": "用页面现有金额核算比例、单位和舍入",
+    "expected": "比例只转换一次；百分号、币种和小数位正确；不同币种不无说明相加"
+  },
+  {
+    "batch": "B03",
+    "route": "/finance/port-data",
+    "page": "口岸数据",
+    "id": "F04",
+    "action": "查看异常数据展示",
+    "expected": "超额/负值等异常得到一致解释；不在一处显示负数、另一处截成0。不得为了测试再次制造异常账务"
+  },
+  {
+    "batch": "B03",
+    "route": "/finance/port-data",
+    "page": "口岸数据",
+    "id": "G02",
+    "action": "手机下测主要按钮、图标按钮和删除/关闭入口",
+    "expected": "按项目规范检查实际点击区域至少44×44px；不把图标尺寸当作点击区域；检查中心命中和遮挡"
+  },
+  {
+    "batch": "B03",
+    "route": "/finance/reports",
+    "page": "财务报表",
+    "id": "A03",
+    "action": "区分列表统计与单条详情",
+    "expected": "统计注明范围、单位；全库数、筛选结果数、当前对象数不混用，例如有图商品件数与图片张数"
+  },
+  {
+    "batch": "B03",
+    "route": "/finance/reports",
+    "page": "财务报表",
+    "id": "B06",
+    "action": "查看帮助文字、placeholder、状态和禁用态",
+    "expected": "正常文字可读，禁用态单独区分。普通文字对比度以4.5:1为检查目标；记录实际颜色、背景和透明度，不凭截图猜数值"
+  },
+  {
+    "batch": "B03",
+    "route": "/finance/reports",
+    "page": "财务报表",
+    "id": "F01",
+    "action": "对照同一记录的首页、列表、详情、提醒",
+    "expected": "状态、负责人、截止时间和逾期标签一致；时区与自然日含义明确"
+  },
+  {
+    "batch": "B03",
+    "route": "/finance/reports",
+    "page": "财务报表",
+    "id": "G02",
+    "action": "手机下测主要按钮、图标按钮和删除/关闭入口",
+    "expected": "按项目规范检查实际点击区域至少44×44px；不把图标尺寸当作点击区域；检查中心命中和遮挡"
+  },
+  {
+    "batch": "B03",
+    "route": "/reporting",
+    "page": "老板看板",
+    "id": "B08",
+    "action": "用正常长度及较长测试文字观察字段/表格",
+    "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式"
+  },
+  {
+    "batch": "B03",
+    "route": "/reporting",
+    "page": "老板看板",
+    "id": "F01",
+    "action": "对照同一记录的首页、列表、详情、提醒",
+    "expected": "状态、负责人、截止时间和逾期标签一致；时区与自然日含义明确"
+  },
+  {
+    "batch": "B03",
+    "route": "/reporting",
+    "page": "老板看板",
+    "id": "F04",
+    "action": "查看异常数据展示",
+    "expected": "超额/负值等异常得到一致解释；不在一处显示负数、另一处截成0。不得为了测试再次制造异常账务"
+  },
+  {
+    "batch": "B03",
+    "route": "/reporting",
+    "page": "老板看板",
+    "id": "G02",
+    "action": "手机下测主要按钮、图标按钮和删除/关闭入口",
+    "expected": "按项目规范检查实际点击区域至少44×44px；不把图标尺寸当作点击区域；检查中心命中和遮挡"
+  },
+  {
+    "batch": "B03",
+    "route": "/organization/users",
+    "page": "组织管理",
+    "id": "A03",
+    "action": "区分列表统计与单条详情",
+    "expected": "统计注明范围、单位；全库数、筛选结果数、当前对象数不混用，例如有图商品件数与图片张数"
+  },
+  {
+    "batch": "B03",
+    "route": "/organization/users",
+    "page": "组织管理",
+    "id": "B01",
+    "action": "对照同一工具栏的输入、选择、日期、按钮",
+    "expected": "同类控件高度与上下边缘一致；差异有明确设计目的；不能只检查外框而忽略内容"
+  },
+  {
+    "batch": "B03",
+    "route": "/organization/users",
+    "page": "组织管理",
+    "id": "B02",
+    "action": "查看普通、聚焦、填写后的控件内容",
+    "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下"
+  },
+  {
+    "batch": "B03",
+    "route": "/organization/users",
+    "page": "组织管理",
+    "id": "B03",
+    "action": "查看数字+单位、百分号、搜索前缀等组合控件",
+    "expected": "只有清晰完整的外框，无框套框、双重圆角或不协调的接缝；后缀不会挤压数值"
+  },
+  {
+    "batch": "B03",
+    "route": "/organization/users",
+    "page": "组织管理",
+    "id": "B04",
+    "action": "检查字段宽度和按钮宽度",
+    "expected": "字段按内容与布局分配；按钮不被无意拉成长条，也不因等分导致文字裁切；关联字段相邻"
+  },
+  {
+    "batch": "B03",
+    "route": "/organization/users",
+    "page": "组织管理",
+    "id": "B05",
+    "action": "比较标题→说明→工具栏→表格间距",
+    "expected": "间距有统一层级；不出现上方大片空白、下方贴在一起的失衡布局"
+  },
+  {
+    "batch": "B03",
+    "route": "/organization/users",
+    "page": "组织管理",
+    "id": "B06",
+    "action": "查看帮助文字、placeholder、状态和禁用态",
+    "expected": "正常文字可读，禁用态单独区分。普通文字对比度以4.5:1为检查目标；记录实际颜色、背景和透明度，不凭截图猜数值"
+  },
+  {
+    "batch": "B03",
+    "route": "/organization/users",
+    "page": "组织管理",
+    "id": "B07",
+    "action": "查看复选框、单选框、开关与标签",
+    "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查"
+  },
+  {
+    "batch": "B03",
+    "route": "/organization/users",
+    "page": "组织管理",
+    "id": "B08",
+    "action": "用正常长度及较长测试文字观察字段/表格",
+    "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式"
+  },
+  {
+    "batch": "B03",
+    "route": "/organization/users",
+    "page": "组织管理",
+    "id": "D06",
+    "action": "滚动长表单和多段操作区",
+    "expected": "所有字段、帮助文字和每段按钮可达；固定标题/底栏不遮住最终可操作内容"
+  },
+  {
+    "batch": "B03",
+    "route": "/organization/users",
+    "page": "组织管理",
+    "id": "F01",
+    "action": "对照同一记录的首页、列表、详情、提醒",
+    "expected": "状态、负责人、截止时间和逾期标签一致；时区与自然日含义明确"
+  },
+  {
+    "batch": "B03",
+    "route": "/organization/users",
+    "page": "组织管理",
+    "id": "F02",
+    "action": "对照汇总与明细",
+    "expected": "件数、剩余数量、余额、图片数口径一致；已完成任务不误计为待处理，筛选范围明确"
+  },
+  {
+    "batch": "B03",
+    "route": "/organization/users",
+    "page": "组织管理",
+    "id": "F03",
+    "action": "用页面现有金额核算比例、单位和舍入",
+    "expected": "比例只转换一次；百分号、币种和小数位正确；不同币种不无说明相加"
+  },
+  {
+    "batch": "B03",
+    "route": "/organization/users",
+    "page": "组织管理",
+    "id": "F04",
+    "action": "查看异常数据展示",
+    "expected": "超额/负值等异常得到一致解释；不在一处显示负数、另一处截成0。不得为了测试再次制造异常账务"
+  },
+  {
+    "batch": "B03",
+    "route": "/organization/users",
+    "page": "组织管理",
+    "id": "G02",
+    "action": "手机下测主要按钮、图标按钮和删除/关闭入口",
+    "expected": "按项目规范检查实际点击区域至少44×44px；不把图标尺寸当作点击区域；检查中心命中和遮挡"
+  },
+  {
+    "batch": "B03",
+    "route": "/system/mcp",
+    "page": "MCP 接入",
+    "id": "A03",
+    "action": "区分列表统计与单条详情",
+    "expected": "统计注明范围、单位；全库数、筛选结果数、当前对象数不混用，例如有图商品件数与图片张数"
+  },
+  {
+    "batch": "B03",
+    "route": "/system/mcp",
+    "page": "MCP 接入",
+    "id": "B01",
+    "action": "对照同一工具栏的输入、选择、日期、按钮",
+    "expected": "同类控件高度与上下边缘一致；差异有明确设计目的；不能只检查外框而忽略内容"
+  },
+  {
+    "batch": "B03",
+    "route": "/system/mcp",
+    "page": "MCP 接入",
+    "id": "B02",
+    "action": "查看普通、聚焦、填写后的控件内容",
+    "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下"
+  },
+  {
+    "batch": "B03",
+    "route": "/system/mcp",
+    "page": "MCP 接入",
+    "id": "B03",
+    "action": "查看数字+单位、百分号、搜索前缀等组合控件",
+    "expected": "只有清晰完整的外框，无框套框、双重圆角或不协调的接缝；后缀不会挤压数值"
+  },
+  {
+    "batch": "B03",
+    "route": "/system/mcp",
+    "page": "MCP 接入",
+    "id": "B04",
+    "action": "检查字段宽度和按钮宽度",
+    "expected": "字段按内容与布局分配；按钮不被无意拉成长条，也不因等分导致文字裁切；关联字段相邻"
+  },
+  {
+    "batch": "B03",
+    "route": "/system/mcp",
+    "page": "MCP 接入",
+    "id": "B05",
+    "action": "比较标题→说明→工具栏→表格间距",
+    "expected": "间距有统一层级；不出现上方大片空白、下方贴在一起的失衡布局"
+  },
+  {
+    "batch": "B03",
+    "route": "/system/mcp",
+    "page": "MCP 接入",
+    "id": "B06",
+    "action": "查看帮助文字、placeholder、状态和禁用态",
+    "expected": "正常文字可读，禁用态单独区分。普通文字对比度以4.5:1为检查目标；记录实际颜色、背景和透明度，不凭截图猜数值"
+  },
+  {
+    "batch": "B03",
+    "route": "/system/mcp",
+    "page": "MCP 接入",
+    "id": "B08",
+    "action": "用正常长度及较长测试文字观察字段/表格",
+    "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式"
+  },
+  {
+    "batch": "B03",
+    "route": "/system/mcp",
+    "page": "MCP 接入",
+    "id": "F01",
+    "action": "对照同一记录的首页、列表、详情、提醒",
+    "expected": "状态、负责人、截止时间和逾期标签一致；时区与自然日含义明确"
+  },
+  {
+    "batch": "B03",
+    "route": "/system/mcp",
+    "page": "MCP 接入",
+    "id": "F02",
+    "action": "对照汇总与明细",
+    "expected": "件数、剩余数量、余额、图片数口径一致；已完成任务不误计为待处理，筛选范围明确"
+  },
+  {
+    "batch": "B03",
+    "route": "/system/mcp",
+    "page": "MCP 接入",
+    "id": "F03",
+    "action": "用页面现有金额核算比例、单位和舍入",
+    "expected": "比例只转换一次；百分号、币种和小数位正确；不同币种不无说明相加"
+  },
+  {
+    "batch": "B03",
+    "route": "/system/mcp",
+    "page": "MCP 接入",
+    "id": "F04",
+    "action": "查看异常数据展示",
+    "expected": "超额/负值等异常得到一致解释；不在一处显示负数、另一处截成0。不得为了测试再次制造异常账务"
+  },
+  {
+    "batch": "B03",
+    "route": "/system/mcp",
+    "page": "MCP 接入",
+    "id": "G02",
+    "action": "手机下测主要按钮、图标按钮和删除/关闭入口",
+    "expected": "按项目规范检查实际点击区域至少44×44px；不把图标尺寸当作点击区域；检查中心命中和遮挡"
+  },
+  {
+    "batch": "B03",
+    "route": "/system/audit-logs",
+    "page": "审计日志",
+    "id": "B08",
+    "action": "用正常长度及较长测试文字观察字段/表格",
+    "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式"
+  },
+  {
+    "batch": "B03",
+    "route": "/system/audit-logs",
+    "page": "审计日志",
+    "id": "G02",
+    "action": "手机下测主要按钮、图标按钮和删除/关闭入口",
+    "expected": "按项目规范检查实际点击区域至少44×44px；不把图标尺寸当作点击区域；检查中心命中和遮挡"
+  },
+  {
+    "batch": "B03",
+    "route": "/workspace/todos",
+    "page": "待办工作区",
+    "id": "A03",
+    "action": "区分列表统计与单条详情",
+    "expected": "统计注明范围、单位；全库数、筛选结果数、当前对象数不混用，例如有图商品件数与图片张数"
+  },
+  {
+    "batch": "B03",
+    "route": "/workspace/todos",
+    "page": "待办工作区",
+    "id": "B01",
+    "action": "对照同一工具栏的输入、选择、日期、按钮",
+    "expected": "同类控件高度与上下边缘一致；差异有明确设计目的；不能只检查外框而忽略内容"
+  },
+  {
+    "batch": "B03",
+    "route": "/workspace/todos",
+    "page": "待办工作区",
+    "id": "B02",
+    "action": "查看普通、聚焦、填写后的控件内容",
+    "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下"
+  },
+  {
+    "batch": "B03",
+    "route": "/workspace/todos",
+    "page": "待办工作区",
+    "id": "B03",
+    "action": "查看数字+单位、百分号、搜索前缀等组合控件",
+    "expected": "只有清晰完整的外框，无框套框、双重圆角或不协调的接缝；后缀不会挤压数值"
+  },
+  {
+    "batch": "B03",
+    "route": "/workspace/todos",
+    "page": "待办工作区",
+    "id": "B04",
+    "action": "检查字段宽度和按钮宽度",
+    "expected": "字段按内容与布局分配；按钮不被无意拉成长条，也不因等分导致文字裁切；关联字段相邻"
+  },
+  {
+    "batch": "B03",
+    "route": "/workspace/todos",
+    "page": "待办工作区",
+    "id": "B05",
+    "action": "比较标题→说明→工具栏→表格间距",
+    "expected": "间距有统一层级；不出现上方大片空白、下方贴在一起的失衡布局"
+  },
+  {
+    "batch": "B03",
+    "route": "/workspace/todos",
+    "page": "待办工作区",
+    "id": "B06",
+    "action": "查看帮助文字、placeholder、状态和禁用态",
+    "expected": "正常文字可读，禁用态单独区分。普通文字对比度以4.5:1为检查目标；记录实际颜色、背景和透明度，不凭截图猜数值"
+  },
+  {
+    "batch": "B03",
+    "route": "/workspace/todos",
+    "page": "待办工作区",
+    "id": "B07",
+    "action": "查看复选框、单选框、开关与标签",
+    "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查"
+  },
+  {
+    "batch": "B03",
+    "route": "/workspace/todos",
+    "page": "待办工作区",
+    "id": "B08",
+    "action": "用正常长度及较长测试文字观察字段/表格",
+    "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式"
+  },
+  {
+    "batch": "B03",
+    "route": "/workspace/todos",
+    "page": "待办工作区",
+    "id": "F01",
+    "action": "对照同一记录的首页、列表、详情、提醒",
+    "expected": "状态、负责人、截止时间和逾期标签一致；时区与自然日含义明确"
+  },
+  {
+    "batch": "B03",
+    "route": "/workspace/todos",
+    "page": "待办工作区",
+    "id": "F02",
+    "action": "对照汇总与明细",
+    "expected": "件数、剩余数量、余额、图片数口径一致；已完成任务不误计为待处理，筛选范围明确"
+  },
+  {
+    "batch": "B03",
+    "route": "/workspace/todos",
+    "page": "待办工作区",
+    "id": "F03",
+    "action": "用页面现有金额核算比例、单位和舍入",
+    "expected": "比例只转换一次；百分号、币种和小数位正确；不同币种不无说明相加"
+  },
+  {
+    "batch": "B03",
+    "route": "/workspace/todos",
+    "page": "待办工作区",
+    "id": "F04",
+    "action": "查看异常数据展示",
+    "expected": "超额/负值等异常得到一致解释；不在一处显示负数、另一处截成0。不得为了测试再次制造异常账务"
+  },
+  {
+    "batch": "B03",
+    "route": "/workspace/todos",
+    "page": "待办工作区",
+    "id": "G02",
+    "action": "手机下测主要按钮、图标按钮和删除/关闭入口",
+    "expected": "按项目规范检查实际点击区域至少44×44px；不把图标尺寸当作点击区域；检查中心命中和遮挡"
+  },
+  {
+    "batch": "B03",
+    "route": "/workspace/schedules",
+    "page": "日程工作区",
+    "id": "A03",
+    "action": "区分列表统计与单条详情",
+    "expected": "统计注明范围、单位；全库数、筛选结果数、当前对象数不混用，例如有图商品件数与图片张数"
+  },
+  {
+    "batch": "B03",
+    "route": "/workspace/schedules",
+    "page": "日程工作区",
+    "id": "B01",
+    "action": "对照同一工具栏的输入、选择、日期、按钮",
+    "expected": "同类控件高度与上下边缘一致；差异有明确设计目的；不能只检查外框而忽略内容"
+  },
+  {
+    "batch": "B03",
+    "route": "/workspace/schedules",
+    "page": "日程工作区",
+    "id": "B02",
+    "action": "查看普通、聚焦、填写后的控件内容",
+    "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下"
+  },
+  {
+    "batch": "B03",
+    "route": "/workspace/schedules",
+    "page": "日程工作区",
+    "id": "B03",
+    "action": "查看数字+单位、百分号、搜索前缀等组合控件",
+    "expected": "只有清晰完整的外框，无框套框、双重圆角或不协调的接缝；后缀不会挤压数值"
+  },
+  {
+    "batch": "B03",
+    "route": "/workspace/schedules",
+    "page": "日程工作区",
+    "id": "B04",
+    "action": "检查字段宽度和按钮宽度",
+    "expected": "字段按内容与布局分配；按钮不被无意拉成长条，也不因等分导致文字裁切；关联字段相邻"
+  },
+  {
+    "batch": "B03",
+    "route": "/workspace/schedules",
+    "page": "日程工作区",
+    "id": "B05",
+    "action": "比较标题→说明→工具栏→表格间距",
+    "expected": "间距有统一层级；不出现上方大片空白、下方贴在一起的失衡布局"
+  },
+  {
+    "batch": "B03",
+    "route": "/workspace/schedules",
+    "page": "日程工作区",
+    "id": "B06",
+    "action": "查看帮助文字、placeholder、状态和禁用态",
+    "expected": "正常文字可读，禁用态单独区分。普通文字对比度以4.5:1为检查目标；记录实际颜色、背景和透明度，不凭截图猜数值"
+  },
+  {
+    "batch": "B03",
+    "route": "/workspace/schedules",
+    "page": "日程工作区",
+    "id": "B08",
+    "action": "用正常长度及较长测试文字观察字段/表格",
+    "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式"
+  },
+  {
+    "batch": "B03",
+    "route": "/workspace/schedules",
+    "page": "日程工作区",
+    "id": "D06",
+    "action": "滚动长表单和多段操作区",
+    "expected": "所有字段、帮助文字和每段按钮可达；固定标题/底栏不遮住最终可操作内容"
+  },
+  {
+    "batch": "B03",
+    "route": "/workspace/schedules",
+    "page": "日程工作区",
+    "id": "F01",
+    "action": "对照同一记录的首页、列表、详情、提醒",
+    "expected": "状态、负责人、截止时间和逾期标签一致；时区与自然日含义明确"
+  },
+  {
+    "batch": "B03",
+    "route": "/workspace/schedules",
+    "page": "日程工作区",
+    "id": "F02",
+    "action": "对照汇总与明细",
+    "expected": "件数、剩余数量、余额、图片数口径一致；已完成任务不误计为待处理，筛选范围明确"
+  },
+  {
+    "batch": "B03",
+    "route": "/workspace/schedules",
+    "page": "日程工作区",
+    "id": "F03",
+    "action": "用页面现有金额核算比例、单位和舍入",
+    "expected": "比例只转换一次；百分号、币种和小数位正确；不同币种不无说明相加"
+  },
+  {
+    "batch": "B03",
+    "route": "/workspace/schedules",
+    "page": "日程工作区",
+    "id": "F04",
+    "action": "查看异常数据展示",
+    "expected": "超额/负值等异常得到一致解释；不在一处显示负数、另一处截成0。不得为了测试再次制造异常账务"
+  },
+  {
+    "batch": "B03",
+    "route": "/workspace/schedules",
+    "page": "日程工作区",
+    "id": "G02",
+    "action": "手机下测主要按钮、图标按钮和删除/关闭入口",
+    "expected": "按项目规范检查实际点击区域至少44×44px；不把图标尺寸当作点击区域；检查中心命中和遮挡"
+  },
+  {
+    "batch": "B03",
+    "route": "/workspace/notifications",
+    "page": "消息工作区",
+    "id": "A03",
+    "action": "区分列表统计与单条详情",
+    "expected": "统计注明范围、单位；全库数、筛选结果数、当前对象数不混用，例如有图商品件数与图片张数"
+  },
+  {
+    "batch": "B03",
+    "route": "/workspace/notifications",
+    "page": "消息工作区",
+    "id": "B01",
+    "action": "对照同一工具栏的输入、选择、日期、按钮",
+    "expected": "同类控件高度与上下边缘一致；差异有明确设计目的；不能只检查外框而忽略内容"
+  },
+  {
+    "batch": "B03",
+    "route": "/workspace/notifications",
+    "page": "消息工作区",
+    "id": "B02",
+    "action": "查看普通、聚焦、填写后的控件内容",
+    "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下"
+  },
+  {
+    "batch": "B03",
+    "route": "/workspace/notifications",
+    "page": "消息工作区",
+    "id": "B03",
+    "action": "查看数字+单位、百分号、搜索前缀等组合控件",
+    "expected": "只有清晰完整的外框，无框套框、双重圆角或不协调的接缝；后缀不会挤压数值"
+  },
+  {
+    "batch": "B03",
+    "route": "/workspace/notifications",
+    "page": "消息工作区",
+    "id": "B04",
+    "action": "检查字段宽度和按钮宽度",
+    "expected": "字段按内容与布局分配；按钮不被无意拉成长条，也不因等分导致文字裁切；关联字段相邻"
+  },
+  {
+    "batch": "B03",
+    "route": "/workspace/notifications",
+    "page": "消息工作区",
+    "id": "B05",
+    "action": "比较标题→说明→工具栏→表格间距",
+    "expected": "间距有统一层级；不出现上方大片空白、下方贴在一起的失衡布局"
+  },
+  {
+    "batch": "B03",
+    "route": "/workspace/notifications",
+    "page": "消息工作区",
+    "id": "B06",
+    "action": "查看帮助文字、placeholder、状态和禁用态",
+    "expected": "正常文字可读，禁用态单独区分。普通文字对比度以4.5:1为检查目标；记录实际颜色、背景和透明度，不凭截图猜数值"
+  },
+  {
+    "batch": "B03",
+    "route": "/workspace/notifications",
+    "page": "消息工作区",
+    "id": "B07",
+    "action": "查看复选框、单选框、开关与标签",
+    "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查"
+  },
+  {
+    "batch": "B03",
+    "route": "/workspace/notifications",
+    "page": "消息工作区",
+    "id": "B08",
+    "action": "用正常长度及较长测试文字观察字段/表格",
+    "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式"
+  },
+  {
+    "batch": "B03",
+    "route": "/workspace/notifications",
+    "page": "消息工作区",
+    "id": "F01",
+    "action": "对照同一记录的首页、列表、详情、提醒",
+    "expected": "状态、负责人、截止时间和逾期标签一致；时区与自然日含义明确"
+  },
+  {
+    "batch": "B03",
+    "route": "/workspace/notifications",
+    "page": "消息工作区",
+    "id": "F02",
+    "action": "对照汇总与明细",
+    "expected": "件数、剩余数量、余额、图片数口径一致；已完成任务不误计为待处理，筛选范围明确"
+  },
+  {
+    "batch": "B03",
+    "route": "/workspace/notifications",
+    "page": "消息工作区",
+    "id": "F03",
+    "action": "用页面现有金额核算比例、单位和舍入",
+    "expected": "比例只转换一次；百分号、币种和小数位正确；不同币种不无说明相加"
+  },
+  {
+    "batch": "B03",
+    "route": "/workspace/notifications",
+    "page": "消息工作区",
+    "id": "F04",
+    "action": "查看异常数据展示",
+    "expected": "超额/负值等异常得到一致解释；不在一处显示负数、另一处截成0。不得为了测试再次制造异常账务"
+  },
+  {
+    "batch": "B03",
+    "route": "/workspace/notifications",
+    "page": "消息工作区",
+    "id": "G02",
+    "action": "手机下测主要按钮、图标按钮和删除/关闭入口",
+    "expected": "按项目规范检查实际点击区域至少44×44px；不把图标尺寸当作点击区域；检查中心命中和遮挡"
+  },
+  {
+    "batch": "B03",
+    "route": "/workspace/announcements",
+    "page": "公告工作区",
+    "id": "B08",
+    "action": "用正常长度及较长测试文字观察字段/表格",
+    "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式"
+  }
+]

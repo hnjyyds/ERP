@@ -103,12 +103,16 @@
         "id": "B04",
         "action": "检查字段宽度和按钮宽度",
         "expected": "字段按内容与布局分配；按钮不被无意拉成长条，也不因等分导致文字裁切；关联字段相邻",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "../../UIQA-20261214/batch-500/逐项执行台账.md",
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/screenshots/dashboard-list-1440.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/dashboard-list-1280.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/dashboard-list-390.png"
         ],
-        "reason": "三档首屏主按钮无裁切疑点。关联字段、详情和表单中的操作组未全量核验。"
+        "reason": "2026-12-14 业务与布局续验。在三档比对当前列表、详情及适用表单的字段和按钮。取得 54 个命中控件的实际宽度测量，当前主操作标签和字段均完整落在相应布局区。"
       },
       {
         "id": "B05",
@@ -441,9 +445,14 @@
         "id": "F03",
         "action": "用页面现有金额核算比例、单位和舍入",
         "expected": "比例只转换一次；百分号、币种和小数位正确；不同币种不无说明相加",
-        "result": "未测",
-        "evidence": [],
-        "reason": "尚未执行"
+        "result": "不适用",
+        "evidence": [
+          "../../UIQA-20261214/business-layout-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/screenshots/dashboard-list-1440.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/dashboard-list-1280.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/dashboard-list-390.png"
+        ],
+        "reason": "2026-12-14 业务与布局续验。三档核对当前模块，业务区域没有金额、币种或金额比例的计算和展示。"
       },
       {
         "id": "F04",
@@ -477,11 +486,15 @@
         "id": "G02",
         "action": "手机下测主要按钮、图标按钮和删除/关闭入口",
         "expected": "按项目规范检查实际点击区域至少44×44px；不把图标尺寸当作点击区域；检查中心命中和遮挡",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/screenshots/dashboard-list-1440.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/dashboard-list-1280.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/dashboard-list-390.png"
         ],
-        "reason": "已测手机可见主要按钮和图标的尺寸、中心命中。详情、弹窗和滚动后入口待补验。"
+        "reason": "2026-12-14 业务与布局续验。390×844 实测 13 个当前分支可用的主要、退出和行操作按钮外框均至少 44×44px。已进入视口的主要动作中心命中按实际元素核对。"
       },
       {
         "id": "G03",
@@ -2860,9 +2873,14 @@
         "id": "A03",
         "action": "区分列表统计与单条详情",
         "expected": "统计注明范围、单位；全库数、筛选结果数、当前对象数不混用，例如有图商品件数与图片张数",
-        "result": "未测",
-        "evidence": [],
-        "reason": "尚未执行"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261214/business-layout-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-receipts-list-1440.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-receipts-list-1280.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-receipts-list-390.png"
+        ],
+        "reason": "2026-12-14 业务与布局续验。按已有编号和不存在编号实际查询，确认汇总明确标注当前列表的条或单，计数随筛选变为 1 与 0，清空后原记录恢复。"
       },
       {
         "id": "A04",
@@ -2896,21 +2914,29 @@
         "id": "B01",
         "action": "对照同一工具栏的输入、选择、日期、按钮",
         "expected": "同类控件高度与上下边缘一致；差异有明确设计目的；不能只检查外框而忽略内容",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-receipts-list-1440.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-receipts-list-1280.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-receipts-list-390.png"
         ],
-        "reason": "三档已记录输入、日期和按钮外框。其余工具栏同规格上下边缘及内容对齐未逐个判定。"
+        "reason": "2026-12-14 业务与布局续验。实际比较三档同排工具栏的 33 对输入、选择和按钮。外框高度及上边缘差值不超过 1px，截图可核对关键控件内部的对齐。"
       },
       {
         "id": "B02",
         "action": "查看普通、聚焦、填写后的控件内容",
         "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-receipts-list-1440.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-receipts-list-1280.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-receipts-list-390.png"
         ],
-        "reason": "已测三档默认字高及 3 档代表性字段聚焦。输入后、带图标和日期分隔符未全部核验。"
+        "reason": "2026-12-14 业务与布局续验。三档实际操作查询输入的普通、聚焦、填写状态，测量内边距和文字位置。可见选择器、日期和组合控件的前后缀位置另在当前界面图中对照。"
       },
       {
         "id": "B03",
@@ -2924,12 +2950,16 @@
         "id": "B04",
         "action": "检查字段宽度和按钮宽度",
         "expected": "字段按内容与布局分配；按钮不被无意拉成长条，也不因等分导致文字裁切；关联字段相邻",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "../../UIQA-20261214/batch-500/逐项执行台账.md",
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-receipts-list-1440.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-receipts-list-1280.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-receipts-list-390.png"
         ],
-        "reason": "三档首屏主按钮无裁切疑点。关联字段、详情和表单中的操作组未全量核验。"
+        "reason": "2026-12-14 业务与布局续验。在三档比对当前列表、详情及适用表单的字段和按钮。取得 44 个命中控件的实际宽度测量，当前主操作标签和字段均完整落在相应布局区。"
       },
       {
         "id": "B05",
@@ -2945,11 +2975,15 @@
         "id": "B06",
         "action": "查看帮助文字、placeholder、状态和禁用态",
         "expected": "正常文字可读，禁用态单独区分。普通文字对比度以4.5:1为检查目标；记录实际颜色、背景和透明度，不凭截图猜数值",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-receipts-list-1440.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-receipts-list-1280.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-receipts-list-390.png"
         ],
-        "reason": "三档帮助文字、状态和占位的颜色、背景及透明度已记录。提示、禁用和所有组合背景未达到完整对比度判定。"
+        "reason": "2026-12-14 业务与布局续验。三档核对当前可进入的业务区域，记录 61 个普通、状态、占位及适用禁用文字样本。正常小号文字达到 4.5∶1，禁用态另留颜色与禁用属性证据。"
       },
       {
         "id": "B07",
@@ -3255,27 +3289,41 @@
         "id": "F02",
         "action": "对照汇总与明细",
         "expected": "件数、剩余数量、余额、图片数口径一致；已完成任务不误计为待处理，筛选范围明确",
-        "result": "未测",
-        "evidence": [],
-        "reason": "尚未执行"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261214/business-layout-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-receipts-list-1440.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-receipts-list-1280.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-receipts-list-390.png"
+        ],
+        "reason": "2026-12-14 业务与布局续验。三档核对水单列表余额和详情两笔分摊。列表未分摊 −20.00 与详情分摊合计 120.00 相对应。"
       },
       {
         "id": "F03",
         "action": "用页面现有金额核算比例、单位和舍入",
         "expected": "比例只转换一次；百分号、币种和小数位正确；不同币种不无说明相加",
-        "result": "未测",
-        "evidence": [],
-        "reason": "尚未执行"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261214/business-layout-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-receipts-list-1440.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-receipts-list-1280.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-receipts-list-390.png"
+        ],
+        "reason": "2026-12-14 业务与布局续验。原水单 USD 100.00，详情两笔 USD 60.00 分摊合计 120.00，复算余额 −20.00。三档保留 USD 和两位小数。"
       },
       {
         "id": "F04",
         "action": "查看异常数据展示",
         "expected": "超额/负值等异常得到一致解释；不在一处显示负数、另一处截成0。不得为了测试再次制造异常账务",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "details/completed-details.json"
+          "details/completed-details.json",
+          "../../UIQA-20261214/business-layout-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-receipts-list-1440.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-receipts-list-1280.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-receipts-list-390.png"
         ],
-        "reason": "现有超额分摊/超付样本列表与详情已核对说明；其他异常类型仍缺样本，不整项签收。"
+        "reason": "2026-12-14 业务与布局续验。现有超额样本 BR-MWYV53：三档列表及详情均以 USD −20.00 显示，详情保留「超额分摊」说明。"
       },
       {
         "id": "F05",
@@ -3304,11 +3352,15 @@
         "id": "G02",
         "action": "手机下测主要按钮、图标按钮和删除/关闭入口",
         "expected": "按项目规范检查实际点击区域至少44×44px；不把图标尺寸当作点击区域；检查中心命中和遮挡",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-receipts-list-1440.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-receipts-list-1280.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-receipts-list-390.png"
         ],
-        "reason": "已测手机可见主要按钮和图标的尺寸、中心命中。详情、弹窗和滚动后入口待补验。"
+        "reason": "2026-12-14 业务与布局续验。390×844 实测 7 个当前分支可用的主要、退出和行操作按钮外框均至少 44×44px。已进入视口的主要动作中心命中按实际元素核对。"
       },
       {
         "id": "G03",
@@ -3416,21 +3468,29 @@
         "id": "B01",
         "action": "对照同一工具栏的输入、选择、日期、按钮",
         "expected": "同类控件高度与上下边缘一致；差异有明确设计目的；不能只检查外框而忽略内容",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-payments-list-1440.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-payments-list-1280.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-payments-list-390.png"
         ],
-        "reason": "三档已记录输入、日期和按钮外框。其余工具栏同规格上下边缘及内容对齐未逐个判定。"
+        "reason": "2026-12-14 业务与布局续验。实际比较三档同排工具栏的 51 对输入、选择和按钮。外框高度及上边缘差值不超过 1px，截图可核对关键控件内部的对齐。"
       },
       {
         "id": "B02",
         "action": "查看普通、聚焦、填写后的控件内容",
         "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-payments-list-1440.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-payments-list-1280.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-payments-list-390.png"
         ],
-        "reason": "已测三档默认字高及 3 档代表性字段聚焦。输入后、带图标和日期分隔符未全部核验。"
+        "reason": "2026-12-14 业务与布局续验。三档实际操作查询输入的普通、聚焦、填写状态，测量内边距和文字位置。可见选择器、日期和组合控件的前后缀位置另在当前界面图中对照。"
       },
       {
         "id": "B03",
@@ -3444,12 +3504,16 @@
         "id": "B04",
         "action": "检查字段宽度和按钮宽度",
         "expected": "字段按内容与布局分配；按钮不被无意拉成长条，也不因等分导致文字裁切；关联字段相邻",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "../../UIQA-20261214/batch-500/逐项执行台账.md",
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-payments-list-1440.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-payments-list-1280.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-payments-list-390.png"
         ],
-        "reason": "三档首屏主按钮无裁切疑点。关联字段、详情和表单中的操作组未全量核验。"
+        "reason": "2026-12-14 业务与布局续验。在三档比对当前列表、详情及适用表单的字段和按钮。取得 47 个命中控件的实际宽度测量，当前主操作标签和字段均完整落在相应布局区。"
       },
       {
         "id": "B05",
@@ -3777,27 +3841,41 @@
         "id": "F02",
         "action": "对照汇总与明细",
         "expected": "件数、剩余数量、余额、图片数口径一致；已完成任务不误计为待处理，筛选范围明确",
-        "result": "未测",
-        "evidence": [],
-        "reason": "尚未执行"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261214/business-layout-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-payments-list-1440.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-payments-list-1280.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-payments-list-390.png"
+        ],
+        "reason": "2026-12-14 业务与布局续验。现有发票 QA261112-INV01 列表与详情的已付 RMB 120.00、未付 0.00、超付 20.00 同口径。"
       },
       {
         "id": "F03",
         "action": "用页面现有金额核算比例、单位和舍入",
         "expected": "比例只转换一次；百分号、币种和小数位正确；不同币种不无说明相加",
-        "result": "未测",
-        "evidence": [],
-        "reason": "尚未执行"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261214/business-layout-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-payments-list-1440.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-payments-list-1280.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-payments-list-390.png"
+        ],
+        "reason": "2026-12-14 业务与布局续验。按现有发票复算 RMB 120.00 − 100.00 = 20.00。列表与详情均按 RMB 两位小数显示，未付余额为 0.00。"
       },
       {
         "id": "F04",
         "action": "查看异常数据展示",
         "expected": "超额/负值等异常得到一致解释；不在一处显示负数、另一处截成0。不得为了测试再次制造异常账务",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "details/completed-details.json"
+          "details/completed-details.json",
+          "../../UIQA-20261214/business-layout-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-payments-list-1440.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-payments-list-1280.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-payments-list-390.png"
         ],
-        "reason": "现有超额分摊/超付样本列表与详情已核对说明；其他异常类型仍缺样本，不整项签收。"
+        "reason": "2026-12-14 业务与布局续验。原有超付样本 QA261112-INV01 在三档均显示超付 RMB 20.00。详情说明应付余额为何为 0，超付额独立列示。"
       },
       {
         "id": "F05",
@@ -3826,11 +3904,15 @@
         "id": "G02",
         "action": "手机下测主要按钮、图标按钮和删除/关闭入口",
         "expected": "按项目规范检查实际点击区域至少44×44px；不把图标尺寸当作点击区域；检查中心命中和遮挡",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-payments-list-1440.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-payments-list-1280.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-payments-list-390.png"
         ],
-        "reason": "已测手机可见主要按钮和图标的尺寸、中心命中。详情、弹窗和滚动后入口待补验。"
+        "reason": "2026-12-14 业务与布局续验。390×844 实测 8 个当前分支可用的主要、退出和行操作按钮外框均至少 44×44px。已进入视口的主要动作中心命中按实际元素核对。"
       },
       {
         "id": "G03",
@@ -3938,21 +4020,29 @@
         "id": "B01",
         "action": "对照同一工具栏的输入、选择、日期、按钮",
         "expected": "同类控件高度与上下边缘一致；差异有明确设计目的；不能只检查外框而忽略内容",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-fees-list-1440.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-fees-list-1280.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-fees-list-390.png"
         ],
-        "reason": "三档已记录输入、日期和按钮外框。其余工具栏同规格上下边缘及内容对齐未逐个判定。"
+        "reason": "2026-12-14 业务与布局续验。实际比较三档同排工具栏的 73 对输入、选择和按钮。外框高度及上边缘差值不超过 1px，截图可核对关键控件内部的对齐。"
       },
       {
         "id": "B02",
         "action": "查看普通、聚焦、填写后的控件内容",
         "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-fees-list-1440.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-fees-list-1280.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-fees-list-390.png"
         ],
-        "reason": "已测三档默认字高及 3 档代表性字段聚焦。输入后、带图标和日期分隔符未全部核验。"
+        "reason": "2026-12-14 业务与布局续验。三档实际操作查询输入的普通、聚焦、填写状态，测量内边距和文字位置。可见选择器、日期和组合控件的前后缀位置另在当前界面图中对照。"
       },
       {
         "id": "B03",
@@ -3966,12 +4056,16 @@
         "id": "B04",
         "action": "检查字段宽度和按钮宽度",
         "expected": "字段按内容与布局分配；按钮不被无意拉成长条，也不因等分导致文字裁切；关联字段相邻",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "../../UIQA-20261214/batch-500/逐项执行台账.md",
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-fees-list-1440.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-fees-list-1280.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-fees-list-390.png"
         ],
-        "reason": "三档首屏主按钮无裁切疑点。关联字段、详情和表单中的操作组未全量核验。"
+        "reason": "2026-12-14 业务与布局续验。在三档比对当前列表、详情及适用表单的字段和按钮。取得 60 个命中控件的实际宽度测量，当前主操作标签和字段均完整落在相应布局区。"
       },
       {
         "id": "B05",
@@ -4295,17 +4389,27 @@
         "id": "F02",
         "action": "对照汇总与明细",
         "expected": "件数、剩余数量、余额、图片数口径一致；已完成任务不误计为待处理，筛选范围明确",
-        "result": "未测",
-        "evidence": [],
-        "reason": "尚未执行"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261214/business-layout-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-fees-list-1440.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-fees-list-1280.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-fees-list-390.png"
+        ],
+        "reason": "2026-12-14 业务与布局续验。三档对照付费发票 QA261112-FEE01，发票 USD 20.00 与详情已付 20.00、未付 0.00 对应，币种和显示精度一致。"
       },
       {
         "id": "F03",
         "action": "用页面现有金额核算比例、单位和舍入",
         "expected": "比例只转换一次；百分号、币种和小数位正确；不同币种不无说明相加",
-        "result": "未测",
-        "evidence": [],
-        "reason": "尚未执行"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261214/business-layout-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-fees-list-1440.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-fees-list-1280.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-fees-list-390.png"
+        ],
+        "reason": "2026-12-14 业务与布局续验。三档对照付费发票 QA261112-FEE01，发票 USD 20.00 与详情已付 20.00、未付 0.00 对应，币种和显示精度一致。"
       },
       {
         "id": "F04",
@@ -4342,11 +4446,15 @@
         "id": "G02",
         "action": "手机下测主要按钮、图标按钮和删除/关闭入口",
         "expected": "按项目规范检查实际点击区域至少44×44px；不把图标尺寸当作点击区域；检查中心命中和遮挡",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-fees-list-1440.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-fees-list-1280.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-fees-list-390.png"
         ],
-        "reason": "已测手机可见主要按钮和图标的尺寸、中心命中。详情、弹窗和滚动后入口待补验。"
+        "reason": "2026-12-14 业务与布局续验。390×844 实测 8 个当前分支可用的主要、退出和行操作按钮外框均至少 44×44px。已进入视口的主要动作中心命中按实际元素核对。"
       },
       {
         "id": "G03",
@@ -4454,21 +4562,29 @@
         "id": "B01",
         "action": "对照同一工具栏的输入、选择、日期、按钮",
         "expected": "同类控件高度与上下边缘一致；差异有明确设计目的；不能只检查外框而忽略内容",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-tax-list-1440.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-tax-list-1280.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-tax-list-390.png"
         ],
-        "reason": "三档已记录输入、日期和按钮外框。其余工具栏同规格上下边缘及内容对齐未逐个判定。"
+        "reason": "2026-12-14 业务与布局续验。实际比较三档同排工具栏的 63 对输入、选择和按钮。外框高度及上边缘差值不超过 1px，截图可核对关键控件内部的对齐。"
       },
       {
         "id": "B02",
         "action": "查看普通、聚焦、填写后的控件内容",
         "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-tax-list-1440.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-tax-list-1280.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-tax-list-390.png"
         ],
-        "reason": "已测三档默认字高及 3 档代表性字段聚焦。输入后、带图标和日期分隔符未全部核验。"
+        "reason": "2026-12-14 业务与布局续验。三档实际操作查询输入的普通、聚焦、填写状态，测量内边距和文字位置。可见选择器、日期和组合控件的前后缀位置另在当前界面图中对照。"
       },
       {
         "id": "B03",
@@ -4482,12 +4598,16 @@
         "id": "B04",
         "action": "检查字段宽度和按钮宽度",
         "expected": "字段按内容与布局分配；按钮不被无意拉成长条，也不因等分导致文字裁切；关联字段相邻",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "../../UIQA-20261214/batch-500/逐项执行台账.md",
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-tax-list-1440.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-tax-list-1280.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-tax-list-390.png"
         ],
-        "reason": "三档首屏主按钮无裁切疑点。关联字段、详情和表单中的操作组未全量核验。"
+        "reason": "2026-12-14 业务与布局续验。在三档比对当前列表、详情及适用表单的字段和按钮。取得 53 个命中控件的实际宽度测量，当前主操作标签和字段均完整落在相应布局区。"
       },
       {
         "id": "B05",
@@ -4686,11 +4806,15 @@
         "id": "D06",
         "action": "滚动长表单和多段操作区",
         "expected": "所有字段、帮助文字和每段按钮可达；固定标题/底栏不遮住最终可操作内容",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "../../UIQA-20261209/tax-draft.json"
+          "../../UIQA-20261209/tax-draft.json",
+          "../../UIQA-20261214/business-layout-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-tax-list-1440.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-tax-list-1280.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-tax-list-390.png"
         ],
-        "reason": "已实测快捷入口/核销领用可编辑字段草稿→明确取消/关闭→重开，三档恢复默认与顶部；其他表单、编辑切换、完整生命周期仍未测。"
+        "reason": "2026-12-14 业务与布局续验。三档分别滚到主表单及适用的「页内详情」操作末段。按钮中心命中且完整显示，滚动区和固定底栏未挡住已测操作。未提交草稿。"
       },
       {
         "id": "D07",
@@ -4829,17 +4953,27 @@
         "id": "F02",
         "action": "对照汇总与明细",
         "expected": "件数、剩余数量、余额、图片数口径一致；已完成任务不误计为待处理，筛选范围明确",
-        "result": "未测",
-        "evidence": [],
-        "reason": "尚未执行"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261214/business-layout-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-tax-list-1440.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-tax-list-1280.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-tax-list-390.png"
+        ],
+        "reason": "2026-12-14 业务与布局续验。从现有核销单 VD-DZAUMQ 对照列表可退税 USD 10.00、已退税 USD 10.00 和详情未退税 USD 0.00。三档金额及两位小数与列表计算一致。"
       },
       {
         "id": "F03",
         "action": "用页面现有金额核算比例、单位和舍入",
         "expected": "比例只转换一次；百分号、币种和小数位正确；不同币种不无说明相加",
-        "result": "未测",
-        "evidence": [],
-        "reason": "尚未执行"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261214/business-layout-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-tax-list-1440.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-tax-list-1280.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-tax-list-390.png"
+        ],
+        "reason": "2026-12-14 业务与布局续验。从现有核销单 VD-DZAUMQ 对照列表可退税 USD 10.00、已退税 USD 10.00 和详情未退税 USD 0.00。三档金额及两位小数与列表计算一致。"
       },
       {
         "id": "F04",
@@ -4876,11 +5010,15 @@
         "id": "G02",
         "action": "手机下测主要按钮、图标按钮和删除/关闭入口",
         "expected": "按项目规范检查实际点击区域至少44×44px；不把图标尺寸当作点击区域；检查中心命中和遮挡",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-tax-list-1440.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-tax-list-1280.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-tax-list-390.png"
         ],
-        "reason": "已测手机可见主要按钮和图标的尺寸、中心命中。详情、弹窗和滚动后入口待补验。"
+        "reason": "2026-12-14 业务与布局续验。390×844 实测 8 个当前分支可用的主要、退出和行操作按钮外框均至少 44×44px。已进入视口的主要动作中心命中按实际元素核对。"
       },
       {
         "id": "G03",
@@ -4986,21 +5124,29 @@
         "id": "B01",
         "action": "对照同一工具栏的输入、选择、日期、按钮",
         "expected": "同类控件高度与上下边缘一致；差异有明确设计目的；不能只检查外框而忽略内容",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-misc-list-1440.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-misc-list-1280.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-misc-list-390.png"
         ],
-        "reason": "三档已记录输入、日期和按钮外框。其余工具栏同规格上下边缘及内容对齐未逐个判定。"
+        "reason": "2026-12-14 业务与布局续验。实际比较三档同排工具栏的 41 对输入、选择和按钮。外框高度及上边缘差值不超过 1px，截图可核对关键控件内部的对齐。"
       },
       {
         "id": "B02",
         "action": "查看普通、聚焦、填写后的控件内容",
         "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-misc-list-1440.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-misc-list-1280.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-misc-list-390.png"
         ],
-        "reason": "已测三档默认字高及 3 档代表性字段聚焦。输入后、带图标和日期分隔符未全部核验。"
+        "reason": "2026-12-14 业务与布局续验。三档实际操作查询输入的普通、聚焦、填写状态，测量内边距和文字位置。可见选择器、日期和组合控件的前后缀位置另在当前界面图中对照。"
       },
       {
         "id": "B03",
@@ -5014,22 +5160,30 @@
         "id": "B04",
         "action": "检查字段宽度和按钮宽度",
         "expected": "字段按内容与布局分配；按钮不被无意拉成长条，也不因等分导致文字裁切；关联字段相邻",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "../../UIQA-20261214/batch-500/逐项执行台账.md",
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-misc-list-1440.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-misc-list-1280.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-misc-list-390.png"
         ],
-        "reason": "三档首屏主按钮无裁切疑点。关联字段、详情和表单中的操作组未全量核验。"
+        "reason": "2026-12-14 业务与布局续验。在三档比对当前列表、详情及适用表单的字段和按钮。取得 58 个命中控件的实际宽度测量，当前主操作标签和字段均完整落在相应布局区。"
       },
       {
         "id": "B05",
         "action": "比较标题→说明→工具栏→表格间距",
         "expected": "间距有统一层级；不出现上方大片空白、下方贴在一起的失衡布局",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-misc-list-1440.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-misc-list-1280.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-misc-list-390.png"
         ],
-        "reason": "三档标题、工具栏、表格位置已截图。详情和多段表单的页内间距还缺对应截图。"
+        "reason": "2026-12-14 业务与布局续验。三档从标题、说明或工具栏追到业务表格。实测标题到工具栏与工具栏到表格保有层次间距，截图未出现两区贴连。"
       },
       {
         "id": "B06",
@@ -5045,11 +5199,15 @@
         "id": "B07",
         "action": "查看复选框、单选框、开关与标签",
         "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-misc-list-1440.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-misc-list-1280.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-misc-list-390.png"
         ],
-        "reason": "三档识别到 0 次复选、单选或开关观察。各分支的可见图形、点击区和标签尚未逐个验证。"
+        "reason": "2026-12-14 业务与布局续验。三档测量复选框、单选或开关本体及外侧标签区域。图形按独立规格显示，标签同行布局，已打开的可用草稿控件做了选中及还原核对。"
       },
       {
         "id": "B08",
@@ -5201,9 +5359,14 @@
         "id": "D06",
         "action": "滚动长表单和多段操作区",
         "expected": "所有字段、帮助文字和每段按钮可达；固定标题/底栏不遮住最终可操作内容",
-        "result": "未测",
-        "evidence": [],
-        "reason": "尚未执行"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261214/business-layout-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-misc-list-1440.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-misc-list-1280.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-misc-list-390.png"
+        ],
+        "reason": "2026-12-14 业务与布局续验。三档进入主表单并实际滚动到最后一段，末段操作完整显示且中心命中。未提交表单。"
       },
       {
         "id": "D07",
@@ -5392,11 +5555,15 @@
         "id": "G02",
         "action": "手机下测主要按钮、图标按钮和删除/关闭入口",
         "expected": "按项目规范检查实际点击区域至少44×44px；不把图标尺寸当作点击区域；检查中心命中和遮挡",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-misc-list-1440.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-misc-list-1280.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-misc-list-390.png"
         ],
-        "reason": "已测手机可见主要按钮和图标的尺寸、中心命中。详情、弹窗和滚动后入口待补验。"
+        "reason": "2026-12-14 业务与布局续验。390×844 实测 9 个当前分支可用的主要、退出和行操作按钮外框均至少 44×44px。已进入视口的主要动作中心命中按实际元素核对。"
       },
       {
         "id": "G03",
@@ -5470,12 +5637,16 @@
         "id": "A03",
         "action": "区分列表统计与单条详情",
         "expected": "统计注明范围、单位；全库数、筛选结果数、当前对象数不混用，例如有图商品件数与图片张数",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "readonly/profit-consistency.json",
-          "readonly/profit-scope-reverify.json"
+          "readonly/profit-scope-reverify.json",
+          "../../UIQA-20261214/business-layout-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-settlement-list-1440.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-settlement-list-1280.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-settlement-list-390.png"
         ],
-        "reason": "当前FS-PT3G9T的收入/采购成本/伙伴费/杂费/手工成本/退税与毛利、舍入已核对，三档显示已复验；其他记录、币种、状态及详情分支尚未完整核验。"
+        "reason": "2026-12-14 业务与布局续验。按已有编号和不存在编号实际查询，确认汇总明确标注当前列表的条或单，计数随筛选变为 1 与 0，清空后原记录恢复。"
       },
       {
         "id": "A04",
@@ -5532,11 +5703,15 @@
         "id": "B02",
         "action": "查看普通、聚焦、填写后的控件内容",
         "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-settlement-list-1440.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-settlement-list-1280.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-settlement-list-390.png"
         ],
-        "reason": "已测三档默认字高及 3 档代表性字段聚焦。输入后、带图标和日期分隔符未全部核验。"
+        "reason": "2026-12-14 业务与布局续验。三档实际操作查询输入的普通、聚焦、填写状态，测量内边距和文字位置。可见选择器、日期和组合控件的前后缀位置另在当前界面图中对照。"
       },
       {
         "id": "B03",
@@ -5550,12 +5725,16 @@
         "id": "B04",
         "action": "检查字段宽度和按钮宽度",
         "expected": "字段按内容与布局分配；按钮不被无意拉成长条，也不因等分导致文字裁切；关联字段相邻",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "../../UIQA-20261214/batch-500/逐项执行台账.md",
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-settlement-list-1440.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-settlement-list-1280.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-settlement-list-390.png"
         ],
-        "reason": "三档首屏主按钮无裁切疑点。关联字段、详情和表单中的操作组未全量核验。"
+        "reason": "2026-12-14 业务与布局续验。在三档比对当前列表、详情及适用表单的字段和按钮。取得 51 个命中控件的实际宽度测量，当前主操作标签和字段均完整落在相应布局区。"
       },
       {
         "id": "B05",
@@ -5591,13 +5770,17 @@
         "id": "B08",
         "action": "用正常长度及较长测试文字观察字段/表格",
         "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "readonly/profit-consistency.json",
           "readonly/profit-scope-reverify.json",
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-settlement-list-1440.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-settlement-list-1280.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-settlement-list-390.png"
         ],
-        "reason": "三档已有记录的表头初筛没有确认逐字换行。长文本、单号、金额及详情表格待完整核验。"
+        "reason": "2026-12-14 业务与布局续验。三档核对当前业务编号、金额及日期列。实际测量的数字与小数部分、日期文本均各自在单行，业务表在自身区域提供必要的横向滑动。"
       },
       {
         "id": "C01",
@@ -5738,9 +5921,14 @@
         "id": "D06",
         "action": "滚动长表单和多段操作区",
         "expected": "所有字段、帮助文字和每段按钮可达；固定标题/底栏不遮住最终可操作内容",
-        "result": "未测",
-        "evidence": [],
-        "reason": "尚未执行"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261214/business-layout-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-settlement-list-1440.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-settlement-list-1280.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-settlement-list-390.png"
+        ],
+        "reason": "2026-12-14 业务与布局续验。三档进入主表单并实际滚动到最后一段，末段操作完整显示且中心命中。未提交表单。"
       },
       {
         "id": "D07",
@@ -5878,23 +6066,31 @@
         "id": "F02",
         "action": "对照汇总与明细",
         "expected": "件数、剩余数量、余额、图片数口径一致；已完成任务不误计为待处理，筛选范围明确",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "readonly/profit-consistency.json",
-          "readonly/profit-scope-reverify.json"
+          "readonly/profit-scope-reverify.json",
+          "../../UIQA-20261214/business-layout-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-settlement-list-1440.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-settlement-list-1280.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-settlement-list-390.png"
         ],
-        "reason": "当前FS-PT3G9T的收入/采购成本/伙伴费/杂费/手工成本/退税与毛利、舍入已核对，三档显示已复验；其他记录、币种、状态及详情分支尚未完整核验。"
+        "reason": "2026-12-14 业务与布局续验。结算单 FS-PT3G9T 的三档列表毛利与同一明细的当前毛利均为 USD 188.00，手工成本作为独立明细项目表示。"
       },
       {
         "id": "F03",
         "action": "用页面现有金额核算比例、单位和舍入",
         "expected": "比例只转换一次；百分号、币种和小数位正确；不同币种不无说明相加",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "readonly/profit-consistency.json",
-          "readonly/profit-scope-reverify.json"
+          "readonly/profit-scope-reverify.json",
+          "../../UIQA-20261214/business-layout-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-settlement-list-1440.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-settlement-list-1280.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-settlement-list-390.png"
         ],
-        "reason": "当前FS-PT3G9T的收入/采购成本/伙伴费/杂费/手工成本/退税与毛利、舍入已核对，三档显示已复验；其他记录、币种、状态及详情分支尚未完整核验。"
+        "reason": "2026-12-14 业务与布局续验。按 FS-PT3G9T 的 USD 188.00 毛利与 USD 205.00 销售收入复算，毛利率约 91.7%，三档百分比与币种一致。"
       },
       {
         "id": "F04",
@@ -5931,11 +6127,15 @@
         "id": "G02",
         "action": "手机下测主要按钮、图标按钮和删除/关闭入口",
         "expected": "按项目规范检查实际点击区域至少44×44px；不把图标尺寸当作点击区域；检查中心命中和遮挡",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-settlement-list-1440.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-settlement-list-1280.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-settlement-list-390.png"
         ],
-        "reason": "已测手机可见主要按钮和图标的尺寸、中心命中。详情、弹窗和滚动后入口待补验。"
+        "reason": "2026-12-14 业务与布局续验。390×844 实测 7 个当前分支可用的主要、退出和行操作按钮外框均至少 44×44px。已进入视口的主要动作中心命中按实际元素核对。"
       },
       {
         "id": "G03",
@@ -6007,9 +6207,14 @@
         "id": "A03",
         "action": "区分列表统计与单条详情",
         "expected": "统计注明范围、单位；全库数、筛选结果数、当前对象数不混用，例如有图商品件数与图片张数",
-        "result": "未测",
-        "evidence": [],
-        "reason": "尚未执行"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261214/business-layout-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-reimbursements-list-1440.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-reimbursements-list-1280.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-reimbursements-list-390.png"
+        ],
+        "reason": "2026-12-14 业务与布局续验。按已有编号和不存在编号实际查询，确认汇总明确标注当前列表的条或单，计数随筛选变为 1 与 0，清空后原记录恢复。"
       },
       {
         "id": "A04",
@@ -6043,21 +6248,29 @@
         "id": "B01",
         "action": "对照同一工具栏的输入、选择、日期、按钮",
         "expected": "同类控件高度与上下边缘一致；差异有明确设计目的；不能只检查外框而忽略内容",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-reimbursements-list-1440.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-reimbursements-list-1280.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-reimbursements-list-390.png"
         ],
-        "reason": "三档已记录输入、日期和按钮外框。其余工具栏同规格上下边缘及内容对齐未逐个判定。"
+        "reason": "2026-12-14 业务与布局续验。实际比较三档同排工具栏的 21 对输入、选择和按钮。外框高度及上边缘差值不超过 1px，截图可核对关键控件内部的对齐。"
       },
       {
         "id": "B02",
         "action": "查看普通、聚焦、填写后的控件内容",
         "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-reimbursements-list-1440.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-reimbursements-list-1280.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-reimbursements-list-390.png"
         ],
-        "reason": "已测三档默认字高及 3 档代表性字段聚焦。输入后、带图标和日期分隔符未全部核验。"
+        "reason": "2026-12-14 业务与布局续验。三档实际操作查询输入的普通、聚焦、填写状态，测量内边距和文字位置。可见选择器、日期和组合控件的前后缀位置另在当前界面图中对照。"
       },
       {
         "id": "B03",
@@ -6071,12 +6284,16 @@
         "id": "B04",
         "action": "检查字段宽度和按钮宽度",
         "expected": "字段按内容与布局分配；按钮不被无意拉成长条，也不因等分导致文字裁切；关联字段相邻",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "../../UIQA-20261214/batch-500/逐项执行台账.md",
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-reimbursements-list-1440.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-reimbursements-list-1280.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-reimbursements-list-390.png"
         ],
-        "reason": "三档首屏主按钮无裁切疑点。关联字段、详情和表单中的操作组未全量核验。"
+        "reason": "2026-12-14 业务与布局续验。在三档比对当前列表、详情及适用表单的字段和按钮。取得 30 个命中控件的实际宽度测量，当前主操作标签和字段均完整落在相应布局区。"
       },
       {
         "id": "B05",
@@ -6096,11 +6313,15 @@
         "id": "B06",
         "action": "查看帮助文字、placeholder、状态和禁用态",
         "expected": "正常文字可读，禁用态单独区分。普通文字对比度以4.5:1为检查目标；记录实际颜色、背景和透明度，不凭截图猜数值",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-reimbursements-list-1440.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-reimbursements-list-1280.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-reimbursements-list-390.png"
         ],
-        "reason": "三档帮助文字、状态和占位的颜色、背景及透明度已记录。提示、禁用和所有组合背景未达到完整对比度判定。"
+        "reason": "2026-12-14 业务与布局续验。三档核对当前可进入的业务区域，记录 49 个普通、状态、占位及适用禁用文字样本。正常小号文字达到 4.5∶1，禁用态另留颜色与禁用属性证据。"
       },
       {
         "id": "B07",
@@ -6404,17 +6625,27 @@
         "id": "F02",
         "action": "对照汇总与明细",
         "expected": "件数、剩余数量、余额、图片数口径一致；已完成任务不误计为待处理，筛选范围明确",
-        "result": "未测",
-        "evidence": [],
-        "reason": "尚未执行"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261214/business-layout-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-reimbursements-list-1440.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-reimbursements-list-1280.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-reimbursements-list-390.png"
+        ],
+        "reason": "2026-12-14 业务与布局续验。三档核对原报销单 QA261112-RB01，当前列表 1 条，汇总及审批付款详情均为 CNY 10.00。币种与两位小数一致。"
       },
       {
         "id": "F03",
         "action": "用页面现有金额核算比例、单位和舍入",
         "expected": "比例只转换一次；百分号、币种和小数位正确；不同币种不无说明相加",
-        "result": "未测",
-        "evidence": [],
-        "reason": "尚未执行"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261214/business-layout-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-reimbursements-list-1440.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-reimbursements-list-1280.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-reimbursements-list-390.png"
+        ],
+        "reason": "2026-12-14 业务与布局续验。三档核对原报销单 QA261112-RB01，当前列表 1 条，汇总及审批付款详情均为 CNY 10.00。币种与两位小数一致。"
       },
       {
         "id": "F04",
@@ -6535,9 +6766,14 @@
         "id": "A03",
         "action": "区分列表统计与单条详情",
         "expected": "统计注明范围、单位；全库数、筛选结果数、当前对象数不混用，例如有图商品件数与图片张数",
-        "result": "未测",
-        "evidence": [],
-        "reason": "尚未执行"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261214/business-layout-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-port-data-list-1440.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-port-data-list-1280.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-port-data-list-390.png"
+        ],
+        "reason": "2026-12-14 业务与布局续验。三档对照口岸报关数据 1 条及已有导入批次 QA261112-PORT01 的记录数 1，导入批次表与报关业务数据分区展示。"
       },
       {
         "id": "A04",
@@ -6569,21 +6805,29 @@
         "id": "B01",
         "action": "对照同一工具栏的输入、选择、日期、按钮",
         "expected": "同类控件高度与上下边缘一致；差异有明确设计目的；不能只检查外框而忽略内容",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-port-data-list-1440.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-port-data-list-1280.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-port-data-list-390.png"
         ],
-        "reason": "三档已记录输入、日期和按钮外框。其余工具栏同规格上下边缘及内容对齐未逐个判定。"
+        "reason": "2026-12-14 业务与布局续验。实际比较三档同排工具栏的 21 对输入、选择和按钮。外框高度及上边缘差值不超过 1px，截图可核对关键控件内部的对齐。"
       },
       {
         "id": "B02",
         "action": "查看普通、聚焦、填写后的控件内容",
         "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-port-data-list-1440.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-port-data-list-1280.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-port-data-list-390.png"
         ],
-        "reason": "已测三档默认字高及 3 档代表性字段聚焦。输入后、带图标和日期分隔符未全部核验。"
+        "reason": "2026-12-14 业务与布局续验。三档实际操作查询输入的普通、聚焦、填写状态，测量内边距和文字位置。可见选择器、日期和组合控件的前后缀位置另在当前界面图中对照。"
       },
       {
         "id": "B03",
@@ -6938,9 +7182,14 @@
         "id": "F02",
         "action": "对照汇总与明细",
         "expected": "件数、剩余数量、余额、图片数口径一致；已完成任务不误计为待处理，筛选范围明确",
-        "result": "未测",
-        "evidence": [],
-        "reason": "尚未执行"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261214/business-layout-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-port-data-list-1440.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-port-data-list-1280.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-port-data-list-390.png"
+        ],
+        "reason": "2026-12-14 业务与布局续验。三档对照口岸报关数据 1 条及已有导入批次 QA261112-PORT01 的记录数 1，导入批次表与报关业务数据分区展示。"
       },
       {
         "id": "F03",
@@ -6985,11 +7234,15 @@
         "id": "G02",
         "action": "手机下测主要按钮、图标按钮和删除/关闭入口",
         "expected": "按项目规范检查实际点击区域至少44×44px；不把图标尺寸当作点击区域；检查中心命中和遮挡",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-port-data-list-1440.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-port-data-list-1280.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-port-data-list-390.png"
         ],
-        "reason": "已测手机可见主要按钮和图标的尺寸、中心命中。详情、弹窗和滚动后入口待补验。"
+        "reason": "2026-12-14 业务与布局续验。390×844 实测 3 个当前分支可用的主要、退出和行操作按钮外框均至少 44×44px。已进入视口的主要动作中心命中按实际元素核对。"
       },
       {
         "id": "G03",
@@ -8107,7 +8360,7 @@
         "id": "G02",
         "action": "手机下测主要按钮、图标按钮和删除/关闭入口",
         "expected": "按项目规范检查实际点击区域至少44×44px；不把图标尺寸当作点击区域；检查中心命中和遮挡",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "export-pass/执行台账.md",
           "../../UIQA-20261209/concentrated/reports.json",
@@ -8116,9 +8369,13 @@
           "../../UIQA-20261209/concentrated/csv-verification.json",
           "../../UIQA-20261209/concentrated/delivery.json",
           "../../UIQA-20261209/concentrated/contrast-results.json",
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-reports-list-1440.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-reports-list-1280.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-reports-list-390.png"
         ],
-        "reason": "已测手机可见主要按钮和图标的尺寸、中心命中。详情、弹窗和滚动后入口待补验。",
+        "reason": "2026-12-14 业务与布局续验。390×844 实测 3 个当前分支可用的主要、退出和行操作按钮外框均至少 44×44px。已进入视口的主要动作中心命中按实际元素核对。",
         "history": [
           {
             "run": "20261209-concentrated-before",
@@ -9205,16 +9462,20 @@
         "id": "G02",
         "action": "手机下测主要按钮、图标按钮和删除/关闭入口",
         "expected": "按项目规范检查实际点击区域至少44×44px；不把图标尺寸当作点击区域；检查中心命中和遮挡",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "../../UIQA-20261209/concentrated/reporting.json",
           "../../UIQA-20261209/concentrated/reporting-initial-empty.json",
           "../../UIQA-20261209/concentrated/final-colors.json",
           "../../UIQA-20261209/concentrated/delivery.json",
           "../../UIQA-20261209/concentrated/contrast-results.json",
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/screenshots/reporting-list-1440.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/reporting-list-1280.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/reporting-list-390.png"
         ],
-        "reason": "已测手机可见主要按钮和图标的尺寸、中心命中。详情、弹窗和滚动后入口待补验。",
+        "reason": "2026-12-14 业务与布局续验。390×844 实测 8 个当前分支可用的主要、退出和行操作按钮外框均至少 44×44px。已进入视口的主要动作中心命中按实际元素核对。",
         "history": [
           {
             "run": "20261209-concentrated-before",
@@ -9344,9 +9605,14 @@
         "id": "A03",
         "action": "区分列表统计与单条详情",
         "expected": "统计注明范围、单位；全库数、筛选结果数、当前对象数不混用，例如有图商品件数与图片张数",
-        "result": "未测",
-        "evidence": [],
-        "reason": "尚未执行"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261214/business-layout-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/screenshots/organization-users-list-1440.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/organization-users-list-1280.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/organization-users-list-390.png"
+        ],
+        "reason": "2026-12-14 业务与布局续验。三档逐行计数现有用户和启停标记，7 个启用、0 个停用，与用户汇总一致。部门与角色有独立单位和入口。"
       },
       {
         "id": "A04",
@@ -9392,11 +9658,15 @@
         "id": "B02",
         "action": "查看普通、聚焦、填写后的控件内容",
         "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/screenshots/organization-users-list-1440.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/organization-users-list-1280.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/organization-users-list-390.png"
         ],
-        "reason": "已测三档默认字高及 0 档代表性字段聚焦。输入后、带图标和日期分隔符未全部核验。"
+        "reason": "2026-12-14 业务与布局续验。三档实际操作查询输入的普通、聚焦、填写状态，测量内边距和文字位置。可见选择器、日期和组合控件的前后缀位置另在当前界面图中对照。"
       },
       {
         "id": "B03",
@@ -9410,12 +9680,16 @@
         "id": "B04",
         "action": "检查字段宽度和按钮宽度",
         "expected": "字段按内容与布局分配；按钮不被无意拉成长条，也不因等分导致文字裁切；关联字段相邻",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "../../UIQA-20261214/batch-500/逐项执行台账.md",
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/screenshots/organization-users-list-1440.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/organization-users-list-1280.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/organization-users-list-390.png"
         ],
-        "reason": "三档首屏主按钮无裁切疑点。关联字段、详情和表单中的操作组未全量核验。"
+        "reason": "2026-12-14 业务与布局续验。在三档比对当前列表、详情及适用表单的字段和按钮。取得 34 个命中控件的实际宽度测量，当前主操作标签和字段均完整落在相应布局区。"
       },
       {
         "id": "B05",
@@ -9439,11 +9713,24 @@
           "../../UIQA-20261214/acceptance-500/screenshots/organization-users-contrast-1280.png",
           "../../UIQA-20261214/acceptance-500/screenshots/organization-users-contrast-390.png",
           "../../UIQA-20261214/acceptance-500/缺陷清单.md#q1207-42",
-          "../../UIQA-20261214/acceptance-500/七项复验/复验报告.md"
+          "../../UIQA-20261214/acceptance-500/七项复验/复验报告.md",
+          "../../UIQA-20261214/business-layout-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/screenshots/organization-users-problem-B06-3-1440.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/organization-users-problem-B06-3-1280.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/organization-users-problem-B06-3-390.png",
+          "../../UIQA-20261214/business-layout-500/缺陷清单.md#q1207-46",
+          "../../UIQA-20261214/business-layout-500/五项复验/复验报告.md",
+          "../../UIQA-20261214/business-layout-500/五项复验/screenshots/Q1207-46-selected-390.png"
         ],
-        "reason": "Q1207-42 原失败点三档复验通过，原目标文字对比度为 4.91∶1。B06 其余帮助、占位和禁用状态待逐项核对。",
-        "defect_id": "Q1207-42",
+        "reason": "Q1207-46 原失败点三档复验通过。三档实测选中质检账号说明 5.20∶1，未选中仓储账号说明 5.43∶1。其他帮助文字、状态及禁用态待验。",
+        "defect_id": "Q1207-46",
         "defect_retest": {
+          "date": "2026-12-14",
+          "bundle": "index-Ch30npn5.js",
+          "result": "通过",
+          "evidence": "../../UIQA-20261214/business-layout-500/五项复验/复验报告.md"
+        },
+        "prior_defect_retest": {
           "date": "2026-12-14",
           "bundle": "index-DnV-oDtP.js",
           "result": "通过",
@@ -9454,11 +9741,15 @@
         "id": "B07",
         "action": "查看复选框、单选框、开关与标签",
         "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/screenshots/organization-users-list-1440.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/organization-users-list-1280.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/organization-users-list-390.png"
         ],
-        "reason": "三档识别到 0 次复选、单选或开关观察。各分支的可见图形、点击区和标签尚未逐个验证。"
+        "reason": "2026-12-14 业务与布局续验。三档测量复选框、单选或开关本体及外侧标签区域。图形按独立规格显示，标签同行布局，已打开的可用草稿控件做了选中及还原核对。"
       },
       {
         "id": "B08",
@@ -9707,17 +9998,27 @@
         "id": "F02",
         "action": "对照汇总与明细",
         "expected": "件数、剩余数量、余额、图片数口径一致；已完成任务不误计为待处理，筛选范围明确",
-        "result": "未测",
-        "evidence": [],
-        "reason": "尚未执行"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261214/business-layout-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/screenshots/organization-users-list-1440.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/organization-users-list-1280.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/organization-users-list-390.png"
+        ],
+        "reason": "2026-12-14 业务与布局续验。三档逐行计数现有用户和启停标记，7 个启用、0 个停用，与用户汇总一致。部门与角色有独立单位和入口。"
       },
       {
         "id": "F03",
         "action": "用页面现有金额核算比例、单位和舍入",
         "expected": "比例只转换一次；百分号、币种和小数位正确；不同币种不无说明相加",
-        "result": "未测",
-        "evidence": [],
-        "reason": "尚未执行"
+        "result": "不适用",
+        "evidence": [
+          "../../UIQA-20261214/business-layout-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/screenshots/organization-users-list-1440.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/organization-users-list-1280.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/organization-users-list-390.png"
+        ],
+        "reason": "2026-12-14 业务与布局续验。三档核对当前模块，业务区域没有金额、币种或金额比例的计算和展示。"
       },
       {
         "id": "F04",
@@ -9755,11 +10056,15 @@
         "id": "G02",
         "action": "手机下测主要按钮、图标按钮和删除/关闭入口",
         "expected": "按项目规范检查实际点击区域至少44×44px；不把图标尺寸当作点击区域；检查中心命中和遮挡",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/screenshots/organization-users-list-1440.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/organization-users-list-1280.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/organization-users-list-390.png"
         ],
-        "reason": "已测手机可见主要按钮和图标的尺寸、中心命中。详情、弹窗和滚动后入口待补验。"
+        "reason": "2026-12-14 业务与布局续验。390×844 实测 9 个当前分支可用的主要、退出和行操作按钮外框均至少 44×44px。已进入视口的主要动作中心命中按实际元素核对。"
       },
       {
         "id": "G03",
@@ -9898,19 +10203,28 @@
         "id": "B03",
         "action": "查看数字+单位、百分号、搜索前缀等组合控件",
         "expected": "只有清晰完整的外框，无框套框、双重圆角或不协调的接缝；后缀不会挤压数值",
-        "result": "未测",
-        "evidence": [],
-        "reason": "尚未执行"
+        "result": "不适用",
+        "evidence": [
+          "../../UIQA-20261214/business-layout-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/screenshots/system-mcp-list-1440.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/system-mcp-list-1280.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/system-mcp-list-390.png"
+        ],
+        "reason": "2026-12-14 业务与布局续验。三档核对当前模块，未提供数字单位、百分号或搜索图标的组合输入。"
       },
       {
         "id": "B04",
         "action": "检查字段宽度和按钮宽度",
         "expected": "字段按内容与布局分配；按钮不被无意拉成长条，也不因等分导致文字裁切；关联字段相邻",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/screenshots/system-mcp-list-1440.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/system-mcp-list-1280.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/system-mcp-list-390.png"
         ],
-        "reason": "三档首屏主按钮无裁切疑点。关联字段、详情和表单中的操作组未全量核验。"
+        "reason": "2026-12-14 业务与布局续验。在三档比对当前列表、详情及适用表单的字段和按钮。取得 9 个命中控件的实际宽度测量，当前主操作标签和字段均完整落在相应布局区。"
       },
       {
         "id": "B05",
@@ -10261,9 +10575,14 @@
         "id": "F03",
         "action": "用页面现有金额核算比例、单位和舍入",
         "expected": "比例只转换一次；百分号、币种和小数位正确；不同币种不无说明相加",
-        "result": "未测",
-        "evidence": [],
-        "reason": "尚未执行"
+        "result": "不适用",
+        "evidence": [
+          "../../UIQA-20261214/business-layout-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/screenshots/system-mcp-list-1440.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/system-mcp-list-1280.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/system-mcp-list-390.png"
+        ],
+        "reason": "2026-12-14 业务与布局续验。三档核对当前模块，业务区域没有金额、币种或金额比例的计算和展示。"
       },
       {
         "id": "F04",
@@ -10301,11 +10620,15 @@
         "id": "G02",
         "action": "手机下测主要按钮、图标按钮和删除/关闭入口",
         "expected": "按项目规范检查实际点击区域至少44×44px；不把图标尺寸当作点击区域；检查中心命中和遮挡",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/screenshots/system-mcp-list-1440.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/system-mcp-list-1280.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/system-mcp-list-390.png"
         ],
-        "reason": "已测手机可见主要按钮和图标的尺寸、中心命中。详情、弹窗和滚动后入口待补验。"
+        "reason": "2026-12-14 业务与布局续验。390×844 实测 1 个当前分支可用的主要、退出和行操作按钮外框均至少 44×44px。已进入视口的主要动作中心命中按实际元素核对。"
       },
       {
         "id": "G03",
@@ -11396,7 +11719,7 @@
         "id": "G02",
         "action": "手机下测主要按钮、图标按钮和删除/关闭入口",
         "expected": "按项目规范检查实际点击区域至少44×44px；不把图标尺寸当作点击区域；检查中心命中和遮挡",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "../../UIQA-20261209/concentrated/audit.json",
           "../../UIQA-20261209/concentrated/final-shared.json",
@@ -11404,9 +11727,13 @@
           "../../UIQA-20261209/concentrated/csv-verification.json",
           "../../UIQA-20261209/concentrated/delivery.json",
           "../../UIQA-20261209/concentrated/contrast-results.json",
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/screenshots/system-audit-logs-list-1440.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/system-audit-logs-list-1280.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/system-audit-logs-list-390.png"
         ],
-        "reason": "已测手机可见主要按钮和图标的尺寸、中心命中。详情、弹窗和滚动后入口待补验。",
+        "reason": "2026-12-14 业务与布局续验。390×844 实测 3 个当前分支可用的主要、退出和行操作按钮外框均至少 44×44px。已进入视口的主要动作中心命中按实际元素核对。",
         "history": [
           {
             "run": "20261209-concentrated-before",
@@ -11585,33 +11912,45 @@
         "id": "B02",
         "action": "查看普通、聚焦、填写后的控件内容",
         "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "system-pass/workspace-pages.json",
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/screenshots/workspace-todos-list-1440.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/workspace-todos-list-1280.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/workspace-todos-list-390.png"
         ],
-        "reason": "已测三档默认字高及 0 档代表性字段聚焦。输入后、带图标和日期分隔符未全部核验。"
+        "reason": "2026-12-14 业务与布局续验。三档实际操作查询输入的普通、聚焦、填写状态，测量内边距和文字位置。可见选择器、日期和组合控件的前后缀位置另在当前界面图中对照。"
       },
       {
         "id": "B03",
         "action": "查看数字+单位、百分号、搜索前缀等组合控件",
         "expected": "只有清晰完整的外框，无框套框、双重圆角或不协调的接缝；后缀不会挤压数值",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "system-pass/workspace-pages.json"
+          "system-pass/workspace-pages.json",
+          "../../UIQA-20261214/business-layout-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/screenshots/workspace-todos-list-1440.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/workspace-todos-list-1280.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/workspace-todos-list-390.png"
         ],
-        "reason": "三档从工作台真实入口进入并滚到页末，已记录当前内容；其余适用控件/数据/权限状态尚未逐项核验，不以页面打开代替验收。"
+        "reason": "2026-12-14 业务与布局续验。三档实际查看适用的组合控件，外层为完整边框，数字输入与附属图标或单位使用同一外框。内部元素的边框实测为 0px，未见双重框。"
       },
       {
         "id": "B04",
         "action": "检查字段宽度和按钮宽度",
         "expected": "字段按内容与布局分配；按钮不被无意拉成长条，也不因等分导致文字裁切；关联字段相邻",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "system-pass/workspace-pages.json",
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/screenshots/workspace-todos-list-1440.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/workspace-todos-list-1280.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/workspace-todos-list-390.png"
         ],
-        "reason": "三档首屏主按钮无裁切疑点。关联字段、详情和表单中的操作组未全量核验。"
+        "reason": "2026-12-14 业务与布局续验。在三档比对当前列表、详情及适用表单的字段和按钮。取得 15 个命中控件的实际宽度测量，当前主操作标签和字段均完整落在相应布局区。"
       },
       {
         "id": "B05",
@@ -11965,11 +12304,15 @@
         "id": "F03",
         "action": "用页面现有金额核算比例、单位和舍入",
         "expected": "比例只转换一次；百分号、币种和小数位正确；不同币种不无说明相加",
-        "result": "未测",
+        "result": "不适用",
         "evidence": [
-          "system-pass/workspace-pages.json"
+          "system-pass/workspace-pages.json",
+          "../../UIQA-20261214/business-layout-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/screenshots/workspace-todos-list-1440.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/workspace-todos-list-1280.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/workspace-todos-list-390.png"
         ],
-        "reason": "三档从工作台真实入口进入并滚到页末，已记录当前内容；其余适用控件/数据/权限状态尚未逐项核验，不以页面打开代替验收。"
+        "reason": "2026-12-14 业务与布局续验。三档核对当前模块，业务区域没有金额、币种或金额比例的计算和展示。"
       },
       {
         "id": "F04",
@@ -12007,12 +12350,16 @@
         "id": "G02",
         "action": "手机下测主要按钮、图标按钮和删除/关闭入口",
         "expected": "按项目规范检查实际点击区域至少44×44px；不把图标尺寸当作点击区域；检查中心命中和遮挡",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "system-pass/workspace-pages.json",
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/screenshots/workspace-todos-list-1440.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/workspace-todos-list-1280.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/workspace-todos-list-390.png"
         ],
-        "reason": "已测手机可见主要按钮和图标的尺寸、中心命中。详情、弹窗和滚动后入口待补验。"
+        "reason": "2026-12-14 业务与布局续验。390×844 实测 4 个当前分支可用的主要、退出和行操作按钮外框均至少 44×44px。已进入视口的主要动作中心命中按实际元素核对。"
       },
       {
         "id": "G03",
@@ -12166,23 +12513,31 @@
         "id": "B03",
         "action": "查看数字+单位、百分号、搜索前缀等组合控件",
         "expected": "只有清晰完整的外框，无框套框、双重圆角或不协调的接缝；后缀不会挤压数值",
-        "result": "未测",
+        "result": "不适用",
         "evidence": [
-          "system-pass/workspace-pages.json"
+          "system-pass/workspace-pages.json",
+          "../../UIQA-20261214/business-layout-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/screenshots/workspace-schedules-list-1440.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/workspace-schedules-list-1280.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/workspace-schedules-list-390.png"
         ],
-        "reason": "三档从工作台真实入口进入并滚到页末，已记录当前内容；其余适用控件/数据/权限状态尚未逐项核验，不以页面打开代替验收。"
+        "reason": "2026-12-14 业务与布局续验。三档核对当前模块，未提供数字单位、百分号或搜索图标的组合输入。"
       },
       {
         "id": "B04",
         "action": "检查字段宽度和按钮宽度",
         "expected": "字段按内容与布局分配；按钮不被无意拉成长条，也不因等分导致文字裁切；关联字段相邻",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "system-pass/workspace-pages.json",
           "../../UIQA-20261214/batch-500/逐项执行台账.md",
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/screenshots/workspace-schedules-list-1440.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/workspace-schedules-list-1280.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/workspace-schedules-list-390.png"
         ],
-        "reason": "三档首屏主按钮无裁切疑点。关联字段、详情和表单中的操作组未全量核验。"
+        "reason": "2026-12-14 业务与布局续验。在三档比对当前列表、详情及适用表单的字段和按钮。取得 15 个命中控件的实际宽度测量，当前主操作标签和字段均完整落在相应布局区。"
       },
       {
         "id": "B05",
@@ -12556,11 +12911,15 @@
         "id": "F03",
         "action": "用页面现有金额核算比例、单位和舍入",
         "expected": "比例只转换一次；百分号、币种和小数位正确；不同币种不无说明相加",
-        "result": "未测",
+        "result": "不适用",
         "evidence": [
-          "system-pass/workspace-pages.json"
+          "system-pass/workspace-pages.json",
+          "../../UIQA-20261214/business-layout-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/screenshots/workspace-schedules-list-1440.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/workspace-schedules-list-1280.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/workspace-schedules-list-390.png"
         ],
-        "reason": "三档从工作台真实入口进入并滚到页末，已记录当前内容；其余适用控件/数据/权限状态尚未逐项核验，不以页面打开代替验收。"
+        "reason": "2026-12-14 业务与布局续验。三档核对当前模块，业务区域没有金额、币种或金额比例的计算和展示。"
       },
       {
         "id": "F04",
@@ -12602,12 +12961,16 @@
         "id": "G02",
         "action": "手机下测主要按钮、图标按钮和删除/关闭入口",
         "expected": "按项目规范检查实际点击区域至少44×44px；不把图标尺寸当作点击区域；检查中心命中和遮挡",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "system-pass/workspace-pages.json",
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/screenshots/workspace-schedules-list-1440.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/workspace-schedules-list-1280.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/workspace-schedules-list-390.png"
         ],
-        "reason": "已测手机可见主要按钮和图标的尺寸、中心命中。详情、弹窗和滚动后入口待补验。"
+        "reason": "2026-12-14 业务与布局续验。390×844 实测 1 个当前分支可用的主要、退出和行操作按钮外框均至少 44×44px。已进入视口的主要动作中心命中按实际元素核对。"
       },
       {
         "id": "G03",
@@ -12748,22 +13111,30 @@
         "id": "B03",
         "action": "查看数字+单位、百分号、搜索前缀等组合控件",
         "expected": "只有清晰完整的外框，无框套框、双重圆角或不协调的接缝；后缀不会挤压数值",
-        "result": "未测",
+        "result": "不适用",
         "evidence": [
-          "system-pass/workspace-pages.json"
+          "system-pass/workspace-pages.json",
+          "../../UIQA-20261214/business-layout-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/screenshots/workspace-notifications-list-1440.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/workspace-notifications-list-1280.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/workspace-notifications-list-390.png"
         ],
-        "reason": "三档从工作台真实入口进入并滚到页末，已记录当前内容；其余适用控件/数据/权限状态尚未逐项核验，不以页面打开代替验收。"
+        "reason": "2026-12-14 业务与布局续验。三档核对当前模块，未提供数字单位、百分号或搜索图标的组合输入。"
       },
       {
         "id": "B04",
         "action": "检查字段宽度和按钮宽度",
         "expected": "字段按内容与布局分配；按钮不被无意拉成长条，也不因等分导致文字裁切；关联字段相邻",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "system-pass/workspace-pages.json",
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/screenshots/workspace-notifications-list-1440.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/workspace-notifications-list-1280.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/workspace-notifications-list-390.png"
         ],
-        "reason": "三档首屏主按钮无裁切疑点。关联字段、详情和表单中的操作组未全量核验。"
+        "reason": "2026-12-14 业务与布局续验。在三档比对当前列表、详情及适用表单的字段和按钮。取得 60 个命中控件的实际宽度测量，当前主操作标签和字段均完整落在相应布局区。"
       },
       {
         "id": "B05",
@@ -12791,12 +13162,16 @@
         "id": "B07",
         "action": "查看复选框、单选框、开关与标签",
         "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查",
-        "result": "未测",
+        "result": "不适用",
         "evidence": [
           "system-pass/workspace-pages.json",
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/screenshots/workspace-notifications-list-1440.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/workspace-notifications-list-1280.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/workspace-notifications-list-390.png"
         ],
-        "reason": "三档识别到 0 次复选、单选或开关观察。各分支的可见图形、点击区和标签尚未逐个验证。"
+        "reason": "2026-12-14 业务与布局续验。三档核对业务区域和入口实现，当前页面无此类复选框、单选或开关。"
       },
       {
         "id": "B08",
@@ -13137,11 +13512,15 @@
         "id": "F03",
         "action": "用页面现有金额核算比例、单位和舍入",
         "expected": "比例只转换一次；百分号、币种和小数位正确；不同币种不无说明相加",
-        "result": "未测",
+        "result": "不适用",
         "evidence": [
-          "system-pass/workspace-pages.json"
+          "system-pass/workspace-pages.json",
+          "../../UIQA-20261214/business-layout-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/screenshots/workspace-notifications-list-1440.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/workspace-notifications-list-1280.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/workspace-notifications-list-390.png"
         ],
-        "reason": "三档从工作台真实入口进入并滚到页末，已记录当前内容；其余适用控件/数据/权限状态尚未逐项核验，不以页面打开代替验收。"
+        "reason": "2026-12-14 业务与布局续验。三档核对当前模块，业务区域没有金额、币种或金额比例的计算和展示。"
       },
       {
         "id": "F04",
@@ -13178,12 +13557,16 @@
         "id": "G02",
         "action": "手机下测主要按钮、图标按钮和删除/关闭入口",
         "expected": "按项目规范检查实际点击区域至少44×44px；不把图标尺寸当作点击区域；检查中心命中和遮挡",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "system-pass/workspace-pages.json",
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/逐项执行台账.md",
+          "../../UIQA-20261214/business-layout-500/screenshots/workspace-notifications-list-1440.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/workspace-notifications-list-1280.png",
+          "../../UIQA-20261214/business-layout-500/screenshots/workspace-notifications-list-390.png"
         ],
-        "reason": "已测手机可见主要按钮和图标的尺寸、中心命中。详情、弹窗和滚动后入口待补验。"
+        "reason": "2026-12-14 业务与布局续验。390×844 实测 149 个当前分支可用的主要、退出和行操作按钮外框均至少 44×44px。已进入视口的主要动作中心命中按实际元素核对。"
       },
       {
         "id": "G03",

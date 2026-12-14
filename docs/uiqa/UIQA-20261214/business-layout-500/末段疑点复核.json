@@ -1,0 +1,235 @@
+[
+  {
+    "route": "/masterdata/products",
+    "build": "index-hyP83zPd.js",
+    "evidence": [
+      {
+        "mode": "编辑商品",
+        "views": [
+          {
+            "view": [
+              1440,
+              900
+            ],
+            "items": [
+              {
+                "q": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[2]/button[2]",
+                "label": "保存商品",
+                "put": [
+                  1081.7578125,
+                  781.2265625,
+                  106.2421875,
+                  36
+                ],
+                "hit": true,
+                "disabled": false,
+                "shot": "screenshots/masterdata-products-footer-0-1440-0.png"
+              }
+            ]
+          },
+          {
+            "view": [
+              1280,
+              720
+            ],
+            "items": [
+              {
+                "q": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[2]/button[2]",
+                "label": "保存商品",
+                "put": [
+                  1001.7578125,
+                  622.8203125,
+                  106.2421875,
+                  36
+                ],
+                "hit": true,
+                "disabled": false,
+                "shot": "screenshots/masterdata-products-footer-0-1280-0.png"
+              }
+            ]
+          },
+          {
+            "view": [
+              390,
+              844
+            ],
+            "items": [
+              {
+                "q": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[2]/button[2]",
+                "label": "保存商品",
+                "put": [
+                  223.7578125,
+                  723.9453125,
+                  106.2421875,
+                  44
+                ],
+                "hit": true,
+                "disabled": false,
+                "shot": "screenshots/masterdata-products-footer-0-390-0.png"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "mode": "编辑",
+        "views": [],
+        "error": "ElementResolutionError: page.click failed: Selector xpath=//section[contains(@class,\"react-workspace\")]//button[@type=\"button\" and not(@disabled) and normalize-space(.)=\"编辑\"] matched 0 eleme"
+      }
+    ],
+    "errors": []
+  },
+  {
+    "route": "/purchase/followup",
+    "build": "index-hyP83zPd.js",
+    "evidence": [
+      {
+        "mode": "配置/生成",
+        "views": [
+          {
+            "view": [
+              1440,
+              900
+            ],
+            "items": [
+              {
+                "q": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[1]/button[1]",
+                "label": "保存跟单模板",
+                "put": [
+                  252,
+                  763.078125,
+                  117.5625,
+                  36
+                ],
+                "hit": true,
+                "disabled": false,
+                "shot": "screenshots/purchase-followup-footer-0-1440-0.png"
+              },
+              {
+                "q": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[2]/button[1]",
+                "label": "生成跟单计划",
+                "put": [
+                  267,
+                  461.4296875,
+                  117.5625,
+                  36
+                ],
+                "hit": true,
+                "disabled": false,
+                "shot": "screenshots/purchase-followup-footer-0-1440-1.png"
+              },
+              {
+                "q": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[3]/button[1]",
+                "label": "回写实际日期",
+                "put": [
+                  267,
+                  770.28125,
+                  117.5625,
+                  36
+                ],
+                "hit": true,
+                "disabled": false,
+                "shot": "screenshots/purchase-followup-footer-0-1440-2.png"
+              }
+            ]
+          },
+          {
+            "view": [
+              1280,
+              720
+            ],
+            "items": [
+              {
+                "q": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[1]/button[1]",
+                "label": "保存跟单模板",
+                "put": [
+                  172,
+                  370.9765625,
+                  117.5625,
+                  36
+                ],
+                "hit": true,
+                "disabled": false,
+                "shot": "screenshots/purchase-followup-footer-0-1280-0.png"
+              },
+              {
+                "q": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[2]/button[1]",
+                "label": "生成跟单计划",
+                "put": [
+                  187,
+                  591.828125,
+                  117.5625,
+                  36
+                ],
+                "hit": true,
+                "disabled": false,
+                "shot": "screenshots/purchase-followup-footer-0-1280-1.png"
+              },
+              {
+                "q": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[3]/button[1]",
+                "label": "回写实际日期",
+                "put": [
+                  187,
+                  612.1796875,
+                  117.5625,
+                  36
+                ],
+                "hit": true,
+                "disabled": false,
+                "shot": "screenshots/purchase-followup-footer-0-1280-2.png"
+              }
+            ]
+          },
+          {
+            "view": [
+              390,
+              844
+            ],
+            "items": [
+              {
+                "q": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[1]/button[1]",
+                "label": "保存跟单模板",
+                "put": [
+                  60,
+                  531.359375,
+                  117.5625,
+                  44
+                ],
+                "hit": true,
+                "disabled": false,
+                "shot": "screenshots/purchase-followup-footer-0-390-0.png"
+              },
+              {
+                "q": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[2]/button[1]",
+                "label": "生成跟单计划",
+                "put": [
+                  75,
+                  449.2109375,
+                  117.5625,
+                  44
+                ],
+                "hit": true,
+                "disabled": false,
+                "shot": "screenshots/purchase-followup-footer-0-390-1.png"
+              },
+              {
+                "q": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[3]/button[1]",
+                "label": "回写实际日期",
+                "put": [
+                  75,
+                  713.0625,
+                  117.5625,
+                  44
+                ],
+                "hit": true,
+                "disabled": false,
+                "shot": "screenshots/purchase-followup-footer-0-390-2.png"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "errors": []
+  }
+]
