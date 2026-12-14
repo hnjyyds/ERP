@@ -10,7 +10,8 @@
         "expected": "标题、选中菜单、URL、内容对应；没有跳错页、空白页或无故丢失当前对象",
         "result": "通过",
         "evidence": [
-          "continuation/menu-reverify.json#quality-inspections-menu"
+          "continuation/menu-reverify.json#quality-inspections-menu",
+          "../../UIQA-20261214/batch-500/逐项执行台账.md"
         ],
         "reason": "菜单、详情对象、刷新及返回已操作；我的 QC 任务详情由 QC 中心承载，返回 QC 中心列表，未外推其他角色"
       },
@@ -66,8 +67,10 @@
         "action": "对照同一工具栏的输入、选择、日期、按钮",
         "expected": "同类控件高度与上下边缘一致；差异有明确设计目的；不能只检查外框而忽略内容",
         "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+        "evidence": [
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+        ],
+        "reason": "三档已记录输入、日期和按钮外框。其余工具栏同规格上下边缘及内容对齐未逐个判定。"
       },
       {
         "id": "B02",
@@ -75,9 +78,10 @@
         "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下",
         "result": "未测",
         "evidence": [
-          "../../UIQA-20261209/table-readonly.json"
+          "../../UIQA-20261209/table-readonly.json",
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
         ],
-        "reason": "主列表当前数据的三档对齐/列宽/首末列与当页末行滚动已核验；详情、表单及其余控件/状态未完整覆盖，保留整项未测。",
+        "reason": "已测三档默认字高及 3 档代表性字段聚焦。输入后、带图标和日期分隔符未全部核验。",
         "verified_scenarios_20261209": {
           "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
           "result": "通过",
@@ -97,32 +101,41 @@
         "action": "检查字段宽度和按钮宽度",
         "expected": "字段按内容与布局分配；按钮不被无意拉成长条，也不因等分导致文字裁切；关联字段相邻",
         "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+        "evidence": [
+          "../../UIQA-20261214/batch-500/逐项执行台账.md",
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+        ],
+        "reason": "三档首屏主按钮无裁切疑点。关联字段、详情和表单中的操作组未全量核验。"
       },
       {
         "id": "B05",
         "action": "比较标题→说明→工具栏→表格间距",
         "expected": "间距有统一层级；不出现上方大片空白、下方贴在一起的失衡布局",
         "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+        "evidence": [
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+        ],
+        "reason": "三档标题、工具栏、表格位置已截图。详情和多段表单的页内间距还缺对应截图。"
       },
       {
         "id": "B06",
         "action": "查看帮助文字、placeholder、状态和禁用态",
         "expected": "正常文字可读，禁用态单独区分。普通文字对比度以4.5:1为检查目标；记录实际颜色、背景和透明度，不凭截图猜数值",
         "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+        "evidence": [
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+        ],
+        "reason": "三档帮助文字、状态和占位的颜色、背景及透明度已记录。提示、禁用和所有组合背景未达到完整对比度判定。"
       },
       {
         "id": "B07",
         "action": "查看复选框、单选框、开关与标签",
         "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查",
         "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+        "evidence": [
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+        ],
+        "reason": "三档识别到 0 次复选、单选或开关观察。各分支的可见图形、点击区和标签尚未逐个验证。"
       },
       {
         "id": "B08",
@@ -130,9 +143,10 @@
         "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式",
         "result": "未测",
         "evidence": [
-          "../../UIQA-20261209/table-readonly.json"
+          "../../UIQA-20261209/table-readonly.json",
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
         ],
-        "reason": "主列表当前数据的三档对齐/列宽/首末列与当页末行滚动已核验；详情、表单及其余控件/状态未完整覆盖，保留整项未测。",
+        "reason": "三档已有记录的表头初筛没有确认逐字换行。长文本、单号、金额及详情表格待完整核验。",
         "verified_scenarios_20261209": {
           "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
           "result": "通过",
@@ -188,8 +202,10 @@
         "action": "打开日期、选择、通知、列设置浮层",
         "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误",
         "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+        "evidence": [
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+        ],
+        "reason": "已在 3/3 档打开代表性筛选下拉并读取边界。日期、列设置和其他浮层还需逐个验证。"
       },
       {
         "id": "C06",
@@ -207,9 +223,10 @@
         "expected": "末列、行操作、分页可达；区分合理的表格局部滚动与整页被撑宽",
         "result": "未测",
         "evidence": [
-          "../../UIQA-20261209/table-readonly.json"
+          "../../UIQA-20261209/table-readonly.json",
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
         ],
-        "reason": "主列表当前数据的三档对齐/列宽/首末列与当页末行滚动已核验；详情、表单及其余控件/状态未完整覆盖，保留整项未测。",
+        "reason": "已实际横滑 3 张次列表表格，确认 3 次到达末端。详情表格、最后一行的操作及分页没全部验齐。",
         "verified_scenarios_20261209": {
           "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
           "result": "通过",
@@ -430,9 +447,11 @@
         "expected": "无整页无意横向溢出；换行有规则；手机单列/多列选择合理，不能只把桌面整体缩小",
         "result": "未测",
         "evidence": [
-          "../../UIQA-20261209/table-readonly.json"
+          "../../UIQA-20261209/table-readonly.json",
+          "../../UIQA-20261214/batch-500/逐项执行台账.md",
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
         ],
-        "reason": "主列表当前数据的三档对齐/列宽/首末列与当页末行滚动已核验；详情、表单及其余控件/状态未完整覆盖，保留整项未测。",
+        "reason": "三档已完成列表滚动与整页宽度检查。其余表单、详情与页面状态尚未全部达到该项所需覆盖。",
         "verified_scenarios_20261209": {
           "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
           "result": "通过",
@@ -448,9 +467,10 @@
           "continuation/clear-hitbox-final.json",
           "continuation/lifecycle-reverify.json",
           "controls-pass/touch-controls.json",
-          "controls-pass/fixed-controls.json"
+          "controls-pass/fixed-controls.json",
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
         ],
-        "reason": "已测列表/主表单主要按钮并修复QC图标与盘点删除命中区；原生子控件、其余处理分支和全部状态未全覆盖。"
+        "reason": "已测手机可见主要按钮和图标的尺寸、中心命中。详情、弹窗和滚动后入口待补验。"
       },
       {
         "id": "G03",
@@ -460,9 +480,11 @@
         "evidence": [
           "continuation/remote-select-error-reverify.json",
           "continuation/date-filters.json",
-          "continuation/lifecycle-reverify.json"
+          "continuation/lifecycle-reverify.json",
+          "../../UIQA-20261214/batch-500/逐项执行台账.md",
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
         ],
-        "reason": "代表选择器 Arrow/Enter、Tab/Shift+Tab、Escape 与原生日期键盘已测；其余控件状态未全覆盖"
+        "reason": "代表性字段 Tab / Shift+Tab 有 3/3 档顺序往返可验证。Enter、Escape、表单焦点受控和各入口恢复仍待补验。"
       },
       {
         "id": "G04",
@@ -487,9 +509,11 @@
         "id": "G05",
         "action": "加载完成、动画结束后再次观察可疑尺寸",
         "expected": "确认缺陷在稳定状态仍存在；不得把骨架屏、动画缩放或插件遮罩当成最终布局",
-        "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+        ],
+        "reason": "三档在网络空闲及有限动画结束后复测。稳定页头、控件和待核实表格均留存测量，骨架或过渡状态未参与判定。"
       }
     ],
     "page_result": "未完成验收",
@@ -506,7 +530,8 @@
         "expected": "标题、选中菜单、URL、内容对应；没有跳错页、空白页或无故丢失当前对象",
         "result": "通过",
         "evidence": [
-          "continuation/menu-reverify.json#quality-tasks-menu"
+          "continuation/menu-reverify.json#quality-tasks-menu",
+          "../../UIQA-20261214/batch-500/逐项执行台账.md"
         ],
         "reason": "菜单、详情对象、刷新及返回已操作；我的 QC 任务详情由 QC 中心承载，返回 QC 中心列表，未外推其他角色"
       },
@@ -562,8 +587,10 @@
         "action": "对照同一工具栏的输入、选择、日期、按钮",
         "expected": "同类控件高度与上下边缘一致；差异有明确设计目的；不能只检查外框而忽略内容",
         "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+        "evidence": [
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+        ],
+        "reason": "三档已记录输入、日期和按钮外框。其余工具栏同规格上下边缘及内容对齐未逐个判定。"
       },
       {
         "id": "B02",
@@ -571,9 +598,10 @@
         "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下",
         "result": "未测",
         "evidence": [
-          "../../UIQA-20261209/table-readonly.json"
+          "../../UIQA-20261209/table-readonly.json",
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
         ],
-        "reason": "主列表当前数据的三档对齐/列宽/首末列与当页末行滚动已核验；详情、表单及其余控件/状态未完整覆盖，保留整项未测。",
+        "reason": "已测三档默认字高及 3 档代表性字段聚焦。输入后、带图标和日期分隔符未全部核验。",
         "verified_scenarios_20261209": {
           "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
           "result": "通过",
@@ -593,32 +621,41 @@
         "action": "检查字段宽度和按钮宽度",
         "expected": "字段按内容与布局分配；按钮不被无意拉成长条，也不因等分导致文字裁切；关联字段相邻",
         "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+        "evidence": [
+          "../../UIQA-20261214/batch-500/逐项执行台账.md",
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+        ],
+        "reason": "三档首屏主按钮无裁切疑点。关联字段、详情和表单中的操作组未全量核验。"
       },
       {
         "id": "B05",
         "action": "比较标题→说明→工具栏→表格间距",
         "expected": "间距有统一层级；不出现上方大片空白、下方贴在一起的失衡布局",
         "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+        "evidence": [
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+        ],
+        "reason": "三档标题、工具栏、表格位置已截图。详情和多段表单的页内间距还缺对应截图。"
       },
       {
         "id": "B06",
         "action": "查看帮助文字、placeholder、状态和禁用态",
         "expected": "正常文字可读，禁用态单独区分。普通文字对比度以4.5:1为检查目标；记录实际颜色、背景和透明度，不凭截图猜数值",
         "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+        "evidence": [
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+        ],
+        "reason": "三档帮助文字、状态和占位的颜色、背景及透明度已记录。提示、禁用和所有组合背景未达到完整对比度判定。"
       },
       {
         "id": "B07",
         "action": "查看复选框、单选框、开关与标签",
         "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查",
         "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+        "evidence": [
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+        ],
+        "reason": "三档识别到 0 次复选、单选或开关观察。各分支的可见图形、点击区和标签尚未逐个验证。"
       },
       {
         "id": "B08",
@@ -626,9 +663,10 @@
         "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式",
         "result": "未测",
         "evidence": [
-          "../../UIQA-20261209/table-readonly.json"
+          "../../UIQA-20261209/table-readonly.json",
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
         ],
-        "reason": "主列表当前数据的三档对齐/列宽/首末列与当页末行滚动已核验；详情、表单及其余控件/状态未完整覆盖，保留整项未测。",
+        "reason": "三档已有记录的表头初筛没有确认逐字换行。长文本、单号、金额及详情表格待完整核验。",
         "verified_scenarios_20261209": {
           "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
           "result": "通过",
@@ -684,8 +722,10 @@
         "action": "打开日期、选择、通知、列设置浮层",
         "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误",
         "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+        "evidence": [
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+        ],
+        "reason": "已在 3/3 档打开代表性筛选下拉并读取边界。日期、列设置和其他浮层还需逐个验证。"
       },
       {
         "id": "C06",
@@ -703,9 +743,10 @@
         "expected": "末列、行操作、分页可达；区分合理的表格局部滚动与整页被撑宽",
         "result": "未测",
         "evidence": [
-          "../../UIQA-20261209/table-readonly.json"
+          "../../UIQA-20261209/table-readonly.json",
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
         ],
-        "reason": "主列表当前数据的三档对齐/列宽/首末列与当页末行滚动已核验；详情、表单及其余控件/状态未完整覆盖，保留整项未测。",
+        "reason": "已实际横滑 3 张次列表表格，确认 3 次到达末端。详情表格、最后一行的操作及分页没全部验齐。",
         "verified_scenarios_20261209": {
           "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
           "result": "通过",
@@ -926,9 +967,11 @@
         "expected": "无整页无意横向溢出；换行有规则；手机单列/多列选择合理，不能只把桌面整体缩小",
         "result": "未测",
         "evidence": [
-          "../../UIQA-20261209/table-readonly.json"
+          "../../UIQA-20261209/table-readonly.json",
+          "../../UIQA-20261214/batch-500/逐项执行台账.md",
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
         ],
-        "reason": "主列表当前数据的三档对齐/列宽/首末列与当页末行滚动已核验；详情、表单及其余控件/状态未完整覆盖，保留整项未测。",
+        "reason": "三档已完成列表滚动与整页宽度检查。其余表单、详情与页面状态尚未全部达到该项所需覆盖。",
         "verified_scenarios_20261209": {
           "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
           "result": "通过",
@@ -944,9 +987,10 @@
           "continuation/clear-hitbox-final.json",
           "continuation/lifecycle-reverify.json",
           "controls-pass/touch-controls.json",
-          "controls-pass/fixed-controls.json"
+          "controls-pass/fixed-controls.json",
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
         ],
-        "reason": "已测列表/主表单主要按钮并修复QC图标与盘点删除命中区；原生子控件、其余处理分支和全部状态未全覆盖。"
+        "reason": "已测手机可见主要按钮和图标的尺寸、中心命中。详情、弹窗和滚动后入口待补验。"
       },
       {
         "id": "G03",
@@ -956,9 +1000,11 @@
         "evidence": [
           "continuation/remote-select-error-reverify.json",
           "continuation/date-filters.json",
-          "continuation/lifecycle-reverify.json"
+          "continuation/lifecycle-reverify.json",
+          "../../UIQA-20261214/batch-500/逐项执行台账.md",
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
         ],
-        "reason": "代表选择器 Arrow/Enter、Tab/Shift+Tab、Escape 与原生日期键盘已测；其余控件状态未全覆盖"
+        "reason": "代表性字段 Tab / Shift+Tab 有 3/3 档顺序往返可验证。Enter、Escape、表单焦点受控和各入口恢复仍待补验。"
       },
       {
         "id": "G04",
@@ -983,9 +1029,11 @@
         "id": "G05",
         "action": "加载完成、动画结束后再次观察可疑尺寸",
         "expected": "确认缺陷在稳定状态仍存在；不得把骨架屏、动画缩放或插件遮罩当成最终布局",
-        "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+        ],
+        "reason": "三档在网络空闲及有限动画结束后复测。稳定页头、控件和待核实表格均留存测量，骨架或过渡状态未参与判定。"
       }
     ],
     "page_result": "未完成验收",
@@ -1002,7 +1050,8 @@
         "expected": "标题、选中菜单、URL、内容对应；没有跳错页、空白页或无故丢失当前对象",
         "result": "通过",
         "evidence": [
-          "continuation/menu-reverify.json#purchase-followup-menu"
+          "continuation/menu-reverify.json#purchase-followup-menu",
+          "../../UIQA-20261214/batch-500/逐项执行台账.md"
         ],
         "reason": "菜单、详情对象、刷新及返回已操作；我的 QC 任务详情由 QC 中心承载，返回 QC 中心列表，未外推其他角色"
       },
@@ -1061,8 +1110,10 @@
         "action": "对照同一工具栏的输入、选择、日期、按钮",
         "expected": "同类控件高度与上下边缘一致；差异有明确设计目的；不能只检查外框而忽略内容",
         "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+        "evidence": [
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+        ],
+        "reason": "三档已记录输入、日期和按钮外框。其余工具栏同规格上下边缘及内容对齐未逐个判定。"
       },
       {
         "id": "B02",
@@ -1070,9 +1121,10 @@
         "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下",
         "result": "未测",
         "evidence": [
-          "../../UIQA-20261209/table-readonly.json"
+          "../../UIQA-20261209/table-readonly.json",
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
         ],
-        "reason": "主列表当前数据的三档对齐/列宽/首末列与当页末行滚动已核验；详情、表单及其余控件/状态未完整覆盖，保留整项未测。",
+        "reason": "已测三档默认字高及 3 档代表性字段聚焦。输入后、带图标和日期分隔符未全部核验。",
         "verified_scenarios_20261209": {
           "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
           "result": "通过",
@@ -1092,24 +1144,31 @@
         "action": "检查字段宽度和按钮宽度",
         "expected": "字段按内容与布局分配；按钮不被无意拉成长条，也不因等分导致文字裁切；关联字段相邻",
         "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+        "evidence": [
+          "../../UIQA-20261214/batch-500/逐项执行台账.md",
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+        ],
+        "reason": "三档首屏主按钮无裁切疑点。关联字段、详情和表单中的操作组未全量核验。"
       },
       {
         "id": "B05",
         "action": "比较标题→说明→工具栏→表格间距",
         "expected": "间距有统一层级；不出现上方大片空白、下方贴在一起的失衡布局",
         "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+        "evidence": [
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+        ],
+        "reason": "三档标题、工具栏、表格位置已截图。详情和多段表单的页内间距还缺对应截图。"
       },
       {
         "id": "B06",
         "action": "查看帮助文字、placeholder、状态和禁用态",
         "expected": "正常文字可读，禁用态单独区分。普通文字对比度以4.5:1为检查目标；记录实际颜色、背景和透明度，不凭截图猜数值",
         "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+        "evidence": [
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+        ],
+        "reason": "三档帮助文字、状态和占位的颜色、背景及透明度已记录。提示、禁用和所有组合背景未达到完整对比度判定。"
       },
       {
         "id": "B07",
@@ -1117,9 +1176,10 @@
         "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查",
         "result": "未测",
         "evidence": [
-          "controls-pass/followup-local-controls.json"
+          "controls-pass/followup-local-controls.json",
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
         ],
-        "reason": "已实测启用复选框Space、默认模板切换、取消重开恢复及回写按钮可达；其余节点处理状态尚未完整覆盖，未点击任何保存/生成/回写。"
+        "reason": "三档识别到 0 次复选、单选或开关观察。各分支的可见图形、点击区和标签尚未逐个验证。"
       },
       {
         "id": "B08",
@@ -1129,9 +1189,10 @@
         "evidence": [
           "followup-layout/before.json",
           "followup-layout/reverify.json",
-          "../../UIQA-20261209/table-readonly.json"
+          "../../UIQA-20261209/table-readonly.json",
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
         ],
-        "reason": "主列表当前数据的三档对齐/列宽/首末列与当页末行滚动已核验；详情、表单及其余控件/状态未完整覆盖，保留整项未测。",
+        "reason": "三档已有记录的表头初筛没有确认逐字换行。长文本、单号、金额及详情表格待完整核验。",
         "verified_scenarios_20261209": {
           "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
           "result": "通过",
@@ -1187,8 +1248,10 @@
         "action": "打开日期、选择、通知、列设置浮层",
         "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误",
         "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+        "evidence": [
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+        ],
+        "reason": "已在 3/3 档打开代表性筛选下拉并读取边界。日期、列设置和其他浮层还需逐个验证。"
       },
       {
         "id": "C06",
@@ -1433,9 +1496,11 @@
         "expected": "无整页无意横向溢出；换行有规则；手机单列/多列选择合理，不能只把桌面整体缩小",
         "result": "未测",
         "evidence": [
-          "../../UIQA-20261209/table-readonly.json"
+          "../../UIQA-20261209/table-readonly.json",
+          "../../UIQA-20261214/batch-500/逐项执行台账.md",
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
         ],
-        "reason": "主列表当前数据的三档对齐/列宽/首末列与当页末行滚动已核验；详情、表单及其余控件/状态未完整覆盖，保留整项未测。",
+        "reason": "三档已完成列表滚动与整页宽度检查。其余表单、详情与页面状态尚未全部达到该项所需覆盖。",
         "verified_scenarios_20261209": {
           "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
           "result": "通过",
@@ -1451,9 +1516,10 @@
           "continuation/clear-hitbox-final.json",
           "continuation/lifecycle-reverify.json",
           "controls-pass/touch-controls.json",
-          "controls-pass/fixed-controls.json"
+          "controls-pass/fixed-controls.json",
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
         ],
-        "reason": "已测列表/主表单主要按钮并修复QC图标与盘点删除命中区；原生子控件、其余处理分支和全部状态未全覆盖。"
+        "reason": "已测手机可见主要按钮和图标的尺寸、中心命中。详情、弹窗和滚动后入口待补验。"
       },
       {
         "id": "G03",
@@ -1464,9 +1530,11 @@
           "continuation/remote-select-error-reverify.json",
           "continuation/date-filters.json",
           "continuation/lifecycle-reverify.json",
-          "controls-pass/followup-local-controls.json"
+          "controls-pass/followup-local-controls.json",
+          "../../UIQA-20261214/batch-500/逐项执行台账.md",
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
         ],
-        "reason": "已实测启用复选框Space、默认模板切换、取消重开恢复及回写按钮可达；其余节点处理状态尚未完整覆盖，未点击任何保存/生成/回写。"
+        "reason": "代表性字段 Tab / Shift+Tab 有 3/3 档顺序往返可验证。Enter、Escape、表单焦点受控和各入口恢复仍待补验。"
       },
       {
         "id": "G04",
@@ -1491,9 +1559,11 @@
         "id": "G05",
         "action": "加载完成、动画结束后再次观察可疑尺寸",
         "expected": "确认缺陷在稳定状态仍存在；不得把骨架屏、动画缩放或插件遮罩当成最终布局",
-        "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+        ],
+        "reason": "三档在网络空闲及有限动画结束后复测。稳定页头、控件和待核实表格均留存测量，骨架或过渡状态未参与判定。"
       }
     ],
     "page_result": "未完成验收",
@@ -1510,7 +1580,8 @@
         "expected": "标题、选中菜单、URL、内容对应；没有跳错页、空白页或无故丢失当前对象",
         "result": "通过",
         "evidence": [
-          "continuation/menu-reverify.json#sample-records-menu"
+          "continuation/menu-reverify.json#sample-records-menu",
+          "../../UIQA-20261214/batch-500/逐项执行台账.md"
         ],
         "reason": "菜单、详情对象、刷新及返回已操作；我的 QC 任务详情由 QC 中心承载，返回 QC 中心列表，未外推其他角色"
       },
@@ -1570,8 +1641,10 @@
         "action": "对照同一工具栏的输入、选择、日期、按钮",
         "expected": "同类控件高度与上下边缘一致；差异有明确设计目的；不能只检查外框而忽略内容",
         "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+        "evidence": [
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+        ],
+        "reason": "三档已记录输入、日期和按钮外框。其余工具栏同规格上下边缘及内容对齐未逐个判定。"
       },
       {
         "id": "B02",
@@ -1579,9 +1652,10 @@
         "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下",
         "result": "未测",
         "evidence": [
-          "../../UIQA-20261209/table-readonly.json"
+          "../../UIQA-20261209/table-readonly.json",
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
         ],
-        "reason": "主列表当前数据的三档对齐/列宽/首末列与当页末行滚动已核验；详情、表单及其余控件/状态未完整覆盖，保留整项未测。",
+        "reason": "已测三档默认字高及 3 档代表性字段聚焦。输入后、带图标和日期分隔符未全部核验。",
         "verified_scenarios_20261209": {
           "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
           "result": "通过",
@@ -1601,32 +1675,41 @@
         "action": "检查字段宽度和按钮宽度",
         "expected": "字段按内容与布局分配；按钮不被无意拉成长条，也不因等分导致文字裁切；关联字段相邻",
         "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+        "evidence": [
+          "../../UIQA-20261214/batch-500/逐项执行台账.md",
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+        ],
+        "reason": "三档首屏主按钮无裁切疑点。关联字段、详情和表单中的操作组未全量核验。"
       },
       {
         "id": "B05",
         "action": "比较标题→说明→工具栏→表格间距",
         "expected": "间距有统一层级；不出现上方大片空白、下方贴在一起的失衡布局",
         "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+        "evidence": [
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+        ],
+        "reason": "三档标题、工具栏、表格位置已截图。详情和多段表单的页内间距还缺对应截图。"
       },
       {
         "id": "B06",
         "action": "查看帮助文字、placeholder、状态和禁用态",
         "expected": "正常文字可读，禁用态单独区分。普通文字对比度以4.5:1为检查目标；记录实际颜色、背景和透明度，不凭截图猜数值",
         "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+        "evidence": [
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+        ],
+        "reason": "三档帮助文字、状态和占位的颜色、背景及透明度已记录。提示、禁用和所有组合背景未达到完整对比度判定。"
       },
       {
         "id": "B07",
         "action": "查看复选框、单选框、开关与标签",
         "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查",
         "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+        "evidence": [
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+        ],
+        "reason": "三档识别到 0 次复选、单选或开关观察。各分支的可见图形、点击区和标签尚未逐个验证。"
       },
       {
         "id": "B08",
@@ -1634,9 +1717,10 @@
         "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式",
         "result": "未测",
         "evidence": [
-          "../../UIQA-20261209/table-readonly.json"
+          "../../UIQA-20261209/table-readonly.json",
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
         ],
-        "reason": "主列表当前数据的三档对齐/列宽/首末列与当页末行滚动已核验；详情、表单及其余控件/状态未完整覆盖，保留整项未测。",
+        "reason": "三档已有记录的表头初筛没有确认逐字换行。长文本、单号、金额及详情表格待完整核验。",
         "verified_scenarios_20261209": {
           "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
           "result": "通过",
@@ -1692,8 +1776,10 @@
         "action": "打开日期、选择、通知、列设置浮层",
         "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误",
         "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+        "evidence": [
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+        ],
+        "reason": "已在 3/3 档打开代表性筛选下拉并读取边界。日期、列设置和其他浮层还需逐个验证。"
       },
       {
         "id": "C06",
@@ -1945,9 +2031,11 @@
         "expected": "无整页无意横向溢出；换行有规则；手机单列/多列选择合理，不能只把桌面整体缩小",
         "result": "未测",
         "evidence": [
-          "../../UIQA-20261209/table-readonly.json"
+          "../../UIQA-20261209/table-readonly.json",
+          "../../UIQA-20261214/batch-500/逐项执行台账.md",
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
         ],
-        "reason": "主列表当前数据的三档对齐/列宽/首末列与当页末行滚动已核验；详情、表单及其余控件/状态未完整覆盖，保留整项未测。",
+        "reason": "三档已完成列表滚动与整页宽度检查。其余表单、详情与页面状态尚未全部达到该项所需覆盖。",
         "verified_scenarios_20261209": {
           "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
           "result": "通过",
@@ -1963,9 +2051,10 @@
           "continuation/clear-hitbox-final.json",
           "continuation/lifecycle-reverify.json",
           "controls-pass/touch-controls.json",
-          "controls-pass/fixed-controls.json"
+          "controls-pass/fixed-controls.json",
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
         ],
-        "reason": "已测列表/主表单主要按钮并修复QC图标与盘点删除命中区；原生子控件、其余处理分支和全部状态未全覆盖。"
+        "reason": "已测手机可见主要按钮和图标的尺寸、中心命中。详情、弹窗和滚动后入口待补验。"
       },
       {
         "id": "G03",
@@ -1976,9 +2065,11 @@
           "continuation/remote-select-error-reverify.json",
           "continuation/date-filters.json",
           "continuation/lifecycle-reverify.json",
-          "detail-pass/clean-fields-keyboard.json"
+          "detail-pass/clean-fields-keyboard.json",
+          "../../UIQA-20261214/batch-500/逐项执行台账.md",
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
         ],
-        "reason": "详情代表字段三档 Tab/Shift+Tab、原图链接 Enter 已补验；其余控件状态仍未全覆盖。"
+        "reason": "代表性字段 Tab / Shift+Tab 有 3/3 档顺序往返可验证。Enter、Escape、表单焦点受控和各入口恢复仍待补验。"
       },
       {
         "id": "G04",
@@ -2003,9 +2094,11 @@
         "id": "G05",
         "action": "加载完成、动画结束后再次观察可疑尺寸",
         "expected": "确认缺陷在稳定状态仍存在；不得把骨架屏、动画缩放或插件遮罩当成最终布局",
-        "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+        ],
+        "reason": "三档在网络空闲及有限动画结束后复测。稳定页头、控件和待核实表格均留存测量，骨架或过渡状态未参与判定。"
       }
     ],
     "page_result": "未完成验收",
@@ -2022,7 +2115,8 @@
         "expected": "标题、选中菜单、URL、内容对应；没有跳错页、空白页或无故丢失当前对象",
         "result": "通过",
         "evidence": [
-          "continuation/menu-reverify.json#sample-requests-menu"
+          "continuation/menu-reverify.json#sample-requests-menu",
+          "../../UIQA-20261214/batch-500/逐项执行台账.md"
         ],
         "reason": "菜单、详情对象、刷新及返回已操作；我的 QC 任务详情由 QC 中心承载，返回 QC 中心列表，未外推其他角色"
       },
@@ -2081,8 +2175,10 @@
         "action": "对照同一工具栏的输入、选择、日期、按钮",
         "expected": "同类控件高度与上下边缘一致；差异有明确设计目的；不能只检查外框而忽略内容",
         "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+        "evidence": [
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+        ],
+        "reason": "三档已记录输入、日期和按钮外框。其余工具栏同规格上下边缘及内容对齐未逐个判定。"
       },
       {
         "id": "B02",
@@ -2090,9 +2186,10 @@
         "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下",
         "result": "未测",
         "evidence": [
-          "../../UIQA-20261209/table-readonly.json"
+          "../../UIQA-20261209/table-readonly.json",
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
         ],
-        "reason": "主列表当前数据的三档对齐/列宽/首末列与当页末行滚动已核验；详情、表单及其余控件/状态未完整覆盖，保留整项未测。",
+        "reason": "已测三档默认字高及 3 档代表性字段聚焦。输入后、带图标和日期分隔符未全部核验。",
         "verified_scenarios_20261209": {
           "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
           "result": "通过",
@@ -2112,32 +2209,41 @@
         "action": "检查字段宽度和按钮宽度",
         "expected": "字段按内容与布局分配；按钮不被无意拉成长条，也不因等分导致文字裁切；关联字段相邻",
         "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+        "evidence": [
+          "../../UIQA-20261214/batch-500/逐项执行台账.md",
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+        ],
+        "reason": "三档首屏主按钮无裁切疑点。关联字段、详情和表单中的操作组未全量核验。"
       },
       {
         "id": "B05",
         "action": "比较标题→说明→工具栏→表格间距",
         "expected": "间距有统一层级；不出现上方大片空白、下方贴在一起的失衡布局",
         "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+        "evidence": [
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+        ],
+        "reason": "三档标题、工具栏、表格位置已截图。详情和多段表单的页内间距还缺对应截图。"
       },
       {
         "id": "B06",
         "action": "查看帮助文字、placeholder、状态和禁用态",
         "expected": "正常文字可读，禁用态单独区分。普通文字对比度以4.5:1为检查目标；记录实际颜色、背景和透明度，不凭截图猜数值",
         "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+        "evidence": [
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+        ],
+        "reason": "三档帮助文字、状态和占位的颜色、背景及透明度已记录。提示、禁用和所有组合背景未达到完整对比度判定。"
       },
       {
         "id": "B07",
         "action": "查看复选框、单选框、开关与标签",
         "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查",
         "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+        "evidence": [
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+        ],
+        "reason": "三档识别到 0 次复选、单选或开关观察。各分支的可见图形、点击区和标签尚未逐个验证。"
       },
       {
         "id": "B08",
@@ -2145,9 +2251,10 @@
         "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式",
         "result": "未测",
         "evidence": [
-          "../../UIQA-20261209/table-readonly.json"
+          "../../UIQA-20261209/table-readonly.json",
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
         ],
-        "reason": "主列表当前数据的三档对齐/列宽/首末列与当页末行滚动已核验；详情、表单及其余控件/状态未完整覆盖，保留整项未测。",
+        "reason": "三档已有记录的表头初筛没有确认逐字换行。长文本、单号、金额及详情表格待完整核验。",
         "verified_scenarios_20261209": {
           "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
           "result": "通过",
@@ -2202,8 +2309,10 @@
         "action": "打开日期、选择、通知、列设置浮层",
         "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误",
         "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+        "evidence": [
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+        ],
+        "reason": "已在 3/3 档打开代表性筛选下拉并读取边界。日期、列设置和其他浮层还需逐个验证。"
       },
       {
         "id": "C06",
@@ -2452,9 +2561,11 @@
         "expected": "无整页无意横向溢出；换行有规则；手机单列/多列选择合理，不能只把桌面整体缩小",
         "result": "未测",
         "evidence": [
-          "../../UIQA-20261209/table-readonly.json"
+          "../../UIQA-20261209/table-readonly.json",
+          "../../UIQA-20261214/batch-500/逐项执行台账.md",
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
         ],
-        "reason": "主列表当前数据的三档对齐/列宽/首末列与当页末行滚动已核验；详情、表单及其余控件/状态未完整覆盖，保留整项未测。",
+        "reason": "三档已完成列表滚动与整页宽度检查。其余表单、详情与页面状态尚未全部达到该项所需覆盖。",
         "verified_scenarios_20261209": {
           "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
           "result": "通过",
@@ -2470,9 +2581,10 @@
           "continuation/clear-hitbox-final.json",
           "continuation/lifecycle-reverify.json",
           "controls-pass/touch-controls.json",
-          "controls-pass/fixed-controls.json"
+          "controls-pass/fixed-controls.json",
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
         ],
-        "reason": "已测列表/主表单主要按钮并修复QC图标与盘点删除命中区；原生子控件、其余处理分支和全部状态未全覆盖。"
+        "reason": "已测手机可见主要按钮和图标的尺寸、中心命中。详情、弹窗和滚动后入口待补验。"
       },
       {
         "id": "G03",
@@ -2483,9 +2595,11 @@
           "continuation/remote-select-error-reverify.json",
           "continuation/date-filters.json",
           "continuation/lifecycle-reverify.json",
-          "detail-pass/clean-fields-keyboard.json"
+          "detail-pass/clean-fields-keyboard.json",
+          "../../UIQA-20261214/batch-500/逐项执行台账.md",
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
         ],
-        "reason": "详情代表字段三档 Tab/Shift+Tab、原图链接 Enter 已补验；其余控件状态仍未全覆盖。"
+        "reason": "代表性字段 Tab / Shift+Tab 有 3/3 档顺序往返可验证。Enter、Escape、表单焦点受控和各入口恢复仍待补验。"
       },
       {
         "id": "G04",
@@ -2510,9 +2624,11 @@
         "id": "G05",
         "action": "加载完成、动画结束后再次观察可疑尺寸",
         "expected": "确认缺陷在稳定状态仍存在；不得把骨架屏、动画缩放或插件遮罩当成最终布局",
-        "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+        ],
+        "reason": "三档在网络空闲及有限动画结束后复测。稳定页头、控件和待核实表格均留存测量，骨架或过渡状态未参与判定。"
       }
     ],
     "page_result": "未完成验收",
@@ -2529,7 +2645,8 @@
         "expected": "标题、选中菜单、URL、内容对应；没有跳错页、空白页或无故丢失当前对象",
         "result": "通过",
         "evidence": [
-          "continuation/menu-reverify.json#sample-deliveries-menu"
+          "continuation/menu-reverify.json#sample-deliveries-menu",
+          "../../UIQA-20261214/batch-500/逐项执行台账.md"
         ],
         "reason": "菜单、详情对象、刷新及返回已操作；我的 QC 任务详情由 QC 中心承载，返回 QC 中心列表，未外推其他角色"
       },
@@ -2589,8 +2706,10 @@
         "action": "对照同一工具栏的输入、选择、日期、按钮",
         "expected": "同类控件高度与上下边缘一致；差异有明确设计目的；不能只检查外框而忽略内容",
         "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+        "evidence": [
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+        ],
+        "reason": "三档已记录输入、日期和按钮外框。其余工具栏同规格上下边缘及内容对齐未逐个判定。"
       },
       {
         "id": "B02",
@@ -2598,9 +2717,10 @@
         "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下",
         "result": "未测",
         "evidence": [
-          "../../UIQA-20261209/table-readonly.json"
+          "../../UIQA-20261209/table-readonly.json",
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
         ],
-        "reason": "主列表当前数据的三档对齐/列宽/首末列与当页末行滚动已核验；详情、表单及其余控件/状态未完整覆盖，保留整项未测。",
+        "reason": "已测三档默认字高及 3 档代表性字段聚焦。输入后、带图标和日期分隔符未全部核验。",
         "verified_scenarios_20261209": {
           "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
           "result": "通过",
@@ -2620,32 +2740,41 @@
         "action": "检查字段宽度和按钮宽度",
         "expected": "字段按内容与布局分配；按钮不被无意拉成长条，也不因等分导致文字裁切；关联字段相邻",
         "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+        "evidence": [
+          "../../UIQA-20261214/batch-500/逐项执行台账.md",
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+        ],
+        "reason": "三档首屏主按钮无裁切疑点。关联字段、详情和表单中的操作组未全量核验。"
       },
       {
         "id": "B05",
         "action": "比较标题→说明→工具栏→表格间距",
         "expected": "间距有统一层级；不出现上方大片空白、下方贴在一起的失衡布局",
         "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+        "evidence": [
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+        ],
+        "reason": "三档标题、工具栏、表格位置已截图。详情和多段表单的页内间距还缺对应截图。"
       },
       {
         "id": "B06",
         "action": "查看帮助文字、placeholder、状态和禁用态",
         "expected": "正常文字可读，禁用态单独区分。普通文字对比度以4.5:1为检查目标；记录实际颜色、背景和透明度，不凭截图猜数值",
         "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+        "evidence": [
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+        ],
+        "reason": "三档帮助文字、状态和占位的颜色、背景及透明度已记录。提示、禁用和所有组合背景未达到完整对比度判定。"
       },
       {
         "id": "B07",
         "action": "查看复选框、单选框、开关与标签",
         "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查",
         "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+        "evidence": [
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+        ],
+        "reason": "三档识别到 0 次复选、单选或开关观察。各分支的可见图形、点击区和标签尚未逐个验证。"
       },
       {
         "id": "B08",
@@ -2653,9 +2782,10 @@
         "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式",
         "result": "未测",
         "evidence": [
-          "../../UIQA-20261209/table-readonly.json"
+          "../../UIQA-20261209/table-readonly.json",
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
         ],
-        "reason": "主列表当前数据的三档对齐/列宽/首末列与当页末行滚动已核验；详情、表单及其余控件/状态未完整覆盖，保留整项未测。",
+        "reason": "三档已有记录的表头初筛没有确认逐字换行。长文本、单号、金额及详情表格待完整核验。",
         "verified_scenarios_20261209": {
           "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
           "result": "通过",
@@ -2711,8 +2841,10 @@
         "action": "打开日期、选择、通知、列设置浮层",
         "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误",
         "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+        "evidence": [
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+        ],
+        "reason": "已在 3/3 档打开代表性筛选下拉并读取边界。日期、列设置和其他浮层还需逐个验证。"
       },
       {
         "id": "C06",
@@ -2960,9 +3092,11 @@
         "expected": "无整页无意横向溢出；换行有规则；手机单列/多列选择合理，不能只把桌面整体缩小",
         "result": "未测",
         "evidence": [
-          "../../UIQA-20261209/table-readonly.json"
+          "../../UIQA-20261209/table-readonly.json",
+          "../../UIQA-20261214/batch-500/逐项执行台账.md",
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
         ],
-        "reason": "主列表当前数据的三档对齐/列宽/首末列与当页末行滚动已核验；详情、表单及其余控件/状态未完整覆盖，保留整项未测。",
+        "reason": "三档已完成列表滚动与整页宽度检查。其余表单、详情与页面状态尚未全部达到该项所需覆盖。",
         "verified_scenarios_20261209": {
           "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
           "result": "通过",
@@ -2978,9 +3112,10 @@
           "continuation/clear-hitbox-final.json",
           "continuation/lifecycle-reverify.json",
           "controls-pass/touch-controls.json",
-          "controls-pass/fixed-controls.json"
+          "controls-pass/fixed-controls.json",
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
         ],
-        "reason": "已测列表/主表单主要按钮并修复QC图标与盘点删除命中区；原生子控件、其余处理分支和全部状态未全覆盖。"
+        "reason": "已测手机可见主要按钮和图标的尺寸、中心命中。详情、弹窗和滚动后入口待补验。"
       },
       {
         "id": "G03",
@@ -2991,9 +3126,11 @@
           "continuation/remote-select-error-reverify.json",
           "continuation/date-filters.json",
           "continuation/lifecycle-reverify.json",
-          "detail-pass/clean-fields-keyboard.json"
+          "detail-pass/clean-fields-keyboard.json",
+          "../../UIQA-20261214/batch-500/逐项执行台账.md",
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
         ],
-        "reason": "详情代表字段三档 Tab/Shift+Tab、原图链接 Enter 已补验；其余控件状态仍未全覆盖。"
+        "reason": "代表性字段 Tab / Shift+Tab 有 3/3 档顺序往返可验证。Enter、Escape、表单焦点受控和各入口恢复仍待补验。"
       },
       {
         "id": "G04",
@@ -3018,9 +3155,11 @@
         "id": "G05",
         "action": "加载完成、动画结束后再次观察可疑尺寸",
         "expected": "确认缺陷在稳定状态仍存在；不得把骨架屏、动画缩放或插件遮罩当成最终布局",
-        "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+        ],
+        "reason": "三档在网络空闲及有限动画结束后复测。稳定页头、控件和待核实表格均留存测量，骨架或过渡状态未参与判定。"
       }
     ],
     "page_result": "未完成验收",
@@ -3037,7 +3176,9 @@
         "expected": "标题、选中菜单、URL、内容对应；没有跳错页、空白页或无故丢失当前对象",
         "result": "通过",
         "evidence": [
-          "continuation/menu-reverify.json#warehouse-inbound-orders-menu"
+          "continuation/menu-reverify.json#warehouse-inbound-orders-menu",
+          "../../UIQA-20261210/warehouse-safe/逐项台账.md",
+          "../../UIQA-20261214/batch-500/逐项执行台账.md"
         ],
         "reason": "菜单、详情对象、刷新及返回已操作；我的 QC 任务详情由 QC 中心承载，返回 QC 中心列表，未外推其他角色"
       },
@@ -3046,8 +3187,10 @@
         "action": "阅读标题、字段、按钮、说明",
         "expected": "使用一致业务术语；无无意义重复标题、未翻译状态码；内部ID不替代姓名/编号。确有审计用途的ID可保留并说明用途",
         "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+        "evidence": [
+          "../../UIQA-20261210/warehouse-safe/逐项台账.md"
+        ],
+        "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。；2026-12-10已有详情/仓库库位及关闭重开子场景补证，入库回填与两页详情表布局已修复；其他控件/状态见warehouse-safe未测项。"
       },
       {
         "id": "A03",
@@ -3096,8 +3239,10 @@
         "action": "对照同一工具栏的输入、选择、日期、按钮",
         "expected": "同类控件高度与上下边缘一致；差异有明确设计目的；不能只检查外框而忽略内容",
         "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+        "evidence": [
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+        ],
+        "reason": "三档已记录输入、日期和按钮外框。其余工具栏同规格上下边缘及内容对齐未逐个判定。"
       },
       {
         "id": "B02",
@@ -3105,9 +3250,10 @@
         "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下",
         "result": "未测",
         "evidence": [
-          "../../UIQA-20261209/table-readonly.json"
+          "../../UIQA-20261209/table-readonly.json",
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
         ],
-        "reason": "主列表当前数据的三档对齐/列宽/首末列与当页末行滚动已核验；详情、表单及其余控件/状态未完整覆盖，保留整项未测。",
+        "reason": "已测三档默认字高及 3 档代表性字段聚焦。输入后、带图标和日期分隔符未全部核验。",
         "verified_scenarios_20261209": {
           "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
           "result": "通过",
@@ -3127,32 +3273,41 @@
         "action": "检查字段宽度和按钮宽度",
         "expected": "字段按内容与布局分配；按钮不被无意拉成长条，也不因等分导致文字裁切；关联字段相邻",
         "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+        "evidence": [
+          "../../UIQA-20261214/batch-500/逐项执行台账.md",
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+        ],
+        "reason": "三档首屏主按钮无裁切疑点。关联字段、详情和表单中的操作组未全量核验。"
       },
       {
         "id": "B05",
         "action": "比较标题→说明→工具栏→表格间距",
         "expected": "间距有统一层级；不出现上方大片空白、下方贴在一起的失衡布局",
         "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+        "evidence": [
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+        ],
+        "reason": "三档标题、工具栏、表格位置已截图。详情和多段表单的页内间距还缺对应截图。"
       },
       {
         "id": "B06",
         "action": "查看帮助文字、placeholder、状态和禁用态",
         "expected": "正常文字可读，禁用态单独区分。普通文字对比度以4.5:1为检查目标；记录实际颜色、背景和透明度，不凭截图猜数值",
         "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+        "evidence": [
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+        ],
+        "reason": "三档帮助文字、状态和占位的颜色、背景及透明度已记录。提示、禁用和所有组合背景未达到完整对比度判定。"
       },
       {
         "id": "B07",
         "action": "查看复选框、单选框、开关与标签",
         "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查",
         "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+        "evidence": [
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+        ],
+        "reason": "三档识别到 0 次复选、单选或开关观察。各分支的可见图形、点击区和标签尚未逐个验证。"
       },
       {
         "id": "B08",
@@ -3160,9 +3315,11 @@
         "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式",
         "result": "未测",
         "evidence": [
-          "../../UIQA-20261209/table-readonly.json"
+          "../../UIQA-20261209/table-readonly.json",
+          "../../UIQA-20261210/warehouse-safe/逐项台账.md",
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
         ],
-        "reason": "主列表当前数据的三档对齐/列宽/首末列与当页末行滚动已核验；详情、表单及其余控件/状态未完整覆盖，保留整项未测。",
+        "reason": "三档已有记录的表头初筛没有确认逐字换行。长文本、单号、金额及详情表格待完整核验。",
         "verified_scenarios_20261209": {
           "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
           "result": "通过",
@@ -3219,8 +3376,10 @@
         "action": "打开日期、选择、通知、列设置浮层",
         "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误",
         "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+        "evidence": [
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+        ],
+        "reason": "已在 3/3 档打开代表性筛选下拉并读取边界。日期、列设置和其他浮层还需逐个验证。"
       },
       {
         "id": "C06",
@@ -3238,9 +3397,11 @@
         "expected": "末列、行操作、分页可达；区分合理的表格局部滚动与整页被撑宽",
         "result": "未测",
         "evidence": [
-          "../../UIQA-20261209/table-readonly.json"
+          "../../UIQA-20261209/table-readonly.json",
+          "../../UIQA-20261210/warehouse-safe/逐项台账.md",
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
         ],
-        "reason": "主列表当前数据的三档对齐/列宽/首末列与当页末行滚动已核验；详情、表单及其余控件/状态未完整覆盖，保留整项未测。",
+        "reason": "已实际横滑 3 张次列表表格，确认 3 次到达末端。详情表格、最后一行的操作及分页没全部验齐。",
         "verified_scenarios_20261209": {
           "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
           "result": "通过",
@@ -3264,9 +3425,10 @@
         "expected": "标题与模式正确；新增从顶部开始；默认值合理；编辑加载的是当前记录",
         "result": "未测",
         "evidence": [
-          "continuation/lifecycle-reverify.json"
+          "continuation/lifecycle-reverify.json",
+          "../../UIQA-20261210/warehouse-safe/逐项台账.md"
         ],
-        "reason": "10 个主要新增/生成表单三档默认、草稿、关闭重开已测，焦点与滚动已记录；其他编辑/处理分支及切换记录尚未完整覆盖"
+        "reason": "10 个主要新增/生成表单三档默认、草稿、关闭重开已测，焦点与滚动已记录；其他编辑/处理分支及切换记录尚未完整覆盖；2026-12-10已有详情/仓库库位及关闭重开子场景补证，入库回填与两页详情表布局已修复；其他控件/状态见warehouse-safe未测项。"
       },
       {
         "id": "D02",
@@ -3275,9 +3437,10 @@
         "result": "未测",
         "evidence": [
           "continuation/warehouse-location-reverify.json",
-          "continuation/remote-select-error-reverify.json"
+          "continuation/remote-select-error-reverify.json",
+          "../../UIQA-20261210/warehouse-safe/逐项台账.md"
         ],
-        "reason": "主流程关联选择和清空已部分验证；其余关联对象组合缺样本或尚未逐项操作。"
+        "reason": "主流程关联选择和清空已部分验证；其余关联对象组合缺样本或尚未逐项操作。；2026-12-10已有详情/仓库库位及关闭重开子场景补证，入库回填与两页详情表布局已修复；其他控件/状态见warehouse-safe未测项。"
       },
       {
         "id": "D03",
@@ -3286,9 +3449,10 @@
         "result": "未测",
         "evidence": [
           "continuation/warehouse-location-reverify.json",
-          "continuation/remote-select-error-reverify.json"
+          "continuation/remote-select-error-reverify.json",
+          "../../UIQA-20261210/warehouse-safe/逐项台账.md"
         ],
-        "reason": "主流程关联选择和清空已部分验证；其余关联对象组合缺样本或尚未逐项操作。"
+        "reason": "主流程关联选择和清空已部分验证；其余关联对象组合缺样本或尚未逐项操作。；2026-12-10已有详情/仓库库位及关闭重开子场景补证，入库回填与两页详情表布局已修复；其他控件/状态见warehouse-safe未测项。"
       },
       {
         "id": "D04",
@@ -3312,9 +3476,10 @@
         "expected": "所有字段、帮助文字和每段按钮可达；固定标题/底栏不遮住最终可操作内容",
         "result": "未测",
         "evidence": [
-          "continuation/lifecycle-reverify.json"
+          "continuation/lifecycle-reverify.json",
+          "../../UIQA-20261210/warehouse-safe/逐项台账.md"
         ],
-        "reason": "10 个主要新增/生成表单三档默认、草稿、关闭重开已测，焦点与滚动已记录；其他编辑/处理分支及切换记录尚未完整覆盖"
+        "reason": "10 个主要新增/生成表单三档默认、草稿、关闭重开已测，焦点与滚动已记录；其他编辑/处理分支及切换记录尚未完整覆盖；2026-12-10已有详情/仓库库位及关闭重开子场景补证，入库回填与两页详情表布局已修复；其他控件/状态见warehouse-safe未测项。"
       },
       {
         "id": "D07",
@@ -3322,9 +3487,10 @@
         "expected": "滚动位置重置符合预期；不串用上一条数据；若保留草稿需有明确设计，不暗中残留",
         "result": "未测",
         "evidence": [
-          "continuation/lifecycle-reverify.json"
+          "continuation/lifecycle-reverify.json",
+          "../../UIQA-20261210/warehouse-safe/逐项台账.md"
         ],
-        "reason": "10 个主要新增/生成表单三档默认、草稿、关闭重开已测，焦点与滚动已记录；其他编辑/处理分支及切换记录尚未完整覆盖"
+        "reason": "10 个主要新增/生成表单三档默认、草稿、关闭重开已测，焦点与滚动已记录；其他编辑/处理分支及切换记录尚未完整覆盖；2026-12-10已有详情/仓库库位及关闭重开子场景补证，入库回填与两页详情表布局已修复；其他控件/状态见warehouse-safe未测项。"
       },
       {
         "id": "D08",
@@ -3461,9 +3627,12 @@
         "expected": "无整页无意横向溢出；换行有规则；手机单列/多列选择合理，不能只把桌面整体缩小",
         "result": "未测",
         "evidence": [
-          "../../UIQA-20261209/table-readonly.json"
+          "../../UIQA-20261209/table-readonly.json",
+          "../../UIQA-20261210/warehouse-safe/逐项台账.md",
+          "../../UIQA-20261214/batch-500/逐项执行台账.md",
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
         ],
-        "reason": "主列表当前数据的三档对齐/列宽/首末列与当页末行滚动已核验；详情、表单及其余控件/状态未完整覆盖，保留整项未测。",
+        "reason": "三档已完成列表滚动与整页宽度检查。其余表单、详情与页面状态尚未全部达到该项所需覆盖。",
         "verified_scenarios_20261209": {
           "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
           "result": "通过",
@@ -3479,9 +3648,10 @@
           "continuation/clear-hitbox-final.json",
           "continuation/lifecycle-reverify.json",
           "controls-pass/touch-controls.json",
-          "controls-pass/fixed-controls.json"
+          "controls-pass/fixed-controls.json",
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
         ],
-        "reason": "已测列表/主表单主要按钮并修复QC图标与盘点删除命中区；原生子控件、其余处理分支和全部状态未全覆盖。"
+        "reason": "已测手机可见主要按钮和图标的尺寸、中心命中。详情、弹窗和滚动后入口待补验。"
       },
       {
         "id": "G03",
@@ -3491,9 +3661,11 @@
         "evidence": [
           "continuation/remote-select-error-reverify.json",
           "continuation/date-filters.json",
-          "continuation/lifecycle-reverify.json"
+          "continuation/lifecycle-reverify.json",
+          "../../UIQA-20261214/batch-500/逐项执行台账.md",
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
         ],
-        "reason": "代表选择器 Arrow/Enter、Tab/Shift+Tab、Escape 与原生日期键盘已测；其余控件状态未全覆盖"
+        "reason": "代表性字段 Tab / Shift+Tab 有 3/3 档顺序往返可验证。Enter、Escape、表单焦点受控和各入口恢复仍待补验。"
       },
       {
         "id": "G04",
@@ -3518,9 +3690,11 @@
         "id": "G05",
         "action": "加载完成、动画结束后再次观察可疑尺寸",
         "expected": "确认缺陷在稳定状态仍存在；不得把骨架屏、动画缩放或插件遮罩当成最终布局",
-        "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+        ],
+        "reason": "三档在网络空闲及有限动画结束后复测。稳定页头、控件和待核实表格均留存测量，骨架或过渡状态未参与判定。"
       }
     ],
     "page_result": "未完成验收",
@@ -3537,7 +3711,8 @@
         "expected": "标题、选中菜单、URL、内容对应；没有跳错页、空白页或无故丢失当前对象",
         "result": "通过",
         "evidence": [
-          "continuation/menu-reverify.json#warehouse-inbound-plans-menu"
+          "continuation/menu-reverify.json#warehouse-inbound-plans-menu",
+          "../../UIQA-20261214/batch-500/逐项执行台账.md"
         ],
         "reason": "菜单、详情对象、刷新及返回已操作；我的 QC 任务详情由 QC 中心承载，返回 QC 中心列表，未外推其他角色"
       },
@@ -3593,8 +3768,10 @@
         "action": "对照同一工具栏的输入、选择、日期、按钮",
         "expected": "同类控件高度与上下边缘一致；差异有明确设计目的；不能只检查外框而忽略内容",
         "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+        "evidence": [
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+        ],
+        "reason": "三档已记录输入、日期和按钮外框。其余工具栏同规格上下边缘及内容对齐未逐个判定。"
       },
       {
         "id": "B02",
@@ -3602,9 +3779,10 @@
         "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下",
         "result": "未测",
         "evidence": [
-          "../../UIQA-20261209/table-readonly.json"
+          "../../UIQA-20261209/table-readonly.json",
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
         ],
-        "reason": "主列表当前数据的三档对齐/列宽/首末列与当页末行滚动已核验；详情、表单及其余控件/状态未完整覆盖，保留整项未测。",
+        "reason": "已测三档默认字高及 3 档代表性字段聚焦。输入后、带图标和日期分隔符未全部核验。",
         "verified_scenarios_20261209": {
           "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
           "result": "通过",
@@ -3624,32 +3802,41 @@
         "action": "检查字段宽度和按钮宽度",
         "expected": "字段按内容与布局分配；按钮不被无意拉成长条，也不因等分导致文字裁切；关联字段相邻",
         "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+        "evidence": [
+          "../../UIQA-20261214/batch-500/逐项执行台账.md",
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+        ],
+        "reason": "三档首屏主按钮无裁切疑点。关联字段、详情和表单中的操作组未全量核验。"
       },
       {
         "id": "B05",
         "action": "比较标题→说明→工具栏→表格间距",
         "expected": "间距有统一层级；不出现上方大片空白、下方贴在一起的失衡布局",
         "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+        "evidence": [
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+        ],
+        "reason": "三档标题、工具栏、表格位置已截图。详情和多段表单的页内间距还缺对应截图。"
       },
       {
         "id": "B06",
         "action": "查看帮助文字、placeholder、状态和禁用态",
         "expected": "正常文字可读，禁用态单独区分。普通文字对比度以4.5:1为检查目标；记录实际颜色、背景和透明度，不凭截图猜数值",
         "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+        "evidence": [
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+        ],
+        "reason": "三档帮助文字、状态和占位的颜色、背景及透明度已记录。提示、禁用和所有组合背景未达到完整对比度判定。"
       },
       {
         "id": "B07",
         "action": "查看复选框、单选框、开关与标签",
         "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查",
         "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+        "evidence": [
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+        ],
+        "reason": "三档识别到 0 次复选、单选或开关观察。各分支的可见图形、点击区和标签尚未逐个验证。"
       },
       {
         "id": "B08",
@@ -3657,9 +3844,10 @@
         "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式",
         "result": "未测",
         "evidence": [
-          "../../UIQA-20261209/table-readonly.json"
+          "../../UIQA-20261209/table-readonly.json",
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
         ],
-        "reason": "主列表当前数据的三档对齐/列宽/首末列与当页末行滚动已核验；详情、表单及其余控件/状态未完整覆盖，保留整项未测。",
+        "reason": "三档已有记录的表头初筛没有确认逐字换行。长文本、单号、金额及详情表格待完整核验。",
         "verified_scenarios_20261209": {
           "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
           "result": "通过",
@@ -3673,7 +3861,8 @@
         "result": "通过",
         "evidence": [
           "queries.json",
-          "continuation/errors-reverify.json"
+          "continuation/errors-reverify.json",
+          "../../UIQA-20261214/batch-500/逐项执行台账.md"
         ],
         "reason": "通用关键词命中、无结果后清空恢复已实际执行；关联筛选单独见补测台账"
       },
@@ -3683,7 +3872,8 @@
         "expected": "明确显示没有匹配结果，提供恢复入口；统计范围表达正确",
         "result": "通过",
         "evidence": [
-          "continuation/errors-reverify.json"
+          "continuation/errors-reverify.json",
+          "../../UIQA-20261214/batch-500/逐项执行台账.md"
         ],
         "reason": "无匹配文案、恢复入口及当前数据计数已验证；不冒充未建档状态"
       },
@@ -3715,8 +3905,10 @@
         "action": "打开日期、选择、通知、列设置浮层",
         "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误",
         "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+        "evidence": [
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+        ],
+        "reason": "已在 3/3 档打开代表性筛选下拉并读取边界。日期、列设置和其他浮层还需逐个验证。"
       },
       {
         "id": "C06",
@@ -3734,9 +3926,11 @@
         "expected": "末列、行操作、分页可达；区分合理的表格局部滚动与整页被撑宽",
         "result": "未测",
         "evidence": [
-          "../../UIQA-20261209/table-readonly.json"
+          "../../UIQA-20261209/table-readonly.json",
+          "../../UIQA-20261214/batch-500/逐项执行台账.md",
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
         ],
-        "reason": "主列表当前数据的三档对齐/列宽/首末列与当页末行滚动已核验；详情、表单及其余控件/状态未完整覆盖，保留整项未测。",
+        "reason": "已实际横滑 2 张次列表表格，确认 2 次到达末端。详情表格、最后一行的操作及分页没全部验齐。",
         "verified_scenarios_20261209": {
           "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
           "result": "通过",
@@ -3750,9 +3944,10 @@
         "result": "未测",
         "evidence": [
           "continuation/menu-reverify.json",
-          "continuation/detail-consistency.json"
+          "continuation/detail-consistency.json",
+          "../../UIQA-20261214/batch-500/逐项执行台账.md"
         ],
-        "reason": "当前可见记录查看通过；各列表缺少其他状态样本，未创建或改状态补数"
+        "reason": "当前可见记录查看通过；各列表缺少其他状态样本，未创建或改状态补数 2026-12-14 增补部分场景证据，整项其余状态待验收。"
       },
       {
         "id": "D01",
@@ -3818,9 +4013,10 @@
         "expected": "滚动位置重置符合预期；不串用上一条数据；若保留草稿需有明确设计，不暗中残留",
         "result": "未测",
         "evidence": [
-          "continuation/lifecycle-reverify.json"
+          "continuation/lifecycle-reverify.json",
+          "../../UIQA-20261214/batch-500/逐项执行台账.md"
         ],
-        "reason": "10 个主要新增/生成表单三档默认、草稿、关闭重开已测，焦点与滚动已记录；其他编辑/处理分支及切换记录尚未完整覆盖"
+        "reason": "10 个主要新增/生成表单三档默认、草稿、关闭重开已测，焦点与滚动已记录；其他编辑/处理分支及切换记录尚未完整覆盖 2026-12-14 增补部分场景证据，整项其余状态待验收。"
       },
       {
         "id": "D08",
@@ -3957,9 +4153,11 @@
         "expected": "无整页无意横向溢出；换行有规则；手机单列/多列选择合理，不能只把桌面整体缩小",
         "result": "未测",
         "evidence": [
-          "../../UIQA-20261209/table-readonly.json"
+          "../../UIQA-20261209/table-readonly.json",
+          "../../UIQA-20261214/batch-500/逐项执行台账.md",
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
         ],
-        "reason": "主列表当前数据的三档对齐/列宽/首末列与当页末行滚动已核验；详情、表单及其余控件/状态未完整覆盖，保留整项未测。",
+        "reason": "三档已完成列表滚动与整页宽度检查。其余表单、详情与页面状态尚未全部达到该项所需覆盖。",
         "verified_scenarios_20261209": {
           "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
           "result": "通过",
@@ -3975,9 +4173,10 @@
           "continuation/clear-hitbox-final.json",
           "continuation/lifecycle-reverify.json",
           "controls-pass/touch-controls.json",
-          "controls-pass/fixed-controls.json"
+          "controls-pass/fixed-controls.json",
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
         ],
-        "reason": "已测列表/主表单主要按钮并修复QC图标与盘点删除命中区；原生子控件、其余处理分支和全部状态未全覆盖。"
+        "reason": "已测手机可见主要按钮和图标的尺寸、中心命中。详情、弹窗和滚动后入口待补验。"
       },
       {
         "id": "G03",
@@ -3987,9 +4186,11 @@
         "evidence": [
           "continuation/remote-select-error-reverify.json",
           "continuation/date-filters.json",
-          "continuation/lifecycle-reverify.json"
+          "continuation/lifecycle-reverify.json",
+          "../../UIQA-20261214/batch-500/逐项执行台账.md",
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
         ],
-        "reason": "代表选择器 Arrow/Enter、Tab/Shift+Tab、Escape 与原生日期键盘已测；其余控件状态未全覆盖"
+        "reason": "代表性字段 Tab / Shift+Tab 有 3/3 档顺序往返可验证。Enter、Escape、表单焦点受控和各入口恢复仍待补验。"
       },
       {
         "id": "G04",
@@ -4014,9 +4215,11 @@
         "id": "G05",
         "action": "加载完成、动画结束后再次观察可疑尺寸",
         "expected": "确认缺陷在稳定状态仍存在；不得把骨架屏、动画缩放或插件遮罩当成最终布局",
-        "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+        ],
+        "reason": "三档在网络空闲及有限动画结束后复测。稳定页头、控件和待核实表格均留存测量，骨架或过渡状态未参与判定。"
       }
     ],
     "page_result": "未完成验收",
@@ -4033,7 +4236,8 @@
         "expected": "标题、选中菜单、URL、内容对应；没有跳错页、空白页或无故丢失当前对象",
         "result": "通过",
         "evidence": [
-          "continuation/menu-reverify.json#warehouse-outbound-plans-menu"
+          "continuation/menu-reverify.json#warehouse-outbound-plans-menu",
+          "../../UIQA-20261214/batch-500/逐项执行台账.md"
         ],
         "reason": "菜单、详情对象、刷新及返回已操作；我的 QC 任务详情由 QC 中心承载，返回 QC 中心列表，未外推其他角色"
       },
@@ -4089,8 +4293,10 @@
         "action": "对照同一工具栏的输入、选择、日期、按钮",
         "expected": "同类控件高度与上下边缘一致；差异有明确设计目的；不能只检查外框而忽略内容",
         "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+        "evidence": [
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+        ],
+        "reason": "三档已记录输入、日期和按钮外框。其余工具栏同规格上下边缘及内容对齐未逐个判定。"
       },
       {
         "id": "B02",
@@ -4098,9 +4304,10 @@
         "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下",
         "result": "未测",
         "evidence": [
-          "../../UIQA-20261209/table-readonly.json"
+          "../../UIQA-20261209/table-readonly.json",
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
         ],
-        "reason": "主列表当前数据的三档对齐/列宽/首末列与当页末行滚动已核验；详情、表单及其余控件/状态未完整覆盖，保留整项未测。",
+        "reason": "已测三档默认字高及 3 档代表性字段聚焦。输入后、带图标和日期分隔符未全部核验。",
         "verified_scenarios_20261209": {
           "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
           "result": "通过",
@@ -4120,32 +4327,41 @@
         "action": "检查字段宽度和按钮宽度",
         "expected": "字段按内容与布局分配；按钮不被无意拉成长条，也不因等分导致文字裁切；关联字段相邻",
         "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+        "evidence": [
+          "../../UIQA-20261214/batch-500/逐项执行台账.md",
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+        ],
+        "reason": "三档首屏主按钮无裁切疑点。关联字段、详情和表单中的操作组未全量核验。"
       },
       {
         "id": "B05",
         "action": "比较标题→说明→工具栏→表格间距",
         "expected": "间距有统一层级；不出现上方大片空白、下方贴在一起的失衡布局",
         "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+        "evidence": [
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+        ],
+        "reason": "三档标题、工具栏、表格位置已截图。详情和多段表单的页内间距还缺对应截图。"
       },
       {
         "id": "B06",
         "action": "查看帮助文字、placeholder、状态和禁用态",
         "expected": "正常文字可读，禁用态单独区分。普通文字对比度以4.5:1为检查目标；记录实际颜色、背景和透明度，不凭截图猜数值",
         "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+        "evidence": [
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+        ],
+        "reason": "三档帮助文字、状态和占位的颜色、背景及透明度已记录。提示、禁用和所有组合背景未达到完整对比度判定。"
       },
       {
         "id": "B07",
         "action": "查看复选框、单选框、开关与标签",
         "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查",
         "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+        "evidence": [
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+        ],
+        "reason": "三档识别到 0 次复选、单选或开关观察。各分支的可见图形、点击区和标签尚未逐个验证。"
       },
       {
         "id": "B08",
@@ -4153,9 +4369,10 @@
         "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式",
         "result": "未测",
         "evidence": [
-          "../../UIQA-20261209/table-readonly.json"
+          "../../UIQA-20261209/table-readonly.json",
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
         ],
-        "reason": "主列表当前数据的三档对齐/列宽/首末列与当页末行滚动已核验；详情、表单及其余控件/状态未完整覆盖，保留整项未测。",
+        "reason": "三档已有记录的表头初筛没有确认逐字换行。长文本、单号、金额及详情表格待完整核验。",
         "verified_scenarios_20261209": {
           "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
           "result": "通过",
@@ -4169,7 +4386,8 @@
         "result": "通过",
         "evidence": [
           "queries.json",
-          "continuation/errors-reverify.json"
+          "continuation/errors-reverify.json",
+          "../../UIQA-20261214/batch-500/逐项执行台账.md"
         ],
         "reason": "通用关键词命中、无结果后清空恢复已实际执行；关联筛选单独见补测台账"
       },
@@ -4179,7 +4397,8 @@
         "expected": "明确显示没有匹配结果，提供恢复入口；统计范围表达正确",
         "result": "通过",
         "evidence": [
-          "continuation/errors-reverify.json"
+          "continuation/errors-reverify.json",
+          "../../UIQA-20261214/batch-500/逐项执行台账.md"
         ],
         "reason": "无匹配文案、恢复入口及当前数据计数已验证；不冒充未建档状态"
       },
@@ -4211,8 +4430,10 @@
         "action": "打开日期、选择、通知、列设置浮层",
         "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误",
         "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+        "evidence": [
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+        ],
+        "reason": "已在 3/3 档打开代表性筛选下拉并读取边界。日期、列设置和其他浮层还需逐个验证。"
       },
       {
         "id": "C06",
@@ -4230,9 +4451,11 @@
         "expected": "末列、行操作、分页可达；区分合理的表格局部滚动与整页被撑宽",
         "result": "未测",
         "evidence": [
-          "../../UIQA-20261209/table-readonly.json"
+          "../../UIQA-20261209/table-readonly.json",
+          "../../UIQA-20261214/batch-500/逐项执行台账.md",
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
         ],
-        "reason": "主列表当前数据的三档对齐/列宽/首末列与当页末行滚动已核验；详情、表单及其余控件/状态未完整覆盖，保留整项未测。",
+        "reason": "已实际横滑 2 张次列表表格，确认 2 次到达末端。详情表格、最后一行的操作及分页没全部验齐。",
         "verified_scenarios_20261209": {
           "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
           "result": "通过",
@@ -4246,9 +4469,10 @@
         "result": "未测",
         "evidence": [
           "continuation/menu-reverify.json",
-          "continuation/detail-consistency.json"
+          "continuation/detail-consistency.json",
+          "../../UIQA-20261214/batch-500/逐项执行台账.md"
         ],
-        "reason": "当前可见记录查看通过；各列表缺少其他状态样本，未创建或改状态补数"
+        "reason": "当前可见记录查看通过；各列表缺少其他状态样本，未创建或改状态补数 2026-12-14 增补部分场景证据，整项其余状态待验收。"
       },
       {
         "id": "D01",
@@ -4314,9 +4538,10 @@
         "expected": "滚动位置重置符合预期；不串用上一条数据；若保留草稿需有明确设计，不暗中残留",
         "result": "未测",
         "evidence": [
-          "continuation/lifecycle-reverify.json"
+          "continuation/lifecycle-reverify.json",
+          "../../UIQA-20261214/batch-500/逐项执行台账.md"
         ],
-        "reason": "10 个主要新增/生成表单三档默认、草稿、关闭重开已测，焦点与滚动已记录；其他编辑/处理分支及切换记录尚未完整覆盖"
+        "reason": "10 个主要新增/生成表单三档默认、草稿、关闭重开已测，焦点与滚动已记录；其他编辑/处理分支及切换记录尚未完整覆盖 2026-12-14 增补部分场景证据，整项其余状态待验收。"
       },
       {
         "id": "D08",
@@ -4453,9 +4678,11 @@
         "expected": "无整页无意横向溢出；换行有规则；手机单列/多列选择合理，不能只把桌面整体缩小",
         "result": "未测",
         "evidence": [
-          "../../UIQA-20261209/table-readonly.json"
+          "../../UIQA-20261209/table-readonly.json",
+          "../../UIQA-20261214/batch-500/逐项执行台账.md",
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
         ],
-        "reason": "主列表当前数据的三档对齐/列宽/首末列与当页末行滚动已核验；详情、表单及其余控件/状态未完整覆盖，保留整项未测。",
+        "reason": "三档已完成列表滚动与整页宽度检查。其余表单、详情与页面状态尚未全部达到该项所需覆盖。",
         "verified_scenarios_20261209": {
           "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
           "result": "通过",
@@ -4471,9 +4698,10 @@
           "continuation/clear-hitbox-final.json",
           "continuation/lifecycle-reverify.json",
           "controls-pass/touch-controls.json",
-          "controls-pass/fixed-controls.json"
+          "controls-pass/fixed-controls.json",
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
         ],
-        "reason": "已测列表/主表单主要按钮并修复QC图标与盘点删除命中区；原生子控件、其余处理分支和全部状态未全覆盖。"
+        "reason": "已测手机可见主要按钮和图标的尺寸、中心命中。详情、弹窗和滚动后入口待补验。"
       },
       {
         "id": "G03",
@@ -4483,9 +4711,11 @@
         "evidence": [
           "continuation/remote-select-error-reverify.json",
           "continuation/date-filters.json",
-          "continuation/lifecycle-reverify.json"
+          "continuation/lifecycle-reverify.json",
+          "../../UIQA-20261214/batch-500/逐项执行台账.md",
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
         ],
-        "reason": "代表选择器 Arrow/Enter、Tab/Shift+Tab、Escape 与原生日期键盘已测；其余控件状态未全覆盖"
+        "reason": "代表性字段 Tab / Shift+Tab 有 3/3 档顺序往返可验证。Enter、Escape、表单焦点受控和各入口恢复仍待补验。"
       },
       {
         "id": "G04",
@@ -4510,9 +4740,11 @@
         "id": "G05",
         "action": "加载完成、动画结束后再次观察可疑尺寸",
         "expected": "确认缺陷在稳定状态仍存在；不得把骨架屏、动画缩放或插件遮罩当成最终布局",
-        "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+        ],
+        "reason": "三档在网络空闲及有限动画结束后复测。稳定页头、控件和待核实表格均留存测量，骨架或过渡状态未参与判定。"
       }
     ],
     "page_result": "未完成验收",
@@ -4529,7 +4761,9 @@
         "expected": "标题、选中菜单、URL、内容对应；没有跳错页、空白页或无故丢失当前对象",
         "result": "通过",
         "evidence": [
-          "continuation/menu-reverify.json#warehouse-outbound-orders-menu"
+          "continuation/menu-reverify.json#warehouse-outbound-orders-menu",
+          "../../UIQA-20261210/warehouse-safe/逐项台账.md",
+          "../../UIQA-20261214/batch-500/逐项执行台账.md"
         ],
         "reason": "菜单、详情对象、刷新及返回已操作；我的 QC 任务详情由 QC 中心承载，返回 QC 中心列表，未外推其他角色"
       },
@@ -4538,8 +4772,10 @@
         "action": "阅读标题、字段、按钮、说明",
         "expected": "使用一致业务术语；无无意义重复标题、未翻译状态码；内部ID不替代姓名/编号。确有审计用途的ID可保留并说明用途",
         "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+        "evidence": [
+          "../../UIQA-20261210/warehouse-safe/逐项台账.md"
+        ],
+        "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。；2026-12-10已有详情/仓库库位及关闭重开子场景补证，入库回填与两页详情表布局已修复；其他控件/状态见warehouse-safe未测项。"
       },
       {
         "id": "A03",
@@ -4588,8 +4824,10 @@
         "action": "对照同一工具栏的输入、选择、日期、按钮",
         "expected": "同类控件高度与上下边缘一致；差异有明确设计目的；不能只检查外框而忽略内容",
         "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+        "evidence": [
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+        ],
+        "reason": "三档已记录输入、日期和按钮外框。其余工具栏同规格上下边缘及内容对齐未逐个判定。"
       },
       {
         "id": "B02",
@@ -4597,9 +4835,10 @@
         "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下",
         "result": "未测",
         "evidence": [
-          "../../UIQA-20261209/table-readonly.json"
+          "../../UIQA-20261209/table-readonly.json",
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
         ],
-        "reason": "主列表当前数据的三档对齐/列宽/首末列与当页末行滚动已核验；详情、表单及其余控件/状态未完整覆盖，保留整项未测。",
+        "reason": "已测三档默认字高及 3 档代表性字段聚焦。输入后、带图标和日期分隔符未全部核验。",
         "verified_scenarios_20261209": {
           "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
           "result": "通过",
@@ -4619,32 +4858,41 @@
         "action": "检查字段宽度和按钮宽度",
         "expected": "字段按内容与布局分配；按钮不被无意拉成长条，也不因等分导致文字裁切；关联字段相邻",
         "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+        "evidence": [
+          "../../UIQA-20261214/batch-500/逐项执行台账.md",
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+        ],
+        "reason": "三档首屏主按钮无裁切疑点。关联字段、详情和表单中的操作组未全量核验。"
       },
       {
         "id": "B05",
         "action": "比较标题→说明→工具栏→表格间距",
         "expected": "间距有统一层级；不出现上方大片空白、下方贴在一起的失衡布局",
         "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+        "evidence": [
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+        ],
+        "reason": "三档标题、工具栏、表格位置已截图。详情和多段表单的页内间距还缺对应截图。"
       },
       {
         "id": "B06",
         "action": "查看帮助文字、placeholder、状态和禁用态",
         "expected": "正常文字可读，禁用态单独区分。普通文字对比度以4.5:1为检查目标；记录实际颜色、背景和透明度，不凭截图猜数值",
         "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+        "evidence": [
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+        ],
+        "reason": "三档帮助文字、状态和占位的颜色、背景及透明度已记录。提示、禁用和所有组合背景未达到完整对比度判定。"
       },
       {
         "id": "B07",
         "action": "查看复选框、单选框、开关与标签",
         "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查",
         "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+        "evidence": [
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+        ],
+        "reason": "三档识别到 0 次复选、单选或开关观察。各分支的可见图形、点击区和标签尚未逐个验证。"
       },
       {
         "id": "B08",
@@ -4652,9 +4900,11 @@
         "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式",
         "result": "未测",
         "evidence": [
-          "../../UIQA-20261209/table-readonly.json"
+          "../../UIQA-20261209/table-readonly.json",
+          "../../UIQA-20261210/warehouse-safe/逐项台账.md",
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
         ],
-        "reason": "主列表当前数据的三档对齐/列宽/首末列与当页末行滚动已核验；详情、表单及其余控件/状态未完整覆盖，保留整项未测。",
+        "reason": "三档已有记录的表头初筛没有确认逐字换行。长文本、单号、金额及详情表格待完整核验。",
         "verified_scenarios_20261209": {
           "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
           "result": "通过",
@@ -4711,8 +4961,10 @@
         "action": "打开日期、选择、通知、列设置浮层",
         "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误",
         "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+        "evidence": [
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+        ],
+        "reason": "已在 3/3 档打开代表性筛选下拉并读取边界。日期、列设置和其他浮层还需逐个验证。"
       },
       {
         "id": "C06",
@@ -4730,9 +4982,11 @@
         "expected": "末列、行操作、分页可达；区分合理的表格局部滚动与整页被撑宽",
         "result": "未测",
         "evidence": [
-          "../../UIQA-20261209/table-readonly.json"
+          "../../UIQA-20261209/table-readonly.json",
+          "../../UIQA-20261210/warehouse-safe/逐项台账.md",
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
         ],
-        "reason": "主列表当前数据的三档对齐/列宽/首末列与当页末行滚动已核验；详情、表单及其余控件/状态未完整覆盖，保留整项未测。",
+        "reason": "已实际横滑 3 张次列表表格，确认 3 次到达末端。详情表格、最后一行的操作及分页没全部验齐。",
         "verified_scenarios_20261209": {
           "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
           "result": "通过",
@@ -4756,9 +5010,10 @@
         "expected": "标题与模式正确；新增从顶部开始；默认值合理；编辑加载的是当前记录",
         "result": "未测",
         "evidence": [
-          "continuation/lifecycle-reverify.json"
+          "continuation/lifecycle-reverify.json",
+          "../../UIQA-20261210/warehouse-safe/逐项台账.md"
         ],
-        "reason": "10 个主要新增/生成表单三档默认、草稿、关闭重开已测，焦点与滚动已记录；其他编辑/处理分支及切换记录尚未完整覆盖"
+        "reason": "10 个主要新增/生成表单三档默认、草稿、关闭重开已测，焦点与滚动已记录；其他编辑/处理分支及切换记录尚未完整覆盖；2026-12-10已有详情/仓库库位及关闭重开子场景补证，入库回填与两页详情表布局已修复；其他控件/状态见warehouse-safe未测项。"
       },
       {
         "id": "D02",
@@ -4767,9 +5022,10 @@
         "result": "未测",
         "evidence": [
           "continuation/warehouse-location-reverify.json",
-          "continuation/remote-select-error-reverify.json"
+          "continuation/remote-select-error-reverify.json",
+          "../../UIQA-20261210/warehouse-safe/逐项台账.md"
         ],
-        "reason": "主流程关联选择和清空已部分验证；其余关联对象组合缺样本或尚未逐项操作。"
+        "reason": "主流程关联选择和清空已部分验证；其余关联对象组合缺样本或尚未逐项操作。；2026-12-10已有详情/仓库库位及关闭重开子场景补证，入库回填与两页详情表布局已修复；其他控件/状态见warehouse-safe未测项。"
       },
       {
         "id": "D03",
@@ -4778,9 +5034,10 @@
         "result": "未测",
         "evidence": [
           "continuation/warehouse-location-reverify.json",
-          "continuation/remote-select-error-reverify.json"
+          "continuation/remote-select-error-reverify.json",
+          "../../UIQA-20261210/warehouse-safe/逐项台账.md"
         ],
-        "reason": "主流程关联选择和清空已部分验证；其余关联对象组合缺样本或尚未逐项操作。"
+        "reason": "主流程关联选择和清空已部分验证；其余关联对象组合缺样本或尚未逐项操作。；2026-12-10已有详情/仓库库位及关闭重开子场景补证，入库回填与两页详情表布局已修复；其他控件/状态见warehouse-safe未测项。"
       },
       {
         "id": "D04",
@@ -4804,9 +5061,10 @@
         "expected": "所有字段、帮助文字和每段按钮可达；固定标题/底栏不遮住最终可操作内容",
         "result": "未测",
         "evidence": [
-          "continuation/lifecycle-reverify.json"
+          "continuation/lifecycle-reverify.json",
+          "../../UIQA-20261210/warehouse-safe/逐项台账.md"
         ],
-        "reason": "10 个主要新增/生成表单三档默认、草稿、关闭重开已测，焦点与滚动已记录；其他编辑/处理分支及切换记录尚未完整覆盖"
+        "reason": "10 个主要新增/生成表单三档默认、草稿、关闭重开已测，焦点与滚动已记录；其他编辑/处理分支及切换记录尚未完整覆盖；2026-12-10已有详情/仓库库位及关闭重开子场景补证，入库回填与两页详情表布局已修复；其他控件/状态见warehouse-safe未测项。"
       },
       {
         "id": "D07",
@@ -4814,9 +5072,10 @@
         "expected": "滚动位置重置符合预期；不串用上一条数据；若保留草稿需有明确设计，不暗中残留",
         "result": "未测",
         "evidence": [
-          "continuation/lifecycle-reverify.json"
+          "continuation/lifecycle-reverify.json",
+          "../../UIQA-20261210/warehouse-safe/逐项台账.md"
         ],
-        "reason": "10 个主要新增/生成表单三档默认、草稿、关闭重开已测，焦点与滚动已记录；其他编辑/处理分支及切换记录尚未完整覆盖"
+        "reason": "10 个主要新增/生成表单三档默认、草稿、关闭重开已测，焦点与滚动已记录；其他编辑/处理分支及切换记录尚未完整覆盖；2026-12-10已有详情/仓库库位及关闭重开子场景补证，入库回填与两页详情表布局已修复；其他控件/状态见warehouse-safe未测项。"
       },
       {
         "id": "D08",
@@ -4953,9 +5212,12 @@
         "expected": "无整页无意横向溢出；换行有规则；手机单列/多列选择合理，不能只把桌面整体缩小",
         "result": "未测",
         "evidence": [
-          "../../UIQA-20261209/table-readonly.json"
+          "../../UIQA-20261209/table-readonly.json",
+          "../../UIQA-20261210/warehouse-safe/逐项台账.md",
+          "../../UIQA-20261214/batch-500/逐项执行台账.md",
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
         ],
-        "reason": "主列表当前数据的三档对齐/列宽/首末列与当页末行滚动已核验；详情、表单及其余控件/状态未完整覆盖，保留整项未测。",
+        "reason": "三档已完成列表滚动与整页宽度检查。其余表单、详情与页面状态尚未全部达到该项所需覆盖。",
         "verified_scenarios_20261209": {
           "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
           "result": "通过",
@@ -4971,9 +5233,10 @@
           "continuation/clear-hitbox-final.json",
           "continuation/lifecycle-reverify.json",
           "controls-pass/touch-controls.json",
-          "controls-pass/fixed-controls.json"
+          "controls-pass/fixed-controls.json",
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
         ],
-        "reason": "已测列表/主表单主要按钮并修复QC图标与盘点删除命中区；原生子控件、其余处理分支和全部状态未全覆盖。"
+        "reason": "已测手机可见主要按钮和图标的尺寸、中心命中。详情、弹窗和滚动后入口待补验。"
       },
       {
         "id": "G03",
@@ -4983,9 +5246,11 @@
         "evidence": [
           "continuation/remote-select-error-reverify.json",
           "continuation/date-filters.json",
-          "continuation/lifecycle-reverify.json"
+          "continuation/lifecycle-reverify.json",
+          "../../UIQA-20261214/batch-500/逐项执行台账.md",
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
         ],
-        "reason": "代表选择器 Arrow/Enter、Tab/Shift+Tab、Escape 与原生日期键盘已测；其余控件状态未全覆盖"
+        "reason": "代表性字段 Tab / Shift+Tab 有 3/3 档顺序往返可验证。Enter、Escape、表单焦点受控和各入口恢复仍待补验。"
       },
       {
         "id": "G04",
@@ -5010,9 +5275,11 @@
         "id": "G05",
         "action": "加载完成、动画结束后再次观察可疑尺寸",
         "expected": "确认缺陷在稳定状态仍存在；不得把骨架屏、动画缩放或插件遮罩当成最终布局",
-        "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+        ],
+        "reason": "三档在网络空闲及有限动画结束后复测。稳定页头、控件和待核实表格均留存测量，骨架或过渡状态未参与判定。"
       }
     ],
     "page_result": "未完成验收",
@@ -5029,7 +5296,9 @@
         "expected": "标题、选中菜单、URL、内容对应；没有跳错页、空白页或无故丢失当前对象",
         "result": "通过",
         "evidence": [
-          "continuation/menu-reverify.json#warehouse-stocktakes-menu"
+          "continuation/menu-reverify.json#warehouse-stocktakes-menu",
+          "../../UIQA-20261210/warehouse-safe/逐项台账.md",
+          "../../UIQA-20261214/batch-500/逐项执行台账.md"
         ],
         "reason": "菜单、详情对象、刷新及返回已操作；我的 QC 任务详情由 QC 中心承载，返回 QC 中心列表，未外推其他角色"
       },
@@ -5038,8 +5307,10 @@
         "action": "阅读标题、字段、按钮、说明",
         "expected": "使用一致业务术语；无无意义重复标题、未翻译状态码；内部ID不替代姓名/编号。确有审计用途的ID可保留并说明用途",
         "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+        "evidence": [
+          "../../UIQA-20261210/warehouse-safe/逐项台账.md"
+        ],
+        "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。；2026-12-10已有详情/仓库库位及关闭重开子场景补证，入库回填与两页详情表布局已修复；其他控件/状态见warehouse-safe未测项。"
       },
       {
         "id": "A03",
@@ -5085,8 +5356,10 @@
         "action": "对照同一工具栏的输入、选择、日期、按钮",
         "expected": "同类控件高度与上下边缘一致；差异有明确设计目的；不能只检查外框而忽略内容",
         "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+        "evidence": [
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+        ],
+        "reason": "三档已记录输入、日期和按钮外框。其余工具栏同规格上下边缘及内容对齐未逐个判定。"
       },
       {
         "id": "B02",
@@ -5094,9 +5367,10 @@
         "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下",
         "result": "未测",
         "evidence": [
-          "../../UIQA-20261209/table-readonly.json"
+          "../../UIQA-20261209/table-readonly.json",
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
         ],
-        "reason": "主列表当前数据的三档对齐/列宽/首末列与当页末行滚动已核验；详情、表单及其余控件/状态未完整覆盖，保留整项未测。",
+        "reason": "已测三档默认字高及 0 档代表性字段聚焦。输入后、带图标和日期分隔符未全部核验。",
         "verified_scenarios_20261209": {
           "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
           "result": "通过",
@@ -5116,32 +5390,41 @@
         "action": "检查字段宽度和按钮宽度",
         "expected": "字段按内容与布局分配；按钮不被无意拉成长条，也不因等分导致文字裁切；关联字段相邻",
         "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+        "evidence": [
+          "../../UIQA-20261214/batch-500/逐项执行台账.md",
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+        ],
+        "reason": "三档首屏主按钮无裁切疑点。关联字段、详情和表单中的操作组未全量核验。"
       },
       {
         "id": "B05",
         "action": "比较标题→说明→工具栏→表格间距",
         "expected": "间距有统一层级；不出现上方大片空白、下方贴在一起的失衡布局",
         "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+        "evidence": [
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+        ],
+        "reason": "三档标题、工具栏、表格位置已截图。详情和多段表单的页内间距还缺对应截图。"
       },
       {
         "id": "B06",
         "action": "查看帮助文字、placeholder、状态和禁用态",
         "expected": "正常文字可读，禁用态单独区分。普通文字对比度以4.5:1为检查目标；记录实际颜色、背景和透明度，不凭截图猜数值",
         "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+        "evidence": [
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+        ],
+        "reason": "三档帮助文字、状态和占位的颜色、背景及透明度已记录。提示、禁用和所有组合背景未达到完整对比度判定。"
       },
       {
         "id": "B07",
         "action": "查看复选框、单选框、开关与标签",
         "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查",
         "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+        "evidence": [
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+        ],
+        "reason": "三档识别到 0 次复选、单选或开关观察。各分支的可见图形、点击区和标签尚未逐个验证。"
       },
       {
         "id": "B08",
@@ -5149,9 +5432,11 @@
         "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式",
         "result": "未测",
         "evidence": [
-          "../../UIQA-20261209/table-readonly.json"
+          "../../UIQA-20261209/table-readonly.json",
+          "../../UIQA-20261210/warehouse-safe/逐项台账.md",
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
         ],
-        "reason": "主列表当前数据的三档对齐/列宽/首末列与当页末行滚动已核验；详情、表单及其余控件/状态未完整覆盖，保留整项未测。",
+        "reason": "三档已有记录的表头初筛没有确认逐字换行。长文本、单号、金额及详情表格待完整核验。",
         "verified_scenarios_20261209": {
           "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
           "result": "通过",
@@ -5207,8 +5492,10 @@
         "action": "打开日期、选择、通知、列设置浮层",
         "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误",
         "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+        "evidence": [
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+        ],
+        "reason": "已在 0/3 档打开代表性筛选下拉并读取边界。日期、列设置和其他浮层还需逐个验证。"
       },
       {
         "id": "C06",
@@ -5226,9 +5513,11 @@
         "expected": "末列、行操作、分页可达；区分合理的表格局部滚动与整页被撑宽",
         "result": "未测",
         "evidence": [
-          "../../UIQA-20261209/table-readonly.json"
+          "../../UIQA-20261209/table-readonly.json",
+          "../../UIQA-20261210/warehouse-safe/逐项台账.md",
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
         ],
-        "reason": "主列表当前数据的三档对齐/列宽/首末列与当页末行滚动已核验；详情、表单及其余控件/状态未完整覆盖，保留整项未测。",
+        "reason": "已实际横滑 2 张次列表表格，确认 2 次到达末端。详情表格、最后一行的操作及分页没全部验齐。",
         "verified_scenarios_20261209": {
           "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
           "result": "通过",
@@ -5252,9 +5541,10 @@
         "expected": "标题与模式正确；新增从顶部开始；默认值合理；编辑加载的是当前记录",
         "result": "未测",
         "evidence": [
-          "continuation/lifecycle-reverify.json"
+          "continuation/lifecycle-reverify.json",
+          "../../UIQA-20261210/warehouse-safe/逐项台账.md"
         ],
-        "reason": "10 个主要新增/生成表单三档默认、草稿、关闭重开已测，焦点与滚动已记录；其他编辑/处理分支及切换记录尚未完整覆盖"
+        "reason": "10 个主要新增/生成表单三档默认、草稿、关闭重开已测，焦点与滚动已记录；其他编辑/处理分支及切换记录尚未完整覆盖；2026-12-10已有详情/仓库库位及关闭重开子场景补证，入库回填与两页详情表布局已修复；其他控件/状态见warehouse-safe未测项。"
       },
       {
         "id": "D02",
@@ -5264,9 +5554,10 @@
         "evidence": [
           "continuation/warehouse-location-reverify.json",
           "continuation/remote-select-error-reverify.json",
-          "controls-pass/fixed-controls.json"
+          "controls-pass/fixed-controls.json",
+          "../../UIQA-20261210/warehouse-safe/逐项台账.md"
         ],
-        "reason": "已有仓库/库位选择、清空联动、手动新库位切换与未提交行增删已三档操作；多仓库/多商品组合和真实保存仍未测。"
+        "reason": "已有仓库/库位选择、清空联动、手动新库位切换与未提交行增删已三档操作；多仓库/多商品组合和真实保存仍未测。；2026-12-10已有详情/仓库库位及关闭重开子场景补证，入库回填与两页详情表布局已修复；其他控件/状态见warehouse-safe未测项。"
       },
       {
         "id": "D03",
@@ -5276,9 +5567,10 @@
         "evidence": [
           "continuation/warehouse-location-reverify.json",
           "continuation/remote-select-error-reverify.json",
-          "controls-pass/fixed-controls.json"
+          "controls-pass/fixed-controls.json",
+          "../../UIQA-20261210/warehouse-safe/逐项台账.md"
         ],
-        "reason": "已有仓库/库位选择、清空联动、手动新库位切换与未提交行增删已三档操作；多仓库/多商品组合和真实保存仍未测。"
+        "reason": "已有仓库/库位选择、清空联动、手动新库位切换与未提交行增删已三档操作；多仓库/多商品组合和真实保存仍未测。；2026-12-10已有详情/仓库库位及关闭重开子场景补证，入库回填与两页详情表布局已修复；其他控件/状态见warehouse-safe未测项。"
       },
       {
         "id": "D04",
@@ -5302,9 +5594,10 @@
         "expected": "所有字段、帮助文字和每段按钮可达；固定标题/底栏不遮住最终可操作内容",
         "result": "未测",
         "evidence": [
-          "continuation/lifecycle-reverify.json"
+          "continuation/lifecycle-reverify.json",
+          "../../UIQA-20261210/warehouse-safe/逐项台账.md"
         ],
-        "reason": "10 个主要新增/生成表单三档默认、草稿、关闭重开已测，焦点与滚动已记录；其他编辑/处理分支及切换记录尚未完整覆盖"
+        "reason": "10 个主要新增/生成表单三档默认、草稿、关闭重开已测，焦点与滚动已记录；其他编辑/处理分支及切换记录尚未完整覆盖；2026-12-10已有详情/仓库库位及关闭重开子场景补证，入库回填与两页详情表布局已修复；其他控件/状态见warehouse-safe未测项。"
       },
       {
         "id": "D07",
@@ -5313,9 +5606,10 @@
         "result": "未测",
         "evidence": [
           "continuation/lifecycle-reverify.json",
-          "controls-pass/fixed-controls.json"
+          "controls-pass/fixed-controls.json",
+          "../../UIQA-20261210/warehouse-safe/逐项台账.md"
         ],
-        "reason": "已有仓库/库位选择、清空联动、手动新库位切换与未提交行增删已三档操作；多仓库/多商品组合和真实保存仍未测。"
+        "reason": "已有仓库/库位选择、清空联动、手动新库位切换与未提交行增删已三档操作；多仓库/多商品组合和真实保存仍未测。；2026-12-10已有详情/仓库库位及关闭重开子场景补证，入库回填与两页详情表布局已修复；其他控件/状态见warehouse-safe未测项。"
       },
       {
         "id": "D08",
@@ -5452,9 +5746,12 @@
         "expected": "无整页无意横向溢出；换行有规则；手机单列/多列选择合理，不能只把桌面整体缩小",
         "result": "未测",
         "evidence": [
-          "../../UIQA-20261209/table-readonly.json"
+          "../../UIQA-20261209/table-readonly.json",
+          "../../UIQA-20261210/warehouse-safe/逐项台账.md",
+          "../../UIQA-20261214/batch-500/逐项执行台账.md",
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
         ],
-        "reason": "主列表当前数据的三档对齐/列宽/首末列与当页末行滚动已核验；详情、表单及其余控件/状态未完整覆盖，保留整项未测。",
+        "reason": "三档已完成列表滚动与整页宽度检查。其余表单、详情与页面状态尚未全部达到该项所需覆盖。",
         "verified_scenarios_20261209": {
           "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
           "result": "通过",
@@ -5470,9 +5767,10 @@
           "continuation/clear-hitbox-final.json",
           "continuation/lifecycle-reverify.json",
           "controls-pass/touch-controls.json",
-          "controls-pass/fixed-controls.json"
+          "controls-pass/fixed-controls.json",
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
         ],
-        "reason": "已测列表/主表单主要按钮并修复QC图标与盘点删除命中区；原生子控件、其余处理分支和全部状态未全覆盖。"
+        "reason": "已测手机可见主要按钮和图标的尺寸、中心命中。详情、弹窗和滚动后入口待补验。"
       },
       {
         "id": "G03",
@@ -5482,9 +5780,11 @@
         "evidence": [
           "continuation/remote-select-error-reverify.json",
           "continuation/date-filters.json",
-          "continuation/lifecycle-reverify.json"
+          "continuation/lifecycle-reverify.json",
+          "../../UIQA-20261214/batch-500/逐项执行台账.md",
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
         ],
-        "reason": "代表选择器 Arrow/Enter、Tab/Shift+Tab、Escape 与原生日期键盘已测；其余控件状态未全覆盖"
+        "reason": "代表性字段 Tab / Shift+Tab 有 0/3 档顺序往返可验证。Enter、Escape、表单焦点受控和各入口恢复仍待补验。"
       },
       {
         "id": "G04",
@@ -5509,9 +5809,11 @@
         "id": "G05",
         "action": "加载完成、动画结束后再次观察可疑尺寸",
         "expected": "确认缺陷在稳定状态仍存在；不得把骨架屏、动画缩放或插件遮罩当成最终布局",
-        "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+        ],
+        "reason": "三档在网络空闲及有限动画结束后复测。稳定页头、控件和待核实表格均留存测量，骨架或过渡状态未参与判定。"
       }
     ],
     "page_result": "未完成验收",

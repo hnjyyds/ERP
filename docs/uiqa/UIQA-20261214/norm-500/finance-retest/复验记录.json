@@ -1,0 +1,3557 @@
+[
+  {
+    "sample": {
+      "route": "/finance/fees",
+      "title": "费用类型",
+      "code": "QA261112-FEE01",
+      "value": "货代费",
+      "companion": "未付",
+      "slug": "fees-invoice"
+    },
+    "beforeScroll": {
+      "url": "http://localhost:8080/finance/fees",
+      "build": [
+        "http://localhost:8080/assets/index-QRvSyCSn.js"
+      ],
+      "viewport": [
+        1440,
+        900
+      ],
+      "pageWidth": 1440,
+      "header": {
+        "text": "费用类型",
+        "rect": {
+          "x": 1006.15625,
+          "y": 241.6484375,
+          "width": 120,
+          "height": 40,
+          "top": 241.6484375,
+          "right": 1126.15625,
+          "bottom": 281.6484375,
+          "left": 1006.15625
+        },
+        "lines": 1
+      },
+      "value": {
+        "text": "货代费",
+        "rect": {
+          "x": 1006.15625,
+          "y": 282.6484375,
+          "width": 120,
+          "height": 44,
+          "top": 282.6484375,
+          "right": 1126.15625,
+          "bottom": 326.6484375,
+          "left": 1006.15625
+        },
+        "lines": 1
+      },
+      "end": {
+        "text": "未付",
+        "rect": {
+          "x": 1269.390625,
+          "y": 241.6484375,
+          "width": 129.609375,
+          "height": 40,
+          "top": 241.6484375,
+          "right": 1399,
+          "bottom": 281.6484375,
+          "left": 1269.390625
+        },
+        "rowText": "USD 0.00"
+      },
+      "slot": {
+        "rect": {
+          "x": 281,
+          "y": 241.6484375,
+          "width": 1118,
+          "height": 85,
+          "top": 241.6484375,
+          "right": 1399,
+          "bottom": 326.6484375,
+          "left": 281
+        },
+        "left": 0,
+        "max": 0
+      }
+    },
+    "afterScroll": {
+      "url": "http://localhost:8080/finance/fees",
+      "build": [
+        "http://localhost:8080/assets/index-QRvSyCSn.js"
+      ],
+      "viewport": [
+        1440,
+        900
+      ],
+      "pageWidth": 1440,
+      "header": {
+        "text": "费用类型",
+        "rect": {
+          "x": 1006.15625,
+          "y": 241.6484375,
+          "width": 120,
+          "height": 40,
+          "top": 241.6484375,
+          "right": 1126.15625,
+          "bottom": 281.6484375,
+          "left": 1006.15625
+        },
+        "lines": 1
+      },
+      "value": {
+        "text": "货代费",
+        "rect": {
+          "x": 1006.15625,
+          "y": 282.6484375,
+          "width": 120,
+          "height": 44,
+          "top": 282.6484375,
+          "right": 1126.15625,
+          "bottom": 326.6484375,
+          "left": 1006.15625
+        },
+        "lines": 1
+      },
+      "end": {
+        "text": "未付",
+        "rect": {
+          "x": 1269.390625,
+          "y": 241.6484375,
+          "width": 129.609375,
+          "height": 40,
+          "top": 241.6484375,
+          "right": 1399,
+          "bottom": 281.6484375,
+          "left": 1269.390625
+        },
+        "rowText": "USD 0.00"
+      },
+      "slot": {
+        "rect": {
+          "x": 281,
+          "y": 241.6484375,
+          "width": 1118,
+          "height": 85,
+          "top": 241.6484375,
+          "right": 1399,
+          "bottom": 326.6484375,
+          "left": 281
+        },
+        "left": 0,
+        "max": 0
+      }
+    },
+    "passed": true,
+    "shots": [
+      "screenshots/fees-invoice-1440-label.png",
+      "screenshots/fees-invoice-1440-last.png"
+    ]
+  },
+  {
+    "sample": {
+      "route": "/finance/fees",
+      "title": "费用类型",
+      "code": "QA261112-FEE01",
+      "value": "货代费",
+      "companion": "已付费",
+      "slug": "fees-payable"
+    },
+    "beforeScroll": {
+      "url": "http://localhost:8080/finance/fees",
+      "build": [
+        "http://localhost:8080/assets/index-QRvSyCSn.js"
+      ],
+      "viewport": [
+        1440,
+        900
+      ],
+      "pageWidth": 1440,
+      "header": {
+        "text": "费用类型",
+        "rect": {
+          "x": 813.4296875,
+          "y": 581.6484375,
+          "width": 120,
+          "height": 40,
+          "top": 581.6484375,
+          "right": 933.4296875,
+          "bottom": 621.6484375,
+          "left": 813.4296875
+        },
+        "lines": 1
+      },
+      "value": {
+        "text": "货代费",
+        "rect": {
+          "x": 813.4296875,
+          "y": 622.6484375,
+          "width": 120,
+          "height": 44,
+          "top": 622.6484375,
+          "right": 933.4296875,
+          "bottom": 666.6484375,
+          "left": 813.4296875
+        },
+        "lines": 1
+      },
+      "end": {
+        "text": "状态",
+        "rect": {
+          "x": 1296.609375,
+          "y": 581.6484375,
+          "width": 102.390625,
+          "height": 40,
+          "top": 581.6484375,
+          "right": 1399,
+          "bottom": 621.6484375,
+          "left": 1296.609375
+        },
+        "rowText": "已付清"
+      },
+      "slot": {
+        "rect": {
+          "x": 281,
+          "y": 581.6484375,
+          "width": 1118,
+          "height": 85,
+          "top": 581.6484375,
+          "right": 1399,
+          "bottom": 666.6484375,
+          "left": 281
+        },
+        "left": 0,
+        "max": 0
+      }
+    },
+    "afterScroll": {
+      "url": "http://localhost:8080/finance/fees",
+      "build": [
+        "http://localhost:8080/assets/index-QRvSyCSn.js"
+      ],
+      "viewport": [
+        1440,
+        900
+      ],
+      "pageWidth": 1440,
+      "header": {
+        "text": "费用类型",
+        "rect": {
+          "x": 813.4296875,
+          "y": 581.6484375,
+          "width": 120,
+          "height": 40,
+          "top": 581.6484375,
+          "right": 933.4296875,
+          "bottom": 621.6484375,
+          "left": 813.4296875
+        },
+        "lines": 1
+      },
+      "value": {
+        "text": "货代费",
+        "rect": {
+          "x": 813.4296875,
+          "y": 622.6484375,
+          "width": 120,
+          "height": 44,
+          "top": 622.6484375,
+          "right": 933.4296875,
+          "bottom": 666.6484375,
+          "left": 813.4296875
+        },
+        "lines": 1
+      },
+      "end": {
+        "text": "状态",
+        "rect": {
+          "x": 1296.609375,
+          "y": 581.6484375,
+          "width": 102.390625,
+          "height": 40,
+          "top": 581.6484375,
+          "right": 1399,
+          "bottom": 621.6484375,
+          "left": 1296.609375
+        },
+        "rowText": "已付清"
+      },
+      "slot": {
+        "rect": {
+          "x": 281,
+          "y": 581.6484375,
+          "width": 1118,
+          "height": 85,
+          "top": 581.6484375,
+          "right": 1399,
+          "bottom": 666.6484375,
+          "left": 281
+        },
+        "left": 0,
+        "max": 0
+      }
+    },
+    "passed": true,
+    "shots": [
+      "screenshots/fees-payable-1440-label.png",
+      "screenshots/fees-payable-1440-last.png"
+    ]
+  },
+  {
+    "sample": {
+      "route": "/finance/tax",
+      "title": "业务员",
+      "code": "VD-DZAUMQ",
+      "value": "-",
+      "companion": "核销编号",
+      "slug": "tax-usage"
+    },
+    "beforeScroll": {
+      "url": "http://localhost:8080/finance/tax",
+      "build": [
+        "http://localhost:8080/assets/index-QRvSyCSn.js"
+      ],
+      "viewport": [
+        1440,
+        900
+      ],
+      "pageWidth": 1440,
+      "header": {
+        "text": "业务员",
+        "rect": {
+          "x": 561.625,
+          "y": 580.6484375,
+          "width": 140,
+          "height": 40,
+          "top": 580.6484375,
+          "right": 701.625,
+          "bottom": 620.6484375,
+          "left": 561.625
+        },
+        "lines": 1
+      },
+      "value": {
+        "text": "-",
+        "rect": {
+          "x": 561.625,
+          "y": 621.6484375,
+          "width": 140,
+          "height": 44,
+          "top": 621.6484375,
+          "right": 701.625,
+          "bottom": 665.6484375,
+          "left": 561.625
+        },
+        "lines": 1
+      },
+      "end": {
+        "text": "核销编号",
+        "rect": {
+          "x": 1304.28125,
+          "y": 580.6484375,
+          "width": 176.71875,
+          "height": 40,
+          "top": 580.6484375,
+          "right": 1481,
+          "bottom": 620.6484375,
+          "left": 1304.28125
+        },
+        "rowText": "VERIFY-WY9VXB"
+      },
+      "slot": {
+        "rect": {
+          "x": 281,
+          "y": 580.6484375,
+          "width": 1118,
+          "height": 85,
+          "top": 580.6484375,
+          "right": 1399,
+          "bottom": 665.6484375,
+          "left": 281
+        },
+        "left": 0,
+        "max": 82
+      }
+    },
+    "afterScroll": {
+      "url": "http://localhost:8080/finance/tax",
+      "build": [
+        "http://localhost:8080/assets/index-QRvSyCSn.js"
+      ],
+      "viewport": [
+        1440,
+        900
+      ],
+      "pageWidth": 1440,
+      "header": {
+        "text": "业务员",
+        "rect": {
+          "x": 479.625,
+          "y": 580.6484375,
+          "width": 140,
+          "height": 40,
+          "top": 580.6484375,
+          "right": 619.625,
+          "bottom": 620.6484375,
+          "left": 479.625
+        },
+        "lines": 1
+      },
+      "value": {
+        "text": "-",
+        "rect": {
+          "x": 479.625,
+          "y": 621.6484375,
+          "width": 140,
+          "height": 44,
+          "top": 621.6484375,
+          "right": 619.625,
+          "bottom": 665.6484375,
+          "left": 479.625
+        },
+        "lines": 1
+      },
+      "end": {
+        "text": "核销编号",
+        "rect": {
+          "x": 1222.28125,
+          "y": 580.6484375,
+          "width": 176.71875,
+          "height": 40,
+          "top": 580.6484375,
+          "right": 1399,
+          "bottom": 620.6484375,
+          "left": 1222.28125
+        },
+        "rowText": "VERIFY-WY9VXB"
+      },
+      "slot": {
+        "rect": {
+          "x": 281,
+          "y": 580.6484375,
+          "width": 1118,
+          "height": 85,
+          "top": 580.6484375,
+          "right": 1399,
+          "bottom": 665.6484375,
+          "left": 281
+        },
+        "left": 82,
+        "max": 82
+      }
+    },
+    "passed": true,
+    "shots": [
+      "screenshots/tax-usage-1440-label.png",
+      "screenshots/tax-usage-1440-last.png"
+    ]
+  },
+  {
+    "sample": {
+      "route": "/finance/misc",
+      "title": "分类",
+      "code": "MFA-SN2JDU",
+      "value": "其他杂费",
+      "companion": "分摊单号",
+      "slug": "misc-allocation"
+    },
+    "beforeScroll": {
+      "url": "http://localhost:8080/finance/misc",
+      "build": [
+        "http://localhost:8080/assets/index-QRvSyCSn.js"
+      ],
+      "viewport": [
+        1440,
+        900
+      ],
+      "pageWidth": 1440,
+      "header": {
+        "text": "分类",
+        "rect": {
+          "x": 625.328125,
+          "y": 634.046875,
+          "width": 120,
+          "height": 40,
+          "top": 634.046875,
+          "right": 745.328125,
+          "bottom": 674.046875,
+          "left": 625.328125
+        },
+        "lines": 1
+      },
+      "value": {
+        "text": "其他杂费",
+        "rect": {
+          "x": 625.328125,
+          "y": 675.046875,
+          "width": 120,
+          "height": 44,
+          "top": 675.046875,
+          "right": 745.328125,
+          "bottom": 719.046875,
+          "left": 625.328125
+        },
+        "lines": 1
+      },
+      "end": {
+        "text": "方式",
+        "rect": {
+          "x": 1380.53125,
+          "y": 634.046875,
+          "width": 100.46875,
+          "height": 40,
+          "top": 634.046875,
+          "right": 1481,
+          "bottom": 674.046875,
+          "left": 1380.53125
+        },
+        "rowText": "手工分摊"
+      },
+      "slot": {
+        "rect": {
+          "x": 281,
+          "y": 634.046875,
+          "width": 1118,
+          "height": 85,
+          "top": 634.046875,
+          "right": 1399,
+          "bottom": 719.046875,
+          "left": 281
+        },
+        "left": 0,
+        "max": 82
+      }
+    },
+    "afterScroll": {
+      "url": "http://localhost:8080/finance/misc",
+      "build": [
+        "http://localhost:8080/assets/index-QRvSyCSn.js"
+      ],
+      "viewport": [
+        1440,
+        900
+      ],
+      "pageWidth": 1440,
+      "header": {
+        "text": "分类",
+        "rect": {
+          "x": 543.328125,
+          "y": 634.046875,
+          "width": 120,
+          "height": 40,
+          "top": 634.046875,
+          "right": 663.328125,
+          "bottom": 674.046875,
+          "left": 543.328125
+        },
+        "lines": 1
+      },
+      "value": {
+        "text": "其他杂费",
+        "rect": {
+          "x": 543.328125,
+          "y": 675.046875,
+          "width": 120,
+          "height": 44,
+          "top": 675.046875,
+          "right": 663.328125,
+          "bottom": 719.046875,
+          "left": 543.328125
+        },
+        "lines": 1
+      },
+      "end": {
+        "text": "方式",
+        "rect": {
+          "x": 1298.53125,
+          "y": 634.046875,
+          "width": 100.46875,
+          "height": 40,
+          "top": 634.046875,
+          "right": 1399,
+          "bottom": 674.046875,
+          "left": 1298.53125
+        },
+        "rowText": "手工分摊"
+      },
+      "slot": {
+        "rect": {
+          "x": 281,
+          "y": 634.046875,
+          "width": 1118,
+          "height": 85,
+          "top": 634.046875,
+          "right": 1399,
+          "bottom": 719.046875,
+          "left": 281
+        },
+        "left": 82,
+        "max": 82
+      }
+    },
+    "passed": true,
+    "shots": [
+      "screenshots/misc-allocation-1440-label.png",
+      "screenshots/misc-allocation-1440-last.png"
+    ]
+  },
+  {
+    "sample": {
+      "route": "/finance/receipts",
+      "title": "性质",
+      "code": "BR-MWYV53",
+      "value": "普通收款"
+    },
+    "beforeScroll": {
+      "url": "http://localhost:8080/finance/receipts",
+      "build": [
+        "http://localhost:8080/assets/index-QRvSyCSn.js"
+      ],
+      "viewport": [
+        1440,
+        900
+      ],
+      "pageWidth": 1440,
+      "header": {
+        "text": "性质",
+        "rect": {
+          "x": 496.6328125,
+          "y": 294.046875,
+          "width": 120,
+          "height": 40,
+          "top": 294.046875,
+          "right": 616.6328125,
+          "bottom": 334.046875,
+          "left": 496.6328125
+        },
+        "lines": 1
+      },
+      "value": {
+        "text": "普通收款",
+        "rect": {
+          "x": 496.6328125,
+          "y": 335.046875,
+          "width": 120,
+          "height": 44,
+          "top": 335.046875,
+          "right": 616.6328125,
+          "bottom": 379.046875,
+          "left": 496.6328125
+        },
+        "lines": 1
+      },
+      "end": {
+        "text": "未分摊",
+        "rect": {
+          "x": 1193.5,
+          "y": 294.046875,
+          "width": 205.5,
+          "height": 40,
+          "top": 294.046875,
+          "right": 1399,
+          "bottom": 334.046875,
+          "left": 1193.5
+        },
+        "rowText": "USD -20.00超额分摊"
+      },
+      "slot": {
+        "rect": {
+          "x": 281,
+          "y": 294.046875,
+          "width": 1118,
+          "height": 85,
+          "top": 294.046875,
+          "right": 1399,
+          "bottom": 379.046875,
+          "left": 281
+        },
+        "left": 0,
+        "max": 0
+      }
+    },
+    "afterScroll": {
+      "url": "http://localhost:8080/finance/receipts",
+      "build": [
+        "http://localhost:8080/assets/index-QRvSyCSn.js"
+      ],
+      "viewport": [
+        1440,
+        900
+      ],
+      "pageWidth": 1440,
+      "header": {
+        "text": "性质",
+        "rect": {
+          "x": 496.6328125,
+          "y": 294.046875,
+          "width": 120,
+          "height": 40,
+          "top": 294.046875,
+          "right": 616.6328125,
+          "bottom": 334.046875,
+          "left": 496.6328125
+        },
+        "lines": 1
+      },
+      "value": {
+        "text": "普通收款",
+        "rect": {
+          "x": 496.6328125,
+          "y": 335.046875,
+          "width": 120,
+          "height": 44,
+          "top": 335.046875,
+          "right": 616.6328125,
+          "bottom": 379.046875,
+          "left": 496.6328125
+        },
+        "lines": 1
+      },
+      "end": {
+        "text": "未分摊",
+        "rect": {
+          "x": 1193.5,
+          "y": 294.046875,
+          "width": 205.5,
+          "height": 40,
+          "top": 294.046875,
+          "right": 1399,
+          "bottom": 334.046875,
+          "left": 1193.5
+        },
+        "rowText": "USD -20.00超额分摊"
+      },
+      "slot": {
+        "rect": {
+          "x": 281,
+          "y": 294.046875,
+          "width": 1118,
+          "height": 85,
+          "top": 294.046875,
+          "right": 1399,
+          "bottom": 379.046875,
+          "left": 281
+        },
+        "left": 0,
+        "max": 0
+      }
+    },
+    "passed": true,
+    "shots": [
+      "screenshots/receipts-1440-label.png",
+      "screenshots/receipts-1440-last.png"
+    ]
+  },
+  {
+    "sample": {
+      "route": "/finance/misc",
+      "title": "默认分摊",
+      "code": "QA261112-MISC01",
+      "value": "手工分摊"
+    },
+    "beforeScroll": {
+      "url": "http://localhost:8080/finance/misc",
+      "build": [
+        "http://localhost:8080/assets/index-QRvSyCSn.js"
+      ],
+      "viewport": [
+        1440,
+        900
+      ],
+      "pageWidth": 1440,
+      "header": {
+        "text": "默认分摊",
+        "rect": {
+          "x": 1096.9453125,
+          "y": 241.6484375,
+          "width": 160,
+          "height": 40,
+          "top": 241.6484375,
+          "right": 1256.9453125,
+          "bottom": 281.6484375,
+          "left": 1096.9453125
+        },
+        "lines": 1
+      },
+      "value": {
+        "text": "手工分摊",
+        "rect": {
+          "x": 1096.9453125,
+          "y": 282.6484375,
+          "width": 160,
+          "height": 44,
+          "top": 282.6484375,
+          "right": 1256.9453125,
+          "bottom": 326.6484375,
+          "left": 1096.9453125
+        },
+        "lines": 1
+      },
+      "end": {
+        "text": "状态",
+        "rect": {
+          "x": 1256.9453125,
+          "y": 241.6484375,
+          "width": 142.0546875,
+          "height": 40,
+          "top": 241.6484375,
+          "right": 1399,
+          "bottom": 281.6484375,
+          "left": 1256.9453125
+        },
+        "rowText": "启用"
+      },
+      "slot": {
+        "rect": {
+          "x": 281,
+          "y": 241.6484375,
+          "width": 1118,
+          "height": 85,
+          "top": 241.6484375,
+          "right": 1399,
+          "bottom": 326.6484375,
+          "left": 281
+        },
+        "left": 0,
+        "max": 0
+      }
+    },
+    "afterScroll": {
+      "url": "http://localhost:8080/finance/misc",
+      "build": [
+        "http://localhost:8080/assets/index-QRvSyCSn.js"
+      ],
+      "viewport": [
+        1440,
+        900
+      ],
+      "pageWidth": 1440,
+      "header": {
+        "text": "默认分摊",
+        "rect": {
+          "x": 1096.9453125,
+          "y": 241.6484375,
+          "width": 160,
+          "height": 40,
+          "top": 241.6484375,
+          "right": 1256.9453125,
+          "bottom": 281.6484375,
+          "left": 1096.9453125
+        },
+        "lines": 1
+      },
+      "value": {
+        "text": "手工分摊",
+        "rect": {
+          "x": 1096.9453125,
+          "y": 282.6484375,
+          "width": 160,
+          "height": 44,
+          "top": 282.6484375,
+          "right": 1256.9453125,
+          "bottom": 326.6484375,
+          "left": 1096.9453125
+        },
+        "lines": 1
+      },
+      "end": {
+        "text": "状态",
+        "rect": {
+          "x": 1256.9453125,
+          "y": 241.6484375,
+          "width": 142.0546875,
+          "height": 40,
+          "top": 241.6484375,
+          "right": 1399,
+          "bottom": 281.6484375,
+          "left": 1256.9453125
+        },
+        "rowText": "启用"
+      },
+      "slot": {
+        "rect": {
+          "x": 281,
+          "y": 241.6484375,
+          "width": 1118,
+          "height": 85,
+          "top": 241.6484375,
+          "right": 1399,
+          "bottom": 326.6484375,
+          "left": 281
+        },
+        "left": 0,
+        "max": 0
+      }
+    },
+    "passed": true,
+    "shots": [
+      "screenshots/misc-1440-label.png",
+      "screenshots/misc-1440-last.png"
+    ]
+  },
+  {
+    "sample": {
+      "route": "/finance/port-data",
+      "title": "进出口",
+      "code": "QA261112-CD01",
+      "value": "出口"
+    },
+    "beforeScroll": {
+      "url": "http://localhost:8080/finance/port-data",
+      "build": [
+        "http://localhost:8080/assets/index-QRvSyCSn.js"
+      ],
+      "viewport": [
+        1440,
+        900
+      ],
+      "pageWidth": 1440,
+      "header": {
+        "text": "进出口",
+        "rect": {
+          "x": 613.4296875,
+          "y": 241.6484375,
+          "width": 120,
+          "height": 40,
+          "top": 241.6484375,
+          "right": 733.4296875,
+          "bottom": 281.6484375,
+          "left": 613.4296875
+        },
+        "lines": 1
+      },
+      "value": {
+        "text": "出口",
+        "rect": {
+          "x": 613.4296875,
+          "y": 282.6484375,
+          "width": 120,
+          "height": 44,
+          "top": 282.6484375,
+          "right": 733.4296875,
+          "bottom": 326.6484375,
+          "left": 613.4296875
+        },
+        "lines": 1
+      },
+      "end": {
+        "text": "金额",
+        "rect": {
+          "x": 1268.4296875,
+          "y": 241.6484375,
+          "width": 130.5703125,
+          "height": 40,
+          "top": 241.6484375,
+          "right": 1399,
+          "bottom": 281.6484375,
+          "left": 1268.4296875
+        },
+        "rowText": "USD 205.00"
+      },
+      "slot": {
+        "rect": {
+          "x": 281,
+          "y": 241.6484375,
+          "width": 1118,
+          "height": 85,
+          "top": 241.6484375,
+          "right": 1399,
+          "bottom": 326.6484375,
+          "left": 281
+        },
+        "left": 0,
+        "max": 0
+      }
+    },
+    "afterScroll": {
+      "url": "http://localhost:8080/finance/port-data",
+      "build": [
+        "http://localhost:8080/assets/index-QRvSyCSn.js"
+      ],
+      "viewport": [
+        1440,
+        900
+      ],
+      "pageWidth": 1440,
+      "header": {
+        "text": "进出口",
+        "rect": {
+          "x": 613.4296875,
+          "y": 241.6484375,
+          "width": 120,
+          "height": 40,
+          "top": 241.6484375,
+          "right": 733.4296875,
+          "bottom": 281.6484375,
+          "left": 613.4296875
+        },
+        "lines": 1
+      },
+      "value": {
+        "text": "出口",
+        "rect": {
+          "x": 613.4296875,
+          "y": 282.6484375,
+          "width": 120,
+          "height": 44,
+          "top": 282.6484375,
+          "right": 733.4296875,
+          "bottom": 326.6484375,
+          "left": 613.4296875
+        },
+        "lines": 1
+      },
+      "end": {
+        "text": "金额",
+        "rect": {
+          "x": 1268.4296875,
+          "y": 241.6484375,
+          "width": 130.5703125,
+          "height": 40,
+          "top": 241.6484375,
+          "right": 1399,
+          "bottom": 281.6484375,
+          "left": 1268.4296875
+        },
+        "rowText": "USD 205.00"
+      },
+      "slot": {
+        "rect": {
+          "x": 281,
+          "y": 241.6484375,
+          "width": 1118,
+          "height": 85,
+          "top": 241.6484375,
+          "right": 1399,
+          "bottom": 326.6484375,
+          "left": 281
+        },
+        "left": 0,
+        "max": 0
+      }
+    },
+    "passed": true,
+    "shots": [
+      "screenshots/port-data-1440-label.png",
+      "screenshots/port-data-1440-last.png"
+    ]
+  },
+  {
+    "sample": {
+      "route": "/finance/port-data",
+      "title": "记录数",
+      "code": "QA261112-PORT01",
+      "value": "1",
+      "slug": "port-batches"
+    },
+    "beforeScroll": {
+      "url": "http://localhost:8080/finance/port-data",
+      "build": [
+        "http://localhost:8080/assets/index-QRvSyCSn.js"
+      ],
+      "viewport": [
+        1440,
+        900
+      ],
+      "pageWidth": 1440,
+      "header": {
+        "text": "记录数",
+        "rect": {
+          "x": 1118.7578125,
+          "y": 497.4453125,
+          "width": 120,
+          "height": 40,
+          "top": 497.4453125,
+          "right": 1238.7578125,
+          "bottom": 537.4453125,
+          "left": 1118.7578125
+        },
+        "lines": 1
+      },
+      "value": {
+        "text": "1",
+        "rect": {
+          "x": 1118.7578125,
+          "y": 538.4453125,
+          "width": 120,
+          "height": 44,
+          "top": 538.4453125,
+          "right": 1238.7578125,
+          "bottom": 582.4453125,
+          "left": 1118.7578125
+        },
+        "lines": 1
+      },
+      "end": {
+        "text": "状态",
+        "rect": {
+          "x": 1238.7578125,
+          "y": 497.4453125,
+          "width": 160.2421875,
+          "height": 40,
+          "top": 497.4453125,
+          "right": 1399,
+          "bottom": 537.4453125,
+          "left": 1238.7578125
+        },
+        "rowText": "已导入"
+      },
+      "slot": {
+        "rect": {
+          "x": 281,
+          "y": 497.4453125,
+          "width": 1118,
+          "height": 85,
+          "top": 497.4453125,
+          "right": 1399,
+          "bottom": 582.4453125,
+          "left": 281
+        },
+        "left": 0,
+        "max": 0
+      }
+    },
+    "afterScroll": {
+      "url": "http://localhost:8080/finance/port-data",
+      "build": [
+        "http://localhost:8080/assets/index-QRvSyCSn.js"
+      ],
+      "viewport": [
+        1440,
+        900
+      ],
+      "pageWidth": 1440,
+      "header": {
+        "text": "记录数",
+        "rect": {
+          "x": 1118.7578125,
+          "y": 497.4453125,
+          "width": 120,
+          "height": 40,
+          "top": 497.4453125,
+          "right": 1238.7578125,
+          "bottom": 537.4453125,
+          "left": 1118.7578125
+        },
+        "lines": 1
+      },
+      "value": {
+        "text": "1",
+        "rect": {
+          "x": 1118.7578125,
+          "y": 538.4453125,
+          "width": 120,
+          "height": 44,
+          "top": 538.4453125,
+          "right": 1238.7578125,
+          "bottom": 582.4453125,
+          "left": 1118.7578125
+        },
+        "lines": 1
+      },
+      "end": {
+        "text": "状态",
+        "rect": {
+          "x": 1238.7578125,
+          "y": 497.4453125,
+          "width": 160.2421875,
+          "height": 40,
+          "top": 497.4453125,
+          "right": 1399,
+          "bottom": 537.4453125,
+          "left": 1238.7578125
+        },
+        "rowText": "已导入"
+      },
+      "slot": {
+        "rect": {
+          "x": 281,
+          "y": 497.4453125,
+          "width": 1118,
+          "height": 85,
+          "top": 497.4453125,
+          "right": 1399,
+          "bottom": 582.4453125,
+          "left": 281
+        },
+        "left": 0,
+        "max": 0
+      }
+    },
+    "passed": true,
+    "shots": [
+      "screenshots/port-batches-1440-label.png",
+      "screenshots/port-batches-1440-last.png"
+    ]
+  },
+  {
+    "sample": {
+      "route": "/finance/fees",
+      "title": "费用类型",
+      "code": "QA261112-FEE01",
+      "value": "货代费",
+      "companion": "未付",
+      "slug": "fees-invoice"
+    },
+    "beforeScroll": {
+      "url": "http://localhost:8080/finance/fees",
+      "build": [
+        "http://localhost:8080/assets/index-QRvSyCSn.js"
+      ],
+      "viewport": [
+        1280,
+        720
+      ],
+      "pageWidth": 1280,
+      "header": {
+        "text": "费用类型",
+        "rect": {
+          "x": 920.4140625,
+          "y": 241.6484375,
+          "width": 120,
+          "height": 40,
+          "top": 241.6484375,
+          "right": 1040.4140625,
+          "bottom": 281.6484375,
+          "left": 920.4140625
+        },
+        "lines": 1
+      },
+      "value": {
+        "text": "货代费",
+        "rect": {
+          "x": 920.4140625,
+          "y": 282.6484375,
+          "width": 120,
+          "height": 44,
+          "top": 282.6484375,
+          "right": 1040.4140625,
+          "bottom": 326.6484375,
+          "left": 920.4140625
+        },
+        "lines": 1
+      },
+      "end": {
+        "text": "未付",
+        "rect": {
+          "x": 1166.7109375,
+          "y": 241.6484375,
+          "width": 114.2890625,
+          "height": 40,
+          "top": 241.6484375,
+          "right": 1281,
+          "bottom": 281.6484375,
+          "left": 1166.7109375
+        },
+        "rowText": "USD 0.00"
+      },
+      "slot": {
+        "rect": {
+          "x": 281,
+          "y": 241.6484375,
+          "width": 958,
+          "height": 85,
+          "top": 241.6484375,
+          "right": 1239,
+          "bottom": 326.6484375,
+          "left": 281
+        },
+        "left": 0,
+        "max": 42
+      }
+    },
+    "afterScroll": {
+      "url": "http://localhost:8080/finance/fees",
+      "build": [
+        "http://localhost:8080/assets/index-QRvSyCSn.js"
+      ],
+      "viewport": [
+        1280,
+        720
+      ],
+      "pageWidth": 1280,
+      "header": {
+        "text": "费用类型",
+        "rect": {
+          "x": 878.4140625,
+          "y": 241.6484375,
+          "width": 120,
+          "height": 40,
+          "top": 241.6484375,
+          "right": 998.4140625,
+          "bottom": 281.6484375,
+          "left": 878.4140625
+        },
+        "lines": 1
+      },
+      "value": {
+        "text": "货代费",
+        "rect": {
+          "x": 878.4140625,
+          "y": 282.6484375,
+          "width": 120,
+          "height": 44,
+          "top": 282.6484375,
+          "right": 998.4140625,
+          "bottom": 326.6484375,
+          "left": 878.4140625
+        },
+        "lines": 1
+      },
+      "end": {
+        "text": "未付",
+        "rect": {
+          "x": 1124.7109375,
+          "y": 241.6484375,
+          "width": 114.2890625,
+          "height": 40,
+          "top": 241.6484375,
+          "right": 1239,
+          "bottom": 281.6484375,
+          "left": 1124.7109375
+        },
+        "rowText": "USD 0.00"
+      },
+      "slot": {
+        "rect": {
+          "x": 281,
+          "y": 241.6484375,
+          "width": 958,
+          "height": 85,
+          "top": 241.6484375,
+          "right": 1239,
+          "bottom": 326.6484375,
+          "left": 281
+        },
+        "left": 42,
+        "max": 42
+      }
+    },
+    "passed": true,
+    "shots": [
+      "screenshots/fees-invoice-1280-label.png",
+      "screenshots/fees-invoice-1280-last.png"
+    ]
+  },
+  {
+    "sample": {
+      "route": "/finance/fees",
+      "title": "费用类型",
+      "code": "QA261112-FEE01",
+      "value": "货代费",
+      "companion": "已付费",
+      "slug": "fees-payable"
+    },
+    "beforeScroll": {
+      "url": "http://localhost:8080/finance/fees",
+      "build": [
+        "http://localhost:8080/assets/index-QRvSyCSn.js"
+      ],
+      "viewport": [
+        1280,
+        720
+      ],
+      "pageWidth": 1280,
+      "header": {
+        "text": "费用类型",
+        "rect": {
+          "x": 803.8359375,
+          "y": 518.1484375,
+          "width": 120,
+          "height": 40,
+          "top": 518.1484375,
+          "right": 923.8359375,
+          "bottom": 558.1484375,
+          "left": 803.8359375
+        },
+        "lines": 1
+      },
+      "value": {
+        "text": "货代费",
+        "rect": {
+          "x": 803.8359375,
+          "y": 559.1484375,
+          "width": 120,
+          "height": 44,
+          "top": 559.1484375,
+          "right": 923.8359375,
+          "bottom": 603.1484375,
+          "left": 803.8359375
+        },
+        "lines": 1
+      },
+      "end": {
+        "text": "状态",
+        "rect": {
+          "x": 1280.46875,
+          "y": 518.1484375,
+          "width": 100.53125,
+          "height": 40,
+          "top": 518.1484375,
+          "right": 1381,
+          "bottom": 558.1484375,
+          "left": 1280.46875
+        },
+        "rowText": "已付清"
+      },
+      "slot": {
+        "rect": {
+          "x": 281,
+          "y": 518.1484375,
+          "width": 958,
+          "height": 85,
+          "top": 518.1484375,
+          "right": 1239,
+          "bottom": 603.1484375,
+          "left": 281
+        },
+        "left": 0,
+        "max": 142
+      }
+    },
+    "afterScroll": {
+      "url": "http://localhost:8080/finance/fees",
+      "build": [
+        "http://localhost:8080/assets/index-QRvSyCSn.js"
+      ],
+      "viewport": [
+        1280,
+        720
+      ],
+      "pageWidth": 1280,
+      "header": {
+        "text": "费用类型",
+        "rect": {
+          "x": 661.8359375,
+          "y": 518.1484375,
+          "width": 120,
+          "height": 40,
+          "top": 518.1484375,
+          "right": 781.8359375,
+          "bottom": 558.1484375,
+          "left": 661.8359375
+        },
+        "lines": 1
+      },
+      "value": {
+        "text": "货代费",
+        "rect": {
+          "x": 661.8359375,
+          "y": 559.1484375,
+          "width": 120,
+          "height": 44,
+          "top": 559.1484375,
+          "right": 781.8359375,
+          "bottom": 603.1484375,
+          "left": 661.8359375
+        },
+        "lines": 1
+      },
+      "end": {
+        "text": "状态",
+        "rect": {
+          "x": 1138.46875,
+          "y": 518.1484375,
+          "width": 100.53125,
+          "height": 40,
+          "top": 518.1484375,
+          "right": 1239,
+          "bottom": 558.1484375,
+          "left": 1138.46875
+        },
+        "rowText": "已付清"
+      },
+      "slot": {
+        "rect": {
+          "x": 281,
+          "y": 518.1484375,
+          "width": 958,
+          "height": 85,
+          "top": 518.1484375,
+          "right": 1239,
+          "bottom": 603.1484375,
+          "left": 281
+        },
+        "left": 142,
+        "max": 142
+      }
+    },
+    "passed": true,
+    "shots": [
+      "screenshots/fees-payable-1280-label.png",
+      "screenshots/fees-payable-1280-last.png"
+    ]
+  },
+  {
+    "sample": {
+      "route": "/finance/tax",
+      "title": "业务员",
+      "code": "VD-DZAUMQ",
+      "value": "-",
+      "companion": "核销编号",
+      "slug": "tax-usage"
+    },
+    "beforeScroll": {
+      "url": "http://localhost:8080/finance/tax",
+      "build": [
+        "http://localhost:8080/assets/index-QRvSyCSn.js"
+      ],
+      "viewport": [
+        1280,
+        720
+      ],
+      "pageWidth": 1280,
+      "header": {
+        "text": "业务员",
+        "rect": {
+          "x": 561.625,
+          "y": 580.6484375,
+          "width": 140,
+          "height": 40,
+          "top": 580.6484375,
+          "right": 701.625,
+          "bottom": 620.6484375,
+          "left": 561.625
+        },
+        "lines": 1
+      },
+      "value": {
+        "text": "-",
+        "rect": {
+          "x": 561.625,
+          "y": 621.6484375,
+          "width": 140,
+          "height": 44,
+          "top": 621.6484375,
+          "right": 701.625,
+          "bottom": 665.6484375,
+          "left": 561.625
+        },
+        "lines": 1
+      },
+      "end": {
+        "text": "核销编号",
+        "rect": {
+          "x": 1304.28125,
+          "y": 580.6484375,
+          "width": 176.71875,
+          "height": 40,
+          "top": 580.6484375,
+          "right": 1481,
+          "bottom": 620.6484375,
+          "left": 1304.28125
+        },
+        "rowText": "VERIFY-WY9VXB"
+      },
+      "slot": {
+        "rect": {
+          "x": 281,
+          "y": 580.6484375,
+          "width": 958,
+          "height": 85,
+          "top": 580.6484375,
+          "right": 1239,
+          "bottom": 665.6484375,
+          "left": 281
+        },
+        "left": 0,
+        "max": 242
+      }
+    },
+    "afterScroll": {
+      "url": "http://localhost:8080/finance/tax",
+      "build": [
+        "http://localhost:8080/assets/index-QRvSyCSn.js"
+      ],
+      "viewport": [
+        1280,
+        720
+      ],
+      "pageWidth": 1280,
+      "header": {
+        "text": "业务员",
+        "rect": {
+          "x": 319.625,
+          "y": 580.6484375,
+          "width": 140,
+          "height": 40,
+          "top": 580.6484375,
+          "right": 459.625,
+          "bottom": 620.6484375,
+          "left": 319.625
+        },
+        "lines": 1
+      },
+      "value": {
+        "text": "-",
+        "rect": {
+          "x": 319.625,
+          "y": 621.6484375,
+          "width": 140,
+          "height": 44,
+          "top": 621.6484375,
+          "right": 459.625,
+          "bottom": 665.6484375,
+          "left": 319.625
+        },
+        "lines": 1
+      },
+      "end": {
+        "text": "核销编号",
+        "rect": {
+          "x": 1062.28125,
+          "y": 580.6484375,
+          "width": 176.71875,
+          "height": 40,
+          "top": 580.6484375,
+          "right": 1239,
+          "bottom": 620.6484375,
+          "left": 1062.28125
+        },
+        "rowText": "VERIFY-WY9VXB"
+      },
+      "slot": {
+        "rect": {
+          "x": 281,
+          "y": 580.6484375,
+          "width": 958,
+          "height": 85,
+          "top": 580.6484375,
+          "right": 1239,
+          "bottom": 665.6484375,
+          "left": 281
+        },
+        "left": 242,
+        "max": 242
+      }
+    },
+    "passed": true,
+    "shots": [
+      "screenshots/tax-usage-1280-label.png",
+      "screenshots/tax-usage-1280-last.png"
+    ]
+  },
+  {
+    "sample": {
+      "route": "/finance/misc",
+      "title": "分类",
+      "code": "MFA-SN2JDU",
+      "value": "其他杂费",
+      "companion": "分摊单号",
+      "slug": "misc-allocation"
+    },
+    "beforeScroll": {
+      "url": "http://localhost:8080/finance/misc",
+      "build": [
+        "http://localhost:8080/assets/index-QRvSyCSn.js"
+      ],
+      "viewport": [
+        1280,
+        720
+      ],
+      "pageWidth": 1280,
+      "header": {
+        "text": "分类",
+        "rect": {
+          "x": 625.328125,
+          "y": 518.046875,
+          "width": 120,
+          "height": 40,
+          "top": 518.046875,
+          "right": 745.328125,
+          "bottom": 558.046875,
+          "left": 625.328125
+        },
+        "lines": 1
+      },
+      "value": {
+        "text": "其他杂费",
+        "rect": {
+          "x": 625.328125,
+          "y": 559.046875,
+          "width": 120,
+          "height": 44,
+          "top": 559.046875,
+          "right": 745.328125,
+          "bottom": 603.046875,
+          "left": 625.328125
+        },
+        "lines": 1
+      },
+      "end": {
+        "text": "方式",
+        "rect": {
+          "x": 1380.53125,
+          "y": 518.046875,
+          "width": 100.46875,
+          "height": 40,
+          "top": 518.046875,
+          "right": 1481,
+          "bottom": 558.046875,
+          "left": 1380.53125
+        },
+        "rowText": "手工分摊"
+      },
+      "slot": {
+        "rect": {
+          "x": 281,
+          "y": 518.046875,
+          "width": 958,
+          "height": 85,
+          "top": 518.046875,
+          "right": 1239,
+          "bottom": 603.046875,
+          "left": 281
+        },
+        "left": 0,
+        "max": 242
+      }
+    },
+    "afterScroll": {
+      "url": "http://localhost:8080/finance/misc",
+      "build": [
+        "http://localhost:8080/assets/index-QRvSyCSn.js"
+      ],
+      "viewport": [
+        1280,
+        720
+      ],
+      "pageWidth": 1280,
+      "header": {
+        "text": "分类",
+        "rect": {
+          "x": 383.328125,
+          "y": 518.046875,
+          "width": 120,
+          "height": 40,
+          "top": 518.046875,
+          "right": 503.328125,
+          "bottom": 558.046875,
+          "left": 383.328125
+        },
+        "lines": 1
+      },
+      "value": {
+        "text": "其他杂费",
+        "rect": {
+          "x": 383.328125,
+          "y": 559.046875,
+          "width": 120,
+          "height": 44,
+          "top": 559.046875,
+          "right": 503.328125,
+          "bottom": 603.046875,
+          "left": 383.328125
+        },
+        "lines": 1
+      },
+      "end": {
+        "text": "方式",
+        "rect": {
+          "x": 1138.53125,
+          "y": 518.046875,
+          "width": 100.46875,
+          "height": 40,
+          "top": 518.046875,
+          "right": 1239,
+          "bottom": 558.046875,
+          "left": 1138.53125
+        },
+        "rowText": "手工分摊"
+      },
+      "slot": {
+        "rect": {
+          "x": 281,
+          "y": 518.046875,
+          "width": 958,
+          "height": 85,
+          "top": 518.046875,
+          "right": 1239,
+          "bottom": 603.046875,
+          "left": 281
+        },
+        "left": 242,
+        "max": 242
+      }
+    },
+    "passed": true,
+    "shots": [
+      "screenshots/misc-allocation-1280-label.png",
+      "screenshots/misc-allocation-1280-last.png"
+    ]
+  },
+  {
+    "sample": {
+      "route": "/finance/receipts",
+      "title": "性质",
+      "code": "BR-MWYV53",
+      "value": "普通收款"
+    },
+    "beforeScroll": {
+      "url": "http://localhost:8080/finance/receipts",
+      "build": [
+        "http://localhost:8080/assets/index-QRvSyCSn.js"
+      ],
+      "viewport": [
+        1280,
+        720
+      ],
+      "pageWidth": 1280,
+      "header": {
+        "text": "性质",
+        "rect": {
+          "x": 492.2109375,
+          "y": 294.046875,
+          "width": 120,
+          "height": 40,
+          "top": 294.046875,
+          "right": 612.2109375,
+          "bottom": 334.046875,
+          "left": 492.2109375
+        },
+        "lines": 1
+      },
+      "value": {
+        "text": "普通收款",
+        "rect": {
+          "x": 492.2109375,
+          "y": 335.046875,
+          "width": 120,
+          "height": 44,
+          "top": 335.046875,
+          "right": 612.2109375,
+          "bottom": 379.046875,
+          "left": 492.2109375
+        },
+        "lines": 1
+      },
+      "end": {
+        "text": "未分摊",
+        "rect": {
+          "x": 1179.71875,
+          "y": 294.046875,
+          "width": 201.28125,
+          "height": 40,
+          "top": 294.046875,
+          "right": 1381,
+          "bottom": 334.046875,
+          "left": 1179.71875
+        },
+        "rowText": "USD -20.00超额分摊"
+      },
+      "slot": {
+        "rect": {
+          "x": 281,
+          "y": 294.046875,
+          "width": 958,
+          "height": 85,
+          "top": 294.046875,
+          "right": 1239,
+          "bottom": 379.046875,
+          "left": 281
+        },
+        "left": 0,
+        "max": 142
+      }
+    },
+    "afterScroll": {
+      "url": "http://localhost:8080/finance/receipts",
+      "build": [
+        "http://localhost:8080/assets/index-QRvSyCSn.js"
+      ],
+      "viewport": [
+        1280,
+        720
+      ],
+      "pageWidth": 1280,
+      "header": {
+        "text": "性质",
+        "rect": {
+          "x": 350.2109375,
+          "y": 294.046875,
+          "width": 120,
+          "height": 40,
+          "top": 294.046875,
+          "right": 470.2109375,
+          "bottom": 334.046875,
+          "left": 350.2109375
+        },
+        "lines": 1
+      },
+      "value": {
+        "text": "普通收款",
+        "rect": {
+          "x": 350.2109375,
+          "y": 335.046875,
+          "width": 120,
+          "height": 44,
+          "top": 335.046875,
+          "right": 470.2109375,
+          "bottom": 379.046875,
+          "left": 350.2109375
+        },
+        "lines": 1
+      },
+      "end": {
+        "text": "未分摊",
+        "rect": {
+          "x": 1037.71875,
+          "y": 294.046875,
+          "width": 201.28125,
+          "height": 40,
+          "top": 294.046875,
+          "right": 1239,
+          "bottom": 334.046875,
+          "left": 1037.71875
+        },
+        "rowText": "USD -20.00超额分摊"
+      },
+      "slot": {
+        "rect": {
+          "x": 281,
+          "y": 294.046875,
+          "width": 958,
+          "height": 85,
+          "top": 294.046875,
+          "right": 1239,
+          "bottom": 379.046875,
+          "left": 281
+        },
+        "left": 142,
+        "max": 142
+      }
+    },
+    "passed": true,
+    "shots": [
+      "screenshots/receipts-1280-label.png",
+      "screenshots/receipts-1280-last.png"
+    ]
+  },
+  {
+    "sample": {
+      "route": "/finance/misc",
+      "title": "默认分摊",
+      "code": "QA261112-MISC01",
+      "value": "手工分摊"
+    },
+    "beforeScroll": {
+      "url": "http://localhost:8080/finance/misc",
+      "build": [
+        "http://localhost:8080/assets/index-QRvSyCSn.js"
+      ],
+      "viewport": [
+        1280,
+        720
+      ],
+      "pageWidth": 1280,
+      "header": {
+        "text": "默认分摊",
+        "rect": {
+          "x": 964.0703125,
+          "y": 241.6484375,
+          "width": 160,
+          "height": 40,
+          "top": 241.6484375,
+          "right": 1124.0703125,
+          "bottom": 281.6484375,
+          "left": 964.0703125
+        },
+        "lines": 1
+      },
+      "value": {
+        "text": "手工分摊",
+        "rect": {
+          "x": 964.0703125,
+          "y": 282.6484375,
+          "width": 160,
+          "height": 44,
+          "top": 282.6484375,
+          "right": 1124.0703125,
+          "bottom": 326.6484375,
+          "left": 964.0703125
+        },
+        "lines": 1
+      },
+      "end": {
+        "text": "状态",
+        "rect": {
+          "x": 1124.0703125,
+          "y": 241.6484375,
+          "width": 114.9296875,
+          "height": 40,
+          "top": 241.6484375,
+          "right": 1239,
+          "bottom": 281.6484375,
+          "left": 1124.0703125
+        },
+        "rowText": "启用"
+      },
+      "slot": {
+        "rect": {
+          "x": 281,
+          "y": 241.6484375,
+          "width": 958,
+          "height": 85,
+          "top": 241.6484375,
+          "right": 1239,
+          "bottom": 326.6484375,
+          "left": 281
+        },
+        "left": 0,
+        "max": 0
+      }
+    },
+    "afterScroll": {
+      "url": "http://localhost:8080/finance/misc",
+      "build": [
+        "http://localhost:8080/assets/index-QRvSyCSn.js"
+      ],
+      "viewport": [
+        1280,
+        720
+      ],
+      "pageWidth": 1280,
+      "header": {
+        "text": "默认分摊",
+        "rect": {
+          "x": 964.0703125,
+          "y": 241.6484375,
+          "width": 160,
+          "height": 40,
+          "top": 241.6484375,
+          "right": 1124.0703125,
+          "bottom": 281.6484375,
+          "left": 964.0703125
+        },
+        "lines": 1
+      },
+      "value": {
+        "text": "手工分摊",
+        "rect": {
+          "x": 964.0703125,
+          "y": 282.6484375,
+          "width": 160,
+          "height": 44,
+          "top": 282.6484375,
+          "right": 1124.0703125,
+          "bottom": 326.6484375,
+          "left": 964.0703125
+        },
+        "lines": 1
+      },
+      "end": {
+        "text": "状态",
+        "rect": {
+          "x": 1124.0703125,
+          "y": 241.6484375,
+          "width": 114.9296875,
+          "height": 40,
+          "top": 241.6484375,
+          "right": 1239,
+          "bottom": 281.6484375,
+          "left": 1124.0703125
+        },
+        "rowText": "启用"
+      },
+      "slot": {
+        "rect": {
+          "x": 281,
+          "y": 241.6484375,
+          "width": 958,
+          "height": 85,
+          "top": 241.6484375,
+          "right": 1239,
+          "bottom": 326.6484375,
+          "left": 281
+        },
+        "left": 0,
+        "max": 0
+      }
+    },
+    "passed": true,
+    "shots": [
+      "screenshots/misc-1280-label.png",
+      "screenshots/misc-1280-last.png"
+    ]
+  },
+  {
+    "sample": {
+      "route": "/finance/port-data",
+      "title": "进出口",
+      "code": "QA261112-CD01",
+      "value": "出口"
+    },
+    "beforeScroll": {
+      "url": "http://localhost:8080/finance/port-data",
+      "build": [
+        "http://localhost:8080/assets/index-QRvSyCSn.js"
+      ],
+      "viewport": [
+        1280,
+        720
+      ],
+      "pageWidth": 1280,
+      "header": {
+        "text": "进出口",
+        "rect": {
+          "x": 607.4296875,
+          "y": 241.6484375,
+          "width": 120,
+          "height": 40,
+          "top": 241.6484375,
+          "right": 727.4296875,
+          "bottom": 281.6484375,
+          "left": 607.4296875
+        },
+        "lines": 1
+      },
+      "value": {
+        "text": "出口",
+        "rect": {
+          "x": 607.4296875,
+          "y": 282.6484375,
+          "width": 120,
+          "height": 44,
+          "top": 282.6484375,
+          "right": 727.4296875,
+          "bottom": 326.6484375,
+          "left": 607.4296875
+        },
+        "lines": 1
+      },
+      "end": {
+        "text": "金额",
+        "rect": {
+          "x": 1252.7734375,
+          "y": 241.6484375,
+          "width": 128.2265625,
+          "height": 40,
+          "top": 241.6484375,
+          "right": 1381,
+          "bottom": 281.6484375,
+          "left": 1252.7734375
+        },
+        "rowText": "USD 205.00"
+      },
+      "slot": {
+        "rect": {
+          "x": 281,
+          "y": 241.6484375,
+          "width": 958,
+          "height": 85,
+          "top": 241.6484375,
+          "right": 1239,
+          "bottom": 326.6484375,
+          "left": 281
+        },
+        "left": 0,
+        "max": 142
+      }
+    },
+    "afterScroll": {
+      "url": "http://localhost:8080/finance/port-data",
+      "build": [
+        "http://localhost:8080/assets/index-QRvSyCSn.js"
+      ],
+      "viewport": [
+        1280,
+        720
+      ],
+      "pageWidth": 1280,
+      "header": {
+        "text": "进出口",
+        "rect": {
+          "x": 465.4296875,
+          "y": 241.6484375,
+          "width": 120,
+          "height": 40,
+          "top": 241.6484375,
+          "right": 585.4296875,
+          "bottom": 281.6484375,
+          "left": 465.4296875
+        },
+        "lines": 1
+      },
+      "value": {
+        "text": "出口",
+        "rect": {
+          "x": 465.4296875,
+          "y": 282.6484375,
+          "width": 120,
+          "height": 44,
+          "top": 282.6484375,
+          "right": 585.4296875,
+          "bottom": 326.6484375,
+          "left": 465.4296875
+        },
+        "lines": 1
+      },
+      "end": {
+        "text": "金额",
+        "rect": {
+          "x": 1110.7734375,
+          "y": 241.6484375,
+          "width": 128.2265625,
+          "height": 40,
+          "top": 241.6484375,
+          "right": 1239,
+          "bottom": 281.6484375,
+          "left": 1110.7734375
+        },
+        "rowText": "USD 205.00"
+      },
+      "slot": {
+        "rect": {
+          "x": 281,
+          "y": 241.6484375,
+          "width": 958,
+          "height": 85,
+          "top": 241.6484375,
+          "right": 1239,
+          "bottom": 326.6484375,
+          "left": 281
+        },
+        "left": 142,
+        "max": 142
+      }
+    },
+    "passed": true,
+    "shots": [
+      "screenshots/port-data-1280-label.png",
+      "screenshots/port-data-1280-last.png"
+    ]
+  },
+  {
+    "sample": {
+      "route": "/finance/port-data",
+      "title": "记录数",
+      "code": "QA261112-PORT01",
+      "value": "1",
+      "slug": "port-batches"
+    },
+    "beforeScroll": {
+      "url": "http://localhost:8080/finance/port-data",
+      "build": [
+        "http://localhost:8080/assets/index-QRvSyCSn.js"
+      ],
+      "viewport": [
+        1280,
+        720
+      ],
+      "pageWidth": 1280,
+      "header": {
+        "text": "记录数",
+        "rect": {
+          "x": 984.4453125,
+          "y": 497.4453125,
+          "width": 120,
+          "height": 40,
+          "top": 497.4453125,
+          "right": 1104.4453125,
+          "bottom": 537.4453125,
+          "left": 984.4453125
+        },
+        "lines": 1
+      },
+      "value": {
+        "text": "1",
+        "rect": {
+          "x": 984.4453125,
+          "y": 538.4453125,
+          "width": 120,
+          "height": 44,
+          "top": 538.4453125,
+          "right": 1104.4453125,
+          "bottom": 582.4453125,
+          "left": 984.4453125
+        },
+        "lines": 1
+      },
+      "end": {
+        "text": "状态",
+        "rect": {
+          "x": 1104.4453125,
+          "y": 497.4453125,
+          "width": 134.5546875,
+          "height": 40,
+          "top": 497.4453125,
+          "right": 1239,
+          "bottom": 537.4453125,
+          "left": 1104.4453125
+        },
+        "rowText": "已导入"
+      },
+      "slot": {
+        "rect": {
+          "x": 281,
+          "y": 497.4453125,
+          "width": 958,
+          "height": 85,
+          "top": 497.4453125,
+          "right": 1239,
+          "bottom": 582.4453125,
+          "left": 281
+        },
+        "left": 0,
+        "max": 0
+      }
+    },
+    "afterScroll": {
+      "url": "http://localhost:8080/finance/port-data",
+      "build": [
+        "http://localhost:8080/assets/index-QRvSyCSn.js"
+      ],
+      "viewport": [
+        1280,
+        720
+      ],
+      "pageWidth": 1280,
+      "header": {
+        "text": "记录数",
+        "rect": {
+          "x": 984.4453125,
+          "y": 497.4453125,
+          "width": 120,
+          "height": 40,
+          "top": 497.4453125,
+          "right": 1104.4453125,
+          "bottom": 537.4453125,
+          "left": 984.4453125
+        },
+        "lines": 1
+      },
+      "value": {
+        "text": "1",
+        "rect": {
+          "x": 984.4453125,
+          "y": 538.4453125,
+          "width": 120,
+          "height": 44,
+          "top": 538.4453125,
+          "right": 1104.4453125,
+          "bottom": 582.4453125,
+          "left": 984.4453125
+        },
+        "lines": 1
+      },
+      "end": {
+        "text": "状态",
+        "rect": {
+          "x": 1104.4453125,
+          "y": 497.4453125,
+          "width": 134.5546875,
+          "height": 40,
+          "top": 497.4453125,
+          "right": 1239,
+          "bottom": 537.4453125,
+          "left": 1104.4453125
+        },
+        "rowText": "已导入"
+      },
+      "slot": {
+        "rect": {
+          "x": 281,
+          "y": 497.4453125,
+          "width": 958,
+          "height": 85,
+          "top": 497.4453125,
+          "right": 1239,
+          "bottom": 582.4453125,
+          "left": 281
+        },
+        "left": 0,
+        "max": 0
+      }
+    },
+    "passed": true,
+    "shots": [
+      "screenshots/port-batches-1280-label.png",
+      "screenshots/port-batches-1280-last.png"
+    ]
+  },
+  {
+    "sample": {
+      "route": "/finance/fees",
+      "title": "费用类型",
+      "code": "QA261112-FEE01",
+      "value": "货代费",
+      "companion": "未付",
+      "slug": "fees-invoice"
+    },
+    "beforeScroll": {
+      "url": "http://localhost:8080/finance/fees",
+      "build": [
+        "http://localhost:8080/assets/index-QRvSyCSn.js"
+      ],
+      "viewport": [
+        390,
+        844
+      ],
+      "pageWidth": 390,
+      "header": {
+        "text": "费用类型",
+        "rect": {
+          "x": 42.9140625,
+          "y": 125.1953125,
+          "width": 120,
+          "height": 40,
+          "top": 125.1953125,
+          "right": 162.9140625,
+          "bottom": 165.1953125,
+          "left": 42.9140625
+        },
+        "lines": 1
+      },
+      "value": {
+        "text": "货代费",
+        "rect": {
+          "x": 42.9140625,
+          "y": 166.1953125,
+          "width": 120,
+          "height": 61,
+          "top": 166.1953125,
+          "right": 162.9140625,
+          "bottom": 227.1953125,
+          "left": 42.9140625
+        },
+        "lines": 1
+      },
+      "end": {
+        "text": "未付",
+        "rect": {
+          "x": 289.2109375,
+          "y": 125.1953125,
+          "width": 114.2890625,
+          "height": 40,
+          "top": 125.1953125,
+          "right": 403.5,
+          "bottom": 165.1953125,
+          "left": 289.2109375
+        },
+        "rowText": "USD 0.00"
+      },
+      "slot": {
+        "rect": {
+          "x": 31,
+          "y": 125.1953125,
+          "width": 328,
+          "height": 102,
+          "top": 125.1953125,
+          "right": 359,
+          "bottom": 227.1953125,
+          "left": 31
+        },
+        "left": 627.5,
+        "max": 672
+      }
+    },
+    "afterScroll": {
+      "url": "http://localhost:8080/finance/fees",
+      "build": [
+        "http://localhost:8080/assets/index-QRvSyCSn.js"
+      ],
+      "viewport": [
+        390,
+        844
+      ],
+      "pageWidth": 390,
+      "header": {
+        "text": "费用类型",
+        "rect": {
+          "x": -1.5859375,
+          "y": 125.1953125,
+          "width": 120,
+          "height": 40,
+          "top": 125.1953125,
+          "right": 118.4140625,
+          "bottom": 165.1953125,
+          "left": -1.5859375
+        },
+        "lines": 1
+      },
+      "value": {
+        "text": "货代费",
+        "rect": {
+          "x": -1.5859375,
+          "y": 166.1953125,
+          "width": 120,
+          "height": 61,
+          "top": 166.1953125,
+          "right": 118.4140625,
+          "bottom": 227.1953125,
+          "left": -1.5859375
+        },
+        "lines": 1
+      },
+      "end": {
+        "text": "未付",
+        "rect": {
+          "x": 244.7109375,
+          "y": 125.1953125,
+          "width": 114.2890625,
+          "height": 40,
+          "top": 125.1953125,
+          "right": 359,
+          "bottom": 165.1953125,
+          "left": 244.7109375
+        },
+        "rowText": "USD 0.00"
+      },
+      "slot": {
+        "rect": {
+          "x": 31,
+          "y": 125.1953125,
+          "width": 328,
+          "height": 102,
+          "top": 125.1953125,
+          "right": 359,
+          "bottom": 227.1953125,
+          "left": 31
+        },
+        "left": 672,
+        "max": 672
+      }
+    },
+    "passed": true,
+    "shots": [
+      "screenshots/fees-invoice-390-label.png",
+      "screenshots/fees-invoice-390-last.png"
+    ]
+  },
+  {
+    "sample": {
+      "route": "/finance/fees",
+      "title": "费用类型",
+      "code": "QA261112-FEE01",
+      "value": "货代费",
+      "companion": "已付费",
+      "slug": "fees-payable"
+    },
+    "beforeScroll": {
+      "url": "http://localhost:8080/finance/fees",
+      "build": [
+        "http://localhost:8080/assets/index-QRvSyCSn.js"
+      ],
+      "viewport": [
+        390,
+        844
+      ],
+      "pageWidth": 390,
+      "header": {
+        "text": "费用类型",
+        "rect": {
+          "x": 42.8359375,
+          "y": 652.1953125,
+          "width": 120,
+          "height": 40,
+          "top": 652.1953125,
+          "right": 162.8359375,
+          "bottom": 692.1953125,
+          "left": 42.8359375
+        },
+        "lines": 1
+      },
+      "value": {
+        "text": "货代费",
+        "rect": {
+          "x": 42.8359375,
+          "y": 693.1953125,
+          "width": 120,
+          "height": 44,
+          "top": 693.1953125,
+          "right": 162.8359375,
+          "bottom": 737.1953125,
+          "left": 42.8359375
+        },
+        "lines": 1
+      },
+      "end": {
+        "text": "状态",
+        "rect": {
+          "x": 519.46875,
+          "y": 652.1953125,
+          "width": 100.53125,
+          "height": 40,
+          "top": 652.1953125,
+          "right": 620,
+          "bottom": 692.1953125,
+          "left": 519.46875
+        },
+        "rowText": "已付清"
+      },
+      "slot": {
+        "rect": {
+          "x": 31,
+          "y": 652.1953125,
+          "width": 328,
+          "height": 85,
+          "top": 652.1953125,
+          "right": 359,
+          "bottom": 737.1953125,
+          "left": 31
+        },
+        "left": 511,
+        "max": 772
+      }
+    },
+    "afterScroll": {
+      "url": "http://localhost:8080/finance/fees",
+      "build": [
+        "http://localhost:8080/assets/index-QRvSyCSn.js"
+      ],
+      "viewport": [
+        390,
+        844
+      ],
+      "pageWidth": 390,
+      "header": {
+        "text": "费用类型",
+        "rect": {
+          "x": -218.1640625,
+          "y": 652.1953125,
+          "width": 120,
+          "height": 40,
+          "top": 652.1953125,
+          "right": -98.1640625,
+          "bottom": 692.1953125,
+          "left": -218.1640625
+        },
+        "lines": 1
+      },
+      "value": {
+        "text": "货代费",
+        "rect": {
+          "x": -218.1640625,
+          "y": 693.1953125,
+          "width": 120,
+          "height": 44,
+          "top": 693.1953125,
+          "right": -98.1640625,
+          "bottom": 737.1953125,
+          "left": -218.1640625
+        },
+        "lines": 1
+      },
+      "end": {
+        "text": "状态",
+        "rect": {
+          "x": 258.46875,
+          "y": 652.1953125,
+          "width": 100.53125,
+          "height": 40,
+          "top": 652.1953125,
+          "right": 359,
+          "bottom": 692.1953125,
+          "left": 258.46875
+        },
+        "rowText": "已付清"
+      },
+      "slot": {
+        "rect": {
+          "x": 31,
+          "y": 652.1953125,
+          "width": 328,
+          "height": 85,
+          "top": 652.1953125,
+          "right": 359,
+          "bottom": 737.1953125,
+          "left": 31
+        },
+        "left": 772,
+        "max": 772
+      }
+    },
+    "passed": true,
+    "shots": [
+      "screenshots/fees-payable-390-label.png",
+      "screenshots/fees-payable-390-last.png"
+    ]
+  },
+  {
+    "sample": {
+      "route": "/finance/tax",
+      "title": "业务员",
+      "code": "VD-DZAUMQ",
+      "value": "-",
+      "companion": "核销编号",
+      "slug": "tax-usage"
+    },
+    "beforeScroll": {
+      "url": "http://localhost:8080/finance/tax",
+      "build": [
+        "http://localhost:8080/assets/index-QRvSyCSn.js"
+      ],
+      "viewport": [
+        390,
+        844
+      ],
+      "pageWidth": 390,
+      "header": {
+        "text": "业务员",
+        "rect": {
+          "x": 43.125,
+          "y": 727.8984375,
+          "width": 140,
+          "height": 40,
+          "top": 727.8984375,
+          "right": 183.125,
+          "bottom": 767.8984375,
+          "left": 43.125
+        },
+        "lines": 1
+      },
+      "value": {
+        "text": "-",
+        "rect": {
+          "x": 43.125,
+          "y": 768.8984375,
+          "width": 140,
+          "height": 44,
+          "top": 768.8984375,
+          "right": 183.125,
+          "bottom": 812.8984375,
+          "left": 43.125
+        },
+        "lines": 1
+      },
+      "end": {
+        "text": "核销编号",
+        "rect": {
+          "x": 785.78125,
+          "y": 727.8984375,
+          "width": 176.71875,
+          "height": 40,
+          "top": 727.8984375,
+          "right": 962.5,
+          "bottom": 767.8984375,
+          "left": 785.78125
+        },
+        "rowText": "VERIFY-WY9VXB"
+      },
+      "slot": {
+        "rect": {
+          "x": 31,
+          "y": 727.8984375,
+          "width": 328,
+          "height": 85,
+          "top": 727.8984375,
+          "right": 359,
+          "bottom": 812.8984375,
+          "left": 31
+        },
+        "left": 268.5,
+        "max": 872
+      }
+    },
+    "afterScroll": {
+      "url": "http://localhost:8080/finance/tax",
+      "build": [
+        "http://localhost:8080/assets/index-QRvSyCSn.js"
+      ],
+      "viewport": [
+        390,
+        844
+      ],
+      "pageWidth": 390,
+      "header": {
+        "text": "业务员",
+        "rect": {
+          "x": -560.375,
+          "y": 727.8984375,
+          "width": 140,
+          "height": 40,
+          "top": 727.8984375,
+          "right": -420.375,
+          "bottom": 767.8984375,
+          "left": -560.375
+        },
+        "lines": 1
+      },
+      "value": {
+        "text": "-",
+        "rect": {
+          "x": -560.375,
+          "y": 768.8984375,
+          "width": 140,
+          "height": 44,
+          "top": 768.8984375,
+          "right": -420.375,
+          "bottom": 812.8984375,
+          "left": -560.375
+        },
+        "lines": 1
+      },
+      "end": {
+        "text": "核销编号",
+        "rect": {
+          "x": 182.28125,
+          "y": 727.8984375,
+          "width": 176.71875,
+          "height": 40,
+          "top": 727.8984375,
+          "right": 359,
+          "bottom": 767.8984375,
+          "left": 182.28125
+        },
+        "rowText": "VERIFY-WY9VXB"
+      },
+      "slot": {
+        "rect": {
+          "x": 31,
+          "y": 727.8984375,
+          "width": 328,
+          "height": 85,
+          "top": 727.8984375,
+          "right": 359,
+          "bottom": 812.8984375,
+          "left": 31
+        },
+        "left": 872,
+        "max": 872
+      }
+    },
+    "passed": true,
+    "shots": [
+      "screenshots/tax-usage-390-label.png",
+      "screenshots/tax-usage-390-last.png"
+    ]
+  },
+  {
+    "sample": {
+      "route": "/finance/misc",
+      "title": "分类",
+      "code": "MFA-SN2JDU",
+      "value": "其他杂费",
+      "companion": "分摊单号",
+      "slug": "misc-allocation"
+    },
+    "beforeScroll": {
+      "url": "http://localhost:8080/finance/misc",
+      "build": [
+        "http://localhost:8080/assets/index-QRvSyCSn.js"
+      ],
+      "viewport": [
+        390,
+        844
+      ],
+      "pageWidth": 390,
+      "header": {
+        "text": "分类",
+        "rect": {
+          "x": 42.828125,
+          "y": 652.09375,
+          "width": 120,
+          "height": 40,
+          "top": 652.09375,
+          "right": 162.828125,
+          "bottom": 692.09375,
+          "left": 42.828125
+        },
+        "lines": 1
+      },
+      "value": {
+        "text": "其他杂费",
+        "rect": {
+          "x": 42.828125,
+          "y": 693.09375,
+          "width": 120,
+          "height": 44,
+          "top": 693.09375,
+          "right": 162.828125,
+          "bottom": 737.09375,
+          "left": 42.828125
+        },
+        "lines": 1
+      },
+      "end": {
+        "text": "方式",
+        "rect": {
+          "x": 798.03125,
+          "y": 652.09375,
+          "width": 100.46875,
+          "height": 40,
+          "top": 652.09375,
+          "right": 898.5,
+          "bottom": 692.09375,
+          "left": 798.03125
+        },
+        "rowText": "手工分摊"
+      },
+      "slot": {
+        "rect": {
+          "x": 31,
+          "y": 652.09375,
+          "width": 328,
+          "height": 85,
+          "top": 652.09375,
+          "right": 359,
+          "bottom": 737.09375,
+          "left": 31
+        },
+        "left": 332.5,
+        "max": 872
+      }
+    },
+    "afterScroll": {
+      "url": "http://localhost:8080/finance/misc",
+      "build": [
+        "http://localhost:8080/assets/index-QRvSyCSn.js"
+      ],
+      "viewport": [
+        390,
+        844
+      ],
+      "pageWidth": 390,
+      "header": {
+        "text": "分类",
+        "rect": {
+          "x": -496.671875,
+          "y": 652.09375,
+          "width": 120,
+          "height": 40,
+          "top": 652.09375,
+          "right": -376.671875,
+          "bottom": 692.09375,
+          "left": -496.671875
+        },
+        "lines": 1
+      },
+      "value": {
+        "text": "其他杂费",
+        "rect": {
+          "x": -496.671875,
+          "y": 693.09375,
+          "width": 120,
+          "height": 44,
+          "top": 693.09375,
+          "right": -376.671875,
+          "bottom": 737.09375,
+          "left": -496.671875
+        },
+        "lines": 1
+      },
+      "end": {
+        "text": "方式",
+        "rect": {
+          "x": 258.53125,
+          "y": 652.09375,
+          "width": 100.46875,
+          "height": 40,
+          "top": 652.09375,
+          "right": 359,
+          "bottom": 692.09375,
+          "left": 258.53125
+        },
+        "rowText": "手工分摊"
+      },
+      "slot": {
+        "rect": {
+          "x": 31,
+          "y": 652.09375,
+          "width": 328,
+          "height": 85,
+          "top": 652.09375,
+          "right": 359,
+          "bottom": 737.09375,
+          "left": 31
+        },
+        "left": 872,
+        "max": 872
+      }
+    },
+    "passed": true,
+    "shots": [
+      "screenshots/misc-allocation-390-label.png",
+      "screenshots/misc-allocation-390-last.png"
+    ]
+  },
+  {
+    "sample": {
+      "route": "/finance/receipts",
+      "title": "性质",
+      "code": "BR-MWYV53",
+      "value": "普通收款"
+    },
+    "beforeScroll": {
+      "url": "http://localhost:8080/finance/receipts",
+      "build": [
+        "http://localhost:8080/assets/index-QRvSyCSn.js"
+      ],
+      "viewport": [
+        390,
+        844
+      ],
+      "pageWidth": 390,
+      "header": {
+        "text": "性质",
+        "rect": {
+          "x": 43.2109375,
+          "y": 599.890625,
+          "width": 120,
+          "height": 40,
+          "top": 599.890625,
+          "right": 163.2109375,
+          "bottom": 639.890625,
+          "left": 43.2109375
+        },
+        "lines": 1
+      },
+      "value": {
+        "text": "普通收款",
+        "rect": {
+          "x": 43.2109375,
+          "y": 640.890625,
+          "width": 120,
+          "height": 61,
+          "top": 640.890625,
+          "right": 163.2109375,
+          "bottom": 701.890625,
+          "left": 43.2109375
+        },
+        "lines": 1
+      },
+      "end": {
+        "text": "未分摊",
+        "rect": {
+          "x": 730.71875,
+          "y": 599.890625,
+          "width": 201.28125,
+          "height": 40,
+          "top": 599.890625,
+          "right": 932,
+          "bottom": 639.890625,
+          "left": 730.71875
+        },
+        "rowText": "USD -20.00超额分摊"
+      },
+      "slot": {
+        "rect": {
+          "x": 31,
+          "y": 599.890625,
+          "width": 328,
+          "height": 102,
+          "top": 599.890625,
+          "right": 359,
+          "bottom": 701.890625,
+          "left": 31
+        },
+        "left": 199,
+        "max": 772
+      }
+    },
+    "afterScroll": {
+      "url": "http://localhost:8080/finance/receipts",
+      "build": [
+        "http://localhost:8080/assets/index-QRvSyCSn.js"
+      ],
+      "viewport": [
+        390,
+        844
+      ],
+      "pageWidth": 390,
+      "header": {
+        "text": "性质",
+        "rect": {
+          "x": -529.7890625,
+          "y": 599.890625,
+          "width": 120,
+          "height": 40,
+          "top": 599.890625,
+          "right": -409.7890625,
+          "bottom": 639.890625,
+          "left": -529.7890625
+        },
+        "lines": 1
+      },
+      "value": {
+        "text": "普通收款",
+        "rect": {
+          "x": -529.7890625,
+          "y": 640.890625,
+          "width": 120,
+          "height": 61,
+          "top": 640.890625,
+          "right": -409.7890625,
+          "bottom": 701.890625,
+          "left": -529.7890625
+        },
+        "lines": 1
+      },
+      "end": {
+        "text": "未分摊",
+        "rect": {
+          "x": 157.71875,
+          "y": 599.890625,
+          "width": 201.28125,
+          "height": 40,
+          "top": 599.890625,
+          "right": 359,
+          "bottom": 639.890625,
+          "left": 157.71875
+        },
+        "rowText": "USD -20.00超额分摊"
+      },
+      "slot": {
+        "rect": {
+          "x": 31,
+          "y": 599.890625,
+          "width": 328,
+          "height": 102,
+          "top": 599.890625,
+          "right": 359,
+          "bottom": 701.890625,
+          "left": 31
+        },
+        "left": 772,
+        "max": 772
+      }
+    },
+    "passed": true,
+    "shots": [
+      "screenshots/receipts-390-label.png",
+      "screenshots/receipts-390-last.png"
+    ]
+  },
+  {
+    "sample": {
+      "route": "/finance/misc",
+      "title": "默认分摊",
+      "code": "QA261112-MISC01",
+      "value": "手工分摊"
+    },
+    "beforeScroll": {
+      "url": "http://localhost:8080/finance/misc",
+      "build": [
+        "http://localhost:8080/assets/index-QRvSyCSn.js"
+      ],
+      "viewport": [
+        390,
+        844
+      ],
+      "pageWidth": 390,
+      "header": {
+        "text": "默认分摊",
+        "rect": {
+          "x": 124.4140625,
+          "y": 523.6953125,
+          "width": 160,
+          "height": 40,
+          "top": 523.6953125,
+          "right": 284.4140625,
+          "bottom": 563.6953125,
+          "left": 124.4140625
+        },
+        "lines": 1
+      },
+      "value": {
+        "text": "手工分摊",
+        "rect": {
+          "x": 124.4140625,
+          "y": 564.6953125,
+          "width": 160,
+          "height": 61,
+          "top": 564.6953125,
+          "right": 284.4140625,
+          "bottom": 625.6953125,
+          "left": 124.4140625
+        },
+        "lines": 1
+      },
+      "end": {
+        "text": "状态",
+        "rect": {
+          "x": 284.4140625,
+          "y": 523.6953125,
+          "width": 74.5859375,
+          "height": 40,
+          "top": 523.6953125,
+          "right": 359,
+          "bottom": 563.6953125,
+          "left": 284.4140625
+        },
+        "rowText": "启用"
+      },
+      "slot": {
+        "rect": {
+          "x": 31,
+          "y": 523.6953125,
+          "width": 328,
+          "height": 102,
+          "top": 523.6953125,
+          "right": 359,
+          "bottom": 625.6953125,
+          "left": 31
+        },
+        "left": 392,
+        "max": 392
+      }
+    },
+    "afterScroll": {
+      "url": "http://localhost:8080/finance/misc",
+      "build": [
+        "http://localhost:8080/assets/index-QRvSyCSn.js"
+      ],
+      "viewport": [
+        390,
+        844
+      ],
+      "pageWidth": 390,
+      "header": {
+        "text": "默认分摊",
+        "rect": {
+          "x": 124.4140625,
+          "y": 523.6953125,
+          "width": 160,
+          "height": 40,
+          "top": 523.6953125,
+          "right": 284.4140625,
+          "bottom": 563.6953125,
+          "left": 124.4140625
+        },
+        "lines": 1
+      },
+      "value": {
+        "text": "手工分摊",
+        "rect": {
+          "x": 124.4140625,
+          "y": 564.6953125,
+          "width": 160,
+          "height": 61,
+          "top": 564.6953125,
+          "right": 284.4140625,
+          "bottom": 625.6953125,
+          "left": 124.4140625
+        },
+        "lines": 1
+      },
+      "end": {
+        "text": "状态",
+        "rect": {
+          "x": 284.4140625,
+          "y": 523.6953125,
+          "width": 74.5859375,
+          "height": 40,
+          "top": 523.6953125,
+          "right": 359,
+          "bottom": 563.6953125,
+          "left": 284.4140625
+        },
+        "rowText": "启用"
+      },
+      "slot": {
+        "rect": {
+          "x": 31,
+          "y": 523.6953125,
+          "width": 328,
+          "height": 102,
+          "top": 523.6953125,
+          "right": 359,
+          "bottom": 625.6953125,
+          "left": 31
+        },
+        "left": 392,
+        "max": 392
+      }
+    },
+    "passed": true,
+    "shots": [
+      "screenshots/misc-390-label.png",
+      "screenshots/misc-390-last.png"
+    ]
+  },
+  {
+    "sample": {
+      "route": "/finance/port-data",
+      "title": "进出口",
+      "code": "QA261112-CD01",
+      "value": "出口"
+    },
+    "beforeScroll": {
+      "url": "http://localhost:8080/finance/port-data",
+      "build": [
+        "http://localhost:8080/assets/index-QRvSyCSn.js"
+      ],
+      "viewport": [
+        390,
+        844
+      ],
+      "pageWidth": 390,
+      "header": {
+        "text": "进出口",
+        "rect": {
+          "x": 42.9296875,
+          "y": 523.6953125,
+          "width": 120,
+          "height": 40,
+          "top": 523.6953125,
+          "right": 162.9296875,
+          "bottom": 563.6953125,
+          "left": 42.9296875
+        },
+        "lines": 1
+      },
+      "value": {
+        "text": "出口",
+        "rect": {
+          "x": 42.9296875,
+          "y": 564.6953125,
+          "width": 120,
+          "height": 44,
+          "top": 564.6953125,
+          "right": 162.9296875,
+          "bottom": 608.6953125,
+          "left": 42.9296875
+        },
+        "lines": 1
+      },
+      "end": {
+        "text": "金额",
+        "rect": {
+          "x": 688.2734375,
+          "y": 523.6953125,
+          "width": 128.2265625,
+          "height": 40,
+          "top": 523.6953125,
+          "right": 816.5,
+          "bottom": 563.6953125,
+          "left": 688.2734375
+        },
+        "rowText": "USD 205.00"
+      },
+      "slot": {
+        "rect": {
+          "x": 31,
+          "y": 523.6953125,
+          "width": 328,
+          "height": 85,
+          "top": 523.6953125,
+          "right": 359,
+          "bottom": 608.6953125,
+          "left": 31
+        },
+        "left": 314.5,
+        "max": 772
+      }
+    },
+    "afterScroll": {
+      "url": "http://localhost:8080/finance/port-data",
+      "build": [
+        "http://localhost:8080/assets/index-QRvSyCSn.js"
+      ],
+      "viewport": [
+        390,
+        844
+      ],
+      "pageWidth": 390,
+      "header": {
+        "text": "进出口",
+        "rect": {
+          "x": -414.5703125,
+          "y": 523.6953125,
+          "width": 120,
+          "height": 40,
+          "top": 523.6953125,
+          "right": -294.5703125,
+          "bottom": 563.6953125,
+          "left": -414.5703125
+        },
+        "lines": 1
+      },
+      "value": {
+        "text": "出口",
+        "rect": {
+          "x": -414.5703125,
+          "y": 564.6953125,
+          "width": 120,
+          "height": 44,
+          "top": 564.6953125,
+          "right": -294.5703125,
+          "bottom": 608.6953125,
+          "left": -414.5703125
+        },
+        "lines": 1
+      },
+      "end": {
+        "text": "金额",
+        "rect": {
+          "x": 230.7734375,
+          "y": 523.6953125,
+          "width": 128.2265625,
+          "height": 40,
+          "top": 523.6953125,
+          "right": 359,
+          "bottom": 563.6953125,
+          "left": 230.7734375
+        },
+        "rowText": "USD 205.00"
+      },
+      "slot": {
+        "rect": {
+          "x": 31,
+          "y": 523.6953125,
+          "width": 328,
+          "height": 85,
+          "top": 523.6953125,
+          "right": 359,
+          "bottom": 608.6953125,
+          "left": 31
+        },
+        "left": 772,
+        "max": 772
+      }
+    },
+    "passed": true,
+    "shots": [
+      "screenshots/port-data-390-label.png",
+      "screenshots/port-data-390-last.png"
+    ]
+  },
+  {
+    "sample": {
+      "route": "/finance/port-data",
+      "title": "记录数",
+      "code": "QA261112-PORT01",
+      "value": "1",
+      "slug": "port-batches"
+    },
+    "beforeScroll": {
+      "url": "http://localhost:8080/finance/port-data",
+      "build": [
+        "http://localhost:8080/assets/index-QRvSyCSn.js"
+      ],
+      "viewport": [
+        390,
+        844
+      ],
+      "pageWidth": 390,
+      "header": {
+        "text": "记录数",
+        "rect": {
+          "x": 142.65625,
+          "y": 124.9921875,
+          "width": 120,
+          "height": 40,
+          "top": 124.9921875,
+          "right": 262.65625,
+          "bottom": 164.9921875,
+          "left": 142.65625
+        },
+        "lines": 1
+      },
+      "value": {
+        "text": "1",
+        "rect": {
+          "x": 142.65625,
+          "y": 165.9921875,
+          "width": 120,
+          "height": 44,
+          "top": 165.9921875,
+          "right": 262.65625,
+          "bottom": 209.9921875,
+          "left": 142.65625
+        },
+        "lines": 1
+      },
+      "end": {
+        "text": "状态",
+        "rect": {
+          "x": 262.65625,
+          "y": 124.9921875,
+          "width": 96.34375,
+          "height": 40,
+          "top": 124.9921875,
+          "right": 359,
+          "bottom": 164.9921875,
+          "left": 262.65625
+        },
+        "rowText": "已导入"
+      },
+      "slot": {
+        "rect": {
+          "x": 31,
+          "y": 124.9921875,
+          "width": 328,
+          "height": 85,
+          "top": 124.9921875,
+          "right": 359,
+          "bottom": 209.9921875,
+          "left": 31
+        },
+        "left": 392,
+        "max": 392
+      }
+    },
+    "afterScroll": {
+      "url": "http://localhost:8080/finance/port-data",
+      "build": [
+        "http://localhost:8080/assets/index-QRvSyCSn.js"
+      ],
+      "viewport": [
+        390,
+        844
+      ],
+      "pageWidth": 390,
+      "header": {
+        "text": "记录数",
+        "rect": {
+          "x": 142.65625,
+          "y": 124.9921875,
+          "width": 120,
+          "height": 40,
+          "top": 124.9921875,
+          "right": 262.65625,
+          "bottom": 164.9921875,
+          "left": 142.65625
+        },
+        "lines": 1
+      },
+      "value": {
+        "text": "1",
+        "rect": {
+          "x": 142.65625,
+          "y": 165.9921875,
+          "width": 120,
+          "height": 44,
+          "top": 165.9921875,
+          "right": 262.65625,
+          "bottom": 209.9921875,
+          "left": 142.65625
+        },
+        "lines": 1
+      },
+      "end": {
+        "text": "状态",
+        "rect": {
+          "x": 262.65625,
+          "y": 124.9921875,
+          "width": 96.34375,
+          "height": 40,
+          "top": 124.9921875,
+          "right": 359,
+          "bottom": 164.9921875,
+          "left": 262.65625
+        },
+        "rowText": "已导入"
+      },
+      "slot": {
+        "rect": {
+          "x": 31,
+          "y": 124.9921875,
+          "width": 328,
+          "height": 85,
+          "top": 124.9921875,
+          "right": 359,
+          "bottom": 209.9921875,
+          "left": 31
+        },
+        "left": 392,
+        "max": 392
+      }
+    },
+    "passed": true,
+    "shots": [
+      "screenshots/port-batches-390-label.png",
+      "screenshots/port-batches-390-last.png"
+    ]
+  }
+]

@@ -1,0 +1,374 @@
+[
+  {
+    "route": "/finance/misc",
+    "viewport": [
+      1440,
+      900
+    ],
+    "name": "QA261112-MISC01",
+    "pass": false,
+    "list": {
+      "url": "http://localhost:8080/finance/misc",
+      "heading": "杂费管理",
+      "sections": [
+        "杂费项目配置",
+        "杂费分摊查询"
+      ],
+      "text": "业务模块\n\n杂费管理\n62\n杂费项目配置\n项目搜索\n项目分类\n全部分类\n启停状态\n全部状态\n查询\n新增杂费\n项目编码\t项目名称\t分类\t默认分摊\t状态\n\n项目编码\n\t\n项目名称\n\t\n分类\n\t\n默认分摊\n\t\n状态\n\nQA261112-MISC01\tQA261112 测试杂费\t其他杂费\t手工分摊\t启用\n共 1 条\n1\n50 条/页\n杂费分摊查询\n分摊搜索\n分类\n全部分类\n出运单号\n业务员标识\n查询\n分摊记录 1 条\nUSD 5.00\n已进入单票利润成本\n分摊单号\t杂费项目\t分类\t出运单\t客户\t业务员\t分摊日\t金额\t方式\nMFA-SN2JDU\tQA261112 测试杂费\t其他杂费\tSP-DAEPEG\tQA261112 测试客户\t-\t2026-11-12\tUSD 5.00\t手工分摊\n共 1 条\n1\n50 条/页",
+      "bundle": [
+        "http://localhost:8080/assets/index-Dn950HlG.js"
+      ]
+    },
+    "detail": {
+      "url": "http://localhost:8080/finance/misc/9016bf9c-45e0-4e65-8602-e5d432717092",
+      "heading": "杂费管理",
+      "sections": [
+        "单票杂费分摊"
+      ],
+      "text": "业务模块\n\n杂费管理\n62\n杂费管理\n单票杂费分摊\n当前项目\nQA261112 测试杂费\n分类\n其他杂费\n默认方式\n手工分摊\n状态\n启用\n分摊单号\n项目标识\n出运单标识\n出运单号\n业务员标识\n业务员姓名\n分摊日期\n金额\n币种\n分摊方式\n手工分摊\n分摊依据\n备注\n保存分摊",
+      "bundle": [
+        "http://localhost:8080/assets/index-Dn950HlG.js"
+      ]
+    },
+    "refreshed": {
+      "url": "http://localhost:8080/finance/misc/9016bf9c-45e0-4e65-8602-e5d432717092",
+      "heading": "杂费管理",
+      "sections": [
+        "单票杂费分摊"
+      ],
+      "text": "业务模块\n\n杂费管理\n62\n杂费管理\n单票杂费分摊\n当前项目\nQA261112 测试杂费\n分类\n其他杂费\n默认方式\n手工分摊\n状态\n启用\n分摊单号\n项目标识\n出运单标识\n出运单号\n业务员标识\n业务员姓名\n分摊日期\n金额\n币种\n分摊方式\n手工分摊\n分摊依据\n备注\n保存分摊",
+      "bundle": [
+        "http://localhost:8080/assets/index-Dn950HlG.js"
+      ]
+    },
+    "end": {
+      "url": "http://localhost:8080/finance/misc",
+      "heading": "杂费管理",
+      "sections": [
+        "杂费项目配置",
+        "杂费分摊查询"
+      ],
+      "text": "业务模块\n\n杂费管理\n62\n杂费项目配置\n项目搜索\n项目分类\n全部分类\n启停状态\n全部状态\n查询\n新增杂费\n项目编码\t项目名称\t分类\t默认分摊\t状态\n\n项目编码\n\t\n项目名称\n\t\n分类\n\t\n默认分摊\n\t\n状态\n\nQA261112-MISC01\tQA261112 测试杂费\t其他杂费\t手工分摊\t启用\n共 1 条\n1\n50 条/页\n杂费分摊查询\n分摊搜索\n分类\n全部分类\n出运单号\n业务员标识\n查询\n分摊记录 1 条\nUSD 5.00\n已进入单票利润成本\n分摊单号\t杂费项目\t分类\t出运单\t客户\t业务员\t分摊日\t金额\t方式\nMFA-SN2JDU\tQA261112 测试杂费\t其他杂费\tSP-DAEPEG\tQA261112 测试客户\t-\t2026-11-12\tUSD 5.00\t手工分摊\n共 1 条\n1\n50 条/页",
+      "bundle": [
+        "http://localhost:8080/assets/index-Dn950HlG.js"
+      ]
+    },
+    "menuFallback": false,
+    "shots": [
+      "screenshots/misc-1440-A01-list.png",
+      "screenshots/misc-1440-A01-detail.png",
+      "screenshots/misc-1440-A01-refresh.png",
+      "screenshots/misc-1440-A01-return.png"
+    ]
+  },
+  {
+    "route": "/finance/settlement",
+    "viewport": [
+      1440,
+      900
+    ],
+    "name": "FS-PT3G9T",
+    "pass": true,
+    "list": {
+      "url": "http://localhost:8080/finance/settlement",
+      "heading": "结算核算",
+      "sections": [
+        "财务结算列表",
+        "利润核算表"
+      ],
+      "text": "业务模块\n\n结算核算\n62\n财务结算列表\n结算搜索\n出运单号\n查询\n新增结算\n锁定结算 1 单\nUSD 205.00\n毛利 USD 188.00\n结算单\t出运单\t客户\t结算日\t收入\t采购成本\t退税\t杂费\t合作伙伴费\t手工成本\t毛利\t毛利率\t状态\n\n结算单\n\t\n出运单\n\t\n客户\n\t\n结算日\n\t\n收入\n\t\n采购成本\n\t\n退税\n\t\n杂费\n\t\n合作伙伴费\n\t\n手工成本\n\t\n毛利\n\t\n毛利率\n\t\n状态\n\nFS-PT3G9T\tSP-DAEPEG\tQA261112 测试客户\t2026-11-12\tUSD 205.00\tUSD 0.00\tUSD 10.00\tUSD 5.00\tUSD 20.00\tUSD 2.00\tUSD 188.00\t91.7%\t已锁定\n共 1 条\n1\n50 条/页\n利润核算表\n核算搜索\n出运单号\n查询\n核算单票 1 单\nUSD 188.00\n按结算锁定口径展开成本明细\n\t结算单\t出运单\t客户\t收入\t总成本\t退税\t毛利\t毛利率\n\n \n\t\n结算单\n\t\n出运单\n\t\n客户\n\t\n收入\n\t\n总成本\n\t\n退税\n\t\n毛利\n\t\n毛利率\n\n\tFS-PT3G9T\tSP-DAEPEG\tQA261112 测试客户\tUSD 205.00\tUSD 27.00\tUSD 10.00\tUSD 188.00\t91.7%\n共 1 条\n1\n50 条/页",
+      "bundle": [
+        "http://localhost:8080/assets/index-Dn950HlG.js"
+      ]
+    },
+    "detail": {
+      "url": "http://localhost:8080/finance/settlement/16224733-261c-4ae4-aad2-dfc01b8a2441",
+      "heading": "结算核算",
+      "sections": [
+        "手工成本关联"
+      ],
+      "text": "业务模块\n\n结算核算\n62\n结算核算\n手工成本关联\n结算单号\tFS-PT3G9T\t出运单号\tSP-DAEPEG\n当前毛利\tUSD 188.00\t手工成本\tUSD 2.00\n成本单号\n成本类型\n其他成本\n成本日期\n金额\n币种\n来源单号\n原因\n备注\n关联成本",
+      "bundle": [
+        "http://localhost:8080/assets/index-Dn950HlG.js"
+      ]
+    },
+    "refreshed": {
+      "url": "http://localhost:8080/finance/settlement/16224733-261c-4ae4-aad2-dfc01b8a2441",
+      "heading": "结算核算",
+      "sections": [
+        "手工成本关联"
+      ],
+      "text": "业务模块\n\n结算核算\n62\n结算核算\n手工成本关联\n结算单号\tFS-PT3G9T\t出运单号\tSP-DAEPEG\n当前毛利\tUSD 188.00\t手工成本\tUSD 2.00\n成本单号\n成本类型\n其他成本\n成本日期\n金额\n币种\n来源单号\n原因\n备注\n关联成本",
+      "bundle": [
+        "http://localhost:8080/assets/index-Dn950HlG.js"
+      ]
+    },
+    "end": {
+      "url": "http://localhost:8080/finance/settlement",
+      "heading": "结算核算",
+      "sections": [
+        "财务结算列表",
+        "利润核算表"
+      ],
+      "text": "业务模块\n\n结算核算\n62\n财务结算列表\n结算搜索\n出运单号\n查询\n新增结算\n锁定结算 1 单\nUSD 205.00\n毛利 USD 188.00\n结算单\t出运单\t客户\t结算日\t收入\t采购成本\t退税\t杂费\t合作伙伴费\t手工成本\t毛利\t毛利率\t状态\n\n结算单\n\t\n出运单\n\t\n客户\n\t\n结算日\n\t\n收入\n\t\n采购成本\n\t\n退税\n\t\n杂费\n\t\n合作伙伴费\n\t\n手工成本\n\t\n毛利\n\t\n毛利率\n\t\n状态\n\nFS-PT3G9T\tSP-DAEPEG\tQA261112 测试客户\t2026-11-12\tUSD 205.00\tUSD 0.00\tUSD 10.00\tUSD 5.00\tUSD 20.00\tUSD 2.00\tUSD 188.00\t91.7%\t已锁定\n共 1 条\n1\n50 条/页\n利润核算表\n核算搜索\n出运单号\n查询\n核算单票 1 单\nUSD 188.00\n按结算锁定口径展开成本明细\n\t结算单\t出运单\t客户\t收入\t总成本\t退税\t毛利\t毛利率\n\n \n\t\n结算单\n\t\n出运单\n\t\n客户\n\t\n收入\n\t\n总成本\n\t\n退税\n\t\n毛利\n\t\n毛利率\n\n\tFS-PT3G9T\tSP-DAEPEG\tQA261112 测试客户\tUSD 205.00\tUSD 27.00\tUSD 10.00\tUSD 188.00\t91.7%\n共 1 条\n1\n50 条/页",
+      "bundle": [
+        "http://localhost:8080/assets/index-Dn950HlG.js"
+      ]
+    },
+    "menuFallback": false,
+    "shots": [
+      "screenshots/settlement-1440-A01-list.png",
+      "screenshots/settlement-1440-A01-detail.png",
+      "screenshots/settlement-1440-A01-refresh.png",
+      "screenshots/settlement-1440-A01-return.png"
+    ]
+  },
+  {
+    "route": "/finance/misc",
+    "viewport": [
+      1280,
+      720
+    ],
+    "name": "QA261112-MISC01",
+    "pass": false,
+    "list": {
+      "url": "http://localhost:8080/finance/misc",
+      "heading": "杂费管理",
+      "sections": [
+        "杂费项目配置",
+        "杂费分摊查询"
+      ],
+      "text": "业务模块\n\n杂费管理\n62\n杂费项目配置\n项目搜索\n项目分类\n全部分类\n启停状态\n全部状态\n查询\n新增杂费\n项目编码\t项目名称\t分类\t默认分摊\t状态\n\n项目编码\n\t\n项目名称\n\t\n分类\n\t\n默认分摊\n\t\n状态\n\nQA261112-MISC01\tQA261112 测试杂费\t其他杂费\t手工分摊\t启用\n共 1 条\n1\n50 条/页\n杂费分摊查询\n分摊搜索\n分类\n全部分类\n出运单号\n业务员标识\n查询\n分摊记录 1 条\nUSD 5.00\n已进入单票利润成本\n分摊单号\t杂费项目\t分类\t出运单\t客户\t业务员\t分摊日\t金额\t方式\nMFA-SN2JDU\tQA261112 测试杂费\t其他杂费\tSP-DAEPEG\tQA261112 测试客户\t-\t2026-11-12\tUSD 5.00\t手工分摊\n共 1 条\n1\n50 条/页",
+      "bundle": [
+        "http://localhost:8080/assets/index-Dn950HlG.js"
+      ]
+    },
+    "detail": {
+      "url": "http://localhost:8080/finance/misc/9016bf9c-45e0-4e65-8602-e5d432717092",
+      "heading": "杂费管理",
+      "sections": [
+        "单票杂费分摊"
+      ],
+      "text": "业务模块\n\n杂费管理\n62\n杂费管理\n单票杂费分摊\n当前项目\nQA261112 测试杂费\n分类\n其他杂费\n默认方式\n手工分摊\n状态\n启用\n分摊单号\n项目标识\n出运单标识\n出运单号\n业务员标识\n业务员姓名\n分摊日期\n金额\n币种\n分摊方式\n手工分摊\n分摊依据\n备注\n保存分摊",
+      "bundle": [
+        "http://localhost:8080/assets/index-Dn950HlG.js"
+      ]
+    },
+    "refreshed": {
+      "url": "http://localhost:8080/finance/misc/9016bf9c-45e0-4e65-8602-e5d432717092",
+      "heading": "杂费管理",
+      "sections": [
+        "单票杂费分摊"
+      ],
+      "text": "业务模块\n\n杂费管理\n62\n杂费管理\n单票杂费分摊\n当前项目\nQA261112 测试杂费\n分类\n其他杂费\n默认方式\n手工分摊\n状态\n启用\n分摊单号\n项目标识\n出运单标识\n出运单号\n业务员标识\n业务员姓名\n分摊日期\n金额\n币种\n分摊方式\n手工分摊\n分摊依据\n备注\n保存分摊",
+      "bundle": [
+        "http://localhost:8080/assets/index-Dn950HlG.js"
+      ]
+    },
+    "end": {
+      "url": "http://localhost:8080/finance/misc",
+      "heading": "杂费管理",
+      "sections": [
+        "杂费项目配置",
+        "杂费分摊查询"
+      ],
+      "text": "业务模块\n\n杂费管理\n62\n杂费项目配置\n项目搜索\n项目分类\n全部分类\n启停状态\n全部状态\n查询\n新增杂费\n项目编码\t项目名称\t分类\t默认分摊\t状态\n\n项目编码\n\t\n项目名称\n\t\n分类\n\t\n默认分摊\n\t\n状态\n\nQA261112-MISC01\tQA261112 测试杂费\t其他杂费\t手工分摊\t启用\n共 1 条\n1\n50 条/页\n杂费分摊查询\n分摊搜索\n分类\n全部分类\n出运单号\n业务员标识\n查询\n分摊记录 1 条\nUSD 5.00\n已进入单票利润成本\n分摊单号\t杂费项目\t分类\t出运单\t客户\t业务员\t分摊日\t金额\t方式\nMFA-SN2JDU\tQA261112 测试杂费\t其他杂费\tSP-DAEPEG\tQA261112 测试客户\t-\t2026-11-12\tUSD 5.00\t手工分摊\n共 1 条\n1\n50 条/页",
+      "bundle": [
+        "http://localhost:8080/assets/index-Dn950HlG.js"
+      ]
+    },
+    "menuFallback": false,
+    "shots": [
+      "screenshots/misc-1280-A01-list.png",
+      "screenshots/misc-1280-A01-detail.png",
+      "screenshots/misc-1280-A01-refresh.png",
+      "screenshots/misc-1280-A01-return.png"
+    ]
+  },
+  {
+    "route": "/finance/settlement",
+    "viewport": [
+      1280,
+      720
+    ],
+    "name": "FS-PT3G9T",
+    "pass": true,
+    "list": {
+      "url": "http://localhost:8080/finance/settlement",
+      "heading": "结算核算",
+      "sections": [
+        "财务结算列表",
+        "利润核算表"
+      ],
+      "text": "业务模块\n\n结算核算\n62\n财务结算列表\n结算搜索\n出运单号\n查询\n新增结算\n锁定结算 1 单\nUSD 205.00\n毛利 USD 188.00\n结算单\t出运单\t客户\t结算日\t收入\t采购成本\t退税\t杂费\t合作伙伴费\t手工成本\t毛利\t毛利率\t状态\n\n结算单\n\t\n出运单\n\t\n客户\n\t\n结算日\n\t\n收入\n\t\n采购成本\n\t\n退税\n\t\n杂费\n\t\n合作伙伴费\n\t\n手工成本\n\t\n毛利\n\t\n毛利率\n\t\n状态\n\nFS-PT3G9T\tSP-DAEPEG\tQA261112 测试客户\t2026-11-12\tUSD 205.00\tUSD 0.00\tUSD 10.00\tUSD 5.00\tUSD 20.00\tUSD 2.00\tUSD 188.00\t91.7%\t已锁定\n共 1 条\n1\n50 条/页\n利润核算表\n核算搜索\n出运单号\n查询\n核算单票 1 单\nUSD 188.00\n按结算锁定口径展开成本明细\n\t结算单\t出运单\t客户\t收入\t总成本\t退税\t毛利\t毛利率\n\n \n\t\n结算单\n\t\n出运单\n\t\n客户\n\t\n收入\n\t\n总成本\n\t\n退税\n\t\n毛利\n\t\n毛利率\n\n\tFS-PT3G9T\tSP-DAEPEG\tQA261112 测试客户\tUSD 205.00\tUSD 27.00\tUSD 10.00\tUSD 188.00\t91.7%\n共 1 条\n1\n50 条/页",
+      "bundle": [
+        "http://localhost:8080/assets/index-Dn950HlG.js"
+      ]
+    },
+    "detail": {
+      "url": "http://localhost:8080/finance/settlement/16224733-261c-4ae4-aad2-dfc01b8a2441",
+      "heading": "结算核算",
+      "sections": [
+        "手工成本关联"
+      ],
+      "text": "业务模块\n\n结算核算\n62\n结算核算\n手工成本关联\n结算单号\tFS-PT3G9T\t出运单号\tSP-DAEPEG\n当前毛利\tUSD 188.00\t手工成本\tUSD 2.00\n成本单号\n成本类型\n其他成本\n成本日期\n金额\n币种\n来源单号\n原因\n备注\n关联成本",
+      "bundle": [
+        "http://localhost:8080/assets/index-Dn950HlG.js"
+      ]
+    },
+    "refreshed": {
+      "url": "http://localhost:8080/finance/settlement/16224733-261c-4ae4-aad2-dfc01b8a2441",
+      "heading": "结算核算",
+      "sections": [
+        "手工成本关联"
+      ],
+      "text": "业务模块\n\n结算核算\n62\n结算核算\n手工成本关联\n结算单号\tFS-PT3G9T\t出运单号\tSP-DAEPEG\n当前毛利\tUSD 188.00\t手工成本\tUSD 2.00\n成本单号\n成本类型\n其他成本\n成本日期\n金额\n币种\n来源单号\n原因\n备注\n关联成本",
+      "bundle": [
+        "http://localhost:8080/assets/index-Dn950HlG.js"
+      ]
+    },
+    "end": {
+      "url": "http://localhost:8080/finance/settlement",
+      "heading": "结算核算",
+      "sections": [
+        "财务结算列表",
+        "利润核算表"
+      ],
+      "text": "业务模块\n\n结算核算\n62\n财务结算列表\n结算搜索\n出运单号\n查询\n新增结算\n锁定结算 1 单\nUSD 205.00\n毛利 USD 188.00\n结算单\t出运单\t客户\t结算日\t收入\t采购成本\t退税\t杂费\t合作伙伴费\t手工成本\t毛利\t毛利率\t状态\n\n结算单\n\t\n出运单\n\t\n客户\n\t\n结算日\n\t\n收入\n\t\n采购成本\n\t\n退税\n\t\n杂费\n\t\n合作伙伴费\n\t\n手工成本\n\t\n毛利\n\t\n毛利率\n\t\n状态\n\nFS-PT3G9T\tSP-DAEPEG\tQA261112 测试客户\t2026-11-12\tUSD 205.00\tUSD 0.00\tUSD 10.00\tUSD 5.00\tUSD 20.00\tUSD 2.00\tUSD 188.00\t91.7%\t已锁定\n共 1 条\n1\n50 条/页\n利润核算表\n核算搜索\n出运单号\n查询\n核算单票 1 单\nUSD 188.00\n按结算锁定口径展开成本明细\n\t结算单\t出运单\t客户\t收入\t总成本\t退税\t毛利\t毛利率\n\n \n\t\n结算单\n\t\n出运单\n\t\n客户\n\t\n收入\n\t\n总成本\n\t\n退税\n\t\n毛利\n\t\n毛利率\n\n\tFS-PT3G9T\tSP-DAEPEG\tQA261112 测试客户\tUSD 205.00\tUSD 27.00\tUSD 10.00\tUSD 188.00\t91.7%\n共 1 条\n1\n50 条/页",
+      "bundle": [
+        "http://localhost:8080/assets/index-Dn950HlG.js"
+      ]
+    },
+    "menuFallback": false,
+    "shots": [
+      "screenshots/settlement-1280-A01-list.png",
+      "screenshots/settlement-1280-A01-detail.png",
+      "screenshots/settlement-1280-A01-refresh.png",
+      "screenshots/settlement-1280-A01-return.png"
+    ]
+  },
+  {
+    "route": "/finance/misc",
+    "viewport": [
+      390,
+      844
+    ],
+    "name": "QA261112-MISC01",
+    "pass": false,
+    "list": {
+      "url": "http://localhost:8080/finance/misc",
+      "heading": "杂费管理",
+      "sections": [
+        "杂费项目配置",
+        "杂费分摊查询"
+      ],
+      "text": "业务模块\n\n杂费管理\n62\n杂费项目配置\n项目搜索\n项目分类\n全部分类\n启停状态\n全部状态\n查询\n新增杂费\n项目编码\t项目名称\t分类\t默认分摊\t状态\n\n项目编码\n\t\n项目名称\n\t\n分类\n\t\n默认分摊\n\t\n状态\n\nQA261112-MISC01\tQA261112 测试杂费\t其他杂费\t手工分摊\t启用\n共 1 条\n1\n杂费分摊查询\n分摊搜索\n分类\n全部分类\n出运单号\n业务员标识\n查询\n分摊记录 1 条\nUSD 5.00\n已进入单票利润成本\n分摊单号\t杂费项目\t分类\t出运单\t客户\t业务员\t分摊日\t金额\t方式\nMFA-SN2JDU\tQA261112 测试杂费\t其他杂费\tSP-DAEPEG\tQA261112 测试客户\t-\t2026-11-12\tUSD 5.00\t手工分摊\n共 1 条\n1",
+      "bundle": [
+        "http://localhost:8080/assets/index-Dn950HlG.js"
+      ]
+    },
+    "detail": {
+      "url": "http://localhost:8080/finance/misc/9016bf9c-45e0-4e65-8602-e5d432717092",
+      "heading": "杂费管理",
+      "sections": [
+        "单票杂费分摊"
+      ],
+      "text": "业务模块\n\n杂费管理\n62\n杂费管理\n单票杂费分摊\n当前项目\nQA261112 测试杂费\n分类\n其他杂费\n默认方式\n手工分摊\n状态\n启用\n分摊单号\n项目标识\n出运单标识\n出运单号\n业务员标识\n业务员姓名\n分摊日期\n金额\n币种\n分摊方式\n手工分摊\n分摊依据\n备注\n保存分摊",
+      "bundle": [
+        "http://localhost:8080/assets/index-Dn950HlG.js"
+      ]
+    },
+    "refreshed": {
+      "url": "http://localhost:8080/finance/misc/9016bf9c-45e0-4e65-8602-e5d432717092",
+      "heading": "杂费管理",
+      "sections": [
+        "单票杂费分摊"
+      ],
+      "text": "业务模块\n\n杂费管理\n62\n杂费管理\n单票杂费分摊\n当前项目\nQA261112 测试杂费\n分类\n其他杂费\n默认方式\n手工分摊\n状态\n启用\n分摊单号\n项目标识\n出运单标识\n出运单号\n业务员标识\n业务员姓名\n分摊日期\n金额\n币种\n分摊方式\n手工分摊\n分摊依据\n备注\n保存分摊",
+      "bundle": [
+        "http://localhost:8080/assets/index-Dn950HlG.js"
+      ]
+    },
+    "end": {
+      "url": "http://localhost:8080/finance/misc",
+      "heading": "杂费管理",
+      "sections": [
+        "杂费项目配置",
+        "杂费分摊查询"
+      ],
+      "text": "业务模块\n\n杂费管理\n62\n杂费项目配置\n项目搜索\n项目分类\n全部分类\n启停状态\n全部状态\n查询\n新增杂费\n项目编码\t项目名称\t分类\t默认分摊\t状态\n\n项目编码\n\t\n项目名称\n\t\n分类\n\t\n默认分摊\n\t\n状态\n\nQA261112-MISC01\tQA261112 测试杂费\t其他杂费\t手工分摊\t启用\n共 1 条\n1\n杂费分摊查询\n分摊搜索\n分类\n全部分类\n出运单号\n业务员标识\n查询\n分摊记录 1 条\nUSD 5.00\n已进入单票利润成本\n分摊单号\t杂费项目\t分类\t出运单\t客户\t业务员\t分摊日\t金额\t方式\nMFA-SN2JDU\tQA261112 测试杂费\t其他杂费\tSP-DAEPEG\tQA261112 测试客户\t-\t2026-11-12\tUSD 5.00\t手工分摊\n共 1 条\n1",
+      "bundle": [
+        "http://localhost:8080/assets/index-Dn950HlG.js"
+      ]
+    },
+    "menuFallback": false,
+    "shots": [
+      "screenshots/misc-390-A01-list.png",
+      "screenshots/misc-390-A01-detail.png",
+      "screenshots/misc-390-A01-refresh.png",
+      "screenshots/misc-390-A01-return.png"
+    ]
+  },
+  {
+    "route": "/finance/settlement",
+    "viewport": [
+      390,
+      844
+    ],
+    "name": "FS-PT3G9T",
+    "pass": true,
+    "list": {
+      "url": "http://localhost:8080/finance/settlement",
+      "heading": "结算核算",
+      "sections": [
+        "财务结算列表",
+        "利润核算表"
+      ],
+      "text": "业务模块\n\n结算核算\n62\n财务结算列表\n结算搜索\n出运单号\n查询\n新增结算\n锁定结算 1 单\nUSD 205.00\n毛利 USD 188.00\n结算单\t出运单\t客户\t结算日\t收入\t采购成本\t退税\t杂费\t合作伙伴费\t手工成本\t毛利\t毛利率\t状态\n\n结算单\n\t\n出运单\n\t\n客户\n\t\n结算日\n\t\n收入\n\t\n采购成本\n\t\n退税\n\t\n杂费\n\t\n合作伙伴费\n\t\n手工成本\n\t\n毛利\n\t\n毛利率\n\t\n状态\n\nFS-PT3G9T\tSP-DAEPEG\tQA261112 测试客户\t2026-11-12\tUSD 205.00\tUSD 0.00\tUSD 10.00\tUSD 5.00\tUSD 20.00\tUSD 2.00\tUSD 188.00\t91.7%\t已锁定\n共 1 条\n1\n利润核算表\n核算搜索\n出运单号\n查询\n核算单票 1 单\nUSD 188.00\n按结算锁定口径展开成本明细\n\t结算单\t出运单\t客户\t收入\t总成本\t退税\t毛利\t毛利率\n\n \n\t\n结算单\n\t\n出运单\n\t\n客户\n\t\n收入\n\t\n总成本\n\t\n退税\n\t\n毛利\n\t\n毛利率\n\n\tFS-PT3G9T\tSP-DAEPEG\tQA261112 测试客户\tUSD 205.00\tUSD 27.00\tUSD 10.00\tUSD 188.00\t91.7%\n共 1 条\n1",
+      "bundle": [
+        "http://localhost:8080/assets/index-Dn950HlG.js"
+      ]
+    },
+    "detail": {
+      "url": "http://localhost:8080/finance/settlement/16224733-261c-4ae4-aad2-dfc01b8a2441",
+      "heading": "结算核算",
+      "sections": [
+        "手工成本关联"
+      ],
+      "text": "业务模块\n\n结算核算\n62\n结算核算\n手工成本关联\n结算单号\tFS-PT3G9T\t出运单号\tSP-DAEPEG\n当前毛利\tUSD 188.00\t手工成本\tUSD 2.00\n成本单号\n成本类型\n其他成本\n成本日期\n金额\n币种\n来源单号\n原因\n备注\n关联成本",
+      "bundle": [
+        "http://localhost:8080/assets/index-Dn950HlG.js"
+      ]
+    },
+    "refreshed": {
+      "url": "http://localhost:8080/finance/settlement/16224733-261c-4ae4-aad2-dfc01b8a2441",
+      "heading": "结算核算",
+      "sections": [
+        "手工成本关联"
+      ],
+      "text": "业务模块\n\n结算核算\n62\n结算核算\n手工成本关联\n结算单号\tFS-PT3G9T\t出运单号\tSP-DAEPEG\n当前毛利\tUSD 188.00\t手工成本\tUSD 2.00\n成本单号\n成本类型\n其他成本\n成本日期\n金额\n币种\n来源单号\n原因\n备注\n关联成本",
+      "bundle": [
+        "http://localhost:8080/assets/index-Dn950HlG.js"
+      ]
+    },
+    "end": {
+      "url": "http://localhost:8080/finance/settlement",
+      "heading": "结算核算",
+      "sections": [
+        "财务结算列表",
+        "利润核算表"
+      ],
+      "text": "业务模块\n\n结算核算\n62\n财务结算列表\n结算搜索\n出运单号\n查询\n新增结算\n锁定结算 1 单\nUSD 205.00\n毛利 USD 188.00\n结算单\t出运单\t客户\t结算日\t收入\t采购成本\t退税\t杂费\t合作伙伴费\t手工成本\t毛利\t毛利率\t状态\n\n结算单\n\t\n出运单\n\t\n客户\n\t\n结算日\n\t\n收入\n\t\n采购成本\n\t\n退税\n\t\n杂费\n\t\n合作伙伴费\n\t\n手工成本\n\t\n毛利\n\t\n毛利率\n\t\n状态\n\nFS-PT3G9T\tSP-DAEPEG\tQA261112 测试客户\t2026-11-12\tUSD 205.00\tUSD 0.00\tUSD 10.00\tUSD 5.00\tUSD 20.00\tUSD 2.00\tUSD 188.00\t91.7%\t已锁定\n共 1 条\n1\n利润核算表\n核算搜索\n出运单号\n查询\n核算单票 1 单\nUSD 188.00\n按结算锁定口径展开成本明细\n\t结算单\t出运单\t客户\t收入\t总成本\t退税\t毛利\t毛利率\n\n \n\t\n结算单\n\t\n出运单\n\t\n客户\n\t\n收入\n\t\n总成本\n\t\n退税\n\t\n毛利\n\t\n毛利率\n\n\tFS-PT3G9T\tSP-DAEPEG\tQA261112 测试客户\tUSD 205.00\tUSD 27.00\tUSD 10.00\tUSD 188.00\t91.7%\n共 1 条\n1",
+      "bundle": [
+        "http://localhost:8080/assets/index-Dn950HlG.js"
+      ]
+    },
+    "menuFallback": false,
+    "shots": [
+      "screenshots/settlement-390-A01-list.png",
+      "screenshots/settlement-390-A01-detail.png",
+      "screenshots/settlement-390-A01-refresh.png",
+      "screenshots/settlement-390-A01-return.png"
+    ]
+  }
+]

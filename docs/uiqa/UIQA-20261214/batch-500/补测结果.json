@@ -1,0 +1,263 @@
+[
+  {
+    "id": "finance-receipts-390-header",
+    "route": "/finance/receipts",
+    "viewport": [
+      390,
+      844
+    ],
+    "scenario": "B08-手机窄列逐字换行",
+    "result": "失败",
+    "actual": "“性质”表头共 2 行，列宽 29.3px",
+    "audit": {
+      "header": "性质",
+      "lines": 2,
+      "width": 29.265625,
+      "viewport": [
+        390,
+        844
+      ],
+      "bundle": "http://localhost:8080/assets/index-Bml3uvK_.js",
+      "rows": [
+        "BR-MWYV53\t已分摊\t普通收款\t2026-11-12\tQA261112 测试客户\tQA261112 测试客户\tUSD 100.00\tUSD -20.00超额分摊"
+      ]
+    },
+    "shots": [
+      "screenshots/finance-receipts-390-header.png"
+    ]
+  },
+  {
+    "id": "finance-misc-390-header",
+    "route": "/finance/misc",
+    "viewport": [
+      390,
+      844
+    ],
+    "scenario": "B08-手机窄列逐字换行",
+    "result": "失败",
+    "actual": "“默认分摊”表头共 4 行，列宽 30.6px",
+    "audit": {
+      "header": "默认分摊",
+      "lines": 4,
+      "width": 30.5859375,
+      "viewport": [
+        390,
+        844
+      ],
+      "bundle": "http://localhost:8080/assets/index-Bml3uvK_.js",
+      "rows": [
+        "QA261112-MISC01\tQA261112 测试杂费\t其他杂费\t手工分摊\t启用"
+      ]
+    },
+    "shots": [
+      "screenshots/finance-misc-390-header.png"
+    ]
+  },
+  {
+    "id": "finance-port-data-390-header",
+    "route": "/finance/port-data",
+    "viewport": [
+      390,
+      844
+    ],
+    "scenario": "B08-手机窄列逐字换行",
+    "result": "失败",
+    "actual": "“进出口”表头共 3 行，列宽 29.3px",
+    "audit": {
+      "header": "进出口",
+      "lines": 3,
+      "width": 29.265625,
+      "viewport": [
+        390,
+        844
+      ],
+      "bundle": "http://localhost:8080/assets/index-Bml3uvK_.js",
+      "rows": [
+        "QA261112-CD01\tQA261112-CR01\t出口\tQA261112 验收测试围巾\t未匹配\t-\t2026-11-12\tUSD 205.00"
+      ]
+    },
+    "shots": [
+      "screenshots/finance-port-data-390-header.png"
+    ]
+  },
+  {
+    "id": "inbound-query-1440-C01",
+    "route": "/warehouse/inbound-plans",
+    "viewport": [
+      1440,
+      900
+    ],
+    "scenario": "C01-按已有计划号查询并恢复",
+    "result": "通过",
+    "actual": "查询 IP-PC-HR36RU，匹配 1 条，URL 参数 IP-PC-HR36RU，恢复原列表 true",
+    "shots": [
+      "screenshots/inbound-query-1440-exact.png",
+      "screenshots/inbound-query-1440-reset.png"
+    ]
+  },
+  {
+    "id": "inbound-query-1440-C02",
+    "route": "/warehouse/inbound-plans",
+    "viewport": [
+      1440,
+      900
+    ],
+    "scenario": "C02-无匹配关键词与恢复",
+    "result": "通过",
+    "actual": "零记录 true，页面文案 没有匹配的结果  请调整关键词或筛选条件后再试  清空筛选，清空入口可用 true",
+    "shots": [
+      "screenshots/inbound-query-1440-empty.png",
+      "screenshots/inbound-query-1440-reset.png"
+    ]
+  },
+  {
+    "id": "outbound-query-1440-C01",
+    "route": "/warehouse/outbound-plans",
+    "viewport": [
+      1440,
+      900
+    ],
+    "scenario": "C01-按已有计划号查询并恢复",
+    "result": "通过",
+    "actual": "查询 OP-SP-DAEPEG，匹配 1 条，URL 参数 OP-SP-DAEPEG，恢复原列表 true",
+    "shots": [
+      "screenshots/outbound-query-1440-exact.png",
+      "screenshots/outbound-query-1440-reset.png"
+    ]
+  },
+  {
+    "id": "outbound-query-1440-C02",
+    "route": "/warehouse/outbound-plans",
+    "viewport": [
+      1440,
+      900
+    ],
+    "scenario": "C02-无匹配关键词与恢复",
+    "result": "通过",
+    "actual": "零记录 true，页面文案 没有匹配的结果  请调整关键词或筛选条件后再试  清空筛选，清空入口可用 true",
+    "shots": [
+      "screenshots/outbound-query-1440-empty.png",
+      "screenshots/outbound-query-1440-reset.png"
+    ]
+  },
+  {
+    "id": "inbound-query-1280-C01",
+    "route": "/warehouse/inbound-plans",
+    "viewport": [
+      1280,
+      720
+    ],
+    "scenario": "C01-按已有计划号查询并恢复",
+    "result": "通过",
+    "actual": "查询 IP-PC-HR36RU，匹配 1 条，URL 参数 IP-PC-HR36RU，恢复原列表 true",
+    "shots": [
+      "screenshots/inbound-query-1280-exact.png",
+      "screenshots/inbound-query-1280-reset.png"
+    ]
+  },
+  {
+    "id": "inbound-query-1280-C02",
+    "route": "/warehouse/inbound-plans",
+    "viewport": [
+      1280,
+      720
+    ],
+    "scenario": "C02-无匹配关键词与恢复",
+    "result": "通过",
+    "actual": "零记录 true，页面文案 没有匹配的结果  请调整关键词或筛选条件后再试  清空筛选，清空入口可用 true",
+    "shots": [
+      "screenshots/inbound-query-1280-empty.png",
+      "screenshots/inbound-query-1280-reset.png"
+    ]
+  },
+  {
+    "id": "outbound-query-1280-C01",
+    "route": "/warehouse/outbound-plans",
+    "viewport": [
+      1280,
+      720
+    ],
+    "scenario": "C01-按已有计划号查询并恢复",
+    "result": "通过",
+    "actual": "查询 OP-SP-DAEPEG，匹配 1 条，URL 参数 OP-SP-DAEPEG，恢复原列表 true",
+    "shots": [
+      "screenshots/outbound-query-1280-exact.png",
+      "screenshots/outbound-query-1280-reset.png"
+    ]
+  },
+  {
+    "id": "outbound-query-1280-C02",
+    "route": "/warehouse/outbound-plans",
+    "viewport": [
+      1280,
+      720
+    ],
+    "scenario": "C02-无匹配关键词与恢复",
+    "result": "通过",
+    "actual": "零记录 true，页面文案 没有匹配的结果  请调整关键词或筛选条件后再试  清空筛选，清空入口可用 true",
+    "shots": [
+      "screenshots/outbound-query-1280-empty.png",
+      "screenshots/outbound-query-1280-reset.png"
+    ]
+  },
+  {
+    "id": "inbound-query-390-C01",
+    "route": "/warehouse/inbound-plans",
+    "viewport": [
+      390,
+      844
+    ],
+    "scenario": "C01-按已有计划号查询并恢复",
+    "result": "通过",
+    "actual": "查询 IP-PC-HR36RU，匹配 1 条，URL 参数 IP-PC-HR36RU，恢复原列表 true",
+    "shots": [
+      "screenshots/inbound-query-390-exact.png",
+      "screenshots/inbound-query-390-reset.png"
+    ]
+  },
+  {
+    "id": "inbound-query-390-C02",
+    "route": "/warehouse/inbound-plans",
+    "viewport": [
+      390,
+      844
+    ],
+    "scenario": "C02-无匹配关键词与恢复",
+    "result": "通过",
+    "actual": "零记录 true，页面文案 没有匹配的结果  请调整关键词或筛选条件后再试  清空筛选，清空入口可用 true",
+    "shots": [
+      "screenshots/inbound-query-390-empty.png",
+      "screenshots/inbound-query-390-reset.png"
+    ]
+  },
+  {
+    "id": "outbound-query-390-C01",
+    "route": "/warehouse/outbound-plans",
+    "viewport": [
+      390,
+      844
+    ],
+    "scenario": "C01-按已有计划号查询并恢复",
+    "result": "通过",
+    "actual": "查询 OP-SP-DAEPEG，匹配 1 条，URL 参数 OP-SP-DAEPEG，恢复原列表 true",
+    "shots": [
+      "screenshots/outbound-query-390-exact.png",
+      "screenshots/outbound-query-390-reset.png"
+    ]
+  },
+  {
+    "id": "outbound-query-390-C02",
+    "route": "/warehouse/outbound-plans",
+    "viewport": [
+      390,
+      844
+    ],
+    "scenario": "C02-无匹配关键词与恢复",
+    "result": "通过",
+    "actual": "零记录 true，页面文案 没有匹配的结果  请调整关键词或筛选条件后再试  清空筛选，清空入口可用 true",
+    "shots": [
+      "screenshots/outbound-query-390-empty.png",
+      "screenshots/outbound-query-390-reset.png"
+    ]
+  }
+]

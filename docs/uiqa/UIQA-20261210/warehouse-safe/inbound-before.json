@@ -1,0 +1,3569 @@
+[
+  {
+    "id": "inbound-warehouse-before",
+    "url": "http://localhost:8080/warehouse/inbound-orders",
+    "viewport": [
+      1500,
+      801
+    ],
+    "scrollY": 0,
+    "rootOverflow": false,
+    "bundle": [
+      "http://localhost:8080/assets/index-D-5ce3kW.js"
+    ],
+    "overlays": [],
+    "scope": "[role=dialog]",
+    "text": "入库单生成和审批\n入库登记\n从入库计划生成\n采购订单号\nPC-HR36RU\n入库单\n入库模式\n正式入库\n入库日期\n仓库\n公司仓库\n库位\n经办人\n生成入库单\n提交和审批\n提交审批\n审批人\n演示业务主管 / demo / 业务部\n审批日期\n审批入库",
+    "selectedMenu": [
+      "入仓"
+    ],
+    "controls": [
+      {
+        "tag": "BUTTON",
+        "name": "Close",
+        "type": "button",
+        "value": "",
+        "disabled": false,
+        "rect": {
+          "x": 1192,
+          "y": 40.8984375,
+          "width": 28,
+          "height": 28,
+          "top": 40.8984375,
+          "right": 1220,
+          "bottom": 68.8984375,
+          "left": 1192
+        },
+        "centerHit": true,
+        "focused": true,
+        "color": "rgb(140, 143, 156)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "lineHeight": "14px",
+        "outline": "rgb(140, 143, 156) none 0px",
+        "shadow": "none"
+      },
+      {
+        "tag": "INPUT",
+        "name": "采购订单号",
+        "type": "search",
+        "value": "",
+        "disabled": false,
+        "rect": {
+          "x": 323,
+          "y": 254.1953125,
+          "width": 836,
+          "height": 26,
+          "top": 254.1953125,
+          "right": 1159,
+          "bottom": 280.1953125,
+          "left": 323
+        },
+        "centerHit": true,
+        "focused": false,
+        "color": "rgba(0, 0, 0, 0.88)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "fontSize": "13px",
+        "fontWeight": "650",
+        "lineHeight": "20px",
+        "outline": "rgba(0, 0, 0, 0.88) none 0px",
+        "shadow": "none"
+      },
+      {
+        "tag": "INPUT",
+        "name": "",
+        "type": "text",
+        "value": "",
+        "disabled": false,
+        "rect": {
+          "x": 312,
+          "y": 319.1953125,
+          "width": 876,
+          "height": 36,
+          "top": 319.1953125,
+          "right": 1188,
+          "bottom": 355.1953125,
+          "left": 312
+        },
+        "centerHit": true,
+        "focused": false,
+        "color": "rgb(32, 36, 44)",
+        "bg": "rgb(255, 255, 255)",
+        "opacity": "1",
+        "fontSize": "13px",
+        "fontWeight": "650",
+        "lineHeight": "20px",
+        "outline": "rgb(32, 36, 44) none 3px",
+        "shadow": "none"
+      },
+      {
+        "tag": "INPUT",
+        "name": "",
+        "type": "search",
+        "value": "",
+        "disabled": false,
+        "rect": {
+          "x": 323,
+          "y": 394.1953125,
+          "width": 390,
+          "height": 26,
+          "top": 394.1953125,
+          "right": 713,
+          "bottom": 420.1953125,
+          "left": 323
+        },
+        "centerHit": true,
+        "focused": false,
+        "color": "rgba(0, 0, 0, 0.88)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "fontSize": "13px",
+        "fontWeight": "650",
+        "lineHeight": "20px",
+        "outline": "rgba(0, 0, 0, 0.88) none 0px",
+        "shadow": "none"
+      },
+      {
+        "tag": "INPUT",
+        "name": "",
+        "type": "date",
+        "value": "2026-11-12",
+        "disabled": false,
+        "rect": {
+          "x": 758,
+          "y": 389.1953125,
+          "width": 430,
+          "height": 36,
+          "top": 389.1953125,
+          "right": 1188,
+          "bottom": 425.1953125,
+          "left": 758
+        },
+        "centerHit": true,
+        "focused": false,
+        "color": "rgb(32, 36, 44)",
+        "bg": "rgb(255, 255, 255)",
+        "opacity": "1",
+        "fontSize": "13px",
+        "fontWeight": "650",
+        "lineHeight": "20px",
+        "outline": "rgb(32, 36, 44) none 3px",
+        "shadow": "none"
+      },
+      {
+        "tag": "INPUT",
+        "name": "",
+        "type": "search",
+        "value": "",
+        "disabled": false,
+        "rect": {
+          "x": 323,
+          "y": 464.1953125,
+          "width": 390,
+          "height": 26,
+          "top": 464.1953125,
+          "right": 713,
+          "bottom": 490.1953125,
+          "left": 323
+        },
+        "centerHit": true,
+        "focused": false,
+        "color": "rgba(0, 0, 0, 0.88)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "fontSize": "13px",
+        "fontWeight": "650",
+        "lineHeight": "20px",
+        "outline": "rgba(0, 0, 0, 0.88) none 0px",
+        "shadow": "none"
+      },
+      {
+        "tag": "INPUT",
+        "name": "",
+        "type": "text",
+        "value": "QA261112-A01",
+        "disabled": false,
+        "rect": {
+          "x": 758,
+          "y": 459.1953125,
+          "width": 430,
+          "height": 36,
+          "top": 459.1953125,
+          "right": 1188,
+          "bottom": 495.1953125,
+          "left": 758
+        },
+        "centerHit": true,
+        "focused": false,
+        "color": "rgb(32, 36, 44)",
+        "bg": "rgb(255, 255, 255)",
+        "opacity": "1",
+        "fontSize": "13px",
+        "fontWeight": "650",
+        "lineHeight": "20px",
+        "outline": "rgb(32, 36, 44) none 3px",
+        "shadow": "none"
+      },
+      {
+        "tag": "INPUT",
+        "name": "",
+        "type": "text",
+        "value": "QA261112 测试经办",
+        "disabled": false,
+        "rect": {
+          "x": 312,
+          "y": 529.1953125,
+          "width": 876,
+          "height": 36,
+          "top": 529.1953125,
+          "right": 1188,
+          "bottom": 565.1953125,
+          "left": 312
+        },
+        "centerHit": true,
+        "focused": false,
+        "color": "rgb(32, 36, 44)",
+        "bg": "rgb(255, 255, 255)",
+        "opacity": "1",
+        "fontSize": "13px",
+        "fontWeight": "650",
+        "lineHeight": "20px",
+        "outline": "rgb(32, 36, 44) none 3px",
+        "shadow": "none"
+      },
+      {
+        "tag": "BUTTON",
+        "name": "生成入库单",
+        "type": "submit",
+        "value": "",
+        "disabled": true,
+        "rect": {
+          "x": 312,
+          "y": 581.1953125,
+          "width": 128.3046875,
+          "height": 36,
+          "top": 581.1953125,
+          "right": 440.3046875,
+          "bottom": 617.1953125,
+          "left": 312
+        },
+        "centerHit": true,
+        "focused": false,
+        "color": "rgb(255, 255, 255)",
+        "bg": "rgb(49, 91, 214)",
+        "opacity": "0.72",
+        "fontSize": "13px",
+        "fontWeight": "650",
+        "lineHeight": "20.4286px",
+        "outline": "rgb(255, 255, 255) none 3px",
+        "shadow": "none"
+      },
+      {
+        "tag": "BUTTON",
+        "name": "提交审批",
+        "type": "button",
+        "value": "",
+        "disabled": true,
+        "rect": {
+          "x": 313,
+          "y": 712.046875,
+          "width": 115.046875,
+          "height": 36,
+          "top": 712.046875,
+          "right": 428.046875,
+          "bottom": 748.046875,
+          "left": 313
+        },
+        "centerHit": true,
+        "focused": false,
+        "color": "rgb(95, 104, 117)",
+        "bg": "rgb(238, 241, 244)",
+        "opacity": "0.72",
+        "fontSize": "13px",
+        "fontWeight": "650",
+        "lineHeight": "20.4286px",
+        "outline": "rgb(95, 104, 117) none 3px",
+        "shadow": "none"
+      },
+      {
+        "tag": "INPUT",
+        "name": "审批人",
+        "type": "search",
+        "value": "",
+        "disabled": true,
+        "rect": {
+          "x": 324,
+          "y": 787.046875,
+          "width": 389,
+          "height": 26,
+          "top": 787.046875,
+          "right": 713,
+          "bottom": 813.046875,
+          "left": 324
+        },
+        "centerHit": false,
+        "focused": false,
+        "color": "rgba(0, 0, 0, 0.88)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "fontSize": "13px",
+        "fontWeight": "650",
+        "lineHeight": "20px",
+        "outline": "rgba(0, 0, 0, 0.88) none 0px",
+        "shadow": "none"
+      },
+      {
+        "tag": "INPUT",
+        "name": "",
+        "type": "date",
+        "value": "2026-11-12",
+        "disabled": false,
+        "rect": {
+          "x": 758,
+          "y": 782.046875,
+          "width": 429,
+          "height": 36,
+          "top": 782.046875,
+          "right": 1187,
+          "bottom": 818.046875,
+          "left": 758
+        },
+        "centerHit": false,
+        "focused": false,
+        "color": "rgb(32, 36, 44)",
+        "bg": "rgb(255, 255, 255)",
+        "opacity": "1",
+        "fontSize": "13px",
+        "fontWeight": "650",
+        "lineHeight": "20px",
+        "outline": "rgb(32, 36, 44) none 3px",
+        "shadow": "none"
+      },
+      {
+        "tag": "BUTTON",
+        "name": "审批入库",
+        "type": "submit",
+        "value": "",
+        "disabled": true,
+        "rect": {
+          "x": 313,
+          "y": 834.046875,
+          "width": 115.046875,
+          "height": 36,
+          "top": 834.046875,
+          "right": 428.046875,
+          "bottom": 870.046875,
+          "left": 313
+        },
+        "centerHit": false,
+        "focused": false,
+        "color": "rgba(255, 255, 255, 0.65)",
+        "bg": "rgb(49, 91, 214)",
+        "opacity": "0.72",
+        "fontSize": "13px",
+        "fontWeight": "650",
+        "lineHeight": "20.4286px",
+        "outline": "rgba(255, 255, 255, 0.65) none 3px",
+        "shadow": "none"
+      }
+    ],
+    "tables": [],
+    "texts": [
+      {
+        "tag": "DIV",
+        "text": "入库单生成和审批",
+        "disabled": false,
+        "rect": {
+          "x": 312,
+          "y": 62.8984375,
+          "width": 876,
+          "height": 21.4453125,
+          "top": 62.8984375,
+          "right": 1188,
+          "bottom": 84.34375,
+          "left": 312
+        },
+        "color": "rgb(26, 36, 32)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "fontSize": "14.3px",
+        "fontWeight": "850",
+        "lineHeight": "21.45px",
+        "outline": "rgb(26, 36, 32) none 3px",
+        "shadow": "none",
+        "ancestors": [
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgb(255, 255, 255)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgb(244, 246, 248)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgb(245, 247, 250)",
+            "opacity": "1"
+          }
+        ]
+      },
+      {
+        "tag": "H2",
+        "text": "入库登记",
+        "disabled": false,
+        "rect": {
+          "x": 339,
+          "y": 125.34375,
+          "width": 73.375,
+          "height": 26,
+          "top": 125.34375,
+          "right": 412.375,
+          "bottom": 151.34375,
+          "left": 339
+        },
+        "color": "rgb(32, 36, 44)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "fontSize": "18px",
+        "fontWeight": "650",
+        "lineHeight": "26px",
+        "outline": "rgb(32, 36, 44) none 3px",
+        "shadow": "none",
+        "ancestors": [
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgb(255, 255, 255)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgb(244, 246, 248)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgb(245, 247, 250)",
+            "opacity": "1"
+          }
+        ]
+      },
+      {
+        "tag": "DIV",
+        "text": "从入库计划生成",
+        "disabled": false,
+        "rect": {
+          "x": 312,
+          "y": 171.34375,
+          "width": 876,
+          "height": 29.8515625,
+          "top": 171.34375,
+          "right": 1188,
+          "bottom": 201.1953125,
+          "left": 312
+        },
+        "color": "rgb(49, 91, 214)",
+        "bg": "color(srgb 0.935373 0.948549 0.987137)",
+        "opacity": "1",
+        "fontSize": "12px",
+        "fontWeight": "820",
+        "lineHeight": "18.8571px",
+        "outline": "rgb(49, 91, 214) none 3px",
+        "shadow": "none",
+        "ancestors": [
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgb(255, 255, 255)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgb(244, 246, 248)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgb(245, 247, 250)",
+            "opacity": "1"
+          }
+        ]
+      },
+      {
+        "tag": "LABEL",
+        "text": "采购订单号",
+        "disabled": false,
+        "rect": {
+          "x": 312,
+          "y": 227.1953125,
+          "width": 876,
+          "height": 58,
+          "top": 227.1953125,
+          "right": 1188,
+          "bottom": 285.1953125,
+          "left": 312
+        },
+        "color": "rgb(95, 104, 117)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "fontSize": "12px",
+        "fontWeight": "650",
+        "lineHeight": "18px",
+        "outline": "rgb(95, 104, 117) none 3px",
+        "shadow": "none",
+        "ancestors": [
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgb(255, 255, 255)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgb(244, 246, 248)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgb(245, 247, 250)",
+            "opacity": "1"
+          }
+        ]
+      },
+      {
+        "tag": "DIV",
+        "text": "PC-HR36RU",
+        "disabled": false,
+        "rect": {
+          "x": 323,
+          "y": 254.1953125,
+          "width": 836,
+          "height": 26,
+          "top": 254.1953125,
+          "right": 1159,
+          "bottom": 280.1953125,
+          "left": 323
+        },
+        "color": "rgba(0, 0, 0, 0.88)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "fontSize": "13px",
+        "fontWeight": "650",
+        "lineHeight": "20px",
+        "outline": "rgba(0, 0, 0, 0.88) none 3px",
+        "shadow": "none",
+        "ancestors": [
+          {
+            "bg": "rgb(255, 255, 255)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgb(255, 255, 255)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgb(244, 246, 248)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgb(245, 247, 250)",
+            "opacity": "1"
+          }
+        ]
+      },
+      {
+        "tag": "LABEL",
+        "text": "入库单",
+        "disabled": false,
+        "rect": {
+          "x": 312,
+          "y": 297.1953125,
+          "width": 876,
+          "height": 58,
+          "top": 297.1953125,
+          "right": 1188,
+          "bottom": 355.1953125,
+          "left": 312
+        },
+        "color": "rgb(95, 104, 117)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "fontSize": "12px",
+        "fontWeight": "650",
+        "lineHeight": "18px",
+        "outline": "rgb(95, 104, 117) none 3px",
+        "shadow": "none",
+        "ancestors": [
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgb(255, 255, 255)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgb(244, 246, 248)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgb(245, 247, 250)",
+            "opacity": "1"
+          }
+        ]
+      },
+      {
+        "tag": "LABEL",
+        "text": "入库模式",
+        "disabled": false,
+        "rect": {
+          "x": 312,
+          "y": 367.1953125,
+          "width": 430,
+          "height": 58,
+          "top": 367.1953125,
+          "right": 742,
+          "bottom": 425.1953125,
+          "left": 312
+        },
+        "color": "rgb(95, 104, 117)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "fontSize": "12px",
+        "fontWeight": "650",
+        "lineHeight": "18px",
+        "outline": "rgb(95, 104, 117) none 3px",
+        "shadow": "none",
+        "ancestors": [
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgb(255, 255, 255)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgb(244, 246, 248)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgb(245, 247, 250)",
+            "opacity": "1"
+          }
+        ]
+      },
+      {
+        "tag": "DIV",
+        "text": "正式入库",
+        "disabled": false,
+        "rect": {
+          "x": 323,
+          "y": 394.1953125,
+          "width": 390,
+          "height": 26,
+          "top": 394.1953125,
+          "right": 713,
+          "bottom": 420.1953125,
+          "left": 323
+        },
+        "color": "rgba(0, 0, 0, 0.88)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "fontSize": "13px",
+        "fontWeight": "650",
+        "lineHeight": "20px",
+        "outline": "rgba(0, 0, 0, 0.88) none 3px",
+        "shadow": "none",
+        "ancestors": [
+          {
+            "bg": "rgb(255, 255, 255)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgb(255, 255, 255)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgb(244, 246, 248)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgb(245, 247, 250)",
+            "opacity": "1"
+          }
+        ]
+      },
+      {
+        "tag": "LABEL",
+        "text": "入库日期",
+        "disabled": false,
+        "rect": {
+          "x": 758,
+          "y": 367.1953125,
+          "width": 430,
+          "height": 58,
+          "top": 367.1953125,
+          "right": 1188,
+          "bottom": 425.1953125,
+          "left": 758
+        },
+        "color": "rgb(95, 104, 117)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "fontSize": "12px",
+        "fontWeight": "650",
+        "lineHeight": "18px",
+        "outline": "rgb(95, 104, 117) none 3px",
+        "shadow": "none",
+        "ancestors": [
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgb(255, 255, 255)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgb(244, 246, 248)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgb(245, 247, 250)",
+            "opacity": "1"
+          }
+        ]
+      },
+      {
+        "tag": "LABEL",
+        "text": "仓库",
+        "disabled": false,
+        "rect": {
+          "x": 312,
+          "y": 437.1953125,
+          "width": 430,
+          "height": 58,
+          "top": 437.1953125,
+          "right": 742,
+          "bottom": 495.1953125,
+          "left": 312
+        },
+        "color": "rgb(95, 104, 117)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "fontSize": "12px",
+        "fontWeight": "650",
+        "lineHeight": "18px",
+        "outline": "rgb(95, 104, 117) none 3px",
+        "shadow": "none",
+        "ancestors": [
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgb(255, 255, 255)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgb(244, 246, 248)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgb(245, 247, 250)",
+            "opacity": "1"
+          }
+        ]
+      },
+      {
+        "tag": "DIV",
+        "text": "公司仓库",
+        "disabled": false,
+        "rect": {
+          "x": 323,
+          "y": 464.1953125,
+          "width": 390,
+          "height": 26,
+          "top": 464.1953125,
+          "right": 713,
+          "bottom": 490.1953125,
+          "left": 323
+        },
+        "color": "rgba(0, 0, 0, 0.88)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "fontSize": "13px",
+        "fontWeight": "650",
+        "lineHeight": "20px",
+        "outline": "rgba(0, 0, 0, 0.88) none 3px",
+        "shadow": "none",
+        "ancestors": [
+          {
+            "bg": "rgb(255, 255, 255)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgb(255, 255, 255)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgb(244, 246, 248)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgb(245, 247, 250)",
+            "opacity": "1"
+          }
+        ]
+      },
+      {
+        "tag": "LABEL",
+        "text": "库位",
+        "disabled": false,
+        "rect": {
+          "x": 758,
+          "y": 437.1953125,
+          "width": 430,
+          "height": 58,
+          "top": 437.1953125,
+          "right": 1188,
+          "bottom": 495.1953125,
+          "left": 758
+        },
+        "color": "rgb(95, 104, 117)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "fontSize": "12px",
+        "fontWeight": "650",
+        "lineHeight": "18px",
+        "outline": "rgb(95, 104, 117) none 3px",
+        "shadow": "none",
+        "ancestors": [
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgb(255, 255, 255)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgb(244, 246, 248)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgb(245, 247, 250)",
+            "opacity": "1"
+          }
+        ]
+      },
+      {
+        "tag": "LABEL",
+        "text": "经办人",
+        "disabled": false,
+        "rect": {
+          "x": 312,
+          "y": 507.1953125,
+          "width": 876,
+          "height": 58,
+          "top": 507.1953125,
+          "right": 1188,
+          "bottom": 565.1953125,
+          "left": 312
+        },
+        "color": "rgb(95, 104, 117)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "fontSize": "12px",
+        "fontWeight": "650",
+        "lineHeight": "18px",
+        "outline": "rgb(95, 104, 117) none 3px",
+        "shadow": "none",
+        "ancestors": [
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgb(255, 255, 255)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgb(244, 246, 248)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgb(245, 247, 250)",
+            "opacity": "1"
+          }
+        ]
+      },
+      {
+        "tag": "SPAN",
+        "text": "生成入库单",
+        "disabled": true,
+        "rect": {
+          "x": 355,
+          "y": 588.984375,
+          "width": 66.3046875,
+          "height": 20.421875,
+          "top": 588.984375,
+          "right": 421.3046875,
+          "bottom": 609.40625,
+          "left": 355
+        },
+        "color": "rgb(255, 255, 255)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "fontSize": "13px",
+        "fontWeight": "650",
+        "lineHeight": "20.4286px",
+        "outline": "rgb(255, 255, 255) none 3px",
+        "shadow": "none",
+        "ancestors": [
+          {
+            "bg": "rgb(49, 91, 214)",
+            "opacity": "0.72"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgb(255, 255, 255)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgb(244, 246, 248)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgb(245, 247, 250)",
+            "opacity": "1"
+          }
+        ]
+      },
+      {
+        "tag": "DIV",
+        "text": "提交和审批",
+        "disabled": false,
+        "rect": {
+          "x": 313,
+          "y": 652.1953125,
+          "width": 874,
+          "height": 29.8515625,
+          "top": 652.1953125,
+          "right": 1187,
+          "bottom": 682.046875,
+          "left": 313
+        },
+        "color": "rgb(49, 91, 214)",
+        "bg": "color(srgb 0.935373 0.948549 0.987137)",
+        "opacity": "1",
+        "fontSize": "12px",
+        "fontWeight": "820",
+        "lineHeight": "18.8571px",
+        "outline": "rgb(49, 91, 214) none 3px",
+        "shadow": "none",
+        "ancestors": [
+          {
+            "bg": "rgb(247, 248, 250)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgb(255, 255, 255)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgb(244, 246, 248)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgb(245, 247, 250)",
+            "opacity": "1"
+          }
+        ]
+      },
+      {
+        "tag": "SPAN",
+        "text": "提交审批",
+        "disabled": true,
+        "rect": {
+          "x": 356,
+          "y": 719.8359375,
+          "width": 53.046875,
+          "height": 20.421875,
+          "top": 719.8359375,
+          "right": 409.046875,
+          "bottom": 740.2578125,
+          "left": 356
+        },
+        "color": "rgb(95, 104, 117)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "fontSize": "13px",
+        "fontWeight": "650",
+        "lineHeight": "20.4286px",
+        "outline": "rgb(95, 104, 117) none 3px",
+        "shadow": "none",
+        "ancestors": [
+          {
+            "bg": "rgb(238, 241, 244)",
+            "opacity": "0.72"
+          },
+          {
+            "bg": "rgb(247, 248, 250)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgb(255, 255, 255)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgb(244, 246, 248)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgb(245, 247, 250)",
+            "opacity": "1"
+          }
+        ]
+      },
+      {
+        "tag": "LABEL",
+        "text": "审批人",
+        "disabled": false,
+        "rect": {
+          "x": 313,
+          "y": 760.046875,
+          "width": 429,
+          "height": 58,
+          "top": 760.046875,
+          "right": 742,
+          "bottom": 818.046875,
+          "left": 313
+        },
+        "color": "rgb(95, 104, 117)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "fontSize": "12px",
+        "fontWeight": "650",
+        "lineHeight": "18px",
+        "outline": "rgb(95, 104, 117) none 3px",
+        "shadow": "none",
+        "ancestors": [
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgb(247, 248, 250)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgb(255, 255, 255)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgb(244, 246, 248)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgb(245, 247, 250)",
+            "opacity": "1"
+          }
+        ]
+      },
+      {
+        "tag": "DIV",
+        "text": "演示业务主管 / demo / 业务部",
+        "disabled": true,
+        "rect": {
+          "x": 324,
+          "y": 787.046875,
+          "width": 389,
+          "height": 26,
+          "top": 787.046875,
+          "right": 713,
+          "bottom": 813.046875,
+          "left": 324
+        },
+        "color": "rgb(104, 112, 125)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "fontSize": "13px",
+        "fontWeight": "650",
+        "lineHeight": "20px",
+        "outline": "rgb(104, 112, 125) none 3px",
+        "shadow": "none",
+        "ancestors": [
+          {
+            "bg": "rgb(255, 255, 255)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgb(247, 248, 250)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgb(255, 255, 255)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgb(244, 246, 248)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgb(245, 247, 250)",
+            "opacity": "1"
+          }
+        ]
+      },
+      {
+        "tag": "LABEL",
+        "text": "审批日期",
+        "disabled": false,
+        "rect": {
+          "x": 758,
+          "y": 760.046875,
+          "width": 429,
+          "height": 58,
+          "top": 760.046875,
+          "right": 1187,
+          "bottom": 818.046875,
+          "left": 758
+        },
+        "color": "rgb(95, 104, 117)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "fontSize": "12px",
+        "fontWeight": "650",
+        "lineHeight": "18px",
+        "outline": "rgb(95, 104, 117) none 3px",
+        "shadow": "none",
+        "ancestors": [
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgb(247, 248, 250)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgb(255, 255, 255)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgb(244, 246, 248)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgb(245, 247, 250)",
+            "opacity": "1"
+          }
+        ]
+      },
+      {
+        "tag": "SPAN",
+        "text": "审批入库",
+        "disabled": true,
+        "rect": {
+          "x": 356,
+          "y": 841.8359375,
+          "width": 53.046875,
+          "height": 20.421875,
+          "top": 841.8359375,
+          "right": 409.046875,
+          "bottom": 862.2578125,
+          "left": 356
+        },
+        "color": "rgba(255, 255, 255, 0.65)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "fontSize": "13px",
+        "fontWeight": "650",
+        "lineHeight": "20.4286px",
+        "outline": "rgba(255, 255, 255, 0.65) none 3px",
+        "shadow": "none",
+        "ancestors": [
+          {
+            "bg": "rgb(49, 91, 214)",
+            "opacity": "0.72"
+          },
+          {
+            "bg": "rgb(247, 248, 250)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgb(255, 255, 255)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgb(244, 246, 248)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgb(245, 247, 250)",
+            "opacity": "1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "inbound-warehouse-switched-before",
+    "url": "http://localhost:8080/warehouse/inbound-orders",
+    "viewport": [
+      1500,
+      801
+    ],
+    "scrollY": 0,
+    "rootOverflow": false,
+    "bundle": [
+      "http://localhost:8080/assets/index-D-5ce3kW.js"
+    ],
+    "overlays": [],
+    "scope": "[role=dialog]",
+    "text": "入库单生成和审批\n入库登记\n从入库计划生成\n采购订单号\nPC-HR36RU\n入库单\n入库模式\n正式入库\n入库日期\n仓库\n工厂\n工厂\n库位\n经办人\n生成入库单\n提交和审批\n提交审批\n审批人\n演示业务主管 / demo / 业务部\n审批日期\n审批入库",
+    "selectedMenu": [
+      "入仓"
+    ],
+    "controls": [
+      {
+        "tag": "BUTTON",
+        "name": "Close",
+        "type": "button",
+        "value": "",
+        "disabled": false,
+        "rect": {
+          "x": 1192,
+          "y": 40.8984375,
+          "width": 28,
+          "height": 28,
+          "top": 40.8984375,
+          "right": 1220,
+          "bottom": 68.8984375,
+          "left": 1192
+        },
+        "centerHit": true,
+        "focused": false,
+        "color": "rgb(140, 143, 156)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "fontSize": "14px",
+        "fontWeight": "600",
+        "lineHeight": "14px",
+        "outline": "rgb(140, 143, 156) none 0px",
+        "shadow": "none"
+      },
+      {
+        "tag": "INPUT",
+        "name": "采购订单号",
+        "type": "search",
+        "value": "",
+        "disabled": false,
+        "rect": {
+          "x": 323,
+          "y": 254.1953125,
+          "width": 836,
+          "height": 26,
+          "top": 254.1953125,
+          "right": 1159,
+          "bottom": 280.1953125,
+          "left": 323
+        },
+        "centerHit": true,
+        "focused": false,
+        "color": "rgba(0, 0, 0, 0.88)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "fontSize": "13px",
+        "fontWeight": "650",
+        "lineHeight": "20px",
+        "outline": "rgba(0, 0, 0, 0.88) none 0px",
+        "shadow": "none"
+      },
+      {
+        "tag": "INPUT",
+        "name": "",
+        "type": "text",
+        "value": "",
+        "disabled": false,
+        "rect": {
+          "x": 312,
+          "y": 319.1953125,
+          "width": 876,
+          "height": 36,
+          "top": 319.1953125,
+          "right": 1188,
+          "bottom": 355.1953125,
+          "left": 312
+        },
+        "centerHit": true,
+        "focused": false,
+        "color": "rgb(32, 36, 44)",
+        "bg": "rgb(255, 255, 255)",
+        "opacity": "1",
+        "fontSize": "13px",
+        "fontWeight": "650",
+        "lineHeight": "20px",
+        "outline": "rgb(32, 36, 44) none 3px",
+        "shadow": "none"
+      },
+      {
+        "tag": "INPUT",
+        "name": "",
+        "type": "search",
+        "value": "",
+        "disabled": false,
+        "rect": {
+          "x": 323,
+          "y": 394.1953125,
+          "width": 390,
+          "height": 26,
+          "top": 394.1953125,
+          "right": 713,
+          "bottom": 420.1953125,
+          "left": 323
+        },
+        "centerHit": true,
+        "focused": false,
+        "color": "rgba(0, 0, 0, 0.88)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "fontSize": "13px",
+        "fontWeight": "650",
+        "lineHeight": "20px",
+        "outline": "rgba(0, 0, 0, 0.88) none 0px",
+        "shadow": "none"
+      },
+      {
+        "tag": "INPUT",
+        "name": "",
+        "type": "date",
+        "value": "2026-11-12",
+        "disabled": false,
+        "rect": {
+          "x": 758,
+          "y": 389.1953125,
+          "width": 430,
+          "height": 36,
+          "top": 389.1953125,
+          "right": 1188,
+          "bottom": 425.1953125,
+          "left": 758
+        },
+        "centerHit": true,
+        "focused": false,
+        "color": "rgb(32, 36, 44)",
+        "bg": "rgb(255, 255, 255)",
+        "opacity": "1",
+        "fontSize": "13px",
+        "fontWeight": "650",
+        "lineHeight": "20px",
+        "outline": "rgb(32, 36, 44) none 3px",
+        "shadow": "none"
+      },
+      {
+        "tag": "INPUT",
+        "name": "",
+        "type": "search",
+        "value": "",
+        "disabled": false,
+        "rect": {
+          "x": 323,
+          "y": 463.1953125,
+          "width": 390,
+          "height": 26,
+          "top": 463.1953125,
+          "right": 713,
+          "bottom": 489.1953125,
+          "left": 323
+        },
+        "centerHit": true,
+        "focused": true,
+        "color": "rgba(0, 0, 0, 0.88)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "fontSize": "13px",
+        "fontWeight": "650",
+        "lineHeight": "20px",
+        "outline": "rgba(0, 0, 0, 0.88) none 0px",
+        "shadow": "none"
+      },
+      {
+        "tag": "INPUT",
+        "name": "",
+        "type": "text",
+        "value": "QA261112-A01",
+        "disabled": false,
+        "rect": {
+          "x": 758,
+          "y": 459.1953125,
+          "width": 430,
+          "height": 36,
+          "top": 459.1953125,
+          "right": 1188,
+          "bottom": 495.1953125,
+          "left": 758
+        },
+        "centerHit": true,
+        "focused": false,
+        "color": "rgb(32, 36, 44)",
+        "bg": "rgb(255, 255, 255)",
+        "opacity": "1",
+        "fontSize": "13px",
+        "fontWeight": "650",
+        "lineHeight": "20px",
+        "outline": "rgb(32, 36, 44) none 3px",
+        "shadow": "none"
+      },
+      {
+        "tag": "INPUT",
+        "name": "",
+        "type": "text",
+        "value": "QA261112 测试经办",
+        "disabled": false,
+        "rect": {
+          "x": 312,
+          "y": 529.1953125,
+          "width": 876,
+          "height": 36,
+          "top": 529.1953125,
+          "right": 1188,
+          "bottom": 565.1953125,
+          "left": 312
+        },
+        "centerHit": true,
+        "focused": false,
+        "color": "rgb(32, 36, 44)",
+        "bg": "rgb(255, 255, 255)",
+        "opacity": "1",
+        "fontSize": "13px",
+        "fontWeight": "650",
+        "lineHeight": "20px",
+        "outline": "rgb(32, 36, 44) none 3px",
+        "shadow": "none"
+      },
+      {
+        "tag": "BUTTON",
+        "name": "生成入库单",
+        "type": "submit",
+        "value": "",
+        "disabled": true,
+        "rect": {
+          "x": 312,
+          "y": 581.1953125,
+          "width": 128.3046875,
+          "height": 36,
+          "top": 581.1953125,
+          "right": 440.3046875,
+          "bottom": 617.1953125,
+          "left": 312
+        },
+        "centerHit": true,
+        "focused": false,
+        "color": "rgb(255, 255, 255)",
+        "bg": "rgb(49, 91, 214)",
+        "opacity": "0.72",
+        "fontSize": "13px",
+        "fontWeight": "650",
+        "lineHeight": "20.4286px",
+        "outline": "rgb(255, 255, 255) none 3px",
+        "shadow": "none"
+      },
+      {
+        "tag": "BUTTON",
+        "name": "提交审批",
+        "type": "button",
+        "value": "",
+        "disabled": true,
+        "rect": {
+          "x": 313,
+          "y": 712.046875,
+          "width": 115.046875,
+          "height": 36,
+          "top": 712.046875,
+          "right": 428.046875,
+          "bottom": 748.046875,
+          "left": 313
+        },
+        "centerHit": true,
+        "focused": false,
+        "color": "rgb(95, 104, 117)",
+        "bg": "rgb(238, 241, 244)",
+        "opacity": "0.72",
+        "fontSize": "13px",
+        "fontWeight": "650",
+        "lineHeight": "20.4286px",
+        "outline": "rgb(95, 104, 117) none 3px",
+        "shadow": "none"
+      },
+      {
+        "tag": "INPUT",
+        "name": "审批人",
+        "type": "search",
+        "value": "",
+        "disabled": true,
+        "rect": {
+          "x": 324,
+          "y": 787.046875,
+          "width": 389,
+          "height": 26,
+          "top": 787.046875,
+          "right": 713,
+          "bottom": 813.046875,
+          "left": 324
+        },
+        "centerHit": false,
+        "focused": false,
+        "color": "rgba(0, 0, 0, 0.88)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "fontSize": "13px",
+        "fontWeight": "650",
+        "lineHeight": "20px",
+        "outline": "rgba(0, 0, 0, 0.88) none 0px",
+        "shadow": "none"
+      },
+      {
+        "tag": "INPUT",
+        "name": "",
+        "type": "date",
+        "value": "2026-11-12",
+        "disabled": false,
+        "rect": {
+          "x": 758,
+          "y": 782.046875,
+          "width": 429,
+          "height": 36,
+          "top": 782.046875,
+          "right": 1187,
+          "bottom": 818.046875,
+          "left": 758
+        },
+        "centerHit": false,
+        "focused": false,
+        "color": "rgb(32, 36, 44)",
+        "bg": "rgb(255, 255, 255)",
+        "opacity": "1",
+        "fontSize": "13px",
+        "fontWeight": "650",
+        "lineHeight": "20px",
+        "outline": "rgb(32, 36, 44) none 3px",
+        "shadow": "none"
+      },
+      {
+        "tag": "BUTTON",
+        "name": "审批入库",
+        "type": "submit",
+        "value": "",
+        "disabled": true,
+        "rect": {
+          "x": 313,
+          "y": 834.046875,
+          "width": 115.046875,
+          "height": 36,
+          "top": 834.046875,
+          "right": 428.046875,
+          "bottom": 870.046875,
+          "left": 313
+        },
+        "centerHit": false,
+        "focused": false,
+        "color": "rgba(255, 255, 255, 0.65)",
+        "bg": "rgb(49, 91, 214)",
+        "opacity": "0.72",
+        "fontSize": "13px",
+        "fontWeight": "650",
+        "lineHeight": "20.4286px",
+        "outline": "rgba(255, 255, 255, 0.65) none 3px",
+        "shadow": "none"
+      }
+    ],
+    "tables": [],
+    "texts": [
+      {
+        "tag": "DIV",
+        "text": "入库单生成和审批",
+        "disabled": false,
+        "rect": {
+          "x": 312,
+          "y": 62.8984375,
+          "width": 876,
+          "height": 21.4453125,
+          "top": 62.8984375,
+          "right": 1188,
+          "bottom": 84.34375,
+          "left": 312
+        },
+        "color": "rgb(26, 36, 32)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "fontSize": "14.3px",
+        "fontWeight": "850",
+        "lineHeight": "21.45px",
+        "outline": "rgb(26, 36, 32) none 3px",
+        "shadow": "none",
+        "ancestors": [
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgb(255, 255, 255)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgb(244, 246, 248)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgb(245, 247, 250)",
+            "opacity": "1"
+          }
+        ]
+      },
+      {
+        "tag": "H2",
+        "text": "入库登记",
+        "disabled": false,
+        "rect": {
+          "x": 339,
+          "y": 125.34375,
+          "width": 73.375,
+          "height": 26,
+          "top": 125.34375,
+          "right": 412.375,
+          "bottom": 151.34375,
+          "left": 339
+        },
+        "color": "rgb(32, 36, 44)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "fontSize": "18px",
+        "fontWeight": "650",
+        "lineHeight": "26px",
+        "outline": "rgb(32, 36, 44) none 3px",
+        "shadow": "none",
+        "ancestors": [
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgb(255, 255, 255)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgb(244, 246, 248)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgb(245, 247, 250)",
+            "opacity": "1"
+          }
+        ]
+      },
+      {
+        "tag": "DIV",
+        "text": "从入库计划生成",
+        "disabled": false,
+        "rect": {
+          "x": 312,
+          "y": 171.34375,
+          "width": 876,
+          "height": 29.8515625,
+          "top": 171.34375,
+          "right": 1188,
+          "bottom": 201.1953125,
+          "left": 312
+        },
+        "color": "rgb(49, 91, 214)",
+        "bg": "color(srgb 0.935373 0.948549 0.987137)",
+        "opacity": "1",
+        "fontSize": "12px",
+        "fontWeight": "820",
+        "lineHeight": "18.8571px",
+        "outline": "rgb(49, 91, 214) none 3px",
+        "shadow": "none",
+        "ancestors": [
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgb(255, 255, 255)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgb(244, 246, 248)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgb(245, 247, 250)",
+            "opacity": "1"
+          }
+        ]
+      },
+      {
+        "tag": "LABEL",
+        "text": "采购订单号",
+        "disabled": false,
+        "rect": {
+          "x": 312,
+          "y": 227.1953125,
+          "width": 876,
+          "height": 58,
+          "top": 227.1953125,
+          "right": 1188,
+          "bottom": 285.1953125,
+          "left": 312
+        },
+        "color": "rgb(95, 104, 117)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "fontSize": "12px",
+        "fontWeight": "650",
+        "lineHeight": "18px",
+        "outline": "rgb(95, 104, 117) none 3px",
+        "shadow": "none",
+        "ancestors": [
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgb(255, 255, 255)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgb(244, 246, 248)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgb(245, 247, 250)",
+            "opacity": "1"
+          }
+        ]
+      },
+      {
+        "tag": "DIV",
+        "text": "PC-HR36RU",
+        "disabled": false,
+        "rect": {
+          "x": 323,
+          "y": 254.1953125,
+          "width": 836,
+          "height": 26,
+          "top": 254.1953125,
+          "right": 1159,
+          "bottom": 280.1953125,
+          "left": 323
+        },
+        "color": "rgba(0, 0, 0, 0.88)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "fontSize": "13px",
+        "fontWeight": "650",
+        "lineHeight": "20px",
+        "outline": "rgba(0, 0, 0, 0.88) none 3px",
+        "shadow": "none",
+        "ancestors": [
+          {
+            "bg": "rgb(255, 255, 255)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgb(255, 255, 255)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgb(244, 246, 248)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgb(245, 247, 250)",
+            "opacity": "1"
+          }
+        ]
+      },
+      {
+        "tag": "LABEL",
+        "text": "入库单",
+        "disabled": false,
+        "rect": {
+          "x": 312,
+          "y": 297.1953125,
+          "width": 876,
+          "height": 58,
+          "top": 297.1953125,
+          "right": 1188,
+          "bottom": 355.1953125,
+          "left": 312
+        },
+        "color": "rgb(95, 104, 117)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "fontSize": "12px",
+        "fontWeight": "650",
+        "lineHeight": "18px",
+        "outline": "rgb(95, 104, 117) none 3px",
+        "shadow": "none",
+        "ancestors": [
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgb(255, 255, 255)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgb(244, 246, 248)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgb(245, 247, 250)",
+            "opacity": "1"
+          }
+        ]
+      },
+      {
+        "tag": "LABEL",
+        "text": "入库模式",
+        "disabled": false,
+        "rect": {
+          "x": 312,
+          "y": 367.1953125,
+          "width": 430,
+          "height": 58,
+          "top": 367.1953125,
+          "right": 742,
+          "bottom": 425.1953125,
+          "left": 312
+        },
+        "color": "rgb(95, 104, 117)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "fontSize": "12px",
+        "fontWeight": "650",
+        "lineHeight": "18px",
+        "outline": "rgb(95, 104, 117) none 3px",
+        "shadow": "none",
+        "ancestors": [
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgb(255, 255, 255)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgb(244, 246, 248)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgb(245, 247, 250)",
+            "opacity": "1"
+          }
+        ]
+      },
+      {
+        "tag": "DIV",
+        "text": "正式入库",
+        "disabled": false,
+        "rect": {
+          "x": 323,
+          "y": 394.1953125,
+          "width": 390,
+          "height": 26,
+          "top": 394.1953125,
+          "right": 713,
+          "bottom": 420.1953125,
+          "left": 323
+        },
+        "color": "rgba(0, 0, 0, 0.88)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "fontSize": "13px",
+        "fontWeight": "650",
+        "lineHeight": "20px",
+        "outline": "rgba(0, 0, 0, 0.88) none 3px",
+        "shadow": "none",
+        "ancestors": [
+          {
+            "bg": "rgb(255, 255, 255)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgb(255, 255, 255)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgb(244, 246, 248)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgb(245, 247, 250)",
+            "opacity": "1"
+          }
+        ]
+      },
+      {
+        "tag": "LABEL",
+        "text": "入库日期",
+        "disabled": false,
+        "rect": {
+          "x": 758,
+          "y": 367.1953125,
+          "width": 430,
+          "height": 58,
+          "top": 367.1953125,
+          "right": 1188,
+          "bottom": 425.1953125,
+          "left": 758
+        },
+        "color": "rgb(95, 104, 117)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "fontSize": "12px",
+        "fontWeight": "650",
+        "lineHeight": "18px",
+        "outline": "rgb(95, 104, 117) none 3px",
+        "shadow": "none",
+        "ancestors": [
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgb(255, 255, 255)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgb(244, 246, 248)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgb(245, 247, 250)",
+            "opacity": "1"
+          }
+        ]
+      },
+      {
+        "tag": "LABEL",
+        "text": "仓库",
+        "disabled": false,
+        "rect": {
+          "x": 312,
+          "y": 437.1953125,
+          "width": 430,
+          "height": 58,
+          "top": 437.1953125,
+          "right": 742,
+          "bottom": 495.1953125,
+          "left": 312
+        },
+        "color": "rgb(95, 104, 117)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "fontSize": "12px",
+        "fontWeight": "650",
+        "lineHeight": "18px",
+        "outline": "rgb(95, 104, 117) none 3px",
+        "shadow": "none",
+        "ancestors": [
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgb(255, 255, 255)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgb(244, 246, 248)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgb(245, 247, 250)",
+            "opacity": "1"
+          }
+        ]
+      },
+      {
+        "tag": "SPAN",
+        "text": "工厂",
+        "disabled": false,
+        "rect": {
+          "x": 312,
+          "y": 437.1953125,
+          "width": 0,
+          "height": 0,
+          "top": 437.1953125,
+          "right": 312,
+          "bottom": 437.1953125,
+          "left": 312
+        },
+        "color": "rgb(95, 104, 117)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "opacity": "0",
+        "fontSize": "12px",
+        "fontWeight": "650",
+        "lineHeight": "18px",
+        "outline": "rgb(95, 104, 117) none 3px",
+        "shadow": "none",
+        "ancestors": [
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgb(255, 255, 255)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgb(244, 246, 248)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgb(245, 247, 250)",
+            "opacity": "1"
+          }
+        ]
+      },
+      {
+        "tag": "DIV",
+        "text": "工厂",
+        "disabled": false,
+        "rect": {
+          "x": 323,
+          "y": 463.1953125,
+          "width": 390,
+          "height": 26,
+          "top": 463.1953125,
+          "right": 713,
+          "bottom": 489.1953125,
+          "left": 323
+        },
+        "color": "rgba(0, 0, 0, 0.88)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "fontSize": "13px",
+        "fontWeight": "650",
+        "lineHeight": "20px",
+        "outline": "rgba(0, 0, 0, 0.88) none 3px",
+        "shadow": "none",
+        "ancestors": [
+          {
+            "bg": "rgb(255, 255, 255)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgb(255, 255, 255)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgb(244, 246, 248)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgb(245, 247, 250)",
+            "opacity": "1"
+          }
+        ]
+      },
+      {
+        "tag": "LABEL",
+        "text": "库位",
+        "disabled": false,
+        "rect": {
+          "x": 758,
+          "y": 437.1953125,
+          "width": 430,
+          "height": 58,
+          "top": 437.1953125,
+          "right": 1188,
+          "bottom": 495.1953125,
+          "left": 758
+        },
+        "color": "rgb(95, 104, 117)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "fontSize": "12px",
+        "fontWeight": "650",
+        "lineHeight": "18px",
+        "outline": "rgb(95, 104, 117) none 3px",
+        "shadow": "none",
+        "ancestors": [
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgb(255, 255, 255)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgb(244, 246, 248)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgb(245, 247, 250)",
+            "opacity": "1"
+          }
+        ]
+      },
+      {
+        "tag": "LABEL",
+        "text": "经办人",
+        "disabled": false,
+        "rect": {
+          "x": 312,
+          "y": 507.1953125,
+          "width": 876,
+          "height": 58,
+          "top": 507.1953125,
+          "right": 1188,
+          "bottom": 565.1953125,
+          "left": 312
+        },
+        "color": "rgb(95, 104, 117)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "fontSize": "12px",
+        "fontWeight": "650",
+        "lineHeight": "18px",
+        "outline": "rgb(95, 104, 117) none 3px",
+        "shadow": "none",
+        "ancestors": [
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgb(255, 255, 255)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgb(244, 246, 248)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgb(245, 247, 250)",
+            "opacity": "1"
+          }
+        ]
+      },
+      {
+        "tag": "SPAN",
+        "text": "生成入库单",
+        "disabled": true,
+        "rect": {
+          "x": 355,
+          "y": 588.984375,
+          "width": 66.3046875,
+          "height": 20.421875,
+          "top": 588.984375,
+          "right": 421.3046875,
+          "bottom": 609.40625,
+          "left": 355
+        },
+        "color": "rgb(255, 255, 255)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "fontSize": "13px",
+        "fontWeight": "650",
+        "lineHeight": "20.4286px",
+        "outline": "rgb(255, 255, 255) none 3px",
+        "shadow": "none",
+        "ancestors": [
+          {
+            "bg": "rgb(49, 91, 214)",
+            "opacity": "0.72"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgb(255, 255, 255)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgb(244, 246, 248)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgb(245, 247, 250)",
+            "opacity": "1"
+          }
+        ]
+      },
+      {
+        "tag": "DIV",
+        "text": "提交和审批",
+        "disabled": false,
+        "rect": {
+          "x": 313,
+          "y": 652.1953125,
+          "width": 874,
+          "height": 29.8515625,
+          "top": 652.1953125,
+          "right": 1187,
+          "bottom": 682.046875,
+          "left": 313
+        },
+        "color": "rgb(49, 91, 214)",
+        "bg": "color(srgb 0.935373 0.948549 0.987137)",
+        "opacity": "1",
+        "fontSize": "12px",
+        "fontWeight": "820",
+        "lineHeight": "18.8571px",
+        "outline": "rgb(49, 91, 214) none 3px",
+        "shadow": "none",
+        "ancestors": [
+          {
+            "bg": "rgb(247, 248, 250)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgb(255, 255, 255)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgb(244, 246, 248)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgb(245, 247, 250)",
+            "opacity": "1"
+          }
+        ]
+      },
+      {
+        "tag": "SPAN",
+        "text": "提交审批",
+        "disabled": true,
+        "rect": {
+          "x": 356,
+          "y": 719.8359375,
+          "width": 53.046875,
+          "height": 20.421875,
+          "top": 719.8359375,
+          "right": 409.046875,
+          "bottom": 740.2578125,
+          "left": 356
+        },
+        "color": "rgb(95, 104, 117)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "fontSize": "13px",
+        "fontWeight": "650",
+        "lineHeight": "20.4286px",
+        "outline": "rgb(95, 104, 117) none 3px",
+        "shadow": "none",
+        "ancestors": [
+          {
+            "bg": "rgb(238, 241, 244)",
+            "opacity": "0.72"
+          },
+          {
+            "bg": "rgb(247, 248, 250)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgb(255, 255, 255)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgb(244, 246, 248)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgb(245, 247, 250)",
+            "opacity": "1"
+          }
+        ]
+      },
+      {
+        "tag": "LABEL",
+        "text": "审批人",
+        "disabled": false,
+        "rect": {
+          "x": 313,
+          "y": 760.046875,
+          "width": 429,
+          "height": 58,
+          "top": 760.046875,
+          "right": 742,
+          "bottom": 818.046875,
+          "left": 313
+        },
+        "color": "rgb(95, 104, 117)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "fontSize": "12px",
+        "fontWeight": "650",
+        "lineHeight": "18px",
+        "outline": "rgb(95, 104, 117) none 3px",
+        "shadow": "none",
+        "ancestors": [
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgb(247, 248, 250)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgb(255, 255, 255)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgb(244, 246, 248)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgb(245, 247, 250)",
+            "opacity": "1"
+          }
+        ]
+      },
+      {
+        "tag": "DIV",
+        "text": "演示业务主管 / demo / 业务部",
+        "disabled": true,
+        "rect": {
+          "x": 324,
+          "y": 787.046875,
+          "width": 389,
+          "height": 26,
+          "top": 787.046875,
+          "right": 713,
+          "bottom": 813.046875,
+          "left": 324
+        },
+        "color": "rgb(104, 112, 125)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "fontSize": "13px",
+        "fontWeight": "650",
+        "lineHeight": "20px",
+        "outline": "rgb(104, 112, 125) none 3px",
+        "shadow": "none",
+        "ancestors": [
+          {
+            "bg": "rgb(255, 255, 255)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgb(247, 248, 250)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgb(255, 255, 255)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgb(244, 246, 248)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgb(245, 247, 250)",
+            "opacity": "1"
+          }
+        ]
+      },
+      {
+        "tag": "LABEL",
+        "text": "审批日期",
+        "disabled": false,
+        "rect": {
+          "x": 758,
+          "y": 760.046875,
+          "width": 429,
+          "height": 58,
+          "top": 760.046875,
+          "right": 1187,
+          "bottom": 818.046875,
+          "left": 758
+        },
+        "color": "rgb(95, 104, 117)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "fontSize": "12px",
+        "fontWeight": "650",
+        "lineHeight": "18px",
+        "outline": "rgb(95, 104, 117) none 3px",
+        "shadow": "none",
+        "ancestors": [
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgb(247, 248, 250)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgb(255, 255, 255)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgb(244, 246, 248)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgb(245, 247, 250)",
+            "opacity": "1"
+          }
+        ]
+      },
+      {
+        "tag": "SPAN",
+        "text": "审批入库",
+        "disabled": true,
+        "rect": {
+          "x": 356,
+          "y": 841.8359375,
+          "width": 53.046875,
+          "height": 20.421875,
+          "top": 841.8359375,
+          "right": 409.046875,
+          "bottom": 862.2578125,
+          "left": 356
+        },
+        "color": "rgba(255, 255, 255, 0.65)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "opacity": "1",
+        "fontSize": "13px",
+        "fontWeight": "650",
+        "lineHeight": "20.4286px",
+        "outline": "rgba(255, 255, 255, 0.65) none 3px",
+        "shadow": "none",
+        "ancestors": [
+          {
+            "bg": "rgb(49, 91, 214)",
+            "opacity": "0.72"
+          },
+          {
+            "bg": "rgb(247, 248, 250)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgb(255, 255, 255)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgba(0, 0, 0, 0)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgb(244, 246, 248)",
+            "opacity": "1"
+          },
+          {
+            "bg": "rgb(245, 247, 250)",
+            "opacity": "1"
+          }
+        ]
+      }
+    ]
+  }
+]

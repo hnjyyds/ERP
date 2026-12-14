@@ -1,9 +1,9 @@
 {
   "status": "in_progress",
-  "space": 17,
+  "space": 5,
   "page": "p1",
   "ownership": "user",
-  "deployed_bundle": "index-D-5ce3kW.js",
+  "deployed_bundle": "index-QRvSyCSn.js",
   "next_image_built_not_deployed": null,
   "completed_datasets": {
     "workspace-before.json": 93,
@@ -32,7 +32,7 @@
     "未授权写入/审批/资金库存/权限和其他角色流程"
   ],
   "business_submissions": 2,
-  "uncommitted": true,
+  "uncommitted": false,
   "tests": {
     "latest_full": {
       "files": 58,
@@ -46,7 +46,7 @@
       "log": "card-count-tests.log"
     }
   },
-  "current_activity": "图片只读预览完成，商品详情查询串修复已复验；原三批尚未完成",
+  "current_activity": "三处原失败修复并复验通过，财务八表三档通过，整项待测1566",
   "defect_extensions": {
     "Q1207-01": "工作台5路由/财务概览2路由/待办2人员选择读取失败",
     "Q1207-02": "日程日期状态备注、公告正文、快捷入口、通知徽标、人员附属信息对比度",
@@ -65,6 +65,7 @@
     "authorized_shortcut_deletes": 1,
     "shortcut_net_change": 0
   },
-  "latest_report": "../../UIQA-20261210/images/验收报告.md",
-  "login_verified_at": "2026-12-10"
+  "latest_report": "../../UIQA-20261214/norm-500/finance-retest/复验报告.md",
+  "login_verified_at": "2026-12-10",
+  "latest_scenario_rows": 500
 }

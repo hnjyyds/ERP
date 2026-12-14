@@ -1,0 +1,4660 @@
+{
+  "pages": [
+    {
+      "page": "商品资料",
+      "route": "/masterdata/products"
+    },
+    {
+      "page": "供应商资料",
+      "route": "/masterdata/suppliers"
+    },
+    {
+      "page": "客户资料",
+      "route": "/masterdata/customers"
+    },
+    {
+      "page": "合作伙伴",
+      "route": "/masterdata/partners"
+    },
+    {
+      "page": "单证资料",
+      "route": "/masterdata/document-parties"
+    },
+    {
+      "page": "出口合同",
+      "route": "/sales/contracts"
+    },
+    {
+      "page": "采购合同",
+      "route": "/purchase/contracts"
+    },
+    {
+      "page": "出口报价",
+      "route": "/sales/quotations"
+    },
+    {
+      "page": "出货明细",
+      "route": "/sales/shipments"
+    },
+    {
+      "page": "采购询价",
+      "route": "/purchase/inquiries"
+    },
+    {
+      "page": "开票通知",
+      "route": "/purchase/invoice-notices"
+    },
+    {
+      "page": "QC 中心",
+      "route": "/quality/inspections"
+    },
+    {
+      "page": "我的 QC 任务",
+      "route": "/quality/tasks"
+    },
+    {
+      "page": "跟单中心",
+      "route": "/purchase/followup"
+    },
+    {
+      "page": "样品登记",
+      "route": "/sample/records"
+    },
+    {
+      "page": "打样管理",
+      "route": "/sample/requests"
+    },
+    {
+      "page": "寄样管理",
+      "route": "/sample/deliveries"
+    },
+    {
+      "page": "入仓",
+      "route": "/warehouse/inbound-orders"
+    },
+    {
+      "page": "入库计划",
+      "route": "/warehouse/inbound-plans"
+    },
+    {
+      "page": "出库计划",
+      "route": "/warehouse/outbound-plans"
+    },
+    {
+      "page": "货物出库",
+      "route": "/warehouse/outbound-orders"
+    },
+    {
+      "page": "库存盘点",
+      "route": "/warehouse/stocktakes"
+    },
+    {
+      "page": "工作台",
+      "route": "/"
+    },
+    {
+      "page": "财务摘要父入口",
+      "route": "/finance"
+    },
+    {
+      "page": "经营总览",
+      "route": "/finance/overview"
+    },
+    {
+      "page": "收款管理",
+      "route": "/finance/receipts"
+    },
+    {
+      "page": "付款管理",
+      "route": "/finance/payments"
+    },
+    {
+      "page": "付费管理",
+      "route": "/finance/fees"
+    },
+    {
+      "page": "核销退税",
+      "route": "/finance/tax"
+    },
+    {
+      "page": "杂费管理",
+      "route": "/finance/misc"
+    },
+    {
+      "page": "结算核算",
+      "route": "/finance/settlement"
+    },
+    {
+      "page": "报销管理",
+      "route": "/finance/reimbursements"
+    },
+    {
+      "page": "口岸数据",
+      "route": "/finance/port-data"
+    },
+    {
+      "page": "财务报表",
+      "route": "/finance/reports"
+    },
+    {
+      "page": "老板看板",
+      "route": "/reporting"
+    },
+    {
+      "page": "组织管理",
+      "route": "/organization/users"
+    },
+    {
+      "page": "MCP 接入",
+      "route": "/system/mcp"
+    },
+    {
+      "page": "审计日志",
+      "route": "/system/audit-logs"
+    },
+    {
+      "page": "待办工作区",
+      "route": "/workspace/todos"
+    },
+    {
+      "page": "日程工作区",
+      "route": "/workspace/schedules"
+    }
+  ],
+  "viewports": [
+    [
+      1440,
+      900
+    ],
+    [
+      1280,
+      720
+    ],
+    [
+      390,
+      844
+    ]
+  ],
+  "scenarios": [
+    {
+      "page": "商品资料",
+      "route": "/masterdata/products",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "A01-菜单导航与页头"
+    },
+    {
+      "page": "商品资料",
+      "route": "/masterdata/products",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "G01-滚动与整页横溢"
+    },
+    {
+      "page": "商品资料",
+      "route": "/masterdata/products",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "B04-首屏操作标签裁切"
+    },
+    {
+      "page": "商品资料",
+      "route": "/masterdata/products",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "G03-正反向焦点移动"
+    },
+    {
+      "page": "供应商资料",
+      "route": "/masterdata/suppliers",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "A01-菜单导航与页头"
+    },
+    {
+      "page": "供应商资料",
+      "route": "/masterdata/suppliers",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "G01-滚动与整页横溢"
+    },
+    {
+      "page": "供应商资料",
+      "route": "/masterdata/suppliers",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "B04-首屏操作标签裁切"
+    },
+    {
+      "page": "供应商资料",
+      "route": "/masterdata/suppliers",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "G03-正反向焦点移动"
+    },
+    {
+      "page": "客户资料",
+      "route": "/masterdata/customers",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "A01-菜单导航与页头"
+    },
+    {
+      "page": "客户资料",
+      "route": "/masterdata/customers",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "G01-滚动与整页横溢"
+    },
+    {
+      "page": "客户资料",
+      "route": "/masterdata/customers",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "B04-首屏操作标签裁切"
+    },
+    {
+      "page": "客户资料",
+      "route": "/masterdata/customers",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "G03-正反向焦点移动"
+    },
+    {
+      "page": "合作伙伴",
+      "route": "/masterdata/partners",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "A01-菜单导航与页头"
+    },
+    {
+      "page": "合作伙伴",
+      "route": "/masterdata/partners",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "G01-滚动与整页横溢"
+    },
+    {
+      "page": "合作伙伴",
+      "route": "/masterdata/partners",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "B04-首屏操作标签裁切"
+    },
+    {
+      "page": "合作伙伴",
+      "route": "/masterdata/partners",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "G03-正反向焦点移动"
+    },
+    {
+      "page": "单证资料",
+      "route": "/masterdata/document-parties",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "A01-菜单导航与页头"
+    },
+    {
+      "page": "单证资料",
+      "route": "/masterdata/document-parties",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "G01-滚动与整页横溢"
+    },
+    {
+      "page": "单证资料",
+      "route": "/masterdata/document-parties",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "B04-首屏操作标签裁切"
+    },
+    {
+      "page": "单证资料",
+      "route": "/masterdata/document-parties",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "G03-正反向焦点移动"
+    },
+    {
+      "page": "出口合同",
+      "route": "/sales/contracts",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "A01-菜单导航与页头"
+    },
+    {
+      "page": "出口合同",
+      "route": "/sales/contracts",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "G01-滚动与整页横溢"
+    },
+    {
+      "page": "出口合同",
+      "route": "/sales/contracts",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "B04-首屏操作标签裁切"
+    },
+    {
+      "page": "出口合同",
+      "route": "/sales/contracts",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "G03-正反向焦点移动"
+    },
+    {
+      "page": "采购合同",
+      "route": "/purchase/contracts",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "A01-菜单导航与页头"
+    },
+    {
+      "page": "采购合同",
+      "route": "/purchase/contracts",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "G01-滚动与整页横溢"
+    },
+    {
+      "page": "采购合同",
+      "route": "/purchase/contracts",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "B04-首屏操作标签裁切"
+    },
+    {
+      "page": "采购合同",
+      "route": "/purchase/contracts",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "G03-正反向焦点移动"
+    },
+    {
+      "page": "出口报价",
+      "route": "/sales/quotations",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "A01-菜单导航与页头"
+    },
+    {
+      "page": "出口报价",
+      "route": "/sales/quotations",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "G01-滚动与整页横溢"
+    },
+    {
+      "page": "出口报价",
+      "route": "/sales/quotations",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "B04-首屏操作标签裁切"
+    },
+    {
+      "page": "出口报价",
+      "route": "/sales/quotations",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "G03-正反向焦点移动"
+    },
+    {
+      "page": "出货明细",
+      "route": "/sales/shipments",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "A01-菜单导航与页头"
+    },
+    {
+      "page": "出货明细",
+      "route": "/sales/shipments",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "G01-滚动与整页横溢"
+    },
+    {
+      "page": "出货明细",
+      "route": "/sales/shipments",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "B04-首屏操作标签裁切"
+    },
+    {
+      "page": "出货明细",
+      "route": "/sales/shipments",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "G03-正反向焦点移动"
+    },
+    {
+      "page": "采购询价",
+      "route": "/purchase/inquiries",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "A01-菜单导航与页头"
+    },
+    {
+      "page": "采购询价",
+      "route": "/purchase/inquiries",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "G01-滚动与整页横溢"
+    },
+    {
+      "page": "采购询价",
+      "route": "/purchase/inquiries",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "B04-首屏操作标签裁切"
+    },
+    {
+      "page": "采购询价",
+      "route": "/purchase/inquiries",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "G03-正反向焦点移动"
+    },
+    {
+      "page": "开票通知",
+      "route": "/purchase/invoice-notices",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "A01-菜单导航与页头"
+    },
+    {
+      "page": "开票通知",
+      "route": "/purchase/invoice-notices",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "G01-滚动与整页横溢"
+    },
+    {
+      "page": "开票通知",
+      "route": "/purchase/invoice-notices",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "B04-首屏操作标签裁切"
+    },
+    {
+      "page": "开票通知",
+      "route": "/purchase/invoice-notices",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "G03-正反向焦点移动"
+    },
+    {
+      "page": "QC 中心",
+      "route": "/quality/inspections",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "A01-菜单导航与页头"
+    },
+    {
+      "page": "QC 中心",
+      "route": "/quality/inspections",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "G01-滚动与整页横溢"
+    },
+    {
+      "page": "QC 中心",
+      "route": "/quality/inspections",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "B04-首屏操作标签裁切"
+    },
+    {
+      "page": "QC 中心",
+      "route": "/quality/inspections",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "G03-正反向焦点移动"
+    },
+    {
+      "page": "我的 QC 任务",
+      "route": "/quality/tasks",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "A01-菜单导航与页头"
+    },
+    {
+      "page": "我的 QC 任务",
+      "route": "/quality/tasks",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "G01-滚动与整页横溢"
+    },
+    {
+      "page": "我的 QC 任务",
+      "route": "/quality/tasks",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "B04-首屏操作标签裁切"
+    },
+    {
+      "page": "我的 QC 任务",
+      "route": "/quality/tasks",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "G03-正反向焦点移动"
+    },
+    {
+      "page": "跟单中心",
+      "route": "/purchase/followup",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "A01-菜单导航与页头"
+    },
+    {
+      "page": "跟单中心",
+      "route": "/purchase/followup",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "G01-滚动与整页横溢"
+    },
+    {
+      "page": "跟单中心",
+      "route": "/purchase/followup",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "B04-首屏操作标签裁切"
+    },
+    {
+      "page": "跟单中心",
+      "route": "/purchase/followup",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "G03-正反向焦点移动"
+    },
+    {
+      "page": "样品登记",
+      "route": "/sample/records",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "A01-菜单导航与页头"
+    },
+    {
+      "page": "样品登记",
+      "route": "/sample/records",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "G01-滚动与整页横溢"
+    },
+    {
+      "page": "样品登记",
+      "route": "/sample/records",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "B04-首屏操作标签裁切"
+    },
+    {
+      "page": "样品登记",
+      "route": "/sample/records",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "G03-正反向焦点移动"
+    },
+    {
+      "page": "打样管理",
+      "route": "/sample/requests",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "A01-菜单导航与页头"
+    },
+    {
+      "page": "打样管理",
+      "route": "/sample/requests",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "G01-滚动与整页横溢"
+    },
+    {
+      "page": "打样管理",
+      "route": "/sample/requests",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "B04-首屏操作标签裁切"
+    },
+    {
+      "page": "打样管理",
+      "route": "/sample/requests",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "G03-正反向焦点移动"
+    },
+    {
+      "page": "寄样管理",
+      "route": "/sample/deliveries",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "A01-菜单导航与页头"
+    },
+    {
+      "page": "寄样管理",
+      "route": "/sample/deliveries",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "G01-滚动与整页横溢"
+    },
+    {
+      "page": "寄样管理",
+      "route": "/sample/deliveries",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "B04-首屏操作标签裁切"
+    },
+    {
+      "page": "寄样管理",
+      "route": "/sample/deliveries",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "G03-正反向焦点移动"
+    },
+    {
+      "page": "入仓",
+      "route": "/warehouse/inbound-orders",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "A01-菜单导航与页头"
+    },
+    {
+      "page": "入仓",
+      "route": "/warehouse/inbound-orders",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "G01-滚动与整页横溢"
+    },
+    {
+      "page": "入仓",
+      "route": "/warehouse/inbound-orders",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "B04-首屏操作标签裁切"
+    },
+    {
+      "page": "入仓",
+      "route": "/warehouse/inbound-orders",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "G03-正反向焦点移动"
+    },
+    {
+      "page": "入库计划",
+      "route": "/warehouse/inbound-plans",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "A01-菜单导航与页头"
+    },
+    {
+      "page": "入库计划",
+      "route": "/warehouse/inbound-plans",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "G01-滚动与整页横溢"
+    },
+    {
+      "page": "入库计划",
+      "route": "/warehouse/inbound-plans",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "B04-首屏操作标签裁切"
+    },
+    {
+      "page": "入库计划",
+      "route": "/warehouse/inbound-plans",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "G03-正反向焦点移动"
+    },
+    {
+      "page": "出库计划",
+      "route": "/warehouse/outbound-plans",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "A01-菜单导航与页头"
+    },
+    {
+      "page": "出库计划",
+      "route": "/warehouse/outbound-plans",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "G01-滚动与整页横溢"
+    },
+    {
+      "page": "出库计划",
+      "route": "/warehouse/outbound-plans",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "B04-首屏操作标签裁切"
+    },
+    {
+      "page": "出库计划",
+      "route": "/warehouse/outbound-plans",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "G03-正反向焦点移动"
+    },
+    {
+      "page": "货物出库",
+      "route": "/warehouse/outbound-orders",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "A01-菜单导航与页头"
+    },
+    {
+      "page": "货物出库",
+      "route": "/warehouse/outbound-orders",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "G01-滚动与整页横溢"
+    },
+    {
+      "page": "货物出库",
+      "route": "/warehouse/outbound-orders",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "B04-首屏操作标签裁切"
+    },
+    {
+      "page": "货物出库",
+      "route": "/warehouse/outbound-orders",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "G03-正反向焦点移动"
+    },
+    {
+      "page": "库存盘点",
+      "route": "/warehouse/stocktakes",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "A01-菜单导航与页头"
+    },
+    {
+      "page": "库存盘点",
+      "route": "/warehouse/stocktakes",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "G01-滚动与整页横溢"
+    },
+    {
+      "page": "库存盘点",
+      "route": "/warehouse/stocktakes",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "B04-首屏操作标签裁切"
+    },
+    {
+      "page": "库存盘点",
+      "route": "/warehouse/stocktakes",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "G03-正反向焦点移动"
+    },
+    {
+      "page": "工作台",
+      "route": "/",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "A01-菜单导航与页头"
+    },
+    {
+      "page": "工作台",
+      "route": "/",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "G01-滚动与整页横溢"
+    },
+    {
+      "page": "工作台",
+      "route": "/",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "B04-首屏操作标签裁切"
+    },
+    {
+      "page": "工作台",
+      "route": "/",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "G03-正反向焦点移动"
+    },
+    {
+      "page": "财务摘要父入口",
+      "route": "/finance",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "A01-菜单导航与页头"
+    },
+    {
+      "page": "财务摘要父入口",
+      "route": "/finance",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "G01-滚动与整页横溢"
+    },
+    {
+      "page": "财务摘要父入口",
+      "route": "/finance",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "B04-首屏操作标签裁切"
+    },
+    {
+      "page": "财务摘要父入口",
+      "route": "/finance",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "G03-正反向焦点移动"
+    },
+    {
+      "page": "经营总览",
+      "route": "/finance/overview",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "A01-菜单导航与页头"
+    },
+    {
+      "page": "经营总览",
+      "route": "/finance/overview",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "G01-滚动与整页横溢"
+    },
+    {
+      "page": "经营总览",
+      "route": "/finance/overview",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "B04-首屏操作标签裁切"
+    },
+    {
+      "page": "经营总览",
+      "route": "/finance/overview",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "G03-正反向焦点移动"
+    },
+    {
+      "page": "收款管理",
+      "route": "/finance/receipts",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "A01-菜单导航与页头"
+    },
+    {
+      "page": "收款管理",
+      "route": "/finance/receipts",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "G01-滚动与整页横溢"
+    },
+    {
+      "page": "收款管理",
+      "route": "/finance/receipts",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "B04-首屏操作标签裁切"
+    },
+    {
+      "page": "收款管理",
+      "route": "/finance/receipts",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "G03-正反向焦点移动"
+    },
+    {
+      "page": "付款管理",
+      "route": "/finance/payments",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "A01-菜单导航与页头"
+    },
+    {
+      "page": "付款管理",
+      "route": "/finance/payments",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "G01-滚动与整页横溢"
+    },
+    {
+      "page": "付款管理",
+      "route": "/finance/payments",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "B04-首屏操作标签裁切"
+    },
+    {
+      "page": "付款管理",
+      "route": "/finance/payments",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "G03-正反向焦点移动"
+    },
+    {
+      "page": "付费管理",
+      "route": "/finance/fees",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "A01-菜单导航与页头"
+    },
+    {
+      "page": "付费管理",
+      "route": "/finance/fees",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "G01-滚动与整页横溢"
+    },
+    {
+      "page": "付费管理",
+      "route": "/finance/fees",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "B04-首屏操作标签裁切"
+    },
+    {
+      "page": "付费管理",
+      "route": "/finance/fees",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "G03-正反向焦点移动"
+    },
+    {
+      "page": "核销退税",
+      "route": "/finance/tax",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "A01-菜单导航与页头"
+    },
+    {
+      "page": "核销退税",
+      "route": "/finance/tax",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "G01-滚动与整页横溢"
+    },
+    {
+      "page": "核销退税",
+      "route": "/finance/tax",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "B04-首屏操作标签裁切"
+    },
+    {
+      "page": "核销退税",
+      "route": "/finance/tax",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "G03-正反向焦点移动"
+    },
+    {
+      "page": "杂费管理",
+      "route": "/finance/misc",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "A01-菜单导航与页头"
+    },
+    {
+      "page": "杂费管理",
+      "route": "/finance/misc",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "G01-滚动与整页横溢"
+    },
+    {
+      "page": "杂费管理",
+      "route": "/finance/misc",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "B04-首屏操作标签裁切"
+    },
+    {
+      "page": "杂费管理",
+      "route": "/finance/misc",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "G03-正反向焦点移动"
+    },
+    {
+      "page": "结算核算",
+      "route": "/finance/settlement",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "A01-菜单导航与页头"
+    },
+    {
+      "page": "结算核算",
+      "route": "/finance/settlement",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "G01-滚动与整页横溢"
+    },
+    {
+      "page": "结算核算",
+      "route": "/finance/settlement",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "B04-首屏操作标签裁切"
+    },
+    {
+      "page": "结算核算",
+      "route": "/finance/settlement",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "G03-正反向焦点移动"
+    },
+    {
+      "page": "报销管理",
+      "route": "/finance/reimbursements",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "A01-菜单导航与页头"
+    },
+    {
+      "page": "报销管理",
+      "route": "/finance/reimbursements",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "G01-滚动与整页横溢"
+    },
+    {
+      "page": "报销管理",
+      "route": "/finance/reimbursements",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "B04-首屏操作标签裁切"
+    },
+    {
+      "page": "报销管理",
+      "route": "/finance/reimbursements",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "G03-正反向焦点移动"
+    },
+    {
+      "page": "口岸数据",
+      "route": "/finance/port-data",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "A01-菜单导航与页头"
+    },
+    {
+      "page": "口岸数据",
+      "route": "/finance/port-data",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "G01-滚动与整页横溢"
+    },
+    {
+      "page": "口岸数据",
+      "route": "/finance/port-data",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "B04-首屏操作标签裁切"
+    },
+    {
+      "page": "口岸数据",
+      "route": "/finance/port-data",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "G03-正反向焦点移动"
+    },
+    {
+      "page": "财务报表",
+      "route": "/finance/reports",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "A01-菜单导航与页头"
+    },
+    {
+      "page": "财务报表",
+      "route": "/finance/reports",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "G01-滚动与整页横溢"
+    },
+    {
+      "page": "财务报表",
+      "route": "/finance/reports",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "B04-首屏操作标签裁切"
+    },
+    {
+      "page": "财务报表",
+      "route": "/finance/reports",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "G03-正反向焦点移动"
+    },
+    {
+      "page": "老板看板",
+      "route": "/reporting",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "A01-菜单导航与页头"
+    },
+    {
+      "page": "老板看板",
+      "route": "/reporting",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "G01-滚动与整页横溢"
+    },
+    {
+      "page": "老板看板",
+      "route": "/reporting",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "B04-首屏操作标签裁切"
+    },
+    {
+      "page": "老板看板",
+      "route": "/reporting",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "G03-正反向焦点移动"
+    },
+    {
+      "page": "组织管理",
+      "route": "/organization/users",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "A01-菜单导航与页头"
+    },
+    {
+      "page": "组织管理",
+      "route": "/organization/users",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "G01-滚动与整页横溢"
+    },
+    {
+      "page": "组织管理",
+      "route": "/organization/users",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "B04-首屏操作标签裁切"
+    },
+    {
+      "page": "组织管理",
+      "route": "/organization/users",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "G03-正反向焦点移动"
+    },
+    {
+      "page": "MCP 接入",
+      "route": "/system/mcp",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "A01-菜单导航与页头"
+    },
+    {
+      "page": "MCP 接入",
+      "route": "/system/mcp",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "G01-滚动与整页横溢"
+    },
+    {
+      "page": "MCP 接入",
+      "route": "/system/mcp",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "B04-首屏操作标签裁切"
+    },
+    {
+      "page": "MCP 接入",
+      "route": "/system/mcp",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "G03-正反向焦点移动"
+    },
+    {
+      "page": "审计日志",
+      "route": "/system/audit-logs",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "A01-菜单导航与页头"
+    },
+    {
+      "page": "审计日志",
+      "route": "/system/audit-logs",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "G01-滚动与整页横溢"
+    },
+    {
+      "page": "审计日志",
+      "route": "/system/audit-logs",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "B04-首屏操作标签裁切"
+    },
+    {
+      "page": "审计日志",
+      "route": "/system/audit-logs",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "G03-正反向焦点移动"
+    },
+    {
+      "page": "待办工作区",
+      "route": "/workspace/todos",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "A01-菜单导航与页头"
+    },
+    {
+      "page": "待办工作区",
+      "route": "/workspace/todos",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "G01-滚动与整页横溢"
+    },
+    {
+      "page": "待办工作区",
+      "route": "/workspace/todos",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "B04-首屏操作标签裁切"
+    },
+    {
+      "page": "待办工作区",
+      "route": "/workspace/todos",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "G03-正反向焦点移动"
+    },
+    {
+      "page": "日程工作区",
+      "route": "/workspace/schedules",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "A01-菜单导航与页头"
+    },
+    {
+      "page": "日程工作区",
+      "route": "/workspace/schedules",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "G01-滚动与整页横溢"
+    },
+    {
+      "page": "日程工作区",
+      "route": "/workspace/schedules",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "B04-首屏操作标签裁切"
+    },
+    {
+      "page": "日程工作区",
+      "route": "/workspace/schedules",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "G03-正反向焦点移动"
+    },
+    {
+      "page": "商品资料",
+      "route": "/masterdata/products",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "A01-菜单导航与页头"
+    },
+    {
+      "page": "商品资料",
+      "route": "/masterdata/products",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "G01-滚动与整页横溢"
+    },
+    {
+      "page": "商品资料",
+      "route": "/masterdata/products",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "B04-首屏操作标签裁切"
+    },
+    {
+      "page": "商品资料",
+      "route": "/masterdata/products",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "G03-正反向焦点移动"
+    },
+    {
+      "page": "供应商资料",
+      "route": "/masterdata/suppliers",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "A01-菜单导航与页头"
+    },
+    {
+      "page": "供应商资料",
+      "route": "/masterdata/suppliers",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "G01-滚动与整页横溢"
+    },
+    {
+      "page": "供应商资料",
+      "route": "/masterdata/suppliers",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "B04-首屏操作标签裁切"
+    },
+    {
+      "page": "供应商资料",
+      "route": "/masterdata/suppliers",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "G03-正反向焦点移动"
+    },
+    {
+      "page": "客户资料",
+      "route": "/masterdata/customers",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "A01-菜单导航与页头"
+    },
+    {
+      "page": "客户资料",
+      "route": "/masterdata/customers",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "G01-滚动与整页横溢"
+    },
+    {
+      "page": "客户资料",
+      "route": "/masterdata/customers",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "B04-首屏操作标签裁切"
+    },
+    {
+      "page": "客户资料",
+      "route": "/masterdata/customers",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "G03-正反向焦点移动"
+    },
+    {
+      "page": "合作伙伴",
+      "route": "/masterdata/partners",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "A01-菜单导航与页头"
+    },
+    {
+      "page": "合作伙伴",
+      "route": "/masterdata/partners",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "G01-滚动与整页横溢"
+    },
+    {
+      "page": "合作伙伴",
+      "route": "/masterdata/partners",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "B04-首屏操作标签裁切"
+    },
+    {
+      "page": "合作伙伴",
+      "route": "/masterdata/partners",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "G03-正反向焦点移动"
+    },
+    {
+      "page": "单证资料",
+      "route": "/masterdata/document-parties",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "A01-菜单导航与页头"
+    },
+    {
+      "page": "单证资料",
+      "route": "/masterdata/document-parties",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "G01-滚动与整页横溢"
+    },
+    {
+      "page": "单证资料",
+      "route": "/masterdata/document-parties",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "B04-首屏操作标签裁切"
+    },
+    {
+      "page": "单证资料",
+      "route": "/masterdata/document-parties",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "G03-正反向焦点移动"
+    },
+    {
+      "page": "出口合同",
+      "route": "/sales/contracts",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "A01-菜单导航与页头"
+    },
+    {
+      "page": "出口合同",
+      "route": "/sales/contracts",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "G01-滚动与整页横溢"
+    },
+    {
+      "page": "出口合同",
+      "route": "/sales/contracts",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "B04-首屏操作标签裁切"
+    },
+    {
+      "page": "出口合同",
+      "route": "/sales/contracts",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "G03-正反向焦点移动"
+    },
+    {
+      "page": "采购合同",
+      "route": "/purchase/contracts",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "A01-菜单导航与页头"
+    },
+    {
+      "page": "采购合同",
+      "route": "/purchase/contracts",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "G01-滚动与整页横溢"
+    },
+    {
+      "page": "采购合同",
+      "route": "/purchase/contracts",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "B04-首屏操作标签裁切"
+    },
+    {
+      "page": "采购合同",
+      "route": "/purchase/contracts",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "G03-正反向焦点移动"
+    },
+    {
+      "page": "出口报价",
+      "route": "/sales/quotations",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "A01-菜单导航与页头"
+    },
+    {
+      "page": "出口报价",
+      "route": "/sales/quotations",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "G01-滚动与整页横溢"
+    },
+    {
+      "page": "出口报价",
+      "route": "/sales/quotations",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "B04-首屏操作标签裁切"
+    },
+    {
+      "page": "出口报价",
+      "route": "/sales/quotations",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "G03-正反向焦点移动"
+    },
+    {
+      "page": "出货明细",
+      "route": "/sales/shipments",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "A01-菜单导航与页头"
+    },
+    {
+      "page": "出货明细",
+      "route": "/sales/shipments",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "G01-滚动与整页横溢"
+    },
+    {
+      "page": "出货明细",
+      "route": "/sales/shipments",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "B04-首屏操作标签裁切"
+    },
+    {
+      "page": "出货明细",
+      "route": "/sales/shipments",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "G03-正反向焦点移动"
+    },
+    {
+      "page": "采购询价",
+      "route": "/purchase/inquiries",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "A01-菜单导航与页头"
+    },
+    {
+      "page": "采购询价",
+      "route": "/purchase/inquiries",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "G01-滚动与整页横溢"
+    },
+    {
+      "page": "采购询价",
+      "route": "/purchase/inquiries",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "B04-首屏操作标签裁切"
+    },
+    {
+      "page": "采购询价",
+      "route": "/purchase/inquiries",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "G03-正反向焦点移动"
+    },
+    {
+      "page": "开票通知",
+      "route": "/purchase/invoice-notices",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "A01-菜单导航与页头"
+    },
+    {
+      "page": "开票通知",
+      "route": "/purchase/invoice-notices",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "G01-滚动与整页横溢"
+    },
+    {
+      "page": "开票通知",
+      "route": "/purchase/invoice-notices",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "B04-首屏操作标签裁切"
+    },
+    {
+      "page": "开票通知",
+      "route": "/purchase/invoice-notices",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "G03-正反向焦点移动"
+    },
+    {
+      "page": "QC 中心",
+      "route": "/quality/inspections",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "A01-菜单导航与页头"
+    },
+    {
+      "page": "QC 中心",
+      "route": "/quality/inspections",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "G01-滚动与整页横溢"
+    },
+    {
+      "page": "QC 中心",
+      "route": "/quality/inspections",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "B04-首屏操作标签裁切"
+    },
+    {
+      "page": "QC 中心",
+      "route": "/quality/inspections",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "G03-正反向焦点移动"
+    },
+    {
+      "page": "我的 QC 任务",
+      "route": "/quality/tasks",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "A01-菜单导航与页头"
+    },
+    {
+      "page": "我的 QC 任务",
+      "route": "/quality/tasks",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "G01-滚动与整页横溢"
+    },
+    {
+      "page": "我的 QC 任务",
+      "route": "/quality/tasks",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "B04-首屏操作标签裁切"
+    },
+    {
+      "page": "我的 QC 任务",
+      "route": "/quality/tasks",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "G03-正反向焦点移动"
+    },
+    {
+      "page": "跟单中心",
+      "route": "/purchase/followup",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "A01-菜单导航与页头"
+    },
+    {
+      "page": "跟单中心",
+      "route": "/purchase/followup",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "G01-滚动与整页横溢"
+    },
+    {
+      "page": "跟单中心",
+      "route": "/purchase/followup",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "B04-首屏操作标签裁切"
+    },
+    {
+      "page": "跟单中心",
+      "route": "/purchase/followup",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "G03-正反向焦点移动"
+    },
+    {
+      "page": "样品登记",
+      "route": "/sample/records",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "A01-菜单导航与页头"
+    },
+    {
+      "page": "样品登记",
+      "route": "/sample/records",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "G01-滚动与整页横溢"
+    },
+    {
+      "page": "样品登记",
+      "route": "/sample/records",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "B04-首屏操作标签裁切"
+    },
+    {
+      "page": "样品登记",
+      "route": "/sample/records",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "G03-正反向焦点移动"
+    },
+    {
+      "page": "打样管理",
+      "route": "/sample/requests",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "A01-菜单导航与页头"
+    },
+    {
+      "page": "打样管理",
+      "route": "/sample/requests",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "G01-滚动与整页横溢"
+    },
+    {
+      "page": "打样管理",
+      "route": "/sample/requests",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "B04-首屏操作标签裁切"
+    },
+    {
+      "page": "打样管理",
+      "route": "/sample/requests",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "G03-正反向焦点移动"
+    },
+    {
+      "page": "寄样管理",
+      "route": "/sample/deliveries",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "A01-菜单导航与页头"
+    },
+    {
+      "page": "寄样管理",
+      "route": "/sample/deliveries",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "G01-滚动与整页横溢"
+    },
+    {
+      "page": "寄样管理",
+      "route": "/sample/deliveries",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "B04-首屏操作标签裁切"
+    },
+    {
+      "page": "寄样管理",
+      "route": "/sample/deliveries",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "G03-正反向焦点移动"
+    },
+    {
+      "page": "入仓",
+      "route": "/warehouse/inbound-orders",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "A01-菜单导航与页头"
+    },
+    {
+      "page": "入仓",
+      "route": "/warehouse/inbound-orders",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "G01-滚动与整页横溢"
+    },
+    {
+      "page": "入仓",
+      "route": "/warehouse/inbound-orders",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "B04-首屏操作标签裁切"
+    },
+    {
+      "page": "入仓",
+      "route": "/warehouse/inbound-orders",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "G03-正反向焦点移动"
+    },
+    {
+      "page": "入库计划",
+      "route": "/warehouse/inbound-plans",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "A01-菜单导航与页头"
+    },
+    {
+      "page": "入库计划",
+      "route": "/warehouse/inbound-plans",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "G01-滚动与整页横溢"
+    },
+    {
+      "page": "入库计划",
+      "route": "/warehouse/inbound-plans",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "B04-首屏操作标签裁切"
+    },
+    {
+      "page": "入库计划",
+      "route": "/warehouse/inbound-plans",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "G03-正反向焦点移动"
+    },
+    {
+      "page": "出库计划",
+      "route": "/warehouse/outbound-plans",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "A01-菜单导航与页头"
+    },
+    {
+      "page": "出库计划",
+      "route": "/warehouse/outbound-plans",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "G01-滚动与整页横溢"
+    },
+    {
+      "page": "出库计划",
+      "route": "/warehouse/outbound-plans",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "B04-首屏操作标签裁切"
+    },
+    {
+      "page": "出库计划",
+      "route": "/warehouse/outbound-plans",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "G03-正反向焦点移动"
+    },
+    {
+      "page": "货物出库",
+      "route": "/warehouse/outbound-orders",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "A01-菜单导航与页头"
+    },
+    {
+      "page": "货物出库",
+      "route": "/warehouse/outbound-orders",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "G01-滚动与整页横溢"
+    },
+    {
+      "page": "货物出库",
+      "route": "/warehouse/outbound-orders",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "B04-首屏操作标签裁切"
+    },
+    {
+      "page": "货物出库",
+      "route": "/warehouse/outbound-orders",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "G03-正反向焦点移动"
+    },
+    {
+      "page": "库存盘点",
+      "route": "/warehouse/stocktakes",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "A01-菜单导航与页头"
+    },
+    {
+      "page": "库存盘点",
+      "route": "/warehouse/stocktakes",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "G01-滚动与整页横溢"
+    },
+    {
+      "page": "库存盘点",
+      "route": "/warehouse/stocktakes",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "B04-首屏操作标签裁切"
+    },
+    {
+      "page": "库存盘点",
+      "route": "/warehouse/stocktakes",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "G03-正反向焦点移动"
+    },
+    {
+      "page": "工作台",
+      "route": "/",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "A01-菜单导航与页头"
+    },
+    {
+      "page": "工作台",
+      "route": "/",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "G01-滚动与整页横溢"
+    },
+    {
+      "page": "工作台",
+      "route": "/",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "B04-首屏操作标签裁切"
+    },
+    {
+      "page": "工作台",
+      "route": "/",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "G03-正反向焦点移动"
+    },
+    {
+      "page": "财务摘要父入口",
+      "route": "/finance",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "A01-菜单导航与页头"
+    },
+    {
+      "page": "财务摘要父入口",
+      "route": "/finance",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "G01-滚动与整页横溢"
+    },
+    {
+      "page": "财务摘要父入口",
+      "route": "/finance",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "B04-首屏操作标签裁切"
+    },
+    {
+      "page": "财务摘要父入口",
+      "route": "/finance",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "G03-正反向焦点移动"
+    },
+    {
+      "page": "经营总览",
+      "route": "/finance/overview",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "A01-菜单导航与页头"
+    },
+    {
+      "page": "经营总览",
+      "route": "/finance/overview",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "G01-滚动与整页横溢"
+    },
+    {
+      "page": "经营总览",
+      "route": "/finance/overview",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "B04-首屏操作标签裁切"
+    },
+    {
+      "page": "经营总览",
+      "route": "/finance/overview",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "G03-正反向焦点移动"
+    },
+    {
+      "page": "收款管理",
+      "route": "/finance/receipts",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "A01-菜单导航与页头"
+    },
+    {
+      "page": "收款管理",
+      "route": "/finance/receipts",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "G01-滚动与整页横溢"
+    },
+    {
+      "page": "收款管理",
+      "route": "/finance/receipts",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "B04-首屏操作标签裁切"
+    },
+    {
+      "page": "收款管理",
+      "route": "/finance/receipts",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "G03-正反向焦点移动"
+    },
+    {
+      "page": "付款管理",
+      "route": "/finance/payments",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "A01-菜单导航与页头"
+    },
+    {
+      "page": "付款管理",
+      "route": "/finance/payments",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "G01-滚动与整页横溢"
+    },
+    {
+      "page": "付款管理",
+      "route": "/finance/payments",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "B04-首屏操作标签裁切"
+    },
+    {
+      "page": "付款管理",
+      "route": "/finance/payments",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "G03-正反向焦点移动"
+    },
+    {
+      "page": "付费管理",
+      "route": "/finance/fees",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "A01-菜单导航与页头"
+    },
+    {
+      "page": "付费管理",
+      "route": "/finance/fees",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "G01-滚动与整页横溢"
+    },
+    {
+      "page": "付费管理",
+      "route": "/finance/fees",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "B04-首屏操作标签裁切"
+    },
+    {
+      "page": "付费管理",
+      "route": "/finance/fees",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "G03-正反向焦点移动"
+    },
+    {
+      "page": "核销退税",
+      "route": "/finance/tax",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "A01-菜单导航与页头"
+    },
+    {
+      "page": "核销退税",
+      "route": "/finance/tax",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "G01-滚动与整页横溢"
+    },
+    {
+      "page": "核销退税",
+      "route": "/finance/tax",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "B04-首屏操作标签裁切"
+    },
+    {
+      "page": "核销退税",
+      "route": "/finance/tax",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "G03-正反向焦点移动"
+    },
+    {
+      "page": "杂费管理",
+      "route": "/finance/misc",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "A01-菜单导航与页头"
+    },
+    {
+      "page": "杂费管理",
+      "route": "/finance/misc",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "G01-滚动与整页横溢"
+    },
+    {
+      "page": "杂费管理",
+      "route": "/finance/misc",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "B04-首屏操作标签裁切"
+    },
+    {
+      "page": "杂费管理",
+      "route": "/finance/misc",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "G03-正反向焦点移动"
+    },
+    {
+      "page": "结算核算",
+      "route": "/finance/settlement",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "A01-菜单导航与页头"
+    },
+    {
+      "page": "结算核算",
+      "route": "/finance/settlement",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "G01-滚动与整页横溢"
+    },
+    {
+      "page": "结算核算",
+      "route": "/finance/settlement",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "B04-首屏操作标签裁切"
+    },
+    {
+      "page": "结算核算",
+      "route": "/finance/settlement",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "G03-正反向焦点移动"
+    },
+    {
+      "page": "报销管理",
+      "route": "/finance/reimbursements",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "A01-菜单导航与页头"
+    },
+    {
+      "page": "报销管理",
+      "route": "/finance/reimbursements",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "G01-滚动与整页横溢"
+    },
+    {
+      "page": "报销管理",
+      "route": "/finance/reimbursements",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "B04-首屏操作标签裁切"
+    },
+    {
+      "page": "报销管理",
+      "route": "/finance/reimbursements",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "G03-正反向焦点移动"
+    },
+    {
+      "page": "口岸数据",
+      "route": "/finance/port-data",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "A01-菜单导航与页头"
+    },
+    {
+      "page": "口岸数据",
+      "route": "/finance/port-data",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "G01-滚动与整页横溢"
+    },
+    {
+      "page": "口岸数据",
+      "route": "/finance/port-data",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "B04-首屏操作标签裁切"
+    },
+    {
+      "page": "口岸数据",
+      "route": "/finance/port-data",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "G03-正反向焦点移动"
+    },
+    {
+      "page": "财务报表",
+      "route": "/finance/reports",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "A01-菜单导航与页头"
+    },
+    {
+      "page": "财务报表",
+      "route": "/finance/reports",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "G01-滚动与整页横溢"
+    },
+    {
+      "page": "财务报表",
+      "route": "/finance/reports",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "B04-首屏操作标签裁切"
+    },
+    {
+      "page": "财务报表",
+      "route": "/finance/reports",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "G03-正反向焦点移动"
+    },
+    {
+      "page": "老板看板",
+      "route": "/reporting",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "A01-菜单导航与页头"
+    },
+    {
+      "page": "老板看板",
+      "route": "/reporting",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "G01-滚动与整页横溢"
+    },
+    {
+      "page": "老板看板",
+      "route": "/reporting",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "B04-首屏操作标签裁切"
+    },
+    {
+      "page": "老板看板",
+      "route": "/reporting",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "G03-正反向焦点移动"
+    },
+    {
+      "page": "组织管理",
+      "route": "/organization/users",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "A01-菜单导航与页头"
+    },
+    {
+      "page": "组织管理",
+      "route": "/organization/users",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "G01-滚动与整页横溢"
+    },
+    {
+      "page": "组织管理",
+      "route": "/organization/users",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "B04-首屏操作标签裁切"
+    },
+    {
+      "page": "组织管理",
+      "route": "/organization/users",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "G03-正反向焦点移动"
+    },
+    {
+      "page": "MCP 接入",
+      "route": "/system/mcp",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "A01-菜单导航与页头"
+    },
+    {
+      "page": "MCP 接入",
+      "route": "/system/mcp",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "G01-滚动与整页横溢"
+    },
+    {
+      "page": "MCP 接入",
+      "route": "/system/mcp",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "B04-首屏操作标签裁切"
+    },
+    {
+      "page": "MCP 接入",
+      "route": "/system/mcp",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "G03-正反向焦点移动"
+    },
+    {
+      "page": "审计日志",
+      "route": "/system/audit-logs",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "A01-菜单导航与页头"
+    },
+    {
+      "page": "审计日志",
+      "route": "/system/audit-logs",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "G01-滚动与整页横溢"
+    },
+    {
+      "page": "审计日志",
+      "route": "/system/audit-logs",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "B04-首屏操作标签裁切"
+    },
+    {
+      "page": "审计日志",
+      "route": "/system/audit-logs",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "G03-正反向焦点移动"
+    },
+    {
+      "page": "待办工作区",
+      "route": "/workspace/todos",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "A01-菜单导航与页头"
+    },
+    {
+      "page": "待办工作区",
+      "route": "/workspace/todos",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "G01-滚动与整页横溢"
+    },
+    {
+      "page": "待办工作区",
+      "route": "/workspace/todos",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "B04-首屏操作标签裁切"
+    },
+    {
+      "page": "待办工作区",
+      "route": "/workspace/todos",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "G03-正反向焦点移动"
+    },
+    {
+      "page": "日程工作区",
+      "route": "/workspace/schedules",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "A01-菜单导航与页头"
+    },
+    {
+      "page": "日程工作区",
+      "route": "/workspace/schedules",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "G01-滚动与整页横溢"
+    },
+    {
+      "page": "日程工作区",
+      "route": "/workspace/schedules",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "B04-首屏操作标签裁切"
+    },
+    {
+      "page": "日程工作区",
+      "route": "/workspace/schedules",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "G03-正反向焦点移动"
+    },
+    {
+      "page": "商品资料",
+      "route": "/masterdata/products",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "A01-菜单导航与页头"
+    },
+    {
+      "page": "商品资料",
+      "route": "/masterdata/products",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "G01-滚动与整页横溢"
+    },
+    {
+      "page": "商品资料",
+      "route": "/masterdata/products",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "B04-首屏操作标签裁切"
+    },
+    {
+      "page": "商品资料",
+      "route": "/masterdata/products",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "G03-正反向焦点移动"
+    },
+    {
+      "page": "供应商资料",
+      "route": "/masterdata/suppliers",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "A01-菜单导航与页头"
+    },
+    {
+      "page": "供应商资料",
+      "route": "/masterdata/suppliers",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "G01-滚动与整页横溢"
+    },
+    {
+      "page": "供应商资料",
+      "route": "/masterdata/suppliers",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "B04-首屏操作标签裁切"
+    },
+    {
+      "page": "供应商资料",
+      "route": "/masterdata/suppliers",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "G03-正反向焦点移动"
+    },
+    {
+      "page": "客户资料",
+      "route": "/masterdata/customers",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "A01-菜单导航与页头"
+    },
+    {
+      "page": "客户资料",
+      "route": "/masterdata/customers",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "G01-滚动与整页横溢"
+    },
+    {
+      "page": "客户资料",
+      "route": "/masterdata/customers",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "B04-首屏操作标签裁切"
+    },
+    {
+      "page": "客户资料",
+      "route": "/masterdata/customers",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "G03-正反向焦点移动"
+    },
+    {
+      "page": "合作伙伴",
+      "route": "/masterdata/partners",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "A01-菜单导航与页头"
+    },
+    {
+      "page": "合作伙伴",
+      "route": "/masterdata/partners",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "G01-滚动与整页横溢"
+    },
+    {
+      "page": "合作伙伴",
+      "route": "/masterdata/partners",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "B04-首屏操作标签裁切"
+    },
+    {
+      "page": "合作伙伴",
+      "route": "/masterdata/partners",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "G03-正反向焦点移动"
+    },
+    {
+      "page": "单证资料",
+      "route": "/masterdata/document-parties",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "A01-菜单导航与页头"
+    },
+    {
+      "page": "单证资料",
+      "route": "/masterdata/document-parties",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "G01-滚动与整页横溢"
+    },
+    {
+      "page": "单证资料",
+      "route": "/masterdata/document-parties",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "B04-首屏操作标签裁切"
+    },
+    {
+      "page": "单证资料",
+      "route": "/masterdata/document-parties",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "G03-正反向焦点移动"
+    },
+    {
+      "page": "出口合同",
+      "route": "/sales/contracts",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "A01-菜单导航与页头"
+    },
+    {
+      "page": "出口合同",
+      "route": "/sales/contracts",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "G01-滚动与整页横溢"
+    },
+    {
+      "page": "出口合同",
+      "route": "/sales/contracts",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "B04-首屏操作标签裁切"
+    },
+    {
+      "page": "出口合同",
+      "route": "/sales/contracts",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "G03-正反向焦点移动"
+    },
+    {
+      "page": "采购合同",
+      "route": "/purchase/contracts",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "A01-菜单导航与页头"
+    },
+    {
+      "page": "采购合同",
+      "route": "/purchase/contracts",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "G01-滚动与整页横溢"
+    },
+    {
+      "page": "采购合同",
+      "route": "/purchase/contracts",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "B04-首屏操作标签裁切"
+    },
+    {
+      "page": "采购合同",
+      "route": "/purchase/contracts",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "G03-正反向焦点移动"
+    },
+    {
+      "page": "出口报价",
+      "route": "/sales/quotations",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "A01-菜单导航与页头"
+    },
+    {
+      "page": "出口报价",
+      "route": "/sales/quotations",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "G01-滚动与整页横溢"
+    },
+    {
+      "page": "出口报价",
+      "route": "/sales/quotations",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "B04-首屏操作标签裁切"
+    },
+    {
+      "page": "出口报价",
+      "route": "/sales/quotations",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "G03-正反向焦点移动"
+    },
+    {
+      "page": "出货明细",
+      "route": "/sales/shipments",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "A01-菜单导航与页头"
+    },
+    {
+      "page": "出货明细",
+      "route": "/sales/shipments",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "G01-滚动与整页横溢"
+    },
+    {
+      "page": "出货明细",
+      "route": "/sales/shipments",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "B04-首屏操作标签裁切"
+    },
+    {
+      "page": "出货明细",
+      "route": "/sales/shipments",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "G03-正反向焦点移动"
+    },
+    {
+      "page": "采购询价",
+      "route": "/purchase/inquiries",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "A01-菜单导航与页头"
+    },
+    {
+      "page": "采购询价",
+      "route": "/purchase/inquiries",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "G01-滚动与整页横溢"
+    },
+    {
+      "page": "采购询价",
+      "route": "/purchase/inquiries",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "B04-首屏操作标签裁切"
+    },
+    {
+      "page": "采购询价",
+      "route": "/purchase/inquiries",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "G03-正反向焦点移动"
+    },
+    {
+      "page": "开票通知",
+      "route": "/purchase/invoice-notices",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "A01-菜单导航与页头"
+    },
+    {
+      "page": "开票通知",
+      "route": "/purchase/invoice-notices",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "G01-滚动与整页横溢"
+    },
+    {
+      "page": "开票通知",
+      "route": "/purchase/invoice-notices",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "B04-首屏操作标签裁切"
+    },
+    {
+      "page": "开票通知",
+      "route": "/purchase/invoice-notices",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "G03-正反向焦点移动"
+    },
+    {
+      "page": "QC 中心",
+      "route": "/quality/inspections",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "A01-菜单导航与页头"
+    },
+    {
+      "page": "QC 中心",
+      "route": "/quality/inspections",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "G01-滚动与整页横溢"
+    },
+    {
+      "page": "QC 中心",
+      "route": "/quality/inspections",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "B04-首屏操作标签裁切"
+    },
+    {
+      "page": "QC 中心",
+      "route": "/quality/inspections",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "G03-正反向焦点移动"
+    },
+    {
+      "page": "我的 QC 任务",
+      "route": "/quality/tasks",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "A01-菜单导航与页头"
+    },
+    {
+      "page": "我的 QC 任务",
+      "route": "/quality/tasks",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "G01-滚动与整页横溢"
+    },
+    {
+      "page": "我的 QC 任务",
+      "route": "/quality/tasks",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "B04-首屏操作标签裁切"
+    },
+    {
+      "page": "我的 QC 任务",
+      "route": "/quality/tasks",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "G03-正反向焦点移动"
+    },
+    {
+      "page": "跟单中心",
+      "route": "/purchase/followup",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "A01-菜单导航与页头"
+    },
+    {
+      "page": "跟单中心",
+      "route": "/purchase/followup",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "G01-滚动与整页横溢"
+    },
+    {
+      "page": "跟单中心",
+      "route": "/purchase/followup",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "B04-首屏操作标签裁切"
+    },
+    {
+      "page": "跟单中心",
+      "route": "/purchase/followup",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "G03-正反向焦点移动"
+    },
+    {
+      "page": "样品登记",
+      "route": "/sample/records",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "A01-菜单导航与页头"
+    },
+    {
+      "page": "样品登记",
+      "route": "/sample/records",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "G01-滚动与整页横溢"
+    },
+    {
+      "page": "样品登记",
+      "route": "/sample/records",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "B04-首屏操作标签裁切"
+    },
+    {
+      "page": "样品登记",
+      "route": "/sample/records",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "G03-正反向焦点移动"
+    },
+    {
+      "page": "打样管理",
+      "route": "/sample/requests",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "A01-菜单导航与页头"
+    },
+    {
+      "page": "打样管理",
+      "route": "/sample/requests",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "G01-滚动与整页横溢"
+    },
+    {
+      "page": "打样管理",
+      "route": "/sample/requests",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "B04-首屏操作标签裁切"
+    },
+    {
+      "page": "打样管理",
+      "route": "/sample/requests",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "G03-正反向焦点移动"
+    },
+    {
+      "page": "寄样管理",
+      "route": "/sample/deliveries",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "A01-菜单导航与页头"
+    },
+    {
+      "page": "寄样管理",
+      "route": "/sample/deliveries",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "G01-滚动与整页横溢"
+    },
+    {
+      "page": "寄样管理",
+      "route": "/sample/deliveries",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "B04-首屏操作标签裁切"
+    },
+    {
+      "page": "寄样管理",
+      "route": "/sample/deliveries",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "G03-正反向焦点移动"
+    },
+    {
+      "page": "入仓",
+      "route": "/warehouse/inbound-orders",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "A01-菜单导航与页头"
+    },
+    {
+      "page": "入仓",
+      "route": "/warehouse/inbound-orders",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "G01-滚动与整页横溢"
+    },
+    {
+      "page": "入仓",
+      "route": "/warehouse/inbound-orders",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "B04-首屏操作标签裁切"
+    },
+    {
+      "page": "入仓",
+      "route": "/warehouse/inbound-orders",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "G03-正反向焦点移动"
+    },
+    {
+      "page": "入库计划",
+      "route": "/warehouse/inbound-plans",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "A01-菜单导航与页头"
+    },
+    {
+      "page": "入库计划",
+      "route": "/warehouse/inbound-plans",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "G01-滚动与整页横溢"
+    },
+    {
+      "page": "入库计划",
+      "route": "/warehouse/inbound-plans",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "B04-首屏操作标签裁切"
+    },
+    {
+      "page": "入库计划",
+      "route": "/warehouse/inbound-plans",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "G03-正反向焦点移动"
+    },
+    {
+      "page": "出库计划",
+      "route": "/warehouse/outbound-plans",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "A01-菜单导航与页头"
+    },
+    {
+      "page": "出库计划",
+      "route": "/warehouse/outbound-plans",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "G01-滚动与整页横溢"
+    },
+    {
+      "page": "出库计划",
+      "route": "/warehouse/outbound-plans",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "B04-首屏操作标签裁切"
+    },
+    {
+      "page": "出库计划",
+      "route": "/warehouse/outbound-plans",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "G03-正反向焦点移动"
+    },
+    {
+      "page": "货物出库",
+      "route": "/warehouse/outbound-orders",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "A01-菜单导航与页头"
+    },
+    {
+      "page": "货物出库",
+      "route": "/warehouse/outbound-orders",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "G01-滚动与整页横溢"
+    },
+    {
+      "page": "货物出库",
+      "route": "/warehouse/outbound-orders",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "B04-首屏操作标签裁切"
+    },
+    {
+      "page": "货物出库",
+      "route": "/warehouse/outbound-orders",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "G03-正反向焦点移动"
+    },
+    {
+      "page": "库存盘点",
+      "route": "/warehouse/stocktakes",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "A01-菜单导航与页头"
+    },
+    {
+      "page": "库存盘点",
+      "route": "/warehouse/stocktakes",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "G01-滚动与整页横溢"
+    },
+    {
+      "page": "库存盘点",
+      "route": "/warehouse/stocktakes",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "B04-首屏操作标签裁切"
+    },
+    {
+      "page": "库存盘点",
+      "route": "/warehouse/stocktakes",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "G03-正反向焦点移动"
+    },
+    {
+      "page": "工作台",
+      "route": "/",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "A01-菜单导航与页头"
+    },
+    {
+      "page": "工作台",
+      "route": "/",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "G01-滚动与整页横溢"
+    },
+    {
+      "page": "工作台",
+      "route": "/",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "B04-首屏操作标签裁切"
+    },
+    {
+      "page": "工作台",
+      "route": "/",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "G03-正反向焦点移动"
+    },
+    {
+      "page": "财务摘要父入口",
+      "route": "/finance",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "A01-菜单导航与页头"
+    },
+    {
+      "page": "财务摘要父入口",
+      "route": "/finance",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "G01-滚动与整页横溢"
+    },
+    {
+      "page": "财务摘要父入口",
+      "route": "/finance",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "B04-首屏操作标签裁切"
+    },
+    {
+      "page": "财务摘要父入口",
+      "route": "/finance",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "G03-正反向焦点移动"
+    },
+    {
+      "page": "经营总览",
+      "route": "/finance/overview",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "A01-菜单导航与页头"
+    },
+    {
+      "page": "经营总览",
+      "route": "/finance/overview",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "G01-滚动与整页横溢"
+    },
+    {
+      "page": "经营总览",
+      "route": "/finance/overview",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "B04-首屏操作标签裁切"
+    },
+    {
+      "page": "经营总览",
+      "route": "/finance/overview",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "G03-正反向焦点移动"
+    },
+    {
+      "page": "收款管理",
+      "route": "/finance/receipts",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "A01-菜单导航与页头"
+    },
+    {
+      "page": "收款管理",
+      "route": "/finance/receipts",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "G01-滚动与整页横溢"
+    },
+    {
+      "page": "收款管理",
+      "route": "/finance/receipts",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "B04-首屏操作标签裁切"
+    },
+    {
+      "page": "收款管理",
+      "route": "/finance/receipts",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "G03-正反向焦点移动"
+    },
+    {
+      "page": "付款管理",
+      "route": "/finance/payments",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "A01-菜单导航与页头"
+    },
+    {
+      "page": "付款管理",
+      "route": "/finance/payments",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "G01-滚动与整页横溢"
+    },
+    {
+      "page": "付款管理",
+      "route": "/finance/payments",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "B04-首屏操作标签裁切"
+    },
+    {
+      "page": "付款管理",
+      "route": "/finance/payments",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "G03-正反向焦点移动"
+    },
+    {
+      "page": "付费管理",
+      "route": "/finance/fees",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "A01-菜单导航与页头"
+    },
+    {
+      "page": "付费管理",
+      "route": "/finance/fees",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "G01-滚动与整页横溢"
+    },
+    {
+      "page": "付费管理",
+      "route": "/finance/fees",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "B04-首屏操作标签裁切"
+    },
+    {
+      "page": "付费管理",
+      "route": "/finance/fees",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "G03-正反向焦点移动"
+    },
+    {
+      "page": "核销退税",
+      "route": "/finance/tax",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "A01-菜单导航与页头"
+    },
+    {
+      "page": "核销退税",
+      "route": "/finance/tax",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "G01-滚动与整页横溢"
+    },
+    {
+      "page": "核销退税",
+      "route": "/finance/tax",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "B04-首屏操作标签裁切"
+    },
+    {
+      "page": "核销退税",
+      "route": "/finance/tax",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "G03-正反向焦点移动"
+    },
+    {
+      "page": "杂费管理",
+      "route": "/finance/misc",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "A01-菜单导航与页头"
+    },
+    {
+      "page": "杂费管理",
+      "route": "/finance/misc",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "G01-滚动与整页横溢"
+    },
+    {
+      "page": "杂费管理",
+      "route": "/finance/misc",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "B04-首屏操作标签裁切"
+    },
+    {
+      "page": "杂费管理",
+      "route": "/finance/misc",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "G03-正反向焦点移动"
+    },
+    {
+      "page": "结算核算",
+      "route": "/finance/settlement",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "A01-菜单导航与页头"
+    },
+    {
+      "page": "结算核算",
+      "route": "/finance/settlement",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "G01-滚动与整页横溢"
+    },
+    {
+      "page": "结算核算",
+      "route": "/finance/settlement",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "B04-首屏操作标签裁切"
+    },
+    {
+      "page": "结算核算",
+      "route": "/finance/settlement",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "G03-正反向焦点移动"
+    },
+    {
+      "page": "报销管理",
+      "route": "/finance/reimbursements",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "A01-菜单导航与页头"
+    },
+    {
+      "page": "报销管理",
+      "route": "/finance/reimbursements",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "G01-滚动与整页横溢"
+    },
+    {
+      "page": "报销管理",
+      "route": "/finance/reimbursements",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "B04-首屏操作标签裁切"
+    },
+    {
+      "page": "报销管理",
+      "route": "/finance/reimbursements",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "G03-正反向焦点移动"
+    },
+    {
+      "page": "口岸数据",
+      "route": "/finance/port-data",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "A01-菜单导航与页头"
+    },
+    {
+      "page": "口岸数据",
+      "route": "/finance/port-data",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "G01-滚动与整页横溢"
+    },
+    {
+      "page": "口岸数据",
+      "route": "/finance/port-data",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "B04-首屏操作标签裁切"
+    },
+    {
+      "page": "口岸数据",
+      "route": "/finance/port-data",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "G03-正反向焦点移动"
+    },
+    {
+      "page": "财务报表",
+      "route": "/finance/reports",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "A01-菜单导航与页头"
+    },
+    {
+      "page": "财务报表",
+      "route": "/finance/reports",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "G01-滚动与整页横溢"
+    },
+    {
+      "page": "财务报表",
+      "route": "/finance/reports",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "B04-首屏操作标签裁切"
+    },
+    {
+      "page": "财务报表",
+      "route": "/finance/reports",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "G03-正反向焦点移动"
+    },
+    {
+      "page": "老板看板",
+      "route": "/reporting",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "A01-菜单导航与页头"
+    },
+    {
+      "page": "老板看板",
+      "route": "/reporting",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "G01-滚动与整页横溢"
+    },
+    {
+      "page": "老板看板",
+      "route": "/reporting",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "B04-首屏操作标签裁切"
+    },
+    {
+      "page": "老板看板",
+      "route": "/reporting",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "G03-正反向焦点移动"
+    },
+    {
+      "page": "组织管理",
+      "route": "/organization/users",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "A01-菜单导航与页头"
+    },
+    {
+      "page": "组织管理",
+      "route": "/organization/users",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "G01-滚动与整页横溢"
+    },
+    {
+      "page": "组织管理",
+      "route": "/organization/users",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "B04-首屏操作标签裁切"
+    },
+    {
+      "page": "组织管理",
+      "route": "/organization/users",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "G03-正反向焦点移动"
+    },
+    {
+      "page": "MCP 接入",
+      "route": "/system/mcp",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "A01-菜单导航与页头"
+    },
+    {
+      "page": "MCP 接入",
+      "route": "/system/mcp",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "G01-滚动与整页横溢"
+    },
+    {
+      "page": "MCP 接入",
+      "route": "/system/mcp",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "B04-首屏操作标签裁切"
+    },
+    {
+      "page": "MCP 接入",
+      "route": "/system/mcp",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "G03-正反向焦点移动"
+    },
+    {
+      "page": "审计日志",
+      "route": "/system/audit-logs",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "A01-菜单导航与页头"
+    },
+    {
+      "page": "审计日志",
+      "route": "/system/audit-logs",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "G01-滚动与整页横溢"
+    },
+    {
+      "page": "审计日志",
+      "route": "/system/audit-logs",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "B04-首屏操作标签裁切"
+    },
+    {
+      "page": "审计日志",
+      "route": "/system/audit-logs",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "G03-正反向焦点移动"
+    },
+    {
+      "page": "待办工作区",
+      "route": "/workspace/todos",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "A01-菜单导航与页头"
+    },
+    {
+      "page": "待办工作区",
+      "route": "/workspace/todos",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "G01-滚动与整页横溢"
+    },
+    {
+      "page": "待办工作区",
+      "route": "/workspace/todos",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "B04-首屏操作标签裁切"
+    },
+    {
+      "page": "待办工作区",
+      "route": "/workspace/todos",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "G03-正反向焦点移动"
+    },
+    {
+      "page": "日程工作区",
+      "route": "/workspace/schedules",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "A01-菜单导航与页头"
+    },
+    {
+      "page": "日程工作区",
+      "route": "/workspace/schedules",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "G01-滚动与整页横溢"
+    },
+    {
+      "page": "日程工作区",
+      "route": "/workspace/schedules",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "B04-首屏操作标签裁切"
+    },
+    {
+      "page": "日程工作区",
+      "route": "/workspace/schedules",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "G03-正反向焦点移动"
+    },
+    {
+      "route": "/warehouse/inbound-plans",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "C08-正确对象"
+    },
+    {
+      "route": "/warehouse/inbound-plans",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "A01-详情刷新及返回"
+    },
+    {
+      "route": "/warehouse/inbound-plans",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "C07-详情表末列"
+    },
+    {
+      "route": "/warehouse/inbound-plans",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "C08-正确对象"
+    },
+    {
+      "route": "/warehouse/inbound-plans",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "A01-详情刷新及返回"
+    },
+    {
+      "route": "/warehouse/inbound-plans",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "C07-详情表末列"
+    },
+    {
+      "route": "/warehouse/inbound-plans",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "C08-正确对象"
+    },
+    {
+      "route": "/warehouse/inbound-plans",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "A01-详情刷新及返回"
+    },
+    {
+      "route": "/warehouse/inbound-plans",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "C07-详情表末列"
+    },
+    {
+      "route": "/warehouse/outbound-plans",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "C08-正确对象"
+    },
+    {
+      "route": "/warehouse/outbound-plans",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "A01-详情刷新及返回"
+    },
+    {
+      "route": "/warehouse/outbound-plans",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "C07-详情表末列"
+    },
+    {
+      "route": "/warehouse/outbound-plans",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "C08-正确对象"
+    },
+    {
+      "route": "/warehouse/outbound-plans",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "A01-详情刷新及返回"
+    },
+    {
+      "route": "/warehouse/outbound-plans",
+      "viewport": [
+        1280,
+        720
+      ],
+      "scenario": "C07-详情表末列"
+    },
+    {
+      "route": "/warehouse/outbound-plans",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "C08-正确对象"
+    },
+    {
+      "route": "/warehouse/outbound-plans",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "A01-详情刷新及返回"
+    },
+    {
+      "route": "/warehouse/outbound-plans",
+      "viewport": [
+        390,
+        844
+      ],
+      "scenario": "C07-详情表末列"
+    },
+    {
+      "route": "/warehouse/inbound-plans",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "D07-草稿退出重开"
+    },
+    {
+      "route": "/warehouse/outbound-plans",
+      "viewport": [
+        1440,
+        900
+      ],
+      "scenario": "D07-草稿退出重开"
+    }
+  ]
+}

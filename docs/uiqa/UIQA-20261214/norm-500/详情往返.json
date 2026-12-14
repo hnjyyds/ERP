@@ -1,0 +1,218 @@
+[
+  {
+    "route": "/finance/misc",
+    "viewport": [
+      1440,
+      900
+    ],
+    "name": "QA261112-MISC01",
+    "pass": false,
+    "list": {
+      "url": "http://localhost:8080/finance/misc",
+      "heading": "杂费管理",
+      "sections": [
+        "杂费项目配置",
+        "杂费分摊查询"
+      ],
+      "text": "业务模块\n\n杂费管理\n62\n杂费项目配置\n项目搜索\n项目分类\n全部分类\n启停状态\n全部状态\n查询\n新增杂费\n项目编码\t项目名称\t分类\t默认分摊\t状态\n\n项目编码\n\t\n项目名称\n\t\n分类\n\t\n默认分摊\n\t\n状态\n\nQA261112-MISC01\tQA261112 测试杂费\t其他杂费\t手工分摊\t启用\n共 1 条\n1\n50 条/页\n杂费分摊查询\n分摊搜索\n分类\n全部分类\n出运单号\n业务员标识\n查询\n分摊记录 1 条\nUSD 5.00\n已进入单票利润成本\n分摊单号\t杂费项目\t分类\t出运单\t客户\t业务员\t分摊日\t金额\t方式\nMFA-SN2JDU\tQA261112 测试杂费\t其他杂费\tSP-DAEPEG\tQA261112 测试客户\t-\t2026-11-12\tUSD 5.00\t手工分摊\n共 1 条\n1\n50 条/页",
+      "bundle": [
+        "http://localhost:8080/assets/index-Dn950HlG.js"
+      ]
+    },
+    "detail": {
+      "url": "http://localhost:8080/finance/misc/9016bf9c-45e0-4e65-8602-e5d432717092",
+      "heading": "杂费管理",
+      "sections": [
+        "单票杂费分摊"
+      ],
+      "text": "业务模块\n\n杂费管理\n62\n杂费管理\n单票杂费分摊\n当前项目\nQA261112 测试杂费\n分类\n其他杂费\n默认方式\n手工分摊\n状态\n启用\n分摊单号\n项目标识\n出运单标识\n出运单号\n业务员标识\n业务员姓名\n分摊日期\n金额\n币种\n分摊方式\n手工分摊\n分摊依据\n备注\n保存分摊",
+      "bundle": [
+        "http://localhost:8080/assets/index-Dn950HlG.js"
+      ]
+    },
+    "refreshed": {
+      "url": "http://localhost:8080/finance/misc/9016bf9c-45e0-4e65-8602-e5d432717092",
+      "heading": "杂费管理",
+      "sections": [
+        "单票杂费分摊"
+      ],
+      "text": "业务模块\n\n杂费管理\n62\n杂费管理\n单票杂费分摊\n当前项目\nQA261112 测试杂费\n分类\n其他杂费\n默认方式\n手工分摊\n状态\n启用\n分摊单号\n项目标识\n出运单标识\n出运单号\n业务员标识\n业务员姓名\n分摊日期\n金额\n币种\n分摊方式\n手工分摊\n分摊依据\n备注\n保存分摊",
+      "bundle": [
+        "http://localhost:8080/assets/index-Dn950HlG.js"
+      ]
+    },
+    "end": {
+      "url": "http://localhost:8080/finance/misc",
+      "heading": "杂费管理",
+      "sections": [
+        "杂费项目配置",
+        "杂费分摊查询"
+      ],
+      "text": "业务模块\n\n杂费管理\n62\n杂费项目配置\n项目搜索\n项目分类\n全部分类\n启停状态\n全部状态\n查询\n新增杂费\n项目编码\t项目名称\t分类\t默认分摊\t状态\n\n项目编码\n\t\n项目名称\n\t\n分类\n\t\n默认分摊\n\t\n状态\n\nQA261112-MISC01\tQA261112 测试杂费\t其他杂费\t手工分摊\t启用\n共 1 条\n1\n50 条/页\n杂费分摊查询\n分摊搜索\n分类\n全部分类\n出运单号\n业务员标识\n查询\n分摊记录 1 条\nUSD 5.00\n已进入单票利润成本\n分摊单号\t杂费项目\t分类\t出运单\t客户\t业务员\t分摊日\t金额\t方式\nMFA-SN2JDU\tQA261112 测试杂费\t其他杂费\tSP-DAEPEG\tQA261112 测试客户\t-\t2026-11-12\tUSD 5.00\t手工分摊\n共 1 条\n1\n50 条/页",
+      "bundle": [
+        "http://localhost:8080/assets/index-Dn950HlG.js"
+      ]
+    },
+    "menuFallback": true,
+    "shots": [
+      "screenshots/misc-1440-A01-list.png",
+      "screenshots/misc-1440-A01-detail.png",
+      "screenshots/misc-1440-A01-refresh.png",
+      "screenshots/misc-1440-A01-return.png"
+    ]
+  },
+  {
+    "route": "/finance/settlement",
+    "viewport": [
+      1440,
+      900
+    ],
+    "name": "FS-PT3G9T",
+    "error": "ElementResolutionError: page.click failed: Selector xpath=//tr[@data-row-key]//button[@type=\"button\" and contains(@class,\"row-button\") and normalize-space(.)=\"FS-PT3G9T\"] matched 0 elements. The page has been idle for 501ms with no DOM changes and no network requests in flight, so the target is not about to appear. Check the selector against a fresh snapshot, or use page.waitForSelector() when the element is expected later.",
+    "shots": []
+  },
+  {
+    "route": "/finance/misc",
+    "viewport": [
+      1280,
+      720
+    ],
+    "name": "QA261112-MISC01",
+    "pass": false,
+    "list": {
+      "url": "http://localhost:8080/finance/misc",
+      "heading": "杂费管理",
+      "sections": [
+        "杂费项目配置",
+        "杂费分摊查询"
+      ],
+      "text": "业务模块\n\n杂费管理\n62\n杂费项目配置\n项目搜索\n项目分类\n全部分类\n启停状态\n全部状态\n查询\n新增杂费\n项目编码\t项目名称\t分类\t默认分摊\t状态\n\n项目编码\n\t\n项目名称\n\t\n分类\n\t\n默认分摊\n\t\n状态\n\nQA261112-MISC01\tQA261112 测试杂费\t其他杂费\t手工分摊\t启用\n共 1 条\n1\n50 条/页\n杂费分摊查询\n分摊搜索\n分类\n全部分类\n出运单号\n业务员标识\n查询\n分摊记录 1 条\nUSD 5.00\n已进入单票利润成本\n分摊单号\t杂费项目\t分类\t出运单\t客户\t业务员\t分摊日\t金额\t方式\nMFA-SN2JDU\tQA261112 测试杂费\t其他杂费\tSP-DAEPEG\tQA261112 测试客户\t-\t2026-11-12\tUSD 5.00\t手工分摊\n共 1 条\n1\n50 条/页",
+      "bundle": [
+        "http://localhost:8080/assets/index-Dn950HlG.js"
+      ]
+    },
+    "detail": {
+      "url": "http://localhost:8080/finance/misc/9016bf9c-45e0-4e65-8602-e5d432717092",
+      "heading": "杂费管理",
+      "sections": [
+        "单票杂费分摊"
+      ],
+      "text": "业务模块\n\n杂费管理\n62\n杂费管理\n单票杂费分摊\n当前项目\nQA261112 测试杂费\n分类\n其他杂费\n默认方式\n手工分摊\n状态\n启用\n分摊单号\n项目标识\n出运单标识\n出运单号\n业务员标识\n业务员姓名\n分摊日期\n金额\n币种\n分摊方式\n手工分摊\n分摊依据\n备注\n保存分摊",
+      "bundle": [
+        "http://localhost:8080/assets/index-Dn950HlG.js"
+      ]
+    },
+    "refreshed": {
+      "url": "http://localhost:8080/finance/misc/9016bf9c-45e0-4e65-8602-e5d432717092",
+      "heading": "杂费管理",
+      "sections": [
+        "单票杂费分摊"
+      ],
+      "text": "业务模块\n\n杂费管理\n62\n杂费管理\n单票杂费分摊\n当前项目\nQA261112 测试杂费\n分类\n其他杂费\n默认方式\n手工分摊\n状态\n启用\n分摊单号\n项目标识\n出运单标识\n出运单号\n业务员标识\n业务员姓名\n分摊日期\n金额\n币种\n分摊方式\n手工分摊\n分摊依据\n备注\n保存分摊",
+      "bundle": [
+        "http://localhost:8080/assets/index-Dn950HlG.js"
+      ]
+    },
+    "end": {
+      "url": "http://localhost:8080/finance/misc",
+      "heading": "杂费管理",
+      "sections": [
+        "杂费项目配置",
+        "杂费分摊查询"
+      ],
+      "text": "业务模块\n\n杂费管理\n62\n杂费项目配置\n项目搜索\n项目分类\n全部分类\n启停状态\n全部状态\n查询\n新增杂费\n项目编码\t项目名称\t分类\t默认分摊\t状态\n\n项目编码\n\t\n项目名称\n\t\n分类\n\t\n默认分摊\n\t\n状态\n\nQA261112-MISC01\tQA261112 测试杂费\t其他杂费\t手工分摊\t启用\n共 1 条\n1\n50 条/页\n杂费分摊查询\n分摊搜索\n分类\n全部分类\n出运单号\n业务员标识\n查询\n分摊记录 1 条\nUSD 5.00\n已进入单票利润成本\n分摊单号\t杂费项目\t分类\t出运单\t客户\t业务员\t分摊日\t金额\t方式\nMFA-SN2JDU\tQA261112 测试杂费\t其他杂费\tSP-DAEPEG\tQA261112 测试客户\t-\t2026-11-12\tUSD 5.00\t手工分摊\n共 1 条\n1\n50 条/页",
+      "bundle": [
+        "http://localhost:8080/assets/index-Dn950HlG.js"
+      ]
+    },
+    "menuFallback": true,
+    "shots": [
+      "screenshots/misc-1280-A01-list.png",
+      "screenshots/misc-1280-A01-detail.png",
+      "screenshots/misc-1280-A01-refresh.png",
+      "screenshots/misc-1280-A01-return.png"
+    ]
+  },
+  {
+    "route": "/finance/settlement",
+    "viewport": [
+      1280,
+      720
+    ],
+    "name": "FS-PT3G9T",
+    "error": "ElementResolutionError: page.click failed: Selector xpath=//tr[@data-row-key]//button[@type=\"button\" and contains(@class,\"row-button\") and normalize-space(.)=\"FS-PT3G9T\"] matched 0 elements. The page has been idle for 508ms with no DOM changes and no network requests in flight, so the target is not about to appear. Check the selector against a fresh snapshot, or use page.waitForSelector() when the element is expected later.",
+    "shots": []
+  },
+  {
+    "route": "/finance/misc",
+    "viewport": [
+      390,
+      844
+    ],
+    "name": "QA261112-MISC01",
+    "pass": false,
+    "list": {
+      "url": "http://localhost:8080/finance/misc",
+      "heading": "杂费管理",
+      "sections": [
+        "杂费项目配置",
+        "杂费分摊查询"
+      ],
+      "text": "业务模块\n\n杂费管理\n62\n杂费项目配置\n项目搜索\n项目分类\n全部分类\n启停状态\n全部状态\n查询\n新增杂费\n项目编码\t项目名称\t分类\t默认分摊\t状态\n\n项目编码\n\t\n项目名称\n\t\n分类\n\t\n默认分摊\n\t\n状态\n\nQA261112-MISC01\tQA261112 测试杂费\t其他杂费\t手工分摊\t启用\n共 1 条\n1\n杂费分摊查询\n分摊搜索\n分类\n全部分类\n出运单号\n业务员标识\n查询\n分摊记录 1 条\nUSD 5.00\n已进入单票利润成本\n分摊单号\t杂费项目\t分类\t出运单\t客户\t业务员\t分摊日\t金额\t方式\nMFA-SN2JDU\tQA261112 测试杂费\t其他杂费\tSP-DAEPEG\tQA261112 测试客户\t-\t2026-11-12\tUSD 5.00\t手工分摊\n共 1 条\n1",
+      "bundle": [
+        "http://localhost:8080/assets/index-Dn950HlG.js"
+      ]
+    },
+    "detail": {
+      "url": "http://localhost:8080/finance/misc/9016bf9c-45e0-4e65-8602-e5d432717092",
+      "heading": "杂费管理",
+      "sections": [
+        "单票杂费分摊"
+      ],
+      "text": "业务模块\n\n杂费管理\n62\n杂费管理\n单票杂费分摊\n当前项目\nQA261112 测试杂费\n分类\n其他杂费\n默认方式\n手工分摊\n状态\n启用\n分摊单号\n项目标识\n出运单标识\n出运单号\n业务员标识\n业务员姓名\n分摊日期\n金额\n币种\n分摊方式\n手工分摊\n分摊依据\n备注\n保存分摊",
+      "bundle": [
+        "http://localhost:8080/assets/index-Dn950HlG.js"
+      ]
+    },
+    "refreshed": {
+      "url": "http://localhost:8080/finance/misc/9016bf9c-45e0-4e65-8602-e5d432717092",
+      "heading": "杂费管理",
+      "sections": [
+        "单票杂费分摊"
+      ],
+      "text": "业务模块\n\n杂费管理\n62\n杂费管理\n单票杂费分摊\n当前项目\nQA261112 测试杂费\n分类\n其他杂费\n默认方式\n手工分摊\n状态\n启用\n分摊单号\n项目标识\n出运单标识\n出运单号\n业务员标识\n业务员姓名\n分摊日期\n金额\n币种\n分摊方式\n手工分摊\n分摊依据\n备注\n保存分摊",
+      "bundle": [
+        "http://localhost:8080/assets/index-Dn950HlG.js"
+      ]
+    },
+    "end": {
+      "url": "http://localhost:8080/finance/misc",
+      "heading": "杂费管理",
+      "sections": [
+        "杂费项目配置",
+        "杂费分摊查询"
+      ],
+      "text": "业务模块\n\n杂费管理\n62\n杂费项目配置\n项目搜索\n项目分类\n全部分类\n启停状态\n全部状态\n查询\n新增杂费\n项目编码\t项目名称\t分类\t默认分摊\t状态\n\n项目编码\n\t\n项目名称\n\t\n分类\n\t\n默认分摊\n\t\n状态\n\nQA261112-MISC01\tQA261112 测试杂费\t其他杂费\t手工分摊\t启用\n共 1 条\n1\n杂费分摊查询\n分摊搜索\n分类\n全部分类\n出运单号\n业务员标识\n查询\n分摊记录 1 条\nUSD 5.00\n已进入单票利润成本\n分摊单号\t杂费项目\t分类\t出运单\t客户\t业务员\t分摊日\t金额\t方式\nMFA-SN2JDU\tQA261112 测试杂费\t其他杂费\tSP-DAEPEG\tQA261112 测试客户\t-\t2026-11-12\tUSD 5.00\t手工分摊\n共 1 条\n1",
+      "bundle": [
+        "http://localhost:8080/assets/index-Dn950HlG.js"
+      ]
+    },
+    "menuFallback": true,
+    "shots": [
+      "screenshots/misc-390-A01-list.png",
+      "screenshots/misc-390-A01-detail.png",
+      "screenshots/misc-390-A01-refresh.png",
+      "screenshots/misc-390-A01-return.png"
+    ]
+  },
+  {
+    "route": "/finance/settlement",
+    "viewport": [
+      390,
+      844
+    ],
+    "name": "FS-PT3G9T",
+    "error": "ElementResolutionError: page.click failed: Selector xpath=//tr[@data-row-key]//button[@type=\"button\" and contains(@class,\"row-button\") and normalize-space(.)=\"FS-PT3G9T\"] matched 0 elements. The page has been idle for 500ms with no DOM changes and no network requests in flight, so the target is not about to appear. Check the selector against a fresh snapshot, or use page.waitForSelector() when the element is expected later.",
+    "shots": []
+  }
+]

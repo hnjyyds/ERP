@@ -1,0 +1,6831 @@
+[
+  {
+    "batch": "B03",
+    "page": "工作台",
+    "route": "/",
+    "id": "A04",
+    "action": "找到页面主操作",
+    "expected": "新增/生成入口明确；筛选与主操作有合理分组；没有按钮意外落入某个字段列下方",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "收款管理",
+    "route": "/finance/receipts",
+    "id": "A04",
+    "action": "找到页面主操作",
+    "expected": "新增/生成入口明确；筛选与主操作有合理分组；没有按钮意外落入某个字段列下方",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "付款管理",
+    "route": "/finance/payments",
+    "id": "A04",
+    "action": "找到页面主操作",
+    "expected": "新增/生成入口明确；筛选与主操作有合理分组；没有按钮意外落入某个字段列下方",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "付费管理",
+    "route": "/finance/fees",
+    "id": "A04",
+    "action": "找到页面主操作",
+    "expected": "新增/生成入口明确；筛选与主操作有合理分组；没有按钮意外落入某个字段列下方",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "核销退税",
+    "route": "/finance/tax",
+    "id": "A04",
+    "action": "找到页面主操作",
+    "expected": "新增/生成入口明确；筛选与主操作有合理分组；没有按钮意外落入某个字段列下方",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "杂费管理",
+    "route": "/finance/misc",
+    "id": "A04",
+    "action": "找到页面主操作",
+    "expected": "新增/生成入口明确；筛选与主操作有合理分组；没有按钮意外落入某个字段列下方",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "结算核算",
+    "route": "/finance/settlement",
+    "id": "A04",
+    "action": "找到页面主操作",
+    "expected": "新增/生成入口明确；筛选与主操作有合理分组；没有按钮意外落入某个字段列下方",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "报销管理",
+    "route": "/finance/reimbursements",
+    "id": "A04",
+    "action": "找到页面主操作",
+    "expected": "新增/生成入口明确；筛选与主操作有合理分组；没有按钮意外落入某个字段列下方",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "口岸数据",
+    "route": "/finance/port-data",
+    "id": "A04",
+    "action": "找到页面主操作",
+    "expected": "新增/生成入口明确；筛选与主操作有合理分组；没有按钮意外落入某个字段列下方",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "组织管理",
+    "route": "/organization/users",
+    "id": "A04",
+    "action": "找到页面主操作",
+    "expected": "新增/生成入口明确；筛选与主操作有合理分组；没有按钮意外落入某个字段列下方",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "MCP 接入",
+    "route": "/system/mcp",
+    "id": "A04",
+    "action": "找到页面主操作",
+    "expected": "新增/生成入口明确；筛选与主操作有合理分组；没有按钮意外落入某个字段列下方",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "待办工作区",
+    "route": "/workspace/todos",
+    "id": "A04",
+    "action": "找到页面主操作",
+    "expected": "新增/生成入口明确；筛选与主操作有合理分组；没有按钮意外落入某个字段列下方",
+    "result": "未测",
+    "evidence": [
+      "system-pass/workspace-pages.json"
+    ],
+    "reason": "三档从工作台真实入口进入并滚到页末，已记录当前内容；其余适用控件/数据/权限状态尚未逐项核验，不以页面打开代替验收。"
+  },
+  {
+    "batch": "B03",
+    "page": "日程工作区",
+    "route": "/workspace/schedules",
+    "id": "A04",
+    "action": "找到页面主操作",
+    "expected": "新增/生成入口明确；筛选与主操作有合理分组；没有按钮意外落入某个字段列下方",
+    "result": "未测",
+    "evidence": [
+      "system-pass/workspace-pages.json"
+    ],
+    "reason": "三档从工作台真实入口进入并滚到页末，已记录当前内容；其余适用控件/数据/权限状态尚未逐项核验，不以页面打开代替验收。"
+  },
+  {
+    "batch": "B03",
+    "page": "消息工作区",
+    "route": "/workspace/notifications",
+    "id": "A04",
+    "action": "找到页面主操作",
+    "expected": "新增/生成入口明确；筛选与主操作有合理分组；没有按钮意外落入某个字段列下方",
+    "result": "未测",
+    "evidence": [
+      "system-pass/workspace-pages.json"
+    ],
+    "reason": "三档从工作台真实入口进入并滚到页末，已记录当前内容；其余适用控件/数据/权限状态尚未逐项核验，不以页面打开代替验收。"
+  },
+  {
+    "batch": "B01",
+    "page": "商品资料",
+    "route": "/masterdata/products",
+    "id": "B01",
+    "action": "对照同一工具栏的输入、选择、日期、按钮",
+    "expected": "同类控件高度与上下边缘一致；差异有明确设计目的；不能只检查外框而忽略内容",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B01",
+    "page": "供应商资料",
+    "route": "/masterdata/suppliers",
+    "id": "B01",
+    "action": "对照同一工具栏的输入、选择、日期、按钮",
+    "expected": "同类控件高度与上下边缘一致；差异有明确设计目的；不能只检查外框而忽略内容",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B01",
+    "page": "客户资料",
+    "route": "/masterdata/customers",
+    "id": "B01",
+    "action": "对照同一工具栏的输入、选择、日期、按钮",
+    "expected": "同类控件高度与上下边缘一致；差异有明确设计目的；不能只检查外框而忽略内容",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B01",
+    "page": "合作伙伴",
+    "route": "/masterdata/partners",
+    "id": "B01",
+    "action": "对照同一工具栏的输入、选择、日期、按钮",
+    "expected": "同类控件高度与上下边缘一致；差异有明确设计目的；不能只检查外框而忽略内容",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B01",
+    "page": "单证资料",
+    "route": "/masterdata/document-parties",
+    "id": "B01",
+    "action": "对照同一工具栏的输入、选择、日期、按钮",
+    "expected": "同类控件高度与上下边缘一致；差异有明确设计目的；不能只检查外框而忽略内容",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B01",
+    "page": "出口合同",
+    "route": "/sales/contracts",
+    "id": "B01",
+    "action": "对照同一工具栏的输入、选择、日期、按钮",
+    "expected": "同类控件高度与上下边缘一致；差异有明确设计目的；不能只检查外框而忽略内容",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B01",
+    "page": "采购合同",
+    "route": "/purchase/contracts",
+    "id": "B01",
+    "action": "对照同一工具栏的输入、选择、日期、按钮",
+    "expected": "同类控件高度与上下边缘一致；差异有明确设计目的；不能只检查外框而忽略内容",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B01",
+    "page": "出口报价",
+    "route": "/sales/quotations",
+    "id": "B01",
+    "action": "对照同一工具栏的输入、选择、日期、按钮",
+    "expected": "同类控件高度与上下边缘一致；差异有明确设计目的；不能只检查外框而忽略内容",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B01",
+    "page": "出货明细",
+    "route": "/sales/shipments",
+    "id": "B01",
+    "action": "对照同一工具栏的输入、选择、日期、按钮",
+    "expected": "同类控件高度与上下边缘一致；差异有明确设计目的；不能只检查外框而忽略内容",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B01",
+    "page": "采购询价",
+    "route": "/purchase/inquiries",
+    "id": "B01",
+    "action": "对照同一工具栏的输入、选择、日期、按钮",
+    "expected": "同类控件高度与上下边缘一致；差异有明确设计目的；不能只检查外框而忽略内容",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B01",
+    "page": "开票通知",
+    "route": "/purchase/invoice-notices",
+    "id": "B01",
+    "action": "对照同一工具栏的输入、选择、日期、按钮",
+    "expected": "同类控件高度与上下边缘一致；差异有明确设计目的；不能只检查外框而忽略内容",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B02",
+    "page": "QC 中心",
+    "route": "/quality/inspections",
+    "id": "B01",
+    "action": "对照同一工具栏的输入、选择、日期、按钮",
+    "expected": "同类控件高度与上下边缘一致；差异有明确设计目的；不能只检查外框而忽略内容",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+  },
+  {
+    "batch": "B02",
+    "page": "我的 QC 任务",
+    "route": "/quality/tasks",
+    "id": "B01",
+    "action": "对照同一工具栏的输入、选择、日期、按钮",
+    "expected": "同类控件高度与上下边缘一致；差异有明确设计目的；不能只检查外框而忽略内容",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+  },
+  {
+    "batch": "B02",
+    "page": "跟单中心",
+    "route": "/purchase/followup",
+    "id": "B01",
+    "action": "对照同一工具栏的输入、选择、日期、按钮",
+    "expected": "同类控件高度与上下边缘一致；差异有明确设计目的；不能只检查外框而忽略内容",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+  },
+  {
+    "batch": "B02",
+    "page": "样品登记",
+    "route": "/sample/records",
+    "id": "B01",
+    "action": "对照同一工具栏的输入、选择、日期、按钮",
+    "expected": "同类控件高度与上下边缘一致；差异有明确设计目的；不能只检查外框而忽略内容",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+  },
+  {
+    "batch": "B02",
+    "page": "打样管理",
+    "route": "/sample/requests",
+    "id": "B01",
+    "action": "对照同一工具栏的输入、选择、日期、按钮",
+    "expected": "同类控件高度与上下边缘一致；差异有明确设计目的；不能只检查外框而忽略内容",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+  },
+  {
+    "batch": "B02",
+    "page": "寄样管理",
+    "route": "/sample/deliveries",
+    "id": "B01",
+    "action": "对照同一工具栏的输入、选择、日期、按钮",
+    "expected": "同类控件高度与上下边缘一致；差异有明确设计目的；不能只检查外框而忽略内容",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+  },
+  {
+    "batch": "B02",
+    "page": "入仓",
+    "route": "/warehouse/inbound-orders",
+    "id": "B01",
+    "action": "对照同一工具栏的输入、选择、日期、按钮",
+    "expected": "同类控件高度与上下边缘一致；差异有明确设计目的；不能只检查外框而忽略内容",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+  },
+  {
+    "batch": "B02",
+    "page": "入库计划",
+    "route": "/warehouse/inbound-plans",
+    "id": "B01",
+    "action": "对照同一工具栏的输入、选择、日期、按钮",
+    "expected": "同类控件高度与上下边缘一致；差异有明确设计目的；不能只检查外框而忽略内容",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+  },
+  {
+    "batch": "B02",
+    "page": "出库计划",
+    "route": "/warehouse/outbound-plans",
+    "id": "B01",
+    "action": "对照同一工具栏的输入、选择、日期、按钮",
+    "expected": "同类控件高度与上下边缘一致；差异有明确设计目的；不能只检查外框而忽略内容",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+  },
+  {
+    "batch": "B02",
+    "page": "货物出库",
+    "route": "/warehouse/outbound-orders",
+    "id": "B01",
+    "action": "对照同一工具栏的输入、选择、日期、按钮",
+    "expected": "同类控件高度与上下边缘一致；差异有明确设计目的；不能只检查外框而忽略内容",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+  },
+  {
+    "batch": "B02",
+    "page": "库存盘点",
+    "route": "/warehouse/stocktakes",
+    "id": "B01",
+    "action": "对照同一工具栏的输入、选择、日期、按钮",
+    "expected": "同类控件高度与上下边缘一致；差异有明确设计目的；不能只检查外框而忽略内容",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+  },
+  {
+    "batch": "B03",
+    "page": "工作台",
+    "route": "/",
+    "id": "B01",
+    "action": "对照同一工具栏的输入、选择、日期、按钮",
+    "expected": "同类控件高度与上下边缘一致；差异有明确设计目的；不能只检查外框而忽略内容",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "收款管理",
+    "route": "/finance/receipts",
+    "id": "B01",
+    "action": "对照同一工具栏的输入、选择、日期、按钮",
+    "expected": "同类控件高度与上下边缘一致；差异有明确设计目的；不能只检查外框而忽略内容",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "付款管理",
+    "route": "/finance/payments",
+    "id": "B01",
+    "action": "对照同一工具栏的输入、选择、日期、按钮",
+    "expected": "同类控件高度与上下边缘一致；差异有明确设计目的；不能只检查外框而忽略内容",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "付费管理",
+    "route": "/finance/fees",
+    "id": "B01",
+    "action": "对照同一工具栏的输入、选择、日期、按钮",
+    "expected": "同类控件高度与上下边缘一致；差异有明确设计目的；不能只检查外框而忽略内容",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "核销退税",
+    "route": "/finance/tax",
+    "id": "B01",
+    "action": "对照同一工具栏的输入、选择、日期、按钮",
+    "expected": "同类控件高度与上下边缘一致；差异有明确设计目的；不能只检查外框而忽略内容",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "杂费管理",
+    "route": "/finance/misc",
+    "id": "B01",
+    "action": "对照同一工具栏的输入、选择、日期、按钮",
+    "expected": "同类控件高度与上下边缘一致；差异有明确设计目的；不能只检查外框而忽略内容",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "结算核算",
+    "route": "/finance/settlement",
+    "id": "B01",
+    "action": "对照同一工具栏的输入、选择、日期、按钮",
+    "expected": "同类控件高度与上下边缘一致；差异有明确设计目的；不能只检查外框而忽略内容",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "报销管理",
+    "route": "/finance/reimbursements",
+    "id": "B01",
+    "action": "对照同一工具栏的输入、选择、日期、按钮",
+    "expected": "同类控件高度与上下边缘一致；差异有明确设计目的；不能只检查外框而忽略内容",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "口岸数据",
+    "route": "/finance/port-data",
+    "id": "B01",
+    "action": "对照同一工具栏的输入、选择、日期、按钮",
+    "expected": "同类控件高度与上下边缘一致；差异有明确设计目的；不能只检查外框而忽略内容",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "组织管理",
+    "route": "/organization/users",
+    "id": "B01",
+    "action": "对照同一工具栏的输入、选择、日期、按钮",
+    "expected": "同类控件高度与上下边缘一致；差异有明确设计目的；不能只检查外框而忽略内容",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "MCP 接入",
+    "route": "/system/mcp",
+    "id": "B01",
+    "action": "对照同一工具栏的输入、选择、日期、按钮",
+    "expected": "同类控件高度与上下边缘一致；差异有明确设计目的；不能只检查外框而忽略内容",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "待办工作区",
+    "route": "/workspace/todos",
+    "id": "B01",
+    "action": "对照同一工具栏的输入、选择、日期、按钮",
+    "expected": "同类控件高度与上下边缘一致；差异有明确设计目的；不能只检查外框而忽略内容",
+    "result": "未测",
+    "evidence": [
+      "system-pass/workspace-pages.json"
+    ],
+    "reason": "三档从工作台真实入口进入并滚到页末，已记录当前内容；其余适用控件/数据/权限状态尚未逐项核验，不以页面打开代替验收。"
+  },
+  {
+    "batch": "B03",
+    "page": "日程工作区",
+    "route": "/workspace/schedules",
+    "id": "B01",
+    "action": "对照同一工具栏的输入、选择、日期、按钮",
+    "expected": "同类控件高度与上下边缘一致；差异有明确设计目的；不能只检查外框而忽略内容",
+    "result": "未测",
+    "evidence": [
+      "system-pass/workspace-pages.json"
+    ],
+    "reason": "三档从工作台真实入口进入并滚到页末，已记录当前内容；其余适用控件/数据/权限状态尚未逐项核验，不以页面打开代替验收。"
+  },
+  {
+    "batch": "B03",
+    "page": "消息工作区",
+    "route": "/workspace/notifications",
+    "id": "B01",
+    "action": "对照同一工具栏的输入、选择、日期、按钮",
+    "expected": "同类控件高度与上下边缘一致；差异有明确设计目的；不能只检查外框而忽略内容",
+    "result": "未测",
+    "evidence": [
+      "system-pass/workspace-pages.json"
+    ],
+    "reason": "三档从工作台真实入口进入并滚到页末，已记录当前内容；其余适用控件/数据/权限状态尚未逐项核验，不以页面打开代替验收。"
+  },
+  {
+    "batch": "B01",
+    "page": "商品资料",
+    "route": "/masterdata/products",
+    "id": "B02",
+    "action": "查看普通、聚焦、填写后的控件内容",
+    "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下",
+    "result": "未测",
+    "evidence": [
+      "../全站表格对齐复验.md",
+      "../global-alignment/point-reverify.json",
+      "../../UIQA-20261209/table-readonly.json"
+    ],
+    "reason": "主列表当前数据的三档对齐/列宽/首末列与当页末行滚动已核验；详情、表单及其余控件/状态未完整覆盖，保留整项未测。",
+    "verified_scenarios_20261209": {
+      "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
+      "result": "通过",
+      "evidence": "../../UIQA-20261209/逐场景执行台账.md"
+    }
+  },
+  {
+    "batch": "B01",
+    "page": "供应商资料",
+    "route": "/masterdata/suppliers",
+    "id": "B02",
+    "action": "查看普通、聚焦、填写后的控件内容",
+    "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261209/table-readonly.json"
+    ],
+    "reason": "主列表当前数据的三档对齐/列宽/首末列与当页末行滚动已核验；详情、表单及其余控件/状态未完整覆盖，保留整项未测。",
+    "verified_scenarios_20261209": {
+      "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
+      "result": "通过",
+      "evidence": "../../UIQA-20261209/逐场景执行台账.md"
+    }
+  },
+  {
+    "batch": "B01",
+    "page": "客户资料",
+    "route": "/masterdata/customers",
+    "id": "B02",
+    "action": "查看普通、聚焦、填写后的控件内容",
+    "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261209/table-readonly.json"
+    ],
+    "reason": "主列表当前数据的三档对齐/列宽/首末列与当页末行滚动已核验；详情、表单及其余控件/状态未完整覆盖，保留整项未测。",
+    "verified_scenarios_20261209": {
+      "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
+      "result": "通过",
+      "evidence": "../../UIQA-20261209/逐场景执行台账.md"
+    }
+  },
+  {
+    "batch": "B01",
+    "page": "合作伙伴",
+    "route": "/masterdata/partners",
+    "id": "B02",
+    "action": "查看普通、聚焦、填写后的控件内容",
+    "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261209/table-readonly.json"
+    ],
+    "reason": "主列表当前数据的三档对齐/列宽/首末列与当页末行滚动已核验；详情、表单及其余控件/状态未完整覆盖，保留整项未测。",
+    "verified_scenarios_20261209": {
+      "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
+      "result": "通过",
+      "evidence": "../../UIQA-20261209/逐场景执行台账.md"
+    }
+  },
+  {
+    "batch": "B01",
+    "page": "单证资料",
+    "route": "/masterdata/document-parties",
+    "id": "B02",
+    "action": "查看普通、聚焦、填写后的控件内容",
+    "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261209/table-readonly.json"
+    ],
+    "reason": "主列表当前数据的三档对齐/列宽/首末列与当页末行滚动已核验；详情、表单及其余控件/状态未完整覆盖，保留整项未测。",
+    "verified_scenarios_20261209": {
+      "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
+      "result": "通过",
+      "evidence": "../../UIQA-20261209/逐场景执行台账.md"
+    }
+  },
+  {
+    "batch": "B01",
+    "page": "出口合同",
+    "route": "/sales/contracts",
+    "id": "B02",
+    "action": "查看普通、聚焦、填写后的控件内容",
+    "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261209/table-readonly.json"
+    ],
+    "reason": "主列表当前数据的三档对齐/列宽/首末列与当页末行滚动已核验；详情、表单及其余控件/状态未完整覆盖，保留整项未测。",
+    "verified_scenarios_20261209": {
+      "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
+      "result": "通过",
+      "evidence": "../../UIQA-20261209/逐场景执行台账.md"
+    }
+  },
+  {
+    "batch": "B01",
+    "page": "采购合同",
+    "route": "/purchase/contracts",
+    "id": "B02",
+    "action": "查看普通、聚焦、填写后的控件内容",
+    "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261209/table-readonly.json"
+    ],
+    "reason": "主列表当前数据的三档对齐/列宽/首末列与当页末行滚动已核验；详情、表单及其余控件/状态未完整覆盖，保留整项未测。",
+    "verified_scenarios_20261209": {
+      "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
+      "result": "通过",
+      "evidence": "../../UIQA-20261209/逐场景执行台账.md"
+    }
+  },
+  {
+    "batch": "B01",
+    "page": "出口报价",
+    "route": "/sales/quotations",
+    "id": "B02",
+    "action": "查看普通、聚焦、填写后的控件内容",
+    "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261209/table-readonly.json"
+    ],
+    "reason": "主列表当前数据的三档对齐/列宽/首末列与当页末行滚动已核验；详情、表单及其余控件/状态未完整覆盖，保留整项未测。",
+    "verified_scenarios_20261209": {
+      "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
+      "result": "通过",
+      "evidence": "../../UIQA-20261209/逐场景执行台账.md"
+    }
+  },
+  {
+    "batch": "B01",
+    "page": "出货明细",
+    "route": "/sales/shipments",
+    "id": "B02",
+    "action": "查看普通、聚焦、填写后的控件内容",
+    "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261209/table-readonly.json"
+    ],
+    "reason": "主列表当前数据的三档对齐/列宽/首末列与当页末行滚动已核验；详情、表单及其余控件/状态未完整覆盖，保留整项未测。",
+    "verified_scenarios_20261209": {
+      "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
+      "result": "通过",
+      "evidence": "../../UIQA-20261209/逐场景执行台账.md"
+    }
+  },
+  {
+    "batch": "B01",
+    "page": "采购询价",
+    "route": "/purchase/inquiries",
+    "id": "B02",
+    "action": "查看普通、聚焦、填写后的控件内容",
+    "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261209/table-readonly.json"
+    ],
+    "reason": "主列表当前数据的三档对齐/列宽/首末列与当页末行滚动已核验；详情、表单及其余控件/状态未完整覆盖，保留整项未测。",
+    "verified_scenarios_20261209": {
+      "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
+      "result": "通过",
+      "evidence": "../../UIQA-20261209/逐场景执行台账.md"
+    }
+  },
+  {
+    "batch": "B01",
+    "page": "开票通知",
+    "route": "/purchase/invoice-notices",
+    "id": "B02",
+    "action": "查看普通、聚焦、填写后的控件内容",
+    "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261209/table-readonly.json"
+    ],
+    "reason": "主列表当前数据的三档对齐/列宽/首末列与当页末行滚动已核验；详情、表单及其余控件/状态未完整覆盖，保留整项未测。",
+    "verified_scenarios_20261209": {
+      "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
+      "result": "通过",
+      "evidence": "../../UIQA-20261209/逐场景执行台账.md"
+    }
+  },
+  {
+    "batch": "B02",
+    "page": "QC 中心",
+    "route": "/quality/inspections",
+    "id": "B02",
+    "action": "查看普通、聚焦、填写后的控件内容",
+    "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261209/table-readonly.json"
+    ],
+    "reason": "主列表当前数据的三档对齐/列宽/首末列与当页末行滚动已核验；详情、表单及其余控件/状态未完整覆盖，保留整项未测。",
+    "verified_scenarios_20261209": {
+      "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
+      "result": "通过",
+      "evidence": "../../UIQA-20261209/逐场景执行台账.md"
+    }
+  },
+  {
+    "batch": "B02",
+    "page": "我的 QC 任务",
+    "route": "/quality/tasks",
+    "id": "B02",
+    "action": "查看普通、聚焦、填写后的控件内容",
+    "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261209/table-readonly.json"
+    ],
+    "reason": "主列表当前数据的三档对齐/列宽/首末列与当页末行滚动已核验；详情、表单及其余控件/状态未完整覆盖，保留整项未测。",
+    "verified_scenarios_20261209": {
+      "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
+      "result": "通过",
+      "evidence": "../../UIQA-20261209/逐场景执行台账.md"
+    }
+  },
+  {
+    "batch": "B02",
+    "page": "跟单中心",
+    "route": "/purchase/followup",
+    "id": "B02",
+    "action": "查看普通、聚焦、填写后的控件内容",
+    "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261209/table-readonly.json"
+    ],
+    "reason": "主列表当前数据的三档对齐/列宽/首末列与当页末行滚动已核验；详情、表单及其余控件/状态未完整覆盖，保留整项未测。",
+    "verified_scenarios_20261209": {
+      "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
+      "result": "通过",
+      "evidence": "../../UIQA-20261209/逐场景执行台账.md"
+    }
+  },
+  {
+    "batch": "B02",
+    "page": "样品登记",
+    "route": "/sample/records",
+    "id": "B02",
+    "action": "查看普通、聚焦、填写后的控件内容",
+    "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261209/table-readonly.json"
+    ],
+    "reason": "主列表当前数据的三档对齐/列宽/首末列与当页末行滚动已核验；详情、表单及其余控件/状态未完整覆盖，保留整项未测。",
+    "verified_scenarios_20261209": {
+      "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
+      "result": "通过",
+      "evidence": "../../UIQA-20261209/逐场景执行台账.md"
+    }
+  },
+  {
+    "batch": "B02",
+    "page": "打样管理",
+    "route": "/sample/requests",
+    "id": "B02",
+    "action": "查看普通、聚焦、填写后的控件内容",
+    "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261209/table-readonly.json"
+    ],
+    "reason": "主列表当前数据的三档对齐/列宽/首末列与当页末行滚动已核验；详情、表单及其余控件/状态未完整覆盖，保留整项未测。",
+    "verified_scenarios_20261209": {
+      "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
+      "result": "通过",
+      "evidence": "../../UIQA-20261209/逐场景执行台账.md"
+    }
+  },
+  {
+    "batch": "B02",
+    "page": "寄样管理",
+    "route": "/sample/deliveries",
+    "id": "B02",
+    "action": "查看普通、聚焦、填写后的控件内容",
+    "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261209/table-readonly.json"
+    ],
+    "reason": "主列表当前数据的三档对齐/列宽/首末列与当页末行滚动已核验；详情、表单及其余控件/状态未完整覆盖，保留整项未测。",
+    "verified_scenarios_20261209": {
+      "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
+      "result": "通过",
+      "evidence": "../../UIQA-20261209/逐场景执行台账.md"
+    }
+  },
+  {
+    "batch": "B02",
+    "page": "入仓",
+    "route": "/warehouse/inbound-orders",
+    "id": "B02",
+    "action": "查看普通、聚焦、填写后的控件内容",
+    "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261209/table-readonly.json"
+    ],
+    "reason": "主列表当前数据的三档对齐/列宽/首末列与当页末行滚动已核验；详情、表单及其余控件/状态未完整覆盖，保留整项未测。",
+    "verified_scenarios_20261209": {
+      "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
+      "result": "通过",
+      "evidence": "../../UIQA-20261209/逐场景执行台账.md"
+    }
+  },
+  {
+    "batch": "B02",
+    "page": "入库计划",
+    "route": "/warehouse/inbound-plans",
+    "id": "B02",
+    "action": "查看普通、聚焦、填写后的控件内容",
+    "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261209/table-readonly.json"
+    ],
+    "reason": "主列表当前数据的三档对齐/列宽/首末列与当页末行滚动已核验；详情、表单及其余控件/状态未完整覆盖，保留整项未测。",
+    "verified_scenarios_20261209": {
+      "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
+      "result": "通过",
+      "evidence": "../../UIQA-20261209/逐场景执行台账.md"
+    }
+  },
+  {
+    "batch": "B02",
+    "page": "出库计划",
+    "route": "/warehouse/outbound-plans",
+    "id": "B02",
+    "action": "查看普通、聚焦、填写后的控件内容",
+    "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261209/table-readonly.json"
+    ],
+    "reason": "主列表当前数据的三档对齐/列宽/首末列与当页末行滚动已核验；详情、表单及其余控件/状态未完整覆盖，保留整项未测。",
+    "verified_scenarios_20261209": {
+      "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
+      "result": "通过",
+      "evidence": "../../UIQA-20261209/逐场景执行台账.md"
+    }
+  },
+  {
+    "batch": "B02",
+    "page": "货物出库",
+    "route": "/warehouse/outbound-orders",
+    "id": "B02",
+    "action": "查看普通、聚焦、填写后的控件内容",
+    "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261209/table-readonly.json"
+    ],
+    "reason": "主列表当前数据的三档对齐/列宽/首末列与当页末行滚动已核验；详情、表单及其余控件/状态未完整覆盖，保留整项未测。",
+    "verified_scenarios_20261209": {
+      "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
+      "result": "通过",
+      "evidence": "../../UIQA-20261209/逐场景执行台账.md"
+    }
+  },
+  {
+    "batch": "B02",
+    "page": "库存盘点",
+    "route": "/warehouse/stocktakes",
+    "id": "B02",
+    "action": "查看普通、聚焦、填写后的控件内容",
+    "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261209/table-readonly.json"
+    ],
+    "reason": "主列表当前数据的三档对齐/列宽/首末列与当页末行滚动已核验；详情、表单及其余控件/状态未完整覆盖，保留整项未测。",
+    "verified_scenarios_20261209": {
+      "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
+      "result": "通过",
+      "evidence": "../../UIQA-20261209/逐场景执行台账.md"
+    }
+  },
+  {
+    "batch": "B03",
+    "page": "工作台",
+    "route": "/",
+    "id": "B02",
+    "action": "查看普通、聚焦、填写后的控件内容",
+    "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "收款管理",
+    "route": "/finance/receipts",
+    "id": "B02",
+    "action": "查看普通、聚焦、填写后的控件内容",
+    "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "付款管理",
+    "route": "/finance/payments",
+    "id": "B02",
+    "action": "查看普通、聚焦、填写后的控件内容",
+    "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "付费管理",
+    "route": "/finance/fees",
+    "id": "B02",
+    "action": "查看普通、聚焦、填写后的控件内容",
+    "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "核销退税",
+    "route": "/finance/tax",
+    "id": "B02",
+    "action": "查看普通、聚焦、填写后的控件内容",
+    "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "杂费管理",
+    "route": "/finance/misc",
+    "id": "B02",
+    "action": "查看普通、聚焦、填写后的控件内容",
+    "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "结算核算",
+    "route": "/finance/settlement",
+    "id": "B02",
+    "action": "查看普通、聚焦、填写后的控件内容",
+    "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "报销管理",
+    "route": "/finance/reimbursements",
+    "id": "B02",
+    "action": "查看普通、聚焦、填写后的控件内容",
+    "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "口岸数据",
+    "route": "/finance/port-data",
+    "id": "B02",
+    "action": "查看普通、聚焦、填写后的控件内容",
+    "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "组织管理",
+    "route": "/organization/users",
+    "id": "B02",
+    "action": "查看普通、聚焦、填写后的控件内容",
+    "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "MCP 接入",
+    "route": "/system/mcp",
+    "id": "B02",
+    "action": "查看普通、聚焦、填写后的控件内容",
+    "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "待办工作区",
+    "route": "/workspace/todos",
+    "id": "B02",
+    "action": "查看普通、聚焦、填写后的控件内容",
+    "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下",
+    "result": "未测",
+    "evidence": [
+      "system-pass/workspace-pages.json"
+    ],
+    "reason": "三档从工作台真实入口进入并滚到页末，已记录当前内容；其余适用控件/数据/权限状态尚未逐项核验，不以页面打开代替验收。"
+  },
+  {
+    "batch": "B03",
+    "page": "日程工作区",
+    "route": "/workspace/schedules",
+    "id": "B02",
+    "action": "查看普通、聚焦、填写后的控件内容",
+    "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下",
+    "result": "未测",
+    "evidence": [
+      "system-pass/workspace-pages.json"
+    ],
+    "reason": "三档从工作台真实入口进入并滚到页末，已记录当前内容；其余适用控件/数据/权限状态尚未逐项核验，不以页面打开代替验收。"
+  },
+  {
+    "batch": "B03",
+    "page": "消息工作区",
+    "route": "/workspace/notifications",
+    "id": "B02",
+    "action": "查看普通、聚焦、填写后的控件内容",
+    "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下",
+    "result": "未测",
+    "evidence": [
+      "system-pass/workspace-pages.json"
+    ],
+    "reason": "三档从工作台真实入口进入并滚到页末，已记录当前内容；其余适用控件/数据/权限状态尚未逐项核验，不以页面打开代替验收。"
+  },
+  {
+    "batch": "B01",
+    "page": "商品资料",
+    "route": "/masterdata/products",
+    "id": "B04",
+    "action": "检查字段宽度和按钮宽度",
+    "expected": "字段按内容与布局分配；按钮不被无意拉成长条，也不因等分导致文字裁切；关联字段相邻",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261214/batch-500/逐项执行台账.md"
+    ],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定 2026-12-14 增补部分场景证据，整项其余状态待验收。"
+  },
+  {
+    "batch": "B01",
+    "page": "供应商资料",
+    "route": "/masterdata/suppliers",
+    "id": "B04",
+    "action": "检查字段宽度和按钮宽度",
+    "expected": "字段按内容与布局分配；按钮不被无意拉成长条，也不因等分导致文字裁切；关联字段相邻",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261214/batch-500/逐项执行台账.md"
+    ],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定 2026-12-14 增补部分场景证据，整项其余状态待验收。"
+  },
+  {
+    "batch": "B01",
+    "page": "客户资料",
+    "route": "/masterdata/customers",
+    "id": "B04",
+    "action": "检查字段宽度和按钮宽度",
+    "expected": "字段按内容与布局分配；按钮不被无意拉成长条，也不因等分导致文字裁切；关联字段相邻",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261214/batch-500/逐项执行台账.md"
+    ],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定 2026-12-14 增补部分场景证据，整项其余状态待验收。"
+  },
+  {
+    "batch": "B01",
+    "page": "合作伙伴",
+    "route": "/masterdata/partners",
+    "id": "B04",
+    "action": "检查字段宽度和按钮宽度",
+    "expected": "字段按内容与布局分配；按钮不被无意拉成长条，也不因等分导致文字裁切；关联字段相邻",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261214/batch-500/逐项执行台账.md"
+    ],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定 2026-12-14 增补部分场景证据，整项其余状态待验收。"
+  },
+  {
+    "batch": "B01",
+    "page": "单证资料",
+    "route": "/masterdata/document-parties",
+    "id": "B04",
+    "action": "检查字段宽度和按钮宽度",
+    "expected": "字段按内容与布局分配；按钮不被无意拉成长条，也不因等分导致文字裁切；关联字段相邻",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261214/batch-500/逐项执行台账.md"
+    ],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定 2026-12-14 增补部分场景证据，整项其余状态待验收。"
+  },
+  {
+    "batch": "B01",
+    "page": "出口合同",
+    "route": "/sales/contracts",
+    "id": "B04",
+    "action": "检查字段宽度和按钮宽度",
+    "expected": "字段按内容与布局分配；按钮不被无意拉成长条，也不因等分导致文字裁切；关联字段相邻",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261214/batch-500/逐项执行台账.md"
+    ],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定 2026-12-14 增补部分场景证据，整项其余状态待验收。"
+  },
+  {
+    "batch": "B01",
+    "page": "采购合同",
+    "route": "/purchase/contracts",
+    "id": "B04",
+    "action": "检查字段宽度和按钮宽度",
+    "expected": "字段按内容与布局分配；按钮不被无意拉成长条，也不因等分导致文字裁切；关联字段相邻",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261214/batch-500/逐项执行台账.md"
+    ],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定 2026-12-14 增补部分场景证据，整项其余状态待验收。"
+  },
+  {
+    "batch": "B01",
+    "page": "出口报价",
+    "route": "/sales/quotations",
+    "id": "B04",
+    "action": "检查字段宽度和按钮宽度",
+    "expected": "字段按内容与布局分配；按钮不被无意拉成长条，也不因等分导致文字裁切；关联字段相邻",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261214/batch-500/逐项执行台账.md"
+    ],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定 2026-12-14 增补部分场景证据，整项其余状态待验收。"
+  },
+  {
+    "batch": "B01",
+    "page": "出货明细",
+    "route": "/sales/shipments",
+    "id": "B04",
+    "action": "检查字段宽度和按钮宽度",
+    "expected": "字段按内容与布局分配；按钮不被无意拉成长条，也不因等分导致文字裁切；关联字段相邻",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261214/batch-500/逐项执行台账.md"
+    ],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定 2026-12-14 增补部分场景证据，整项其余状态待验收。"
+  },
+  {
+    "batch": "B01",
+    "page": "采购询价",
+    "route": "/purchase/inquiries",
+    "id": "B04",
+    "action": "检查字段宽度和按钮宽度",
+    "expected": "字段按内容与布局分配；按钮不被无意拉成长条，也不因等分导致文字裁切；关联字段相邻",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261214/batch-500/逐项执行台账.md"
+    ],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定 2026-12-14 增补部分场景证据，整项其余状态待验收。"
+  },
+  {
+    "batch": "B01",
+    "page": "开票通知",
+    "route": "/purchase/invoice-notices",
+    "id": "B04",
+    "action": "检查字段宽度和按钮宽度",
+    "expected": "字段按内容与布局分配；按钮不被无意拉成长条，也不因等分导致文字裁切；关联字段相邻",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261214/batch-500/逐项执行台账.md"
+    ],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定 2026-12-14 增补部分场景证据，整项其余状态待验收。"
+  },
+  {
+    "batch": "B02",
+    "page": "QC 中心",
+    "route": "/quality/inspections",
+    "id": "B04",
+    "action": "检查字段宽度和按钮宽度",
+    "expected": "字段按内容与布局分配；按钮不被无意拉成长条，也不因等分导致文字裁切；关联字段相邻",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261214/batch-500/逐项执行台账.md"
+    ],
+    "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。 2026-12-14 增补部分场景证据，整项其余状态待验收。"
+  },
+  {
+    "batch": "B02",
+    "page": "我的 QC 任务",
+    "route": "/quality/tasks",
+    "id": "B04",
+    "action": "检查字段宽度和按钮宽度",
+    "expected": "字段按内容与布局分配；按钮不被无意拉成长条，也不因等分导致文字裁切；关联字段相邻",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261214/batch-500/逐项执行台账.md"
+    ],
+    "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。 2026-12-14 增补部分场景证据，整项其余状态待验收。"
+  },
+  {
+    "batch": "B02",
+    "page": "跟单中心",
+    "route": "/purchase/followup",
+    "id": "B04",
+    "action": "检查字段宽度和按钮宽度",
+    "expected": "字段按内容与布局分配；按钮不被无意拉成长条，也不因等分导致文字裁切；关联字段相邻",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261214/batch-500/逐项执行台账.md"
+    ],
+    "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。 2026-12-14 增补部分场景证据，整项其余状态待验收。"
+  },
+  {
+    "batch": "B02",
+    "page": "样品登记",
+    "route": "/sample/records",
+    "id": "B04",
+    "action": "检查字段宽度和按钮宽度",
+    "expected": "字段按内容与布局分配；按钮不被无意拉成长条，也不因等分导致文字裁切；关联字段相邻",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261214/batch-500/逐项执行台账.md"
+    ],
+    "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。 2026-12-14 增补部分场景证据，整项其余状态待验收。"
+  },
+  {
+    "batch": "B02",
+    "page": "打样管理",
+    "route": "/sample/requests",
+    "id": "B04",
+    "action": "检查字段宽度和按钮宽度",
+    "expected": "字段按内容与布局分配；按钮不被无意拉成长条，也不因等分导致文字裁切；关联字段相邻",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261214/batch-500/逐项执行台账.md"
+    ],
+    "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。 2026-12-14 增补部分场景证据，整项其余状态待验收。"
+  },
+  {
+    "batch": "B02",
+    "page": "寄样管理",
+    "route": "/sample/deliveries",
+    "id": "B04",
+    "action": "检查字段宽度和按钮宽度",
+    "expected": "字段按内容与布局分配；按钮不被无意拉成长条，也不因等分导致文字裁切；关联字段相邻",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261214/batch-500/逐项执行台账.md"
+    ],
+    "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。 2026-12-14 增补部分场景证据，整项其余状态待验收。"
+  },
+  {
+    "batch": "B02",
+    "page": "入仓",
+    "route": "/warehouse/inbound-orders",
+    "id": "B04",
+    "action": "检查字段宽度和按钮宽度",
+    "expected": "字段按内容与布局分配；按钮不被无意拉成长条，也不因等分导致文字裁切；关联字段相邻",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261214/batch-500/逐项执行台账.md"
+    ],
+    "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。 2026-12-14 增补部分场景证据，整项其余状态待验收。"
+  },
+  {
+    "batch": "B02",
+    "page": "入库计划",
+    "route": "/warehouse/inbound-plans",
+    "id": "B04",
+    "action": "检查字段宽度和按钮宽度",
+    "expected": "字段按内容与布局分配；按钮不被无意拉成长条，也不因等分导致文字裁切；关联字段相邻",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261214/batch-500/逐项执行台账.md"
+    ],
+    "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。 2026-12-14 增补部分场景证据，整项其余状态待验收。"
+  },
+  {
+    "batch": "B02",
+    "page": "出库计划",
+    "route": "/warehouse/outbound-plans",
+    "id": "B04",
+    "action": "检查字段宽度和按钮宽度",
+    "expected": "字段按内容与布局分配；按钮不被无意拉成长条，也不因等分导致文字裁切；关联字段相邻",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261214/batch-500/逐项执行台账.md"
+    ],
+    "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。 2026-12-14 增补部分场景证据，整项其余状态待验收。"
+  },
+  {
+    "batch": "B02",
+    "page": "货物出库",
+    "route": "/warehouse/outbound-orders",
+    "id": "B04",
+    "action": "检查字段宽度和按钮宽度",
+    "expected": "字段按内容与布局分配；按钮不被无意拉成长条，也不因等分导致文字裁切；关联字段相邻",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261214/batch-500/逐项执行台账.md"
+    ],
+    "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。 2026-12-14 增补部分场景证据，整项其余状态待验收。"
+  },
+  {
+    "batch": "B02",
+    "page": "库存盘点",
+    "route": "/warehouse/stocktakes",
+    "id": "B04",
+    "action": "检查字段宽度和按钮宽度",
+    "expected": "字段按内容与布局分配；按钮不被无意拉成长条，也不因等分导致文字裁切；关联字段相邻",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261214/batch-500/逐项执行台账.md"
+    ],
+    "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。 2026-12-14 增补部分场景证据，整项其余状态待验收。"
+  },
+  {
+    "batch": "B03",
+    "page": "工作台",
+    "route": "/",
+    "id": "B04",
+    "action": "检查字段宽度和按钮宽度",
+    "expected": "字段按内容与布局分配；按钮不被无意拉成长条，也不因等分导致文字裁切；关联字段相邻",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261214/batch-500/逐项执行台账.md"
+    ],
+    "reason": "尚未执行 2026-12-14 增补部分场景证据，整项其余状态待验收。"
+  },
+  {
+    "batch": "B03",
+    "page": "收款管理",
+    "route": "/finance/receipts",
+    "id": "B04",
+    "action": "检查字段宽度和按钮宽度",
+    "expected": "字段按内容与布局分配；按钮不被无意拉成长条，也不因等分导致文字裁切；关联字段相邻",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261214/batch-500/逐项执行台账.md"
+    ],
+    "reason": "尚未执行 2026-12-14 增补部分场景证据，整项其余状态待验收。"
+  },
+  {
+    "batch": "B03",
+    "page": "付款管理",
+    "route": "/finance/payments",
+    "id": "B04",
+    "action": "检查字段宽度和按钮宽度",
+    "expected": "字段按内容与布局分配；按钮不被无意拉成长条，也不因等分导致文字裁切；关联字段相邻",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261214/batch-500/逐项执行台账.md"
+    ],
+    "reason": "尚未执行 2026-12-14 增补部分场景证据，整项其余状态待验收。"
+  },
+  {
+    "batch": "B03",
+    "page": "付费管理",
+    "route": "/finance/fees",
+    "id": "B04",
+    "action": "检查字段宽度和按钮宽度",
+    "expected": "字段按内容与布局分配；按钮不被无意拉成长条，也不因等分导致文字裁切；关联字段相邻",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261214/batch-500/逐项执行台账.md"
+    ],
+    "reason": "尚未执行 2026-12-14 增补部分场景证据，整项其余状态待验收。"
+  },
+  {
+    "batch": "B03",
+    "page": "核销退税",
+    "route": "/finance/tax",
+    "id": "B04",
+    "action": "检查字段宽度和按钮宽度",
+    "expected": "字段按内容与布局分配；按钮不被无意拉成长条，也不因等分导致文字裁切；关联字段相邻",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261214/batch-500/逐项执行台账.md"
+    ],
+    "reason": "尚未执行 2026-12-14 增补部分场景证据，整项其余状态待验收。"
+  },
+  {
+    "batch": "B03",
+    "page": "杂费管理",
+    "route": "/finance/misc",
+    "id": "B04",
+    "action": "检查字段宽度和按钮宽度",
+    "expected": "字段按内容与布局分配；按钮不被无意拉成长条，也不因等分导致文字裁切；关联字段相邻",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261214/batch-500/逐项执行台账.md"
+    ],
+    "reason": "尚未执行 2026-12-14 增补部分场景证据，整项其余状态待验收。"
+  },
+  {
+    "batch": "B03",
+    "page": "结算核算",
+    "route": "/finance/settlement",
+    "id": "B04",
+    "action": "检查字段宽度和按钮宽度",
+    "expected": "字段按内容与布局分配；按钮不被无意拉成长条，也不因等分导致文字裁切；关联字段相邻",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261214/batch-500/逐项执行台账.md"
+    ],
+    "reason": "尚未执行 2026-12-14 增补部分场景证据，整项其余状态待验收。"
+  },
+  {
+    "batch": "B03",
+    "page": "报销管理",
+    "route": "/finance/reimbursements",
+    "id": "B04",
+    "action": "检查字段宽度和按钮宽度",
+    "expected": "字段按内容与布局分配；按钮不被无意拉成长条，也不因等分导致文字裁切；关联字段相邻",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261214/batch-500/逐项执行台账.md"
+    ],
+    "reason": "尚未执行 2026-12-14 增补部分场景证据，整项其余状态待验收。"
+  },
+  {
+    "batch": "B03",
+    "page": "口岸数据",
+    "route": "/finance/port-data",
+    "id": "B04",
+    "action": "检查字段宽度和按钮宽度",
+    "expected": "字段按内容与布局分配；按钮不被无意拉成长条，也不因等分导致文字裁切；关联字段相邻",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261214/batch-500/逐项执行台账.md"
+    ],
+    "reason": "尚未执行 2026-12-14 增补部分场景证据，整项其余状态待验收。"
+  },
+  {
+    "batch": "B03",
+    "page": "组织管理",
+    "route": "/organization/users",
+    "id": "B04",
+    "action": "检查字段宽度和按钮宽度",
+    "expected": "字段按内容与布局分配；按钮不被无意拉成长条，也不因等分导致文字裁切；关联字段相邻",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261214/batch-500/逐项执行台账.md"
+    ],
+    "reason": "尚未执行 2026-12-14 增补部分场景证据，整项其余状态待验收。"
+  },
+  {
+    "batch": "B03",
+    "page": "MCP 接入",
+    "route": "/system/mcp",
+    "id": "B04",
+    "action": "检查字段宽度和按钮宽度",
+    "expected": "字段按内容与布局分配；按钮不被无意拉成长条，也不因等分导致文字裁切；关联字段相邻",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "待办工作区",
+    "route": "/workspace/todos",
+    "id": "B04",
+    "action": "检查字段宽度和按钮宽度",
+    "expected": "字段按内容与布局分配；按钮不被无意拉成长条，也不因等分导致文字裁切；关联字段相邻",
+    "result": "未测",
+    "evidence": [
+      "system-pass/workspace-pages.json"
+    ],
+    "reason": "三档从工作台真实入口进入并滚到页末，已记录当前内容；其余适用控件/数据/权限状态尚未逐项核验，不以页面打开代替验收。"
+  },
+  {
+    "batch": "B03",
+    "page": "日程工作区",
+    "route": "/workspace/schedules",
+    "id": "B04",
+    "action": "检查字段宽度和按钮宽度",
+    "expected": "字段按内容与布局分配；按钮不被无意拉成长条，也不因等分导致文字裁切；关联字段相邻",
+    "result": "未测",
+    "evidence": [
+      "system-pass/workspace-pages.json",
+      "../../UIQA-20261214/batch-500/逐项执行台账.md"
+    ],
+    "reason": "三档从工作台真实入口进入并滚到页末，已记录当前内容；其余适用控件/数据/权限状态尚未逐项核验，不以页面打开代替验收。 2026-12-14 增补部分场景证据，整项其余状态待验收。"
+  },
+  {
+    "batch": "B03",
+    "page": "消息工作区",
+    "route": "/workspace/notifications",
+    "id": "B04",
+    "action": "检查字段宽度和按钮宽度",
+    "expected": "字段按内容与布局分配；按钮不被无意拉成长条，也不因等分导致文字裁切；关联字段相邻",
+    "result": "未测",
+    "evidence": [
+      "system-pass/workspace-pages.json"
+    ],
+    "reason": "三档从工作台真实入口进入并滚到页末，已记录当前内容；其余适用控件/数据/权限状态尚未逐项核验，不以页面打开代替验收。"
+  },
+  {
+    "batch": "B01",
+    "page": "商品资料",
+    "route": "/masterdata/products",
+    "id": "B05",
+    "action": "比较标题→说明→工具栏→表格间距",
+    "expected": "间距有统一层级；不出现上方大片空白、下方贴在一起的失衡布局",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B01",
+    "page": "供应商资料",
+    "route": "/masterdata/suppliers",
+    "id": "B05",
+    "action": "比较标题→说明→工具栏→表格间距",
+    "expected": "间距有统一层级；不出现上方大片空白、下方贴在一起的失衡布局",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B01",
+    "page": "客户资料",
+    "route": "/masterdata/customers",
+    "id": "B05",
+    "action": "比较标题→说明→工具栏→表格间距",
+    "expected": "间距有统一层级；不出现上方大片空白、下方贴在一起的失衡布局",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B01",
+    "page": "合作伙伴",
+    "route": "/masterdata/partners",
+    "id": "B05",
+    "action": "比较标题→说明→工具栏→表格间距",
+    "expected": "间距有统一层级；不出现上方大片空白、下方贴在一起的失衡布局",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B01",
+    "page": "单证资料",
+    "route": "/masterdata/document-parties",
+    "id": "B05",
+    "action": "比较标题→说明→工具栏→表格间距",
+    "expected": "间距有统一层级；不出现上方大片空白、下方贴在一起的失衡布局",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B01",
+    "page": "出口合同",
+    "route": "/sales/contracts",
+    "id": "B05",
+    "action": "比较标题→说明→工具栏→表格间距",
+    "expected": "间距有统一层级；不出现上方大片空白、下方贴在一起的失衡布局",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B01",
+    "page": "采购合同",
+    "route": "/purchase/contracts",
+    "id": "B05",
+    "action": "比较标题→说明→工具栏→表格间距",
+    "expected": "间距有统一层级；不出现上方大片空白、下方贴在一起的失衡布局",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B01",
+    "page": "出口报价",
+    "route": "/sales/quotations",
+    "id": "B05",
+    "action": "比较标题→说明→工具栏→表格间距",
+    "expected": "间距有统一层级；不出现上方大片空白、下方贴在一起的失衡布局",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B01",
+    "page": "出货明细",
+    "route": "/sales/shipments",
+    "id": "B05",
+    "action": "比较标题→说明→工具栏→表格间距",
+    "expected": "间距有统一层级；不出现上方大片空白、下方贴在一起的失衡布局",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B01",
+    "page": "采购询价",
+    "route": "/purchase/inquiries",
+    "id": "B05",
+    "action": "比较标题→说明→工具栏→表格间距",
+    "expected": "间距有统一层级；不出现上方大片空白、下方贴在一起的失衡布局",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B01",
+    "page": "开票通知",
+    "route": "/purchase/invoice-notices",
+    "id": "B05",
+    "action": "比较标题→说明→工具栏→表格间距",
+    "expected": "间距有统一层级；不出现上方大片空白、下方贴在一起的失衡布局",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B02",
+    "page": "QC 中心",
+    "route": "/quality/inspections",
+    "id": "B05",
+    "action": "比较标题→说明→工具栏→表格间距",
+    "expected": "间距有统一层级；不出现上方大片空白、下方贴在一起的失衡布局",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+  },
+  {
+    "batch": "B02",
+    "page": "我的 QC 任务",
+    "route": "/quality/tasks",
+    "id": "B05",
+    "action": "比较标题→说明→工具栏→表格间距",
+    "expected": "间距有统一层级；不出现上方大片空白、下方贴在一起的失衡布局",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+  },
+  {
+    "batch": "B02",
+    "page": "跟单中心",
+    "route": "/purchase/followup",
+    "id": "B05",
+    "action": "比较标题→说明→工具栏→表格间距",
+    "expected": "间距有统一层级；不出现上方大片空白、下方贴在一起的失衡布局",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+  },
+  {
+    "batch": "B02",
+    "page": "样品登记",
+    "route": "/sample/records",
+    "id": "B05",
+    "action": "比较标题→说明→工具栏→表格间距",
+    "expected": "间距有统一层级；不出现上方大片空白、下方贴在一起的失衡布局",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+  },
+  {
+    "batch": "B02",
+    "page": "打样管理",
+    "route": "/sample/requests",
+    "id": "B05",
+    "action": "比较标题→说明→工具栏→表格间距",
+    "expected": "间距有统一层级；不出现上方大片空白、下方贴在一起的失衡布局",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+  },
+  {
+    "batch": "B02",
+    "page": "寄样管理",
+    "route": "/sample/deliveries",
+    "id": "B05",
+    "action": "比较标题→说明→工具栏→表格间距",
+    "expected": "间距有统一层级；不出现上方大片空白、下方贴在一起的失衡布局",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+  },
+  {
+    "batch": "B02",
+    "page": "入仓",
+    "route": "/warehouse/inbound-orders",
+    "id": "B05",
+    "action": "比较标题→说明→工具栏→表格间距",
+    "expected": "间距有统一层级；不出现上方大片空白、下方贴在一起的失衡布局",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+  },
+  {
+    "batch": "B02",
+    "page": "入库计划",
+    "route": "/warehouse/inbound-plans",
+    "id": "B05",
+    "action": "比较标题→说明→工具栏→表格间距",
+    "expected": "间距有统一层级；不出现上方大片空白、下方贴在一起的失衡布局",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+  },
+  {
+    "batch": "B02",
+    "page": "出库计划",
+    "route": "/warehouse/outbound-plans",
+    "id": "B05",
+    "action": "比较标题→说明→工具栏→表格间距",
+    "expected": "间距有统一层级；不出现上方大片空白、下方贴在一起的失衡布局",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+  },
+  {
+    "batch": "B02",
+    "page": "货物出库",
+    "route": "/warehouse/outbound-orders",
+    "id": "B05",
+    "action": "比较标题→说明→工具栏→表格间距",
+    "expected": "间距有统一层级；不出现上方大片空白、下方贴在一起的失衡布局",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+  },
+  {
+    "batch": "B02",
+    "page": "库存盘点",
+    "route": "/warehouse/stocktakes",
+    "id": "B05",
+    "action": "比较标题→说明→工具栏→表格间距",
+    "expected": "间距有统一层级；不出现上方大片空白、下方贴在一起的失衡布局",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+  },
+  {
+    "batch": "B03",
+    "page": "工作台",
+    "route": "/",
+    "id": "B05",
+    "action": "比较标题→说明→工具栏→表格间距",
+    "expected": "间距有统一层级；不出现上方大片空白、下方贴在一起的失衡布局",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "收款管理",
+    "route": "/finance/receipts",
+    "id": "B05",
+    "action": "比较标题→说明→工具栏→表格间距",
+    "expected": "间距有统一层级；不出现上方大片空白、下方贴在一起的失衡布局",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "付款管理",
+    "route": "/finance/payments",
+    "id": "B05",
+    "action": "比较标题→说明→工具栏→表格间距",
+    "expected": "间距有统一层级；不出现上方大片空白、下方贴在一起的失衡布局",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "付费管理",
+    "route": "/finance/fees",
+    "id": "B05",
+    "action": "比较标题→说明→工具栏→表格间距",
+    "expected": "间距有统一层级；不出现上方大片空白、下方贴在一起的失衡布局",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "核销退税",
+    "route": "/finance/tax",
+    "id": "B05",
+    "action": "比较标题→说明→工具栏→表格间距",
+    "expected": "间距有统一层级；不出现上方大片空白、下方贴在一起的失衡布局",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "杂费管理",
+    "route": "/finance/misc",
+    "id": "B05",
+    "action": "比较标题→说明→工具栏→表格间距",
+    "expected": "间距有统一层级；不出现上方大片空白、下方贴在一起的失衡布局",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "结算核算",
+    "route": "/finance/settlement",
+    "id": "B05",
+    "action": "比较标题→说明→工具栏→表格间距",
+    "expected": "间距有统一层级；不出现上方大片空白、下方贴在一起的失衡布局",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "报销管理",
+    "route": "/finance/reimbursements",
+    "id": "B05",
+    "action": "比较标题→说明→工具栏→表格间距",
+    "expected": "间距有统一层级；不出现上方大片空白、下方贴在一起的失衡布局",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "口岸数据",
+    "route": "/finance/port-data",
+    "id": "B05",
+    "action": "比较标题→说明→工具栏→表格间距",
+    "expected": "间距有统一层级；不出现上方大片空白、下方贴在一起的失衡布局",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "组织管理",
+    "route": "/organization/users",
+    "id": "B05",
+    "action": "比较标题→说明→工具栏→表格间距",
+    "expected": "间距有统一层级；不出现上方大片空白、下方贴在一起的失衡布局",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "MCP 接入",
+    "route": "/system/mcp",
+    "id": "B05",
+    "action": "比较标题→说明→工具栏→表格间距",
+    "expected": "间距有统一层级；不出现上方大片空白、下方贴在一起的失衡布局",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "待办工作区",
+    "route": "/workspace/todos",
+    "id": "B05",
+    "action": "比较标题→说明→工具栏→表格间距",
+    "expected": "间距有统一层级；不出现上方大片空白、下方贴在一起的失衡布局",
+    "result": "未测",
+    "evidence": [
+      "system-pass/workspace-pages.json"
+    ],
+    "reason": "三档从工作台真实入口进入并滚到页末，已记录当前内容；其余适用控件/数据/权限状态尚未逐项核验，不以页面打开代替验收。"
+  },
+  {
+    "batch": "B03",
+    "page": "日程工作区",
+    "route": "/workspace/schedules",
+    "id": "B05",
+    "action": "比较标题→说明→工具栏→表格间距",
+    "expected": "间距有统一层级；不出现上方大片空白、下方贴在一起的失衡布局",
+    "result": "未测",
+    "evidence": [
+      "system-pass/workspace-pages.json"
+    ],
+    "reason": "三档从工作台真实入口进入并滚到页末，已记录当前内容；其余适用控件/数据/权限状态尚未逐项核验，不以页面打开代替验收。"
+  },
+  {
+    "batch": "B03",
+    "page": "消息工作区",
+    "route": "/workspace/notifications",
+    "id": "B05",
+    "action": "比较标题→说明→工具栏→表格间距",
+    "expected": "间距有统一层级；不出现上方大片空白、下方贴在一起的失衡布局",
+    "result": "未测",
+    "evidence": [
+      "system-pass/workspace-pages.json"
+    ],
+    "reason": "三档从工作台真实入口进入并滚到页末，已记录当前内容；其余适用控件/数据/权限状态尚未逐项核验，不以页面打开代替验收。"
+  },
+  {
+    "batch": "B01",
+    "page": "商品资料",
+    "route": "/masterdata/products",
+    "id": "B06",
+    "action": "查看帮助文字、placeholder、状态和禁用态",
+    "expected": "正常文字可读，禁用态单独区分。普通文字对比度以4.5:1为检查目标；记录实际颜色、背景和透明度，不凭截图猜数值",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B01",
+    "page": "供应商资料",
+    "route": "/masterdata/suppliers",
+    "id": "B06",
+    "action": "查看帮助文字、placeholder、状态和禁用态",
+    "expected": "正常文字可读，禁用态单独区分。普通文字对比度以4.5:1为检查目标；记录实际颜色、背景和透明度，不凭截图猜数值",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B01",
+    "page": "客户资料",
+    "route": "/masterdata/customers",
+    "id": "B06",
+    "action": "查看帮助文字、placeholder、状态和禁用态",
+    "expected": "正常文字可读，禁用态单独区分。普通文字对比度以4.5:1为检查目标；记录实际颜色、背景和透明度，不凭截图猜数值",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B01",
+    "page": "合作伙伴",
+    "route": "/masterdata/partners",
+    "id": "B06",
+    "action": "查看帮助文字、placeholder、状态和禁用态",
+    "expected": "正常文字可读，禁用态单独区分。普通文字对比度以4.5:1为检查目标；记录实际颜色、背景和透明度，不凭截图猜数值",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B01",
+    "page": "单证资料",
+    "route": "/masterdata/document-parties",
+    "id": "B06",
+    "action": "查看帮助文字、placeholder、状态和禁用态",
+    "expected": "正常文字可读，禁用态单独区分。普通文字对比度以4.5:1为检查目标；记录实际颜色、背景和透明度，不凭截图猜数值",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B01",
+    "page": "出口合同",
+    "route": "/sales/contracts",
+    "id": "B06",
+    "action": "查看帮助文字、placeholder、状态和禁用态",
+    "expected": "正常文字可读，禁用态单独区分。普通文字对比度以4.5:1为检查目标；记录实际颜色、背景和透明度，不凭截图猜数值",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261209/concentrated/contract-tables.json"
+    ],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定",
+    "verified_detail_scope_20261209": "EC-F8D7RX合同号与6张明细表三档首末列实际操作；原生空态可读。其余数据、表单和状态不自动通过。"
+  },
+  {
+    "batch": "B01",
+    "page": "采购合同",
+    "route": "/purchase/contracts",
+    "id": "B06",
+    "action": "查看帮助文字、placeholder、状态和禁用态",
+    "expected": "正常文字可读，禁用态单独区分。普通文字对比度以4.5:1为检查目标；记录实际颜色、背景和透明度，不凭截图猜数值",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B01",
+    "page": "出口报价",
+    "route": "/sales/quotations",
+    "id": "B06",
+    "action": "查看帮助文字、placeholder、状态和禁用态",
+    "expected": "正常文字可读，禁用态单独区分。普通文字对比度以4.5:1为检查目标；记录实际颜色、背景和透明度，不凭截图猜数值",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B01",
+    "page": "出货明细",
+    "route": "/sales/shipments",
+    "id": "B06",
+    "action": "查看帮助文字、placeholder、状态和禁用态",
+    "expected": "正常文字可读，禁用态单独区分。普通文字对比度以4.5:1为检查目标；记录实际颜色、背景和透明度，不凭截图猜数值",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B01",
+    "page": "采购询价",
+    "route": "/purchase/inquiries",
+    "id": "B06",
+    "action": "查看帮助文字、placeholder、状态和禁用态",
+    "expected": "正常文字可读，禁用态单独区分。普通文字对比度以4.5:1为检查目标；记录实际颜色、背景和透明度，不凭截图猜数值",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B01",
+    "page": "开票通知",
+    "route": "/purchase/invoice-notices",
+    "id": "B06",
+    "action": "查看帮助文字、placeholder、状态和禁用态",
+    "expected": "正常文字可读，禁用态单独区分。普通文字对比度以4.5:1为检查目标；记录实际颜色、背景和透明度，不凭截图猜数值",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B02",
+    "page": "QC 中心",
+    "route": "/quality/inspections",
+    "id": "B06",
+    "action": "查看帮助文字、placeholder、状态和禁用态",
+    "expected": "正常文字可读，禁用态单独区分。普通文字对比度以4.5:1为检查目标；记录实际颜色、背景和透明度，不凭截图猜数值",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+  },
+  {
+    "batch": "B02",
+    "page": "我的 QC 任务",
+    "route": "/quality/tasks",
+    "id": "B06",
+    "action": "查看帮助文字、placeholder、状态和禁用态",
+    "expected": "正常文字可读，禁用态单独区分。普通文字对比度以4.5:1为检查目标；记录实际颜色、背景和透明度，不凭截图猜数值",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+  },
+  {
+    "batch": "B02",
+    "page": "跟单中心",
+    "route": "/purchase/followup",
+    "id": "B06",
+    "action": "查看帮助文字、placeholder、状态和禁用态",
+    "expected": "正常文字可读，禁用态单独区分。普通文字对比度以4.5:1为检查目标；记录实际颜色、背景和透明度，不凭截图猜数值",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+  },
+  {
+    "batch": "B02",
+    "page": "样品登记",
+    "route": "/sample/records",
+    "id": "B06",
+    "action": "查看帮助文字、placeholder、状态和禁用态",
+    "expected": "正常文字可读，禁用态单独区分。普通文字对比度以4.5:1为检查目标；记录实际颜色、背景和透明度，不凭截图猜数值",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+  },
+  {
+    "batch": "B02",
+    "page": "打样管理",
+    "route": "/sample/requests",
+    "id": "B06",
+    "action": "查看帮助文字、placeholder、状态和禁用态",
+    "expected": "正常文字可读，禁用态单独区分。普通文字对比度以4.5:1为检查目标；记录实际颜色、背景和透明度，不凭截图猜数值",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+  },
+  {
+    "batch": "B02",
+    "page": "寄样管理",
+    "route": "/sample/deliveries",
+    "id": "B06",
+    "action": "查看帮助文字、placeholder、状态和禁用态",
+    "expected": "正常文字可读，禁用态单独区分。普通文字对比度以4.5:1为检查目标；记录实际颜色、背景和透明度，不凭截图猜数值",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+  },
+  {
+    "batch": "B02",
+    "page": "入仓",
+    "route": "/warehouse/inbound-orders",
+    "id": "B06",
+    "action": "查看帮助文字、placeholder、状态和禁用态",
+    "expected": "正常文字可读，禁用态单独区分。普通文字对比度以4.5:1为检查目标；记录实际颜色、背景和透明度，不凭截图猜数值",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+  },
+  {
+    "batch": "B02",
+    "page": "入库计划",
+    "route": "/warehouse/inbound-plans",
+    "id": "B06",
+    "action": "查看帮助文字、placeholder、状态和禁用态",
+    "expected": "正常文字可读，禁用态单独区分。普通文字对比度以4.5:1为检查目标；记录实际颜色、背景和透明度，不凭截图猜数值",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+  },
+  {
+    "batch": "B02",
+    "page": "出库计划",
+    "route": "/warehouse/outbound-plans",
+    "id": "B06",
+    "action": "查看帮助文字、placeholder、状态和禁用态",
+    "expected": "正常文字可读，禁用态单独区分。普通文字对比度以4.5:1为检查目标；记录实际颜色、背景和透明度，不凭截图猜数值",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+  },
+  {
+    "batch": "B02",
+    "page": "货物出库",
+    "route": "/warehouse/outbound-orders",
+    "id": "B06",
+    "action": "查看帮助文字、placeholder、状态和禁用态",
+    "expected": "正常文字可读，禁用态单独区分。普通文字对比度以4.5:1为检查目标；记录实际颜色、背景和透明度，不凭截图猜数值",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+  },
+  {
+    "batch": "B02",
+    "page": "库存盘点",
+    "route": "/warehouse/stocktakes",
+    "id": "B06",
+    "action": "查看帮助文字、placeholder、状态和禁用态",
+    "expected": "正常文字可读，禁用态单独区分。普通文字对比度以4.5:1为检查目标；记录实际颜色、背景和透明度，不凭截图猜数值",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+  },
+  {
+    "batch": "B03",
+    "page": "工作台",
+    "route": "/",
+    "id": "B06",
+    "action": "查看帮助文字、placeholder、状态和禁用态",
+    "expected": "正常文字可读，禁用态单独区分。普通文字对比度以4.5:1为检查目标；记录实际颜色、背景和透明度，不凭截图猜数值",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "收款管理",
+    "route": "/finance/receipts",
+    "id": "B06",
+    "action": "查看帮助文字、placeholder、状态和禁用态",
+    "expected": "正常文字可读，禁用态单独区分。普通文字对比度以4.5:1为检查目标；记录实际颜色、背景和透明度，不凭截图猜数值",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "付款管理",
+    "route": "/finance/payments",
+    "id": "B06",
+    "action": "查看帮助文字、placeholder、状态和禁用态",
+    "expected": "正常文字可读，禁用态单独区分。普通文字对比度以4.5:1为检查目标；记录实际颜色、背景和透明度，不凭截图猜数值",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "付费管理",
+    "route": "/finance/fees",
+    "id": "B06",
+    "action": "查看帮助文字、placeholder、状态和禁用态",
+    "expected": "正常文字可读，禁用态单独区分。普通文字对比度以4.5:1为检查目标；记录实际颜色、背景和透明度，不凭截图猜数值",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "核销退税",
+    "route": "/finance/tax",
+    "id": "B06",
+    "action": "查看帮助文字、placeholder、状态和禁用态",
+    "expected": "正常文字可读，禁用态单独区分。普通文字对比度以4.5:1为检查目标；记录实际颜色、背景和透明度，不凭截图猜数值",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "杂费管理",
+    "route": "/finance/misc",
+    "id": "B06",
+    "action": "查看帮助文字、placeholder、状态和禁用态",
+    "expected": "正常文字可读，禁用态单独区分。普通文字对比度以4.5:1为检查目标；记录实际颜色、背景和透明度，不凭截图猜数值",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "结算核算",
+    "route": "/finance/settlement",
+    "id": "B06",
+    "action": "查看帮助文字、placeholder、状态和禁用态",
+    "expected": "正常文字可读，禁用态单独区分。普通文字对比度以4.5:1为检查目标；记录实际颜色、背景和透明度，不凭截图猜数值",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "报销管理",
+    "route": "/finance/reimbursements",
+    "id": "B06",
+    "action": "查看帮助文字、placeholder、状态和禁用态",
+    "expected": "正常文字可读，禁用态单独区分。普通文字对比度以4.5:1为检查目标；记录实际颜色、背景和透明度，不凭截图猜数值",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "口岸数据",
+    "route": "/finance/port-data",
+    "id": "B06",
+    "action": "查看帮助文字、placeholder、状态和禁用态",
+    "expected": "正常文字可读，禁用态单独区分。普通文字对比度以4.5:1为检查目标；记录实际颜色、背景和透明度，不凭截图猜数值",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "财务报表",
+    "route": "/finance/reports",
+    "id": "B06",
+    "action": "查看帮助文字、placeholder、状态和禁用态",
+    "expected": "正常文字可读，禁用态单独区分。普通文字对比度以4.5:1为检查目标；记录实际颜色、背景和透明度，不凭截图猜数值",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261209/concentrated/reports.json",
+      "../../UIQA-20261209/concentrated/final-shared.json",
+      "../../UIQA-20261209/concentrated/final-colors.json",
+      "../../UIQA-20261209/concentrated/csv-verification.json",
+      "../../UIQA-20261209/concentrated/delivery.json",
+      "../../UIQA-20261209/concentrated/contrast-results.json"
+    ],
+    "reason": "未覆盖全部placeholder、禁用和加载状态的颜色/背景/透明度测量；已修复的颜色点单独通过。",
+    "history": [
+      {
+        "run": "20261209-concentrated-before",
+        "result": "未测",
+        "reason": "尚未执行",
+        "evidence": []
+      }
+    ]
+  },
+  {
+    "batch": "B03",
+    "page": "组织管理",
+    "route": "/organization/users",
+    "id": "B06",
+    "action": "查看帮助文字、placeholder、状态和禁用态",
+    "expected": "正常文字可读，禁用态单独区分。普通文字对比度以4.5:1为检查目标；记录实际颜色、背景和透明度，不凭截图猜数值",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "MCP 接入",
+    "route": "/system/mcp",
+    "id": "B06",
+    "action": "查看帮助文字、placeholder、状态和禁用态",
+    "expected": "正常文字可读，禁用态单独区分。普通文字对比度以4.5:1为检查目标；记录实际颜色、背景和透明度，不凭截图猜数值",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "待办工作区",
+    "route": "/workspace/todos",
+    "id": "B06",
+    "action": "查看帮助文字、placeholder、状态和禁用态",
+    "expected": "正常文字可读，禁用态单独区分。普通文字对比度以4.5:1为检查目标；记录实际颜色、背景和透明度，不凭截图猜数值",
+    "result": "未测",
+    "evidence": [
+      "system-pass/workspace-pages.json"
+    ],
+    "reason": "三档从工作台真实入口进入并滚到页末，已记录当前内容；其余适用控件/数据/权限状态尚未逐项核验，不以页面打开代替验收。"
+  },
+  {
+    "batch": "B03",
+    "page": "日程工作区",
+    "route": "/workspace/schedules",
+    "id": "B06",
+    "action": "查看帮助文字、placeholder、状态和禁用态",
+    "expected": "正常文字可读，禁用态单独区分。普通文字对比度以4.5:1为检查目标；记录实际颜色、背景和透明度，不凭截图猜数值",
+    "result": "未测",
+    "evidence": [
+      "system-pass/workspace-pages.json"
+    ],
+    "reason": "三档从工作台真实入口进入并滚到页末，已记录当前内容；其余适用控件/数据/权限状态尚未逐项核验，不以页面打开代替验收。"
+  },
+  {
+    "batch": "B03",
+    "page": "消息工作区",
+    "route": "/workspace/notifications",
+    "id": "B06",
+    "action": "查看帮助文字、placeholder、状态和禁用态",
+    "expected": "正常文字可读，禁用态单独区分。普通文字对比度以4.5:1为检查目标；记录实际颜色、背景和透明度，不凭截图猜数值",
+    "result": "未测",
+    "evidence": [
+      "system-pass/workspace-pages.json"
+    ],
+    "reason": "三档从工作台真实入口进入并滚到页末，已记录当前内容；其余适用控件/数据/权限状态尚未逐项核验，不以页面打开代替验收。"
+  },
+  {
+    "batch": "B01",
+    "page": "商品资料",
+    "route": "/masterdata/products",
+    "id": "B07",
+    "action": "查看复选框、单选框、开关与标签",
+    "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B01",
+    "page": "供应商资料",
+    "route": "/masterdata/suppliers",
+    "id": "B07",
+    "action": "查看复选框、单选框、开关与标签",
+    "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B01",
+    "page": "客户资料",
+    "route": "/masterdata/customers",
+    "id": "B07",
+    "action": "查看复选框、单选框、开关与标签",
+    "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B01",
+    "page": "合作伙伴",
+    "route": "/masterdata/partners",
+    "id": "B07",
+    "action": "查看复选框、单选框、开关与标签",
+    "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B01",
+    "page": "单证资料",
+    "route": "/masterdata/document-parties",
+    "id": "B07",
+    "action": "查看复选框、单选框、开关与标签",
+    "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B01",
+    "page": "出口合同",
+    "route": "/sales/contracts",
+    "id": "B07",
+    "action": "查看复选框、单选框、开关与标签",
+    "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B01",
+    "page": "采购合同",
+    "route": "/purchase/contracts",
+    "id": "B07",
+    "action": "查看复选框、单选框、开关与标签",
+    "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B01",
+    "page": "出口报价",
+    "route": "/sales/quotations",
+    "id": "B07",
+    "action": "查看复选框、单选框、开关与标签",
+    "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B01",
+    "page": "出货明细",
+    "route": "/sales/shipments",
+    "id": "B07",
+    "action": "查看复选框、单选框、开关与标签",
+    "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B01",
+    "page": "采购询价",
+    "route": "/purchase/inquiries",
+    "id": "B07",
+    "action": "查看复选框、单选框、开关与标签",
+    "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B01",
+    "page": "开票通知",
+    "route": "/purchase/invoice-notices",
+    "id": "B07",
+    "action": "查看复选框、单选框、开关与标签",
+    "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B02",
+    "page": "QC 中心",
+    "route": "/quality/inspections",
+    "id": "B07",
+    "action": "查看复选框、单选框、开关与标签",
+    "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+  },
+  {
+    "batch": "B02",
+    "page": "我的 QC 任务",
+    "route": "/quality/tasks",
+    "id": "B07",
+    "action": "查看复选框、单选框、开关与标签",
+    "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+  },
+  {
+    "batch": "B02",
+    "page": "跟单中心",
+    "route": "/purchase/followup",
+    "id": "B07",
+    "action": "查看复选框、单选框、开关与标签",
+    "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查",
+    "result": "未测",
+    "evidence": [
+      "controls-pass/followup-local-controls.json"
+    ],
+    "reason": "已实测启用复选框Space、默认模板切换、取消重开恢复及回写按钮可达；其余节点处理状态尚未完整覆盖，未点击任何保存/生成/回写。"
+  },
+  {
+    "batch": "B02",
+    "page": "样品登记",
+    "route": "/sample/records",
+    "id": "B07",
+    "action": "查看复选框、单选框、开关与标签",
+    "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+  },
+  {
+    "batch": "B02",
+    "page": "打样管理",
+    "route": "/sample/requests",
+    "id": "B07",
+    "action": "查看复选框、单选框、开关与标签",
+    "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+  },
+  {
+    "batch": "B02",
+    "page": "寄样管理",
+    "route": "/sample/deliveries",
+    "id": "B07",
+    "action": "查看复选框、单选框、开关与标签",
+    "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+  },
+  {
+    "batch": "B02",
+    "page": "入仓",
+    "route": "/warehouse/inbound-orders",
+    "id": "B07",
+    "action": "查看复选框、单选框、开关与标签",
+    "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+  },
+  {
+    "batch": "B02",
+    "page": "入库计划",
+    "route": "/warehouse/inbound-plans",
+    "id": "B07",
+    "action": "查看复选框、单选框、开关与标签",
+    "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+  },
+  {
+    "batch": "B02",
+    "page": "出库计划",
+    "route": "/warehouse/outbound-plans",
+    "id": "B07",
+    "action": "查看复选框、单选框、开关与标签",
+    "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+  },
+  {
+    "batch": "B02",
+    "page": "货物出库",
+    "route": "/warehouse/outbound-orders",
+    "id": "B07",
+    "action": "查看复选框、单选框、开关与标签",
+    "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+  },
+  {
+    "batch": "B02",
+    "page": "库存盘点",
+    "route": "/warehouse/stocktakes",
+    "id": "B07",
+    "action": "查看复选框、单选框、开关与标签",
+    "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+  },
+  {
+    "batch": "B03",
+    "page": "工作台",
+    "route": "/",
+    "id": "B07",
+    "action": "查看复选框、单选框、开关与标签",
+    "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "收款管理",
+    "route": "/finance/receipts",
+    "id": "B07",
+    "action": "查看复选框、单选框、开关与标签",
+    "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "付款管理",
+    "route": "/finance/payments",
+    "id": "B07",
+    "action": "查看复选框、单选框、开关与标签",
+    "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "付费管理",
+    "route": "/finance/fees",
+    "id": "B07",
+    "action": "查看复选框、单选框、开关与标签",
+    "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "核销退税",
+    "route": "/finance/tax",
+    "id": "B07",
+    "action": "查看复选框、单选框、开关与标签",
+    "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "杂费管理",
+    "route": "/finance/misc",
+    "id": "B07",
+    "action": "查看复选框、单选框、开关与标签",
+    "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "结算核算",
+    "route": "/finance/settlement",
+    "id": "B07",
+    "action": "查看复选框、单选框、开关与标签",
+    "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "报销管理",
+    "route": "/finance/reimbursements",
+    "id": "B07",
+    "action": "查看复选框、单选框、开关与标签",
+    "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "口岸数据",
+    "route": "/finance/port-data",
+    "id": "B07",
+    "action": "查看复选框、单选框、开关与标签",
+    "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "组织管理",
+    "route": "/organization/users",
+    "id": "B07",
+    "action": "查看复选框、单选框、开关与标签",
+    "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "MCP 接入",
+    "route": "/system/mcp",
+    "id": "B07",
+    "action": "查看复选框、单选框、开关与标签",
+    "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "待办工作区",
+    "route": "/workspace/todos",
+    "id": "B07",
+    "action": "查看复选框、单选框、开关与标签",
+    "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查",
+    "result": "未测",
+    "evidence": [
+      "system-pass/workspace-pages.json"
+    ],
+    "reason": "三档从工作台真实入口进入并滚到页末，已记录当前内容；其余适用控件/数据/权限状态尚未逐项核验，不以页面打开代替验收。"
+  },
+  {
+    "batch": "B03",
+    "page": "日程工作区",
+    "route": "/workspace/schedules",
+    "id": "B07",
+    "action": "查看复选框、单选框、开关与标签",
+    "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查",
+    "result": "未测",
+    "evidence": [
+      "system-pass/workspace-pages.json"
+    ],
+    "reason": "三档从工作台真实入口进入并滚到页末，已记录当前内容；其余适用控件/数据/权限状态尚未逐项核验，不以页面打开代替验收。"
+  },
+  {
+    "batch": "B03",
+    "page": "消息工作区",
+    "route": "/workspace/notifications",
+    "id": "B07",
+    "action": "查看复选框、单选框、开关与标签",
+    "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查",
+    "result": "未测",
+    "evidence": [
+      "system-pass/workspace-pages.json"
+    ],
+    "reason": "三档从工作台真实入口进入并滚到页末，已记录当前内容；其余适用控件/数据/权限状态尚未逐项核验，不以页面打开代替验收。"
+  },
+  {
+    "batch": "B01",
+    "page": "商品资料",
+    "route": "/masterdata/products",
+    "id": "B08",
+    "action": "用正常长度及较长测试文字观察字段/表格",
+    "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261209/table-readonly.json",
+      "../../UIQA-20261209/B01续检/details.json#masterdata-products-1440-detail"
+    ],
+    "reason": "主列表当前数据的三档对齐/列宽/首末列与当页末行滚动已核验；详情、表单及其余控件/状态未完整覆盖，保留整项未测。",
+    "verified_scenarios_20261209": {
+      "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
+      "result": "通过",
+      "evidence": "../../UIQA-20261209/逐场景执行台账.md"
+    }
+  },
+  {
+    "batch": "B01",
+    "page": "供应商资料",
+    "route": "/masterdata/suppliers",
+    "id": "B08",
+    "action": "用正常长度及较长测试文字观察字段/表格",
+    "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261209/table-readonly.json",
+      "../../UIQA-20261209/B01续检/details.json#masterdata-suppliers-1440-detail"
+    ],
+    "reason": "主列表当前数据的三档对齐/列宽/首末列与当页末行滚动已核验；详情、表单及其余控件/状态未完整覆盖，保留整项未测。",
+    "verified_scenarios_20261209": {
+      "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
+      "result": "通过",
+      "evidence": "../../UIQA-20261209/逐场景执行台账.md"
+    }
+  },
+  {
+    "batch": "B01",
+    "page": "客户资料",
+    "route": "/masterdata/customers",
+    "id": "B08",
+    "action": "用正常长度及较长测试文字观察字段/表格",
+    "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261209/table-readonly.json",
+      "../../UIQA-20261209/B01续检/details.json#masterdata-customers-1440-detail"
+    ],
+    "reason": "主列表当前数据的三档对齐/列宽/首末列与当页末行滚动已核验；详情、表单及其余控件/状态未完整覆盖，保留整项未测。",
+    "verified_scenarios_20261209": {
+      "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
+      "result": "通过",
+      "evidence": "../../UIQA-20261209/逐场景执行台账.md"
+    }
+  },
+  {
+    "batch": "B01",
+    "page": "合作伙伴",
+    "route": "/masterdata/partners",
+    "id": "B08",
+    "action": "用正常长度及较长测试文字观察字段/表格",
+    "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261209/table-readonly.json",
+      "../../UIQA-20261209/B01续检/details.json#masterdata-partners-1440-detail"
+    ],
+    "reason": "主列表当前数据的三档对齐/列宽/首末列与当页末行滚动已核验；详情、表单及其余控件/状态未完整覆盖，保留整项未测。",
+    "verified_scenarios_20261209": {
+      "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
+      "result": "通过",
+      "evidence": "../../UIQA-20261209/逐场景执行台账.md"
+    }
+  },
+  {
+    "batch": "B01",
+    "page": "单证资料",
+    "route": "/masterdata/document-parties",
+    "id": "B08",
+    "action": "用正常长度及较长测试文字观察字段/表格",
+    "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261209/table-readonly.json",
+      "../../UIQA-20261209/B01续检/details.json#masterdata-document-parties-1440-detail"
+    ],
+    "reason": "主列表当前数据的三档对齐/列宽/首末列与当页末行滚动已核验；详情、表单及其余控件/状态未完整覆盖，保留整项未测。",
+    "verified_scenarios_20261209": {
+      "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
+      "result": "通过",
+      "evidence": "../../UIQA-20261209/逐场景执行台账.md"
+    }
+  },
+  {
+    "batch": "B01",
+    "page": "出口合同",
+    "route": "/sales/contracts",
+    "id": "B08",
+    "action": "用正常长度及较长测试文字观察字段/表格",
+    "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261209/table-readonly.json",
+      "../../UIQA-20261209/concentrated/contract-tables.json",
+      "../../UIQA-20261209/B01续检/details.json#sales-contracts-1440-detail"
+    ],
+    "reason": "主列表当前数据的三档对齐/列宽/首末列与当页末行滚动已核验；详情、表单及其余控件/状态未完整覆盖，保留整项未测。",
+    "verified_scenarios_20261209": {
+      "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
+      "result": "通过",
+      "evidence": "../../UIQA-20261209/逐场景执行台账.md"
+    },
+    "verified_detail_scope_20261209": "EC-F8D7RX合同号与6张明细表三档首末列实际操作；原生空态可读。其余数据、表单和状态不自动通过。"
+  },
+  {
+    "batch": "B01",
+    "page": "采购合同",
+    "route": "/purchase/contracts",
+    "id": "B08",
+    "action": "用正常长度及较长测试文字观察字段/表格",
+    "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261209/table-readonly.json",
+      "../../UIQA-20261209/B01续检/details.json#purchase-contracts-1440-detail"
+    ],
+    "reason": "主列表当前数据的三档对齐/列宽/首末列与当页末行滚动已核验；详情、表单及其余控件/状态未完整覆盖，保留整项未测。",
+    "verified_scenarios_20261209": {
+      "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
+      "result": "通过",
+      "evidence": "../../UIQA-20261209/逐场景执行台账.md"
+    }
+  },
+  {
+    "batch": "B01",
+    "page": "出口报价",
+    "route": "/sales/quotations",
+    "id": "B08",
+    "action": "用正常长度及较长测试文字观察字段/表格",
+    "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261209/table-readonly.json",
+      "../../UIQA-20261209/B01续检/details.json#sales-quotations-1440-detail",
+      "../../UIQA-20261209/B01续检/tables-final.json"
+    ],
+    "reason": "本轮三档逐表首末列已补证，Q1207-18详情挤压已修复；全页其他区域/状态未完整覆盖，整项保留未测。",
+    "verified_scenarios_20261209": {
+      "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
+      "result": "通过",
+      "evidence": "../../UIQA-20261209/逐场景执行台账.md"
+    }
+  },
+  {
+    "batch": "B01",
+    "page": "出货明细",
+    "route": "/sales/shipments",
+    "id": "B08",
+    "action": "用正常长度及较长测试文字观察字段/表格",
+    "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261209/table-readonly.json",
+      "../../UIQA-20261209/B01续检/details.json#sales-shipments-1440-detail",
+      "../../UIQA-20261209/B01续检/tables-final.json"
+    ],
+    "reason": "本轮三档逐表首末列已补证，Q1207-18详情挤压已修复；全页其他区域/状态未完整覆盖，整项保留未测。",
+    "verified_scenarios_20261209": {
+      "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
+      "result": "通过",
+      "evidence": "../../UIQA-20261209/逐场景执行台账.md"
+    }
+  },
+  {
+    "batch": "B01",
+    "page": "采购询价",
+    "route": "/purchase/inquiries",
+    "id": "B08",
+    "action": "用正常长度及较长测试文字观察字段/表格",
+    "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261209/table-readonly.json",
+      "../../UIQA-20261209/B01续检/details.json#purchase-inquiries-1440-detail",
+      "../../UIQA-20261209/B01续检/tables-final.json"
+    ],
+    "reason": "本轮三档逐表首末列已补证，Q1207-18详情挤压已修复；全页其他区域/状态未完整覆盖，整项保留未测。",
+    "verified_scenarios_20261209": {
+      "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
+      "result": "通过",
+      "evidence": "../../UIQA-20261209/逐场景执行台账.md"
+    }
+  },
+  {
+    "batch": "B01",
+    "page": "开票通知",
+    "route": "/purchase/invoice-notices",
+    "id": "B08",
+    "action": "用正常长度及较长测试文字观察字段/表格",
+    "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261209/table-readonly.json",
+      "../../UIQA-20261209/B01续检/details.json#purchase-invoice-notices-1440-detail"
+    ],
+    "reason": "主列表当前数据的三档对齐/列宽/首末列与当页末行滚动已核验；详情、表单及其余控件/状态未完整覆盖，保留整项未测。",
+    "verified_scenarios_20261209": {
+      "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
+      "result": "通过",
+      "evidence": "../../UIQA-20261209/逐场景执行台账.md"
+    }
+  },
+  {
+    "batch": "B02",
+    "page": "QC 中心",
+    "route": "/quality/inspections",
+    "id": "B08",
+    "action": "用正常长度及较长测试文字观察字段/表格",
+    "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261209/table-readonly.json"
+    ],
+    "reason": "主列表当前数据的三档对齐/列宽/首末列与当页末行滚动已核验；详情、表单及其余控件/状态未完整覆盖，保留整项未测。",
+    "verified_scenarios_20261209": {
+      "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
+      "result": "通过",
+      "evidence": "../../UIQA-20261209/逐场景执行台账.md"
+    }
+  },
+  {
+    "batch": "B02",
+    "page": "我的 QC 任务",
+    "route": "/quality/tasks",
+    "id": "B08",
+    "action": "用正常长度及较长测试文字观察字段/表格",
+    "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261209/table-readonly.json"
+    ],
+    "reason": "主列表当前数据的三档对齐/列宽/首末列与当页末行滚动已核验；详情、表单及其余控件/状态未完整覆盖，保留整项未测。",
+    "verified_scenarios_20261209": {
+      "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
+      "result": "通过",
+      "evidence": "../../UIQA-20261209/逐场景执行台账.md"
+    }
+  },
+  {
+    "batch": "B02",
+    "page": "跟单中心",
+    "route": "/purchase/followup",
+    "id": "B08",
+    "action": "用正常长度及较长测试文字观察字段/表格",
+    "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式",
+    "result": "未测",
+    "evidence": [
+      "followup-layout/before.json",
+      "followup-layout/reverify.json",
+      "../../UIQA-20261209/table-readonly.json"
+    ],
+    "reason": "主列表当前数据的三档对齐/列宽/首末列与当页末行滚动已核验；详情、表单及其余控件/状态未完整覆盖，保留整项未测。",
+    "verified_scenarios_20261209": {
+      "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
+      "result": "通过",
+      "evidence": "../../UIQA-20261209/逐场景执行台账.md"
+    }
+  },
+  {
+    "batch": "B02",
+    "page": "样品登记",
+    "route": "/sample/records",
+    "id": "B08",
+    "action": "用正常长度及较长测试文字观察字段/表格",
+    "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261209/table-readonly.json"
+    ],
+    "reason": "主列表当前数据的三档对齐/列宽/首末列与当页末行滚动已核验；详情、表单及其余控件/状态未完整覆盖，保留整项未测。",
+    "verified_scenarios_20261209": {
+      "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
+      "result": "通过",
+      "evidence": "../../UIQA-20261209/逐场景执行台账.md"
+    }
+  },
+  {
+    "batch": "B02",
+    "page": "打样管理",
+    "route": "/sample/requests",
+    "id": "B08",
+    "action": "用正常长度及较长测试文字观察字段/表格",
+    "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261209/table-readonly.json"
+    ],
+    "reason": "主列表当前数据的三档对齐/列宽/首末列与当页末行滚动已核验；详情、表单及其余控件/状态未完整覆盖，保留整项未测。",
+    "verified_scenarios_20261209": {
+      "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
+      "result": "通过",
+      "evidence": "../../UIQA-20261209/逐场景执行台账.md"
+    }
+  },
+  {
+    "batch": "B02",
+    "page": "寄样管理",
+    "route": "/sample/deliveries",
+    "id": "B08",
+    "action": "用正常长度及较长测试文字观察字段/表格",
+    "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261209/table-readonly.json"
+    ],
+    "reason": "主列表当前数据的三档对齐/列宽/首末列与当页末行滚动已核验；详情、表单及其余控件/状态未完整覆盖，保留整项未测。",
+    "verified_scenarios_20261209": {
+      "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
+      "result": "通过",
+      "evidence": "../../UIQA-20261209/逐场景执行台账.md"
+    }
+  },
+  {
+    "batch": "B02",
+    "page": "入仓",
+    "route": "/warehouse/inbound-orders",
+    "id": "B08",
+    "action": "用正常长度及较长测试文字观察字段/表格",
+    "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261209/table-readonly.json",
+      "../../UIQA-20261210/warehouse-safe/逐项台账.md"
+    ],
+    "reason": "主列表当前数据的三档对齐/列宽/首末列与当页末行滚动已核验；详情、表单及其余控件/状态未完整覆盖，保留整项未测。；2026-12-10已有详情/仓库库位及关闭重开子场景补证，入库回填与两页详情表布局已修复；其他控件/状态见warehouse-safe未测项。",
+    "verified_scenarios_20261209": {
+      "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
+      "result": "通过",
+      "evidence": "../../UIQA-20261209/逐场景执行台账.md"
+    }
+  },
+  {
+    "batch": "B02",
+    "page": "入库计划",
+    "route": "/warehouse/inbound-plans",
+    "id": "B08",
+    "action": "用正常长度及较长测试文字观察字段/表格",
+    "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261209/table-readonly.json"
+    ],
+    "reason": "主列表当前数据的三档对齐/列宽/首末列与当页末行滚动已核验；详情、表单及其余控件/状态未完整覆盖，保留整项未测。",
+    "verified_scenarios_20261209": {
+      "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
+      "result": "通过",
+      "evidence": "../../UIQA-20261209/逐场景执行台账.md"
+    }
+  },
+  {
+    "batch": "B02",
+    "page": "出库计划",
+    "route": "/warehouse/outbound-plans",
+    "id": "B08",
+    "action": "用正常长度及较长测试文字观察字段/表格",
+    "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261209/table-readonly.json"
+    ],
+    "reason": "主列表当前数据的三档对齐/列宽/首末列与当页末行滚动已核验；详情、表单及其余控件/状态未完整覆盖，保留整项未测。",
+    "verified_scenarios_20261209": {
+      "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
+      "result": "通过",
+      "evidence": "../../UIQA-20261209/逐场景执行台账.md"
+    }
+  },
+  {
+    "batch": "B02",
+    "page": "货物出库",
+    "route": "/warehouse/outbound-orders",
+    "id": "B08",
+    "action": "用正常长度及较长测试文字观察字段/表格",
+    "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261209/table-readonly.json",
+      "../../UIQA-20261210/warehouse-safe/逐项台账.md"
+    ],
+    "reason": "主列表当前数据的三档对齐/列宽/首末列与当页末行滚动已核验；详情、表单及其余控件/状态未完整覆盖，保留整项未测。；2026-12-10已有详情/仓库库位及关闭重开子场景补证，入库回填与两页详情表布局已修复；其他控件/状态见warehouse-safe未测项。",
+    "verified_scenarios_20261209": {
+      "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
+      "result": "通过",
+      "evidence": "../../UIQA-20261209/逐场景执行台账.md"
+    }
+  },
+  {
+    "batch": "B02",
+    "page": "库存盘点",
+    "route": "/warehouse/stocktakes",
+    "id": "B08",
+    "action": "用正常长度及较长测试文字观察字段/表格",
+    "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261209/table-readonly.json",
+      "../../UIQA-20261210/warehouse-safe/逐项台账.md"
+    ],
+    "reason": "主列表当前数据的三档对齐/列宽/首末列与当页末行滚动已核验；详情、表单及其余控件/状态未完整覆盖，保留整项未测。；2026-12-10已有详情/仓库库位及关闭重开子场景补证，入库回填与两页详情表布局已修复；其他控件/状态见warehouse-safe未测项。",
+    "verified_scenarios_20261209": {
+      "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
+      "result": "通过",
+      "evidence": "../../UIQA-20261209/逐场景执行台账.md"
+    }
+  },
+  {
+    "batch": "B03",
+    "page": "工作台",
+    "route": "/",
+    "id": "B08",
+    "action": "用正常长度及较长测试文字观察字段/表格",
+    "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "经营总览",
+    "route": "/finance/overview",
+    "id": "B08",
+    "action": "用正常长度及较长测试文字观察字段/表格",
+    "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261209/concentrated/overview.json",
+      "../../UIQA-20261209/concentrated/finance-entry.json",
+      "../../UIQA-20261209/concentrated/delivery.json",
+      "../../UIQA-20261209/concentrated/contrast-results.json"
+    ],
+    "reason": "缺更长名称/说明及异常文本的完整查看样本，当前记录正常长度不能替代。",
+    "history": [
+      {
+        "run": "20261209-concentrated-before",
+        "result": "未测",
+        "reason": "尚未执行",
+        "evidence": []
+      }
+    ]
+  },
+  {
+    "batch": "B03",
+    "page": "收款管理",
+    "route": "/finance/receipts",
+    "id": "B08",
+    "action": "用正常长度及较长测试文字观察字段/表格",
+    "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261214/batch-500/逐项执行台账.md",
+      "../../UIQA-20261214/batch-500/finance-fixes/复验报告.md"
+    ],
+    "reason": "Q1207-18 已知手机表头挤压已修复。三档原样本表头及其值单行、末列可达、整页无横溢均已复验。整项其他表格和数据场景待核验。"
+  },
+  {
+    "batch": "B03",
+    "page": "付款管理",
+    "route": "/finance/payments",
+    "id": "B08",
+    "action": "用正常长度及较长测试文字观察字段/表格",
+    "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "付费管理",
+    "route": "/finance/fees",
+    "id": "B08",
+    "action": "用正常长度及较长测试文字观察字段/表格",
+    "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "核销退税",
+    "route": "/finance/tax",
+    "id": "B08",
+    "action": "用正常长度及较长测试文字观察字段/表格",
+    "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "杂费管理",
+    "route": "/finance/misc",
+    "id": "B08",
+    "action": "用正常长度及较长测试文字观察字段/表格",
+    "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261214/batch-500/逐项执行台账.md",
+      "../../UIQA-20261214/batch-500/finance-fixes/复验报告.md"
+    ],
+    "reason": "Q1207-18 已知手机表头挤压已修复。三档原样本表头及其值单行、末列可达、整页无横溢均已复验。整项其他表格和数据场景待核验。"
+  },
+  {
+    "batch": "B03",
+    "page": "结算核算",
+    "route": "/finance/settlement",
+    "id": "B08",
+    "action": "用正常长度及较长测试文字观察字段/表格",
+    "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式",
+    "result": "未测",
+    "evidence": [
+      "readonly/profit-consistency.json",
+      "readonly/profit-scope-reverify.json"
+    ],
+    "reason": "当前FS-PT3G9T的收入/采购成本/伙伴费/杂费/手工成本/退税与毛利、舍入已核对，三档显示已复验；其他记录、币种、状态及详情分支尚未完整核验。"
+  },
+  {
+    "batch": "B03",
+    "page": "报销管理",
+    "route": "/finance/reimbursements",
+    "id": "B08",
+    "action": "用正常长度及较长测试文字观察字段/表格",
+    "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "口岸数据",
+    "route": "/finance/port-data",
+    "id": "B08",
+    "action": "用正常长度及较长测试文字观察字段/表格",
+    "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261214/batch-500/逐项执行台账.md",
+      "../../UIQA-20261214/batch-500/finance-fixes/复验报告.md"
+    ],
+    "reason": "Q1207-18 已知手机表头挤压已修复。三档原样本表头及其值单行、末列可达、整页无横溢均已复验。整项其他表格和数据场景待核验。"
+  },
+  {
+    "batch": "B03",
+    "page": "财务报表",
+    "route": "/finance/reports",
+    "id": "B08",
+    "action": "用正常长度及较长测试文字观察字段/表格",
+    "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261209/concentrated/reports.json",
+      "../../UIQA-20261209/concentrated/final-shared.json",
+      "../../UIQA-20261209/concentrated/final-colors.json",
+      "../../UIQA-20261209/concentrated/csv-verification.json",
+      "../../UIQA-20261209/concentrated/delivery.json",
+      "../../UIQA-20261209/concentrated/contrast-results.json"
+    ],
+    "reason": "缺更长名称/说明及异常文本的完整查看样本，当前记录正常长度不能替代。",
+    "history": [
+      {
+        "run": "20261209-concentrated-before",
+        "result": "未测",
+        "reason": "尚未执行",
+        "evidence": []
+      }
+    ]
+  },
+  {
+    "batch": "B03",
+    "page": "老板看板",
+    "route": "/reporting",
+    "id": "B08",
+    "action": "用正常长度及较长测试文字观察字段/表格",
+    "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261209/concentrated/reporting.json",
+      "../../UIQA-20261209/concentrated/reporting-initial-empty.json",
+      "../../UIQA-20261209/concentrated/final-colors.json",
+      "../../UIQA-20261209/concentrated/delivery.json",
+      "../../UIQA-20261209/concentrated/contrast-results.json"
+    ],
+    "reason": "缺更长名称/说明及异常文本的完整查看样本，当前记录正常长度不能替代。",
+    "history": [
+      {
+        "run": "20261209-concentrated-before",
+        "result": "未测",
+        "reason": "尚未执行",
+        "evidence": []
+      }
+    ]
+  },
+  {
+    "batch": "B03",
+    "page": "组织管理",
+    "route": "/organization/users",
+    "id": "B08",
+    "action": "用正常长度及较长测试文字观察字段/表格",
+    "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "MCP 接入",
+    "route": "/system/mcp",
+    "id": "B08",
+    "action": "用正常长度及较长测试文字观察字段/表格",
+    "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "审计日志",
+    "route": "/system/audit-logs",
+    "id": "B08",
+    "action": "用正常长度及较长测试文字观察字段/表格",
+    "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261209/concentrated/audit.json",
+      "../../UIQA-20261209/concentrated/final-shared.json",
+      "../../UIQA-20261209/concentrated/final-colors.json",
+      "../../UIQA-20261209/concentrated/csv-verification.json",
+      "../../UIQA-20261209/concentrated/delivery.json",
+      "../../UIQA-20261209/concentrated/contrast-results.json"
+    ],
+    "reason": "缺更长名称/说明及异常文本的完整查看样本，当前记录正常长度不能替代。",
+    "history": [
+      {
+        "run": "20261209-concentrated-before",
+        "result": "未测",
+        "reason": "尚未执行",
+        "evidence": []
+      }
+    ]
+  },
+  {
+    "batch": "B03",
+    "page": "待办工作区",
+    "route": "/workspace/todos",
+    "id": "B08",
+    "action": "用正常长度及较长测试文字观察字段/表格",
+    "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式",
+    "result": "未测",
+    "evidence": [
+      "system-pass/workspace-pages.json"
+    ],
+    "reason": "三档从工作台真实入口进入并滚到页末，已记录当前内容；其余适用控件/数据/权限状态尚未逐项核验，不以页面打开代替验收。"
+  },
+  {
+    "batch": "B03",
+    "page": "日程工作区",
+    "route": "/workspace/schedules",
+    "id": "B08",
+    "action": "用正常长度及较长测试文字观察字段/表格",
+    "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式",
+    "result": "未测",
+    "evidence": [
+      "system-pass/workspace-pages.json"
+    ],
+    "reason": "三档从工作台真实入口进入并滚到页末，已记录当前内容；其余适用控件/数据/权限状态尚未逐项核验，不以页面打开代替验收。"
+  },
+  {
+    "batch": "B03",
+    "page": "消息工作区",
+    "route": "/workspace/notifications",
+    "id": "B08",
+    "action": "用正常长度及较长测试文字观察字段/表格",
+    "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式",
+    "result": "未测",
+    "evidence": [
+      "system-pass/workspace-pages.json"
+    ],
+    "reason": "三档从工作台真实入口进入并滚到页末，已记录当前内容；其余适用控件/数据/权限状态尚未逐项核验，不以页面打开代替验收。"
+  },
+  {
+    "batch": "B03",
+    "page": "公告工作区",
+    "route": "/workspace/announcements",
+    "id": "B08",
+    "action": "用正常长度及较长测试文字观察字段/表格",
+    "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式",
+    "result": "未测",
+    "evidence": [
+      "system-pass/workspace-pages.json",
+      "../../UIQA-20261209/concentrated/announcement.json",
+      "../../UIQA-20261209/concentrated/final-colors.json",
+      "../../UIQA-20261209/concentrated/delivery.json",
+      "../../UIQA-20261209/concentrated/contrast-results.json"
+    ],
+    "reason": "缺更长名称/说明及异常文本的完整查看样本，当前记录正常长度不能替代。",
+    "history": [
+      {
+        "run": "20261209-concentrated-before",
+        "result": "未测",
+        "reason": "三档从工作台真实入口进入并滚到页末，已记录当前内容；其余适用控件/数据/权限状态尚未逐项核验，不以页面打开代替验收。",
+        "evidence": [
+          "system-pass/workspace-pages.json"
+        ]
+      }
+    ]
+  },
+  {
+    "batch": "B01",
+    "page": "商品资料",
+    "route": "/masterdata/products",
+    "id": "C05",
+    "action": "打开日期、选择、通知、列设置浮层",
+    "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261210/table-controls/逐项台账.md"
+    ],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B01",
+    "page": "供应商资料",
+    "route": "/masterdata/suppliers",
+    "id": "C05",
+    "action": "打开日期、选择、通知、列设置浮层",
+    "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261210/table-controls/逐项台账.md"
+    ],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B01",
+    "page": "客户资料",
+    "route": "/masterdata/customers",
+    "id": "C05",
+    "action": "打开日期、选择、通知、列设置浮层",
+    "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261210/table-controls/逐项台账.md"
+    ],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B01",
+    "page": "合作伙伴",
+    "route": "/masterdata/partners",
+    "id": "C05",
+    "action": "打开日期、选择、通知、列设置浮层",
+    "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261210/table-controls/逐项台账.md"
+    ],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B01",
+    "page": "单证资料",
+    "route": "/masterdata/document-parties",
+    "id": "C05",
+    "action": "打开日期、选择、通知、列设置浮层",
+    "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261210/table-controls/逐项台账.md"
+    ],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B01",
+    "page": "出口合同",
+    "route": "/sales/contracts",
+    "id": "C05",
+    "action": "打开日期、选择、通知、列设置浮层",
+    "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B01",
+    "page": "采购合同",
+    "route": "/purchase/contracts",
+    "id": "C05",
+    "action": "打开日期、选择、通知、列设置浮层",
+    "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B01",
+    "page": "出口报价",
+    "route": "/sales/quotations",
+    "id": "C05",
+    "action": "打开日期、选择、通知、列设置浮层",
+    "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B01",
+    "page": "出货明细",
+    "route": "/sales/shipments",
+    "id": "C05",
+    "action": "打开日期、选择、通知、列设置浮层",
+    "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B01",
+    "page": "采购询价",
+    "route": "/purchase/inquiries",
+    "id": "C05",
+    "action": "打开日期、选择、通知、列设置浮层",
+    "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B01",
+    "page": "开票通知",
+    "route": "/purchase/invoice-notices",
+    "id": "C05",
+    "action": "打开日期、选择、通知、列设置浮层",
+    "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B02",
+    "page": "QC 中心",
+    "route": "/quality/inspections",
+    "id": "C05",
+    "action": "打开日期、选择、通知、列设置浮层",
+    "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+  },
+  {
+    "batch": "B02",
+    "page": "我的 QC 任务",
+    "route": "/quality/tasks",
+    "id": "C05",
+    "action": "打开日期、选择、通知、列设置浮层",
+    "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+  },
+  {
+    "batch": "B02",
+    "page": "跟单中心",
+    "route": "/purchase/followup",
+    "id": "C05",
+    "action": "打开日期、选择、通知、列设置浮层",
+    "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+  },
+  {
+    "batch": "B02",
+    "page": "样品登记",
+    "route": "/sample/records",
+    "id": "C05",
+    "action": "打开日期、选择、通知、列设置浮层",
+    "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+  },
+  {
+    "batch": "B02",
+    "page": "打样管理",
+    "route": "/sample/requests",
+    "id": "C05",
+    "action": "打开日期、选择、通知、列设置浮层",
+    "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+  },
+  {
+    "batch": "B02",
+    "page": "寄样管理",
+    "route": "/sample/deliveries",
+    "id": "C05",
+    "action": "打开日期、选择、通知、列设置浮层",
+    "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+  },
+  {
+    "batch": "B02",
+    "page": "入仓",
+    "route": "/warehouse/inbound-orders",
+    "id": "C05",
+    "action": "打开日期、选择、通知、列设置浮层",
+    "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+  },
+  {
+    "batch": "B02",
+    "page": "入库计划",
+    "route": "/warehouse/inbound-plans",
+    "id": "C05",
+    "action": "打开日期、选择、通知、列设置浮层",
+    "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+  },
+  {
+    "batch": "B02",
+    "page": "出库计划",
+    "route": "/warehouse/outbound-plans",
+    "id": "C05",
+    "action": "打开日期、选择、通知、列设置浮层",
+    "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+  },
+  {
+    "batch": "B02",
+    "page": "货物出库",
+    "route": "/warehouse/outbound-orders",
+    "id": "C05",
+    "action": "打开日期、选择、通知、列设置浮层",
+    "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+  },
+  {
+    "batch": "B02",
+    "page": "库存盘点",
+    "route": "/warehouse/stocktakes",
+    "id": "C05",
+    "action": "打开日期、选择、通知、列设置浮层",
+    "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+  },
+  {
+    "batch": "B03",
+    "page": "工作台",
+    "route": "/",
+    "id": "C05",
+    "action": "打开日期、选择、通知、列设置浮层",
+    "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "收款管理",
+    "route": "/finance/receipts",
+    "id": "C05",
+    "action": "打开日期、选择、通知、列设置浮层",
+    "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "付款管理",
+    "route": "/finance/payments",
+    "id": "C05",
+    "action": "打开日期、选择、通知、列设置浮层",
+    "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "付费管理",
+    "route": "/finance/fees",
+    "id": "C05",
+    "action": "打开日期、选择、通知、列设置浮层",
+    "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "核销退税",
+    "route": "/finance/tax",
+    "id": "C05",
+    "action": "打开日期、选择、通知、列设置浮层",
+    "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "杂费管理",
+    "route": "/finance/misc",
+    "id": "C05",
+    "action": "打开日期、选择、通知、列设置浮层",
+    "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "结算核算",
+    "route": "/finance/settlement",
+    "id": "C05",
+    "action": "打开日期、选择、通知、列设置浮层",
+    "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "报销管理",
+    "route": "/finance/reimbursements",
+    "id": "C05",
+    "action": "打开日期、选择、通知、列设置浮层",
+    "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "口岸数据",
+    "route": "/finance/port-data",
+    "id": "C05",
+    "action": "打开日期、选择、通知、列设置浮层",
+    "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "财务报表",
+    "route": "/finance/reports",
+    "id": "C05",
+    "action": "打开日期、选择、通知、列设置浮层",
+    "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261209/concentrated/reports.json",
+      "../../UIQA-20261209/concentrated/final-shared.json",
+      "../../UIQA-20261209/concentrated/final-colors.json",
+      "../../UIQA-20261209/concentrated/csv-verification.json",
+      "../../UIQA-20261209/concentrated/delivery.json",
+      "../../UIQA-20261209/concentrated/contrast-results.json"
+    ],
+    "reason": "原生日期弹层/其他浮层及跨月末端选项尚未全部覆盖。",
+    "history": [
+      {
+        "run": "20261209-concentrated-before",
+        "result": "未测",
+        "reason": "尚未执行",
+        "evidence": []
+      }
+    ]
+  },
+  {
+    "batch": "B03",
+    "page": "老板看板",
+    "route": "/reporting",
+    "id": "C05",
+    "action": "打开日期、选择、通知、列设置浮层",
+    "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261209/concentrated/reporting.json",
+      "../../UIQA-20261209/concentrated/reporting-initial-empty.json",
+      "../../UIQA-20261209/concentrated/final-colors.json",
+      "../../UIQA-20261209/concentrated/delivery.json",
+      "../../UIQA-20261209/concentrated/contrast-results.json"
+    ],
+    "reason": "原生日期弹层/其他浮层及跨月末端选项尚未全部覆盖。",
+    "history": [
+      {
+        "run": "20261209-concentrated-before",
+        "result": "未测",
+        "reason": "尚未执行",
+        "evidence": []
+      }
+    ]
+  },
+  {
+    "batch": "B03",
+    "page": "组织管理",
+    "route": "/organization/users",
+    "id": "C05",
+    "action": "打开日期、选择、通知、列设置浮层",
+    "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "MCP 接入",
+    "route": "/system/mcp",
+    "id": "C05",
+    "action": "打开日期、选择、通知、列设置浮层",
+    "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "审计日志",
+    "route": "/system/audit-logs",
+    "id": "C05",
+    "action": "打开日期、选择、通知、列设置浮层",
+    "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误",
+    "result": "未测",
+    "evidence": [
+      "full-pass/audit-reverify.json",
+      "full-pass/audit-calendar-scroll.json",
+      "../../UIQA-20261209/concentrated/audit.json",
+      "../../UIQA-20261209/concentrated/final-shared.json",
+      "../../UIQA-20261209/concentrated/final-colors.json",
+      "../../UIQA-20261209/concentrated/csv-verification.json",
+      "../../UIQA-20261209/concentrated/delivery.json",
+      "../../UIQA-20261209/concentrated/contrast-results.json"
+    ],
+    "reason": "原生日期弹层/其他浮层及跨月末端选项尚未全部覆盖。",
+    "history": [
+      {
+        "run": "20261209-concentrated-before",
+        "result": "未测",
+        "reason": "日期范围弹层三档及手机内部滚动已验证；其他选择浮层适用状态未完整覆盖。",
+        "evidence": [
+          "full-pass/audit-reverify.json",
+          "full-pass/audit-calendar-scroll.json"
+        ]
+      }
+    ]
+  },
+  {
+    "batch": "B03",
+    "page": "待办工作区",
+    "route": "/workspace/todos",
+    "id": "C05",
+    "action": "打开日期、选择、通知、列设置浮层",
+    "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误",
+    "result": "未测",
+    "evidence": [
+      "system-pass/workspace-pages.json"
+    ],
+    "reason": "三档从工作台真实入口进入并滚到页末，已记录当前内容；其余适用控件/数据/权限状态尚未逐项核验，不以页面打开代替验收。"
+  },
+  {
+    "batch": "B03",
+    "page": "日程工作区",
+    "route": "/workspace/schedules",
+    "id": "C05",
+    "action": "打开日期、选择、通知、列设置浮层",
+    "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误",
+    "result": "未测",
+    "evidence": [
+      "system-pass/workspace-pages.json"
+    ],
+    "reason": "三档从工作台真实入口进入并滚到页末，已记录当前内容；其余适用控件/数据/权限状态尚未逐项核验，不以页面打开代替验收。"
+  },
+  {
+    "batch": "B03",
+    "page": "消息工作区",
+    "route": "/workspace/notifications",
+    "id": "C05",
+    "action": "打开日期、选择、通知、列设置浮层",
+    "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误",
+    "result": "未测",
+    "evidence": [
+      "system-pass/workspace-pages.json"
+    ],
+    "reason": "三档从工作台真实入口进入并滚到页末，已记录当前内容；其余适用控件/数据/权限状态尚未逐项核验，不以页面打开代替验收。"
+  },
+  {
+    "batch": "B01",
+    "page": "商品资料",
+    "route": "/masterdata/products",
+    "id": "C07",
+    "action": "横向滚到表格最后一列，纵向滚到最后一行",
+    "expected": "末列、行操作、分页可达；区分合理的表格局部滚动与整页被撑宽",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261209/table-readonly.json",
+      "../../UIQA-20261209/B01续检/details.json#masterdata-products-1440-detail"
+    ],
+    "reason": "主列表当前数据的三档对齐/列宽/首末列与当页末行滚动已核验；详情、表单及其余控件/状态未完整覆盖，保留整项未测。",
+    "verified_scenarios_20261209": {
+      "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
+      "result": "通过",
+      "evidence": "../../UIQA-20261209/逐场景执行台账.md"
+    }
+  },
+  {
+    "batch": "B01",
+    "page": "供应商资料",
+    "route": "/masterdata/suppliers",
+    "id": "C07",
+    "action": "横向滚到表格最后一列，纵向滚到最后一行",
+    "expected": "末列、行操作、分页可达；区分合理的表格局部滚动与整页被撑宽",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261209/table-readonly.json",
+      "../../UIQA-20261209/B01续检/details.json#masterdata-suppliers-1440-detail"
+    ],
+    "reason": "主列表当前数据的三档对齐/列宽/首末列与当页末行滚动已核验；详情、表单及其余控件/状态未完整覆盖，保留整项未测。",
+    "verified_scenarios_20261209": {
+      "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
+      "result": "通过",
+      "evidence": "../../UIQA-20261209/逐场景执行台账.md"
+    }
+  },
+  {
+    "batch": "B01",
+    "page": "客户资料",
+    "route": "/masterdata/customers",
+    "id": "C07",
+    "action": "横向滚到表格最后一列，纵向滚到最后一行",
+    "expected": "末列、行操作、分页可达；区分合理的表格局部滚动与整页被撑宽",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261209/table-readonly.json",
+      "../../UIQA-20261209/B01续检/details.json#masterdata-customers-1440-detail"
+    ],
+    "reason": "主列表当前数据的三档对齐/列宽/首末列与当页末行滚动已核验；详情、表单及其余控件/状态未完整覆盖，保留整项未测。",
+    "verified_scenarios_20261209": {
+      "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
+      "result": "通过",
+      "evidence": "../../UIQA-20261209/逐场景执行台账.md"
+    }
+  },
+  {
+    "batch": "B01",
+    "page": "合作伙伴",
+    "route": "/masterdata/partners",
+    "id": "C07",
+    "action": "横向滚到表格最后一列，纵向滚到最后一行",
+    "expected": "末列、行操作、分页可达；区分合理的表格局部滚动与整页被撑宽",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261209/table-readonly.json",
+      "../../UIQA-20261209/B01续检/details.json#masterdata-partners-1440-detail"
+    ],
+    "reason": "主列表当前数据的三档对齐/列宽/首末列与当页末行滚动已核验；详情、表单及其余控件/状态未完整覆盖，保留整项未测。",
+    "verified_scenarios_20261209": {
+      "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
+      "result": "通过",
+      "evidence": "../../UIQA-20261209/逐场景执行台账.md"
+    }
+  },
+  {
+    "batch": "B01",
+    "page": "单证资料",
+    "route": "/masterdata/document-parties",
+    "id": "C07",
+    "action": "横向滚到表格最后一列，纵向滚到最后一行",
+    "expected": "末列、行操作、分页可达；区分合理的表格局部滚动与整页被撑宽",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261209/table-readonly.json",
+      "../../UIQA-20261209/B01续检/details.json#masterdata-document-parties-1440-detail"
+    ],
+    "reason": "主列表当前数据的三档对齐/列宽/首末列与当页末行滚动已核验；详情、表单及其余控件/状态未完整覆盖，保留整项未测。",
+    "verified_scenarios_20261209": {
+      "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
+      "result": "通过",
+      "evidence": "../../UIQA-20261209/逐场景执行台账.md"
+    }
+  },
+  {
+    "batch": "B01",
+    "page": "出口合同",
+    "route": "/sales/contracts",
+    "id": "C07",
+    "action": "横向滚到表格最后一列，纵向滚到最后一行",
+    "expected": "末列、行操作、分页可达；区分合理的表格局部滚动与整页被撑宽",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261209/table-readonly.json",
+      "../../UIQA-20261209/concentrated/contract-tables.json",
+      "../../UIQA-20261209/B01续检/details.json#sales-contracts-1440-detail"
+    ],
+    "reason": "主列表当前数据的三档对齐/列宽/首末列与当页末行滚动已核验；详情、表单及其余控件/状态未完整覆盖，保留整项未测。",
+    "verified_scenarios_20261209": {
+      "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
+      "result": "通过",
+      "evidence": "../../UIQA-20261209/逐场景执行台账.md"
+    },
+    "verified_detail_scope_20261209": "EC-F8D7RX合同号与6张明细表三档首末列实际操作；原生空态可读。其余数据、表单和状态不自动通过。"
+  },
+  {
+    "batch": "B01",
+    "page": "采购合同",
+    "route": "/purchase/contracts",
+    "id": "C07",
+    "action": "横向滚到表格最后一列，纵向滚到最后一行",
+    "expected": "末列、行操作、分页可达；区分合理的表格局部滚动与整页被撑宽",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261209/table-readonly.json",
+      "../../UIQA-20261209/B01续检/details.json#purchase-contracts-1440-detail"
+    ],
+    "reason": "主列表当前数据的三档对齐/列宽/首末列与当页末行滚动已核验；详情、表单及其余控件/状态未完整覆盖，保留整项未测。",
+    "verified_scenarios_20261209": {
+      "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
+      "result": "通过",
+      "evidence": "../../UIQA-20261209/逐场景执行台账.md"
+    }
+  },
+  {
+    "batch": "B01",
+    "page": "出口报价",
+    "route": "/sales/quotations",
+    "id": "C07",
+    "action": "横向滚到表格最后一列，纵向滚到最后一行",
+    "expected": "末列、行操作、分页可达；区分合理的表格局部滚动与整页被撑宽",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261209/table-readonly.json",
+      "../../UIQA-20261209/B01续检/details.json#sales-quotations-1440-detail",
+      "../../UIQA-20261209/B01续检/tables-final.json"
+    ],
+    "reason": "本轮三档逐表首末列已补证，Q1207-18详情挤压已修复；全页其他区域/状态未完整覆盖，整项保留未测。",
+    "verified_scenarios_20261209": {
+      "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
+      "result": "通过",
+      "evidence": "../../UIQA-20261209/逐场景执行台账.md"
+    }
+  },
+  {
+    "batch": "B01",
+    "page": "出货明细",
+    "route": "/sales/shipments",
+    "id": "C07",
+    "action": "横向滚到表格最后一列，纵向滚到最后一行",
+    "expected": "末列、行操作、分页可达；区分合理的表格局部滚动与整页被撑宽",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261209/table-readonly.json",
+      "../../UIQA-20261209/B01续检/details.json#sales-shipments-1440-detail",
+      "../../UIQA-20261209/B01续检/tables-final.json"
+    ],
+    "reason": "本轮三档逐表首末列已补证，Q1207-18详情挤压已修复；全页其他区域/状态未完整覆盖，整项保留未测。",
+    "verified_scenarios_20261209": {
+      "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
+      "result": "通过",
+      "evidence": "../../UIQA-20261209/逐场景执行台账.md"
+    }
+  },
+  {
+    "batch": "B01",
+    "page": "采购询价",
+    "route": "/purchase/inquiries",
+    "id": "C07",
+    "action": "横向滚到表格最后一列，纵向滚到最后一行",
+    "expected": "末列、行操作、分页可达；区分合理的表格局部滚动与整页被撑宽",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261209/table-readonly.json",
+      "../../UIQA-20261209/B01续检/details.json#purchase-inquiries-1440-detail",
+      "../../UIQA-20261209/B01续检/tables-final.json"
+    ],
+    "reason": "本轮三档逐表首末列已补证，Q1207-18详情挤压已修复；全页其他区域/状态未完整覆盖，整项保留未测。",
+    "verified_scenarios_20261209": {
+      "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
+      "result": "通过",
+      "evidence": "../../UIQA-20261209/逐场景执行台账.md"
+    }
+  },
+  {
+    "batch": "B01",
+    "page": "开票通知",
+    "route": "/purchase/invoice-notices",
+    "id": "C07",
+    "action": "横向滚到表格最后一列，纵向滚到最后一行",
+    "expected": "末列、行操作、分页可达；区分合理的表格局部滚动与整页被撑宽",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261209/table-readonly.json",
+      "../../UIQA-20261209/B01续检/details.json#purchase-invoice-notices-1440-detail"
+    ],
+    "reason": "主列表当前数据的三档对齐/列宽/首末列与当页末行滚动已核验；详情、表单及其余控件/状态未完整覆盖，保留整项未测。",
+    "verified_scenarios_20261209": {
+      "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
+      "result": "通过",
+      "evidence": "../../UIQA-20261209/逐场景执行台账.md"
+    }
+  },
+  {
+    "batch": "B02",
+    "page": "QC 中心",
+    "route": "/quality/inspections",
+    "id": "C07",
+    "action": "横向滚到表格最后一列，纵向滚到最后一行",
+    "expected": "末列、行操作、分页可达；区分合理的表格局部滚动与整页被撑宽",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261209/table-readonly.json"
+    ],
+    "reason": "主列表当前数据的三档对齐/列宽/首末列与当页末行滚动已核验；详情、表单及其余控件/状态未完整覆盖，保留整项未测。",
+    "verified_scenarios_20261209": {
+      "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
+      "result": "通过",
+      "evidence": "../../UIQA-20261209/逐场景执行台账.md"
+    }
+  },
+  {
+    "batch": "B02",
+    "page": "我的 QC 任务",
+    "route": "/quality/tasks",
+    "id": "C07",
+    "action": "横向滚到表格最后一列，纵向滚到最后一行",
+    "expected": "末列、行操作、分页可达；区分合理的表格局部滚动与整页被撑宽",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261209/table-readonly.json"
+    ],
+    "reason": "主列表当前数据的三档对齐/列宽/首末列与当页末行滚动已核验；详情、表单及其余控件/状态未完整覆盖，保留整项未测。",
+    "verified_scenarios_20261209": {
+      "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
+      "result": "通过",
+      "evidence": "../../UIQA-20261209/逐场景执行台账.md"
+    }
+  },
+  {
+    "batch": "B02",
+    "page": "入仓",
+    "route": "/warehouse/inbound-orders",
+    "id": "C07",
+    "action": "横向滚到表格最后一列，纵向滚到最后一行",
+    "expected": "末列、行操作、分页可达；区分合理的表格局部滚动与整页被撑宽",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261209/table-readonly.json",
+      "../../UIQA-20261210/warehouse-safe/逐项台账.md"
+    ],
+    "reason": "主列表当前数据的三档对齐/列宽/首末列与当页末行滚动已核验；详情、表单及其余控件/状态未完整覆盖，保留整项未测。；2026-12-10已有详情/仓库库位及关闭重开子场景补证，入库回填与两页详情表布局已修复；其他控件/状态见warehouse-safe未测项。",
+    "verified_scenarios_20261209": {
+      "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
+      "result": "通过",
+      "evidence": "../../UIQA-20261209/逐场景执行台账.md"
+    }
+  },
+  {
+    "batch": "B02",
+    "page": "入库计划",
+    "route": "/warehouse/inbound-plans",
+    "id": "C07",
+    "action": "横向滚到表格最后一列，纵向滚到最后一行",
+    "expected": "末列、行操作、分页可达；区分合理的表格局部滚动与整页被撑宽",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261209/table-readonly.json",
+      "../../UIQA-20261214/batch-500/逐项执行台账.md"
+    ],
+    "reason": "主列表当前数据的三档对齐/列宽/首末列与当页末行滚动已核验；详情、表单及其余控件/状态未完整覆盖，保留整项未测。 2026-12-14 增补部分场景证据，整项其余状态待验收。",
+    "verified_scenarios_20261209": {
+      "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
+      "result": "通过",
+      "evidence": "../../UIQA-20261209/逐场景执行台账.md"
+    }
+  },
+  {
+    "batch": "B02",
+    "page": "出库计划",
+    "route": "/warehouse/outbound-plans",
+    "id": "C07",
+    "action": "横向滚到表格最后一列，纵向滚到最后一行",
+    "expected": "末列、行操作、分页可达；区分合理的表格局部滚动与整页被撑宽",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261209/table-readonly.json",
+      "../../UIQA-20261214/batch-500/逐项执行台账.md"
+    ],
+    "reason": "主列表当前数据的三档对齐/列宽/首末列与当页末行滚动已核验；详情、表单及其余控件/状态未完整覆盖，保留整项未测。 2026-12-14 增补部分场景证据，整项其余状态待验收。",
+    "verified_scenarios_20261209": {
+      "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
+      "result": "通过",
+      "evidence": "../../UIQA-20261209/逐场景执行台账.md"
+    }
+  },
+  {
+    "batch": "B02",
+    "page": "货物出库",
+    "route": "/warehouse/outbound-orders",
+    "id": "C07",
+    "action": "横向滚到表格最后一列，纵向滚到最后一行",
+    "expected": "末列、行操作、分页可达；区分合理的表格局部滚动与整页被撑宽",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261209/table-readonly.json",
+      "../../UIQA-20261210/warehouse-safe/逐项台账.md"
+    ],
+    "reason": "主列表当前数据的三档对齐/列宽/首末列与当页末行滚动已核验；详情、表单及其余控件/状态未完整覆盖，保留整项未测。；2026-12-10已有详情/仓库库位及关闭重开子场景补证，入库回填与两页详情表布局已修复；其他控件/状态见warehouse-safe未测项。",
+    "verified_scenarios_20261209": {
+      "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
+      "result": "通过",
+      "evidence": "../../UIQA-20261209/逐场景执行台账.md"
+    }
+  },
+  {
+    "batch": "B02",
+    "page": "库存盘点",
+    "route": "/warehouse/stocktakes",
+    "id": "C07",
+    "action": "横向滚到表格最后一列，纵向滚到最后一行",
+    "expected": "末列、行操作、分页可达；区分合理的表格局部滚动与整页被撑宽",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261209/table-readonly.json",
+      "../../UIQA-20261210/warehouse-safe/逐项台账.md"
+    ],
+    "reason": "主列表当前数据的三档对齐/列宽/首末列与当页末行滚动已核验；详情、表单及其余控件/状态未完整覆盖，保留整项未测。；2026-12-10已有详情/仓库库位及关闭重开子场景补证，入库回填与两页详情表布局已修复；其他控件/状态见warehouse-safe未测项。",
+    "verified_scenarios_20261209": {
+      "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
+      "result": "通过",
+      "evidence": "../../UIQA-20261209/逐场景执行台账.md"
+    }
+  },
+  {
+    "batch": "B03",
+    "page": "工作台",
+    "route": "/",
+    "id": "C07",
+    "action": "横向滚到表格最后一列，纵向滚到最后一行",
+    "expected": "末列、行操作、分页可达；区分合理的表格局部滚动与整页被撑宽",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "收款管理",
+    "route": "/finance/receipts",
+    "id": "C07",
+    "action": "横向滚到表格最后一列，纵向滚到最后一行",
+    "expected": "末列、行操作、分页可达；区分合理的表格局部滚动与整页被撑宽",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "付款管理",
+    "route": "/finance/payments",
+    "id": "C07",
+    "action": "横向滚到表格最后一列，纵向滚到最后一行",
+    "expected": "末列、行操作、分页可达；区分合理的表格局部滚动与整页被撑宽",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "付费管理",
+    "route": "/finance/fees",
+    "id": "C07",
+    "action": "横向滚到表格最后一列，纵向滚到最后一行",
+    "expected": "末列、行操作、分页可达；区分合理的表格局部滚动与整页被撑宽",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "核销退税",
+    "route": "/finance/tax",
+    "id": "C07",
+    "action": "横向滚到表格最后一列，纵向滚到最后一行",
+    "expected": "末列、行操作、分页可达；区分合理的表格局部滚动与整页被撑宽",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "杂费管理",
+    "route": "/finance/misc",
+    "id": "C07",
+    "action": "横向滚到表格最后一列，纵向滚到最后一行",
+    "expected": "末列、行操作、分页可达；区分合理的表格局部滚动与整页被撑宽",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "结算核算",
+    "route": "/finance/settlement",
+    "id": "C07",
+    "action": "横向滚到表格最后一列，纵向滚到最后一行",
+    "expected": "末列、行操作、分页可达；区分合理的表格局部滚动与整页被撑宽",
+    "result": "未测",
+    "evidence": [
+      "readonly/profit-consistency.json",
+      "readonly/profit-scope-reverify.json"
+    ],
+    "reason": "当前FS-PT3G9T的收入/采购成本/伙伴费/杂费/手工成本/退税与毛利、舍入已核对，三档显示已复验；其他记录、币种、状态及详情分支尚未完整核验。"
+  },
+  {
+    "batch": "B03",
+    "page": "报销管理",
+    "route": "/finance/reimbursements",
+    "id": "C07",
+    "action": "横向滚到表格最后一列，纵向滚到最后一行",
+    "expected": "末列、行操作、分页可达；区分合理的表格局部滚动与整页被撑宽",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "口岸数据",
+    "route": "/finance/port-data",
+    "id": "C07",
+    "action": "横向滚到表格最后一列，纵向滚到最后一行",
+    "expected": "末列、行操作、分页可达；区分合理的表格局部滚动与整页被撑宽",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "组织管理",
+    "route": "/organization/users",
+    "id": "C07",
+    "action": "横向滚到表格最后一列，纵向滚到最后一行",
+    "expected": "末列、行操作、分页可达；区分合理的表格局部滚动与整页被撑宽",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "MCP 接入",
+    "route": "/system/mcp",
+    "id": "C07",
+    "action": "横向滚到表格最后一列，纵向滚到最后一行",
+    "expected": "末列、行操作、分页可达；区分合理的表格局部滚动与整页被撑宽",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "待办工作区",
+    "route": "/workspace/todos",
+    "id": "C07",
+    "action": "横向滚到表格最后一列，纵向滚到最后一行",
+    "expected": "末列、行操作、分页可达；区分合理的表格局部滚动与整页被撑宽",
+    "result": "未测",
+    "evidence": [
+      "system-pass/workspace-pages.json"
+    ],
+    "reason": "三档从工作台真实入口进入并滚到页末，已记录当前内容；其余适用控件/数据/权限状态尚未逐项核验，不以页面打开代替验收。"
+  },
+  {
+    "batch": "B03",
+    "page": "日程工作区",
+    "route": "/workspace/schedules",
+    "id": "C07",
+    "action": "横向滚到表格最后一列，纵向滚到最后一行",
+    "expected": "末列、行操作、分页可达；区分合理的表格局部滚动与整页被撑宽",
+    "result": "未测",
+    "evidence": [
+      "system-pass/workspace-pages.json"
+    ],
+    "reason": "三档从工作台真实入口进入并滚到页末，已记录当前内容；其余适用控件/数据/权限状态尚未逐项核验，不以页面打开代替验收。"
+  },
+  {
+    "batch": "B03",
+    "page": "消息工作区",
+    "route": "/workspace/notifications",
+    "id": "C07",
+    "action": "横向滚到表格最后一列，纵向滚到最后一行",
+    "expected": "末列、行操作、分页可达；区分合理的表格局部滚动与整页被撑宽",
+    "result": "未测",
+    "evidence": [
+      "system-pass/workspace-pages.json"
+    ],
+    "reason": "三档从工作台真实入口进入并滚到页末，已记录当前内容；其余适用控件/数据/权限状态尚未逐项核验，不以页面打开代替验收。"
+  },
+  {
+    "batch": "B01",
+    "page": "商品资料",
+    "route": "/masterdata/products",
+    "id": "G01",
+    "action": "三档视口分别打开并操作同一目标区域",
+    "expected": "无整页无意横向溢出；换行有规则；手机单列/多列选择合理，不能只把桌面整体缩小",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261209/table-readonly.json",
+      "../../UIQA-20261209/B01续检/details.json#masterdata-products-1440-detail",
+      "../../UIQA-20261214/batch-500/逐项执行台账.md"
+    ],
+    "reason": "主列表当前数据的三档对齐/列宽/首末列与当页末行滚动已核验；详情、表单及其余控件/状态未完整覆盖，保留整项未测。 2026-12-14 增补部分场景证据，整项其余状态待验收。",
+    "verified_scenarios_20261209": {
+      "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
+      "result": "通过",
+      "evidence": "../../UIQA-20261209/逐场景执行台账.md"
+    }
+  },
+  {
+    "batch": "B01",
+    "page": "供应商资料",
+    "route": "/masterdata/suppliers",
+    "id": "G01",
+    "action": "三档视口分别打开并操作同一目标区域",
+    "expected": "无整页无意横向溢出；换行有规则；手机单列/多列选择合理，不能只把桌面整体缩小",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261209/table-readonly.json",
+      "../../UIQA-20261209/B01续检/details.json#masterdata-suppliers-1440-detail",
+      "../../UIQA-20261214/batch-500/逐项执行台账.md"
+    ],
+    "reason": "主列表当前数据的三档对齐/列宽/首末列与当页末行滚动已核验；详情、表单及其余控件/状态未完整覆盖，保留整项未测。 2026-12-14 增补部分场景证据，整项其余状态待验收。",
+    "verified_scenarios_20261209": {
+      "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
+      "result": "通过",
+      "evidence": "../../UIQA-20261209/逐场景执行台账.md"
+    }
+  },
+  {
+    "batch": "B01",
+    "page": "客户资料",
+    "route": "/masterdata/customers",
+    "id": "G01",
+    "action": "三档视口分别打开并操作同一目标区域",
+    "expected": "无整页无意横向溢出；换行有规则；手机单列/多列选择合理，不能只把桌面整体缩小",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261209/table-readonly.json",
+      "../../UIQA-20261209/B01续检/details.json#masterdata-customers-1440-detail",
+      "../../UIQA-20261214/batch-500/逐项执行台账.md"
+    ],
+    "reason": "主列表当前数据的三档对齐/列宽/首末列与当页末行滚动已核验；详情、表单及其余控件/状态未完整覆盖，保留整项未测。 2026-12-14 增补部分场景证据，整项其余状态待验收。",
+    "verified_scenarios_20261209": {
+      "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
+      "result": "通过",
+      "evidence": "../../UIQA-20261209/逐场景执行台账.md"
+    }
+  },
+  {
+    "batch": "B01",
+    "page": "合作伙伴",
+    "route": "/masterdata/partners",
+    "id": "G01",
+    "action": "三档视口分别打开并操作同一目标区域",
+    "expected": "无整页无意横向溢出；换行有规则；手机单列/多列选择合理，不能只把桌面整体缩小",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261209/table-readonly.json",
+      "../../UIQA-20261209/B01续检/details.json#masterdata-partners-1440-detail",
+      "../../UIQA-20261214/batch-500/逐项执行台账.md"
+    ],
+    "reason": "主列表当前数据的三档对齐/列宽/首末列与当页末行滚动已核验；详情、表单及其余控件/状态未完整覆盖，保留整项未测。 2026-12-14 增补部分场景证据，整项其余状态待验收。",
+    "verified_scenarios_20261209": {
+      "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
+      "result": "通过",
+      "evidence": "../../UIQA-20261209/逐场景执行台账.md"
+    }
+  },
+  {
+    "batch": "B01",
+    "page": "单证资料",
+    "route": "/masterdata/document-parties",
+    "id": "G01",
+    "action": "三档视口分别打开并操作同一目标区域",
+    "expected": "无整页无意横向溢出；换行有规则；手机单列/多列选择合理，不能只把桌面整体缩小",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261209/table-readonly.json",
+      "../../UIQA-20261209/B01续检/details.json#masterdata-document-parties-1440-detail",
+      "../../UIQA-20261214/batch-500/逐项执行台账.md"
+    ],
+    "reason": "主列表当前数据的三档对齐/列宽/首末列与当页末行滚动已核验；详情、表单及其余控件/状态未完整覆盖，保留整项未测。 2026-12-14 增补部分场景证据，整项其余状态待验收。",
+    "verified_scenarios_20261209": {
+      "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
+      "result": "通过",
+      "evidence": "../../UIQA-20261209/逐场景执行台账.md"
+    }
+  },
+  {
+    "batch": "B01",
+    "page": "出口合同",
+    "route": "/sales/contracts",
+    "id": "G01",
+    "action": "三档视口分别打开并操作同一目标区域",
+    "expected": "无整页无意横向溢出；换行有规则；手机单列/多列选择合理，不能只把桌面整体缩小",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261209/table-readonly.json",
+      "../../UIQA-20261209/concentrated/contract-tables.json",
+      "../../UIQA-20261209/B01续检/details.json#sales-contracts-1440-detail",
+      "../../UIQA-20261214/batch-500/逐项执行台账.md"
+    ],
+    "reason": "主列表当前数据的三档对齐/列宽/首末列与当页末行滚动已核验；详情、表单及其余控件/状态未完整覆盖，保留整项未测。 2026-12-14 增补部分场景证据，整项其余状态待验收。",
+    "verified_scenarios_20261209": {
+      "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
+      "result": "通过",
+      "evidence": "../../UIQA-20261209/逐场景执行台账.md"
+    },
+    "verified_detail_scope_20261209": "EC-F8D7RX合同号与6张明细表三档首末列实际操作；原生空态可读。其余数据、表单和状态不自动通过。"
+  },
+  {
+    "batch": "B01",
+    "page": "采购合同",
+    "route": "/purchase/contracts",
+    "id": "G01",
+    "action": "三档视口分别打开并操作同一目标区域",
+    "expected": "无整页无意横向溢出；换行有规则；手机单列/多列选择合理，不能只把桌面整体缩小",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261209/table-readonly.json",
+      "../../UIQA-20261209/B01续检/details.json#purchase-contracts-1440-detail",
+      "../../UIQA-20261214/batch-500/逐项执行台账.md"
+    ],
+    "reason": "主列表当前数据的三档对齐/列宽/首末列与当页末行滚动已核验；详情、表单及其余控件/状态未完整覆盖，保留整项未测。 2026-12-14 增补部分场景证据，整项其余状态待验收。",
+    "verified_scenarios_20261209": {
+      "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
+      "result": "通过",
+      "evidence": "../../UIQA-20261209/逐场景执行台账.md"
+    }
+  },
+  {
+    "batch": "B01",
+    "page": "出口报价",
+    "route": "/sales/quotations",
+    "id": "G01",
+    "action": "三档视口分别打开并操作同一目标区域",
+    "expected": "无整页无意横向溢出；换行有规则；手机单列/多列选择合理，不能只把桌面整体缩小",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261209/table-readonly.json",
+      "../../UIQA-20261209/B01续检/details.json#sales-quotations-1440-detail",
+      "../../UIQA-20261209/B01续检/tables-final.json",
+      "../../UIQA-20261214/batch-500/逐项执行台账.md"
+    ],
+    "reason": "本轮三档逐表首末列已补证，Q1207-18详情挤压已修复；全页其他区域/状态未完整覆盖，整项保留未测。 2026-12-14 增补部分场景证据，整项其余状态待验收。",
+    "verified_scenarios_20261209": {
+      "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
+      "result": "通过",
+      "evidence": "../../UIQA-20261209/逐场景执行台账.md"
+    }
+  },
+  {
+    "batch": "B01",
+    "page": "出货明细",
+    "route": "/sales/shipments",
+    "id": "G01",
+    "action": "三档视口分别打开并操作同一目标区域",
+    "expected": "无整页无意横向溢出；换行有规则；手机单列/多列选择合理，不能只把桌面整体缩小",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261209/table-readonly.json",
+      "../../UIQA-20261209/B01续检/details.json#sales-shipments-1440-detail",
+      "../../UIQA-20261209/B01续检/tables-final.json",
+      "../../UIQA-20261214/batch-500/逐项执行台账.md"
+    ],
+    "reason": "本轮三档逐表首末列已补证，Q1207-18详情挤压已修复；全页其他区域/状态未完整覆盖，整项保留未测。 2026-12-14 增补部分场景证据，整项其余状态待验收。",
+    "verified_scenarios_20261209": {
+      "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
+      "result": "通过",
+      "evidence": "../../UIQA-20261209/逐场景执行台账.md"
+    }
+  },
+  {
+    "batch": "B01",
+    "page": "采购询价",
+    "route": "/purchase/inquiries",
+    "id": "G01",
+    "action": "三档视口分别打开并操作同一目标区域",
+    "expected": "无整页无意横向溢出；换行有规则；手机单列/多列选择合理，不能只把桌面整体缩小",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261209/table-readonly.json",
+      "../../UIQA-20261209/B01续检/details.json#purchase-inquiries-1440-detail",
+      "../../UIQA-20261209/B01续检/tables-final.json",
+      "../../UIQA-20261214/batch-500/逐项执行台账.md"
+    ],
+    "reason": "本轮三档逐表首末列已补证，Q1207-18详情挤压已修复；全页其他区域/状态未完整覆盖，整项保留未测。 2026-12-14 增补部分场景证据，整项其余状态待验收。",
+    "verified_scenarios_20261209": {
+      "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
+      "result": "通过",
+      "evidence": "../../UIQA-20261209/逐场景执行台账.md"
+    }
+  },
+  {
+    "batch": "B01",
+    "page": "开票通知",
+    "route": "/purchase/invoice-notices",
+    "id": "G01",
+    "action": "三档视口分别打开并操作同一目标区域",
+    "expected": "无整页无意横向溢出；换行有规则；手机单列/多列选择合理，不能只把桌面整体缩小",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261209/table-readonly.json",
+      "../../UIQA-20261209/B01续检/details.json#purchase-invoice-notices-1440-detail",
+      "../../UIQA-20261214/batch-500/逐项执行台账.md"
+    ],
+    "reason": "主列表当前数据的三档对齐/列宽/首末列与当页末行滚动已核验；详情、表单及其余控件/状态未完整覆盖，保留整项未测。 2026-12-14 增补部分场景证据，整项其余状态待验收。",
+    "verified_scenarios_20261209": {
+      "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
+      "result": "通过",
+      "evidence": "../../UIQA-20261209/逐场景执行台账.md"
+    }
+  },
+  {
+    "batch": "B02",
+    "page": "QC 中心",
+    "route": "/quality/inspections",
+    "id": "G01",
+    "action": "三档视口分别打开并操作同一目标区域",
+    "expected": "无整页无意横向溢出；换行有规则；手机单列/多列选择合理，不能只把桌面整体缩小",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261209/table-readonly.json",
+      "../../UIQA-20261214/batch-500/逐项执行台账.md"
+    ],
+    "reason": "主列表当前数据的三档对齐/列宽/首末列与当页末行滚动已核验；详情、表单及其余控件/状态未完整覆盖，保留整项未测。 2026-12-14 增补部分场景证据，整项其余状态待验收。",
+    "verified_scenarios_20261209": {
+      "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
+      "result": "通过",
+      "evidence": "../../UIQA-20261209/逐场景执行台账.md"
+    }
+  },
+  {
+    "batch": "B02",
+    "page": "我的 QC 任务",
+    "route": "/quality/tasks",
+    "id": "G01",
+    "action": "三档视口分别打开并操作同一目标区域",
+    "expected": "无整页无意横向溢出；换行有规则；手机单列/多列选择合理，不能只把桌面整体缩小",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261209/table-readonly.json",
+      "../../UIQA-20261214/batch-500/逐项执行台账.md"
+    ],
+    "reason": "主列表当前数据的三档对齐/列宽/首末列与当页末行滚动已核验；详情、表单及其余控件/状态未完整覆盖，保留整项未测。 2026-12-14 增补部分场景证据，整项其余状态待验收。",
+    "verified_scenarios_20261209": {
+      "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
+      "result": "通过",
+      "evidence": "../../UIQA-20261209/逐场景执行台账.md"
+    }
+  },
+  {
+    "batch": "B02",
+    "page": "跟单中心",
+    "route": "/purchase/followup",
+    "id": "G01",
+    "action": "三档视口分别打开并操作同一目标区域",
+    "expected": "无整页无意横向溢出；换行有规则；手机单列/多列选择合理，不能只把桌面整体缩小",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261209/table-readonly.json",
+      "../../UIQA-20261214/batch-500/逐项执行台账.md"
+    ],
+    "reason": "主列表当前数据的三档对齐/列宽/首末列与当页末行滚动已核验；详情、表单及其余控件/状态未完整覆盖，保留整项未测。 2026-12-14 增补部分场景证据，整项其余状态待验收。",
+    "verified_scenarios_20261209": {
+      "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
+      "result": "通过",
+      "evidence": "../../UIQA-20261209/逐场景执行台账.md"
+    }
+  },
+  {
+    "batch": "B02",
+    "page": "样品登记",
+    "route": "/sample/records",
+    "id": "G01",
+    "action": "三档视口分别打开并操作同一目标区域",
+    "expected": "无整页无意横向溢出；换行有规则；手机单列/多列选择合理，不能只把桌面整体缩小",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261209/table-readonly.json",
+      "../../UIQA-20261214/batch-500/逐项执行台账.md"
+    ],
+    "reason": "主列表当前数据的三档对齐/列宽/首末列与当页末行滚动已核验；详情、表单及其余控件/状态未完整覆盖，保留整项未测。 2026-12-14 增补部分场景证据，整项其余状态待验收。",
+    "verified_scenarios_20261209": {
+      "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
+      "result": "通过",
+      "evidence": "../../UIQA-20261209/逐场景执行台账.md"
+    }
+  },
+  {
+    "batch": "B02",
+    "page": "打样管理",
+    "route": "/sample/requests",
+    "id": "G01",
+    "action": "三档视口分别打开并操作同一目标区域",
+    "expected": "无整页无意横向溢出；换行有规则；手机单列/多列选择合理，不能只把桌面整体缩小",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261209/table-readonly.json",
+      "../../UIQA-20261214/batch-500/逐项执行台账.md"
+    ],
+    "reason": "主列表当前数据的三档对齐/列宽/首末列与当页末行滚动已核验；详情、表单及其余控件/状态未完整覆盖，保留整项未测。 2026-12-14 增补部分场景证据，整项其余状态待验收。",
+    "verified_scenarios_20261209": {
+      "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
+      "result": "通过",
+      "evidence": "../../UIQA-20261209/逐场景执行台账.md"
+    }
+  },
+  {
+    "batch": "B02",
+    "page": "寄样管理",
+    "route": "/sample/deliveries",
+    "id": "G01",
+    "action": "三档视口分别打开并操作同一目标区域",
+    "expected": "无整页无意横向溢出；换行有规则；手机单列/多列选择合理，不能只把桌面整体缩小",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261209/table-readonly.json",
+      "../../UIQA-20261214/batch-500/逐项执行台账.md"
+    ],
+    "reason": "主列表当前数据的三档对齐/列宽/首末列与当页末行滚动已核验；详情、表单及其余控件/状态未完整覆盖，保留整项未测。 2026-12-14 增补部分场景证据，整项其余状态待验收。",
+    "verified_scenarios_20261209": {
+      "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
+      "result": "通过",
+      "evidence": "../../UIQA-20261209/逐场景执行台账.md"
+    }
+  },
+  {
+    "batch": "B02",
+    "page": "入仓",
+    "route": "/warehouse/inbound-orders",
+    "id": "G01",
+    "action": "三档视口分别打开并操作同一目标区域",
+    "expected": "无整页无意横向溢出；换行有规则；手机单列/多列选择合理，不能只把桌面整体缩小",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261209/table-readonly.json",
+      "../../UIQA-20261210/warehouse-safe/逐项台账.md",
+      "../../UIQA-20261214/batch-500/逐项执行台账.md"
+    ],
+    "reason": "主列表当前数据的三档对齐/列宽/首末列与当页末行滚动已核验；详情、表单及其余控件/状态未完整覆盖，保留整项未测。；2026-12-10已有详情/仓库库位及关闭重开子场景补证，入库回填与两页详情表布局已修复；其他控件/状态见warehouse-safe未测项。 2026-12-14 增补部分场景证据，整项其余状态待验收。",
+    "verified_scenarios_20261209": {
+      "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
+      "result": "通过",
+      "evidence": "../../UIQA-20261209/逐场景执行台账.md"
+    }
+  },
+  {
+    "batch": "B02",
+    "page": "入库计划",
+    "route": "/warehouse/inbound-plans",
+    "id": "G01",
+    "action": "三档视口分别打开并操作同一目标区域",
+    "expected": "无整页无意横向溢出；换行有规则；手机单列/多列选择合理，不能只把桌面整体缩小",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261209/table-readonly.json",
+      "../../UIQA-20261214/batch-500/逐项执行台账.md"
+    ],
+    "reason": "主列表当前数据的三档对齐/列宽/首末列与当页末行滚动已核验；详情、表单及其余控件/状态未完整覆盖，保留整项未测。 2026-12-14 增补部分场景证据，整项其余状态待验收。",
+    "verified_scenarios_20261209": {
+      "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
+      "result": "通过",
+      "evidence": "../../UIQA-20261209/逐场景执行台账.md"
+    }
+  },
+  {
+    "batch": "B02",
+    "page": "出库计划",
+    "route": "/warehouse/outbound-plans",
+    "id": "G01",
+    "action": "三档视口分别打开并操作同一目标区域",
+    "expected": "无整页无意横向溢出；换行有规则；手机单列/多列选择合理，不能只把桌面整体缩小",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261209/table-readonly.json",
+      "../../UIQA-20261214/batch-500/逐项执行台账.md"
+    ],
+    "reason": "主列表当前数据的三档对齐/列宽/首末列与当页末行滚动已核验；详情、表单及其余控件/状态未完整覆盖，保留整项未测。 2026-12-14 增补部分场景证据，整项其余状态待验收。",
+    "verified_scenarios_20261209": {
+      "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
+      "result": "通过",
+      "evidence": "../../UIQA-20261209/逐场景执行台账.md"
+    }
+  },
+  {
+    "batch": "B02",
+    "page": "货物出库",
+    "route": "/warehouse/outbound-orders",
+    "id": "G01",
+    "action": "三档视口分别打开并操作同一目标区域",
+    "expected": "无整页无意横向溢出；换行有规则；手机单列/多列选择合理，不能只把桌面整体缩小",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261209/table-readonly.json",
+      "../../UIQA-20261210/warehouse-safe/逐项台账.md",
+      "../../UIQA-20261214/batch-500/逐项执行台账.md"
+    ],
+    "reason": "主列表当前数据的三档对齐/列宽/首末列与当页末行滚动已核验；详情、表单及其余控件/状态未完整覆盖，保留整项未测。；2026-12-10已有详情/仓库库位及关闭重开子场景补证，入库回填与两页详情表布局已修复；其他控件/状态见warehouse-safe未测项。 2026-12-14 增补部分场景证据，整项其余状态待验收。",
+    "verified_scenarios_20261209": {
+      "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
+      "result": "通过",
+      "evidence": "../../UIQA-20261209/逐场景执行台账.md"
+    }
+  },
+  {
+    "batch": "B02",
+    "page": "库存盘点",
+    "route": "/warehouse/stocktakes",
+    "id": "G01",
+    "action": "三档视口分别打开并操作同一目标区域",
+    "expected": "无整页无意横向溢出；换行有规则；手机单列/多列选择合理，不能只把桌面整体缩小",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261209/table-readonly.json",
+      "../../UIQA-20261210/warehouse-safe/逐项台账.md",
+      "../../UIQA-20261214/batch-500/逐项执行台账.md"
+    ],
+    "reason": "主列表当前数据的三档对齐/列宽/首末列与当页末行滚动已核验；详情、表单及其余控件/状态未完整覆盖，保留整项未测。；2026-12-10已有详情/仓库库位及关闭重开子场景补证，入库回填与两页详情表布局已修复；其他控件/状态见warehouse-safe未测项。 2026-12-14 增补部分场景证据，整项其余状态待验收。",
+    "verified_scenarios_20261209": {
+      "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
+      "result": "通过",
+      "evidence": "../../UIQA-20261209/逐场景执行台账.md"
+    }
+  },
+  {
+    "batch": "B03",
+    "page": "工作台",
+    "route": "/",
+    "id": "G01",
+    "action": "三档视口分别打开并操作同一目标区域",
+    "expected": "无整页无意横向溢出；换行有规则；手机单列/多列选择合理，不能只把桌面整体缩小",
+    "result": "未测",
+    "evidence": [
+      "readonly/route-scroll-regression.json",
+      "../../UIQA-20261214/batch-500/逐项执行台账.md"
+    ],
+    "reason": "已完成该页三档跨页导航定位子场景；页面其余区域、控件、对象与状态尚未完整核验。 2026-12-14 增补部分场景证据，整项其余状态待验收。"
+  },
+  {
+    "batch": "B03",
+    "page": "收款管理",
+    "route": "/finance/receipts",
+    "id": "G01",
+    "action": "三档视口分别打开并操作同一目标区域",
+    "expected": "无整页无意横向溢出；换行有规则；手机单列/多列选择合理，不能只把桌面整体缩小",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261214/batch-500/逐项执行台账.md"
+    ],
+    "reason": "尚未执行 2026-12-14 增补部分场景证据，整项其余状态待验收。"
+  },
+  {
+    "batch": "B03",
+    "page": "付款管理",
+    "route": "/finance/payments",
+    "id": "G01",
+    "action": "三档视口分别打开并操作同一目标区域",
+    "expected": "无整页无意横向溢出；换行有规则；手机单列/多列选择合理，不能只把桌面整体缩小",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261214/batch-500/逐项执行台账.md"
+    ],
+    "reason": "尚未执行 2026-12-14 增补部分场景证据，整项其余状态待验收。"
+  },
+  {
+    "batch": "B03",
+    "page": "付费管理",
+    "route": "/finance/fees",
+    "id": "G01",
+    "action": "三档视口分别打开并操作同一目标区域",
+    "expected": "无整页无意横向溢出；换行有规则；手机单列/多列选择合理，不能只把桌面整体缩小",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261214/batch-500/逐项执行台账.md"
+    ],
+    "reason": "尚未执行 2026-12-14 增补部分场景证据，整项其余状态待验收。"
+  },
+  {
+    "batch": "B03",
+    "page": "核销退税",
+    "route": "/finance/tax",
+    "id": "G01",
+    "action": "三档视口分别打开并操作同一目标区域",
+    "expected": "无整页无意横向溢出；换行有规则；手机单列/多列选择合理，不能只把桌面整体缩小",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261214/batch-500/逐项执行台账.md"
+    ],
+    "reason": "尚未执行 2026-12-14 增补部分场景证据，整项其余状态待验收。"
+  },
+  {
+    "batch": "B03",
+    "page": "杂费管理",
+    "route": "/finance/misc",
+    "id": "G01",
+    "action": "三档视口分别打开并操作同一目标区域",
+    "expected": "无整页无意横向溢出；换行有规则；手机单列/多列选择合理，不能只把桌面整体缩小",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261214/batch-500/逐项执行台账.md"
+    ],
+    "reason": "尚未执行 2026-12-14 增补部分场景证据，整项其余状态待验收。"
+  },
+  {
+    "batch": "B03",
+    "page": "结算核算",
+    "route": "/finance/settlement",
+    "id": "G01",
+    "action": "三档视口分别打开并操作同一目标区域",
+    "expected": "无整页无意横向溢出；换行有规则；手机单列/多列选择合理，不能只把桌面整体缩小",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261214/batch-500/逐项执行台账.md"
+    ],
+    "reason": "尚未执行 2026-12-14 增补部分场景证据，整项其余状态待验收。"
+  },
+  {
+    "batch": "B03",
+    "page": "报销管理",
+    "route": "/finance/reimbursements",
+    "id": "G01",
+    "action": "三档视口分别打开并操作同一目标区域",
+    "expected": "无整页无意横向溢出；换行有规则；手机单列/多列选择合理，不能只把桌面整体缩小",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261214/batch-500/逐项执行台账.md"
+    ],
+    "reason": "尚未执行 2026-12-14 增补部分场景证据，整项其余状态待验收。"
+  },
+  {
+    "batch": "B03",
+    "page": "口岸数据",
+    "route": "/finance/port-data",
+    "id": "G01",
+    "action": "三档视口分别打开并操作同一目标区域",
+    "expected": "无整页无意横向溢出；换行有规则；手机单列/多列选择合理，不能只把桌面整体缩小",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261214/batch-500/逐项执行台账.md"
+    ],
+    "reason": "尚未执行 2026-12-14 增补部分场景证据，整项其余状态待验收。"
+  },
+  {
+    "batch": "B03",
+    "page": "组织管理",
+    "route": "/organization/users",
+    "id": "G01",
+    "action": "三档视口分别打开并操作同一目标区域",
+    "expected": "无整页无意横向溢出；换行有规则；手机单列/多列选择合理，不能只把桌面整体缩小",
+    "result": "未测",
+    "evidence": [
+      "readonly/route-scroll-regression.json",
+      "../../UIQA-20261214/batch-500/逐项执行台账.md"
+    ],
+    "reason": "已完成该页三档跨页导航定位子场景；页面其余区域、控件、对象与状态尚未完整核验。 2026-12-14 增补部分场景证据，整项其余状态待验收。"
+  },
+  {
+    "batch": "B03",
+    "page": "MCP 接入",
+    "route": "/system/mcp",
+    "id": "G01",
+    "action": "三档视口分别打开并操作同一目标区域",
+    "expected": "无整页无意横向溢出；换行有规则；手机单列/多列选择合理，不能只把桌面整体缩小",
+    "result": "未测",
+    "evidence": [
+      "readonly/route-scroll-regression.json",
+      "../../UIQA-20261214/batch-500/逐项执行台账.md"
+    ],
+    "reason": "已完成该页三档跨页导航定位子场景；页面其余区域、控件、对象与状态尚未完整核验。 2026-12-14 增补部分场景证据，整项其余状态待验收。"
+  },
+  {
+    "batch": "B03",
+    "page": "待办工作区",
+    "route": "/workspace/todos",
+    "id": "G01",
+    "action": "三档视口分别打开并操作同一目标区域",
+    "expected": "无整页无意横向溢出；换行有规则；手机单列/多列选择合理，不能只把桌面整体缩小",
+    "result": "未测",
+    "evidence": [
+      "system-pass/workspace-pages.json",
+      "../../UIQA-20261214/batch-500/逐项执行台账.md"
+    ],
+    "reason": "三档从工作台真实入口进入并滚到页末，已记录当前内容；其余适用控件/数据/权限状态尚未逐项核验，不以页面打开代替验收。 2026-12-14 增补部分场景证据，整项其余状态待验收。"
+  },
+  {
+    "batch": "B03",
+    "page": "日程工作区",
+    "route": "/workspace/schedules",
+    "id": "G01",
+    "action": "三档视口分别打开并操作同一目标区域",
+    "expected": "无整页无意横向溢出；换行有规则；手机单列/多列选择合理，不能只把桌面整体缩小",
+    "result": "未测",
+    "evidence": [
+      "system-pass/workspace-pages.json",
+      "../../UIQA-20261214/batch-500/逐项执行台账.md"
+    ],
+    "reason": "三档从工作台真实入口进入并滚到页末，已记录当前内容；其余适用控件/数据/权限状态尚未逐项核验，不以页面打开代替验收。 2026-12-14 增补部分场景证据，整项其余状态待验收。"
+  },
+  {
+    "batch": "B03",
+    "page": "消息工作区",
+    "route": "/workspace/notifications",
+    "id": "G01",
+    "action": "三档视口分别打开并操作同一目标区域",
+    "expected": "无整页无意横向溢出；换行有规则；手机单列/多列选择合理，不能只把桌面整体缩小",
+    "result": "未测",
+    "evidence": [
+      "system-pass/workspace-pages.json"
+    ],
+    "reason": "三档从工作台真实入口进入并滚到页末，已记录当前内容；其余适用控件/数据/权限状态尚未逐项核验，不以页面打开代替验收。"
+  },
+  {
+    "batch": "B01",
+    "page": "商品资料",
+    "route": "/masterdata/products",
+    "id": "G02",
+    "action": "手机下测主要按钮、图标按钮和删除/关闭入口",
+    "expected": "按项目规范检查实际点击区域至少44×44px；不把图标尺寸当作点击区域；检查中心命中和遮挡",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261210/images/逐项台账.md"
+    ],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B01",
+    "page": "供应商资料",
+    "route": "/masterdata/suppliers",
+    "id": "G02",
+    "action": "手机下测主要按钮、图标按钮和删除/关闭入口",
+    "expected": "按项目规范检查实际点击区域至少44×44px；不把图标尺寸当作点击区域；检查中心命中和遮挡",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B01",
+    "page": "客户资料",
+    "route": "/masterdata/customers",
+    "id": "G02",
+    "action": "手机下测主要按钮、图标按钮和删除/关闭入口",
+    "expected": "按项目规范检查实际点击区域至少44×44px；不把图标尺寸当作点击区域；检查中心命中和遮挡",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B01",
+    "page": "合作伙伴",
+    "route": "/masterdata/partners",
+    "id": "G02",
+    "action": "手机下测主要按钮、图标按钮和删除/关闭入口",
+    "expected": "按项目规范检查实际点击区域至少44×44px；不把图标尺寸当作点击区域；检查中心命中和遮挡",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B01",
+    "page": "单证资料",
+    "route": "/masterdata/document-parties",
+    "id": "G02",
+    "action": "手机下测主要按钮、图标按钮和删除/关闭入口",
+    "expected": "按项目规范检查实际点击区域至少44×44px；不把图标尺寸当作点击区域；检查中心命中和遮挡",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B01",
+    "page": "出口合同",
+    "route": "/sales/contracts",
+    "id": "G02",
+    "action": "手机下测主要按钮、图标按钮和删除/关闭入口",
+    "expected": "按项目规范检查实际点击区域至少44×44px；不把图标尺寸当作点击区域；检查中心命中和遮挡",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B01",
+    "page": "采购合同",
+    "route": "/purchase/contracts",
+    "id": "G02",
+    "action": "手机下测主要按钮、图标按钮和删除/关闭入口",
+    "expected": "按项目规范检查实际点击区域至少44×44px；不把图标尺寸当作点击区域；检查中心命中和遮挡",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B01",
+    "page": "出口报价",
+    "route": "/sales/quotations",
+    "id": "G02",
+    "action": "手机下测主要按钮、图标按钮和删除/关闭入口",
+    "expected": "按项目规范检查实际点击区域至少44×44px；不把图标尺寸当作点击区域；检查中心命中和遮挡",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B01",
+    "page": "出货明细",
+    "route": "/sales/shipments",
+    "id": "G02",
+    "action": "手机下测主要按钮、图标按钮和删除/关闭入口",
+    "expected": "按项目规范检查实际点击区域至少44×44px；不把图标尺寸当作点击区域；检查中心命中和遮挡",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B01",
+    "page": "采购询价",
+    "route": "/purchase/inquiries",
+    "id": "G02",
+    "action": "手机下测主要按钮、图标按钮和删除/关闭入口",
+    "expected": "按项目规范检查实际点击区域至少44×44px；不把图标尺寸当作点击区域；检查中心命中和遮挡",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B01",
+    "page": "开票通知",
+    "route": "/purchase/invoice-notices",
+    "id": "G02",
+    "action": "手机下测主要按钮、图标按钮和删除/关闭入口",
+    "expected": "按项目规范检查实际点击区域至少44×44px；不把图标尺寸当作点击区域；检查中心命中和遮挡",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B02",
+    "page": "QC 中心",
+    "route": "/quality/inspections",
+    "id": "G02",
+    "action": "手机下测主要按钮、图标按钮和删除/关闭入口",
+    "expected": "按项目规范检查实际点击区域至少44×44px；不把图标尺寸当作点击区域；检查中心命中和遮挡",
+    "result": "未测",
+    "evidence": [
+      "continuation/clear-hitbox-final.json",
+      "continuation/lifecycle-reverify.json",
+      "controls-pass/touch-controls.json",
+      "controls-pass/fixed-controls.json"
+    ],
+    "reason": "已测列表/主表单主要按钮并修复QC图标与盘点删除命中区；原生子控件、其余处理分支和全部状态未全覆盖。"
+  },
+  {
+    "batch": "B02",
+    "page": "我的 QC 任务",
+    "route": "/quality/tasks",
+    "id": "G02",
+    "action": "手机下测主要按钮、图标按钮和删除/关闭入口",
+    "expected": "按项目规范检查实际点击区域至少44×44px；不把图标尺寸当作点击区域；检查中心命中和遮挡",
+    "result": "未测",
+    "evidence": [
+      "continuation/clear-hitbox-final.json",
+      "continuation/lifecycle-reverify.json",
+      "controls-pass/touch-controls.json",
+      "controls-pass/fixed-controls.json"
+    ],
+    "reason": "已测列表/主表单主要按钮并修复QC图标与盘点删除命中区；原生子控件、其余处理分支和全部状态未全覆盖。"
+  },
+  {
+    "batch": "B02",
+    "page": "跟单中心",
+    "route": "/purchase/followup",
+    "id": "G02",
+    "action": "手机下测主要按钮、图标按钮和删除/关闭入口",
+    "expected": "按项目规范检查实际点击区域至少44×44px；不把图标尺寸当作点击区域；检查中心命中和遮挡",
+    "result": "未测",
+    "evidence": [
+      "continuation/clear-hitbox-final.json",
+      "continuation/lifecycle-reverify.json",
+      "controls-pass/touch-controls.json",
+      "controls-pass/fixed-controls.json"
+    ],
+    "reason": "已测列表/主表单主要按钮并修复QC图标与盘点删除命中区；原生子控件、其余处理分支和全部状态未全覆盖。"
+  },
+  {
+    "batch": "B02",
+    "page": "样品登记",
+    "route": "/sample/records",
+    "id": "G02",
+    "action": "手机下测主要按钮、图标按钮和删除/关闭入口",
+    "expected": "按项目规范检查实际点击区域至少44×44px；不把图标尺寸当作点击区域；检查中心命中和遮挡",
+    "result": "未测",
+    "evidence": [
+      "continuation/clear-hitbox-final.json",
+      "continuation/lifecycle-reverify.json",
+      "controls-pass/touch-controls.json",
+      "controls-pass/fixed-controls.json"
+    ],
+    "reason": "已测列表/主表单主要按钮并修复QC图标与盘点删除命中区；原生子控件、其余处理分支和全部状态未全覆盖。"
+  },
+  {
+    "batch": "B02",
+    "page": "打样管理",
+    "route": "/sample/requests",
+    "id": "G02",
+    "action": "手机下测主要按钮、图标按钮和删除/关闭入口",
+    "expected": "按项目规范检查实际点击区域至少44×44px；不把图标尺寸当作点击区域；检查中心命中和遮挡",
+    "result": "未测",
+    "evidence": [
+      "continuation/clear-hitbox-final.json",
+      "continuation/lifecycle-reverify.json",
+      "controls-pass/touch-controls.json",
+      "controls-pass/fixed-controls.json"
+    ],
+    "reason": "已测列表/主表单主要按钮并修复QC图标与盘点删除命中区；原生子控件、其余处理分支和全部状态未全覆盖。"
+  },
+  {
+    "batch": "B02",
+    "page": "寄样管理",
+    "route": "/sample/deliveries",
+    "id": "G02",
+    "action": "手机下测主要按钮、图标按钮和删除/关闭入口",
+    "expected": "按项目规范检查实际点击区域至少44×44px；不把图标尺寸当作点击区域；检查中心命中和遮挡",
+    "result": "未测",
+    "evidence": [
+      "continuation/clear-hitbox-final.json",
+      "continuation/lifecycle-reverify.json",
+      "controls-pass/touch-controls.json",
+      "controls-pass/fixed-controls.json"
+    ],
+    "reason": "已测列表/主表单主要按钮并修复QC图标与盘点删除命中区；原生子控件、其余处理分支和全部状态未全覆盖。"
+  },
+  {
+    "batch": "B02",
+    "page": "入仓",
+    "route": "/warehouse/inbound-orders",
+    "id": "G02",
+    "action": "手机下测主要按钮、图标按钮和删除/关闭入口",
+    "expected": "按项目规范检查实际点击区域至少44×44px；不把图标尺寸当作点击区域；检查中心命中和遮挡",
+    "result": "未测",
+    "evidence": [
+      "continuation/clear-hitbox-final.json",
+      "continuation/lifecycle-reverify.json",
+      "controls-pass/touch-controls.json",
+      "controls-pass/fixed-controls.json"
+    ],
+    "reason": "已测列表/主表单主要按钮并修复QC图标与盘点删除命中区；原生子控件、其余处理分支和全部状态未全覆盖。"
+  },
+  {
+    "batch": "B02",
+    "page": "入库计划",
+    "route": "/warehouse/inbound-plans",
+    "id": "G02",
+    "action": "手机下测主要按钮、图标按钮和删除/关闭入口",
+    "expected": "按项目规范检查实际点击区域至少44×44px；不把图标尺寸当作点击区域；检查中心命中和遮挡",
+    "result": "未测",
+    "evidence": [
+      "continuation/clear-hitbox-final.json",
+      "continuation/lifecycle-reverify.json",
+      "controls-pass/touch-controls.json",
+      "controls-pass/fixed-controls.json"
+    ],
+    "reason": "已测列表/主表单主要按钮并修复QC图标与盘点删除命中区；原生子控件、其余处理分支和全部状态未全覆盖。"
+  },
+  {
+    "batch": "B02",
+    "page": "出库计划",
+    "route": "/warehouse/outbound-plans",
+    "id": "G02",
+    "action": "手机下测主要按钮、图标按钮和删除/关闭入口",
+    "expected": "按项目规范检查实际点击区域至少44×44px；不把图标尺寸当作点击区域；检查中心命中和遮挡",
+    "result": "未测",
+    "evidence": [
+      "continuation/clear-hitbox-final.json",
+      "continuation/lifecycle-reverify.json",
+      "controls-pass/touch-controls.json",
+      "controls-pass/fixed-controls.json"
+    ],
+    "reason": "已测列表/主表单主要按钮并修复QC图标与盘点删除命中区；原生子控件、其余处理分支和全部状态未全覆盖。"
+  },
+  {
+    "batch": "B02",
+    "page": "货物出库",
+    "route": "/warehouse/outbound-orders",
+    "id": "G02",
+    "action": "手机下测主要按钮、图标按钮和删除/关闭入口",
+    "expected": "按项目规范检查实际点击区域至少44×44px；不把图标尺寸当作点击区域；检查中心命中和遮挡",
+    "result": "未测",
+    "evidence": [
+      "continuation/clear-hitbox-final.json",
+      "continuation/lifecycle-reverify.json",
+      "controls-pass/touch-controls.json",
+      "controls-pass/fixed-controls.json"
+    ],
+    "reason": "已测列表/主表单主要按钮并修复QC图标与盘点删除命中区；原生子控件、其余处理分支和全部状态未全覆盖。"
+  },
+  {
+    "batch": "B02",
+    "page": "库存盘点",
+    "route": "/warehouse/stocktakes",
+    "id": "G02",
+    "action": "手机下测主要按钮、图标按钮和删除/关闭入口",
+    "expected": "按项目规范检查实际点击区域至少44×44px；不把图标尺寸当作点击区域；检查中心命中和遮挡",
+    "result": "未测",
+    "evidence": [
+      "continuation/clear-hitbox-final.json",
+      "continuation/lifecycle-reverify.json",
+      "controls-pass/touch-controls.json",
+      "controls-pass/fixed-controls.json"
+    ],
+    "reason": "已测列表/主表单主要按钮并修复QC图标与盘点删除命中区；原生子控件、其余处理分支和全部状态未全覆盖。"
+  },
+  {
+    "batch": "B03",
+    "page": "工作台",
+    "route": "/",
+    "id": "G02",
+    "action": "手机下测主要按钮、图标按钮和删除/关闭入口",
+    "expected": "按项目规范检查实际点击区域至少44×44px；不把图标尺寸当作点击区域；检查中心命中和遮挡",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "收款管理",
+    "route": "/finance/receipts",
+    "id": "G02",
+    "action": "手机下测主要按钮、图标按钮和删除/关闭入口",
+    "expected": "按项目规范检查实际点击区域至少44×44px；不把图标尺寸当作点击区域；检查中心命中和遮挡",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "付款管理",
+    "route": "/finance/payments",
+    "id": "G02",
+    "action": "手机下测主要按钮、图标按钮和删除/关闭入口",
+    "expected": "按项目规范检查实际点击区域至少44×44px；不把图标尺寸当作点击区域；检查中心命中和遮挡",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "付费管理",
+    "route": "/finance/fees",
+    "id": "G02",
+    "action": "手机下测主要按钮、图标按钮和删除/关闭入口",
+    "expected": "按项目规范检查实际点击区域至少44×44px；不把图标尺寸当作点击区域；检查中心命中和遮挡",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "核销退税",
+    "route": "/finance/tax",
+    "id": "G02",
+    "action": "手机下测主要按钮、图标按钮和删除/关闭入口",
+    "expected": "按项目规范检查实际点击区域至少44×44px；不把图标尺寸当作点击区域；检查中心命中和遮挡",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "杂费管理",
+    "route": "/finance/misc",
+    "id": "G02",
+    "action": "手机下测主要按钮、图标按钮和删除/关闭入口",
+    "expected": "按项目规范检查实际点击区域至少44×44px；不把图标尺寸当作点击区域；检查中心命中和遮挡",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "结算核算",
+    "route": "/finance/settlement",
+    "id": "G02",
+    "action": "手机下测主要按钮、图标按钮和删除/关闭入口",
+    "expected": "按项目规范检查实际点击区域至少44×44px；不把图标尺寸当作点击区域；检查中心命中和遮挡",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "报销管理",
+    "route": "/finance/reimbursements",
+    "id": "G02",
+    "action": "手机下测主要按钮、图标按钮和删除/关闭入口",
+    "expected": "按项目规范检查实际点击区域至少44×44px；不把图标尺寸当作点击区域；检查中心命中和遮挡",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "口岸数据",
+    "route": "/finance/port-data",
+    "id": "G02",
+    "action": "手机下测主要按钮、图标按钮和删除/关闭入口",
+    "expected": "按项目规范检查实际点击区域至少44×44px；不把图标尺寸当作点击区域；检查中心命中和遮挡",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "财务报表",
+    "route": "/finance/reports",
+    "id": "G02",
+    "action": "手机下测主要按钮、图标按钮和删除/关闭入口",
+    "expected": "按项目规范检查实际点击区域至少44×44px；不把图标尺寸当作点击区域；检查中心命中和遮挡",
+    "result": "未测",
+    "evidence": [
+      "export-pass/执行台账.md",
+      "../../UIQA-20261209/concentrated/reports.json",
+      "../../UIQA-20261209/concentrated/final-shared.json",
+      "../../UIQA-20261209/concentrated/final-colors.json",
+      "../../UIQA-20261209/concentrated/csv-verification.json",
+      "../../UIQA-20261209/concentrated/delivery.json",
+      "../../UIQA-20261209/concentrated/contrast-results.json"
+    ],
+    "reason": "主要操作已测，剩余图标/清除/日期箭头等全部命中区域尚未逐一完成。",
+    "history": [
+      {
+        "run": "20261209-concentrated-before",
+        "result": "未测",
+        "reason": "尚未执行 本轮补六报表实际下载、命中/空结果及逐单元格核对；催收已找到包含已登记样本；三档复选框布局/键盘已验证。",
+        "evidence": [
+          "export-pass/执行台账.md"
+        ]
+      }
+    ]
+  },
+  {
+    "batch": "B03",
+    "page": "老板看板",
+    "route": "/reporting",
+    "id": "G02",
+    "action": "手机下测主要按钮、图标按钮和删除/关闭入口",
+    "expected": "按项目规范检查实际点击区域至少44×44px；不把图标尺寸当作点击区域；检查中心命中和遮挡",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261209/concentrated/reporting.json",
+      "../../UIQA-20261209/concentrated/reporting-initial-empty.json",
+      "../../UIQA-20261209/concentrated/final-colors.json",
+      "../../UIQA-20261209/concentrated/delivery.json",
+      "../../UIQA-20261209/concentrated/contrast-results.json"
+    ],
+    "reason": "主要操作已测，剩余图标/清除/日期箭头等全部命中区域尚未逐一完成。",
+    "history": [
+      {
+        "run": "20261209-concentrated-before",
+        "result": "未测",
+        "reason": "尚未执行",
+        "evidence": []
+      }
+    ]
+  },
+  {
+    "batch": "B03",
+    "page": "组织管理",
+    "route": "/organization/users",
+    "id": "G02",
+    "action": "手机下测主要按钮、图标按钮和删除/关闭入口",
+    "expected": "按项目规范检查实际点击区域至少44×44px；不把图标尺寸当作点击区域；检查中心命中和遮挡",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "MCP 接入",
+    "route": "/system/mcp",
+    "id": "G02",
+    "action": "手机下测主要按钮、图标按钮和删除/关闭入口",
+    "expected": "按项目规范检查实际点击区域至少44×44px；不把图标尺寸当作点击区域；检查中心命中和遮挡",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "审计日志",
+    "route": "/system/audit-logs",
+    "id": "G02",
+    "action": "手机下测主要按钮、图标按钮和删除/关闭入口",
+    "expected": "按项目规范检查实际点击区域至少44×44px；不把图标尺寸当作点击区域；检查中心命中和遮挡",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261209/concentrated/audit.json",
+      "../../UIQA-20261209/concentrated/final-shared.json",
+      "../../UIQA-20261209/concentrated/final-colors.json",
+      "../../UIQA-20261209/concentrated/csv-verification.json",
+      "../../UIQA-20261209/concentrated/delivery.json",
+      "../../UIQA-20261209/concentrated/contrast-results.json"
+    ],
+    "reason": "主要操作已测，剩余图标/清除/日期箭头等全部命中区域尚未逐一完成。",
+    "history": [
+      {
+        "run": "20261209-concentrated-before",
+        "result": "未测",
+        "reason": "尚未执行",
+        "evidence": []
+      }
+    ]
+  },
+  {
+    "batch": "B03",
+    "page": "待办工作区",
+    "route": "/workspace/todos",
+    "id": "G02",
+    "action": "手机下测主要按钮、图标按钮和删除/关闭入口",
+    "expected": "按项目规范检查实际点击区域至少44×44px；不把图标尺寸当作点击区域；检查中心命中和遮挡",
+    "result": "未测",
+    "evidence": [
+      "system-pass/workspace-pages.json"
+    ],
+    "reason": "三档从工作台真实入口进入并滚到页末，已记录当前内容；其余适用控件/数据/权限状态尚未逐项核验，不以页面打开代替验收。"
+  },
+  {
+    "batch": "B03",
+    "page": "日程工作区",
+    "route": "/workspace/schedules",
+    "id": "G02",
+    "action": "手机下测主要按钮、图标按钮和删除/关闭入口",
+    "expected": "按项目规范检查实际点击区域至少44×44px；不把图标尺寸当作点击区域；检查中心命中和遮挡",
+    "result": "未测",
+    "evidence": [
+      "system-pass/workspace-pages.json"
+    ],
+    "reason": "三档从工作台真实入口进入并滚到页末，已记录当前内容；其余适用控件/数据/权限状态尚未逐项核验，不以页面打开代替验收。"
+  },
+  {
+    "batch": "B03",
+    "page": "消息工作区",
+    "route": "/workspace/notifications",
+    "id": "G02",
+    "action": "手机下测主要按钮、图标按钮和删除/关闭入口",
+    "expected": "按项目规范检查实际点击区域至少44×44px；不把图标尺寸当作点击区域；检查中心命中和遮挡",
+    "result": "未测",
+    "evidence": [
+      "system-pass/workspace-pages.json"
+    ],
+    "reason": "三档从工作台真实入口进入并滚到页末，已记录当前内容；其余适用控件/数据/权限状态尚未逐项核验，不以页面打开代替验收。"
+  },
+  {
+    "batch": "B01",
+    "page": "商品资料",
+    "route": "/masterdata/products",
+    "id": "G03",
+    "action": "用Tab、Shift+Tab、Enter、Escape操作代表性控件",
+    "expected": "焦点可见、顺序合理；弹窗焦点受控；关闭后可恢复操作；工具链疑点另记待复核",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261210/lifecycle/逐项台账.md",
+      "../../UIQA-20261210/subforms/逐项台账.md",
+      "../../UIQA-20261210/selectors/逐项台账.md",
+      "../../UIQA-20261210/table-controls/逐项台账.md",
+      "../../UIQA-20261210/images/逐项台账.md",
+      "../../UIQA-20261214/batch-500/逐项执行台账.md"
+    ],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定；2026-12-10主表单三档A编辑取消→新增→B编辑及取消/Close/Escape退出焦点已补证；其他子表单/状态未完整覆盖。；2026-12-10联系人/配件子表单取消重开与已有样本编辑已补证，未测分支详见subforms/未测项。 2026-12-14 增补部分场景证据，整项其余状态待验收。"
+  },
+  {
+    "batch": "B01",
+    "page": "供应商资料",
+    "route": "/masterdata/suppliers",
+    "id": "G03",
+    "action": "用Tab、Shift+Tab、Enter、Escape操作代表性控件",
+    "expected": "焦点可见、顺序合理；弹窗焦点受控；关闭后可恢复操作；工具链疑点另记待复核",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261210/lifecycle/逐项台账.md",
+      "../../UIQA-20261210/subforms/逐项台账.md",
+      "../../UIQA-20261210/selectors/逐项台账.md",
+      "../../UIQA-20261210/table-controls/逐项台账.md",
+      "../../UIQA-20261214/batch-500/逐项执行台账.md"
+    ],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定；2026-12-10主表单三档A编辑取消→新增→B编辑及取消/Close/Escape退出焦点已补证；其他子表单/状态未完整覆盖。；2026-12-10联系人/配件子表单取消重开与已有样本编辑已补证，未测分支详见subforms/未测项。 2026-12-14 增补部分场景证据，整项其余状态待验收。"
+  },
+  {
+    "batch": "B01",
+    "page": "客户资料",
+    "route": "/masterdata/customers",
+    "id": "G03",
+    "action": "用Tab、Shift+Tab、Enter、Escape操作代表性控件",
+    "expected": "焦点可见、顺序合理；弹窗焦点受控；关闭后可恢复操作；工具链疑点另记待复核",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261210/lifecycle/逐项台账.md",
+      "../../UIQA-20261210/subforms/逐项台账.md",
+      "../../UIQA-20261210/selectors/逐项台账.md",
+      "../../UIQA-20261210/table-controls/逐项台账.md",
+      "../../UIQA-20261214/batch-500/逐项执行台账.md"
+    ],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定；2026-12-10主表单三档A编辑取消→新增→B编辑及取消/Close/Escape退出焦点已补证；其他子表单/状态未完整覆盖。；2026-12-10联系人/配件子表单取消重开与已有样本编辑已补证，未测分支详见subforms/未测项。 2026-12-14 增补部分场景证据，整项其余状态待验收。"
+  },
+  {
+    "batch": "B01",
+    "page": "合作伙伴",
+    "route": "/masterdata/partners",
+    "id": "G03",
+    "action": "用Tab、Shift+Tab、Enter、Escape操作代表性控件",
+    "expected": "焦点可见、顺序合理；弹窗焦点受控；关闭后可恢复操作；工具链疑点另记待复核",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261210/lifecycle/逐项台账.md",
+      "../../UIQA-20261210/subforms/逐项台账.md",
+      "../../UIQA-20261210/selectors/逐项台账.md",
+      "../../UIQA-20261210/table-controls/逐项台账.md",
+      "../../UIQA-20261214/batch-500/逐项执行台账.md"
+    ],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定；2026-12-10主表单三档A编辑取消→新增→B编辑及取消/Close/Escape退出焦点已补证；其他子表单/状态未完整覆盖。；2026-12-10联系人/配件子表单取消重开与已有样本编辑已补证，未测分支详见subforms/未测项。 2026-12-14 增补部分场景证据，整项其余状态待验收。"
+  },
+  {
+    "batch": "B01",
+    "page": "单证资料",
+    "route": "/masterdata/document-parties",
+    "id": "G03",
+    "action": "用Tab、Shift+Tab、Enter、Escape操作代表性控件",
+    "expected": "焦点可见、顺序合理；弹窗焦点受控；关闭后可恢复操作；工具链疑点另记待复核",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261210/lifecycle/逐项台账.md",
+      "../../UIQA-20261210/selectors/逐项台账.md",
+      "../../UIQA-20261210/table-controls/逐项台账.md",
+      "../../UIQA-20261214/batch-500/逐项执行台账.md"
+    ],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定；2026-12-10主表单三档A编辑取消→新增→B编辑及取消/Close/Escape退出焦点已补证；其他子表单/状态未完整覆盖。 2026-12-14 增补部分场景证据，整项其余状态待验收。"
+  },
+  {
+    "batch": "B01",
+    "page": "出口合同",
+    "route": "/sales/contracts",
+    "id": "G03",
+    "action": "用Tab、Shift+Tab、Enter、Escape操作代表性控件",
+    "expected": "焦点可见、顺序合理；弹窗焦点受控；关闭后可恢复操作；工具链疑点另记待复核",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261214/batch-500/逐项执行台账.md"
+    ],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定 2026-12-14 增补部分场景证据，整项其余状态待验收。"
+  },
+  {
+    "batch": "B01",
+    "page": "采购合同",
+    "route": "/purchase/contracts",
+    "id": "G03",
+    "action": "用Tab、Shift+Tab、Enter、Escape操作代表性控件",
+    "expected": "焦点可见、顺序合理；弹窗焦点受控；关闭后可恢复操作；工具链疑点另记待复核",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261214/batch-500/逐项执行台账.md"
+    ],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定 2026-12-14 增补部分场景证据，整项其余状态待验收。"
+  },
+  {
+    "batch": "B01",
+    "page": "出口报价",
+    "route": "/sales/quotations",
+    "id": "G03",
+    "action": "用Tab、Shift+Tab、Enter、Escape操作代表性控件",
+    "expected": "焦点可见、顺序合理；弹窗焦点受控；关闭后可恢复操作；工具链疑点另记待复核",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261214/batch-500/逐项执行台账.md"
+    ],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定 2026-12-14 增补部分场景证据，整项其余状态待验收。"
+  },
+  {
+    "batch": "B01",
+    "page": "出货明细",
+    "route": "/sales/shipments",
+    "id": "G03",
+    "action": "用Tab、Shift+Tab、Enter、Escape操作代表性控件",
+    "expected": "焦点可见、顺序合理；弹窗焦点受控；关闭后可恢复操作；工具链疑点另记待复核",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261214/batch-500/逐项执行台账.md"
+    ],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定 2026-12-14 增补部分场景证据，整项其余状态待验收。"
+  },
+  {
+    "batch": "B01",
+    "page": "采购询价",
+    "route": "/purchase/inquiries",
+    "id": "G03",
+    "action": "用Tab、Shift+Tab、Enter、Escape操作代表性控件",
+    "expected": "焦点可见、顺序合理；弹窗焦点受控；关闭后可恢复操作；工具链疑点另记待复核",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261214/batch-500/逐项执行台账.md"
+    ],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定 2026-12-14 增补部分场景证据，整项其余状态待验收。"
+  },
+  {
+    "batch": "B01",
+    "page": "开票通知",
+    "route": "/purchase/invoice-notices",
+    "id": "G03",
+    "action": "用Tab、Shift+Tab、Enter、Escape操作代表性控件",
+    "expected": "焦点可见、顺序合理；弹窗焦点受控；关闭后可恢复操作；工具链疑点另记待复核",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261214/batch-500/逐项执行台账.md"
+    ],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定 2026-12-14 增补部分场景证据，整项其余状态待验收。"
+  },
+  {
+    "batch": "B02",
+    "page": "QC 中心",
+    "route": "/quality/inspections",
+    "id": "G03",
+    "action": "用Tab、Shift+Tab、Enter、Escape操作代表性控件",
+    "expected": "焦点可见、顺序合理；弹窗焦点受控；关闭后可恢复操作；工具链疑点另记待复核",
+    "result": "未测",
+    "evidence": [
+      "continuation/remote-select-error-reverify.json",
+      "continuation/date-filters.json",
+      "continuation/lifecycle-reverify.json",
+      "../../UIQA-20261214/batch-500/逐项执行台账.md"
+    ],
+    "reason": "代表选择器 Arrow/Enter、Tab/Shift+Tab、Escape 与原生日期键盘已测；其余控件状态未全覆盖 2026-12-14 增补部分场景证据，整项其余状态待验收。"
+  },
+  {
+    "batch": "B02",
+    "page": "我的 QC 任务",
+    "route": "/quality/tasks",
+    "id": "G03",
+    "action": "用Tab、Shift+Tab、Enter、Escape操作代表性控件",
+    "expected": "焦点可见、顺序合理；弹窗焦点受控；关闭后可恢复操作；工具链疑点另记待复核",
+    "result": "未测",
+    "evidence": [
+      "continuation/remote-select-error-reverify.json",
+      "continuation/date-filters.json",
+      "continuation/lifecycle-reverify.json",
+      "../../UIQA-20261214/batch-500/逐项执行台账.md"
+    ],
+    "reason": "代表选择器 Arrow/Enter、Tab/Shift+Tab、Escape 与原生日期键盘已测；其余控件状态未全覆盖 2026-12-14 增补部分场景证据，整项其余状态待验收。"
+  },
+  {
+    "batch": "B02",
+    "page": "跟单中心",
+    "route": "/purchase/followup",
+    "id": "G03",
+    "action": "用Tab、Shift+Tab、Enter、Escape操作代表性控件",
+    "expected": "焦点可见、顺序合理；弹窗焦点受控；关闭后可恢复操作；工具链疑点另记待复核",
+    "result": "未测",
+    "evidence": [
+      "continuation/remote-select-error-reverify.json",
+      "continuation/date-filters.json",
+      "continuation/lifecycle-reverify.json",
+      "controls-pass/followup-local-controls.json",
+      "../../UIQA-20261214/batch-500/逐项执行台账.md"
+    ],
+    "reason": "已实测启用复选框Space、默认模板切换、取消重开恢复及回写按钮可达；其余节点处理状态尚未完整覆盖，未点击任何保存/生成/回写。 2026-12-14 增补部分场景证据，整项其余状态待验收。"
+  },
+  {
+    "batch": "B02",
+    "page": "样品登记",
+    "route": "/sample/records",
+    "id": "G03",
+    "action": "用Tab、Shift+Tab、Enter、Escape操作代表性控件",
+    "expected": "焦点可见、顺序合理；弹窗焦点受控；关闭后可恢复操作；工具链疑点另记待复核",
+    "result": "未测",
+    "evidence": [
+      "continuation/remote-select-error-reverify.json",
+      "continuation/date-filters.json",
+      "continuation/lifecycle-reverify.json",
+      "detail-pass/clean-fields-keyboard.json",
+      "../../UIQA-20261214/batch-500/逐项执行台账.md"
+    ],
+    "reason": "详情代表字段三档 Tab/Shift+Tab、原图链接 Enter 已补验；其余控件状态仍未全覆盖。 2026-12-14 增补部分场景证据，整项其余状态待验收。"
+  },
+  {
+    "batch": "B02",
+    "page": "打样管理",
+    "route": "/sample/requests",
+    "id": "G03",
+    "action": "用Tab、Shift+Tab、Enter、Escape操作代表性控件",
+    "expected": "焦点可见、顺序合理；弹窗焦点受控；关闭后可恢复操作；工具链疑点另记待复核",
+    "result": "未测",
+    "evidence": [
+      "continuation/remote-select-error-reverify.json",
+      "continuation/date-filters.json",
+      "continuation/lifecycle-reverify.json",
+      "detail-pass/clean-fields-keyboard.json",
+      "../../UIQA-20261214/batch-500/逐项执行台账.md"
+    ],
+    "reason": "详情代表字段三档 Tab/Shift+Tab、原图链接 Enter 已补验；其余控件状态仍未全覆盖。 2026-12-14 增补部分场景证据，整项其余状态待验收。"
+  },
+  {
+    "batch": "B02",
+    "page": "寄样管理",
+    "route": "/sample/deliveries",
+    "id": "G03",
+    "action": "用Tab、Shift+Tab、Enter、Escape操作代表性控件",
+    "expected": "焦点可见、顺序合理；弹窗焦点受控；关闭后可恢复操作；工具链疑点另记待复核",
+    "result": "未测",
+    "evidence": [
+      "continuation/remote-select-error-reverify.json",
+      "continuation/date-filters.json",
+      "continuation/lifecycle-reverify.json",
+      "detail-pass/clean-fields-keyboard.json",
+      "../../UIQA-20261214/batch-500/逐项执行台账.md"
+    ],
+    "reason": "详情代表字段三档 Tab/Shift+Tab、原图链接 Enter 已补验；其余控件状态仍未全覆盖。 2026-12-14 增补部分场景证据，整项其余状态待验收。"
+  },
+  {
+    "batch": "B02",
+    "page": "入仓",
+    "route": "/warehouse/inbound-orders",
+    "id": "G03",
+    "action": "用Tab、Shift+Tab、Enter、Escape操作代表性控件",
+    "expected": "焦点可见、顺序合理；弹窗焦点受控；关闭后可恢复操作；工具链疑点另记待复核",
+    "result": "未测",
+    "evidence": [
+      "continuation/remote-select-error-reverify.json",
+      "continuation/date-filters.json",
+      "continuation/lifecycle-reverify.json",
+      "../../UIQA-20261214/batch-500/逐项执行台账.md"
+    ],
+    "reason": "代表选择器 Arrow/Enter、Tab/Shift+Tab、Escape 与原生日期键盘已测；其余控件状态未全覆盖 2026-12-14 增补部分场景证据，整项其余状态待验收。"
+  },
+  {
+    "batch": "B02",
+    "page": "入库计划",
+    "route": "/warehouse/inbound-plans",
+    "id": "G03",
+    "action": "用Tab、Shift+Tab、Enter、Escape操作代表性控件",
+    "expected": "焦点可见、顺序合理；弹窗焦点受控；关闭后可恢复操作；工具链疑点另记待复核",
+    "result": "未测",
+    "evidence": [
+      "continuation/remote-select-error-reverify.json",
+      "continuation/date-filters.json",
+      "continuation/lifecycle-reverify.json",
+      "../../UIQA-20261214/batch-500/逐项执行台账.md"
+    ],
+    "reason": "代表选择器 Arrow/Enter、Tab/Shift+Tab、Escape 与原生日期键盘已测；其余控件状态未全覆盖 2026-12-14 增补部分场景证据，整项其余状态待验收。"
+  },
+  {
+    "batch": "B02",
+    "page": "出库计划",
+    "route": "/warehouse/outbound-plans",
+    "id": "G03",
+    "action": "用Tab、Shift+Tab、Enter、Escape操作代表性控件",
+    "expected": "焦点可见、顺序合理；弹窗焦点受控；关闭后可恢复操作；工具链疑点另记待复核",
+    "result": "未测",
+    "evidence": [
+      "continuation/remote-select-error-reverify.json",
+      "continuation/date-filters.json",
+      "continuation/lifecycle-reverify.json",
+      "../../UIQA-20261214/batch-500/逐项执行台账.md"
+    ],
+    "reason": "代表选择器 Arrow/Enter、Tab/Shift+Tab、Escape 与原生日期键盘已测；其余控件状态未全覆盖 2026-12-14 增补部分场景证据，整项其余状态待验收。"
+  },
+  {
+    "batch": "B02",
+    "page": "货物出库",
+    "route": "/warehouse/outbound-orders",
+    "id": "G03",
+    "action": "用Tab、Shift+Tab、Enter、Escape操作代表性控件",
+    "expected": "焦点可见、顺序合理；弹窗焦点受控；关闭后可恢复操作；工具链疑点另记待复核",
+    "result": "未测",
+    "evidence": [
+      "continuation/remote-select-error-reverify.json",
+      "continuation/date-filters.json",
+      "continuation/lifecycle-reverify.json",
+      "../../UIQA-20261214/batch-500/逐项执行台账.md"
+    ],
+    "reason": "代表选择器 Arrow/Enter、Tab/Shift+Tab、Escape 与原生日期键盘已测；其余控件状态未全覆盖 2026-12-14 增补部分场景证据，整项其余状态待验收。"
+  },
+  {
+    "batch": "B02",
+    "page": "库存盘点",
+    "route": "/warehouse/stocktakes",
+    "id": "G03",
+    "action": "用Tab、Shift+Tab、Enter、Escape操作代表性控件",
+    "expected": "焦点可见、顺序合理；弹窗焦点受控；关闭后可恢复操作；工具链疑点另记待复核",
+    "result": "未测",
+    "evidence": [
+      "continuation/remote-select-error-reverify.json",
+      "continuation/date-filters.json",
+      "continuation/lifecycle-reverify.json",
+      "../../UIQA-20261214/batch-500/逐项执行台账.md"
+    ],
+    "reason": "代表选择器 Arrow/Enter、Tab/Shift+Tab、Escape 与原生日期键盘已测；其余控件状态未全覆盖 2026-12-14 增补部分场景证据，整项其余状态待验收。"
+  },
+  {
+    "batch": "B03",
+    "page": "工作台",
+    "route": "/",
+    "id": "G03",
+    "action": "用Tab、Shift+Tab、Enter、Escape操作代表性控件",
+    "expected": "焦点可见、顺序合理；弹窗焦点受控；关闭后可恢复操作；工具链疑点另记待复核",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261214/batch-500/逐项执行台账.md"
+    ],
+    "reason": "尚未执行 2026-12-14 增补部分场景证据，整项其余状态待验收。"
+  },
+  {
+    "batch": "B03",
+    "page": "经营总览",
+    "route": "/finance/overview",
+    "id": "G03",
+    "action": "用Tab、Shift+Tab、Enter、Escape操作代表性控件",
+    "expected": "焦点可见、顺序合理；弹窗焦点受控；关闭后可恢复操作；工具链疑点另记待复核",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261209/concentrated/overview.json",
+      "../../UIQA-20261209/concentrated/finance-entry.json",
+      "../../UIQA-20261209/concentrated/delivery.json",
+      "../../UIQA-20261209/concentrated/contrast-results.json",
+      "../../UIQA-20261214/batch-500/逐项执行台账.md"
+    ],
+    "reason": "部分键盘路径已操作；全部代表控件的Tab/Shift+Tab/Enter/Escape组合未齐。 2026-12-14 增补部分场景证据，整项其余状态待验收。",
+    "history": [
+      {
+        "run": "20261209-concentrated-before",
+        "result": "未测",
+        "reason": "尚未执行",
+        "evidence": []
+      }
+    ]
+  },
+  {
+    "batch": "B03",
+    "page": "收款管理",
+    "route": "/finance/receipts",
+    "id": "G03",
+    "action": "用Tab、Shift+Tab、Enter、Escape操作代表性控件",
+    "expected": "焦点可见、顺序合理；弹窗焦点受控；关闭后可恢复操作；工具链疑点另记待复核",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261214/batch-500/逐项执行台账.md"
+    ],
+    "reason": "尚未执行 2026-12-14 增补部分场景证据，整项其余状态待验收。"
+  },
+  {
+    "batch": "B03",
+    "page": "付款管理",
+    "route": "/finance/payments",
+    "id": "G03",
+    "action": "用Tab、Shift+Tab、Enter、Escape操作代表性控件",
+    "expected": "焦点可见、顺序合理；弹窗焦点受控；关闭后可恢复操作；工具链疑点另记待复核",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261214/batch-500/逐项执行台账.md"
+    ],
+    "reason": "尚未执行 2026-12-14 增补部分场景证据，整项其余状态待验收。"
+  },
+  {
+    "batch": "B03",
+    "page": "付费管理",
+    "route": "/finance/fees",
+    "id": "G03",
+    "action": "用Tab、Shift+Tab、Enter、Escape操作代表性控件",
+    "expected": "焦点可见、顺序合理；弹窗焦点受控；关闭后可恢复操作；工具链疑点另记待复核",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261214/batch-500/逐项执行台账.md"
+    ],
+    "reason": "尚未执行 2026-12-14 增补部分场景证据，整项其余状态待验收。"
+  },
+  {
+    "batch": "B03",
+    "page": "核销退税",
+    "route": "/finance/tax",
+    "id": "G03",
+    "action": "用Tab、Shift+Tab、Enter、Escape操作代表性控件",
+    "expected": "焦点可见、顺序合理；弹窗焦点受控；关闭后可恢复操作；工具链疑点另记待复核",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261214/batch-500/逐项执行台账.md"
+    ],
+    "reason": "尚未执行 2026-12-14 增补部分场景证据，整项其余状态待验收。"
+  },
+  {
+    "batch": "B03",
+    "page": "杂费管理",
+    "route": "/finance/misc",
+    "id": "G03",
+    "action": "用Tab、Shift+Tab、Enter、Escape操作代表性控件",
+    "expected": "焦点可见、顺序合理；弹窗焦点受控；关闭后可恢复操作；工具链疑点另记待复核",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261214/batch-500/逐项执行台账.md"
+    ],
+    "reason": "尚未执行 2026-12-14 增补部分场景证据，整项其余状态待验收。"
+  },
+  {
+    "batch": "B03",
+    "page": "结算核算",
+    "route": "/finance/settlement",
+    "id": "G03",
+    "action": "用Tab、Shift+Tab、Enter、Escape操作代表性控件",
+    "expected": "焦点可见、顺序合理；弹窗焦点受控；关闭后可恢复操作；工具链疑点另记待复核",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261214/batch-500/逐项执行台账.md"
+    ],
+    "reason": "尚未执行 2026-12-14 增补部分场景证据，整项其余状态待验收。"
+  },
+  {
+    "batch": "B03",
+    "page": "报销管理",
+    "route": "/finance/reimbursements",
+    "id": "G03",
+    "action": "用Tab、Shift+Tab、Enter、Escape操作代表性控件",
+    "expected": "焦点可见、顺序合理；弹窗焦点受控；关闭后可恢复操作；工具链疑点另记待复核",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261214/batch-500/逐项执行台账.md"
+    ],
+    "reason": "尚未执行 2026-12-14 增补部分场景证据，整项其余状态待验收。"
+  },
+  {
+    "batch": "B03",
+    "page": "口岸数据",
+    "route": "/finance/port-data",
+    "id": "G03",
+    "action": "用Tab、Shift+Tab、Enter、Escape操作代表性控件",
+    "expected": "焦点可见、顺序合理；弹窗焦点受控；关闭后可恢复操作；工具链疑点另记待复核",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261214/batch-500/逐项执行台账.md"
+    ],
+    "reason": "尚未执行 2026-12-14 增补部分场景证据，整项其余状态待验收。"
+  },
+  {
+    "batch": "B03",
+    "page": "财务报表",
+    "route": "/finance/reports",
+    "id": "G03",
+    "action": "用Tab、Shift+Tab、Enter、Escape操作代表性控件",
+    "expected": "焦点可见、顺序合理；弹窗焦点受控；关闭后可恢复操作；工具链疑点另记待复核",
+    "result": "未测",
+    "evidence": [
+      "export-pass/执行台账.md",
+      "../../UIQA-20261209/concentrated/reports.json",
+      "../../UIQA-20261209/concentrated/final-shared.json",
+      "../../UIQA-20261209/concentrated/final-colors.json",
+      "../../UIQA-20261209/concentrated/csv-verification.json",
+      "../../UIQA-20261209/concentrated/delivery.json",
+      "../../UIQA-20261209/concentrated/contrast-results.json",
+      "../../UIQA-20261214/batch-500/逐项执行台账.md"
+    ],
+    "reason": "部分键盘路径已操作；全部代表控件的Tab/Shift+Tab/Enter/Escape组合未齐。 2026-12-14 增补部分场景证据，整项其余状态待验收。",
+    "history": [
+      {
+        "run": "20261209-concentrated-before",
+        "result": "未测",
+        "reason": "尚未执行 本轮补六报表实际下载、命中/空结果及逐单元格核对；催收已找到包含已登记样本；三档复选框布局/键盘已验证。",
+        "evidence": [
+          "export-pass/执行台账.md"
+        ]
+      }
+    ]
+  },
+  {
+    "batch": "B03",
+    "page": "老板看板",
+    "route": "/reporting",
+    "id": "G03",
+    "action": "用Tab、Shift+Tab、Enter、Escape操作代表性控件",
+    "expected": "焦点可见、顺序合理；弹窗焦点受控；关闭后可恢复操作；工具链疑点另记待复核",
+    "result": "未测",
+    "evidence": [
+      "readonly/customer-drill-scroll-fixed.json",
+      "readonly/browser-back-scroll.json",
+      "../../UIQA-20261209/concentrated/reporting.json",
+      "../../UIQA-20261209/concentrated/reporting-initial-empty.json",
+      "../../UIQA-20261209/concentrated/final-colors.json",
+      "../../UIQA-20261209/concentrated/delivery.json",
+      "../../UIQA-20261209/concentrated/contrast-results.json",
+      "../../UIQA-20261214/batch-500/逐项执行台账.md"
+    ],
+    "reason": "部分键盘路径已操作；全部代表控件的Tab/Shift+Tab/Enter/Escape组合未齐。 2026-12-14 增补部分场景证据，整项其余状态待验收。",
+    "history": [
+      {
+        "run": "20261209-concentrated-before",
+        "result": "未测",
+        "reason": "客户下钻、刷新、另一客户无匹配与清空三档已测；浏览器历史返回另有手机记录。其余统计筛选、合同/业务员/月度下钻及控件状态不自动通过。",
+        "evidence": [
+          "readonly/customer-drill-scroll-fixed.json",
+          "readonly/browser-back-scroll.json"
+        ]
+      }
+    ]
+  },
+  {
+    "batch": "B03",
+    "page": "组织管理",
+    "route": "/organization/users",
+    "id": "G03",
+    "action": "用Tab、Shift+Tab、Enter、Escape操作代表性控件",
+    "expected": "焦点可见、顺序合理；弹窗焦点受控；关闭后可恢复操作；工具链疑点另记待复核",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261214/batch-500/逐项执行台账.md"
+    ],
+    "reason": "尚未执行 2026-12-14 增补部分场景证据，整项其余状态待验收。"
+  },
+  {
+    "batch": "B03",
+    "page": "MCP 接入",
+    "route": "/system/mcp",
+    "id": "G03",
+    "action": "用Tab、Shift+Tab、Enter、Escape操作代表性控件",
+    "expected": "焦点可见、顺序合理；弹窗焦点受控；关闭后可恢复操作；工具链疑点另记待复核",
+    "result": "未测",
+    "evidence": [
+      "system-pass/mcp-reverify.json",
+      "../../UIQA-20261214/batch-500/逐项执行台账.md"
+    ],
+    "reason": "三档未启用、GET读取失败与只读重试恢复已测；开启后场景及开关实际提交未授权，不能整项签收。 2026-12-14 增补部分场景证据，整项其余状态待验收。"
+  },
+  {
+    "batch": "B03",
+    "page": "审计日志",
+    "route": "/system/audit-logs",
+    "id": "G03",
+    "action": "用Tab、Shift+Tab、Enter、Escape操作代表性控件",
+    "expected": "焦点可见、顺序合理；弹窗焦点受控；关闭后可恢复操作；工具链疑点另记待复核",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261209/concentrated/audit.json",
+      "../../UIQA-20261209/concentrated/final-shared.json",
+      "../../UIQA-20261209/concentrated/final-colors.json",
+      "../../UIQA-20261209/concentrated/csv-verification.json",
+      "../../UIQA-20261209/concentrated/delivery.json",
+      "../../UIQA-20261209/concentrated/contrast-results.json",
+      "../../UIQA-20261214/batch-500/逐项执行台账.md"
+    ],
+    "reason": "部分键盘路径已操作；全部代表控件的Tab/Shift+Tab/Enter/Escape组合未齐。 2026-12-14 增补部分场景证据，整项其余状态待验收。",
+    "history": [
+      {
+        "run": "20261209-concentrated-before",
+        "result": "未测",
+        "reason": "尚未执行",
+        "evidence": []
+      }
+    ]
+  },
+  {
+    "batch": "B03",
+    "page": "待办工作区",
+    "route": "/workspace/todos",
+    "id": "G03",
+    "action": "用Tab、Shift+Tab、Enter、Escape操作代表性控件",
+    "expected": "焦点可见、顺序合理；弹窗焦点受控；关闭后可恢复操作；工具链疑点另记待复核",
+    "result": "未测",
+    "evidence": [
+      "system-pass/workspace-pages.json",
+      "../../UIQA-20261214/batch-500/逐项执行台账.md"
+    ],
+    "reason": "三档从工作台真实入口进入并滚到页末，已记录当前内容；其余适用控件/数据/权限状态尚未逐项核验，不以页面打开代替验收。 2026-12-14 增补部分场景证据，整项其余状态待验收。"
+  },
+  {
+    "batch": "B03",
+    "page": "日程工作区",
+    "route": "/workspace/schedules",
+    "id": "G03",
+    "action": "用Tab、Shift+Tab、Enter、Escape操作代表性控件",
+    "expected": "焦点可见、顺序合理；弹窗焦点受控；关闭后可恢复操作；工具链疑点另记待复核",
+    "result": "未测",
+    "evidence": [
+      "system-pass/workspace-pages.json",
+      "../../UIQA-20261214/batch-500/逐项执行台账.md"
+    ],
+    "reason": "三档从工作台真实入口进入并滚到页末，已记录当前内容；其余适用控件/数据/权限状态尚未逐项核验，不以页面打开代替验收。 2026-12-14 增补部分场景证据，整项其余状态待验收。"
+  },
+  {
+    "batch": "B03",
+    "page": "消息工作区",
+    "route": "/workspace/notifications",
+    "id": "G03",
+    "action": "用Tab、Shift+Tab、Enter、Escape操作代表性控件",
+    "expected": "焦点可见、顺序合理；弹窗焦点受控；关闭后可恢复操作；工具链疑点另记待复核",
+    "result": "未测",
+    "evidence": [
+      "system-pass/workspace-pages.json"
+    ],
+    "reason": "三档从工作台真实入口进入并滚到页末，已记录当前内容；其余适用控件/数据/权限状态尚未逐项核验，不以页面打开代替验收。"
+  },
+  {
+    "batch": "B01",
+    "page": "商品资料",
+    "route": "/masterdata/products",
+    "id": "G05",
+    "action": "加载完成、动画结束后再次观察可疑尺寸",
+    "expected": "确认缺陷在稳定状态仍存在；不得把骨架屏、动画缩放或插件遮罩当成最终布局",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B01",
+    "page": "供应商资料",
+    "route": "/masterdata/suppliers",
+    "id": "G05",
+    "action": "加载完成、动画结束后再次观察可疑尺寸",
+    "expected": "确认缺陷在稳定状态仍存在；不得把骨架屏、动画缩放或插件遮罩当成最终布局",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B01",
+    "page": "客户资料",
+    "route": "/masterdata/customers",
+    "id": "G05",
+    "action": "加载完成、动画结束后再次观察可疑尺寸",
+    "expected": "确认缺陷在稳定状态仍存在；不得把骨架屏、动画缩放或插件遮罩当成最终布局",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B01",
+    "page": "合作伙伴",
+    "route": "/masterdata/partners",
+    "id": "G05",
+    "action": "加载完成、动画结束后再次观察可疑尺寸",
+    "expected": "确认缺陷在稳定状态仍存在；不得把骨架屏、动画缩放或插件遮罩当成最终布局",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B01",
+    "page": "单证资料",
+    "route": "/masterdata/document-parties",
+    "id": "G05",
+    "action": "加载完成、动画结束后再次观察可疑尺寸",
+    "expected": "确认缺陷在稳定状态仍存在；不得把骨架屏、动画缩放或插件遮罩当成最终布局",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B01",
+    "page": "出口合同",
+    "route": "/sales/contracts",
+    "id": "G05",
+    "action": "加载完成、动画结束后再次观察可疑尺寸",
+    "expected": "确认缺陷在稳定状态仍存在；不得把骨架屏、动画缩放或插件遮罩当成最终布局",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B01",
+    "page": "采购合同",
+    "route": "/purchase/contracts",
+    "id": "G05",
+    "action": "加载完成、动画结束后再次观察可疑尺寸",
+    "expected": "确认缺陷在稳定状态仍存在；不得把骨架屏、动画缩放或插件遮罩当成最终布局",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B01",
+    "page": "出口报价",
+    "route": "/sales/quotations",
+    "id": "G05",
+    "action": "加载完成、动画结束后再次观察可疑尺寸",
+    "expected": "确认缺陷在稳定状态仍存在；不得把骨架屏、动画缩放或插件遮罩当成最终布局",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B01",
+    "page": "出货明细",
+    "route": "/sales/shipments",
+    "id": "G05",
+    "action": "加载完成、动画结束后再次观察可疑尺寸",
+    "expected": "确认缺陷在稳定状态仍存在；不得把骨架屏、动画缩放或插件遮罩当成最终布局",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B01",
+    "page": "采购询价",
+    "route": "/purchase/inquiries",
+    "id": "G05",
+    "action": "加载完成、动画结束后再次观察可疑尺寸",
+    "expected": "确认缺陷在稳定状态仍存在；不得把骨架屏、动画缩放或插件遮罩当成最终布局",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B01",
+    "page": "开票通知",
+    "route": "/purchase/invoice-notices",
+    "id": "G05",
+    "action": "加载完成、动画结束后再次观察可疑尺寸",
+    "expected": "确认缺陷在稳定状态仍存在；不得把骨架屏、动画缩放或插件遮罩当成最终布局",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B02",
+    "page": "QC 中心",
+    "route": "/quality/inspections",
+    "id": "G05",
+    "action": "加载完成、动画结束后再次观察可疑尺寸",
+    "expected": "确认缺陷在稳定状态仍存在；不得把骨架屏、动画缩放或插件遮罩当成最终布局",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+  },
+  {
+    "batch": "B02",
+    "page": "我的 QC 任务",
+    "route": "/quality/tasks",
+    "id": "G05",
+    "action": "加载完成、动画结束后再次观察可疑尺寸",
+    "expected": "确认缺陷在稳定状态仍存在；不得把骨架屏、动画缩放或插件遮罩当成最终布局",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+  },
+  {
+    "batch": "B02",
+    "page": "跟单中心",
+    "route": "/purchase/followup",
+    "id": "G05",
+    "action": "加载完成、动画结束后再次观察可疑尺寸",
+    "expected": "确认缺陷在稳定状态仍存在；不得把骨架屏、动画缩放或插件遮罩当成最终布局",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+  },
+  {
+    "batch": "B02",
+    "page": "样品登记",
+    "route": "/sample/records",
+    "id": "G05",
+    "action": "加载完成、动画结束后再次观察可疑尺寸",
+    "expected": "确认缺陷在稳定状态仍存在；不得把骨架屏、动画缩放或插件遮罩当成最终布局",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+  },
+  {
+    "batch": "B02",
+    "page": "打样管理",
+    "route": "/sample/requests",
+    "id": "G05",
+    "action": "加载完成、动画结束后再次观察可疑尺寸",
+    "expected": "确认缺陷在稳定状态仍存在；不得把骨架屏、动画缩放或插件遮罩当成最终布局",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+  },
+  {
+    "batch": "B02",
+    "page": "寄样管理",
+    "route": "/sample/deliveries",
+    "id": "G05",
+    "action": "加载完成、动画结束后再次观察可疑尺寸",
+    "expected": "确认缺陷在稳定状态仍存在；不得把骨架屏、动画缩放或插件遮罩当成最终布局",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+  },
+  {
+    "batch": "B02",
+    "page": "入仓",
+    "route": "/warehouse/inbound-orders",
+    "id": "G05",
+    "action": "加载完成、动画结束后再次观察可疑尺寸",
+    "expected": "确认缺陷在稳定状态仍存在；不得把骨架屏、动画缩放或插件遮罩当成最终布局",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+  },
+  {
+    "batch": "B02",
+    "page": "入库计划",
+    "route": "/warehouse/inbound-plans",
+    "id": "G05",
+    "action": "加载完成、动画结束后再次观察可疑尺寸",
+    "expected": "确认缺陷在稳定状态仍存在；不得把骨架屏、动画缩放或插件遮罩当成最终布局",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+  },
+  {
+    "batch": "B02",
+    "page": "出库计划",
+    "route": "/warehouse/outbound-plans",
+    "id": "G05",
+    "action": "加载完成、动画结束后再次观察可疑尺寸",
+    "expected": "确认缺陷在稳定状态仍存在；不得把骨架屏、动画缩放或插件遮罩当成最终布局",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+  },
+  {
+    "batch": "B02",
+    "page": "货物出库",
+    "route": "/warehouse/outbound-orders",
+    "id": "G05",
+    "action": "加载完成、动画结束后再次观察可疑尺寸",
+    "expected": "确认缺陷在稳定状态仍存在；不得把骨架屏、动画缩放或插件遮罩当成最终布局",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+  },
+  {
+    "batch": "B02",
+    "page": "库存盘点",
+    "route": "/warehouse/stocktakes",
+    "id": "G05",
+    "action": "加载完成、动画结束后再次观察可疑尺寸",
+    "expected": "确认缺陷在稳定状态仍存在；不得把骨架屏、动画缩放或插件遮罩当成最终布局",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+  },
+  {
+    "batch": "B03",
+    "page": "工作台",
+    "route": "/",
+    "id": "G05",
+    "action": "加载完成、动画结束后再次观察可疑尺寸",
+    "expected": "确认缺陷在稳定状态仍存在；不得把骨架屏、动画缩放或插件遮罩当成最终布局",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "收款管理",
+    "route": "/finance/receipts",
+    "id": "G05",
+    "action": "加载完成、动画结束后再次观察可疑尺寸",
+    "expected": "确认缺陷在稳定状态仍存在；不得把骨架屏、动画缩放或插件遮罩当成最终布局",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "付款管理",
+    "route": "/finance/payments",
+    "id": "G05",
+    "action": "加载完成、动画结束后再次观察可疑尺寸",
+    "expected": "确认缺陷在稳定状态仍存在；不得把骨架屏、动画缩放或插件遮罩当成最终布局",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "付费管理",
+    "route": "/finance/fees",
+    "id": "G05",
+    "action": "加载完成、动画结束后再次观察可疑尺寸",
+    "expected": "确认缺陷在稳定状态仍存在；不得把骨架屏、动画缩放或插件遮罩当成最终布局",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "核销退税",
+    "route": "/finance/tax",
+    "id": "G05",
+    "action": "加载完成、动画结束后再次观察可疑尺寸",
+    "expected": "确认缺陷在稳定状态仍存在；不得把骨架屏、动画缩放或插件遮罩当成最终布局",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "杂费管理",
+    "route": "/finance/misc",
+    "id": "G05",
+    "action": "加载完成、动画结束后再次观察可疑尺寸",
+    "expected": "确认缺陷在稳定状态仍存在；不得把骨架屏、动画缩放或插件遮罩当成最终布局",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "结算核算",
+    "route": "/finance/settlement",
+    "id": "G05",
+    "action": "加载完成、动画结束后再次观察可疑尺寸",
+    "expected": "确认缺陷在稳定状态仍存在；不得把骨架屏、动画缩放或插件遮罩当成最终布局",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "报销管理",
+    "route": "/finance/reimbursements",
+    "id": "G05",
+    "action": "加载完成、动画结束后再次观察可疑尺寸",
+    "expected": "确认缺陷在稳定状态仍存在；不得把骨架屏、动画缩放或插件遮罩当成最终布局",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "口岸数据",
+    "route": "/finance/port-data",
+    "id": "G05",
+    "action": "加载完成、动画结束后再次观察可疑尺寸",
+    "expected": "确认缺陷在稳定状态仍存在；不得把骨架屏、动画缩放或插件遮罩当成最终布局",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "组织管理",
+    "route": "/organization/users",
+    "id": "G05",
+    "action": "加载完成、动画结束后再次观察可疑尺寸",
+    "expected": "确认缺陷在稳定状态仍存在；不得把骨架屏、动画缩放或插件遮罩当成最终布局",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "MCP 接入",
+    "route": "/system/mcp",
+    "id": "G05",
+    "action": "加载完成、动画结束后再次观察可疑尺寸",
+    "expected": "确认缺陷在稳定状态仍存在；不得把骨架屏、动画缩放或插件遮罩当成最终布局",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "待办工作区",
+    "route": "/workspace/todos",
+    "id": "G05",
+    "action": "加载完成、动画结束后再次观察可疑尺寸",
+    "expected": "确认缺陷在稳定状态仍存在；不得把骨架屏、动画缩放或插件遮罩当成最终布局",
+    "result": "未测",
+    "evidence": [
+      "system-pass/workspace-pages.json"
+    ],
+    "reason": "三档从工作台真实入口进入并滚到页末，已记录当前内容；其余适用控件/数据/权限状态尚未逐项核验，不以页面打开代替验收。"
+  },
+  {
+    "batch": "B03",
+    "page": "日程工作区",
+    "route": "/workspace/schedules",
+    "id": "G05",
+    "action": "加载完成、动画结束后再次观察可疑尺寸",
+    "expected": "确认缺陷在稳定状态仍存在；不得把骨架屏、动画缩放或插件遮罩当成最终布局",
+    "result": "未测",
+    "evidence": [
+      "system-pass/workspace-pages.json"
+    ],
+    "reason": "三档从工作台真实入口进入并滚到页末，已记录当前内容；其余适用控件/数据/权限状态尚未逐项核验，不以页面打开代替验收。"
+  },
+  {
+    "batch": "B03",
+    "page": "消息工作区",
+    "route": "/workspace/notifications",
+    "id": "G05",
+    "action": "加载完成、动画结束后再次观察可疑尺寸",
+    "expected": "确认缺陷在稳定状态仍存在；不得把骨架屏、动画缩放或插件遮罩当成最终布局",
+    "result": "未测",
+    "evidence": [
+      "system-pass/workspace-pages.json"
+    ],
+    "reason": "三档从工作台真实入口进入并滚到页末，已记录当前内容；其余适用控件/数据/权限状态尚未逐项核验，不以页面打开代替验收。"
+  },
+  {
+    "batch": "B03",
+    "page": "工作台",
+    "route": "/",
+    "id": "A01",
+    "action": "从菜单进入页面、返回列表、刷新详情",
+    "expected": "标题、选中菜单、URL、内容对应；没有跳错页、空白页或无故丢失当前对象",
+    "result": "未测",
+    "evidence": [
+      "readonly/route-scroll-regression.json",
+      "../../UIQA-20261214/batch-500/逐项执行台账.md"
+    ],
+    "reason": "已完成该页三档跨页导航定位子场景；页面其余区域、控件、对象与状态尚未完整核验。 2026-12-14 增补部分场景证据，整项其余状态待验收。"
+  },
+  {
+    "batch": "B03",
+    "page": "杂费管理",
+    "route": "/finance/misc",
+    "id": "A01",
+    "action": "从菜单进入页面、返回列表、刷新详情",
+    "expected": "标题、选中菜单、URL、内容对应；没有跳错页、空白页或无故丢失当前对象",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261214/batch-500/逐项执行台账.md"
+    ],
+    "reason": "尚未执行 2026-12-14 增补部分场景证据，整项其余状态待验收。"
+  },
+  {
+    "batch": "B03",
+    "page": "结算核算",
+    "route": "/finance/settlement",
+    "id": "A01",
+    "action": "从菜单进入页面、返回列表、刷新详情",
+    "expected": "标题、选中菜单、URL、内容对应；没有跳错页、空白页或无故丢失当前对象",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261214/batch-500/逐项执行台账.md"
+    ],
+    "reason": "尚未执行 2026-12-14 增补部分场景证据，整项其余状态待验收。"
+  },
+  {
+    "batch": "B03",
+    "page": "报销管理",
+    "route": "/finance/reimbursements",
+    "id": "A01",
+    "action": "从菜单进入页面、返回列表、刷新详情",
+    "expected": "标题、选中菜单、URL、内容对应；没有跳错页、空白页或无故丢失当前对象",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261214/batch-500/逐项执行台账.md"
+    ],
+    "reason": "尚未执行 2026-12-14 增补部分场景证据，整项其余状态待验收。"
+  },
+  {
+    "batch": "B03",
+    "page": "口岸数据",
+    "route": "/finance/port-data",
+    "id": "A01",
+    "action": "从菜单进入页面、返回列表、刷新详情",
+    "expected": "标题、选中菜单、URL、内容对应；没有跳错页、空白页或无故丢失当前对象",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261214/batch-500/逐项执行台账.md"
+    ],
+    "reason": "尚未执行 2026-12-14 增补部分场景证据，整项其余状态待验收。"
+  },
+  {
+    "batch": "B03",
+    "page": "组织管理",
+    "route": "/organization/users",
+    "id": "A01",
+    "action": "从菜单进入页面、返回列表、刷新详情",
+    "expected": "标题、选中菜单、URL、内容对应；没有跳错页、空白页或无故丢失当前对象",
+    "result": "未测",
+    "evidence": [
+      "readonly/route-scroll-regression.json",
+      "../../UIQA-20261214/batch-500/逐项执行台账.md"
+    ],
+    "reason": "已完成该页三档跨页导航定位子场景；页面其余区域、控件、对象与状态尚未完整核验。 2026-12-14 增补部分场景证据，整项其余状态待验收。"
+  }
+]
