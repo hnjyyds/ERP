@@ -22,6 +22,27 @@
   grid-template-columns: repeat(5, minmax(120px, 1fr));
 }
 
+/* 发货计划标签包含单号、客户和日期。由字段宽度限制控件及同宽下拉。 */
+.record-form .outbound-plan-shipment-field {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+body .outbound-plan-shipment-field > .ant-select-single {
+  min-width: 0;
+  height: auto;
+}
+
+body .outbound-plan-shipment-field .ant-select-single .ant-select-content {
+  height: auto;
+  padding-block: 3px;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+.outbound-plan-shipment-popup .ant-select-item-option-content {
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
 
 
 .outbound-order-page .summary-strip {

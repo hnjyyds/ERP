@@ -1,4 +1,4 @@
-import { Alert, Button, Input, Modal, Skeleton as _Skeleton, Table, Tag as _Tag } from 'antd'
+import { Alert, Button, Input, Modal, Select, Skeleton as _Skeleton, Table, Tag as _Tag } from 'antd'
 import {
   ArrowLeft,
   LayoutDashboard,
@@ -779,25 +779,22 @@ export function OutboundPlansPage({ detailId, onNavigate }: RoutedDetailPageProp
             />
             <form className="record-form" onSubmit={generateOutboundPlan}>
               <div className="form-divider">{t('warehouse.outboundPlan.form.fromShipment')}</div>
-              <label htmlFor="outbound-plan-shipment-id">
+              <label className="outbound-plan-shipment-field" htmlFor="outbound-plan-shipment-id">
                 {t('warehouse.outboundPlan.field.shipmentPlan')}
-                <FormSelect
+                <Select<string>
                   id="outbound-plan-shipment-id"
-                  required
+                  aria-required
+                  classNames={{ popup: { root: 'outbound-plan-shipment-popup' } }}
                   value={generateForm.shipment_plan_id}
-                  onChange={(event) => handleOutboundShipmentChange(event.target.value)}
-                >
-                  <option value="">
-                    {t('warehouse.outboundPlan.form.selectApprovedShipment')}
-                  </option>
-                  {shipments.map((shipment) => (
-                    <option key={shipment.id} value={shipment.id}>
-                      {shipment.code} /{' '}
-                      {shipment.customer_name ?? t('warehouse.outboundPlan.detail.customerNotSet')}{' '}
-                      / {formatDate(shipment.planned_ship_date)}
-                    </option>
-                  ))}
-                </FormSelect>
+                  onChange={handleOutboundShipmentChange}
+                  options={[
+                    { value: '', label: t('warehouse.outboundPlan.form.selectApprovedShipment') },
+                    ...shipments.map((shipment) => ({
+                      value: shipment.id,
+                      label: `${shipment.code} / ${shipment.customer_name ?? t('warehouse.outboundPlan.detail.customerNotSet')} / ${formatDate(shipment.planned_ship_date)}`,
+                    })),
+                  ]}
+                />
               </label>
               <div className="form-pair two">
                 <label htmlFor="outbound-plan-type">
