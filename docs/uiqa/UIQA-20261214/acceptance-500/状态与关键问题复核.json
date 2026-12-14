@@ -1,0 +1,2642 @@
+[
+  {
+    "route": "/finance/overview",
+    "build": "index-BwXFwN9I.js",
+    "contrast": [],
+    "details": [],
+    "views": [
+      {
+        "mode": "list",
+        "url": "http://localhost:8080/finance/overview",
+        "view": [
+          1440,
+          900
+        ],
+        "heading": "经营总览",
+        "title": "",
+        "body": "业务模块 经营总览 62 出货单 1 应收金额 USD 205.00 应付成本 USD 0.00 预计利润 USD 210.00 开票通知 3 样品费用 0.00 出运利润明细 出货单 客户 状态 出货日期 计划出运 应收 应付 利润 利润率 出货单 客户 状态 出货日期 计划出运 应收 应付 利润 利润率 SP-DAEPEG QA261112 测试客户 已审批 2026-11-12 2026-11-25 USD 205.00 USD 0.00 USD 210.00 102.4% 分币种汇总 币种 出货 应收 利润 利润率 USD 1 USD 205.00 USD 210.00 102.4% 开票和付款状态 采购开票通知 状态 数量 金额 草稿 2 CNY 0.00 已收票 1 CNY 0.01 样品费用付款 状态 数量 金额 暂无数据 合作伙伴费用入口 合作伙伴 4 启用伙伴 3 待收税票金额 0.00 伙伴类型 数量 货代公司 3",
+        "mainWidth": 1440,
+        "root": [
+          240,
+          0,
+          1200,
+          1371.8
+        ],
+        "controls": [
+          {
+            "tag": "BUTTON",
+            "type": "button",
+            "label": "62",
+            "classes": "topbar-settings-button topbar-bell-button",
+            "disabled": false,
+            "b": [
+              1340,
+              16.3,
+              38,
+              38
+            ],
+            "target": null,
+            "hit": true,
+            "clipped": false,
+            "inTable": false
+          },
+          {
+            "tag": "BUTTON",
+            "type": "button",
+            "label": "系统设置",
+            "classes": "topbar-settings-button",
+            "disabled": false,
+            "b": [
+              1378,
+              16.3,
+              38,
+              38
+            ],
+            "target": null,
+            "hit": true,
+            "clipped": false,
+            "inTable": false
+          }
+        ],
+        "palette": [
+          {
+            "fg": "rgba(0, 0, 0, 0.88)",
+            "bg": [
+              247,
+              248,
+              250
+            ],
+            "alpha": 1,
+            "ratio": 15.73,
+            "flat": true,
+            "font": 12,
+            "bold": false,
+            "disabled": false,
+            "label": "出货单",
+            "kind": "TH",
+            "class": "ant-table-cell",
+            "b": [
+              281,
+              248.4,
+              145,
+              40
+            ]
+          },
+          {
+            "fg": "rgba(0, 0, 0, 0.88)",
+            "bg": [
+              247,
+              248,
+              250
+            ],
+            "alpha": 1,
+            "ratio": 15.73,
+            "flat": true,
+            "font": 12,
+            "bold": false,
+            "disabled": false,
+            "label": "客户",
+            "kind": "TH",
+            "class": "ant-table-cell",
+            "b": [
+              426,
+              248.4,
+              206.9,
+              40
+            ]
+          },
+          {
+            "fg": "rgba(0, 0, 0, 0.88)",
+            "bg": [
+              247,
+              248,
+              250
+            ],
+            "alpha": 1,
+            "ratio": 15.73,
+            "flat": true,
+            "font": 12,
+            "bold": false,
+            "disabled": false,
+            "label": "状态",
+            "kind": "TH",
+            "class": "ant-table-cell",
+            "b": [
+              632.8,
+              248.4,
+              90,
+              40
+            ]
+          },
+          {
+            "fg": "rgba(0, 0, 0, 0.88)",
+            "bg": [
+              247,
+              248,
+              250
+            ],
+            "alpha": 1,
+            "ratio": 15.73,
+            "flat": true,
+            "font": 12,
+            "bold": false,
+            "disabled": false,
+            "label": "出货日期",
+            "kind": "TH",
+            "class": "ant-table-cell",
+            "b": [
+              722.8,
+              248.4,
+              133.7,
+              40
+            ]
+          },
+          {
+            "fg": "rgba(0, 0, 0, 0.88)",
+            "bg": [
+              247,
+              248,
+              250
+            ],
+            "alpha": 1,
+            "ratio": 15.73,
+            "flat": true,
+            "font": 12,
+            "bold": false,
+            "disabled": false,
+            "label": "计划出运",
+            "kind": "TH",
+            "class": "ant-table-cell",
+            "b": [
+              856.5,
+              248.4,
+              136.8,
+              40
+            ]
+          },
+          {
+            "fg": "rgba(0, 0, 0, 0.88)",
+            "bg": [
+              247,
+              248,
+              250
+            ],
+            "alpha": 1,
+            "ratio": 15.73,
+            "flat": true,
+            "font": 12,
+            "bold": false,
+            "disabled": false,
+            "label": "应收",
+            "kind": "TH",
+            "class": "ant-table-cell",
+            "b": [
+              993.4,
+              248.4,
+              139.9,
+              40
+            ]
+          },
+          {
+            "fg": "rgba(0, 0, 0, 0.88)",
+            "bg": [
+              247,
+              248,
+              250
+            ],
+            "alpha": 1,
+            "ratio": 15.73,
+            "flat": true,
+            "font": 12,
+            "bold": false,
+            "disabled": false,
+            "label": "应付",
+            "kind": "TH",
+            "class": "ant-table-cell",
+            "b": [
+              1133.3,
+              248.4,
+              115.2,
+              40
+            ]
+          },
+          {
+            "fg": "rgba(0, 0, 0, 0.88)",
+            "bg": [
+              247,
+              248,
+              250
+            ],
+            "alpha": 1,
+            "ratio": 15.73,
+            "flat": true,
+            "font": 12,
+            "bold": false,
+            "disabled": false,
+            "label": "利润",
+            "kind": "TH",
+            "class": "ant-table-cell",
+            "b": [
+              1248.5,
+              248.4,
+              136.7,
+              40
+            ]
+          },
+          {
+            "fg": "rgba(0, 0, 0, 0.88)",
+            "bg": [
+              247,
+              248,
+              250
+            ],
+            "alpha": 1,
+            "ratio": 15.73,
+            "flat": true,
+            "font": 12,
+            "bold": false,
+            "disabled": false,
+            "label": "利润率",
+            "kind": "TH",
+            "class": "ant-table-cell",
+            "b": [
+              1385.2,
+              248.4,
+              95.8,
+              40
+            ]
+          },
+          {
+            "fg": "rgba(0, 0, 0, 0.88)",
+            "bg": [
+              247,
+              248,
+              250
+            ],
+            "alpha": 1,
+            "ratio": 15.73,
+            "flat": true,
+            "font": 12,
+            "bold": false,
+            "disabled": false,
+            "label": "币种",
+            "kind": "TH",
+            "class": "ant-table-cell",
+            "b": [
+              281,
+              424.4,
+              149.6,
+              40
+            ]
+          },
+          {
+            "fg": "rgba(0, 0, 0, 0.88)",
+            "bg": [
+              247,
+              248,
+              250
+            ],
+            "alpha": 1,
+            "ratio": 15.73,
+            "flat": true,
+            "font": 12,
+            "bold": false,
+            "disabled": false,
+            "label": "出货",
+            "kind": "TH",
+            "class": "ant-table-cell",
+            "b": [
+              430.6,
+              424.4,
+              140.7,
+              40
+            ]
+          },
+          {
+            "fg": "rgba(0, 0, 0, 0.88)",
+            "bg": [
+              247,
+              248,
+              250
+            ],
+            "alpha": 1,
+            "ratio": 15.73,
+            "flat": true,
+            "font": 12,
+            "bold": false,
+            "disabled": false,
+            "label": "数量",
+            "kind": "TH",
+            "class": "ant-table-cell",
+            "b": [
+              647.4,
+              622.4,
+              266.1,
+              40
+            ]
+          },
+          {
+            "fg": "rgba(0, 0, 0, 0.88)",
+            "bg": [
+              247,
+              248,
+              250
+            ],
+            "alpha": 1,
+            "ratio": 15.73,
+            "flat": true,
+            "font": 12,
+            "bold": false,
+            "disabled": false,
+            "label": "金额",
+            "kind": "TH",
+            "class": "ant-table-cell",
+            "b": [
+              913.4,
+              622.4,
+              485.6,
+              40
+            ]
+          },
+          {
+            "fg": "rgba(0, 0, 0, 0.88)",
+            "bg": [
+              247,
+              248,
+              250
+            ],
+            "alpha": 1,
+            "ratio": 15.73,
+            "flat": true,
+            "font": 12,
+            "bold": false,
+            "disabled": false,
+            "label": "伙伴类型",
+            "kind": "TH",
+            "class": "ant-table-cell",
+            "b": [
+              281,
+              1238.8,
+              704.6,
+              40
+            ]
+          }
+        ],
+        "groups": [
+          {
+            "cls": "panel-heading toolbar-heading",
+            "b": [
+              281,
+              195.4,
+              1118,
+              40
+            ],
+            "controls": []
+          }
+        ],
+        "targets": [
+          {
+            "tag": "H1",
+            "cls": "",
+            "text": "经营总览",
+            "b": [
+              264,
+              26.6,
+              97.3,
+              32
+            ],
+            "overflow": 0
+          },
+          {
+            "tag": "DIV",
+            "cls": "panel-heading toolbar-heading",
+            "text": "出运利润明细",
+            "b": [
+              281,
+              195.4,
+              1118,
+              40
+            ],
+            "overflow": 0
+          },
+          {
+            "tag": "DIV",
+            "cls": "panel-title",
+            "text": "出运利润明细",
+            "b": [
+              281,
+              195.4,
+              137.1,
+              26
+            ],
+            "overflow": 0
+          },
+          {
+            "tag": "H2",
+            "cls": "ant-typography css-xsuzon css-var-root",
+            "text": "出运利润明细",
+            "b": [
+              308,
+              195.4,
+              110.1,
+              26
+            ],
+            "overflow": 0
+          },
+          {
+            "tag": "DIV",
+            "cls": "panel-title",
+            "text": "分币种汇总",
+            "b": [
+              281,
+              383.4,
+              1118,
+              26
+            ],
+            "overflow": 0
+          },
+          {
+            "tag": "H2",
+            "cls": "ant-typography css-xsuzon css-var-root",
+            "text": "分币种汇总",
+            "b": [
+              308,
+              383.4,
+              91.7,
+              26
+            ],
+            "overflow": 0
+          },
+          {
+            "tag": "DIV",
+            "cls": "panel-title",
+            "text": "开票和付款状态",
+            "b": [
+              281,
+              558.4,
+              1118,
+              26
+            ],
+            "overflow": 0
+          },
+          {
+            "tag": "H2",
+            "cls": "ant-typography css-xsuzon css-var-root",
+            "text": "开票和付款状态",
+            "b": [
+              308,
+              558.4,
+              128.4,
+              26
+            ],
+            "overflow": 0
+          },
+          {
+            "tag": "DIV",
+            "cls": "panel-title",
+            "text": "合作伙伴费用入口",
+            "b": [
+              281,
+              1119.3,
+              1118,
+              26
+            ],
+            "overflow": 0
+          },
+          {
+            "tag": "H2",
+            "cls": "ant-typography css-xsuzon css-var-root",
+            "text": "合作伙伴费用入口",
+            "b": [
+              308,
+              1119.3,
+              146.7,
+              26
+            ],
+            "overflow": 0
+          }
+        ],
+        "tables": [
+          {
+            "i": 0,
+            "head": [
+              "出货单",
+              "客户",
+              "状态",
+              "出货日期",
+              "计划出运",
+              "应收",
+              "应付",
+              "利润",
+              "利润率"
+            ],
+            "headerClips": [],
+            "rows": 1,
+            "first": "SP-DAEPEG QA261112 测试客户 已审批 2026-11-12 2026-11-25 USD 205.00 USD 0.00 USD 210.00 102.4%",
+            "last": "SP-DAEPEG QA261112 测试客户 已审批 2026-11-12 2026-11-25 USD 205.00 USD 0.00 USD 210.00 102.4%",
+            "b": [
+              281,
+              247.4,
+              1118,
+              86
+            ],
+            "host": [
+              281,
+              248.4,
+              1118,
+              85
+            ],
+            "tail": [
+              1385.2,
+              289.4,
+              95.8,
+              44
+            ],
+            "horizontal": [
+              0,
+              82
+            ],
+            "vertical": [
+              0,
+              0
+            ],
+            "page": "",
+            "empty": ""
+          },
+          {
+            "i": 1,
+            "head": [
+              "币种",
+              "出货",
+              "应收",
+              "利润",
+              "利润率"
+            ],
+            "headerClips": [],
+            "rows": 1,
+            "first": "USD 1 USD 205.00 USD 210.00 102.4%",
+            "last": "USD 1 USD 205.00 USD 210.00 102.4%",
+            "b": [
+              281,
+              423.4,
+              1118,
+              85
+            ],
+            "host": [
+              281,
+              424.4,
+              1118,
+              84
+            ],
+            "tail": [
+              1186.1,
+              464.4,
+              212.9,
+              44
+            ],
+            "horizontal": [
+              0,
+              0
+            ],
+            "vertical": [
+              0,
+              0
+            ],
+            "page": "",
+            "empty": ""
+          },
+          {
+            "i": 2,
+            "head": [
+              "状态",
+              "数量",
+              "金额"
+            ],
+            "headerClips": [],
+            "rows": 2,
+            "first": "草稿 2 CNY 0.00",
+            "last": "已收票 1 CNY 0.01",
+            "b": [
+              281,
+              621.4,
+              1118,
+              129
+            ],
+            "host": [
+              281,
+              622.4,
+              1118,
+              128
+            ],
+            "tail": [
+              913.4,
+              706.4,
+              485.6,
+              44
+            ],
+            "horizontal": [
+              0,
+              0
+            ],
+            "vertical": [
+              0,
+              0
+            ],
+            "page": "",
+            "empty": ""
+          },
+          {
+            "i": 3,
+            "head": [
+              "状态",
+              "数量",
+              "金额"
+            ],
+            "headerClips": [],
+            "rows": 0,
+            "first": "",
+            "last": "",
+            "b": [
+              281,
+              791.3,
+              1118,
+              278
+            ],
+            "host": [
+              281,
+              792.3,
+              1118,
+              277
+            ],
+            "tail": null,
+            "horizontal": [
+              0,
+              0
+            ],
+            "vertical": [
+              0,
+              0
+            ],
+            "page": "",
+            "empty": "暂无数据"
+          },
+          {
+            "i": 4,
+            "head": [
+              "伙伴类型",
+              "数量"
+            ],
+            "headerClips": [],
+            "rows": 1,
+            "first": "货代公司 3",
+            "last": "货代公司 3",
+            "b": [
+              281,
+              1237.8,
+              1118,
+              85
+            ],
+            "host": [
+              281,
+              1238.8,
+              1118,
+              84
+            ],
+            "tail": [
+              985.6,
+              1278.8,
+              413.4,
+              44
+            ],
+            "horizontal": [
+              0,
+              0
+            ],
+            "vertical": [
+              0,
+              0
+            ],
+            "page": "",
+            "empty": ""
+          }
+        ],
+        "combinations": [],
+        "scrolls": [],
+        "shot": "screenshots/finance-overview-list-1440.png"
+      },
+      {
+        "mode": "list",
+        "url": "http://localhost:8080/finance/overview",
+        "view": [
+          1280,
+          720
+        ],
+        "heading": "经营总览",
+        "title": "",
+        "body": "业务模块 经营总览 62 出货单 1 应收金额 USD 205.00 应付成本 USD 0.00 预计利润 USD 210.00 开票通知 3 样品费用 0.00 出运利润明细 出货单 客户 状态 出货日期 计划出运 应收 应付 利润 利润率 出货单 客户 状态 出货日期 计划出运 应收 应付 利润 利润率 SP-DAEPEG QA261112 测试客户 已审批 2026-11-12 2026-11-25 USD 205.00 USD 0.00 USD 210.00 102.4% 分币种汇总 币种 出货 应收 利润 利润率 USD 1 USD 205.00 USD 210.00 102.4% 开票和付款状态 采购开票通知 状态 数量 金额 草稿 2 CNY 0.00 已收票 1 CNY 0.01 样品费用付款 状态 数量 金额 暂无数据 合作伙伴费用入口 合作伙伴 4 启用伙伴 3 待收税票金额 0.00 伙伴类型 数量 货代公司 3",
+        "mainWidth": 1280,
+        "root": [
+          240,
+          0,
+          1040,
+          1371.8
+        ],
+        "controls": [
+          {
+            "tag": "BUTTON",
+            "type": "button",
+            "label": "62",
+            "classes": "topbar-settings-button topbar-bell-button",
+            "disabled": false,
+            "b": [
+              1180,
+              16.3,
+              38,
+              38
+            ],
+            "target": null,
+            "hit": true,
+            "clipped": false,
+            "inTable": false
+          },
+          {
+            "tag": "BUTTON",
+            "type": "button",
+            "label": "系统设置",
+            "classes": "topbar-settings-button",
+            "disabled": false,
+            "b": [
+              1218,
+              16.3,
+              38,
+              38
+            ],
+            "target": null,
+            "hit": true,
+            "clipped": false,
+            "inTable": false
+          }
+        ],
+        "palette": [
+          {
+            "fg": "rgba(0, 0, 0, 0.88)",
+            "bg": [
+              247,
+              248,
+              250
+            ],
+            "alpha": 1,
+            "ratio": 15.73,
+            "flat": true,
+            "font": 12,
+            "bold": false,
+            "disabled": false,
+            "label": "出货单",
+            "kind": "TH",
+            "class": "ant-table-cell",
+            "b": [
+              281,
+              248.4,
+              145,
+              40
+            ]
+          },
+          {
+            "fg": "rgba(0, 0, 0, 0.88)",
+            "bg": [
+              247,
+              248,
+              250
+            ],
+            "alpha": 1,
+            "ratio": 15.73,
+            "flat": true,
+            "font": 12,
+            "bold": false,
+            "disabled": false,
+            "label": "客户",
+            "kind": "TH",
+            "class": "ant-table-cell",
+            "b": [
+              426,
+              248.4,
+              206.9,
+              40
+            ]
+          },
+          {
+            "fg": "rgba(0, 0, 0, 0.88)",
+            "bg": [
+              247,
+              248,
+              250
+            ],
+            "alpha": 1,
+            "ratio": 15.73,
+            "flat": true,
+            "font": 12,
+            "bold": false,
+            "disabled": false,
+            "label": "状态",
+            "kind": "TH",
+            "class": "ant-table-cell",
+            "b": [
+              632.8,
+              248.4,
+              90,
+              40
+            ]
+          },
+          {
+            "fg": "rgba(0, 0, 0, 0.88)",
+            "bg": [
+              247,
+              248,
+              250
+            ],
+            "alpha": 1,
+            "ratio": 15.73,
+            "flat": true,
+            "font": 12,
+            "bold": false,
+            "disabled": false,
+            "label": "出货日期",
+            "kind": "TH",
+            "class": "ant-table-cell",
+            "b": [
+              722.8,
+              248.4,
+              133.7,
+              40
+            ]
+          },
+          {
+            "fg": "rgba(0, 0, 0, 0.88)",
+            "bg": [
+              247,
+              248,
+              250
+            ],
+            "alpha": 1,
+            "ratio": 15.73,
+            "flat": true,
+            "font": 12,
+            "bold": false,
+            "disabled": false,
+            "label": "计划出运",
+            "kind": "TH",
+            "class": "ant-table-cell",
+            "b": [
+              856.5,
+              248.4,
+              136.8,
+              40
+            ]
+          },
+          {
+            "fg": "rgba(0, 0, 0, 0.88)",
+            "bg": [
+              247,
+              248,
+              250
+            ],
+            "alpha": 1,
+            "ratio": 15.73,
+            "flat": true,
+            "font": 12,
+            "bold": false,
+            "disabled": false,
+            "label": "应收",
+            "kind": "TH",
+            "class": "ant-table-cell",
+            "b": [
+              993.4,
+              248.4,
+              139.9,
+              40
+            ]
+          },
+          {
+            "fg": "rgba(0, 0, 0, 0.88)",
+            "bg": [
+              247,
+              248,
+              250
+            ],
+            "alpha": 1,
+            "ratio": 15.73,
+            "flat": true,
+            "font": 12,
+            "bold": false,
+            "disabled": false,
+            "label": "应付",
+            "kind": "TH",
+            "class": "ant-table-cell",
+            "b": [
+              1133.3,
+              248.4,
+              115.2,
+              40
+            ]
+          },
+          {
+            "fg": "rgba(0, 0, 0, 0.88)",
+            "bg": [
+              247,
+              248,
+              250
+            ],
+            "alpha": 1,
+            "ratio": 15.73,
+            "flat": true,
+            "font": 12,
+            "bold": false,
+            "disabled": false,
+            "label": "利润",
+            "kind": "TH",
+            "class": "ant-table-cell",
+            "b": [
+              1248.5,
+              248.4,
+              136.7,
+              40
+            ]
+          },
+          {
+            "fg": "rgba(0, 0, 0, 0.88)",
+            "bg": [
+              247,
+              248,
+              250
+            ],
+            "alpha": 1,
+            "ratio": 15.73,
+            "flat": true,
+            "font": 12,
+            "bold": false,
+            "disabled": false,
+            "label": "利润率",
+            "kind": "TH",
+            "class": "ant-table-cell",
+            "b": [
+              1385.2,
+              248.4,
+              95.8,
+              40
+            ]
+          },
+          {
+            "fg": "rgba(0, 0, 0, 0.88)",
+            "bg": [
+              247,
+              248,
+              250
+            ],
+            "alpha": 1,
+            "ratio": 15.73,
+            "flat": true,
+            "font": 12,
+            "bold": false,
+            "disabled": false,
+            "label": "币种",
+            "kind": "TH",
+            "class": "ant-table-cell",
+            "b": [
+              281,
+              424.4,
+              128.2,
+              40
+            ]
+          },
+          {
+            "fg": "rgba(0, 0, 0, 0.88)",
+            "bg": [
+              247,
+              248,
+              250
+            ],
+            "alpha": 1,
+            "ratio": 15.73,
+            "flat": true,
+            "font": 12,
+            "bold": false,
+            "disabled": false,
+            "label": "出货",
+            "kind": "TH",
+            "class": "ant-table-cell",
+            "b": [
+              409.2,
+              424.4,
+              120.5,
+              40
+            ]
+          },
+          {
+            "fg": "rgba(0, 0, 0, 0.88)",
+            "bg": [
+              247,
+              248,
+              250
+            ],
+            "alpha": 1,
+            "ratio": 15.73,
+            "flat": true,
+            "font": 12,
+            "bold": false,
+            "disabled": false,
+            "label": "数量",
+            "kind": "TH",
+            "class": "ant-table-cell",
+            "b": [
+              594.9,
+              622.4,
+              228,
+              40
+            ]
+          },
+          {
+            "fg": "rgba(0, 0, 0, 0.88)",
+            "bg": [
+              247,
+              248,
+              250
+            ],
+            "alpha": 1,
+            "ratio": 15.73,
+            "flat": true,
+            "font": 12,
+            "bold": false,
+            "disabled": false,
+            "label": "金额",
+            "kind": "TH",
+            "class": "ant-table-cell",
+            "b": [
+              822.9,
+              622.4,
+              416.1,
+              40
+            ]
+          },
+          {
+            "fg": "rgba(0, 0, 0, 0.88)",
+            "bg": [
+              247,
+              248,
+              250
+            ],
+            "alpha": 1,
+            "ratio": 15.73,
+            "flat": true,
+            "font": 12,
+            "bold": false,
+            "disabled": false,
+            "label": "伙伴类型",
+            "kind": "TH",
+            "class": "ant-table-cell",
+            "b": [
+              281,
+              1238.8,
+              603.8,
+              40
+            ]
+          }
+        ],
+        "groups": [
+          {
+            "cls": "panel-heading toolbar-heading",
+            "b": [
+              281,
+              195.4,
+              958,
+              40
+            ],
+            "controls": []
+          }
+        ],
+        "targets": [
+          {
+            "tag": "H1",
+            "cls": "",
+            "text": "经营总览",
+            "b": [
+              264,
+              26.6,
+              97.3,
+              32
+            ],
+            "overflow": 0
+          },
+          {
+            "tag": "DIV",
+            "cls": "panel-heading toolbar-heading",
+            "text": "出运利润明细",
+            "b": [
+              281,
+              195.4,
+              958,
+              40
+            ],
+            "overflow": 0
+          },
+          {
+            "tag": "DIV",
+            "cls": "panel-title",
+            "text": "出运利润明细",
+            "b": [
+              281,
+              195.4,
+              137.1,
+              26
+            ],
+            "overflow": 0
+          },
+          {
+            "tag": "H2",
+            "cls": "ant-typography css-xsuzon css-var-root",
+            "text": "出运利润明细",
+            "b": [
+              308,
+              195.4,
+              110.1,
+              26
+            ],
+            "overflow": 0
+          },
+          {
+            "tag": "DIV",
+            "cls": "panel-title",
+            "text": "分币种汇总",
+            "b": [
+              281,
+              383.4,
+              958,
+              26
+            ],
+            "overflow": 0
+          },
+          {
+            "tag": "H2",
+            "cls": "ant-typography css-xsuzon css-var-root",
+            "text": "分币种汇总",
+            "b": [
+              308,
+              383.4,
+              91.7,
+              26
+            ],
+            "overflow": 0
+          },
+          {
+            "tag": "DIV",
+            "cls": "panel-title",
+            "text": "开票和付款状态",
+            "b": [
+              281,
+              558.4,
+              958,
+              26
+            ],
+            "overflow": 0
+          },
+          {
+            "tag": "H2",
+            "cls": "ant-typography css-xsuzon css-var-root",
+            "text": "开票和付款状态",
+            "b": [
+              308,
+              558.4,
+              128.4,
+              26
+            ],
+            "overflow": 0
+          },
+          {
+            "tag": "DIV",
+            "cls": "panel-title",
+            "text": "合作伙伴费用入口",
+            "b": [
+              281,
+              1119.3,
+              958,
+              26
+            ],
+            "overflow": 0
+          },
+          {
+            "tag": "H2",
+            "cls": "ant-typography css-xsuzon css-var-root",
+            "text": "合作伙伴费用入口",
+            "b": [
+              308,
+              1119.3,
+              146.7,
+              26
+            ],
+            "overflow": 0
+          }
+        ],
+        "tables": [
+          {
+            "i": 0,
+            "head": [
+              "出货单",
+              "客户",
+              "状态",
+              "出货日期",
+              "计划出运",
+              "应收",
+              "应付",
+              "利润",
+              "利润率"
+            ],
+            "headerClips": [],
+            "rows": 1,
+            "first": "SP-DAEPEG QA261112 测试客户 已审批 2026-11-12 2026-11-25 USD 205.00 USD 0.00 USD 210.00 102.4%",
+            "last": "SP-DAEPEG QA261112 测试客户 已审批 2026-11-12 2026-11-25 USD 205.00 USD 0.00 USD 210.00 102.4%",
+            "b": [
+              281,
+              247.4,
+              958,
+              86
+            ],
+            "host": [
+              281,
+              248.4,
+              958,
+              85
+            ],
+            "tail": [
+              1385.2,
+              289.4,
+              95.8,
+              44
+            ],
+            "horizontal": [
+              0,
+              242
+            ],
+            "vertical": [
+              0,
+              0
+            ],
+            "page": "",
+            "empty": ""
+          },
+          {
+            "i": 1,
+            "head": [
+              "币种",
+              "出货",
+              "应收",
+              "利润",
+              "利润率"
+            ],
+            "headerClips": [],
+            "rows": 1,
+            "first": "USD 1 USD 205.00 USD 210.00 102.4%",
+            "last": "USD 1 USD 205.00 USD 210.00 102.4%",
+            "b": [
+              281,
+              423.4,
+              958,
+              85
+            ],
+            "host": [
+              281,
+              424.4,
+              958,
+              84
+            ],
+            "tail": [
+              1056.6,
+              464.4,
+              182.4,
+              44
+            ],
+            "horizontal": [
+              0,
+              0
+            ],
+            "vertical": [
+              0,
+              0
+            ],
+            "page": "",
+            "empty": ""
+          },
+          {
+            "i": 2,
+            "head": [
+              "状态",
+              "数量",
+              "金额"
+            ],
+            "headerClips": [],
+            "rows": 2,
+            "first": "草稿 2 CNY 0.00",
+            "last": "已收票 1 CNY 0.01",
+            "b": [
+              281,
+              621.4,
+              958,
+              129
+            ],
+            "host": [
+              281,
+              622.4,
+              958,
+              128
+            ],
+            "tail": [
+              822.9,
+              706.4,
+              416.1,
+              44
+            ],
+            "horizontal": [
+              0,
+              0
+            ],
+            "vertical": [
+              0,
+              0
+            ],
+            "page": "",
+            "empty": ""
+          },
+          {
+            "i": 3,
+            "head": [
+              "状态",
+              "数量",
+              "金额"
+            ],
+            "headerClips": [],
+            "rows": 0,
+            "first": "",
+            "last": "",
+            "b": [
+              281,
+              791.3,
+              958,
+              278
+            ],
+            "host": [
+              281,
+              792.3,
+              958,
+              277
+            ],
+            "tail": null,
+            "horizontal": [
+              0,
+              0
+            ],
+            "vertical": [
+              0,
+              0
+            ],
+            "page": "",
+            "empty": "暂无数据"
+          },
+          {
+            "i": 4,
+            "head": [
+              "伙伴类型",
+              "数量"
+            ],
+            "headerClips": [],
+            "rows": 1,
+            "first": "货代公司 3",
+            "last": "货代公司 3",
+            "b": [
+              281,
+              1237.8,
+              958,
+              85
+            ],
+            "host": [
+              281,
+              1238.8,
+              958,
+              84
+            ],
+            "tail": [
+              884.8,
+              1278.8,
+              354.2,
+              44
+            ],
+            "horizontal": [
+              0,
+              0
+            ],
+            "vertical": [
+              0,
+              0
+            ],
+            "page": "",
+            "empty": ""
+          }
+        ],
+        "combinations": [],
+        "scrolls": [],
+        "shot": "screenshots/finance-overview-list-1280.png"
+      },
+      {
+        "mode": "list",
+        "url": "http://localhost:8080/finance/overview",
+        "view": [
+          390,
+          844
+        ],
+        "heading": "经营总览",
+        "title": "",
+        "body": "业务模块 经营总览 62 出货单 1 应收金额 USD 205.00 应付成本 USD 0.00 预计利润 USD 210.00 开票通知 3 样品费用 0.00 出运利润明细 出货单 客户 状态 出货日期 计划出运 应收 应付 利润 利润率 出货单 客户 状态 出货日期 计划出运 应收 应付 利润 利润率 SP-DAEPEG QA261112 测试客户 已审批 2026-11-12 2026-11-25 USD 205.00 USD 0.00 USD 210.00 102.4% 分币种汇总 币种 出货 应收 利润 利润率 USD 1 USD 205.00 USD 210.00 102.4% 开票和付款状态 采购开票通知 状态 数量 金额 草稿 2 CNY 0.00 已收票 1 CNY 0.01 样品费用付款 状态 数量 金额 暂无数据 合作伙伴费用入口 合作伙伴 4 启用伙伴 3 待收税票金额 0.00 伙伴类型 数量 货代公司 3",
+        "mainWidth": 390,
+        "root": [
+          0,
+          68.7,
+          390,
+          1495.8
+        ],
+        "controls": [
+          {
+            "tag": "BUTTON",
+            "type": "button",
+            "label": "62",
+            "classes": "topbar-settings-button topbar-bell-button",
+            "disabled": false,
+            "b": [
+              288,
+              78.7,
+              44,
+              44
+            ],
+            "target": null,
+            "hit": true,
+            "clipped": false,
+            "inTable": false
+          },
+          {
+            "tag": "BUTTON",
+            "type": "button",
+            "label": "系统设置",
+            "classes": "topbar-settings-button",
+            "disabled": false,
+            "b": [
+              332,
+              78.7,
+              44,
+              44
+            ],
+            "target": null,
+            "hit": true,
+            "clipped": false,
+            "inTable": false
+          }
+        ],
+        "palette": [
+          {
+            "fg": "rgba(0, 0, 0, 0.88)",
+            "bg": [
+              247,
+              248,
+              250
+            ],
+            "alpha": 1,
+            "ratio": 15.73,
+            "flat": true,
+            "font": 12,
+            "bold": false,
+            "disabled": false,
+            "label": "出货单",
+            "kind": "TH",
+            "class": "ant-table-cell",
+            "b": [
+              31,
+              459.1,
+              145,
+              40
+            ]
+          },
+          {
+            "fg": "rgba(0, 0, 0, 0.88)",
+            "bg": [
+              247,
+              248,
+              250
+            ],
+            "alpha": 1,
+            "ratio": 15.73,
+            "flat": true,
+            "font": 12,
+            "bold": false,
+            "disabled": false,
+            "label": "客户",
+            "kind": "TH",
+            "class": "ant-table-cell",
+            "b": [
+              176,
+              459.1,
+              206.9,
+              40
+            ]
+          },
+          {
+            "fg": "rgba(0, 0, 0, 0.88)",
+            "bg": [
+              247,
+              248,
+              250
+            ],
+            "alpha": 1,
+            "ratio": 15.73,
+            "flat": true,
+            "font": 12,
+            "bold": false,
+            "disabled": false,
+            "label": "状态",
+            "kind": "TH",
+            "class": "ant-table-cell",
+            "b": [
+              382.8,
+              459.1,
+              90,
+              40
+            ]
+          },
+          {
+            "fg": "rgba(0, 0, 0, 0.88)",
+            "bg": [
+              247,
+              248,
+              250
+            ],
+            "alpha": 1,
+            "ratio": 15.73,
+            "flat": true,
+            "font": 12,
+            "bold": false,
+            "disabled": false,
+            "label": "出货日期",
+            "kind": "TH",
+            "class": "ant-table-cell",
+            "b": [
+              472.8,
+              459.1,
+              133.7,
+              40
+            ]
+          },
+          {
+            "fg": "rgba(0, 0, 0, 0.88)",
+            "bg": [
+              247,
+              248,
+              250
+            ],
+            "alpha": 1,
+            "ratio": 15.73,
+            "flat": true,
+            "font": 12,
+            "bold": false,
+            "disabled": false,
+            "label": "计划出运",
+            "kind": "TH",
+            "class": "ant-table-cell",
+            "b": [
+              606.5,
+              459.1,
+              136.8,
+              40
+            ]
+          },
+          {
+            "fg": "rgba(0, 0, 0, 0.88)",
+            "bg": [
+              247,
+              248,
+              250
+            ],
+            "alpha": 1,
+            "ratio": 15.73,
+            "flat": true,
+            "font": 12,
+            "bold": false,
+            "disabled": false,
+            "label": "应收",
+            "kind": "TH",
+            "class": "ant-table-cell",
+            "b": [
+              743.4,
+              459.1,
+              139.9,
+              40
+            ]
+          },
+          {
+            "fg": "rgba(0, 0, 0, 0.88)",
+            "bg": [
+              247,
+              248,
+              250
+            ],
+            "alpha": 1,
+            "ratio": 15.73,
+            "flat": true,
+            "font": 12,
+            "bold": false,
+            "disabled": false,
+            "label": "应付",
+            "kind": "TH",
+            "class": "ant-table-cell",
+            "b": [
+              883.3,
+              459.1,
+              115.2,
+              40
+            ]
+          },
+          {
+            "fg": "rgba(0, 0, 0, 0.88)",
+            "bg": [
+              247,
+              248,
+              250
+            ],
+            "alpha": 1,
+            "ratio": 15.73,
+            "flat": true,
+            "font": 12,
+            "bold": false,
+            "disabled": false,
+            "label": "利润",
+            "kind": "TH",
+            "class": "ant-table-cell",
+            "b": [
+              998.5,
+              459.1,
+              136.7,
+              40
+            ]
+          },
+          {
+            "fg": "rgba(0, 0, 0, 0.88)",
+            "bg": [
+              247,
+              248,
+              250
+            ],
+            "alpha": 1,
+            "ratio": 15.73,
+            "flat": true,
+            "font": 12,
+            "bold": false,
+            "disabled": false,
+            "label": "利润率",
+            "kind": "TH",
+            "class": "ant-table-cell",
+            "b": [
+              1135.2,
+              459.1,
+              95.8,
+              40
+            ]
+          },
+          {
+            "fg": "rgba(0, 0, 0, 0.88)",
+            "bg": [
+              247,
+              248,
+              250
+            ],
+            "alpha": 1,
+            "ratio": 15.73,
+            "flat": true,
+            "font": 12,
+            "bold": false,
+            "disabled": false,
+            "label": "币种",
+            "kind": "TH",
+            "class": "ant-table-cell",
+            "b": [
+              31,
+              635.1,
+              43.9,
+              40
+            ]
+          },
+          {
+            "fg": "rgba(0, 0, 0, 0.88)",
+            "bg": [
+              247,
+              248,
+              250
+            ],
+            "alpha": 1,
+            "ratio": 15.73,
+            "flat": true,
+            "font": 12,
+            "bold": false,
+            "disabled": false,
+            "label": "出货",
+            "kind": "TH",
+            "class": "ant-table-cell",
+            "b": [
+              74.9,
+              635.1,
+              41.3,
+              40
+            ]
+          },
+          {
+            "fg": "rgba(0, 0, 0, 0.88)",
+            "bg": [
+              247,
+              248,
+              250
+            ],
+            "alpha": 1,
+            "ratio": 15.73,
+            "flat": true,
+            "font": 12,
+            "bold": false,
+            "disabled": false,
+            "label": "数量",
+            "kind": "TH",
+            "class": "ant-table-cell",
+            "b": [
+              138.5,
+              833,
+              78.1,
+              40
+            ]
+          },
+          {
+            "fg": "rgba(0, 0, 0, 0.88)",
+            "bg": [
+              247,
+              248,
+              250
+            ],
+            "alpha": 1,
+            "ratio": 15.73,
+            "flat": true,
+            "font": 12,
+            "bold": false,
+            "disabled": false,
+            "label": "金额",
+            "kind": "TH",
+            "class": "ant-table-cell",
+            "b": [
+              216.5,
+              833,
+              142.5,
+              40
+            ]
+          },
+          {
+            "fg": "rgba(0, 0, 0, 0.88)",
+            "bg": [
+              247,
+              248,
+              250
+            ],
+            "alpha": 1,
+            "ratio": 15.73,
+            "flat": true,
+            "font": 12,
+            "bold": false,
+            "disabled": false,
+            "label": "伙伴类型",
+            "kind": "TH",
+            "class": "ant-table-cell",
+            "b": [
+              31,
+              1449.5,
+              206.7,
+              40
+            ]
+          }
+        ],
+        "groups": [
+          {
+            "cls": "panel-heading toolbar-heading",
+            "b": [
+              31,
+              406.1,
+              328,
+              40
+            ],
+            "controls": []
+          }
+        ],
+        "targets": [
+          {
+            "tag": "H1",
+            "cls": "",
+            "text": "经营总览",
+            "b": [
+              14,
+              94,
+              81.5,
+              28
+            ],
+            "overflow": 0
+          },
+          {
+            "tag": "DIV",
+            "cls": "panel-heading toolbar-heading",
+            "text": "出运利润明细",
+            "b": [
+              31,
+              406.1,
+              328,
+              40
+            ],
+            "overflow": 0
+          },
+          {
+            "tag": "DIV",
+            "cls": "panel-title",
+            "text": "出运利润明细",
+            "b": [
+              31,
+              406.1,
+              137.1,
+              26
+            ],
+            "overflow": 0
+          },
+          {
+            "tag": "H2",
+            "cls": "ant-typography css-xsuzon css-var-root",
+            "text": "出运利润明细",
+            "b": [
+              58,
+              406.1,
+              110.1,
+              26
+            ],
+            "overflow": 0
+          },
+          {
+            "tag": "DIV",
+            "cls": "panel-title",
+            "text": "分币种汇总",
+            "b": [
+              31,
+              594.1,
+              328,
+              26
+            ],
+            "overflow": 0
+          },
+          {
+            "tag": "H2",
+            "cls": "ant-typography css-xsuzon css-var-root",
+            "text": "分币种汇总",
+            "b": [
+              58,
+              594.1,
+              91.7,
+              26
+            ],
+            "overflow": 0
+          },
+          {
+            "tag": "DIV",
+            "cls": "panel-title",
+            "text": "开票和付款状态",
+            "b": [
+              31,
+              769.1,
+              328,
+              26
+            ],
+            "overflow": 0
+          },
+          {
+            "tag": "H2",
+            "cls": "ant-typography css-xsuzon css-var-root",
+            "text": "开票和付款状态",
+            "b": [
+              58,
+              769.1,
+              128.4,
+              26
+            ],
+            "overflow": 0
+          },
+          {
+            "tag": "DIV",
+            "cls": "panel-title",
+            "text": "合作伙伴费用入口",
+            "b": [
+              31,
+              1330,
+              328,
+              26
+            ],
+            "overflow": 0
+          },
+          {
+            "tag": "H2",
+            "cls": "ant-typography css-xsuzon css-var-root",
+            "text": "合作伙伴费用入口",
+            "b": [
+              58,
+              1330,
+              146.7,
+              26
+            ],
+            "overflow": 0
+          }
+        ],
+        "tables": [
+          {
+            "i": 0,
+            "head": [
+              "出货单",
+              "客户",
+              "状态",
+              "出货日期",
+              "计划出运",
+              "应收",
+              "应付",
+              "利润",
+              "利润率"
+            ],
+            "headerClips": [],
+            "rows": 1,
+            "first": "SP-DAEPEG QA261112 测试客户 已审批 2026-11-12 2026-11-25 USD 205.00 USD 0.00 USD 210.00 102.4%",
+            "last": "SP-DAEPEG QA261112 测试客户 已审批 2026-11-12 2026-11-25 USD 205.00 USD 0.00 USD 210.00 102.4%",
+            "b": [
+              31,
+              458.1,
+              328,
+              86
+            ],
+            "host": [
+              31,
+              459.1,
+              328,
+              85
+            ],
+            "tail": [
+              1135.2,
+              500.1,
+              95.8,
+              44
+            ],
+            "horizontal": [
+              0,
+              872
+            ],
+            "vertical": [
+              0,
+              0
+            ],
+            "page": "",
+            "empty": ""
+          },
+          {
+            "i": 1,
+            "head": [
+              "币种",
+              "出货",
+              "应收",
+              "利润",
+              "利润率"
+            ],
+            "headerClips": [],
+            "rows": 1,
+            "first": "USD 1 USD 205.00 USD 210.00 102.4%",
+            "last": "USD 1 USD 205.00 USD 210.00 102.4%",
+            "b": [
+              31,
+              634.1,
+              328,
+              85
+            ],
+            "host": [
+              31,
+              635.1,
+              328,
+              84
+            ],
+            "tail": [
+              296.5,
+              675.1,
+              62.5,
+              44
+            ],
+            "horizontal": [
+              0,
+              0
+            ],
+            "vertical": [
+              0,
+              0
+            ],
+            "page": "",
+            "empty": ""
+          },
+          {
+            "i": 2,
+            "head": [
+              "状态",
+              "数量",
+              "金额"
+            ],
+            "headerClips": [],
+            "rows": 2,
+            "first": "草稿 2 CNY 0.00",
+            "last": "已收票 1 CNY 0.01",
+            "b": [
+              31,
+              832,
+              328,
+              129
+            ],
+            "host": [
+              31,
+              833,
+              328,
+              128
+            ],
+            "tail": [
+              216.5,
+              917,
+              142.5,
+              44
+            ],
+            "horizontal": [
+              0,
+              0
+            ],
+            "vertical": [
+              0,
+              0
+            ],
+            "page": "",
+            "empty": ""
+          },
+          {
+            "i": 3,
+            "head": [
+              "状态",
+              "数量",
+              "金额"
+            ],
+            "headerClips": [],
+            "rows": 0,
+            "first": "",
+            "last": "",
+            "b": [
+              31,
+              1002,
+              328,
+              278
+            ],
+            "host": [
+              31,
+              1003,
+              328,
+              277
+            ],
+            "tail": null,
+            "horizontal": [
+              0,
+              0
+            ],
+            "vertical": [
+              0,
+              0
+            ],
+            "page": "",
+            "empty": "暂无数据"
+          },
+          {
+            "i": 4,
+            "head": [
+              "伙伴类型",
+              "数量"
+            ],
+            "headerClips": [],
+            "rows": 1,
+            "first": "货代公司 3",
+            "last": "货代公司 3",
+            "b": [
+              31,
+              1448.5,
+              328,
+              85
+            ],
+            "host": [
+              31,
+              1449.5,
+              328,
+              84
+            ],
+            "tail": [
+              237.7,
+              1489.5,
+              121.3,
+              44
+            ],
+            "horizontal": [
+              0,
+              0
+            ],
+            "vertical": [
+              0,
+              0
+            ],
+            "page": "",
+            "empty": ""
+          }
+        ],
+        "combinations": [],
+        "scrolls": [],
+        "shot": "screenshots/finance-overview-list-390.png"
+      }
+    ],
+    "errors": []
+  },
+  {
+    "route": "/masterdata/suppliers",
+    "build": "index-BwXFwN9I.js",
+    "contrast": [
+      {
+        "name": "主要联系人",
+        "fg": "rgb(212, 136, 6)",
+        "background": "rgb(255, 251, 230)",
+        "ratio": 2.76,
+        "disabled": false,
+        "alpha": 1,
+        "screen": [
+          1440,
+          900
+        ],
+        "shot": "screenshots/masterdata-suppliers-contrast-1440.png"
+      },
+      {
+        "name": "主要联系人",
+        "fg": "rgb(212, 136, 6)",
+        "background": "rgb(255, 251, 230)",
+        "ratio": 2.76,
+        "disabled": false,
+        "alpha": 1,
+        "screen": [
+          1280,
+          720
+        ],
+        "shot": "screenshots/masterdata-suppliers-contrast-1280.png"
+      },
+      {
+        "name": "主要联系人",
+        "fg": "rgb(212, 136, 6)",
+        "background": "rgb(255, 251, 230)",
+        "ratio": 2.76,
+        "disabled": false,
+        "alpha": 1,
+        "screen": [
+          390,
+          844
+        ],
+        "shot": "screenshots/masterdata-suppliers-contrast-390.png"
+      }
+    ],
+    "details": [
+      {
+        "code": "UIQA-20261117-05-S01",
+        "status": "停用",
+        "views": [
+          {
+            "screen": [
+              1440,
+              900
+            ],
+            "matched": true,
+            "excerpt": "业务模块 供应商资料 62 供应商 3 启用 2 联系人 4 有信用资料 3 供应商资料 返回列表 新增联系人 编辑资料 停用 U UIQA-20261117-05-S01 UIQA全量验收停用供应商样本 UIQA Inactive Supplier Test Record 停用 国家/地区 CN 地址 UIQA测试资料，非真实地址 网站 未维护 信用等级 A 授信额度 0.00 USD 账期 未维护 风险备注 无 负责人 系统管理员 联系人 UIQA测试联系人 未填写职务 uiqa-supplier@example.invalid 未填写电话 主要联系人 编 辑 删 除 UIQA-20261117-05-S01 联系人二 UIQA S01 职务已更新 uiqa-s01-02@example.invalid 00000000002 编 辑 删 除 业务记录 来源 编号 摘要 金额 时间 暂无数据",
+            "shot": "screenshots/masterdata-suppliers-state-UIQA-20261117-05-S01-1440.png"
+          },
+          {
+            "screen": [
+              1280,
+              720
+            ],
+            "matched": true,
+            "excerpt": "业务模块 供应商资料 62 供应商 3 启用 2 联系人 4 有信用资料 3 供应商资料 返回列表 新增联系人 编辑资料 停用 U UIQA-20261117-05-S01 UIQA全量验收停用供应商样本 UIQA Inactive Supplier Test Record 停用 国家/地区 CN 地址 UIQA测试资料，非真实地址 网站 未维护 信用等级 A 授信额度 0.00 USD 账期 未维护 风险备注 无 负责人 系统管理员 联系人 UIQA测试联系人 未填写职务 uiqa-supplier@example.invalid 未填写电话 主要联系人 编 辑 删 除 UIQA-20261117-05-S01 联系人二 UIQA S01 职务已更新 uiqa-s01-02@example.invalid 00000000002 编 辑 删 除 业务记录 来源 编号 摘要 金额 时间 暂无数据",
+            "shot": "screenshots/masterdata-suppliers-state-UIQA-20261117-05-S01-1280.png"
+          },
+          {
+            "screen": [
+              390,
+              844
+            ],
+            "matched": true,
+            "excerpt": "业务模块 供应商资料 62 供应商 3 启用 2 联系人 4 有信用资料 3 供应商资料 返回列表 新增联系人 编辑资料 停用 U UIQA-20261117-05-S01 UIQA全量验收停用供应商样本 UIQA Inactive Supplier Test Record 停用 国家/地区 CN 地址 UIQA测试资料，非真实地址 网站 未维护 信用等级 A 授信额度 0.00 USD 账期 未维护 风险备注 无 负责人 系统管理员 联系人 UIQA测试联系人 未填写职务 uiqa-supplier@example.invalid 未填写电话 主要联系人 编 辑 删 除 UIQA-20261117-05-S01 联系人二 UIQA S01 职务已更新 uiqa-s01-02@example.invalid 00000000002 编 辑 删 除 业务记录 来源 编号 摘要 金额 时间 暂无数据",
+            "shot": "screenshots/masterdata-suppliers-state-UIQA-20261117-05-S01-390.png"
+          }
+        ]
+      }
+    ],
+    "views": [],
+    "errors": []
+  },
+  {
+    "route": "/masterdata/customers",
+    "build": "index-BwXFwN9I.js",
+    "contrast": [
+      {
+        "name": "主要联系人",
+        "fg": "rgb(212, 136, 6)",
+        "background": "rgb(255, 251, 230)",
+        "ratio": 2.76,
+        "disabled": false,
+        "alpha": 1,
+        "screen": [
+          1440,
+          900
+        ],
+        "shot": "screenshots/masterdata-customers-contrast-1440.png"
+      },
+      {
+        "name": "主要联系人",
+        "fg": "rgb(212, 136, 6)",
+        "background": "rgb(255, 251, 230)",
+        "ratio": 2.76,
+        "disabled": false,
+        "alpha": 1,
+        "screen": [
+          1280,
+          720
+        ],
+        "shot": "screenshots/masterdata-customers-contrast-1280.png"
+      },
+      {
+        "name": "主要联系人",
+        "fg": "rgb(212, 136, 6)",
+        "background": "rgb(255, 251, 230)",
+        "ratio": 2.76,
+        "disabled": false,
+        "alpha": 1,
+        "screen": [
+          390,
+          844
+        ],
+        "shot": "screenshots/masterdata-customers-contrast-390.png"
+      }
+    ],
+    "details": [
+      {
+        "code": "UIQA-20261117-05-C01",
+        "status": "停用",
+        "views": [
+          {
+            "screen": [
+              1440,
+              900
+            ],
+            "matched": true,
+            "excerpt": "业务模块 客户资料和订单要求 62 客户 4 启用 3 联系人 4 有信用资料 4 客户资料 返回列表 新增联系人 编辑资料 停用 U UIQA-20261117-05-C01 UIQA全量验收停用客户样本 UIQA Inactive P03 Test Record 停用 国家/地区 CN 地址 UIQA测试资料，非真实地址 网站 未维护 信用等级 A 授信额度 0.00 USD 账期 未维护 风险备注 无 负责人 系统管理员 联系人 UIQA测试联系人 未填写职务 uiqa-p03@example.invalid 未填写电话 主要联系人 编 辑 删 除 UIQA-20261117-05-C01 联系人二 UIQA C01 职务已更新 uiqa-c01-02@example.invalid 00000000002 编 辑 删 除 业务记录 来源 编号 摘要 金额 时间 暂无数据",
+            "shot": "screenshots/masterdata-customers-state-UIQA-20261117-05-C01-1440.png"
+          },
+          {
+            "screen": [
+              1280,
+              720
+            ],
+            "matched": true,
+            "excerpt": "业务模块 客户资料和订单要求 62 客户 4 启用 3 联系人 4 有信用资料 4 客户资料 返回列表 新增联系人 编辑资料 停用 U UIQA-20261117-05-C01 UIQA全量验收停用客户样本 UIQA Inactive P03 Test Record 停用 国家/地区 CN 地址 UIQA测试资料，非真实地址 网站 未维护 信用等级 A 授信额度 0.00 USD 账期 未维护 风险备注 无 负责人 系统管理员 联系人 UIQA测试联系人 未填写职务 uiqa-p03@example.invalid 未填写电话 主要联系人 编 辑 删 除 UIQA-20261117-05-C01 联系人二 UIQA C01 职务已更新 uiqa-c01-02@example.invalid 00000000002 编 辑 删 除 业务记录 来源 编号 摘要 金额 时间 暂无数据",
+            "shot": "screenshots/masterdata-customers-state-UIQA-20261117-05-C01-1280.png"
+          },
+          {
+            "screen": [
+              390,
+              844
+            ],
+            "matched": true,
+            "excerpt": "业务模块 客户资料和订单要求 62 客户 4 启用 3 联系人 4 有信用资料 4 客户资料 返回列表 新增联系人 编辑资料 停用 U UIQA-20261117-05-C01 UIQA全量验收停用客户样本 UIQA Inactive P03 Test Record 停用 国家/地区 CN 地址 UIQA测试资料，非真实地址 网站 未维护 信用等级 A 授信额度 0.00 USD 账期 未维护 风险备注 无 负责人 系统管理员 联系人 UIQA测试联系人 未填写职务 uiqa-p03@example.invalid 未填写电话 主要联系人 编 辑 删 除 UIQA-20261117-05-C01 联系人二 UIQA C01 职务已更新 uiqa-c01-02@example.invalid 00000000002 编 辑 删 除 业务记录 来源 编号 摘要 金额 时间 暂无数据",
+            "shot": "screenshots/masterdata-customers-state-UIQA-20261117-05-C01-390.png"
+          }
+        ]
+      }
+    ],
+    "views": [],
+    "errors": []
+  },
+  {
+    "route": "/masterdata/partners",
+    "build": "index-BwXFwN9I.js",
+    "contrast": [
+      {
+        "name": "主要联系人",
+        "fg": "rgb(212, 136, 6)",
+        "background": "rgb(255, 251, 230)",
+        "ratio": 2.76,
+        "disabled": false,
+        "alpha": 1,
+        "screen": [
+          1440,
+          900
+        ],
+        "shot": "screenshots/masterdata-partners-contrast-1440.png"
+      },
+      {
+        "name": "主要联系人",
+        "fg": "rgb(212, 136, 6)",
+        "background": "rgb(255, 251, 230)",
+        "ratio": 2.76,
+        "disabled": false,
+        "alpha": 1,
+        "screen": [
+          1280,
+          720
+        ],
+        "shot": "screenshots/masterdata-partners-contrast-1280.png"
+      },
+      {
+        "name": "主要联系人",
+        "fg": "rgb(212, 136, 6)",
+        "background": "rgb(255, 251, 230)",
+        "ratio": 2.76,
+        "disabled": false,
+        "alpha": 1,
+        "screen": [
+          390,
+          844
+        ],
+        "shot": "screenshots/masterdata-partners-contrast-390.png"
+      }
+    ],
+    "details": [
+      {
+        "code": "UIQA-20261117-05-B01",
+        "status": "停用",
+        "views": [
+          {
+            "screen": [
+              1440,
+              900
+            ],
+            "matched": true,
+            "excerpt": "业务模块 合作伙伴 62 合作伙伴 4 启用 3 联系人 3 类型数 2 合作伙伴 返回列表 新增联系人 编辑资料 停用 U UIQA-20261117-05-B01 UIQA全量验收停用合作伙伴样本 UIQA Inactive P04 Test Record 停用 国家/地区 CN 地址 UIQA测试资料，非真实地址 网站 未维护 伙伴类型 保险公司 负责人 系统管理员 联系人 UIQA测试联系人 未填写职务 uiqa-p04@example.invalid 未填写电话 主要联系人 编 辑 删 除 UIQA-20261117-05-B01 联系人二 UIQA B01 职务已更新 uiqa-b01-02@example.invalid 00000000002 编 辑 删 除 费用记录 来源 编号 摘要 金额 时间 暂无数据",
+            "shot": "screenshots/masterdata-partners-state-UIQA-20261117-05-B01-1440.png"
+          },
+          {
+            "screen": [
+              1280,
+              720
+            ],
+            "matched": true,
+            "excerpt": "业务模块 合作伙伴 62 合作伙伴 4 启用 3 联系人 3 类型数 2 合作伙伴 返回列表 新增联系人 编辑资料 停用 U UIQA-20261117-05-B01 UIQA全量验收停用合作伙伴样本 UIQA Inactive P04 Test Record 停用 国家/地区 CN 地址 UIQA测试资料，非真实地址 网站 未维护 伙伴类型 保险公司 负责人 系统管理员 联系人 UIQA测试联系人 未填写职务 uiqa-p04@example.invalid 未填写电话 主要联系人 编 辑 删 除 UIQA-20261117-05-B01 联系人二 UIQA B01 职务已更新 uiqa-b01-02@example.invalid 00000000002 编 辑 删 除 费用记录 来源 编号 摘要 金额 时间 暂无数据",
+            "shot": "screenshots/masterdata-partners-state-UIQA-20261117-05-B01-1280.png"
+          },
+          {
+            "screen": [
+              390,
+              844
+            ],
+            "matched": true,
+            "excerpt": "业务模块 合作伙伴 62 合作伙伴 4 启用 3 联系人 3 类型数 2 合作伙伴 返回列表 新增联系人 编辑资料 停用 U UIQA-20261117-05-B01 UIQA全量验收停用合作伙伴样本 UIQA Inactive P04 Test Record 停用 国家/地区 CN 地址 UIQA测试资料，非真实地址 网站 未维护 伙伴类型 保险公司 负责人 系统管理员 联系人 UIQA测试联系人 未填写职务 uiqa-p04@example.invalid 未填写电话 主要联系人 编 辑 删 除 UIQA-20261117-05-B01 联系人二 UIQA B01 职务已更新 uiqa-b01-02@example.invalid 00000000002 编 辑 删 除 费用记录 来源 编号 摘要 金额 时间 暂无数据",
+            "shot": "screenshots/masterdata-partners-state-UIQA-20261117-05-B01-390.png"
+          }
+        ]
+      }
+    ],
+    "views": [],
+    "errors": []
+  },
+  {
+    "route": "/masterdata/document-parties",
+    "build": "index-BwXFwN9I.js",
+    "contrast": [],
+    "details": [
+      {
+        "code": "UIQA-20261117-05-D01",
+        "status": "停用",
+        "views": [
+          {
+            "screen": [
+              1440,
+              900
+            ],
+            "matched": true,
+            "excerpt": "业务模块 单证资料 62 单证资料 3 默认资料 1 收货人 2 开证行 0 单证资料明细 返回列表 编辑资料 停用 U UIQA-20261117-05-D01 UIQA全量验收通知人 通知人 停用 关联客户 QA261112 测试客户 国家/地区 CN 联系人 UIQA单证联系人 联系方式 uiqa-d01@example.invalid 地址 UIQA测试地址，非真实地址 税号 未维护 备注 UIQA全量验收专用，不用于真实业务单证。 负责人 系统管理员 银行资料 银行名称 未维护 SWIFT 未维护 账号 未维护",
+            "shot": "screenshots/masterdata-document-parties-state-UIQA-20261117-05-D01-1440.png"
+          },
+          {
+            "screen": [
+              1280,
+              720
+            ],
+            "matched": true,
+            "excerpt": "业务模块 单证资料 62 单证资料 3 默认资料 1 收货人 2 开证行 0 单证资料明细 返回列表 编辑资料 停用 U UIQA-20261117-05-D01 UIQA全量验收通知人 通知人 停用 关联客户 QA261112 测试客户 国家/地区 CN 联系人 UIQA单证联系人 联系方式 uiqa-d01@example.invalid 地址 UIQA测试地址，非真实地址 税号 未维护 备注 UIQA全量验收专用，不用于真实业务单证。 负责人 系统管理员 银行资料 银行名称 未维护 SWIFT 未维护 账号 未维护",
+            "shot": "screenshots/masterdata-document-parties-state-UIQA-20261117-05-D01-1280.png"
+          },
+          {
+            "screen": [
+              390,
+              844
+            ],
+            "matched": true,
+            "excerpt": "业务模块 单证资料 62 单证资料 3 默认资料 1 收货人 2 开证行 0 单证资料明细 返回列表 编辑资料 停用 U UIQA-20261117-05-D01 UIQA全量验收通知人 通知人 停用 关联客户 QA261112 测试客户 国家/地区 CN 联系人 UIQA单证联系人 联系方式 uiqa-d01@example.invalid 地址 UIQA测试地址，非真实地址 税号 未维护 备注 UIQA全量验收专用，不用于真实业务单证。 负责人 系统管理员 银行资料 银行名称 未维护 SWIFT 未维护 账号 未维护",
+            "shot": "screenshots/masterdata-document-parties-state-UIQA-20261117-05-D01-390.png"
+          }
+        ]
+      }
+    ],
+    "views": [],
+    "errors": []
+  },
+  {
+    "route": "/sales/contracts",
+    "build": "index-BwXFwN9I.js",
+    "contrast": [],
+    "details": [
+      {
+        "code": "EC-F8D7RX",
+        "status": "已审批",
+        "views": [
+          {
+            "screen": [
+              1440,
+              900
+            ],
+            "matched": true,
+            "excerpt": "业务模块 出口合同 62 合同数 2 待审批 0 已审批 1 合同金额 USD 562.50 预收款 USD 0.00 合同明细 EC-F8D7RX 返回列表 状态/回签 已审批 / 未回签 客户 QA261112 测试客户 业务员 系统管理员 贸易条款 FOB Ningbo 付款条款 30% deposit,70% before shipment 合同金额 USD 512.50 已采购/已出货 0 / 20 来源报价 未关联 合同备注 QA261112 全流程测试出口合同 载入编辑 提交审批 审批通过 导出 PDF 打印单据 作废合同 客户回签 回签人 回签日期 回签方式 回签文件号 回签备注 登记回签 预收款 水单号 收款日期 金额 付款方 收款备注 关联预收款 商品编号 商品名称 条形码 规格 型号 数量 销售单价 金额 已采购 已出货 商品编号 商品名称 条形码 规格 型号 数量 销售单价 金额 已采购 已出货 QA261112-P01 QA261112 验收测试围巾 - - - 50 pcs USD 10.25 USD 512.50 0 20 暂无商品图片 未采购数量 50 ",
+            "shot": "screenshots/sales-contracts-state-EC-F8D7RX-1440.png"
+          },
+          {
+            "screen": [
+              1280,
+              720
+            ],
+            "matched": true,
+            "excerpt": "业务模块 出口合同 62 合同数 2 待审批 0 已审批 1 合同金额 USD 562.50 预收款 USD 0.00 合同明细 EC-F8D7RX 返回列表 状态/回签 已审批 / 未回签 客户 QA261112 测试客户 业务员 系统管理员 贸易条款 FOB Ningbo 付款条款 30% deposit,70% before shipment 合同金额 USD 512.50 已采购/已出货 0 / 20 来源报价 未关联 合同备注 QA261112 全流程测试出口合同 载入编辑 提交审批 审批通过 导出 PDF 打印单据 作废合同 客户回签 回签人 回签日期 回签方式 回签文件号 回签备注 登记回签 预收款 水单号 收款日期 金额 付款方 收款备注 关联预收款 商品编号 商品名称 条形码 规格 型号 数量 销售单价 金额 已采购 已出货 商品编号 商品名称 条形码 规格 型号 数量 销售单价 金额 已采购 已出货 QA261112-P01 QA261112 验收测试围巾 - - - 50 pcs USD 10.25 USD 512.50 0 20 暂无商品图片 未采购数量 50 ",
+            "shot": "screenshots/sales-contracts-state-EC-F8D7RX-1280.png"
+          },
+          {
+            "screen": [
+              390,
+              844
+            ],
+            "matched": true,
+            "excerpt": "业务模块 出口合同 62 合同数 2 待审批 0 已审批 1 合同金额 USD 562.50 预收款 USD 0.00 合同明细 EC-F8D7RX 返回列表 状态/回签 已审批 / 未回签 客户 QA261112 测试客户 业务员 系统管理员 贸易条款 FOB Ningbo 付款条款 30% deposit,70% before shipment 合同金额 USD 512.50 已采购/已出货 0 / 20 来源报价 未关联 合同备注 QA261112 全流程测试出口合同 载入编辑 提交审批 审批通过 导出 PDF 打印单据 作废合同 客户回签 回签人 回签日期 回签方式 回签文件号 回签备注 登记回签 预收款 水单号 收款日期 金额 付款方 收款备注 关联预收款 商品编号 商品名称 条形码 规格 型号 数量 销售单价 金额 已采购 已出货 商品编号 商品名称 条形码 规格 型号 数量 销售单价 金额 已采购 已出货 QA261112-P01 QA261112 验收测试围巾 - - - 50 pcs USD 10.25 USD 512.50 0 20 暂无商品图片 未采购数量 50 ",
+            "shot": "screenshots/sales-contracts-state-EC-F8D7RX-390.png"
+          }
+        ]
+      }
+    ],
+    "views": [],
+    "errors": []
+  },
+  {
+    "route": "/masterdata/products",
+    "build": "index-BwXFwN9I.js",
+    "contrast": [
+      {
+        "name": "添加图片",
+        "fg": "rgb(95, 104, 117)",
+        "background": "rgb(226, 230, 243)",
+        "ratio": 4.52,
+        "disabled": false,
+        "alpha": 1,
+        "screen": [
+          1440,
+          900
+        ],
+        "shot": "screenshots/masterdata-products-contrast-1440.png"
+      },
+      {
+        "name": "添加图片",
+        "fg": "rgb(95, 104, 117)",
+        "background": "rgb(226, 230, 243)",
+        "ratio": 4.52,
+        "disabled": false,
+        "alpha": 1,
+        "screen": [
+          1280,
+          720
+        ],
+        "shot": "screenshots/masterdata-products-contrast-1280.png"
+      },
+      {
+        "name": "添加图片",
+        "fg": "rgb(95, 104, 117)",
+        "background": "rgb(226, 230, 243)",
+        "ratio": 4.52,
+        "disabled": false,
+        "alpha": 1,
+        "screen": [
+          390,
+          844
+        ],
+        "shot": "screenshots/masterdata-products-contrast-390.png"
+      }
+    ],
+    "details": [],
+    "views": [],
+    "errors": []
+  },
+  {
+    "route": "/warehouse/stocktakes",
+    "build": "index-BwXFwN9I.js",
+    "contrast": [
+      {
+        "name": "实盘数",
+        "fg": "rgba(0, 0, 0, 0.25)",
+        "background": "rgb(255, 255, 255)",
+        "ratio": 1.84,
+        "disabled": false,
+        "alpha": 0.25,
+        "screen": [
+          1440,
+          900
+        ],
+        "shot": "screenshots/warehouse-stocktakes-contrast-1440.png"
+      },
+      {
+        "name": "实盘数",
+        "fg": "rgba(0, 0, 0, 0.25)",
+        "background": "rgb(255, 255, 255)",
+        "ratio": 1.84,
+        "disabled": false,
+        "alpha": 0.25,
+        "screen": [
+          1280,
+          720
+        ],
+        "shot": "screenshots/warehouse-stocktakes-contrast-1280.png"
+      },
+      {
+        "name": "实盘数",
+        "fg": "rgba(0, 0, 0, 0.25)",
+        "background": "rgb(255, 255, 255)",
+        "ratio": 1.84,
+        "disabled": false,
+        "alpha": 0.25,
+        "screen": [
+          390,
+          844
+        ],
+        "shot": "screenshots/warehouse-stocktakes-contrast-390.png"
+      }
+    ],
+    "details": [],
+    "views": [],
+    "errors": []
+  },
+  {
+    "route": "/organization/users",
+    "build": "index-BwXFwN9I.js",
+    "contrast": [
+      {
+        "name": "暂无英文名称或单证抬头",
+        "fg": "rgb(140, 143, 156)",
+        "background": "rgb(254, 253, 251)",
+        "ratio": 3.16,
+        "disabled": false,
+        "alpha": 1,
+        "screen": [
+          1440,
+          900
+        ],
+        "shot": "screenshots/organization-users-contrast-1440.png"
+      },
+      {
+        "name": "暂无英文名称或单证抬头",
+        "fg": "rgb(140, 143, 156)",
+        "background": "rgb(254, 253, 251)",
+        "ratio": 3.16,
+        "disabled": false,
+        "alpha": 1,
+        "screen": [
+          1280,
+          720
+        ],
+        "shot": "screenshots/organization-users-contrast-1280.png"
+      },
+      {
+        "name": "暂无英文名称或单证抬头",
+        "fg": "rgb(140, 143, 156)",
+        "background": "rgb(254, 253, 251)",
+        "ratio": 3.16,
+        "disabled": false,
+        "alpha": 1,
+        "screen": [
+          390,
+          844
+        ],
+        "shot": "screenshots/organization-users-contrast-390.png"
+      }
+    ],
+    "details": [],
+    "views": [],
+    "errors": []
+  }
+]

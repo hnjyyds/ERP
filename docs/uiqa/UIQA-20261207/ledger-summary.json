@@ -7,10 +7,10 @@
   "pages_accepted": 0,
   "check_count": 2016,
   "results": {
-    "通过": 315,
+    "通过": 396,
     "失败": 0,
-    "不适用": 328,
-    "未测": 1373
+    "不适用": 335,
+    "未测": 1285
   },
   "business_writes": 2,
   "browser_blocker": null,
@@ -18,8 +18,8 @@
   "space": 5,
   "business_write_note": "累计误新增1条快捷入口，经用户明确授权删除1条；2026-12-09刷新确认该配置净变化0。保留事故记录，不能称无写入。",
   "login_verified_at": "2026-12-10",
-  "observed_bundle_after_login": "index-zZ0vbCzB.js",
-  "latest_report": "../UIQA-20261214/standards-continue/q1207-32-retest/复验报告.md",
+  "observed_bundle_after_login": "index-DnV-oDtP.js",
+  "latest_report": "../UIQA-20261214/acceptance-500/七项复验/复验报告.md",
   "active_batch": "B01续检（保持原三批）",
   "page_templates": 42,
   "additional_entries": [
@@ -67,23 +67,25 @@
   },
   "ownership": "user",
   "latest_standard_targets": 500,
-  "latest_standard_concluded": 194,
-  "latest_standard_unmeasured": 306,
-  "latest_standard_ledger": "../UIQA-20261214/standards-continue/逐项执行台账.md",
+  "latest_standard_concluded": 88,
+  "latest_standard_unmeasured": 412,
+  "latest_standard_ledger": "../UIQA-20261214/acceptance-500/逐项执行台账.md",
   "latest_standard_results": {
-    "通过": 18,
-    "失败": 1,
-    "不适用": 175,
-    "未测": 306
+    "通过": 81,
+    "失败": 0,
+    "不适用": 7,
+    "未测": 412
   },
-  "latest_standard_additional_failures": 1,
+  "latest_standard_additional_failures": 0,
   "latest_defect_retest": {
-    "id": "Q1207-32",
-    "affected_checks": [
-      "B04",
-      "C05"
+    "ids": [
+      "Q1207-39",
+      "Q1207-40",
+      "Q1207-41",
+      "Q1207-42"
     ],
+    "failure_points": 7,
     "result": "通过",
-    "report": "../UIQA-20261214/standards-continue/q1207-32-retest/复验报告.md"
+    "report": "../UIQA-20261214/acceptance-500/七项复验/复验报告.md"
   }
 }

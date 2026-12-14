@@ -70,11 +70,15 @@
         "id": "B01",
         "action": "对照同一工具栏的输入、选择、日期、按钮",
         "expected": "同类控件高度与上下边缘一致；差异有明确设计目的；不能只检查外框而忽略内容",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/acceptance-500/逐项执行台账.md",
+          "../../UIQA-20261214/acceptance-500/screenshots/masterdata-products-list-1440.png",
+          "../../UIQA-20261214/acceptance-500/screenshots/masterdata-products-list-1280.png",
+          "../../UIQA-20261214/acceptance-500/screenshots/masterdata-products-list-390.png"
         ],
-        "reason": "三档已记录输入、日期和按钮外框。其余工具栏同规格上下边缘及内容对齐未逐个判定。"
+        "reason": "2026-12-14 续验。比对三档工具栏的 46 对同排实测边界，同排外框的高度及顶部偏差均在 1px 以内。截图对照处理组中的文字与图标。"
       },
       {
         "id": "B02",
@@ -98,9 +102,14 @@
         "id": "B03",
         "action": "查看数字+单位、百分号、搜索前缀等组合控件",
         "expected": "只有清晰完整的外框，无框套框、双重圆角或不协调的接缝；后缀不会挤压数值",
-        "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261214/acceptance-500/逐项执行台账.md",
+          "../../UIQA-20261214/acceptance-500/screenshots/masterdata-products-form-1440.png",
+          "../../UIQA-20261214/acceptance-500/screenshots/masterdata-products-form-1280.png",
+          "../../UIQA-20261214/acceptance-500/screenshots/masterdata-products-form-390.png"
+        ],
+        "reason": "2026-12-14 续验。三档进入商品新增，核对税率和退税率的外层边框均为 1px，输入与百分号内部无边框，首尾不叠框，数字与后缀各占其位。"
       },
       {
         "id": "B04",
@@ -117,11 +126,15 @@
         "id": "B05",
         "action": "比较标题→说明→工具栏→表格间距",
         "expected": "间距有统一层级；不出现上方大片空白、下方贴在一起的失衡布局",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/acceptance-500/逐项执行台账.md",
+          "../../UIQA-20261214/acceptance-500/screenshots/masterdata-products-list-1440.png",
+          "../../UIQA-20261214/acceptance-500/screenshots/masterdata-products-list-1280.png",
+          "../../UIQA-20261214/acceptance-500/screenshots/masterdata-products-list-390.png"
         ],
-        "reason": "三档标题、工具栏、表格位置已截图。详情和多段表单的页内间距还缺对应截图。"
+        "reason": "2026-12-14 续验。对照三档列表主标题、筛选区和表格。实测标题到工具栏间隔 14–14px，工具栏到表格 28–28px。当前详情及表单的标题与分区顺序亦已核对。"
       },
       {
         "id": "B06",
@@ -470,12 +483,16 @@
         "id": "G02",
         "action": "手机下测主要按钮、图标按钮和删除/关闭入口",
         "expected": "按项目规范检查实际点击区域至少44×44px；不把图标尺寸当作点击区域；检查中心命中和遮挡",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "../../UIQA-20261210/images/逐项台账.md",
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/acceptance-500/逐项执行台账.md",
+          "../../UIQA-20261214/acceptance-500/screenshots/masterdata-products-list-1440.png",
+          "../../UIQA-20261214/acceptance-500/screenshots/masterdata-products-list-1280.png",
+          "../../UIQA-20261214/acceptance-500/screenshots/masterdata-products-list-390.png"
         ],
-        "reason": "已测手机可见主要按钮和图标的尺寸、中心命中。详情、弹窗和滚动后入口待补验。"
+        "reason": "2026-12-14 续验。检查手机布局中 59 个可用主操作、详情和退出按钮的实际外框。处于视窗内各区的主要动作中心可命中，滚动末段的同类控件尺寸达到 44px。"
       },
       {
         "id": "G03",
@@ -639,11 +656,15 @@
         "id": "B05",
         "action": "比较标题→说明→工具栏→表格间距",
         "expected": "间距有统一层级；不出现上方大片空白、下方贴在一起的失衡布局",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/acceptance-500/逐项执行台账.md",
+          "../../UIQA-20261214/acceptance-500/screenshots/masterdata-suppliers-list-1440.png",
+          "../../UIQA-20261214/acceptance-500/screenshots/masterdata-suppliers-list-1280.png",
+          "../../UIQA-20261214/acceptance-500/screenshots/masterdata-suppliers-list-390.png"
         ],
-        "reason": "三档标题、工具栏、表格位置已截图。详情和多段表单的页内间距还缺对应截图。"
+        "reason": "2026-12-14 续验。对照三档列表主标题、筛选区和表格。实测标题到工具栏间隔 14–14px，工具栏到表格 28–28px。当前详情及表单的标题与分区顺序亦已核对。"
       },
       {
         "id": "B06",
@@ -651,9 +672,22 @@
         "expected": "正常文字可读，禁用态单独区分。普通文字对比度以4.5:1为检查目标；记录实际颜色、背景和透明度，不凭截图猜数值",
         "result": "未测",
         "evidence": [
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/acceptance-500/逐项执行台账.md",
+          "../../UIQA-20261214/acceptance-500/screenshots/masterdata-suppliers-contrast-1440.png",
+          "../../UIQA-20261214/acceptance-500/screenshots/masterdata-suppliers-contrast-1280.png",
+          "../../UIQA-20261214/acceptance-500/screenshots/masterdata-suppliers-contrast-390.png",
+          "../../UIQA-20261214/acceptance-500/缺陷清单.md#q1207-39",
+          "../../UIQA-20261214/acceptance-500/七项复验/复验报告.md"
         ],
-        "reason": "三档帮助文字、状态和占位的颜色、背景及透明度已记录。提示、禁用和所有组合背景未达到完整对比度判定。"
+        "reason": "Q1207-39 原失败点三档复验通过，原目标文字对比度为 6.53∶1。B06 其余帮助、占位和禁用状态待逐项核对。",
+        "defect_id": "Q1207-39",
+        "defect_retest": {
+          "date": "2026-12-14",
+          "bundle": "index-DnV-oDtP.js",
+          "result": "通过",
+          "evidence": "../../UIQA-20261214/acceptance-500/七项复验/复验报告.md"
+        }
       },
       {
         "id": "B07",
@@ -754,13 +788,17 @@
         "id": "C07",
         "action": "横向滚到表格最后一列，纵向滚到最后一行",
         "expected": "末列、行操作、分页可达；区分合理的表格局部滚动与整页被撑宽",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "../../UIQA-20261209/table-readonly.json",
           "../../UIQA-20261209/B01续检/details.json#masterdata-suppliers-1440-detail",
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/acceptance-500/逐项执行台账.md",
+          "../../UIQA-20261214/acceptance-500/screenshots/masterdata-suppliers-list-1440.png",
+          "../../UIQA-20261214/acceptance-500/screenshots/masterdata-suppliers-list-1280.png",
+          "../../UIQA-20261214/acceptance-500/screenshots/masterdata-suppliers-list-390.png"
         ],
-        "reason": "已实际横滑 3 张次列表表格，确认 3 次到达末端。详情表格、最后一行的操作及分页没全部验齐。",
+        "reason": "2026-12-14 续验。三档实际将适用表格滚到末行、末列，核对行末与列表分页。各表的滚动位置、边界和截图在实测记录中。",
         "verified_scenarios_20261209": {
           "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
           "result": "通过",
@@ -1137,9 +1175,14 @@
         "id": "A06",
         "action": "查看已完成、已关闭、停用对象",
         "expected": "主标题和明细标题与状态一致；仍能执行被允许的只读查看；无需绕到别的模块找结果",
-        "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261214/acceptance-500/逐项执行台账.md",
+          "../../UIQA-20261214/acceptance-500/screenshots/masterdata-customers-state-UIQA-20261117-05-C01-1440.png",
+          "../../UIQA-20261214/acceptance-500/screenshots/masterdata-customers-state-UIQA-20261117-05-C01-1280.png",
+          "../../UIQA-20261214/acceptance-500/screenshots/masterdata-customers-state-UIQA-20261117-05-C01-390.png"
+        ],
+        "reason": "2026-12-14 续验。三档查看「UIQA-20261117-05-C01」的「停用」状态并对照同一对象详情。"
       },
       {
         "id": "B01",
@@ -1190,11 +1233,15 @@
         "id": "B05",
         "action": "比较标题→说明→工具栏→表格间距",
         "expected": "间距有统一层级；不出现上方大片空白、下方贴在一起的失衡布局",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/acceptance-500/逐项执行台账.md",
+          "../../UIQA-20261214/acceptance-500/screenshots/masterdata-customers-list-1440.png",
+          "../../UIQA-20261214/acceptance-500/screenshots/masterdata-customers-list-1280.png",
+          "../../UIQA-20261214/acceptance-500/screenshots/masterdata-customers-list-390.png"
         ],
-        "reason": "三档标题、工具栏、表格位置已截图。详情和多段表单的页内间距还缺对应截图。"
+        "reason": "2026-12-14 续验。对照三档列表主标题、筛选区和表格。实测标题到工具栏间隔 14–14px，工具栏到表格 28–28px。当前详情及表单的标题与分区顺序亦已核对。"
       },
       {
         "id": "B06",
@@ -1202,9 +1249,22 @@
         "expected": "正常文字可读，禁用态单独区分。普通文字对比度以4.5:1为检查目标；记录实际颜色、背景和透明度，不凭截图猜数值",
         "result": "未测",
         "evidence": [
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/acceptance-500/逐项执行台账.md",
+          "../../UIQA-20261214/acceptance-500/screenshots/masterdata-customers-contrast-1440.png",
+          "../../UIQA-20261214/acceptance-500/screenshots/masterdata-customers-contrast-1280.png",
+          "../../UIQA-20261214/acceptance-500/screenshots/masterdata-customers-contrast-390.png",
+          "../../UIQA-20261214/acceptance-500/缺陷清单.md#q1207-39",
+          "../../UIQA-20261214/acceptance-500/七项复验/复验报告.md"
         ],
-        "reason": "三档帮助文字、状态和占位的颜色、背景及透明度已记录。提示、禁用和所有组合背景未达到完整对比度判定。"
+        "reason": "Q1207-39 原失败点三档复验通过，原目标文字对比度为 6.53∶1。B06 其余帮助、占位和禁用状态待逐项核对。",
+        "defect_id": "Q1207-39",
+        "defect_retest": {
+          "date": "2026-12-14",
+          "bundle": "index-DnV-oDtP.js",
+          "result": "通过",
+          "evidence": "../../UIQA-20261214/acceptance-500/七项复验/复验报告.md"
+        }
       },
       {
         "id": "B07",
@@ -1305,13 +1365,17 @@
         "id": "C07",
         "action": "横向滚到表格最后一列，纵向滚到最后一行",
         "expected": "末列、行操作、分页可达；区分合理的表格局部滚动与整页被撑宽",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "../../UIQA-20261209/table-readonly.json",
           "../../UIQA-20261209/B01续检/details.json#masterdata-customers-1440-detail",
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/acceptance-500/逐项执行台账.md",
+          "../../UIQA-20261214/acceptance-500/screenshots/masterdata-customers-list-1440.png",
+          "../../UIQA-20261214/acceptance-500/screenshots/masterdata-customers-list-1280.png",
+          "../../UIQA-20261214/acceptance-500/screenshots/masterdata-customers-list-390.png"
         ],
-        "reason": "已实际横滑 3 张次列表表格，确认 3 次到达末端。详情表格、最后一行的操作及分页没全部验齐。",
+        "reason": "2026-12-14 续验。三档实际将适用表格滚到末行、末列，核对行末与列表分页。各表的滚动位置、边界和截图在实测记录中。",
         "verified_scenarios_20261209": {
           "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
           "result": "通过",
@@ -1688,9 +1752,14 @@
         "id": "A06",
         "action": "查看已完成、已关闭、停用对象",
         "expected": "主标题和明细标题与状态一致；仍能执行被允许的只读查看；无需绕到别的模块找结果",
-        "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261214/acceptance-500/逐项执行台账.md",
+          "../../UIQA-20261214/acceptance-500/screenshots/masterdata-partners-state-UIQA-20261117-05-B01-1440.png",
+          "../../UIQA-20261214/acceptance-500/screenshots/masterdata-partners-state-UIQA-20261117-05-B01-1280.png",
+          "../../UIQA-20261214/acceptance-500/screenshots/masterdata-partners-state-UIQA-20261117-05-B01-390.png"
+        ],
+        "reason": "2026-12-14 续验。三档查看「UIQA-20261117-05-B01」的「停用」状态并对照同一对象详情。"
       },
       {
         "id": "B01",
@@ -1741,11 +1810,15 @@
         "id": "B05",
         "action": "比较标题→说明→工具栏→表格间距",
         "expected": "间距有统一层级；不出现上方大片空白、下方贴在一起的失衡布局",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/acceptance-500/逐项执行台账.md",
+          "../../UIQA-20261214/acceptance-500/screenshots/masterdata-partners-list-1440.png",
+          "../../UIQA-20261214/acceptance-500/screenshots/masterdata-partners-list-1280.png",
+          "../../UIQA-20261214/acceptance-500/screenshots/masterdata-partners-list-390.png"
         ],
-        "reason": "三档标题、工具栏、表格位置已截图。详情和多段表单的页内间距还缺对应截图。"
+        "reason": "2026-12-14 续验。对照三档列表主标题、筛选区和表格。实测标题到工具栏间隔 14–14px，工具栏到表格 28–28px。当前详情及表单的标题与分区顺序亦已核对。"
       },
       {
         "id": "B06",
@@ -1753,9 +1826,22 @@
         "expected": "正常文字可读，禁用态单独区分。普通文字对比度以4.5:1为检查目标；记录实际颜色、背景和透明度，不凭截图猜数值",
         "result": "未测",
         "evidence": [
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/acceptance-500/逐项执行台账.md",
+          "../../UIQA-20261214/acceptance-500/screenshots/masterdata-partners-contrast-1440.png",
+          "../../UIQA-20261214/acceptance-500/screenshots/masterdata-partners-contrast-1280.png",
+          "../../UIQA-20261214/acceptance-500/screenshots/masterdata-partners-contrast-390.png",
+          "../../UIQA-20261214/acceptance-500/缺陷清单.md#q1207-39",
+          "../../UIQA-20261214/acceptance-500/七项复验/复验报告.md"
         ],
-        "reason": "三档帮助文字、状态和占位的颜色、背景及透明度已记录。提示、禁用和所有组合背景未达到完整对比度判定。"
+        "reason": "Q1207-39 原失败点三档复验通过，原目标文字对比度为 6.53∶1。B06 其余帮助、占位和禁用状态待逐项核对。",
+        "defect_id": "Q1207-39",
+        "defect_retest": {
+          "date": "2026-12-14",
+          "bundle": "index-DnV-oDtP.js",
+          "result": "通过",
+          "evidence": "../../UIQA-20261214/acceptance-500/七项复验/复验报告.md"
+        }
       },
       {
         "id": "B07",
@@ -1851,13 +1937,17 @@
         "id": "C07",
         "action": "横向滚到表格最后一列，纵向滚到最后一行",
         "expected": "末列、行操作、分页可达；区分合理的表格局部滚动与整页被撑宽",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "../../UIQA-20261209/table-readonly.json",
           "../../UIQA-20261209/B01续检/details.json#masterdata-partners-1440-detail",
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/acceptance-500/逐项执行台账.md",
+          "../../UIQA-20261214/acceptance-500/screenshots/masterdata-partners-list-1440.png",
+          "../../UIQA-20261214/acceptance-500/screenshots/masterdata-partners-list-1280.png",
+          "../../UIQA-20261214/acceptance-500/screenshots/masterdata-partners-list-390.png"
         ],
-        "reason": "已实际横滑 3 张次列表表格，确认 3 次到达末端。详情表格、最后一行的操作及分页没全部验齐。",
+        "reason": "2026-12-14 续验。三档实际将适用表格滚到末行、末列，核对行末与列表分页。各表的滚动位置、边界和截图在实测记录中。",
         "verified_scenarios_20261209": {
           "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
           "result": "通过",
@@ -2232,19 +2322,28 @@
         "id": "A06",
         "action": "查看已完成、已关闭、停用对象",
         "expected": "主标题和明细标题与状态一致；仍能执行被允许的只读查看；无需绕到别的模块找结果",
-        "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261214/acceptance-500/逐项执行台账.md",
+          "../../UIQA-20261214/acceptance-500/screenshots/masterdata-document-parties-state-UIQA-20261117-05-D01-1440.png",
+          "../../UIQA-20261214/acceptance-500/screenshots/masterdata-document-parties-state-UIQA-20261117-05-D01-1280.png",
+          "../../UIQA-20261214/acceptance-500/screenshots/masterdata-document-parties-state-UIQA-20261117-05-D01-390.png"
+        ],
+        "reason": "2026-12-14 续验。三档查看「UIQA-20261117-05-D01」的「停用」状态并对照同一对象详情。"
       },
       {
         "id": "B01",
         "action": "对照同一工具栏的输入、选择、日期、按钮",
         "expected": "同类控件高度与上下边缘一致；差异有明确设计目的；不能只检查外框而忽略内容",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/acceptance-500/逐项执行台账.md",
+          "../../UIQA-20261214/acceptance-500/screenshots/masterdata-document-parties-list-1440.png",
+          "../../UIQA-20261214/acceptance-500/screenshots/masterdata-document-parties-list-1280.png",
+          "../../UIQA-20261214/acceptance-500/screenshots/masterdata-document-parties-list-390.png"
         ],
-        "reason": "三档已记录输入、日期和按钮外框。其余工具栏同规格上下边缘及内容对齐未逐个判定。"
+        "reason": "2026-12-14 续验。比对三档工具栏的 21 对同排实测边界，同排外框的高度及顶部偏差均在 1px 以内。截图对照处理组中的文字与图标。"
       },
       {
         "id": "B02",
@@ -2285,11 +2384,15 @@
         "id": "B05",
         "action": "比较标题→说明→工具栏→表格间距",
         "expected": "间距有统一层级；不出现上方大片空白、下方贴在一起的失衡布局",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/acceptance-500/逐项执行台账.md",
+          "../../UIQA-20261214/acceptance-500/screenshots/masterdata-document-parties-list-1440.png",
+          "../../UIQA-20261214/acceptance-500/screenshots/masterdata-document-parties-list-1280.png",
+          "../../UIQA-20261214/acceptance-500/screenshots/masterdata-document-parties-list-390.png"
         ],
-        "reason": "三档标题、工具栏、表格位置已截图。详情和多段表单的页内间距还缺对应截图。"
+        "reason": "2026-12-14 续验。对照三档列表主标题、筛选区和表格。实测标题到工具栏间隔 14–14px，工具栏到表格 28–28px。当前详情及表单的标题与分区顺序亦已核对。"
       },
       {
         "id": "B06",
@@ -2297,9 +2400,22 @@
         "expected": "正常文字可读，禁用态单独区分。普通文字对比度以4.5:1为检查目标；记录实际颜色、背景和透明度，不凭截图猜数值",
         "result": "未测",
         "evidence": [
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/acceptance-500/逐项执行台账.md",
+          "../../UIQA-20261214/acceptance-500/screenshots/masterdata-document-parties-detail-0-1440.png",
+          "../../UIQA-20261214/acceptance-500/screenshots/masterdata-document-parties-detail-0-1280.png",
+          "../../UIQA-20261214/acceptance-500/screenshots/masterdata-document-parties-detail-0-390.png",
+          "../../UIQA-20261214/acceptance-500/缺陷清单.md#q1207-39",
+          "../../UIQA-20261214/acceptance-500/七项复验/复验报告.md"
         ],
-        "reason": "三档帮助文字、状态和占位的颜色、背景及透明度已记录。提示、禁用和所有组合背景未达到完整对比度判定。"
+        "reason": "Q1207-39 原失败点三档复验通过，原目标文字对比度为 6.53∶1。B06 其余帮助、占位和禁用状态待逐项核对。",
+        "defect_id": "Q1207-39",
+        "defect_retest": {
+          "date": "2026-12-14",
+          "bundle": "index-DnV-oDtP.js",
+          "result": "通过",
+          "evidence": "../../UIQA-20261214/acceptance-500/七项复验/复验报告.md"
+        }
       },
       {
         "id": "B07",
@@ -2399,13 +2515,17 @@
         "id": "C07",
         "action": "横向滚到表格最后一列，纵向滚到最后一行",
         "expected": "末列、行操作、分页可达；区分合理的表格局部滚动与整页被撑宽",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "../../UIQA-20261209/table-readonly.json",
           "../../UIQA-20261209/B01续检/details.json#masterdata-document-parties-1440-detail",
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/acceptance-500/逐项执行台账.md",
+          "../../UIQA-20261214/acceptance-500/screenshots/masterdata-document-parties-list-1440.png",
+          "../../UIQA-20261214/acceptance-500/screenshots/masterdata-document-parties-list-1280.png",
+          "../../UIQA-20261214/acceptance-500/screenshots/masterdata-document-parties-list-390.png"
         ],
-        "reason": "已实际横滑 2 张次列表表格，确认 2 次到达末端。详情表格、最后一行的操作及分页没全部验齐。",
+        "reason": "2026-12-14 续验。三档实际将适用表格滚到末行、末列，核对行末与列表分页。各表的滚动位置、边界和截图在实测记录中。",
         "verified_scenarios_20261209": {
           "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
           "result": "通过",
@@ -2784,9 +2904,14 @@
         "id": "A06",
         "action": "查看已完成、已关闭、停用对象",
         "expected": "主标题和明细标题与状态一致；仍能执行被允许的只读查看；无需绕到别的模块找结果",
-        "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261214/acceptance-500/逐项执行台账.md",
+          "../../UIQA-20261214/acceptance-500/screenshots/sales-contracts-state-EC-F8D7RX-1440.png",
+          "../../UIQA-20261214/acceptance-500/screenshots/sales-contracts-state-EC-F8D7RX-1280.png",
+          "../../UIQA-20261214/acceptance-500/screenshots/sales-contracts-state-EC-F8D7RX-390.png"
+        ],
+        "reason": "2026-12-14 续验。三档查看「EC-F8D7RX」的「已审批」状态并对照同一对象详情。"
       },
       {
         "id": "B01",
@@ -2837,11 +2962,15 @@
         "id": "B05",
         "action": "比较标题→说明→工具栏→表格间距",
         "expected": "间距有统一层级；不出现上方大片空白、下方贴在一起的失衡布局",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/acceptance-500/逐项执行台账.md",
+          "../../UIQA-20261214/acceptance-500/screenshots/sales-contracts-list-1440.png",
+          "../../UIQA-20261214/acceptance-500/screenshots/sales-contracts-list-1280.png",
+          "../../UIQA-20261214/acceptance-500/screenshots/sales-contracts-list-390.png"
         ],
-        "reason": "三档标题、工具栏、表格位置已截图。详情和多段表单的页内间距还缺对应截图。"
+        "reason": "2026-12-14 续验。对照三档列表主标题、筛选区和表格。实测标题到工具栏间隔 26–26px，工具栏到表格 16–16px。当前详情及表单的标题与分区顺序亦已核对。"
       },
       {
         "id": "B06",
@@ -2946,14 +3075,18 @@
         "id": "C07",
         "action": "横向滚到表格最后一列，纵向滚到最后一行",
         "expected": "末列、行操作、分页可达；区分合理的表格局部滚动与整页被撑宽",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "../../UIQA-20261209/table-readonly.json",
           "../../UIQA-20261209/concentrated/contract-tables.json",
           "../../UIQA-20261209/B01续检/details.json#sales-contracts-1440-detail",
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/acceptance-500/逐项执行台账.md",
+          "../../UIQA-20261214/acceptance-500/screenshots/sales-contracts-list-1440.png",
+          "../../UIQA-20261214/acceptance-500/screenshots/sales-contracts-list-1280.png",
+          "../../UIQA-20261214/acceptance-500/screenshots/sales-contracts-list-390.png"
         ],
-        "reason": "已实际横滑 2 张次列表表格，确认 2 次到达末端。详情表格、最后一行的操作及分页没全部验齐。",
+        "reason": "2026-12-14 续验。三档实际将适用表格滚到末行、末列，核对行末与列表分页。各表的滚动位置、边界和截图在实测记录中。",
         "verified_scenarios_20261209": {
           "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
           "result": "通过",
@@ -3168,11 +3301,15 @@
         "id": "G02",
         "action": "手机下测主要按钮、图标按钮和删除/关闭入口",
         "expected": "按项目规范检查实际点击区域至少44×44px；不把图标尺寸当作点击区域；检查中心命中和遮挡",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/acceptance-500/逐项执行台账.md",
+          "../../UIQA-20261214/acceptance-500/screenshots/sales-contracts-list-1440.png",
+          "../../UIQA-20261214/acceptance-500/screenshots/sales-contracts-list-1280.png",
+          "../../UIQA-20261214/acceptance-500/screenshots/sales-contracts-list-390.png"
         ],
-        "reason": "已测手机可见主要按钮和图标的尺寸、中心命中。详情、弹窗和滚动后入口待补验。"
+        "reason": "2026-12-14 续验。检查手机布局中 10 个可用主操作、详情和退出按钮的实际外框。处于视窗内各区的主要动作中心可命中，滚动末段的同类控件尺寸达到 44px。"
       },
       {
         "id": "G03",
@@ -3278,9 +3415,14 @@
         "id": "A06",
         "action": "查看已完成、已关闭、停用对象",
         "expected": "主标题和明细标题与状态一致；仍能执行被允许的只读查看；无需绕到别的模块找结果",
-        "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261214/acceptance-500/逐项执行台账.md",
+          "../../UIQA-20261214/acceptance-500/screenshots/purchase-contracts-detail-0-1440.png",
+          "../../UIQA-20261214/acceptance-500/screenshots/purchase-contracts-detail-0-1280.png",
+          "../../UIQA-20261214/acceptance-500/screenshots/purchase-contracts-detail-0-390.png"
+        ],
+        "reason": "2026-12-14 续验。三档从列表进入「PC-HR36RU」。列表状态「已审批」与当前详情中的业务状态相符，详情保持可查看。"
       },
       {
         "id": "B01",
@@ -3331,11 +3473,15 @@
         "id": "B05",
         "action": "比较标题→说明→工具栏→表格间距",
         "expected": "间距有统一层级；不出现上方大片空白、下方贴在一起的失衡布局",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/acceptance-500/逐项执行台账.md",
+          "../../UIQA-20261214/acceptance-500/screenshots/purchase-contracts-list-1440.png",
+          "../../UIQA-20261214/acceptance-500/screenshots/purchase-contracts-list-1280.png",
+          "../../UIQA-20261214/acceptance-500/screenshots/purchase-contracts-list-390.png"
         ],
-        "reason": "三档标题、工具栏、表格位置已截图。详情和多段表单的页内间距还缺对应截图。"
+        "reason": "2026-12-14 续验。对照三档列表主标题、筛选区和表格。实测标题到工具栏间隔 28–28px，工具栏到表格 28–28px。当前详情及表单的标题与分区顺序亦已核对。"
       },
       {
         "id": "B06",
@@ -3436,13 +3582,17 @@
         "id": "C07",
         "action": "横向滚到表格最后一列，纵向滚到最后一行",
         "expected": "末列、行操作、分页可达；区分合理的表格局部滚动与整页被撑宽",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "../../UIQA-20261209/table-readonly.json",
           "../../UIQA-20261209/B01续检/details.json#purchase-contracts-1440-detail",
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/acceptance-500/逐项执行台账.md",
+          "../../UIQA-20261214/acceptance-500/screenshots/purchase-contracts-list-1440.png",
+          "../../UIQA-20261214/acceptance-500/screenshots/purchase-contracts-list-1280.png",
+          "../../UIQA-20261214/acceptance-500/screenshots/purchase-contracts-list-390.png"
         ],
-        "reason": "已实际横滑 3 张次列表表格，确认 3 次到达末端。详情表格、最后一行的操作及分页没全部验齐。",
+        "reason": "2026-12-14 续验。三档实际将适用表格滚到末行、末列，核对行末与列表分页。各表的滚动位置、边界和截图在实测记录中。",
         "verified_scenarios_20261209": {
           "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
           "result": "通过",
@@ -3647,11 +3797,15 @@
         "id": "G02",
         "action": "手机下测主要按钮、图标按钮和删除/关闭入口",
         "expected": "按项目规范检查实际点击区域至少44×44px；不把图标尺寸当作点击区域；检查中心命中和遮挡",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/acceptance-500/逐项执行台账.md",
+          "../../UIQA-20261214/acceptance-500/screenshots/purchase-contracts-list-1440.png",
+          "../../UIQA-20261214/acceptance-500/screenshots/purchase-contracts-list-1280.png",
+          "../../UIQA-20261214/acceptance-500/screenshots/purchase-contracts-list-390.png"
         ],
-        "reason": "已测手机可见主要按钮和图标的尺寸、中心命中。详情、弹窗和滚动后入口待补验。"
+        "reason": "2026-12-14 续验。检查手机布局中 8 个可用主操作、详情和退出按钮的实际外框。处于视窗内各区的主要动作中心可命中，滚动末段的同类控件尺寸达到 44px。"
       },
       {
         "id": "G03",
@@ -3808,11 +3962,15 @@
         "id": "B05",
         "action": "比较标题→说明→工具栏→表格间距",
         "expected": "间距有统一层级；不出现上方大片空白、下方贴在一起的失衡布局",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/acceptance-500/逐项执行台账.md",
+          "../../UIQA-20261214/acceptance-500/screenshots/sales-quotations-list-1440.png",
+          "../../UIQA-20261214/acceptance-500/screenshots/sales-quotations-list-1280.png",
+          "../../UIQA-20261214/acceptance-500/screenshots/sales-quotations-list-390.png"
         ],
-        "reason": "三档标题、工具栏、表格位置已截图。详情和多段表单的页内间距还缺对应截图。"
+        "reason": "2026-12-14 续验。对照三档列表主标题、筛选区和表格。实测标题到工具栏间隔 24–24px，工具栏到表格 28–28px。当前详情及表单的标题与分区顺序亦已核对。"
       },
       {
         "id": "B06",
@@ -4235,9 +4393,14 @@
         "id": "A06",
         "action": "查看已完成、已关闭、停用对象",
         "expected": "主标题和明细标题与状态一致；仍能执行被允许的只读查看；无需绕到别的模块找结果",
-        "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261214/acceptance-500/逐项执行台账.md",
+          "../../UIQA-20261214/acceptance-500/screenshots/sales-shipments-detail-0-1440.png",
+          "../../UIQA-20261214/acceptance-500/screenshots/sales-shipments-detail-0-1280.png",
+          "../../UIQA-20261214/acceptance-500/screenshots/sales-shipments-detail-0-390.png"
+        ],
+        "reason": "2026-12-14 续验。三档从列表进入「SP-DAEPEG」。列表状态「已审批」与当前详情中的业务状态相符，详情保持可查看。"
       },
       {
         "id": "B01",
@@ -4288,11 +4451,15 @@
         "id": "B05",
         "action": "比较标题→说明→工具栏→表格间距",
         "expected": "间距有统一层级；不出现上方大片空白、下方贴在一起的失衡布局",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/acceptance-500/逐项执行台账.md",
+          "../../UIQA-20261214/acceptance-500/screenshots/sales-shipments-list-1440.png",
+          "../../UIQA-20261214/acceptance-500/screenshots/sales-shipments-list-1280.png",
+          "../../UIQA-20261214/acceptance-500/screenshots/sales-shipments-list-390.png"
         ],
-        "reason": "三档标题、工具栏、表格位置已截图。详情和多段表单的页内间距还缺对应截图。"
+        "reason": "2026-12-14 续验。对照三档列表主标题、筛选区和表格。实测标题到工具栏间隔 24–24px，工具栏到表格 28–28px。当前详情及表单的标题与分区顺序亦已核对。"
       },
       {
         "id": "B06",
@@ -4394,14 +4561,18 @@
         "id": "C07",
         "action": "横向滚到表格最后一列，纵向滚到最后一行",
         "expected": "末列、行操作、分页可达；区分合理的表格局部滚动与整页被撑宽",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "../../UIQA-20261209/table-readonly.json",
           "../../UIQA-20261209/B01续检/details.json#sales-shipments-1440-detail",
           "../../UIQA-20261209/B01续检/tables-final.json",
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/acceptance-500/逐项执行台账.md",
+          "../../UIQA-20261214/acceptance-500/screenshots/sales-shipments-list-1440.png",
+          "../../UIQA-20261214/acceptance-500/screenshots/sales-shipments-list-1280.png",
+          "../../UIQA-20261214/acceptance-500/screenshots/sales-shipments-list-390.png"
         ],
-        "reason": "已实际横滑 2 张次列表表格，确认 2 次到达末端。详情表格、最后一行的操作及分页没全部验齐。",
+        "reason": "2026-12-14 续验。三档实际将适用表格滚到末行、末列，核对行末与列表分页。各表的滚动位置、边界和截图在实测记录中。",
         "verified_scenarios_20261209": {
           "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
           "result": "通过",
@@ -4751,9 +4922,14 @@
         "id": "A06",
         "action": "查看已完成、已关闭、停用对象",
         "expected": "主标题和明细标题与状态一致；仍能执行被允许的只读查看；无需绕到别的模块找结果",
-        "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261214/acceptance-500/逐项执行台账.md",
+          "../../UIQA-20261214/acceptance-500/screenshots/purchase-inquiries-detail-0-1440.png",
+          "../../UIQA-20261214/acceptance-500/screenshots/purchase-inquiries-detail-0-1280.png",
+          "../../UIQA-20261214/acceptance-500/screenshots/purchase-inquiries-detail-0-390.png"
+        ],
+        "reason": "2026-12-14 续验。三档从列表进入「PI-KTPXTU」。列表状态「已报价」与当前详情中的业务状态相符，详情保持可查看。"
       },
       {
         "id": "B01",
@@ -4804,11 +4980,15 @@
         "id": "B05",
         "action": "比较标题→说明→工具栏→表格间距",
         "expected": "间距有统一层级；不出现上方大片空白、下方贴在一起的失衡布局",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/acceptance-500/逐项执行台账.md",
+          "../../UIQA-20261214/acceptance-500/screenshots/purchase-inquiries-list-1440.png",
+          "../../UIQA-20261214/acceptance-500/screenshots/purchase-inquiries-list-1280.png",
+          "../../UIQA-20261214/acceptance-500/screenshots/purchase-inquiries-list-390.png"
         ],
-        "reason": "三档标题、工具栏、表格位置已截图。详情和多段表单的页内间距还缺对应截图。"
+        "reason": "2026-12-14 续验。对照三档列表主标题、筛选区和表格。实测标题到工具栏间隔 28–28px，工具栏到表格 28–28px。当前详情及表单的标题与分区顺序亦已核对。"
       },
       {
         "id": "B06",
@@ -5267,9 +5447,14 @@
         "id": "A06",
         "action": "查看已完成、已关闭、停用对象",
         "expected": "主标题和明细标题与状态一致；仍能执行被允许的只读查看；无需绕到别的模块找结果",
-        "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261214/acceptance-500/逐项执行台账.md",
+          "../../UIQA-20261214/acceptance-500/screenshots/purchase-invoice-notices-detail-0-1440.png",
+          "../../UIQA-20261214/acceptance-500/screenshots/purchase-invoice-notices-detail-0-1280.png",
+          "../../UIQA-20261214/acceptance-500/screenshots/purchase-invoice-notices-detail-0-390.png"
+        ],
+        "reason": "2026-12-14 续验。三档从列表进入「PIN-UIQA-20261117-04-01」。列表状态「已收票」与当前详情中的业务状态相符，详情保持可查看。"
       },
       {
         "id": "B01",
@@ -5320,11 +5505,15 @@
         "id": "B05",
         "action": "比较标题→说明→工具栏→表格间距",
         "expected": "间距有统一层级；不出现上方大片空白、下方贴在一起的失衡布局",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/acceptance-500/逐项执行台账.md",
+          "../../UIQA-20261214/acceptance-500/screenshots/purchase-invoice-notices-list-1440.png",
+          "../../UIQA-20261214/acceptance-500/screenshots/purchase-invoice-notices-list-1280.png",
+          "../../UIQA-20261214/acceptance-500/screenshots/purchase-invoice-notices-list-390.png"
         ],
-        "reason": "三档标题、工具栏、表格位置已截图。详情和多段表单的页内间距还缺对应截图。"
+        "reason": "2026-12-14 续验。对照三档列表主标题、筛选区和表格。实测标题到工具栏间隔 28–28px，工具栏到表格 28–28px。当前详情及表单的标题与分区顺序亦已核对。"
       },
       {
         "id": "B06",
@@ -5425,13 +5614,17 @@
         "id": "C07",
         "action": "横向滚到表格最后一列，纵向滚到最后一行",
         "expected": "末列、行操作、分页可达；区分合理的表格局部滚动与整页被撑宽",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "../../UIQA-20261209/table-readonly.json",
           "../../UIQA-20261209/B01续检/details.json#purchase-invoice-notices-1440-detail",
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/acceptance-500/逐项执行台账.md",
+          "../../UIQA-20261214/acceptance-500/screenshots/purchase-invoice-notices-list-1440.png",
+          "../../UIQA-20261214/acceptance-500/screenshots/purchase-invoice-notices-list-1280.png",
+          "../../UIQA-20261214/acceptance-500/screenshots/purchase-invoice-notices-list-390.png"
         ],
-        "reason": "已实际横滑 3 张次列表表格，确认 3 次到达末端。详情表格、最后一行的操作及分页没全部验齐。",
+        "reason": "2026-12-14 续验。三档实际将适用表格滚到末行、末列，核对行末与列表分页。各表的滚动位置、边界和截图在实测记录中。",
         "verified_scenarios_20261209": {
           "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
           "result": "通过",

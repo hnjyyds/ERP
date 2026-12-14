@@ -1,0 +1,609 @@
+{
+  "/masterdata/products": {
+    "opener": "新增商品",
+    "details": [
+      {
+        "key": "e23bd3ea-b89a-46d1-baa1-620af8d509ae",
+        "cells": [
+          "",
+          "UIQA-ACC-01",
+          "验收按钮商品",
+          "Acceptance Button Product",
+          "0000000000",
+          "pcs",
+          "启用",
+          "0",
+          "查看详情"
+        ],
+        "button": "查看详情"
+      },
+      {
+        "key": "ec46eab8-76f1-4ba7-931c-da30a5b80d9b",
+        "cells": [
+          "",
+          "UIQA-NAMES-01",
+          "UIQA图片文件名验收",
+          "UIQA Image Name Test",
+          "0000000000",
+          "pcs",
+          "启用",
+          "0",
+          "查看详情"
+        ],
+        "button": "查看详情"
+      },
+      {
+        "cells": [
+          "UIQA-20261117-05-P01"
+        ],
+        "key": null,
+        "button": "查看详情"
+      }
+    ]
+  },
+  "/purchase/contracts": {
+    "opener": "新增采购合同",
+    "details": [
+      {
+        "key": "56cd6434-f367-4553-8caf-092a96ab097d",
+        "cells": [
+          "PC-HR36RU",
+          "已审批",
+          "手工采购",
+          "QA261112 测试供应商",
+          "演示 QC 专员",
+          "2026-11-12",
+          "RMB 250.00",
+          "查看详情"
+        ],
+        "button": "查看详情"
+      }
+    ]
+  },
+  "/sales/quotations": {
+    "opener": "新增出口报价",
+    "details": [
+      {
+        "key": "ccdbe6c2-efee-40ca-be09-fc4ee1092365",
+        "cells": [
+          "QT-A33KVZ",
+          "已生成合同",
+          "QA261112 测试客户",
+          "FOB Ningbo",
+          "USD 50.00",
+          "EC-5FW46R",
+          "查看详情"
+        ],
+        "button": "查看详情"
+      }
+    ]
+  },
+  "/sales/shipments": {
+    "opener": "生成出货明细",
+    "details": [
+      {
+        "key": "d6fc976b-09f5-41e4-a3b3-7aba1f636621",
+        "cells": [
+          "SP-DAEPEG",
+          "已审批",
+          "QA261112 测试客户",
+          "2026-11-12",
+          "2026-11-25",
+          "USD 205.00",
+          "查看详情"
+        ],
+        "button": "查看详情"
+      }
+    ]
+  },
+  "/purchase/invoice-notices": {
+    "opener": "生成开票通知",
+    "details": [
+      {
+        "key": "013f0a7e-f0ad-4d1f-93f4-4f0fd2774dc0",
+        "cells": [
+          "PIN-UIQA-20261117-02-01",
+          "草稿",
+          "UIQA-20261117-02 测试供应商A",
+          "UIQA-20261117-02",
+          "CNY 0.00",
+          "0 个",
+          "查看详情"
+        ],
+        "button": "查看详情"
+      },
+      {
+        "key": "d4abb9be-0518-42d9-91e0-d4b431f67728",
+        "cells": [
+          "PIN-UIQA-20261117-04-01",
+          "已收票",
+          "QA261112 测试供应商",
+          "UIQA-20261117-04",
+          "CNY 0.01",
+          "0 个",
+          "查看详情"
+        ],
+        "button": "查看详情"
+      }
+    ]
+  },
+  "/quality/tasks": {
+    "opener": null,
+    "details": [
+      {
+        "key": "f2276b75-242c-4f11-a075-42924404b134",
+        "cells": [
+          "QC-8TXV57",
+          "PC-HR36RU",
+          "QA261112 测试供应商",
+          "2026/11/13 09:00",
+          "已完成",
+          "通过",
+          "查看详情"
+        ],
+        "button": "查看详情"
+      }
+    ]
+  },
+  "/purchase/followup": {
+    "opener": "配置/生成",
+    "details": [
+      {
+        "key": "f4189d03-0570-4cd2-9a30-6818446320e3",
+        "cells": [
+          "PC-HR36RU",
+          "已逾期",
+          "QA261112 测试供应商",
+          "2026-11-12",
+          "3/6",
+          "查看详情"
+        ],
+        "button": "查看详情"
+      }
+    ]
+  },
+  "/sample/records": {
+    "opener": "新增样品",
+    "details": [
+      {
+        "key": "dbb51664-8f59-4075-af85-782117615fb7",
+        "cells": [
+          "SM-D45XDB",
+          "确认样",
+          "打样单",
+          "SR-W3C3DV",
+          "QA261112 验收测试围巾",
+          "-",
+          "-",
+          "3",
+          "查看详情"
+        ],
+        "button": "查看详情"
+      },
+      {
+        "key": "46e58577-8651-45a6-b60d-984d2ab9be83",
+        "cells": [
+          "SM-ZB334N",
+          "来样",
+          "",
+          "-",
+          "QA261112 验收测试围巾",
+          "-",
+          "-",
+          "3",
+          "查看详情"
+        ],
+        "button": "查看详情"
+      }
+    ]
+  },
+  "/sample/requests": {
+    "opener": "新增打样单",
+    "details": [
+      {
+        "key": "9c10a3ed-91e4-4823-9087-690dd887451d",
+        "cells": [
+          "SR-W3C3DV",
+          "-",
+          "QA261112 测试客户",
+          "QA261112 验收测试围巾",
+          "内部打样",
+          "已完成",
+          "2026-11-20",
+          "查看详情"
+        ],
+        "button": "查看详情"
+      }
+    ]
+  },
+  "/sample/deliveries": {
+    "opener": "新增寄样单",
+    "details": [
+      {
+        "key": "06a298c2-6b07-4263-9ddc-1e67db6f6067",
+        "cells": [
+          "SD-CXE849",
+          "已寄出",
+          "QA261112 测试客户",
+          "QA261112-MOCK / QA261112-NOT-SHIPPED",
+          "-",
+          "USD 0.00",
+          "查看详情"
+        ],
+        "button": "查看详情"
+      }
+    ]
+  },
+  "/warehouse/inbound-orders": {
+    "opener": "生成/审批入库单",
+    "details": [
+      {
+        "key": "5bf1413c-53e6-466a-805d-199a515a81aa",
+        "cells": [
+          "XP-IN-MVU9CU",
+          "已审批",
+          "正式入库",
+          "PC-HR36RU",
+          "QA261112 测试供应商",
+          "2026-11-12",
+          "QA261112 测试仓库 / QA261112-A01",
+          "查看详情"
+        ],
+        "button": "查看详情"
+      }
+    ]
+  },
+  "/warehouse/inbound-plans": {
+    "opener": "生成/排库位",
+    "details": [
+      {
+        "key": "0f1e8d8b-f7cc-4745-bf89-4062e8153de5",
+        "cells": [
+          "IP-PC-HR36RU",
+          "已关闭",
+          "采购入库",
+          "PC-HR36RU",
+          "QA261112 测试供应商",
+          "2026-11-12",
+          "100.00",
+          "查看详情"
+        ],
+        "button": "查看详情"
+      }
+    ]
+  },
+  "/warehouse/outbound-plans": {
+    "opener": "生成/排库位",
+    "details": [
+      {
+        "key": "ed854737-58ac-45de-8c22-39d2b51e8f57",
+        "cells": [
+          "OP-SP-DAEPEG",
+          "已关闭",
+          "成品出库",
+          "SP-DAEPEG",
+          "QA261112 测试客户",
+          "2026-11-12",
+          "20.00",
+          "查看详情"
+        ],
+        "button": "查看详情"
+      }
+    ]
+  },
+  "/warehouse/outbound-orders": {
+    "opener": "生成/审批出库单",
+    "details": [
+      {
+        "key": "d720a3af-84c3-40ee-b51c-e896fb43e75c",
+        "cells": [
+          "XP-OUT-33A95C",
+          "已出库",
+          "正式出库",
+          "成品出库",
+          "SP-DAEPEG",
+          "QA261112 测试客户",
+          "2026-11-12",
+          "20.00",
+          "查看详情"
+        ],
+        "button": "查看详情"
+      }
+    ]
+  },
+  "/warehouse/stocktakes": {
+    "opener": "新建盘点单",
+    "details": [
+      {
+        "key": "baf4fb86-410e-4f0c-8d9c-7bd518f29553",
+        "cells": [
+          "ST-Z5VPWB",
+          "QA261112 测试仓库 / QA261112-A01",
+          "2026-11-12",
+          "1",
+          "-21",
+          "已审批",
+          "QA261112 测试经办",
+          "演示业务主管",
+          "查看"
+        ],
+        "button": "查看"
+      }
+    ]
+  },
+  "/": {
+    "opener": null,
+    "details": []
+  },
+  "/finance/receipts": {
+    "opener": "水单录入",
+    "details": []
+  },
+  "/finance/payments": {
+    "opener": "发票登记",
+    "details": []
+  },
+  "/finance/fees": {
+    "opener": "发票登记",
+    "details": []
+  },
+  "/finance/misc": {
+    "opener": "新增杂费",
+    "details": []
+  },
+  "/finance/settlement": {
+    "opener": "新增结算",
+    "details": []
+  },
+  "/finance/reimbursements": {
+    "opener": "新增报销",
+    "details": []
+  },
+  "/finance/port-data": {
+    "opener": null,
+    "details": []
+  },
+  "/system/mcp": {
+    "opener": null,
+    "details": []
+  },
+  "/workspace/todos": {
+    "opener": null,
+    "details": []
+  },
+  "/workspace/schedules": {
+    "opener": null,
+    "details": []
+  },
+  "/workspace/notifications": {
+    "opener": null,
+    "details": []
+  },
+  "/masterdata/suppliers": {
+    "opener": "新增供应商",
+    "details": [
+      {
+        "key": "3a96df3a-848e-41be-b08a-6460a458024d",
+        "cells": [
+          "UIQA-20261117-05-S01",
+          "UIQA全量验收停用供应商样本",
+          "UIQA Inactive Supplier Test Record",
+          "CN",
+          "UIQA测试联系人",
+          "停用",
+          "查看详情"
+        ],
+        "button": "查看详情"
+      },
+      {
+        "key": "c9318639-55ac-431e-ab5b-01c53bbfb087",
+        "cells": [
+          "UI261114-S01",
+          "演示供应商｜江南织造",
+          "Demo Jiangnan Textile",
+          "中国",
+          "演示联系人李先生",
+          "启用",
+          "查看详情"
+        ],
+        "button": "查看详情"
+      }
+    ]
+  },
+  "/masterdata/customers": {
+    "opener": "新增客户",
+    "details": [
+      {
+        "key": "e6fc7060-51ad-49f8-acdc-98446e555ada",
+        "cells": [
+          "UIQA-ACC-P03",
+          "验收资料P03",
+          "Acceptance P03",
+          "中国",
+          "未维护",
+          "启用",
+          "查看详情"
+        ],
+        "button": "查看详情"
+      },
+      {
+        "key": "451c5b86-de27-4970-8219-5bdd0573e126",
+        "cells": [
+          "UIQA-20261117-05-C01",
+          "UIQA全量验收停用客户样本",
+          "UIQA Inactive P03 Test Record",
+          "CN",
+          "UIQA测试联系人",
+          "停用",
+          "查看详情"
+        ],
+        "button": "查看详情"
+      }
+    ]
+  },
+  "/masterdata/partners": {
+    "opener": "新增合作伙伴",
+    "details": [
+      {
+        "key": "2197afaf-8e79-4586-b022-43f4ae00b563",
+        "cells": [
+          "UIQA-ACC-P04",
+          "验收资料P04",
+          "Acceptance P04",
+          "货代公司",
+          "中国",
+          "未维护",
+          "启用",
+          "查看详情"
+        ],
+        "button": "查看详情"
+      },
+      {
+        "key": "3e4df6ca-23ff-41b4-a522-6afc9f2b8d3e",
+        "cells": [
+          "UIQA-20261117-05-B01",
+          "UIQA全量验收停用合作伙伴样本",
+          "UIQA Inactive P04 Test Record",
+          "保险公司",
+          "CN",
+          "UIQA测试联系人",
+          "停用",
+          "查看详情"
+        ],
+        "button": "查看详情"
+      }
+    ]
+  },
+  "/masterdata/document-parties": {
+    "opener": "新增单证资料",
+    "details": [
+      {
+        "key": "aaf348c7-e9c7-4188-9498-ffe3fe27433d",
+        "cells": [
+          "UIQA-20261117-05-DP01",
+          "UIQA测试收货人01",
+          "收货人",
+          "QA261112 测试客户",
+          "中国",
+          "启用",
+          "查看详情"
+        ],
+        "button": "查看详情"
+      },
+      {
+        "key": "5021d7c5-d1aa-4390-8d5e-e918aa1ff13c",
+        "cells": [
+          "UIQA-20261117-05-D01",
+          "UIQA全量验收通知人",
+          "通知人",
+          "QA261112 测试客户",
+          "CN",
+          "停用",
+          "查看详情"
+        ],
+        "button": "查看详情"
+      }
+    ]
+  },
+  "/finance/reports": {
+    "opener": null,
+    "details": []
+  },
+  "/reporting": {
+    "opener": null,
+    "details": []
+  },
+  "/system/audit-logs": {
+    "opener": null,
+    "details": []
+  },
+  "/sales/contracts": {
+    "opener": "新增合同",
+    "details": [
+      {
+        "key": "edbf0f26-e1f3-4fc1-9473-bb0dac125a67",
+        "cells": [
+          "EC-5FW46R",
+          "草稿",
+          "QA261112 测试客户",
+          "2026-11-12",
+          "USD 50.00",
+          "未回签",
+          "查看详情"
+        ],
+        "button": "查看详情"
+      },
+      {
+        "key": "34817a9e-a058-4438-ba51-3e8b311bda58",
+        "cells": [
+          "EC-F8D7RX",
+          "已审批",
+          "QA261112 测试客户",
+          "2026-11-25",
+          "USD 512.50",
+          "未回签",
+          "查看详情"
+        ],
+        "button": "查看详情"
+      }
+    ]
+  },
+  "/purchase/inquiries": {
+    "opener": "新增采购询价",
+    "details": [
+      {
+        "key": "b4d57828-d264-489d-b196-989d07d911d0",
+        "cells": [
+          "PI-KTPXTU",
+          "已报价",
+          "QA261112-P01 / QA261112 验收测试围巾",
+          "2026-11-12",
+          "1",
+          "RMB 2.50",
+          "查看详情"
+        ],
+        "button": "查看详情"
+      }
+    ]
+  },
+  "/quality/inspections": {
+    "opener": "新增 QC 单",
+    "details": [
+      {
+        "key": "f2276b75-242c-4f11-a075-42924404b134",
+        "cells": [
+          "QC-8TXV57",
+          "已完成",
+          "通过",
+          "PC-HR36RU",
+          "QA261112 测试供应商",
+          "系统管理员",
+          "2026/11/13 09:00",
+          "查看结果",
+          "查看详情"
+        ],
+        "button": "查看详情"
+      }
+    ]
+  },
+  "/finance/tax": {
+    "opener": "领用核销单",
+    "details": []
+  },
+  "/organization/users": {
+    "opener": "新增用户",
+    "details": []
+  },
+  "/finance/overview": {
+    "opener": null,
+    "details": []
+  },
+  "/finance": {
+    "opener": null,
+    "details": []
+  },
+  "/workspace/announcements": {
+    "opener": null,
+    "details": []
+  }
+}

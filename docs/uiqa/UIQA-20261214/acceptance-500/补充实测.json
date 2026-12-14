@@ -1,0 +1,2280 @@
+[
+  {
+    "route": "/",
+    "build": "index-BwXFwN9I.js",
+    "filters": [
+      {
+        "view": [
+          1440,
+          900
+        ],
+        "cases": []
+      },
+      {
+        "view": [
+          1280,
+          720
+        ],
+        "cases": []
+      },
+      {
+        "view": [
+          390,
+          844
+        ],
+        "cases": []
+      }
+    ],
+    "errors": []
+  },
+  {
+    "route": "/finance/receipts",
+    "build": "index-BwXFwN9I.js",
+    "filters": [
+      {
+        "view": [
+          1440,
+          900
+        ],
+        "cases": [
+          {
+            "filter": {
+              "i": 0,
+              "title": "银行水单列表",
+              "controls": [
+                {
+                  "j": 0,
+                  "id": "",
+                  "placeholder": "水单号 / 付款人 / 客户",
+                  "label": "水单搜索"
+                }
+              ],
+              "buttons": [
+                {
+                  "j": 0,
+                  "type": "submit",
+                  "aria": null,
+                  "text": "查询"
+                }
+              ]
+            },
+            "before": {
+              "rows": 1,
+              "text": "银行水单列表\n水单搜索\n水单状态\n全部状态\n客户标识\n输入客户编号或名称\n查询\n水单录入\n本次列表 1 条\nUSD 100.00\n未分摊 USD -20.00\n水单号\t状态\t性质\t收款日\t付款人\t客户\t金额\t未分摊\n\n水单号\n\t\n状态\n\t\n性质\n\t\n收款日\n\t\n付款人\n\t\n客户\n\t\n金额\n\t\n未分摊\n\nBR-MWYV53\t已分摊\t普通收款\t2026-11-12\tQA261112 测试客户\tQA261112 测试客户\tUSD 100.00\tUSD -20.00超额分摊\n共 1 条\n1\n50 条/页",
+              "clear": false
+            },
+            "after": {
+              "rows": 0,
+              "text": "银行水单列表\n水单搜索\n水单状态\n全部状态\n客户标识\n输入客户编号或名称\n查询\n水单录入\n本次列表 0 条\nUSD 0.00\n未分摊 USD 0.00\n水单号\t状态\t性质\t收款日\t付款人\t客户\t金额\t未分摊\n\n水单号\n\t\n状态\n\t\n性质\n\t\n收款日\n\t\n付款人\n\t\n客户\n\t\n金额\n\t\n未分摊\n\n\n\n没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选",
+              "clear": true
+            },
+            "shot": "screenshots/finance-receipts-confirm-empty-1440-0.png",
+            "reset": {
+              "rows": 1,
+              "text": "银行水单列表\n水单搜索\n水单状态\n全部状态\n客户标识\n输入客户编号或名称\n查询\n水单录入\n本次列表 1 条\nUSD 100.00\n未分摊 USD -20.00\n水单号\t状态\t性质\t收款日\t付款人\t客户\t金额\t未分摊\n\n水单号\n\t\n状态\n\t\n性质\n\t\n收款日\n\t\n付款人\n\t\n客户\n\t\n金额\n\t\n未分摊\n\nBR-MWYV53\t已分摊\t普通收款\t2026-11-12\tQA261112 测试客户\tQA261112 测试客户\tUSD 100.00\tUSD -20.00超额分摊\n共 1 条\n1\n50 条/页",
+              "clear": false
+            }
+          },
+          {
+            "filter": {
+              "i": 1,
+              "title": "应收账款查询",
+              "controls": [
+                {
+                  "j": 0,
+                  "id": "",
+                  "placeholder": "合同号 / 客户 / 报价号",
+                  "label": "应收搜索"
+                },
+                {
+                  "j": 1,
+                  "id": "",
+                  "placeholder": "",
+                  "label": "出口合同号"
+                },
+                {
+                  "j": 2,
+                  "id": "",
+                  "placeholder": "",
+                  "label": "发票号"
+                }
+              ],
+              "buttons": [
+                {
+                  "j": 0,
+                  "type": "submit",
+                  "aria": null,
+                  "text": "查询"
+                }
+              ]
+            },
+            "before": {
+              "rows": 1,
+              "text": "应收账款查询\n应收搜索\n出口合同号\n发票号\n查询\n本次列表 1 条\nUSD 392.50\n出口合同\t客户\t业务员\t合同金额\t已收款\t应收余额\t状态\n\n出口合同\n\t\n客户\n\t\n业务员\n\t\n合同金额\n\t\n已收款\n\t\n应收余额\n\t\n状态\n\nEC-F8D7RX\tQA261112 测试客户\t系统管理员\tUSD 512.50\tUSD 120.00\tUSD 392.50\t部分收款\n共 1 条\n1\n50 条/页",
+              "clear": false
+            },
+            "after": {
+              "rows": 0,
+              "text": "应收账款查询\n应收搜索\n出口合同号\n发票号\n查询\n本次列表 0 条\n0.00\n出口合同\t客户\t业务员\t合同金额\t已收款\t应收余额\t状态\n\n出口合同\n\t\n客户\n\t\n业务员\n\t\n合同金额\n\t\n已收款\n\t\n应收余额\n\t\n状态\n\n\n\n没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选",
+              "clear": true
+            },
+            "shot": "screenshots/finance-receipts-confirm-empty-1440-1.png",
+            "reset": {
+              "rows": 1,
+              "text": "应收账款查询\n应收搜索\n出口合同号\n发票号\n查询\n本次列表 1 条\nUSD 392.50\n出口合同\t客户\t业务员\t合同金额\t已收款\t应收余额\t状态\n\n出口合同\n\t\n客户\n\t\n业务员\n\t\n合同金额\n\t\n已收款\n\t\n应收余额\n\t\n状态\n\nEC-F8D7RX\tQA261112 测试客户\t系统管理员\tUSD 512.50\tUSD 120.00\tUSD 392.50\t部分收款\n共 1 条\n1\n50 条/页",
+              "clear": false
+            }
+          }
+        ]
+      },
+      {
+        "view": [
+          1280,
+          720
+        ],
+        "cases": [
+          {
+            "filter": {
+              "i": 0,
+              "title": "银行水单列表",
+              "controls": [
+                {
+                  "j": 0,
+                  "id": "",
+                  "placeholder": "水单号 / 付款人 / 客户",
+                  "label": "水单搜索"
+                }
+              ],
+              "buttons": [
+                {
+                  "j": 0,
+                  "type": "submit",
+                  "aria": null,
+                  "text": "查询"
+                }
+              ]
+            },
+            "before": {
+              "rows": 1,
+              "text": "银行水单列表\n水单搜索\n水单状态\n全部状态\n客户标识\n输入客户编号或名称\n查询\n水单录入\n本次列表 1 条\nUSD 100.00\n未分摊 USD -20.00\n水单号\t状态\t性质\t收款日\t付款人\t客户\t金额\t未分摊\n\n水单号\n\t\n状态\n\t\n性质\n\t\n收款日\n\t\n付款人\n\t\n客户\n\t\n金额\n\t\n未分摊\n\nBR-MWYV53\t已分摊\t普通收款\t2026-11-12\tQA261112 测试客户\tQA261112 测试客户\tUSD 100.00\tUSD -20.00超额分摊\n共 1 条\n1\n50 条/页",
+              "clear": false
+            },
+            "after": {
+              "rows": 0,
+              "text": "银行水单列表\n水单搜索\n水单状态\n全部状态\n客户标识\n输入客户编号或名称\n查询\n水单录入\n本次列表 0 条\nUSD 0.00\n未分摊 USD 0.00\n水单号\t状态\t性质\t收款日\t付款人\t客户\t金额\t未分摊\n\n水单号\n\t\n状态\n\t\n性质\n\t\n收款日\n\t\n付款人\n\t\n客户\n\t\n金额\n\t\n未分摊\n\n\n\n没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选",
+              "clear": true
+            },
+            "shot": "screenshots/finance-receipts-confirm-empty-1280-0.png",
+            "reset": {
+              "rows": 1,
+              "text": "银行水单列表\n水单搜索\n水单状态\n全部状态\n客户标识\n输入客户编号或名称\n查询\n水单录入\n本次列表 1 条\nUSD 100.00\n未分摊 USD -20.00\n水单号\t状态\t性质\t收款日\t付款人\t客户\t金额\t未分摊\n\n水单号\n\t\n状态\n\t\n性质\n\t\n收款日\n\t\n付款人\n\t\n客户\n\t\n金额\n\t\n未分摊\n\nBR-MWYV53\t已分摊\t普通收款\t2026-11-12\tQA261112 测试客户\tQA261112 测试客户\tUSD 100.00\tUSD -20.00超额分摊\n共 1 条\n1\n50 条/页",
+              "clear": false
+            }
+          },
+          {
+            "filter": {
+              "i": 1,
+              "title": "应收账款查询",
+              "controls": [
+                {
+                  "j": 0,
+                  "id": "",
+                  "placeholder": "合同号 / 客户 / 报价号",
+                  "label": "应收搜索"
+                },
+                {
+                  "j": 1,
+                  "id": "",
+                  "placeholder": "",
+                  "label": "出口合同号"
+                },
+                {
+                  "j": 2,
+                  "id": "",
+                  "placeholder": "",
+                  "label": "发票号"
+                }
+              ],
+              "buttons": [
+                {
+                  "j": 0,
+                  "type": "submit",
+                  "aria": null,
+                  "text": "查询"
+                }
+              ]
+            },
+            "before": {
+              "rows": 1,
+              "text": "应收账款查询\n应收搜索\n出口合同号\n发票号\n查询\n本次列表 1 条\nUSD 392.50\n出口合同\t客户\t业务员\t合同金额\t已收款\t应收余额\t状态\n\n出口合同\n\t\n客户\n\t\n业务员\n\t\n合同金额\n\t\n已收款\n\t\n应收余额\n\t\n状态\n\nEC-F8D7RX\tQA261112 测试客户\t系统管理员\tUSD 512.50\tUSD 120.00\tUSD 392.50\t部分收款\n共 1 条\n1\n50 条/页",
+              "clear": false
+            },
+            "after": {
+              "rows": 0,
+              "text": "应收账款查询\n应收搜索\n出口合同号\n发票号\n查询\n本次列表 0 条\n0.00\n出口合同\t客户\t业务员\t合同金额\t已收款\t应收余额\t状态\n\n出口合同\n\t\n客户\n\t\n业务员\n\t\n合同金额\n\t\n已收款\n\t\n应收余额\n\t\n状态\n\n\n\n没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选",
+              "clear": true
+            },
+            "shot": "screenshots/finance-receipts-confirm-empty-1280-1.png",
+            "reset": {
+              "rows": 1,
+              "text": "应收账款查询\n应收搜索\n出口合同号\n发票号\n查询\n本次列表 1 条\nUSD 392.50\n出口合同\t客户\t业务员\t合同金额\t已收款\t应收余额\t状态\n\n出口合同\n\t\n客户\n\t\n业务员\n\t\n合同金额\n\t\n已收款\n\t\n应收余额\n\t\n状态\n\nEC-F8D7RX\tQA261112 测试客户\t系统管理员\tUSD 512.50\tUSD 120.00\tUSD 392.50\t部分收款\n共 1 条\n1\n50 条/页",
+              "clear": false
+            }
+          }
+        ]
+      },
+      {
+        "view": [
+          390,
+          844
+        ],
+        "cases": [
+          {
+            "filter": {
+              "i": 0,
+              "title": "银行水单列表",
+              "controls": [
+                {
+                  "j": 0,
+                  "id": "",
+                  "placeholder": "水单号 / 付款人 / 客户",
+                  "label": "水单搜索"
+                }
+              ],
+              "buttons": [
+                {
+                  "j": 0,
+                  "type": "submit",
+                  "aria": null,
+                  "text": "查询"
+                }
+              ]
+            },
+            "before": {
+              "rows": 1,
+              "text": "银行水单列表\n水单搜索\n水单状态\n全部状态\n客户标识\n输入客户编号或名称\n查询\n水单录入\n本次列表 1 条\nUSD 100.00\n未分摊 USD -20.00\n水单号\t状态\t性质\t收款日\t付款人\t客户\t金额\t未分摊\n\n水单号\n\t\n状态\n\t\n性质\n\t\n收款日\n\t\n付款人\n\t\n客户\n\t\n金额\n\t\n未分摊\n\nBR-MWYV53\t已分摊\t普通收款\t2026-11-12\tQA261112 测试客户\tQA261112 测试客户\tUSD 100.00\tUSD -20.00超额分摊\n共 1 条\n1",
+              "clear": false
+            },
+            "after": {
+              "rows": 0,
+              "text": "银行水单列表\n水单搜索\n水单状态\n全部状态\n客户标识\n输入客户编号或名称\n查询\n水单录入\n本次列表 0 条\nUSD 0.00\n未分摊 USD 0.00\n水单号\t状态\t性质\t收款日\t付款人\t客户\t金额\t未分摊\n\n水单号\n\t\n状态\n\t\n性质\n\t\n收款日\n\t\n付款人\n\t\n客户\n\t\n金额\n\t\n未分摊\n\n\n\n没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选",
+              "clear": true
+            },
+            "shot": "screenshots/finance-receipts-confirm-empty-390-0.png",
+            "reset": {
+              "rows": 1,
+              "text": "银行水单列表\n水单搜索\n水单状态\n全部状态\n客户标识\n输入客户编号或名称\n查询\n水单录入\n本次列表 1 条\nUSD 100.00\n未分摊 USD -20.00\n水单号\t状态\t性质\t收款日\t付款人\t客户\t金额\t未分摊\n\n水单号\n\t\n状态\n\t\n性质\n\t\n收款日\n\t\n付款人\n\t\n客户\n\t\n金额\n\t\n未分摊\n\nBR-MWYV53\t已分摊\t普通收款\t2026-11-12\tQA261112 测试客户\tQA261112 测试客户\tUSD 100.00\tUSD -20.00超额分摊\n共 1 条\n1",
+              "clear": false
+            }
+          },
+          {
+            "filter": {
+              "i": 1,
+              "title": "应收账款查询",
+              "controls": [
+                {
+                  "j": 0,
+                  "id": "",
+                  "placeholder": "合同号 / 客户 / 报价号",
+                  "label": "应收搜索"
+                },
+                {
+                  "j": 1,
+                  "id": "",
+                  "placeholder": "",
+                  "label": "出口合同号"
+                },
+                {
+                  "j": 2,
+                  "id": "",
+                  "placeholder": "",
+                  "label": "发票号"
+                }
+              ],
+              "buttons": [
+                {
+                  "j": 0,
+                  "type": "submit",
+                  "aria": null,
+                  "text": "查询"
+                }
+              ]
+            },
+            "before": {
+              "rows": 1,
+              "text": "应收账款查询\n应收搜索\n出口合同号\n发票号\n查询\n本次列表 1 条\nUSD 392.50\n出口合同\t客户\t业务员\t合同金额\t已收款\t应收余额\t状态\n\n出口合同\n\t\n客户\n\t\n业务员\n\t\n合同金额\n\t\n已收款\n\t\n应收余额\n\t\n状态\n\nEC-F8D7RX\tQA261112 测试客户\t系统管理员\tUSD 512.50\tUSD 120.00\tUSD 392.50\t部分收款\n共 1 条\n1",
+              "clear": false
+            },
+            "after": {
+              "rows": 0,
+              "text": "应收账款查询\n应收搜索\n出口合同号\n发票号\n查询\n本次列表 0 条\n0.00\n出口合同\t客户\t业务员\t合同金额\t已收款\t应收余额\t状态\n\n出口合同\n\t\n客户\n\t\n业务员\n\t\n合同金额\n\t\n已收款\n\t\n应收余额\n\t\n状态\n\n\n\n没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选",
+              "clear": true
+            },
+            "shot": "screenshots/finance-receipts-confirm-empty-390-1.png",
+            "reset": {
+              "rows": 1,
+              "text": "应收账款查询\n应收搜索\n出口合同号\n发票号\n查询\n本次列表 1 条\nUSD 392.50\n出口合同\t客户\t业务员\t合同金额\t已收款\t应收余额\t状态\n\n出口合同\n\t\n客户\n\t\n业务员\n\t\n合同金额\n\t\n已收款\n\t\n应收余额\n\t\n状态\n\nEC-F8D7RX\tQA261112 测试客户\t系统管理员\tUSD 512.50\tUSD 120.00\tUSD 392.50\t部分收款\n共 1 条\n1",
+              "clear": false
+            }
+          }
+        ]
+      }
+    ],
+    "errors": []
+  },
+  {
+    "route": "/finance/payments",
+    "build": "index-BwXFwN9I.js",
+    "filters": [
+      {
+        "view": [
+          1440,
+          900
+        ],
+        "cases": [
+          {
+            "filter": {
+              "i": 0,
+              "title": "供应商发票列表",
+              "controls": [
+                {
+                  "j": 0,
+                  "id": "",
+                  "placeholder": "",
+                  "label": "发票搜索"
+                },
+                {
+                  "j": 3,
+                  "id": "",
+                  "placeholder": "",
+                  "label": "采购合同号"
+                }
+              ],
+              "buttons": [
+                {
+                  "j": 0,
+                  "type": "submit",
+                  "aria": null,
+                  "text": "查询"
+                }
+              ]
+            },
+            "before": {
+              "rows": 2,
+              "text": "供应商发票列表\n发票搜索\n付款状态\n全部状态\n供应商\n输入供应商编号或名称\n采购合同号\n查询\n发票登记\n供应商发票\t状态\t供应商\t采购合同\t发票金额\t已付\t未付\t超付\nUIQA-20261117-04-INV01\t已付清\tQA261112 测试供应商\tPC-HR36RU\tCNY 0.01\tCNY 0.01\tCNY 0.00\t-\nQA261112-INV01\t已付清\tQA261112 测试供应商\tPC-HR36RU\tRMB 100.00\tRMB 120.00\tRMB 0.00\tRMB 20.00\n共 2 条\n1\n50 条/页",
+              "clear": false
+            },
+            "after": {
+              "rows": 0,
+              "text": "供应商发票列表\n发票搜索\n付款状态\n全部状态\n供应商\n输入供应商编号或名称\n采购合同号\n查询\n发票登记\n供应商发票\t状态\t供应商\t采购合同\t发票金额\t已付\t未付\t超付\n\n\n没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选",
+              "clear": true
+            },
+            "shot": "screenshots/finance-payments-confirm-empty-1440-0.png",
+            "reset": {
+              "rows": 2,
+              "text": "供应商发票列表\n发票搜索\n付款状态\n全部状态\n供应商\n输入供应商编号或名称\n采购合同号\n查询\n发票登记\n供应商发票\t状态\t供应商\t采购合同\t发票金额\t已付\t未付\t超付\nUIQA-20261117-04-INV01\t已付清\tQA261112 测试供应商\tPC-HR36RU\tCNY 0.01\tCNY 0.01\tCNY 0.00\t-\nQA261112-INV01\t已付清\tQA261112 测试供应商\tPC-HR36RU\tRMB 100.00\tRMB 120.00\tRMB 0.00\tRMB 20.00\n共 2 条\n1\n50 条/页",
+              "clear": false
+            }
+          },
+          {
+            "filter": {
+              "i": 1,
+              "title": "应付账款查询",
+              "controls": [
+                {
+                  "j": 0,
+                  "id": "",
+                  "placeholder": "",
+                  "label": "应付搜索"
+                },
+                {
+                  "j": 3,
+                  "id": "",
+                  "placeholder": "",
+                  "label": "采购合同号"
+                }
+              ],
+              "buttons": [
+                {
+                  "j": 0,
+                  "type": "submit",
+                  "aria": null,
+                  "text": "查询"
+                }
+              ]
+            },
+            "before": {
+              "rows": 2,
+              "text": "应付账款查询\n应付搜索\n应付状态\n全部状态\n供应商\n输入供应商编号或名称\n采购合同号\n查询\n供应商发票\t供应商\t采购合同\t发票金额\t已付款\t应付余额\t超付\t状态\nQA261112-INV01\tQA261112 测试供应商\tPC-HR36RU\tRMB 100.00\tRMB 120.00\tRMB 0.00\tRMB 20.00\t已付清\nUIQA-20261117-04-INV01\tQA261112 测试供应商\tPC-HR36RU\tCNY 0.01\tCNY 0.01\tCNY 0.00\t-\t已付清\n共 2 条\n1\n50 条/页",
+              "clear": false
+            },
+            "after": {
+              "rows": 0,
+              "text": "应付账款查询\n应付搜索\n应付状态\n全部状态\n供应商\n输入供应商编号或名称\n采购合同号\n查询\n供应商发票\t供应商\t采购合同\t发票金额\t已付款\t应付余额\t超付\t状态\n\n\n没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选",
+              "clear": true
+            },
+            "shot": "screenshots/finance-payments-confirm-empty-1440-1.png",
+            "reset": {
+              "rows": 2,
+              "text": "应付账款查询\n应付搜索\n应付状态\n全部状态\n供应商\n输入供应商编号或名称\n采购合同号\n查询\n供应商发票\t供应商\t采购合同\t发票金额\t已付款\t应付余额\t超付\t状态\nQA261112-INV01\tQA261112 测试供应商\tPC-HR36RU\tRMB 100.00\tRMB 120.00\tRMB 0.00\tRMB 20.00\t已付清\nUIQA-20261117-04-INV01\tQA261112 测试供应商\tPC-HR36RU\tCNY 0.01\tCNY 0.01\tCNY 0.00\t-\t已付清\n共 2 条\n1\n50 条/页",
+              "clear": false
+            }
+          }
+        ]
+      },
+      {
+        "view": [
+          1280,
+          720
+        ],
+        "cases": [
+          {
+            "filter": {
+              "i": 0,
+              "title": "供应商发票列表",
+              "controls": [
+                {
+                  "j": 0,
+                  "id": "",
+                  "placeholder": "",
+                  "label": "发票搜索"
+                },
+                {
+                  "j": 3,
+                  "id": "",
+                  "placeholder": "",
+                  "label": "采购合同号"
+                }
+              ],
+              "buttons": [
+                {
+                  "j": 0,
+                  "type": "submit",
+                  "aria": null,
+                  "text": "查询"
+                }
+              ]
+            },
+            "before": {
+              "rows": 2,
+              "text": "供应商发票列表\n发票搜索\n付款状态\n全部状态\n供应商\n输入供应商编号或名称\n采购合同号\n查询\n发票登记\n供应商发票\t状态\t供应商\t采购合同\t发票金额\t已付\t未付\t超付\nUIQA-20261117-04-INV01\t已付清\tQA261112 测试供应商\tPC-HR36RU\tCNY 0.01\tCNY 0.01\tCNY 0.00\t-\nQA261112-INV01\t已付清\tQA261112 测试供应商\tPC-HR36RU\tRMB 100.00\tRMB 120.00\tRMB 0.00\tRMB 20.00\n共 2 条\n1\n50 条/页",
+              "clear": false
+            },
+            "after": {
+              "rows": 0,
+              "text": "供应商发票列表\n发票搜索\n付款状态\n全部状态\n供应商\n输入供应商编号或名称\n采购合同号\n查询\n发票登记\n供应商发票\t状态\t供应商\t采购合同\t发票金额\t已付\t未付\t超付\n\n\n没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选",
+              "clear": true
+            },
+            "shot": "screenshots/finance-payments-confirm-empty-1280-0.png",
+            "reset": {
+              "rows": 2,
+              "text": "供应商发票列表\n发票搜索\n付款状态\n全部状态\n供应商\n输入供应商编号或名称\n采购合同号\n查询\n发票登记\n供应商发票\t状态\t供应商\t采购合同\t发票金额\t已付\t未付\t超付\nUIQA-20261117-04-INV01\t已付清\tQA261112 测试供应商\tPC-HR36RU\tCNY 0.01\tCNY 0.01\tCNY 0.00\t-\nQA261112-INV01\t已付清\tQA261112 测试供应商\tPC-HR36RU\tRMB 100.00\tRMB 120.00\tRMB 0.00\tRMB 20.00\n共 2 条\n1\n50 条/页",
+              "clear": false
+            }
+          },
+          {
+            "filter": {
+              "i": 1,
+              "title": "应付账款查询",
+              "controls": [
+                {
+                  "j": 0,
+                  "id": "",
+                  "placeholder": "",
+                  "label": "应付搜索"
+                },
+                {
+                  "j": 3,
+                  "id": "",
+                  "placeholder": "",
+                  "label": "采购合同号"
+                }
+              ],
+              "buttons": [
+                {
+                  "j": 0,
+                  "type": "submit",
+                  "aria": null,
+                  "text": "查询"
+                }
+              ]
+            },
+            "before": {
+              "rows": 2,
+              "text": "应付账款查询\n应付搜索\n应付状态\n全部状态\n供应商\n输入供应商编号或名称\n采购合同号\n查询\n供应商发票\t供应商\t采购合同\t发票金额\t已付款\t应付余额\t超付\t状态\nQA261112-INV01\tQA261112 测试供应商\tPC-HR36RU\tRMB 100.00\tRMB 120.00\tRMB 0.00\tRMB 20.00\t已付清\nUIQA-20261117-04-INV01\tQA261112 测试供应商\tPC-HR36RU\tCNY 0.01\tCNY 0.01\tCNY 0.00\t-\t已付清\n共 2 条\n1\n50 条/页",
+              "clear": false
+            },
+            "after": {
+              "rows": 0,
+              "text": "应付账款查询\n应付搜索\n应付状态\n全部状态\n供应商\n输入供应商编号或名称\n采购合同号\n查询\n供应商发票\t供应商\t采购合同\t发票金额\t已付款\t应付余额\t超付\t状态\n\n\n没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选",
+              "clear": true
+            },
+            "shot": "screenshots/finance-payments-confirm-empty-1280-1.png",
+            "reset": {
+              "rows": 2,
+              "text": "应付账款查询\n应付搜索\n应付状态\n全部状态\n供应商\n输入供应商编号或名称\n采购合同号\n查询\n供应商发票\t供应商\t采购合同\t发票金额\t已付款\t应付余额\t超付\t状态\nQA261112-INV01\tQA261112 测试供应商\tPC-HR36RU\tRMB 100.00\tRMB 120.00\tRMB 0.00\tRMB 20.00\t已付清\nUIQA-20261117-04-INV01\tQA261112 测试供应商\tPC-HR36RU\tCNY 0.01\tCNY 0.01\tCNY 0.00\t-\t已付清\n共 2 条\n1\n50 条/页",
+              "clear": false
+            }
+          }
+        ]
+      },
+      {
+        "view": [
+          390,
+          844
+        ],
+        "cases": [
+          {
+            "filter": {
+              "i": 0,
+              "title": "供应商发票列表",
+              "controls": [
+                {
+                  "j": 0,
+                  "id": "",
+                  "placeholder": "",
+                  "label": "发票搜索"
+                },
+                {
+                  "j": 3,
+                  "id": "",
+                  "placeholder": "",
+                  "label": "采购合同号"
+                }
+              ],
+              "buttons": [
+                {
+                  "j": 0,
+                  "type": "submit",
+                  "aria": null,
+                  "text": "查询"
+                }
+              ]
+            },
+            "before": {
+              "rows": 2,
+              "text": "供应商发票列表\n发票搜索\n付款状态\n全部状态\n供应商\n输入供应商编号或名称\n采购合同号\n查询\n发票登记\n供应商发票\t状态\t供应商\t采购合同\t发票金额\t已付\t未付\t超付\nUIQA-20261117-04-INV01\t已付清\tQA261112 测试供应商\tPC-HR36RU\tCNY 0.01\tCNY 0.01\tCNY 0.00\t-\nQA261112-INV01\t已付清\tQA261112 测试供应商\tPC-HR36RU\tRMB 100.00\tRMB 120.00\tRMB 0.00\tRMB 20.00\n共 2 条\n1",
+              "clear": false
+            },
+            "after": {
+              "rows": 0,
+              "text": "供应商发票列表\n发票搜索\n付款状态\n全部状态\n供应商\n输入供应商编号或名称\n采购合同号\n查询\n发票登记\n供应商发票\t状态\t供应商\t采购合同\t发票金额\t已付\t未付\t超付\n\n\n没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选",
+              "clear": true
+            },
+            "shot": "screenshots/finance-payments-confirm-empty-390-0.png",
+            "reset": {
+              "rows": 2,
+              "text": "供应商发票列表\n发票搜索\n付款状态\n全部状态\n供应商\n输入供应商编号或名称\n采购合同号\n查询\n发票登记\n供应商发票\t状态\t供应商\t采购合同\t发票金额\t已付\t未付\t超付\nUIQA-20261117-04-INV01\t已付清\tQA261112 测试供应商\tPC-HR36RU\tCNY 0.01\tCNY 0.01\tCNY 0.00\t-\nQA261112-INV01\t已付清\tQA261112 测试供应商\tPC-HR36RU\tRMB 100.00\tRMB 120.00\tRMB 0.00\tRMB 20.00\n共 2 条\n1",
+              "clear": false
+            }
+          },
+          {
+            "filter": {
+              "i": 1,
+              "title": "应付账款查询",
+              "controls": [
+                {
+                  "j": 0,
+                  "id": "",
+                  "placeholder": "",
+                  "label": "应付搜索"
+                },
+                {
+                  "j": 3,
+                  "id": "",
+                  "placeholder": "",
+                  "label": "采购合同号"
+                }
+              ],
+              "buttons": [
+                {
+                  "j": 0,
+                  "type": "submit",
+                  "aria": null,
+                  "text": "查询"
+                }
+              ]
+            },
+            "before": {
+              "rows": 2,
+              "text": "应付账款查询\n应付搜索\n应付状态\n全部状态\n供应商\n输入供应商编号或名称\n采购合同号\n查询\n供应商发票\t供应商\t采购合同\t发票金额\t已付款\t应付余额\t超付\t状态\nQA261112-INV01\tQA261112 测试供应商\tPC-HR36RU\tRMB 100.00\tRMB 120.00\tRMB 0.00\tRMB 20.00\t已付清\nUIQA-20261117-04-INV01\tQA261112 测试供应商\tPC-HR36RU\tCNY 0.01\tCNY 0.01\tCNY 0.00\t-\t已付清\n共 2 条\n1",
+              "clear": false
+            },
+            "after": {
+              "rows": 0,
+              "text": "应付账款查询\n应付搜索\n应付状态\n全部状态\n供应商\n输入供应商编号或名称\n采购合同号\n查询\n供应商发票\t供应商\t采购合同\t发票金额\t已付款\t应付余额\t超付\t状态\n\n\n没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选",
+              "clear": true
+            },
+            "shot": "screenshots/finance-payments-confirm-empty-390-1.png",
+            "reset": {
+              "rows": 2,
+              "text": "应付账款查询\n应付搜索\n应付状态\n全部状态\n供应商\n输入供应商编号或名称\n采购合同号\n查询\n供应商发票\t供应商\t采购合同\t发票金额\t已付款\t应付余额\t超付\t状态\nQA261112-INV01\tQA261112 测试供应商\tPC-HR36RU\tRMB 100.00\tRMB 120.00\tRMB 0.00\tRMB 20.00\t已付清\nUIQA-20261117-04-INV01\tQA261112 测试供应商\tPC-HR36RU\tCNY 0.01\tCNY 0.01\tCNY 0.00\t-\t已付清\n共 2 条\n1",
+              "clear": false
+            }
+          }
+        ]
+      }
+    ],
+    "errors": []
+  },
+  {
+    "route": "/finance/fees",
+    "build": "index-BwXFwN9I.js",
+    "filters": [
+      {
+        "view": [
+          1440,
+          900
+        ],
+        "cases": [
+          {
+            "filter": {
+              "i": 0,
+              "title": "合作伙伴费用发票",
+              "controls": [
+                {
+                  "j": 0,
+                  "id": "",
+                  "placeholder": "",
+                  "label": "费用发票搜索"
+                },
+                {
+                  "j": 3,
+                  "id": "",
+                  "placeholder": "",
+                  "label": "合作伙伴标识"
+                },
+                {
+                  "j": 4,
+                  "id": "",
+                  "placeholder": "",
+                  "label": "出运单号"
+                }
+              ],
+              "buttons": [
+                {
+                  "j": 0,
+                  "type": "submit",
+                  "aria": null,
+                  "text": "查询"
+                }
+              ]
+            },
+            "before": {
+              "rows": 1,
+              "text": "合作伙伴费用发票\n费用发票搜索\n发票状态\n全部状态\n费用类型\n全部类型\n合作伙伴标识\n出运单号\n查询\n发票登记\n费用发票\t状态\t合作伙伴\t出运单\t费用类型\t发票金额\t未付\n\n费用发票\n\t\n状态\n\t\n合作伙伴\n\t\n出运单\n\t\n费用类型\n\t\n发票金额\n\t\n未付\n\nQA261112-FEE01\t已付清\tQA261112 测试货代\tSP-DAEPEG\t货代费\tUSD 20.00\tUSD 0.00\n共 1 条\n1\n50 条/页",
+              "clear": false
+            },
+            "after": {
+              "rows": 0,
+              "text": "合作伙伴费用发票\n费用发票搜索\n发票状态\n全部状态\n费用类型\n全部类型\n合作伙伴标识\n出运单号\n查询\n发票登记\n费用发票\t状态\t合作伙伴\t出运单\t费用类型\t发票金额\t未付\n\n费用发票\n\t\n状态\n\t\n合作伙伴\n\t\n出运单\n\t\n费用类型\n\t\n发票金额\n\t\n未付\n\n\n\n没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选",
+              "clear": true
+            },
+            "shot": "screenshots/finance-fees-confirm-empty-1440-0.png",
+            "reset": {
+              "rows": 1,
+              "text": "合作伙伴费用发票\n费用发票搜索\n发票状态\n全部状态\n费用类型\n全部类型\n合作伙伴标识\n出运单号\n查询\n发票登记\n费用发票\t状态\t合作伙伴\t出运单\t费用类型\t发票金额\t未付\n\n费用发票\n\t\n状态\n\t\n合作伙伴\n\t\n出运单\n\t\n费用类型\n\t\n发票金额\n\t\n未付\n\nQA261112-FEE01\t已付清\tQA261112 测试货代\tSP-DAEPEG\t货代费\tUSD 20.00\tUSD 0.00\n共 1 条\n1\n50 条/页",
+              "clear": false
+            }
+          },
+          {
+            "filter": {
+              "i": 1,
+              "title": "应付费用查询",
+              "controls": [
+                {
+                  "j": 0,
+                  "id": "",
+                  "placeholder": "",
+                  "label": "应付费用搜索"
+                },
+                {
+                  "j": 3,
+                  "id": "",
+                  "placeholder": "",
+                  "label": "合作伙伴标识"
+                },
+                {
+                  "j": 4,
+                  "id": "",
+                  "placeholder": "",
+                  "label": "出运单号"
+                }
+              ],
+              "buttons": [
+                {
+                  "j": 0,
+                  "type": "submit",
+                  "aria": null,
+                  "text": "查询"
+                }
+              ]
+            },
+            "before": {
+              "rows": 1,
+              "text": "应付费用查询\n应付费用搜索\n应付状态\n全部状态\n费用类型\n全部类型\n合作伙伴标识\n出运单号\n查询\n费用发票\t合作伙伴\t出运单\t费用类型\t发票金额\t已付费\t应付余额\t状态\n\n费用发票\n\t\n合作伙伴\n\t\n出运单\n\t\n费用类型\n\t\n发票金额\n\t\n已付费\n\t\n应付余额\n\t\n状态\n\nQA261112-FEE01\tQA261112 测试货代\tSP-DAEPEG\t货代费\tUSD 20.00\tUSD 20.00\tUSD 0.00\t已付清\n共 1 条\n1\n50 条/页",
+              "clear": false
+            },
+            "after": {
+              "rows": 0,
+              "text": "应付费用查询\n应付费用搜索\n应付状态\n全部状态\n费用类型\n全部类型\n合作伙伴标识\n出运单号\n查询\n费用发票\t合作伙伴\t出运单\t费用类型\t发票金额\t已付费\t应付余额\t状态\n\n费用发票\n\t\n合作伙伴\n\t\n出运单\n\t\n费用类型\n\t\n发票金额\n\t\n已付费\n\t\n应付余额\n\t\n状态\n\n\n\n没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选",
+              "clear": true
+            },
+            "shot": "screenshots/finance-fees-confirm-empty-1440-1.png",
+            "reset": {
+              "rows": 1,
+              "text": "应付费用查询\n应付费用搜索\n应付状态\n全部状态\n费用类型\n全部类型\n合作伙伴标识\n出运单号\n查询\n费用发票\t合作伙伴\t出运单\t费用类型\t发票金额\t已付费\t应付余额\t状态\n\n费用发票\n\t\n合作伙伴\n\t\n出运单\n\t\n费用类型\n\t\n发票金额\n\t\n已付费\n\t\n应付余额\n\t\n状态\n\nQA261112-FEE01\tQA261112 测试货代\tSP-DAEPEG\t货代费\tUSD 20.00\tUSD 20.00\tUSD 0.00\t已付清\n共 1 条\n1\n50 条/页",
+              "clear": false
+            }
+          }
+        ]
+      },
+      {
+        "view": [
+          1280,
+          720
+        ],
+        "cases": [
+          {
+            "filter": {
+              "i": 0,
+              "title": "合作伙伴费用发票",
+              "controls": [
+                {
+                  "j": 0,
+                  "id": "",
+                  "placeholder": "",
+                  "label": "费用发票搜索"
+                },
+                {
+                  "j": 3,
+                  "id": "",
+                  "placeholder": "",
+                  "label": "合作伙伴标识"
+                },
+                {
+                  "j": 4,
+                  "id": "",
+                  "placeholder": "",
+                  "label": "出运单号"
+                }
+              ],
+              "buttons": [
+                {
+                  "j": 0,
+                  "type": "submit",
+                  "aria": null,
+                  "text": "查询"
+                }
+              ]
+            },
+            "before": {
+              "rows": 1,
+              "text": "合作伙伴费用发票\n费用发票搜索\n发票状态\n全部状态\n费用类型\n全部类型\n合作伙伴标识\n出运单号\n查询\n发票登记\n费用发票\t状态\t合作伙伴\t出运单\t费用类型\t发票金额\t未付\n\n费用发票\n\t\n状态\n\t\n合作伙伴\n\t\n出运单\n\t\n费用类型\n\t\n发票金额\n\t\n未付\n\nQA261112-FEE01\t已付清\tQA261112 测试货代\tSP-DAEPEG\t货代费\tUSD 20.00\tUSD 0.00\n共 1 条\n1\n50 条/页",
+              "clear": false
+            },
+            "after": {
+              "rows": 0,
+              "text": "合作伙伴费用发票\n费用发票搜索\n发票状态\n全部状态\n费用类型\n全部类型\n合作伙伴标识\n出运单号\n查询\n发票登记\n费用发票\t状态\t合作伙伴\t出运单\t费用类型\t发票金额\t未付\n\n费用发票\n\t\n状态\n\t\n合作伙伴\n\t\n出运单\n\t\n费用类型\n\t\n发票金额\n\t\n未付\n\n\n\n没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选",
+              "clear": true
+            },
+            "shot": "screenshots/finance-fees-confirm-empty-1280-0.png",
+            "reset": {
+              "rows": 1,
+              "text": "合作伙伴费用发票\n费用发票搜索\n发票状态\n全部状态\n费用类型\n全部类型\n合作伙伴标识\n出运单号\n查询\n发票登记\n费用发票\t状态\t合作伙伴\t出运单\t费用类型\t发票金额\t未付\n\n费用发票\n\t\n状态\n\t\n合作伙伴\n\t\n出运单\n\t\n费用类型\n\t\n发票金额\n\t\n未付\n\nQA261112-FEE01\t已付清\tQA261112 测试货代\tSP-DAEPEG\t货代费\tUSD 20.00\tUSD 0.00\n共 1 条\n1\n50 条/页",
+              "clear": false
+            }
+          },
+          {
+            "filter": {
+              "i": 1,
+              "title": "应付费用查询",
+              "controls": [
+                {
+                  "j": 0,
+                  "id": "",
+                  "placeholder": "",
+                  "label": "应付费用搜索"
+                },
+                {
+                  "j": 3,
+                  "id": "",
+                  "placeholder": "",
+                  "label": "合作伙伴标识"
+                },
+                {
+                  "j": 4,
+                  "id": "",
+                  "placeholder": "",
+                  "label": "出运单号"
+                }
+              ],
+              "buttons": [
+                {
+                  "j": 0,
+                  "type": "submit",
+                  "aria": null,
+                  "text": "查询"
+                }
+              ]
+            },
+            "before": {
+              "rows": 1,
+              "text": "应付费用查询\n应付费用搜索\n应付状态\n全部状态\n费用类型\n全部类型\n合作伙伴标识\n出运单号\n查询\n费用发票\t合作伙伴\t出运单\t费用类型\t发票金额\t已付费\t应付余额\t状态\n\n费用发票\n\t\n合作伙伴\n\t\n出运单\n\t\n费用类型\n\t\n发票金额\n\t\n已付费\n\t\n应付余额\n\t\n状态\n\nQA261112-FEE01\tQA261112 测试货代\tSP-DAEPEG\t货代费\tUSD 20.00\tUSD 20.00\tUSD 0.00\t已付清\n共 1 条\n1\n50 条/页",
+              "clear": false
+            },
+            "after": {
+              "rows": 0,
+              "text": "应付费用查询\n应付费用搜索\n应付状态\n全部状态\n费用类型\n全部类型\n合作伙伴标识\n出运单号\n查询\n费用发票\t合作伙伴\t出运单\t费用类型\t发票金额\t已付费\t应付余额\t状态\n\n费用发票\n\t\n合作伙伴\n\t\n出运单\n\t\n费用类型\n\t\n发票金额\n\t\n已付费\n\t\n应付余额\n\t\n状态\n\n\n\n没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选",
+              "clear": true
+            },
+            "shot": "screenshots/finance-fees-confirm-empty-1280-1.png",
+            "reset": {
+              "rows": 1,
+              "text": "应付费用查询\n应付费用搜索\n应付状态\n全部状态\n费用类型\n全部类型\n合作伙伴标识\n出运单号\n查询\n费用发票\t合作伙伴\t出运单\t费用类型\t发票金额\t已付费\t应付余额\t状态\n\n费用发票\n\t\n合作伙伴\n\t\n出运单\n\t\n费用类型\n\t\n发票金额\n\t\n已付费\n\t\n应付余额\n\t\n状态\n\nQA261112-FEE01\tQA261112 测试货代\tSP-DAEPEG\t货代费\tUSD 20.00\tUSD 20.00\tUSD 0.00\t已付清\n共 1 条\n1\n50 条/页",
+              "clear": false
+            }
+          }
+        ]
+      },
+      {
+        "view": [
+          390,
+          844
+        ],
+        "cases": [
+          {
+            "filter": {
+              "i": 0,
+              "title": "合作伙伴费用发票",
+              "controls": [
+                {
+                  "j": 0,
+                  "id": "",
+                  "placeholder": "",
+                  "label": "费用发票搜索"
+                },
+                {
+                  "j": 3,
+                  "id": "",
+                  "placeholder": "",
+                  "label": "合作伙伴标识"
+                },
+                {
+                  "j": 4,
+                  "id": "",
+                  "placeholder": "",
+                  "label": "出运单号"
+                }
+              ],
+              "buttons": [
+                {
+                  "j": 0,
+                  "type": "submit",
+                  "aria": null,
+                  "text": "查询"
+                }
+              ]
+            },
+            "before": {
+              "rows": 1,
+              "text": "合作伙伴费用发票\n费用发票搜索\n发票状态\n全部状态\n费用类型\n全部类型\n合作伙伴标识\n出运单号\n查询\n发票登记\n费用发票\t状态\t合作伙伴\t出运单\t费用类型\t发票金额\t未付\n\n费用发票\n\t\n状态\n\t\n合作伙伴\n\t\n出运单\n\t\n费用类型\n\t\n发票金额\n\t\n未付\n\nQA261112-FEE01\t已付清\tQA261112 测试货代\tSP-DAEPEG\t货代费\tUSD 20.00\tUSD 0.00\n共 1 条\n1",
+              "clear": false
+            },
+            "after": {
+              "rows": 0,
+              "text": "合作伙伴费用发票\n费用发票搜索\n发票状态\n全部状态\n费用类型\n全部类型\n合作伙伴标识\n出运单号\n查询\n发票登记\n费用发票\t状态\t合作伙伴\t出运单\t费用类型\t发票金额\t未付\n\n费用发票\n\t\n状态\n\t\n合作伙伴\n\t\n出运单\n\t\n费用类型\n\t\n发票金额\n\t\n未付\n\n\n\n没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选",
+              "clear": true
+            },
+            "shot": "screenshots/finance-fees-confirm-empty-390-0.png",
+            "reset": {
+              "rows": 1,
+              "text": "合作伙伴费用发票\n费用发票搜索\n发票状态\n全部状态\n费用类型\n全部类型\n合作伙伴标识\n出运单号\n查询\n发票登记\n费用发票\t状态\t合作伙伴\t出运单\t费用类型\t发票金额\t未付\n\n费用发票\n\t\n状态\n\t\n合作伙伴\n\t\n出运单\n\t\n费用类型\n\t\n发票金额\n\t\n未付\n\nQA261112-FEE01\t已付清\tQA261112 测试货代\tSP-DAEPEG\t货代费\tUSD 20.00\tUSD 0.00\n共 1 条\n1",
+              "clear": false
+            }
+          },
+          {
+            "filter": {
+              "i": 1,
+              "title": "应付费用查询",
+              "controls": [
+                {
+                  "j": 0,
+                  "id": "",
+                  "placeholder": "",
+                  "label": "应付费用搜索"
+                },
+                {
+                  "j": 3,
+                  "id": "",
+                  "placeholder": "",
+                  "label": "合作伙伴标识"
+                },
+                {
+                  "j": 4,
+                  "id": "",
+                  "placeholder": "",
+                  "label": "出运单号"
+                }
+              ],
+              "buttons": [
+                {
+                  "j": 0,
+                  "type": "submit",
+                  "aria": null,
+                  "text": "查询"
+                }
+              ]
+            },
+            "before": {
+              "rows": 1,
+              "text": "应付费用查询\n应付费用搜索\n应付状态\n全部状态\n费用类型\n全部类型\n合作伙伴标识\n出运单号\n查询\n费用发票\t合作伙伴\t出运单\t费用类型\t发票金额\t已付费\t应付余额\t状态\n\n费用发票\n\t\n合作伙伴\n\t\n出运单\n\t\n费用类型\n\t\n发票金额\n\t\n已付费\n\t\n应付余额\n\t\n状态\n\nQA261112-FEE01\tQA261112 测试货代\tSP-DAEPEG\t货代费\tUSD 20.00\tUSD 20.00\tUSD 0.00\t已付清\n共 1 条\n1",
+              "clear": false
+            },
+            "after": {
+              "rows": 0,
+              "text": "应付费用查询\n应付费用搜索\n应付状态\n全部状态\n费用类型\n全部类型\n合作伙伴标识\n出运单号\n查询\n费用发票\t合作伙伴\t出运单\t费用类型\t发票金额\t已付费\t应付余额\t状态\n\n费用发票\n\t\n合作伙伴\n\t\n出运单\n\t\n费用类型\n\t\n发票金额\n\t\n已付费\n\t\n应付余额\n\t\n状态\n\n\n\n没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选",
+              "clear": true
+            },
+            "shot": "screenshots/finance-fees-confirm-empty-390-1.png",
+            "reset": {
+              "rows": 1,
+              "text": "应付费用查询\n应付费用搜索\n应付状态\n全部状态\n费用类型\n全部类型\n合作伙伴标识\n出运单号\n查询\n费用发票\t合作伙伴\t出运单\t费用类型\t发票金额\t已付费\t应付余额\t状态\n\n费用发票\n\t\n合作伙伴\n\t\n出运单\n\t\n费用类型\n\t\n发票金额\n\t\n已付费\n\t\n应付余额\n\t\n状态\n\nQA261112-FEE01\tQA261112 测试货代\tSP-DAEPEG\t货代费\tUSD 20.00\tUSD 20.00\tUSD 0.00\t已付清\n共 1 条\n1",
+              "clear": false
+            }
+          }
+        ]
+      }
+    ],
+    "errors": []
+  },
+  {
+    "route": "/finance/tax",
+    "build": "index-BwXFwN9I.js",
+    "filters": [
+      {
+        "view": [
+          1440,
+          900
+        ],
+        "cases": [
+          {
+            "filter": {
+              "i": 0,
+              "title": "核销单列表",
+              "controls": [
+                {
+                  "j": 0,
+                  "id": "",
+                  "placeholder": "",
+                  "label": "核销单搜索"
+                },
+                {
+                  "j": 4,
+                  "id": "",
+                  "placeholder": "",
+                  "label": "出运单号"
+                }
+              ],
+              "buttons": [
+                {
+                  "j": 0,
+                  "type": "submit",
+                  "aria": null,
+                  "text": "查询"
+                }
+              ]
+            },
+            "before": {
+              "rows": 1,
+              "text": "核销单列表\n核销单搜索\n进度状态\n全部状态\n提醒状态\n全部提醒\n业务员\n输入关键词搜索\n出运单号\n查询\n领用核销单\n核销单\t状态\t提醒\t出运单\t有效期\t可退税\t已退税\nVD-DZAUMQ\t已退税\t已完成\tSP-DAEPEG\t2026-12-12\tUSD 10.00\tUSD 10.00\n共 1 条\n1\n50 条/页",
+              "clear": false
+            },
+            "after": {
+              "rows": 0,
+              "text": "核销单列表\n核销单搜索\n进度状态\n全部状态\n提醒状态\n全部提醒\n业务员\n输入关键词搜索\n出运单号\n查询\n领用核销单\n核销单\t状态\t提醒\t出运单\t有效期\t可退税\t已退税\n\n\n没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选",
+              "clear": true
+            },
+            "shot": "screenshots/finance-tax-confirm-empty-1440-0.png",
+            "reset": {
+              "rows": 1,
+              "text": "核销单列表\n核销单搜索\n进度状态\n全部状态\n提醒状态\n全部提醒\n业务员\n输入关键词搜索\n出运单号\n查询\n领用核销单\n核销单\t状态\t提醒\t出运单\t有效期\t可退税\t已退税\nVD-DZAUMQ\t已退税\t已完成\tSP-DAEPEG\t2026-12-12\tUSD 10.00\tUSD 10.00\n共 1 条\n1\n50 条/页",
+              "clear": false
+            }
+          },
+          {
+            "filter": {
+              "i": 1,
+              "title": "核销单使用情况查询",
+              "controls": [
+                {
+                  "j": 0,
+                  "id": "",
+                  "placeholder": "",
+                  "label": "使用情况搜索"
+                },
+                {
+                  "j": 3,
+                  "id": "",
+                  "placeholder": "",
+                  "label": "出运单号"
+                }
+              ],
+              "buttons": [
+                {
+                  "j": 0,
+                  "type": "submit",
+                  "aria": null,
+                  "text": "查询"
+                }
+              ]
+            },
+            "before": {
+              "rows": 1,
+              "text": "核销单使用情况查询\n使用情况搜索\n进度状态\n全部状态\n提醒状态\n全部提醒\n出运单号\n查询\n核销单\t出运单\t业务员\t状态\t提醒\t可退税\t已退税\t回单号\t核销编号\n\n核销单\n\t\n出运单\n\t\n业务员\n\t\n状态\n\t\n提醒\n\t\n可退税\n\t\n已退税\n\t\n回单号\n\t\n核销编号\n\nVD-DZAUMQ\tSP-DAEPEG\t-\t已退税\t已完成\tUSD 10.00\tUSD 10.00\tQA261112-CR01\tVERIFY-WY9VXB",
+              "clear": false
+            },
+            "after": {
+              "rows": 0,
+              "text": "核销单使用情况查询\n使用情况搜索\n进度状态\n全部状态\n提醒状态\n全部提醒\n出运单号\n查询\n核销单\t出运单\t业务员\t状态\t提醒\t可退税\t已退税\t回单号\t核销编号\n\n核销单\n\t\n出运单\n\t\n业务员\n\t\n状态\n\t\n提醒\n\t\n可退税\n\t\n已退税\n\t\n回单号\n\t\n核销编号\n\n\n\n没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选",
+              "clear": true
+            },
+            "shot": "screenshots/finance-tax-confirm-empty-1440-1.png",
+            "reset": {
+              "rows": 1,
+              "text": "核销单使用情况查询\n使用情况搜索\n进度状态\n全部状态\n提醒状态\n全部提醒\n出运单号\n查询\n核销单\t出运单\t业务员\t状态\t提醒\t可退税\t已退税\t回单号\t核销编号\n\n核销单\n\t\n出运单\n\t\n业务员\n\t\n状态\n\t\n提醒\n\t\n可退税\n\t\n已退税\n\t\n回单号\n\t\n核销编号\n\nVD-DZAUMQ\tSP-DAEPEG\t-\t已退税\t已完成\tUSD 10.00\tUSD 10.00\tQA261112-CR01\tVERIFY-WY9VXB",
+              "clear": false
+            }
+          }
+        ]
+      },
+      {
+        "view": [
+          1280,
+          720
+        ],
+        "cases": [
+          {
+            "filter": {
+              "i": 0,
+              "title": "核销单列表",
+              "controls": [
+                {
+                  "j": 0,
+                  "id": "",
+                  "placeholder": "",
+                  "label": "核销单搜索"
+                },
+                {
+                  "j": 4,
+                  "id": "",
+                  "placeholder": "",
+                  "label": "出运单号"
+                }
+              ],
+              "buttons": [
+                {
+                  "j": 0,
+                  "type": "submit",
+                  "aria": null,
+                  "text": "查询"
+                }
+              ]
+            },
+            "before": {
+              "rows": 1,
+              "text": "核销单列表\n核销单搜索\n进度状态\n全部状态\n提醒状态\n全部提醒\n业务员\n输入关键词搜索\n出运单号\n查询\n领用核销单\n核销单\t状态\t提醒\t出运单\t有效期\t可退税\t已退税\nVD-DZAUMQ\t已退税\t已完成\tSP-DAEPEG\t2026-12-12\tUSD 10.00\tUSD 10.00\n共 1 条\n1\n50 条/页",
+              "clear": false
+            },
+            "after": {
+              "rows": 0,
+              "text": "核销单列表\n核销单搜索\n进度状态\n全部状态\n提醒状态\n全部提醒\n业务员\n输入关键词搜索\n出运单号\n查询\n领用核销单\n核销单\t状态\t提醒\t出运单\t有效期\t可退税\t已退税\n\n\n没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选",
+              "clear": true
+            },
+            "shot": "screenshots/finance-tax-confirm-empty-1280-0.png",
+            "reset": {
+              "rows": 1,
+              "text": "核销单列表\n核销单搜索\n进度状态\n全部状态\n提醒状态\n全部提醒\n业务员\n输入关键词搜索\n出运单号\n查询\n领用核销单\n核销单\t状态\t提醒\t出运单\t有效期\t可退税\t已退税\nVD-DZAUMQ\t已退税\t已完成\tSP-DAEPEG\t2026-12-12\tUSD 10.00\tUSD 10.00\n共 1 条\n1\n50 条/页",
+              "clear": false
+            }
+          },
+          {
+            "filter": {
+              "i": 1,
+              "title": "核销单使用情况查询",
+              "controls": [
+                {
+                  "j": 0,
+                  "id": "",
+                  "placeholder": "",
+                  "label": "使用情况搜索"
+                },
+                {
+                  "j": 3,
+                  "id": "",
+                  "placeholder": "",
+                  "label": "出运单号"
+                }
+              ],
+              "buttons": [
+                {
+                  "j": 0,
+                  "type": "submit",
+                  "aria": null,
+                  "text": "查询"
+                }
+              ]
+            },
+            "before": {
+              "rows": 1,
+              "text": "核销单使用情况查询\n使用情况搜索\n进度状态\n全部状态\n提醒状态\n全部提醒\n出运单号\n查询\n核销单\t出运单\t业务员\t状态\t提醒\t可退税\t已退税\t回单号\t核销编号\n\n核销单\n\t\n出运单\n\t\n业务员\n\t\n状态\n\t\n提醒\n\t\n可退税\n\t\n已退税\n\t\n回单号\n\t\n核销编号\n\nVD-DZAUMQ\tSP-DAEPEG\t-\t已退税\t已完成\tUSD 10.00\tUSD 10.00\tQA261112-CR01\tVERIFY-WY9VXB",
+              "clear": false
+            },
+            "after": {
+              "rows": 0,
+              "text": "核销单使用情况查询\n使用情况搜索\n进度状态\n全部状态\n提醒状态\n全部提醒\n出运单号\n查询\n核销单\t出运单\t业务员\t状态\t提醒\t可退税\t已退税\t回单号\t核销编号\n\n核销单\n\t\n出运单\n\t\n业务员\n\t\n状态\n\t\n提醒\n\t\n可退税\n\t\n已退税\n\t\n回单号\n\t\n核销编号\n\n\n\n没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选",
+              "clear": true
+            },
+            "shot": "screenshots/finance-tax-confirm-empty-1280-1.png",
+            "reset": {
+              "rows": 1,
+              "text": "核销单使用情况查询\n使用情况搜索\n进度状态\n全部状态\n提醒状态\n全部提醒\n出运单号\n查询\n核销单\t出运单\t业务员\t状态\t提醒\t可退税\t已退税\t回单号\t核销编号\n\n核销单\n\t\n出运单\n\t\n业务员\n\t\n状态\n\t\n提醒\n\t\n可退税\n\t\n已退税\n\t\n回单号\n\t\n核销编号\n\nVD-DZAUMQ\tSP-DAEPEG\t-\t已退税\t已完成\tUSD 10.00\tUSD 10.00\tQA261112-CR01\tVERIFY-WY9VXB",
+              "clear": false
+            }
+          }
+        ]
+      },
+      {
+        "view": [
+          390,
+          844
+        ],
+        "cases": [
+          {
+            "filter": {
+              "i": 0,
+              "title": "核销单列表",
+              "controls": [
+                {
+                  "j": 0,
+                  "id": "",
+                  "placeholder": "",
+                  "label": "核销单搜索"
+                },
+                {
+                  "j": 4,
+                  "id": "",
+                  "placeholder": "",
+                  "label": "出运单号"
+                }
+              ],
+              "buttons": [
+                {
+                  "j": 0,
+                  "type": "submit",
+                  "aria": null,
+                  "text": "查询"
+                }
+              ]
+            },
+            "before": {
+              "rows": 1,
+              "text": "核销单列表\n核销单搜索\n进度状态\n全部状态\n提醒状态\n全部提醒\n业务员\n输入关键词搜索\n出运单号\n查询\n领用核销单\n核销单\t状态\t提醒\t出运单\t有效期\t可退税\t已退税\nVD-DZAUMQ\t已退税\t已完成\tSP-DAEPEG\t2026-12-12\tUSD 10.00\tUSD 10.00\n共 1 条\n1",
+              "clear": false
+            },
+            "after": {
+              "rows": 0,
+              "text": "核销单列表\n核销单搜索\n进度状态\n全部状态\n提醒状态\n全部提醒\n业务员\n输入关键词搜索\n出运单号\n查询\n领用核销单\n核销单\t状态\t提醒\t出运单\t有效期\t可退税\t已退税\n\n\n没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选",
+              "clear": true
+            },
+            "shot": "screenshots/finance-tax-confirm-empty-390-0.png",
+            "reset": {
+              "rows": 1,
+              "text": "核销单列表\n核销单搜索\n进度状态\n全部状态\n提醒状态\n全部提醒\n业务员\n输入关键词搜索\n出运单号\n查询\n领用核销单\n核销单\t状态\t提醒\t出运单\t有效期\t可退税\t已退税\nVD-DZAUMQ\t已退税\t已完成\tSP-DAEPEG\t2026-12-12\tUSD 10.00\tUSD 10.00\n共 1 条\n1",
+              "clear": false
+            }
+          },
+          {
+            "filter": {
+              "i": 1,
+              "title": "核销单使用情况查询",
+              "controls": [
+                {
+                  "j": 0,
+                  "id": "",
+                  "placeholder": "",
+                  "label": "使用情况搜索"
+                },
+                {
+                  "j": 3,
+                  "id": "",
+                  "placeholder": "",
+                  "label": "出运单号"
+                }
+              ],
+              "buttons": [
+                {
+                  "j": 0,
+                  "type": "submit",
+                  "aria": null,
+                  "text": "查询"
+                }
+              ]
+            },
+            "before": {
+              "rows": 1,
+              "text": "核销单使用情况查询\n使用情况搜索\n进度状态\n全部状态\n提醒状态\n全部提醒\n出运单号\n查询\n核销单\t出运单\t业务员\t状态\t提醒\t可退税\t已退税\t回单号\t核销编号\n\n核销单\n\t\n出运单\n\t\n业务员\n\t\n状态\n\t\n提醒\n\t\n可退税\n\t\n已退税\n\t\n回单号\n\t\n核销编号\n\nVD-DZAUMQ\tSP-DAEPEG\t-\t已退税\t已完成\tUSD 10.00\tUSD 10.00\tQA261112-CR01\tVERIFY-WY9VXB",
+              "clear": false
+            },
+            "after": {
+              "rows": 0,
+              "text": "核销单使用情况查询\n使用情况搜索\n进度状态\n全部状态\n提醒状态\n全部提醒\n出运单号\n查询\n核销单\t出运单\t业务员\t状态\t提醒\t可退税\t已退税\t回单号\t核销编号\n\n核销单\n\t\n出运单\n\t\n业务员\n\t\n状态\n\t\n提醒\n\t\n可退税\n\t\n已退税\n\t\n回单号\n\t\n核销编号\n\n\n\n没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选",
+              "clear": true
+            },
+            "shot": "screenshots/finance-tax-confirm-empty-390-1.png",
+            "reset": {
+              "rows": 1,
+              "text": "核销单使用情况查询\n使用情况搜索\n进度状态\n全部状态\n提醒状态\n全部提醒\n出运单号\n查询\n核销单\t出运单\t业务员\t状态\t提醒\t可退税\t已退税\t回单号\t核销编号\n\n核销单\n\t\n出运单\n\t\n业务员\n\t\n状态\n\t\n提醒\n\t\n可退税\n\t\n已退税\n\t\n回单号\n\t\n核销编号\n\nVD-DZAUMQ\tSP-DAEPEG\t-\t已退税\t已完成\tUSD 10.00\tUSD 10.00\tQA261112-CR01\tVERIFY-WY9VXB",
+              "clear": false
+            }
+          }
+        ]
+      }
+    ],
+    "errors": []
+  },
+  {
+    "route": "/finance/misc",
+    "build": "index-BwXFwN9I.js",
+    "filters": [
+      {
+        "view": [
+          1440,
+          900
+        ],
+        "cases": [
+          {
+            "filter": {
+              "i": 0,
+              "title": "杂费项目配置",
+              "controls": [
+                {
+                  "j": 0,
+                  "id": "",
+                  "placeholder": "",
+                  "label": "项目搜索"
+                }
+              ],
+              "buttons": [
+                {
+                  "j": 0,
+                  "type": "submit",
+                  "aria": null,
+                  "text": "查询"
+                }
+              ]
+            },
+            "before": {
+              "rows": 1,
+              "text": "杂费项目配置\n项目搜索\n项目分类\n全部分类\n启停状态\n全部状态\n查询\n新增杂费\n项目编码\t项目名称\t分类\t默认分摊\t状态\n\n项目编码\n\t\n项目名称\n\t\n分类\n\t\n默认分摊\n\t\n状态\n\nQA261112-MISC01\tQA261112 测试杂费\t其他杂费\t手工分摊\t启用\n共 1 条\n1\n50 条/页",
+              "clear": false
+            },
+            "after": {
+              "rows": 0,
+              "text": "杂费项目配置\n项目搜索\n项目分类\n全部分类\n启停状态\n全部状态\n查询\n新增杂费\n项目编码\t项目名称\t分类\t默认分摊\t状态\n\n项目编码\n\t\n项目名称\n\t\n分类\n\t\n默认分摊\n\t\n状态\n\n\n\n没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选",
+              "clear": true
+            },
+            "shot": "screenshots/finance-misc-confirm-empty-1440-0.png",
+            "reset": {
+              "rows": 1,
+              "text": "杂费项目配置\n项目搜索\n项目分类\n全部分类\n启停状态\n全部状态\n查询\n新增杂费\n项目编码\t项目名称\t分类\t默认分摊\t状态\n\n项目编码\n\t\n项目名称\n\t\n分类\n\t\n默认分摊\n\t\n状态\n\nQA261112-MISC01\tQA261112 测试杂费\t其他杂费\t手工分摊\t启用\n共 1 条\n1\n50 条/页",
+              "clear": false
+            }
+          },
+          {
+            "filter": {
+              "i": 1,
+              "title": "杂费分摊查询",
+              "controls": [
+                {
+                  "j": 0,
+                  "id": "",
+                  "placeholder": "",
+                  "label": "分摊搜索"
+                },
+                {
+                  "j": 2,
+                  "id": "",
+                  "placeholder": "",
+                  "label": "出运单号"
+                },
+                {
+                  "j": 3,
+                  "id": "",
+                  "placeholder": "",
+                  "label": "业务员标识"
+                }
+              ],
+              "buttons": [
+                {
+                  "j": 0,
+                  "type": "submit",
+                  "aria": null,
+                  "text": "查询"
+                }
+              ]
+            },
+            "before": {
+              "rows": 1,
+              "text": "杂费分摊查询\n分摊搜索\n分类\n全部分类\n出运单号\n业务员标识\n查询\n分摊记录 1 条\nUSD 5.00\n已进入单票利润成本\n分摊单号\t杂费项目\t分类\t出运单\t客户\t业务员\t分摊日\t金额\t方式\n\n分摊单号\n\t\n杂费项目\n\t\n分类\n\t\n出运单\n\t\n客户\n\t\n业务员\n\t\n分摊日\n\t\n金额\n\t\n方式\n\nMFA-SN2JDU\tQA261112 测试杂费\t其他杂费\tSP-DAEPEG\tQA261112 测试客户\t-\t2026-11-12\tUSD 5.00\t手工分摊\n共 1 条\n1\n50 条/页",
+              "clear": false
+            },
+            "after": {
+              "rows": 0,
+              "text": "杂费分摊查询\n分摊搜索\n分类\n全部分类\n出运单号\n业务员标识\n查询\n分摊记录 0 条\nUSD 5.00\n已进入单票利润成本\n分摊单号\t杂费项目\t分类\t出运单\t客户\t业务员\t分摊日\t金额\t方式\n\n分摊单号\n\t\n杂费项目\n\t\n分类\n\t\n出运单\n\t\n客户\n\t\n业务员\n\t\n分摊日\n\t\n金额\n\t\n方式\n\n\n\n没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选",
+              "clear": true
+            },
+            "shot": "screenshots/finance-misc-confirm-empty-1440-1.png",
+            "reset": {
+              "rows": 1,
+              "text": "杂费分摊查询\n分摊搜索\n分类\n全部分类\n出运单号\n业务员标识\n查询\n分摊记录 1 条\nUSD 5.00\n已进入单票利润成本\n分摊单号\t杂费项目\t分类\t出运单\t客户\t业务员\t分摊日\t金额\t方式\n\n分摊单号\n\t\n杂费项目\n\t\n分类\n\t\n出运单\n\t\n客户\n\t\n业务员\n\t\n分摊日\n\t\n金额\n\t\n方式\n\nMFA-SN2JDU\tQA261112 测试杂费\t其他杂费\tSP-DAEPEG\tQA261112 测试客户\t-\t2026-11-12\tUSD 5.00\t手工分摊\n共 1 条\n1\n50 条/页",
+              "clear": false
+            }
+          }
+        ]
+      },
+      {
+        "view": [
+          1280,
+          720
+        ],
+        "cases": [
+          {
+            "filter": {
+              "i": 0,
+              "title": "杂费项目配置",
+              "controls": [
+                {
+                  "j": 0,
+                  "id": "",
+                  "placeholder": "",
+                  "label": "项目搜索"
+                }
+              ],
+              "buttons": [
+                {
+                  "j": 0,
+                  "type": "submit",
+                  "aria": null,
+                  "text": "查询"
+                }
+              ]
+            },
+            "before": {
+              "rows": 1,
+              "text": "杂费项目配置\n项目搜索\n项目分类\n全部分类\n启停状态\n全部状态\n查询\n新增杂费\n项目编码\t项目名称\t分类\t默认分摊\t状态\n\n项目编码\n\t\n项目名称\n\t\n分类\n\t\n默认分摊\n\t\n状态\n\nQA261112-MISC01\tQA261112 测试杂费\t其他杂费\t手工分摊\t启用\n共 1 条\n1\n50 条/页",
+              "clear": false
+            },
+            "after": {
+              "rows": 0,
+              "text": "杂费项目配置\n项目搜索\n项目分类\n全部分类\n启停状态\n全部状态\n查询\n新增杂费\n项目编码\t项目名称\t分类\t默认分摊\t状态\n\n项目编码\n\t\n项目名称\n\t\n分类\n\t\n默认分摊\n\t\n状态\n\n\n\n没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选",
+              "clear": true
+            },
+            "shot": "screenshots/finance-misc-confirm-empty-1280-0.png",
+            "reset": {
+              "rows": 1,
+              "text": "杂费项目配置\n项目搜索\n项目分类\n全部分类\n启停状态\n全部状态\n查询\n新增杂费\n项目编码\t项目名称\t分类\t默认分摊\t状态\n\n项目编码\n\t\n项目名称\n\t\n分类\n\t\n默认分摊\n\t\n状态\n\nQA261112-MISC01\tQA261112 测试杂费\t其他杂费\t手工分摊\t启用\n共 1 条\n1\n50 条/页",
+              "clear": false
+            }
+          },
+          {
+            "filter": {
+              "i": 1,
+              "title": "杂费分摊查询",
+              "controls": [
+                {
+                  "j": 0,
+                  "id": "",
+                  "placeholder": "",
+                  "label": "分摊搜索"
+                },
+                {
+                  "j": 2,
+                  "id": "",
+                  "placeholder": "",
+                  "label": "出运单号"
+                },
+                {
+                  "j": 3,
+                  "id": "",
+                  "placeholder": "",
+                  "label": "业务员标识"
+                }
+              ],
+              "buttons": [
+                {
+                  "j": 0,
+                  "type": "submit",
+                  "aria": null,
+                  "text": "查询"
+                }
+              ]
+            },
+            "before": {
+              "rows": 1,
+              "text": "杂费分摊查询\n分摊搜索\n分类\n全部分类\n出运单号\n业务员标识\n查询\n分摊记录 1 条\nUSD 5.00\n已进入单票利润成本\n分摊单号\t杂费项目\t分类\t出运单\t客户\t业务员\t分摊日\t金额\t方式\n\n分摊单号\n\t\n杂费项目\n\t\n分类\n\t\n出运单\n\t\n客户\n\t\n业务员\n\t\n分摊日\n\t\n金额\n\t\n方式\n\nMFA-SN2JDU\tQA261112 测试杂费\t其他杂费\tSP-DAEPEG\tQA261112 测试客户\t-\t2026-11-12\tUSD 5.00\t手工分摊\n共 1 条\n1\n50 条/页",
+              "clear": false
+            },
+            "after": {
+              "rows": 0,
+              "text": "杂费分摊查询\n分摊搜索\n分类\n全部分类\n出运单号\n业务员标识\n查询\n分摊记录 0 条\nUSD 5.00\n已进入单票利润成本\n分摊单号\t杂费项目\t分类\t出运单\t客户\t业务员\t分摊日\t金额\t方式\n\n分摊单号\n\t\n杂费项目\n\t\n分类\n\t\n出运单\n\t\n客户\n\t\n业务员\n\t\n分摊日\n\t\n金额\n\t\n方式\n\n\n\n没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选",
+              "clear": true
+            },
+            "shot": "screenshots/finance-misc-confirm-empty-1280-1.png",
+            "reset": {
+              "rows": 1,
+              "text": "杂费分摊查询\n分摊搜索\n分类\n全部分类\n出运单号\n业务员标识\n查询\n分摊记录 1 条\nUSD 5.00\n已进入单票利润成本\n分摊单号\t杂费项目\t分类\t出运单\t客户\t业务员\t分摊日\t金额\t方式\n\n分摊单号\n\t\n杂费项目\n\t\n分类\n\t\n出运单\n\t\n客户\n\t\n业务员\n\t\n分摊日\n\t\n金额\n\t\n方式\n\nMFA-SN2JDU\tQA261112 测试杂费\t其他杂费\tSP-DAEPEG\tQA261112 测试客户\t-\t2026-11-12\tUSD 5.00\t手工分摊\n共 1 条\n1\n50 条/页",
+              "clear": false
+            }
+          }
+        ]
+      },
+      {
+        "view": [
+          390,
+          844
+        ],
+        "cases": [
+          {
+            "filter": {
+              "i": 0,
+              "title": "杂费项目配置",
+              "controls": [
+                {
+                  "j": 0,
+                  "id": "",
+                  "placeholder": "",
+                  "label": "项目搜索"
+                }
+              ],
+              "buttons": [
+                {
+                  "j": 0,
+                  "type": "submit",
+                  "aria": null,
+                  "text": "查询"
+                }
+              ]
+            },
+            "before": {
+              "rows": 1,
+              "text": "杂费项目配置\n项目搜索\n项目分类\n全部分类\n启停状态\n全部状态\n查询\n新增杂费\n项目编码\t项目名称\t分类\t默认分摊\t状态\n\n项目编码\n\t\n项目名称\n\t\n分类\n\t\n默认分摊\n\t\n状态\n\nQA261112-MISC01\tQA261112 测试杂费\t其他杂费\t手工分摊\t启用\n共 1 条\n1",
+              "clear": false
+            },
+            "after": {
+              "rows": 0,
+              "text": "杂费项目配置\n项目搜索\n项目分类\n全部分类\n启停状态\n全部状态\n查询\n新增杂费\n项目编码\t项目名称\t分类\t默认分摊\t状态\n\n项目编码\n\t\n项目名称\n\t\n分类\n\t\n默认分摊\n\t\n状态\n\n\n\n没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选",
+              "clear": true
+            },
+            "shot": "screenshots/finance-misc-confirm-empty-390-0.png",
+            "reset": {
+              "rows": 1,
+              "text": "杂费项目配置\n项目搜索\n项目分类\n全部分类\n启停状态\n全部状态\n查询\n新增杂费\n项目编码\t项目名称\t分类\t默认分摊\t状态\n\n项目编码\n\t\n项目名称\n\t\n分类\n\t\n默认分摊\n\t\n状态\n\nQA261112-MISC01\tQA261112 测试杂费\t其他杂费\t手工分摊\t启用\n共 1 条\n1",
+              "clear": false
+            }
+          },
+          {
+            "filter": {
+              "i": 1,
+              "title": "杂费分摊查询",
+              "controls": [
+                {
+                  "j": 0,
+                  "id": "",
+                  "placeholder": "",
+                  "label": "分摊搜索"
+                },
+                {
+                  "j": 2,
+                  "id": "",
+                  "placeholder": "",
+                  "label": "出运单号"
+                },
+                {
+                  "j": 3,
+                  "id": "",
+                  "placeholder": "",
+                  "label": "业务员标识"
+                }
+              ],
+              "buttons": [
+                {
+                  "j": 0,
+                  "type": "submit",
+                  "aria": null,
+                  "text": "查询"
+                }
+              ]
+            },
+            "before": {
+              "rows": 1,
+              "text": "杂费分摊查询\n分摊搜索\n分类\n全部分类\n出运单号\n业务员标识\n查询\n分摊记录 1 条\nUSD 5.00\n已进入单票利润成本\n分摊单号\t杂费项目\t分类\t出运单\t客户\t业务员\t分摊日\t金额\t方式\n\n分摊单号\n\t\n杂费项目\n\t\n分类\n\t\n出运单\n\t\n客户\n\t\n业务员\n\t\n分摊日\n\t\n金额\n\t\n方式\n\nMFA-SN2JDU\tQA261112 测试杂费\t其他杂费\tSP-DAEPEG\tQA261112 测试客户\t-\t2026-11-12\tUSD 5.00\t手工分摊\n共 1 条\n1",
+              "clear": false
+            },
+            "after": {
+              "rows": 0,
+              "text": "杂费分摊查询\n分摊搜索\n分类\n全部分类\n出运单号\n业务员标识\n查询\n分摊记录 0 条\nUSD 5.00\n已进入单票利润成本\n分摊单号\t杂费项目\t分类\t出运单\t客户\t业务员\t分摊日\t金额\t方式\n\n分摊单号\n\t\n杂费项目\n\t\n分类\n\t\n出运单\n\t\n客户\n\t\n业务员\n\t\n分摊日\n\t\n金额\n\t\n方式\n\n\n\n没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选",
+              "clear": true
+            },
+            "shot": "screenshots/finance-misc-confirm-empty-390-1.png",
+            "reset": {
+              "rows": 1,
+              "text": "杂费分摊查询\n分摊搜索\n分类\n全部分类\n出运单号\n业务员标识\n查询\n分摊记录 1 条\nUSD 5.00\n已进入单票利润成本\n分摊单号\t杂费项目\t分类\t出运单\t客户\t业务员\t分摊日\t金额\t方式\n\n分摊单号\n\t\n杂费项目\n\t\n分类\n\t\n出运单\n\t\n客户\n\t\n业务员\n\t\n分摊日\n\t\n金额\n\t\n方式\n\nMFA-SN2JDU\tQA261112 测试杂费\t其他杂费\tSP-DAEPEG\tQA261112 测试客户\t-\t2026-11-12\tUSD 5.00\t手工分摊\n共 1 条\n1",
+              "clear": false
+            }
+          }
+        ]
+      }
+    ],
+    "errors": []
+  },
+  {
+    "route": "/finance/settlement",
+    "build": "index-BwXFwN9I.js",
+    "filters": [
+      {
+        "view": [
+          1440,
+          900
+        ],
+        "cases": [
+          {
+            "filter": {
+              "i": 0,
+              "title": "财务结算列表",
+              "controls": [
+                {
+                  "j": 0,
+                  "id": "",
+                  "placeholder": "结算单 / 出运单 / 客户",
+                  "label": "结算搜索"
+                },
+                {
+                  "j": 1,
+                  "id": "",
+                  "placeholder": "",
+                  "label": "出运单号"
+                }
+              ],
+              "buttons": [
+                {
+                  "j": 0,
+                  "type": "submit",
+                  "aria": null,
+                  "text": "查询"
+                }
+              ]
+            },
+            "before": {
+              "rows": 1,
+              "text": "财务结算列表\n结算搜索\n出运单号\n查询\n新增结算\n锁定结算 1 单\nUSD 205.00\n毛利 USD 188.00\n结算单\t出运单\t客户\t结算日\t收入\t采购成本\t退税\t杂费\t合作伙伴费\t手工成本\t毛利\t毛利率\t状态\n\n结算单\n\t\n出运单\n\t\n客户\n\t\n结算日\n\t\n收入\n\t\n采购成本\n\t\n退税\n\t\n杂费\n\t\n合作伙伴费\n\t\n手工成本\n\t\n毛利\n\t\n毛利率\n\t\n状态\n\nFS-PT3G9T\tSP-DAEPEG\tQA261112 测试客户\t2026-11-12\tUSD 205.00\tUSD 0.00\tUSD 10.00\tUSD 5.00\tUSD 20.00\tUSD 2.00\tUSD 188.00\t91.7%\t已锁定\n共 1 条\n1\n50 条/页",
+              "clear": false
+            },
+            "after": {
+              "rows": 0,
+              "text": "财务结算列表\n结算搜索\n出运单号\n查询\n新增结算\n锁定结算 0 单\nUSD 0.00\n毛利 USD 0.00\n结算单\t出运单\t客户\t结算日\t收入\t采购成本\t退税\t杂费\t合作伙伴费\t手工成本\t毛利\t毛利率\t状态\n\n结算单\n\t\n出运单\n\t\n客户\n\t\n结算日\n\t\n收入\n\t\n采购成本\n\t\n退税\n\t\n杂费\n\t\n合作伙伴费\n\t\n手工成本\n\t\n毛利\n\t\n毛利率\n\t\n状态\n\n\n\n没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选",
+              "clear": true
+            },
+            "shot": "screenshots/finance-settlement-confirm-empty-1440-0.png",
+            "reset": {
+              "rows": 1,
+              "text": "财务结算列表\n结算搜索\n出运单号\n查询\n新增结算\n锁定结算 1 单\nUSD 205.00\n毛利 USD 188.00\n结算单\t出运单\t客户\t结算日\t收入\t采购成本\t退税\t杂费\t合作伙伴费\t手工成本\t毛利\t毛利率\t状态\n\n结算单\n\t\n出运单\n\t\n客户\n\t\n结算日\n\t\n收入\n\t\n采购成本\n\t\n退税\n\t\n杂费\n\t\n合作伙伴费\n\t\n手工成本\n\t\n毛利\n\t\n毛利率\n\t\n状态\n\nFS-PT3G9T\tSP-DAEPEG\tQA261112 测试客户\t2026-11-12\tUSD 205.00\tUSD 0.00\tUSD 10.00\tUSD 5.00\tUSD 20.00\tUSD 2.00\tUSD 188.00\t91.7%\t已锁定\n共 1 条\n1\n50 条/页",
+              "clear": false
+            }
+          },
+          {
+            "filter": {
+              "i": 1,
+              "title": "利润核算表",
+              "controls": [
+                {
+                  "j": 0,
+                  "id": "",
+                  "placeholder": "结算单 / 出运单 / 客户",
+                  "label": "核算搜索"
+                },
+                {
+                  "j": 1,
+                  "id": "",
+                  "placeholder": "",
+                  "label": "出运单号"
+                }
+              ],
+              "buttons": [
+                {
+                  "j": 0,
+                  "type": "submit",
+                  "aria": null,
+                  "text": "查询"
+                }
+              ]
+            },
+            "before": {
+              "rows": 1,
+              "text": "利润核算表\n核算搜索\n出运单号\n查询\n核算单票 1 单\nUSD 188.00\n按结算锁定口径展开成本明细\n\t结算单\t出运单\t客户\t收入\t总成本\t退税\t毛利\t毛利率\n\n \n\t\n结算单\n\t\n出运单\n\t\n客户\n\t\n收入\n\t\n总成本\n\t\n退税\n\t\n毛利\n\t\n毛利率\n\n\tFS-PT3G9T\tSP-DAEPEG\tQA261112 测试客户\tUSD 205.00\tUSD 27.00\tUSD 10.00\tUSD 188.00\t91.7%\n共 1 条\n1\n50 条/页",
+              "clear": false
+            },
+            "after": {
+              "rows": 0,
+              "text": "利润核算表\n核算搜索\n出运单号\n查询\n核算单票 0 单\nUSD 0.00\n按结算锁定口径展开成本明细\n\t结算单\t出运单\t客户\t收入\t总成本\t退税\t毛利\t毛利率\n\n \n\t\n结算单\n\t\n出运单\n\t\n客户\n\t\n收入\n\t\n总成本\n\t\n退税\n\t\n毛利\n\t\n毛利率\n\n\n\n没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选",
+              "clear": true
+            },
+            "shot": "screenshots/finance-settlement-confirm-empty-1440-1.png",
+            "reset": {
+              "rows": 1,
+              "text": "利润核算表\n核算搜索\n出运单号\n查询\n核算单票 1 单\nUSD 188.00\n按结算锁定口径展开成本明细\n\t结算单\t出运单\t客户\t收入\t总成本\t退税\t毛利\t毛利率\n\n \n\t\n结算单\n\t\n出运单\n\t\n客户\n\t\n收入\n\t\n总成本\n\t\n退税\n\t\n毛利\n\t\n毛利率\n\n\tFS-PT3G9T\tSP-DAEPEG\tQA261112 测试客户\tUSD 205.00\tUSD 27.00\tUSD 10.00\tUSD 188.00\t91.7%\n共 1 条\n1\n50 条/页",
+              "clear": false
+            }
+          }
+        ]
+      },
+      {
+        "view": [
+          1280,
+          720
+        ],
+        "cases": [
+          {
+            "filter": {
+              "i": 0,
+              "title": "财务结算列表",
+              "controls": [
+                {
+                  "j": 0,
+                  "id": "",
+                  "placeholder": "结算单 / 出运单 / 客户",
+                  "label": "结算搜索"
+                },
+                {
+                  "j": 1,
+                  "id": "",
+                  "placeholder": "",
+                  "label": "出运单号"
+                }
+              ],
+              "buttons": [
+                {
+                  "j": 0,
+                  "type": "submit",
+                  "aria": null,
+                  "text": "查询"
+                }
+              ]
+            },
+            "before": {
+              "rows": 1,
+              "text": "财务结算列表\n结算搜索\n出运单号\n查询\n新增结算\n锁定结算 1 单\nUSD 205.00\n毛利 USD 188.00\n结算单\t出运单\t客户\t结算日\t收入\t采购成本\t退税\t杂费\t合作伙伴费\t手工成本\t毛利\t毛利率\t状态\n\n结算单\n\t\n出运单\n\t\n客户\n\t\n结算日\n\t\n收入\n\t\n采购成本\n\t\n退税\n\t\n杂费\n\t\n合作伙伴费\n\t\n手工成本\n\t\n毛利\n\t\n毛利率\n\t\n状态\n\nFS-PT3G9T\tSP-DAEPEG\tQA261112 测试客户\t2026-11-12\tUSD 205.00\tUSD 0.00\tUSD 10.00\tUSD 5.00\tUSD 20.00\tUSD 2.00\tUSD 188.00\t91.7%\t已锁定\n共 1 条\n1\n50 条/页",
+              "clear": false
+            },
+            "after": {
+              "rows": 0,
+              "text": "财务结算列表\n结算搜索\n出运单号\n查询\n新增结算\n锁定结算 0 单\nUSD 0.00\n毛利 USD 0.00\n结算单\t出运单\t客户\t结算日\t收入\t采购成本\t退税\t杂费\t合作伙伴费\t手工成本\t毛利\t毛利率\t状态\n\n结算单\n\t\n出运单\n\t\n客户\n\t\n结算日\n\t\n收入\n\t\n采购成本\n\t\n退税\n\t\n杂费\n\t\n合作伙伴费\n\t\n手工成本\n\t\n毛利\n\t\n毛利率\n\t\n状态\n\n\n\n没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选",
+              "clear": true
+            },
+            "shot": "screenshots/finance-settlement-confirm-empty-1280-0.png",
+            "reset": {
+              "rows": 1,
+              "text": "财务结算列表\n结算搜索\n出运单号\n查询\n新增结算\n锁定结算 1 单\nUSD 205.00\n毛利 USD 188.00\n结算单\t出运单\t客户\t结算日\t收入\t采购成本\t退税\t杂费\t合作伙伴费\t手工成本\t毛利\t毛利率\t状态\n\n结算单\n\t\n出运单\n\t\n客户\n\t\n结算日\n\t\n收入\n\t\n采购成本\n\t\n退税\n\t\n杂费\n\t\n合作伙伴费\n\t\n手工成本\n\t\n毛利\n\t\n毛利率\n\t\n状态\n\nFS-PT3G9T\tSP-DAEPEG\tQA261112 测试客户\t2026-11-12\tUSD 205.00\tUSD 0.00\tUSD 10.00\tUSD 5.00\tUSD 20.00\tUSD 2.00\tUSD 188.00\t91.7%\t已锁定\n共 1 条\n1\n50 条/页",
+              "clear": false
+            }
+          },
+          {
+            "filter": {
+              "i": 1,
+              "title": "利润核算表",
+              "controls": [
+                {
+                  "j": 0,
+                  "id": "",
+                  "placeholder": "结算单 / 出运单 / 客户",
+                  "label": "核算搜索"
+                },
+                {
+                  "j": 1,
+                  "id": "",
+                  "placeholder": "",
+                  "label": "出运单号"
+                }
+              ],
+              "buttons": [
+                {
+                  "j": 0,
+                  "type": "submit",
+                  "aria": null,
+                  "text": "查询"
+                }
+              ]
+            },
+            "before": {
+              "rows": 1,
+              "text": "利润核算表\n核算搜索\n出运单号\n查询\n核算单票 1 单\nUSD 188.00\n按结算锁定口径展开成本明细\n\t结算单\t出运单\t客户\t收入\t总成本\t退税\t毛利\t毛利率\n\n \n\t\n结算单\n\t\n出运单\n\t\n客户\n\t\n收入\n\t\n总成本\n\t\n退税\n\t\n毛利\n\t\n毛利率\n\n\tFS-PT3G9T\tSP-DAEPEG\tQA261112 测试客户\tUSD 205.00\tUSD 27.00\tUSD 10.00\tUSD 188.00\t91.7%\n共 1 条\n1\n50 条/页",
+              "clear": false
+            },
+            "after": {
+              "rows": 0,
+              "text": "利润核算表\n核算搜索\n出运单号\n查询\n核算单票 0 单\nUSD 0.00\n按结算锁定口径展开成本明细\n\t结算单\t出运单\t客户\t收入\t总成本\t退税\t毛利\t毛利率\n\n \n\t\n结算单\n\t\n出运单\n\t\n客户\n\t\n收入\n\t\n总成本\n\t\n退税\n\t\n毛利\n\t\n毛利率\n\n\n\n没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选",
+              "clear": true
+            },
+            "shot": "screenshots/finance-settlement-confirm-empty-1280-1.png",
+            "reset": {
+              "rows": 1,
+              "text": "利润核算表\n核算搜索\n出运单号\n查询\n核算单票 1 单\nUSD 188.00\n按结算锁定口径展开成本明细\n\t结算单\t出运单\t客户\t收入\t总成本\t退税\t毛利\t毛利率\n\n \n\t\n结算单\n\t\n出运单\n\t\n客户\n\t\n收入\n\t\n总成本\n\t\n退税\n\t\n毛利\n\t\n毛利率\n\n\tFS-PT3G9T\tSP-DAEPEG\tQA261112 测试客户\tUSD 205.00\tUSD 27.00\tUSD 10.00\tUSD 188.00\t91.7%\n共 1 条\n1\n50 条/页",
+              "clear": false
+            }
+          }
+        ]
+      },
+      {
+        "view": [
+          390,
+          844
+        ],
+        "cases": [
+          {
+            "filter": {
+              "i": 0,
+              "title": "财务结算列表",
+              "controls": [
+                {
+                  "j": 0,
+                  "id": "",
+                  "placeholder": "结算单 / 出运单 / 客户",
+                  "label": "结算搜索"
+                },
+                {
+                  "j": 1,
+                  "id": "",
+                  "placeholder": "",
+                  "label": "出运单号"
+                }
+              ],
+              "buttons": [
+                {
+                  "j": 0,
+                  "type": "submit",
+                  "aria": null,
+                  "text": "查询"
+                }
+              ]
+            },
+            "before": {
+              "rows": 1,
+              "text": "财务结算列表\n结算搜索\n出运单号\n查询\n新增结算\n锁定结算 1 单\nUSD 205.00\n毛利 USD 188.00\n结算单\t出运单\t客户\t结算日\t收入\t采购成本\t退税\t杂费\t合作伙伴费\t手工成本\t毛利\t毛利率\t状态\n\n结算单\n\t\n出运单\n\t\n客户\n\t\n结算日\n\t\n收入\n\t\n采购成本\n\t\n退税\n\t\n杂费\n\t\n合作伙伴费\n\t\n手工成本\n\t\n毛利\n\t\n毛利率\n\t\n状态\n\nFS-PT3G9T\tSP-DAEPEG\tQA261112 测试客户\t2026-11-12\tUSD 205.00\tUSD 0.00\tUSD 10.00\tUSD 5.00\tUSD 20.00\tUSD 2.00\tUSD 188.00\t91.7%\t已锁定\n共 1 条\n1",
+              "clear": false
+            },
+            "after": {
+              "rows": 0,
+              "text": "财务结算列表\n结算搜索\n出运单号\n查询\n新增结算\n锁定结算 0 单\nUSD 0.00\n毛利 USD 0.00\n结算单\t出运单\t客户\t结算日\t收入\t采购成本\t退税\t杂费\t合作伙伴费\t手工成本\t毛利\t毛利率\t状态\n\n结算单\n\t\n出运单\n\t\n客户\n\t\n结算日\n\t\n收入\n\t\n采购成本\n\t\n退税\n\t\n杂费\n\t\n合作伙伴费\n\t\n手工成本\n\t\n毛利\n\t\n毛利率\n\t\n状态\n\n\n\n没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选",
+              "clear": true
+            },
+            "shot": "screenshots/finance-settlement-confirm-empty-390-0.png",
+            "reset": {
+              "rows": 1,
+              "text": "财务结算列表\n结算搜索\n出运单号\n查询\n新增结算\n锁定结算 1 单\nUSD 205.00\n毛利 USD 188.00\n结算单\t出运单\t客户\t结算日\t收入\t采购成本\t退税\t杂费\t合作伙伴费\t手工成本\t毛利\t毛利率\t状态\n\n结算单\n\t\n出运单\n\t\n客户\n\t\n结算日\n\t\n收入\n\t\n采购成本\n\t\n退税\n\t\n杂费\n\t\n合作伙伴费\n\t\n手工成本\n\t\n毛利\n\t\n毛利率\n\t\n状态\n\nFS-PT3G9T\tSP-DAEPEG\tQA261112 测试客户\t2026-11-12\tUSD 205.00\tUSD 0.00\tUSD 10.00\tUSD 5.00\tUSD 20.00\tUSD 2.00\tUSD 188.00\t91.7%\t已锁定\n共 1 条\n1",
+              "clear": false
+            }
+          },
+          {
+            "filter": {
+              "i": 1,
+              "title": "利润核算表",
+              "controls": [
+                {
+                  "j": 0,
+                  "id": "",
+                  "placeholder": "结算单 / 出运单 / 客户",
+                  "label": "核算搜索"
+                },
+                {
+                  "j": 1,
+                  "id": "",
+                  "placeholder": "",
+                  "label": "出运单号"
+                }
+              ],
+              "buttons": [
+                {
+                  "j": 0,
+                  "type": "submit",
+                  "aria": null,
+                  "text": "查询"
+                }
+              ]
+            },
+            "before": {
+              "rows": 1,
+              "text": "利润核算表\n核算搜索\n出运单号\n查询\n核算单票 1 单\nUSD 188.00\n按结算锁定口径展开成本明细\n\t结算单\t出运单\t客户\t收入\t总成本\t退税\t毛利\t毛利率\n\n \n\t\n结算单\n\t\n出运单\n\t\n客户\n\t\n收入\n\t\n总成本\n\t\n退税\n\t\n毛利\n\t\n毛利率\n\n\tFS-PT3G9T\tSP-DAEPEG\tQA261112 测试客户\tUSD 205.00\tUSD 27.00\tUSD 10.00\tUSD 188.00\t91.7%\n共 1 条\n1",
+              "clear": false
+            },
+            "after": {
+              "rows": 0,
+              "text": "利润核算表\n核算搜索\n出运单号\n查询\n核算单票 0 单\nUSD 0.00\n按结算锁定口径展开成本明细\n\t结算单\t出运单\t客户\t收入\t总成本\t退税\t毛利\t毛利率\n\n \n\t\n结算单\n\t\n出运单\n\t\n客户\n\t\n收入\n\t\n总成本\n\t\n退税\n\t\n毛利\n\t\n毛利率\n\n\n\n没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选",
+              "clear": true
+            },
+            "shot": "screenshots/finance-settlement-confirm-empty-390-1.png",
+            "reset": {
+              "rows": 1,
+              "text": "利润核算表\n核算搜索\n出运单号\n查询\n核算单票 1 单\nUSD 188.00\n按结算锁定口径展开成本明细\n\t结算单\t出运单\t客户\t收入\t总成本\t退税\t毛利\t毛利率\n\n \n\t\n结算单\n\t\n出运单\n\t\n客户\n\t\n收入\n\t\n总成本\n\t\n退税\n\t\n毛利\n\t\n毛利率\n\n\tFS-PT3G9T\tSP-DAEPEG\tQA261112 测试客户\tUSD 205.00\tUSD 27.00\tUSD 10.00\tUSD 188.00\t91.7%\n共 1 条\n1",
+              "clear": false
+            }
+          }
+        ]
+      }
+    ],
+    "errors": []
+  },
+  {
+    "route": "/finance/reimbursements",
+    "build": "index-BwXFwN9I.js",
+    "filters": [
+      {
+        "view": [
+          1440,
+          900
+        ],
+        "cases": [
+          {
+            "filter": {
+              "i": 0,
+              "title": "报销单列表",
+              "controls": [
+                {
+                  "j": 0,
+                  "id": "",
+                  "placeholder": "单号 / 申请人 / 部门",
+                  "label": "搜索"
+                }
+              ],
+              "buttons": [
+                {
+                  "j": 0,
+                  "type": "submit",
+                  "aria": null,
+                  "text": "查询"
+                }
+              ]
+            },
+            "before": {
+              "rows": 1,
+              "text": "报销单列表\n搜索\n状态\n全部状态\n分类\n全部分类\n查询\n新增报销\n报销单号\t申请人\t部门\t分类\t金额\t状态\n\n报销单号\n\t\n申请人\n\t\n部门\n\t\n分类\n\t\n金额\n\t\n状态\n\nQA261112-RB01\t系统管理员\t管理部\t差旅\tCNY 10.00\t已付款\n共 1 条\n1\n50 条/页\n报销单 1 条\nCNY 10.00",
+              "clear": false
+            },
+            "after": {
+              "rows": 0,
+              "text": "报销单列表\n搜索\n状态\n全部状态\n分类\n全部分类\n查询\n新增报销\n报销单号\t申请人\t部门\t分类\t金额\t状态\n\n报销单号\n\t\n申请人\n\t\n部门\n\t\n分类\n\t\n金额\n\t\n状态\n\n\n\n没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选\n报销单 0 条\nCNY 0.00",
+              "clear": true
+            },
+            "shot": "screenshots/finance-reimbursements-confirm-empty-1440-0.png",
+            "reset": {
+              "rows": 1,
+              "text": "报销单列表\n搜索\n状态\n全部状态\n分类\n全部分类\n查询\n新增报销\n报销单号\t申请人\t部门\t分类\t金额\t状态\n\n报销单号\n\t\n申请人\n\t\n部门\n\t\n分类\n\t\n金额\n\t\n状态\n\nQA261112-RB01\t系统管理员\t管理部\t差旅\tCNY 10.00\t已付款\n共 1 条\n1\n50 条/页\n报销单 1 条\nCNY 10.00",
+              "clear": false
+            }
+          }
+        ]
+      },
+      {
+        "view": [
+          1280,
+          720
+        ],
+        "cases": [
+          {
+            "filter": {
+              "i": 0,
+              "title": "报销单列表",
+              "controls": [
+                {
+                  "j": 0,
+                  "id": "",
+                  "placeholder": "单号 / 申请人 / 部门",
+                  "label": "搜索"
+                }
+              ],
+              "buttons": [
+                {
+                  "j": 0,
+                  "type": "submit",
+                  "aria": null,
+                  "text": "查询"
+                }
+              ]
+            },
+            "before": {
+              "rows": 1,
+              "text": "报销单列表\n搜索\n状态\n全部状态\n分类\n全部分类\n查询\n新增报销\n报销单号\t申请人\t部门\t分类\t金额\t状态\n\n报销单号\n\t\n申请人\n\t\n部门\n\t\n分类\n\t\n金额\n\t\n状态\n\nQA261112-RB01\t系统管理员\t管理部\t差旅\tCNY 10.00\t已付款\n共 1 条\n1\n50 条/页\n报销单 1 条\nCNY 10.00",
+              "clear": false
+            },
+            "after": {
+              "rows": 0,
+              "text": "报销单列表\n搜索\n状态\n全部状态\n分类\n全部分类\n查询\n新增报销\n报销单号\t申请人\t部门\t分类\t金额\t状态\n\n报销单号\n\t\n申请人\n\t\n部门\n\t\n分类\n\t\n金额\n\t\n状态\n\n\n\n没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选\n报销单 0 条\nCNY 0.00",
+              "clear": true
+            },
+            "shot": "screenshots/finance-reimbursements-confirm-empty-1280-0.png",
+            "reset": {
+              "rows": 1,
+              "text": "报销单列表\n搜索\n状态\n全部状态\n分类\n全部分类\n查询\n新增报销\n报销单号\t申请人\t部门\t分类\t金额\t状态\n\n报销单号\n\t\n申请人\n\t\n部门\n\t\n分类\n\t\n金额\n\t\n状态\n\nQA261112-RB01\t系统管理员\t管理部\t差旅\tCNY 10.00\t已付款\n共 1 条\n1\n50 条/页\n报销单 1 条\nCNY 10.00",
+              "clear": false
+            }
+          }
+        ]
+      },
+      {
+        "view": [
+          390,
+          844
+        ],
+        "cases": [
+          {
+            "filter": {
+              "i": 0,
+              "title": "报销单列表",
+              "controls": [
+                {
+                  "j": 0,
+                  "id": "",
+                  "placeholder": "单号 / 申请人 / 部门",
+                  "label": "搜索"
+                }
+              ],
+              "buttons": [
+                {
+                  "j": 0,
+                  "type": "submit",
+                  "aria": null,
+                  "text": "查询"
+                }
+              ]
+            },
+            "before": {
+              "rows": 1,
+              "text": "报销单列表\n搜索\n状态\n全部状态\n分类\n全部分类\n查询\n新增报销\n报销单号\t申请人\t部门\t分类\t金额\t状态\n\n报销单号\n\t\n申请人\n\t\n部门\n\t\n分类\n\t\n金额\n\t\n状态\n\nQA261112-RB01\t系统管理员\t管理部\t差旅\tCNY 10.00\t已付款\n共 1 条\n1\n报销单 1 条\nCNY 10.00",
+              "clear": false
+            },
+            "after": {
+              "rows": 0,
+              "text": "报销单列表\n搜索\n状态\n全部状态\n分类\n全部分类\n查询\n新增报销\n报销单号\t申请人\t部门\t分类\t金额\t状态\n\n报销单号\n\t\n申请人\n\t\n部门\n\t\n分类\n\t\n金额\n\t\n状态\n\n\n\n没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选\n报销单 0 条\nCNY 0.00",
+              "clear": true
+            },
+            "shot": "screenshots/finance-reimbursements-confirm-empty-390-0.png",
+            "reset": {
+              "rows": 1,
+              "text": "报销单列表\n搜索\n状态\n全部状态\n分类\n全部分类\n查询\n新增报销\n报销单号\t申请人\t部门\t分类\t金额\t状态\n\n报销单号\n\t\n申请人\n\t\n部门\n\t\n分类\n\t\n金额\n\t\n状态\n\nQA261112-RB01\t系统管理员\t管理部\t差旅\tCNY 10.00\t已付款\n共 1 条\n1\n报销单 1 条\nCNY 10.00",
+              "clear": false
+            }
+          }
+        ]
+      }
+    ],
+    "errors": []
+  },
+  {
+    "route": "/finance/port-data",
+    "build": "index-BwXFwN9I.js",
+    "filters": [
+      {
+        "view": [
+          1440,
+          900
+        ],
+        "cases": [
+          {
+            "filter": {
+              "i": 0,
+              "title": "进出口报关数据查询",
+              "controls": [
+                {
+                  "j": 0,
+                  "id": "",
+                  "placeholder": "",
+                  "label": "报关单号"
+                },
+                {
+                  "j": 1,
+                  "id": "",
+                  "placeholder": "",
+                  "label": "报关回单号"
+                }
+              ],
+              "buttons": [
+                {
+                  "j": 0,
+                  "type": "submit",
+                  "aria": null,
+                  "text": "查询"
+                }
+              ]
+            },
+            "before": {
+              "rows": 2,
+              "text": "进出口报关数据查询\n报关单号\n报关回单号\n进出口\n全部\n查询\n自动匹配回单\n报关单号\t回单号\t进出口\t商品\t匹配\t核销单\t报关日期\t金额\n\n报关单号\n\t\n回单号\n\t\n进出口\n\t\n商品\n\t\n匹配\n\t\n核销单\n\t\n报关日期\n\t\n金额\n\nQA261112-CD01\tQA261112-CR01\t出口\tQA261112 验收测试围巾\t未匹配\t-\t2026-11-12\tUSD 205.00\n共 1 条\n1\n50 条/页\n报关数据 1 条\n导入批次记录\n批次号\t来源\t导入日期\t记录数\t状态\n\n批次号\n\t\n来源\n\t\n导入日期\n\t\n记录数\n\t\n状态\n\nQA261112-PORT01\tQA261112\t2026-11-12\t1\t已导入\n共 1 条\n1\n50 条/页",
+              "clear": false
+            },
+            "after": {
+              "rows": 1,
+              "text": "进出口报关数据查询\n报关单号\n报关回单号\n进出口\n全部\n查询\n自动匹配回单\n报关单号\t回单号\t进出口\t商品\t匹配\t核销单\t报关日期\t金额\n\n报关单号\n\t\n回单号\n\t\n进出口\n\t\n商品\n\t\n匹配\n\t\n核销单\n\t\n报关日期\n\t\n金额\n\n\n\n没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选\n报关数据 0 条\n导入批次记录\n批次号\t来源\t导入日期\t记录数\t状态\n\n批次号\n\t\n来源\n\t\n导入日期\n\t\n记录数\n\t\n状态\n\nQA261112-PORT01\tQA261112\t2026-11-12\t1\t已导入\n共 1 条\n1\n50 条/页",
+              "clear": true
+            },
+            "shot": "screenshots/finance-port-data-confirm-empty-1440-0.png",
+            "reset": {
+              "rows": 2,
+              "text": "进出口报关数据查询\n报关单号\n报关回单号\n进出口\n全部\n查询\n自动匹配回单\n报关单号\t回单号\t进出口\t商品\t匹配\t核销单\t报关日期\t金额\n\n报关单号\n\t\n回单号\n\t\n进出口\n\t\n商品\n\t\n匹配\n\t\n核销单\n\t\n报关日期\n\t\n金额\n\nQA261112-CD01\tQA261112-CR01\t出口\tQA261112 验收测试围巾\t未匹配\t-\t2026-11-12\tUSD 205.00\n共 1 条\n1\n50 条/页\n报关数据 1 条\n导入批次记录\n批次号\t来源\t导入日期\t记录数\t状态\n\n批次号\n\t\n来源\n\t\n导入日期\n\t\n记录数\n\t\n状态\n\nQA261112-PORT01\tQA261112\t2026-11-12\t1\t已导入\n共 1 条\n1\n50 条/页",
+              "clear": false
+            }
+          }
+        ]
+      },
+      {
+        "view": [
+          1280,
+          720
+        ],
+        "cases": [
+          {
+            "filter": {
+              "i": 0,
+              "title": "进出口报关数据查询",
+              "controls": [
+                {
+                  "j": 0,
+                  "id": "",
+                  "placeholder": "",
+                  "label": "报关单号"
+                },
+                {
+                  "j": 1,
+                  "id": "",
+                  "placeholder": "",
+                  "label": "报关回单号"
+                }
+              ],
+              "buttons": [
+                {
+                  "j": 0,
+                  "type": "submit",
+                  "aria": null,
+                  "text": "查询"
+                }
+              ]
+            },
+            "before": {
+              "rows": 2,
+              "text": "进出口报关数据查询\n报关单号\n报关回单号\n进出口\n全部\n查询\n自动匹配回单\n报关单号\t回单号\t进出口\t商品\t匹配\t核销单\t报关日期\t金额\n\n报关单号\n\t\n回单号\n\t\n进出口\n\t\n商品\n\t\n匹配\n\t\n核销单\n\t\n报关日期\n\t\n金额\n\nQA261112-CD01\tQA261112-CR01\t出口\tQA261112 验收测试围巾\t未匹配\t-\t2026-11-12\tUSD 205.00\n共 1 条\n1\n50 条/页\n报关数据 1 条\n导入批次记录\n批次号\t来源\t导入日期\t记录数\t状态\n\n批次号\n\t\n来源\n\t\n导入日期\n\t\n记录数\n\t\n状态\n\nQA261112-PORT01\tQA261112\t2026-11-12\t1\t已导入\n共 1 条\n1\n50 条/页",
+              "clear": false
+            },
+            "after": {
+              "rows": 1,
+              "text": "进出口报关数据查询\n报关单号\n报关回单号\n进出口\n全部\n查询\n自动匹配回单\n报关单号\t回单号\t进出口\t商品\t匹配\t核销单\t报关日期\t金额\n\n报关单号\n\t\n回单号\n\t\n进出口\n\t\n商品\n\t\n匹配\n\t\n核销单\n\t\n报关日期\n\t\n金额\n\n\n\n没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选\n报关数据 0 条\n导入批次记录\n批次号\t来源\t导入日期\t记录数\t状态\n\n批次号\n\t\n来源\n\t\n导入日期\n\t\n记录数\n\t\n状态\n\nQA261112-PORT01\tQA261112\t2026-11-12\t1\t已导入\n共 1 条\n1\n50 条/页",
+              "clear": true
+            },
+            "shot": "screenshots/finance-port-data-confirm-empty-1280-0.png",
+            "reset": {
+              "rows": 2,
+              "text": "进出口报关数据查询\n报关单号\n报关回单号\n进出口\n全部\n查询\n自动匹配回单\n报关单号\t回单号\t进出口\t商品\t匹配\t核销单\t报关日期\t金额\n\n报关单号\n\t\n回单号\n\t\n进出口\n\t\n商品\n\t\n匹配\n\t\n核销单\n\t\n报关日期\n\t\n金额\n\nQA261112-CD01\tQA261112-CR01\t出口\tQA261112 验收测试围巾\t未匹配\t-\t2026-11-12\tUSD 205.00\n共 1 条\n1\n50 条/页\n报关数据 1 条\n导入批次记录\n批次号\t来源\t导入日期\t记录数\t状态\n\n批次号\n\t\n来源\n\t\n导入日期\n\t\n记录数\n\t\n状态\n\nQA261112-PORT01\tQA261112\t2026-11-12\t1\t已导入\n共 1 条\n1\n50 条/页",
+              "clear": false
+            }
+          }
+        ]
+      },
+      {
+        "view": [
+          390,
+          844
+        ],
+        "cases": [
+          {
+            "filter": {
+              "i": 0,
+              "title": "进出口报关数据查询",
+              "controls": [
+                {
+                  "j": 0,
+                  "id": "",
+                  "placeholder": "",
+                  "label": "报关单号"
+                },
+                {
+                  "j": 1,
+                  "id": "",
+                  "placeholder": "",
+                  "label": "报关回单号"
+                }
+              ],
+              "buttons": [
+                {
+                  "j": 0,
+                  "type": "submit",
+                  "aria": null,
+                  "text": "查询"
+                }
+              ]
+            },
+            "before": {
+              "rows": 2,
+              "text": "进出口报关数据查询\n报关单号\n报关回单号\n进出口\n全部\n查询\n自动匹配回单\n报关单号\t回单号\t进出口\t商品\t匹配\t核销单\t报关日期\t金额\n\n报关单号\n\t\n回单号\n\t\n进出口\n\t\n商品\n\t\n匹配\n\t\n核销单\n\t\n报关日期\n\t\n金额\n\nQA261112-CD01\tQA261112-CR01\t出口\tQA261112 验收测试围巾\t未匹配\t-\t2026-11-12\tUSD 205.00\n共 1 条\n1\n报关数据 1 条\n导入批次记录\n批次号\t来源\t导入日期\t记录数\t状态\n\n批次号\n\t\n来源\n\t\n导入日期\n\t\n记录数\n\t\n状态\n\nQA261112-PORT01\tQA261112\t2026-11-12\t1\t已导入\n共 1 条\n1",
+              "clear": false
+            },
+            "after": {
+              "rows": 1,
+              "text": "进出口报关数据查询\n报关单号\n报关回单号\n进出口\n全部\n查询\n自动匹配回单\n报关单号\t回单号\t进出口\t商品\t匹配\t核销单\t报关日期\t金额\n\n报关单号\n\t\n回单号\n\t\n进出口\n\t\n商品\n\t\n匹配\n\t\n核销单\n\t\n报关日期\n\t\n金额\n\n\n\n没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选\n报关数据 0 条\n导入批次记录\n批次号\t来源\t导入日期\t记录数\t状态\n\n批次号\n\t\n来源\n\t\n导入日期\n\t\n记录数\n\t\n状态\n\nQA261112-PORT01\tQA261112\t2026-11-12\t1\t已导入\n共 1 条\n1",
+              "clear": true
+            },
+            "shot": "screenshots/finance-port-data-confirm-empty-390-0.png",
+            "reset": {
+              "rows": 2,
+              "text": "进出口报关数据查询\n报关单号\n报关回单号\n进出口\n全部\n查询\n自动匹配回单\n报关单号\t回单号\t进出口\t商品\t匹配\t核销单\t报关日期\t金额\n\n报关单号\n\t\n回单号\n\t\n进出口\n\t\n商品\n\t\n匹配\n\t\n核销单\n\t\n报关日期\n\t\n金额\n\nQA261112-CD01\tQA261112-CR01\t出口\tQA261112 验收测试围巾\t未匹配\t-\t2026-11-12\tUSD 205.00\n共 1 条\n1\n报关数据 1 条\n导入批次记录\n批次号\t来源\t导入日期\t记录数\t状态\n\n批次号\n\t\n来源\n\t\n导入日期\n\t\n记录数\n\t\n状态\n\nQA261112-PORT01\tQA261112\t2026-11-12\t1\t已导入\n共 1 条\n1",
+              "clear": false
+            }
+          }
+        ]
+      }
+    ],
+    "errors": []
+  },
+  {
+    "route": "/organization/users",
+    "build": "index-BwXFwN9I.js",
+    "filters": [
+      {
+        "view": [
+          1440,
+          900
+        ],
+        "cases": [
+          {
+            "rows": 0,
+            "text": "没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选",
+            "clear": true,
+            "shot": "screenshots/organization-users-confirm-empty-1440.png",
+            "recovered": true
+          }
+        ]
+      },
+      {
+        "view": [
+          1280,
+          720
+        ],
+        "cases": [
+          {
+            "rows": 0,
+            "text": "没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选",
+            "clear": true,
+            "shot": "screenshots/organization-users-confirm-empty-1280.png",
+            "recovered": true
+          }
+        ]
+      },
+      {
+        "view": [
+          390,
+          844
+        ],
+        "cases": [
+          {
+            "rows": 0,
+            "text": "没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选",
+            "clear": true,
+            "shot": "screenshots/organization-users-confirm-empty-390.png",
+            "recovered": true
+          }
+        ]
+      }
+    ],
+    "errors": []
+  },
+  {
+    "route": "/system/mcp",
+    "build": "index-BwXFwN9I.js",
+    "filters": [
+      {
+        "view": [
+          1440,
+          900
+        ],
+        "cases": []
+      },
+      {
+        "view": [
+          1280,
+          720
+        ],
+        "cases": []
+      },
+      {
+        "view": [
+          390,
+          844
+        ],
+        "cases": []
+      }
+    ],
+    "errors": []
+  },
+  {
+    "route": "/workspace/schedules",
+    "build": "index-BwXFwN9I.js",
+    "filters": [
+      {
+        "view": [
+          1440,
+          900
+        ],
+        "cases": []
+      },
+      {
+        "view": [
+          1280,
+          720
+        ],
+        "cases": []
+      },
+      {
+        "view": [
+          390,
+          844
+        ],
+        "cases": []
+      }
+    ],
+    "errors": []
+  },
+  {
+    "route": "/workspace/notifications",
+    "build": "index-BwXFwN9I.js",
+    "filters": [
+      {
+        "view": [
+          1440,
+          900
+        ],
+        "cases": []
+      },
+      {
+        "view": [
+          1280,
+          720
+        ],
+        "cases": []
+      },
+      {
+        "view": [
+          390,
+          844
+        ],
+        "cases": []
+      }
+    ],
+    "errors": []
+  }
+]
