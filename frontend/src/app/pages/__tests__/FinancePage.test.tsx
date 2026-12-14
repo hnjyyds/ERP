@@ -1122,6 +1122,28 @@ describe('FinancePage', () => {
     expect(await within(panel).findByText('FS-RETRY')).toBeInTheDocument()
   })
 
+  it('在结算单详情显示所选单据的锁定状态', async () => {
+    vi.mocked(api.listFinancialSettlements).mockResolvedValue({
+      items: [financialSettlementFixture],
+      total: 1,
+      total_sales_income: '1000.00',
+      total_gross_profit: '1000.00',
+    })
+
+    render(
+      <FinancePage
+        currentUser={currentUser}
+        view={{ module: 'settlement', id: financialSettlementFixture.id }}
+        onNavigate={onNavigate}
+      />,
+    )
+
+    const panel = screen.getByText('手工成本关联').closest('section') as HTMLElement
+    expect(await within(panel).findByText('FS-RETRY')).toBeInTheDocument()
+    expect(within(panel).getByText('状态')).toBeInTheDocument()
+    expect(within(panel).getByText('已锁定')).toBeInTheDocument()
+  })
+
   it('利润核算加载失败显示独立错误态并可重试', async () => {
     vi.spyOn(api, 'listFinancialSettlements').mockResolvedValue({
       items: [],

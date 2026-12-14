@@ -2080,6 +2080,7 @@ body .ant-pagination .ant-pagination-item-active:hover a {
 }
 
 /* Match the filled/disabled states in Ant Design's own selectors. */
+body .masterdata-entity-page .ant-tag.ant-tag-filled.ant-tag-gold:not(.ant-tag-disabled),
 body .finance-page .ant-tag.ant-tag-filled.ant-tag-gold:not(.ant-tag-disabled),
 body .finance-page .ant-tag.ant-tag-filled.ant-tag-warning:not(.ant-tag-disabled) {
   color: #874d00;

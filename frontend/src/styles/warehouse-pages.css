@@ -159,6 +159,11 @@ body .stocktake-manual-location input[type='checkbox'] {
   max-width: none;
 }
 
+.stocktake-line .ant-input-number-input:not(:disabled)::placeholder {
+  color: var(--ui-text-muted);
+  opacity: 1;
+}
+
 .stocktake-line > .ant-btn {
   width: var(--ui-control-height);
   padding-inline: 0;

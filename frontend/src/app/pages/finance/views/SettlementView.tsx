@@ -374,6 +374,11 @@ export function SettlementView({ model, shell }: Props) {
                     children: selectedFinancialSettlement.shipment_no,
                   },
                   {
+                    key: 'status',
+                    label: t('finance.field.status'),
+                    children: settlementStatusTag(selectedFinancialSettlement.status),
+                  },
+                  {
                     key: 'gross_profit',
                     label: t('finance.settlement.field.currentGrossProfit'),
                     children: formatFinanceAmount(
