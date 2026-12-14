@@ -779,12 +779,12 @@ export function OutboundPlansPage({ detailId, onNavigate }: RoutedDetailPageProp
             />
             <form className="record-form" onSubmit={generateOutboundPlan}>
               <div className="form-divider">{t('warehouse.outboundPlan.form.fromShipment')}</div>
-              <label className="outbound-plan-shipment-field" htmlFor="outbound-plan-shipment-id">
+              <label className="warehouse-source-field" htmlFor="outbound-plan-shipment-id">
                 {t('warehouse.outboundPlan.field.shipmentPlan')}
                 <Select<string>
                   id="outbound-plan-shipment-id"
                   aria-required
-                  classNames={{ popup: { root: 'outbound-plan-shipment-popup' } }}
+                  classNames={{ popup: { root: 'warehouse-source-popup' } }}
                   value={generateForm.shipment_plan_id}
                   onChange={handleOutboundShipmentChange}
                   options={[

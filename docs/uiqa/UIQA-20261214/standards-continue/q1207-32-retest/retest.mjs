@@ -9,7 +9,7 @@ const route = '/warehouse/outbound-plans';
 const link = 'aside a[href="' + route + '"]';
 const opener = 'xpath=//section[contains(@class,"react-workspace")]//button[@type="button" and normalize-space(.)="生成/排库位"]';
 const field = '#outbound-plan-shipment-id';
-const choice = '.outbound-plan-shipment-popup .ant-select-item-option-content';
+const choice = '.warehouse-source-popup .ant-select-item-option-content';
 const shipment = 'SP-DAEPEG / QA261112 测试客户 / 2026-11-25';
 const results = [];
 
@@ -26,7 +26,7 @@ function observe() {
   const select = input.closest('.ant-select');
   const label = select.querySelector('.ant-select-content');
   const arrow = select.querySelector('.ant-select-suffix');
-  const panel = [...document.querySelectorAll('.outbound-plan-shipment-popup')].find(el =>
+  const panel = [...document.querySelectorAll('.warehouse-source-popup')].find(el =>
     el.getClientRects().length && getComputedStyle(el).visibility === 'visible');
   const rect = el => el.getBoundingClientRect().toJSON();
   const textRects = el => {

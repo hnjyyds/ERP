@@ -1,4 +1,4 @@
-import { Alert, Button, Input, Modal } from 'antd'
+import { Alert, Button, Input, Modal, Select } from 'antd'
 import { CheckCircle2, PackagePlus, Send, Warehouse } from 'lucide-react'
 import { useCallback } from 'react'
 
@@ -47,21 +47,22 @@ export function OutboundOrderWorkflowModal({
         />
         <form className="record-form" onSubmit={workflow.generateOutboundOrder}>
           <div className="form-divider">{t('warehouse.outboundOrder.form.fromPlan')}</div>
-          <label htmlFor="outbound-order-plan-id">
+          <label className="warehouse-source-field" htmlFor="outbound-order-plan-id">
             {t('warehouse.outboundOrder.field.outboundPlan')}
-            <FormSelect
+            <Select<string>
               id="outbound-order-plan-id"
-              required
+              aria-required
+              classNames={{ popup: { root: 'warehouse-source-popup' } }}
               value={workflow.form.plan_id}
-              onChange={(event) => workflow.handleOutboundOrderPlanChange(event.target.value)}
-            >
-              <option value="">{t('warehouse.outboundOrder.form.selectPlan')}</option>
-              {outboundPlans.map((plan) => (
-                <option key={plan.id} value={plan.id}>
-                  {plan.code} / {plan.source_code} / {outboundPlanStatusLabel(plan.status)}
-                </option>
-              ))}
-            </FormSelect>
+              onChange={workflow.handleOutboundOrderPlanChange}
+              options={[
+                { value: '', label: t('warehouse.outboundOrder.form.selectPlan') },
+                ...outboundPlans.map((plan) => ({
+                  value: plan.id,
+                  label: `${plan.code} / ${plan.source_code ?? ''} / ${outboundPlanStatusLabel(plan.status)}`,
+                })),
+              ]}
+            />
           </label>
           <label htmlFor="outbound-order-code">
             {t('warehouse.outboundOrder.field.codeNo')}
