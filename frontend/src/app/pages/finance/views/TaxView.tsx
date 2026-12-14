@@ -193,6 +193,7 @@ export function TaxView({ model, shell }: Props) {
               </form>
             </div>
             <Table<VerificationDocument>
+              scroll={{ x: 760 }}
               locale={{
                 emptyText: (
                   <ListEmptyState
@@ -238,6 +239,8 @@ export function TaxView({ model, shell }: Props) {
                 {
                   title: t('finance.tax.table.validUntil'),
                   dataIndex: 'valid_until',
+                  width: 112,
+                  className: 'finance-tax-valid-until',
                   render: formatDate,
                 },
                 {

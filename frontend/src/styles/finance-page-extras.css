@@ -4,6 +4,10 @@
   grid-template-columns: repeat(6, minmax(120px, 1fr));
 }
 
+.finance-page .finance-tax-valid-until {
+  white-space: nowrap;
+}
+
 .finance-action-block {
   margin-top: 16px;
   padding-top: 12px;
