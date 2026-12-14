@@ -2,7 +2,9 @@ import { Alert, Button, Input, Modal, Select } from 'antd'
 import { CheckCircle2, PackagePlus, Send, Warehouse } from 'lucide-react'
 
 import { inboundOrderModeOptions } from '@/shared/formOptions'
-import { FormSelect, PanelTitle } from '@/shared/ui'
+import { FormSelect, PanelTitle, RemoteSelect } from '@/shared/ui'
+import type { RemoteSelectOption } from '@/shared/ui/RemoteSelect'
+import { fetchWarehouseSelectOptions } from '@/shared/entityOptions'
 import { t } from '@/app/appI18n'
 import type { CurrentUser, InboundOrder, InboundPlan } from '@/api'
 
@@ -14,6 +16,15 @@ import {
   inboundWarehouseOptions,
 } from '../inboundOrderHelpers'
 import type { useInboundOrderWorkflow } from '../hooks/useInboundOrderWorkflow'
+
+async function fetchInboundWarehouseOptions(query: string): Promise<RemoteSelectOption[]> {
+  const existing = await fetchWarehouseSelectOptions(query)
+  const keyword = query.trim().toLocaleLowerCase()
+  const defaults = inboundWarehouseOptions
+    .map((option) => ({ value: option.value, label: t(option.labelKey) }))
+    .filter((option) => !keyword || option.label.toLocaleLowerCase().includes(keyword))
+  return [...new Map([...defaults, ...existing].map((option) => [option.value, option])).values()]
+}
 
 type Props = {
   workflow: ReturnType<typeof useInboundOrderWorkflow>
@@ -140,18 +151,15 @@ export function InboundOrderWorkflowModal({
           <div className="form-pair two">
             <label htmlFor="inbound-order-warehouse-name">
               {t('warehouse.inboundOrder.field.warehouse')}
-              <FormSelect
+              <RemoteSelect
                 id="inbound-order-warehouse-name"
+                ariaLabel={t('warehouse.inboundOrder.field.warehouse')}
+                fetchOptions={fetchInboundWarehouseOptions}
+                initialOption={form.warehouse_id ? { value: form.warehouse_id, label: form.warehouse_name } : undefined}
                 required
                 value={form.warehouse_id}
-                onChange={(event) => workflow.handleInboundWarehouseChange(event.target.value)}
-              >
-                {inboundWarehouseOptions.map((item) => (
-                  <option key={item.value} value={item.value}>
-                    {t(item.labelKey)}
-                  </option>
-                ))}
-              </FormSelect>
+                onChange={(id, option) => workflow.handleInboundWarehouseChange(id, option?.label)}
+              />
             </label>
             <label htmlFor="inbound-order-location-name">
               {t('warehouse.inboundOrder.field.location')}

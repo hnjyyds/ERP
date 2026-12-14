@@ -46,9 +46,11 @@ export const inboundWarehouseOptions = [
 ] as const
 
 export function inboundWarehouseOption(warehouseId?: string | null, warehouseName?: string | null) {
-  return warehouseId === 'wh-factory' || warehouseName?.includes('工厂')
-    ? inboundWarehouseOptions[0]
-    : inboundWarehouseOptions[1]
+  if (warehouseId) {
+    const known = inboundWarehouseOptions.find((option) => option.value === warehouseId)
+    return { value: warehouseId, label: warehouseName || known?.label || warehouseId }
+  }
+  return warehouseName?.includes('工厂') ? inboundWarehouseOptions[0] : inboundWarehouseOptions[1]
 }
 
 export type InboundOrderApprovalFormState = {

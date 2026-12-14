@@ -52,6 +52,7 @@ export function OutboundOrderDetailPanel({
       {order ? (
         <>
           <dl className="detail-list">
+            <div><dt>{t('warehouse.outboundOrder.field.code')}</dt><dd>{order.code}</dd></div>
             <div>
               <dt>{t('warehouse.outboundOrder.field.sourceDocument')}</dt>
               <dd>
@@ -102,7 +103,8 @@ export function OutboundOrderDetailPanel({
             <strong>{t('warehouse.outboundOrder.detail.linesTitle')}</strong>
             <span>{t('warehouse.outboundOrder.detail.lineCount', { count: order.lines.length })}</span>
           </div>
-          <table className="data-table compact-table">
+          <div className="table-scroll" role="region" aria-label={t('warehouse.outboundOrder.detail.linesTitle')}>
+          <table className="data-table compact-table" style={{ minWidth: 800 }}>
             <thead>
               <tr>
                 <th>{t('warehouse.outboundOrder.field.product')}</th>
@@ -133,6 +135,7 @@ export function OutboundOrderDetailPanel({
               ) : null}
             </tbody>
           </table>
+          </div>
 
           <form
             className="inline-filters inline-search inventory-search-form"
@@ -159,7 +162,8 @@ export function OutboundOrderDetailPanel({
               })}
             </span>
           </div>
-          <table className="data-table compact-table">
+          <div className="table-scroll" role="region" aria-label={t('warehouse.outboundOrder.detail.balancesTitle')}>
+          <table className="data-table compact-table" style={{ minWidth: 800 }}>
             <thead>
               <tr>
                 <th>{t('warehouse.outboundOrder.field.product')}</th>
@@ -198,6 +202,7 @@ export function OutboundOrderDetailPanel({
               ) : null}
             </tbody>
           </table>
+          </div>
 
           <div className="accessory-heading">
             <strong>{t('warehouse.outboundOrder.detail.ledgersTitle')}</strong>
@@ -207,7 +212,8 @@ export function OutboundOrderDetailPanel({
               })}
             </span>
           </div>
-          <table className="data-table compact-table">
+          <div className="table-scroll" role="region" aria-label={t('warehouse.outboundOrder.detail.ledgersTitle')}>
+          <table className="data-table compact-table" style={{ minWidth: 800 }}>
             <thead>
               <tr>
                 <th>{t('warehouse.outboundOrder.field.date')}</th>
@@ -243,6 +249,7 @@ export function OutboundOrderDetailPanel({
               ) : null}
             </tbody>
           </table>
+          </div>
         </>
       ) : (
         <div className="module-state panel-empty-state">

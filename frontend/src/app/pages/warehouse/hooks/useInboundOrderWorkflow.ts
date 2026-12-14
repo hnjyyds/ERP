@@ -68,7 +68,8 @@ export function useInboundOrderWorkflow({
     [form.plan_id, inboundPlans],
   )
   const canGenerateFromSelectedPlan = Boolean(
-    selectedInboundPlan && !['closed', 'cancelled'].includes(selectedInboundPlan.status),
+    selectedInboundPlan && !['closed', 'cancelled'].includes(selectedInboundPlan.status) &&
+      form.warehouse_id.trim() && form.warehouse_name.trim() && form.location_id.trim() && form.location_name.trim(),
   )
 
   async function loadAssignableUsersForApproval() {
@@ -120,12 +121,14 @@ export function useInboundOrderWorkflow({
     setForm((current) => (plan ? inboundOrderFormForPlan(plan, current) : { ...current, plan_id: planId }))
   }
 
-  function handleInboundWarehouseChange(warehouseId: string) {
-    const warehouse = inboundWarehouseOption(warehouseId)
+  function handleInboundWarehouseChange(warehouseId: string, warehouseName?: string) {
+    const warehouse = warehouseId ? inboundWarehouseOption(warehouseId, warehouseName) : { value: '', label: '' }
     setForm((current) => ({
       ...current,
       warehouse_id: warehouse.value,
       warehouse_name: warehouse.label,
+      location_id: current.warehouse_id === warehouse.value ? current.location_id : '',
+      location_name: current.warehouse_id === warehouse.value ? current.location_name : '',
     }))
   }
 
@@ -155,6 +158,7 @@ export function useInboundOrderWorkflow({
 
   async function generateInboundOrder(event: FormEvent<HTMLFormElement>) {
     event.preventDefault()
+    if (!canGenerateFromSelectedPlan) return
     setGenerateSubmitting(true)
     setMessage('')
     try {

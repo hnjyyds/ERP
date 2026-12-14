@@ -292,16 +292,21 @@ describe('InboundOrdersPage', () => {
     await user.click(await screen.findByText('正式入库'))
     expect(modeSelect.closest('.ant-select')?.textContent).toContain('正式入库')
 
-    const warehouseSelect = modal.getByRole('combobox', { name: /仓库 公司仓库/ })
-    expect(warehouseSelect.closest('.ant-select')?.textContent).toContain('公司仓库')
+    const warehouseSelect = modal.getByRole('combobox', { name: /仓库/ })
+    expect(warehouseSelect.closest('.ant-select')?.textContent).toContain('宁波总仓')
     await user.click(warehouseSelect)
     await user.click(await screen.findByText('工厂'))
     expect(warehouseSelect.closest('.ant-select')?.textContent).toContain('工厂')
+    expect(modal.getByRole('textbox', { name: '库位' })).toHaveValue('')
     expect(modal.queryByRole('textbox', { name: '仓库 ID' })).toBeNull()
     expect(modal.queryByRole('textbox', { name: '库位 ID' })).toBeNull()
     await user.clear(modal.getByRole('textbox', { name: '库位' }))
     await user.type(modal.getByRole('textbox', { name: '库位' }), 'B-02')
     expect(modal.getByRole('textbox', { name: '库位' })).toHaveValue('B-02')
+    await user.click(warehouseSelect.closest('.ant-select')!.querySelector('.ant-select-clear')!)
+    expect(warehouseSelect.closest('.ant-select')?.textContent).not.toContain('工厂')
+    expect(modal.getByRole('textbox', { name: '库位' })).toHaveValue('')
+    expect(modal.getByRole('button', { name: '生成入库单' })).toBeDisabled()
   })
 
   it('selects an active employee and submits the linked reviewer id', async () => {
@@ -457,7 +462,9 @@ describe('InboundOrdersPage', () => {
             ?.textContent,
       )
 
-    expect(readMetrics()).toEqual(['120', '7', '5', '9', '12.50', '3.00'])
+    await waitFor(() => {
+      expect(readMetrics()).toEqual(['120', '7', '5', '9', '12.50', '3.00'])
+    })
     const before = readMetrics()
 
     await userEvent.setup().click(screen.getByTitle('2'))
@@ -465,6 +472,7 @@ describe('InboundOrdersPage', () => {
     await waitFor(() => {
       expect(listInboundOrders).toHaveBeenLastCalledWith(expect.objectContaining({ offset: 50 }))
     })
+    expect(await screen.findByText('IO-TEST-002')).toBeInTheDocument()
     expect(readMetrics()).toEqual(before)
   })
 

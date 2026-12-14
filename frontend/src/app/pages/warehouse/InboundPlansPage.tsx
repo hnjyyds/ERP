@@ -849,6 +849,10 @@ export function InboundPlansPage({ detailId, onNavigate }: RoutedDetailPageProps
               <>
                 <dl className="detail-list">
                   <div>
+                    <dt>{t('warehouse.inboundPlan.field.code')}</dt>
+                    <dd>{selectedPlan.code}</dd>
+                  </div>
+                  <div>
                     <dt>{t('warehouse.inboundPlan.field.purchaseContract')}</dt>
                     <dd>{selectedPlan.purchase_contract_no}</dd>
                   </div>
@@ -889,35 +893,37 @@ export function InboundPlansPage({ detailId, onNavigate }: RoutedDetailPageProps
                     })}
                   </span>
                 </div>
-                <table className="data-table compact-table">
-                  <thead>
-                    <tr>
-                      <th>{t('warehouse.inboundPlan.field.product')}</th>
-                      <th>{t('warehouse.inboundPlan.field.specification')}</th>
-                      <th>{t('warehouse.inboundPlan.field.plannedQuantity')}</th>
-                      <th>{t('warehouse.inboundPlan.field.receivedQuantity')}</th>
-                      <th>{t('warehouse.inboundPlan.field.status')}</th>
-                    </tr>
-                  </thead>
-                  <tbody>
-                    {selectedPlan.lines.map((line) => (
-                      <tr key={line.id}>
-                        <td>{`${line.product_code ?? '-'} ${line.product_name}`}</td>
-                        <td>{line.specification ?? line.model ?? t('common.notSet')}</td>
-                        <td>{`${trimDecimal(line.planned_quantity)} ${line.unit}`}</td>
-                        <td>{`${trimDecimal(line.received_quantity)} ${line.unit}`}</td>
-                        <td>{inboundPlanLineStatusLabel(line.status)}</td>
-                      </tr>
-                    ))}
-                    {selectedPlan.lines.length === 0 ? (
+                <div className="table-scroll" role="region" aria-label={t('warehouse.inboundPlan.detail.linesTitle')}>
+                  <table className="data-table compact-table" style={{ minWidth: 680 }}>
+                    <thead>
                       <tr>
-                        <td className="empty-cell" colSpan={5}>
-                          {t('warehouse.inboundPlan.detail.noLines')}
-                        </td>
+                        <th>{t('warehouse.inboundPlan.field.product')}</th>
+                        <th>{t('warehouse.inboundPlan.field.specification')}</th>
+                        <th>{t('warehouse.inboundPlan.field.plannedQuantity')}</th>
+                        <th>{t('warehouse.inboundPlan.field.receivedQuantity')}</th>
+                        <th>{t('warehouse.inboundPlan.field.status')}</th>
                       </tr>
-                    ) : null}
-                  </tbody>
-                </table>
+                    </thead>
+                    <tbody>
+                      {selectedPlan.lines.map((line) => (
+                        <tr key={line.id}>
+                          <td>{`${line.product_code ?? '-'} ${line.product_name}`}</td>
+                          <td>{line.specification ?? line.model ?? t('common.notSet')}</td>
+                          <td>{`${trimDecimal(line.planned_quantity)} ${line.unit}`}</td>
+                          <td>{`${trimDecimal(line.received_quantity)} ${line.unit}`}</td>
+                          <td>{inboundPlanLineStatusLabel(line.status)}</td>
+                        </tr>
+                      ))}
+                      {selectedPlan.lines.length === 0 ? (
+                        <tr>
+                          <td className="empty-cell" colSpan={5}>
+                            {t('warehouse.inboundPlan.detail.noLines')}
+                          </td>
+                        </tr>
+                      ) : null}
+                    </tbody>
+                  </table>
+                </div>
               </>
             ) : (
               <div className="module-state panel-empty-state">
