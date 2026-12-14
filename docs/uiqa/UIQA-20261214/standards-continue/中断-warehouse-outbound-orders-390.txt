@@ -1,0 +1,192 @@
+[p1 "新裴贸易业务管理系统"]
+root
+  container
+    container
+      container "新裴贸易 业务管理系统"
+        text "新裴贸易"
+        text "业务管理系统"
+      button "业务导航" [ref=18917, loc=css:button[aria-label="业务导航"]]
+        svg_root
+        text "导航"
+    container
+      container
+        paragraph
+          text "业务模块"
+        heading
+          text "货物出库"
+        button "通知" [ref=18918, loc=css:button[aria-label="通知"]]
+          svg_root
+          container "62"
+            text "6"
+            text "2"
+        button "系统设置" [ref=18919, loc=css:button[aria-label="系统设置"]]
+          svg_root
+      container
+        container "货物出库概览"
+          container
+            text "出库单"
+            text "1"
+          container
+            text "草稿"
+            text "0"
+          container
+            text "待审批"
+            text "0"
+          container
+            text "已出库"
+            text "1"
+          container
+            text "出库数量"
+            text "20.00"
+          container
+            text "可用库存（库存查询）"
+            text "59.00"
+        paragraph
+          text "库存数量按库存搜索条件统计，不随单据筛选变化。"
+        container
+          container
+            container
+              svg_root
+              heading
+                text "出库单"
+            form
+              container
+                text "出库搜索"
+                textbox [ref=18934, loc=css:input[placeholder="出库单 / 来源单 / 商品"]]
+                  text "出库单 / 来源单 / 商品"
+              container
+                text "单据状态"
+                container
+                  container "全部状态"
+                    text "全部状态"
+                    comboboxgrouping [ref=18935]
+                  image "down"
+                    svg_root
+              container
+                text "出库模式"
+                container
+                  container "全部模式"
+                    text "全部模式"
+                    comboboxgrouping [ref=18936]
+                  image "down"
+                    svg_root
+              container
+                text "出库类型"
+                container
+                  container "全部类型"
+                    text "全部类型"
+                    comboboxgrouping [ref=18937]
+                  image "down"
+                    svg_root
+              container
+                text "客户"
+                container
+                  container
+                    text "输入客户编号或名称"
+                    comboboxgrouping "客户" [ref=18938, loc=css:input[aria-label="客户"]]
+                  image "down"
+                    svg_root
+              container
+                text "来源单"
+                container
+                  container
+                    text "按来源单号搜索"
+                    comboboxgrouping "来源单" [ref=18939, loc=css:input[aria-label="来源单"]]
+                  image "down"
+                    svg_root
+              container
+                button [ref=18940, loc=role:button[name="查询"]]
+                  svg_root
+                  text "查询"
+                button [ref=18941, loc=role:button[name="生成/审批出库单"]]
+                  svg_root
+                  text "生成/审批出库单"
+          container
+            table
+              table_row
+                table_cell
+            container [ref=18942]
+              container [ref=18943]
+                table
+                  table_row
+                    table_cell
+                      text "出库单"
+                    table_cell
+                      text "状态"
+                    table_cell
+                      text "模式"
+                    table_cell
+                      text "出库类型"
+                    table_cell
+                      text "来源单"
+                    table_cell
+                      text "客户"
+                    table_cell
+                      text "出库日"
+                    table_cell
+                      text "数量"
+                    table_cell
+                      text "入口"
+                  table_row
+                    table_cell
+                      text "出库单"
+                    table_cell
+                      text "状态"
+                    table_cell
+                      text "模式"
+                    table_cell
+                      text "出库类型"
+                    table_cell
+                      text "来源单"
+                    table_cell
+                      text "客户"
+                    table_cell
+                      text "出库日"
+                    table_cell
+                      text "数量"
+                    table_cell
+                      text "入口"
+                  table_row
+                    table_cell
+                      button [ref=18944, loc=role:button[name="XP-OUT-33A95C"]]
+                        text "XP-OUT-33A95C"
+                    table_cell
+                      text "已出库"
+                    table_cell
+                      text "正式出库"
+                    table_cell
+                      text "成品出库"
+                    table_cell
+                      text "SP-DAEPEG"
+                    table_cell
+                      text "QA261112 测试客户"
+                    table_cell
+                      text "2026-11-12"
+                    table_cell
+                      text "20.00"
+                    table_cell
+                      button [ref=18945, loc=role:button[name="查看详情"]]
+                        text "查看详情"
+            unordered_list
+              list_item
+                text "共 1 条"
+              list_item "上一页"
+                button [ref=18946]
+                  image "left"
+                    svg_root
+              list_item "1" [ref=18947]
+                anchor [ref=18948]
+                  text "1"
+              list_item "下一页"
+                button [ref=18949]
+                  image "right"
+                    svg_root
+            table
+              table_row
+                table_cell
+  svg_root
+  svg_root
+  svg_root
+  svg_root
+  svg_root
+  svg_root

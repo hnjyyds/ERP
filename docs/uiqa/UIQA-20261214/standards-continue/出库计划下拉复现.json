@@ -1,0 +1,938 @@
+[
+  {
+    "route": "/warehouse/outbound-plans",
+    "viewport": [
+      1280,
+      720
+    ],
+    "attempt": 1,
+    "selected": {
+      "size": [
+        1280,
+        720
+      ],
+      "label": "发货计划\nSP-DAEPEG / QA261112 测试客户 / 2026-11-25",
+      "widget": {
+        "rect": {
+          "x": 202,
+          "y": 239.4765625,
+          "width": 876,
+          "height": 36,
+          "top": 239.4765625,
+          "right": 1078,
+          "bottom": 275.4765625,
+          "left": 202
+        },
+        "scrollWidth": 874,
+        "clientWidth": 874,
+        "overflow": "visible",
+        "minWidth": "auto"
+      },
+      "field": {
+        "rect": {
+          "x": 202,
+          "y": 217.4765625,
+          "width": 876,
+          "height": 58,
+          "top": 217.4765625,
+          "right": 1078,
+          "bottom": 275.4765625,
+          "left": 202
+        },
+        "scrollWidth": 876,
+        "clientWidth": 876,
+        "overflow": "visible",
+        "minWidth": "0px"
+      },
+      "content": {
+        "rect": {
+          "x": 213,
+          "y": 244.4765625,
+          "width": 836,
+          "height": 26,
+          "top": 244.4765625,
+          "right": 1049,
+          "bottom": 270.4765625,
+          "left": 213
+        },
+        "scrollWidth": 836,
+        "clientWidth": 836,
+        "overflow": "hidden",
+        "minWidth": "0px"
+      },
+      "textBounds": {
+        "x": 213,
+        "y": 244.4765625,
+        "width": 836,
+        "height": 26,
+        "top": 244.4765625,
+        "right": 1049,
+        "bottom": 270.4765625,
+        "left": 213
+      },
+      "contentTitle": null,
+      "arrow": {
+        "rect": {
+          "x": 1055,
+          "y": 251.4765625,
+          "width": 12,
+          "height": 12,
+          "top": 251.4765625,
+          "right": 1067,
+          "bottom": 263.4765625,
+          "left": 1055
+        },
+        "scrollWidth": 12,
+        "clientWidth": 12,
+        "overflow": "visible",
+        "minWidth": "auto"
+      },
+      "clip": [
+        {
+          "type": "workflow-modal-content entity-modal-form",
+          "rect": {
+            "x": 202,
+            "y": 115.625,
+            "width": 876,
+            "height": 547.1953125,
+            "top": 115.625,
+            "right": 1078,
+            "bottom": 662.8203125,
+            "left": 202
+          },
+          "scrollWidth": 876,
+          "clientWidth": 876,
+          "overflow": "auto",
+          "minWidth": "0px"
+        },
+        {
+          "type": "ant-modal-wrap ant-modal-centered",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 720,
+            "top": 0,
+            "right": 1280,
+            "bottom": 720,
+            "left": 0
+          },
+          "scrollWidth": 1280,
+          "clientWidth": 1280,
+          "overflow": "auto",
+          "minWidth": "0px"
+        },
+        {
+          "type": "",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 720,
+            "top": 0,
+            "right": 1280,
+            "bottom": 720,
+            "left": 0
+          },
+          "scrollWidth": 1280,
+          "clientWidth": 1280,
+          "overflow": "auto",
+          "minWidth": "320px"
+        }
+      ]
+    },
+    "selectionShot": "screenshots/outbound-plan-source-1280-1-selection.png",
+    "opened": {
+      "size": [
+        1280,
+        720
+      ],
+      "label": "发货计划\nSP-DAEPEG / QA261112 测试客户 / 2026-11-25",
+      "widget": {
+        "rect": {
+          "x": 202,
+          "y": 238.4765625,
+          "width": 876,
+          "height": 36,
+          "top": 238.4765625,
+          "right": 1078,
+          "bottom": 274.4765625,
+          "left": 202
+        },
+        "scrollWidth": 874,
+        "clientWidth": 874,
+        "overflow": "visible",
+        "minWidth": "auto"
+      },
+      "field": {
+        "rect": {
+          "x": 202,
+          "y": 217.4765625,
+          "width": 876,
+          "height": 58,
+          "top": 217.4765625,
+          "right": 1078,
+          "bottom": 275.4765625,
+          "left": 202
+        },
+        "scrollWidth": 876,
+        "clientWidth": 876,
+        "overflow": "visible",
+        "minWidth": "0px"
+      },
+      "content": {
+        "rect": {
+          "x": 213,
+          "y": 243.4765625,
+          "width": 836,
+          "height": 26,
+          "top": 243.4765625,
+          "right": 1049,
+          "bottom": 269.4765625,
+          "left": 213
+        },
+        "scrollWidth": 836,
+        "clientWidth": 836,
+        "overflow": "hidden",
+        "minWidth": "0px"
+      },
+      "textBounds": {
+        "x": 213,
+        "y": 243.4765625,
+        "width": 836,
+        "height": 26,
+        "top": 243.4765625,
+        "right": 1049,
+        "bottom": 269.4765625,
+        "left": 213
+      },
+      "contentTitle": null,
+      "arrow": {
+        "rect": {
+          "x": 1055,
+          "y": 250.4765625,
+          "width": 12,
+          "height": 12,
+          "top": 250.4765625,
+          "right": 1067,
+          "bottom": 262.4765625,
+          "left": 1055
+        },
+        "scrollWidth": 12,
+        "clientWidth": 12,
+        "overflow": "visible",
+        "minWidth": "auto"
+      },
+      "clip": [
+        {
+          "type": "workflow-modal-content entity-modal-form",
+          "rect": {
+            "x": 202,
+            "y": 115.625,
+            "width": 876,
+            "height": 547.1953125,
+            "top": 115.625,
+            "right": 1078,
+            "bottom": 662.8203125,
+            "left": 202
+          },
+          "scrollWidth": 876,
+          "clientWidth": 876,
+          "overflow": "auto",
+          "minWidth": "0px"
+        },
+        {
+          "type": "ant-modal-wrap ant-modal-centered",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 720,
+            "top": 0,
+            "right": 1280,
+            "bottom": 720,
+            "left": 0
+          },
+          "scrollWidth": 1280,
+          "clientWidth": 1280,
+          "overflow": "auto",
+          "minWidth": "0px"
+        },
+        {
+          "type": "",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 1280,
+            "height": 720,
+            "top": 0,
+            "right": 1280,
+            "bottom": 720,
+            "left": 0
+          },
+          "scrollWidth": 1280,
+          "clientWidth": 1280,
+          "overflow": "auto",
+          "minWidth": "320px"
+        }
+      ],
+      "popup": {
+        "rect": {
+          "x": 202,
+          "y": 278,
+          "width": 876,
+          "height": 74,
+          "top": 278,
+          "right": 1078,
+          "bottom": 352,
+          "left": 202
+        },
+        "scrollWidth": 874,
+        "clientWidth": 874,
+        "overflow": "hidden",
+        "minWidth": "0px",
+        "options": [
+          {
+            "text": "选择已审批发货计划",
+            "title": "选择已审批发货计划",
+            "rect": {
+              "x": 207,
+              "y": 283,
+              "width": 866,
+              "height": 32,
+              "top": 283,
+              "right": 1073,
+              "bottom": 315,
+              "left": 207
+            }
+          }
+        ]
+      }
+    },
+    "popupShot": "screenshots/outbound-plan-source-1280-1-popup.png"
+  },
+  {
+    "route": "/warehouse/outbound-plans",
+    "viewport": [
+      390,
+      844
+    ],
+    "attempt": 1,
+    "selected": {
+      "size": [
+        390,
+        844
+      ],
+      "label": "发货计划\nSP-DAEPEG / QA261112 测试客户 / 2026-11-25",
+      "widget": {
+        "rect": {
+          "x": 60,
+          "y": 254.359375,
+          "width": 342.765625,
+          "height": 44,
+          "top": 254.359375,
+          "right": 402.765625,
+          "bottom": 298.359375,
+          "left": 60
+        },
+        "scrollWidth": 341,
+        "clientWidth": 341,
+        "overflow": "visible",
+        "minWidth": "auto"
+      },
+      "field": {
+        "rect": {
+          "x": 60,
+          "y": 232.359375,
+          "width": 270,
+          "height": 66,
+          "top": 232.359375,
+          "right": 330,
+          "bottom": 298.359375,
+          "left": 60
+        },
+        "scrollWidth": 343,
+        "clientWidth": 270,
+        "overflow": "visible",
+        "minWidth": "0px"
+      },
+      "content": {
+        "rect": {
+          "x": 71,
+          "y": 259.359375,
+          "width": 302.765625,
+          "height": 34,
+          "top": 259.359375,
+          "right": 373.765625,
+          "bottom": 293.359375,
+          "left": 71
+        },
+        "scrollWidth": 303,
+        "clientWidth": 303,
+        "overflow": "hidden",
+        "minWidth": "0px"
+      },
+      "textBounds": {
+        "x": 71,
+        "y": 259.359375,
+        "width": 302.765625,
+        "height": 34,
+        "top": 259.359375,
+        "right": 373.765625,
+        "bottom": 293.359375,
+        "left": 71
+      },
+      "contentTitle": null,
+      "arrow": {
+        "rect": {
+          "x": 379.765625,
+          "y": 270.359375,
+          "width": 12,
+          "height": 12,
+          "top": 270.359375,
+          "right": 391.765625,
+          "bottom": 282.359375,
+          "left": 379.765625
+        },
+        "scrollWidth": 12,
+        "clientWidth": 12,
+        "overflow": "visible",
+        "minWidth": "auto"
+      },
+      "clip": [
+        {
+          "type": "workflow-modal-content entity-modal-form",
+          "rect": {
+            "x": 60,
+            "y": 130.5078125,
+            "width": 270,
+            "height": 641.4375,
+            "top": 130.5078125,
+            "right": 330,
+            "bottom": 771.9453125,
+            "left": 60
+          },
+          "scrollWidth": 343,
+          "clientWidth": 270,
+          "overflow": "auto",
+          "minWidth": "0px"
+        },
+        {
+          "type": "ant-modal-wrap ant-modal-centered",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 844,
+            "top": 0,
+            "right": 390,
+            "bottom": 844,
+            "left": 0
+          },
+          "scrollWidth": 390,
+          "clientWidth": 390,
+          "overflow": "auto",
+          "minWidth": "0px"
+        },
+        {
+          "type": "",
+          "rect": {
+            "x": 0,
+            "y": -213.5,
+            "width": 390,
+            "height": 844,
+            "top": -213.5,
+            "right": 390,
+            "bottom": 630.5,
+            "left": 0
+          },
+          "scrollWidth": 390,
+          "clientWidth": 390,
+          "overflow": "auto",
+          "minWidth": "320px"
+        }
+      ]
+    },
+    "selectionShot": "screenshots/outbound-plan-source-390-1-selection.png",
+    "opened": {
+      "size": [
+        390,
+        844
+      ],
+      "label": "发货计划\nSP-DAEPEG / QA261112 测试客户 / 2026-11-25",
+      "widget": {
+        "rect": {
+          "x": 49,
+          "y": 253.359375,
+          "width": 342.765625,
+          "height": 44,
+          "top": 253.359375,
+          "right": 391.765625,
+          "bottom": 297.359375,
+          "left": 49
+        },
+        "scrollWidth": 341,
+        "clientWidth": 341,
+        "overflow": "visible",
+        "minWidth": "auto"
+      },
+      "field": {
+        "rect": {
+          "x": 49,
+          "y": 232.359375,
+          "width": 270,
+          "height": 66,
+          "top": 232.359375,
+          "right": 319,
+          "bottom": 298.359375,
+          "left": 49
+        },
+        "scrollWidth": 343,
+        "clientWidth": 270,
+        "overflow": "visible",
+        "minWidth": "0px"
+      },
+      "content": {
+        "rect": {
+          "x": 60,
+          "y": 258.359375,
+          "width": 302.765625,
+          "height": 34,
+          "top": 258.359375,
+          "right": 362.765625,
+          "bottom": 292.359375,
+          "left": 60
+        },
+        "scrollWidth": 303,
+        "clientWidth": 303,
+        "overflow": "hidden",
+        "minWidth": "0px"
+      },
+      "textBounds": {
+        "x": 60,
+        "y": 258.359375,
+        "width": 302.765625,
+        "height": 34,
+        "top": 258.359375,
+        "right": 362.765625,
+        "bottom": 292.359375,
+        "left": 60
+      },
+      "contentTitle": null,
+      "arrow": {
+        "rect": {
+          "x": 368.765625,
+          "y": 269.359375,
+          "width": 12,
+          "height": 12,
+          "top": 269.359375,
+          "right": 380.765625,
+          "bottom": 281.359375,
+          "left": 368.765625
+        },
+        "scrollWidth": 12,
+        "clientWidth": 12,
+        "overflow": "visible",
+        "minWidth": "auto"
+      },
+      "clip": [
+        {
+          "type": "workflow-modal-content entity-modal-form",
+          "rect": {
+            "x": 60,
+            "y": 130.5078125,
+            "width": 270,
+            "height": 641.4375,
+            "top": 130.5078125,
+            "right": 330,
+            "bottom": 771.9453125,
+            "left": 60
+          },
+          "scrollWidth": 343,
+          "clientWidth": 270,
+          "overflow": "auto",
+          "minWidth": "0px"
+        },
+        {
+          "type": "ant-modal-wrap ant-modal-centered",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 844,
+            "top": 0,
+            "right": 390,
+            "bottom": 844,
+            "left": 0
+          },
+          "scrollWidth": 390,
+          "clientWidth": 390,
+          "overflow": "auto",
+          "minWidth": "0px"
+        },
+        {
+          "type": "",
+          "rect": {
+            "x": 0,
+            "y": -213.5,
+            "width": 390,
+            "height": 844,
+            "top": -213.5,
+            "right": 390,
+            "bottom": 630.5,
+            "left": 0
+          },
+          "scrollWidth": 390,
+          "clientWidth": 390,
+          "overflow": "auto",
+          "minWidth": "320px"
+        }
+      ],
+      "popup": {
+        "rect": {
+          "x": 49.234375,
+          "y": 300.5,
+          "width": 342.765625,
+          "height": 74,
+          "top": 300.5,
+          "right": 392,
+          "bottom": 374.5,
+          "left": 49.234375
+        },
+        "scrollWidth": 341,
+        "clientWidth": 341,
+        "overflow": "hidden",
+        "minWidth": "0px",
+        "options": [
+          {
+            "text": "选择已审批发货计划",
+            "title": "选择已审批发货计划",
+            "rect": {
+              "x": 54.234375,
+              "y": 305.5,
+              "width": 332.765625,
+              "height": 32,
+              "top": 305.5,
+              "right": 387,
+              "bottom": 337.5,
+              "left": 54.234375
+            }
+          }
+        ]
+      }
+    },
+    "popupShot": "screenshots/outbound-plan-source-390-1-popup.png"
+  },
+  {
+    "route": "/warehouse/outbound-plans",
+    "viewport": [
+      390,
+      844
+    ],
+    "attempt": 2,
+    "selected": {
+      "size": [
+        390,
+        844
+      ],
+      "label": "发货计划\nSP-DAEPEG / QA261112 测试客户 / 2026-11-25",
+      "widget": {
+        "rect": {
+          "x": 60,
+          "y": 254.359375,
+          "width": 342.765625,
+          "height": 44,
+          "top": 254.359375,
+          "right": 402.765625,
+          "bottom": 298.359375,
+          "left": 60
+        },
+        "scrollWidth": 341,
+        "clientWidth": 341,
+        "overflow": "visible",
+        "minWidth": "auto"
+      },
+      "field": {
+        "rect": {
+          "x": 60,
+          "y": 232.359375,
+          "width": 270,
+          "height": 66,
+          "top": 232.359375,
+          "right": 330,
+          "bottom": 298.359375,
+          "left": 60
+        },
+        "scrollWidth": 343,
+        "clientWidth": 270,
+        "overflow": "visible",
+        "minWidth": "0px"
+      },
+      "content": {
+        "rect": {
+          "x": 71,
+          "y": 259.359375,
+          "width": 302.765625,
+          "height": 34,
+          "top": 259.359375,
+          "right": 373.765625,
+          "bottom": 293.359375,
+          "left": 71
+        },
+        "scrollWidth": 303,
+        "clientWidth": 303,
+        "overflow": "hidden",
+        "minWidth": "0px"
+      },
+      "textBounds": {
+        "x": 71,
+        "y": 259.359375,
+        "width": 302.765625,
+        "height": 34,
+        "top": 259.359375,
+        "right": 373.765625,
+        "bottom": 293.359375,
+        "left": 71
+      },
+      "contentTitle": null,
+      "arrow": {
+        "rect": {
+          "x": 379.765625,
+          "y": 270.359375,
+          "width": 12,
+          "height": 12,
+          "top": 270.359375,
+          "right": 391.765625,
+          "bottom": 282.359375,
+          "left": 379.765625
+        },
+        "scrollWidth": 12,
+        "clientWidth": 12,
+        "overflow": "visible",
+        "minWidth": "auto"
+      },
+      "clip": [
+        {
+          "type": "workflow-modal-content entity-modal-form",
+          "rect": {
+            "x": 60,
+            "y": 130.5078125,
+            "width": 270,
+            "height": 641.4375,
+            "top": 130.5078125,
+            "right": 330,
+            "bottom": 771.9453125,
+            "left": 60
+          },
+          "scrollWidth": 343,
+          "clientWidth": 270,
+          "overflow": "auto",
+          "minWidth": "0px"
+        },
+        {
+          "type": "ant-modal-wrap ant-modal-centered",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 844,
+            "top": 0,
+            "right": 390,
+            "bottom": 844,
+            "left": 0
+          },
+          "scrollWidth": 390,
+          "clientWidth": 390,
+          "overflow": "auto",
+          "minWidth": "0px"
+        },
+        {
+          "type": "",
+          "rect": {
+            "x": 0,
+            "y": -213.5,
+            "width": 390,
+            "height": 844,
+            "top": -213.5,
+            "right": 390,
+            "bottom": 630.5,
+            "left": 0
+          },
+          "scrollWidth": 390,
+          "clientWidth": 390,
+          "overflow": "auto",
+          "minWidth": "320px"
+        }
+      ]
+    },
+    "selectionShot": "screenshots/outbound-plan-source-390-2-selection.png",
+    "opened": {
+      "size": [
+        390,
+        844
+      ],
+      "label": "发货计划\nSP-DAEPEG / QA261112 测试客户 / 2026-11-25",
+      "widget": {
+        "rect": {
+          "x": 49,
+          "y": 253.359375,
+          "width": 342.765625,
+          "height": 44,
+          "top": 253.359375,
+          "right": 391.765625,
+          "bottom": 297.359375,
+          "left": 49
+        },
+        "scrollWidth": 341,
+        "clientWidth": 341,
+        "overflow": "visible",
+        "minWidth": "auto"
+      },
+      "field": {
+        "rect": {
+          "x": 49,
+          "y": 232.359375,
+          "width": 270,
+          "height": 66,
+          "top": 232.359375,
+          "right": 319,
+          "bottom": 298.359375,
+          "left": 49
+        },
+        "scrollWidth": 343,
+        "clientWidth": 270,
+        "overflow": "visible",
+        "minWidth": "0px"
+      },
+      "content": {
+        "rect": {
+          "x": 60,
+          "y": 258.359375,
+          "width": 302.765625,
+          "height": 34,
+          "top": 258.359375,
+          "right": 362.765625,
+          "bottom": 292.359375,
+          "left": 60
+        },
+        "scrollWidth": 303,
+        "clientWidth": 303,
+        "overflow": "hidden",
+        "minWidth": "0px"
+      },
+      "textBounds": {
+        "x": 60,
+        "y": 258.359375,
+        "width": 302.765625,
+        "height": 34,
+        "top": 258.359375,
+        "right": 362.765625,
+        "bottom": 292.359375,
+        "left": 60
+      },
+      "contentTitle": null,
+      "arrow": {
+        "rect": {
+          "x": 368.765625,
+          "y": 269.359375,
+          "width": 12,
+          "height": 12,
+          "top": 269.359375,
+          "right": 380.765625,
+          "bottom": 281.359375,
+          "left": 368.765625
+        },
+        "scrollWidth": 12,
+        "clientWidth": 12,
+        "overflow": "visible",
+        "minWidth": "auto"
+      },
+      "clip": [
+        {
+          "type": "workflow-modal-content entity-modal-form",
+          "rect": {
+            "x": 60,
+            "y": 130.5078125,
+            "width": 270,
+            "height": 641.4375,
+            "top": 130.5078125,
+            "right": 330,
+            "bottom": 771.9453125,
+            "left": 60
+          },
+          "scrollWidth": 343,
+          "clientWidth": 270,
+          "overflow": "auto",
+          "minWidth": "0px"
+        },
+        {
+          "type": "ant-modal-wrap ant-modal-centered",
+          "rect": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 844,
+            "top": 0,
+            "right": 390,
+            "bottom": 844,
+            "left": 0
+          },
+          "scrollWidth": 390,
+          "clientWidth": 390,
+          "overflow": "auto",
+          "minWidth": "0px"
+        },
+        {
+          "type": "",
+          "rect": {
+            "x": 0,
+            "y": -213.5,
+            "width": 390,
+            "height": 844,
+            "top": -213.5,
+            "right": 390,
+            "bottom": 630.5,
+            "left": 0
+          },
+          "scrollWidth": 390,
+          "clientWidth": 390,
+          "overflow": "auto",
+          "minWidth": "320px"
+        }
+      ],
+      "popup": {
+        "rect": {
+          "x": 49.234375,
+          "y": 300.5,
+          "width": 342.765625,
+          "height": 74,
+          "top": 300.5,
+          "right": 392,
+          "bottom": 374.5,
+          "left": 49.234375
+        },
+        "scrollWidth": 341,
+        "clientWidth": 341,
+        "overflow": "hidden",
+        "minWidth": "0px",
+        "options": [
+          {
+            "text": "选择已审批发货计划",
+            "title": "选择已审批发货计划",
+            "rect": {
+              "x": 54.234375,
+              "y": 305.5,
+              "width": 332.765625,
+              "height": 32,
+              "top": 305.5,
+              "right": 387,
+              "bottom": 337.5,
+              "left": 54.234375
+            }
+          }
+        ]
+      }
+    },
+    "popupShot": "screenshots/outbound-plan-source-390-2-popup.png"
+  }
+]

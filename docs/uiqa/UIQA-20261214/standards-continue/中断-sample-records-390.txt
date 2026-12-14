@@ -1,0 +1,193 @@
+[p1 "新裴贸易业务管理系统"]
+root
+  container
+    container
+      container "新裴贸易 业务管理系统"
+        text "新裴贸易"
+        text "业务管理系统"
+      button "业务导航" [ref=18383, loc=css:button[aria-label="业务导航"]]
+        svg_root
+        text "导航"
+    container
+      container
+        container
+          paragraph
+            text "业务模块"
+          heading
+            text "样品登记"
+        container
+          button "通知" [ref=18384, loc=css:button[aria-label="通知"]]
+            svg_root
+            container "62"
+              text "6"
+              text "2"
+          button "系统设置" [ref=18385, loc=css:button[aria-label="系统设置"]]
+            svg_root
+      container
+        container "样品登记概览"
+          container
+            text "样品"
+            text "2"
+          container
+            text "确认样"
+            text "1"
+          container
+            text "图片（当前页）"
+            text "1"
+          container
+            text "留样（当前页，按单位分列）"
+            text "5 pcs"
+        container
+          container
+            container
+              svg_root
+              heading
+                text "样品列表"
+            form
+              container
+                text "样品搜索"
+                textbox [ref=18534, loc=css:input[placeholder="编号 / 产品 / 客户 / 供应商"]]
+                  text "编号 / 产品 / 客户 / 供应商"
+              container
+                text "样品分类筛选"
+                container
+                  container "全部分类"
+                    text "全部分类"
+                    comboboxgrouping [ref=18535]
+                  image "down"
+                    svg_root
+              container
+                text "客户"
+                container
+                  container
+                    text "输入客户编号或名称"
+                    comboboxgrouping "客户" [ref=18536, loc=css:input[aria-label="客户"]]
+                  image "down"
+                    svg_root
+              container
+                text "采购合同"
+                container
+                  container
+                    text "输入采购合同号"
+                    comboboxgrouping "采购合同" [ref=18537, loc=css:input[aria-label="采购合同"]]
+                  image "down"
+                    svg_root
+              container
+                button [ref=18538, loc=role:button[name="查询"]]
+                  svg_root
+                  text "查询"
+                button [ref=18539, loc=role:button[name="导出台账"]]
+                  text "导出台账"
+                button [ref=18540, loc=role:button[name="新增样品"]]
+                  svg_root
+                  text "新增样品"
+          container
+            table
+              table_row
+                table_cell
+            container
+              container [ref=18541]
+                container [ref=18542]
+                  table
+                    table_row
+                      table_cell
+                        text "样品编号"
+                      table_cell
+                        text "分类"
+                      table_cell
+                        text "来源类型"
+                      table_cell
+                        text "来源单号"
+                      table_cell
+                        text "产品"
+                      table_cell
+                        text "客户货号"
+                      table_cell
+                        text "供应商货号"
+                      table_cell
+                        text "数量"
+                      table_cell
+                        text "入口"
+                    table_row
+                      table_cell
+                        text "样品编号"
+                      table_cell
+                        text "分类"
+                      table_cell
+                        text "来源类型"
+                      table_cell
+                        text "来源单号"
+                      table_cell
+                        text "产品"
+                      table_cell
+                        text "客户货号"
+                      table_cell
+                        text "供应商货号"
+                      table_cell
+                        text "数量"
+                      table_cell
+                        text "入口"
+                    table_row
+                      table_cell
+                        button [ref=18543, loc=role:button[name="SM-D45XDB"]]
+                          text "SM-D45XDB"
+                      table_cell
+                        text "确认样"
+                      table_cell
+                        text "打样单"
+                      table_cell
+                        text "SR-W3C3DV"
+                      table_cell
+                        text "QA261112 验收测试围巾"
+                      table_cell
+                        text "-"
+                      table_cell
+                        text "-"
+                      table_cell
+                        text "3"
+                      table_cell
+                        button [ref=18544]
+                          text "查看详情"
+                    table_row
+                      table_cell
+                        button [ref=18545, loc=role:button[name="SM-ZB334N"]]
+                          text "SM-ZB334N"
+                      table_cell
+                        text "来样"
+                      table_cell
+                      table_cell
+                        text "-"
+                      table_cell
+                        text "QA261112 验收测试围巾"
+                      table_cell
+                        text "-"
+                      table_cell
+                        text "-"
+                      table_cell
+                        text "3"
+                      table_cell
+                        button [ref=18546]
+                          text "查看详情"
+              unordered_list
+                list_item
+                  text "共 2 条"
+                list_item "上一页"
+                  button [ref=18547]
+                    image "left"
+                      svg_root
+                list_item "1" [ref=18548]
+                  anchor [ref=18549]
+                    text "1"
+                list_item "下一页"
+                  button [ref=18550]
+                    image "right"
+                      svg_root
+            table
+              table_row
+                table_cell
+  svg_root
+  svg_root
+  svg_root
+  svg_root
+  svg_root
+  svg_root

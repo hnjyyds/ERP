@@ -1391,49 +1391,85 @@
         "id": "E01",
         "action": "用页面上传入口选择真实测试文件",
         "expected": "实际选择文件并得到上传结果；不能填图片URL或只检查按钮存在来代替上传",
-        "result": "未测",
-        "evidence": [],
-        "reason": "上传、替换、删除、保存链路未获业务写入授权；已存图片的只读查看不替代这些步骤"
+        "result": "不适用",
+        "evidence": [
+          "../../UIQA-20261214/standards-continue/逐项执行台账.md",
+          "../../UIQA-20261214/standards-continue/screenshots/purchase-followup-1440-list.png",
+          "../../UIQA-20261214/standards-continue/screenshots/purchase-followup-1280-list.png",
+          "../../UIQA-20261214/standards-continue/screenshots/purchase-followup-390-list.png",
+          "../../UIQA-20261214/standards-continue/文件能力源码索引.json"
+        ],
+        "reason": "2026-12-14 第 289 条。在三档从真实入口核对可见页面，并检查页面及子组件的文件相关实现。该路由没有图片或附件上传、替换、预览和下载功能。"
       },
       {
         "id": "E02",
         "action": "看预览，再保存并刷新查看",
         "expected": "图片能加载、比例正确、文件名可读；保存后提供缩略图/查看入口，不退化为两列内部长路径",
-        "result": "未测",
-        "evidence": [],
-        "reason": "上传、替换、删除、保存链路未获业务写入授权；已存图片的只读查看不替代这些步骤"
+        "result": "不适用",
+        "evidence": [
+          "../../UIQA-20261214/standards-continue/逐项执行台账.md",
+          "../../UIQA-20261214/standards-continue/screenshots/purchase-followup-1440-list.png",
+          "../../UIQA-20261214/standards-continue/screenshots/purchase-followup-1280-list.png",
+          "../../UIQA-20261214/standards-continue/screenshots/purchase-followup-390-list.png",
+          "../../UIQA-20261214/standards-continue/文件能力源码索引.json"
+        ],
+        "reason": "2026-12-14 第 325 条。在三档从真实入口核对可见页面，并检查页面及子组件的文件相关实现。该路由没有图片或附件上传、替换、预览和下载功能。"
       },
       {
         "id": "E03",
         "action": "点击已有缩略图替换（该产品约定如此时）",
         "expected": "入口可发现；仅替换目标图片，其他图片不丢失；详情页点击图片用于查看，不误触编辑",
-        "result": "未测",
-        "evidence": [],
-        "reason": "上传、替换、删除、保存链路未获业务写入授权；已存图片的只读查看不替代这些步骤"
+        "result": "不适用",
+        "evidence": [
+          "../../UIQA-20261214/standards-continue/逐项执行台账.md",
+          "../../UIQA-20261214/standards-continue/screenshots/purchase-followup-1440-list.png",
+          "../../UIQA-20261214/standards-continue/screenshots/purchase-followup-1280-list.png",
+          "../../UIQA-20261214/standards-continue/screenshots/purchase-followup-390-list.png",
+          "../../UIQA-20261214/standards-continue/文件能力源码索引.json"
+        ],
+        "reason": "2026-12-14 第 361 条。在三档从真实入口核对可见页面，并检查页面及子组件的文件相关实现。该路由没有图片或附件上传、替换、预览和下载功能。"
       },
       {
         "id": "E04",
         "action": "多选添加、删除、主图与顺序（功能存在时）",
         "expected": "数量正确、添加入口持续可用，删除作用于目标图；主图规则明确，保存刷新后状态保留",
-        "result": "未测",
-        "evidence": [],
-        "reason": "上传、替换、删除、保存链路未获业务写入授权；已存图片的只读查看不替代这些步骤"
+        "result": "不适用",
+        "evidence": [
+          "../../UIQA-20261214/standards-continue/逐项执行台账.md",
+          "../../UIQA-20261214/standards-continue/screenshots/purchase-followup-1440-list.png",
+          "../../UIQA-20261214/standards-continue/screenshots/purchase-followup-1280-list.png",
+          "../../UIQA-20261214/standards-continue/screenshots/purchase-followup-390-list.png",
+          "../../UIQA-20261214/standards-continue/文件能力源码索引.json"
+        ],
+        "reason": "2026-12-14 第 397 条。在三档从真实入口核对可见页面，并检查页面及子组件的文件相关实现。该路由没有图片或附件上传、替换、预览和下载功能。"
       },
       {
         "id": "E05",
         "action": "选择超限/不支持的无害测试文件",
         "expected": "明确拒绝并就地提示；原图保留，表单数据不丢失。不得上传恶意文件或真实敏感资料",
-        "result": "未测",
-        "evidence": [],
-        "reason": "上传、替换、删除、保存链路未获业务写入授权；已存图片的只读查看不替代这些步骤"
+        "result": "不适用",
+        "evidence": [
+          "../../UIQA-20261214/standards-continue/逐项执行台账.md",
+          "../../UIQA-20261214/standards-continue/screenshots/purchase-followup-1440-list.png",
+          "../../UIQA-20261214/standards-continue/screenshots/purchase-followup-1280-list.png",
+          "../../UIQA-20261214/standards-continue/screenshots/purchase-followup-390-list.png",
+          "../../UIQA-20261214/standards-continue/文件能力源码索引.json"
+        ],
+        "reason": "2026-12-14 第 433 条。在三档从真实入口核对可见页面，并检查页面及子组件的文件相关实现。该路由没有图片或附件上传、替换、预览和下载功能。"
       },
       {
         "id": "E06",
         "action": "点击缩略图、“查看原图”或附件下载",
         "expected": "实际打开/下载的是预期文件；没有404、空白页或只打开登录页；只读文件打开与上传权限分开",
-        "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+        "result": "不适用",
+        "evidence": [
+          "../../UIQA-20261214/standards-continue/逐项执行台账.md",
+          "../../UIQA-20261214/standards-continue/screenshots/purchase-followup-1440-list.png",
+          "../../UIQA-20261214/standards-continue/screenshots/purchase-followup-1280-list.png",
+          "../../UIQA-20261214/standards-continue/screenshots/purchase-followup-390-list.png",
+          "../../UIQA-20261214/standards-continue/文件能力源码索引.json"
+        ],
+        "reason": "2026-12-14 第 468 条。在三档从真实入口核对可见页面，并检查页面及子组件的文件相关实现。该路由没有图片或附件上传、替换、预览和下载功能。"
       },
       {
         "id": "F01",
@@ -2987,49 +3023,85 @@
         "id": "E01",
         "action": "用页面上传入口选择真实测试文件",
         "expected": "实际选择文件并得到上传结果；不能填图片URL或只检查按钮存在来代替上传",
-        "result": "未测",
-        "evidence": [],
-        "reason": "上传、替换、删除、保存链路未获业务写入授权；已存图片的只读查看不替代这些步骤"
+        "result": "不适用",
+        "evidence": [
+          "../../UIQA-20261214/standards-continue/逐项执行台账.md",
+          "../../UIQA-20261214/standards-continue/screenshots/sample-deliveries-1440-list.png",
+          "../../UIQA-20261214/standards-continue/screenshots/sample-deliveries-1280-list.png",
+          "../../UIQA-20261214/standards-continue/screenshots/sample-deliveries-390-list.png",
+          "../../UIQA-20261214/standards-continue/文件能力源码索引.json"
+        ],
+        "reason": "2026-12-14 第 292 条。在三档从真实入口核对可见页面，并检查页面及子组件的文件相关实现。该路由没有图片或附件上传、替换、预览和下载功能。"
       },
       {
         "id": "E02",
         "action": "看预览，再保存并刷新查看",
         "expected": "图片能加载、比例正确、文件名可读；保存后提供缩略图/查看入口，不退化为两列内部长路径",
-        "result": "未测",
-        "evidence": [],
-        "reason": "上传、替换、删除、保存链路未获业务写入授权；已存图片的只读查看不替代这些步骤"
+        "result": "不适用",
+        "evidence": [
+          "../../UIQA-20261214/standards-continue/逐项执行台账.md",
+          "../../UIQA-20261214/standards-continue/screenshots/sample-deliveries-1440-list.png",
+          "../../UIQA-20261214/standards-continue/screenshots/sample-deliveries-1280-list.png",
+          "../../UIQA-20261214/standards-continue/screenshots/sample-deliveries-390-list.png",
+          "../../UIQA-20261214/standards-continue/文件能力源码索引.json"
+        ],
+        "reason": "2026-12-14 第 328 条。在三档从真实入口核对可见页面，并检查页面及子组件的文件相关实现。该路由没有图片或附件上传、替换、预览和下载功能。"
       },
       {
         "id": "E03",
         "action": "点击已有缩略图替换（该产品约定如此时）",
         "expected": "入口可发现；仅替换目标图片，其他图片不丢失；详情页点击图片用于查看，不误触编辑",
-        "result": "未测",
-        "evidence": [],
-        "reason": "上传、替换、删除、保存链路未获业务写入授权；已存图片的只读查看不替代这些步骤"
+        "result": "不适用",
+        "evidence": [
+          "../../UIQA-20261214/standards-continue/逐项执行台账.md",
+          "../../UIQA-20261214/standards-continue/screenshots/sample-deliveries-1440-list.png",
+          "../../UIQA-20261214/standards-continue/screenshots/sample-deliveries-1280-list.png",
+          "../../UIQA-20261214/standards-continue/screenshots/sample-deliveries-390-list.png",
+          "../../UIQA-20261214/standards-continue/文件能力源码索引.json"
+        ],
+        "reason": "2026-12-14 第 364 条。在三档从真实入口核对可见页面，并检查页面及子组件的文件相关实现。该路由没有图片或附件上传、替换、预览和下载功能。"
       },
       {
         "id": "E04",
         "action": "多选添加、删除、主图与顺序（功能存在时）",
         "expected": "数量正确、添加入口持续可用，删除作用于目标图；主图规则明确，保存刷新后状态保留",
-        "result": "未测",
-        "evidence": [],
-        "reason": "上传、替换、删除、保存链路未获业务写入授权；已存图片的只读查看不替代这些步骤"
+        "result": "不适用",
+        "evidence": [
+          "../../UIQA-20261214/standards-continue/逐项执行台账.md",
+          "../../UIQA-20261214/standards-continue/screenshots/sample-deliveries-1440-list.png",
+          "../../UIQA-20261214/standards-continue/screenshots/sample-deliveries-1280-list.png",
+          "../../UIQA-20261214/standards-continue/screenshots/sample-deliveries-390-list.png",
+          "../../UIQA-20261214/standards-continue/文件能力源码索引.json"
+        ],
+        "reason": "2026-12-14 第 400 条。在三档从真实入口核对可见页面，并检查页面及子组件的文件相关实现。该路由没有图片或附件上传、替换、预览和下载功能。"
       },
       {
         "id": "E05",
         "action": "选择超限/不支持的无害测试文件",
         "expected": "明确拒绝并就地提示；原图保留，表单数据不丢失。不得上传恶意文件或真实敏感资料",
-        "result": "未测",
-        "evidence": [],
-        "reason": "上传、替换、删除、保存链路未获业务写入授权；已存图片的只读查看不替代这些步骤"
+        "result": "不适用",
+        "evidence": [
+          "../../UIQA-20261214/standards-continue/逐项执行台账.md",
+          "../../UIQA-20261214/standards-continue/screenshots/sample-deliveries-1440-list.png",
+          "../../UIQA-20261214/standards-continue/screenshots/sample-deliveries-1280-list.png",
+          "../../UIQA-20261214/standards-continue/screenshots/sample-deliveries-390-list.png",
+          "../../UIQA-20261214/standards-continue/文件能力源码索引.json"
+        ],
+        "reason": "2026-12-14 第 436 条。在三档从真实入口核对可见页面，并检查页面及子组件的文件相关实现。该路由没有图片或附件上传、替换、预览和下载功能。"
       },
       {
         "id": "E06",
         "action": "点击缩略图、“查看原图”或附件下载",
         "expected": "实际打开/下载的是预期文件；没有404、空白页或只打开登录页；只读文件打开与上传权限分开",
-        "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+        "result": "不适用",
+        "evidence": [
+          "../../UIQA-20261214/standards-continue/逐项执行台账.md",
+          "../../UIQA-20261214/standards-continue/screenshots/sample-deliveries-1440-list.png",
+          "../../UIQA-20261214/standards-continue/screenshots/sample-deliveries-1280-list.png",
+          "../../UIQA-20261214/standards-continue/screenshots/sample-deliveries-390-list.png",
+          "../../UIQA-20261214/standards-continue/文件能力源码索引.json"
+        ],
+        "reason": "2026-12-14 第 470 条。在三档从真实入口核对可见页面，并检查页面及子组件的文件相关实现。该路由没有图片或附件上传、替换、预览和下载功能。"
       },
       {
         "id": "F01",
@@ -3522,49 +3594,85 @@
         "id": "E01",
         "action": "用页面上传入口选择真实测试文件",
         "expected": "实际选择文件并得到上传结果；不能填图片URL或只检查按钮存在来代替上传",
-        "result": "未测",
-        "evidence": [],
-        "reason": "上传、替换、删除、保存链路未获业务写入授权；已存图片的只读查看不替代这些步骤"
+        "result": "不适用",
+        "evidence": [
+          "../../UIQA-20261214/standards-continue/逐项执行台账.md",
+          "../../UIQA-20261214/standards-continue/screenshots/warehouse-inbound-orders-1440-list.png",
+          "../../UIQA-20261214/standards-continue/screenshots/warehouse-inbound-orders-1280-list.png",
+          "../../UIQA-20261214/standards-continue/screenshots/warehouse-inbound-orders-390-list.png",
+          "../../UIQA-20261214/standards-continue/文件能力源码索引.json"
+        ],
+        "reason": "2026-12-14 第 293 条。在三档从真实入口核对可见页面，并检查页面及子组件的文件相关实现。该路由没有图片或附件上传、替换、预览和下载功能。"
       },
       {
         "id": "E02",
         "action": "看预览，再保存并刷新查看",
         "expected": "图片能加载、比例正确、文件名可读；保存后提供缩略图/查看入口，不退化为两列内部长路径",
-        "result": "未测",
-        "evidence": [],
-        "reason": "上传、替换、删除、保存链路未获业务写入授权；已存图片的只读查看不替代这些步骤"
+        "result": "不适用",
+        "evidence": [
+          "../../UIQA-20261214/standards-continue/逐项执行台账.md",
+          "../../UIQA-20261214/standards-continue/screenshots/warehouse-inbound-orders-1440-list.png",
+          "../../UIQA-20261214/standards-continue/screenshots/warehouse-inbound-orders-1280-list.png",
+          "../../UIQA-20261214/standards-continue/screenshots/warehouse-inbound-orders-390-list.png",
+          "../../UIQA-20261214/standards-continue/文件能力源码索引.json"
+        ],
+        "reason": "2026-12-14 第 329 条。在三档从真实入口核对可见页面，并检查页面及子组件的文件相关实现。该路由没有图片或附件上传、替换、预览和下载功能。"
       },
       {
         "id": "E03",
         "action": "点击已有缩略图替换（该产品约定如此时）",
         "expected": "入口可发现；仅替换目标图片，其他图片不丢失；详情页点击图片用于查看，不误触编辑",
-        "result": "未测",
-        "evidence": [],
-        "reason": "上传、替换、删除、保存链路未获业务写入授权；已存图片的只读查看不替代这些步骤"
+        "result": "不适用",
+        "evidence": [
+          "../../UIQA-20261214/standards-continue/逐项执行台账.md",
+          "../../UIQA-20261214/standards-continue/screenshots/warehouse-inbound-orders-1440-list.png",
+          "../../UIQA-20261214/standards-continue/screenshots/warehouse-inbound-orders-1280-list.png",
+          "../../UIQA-20261214/standards-continue/screenshots/warehouse-inbound-orders-390-list.png",
+          "../../UIQA-20261214/standards-continue/文件能力源码索引.json"
+        ],
+        "reason": "2026-12-14 第 365 条。在三档从真实入口核对可见页面，并检查页面及子组件的文件相关实现。该路由没有图片或附件上传、替换、预览和下载功能。"
       },
       {
         "id": "E04",
         "action": "多选添加、删除、主图与顺序（功能存在时）",
         "expected": "数量正确、添加入口持续可用，删除作用于目标图；主图规则明确，保存刷新后状态保留",
-        "result": "未测",
-        "evidence": [],
-        "reason": "上传、替换、删除、保存链路未获业务写入授权；已存图片的只读查看不替代这些步骤"
+        "result": "不适用",
+        "evidence": [
+          "../../UIQA-20261214/standards-continue/逐项执行台账.md",
+          "../../UIQA-20261214/standards-continue/screenshots/warehouse-inbound-orders-1440-list.png",
+          "../../UIQA-20261214/standards-continue/screenshots/warehouse-inbound-orders-1280-list.png",
+          "../../UIQA-20261214/standards-continue/screenshots/warehouse-inbound-orders-390-list.png",
+          "../../UIQA-20261214/standards-continue/文件能力源码索引.json"
+        ],
+        "reason": "2026-12-14 第 401 条。在三档从真实入口核对可见页面，并检查页面及子组件的文件相关实现。该路由没有图片或附件上传、替换、预览和下载功能。"
       },
       {
         "id": "E05",
         "action": "选择超限/不支持的无害测试文件",
         "expected": "明确拒绝并就地提示；原图保留，表单数据不丢失。不得上传恶意文件或真实敏感资料",
-        "result": "未测",
-        "evidence": [],
-        "reason": "上传、替换、删除、保存链路未获业务写入授权；已存图片的只读查看不替代这些步骤"
+        "result": "不适用",
+        "evidence": [
+          "../../UIQA-20261214/standards-continue/逐项执行台账.md",
+          "../../UIQA-20261214/standards-continue/screenshots/warehouse-inbound-orders-1440-list.png",
+          "../../UIQA-20261214/standards-continue/screenshots/warehouse-inbound-orders-1280-list.png",
+          "../../UIQA-20261214/standards-continue/screenshots/warehouse-inbound-orders-390-list.png",
+          "../../UIQA-20261214/standards-continue/文件能力源码索引.json"
+        ],
+        "reason": "2026-12-14 第 437 条。在三档从真实入口核对可见页面，并检查页面及子组件的文件相关实现。该路由没有图片或附件上传、替换、预览和下载功能。"
       },
       {
         "id": "E06",
         "action": "点击缩略图、“查看原图”或附件下载",
         "expected": "实际打开/下载的是预期文件；没有404、空白页或只打开登录页；只读文件打开与上传权限分开",
-        "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+        "result": "不适用",
+        "evidence": [
+          "../../UIQA-20261214/standards-continue/逐项执行台账.md",
+          "../../UIQA-20261214/standards-continue/screenshots/warehouse-inbound-orders-1440-list.png",
+          "../../UIQA-20261214/standards-continue/screenshots/warehouse-inbound-orders-1280-list.png",
+          "../../UIQA-20261214/standards-continue/screenshots/warehouse-inbound-orders-390-list.png",
+          "../../UIQA-20261214/standards-continue/文件能力源码索引.json"
+        ],
+        "reason": "2026-12-14 第 471 条。在三档从真实入口核对可见页面，并检查页面及子组件的文件相关实现。该路由没有图片或附件上传、替换、预览和下载功能。"
       },
       {
         "id": "F01",
@@ -4001,11 +4109,15 @@
         "id": "D06",
         "action": "滚动长表单和多段操作区",
         "expected": "所有字段、帮助文字和每段按钮可达；固定标题/底栏不遮住最终可操作内容",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "continuation/lifecycle-reverify.json"
+          "continuation/lifecycle-reverify.json",
+          "../../UIQA-20261214/standards-continue/逐项执行台账.md",
+          "../../UIQA-20261214/standards-continue/screenshots/warehouse-inbound-plans-1440-form.png",
+          "../../UIQA-20261214/standards-continue/screenshots/warehouse-inbound-plans-1440-form-end.png",
+          "../../UIQA-20261214/standards-continue/screenshots/warehouse-inbound-plans-1440-form-reopen.png"
         ],
-        "reason": "10 个主要新增/生成表单三档默认、草稿、关闭重开已测，焦点与滚动已记录；其他编辑/处理分支及切换记录尚未完整覆盖"
+        "reason": "2026-12-14 第 51 条。三档从顶部打开生成和排库位表单，移动到最后一段保存操作区，确认末段按钮可见且完整，实际操作未提交。"
       },
       {
         "id": "D07",
@@ -4038,59 +4150,99 @@
         "id": "D10",
         "action": "点击取消、关闭、Escape并观察焦点",
         "expected": "行为符合设计；退出后焦点合理返回；没有留下遮罩、锁滚动或无法操作的页面",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "continuation/lifecycle-reverify.json"
+          "continuation/lifecycle-reverify.json",
+          "../../UIQA-20261214/standards-continue/逐项执行台账.md",
+          "../../UIQA-20261214/standards-continue/screenshots/warehouse-inbound-plans-1440-form.png",
+          "../../UIQA-20261214/standards-continue/screenshots/warehouse-inbound-plans-1440-form-end.png",
+          "../../UIQA-20261214/standards-continue/screenshots/warehouse-inbound-plans-1440-form-reopen.png"
         ],
-        "reason": "10 个主要新增/生成表单三档默认、草稿、关闭重开已测，焦点与滚动已记录；其他编辑/处理分支及切换记录尚未完整覆盖"
+        "reason": "2026-12-14 第 15 条。单个生成排库位弹窗三档实测 Escape 和右上角关闭。两种方式均清除遮罩且焦点返回入口。弹窗没有单独取消按钮。"
       },
       {
         "id": "E01",
         "action": "用页面上传入口选择真实测试文件",
         "expected": "实际选择文件并得到上传结果；不能填图片URL或只检查按钮存在来代替上传",
-        "result": "未测",
-        "evidence": [],
-        "reason": "上传、替换、删除、保存链路未获业务写入授权；已存图片的只读查看不替代这些步骤"
+        "result": "不适用",
+        "evidence": [
+          "../../UIQA-20261214/standards-continue/逐项执行台账.md",
+          "../../UIQA-20261214/standards-continue/screenshots/warehouse-inbound-plans-1440-list.png",
+          "../../UIQA-20261214/standards-continue/screenshots/warehouse-inbound-plans-1280-list.png",
+          "../../UIQA-20261214/standards-continue/screenshots/warehouse-inbound-plans-390-list.png",
+          "../../UIQA-20261214/standards-continue/文件能力源码索引.json"
+        ],
+        "reason": "2026-12-14 第 294 条。在三档从真实入口核对可见页面，并检查页面及子组件的文件相关实现。该路由没有图片或附件上传、替换、预览和下载功能。"
       },
       {
         "id": "E02",
         "action": "看预览，再保存并刷新查看",
         "expected": "图片能加载、比例正确、文件名可读；保存后提供缩略图/查看入口，不退化为两列内部长路径",
-        "result": "未测",
-        "evidence": [],
-        "reason": "上传、替换、删除、保存链路未获业务写入授权；已存图片的只读查看不替代这些步骤"
+        "result": "不适用",
+        "evidence": [
+          "../../UIQA-20261214/standards-continue/逐项执行台账.md",
+          "../../UIQA-20261214/standards-continue/screenshots/warehouse-inbound-plans-1440-list.png",
+          "../../UIQA-20261214/standards-continue/screenshots/warehouse-inbound-plans-1280-list.png",
+          "../../UIQA-20261214/standards-continue/screenshots/warehouse-inbound-plans-390-list.png",
+          "../../UIQA-20261214/standards-continue/文件能力源码索引.json"
+        ],
+        "reason": "2026-12-14 第 330 条。在三档从真实入口核对可见页面，并检查页面及子组件的文件相关实现。该路由没有图片或附件上传、替换、预览和下载功能。"
       },
       {
         "id": "E03",
         "action": "点击已有缩略图替换（该产品约定如此时）",
         "expected": "入口可发现；仅替换目标图片，其他图片不丢失；详情页点击图片用于查看，不误触编辑",
-        "result": "未测",
-        "evidence": [],
-        "reason": "上传、替换、删除、保存链路未获业务写入授权；已存图片的只读查看不替代这些步骤"
+        "result": "不适用",
+        "evidence": [
+          "../../UIQA-20261214/standards-continue/逐项执行台账.md",
+          "../../UIQA-20261214/standards-continue/screenshots/warehouse-inbound-plans-1440-list.png",
+          "../../UIQA-20261214/standards-continue/screenshots/warehouse-inbound-plans-1280-list.png",
+          "../../UIQA-20261214/standards-continue/screenshots/warehouse-inbound-plans-390-list.png",
+          "../../UIQA-20261214/standards-continue/文件能力源码索引.json"
+        ],
+        "reason": "2026-12-14 第 366 条。在三档从真实入口核对可见页面，并检查页面及子组件的文件相关实现。该路由没有图片或附件上传、替换、预览和下载功能。"
       },
       {
         "id": "E04",
         "action": "多选添加、删除、主图与顺序（功能存在时）",
         "expected": "数量正确、添加入口持续可用，删除作用于目标图；主图规则明确，保存刷新后状态保留",
-        "result": "未测",
-        "evidence": [],
-        "reason": "上传、替换、删除、保存链路未获业务写入授权；已存图片的只读查看不替代这些步骤"
+        "result": "不适用",
+        "evidence": [
+          "../../UIQA-20261214/standards-continue/逐项执行台账.md",
+          "../../UIQA-20261214/standards-continue/screenshots/warehouse-inbound-plans-1440-list.png",
+          "../../UIQA-20261214/standards-continue/screenshots/warehouse-inbound-plans-1280-list.png",
+          "../../UIQA-20261214/standards-continue/screenshots/warehouse-inbound-plans-390-list.png",
+          "../../UIQA-20261214/standards-continue/文件能力源码索引.json"
+        ],
+        "reason": "2026-12-14 第 402 条。在三档从真实入口核对可见页面，并检查页面及子组件的文件相关实现。该路由没有图片或附件上传、替换、预览和下载功能。"
       },
       {
         "id": "E05",
         "action": "选择超限/不支持的无害测试文件",
         "expected": "明确拒绝并就地提示；原图保留，表单数据不丢失。不得上传恶意文件或真实敏感资料",
-        "result": "未测",
-        "evidence": [],
-        "reason": "上传、替换、删除、保存链路未获业务写入授权；已存图片的只读查看不替代这些步骤"
+        "result": "不适用",
+        "evidence": [
+          "../../UIQA-20261214/standards-continue/逐项执行台账.md",
+          "../../UIQA-20261214/standards-continue/screenshots/warehouse-inbound-plans-1440-list.png",
+          "../../UIQA-20261214/standards-continue/screenshots/warehouse-inbound-plans-1280-list.png",
+          "../../UIQA-20261214/standards-continue/screenshots/warehouse-inbound-plans-390-list.png",
+          "../../UIQA-20261214/standards-continue/文件能力源码索引.json"
+        ],
+        "reason": "2026-12-14 第 438 条。在三档从真实入口核对可见页面，并检查页面及子组件的文件相关实现。该路由没有图片或附件上传、替换、预览和下载功能。"
       },
       {
         "id": "E06",
         "action": "点击缩略图、“查看原图”或附件下载",
         "expected": "实际打开/下载的是预期文件；没有404、空白页或只打开登录页；只读文件打开与上传权限分开",
-        "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+        "result": "不适用",
+        "evidence": [
+          "../../UIQA-20261214/standards-continue/逐项执行台账.md",
+          "../../UIQA-20261214/standards-continue/screenshots/warehouse-inbound-plans-1440-list.png",
+          "../../UIQA-20261214/standards-continue/screenshots/warehouse-inbound-plans-1280-list.png",
+          "../../UIQA-20261214/standards-continue/screenshots/warehouse-inbound-plans-390-list.png",
+          "../../UIQA-20261214/standards-continue/文件能力源码索引.json"
+        ],
+        "reason": "2026-12-14 第 472 条。在三档从真实入口核对可见页面，并检查页面及子组件的文件相关实现。该路由没有图片或附件上传、替换、预览和下载功能。"
       },
       {
         "id": "F01",
@@ -4329,9 +4481,20 @@
         "result": "未测",
         "evidence": [
           "../../UIQA-20261214/batch-500/逐项执行台账.md",
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/standards-continue/缺陷清单.md#q1207-32",
+          "../../UIQA-20261214/standards-continue/screenshots/outbound-plan-source-390-2-selection.png",
+          "../../UIQA-20261214/standards-continue/q1207-32-retest/复验报告.md"
         ],
-        "reason": "三档首屏主按钮无裁切疑点。关联字段、详情和表单中的操作组未全量核验。"
+        "reason": "Q1207-32 原裁切点三档复验通过。页面其余关联字段、详情和表单操作组仍需核验。",
+        "defect_id": "Q1207-32",
+        "defect_retest": {
+          "result": "通过",
+          "date": "2026-12-14",
+          "bundle": "index-zZ0vbCzB.js",
+          "scope": "Q1207-32 原失败点",
+          "evidence": "../../UIQA-20261214/standards-continue/q1207-32-retest/复验报告.md"
+        }
       },
       {
         "id": "B05",
@@ -4431,9 +4594,23 @@
         "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误",
         "result": "未测",
         "evidence": [
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/standards-continue/逐项执行台账.md",
+          "../../UIQA-20261214/standards-continue/screenshots/outbound-plan-source-1280-1-selection.png",
+          "../../UIQA-20261214/standards-continue/screenshots/outbound-plan-source-1280-1-popup.png",
+          "../../UIQA-20261214/standards-continue/screenshots/outbound-plan-source-390-1-selection.png",
+          "../../UIQA-20261214/standards-continue/缺陷清单.md#q1207-32",
+          "../../UIQA-20261214/standards-continue/q1207-32-retest/复验报告.md"
         ],
-        "reason": "已在 3/3 档打开代表性筛选下拉并读取边界。日期、列设置和其他浮层还需逐个验证。"
+        "reason": "Q1207-32 原浮层越界三档复验通过。日期、列设置和其他浮层仍需逐个验证。",
+        "defect_id": "Q1207-32",
+        "defect_retest": {
+          "result": "通过",
+          "date": "2026-12-14",
+          "bundle": "index-zZ0vbCzB.js",
+          "scope": "Q1207-32 原失败点",
+          "evidence": "../../UIQA-20261214/standards-continue/q1207-32-retest/复验报告.md"
+        }
       },
       {
         "id": "C06",
@@ -4563,59 +4740,99 @@
         "id": "D10",
         "action": "点击取消、关闭、Escape并观察焦点",
         "expected": "行为符合设计；退出后焦点合理返回；没有留下遮罩、锁滚动或无法操作的页面",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "continuation/lifecycle-reverify.json"
+          "continuation/lifecycle-reverify.json",
+          "../../UIQA-20261214/standards-continue/逐项执行台账.md",
+          "../../UIQA-20261214/standards-continue/screenshots/warehouse-outbound-plans-1440-form.png",
+          "../../UIQA-20261214/standards-continue/screenshots/warehouse-outbound-plans-1440-form-end.png",
+          "../../UIQA-20261214/standards-continue/screenshots/warehouse-outbound-plans-1440-form-reopen.png"
         ],
-        "reason": "10 个主要新增/生成表单三档默认、草稿、关闭重开已测，焦点与滚动已记录；其他编辑/处理分支及切换记录尚未完整覆盖"
+        "reason": "2026-12-14 第 16 条。单个生成排库位弹窗三档实测 Escape 和右上角关闭。两种方式均清除遮罩且焦点返回入口。弹窗没有单独取消按钮。"
       },
       {
         "id": "E01",
         "action": "用页面上传入口选择真实测试文件",
         "expected": "实际选择文件并得到上传结果；不能填图片URL或只检查按钮存在来代替上传",
-        "result": "未测",
-        "evidence": [],
-        "reason": "上传、替换、删除、保存链路未获业务写入授权；已存图片的只读查看不替代这些步骤"
+        "result": "不适用",
+        "evidence": [
+          "../../UIQA-20261214/standards-continue/逐项执行台账.md",
+          "../../UIQA-20261214/standards-continue/screenshots/warehouse-outbound-plans-1440-list.png",
+          "../../UIQA-20261214/standards-continue/screenshots/warehouse-outbound-plans-1280-list.png",
+          "../../UIQA-20261214/standards-continue/screenshots/warehouse-outbound-plans-390-list.png",
+          "../../UIQA-20261214/standards-continue/文件能力源码索引.json"
+        ],
+        "reason": "2026-12-14 第 295 条。在三档从真实入口核对可见页面，并检查页面及子组件的文件相关实现。该路由没有图片或附件上传、替换、预览和下载功能。"
       },
       {
         "id": "E02",
         "action": "看预览，再保存并刷新查看",
         "expected": "图片能加载、比例正确、文件名可读；保存后提供缩略图/查看入口，不退化为两列内部长路径",
-        "result": "未测",
-        "evidence": [],
-        "reason": "上传、替换、删除、保存链路未获业务写入授权；已存图片的只读查看不替代这些步骤"
+        "result": "不适用",
+        "evidence": [
+          "../../UIQA-20261214/standards-continue/逐项执行台账.md",
+          "../../UIQA-20261214/standards-continue/screenshots/warehouse-outbound-plans-1440-list.png",
+          "../../UIQA-20261214/standards-continue/screenshots/warehouse-outbound-plans-1280-list.png",
+          "../../UIQA-20261214/standards-continue/screenshots/warehouse-outbound-plans-390-list.png",
+          "../../UIQA-20261214/standards-continue/文件能力源码索引.json"
+        ],
+        "reason": "2026-12-14 第 331 条。在三档从真实入口核对可见页面，并检查页面及子组件的文件相关实现。该路由没有图片或附件上传、替换、预览和下载功能。"
       },
       {
         "id": "E03",
         "action": "点击已有缩略图替换（该产品约定如此时）",
         "expected": "入口可发现；仅替换目标图片，其他图片不丢失；详情页点击图片用于查看，不误触编辑",
-        "result": "未测",
-        "evidence": [],
-        "reason": "上传、替换、删除、保存链路未获业务写入授权；已存图片的只读查看不替代这些步骤"
+        "result": "不适用",
+        "evidence": [
+          "../../UIQA-20261214/standards-continue/逐项执行台账.md",
+          "../../UIQA-20261214/standards-continue/screenshots/warehouse-outbound-plans-1440-list.png",
+          "../../UIQA-20261214/standards-continue/screenshots/warehouse-outbound-plans-1280-list.png",
+          "../../UIQA-20261214/standards-continue/screenshots/warehouse-outbound-plans-390-list.png",
+          "../../UIQA-20261214/standards-continue/文件能力源码索引.json"
+        ],
+        "reason": "2026-12-14 第 367 条。在三档从真实入口核对可见页面，并检查页面及子组件的文件相关实现。该路由没有图片或附件上传、替换、预览和下载功能。"
       },
       {
         "id": "E04",
         "action": "多选添加、删除、主图与顺序（功能存在时）",
         "expected": "数量正确、添加入口持续可用，删除作用于目标图；主图规则明确，保存刷新后状态保留",
-        "result": "未测",
-        "evidence": [],
-        "reason": "上传、替换、删除、保存链路未获业务写入授权；已存图片的只读查看不替代这些步骤"
+        "result": "不适用",
+        "evidence": [
+          "../../UIQA-20261214/standards-continue/逐项执行台账.md",
+          "../../UIQA-20261214/standards-continue/screenshots/warehouse-outbound-plans-1440-list.png",
+          "../../UIQA-20261214/standards-continue/screenshots/warehouse-outbound-plans-1280-list.png",
+          "../../UIQA-20261214/standards-continue/screenshots/warehouse-outbound-plans-390-list.png",
+          "../../UIQA-20261214/standards-continue/文件能力源码索引.json"
+        ],
+        "reason": "2026-12-14 第 403 条。在三档从真实入口核对可见页面，并检查页面及子组件的文件相关实现。该路由没有图片或附件上传、替换、预览和下载功能。"
       },
       {
         "id": "E05",
         "action": "选择超限/不支持的无害测试文件",
         "expected": "明确拒绝并就地提示；原图保留，表单数据不丢失。不得上传恶意文件或真实敏感资料",
-        "result": "未测",
-        "evidence": [],
-        "reason": "上传、替换、删除、保存链路未获业务写入授权；已存图片的只读查看不替代这些步骤"
+        "result": "不适用",
+        "evidence": [
+          "../../UIQA-20261214/standards-continue/逐项执行台账.md",
+          "../../UIQA-20261214/standards-continue/screenshots/warehouse-outbound-plans-1440-list.png",
+          "../../UIQA-20261214/standards-continue/screenshots/warehouse-outbound-plans-1280-list.png",
+          "../../UIQA-20261214/standards-continue/screenshots/warehouse-outbound-plans-390-list.png",
+          "../../UIQA-20261214/standards-continue/文件能力源码索引.json"
+        ],
+        "reason": "2026-12-14 第 439 条。在三档从真实入口核对可见页面，并检查页面及子组件的文件相关实现。该路由没有图片或附件上传、替换、预览和下载功能。"
       },
       {
         "id": "E06",
         "action": "点击缩略图、“查看原图”或附件下载",
         "expected": "实际打开/下载的是预期文件；没有404、空白页或只打开登录页；只读文件打开与上传权限分开",
-        "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+        "result": "不适用",
+        "evidence": [
+          "../../UIQA-20261214/standards-continue/逐项执行台账.md",
+          "../../UIQA-20261214/standards-continue/screenshots/warehouse-outbound-plans-1440-list.png",
+          "../../UIQA-20261214/standards-continue/screenshots/warehouse-outbound-plans-1280-list.png",
+          "../../UIQA-20261214/standards-continue/screenshots/warehouse-outbound-plans-390-list.png",
+          "../../UIQA-20261214/standards-continue/文件能力源码索引.json"
+        ],
+        "reason": "2026-12-14 第 473 条。在三档从真实入口核对可见页面，并检查页面及子组件的文件相关实现。该路由没有图片或附件上传、替换、预览和下载功能。"
       },
       {
         "id": "F01",
@@ -5107,49 +5324,85 @@
         "id": "E01",
         "action": "用页面上传入口选择真实测试文件",
         "expected": "实际选择文件并得到上传结果；不能填图片URL或只检查按钮存在来代替上传",
-        "result": "未测",
-        "evidence": [],
-        "reason": "上传、替换、删除、保存链路未获业务写入授权；已存图片的只读查看不替代这些步骤"
+        "result": "不适用",
+        "evidence": [
+          "../../UIQA-20261214/standards-continue/逐项执行台账.md",
+          "../../UIQA-20261214/standards-continue/screenshots/warehouse-outbound-orders-1440-list.png",
+          "../../UIQA-20261214/standards-continue/screenshots/warehouse-outbound-orders-1280-list.png",
+          "../../UIQA-20261214/standards-continue/screenshots/warehouse-outbound-orders-390-list.png",
+          "../../UIQA-20261214/standards-continue/文件能力源码索引.json"
+        ],
+        "reason": "2026-12-14 第 296 条。在三档从真实入口核对可见页面，并检查页面及子组件的文件相关实现。该路由没有图片或附件上传、替换、预览和下载功能。"
       },
       {
         "id": "E02",
         "action": "看预览，再保存并刷新查看",
         "expected": "图片能加载、比例正确、文件名可读；保存后提供缩略图/查看入口，不退化为两列内部长路径",
-        "result": "未测",
-        "evidence": [],
-        "reason": "上传、替换、删除、保存链路未获业务写入授权；已存图片的只读查看不替代这些步骤"
+        "result": "不适用",
+        "evidence": [
+          "../../UIQA-20261214/standards-continue/逐项执行台账.md",
+          "../../UIQA-20261214/standards-continue/screenshots/warehouse-outbound-orders-1440-list.png",
+          "../../UIQA-20261214/standards-continue/screenshots/warehouse-outbound-orders-1280-list.png",
+          "../../UIQA-20261214/standards-continue/screenshots/warehouse-outbound-orders-390-list.png",
+          "../../UIQA-20261214/standards-continue/文件能力源码索引.json"
+        ],
+        "reason": "2026-12-14 第 332 条。在三档从真实入口核对可见页面，并检查页面及子组件的文件相关实现。该路由没有图片或附件上传、替换、预览和下载功能。"
       },
       {
         "id": "E03",
         "action": "点击已有缩略图替换（该产品约定如此时）",
         "expected": "入口可发现；仅替换目标图片，其他图片不丢失；详情页点击图片用于查看，不误触编辑",
-        "result": "未测",
-        "evidence": [],
-        "reason": "上传、替换、删除、保存链路未获业务写入授权；已存图片的只读查看不替代这些步骤"
+        "result": "不适用",
+        "evidence": [
+          "../../UIQA-20261214/standards-continue/逐项执行台账.md",
+          "../../UIQA-20261214/standards-continue/screenshots/warehouse-outbound-orders-1440-list.png",
+          "../../UIQA-20261214/standards-continue/screenshots/warehouse-outbound-orders-1280-list.png",
+          "../../UIQA-20261214/standards-continue/screenshots/warehouse-outbound-orders-390-list.png",
+          "../../UIQA-20261214/standards-continue/文件能力源码索引.json"
+        ],
+        "reason": "2026-12-14 第 368 条。在三档从真实入口核对可见页面，并检查页面及子组件的文件相关实现。该路由没有图片或附件上传、替换、预览和下载功能。"
       },
       {
         "id": "E04",
         "action": "多选添加、删除、主图与顺序（功能存在时）",
         "expected": "数量正确、添加入口持续可用，删除作用于目标图；主图规则明确，保存刷新后状态保留",
-        "result": "未测",
-        "evidence": [],
-        "reason": "上传、替换、删除、保存链路未获业务写入授权；已存图片的只读查看不替代这些步骤"
+        "result": "不适用",
+        "evidence": [
+          "../../UIQA-20261214/standards-continue/逐项执行台账.md",
+          "../../UIQA-20261214/standards-continue/screenshots/warehouse-outbound-orders-1440-list.png",
+          "../../UIQA-20261214/standards-continue/screenshots/warehouse-outbound-orders-1280-list.png",
+          "../../UIQA-20261214/standards-continue/screenshots/warehouse-outbound-orders-390-list.png",
+          "../../UIQA-20261214/standards-continue/文件能力源码索引.json"
+        ],
+        "reason": "2026-12-14 第 404 条。在三档从真实入口核对可见页面，并检查页面及子组件的文件相关实现。该路由没有图片或附件上传、替换、预览和下载功能。"
       },
       {
         "id": "E05",
         "action": "选择超限/不支持的无害测试文件",
         "expected": "明确拒绝并就地提示；原图保留，表单数据不丢失。不得上传恶意文件或真实敏感资料",
-        "result": "未测",
-        "evidence": [],
-        "reason": "上传、替换、删除、保存链路未获业务写入授权；已存图片的只读查看不替代这些步骤"
+        "result": "不适用",
+        "evidence": [
+          "../../UIQA-20261214/standards-continue/逐项执行台账.md",
+          "../../UIQA-20261214/standards-continue/screenshots/warehouse-outbound-orders-1440-list.png",
+          "../../UIQA-20261214/standards-continue/screenshots/warehouse-outbound-orders-1280-list.png",
+          "../../UIQA-20261214/standards-continue/screenshots/warehouse-outbound-orders-390-list.png",
+          "../../UIQA-20261214/standards-continue/文件能力源码索引.json"
+        ],
+        "reason": "2026-12-14 第 440 条。在三档从真实入口核对可见页面，并检查页面及子组件的文件相关实现。该路由没有图片或附件上传、替换、预览和下载功能。"
       },
       {
         "id": "E06",
         "action": "点击缩略图、“查看原图”或附件下载",
         "expected": "实际打开/下载的是预期文件；没有404、空白页或只打开登录页；只读文件打开与上传权限分开",
-        "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+        "result": "不适用",
+        "evidence": [
+          "../../UIQA-20261214/standards-continue/逐项执行台账.md",
+          "../../UIQA-20261214/standards-continue/screenshots/warehouse-outbound-orders-1440-list.png",
+          "../../UIQA-20261214/standards-continue/screenshots/warehouse-outbound-orders-1280-list.png",
+          "../../UIQA-20261214/standards-continue/screenshots/warehouse-outbound-orders-390-list.png",
+          "../../UIQA-20261214/standards-continue/文件能力源码索引.json"
+        ],
+        "reason": "2026-12-14 第 474 条。在三档从真实入口核对可见页面，并检查页面及子组件的文件相关实现。该路由没有图片或附件上传、替换、预览和下载功能。"
       },
       {
         "id": "F01",
@@ -5641,49 +5894,85 @@
         "id": "E01",
         "action": "用页面上传入口选择真实测试文件",
         "expected": "实际选择文件并得到上传结果；不能填图片URL或只检查按钮存在来代替上传",
-        "result": "未测",
-        "evidence": [],
-        "reason": "上传、替换、删除、保存链路未获业务写入授权；已存图片的只读查看不替代这些步骤"
+        "result": "不适用",
+        "evidence": [
+          "../../UIQA-20261214/standards-continue/逐项执行台账.md",
+          "../../UIQA-20261214/standards-continue/screenshots/warehouse-stocktakes-1440-list.png",
+          "../../UIQA-20261214/standards-continue/screenshots/warehouse-stocktakes-1280-list.png",
+          "../../UIQA-20261214/standards-continue/screenshots/warehouse-stocktakes-390-list.png",
+          "../../UIQA-20261214/standards-continue/文件能力源码索引.json"
+        ],
+        "reason": "2026-12-14 第 297 条。在三档从真实入口核对可见页面，并检查页面及子组件的文件相关实现。该路由没有图片或附件上传、替换、预览和下载功能。"
       },
       {
         "id": "E02",
         "action": "看预览，再保存并刷新查看",
         "expected": "图片能加载、比例正确、文件名可读；保存后提供缩略图/查看入口，不退化为两列内部长路径",
-        "result": "未测",
-        "evidence": [],
-        "reason": "上传、替换、删除、保存链路未获业务写入授权；已存图片的只读查看不替代这些步骤"
+        "result": "不适用",
+        "evidence": [
+          "../../UIQA-20261214/standards-continue/逐项执行台账.md",
+          "../../UIQA-20261214/standards-continue/screenshots/warehouse-stocktakes-1440-list.png",
+          "../../UIQA-20261214/standards-continue/screenshots/warehouse-stocktakes-1280-list.png",
+          "../../UIQA-20261214/standards-continue/screenshots/warehouse-stocktakes-390-list.png",
+          "../../UIQA-20261214/standards-continue/文件能力源码索引.json"
+        ],
+        "reason": "2026-12-14 第 333 条。在三档从真实入口核对可见页面，并检查页面及子组件的文件相关实现。该路由没有图片或附件上传、替换、预览和下载功能。"
       },
       {
         "id": "E03",
         "action": "点击已有缩略图替换（该产品约定如此时）",
         "expected": "入口可发现；仅替换目标图片，其他图片不丢失；详情页点击图片用于查看，不误触编辑",
-        "result": "未测",
-        "evidence": [],
-        "reason": "上传、替换、删除、保存链路未获业务写入授权；已存图片的只读查看不替代这些步骤"
+        "result": "不适用",
+        "evidence": [
+          "../../UIQA-20261214/standards-continue/逐项执行台账.md",
+          "../../UIQA-20261214/standards-continue/screenshots/warehouse-stocktakes-1440-list.png",
+          "../../UIQA-20261214/standards-continue/screenshots/warehouse-stocktakes-1280-list.png",
+          "../../UIQA-20261214/standards-continue/screenshots/warehouse-stocktakes-390-list.png",
+          "../../UIQA-20261214/standards-continue/文件能力源码索引.json"
+        ],
+        "reason": "2026-12-14 第 369 条。在三档从真实入口核对可见页面，并检查页面及子组件的文件相关实现。该路由没有图片或附件上传、替换、预览和下载功能。"
       },
       {
         "id": "E04",
         "action": "多选添加、删除、主图与顺序（功能存在时）",
         "expected": "数量正确、添加入口持续可用，删除作用于目标图；主图规则明确，保存刷新后状态保留",
-        "result": "未测",
-        "evidence": [],
-        "reason": "上传、替换、删除、保存链路未获业务写入授权；已存图片的只读查看不替代这些步骤"
+        "result": "不适用",
+        "evidence": [
+          "../../UIQA-20261214/standards-continue/逐项执行台账.md",
+          "../../UIQA-20261214/standards-continue/screenshots/warehouse-stocktakes-1440-list.png",
+          "../../UIQA-20261214/standards-continue/screenshots/warehouse-stocktakes-1280-list.png",
+          "../../UIQA-20261214/standards-continue/screenshots/warehouse-stocktakes-390-list.png",
+          "../../UIQA-20261214/standards-continue/文件能力源码索引.json"
+        ],
+        "reason": "2026-12-14 第 405 条。在三档从真实入口核对可见页面，并检查页面及子组件的文件相关实现。该路由没有图片或附件上传、替换、预览和下载功能。"
       },
       {
         "id": "E05",
         "action": "选择超限/不支持的无害测试文件",
         "expected": "明确拒绝并就地提示；原图保留，表单数据不丢失。不得上传恶意文件或真实敏感资料",
-        "result": "未测",
-        "evidence": [],
-        "reason": "上传、替换、删除、保存链路未获业务写入授权；已存图片的只读查看不替代这些步骤"
+        "result": "不适用",
+        "evidence": [
+          "../../UIQA-20261214/standards-continue/逐项执行台账.md",
+          "../../UIQA-20261214/standards-continue/screenshots/warehouse-stocktakes-1440-list.png",
+          "../../UIQA-20261214/standards-continue/screenshots/warehouse-stocktakes-1280-list.png",
+          "../../UIQA-20261214/standards-continue/screenshots/warehouse-stocktakes-390-list.png",
+          "../../UIQA-20261214/standards-continue/文件能力源码索引.json"
+        ],
+        "reason": "2026-12-14 第 441 条。在三档从真实入口核对可见页面，并检查页面及子组件的文件相关实现。该路由没有图片或附件上传、替换、预览和下载功能。"
       },
       {
         "id": "E06",
         "action": "点击缩略图、“查看原图”或附件下载",
         "expected": "实际打开/下载的是预期文件；没有404、空白页或只打开登录页；只读文件打开与上传权限分开",
-        "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+        "result": "不适用",
+        "evidence": [
+          "../../UIQA-20261214/standards-continue/逐项执行台账.md",
+          "../../UIQA-20261214/standards-continue/screenshots/warehouse-stocktakes-1440-list.png",
+          "../../UIQA-20261214/standards-continue/screenshots/warehouse-stocktakes-1280-list.png",
+          "../../UIQA-20261214/standards-continue/screenshots/warehouse-stocktakes-390-list.png",
+          "../../UIQA-20261214/standards-continue/文件能力源码索引.json"
+        ],
+        "reason": "2026-12-14 第 475 条。在三档从真实入口核对可见页面，并检查页面及子组件的文件相关实现。该路由没有图片或附件上传、替换、预览和下载功能。"
       },
       {
         "id": "F01",

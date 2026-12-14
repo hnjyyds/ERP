@@ -1,0 +1,310 @@
+[p1 "新裴贸易业务管理系统"]
+root
+  container
+    container
+      container
+        container "新裴贸易 业务管理系统"
+          text "新裴贸易"
+          text "业务管理系统"
+        button "业务导航" [ref=18917, loc=css:button[aria-label="业务导航"]]
+          svg_root
+          text "导航"
+      container
+        container
+          container
+            paragraph
+              text "业务模块"
+            heading
+              text "收款管理"
+          container
+            button "通知" [ref=18918, loc=css:button[aria-label="通知"]]
+              svg_root
+              container "62"
+                text "6"
+                text "2"
+            button "系统设置" [ref=18919, loc=css:button[aria-label="系统设置"]]
+              svg_root
+        container "收款管理"
+          container
+            container
+              container
+                svg_root
+                heading
+                  text "银行水单列表"
+              form
+                container
+                  text "水单搜索"
+                  textbox [ref=19018, loc=css:input[placeholder="水单号 / 付款人 / 客户"]]
+                    text "水单号 / 付款人 / 客户"
+                container
+                  text "水单状态"
+                  container
+                    container "全部状态"
+                      text "全部状态"
+                      comboboxgrouping [ref=19019]
+                    image "down"
+                      svg_root
+                container
+                  text "客户标识"
+                  container
+                    container
+                      text "输入客户编号或名称"
+                      comboboxgrouping "客户标识" [ref=19020, loc=css:input[aria-label="客户标识"]]
+                    image "down"
+                      svg_root
+                container
+                  button [ref=19021]
+                    svg_root
+                    text "查询"
+                  button [ref=19022, loc=role:button[name="水单录入"]]
+                    svg_root
+                    text "水单录入"
+            container
+              text "本次列表 1 条"
+              text "USD 100.00"
+              container
+                text "未分摊"
+                text "USD -20.00"
+            container
+              table
+                table_row
+                  table_cell
+              container
+                container [ref=19023]
+                  container [ref=19024]
+                    table
+                      table_row
+                        table_cell
+                          text "水单号"
+                        table_cell
+                          text "状态"
+                        table_cell
+                          text "性质"
+                        table_cell
+                          text "收款日"
+                        table_cell
+                          text "付款人"
+                        table_cell
+                          text "客户"
+                        table_cell
+                          text "金额"
+                        table_cell
+                          text "未分摊"
+                      table_row
+                        table_cell
+                          text "水单号"
+                        table_cell
+                          text "状态"
+                        table_cell
+                          text "性质"
+                        table_cell
+                          text "收款日"
+                        table_cell
+                          text "付款人"
+                        table_cell
+                          text "客户"
+                        table_cell
+                          text "金额"
+                        table_cell
+                          text "未分摊"
+                      table_row
+                        table_cell
+                          button [ref=19025, loc=role:button[name="BR-MWYV53"]]
+                            text "BR-MWYV53"
+                        table_cell
+                          text "已分摊"
+                        table_cell
+                          text "普通收款"
+                        table_cell
+                          text "2026-11-12"
+                        table_cell
+                          text "QA261112 测试客户"
+                        table_cell
+                          text "QA261112 测试客户"
+                        table_cell
+                          text "USD 100.00"
+                        table_cell
+                          text "USD -20.00"
+                          text "超额分摊"
+                unordered_list
+                  list_item
+                    text "共 1 条"
+                  list_item "上一页"
+                    button [ref=19026]
+                      image "left"
+                        svg_root
+                  list_item "1" [ref=19027]
+                    anchor [ref=19028]
+                      text "1"
+                  list_item "下一页"
+                    button [ref=19029]
+                      image "right"
+                        svg_root
+              table
+                table_row
+                  table_cell
+          container
+            container
+              container
+                svg_root
+                heading
+                  text "应收账款查询"
+              form
+                container
+                  text "应收搜索"
+                  textbox [ref=19030, loc=css:input[placeholder="合同号 / 客户 / 报价号"]]
+                    text "合同号 / 客户 / 报价号"
+                container
+                  text "出口合同号"
+                  textbox [ref=19031]
+                container
+                  text "发票号"
+                  textbox [ref=19032]
+                button [ref=19033]
+                  svg_root
+                  text "查询"
+            text "本次列表 1 条"
+            text "USD 392.50"
+            container
+              table
+                table_row
+                  table_cell
+              container [ref=19034]
+                container [ref=19035]
+                  table
+                    table_row
+                      table_cell
+                        text "出口合同"
+                      table_cell
+                        text "客户"
+                      table_cell
+                        text "业务员"
+                      table_cell
+                        text "合同金额"
+                      table_cell
+                        text "已收款"
+                      table_cell
+                        text "应收余额"
+                      table_cell
+                        text "状态"
+                    table_row
+                      table_cell
+                        text "出口合同"
+                      table_cell
+                        text "客户"
+                      table_cell
+                        text "业务员"
+                      table_cell
+                        text "合同金额"
+                      table_cell
+                        text "已收款"
+                      table_cell
+                        text "应收余额"
+                      table_cell
+                        text "状态"
+                    table_row
+                      table_cell
+                        text "EC-F8D7RX"
+                      table_cell
+                        text "QA261112 测试客户"
+                      table_cell
+                        text "系统管理员"
+                      table_cell
+                        text "USD 512.50"
+                      table_cell
+                        text "USD 120.00"
+                      table_cell
+                        text "USD 392.50"
+                      table_cell
+                        text "部分收款"
+              unordered_list
+                list_item
+                  text "共 1 条"
+                list_item "上一页"
+                  button [ref=19036]
+                    image "left"
+                      svg_root
+                list_item "1" [ref=19037]
+                  anchor [ref=19038]
+                    text "1"
+                list_item "下一页"
+                  button [ref=19039]
+                    image "right"
+                      svg_root
+              table
+                table_row
+                  table_cell
+    container [ref=19040]
+      dialog "水单录入"
+        button "Close" [ref=19041, loc=css:button[aria-label="Close"]]
+          svg_root
+        text "水单录入"
+        form
+          container
+            container
+              text "银行水单号"
+              textbox [ref=19042, loc=css:input[placeholder="保存后自动生成"]]
+                text "保存后自动生成"
+            container
+              text "收款日期"
+              textbox [ref=19043]
+                spinbutton "年" [ref=19044]
+                  text "2026"
+                text "/"
+                spinbutton "月" [ref=19045]
+                  text "12"
+                text "/"
+                spinbutton "日" [ref=19046]
+                  text "14"
+          container
+            text "付款人"
+            textbox [ref=19047]
+          container
+            container
+              text "客户"
+              container
+                container
+                  text "搜索客户编号或名称"
+                  comboboxgrouping "客户" [ref=19048, loc=css:input[aria-label="客户"]]
+                image "down"
+                  svg_root
+            container
+              text "客户名称"
+              textbox [ref=19049, loc=css:input[placeholder="选择客户后自动带出"]]
+                text "选择客户后自动带出"
+          container
+            container
+              text "收款金额"
+              textbox [ref=19050]
+            container
+              text "币种"
+              textbox [ref=19051]
+                text "USD"
+            container
+              text "收款性质"
+              container
+                container "预收款"
+                  text "预收款"
+                  comboboxgrouping [ref=19052]
+                image "down"
+                  svg_root
+          container
+            text "收款银行账号"
+            textbox [ref=19053]
+          container
+            text "银行流水号"
+            textbox [ref=19054]
+          container
+            text "备注"
+            textbox [ref=19055]
+          container
+            button [ref=19056, loc=role:button[name="取消"]]
+              text "取消"
+            button [ref=19057, loc=role:button[name="保存水单"]]
+              text "保存水单"
+  svg_root
+  svg_root
+  svg_root
+  svg_root
+  svg_root
+  svg_root

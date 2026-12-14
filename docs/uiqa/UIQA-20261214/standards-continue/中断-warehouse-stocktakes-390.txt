@@ -1,0 +1,212 @@
+[p1 "新裴贸易业务管理系统"]
+root
+  container
+    container
+      container
+        container "新裴贸易 业务管理系统"
+          text "新裴贸易"
+          text "业务管理系统"
+        button "业务导航" [ref=18917, loc=css:button[aria-label="业务导航"]]
+          svg_root
+          text "导航"
+      container
+        container
+          container
+            paragraph
+              text "业务模块"
+            heading
+              text "库存盘点"
+          container
+            button "通知" [ref=18918, loc=css:button[aria-label="通知"]]
+              svg_root
+              container "62"
+                text "6"
+                text "2"
+            button "系统设置" [ref=18919, loc=css:button[aria-label="系统设置"]]
+              svg_root
+        container
+          container
+            container
+              svg_root
+              heading
+                text "盘点单列表"
+            button [ref=18950, loc=role:button[name="新建盘点单"]]
+              svg_root
+              text "新建盘点单"
+          paragraph
+            text "按仓库与库位盘点，账面数为创建时快照，审批后按差异调整库存。"
+          container
+            container
+              svg_root
+              textbox "盘点单 / 仓库 / 库位" [ref=18951, loc=css:input[placeholder="盘点单 / 仓库 / 库位"]]
+                text "盘点单 / 仓库 / 库位"
+            container
+              container
+                text "全部状态"
+                comboboxgrouping "单据状态" [ref=18952, loc=css:input[aria-label="单据状态"]]
+              image "down"
+                svg_root
+            button [ref=18953, loc=role:button[name="查 询"]]
+              text "查 询"
+          container
+            table
+              table_row
+                table_cell
+            container
+              container [ref=18954]
+                container [ref=18955]
+                  table
+                    table_row
+                      table_cell
+                        text "盘点单号"
+                      table_cell
+                        text "仓库"
+                      table_cell
+                        text "盘点日期"
+                      table_cell
+                        text "明细数"
+                      table_cell
+                        text "差异"
+                      table_cell
+                        text "状态"
+                      table_cell
+                        text "盘点人"
+                      table_cell
+                        text "审批人"
+                      table_cell
+                    table_row
+                      table_cell
+                        text "盘点单号"
+                      table_cell
+                        text "仓库"
+                      table_cell
+                        text "盘点日期"
+                      table_cell
+                        text "明细数"
+                      table_cell
+                        text "差异"
+                      table_cell
+                        text "状态"
+                      table_cell
+                        text "盘点人"
+                      table_cell
+                        text "审批人"
+                      table_cell
+                    table_row
+                      table_cell
+                        text "ST-Z5VPWB"
+                      table_cell
+                        text "QA261112 测试仓库 / QA261112-A01"
+                      table_cell
+                        text "2026-11-12"
+                      table_cell
+                        text "1"
+                      table_cell
+                        text "-21"
+                      table_cell
+                        text "已审批"
+                      table_cell
+                        text "QA261112 测试经办"
+                      table_cell
+                        text "演示业务主管"
+                      table_cell
+                        button [ref=18956, loc=role:button[name="查看"]]
+                          svg_root
+                          text "查看"
+              unordered_list
+                list_item
+                  text "共 1 条"
+                list_item "上一页"
+                  button [ref=18957]
+                    image "left"
+                      svg_root
+                list_item "1" [ref=18958]
+                  anchor [ref=18959]
+                    text "1"
+                list_item "下一页"
+                  button [ref=18960]
+                    image "right"
+                      svg_root
+            table
+              table_row
+                table_cell
+    container [ref=18963]
+      dialog "新建盘点单"
+        button "Close" [ref=18964, loc=css:button[aria-label="Close"]]
+          container "关闭"
+            image "close"
+              svg_root
+        text "新建盘点单"
+        container
+          container
+            container
+              text "仓库"
+              container
+                container
+                  text "输入关键词搜索"
+                  comboboxgrouping "仓库" [ref=18965, loc=css:input[aria-label="仓库"]]
+                image "down"
+                  svg_root
+            container
+              text "库位"
+              container
+                container
+                  text "输入关键词搜索"
+                  comboboxgrouping "库位" [ref=18966, loc=css:input[aria-label="库位"]]
+                image "down"
+                  svg_root
+            container
+              checkbox "手动填写新库位" [ref=18967, loc=css:input[aria-label="手动填写新库位"]]
+              text "手动填写新库位"
+            container
+              text "盘点日期"
+              textbox [ref=18968]
+                spinbutton "年" [ref=18969]
+                  text "2026"
+                text "/"
+                spinbutton "月" [ref=18970]
+                  text "12"
+                text "/"
+                spinbutton "日" [ref=18971]
+                  text "14"
+            container
+              text "盘点人"
+              textbox [ref=18972]
+            container
+              text "备注"
+              textbox [ref=18973]
+          container
+            svg_root
+            heading
+              text "盘点明细"
+          container
+            container
+              textbox "商品" [ref=18982, loc=css:input[placeholder="商品"]]
+                text "商品"
+              textbox "商品编码" [ref=18983, loc=css:input[placeholder="商品编码"]]
+                text "商品编码"
+              textbox "单位" [ref=18984, loc=css:input[placeholder="单位"]]
+                text "pcs"
+              container
+                spinbutton "实盘数" [ref=18985, loc=css:input[placeholder="实盘数"]]
+                  text "实盘数"
+                container
+                  button "Increase Value"
+                    svg_root
+                  button "Decrease Value"
+                    svg_root
+              button "删除" [ref=18986, loc=css:button[aria-label="删除"]]
+                svg_root
+            button [ref=18979, loc=role:button[name="添加明细"]]
+              svg_root
+              text "添加明细"
+        button [ref=18980, loc=role:button[name="取 消"]]
+          text "取 消"
+        button [ref=18981, loc=role:button[name="创 建"]]
+          text "创 建"
+  svg_root
+  svg_root
+  svg_root
+  svg_root
+  svg_root
+  svg_root

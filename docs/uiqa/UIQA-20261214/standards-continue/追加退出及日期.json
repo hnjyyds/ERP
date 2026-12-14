@@ -1,0 +1,821 @@
+[
+  {
+    "route": "/masterdata/products",
+    "viewport": [
+      1440,
+      900
+    ],
+    "date": {
+      "open": false,
+      "selectors": [
+        {
+          "type": "text",
+          "placeholder": "编号 / 中文 / 英文 / 海关编码",
+          "label": "搜索",
+          "aria": null
+        },
+        {
+          "type": "search",
+          "placeholder": "",
+          "label": "状态\n全部状态",
+          "aria": "状态筛选"
+        }
+      ],
+      "shot": "screenshots/masterdata-products-1440-date-availability.png"
+    },
+    "exit": {
+      "name": "新增商品",
+      "focus": {
+        "id": "",
+        "label": "新增商品",
+        "aria": null,
+        "tag": "BUTTON"
+      },
+      "visibleDialog": 0,
+      "shot": "screenshots/masterdata-products-1440-explicit-close.png"
+    }
+  },
+  {
+    "route": "/masterdata/suppliers",
+    "viewport": [
+      1440,
+      900
+    ],
+    "date": {
+      "open": true,
+      "selectors": [
+        {
+          "type": "text",
+          "placeholder": "供应商编号 / 中英文名称 / 联系人",
+          "label": "搜索",
+          "aria": null
+        },
+        {
+          "type": "text",
+          "placeholder": "国家/地区",
+          "label": "国家/地区",
+          "aria": null
+        },
+        {
+          "type": "search",
+          "placeholder": "",
+          "label": "信用\n全部信用等级",
+          "aria": "信用"
+        },
+        {
+          "type": "search",
+          "placeholder": "",
+          "label": "状态\n全部状态",
+          "aria": "状态"
+        }
+      ],
+      "shot": "screenshots/masterdata-suppliers-1440-date-availability.png"
+    }
+  },
+  {
+    "route": "/masterdata/customers",
+    "viewport": [
+      1440,
+      900
+    ],
+    "error": "Error: page.waitForFunction timed out after 10000ms on page p3; last URL was \"http://localhost:8080/masterdata/customers\"; last title was \"新裴贸易业务管理系统\"."
+  },
+  {
+    "route": "/purchase/contracts",
+    "viewport": [
+      1440,
+      900
+    ],
+    "exit": {
+      "name": "新增采购合同",
+      "focus": {
+        "id": "",
+        "label": "新增采购合同",
+        "aria": null,
+        "tag": "BUTTON"
+      },
+      "visibleDialog": 0,
+      "shot": "screenshots/purchase-contracts-1440-explicit-close.png"
+    }
+  },
+  {
+    "route": "/sales/quotations",
+    "viewport": [
+      1440,
+      900
+    ],
+    "exit": {
+      "name": "新增出口报价",
+      "focus": {
+        "id": "",
+        "label": "新增出口报价",
+        "aria": null,
+        "tag": "BUTTON"
+      },
+      "visibleDialog": 0,
+      "shot": "screenshots/sales-quotations-1440-explicit-close.png"
+    }
+  },
+  {
+    "route": "/sales/shipments",
+    "viewport": [
+      1440,
+      900
+    ],
+    "exit": {
+      "name": "生成出货明细",
+      "focus": {
+        "id": "",
+        "label": "生成出货明细",
+        "aria": null,
+        "tag": "BUTTON"
+      },
+      "visibleDialog": 0,
+      "shot": "screenshots/sales-shipments-1440-explicit-close.png"
+    }
+  },
+  {
+    "route": "/sample/records",
+    "viewport": [
+      1440,
+      900
+    ],
+    "exit": {
+      "name": "新增样品",
+      "focus": {
+        "id": "",
+        "label": "新增样品",
+        "aria": null,
+        "tag": "BUTTON"
+      },
+      "visibleDialog": 0,
+      "shot": "screenshots/sample-records-1440-explicit-close.png"
+    }
+  },
+  {
+    "route": "/sample/requests",
+    "viewport": [
+      1440,
+      900
+    ],
+    "error": "Error: page.waitForFunction timed out after 2500ms on page p3; last URL was \"http://localhost:8080/sample/requests\"; last title was \"新裴贸易业务管理系统\"."
+  },
+  {
+    "route": "/sample/deliveries",
+    "viewport": [
+      1440,
+      900
+    ],
+    "error": "Error: page.waitForFunction timed out after 10000ms on page p3; last URL was \"http://localhost:8080/sample/deliveries\"; last title was \"新裴贸易业务管理系统\"."
+  },
+  {
+    "route": "/warehouse/stocktakes",
+    "viewport": [
+      1440,
+      900
+    ],
+    "exit": {
+      "name": "新建盘点单",
+      "focus": {
+        "id": "",
+        "label": "新建盘点单",
+        "aria": null,
+        "tag": "BUTTON"
+      },
+      "visibleDialog": 0,
+      "shot": "screenshots/warehouse-stocktakes-1440-explicit-close.png"
+    }
+  },
+  {
+    "route": "/finance/receipts",
+    "viewport": [
+      1440,
+      900
+    ],
+    "exit": {
+      "name": "水单录入",
+      "focus": {
+        "id": "",
+        "label": "水单录入",
+        "aria": null,
+        "tag": "BUTTON"
+      },
+      "visibleDialog": 0,
+      "shot": "screenshots/finance-receipts-1440-explicit-close.png"
+    }
+  },
+  {
+    "route": "/finance/payments",
+    "viewport": [
+      1440,
+      900
+    ],
+    "error": "Error: page.waitForFunction timed out after 2500ms on page p3; last URL was \"http://localhost:8080/finance/payments\"; last title was \"新裴贸易业务管理系统\"."
+  },
+  {
+    "route": "/finance/fees",
+    "viewport": [
+      1440,
+      900
+    ],
+    "exit": {
+      "name": "发票登记",
+      "focus": {
+        "id": "",
+        "label": "发票登记",
+        "aria": null,
+        "tag": "BUTTON"
+      },
+      "visibleDialog": 0,
+      "shot": "screenshots/finance-fees-1440-explicit-close.png"
+    }
+  },
+  {
+    "route": "/finance/misc",
+    "viewport": [
+      1440,
+      900
+    ],
+    "exit": {
+      "name": "新增杂费",
+      "focus": {
+        "id": "",
+        "label": "新增杂费",
+        "aria": null,
+        "tag": "BUTTON"
+      },
+      "visibleDialog": 0,
+      "shot": "screenshots/finance-misc-1440-explicit-close.png"
+    }
+  },
+  {
+    "route": "/finance/settlement",
+    "viewport": [
+      1440,
+      900
+    ],
+    "error": "Error: page.waitForFunction timed out after 2500ms on page p3; last URL was \"http://localhost:8080/finance/settlement\"; last title was \"新裴贸易业务管理系统\"."
+  },
+  {
+    "route": "/masterdata/products",
+    "viewport": [
+      1280,
+      720
+    ],
+    "date": {
+      "open": false,
+      "selectors": [
+        {
+          "type": "text",
+          "placeholder": "编号 / 中文 / 英文 / 海关编码",
+          "label": "搜索",
+          "aria": null
+        },
+        {
+          "type": "search",
+          "placeholder": "",
+          "label": "状态\n全部状态",
+          "aria": "状态筛选"
+        }
+      ],
+      "shot": "screenshots/masterdata-products-1280-date-availability.png"
+    },
+    "exit": {
+      "name": "新增商品",
+      "focus": {
+        "id": "",
+        "label": "新增商品",
+        "aria": null,
+        "tag": "BUTTON"
+      },
+      "visibleDialog": 0,
+      "shot": "screenshots/masterdata-products-1280-explicit-close.png"
+    }
+  },
+  {
+    "route": "/masterdata/suppliers",
+    "viewport": [
+      1280,
+      720
+    ],
+    "date": {
+      "open": true,
+      "selectors": [
+        {
+          "type": "text",
+          "placeholder": "供应商编号 / 中英文名称 / 联系人",
+          "label": "搜索",
+          "aria": null
+        },
+        {
+          "type": "text",
+          "placeholder": "国家/地区",
+          "label": "国家/地区",
+          "aria": null
+        },
+        {
+          "type": "search",
+          "placeholder": "",
+          "label": "信用\n全部信用等级",
+          "aria": "信用"
+        },
+        {
+          "type": "search",
+          "placeholder": "",
+          "label": "状态\n全部状态",
+          "aria": "状态"
+        }
+      ],
+      "shot": "screenshots/masterdata-suppliers-1280-date-availability.png"
+    }
+  },
+  {
+    "route": "/masterdata/customers",
+    "viewport": [
+      1280,
+      720
+    ],
+    "date": {
+      "open": true,
+      "selectors": [
+        {
+          "type": "text",
+          "placeholder": "客户编号 / 中英文名称 / 联系人",
+          "label": "搜索",
+          "aria": null
+        },
+        {
+          "type": "text",
+          "placeholder": "国家/地区",
+          "label": "国家/地区",
+          "aria": null
+        },
+        {
+          "type": "search",
+          "placeholder": "",
+          "label": "信用\n全部信用等级",
+          "aria": "信用"
+        },
+        {
+          "type": "search",
+          "placeholder": "",
+          "label": "状态\n全部状态",
+          "aria": "状态"
+        }
+      ],
+      "shot": "screenshots/masterdata-customers-1280-date-availability.png"
+    }
+  },
+  {
+    "route": "/purchase/contracts",
+    "viewport": [
+      1280,
+      720
+    ],
+    "exit": {
+      "name": "新增采购合同",
+      "focus": {
+        "id": "",
+        "label": "新增采购合同",
+        "aria": null,
+        "tag": "BUTTON"
+      },
+      "visibleDialog": 0,
+      "shot": "screenshots/purchase-contracts-1280-explicit-close.png"
+    }
+  },
+  {
+    "route": "/sales/quotations",
+    "viewport": [
+      1280,
+      720
+    ],
+    "error": "Error: page.waitForFunction timed out after 2500ms on page p3; last URL was \"http://localhost:8080/sales/quotations\"; last title was \"新裴贸易业务管理系统\"."
+  },
+  {
+    "route": "/sales/shipments",
+    "viewport": [
+      1280,
+      720
+    ],
+    "error": "Error: page.waitForFunction timed out after 2500ms on page p3; last URL was \"http://localhost:8080/sales/shipments\"; last title was \"新裴贸易业务管理系统\"."
+  },
+  {
+    "route": "/sample/records",
+    "viewport": [
+      1280,
+      720
+    ],
+    "exit": {
+      "name": "新增样品",
+      "focus": {
+        "id": "",
+        "label": "新增样品",
+        "aria": null,
+        "tag": "BUTTON"
+      },
+      "visibleDialog": 0,
+      "shot": "screenshots/sample-records-1280-explicit-close.png"
+    }
+  },
+  {
+    "route": "/sample/requests",
+    "viewport": [
+      1280,
+      720
+    ],
+    "exit": {
+      "name": "新增打样单",
+      "focus": {
+        "id": "",
+        "label": "新增打样单",
+        "aria": null,
+        "tag": "BUTTON"
+      },
+      "visibleDialog": 0,
+      "shot": "screenshots/sample-requests-1280-explicit-close.png"
+    }
+  },
+  {
+    "route": "/sample/deliveries",
+    "viewport": [
+      1280,
+      720
+    ],
+    "error": "Error: page.waitForFunction timed out after 2500ms on page p3; last URL was \"http://localhost:8080/sample/deliveries\"; last title was \"新裴贸易业务管理系统\"."
+  },
+  {
+    "route": "/warehouse/stocktakes",
+    "viewport": [
+      1280,
+      720
+    ],
+    "exit": {
+      "name": "新建盘点单",
+      "focus": {
+        "id": "",
+        "label": "新建盘点单",
+        "aria": null,
+        "tag": "BUTTON"
+      },
+      "visibleDialog": 0,
+      "shot": "screenshots/warehouse-stocktakes-1280-explicit-close.png"
+    }
+  },
+  {
+    "route": "/finance/receipts",
+    "viewport": [
+      1280,
+      720
+    ],
+    "error": "Error: page.waitForFunction timed out after 2500ms on page p3; last URL was \"http://localhost:8080/finance/receipts\"; last title was \"新裴贸易业务管理系统\"."
+  },
+  {
+    "route": "/finance/payments",
+    "viewport": [
+      1280,
+      720
+    ],
+    "exit": {
+      "name": "发票登记",
+      "focus": {
+        "id": "",
+        "label": "发票登记",
+        "aria": null,
+        "tag": "BUTTON"
+      },
+      "visibleDialog": 0,
+      "shot": "screenshots/finance-payments-1280-explicit-close.png"
+    }
+  },
+  {
+    "route": "/finance/fees",
+    "viewport": [
+      1280,
+      720
+    ],
+    "exit": {
+      "name": "发票登记",
+      "focus": {
+        "id": "",
+        "label": "发票登记",
+        "aria": null,
+        "tag": "BUTTON"
+      },
+      "visibleDialog": 0,
+      "shot": "screenshots/finance-fees-1280-explicit-close.png"
+    }
+  },
+  {
+    "route": "/finance/misc",
+    "viewport": [
+      1280,
+      720
+    ],
+    "exit": {
+      "name": "新增杂费",
+      "focus": {
+        "id": "",
+        "label": "新增杂费",
+        "aria": null,
+        "tag": "BUTTON"
+      },
+      "visibleDialog": 0,
+      "shot": "screenshots/finance-misc-1280-explicit-close.png"
+    }
+  },
+  {
+    "route": "/finance/settlement",
+    "viewport": [
+      1280,
+      720
+    ],
+    "exit": {
+      "name": "新增结算",
+      "focus": {
+        "id": "",
+        "label": "新增结算",
+        "aria": null,
+        "tag": "BUTTON"
+      },
+      "visibleDialog": 0,
+      "shot": "screenshots/finance-settlement-1280-explicit-close.png"
+    }
+  },
+  {
+    "route": "/masterdata/products",
+    "viewport": [
+      390,
+      844
+    ],
+    "date": {
+      "open": false,
+      "selectors": [
+        {
+          "type": "text",
+          "placeholder": "编号 / 中文 / 英文 / 海关编码",
+          "label": "搜索",
+          "aria": null
+        },
+        {
+          "type": "search",
+          "placeholder": "",
+          "label": "状态\n全部状态",
+          "aria": "状态筛选"
+        }
+      ],
+      "shot": "screenshots/masterdata-products-390-date-availability.png"
+    },
+    "error": "Error: page.waitForFunction timed out after 2500ms on page p3; last URL was \"http://localhost:8080/masterdata/products\"; last title was \"新裴贸易业务管理系统\"."
+  },
+  {
+    "route": "/masterdata/suppliers",
+    "viewport": [
+      390,
+      844
+    ],
+    "date": {
+      "open": true,
+      "selectors": [
+        {
+          "type": "text",
+          "placeholder": "供应商编号 / 中英文名称 / 联系人",
+          "label": "搜索",
+          "aria": null
+        },
+        {
+          "type": "text",
+          "placeholder": "国家/地区",
+          "label": "国家/地区",
+          "aria": null
+        },
+        {
+          "type": "search",
+          "placeholder": "",
+          "label": "信用\n全部信用等级",
+          "aria": "信用"
+        },
+        {
+          "type": "search",
+          "placeholder": "",
+          "label": "状态\n全部状态",
+          "aria": "状态"
+        }
+      ],
+      "shot": "screenshots/masterdata-suppliers-390-date-availability.png"
+    }
+  },
+  {
+    "route": "/masterdata/customers",
+    "viewport": [
+      390,
+      844
+    ],
+    "date": {
+      "open": true,
+      "selectors": [
+        {
+          "type": "text",
+          "placeholder": "客户编号 / 中英文名称 / 联系人",
+          "label": "搜索",
+          "aria": null
+        },
+        {
+          "type": "text",
+          "placeholder": "国家/地区",
+          "label": "国家/地区",
+          "aria": null
+        },
+        {
+          "type": "search",
+          "placeholder": "",
+          "label": "信用\n全部信用等级",
+          "aria": "信用"
+        },
+        {
+          "type": "search",
+          "placeholder": "",
+          "label": "状态\n全部状态",
+          "aria": "状态"
+        }
+      ],
+      "shot": "screenshots/masterdata-customers-390-date-availability.png"
+    }
+  },
+  {
+    "route": "/purchase/contracts",
+    "viewport": [
+      390,
+      844
+    ],
+    "exit": {
+      "name": "新增采购合同",
+      "focus": {
+        "id": "",
+        "label": "新增采购合同",
+        "aria": null,
+        "tag": "BUTTON"
+      },
+      "visibleDialog": 0,
+      "shot": "screenshots/purchase-contracts-390-explicit-close.png"
+    }
+  },
+  {
+    "route": "/sales/quotations",
+    "viewport": [
+      390,
+      844
+    ],
+    "error": "Error: page.waitForFunction timed out after 2500ms on page p3; last URL was \"http://localhost:8080/sales/quotations\"; last title was \"新裴贸易业务管理系统\"."
+  },
+  {
+    "route": "/sales/shipments",
+    "viewport": [
+      390,
+      844
+    ],
+    "error": "Error: page.waitForFunction timed out after 10000ms on page p3; last URL was \"http://localhost:8080/sales/shipments\"; last title was \"新裴贸易业务管理系统\"."
+  },
+  {
+    "route": "/sample/records",
+    "viewport": [
+      390,
+      844
+    ],
+    "exit": {
+      "name": "新增样品",
+      "focus": {
+        "id": "",
+        "label": "新增样品",
+        "aria": null,
+        "tag": "BUTTON"
+      },
+      "visibleDialog": 0,
+      "shot": "screenshots/sample-records-390-explicit-close.png"
+    }
+  },
+  {
+    "route": "/sample/requests",
+    "viewport": [
+      390,
+      844
+    ],
+    "error": "Error: page.waitForFunction timed out after 2500ms on page p3; last URL was \"http://localhost:8080/sample/requests\"; last title was \"新裴贸易业务管理系统\"."
+  },
+  {
+    "route": "/sample/deliveries",
+    "viewport": [
+      390,
+      844
+    ],
+    "exit": {
+      "name": "新增寄样单",
+      "focus": {
+        "id": "",
+        "label": "新增寄样单",
+        "aria": null,
+        "tag": "BUTTON"
+      },
+      "visibleDialog": 0,
+      "shot": "screenshots/sample-deliveries-390-explicit-close.png"
+    }
+  },
+  {
+    "route": "/warehouse/stocktakes",
+    "viewport": [
+      390,
+      844
+    ],
+    "exit": {
+      "name": "新建盘点单",
+      "focus": {
+        "id": "",
+        "label": "新建盘点单",
+        "aria": null,
+        "tag": "BUTTON"
+      },
+      "visibleDialog": 0,
+      "shot": "screenshots/warehouse-stocktakes-390-explicit-close.png"
+    }
+  },
+  {
+    "route": "/finance/receipts",
+    "viewport": [
+      390,
+      844
+    ],
+    "exit": {
+      "name": "水单录入",
+      "focus": {
+        "id": "",
+        "label": "水单录入",
+        "aria": null,
+        "tag": "BUTTON"
+      },
+      "visibleDialog": 0,
+      "shot": "screenshots/finance-receipts-390-explicit-close.png"
+    }
+  },
+  {
+    "route": "/finance/payments",
+    "viewport": [
+      390,
+      844
+    ],
+    "exit": {
+      "name": "发票登记",
+      "focus": {
+        "id": "",
+        "label": "发票登记",
+        "aria": null,
+        "tag": "BUTTON"
+      },
+      "visibleDialog": 0,
+      "shot": "screenshots/finance-payments-390-explicit-close.png"
+    }
+  },
+  {
+    "route": "/finance/fees",
+    "viewport": [
+      390,
+      844
+    ],
+    "exit": {
+      "name": "发票登记",
+      "focus": {
+        "id": "",
+        "label": "发票登记",
+        "aria": null,
+        "tag": "BUTTON"
+      },
+      "visibleDialog": 0,
+      "shot": "screenshots/finance-fees-390-explicit-close.png"
+    }
+  },
+  {
+    "route": "/finance/misc",
+    "viewport": [
+      390,
+      844
+    ],
+    "error": "Error: page.waitForFunction timed out after 10000ms on page p3; last URL was \"http://localhost:8080/finance/misc\"; last title was \"新裴贸易业务管理系统\"."
+  },
+  {
+    "route": "/finance/settlement",
+    "viewport": [
+      390,
+      844
+    ],
+    "exit": {
+      "name": "新增结算",
+      "focus": {
+        "id": "",
+        "label": "新增结算",
+        "aria": null,
+        "tag": "BUTTON"
+      },
+      "visibleDialog": 0,
+      "shot": "screenshots/finance-settlement-390-explicit-close.png"
+    }
+  }
+]

@@ -1,0 +1,6248 @@
+[
+  {
+    "batch": "B01",
+    "page": "商品资料",
+    "route": "/masterdata/products",
+    "id": "D10",
+    "action": "点击取消、关闭、Escape并观察焦点",
+    "expected": "行为符合设计；退出后焦点合理返回；没有留下遮罩、锁滚动或无法操作的页面",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261209/B01续检/drafts-fixed.json",
+      "../../UIQA-20261210/lifecycle/逐项台账.md",
+      "../../UIQA-20261210/subforms/逐项台账.md"
+    ],
+    "reason": "三档普通字段填写→Close关闭→重开已验证默认值和滚动归零；编辑→取消→新增、跨记录、关联字段、Escape/焦点未全部核验，整项保留未测。；2026-12-10主表单三档A编辑取消→新增→B编辑及取消/Close/Escape退出焦点已补证；其他子表单/状态未完整覆盖。；2026-12-10联系人/配件子表单取消重开与已有样本编辑已补证，未测分支详见subforms/未测项。"
+  },
+  {
+    "batch": "B01",
+    "page": "出口合同",
+    "route": "/sales/contracts",
+    "id": "D10",
+    "action": "点击取消、关闭、Escape并观察焦点",
+    "expected": "行为符合设计；退出后焦点合理返回；没有留下遮罩、锁滚动或无法操作的页面",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B01",
+    "page": "采购合同",
+    "route": "/purchase/contracts",
+    "id": "D10",
+    "action": "点击取消、关闭、Escape并观察焦点",
+    "expected": "行为符合设计；退出后焦点合理返回；没有留下遮罩、锁滚动或无法操作的页面",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B01",
+    "page": "出口报价",
+    "route": "/sales/quotations",
+    "id": "D10",
+    "action": "点击取消、关闭、Escape并观察焦点",
+    "expected": "行为符合设计；退出后焦点合理返回；没有留下遮罩、锁滚动或无法操作的页面",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B01",
+    "page": "出货明细",
+    "route": "/sales/shipments",
+    "id": "D10",
+    "action": "点击取消、关闭、Escape并观察焦点",
+    "expected": "行为符合设计；退出后焦点合理返回；没有留下遮罩、锁滚动或无法操作的页面",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B01",
+    "page": "采购询价",
+    "route": "/purchase/inquiries",
+    "id": "D10",
+    "action": "点击取消、关闭、Escape并观察焦点",
+    "expected": "行为符合设计；退出后焦点合理返回；没有留下遮罩、锁滚动或无法操作的页面",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B01",
+    "page": "开票通知",
+    "route": "/purchase/invoice-notices",
+    "id": "D10",
+    "action": "点击取消、关闭、Escape并观察焦点",
+    "expected": "行为符合设计；退出后焦点合理返回；没有留下遮罩、锁滚动或无法操作的页面",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B02",
+    "page": "QC 中心",
+    "route": "/quality/inspections",
+    "id": "D10",
+    "action": "点击取消、关闭、Escape并观察焦点",
+    "expected": "行为符合设计；退出后焦点合理返回；没有留下遮罩、锁滚动或无法操作的页面",
+    "result": "未测",
+    "evidence": [
+      "continuation/lifecycle-reverify.json"
+    ],
+    "reason": "10 个主要新增/生成表单三档默认、草稿、关闭重开已测，焦点与滚动已记录；其他编辑/处理分支及切换记录尚未完整覆盖"
+  },
+  {
+    "batch": "B02",
+    "page": "我的 QC 任务",
+    "route": "/quality/tasks",
+    "id": "D10",
+    "action": "点击取消、关闭、Escape并观察焦点",
+    "expected": "行为符合设计；退出后焦点合理返回；没有留下遮罩、锁滚动或无法操作的页面",
+    "result": "未测",
+    "evidence": [
+      "continuation/lifecycle-reverify.json"
+    ],
+    "reason": "10 个主要新增/生成表单三档默认、草稿、关闭重开已测，焦点与滚动已记录；其他编辑/处理分支及切换记录尚未完整覆盖"
+  },
+  {
+    "batch": "B02",
+    "page": "跟单中心",
+    "route": "/purchase/followup",
+    "id": "D10",
+    "action": "点击取消、关闭、Escape并观察焦点",
+    "expected": "行为符合设计；退出后焦点合理返回；没有留下遮罩、锁滚动或无法操作的页面",
+    "result": "未测",
+    "evidence": [
+      "continuation/lifecycle-reverify.json"
+    ],
+    "reason": "10 个主要新增/生成表单三档默认、草稿、关闭重开已测，焦点与滚动已记录；其他编辑/处理分支及切换记录尚未完整覆盖"
+  },
+  {
+    "batch": "B02",
+    "page": "样品登记",
+    "route": "/sample/records",
+    "id": "D10",
+    "action": "点击取消、关闭、Escape并观察焦点",
+    "expected": "行为符合设计；退出后焦点合理返回；没有留下遮罩、锁滚动或无法操作的页面",
+    "result": "未测",
+    "evidence": [
+      "continuation/lifecycle-reverify.json"
+    ],
+    "reason": "10 个主要新增/生成表单三档默认、草稿、关闭重开已测，焦点与滚动已记录；其他编辑/处理分支及切换记录尚未完整覆盖"
+  },
+  {
+    "batch": "B02",
+    "page": "打样管理",
+    "route": "/sample/requests",
+    "id": "D10",
+    "action": "点击取消、关闭、Escape并观察焦点",
+    "expected": "行为符合设计；退出后焦点合理返回；没有留下遮罩、锁滚动或无法操作的页面",
+    "result": "未测",
+    "evidence": [
+      "continuation/lifecycle-reverify.json"
+    ],
+    "reason": "10 个主要新增/生成表单三档默认、草稿、关闭重开已测，焦点与滚动已记录；其他编辑/处理分支及切换记录尚未完整覆盖"
+  },
+  {
+    "batch": "B02",
+    "page": "寄样管理",
+    "route": "/sample/deliveries",
+    "id": "D10",
+    "action": "点击取消、关闭、Escape并观察焦点",
+    "expected": "行为符合设计；退出后焦点合理返回；没有留下遮罩、锁滚动或无法操作的页面",
+    "result": "未测",
+    "evidence": [
+      "continuation/lifecycle-reverify.json"
+    ],
+    "reason": "10 个主要新增/生成表单三档默认、草稿、关闭重开已测，焦点与滚动已记录；其他编辑/处理分支及切换记录尚未完整覆盖"
+  },
+  {
+    "batch": "B02",
+    "page": "入仓",
+    "route": "/warehouse/inbound-orders",
+    "id": "D10",
+    "action": "点击取消、关闭、Escape并观察焦点",
+    "expected": "行为符合设计；退出后焦点合理返回；没有留下遮罩、锁滚动或无法操作的页面",
+    "result": "未测",
+    "evidence": [
+      "continuation/lifecycle-reverify.json"
+    ],
+    "reason": "10 个主要新增/生成表单三档默认、草稿、关闭重开已测，焦点与滚动已记录；其他编辑/处理分支及切换记录尚未完整覆盖"
+  },
+  {
+    "batch": "B02",
+    "page": "入库计划",
+    "route": "/warehouse/inbound-plans",
+    "id": "D10",
+    "action": "点击取消、关闭、Escape并观察焦点",
+    "expected": "行为符合设计；退出后焦点合理返回；没有留下遮罩、锁滚动或无法操作的页面",
+    "result": "未测",
+    "evidence": [
+      "continuation/lifecycle-reverify.json"
+    ],
+    "reason": "10 个主要新增/生成表单三档默认、草稿、关闭重开已测，焦点与滚动已记录；其他编辑/处理分支及切换记录尚未完整覆盖"
+  },
+  {
+    "batch": "B02",
+    "page": "出库计划",
+    "route": "/warehouse/outbound-plans",
+    "id": "D10",
+    "action": "点击取消、关闭、Escape并观察焦点",
+    "expected": "行为符合设计；退出后焦点合理返回；没有留下遮罩、锁滚动或无法操作的页面",
+    "result": "未测",
+    "evidence": [
+      "continuation/lifecycle-reverify.json"
+    ],
+    "reason": "10 个主要新增/生成表单三档默认、草稿、关闭重开已测，焦点与滚动已记录；其他编辑/处理分支及切换记录尚未完整覆盖"
+  },
+  {
+    "batch": "B02",
+    "page": "货物出库",
+    "route": "/warehouse/outbound-orders",
+    "id": "D10",
+    "action": "点击取消、关闭、Escape并观察焦点",
+    "expected": "行为符合设计；退出后焦点合理返回；没有留下遮罩、锁滚动或无法操作的页面",
+    "result": "未测",
+    "evidence": [
+      "continuation/lifecycle-reverify.json"
+    ],
+    "reason": "10 个主要新增/生成表单三档默认、草稿、关闭重开已测，焦点与滚动已记录；其他编辑/处理分支及切换记录尚未完整覆盖"
+  },
+  {
+    "batch": "B02",
+    "page": "库存盘点",
+    "route": "/warehouse/stocktakes",
+    "id": "D10",
+    "action": "点击取消、关闭、Escape并观察焦点",
+    "expected": "行为符合设计；退出后焦点合理返回；没有留下遮罩、锁滚动或无法操作的页面",
+    "result": "未测",
+    "evidence": [
+      "continuation/lifecycle-reverify.json"
+    ],
+    "reason": "10 个主要新增/生成表单三档默认、草稿、关闭重开已测，焦点与滚动已记录；其他编辑/处理分支及切换记录尚未完整覆盖"
+  },
+  {
+    "batch": "B03",
+    "page": "工作台",
+    "route": "/",
+    "id": "D10",
+    "action": "点击取消、关闭、Escape并观察焦点",
+    "expected": "行为符合设计；退出后焦点合理返回；没有留下遮罩、锁滚动或无法操作的页面",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "收款管理",
+    "route": "/finance/receipts",
+    "id": "D10",
+    "action": "点击取消、关闭、Escape并观察焦点",
+    "expected": "行为符合设计；退出后焦点合理返回；没有留下遮罩、锁滚动或无法操作的页面",
+    "result": "未测",
+    "evidence": [
+      "report-forms/modal-cancel-before.json"
+    ],
+    "reason": "手机新增弹窗代表字段填写后Escape关闭重开，测试草稿不残留、内部滚动0；其他字段、编辑切换与桌面状态尚未全覆盖。"
+  },
+  {
+    "batch": "B03",
+    "page": "付款管理",
+    "route": "/finance/payments",
+    "id": "D10",
+    "action": "点击取消、关闭、Escape并观察焦点",
+    "expected": "行为符合设计；退出后焦点合理返回；没有留下遮罩、锁滚动或无法操作的页面",
+    "result": "未测",
+    "evidence": [
+      "report-forms/modal-cancel-before.json"
+    ],
+    "reason": "手机新增弹窗代表字段填写后Escape关闭重开，测试草稿不残留、内部滚动0；其他字段、编辑切换与桌面状态尚未全覆盖。"
+  },
+  {
+    "batch": "B03",
+    "page": "付费管理",
+    "route": "/finance/fees",
+    "id": "D10",
+    "action": "点击取消、关闭、Escape并观察焦点",
+    "expected": "行为符合设计；退出后焦点合理返回；没有留下遮罩、锁滚动或无法操作的页面",
+    "result": "未测",
+    "evidence": [
+      "report-forms/modal-cancel-before.json"
+    ],
+    "reason": "手机新增弹窗代表字段填写后Escape关闭重开，测试草稿不残留、内部滚动0；其他字段、编辑切换与桌面状态尚未全覆盖。"
+  },
+  {
+    "batch": "B03",
+    "page": "核销退税",
+    "route": "/finance/tax",
+    "id": "D10",
+    "action": "点击取消、关闭、Escape并观察焦点",
+    "expected": "行为符合设计；退出后焦点合理返回；没有留下遮罩、锁滚动或无法操作的页面",
+    "result": "未测",
+    "evidence": [
+      "report-forms/modal-cancel-before.json"
+    ],
+    "reason": "手机新增弹窗代表字段填写后Escape关闭重开，测试草稿不残留、内部滚动0；其他字段、编辑切换与桌面状态尚未全覆盖。"
+  },
+  {
+    "batch": "B03",
+    "page": "杂费管理",
+    "route": "/finance/misc",
+    "id": "D10",
+    "action": "点击取消、关闭、Escape并观察焦点",
+    "expected": "行为符合设计；退出后焦点合理返回；没有留下遮罩、锁滚动或无法操作的页面",
+    "result": "未测",
+    "evidence": [
+      "report-forms/modal-cancel-before.json"
+    ],
+    "reason": "手机新增弹窗代表字段填写后Escape关闭重开，测试草稿不残留、内部滚动0；其他字段、编辑切换与桌面状态尚未全覆盖。"
+  },
+  {
+    "batch": "B03",
+    "page": "结算核算",
+    "route": "/finance/settlement",
+    "id": "D10",
+    "action": "点击取消、关闭、Escape并观察焦点",
+    "expected": "行为符合设计；退出后焦点合理返回；没有留下遮罩、锁滚动或无法操作的页面",
+    "result": "未测",
+    "evidence": [
+      "report-forms/modal-cancel-before.json"
+    ],
+    "reason": "手机新增弹窗代表字段填写后Escape关闭重开，测试草稿不残留、内部滚动0；其他字段、编辑切换与桌面状态尚未全覆盖。"
+  },
+  {
+    "batch": "B03",
+    "page": "报销管理",
+    "route": "/finance/reimbursements",
+    "id": "D10",
+    "action": "点击取消、关闭、Escape并观察焦点",
+    "expected": "行为符合设计；退出后焦点合理返回；没有留下遮罩、锁滚动或无法操作的页面",
+    "result": "未测",
+    "evidence": [
+      "report-forms/modal-cancel-before.json"
+    ],
+    "reason": "手机新增弹窗代表字段填写后Escape关闭重开，测试草稿不残留、内部滚动0；其他字段、编辑切换与桌面状态尚未全覆盖。"
+  },
+  {
+    "batch": "B03",
+    "page": "口岸数据",
+    "route": "/finance/port-data",
+    "id": "D10",
+    "action": "点击取消、关闭、Escape并观察焦点",
+    "expected": "行为符合设计；退出后焦点合理返回；没有留下遮罩、锁滚动或无法操作的页面",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "组织管理",
+    "route": "/organization/users",
+    "id": "D10",
+    "action": "点击取消、关闭、Escape并观察焦点",
+    "expected": "行为符合设计；退出后焦点合理返回；没有留下遮罩、锁滚动或无法操作的页面",
+    "result": "未测",
+    "evidence": [
+      "system-pass/organization-reverify.json"
+    ],
+    "reason": "新增用户姓名草稿取消重开已三档实测；其他编辑/角色权限等分支未全覆盖。"
+  },
+  {
+    "batch": "B03",
+    "page": "MCP 接入",
+    "route": "/system/mcp",
+    "id": "D10",
+    "action": "点击取消、关闭、Escape并观察焦点",
+    "expected": "行为符合设计；退出后焦点合理返回；没有留下遮罩、锁滚动或无法操作的页面",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "待办工作区",
+    "route": "/workspace/todos",
+    "id": "D10",
+    "action": "点击取消、关闭、Escape并观察焦点",
+    "expected": "行为符合设计；退出后焦点合理返回；没有留下遮罩、锁滚动或无法操作的页面",
+    "result": "未测",
+    "evidence": [
+      "system-pass/workspace-pages.json"
+    ],
+    "reason": "三档从工作台真实入口进入并滚到页末，已记录当前内容；其余适用控件/数据/权限状态尚未逐项核验，不以页面打开代替验收。"
+  },
+  {
+    "batch": "B03",
+    "page": "日程工作区",
+    "route": "/workspace/schedules",
+    "id": "D10",
+    "action": "点击取消、关闭、Escape并观察焦点",
+    "expected": "行为符合设计；退出后焦点合理返回；没有留下遮罩、锁滚动或无法操作的页面",
+    "result": "未测",
+    "evidence": [
+      "system-pass/workspace-pages.json"
+    ],
+    "reason": "三档从工作台真实入口进入并滚到页末，已记录当前内容；其余适用控件/数据/权限状态尚未逐项核验，不以页面打开代替验收。"
+  },
+  {
+    "batch": "B03",
+    "page": "消息工作区",
+    "route": "/workspace/notifications",
+    "id": "D10",
+    "action": "点击取消、关闭、Escape并观察焦点",
+    "expected": "行为符合设计；退出后焦点合理返回；没有留下遮罩、锁滚动或无法操作的页面",
+    "result": "未测",
+    "evidence": [
+      "system-pass/workspace-pages.json"
+    ],
+    "reason": "三档从工作台真实入口进入并滚到页末，已记录当前内容；其余适用控件/数据/权限状态尚未逐项核验，不以页面打开代替验收。"
+  },
+  {
+    "batch": "B01",
+    "page": "商品资料",
+    "route": "/masterdata/products",
+    "id": "D06",
+    "action": "滚动长表单和多段操作区",
+    "expected": "所有字段、帮助文字和每段按钮可达；固定标题/底栏不遮住最终可操作内容",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B01",
+    "page": "供应商资料",
+    "route": "/masterdata/suppliers",
+    "id": "D06",
+    "action": "滚动长表单和多段操作区",
+    "expected": "所有字段、帮助文字和每段按钮可达；固定标题/底栏不遮住最终可操作内容",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B01",
+    "page": "客户资料",
+    "route": "/masterdata/customers",
+    "id": "D06",
+    "action": "滚动长表单和多段操作区",
+    "expected": "所有字段、帮助文字和每段按钮可达；固定标题/底栏不遮住最终可操作内容",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B01",
+    "page": "合作伙伴",
+    "route": "/masterdata/partners",
+    "id": "D06",
+    "action": "滚动长表单和多段操作区",
+    "expected": "所有字段、帮助文字和每段按钮可达；固定标题/底栏不遮住最终可操作内容",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B01",
+    "page": "单证资料",
+    "route": "/masterdata/document-parties",
+    "id": "D06",
+    "action": "滚动长表单和多段操作区",
+    "expected": "所有字段、帮助文字和每段按钮可达；固定标题/底栏不遮住最终可操作内容",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B01",
+    "page": "出口合同",
+    "route": "/sales/contracts",
+    "id": "D06",
+    "action": "滚动长表单和多段操作区",
+    "expected": "所有字段、帮助文字和每段按钮可达；固定标题/底栏不遮住最终可操作内容",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B01",
+    "page": "采购合同",
+    "route": "/purchase/contracts",
+    "id": "D06",
+    "action": "滚动长表单和多段操作区",
+    "expected": "所有字段、帮助文字和每段按钮可达；固定标题/底栏不遮住最终可操作内容",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B01",
+    "page": "出口报价",
+    "route": "/sales/quotations",
+    "id": "D06",
+    "action": "滚动长表单和多段操作区",
+    "expected": "所有字段、帮助文字和每段按钮可达；固定标题/底栏不遮住最终可操作内容",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B01",
+    "page": "出货明细",
+    "route": "/sales/shipments",
+    "id": "D06",
+    "action": "滚动长表单和多段操作区",
+    "expected": "所有字段、帮助文字和每段按钮可达；固定标题/底栏不遮住最终可操作内容",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B01",
+    "page": "采购询价",
+    "route": "/purchase/inquiries",
+    "id": "D06",
+    "action": "滚动长表单和多段操作区",
+    "expected": "所有字段、帮助文字和每段按钮可达；固定标题/底栏不遮住最终可操作内容",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B01",
+    "page": "开票通知",
+    "route": "/purchase/invoice-notices",
+    "id": "D06",
+    "action": "滚动长表单和多段操作区",
+    "expected": "所有字段、帮助文字和每段按钮可达；固定标题/底栏不遮住最终可操作内容",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B02",
+    "page": "QC 中心",
+    "route": "/quality/inspections",
+    "id": "D06",
+    "action": "滚动长表单和多段操作区",
+    "expected": "所有字段、帮助文字和每段按钮可达；固定标题/底栏不遮住最终可操作内容",
+    "result": "未测",
+    "evidence": [
+      "continuation/lifecycle-reverify.json"
+    ],
+    "reason": "10 个主要新增/生成表单三档默认、草稿、关闭重开已测，焦点与滚动已记录；其他编辑/处理分支及切换记录尚未完整覆盖"
+  },
+  {
+    "batch": "B02",
+    "page": "我的 QC 任务",
+    "route": "/quality/tasks",
+    "id": "D06",
+    "action": "滚动长表单和多段操作区",
+    "expected": "所有字段、帮助文字和每段按钮可达；固定标题/底栏不遮住最终可操作内容",
+    "result": "未测",
+    "evidence": [
+      "continuation/lifecycle-reverify.json"
+    ],
+    "reason": "10 个主要新增/生成表单三档默认、草稿、关闭重开已测，焦点与滚动已记录；其他编辑/处理分支及切换记录尚未完整覆盖"
+  },
+  {
+    "batch": "B02",
+    "page": "跟单中心",
+    "route": "/purchase/followup",
+    "id": "D06",
+    "action": "滚动长表单和多段操作区",
+    "expected": "所有字段、帮助文字和每段按钮可达；固定标题/底栏不遮住最终可操作内容",
+    "result": "未测",
+    "evidence": [
+      "continuation/lifecycle-reverify.json"
+    ],
+    "reason": "10 个主要新增/生成表单三档默认、草稿、关闭重开已测，焦点与滚动已记录；其他编辑/处理分支及切换记录尚未完整覆盖"
+  },
+  {
+    "batch": "B02",
+    "page": "样品登记",
+    "route": "/sample/records",
+    "id": "D06",
+    "action": "滚动长表单和多段操作区",
+    "expected": "所有字段、帮助文字和每段按钮可达；固定标题/底栏不遮住最终可操作内容",
+    "result": "未测",
+    "evidence": [
+      "continuation/lifecycle-reverify.json"
+    ],
+    "reason": "10 个主要新增/生成表单三档默认、草稿、关闭重开已测，焦点与滚动已记录；其他编辑/处理分支及切换记录尚未完整覆盖"
+  },
+  {
+    "batch": "B02",
+    "page": "打样管理",
+    "route": "/sample/requests",
+    "id": "D06",
+    "action": "滚动长表单和多段操作区",
+    "expected": "所有字段、帮助文字和每段按钮可达；固定标题/底栏不遮住最终可操作内容",
+    "result": "未测",
+    "evidence": [
+      "continuation/lifecycle-reverify.json"
+    ],
+    "reason": "10 个主要新增/生成表单三档默认、草稿、关闭重开已测，焦点与滚动已记录；其他编辑/处理分支及切换记录尚未完整覆盖"
+  },
+  {
+    "batch": "B02",
+    "page": "寄样管理",
+    "route": "/sample/deliveries",
+    "id": "D06",
+    "action": "滚动长表单和多段操作区",
+    "expected": "所有字段、帮助文字和每段按钮可达；固定标题/底栏不遮住最终可操作内容",
+    "result": "未测",
+    "evidence": [
+      "continuation/lifecycle-reverify.json"
+    ],
+    "reason": "10 个主要新增/生成表单三档默认、草稿、关闭重开已测，焦点与滚动已记录；其他编辑/处理分支及切换记录尚未完整覆盖"
+  },
+  {
+    "batch": "B02",
+    "page": "入仓",
+    "route": "/warehouse/inbound-orders",
+    "id": "D06",
+    "action": "滚动长表单和多段操作区",
+    "expected": "所有字段、帮助文字和每段按钮可达；固定标题/底栏不遮住最终可操作内容",
+    "result": "未测",
+    "evidence": [
+      "continuation/lifecycle-reverify.json",
+      "../../UIQA-20261210/warehouse-safe/逐项台账.md"
+    ],
+    "reason": "10 个主要新增/生成表单三档默认、草稿、关闭重开已测，焦点与滚动已记录；其他编辑/处理分支及切换记录尚未完整覆盖；2026-12-10已有详情/仓库库位及关闭重开子场景补证，入库回填与两页详情表布局已修复；其他控件/状态见warehouse-safe未测项。"
+  },
+  {
+    "batch": "B02",
+    "page": "入库计划",
+    "route": "/warehouse/inbound-plans",
+    "id": "D06",
+    "action": "滚动长表单和多段操作区",
+    "expected": "所有字段、帮助文字和每段按钮可达；固定标题/底栏不遮住最终可操作内容",
+    "result": "未测",
+    "evidence": [
+      "continuation/lifecycle-reverify.json"
+    ],
+    "reason": "10 个主要新增/生成表单三档默认、草稿、关闭重开已测，焦点与滚动已记录；其他编辑/处理分支及切换记录尚未完整覆盖"
+  },
+  {
+    "batch": "B02",
+    "page": "出库计划",
+    "route": "/warehouse/outbound-plans",
+    "id": "D06",
+    "action": "滚动长表单和多段操作区",
+    "expected": "所有字段、帮助文字和每段按钮可达；固定标题/底栏不遮住最终可操作内容",
+    "result": "未测",
+    "evidence": [
+      "continuation/lifecycle-reverify.json"
+    ],
+    "reason": "10 个主要新增/生成表单三档默认、草稿、关闭重开已测，焦点与滚动已记录；其他编辑/处理分支及切换记录尚未完整覆盖"
+  },
+  {
+    "batch": "B02",
+    "page": "货物出库",
+    "route": "/warehouse/outbound-orders",
+    "id": "D06",
+    "action": "滚动长表单和多段操作区",
+    "expected": "所有字段、帮助文字和每段按钮可达；固定标题/底栏不遮住最终可操作内容",
+    "result": "未测",
+    "evidence": [
+      "continuation/lifecycle-reverify.json",
+      "../../UIQA-20261210/warehouse-safe/逐项台账.md"
+    ],
+    "reason": "10 个主要新增/生成表单三档默认、草稿、关闭重开已测，焦点与滚动已记录；其他编辑/处理分支及切换记录尚未完整覆盖；2026-12-10已有详情/仓库库位及关闭重开子场景补证，入库回填与两页详情表布局已修复；其他控件/状态见warehouse-safe未测项。"
+  },
+  {
+    "batch": "B02",
+    "page": "库存盘点",
+    "route": "/warehouse/stocktakes",
+    "id": "D06",
+    "action": "滚动长表单和多段操作区",
+    "expected": "所有字段、帮助文字和每段按钮可达；固定标题/底栏不遮住最终可操作内容",
+    "result": "未测",
+    "evidence": [
+      "continuation/lifecycle-reverify.json",
+      "../../UIQA-20261210/warehouse-safe/逐项台账.md"
+    ],
+    "reason": "10 个主要新增/生成表单三档默认、草稿、关闭重开已测，焦点与滚动已记录；其他编辑/处理分支及切换记录尚未完整覆盖；2026-12-10已有详情/仓库库位及关闭重开子场景补证，入库回填与两页详情表布局已修复；其他控件/状态见warehouse-safe未测项。"
+  },
+  {
+    "batch": "B03",
+    "page": "工作台",
+    "route": "/",
+    "id": "D06",
+    "action": "滚动长表单和多段操作区",
+    "expected": "所有字段、帮助文字和每段按钮可达；固定标题/底栏不遮住最终可操作内容",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261209/shortcut-draft.json"
+    ],
+    "reason": "已实测快捷入口/核销领用可编辑字段草稿→明确取消/关闭→重开，三档恢复默认与顶部；其他表单、编辑切换、完整生命周期仍未测。"
+  },
+  {
+    "batch": "B03",
+    "page": "收款管理",
+    "route": "/finance/receipts",
+    "id": "D06",
+    "action": "滚动长表单和多段操作区",
+    "expected": "所有字段、帮助文字和每段按钮可达；固定标题/底栏不遮住最终可操作内容",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "付款管理",
+    "route": "/finance/payments",
+    "id": "D06",
+    "action": "滚动长表单和多段操作区",
+    "expected": "所有字段、帮助文字和每段按钮可达；固定标题/底栏不遮住最终可操作内容",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "付费管理",
+    "route": "/finance/fees",
+    "id": "D06",
+    "action": "滚动长表单和多段操作区",
+    "expected": "所有字段、帮助文字和每段按钮可达；固定标题/底栏不遮住最终可操作内容",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "核销退税",
+    "route": "/finance/tax",
+    "id": "D06",
+    "action": "滚动长表单和多段操作区",
+    "expected": "所有字段、帮助文字和每段按钮可达；固定标题/底栏不遮住最终可操作内容",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261209/tax-draft.json"
+    ],
+    "reason": "已实测快捷入口/核销领用可编辑字段草稿→明确取消/关闭→重开，三档恢复默认与顶部；其他表单、编辑切换、完整生命周期仍未测。"
+  },
+  {
+    "batch": "B03",
+    "page": "杂费管理",
+    "route": "/finance/misc",
+    "id": "D06",
+    "action": "滚动长表单和多段操作区",
+    "expected": "所有字段、帮助文字和每段按钮可达；固定标题/底栏不遮住最终可操作内容",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "结算核算",
+    "route": "/finance/settlement",
+    "id": "D06",
+    "action": "滚动长表单和多段操作区",
+    "expected": "所有字段、帮助文字和每段按钮可达；固定标题/底栏不遮住最终可操作内容",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "报销管理",
+    "route": "/finance/reimbursements",
+    "id": "D06",
+    "action": "滚动长表单和多段操作区",
+    "expected": "所有字段、帮助文字和每段按钮可达；固定标题/底栏不遮住最终可操作内容",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "口岸数据",
+    "route": "/finance/port-data",
+    "id": "D06",
+    "action": "滚动长表单和多段操作区",
+    "expected": "所有字段、帮助文字和每段按钮可达；固定标题/底栏不遮住最终可操作内容",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "组织管理",
+    "route": "/organization/users",
+    "id": "D06",
+    "action": "滚动长表单和多段操作区",
+    "expected": "所有字段、帮助文字和每段按钮可达；固定标题/底栏不遮住最终可操作内容",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "MCP 接入",
+    "route": "/system/mcp",
+    "id": "D06",
+    "action": "滚动长表单和多段操作区",
+    "expected": "所有字段、帮助文字和每段按钮可达；固定标题/底栏不遮住最终可操作内容",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "待办工作区",
+    "route": "/workspace/todos",
+    "id": "D06",
+    "action": "滚动长表单和多段操作区",
+    "expected": "所有字段、帮助文字和每段按钮可达；固定标题/底栏不遮住最终可操作内容",
+    "result": "未测",
+    "evidence": [
+      "system-pass/workspace-pages.json"
+    ],
+    "reason": "三档从工作台真实入口进入并滚到页末，已记录当前内容；其余适用控件/数据/权限状态尚未逐项核验，不以页面打开代替验收。"
+  },
+  {
+    "batch": "B03",
+    "page": "日程工作区",
+    "route": "/workspace/schedules",
+    "id": "D06",
+    "action": "滚动长表单和多段操作区",
+    "expected": "所有字段、帮助文字和每段按钮可达；固定标题/底栏不遮住最终可操作内容",
+    "result": "未测",
+    "evidence": [
+      "system-pass/workspace-pages.json"
+    ],
+    "reason": "三档从工作台真实入口进入并滚到页末，已记录当前内容；其余适用控件/数据/权限状态尚未逐项核验，不以页面打开代替验收。"
+  },
+  {
+    "batch": "B03",
+    "page": "消息工作区",
+    "route": "/workspace/notifications",
+    "id": "D06",
+    "action": "滚动长表单和多段操作区",
+    "expected": "所有字段、帮助文字和每段按钮可达；固定标题/底栏不遮住最终可操作内容",
+    "result": "未测",
+    "evidence": [
+      "system-pass/workspace-pages.json"
+    ],
+    "reason": "三档从工作台真实入口进入并滚到页末，已记录当前内容；其余适用控件/数据/权限状态尚未逐项核验，不以页面打开代替验收。"
+  },
+  {
+    "batch": "B01",
+    "page": "商品资料",
+    "route": "/masterdata/products",
+    "id": "D01",
+    "action": "首次打开新增/编辑",
+    "expected": "标题与模式正确；新增从顶部开始；默认值合理；编辑加载的是当前记录",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261209/B01续检/drafts-fixed.json",
+      "../../UIQA-20261210/lifecycle/逐项台账.md",
+      "../../UIQA-20261210/subforms/逐项台账.md",
+      "../../UIQA-20261210/table-controls/accessory-edit.json"
+    ],
+    "reason": "三档普通字段填写→Close关闭→重开已验证默认值和滚动归零；编辑→取消→新增、跨记录、关联字段、Escape/焦点未全部核验，整项保留未测。；2026-12-10主表单三档A编辑取消→新增→B编辑及取消/Close/Escape退出焦点已补证；其他子表单/状态未完整覆盖。；2026-12-10联系人/配件子表单取消重开与已有样本编辑已补证，未测分支详见subforms/未测项。；两件不同商品配件三档编辑回填/取消后新增/切换对象已补证，旧缺样本分支已补测。"
+  },
+  {
+    "batch": "B01",
+    "page": "出口合同",
+    "route": "/sales/contracts",
+    "id": "D01",
+    "action": "首次打开新增/编辑",
+    "expected": "标题与模式正确；新增从顶部开始；默认值合理；编辑加载的是当前记录",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B01",
+    "page": "采购合同",
+    "route": "/purchase/contracts",
+    "id": "D01",
+    "action": "首次打开新增/编辑",
+    "expected": "标题与模式正确；新增从顶部开始；默认值合理；编辑加载的是当前记录",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B01",
+    "page": "出口报价",
+    "route": "/sales/quotations",
+    "id": "D01",
+    "action": "首次打开新增/编辑",
+    "expected": "标题与模式正确；新增从顶部开始；默认值合理；编辑加载的是当前记录",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B01",
+    "page": "出货明细",
+    "route": "/sales/shipments",
+    "id": "D01",
+    "action": "首次打开新增/编辑",
+    "expected": "标题与模式正确；新增从顶部开始；默认值合理；编辑加载的是当前记录",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B01",
+    "page": "采购询价",
+    "route": "/purchase/inquiries",
+    "id": "D01",
+    "action": "首次打开新增/编辑",
+    "expected": "标题与模式正确；新增从顶部开始；默认值合理；编辑加载的是当前记录",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B01",
+    "page": "开票通知",
+    "route": "/purchase/invoice-notices",
+    "id": "D01",
+    "action": "首次打开新增/编辑",
+    "expected": "标题与模式正确；新增从顶部开始；默认值合理；编辑加载的是当前记录",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B02",
+    "page": "QC 中心",
+    "route": "/quality/inspections",
+    "id": "D01",
+    "action": "首次打开新增/编辑",
+    "expected": "标题与模式正确；新增从顶部开始；默认值合理；编辑加载的是当前记录",
+    "result": "未测",
+    "evidence": [
+      "continuation/lifecycle-reverify.json"
+    ],
+    "reason": "10 个主要新增/生成表单三档默认、草稿、关闭重开已测，焦点与滚动已记录；其他编辑/处理分支及切换记录尚未完整覆盖"
+  },
+  {
+    "batch": "B02",
+    "page": "我的 QC 任务",
+    "route": "/quality/tasks",
+    "id": "D01",
+    "action": "首次打开新增/编辑",
+    "expected": "标题与模式正确；新增从顶部开始；默认值合理；编辑加载的是当前记录",
+    "result": "未测",
+    "evidence": [
+      "continuation/lifecycle-reverify.json"
+    ],
+    "reason": "10 个主要新增/生成表单三档默认、草稿、关闭重开已测，焦点与滚动已记录；其他编辑/处理分支及切换记录尚未完整覆盖"
+  },
+  {
+    "batch": "B02",
+    "page": "跟单中心",
+    "route": "/purchase/followup",
+    "id": "D01",
+    "action": "首次打开新增/编辑",
+    "expected": "标题与模式正确；新增从顶部开始；默认值合理；编辑加载的是当前记录",
+    "result": "未测",
+    "evidence": [
+      "continuation/lifecycle-reverify.json"
+    ],
+    "reason": "10 个主要新增/生成表单三档默认、草稿、关闭重开已测，焦点与滚动已记录；其他编辑/处理分支及切换记录尚未完整覆盖"
+  },
+  {
+    "batch": "B02",
+    "page": "样品登记",
+    "route": "/sample/records",
+    "id": "D01",
+    "action": "首次打开新增/编辑",
+    "expected": "标题与模式正确；新增从顶部开始；默认值合理；编辑加载的是当前记录",
+    "result": "未测",
+    "evidence": [
+      "continuation/lifecycle-reverify.json"
+    ],
+    "reason": "10 个主要新增/生成表单三档默认、草稿、关闭重开已测，焦点与滚动已记录；其他编辑/处理分支及切换记录尚未完整覆盖"
+  },
+  {
+    "batch": "B02",
+    "page": "打样管理",
+    "route": "/sample/requests",
+    "id": "D01",
+    "action": "首次打开新增/编辑",
+    "expected": "标题与模式正确；新增从顶部开始；默认值合理；编辑加载的是当前记录",
+    "result": "未测",
+    "evidence": [
+      "continuation/lifecycle-reverify.json"
+    ],
+    "reason": "10 个主要新增/生成表单三档默认、草稿、关闭重开已测，焦点与滚动已记录；其他编辑/处理分支及切换记录尚未完整覆盖"
+  },
+  {
+    "batch": "B02",
+    "page": "寄样管理",
+    "route": "/sample/deliveries",
+    "id": "D01",
+    "action": "首次打开新增/编辑",
+    "expected": "标题与模式正确；新增从顶部开始；默认值合理；编辑加载的是当前记录",
+    "result": "未测",
+    "evidence": [
+      "continuation/lifecycle-reverify.json"
+    ],
+    "reason": "10 个主要新增/生成表单三档默认、草稿、关闭重开已测，焦点与滚动已记录；其他编辑/处理分支及切换记录尚未完整覆盖"
+  },
+  {
+    "batch": "B02",
+    "page": "入仓",
+    "route": "/warehouse/inbound-orders",
+    "id": "D01",
+    "action": "首次打开新增/编辑",
+    "expected": "标题与模式正确；新增从顶部开始；默认值合理；编辑加载的是当前记录",
+    "result": "未测",
+    "evidence": [
+      "continuation/lifecycle-reverify.json",
+      "../../UIQA-20261210/warehouse-safe/逐项台账.md"
+    ],
+    "reason": "10 个主要新增/生成表单三档默认、草稿、关闭重开已测，焦点与滚动已记录；其他编辑/处理分支及切换记录尚未完整覆盖；2026-12-10已有详情/仓库库位及关闭重开子场景补证，入库回填与两页详情表布局已修复；其他控件/状态见warehouse-safe未测项。"
+  },
+  {
+    "batch": "B02",
+    "page": "入库计划",
+    "route": "/warehouse/inbound-plans",
+    "id": "D01",
+    "action": "首次打开新增/编辑",
+    "expected": "标题与模式正确；新增从顶部开始；默认值合理；编辑加载的是当前记录",
+    "result": "未测",
+    "evidence": [
+      "continuation/lifecycle-reverify.json"
+    ],
+    "reason": "10 个主要新增/生成表单三档默认、草稿、关闭重开已测，焦点与滚动已记录；其他编辑/处理分支及切换记录尚未完整覆盖"
+  },
+  {
+    "batch": "B02",
+    "page": "出库计划",
+    "route": "/warehouse/outbound-plans",
+    "id": "D01",
+    "action": "首次打开新增/编辑",
+    "expected": "标题与模式正确；新增从顶部开始；默认值合理；编辑加载的是当前记录",
+    "result": "未测",
+    "evidence": [
+      "continuation/lifecycle-reverify.json"
+    ],
+    "reason": "10 个主要新增/生成表单三档默认、草稿、关闭重开已测，焦点与滚动已记录；其他编辑/处理分支及切换记录尚未完整覆盖"
+  },
+  {
+    "batch": "B02",
+    "page": "货物出库",
+    "route": "/warehouse/outbound-orders",
+    "id": "D01",
+    "action": "首次打开新增/编辑",
+    "expected": "标题与模式正确；新增从顶部开始；默认值合理；编辑加载的是当前记录",
+    "result": "未测",
+    "evidence": [
+      "continuation/lifecycle-reverify.json",
+      "../../UIQA-20261210/warehouse-safe/逐项台账.md"
+    ],
+    "reason": "10 个主要新增/生成表单三档默认、草稿、关闭重开已测，焦点与滚动已记录；其他编辑/处理分支及切换记录尚未完整覆盖；2026-12-10已有详情/仓库库位及关闭重开子场景补证，入库回填与两页详情表布局已修复；其他控件/状态见warehouse-safe未测项。"
+  },
+  {
+    "batch": "B02",
+    "page": "库存盘点",
+    "route": "/warehouse/stocktakes",
+    "id": "D01",
+    "action": "首次打开新增/编辑",
+    "expected": "标题与模式正确；新增从顶部开始；默认值合理；编辑加载的是当前记录",
+    "result": "未测",
+    "evidence": [
+      "continuation/lifecycle-reverify.json",
+      "../../UIQA-20261210/warehouse-safe/逐项台账.md"
+    ],
+    "reason": "10 个主要新增/生成表单三档默认、草稿、关闭重开已测，焦点与滚动已记录；其他编辑/处理分支及切换记录尚未完整覆盖；2026-12-10已有详情/仓库库位及关闭重开子场景补证，入库回填与两页详情表布局已修复；其他控件/状态见warehouse-safe未测项。"
+  },
+  {
+    "batch": "B03",
+    "page": "工作台",
+    "route": "/",
+    "id": "D01",
+    "action": "首次打开新增/编辑",
+    "expected": "标题与模式正确；新增从顶部开始；默认值合理；编辑加载的是当前记录",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261209/shortcut-draft.json"
+    ],
+    "reason": "已实测快捷入口/核销领用可编辑字段草稿→明确取消/关闭→重开，三档恢复默认与顶部；其他表单、编辑切换、完整生命周期仍未测。"
+  },
+  {
+    "batch": "B03",
+    "page": "收款管理",
+    "route": "/finance/receipts",
+    "id": "D01",
+    "action": "首次打开新增/编辑",
+    "expected": "标题与模式正确；新增从顶部开始；默认值合理；编辑加载的是当前记录",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "付款管理",
+    "route": "/finance/payments",
+    "id": "D01",
+    "action": "首次打开新增/编辑",
+    "expected": "标题与模式正确；新增从顶部开始；默认值合理；编辑加载的是当前记录",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "付费管理",
+    "route": "/finance/fees",
+    "id": "D01",
+    "action": "首次打开新增/编辑",
+    "expected": "标题与模式正确；新增从顶部开始；默认值合理；编辑加载的是当前记录",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "核销退税",
+    "route": "/finance/tax",
+    "id": "D01",
+    "action": "首次打开新增/编辑",
+    "expected": "标题与模式正确；新增从顶部开始；默认值合理；编辑加载的是当前记录",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261209/tax-draft.json"
+    ],
+    "reason": "已实测快捷入口/核销领用可编辑字段草稿→明确取消/关闭→重开，三档恢复默认与顶部；其他表单、编辑切换、完整生命周期仍未测。"
+  },
+  {
+    "batch": "B03",
+    "page": "杂费管理",
+    "route": "/finance/misc",
+    "id": "D01",
+    "action": "首次打开新增/编辑",
+    "expected": "标题与模式正确；新增从顶部开始；默认值合理；编辑加载的是当前记录",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "结算核算",
+    "route": "/finance/settlement",
+    "id": "D01",
+    "action": "首次打开新增/编辑",
+    "expected": "标题与模式正确；新增从顶部开始；默认值合理；编辑加载的是当前记录",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "报销管理",
+    "route": "/finance/reimbursements",
+    "id": "D01",
+    "action": "首次打开新增/编辑",
+    "expected": "标题与模式正确；新增从顶部开始；默认值合理；编辑加载的是当前记录",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "口岸数据",
+    "route": "/finance/port-data",
+    "id": "D01",
+    "action": "首次打开新增/编辑",
+    "expected": "标题与模式正确；新增从顶部开始；默认值合理；编辑加载的是当前记录",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "组织管理",
+    "route": "/organization/users",
+    "id": "D01",
+    "action": "首次打开新增/编辑",
+    "expected": "标题与模式正确；新增从顶部开始；默认值合理；编辑加载的是当前记录",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "MCP 接入",
+    "route": "/system/mcp",
+    "id": "D01",
+    "action": "首次打开新增/编辑",
+    "expected": "标题与模式正确；新增从顶部开始；默认值合理；编辑加载的是当前记录",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "待办工作区",
+    "route": "/workspace/todos",
+    "id": "D01",
+    "action": "首次打开新增/编辑",
+    "expected": "标题与模式正确；新增从顶部开始；默认值合理；编辑加载的是当前记录",
+    "result": "未测",
+    "evidence": [
+      "system-pass/workspace-pages.json"
+    ],
+    "reason": "三档从工作台真实入口进入并滚到页末，已记录当前内容；其余适用控件/数据/权限状态尚未逐项核验，不以页面打开代替验收。"
+  },
+  {
+    "batch": "B03",
+    "page": "日程工作区",
+    "route": "/workspace/schedules",
+    "id": "D01",
+    "action": "首次打开新增/编辑",
+    "expected": "标题与模式正确；新增从顶部开始；默认值合理；编辑加载的是当前记录",
+    "result": "未测",
+    "evidence": [
+      "system-pass/workspace-pages.json"
+    ],
+    "reason": "三档从工作台真实入口进入并滚到页末，已记录当前内容；其余适用控件/数据/权限状态尚未逐项核验，不以页面打开代替验收。"
+  },
+  {
+    "batch": "B03",
+    "page": "消息工作区",
+    "route": "/workspace/notifications",
+    "id": "D01",
+    "action": "首次打开新增/编辑",
+    "expected": "标题与模式正确；新增从顶部开始；默认值合理；编辑加载的是当前记录",
+    "result": "未测",
+    "evidence": [
+      "system-pass/workspace-pages.json"
+    ],
+    "reason": "三档从工作台真实入口进入并滚到页末，已记录当前内容；其余适用控件/数据/权限状态尚未逐项核验，不以页面打开代替验收。"
+  },
+  {
+    "batch": "B01",
+    "page": "商品资料",
+    "route": "/masterdata/products",
+    "id": "D07",
+    "action": "填写草稿→取消→重开；编辑→取消→新增；切换记录",
+    "expected": "滚动位置重置符合预期；不串用上一条数据；若保留草稿需有明确设计，不暗中残留",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261209/B01续检/drafts-fixed.json",
+      "../../UIQA-20261210/lifecycle/逐项台账.md",
+      "../../UIQA-20261210/subforms/逐项台账.md",
+      "../../UIQA-20261210/selectors/逐项台账.md",
+      "../../UIQA-20261210/table-controls/accessory-edit.json"
+    ],
+    "reason": "三档普通字段填写→Close关闭→重开已验证默认值和滚动归零；编辑→取消→新增、跨记录、关联字段、Escape/焦点未全部核验，整项保留未测。；2026-12-10主表单三档A编辑取消→新增→B编辑及取消/Close/Escape退出焦点已补证；其他子表单/状态未完整覆盖。；2026-12-10联系人/配件子表单取消重开与已有样本编辑已补证，未测分支详见subforms/未测项。；两件不同商品配件三档编辑回填/取消后新增/切换对象已补证，旧缺样本分支已补测。"
+  },
+  {
+    "batch": "B01",
+    "page": "供应商资料",
+    "route": "/masterdata/suppliers",
+    "id": "D07",
+    "action": "填写草稿→取消→重开；编辑→取消→新增；切换记录",
+    "expected": "滚动位置重置符合预期；不串用上一条数据；若保留草稿需有明确设计，不暗中残留",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261209/B01续检/drafts-fixed.json",
+      "../../UIQA-20261210/lifecycle/逐项台账.md",
+      "../../UIQA-20261210/subforms/逐项台账.md",
+      "../../UIQA-20261210/selectors/逐项台账.md"
+    ],
+    "reason": "三档普通字段填写→Close关闭→重开已验证默认值和滚动归零；编辑→取消→新增、跨记录、关联字段、Escape/焦点未全部核验，整项保留未测。；2026-12-10主表单三档A编辑取消→新增→B编辑及取消/Close/Escape退出焦点已补证；其他子表单/状态未完整覆盖。；2026-12-10联系人/配件子表单取消重开与已有样本编辑已补证，未测分支详见subforms/未测项。"
+  },
+  {
+    "batch": "B01",
+    "page": "客户资料",
+    "route": "/masterdata/customers",
+    "id": "D07",
+    "action": "填写草稿→取消→重开；编辑→取消→新增；切换记录",
+    "expected": "滚动位置重置符合预期；不串用上一条数据；若保留草稿需有明确设计，不暗中残留",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261209/B01续检/drafts-fixed.json",
+      "../../UIQA-20261210/lifecycle/逐项台账.md",
+      "../../UIQA-20261210/subforms/逐项台账.md",
+      "../../UIQA-20261210/selectors/逐项台账.md"
+    ],
+    "reason": "三档普通字段填写→Close关闭→重开已验证默认值和滚动归零；编辑→取消→新增、跨记录、关联字段、Escape/焦点未全部核验，整项保留未测。；2026-12-10主表单三档A编辑取消→新增→B编辑及取消/Close/Escape退出焦点已补证；其他子表单/状态未完整覆盖。；2026-12-10联系人/配件子表单取消重开与已有样本编辑已补证，未测分支详见subforms/未测项。"
+  },
+  {
+    "batch": "B01",
+    "page": "合作伙伴",
+    "route": "/masterdata/partners",
+    "id": "D07",
+    "action": "填写草稿→取消→重开；编辑→取消→新增；切换记录",
+    "expected": "滚动位置重置符合预期；不串用上一条数据；若保留草稿需有明确设计，不暗中残留",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261209/B01续检/drafts-fixed.json",
+      "../../UIQA-20261210/lifecycle/逐项台账.md",
+      "../../UIQA-20261210/subforms/逐项台账.md",
+      "../../UIQA-20261210/selectors/逐项台账.md"
+    ],
+    "reason": "三档普通字段填写→Close关闭→重开已验证默认值和滚动归零；编辑→取消→新增、跨记录、关联字段、Escape/焦点未全部核验，整项保留未测。；2026-12-10主表单三档A编辑取消→新增→B编辑及取消/Close/Escape退出焦点已补证；其他子表单/状态未完整覆盖。；2026-12-10联系人/配件子表单取消重开与已有样本编辑已补证，未测分支详见subforms/未测项。"
+  },
+  {
+    "batch": "B01",
+    "page": "出口合同",
+    "route": "/sales/contracts",
+    "id": "D07",
+    "action": "填写草稿→取消→重开；编辑→取消→新增；切换记录",
+    "expected": "滚动位置重置符合预期；不串用上一条数据；若保留草稿需有明确设计，不暗中残留",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B01",
+    "page": "采购合同",
+    "route": "/purchase/contracts",
+    "id": "D07",
+    "action": "填写草稿→取消→重开；编辑→取消→新增；切换记录",
+    "expected": "滚动位置重置符合预期；不串用上一条数据；若保留草稿需有明确设计，不暗中残留",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B01",
+    "page": "出口报价",
+    "route": "/sales/quotations",
+    "id": "D07",
+    "action": "填写草稿→取消→重开；编辑→取消→新增；切换记录",
+    "expected": "滚动位置重置符合预期；不串用上一条数据；若保留草稿需有明确设计，不暗中残留",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B01",
+    "page": "出货明细",
+    "route": "/sales/shipments",
+    "id": "D07",
+    "action": "填写草稿→取消→重开；编辑→取消→新增；切换记录",
+    "expected": "滚动位置重置符合预期；不串用上一条数据；若保留草稿需有明确设计，不暗中残留",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B01",
+    "page": "采购询价",
+    "route": "/purchase/inquiries",
+    "id": "D07",
+    "action": "填写草稿→取消→重开；编辑→取消→新增；切换记录",
+    "expected": "滚动位置重置符合预期；不串用上一条数据；若保留草稿需有明确设计，不暗中残留",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B01",
+    "page": "开票通知",
+    "route": "/purchase/invoice-notices",
+    "id": "D07",
+    "action": "填写草稿→取消→重开；编辑→取消→新增；切换记录",
+    "expected": "滚动位置重置符合预期；不串用上一条数据；若保留草稿需有明确设计，不暗中残留",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B02",
+    "page": "QC 中心",
+    "route": "/quality/inspections",
+    "id": "D07",
+    "action": "填写草稿→取消→重开；编辑→取消→新增；切换记录",
+    "expected": "滚动位置重置符合预期；不串用上一条数据；若保留草稿需有明确设计，不暗中残留",
+    "result": "未测",
+    "evidence": [
+      "continuation/lifecycle-reverify.json"
+    ],
+    "reason": "10 个主要新增/生成表单三档默认、草稿、关闭重开已测，焦点与滚动已记录；其他编辑/处理分支及切换记录尚未完整覆盖"
+  },
+  {
+    "batch": "B02",
+    "page": "我的 QC 任务",
+    "route": "/quality/tasks",
+    "id": "D07",
+    "action": "填写草稿→取消→重开；编辑→取消→新增；切换记录",
+    "expected": "滚动位置重置符合预期；不串用上一条数据；若保留草稿需有明确设计，不暗中残留",
+    "result": "未测",
+    "evidence": [
+      "continuation/lifecycle-reverify.json"
+    ],
+    "reason": "10 个主要新增/生成表单三档默认、草稿、关闭重开已测，焦点与滚动已记录；其他编辑/处理分支及切换记录尚未完整覆盖"
+  },
+  {
+    "batch": "B02",
+    "page": "跟单中心",
+    "route": "/purchase/followup",
+    "id": "D07",
+    "action": "填写草稿→取消→重开；编辑→取消→新增；切换记录",
+    "expected": "滚动位置重置符合预期；不串用上一条数据；若保留草稿需有明确设计，不暗中残留",
+    "result": "未测",
+    "evidence": [
+      "continuation/lifecycle-reverify.json",
+      "controls-pass/followup-local-controls.json",
+      "followup-layout/reverify.json"
+    ],
+    "reason": "主配置及确认样节点登记的代表草稿取消重开已测；其他节点/对象/编辑组合仍未覆盖完整。"
+  },
+  {
+    "batch": "B02",
+    "page": "样品登记",
+    "route": "/sample/records",
+    "id": "D07",
+    "action": "填写草稿→取消→重开；编辑→取消→新增；切换记录",
+    "expected": "滚动位置重置符合预期；不串用上一条数据；若保留草稿需有明确设计，不暗中残留",
+    "result": "未测",
+    "evidence": [
+      "continuation/lifecycle-reverify.json",
+      "detail-pass/draft-image-reverify.json",
+      "detail-pass/other-drafts-reverify.json",
+      "detail-pass/clean-fields-keyboard.json"
+    ],
+    "reason": "已补主要详情草稿退出重开、样品跨记录清空以及物流恢复保存值；其他编辑/处理分支和上传相关生命周期未全部实测，不把本轮修复点扩展为整项通过。"
+  },
+  {
+    "batch": "B02",
+    "page": "打样管理",
+    "route": "/sample/requests",
+    "id": "D07",
+    "action": "填写草稿→取消→重开；编辑→取消→新增；切换记录",
+    "expected": "滚动位置重置符合预期；不串用上一条数据；若保留草稿需有明确设计，不暗中残留",
+    "result": "未测",
+    "evidence": [
+      "continuation/lifecycle-reverify.json",
+      "detail-pass/draft-image-reverify.json",
+      "detail-pass/other-drafts-reverify.json",
+      "detail-pass/clean-fields-keyboard.json"
+    ],
+    "reason": "已补主要详情草稿退出重开、样品跨记录清空以及物流恢复保存值；其他编辑/处理分支和上传相关生命周期未全部实测，不把本轮修复点扩展为整项通过。"
+  },
+  {
+    "batch": "B02",
+    "page": "寄样管理",
+    "route": "/sample/deliveries",
+    "id": "D07",
+    "action": "填写草稿→取消→重开；编辑→取消→新增；切换记录",
+    "expected": "滚动位置重置符合预期；不串用上一条数据；若保留草稿需有明确设计，不暗中残留",
+    "result": "未测",
+    "evidence": [
+      "continuation/lifecycle-reverify.json",
+      "detail-pass/draft-image-reverify.json",
+      "detail-pass/other-drafts-reverify.json",
+      "detail-pass/clean-fields-keyboard.json"
+    ],
+    "reason": "已补主要详情草稿退出重开、样品跨记录清空以及物流恢复保存值；其他编辑/处理分支和上传相关生命周期未全部实测，不把本轮修复点扩展为整项通过。"
+  },
+  {
+    "batch": "B02",
+    "page": "入仓",
+    "route": "/warehouse/inbound-orders",
+    "id": "D07",
+    "action": "填写草稿→取消→重开；编辑→取消→新增；切换记录",
+    "expected": "滚动位置重置符合预期；不串用上一条数据；若保留草稿需有明确设计，不暗中残留",
+    "result": "未测",
+    "evidence": [
+      "continuation/lifecycle-reverify.json",
+      "../../UIQA-20261210/warehouse-safe/逐项台账.md"
+    ],
+    "reason": "10 个主要新增/生成表单三档默认、草稿、关闭重开已测，焦点与滚动已记录；其他编辑/处理分支及切换记录尚未完整覆盖；2026-12-10已有详情/仓库库位及关闭重开子场景补证，入库回填与两页详情表布局已修复；其他控件/状态见warehouse-safe未测项。"
+  },
+  {
+    "batch": "B02",
+    "page": "入库计划",
+    "route": "/warehouse/inbound-plans",
+    "id": "D07",
+    "action": "填写草稿→取消→重开；编辑→取消→新增；切换记录",
+    "expected": "滚动位置重置符合预期；不串用上一条数据；若保留草稿需有明确设计，不暗中残留",
+    "result": "未测",
+    "evidence": [
+      "continuation/lifecycle-reverify.json",
+      "../../UIQA-20261214/batch-500/逐项执行台账.md"
+    ],
+    "reason": "10 个主要新增/生成表单三档默认、草稿、关闭重开已测，焦点与滚动已记录；其他编辑/处理分支及切换记录尚未完整覆盖 2026-12-14 增补部分场景证据，整项其余状态待验收。"
+  },
+  {
+    "batch": "B02",
+    "page": "出库计划",
+    "route": "/warehouse/outbound-plans",
+    "id": "D07",
+    "action": "填写草稿→取消→重开；编辑→取消→新增；切换记录",
+    "expected": "滚动位置重置符合预期；不串用上一条数据；若保留草稿需有明确设计，不暗中残留",
+    "result": "未测",
+    "evidence": [
+      "continuation/lifecycle-reverify.json",
+      "../../UIQA-20261214/batch-500/逐项执行台账.md"
+    ],
+    "reason": "10 个主要新增/生成表单三档默认、草稿、关闭重开已测，焦点与滚动已记录；其他编辑/处理分支及切换记录尚未完整覆盖 2026-12-14 增补部分场景证据，整项其余状态待验收。"
+  },
+  {
+    "batch": "B02",
+    "page": "货物出库",
+    "route": "/warehouse/outbound-orders",
+    "id": "D07",
+    "action": "填写草稿→取消→重开；编辑→取消→新增；切换记录",
+    "expected": "滚动位置重置符合预期；不串用上一条数据；若保留草稿需有明确设计，不暗中残留",
+    "result": "未测",
+    "evidence": [
+      "continuation/lifecycle-reverify.json",
+      "../../UIQA-20261210/warehouse-safe/逐项台账.md"
+    ],
+    "reason": "10 个主要新增/生成表单三档默认、草稿、关闭重开已测，焦点与滚动已记录；其他编辑/处理分支及切换记录尚未完整覆盖；2026-12-10已有详情/仓库库位及关闭重开子场景补证，入库回填与两页详情表布局已修复；其他控件/状态见warehouse-safe未测项。"
+  },
+  {
+    "batch": "B02",
+    "page": "库存盘点",
+    "route": "/warehouse/stocktakes",
+    "id": "D07",
+    "action": "填写草稿→取消→重开；编辑→取消→新增；切换记录",
+    "expected": "滚动位置重置符合预期；不串用上一条数据；若保留草稿需有明确设计，不暗中残留",
+    "result": "未测",
+    "evidence": [
+      "continuation/lifecycle-reverify.json",
+      "controls-pass/fixed-controls.json",
+      "../../UIQA-20261210/warehouse-safe/逐项台账.md"
+    ],
+    "reason": "已有仓库/库位选择、清空联动、手动新库位切换与未提交行增删已三档操作；多仓库/多商品组合和真实保存仍未测。；2026-12-10已有详情/仓库库位及关闭重开子场景补证，入库回填与两页详情表布局已修复；其他控件/状态见warehouse-safe未测项。"
+  },
+  {
+    "batch": "B03",
+    "page": "工作台",
+    "route": "/",
+    "id": "D07",
+    "action": "填写草稿→取消→重开；编辑→取消→新增；切换记录",
+    "expected": "滚动位置重置符合预期；不串用上一条数据；若保留草稿需有明确设计，不暗中残留",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261209/shortcut-draft.json"
+    ],
+    "reason": "已实测快捷入口/核销领用可编辑字段草稿→明确取消/关闭→重开，三档恢复默认与顶部；其他表单、编辑切换、完整生命周期仍未测。"
+  },
+  {
+    "batch": "B03",
+    "page": "收款管理",
+    "route": "/finance/receipts",
+    "id": "D07",
+    "action": "填写草稿→取消→重开；编辑→取消→新增；切换记录",
+    "expected": "滚动位置重置符合预期；不串用上一条数据；若保留草稿需有明确设计，不暗中残留",
+    "result": "未测",
+    "evidence": [
+      "report-forms/modal-cancel-before.json"
+    ],
+    "reason": "手机新增弹窗代表字段填写后Escape关闭重开，测试草稿不残留、内部滚动0；其他字段、编辑切换与桌面状态尚未全覆盖。"
+  },
+  {
+    "batch": "B03",
+    "page": "付款管理",
+    "route": "/finance/payments",
+    "id": "D07",
+    "action": "填写草稿→取消→重开；编辑→取消→新增；切换记录",
+    "expected": "滚动位置重置符合预期；不串用上一条数据；若保留草稿需有明确设计，不暗中残留",
+    "result": "未测",
+    "evidence": [
+      "report-forms/modal-cancel-before.json"
+    ],
+    "reason": "手机新增弹窗代表字段填写后Escape关闭重开，测试草稿不残留、内部滚动0；其他字段、编辑切换与桌面状态尚未全覆盖。"
+  },
+  {
+    "batch": "B03",
+    "page": "付费管理",
+    "route": "/finance/fees",
+    "id": "D07",
+    "action": "填写草稿→取消→重开；编辑→取消→新增；切换记录",
+    "expected": "滚动位置重置符合预期；不串用上一条数据；若保留草稿需有明确设计，不暗中残留",
+    "result": "未测",
+    "evidence": [
+      "report-forms/modal-cancel-before.json"
+    ],
+    "reason": "手机新增弹窗代表字段填写后Escape关闭重开，测试草稿不残留、内部滚动0；其他字段、编辑切换与桌面状态尚未全覆盖。"
+  },
+  {
+    "batch": "B03",
+    "page": "核销退税",
+    "route": "/finance/tax",
+    "id": "D07",
+    "action": "填写草稿→取消→重开；编辑→取消→新增；切换记录",
+    "expected": "滚动位置重置符合预期；不串用上一条数据；若保留草稿需有明确设计，不暗中残留",
+    "result": "未测",
+    "evidence": [
+      "report-forms/modal-cancel-before.json",
+      "../../UIQA-20261209/tax-draft.json"
+    ],
+    "reason": "已实测快捷入口/核销领用可编辑字段草稿→明确取消/关闭→重开，三档恢复默认与顶部；其他表单、编辑切换、完整生命周期仍未测。"
+  },
+  {
+    "batch": "B03",
+    "page": "杂费管理",
+    "route": "/finance/misc",
+    "id": "D07",
+    "action": "填写草稿→取消→重开；编辑→取消→新增；切换记录",
+    "expected": "滚动位置重置符合预期；不串用上一条数据；若保留草稿需有明确设计，不暗中残留",
+    "result": "未测",
+    "evidence": [
+      "report-forms/modal-cancel-before.json"
+    ],
+    "reason": "手机新增弹窗代表字段填写后Escape关闭重开，测试草稿不残留、内部滚动0；其他字段、编辑切换与桌面状态尚未全覆盖。"
+  },
+  {
+    "batch": "B03",
+    "page": "结算核算",
+    "route": "/finance/settlement",
+    "id": "D07",
+    "action": "填写草稿→取消→重开；编辑→取消→新增；切换记录",
+    "expected": "滚动位置重置符合预期；不串用上一条数据；若保留草稿需有明确设计，不暗中残留",
+    "result": "未测",
+    "evidence": [
+      "report-forms/modal-cancel-before.json"
+    ],
+    "reason": "手机新增弹窗代表字段填写后Escape关闭重开，测试草稿不残留、内部滚动0；其他字段、编辑切换与桌面状态尚未全覆盖。"
+  },
+  {
+    "batch": "B03",
+    "page": "报销管理",
+    "route": "/finance/reimbursements",
+    "id": "D07",
+    "action": "填写草稿→取消→重开；编辑→取消→新增；切换记录",
+    "expected": "滚动位置重置符合预期；不串用上一条数据；若保留草稿需有明确设计，不暗中残留",
+    "result": "未测",
+    "evidence": [
+      "report-forms/modal-cancel-before.json"
+    ],
+    "reason": "手机新增弹窗代表字段填写后Escape关闭重开，测试草稿不残留、内部滚动0；其他字段、编辑切换与桌面状态尚未全覆盖。"
+  },
+  {
+    "batch": "B03",
+    "page": "口岸数据",
+    "route": "/finance/port-data",
+    "id": "D07",
+    "action": "填写草稿→取消→重开；编辑→取消→新增；切换记录",
+    "expected": "滚动位置重置符合预期；不串用上一条数据；若保留草稿需有明确设计，不暗中残留",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "组织管理",
+    "route": "/organization/users",
+    "id": "D07",
+    "action": "填写草稿→取消→重开；编辑→取消→新增；切换记录",
+    "expected": "滚动位置重置符合预期；不串用上一条数据；若保留草稿需有明确设计，不暗中残留",
+    "result": "未测",
+    "evidence": [
+      "system-pass/organization-reverify.json"
+    ],
+    "reason": "新增用户姓名草稿取消重开已三档实测；其他编辑/角色权限等分支未全覆盖。"
+  },
+  {
+    "batch": "B03",
+    "page": "MCP 接入",
+    "route": "/system/mcp",
+    "id": "D07",
+    "action": "填写草稿→取消→重开；编辑→取消→新增；切换记录",
+    "expected": "滚动位置重置符合预期；不串用上一条数据；若保留草稿需有明确设计，不暗中残留",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "待办工作区",
+    "route": "/workspace/todos",
+    "id": "D07",
+    "action": "填写草稿→取消→重开；编辑→取消→新增；切换记录",
+    "expected": "滚动位置重置符合预期；不串用上一条数据；若保留草稿需有明确设计，不暗中残留",
+    "result": "未测",
+    "evidence": [
+      "system-pass/workspace-pages.json"
+    ],
+    "reason": "三档从工作台真实入口进入并滚到页末，已记录当前内容；其余适用控件/数据/权限状态尚未逐项核验，不以页面打开代替验收。"
+  },
+  {
+    "batch": "B03",
+    "page": "日程工作区",
+    "route": "/workspace/schedules",
+    "id": "D07",
+    "action": "填写草稿→取消→重开；编辑→取消→新增；切换记录",
+    "expected": "滚动位置重置符合预期；不串用上一条数据；若保留草稿需有明确设计，不暗中残留",
+    "result": "未测",
+    "evidence": [
+      "system-pass/workspace-pages.json"
+    ],
+    "reason": "三档从工作台真实入口进入并滚到页末，已记录当前内容；其余适用控件/数据/权限状态尚未逐项核验，不以页面打开代替验收。"
+  },
+  {
+    "batch": "B03",
+    "page": "消息工作区",
+    "route": "/workspace/notifications",
+    "id": "D07",
+    "action": "填写草稿→取消→重开；编辑→取消→新增；切换记录",
+    "expected": "滚动位置重置符合预期；不串用上一条数据；若保留草稿需有明确设计，不暗中残留",
+    "result": "未测",
+    "evidence": [
+      "system-pass/workspace-pages.json"
+    ],
+    "reason": "三档从工作台真实入口进入并滚到页末，已记录当前内容；其余适用控件/数据/权限状态尚未逐项核验，不以页面打开代替验收。"
+  },
+  {
+    "batch": "B01",
+    "page": "商品资料",
+    "route": "/masterdata/products",
+    "id": "C07",
+    "action": "横向滚到表格最后一列，纵向滚到最后一行",
+    "expected": "末列、行操作、分页可达；区分合理的表格局部滚动与整页被撑宽",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261209/table-readonly.json",
+      "../../UIQA-20261209/B01续检/details.json#masterdata-products-1440-detail",
+      "../../UIQA-20261214/norm-500/逐项执行台账.md"
+    ],
+    "reason": "已实际横滑 3 张次列表表格，确认 3 次到达末端。详情表格、最后一行的操作及分页没全部验齐。",
+    "verified_scenarios_20261209": {
+      "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
+      "result": "通过",
+      "evidence": "../../UIQA-20261209/逐场景执行台账.md"
+    }
+  },
+  {
+    "batch": "B01",
+    "page": "供应商资料",
+    "route": "/masterdata/suppliers",
+    "id": "C07",
+    "action": "横向滚到表格最后一列，纵向滚到最后一行",
+    "expected": "末列、行操作、分页可达；区分合理的表格局部滚动与整页被撑宽",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261209/table-readonly.json",
+      "../../UIQA-20261209/B01续检/details.json#masterdata-suppliers-1440-detail",
+      "../../UIQA-20261214/norm-500/逐项执行台账.md"
+    ],
+    "reason": "已实际横滑 3 张次列表表格，确认 3 次到达末端。详情表格、最后一行的操作及分页没全部验齐。",
+    "verified_scenarios_20261209": {
+      "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
+      "result": "通过",
+      "evidence": "../../UIQA-20261209/逐场景执行台账.md"
+    }
+  },
+  {
+    "batch": "B01",
+    "page": "客户资料",
+    "route": "/masterdata/customers",
+    "id": "C07",
+    "action": "横向滚到表格最后一列，纵向滚到最后一行",
+    "expected": "末列、行操作、分页可达；区分合理的表格局部滚动与整页被撑宽",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261209/table-readonly.json",
+      "../../UIQA-20261209/B01续检/details.json#masterdata-customers-1440-detail",
+      "../../UIQA-20261214/norm-500/逐项执行台账.md"
+    ],
+    "reason": "已实际横滑 3 张次列表表格，确认 3 次到达末端。详情表格、最后一行的操作及分页没全部验齐。",
+    "verified_scenarios_20261209": {
+      "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
+      "result": "通过",
+      "evidence": "../../UIQA-20261209/逐场景执行台账.md"
+    }
+  },
+  {
+    "batch": "B01",
+    "page": "合作伙伴",
+    "route": "/masterdata/partners",
+    "id": "C07",
+    "action": "横向滚到表格最后一列，纵向滚到最后一行",
+    "expected": "末列、行操作、分页可达；区分合理的表格局部滚动与整页被撑宽",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261209/table-readonly.json",
+      "../../UIQA-20261209/B01续检/details.json#masterdata-partners-1440-detail",
+      "../../UIQA-20261214/norm-500/逐项执行台账.md"
+    ],
+    "reason": "已实际横滑 3 张次列表表格，确认 3 次到达末端。详情表格、最后一行的操作及分页没全部验齐。",
+    "verified_scenarios_20261209": {
+      "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
+      "result": "通过",
+      "evidence": "../../UIQA-20261209/逐场景执行台账.md"
+    }
+  },
+  {
+    "batch": "B01",
+    "page": "单证资料",
+    "route": "/masterdata/document-parties",
+    "id": "C07",
+    "action": "横向滚到表格最后一列，纵向滚到最后一行",
+    "expected": "末列、行操作、分页可达；区分合理的表格局部滚动与整页被撑宽",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261209/table-readonly.json",
+      "../../UIQA-20261209/B01续检/details.json#masterdata-document-parties-1440-detail",
+      "../../UIQA-20261214/norm-500/逐项执行台账.md"
+    ],
+    "reason": "已实际横滑 2 张次列表表格，确认 2 次到达末端。详情表格、最后一行的操作及分页没全部验齐。",
+    "verified_scenarios_20261209": {
+      "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
+      "result": "通过",
+      "evidence": "../../UIQA-20261209/逐场景执行台账.md"
+    }
+  },
+  {
+    "batch": "B01",
+    "page": "出口合同",
+    "route": "/sales/contracts",
+    "id": "C07",
+    "action": "横向滚到表格最后一列，纵向滚到最后一行",
+    "expected": "末列、行操作、分页可达；区分合理的表格局部滚动与整页被撑宽",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261209/table-readonly.json",
+      "../../UIQA-20261209/concentrated/contract-tables.json",
+      "../../UIQA-20261209/B01续检/details.json#sales-contracts-1440-detail",
+      "../../UIQA-20261214/norm-500/逐项执行台账.md"
+    ],
+    "reason": "已实际横滑 2 张次列表表格，确认 2 次到达末端。详情表格、最后一行的操作及分页没全部验齐。",
+    "verified_scenarios_20261209": {
+      "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
+      "result": "通过",
+      "evidence": "../../UIQA-20261209/逐场景执行台账.md"
+    },
+    "verified_detail_scope_20261209": "EC-F8D7RX合同号与6张明细表三档首末列实际操作；原生空态可读。其余数据、表单和状态不自动通过。"
+  },
+  {
+    "batch": "B01",
+    "page": "采购合同",
+    "route": "/purchase/contracts",
+    "id": "C07",
+    "action": "横向滚到表格最后一列，纵向滚到最后一行",
+    "expected": "末列、行操作、分页可达；区分合理的表格局部滚动与整页被撑宽",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261209/table-readonly.json",
+      "../../UIQA-20261209/B01续检/details.json#purchase-contracts-1440-detail",
+      "../../UIQA-20261214/norm-500/逐项执行台账.md"
+    ],
+    "reason": "已实际横滑 3 张次列表表格，确认 3 次到达末端。详情表格、最后一行的操作及分页没全部验齐。",
+    "verified_scenarios_20261209": {
+      "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
+      "result": "通过",
+      "evidence": "../../UIQA-20261209/逐场景执行台账.md"
+    }
+  },
+  {
+    "batch": "B01",
+    "page": "出口报价",
+    "route": "/sales/quotations",
+    "id": "C07",
+    "action": "横向滚到表格最后一列，纵向滚到最后一行",
+    "expected": "末列、行操作、分页可达；区分合理的表格局部滚动与整页被撑宽",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261209/table-readonly.json",
+      "../../UIQA-20261209/B01续检/details.json#sales-quotations-1440-detail",
+      "../../UIQA-20261209/B01续检/tables-final.json",
+      "../../UIQA-20261214/norm-500/逐项执行台账.md"
+    ],
+    "reason": "已实际横滑 2 张次列表表格，确认 2 次到达末端。详情表格、最后一行的操作及分页没全部验齐。",
+    "verified_scenarios_20261209": {
+      "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
+      "result": "通过",
+      "evidence": "../../UIQA-20261209/逐场景执行台账.md"
+    }
+  },
+  {
+    "batch": "B01",
+    "page": "出货明细",
+    "route": "/sales/shipments",
+    "id": "C07",
+    "action": "横向滚到表格最后一列，纵向滚到最后一行",
+    "expected": "末列、行操作、分页可达；区分合理的表格局部滚动与整页被撑宽",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261209/table-readonly.json",
+      "../../UIQA-20261209/B01续检/details.json#sales-shipments-1440-detail",
+      "../../UIQA-20261209/B01续检/tables-final.json",
+      "../../UIQA-20261214/norm-500/逐项执行台账.md"
+    ],
+    "reason": "已实际横滑 2 张次列表表格，确认 2 次到达末端。详情表格、最后一行的操作及分页没全部验齐。",
+    "verified_scenarios_20261209": {
+      "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
+      "result": "通过",
+      "evidence": "../../UIQA-20261209/逐场景执行台账.md"
+    }
+  },
+  {
+    "batch": "B01",
+    "page": "采购询价",
+    "route": "/purchase/inquiries",
+    "id": "C07",
+    "action": "横向滚到表格最后一列，纵向滚到最后一行",
+    "expected": "末列、行操作、分页可达；区分合理的表格局部滚动与整页被撑宽",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261209/table-readonly.json",
+      "../../UIQA-20261209/B01续检/details.json#purchase-inquiries-1440-detail",
+      "../../UIQA-20261209/B01续检/tables-final.json",
+      "../../UIQA-20261214/norm-500/逐项执行台账.md"
+    ],
+    "reason": "已实际横滑 2 张次列表表格，确认 2 次到达末端。详情表格、最后一行的操作及分页没全部验齐。",
+    "verified_scenarios_20261209": {
+      "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
+      "result": "通过",
+      "evidence": "../../UIQA-20261209/逐场景执行台账.md"
+    }
+  },
+  {
+    "batch": "B01",
+    "page": "开票通知",
+    "route": "/purchase/invoice-notices",
+    "id": "C07",
+    "action": "横向滚到表格最后一列，纵向滚到最后一行",
+    "expected": "末列、行操作、分页可达；区分合理的表格局部滚动与整页被撑宽",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261209/table-readonly.json",
+      "../../UIQA-20261209/B01续检/details.json#purchase-invoice-notices-1440-detail",
+      "../../UIQA-20261214/norm-500/逐项执行台账.md"
+    ],
+    "reason": "已实际横滑 3 张次列表表格，确认 3 次到达末端。详情表格、最后一行的操作及分页没全部验齐。",
+    "verified_scenarios_20261209": {
+      "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
+      "result": "通过",
+      "evidence": "../../UIQA-20261209/逐场景执行台账.md"
+    }
+  },
+  {
+    "batch": "B02",
+    "page": "QC 中心",
+    "route": "/quality/inspections",
+    "id": "C07",
+    "action": "横向滚到表格最后一列，纵向滚到最后一行",
+    "expected": "末列、行操作、分页可达；区分合理的表格局部滚动与整页被撑宽",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261209/table-readonly.json",
+      "../../UIQA-20261214/norm-500/逐项执行台账.md"
+    ],
+    "reason": "已实际横滑 3 张次列表表格，确认 3 次到达末端。详情表格、最后一行的操作及分页没全部验齐。",
+    "verified_scenarios_20261209": {
+      "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
+      "result": "通过",
+      "evidence": "../../UIQA-20261209/逐场景执行台账.md"
+    }
+  },
+  {
+    "batch": "B02",
+    "page": "我的 QC 任务",
+    "route": "/quality/tasks",
+    "id": "C07",
+    "action": "横向滚到表格最后一列，纵向滚到最后一行",
+    "expected": "末列、行操作、分页可达；区分合理的表格局部滚动与整页被撑宽",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261209/table-readonly.json",
+      "../../UIQA-20261214/norm-500/逐项执行台账.md"
+    ],
+    "reason": "已实际横滑 3 张次列表表格，确认 3 次到达末端。详情表格、最后一行的操作及分页没全部验齐。",
+    "verified_scenarios_20261209": {
+      "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
+      "result": "通过",
+      "evidence": "../../UIQA-20261209/逐场景执行台账.md"
+    }
+  },
+  {
+    "batch": "B02",
+    "page": "入仓",
+    "route": "/warehouse/inbound-orders",
+    "id": "C07",
+    "action": "横向滚到表格最后一列，纵向滚到最后一行",
+    "expected": "末列、行操作、分页可达；区分合理的表格局部滚动与整页被撑宽",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261209/table-readonly.json",
+      "../../UIQA-20261210/warehouse-safe/逐项台账.md",
+      "../../UIQA-20261214/norm-500/逐项执行台账.md"
+    ],
+    "reason": "已实际横滑 3 张次列表表格，确认 3 次到达末端。详情表格、最后一行的操作及分页没全部验齐。",
+    "verified_scenarios_20261209": {
+      "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
+      "result": "通过",
+      "evidence": "../../UIQA-20261209/逐场景执行台账.md"
+    }
+  },
+  {
+    "batch": "B02",
+    "page": "入库计划",
+    "route": "/warehouse/inbound-plans",
+    "id": "C07",
+    "action": "横向滚到表格最后一列，纵向滚到最后一行",
+    "expected": "末列、行操作、分页可达；区分合理的表格局部滚动与整页被撑宽",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261209/table-readonly.json",
+      "../../UIQA-20261214/batch-500/逐项执行台账.md",
+      "../../UIQA-20261214/norm-500/逐项执行台账.md"
+    ],
+    "reason": "已实际横滑 2 张次列表表格，确认 2 次到达末端。详情表格、最后一行的操作及分页没全部验齐。",
+    "verified_scenarios_20261209": {
+      "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
+      "result": "通过",
+      "evidence": "../../UIQA-20261209/逐场景执行台账.md"
+    }
+  },
+  {
+    "batch": "B02",
+    "page": "出库计划",
+    "route": "/warehouse/outbound-plans",
+    "id": "C07",
+    "action": "横向滚到表格最后一列，纵向滚到最后一行",
+    "expected": "末列、行操作、分页可达；区分合理的表格局部滚动与整页被撑宽",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261209/table-readonly.json",
+      "../../UIQA-20261214/batch-500/逐项执行台账.md",
+      "../../UIQA-20261214/norm-500/逐项执行台账.md"
+    ],
+    "reason": "已实际横滑 2 张次列表表格，确认 2 次到达末端。详情表格、最后一行的操作及分页没全部验齐。",
+    "verified_scenarios_20261209": {
+      "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
+      "result": "通过",
+      "evidence": "../../UIQA-20261209/逐场景执行台账.md"
+    }
+  },
+  {
+    "batch": "B02",
+    "page": "货物出库",
+    "route": "/warehouse/outbound-orders",
+    "id": "C07",
+    "action": "横向滚到表格最后一列，纵向滚到最后一行",
+    "expected": "末列、行操作、分页可达；区分合理的表格局部滚动与整页被撑宽",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261209/table-readonly.json",
+      "../../UIQA-20261210/warehouse-safe/逐项台账.md",
+      "../../UIQA-20261214/norm-500/逐项执行台账.md"
+    ],
+    "reason": "已实际横滑 3 张次列表表格，确认 3 次到达末端。详情表格、最后一行的操作及分页没全部验齐。",
+    "verified_scenarios_20261209": {
+      "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
+      "result": "通过",
+      "evidence": "../../UIQA-20261209/逐场景执行台账.md"
+    }
+  },
+  {
+    "batch": "B02",
+    "page": "库存盘点",
+    "route": "/warehouse/stocktakes",
+    "id": "C07",
+    "action": "横向滚到表格最后一列，纵向滚到最后一行",
+    "expected": "末列、行操作、分页可达；区分合理的表格局部滚动与整页被撑宽",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261209/table-readonly.json",
+      "../../UIQA-20261210/warehouse-safe/逐项台账.md",
+      "../../UIQA-20261214/norm-500/逐项执行台账.md"
+    ],
+    "reason": "已实际横滑 2 张次列表表格，确认 2 次到达末端。详情表格、最后一行的操作及分页没全部验齐。",
+    "verified_scenarios_20261209": {
+      "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
+      "result": "通过",
+      "evidence": "../../UIQA-20261209/逐场景执行台账.md"
+    }
+  },
+  {
+    "batch": "B03",
+    "page": "工作台",
+    "route": "/",
+    "id": "C07",
+    "action": "横向滚到表格最后一列，纵向滚到最后一行",
+    "expected": "末列、行操作、分页可达；区分合理的表格局部滚动与整页被撑宽",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261214/norm-500/逐项执行台账.md"
+    ],
+    "reason": "已实际横滑 0 张次列表表格，确认 0 次到达末端。详情表格、最后一行的操作及分页没全部验齐。"
+  },
+  {
+    "batch": "B03",
+    "page": "收款管理",
+    "route": "/finance/receipts",
+    "id": "C07",
+    "action": "横向滚到表格最后一列，纵向滚到最后一行",
+    "expected": "末列、行操作、分页可达；区分合理的表格局部滚动与整页被撑宽",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261214/norm-500/逐项执行台账.md"
+    ],
+    "reason": "已实际横滑 4 张次列表表格，确认 4 次到达末端。详情表格、最后一行的操作及分页没全部验齐。"
+  },
+  {
+    "batch": "B03",
+    "page": "付款管理",
+    "route": "/finance/payments",
+    "id": "C07",
+    "action": "横向滚到表格最后一列，纵向滚到最后一行",
+    "expected": "末列、行操作、分页可达；区分合理的表格局部滚动与整页被撑宽",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261214/norm-500/逐项执行台账.md"
+    ],
+    "reason": "已实际横滑 2 张次列表表格，确认 2 次到达末端。详情表格、最后一行的操作及分页没全部验齐。"
+  },
+  {
+    "batch": "B03",
+    "page": "付费管理",
+    "route": "/finance/fees",
+    "id": "C07",
+    "action": "横向滚到表格最后一列，纵向滚到最后一行",
+    "expected": "末列、行操作、分页可达；区分合理的表格局部滚动与整页被撑宽",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261214/norm-500/逐项执行台账.md"
+    ],
+    "reason": "已实际横滑 2 张次列表表格，确认 2 次到达末端。详情表格、最后一行的操作及分页没全部验齐。"
+  },
+  {
+    "batch": "B03",
+    "page": "核销退税",
+    "route": "/finance/tax",
+    "id": "C07",
+    "action": "横向滚到表格最后一列，纵向滚到最后一行",
+    "expected": "末列、行操作、分页可达；区分合理的表格局部滚动与整页被撑宽",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261214/norm-500/逐项执行台账.md"
+    ],
+    "reason": "已实际横滑 2 张次列表表格，确认 2 次到达末端。详情表格、最后一行的操作及分页没全部验齐。"
+  },
+  {
+    "batch": "B03",
+    "page": "杂费管理",
+    "route": "/finance/misc",
+    "id": "C07",
+    "action": "横向滚到表格最后一列，纵向滚到最后一行",
+    "expected": "末列、行操作、分页可达；区分合理的表格局部滚动与整页被撑宽",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261214/norm-500/逐项执行台账.md"
+    ],
+    "reason": "已实际横滑 2 张次列表表格，确认 2 次到达末端。详情表格、最后一行的操作及分页没全部验齐。"
+  },
+  {
+    "batch": "B03",
+    "page": "结算核算",
+    "route": "/finance/settlement",
+    "id": "C07",
+    "action": "横向滚到表格最后一列，纵向滚到最后一行",
+    "expected": "末列、行操作、分页可达；区分合理的表格局部滚动与整页被撑宽",
+    "result": "未测",
+    "evidence": [
+      "readonly/profit-consistency.json",
+      "readonly/profit-scope-reverify.json",
+      "../../UIQA-20261214/norm-500/逐项执行台账.md"
+    ],
+    "reason": "已实际横滑 5 张次列表表格，确认 5 次到达末端。详情表格、最后一行的操作及分页没全部验齐。"
+  },
+  {
+    "batch": "B03",
+    "page": "报销管理",
+    "route": "/finance/reimbursements",
+    "id": "C07",
+    "action": "横向滚到表格最后一列，纵向滚到最后一行",
+    "expected": "末列、行操作、分页可达；区分合理的表格局部滚动与整页被撑宽",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261214/norm-500/逐项执行台账.md"
+    ],
+    "reason": "已实际横滑 1 张次列表表格，确认 1 次到达末端。详情表格、最后一行的操作及分页没全部验齐。"
+  },
+  {
+    "batch": "B03",
+    "page": "口岸数据",
+    "route": "/finance/port-data",
+    "id": "C07",
+    "action": "横向滚到表格最后一列，纵向滚到最后一行",
+    "expected": "末列、行操作、分页可达；区分合理的表格局部滚动与整页被撑宽",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261214/norm-500/逐项执行台账.md"
+    ],
+    "reason": "已实际横滑 3 张次列表表格，确认 3 次到达末端。详情表格、最后一行的操作及分页没全部验齐。"
+  },
+  {
+    "batch": "B03",
+    "page": "组织管理",
+    "route": "/organization/users",
+    "id": "C07",
+    "action": "横向滚到表格最后一列，纵向滚到最后一行",
+    "expected": "末列、行操作、分页可达；区分合理的表格局部滚动与整页被撑宽",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261214/norm-500/逐项执行台账.md"
+    ],
+    "reason": "已实际横滑 0 张次列表表格，确认 0 次到达末端。详情表格、最后一行的操作及分页没全部验齐。"
+  },
+  {
+    "batch": "B03",
+    "page": "MCP 接入",
+    "route": "/system/mcp",
+    "id": "C07",
+    "action": "横向滚到表格最后一列，纵向滚到最后一行",
+    "expected": "末列、行操作、分页可达；区分合理的表格局部滚动与整页被撑宽",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261214/norm-500/逐项执行台账.md"
+    ],
+    "reason": "已实际横滑 0 张次列表表格，确认 0 次到达末端。详情表格、最后一行的操作及分页没全部验齐。"
+  },
+  {
+    "batch": "B03",
+    "page": "待办工作区",
+    "route": "/workspace/todos",
+    "id": "C07",
+    "action": "横向滚到表格最后一列，纵向滚到最后一行",
+    "expected": "末列、行操作、分页可达；区分合理的表格局部滚动与整页被撑宽",
+    "result": "未测",
+    "evidence": [
+      "system-pass/workspace-pages.json",
+      "../../UIQA-20261214/norm-500/逐项执行台账.md"
+    ],
+    "reason": "已实际横滑 2 张次列表表格，确认 2 次到达末端。详情表格、最后一行的操作及分页没全部验齐。"
+  },
+  {
+    "batch": "B03",
+    "page": "日程工作区",
+    "route": "/workspace/schedules",
+    "id": "C07",
+    "action": "横向滚到表格最后一列，纵向滚到最后一行",
+    "expected": "末列、行操作、分页可达；区分合理的表格局部滚动与整页被撑宽",
+    "result": "未测",
+    "evidence": [
+      "system-pass/workspace-pages.json",
+      "../../UIQA-20261214/norm-500/逐项执行台账.md"
+    ],
+    "reason": "已实际横滑 0 张次列表表格，确认 0 次到达末端。详情表格、最后一行的操作及分页没全部验齐。"
+  },
+  {
+    "batch": "B03",
+    "page": "消息工作区",
+    "route": "/workspace/notifications",
+    "id": "C07",
+    "action": "横向滚到表格最后一列，纵向滚到最后一行",
+    "expected": "末列、行操作、分页可达；区分合理的表格局部滚动与整页被撑宽",
+    "result": "未测",
+    "evidence": [
+      "system-pass/workspace-pages.json",
+      "../../UIQA-20261214/norm-500/逐项执行台账.md"
+    ],
+    "reason": "已实际横滑 0 张次列表表格，确认 0 次到达末端。详情表格、最后一行的操作及分页没全部验齐。"
+  },
+  {
+    "batch": "B01",
+    "page": "商品资料",
+    "route": "/masterdata/products",
+    "id": "C08",
+    "action": "点击不同状态记录的编号/查看入口",
+    "expected": "进入正确对象；已完成状态也保留允许的查看入口，不只有空操作列",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B01",
+    "page": "供应商资料",
+    "route": "/masterdata/suppliers",
+    "id": "C08",
+    "action": "点击不同状态记录的编号/查看入口",
+    "expected": "进入正确对象；已完成状态也保留允许的查看入口，不只有空操作列",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B01",
+    "page": "客户资料",
+    "route": "/masterdata/customers",
+    "id": "C08",
+    "action": "点击不同状态记录的编号/查看入口",
+    "expected": "进入正确对象；已完成状态也保留允许的查看入口，不只有空操作列",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B01",
+    "page": "合作伙伴",
+    "route": "/masterdata/partners",
+    "id": "C08",
+    "action": "点击不同状态记录的编号/查看入口",
+    "expected": "进入正确对象；已完成状态也保留允许的查看入口，不只有空操作列",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B01",
+    "page": "单证资料",
+    "route": "/masterdata/document-parties",
+    "id": "C08",
+    "action": "点击不同状态记录的编号/查看入口",
+    "expected": "进入正确对象；已完成状态也保留允许的查看入口，不只有空操作列",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B01",
+    "page": "出口合同",
+    "route": "/sales/contracts",
+    "id": "C08",
+    "action": "点击不同状态记录的编号/查看入口",
+    "expected": "进入正确对象；已完成状态也保留允许的查看入口，不只有空操作列",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B01",
+    "page": "采购合同",
+    "route": "/purchase/contracts",
+    "id": "C08",
+    "action": "点击不同状态记录的编号/查看入口",
+    "expected": "进入正确对象；已完成状态也保留允许的查看入口，不只有空操作列",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B01",
+    "page": "出口报价",
+    "route": "/sales/quotations",
+    "id": "C08",
+    "action": "点击不同状态记录的编号/查看入口",
+    "expected": "进入正确对象；已完成状态也保留允许的查看入口，不只有空操作列",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B01",
+    "page": "出货明细",
+    "route": "/sales/shipments",
+    "id": "C08",
+    "action": "点击不同状态记录的编号/查看入口",
+    "expected": "进入正确对象；已完成状态也保留允许的查看入口，不只有空操作列",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B01",
+    "page": "采购询价",
+    "route": "/purchase/inquiries",
+    "id": "C08",
+    "action": "点击不同状态记录的编号/查看入口",
+    "expected": "进入正确对象；已完成状态也保留允许的查看入口，不只有空操作列",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B01",
+    "page": "开票通知",
+    "route": "/purchase/invoice-notices",
+    "id": "C08",
+    "action": "点击不同状态记录的编号/查看入口",
+    "expected": "进入正确对象；已完成状态也保留允许的查看入口，不只有空操作列",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B02",
+    "page": "QC 中心",
+    "route": "/quality/inspections",
+    "id": "C08",
+    "action": "点击不同状态记录的编号/查看入口",
+    "expected": "进入正确对象；已完成状态也保留允许的查看入口，不只有空操作列",
+    "result": "未测",
+    "evidence": [
+      "continuation/menu-reverify.json",
+      "continuation/detail-consistency.json"
+    ],
+    "reason": "当前可见记录查看通过；各列表缺少其他状态样本，未创建或改状态补数"
+  },
+  {
+    "batch": "B02",
+    "page": "我的 QC 任务",
+    "route": "/quality/tasks",
+    "id": "C08",
+    "action": "点击不同状态记录的编号/查看入口",
+    "expected": "进入正确对象；已完成状态也保留允许的查看入口，不只有空操作列",
+    "result": "未测",
+    "evidence": [
+      "continuation/menu-reverify.json",
+      "continuation/detail-consistency.json"
+    ],
+    "reason": "当前可见记录查看通过；各列表缺少其他状态样本，未创建或改状态补数"
+  },
+  {
+    "batch": "B02",
+    "page": "跟单中心",
+    "route": "/purchase/followup",
+    "id": "C08",
+    "action": "点击不同状态记录的编号/查看入口",
+    "expected": "进入正确对象；已完成状态也保留允许的查看入口，不只有空操作列",
+    "result": "未测",
+    "evidence": [
+      "continuation/menu-reverify.json",
+      "continuation/detail-consistency.json"
+    ],
+    "reason": "当前可见记录查看通过；各列表缺少其他状态样本，未创建或改状态补数"
+  },
+  {
+    "batch": "B02",
+    "page": "样品登记",
+    "route": "/sample/records",
+    "id": "C08",
+    "action": "点击不同状态记录的编号/查看入口",
+    "expected": "进入正确对象；已完成状态也保留允许的查看入口，不只有空操作列",
+    "result": "未测",
+    "evidence": [
+      "continuation/menu-reverify.json",
+      "continuation/detail-consistency.json"
+    ],
+    "reason": "当前可见记录查看通过；各列表缺少其他状态样本，未创建或改状态补数"
+  },
+  {
+    "batch": "B02",
+    "page": "打样管理",
+    "route": "/sample/requests",
+    "id": "C08",
+    "action": "点击不同状态记录的编号/查看入口",
+    "expected": "进入正确对象；已完成状态也保留允许的查看入口，不只有空操作列",
+    "result": "未测",
+    "evidence": [
+      "continuation/menu-reverify.json",
+      "continuation/detail-consistency.json"
+    ],
+    "reason": "当前可见记录查看通过；各列表缺少其他状态样本，未创建或改状态补数"
+  },
+  {
+    "batch": "B02",
+    "page": "寄样管理",
+    "route": "/sample/deliveries",
+    "id": "C08",
+    "action": "点击不同状态记录的编号/查看入口",
+    "expected": "进入正确对象；已完成状态也保留允许的查看入口，不只有空操作列",
+    "result": "未测",
+    "evidence": [
+      "continuation/menu-reverify.json",
+      "continuation/detail-consistency.json"
+    ],
+    "reason": "当前可见记录查看通过；各列表缺少其他状态样本，未创建或改状态补数"
+  },
+  {
+    "batch": "B02",
+    "page": "入仓",
+    "route": "/warehouse/inbound-orders",
+    "id": "C08",
+    "action": "点击不同状态记录的编号/查看入口",
+    "expected": "进入正确对象；已完成状态也保留允许的查看入口，不只有空操作列",
+    "result": "未测",
+    "evidence": [
+      "continuation/menu-reverify.json",
+      "continuation/detail-consistency.json"
+    ],
+    "reason": "当前可见记录查看通过；各列表缺少其他状态样本，未创建或改状态补数"
+  },
+  {
+    "batch": "B02",
+    "page": "入库计划",
+    "route": "/warehouse/inbound-plans",
+    "id": "C08",
+    "action": "点击不同状态记录的编号/查看入口",
+    "expected": "进入正确对象；已完成状态也保留允许的查看入口，不只有空操作列",
+    "result": "未测",
+    "evidence": [
+      "continuation/menu-reverify.json",
+      "continuation/detail-consistency.json",
+      "../../UIQA-20261214/batch-500/逐项执行台账.md"
+    ],
+    "reason": "当前可见记录查看通过；各列表缺少其他状态样本，未创建或改状态补数 2026-12-14 增补部分场景证据，整项其余状态待验收。"
+  },
+  {
+    "batch": "B02",
+    "page": "出库计划",
+    "route": "/warehouse/outbound-plans",
+    "id": "C08",
+    "action": "点击不同状态记录的编号/查看入口",
+    "expected": "进入正确对象；已完成状态也保留允许的查看入口，不只有空操作列",
+    "result": "未测",
+    "evidence": [
+      "continuation/menu-reverify.json",
+      "continuation/detail-consistency.json",
+      "../../UIQA-20261214/batch-500/逐项执行台账.md"
+    ],
+    "reason": "当前可见记录查看通过；各列表缺少其他状态样本，未创建或改状态补数 2026-12-14 增补部分场景证据，整项其余状态待验收。"
+  },
+  {
+    "batch": "B02",
+    "page": "货物出库",
+    "route": "/warehouse/outbound-orders",
+    "id": "C08",
+    "action": "点击不同状态记录的编号/查看入口",
+    "expected": "进入正确对象；已完成状态也保留允许的查看入口，不只有空操作列",
+    "result": "未测",
+    "evidence": [
+      "continuation/menu-reverify.json",
+      "continuation/detail-consistency.json"
+    ],
+    "reason": "当前可见记录查看通过；各列表缺少其他状态样本，未创建或改状态补数"
+  },
+  {
+    "batch": "B02",
+    "page": "库存盘点",
+    "route": "/warehouse/stocktakes",
+    "id": "C08",
+    "action": "点击不同状态记录的编号/查看入口",
+    "expected": "进入正确对象；已完成状态也保留允许的查看入口，不只有空操作列",
+    "result": "未测",
+    "evidence": [
+      "continuation/menu-reverify.json",
+      "continuation/detail-consistency.json"
+    ],
+    "reason": "当前可见记录查看通过；各列表缺少其他状态样本，未创建或改状态补数"
+  },
+  {
+    "batch": "B03",
+    "page": "工作台",
+    "route": "/",
+    "id": "C08",
+    "action": "点击不同状态记录的编号/查看入口",
+    "expected": "进入正确对象；已完成状态也保留允许的查看入口，不只有空操作列",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "收款管理",
+    "route": "/finance/receipts",
+    "id": "C08",
+    "action": "点击不同状态记录的编号/查看入口",
+    "expected": "进入正确对象；已完成状态也保留允许的查看入口，不只有空操作列",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "付款管理",
+    "route": "/finance/payments",
+    "id": "C08",
+    "action": "点击不同状态记录的编号/查看入口",
+    "expected": "进入正确对象；已完成状态也保留允许的查看入口，不只有空操作列",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "付费管理",
+    "route": "/finance/fees",
+    "id": "C08",
+    "action": "点击不同状态记录的编号/查看入口",
+    "expected": "进入正确对象；已完成状态也保留允许的查看入口，不只有空操作列",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "核销退税",
+    "route": "/finance/tax",
+    "id": "C08",
+    "action": "点击不同状态记录的编号/查看入口",
+    "expected": "进入正确对象；已完成状态也保留允许的查看入口，不只有空操作列",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "杂费管理",
+    "route": "/finance/misc",
+    "id": "C08",
+    "action": "点击不同状态记录的编号/查看入口",
+    "expected": "进入正确对象；已完成状态也保留允许的查看入口，不只有空操作列",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "结算核算",
+    "route": "/finance/settlement",
+    "id": "C08",
+    "action": "点击不同状态记录的编号/查看入口",
+    "expected": "进入正确对象；已完成状态也保留允许的查看入口，不只有空操作列",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "报销管理",
+    "route": "/finance/reimbursements",
+    "id": "C08",
+    "action": "点击不同状态记录的编号/查看入口",
+    "expected": "进入正确对象；已完成状态也保留允许的查看入口，不只有空操作列",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "口岸数据",
+    "route": "/finance/port-data",
+    "id": "C08",
+    "action": "点击不同状态记录的编号/查看入口",
+    "expected": "进入正确对象；已完成状态也保留允许的查看入口，不只有空操作列",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "财务报表",
+    "route": "/finance/reports",
+    "id": "C08",
+    "action": "点击不同状态记录的编号/查看入口",
+    "expected": "进入正确对象；已完成状态也保留允许的查看入口，不只有空操作列",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261209/concentrated/reports.json",
+      "../../UIQA-20261209/concentrated/final-shared.json",
+      "../../UIQA-20261209/concentrated/final-colors.json",
+      "../../UIQA-20261209/concentrated/csv-verification.json",
+      "../../UIQA-20261209/concentrated/delivery.json",
+      "../../UIQA-20261209/concentrated/contrast-results.json"
+    ],
+    "reason": "已审批出口/采购详情及客户下钻已操作；草稿、待审批等其他状态未齐，业务员/月度下钻尚未接入，不按通过处理。",
+    "history": [
+      {
+        "run": "20261209-concentrated-before",
+        "result": "未测",
+        "reason": "尚未执行",
+        "evidence": []
+      }
+    ]
+  },
+  {
+    "batch": "B03",
+    "page": "老板看板",
+    "route": "/reporting",
+    "id": "C08",
+    "action": "点击不同状态记录的编号/查看入口",
+    "expected": "进入正确对象；已完成状态也保留允许的查看入口，不只有空操作列",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261209/concentrated/reporting.json",
+      "../../UIQA-20261209/concentrated/reporting-initial-empty.json",
+      "../../UIQA-20261209/concentrated/final-colors.json",
+      "../../UIQA-20261209/concentrated/delivery.json",
+      "../../UIQA-20261209/concentrated/contrast-results.json"
+    ],
+    "reason": "已审批出口/采购详情及客户下钻已操作；草稿、待审批等其他状态未齐，业务员/月度下钻尚未接入，不按通过处理。",
+    "history": [
+      {
+        "run": "20261209-concentrated-before",
+        "result": "未测",
+        "reason": "尚未执行",
+        "evidence": []
+      }
+    ]
+  },
+  {
+    "batch": "B03",
+    "page": "组织管理",
+    "route": "/organization/users",
+    "id": "C08",
+    "action": "点击不同状态记录的编号/查看入口",
+    "expected": "进入正确对象；已完成状态也保留允许的查看入口，不只有空操作列",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "MCP 接入",
+    "route": "/system/mcp",
+    "id": "C08",
+    "action": "点击不同状态记录的编号/查看入口",
+    "expected": "进入正确对象；已完成状态也保留允许的查看入口，不只有空操作列",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "待办工作区",
+    "route": "/workspace/todos",
+    "id": "C08",
+    "action": "点击不同状态记录的编号/查看入口",
+    "expected": "进入正确对象；已完成状态也保留允许的查看入口，不只有空操作列",
+    "result": "未测",
+    "evidence": [
+      "system-pass/workspace-pages.json"
+    ],
+    "reason": "三档从工作台真实入口进入并滚到页末，已记录当前内容；其余适用控件/数据/权限状态尚未逐项核验，不以页面打开代替验收。"
+  },
+  {
+    "batch": "B03",
+    "page": "日程工作区",
+    "route": "/workspace/schedules",
+    "id": "C08",
+    "action": "点击不同状态记录的编号/查看入口",
+    "expected": "进入正确对象；已完成状态也保留允许的查看入口，不只有空操作列",
+    "result": "未测",
+    "evidence": [
+      "system-pass/workspace-pages.json"
+    ],
+    "reason": "三档从工作台真实入口进入并滚到页末，已记录当前内容；其余适用控件/数据/权限状态尚未逐项核验，不以页面打开代替验收。"
+  },
+  {
+    "batch": "B03",
+    "page": "消息工作区",
+    "route": "/workspace/notifications",
+    "id": "C08",
+    "action": "点击不同状态记录的编号/查看入口",
+    "expected": "进入正确对象；已完成状态也保留允许的查看入口，不只有空操作列",
+    "result": "未测",
+    "evidence": [
+      "system-pass/workspace-pages.json"
+    ],
+    "reason": "三档从工作台真实入口进入并滚到页末，已记录当前内容；其余适用控件/数据/权限状态尚未逐项核验，不以页面打开代替验收。"
+  },
+  {
+    "batch": "B01",
+    "page": "商品资料",
+    "route": "/masterdata/products",
+    "id": "C03",
+    "action": "打开下拉、搜索选择、选中、点击外部",
+    "expected": "选项可读可选；选中值保留；关联字段正确回填；没有残留空白标签或浮层遮挡",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261210/selectors/逐项台账.md"
+    ],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B01",
+    "page": "供应商资料",
+    "route": "/masterdata/suppliers",
+    "id": "C03",
+    "action": "打开下拉、搜索选择、选中、点击外部",
+    "expected": "选项可读可选；选中值保留；关联字段正确回填；没有残留空白标签或浮层遮挡",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261210/selectors/逐项台账.md"
+    ],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B01",
+    "page": "客户资料",
+    "route": "/masterdata/customers",
+    "id": "C03",
+    "action": "打开下拉、搜索选择、选中、点击外部",
+    "expected": "选项可读可选；选中值保留；关联字段正确回填；没有残留空白标签或浮层遮挡",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261210/selectors/逐项台账.md"
+    ],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B01",
+    "page": "合作伙伴",
+    "route": "/masterdata/partners",
+    "id": "C03",
+    "action": "打开下拉、搜索选择、选中、点击外部",
+    "expected": "选项可读可选；选中值保留；关联字段正确回填；没有残留空白标签或浮层遮挡",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261210/selectors/逐项台账.md"
+    ],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B01",
+    "page": "单证资料",
+    "route": "/masterdata/document-parties",
+    "id": "C03",
+    "action": "打开下拉、搜索选择、选中、点击外部",
+    "expected": "选项可读可选；选中值保留；关联字段正确回填；没有残留空白标签或浮层遮挡",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261210/selectors/逐项台账.md"
+    ],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B01",
+    "page": "出口合同",
+    "route": "/sales/contracts",
+    "id": "C03",
+    "action": "打开下拉、搜索选择、选中、点击外部",
+    "expected": "选项可读可选；选中值保留；关联字段正确回填；没有残留空白标签或浮层遮挡",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B01",
+    "page": "采购合同",
+    "route": "/purchase/contracts",
+    "id": "C03",
+    "action": "打开下拉、搜索选择、选中、点击外部",
+    "expected": "选项可读可选；选中值保留；关联字段正确回填；没有残留空白标签或浮层遮挡",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B01",
+    "page": "出口报价",
+    "route": "/sales/quotations",
+    "id": "C03",
+    "action": "打开下拉、搜索选择、选中、点击外部",
+    "expected": "选项可读可选；选中值保留；关联字段正确回填；没有残留空白标签或浮层遮挡",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B01",
+    "page": "出货明细",
+    "route": "/sales/shipments",
+    "id": "C03",
+    "action": "打开下拉、搜索选择、选中、点击外部",
+    "expected": "选项可读可选；选中值保留；关联字段正确回填；没有残留空白标签或浮层遮挡",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B01",
+    "page": "采购询价",
+    "route": "/purchase/inquiries",
+    "id": "C03",
+    "action": "打开下拉、搜索选择、选中、点击外部",
+    "expected": "选项可读可选；选中值保留；关联字段正确回填；没有残留空白标签或浮层遮挡",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B01",
+    "page": "开票通知",
+    "route": "/purchase/invoice-notices",
+    "id": "C03",
+    "action": "打开下拉、搜索选择、选中、点击外部",
+    "expected": "选项可读可选；选中值保留；关联字段正确回填；没有残留空白标签或浮层遮挡",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B02",
+    "page": "QC 中心",
+    "route": "/quality/inspections",
+    "id": "C03",
+    "action": "打开下拉、搜索选择、选中、点击外部",
+    "expected": "选项可读可选；选中值保留；关联字段正确回填；没有残留空白标签或浮层遮挡",
+    "result": "未测",
+    "evidence": [
+      "continuation/business-filters-reverify.json",
+      "continuation/status-filters.json",
+      "continuation/remote-select-error-reverify.json"
+    ],
+    "reason": "已完成部分列表选择器；当前页其余筛选组合尚未补齐实测。"
+  },
+  {
+    "batch": "B02",
+    "page": "入仓",
+    "route": "/warehouse/inbound-orders",
+    "id": "C03",
+    "action": "打开下拉、搜索选择、选中、点击外部",
+    "expected": "选项可读可选；选中值保留；关联字段正确回填；没有残留空白标签或浮层遮挡",
+    "result": "未测",
+    "evidence": [
+      "continuation/business-filters-reverify.json",
+      "continuation/status-filters.json",
+      "continuation/remote-select-error-reverify.json"
+    ],
+    "reason": "已完成部分列表选择器；当前页其余筛选组合尚未补齐实测。"
+  },
+  {
+    "batch": "B02",
+    "page": "入库计划",
+    "route": "/warehouse/inbound-plans",
+    "id": "C03",
+    "action": "打开下拉、搜索选择、选中、点击外部",
+    "expected": "选项可读可选；选中值保留；关联字段正确回填；没有残留空白标签或浮层遮挡",
+    "result": "未测",
+    "evidence": [
+      "continuation/business-filters-reverify.json",
+      "continuation/status-filters.json",
+      "continuation/remote-select-error-reverify.json"
+    ],
+    "reason": "已完成部分列表选择器；当前页其余筛选组合尚未补齐实测。"
+  },
+  {
+    "batch": "B03",
+    "page": "工作台",
+    "route": "/",
+    "id": "C03",
+    "action": "打开下拉、搜索选择、选中、点击外部",
+    "expected": "选项可读可选；选中值保留；关联字段正确回填；没有残留空白标签或浮层遮挡",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "收款管理",
+    "route": "/finance/receipts",
+    "id": "C03",
+    "action": "打开下拉、搜索选择、选中、点击外部",
+    "expected": "选项可读可选；选中值保留；关联字段正确回填；没有残留空白标签或浮层遮挡",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "付款管理",
+    "route": "/finance/payments",
+    "id": "C03",
+    "action": "打开下拉、搜索选择、选中、点击外部",
+    "expected": "选项可读可选；选中值保留；关联字段正确回填；没有残留空白标签或浮层遮挡",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "付费管理",
+    "route": "/finance/fees",
+    "id": "C03",
+    "action": "打开下拉、搜索选择、选中、点击外部",
+    "expected": "选项可读可选；选中值保留；关联字段正确回填；没有残留空白标签或浮层遮挡",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "核销退税",
+    "route": "/finance/tax",
+    "id": "C03",
+    "action": "打开下拉、搜索选择、选中、点击外部",
+    "expected": "选项可读可选；选中值保留；关联字段正确回填；没有残留空白标签或浮层遮挡",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "杂费管理",
+    "route": "/finance/misc",
+    "id": "C03",
+    "action": "打开下拉、搜索选择、选中、点击外部",
+    "expected": "选项可读可选；选中值保留；关联字段正确回填；没有残留空白标签或浮层遮挡",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "结算核算",
+    "route": "/finance/settlement",
+    "id": "C03",
+    "action": "打开下拉、搜索选择、选中、点击外部",
+    "expected": "选项可读可选；选中值保留；关联字段正确回填；没有残留空白标签或浮层遮挡",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "报销管理",
+    "route": "/finance/reimbursements",
+    "id": "C03",
+    "action": "打开下拉、搜索选择、选中、点击外部",
+    "expected": "选项可读可选；选中值保留；关联字段正确回填；没有残留空白标签或浮层遮挡",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "口岸数据",
+    "route": "/finance/port-data",
+    "id": "C03",
+    "action": "打开下拉、搜索选择、选中、点击外部",
+    "expected": "选项可读可选；选中值保留；关联字段正确回填；没有残留空白标签或浮层遮挡",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "财务报表",
+    "route": "/finance/reports",
+    "id": "C03",
+    "action": "打开下拉、搜索选择、选中、点击外部",
+    "expected": "选项可读可选；选中值保留；关联字段正确回填；没有残留空白标签或浮层遮挡",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261209/concentrated/reports.json",
+      "../../UIQA-20261209/concentrated/final-shared.json",
+      "../../UIQA-20261209/concentrated/final-colors.json",
+      "../../UIQA-20261209/concentrated/csv-verification.json",
+      "../../UIQA-20261209/concentrated/delivery.json",
+      "../../UIQA-20261209/concentrated/contrast-results.json"
+    ],
+    "reason": "尚未遍历全部选择器的无匹配、读取失败、选中、清空与键盘状态。",
+    "history": [
+      {
+        "run": "20261209-concentrated-before",
+        "result": "未测",
+        "reason": "尚未执行",
+        "evidence": []
+      }
+    ]
+  },
+  {
+    "batch": "B03",
+    "page": "老板看板",
+    "route": "/reporting",
+    "id": "C03",
+    "action": "打开下拉、搜索选择、选中、点击外部",
+    "expected": "选项可读可选；选中值保留；关联字段正确回填；没有残留空白标签或浮层遮挡",
+    "result": "未测",
+    "evidence": [
+      "readonly/customer-drill-scroll-fixed.json",
+      "readonly/browser-back-scroll.json",
+      "../../UIQA-20261209/concentrated/reporting.json",
+      "../../UIQA-20261209/concentrated/reporting-initial-empty.json",
+      "../../UIQA-20261209/concentrated/final-colors.json",
+      "../../UIQA-20261209/concentrated/delivery.json",
+      "../../UIQA-20261209/concentrated/contrast-results.json"
+    ],
+    "reason": "尚未遍历全部选择器的无匹配、读取失败、选中、清空与键盘状态。",
+    "history": [
+      {
+        "run": "20261209-concentrated-before",
+        "result": "未测",
+        "reason": "客户下钻、刷新、另一客户无匹配与清空三档已测；浏览器历史返回另有手机记录。其余统计筛选、合同/业务员/月度下钻及控件状态不自动通过。",
+        "evidence": [
+          "readonly/customer-drill-scroll-fixed.json",
+          "readonly/browser-back-scroll.json"
+        ]
+      }
+    ]
+  },
+  {
+    "batch": "B03",
+    "page": "组织管理",
+    "route": "/organization/users",
+    "id": "C03",
+    "action": "打开下拉、搜索选择、选中、点击外部",
+    "expected": "选项可读可选；选中值保留；关联字段正确回填；没有残留空白标签或浮层遮挡",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "MCP 接入",
+    "route": "/system/mcp",
+    "id": "C03",
+    "action": "打开下拉、搜索选择、选中、点击外部",
+    "expected": "选项可读可选；选中值保留；关联字段正确回填；没有残留空白标签或浮层遮挡",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "审计日志",
+    "route": "/system/audit-logs",
+    "id": "C03",
+    "action": "打开下拉、搜索选择、选中、点击外部",
+    "expected": "选项可读可选；选中值保留；关联字段正确回填；没有残留空白标签或浮层遮挡",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261209/concentrated/audit.json",
+      "../../UIQA-20261209/concentrated/final-shared.json",
+      "../../UIQA-20261209/concentrated/final-colors.json",
+      "../../UIQA-20261209/concentrated/csv-verification.json",
+      "../../UIQA-20261209/concentrated/delivery.json",
+      "../../UIQA-20261209/concentrated/contrast-results.json"
+    ],
+    "reason": "尚未遍历全部选择器的无匹配、读取失败、选中、清空与键盘状态。",
+    "history": [
+      {
+        "run": "20261209-concentrated-before",
+        "result": "未测",
+        "reason": "尚未执行",
+        "evidence": []
+      }
+    ]
+  },
+  {
+    "batch": "B03",
+    "page": "待办工作区",
+    "route": "/workspace/todos",
+    "id": "C03",
+    "action": "打开下拉、搜索选择、选中、点击外部",
+    "expected": "选项可读可选；选中值保留；关联字段正确回填；没有残留空白标签或浮层遮挡",
+    "result": "未测",
+    "evidence": [
+      "system-pass/workspace-pages.json"
+    ],
+    "reason": "三档从工作台真实入口进入并滚到页末，已记录当前内容；其余适用控件/数据/权限状态尚未逐项核验，不以页面打开代替验收。"
+  },
+  {
+    "batch": "B03",
+    "page": "日程工作区",
+    "route": "/workspace/schedules",
+    "id": "C03",
+    "action": "打开下拉、搜索选择、选中、点击外部",
+    "expected": "选项可读可选；选中值保留；关联字段正确回填；没有残留空白标签或浮层遮挡",
+    "result": "未测",
+    "evidence": [
+      "system-pass/workspace-pages.json"
+    ],
+    "reason": "三档从工作台真实入口进入并滚到页末，已记录当前内容；其余适用控件/数据/权限状态尚未逐项核验，不以页面打开代替验收。"
+  },
+  {
+    "batch": "B03",
+    "page": "消息工作区",
+    "route": "/workspace/notifications",
+    "id": "C03",
+    "action": "打开下拉、搜索选择、选中、点击外部",
+    "expected": "选项可读可选；选中值保留；关联字段正确回填；没有残留空白标签或浮层遮挡",
+    "result": "未测",
+    "evidence": [
+      "system-pass/workspace-pages.json"
+    ],
+    "reason": "三档从工作台真实入口进入并滚到页末，已记录当前内容；其余适用控件/数据/权限状态尚未逐项核验，不以页面打开代替验收。"
+  },
+  {
+    "batch": "B01",
+    "page": "商品资料",
+    "route": "/masterdata/products",
+    "id": "C05",
+    "action": "打开日期、选择、通知、列设置浮层",
+    "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261210/table-controls/逐项台账.md",
+      "../../UIQA-20261214/norm-500/逐项执行台账.md"
+    ],
+    "reason": "已在 3/3 档打开代表性筛选下拉并读取边界。日期、列设置和其他浮层还需逐个验证。"
+  },
+  {
+    "batch": "B01",
+    "page": "供应商资料",
+    "route": "/masterdata/suppliers",
+    "id": "C05",
+    "action": "打开日期、选择、通知、列设置浮层",
+    "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261210/table-controls/逐项台账.md",
+      "../../UIQA-20261214/norm-500/逐项执行台账.md"
+    ],
+    "reason": "已在 0/3 档打开代表性筛选下拉并读取边界。日期、列设置和其他浮层还需逐个验证。"
+  },
+  {
+    "batch": "B01",
+    "page": "客户资料",
+    "route": "/masterdata/customers",
+    "id": "C05",
+    "action": "打开日期、选择、通知、列设置浮层",
+    "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261210/table-controls/逐项台账.md",
+      "../../UIQA-20261214/norm-500/逐项执行台账.md"
+    ],
+    "reason": "已在 0/3 档打开代表性筛选下拉并读取边界。日期、列设置和其他浮层还需逐个验证。"
+  },
+  {
+    "batch": "B01",
+    "page": "合作伙伴",
+    "route": "/masterdata/partners",
+    "id": "C05",
+    "action": "打开日期、选择、通知、列设置浮层",
+    "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261210/table-controls/逐项台账.md",
+      "../../UIQA-20261214/norm-500/逐项执行台账.md"
+    ],
+    "reason": "已在 0/3 档打开代表性筛选下拉并读取边界。日期、列设置和其他浮层还需逐个验证。"
+  },
+  {
+    "batch": "B01",
+    "page": "单证资料",
+    "route": "/masterdata/document-parties",
+    "id": "C05",
+    "action": "打开日期、选择、通知、列设置浮层",
+    "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261210/table-controls/逐项台账.md",
+      "../../UIQA-20261214/norm-500/逐项执行台账.md"
+    ],
+    "reason": "已在 3/3 档打开代表性筛选下拉并读取边界。日期、列设置和其他浮层还需逐个验证。"
+  },
+  {
+    "batch": "B01",
+    "page": "出口合同",
+    "route": "/sales/contracts",
+    "id": "C05",
+    "action": "打开日期、选择、通知、列设置浮层",
+    "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261214/norm-500/逐项执行台账.md"
+    ],
+    "reason": "已在 3/3 档打开代表性筛选下拉并读取边界。日期、列设置和其他浮层还需逐个验证。"
+  },
+  {
+    "batch": "B01",
+    "page": "采购合同",
+    "route": "/purchase/contracts",
+    "id": "C05",
+    "action": "打开日期、选择、通知、列设置浮层",
+    "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261214/norm-500/逐项执行台账.md"
+    ],
+    "reason": "已在 3/3 档打开代表性筛选下拉并读取边界。日期、列设置和其他浮层还需逐个验证。"
+  },
+  {
+    "batch": "B01",
+    "page": "出口报价",
+    "route": "/sales/quotations",
+    "id": "C05",
+    "action": "打开日期、选择、通知、列设置浮层",
+    "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261214/norm-500/逐项执行台账.md"
+    ],
+    "reason": "已在 3/3 档打开代表性筛选下拉并读取边界。日期、列设置和其他浮层还需逐个验证。"
+  },
+  {
+    "batch": "B01",
+    "page": "出货明细",
+    "route": "/sales/shipments",
+    "id": "C05",
+    "action": "打开日期、选择、通知、列设置浮层",
+    "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261214/norm-500/逐项执行台账.md"
+    ],
+    "reason": "已在 3/3 档打开代表性筛选下拉并读取边界。日期、列设置和其他浮层还需逐个验证。"
+  },
+  {
+    "batch": "B01",
+    "page": "采购询价",
+    "route": "/purchase/inquiries",
+    "id": "C05",
+    "action": "打开日期、选择、通知、列设置浮层",
+    "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261214/norm-500/逐项执行台账.md"
+    ],
+    "reason": "已在 3/3 档打开代表性筛选下拉并读取边界。日期、列设置和其他浮层还需逐个验证。"
+  },
+  {
+    "batch": "B01",
+    "page": "开票通知",
+    "route": "/purchase/invoice-notices",
+    "id": "C05",
+    "action": "打开日期、选择、通知、列设置浮层",
+    "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261214/norm-500/逐项执行台账.md"
+    ],
+    "reason": "已在 3/3 档打开代表性筛选下拉并读取边界。日期、列设置和其他浮层还需逐个验证。"
+  },
+  {
+    "batch": "B02",
+    "page": "QC 中心",
+    "route": "/quality/inspections",
+    "id": "C05",
+    "action": "打开日期、选择、通知、列设置浮层",
+    "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261214/norm-500/逐项执行台账.md"
+    ],
+    "reason": "已在 3/3 档打开代表性筛选下拉并读取边界。日期、列设置和其他浮层还需逐个验证。"
+  },
+  {
+    "batch": "B02",
+    "page": "我的 QC 任务",
+    "route": "/quality/tasks",
+    "id": "C05",
+    "action": "打开日期、选择、通知、列设置浮层",
+    "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261214/norm-500/逐项执行台账.md"
+    ],
+    "reason": "已在 3/3 档打开代表性筛选下拉并读取边界。日期、列设置和其他浮层还需逐个验证。"
+  },
+  {
+    "batch": "B02",
+    "page": "跟单中心",
+    "route": "/purchase/followup",
+    "id": "C05",
+    "action": "打开日期、选择、通知、列设置浮层",
+    "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261214/norm-500/逐项执行台账.md"
+    ],
+    "reason": "已在 3/3 档打开代表性筛选下拉并读取边界。日期、列设置和其他浮层还需逐个验证。"
+  },
+  {
+    "batch": "B02",
+    "page": "样品登记",
+    "route": "/sample/records",
+    "id": "C05",
+    "action": "打开日期、选择、通知、列设置浮层",
+    "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261214/norm-500/逐项执行台账.md"
+    ],
+    "reason": "已在 3/3 档打开代表性筛选下拉并读取边界。日期、列设置和其他浮层还需逐个验证。"
+  },
+  {
+    "batch": "B02",
+    "page": "打样管理",
+    "route": "/sample/requests",
+    "id": "C05",
+    "action": "打开日期、选择、通知、列设置浮层",
+    "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261214/norm-500/逐项执行台账.md"
+    ],
+    "reason": "已在 3/3 档打开代表性筛选下拉并读取边界。日期、列设置和其他浮层还需逐个验证。"
+  },
+  {
+    "batch": "B02",
+    "page": "寄样管理",
+    "route": "/sample/deliveries",
+    "id": "C05",
+    "action": "打开日期、选择、通知、列设置浮层",
+    "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261214/norm-500/逐项执行台账.md"
+    ],
+    "reason": "已在 3/3 档打开代表性筛选下拉并读取边界。日期、列设置和其他浮层还需逐个验证。"
+  },
+  {
+    "batch": "B02",
+    "page": "入仓",
+    "route": "/warehouse/inbound-orders",
+    "id": "C05",
+    "action": "打开日期、选择、通知、列设置浮层",
+    "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261214/norm-500/逐项执行台账.md"
+    ],
+    "reason": "已在 3/3 档打开代表性筛选下拉并读取边界。日期、列设置和其他浮层还需逐个验证。"
+  },
+  {
+    "batch": "B02",
+    "page": "入库计划",
+    "route": "/warehouse/inbound-plans",
+    "id": "C05",
+    "action": "打开日期、选择、通知、列设置浮层",
+    "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261214/norm-500/逐项执行台账.md"
+    ],
+    "reason": "已在 3/3 档打开代表性筛选下拉并读取边界。日期、列设置和其他浮层还需逐个验证。"
+  },
+  {
+    "batch": "B02",
+    "page": "出库计划",
+    "route": "/warehouse/outbound-plans",
+    "id": "C05",
+    "action": "打开日期、选择、通知、列设置浮层",
+    "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261214/norm-500/逐项执行台账.md"
+    ],
+    "reason": "已在 3/3 档打开代表性筛选下拉并读取边界。日期、列设置和其他浮层还需逐个验证。"
+  },
+  {
+    "batch": "B02",
+    "page": "货物出库",
+    "route": "/warehouse/outbound-orders",
+    "id": "C05",
+    "action": "打开日期、选择、通知、列设置浮层",
+    "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261214/norm-500/逐项执行台账.md"
+    ],
+    "reason": "已在 3/3 档打开代表性筛选下拉并读取边界。日期、列设置和其他浮层还需逐个验证。"
+  },
+  {
+    "batch": "B02",
+    "page": "库存盘点",
+    "route": "/warehouse/stocktakes",
+    "id": "C05",
+    "action": "打开日期、选择、通知、列设置浮层",
+    "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261214/norm-500/逐项执行台账.md"
+    ],
+    "reason": "已在 0/3 档打开代表性筛选下拉并读取边界。日期、列设置和其他浮层还需逐个验证。"
+  },
+  {
+    "batch": "B03",
+    "page": "工作台",
+    "route": "/",
+    "id": "C05",
+    "action": "打开日期、选择、通知、列设置浮层",
+    "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261214/norm-500/逐项执行台账.md"
+    ],
+    "reason": "已在 0/3 档打开代表性筛选下拉并读取边界。日期、列设置和其他浮层还需逐个验证。"
+  },
+  {
+    "batch": "B03",
+    "page": "收款管理",
+    "route": "/finance/receipts",
+    "id": "C05",
+    "action": "打开日期、选择、通知、列设置浮层",
+    "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261214/norm-500/逐项执行台账.md"
+    ],
+    "reason": "已在 3/3 档打开代表性筛选下拉并读取边界。日期、列设置和其他浮层还需逐个验证。"
+  },
+  {
+    "batch": "B03",
+    "page": "付款管理",
+    "route": "/finance/payments",
+    "id": "C05",
+    "action": "打开日期、选择、通知、列设置浮层",
+    "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261214/norm-500/逐项执行台账.md"
+    ],
+    "reason": "已在 3/3 档打开代表性筛选下拉并读取边界。日期、列设置和其他浮层还需逐个验证。"
+  },
+  {
+    "batch": "B03",
+    "page": "付费管理",
+    "route": "/finance/fees",
+    "id": "C05",
+    "action": "打开日期、选择、通知、列设置浮层",
+    "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261214/norm-500/逐项执行台账.md"
+    ],
+    "reason": "已在 3/3 档打开代表性筛选下拉并读取边界。日期、列设置和其他浮层还需逐个验证。"
+  },
+  {
+    "batch": "B03",
+    "page": "核销退税",
+    "route": "/finance/tax",
+    "id": "C05",
+    "action": "打开日期、选择、通知、列设置浮层",
+    "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261214/norm-500/逐项执行台账.md"
+    ],
+    "reason": "已在 3/3 档打开代表性筛选下拉并读取边界。日期、列设置和其他浮层还需逐个验证。"
+  },
+  {
+    "batch": "B03",
+    "page": "杂费管理",
+    "route": "/finance/misc",
+    "id": "C05",
+    "action": "打开日期、选择、通知、列设置浮层",
+    "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261214/norm-500/逐项执行台账.md"
+    ],
+    "reason": "已在 3/3 档打开代表性筛选下拉并读取边界。日期、列设置和其他浮层还需逐个验证。"
+  },
+  {
+    "batch": "B03",
+    "page": "结算核算",
+    "route": "/finance/settlement",
+    "id": "C05",
+    "action": "打开日期、选择、通知、列设置浮层",
+    "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261214/norm-500/逐项执行台账.md"
+    ],
+    "reason": "已在 0/3 档打开代表性筛选下拉并读取边界。日期、列设置和其他浮层还需逐个验证。"
+  },
+  {
+    "batch": "B03",
+    "page": "报销管理",
+    "route": "/finance/reimbursements",
+    "id": "C05",
+    "action": "打开日期、选择、通知、列设置浮层",
+    "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261214/norm-500/逐项执行台账.md"
+    ],
+    "reason": "已在 3/3 档打开代表性筛选下拉并读取边界。日期、列设置和其他浮层还需逐个验证。"
+  },
+  {
+    "batch": "B03",
+    "page": "口岸数据",
+    "route": "/finance/port-data",
+    "id": "C05",
+    "action": "打开日期、选择、通知、列设置浮层",
+    "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261214/norm-500/逐项执行台账.md"
+    ],
+    "reason": "已在 3/3 档打开代表性筛选下拉并读取边界。日期、列设置和其他浮层还需逐个验证。"
+  },
+  {
+    "batch": "B03",
+    "page": "财务报表",
+    "route": "/finance/reports",
+    "id": "C05",
+    "action": "打开日期、选择、通知、列设置浮层",
+    "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261209/concentrated/reports.json",
+      "../../UIQA-20261209/concentrated/final-shared.json",
+      "../../UIQA-20261209/concentrated/final-colors.json",
+      "../../UIQA-20261209/concentrated/csv-verification.json",
+      "../../UIQA-20261209/concentrated/delivery.json",
+      "../../UIQA-20261209/concentrated/contrast-results.json",
+      "../../UIQA-20261214/norm-500/逐项执行台账.md"
+    ],
+    "reason": "已在 0/3 档打开代表性筛选下拉并读取边界。日期、列设置和其他浮层还需逐个验证。",
+    "history": [
+      {
+        "run": "20261209-concentrated-before",
+        "result": "未测",
+        "reason": "尚未执行",
+        "evidence": []
+      }
+    ]
+  },
+  {
+    "batch": "B03",
+    "page": "老板看板",
+    "route": "/reporting",
+    "id": "C05",
+    "action": "打开日期、选择、通知、列设置浮层",
+    "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261209/concentrated/reporting.json",
+      "../../UIQA-20261209/concentrated/reporting-initial-empty.json",
+      "../../UIQA-20261209/concentrated/final-colors.json",
+      "../../UIQA-20261209/concentrated/delivery.json",
+      "../../UIQA-20261209/concentrated/contrast-results.json",
+      "../../UIQA-20261214/norm-500/逐项执行台账.md"
+    ],
+    "reason": "已在 3/3 档打开代表性筛选下拉并读取边界。日期、列设置和其他浮层还需逐个验证。",
+    "history": [
+      {
+        "run": "20261209-concentrated-before",
+        "result": "未测",
+        "reason": "尚未执行",
+        "evidence": []
+      }
+    ]
+  },
+  {
+    "batch": "B03",
+    "page": "组织管理",
+    "route": "/organization/users",
+    "id": "C05",
+    "action": "打开日期、选择、通知、列设置浮层",
+    "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261214/norm-500/逐项执行台账.md"
+    ],
+    "reason": "已在 0/3 档打开代表性筛选下拉并读取边界。日期、列设置和其他浮层还需逐个验证。"
+  },
+  {
+    "batch": "B03",
+    "page": "MCP 接入",
+    "route": "/system/mcp",
+    "id": "C05",
+    "action": "打开日期、选择、通知、列设置浮层",
+    "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261214/norm-500/逐项执行台账.md"
+    ],
+    "reason": "已在 0/3 档打开代表性筛选下拉并读取边界。日期、列设置和其他浮层还需逐个验证。"
+  },
+  {
+    "batch": "B03",
+    "page": "审计日志",
+    "route": "/system/audit-logs",
+    "id": "C05",
+    "action": "打开日期、选择、通知、列设置浮层",
+    "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误",
+    "result": "未测",
+    "evidence": [
+      "full-pass/audit-reverify.json",
+      "full-pass/audit-calendar-scroll.json",
+      "../../UIQA-20261209/concentrated/audit.json",
+      "../../UIQA-20261209/concentrated/final-shared.json",
+      "../../UIQA-20261209/concentrated/final-colors.json",
+      "../../UIQA-20261209/concentrated/csv-verification.json",
+      "../../UIQA-20261209/concentrated/delivery.json",
+      "../../UIQA-20261209/concentrated/contrast-results.json",
+      "../../UIQA-20261214/norm-500/逐项执行台账.md"
+    ],
+    "reason": "已在 3/3 档打开代表性筛选下拉并读取边界。日期、列设置和其他浮层还需逐个验证。",
+    "history": [
+      {
+        "run": "20261209-concentrated-before",
+        "result": "未测",
+        "reason": "日期范围弹层三档及手机内部滚动已验证；其他选择浮层适用状态未完整覆盖。",
+        "evidence": [
+          "full-pass/audit-reverify.json",
+          "full-pass/audit-calendar-scroll.json"
+        ]
+      }
+    ]
+  },
+  {
+    "batch": "B03",
+    "page": "待办工作区",
+    "route": "/workspace/todos",
+    "id": "C05",
+    "action": "打开日期、选择、通知、列设置浮层",
+    "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误",
+    "result": "未测",
+    "evidence": [
+      "system-pass/workspace-pages.json",
+      "../../UIQA-20261214/norm-500/逐项执行台账.md"
+    ],
+    "reason": "已在 0/3 档打开代表性筛选下拉并读取边界。日期、列设置和其他浮层还需逐个验证。"
+  },
+  {
+    "batch": "B03",
+    "page": "日程工作区",
+    "route": "/workspace/schedules",
+    "id": "C05",
+    "action": "打开日期、选择、通知、列设置浮层",
+    "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误",
+    "result": "未测",
+    "evidence": [
+      "system-pass/workspace-pages.json",
+      "../../UIQA-20261214/norm-500/逐项执行台账.md"
+    ],
+    "reason": "已在 0/3 档打开代表性筛选下拉并读取边界。日期、列设置和其他浮层还需逐个验证。"
+  },
+  {
+    "batch": "B03",
+    "page": "消息工作区",
+    "route": "/workspace/notifications",
+    "id": "C05",
+    "action": "打开日期、选择、通知、列设置浮层",
+    "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误",
+    "result": "未测",
+    "evidence": [
+      "system-pass/workspace-pages.json",
+      "../../UIQA-20261214/norm-500/逐项执行台账.md"
+    ],
+    "reason": "已在 0/3 档打开代表性筛选下拉并读取边界。日期、列设置和其他浮层还需逐个验证。"
+  },
+  {
+    "batch": "B01",
+    "page": "商品资料",
+    "route": "/masterdata/products",
+    "id": "E01",
+    "action": "用页面上传入口选择真实测试文件",
+    "expected": "实际选择文件并得到上传结果；不能填图片URL或只检查按钮存在来代替上传",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未进行业务提交、保存、上传或审批；沿用本会话只读业务边界，不能从未提交表单推定通过"
+  },
+  {
+    "batch": "B01",
+    "page": "供应商资料",
+    "route": "/masterdata/suppliers",
+    "id": "E01",
+    "action": "用页面上传入口选择真实测试文件",
+    "expected": "实际选择文件并得到上传结果；不能填图片URL或只检查按钮存在来代替上传",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未进行业务提交、保存、上传或审批；沿用本会话只读业务边界，不能从未提交表单推定通过"
+  },
+  {
+    "batch": "B01",
+    "page": "客户资料",
+    "route": "/masterdata/customers",
+    "id": "E01",
+    "action": "用页面上传入口选择真实测试文件",
+    "expected": "实际选择文件并得到上传结果；不能填图片URL或只检查按钮存在来代替上传",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未进行业务提交、保存、上传或审批；沿用本会话只读业务边界，不能从未提交表单推定通过"
+  },
+  {
+    "batch": "B01",
+    "page": "合作伙伴",
+    "route": "/masterdata/partners",
+    "id": "E01",
+    "action": "用页面上传入口选择真实测试文件",
+    "expected": "实际选择文件并得到上传结果；不能填图片URL或只检查按钮存在来代替上传",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未进行业务提交、保存、上传或审批；沿用本会话只读业务边界，不能从未提交表单推定通过"
+  },
+  {
+    "batch": "B01",
+    "page": "单证资料",
+    "route": "/masterdata/document-parties",
+    "id": "E01",
+    "action": "用页面上传入口选择真实测试文件",
+    "expected": "实际选择文件并得到上传结果；不能填图片URL或只检查按钮存在来代替上传",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未进行业务提交、保存、上传或审批；沿用本会话只读业务边界，不能从未提交表单推定通过"
+  },
+  {
+    "batch": "B01",
+    "page": "出口合同",
+    "route": "/sales/contracts",
+    "id": "E01",
+    "action": "用页面上传入口选择真实测试文件",
+    "expected": "实际选择文件并得到上传结果；不能填图片URL或只检查按钮存在来代替上传",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未进行业务提交、保存、上传或审批；沿用本会话只读业务边界，不能从未提交表单推定通过"
+  },
+  {
+    "batch": "B01",
+    "page": "采购合同",
+    "route": "/purchase/contracts",
+    "id": "E01",
+    "action": "用页面上传入口选择真实测试文件",
+    "expected": "实际选择文件并得到上传结果；不能填图片URL或只检查按钮存在来代替上传",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未进行业务提交、保存、上传或审批；沿用本会话只读业务边界，不能从未提交表单推定通过"
+  },
+  {
+    "batch": "B01",
+    "page": "出口报价",
+    "route": "/sales/quotations",
+    "id": "E01",
+    "action": "用页面上传入口选择真实测试文件",
+    "expected": "实际选择文件并得到上传结果；不能填图片URL或只检查按钮存在来代替上传",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未进行业务提交、保存、上传或审批；沿用本会话只读业务边界，不能从未提交表单推定通过"
+  },
+  {
+    "batch": "B01",
+    "page": "出货明细",
+    "route": "/sales/shipments",
+    "id": "E01",
+    "action": "用页面上传入口选择真实测试文件",
+    "expected": "实际选择文件并得到上传结果；不能填图片URL或只检查按钮存在来代替上传",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未进行业务提交、保存、上传或审批；沿用本会话只读业务边界，不能从未提交表单推定通过"
+  },
+  {
+    "batch": "B01",
+    "page": "采购询价",
+    "route": "/purchase/inquiries",
+    "id": "E01",
+    "action": "用页面上传入口选择真实测试文件",
+    "expected": "实际选择文件并得到上传结果；不能填图片URL或只检查按钮存在来代替上传",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未进行业务提交、保存、上传或审批；沿用本会话只读业务边界，不能从未提交表单推定通过"
+  },
+  {
+    "batch": "B01",
+    "page": "开票通知",
+    "route": "/purchase/invoice-notices",
+    "id": "E01",
+    "action": "用页面上传入口选择真实测试文件",
+    "expected": "实际选择文件并得到上传结果；不能填图片URL或只检查按钮存在来代替上传",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未进行业务提交、保存、上传或审批；沿用本会话只读业务边界，不能从未提交表单推定通过"
+  },
+  {
+    "batch": "B02",
+    "page": "QC 中心",
+    "route": "/quality/inspections",
+    "id": "E01",
+    "action": "用页面上传入口选择真实测试文件",
+    "expected": "实际选择文件并得到上传结果；不能填图片URL或只检查按钮存在来代替上传",
+    "result": "未测",
+    "evidence": [],
+    "reason": "上传、替换、删除、保存链路未获业务写入授权；已存图片的只读查看不替代这些步骤"
+  },
+  {
+    "batch": "B02",
+    "page": "我的 QC 任务",
+    "route": "/quality/tasks",
+    "id": "E01",
+    "action": "用页面上传入口选择真实测试文件",
+    "expected": "实际选择文件并得到上传结果；不能填图片URL或只检查按钮存在来代替上传",
+    "result": "未测",
+    "evidence": [],
+    "reason": "上传、替换、删除、保存链路未获业务写入授权；已存图片的只读查看不替代这些步骤"
+  },
+  {
+    "batch": "B02",
+    "page": "跟单中心",
+    "route": "/purchase/followup",
+    "id": "E01",
+    "action": "用页面上传入口选择真实测试文件",
+    "expected": "实际选择文件并得到上传结果；不能填图片URL或只检查按钮存在来代替上传",
+    "result": "未测",
+    "evidence": [],
+    "reason": "上传、替换、删除、保存链路未获业务写入授权；已存图片的只读查看不替代这些步骤"
+  },
+  {
+    "batch": "B02",
+    "page": "样品登记",
+    "route": "/sample/records",
+    "id": "E01",
+    "action": "用页面上传入口选择真实测试文件",
+    "expected": "实际选择文件并得到上传结果；不能填图片URL或只检查按钮存在来代替上传",
+    "result": "未测",
+    "evidence": [],
+    "reason": "上传、替换、删除、保存链路未获业务写入授权；已存图片的只读查看不替代这些步骤"
+  },
+  {
+    "batch": "B02",
+    "page": "打样管理",
+    "route": "/sample/requests",
+    "id": "E01",
+    "action": "用页面上传入口选择真实测试文件",
+    "expected": "实际选择文件并得到上传结果；不能填图片URL或只检查按钮存在来代替上传",
+    "result": "未测",
+    "evidence": [],
+    "reason": "上传、替换、删除、保存链路未获业务写入授权；已存图片的只读查看不替代这些步骤"
+  },
+  {
+    "batch": "B02",
+    "page": "寄样管理",
+    "route": "/sample/deliveries",
+    "id": "E01",
+    "action": "用页面上传入口选择真实测试文件",
+    "expected": "实际选择文件并得到上传结果；不能填图片URL或只检查按钮存在来代替上传",
+    "result": "未测",
+    "evidence": [],
+    "reason": "上传、替换、删除、保存链路未获业务写入授权；已存图片的只读查看不替代这些步骤"
+  },
+  {
+    "batch": "B02",
+    "page": "入仓",
+    "route": "/warehouse/inbound-orders",
+    "id": "E01",
+    "action": "用页面上传入口选择真实测试文件",
+    "expected": "实际选择文件并得到上传结果；不能填图片URL或只检查按钮存在来代替上传",
+    "result": "未测",
+    "evidence": [],
+    "reason": "上传、替换、删除、保存链路未获业务写入授权；已存图片的只读查看不替代这些步骤"
+  },
+  {
+    "batch": "B02",
+    "page": "入库计划",
+    "route": "/warehouse/inbound-plans",
+    "id": "E01",
+    "action": "用页面上传入口选择真实测试文件",
+    "expected": "实际选择文件并得到上传结果；不能填图片URL或只检查按钮存在来代替上传",
+    "result": "未测",
+    "evidence": [],
+    "reason": "上传、替换、删除、保存链路未获业务写入授权；已存图片的只读查看不替代这些步骤"
+  },
+  {
+    "batch": "B02",
+    "page": "出库计划",
+    "route": "/warehouse/outbound-plans",
+    "id": "E01",
+    "action": "用页面上传入口选择真实测试文件",
+    "expected": "实际选择文件并得到上传结果；不能填图片URL或只检查按钮存在来代替上传",
+    "result": "未测",
+    "evidence": [],
+    "reason": "上传、替换、删除、保存链路未获业务写入授权；已存图片的只读查看不替代这些步骤"
+  },
+  {
+    "batch": "B02",
+    "page": "货物出库",
+    "route": "/warehouse/outbound-orders",
+    "id": "E01",
+    "action": "用页面上传入口选择真实测试文件",
+    "expected": "实际选择文件并得到上传结果；不能填图片URL或只检查按钮存在来代替上传",
+    "result": "未测",
+    "evidence": [],
+    "reason": "上传、替换、删除、保存链路未获业务写入授权；已存图片的只读查看不替代这些步骤"
+  },
+  {
+    "batch": "B02",
+    "page": "库存盘点",
+    "route": "/warehouse/stocktakes",
+    "id": "E01",
+    "action": "用页面上传入口选择真实测试文件",
+    "expected": "实际选择文件并得到上传结果；不能填图片URL或只检查按钮存在来代替上传",
+    "result": "未测",
+    "evidence": [],
+    "reason": "上传、替换、删除、保存链路未获业务写入授权；已存图片的只读查看不替代这些步骤"
+  },
+  {
+    "batch": "B03",
+    "page": "工作台",
+    "route": "/",
+    "id": "E01",
+    "action": "用页面上传入口选择真实测试文件",
+    "expected": "实际选择文件并得到上传结果；不能填图片URL或只检查按钮存在来代替上传",
+    "result": "未测",
+    "evidence": [],
+    "reason": "业务保存/上传/审批等动作未获具体授权；不以源码、单测或未提交草稿代替"
+  },
+  {
+    "batch": "B03",
+    "page": "收款管理",
+    "route": "/finance/receipts",
+    "id": "E01",
+    "action": "用页面上传入口选择真实测试文件",
+    "expected": "实际选择文件并得到上传结果；不能填图片URL或只检查按钮存在来代替上传",
+    "result": "未测",
+    "evidence": [],
+    "reason": "业务保存/上传/审批等动作未获具体授权；不以源码、单测或未提交草稿代替"
+  },
+  {
+    "batch": "B03",
+    "page": "付款管理",
+    "route": "/finance/payments",
+    "id": "E01",
+    "action": "用页面上传入口选择真实测试文件",
+    "expected": "实际选择文件并得到上传结果；不能填图片URL或只检查按钮存在来代替上传",
+    "result": "未测",
+    "evidence": [],
+    "reason": "业务保存/上传/审批等动作未获具体授权；不以源码、单测或未提交草稿代替"
+  },
+  {
+    "batch": "B03",
+    "page": "付费管理",
+    "route": "/finance/fees",
+    "id": "E01",
+    "action": "用页面上传入口选择真实测试文件",
+    "expected": "实际选择文件并得到上传结果；不能填图片URL或只检查按钮存在来代替上传",
+    "result": "未测",
+    "evidence": [],
+    "reason": "业务保存/上传/审批等动作未获具体授权；不以源码、单测或未提交草稿代替"
+  },
+  {
+    "batch": "B03",
+    "page": "核销退税",
+    "route": "/finance/tax",
+    "id": "E01",
+    "action": "用页面上传入口选择真实测试文件",
+    "expected": "实际选择文件并得到上传结果；不能填图片URL或只检查按钮存在来代替上传",
+    "result": "未测",
+    "evidence": [],
+    "reason": "业务保存/上传/审批等动作未获具体授权；不以源码、单测或未提交草稿代替"
+  },
+  {
+    "batch": "B03",
+    "page": "杂费管理",
+    "route": "/finance/misc",
+    "id": "E01",
+    "action": "用页面上传入口选择真实测试文件",
+    "expected": "实际选择文件并得到上传结果；不能填图片URL或只检查按钮存在来代替上传",
+    "result": "未测",
+    "evidence": [],
+    "reason": "业务保存/上传/审批等动作未获具体授权；不以源码、单测或未提交草稿代替"
+  },
+  {
+    "batch": "B03",
+    "page": "结算核算",
+    "route": "/finance/settlement",
+    "id": "E01",
+    "action": "用页面上传入口选择真实测试文件",
+    "expected": "实际选择文件并得到上传结果；不能填图片URL或只检查按钮存在来代替上传",
+    "result": "未测",
+    "evidence": [],
+    "reason": "业务保存/上传/审批等动作未获具体授权；不以源码、单测或未提交草稿代替"
+  },
+  {
+    "batch": "B03",
+    "page": "报销管理",
+    "route": "/finance/reimbursements",
+    "id": "E01",
+    "action": "用页面上传入口选择真实测试文件",
+    "expected": "实际选择文件并得到上传结果；不能填图片URL或只检查按钮存在来代替上传",
+    "result": "未测",
+    "evidence": [],
+    "reason": "业务保存/上传/审批等动作未获具体授权；不以源码、单测或未提交草稿代替"
+  },
+  {
+    "batch": "B03",
+    "page": "口岸数据",
+    "route": "/finance/port-data",
+    "id": "E01",
+    "action": "用页面上传入口选择真实测试文件",
+    "expected": "实际选择文件并得到上传结果；不能填图片URL或只检查按钮存在来代替上传",
+    "result": "未测",
+    "evidence": [],
+    "reason": "业务保存/上传/审批等动作未获具体授权；不以源码、单测或未提交草稿代替"
+  },
+  {
+    "batch": "B03",
+    "page": "组织管理",
+    "route": "/organization/users",
+    "id": "E01",
+    "action": "用页面上传入口选择真实测试文件",
+    "expected": "实际选择文件并得到上传结果；不能填图片URL或只检查按钮存在来代替上传",
+    "result": "未测",
+    "evidence": [],
+    "reason": "业务保存/上传/审批等动作未获具体授权；不以源码、单测或未提交草稿代替"
+  },
+  {
+    "batch": "B03",
+    "page": "MCP 接入",
+    "route": "/system/mcp",
+    "id": "E01",
+    "action": "用页面上传入口选择真实测试文件",
+    "expected": "实际选择文件并得到上传结果；不能填图片URL或只检查按钮存在来代替上传",
+    "result": "未测",
+    "evidence": [],
+    "reason": "业务保存/上传/审批等动作未获具体授权；不以源码、单测或未提交草稿代替"
+  },
+  {
+    "batch": "B03",
+    "page": "待办工作区",
+    "route": "/workspace/todos",
+    "id": "E01",
+    "action": "用页面上传入口选择真实测试文件",
+    "expected": "实际选择文件并得到上传结果；不能填图片URL或只检查按钮存在来代替上传",
+    "result": "未测",
+    "evidence": [
+      "system-pass/workspace-pages.json"
+    ],
+    "reason": "三档从工作台真实入口进入并滚到页末，已记录当前内容；其余适用控件/数据/权限状态尚未逐项核验，不以页面打开代替验收。"
+  },
+  {
+    "batch": "B03",
+    "page": "日程工作区",
+    "route": "/workspace/schedules",
+    "id": "E01",
+    "action": "用页面上传入口选择真实测试文件",
+    "expected": "实际选择文件并得到上传结果；不能填图片URL或只检查按钮存在来代替上传",
+    "result": "未测",
+    "evidence": [
+      "system-pass/workspace-pages.json"
+    ],
+    "reason": "三档从工作台真实入口进入并滚到页末，已记录当前内容；其余适用控件/数据/权限状态尚未逐项核验，不以页面打开代替验收。"
+  },
+  {
+    "batch": "B03",
+    "page": "消息工作区",
+    "route": "/workspace/notifications",
+    "id": "E01",
+    "action": "用页面上传入口选择真实测试文件",
+    "expected": "实际选择文件并得到上传结果；不能填图片URL或只检查按钮存在来代替上传",
+    "result": "未测",
+    "evidence": [
+      "system-pass/workspace-pages.json"
+    ],
+    "reason": "三档从工作台真实入口进入并滚到页末，已记录当前内容；其余适用控件/数据/权限状态尚未逐项核验，不以页面打开代替验收。"
+  },
+  {
+    "batch": "B01",
+    "page": "商品资料",
+    "route": "/masterdata/products",
+    "id": "E02",
+    "action": "看预览，再保存并刷新查看",
+    "expected": "图片能加载、比例正确、文件名可读；保存后提供缩略图/查看入口，不退化为两列内部长路径",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未进行业务提交、保存、上传或审批；沿用本会话只读业务边界，不能从未提交表单推定通过"
+  },
+  {
+    "batch": "B01",
+    "page": "供应商资料",
+    "route": "/masterdata/suppliers",
+    "id": "E02",
+    "action": "看预览，再保存并刷新查看",
+    "expected": "图片能加载、比例正确、文件名可读；保存后提供缩略图/查看入口，不退化为两列内部长路径",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未进行业务提交、保存、上传或审批；沿用本会话只读业务边界，不能从未提交表单推定通过"
+  },
+  {
+    "batch": "B01",
+    "page": "客户资料",
+    "route": "/masterdata/customers",
+    "id": "E02",
+    "action": "看预览，再保存并刷新查看",
+    "expected": "图片能加载、比例正确、文件名可读；保存后提供缩略图/查看入口，不退化为两列内部长路径",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未进行业务提交、保存、上传或审批；沿用本会话只读业务边界，不能从未提交表单推定通过"
+  },
+  {
+    "batch": "B01",
+    "page": "合作伙伴",
+    "route": "/masterdata/partners",
+    "id": "E02",
+    "action": "看预览，再保存并刷新查看",
+    "expected": "图片能加载、比例正确、文件名可读；保存后提供缩略图/查看入口，不退化为两列内部长路径",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未进行业务提交、保存、上传或审批；沿用本会话只读业务边界，不能从未提交表单推定通过"
+  },
+  {
+    "batch": "B01",
+    "page": "单证资料",
+    "route": "/masterdata/document-parties",
+    "id": "E02",
+    "action": "看预览，再保存并刷新查看",
+    "expected": "图片能加载、比例正确、文件名可读；保存后提供缩略图/查看入口，不退化为两列内部长路径",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未进行业务提交、保存、上传或审批；沿用本会话只读业务边界，不能从未提交表单推定通过"
+  },
+  {
+    "batch": "B01",
+    "page": "出口合同",
+    "route": "/sales/contracts",
+    "id": "E02",
+    "action": "看预览，再保存并刷新查看",
+    "expected": "图片能加载、比例正确、文件名可读；保存后提供缩略图/查看入口，不退化为两列内部长路径",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未进行业务提交、保存、上传或审批；沿用本会话只读业务边界，不能从未提交表单推定通过"
+  },
+  {
+    "batch": "B01",
+    "page": "采购合同",
+    "route": "/purchase/contracts",
+    "id": "E02",
+    "action": "看预览，再保存并刷新查看",
+    "expected": "图片能加载、比例正确、文件名可读；保存后提供缩略图/查看入口，不退化为两列内部长路径",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未进行业务提交、保存、上传或审批；沿用本会话只读业务边界，不能从未提交表单推定通过"
+  },
+  {
+    "batch": "B01",
+    "page": "出口报价",
+    "route": "/sales/quotations",
+    "id": "E02",
+    "action": "看预览，再保存并刷新查看",
+    "expected": "图片能加载、比例正确、文件名可读；保存后提供缩略图/查看入口，不退化为两列内部长路径",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未进行业务提交、保存、上传或审批；沿用本会话只读业务边界，不能从未提交表单推定通过"
+  },
+  {
+    "batch": "B01",
+    "page": "出货明细",
+    "route": "/sales/shipments",
+    "id": "E02",
+    "action": "看预览，再保存并刷新查看",
+    "expected": "图片能加载、比例正确、文件名可读；保存后提供缩略图/查看入口，不退化为两列内部长路径",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未进行业务提交、保存、上传或审批；沿用本会话只读业务边界，不能从未提交表单推定通过"
+  },
+  {
+    "batch": "B01",
+    "page": "采购询价",
+    "route": "/purchase/inquiries",
+    "id": "E02",
+    "action": "看预览，再保存并刷新查看",
+    "expected": "图片能加载、比例正确、文件名可读；保存后提供缩略图/查看入口，不退化为两列内部长路径",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未进行业务提交、保存、上传或审批；沿用本会话只读业务边界，不能从未提交表单推定通过"
+  },
+  {
+    "batch": "B01",
+    "page": "开票通知",
+    "route": "/purchase/invoice-notices",
+    "id": "E02",
+    "action": "看预览，再保存并刷新查看",
+    "expected": "图片能加载、比例正确、文件名可读；保存后提供缩略图/查看入口，不退化为两列内部长路径",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未进行业务提交、保存、上传或审批；沿用本会话只读业务边界，不能从未提交表单推定通过"
+  },
+  {
+    "batch": "B02",
+    "page": "QC 中心",
+    "route": "/quality/inspections",
+    "id": "E02",
+    "action": "看预览，再保存并刷新查看",
+    "expected": "图片能加载、比例正确、文件名可读；保存后提供缩略图/查看入口，不退化为两列内部长路径",
+    "result": "未测",
+    "evidence": [],
+    "reason": "上传、替换、删除、保存链路未获业务写入授权；已存图片的只读查看不替代这些步骤"
+  },
+  {
+    "batch": "B02",
+    "page": "我的 QC 任务",
+    "route": "/quality/tasks",
+    "id": "E02",
+    "action": "看预览，再保存并刷新查看",
+    "expected": "图片能加载、比例正确、文件名可读；保存后提供缩略图/查看入口，不退化为两列内部长路径",
+    "result": "未测",
+    "evidence": [],
+    "reason": "上传、替换、删除、保存链路未获业务写入授权；已存图片的只读查看不替代这些步骤"
+  },
+  {
+    "batch": "B02",
+    "page": "跟单中心",
+    "route": "/purchase/followup",
+    "id": "E02",
+    "action": "看预览，再保存并刷新查看",
+    "expected": "图片能加载、比例正确、文件名可读；保存后提供缩略图/查看入口，不退化为两列内部长路径",
+    "result": "未测",
+    "evidence": [],
+    "reason": "上传、替换、删除、保存链路未获业务写入授权；已存图片的只读查看不替代这些步骤"
+  },
+  {
+    "batch": "B02",
+    "page": "样品登记",
+    "route": "/sample/records",
+    "id": "E02",
+    "action": "看预览，再保存并刷新查看",
+    "expected": "图片能加载、比例正确、文件名可读；保存后提供缩略图/查看入口，不退化为两列内部长路径",
+    "result": "未测",
+    "evidence": [],
+    "reason": "上传、替换、删除、保存链路未获业务写入授权；已存图片的只读查看不替代这些步骤"
+  },
+  {
+    "batch": "B02",
+    "page": "打样管理",
+    "route": "/sample/requests",
+    "id": "E02",
+    "action": "看预览，再保存并刷新查看",
+    "expected": "图片能加载、比例正确、文件名可读；保存后提供缩略图/查看入口，不退化为两列内部长路径",
+    "result": "未测",
+    "evidence": [],
+    "reason": "上传、替换、删除、保存链路未获业务写入授权；已存图片的只读查看不替代这些步骤"
+  },
+  {
+    "batch": "B02",
+    "page": "寄样管理",
+    "route": "/sample/deliveries",
+    "id": "E02",
+    "action": "看预览，再保存并刷新查看",
+    "expected": "图片能加载、比例正确、文件名可读；保存后提供缩略图/查看入口，不退化为两列内部长路径",
+    "result": "未测",
+    "evidence": [],
+    "reason": "上传、替换、删除、保存链路未获业务写入授权；已存图片的只读查看不替代这些步骤"
+  },
+  {
+    "batch": "B02",
+    "page": "入仓",
+    "route": "/warehouse/inbound-orders",
+    "id": "E02",
+    "action": "看预览，再保存并刷新查看",
+    "expected": "图片能加载、比例正确、文件名可读；保存后提供缩略图/查看入口，不退化为两列内部长路径",
+    "result": "未测",
+    "evidence": [],
+    "reason": "上传、替换、删除、保存链路未获业务写入授权；已存图片的只读查看不替代这些步骤"
+  },
+  {
+    "batch": "B02",
+    "page": "入库计划",
+    "route": "/warehouse/inbound-plans",
+    "id": "E02",
+    "action": "看预览，再保存并刷新查看",
+    "expected": "图片能加载、比例正确、文件名可读；保存后提供缩略图/查看入口，不退化为两列内部长路径",
+    "result": "未测",
+    "evidence": [],
+    "reason": "上传、替换、删除、保存链路未获业务写入授权；已存图片的只读查看不替代这些步骤"
+  },
+  {
+    "batch": "B02",
+    "page": "出库计划",
+    "route": "/warehouse/outbound-plans",
+    "id": "E02",
+    "action": "看预览，再保存并刷新查看",
+    "expected": "图片能加载、比例正确、文件名可读；保存后提供缩略图/查看入口，不退化为两列内部长路径",
+    "result": "未测",
+    "evidence": [],
+    "reason": "上传、替换、删除、保存链路未获业务写入授权；已存图片的只读查看不替代这些步骤"
+  },
+  {
+    "batch": "B02",
+    "page": "货物出库",
+    "route": "/warehouse/outbound-orders",
+    "id": "E02",
+    "action": "看预览，再保存并刷新查看",
+    "expected": "图片能加载、比例正确、文件名可读；保存后提供缩略图/查看入口，不退化为两列内部长路径",
+    "result": "未测",
+    "evidence": [],
+    "reason": "上传、替换、删除、保存链路未获业务写入授权；已存图片的只读查看不替代这些步骤"
+  },
+  {
+    "batch": "B02",
+    "page": "库存盘点",
+    "route": "/warehouse/stocktakes",
+    "id": "E02",
+    "action": "看预览，再保存并刷新查看",
+    "expected": "图片能加载、比例正确、文件名可读；保存后提供缩略图/查看入口，不退化为两列内部长路径",
+    "result": "未测",
+    "evidence": [],
+    "reason": "上传、替换、删除、保存链路未获业务写入授权；已存图片的只读查看不替代这些步骤"
+  },
+  {
+    "batch": "B03",
+    "page": "工作台",
+    "route": "/",
+    "id": "E02",
+    "action": "看预览，再保存并刷新查看",
+    "expected": "图片能加载、比例正确、文件名可读；保存后提供缩略图/查看入口，不退化为两列内部长路径",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "收款管理",
+    "route": "/finance/receipts",
+    "id": "E02",
+    "action": "看预览，再保存并刷新查看",
+    "expected": "图片能加载、比例正确、文件名可读；保存后提供缩略图/查看入口，不退化为两列内部长路径",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "付款管理",
+    "route": "/finance/payments",
+    "id": "E02",
+    "action": "看预览，再保存并刷新查看",
+    "expected": "图片能加载、比例正确、文件名可读；保存后提供缩略图/查看入口，不退化为两列内部长路径",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "付费管理",
+    "route": "/finance/fees",
+    "id": "E02",
+    "action": "看预览，再保存并刷新查看",
+    "expected": "图片能加载、比例正确、文件名可读；保存后提供缩略图/查看入口，不退化为两列内部长路径",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "核销退税",
+    "route": "/finance/tax",
+    "id": "E02",
+    "action": "看预览，再保存并刷新查看",
+    "expected": "图片能加载、比例正确、文件名可读；保存后提供缩略图/查看入口，不退化为两列内部长路径",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "杂费管理",
+    "route": "/finance/misc",
+    "id": "E02",
+    "action": "看预览，再保存并刷新查看",
+    "expected": "图片能加载、比例正确、文件名可读；保存后提供缩略图/查看入口，不退化为两列内部长路径",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "结算核算",
+    "route": "/finance/settlement",
+    "id": "E02",
+    "action": "看预览，再保存并刷新查看",
+    "expected": "图片能加载、比例正确、文件名可读；保存后提供缩略图/查看入口，不退化为两列内部长路径",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "报销管理",
+    "route": "/finance/reimbursements",
+    "id": "E02",
+    "action": "看预览，再保存并刷新查看",
+    "expected": "图片能加载、比例正确、文件名可读；保存后提供缩略图/查看入口，不退化为两列内部长路径",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "口岸数据",
+    "route": "/finance/port-data",
+    "id": "E02",
+    "action": "看预览，再保存并刷新查看",
+    "expected": "图片能加载、比例正确、文件名可读；保存后提供缩略图/查看入口，不退化为两列内部长路径",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "组织管理",
+    "route": "/organization/users",
+    "id": "E02",
+    "action": "看预览，再保存并刷新查看",
+    "expected": "图片能加载、比例正确、文件名可读；保存后提供缩略图/查看入口，不退化为两列内部长路径",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "MCP 接入",
+    "route": "/system/mcp",
+    "id": "E02",
+    "action": "看预览，再保存并刷新查看",
+    "expected": "图片能加载、比例正确、文件名可读；保存后提供缩略图/查看入口，不退化为两列内部长路径",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "待办工作区",
+    "route": "/workspace/todos",
+    "id": "E02",
+    "action": "看预览，再保存并刷新查看",
+    "expected": "图片能加载、比例正确、文件名可读；保存后提供缩略图/查看入口，不退化为两列内部长路径",
+    "result": "未测",
+    "evidence": [
+      "system-pass/workspace-pages.json"
+    ],
+    "reason": "三档从工作台真实入口进入并滚到页末，已记录当前内容；其余适用控件/数据/权限状态尚未逐项核验，不以页面打开代替验收。"
+  },
+  {
+    "batch": "B03",
+    "page": "日程工作区",
+    "route": "/workspace/schedules",
+    "id": "E02",
+    "action": "看预览，再保存并刷新查看",
+    "expected": "图片能加载、比例正确、文件名可读；保存后提供缩略图/查看入口，不退化为两列内部长路径",
+    "result": "未测",
+    "evidence": [
+      "system-pass/workspace-pages.json"
+    ],
+    "reason": "三档从工作台真实入口进入并滚到页末，已记录当前内容；其余适用控件/数据/权限状态尚未逐项核验，不以页面打开代替验收。"
+  },
+  {
+    "batch": "B03",
+    "page": "消息工作区",
+    "route": "/workspace/notifications",
+    "id": "E02",
+    "action": "看预览，再保存并刷新查看",
+    "expected": "图片能加载、比例正确、文件名可读；保存后提供缩略图/查看入口，不退化为两列内部长路径",
+    "result": "未测",
+    "evidence": [
+      "system-pass/workspace-pages.json"
+    ],
+    "reason": "三档从工作台真实入口进入并滚到页末，已记录当前内容；其余适用控件/数据/权限状态尚未逐项核验，不以页面打开代替验收。"
+  },
+  {
+    "batch": "B01",
+    "page": "商品资料",
+    "route": "/masterdata/products",
+    "id": "E03",
+    "action": "点击已有缩略图替换（该产品约定如此时）",
+    "expected": "入口可发现；仅替换目标图片，其他图片不丢失；详情页点击图片用于查看，不误触编辑",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未进行业务提交、保存、上传或审批；沿用本会话只读业务边界，不能从未提交表单推定通过"
+  },
+  {
+    "batch": "B01",
+    "page": "供应商资料",
+    "route": "/masterdata/suppliers",
+    "id": "E03",
+    "action": "点击已有缩略图替换（该产品约定如此时）",
+    "expected": "入口可发现；仅替换目标图片，其他图片不丢失；详情页点击图片用于查看，不误触编辑",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未进行业务提交、保存、上传或审批；沿用本会话只读业务边界，不能从未提交表单推定通过"
+  },
+  {
+    "batch": "B01",
+    "page": "客户资料",
+    "route": "/masterdata/customers",
+    "id": "E03",
+    "action": "点击已有缩略图替换（该产品约定如此时）",
+    "expected": "入口可发现；仅替换目标图片，其他图片不丢失；详情页点击图片用于查看，不误触编辑",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未进行业务提交、保存、上传或审批；沿用本会话只读业务边界，不能从未提交表单推定通过"
+  },
+  {
+    "batch": "B01",
+    "page": "合作伙伴",
+    "route": "/masterdata/partners",
+    "id": "E03",
+    "action": "点击已有缩略图替换（该产品约定如此时）",
+    "expected": "入口可发现；仅替换目标图片，其他图片不丢失；详情页点击图片用于查看，不误触编辑",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未进行业务提交、保存、上传或审批；沿用本会话只读业务边界，不能从未提交表单推定通过"
+  },
+  {
+    "batch": "B01",
+    "page": "单证资料",
+    "route": "/masterdata/document-parties",
+    "id": "E03",
+    "action": "点击已有缩略图替换（该产品约定如此时）",
+    "expected": "入口可发现；仅替换目标图片，其他图片不丢失；详情页点击图片用于查看，不误触编辑",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未进行业务提交、保存、上传或审批；沿用本会话只读业务边界，不能从未提交表单推定通过"
+  },
+  {
+    "batch": "B01",
+    "page": "出口合同",
+    "route": "/sales/contracts",
+    "id": "E03",
+    "action": "点击已有缩略图替换（该产品约定如此时）",
+    "expected": "入口可发现；仅替换目标图片，其他图片不丢失；详情页点击图片用于查看，不误触编辑",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未进行业务提交、保存、上传或审批；沿用本会话只读业务边界，不能从未提交表单推定通过"
+  },
+  {
+    "batch": "B01",
+    "page": "采购合同",
+    "route": "/purchase/contracts",
+    "id": "E03",
+    "action": "点击已有缩略图替换（该产品约定如此时）",
+    "expected": "入口可发现；仅替换目标图片，其他图片不丢失；详情页点击图片用于查看，不误触编辑",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未进行业务提交、保存、上传或审批；沿用本会话只读业务边界，不能从未提交表单推定通过"
+  },
+  {
+    "batch": "B01",
+    "page": "出口报价",
+    "route": "/sales/quotations",
+    "id": "E03",
+    "action": "点击已有缩略图替换（该产品约定如此时）",
+    "expected": "入口可发现；仅替换目标图片，其他图片不丢失；详情页点击图片用于查看，不误触编辑",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未进行业务提交、保存、上传或审批；沿用本会话只读业务边界，不能从未提交表单推定通过"
+  },
+  {
+    "batch": "B01",
+    "page": "出货明细",
+    "route": "/sales/shipments",
+    "id": "E03",
+    "action": "点击已有缩略图替换（该产品约定如此时）",
+    "expected": "入口可发现；仅替换目标图片，其他图片不丢失；详情页点击图片用于查看，不误触编辑",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未进行业务提交、保存、上传或审批；沿用本会话只读业务边界，不能从未提交表单推定通过"
+  },
+  {
+    "batch": "B01",
+    "page": "采购询价",
+    "route": "/purchase/inquiries",
+    "id": "E03",
+    "action": "点击已有缩略图替换（该产品约定如此时）",
+    "expected": "入口可发现；仅替换目标图片，其他图片不丢失；详情页点击图片用于查看，不误触编辑",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未进行业务提交、保存、上传或审批；沿用本会话只读业务边界，不能从未提交表单推定通过"
+  },
+  {
+    "batch": "B01",
+    "page": "开票通知",
+    "route": "/purchase/invoice-notices",
+    "id": "E03",
+    "action": "点击已有缩略图替换（该产品约定如此时）",
+    "expected": "入口可发现；仅替换目标图片，其他图片不丢失；详情页点击图片用于查看，不误触编辑",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未进行业务提交、保存、上传或审批；沿用本会话只读业务边界，不能从未提交表单推定通过"
+  },
+  {
+    "batch": "B02",
+    "page": "QC 中心",
+    "route": "/quality/inspections",
+    "id": "E03",
+    "action": "点击已有缩略图替换（该产品约定如此时）",
+    "expected": "入口可发现；仅替换目标图片，其他图片不丢失；详情页点击图片用于查看，不误触编辑",
+    "result": "未测",
+    "evidence": [],
+    "reason": "上传、替换、删除、保存链路未获业务写入授权；已存图片的只读查看不替代这些步骤"
+  },
+  {
+    "batch": "B02",
+    "page": "我的 QC 任务",
+    "route": "/quality/tasks",
+    "id": "E03",
+    "action": "点击已有缩略图替换（该产品约定如此时）",
+    "expected": "入口可发现；仅替换目标图片，其他图片不丢失；详情页点击图片用于查看，不误触编辑",
+    "result": "未测",
+    "evidence": [],
+    "reason": "上传、替换、删除、保存链路未获业务写入授权；已存图片的只读查看不替代这些步骤"
+  },
+  {
+    "batch": "B02",
+    "page": "跟单中心",
+    "route": "/purchase/followup",
+    "id": "E03",
+    "action": "点击已有缩略图替换（该产品约定如此时）",
+    "expected": "入口可发现；仅替换目标图片，其他图片不丢失；详情页点击图片用于查看，不误触编辑",
+    "result": "未测",
+    "evidence": [],
+    "reason": "上传、替换、删除、保存链路未获业务写入授权；已存图片的只读查看不替代这些步骤"
+  },
+  {
+    "batch": "B02",
+    "page": "样品登记",
+    "route": "/sample/records",
+    "id": "E03",
+    "action": "点击已有缩略图替换（该产品约定如此时）",
+    "expected": "入口可发现；仅替换目标图片，其他图片不丢失；详情页点击图片用于查看，不误触编辑",
+    "result": "未测",
+    "evidence": [],
+    "reason": "上传、替换、删除、保存链路未获业务写入授权；已存图片的只读查看不替代这些步骤"
+  },
+  {
+    "batch": "B02",
+    "page": "打样管理",
+    "route": "/sample/requests",
+    "id": "E03",
+    "action": "点击已有缩略图替换（该产品约定如此时）",
+    "expected": "入口可发现；仅替换目标图片，其他图片不丢失；详情页点击图片用于查看，不误触编辑",
+    "result": "未测",
+    "evidence": [],
+    "reason": "上传、替换、删除、保存链路未获业务写入授权；已存图片的只读查看不替代这些步骤"
+  },
+  {
+    "batch": "B02",
+    "page": "寄样管理",
+    "route": "/sample/deliveries",
+    "id": "E03",
+    "action": "点击已有缩略图替换（该产品约定如此时）",
+    "expected": "入口可发现；仅替换目标图片，其他图片不丢失；详情页点击图片用于查看，不误触编辑",
+    "result": "未测",
+    "evidence": [],
+    "reason": "上传、替换、删除、保存链路未获业务写入授权；已存图片的只读查看不替代这些步骤"
+  },
+  {
+    "batch": "B02",
+    "page": "入仓",
+    "route": "/warehouse/inbound-orders",
+    "id": "E03",
+    "action": "点击已有缩略图替换（该产品约定如此时）",
+    "expected": "入口可发现；仅替换目标图片，其他图片不丢失；详情页点击图片用于查看，不误触编辑",
+    "result": "未测",
+    "evidence": [],
+    "reason": "上传、替换、删除、保存链路未获业务写入授权；已存图片的只读查看不替代这些步骤"
+  },
+  {
+    "batch": "B02",
+    "page": "入库计划",
+    "route": "/warehouse/inbound-plans",
+    "id": "E03",
+    "action": "点击已有缩略图替换（该产品约定如此时）",
+    "expected": "入口可发现；仅替换目标图片，其他图片不丢失；详情页点击图片用于查看，不误触编辑",
+    "result": "未测",
+    "evidence": [],
+    "reason": "上传、替换、删除、保存链路未获业务写入授权；已存图片的只读查看不替代这些步骤"
+  },
+  {
+    "batch": "B02",
+    "page": "出库计划",
+    "route": "/warehouse/outbound-plans",
+    "id": "E03",
+    "action": "点击已有缩略图替换（该产品约定如此时）",
+    "expected": "入口可发现；仅替换目标图片，其他图片不丢失；详情页点击图片用于查看，不误触编辑",
+    "result": "未测",
+    "evidence": [],
+    "reason": "上传、替换、删除、保存链路未获业务写入授权；已存图片的只读查看不替代这些步骤"
+  },
+  {
+    "batch": "B02",
+    "page": "货物出库",
+    "route": "/warehouse/outbound-orders",
+    "id": "E03",
+    "action": "点击已有缩略图替换（该产品约定如此时）",
+    "expected": "入口可发现；仅替换目标图片，其他图片不丢失；详情页点击图片用于查看，不误触编辑",
+    "result": "未测",
+    "evidence": [],
+    "reason": "上传、替换、删除、保存链路未获业务写入授权；已存图片的只读查看不替代这些步骤"
+  },
+  {
+    "batch": "B02",
+    "page": "库存盘点",
+    "route": "/warehouse/stocktakes",
+    "id": "E03",
+    "action": "点击已有缩略图替换（该产品约定如此时）",
+    "expected": "入口可发现；仅替换目标图片，其他图片不丢失；详情页点击图片用于查看，不误触编辑",
+    "result": "未测",
+    "evidence": [],
+    "reason": "上传、替换、删除、保存链路未获业务写入授权；已存图片的只读查看不替代这些步骤"
+  },
+  {
+    "batch": "B03",
+    "page": "工作台",
+    "route": "/",
+    "id": "E03",
+    "action": "点击已有缩略图替换（该产品约定如此时）",
+    "expected": "入口可发现；仅替换目标图片，其他图片不丢失；详情页点击图片用于查看，不误触编辑",
+    "result": "未测",
+    "evidence": [],
+    "reason": "业务保存/上传/审批等动作未获具体授权；不以源码、单测或未提交草稿代替"
+  },
+  {
+    "batch": "B03",
+    "page": "收款管理",
+    "route": "/finance/receipts",
+    "id": "E03",
+    "action": "点击已有缩略图替换（该产品约定如此时）",
+    "expected": "入口可发现；仅替换目标图片，其他图片不丢失；详情页点击图片用于查看，不误触编辑",
+    "result": "未测",
+    "evidence": [],
+    "reason": "业务保存/上传/审批等动作未获具体授权；不以源码、单测或未提交草稿代替"
+  },
+  {
+    "batch": "B03",
+    "page": "付款管理",
+    "route": "/finance/payments",
+    "id": "E03",
+    "action": "点击已有缩略图替换（该产品约定如此时）",
+    "expected": "入口可发现；仅替换目标图片，其他图片不丢失；详情页点击图片用于查看，不误触编辑",
+    "result": "未测",
+    "evidence": [],
+    "reason": "业务保存/上传/审批等动作未获具体授权；不以源码、单测或未提交草稿代替"
+  },
+  {
+    "batch": "B03",
+    "page": "付费管理",
+    "route": "/finance/fees",
+    "id": "E03",
+    "action": "点击已有缩略图替换（该产品约定如此时）",
+    "expected": "入口可发现；仅替换目标图片，其他图片不丢失；详情页点击图片用于查看，不误触编辑",
+    "result": "未测",
+    "evidence": [],
+    "reason": "业务保存/上传/审批等动作未获具体授权；不以源码、单测或未提交草稿代替"
+  },
+  {
+    "batch": "B03",
+    "page": "核销退税",
+    "route": "/finance/tax",
+    "id": "E03",
+    "action": "点击已有缩略图替换（该产品约定如此时）",
+    "expected": "入口可发现；仅替换目标图片，其他图片不丢失；详情页点击图片用于查看，不误触编辑",
+    "result": "未测",
+    "evidence": [],
+    "reason": "业务保存/上传/审批等动作未获具体授权；不以源码、单测或未提交草稿代替"
+  },
+  {
+    "batch": "B03",
+    "page": "杂费管理",
+    "route": "/finance/misc",
+    "id": "E03",
+    "action": "点击已有缩略图替换（该产品约定如此时）",
+    "expected": "入口可发现；仅替换目标图片，其他图片不丢失；详情页点击图片用于查看，不误触编辑",
+    "result": "未测",
+    "evidence": [],
+    "reason": "业务保存/上传/审批等动作未获具体授权；不以源码、单测或未提交草稿代替"
+  },
+  {
+    "batch": "B03",
+    "page": "结算核算",
+    "route": "/finance/settlement",
+    "id": "E03",
+    "action": "点击已有缩略图替换（该产品约定如此时）",
+    "expected": "入口可发现；仅替换目标图片，其他图片不丢失；详情页点击图片用于查看，不误触编辑",
+    "result": "未测",
+    "evidence": [],
+    "reason": "业务保存/上传/审批等动作未获具体授权；不以源码、单测或未提交草稿代替"
+  },
+  {
+    "batch": "B03",
+    "page": "报销管理",
+    "route": "/finance/reimbursements",
+    "id": "E03",
+    "action": "点击已有缩略图替换（该产品约定如此时）",
+    "expected": "入口可发现；仅替换目标图片，其他图片不丢失；详情页点击图片用于查看，不误触编辑",
+    "result": "未测",
+    "evidence": [],
+    "reason": "业务保存/上传/审批等动作未获具体授权；不以源码、单测或未提交草稿代替"
+  },
+  {
+    "batch": "B03",
+    "page": "口岸数据",
+    "route": "/finance/port-data",
+    "id": "E03",
+    "action": "点击已有缩略图替换（该产品约定如此时）",
+    "expected": "入口可发现；仅替换目标图片，其他图片不丢失；详情页点击图片用于查看，不误触编辑",
+    "result": "未测",
+    "evidence": [],
+    "reason": "业务保存/上传/审批等动作未获具体授权；不以源码、单测或未提交草稿代替"
+  },
+  {
+    "batch": "B03",
+    "page": "组织管理",
+    "route": "/organization/users",
+    "id": "E03",
+    "action": "点击已有缩略图替换（该产品约定如此时）",
+    "expected": "入口可发现；仅替换目标图片，其他图片不丢失；详情页点击图片用于查看，不误触编辑",
+    "result": "未测",
+    "evidence": [],
+    "reason": "业务保存/上传/审批等动作未获具体授权；不以源码、单测或未提交草稿代替"
+  },
+  {
+    "batch": "B03",
+    "page": "MCP 接入",
+    "route": "/system/mcp",
+    "id": "E03",
+    "action": "点击已有缩略图替换（该产品约定如此时）",
+    "expected": "入口可发现；仅替换目标图片，其他图片不丢失；详情页点击图片用于查看，不误触编辑",
+    "result": "未测",
+    "evidence": [],
+    "reason": "业务保存/上传/审批等动作未获具体授权；不以源码、单测或未提交草稿代替"
+  },
+  {
+    "batch": "B03",
+    "page": "待办工作区",
+    "route": "/workspace/todos",
+    "id": "E03",
+    "action": "点击已有缩略图替换（该产品约定如此时）",
+    "expected": "入口可发现；仅替换目标图片，其他图片不丢失；详情页点击图片用于查看，不误触编辑",
+    "result": "未测",
+    "evidence": [
+      "system-pass/workspace-pages.json"
+    ],
+    "reason": "三档从工作台真实入口进入并滚到页末，已记录当前内容；其余适用控件/数据/权限状态尚未逐项核验，不以页面打开代替验收。"
+  },
+  {
+    "batch": "B03",
+    "page": "日程工作区",
+    "route": "/workspace/schedules",
+    "id": "E03",
+    "action": "点击已有缩略图替换（该产品约定如此时）",
+    "expected": "入口可发现；仅替换目标图片，其他图片不丢失；详情页点击图片用于查看，不误触编辑",
+    "result": "未测",
+    "evidence": [
+      "system-pass/workspace-pages.json"
+    ],
+    "reason": "三档从工作台真实入口进入并滚到页末，已记录当前内容；其余适用控件/数据/权限状态尚未逐项核验，不以页面打开代替验收。"
+  },
+  {
+    "batch": "B03",
+    "page": "消息工作区",
+    "route": "/workspace/notifications",
+    "id": "E03",
+    "action": "点击已有缩略图替换（该产品约定如此时）",
+    "expected": "入口可发现；仅替换目标图片，其他图片不丢失；详情页点击图片用于查看，不误触编辑",
+    "result": "未测",
+    "evidence": [
+      "system-pass/workspace-pages.json"
+    ],
+    "reason": "三档从工作台真实入口进入并滚到页末，已记录当前内容；其余适用控件/数据/权限状态尚未逐项核验，不以页面打开代替验收。"
+  },
+  {
+    "batch": "B01",
+    "page": "商品资料",
+    "route": "/masterdata/products",
+    "id": "E04",
+    "action": "多选添加、删除、主图与顺序（功能存在时）",
+    "expected": "数量正确、添加入口持续可用，删除作用于目标图；主图规则明确，保存刷新后状态保留",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未进行业务提交、保存、上传或审批；沿用本会话只读业务边界，不能从未提交表单推定通过"
+  },
+  {
+    "batch": "B01",
+    "page": "供应商资料",
+    "route": "/masterdata/suppliers",
+    "id": "E04",
+    "action": "多选添加、删除、主图与顺序（功能存在时）",
+    "expected": "数量正确、添加入口持续可用，删除作用于目标图；主图规则明确，保存刷新后状态保留",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未进行业务提交、保存、上传或审批；沿用本会话只读业务边界，不能从未提交表单推定通过"
+  },
+  {
+    "batch": "B01",
+    "page": "客户资料",
+    "route": "/masterdata/customers",
+    "id": "E04",
+    "action": "多选添加、删除、主图与顺序（功能存在时）",
+    "expected": "数量正确、添加入口持续可用，删除作用于目标图；主图规则明确，保存刷新后状态保留",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未进行业务提交、保存、上传或审批；沿用本会话只读业务边界，不能从未提交表单推定通过"
+  },
+  {
+    "batch": "B01",
+    "page": "合作伙伴",
+    "route": "/masterdata/partners",
+    "id": "E04",
+    "action": "多选添加、删除、主图与顺序（功能存在时）",
+    "expected": "数量正确、添加入口持续可用，删除作用于目标图；主图规则明确，保存刷新后状态保留",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未进行业务提交、保存、上传或审批；沿用本会话只读业务边界，不能从未提交表单推定通过"
+  },
+  {
+    "batch": "B01",
+    "page": "单证资料",
+    "route": "/masterdata/document-parties",
+    "id": "E04",
+    "action": "多选添加、删除、主图与顺序（功能存在时）",
+    "expected": "数量正确、添加入口持续可用，删除作用于目标图；主图规则明确，保存刷新后状态保留",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未进行业务提交、保存、上传或审批；沿用本会话只读业务边界，不能从未提交表单推定通过"
+  },
+  {
+    "batch": "B01",
+    "page": "出口合同",
+    "route": "/sales/contracts",
+    "id": "E04",
+    "action": "多选添加、删除、主图与顺序（功能存在时）",
+    "expected": "数量正确、添加入口持续可用，删除作用于目标图；主图规则明确，保存刷新后状态保留",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未进行业务提交、保存、上传或审批；沿用本会话只读业务边界，不能从未提交表单推定通过"
+  },
+  {
+    "batch": "B01",
+    "page": "采购合同",
+    "route": "/purchase/contracts",
+    "id": "E04",
+    "action": "多选添加、删除、主图与顺序（功能存在时）",
+    "expected": "数量正确、添加入口持续可用，删除作用于目标图；主图规则明确，保存刷新后状态保留",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未进行业务提交、保存、上传或审批；沿用本会话只读业务边界，不能从未提交表单推定通过"
+  },
+  {
+    "batch": "B01",
+    "page": "出口报价",
+    "route": "/sales/quotations",
+    "id": "E04",
+    "action": "多选添加、删除、主图与顺序（功能存在时）",
+    "expected": "数量正确、添加入口持续可用，删除作用于目标图；主图规则明确，保存刷新后状态保留",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未进行业务提交、保存、上传或审批；沿用本会话只读业务边界，不能从未提交表单推定通过"
+  },
+  {
+    "batch": "B01",
+    "page": "出货明细",
+    "route": "/sales/shipments",
+    "id": "E04",
+    "action": "多选添加、删除、主图与顺序（功能存在时）",
+    "expected": "数量正确、添加入口持续可用，删除作用于目标图；主图规则明确，保存刷新后状态保留",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未进行业务提交、保存、上传或审批；沿用本会话只读业务边界，不能从未提交表单推定通过"
+  },
+  {
+    "batch": "B01",
+    "page": "采购询价",
+    "route": "/purchase/inquiries",
+    "id": "E04",
+    "action": "多选添加、删除、主图与顺序（功能存在时）",
+    "expected": "数量正确、添加入口持续可用，删除作用于目标图；主图规则明确，保存刷新后状态保留",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未进行业务提交、保存、上传或审批；沿用本会话只读业务边界，不能从未提交表单推定通过"
+  },
+  {
+    "batch": "B01",
+    "page": "开票通知",
+    "route": "/purchase/invoice-notices",
+    "id": "E04",
+    "action": "多选添加、删除、主图与顺序（功能存在时）",
+    "expected": "数量正确、添加入口持续可用，删除作用于目标图；主图规则明确，保存刷新后状态保留",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未进行业务提交、保存、上传或审批；沿用本会话只读业务边界，不能从未提交表单推定通过"
+  },
+  {
+    "batch": "B02",
+    "page": "QC 中心",
+    "route": "/quality/inspections",
+    "id": "E04",
+    "action": "多选添加、删除、主图与顺序（功能存在时）",
+    "expected": "数量正确、添加入口持续可用，删除作用于目标图；主图规则明确，保存刷新后状态保留",
+    "result": "未测",
+    "evidence": [],
+    "reason": "上传、替换、删除、保存链路未获业务写入授权；已存图片的只读查看不替代这些步骤"
+  },
+  {
+    "batch": "B02",
+    "page": "我的 QC 任务",
+    "route": "/quality/tasks",
+    "id": "E04",
+    "action": "多选添加、删除、主图与顺序（功能存在时）",
+    "expected": "数量正确、添加入口持续可用，删除作用于目标图；主图规则明确，保存刷新后状态保留",
+    "result": "未测",
+    "evidence": [],
+    "reason": "上传、替换、删除、保存链路未获业务写入授权；已存图片的只读查看不替代这些步骤"
+  },
+  {
+    "batch": "B02",
+    "page": "跟单中心",
+    "route": "/purchase/followup",
+    "id": "E04",
+    "action": "多选添加、删除、主图与顺序（功能存在时）",
+    "expected": "数量正确、添加入口持续可用，删除作用于目标图；主图规则明确，保存刷新后状态保留",
+    "result": "未测",
+    "evidence": [],
+    "reason": "上传、替换、删除、保存链路未获业务写入授权；已存图片的只读查看不替代这些步骤"
+  },
+  {
+    "batch": "B02",
+    "page": "样品登记",
+    "route": "/sample/records",
+    "id": "E04",
+    "action": "多选添加、删除、主图与顺序（功能存在时）",
+    "expected": "数量正确、添加入口持续可用，删除作用于目标图；主图规则明确，保存刷新后状态保留",
+    "result": "未测",
+    "evidence": [],
+    "reason": "上传、替换、删除、保存链路未获业务写入授权；已存图片的只读查看不替代这些步骤"
+  },
+  {
+    "batch": "B02",
+    "page": "打样管理",
+    "route": "/sample/requests",
+    "id": "E04",
+    "action": "多选添加、删除、主图与顺序（功能存在时）",
+    "expected": "数量正确、添加入口持续可用，删除作用于目标图；主图规则明确，保存刷新后状态保留",
+    "result": "未测",
+    "evidence": [],
+    "reason": "上传、替换、删除、保存链路未获业务写入授权；已存图片的只读查看不替代这些步骤"
+  },
+  {
+    "batch": "B02",
+    "page": "寄样管理",
+    "route": "/sample/deliveries",
+    "id": "E04",
+    "action": "多选添加、删除、主图与顺序（功能存在时）",
+    "expected": "数量正确、添加入口持续可用，删除作用于目标图；主图规则明确，保存刷新后状态保留",
+    "result": "未测",
+    "evidence": [],
+    "reason": "上传、替换、删除、保存链路未获业务写入授权；已存图片的只读查看不替代这些步骤"
+  },
+  {
+    "batch": "B02",
+    "page": "入仓",
+    "route": "/warehouse/inbound-orders",
+    "id": "E04",
+    "action": "多选添加、删除、主图与顺序（功能存在时）",
+    "expected": "数量正确、添加入口持续可用，删除作用于目标图；主图规则明确，保存刷新后状态保留",
+    "result": "未测",
+    "evidence": [],
+    "reason": "上传、替换、删除、保存链路未获业务写入授权；已存图片的只读查看不替代这些步骤"
+  },
+  {
+    "batch": "B02",
+    "page": "入库计划",
+    "route": "/warehouse/inbound-plans",
+    "id": "E04",
+    "action": "多选添加、删除、主图与顺序（功能存在时）",
+    "expected": "数量正确、添加入口持续可用，删除作用于目标图；主图规则明确，保存刷新后状态保留",
+    "result": "未测",
+    "evidence": [],
+    "reason": "上传、替换、删除、保存链路未获业务写入授权；已存图片的只读查看不替代这些步骤"
+  },
+  {
+    "batch": "B02",
+    "page": "出库计划",
+    "route": "/warehouse/outbound-plans",
+    "id": "E04",
+    "action": "多选添加、删除、主图与顺序（功能存在时）",
+    "expected": "数量正确、添加入口持续可用，删除作用于目标图；主图规则明确，保存刷新后状态保留",
+    "result": "未测",
+    "evidence": [],
+    "reason": "上传、替换、删除、保存链路未获业务写入授权；已存图片的只读查看不替代这些步骤"
+  },
+  {
+    "batch": "B02",
+    "page": "货物出库",
+    "route": "/warehouse/outbound-orders",
+    "id": "E04",
+    "action": "多选添加、删除、主图与顺序（功能存在时）",
+    "expected": "数量正确、添加入口持续可用，删除作用于目标图；主图规则明确，保存刷新后状态保留",
+    "result": "未测",
+    "evidence": [],
+    "reason": "上传、替换、删除、保存链路未获业务写入授权；已存图片的只读查看不替代这些步骤"
+  },
+  {
+    "batch": "B02",
+    "page": "库存盘点",
+    "route": "/warehouse/stocktakes",
+    "id": "E04",
+    "action": "多选添加、删除、主图与顺序（功能存在时）",
+    "expected": "数量正确、添加入口持续可用，删除作用于目标图；主图规则明确，保存刷新后状态保留",
+    "result": "未测",
+    "evidence": [],
+    "reason": "上传、替换、删除、保存链路未获业务写入授权；已存图片的只读查看不替代这些步骤"
+  },
+  {
+    "batch": "B03",
+    "page": "工作台",
+    "route": "/",
+    "id": "E04",
+    "action": "多选添加、删除、主图与顺序（功能存在时）",
+    "expected": "数量正确、添加入口持续可用，删除作用于目标图；主图规则明确，保存刷新后状态保留",
+    "result": "未测",
+    "evidence": [],
+    "reason": "业务保存/上传/审批等动作未获具体授权；不以源码、单测或未提交草稿代替"
+  },
+  {
+    "batch": "B03",
+    "page": "收款管理",
+    "route": "/finance/receipts",
+    "id": "E04",
+    "action": "多选添加、删除、主图与顺序（功能存在时）",
+    "expected": "数量正确、添加入口持续可用，删除作用于目标图；主图规则明确，保存刷新后状态保留",
+    "result": "未测",
+    "evidence": [],
+    "reason": "业务保存/上传/审批等动作未获具体授权；不以源码、单测或未提交草稿代替"
+  },
+  {
+    "batch": "B03",
+    "page": "付款管理",
+    "route": "/finance/payments",
+    "id": "E04",
+    "action": "多选添加、删除、主图与顺序（功能存在时）",
+    "expected": "数量正确、添加入口持续可用，删除作用于目标图；主图规则明确，保存刷新后状态保留",
+    "result": "未测",
+    "evidence": [],
+    "reason": "业务保存/上传/审批等动作未获具体授权；不以源码、单测或未提交草稿代替"
+  },
+  {
+    "batch": "B03",
+    "page": "付费管理",
+    "route": "/finance/fees",
+    "id": "E04",
+    "action": "多选添加、删除、主图与顺序（功能存在时）",
+    "expected": "数量正确、添加入口持续可用，删除作用于目标图；主图规则明确，保存刷新后状态保留",
+    "result": "未测",
+    "evidence": [],
+    "reason": "业务保存/上传/审批等动作未获具体授权；不以源码、单测或未提交草稿代替"
+  },
+  {
+    "batch": "B03",
+    "page": "核销退税",
+    "route": "/finance/tax",
+    "id": "E04",
+    "action": "多选添加、删除、主图与顺序（功能存在时）",
+    "expected": "数量正确、添加入口持续可用，删除作用于目标图；主图规则明确，保存刷新后状态保留",
+    "result": "未测",
+    "evidence": [],
+    "reason": "业务保存/上传/审批等动作未获具体授权；不以源码、单测或未提交草稿代替"
+  },
+  {
+    "batch": "B03",
+    "page": "杂费管理",
+    "route": "/finance/misc",
+    "id": "E04",
+    "action": "多选添加、删除、主图与顺序（功能存在时）",
+    "expected": "数量正确、添加入口持续可用，删除作用于目标图；主图规则明确，保存刷新后状态保留",
+    "result": "未测",
+    "evidence": [],
+    "reason": "业务保存/上传/审批等动作未获具体授权；不以源码、单测或未提交草稿代替"
+  },
+  {
+    "batch": "B03",
+    "page": "结算核算",
+    "route": "/finance/settlement",
+    "id": "E04",
+    "action": "多选添加、删除、主图与顺序（功能存在时）",
+    "expected": "数量正确、添加入口持续可用，删除作用于目标图；主图规则明确，保存刷新后状态保留",
+    "result": "未测",
+    "evidence": [],
+    "reason": "业务保存/上传/审批等动作未获具体授权；不以源码、单测或未提交草稿代替"
+  },
+  {
+    "batch": "B03",
+    "page": "报销管理",
+    "route": "/finance/reimbursements",
+    "id": "E04",
+    "action": "多选添加、删除、主图与顺序（功能存在时）",
+    "expected": "数量正确、添加入口持续可用，删除作用于目标图；主图规则明确，保存刷新后状态保留",
+    "result": "未测",
+    "evidence": [],
+    "reason": "业务保存/上传/审批等动作未获具体授权；不以源码、单测或未提交草稿代替"
+  },
+  {
+    "batch": "B03",
+    "page": "口岸数据",
+    "route": "/finance/port-data",
+    "id": "E04",
+    "action": "多选添加、删除、主图与顺序（功能存在时）",
+    "expected": "数量正确、添加入口持续可用，删除作用于目标图；主图规则明确，保存刷新后状态保留",
+    "result": "未测",
+    "evidence": [],
+    "reason": "业务保存/上传/审批等动作未获具体授权；不以源码、单测或未提交草稿代替"
+  },
+  {
+    "batch": "B03",
+    "page": "组织管理",
+    "route": "/organization/users",
+    "id": "E04",
+    "action": "多选添加、删除、主图与顺序（功能存在时）",
+    "expected": "数量正确、添加入口持续可用，删除作用于目标图；主图规则明确，保存刷新后状态保留",
+    "result": "未测",
+    "evidence": [],
+    "reason": "业务保存/上传/审批等动作未获具体授权；不以源码、单测或未提交草稿代替"
+  },
+  {
+    "batch": "B03",
+    "page": "MCP 接入",
+    "route": "/system/mcp",
+    "id": "E04",
+    "action": "多选添加、删除、主图与顺序（功能存在时）",
+    "expected": "数量正确、添加入口持续可用，删除作用于目标图；主图规则明确，保存刷新后状态保留",
+    "result": "未测",
+    "evidence": [],
+    "reason": "业务保存/上传/审批等动作未获具体授权；不以源码、单测或未提交草稿代替"
+  },
+  {
+    "batch": "B03",
+    "page": "待办工作区",
+    "route": "/workspace/todos",
+    "id": "E04",
+    "action": "多选添加、删除、主图与顺序（功能存在时）",
+    "expected": "数量正确、添加入口持续可用，删除作用于目标图；主图规则明确，保存刷新后状态保留",
+    "result": "未测",
+    "evidence": [
+      "system-pass/workspace-pages.json"
+    ],
+    "reason": "三档从工作台真实入口进入并滚到页末，已记录当前内容；其余适用控件/数据/权限状态尚未逐项核验，不以页面打开代替验收。"
+  },
+  {
+    "batch": "B03",
+    "page": "日程工作区",
+    "route": "/workspace/schedules",
+    "id": "E04",
+    "action": "多选添加、删除、主图与顺序（功能存在时）",
+    "expected": "数量正确、添加入口持续可用，删除作用于目标图；主图规则明确，保存刷新后状态保留",
+    "result": "未测",
+    "evidence": [
+      "system-pass/workspace-pages.json"
+    ],
+    "reason": "三档从工作台真实入口进入并滚到页末，已记录当前内容；其余适用控件/数据/权限状态尚未逐项核验，不以页面打开代替验收。"
+  },
+  {
+    "batch": "B03",
+    "page": "消息工作区",
+    "route": "/workspace/notifications",
+    "id": "E04",
+    "action": "多选添加、删除、主图与顺序（功能存在时）",
+    "expected": "数量正确、添加入口持续可用，删除作用于目标图；主图规则明确，保存刷新后状态保留",
+    "result": "未测",
+    "evidence": [
+      "system-pass/workspace-pages.json"
+    ],
+    "reason": "三档从工作台真实入口进入并滚到页末，已记录当前内容；其余适用控件/数据/权限状态尚未逐项核验，不以页面打开代替验收。"
+  },
+  {
+    "batch": "B01",
+    "page": "商品资料",
+    "route": "/masterdata/products",
+    "id": "E05",
+    "action": "选择超限/不支持的无害测试文件",
+    "expected": "明确拒绝并就地提示；原图保留，表单数据不丢失。不得上传恶意文件或真实敏感资料",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未进行业务提交、保存、上传或审批；沿用本会话只读业务边界，不能从未提交表单推定通过"
+  },
+  {
+    "batch": "B01",
+    "page": "供应商资料",
+    "route": "/masterdata/suppliers",
+    "id": "E05",
+    "action": "选择超限/不支持的无害测试文件",
+    "expected": "明确拒绝并就地提示；原图保留，表单数据不丢失。不得上传恶意文件或真实敏感资料",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未进行业务提交、保存、上传或审批；沿用本会话只读业务边界，不能从未提交表单推定通过"
+  },
+  {
+    "batch": "B01",
+    "page": "客户资料",
+    "route": "/masterdata/customers",
+    "id": "E05",
+    "action": "选择超限/不支持的无害测试文件",
+    "expected": "明确拒绝并就地提示；原图保留，表单数据不丢失。不得上传恶意文件或真实敏感资料",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未进行业务提交、保存、上传或审批；沿用本会话只读业务边界，不能从未提交表单推定通过"
+  },
+  {
+    "batch": "B01",
+    "page": "合作伙伴",
+    "route": "/masterdata/partners",
+    "id": "E05",
+    "action": "选择超限/不支持的无害测试文件",
+    "expected": "明确拒绝并就地提示；原图保留，表单数据不丢失。不得上传恶意文件或真实敏感资料",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未进行业务提交、保存、上传或审批；沿用本会话只读业务边界，不能从未提交表单推定通过"
+  },
+  {
+    "batch": "B01",
+    "page": "单证资料",
+    "route": "/masterdata/document-parties",
+    "id": "E05",
+    "action": "选择超限/不支持的无害测试文件",
+    "expected": "明确拒绝并就地提示；原图保留，表单数据不丢失。不得上传恶意文件或真实敏感资料",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未进行业务提交、保存、上传或审批；沿用本会话只读业务边界，不能从未提交表单推定通过"
+  },
+  {
+    "batch": "B01",
+    "page": "出口合同",
+    "route": "/sales/contracts",
+    "id": "E05",
+    "action": "选择超限/不支持的无害测试文件",
+    "expected": "明确拒绝并就地提示；原图保留，表单数据不丢失。不得上传恶意文件或真实敏感资料",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未进行业务提交、保存、上传或审批；沿用本会话只读业务边界，不能从未提交表单推定通过"
+  },
+  {
+    "batch": "B01",
+    "page": "采购合同",
+    "route": "/purchase/contracts",
+    "id": "E05",
+    "action": "选择超限/不支持的无害测试文件",
+    "expected": "明确拒绝并就地提示；原图保留，表单数据不丢失。不得上传恶意文件或真实敏感资料",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未进行业务提交、保存、上传或审批；沿用本会话只读业务边界，不能从未提交表单推定通过"
+  },
+  {
+    "batch": "B01",
+    "page": "出口报价",
+    "route": "/sales/quotations",
+    "id": "E05",
+    "action": "选择超限/不支持的无害测试文件",
+    "expected": "明确拒绝并就地提示；原图保留，表单数据不丢失。不得上传恶意文件或真实敏感资料",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未进行业务提交、保存、上传或审批；沿用本会话只读业务边界，不能从未提交表单推定通过"
+  },
+  {
+    "batch": "B01",
+    "page": "出货明细",
+    "route": "/sales/shipments",
+    "id": "E05",
+    "action": "选择超限/不支持的无害测试文件",
+    "expected": "明确拒绝并就地提示；原图保留，表单数据不丢失。不得上传恶意文件或真实敏感资料",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未进行业务提交、保存、上传或审批；沿用本会话只读业务边界，不能从未提交表单推定通过"
+  },
+  {
+    "batch": "B01",
+    "page": "采购询价",
+    "route": "/purchase/inquiries",
+    "id": "E05",
+    "action": "选择超限/不支持的无害测试文件",
+    "expected": "明确拒绝并就地提示；原图保留，表单数据不丢失。不得上传恶意文件或真实敏感资料",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未进行业务提交、保存、上传或审批；沿用本会话只读业务边界，不能从未提交表单推定通过"
+  },
+  {
+    "batch": "B01",
+    "page": "开票通知",
+    "route": "/purchase/invoice-notices",
+    "id": "E05",
+    "action": "选择超限/不支持的无害测试文件",
+    "expected": "明确拒绝并就地提示；原图保留，表单数据不丢失。不得上传恶意文件或真实敏感资料",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未进行业务提交、保存、上传或审批；沿用本会话只读业务边界，不能从未提交表单推定通过"
+  },
+  {
+    "batch": "B02",
+    "page": "QC 中心",
+    "route": "/quality/inspections",
+    "id": "E05",
+    "action": "选择超限/不支持的无害测试文件",
+    "expected": "明确拒绝并就地提示；原图保留，表单数据不丢失。不得上传恶意文件或真实敏感资料",
+    "result": "未测",
+    "evidence": [],
+    "reason": "上传、替换、删除、保存链路未获业务写入授权；已存图片的只读查看不替代这些步骤"
+  },
+  {
+    "batch": "B02",
+    "page": "我的 QC 任务",
+    "route": "/quality/tasks",
+    "id": "E05",
+    "action": "选择超限/不支持的无害测试文件",
+    "expected": "明确拒绝并就地提示；原图保留，表单数据不丢失。不得上传恶意文件或真实敏感资料",
+    "result": "未测",
+    "evidence": [],
+    "reason": "上传、替换、删除、保存链路未获业务写入授权；已存图片的只读查看不替代这些步骤"
+  },
+  {
+    "batch": "B02",
+    "page": "跟单中心",
+    "route": "/purchase/followup",
+    "id": "E05",
+    "action": "选择超限/不支持的无害测试文件",
+    "expected": "明确拒绝并就地提示；原图保留，表单数据不丢失。不得上传恶意文件或真实敏感资料",
+    "result": "未测",
+    "evidence": [],
+    "reason": "上传、替换、删除、保存链路未获业务写入授权；已存图片的只读查看不替代这些步骤"
+  },
+  {
+    "batch": "B02",
+    "page": "样品登记",
+    "route": "/sample/records",
+    "id": "E05",
+    "action": "选择超限/不支持的无害测试文件",
+    "expected": "明确拒绝并就地提示；原图保留，表单数据不丢失。不得上传恶意文件或真实敏感资料",
+    "result": "未测",
+    "evidence": [],
+    "reason": "上传、替换、删除、保存链路未获业务写入授权；已存图片的只读查看不替代这些步骤"
+  },
+  {
+    "batch": "B02",
+    "page": "打样管理",
+    "route": "/sample/requests",
+    "id": "E05",
+    "action": "选择超限/不支持的无害测试文件",
+    "expected": "明确拒绝并就地提示；原图保留，表单数据不丢失。不得上传恶意文件或真实敏感资料",
+    "result": "未测",
+    "evidence": [],
+    "reason": "上传、替换、删除、保存链路未获业务写入授权；已存图片的只读查看不替代这些步骤"
+  },
+  {
+    "batch": "B02",
+    "page": "寄样管理",
+    "route": "/sample/deliveries",
+    "id": "E05",
+    "action": "选择超限/不支持的无害测试文件",
+    "expected": "明确拒绝并就地提示；原图保留，表单数据不丢失。不得上传恶意文件或真实敏感资料",
+    "result": "未测",
+    "evidence": [],
+    "reason": "上传、替换、删除、保存链路未获业务写入授权；已存图片的只读查看不替代这些步骤"
+  },
+  {
+    "batch": "B02",
+    "page": "入仓",
+    "route": "/warehouse/inbound-orders",
+    "id": "E05",
+    "action": "选择超限/不支持的无害测试文件",
+    "expected": "明确拒绝并就地提示；原图保留，表单数据不丢失。不得上传恶意文件或真实敏感资料",
+    "result": "未测",
+    "evidence": [],
+    "reason": "上传、替换、删除、保存链路未获业务写入授权；已存图片的只读查看不替代这些步骤"
+  },
+  {
+    "batch": "B02",
+    "page": "入库计划",
+    "route": "/warehouse/inbound-plans",
+    "id": "E05",
+    "action": "选择超限/不支持的无害测试文件",
+    "expected": "明确拒绝并就地提示；原图保留，表单数据不丢失。不得上传恶意文件或真实敏感资料",
+    "result": "未测",
+    "evidence": [],
+    "reason": "上传、替换、删除、保存链路未获业务写入授权；已存图片的只读查看不替代这些步骤"
+  },
+  {
+    "batch": "B02",
+    "page": "出库计划",
+    "route": "/warehouse/outbound-plans",
+    "id": "E05",
+    "action": "选择超限/不支持的无害测试文件",
+    "expected": "明确拒绝并就地提示；原图保留，表单数据不丢失。不得上传恶意文件或真实敏感资料",
+    "result": "未测",
+    "evidence": [],
+    "reason": "上传、替换、删除、保存链路未获业务写入授权；已存图片的只读查看不替代这些步骤"
+  },
+  {
+    "batch": "B02",
+    "page": "货物出库",
+    "route": "/warehouse/outbound-orders",
+    "id": "E05",
+    "action": "选择超限/不支持的无害测试文件",
+    "expected": "明确拒绝并就地提示；原图保留，表单数据不丢失。不得上传恶意文件或真实敏感资料",
+    "result": "未测",
+    "evidence": [],
+    "reason": "上传、替换、删除、保存链路未获业务写入授权；已存图片的只读查看不替代这些步骤"
+  },
+  {
+    "batch": "B02",
+    "page": "库存盘点",
+    "route": "/warehouse/stocktakes",
+    "id": "E05",
+    "action": "选择超限/不支持的无害测试文件",
+    "expected": "明确拒绝并就地提示；原图保留，表单数据不丢失。不得上传恶意文件或真实敏感资料",
+    "result": "未测",
+    "evidence": [],
+    "reason": "上传、替换、删除、保存链路未获业务写入授权；已存图片的只读查看不替代这些步骤"
+  },
+  {
+    "batch": "B03",
+    "page": "工作台",
+    "route": "/",
+    "id": "E05",
+    "action": "选择超限/不支持的无害测试文件",
+    "expected": "明确拒绝并就地提示；原图保留，表单数据不丢失。不得上传恶意文件或真实敏感资料",
+    "result": "未测",
+    "evidence": [],
+    "reason": "业务保存/上传/审批等动作未获具体授权；不以源码、单测或未提交草稿代替"
+  },
+  {
+    "batch": "B03",
+    "page": "收款管理",
+    "route": "/finance/receipts",
+    "id": "E05",
+    "action": "选择超限/不支持的无害测试文件",
+    "expected": "明确拒绝并就地提示；原图保留，表单数据不丢失。不得上传恶意文件或真实敏感资料",
+    "result": "未测",
+    "evidence": [],
+    "reason": "业务保存/上传/审批等动作未获具体授权；不以源码、单测或未提交草稿代替"
+  },
+  {
+    "batch": "B03",
+    "page": "付款管理",
+    "route": "/finance/payments",
+    "id": "E05",
+    "action": "选择超限/不支持的无害测试文件",
+    "expected": "明确拒绝并就地提示；原图保留，表单数据不丢失。不得上传恶意文件或真实敏感资料",
+    "result": "未测",
+    "evidence": [],
+    "reason": "业务保存/上传/审批等动作未获具体授权；不以源码、单测或未提交草稿代替"
+  },
+  {
+    "batch": "B03",
+    "page": "付费管理",
+    "route": "/finance/fees",
+    "id": "E05",
+    "action": "选择超限/不支持的无害测试文件",
+    "expected": "明确拒绝并就地提示；原图保留，表单数据不丢失。不得上传恶意文件或真实敏感资料",
+    "result": "未测",
+    "evidence": [],
+    "reason": "业务保存/上传/审批等动作未获具体授权；不以源码、单测或未提交草稿代替"
+  },
+  {
+    "batch": "B03",
+    "page": "核销退税",
+    "route": "/finance/tax",
+    "id": "E05",
+    "action": "选择超限/不支持的无害测试文件",
+    "expected": "明确拒绝并就地提示；原图保留，表单数据不丢失。不得上传恶意文件或真实敏感资料",
+    "result": "未测",
+    "evidence": [],
+    "reason": "业务保存/上传/审批等动作未获具体授权；不以源码、单测或未提交草稿代替"
+  },
+  {
+    "batch": "B03",
+    "page": "杂费管理",
+    "route": "/finance/misc",
+    "id": "E05",
+    "action": "选择超限/不支持的无害测试文件",
+    "expected": "明确拒绝并就地提示；原图保留，表单数据不丢失。不得上传恶意文件或真实敏感资料",
+    "result": "未测",
+    "evidence": [],
+    "reason": "业务保存/上传/审批等动作未获具体授权；不以源码、单测或未提交草稿代替"
+  },
+  {
+    "batch": "B03",
+    "page": "结算核算",
+    "route": "/finance/settlement",
+    "id": "E05",
+    "action": "选择超限/不支持的无害测试文件",
+    "expected": "明确拒绝并就地提示；原图保留，表单数据不丢失。不得上传恶意文件或真实敏感资料",
+    "result": "未测",
+    "evidence": [],
+    "reason": "业务保存/上传/审批等动作未获具体授权；不以源码、单测或未提交草稿代替"
+  },
+  {
+    "batch": "B03",
+    "page": "报销管理",
+    "route": "/finance/reimbursements",
+    "id": "E05",
+    "action": "选择超限/不支持的无害测试文件",
+    "expected": "明确拒绝并就地提示；原图保留，表单数据不丢失。不得上传恶意文件或真实敏感资料",
+    "result": "未测",
+    "evidence": [],
+    "reason": "业务保存/上传/审批等动作未获具体授权；不以源码、单测或未提交草稿代替"
+  },
+  {
+    "batch": "B03",
+    "page": "口岸数据",
+    "route": "/finance/port-data",
+    "id": "E05",
+    "action": "选择超限/不支持的无害测试文件",
+    "expected": "明确拒绝并就地提示；原图保留，表单数据不丢失。不得上传恶意文件或真实敏感资料",
+    "result": "未测",
+    "evidence": [],
+    "reason": "业务保存/上传/审批等动作未获具体授权；不以源码、单测或未提交草稿代替"
+  },
+  {
+    "batch": "B03",
+    "page": "组织管理",
+    "route": "/organization/users",
+    "id": "E05",
+    "action": "选择超限/不支持的无害测试文件",
+    "expected": "明确拒绝并就地提示；原图保留，表单数据不丢失。不得上传恶意文件或真实敏感资料",
+    "result": "未测",
+    "evidence": [],
+    "reason": "业务保存/上传/审批等动作未获具体授权；不以源码、单测或未提交草稿代替"
+  },
+  {
+    "batch": "B03",
+    "page": "MCP 接入",
+    "route": "/system/mcp",
+    "id": "E05",
+    "action": "选择超限/不支持的无害测试文件",
+    "expected": "明确拒绝并就地提示；原图保留，表单数据不丢失。不得上传恶意文件或真实敏感资料",
+    "result": "未测",
+    "evidence": [],
+    "reason": "业务保存/上传/审批等动作未获具体授权；不以源码、单测或未提交草稿代替"
+  },
+  {
+    "batch": "B03",
+    "page": "待办工作区",
+    "route": "/workspace/todos",
+    "id": "E05",
+    "action": "选择超限/不支持的无害测试文件",
+    "expected": "明确拒绝并就地提示；原图保留，表单数据不丢失。不得上传恶意文件或真实敏感资料",
+    "result": "未测",
+    "evidence": [
+      "system-pass/workspace-pages.json"
+    ],
+    "reason": "三档从工作台真实入口进入并滚到页末，已记录当前内容；其余适用控件/数据/权限状态尚未逐项核验，不以页面打开代替验收。"
+  },
+  {
+    "batch": "B03",
+    "page": "日程工作区",
+    "route": "/workspace/schedules",
+    "id": "E05",
+    "action": "选择超限/不支持的无害测试文件",
+    "expected": "明确拒绝并就地提示；原图保留，表单数据不丢失。不得上传恶意文件或真实敏感资料",
+    "result": "未测",
+    "evidence": [
+      "system-pass/workspace-pages.json"
+    ],
+    "reason": "三档从工作台真实入口进入并滚到页末，已记录当前内容；其余适用控件/数据/权限状态尚未逐项核验，不以页面打开代替验收。"
+  },
+  {
+    "batch": "B03",
+    "page": "消息工作区",
+    "route": "/workspace/notifications",
+    "id": "E05",
+    "action": "选择超限/不支持的无害测试文件",
+    "expected": "明确拒绝并就地提示；原图保留，表单数据不丢失。不得上传恶意文件或真实敏感资料",
+    "result": "未测",
+    "evidence": [
+      "system-pass/workspace-pages.json"
+    ],
+    "reason": "三档从工作台真实入口进入并滚到页末，已记录当前内容；其余适用控件/数据/权限状态尚未逐项核验，不以页面打开代替验收。"
+  },
+  {
+    "batch": "B01",
+    "page": "供应商资料",
+    "route": "/masterdata/suppliers",
+    "id": "E06",
+    "action": "点击缩略图、“查看原图”或附件下载",
+    "expected": "实际打开/下载的是预期文件；没有404、空白页或只打开登录页；只读文件打开与上传权限分开",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B01",
+    "page": "客户资料",
+    "route": "/masterdata/customers",
+    "id": "E06",
+    "action": "点击缩略图、“查看原图”或附件下载",
+    "expected": "实际打开/下载的是预期文件；没有404、空白页或只打开登录页；只读文件打开与上传权限分开",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B01",
+    "page": "合作伙伴",
+    "route": "/masterdata/partners",
+    "id": "E06",
+    "action": "点击缩略图、“查看原图”或附件下载",
+    "expected": "实际打开/下载的是预期文件；没有404、空白页或只打开登录页；只读文件打开与上传权限分开",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B01",
+    "page": "单证资料",
+    "route": "/masterdata/document-parties",
+    "id": "E06",
+    "action": "点击缩略图、“查看原图”或附件下载",
+    "expected": "实际打开/下载的是预期文件；没有404、空白页或只打开登录页；只读文件打开与上传权限分开",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B01",
+    "page": "出口合同",
+    "route": "/sales/contracts",
+    "id": "E06",
+    "action": "点击缩略图、“查看原图”或附件下载",
+    "expected": "实际打开/下载的是预期文件；没有404、空白页或只打开登录页；只读文件打开与上传权限分开",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B01",
+    "page": "采购合同",
+    "route": "/purchase/contracts",
+    "id": "E06",
+    "action": "点击缩略图、“查看原图”或附件下载",
+    "expected": "实际打开/下载的是预期文件；没有404、空白页或只打开登录页；只读文件打开与上传权限分开",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B01",
+    "page": "出口报价",
+    "route": "/sales/quotations",
+    "id": "E06",
+    "action": "点击缩略图、“查看原图”或附件下载",
+    "expected": "实际打开/下载的是预期文件；没有404、空白页或只打开登录页；只读文件打开与上传权限分开",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B01",
+    "page": "出货明细",
+    "route": "/sales/shipments",
+    "id": "E06",
+    "action": "点击缩略图、“查看原图”或附件下载",
+    "expected": "实际打开/下载的是预期文件；没有404、空白页或只打开登录页；只读文件打开与上传权限分开",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B01",
+    "page": "采购询价",
+    "route": "/purchase/inquiries",
+    "id": "E06",
+    "action": "点击缩略图、“查看原图”或附件下载",
+    "expected": "实际打开/下载的是预期文件；没有404、空白页或只打开登录页；只读文件打开与上传权限分开",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B01",
+    "page": "开票通知",
+    "route": "/purchase/invoice-notices",
+    "id": "E06",
+    "action": "点击缩略图、“查看原图”或附件下载",
+    "expected": "实际打开/下载的是预期文件；没有404、空白页或只打开登录页；只读文件打开与上传权限分开",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B02",
+    "page": "QC 中心",
+    "route": "/quality/inspections",
+    "id": "E06",
+    "action": "点击缩略图、“查看原图”或附件下载",
+    "expected": "实际打开/下载的是预期文件；没有404、空白页或只打开登录页；只读文件打开与上传权限分开",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+  },
+  {
+    "batch": "B02",
+    "page": "我的 QC 任务",
+    "route": "/quality/tasks",
+    "id": "E06",
+    "action": "点击缩略图、“查看原图”或附件下载",
+    "expected": "实际打开/下载的是预期文件；没有404、空白页或只打开登录页；只读文件打开与上传权限分开",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+  },
+  {
+    "batch": "B02",
+    "page": "跟单中心",
+    "route": "/purchase/followup",
+    "id": "E06",
+    "action": "点击缩略图、“查看原图”或附件下载",
+    "expected": "实际打开/下载的是预期文件；没有404、空白页或只打开登录页；只读文件打开与上传权限分开",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+  },
+  {
+    "batch": "B02",
+    "page": "打样管理",
+    "route": "/sample/requests",
+    "id": "E06",
+    "action": "点击缩略图、“查看原图”或附件下载",
+    "expected": "实际打开/下载的是预期文件；没有404、空白页或只打开登录页；只读文件打开与上传权限分开",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+  },
+  {
+    "batch": "B02",
+    "page": "寄样管理",
+    "route": "/sample/deliveries",
+    "id": "E06",
+    "action": "点击缩略图、“查看原图”或附件下载",
+    "expected": "实际打开/下载的是预期文件；没有404、空白页或只打开登录页；只读文件打开与上传权限分开",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+  },
+  {
+    "batch": "B02",
+    "page": "入仓",
+    "route": "/warehouse/inbound-orders",
+    "id": "E06",
+    "action": "点击缩略图、“查看原图”或附件下载",
+    "expected": "实际打开/下载的是预期文件；没有404、空白页或只打开登录页；只读文件打开与上传权限分开",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+  },
+  {
+    "batch": "B02",
+    "page": "入库计划",
+    "route": "/warehouse/inbound-plans",
+    "id": "E06",
+    "action": "点击缩略图、“查看原图”或附件下载",
+    "expected": "实际打开/下载的是预期文件；没有404、空白页或只打开登录页；只读文件打开与上传权限分开",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+  },
+  {
+    "batch": "B02",
+    "page": "出库计划",
+    "route": "/warehouse/outbound-plans",
+    "id": "E06",
+    "action": "点击缩略图、“查看原图”或附件下载",
+    "expected": "实际打开/下载的是预期文件；没有404、空白页或只打开登录页；只读文件打开与上传权限分开",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+  },
+  {
+    "batch": "B02",
+    "page": "货物出库",
+    "route": "/warehouse/outbound-orders",
+    "id": "E06",
+    "action": "点击缩略图、“查看原图”或附件下载",
+    "expected": "实际打开/下载的是预期文件；没有404、空白页或只打开登录页；只读文件打开与上传权限分开",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+  },
+  {
+    "batch": "B02",
+    "page": "库存盘点",
+    "route": "/warehouse/stocktakes",
+    "id": "E06",
+    "action": "点击缩略图、“查看原图”或附件下载",
+    "expected": "实际打开/下载的是预期文件；没有404、空白页或只打开登录页；只读文件打开与上传权限分开",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+  },
+  {
+    "batch": "B03",
+    "page": "工作台",
+    "route": "/",
+    "id": "E06",
+    "action": "点击缩略图、“查看原图”或附件下载",
+    "expected": "实际打开/下载的是预期文件；没有404、空白页或只打开登录页；只读文件打开与上传权限分开",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "收款管理",
+    "route": "/finance/receipts",
+    "id": "E06",
+    "action": "点击缩略图、“查看原图”或附件下载",
+    "expected": "实际打开/下载的是预期文件；没有404、空白页或只打开登录页；只读文件打开与上传权限分开",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "付款管理",
+    "route": "/finance/payments",
+    "id": "E06",
+    "action": "点击缩略图、“查看原图”或附件下载",
+    "expected": "实际打开/下载的是预期文件；没有404、空白页或只打开登录页；只读文件打开与上传权限分开",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "付费管理",
+    "route": "/finance/fees",
+    "id": "E06",
+    "action": "点击缩略图、“查看原图”或附件下载",
+    "expected": "实际打开/下载的是预期文件；没有404、空白页或只打开登录页；只读文件打开与上传权限分开",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "核销退税",
+    "route": "/finance/tax",
+    "id": "E06",
+    "action": "点击缩略图、“查看原图”或附件下载",
+    "expected": "实际打开/下载的是预期文件；没有404、空白页或只打开登录页；只读文件打开与上传权限分开",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "杂费管理",
+    "route": "/finance/misc",
+    "id": "E06",
+    "action": "点击缩略图、“查看原图”或附件下载",
+    "expected": "实际打开/下载的是预期文件；没有404、空白页或只打开登录页；只读文件打开与上传权限分开",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "结算核算",
+    "route": "/finance/settlement",
+    "id": "E06",
+    "action": "点击缩略图、“查看原图”或附件下载",
+    "expected": "实际打开/下载的是预期文件；没有404、空白页或只打开登录页；只读文件打开与上传权限分开",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "报销管理",
+    "route": "/finance/reimbursements",
+    "id": "E06",
+    "action": "点击缩略图、“查看原图”或附件下载",
+    "expected": "实际打开/下载的是预期文件；没有404、空白页或只打开登录页；只读文件打开与上传权限分开",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "口岸数据",
+    "route": "/finance/port-data",
+    "id": "E06",
+    "action": "点击缩略图、“查看原图”或附件下载",
+    "expected": "实际打开/下载的是预期文件；没有404、空白页或只打开登录页；只读文件打开与上传权限分开",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "组织管理",
+    "route": "/organization/users",
+    "id": "E06",
+    "action": "点击缩略图、“查看原图”或附件下载",
+    "expected": "实际打开/下载的是预期文件；没有404、空白页或只打开登录页；只读文件打开与上传权限分开",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "MCP 接入",
+    "route": "/system/mcp",
+    "id": "E06",
+    "action": "点击缩略图、“查看原图”或附件下载",
+    "expected": "实际打开/下载的是预期文件；没有404、空白页或只打开登录页；只读文件打开与上传权限分开",
+    "result": "未测",
+    "evidence": [],
+    "reason": "尚未执行"
+  },
+  {
+    "batch": "B03",
+    "page": "待办工作区",
+    "route": "/workspace/todos",
+    "id": "E06",
+    "action": "点击缩略图、“查看原图”或附件下载",
+    "expected": "实际打开/下载的是预期文件；没有404、空白页或只打开登录页；只读文件打开与上传权限分开",
+    "result": "未测",
+    "evidence": [
+      "system-pass/workspace-pages.json"
+    ],
+    "reason": "三档从工作台真实入口进入并滚到页末，已记录当前内容；其余适用控件/数据/权限状态尚未逐项核验，不以页面打开代替验收。"
+  },
+  {
+    "batch": "B03",
+    "page": "日程工作区",
+    "route": "/workspace/schedules",
+    "id": "E06",
+    "action": "点击缩略图、“查看原图”或附件下载",
+    "expected": "实际打开/下载的是预期文件；没有404、空白页或只打开登录页；只读文件打开与上传权限分开",
+    "result": "未测",
+    "evidence": [
+      "system-pass/workspace-pages.json"
+    ],
+    "reason": "三档从工作台真实入口进入并滚到页末，已记录当前内容；其余适用控件/数据/权限状态尚未逐项核验，不以页面打开代替验收。"
+  },
+  {
+    "batch": "B03",
+    "page": "消息工作区",
+    "route": "/workspace/notifications",
+    "id": "E06",
+    "action": "点击缩略图、“查看原图”或附件下载",
+    "expected": "实际打开/下载的是预期文件；没有404、空白页或只打开登录页；只读文件打开与上传权限分开",
+    "result": "未测",
+    "evidence": [
+      "system-pass/workspace-pages.json"
+    ],
+    "reason": "三档从工作台真实入口进入并滚到页末，已记录当前内容；其余适用控件/数据/权限状态尚未逐项核验，不以页面打开代替验收。"
+  },
+  {
+    "batch": "B03",
+    "page": "工作台",
+    "route": "/",
+    "id": "A01",
+    "action": "从菜单进入页面、返回列表、刷新详情",
+    "expected": "标题、选中菜单、URL、内容对应；没有跳错页、空白页或无故丢失当前对象",
+    "result": "未测",
+    "evidence": [
+      "readonly/route-scroll-regression.json",
+      "../../UIQA-20261214/batch-500/逐项执行台账.md",
+      "../../UIQA-20261214/norm-500/逐项执行台账.md"
+    ],
+    "reason": "三档菜单入口、页头与 URL 已对照。详情刷新及返回尚未逐一完成。"
+  },
+  {
+    "batch": "B03",
+    "page": "报销管理",
+    "route": "/finance/reimbursements",
+    "id": "A01",
+    "action": "从菜单进入页面、返回列表、刷新详情",
+    "expected": "标题、选中菜单、URL、内容对应；没有跳错页、空白页或无故丢失当前对象",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261214/batch-500/逐项执行台账.md",
+      "../../UIQA-20261214/norm-500/逐项执行台账.md"
+    ],
+    "reason": "三档菜单入口、页头与 URL 已对照。详情刷新及返回尚未逐一完成。"
+  },
+  {
+    "batch": "B03",
+    "page": "口岸数据",
+    "route": "/finance/port-data",
+    "id": "A01",
+    "action": "从菜单进入页面、返回列表、刷新详情",
+    "expected": "标题、选中菜单、URL、内容对应；没有跳错页、空白页或无故丢失当前对象",
+    "result": "未测",
+    "evidence": [
+      "../../UIQA-20261214/batch-500/逐项执行台账.md",
+      "../../UIQA-20261214/norm-500/逐项执行台账.md"
+    ],
+    "reason": "三档菜单入口、页头与 URL 已对照。详情刷新及返回尚未逐一完成。"
+  },
+  {
+    "batch": "B03",
+    "page": "组织管理",
+    "route": "/organization/users",
+    "id": "A01",
+    "action": "从菜单进入页面、返回列表、刷新详情",
+    "expected": "标题、选中菜单、URL、内容对应；没有跳错页、空白页或无故丢失当前对象",
+    "result": "未测",
+    "evidence": [
+      "readonly/route-scroll-regression.json",
+      "../../UIQA-20261214/batch-500/逐项执行台账.md",
+      "../../UIQA-20261214/norm-500/逐项执行台账.md"
+    ],
+    "reason": "三档菜单入口、页头与 URL 已对照。详情刷新及返回尚未逐一完成。"
+  },
+  {
+    "batch": "B03",
+    "page": "MCP 接入",
+    "route": "/system/mcp",
+    "id": "A01",
+    "action": "从菜单进入页面、返回列表、刷新详情",
+    "expected": "标题、选中菜单、URL、内容对应；没有跳错页、空白页或无故丢失当前对象",
+    "result": "未测",
+    "evidence": [
+      "readonly/route-scroll-regression.json",
+      "../../UIQA-20261214/batch-500/逐项执行台账.md"
+    ],
+    "reason": "已完成该页三档跨页导航定位子场景；页面其余区域、控件、对象与状态尚未完整核验。 2026-12-14 增补部分场景证据，整项其余状态待验收。"
+  },
+  {
+    "batch": "B03",
+    "page": "待办工作区",
+    "route": "/workspace/todos",
+    "id": "A01",
+    "action": "从菜单进入页面、返回列表、刷新详情",
+    "expected": "标题、选中菜单、URL、内容对应；没有跳错页、空白页或无故丢失当前对象",
+    "result": "未测",
+    "evidence": [
+      "system-pass/workspace-pages.json",
+      "../../UIQA-20261214/batch-500/逐项执行台账.md"
+    ],
+    "reason": "三档从工作台真实入口进入并滚到页末，已记录当前内容；其余适用控件/数据/权限状态尚未逐项核验，不以页面打开代替验收。 2026-12-14 增补部分场景证据，整项其余状态待验收。"
+  },
+  {
+    "batch": "B03",
+    "page": "日程工作区",
+    "route": "/workspace/schedules",
+    "id": "A01",
+    "action": "从菜单进入页面、返回列表、刷新详情",
+    "expected": "标题、选中菜单、URL、内容对应；没有跳错页、空白页或无故丢失当前对象",
+    "result": "未测",
+    "evidence": [
+      "system-pass/workspace-pages.json",
+      "../../UIQA-20261214/batch-500/逐项执行台账.md"
+    ],
+    "reason": "三档从工作台真实入口进入并滚到页末，已记录当前内容；其余适用控件/数据/权限状态尚未逐项核验，不以页面打开代替验收。 2026-12-14 增补部分场景证据，整项其余状态待验收。"
+  },
+  {
+    "batch": "B03",
+    "page": "消息工作区",
+    "route": "/workspace/notifications",
+    "id": "A01",
+    "action": "从菜单进入页面、返回列表、刷新详情",
+    "expected": "标题、选中菜单、URL、内容对应；没有跳错页、空白页或无故丢失当前对象",
+    "result": "未测",
+    "evidence": [
+      "system-pass/workspace-pages.json"
+    ],
+    "reason": "三档从工作台真实入口进入并滚到页末，已记录当前内容；其余适用控件/数据/权限状态尚未逐项核验，不以页面打开代替验收。"
+  },
+  {
+    "batch": "B01",
+    "page": "商品资料",
+    "route": "/masterdata/products",
+    "id": "C04",
+    "action": "选择开始/结束日期→查询→重置",
+    "expected": "日期范围显示与查询一致；中文月份/星期统一；分隔符居中；重置真正清空",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B01",
+    "page": "供应商资料",
+    "route": "/masterdata/suppliers",
+    "id": "C04",
+    "action": "选择开始/结束日期→查询→重置",
+    "expected": "日期范围显示与查询一致；中文月份/星期统一；分隔符居中；重置真正清空",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  },
+  {
+    "batch": "B01",
+    "page": "客户资料",
+    "route": "/masterdata/customers",
+    "id": "C04",
+    "action": "选择开始/结束日期→查询→重置",
+    "expected": "日期范围显示与查询一致；中文月份/星期统一；分隔符居中；重置真正清空",
+    "result": "未测",
+    "evidence": [],
+    "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+  }
+]

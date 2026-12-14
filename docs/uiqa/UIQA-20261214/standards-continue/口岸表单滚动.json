@@ -1,0 +1,628 @@
+[
+  {
+    "route": "/finance/port-data",
+    "viewport": [
+      1440,
+      900
+    ],
+    "controls": [
+      {
+        "label": "批次号",
+        "type": "text",
+        "value": "",
+        "bounds": {
+          "x": 281,
+          "y": 776.4453125,
+          "width": 1118,
+          "height": 36,
+          "top": 776.4453125,
+          "right": 1399,
+          "bottom": 812.4453125,
+          "left": 281
+        },
+        "scrollY": 0,
+        "visible": true,
+        "shot": "screenshots/finance-port-data-1440-form-field-0.png"
+      },
+      {
+        "label": "数据来源",
+        "type": "text",
+        "value": "",
+        "bounds": {
+          "x": 281,
+          "y": 846.4453125,
+          "width": 1118,
+          "height": 36,
+          "top": 846.4453125,
+          "right": 1399,
+          "bottom": 882.4453125,
+          "left": 281
+        },
+        "scrollY": 0,
+        "visible": true
+      },
+      {
+        "label": "导入日期",
+        "type": "date",
+        "value": "",
+        "bounds": {
+          "x": 281,
+          "y": 431.9453125,
+          "width": 1118,
+          "height": 36,
+          "top": 431.9453125,
+          "right": 1399,
+          "bottom": 467.9453125,
+          "left": 281
+        },
+        "scrollY": 484.5,
+        "visible": true
+      },
+      {
+        "label": "报关数据明细",
+        "type": "DIV",
+        "bounds": {
+          "x": 281,
+          "y": 485.9453125,
+          "width": 1118,
+          "height": 30.375,
+          "top": 485.9453125,
+          "right": 1399,
+          "bottom": 516.3203125,
+          "left": 281
+        },
+        "scrollY": 484.5,
+        "visible": true,
+        "shot": "screenshots/finance-port-data-1440-form-field-3.png"
+      },
+      {
+        "label": "报关单号",
+        "type": "text",
+        "value": "",
+        "bounds": {
+          "x": 281,
+          "y": 552.3203125,
+          "width": 1118,
+          "height": 36,
+          "top": 552.3203125,
+          "right": 1399,
+          "bottom": 588.3203125,
+          "left": 281
+        },
+        "scrollY": 484.5,
+        "visible": true
+      },
+      {
+        "label": "报关回单号",
+        "type": "text",
+        "value": "",
+        "bounds": {
+          "x": 281,
+          "y": 622.3203125,
+          "width": 1118,
+          "height": 36,
+          "top": 622.3203125,
+          "right": 1399,
+          "bottom": 658.3203125,
+          "left": 281
+        },
+        "scrollY": 484.5,
+        "visible": true
+      },
+      {
+        "label": "进出口类型\n出口",
+        "type": "search",
+        "value": "",
+        "bounds": {
+          "x": 292,
+          "y": 697.3203125,
+          "width": 1078,
+          "height": 26,
+          "top": 697.3203125,
+          "right": 1370,
+          "bottom": 723.3203125,
+          "left": 292
+        },
+        "scrollY": 484.5,
+        "visible": true
+      },
+      {
+        "label": "商品名称",
+        "type": "text",
+        "value": "",
+        "bounds": {
+          "x": 281,
+          "y": 762.3203125,
+          "width": 1118,
+          "height": 36,
+          "top": 762.3203125,
+          "right": 1399,
+          "bottom": 798.3203125,
+          "left": 281
+        },
+        "scrollY": 484.5,
+        "visible": true
+      },
+      {
+        "label": "报关金额",
+        "type": "text",
+        "value": "",
+        "bounds": {
+          "x": 281,
+          "y": 832.3203125,
+          "width": 1118,
+          "height": 36,
+          "top": 832.3203125,
+          "right": 1399,
+          "bottom": 868.3203125,
+          "left": 281
+        },
+        "scrollY": 484.5,
+        "visible": true
+      },
+      {
+        "label": "币种",
+        "type": "text",
+        "value": "USD",
+        "bounds": {
+          "x": 281,
+          "y": 762.8203125,
+          "width": 1118,
+          "height": 36,
+          "top": 762.8203125,
+          "right": 1399,
+          "bottom": 798.8203125,
+          "left": 281
+        },
+        "scrollY": 624,
+        "visible": true
+      },
+      {
+        "label": "导入数据",
+        "type": "submit",
+        "value": "",
+        "bounds": {
+          "x": 281,
+          "y": 814.8203125,
+          "width": 111.046875,
+          "height": 36,
+          "top": 814.8203125,
+          "right": 392.046875,
+          "bottom": 850.8203125,
+          "left": 281
+        },
+        "scrollY": 624,
+        "visible": true,
+        "shot": "screenshots/finance-port-data-1440-form-field-10.png"
+      }
+    ],
+    "initial": {
+      "formCount": 1,
+      "viewport": [
+        1440,
+        900
+      ],
+      "bundle": [
+        "http://localhost:8080/assets/index-QRvSyCSn.js"
+      ],
+      "count": 11
+    }
+  },
+  {
+    "route": "/finance/port-data",
+    "viewport": [
+      390,
+      844
+    ],
+    "controls": [
+      {
+        "label": "批次号",
+        "type": "text",
+        "value": "",
+        "bounds": {
+          "x": 31,
+          "y": 422.9921875,
+          "width": 328,
+          "height": 44,
+          "top": 422.9921875,
+          "right": 359,
+          "bottom": 466.9921875,
+          "left": 31
+        },
+        "scrollY": 651.5,
+        "visible": true,
+        "shot": "screenshots/finance-port-data-390-form-field-0.png"
+      },
+      {
+        "label": "数据来源",
+        "type": "text",
+        "value": "",
+        "bounds": {
+          "x": 31,
+          "y": 500.9921875,
+          "width": 328,
+          "height": 44,
+          "top": 500.9921875,
+          "right": 359,
+          "bottom": 544.9921875,
+          "left": 31
+        },
+        "scrollY": 651.5,
+        "visible": true
+      },
+      {
+        "label": "导入日期",
+        "type": "date",
+        "value": "",
+        "bounds": {
+          "x": 31,
+          "y": 578.9921875,
+          "width": 328,
+          "height": 44,
+          "top": 578.9921875,
+          "right": 359,
+          "bottom": 622.9921875,
+          "left": 31
+        },
+        "scrollY": 651.5,
+        "visible": true
+      },
+      {
+        "label": "报关数据明细",
+        "type": "DIV",
+        "bounds": {
+          "x": 31,
+          "y": 640.9921875,
+          "width": 328,
+          "height": 30.375,
+          "top": 640.9921875,
+          "right": 359,
+          "bottom": 671.3671875,
+          "left": 31
+        },
+        "scrollY": 651.5,
+        "visible": true,
+        "shot": "screenshots/finance-port-data-390-form-field-3.png"
+      },
+      {
+        "label": "报关单号",
+        "type": "text",
+        "value": "",
+        "bounds": {
+          "x": 31,
+          "y": 707.3671875,
+          "width": 328,
+          "height": 44,
+          "top": 707.3671875,
+          "right": 359,
+          "bottom": 751.3671875,
+          "left": 31
+        },
+        "scrollY": 651.5,
+        "visible": true
+      },
+      {
+        "label": "报关回单号",
+        "type": "text",
+        "value": "",
+        "bounds": {
+          "x": 31,
+          "y": 785.3671875,
+          "width": 328,
+          "height": 44,
+          "top": 785.3671875,
+          "right": 359,
+          "bottom": 829.3671875,
+          "left": 31
+        },
+        "scrollY": 651.5,
+        "visible": true
+      },
+      {
+        "label": "进出口类型\n出口",
+        "type": "search",
+        "value": "",
+        "bounds": {
+          "x": 42,
+          "y": 479.8671875,
+          "width": 288,
+          "height": 34,
+          "top": 479.8671875,
+          "right": 330,
+          "bottom": 513.8671875,
+          "left": 42
+        },
+        "scrollY": 1040,
+        "visible": true
+      },
+      {
+        "label": "商品名称",
+        "type": "text",
+        "value": "",
+        "bounds": {
+          "x": 31,
+          "y": 552.8671875,
+          "width": 328,
+          "height": 44,
+          "top": 552.8671875,
+          "right": 359,
+          "bottom": 596.8671875,
+          "left": 31
+        },
+        "scrollY": 1040,
+        "visible": true
+      },
+      {
+        "label": "报关金额",
+        "type": "text",
+        "value": "",
+        "bounds": {
+          "x": 31,
+          "y": 630.8671875,
+          "width": 328,
+          "height": 44,
+          "top": 630.8671875,
+          "right": 359,
+          "bottom": 674.8671875,
+          "left": 31
+        },
+        "scrollY": 1040,
+        "visible": true
+      },
+      {
+        "label": "币种",
+        "type": "text",
+        "value": "USD",
+        "bounds": {
+          "x": 31,
+          "y": 708.8671875,
+          "width": 328,
+          "height": 44,
+          "top": 708.8671875,
+          "right": 359,
+          "bottom": 752.8671875,
+          "left": 31
+        },
+        "scrollY": 1040,
+        "visible": true
+      },
+      {
+        "label": "导入数据",
+        "type": "submit",
+        "value": "",
+        "bounds": {
+          "x": 31,
+          "y": 768.8671875,
+          "width": 111.046875,
+          "height": 44,
+          "top": 768.8671875,
+          "right": 142.046875,
+          "bottom": 812.8671875,
+          "left": 31
+        },
+        "scrollY": 1040,
+        "visible": true,
+        "shot": "screenshots/finance-port-data-390-form-field-10.png"
+      }
+    ],
+    "initial": {
+      "formCount": 1,
+      "viewport": [
+        390,
+        844
+      ],
+      "bundle": [
+        "http://localhost:8080/assets/index-QRvSyCSn.js"
+      ],
+      "count": 11
+    }
+  },
+  {
+    "route": "/finance/port-data",
+    "viewport": [
+      1280,
+      720
+    ],
+    "controls": [
+      {
+        "label": "批次号",
+        "type": "text",
+        "value": "",
+        "bounds": {
+          "x": 281,
+          "y": 326.9453125,
+          "width": 958,
+          "height": 36,
+          "top": 326.9453125,
+          "right": 1239,
+          "bottom": 362.9453125,
+          "left": 281
+        },
+        "scrollY": 449.5,
+        "visible": true,
+        "screenshotError": "PageUnresponsiveError: Page p1 (http://localhost:8080/finance/port-data) did not answer Page.captureScreenshot within 15000ms, but it still answers JavaScript (document.readyState is \"complete\"), so no navigation is pending and nothing was stopped. A screenshot waits for the Page to render a frame, and it has not rendered one yet, usually because render-blocking resources such as stylesheets, fonts or synchronous scripts are still loading. Wait with page.waitForLoadState() and retry at most once; page.snapshot() and page.evaluate() work meanwhile, and page.evaluate() can read a canvas through canvas.toDataURL('image/png')."
+      },
+      {
+        "label": "数据来源",
+        "type": "text",
+        "value": "",
+        "bounds": {
+          "x": 281,
+          "y": 396.9453125,
+          "width": 958,
+          "height": 36,
+          "top": 396.9453125,
+          "right": 1239,
+          "bottom": 432.9453125,
+          "left": 281
+        },
+        "scrollY": 449.5,
+        "visible": true
+      },
+      {
+        "label": "导入日期",
+        "type": "date",
+        "value": "",
+        "bounds": {
+          "x": 281,
+          "y": 466.9453125,
+          "width": 958,
+          "height": 36,
+          "top": 466.9453125,
+          "right": 1239,
+          "bottom": 502.9453125,
+          "left": 281
+        },
+        "scrollY": 449.5,
+        "visible": true
+      },
+      {
+        "label": "报关数据明细",
+        "type": "DIV",
+        "bounds": {
+          "x": 281,
+          "y": 520.9453125,
+          "width": 958,
+          "height": 30.375,
+          "top": 520.9453125,
+          "right": 1239,
+          "bottom": 551.3203125,
+          "left": 281
+        },
+        "scrollY": 449.5,
+        "visible": true
+      },
+      {
+        "label": "报关单号",
+        "type": "text",
+        "value": "",
+        "bounds": {
+          "x": 281,
+          "y": 587.3203125,
+          "width": 958,
+          "height": 36,
+          "top": 587.3203125,
+          "right": 1239,
+          "bottom": 623.3203125,
+          "left": 281
+        },
+        "scrollY": 449.5,
+        "visible": true
+      },
+      {
+        "label": "报关回单号",
+        "type": "text",
+        "value": "",
+        "bounds": {
+          "x": 281,
+          "y": 341.8203125,
+          "width": 958,
+          "height": 36,
+          "top": 341.8203125,
+          "right": 1239,
+          "bottom": 377.8203125,
+          "left": 281
+        },
+        "scrollY": 765,
+        "visible": true
+      },
+      {
+        "label": "进出口类型\n出口",
+        "type": "search",
+        "value": "",
+        "bounds": {
+          "x": 292,
+          "y": 416.8203125,
+          "width": 918,
+          "height": 26,
+          "top": 416.8203125,
+          "right": 1210,
+          "bottom": 442.8203125,
+          "left": 292
+        },
+        "scrollY": 765,
+        "visible": true
+      },
+      {
+        "label": "商品名称",
+        "type": "text",
+        "value": "",
+        "bounds": {
+          "x": 281,
+          "y": 481.8203125,
+          "width": 958,
+          "height": 36,
+          "top": 481.8203125,
+          "right": 1239,
+          "bottom": 517.8203125,
+          "left": 281
+        },
+        "scrollY": 765,
+        "visible": true
+      },
+      {
+        "label": "报关金额",
+        "type": "text",
+        "value": "",
+        "bounds": {
+          "x": 281,
+          "y": 551.8203125,
+          "width": 958,
+          "height": 36,
+          "top": 551.8203125,
+          "right": 1239,
+          "bottom": 587.8203125,
+          "left": 281
+        },
+        "scrollY": 765,
+        "visible": true
+      },
+      {
+        "label": "币种",
+        "type": "text",
+        "value": "USD",
+        "bounds": {
+          "x": 281,
+          "y": 621.8203125,
+          "width": 958,
+          "height": 36,
+          "top": 621.8203125,
+          "right": 1239,
+          "bottom": 657.8203125,
+          "left": 281
+        },
+        "scrollY": 765,
+        "visible": true
+      },
+      {
+        "label": "导入数据",
+        "type": "submit",
+        "value": "",
+        "bounds": {
+          "x": 281,
+          "y": 634.8203125,
+          "width": 111.046875,
+          "height": 36,
+          "top": 634.8203125,
+          "right": 392.046875,
+          "bottom": 670.8203125,
+          "left": 281
+        },
+        "scrollY": 804,
+        "visible": true,
+        "shot": "screenshots/finance-port-data-1280-form-field-10.png"
+      }
+    ],
+    "initial": {
+      "formCount": 1,
+      "viewport": [
+        1280,
+        720
+      ],
+      "bundle": [
+        "http://localhost:8080/assets/index-QRvSyCSn.js"
+      ],
+      "count": 11
+    }
+  }
+]
