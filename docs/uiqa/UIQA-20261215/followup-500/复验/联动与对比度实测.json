@@ -1,0 +1,1529 @@
+[
+  {
+    "route": "/finance/receipts",
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-DZnz6Nwi.js",
+    "initial": {
+      "title": "水单录入",
+      "fields": {
+        "银行水单号": "",
+        "收款日期": "2026-12-15",
+        "付款人": "",
+        "客户名称": "",
+        "收款金额": "",
+        "币种": "USD",
+        "收款银行账号": "",
+        "银行流水号": "",
+        "备注": ""
+      },
+      "options": {
+        "客户": {
+          "value": "搜索客户编号或名称",
+          "empty": true
+        },
+        "收款性质\n预收款": {
+          "value": "预收款",
+          "empty": false
+        }
+      }
+    },
+    "selected": {
+      "title": "水单录入",
+      "fields": {
+        "银行水单号": "",
+        "收款日期": "2026-12-15",
+        "付款人": "验收资料P03",
+        "客户名称": "验收资料P03",
+        "收款金额": "",
+        "币种": "USD",
+        "收款银行账号": "",
+        "银行流水号": "",
+        "备注": ""
+      },
+      "options": {
+        "客户": {
+          "value": "验收资料P03",
+          "empty": false
+        },
+        "收款性质\n预收款": {
+          "value": "预收款",
+          "empty": false
+        }
+      }
+    },
+    "switched": {
+      "title": "水单录入",
+      "fields": {
+        "银行水单号": "",
+        "收款日期": "2026-12-15",
+        "付款人": "演示客户｜海湾家居贸易",
+        "客户名称": "演示客户｜海湾家居贸易",
+        "收款金额": "",
+        "币种": "USD",
+        "收款银行账号": "",
+        "银行流水号": "",
+        "备注": ""
+      },
+      "options": {
+        "客户": {
+          "value": "演示客户｜海湾家居贸易",
+          "empty": false
+        },
+        "收款性质\n预收款": {
+          "value": "预收款",
+          "empty": false
+        }
+      }
+    },
+    "switchShot": "screenshots/finance-receipts-retest-1440-switch.png",
+    "cleared": {
+      "title": "水单录入",
+      "fields": {
+        "银行水单号": "",
+        "收款日期": "2026-12-15",
+        "付款人": "",
+        "客户名称": "",
+        "收款金额": "",
+        "币种": "USD",
+        "收款银行账号": "",
+        "银行流水号": "",
+        "备注": ""
+      },
+      "options": {
+        "客户": {
+          "value": "搜索客户编号或名称",
+          "empty": true
+        },
+        "收款性质\n预收款": {
+          "value": "预收款",
+          "empty": false
+        }
+      }
+    },
+    "clearShot": "screenshots/finance-receipts-retest-1440-clear.png",
+    "manual": {
+      "title": "水单录入",
+      "fields": {
+        "银行水单号": "",
+        "收款日期": "2026-12-15",
+        "付款人": "UIQA 未保存第三方付款人",
+        "客户名称": "",
+        "收款金额": "",
+        "币种": "USD",
+        "收款银行账号": "",
+        "银行流水号": "",
+        "备注": ""
+      },
+      "options": {
+        "客户": {
+          "value": "搜索客户编号或名称",
+          "empty": true
+        },
+        "收款性质\n预收款": {
+          "value": "预收款",
+          "empty": false
+        }
+      }
+    },
+    "manualShot": "screenshots/finance-receipts-retest-1440-manual.png"
+  },
+  {
+    "route": "/finance/receipts",
+    "view": [
+      1280,
+      720
+    ],
+    "build": "index-DZnz6Nwi.js",
+    "initial": {
+      "title": "水单录入",
+      "fields": {
+        "银行水单号": "",
+        "收款日期": "2026-12-15",
+        "付款人": "",
+        "客户名称": "",
+        "收款金额": "",
+        "币种": "USD",
+        "收款银行账号": "",
+        "银行流水号": "",
+        "备注": ""
+      },
+      "options": {
+        "客户": {
+          "value": "搜索客户编号或名称",
+          "empty": true
+        },
+        "收款性质\n预收款": {
+          "value": "预收款",
+          "empty": false
+        }
+      }
+    },
+    "selected": {
+      "title": "水单录入",
+      "fields": {
+        "银行水单号": "",
+        "收款日期": "2026-12-15",
+        "付款人": "验收资料P03",
+        "客户名称": "验收资料P03",
+        "收款金额": "",
+        "币种": "USD",
+        "收款银行账号": "",
+        "银行流水号": "",
+        "备注": ""
+      },
+      "options": {
+        "客户": {
+          "value": "验收资料P03",
+          "empty": false
+        },
+        "收款性质\n预收款": {
+          "value": "预收款",
+          "empty": false
+        }
+      }
+    },
+    "switched": {
+      "title": "水单录入",
+      "fields": {
+        "银行水单号": "",
+        "收款日期": "2026-12-15",
+        "付款人": "演示客户｜海湾家居贸易",
+        "客户名称": "演示客户｜海湾家居贸易",
+        "收款金额": "",
+        "币种": "USD",
+        "收款银行账号": "",
+        "银行流水号": "",
+        "备注": ""
+      },
+      "options": {
+        "客户": {
+          "value": "演示客户｜海湾家居贸易",
+          "empty": false
+        },
+        "收款性质\n预收款": {
+          "value": "预收款",
+          "empty": false
+        }
+      }
+    },
+    "switchShot": "screenshots/finance-receipts-retest-1280-switch.png",
+    "cleared": {
+      "title": "水单录入",
+      "fields": {
+        "银行水单号": "",
+        "收款日期": "2026-12-15",
+        "付款人": "",
+        "客户名称": "",
+        "收款金额": "",
+        "币种": "USD",
+        "收款银行账号": "",
+        "银行流水号": "",
+        "备注": ""
+      },
+      "options": {
+        "客户": {
+          "value": "搜索客户编号或名称",
+          "empty": true
+        },
+        "收款性质\n预收款": {
+          "value": "预收款",
+          "empty": false
+        }
+      }
+    },
+    "clearShot": "screenshots/finance-receipts-retest-1280-clear.png",
+    "manual": {
+      "title": "水单录入",
+      "fields": {
+        "银行水单号": "",
+        "收款日期": "2026-12-15",
+        "付款人": "UIQA 未保存第三方付款人",
+        "客户名称": "",
+        "收款金额": "",
+        "币种": "USD",
+        "收款银行账号": "",
+        "银行流水号": "",
+        "备注": ""
+      },
+      "options": {
+        "客户": {
+          "value": "搜索客户编号或名称",
+          "empty": true
+        },
+        "收款性质\n预收款": {
+          "value": "预收款",
+          "empty": false
+        }
+      }
+    },
+    "manualShot": "screenshots/finance-receipts-retest-1280-manual.png"
+  },
+  {
+    "route": "/finance/receipts",
+    "view": [
+      390,
+      844
+    ],
+    "build": "index-DZnz6Nwi.js",
+    "initial": {
+      "title": "水单录入",
+      "fields": {
+        "银行水单号": "",
+        "收款日期": "2026-12-15",
+        "付款人": "",
+        "客户名称": "",
+        "收款金额": "",
+        "币种": "USD",
+        "收款银行账号": "",
+        "银行流水号": "",
+        "备注": ""
+      },
+      "options": {
+        "客户": {
+          "value": "搜索客户编号或名称",
+          "empty": true
+        },
+        "收款性质\n预收款": {
+          "value": "预收款",
+          "empty": false
+        }
+      }
+    },
+    "selected": {
+      "title": "水单录入",
+      "fields": {
+        "银行水单号": "",
+        "收款日期": "2026-12-15",
+        "付款人": "验收资料P03",
+        "客户名称": "验收资料P03",
+        "收款金额": "",
+        "币种": "USD",
+        "收款银行账号": "",
+        "银行流水号": "",
+        "备注": ""
+      },
+      "options": {
+        "客户": {
+          "value": "验收资料P03",
+          "empty": false
+        },
+        "收款性质\n预收款": {
+          "value": "预收款",
+          "empty": false
+        }
+      }
+    },
+    "switched": {
+      "title": "水单录入",
+      "fields": {
+        "银行水单号": "",
+        "收款日期": "2026-12-15",
+        "付款人": "演示客户｜海湾家居贸易",
+        "客户名称": "演示客户｜海湾家居贸易",
+        "收款金额": "",
+        "币种": "USD",
+        "收款银行账号": "",
+        "银行流水号": "",
+        "备注": ""
+      },
+      "options": {
+        "客户": {
+          "value": "演示客户｜海湾家居贸易",
+          "empty": false
+        },
+        "收款性质\n预收款": {
+          "value": "预收款",
+          "empty": false
+        }
+      }
+    },
+    "switchShot": "screenshots/finance-receipts-retest-390-switch.png",
+    "cleared": {
+      "title": "水单录入",
+      "fields": {
+        "银行水单号": "",
+        "收款日期": "2026-12-15",
+        "付款人": "",
+        "客户名称": "",
+        "收款金额": "",
+        "币种": "USD",
+        "收款银行账号": "",
+        "银行流水号": "",
+        "备注": ""
+      },
+      "options": {
+        "客户": {
+          "value": "搜索客户编号或名称",
+          "empty": true
+        },
+        "收款性质\n预收款": {
+          "value": "预收款",
+          "empty": false
+        }
+      }
+    },
+    "clearShot": "screenshots/finance-receipts-retest-390-clear.png",
+    "manual": {
+      "title": "水单录入",
+      "fields": {
+        "银行水单号": "",
+        "收款日期": "2026-12-15",
+        "付款人": "UIQA 未保存第三方付款人",
+        "客户名称": "",
+        "收款金额": "",
+        "币种": "USD",
+        "收款银行账号": "",
+        "银行流水号": "",
+        "备注": ""
+      },
+      "options": {
+        "客户": {
+          "value": "搜索客户编号或名称",
+          "empty": true
+        },
+        "收款性质\n预收款": {
+          "value": "预收款",
+          "empty": false
+        }
+      }
+    },
+    "manualShot": "screenshots/finance-receipts-retest-390-manual.png"
+  },
+  {
+    "route": "/sample/requests",
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-DZnz6Nwi.js",
+    "initial": {
+      "title": "新增打样单",
+      "fields": {
+        "打样单号": "",
+        "打样日期": "2026-12-15",
+        "要求完成日期": "2026-12-15",
+        "客户打样要求": "",
+        "明细产品编号": "",
+        "明细产品名称": "",
+        "明细规格": "",
+        "明细数量": "1",
+        "明细单位": "pcs",
+        "明细要求": ""
+      },
+      "options": {
+        "打样状态\n草稿": {
+          "value": "草稿",
+          "empty": false
+        },
+        "关联报价": {
+          "value": "输入关键词搜索",
+          "empty": true
+        },
+        "打样客户": {
+          "value": "输入关键词搜索",
+          "empty": true
+        },
+        "打样产品": {
+          "value": "输入关键词搜索",
+          "empty": true
+        },
+        "供应商": {
+          "value": "输入关键词搜索",
+          "empty": true
+        },
+        "打样去向\n内部打样": {
+          "value": "内部打样",
+          "empty": false
+        }
+      }
+    },
+    "selected": {
+      "title": "新增打样单",
+      "fields": {
+        "打样单号": "",
+        "打样日期": "2026-12-15",
+        "要求完成日期": "2026-12-15",
+        "客户打样要求": "",
+        "明细产品编号": "",
+        "明细产品名称": "",
+        "明细规格": "",
+        "明细数量": "1",
+        "明细单位": "pcs",
+        "明细要求": ""
+      },
+      "options": {
+        "打样状态\n草稿": {
+          "value": "草稿",
+          "empty": false
+        },
+        "关联报价": {
+          "value": "QT-A33KVZ / QA261112 测试客户",
+          "empty": false
+        },
+        "打样客户": {
+          "value": "QA261112 测试客户",
+          "empty": false
+        },
+        "打样产品": {
+          "value": "QA261112-P01 / QA261112 验收测试围巾",
+          "empty": false
+        },
+        "供应商": {
+          "value": "输入关键词搜索",
+          "empty": true
+        },
+        "打样去向\n内部打样": {
+          "value": "内部打样",
+          "empty": false
+        }
+      }
+    },
+    "selectShot": "screenshots/sample-requests-retest-1440-select.png",
+    "cleared": {
+      "title": "新增打样单",
+      "fields": {
+        "打样单号": "",
+        "打样日期": "2026-12-15",
+        "要求完成日期": "2026-12-15",
+        "客户打样要求": "",
+        "明细产品编号": "",
+        "明细产品名称": "",
+        "明细规格": "",
+        "明细数量": "1",
+        "明细单位": "pcs",
+        "明细要求": ""
+      },
+      "options": {
+        "打样状态\n草稿": {
+          "value": "草稿",
+          "empty": false
+        },
+        "关联报价": {
+          "value": "输入关键词搜索",
+          "empty": true
+        },
+        "打样客户": {
+          "value": "输入关键词搜索",
+          "empty": true
+        },
+        "打样产品": {
+          "value": "输入关键词搜索",
+          "empty": true
+        },
+        "供应商": {
+          "value": "输入关键词搜索",
+          "empty": true
+        },
+        "打样去向\n内部打样": {
+          "value": "内部打样",
+          "empty": false
+        }
+      }
+    },
+    "clearShot": "screenshots/sample-requests-retest-1440-clear.png",
+    "manual": {
+      "title": "新增打样单",
+      "fields": {
+        "打样单号": "",
+        "打样日期": "2026-12-15",
+        "要求完成日期": "2026-12-15",
+        "客户打样要求": "",
+        "明细产品编号": "",
+        "明细产品名称": "",
+        "明细规格": "",
+        "明细数量": "1",
+        "明细单位": "pcs",
+        "明细要求": ""
+      },
+      "options": {
+        "打样状态\n草稿": {
+          "value": "草稿",
+          "empty": false
+        },
+        "关联报价": {
+          "value": "输入关键词搜索",
+          "empty": true
+        },
+        "打样客户": {
+          "value": "演示客户｜海湾家居贸易",
+          "empty": false
+        },
+        "打样产品": {
+          "value": "输入关键词搜索",
+          "empty": true
+        },
+        "供应商": {
+          "value": "输入关键词搜索",
+          "empty": true
+        },
+        "打样去向\n内部打样": {
+          "value": "内部打样",
+          "empty": false
+        }
+      }
+    },
+    "manualShot": "screenshots/sample-requests-retest-1440-manual.png"
+  },
+  {
+    "route": "/sample/requests",
+    "view": [
+      1280,
+      720
+    ],
+    "build": "index-DZnz6Nwi.js",
+    "initial": {
+      "title": "新增打样单",
+      "fields": {
+        "打样单号": "",
+        "打样日期": "2026-12-15",
+        "要求完成日期": "2026-12-15",
+        "客户打样要求": "",
+        "明细产品编号": "",
+        "明细产品名称": "",
+        "明细规格": "",
+        "明细数量": "1",
+        "明细单位": "pcs",
+        "明细要求": ""
+      },
+      "options": {
+        "打样状态\n草稿": {
+          "value": "草稿",
+          "empty": false
+        },
+        "关联报价": {
+          "value": "输入关键词搜索",
+          "empty": true
+        },
+        "打样客户": {
+          "value": "输入关键词搜索",
+          "empty": true
+        },
+        "打样产品": {
+          "value": "输入关键词搜索",
+          "empty": true
+        },
+        "供应商": {
+          "value": "输入关键词搜索",
+          "empty": true
+        },
+        "打样去向\n内部打样": {
+          "value": "内部打样",
+          "empty": false
+        }
+      }
+    },
+    "selected": {
+      "title": "新增打样单",
+      "fields": {
+        "打样单号": "",
+        "打样日期": "2026-12-15",
+        "要求完成日期": "2026-12-15",
+        "客户打样要求": "",
+        "明细产品编号": "",
+        "明细产品名称": "",
+        "明细规格": "",
+        "明细数量": "1",
+        "明细单位": "pcs",
+        "明细要求": ""
+      },
+      "options": {
+        "打样状态\n草稿": {
+          "value": "草稿",
+          "empty": false
+        },
+        "关联报价": {
+          "value": "QT-A33KVZ / QA261112 测试客户",
+          "empty": false
+        },
+        "打样客户": {
+          "value": "QA261112 测试客户",
+          "empty": false
+        },
+        "打样产品": {
+          "value": "QA261112-P01 / QA261112 验收测试围巾",
+          "empty": false
+        },
+        "供应商": {
+          "value": "输入关键词搜索",
+          "empty": true
+        },
+        "打样去向\n内部打样": {
+          "value": "内部打样",
+          "empty": false
+        }
+      }
+    },
+    "selectShot": "screenshots/sample-requests-retest-1280-select.png",
+    "cleared": {
+      "title": "新增打样单",
+      "fields": {
+        "打样单号": "",
+        "打样日期": "2026-12-15",
+        "要求完成日期": "2026-12-15",
+        "客户打样要求": "",
+        "明细产品编号": "",
+        "明细产品名称": "",
+        "明细规格": "",
+        "明细数量": "1",
+        "明细单位": "pcs",
+        "明细要求": ""
+      },
+      "options": {
+        "打样状态\n草稿": {
+          "value": "草稿",
+          "empty": false
+        },
+        "关联报价": {
+          "value": "输入关键词搜索",
+          "empty": true
+        },
+        "打样客户": {
+          "value": "输入关键词搜索",
+          "empty": true
+        },
+        "打样产品": {
+          "value": "输入关键词搜索",
+          "empty": true
+        },
+        "供应商": {
+          "value": "输入关键词搜索",
+          "empty": true
+        },
+        "打样去向\n内部打样": {
+          "value": "内部打样",
+          "empty": false
+        }
+      }
+    },
+    "clearShot": "screenshots/sample-requests-retest-1280-clear.png",
+    "manual": {
+      "title": "新增打样单",
+      "fields": {
+        "打样单号": "",
+        "打样日期": "2026-12-15",
+        "要求完成日期": "2026-12-15",
+        "客户打样要求": "",
+        "明细产品编号": "",
+        "明细产品名称": "",
+        "明细规格": "",
+        "明细数量": "1",
+        "明细单位": "pcs",
+        "明细要求": ""
+      },
+      "options": {
+        "打样状态\n草稿": {
+          "value": "草稿",
+          "empty": false
+        },
+        "关联报价": {
+          "value": "输入关键词搜索",
+          "empty": true
+        },
+        "打样客户": {
+          "value": "演示客户｜海湾家居贸易",
+          "empty": false
+        },
+        "打样产品": {
+          "value": "输入关键词搜索",
+          "empty": true
+        },
+        "供应商": {
+          "value": "输入关键词搜索",
+          "empty": true
+        },
+        "打样去向\n内部打样": {
+          "value": "内部打样",
+          "empty": false
+        }
+      }
+    },
+    "manualShot": "screenshots/sample-requests-retest-1280-manual.png"
+  },
+  {
+    "route": "/sample/requests",
+    "view": [
+      390,
+      844
+    ],
+    "build": "index-DZnz6Nwi.js",
+    "initial": {
+      "title": "新增打样单",
+      "fields": {
+        "打样单号": "",
+        "打样日期": "2026-12-15",
+        "要求完成日期": "2026-12-15",
+        "客户打样要求": "",
+        "明细产品编号": "",
+        "明细产品名称": "",
+        "明细规格": "",
+        "明细数量": "1",
+        "明细单位": "pcs",
+        "明细要求": ""
+      },
+      "options": {
+        "打样状态\n草稿": {
+          "value": "草稿",
+          "empty": false
+        },
+        "关联报价": {
+          "value": "输入关键词搜索",
+          "empty": true
+        },
+        "打样客户": {
+          "value": "输入关键词搜索",
+          "empty": true
+        },
+        "打样产品": {
+          "value": "输入关键词搜索",
+          "empty": true
+        },
+        "供应商": {
+          "value": "输入关键词搜索",
+          "empty": true
+        },
+        "打样去向\n内部打样": {
+          "value": "内部打样",
+          "empty": false
+        }
+      }
+    },
+    "selected": {
+      "title": "新增打样单",
+      "fields": {
+        "打样单号": "",
+        "打样日期": "2026-12-15",
+        "要求完成日期": "2026-12-15",
+        "客户打样要求": "",
+        "明细产品编号": "",
+        "明细产品名称": "",
+        "明细规格": "",
+        "明细数量": "1",
+        "明细单位": "pcs",
+        "明细要求": ""
+      },
+      "options": {
+        "打样状态\n草稿": {
+          "value": "草稿",
+          "empty": false
+        },
+        "关联报价": {
+          "value": "QT-A33KVZ / QA261112 测试客户",
+          "empty": false
+        },
+        "打样客户": {
+          "value": "QA261112 测试客户",
+          "empty": false
+        },
+        "打样产品": {
+          "value": "QA261112-P01 / QA261112 验收测试围巾",
+          "empty": false
+        },
+        "供应商": {
+          "value": "输入关键词搜索",
+          "empty": true
+        },
+        "打样去向\n内部打样": {
+          "value": "内部打样",
+          "empty": false
+        }
+      }
+    },
+    "selectShot": "screenshots/sample-requests-retest-390-select.png",
+    "cleared": {
+      "title": "新增打样单",
+      "fields": {
+        "打样单号": "",
+        "打样日期": "2026-12-15",
+        "要求完成日期": "2026-12-15",
+        "客户打样要求": "",
+        "明细产品编号": "",
+        "明细产品名称": "",
+        "明细规格": "",
+        "明细数量": "1",
+        "明细单位": "pcs",
+        "明细要求": ""
+      },
+      "options": {
+        "打样状态\n草稿": {
+          "value": "草稿",
+          "empty": false
+        },
+        "关联报价": {
+          "value": "输入关键词搜索",
+          "empty": true
+        },
+        "打样客户": {
+          "value": "输入关键词搜索",
+          "empty": true
+        },
+        "打样产品": {
+          "value": "输入关键词搜索",
+          "empty": true
+        },
+        "供应商": {
+          "value": "输入关键词搜索",
+          "empty": true
+        },
+        "打样去向\n内部打样": {
+          "value": "内部打样",
+          "empty": false
+        }
+      }
+    },
+    "clearShot": "screenshots/sample-requests-retest-390-clear.png",
+    "manual": {
+      "title": "新增打样单",
+      "fields": {
+        "打样单号": "",
+        "打样日期": "2026-12-15",
+        "要求完成日期": "2026-12-15",
+        "客户打样要求": "",
+        "明细产品编号": "",
+        "明细产品名称": "",
+        "明细规格": "",
+        "明细数量": "1",
+        "明细单位": "pcs",
+        "明细要求": ""
+      },
+      "options": {
+        "打样状态\n草稿": {
+          "value": "草稿",
+          "empty": false
+        },
+        "关联报价": {
+          "value": "输入关键词搜索",
+          "empty": true
+        },
+        "打样客户": {
+          "value": "演示客户｜海湾家居贸易",
+          "empty": false
+        },
+        "打样产品": {
+          "value": "输入关键词搜索",
+          "empty": true
+        },
+        "供应商": {
+          "value": "输入关键词搜索",
+          "empty": true
+        },
+        "打样去向\n内部打样": {
+          "value": "内部打样",
+          "empty": false
+        }
+      }
+    },
+    "manualShot": "screenshots/sample-requests-retest-390-manual.png"
+  },
+  {
+    "route": "/sample/records",
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-DZnz6Nwi.js",
+    "initial": {
+      "title": "新增样品",
+      "fields": {
+        "样品编号": "",
+        "收样数量": "1",
+        "收样日期": "2026-12-15",
+        "提交日期": "2026-12-15",
+        "客户货号": "",
+        "供应商货号": "",
+        "采购合同号": "",
+        "单位": "pcs",
+        "来源单号": "",
+        "样品说明": "",
+        "上传图片": "",
+        "图片说明": ""
+      },
+      "options": {
+        "样品分类\n确认样": {
+          "value": "确认样",
+          "empty": false
+        },
+        "样品状态\n已登记": {
+          "value": "已登记",
+          "empty": false
+        },
+        "产品": {
+          "value": "输入关键词搜索",
+          "empty": true
+        },
+        "客户": {
+          "value": "输入关键词搜索",
+          "empty": true
+        },
+        "供应商": {
+          "value": "输入关键词搜索",
+          "empty": true
+        },
+        "样品来源\n打样单": {
+          "value": "打样单",
+          "empty": false
+        }
+      }
+    },
+    "selected": {
+      "title": "新增样品",
+      "fields": {
+        "样品编号": "",
+        "收样数量": "1",
+        "收样日期": "2026-12-15",
+        "提交日期": "2026-12-15",
+        "客户货号": "",
+        "供应商货号": "",
+        "采购合同号": "",
+        "单位": "box",
+        "来源单号": "",
+        "样品说明": "",
+        "上传图片": "",
+        "图片说明": ""
+      },
+      "options": {
+        "样品分类\n确认样": {
+          "value": "确认样",
+          "empty": false
+        },
+        "样品状态\n已登记": {
+          "value": "已登记",
+          "empty": false
+        },
+        "产品": {
+          "value": "UIQA-20261117-05-P17 / UIQA跨日审计与单位回填样本17",
+          "empty": false
+        },
+        "客户": {
+          "value": "输入关键词搜索",
+          "empty": true
+        },
+        "供应商": {
+          "value": "输入关键词搜索",
+          "empty": true
+        },
+        "样品来源\n打样单": {
+          "value": "打样单",
+          "empty": false
+        }
+      }
+    },
+    "selectShot": "screenshots/sample-records-retest-1440-select.png",
+    "cleared": {
+      "title": "新增样品",
+      "fields": {
+        "样品编号": "",
+        "收样数量": "1",
+        "收样日期": "2026-12-15",
+        "提交日期": "2026-12-15",
+        "客户货号": "",
+        "供应商货号": "",
+        "采购合同号": "",
+        "单位": "pcs",
+        "来源单号": "",
+        "样品说明": "",
+        "上传图片": "",
+        "图片说明": ""
+      },
+      "options": {
+        "样品分类\n确认样": {
+          "value": "确认样",
+          "empty": false
+        },
+        "样品状态\n已登记": {
+          "value": "已登记",
+          "empty": false
+        },
+        "产品": {
+          "value": "输入关键词搜索",
+          "empty": true
+        },
+        "客户": {
+          "value": "输入关键词搜索",
+          "empty": true
+        },
+        "供应商": {
+          "value": "输入关键词搜索",
+          "empty": true
+        },
+        "样品来源\n打样单": {
+          "value": "打样单",
+          "empty": false
+        }
+      }
+    },
+    "clearShot": "screenshots/sample-records-retest-1440-clear.png",
+    "manual": {
+      "title": "新增样品",
+      "fields": {
+        "样品编号": "",
+        "收样数量": "1",
+        "收样日期": "2026-12-15",
+        "提交日期": "2026-12-15",
+        "客户货号": "",
+        "供应商货号": "",
+        "采购合同号": "",
+        "单位": "UIQA-unit",
+        "来源单号": "",
+        "样品说明": "",
+        "上传图片": "",
+        "图片说明": ""
+      },
+      "options": {
+        "样品分类\n确认样": {
+          "value": "确认样",
+          "empty": false
+        },
+        "样品状态\n已登记": {
+          "value": "已登记",
+          "empty": false
+        },
+        "产品": {
+          "value": "输入关键词搜索",
+          "empty": true
+        },
+        "客户": {
+          "value": "输入关键词搜索",
+          "empty": true
+        },
+        "供应商": {
+          "value": "输入关键词搜索",
+          "empty": true
+        },
+        "样品来源\n打样单": {
+          "value": "打样单",
+          "empty": false
+        }
+      }
+    },
+    "manualShot": "screenshots/sample-records-retest-1440-manual.png"
+  },
+  {
+    "route": "/sample/records",
+    "view": [
+      1280,
+      720
+    ],
+    "build": "index-DZnz6Nwi.js",
+    "initial": {
+      "title": "新增样品",
+      "fields": {
+        "样品编号": "",
+        "收样数量": "1",
+        "收样日期": "2026-12-15",
+        "提交日期": "2026-12-15",
+        "客户货号": "",
+        "供应商货号": "",
+        "采购合同号": "",
+        "单位": "pcs",
+        "来源单号": "",
+        "样品说明": "",
+        "上传图片": "",
+        "图片说明": ""
+      },
+      "options": {
+        "样品分类\n确认样": {
+          "value": "确认样",
+          "empty": false
+        },
+        "样品状态\n已登记": {
+          "value": "已登记",
+          "empty": false
+        },
+        "产品": {
+          "value": "输入关键词搜索",
+          "empty": true
+        },
+        "客户": {
+          "value": "输入关键词搜索",
+          "empty": true
+        },
+        "供应商": {
+          "value": "输入关键词搜索",
+          "empty": true
+        },
+        "样品来源\n打样单": {
+          "value": "打样单",
+          "empty": false
+        }
+      }
+    },
+    "selected": {
+      "title": "新增样品",
+      "fields": {
+        "样品编号": "",
+        "收样数量": "1",
+        "收样日期": "2026-12-15",
+        "提交日期": "2026-12-15",
+        "客户货号": "",
+        "供应商货号": "",
+        "采购合同号": "",
+        "单位": "box",
+        "来源单号": "",
+        "样品说明": "",
+        "上传图片": "",
+        "图片说明": ""
+      },
+      "options": {
+        "样品分类\n确认样": {
+          "value": "确认样",
+          "empty": false
+        },
+        "样品状态\n已登记": {
+          "value": "已登记",
+          "empty": false
+        },
+        "产品": {
+          "value": "UIQA-20261117-05-P17 / UIQA跨日审计与单位回填样本17",
+          "empty": false
+        },
+        "客户": {
+          "value": "输入关键词搜索",
+          "empty": true
+        },
+        "供应商": {
+          "value": "输入关键词搜索",
+          "empty": true
+        },
+        "样品来源\n打样单": {
+          "value": "打样单",
+          "empty": false
+        }
+      }
+    },
+    "selectShot": "screenshots/sample-records-retest-1280-select.png",
+    "cleared": {
+      "title": "新增样品",
+      "fields": {
+        "样品编号": "",
+        "收样数量": "1",
+        "收样日期": "2026-12-15",
+        "提交日期": "2026-12-15",
+        "客户货号": "",
+        "供应商货号": "",
+        "采购合同号": "",
+        "单位": "pcs",
+        "来源单号": "",
+        "样品说明": "",
+        "上传图片": "",
+        "图片说明": ""
+      },
+      "options": {
+        "样品分类\n确认样": {
+          "value": "确认样",
+          "empty": false
+        },
+        "样品状态\n已登记": {
+          "value": "已登记",
+          "empty": false
+        },
+        "产品": {
+          "value": "输入关键词搜索",
+          "empty": true
+        },
+        "客户": {
+          "value": "输入关键词搜索",
+          "empty": true
+        },
+        "供应商": {
+          "value": "输入关键词搜索",
+          "empty": true
+        },
+        "样品来源\n打样单": {
+          "value": "打样单",
+          "empty": false
+        }
+      }
+    },
+    "clearShot": "screenshots/sample-records-retest-1280-clear.png",
+    "manual": {
+      "title": "新增样品",
+      "fields": {
+        "样品编号": "",
+        "收样数量": "1",
+        "收样日期": "2026-12-15",
+        "提交日期": "2026-12-15",
+        "客户货号": "",
+        "供应商货号": "",
+        "采购合同号": "",
+        "单位": "UIQA-unit",
+        "来源单号": "",
+        "样品说明": "",
+        "上传图片": "",
+        "图片说明": ""
+      },
+      "options": {
+        "样品分类\n确认样": {
+          "value": "确认样",
+          "empty": false
+        },
+        "样品状态\n已登记": {
+          "value": "已登记",
+          "empty": false
+        },
+        "产品": {
+          "value": "输入关键词搜索",
+          "empty": true
+        },
+        "客户": {
+          "value": "输入关键词搜索",
+          "empty": true
+        },
+        "供应商": {
+          "value": "输入关键词搜索",
+          "empty": true
+        },
+        "样品来源\n打样单": {
+          "value": "打样单",
+          "empty": false
+        }
+      }
+    },
+    "manualShot": "screenshots/sample-records-retest-1280-manual.png"
+  },
+  {
+    "route": "/sample/records",
+    "view": [
+      390,
+      844
+    ],
+    "build": "index-DZnz6Nwi.js",
+    "initial": {
+      "title": "新增样品",
+      "fields": {
+        "样品编号": "",
+        "收样数量": "1",
+        "收样日期": "2026-12-15",
+        "提交日期": "2026-12-15",
+        "客户货号": "",
+        "供应商货号": "",
+        "采购合同号": "",
+        "单位": "pcs",
+        "来源单号": "",
+        "样品说明": "",
+        "上传图片": "",
+        "图片说明": ""
+      },
+      "options": {
+        "样品分类\n确认样": {
+          "value": "确认样",
+          "empty": false
+        },
+        "样品状态\n已登记": {
+          "value": "已登记",
+          "empty": false
+        },
+        "产品": {
+          "value": "输入关键词搜索",
+          "empty": true
+        },
+        "客户": {
+          "value": "输入关键词搜索",
+          "empty": true
+        },
+        "供应商": {
+          "value": "输入关键词搜索",
+          "empty": true
+        },
+        "样品来源\n打样单": {
+          "value": "打样单",
+          "empty": false
+        }
+      }
+    },
+    "selected": {
+      "title": "新增样品",
+      "fields": {
+        "样品编号": "",
+        "收样数量": "1",
+        "收样日期": "2026-12-15",
+        "提交日期": "2026-12-15",
+        "客户货号": "",
+        "供应商货号": "",
+        "采购合同号": "",
+        "单位": "box",
+        "来源单号": "",
+        "样品说明": "",
+        "上传图片": "",
+        "图片说明": ""
+      },
+      "options": {
+        "样品分类\n确认样": {
+          "value": "确认样",
+          "empty": false
+        },
+        "样品状态\n已登记": {
+          "value": "已登记",
+          "empty": false
+        },
+        "产品": {
+          "value": "UIQA-20261117-05-P17 / UIQA跨日审计与单位回填样本17",
+          "empty": false
+        },
+        "客户": {
+          "value": "输入关键词搜索",
+          "empty": true
+        },
+        "供应商": {
+          "value": "输入关键词搜索",
+          "empty": true
+        },
+        "样品来源\n打样单": {
+          "value": "打样单",
+          "empty": false
+        }
+      }
+    },
+    "selectShot": "screenshots/sample-records-retest-390-select.png",
+    "cleared": {
+      "title": "新增样品",
+      "fields": {
+        "样品编号": "",
+        "收样数量": "1",
+        "收样日期": "2026-12-15",
+        "提交日期": "2026-12-15",
+        "客户货号": "",
+        "供应商货号": "",
+        "采购合同号": "",
+        "单位": "pcs",
+        "来源单号": "",
+        "样品说明": "",
+        "上传图片": "",
+        "图片说明": ""
+      },
+      "options": {
+        "样品分类\n确认样": {
+          "value": "确认样",
+          "empty": false
+        },
+        "样品状态\n已登记": {
+          "value": "已登记",
+          "empty": false
+        },
+        "产品": {
+          "value": "输入关键词搜索",
+          "empty": true
+        },
+        "客户": {
+          "value": "输入关键词搜索",
+          "empty": true
+        },
+        "供应商": {
+          "value": "输入关键词搜索",
+          "empty": true
+        },
+        "样品来源\n打样单": {
+          "value": "打样单",
+          "empty": false
+        }
+      }
+    },
+    "clearShot": "screenshots/sample-records-retest-390-clear.png",
+    "manual": {
+      "title": "新增样品",
+      "fields": {
+        "样品编号": "",
+        "收样数量": "1",
+        "收样日期": "2026-12-15",
+        "提交日期": "2026-12-15",
+        "客户货号": "",
+        "供应商货号": "",
+        "采购合同号": "",
+        "单位": "UIQA-unit",
+        "来源单号": "",
+        "样品说明": "",
+        "上传图片": "",
+        "图片说明": ""
+      },
+      "options": {
+        "样品分类\n确认样": {
+          "value": "确认样",
+          "empty": false
+        },
+        "样品状态\n已登记": {
+          "value": "已登记",
+          "empty": false
+        },
+        "产品": {
+          "value": "输入关键词搜索",
+          "empty": true
+        },
+        "客户": {
+          "value": "输入关键词搜索",
+          "empty": true
+        },
+        "供应商": {
+          "value": "输入关键词搜索",
+          "empty": true
+        },
+        "样品来源\n打样单": {
+          "value": "打样单",
+          "empty": false
+        }
+      }
+    },
+    "manualShot": "screenshots/sample-records-retest-390-manual.png"
+  },
+  {
+    "route": "/organization/users",
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-DZnz6Nwi.js",
+    "measure": {
+      "cssColor": "rgb(81, 91, 105)",
+      "opacity": "1",
+      "background": [
+        252,
+        252,
+        250
+      ],
+      "ratio": 6.69,
+      "text": "搜索用户、部门或角色"
+    },
+    "shot": "screenshots/organization-users-retest-1440-contrast.png"
+  },
+  {
+    "route": "/organization/users",
+    "view": [
+      1280,
+      720
+    ],
+    "build": "index-DZnz6Nwi.js",
+    "measure": {
+      "cssColor": "rgb(81, 91, 105)",
+      "opacity": "1",
+      "background": [
+        252,
+        252,
+        250
+      ],
+      "ratio": 6.69,
+      "text": "搜索用户、部门或角色"
+    },
+    "shot": "screenshots/organization-users-retest-1280-contrast.png"
+  },
+  {
+    "route": "/organization/users",
+    "view": [
+      390,
+      844
+    ],
+    "build": "index-DZnz6Nwi.js",
+    "measure": {
+      "cssColor": "rgb(81, 91, 105)",
+      "opacity": "1",
+      "background": [
+        252,
+        252,
+        250
+      ],
+      "ratio": 6.69,
+      "text": "搜索用户、部门或角色"
+    },
+    "shot": "screenshots/organization-users-retest-390-contrast.png"
+  }
+]

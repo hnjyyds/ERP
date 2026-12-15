@@ -1,0 +1,87 @@
+[
+  {
+    "route": "/sample/records",
+    "build": "index-yeKGSV3K.js",
+    "view": [
+      390,
+      844
+    ],
+    "initial": {
+      "selector": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/label[7]/div[1]/div[1]/input[1]",
+      "wrapper": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/label[7]/div[1]",
+      "matching": [
+        "产品"
+      ],
+      "fields": {
+        "样品编号": "",
+        "收样数量": "1",
+        "收样日期": "2026-12-15",
+        "提交日期": "2026-12-15",
+        "客户货号": "",
+        "供应商货号": "",
+        "采购合同号": "",
+        "单位": "pcs",
+        "来源单号": "",
+        "样品说明": "",
+        "图片说明": ""
+      }
+    },
+    "first": {
+      "option": "UIQA-ACC-01",
+      "fields": {
+        "样品编号": "",
+        "收样数量": "1",
+        "收样日期": "2026-12-15",
+        "提交日期": "2026-12-15",
+        "客户货号": "",
+        "供应商货号": "",
+        "采购合同号": "",
+        "单位": "pcs",
+        "来源单号": "",
+        "样品说明": "",
+        "图片说明": ""
+      },
+      "shot": "screenshots/sample-records-product-mobile-first.png"
+    },
+    "second": {
+      "option": "UIQA-20261117-05-P17",
+      "fields": {
+        "样品编号": "",
+        "收样数量": "1",
+        "收样日期": "2026-12-15",
+        "提交日期": "2026-12-15",
+        "客户货号": "",
+        "供应商货号": "",
+        "采购合同号": "",
+        "单位": "box",
+        "来源单号": "",
+        "样品说明": "",
+        "图片说明": ""
+      },
+      "shot": "screenshots/sample-records-product-mobile-second.png"
+    },
+    "cleared": {
+      "selector": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/label[7]/div[1]/div[1]/input[1]",
+      "wrapper": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/label[7]/div[1]",
+      "matching": [
+        "产品"
+      ],
+      "fields": {
+        "样品编号": "",
+        "收样数量": "1",
+        "收样日期": "2026-12-15",
+        "提交日期": "2026-12-15",
+        "客户货号": "",
+        "供应商货号": "",
+        "采购合同号": "",
+        "单位": "box",
+        "来源单号": "",
+        "样品说明": "",
+        "图片说明": ""
+      }
+    },
+    "placeholder": "输入关键词搜索",
+    "clearShot": "screenshots/sample-records-product-mobile-cleared.png",
+    "unitShot": "screenshots/sample-records-product-mobile-cleared-unit.png"
+  }
+]

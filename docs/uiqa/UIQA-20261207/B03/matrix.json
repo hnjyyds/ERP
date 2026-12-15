@@ -342,17 +342,81 @@
         "id": "D04",
         "action": "在已授权范围内留空必填后触发校验",
         "expected": "星号明确，字段旁错误常驻，红框及aria-invalid匹配，焦点到错误字段；toast不能作为唯一反馈",
-        "result": "未测",
-        "evidence": [],
-        "reason": "业务保存/上传/审批等动作未获具体授权；不以源码、单测或未提交草稿代替"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261215/followup-500/逐项执行台账.md",
+          "../../UIQA-20261215/followup-500/screenshots/dashboard-invalid-draft-1440-initial.png",
+          "../../UIQA-20261215/followup-500/screenshots/dashboard-invalid-draft-1280-initial.png",
+          "../../UIQA-20261215/followup-500/screenshots/dashboard-invalid-draft-390-initial.png",
+          "../../UIQA-20261215/followup-500/screenshots/dashboard-invalid-draft-1440-persistent.png",
+          "../../UIQA-20261215/followup-500/screenshots/dashboard-invalid-draft-1280-persistent.png",
+          "../../UIQA-20261215/followup-500/screenshots/dashboard-invalid-draft-390-persistent.png",
+          "../../UIQA-20261215/followup-500/screenshots/dashboard-invalid-draft-1440-corrected.png",
+          "../../UIQA-20261215/followup-500/screenshots/dashboard-invalid-draft-1280-corrected.png",
+          "../../UIQA-20261215/followup-500/复验/复验报告.md",
+          "../../UIQA-20261215/followup-500/复验/screenshots/dashboard-invalid-draft-1440-initial.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/dashboard-invalid-draft-1440-persistent.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/dashboard-invalid-draft-1440-refocused.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/dashboard-invalid-draft-1440-corrected.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/dashboard-invalid-draft-1280-initial.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/dashboard-invalid-draft-1280-persistent.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/dashboard-invalid-draft-1280-refocused.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/dashboard-invalid-draft-1280-corrected.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/dashboard-invalid-draft-390-initial.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/dashboard-invalid-draft-390-persistent.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/dashboard-invalid-draft-390-refocused.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/dashboard-invalid-draft-390-corrected.png"
+        ],
+        "reason": "复验通过。日程标题及用户名缺失后，提示、焦点与错误样式均在弹窗内，补填该字段后对应状态解除。 原失败记录保留在本轮原始执行台账。",
+        "defect_id": "Q1207-54",
+        "defect_retest": {
+          "id": "Q1207-54",
+          "result": "通过",
+          "date": "2026-12-15",
+          "build": "index-DZnz6Nwi.js",
+          "scope": "原失败路径，三档 CSS 视口",
+          "report": "../../UIQA-20261215/followup-500/复验/复验报告.md#q1207-54"
+        }
       },
       {
         "id": "D05",
         "action": "触发错误后等待toast消失、移焦、补填",
         "expected": "未修正的字段仍有错误；聚焦蓝框不能覆盖错误色；补填后错误正确清除",
-        "result": "未测",
-        "evidence": [],
-        "reason": "业务保存/上传/审批等动作未获具体授权；不以源码、单测或未提交草稿代替"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261215/followup-500/逐项执行台账.md",
+          "../../UIQA-20261215/followup-500/screenshots/dashboard-invalid-draft-1440-persistent.png",
+          "../../UIQA-20261215/followup-500/screenshots/dashboard-invalid-draft-1280-persistent.png",
+          "../../UIQA-20261215/followup-500/screenshots/dashboard-invalid-draft-390-persistent.png",
+          "../../UIQA-20261215/followup-500/screenshots/dashboard-invalid-draft-1440-initial.png",
+          "../../UIQA-20261215/followup-500/screenshots/dashboard-invalid-draft-1280-initial.png",
+          "../../UIQA-20261215/followup-500/screenshots/dashboard-invalid-draft-390-initial.png",
+          "../../UIQA-20261215/followup-500/screenshots/dashboard-invalid-draft-1440-corrected.png",
+          "../../UIQA-20261215/followup-500/screenshots/dashboard-invalid-draft-1280-corrected.png",
+          "../../UIQA-20261215/followup-500/复验/复验报告.md",
+          "../../UIQA-20261215/followup-500/复验/screenshots/dashboard-invalid-draft-1440-initial.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/dashboard-invalid-draft-1440-persistent.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/dashboard-invalid-draft-1440-refocused.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/dashboard-invalid-draft-1440-corrected.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/dashboard-invalid-draft-1280-initial.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/dashboard-invalid-draft-1280-persistent.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/dashboard-invalid-draft-1280-refocused.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/dashboard-invalid-draft-1280-corrected.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/dashboard-invalid-draft-390-initial.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/dashboard-invalid-draft-390-persistent.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/dashboard-invalid-draft-390-refocused.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/dashboard-invalid-draft-390-corrected.png"
+        ],
+        "reason": "复验通过。日程标题及用户名缺失后，提示、焦点与错误样式均在弹窗内，补填该字段后对应状态解除。 原失败记录保留在本轮原始执行台账。",
+        "defect_id": "Q1207-54",
+        "defect_retest": {
+          "id": "Q1207-54",
+          "result": "通过",
+          "date": "2026-12-15",
+          "build": "index-DZnz6Nwi.js",
+          "scope": "原失败路径，三档 CSS 视口",
+          "report": "../../UIQA-20261215/followup-500/复验/复验报告.md#q1207-54"
+        }
       },
       {
         "id": "D06",
@@ -535,9 +599,19 @@
         "id": "F04",
         "action": "查看异常数据展示",
         "expected": "超额/负值等异常得到一致解释；不在一处显示负数、另一处截成0。不得为了测试再次制造异常账务",
-        "result": "未测",
-        "evidence": [],
-        "reason": "尚未执行"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261215/followup-500/逐项执行台账.md",
+          "../../UIQA-20261215/followup-500/screenshots/dashboard-list-1440.png",
+          "../../UIQA-20261215/followup-500/screenshots/dashboard-list-1280.png",
+          "../../UIQA-20261215/followup-500/screenshots/dashboard-list-390.png",
+          "../../UIQA-20261215/followup-500/screenshots/purchase-followup-list-1440.png",
+          "../../UIQA-20261215/followup-500/screenshots/purchase-followup-list-1280.png",
+          "../../UIQA-20261215/followup-500/screenshots/purchase-followup-list-390.png",
+          "../../UIQA-20261215/followup-500/screenshots/purchase-followup-detail-0-1440.png",
+          "../../UIQA-20261215/followup-500/screenshots/purchase-followup-detail-0-1280.png"
+        ],
+        "reason": "2026-12-15 剩余规范续验。三档核对工作区已有的 PC-HR36RU 逾期任务。任务名、截止日和逾期标记与跟单详情预警一致。确认样提交日期逾期 30 天、大货样提交日期逾期 26 天、出库日期逾期 8 天。"
       },
       {
         "id": "F05",
@@ -3244,17 +3318,56 @@
         "id": "D02",
         "action": "按业务名称或编号选择关联资料",
         "expected": "无需用户手填内部ID；名称、规格、单位等正确带出；不能把仅显示选择器当作回填已验证",
-        "result": "未测",
-        "evidence": [],
-        "reason": "尚未执行"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261215/followup-500/逐项执行台账.md",
+          "../../UIQA-20261215/followup-500/screenshots/finance-receipts-relation-selected-1440-0.png",
+          "../../UIQA-20261215/followup-500/screenshots/finance-receipts-relation-selected-1280-0.png",
+          "../../UIQA-20261215/followup-500/screenshots/finance-receipts-relation-selected-390-0.png",
+          "../../UIQA-20261215/followup-500/screenshots/finance-receipts-create-1440.png",
+          "../../UIQA-20261215/followup-500/screenshots/finance-receipts-create-1280.png",
+          "../../UIQA-20261215/followup-500/screenshots/finance-receipts-create-390.png",
+          "../../UIQA-20261215/followup-500/screenshots/finance-receipts-form-bottom-1440.png",
+          "../../UIQA-20261215/followup-500/screenshots/finance-receipts-form-bottom-1280.png"
+        ],
+        "reason": "2026-12-15 剩余规范续验。三档在空白水单草稿按资料选择 UIQA-ACC-P03。首次选择时客户名称和原本为空的付款人正确带出「验收资料P03」。关闭草稿。"
       },
       {
         "id": "D03",
         "action": "切换关联对象、清空选择",
         "expected": "旧对象的派生字段随之更新或清空；不会留下上一客户/商品的资料",
-        "result": "未测",
-        "evidence": [],
-        "reason": "尚未执行"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261215/followup-500/逐项执行台账.md",
+          "../../UIQA-20261215/followup-500/screenshots/finance-receipts-relation-switched-1440-0.png",
+          "../../UIQA-20261215/followup-500/screenshots/finance-receipts-relation-cleared-1440-0.png",
+          "../../UIQA-20261215/followup-500/screenshots/finance-receipts-relation-selected-1440-0.png",
+          "../../UIQA-20261215/followup-500/screenshots/finance-receipts-relation-switched-1280-0.png",
+          "../../UIQA-20261215/followup-500/screenshots/finance-receipts-relation-cleared-1280-0.png",
+          "../../UIQA-20261215/followup-500/screenshots/finance-receipts-relation-selected-1280-0.png",
+          "../../UIQA-20261215/followup-500/screenshots/finance-receipts-relation-switched-390-0.png",
+          "../../UIQA-20261215/followup-500/screenshots/finance-receipts-relation-cleared-390-0.png",
+          "../../UIQA-20261215/followup-500/复验/复验报告.md",
+          "../../UIQA-20261215/followup-500/复验/screenshots/finance-receipts-retest-1440-switch.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/finance-receipts-retest-1440-clear.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/finance-receipts-retest-1440-manual.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/finance-receipts-retest-1280-switch.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/finance-receipts-retest-1280-clear.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/finance-receipts-retest-1280-manual.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/finance-receipts-retest-390-switch.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/finance-receipts-retest-390-clear.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/finance-receipts-retest-390-manual.png"
+        ],
+        "reason": "复验通过。自动回填在切换、清空关联时按当前资料更新或清除，手工覆盖值保留。 原失败记录保留在本轮原始执行台账。",
+        "defect_id": "Q1207-57",
+        "defect_retest": {
+          "id": "Q1207-57",
+          "result": "通过",
+          "date": "2026-12-15",
+          "build": "index-DZnz6Nwi.js",
+          "scope": "原失败路径，三档 CSS 视口",
+          "report": "../../UIQA-20261215/followup-500/复验/复验报告.md#q1207-57"
+        }
       },
       {
         "id": "D04",
@@ -10095,7 +10208,7 @@
         "id": "B06",
         "action": "查看帮助文字、placeholder、状态和禁用态",
         "expected": "正常文字可读，禁用态单独区分。普通文字对比度以4.5:1为检查目标；记录实际颜色、背景和透明度，不凭截图猜数值",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "../../UIQA-20261214/norm-500/逐项执行台账.md",
           "../../UIQA-20261214/acceptance-500/逐项执行台账.md",
@@ -10130,21 +10243,34 @@
           "../../UIQA-20261215/acceptance-500/screenshots/organization-users-list-1280.png",
           "../../UIQA-20261215/acceptance-500/screenshots/organization-users-list-390.png",
           "../../UIQA-20261215/acceptance-500/说明对比度复验/复验报告.md",
-          "../../UIQA-20261215/acceptance-500/说明对比度复验/screenshots/Q1207-52-company-390.png"
+          "../../UIQA-20261215/acceptance-500/说明对比度复验/screenshots/Q1207-52-company-390.png",
+          "../../UIQA-20261215/followup-500/逐项执行台账.md",
+          "../../UIQA-20261215/followup-500/screenshots/organization-users-visual-1440.png",
+          "../../UIQA-20261215/followup-500/screenshots/organization-users-visual-1280.png",
+          "../../UIQA-20261215/followup-500/screenshots/organization-users-visual-390.png",
+          "../../UIQA-20261215/followup-500/screenshots/organization-users-list-1440.png",
+          "../../UIQA-20261215/followup-500/screenshots/organization-users-list-1280.png",
+          "../../UIQA-20261215/followup-500/screenshots/organization-users-list-390.png",
+          "../../UIQA-20261215/followup-500/复验/复验报告.md",
+          "../../UIQA-20261215/followup-500/复验/screenshots/organization-users-retest-1440-contrast.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/organization-users-retest-1280-contrast.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/organization-users-retest-390-contrast.png"
         ],
-        "reason": "Q1207-52 原失败点三档复验通过。公司信息、部门管理和角色管理的说明文字对比度均为 5.42∶1，符合 4.5∶1。其他状态、占位和禁用态继续待验。",
-        "defect_id": "Q1207-52",
+        "reason": "复验通过。空搜索框的占位文字按 CSS 计算颜色和背景测量，三档对比度均达到 4.5∶1。 原失败记录保留在本轮原始执行台账。",
+        "defect_id": "Q1207-59",
         "prior_defect_retest": {
-          "date": "2026-12-15",
-          "bundle": "index-DYPG1YiE.js",
-          "result": "通过",
-          "evidence": "../../UIQA-20261215/remaining-500/四项复验/复验报告.md"
-        },
-        "defect_retest": {
           "date": "2026-12-15",
           "bundle": "index-yeKGSV3K.js",
           "result": "通过",
           "evidence": "../../UIQA-20261215/acceptance-500/说明对比度复验/复验报告.md"
+        },
+        "defect_retest": {
+          "id": "Q1207-59",
+          "result": "通过",
+          "date": "2026-12-15",
+          "build": "index-DZnz6Nwi.js",
+          "scope": "原失败路径，三档 CSS 视口",
+          "report": "../../UIQA-20261215/followup-500/复验/复验报告.md#q1207-59"
         }
       },
       {
@@ -10292,17 +10418,81 @@
         "id": "D04",
         "action": "在已授权范围内留空必填后触发校验",
         "expected": "星号明确，字段旁错误常驻，红框及aria-invalid匹配，焦点到错误字段；toast不能作为唯一反馈",
-        "result": "未测",
-        "evidence": [],
-        "reason": "业务保存/上传/审批等动作未获具体授权；不以源码、单测或未提交草稿代替"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261215/followup-500/逐项执行台账.md",
+          "../../UIQA-20261215/followup-500/screenshots/organization-users-invalid-draft-1440-initial.png",
+          "../../UIQA-20261215/followup-500/screenshots/organization-users-invalid-draft-1280-initial.png",
+          "../../UIQA-20261215/followup-500/screenshots/organization-users-invalid-draft-390-initial.png",
+          "../../UIQA-20261215/followup-500/screenshots/organization-users-invalid-draft-1440-persistent.png",
+          "../../UIQA-20261215/followup-500/screenshots/organization-users-invalid-draft-1280-persistent.png",
+          "../../UIQA-20261215/followup-500/screenshots/organization-users-invalid-draft-390-persistent.png",
+          "../../UIQA-20261215/followup-500/screenshots/organization-users-invalid-draft-1440-corrected.png",
+          "../../UIQA-20261215/followup-500/screenshots/organization-users-invalid-draft-1280-corrected.png",
+          "../../UIQA-20261215/followup-500/复验/复验报告.md",
+          "../../UIQA-20261215/followup-500/复验/screenshots/organization-users-invalid-draft-1440-initial.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/organization-users-invalid-draft-1440-persistent.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/organization-users-invalid-draft-1440-refocused.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/organization-users-invalid-draft-1440-corrected.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/organization-users-invalid-draft-1280-initial.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/organization-users-invalid-draft-1280-persistent.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/organization-users-invalid-draft-1280-refocused.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/organization-users-invalid-draft-1280-corrected.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/organization-users-invalid-draft-390-initial.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/organization-users-invalid-draft-390-persistent.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/organization-users-invalid-draft-390-refocused.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/organization-users-invalid-draft-390-corrected.png"
+        ],
+        "reason": "复验通过。日程标题及用户名缺失后，提示、焦点与错误样式均在弹窗内，补填该字段后对应状态解除。 原失败记录保留在本轮原始执行台账。",
+        "defect_id": "Q1207-54",
+        "defect_retest": {
+          "id": "Q1207-54",
+          "result": "通过",
+          "date": "2026-12-15",
+          "build": "index-DZnz6Nwi.js",
+          "scope": "原失败路径，三档 CSS 视口",
+          "report": "../../UIQA-20261215/followup-500/复验/复验报告.md#q1207-54"
+        }
       },
       {
         "id": "D05",
         "action": "触发错误后等待toast消失、移焦、补填",
         "expected": "未修正的字段仍有错误；聚焦蓝框不能覆盖错误色；补填后错误正确清除",
-        "result": "未测",
-        "evidence": [],
-        "reason": "业务保存/上传/审批等动作未获具体授权；不以源码、单测或未提交草稿代替"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261215/followup-500/逐项执行台账.md",
+          "../../UIQA-20261215/followup-500/screenshots/organization-users-invalid-draft-1440-persistent.png",
+          "../../UIQA-20261215/followup-500/screenshots/organization-users-invalid-draft-1280-persistent.png",
+          "../../UIQA-20261215/followup-500/screenshots/organization-users-invalid-draft-390-persistent.png",
+          "../../UIQA-20261215/followup-500/screenshots/organization-users-invalid-draft-1440-initial.png",
+          "../../UIQA-20261215/followup-500/screenshots/organization-users-invalid-draft-1280-initial.png",
+          "../../UIQA-20261215/followup-500/screenshots/organization-users-invalid-draft-390-initial.png",
+          "../../UIQA-20261215/followup-500/screenshots/organization-users-invalid-draft-1440-corrected.png",
+          "../../UIQA-20261215/followup-500/screenshots/organization-users-invalid-draft-1280-corrected.png",
+          "../../UIQA-20261215/followup-500/复验/复验报告.md",
+          "../../UIQA-20261215/followup-500/复验/screenshots/organization-users-invalid-draft-1440-initial.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/organization-users-invalid-draft-1440-persistent.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/organization-users-invalid-draft-1440-refocused.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/organization-users-invalid-draft-1440-corrected.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/organization-users-invalid-draft-1280-initial.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/organization-users-invalid-draft-1280-persistent.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/organization-users-invalid-draft-1280-refocused.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/organization-users-invalid-draft-1280-corrected.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/organization-users-invalid-draft-390-initial.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/organization-users-invalid-draft-390-persistent.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/organization-users-invalid-draft-390-refocused.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/organization-users-invalid-draft-390-corrected.png"
+        ],
+        "reason": "复验通过。日程标题及用户名缺失后，提示、焦点与错误样式均在弹窗内，补填该字段后对应状态解除。 原失败记录保留在本轮原始执行台账。",
+        "defect_id": "Q1207-54",
+        "defect_retest": {
+          "id": "Q1207-54",
+          "result": "通过",
+          "date": "2026-12-15",
+          "build": "index-DZnz6Nwi.js",
+          "scope": "原失败路径，三档 CSS 视口",
+          "report": "../../UIQA-20261215/followup-500/复验/复验报告.md#q1207-54"
+        }
       },
       {
         "id": "D06",
@@ -10841,17 +11031,27 @@
         "id": "D04",
         "action": "在已授权范围内留空必填后触发校验",
         "expected": "星号明确，字段旁错误常驻，红框及aria-invalid匹配，焦点到错误字段；toast不能作为唯一反馈",
-        "result": "未测",
-        "evidence": [],
-        "reason": "业务保存/上传/审批等动作未获具体授权；不以源码、单测或未提交草稿代替"
+        "result": "不适用",
+        "evidence": [
+          "../../UIQA-20261215/followup-500/逐项执行台账.md",
+          "../../UIQA-20261215/followup-500/screenshots/system-mcp-list-1440.png",
+          "../../UIQA-20261215/followup-500/screenshots/system-mcp-list-1280.png",
+          "../../UIQA-20261215/followup-500/screenshots/system-mcp-list-390.png"
+        ],
+        "reason": "2026-12-15 剩余规范续验。三档核对消息列表或 MCP 设置界面。现有入口为消息查阅或连接与凭证管理，没有录入业务字段的表单。"
       },
       {
         "id": "D05",
         "action": "触发错误后等待toast消失、移焦、补填",
         "expected": "未修正的字段仍有错误；聚焦蓝框不能覆盖错误色；补填后错误正确清除",
-        "result": "未测",
-        "evidence": [],
-        "reason": "业务保存/上传/审批等动作未获具体授权；不以源码、单测或未提交草稿代替"
+        "result": "不适用",
+        "evidence": [
+          "../../UIQA-20261215/followup-500/逐项执行台账.md",
+          "../../UIQA-20261215/followup-500/screenshots/system-mcp-list-1440.png",
+          "../../UIQA-20261215/followup-500/screenshots/system-mcp-list-1280.png",
+          "../../UIQA-20261215/followup-500/screenshots/system-mcp-list-390.png"
+        ],
+        "reason": "2026-12-15 剩余规范续验。三档核对消息列表或 MCP 设置界面。现有入口为消息查阅或连接与凭证管理，没有录入业务字段的表单。"
       },
       {
         "id": "D06",
@@ -12448,12 +12648,21 @@
         "id": "B07",
         "action": "查看复选框、单选框、开关与标签",
         "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "system-pass/workspace-pages.json",
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261215/followup-500/逐项执行台账.md",
+          "../../UIQA-20261215/followup-500/screenshots/workspace-todos-created-1440.png",
+          "../../UIQA-20261215/followup-500/screenshots/workspace-todos-created-1280.png",
+          "../../UIQA-20261215/followup-500/screenshots/workspace-todos-created-390.png",
+          "../../UIQA-20261215/followup-500/screenshots/workspace-todos-workspace-count-1440.png",
+          "../../UIQA-20261215/followup-500/screenshots/workspace-todos-workspace-count-1280.png",
+          "../../UIQA-20261215/followup-500/screenshots/workspace-todos-workspace-count-390.png",
+          "../../UIQA-20261215/followup-500/screenshots/workspace-todos-visual-1440.png",
+          "../../UIQA-20261215/followup-500/screenshots/workspace-todos-visual-1280.png"
         ],
-        "reason": "三档识别到 6 次复选、单选或开关观察。各分支的可见图形、点击区和标签尚未逐个验证。"
+        "reason": "2026-12-15 剩余规范续验。三档在两项待办范围之间实际切换并恢复。原生单选框隐藏，整个标签是点击区域；两项文字与标签垂直中心一致。"
       },
       {
         "id": "B08",
@@ -12831,11 +13040,20 @@
         "id": "F04",
         "action": "查看异常数据展示",
         "expected": "超额/负值等异常得到一致解释；不在一处显示负数、另一处截成0。不得为了测试再次制造异常账务",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "system-pass/workspace-pages.json"
+          "system-pass/workspace-pages.json",
+          "../../UIQA-20261215/followup-500/逐项执行台账.md",
+          "../../UIQA-20261215/followup-500/screenshots/workspace-todos-list-1440.png",
+          "../../UIQA-20261215/followup-500/screenshots/workspace-todos-list-1280.png",
+          "../../UIQA-20261215/followup-500/screenshots/workspace-todos-list-390.png",
+          "../../UIQA-20261215/followup-500/screenshots/purchase-followup-list-1440.png",
+          "../../UIQA-20261215/followup-500/screenshots/purchase-followup-list-1280.png",
+          "../../UIQA-20261215/followup-500/screenshots/purchase-followup-list-390.png",
+          "../../UIQA-20261215/followup-500/screenshots/purchase-followup-detail-0-1440.png",
+          "../../UIQA-20261215/followup-500/screenshots/purchase-followup-detail-0-1280.png"
         ],
-        "reason": "三档从工作台真实入口进入并滚到页末，已记录当前内容；其余适用控件/数据/权限状态尚未逐项核验，不以页面打开代替验收。"
+        "reason": "2026-12-15 剩余规范续验。三档核对工作区已有的 PC-HR36RU 逾期任务。任务名、截止日和逾期标记与跟单详情预警一致。确认样提交日期逾期 30 天、大货样提交日期逾期 26 天、出库日期逾期 8 天。"
       },
       {
         "id": "F05",
@@ -13247,11 +13465,20 @@
         "id": "D01",
         "action": "首次打开新增/编辑",
         "expected": "标题与模式正确；新增从顶部开始；默认值合理；编辑加载的是当前记录",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "system-pass/workspace-pages.json"
+          "system-pass/workspace-pages.json",
+          "../../UIQA-20261215/followup-500/逐项执行台账.md",
+          "../../UIQA-20261215/followup-500/screenshots/schedule-edit-reopened-1440.png",
+          "../../UIQA-20261215/followup-500/screenshots/schedule-edit-reopened-1280.png",
+          "../../UIQA-20261215/followup-500/screenshots/schedule-edit-reopened-390.png",
+          "../../UIQA-20261215/followup-500/screenshots/schedule-edit-other-1440.png",
+          "../../UIQA-20261215/followup-500/screenshots/schedule-edit-other-1280.png",
+          "../../UIQA-20261215/followup-500/screenshots/schedule-edit-other-390.png",
+          "../../UIQA-20261215/followup-500/screenshots/workspace-schedules-list-1440.png",
+          "../../UIQA-20261215/followup-500/screenshots/workspace-schedules-list-1280.png"
         ],
-        "reason": "三档从工作台真实入口进入并滚到页末，已记录当前内容；其余适用控件/数据/权限状态尚未逐项核验，不以页面打开代替验收。"
+        "reason": "2026-12-15 剩余规范续验。日程工作区从两条现有记录进入编辑。三档对照编辑标题、记录名称及起止时间，取消后重开仍是原数据。新建入口位于工作台。"
       },
       {
         "id": "D02",
@@ -13291,21 +13518,83 @@
         "id": "D04",
         "action": "在已授权范围内留空必填后触发校验",
         "expected": "星号明确，字段旁错误常驻，红框及aria-invalid匹配，焦点到错误字段；toast不能作为唯一反馈",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "system-pass/workspace-pages.json"
+          "system-pass/workspace-pages.json",
+          "../../UIQA-20261215/followup-500/逐项执行台账.md",
+          "../../UIQA-20261215/followup-500/screenshots/workspace-schedules-invalid-draft-1440-initial.png",
+          "../../UIQA-20261215/followup-500/screenshots/workspace-schedules-invalid-draft-1280-initial.png",
+          "../../UIQA-20261215/followup-500/screenshots/workspace-schedules-invalid-draft-390-initial.png",
+          "../../UIQA-20261215/followup-500/screenshots/workspace-schedules-invalid-draft-1440-persistent.png",
+          "../../UIQA-20261215/followup-500/screenshots/workspace-schedules-invalid-draft-1280-persistent.png",
+          "../../UIQA-20261215/followup-500/screenshots/workspace-schedules-invalid-draft-390-persistent.png",
+          "../../UIQA-20261215/followup-500/screenshots/workspace-schedules-invalid-draft-1440-corrected.png",
+          "../../UIQA-20261215/followup-500/screenshots/workspace-schedules-invalid-draft-1280-corrected.png",
+          "../../UIQA-20261215/followup-500/复验/复验报告.md",
+          "../../UIQA-20261215/followup-500/复验/screenshots/workspace-schedules-invalid-draft-1440-initial.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/workspace-schedules-invalid-draft-1440-persistent.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/workspace-schedules-invalid-draft-1440-refocused.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/workspace-schedules-invalid-draft-1440-corrected.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/workspace-schedules-invalid-draft-1280-initial.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/workspace-schedules-invalid-draft-1280-persistent.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/workspace-schedules-invalid-draft-1280-refocused.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/workspace-schedules-invalid-draft-1280-corrected.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/workspace-schedules-invalid-draft-390-initial.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/workspace-schedules-invalid-draft-390-persistent.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/workspace-schedules-invalid-draft-390-refocused.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/workspace-schedules-invalid-draft-390-corrected.png"
         ],
-        "reason": "三档从工作台真实入口进入并滚到页末，已记录当前内容；其余适用控件/数据/权限状态尚未逐项核验，不以页面打开代替验收。"
+        "reason": "复验通过。日程标题及用户名缺失后，提示、焦点与错误样式均在弹窗内，补填该字段后对应状态解除。 原失败记录保留在本轮原始执行台账。",
+        "defect_id": "Q1207-54",
+        "defect_retest": {
+          "id": "Q1207-54",
+          "result": "通过",
+          "date": "2026-12-15",
+          "build": "index-DZnz6Nwi.js",
+          "scope": "原失败路径，三档 CSS 视口",
+          "report": "../../UIQA-20261215/followup-500/复验/复验报告.md#q1207-54"
+        }
       },
       {
         "id": "D05",
         "action": "触发错误后等待toast消失、移焦、补填",
         "expected": "未修正的字段仍有错误；聚焦蓝框不能覆盖错误色；补填后错误正确清除",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "system-pass/workspace-pages.json"
+          "system-pass/workspace-pages.json",
+          "../../UIQA-20261215/followup-500/逐项执行台账.md",
+          "../../UIQA-20261215/followup-500/screenshots/workspace-schedules-invalid-draft-1440-persistent.png",
+          "../../UIQA-20261215/followup-500/screenshots/workspace-schedules-invalid-draft-1280-persistent.png",
+          "../../UIQA-20261215/followup-500/screenshots/workspace-schedules-invalid-draft-390-persistent.png",
+          "../../UIQA-20261215/followup-500/screenshots/workspace-schedules-invalid-draft-1440-initial.png",
+          "../../UIQA-20261215/followup-500/screenshots/workspace-schedules-invalid-draft-1280-initial.png",
+          "../../UIQA-20261215/followup-500/screenshots/workspace-schedules-invalid-draft-390-initial.png",
+          "../../UIQA-20261215/followup-500/screenshots/workspace-schedules-invalid-draft-1440-corrected.png",
+          "../../UIQA-20261215/followup-500/screenshots/workspace-schedules-invalid-draft-1280-corrected.png",
+          "../../UIQA-20261215/followup-500/复验/复验报告.md",
+          "../../UIQA-20261215/followup-500/复验/screenshots/workspace-schedules-invalid-draft-1440-initial.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/workspace-schedules-invalid-draft-1440-persistent.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/workspace-schedules-invalid-draft-1440-refocused.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/workspace-schedules-invalid-draft-1440-corrected.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/workspace-schedules-invalid-draft-1280-initial.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/workspace-schedules-invalid-draft-1280-persistent.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/workspace-schedules-invalid-draft-1280-refocused.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/workspace-schedules-invalid-draft-1280-corrected.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/workspace-schedules-invalid-draft-390-initial.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/workspace-schedules-invalid-draft-390-persistent.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/workspace-schedules-invalid-draft-390-refocused.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/workspace-schedules-invalid-draft-390-corrected.png"
         ],
-        "reason": "三档从工作台真实入口进入并滚到页末，已记录当前内容；其余适用控件/数据/权限状态尚未逐项核验，不以页面打开代替验收。"
+        "reason": "复验通过。日程标题及用户名缺失后，提示、焦点与错误样式均在弹窗内，补填该字段后对应状态解除。 原失败记录保留在本轮原始执行台账。",
+        "defect_id": "Q1207-54",
+        "defect_retest": {
+          "id": "Q1207-54",
+          "result": "通过",
+          "date": "2026-12-15",
+          "build": "index-DZnz6Nwi.js",
+          "scope": "原失败路径，三档 CSS 视口",
+          "report": "../../UIQA-20261215/followup-500/复验/复验报告.md#q1207-54"
+        }
       },
       {
         "id": "D06",
@@ -13605,11 +13894,20 @@
         "id": "A01",
         "action": "从菜单进入页面、返回列表、刷新详情",
         "expected": "标题、选中菜单、URL、内容对应；没有跳错页、空白页或无故丢失当前对象",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "system-pass/workspace-pages.json"
+          "system-pass/workspace-pages.json",
+          "../../UIQA-20261215/followup-500/逐项执行台账.md",
+          "../../UIQA-20261215/followup-500/screenshots/notifications-read-source-1440.png",
+          "../../UIQA-20261215/followup-500/screenshots/notifications-read-source-1280.png",
+          "../../UIQA-20261215/followup-500/screenshots/notifications-read-source-390.png",
+          "../../UIQA-20261215/followup-500/screenshots/notifications-quote-detail-1440.png",
+          "../../UIQA-20261215/followup-500/screenshots/notifications-quote-refreshed-1440.png",
+          "../../UIQA-20261215/followup-500/screenshots/notifications-quote-detail-1280.png",
+          "../../UIQA-20261215/followup-500/screenshots/notifications-quote-refreshed-1280.png",
+          "../../UIQA-20261215/followup-500/screenshots/notifications-quote-detail-390.png"
         ],
-        "reason": "三档从工作台真实入口进入并滚到页末，已记录当前内容；其余适用控件/数据/权限状态尚未逐项核验，不以页面打开代替验收。"
+        "reason": "2026-12-15 剩余规范续验。三档从工作台进入消息，通过已读审批通知进入原出口报价。详情刷新保留 URL、标题及报价编号，返回操作回到报价列表。"
       },
       {
         "id": "A02",
@@ -13671,11 +13969,20 @@
         "id": "A06",
         "action": "查看已完成、已关闭、停用对象",
         "expected": "主标题和明细标题与状态一致；仍能执行被允许的只读查看；无需绕到别的模块找结果",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "system-pass/workspace-pages.json"
+          "system-pass/workspace-pages.json",
+          "../../UIQA-20261215/followup-500/逐项执行台账.md",
+          "../../UIQA-20261215/followup-500/screenshots/notifications-read-source-1440.png",
+          "../../UIQA-20261215/followup-500/screenshots/notifications-read-source-1280.png",
+          "../../UIQA-20261215/followup-500/screenshots/notifications-read-source-390.png",
+          "../../UIQA-20261215/followup-500/screenshots/notifications-quote-detail-1440.png",
+          "../../UIQA-20261215/followup-500/screenshots/notifications-quote-detail-1280.png",
+          "../../UIQA-20261215/followup-500/screenshots/notifications-quote-detail-390.png",
+          "../../UIQA-20261215/followup-500/screenshots/workspace-notifications-list-1440.png",
+          "../../UIQA-20261215/followup-500/screenshots/workspace-notifications-list-1280.png"
         ],
-        "reason": "三档从工作台真实入口进入并滚到页末，已记录当前内容；其余适用控件/数据/权限状态尚未逐项核验，不以页面打开代替验收。"
+        "reason": "2026-12-15 剩余规范续验。三档选取已读审批通知，消息仍保留「查看单据」，实际打开原出口报价并核对编号。"
       },
       {
         "id": "B01",
@@ -13954,21 +14261,29 @@
         "id": "D04",
         "action": "在已授权范围内留空必填后触发校验",
         "expected": "星号明确，字段旁错误常驻，红框及aria-invalid匹配，焦点到错误字段；toast不能作为唯一反馈",
-        "result": "未测",
+        "result": "不适用",
         "evidence": [
-          "system-pass/workspace-pages.json"
+          "system-pass/workspace-pages.json",
+          "../../UIQA-20261215/followup-500/逐项执行台账.md",
+          "../../UIQA-20261215/followup-500/screenshots/workspace-notifications-list-1440.png",
+          "../../UIQA-20261215/followup-500/screenshots/workspace-notifications-list-1280.png",
+          "../../UIQA-20261215/followup-500/screenshots/workspace-notifications-list-390.png"
         ],
-        "reason": "三档从工作台真实入口进入并滚到页末，已记录当前内容；其余适用控件/数据/权限状态尚未逐项核验，不以页面打开代替验收。"
+        "reason": "2026-12-15 剩余规范续验。三档核对消息列表或 MCP 设置界面。现有入口为消息查阅或连接与凭证管理，没有录入业务字段的表单。"
       },
       {
         "id": "D05",
         "action": "触发错误后等待toast消失、移焦、补填",
         "expected": "未修正的字段仍有错误；聚焦蓝框不能覆盖错误色；补填后错误正确清除",
-        "result": "未测",
+        "result": "不适用",
         "evidence": [
-          "system-pass/workspace-pages.json"
+          "system-pass/workspace-pages.json",
+          "../../UIQA-20261215/followup-500/逐项执行台账.md",
+          "../../UIQA-20261215/followup-500/screenshots/workspace-notifications-list-1440.png",
+          "../../UIQA-20261215/followup-500/screenshots/workspace-notifications-list-1280.png",
+          "../../UIQA-20261215/followup-500/screenshots/workspace-notifications-list-390.png"
         ],
-        "reason": "三档从工作台真实入口进入并滚到页末，已记录当前内容；其余适用控件/数据/权限状态尚未逐项核验，不以页面打开代替验收。"
+        "reason": "2026-12-15 剩余规范续验。三档核对消息列表或 MCP 设置界面。现有入口为消息查阅或连接与凭证管理，没有录入业务字段的表单。"
       },
       {
         "id": "D06",
@@ -14222,12 +14537,21 @@
         "id": "G03",
         "action": "用Tab、Shift+Tab、Enter、Escape操作代表性控件",
         "expected": "焦点可见、顺序合理；弹窗焦点受控；关闭后可恢复操作；工具链疑点另记待复核",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "system-pass/workspace-pages.json",
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261215/followup-500/逐项执行台账.md",
+          "../../UIQA-20261215/followup-500/screenshots/notifications-read-keyboard-1440.png",
+          "../../UIQA-20261215/followup-500/screenshots/notifications-read-keyboard-1280.png",
+          "../../UIQA-20261215/followup-500/screenshots/notifications-read-keyboard-390.png",
+          "../../UIQA-20261215/followup-500/screenshots/notifications-read-target-1440.png",
+          "../../UIQA-20261215/followup-500/screenshots/notifications-read-target-1280.png",
+          "../../UIQA-20261215/followup-500/screenshots/notifications-read-target-390.png",
+          "../../UIQA-20261215/followup-500/screenshots/workspace-notifications-visual-1440.png",
+          "../../UIQA-20261215/followup-500/screenshots/workspace-notifications-visual-1280.png"
         ],
-        "reason": "代表性字段 Tab / Shift+Tab 有 0/3 档顺序往返可验证。Enter、Escape、表单焦点受控和各入口恢复仍待补验。"
+        "reason": "2026-12-15 剩余规范续验。三档在已读消息的查看单据按钮上用 Tab 前进、Shift+Tab 返回并核对可见焦点，Enter 打开原业务单据。"
       },
       {
         "id": "G04",

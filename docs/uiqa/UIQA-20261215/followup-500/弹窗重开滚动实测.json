@@ -1,0 +1,665 @@
+[
+  {
+    "route": "/sales/contracts",
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-yeKGSV3K.js",
+    "before": {
+      "title": "新增出口合同",
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[4]/label[1]/input[1]",
+      "value": "",
+      "hosts": [],
+      "cancel": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[7]/button[1]"
+    },
+    "beforeShot": "screenshots/sales-contracts-scroll-reopen-1440-before.png",
+    "limited": "该档当前表单无需滚动"
+  },
+  {
+    "route": "/sales/contracts",
+    "view": [
+      1280,
+      720
+    ],
+    "build": "index-yeKGSV3K.js",
+    "before": {
+      "title": "新增出口合同",
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[4]/label[1]/input[1]",
+      "value": "",
+      "hosts": [
+        {
+          "top": 0,
+          "max": 38,
+          "box": [
+            112,
+            115.625,
+            1180,
+            662.8203125
+          ],
+          "cls": "record-form entity-modal-form contract-modal-form"
+        }
+      ],
+      "cancel": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[7]/button[1]"
+    },
+    "beforeShot": "screenshots/sales-contracts-scroll-reopen-1280-before.png",
+    "bottom": {
+      "title": "新增出口合同",
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[4]/label[1]/input[1]",
+      "value": "UIQA 临时滚动验收草稿",
+      "hosts": [
+        {
+          "top": 0,
+          "max": 38,
+          "box": [
+            112,
+            115.625,
+            1180,
+            662.8203125
+          ],
+          "cls": "record-form entity-modal-form contract-modal-form"
+        }
+      ],
+      "cancel": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[7]/button[1]"
+    },
+    "bottomShot": "screenshots/sales-contracts-scroll-reopen-1280-bottom.png",
+    "after": {
+      "title": "新增出口合同",
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[4]/label[1]/input[1]",
+      "value": "",
+      "hosts": [
+        {
+          "top": 30,
+          "max": 38,
+          "box": [
+            112,
+            115.625,
+            1180,
+            662.8203125
+          ],
+          "cls": "record-form entity-modal-form contract-modal-form"
+        }
+      ],
+      "cancel": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[7]/button[1]"
+    },
+    "afterShot": "screenshots/sales-contracts-scroll-reopen-1280-after.png"
+  },
+  {
+    "route": "/sales/contracts",
+    "view": [
+      390,
+      844
+    ],
+    "build": "index-yeKGSV3K.js",
+    "before": {
+      "title": "新增出口合同",
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[4]/label[1]/input[1]",
+      "value": "",
+      "hosts": [
+        {
+          "top": 0,
+          "max": 577,
+          "box": [
+            60,
+            130.5078125,
+            342,
+            771.9453125
+          ],
+          "cls": "record-form entity-modal-form contract-modal-form"
+        }
+      ],
+      "cancel": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[7]/button[1]"
+    },
+    "beforeShot": "screenshots/sales-contracts-scroll-reopen-390-before.png",
+    "bottom": {
+      "title": "新增出口合同",
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[4]/label[1]/input[1]",
+      "value": "UIQA 临时滚动验收草稿",
+      "hosts": [
+        {
+          "top": 576,
+          "max": 577,
+          "box": [
+            60,
+            130.5078125,
+            342,
+            771.9453125
+          ],
+          "cls": "record-form entity-modal-form contract-modal-form"
+        }
+      ],
+      "cancel": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[7]/button[1]"
+    },
+    "bottomShot": "screenshots/sales-contracts-scroll-reopen-390-bottom.png",
+    "after": {
+      "title": "新增出口合同",
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[4]/label[1]/input[1]",
+      "value": "",
+      "hosts": [
+        {
+          "top": 549.5,
+          "max": 577,
+          "box": [
+            60,
+            130.5078125,
+            342,
+            771.9453125
+          ],
+          "cls": "record-form entity-modal-form contract-modal-form"
+        }
+      ],
+      "cancel": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[7]/button[1]"
+    },
+    "afterShot": "screenshots/sales-contracts-scroll-reopen-390-after.png"
+  },
+  {
+    "route": "/purchase/contracts",
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-yeKGSV3K.js",
+    "before": {
+      "title": "新增采购合同",
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[1]/div[5]/label[2]/input[1]",
+      "value": "",
+      "hosts": [],
+      "cancel": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[3]/div[1]/button[1]"
+    },
+    "beforeShot": "screenshots/purchase-contracts-scroll-reopen-1440-before.png",
+    "limited": "该档当前表单无需滚动"
+  },
+  {
+    "route": "/purchase/contracts",
+    "view": [
+      1280,
+      720
+    ],
+    "build": "index-yeKGSV3K.js",
+    "before": {
+      "title": "新增采购合同",
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[1]/div[5]/label[2]/input[1]",
+      "value": "",
+      "hosts": [
+        {
+          "top": 0,
+          "max": 23,
+          "box": [
+            112,
+            122.125,
+            1168,
+            597.3203125
+          ],
+          "cls": "record-form entity-modal-form contract-modal-form"
+        }
+      ],
+      "cancel": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[3]/div[1]/button[1]"
+    },
+    "beforeShot": "screenshots/purchase-contracts-scroll-reopen-1280-before.png",
+    "bottom": {
+      "title": "新增采购合同",
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[1]/div[5]/label[2]/input[1]",
+      "value": "UIQA 临时滚动验收草稿",
+      "hosts": [
+        {
+          "top": 22.5,
+          "max": 23,
+          "box": [
+            112,
+            122.125,
+            1168,
+            597.3203125
+          ],
+          "cls": "record-form entity-modal-form contract-modal-form"
+        }
+      ],
+      "cancel": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[3]/div[1]/button[1]"
+    },
+    "bottomShot": "screenshots/purchase-contracts-scroll-reopen-1280-bottom.png",
+    "after": {
+      "title": "新增采购合同",
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[1]/div[5]/label[2]/input[1]",
+      "value": "",
+      "hosts": [
+        {
+          "top": 22.5,
+          "max": 23,
+          "box": [
+            112,
+            122.125,
+            1168,
+            597.3203125
+          ],
+          "cls": "record-form entity-modal-form contract-modal-form"
+        }
+      ],
+      "cancel": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[3]/div[1]/button[1]"
+    },
+    "afterShot": "screenshots/purchase-contracts-scroll-reopen-1280-after.png"
+  },
+  {
+    "route": "/purchase/contracts",
+    "view": [
+      390,
+      844
+    ],
+    "build": "index-yeKGSV3K.js",
+    "before": {
+      "title": "新增采购合同",
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[1]/div[5]/label[2]/input[1]",
+      "value": "",
+      "hosts": [
+        {
+          "top": 0,
+          "max": 613,
+          "box": [
+            60,
+            139.203125,
+            330,
+            696.2421875
+          ],
+          "cls": "record-form entity-modal-form contract-modal-form"
+        }
+      ],
+      "cancel": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[3]/div[1]/button[1]"
+    },
+    "beforeShot": "screenshots/purchase-contracts-scroll-reopen-390-before.png",
+    "bottom": {
+      "title": "新增采购合同",
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[1]/div[5]/label[2]/input[1]",
+      "value": "UIQA 临时滚动验收草稿",
+      "hosts": [
+        {
+          "top": 612.5,
+          "max": 613,
+          "box": [
+            60,
+            139.203125,
+            330,
+            696.2421875
+          ],
+          "cls": "record-form entity-modal-form contract-modal-form"
+        }
+      ],
+      "cancel": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[3]/div[1]/button[1]"
+    },
+    "bottomShot": "screenshots/purchase-contracts-scroll-reopen-390-bottom.png",
+    "after": {
+      "title": "新增采购合同",
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[1]/div[5]/label[2]/input[1]",
+      "value": "",
+      "hosts": [
+        {
+          "top": 612.5,
+          "max": 613,
+          "box": [
+            60,
+            139.203125,
+            330,
+            696.2421875
+          ],
+          "cls": "record-form entity-modal-form contract-modal-form"
+        }
+      ],
+      "cancel": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[3]/div[1]/button[1]"
+    },
+    "afterShot": "screenshots/purchase-contracts-scroll-reopen-390-after.png"
+  },
+  {
+    "route": "/purchase/inquiries",
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-yeKGSV3K.js",
+    "before": {
+      "title": "新增采购询价",
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[1]/label[3]/textarea[1]",
+      "value": "",
+      "hosts": [],
+      "cancel": null
+    },
+    "beforeShot": "screenshots/purchase-inquiries-scroll-reopen-1440-before.png",
+    "limited": "该档当前表单无需滚动"
+  },
+  {
+    "route": "/purchase/inquiries",
+    "view": [
+      1280,
+      720
+    ],
+    "build": "index-yeKGSV3K.js",
+    "before": {
+      "title": "新增采购询价",
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[1]/label[3]/textarea[1]",
+      "value": "",
+      "hosts": [
+        {
+          "top": 0,
+          "max": 65,
+          "box": [
+            202,
+            115.625,
+            1078,
+            662.8203125
+          ],
+          "cls": "workflow-modal-content entity-modal-form"
+        }
+      ],
+      "cancel": null
+    },
+    "beforeShot": "screenshots/purchase-inquiries-scroll-reopen-1280-before.png",
+    "bottom": {
+      "title": "新增采购询价",
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[1]/label[3]/textarea[1]",
+      "value": "UIQA 临时滚动验收草稿",
+      "hosts": [
+        {
+          "top": 0,
+          "max": 65,
+          "box": [
+            202,
+            115.625,
+            1078,
+            662.8203125
+          ],
+          "cls": "workflow-modal-content entity-modal-form"
+        }
+      ],
+      "cancel": null
+    },
+    "bottomShot": "screenshots/purchase-inquiries-scroll-reopen-1280-bottom.png",
+    "after": {
+      "title": "新增采购询价",
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[1]/label[3]/textarea[1]",
+      "value": "",
+      "hosts": [
+        {
+          "top": 65,
+          "max": 65,
+          "box": [
+            202,
+            115.625,
+            1078,
+            662.8203125
+          ],
+          "cls": "workflow-modal-content entity-modal-form"
+        }
+      ],
+      "cancel": null
+    },
+    "afterShot": "screenshots/purchase-inquiries-scroll-reopen-1280-after.png"
+  },
+  {
+    "route": "/purchase/inquiries",
+    "view": [
+      390,
+      844
+    ],
+    "build": "index-yeKGSV3K.js",
+    "before": {
+      "title": "新增采购询价",
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[1]/label[3]/textarea[1]",
+      "value": "",
+      "hosts": [
+        {
+          "top": 0,
+          "max": 339,
+          "box": [
+            60,
+            130.5078125,
+            330,
+            771.9453125
+          ],
+          "cls": "workflow-modal-content entity-modal-form"
+        }
+      ],
+      "cancel": null
+    },
+    "beforeShot": "screenshots/purchase-inquiries-scroll-reopen-390-before.png",
+    "bottom": {
+      "title": "新增采购询价",
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[1]/label[3]/textarea[1]",
+      "value": "UIQA 临时滚动验收草稿",
+      "hosts": [
+        {
+          "top": 338.5,
+          "max": 339,
+          "box": [
+            60,
+            130.5078125,
+            330,
+            771.9453125
+          ],
+          "cls": "workflow-modal-content entity-modal-form"
+        }
+      ],
+      "cancel": null
+    },
+    "bottomShot": "screenshots/purchase-inquiries-scroll-reopen-390-bottom.png",
+    "after": {
+      "title": "新增采购询价",
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[1]/label[3]/textarea[1]",
+      "value": "",
+      "hosts": [
+        {
+          "top": 338.5,
+          "max": 339,
+          "box": [
+            60,
+            130.5078125,
+            330,
+            771.9453125
+          ],
+          "cls": "workflow-modal-content entity-modal-form"
+        }
+      ],
+      "cancel": null
+    },
+    "afterShot": "screenshots/purchase-inquiries-scroll-reopen-390-after.png"
+  },
+  {
+    "route": "/purchase/invoice-notices",
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-yeKGSV3K.js",
+    "before": {
+      "title": "从报关单证生成开票通知",
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[1]/label[1]/input[1]",
+      "value": "",
+      "hosts": [
+        {
+          "top": 0,
+          "max": 465,
+          "box": [
+            252,
+            137.2265625,
+            1188,
+            821.2265625
+          ],
+          "cls": "workflow-modal-content entity-modal-form"
+        }
+      ],
+      "cancel": null
+    },
+    "beforeShot": "screenshots/purchase-invoice-notices-scroll-reopen-1440-before.png",
+    "bottom": {
+      "title": "从报关单证生成开票通知",
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[1]/label[1]/input[1]",
+      "value": "UIQA 临时滚动验收草稿",
+      "hosts": [
+        {
+          "top": 465.5,
+          "max": 465,
+          "box": [
+            252,
+            137.2265625,
+            1188,
+            821.2265625
+          ],
+          "cls": "workflow-modal-content entity-modal-form"
+        }
+      ],
+      "cancel": null
+    },
+    "bottomShot": "screenshots/purchase-invoice-notices-scroll-reopen-1440-bottom.png",
+    "after": {
+      "title": "从报关单证生成开票通知",
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[1]/label[1]/input[1]",
+      "value": "",
+      "hosts": [
+        {
+          "top": 465.5,
+          "max": 465,
+          "box": [
+            252,
+            137.2265625,
+            1188,
+            821.2265625
+          ],
+          "cls": "workflow-modal-content entity-modal-form"
+        }
+      ],
+      "cancel": null
+    },
+    "afterShot": "screenshots/purchase-invoice-notices-scroll-reopen-1440-after.png"
+  },
+  {
+    "route": "/purchase/invoice-notices",
+    "view": [
+      1280,
+      720
+    ],
+    "build": "index-yeKGSV3K.js",
+    "before": {
+      "title": "从报关单证生成开票通知",
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[1]/label[1]/input[1]",
+      "value": "",
+      "hosts": [
+        {
+          "top": 0,
+          "max": 602,
+          "box": [
+            172,
+            115.625,
+            1108,
+            662.8203125
+          ],
+          "cls": "workflow-modal-content entity-modal-form"
+        }
+      ],
+      "cancel": null
+    },
+    "beforeShot": "screenshots/purchase-invoice-notices-scroll-reopen-1280-before.png",
+    "bottom": {
+      "title": "从报关单证生成开票通知",
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[1]/label[1]/input[1]",
+      "value": "UIQA 临时滚动验收草稿",
+      "hosts": [
+        {
+          "top": 602,
+          "max": 602,
+          "box": [
+            172,
+            115.625,
+            1108,
+            662.8203125
+          ],
+          "cls": "workflow-modal-content entity-modal-form"
+        }
+      ],
+      "cancel": null
+    },
+    "bottomShot": "screenshots/purchase-invoice-notices-scroll-reopen-1280-bottom.png",
+    "after": {
+      "title": "从报关单证生成开票通知",
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[1]/label[1]/input[1]",
+      "value": "",
+      "hosts": [
+        {
+          "top": 602,
+          "max": 602,
+          "box": [
+            172,
+            115.625,
+            1108,
+            662.8203125
+          ],
+          "cls": "workflow-modal-content entity-modal-form"
+        }
+      ],
+      "cancel": null
+    },
+    "afterShot": "screenshots/purchase-invoice-notices-scroll-reopen-1280-after.png"
+  },
+  {
+    "route": "/purchase/invoice-notices",
+    "view": [
+      390,
+      844
+    ],
+    "build": "index-yeKGSV3K.js",
+    "before": {
+      "title": "从报关单证生成开票通知",
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[1]/label[1]/input[1]",
+      "value": "",
+      "hosts": [
+        {
+          "top": 0,
+          "max": 1478,
+          "box": [
+            60,
+            130.5078125,
+            330,
+            771.9453125
+          ],
+          "cls": "workflow-modal-content entity-modal-form"
+        }
+      ],
+      "cancel": null
+    },
+    "beforeShot": "screenshots/purchase-invoice-notices-scroll-reopen-390-before.png",
+    "bottom": {
+      "title": "从报关单证生成开票通知",
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[1]/label[1]/input[1]",
+      "value": "UIQA 临时滚动验收草稿",
+      "hosts": [
+        {
+          "top": 1478,
+          "max": 1478,
+          "box": [
+            60,
+            130.5078125,
+            330,
+            771.9453125
+          ],
+          "cls": "workflow-modal-content entity-modal-form"
+        }
+      ],
+      "cancel": null
+    },
+    "bottomShot": "screenshots/purchase-invoice-notices-scroll-reopen-390-bottom.png",
+    "after": {
+      "title": "从报关单证生成开票通知",
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[1]/label[1]/input[1]",
+      "value": "",
+      "hosts": [
+        {
+          "top": 1478,
+          "max": 1478,
+          "box": [
+            60,
+            130.5078125,
+            330,
+            771.9453125
+          ],
+          "cls": "workflow-modal-content entity-modal-form"
+        }
+      ],
+      "cancel": null
+    },
+    "afterShot": "screenshots/purchase-invoice-notices-scroll-reopen-390-after.png"
+  }
+]

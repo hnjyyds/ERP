@@ -1,0 +1,395 @@
+[
+  {
+    "route": "/sales/contracts",
+    "id": "D04",
+    "result": "失败",
+    "reason": "出现「请至少添加一个商品」，提示消失后商品区没有错误标记或就地提示。 复现于 1440×900、1280×720、390×844。已关闭未保存草稿。",
+    "defect_id": "Q1207-53",
+    "shots": [
+      "screenshots/sales-contracts-invalid-draft-1440-initial.png",
+      "screenshots/sales-contracts-invalid-draft-1280-initial.png",
+      "screenshots/sales-contracts-invalid-draft-390-initial.png",
+      "screenshots/sales-contracts-invalid-draft-1440-persistent.png",
+      "screenshots/sales-contracts-invalid-draft-1280-persistent.png",
+      "screenshots/sales-contracts-invalid-draft-390-persistent.png"
+    ]
+  },
+  {
+    "route": "/sales/contracts",
+    "id": "D05",
+    "result": "失败",
+    "reason": "出现「请至少添加一个商品」，提示消失后商品区没有错误标记或就地提示。 复现于 1440×900、1280×720、390×844。已关闭未保存草稿。",
+    "defect_id": "Q1207-53",
+    "shots": [
+      "screenshots/sales-contracts-invalid-draft-1440-persistent.png",
+      "screenshots/sales-contracts-invalid-draft-1280-persistent.png",
+      "screenshots/sales-contracts-invalid-draft-390-persistent.png",
+      "screenshots/sales-contracts-invalid-draft-1440-initial.png",
+      "screenshots/sales-contracts-invalid-draft-1280-initial.png",
+      "screenshots/sales-contracts-invalid-draft-390-initial.png"
+    ]
+  },
+  {
+    "route": "/purchase/contracts",
+    "id": "D04",
+    "result": "失败",
+    "reason": "仅出现短暂的「请选择供应商」。供应商位置无必填星号、持续提示、红框或 aria-invalid，焦点没有转到缺项。 复现于 1440×900、1280×720、390×844。已关闭未保存草稿。",
+    "defect_id": "Q1207-53",
+    "shots": [
+      "screenshots/purchase-contracts-invalid-draft-1440-initial.png",
+      "screenshots/purchase-contracts-invalid-draft-1280-initial.png",
+      "screenshots/purchase-contracts-invalid-draft-390-initial.png",
+      "screenshots/purchase-contracts-invalid-draft-1440-persistent.png",
+      "screenshots/purchase-contracts-invalid-draft-1280-persistent.png",
+      "screenshots/purchase-contracts-invalid-draft-390-persistent.png",
+      "screenshots/purchase-contracts-invalid-draft-1440-corrected.png",
+      "screenshots/purchase-contracts-invalid-draft-1280-corrected.png",
+      "screenshots/purchase-contracts-invalid-draft-390-corrected.png"
+    ]
+  },
+  {
+    "route": "/purchase/contracts",
+    "id": "D05",
+    "result": "失败",
+    "reason": "仅出现短暂的「请选择供应商」。供应商位置无必填星号、持续提示、红框或 aria-invalid，焦点没有转到缺项。 复现于 1440×900、1280×720、390×844。已关闭未保存草稿。",
+    "defect_id": "Q1207-53",
+    "shots": [
+      "screenshots/purchase-contracts-invalid-draft-1440-persistent.png",
+      "screenshots/purchase-contracts-invalid-draft-1280-persistent.png",
+      "screenshots/purchase-contracts-invalid-draft-390-persistent.png",
+      "screenshots/purchase-contracts-invalid-draft-1440-initial.png",
+      "screenshots/purchase-contracts-invalid-draft-1280-initial.png",
+      "screenshots/purchase-contracts-invalid-draft-390-initial.png",
+      "screenshots/purchase-contracts-invalid-draft-1440-corrected.png",
+      "screenshots/purchase-contracts-invalid-draft-1280-corrected.png",
+      "screenshots/purchase-contracts-invalid-draft-390-corrected.png"
+    ]
+  },
+  {
+    "route": "/",
+    "id": "D04",
+    "result": "失败",
+    "reason": "「请填写日程标题」渲染在被弹窗遮罩覆盖的底页，弹窗内没有字段标记，移焦后仍无就地反馈。 复现于 1440×900、1280×720、390×844。已关闭未保存草稿。",
+    "defect_id": "Q1207-54",
+    "shots": [
+      "screenshots/dashboard-invalid-draft-1440-initial.png",
+      "screenshots/dashboard-invalid-draft-1280-initial.png",
+      "screenshots/dashboard-invalid-draft-390-initial.png",
+      "screenshots/dashboard-invalid-draft-1440-persistent.png",
+      "screenshots/dashboard-invalid-draft-1280-persistent.png",
+      "screenshots/dashboard-invalid-draft-390-persistent.png",
+      "screenshots/dashboard-invalid-draft-1440-corrected.png",
+      "screenshots/dashboard-invalid-draft-1280-corrected.png",
+      "screenshots/dashboard-invalid-draft-390-corrected.png"
+    ]
+  },
+  {
+    "route": "/",
+    "id": "D05",
+    "result": "失败",
+    "reason": "「请填写日程标题」渲染在被弹窗遮罩覆盖的底页，弹窗内没有字段标记，移焦后仍无就地反馈。 复现于 1440×900、1280×720、390×844。已关闭未保存草稿。",
+    "defect_id": "Q1207-54",
+    "shots": [
+      "screenshots/dashboard-invalid-draft-1440-persistent.png",
+      "screenshots/dashboard-invalid-draft-1280-persistent.png",
+      "screenshots/dashboard-invalid-draft-390-persistent.png",
+      "screenshots/dashboard-invalid-draft-1440-initial.png",
+      "screenshots/dashboard-invalid-draft-1280-initial.png",
+      "screenshots/dashboard-invalid-draft-390-initial.png",
+      "screenshots/dashboard-invalid-draft-1440-corrected.png",
+      "screenshots/dashboard-invalid-draft-1280-corrected.png",
+      "screenshots/dashboard-invalid-draft-390-corrected.png"
+    ]
+  },
+  {
+    "route": "/workspace/schedules",
+    "id": "D04",
+    "result": "失败",
+    "reason": "「请填写日程标题」渲染在被弹窗遮罩覆盖的底页，弹窗内没有字段标记，移焦后仍无就地反馈。 复现于 1440×900、1280×720、390×844。已关闭未保存草稿。",
+    "defect_id": "Q1207-54",
+    "shots": [
+      "screenshots/workspace-schedules-invalid-draft-1440-initial.png",
+      "screenshots/workspace-schedules-invalid-draft-1280-initial.png",
+      "screenshots/workspace-schedules-invalid-draft-390-initial.png",
+      "screenshots/workspace-schedules-invalid-draft-1440-persistent.png",
+      "screenshots/workspace-schedules-invalid-draft-1280-persistent.png",
+      "screenshots/workspace-schedules-invalid-draft-390-persistent.png",
+      "screenshots/workspace-schedules-invalid-draft-1440-corrected.png",
+      "screenshots/workspace-schedules-invalid-draft-1280-corrected.png",
+      "screenshots/workspace-schedules-invalid-draft-390-corrected.png"
+    ]
+  },
+  {
+    "route": "/workspace/schedules",
+    "id": "D05",
+    "result": "失败",
+    "reason": "「请填写日程标题」渲染在被弹窗遮罩覆盖的底页，弹窗内没有字段标记，移焦后仍无就地反馈。 复现于 1440×900、1280×720、390×844。已关闭未保存草稿。",
+    "defect_id": "Q1207-54",
+    "shots": [
+      "screenshots/workspace-schedules-invalid-draft-1440-persistent.png",
+      "screenshots/workspace-schedules-invalid-draft-1280-persistent.png",
+      "screenshots/workspace-schedules-invalid-draft-390-persistent.png",
+      "screenshots/workspace-schedules-invalid-draft-1440-initial.png",
+      "screenshots/workspace-schedules-invalid-draft-1280-initial.png",
+      "screenshots/workspace-schedules-invalid-draft-390-initial.png",
+      "screenshots/workspace-schedules-invalid-draft-1440-corrected.png",
+      "screenshots/workspace-schedules-invalid-draft-1280-corrected.png",
+      "screenshots/workspace-schedules-invalid-draft-390-corrected.png"
+    ]
+  },
+  {
+    "route": "/organization/users",
+    "id": "D04",
+    "result": "失败",
+    "reason": "「请填写用户名和姓名」渲染在被弹窗遮罩覆盖的底页，弹窗内没有字段标记，移焦后仍无就地反馈。 复现于 1440×900、1280×720、390×844。已关闭未保存草稿。",
+    "defect_id": "Q1207-54",
+    "shots": [
+      "screenshots/organization-users-invalid-draft-1440-initial.png",
+      "screenshots/organization-users-invalid-draft-1280-initial.png",
+      "screenshots/organization-users-invalid-draft-390-initial.png",
+      "screenshots/organization-users-invalid-draft-1440-persistent.png",
+      "screenshots/organization-users-invalid-draft-1280-persistent.png",
+      "screenshots/organization-users-invalid-draft-390-persistent.png",
+      "screenshots/organization-users-invalid-draft-1440-corrected.png",
+      "screenshots/organization-users-invalid-draft-1280-corrected.png",
+      "screenshots/organization-users-invalid-draft-390-corrected.png"
+    ]
+  },
+  {
+    "route": "/organization/users",
+    "id": "D05",
+    "result": "失败",
+    "reason": "「请填写用户名和姓名」渲染在被弹窗遮罩覆盖的底页，弹窗内没有字段标记，移焦后仍无就地反馈。 复现于 1440×900、1280×720、390×844。已关闭未保存草稿。",
+    "defect_id": "Q1207-54",
+    "shots": [
+      "screenshots/organization-users-invalid-draft-1440-persistent.png",
+      "screenshots/organization-users-invalid-draft-1280-persistent.png",
+      "screenshots/organization-users-invalid-draft-390-persistent.png",
+      "screenshots/organization-users-invalid-draft-1440-initial.png",
+      "screenshots/organization-users-invalid-draft-1280-initial.png",
+      "screenshots/organization-users-invalid-draft-390-initial.png",
+      "screenshots/organization-users-invalid-draft-1440-corrected.png",
+      "screenshots/organization-users-invalid-draft-1280-corrected.png",
+      "screenshots/organization-users-invalid-draft-390-corrected.png"
+    ]
+  },
+  {
+    "route": "/warehouse/stocktakes",
+    "id": "D04",
+    "result": "失败",
+    "reason": "弹窗保留通用提示「信息填写不完整或格式有误，请检查后重试」，未说明缺哪个字段。盘点人没有错误边框或 aria-invalid，重新聚焦为蓝框。 复现于 1440×900、1280×720、390×844。已关闭未保存草稿。",
+    "defect_id": "Q1207-55",
+    "shots": [
+      "screenshots/warehouse-stocktakes-invalid-draft-1440-initial.png",
+      "screenshots/warehouse-stocktakes-invalid-draft-1280-initial.png",
+      "screenshots/warehouse-stocktakes-invalid-draft-390-initial.png",
+      "screenshots/warehouse-stocktakes-invalid-draft-1440-persistent.png",
+      "screenshots/warehouse-stocktakes-invalid-draft-1280-persistent.png",
+      "screenshots/warehouse-stocktakes-invalid-draft-390-persistent.png",
+      "screenshots/warehouse-stocktakes-invalid-draft-1440-corrected.png",
+      "screenshots/warehouse-stocktakes-invalid-draft-1280-corrected.png",
+      "screenshots/warehouse-stocktakes-invalid-draft-390-corrected.png"
+    ]
+  },
+  {
+    "route": "/warehouse/stocktakes",
+    "id": "D05",
+    "result": "失败",
+    "reason": "弹窗保留通用提示「信息填写不完整或格式有误，请检查后重试」，未说明缺哪个字段。盘点人没有错误边框或 aria-invalid，重新聚焦为蓝框。 复现于 1440×900、1280×720、390×844。已关闭未保存草稿。",
+    "defect_id": "Q1207-55",
+    "shots": [
+      "screenshots/warehouse-stocktakes-invalid-draft-1440-persistent.png",
+      "screenshots/warehouse-stocktakes-invalid-draft-1280-persistent.png",
+      "screenshots/warehouse-stocktakes-invalid-draft-390-persistent.png",
+      "screenshots/warehouse-stocktakes-invalid-draft-1440-initial.png",
+      "screenshots/warehouse-stocktakes-invalid-draft-1280-initial.png",
+      "screenshots/warehouse-stocktakes-invalid-draft-390-initial.png",
+      "screenshots/warehouse-stocktakes-invalid-draft-1440-corrected.png",
+      "screenshots/warehouse-stocktakes-invalid-draft-1280-corrected.png",
+      "screenshots/warehouse-stocktakes-invalid-draft-390-corrected.png"
+    ]
+  },
+  {
+    "route": "/warehouse/outbound-orders",
+    "id": "D04",
+    "result": "失败",
+    "reason": "浏览器先把焦点送到经办人，并提供原生必填提示。应用未标必填星号，也未提供移焦后保留的字段提示、红框或 aria-invalid。 复现于 1440×900、1280×720、390×844。已关闭未保存草稿。",
+    "defect_id": "Q1207-56",
+    "shots": [
+      "screenshots/warehouse-outbound-orders-invalid-draft-1440-initial.png",
+      "screenshots/warehouse-outbound-orders-invalid-draft-1280-initial.png",
+      "screenshots/warehouse-outbound-orders-invalid-draft-390-initial.png",
+      "screenshots/warehouse-outbound-orders-invalid-draft-1440-persistent.png",
+      "screenshots/warehouse-outbound-orders-invalid-draft-1280-persistent.png",
+      "screenshots/warehouse-outbound-orders-invalid-draft-390-persistent.png",
+      "screenshots/warehouse-outbound-orders-invalid-draft-1440-corrected.png",
+      "screenshots/warehouse-outbound-orders-invalid-draft-1280-corrected.png",
+      "screenshots/warehouse-outbound-orders-invalid-draft-390-corrected.png"
+    ]
+  },
+  {
+    "route": "/warehouse/outbound-orders",
+    "id": "D05",
+    "result": "失败",
+    "reason": "浏览器先把焦点送到经办人，并提供原生必填提示。应用未标必填星号，也未提供移焦后保留的字段提示、红框或 aria-invalid。 复现于 1440×900、1280×720、390×844。已关闭未保存草稿。",
+    "defect_id": "Q1207-56",
+    "shots": [
+      "screenshots/warehouse-outbound-orders-invalid-draft-1440-persistent.png",
+      "screenshots/warehouse-outbound-orders-invalid-draft-1280-persistent.png",
+      "screenshots/warehouse-outbound-orders-invalid-draft-390-persistent.png",
+      "screenshots/warehouse-outbound-orders-invalid-draft-1440-initial.png",
+      "screenshots/warehouse-outbound-orders-invalid-draft-1280-initial.png",
+      "screenshots/warehouse-outbound-orders-invalid-draft-390-initial.png",
+      "screenshots/warehouse-outbound-orders-invalid-draft-1440-corrected.png",
+      "screenshots/warehouse-outbound-orders-invalid-draft-1280-corrected.png",
+      "screenshots/warehouse-outbound-orders-invalid-draft-390-corrected.png"
+    ]
+  },
+  {
+    "route": "/sales/contracts",
+    "id": "D07",
+    "result": "失败",
+    "reason": "填写未保存备注并滚到底部，退出后再次打开同一新增表单，留在上次滚动位置。390×844 从 0px 滚至 576px，重开为 549.5px。",
+    "defect_id": "Q1207-09",
+    "shots": [
+      "screenshots/sales-contracts-scroll-reopen-390-after.png",
+      "screenshots/sales-contracts-scroll-reopen-390-before.png"
+    ]
+  },
+  {
+    "route": "/purchase/contracts",
+    "id": "D07",
+    "result": "失败",
+    "reason": "填写未保存备注并滚到底部，退出后再次打开同一新增表单，留在上次滚动位置。1280×720 从 0px 滚至 22.5px，重开为 22.5px；390×844 从 0px 滚至 612.5px，重开为 612.5px。",
+    "defect_id": "Q1207-09",
+    "shots": [
+      "screenshots/purchase-contracts-scroll-reopen-1280-after.png",
+      "screenshots/purchase-contracts-scroll-reopen-1280-before.png",
+      "screenshots/purchase-contracts-scroll-reopen-390-after.png",
+      "screenshots/purchase-contracts-scroll-reopen-390-before.png"
+    ]
+  },
+  {
+    "route": "/purchase/inquiries",
+    "id": "D07",
+    "result": "失败",
+    "reason": "填写未保存备注并滚到底部，退出后再次打开同一新增表单，留在上次滚动位置。390×844 从 0px 滚至 338.5px，重开为 338.5px。",
+    "defect_id": "Q1207-09",
+    "shots": [
+      "screenshots/purchase-inquiries-scroll-reopen-390-after.png",
+      "screenshots/purchase-inquiries-scroll-reopen-390-before.png"
+    ]
+  },
+  {
+    "route": "/purchase/invoice-notices",
+    "id": "D07",
+    "result": "失败",
+    "reason": "填写未保存备注并滚到底部，退出后再次打开同一新增表单，留在上次滚动位置。1440×900 从 0px 滚至 465.5px，重开为 465.5px；1280×720 从 0px 滚至 602px，重开为 602px；390×844 从 0px 滚至 1478px，重开为 1478px。",
+    "defect_id": "Q1207-09",
+    "shots": [
+      "screenshots/purchase-invoice-notices-scroll-reopen-1440-after.png",
+      "screenshots/purchase-invoice-notices-scroll-reopen-1440-before.png",
+      "screenshots/purchase-invoice-notices-scroll-reopen-1280-after.png",
+      "screenshots/purchase-invoice-notices-scroll-reopen-1280-before.png",
+      "screenshots/purchase-invoice-notices-scroll-reopen-390-after.png",
+      "screenshots/purchase-invoice-notices-scroll-reopen-390-before.png"
+    ]
+  },
+  {
+    "route": "/finance/receipts",
+    "id": "D03",
+    "result": "失败",
+    "reason": "水单录入先自动带出验收资料P03作为付款人，切换成另一位客户后，客户名称已改而付款人仍是原值；清空客户后付款人继续保留。操作期间未编辑付款人，也未保存。",
+    "defect_id": "Q1207-57",
+    "shots": [
+      "screenshots/finance-receipts-relation-switched-1440-0.png",
+      "screenshots/finance-receipts-relation-cleared-1440-0.png",
+      "screenshots/finance-receipts-relation-selected-1440-0.png",
+      "screenshots/finance-receipts-relation-switched-1280-0.png",
+      "screenshots/finance-receipts-relation-cleared-1280-0.png",
+      "screenshots/finance-receipts-relation-selected-1280-0.png",
+      "screenshots/finance-receipts-relation-switched-390-0.png",
+      "screenshots/finance-receipts-relation-cleared-390-0.png",
+      "screenshots/finance-receipts-relation-selected-390-0.png"
+    ]
+  },
+  {
+    "route": "/sample/requests",
+    "id": "D03",
+    "result": "失败",
+    "reason": "1440×900、1280×720、390×844 在空白打样草稿关联 QT-A33KVZ，客户和产品自动回填。清空报价后自动回填的客户和产品仍保留。",
+    "defect_id": "Q1207-57",
+    "shots": [
+      "screenshots/sample-requests-quotation-cleared-1440.png",
+      "screenshots/sample-requests-quotation-linked-1440.png",
+      "screenshots/sample-requests-quotation-cleared-1280.png",
+      "screenshots/sample-requests-quotation-linked-1280.png",
+      "screenshots/sample-requests-quotation-cleared-390.png",
+      "screenshots/sample-requests-quotation-linked-390.png"
+    ]
+  },
+  {
+    "route": "/sample/records",
+    "id": "D03",
+    "result": "失败",
+    "reason": "1440×900、1280×720、390×844 选中商品 UIQA-20261117-05-P17 时，样品单位从 pcs 回填为 box。清空商品后仍显示 box。",
+    "defect_id": "Q1207-57",
+    "shots": [
+      "screenshots/sample-records-product-cleared-1440.png",
+      "screenshots/sample-records-product-second-1440.png",
+      "screenshots/sample-records-product-cleared-1280.png",
+      "screenshots/sample-records-product-second-1280.png",
+      "screenshots/sample-records-product-mobile-cleared.png",
+      "screenshots/sample-records-product-mobile-cleared-unit.png",
+      "screenshots/sample-records-product-mobile-second.png"
+    ]
+  },
+  {
+    "route": "/quality/inspections",
+    "id": "D04",
+    "result": "失败",
+    "reason": "三档留空采购合同后焦点移到错误字段。星号、aria-invalid 和字段旁提示正常。外框失焦为 rgba(224, 227, 232, 0.7)，再次聚焦为 rgb(49, 91, 214)，错误轮廓未显示。重新选择 PC-HR36RU 后字段提示和 aria-invalid 解除。",
+    "defect_id": "Q1207-58",
+    "shots": [
+      "screenshots/quality-inspections-invalid-draft-1440-initial.png",
+      "screenshots/quality-inspections-invalid-draft-1280-initial.png",
+      "screenshots/quality-inspections-invalid-draft-390-initial.png",
+      "screenshots/quality-inspections-invalid-draft-1440-persistent.png",
+      "screenshots/quality-inspections-invalid-draft-1280-persistent.png",
+      "screenshots/quality-inspections-invalid-draft-390-persistent.png",
+      "screenshots/quality-inspections-invalid-draft-1440-corrected.png",
+      "screenshots/quality-inspections-invalid-draft-1280-corrected.png",
+      "screenshots/quality-inspections-invalid-draft-390-corrected.png"
+    ]
+  },
+  {
+    "route": "/quality/inspections",
+    "id": "D05",
+    "result": "失败",
+    "reason": "三档留空采购合同后焦点移到错误字段。星号、aria-invalid 和字段旁提示正常。外框失焦为 rgba(224, 227, 232, 0.7)，再次聚焦为 rgb(49, 91, 214)，错误轮廓未显示。重新选择 PC-HR36RU 后字段提示和 aria-invalid 解除。",
+    "defect_id": "Q1207-58",
+    "shots": [
+      "screenshots/quality-inspections-invalid-draft-1440-initial.png",
+      "screenshots/quality-inspections-invalid-draft-1280-initial.png",
+      "screenshots/quality-inspections-invalid-draft-390-initial.png",
+      "screenshots/quality-inspections-invalid-draft-1440-persistent.png",
+      "screenshots/quality-inspections-invalid-draft-1280-persistent.png",
+      "screenshots/quality-inspections-invalid-draft-390-persistent.png",
+      "screenshots/quality-inspections-invalid-draft-1440-corrected.png",
+      "screenshots/quality-inspections-invalid-draft-1280-corrected.png",
+      "screenshots/quality-inspections-invalid-draft-390-corrected.png"
+    ]
+  },
+  {
+    "route": "/organization/users",
+    "id": "B06",
+    "result": "失败",
+    "reason": "组织管理搜索框未输入时，占位符「搜索用户、部门或角色」三档实测均为 4.48∶1。计算值为前景 rgb(117, 117, 117)、背景 rgb(252, 252, 250)、不透明度 1，低于普通文字 4.5∶1 的检查目标。",
+    "defect_id": "Q1207-59",
+    "shots": [
+      "screenshots/organization-users-visual-1440.png",
+      "screenshots/organization-users-visual-1280.png",
+      "screenshots/organization-users-visual-390.png"
+    ]
+  }
+]

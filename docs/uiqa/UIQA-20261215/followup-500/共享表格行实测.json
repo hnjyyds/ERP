@@ -1,0 +1,5857 @@
+[
+  {
+    "route": "/sales/contracts",
+    "build": "index-yeKGSV3K.js",
+    "views": [
+      {
+        "view": [
+          1440,
+          900
+        ],
+        "path": "/sales/contracts",
+        "width": 1440,
+        "routeRows": [
+          {
+            "title": "合同列表",
+            "headers": [
+              "合同号",
+              "状态",
+              "客户",
+              "计划出运日",
+              "金额",
+              "回签",
+              "入口"
+            ],
+            "items": [
+              {
+                "key": "edbf0f26-e1f3-4fc1-9473-bb0dac125a67",
+                "text": "QA261112 测试客户",
+                "status": "草稿",
+                "action": "查看详情",
+                "target": "xpath=/html/body[1]/div[1]/main[1]/section[1]/section[1]/section[1]/section[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/table[1]/tbody[1]/tr[2]/td[7]/button[1]",
+                "hit": true,
+                "boxes": [
+                  [
+                    584,
+                    377.5,
+                    116.4,
+                    15
+                  ],
+                  [
+                    474.5,
+                    377.5,
+                    26.5,
+                    15
+                  ],
+                  [
+                    1297,
+                    371.4,
+                    67,
+                    28
+                  ]
+                ],
+                "delta": 0.4,
+                "row": [
+                  281,
+                  363.4,
+                  1118,
+                  45
+                ]
+              },
+              {
+                "key": "34817a9e-a058-4438-ba51-3e8b311bda58",
+                "text": "QA261112 测试客户",
+                "status": "已审批",
+                "action": "查看详情",
+                "target": "xpath=/html/body[1]/div[1]/main[1]/section[1]/section[1]/section[1]/section[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/table[1]/tbody[1]/tr[3]/td[7]/button[1]",
+                "hit": true,
+                "boxes": [
+                  [
+                    584,
+                    422.5,
+                    116.4,
+                    15
+                  ],
+                  [
+                    474.5,
+                    422.5,
+                    39.8,
+                    15
+                  ],
+                  [
+                    1297,
+                    416.4,
+                    67,
+                    28
+                  ]
+                ],
+                "delta": 0.4,
+                "row": [
+                  281,
+                  408.4,
+                  1118,
+                  45
+                ]
+              }
+            ]
+          }
+        ],
+        "shot": "screenshots/sales-contracts-shared-row-1440.png"
+      },
+      {
+        "view": [
+          1280,
+          720
+        ],
+        "path": "/sales/contracts",
+        "width": 1280,
+        "routeRows": [
+          {
+            "title": "合同列表",
+            "headers": [
+              "合同号",
+              "状态",
+              "客户",
+              "计划出运日",
+              "金额",
+              "回签",
+              "入口"
+            ],
+            "items": [
+              {
+                "key": "edbf0f26-e1f3-4fc1-9473-bb0dac125a67",
+                "text": "QA261112 测试客户",
+                "status": "草稿",
+                "action": "查看详情",
+                "target": "xpath=/html/body[1]/div[1]/main[1]/section[1]/section[1]/section[1]/section[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/table[1]/tbody[1]/tr[2]/td[7]/button[1]",
+                "hit": false,
+                "boxes": [
+                  [
+                    578.7,
+                    377.5,
+                    116.4,
+                    15
+                  ],
+                  [
+                    471.2,
+                    377.5,
+                    26.5,
+                    15
+                  ],
+                  [
+                    1279,
+                    371.4,
+                    67,
+                    28
+                  ]
+                ],
+                "delta": 0.4,
+                "row": [
+                  281,
+                  363.4,
+                  1100,
+                  45
+                ]
+              },
+              {
+                "key": "34817a9e-a058-4438-ba51-3e8b311bda58",
+                "text": "QA261112 测试客户",
+                "status": "已审批",
+                "action": "查看详情",
+                "target": "xpath=/html/body[1]/div[1]/main[1]/section[1]/section[1]/section[1]/section[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/table[1]/tbody[1]/tr[3]/td[7]/button[1]",
+                "hit": false,
+                "boxes": [
+                  [
+                    578.7,
+                    422.5,
+                    116.4,
+                    15
+                  ],
+                  [
+                    471.2,
+                    422.5,
+                    39.8,
+                    15
+                  ],
+                  [
+                    1279,
+                    416.4,
+                    67,
+                    28
+                  ]
+                ],
+                "delta": 0.4,
+                "row": [
+                  281,
+                  408.4,
+                  1100,
+                  45
+                ]
+              }
+            ]
+          }
+        ],
+        "shot": "screenshots/sales-contracts-shared-row-1280.png",
+        "afterScroll": {
+          "key": "edbf0f26-e1f3-4fc1-9473-bb0dac125a67",
+          "text": "QA261112 测试客户",
+          "status": "草稿",
+          "action": "查看详情",
+          "target": "xpath=/html/body[1]/div[1]/main[1]/section[1]/section[1]/section[1]/section[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/table[1]/tbody[1]/tr[2]/td[7]/button[1]",
+          "hit": true,
+          "boxes": [
+            [
+              436.7,
+              377.5,
+              116.4,
+              15
+            ],
+            [
+              329.2,
+              377.5,
+              26.5,
+              15
+            ],
+            [
+              1137,
+              371.4,
+              67,
+              28
+            ]
+          ],
+          "delta": 0.4,
+          "row": [
+            139,
+            363.4,
+            1100,
+            45
+          ]
+        },
+        "scrollShot": "screenshots/sales-contracts-shared-row-1280-action.png"
+      },
+      {
+        "view": [
+          390,
+          844
+        ],
+        "path": "/sales/contracts",
+        "width": 390,
+        "routeRows": [
+          {
+            "title": "合同列表",
+            "headers": [
+              "合同号",
+              "状态",
+              "客户",
+              "计划出运日",
+              "金额",
+              "回签",
+              "入口"
+            ],
+            "items": [
+              {
+                "key": "edbf0f26-e1f3-4fc1-9473-bb0dac125a67",
+                "text": "QA261112 测试客户",
+                "status": "草稿",
+                "action": "查看详情",
+                "target": "xpath=/html/body[1]/div[1]/main[1]/section[1]/section[1]/section[1]/section[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/table[1]/tbody[1]/tr[2]/td[7]/button[1]",
+                "hit": false,
+                "boxes": [
+                  [
+                    186.7,
+                    872.2,
+                    116.4,
+                    15
+                  ],
+                  [
+                    79.2,
+                    872.2,
+                    26.5,
+                    15
+                  ],
+                  [
+                    887,
+                    858.1,
+                    67,
+                    44
+                  ]
+                ],
+                "delta": 0.4,
+                "row": [
+                  -111,
+                  850.1,
+                  1100,
+                  61
+                ]
+              },
+              {
+                "key": "34817a9e-a058-4438-ba51-3e8b311bda58",
+                "text": "QA261112 测试客户",
+                "status": "已审批",
+                "action": "查看详情",
+                "target": "xpath=/html/body[1]/div[1]/main[1]/section[1]/section[1]/section[1]/section[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/table[1]/tbody[1]/tr[3]/td[7]/button[1]",
+                "hit": false,
+                "boxes": [
+                  [
+                    186.7,
+                    933.2,
+                    116.4,
+                    15
+                  ],
+                  [
+                    79.2,
+                    933.2,
+                    39.8,
+                    15
+                  ],
+                  [
+                    887,
+                    919.1,
+                    67,
+                    44
+                  ]
+                ],
+                "delta": 0.4,
+                "row": [
+                  -111,
+                  911.1,
+                  1100,
+                  61
+                ]
+              }
+            ]
+          }
+        ],
+        "shot": "screenshots/sales-contracts-shared-row-390.png",
+        "afterScroll": {
+          "key": "edbf0f26-e1f3-4fc1-9473-bb0dac125a67",
+          "text": "QA261112 测试客户",
+          "status": "草稿",
+          "action": "查看详情",
+          "target": "xpath=/html/body[1]/div[1]/main[1]/section[1]/section[1]/section[1]/section[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/table[1]/tbody[1]/tr[2]/td[7]/button[1]",
+          "hit": true,
+          "boxes": [
+            [
+              -443.3,
+              637.2,
+              116.4,
+              15
+            ],
+            [
+              -550.8,
+              637.2,
+              26.5,
+              15
+            ],
+            [
+              257,
+              623.1,
+              67,
+              44
+            ]
+          ],
+          "delta": 0.4,
+          "row": [
+            -741,
+            615.1,
+            1100,
+            61
+          ]
+        },
+        "scrollShot": "screenshots/sales-contracts-shared-row-390-action.png"
+      }
+    ]
+  },
+  {
+    "route": "/purchase/contracts",
+    "build": "index-yeKGSV3K.js",
+    "views": [
+      {
+        "view": [
+          1440,
+          900
+        ],
+        "path": "/purchase/contracts",
+        "width": 1440,
+        "routeRows": [
+          {
+            "title": "采购合同列表",
+            "headers": [
+              "采购合同",
+              "状态",
+              "来源",
+              "供应商",
+              "QC 负责人",
+              "交货日",
+              "金额",
+              "入口"
+            ],
+            "items": [
+              {
+                "key": "56cd6434-f367-4553-8caf-092a96ab097d",
+                "text": "手工采购",
+                "status": "已审批",
+                "action": "查看详情",
+                "target": "xpath=/html/body[1]/div[1]/main[1]/section[1]/section[1]/section[1]/section[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/table[1]/tbody[1]/tr[2]/td[8]/button[1]",
+                "hit": false,
+                "boxes": [
+                  [
+                    548.9,
+                    405.5,
+                    53,
+                    15
+                  ],
+                  [
+                    453.5,
+                    405.5,
+                    39.8,
+                    15
+                  ],
+                  [
+                    1381,
+                    399.4,
+                    67,
+                    28
+                  ]
+                ],
+                "delta": 0.4,
+                "row": [
+                  283,
+                  391.4,
+                  1200,
+                  45
+                ]
+              }
+            ]
+          }
+        ],
+        "shot": "screenshots/purchase-contracts-shared-row-1440.png",
+        "afterScroll": {
+          "key": "56cd6434-f367-4553-8caf-092a96ab097d",
+          "text": "手工采购",
+          "status": "已审批",
+          "action": "查看详情",
+          "target": "xpath=/html/body[1]/div[1]/main[1]/section[1]/section[1]/section[1]/section[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/table[1]/tbody[1]/tr[2]/td[8]/button[1]",
+          "hit": true,
+          "boxes": [
+            [
+              462.9,
+              405.5,
+              53,
+              15
+            ],
+            [
+              367.5,
+              405.5,
+              39.8,
+              15
+            ],
+            [
+              1295,
+              399.4,
+              67,
+              28
+            ]
+          ],
+          "delta": 0.4,
+          "row": [
+            197,
+            391.4,
+            1200,
+            45
+          ]
+        },
+        "scrollShot": "screenshots/purchase-contracts-shared-row-1440-action.png"
+      },
+      {
+        "view": [
+          1280,
+          720
+        ],
+        "path": "/purchase/contracts",
+        "width": 1280,
+        "routeRows": [
+          {
+            "title": "采购合同列表",
+            "headers": [
+              "采购合同",
+              "状态",
+              "来源",
+              "供应商",
+              "QC 负责人",
+              "交货日",
+              "金额",
+              "入口"
+            ],
+            "items": [
+              {
+                "key": "56cd6434-f367-4553-8caf-092a96ab097d",
+                "text": "手工采购",
+                "status": "已审批",
+                "action": "查看详情",
+                "target": "xpath=/html/body[1]/div[1]/main[1]/section[1]/section[1]/section[1]/section[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/table[1]/tbody[1]/tr[2]/td[8]/button[1]",
+                "hit": false,
+                "boxes": [
+                  [
+                    462.9,
+                    405.5,
+                    53,
+                    15
+                  ],
+                  [
+                    367.5,
+                    405.5,
+                    39.8,
+                    15
+                  ],
+                  [
+                    1295,
+                    399.4,
+                    67,
+                    28
+                  ]
+                ],
+                "delta": 0.4,
+                "row": [
+                  197,
+                  391.4,
+                  1200,
+                  45
+                ]
+              }
+            ]
+          }
+        ],
+        "shot": "screenshots/purchase-contracts-shared-row-1280.png",
+        "afterScroll": {
+          "key": "56cd6434-f367-4553-8caf-092a96ab097d",
+          "text": "手工采购",
+          "status": "已审批",
+          "action": "查看详情",
+          "target": "xpath=/html/body[1]/div[1]/main[1]/section[1]/section[1]/section[1]/section[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/table[1]/tbody[1]/tr[2]/td[8]/button[1]",
+          "hit": true,
+          "boxes": [
+            [
+              302.9,
+              405.5,
+              53,
+              15
+            ],
+            [
+              207.5,
+              405.5,
+              39.8,
+              15
+            ],
+            [
+              1135,
+              399.4,
+              67,
+              28
+            ]
+          ],
+          "delta": 0.4,
+          "row": [
+            37,
+            391.4,
+            1200,
+            45
+          ]
+        },
+        "scrollShot": "screenshots/purchase-contracts-shared-row-1280-action.png"
+      },
+      {
+        "view": [
+          390,
+          844
+        ],
+        "path": "/purchase/contracts",
+        "width": 390,
+        "routeRows": [
+          {
+            "title": "采购合同列表",
+            "headers": [
+              "采购合同",
+              "状态",
+              "来源",
+              "供应商",
+              "QC 负责人",
+              "交货日",
+              "金额",
+              "入口"
+            ],
+            "items": [
+              {
+                "key": "56cd6434-f367-4553-8caf-092a96ab097d",
+                "text": "手工采购",
+                "status": "已审批",
+                "action": "查看详情",
+                "target": "xpath=/html/body[1]/div[1]/main[1]/section[1]/section[1]/section[1]/section[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/table[1]/tbody[1]/tr[2]/td[8]/button[1]",
+                "hit": false,
+                "boxes": [
+                  [
+                    52.9,
+                    1034.2,
+                    53,
+                    15
+                  ],
+                  [
+                    -42.5,
+                    1034.2,
+                    39.8,
+                    15
+                  ],
+                  [
+                    885,
+                    1020.1,
+                    67,
+                    44
+                  ]
+                ],
+                "delta": 0.4,
+                "row": [
+                  -213,
+                  1012.1,
+                  1200,
+                  61
+                ]
+              }
+            ]
+          }
+        ],
+        "shot": "screenshots/purchase-contracts-shared-row-390.png",
+        "afterScroll": {
+          "key": "56cd6434-f367-4553-8caf-092a96ab097d",
+          "text": "手工采购",
+          "status": "已审批",
+          "action": "查看详情",
+          "target": "xpath=/html/body[1]/div[1]/main[1]/section[1]/section[1]/section[1]/section[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/table[1]/tbody[1]/tr[2]/td[8]/button[1]",
+          "hit": true,
+          "boxes": [
+            [
+              -577.1,
+              698.2,
+              53,
+              15
+            ],
+            [
+              -672.5,
+              698.2,
+              39.8,
+              15
+            ],
+            [
+              255,
+              684.1,
+              67,
+              44
+            ]
+          ],
+          "delta": 0.4,
+          "row": [
+            -843,
+            676.1,
+            1200,
+            61
+          ]
+        },
+        "scrollShot": "screenshots/purchase-contracts-shared-row-390-action.png"
+      }
+    ]
+  },
+  {
+    "route": "/sales/quotations",
+    "build": "index-yeKGSV3K.js",
+    "views": [
+      {
+        "view": [
+          1440,
+          900
+        ],
+        "path": "/sales/quotations",
+        "width": 1440,
+        "routeRows": [
+          {
+            "title": "报价单列表",
+            "headers": [
+              "报价单号",
+              "状态",
+              "客户",
+              "贸易条款",
+              "金额",
+              "合同",
+              "入口"
+            ],
+            "items": [
+              {
+                "key": "ccdbe6c2-efee-40ca-be09-fc4ee1092365",
+                "text": "QA261112 测试客户",
+                "status": "已生成合同",
+                "action": "查看详情",
+                "target": "xpath=/html/body[1]/div[1]/main[1]/section[1]/section[1]/section[1]/section[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/table[1]/tbody[1]/tr[2]/td[7]/button[1]",
+                "hit": true,
+                "boxes": [
+                  [
+                    598.8,
+                    387.5,
+                    116.4,
+                    15
+                  ],
+                  [
+                    453,
+                    387.5,
+                    66.3,
+                    15
+                  ],
+                  [
+                    1297,
+                    381.4,
+                    67,
+                    28
+                  ]
+                ],
+                "delta": 0.4,
+                "row": [
+                  281,
+                  373.4,
+                  1118,
+                  45
+                ]
+              }
+            ]
+          }
+        ],
+        "shot": "screenshots/sales-quotations-shared-row-1440.png"
+      },
+      {
+        "view": [
+          1280,
+          720
+        ],
+        "path": "/sales/quotations",
+        "width": 1280,
+        "routeRows": [
+          {
+            "title": "报价单列表",
+            "headers": [
+              "报价单号",
+              "状态",
+              "客户",
+              "贸易条款",
+              "金额",
+              "合同",
+              "入口"
+            ],
+            "items": [
+              {
+                "key": "ccdbe6c2-efee-40ca-be09-fc4ee1092365",
+                "text": "QA261112 测试客户",
+                "status": "已生成合同",
+                "action": "查看详情",
+                "target": "xpath=/html/body[1]/div[1]/main[1]/section[1]/section[1]/section[1]/section[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/table[1]/tbody[1]/tr[2]/td[7]/button[1]",
+                "hit": false,
+                "boxes": [
+                  [
+                    593.2,
+                    387.5,
+                    116.4,
+                    15
+                  ],
+                  [
+                    450.1,
+                    387.5,
+                    66.3,
+                    15
+                  ],
+                  [
+                    1279,
+                    381.4,
+                    67,
+                    28
+                  ]
+                ],
+                "delta": 0.4,
+                "row": [
+                  281,
+                  373.4,
+                  1100,
+                  45
+                ]
+              }
+            ]
+          }
+        ],
+        "shot": "screenshots/sales-quotations-shared-row-1280.png",
+        "afterScroll": {
+          "key": "ccdbe6c2-efee-40ca-be09-fc4ee1092365",
+          "text": "QA261112 测试客户",
+          "status": "已生成合同",
+          "action": "查看详情",
+          "target": "xpath=/html/body[1]/div[1]/main[1]/section[1]/section[1]/section[1]/section[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/table[1]/tbody[1]/tr[2]/td[7]/button[1]",
+          "hit": true,
+          "boxes": [
+            [
+              451.2,
+              387.5,
+              116.4,
+              15
+            ],
+            [
+              308.1,
+              387.5,
+              66.3,
+              15
+            ],
+            [
+              1137,
+              381.4,
+              67,
+              28
+            ]
+          ],
+          "delta": 0.4,
+          "row": [
+            139,
+            373.4,
+            1100,
+            45
+          ]
+        },
+        "scrollShot": "screenshots/sales-quotations-shared-row-1280-action.png"
+      },
+      {
+        "view": [
+          390,
+          844
+        ],
+        "path": "/sales/quotations",
+        "width": 390,
+        "routeRows": [
+          {
+            "title": "报价单列表",
+            "headers": [
+              "报价单号",
+              "状态",
+              "客户",
+              "贸易条款",
+              "金额",
+              "合同",
+              "入口"
+            ],
+            "items": [
+              {
+                "key": "ccdbe6c2-efee-40ca-be09-fc4ee1092365",
+                "text": "QA261112 测试客户",
+                "status": "已生成合同",
+                "action": "查看详情",
+                "target": "xpath=/html/body[1]/div[1]/main[1]/section[1]/section[1]/section[1]/section[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/table[1]/tbody[1]/tr[2]/td[7]/button[1]",
+                "hit": false,
+                "boxes": [
+                  [
+                    201.2,
+                    751.4,
+                    116.4,
+                    15
+                  ],
+                  [
+                    58.1,
+                    751.4,
+                    66.3,
+                    15
+                  ],
+                  [
+                    887,
+                    737.3,
+                    67,
+                    44
+                  ]
+                ],
+                "delta": 0.4,
+                "row": [
+                  -111,
+                  729.3,
+                  1100,
+                  61
+                ]
+              }
+            ]
+          }
+        ],
+        "shot": "screenshots/sales-quotations-shared-row-390.png",
+        "afterScroll": {
+          "key": "ccdbe6c2-efee-40ca-be09-fc4ee1092365",
+          "text": "QA261112 测试客户",
+          "status": "已生成合同",
+          "action": "查看详情",
+          "target": "xpath=/html/body[1]/div[1]/main[1]/section[1]/section[1]/section[1]/section[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/table[1]/tbody[1]/tr[2]/td[7]/button[1]",
+          "hit": true,
+          "boxes": [
+            [
+              -428.8,
+              751.4,
+              116.4,
+              15
+            ],
+            [
+              -571.9,
+              751.4,
+              66.3,
+              15
+            ],
+            [
+              257,
+              737.3,
+              67,
+              44
+            ]
+          ],
+          "delta": 0.4,
+          "row": [
+            -741,
+            729.3,
+            1100,
+            61
+          ]
+        },
+        "scrollShot": "screenshots/sales-quotations-shared-row-390-action.png"
+      }
+    ]
+  },
+  {
+    "route": "/sales/shipments",
+    "build": "index-yeKGSV3K.js",
+    "views": [
+      {
+        "view": [
+          1440,
+          900
+        ],
+        "path": "/sales/shipments",
+        "width": 1440,
+        "routeRows": [
+          {
+            "title": "出货计划列表",
+            "headers": [
+              "出货单号",
+              "状态",
+              "客户",
+              "出货日期",
+              "计划出运日",
+              "应收",
+              "入口"
+            ],
+            "items": [
+              {
+                "key": "d6fc976b-09f5-41e4-a3b3-7aba1f636621",
+                "text": "QA261112 测试客户",
+                "status": "已审批",
+                "action": "查看详情",
+                "target": "xpath=/html/body[1]/div[1]/main[1]/section[1]/section[1]/section[1]/section[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/table[1]/tbody[1]/tr[2]/td[7]/button[1]",
+                "hit": true,
+                "boxes": [
+                  [
+                    563.6,
+                    387.5,
+                    116.4,
+                    15
+                  ],
+                  [
+                    460.1,
+                    387.5,
+                    39.8,
+                    15
+                  ],
+                  [
+                    1297,
+                    381.4,
+                    67,
+                    28
+                  ]
+                ],
+                "delta": 0.4,
+                "row": [
+                  281,
+                  373.4,
+                  1118,
+                  45
+                ]
+              }
+            ]
+          }
+        ],
+        "shot": "screenshots/sales-shipments-shared-row-1440.png"
+      },
+      {
+        "view": [
+          1280,
+          720
+        ],
+        "path": "/sales/shipments",
+        "width": 1280,
+        "routeRows": [
+          {
+            "title": "出货计划列表",
+            "headers": [
+              "出货单号",
+              "状态",
+              "客户",
+              "出货日期",
+              "计划出运日",
+              "应收",
+              "入口"
+            ],
+            "items": [
+              {
+                "key": "d6fc976b-09f5-41e4-a3b3-7aba1f636621",
+                "text": "QA261112 测试客户",
+                "status": "已审批",
+                "action": "查看详情",
+                "target": "xpath=/html/body[1]/div[1]/main[1]/section[1]/section[1]/section[1]/section[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/table[1]/tbody[1]/tr[2]/td[7]/button[1]",
+                "hit": true,
+                "boxes": [
+                  [
+                    531.4,
+                    387.5,
+                    116.4,
+                    15
+                  ],
+                  [
+                    440,
+                    387.5,
+                    39.8,
+                    15
+                  ],
+                  [
+                    1179,
+                    381.4,
+                    67,
+                    28
+                  ]
+                ],
+                "delta": 0.4,
+                "row": [
+                  281,
+                  373.4,
+                  1000,
+                  45
+                ]
+              }
+            ]
+          }
+        ],
+        "shot": "screenshots/sales-shipments-shared-row-1280.png"
+      },
+      {
+        "view": [
+          390,
+          844
+        ],
+        "path": "/sales/shipments",
+        "width": 390,
+        "routeRows": [
+          {
+            "title": "出货计划列表",
+            "headers": [
+              "出货单号",
+              "状态",
+              "客户",
+              "出货日期",
+              "计划出运日",
+              "应收",
+              "入口"
+            ],
+            "items": [
+              {
+                "key": "d6fc976b-09f5-41e4-a3b3-7aba1f636621",
+                "text": "QA261112 测试客户",
+                "status": "已审批",
+                "action": "查看详情",
+                "target": "xpath=/html/body[1]/div[1]/main[1]/section[1]/section[1]/section[1]/section[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/table[1]/tbody[1]/tr[2]/td[7]/button[1]",
+                "hit": false,
+                "boxes": [
+                  [
+                    281.4,
+                    904.2,
+                    116.4,
+                    15
+                  ],
+                  [
+                    190,
+                    904.2,
+                    39.8,
+                    15
+                  ],
+                  [
+                    929,
+                    890.1,
+                    67,
+                    44
+                  ]
+                ],
+                "delta": 0.4,
+                "row": [
+                  31,
+                  882.1,
+                  1000,
+                  61
+                ]
+              }
+            ]
+          }
+        ],
+        "shot": "screenshots/sales-shipments-shared-row-390.png",
+        "afterScroll": {
+          "key": "d6fc976b-09f5-41e4-a3b3-7aba1f636621",
+          "text": "QA261112 测试客户",
+          "status": "已审批",
+          "action": "查看详情",
+          "target": "xpath=/html/body[1]/div[1]/main[1]/section[1]/section[1]/section[1]/section[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/table[1]/tbody[1]/tr[2]/td[7]/button[1]",
+          "hit": true,
+          "boxes": [
+            [
+              -390.6,
+              698.2,
+              116.4,
+              15
+            ],
+            [
+              -482,
+              698.2,
+              39.8,
+              15
+            ],
+            [
+              257,
+              684.1,
+              67,
+              44
+            ]
+          ],
+          "delta": 0.4,
+          "row": [
+            -641,
+            676.1,
+            1000,
+            61
+          ]
+        },
+        "scrollShot": "screenshots/sales-shipments-shared-row-390-action.png"
+      }
+    ]
+  },
+  {
+    "route": "/purchase/inquiries",
+    "build": "index-yeKGSV3K.js",
+    "views": [
+      {
+        "view": [
+          1440,
+          900
+        ],
+        "path": "/purchase/inquiries",
+        "width": 1440,
+        "routeRows": [
+          {
+            "title": "采购询价列表",
+            "headers": [
+              "询价单号",
+              "状态",
+              "商品",
+              "询价日",
+              "报价数",
+              "最低价",
+              "入口"
+            ],
+            "items": [
+              {
+                "key": "b4d57828-d264-489d-b196-989d07d911d0",
+                "text": "QA261112-P01 / QA261112 验收测试围巾",
+                "status": "已报价",
+                "action": "查看详情",
+                "target": "xpath=/html/body[1]/div[1]/main[1]/section[1]/section[1]/section[1]/section[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/table[1]/tbody[1]/tr[2]/td[7]/button[1]",
+                "hit": true,
+                "boxes": [
+                  [
+                    524.5,
+                    405.5,
+                    242.1,
+                    15
+                  ],
+                  [
+                    433.8,
+                    405.5,
+                    39.8,
+                    15
+                  ],
+                  [
+                    1295,
+                    399.4,
+                    67,
+                    28
+                  ]
+                ],
+                "delta": 0.4,
+                "row": [
+                  283,
+                  391.4,
+                  1114,
+                  45
+                ]
+              }
+            ]
+          }
+        ],
+        "shot": "screenshots/purchase-inquiries-shared-row-1440.png"
+      },
+      {
+        "view": [
+          1280,
+          720
+        ],
+        "path": "/purchase/inquiries",
+        "width": 1280,
+        "routeRows": [
+          {
+            "title": "采购询价列表",
+            "headers": [
+              "询价单号",
+              "状态",
+              "商品",
+              "询价日",
+              "报价数",
+              "最低价",
+              "入口"
+            ],
+            "items": [
+              {
+                "key": "b4d57828-d264-489d-b196-989d07d911d0",
+                "text": "QA261112-P01 / QA261112 验收测试围巾",
+                "status": "已报价",
+                "action": "查看详情",
+                "target": "xpath=/html/body[1]/div[1]/main[1]/section[1]/section[1]/section[1]/section[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/table[1]/tbody[1]/tr[2]/td[7]/button[1]",
+                "hit": false,
+                "boxes": [
+                  [
+                    521.2,
+                    405.5,
+                    242.1,
+                    15
+                  ],
+                  [
+                    431.9,
+                    405.5,
+                    39.8,
+                    15
+                  ],
+                  [
+                    1281,
+                    399.4,
+                    67,
+                    28
+                  ]
+                ],
+                "delta": 0.4,
+                "row": [
+                  283,
+                  391.4,
+                  1100,
+                  45
+                ]
+              }
+            ]
+          }
+        ],
+        "shot": "screenshots/purchase-inquiries-shared-row-1280.png",
+        "afterScroll": {
+          "key": "b4d57828-d264-489d-b196-989d07d911d0",
+          "text": "QA261112-P01 / QA261112 验收测试围巾",
+          "status": "已报价",
+          "action": "查看详情",
+          "target": "xpath=/html/body[1]/div[1]/main[1]/section[1]/section[1]/section[1]/section[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/table[1]/tbody[1]/tr[2]/td[7]/button[1]",
+          "hit": true,
+          "boxes": [
+            [
+              375.2,
+              405.5,
+              242.1,
+              15
+            ],
+            [
+              285.9,
+              405.5,
+              39.8,
+              15
+            ],
+            [
+              1135,
+              399.4,
+              67,
+              28
+            ]
+          ],
+          "delta": 0.4,
+          "row": [
+            137,
+            391.4,
+            1100,
+            45
+          ]
+        },
+        "scrollShot": "screenshots/purchase-inquiries-shared-row-1280-action.png"
+      },
+      {
+        "view": [
+          390,
+          844
+        ],
+        "path": "/purchase/inquiries",
+        "width": 390,
+        "routeRows": [
+          {
+            "title": "采购询价列表",
+            "headers": [
+              "询价单号",
+              "状态",
+              "商品",
+              "询价日",
+              "报价数",
+              "最低价",
+              "入口"
+            ],
+            "items": [
+              {
+                "key": "b4d57828-d264-489d-b196-989d07d911d0",
+                "text": "QA261112-P01 / QA261112 验收测试围巾",
+                "status": "已报价",
+                "action": "查看详情",
+                "target": "xpath=/html/body[1]/div[1]/main[1]/section[1]/section[1]/section[1]/section[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/table[1]/tbody[1]/tr[2]/td[7]/button[1]",
+                "hit": false,
+                "boxes": [
+                  [
+                    125.2,
+                    847.4,
+                    242.1,
+                    15
+                  ],
+                  [
+                    35.9,
+                    847.4,
+                    39.8,
+                    15
+                  ],
+                  [
+                    885,
+                    833.3,
+                    67,
+                    44
+                  ]
+                ],
+                "delta": 0.4,
+                "row": [
+                  -113,
+                  825.3,
+                  1100,
+                  61
+                ]
+              }
+            ]
+          }
+        ],
+        "shot": "screenshots/purchase-inquiries-shared-row-390.png",
+        "afterScroll": {
+          "key": "b4d57828-d264-489d-b196-989d07d911d0",
+          "text": "QA261112-P01 / QA261112 验收测试围巾",
+          "status": "已报价",
+          "action": "查看详情",
+          "target": "xpath=/html/body[1]/div[1]/main[1]/section[1]/section[1]/section[1]/section[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/table[1]/tbody[1]/tr[2]/td[7]/button[1]",
+          "hit": false,
+          "boxes": [
+            [
+              -504.8,
+              847.4,
+              242.1,
+              15
+            ],
+            [
+              -594.1,
+              847.4,
+              39.8,
+              15
+            ],
+            [
+              255,
+              833.3,
+              67,
+              44
+            ]
+          ],
+          "delta": 0.4,
+          "row": [
+            -743,
+            825.3,
+            1100,
+            61
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "route": "/purchase/invoice-notices",
+    "build": "index-yeKGSV3K.js",
+    "views": [
+      {
+        "view": [
+          1440,
+          900
+        ],
+        "path": "/purchase/invoice-notices",
+        "width": 1440,
+        "routeRows": [
+          {
+            "title": "开票通知列表",
+            "headers": [
+              "开票通知",
+              "状态",
+              "供应商",
+              "报关单",
+              "金额",
+              "提醒",
+              "入口"
+            ],
+            "items": [
+              {
+                "key": "013f0a7e-f0ad-4d1f-93f4-4f0fd2774dc0",
+                "text": "UIQA-20261117-02 测试供应商A",
+                "status": "草稿",
+                "action": "查看详情",
+                "target": "xpath=/html/body[1]/div[1]/main[1]/section[1]/section[1]/section[1]/section[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/table[1]/tbody[1]/tr[2]/td[7]/button[1]",
+                "hit": false,
+                "boxes": [
+                  [
+                    671.2,
+                    405.5,
+                    194.5,
+                    15
+                  ],
+                  [
+                    585,
+                    405.5,
+                    26.5,
+                    15
+                  ],
+                  [
+                    1381,
+                    399.4,
+                    67,
+                    28
+                  ]
+                ],
+                "delta": 0.4,
+                "row": [
+                  283,
+                  391.4,
+                  1200,
+                  45
+                ]
+              },
+              {
+                "key": "4b72e0ac-a9fe-493c-8d8b-d2ac95a9bf3f",
+                "text": "UIQA-20261117-02 测试供应商B",
+                "status": "草稿",
+                "action": "查看详情",
+                "target": "xpath=/html/body[1]/div[1]/main[1]/section[1]/section[1]/section[1]/section[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/table[1]/tbody[1]/tr[3]/td[7]/button[1]",
+                "hit": false,
+                "boxes": [
+                  [
+                    671.2,
+                    450.5,
+                    194.3,
+                    15
+                  ],
+                  [
+                    585,
+                    450.5,
+                    26.5,
+                    15
+                  ],
+                  [
+                    1381,
+                    444.4,
+                    67,
+                    28
+                  ]
+                ],
+                "delta": 0.4,
+                "row": [
+                  283,
+                  436.4,
+                  1200,
+                  45
+                ]
+              },
+              {
+                "key": "d4abb9be-0518-42d9-91e0-d4b431f67728",
+                "text": "QA261112 测试供应商",
+                "status": "已收票",
+                "action": "查看详情",
+                "target": "xpath=/html/body[1]/div[1]/main[1]/section[1]/section[1]/section[1]/section[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/table[1]/tbody[1]/tr[4]/td[7]/button[1]",
+                "hit": false,
+                "boxes": [
+                  [
+                    671.2,
+                    495.5,
+                    129.7,
+                    15
+                  ],
+                  [
+                    585,
+                    495.5,
+                    39.8,
+                    15
+                  ],
+                  [
+                    1381,
+                    489.4,
+                    67,
+                    28
+                  ]
+                ],
+                "delta": 0.4,
+                "row": [
+                  283,
+                  481.4,
+                  1200,
+                  45
+                ]
+              }
+            ]
+          }
+        ],
+        "shot": "screenshots/purchase-invoice-notices-shared-row-1440.png",
+        "afterScroll": {
+          "key": "013f0a7e-f0ad-4d1f-93f4-4f0fd2774dc0",
+          "text": "UIQA-20261117-02 测试供应商A",
+          "status": "草稿",
+          "action": "查看详情",
+          "target": "xpath=/html/body[1]/div[1]/main[1]/section[1]/section[1]/section[1]/section[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/table[1]/tbody[1]/tr[2]/td[7]/button[1]",
+          "hit": true,
+          "boxes": [
+            [
+              585.2,
+              405.5,
+              194.5,
+              15
+            ],
+            [
+              499,
+              405.5,
+              26.5,
+              15
+            ],
+            [
+              1295,
+              399.4,
+              67,
+              28
+            ]
+          ],
+          "delta": 0.4,
+          "row": [
+            197,
+            391.4,
+            1200,
+            45
+          ]
+        },
+        "scrollShot": "screenshots/purchase-invoice-notices-shared-row-1440-action.png"
+      },
+      {
+        "view": [
+          1280,
+          720
+        ],
+        "path": "/purchase/invoice-notices",
+        "width": 1280,
+        "routeRows": [
+          {
+            "title": "开票通知列表",
+            "headers": [
+              "开票通知",
+              "状态",
+              "供应商",
+              "报关单",
+              "金额",
+              "提醒",
+              "入口"
+            ],
+            "items": [
+              {
+                "key": "013f0a7e-f0ad-4d1f-93f4-4f0fd2774dc0",
+                "text": "UIQA-20261117-02 测试供应商A",
+                "status": "草稿",
+                "action": "查看详情",
+                "target": "xpath=/html/body[1]/div[1]/main[1]/section[1]/section[1]/section[1]/section[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/table[1]/tbody[1]/tr[2]/td[7]/button[1]",
+                "hit": false,
+                "boxes": [
+                  [
+                    585.2,
+                    405.5,
+                    194.5,
+                    15
+                  ],
+                  [
+                    499,
+                    405.5,
+                    26.5,
+                    15
+                  ],
+                  [
+                    1295,
+                    399.4,
+                    67,
+                    28
+                  ]
+                ],
+                "delta": 0.4,
+                "row": [
+                  197,
+                  391.4,
+                  1200,
+                  45
+                ]
+              },
+              {
+                "key": "4b72e0ac-a9fe-493c-8d8b-d2ac95a9bf3f",
+                "text": "UIQA-20261117-02 测试供应商B",
+                "status": "草稿",
+                "action": "查看详情",
+                "target": "xpath=/html/body[1]/div[1]/main[1]/section[1]/section[1]/section[1]/section[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/table[1]/tbody[1]/tr[3]/td[7]/button[1]",
+                "hit": false,
+                "boxes": [
+                  [
+                    585.2,
+                    450.5,
+                    194.3,
+                    15
+                  ],
+                  [
+                    499,
+                    450.5,
+                    26.5,
+                    15
+                  ],
+                  [
+                    1295,
+                    444.4,
+                    67,
+                    28
+                  ]
+                ],
+                "delta": 0.4,
+                "row": [
+                  197,
+                  436.4,
+                  1200,
+                  45
+                ]
+              },
+              {
+                "key": "d4abb9be-0518-42d9-91e0-d4b431f67728",
+                "text": "QA261112 测试供应商",
+                "status": "已收票",
+                "action": "查看详情",
+                "target": "xpath=/html/body[1]/div[1]/main[1]/section[1]/section[1]/section[1]/section[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/table[1]/tbody[1]/tr[4]/td[7]/button[1]",
+                "hit": false,
+                "boxes": [
+                  [
+                    585.2,
+                    495.5,
+                    129.7,
+                    15
+                  ],
+                  [
+                    499,
+                    495.5,
+                    39.8,
+                    15
+                  ],
+                  [
+                    1295,
+                    489.4,
+                    67,
+                    28
+                  ]
+                ],
+                "delta": 0.4,
+                "row": [
+                  197,
+                  481.4,
+                  1200,
+                  45
+                ]
+              }
+            ]
+          }
+        ],
+        "shot": "screenshots/purchase-invoice-notices-shared-row-1280.png",
+        "afterScroll": {
+          "key": "013f0a7e-f0ad-4d1f-93f4-4f0fd2774dc0",
+          "text": "UIQA-20261117-02 测试供应商A",
+          "status": "草稿",
+          "action": "查看详情",
+          "target": "xpath=/html/body[1]/div[1]/main[1]/section[1]/section[1]/section[1]/section[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/table[1]/tbody[1]/tr[2]/td[7]/button[1]",
+          "hit": true,
+          "boxes": [
+            [
+              425.2,
+              405.5,
+              194.5,
+              15
+            ],
+            [
+              339,
+              405.5,
+              26.5,
+              15
+            ],
+            [
+              1135,
+              399.4,
+              67,
+              28
+            ]
+          ],
+          "delta": 0.4,
+          "row": [
+            37,
+            391.4,
+            1200,
+            45
+          ]
+        },
+        "scrollShot": "screenshots/purchase-invoice-notices-shared-row-1280-action.png"
+      },
+      {
+        "view": [
+          390,
+          844
+        ],
+        "path": "/purchase/invoice-notices",
+        "width": 390,
+        "routeRows": [
+          {
+            "title": "开票通知列表",
+            "headers": [
+              "开票通知",
+              "状态",
+              "供应商",
+              "报关单",
+              "金额",
+              "提醒",
+              "入口"
+            ],
+            "items": [
+              {
+                "key": "013f0a7e-f0ad-4d1f-93f4-4f0fd2774dc0",
+                "text": "UIQA-20261117-02 测试供应商A",
+                "status": "草稿",
+                "action": "查看详情",
+                "target": "xpath=/html/body[1]/div[1]/main[1]/section[1]/section[1]/section[1]/section[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/table[1]/tbody[1]/tr[2]/td[7]/button[1]",
+                "hit": false,
+                "boxes": [
+                  [
+                    175.2,
+                    922.2,
+                    194.5,
+                    15
+                  ],
+                  [
+                    89,
+                    922.2,
+                    26.5,
+                    15
+                  ],
+                  [
+                    885,
+                    908.1,
+                    67,
+                    44
+                  ]
+                ],
+                "delta": 0.4,
+                "row": [
+                  -213,
+                  900.1,
+                  1200,
+                  61
+                ]
+              },
+              {
+                "key": "4b72e0ac-a9fe-493c-8d8b-d2ac95a9bf3f",
+                "text": "UIQA-20261117-02 测试供应商B",
+                "status": "草稿",
+                "action": "查看详情",
+                "target": "xpath=/html/body[1]/div[1]/main[1]/section[1]/section[1]/section[1]/section[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/table[1]/tbody[1]/tr[3]/td[7]/button[1]",
+                "hit": false,
+                "boxes": [
+                  [
+                    175.2,
+                    983.2,
+                    194.3,
+                    15
+                  ],
+                  [
+                    89,
+                    983.2,
+                    26.5,
+                    15
+                  ],
+                  [
+                    885,
+                    969.1,
+                    67,
+                    44
+                  ]
+                ],
+                "delta": 0.4,
+                "row": [
+                  -213,
+                  961.1,
+                  1200,
+                  61
+                ]
+              },
+              {
+                "key": "d4abb9be-0518-42d9-91e0-d4b431f67728",
+                "text": "QA261112 测试供应商",
+                "status": "已收票",
+                "action": "查看详情",
+                "target": "xpath=/html/body[1]/div[1]/main[1]/section[1]/section[1]/section[1]/section[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/table[1]/tbody[1]/tr[4]/td[7]/button[1]",
+                "hit": false,
+                "boxes": [
+                  [
+                    175.2,
+                    1044.2,
+                    129.7,
+                    15
+                  ],
+                  [
+                    89,
+                    1044.2,
+                    39.8,
+                    15
+                  ],
+                  [
+                    885,
+                    1030.1,
+                    67,
+                    44
+                  ]
+                ],
+                "delta": 0.4,
+                "row": [
+                  -213,
+                  1022.1,
+                  1200,
+                  61
+                ]
+              }
+            ]
+          }
+        ],
+        "shot": "screenshots/purchase-invoice-notices-shared-row-390.png",
+        "afterScroll": {
+          "key": "013f0a7e-f0ad-4d1f-93f4-4f0fd2774dc0",
+          "text": "UIQA-20261117-02 测试供应商A",
+          "status": "草稿",
+          "action": "查看详情",
+          "target": "xpath=/html/body[1]/div[1]/main[1]/section[1]/section[1]/section[1]/section[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/table[1]/tbody[1]/tr[2]/td[7]/button[1]",
+          "hit": true,
+          "boxes": [
+            [
+              -454.8,
+              576.2,
+              194.5,
+              15
+            ],
+            [
+              -541,
+              576.2,
+              26.5,
+              15
+            ],
+            [
+              255,
+              562.1,
+              67,
+              44
+            ]
+          ],
+          "delta": 0.4,
+          "row": [
+            -843,
+            554.1,
+            1200,
+            61
+          ]
+        },
+        "scrollShot": "screenshots/purchase-invoice-notices-shared-row-390-action.png"
+      }
+    ]
+  },
+  {
+    "route": "/purchase/followup",
+    "build": "index-yeKGSV3K.js",
+    "views": [
+      {
+        "view": [
+          1440,
+          900
+        ],
+        "path": "/purchase/followup",
+        "width": 1440,
+        "routeRows": [
+          {
+            "title": "采购跟单计划",
+            "headers": [
+              "采购合同",
+              "状态",
+              "供应商",
+              "基准日",
+              "节点",
+              "入口"
+            ],
+            "items": [
+              {
+                "key": "f4189d03-0570-4cd2-9a30-6818446320e3",
+                "text": "QA261112 测试供应商",
+                "status": "已逾期",
+                "action": "查看详情",
+                "target": "xpath=/html/body[1]/div[1]/main[1]/section[1]/section[1]/section[1]/section[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/table[1]/tbody[1]/tr[2]/td[6]/button[1]",
+                "hit": true,
+                "boxes": [
+                  [
+                    647.5,
+                    436.3,
+                    129.7,
+                    15
+                  ],
+                  [
+                    515.6,
+                    436.3,
+                    39.8,
+                    15
+                  ],
+                  [
+                    1295,
+                    430.2,
+                    67,
+                    28
+                  ]
+                ],
+                "delta": 0.4,
+                "row": [
+                  283,
+                  422.2,
+                  1114,
+                  45
+                ]
+              }
+            ]
+          }
+        ],
+        "shot": "screenshots/purchase-followup-shared-row-1440.png"
+      },
+      {
+        "view": [
+          1280,
+          720
+        ],
+        "path": "/purchase/followup",
+        "width": 1280,
+        "routeRows": [
+          {
+            "title": "采购跟单计划",
+            "headers": [
+              "采购合同",
+              "状态",
+              "供应商",
+              "基准日",
+              "节点",
+              "入口"
+            ],
+            "items": [
+              {
+                "key": "f4189d03-0570-4cd2-9a30-6818446320e3",
+                "text": "QA261112 测试供应商",
+                "status": "已逾期",
+                "action": "查看详情",
+                "target": "xpath=/html/body[1]/div[1]/main[1]/section[1]/section[1]/section[1]/section[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/table[1]/tbody[1]/tr[2]/td[6]/button[1]",
+                "hit": true,
+                "boxes": [
+                  [
+                    607,
+                    436.3,
+                    129.7,
+                    15
+                  ],
+                  [
+                    490.1,
+                    436.3,
+                    39.8,
+                    15
+                  ],
+                  [
+                    1181,
+                    430.2,
+                    67,
+                    28
+                  ]
+                ],
+                "delta": 0.4,
+                "row": [
+                  283,
+                  422.2,
+                  1000,
+                  45
+                ]
+              }
+            ]
+          }
+        ],
+        "shot": "screenshots/purchase-followup-shared-row-1280.png"
+      },
+      {
+        "view": [
+          390,
+          844
+        ],
+        "path": "/purchase/followup",
+        "width": 390,
+        "routeRows": [
+          {
+            "title": "采购跟单计划",
+            "headers": [
+              "采购合同",
+              "状态",
+              "供应商",
+              "基准日",
+              "节点",
+              "入口"
+            ],
+            "items": [
+              {
+                "key": "f4189d03-0570-4cd2-9a30-6818446320e3",
+                "text": "QA261112 测试供应商",
+                "status": "已逾期",
+                "action": "查看详情",
+                "target": "xpath=/html/body[1]/div[1]/main[1]/section[1]/section[1]/section[1]/section[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/table[1]/tbody[1]/tr[2]/td[6]/button[1]",
+                "hit": false,
+                "boxes": [
+                  [
+                    357,
+                    1025.8,
+                    129.7,
+                    15
+                  ],
+                  [
+                    240.1,
+                    1025.8,
+                    39.8,
+                    15
+                  ],
+                  [
+                    931,
+                    1011.7,
+                    67,
+                    44
+                  ]
+                ],
+                "delta": 0.4,
+                "row": [
+                  33,
+                  1003.7,
+                  1000,
+                  61
+                ]
+              }
+            ]
+          }
+        ],
+        "shot": "screenshots/purchase-followup-shared-row-390.png",
+        "afterScroll": {
+          "key": "f4189d03-0570-4cd2-9a30-6818446320e3",
+          "text": "QA261112 测试供应商",
+          "status": "已逾期",
+          "action": "查看详情",
+          "target": "xpath=/html/body[1]/div[1]/main[1]/section[1]/section[1]/section[1]/section[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/table[1]/tbody[1]/tr[2]/td[6]/button[1]",
+          "hit": true,
+          "boxes": [
+            [
+              -319,
+              698.3,
+              129.7,
+              15
+            ],
+            [
+              -435.9,
+              698.3,
+              39.8,
+              15
+            ],
+            [
+              255,
+              684.2,
+              67,
+              44
+            ]
+          ],
+          "delta": 0.4,
+          "row": [
+            -643,
+            676.2,
+            1000,
+            61
+          ]
+        },
+        "scrollShot": "screenshots/purchase-followup-shared-row-390-action.png"
+      }
+    ]
+  },
+  {
+    "route": "/sample/records",
+    "build": "index-yeKGSV3K.js",
+    "views": [
+      {
+        "view": [
+          1440,
+          900
+        ],
+        "path": "/sample/records",
+        "width": 1440,
+        "routeRows": [
+          {
+            "title": "样品列表",
+            "headers": [
+              "样品编号",
+              "分类",
+              "来源类型",
+              "来源单号",
+              "产品",
+              "客户货号",
+              "供应商货号",
+              "数量",
+              "入口"
+            ],
+            "items": []
+          }
+        ]
+      },
+      {
+        "view": [
+          1280,
+          720
+        ],
+        "path": "/sample/records",
+        "width": 1280,
+        "routeRows": [
+          {
+            "title": "样品列表",
+            "headers": [
+              "样品编号",
+              "分类",
+              "来源类型",
+              "来源单号",
+              "产品",
+              "客户货号",
+              "供应商货号",
+              "数量",
+              "入口"
+            ],
+            "items": []
+          }
+        ]
+      },
+      {
+        "view": [
+          390,
+          844
+        ],
+        "path": "/sample/records",
+        "width": 390,
+        "routeRows": [
+          {
+            "title": "样品列表",
+            "headers": [
+              "样品编号",
+              "分类",
+              "来源类型",
+              "来源单号",
+              "产品",
+              "客户货号",
+              "供应商货号",
+              "数量",
+              "入口"
+            ],
+            "items": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "route": "/sample/requests",
+    "build": "index-yeKGSV3K.js",
+    "views": [
+      {
+        "view": [
+          1440,
+          900
+        ],
+        "path": "/sample/requests",
+        "width": 1440,
+        "routeRows": [
+          {
+            "title": "打样单列表",
+            "headers": [
+              "打样单号",
+              "报价号",
+              "客户",
+              "产品",
+              "去向",
+              "状态",
+              "要求完成",
+              "入口"
+            ],
+            "items": [
+              {
+                "key": "9c10a3ed-91e4-4823-9087-690dd887451d",
+                "text": "-",
+                "status": "已完成",
+                "action": "查看详情",
+                "target": "xpath=/html/body[1]/div[1]/main[1]/section[1]/section[1]/section[1]/section[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/table[1]/tbody[1]/tr[2]/td[8]/button[1]",
+                "hit": true,
+                "boxes": [
+                  [
+                    439,
+                    377.5,
+                    6.1,
+                    15
+                  ],
+                  [
+                    1075.5,
+                    377.5,
+                    39.8,
+                    15
+                  ],
+                  [
+                    1295,
+                    371.4,
+                    67,
+                    28
+                  ]
+                ],
+                "delta": 0.4,
+                "row": [
+                  283,
+                  363.4,
+                  1114,
+                  45
+                ]
+              }
+            ]
+          }
+        ],
+        "shot": "screenshots/sample-requests-shared-row-1440.png"
+      },
+      {
+        "view": [
+          1280,
+          720
+        ],
+        "path": "/sample/requests",
+        "width": 1280,
+        "routeRows": [
+          {
+            "title": "打样单列表",
+            "headers": [
+              "打样单号",
+              "报价号",
+              "客户",
+              "产品",
+              "去向",
+              "状态",
+              "要求完成",
+              "入口"
+            ],
+            "items": [
+              {
+                "key": "9c10a3ed-91e4-4823-9087-690dd887451d",
+                "text": "-",
+                "status": "已完成",
+                "action": "查看详情",
+                "target": "xpath=/html/body[1]/div[1]/main[1]/section[1]/section[1]/section[1]/section[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/table[1]/tbody[1]/tr[2]/td[8]/button[1]",
+                "hit": false,
+                "boxes": [
+                  [
+                    436.9,
+                    425.5,
+                    6.1,
+                    15
+                  ],
+                  [
+                    1064.5,
+                    425.5,
+                    39.8,
+                    15
+                  ],
+                  [
+                    1281,
+                    419.4,
+                    67,
+                    28
+                  ]
+                ],
+                "delta": 0.4,
+                "row": [
+                  283,
+                  411.4,
+                  1100,
+                  45
+                ]
+              }
+            ]
+          }
+        ],
+        "shot": "screenshots/sample-requests-shared-row-1280.png",
+        "afterScroll": {
+          "key": "9c10a3ed-91e4-4823-9087-690dd887451d",
+          "text": "-",
+          "status": "已完成",
+          "action": "查看详情",
+          "target": "xpath=/html/body[1]/div[1]/main[1]/section[1]/section[1]/section[1]/section[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/table[1]/tbody[1]/tr[2]/td[8]/button[1]",
+          "hit": true,
+          "boxes": [
+            [
+              290.9,
+              425.5,
+              6.1,
+              15
+            ],
+            [
+              918.5,
+              425.5,
+              39.8,
+              15
+            ],
+            [
+              1135,
+              419.4,
+              67,
+              28
+            ]
+          ],
+          "delta": 0.4,
+          "row": [
+            137,
+            411.4,
+            1100,
+            45
+          ]
+        },
+        "scrollShot": "screenshots/sample-requests-shared-row-1280-action.png"
+      },
+      {
+        "view": [
+          390,
+          844
+        ],
+        "path": "/sample/requests",
+        "width": 390,
+        "routeRows": [
+          {
+            "title": "打样单列表",
+            "headers": [
+              "打样单号",
+              "报价号",
+              "客户",
+              "产品",
+              "去向",
+              "状态",
+              "要求完成",
+              "入口"
+            ],
+            "items": [
+              {
+                "key": "9c10a3ed-91e4-4823-9087-690dd887451d",
+                "text": "-",
+                "status": "已完成",
+                "action": "查看详情",
+                "target": "xpath=/html/body[1]/div[1]/main[1]/section[1]/section[1]/section[1]/section[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/table[1]/tbody[1]/tr[2]/td[8]/button[1]",
+                "hit": false,
+                "boxes": [
+                  [
+                    40.9,
+                    741.4,
+                    6.1,
+                    15
+                  ],
+                  [
+                    668.5,
+                    741.4,
+                    39.8,
+                    15
+                  ],
+                  [
+                    885,
+                    727.3,
+                    67,
+                    44
+                  ]
+                ],
+                "delta": 0.4,
+                "row": [
+                  -113,
+                  719.3,
+                  1100,
+                  61
+                ]
+              }
+            ]
+          }
+        ],
+        "shot": "screenshots/sample-requests-shared-row-390.png",
+        "afterScroll": {
+          "key": "9c10a3ed-91e4-4823-9087-690dd887451d",
+          "text": "-",
+          "status": "已完成",
+          "action": "查看详情",
+          "target": "xpath=/html/body[1]/div[1]/main[1]/section[1]/section[1]/section[1]/section[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/table[1]/tbody[1]/tr[2]/td[8]/button[1]",
+          "hit": true,
+          "boxes": [
+            [
+              -589.1,
+              741.4,
+              6.1,
+              15
+            ],
+            [
+              38.5,
+              741.4,
+              39.8,
+              15
+            ],
+            [
+              255,
+              727.3,
+              67,
+              44
+            ]
+          ],
+          "delta": 0.4,
+          "row": [
+            -743,
+            719.3,
+            1100,
+            61
+          ]
+        },
+        "scrollShot": "screenshots/sample-requests-shared-row-390-action.png"
+      }
+    ]
+  },
+  {
+    "route": "/sample/deliveries",
+    "build": "index-yeKGSV3K.js",
+    "views": [
+      {
+        "view": [
+          1440,
+          900
+        ],
+        "path": "/sample/deliveries",
+        "width": 1440,
+        "routeRows": [
+          {
+            "title": "寄样单列表",
+            "headers": [
+              "寄样单号",
+              "状态",
+              "客户",
+              "快递",
+              "报价单",
+              "费用",
+              "入口"
+            ],
+            "items": [
+              {
+                "key": "06a298c2-6b07-4263-9ddc-1e67db6f6067",
+                "text": "QA261112 测试客户",
+                "status": "已寄出",
+                "action": "查看详情",
+                "target": "xpath=/html/body[1]/div[1]/main[1]/section[1]/section[1]/section[1]/section[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/table[1]/tbody[1]/tr[2]/td[7]/button[1]",
+                "hit": true,
+                "boxes": [
+                  [
+                    506,
+                    456.3,
+                    116.4,
+                    15
+                  ],
+                  [
+                    425.5,
+                    456.3,
+                    39.8,
+                    15
+                  ],
+                  [
+                    1295,
+                    450.2,
+                    67,
+                    28
+                  ]
+                ],
+                "delta": 0.4,
+                "row": [
+                  283,
+                  442.2,
+                  1114,
+                  45
+                ]
+              }
+            ]
+          }
+        ],
+        "shot": "screenshots/sample-deliveries-shared-row-1440.png"
+      },
+      {
+        "view": [
+          1280,
+          720
+        ],
+        "path": "/sample/deliveries",
+        "width": 1280,
+        "routeRows": [
+          {
+            "title": "寄样单列表",
+            "headers": [
+              "寄样单号",
+              "状态",
+              "客户",
+              "快递",
+              "报价单",
+              "费用",
+              "入口"
+            ],
+            "items": [
+              {
+                "key": "06a298c2-6b07-4263-9ddc-1e67db6f6067",
+                "text": "QA261112 测试客户",
+                "status": "已寄出",
+                "action": "查看详情",
+                "target": "xpath=/html/body[1]/div[1]/main[1]/section[1]/section[1]/section[1]/section[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/table[1]/tbody[1]/tr[2]/td[7]/button[1]",
+                "hit": false,
+                "boxes": [
+                  [
+                    503,
+                    495.1,
+                    116.4,
+                    15
+                  ],
+                  [
+                    423.6,
+                    495.1,
+                    39.8,
+                    15
+                  ],
+                  [
+                    1281,
+                    489,
+                    67,
+                    28
+                  ]
+                ],
+                "delta": 0.4,
+                "row": [
+                  283,
+                  481,
+                  1100,
+                  45
+                ]
+              }
+            ]
+          }
+        ],
+        "shot": "screenshots/sample-deliveries-shared-row-1280.png",
+        "afterScroll": {
+          "key": "06a298c2-6b07-4263-9ddc-1e67db6f6067",
+          "text": "QA261112 测试客户",
+          "status": "已寄出",
+          "action": "查看详情",
+          "target": "xpath=/html/body[1]/div[1]/main[1]/section[1]/section[1]/section[1]/section[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/table[1]/tbody[1]/tr[2]/td[7]/button[1]",
+          "hit": true,
+          "boxes": [
+            [
+              357,
+              495.1,
+              116.4,
+              15
+            ],
+            [
+              277.6,
+              495.1,
+              39.8,
+              15
+            ],
+            [
+              1135,
+              489,
+              67,
+              28
+            ]
+          ],
+          "delta": 0.4,
+          "row": [
+            137,
+            481,
+            1100,
+            45
+          ]
+        },
+        "scrollShot": "screenshots/sample-deliveries-shared-row-1280-action.png"
+      },
+      {
+        "view": [
+          390,
+          844
+        ],
+        "path": "/sample/deliveries",
+        "width": 390,
+        "routeRows": [
+          {
+            "title": "寄样单列表",
+            "headers": [
+              "寄样单号",
+              "状态",
+              "客户",
+              "快递",
+              "报价单",
+              "费用",
+              "入口"
+            ],
+            "items": [
+              {
+                "key": "06a298c2-6b07-4263-9ddc-1e67db6f6067",
+                "text": "QA261112 测试客户",
+                "status": "已寄出",
+                "action": "查看详情",
+                "target": "xpath=/html/body[1]/div[1]/main[1]/section[1]/section[1]/section[1]/section[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/table[1]/tbody[1]/tr[2]/td[7]/button[1]",
+                "hit": false,
+                "boxes": [
+                  [
+                    107,
+                    975.4,
+                    116.4,
+                    15
+                  ],
+                  [
+                    27.6,
+                    975.4,
+                    39.8,
+                    15
+                  ],
+                  [
+                    885,
+                    961.3,
+                    67,
+                    44
+                  ]
+                ],
+                "delta": 0.4,
+                "row": [
+                  -113,
+                  953.3,
+                  1100,
+                  61
+                ]
+              }
+            ]
+          }
+        ],
+        "shot": "screenshots/sample-deliveries-shared-row-390.png",
+        "afterScroll": {
+          "key": "06a298c2-6b07-4263-9ddc-1e67db6f6067",
+          "text": "QA261112 测试客户",
+          "status": "已寄出",
+          "action": "查看详情",
+          "target": "xpath=/html/body[1]/div[1]/main[1]/section[1]/section[1]/section[1]/section[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/table[1]/tbody[1]/tr[2]/td[7]/button[1]",
+          "hit": true,
+          "boxes": [
+            [
+              -523,
+              697.9,
+              116.4,
+              15
+            ],
+            [
+              -602.4,
+              697.9,
+              39.8,
+              15
+            ],
+            [
+              255,
+              683.8,
+              67,
+              44
+            ]
+          ],
+          "delta": 0.4,
+          "row": [
+            -743,
+            675.8,
+            1100,
+            61
+          ]
+        },
+        "scrollShot": "screenshots/sample-deliveries-shared-row-390-action.png"
+      }
+    ]
+  },
+  {
+    "route": "/warehouse/inbound-orders",
+    "build": "index-yeKGSV3K.js",
+    "views": [
+      {
+        "view": [
+          1440,
+          900
+        ],
+        "path": "/warehouse/inbound-orders",
+        "width": 1440,
+        "routeRows": [
+          {
+            "title": "入库单",
+            "headers": [
+              "入库单",
+              "状态",
+              "模式",
+              "采购合同",
+              "供应商",
+              "入库日",
+              "库位",
+              "入口"
+            ],
+            "items": [
+              {
+                "key": "5bf1413c-53e6-466a-805d-199a515a81aa",
+                "text": "正式入库",
+                "status": "已审批",
+                "action": "查看详情",
+                "target": "xpath=/html/body[1]/div[1]/main[1]/section[1]/section[1]/section[1]/section[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/table[1]/tbody[1]/tr[2]/td[8]/button[1]",
+                "hit": false,
+                "boxes": [
+                  [
+                    529.2,
+                    436.3,
+                    53,
+                    15
+                  ],
+                  [
+                    453,
+                    436.3,
+                    39.8,
+                    15
+                  ],
+                  [
+                    1381,
+                    430.2,
+                    67,
+                    28
+                  ]
+                ],
+                "delta": 0.4,
+                "row": [
+                  283,
+                  422.2,
+                  1200,
+                  45
+                ]
+              }
+            ]
+          }
+        ],
+        "shot": "screenshots/warehouse-inbound-orders-shared-row-1440.png",
+        "afterScroll": {
+          "key": "5bf1413c-53e6-466a-805d-199a515a81aa",
+          "text": "正式入库",
+          "status": "已审批",
+          "action": "查看详情",
+          "target": "xpath=/html/body[1]/div[1]/main[1]/section[1]/section[1]/section[1]/section[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/table[1]/tbody[1]/tr[2]/td[8]/button[1]",
+          "hit": true,
+          "boxes": [
+            [
+              443.2,
+              436.3,
+              53,
+              15
+            ],
+            [
+              367,
+              436.3,
+              39.8,
+              15
+            ],
+            [
+              1295,
+              430.2,
+              67,
+              28
+            ]
+          ],
+          "delta": 0.4,
+          "row": [
+            197,
+            422.2,
+            1200,
+            45
+          ]
+        },
+        "scrollShot": "screenshots/warehouse-inbound-orders-shared-row-1440-action.png"
+      },
+      {
+        "view": [
+          1280,
+          720
+        ],
+        "path": "/warehouse/inbound-orders",
+        "width": 1280,
+        "routeRows": [
+          {
+            "title": "入库单",
+            "headers": [
+              "入库单",
+              "状态",
+              "模式",
+              "采购合同",
+              "供应商",
+              "入库日",
+              "库位",
+              "入口"
+            ],
+            "items": [
+              {
+                "key": "5bf1413c-53e6-466a-805d-199a515a81aa",
+                "text": "正式入库",
+                "status": "已审批",
+                "action": "查看详情",
+                "target": "xpath=/html/body[1]/div[1]/main[1]/section[1]/section[1]/section[1]/section[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/table[1]/tbody[1]/tr[2]/td[8]/button[1]",
+                "hit": false,
+                "boxes": [
+                  [
+                    443.2,
+                    436.3,
+                    53,
+                    15
+                  ],
+                  [
+                    367,
+                    436.3,
+                    39.8,
+                    15
+                  ],
+                  [
+                    1295,
+                    430.2,
+                    67,
+                    28
+                  ]
+                ],
+                "delta": 0.4,
+                "row": [
+                  197,
+                  422.2,
+                  1200,
+                  45
+                ]
+              }
+            ]
+          }
+        ],
+        "shot": "screenshots/warehouse-inbound-orders-shared-row-1280.png",
+        "afterScroll": {
+          "key": "5bf1413c-53e6-466a-805d-199a515a81aa",
+          "text": "正式入库",
+          "status": "已审批",
+          "action": "查看详情",
+          "target": "xpath=/html/body[1]/div[1]/main[1]/section[1]/section[1]/section[1]/section[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/table[1]/tbody[1]/tr[2]/td[8]/button[1]",
+          "hit": true,
+          "boxes": [
+            [
+              283.2,
+              436.3,
+              53,
+              15
+            ],
+            [
+              207,
+              436.3,
+              39.8,
+              15
+            ],
+            [
+              1135,
+              430.2,
+              67,
+              28
+            ]
+          ],
+          "delta": 0.4,
+          "row": [
+            37,
+            422.2,
+            1200,
+            45
+          ]
+        },
+        "scrollShot": "screenshots/warehouse-inbound-orders-shared-row-1280-action.png"
+      },
+      {
+        "view": [
+          390,
+          844
+        ],
+        "path": "/warehouse/inbound-orders",
+        "width": 390,
+        "routeRows": [
+          {
+            "title": "入库单",
+            "headers": [
+              "入库单",
+              "状态",
+              "模式",
+              "采购合同",
+              "供应商",
+              "入库日",
+              "库位",
+              "入口"
+            ],
+            "items": [
+              {
+                "key": "5bf1413c-53e6-466a-805d-199a515a81aa",
+                "text": "正式入库",
+                "status": "已审批",
+                "action": "查看详情",
+                "target": "xpath=/html/body[1]/div[1]/main[1]/section[1]/section[1]/section[1]/section[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/table[1]/tbody[1]/tr[2]/td[8]/button[1]",
+                "hit": false,
+                "boxes": [
+                  [
+                    33.2,
+                    1087,
+                    53,
+                    15
+                  ],
+                  [
+                    -43,
+                    1087,
+                    39.8,
+                    15
+                  ],
+                  [
+                    885,
+                    1072.9,
+                    67,
+                    44
+                  ]
+                ],
+                "delta": 0.4,
+                "row": [
+                  -213,
+                  1064.9,
+                  1200,
+                  61
+                ]
+              }
+            ]
+          }
+        ],
+        "shot": "screenshots/warehouse-inbound-orders-shared-row-390.png",
+        "afterScroll": {
+          "key": "5bf1413c-53e6-466a-805d-199a515a81aa",
+          "text": "正式入库",
+          "status": "已审批",
+          "action": "查看详情",
+          "target": "xpath=/html/body[1]/div[1]/main[1]/section[1]/section[1]/section[1]/section[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/table[1]/tbody[1]/tr[2]/td[8]/button[1]",
+          "hit": true,
+          "boxes": [
+            [
+              -596.8,
+              698,
+              53,
+              15
+            ],
+            [
+              -673,
+              698,
+              39.8,
+              15
+            ],
+            [
+              255,
+              683.9,
+              67,
+              44
+            ]
+          ],
+          "delta": 0.4,
+          "row": [
+            -843,
+            675.9,
+            1200,
+            61
+          ]
+        },
+        "scrollShot": "screenshots/warehouse-inbound-orders-shared-row-390-action.png"
+      }
+    ]
+  },
+  {
+    "route": "/warehouse/inbound-plans",
+    "build": "index-yeKGSV3K.js",
+    "views": [
+      {
+        "view": [
+          1440,
+          900
+        ],
+        "path": "/warehouse/inbound-plans",
+        "width": 1440,
+        "routeRows": [
+          {
+            "title": "待入库计划",
+            "headers": [
+              "计划号",
+              "状态",
+              "类型",
+              "采购合同",
+              "供应商",
+              "计划入库日",
+              "数量",
+              "入口"
+            ],
+            "items": [
+              {
+                "key": "0f1e8d8b-f7cc-4745-bf89-4062e8153de5",
+                "text": "采购入库",
+                "status": "已关闭",
+                "action": "查看详情",
+                "target": "xpath=/html/body[1]/div[1]/main[1]/section[1]/section[1]/section[1]/section[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/table[1]/tbody[1]/tr[2]/td[8]/button[1]",
+                "hit": true,
+                "boxes": [
+                  [
+                    566.1,
+                    405.5,
+                    53,
+                    15
+                  ],
+                  [
+                    475.6,
+                    405.5,
+                    39.8,
+                    15
+                  ],
+                  [
+                    1295,
+                    399.4,
+                    67,
+                    28
+                  ]
+                ],
+                "delta": 0.4,
+                "row": [
+                  283,
+                  391.4,
+                  1114,
+                  45
+                ]
+              }
+            ]
+          }
+        ],
+        "shot": "screenshots/warehouse-inbound-plans-shared-row-1440.png"
+      },
+      {
+        "view": [
+          1280,
+          720
+        ],
+        "path": "/warehouse/inbound-plans",
+        "width": 1280,
+        "routeRows": [
+          {
+            "title": "待入库计划",
+            "headers": [
+              "计划号",
+              "状态",
+              "类型",
+              "采购合同",
+              "供应商",
+              "计划入库日",
+              "数量",
+              "入口"
+            ],
+            "items": [
+              {
+                "key": "0f1e8d8b-f7cc-4745-bf89-4062e8153de5",
+                "text": "采购入库",
+                "status": "已关闭",
+                "action": "查看详情",
+                "target": "xpath=/html/body[1]/div[1]/main[1]/section[1]/section[1]/section[1]/section[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/table[1]/tbody[1]/tr[2]/td[8]/button[1]",
+                "hit": false,
+                "boxes": [
+                  [
+                    562.2,
+                    453.5,
+                    53,
+                    15
+                  ],
+                  [
+                    473,
+                    453.5,
+                    39.8,
+                    15
+                  ],
+                  [
+                    1281,
+                    447.4,
+                    67,
+                    28
+                  ]
+                ],
+                "delta": 0.4,
+                "row": [
+                  283,
+                  439.4,
+                  1100,
+                  45
+                ]
+              }
+            ]
+          }
+        ],
+        "shot": "screenshots/warehouse-inbound-plans-shared-row-1280.png",
+        "afterScroll": {
+          "key": "0f1e8d8b-f7cc-4745-bf89-4062e8153de5",
+          "text": "采购入库",
+          "status": "已关闭",
+          "action": "查看详情",
+          "target": "xpath=/html/body[1]/div[1]/main[1]/section[1]/section[1]/section[1]/section[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/table[1]/tbody[1]/tr[2]/td[8]/button[1]",
+          "hit": true,
+          "boxes": [
+            [
+              416.2,
+              453.5,
+              53,
+              15
+            ],
+            [
+              327,
+              453.5,
+              39.8,
+              15
+            ],
+            [
+              1135,
+              447.4,
+              67,
+              28
+            ]
+          ],
+          "delta": 0.4,
+          "row": [
+            137,
+            439.4,
+            1100,
+            45
+          ]
+        },
+        "scrollShot": "screenshots/warehouse-inbound-plans-shared-row-1280-action.png"
+      },
+      {
+        "view": [
+          390,
+          844
+        ],
+        "path": "/warehouse/inbound-plans",
+        "width": 390,
+        "routeRows": [
+          {
+            "title": "待入库计划",
+            "headers": [
+              "计划号",
+              "状态",
+              "类型",
+              "采购合同",
+              "供应商",
+              "计划入库日",
+              "数量",
+              "入口"
+            ],
+            "items": [
+              {
+                "key": "0f1e8d8b-f7cc-4745-bf89-4062e8153de5",
+                "text": "采购入库",
+                "status": "已关闭",
+                "action": "查看详情",
+                "target": "xpath=/html/body[1]/div[1]/main[1]/section[1]/section[1]/section[1]/section[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/table[1]/tbody[1]/tr[2]/td[8]/button[1]",
+                "hit": false,
+                "boxes": [
+                  [
+                    166.2,
+                    1000.2,
+                    53,
+                    15
+                  ],
+                  [
+                    77,
+                    1000.2,
+                    39.8,
+                    15
+                  ],
+                  [
+                    885,
+                    986.1,
+                    67,
+                    44
+                  ]
+                ],
+                "delta": 0.4,
+                "row": [
+                  -113,
+                  978.1,
+                  1100,
+                  61
+                ]
+              }
+            ]
+          }
+        ],
+        "shot": "screenshots/warehouse-inbound-plans-shared-row-390.png",
+        "afterScroll": {
+          "key": "0f1e8d8b-f7cc-4745-bf89-4062e8153de5",
+          "text": "采购入库",
+          "status": "已关闭",
+          "action": "查看详情",
+          "target": "xpath=/html/body[1]/div[1]/main[1]/section[1]/section[1]/section[1]/section[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/table[1]/tbody[1]/tr[2]/td[8]/button[1]",
+          "hit": true,
+          "boxes": [
+            [
+              -463.8,
+              698.2,
+              53,
+              15
+            ],
+            [
+              -553,
+              698.2,
+              39.8,
+              15
+            ],
+            [
+              255,
+              684.1,
+              67,
+              44
+            ]
+          ],
+          "delta": 0.4,
+          "row": [
+            -743,
+            676.1,
+            1100,
+            61
+          ]
+        },
+        "scrollShot": "screenshots/warehouse-inbound-plans-shared-row-390-action.png"
+      }
+    ]
+  },
+  {
+    "route": "/warehouse/outbound-plans",
+    "build": "index-yeKGSV3K.js",
+    "views": [
+      {
+        "view": [
+          1440,
+          900
+        ],
+        "path": "/warehouse/outbound-plans",
+        "width": 1440,
+        "routeRows": [
+          {
+            "title": "出库计划",
+            "headers": [
+              "计划号",
+              "状态",
+              "类型",
+              "来源单",
+              "客户",
+              "计划出库日",
+              "数量",
+              "入口"
+            ],
+            "items": [
+              {
+                "key": "ed854737-58ac-45de-8c22-39d2b51e8f57",
+                "text": "成品出库",
+                "status": "已关闭",
+                "action": "查看详情",
+                "target": "xpath=/html/body[1]/div[1]/main[1]/section[1]/section[1]/section[1]/section[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/table[1]/tbody[1]/tr[2]/td[8]/button[1]",
+                "hit": true,
+                "boxes": [
+                  [
+                    580.3,
+                    453.5,
+                    53,
+                    15
+                  ],
+                  [
+                    486.9,
+                    453.5,
+                    39.8,
+                    15
+                  ],
+                  [
+                    1295,
+                    447.4,
+                    67,
+                    28
+                  ]
+                ],
+                "delta": 0.4,
+                "row": [
+                  283,
+                  439.4,
+                  1114,
+                  45
+                ]
+              }
+            ]
+          }
+        ],
+        "shot": "screenshots/warehouse-outbound-plans-shared-row-1440.png"
+      },
+      {
+        "view": [
+          1280,
+          720
+        ],
+        "path": "/warehouse/outbound-plans",
+        "width": 1280,
+        "routeRows": [
+          {
+            "title": "出库计划",
+            "headers": [
+              "计划号",
+              "状态",
+              "类型",
+              "来源单",
+              "客户",
+              "计划出库日",
+              "数量",
+              "入口"
+            ],
+            "items": [
+              {
+                "key": "ed854737-58ac-45de-8c22-39d2b51e8f57",
+                "text": "成品出库",
+                "status": "已关闭",
+                "action": "查看详情",
+                "target": "xpath=/html/body[1]/div[1]/main[1]/section[1]/section[1]/section[1]/section[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/table[1]/tbody[1]/tr[2]/td[8]/button[1]",
+                "hit": false,
+                "boxes": [
+                  [
+                    576.2,
+                    475.5,
+                    53,
+                    15
+                  ],
+                  [
+                    484.2,
+                    475.5,
+                    39.8,
+                    15
+                  ],
+                  [
+                    1281,
+                    469.4,
+                    67,
+                    28
+                  ]
+                ],
+                "delta": 0.4,
+                "row": [
+                  283,
+                  461.4,
+                  1100,
+                  45
+                ]
+              }
+            ]
+          }
+        ],
+        "shot": "screenshots/warehouse-outbound-plans-shared-row-1280.png",
+        "afterScroll": {
+          "key": "ed854737-58ac-45de-8c22-39d2b51e8f57",
+          "text": "成品出库",
+          "status": "已关闭",
+          "action": "查看详情",
+          "target": "xpath=/html/body[1]/div[1]/main[1]/section[1]/section[1]/section[1]/section[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/table[1]/tbody[1]/tr[2]/td[8]/button[1]",
+          "hit": true,
+          "boxes": [
+            [
+              430.2,
+              475.5,
+              53,
+              15
+            ],
+            [
+              338.2,
+              475.5,
+              39.8,
+              15
+            ],
+            [
+              1135,
+              469.4,
+              67,
+              28
+            ]
+          ],
+          "delta": 0.4,
+          "row": [
+            137,
+            461.4,
+            1100,
+            45
+          ]
+        },
+        "scrollShot": "screenshots/warehouse-outbound-plans-shared-row-1280-action.png"
+      },
+      {
+        "view": [
+          390,
+          844
+        ],
+        "path": "/warehouse/outbound-plans",
+        "width": 390,
+        "routeRows": [
+          {
+            "title": "出库计划",
+            "headers": [
+              "计划号",
+              "状态",
+              "类型",
+              "来源单",
+              "客户",
+              "计划出库日",
+              "数量",
+              "入口"
+            ],
+            "items": [
+              {
+                "key": "ed854737-58ac-45de-8c22-39d2b51e8f57",
+                "text": "成品出库",
+                "status": "已关闭",
+                "action": "查看详情",
+                "target": "xpath=/html/body[1]/div[1]/main[1]/section[1]/section[1]/section[1]/section[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/table[1]/tbody[1]/tr[2]/td[8]/button[1]",
+                "hit": false,
+                "boxes": [
+                  [
+                    180.2,
+                    1078.2,
+                    53,
+                    15
+                  ],
+                  [
+                    88.2,
+                    1078.2,
+                    39.8,
+                    15
+                  ],
+                  [
+                    885,
+                    1064.1,
+                    67,
+                    44
+                  ]
+                ],
+                "delta": 0.4,
+                "row": [
+                  -113,
+                  1056.1,
+                  1100,
+                  61
+                ]
+              }
+            ]
+          }
+        ],
+        "shot": "screenshots/warehouse-outbound-plans-shared-row-390.png",
+        "afterScroll": {
+          "key": "ed854737-58ac-45de-8c22-39d2b51e8f57",
+          "text": "成品出库",
+          "status": "已关闭",
+          "action": "查看详情",
+          "target": "xpath=/html/body[1]/div[1]/main[1]/section[1]/section[1]/section[1]/section[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/table[1]/tbody[1]/tr[2]/td[8]/button[1]",
+          "hit": true,
+          "boxes": [
+            [
+              -449.8,
+              698.2,
+              53,
+              15
+            ],
+            [
+              -541.8,
+              698.2,
+              39.8,
+              15
+            ],
+            [
+              255,
+              684.1,
+              67,
+              44
+            ]
+          ],
+          "delta": 0.4,
+          "row": [
+            -743,
+            676.1,
+            1100,
+            61
+          ]
+        },
+        "scrollShot": "screenshots/warehouse-outbound-plans-shared-row-390-action.png"
+      }
+    ]
+  },
+  {
+    "route": "/warehouse/outbound-orders",
+    "build": "index-yeKGSV3K.js",
+    "views": [
+      {
+        "view": [
+          1440,
+          900
+        ],
+        "path": "/warehouse/outbound-orders",
+        "width": 1440,
+        "routeRows": [
+          {
+            "title": "出库单",
+            "headers": [
+              "出库单",
+              "状态",
+              "模式",
+              "出库类型",
+              "来源单",
+              "客户",
+              "出库日",
+              "数量",
+              "入口"
+            ],
+            "items": [
+              {
+                "key": "d720a3af-84c3-40ee-b51c-e896fb43e75c",
+                "text": "正式出库",
+                "status": "已出库",
+                "action": "查看详情",
+                "target": "xpath=/html/body[1]/div[1]/main[1]/section[1]/section[1]/section[1]/section[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/table[1]/tbody[1]/tr[2]/td[9]/button[1]",
+                "hit": false,
+                "boxes": [
+                  [
+                    584,
+                    484.3,
+                    53,
+                    15
+                  ],
+                  [
+                    494.4,
+                    484.3,
+                    39.8,
+                    15
+                  ],
+                  [
+                    1381,
+                    478.2,
+                    67,
+                    28
+                  ]
+                ],
+                "delta": 0.4,
+                "row": [
+                  283,
+                  470.2,
+                  1200,
+                  45
+                ]
+              }
+            ]
+          }
+        ],
+        "shot": "screenshots/warehouse-outbound-orders-shared-row-1440.png",
+        "afterScroll": {
+          "key": "d720a3af-84c3-40ee-b51c-e896fb43e75c",
+          "text": "正式出库",
+          "status": "已出库",
+          "action": "查看详情",
+          "target": "xpath=/html/body[1]/div[1]/main[1]/section[1]/section[1]/section[1]/section[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/table[1]/tbody[1]/tr[2]/td[9]/button[1]",
+          "hit": true,
+          "boxes": [
+            [
+              498,
+              484.3,
+              53,
+              15
+            ],
+            [
+              408.4,
+              484.3,
+              39.8,
+              15
+            ],
+            [
+              1295,
+              478.2,
+              67,
+              28
+            ]
+          ],
+          "delta": 0.4,
+          "row": [
+            197,
+            470.2,
+            1200,
+            45
+          ]
+        },
+        "scrollShot": "screenshots/warehouse-outbound-orders-shared-row-1440-action.png"
+      },
+      {
+        "view": [
+          1280,
+          720
+        ],
+        "path": "/warehouse/outbound-orders",
+        "width": 1280,
+        "routeRows": [
+          {
+            "title": "出库单",
+            "headers": [
+              "出库单",
+              "状态",
+              "模式",
+              "出库类型",
+              "来源单",
+              "客户",
+              "出库日",
+              "数量",
+              "入口"
+            ],
+            "items": [
+              {
+                "key": "d720a3af-84c3-40ee-b51c-e896fb43e75c",
+                "text": "正式出库",
+                "status": "已出库",
+                "action": "查看详情",
+                "target": "xpath=/html/body[1]/div[1]/main[1]/section[1]/section[1]/section[1]/section[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/table[1]/tbody[1]/tr[2]/td[9]/button[1]",
+                "hit": false,
+                "boxes": [
+                  [
+                    498,
+                    506.3,
+                    53,
+                    15
+                  ],
+                  [
+                    408.4,
+                    506.3,
+                    39.8,
+                    15
+                  ],
+                  [
+                    1295,
+                    500.2,
+                    67,
+                    28
+                  ]
+                ],
+                "delta": 0.4,
+                "row": [
+                  197,
+                  492.2,
+                  1200,
+                  45
+                ]
+              }
+            ]
+          }
+        ],
+        "shot": "screenshots/warehouse-outbound-orders-shared-row-1280.png",
+        "afterScroll": {
+          "key": "d720a3af-84c3-40ee-b51c-e896fb43e75c",
+          "text": "正式出库",
+          "status": "已出库",
+          "action": "查看详情",
+          "target": "xpath=/html/body[1]/div[1]/main[1]/section[1]/section[1]/section[1]/section[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/table[1]/tbody[1]/tr[2]/td[9]/button[1]",
+          "hit": true,
+          "boxes": [
+            [
+              338,
+              506.3,
+              53,
+              15
+            ],
+            [
+              248.4,
+              506.3,
+              39.8,
+              15
+            ],
+            [
+              1135,
+              500.2,
+              67,
+              28
+            ]
+          ],
+          "delta": 0.4,
+          "row": [
+            37,
+            492.2,
+            1200,
+            45
+          ]
+        },
+        "scrollShot": "screenshots/warehouse-outbound-orders-shared-row-1280-action.png"
+      },
+      {
+        "view": [
+          390,
+          844
+        ],
+        "path": "/warehouse/outbound-orders",
+        "width": 390,
+        "routeRows": [
+          {
+            "title": "出库单",
+            "headers": [
+              "出库单",
+              "状态",
+              "模式",
+              "出库类型",
+              "来源单",
+              "客户",
+              "出库日",
+              "数量",
+              "入口"
+            ],
+            "items": [
+              {
+                "key": "d720a3af-84c3-40ee-b51c-e896fb43e75c",
+                "text": "正式出库",
+                "status": "已出库",
+                "action": "查看详情",
+                "target": "xpath=/html/body[1]/div[1]/main[1]/section[1]/section[1]/section[1]/section[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/table[1]/tbody[1]/tr[2]/td[9]/button[1]",
+                "hit": false,
+                "boxes": [
+                  [
+                    88,
+                    1109,
+                    53,
+                    15
+                  ],
+                  [
+                    -1.6,
+                    1109,
+                    39.8,
+                    15
+                  ],
+                  [
+                    885,
+                    1094.9,
+                    67,
+                    44
+                  ]
+                ],
+                "delta": 0.4,
+                "row": [
+                  -213,
+                  1086.9,
+                  1200,
+                  61
+                ]
+              }
+            ]
+          }
+        ],
+        "shot": "screenshots/warehouse-outbound-orders-shared-row-390.png",
+        "afterScroll": {
+          "key": "d720a3af-84c3-40ee-b51c-e896fb43e75c",
+          "text": "正式出库",
+          "status": "已出库",
+          "action": "查看详情",
+          "target": "xpath=/html/body[1]/div[1]/main[1]/section[1]/section[1]/section[1]/section[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]/table[1]/tbody[1]/tr[2]/td[9]/button[1]",
+          "hit": true,
+          "boxes": [
+            [
+              -542,
+              698,
+              53,
+              15
+            ],
+            [
+              -631.6,
+              698,
+              39.8,
+              15
+            ],
+            [
+              255,
+              683.9,
+              67,
+              44
+            ]
+          ],
+          "delta": 0.4,
+          "row": [
+            -843,
+            675.9,
+            1200,
+            61
+          ]
+        },
+        "scrollShot": "screenshots/warehouse-outbound-orders-shared-row-390-action.png"
+      }
+    ]
+  },
+  {
+    "route": "/warehouse/stocktakes",
+    "build": "index-yeKGSV3K.js",
+    "views": [
+      {
+        "view": [
+          1440,
+          900
+        ],
+        "path": "/warehouse/stocktakes",
+        "width": 1440,
+        "routeRows": [
+          {
+            "title": "盘点单列表",
+            "headers": [
+              "盘点单号",
+              "仓库",
+              "盘点日期",
+              "明细数",
+              "差异",
+              "状态",
+              "盘点人",
+              "审批人",
+              ""
+            ],
+            "items": [
+              {
+                "key": "baf4fb86-410e-4f0c-8d9c-7bd518f29553",
+                "text": "ST-Z5VPWB",
+                "status": "已审批",
+                "action": "查看",
+                "target": "xpath=/html/body[1]/div[1]/main[1]/section[1]/section[1]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/table[1]/tbody[1]/tr[2]/td[9]/button[1]",
+                "hit": true,
+                "boxes": [
+                  [
+                    297,
+                    314.6,
+                    75.5,
+                    15
+                  ],
+                  [
+                    935.9,
+                    311.5,
+                    50.8,
+                    22
+                  ],
+                  [
+                    1308.9,
+                    308.5,
+                    65.5,
+                    28
+                  ]
+                ],
+                "delta": 0.4,
+                "row": [
+                  281,
+                  292.5,
+                  1118,
+                  61
+                ]
+              }
+            ]
+          }
+        ],
+        "shot": "screenshots/warehouse-stocktakes-shared-row-1440.png"
+      },
+      {
+        "view": [
+          1280,
+          720
+        ],
+        "path": "/warehouse/stocktakes",
+        "width": 1280,
+        "routeRows": [
+          {
+            "title": "盘点单列表",
+            "headers": [
+              "盘点单号",
+              "仓库",
+              "盘点日期",
+              "明细数",
+              "差异",
+              "状态",
+              "盘点人",
+              "审批人",
+              ""
+            ],
+            "items": [
+              {
+                "key": "baf4fb86-410e-4f0c-8d9c-7bd518f29553",
+                "text": "ST-Z5VPWB",
+                "status": "已审批",
+                "action": "查看",
+                "target": "xpath=/html/body[1]/div[1]/main[1]/section[1]/section[1]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/table[1]/tbody[1]/tr[2]/td[9]/button[1]",
+                "hit": false,
+                "boxes": [
+                  [
+                    297,
+                    314.6,
+                    75.5,
+                    15
+                  ],
+                  [
+                    884.1,
+                    311.5,
+                    50.8,
+                    22
+                  ],
+                  [
+                    1226.9,
+                    308.5,
+                    65.5,
+                    28
+                  ]
+                ],
+                "delta": 0.4,
+                "row": [
+                  281,
+                  292.5,
+                  1027.4,
+                  61
+                ]
+              }
+            ]
+          }
+        ],
+        "shot": "screenshots/warehouse-stocktakes-shared-row-1280.png",
+        "afterScroll": {
+          "key": "baf4fb86-410e-4f0c-8d9c-7bd518f29553",
+          "text": "ST-Z5VPWB",
+          "status": "已审批",
+          "action": "查看",
+          "target": "xpath=/html/body[1]/div[1]/main[1]/section[1]/section[1]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/table[1]/tbody[1]/tr[2]/td[9]/button[1]",
+          "hit": true,
+          "boxes": [
+            [
+              227.5,
+              314.6,
+              75.5,
+              15
+            ],
+            [
+              814.6,
+              311.5,
+              50.8,
+              22
+            ],
+            [
+              1157.4,
+              308.5,
+              65.5,
+              28
+            ]
+          ],
+          "delta": 0.4,
+          "row": [
+            211.5,
+            292.5,
+            1027.4,
+            61
+          ]
+        },
+        "scrollShot": "screenshots/warehouse-stocktakes-shared-row-1280-action.png"
+      },
+      {
+        "view": [
+          390,
+          844
+        ],
+        "path": "/warehouse/stocktakes",
+        "width": 390,
+        "routeRows": [
+          {
+            "title": "盘点单列表",
+            "headers": [
+              "盘点单号",
+              "仓库",
+              "盘点日期",
+              "明细数",
+              "差异",
+              "状态",
+              "盘点人",
+              "审批人",
+              ""
+            ],
+            "items": [
+              {
+                "key": "baf4fb86-410e-4f0c-8d9c-7bd518f29553",
+                "text": "ST-Z5VPWB",
+                "status": "已审批",
+                "action": "查看",
+                "target": "xpath=/html/body[1]/div[1]/main[1]/section[1]/section[1]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/table[1]/tbody[1]/tr[2]/td[9]/button[1]",
+                "hit": false,
+                "boxes": [
+                  [
+                    -22.5,
+                    564.6,
+                    75.5,
+                    15
+                  ],
+                  [
+                    564.6,
+                    561.5,
+                    50.8,
+                    22
+                  ],
+                  [
+                    907.4,
+                    550.5,
+                    65.5,
+                    44
+                  ]
+                ],
+                "delta": 0.4,
+                "row": [
+                  -38.5,
+                  534.5,
+                  1027.4,
+                  77
+                ]
+              }
+            ]
+          }
+        ],
+        "shot": "screenshots/warehouse-stocktakes-shared-row-390.png",
+        "afterScroll": {
+          "key": "baf4fb86-410e-4f0c-8d9c-7bd518f29553",
+          "text": "ST-Z5VPWB",
+          "status": "已审批",
+          "action": "查看",
+          "target": "xpath=/html/body[1]/div[1]/main[1]/section[1]/section[1]/div[3]/div[1]/div[1]/div[1]/div[1]/div[1]/table[1]/tbody[1]/tr[2]/td[9]/button[1]",
+          "hit": true,
+          "boxes": [
+            [
+              -652.5,
+              564.6,
+              75.5,
+              15
+            ],
+            [
+              -65.4,
+              561.5,
+              50.8,
+              22
+            ],
+            [
+              277.4,
+              550.5,
+              65.5,
+              44
+            ]
+          ],
+          "delta": 0.4,
+          "row": [
+            -668.5,
+            534.5,
+            1027.4,
+            77
+          ]
+        },
+        "scrollShot": "screenshots/warehouse-stocktakes-shared-row-390-action.png"
+      }
+    ]
+  },
+  {
+    "route": "/",
+    "build": "index-yeKGSV3K.js",
+    "views": [
+      {
+        "view": [
+          1440,
+          900
+        ],
+        "path": "/",
+        "width": 1440,
+        "routeRows": []
+      },
+      {
+        "view": [
+          1280,
+          720
+        ],
+        "path": "/",
+        "width": 1280,
+        "routeRows": []
+      },
+      {
+        "view": [
+          390,
+          844
+        ],
+        "path": "/",
+        "width": 390,
+        "routeRows": []
+      }
+    ]
+  },
+  {
+    "route": "/finance",
+    "build": "index-yeKGSV3K.js",
+    "views": [
+      {
+        "view": [
+          1440,
+          900
+        ],
+        "path": "/finance",
+        "width": 1440,
+        "routeRows": []
+      },
+      {
+        "view": [
+          1280,
+          720
+        ],
+        "path": "/finance",
+        "width": 1280,
+        "routeRows": []
+      },
+      {
+        "view": [
+          390,
+          844
+        ],
+        "path": "/finance",
+        "width": 390,
+        "routeRows": []
+      }
+    ]
+  },
+  {
+    "route": "/finance/overview",
+    "build": "index-yeKGSV3K.js",
+    "views": [
+      {
+        "view": [
+          1440,
+          900
+        ],
+        "path": "/finance/overview",
+        "width": 1440,
+        "routeRows": [
+          {
+            "title": "出运利润明细",
+            "headers": [
+              "出货单",
+              "客户",
+              "状态",
+              "出货日期",
+              "计划出运",
+              "应收",
+              "应付",
+              "利润",
+              "利润率"
+            ],
+            "items": []
+          },
+          {
+            "title": "分币种汇总",
+            "headers": [
+              "币种",
+              "出货",
+              "应收",
+              "利润",
+              "利润率"
+            ],
+            "items": []
+          },
+          {
+            "title": "开票和付款状态",
+            "headers": [
+              "状态",
+              "数量",
+              "金额"
+            ],
+            "items": []
+          },
+          {
+            "title": "合作伙伴费用入口",
+            "headers": [
+              "伙伴类型",
+              "数量"
+            ],
+            "items": []
+          }
+        ]
+      },
+      {
+        "view": [
+          1280,
+          720
+        ],
+        "path": "/finance/overview",
+        "width": 1280,
+        "routeRows": [
+          {
+            "title": "出运利润明细",
+            "headers": [
+              "出货单",
+              "客户",
+              "状态",
+              "出货日期",
+              "计划出运",
+              "应收",
+              "应付",
+              "利润",
+              "利润率"
+            ],
+            "items": []
+          },
+          {
+            "title": "分币种汇总",
+            "headers": [
+              "币种",
+              "出货",
+              "应收",
+              "利润",
+              "利润率"
+            ],
+            "items": []
+          },
+          {
+            "title": "开票和付款状态",
+            "headers": [
+              "状态",
+              "数量",
+              "金额"
+            ],
+            "items": []
+          },
+          {
+            "title": "合作伙伴费用入口",
+            "headers": [
+              "伙伴类型",
+              "数量"
+            ],
+            "items": []
+          }
+        ]
+      },
+      {
+        "view": [
+          390,
+          844
+        ],
+        "path": "/finance/overview",
+        "width": 390,
+        "routeRows": [
+          {
+            "title": "出运利润明细",
+            "headers": [
+              "出货单",
+              "客户",
+              "状态",
+              "出货日期",
+              "计划出运",
+              "应收",
+              "应付",
+              "利润",
+              "利润率"
+            ],
+            "items": []
+          },
+          {
+            "title": "分币种汇总",
+            "headers": [
+              "币种",
+              "出货",
+              "应收",
+              "利润",
+              "利润率"
+            ],
+            "items": []
+          },
+          {
+            "title": "开票和付款状态",
+            "headers": [
+              "状态",
+              "数量",
+              "金额"
+            ],
+            "items": []
+          },
+          {
+            "title": "合作伙伴费用入口",
+            "headers": [
+              "伙伴类型",
+              "数量"
+            ],
+            "items": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "route": "/finance/receipts",
+    "build": "index-yeKGSV3K.js",
+    "views": [
+      {
+        "view": [
+          1440,
+          900
+        ],
+        "path": "/finance/receipts",
+        "width": 1440,
+        "routeRows": [
+          {
+            "title": "银行水单列表",
+            "headers": [
+              "水单号",
+              "状态",
+              "性质",
+              "收款日",
+              "付款人",
+              "客户",
+              "金额",
+              "未分摊"
+            ],
+            "items": []
+          },
+          {
+            "title": "应收账款查询",
+            "headers": [
+              "出口合同",
+              "客户",
+              "业务员",
+              "合同金额",
+              "已收款",
+              "应收余额",
+              "状态"
+            ],
+            "items": []
+          }
+        ]
+      },
+      {
+        "view": [
+          1280,
+          720
+        ],
+        "path": "/finance/receipts",
+        "width": 1280,
+        "routeRows": [
+          {
+            "title": "银行水单列表",
+            "headers": [
+              "水单号",
+              "状态",
+              "性质",
+              "收款日",
+              "付款人",
+              "客户",
+              "金额",
+              "未分摊"
+            ],
+            "items": []
+          },
+          {
+            "title": "应收账款查询",
+            "headers": [
+              "出口合同",
+              "客户",
+              "业务员",
+              "合同金额",
+              "已收款",
+              "应收余额",
+              "状态"
+            ],
+            "items": []
+          }
+        ]
+      },
+      {
+        "view": [
+          390,
+          844
+        ],
+        "path": "/finance/receipts",
+        "width": 390,
+        "routeRows": [
+          {
+            "title": "银行水单列表",
+            "headers": [
+              "水单号",
+              "状态",
+              "性质",
+              "收款日",
+              "付款人",
+              "客户",
+              "金额",
+              "未分摊"
+            ],
+            "items": []
+          },
+          {
+            "title": "应收账款查询",
+            "headers": [
+              "出口合同",
+              "客户",
+              "业务员",
+              "合同金额",
+              "已收款",
+              "应收余额",
+              "状态"
+            ],
+            "items": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "route": "/finance/payments",
+    "build": "index-yeKGSV3K.js",
+    "views": [
+      {
+        "view": [
+          1440,
+          900
+        ],
+        "path": "/finance/payments",
+        "width": 1440,
+        "routeRows": [
+          {
+            "title": "供应商发票列表",
+            "headers": [
+              "供应商发票",
+              "状态",
+              "供应商",
+              "采购合同",
+              "发票金额",
+              "已付",
+              "未付",
+              "超付"
+            ],
+            "items": []
+          },
+          {
+            "title": "应付账款查询",
+            "headers": [
+              "供应商发票",
+              "供应商",
+              "采购合同",
+              "发票金额",
+              "已付款",
+              "应付余额",
+              "超付",
+              "状态"
+            ],
+            "items": []
+          }
+        ]
+      },
+      {
+        "view": [
+          1280,
+          720
+        ],
+        "path": "/finance/payments",
+        "width": 1280,
+        "routeRows": [
+          {
+            "title": "供应商发票列表",
+            "headers": [
+              "供应商发票",
+              "状态",
+              "供应商",
+              "采购合同",
+              "发票金额",
+              "已付",
+              "未付",
+              "超付"
+            ],
+            "items": []
+          },
+          {
+            "title": "应付账款查询",
+            "headers": [
+              "供应商发票",
+              "供应商",
+              "采购合同",
+              "发票金额",
+              "已付款",
+              "应付余额",
+              "超付",
+              "状态"
+            ],
+            "items": []
+          }
+        ]
+      },
+      {
+        "view": [
+          390,
+          844
+        ],
+        "path": "/finance/payments",
+        "width": 390,
+        "routeRows": [
+          {
+            "title": "供应商发票列表",
+            "headers": [
+              "供应商发票",
+              "状态",
+              "供应商",
+              "采购合同",
+              "发票金额",
+              "已付",
+              "未付",
+              "超付"
+            ],
+            "items": []
+          },
+          {
+            "title": "应付账款查询",
+            "headers": [
+              "供应商发票",
+              "供应商",
+              "采购合同",
+              "发票金额",
+              "已付款",
+              "应付余额",
+              "超付",
+              "状态"
+            ],
+            "items": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "route": "/finance/fees",
+    "build": "index-yeKGSV3K.js",
+    "views": [
+      {
+        "view": [
+          1440,
+          900
+        ],
+        "path": "/finance/fees",
+        "width": 1440,
+        "routeRows": [
+          {
+            "title": "合作伙伴费用发票",
+            "headers": [
+              "费用发票",
+              "状态",
+              "合作伙伴",
+              "出运单",
+              "费用类型",
+              "发票金额",
+              "未付"
+            ],
+            "items": []
+          },
+          {
+            "title": "应付费用查询",
+            "headers": [
+              "费用发票",
+              "合作伙伴",
+              "出运单",
+              "费用类型",
+              "发票金额",
+              "已付费",
+              "应付余额",
+              "状态"
+            ],
+            "items": []
+          }
+        ]
+      },
+      {
+        "view": [
+          1280,
+          720
+        ],
+        "path": "/finance/fees",
+        "width": 1280,
+        "routeRows": [
+          {
+            "title": "合作伙伴费用发票",
+            "headers": [
+              "费用发票",
+              "状态",
+              "合作伙伴",
+              "出运单",
+              "费用类型",
+              "发票金额",
+              "未付"
+            ],
+            "items": []
+          },
+          {
+            "title": "应付费用查询",
+            "headers": [
+              "费用发票",
+              "合作伙伴",
+              "出运单",
+              "费用类型",
+              "发票金额",
+              "已付费",
+              "应付余额",
+              "状态"
+            ],
+            "items": []
+          }
+        ]
+      },
+      {
+        "view": [
+          390,
+          844
+        ],
+        "path": "/finance/fees",
+        "width": 390,
+        "routeRows": [
+          {
+            "title": "合作伙伴费用发票",
+            "headers": [
+              "费用发票",
+              "状态",
+              "合作伙伴",
+              "出运单",
+              "费用类型",
+              "发票金额",
+              "未付"
+            ],
+            "items": []
+          },
+          {
+            "title": "应付费用查询",
+            "headers": [
+              "费用发票",
+              "合作伙伴",
+              "出运单",
+              "费用类型",
+              "发票金额",
+              "已付费",
+              "应付余额",
+              "状态"
+            ],
+            "items": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "route": "/finance/tax",
+    "build": "index-yeKGSV3K.js",
+    "views": [
+      {
+        "view": [
+          1440,
+          900
+        ],
+        "path": "/finance/tax",
+        "width": 1440,
+        "routeRows": [
+          {
+            "title": "核销单列表",
+            "headers": [
+              "核销单",
+              "状态",
+              "提醒",
+              "出运单",
+              "有效期",
+              "可退税",
+              "已退税"
+            ],
+            "items": []
+          },
+          {
+            "title": "核销单使用情况查询",
+            "headers": [
+              "核销单",
+              "出运单",
+              "业务员",
+              "状态",
+              "提醒",
+              "可退税",
+              "已退税",
+              "回单号",
+              "核销编号"
+            ],
+            "items": []
+          }
+        ]
+      },
+      {
+        "view": [
+          1280,
+          720
+        ],
+        "path": "/finance/tax",
+        "width": 1280,
+        "routeRows": [
+          {
+            "title": "核销单列表",
+            "headers": [
+              "核销单",
+              "状态",
+              "提醒",
+              "出运单",
+              "有效期",
+              "可退税",
+              "已退税"
+            ],
+            "items": []
+          },
+          {
+            "title": "核销单使用情况查询",
+            "headers": [
+              "核销单",
+              "出运单",
+              "业务员",
+              "状态",
+              "提醒",
+              "可退税",
+              "已退税",
+              "回单号",
+              "核销编号"
+            ],
+            "items": []
+          }
+        ]
+      },
+      {
+        "view": [
+          390,
+          844
+        ],
+        "path": "/finance/tax",
+        "width": 390,
+        "routeRows": [
+          {
+            "title": "核销单列表",
+            "headers": [
+              "核销单",
+              "状态",
+              "提醒",
+              "出运单",
+              "有效期",
+              "可退税",
+              "已退税"
+            ],
+            "items": []
+          },
+          {
+            "title": "核销单使用情况查询",
+            "headers": [
+              "核销单",
+              "出运单",
+              "业务员",
+              "状态",
+              "提醒",
+              "可退税",
+              "已退税",
+              "回单号",
+              "核销编号"
+            ],
+            "items": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "route": "/finance/misc",
+    "build": "index-yeKGSV3K.js",
+    "views": [
+      {
+        "view": [
+          1440,
+          900
+        ],
+        "path": "/finance/misc",
+        "width": 1440,
+        "routeRows": [
+          {
+            "title": "杂费项目配置",
+            "headers": [
+              "项目编码",
+              "项目名称",
+              "分类",
+              "默认分摊",
+              "状态"
+            ],
+            "items": []
+          },
+          {
+            "title": "杂费分摊查询",
+            "headers": [
+              "分摊单号",
+              "杂费项目",
+              "分类",
+              "出运单",
+              "客户",
+              "业务员",
+              "分摊日",
+              "金额",
+              "方式"
+            ],
+            "items": []
+          }
+        ]
+      },
+      {
+        "view": [
+          1280,
+          720
+        ],
+        "path": "/finance/misc",
+        "width": 1280,
+        "routeRows": [
+          {
+            "title": "杂费项目配置",
+            "headers": [
+              "项目编码",
+              "项目名称",
+              "分类",
+              "默认分摊",
+              "状态"
+            ],
+            "items": []
+          },
+          {
+            "title": "杂费分摊查询",
+            "headers": [
+              "分摊单号",
+              "杂费项目",
+              "分类",
+              "出运单",
+              "客户",
+              "业务员",
+              "分摊日",
+              "金额",
+              "方式"
+            ],
+            "items": []
+          }
+        ]
+      },
+      {
+        "view": [
+          390,
+          844
+        ],
+        "path": "/finance/misc",
+        "width": 390,
+        "routeRows": [
+          {
+            "title": "杂费项目配置",
+            "headers": [
+              "项目编码",
+              "项目名称",
+              "分类",
+              "默认分摊",
+              "状态"
+            ],
+            "items": []
+          },
+          {
+            "title": "杂费分摊查询",
+            "headers": [
+              "分摊单号",
+              "杂费项目",
+              "分类",
+              "出运单",
+              "客户",
+              "业务员",
+              "分摊日",
+              "金额",
+              "方式"
+            ],
+            "items": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "route": "/finance/settlement",
+    "build": "index-yeKGSV3K.js",
+    "views": [
+      {
+        "view": [
+          1440,
+          900
+        ],
+        "path": "/finance/settlement",
+        "width": 1440,
+        "routeRows": [
+          {
+            "title": "财务结算列表",
+            "headers": [
+              "结算单",
+              "出运单",
+              "客户",
+              "结算日",
+              "收入",
+              "采购成本",
+              "退税",
+              "杂费",
+              "合作伙伴费",
+              "手工成本",
+              "毛利",
+              "毛利率",
+              "状态"
+            ],
+            "items": []
+          },
+          {
+            "title": "利润核算表",
+            "headers": [
+              "",
+              "结算单",
+              "出运单",
+              "客户",
+              "收入",
+              "总成本",
+              "退税",
+              "毛利",
+              "毛利率"
+            ],
+            "items": []
+          }
+        ]
+      },
+      {
+        "view": [
+          1280,
+          720
+        ],
+        "path": "/finance/settlement",
+        "width": 1280,
+        "routeRows": [
+          {
+            "title": "财务结算列表",
+            "headers": [
+              "结算单",
+              "出运单",
+              "客户",
+              "结算日",
+              "收入",
+              "采购成本",
+              "退税",
+              "杂费",
+              "合作伙伴费",
+              "手工成本",
+              "毛利",
+              "毛利率",
+              "状态"
+            ],
+            "items": []
+          },
+          {
+            "title": "利润核算表",
+            "headers": [
+              "",
+              "结算单",
+              "出运单",
+              "客户",
+              "收入",
+              "总成本",
+              "退税",
+              "毛利",
+              "毛利率"
+            ],
+            "items": []
+          }
+        ]
+      },
+      {
+        "view": [
+          390,
+          844
+        ],
+        "path": "/finance/settlement",
+        "width": 390,
+        "routeRows": [
+          {
+            "title": "财务结算列表",
+            "headers": [
+              "结算单",
+              "出运单",
+              "客户",
+              "结算日",
+              "收入",
+              "采购成本",
+              "退税",
+              "杂费",
+              "合作伙伴费",
+              "手工成本",
+              "毛利",
+              "毛利率",
+              "状态"
+            ],
+            "items": []
+          },
+          {
+            "title": "利润核算表",
+            "headers": [
+              "",
+              "结算单",
+              "出运单",
+              "客户",
+              "收入",
+              "总成本",
+              "退税",
+              "毛利",
+              "毛利率"
+            ],
+            "items": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "route": "/finance/reimbursements",
+    "build": "index-yeKGSV3K.js",
+    "views": [
+      {
+        "view": [
+          1440,
+          900
+        ],
+        "path": "/finance/reimbursements",
+        "width": 1440,
+        "routeRows": [
+          {
+            "title": "报销单列表",
+            "headers": [
+              "报销单号",
+              "申请人",
+              "部门",
+              "分类",
+              "金额",
+              "状态"
+            ],
+            "items": []
+          }
+        ]
+      },
+      {
+        "view": [
+          1280,
+          720
+        ],
+        "path": "/finance/reimbursements",
+        "width": 1280,
+        "routeRows": [
+          {
+            "title": "报销单列表",
+            "headers": [
+              "报销单号",
+              "申请人",
+              "部门",
+              "分类",
+              "金额",
+              "状态"
+            ],
+            "items": []
+          }
+        ]
+      },
+      {
+        "view": [
+          390,
+          844
+        ],
+        "path": "/finance/reimbursements",
+        "width": 390,
+        "routeRows": [
+          {
+            "title": "报销单列表",
+            "headers": [
+              "报销单号",
+              "申请人",
+              "部门",
+              "分类",
+              "金额",
+              "状态"
+            ],
+            "items": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "route": "/finance/port-data",
+    "build": "index-yeKGSV3K.js",
+    "views": [
+      {
+        "view": [
+          1440,
+          900
+        ],
+        "path": "/finance/port-data",
+        "width": 1440,
+        "routeRows": [
+          {
+            "title": "进出口报关数据查询",
+            "headers": [
+              "报关单号",
+              "回单号",
+              "进出口",
+              "商品",
+              "匹配",
+              "核销单",
+              "报关日期",
+              "金额"
+            ],
+            "items": []
+          },
+          {
+            "title": "进出口报关数据查询",
+            "headers": [
+              "批次号",
+              "来源",
+              "导入日期",
+              "记录数",
+              "状态"
+            ],
+            "items": []
+          }
+        ]
+      },
+      {
+        "view": [
+          1280,
+          720
+        ],
+        "path": "/finance/port-data",
+        "width": 1280,
+        "routeRows": [
+          {
+            "title": "进出口报关数据查询",
+            "headers": [
+              "报关单号",
+              "回单号",
+              "进出口",
+              "商品",
+              "匹配",
+              "核销单",
+              "报关日期",
+              "金额"
+            ],
+            "items": []
+          },
+          {
+            "title": "进出口报关数据查询",
+            "headers": [
+              "批次号",
+              "来源",
+              "导入日期",
+              "记录数",
+              "状态"
+            ],
+            "items": []
+          }
+        ]
+      },
+      {
+        "view": [
+          390,
+          844
+        ],
+        "path": "/finance/port-data",
+        "width": 390,
+        "routeRows": [
+          {
+            "title": "进出口报关数据查询",
+            "headers": [
+              "报关单号",
+              "回单号",
+              "进出口",
+              "商品",
+              "匹配",
+              "核销单",
+              "报关日期",
+              "金额"
+            ],
+            "items": []
+          },
+          {
+            "title": "进出口报关数据查询",
+            "headers": [
+              "批次号",
+              "来源",
+              "导入日期",
+              "记录数",
+              "状态"
+            ],
+            "items": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "route": "/finance/reports",
+    "build": "index-yeKGSV3K.js",
+    "views": [
+      {
+        "view": [
+          1440,
+          900
+        ],
+        "path": "/finance/reports",
+        "width": 1440,
+        "routeRows": [
+          {
+            "title": "财务统计报表",
+            "headers": [
+              "水单号",
+              "收款日期",
+              "付款方",
+              "分摊类型",
+              "合同号",
+              "发票号",
+              "分摊金额",
+              "下钻"
+            ],
+            "items": []
+          }
+        ]
+      },
+      {
+        "view": [
+          1280,
+          720
+        ],
+        "path": "/finance/reports",
+        "width": 1280,
+        "routeRows": [
+          {
+            "title": "财务统计报表",
+            "headers": [
+              "水单号",
+              "收款日期",
+              "付款方",
+              "分摊类型",
+              "合同号",
+              "发票号",
+              "分摊金额",
+              "下钻"
+            ],
+            "items": []
+          }
+        ]
+      },
+      {
+        "view": [
+          390,
+          844
+        ],
+        "path": "/finance/reports",
+        "width": 390,
+        "routeRows": [
+          {
+            "title": "财务统计报表",
+            "headers": [
+              "水单号",
+              "收款日期",
+              "付款方",
+              "分摊类型",
+              "合同号",
+              "发票号",
+              "分摊金额",
+              "下钻"
+            ],
+            "items": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "route": "/reporting",
+    "build": "index-yeKGSV3K.js",
+    "views": [
+      {
+        "view": [
+          1440,
+          900
+        ],
+        "path": "/reporting",
+        "width": 1440,
+        "routeRows": [
+          {
+            "title": "统计分析报表",
+            "headers": [
+              "客户",
+              "出货单",
+              "应收",
+              "利润",
+              "下钻"
+            ],
+            "items": []
+          },
+          {
+            "title": "业务员月度出货",
+            "headers": [
+              "月份",
+              "业务员",
+              "出货单",
+              "出货额"
+            ],
+            "items": []
+          },
+          {
+            "title": "合同状态金额",
+            "headers": [
+              "状态",
+              "数量",
+              "金额"
+            ],
+            "items": []
+          },
+          {
+            "title": "合同状态金额",
+            "headers": [
+              "状态",
+              "数量",
+              "金额"
+            ],
+            "items": []
+          },
+          {
+            "title": "原始单据追溯",
+            "headers": [
+              "出货单",
+              "客户",
+              "状态",
+              "出货日",
+              "应收",
+              "利润",
+              "下钻"
+            ],
+            "items": []
+          },
+          {
+            "title": "原始单据追溯",
+            "headers": [
+              "出口合同",
+              "客户",
+              "业务员",
+              "状态",
+              "金额",
+              "下钻"
+            ],
+            "items": []
+          }
+        ]
+      },
+      {
+        "view": [
+          1280,
+          720
+        ],
+        "path": "/reporting",
+        "width": 1280,
+        "routeRows": [
+          {
+            "title": "统计分析报表",
+            "headers": [
+              "客户",
+              "出货单",
+              "应收",
+              "利润",
+              "下钻"
+            ],
+            "items": []
+          },
+          {
+            "title": "业务员月度出货",
+            "headers": [
+              "月份",
+              "业务员",
+              "出货单",
+              "出货额"
+            ],
+            "items": []
+          },
+          {
+            "title": "合同状态金额",
+            "headers": [
+              "状态",
+              "数量",
+              "金额"
+            ],
+            "items": []
+          },
+          {
+            "title": "合同状态金额",
+            "headers": [
+              "状态",
+              "数量",
+              "金额"
+            ],
+            "items": []
+          },
+          {
+            "title": "原始单据追溯",
+            "headers": [
+              "出货单",
+              "客户",
+              "状态",
+              "出货日",
+              "应收",
+              "利润",
+              "下钻"
+            ],
+            "items": []
+          },
+          {
+            "title": "原始单据追溯",
+            "headers": [
+              "出口合同",
+              "客户",
+              "业务员",
+              "状态",
+              "金额",
+              "下钻"
+            ],
+            "items": []
+          }
+        ]
+      },
+      {
+        "view": [
+          390,
+          844
+        ],
+        "path": "/reporting",
+        "width": 390,
+        "routeRows": [
+          {
+            "title": "统计分析报表",
+            "headers": [
+              "客户",
+              "出货单",
+              "应收",
+              "利润",
+              "下钻"
+            ],
+            "items": []
+          },
+          {
+            "title": "业务员月度出货",
+            "headers": [
+              "月份",
+              "业务员",
+              "出货单",
+              "出货额"
+            ],
+            "items": []
+          },
+          {
+            "title": "合同状态金额",
+            "headers": [
+              "状态",
+              "数量",
+              "金额"
+            ],
+            "items": []
+          },
+          {
+            "title": "合同状态金额",
+            "headers": [
+              "状态",
+              "数量",
+              "金额"
+            ],
+            "items": []
+          },
+          {
+            "title": "原始单据追溯",
+            "headers": [
+              "出货单",
+              "客户",
+              "状态",
+              "出货日",
+              "应收",
+              "利润",
+              "下钻"
+            ],
+            "items": []
+          },
+          {
+            "title": "原始单据追溯",
+            "headers": [
+              "出口合同",
+              "客户",
+              "业务员",
+              "状态",
+              "金额",
+              "下钻"
+            ],
+            "items": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "route": "/organization/users",
+    "build": "index-yeKGSV3K.js",
+    "views": [
+      {
+        "view": [
+          1440,
+          900
+        ],
+        "path": "/organization/users",
+        "width": 1440,
+        "routeRows": []
+      },
+      {
+        "view": [
+          1280,
+          720
+        ],
+        "path": "/organization/users",
+        "width": 1280,
+        "routeRows": []
+      },
+      {
+        "view": [
+          390,
+          844
+        ],
+        "path": "/organization/users",
+        "width": 390,
+        "routeRows": []
+      }
+    ]
+  },
+  {
+    "route": "/system/mcp",
+    "build": "index-yeKGSV3K.js",
+    "views": [
+      {
+        "view": [
+          1440,
+          900
+        ],
+        "path": "/system/mcp",
+        "width": 1440,
+        "routeRows": []
+      },
+      {
+        "view": [
+          1280,
+          720
+        ],
+        "path": "/system/mcp",
+        "width": 1280,
+        "routeRows": []
+      },
+      {
+        "view": [
+          390,
+          844
+        ],
+        "path": "/system/mcp",
+        "width": 390,
+        "routeRows": []
+      }
+    ]
+  },
+  {
+    "route": "/system/audit-logs",
+    "build": "index-yeKGSV3K.js",
+    "views": [
+      {
+        "view": [
+          1440,
+          900
+        ],
+        "path": "/system/audit-logs",
+        "width": 1440,
+        "routeRows": [
+          {
+            "title": "审计日志",
+            "headers": [
+              "时间",
+              "操作人",
+              "模块",
+              "动作",
+              "单号",
+              "摘要"
+            ],
+            "items": []
+          }
+        ]
+      },
+      {
+        "view": [
+          1280,
+          720
+        ],
+        "path": "/system/audit-logs",
+        "width": 1280,
+        "routeRows": [
+          {
+            "title": "审计日志",
+            "headers": [
+              "时间",
+              "操作人",
+              "模块",
+              "动作",
+              "单号",
+              "摘要"
+            ],
+            "items": []
+          }
+        ]
+      },
+      {
+        "view": [
+          390,
+          844
+        ],
+        "path": "/system/audit-logs",
+        "width": 390,
+        "routeRows": [
+          {
+            "title": "审计日志",
+            "headers": [
+              "时间",
+              "操作人",
+              "模块",
+              "动作",
+              "单号",
+              "摘要"
+            ],
+            "items": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "route": "/workspace/todos",
+    "build": "index-yeKGSV3K.js",
+    "views": [
+      {
+        "view": [
+          1440,
+          900
+        ],
+        "path": "/workspace/todos",
+        "width": 1440,
+        "routeRows": [
+          {
+            "title": "全局待办",
+            "headers": [
+              "任务",
+              "类型",
+              "负责人",
+              "截止时间",
+              "操作"
+            ],
+            "items": []
+          }
+        ]
+      },
+      {
+        "view": [
+          1280,
+          720
+        ],
+        "path": "/workspace/todos",
+        "width": 1280,
+        "routeRows": [
+          {
+            "title": "全局待办",
+            "headers": [
+              "任务",
+              "类型",
+              "负责人",
+              "截止时间",
+              "操作"
+            ],
+            "items": []
+          }
+        ]
+      },
+      {
+        "view": [
+          390,
+          844
+        ],
+        "path": "/workspace/todos",
+        "width": 390,
+        "routeRows": [
+          {
+            "title": "全局待办",
+            "headers": [
+              "任务",
+              "类型",
+              "负责人",
+              "截止时间",
+              "操作"
+            ],
+            "items": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "route": "/workspace/schedules",
+    "build": "index-yeKGSV3K.js",
+    "views": [
+      {
+        "view": [
+          1440,
+          900
+        ],
+        "path": "/workspace/schedules",
+        "width": 1440,
+        "routeRows": []
+      },
+      {
+        "view": [
+          1280,
+          720
+        ],
+        "path": "/workspace/schedules",
+        "width": 1280,
+        "routeRows": []
+      },
+      {
+        "view": [
+          390,
+          844
+        ],
+        "path": "/workspace/schedules",
+        "width": 390,
+        "routeRows": []
+      }
+    ]
+  },
+  {
+    "route": "/workspace/notifications",
+    "build": "index-yeKGSV3K.js",
+    "views": [
+      {
+        "view": [
+          1440,
+          900
+        ],
+        "path": "/workspace/notifications",
+        "width": 1440,
+        "routeRows": []
+      },
+      {
+        "view": [
+          1280,
+          720
+        ],
+        "path": "/workspace/notifications",
+        "width": 1280,
+        "routeRows": []
+      },
+      {
+        "view": [
+          390,
+          844
+        ],
+        "path": "/workspace/notifications",
+        "width": 390,
+        "routeRows": []
+      }
+    ]
+  },
+  {
+    "route": "/workspace/announcements",
+    "build": "index-yeKGSV3K.js",
+    "views": [
+      {
+        "view": [
+          1440,
+          900
+        ],
+        "path": "/workspace/announcements",
+        "width": 1440,
+        "routeRows": []
+      },
+      {
+        "view": [
+          1280,
+          720
+        ],
+        "path": "/workspace/announcements",
+        "width": 1280,
+        "routeRows": []
+      },
+      {
+        "view": [
+          390,
+          844
+        ],
+        "path": "/workspace/announcements",
+        "width": 390,
+        "routeRows": []
+      }
+    ]
+  }
+]

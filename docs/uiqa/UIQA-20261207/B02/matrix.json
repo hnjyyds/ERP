@@ -346,12 +346,21 @@
         "id": "D02",
         "action": "按业务名称或编号选择关联资料",
         "expected": "无需用户手填内部ID；名称、规格、单位等正确带出；不能把仅显示选择器当作回填已验证",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "continuation/warehouse-location-reverify.json",
-          "continuation/remote-select-error-reverify.json"
+          "continuation/remote-select-error-reverify.json",
+          "../../UIQA-20261215/followup-500/逐项执行台账.md",
+          "../../UIQA-20261215/followup-500/screenshots/quality-inspections-relation-selected-1440-0.png",
+          "../../UIQA-20261215/followup-500/screenshots/quality-inspections-relation-selected-1280-0.png",
+          "../../UIQA-20261215/followup-500/screenshots/quality-inspections-relation-selected-390-0.png",
+          "../../UIQA-20261215/followup-500/screenshots/quality-inspections-relation-selected-1440-1.png",
+          "../../UIQA-20261215/followup-500/screenshots/quality-inspections-relation-selected-1280-1.png",
+          "../../UIQA-20261215/followup-500/screenshots/quality-inspections-relation-selected-390-1.png",
+          "../../UIQA-20261215/followup-500/screenshots/quality-inspections-create-1440.png",
+          "../../UIQA-20261215/followup-500/screenshots/quality-inspections-create-1280.png"
         ],
-        "reason": "主流程关联选择和清空已部分验证；其余关联对象组合缺样本或尚未逐项操作。"
+        "reason": "2026-12-15 剩余规范续验。三档选择现有采购合同 PC-HR36RU，回填合同号和供应商名称。另选任务负责人，回显对应姓名、账号与部门。关闭草稿。"
       },
       {
         "id": "D03",
@@ -368,17 +377,81 @@
         "id": "D04",
         "action": "在已授权范围内留空必填后触发校验",
         "expected": "星号明确，字段旁错误常驻，红框及aria-invalid匹配，焦点到错误字段；toast不能作为唯一反馈",
-        "result": "未测",
-        "evidence": [],
-        "reason": "未授权真实保存/审批等提交；未以单测代替业务写入验证。只读筛选的其他校验场景仍待补测"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261215/followup-500/逐项执行台账.md",
+          "../../UIQA-20261215/followup-500/screenshots/quality-inspections-invalid-draft-1440-initial.png",
+          "../../UIQA-20261215/followup-500/screenshots/quality-inspections-invalid-draft-1280-initial.png",
+          "../../UIQA-20261215/followup-500/screenshots/quality-inspections-invalid-draft-390-initial.png",
+          "../../UIQA-20261215/followup-500/screenshots/quality-inspections-invalid-draft-1440-persistent.png",
+          "../../UIQA-20261215/followup-500/screenshots/quality-inspections-invalid-draft-1280-persistent.png",
+          "../../UIQA-20261215/followup-500/screenshots/quality-inspections-invalid-draft-390-persistent.png",
+          "../../UIQA-20261215/followup-500/screenshots/quality-inspections-invalid-draft-1440-corrected.png",
+          "../../UIQA-20261215/followup-500/screenshots/quality-inspections-invalid-draft-1280-corrected.png",
+          "../../UIQA-20261215/followup-500/复验/复验报告.md",
+          "../../UIQA-20261215/followup-500/复验/screenshots/quality-inspections-invalid-draft-1440-initial.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/quality-inspections-invalid-draft-1440-persistent.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/quality-inspections-invalid-draft-1440-refocused.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/quality-inspections-invalid-draft-1440-corrected.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/quality-inspections-invalid-draft-1280-initial.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/quality-inspections-invalid-draft-1280-persistent.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/quality-inspections-invalid-draft-1280-refocused.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/quality-inspections-invalid-draft-1280-corrected.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/quality-inspections-invalid-draft-390-initial.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/quality-inspections-invalid-draft-390-persistent.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/quality-inspections-invalid-draft-390-refocused.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/quality-inspections-invalid-draft-390-corrected.png"
+        ],
+        "reason": "复验通过。采购合同下拉在触发、移焦、回焦均保留红框和字段提示。选择已有合同后解除错误。 原失败记录保留在本轮原始执行台账。",
+        "defect_id": "Q1207-58",
+        "defect_retest": {
+          "id": "Q1207-58",
+          "result": "通过",
+          "date": "2026-12-15",
+          "build": "index-DZnz6Nwi.js",
+          "scope": "原失败路径，三档 CSS 视口",
+          "report": "../../UIQA-20261215/followup-500/复验/复验报告.md#q1207-58"
+        }
       },
       {
         "id": "D05",
         "action": "触发错误后等待toast消失、移焦、补填",
         "expected": "未修正的字段仍有错误；聚焦蓝框不能覆盖错误色；补填后错误正确清除",
-        "result": "未测",
-        "evidence": [],
-        "reason": "未授权真实保存/审批等提交；未以单测代替业务写入验证。只读筛选的其他校验场景仍待补测"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261215/followup-500/逐项执行台账.md",
+          "../../UIQA-20261215/followup-500/screenshots/quality-inspections-invalid-draft-1440-initial.png",
+          "../../UIQA-20261215/followup-500/screenshots/quality-inspections-invalid-draft-1280-initial.png",
+          "../../UIQA-20261215/followup-500/screenshots/quality-inspections-invalid-draft-390-initial.png",
+          "../../UIQA-20261215/followup-500/screenshots/quality-inspections-invalid-draft-1440-persistent.png",
+          "../../UIQA-20261215/followup-500/screenshots/quality-inspections-invalid-draft-1280-persistent.png",
+          "../../UIQA-20261215/followup-500/screenshots/quality-inspections-invalid-draft-390-persistent.png",
+          "../../UIQA-20261215/followup-500/screenshots/quality-inspections-invalid-draft-1440-corrected.png",
+          "../../UIQA-20261215/followup-500/screenshots/quality-inspections-invalid-draft-1280-corrected.png",
+          "../../UIQA-20261215/followup-500/复验/复验报告.md",
+          "../../UIQA-20261215/followup-500/复验/screenshots/quality-inspections-invalid-draft-1440-initial.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/quality-inspections-invalid-draft-1440-persistent.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/quality-inspections-invalid-draft-1440-refocused.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/quality-inspections-invalid-draft-1440-corrected.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/quality-inspections-invalid-draft-1280-initial.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/quality-inspections-invalid-draft-1280-persistent.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/quality-inspections-invalid-draft-1280-refocused.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/quality-inspections-invalid-draft-1280-corrected.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/quality-inspections-invalid-draft-390-initial.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/quality-inspections-invalid-draft-390-persistent.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/quality-inspections-invalid-draft-390-refocused.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/quality-inspections-invalid-draft-390-corrected.png"
+        ],
+        "reason": "复验通过。采购合同下拉在触发、移焦、回焦均保留红框和字段提示。选择已有合同后解除错误。 原失败记录保留在本轮原始执行台账。",
+        "defect_id": "Q1207-58",
+        "defect_retest": {
+          "id": "Q1207-58",
+          "result": "通过",
+          "date": "2026-12-15",
+          "build": "index-DZnz6Nwi.js",
+          "scope": "原失败路径，三档 CSS 视口",
+          "report": "../../UIQA-20261215/followup-500/复验/复验报告.md#q1207-58"
+        }
       },
       {
         "id": "D06",
@@ -1804,12 +1877,21 @@
         "id": "F04",
         "action": "查看异常数据展示",
         "expected": "超额/负值等异常得到一致解释；不在一处显示负数、另一处截成0。不得为了测试再次制造异常账务",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "continuation/detail-consistency.json",
-          "continuation/sample-original-record.json"
+          "continuation/sample-original-record.json",
+          "../../UIQA-20261215/followup-500/逐项执行台账.md",
+          "../../UIQA-20261215/followup-500/screenshots/purchase-followup-list-1440.png",
+          "../../UIQA-20261215/followup-500/screenshots/purchase-followup-list-1280.png",
+          "../../UIQA-20261215/followup-500/screenshots/purchase-followup-list-390.png",
+          "../../UIQA-20261215/followup-500/screenshots/purchase-followup-detail-0-1440.png",
+          "../../UIQA-20261215/followup-500/screenshots/purchase-followup-detail-0-1280.png",
+          "../../UIQA-20261215/followup-500/screenshots/purchase-followup-detail-0-390.png",
+          "../../UIQA-20261215/followup-500/screenshots/purchase-followup-visual-1440.png",
+          "../../UIQA-20261215/followup-500/screenshots/purchase-followup-visual-1280.png"
         ],
-        "reason": "已有记录的状态/数量已核对：100−21−20=59，样品 3−1=2；其他记录状态、口径与授权闭环尚未完整覆盖"
+        "reason": "2026-12-15 剩余规范续验。三档比对 PC-HR36RU 的逾期列表统计、详情节点及预警栏。依照本地日期核算为 确认样提交日期逾期 30 天、大货样提交日期逾期 26 天、出库日期逾期 8 天，共 3 条。"
       },
       {
         "id": "F05",
@@ -1884,15 +1966,24 @@
         "id": "G04",
         "action": "共享CSS/组件修复后检查使用页面",
         "expected": "先列出已知使用页；每个受影响布局至少验证一次，覆盖列表、详情、弹窗和移动端，不从单页通过推断全站",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "../全站表格对齐复验.md",
           "continuation/business-filters-reverify.json",
           "continuation/clear-hitbox-final.json",
           "continuation/help-layout-reverify.json",
-          "../../UIQA-20261209/table-readonly.json"
+          "../../UIQA-20261209/table-readonly.json",
+          "../../UIQA-20261215/followup-500/逐项执行台账.md",
+          "../../UIQA-20261215/followup-500/screenshots/purchase-followup-shared-row-390-action.png",
+          "../../UIQA-20261215/followup-500/screenshots/purchase-followup-shared-row-1440.png",
+          "../../UIQA-20261215/followup-500/screenshots/purchase-followup-shared-row-1280.png",
+          "../../UIQA-20261215/followup-500/screenshots/purchase-followup-shared-row-390.png",
+          "../../UIQA-20261215/followup-500/screenshots/purchase-followup-detail-0-1440.png",
+          "../../UIQA-20261215/followup-500/screenshots/purchase-followup-detail-0-1280.png",
+          "../../UIQA-20261215/followup-500/screenshots/purchase-followup-detail-0-390.png",
+          "../../UIQA-20261215/followup-500/screenshots/purchase-followup-create-1440.png"
         ],
-        "reason": "主列表当前数据的三档对齐/列宽/首末列与当页末行滚动已核验；详情、表单及其余控件/状态未完整覆盖，保留整项未测。",
+        "reason": "2026-12-15 剩余规范续验。三档实测 3 个列表行中的普通文字、状态、操作按钮，垂直中心差最大为 0.4px。打开原详情核对布局，并核对适用主表单的容器内边距。",
         "verified_scenarios_20261209": {
           "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
           "result": "通过",
@@ -2256,13 +2347,41 @@
         "id": "D03",
         "action": "切换关联对象、清空选择",
         "expected": "旧对象的派生字段随之更新或清空；不会留下上一客户/商品的资料",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "continuation/warehouse-location-reverify.json",
           "continuation/remote-select-error-reverify.json",
-          "continuation/sample-form-links.json"
+          "continuation/sample-form-links.json",
+          "../../UIQA-20261215/followup-500/逐项执行台账.md",
+          "../../UIQA-20261215/followup-500/screenshots/sample-records-product-cleared-1440.png",
+          "../../UIQA-20261215/followup-500/screenshots/sample-records-product-second-1440.png",
+          "../../UIQA-20261215/followup-500/screenshots/sample-records-product-cleared-1280.png",
+          "../../UIQA-20261215/followup-500/screenshots/sample-records-product-second-1280.png",
+          "../../UIQA-20261215/followup-500/screenshots/sample-records-product-mobile-cleared.png",
+          "../../UIQA-20261215/followup-500/screenshots/sample-records-product-mobile-cleared-unit.png",
+          "../../UIQA-20261215/followup-500/screenshots/sample-records-product-mobile-second.png",
+          "../../UIQA-20261215/followup-500/screenshots/sample-records-create-1440.png",
+          "../../UIQA-20261215/followup-500/复验/复验报告.md",
+          "../../UIQA-20261215/followup-500/复验/screenshots/sample-records-retest-1440-select.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/sample-records-retest-1440-clear.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/sample-records-retest-1440-manual.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/sample-records-retest-1280-select.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/sample-records-retest-1280-clear.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/sample-records-retest-1280-manual.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/sample-records-retest-390-select.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/sample-records-retest-390-clear.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/sample-records-retest-390-manual.png"
         ],
-        "reason": "样品登记/打样/寄样主表单的产品、客户、供应商或样品/报价 A/B 与清空已在桌面操作；其他编辑/处理表单状态及手机同路径尚未全覆盖。"
+        "reason": "复验通过。自动回填在切换、清空关联时按当前资料更新或清除，手工覆盖值保留。 原失败记录保留在本轮原始执行台账。",
+        "defect_id": "Q1207-57",
+        "defect_retest": {
+          "id": "Q1207-57",
+          "result": "通过",
+          "date": "2026-12-15",
+          "build": "index-DZnz6Nwi.js",
+          "scope": "原失败路径，三档 CSS 视口",
+          "report": "../../UIQA-20261215/followup-500/复验/复验报告.md#q1207-57"
+        }
       },
       {
         "id": "D04",
@@ -2424,12 +2543,21 @@
         "id": "F03",
         "action": "用页面现有金额核算比例、单位和舍入",
         "expected": "比例只转换一次；百分号、币种和小数位正确；不同币种不无说明相加",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "continuation/detail-consistency.json",
-          "continuation/sample-original-record.json"
+          "continuation/sample-original-record.json",
+          "../../UIQA-20261215/followup-500/逐项执行台账.md",
+          "../../UIQA-20261215/followup-500/screenshots/sample-records-list-1440.png",
+          "../../UIQA-20261215/followup-500/screenshots/sample-records-list-1280.png",
+          "../../UIQA-20261215/followup-500/screenshots/sample-records-list-390.png",
+          "../../UIQA-20261215/followup-500/screenshots/sample-records-detail-0-1440.png",
+          "../../UIQA-20261215/followup-500/screenshots/sample-records-detail-0-1280.png",
+          "../../UIQA-20261215/followup-500/screenshots/sample-records-detail-0-390.png",
+          "../../UIQA-20261215/followup-500/screenshots/sample-records-detail-1-1440.png",
+          "../../UIQA-20261215/followup-500/screenshots/sample-records-detail-1-1280.png"
         ],
-        "reason": "已有记录的状态/数量已核对：100−21−20=59，样品 3−1=2；其他记录状态、口径与授权闭环尚未完整覆盖"
+        "reason": "2026-12-15 剩余规范续验。三档核对收样减寄样的留样口径，逐条为 SM-D45XDB 3−0=3 pcs、SM-ZB334N 3−1=2 pcs。合计 5 pcs，与同页留样汇总一致。"
       },
       {
         "id": "F04",
@@ -2876,13 +3004,41 @@
         "id": "D03",
         "action": "切换关联对象、清空选择",
         "expected": "旧对象的派生字段随之更新或清空；不会留下上一客户/商品的资料",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "continuation/warehouse-location-reverify.json",
           "continuation/remote-select-error-reverify.json",
-          "continuation/sample-form-links.json"
+          "continuation/sample-form-links.json",
+          "../../UIQA-20261215/followup-500/逐项执行台账.md",
+          "../../UIQA-20261215/followup-500/screenshots/sample-requests-quotation-cleared-1440.png",
+          "../../UIQA-20261215/followup-500/screenshots/sample-requests-quotation-linked-1440.png",
+          "../../UIQA-20261215/followup-500/screenshots/sample-requests-quotation-cleared-1280.png",
+          "../../UIQA-20261215/followup-500/screenshots/sample-requests-quotation-linked-1280.png",
+          "../../UIQA-20261215/followup-500/screenshots/sample-requests-quotation-cleared-390.png",
+          "../../UIQA-20261215/followup-500/screenshots/sample-requests-quotation-linked-390.png",
+          "../../UIQA-20261215/followup-500/screenshots/sample-requests-product-cleared-1440.png",
+          "../../UIQA-20261215/followup-500/screenshots/sample-requests-product-cleared-1280.png",
+          "../../UIQA-20261215/followup-500/复验/复验报告.md",
+          "../../UIQA-20261215/followup-500/复验/screenshots/sample-requests-retest-1440-select.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/sample-requests-retest-1440-clear.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/sample-requests-retest-1440-manual.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/sample-requests-retest-1280-select.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/sample-requests-retest-1280-clear.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/sample-requests-retest-1280-manual.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/sample-requests-retest-390-select.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/sample-requests-retest-390-clear.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/sample-requests-retest-390-manual.png"
         ],
-        "reason": "样品登记/打样/寄样主表单的产品、客户、供应商或样品/报价 A/B 与清空已在桌面操作；其他编辑/处理表单状态及手机同路径尚未全覆盖。"
+        "reason": "复验通过。自动回填在切换、清空关联时按当前资料更新或清除，手工覆盖值保留。 原失败记录保留在本轮原始执行台账。",
+        "defect_id": "Q1207-57",
+        "defect_retest": {
+          "id": "Q1207-57",
+          "result": "通过",
+          "date": "2026-12-15",
+          "build": "index-DZnz6Nwi.js",
+          "scope": "原失败路径，三档 CSS 视口",
+          "report": "../../UIQA-20261215/followup-500/复验/复验报告.md#q1207-57"
+        }
       },
       {
         "id": "D04",
@@ -3131,15 +3287,24 @@
         "id": "G04",
         "action": "共享CSS/组件修复后检查使用页面",
         "expected": "先列出已知使用页；每个受影响布局至少验证一次，覆盖列表、详情、弹窗和移动端，不从单页通过推断全站",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "../全站表格对齐复验.md",
           "continuation/business-filters-reverify.json",
           "continuation/clear-hitbox-final.json",
           "continuation/help-layout-reverify.json",
-          "../../UIQA-20261209/table-readonly.json"
+          "../../UIQA-20261209/table-readonly.json",
+          "../../UIQA-20261215/followup-500/逐项执行台账.md",
+          "../../UIQA-20261215/followup-500/screenshots/sample-requests-shared-row-1280-action.png",
+          "../../UIQA-20261215/followup-500/screenshots/sample-requests-shared-row-390-action.png",
+          "../../UIQA-20261215/followup-500/screenshots/sample-requests-shared-row-1440.png",
+          "../../UIQA-20261215/followup-500/screenshots/sample-requests-shared-row-1280.png",
+          "../../UIQA-20261215/followup-500/screenshots/sample-requests-shared-row-390.png",
+          "../../UIQA-20261215/followup-500/screenshots/sample-requests-detail-0-1440.png",
+          "../../UIQA-20261215/followup-500/screenshots/sample-requests-detail-0-1280.png",
+          "../../UIQA-20261215/followup-500/screenshots/sample-requests-detail-0-390.png"
         ],
-        "reason": "主列表当前数据的三档对齐/列宽/首末列与当页末行滚动已核验；详情、表单及其余控件/状态未完整覆盖，保留整项未测。",
+        "reason": "2026-12-15 剩余规范续验。三档实测 3 个列表行中的普通文字、状态、操作按钮，垂直中心差最大为 0.4px。打开原详情核对布局，并核对适用主表单的容器内边距。",
         "verified_scenarios_20261209": {
           "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
           "result": "通过",
@@ -3516,13 +3681,22 @@
         "id": "D03",
         "action": "切换关联对象、清空选择",
         "expected": "旧对象的派生字段随之更新或清空；不会留下上一客户/商品的资料",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "continuation/warehouse-location-reverify.json",
           "continuation/remote-select-error-reverify.json",
-          "continuation/sample-form-links.json"
+          "continuation/sample-form-links.json",
+          "../../UIQA-20261215/followup-500/逐项执行台账.md",
+          "../../UIQA-20261215/followup-500/screenshots/sample-deliveries-relation-switched-1440-1.png",
+          "../../UIQA-20261215/followup-500/screenshots/sample-deliveries-relation-switched-1280-1.png",
+          "../../UIQA-20261215/followup-500/screenshots/sample-deliveries-relation-switched-390-1.png",
+          "../../UIQA-20261215/followup-500/screenshots/sample-deliveries-relation-cleared-1440-1.png",
+          "../../UIQA-20261215/followup-500/screenshots/sample-deliveries-relation-cleared-1280-1.png",
+          "../../UIQA-20261215/followup-500/screenshots/sample-deliveries-relation-cleared-390-1.png",
+          "../../UIQA-20261215/followup-500/screenshots/sample-deliveries-quotation-cleared-1440.png",
+          "../../UIQA-20261215/followup-500/screenshots/sample-deliveries-quotation-cleared-1280.png"
         ],
-        "reason": "样品登记/打样/寄样主表单的产品、客户、供应商或样品/报价 A/B 与清空已在桌面操作；其他编辑/处理表单状态及手机同路径尚未全覆盖。"
+        "reason": "2026-12-15 剩余规范续验。三档切换两个样品并清空。样品编号及分类更新，清空后旧样品和产品字段归空。客户和报价关联也已切换或清空，最后退出草稿。"
       },
       {
         "id": "D04",
@@ -3803,15 +3977,24 @@
         "id": "G04",
         "action": "共享CSS/组件修复后检查使用页面",
         "expected": "先列出已知使用页；每个受影响布局至少验证一次，覆盖列表、详情、弹窗和移动端，不从单页通过推断全站",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "../全站表格对齐复验.md",
           "continuation/business-filters-reverify.json",
           "continuation/clear-hitbox-final.json",
           "continuation/help-layout-reverify.json",
-          "../../UIQA-20261209/table-readonly.json"
+          "../../UIQA-20261209/table-readonly.json",
+          "../../UIQA-20261215/followup-500/逐项执行台账.md",
+          "../../UIQA-20261215/followup-500/screenshots/sample-deliveries-shared-row-1280-action.png",
+          "../../UIQA-20261215/followup-500/screenshots/sample-deliveries-shared-row-390-action.png",
+          "../../UIQA-20261215/followup-500/screenshots/sample-deliveries-shared-row-1440.png",
+          "../../UIQA-20261215/followup-500/screenshots/sample-deliveries-shared-row-1280.png",
+          "../../UIQA-20261215/followup-500/screenshots/sample-deliveries-shared-row-390.png",
+          "../../UIQA-20261215/followup-500/screenshots/sample-deliveries-detail-0-1440.png",
+          "../../UIQA-20261215/followup-500/screenshots/sample-deliveries-detail-0-1280.png",
+          "../../UIQA-20261215/followup-500/screenshots/sample-deliveries-detail-0-390.png"
         ],
-        "reason": "主列表当前数据的三档对齐/列宽/首末列与当页末行滚动已核验；详情、表单及其余控件/状态未完整覆盖，保留整项未测。",
+        "reason": "2026-12-15 剩余规范续验。三档实测 3 个列表行中的普通文字、状态、操作按钮，垂直中心差最大为 0.4px。打开原详情核对布局，并核对适用主表单的容器内边距。",
         "verified_scenarios_20261209": {
           "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
           "result": "通过",
@@ -4362,12 +4545,19 @@
         "id": "F03",
         "action": "用页面现有金额核算比例、单位和舍入",
         "expected": "比例只转换一次；百分号、币种和小数位正确；不同币种不无说明相加",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "continuation/detail-consistency.json",
-          "continuation/sample-original-record.json"
+          "continuation/sample-original-record.json",
+          "../../UIQA-20261215/followup-500/逐项执行台账.md",
+          "../../UIQA-20261215/followup-500/screenshots/warehouse-inbound-orders-list-1440.png",
+          "../../UIQA-20261215/followup-500/screenshots/warehouse-inbound-orders-list-1280.png",
+          "../../UIQA-20261215/followup-500/screenshots/warehouse-inbound-orders-list-390.png",
+          "../../UIQA-20261215/followup-500/screenshots/warehouse-inbound-orders-detail-0-1440.png",
+          "../../UIQA-20261215/followup-500/screenshots/warehouse-inbound-orders-detail-0-1280.png",
+          "../../UIQA-20261215/followup-500/screenshots/warehouse-inbound-orders-detail-0-390.png"
         ],
-        "reason": "已有记录的状态/数量已核对：100−21−20=59，样品 3−1=2；其他记录状态、口径与授权闭环尚未完整覆盖"
+        "reason": "2026-12-15 剩余规范续验。三档打开 XP-IN-MVU9CU，逐条对照业务单据商品数量和该单据的库存流水。两处同单位数量一致，为 100 pcs。库存余额按库存搜索条件独立展示。"
       },
       {
         "id": "F04",
@@ -4453,15 +4643,24 @@
         "id": "G04",
         "action": "共享CSS/组件修复后检查使用页面",
         "expected": "先列出已知使用页；每个受影响布局至少验证一次，覆盖列表、详情、弹窗和移动端，不从单页通过推断全站",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "../全站表格对齐复验.md",
           "continuation/business-filters-reverify.json",
           "continuation/clear-hitbox-final.json",
           "continuation/help-layout-reverify.json",
-          "../../UIQA-20261209/table-readonly.json"
+          "../../UIQA-20261209/table-readonly.json",
+          "../../UIQA-20261215/followup-500/逐项执行台账.md",
+          "../../UIQA-20261215/followup-500/screenshots/warehouse-inbound-orders-shared-row-1440-action.png",
+          "../../UIQA-20261215/followup-500/screenshots/warehouse-inbound-orders-shared-row-1280-action.png",
+          "../../UIQA-20261215/followup-500/screenshots/warehouse-inbound-orders-shared-row-390-action.png",
+          "../../UIQA-20261215/followup-500/screenshots/warehouse-inbound-orders-shared-row-1440.png",
+          "../../UIQA-20261215/followup-500/screenshots/warehouse-inbound-orders-shared-row-1280.png",
+          "../../UIQA-20261215/followup-500/screenshots/warehouse-inbound-orders-shared-row-390.png",
+          "../../UIQA-20261215/followup-500/screenshots/warehouse-inbound-orders-detail-0-1440.png",
+          "../../UIQA-20261215/followup-500/screenshots/warehouse-inbound-orders-detail-0-1280.png"
         ],
-        "reason": "主列表当前数据的三档对齐/列宽/首末列与当页末行滚动已核验；详情、表单及其余控件/状态未完整覆盖，保留整项未测。",
+        "reason": "2026-12-15 剩余规范续验。三档实测 3 个列表行中的普通文字、状态、操作按钮，垂直中心差最大为 0.4px。打开原详情核对布局，并核对适用主表单的容器内边距。",
         "verified_scenarios_20261209": {
           "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
           "result": "通过",
@@ -5018,12 +5217,19 @@
         "id": "F03",
         "action": "用页面现有金额核算比例、单位和舍入",
         "expected": "比例只转换一次；百分号、币种和小数位正确；不同币种不无说明相加",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "continuation/detail-consistency.json",
-          "continuation/sample-original-record.json"
+          "continuation/sample-original-record.json",
+          "../../UIQA-20261215/followup-500/逐项执行台账.md",
+          "../../UIQA-20261215/followup-500/screenshots/warehouse-inbound-plans-list-1440.png",
+          "../../UIQA-20261215/followup-500/screenshots/warehouse-inbound-plans-list-1280.png",
+          "../../UIQA-20261215/followup-500/screenshots/warehouse-inbound-plans-list-390.png",
+          "../../UIQA-20261215/followup-500/screenshots/warehouse-inbound-plans-detail-0-1440.png",
+          "../../UIQA-20261215/followup-500/screenshots/warehouse-inbound-plans-detail-0-1280.png",
+          "../../UIQA-20261215/followup-500/screenshots/warehouse-inbound-plans-detail-0-390.png"
         ],
-        "reason": "已有记录的状态/数量已核对：100−21−20=59，样品 3−1=2；其他记录状态、口径与授权闭环尚未完整覆盖"
+        "reason": "2026-12-15 剩余规范续验。三档核对已关闭计划 IP-PC-HR36RU。计划 100 pcs，已入库 100 pcs，剩余 0.00。列表数量及汇总与此明细一致。"
       },
       {
         "id": "F04",
@@ -5108,15 +5314,24 @@
         "id": "G04",
         "action": "共享CSS/组件修复后检查使用页面",
         "expected": "先列出已知使用页；每个受影响布局至少验证一次，覆盖列表、详情、弹窗和移动端，不从单页通过推断全站",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "../全站表格对齐复验.md",
           "continuation/business-filters-reverify.json",
           "continuation/clear-hitbox-final.json",
           "continuation/help-layout-reverify.json",
-          "../../UIQA-20261209/table-readonly.json"
+          "../../UIQA-20261209/table-readonly.json",
+          "../../UIQA-20261215/followup-500/逐项执行台账.md",
+          "../../UIQA-20261215/followup-500/screenshots/warehouse-inbound-plans-shared-row-1280-action.png",
+          "../../UIQA-20261215/followup-500/screenshots/warehouse-inbound-plans-shared-row-390-action.png",
+          "../../UIQA-20261215/followup-500/screenshots/warehouse-inbound-plans-shared-row-1440.png",
+          "../../UIQA-20261215/followup-500/screenshots/warehouse-inbound-plans-shared-row-1280.png",
+          "../../UIQA-20261215/followup-500/screenshots/warehouse-inbound-plans-shared-row-390.png",
+          "../../UIQA-20261215/followup-500/screenshots/warehouse-inbound-plans-detail-0-1440.png",
+          "../../UIQA-20261215/followup-500/screenshots/warehouse-inbound-plans-detail-0-1280.png",
+          "../../UIQA-20261215/followup-500/screenshots/warehouse-inbound-plans-detail-0-390.png"
         ],
-        "reason": "主列表当前数据的三档对齐/列宽/首末列与当页末行滚动已核验；详情、表单及其余控件/状态未完整覆盖，保留整项未测。",
+        "reason": "2026-12-15 剩余规范续验。三档实测 3 个列表行中的普通文字、状态、操作按钮，垂直中心差最大为 0.4px。打开原详情核对布局，并核对适用主表单的容器内边距。",
         "verified_scenarios_20261209": {
           "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
           "result": "通过",
@@ -5698,12 +5913,19 @@
         "id": "F03",
         "action": "用页面现有金额核算比例、单位和舍入",
         "expected": "比例只转换一次；百分号、币种和小数位正确；不同币种不无说明相加",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "continuation/detail-consistency.json",
-          "continuation/sample-original-record.json"
+          "continuation/sample-original-record.json",
+          "../../UIQA-20261215/followup-500/逐项执行台账.md",
+          "../../UIQA-20261215/followup-500/screenshots/warehouse-outbound-plans-list-1440.png",
+          "../../UIQA-20261215/followup-500/screenshots/warehouse-outbound-plans-list-1280.png",
+          "../../UIQA-20261215/followup-500/screenshots/warehouse-outbound-plans-list-390.png",
+          "../../UIQA-20261215/followup-500/screenshots/warehouse-outbound-plans-detail-0-1440.png",
+          "../../UIQA-20261215/followup-500/screenshots/warehouse-outbound-plans-detail-0-1280.png",
+          "../../UIQA-20261215/followup-500/screenshots/warehouse-outbound-plans-detail-0-390.png"
         ],
-        "reason": "已有记录的状态/数量已核对：100−21−20=59，样品 3−1=2；其他记录状态、口径与授权闭环尚未完整覆盖"
+        "reason": "2026-12-15 剩余规范续验。三档核对已关闭计划 OP-SP-DAEPEG。计划 20 pcs，已出库 20 pcs，剩余 0.00。列表数量及汇总与此明细一致。"
       },
       {
         "id": "F04",
@@ -5788,15 +6010,24 @@
         "id": "G04",
         "action": "共享CSS/组件修复后检查使用页面",
         "expected": "先列出已知使用页；每个受影响布局至少验证一次，覆盖列表、详情、弹窗和移动端，不从单页通过推断全站",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "../全站表格对齐复验.md",
           "continuation/business-filters-reverify.json",
           "continuation/clear-hitbox-final.json",
           "continuation/help-layout-reverify.json",
-          "../../UIQA-20261209/table-readonly.json"
+          "../../UIQA-20261209/table-readonly.json",
+          "../../UIQA-20261215/followup-500/逐项执行台账.md",
+          "../../UIQA-20261215/followup-500/screenshots/warehouse-outbound-plans-shared-row-1280-action.png",
+          "../../UIQA-20261215/followup-500/screenshots/warehouse-outbound-plans-shared-row-390-action.png",
+          "../../UIQA-20261215/followup-500/screenshots/warehouse-outbound-plans-shared-row-1440.png",
+          "../../UIQA-20261215/followup-500/screenshots/warehouse-outbound-plans-shared-row-1280.png",
+          "../../UIQA-20261215/followup-500/screenshots/warehouse-outbound-plans-shared-row-390.png",
+          "../../UIQA-20261215/followup-500/screenshots/warehouse-outbound-plans-detail-0-1440.png",
+          "../../UIQA-20261215/followup-500/screenshots/warehouse-outbound-plans-detail-0-1280.png",
+          "../../UIQA-20261215/followup-500/screenshots/warehouse-outbound-plans-detail-0-390.png"
         ],
-        "reason": "主列表当前数据的三档对齐/列宽/首末列与当页末行滚动已核验；详情、表单及其余控件/状态未完整覆盖，保留整项未测。",
+        "reason": "2026-12-15 剩余规范续验。三档实测 3 个列表行中的普通文字、状态、操作按钮，垂直中心差最大为 0.4px。打开原详情核对布局，并核对适用主表单的容器内边距。",
         "verified_scenarios_20261209": {
           "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
           "result": "通过",
@@ -6170,17 +6401,81 @@
         "id": "D04",
         "action": "在已授权范围内留空必填后触发校验",
         "expected": "星号明确，字段旁错误常驻，红框及aria-invalid匹配，焦点到错误字段；toast不能作为唯一反馈",
-        "result": "未测",
-        "evidence": [],
-        "reason": "未授权真实保存/审批等提交；未以单测代替业务写入验证。只读筛选的其他校验场景仍待补测"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261215/followup-500/逐项执行台账.md",
+          "../../UIQA-20261215/followup-500/screenshots/warehouse-outbound-orders-invalid-draft-1440-initial.png",
+          "../../UIQA-20261215/followup-500/screenshots/warehouse-outbound-orders-invalid-draft-1280-initial.png",
+          "../../UIQA-20261215/followup-500/screenshots/warehouse-outbound-orders-invalid-draft-390-initial.png",
+          "../../UIQA-20261215/followup-500/screenshots/warehouse-outbound-orders-invalid-draft-1440-persistent.png",
+          "../../UIQA-20261215/followup-500/screenshots/warehouse-outbound-orders-invalid-draft-1280-persistent.png",
+          "../../UIQA-20261215/followup-500/screenshots/warehouse-outbound-orders-invalid-draft-390-persistent.png",
+          "../../UIQA-20261215/followup-500/screenshots/warehouse-outbound-orders-invalid-draft-1440-corrected.png",
+          "../../UIQA-20261215/followup-500/screenshots/warehouse-outbound-orders-invalid-draft-1280-corrected.png",
+          "../../UIQA-20261215/followup-500/复验/复验报告.md",
+          "../../UIQA-20261215/followup-500/复验/screenshots/warehouse-outbound-orders-invalid-draft-1440-initial.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/warehouse-outbound-orders-invalid-draft-1440-persistent.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/warehouse-outbound-orders-invalid-draft-1440-refocused.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/warehouse-outbound-orders-invalid-draft-1440-corrected.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/warehouse-outbound-orders-invalid-draft-1280-initial.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/warehouse-outbound-orders-invalid-draft-1280-persistent.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/warehouse-outbound-orders-invalid-draft-1280-refocused.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/warehouse-outbound-orders-invalid-draft-1280-corrected.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/warehouse-outbound-orders-invalid-draft-390-initial.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/warehouse-outbound-orders-invalid-draft-390-persistent.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/warehouse-outbound-orders-invalid-draft-390-refocused.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/warehouse-outbound-orders-invalid-draft-390-corrected.png"
+        ],
+        "reason": "复验通过。原生必填继续阻止空经办人提交。应用显示星号和常驻错误，补填后清除。 原失败记录保留在本轮原始执行台账。",
+        "defect_id": "Q1207-56",
+        "defect_retest": {
+          "id": "Q1207-56",
+          "result": "通过",
+          "date": "2026-12-15",
+          "build": "index-DZnz6Nwi.js",
+          "scope": "原失败路径，三档 CSS 视口",
+          "report": "../../UIQA-20261215/followup-500/复验/复验报告.md#q1207-56"
+        }
       },
       {
         "id": "D05",
         "action": "触发错误后等待toast消失、移焦、补填",
         "expected": "未修正的字段仍有错误；聚焦蓝框不能覆盖错误色；补填后错误正确清除",
-        "result": "未测",
-        "evidence": [],
-        "reason": "未授权真实保存/审批等提交；未以单测代替业务写入验证。只读筛选的其他校验场景仍待补测"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261215/followup-500/逐项执行台账.md",
+          "../../UIQA-20261215/followup-500/screenshots/warehouse-outbound-orders-invalid-draft-1440-persistent.png",
+          "../../UIQA-20261215/followup-500/screenshots/warehouse-outbound-orders-invalid-draft-1280-persistent.png",
+          "../../UIQA-20261215/followup-500/screenshots/warehouse-outbound-orders-invalid-draft-390-persistent.png",
+          "../../UIQA-20261215/followup-500/screenshots/warehouse-outbound-orders-invalid-draft-1440-initial.png",
+          "../../UIQA-20261215/followup-500/screenshots/warehouse-outbound-orders-invalid-draft-1280-initial.png",
+          "../../UIQA-20261215/followup-500/screenshots/warehouse-outbound-orders-invalid-draft-390-initial.png",
+          "../../UIQA-20261215/followup-500/screenshots/warehouse-outbound-orders-invalid-draft-1440-corrected.png",
+          "../../UIQA-20261215/followup-500/screenshots/warehouse-outbound-orders-invalid-draft-1280-corrected.png",
+          "../../UIQA-20261215/followup-500/复验/复验报告.md",
+          "../../UIQA-20261215/followup-500/复验/screenshots/warehouse-outbound-orders-invalid-draft-1440-initial.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/warehouse-outbound-orders-invalid-draft-1440-persistent.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/warehouse-outbound-orders-invalid-draft-1440-refocused.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/warehouse-outbound-orders-invalid-draft-1440-corrected.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/warehouse-outbound-orders-invalid-draft-1280-initial.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/warehouse-outbound-orders-invalid-draft-1280-persistent.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/warehouse-outbound-orders-invalid-draft-1280-refocused.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/warehouse-outbound-orders-invalid-draft-1280-corrected.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/warehouse-outbound-orders-invalid-draft-390-initial.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/warehouse-outbound-orders-invalid-draft-390-persistent.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/warehouse-outbound-orders-invalid-draft-390-refocused.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/warehouse-outbound-orders-invalid-draft-390-corrected.png"
+        ],
+        "reason": "复验通过。原生必填继续阻止空经办人提交。应用显示星号和常驻错误，补填后清除。 原失败记录保留在本轮原始执行台账。",
+        "defect_id": "Q1207-56",
+        "defect_retest": {
+          "id": "Q1207-56",
+          "result": "通过",
+          "date": "2026-12-15",
+          "build": "index-DZnz6Nwi.js",
+          "scope": "原失败路径，三档 CSS 视口",
+          "report": "../../UIQA-20261215/followup-500/复验/复验报告.md#q1207-56"
+        }
       },
       {
         "id": "D06",
@@ -6351,12 +6646,19 @@
         "id": "F03",
         "action": "用页面现有金额核算比例、单位和舍入",
         "expected": "比例只转换一次；百分号、币种和小数位正确；不同币种不无说明相加",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "continuation/detail-consistency.json",
-          "continuation/sample-original-record.json"
+          "continuation/sample-original-record.json",
+          "../../UIQA-20261215/followup-500/逐项执行台账.md",
+          "../../UIQA-20261215/followup-500/screenshots/warehouse-outbound-orders-list-1440.png",
+          "../../UIQA-20261215/followup-500/screenshots/warehouse-outbound-orders-list-1280.png",
+          "../../UIQA-20261215/followup-500/screenshots/warehouse-outbound-orders-list-390.png",
+          "../../UIQA-20261215/followup-500/screenshots/warehouse-outbound-orders-detail-0-1440.png",
+          "../../UIQA-20261215/followup-500/screenshots/warehouse-outbound-orders-detail-0-1280.png",
+          "../../UIQA-20261215/followup-500/screenshots/warehouse-outbound-orders-detail-0-390.png"
         ],
-        "reason": "已有记录的状态/数量已核对：100−21−20=59，样品 3−1=2；其他记录状态、口径与授权闭环尚未完整覆盖"
+        "reason": "2026-12-15 剩余规范续验。三档打开 XP-OUT-33A95C，逐条对照业务单据商品数量和该单据的库存流水。两处同单位数量一致，为 20 pcs。库存余额按库存搜索条件独立展示。"
       },
       {
         "id": "F04",
@@ -6442,15 +6744,24 @@
         "id": "G04",
         "action": "共享CSS/组件修复后检查使用页面",
         "expected": "先列出已知使用页；每个受影响布局至少验证一次，覆盖列表、详情、弹窗和移动端，不从单页通过推断全站",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "../全站表格对齐复验.md",
           "continuation/business-filters-reverify.json",
           "continuation/clear-hitbox-final.json",
           "continuation/help-layout-reverify.json",
-          "../../UIQA-20261209/table-readonly.json"
+          "../../UIQA-20261209/table-readonly.json",
+          "../../UIQA-20261215/followup-500/逐项执行台账.md",
+          "../../UIQA-20261215/followup-500/screenshots/warehouse-outbound-orders-shared-row-1440-action.png",
+          "../../UIQA-20261215/followup-500/screenshots/warehouse-outbound-orders-shared-row-1280-action.png",
+          "../../UIQA-20261215/followup-500/screenshots/warehouse-outbound-orders-shared-row-390-action.png",
+          "../../UIQA-20261215/followup-500/screenshots/warehouse-outbound-orders-shared-row-1440.png",
+          "../../UIQA-20261215/followup-500/screenshots/warehouse-outbound-orders-shared-row-1280.png",
+          "../../UIQA-20261215/followup-500/screenshots/warehouse-outbound-orders-shared-row-390.png",
+          "../../UIQA-20261215/followup-500/screenshots/warehouse-outbound-orders-detail-0-1440.png",
+          "../../UIQA-20261215/followup-500/screenshots/warehouse-outbound-orders-detail-0-1280.png"
         ],
-        "reason": "主列表当前数据的三档对齐/列宽/首末列与当页末行滚动已核验；详情、表单及其余控件/状态未完整覆盖，保留整项未测。",
+        "reason": "2026-12-15 剩余规范续验。三档实测 3 个列表行中的普通文字、状态、操作按钮，垂直中心差最大为 0.4px。打开原详情核对布局，并核对适用主表单的容器内边距。",
         "verified_scenarios_20261209": {
           "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
           "result": "通过",
@@ -6787,12 +7098,21 @@
         "id": "D01",
         "action": "首次打开新增/编辑",
         "expected": "标题与模式正确；新增从顶部开始；默认值合理；编辑加载的是当前记录",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "continuation/lifecycle-reverify.json",
-          "../../UIQA-20261210/warehouse-safe/逐项台账.md"
+          "../../UIQA-20261210/warehouse-safe/逐项台账.md",
+          "../../UIQA-20261215/followup-500/逐项执行台账.md",
+          "../../UIQA-20261215/followup-500/screenshots/warehouse-stocktakes-create-1440.png",
+          "../../UIQA-20261215/followup-500/screenshots/warehouse-stocktakes-create-1280.png",
+          "../../UIQA-20261215/followup-500/screenshots/warehouse-stocktakes-create-390.png",
+          "../../UIQA-20261215/followup-500/screenshots/warehouse-stocktakes-form-bottom-1440.png",
+          "../../UIQA-20261215/followup-500/screenshots/warehouse-stocktakes-form-bottom-1280.png",
+          "../../UIQA-20261215/followup-500/screenshots/warehouse-stocktakes-form-bottom-390.png",
+          "../../UIQA-20261215/followup-500/screenshots/warehouse-stocktakes-form-reopen-1440.png",
+          "../../UIQA-20261215/followup-500/screenshots/warehouse-stocktakes-form-reopen-1280.png"
         ],
-        "reason": "10 个主要新增/生成表单三档默认、草稿、关闭重开已测，焦点与滚动已记录；其他编辑/处理分支及切换记录尚未完整覆盖；2026-12-10已有详情/仓库库位及关闭重开子场景补证，入库回填与两页详情表布局已修复；其他控件/状态见warehouse-safe未测项。"
+        "reason": "2026-12-15 剩余规范续验。三档进入新建盘点单，初始位置在顶部，盘点日期为当前自然日，盘点人为空，未选仓库时库位禁用。现有记录支持查看并按状态流转。"
       },
       {
         "id": "D02",
@@ -6832,17 +7152,81 @@
         "id": "D04",
         "action": "在已授权范围内留空必填后触发校验",
         "expected": "星号明确，字段旁错误常驻，红框及aria-invalid匹配，焦点到错误字段；toast不能作为唯一反馈",
-        "result": "未测",
-        "evidence": [],
-        "reason": "未授权真实保存/审批等提交；未以单测代替业务写入验证。只读筛选的其他校验场景仍待补测"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261215/followup-500/逐项执行台账.md",
+          "../../UIQA-20261215/followup-500/screenshots/warehouse-stocktakes-invalid-draft-1440-initial.png",
+          "../../UIQA-20261215/followup-500/screenshots/warehouse-stocktakes-invalid-draft-1280-initial.png",
+          "../../UIQA-20261215/followup-500/screenshots/warehouse-stocktakes-invalid-draft-390-initial.png",
+          "../../UIQA-20261215/followup-500/screenshots/warehouse-stocktakes-invalid-draft-1440-persistent.png",
+          "../../UIQA-20261215/followup-500/screenshots/warehouse-stocktakes-invalid-draft-1280-persistent.png",
+          "../../UIQA-20261215/followup-500/screenshots/warehouse-stocktakes-invalid-draft-390-persistent.png",
+          "../../UIQA-20261215/followup-500/screenshots/warehouse-stocktakes-invalid-draft-1440-corrected.png",
+          "../../UIQA-20261215/followup-500/screenshots/warehouse-stocktakes-invalid-draft-1280-corrected.png",
+          "../../UIQA-20261215/followup-500/复验/复验报告.md",
+          "../../UIQA-20261215/followup-500/复验/screenshots/warehouse-stocktakes-invalid-draft-1440-initial.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/warehouse-stocktakes-invalid-draft-1440-persistent.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/warehouse-stocktakes-invalid-draft-1440-refocused.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/warehouse-stocktakes-invalid-draft-1440-corrected.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/warehouse-stocktakes-invalid-draft-1280-initial.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/warehouse-stocktakes-invalid-draft-1280-persistent.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/warehouse-stocktakes-invalid-draft-1280-refocused.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/warehouse-stocktakes-invalid-draft-1280-corrected.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/warehouse-stocktakes-invalid-draft-390-initial.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/warehouse-stocktakes-invalid-draft-390-persistent.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/warehouse-stocktakes-invalid-draft-390-refocused.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/warehouse-stocktakes-invalid-draft-390-corrected.png"
+        ],
+        "reason": "复验通过。仓库、库位、盘点人和明细均有对应字段提示。焦点到首个空字段，回到盘点人仍显示红框，补填后该字段提示解除。 原失败记录保留在本轮原始执行台账。",
+        "defect_id": "Q1207-55",
+        "defect_retest": {
+          "id": "Q1207-55",
+          "result": "通过",
+          "date": "2026-12-15",
+          "build": "index-DZnz6Nwi.js",
+          "scope": "原失败路径，三档 CSS 视口",
+          "report": "../../UIQA-20261215/followup-500/复验/复验报告.md#q1207-55"
+        }
       },
       {
         "id": "D05",
         "action": "触发错误后等待toast消失、移焦、补填",
         "expected": "未修正的字段仍有错误；聚焦蓝框不能覆盖错误色；补填后错误正确清除",
-        "result": "未测",
-        "evidence": [],
-        "reason": "未授权真实保存/审批等提交；未以单测代替业务写入验证。只读筛选的其他校验场景仍待补测"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261215/followup-500/逐项执行台账.md",
+          "../../UIQA-20261215/followup-500/screenshots/warehouse-stocktakes-invalid-draft-1440-persistent.png",
+          "../../UIQA-20261215/followup-500/screenshots/warehouse-stocktakes-invalid-draft-1280-persistent.png",
+          "../../UIQA-20261215/followup-500/screenshots/warehouse-stocktakes-invalid-draft-390-persistent.png",
+          "../../UIQA-20261215/followup-500/screenshots/warehouse-stocktakes-invalid-draft-1440-initial.png",
+          "../../UIQA-20261215/followup-500/screenshots/warehouse-stocktakes-invalid-draft-1280-initial.png",
+          "../../UIQA-20261215/followup-500/screenshots/warehouse-stocktakes-invalid-draft-390-initial.png",
+          "../../UIQA-20261215/followup-500/screenshots/warehouse-stocktakes-invalid-draft-1440-corrected.png",
+          "../../UIQA-20261215/followup-500/screenshots/warehouse-stocktakes-invalid-draft-1280-corrected.png",
+          "../../UIQA-20261215/followup-500/复验/复验报告.md",
+          "../../UIQA-20261215/followup-500/复验/screenshots/warehouse-stocktakes-invalid-draft-1440-initial.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/warehouse-stocktakes-invalid-draft-1440-persistent.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/warehouse-stocktakes-invalid-draft-1440-refocused.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/warehouse-stocktakes-invalid-draft-1440-corrected.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/warehouse-stocktakes-invalid-draft-1280-initial.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/warehouse-stocktakes-invalid-draft-1280-persistent.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/warehouse-stocktakes-invalid-draft-1280-refocused.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/warehouse-stocktakes-invalid-draft-1280-corrected.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/warehouse-stocktakes-invalid-draft-390-initial.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/warehouse-stocktakes-invalid-draft-390-persistent.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/warehouse-stocktakes-invalid-draft-390-refocused.png",
+          "../../UIQA-20261215/followup-500/复验/screenshots/warehouse-stocktakes-invalid-draft-390-corrected.png"
+        ],
+        "reason": "复验通过。仓库、库位、盘点人和明细均有对应字段提示。焦点到首个空字段，回到盘点人仍显示红框，补填后该字段提示解除。 原失败记录保留在本轮原始执行台账。",
+        "defect_id": "Q1207-55",
+        "defect_retest": {
+          "id": "Q1207-55",
+          "result": "通过",
+          "date": "2026-12-15",
+          "build": "index-DZnz6Nwi.js",
+          "scope": "原失败路径，三档 CSS 视口",
+          "report": "../../UIQA-20261215/followup-500/复验/复验报告.md#q1207-55"
+        }
       },
       {
         "id": "D06",
@@ -6863,13 +7247,22 @@
         "id": "D07",
         "action": "填写草稿→取消→重开；编辑→取消→新增；切换记录",
         "expected": "滚动位置重置符合预期；不串用上一条数据；若保留草稿需有明确设计，不暗中残留",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "continuation/lifecycle-reverify.json",
           "controls-pass/fixed-controls.json",
-          "../../UIQA-20261210/warehouse-safe/逐项台账.md"
+          "../../UIQA-20261210/warehouse-safe/逐项台账.md",
+          "../../UIQA-20261215/followup-500/逐项执行台账.md",
+          "../../UIQA-20261215/followup-500/screenshots/warehouse-stocktakes-create-1440.png",
+          "../../UIQA-20261215/followup-500/screenshots/warehouse-stocktakes-create-1280.png",
+          "../../UIQA-20261215/followup-500/screenshots/warehouse-stocktakes-create-390.png",
+          "../../UIQA-20261215/followup-500/screenshots/warehouse-stocktakes-form-reopen-1440.png",
+          "../../UIQA-20261215/followup-500/screenshots/warehouse-stocktakes-form-reopen-1280.png",
+          "../../UIQA-20261215/followup-500/screenshots/warehouse-stocktakes-form-reopen-390.png",
+          "../../UIQA-20261215/followup-500/screenshots/warehouse-stocktakes-form-bottom-1440.png",
+          "../../UIQA-20261215/followup-500/screenshots/warehouse-stocktakes-form-bottom-1280.png"
         ],
-        "reason": "已有仓库/库位选择、清空联动、手动新库位切换与未提交行增删已三档操作；多仓库/多商品组合和真实保存仍未测。；2026-12-10已有详情/仓库库位及关闭重开子场景补证，入库回填与两页详情表布局已修复；其他控件/状态见warehouse-safe未测项。"
+        "reason": "2026-12-15 剩余规范续验。三档填写未保存的盘点人，滚动到表单末段后取消。重开时盘点人清空、默认值一致、滚动回到顶部。现有单据的明细和状态流转入口使用独立弹窗。"
       },
       {
         "id": "D08",

@@ -1,0 +1,4052 @@
+[
+  {
+    "route": "/sales/contracts",
+    "view": [
+      1440,
+      900
+    ],
+    "guard": "empty-lines",
+    "build": "index-DZnz6Nwi.js",
+    "before": [
+      "edbf0f26-e1f3-4fc1-9473-bb0dac125a67",
+      "34817a9e-a058-4438-ba51-3e8b311bda58"
+    ],
+    "pre": {
+      "title": "新增出口合同",
+      "action": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[7]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[5]/button[1]",
+      "value": "",
+      "invalid": false,
+      "fieldEnabled": true,
+      "safeNative": false,
+      "emptyLines": true,
+      "selectPlaceholder": "",
+      "selectEmpty": false
+    },
+    "triggered": {
+      "title": "新增出口合同",
+      "text": "新增出口合同 合同号 合同日期 业务员 系统管理员 选择客户 从客户资料选择 客户名称 币种 贸易条款 付款条款 计划出运日 合同备注 合同商品明细 已添加 0 个商品，可分别填写条形码并调整规格、数量和销售单价。 添加商品 请至少添加一个商品，确保后续采购和 QC 流程可以正确关联 商品 条形码 规格 / 型号 数量 单位 销售单价 金额 操作 商品 条形码 规格 / 型号 数量 单位 销售单价 金额 操作 暂未添加商品，请点击“添加商品”批量选择 取 消 新增出口合同",
+      "fieldValue": "",
+      "fieldInvalid": "true",
+      "native": "",
+      "focused": true,
+      "focusId": "export-contract-add-products",
+      "active": "添加商品",
+      "description": "请至少添加一个商品，确保后续采购和 QC 流程可以正确关联",
+      "localErrors": [],
+      "label": "合同商品明细 已添加 0 个商品，可分别填写条形码并调整规格、数量和销售单价。 添加商品",
+      "star": true,
+      "border": "rgb(196, 61, 75)",
+      "shadow": "color(srgb 0.768627 0.239216 0.294118 / 0.12) 0px 0px 0px 2px",
+      "invalid": [
+        {
+          "label": "",
+          "tag": "BUTTON"
+        }
+      ],
+      "alerts": [
+        {
+          "text": "请至少添加一个商品，确保后续采购和 QC 流程可以正确关联",
+          "inside": true,
+          "toast": false
+        }
+      ]
+    },
+    "shot": "screenshots/sales-contracts-invalid-draft-1440-initial.png",
+    "afterBlur": {
+      "title": "新增出口合同",
+      "text": "新增出口合同 合同号 合同日期 业务员 系统管理员 选择客户 从客户资料选择 客户名称 币种 贸易条款 付款条款 计划出运日 合同备注 合同商品明细 已添加 0 个商品，可分别填写条形码并调整规格、数量和销售单价。 添加商品 请至少添加一个商品，确保后续采购和 QC 流程可以正确关联 商品 条形码 规格 / 型号 数量 单位 销售单价 金额 操作 商品 条形码 规格 / 型号 数量 单位 销售单价 金额 操作 暂未添加商品，请点击“添加商品”批量选择 取 消 新增出口合同",
+      "fieldValue": "",
+      "fieldInvalid": "true",
+      "native": "",
+      "focused": false,
+      "focusId": "",
+      "active": "",
+      "description": "请至少添加一个商品，确保后续采购和 QC 流程可以正确关联",
+      "localErrors": [],
+      "label": "合同商品明细 已添加 0 个商品，可分别填写条形码并调整规格、数量和销售单价。 添加商品",
+      "star": true,
+      "border": "rgb(196, 61, 75)",
+      "shadow": "color(srgb 0.768627 0.239216 0.294118 / 0.12) 0px 0px 0px 2px",
+      "invalid": [
+        {
+          "label": "",
+          "tag": "BUTTON"
+        }
+      ],
+      "alerts": [
+        {
+          "text": "请至少添加一个商品，确保后续采购和 QC 流程可以正确关联",
+          "inside": true,
+          "toast": false
+        }
+      ]
+    },
+    "persistentShot": "screenshots/sales-contracts-invalid-draft-1440-persistent.png",
+    "refocused": {
+      "title": "新增出口合同",
+      "text": "新增出口合同 合同号 合同日期 业务员 系统管理员 选择客户 从客户资料选择 客户名称 币种 贸易条款 付款条款 计划出运日 合同备注 合同商品明细 已添加 0 个商品，可分别填写条形码并调整规格、数量和销售单价。 添加商品 请至少添加一个商品，确保后续采购和 QC 流程可以正确关联 商品 条形码 规格 / 型号 数量 单位 销售单价 金额 操作 商品 条形码 规格 / 型号 数量 单位 销售单价 金额 操作 暂未添加商品，请点击“添加商品”批量选择 取 消 新增出口合同",
+      "fieldValue": "",
+      "fieldInvalid": "true",
+      "native": "",
+      "focused": true,
+      "focusId": "export-contract-add-products",
+      "active": "添加商品",
+      "description": "请至少添加一个商品，确保后续采购和 QC 流程可以正确关联",
+      "localErrors": [],
+      "label": "合同商品明细 已添加 0 个商品，可分别填写条形码并调整规格、数量和销售单价。 添加商品",
+      "star": true,
+      "border": "rgb(196, 61, 75)",
+      "shadow": "color(srgb 0.768627 0.239216 0.294118 / 0.12) 0px 0px 0px 2px",
+      "invalid": [
+        {
+          "label": "",
+          "tag": "BUTTON"
+        }
+      ],
+      "alerts": [
+        {
+          "text": "请至少添加一个商品，确保后续采购和 QC 流程可以正确关联",
+          "inside": true,
+          "toast": false
+        }
+      ]
+    },
+    "refocusedShot": "screenshots/sales-contracts-invalid-draft-1440-refocused.png",
+    "corrected": {
+      "title": "新增出口合同",
+      "text": "新增出口合同 合同号 合同日期 业务员 系统管理员 选择客户 从客户资料选择 客户名称 币种 贸易条款 付款条款 计划出运日 合同备注 合同商品明细 已添加 1 个商品，可分别填写条形码并调整规格、数量和销售单价。 添加商品 商品 条形码 规格 / 型号 数量 单位 销售单价 金额 操作 商品 条形码 规格 / 型号 数量 单位 销售单价 金额 操作 QA261112 验收测试围巾 QA261112-P01 USD 1.00 移 除 取 消 新增出口合同",
+      "fieldValue": "",
+      "fieldInvalid": "false",
+      "native": "",
+      "focused": true,
+      "focusId": "export-contract-add-products",
+      "active": "添加商品",
+      "description": "",
+      "localErrors": [],
+      "label": "合同商品明细 已添加 1 个商品，可分别填写条形码并调整规格、数量和销售单价。 添加商品",
+      "star": true,
+      "border": "rgb(223, 227, 232)",
+      "shadow": "none",
+      "invalid": [],
+      "alerts": []
+    },
+    "correctedShot": "screenshots/sales-contracts-invalid-draft-1440-corrected.png",
+    "after": [
+      "edbf0f26-e1f3-4fc1-9473-bb0dac125a67",
+      "34817a9e-a058-4438-ba51-3e8b311bda58"
+    ]
+  },
+  {
+    "route": "/sales/contracts",
+    "view": [
+      1280,
+      720
+    ],
+    "guard": "empty-lines",
+    "build": "index-DZnz6Nwi.js",
+    "before": [
+      "edbf0f26-e1f3-4fc1-9473-bb0dac125a67",
+      "34817a9e-a058-4438-ba51-3e8b311bda58"
+    ],
+    "pre": {
+      "title": "新增出口合同",
+      "action": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[7]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[5]/button[1]",
+      "value": "",
+      "invalid": false,
+      "fieldEnabled": true,
+      "safeNative": false,
+      "emptyLines": true,
+      "selectPlaceholder": "",
+      "selectEmpty": false
+    },
+    "triggered": {
+      "title": "新增出口合同",
+      "text": "新增出口合同 合同号 合同日期 业务员 系统管理员 选择客户 从客户资料选择 客户名称 币种 贸易条款 付款条款 计划出运日 合同备注 合同商品明细 已添加 0 个商品，可分别填写条形码并调整规格、数量和销售单价。 添加商品 请至少添加一个商品，确保后续采购和 QC 流程可以正确关联 商品 条形码 规格 / 型号 数量 单位 销售单价 金额 操作 商品 条形码 规格 / 型号 数量 单位 销售单价 金额 操作 暂未添加商品，请点击“添加商品”批量选择 取 消 新增出口合同",
+      "fieldValue": "",
+      "fieldInvalid": "true",
+      "native": "",
+      "focused": true,
+      "focusId": "export-contract-add-products",
+      "active": "添加商品",
+      "description": "请至少添加一个商品，确保后续采购和 QC 流程可以正确关联",
+      "localErrors": [],
+      "label": "合同商品明细 已添加 0 个商品，可分别填写条形码并调整规格、数量和销售单价。 添加商品",
+      "star": true,
+      "border": "rgb(196, 61, 75)",
+      "shadow": "color(srgb 0.768627 0.239216 0.294118 / 0.12) 0px 0px 0px 2px",
+      "invalid": [
+        {
+          "label": "",
+          "tag": "BUTTON"
+        }
+      ],
+      "alerts": [
+        {
+          "text": "请至少添加一个商品，确保后续采购和 QC 流程可以正确关联",
+          "inside": true,
+          "toast": false
+        }
+      ]
+    },
+    "shot": "screenshots/sales-contracts-invalid-draft-1280-initial.png",
+    "afterBlur": {
+      "title": "新增出口合同",
+      "text": "新增出口合同 合同号 合同日期 业务员 系统管理员 选择客户 从客户资料选择 客户名称 币种 贸易条款 付款条款 计划出运日 合同备注 合同商品明细 已添加 0 个商品，可分别填写条形码并调整规格、数量和销售单价。 添加商品 请至少添加一个商品，确保后续采购和 QC 流程可以正确关联 商品 条形码 规格 / 型号 数量 单位 销售单价 金额 操作 商品 条形码 规格 / 型号 数量 单位 销售单价 金额 操作 暂未添加商品，请点击“添加商品”批量选择 取 消 新增出口合同",
+      "fieldValue": "",
+      "fieldInvalid": "true",
+      "native": "",
+      "focused": false,
+      "focusId": "",
+      "active": "",
+      "description": "请至少添加一个商品，确保后续采购和 QC 流程可以正确关联",
+      "localErrors": [],
+      "label": "合同商品明细 已添加 0 个商品，可分别填写条形码并调整规格、数量和销售单价。 添加商品",
+      "star": true,
+      "border": "rgb(196, 61, 75)",
+      "shadow": "color(srgb 0.768627 0.239216 0.294118 / 0.12) 0px 0px 0px 2px",
+      "invalid": [
+        {
+          "label": "",
+          "tag": "BUTTON"
+        }
+      ],
+      "alerts": [
+        {
+          "text": "请至少添加一个商品，确保后续采购和 QC 流程可以正确关联",
+          "inside": true,
+          "toast": false
+        }
+      ]
+    },
+    "persistentShot": "screenshots/sales-contracts-invalid-draft-1280-persistent.png",
+    "refocused": {
+      "title": "新增出口合同",
+      "text": "新增出口合同 合同号 合同日期 业务员 系统管理员 选择客户 从客户资料选择 客户名称 币种 贸易条款 付款条款 计划出运日 合同备注 合同商品明细 已添加 0 个商品，可分别填写条形码并调整规格、数量和销售单价。 添加商品 请至少添加一个商品，确保后续采购和 QC 流程可以正确关联 商品 条形码 规格 / 型号 数量 单位 销售单价 金额 操作 商品 条形码 规格 / 型号 数量 单位 销售单价 金额 操作 暂未添加商品，请点击“添加商品”批量选择 取 消 新增出口合同",
+      "fieldValue": "",
+      "fieldInvalid": "true",
+      "native": "",
+      "focused": true,
+      "focusId": "export-contract-add-products",
+      "active": "添加商品",
+      "description": "请至少添加一个商品，确保后续采购和 QC 流程可以正确关联",
+      "localErrors": [],
+      "label": "合同商品明细 已添加 0 个商品，可分别填写条形码并调整规格、数量和销售单价。 添加商品",
+      "star": true,
+      "border": "rgb(196, 61, 75)",
+      "shadow": "color(srgb 0.768627 0.239216 0.294118 / 0.12) 0px 0px 0px 2px",
+      "invalid": [
+        {
+          "label": "",
+          "tag": "BUTTON"
+        }
+      ],
+      "alerts": [
+        {
+          "text": "请至少添加一个商品，确保后续采购和 QC 流程可以正确关联",
+          "inside": true,
+          "toast": false
+        }
+      ]
+    },
+    "refocusedShot": "screenshots/sales-contracts-invalid-draft-1280-refocused.png",
+    "corrected": {
+      "title": "新增出口合同",
+      "text": "新增出口合同 合同号 合同日期 业务员 系统管理员 选择客户 从客户资料选择 客户名称 币种 贸易条款 付款条款 计划出运日 合同备注 合同商品明细 已添加 1 个商品，可分别填写条形码并调整规格、数量和销售单价。 添加商品 商品 条形码 规格 / 型号 数量 单位 销售单价 金额 操作 商品 条形码 规格 / 型号 数量 单位 销售单价 金额 操作 QA261112 验收测试围巾 QA261112-P01 USD 1.00 移 除 取 消 新增出口合同",
+      "fieldValue": "",
+      "fieldInvalid": "false",
+      "native": "",
+      "focused": true,
+      "focusId": "export-contract-add-products",
+      "active": "添加商品",
+      "description": "",
+      "localErrors": [],
+      "label": "合同商品明细 已添加 1 个商品，可分别填写条形码并调整规格、数量和销售单价。 添加商品",
+      "star": true,
+      "border": "rgb(223, 227, 232)",
+      "shadow": "none",
+      "invalid": [],
+      "alerts": []
+    },
+    "correctedShot": "screenshots/sales-contracts-invalid-draft-1280-corrected.png",
+    "after": [
+      "edbf0f26-e1f3-4fc1-9473-bb0dac125a67",
+      "34817a9e-a058-4438-ba51-3e8b311bda58"
+    ]
+  },
+  {
+    "route": "/sales/contracts",
+    "view": [
+      390,
+      844
+    ],
+    "guard": "empty-lines",
+    "build": "index-DZnz6Nwi.js",
+    "before": [
+      "edbf0f26-e1f3-4fc1-9473-bb0dac125a67",
+      "34817a9e-a058-4438-ba51-3e8b311bda58"
+    ],
+    "pre": {
+      "title": "新增出口合同",
+      "action": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[7]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[5]/button[1]",
+      "value": "",
+      "invalid": false,
+      "fieldEnabled": true,
+      "safeNative": false,
+      "emptyLines": true,
+      "selectPlaceholder": "",
+      "selectEmpty": false
+    },
+    "triggered": {
+      "title": "新增出口合同",
+      "text": "新增出口合同 合同号 合同日期 业务员 系统管理员 选择客户 从客户资料选择 客户名称 币种 贸易条款 付款条款 计划出运日 合同备注 合同商品明细 已添加 0 个商品，可分别填写条形码并调整规格、数量和销售单价。 添加商品 请至少添加一个商品，确保后续采购和 QC 流程可以正确关联 商品 条形码 规格 / 型号 数量 单位 销售单价 金额 操作 商品 条形码 规格 / 型号 数量 单位 销售单价 金额 操作 暂未添加商品，请点击“添加商品”批量选择 取 消 新增出口合同",
+      "fieldValue": "",
+      "fieldInvalid": "true",
+      "native": "",
+      "focused": true,
+      "focusId": "export-contract-add-products",
+      "active": "添加商品",
+      "description": "请至少添加一个商品，确保后续采购和 QC 流程可以正确关联",
+      "localErrors": [],
+      "label": "合同商品明细 已添加 0 个商品，可分别填写条形码并调整规格、数量和销售单价。 添加商品",
+      "star": true,
+      "border": "rgb(196, 61, 75)",
+      "shadow": "color(srgb 0.768627 0.239216 0.294118 / 0.12) 0px 0px 0px 2px",
+      "invalid": [
+        {
+          "label": "",
+          "tag": "BUTTON"
+        }
+      ],
+      "alerts": [
+        {
+          "text": "请至少添加一个商品，确保后续采购和 QC 流程可以正确关联",
+          "inside": true,
+          "toast": false
+        }
+      ]
+    },
+    "shot": "screenshots/sales-contracts-invalid-draft-390-initial.png",
+    "afterBlur": {
+      "title": "新增出口合同",
+      "text": "新增出口合同 合同号 合同日期 业务员 系统管理员 选择客户 从客户资料选择 客户名称 币种 贸易条款 付款条款 计划出运日 合同备注 合同商品明细 已添加 0 个商品，可分别填写条形码并调整规格、数量和销售单价。 添加商品 请至少添加一个商品，确保后续采购和 QC 流程可以正确关联 商品 条形码 规格 / 型号 数量 单位 销售单价 金额 操作 商品 条形码 规格 / 型号 数量 单位 销售单价 金额 操作 暂未添加商品，请点击“添加商品”批量选择 取 消 新增出口合同",
+      "fieldValue": "",
+      "fieldInvalid": "true",
+      "native": "",
+      "focused": false,
+      "focusId": "",
+      "active": "",
+      "description": "请至少添加一个商品，确保后续采购和 QC 流程可以正确关联",
+      "localErrors": [],
+      "label": "合同商品明细 已添加 0 个商品，可分别填写条形码并调整规格、数量和销售单价。 添加商品",
+      "star": true,
+      "border": "rgb(196, 61, 75)",
+      "shadow": "color(srgb 0.768627 0.239216 0.294118 / 0.12) 0px 0px 0px 2px",
+      "invalid": [
+        {
+          "label": "",
+          "tag": "BUTTON"
+        }
+      ],
+      "alerts": [
+        {
+          "text": "请至少添加一个商品，确保后续采购和 QC 流程可以正确关联",
+          "inside": true,
+          "toast": false
+        }
+      ]
+    },
+    "persistentShot": "screenshots/sales-contracts-invalid-draft-390-persistent.png",
+    "refocused": {
+      "title": "新增出口合同",
+      "text": "新增出口合同 合同号 合同日期 业务员 系统管理员 选择客户 从客户资料选择 客户名称 币种 贸易条款 付款条款 计划出运日 合同备注 合同商品明细 已添加 0 个商品，可分别填写条形码并调整规格、数量和销售单价。 添加商品 请至少添加一个商品，确保后续采购和 QC 流程可以正确关联 商品 条形码 规格 / 型号 数量 单位 销售单价 金额 操作 商品 条形码 规格 / 型号 数量 单位 销售单价 金额 操作 暂未添加商品，请点击“添加商品”批量选择 取 消 新增出口合同",
+      "fieldValue": "",
+      "fieldInvalid": "true",
+      "native": "",
+      "focused": true,
+      "focusId": "export-contract-add-products",
+      "active": "添加商品",
+      "description": "请至少添加一个商品，确保后续采购和 QC 流程可以正确关联",
+      "localErrors": [],
+      "label": "合同商品明细 已添加 0 个商品，可分别填写条形码并调整规格、数量和销售单价。 添加商品",
+      "star": true,
+      "border": "rgb(196, 61, 75)",
+      "shadow": "color(srgb 0.768627 0.239216 0.294118 / 0.12) 0px 0px 0px 2px",
+      "invalid": [
+        {
+          "label": "",
+          "tag": "BUTTON"
+        }
+      ],
+      "alerts": [
+        {
+          "text": "请至少添加一个商品，确保后续采购和 QC 流程可以正确关联",
+          "inside": true,
+          "toast": false
+        }
+      ]
+    },
+    "refocusedShot": "screenshots/sales-contracts-invalid-draft-390-refocused.png",
+    "corrected": {
+      "title": "新增出口合同",
+      "text": "新增出口合同 合同号 合同日期 业务员 系统管理员 选择客户 从客户资料选择 客户名称 币种 贸易条款 付款条款 计划出运日 合同备注 合同商品明细 已添加 1 个商品，可分别填写条形码并调整规格、数量和销售单价。 添加商品 商品 条形码 规格 / 型号 数量 单位 销售单价 金额 操作 商品 条形码 规格 / 型号 数量 单位 销售单价 金额 操作 QA261112 验收测试围巾 QA261112-P01 USD 1.00 移 除 取 消 新增出口合同",
+      "fieldValue": "",
+      "fieldInvalid": "false",
+      "native": "",
+      "focused": true,
+      "focusId": "export-contract-add-products",
+      "active": "添加商品",
+      "description": "",
+      "localErrors": [],
+      "label": "合同商品明细 已添加 1 个商品，可分别填写条形码并调整规格、数量和销售单价。 添加商品",
+      "star": true,
+      "border": "rgb(223, 227, 232)",
+      "shadow": "none",
+      "invalid": [],
+      "alerts": []
+    },
+    "correctedShot": "screenshots/sales-contracts-invalid-draft-390-corrected.png",
+    "after": [
+      "edbf0f26-e1f3-4fc1-9473-bb0dac125a67",
+      "34817a9e-a058-4438-ba51-3e8b311bda58"
+    ]
+  },
+  {
+    "route": "/purchase/contracts",
+    "view": [
+      1440,
+      900
+    ],
+    "guard": "blank",
+    "build": "index-DZnz6Nwi.js",
+    "before": [
+      "56cd6434-f367-4553-8caf-092a96ab097d"
+    ],
+    "pre": {
+      "title": "新增采购合同",
+      "action": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[3]/div[1]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[1]/div[3]/label[1]/input[1]",
+      "value": "",
+      "invalid": false,
+      "fieldEnabled": true,
+      "safeNative": false,
+      "emptyLines": true,
+      "selectPlaceholder": "",
+      "selectEmpty": false
+    },
+    "triggered": {
+      "title": "新增采购合同",
+      "text": "新增采购合同 库存/手工采购合同 合同号 合同日期 选择供应商 从供应商资料选择 供应商名称 请填写供应商名称 采购员 选择采购员 QC 负责人 从系统用户选择 币种 交货日期 来源 手工采购 付款条款 合同备注 合同商品明细 已添加 0 个商品，可分别调整规格、数量、单位和采购单价。 添加商品 商品 规格/型号 数量 单位 单价 金额 行备注 操作 商品 规格/型号 数量 单位 单价 金额 行备注 操作 暂未添加商品，请点击“添加商品”批量选择 取 消 新增采购合同",
+      "fieldValue": "",
+      "fieldInvalid": "true",
+      "native": "",
+      "focused": true,
+      "focusId": "purchase-contract-supplier-name",
+      "active": "",
+      "description": "请填写供应商名称",
+      "localErrors": [
+        "请填写供应商名称"
+      ],
+      "label": "供应商名称 请填写供应商名称",
+      "star": true,
+      "border": "rgb(196, 61, 75)",
+      "shadow": "color(srgb 0.768627 0.239216 0.294118 / 0.16) 0px 0px 0px 2px",
+      "invalid": [
+        {
+          "label": "供应商名称 请填写供应商名称",
+          "tag": "INPUT"
+        }
+      ],
+      "alerts": [
+        {
+          "text": "请填写供应商名称",
+          "inside": true,
+          "toast": false
+        }
+      ]
+    },
+    "shot": "screenshots/purchase-contracts-invalid-draft-1440-initial.png",
+    "afterBlur": {
+      "title": "新增采购合同",
+      "text": "新增采购合同 库存/手工采购合同 合同号 合同日期 选择供应商 从供应商资料选择 供应商名称 请填写供应商名称 采购员 选择采购员 QC 负责人 从系统用户选择 币种 交货日期 来源 手工采购 付款条款 合同备注 合同商品明细 已添加 0 个商品，可分别调整规格、数量、单位和采购单价。 添加商品 商品 规格/型号 数量 单位 单价 金额 行备注 操作 商品 规格/型号 数量 单位 单价 金额 行备注 操作 暂未添加商品，请点击“添加商品”批量选择 取 消 新增采购合同",
+      "fieldValue": "",
+      "fieldInvalid": "true",
+      "native": "",
+      "focused": false,
+      "focusId": "",
+      "active": "",
+      "description": "请填写供应商名称",
+      "localErrors": [
+        "请填写供应商名称"
+      ],
+      "label": "供应商名称 请填写供应商名称",
+      "star": true,
+      "border": "rgb(196, 61, 75)",
+      "shadow": "none",
+      "invalid": [
+        {
+          "label": "供应商名称 请填写供应商名称",
+          "tag": "INPUT"
+        }
+      ],
+      "alerts": [
+        {
+          "text": "请填写供应商名称",
+          "inside": true,
+          "toast": false
+        }
+      ]
+    },
+    "persistentShot": "screenshots/purchase-contracts-invalid-draft-1440-persistent.png",
+    "refocused": {
+      "title": "新增采购合同",
+      "text": "新增采购合同 库存/手工采购合同 合同号 合同日期 选择供应商 从供应商资料选择 供应商名称 请填写供应商名称 采购员 选择采购员 QC 负责人 从系统用户选择 币种 交货日期 来源 手工采购 付款条款 合同备注 合同商品明细 已添加 0 个商品，可分别调整规格、数量、单位和采购单价。 添加商品 商品 规格/型号 数量 单位 单价 金额 行备注 操作 商品 规格/型号 数量 单位 单价 金额 行备注 操作 暂未添加商品，请点击“添加商品”批量选择 取 消 新增采购合同",
+      "fieldValue": "",
+      "fieldInvalid": "true",
+      "native": "",
+      "focused": true,
+      "focusId": "purchase-contract-supplier-name",
+      "active": "",
+      "description": "请填写供应商名称",
+      "localErrors": [
+        "请填写供应商名称"
+      ],
+      "label": "供应商名称 请填写供应商名称",
+      "star": true,
+      "border": "rgb(196, 61, 75)",
+      "shadow": "color(srgb 0.768627 0.239216 0.294118 / 0.16) 0px 0px 0px 2px",
+      "invalid": [
+        {
+          "label": "供应商名称 请填写供应商名称",
+          "tag": "INPUT"
+        }
+      ],
+      "alerts": [
+        {
+          "text": "请填写供应商名称",
+          "inside": true,
+          "toast": false
+        }
+      ]
+    },
+    "refocusedShot": "screenshots/purchase-contracts-invalid-draft-1440-refocused.png",
+    "corrected": {
+      "title": "新增采购合同",
+      "text": "新增采购合同 库存/手工采购合同 合同号 合同日期 选择供应商 从供应商资料选择 供应商名称 采购员 选择采购员 QC 负责人 从系统用户选择 币种 交货日期 来源 手工采购 付款条款 合同备注 合同商品明细 已添加 0 个商品，可分别调整规格、数量、单位和采购单价。 添加商品 商品 规格/型号 数量 单位 单价 金额 行备注 操作 商品 规格/型号 数量 单位 单价 金额 行备注 操作 暂未添加商品，请点击“添加商品”批量选择 取 消 新增采购合同",
+      "fieldValue": "UIQA-未保存校验草稿",
+      "fieldInvalid": "false",
+      "native": "",
+      "focused": true,
+      "focusId": "purchase-contract-supplier-name",
+      "active": "",
+      "description": "",
+      "localErrors": [],
+      "label": "供应商名称",
+      "star": true,
+      "border": "rgb(223, 227, 232)",
+      "shadow": "none",
+      "invalid": [],
+      "alerts": []
+    },
+    "correctedShot": "screenshots/purchase-contracts-invalid-draft-1440-corrected.png",
+    "after": [
+      "56cd6434-f367-4553-8caf-092a96ab097d"
+    ]
+  },
+  {
+    "route": "/purchase/contracts",
+    "view": [
+      1280,
+      720
+    ],
+    "guard": "blank",
+    "build": "index-DZnz6Nwi.js",
+    "before": [
+      "56cd6434-f367-4553-8caf-092a96ab097d"
+    ],
+    "pre": {
+      "title": "新增采购合同",
+      "action": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[3]/div[1]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[1]/div[3]/label[1]/input[1]",
+      "value": "",
+      "invalid": false,
+      "fieldEnabled": true,
+      "safeNative": false,
+      "emptyLines": true,
+      "selectPlaceholder": "",
+      "selectEmpty": false
+    },
+    "triggered": {
+      "title": "新增采购合同",
+      "text": "新增采购合同 库存/手工采购合同 合同号 合同日期 选择供应商 从供应商资料选择 供应商名称 请填写供应商名称 采购员 选择采购员 QC 负责人 从系统用户选择 币种 交货日期 来源 手工采购 付款条款 合同备注 合同商品明细 已添加 0 个商品，可分别调整规格、数量、单位和采购单价。 添加商品 商品 规格/型号 数量 单位 单价 金额 行备注 操作 商品 规格/型号 数量 单位 单价 金额 行备注 操作 暂未添加商品，请点击“添加商品”批量选择 取 消 新增采购合同",
+      "fieldValue": "",
+      "fieldInvalid": "true",
+      "native": "",
+      "focused": true,
+      "focusId": "purchase-contract-supplier-name",
+      "active": "",
+      "description": "请填写供应商名称",
+      "localErrors": [
+        "请填写供应商名称"
+      ],
+      "label": "供应商名称 请填写供应商名称",
+      "star": true,
+      "border": "rgb(196, 61, 75)",
+      "shadow": "color(srgb 0.768627 0.239216 0.294118 / 0.16) 0px 0px 0px 2px",
+      "invalid": [
+        {
+          "label": "供应商名称 请填写供应商名称",
+          "tag": "INPUT"
+        }
+      ],
+      "alerts": [
+        {
+          "text": "请填写供应商名称",
+          "inside": true,
+          "toast": false
+        }
+      ]
+    },
+    "shot": "screenshots/purchase-contracts-invalid-draft-1280-initial.png",
+    "afterBlur": {
+      "title": "新增采购合同",
+      "text": "新增采购合同 库存/手工采购合同 合同号 合同日期 选择供应商 从供应商资料选择 供应商名称 请填写供应商名称 采购员 选择采购员 QC 负责人 从系统用户选择 币种 交货日期 来源 手工采购 付款条款 合同备注 合同商品明细 已添加 0 个商品，可分别调整规格、数量、单位和采购单价。 添加商品 商品 规格/型号 数量 单位 单价 金额 行备注 操作 商品 规格/型号 数量 单位 单价 金额 行备注 操作 暂未添加商品，请点击“添加商品”批量选择 取 消 新增采购合同",
+      "fieldValue": "",
+      "fieldInvalid": "true",
+      "native": "",
+      "focused": false,
+      "focusId": "",
+      "active": "",
+      "description": "请填写供应商名称",
+      "localErrors": [
+        "请填写供应商名称"
+      ],
+      "label": "供应商名称 请填写供应商名称",
+      "star": true,
+      "border": "rgb(196, 61, 75)",
+      "shadow": "none",
+      "invalid": [
+        {
+          "label": "供应商名称 请填写供应商名称",
+          "tag": "INPUT"
+        }
+      ],
+      "alerts": [
+        {
+          "text": "请填写供应商名称",
+          "inside": true,
+          "toast": false
+        }
+      ]
+    },
+    "persistentShot": "screenshots/purchase-contracts-invalid-draft-1280-persistent.png",
+    "refocused": {
+      "title": "新增采购合同",
+      "text": "新增采购合同 库存/手工采购合同 合同号 合同日期 选择供应商 从供应商资料选择 供应商名称 请填写供应商名称 采购员 选择采购员 QC 负责人 从系统用户选择 币种 交货日期 来源 手工采购 付款条款 合同备注 合同商品明细 已添加 0 个商品，可分别调整规格、数量、单位和采购单价。 添加商品 商品 规格/型号 数量 单位 单价 金额 行备注 操作 商品 规格/型号 数量 单位 单价 金额 行备注 操作 暂未添加商品，请点击“添加商品”批量选择 取 消 新增采购合同",
+      "fieldValue": "",
+      "fieldInvalid": "true",
+      "native": "",
+      "focused": true,
+      "focusId": "purchase-contract-supplier-name",
+      "active": "",
+      "description": "请填写供应商名称",
+      "localErrors": [
+        "请填写供应商名称"
+      ],
+      "label": "供应商名称 请填写供应商名称",
+      "star": true,
+      "border": "rgb(196, 61, 75)",
+      "shadow": "color(srgb 0.768627 0.239216 0.294118 / 0.16) 0px 0px 0px 2px",
+      "invalid": [
+        {
+          "label": "供应商名称 请填写供应商名称",
+          "tag": "INPUT"
+        }
+      ],
+      "alerts": [
+        {
+          "text": "请填写供应商名称",
+          "inside": true,
+          "toast": false
+        }
+      ]
+    },
+    "refocusedShot": "screenshots/purchase-contracts-invalid-draft-1280-refocused.png",
+    "corrected": {
+      "title": "新增采购合同",
+      "text": "新增采购合同 库存/手工采购合同 合同号 合同日期 选择供应商 从供应商资料选择 供应商名称 采购员 选择采购员 QC 负责人 从系统用户选择 币种 交货日期 来源 手工采购 付款条款 合同备注 合同商品明细 已添加 0 个商品，可分别调整规格、数量、单位和采购单价。 添加商品 商品 规格/型号 数量 单位 单价 金额 行备注 操作 商品 规格/型号 数量 单位 单价 金额 行备注 操作 暂未添加商品，请点击“添加商品”批量选择 取 消 新增采购合同",
+      "fieldValue": "UIQA-未保存校验草稿",
+      "fieldInvalid": "false",
+      "native": "",
+      "focused": true,
+      "focusId": "purchase-contract-supplier-name",
+      "active": "",
+      "description": "",
+      "localErrors": [],
+      "label": "供应商名称",
+      "star": true,
+      "border": "rgb(223, 227, 232)",
+      "shadow": "none",
+      "invalid": [],
+      "alerts": []
+    },
+    "correctedShot": "screenshots/purchase-contracts-invalid-draft-1280-corrected.png",
+    "after": [
+      "56cd6434-f367-4553-8caf-092a96ab097d"
+    ]
+  },
+  {
+    "route": "/purchase/contracts",
+    "view": [
+      390,
+      844
+    ],
+    "guard": "blank",
+    "build": "index-DZnz6Nwi.js",
+    "before": [
+      "56cd6434-f367-4553-8caf-092a96ab097d"
+    ],
+    "pre": {
+      "title": "新增采购合同",
+      "action": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[3]/div[1]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[1]/div[3]/label[1]/input[1]",
+      "value": "",
+      "invalid": false,
+      "fieldEnabled": true,
+      "safeNative": false,
+      "emptyLines": true,
+      "selectPlaceholder": "",
+      "selectEmpty": false
+    },
+    "triggered": {
+      "title": "新增采购合同",
+      "text": "新增采购合同 库存/手工采购合同 合同号 合同日期 选择供应商 从供应商资料选择 供应商名称 请填写供应商名称 采购员 选择采购员 QC 负责人 从系统用户选择 币种 交货日期 来源 手工采购 付款条款 合同备注 合同商品明细 已添加 0 个商品，可分别调整规格、数量、单位和采购单价。 添加商品 商品 规格/型号 数量 单位 单价 金额 行备注 操作 商品 规格/型号 数量 单位 单价 金额 行备注 操作 暂未添加商品，请点击“添加商品”批量选择 取 消 新增采购合同",
+      "fieldValue": "",
+      "fieldInvalid": "true",
+      "native": "",
+      "focused": true,
+      "focusId": "purchase-contract-supplier-name",
+      "active": "",
+      "description": "请填写供应商名称",
+      "localErrors": [
+        "请填写供应商名称"
+      ],
+      "label": "供应商名称 请填写供应商名称",
+      "star": true,
+      "border": "rgb(196, 61, 75)",
+      "shadow": "color(srgb 0.768627 0.239216 0.294118 / 0.16) 0px 0px 0px 2px",
+      "invalid": [
+        {
+          "label": "供应商名称 请填写供应商名称",
+          "tag": "INPUT"
+        }
+      ],
+      "alerts": [
+        {
+          "text": "请填写供应商名称",
+          "inside": true,
+          "toast": false
+        }
+      ]
+    },
+    "shot": "screenshots/purchase-contracts-invalid-draft-390-initial.png",
+    "afterBlur": {
+      "title": "新增采购合同",
+      "text": "新增采购合同 库存/手工采购合同 合同号 合同日期 选择供应商 从供应商资料选择 供应商名称 请填写供应商名称 采购员 选择采购员 QC 负责人 从系统用户选择 币种 交货日期 来源 手工采购 付款条款 合同备注 合同商品明细 已添加 0 个商品，可分别调整规格、数量、单位和采购单价。 添加商品 商品 规格/型号 数量 单位 单价 金额 行备注 操作 商品 规格/型号 数量 单位 单价 金额 行备注 操作 暂未添加商品，请点击“添加商品”批量选择 取 消 新增采购合同",
+      "fieldValue": "",
+      "fieldInvalid": "true",
+      "native": "",
+      "focused": false,
+      "focusId": "",
+      "active": "",
+      "description": "请填写供应商名称",
+      "localErrors": [
+        "请填写供应商名称"
+      ],
+      "label": "供应商名称 请填写供应商名称",
+      "star": true,
+      "border": "rgb(196, 61, 75)",
+      "shadow": "none",
+      "invalid": [
+        {
+          "label": "供应商名称 请填写供应商名称",
+          "tag": "INPUT"
+        }
+      ],
+      "alerts": [
+        {
+          "text": "请填写供应商名称",
+          "inside": true,
+          "toast": false
+        }
+      ]
+    },
+    "persistentShot": "screenshots/purchase-contracts-invalid-draft-390-persistent.png",
+    "refocused": {
+      "title": "新增采购合同",
+      "text": "新增采购合同 库存/手工采购合同 合同号 合同日期 选择供应商 从供应商资料选择 供应商名称 请填写供应商名称 采购员 选择采购员 QC 负责人 从系统用户选择 币种 交货日期 来源 手工采购 付款条款 合同备注 合同商品明细 已添加 0 个商品，可分别调整规格、数量、单位和采购单价。 添加商品 商品 规格/型号 数量 单位 单价 金额 行备注 操作 商品 规格/型号 数量 单位 单价 金额 行备注 操作 暂未添加商品，请点击“添加商品”批量选择 取 消 新增采购合同",
+      "fieldValue": "",
+      "fieldInvalid": "true",
+      "native": "",
+      "focused": true,
+      "focusId": "purchase-contract-supplier-name",
+      "active": "",
+      "description": "请填写供应商名称",
+      "localErrors": [
+        "请填写供应商名称"
+      ],
+      "label": "供应商名称 请填写供应商名称",
+      "star": true,
+      "border": "rgb(196, 61, 75)",
+      "shadow": "color(srgb 0.768627 0.239216 0.294118 / 0.16) 0px 0px 0px 2px",
+      "invalid": [
+        {
+          "label": "供应商名称 请填写供应商名称",
+          "tag": "INPUT"
+        }
+      ],
+      "alerts": [
+        {
+          "text": "请填写供应商名称",
+          "inside": true,
+          "toast": false
+        }
+      ]
+    },
+    "refocusedShot": "screenshots/purchase-contracts-invalid-draft-390-refocused.png",
+    "corrected": {
+      "title": "新增采购合同",
+      "text": "新增采购合同 库存/手工采购合同 合同号 合同日期 选择供应商 从供应商资料选择 供应商名称 采购员 选择采购员 QC 负责人 从系统用户选择 币种 交货日期 来源 手工采购 付款条款 合同备注 合同商品明细 已添加 0 个商品，可分别调整规格、数量、单位和采购单价。 添加商品 商品 规格/型号 数量 单位 单价 金额 行备注 操作 商品 规格/型号 数量 单位 单价 金额 行备注 操作 暂未添加商品，请点击“添加商品”批量选择 取 消 新增采购合同",
+      "fieldValue": "UIQA-未保存校验草稿",
+      "fieldInvalid": "false",
+      "native": "",
+      "focused": true,
+      "focusId": "purchase-contract-supplier-name",
+      "active": "",
+      "description": "",
+      "localErrors": [],
+      "label": "供应商名称",
+      "star": true,
+      "border": "rgb(223, 227, 232)",
+      "shadow": "none",
+      "invalid": [],
+      "alerts": []
+    },
+    "correctedShot": "screenshots/purchase-contracts-invalid-draft-390-corrected.png",
+    "after": [
+      "56cd6434-f367-4553-8caf-092a96ab097d"
+    ]
+  },
+  {
+    "route": "/quality/inspections",
+    "view": [
+      1440,
+      900
+    ],
+    "guard": "contract",
+    "build": "index-DZnz6Nwi.js",
+    "before": [
+      "f2276b75-242c-4f11-a075-42924404b134"
+    ],
+    "pre": {
+      "title": "新增 QC 任务",
+      "action": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[3]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[1]/div[2]/label[2]/div[1]/div[1]/input[1]",
+      "value": "",
+      "invalid": false,
+      "fieldEnabled": true,
+      "safeNative": false,
+      "emptyLines": false,
+      "selectPlaceholder": "输入合同号或供应商搜索",
+      "selectEmpty": true
+    },
+    "triggered": {
+      "title": "新增 QC 任务",
+      "text": "新增 QC 任务 建立 QC 任务 这里只建立任务，不填写查验结果 负责人将在“我的 QC 任务”中开始查验并登记结果。 请完善以下 1 项信息 采购合同：请选择采购合同 任务信息 QC 任务单号 采购合同 * 输入合同号或供应商搜索 请选择采购合同 排期时间 * 负责人 * 系统管理员 / admin / 管理部 任务说明 附件组 取 消 创建 QC 任务",
+      "fieldValue": "",
+      "fieldInvalid": "true",
+      "native": "",
+      "focused": true,
+      "focusId": "quality-contract-id",
+      "active": "",
+      "description": "请选择采购合同",
+      "localErrors": [
+        "请选择采购合同"
+      ],
+      "label": "采购合同 * 输入合同号或供应商搜索 请选择采购合同",
+      "star": true,
+      "border": "rgb(196, 61, 75)",
+      "shadow": "color(srgb 0.768627 0.239216 0.294118 / 0.12) 0px 0px 0px 2px",
+      "invalid": [
+        {
+          "label": "采购合同 * 输入合同号或供应商搜索 请选择采购合同",
+          "tag": "DIV"
+        },
+        {
+          "label": "采购合同",
+          "tag": "INPUT"
+        }
+      ],
+      "alerts": [
+        {
+          "text": "这里只建立任务，不填写查验结果 负责人将在“我的 QC 任务”中开始查验并登记结果。",
+          "inside": true,
+          "toast": false
+        },
+        {
+          "text": "请完善以下 1 项信息 采购合同：请选择采购合同",
+          "inside": true,
+          "toast": false
+        },
+        {
+          "text": "请完善 1 项信息：采购合同",
+          "inside": false,
+          "toast": true
+        }
+      ]
+    },
+    "shot": "screenshots/quality-inspections-invalid-draft-1440-initial.png",
+    "afterBlur": {
+      "title": "新增 QC 任务",
+      "text": "新增 QC 任务 建立 QC 任务 这里只建立任务，不填写查验结果 负责人将在“我的 QC 任务”中开始查验并登记结果。 请完善以下 1 项信息 采购合同：请选择采购合同 任务信息 QC 任务单号 采购合同 * 输入合同号或供应商搜索 请选择采购合同 排期时间 * 负责人 * 系统管理员 / admin / 管理部 任务说明 附件组 取 消 创建 QC 任务",
+      "fieldValue": "",
+      "fieldInvalid": "true",
+      "native": "",
+      "focused": false,
+      "focusId": "",
+      "active": "",
+      "description": "请选择采购合同",
+      "localErrors": [
+        "请选择采购合同"
+      ],
+      "label": "采购合同 * 输入合同号或供应商搜索 请选择采购合同",
+      "star": true,
+      "border": "rgb(196, 61, 75)",
+      "shadow": "color(srgb 0.768627 0.239216 0.294118 / 0.12) 0px 0px 0px 2px",
+      "invalid": [
+        {
+          "label": "采购合同 * 输入合同号或供应商搜索 请选择采购合同",
+          "tag": "DIV"
+        },
+        {
+          "label": "采购合同",
+          "tag": "INPUT"
+        }
+      ],
+      "alerts": [
+        {
+          "text": "这里只建立任务，不填写查验结果 负责人将在“我的 QC 任务”中开始查验并登记结果。",
+          "inside": true,
+          "toast": false
+        },
+        {
+          "text": "请完善以下 1 项信息 采购合同：请选择采购合同",
+          "inside": true,
+          "toast": false
+        }
+      ]
+    },
+    "persistentShot": "screenshots/quality-inspections-invalid-draft-1440-persistent.png",
+    "refocused": {
+      "title": "新增 QC 任务",
+      "text": "新增 QC 任务 建立 QC 任务 这里只建立任务，不填写查验结果 负责人将在“我的 QC 任务”中开始查验并登记结果。 请完善以下 1 项信息 采购合同：请选择采购合同 任务信息 QC 任务单号 采购合同 * 输入合同号或供应商搜索 请选择采购合同 排期时间 * 负责人 * 系统管理员 / admin / 管理部 任务说明 附件组 取 消 创建 QC 任务",
+      "fieldValue": "",
+      "fieldInvalid": "true",
+      "native": "",
+      "focused": true,
+      "focusId": "quality-contract-id",
+      "active": "",
+      "description": "请选择采购合同",
+      "localErrors": [
+        "请选择采购合同"
+      ],
+      "label": "采购合同 * 输入合同号或供应商搜索 请选择采购合同",
+      "star": true,
+      "border": "rgb(196, 61, 75)",
+      "shadow": "color(srgb 0.768627 0.239216 0.294118 / 0.12) 0px 0px 0px 2px",
+      "invalid": [
+        {
+          "label": "采购合同 * 输入合同号或供应商搜索 请选择采购合同",
+          "tag": "DIV"
+        },
+        {
+          "label": "采购合同",
+          "tag": "INPUT"
+        }
+      ],
+      "alerts": [
+        {
+          "text": "这里只建立任务，不填写查验结果 负责人将在“我的 QC 任务”中开始查验并登记结果。",
+          "inside": true,
+          "toast": false
+        },
+        {
+          "text": "请完善以下 1 项信息 采购合同：请选择采购合同",
+          "inside": true,
+          "toast": false
+        }
+      ]
+    },
+    "refocusedShot": "screenshots/quality-inspections-invalid-draft-1440-refocused.png",
+    "corrected": {
+      "title": "新增 QC 任务",
+      "text": "新增 QC 任务 建立 QC 任务 这里只建立任务，不填写查验结果 负责人将在“我的 QC 任务”中开始查验并登记结果。 任务信息 QC 任务单号 采购合同 * PC-HR36RU / QA261112 测试供应商 PC-HR36RU / QA261112 测试供应商 排期时间 * 负责人 * 系统管理员 / admin / 管理部 任务说明 附件组 取 消 创建 QC 任务",
+      "fieldValue": "",
+      "fieldInvalid": "false",
+      "native": "",
+      "focused": true,
+      "focusId": "quality-contract-id",
+      "active": "",
+      "description": "",
+      "localErrors": [],
+      "label": "采购合同 * PC-HR36RU / QA261112 测试供应商 PC-HR36RU / QA261112 测试供应商",
+      "star": true,
+      "border": "rgb(49, 91, 214)",
+      "shadow": "color(srgb 0.192157 0.356863 0.839216 / 0.14) 0px 0px 0px 3px, rgba(10, 14, 23, 0.06) 0px 2px 8px 0px",
+      "invalid": [],
+      "alerts": [
+        {
+          "text": "这里只建立任务，不填写查验结果 负责人将在“我的 QC 任务”中开始查验并登记结果。",
+          "inside": true,
+          "toast": false
+        }
+      ]
+    },
+    "correctedShot": "screenshots/quality-inspections-invalid-draft-1440-corrected.png",
+    "after": [
+      "f2276b75-242c-4f11-a075-42924404b134"
+    ]
+  },
+  {
+    "route": "/quality/inspections",
+    "view": [
+      1280,
+      720
+    ],
+    "guard": "contract",
+    "build": "index-DZnz6Nwi.js",
+    "before": [
+      "f2276b75-242c-4f11-a075-42924404b134"
+    ],
+    "pre": {
+      "title": "新增 QC 任务",
+      "action": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[3]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[1]/div[2]/label[2]/div[1]/div[1]/input[1]",
+      "value": "",
+      "invalid": false,
+      "fieldEnabled": true,
+      "safeNative": false,
+      "emptyLines": false,
+      "selectPlaceholder": "输入合同号或供应商搜索",
+      "selectEmpty": true
+    },
+    "triggered": {
+      "title": "新增 QC 任务",
+      "text": "新增 QC 任务 建立 QC 任务 这里只建立任务，不填写查验结果 负责人将在“我的 QC 任务”中开始查验并登记结果。 请完善以下 1 项信息 采购合同：请选择采购合同 任务信息 QC 任务单号 采购合同 * 输入合同号或供应商搜索 请选择采购合同 排期时间 * 负责人 * 系统管理员 / admin / 管理部 任务说明 附件组 取 消 创建 QC 任务",
+      "fieldValue": "",
+      "fieldInvalid": "true",
+      "native": "",
+      "focused": true,
+      "focusId": "quality-contract-id",
+      "active": "",
+      "description": "请选择采购合同",
+      "localErrors": [
+        "请选择采购合同"
+      ],
+      "label": "采购合同 * 输入合同号或供应商搜索 请选择采购合同",
+      "star": true,
+      "border": "rgb(196, 61, 75)",
+      "shadow": "color(srgb 0.768627 0.239216 0.294118 / 0.12) 0px 0px 0px 2px",
+      "invalid": [
+        {
+          "label": "采购合同 * 输入合同号或供应商搜索 请选择采购合同",
+          "tag": "DIV"
+        },
+        {
+          "label": "采购合同",
+          "tag": "INPUT"
+        }
+      ],
+      "alerts": [
+        {
+          "text": "这里只建立任务，不填写查验结果 负责人将在“我的 QC 任务”中开始查验并登记结果。",
+          "inside": true,
+          "toast": false
+        },
+        {
+          "text": "请完善以下 1 项信息 采购合同：请选择采购合同",
+          "inside": true,
+          "toast": false
+        },
+        {
+          "text": "请完善 1 项信息：采购合同",
+          "inside": false,
+          "toast": true
+        }
+      ]
+    },
+    "shot": "screenshots/quality-inspections-invalid-draft-1280-initial.png",
+    "afterBlur": {
+      "title": "新增 QC 任务",
+      "text": "新增 QC 任务 建立 QC 任务 这里只建立任务，不填写查验结果 负责人将在“我的 QC 任务”中开始查验并登记结果。 请完善以下 1 项信息 采购合同：请选择采购合同 任务信息 QC 任务单号 采购合同 * 输入合同号或供应商搜索 请选择采购合同 排期时间 * 负责人 * 系统管理员 / admin / 管理部 任务说明 附件组 取 消 创建 QC 任务",
+      "fieldValue": "",
+      "fieldInvalid": "true",
+      "native": "",
+      "focused": false,
+      "focusId": "",
+      "active": "",
+      "description": "请选择采购合同",
+      "localErrors": [
+        "请选择采购合同"
+      ],
+      "label": "采购合同 * 输入合同号或供应商搜索 请选择采购合同",
+      "star": true,
+      "border": "rgb(196, 61, 75)",
+      "shadow": "color(srgb 0.768627 0.239216 0.294118 / 0.12) 0px 0px 0px 2px",
+      "invalid": [
+        {
+          "label": "采购合同 * 输入合同号或供应商搜索 请选择采购合同",
+          "tag": "DIV"
+        },
+        {
+          "label": "采购合同",
+          "tag": "INPUT"
+        }
+      ],
+      "alerts": [
+        {
+          "text": "这里只建立任务，不填写查验结果 负责人将在“我的 QC 任务”中开始查验并登记结果。",
+          "inside": true,
+          "toast": false
+        },
+        {
+          "text": "请完善以下 1 项信息 采购合同：请选择采购合同",
+          "inside": true,
+          "toast": false
+        }
+      ]
+    },
+    "persistentShot": "screenshots/quality-inspections-invalid-draft-1280-persistent.png",
+    "refocused": {
+      "title": "新增 QC 任务",
+      "text": "新增 QC 任务 建立 QC 任务 这里只建立任务，不填写查验结果 负责人将在“我的 QC 任务”中开始查验并登记结果。 请完善以下 1 项信息 采购合同：请选择采购合同 任务信息 QC 任务单号 采购合同 * 输入合同号或供应商搜索 请选择采购合同 排期时间 * 负责人 * 系统管理员 / admin / 管理部 任务说明 附件组 取 消 创建 QC 任务",
+      "fieldValue": "",
+      "fieldInvalid": "true",
+      "native": "",
+      "focused": true,
+      "focusId": "quality-contract-id",
+      "active": "",
+      "description": "请选择采购合同",
+      "localErrors": [
+        "请选择采购合同"
+      ],
+      "label": "采购合同 * 输入合同号或供应商搜索 请选择采购合同",
+      "star": true,
+      "border": "rgb(196, 61, 75)",
+      "shadow": "color(srgb 0.768627 0.239216 0.294118 / 0.12) 0px 0px 0px 2px",
+      "invalid": [
+        {
+          "label": "采购合同 * 输入合同号或供应商搜索 请选择采购合同",
+          "tag": "DIV"
+        },
+        {
+          "label": "采购合同",
+          "tag": "INPUT"
+        }
+      ],
+      "alerts": [
+        {
+          "text": "这里只建立任务，不填写查验结果 负责人将在“我的 QC 任务”中开始查验并登记结果。",
+          "inside": true,
+          "toast": false
+        },
+        {
+          "text": "请完善以下 1 项信息 采购合同：请选择采购合同",
+          "inside": true,
+          "toast": false
+        }
+      ]
+    },
+    "refocusedShot": "screenshots/quality-inspections-invalid-draft-1280-refocused.png",
+    "corrected": {
+      "title": "新增 QC 任务",
+      "text": "新增 QC 任务 建立 QC 任务 这里只建立任务，不填写查验结果 负责人将在“我的 QC 任务”中开始查验并登记结果。 任务信息 QC 任务单号 采购合同 * PC-HR36RU / QA261112 测试供应商 PC-HR36RU / QA261112 测试供应商 排期时间 * 负责人 * 系统管理员 / admin / 管理部 任务说明 附件组 取 消 创建 QC 任务",
+      "fieldValue": "",
+      "fieldInvalid": "false",
+      "native": "",
+      "focused": true,
+      "focusId": "quality-contract-id",
+      "active": "",
+      "description": "",
+      "localErrors": [],
+      "label": "采购合同 * PC-HR36RU / QA261112 测试供应商 PC-HR36RU / QA261112 测试供应商",
+      "star": true,
+      "border": "rgb(49, 91, 214)",
+      "shadow": "color(srgb 0.192157 0.356863 0.839216 / 0.14) 0px 0px 0px 3px, rgba(10, 14, 23, 0.06) 0px 2px 8px 0px",
+      "invalid": [],
+      "alerts": [
+        {
+          "text": "这里只建立任务，不填写查验结果 负责人将在“我的 QC 任务”中开始查验并登记结果。",
+          "inside": true,
+          "toast": false
+        }
+      ]
+    },
+    "correctedShot": "screenshots/quality-inspections-invalid-draft-1280-corrected.png",
+    "after": [
+      "f2276b75-242c-4f11-a075-42924404b134"
+    ]
+  },
+  {
+    "route": "/quality/inspections",
+    "view": [
+      390,
+      844
+    ],
+    "guard": "contract",
+    "build": "index-DZnz6Nwi.js",
+    "before": [
+      "f2276b75-242c-4f11-a075-42924404b134"
+    ],
+    "pre": {
+      "title": "新增 QC 任务",
+      "action": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[3]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[1]/div[2]/label[2]/div[1]/div[1]/input[1]",
+      "value": "",
+      "invalid": false,
+      "fieldEnabled": true,
+      "safeNative": false,
+      "emptyLines": false,
+      "selectPlaceholder": "输入合同号或供应商搜索",
+      "selectEmpty": true
+    },
+    "triggered": {
+      "title": "新增 QC 任务",
+      "text": "新增 QC 任务 建立 QC 任务 这里只建立任务，不填写查验结果 负责人将在“我的 QC 任务”中开始查验并登记结果。 请完善以下 1 项信息 采购合同：请选择采购合同 任务信息 QC 任务单号 采购合同 * 输入合同号或供应商搜索 请选择采购合同 排期时间 * 负责人 * 系统管理员 / admin / 管理部 任务说明 附件组 取 消 创建 QC 任务",
+      "fieldValue": "",
+      "fieldInvalid": "true",
+      "native": "",
+      "focused": true,
+      "focusId": "quality-contract-id",
+      "active": "",
+      "description": "请选择采购合同",
+      "localErrors": [
+        "请选择采购合同"
+      ],
+      "label": "采购合同 * 输入合同号或供应商搜索 请选择采购合同",
+      "star": true,
+      "border": "rgb(196, 61, 75)",
+      "shadow": "color(srgb 0.768627 0.239216 0.294118 / 0.12) 0px 0px 0px 2px",
+      "invalid": [
+        {
+          "label": "采购合同 * 输入合同号或供应商搜索 请选择采购合同",
+          "tag": "DIV"
+        },
+        {
+          "label": "采购合同",
+          "tag": "INPUT"
+        }
+      ],
+      "alerts": [
+        {
+          "text": "这里只建立任务，不填写查验结果 负责人将在“我的 QC 任务”中开始查验并登记结果。",
+          "inside": true,
+          "toast": false
+        },
+        {
+          "text": "请完善以下 1 项信息 采购合同：请选择采购合同",
+          "inside": true,
+          "toast": false
+        },
+        {
+          "text": "请完善 1 项信息：采购合同",
+          "inside": false,
+          "toast": true
+        }
+      ]
+    },
+    "shot": "screenshots/quality-inspections-invalid-draft-390-initial.png",
+    "afterBlur": {
+      "title": "新增 QC 任务",
+      "text": "新增 QC 任务 建立 QC 任务 这里只建立任务，不填写查验结果 负责人将在“我的 QC 任务”中开始查验并登记结果。 请完善以下 1 项信息 采购合同：请选择采购合同 任务信息 QC 任务单号 采购合同 * 输入合同号或供应商搜索 请选择采购合同 排期时间 * 负责人 * 系统管理员 / admin / 管理部 任务说明 附件组 取 消 创建 QC 任务",
+      "fieldValue": "",
+      "fieldInvalid": "true",
+      "native": "",
+      "focused": false,
+      "focusId": "",
+      "active": "",
+      "description": "请选择采购合同",
+      "localErrors": [
+        "请选择采购合同"
+      ],
+      "label": "采购合同 * 输入合同号或供应商搜索 请选择采购合同",
+      "star": true,
+      "border": "rgb(196, 61, 75)",
+      "shadow": "color(srgb 0.768627 0.239216 0.294118 / 0.12) 0px 0px 0px 2px",
+      "invalid": [
+        {
+          "label": "采购合同 * 输入合同号或供应商搜索 请选择采购合同",
+          "tag": "DIV"
+        },
+        {
+          "label": "采购合同",
+          "tag": "INPUT"
+        }
+      ],
+      "alerts": [
+        {
+          "text": "这里只建立任务，不填写查验结果 负责人将在“我的 QC 任务”中开始查验并登记结果。",
+          "inside": true,
+          "toast": false
+        },
+        {
+          "text": "请完善以下 1 项信息 采购合同：请选择采购合同",
+          "inside": true,
+          "toast": false
+        }
+      ]
+    },
+    "persistentShot": "screenshots/quality-inspections-invalid-draft-390-persistent.png",
+    "refocused": {
+      "title": "新增 QC 任务",
+      "text": "新增 QC 任务 建立 QC 任务 这里只建立任务，不填写查验结果 负责人将在“我的 QC 任务”中开始查验并登记结果。 请完善以下 1 项信息 采购合同：请选择采购合同 任务信息 QC 任务单号 采购合同 * 输入合同号或供应商搜索 请选择采购合同 排期时间 * 负责人 * 系统管理员 / admin / 管理部 任务说明 附件组 取 消 创建 QC 任务",
+      "fieldValue": "",
+      "fieldInvalid": "true",
+      "native": "",
+      "focused": true,
+      "focusId": "quality-contract-id",
+      "active": "",
+      "description": "请选择采购合同",
+      "localErrors": [
+        "请选择采购合同"
+      ],
+      "label": "采购合同 * 输入合同号或供应商搜索 请选择采购合同",
+      "star": true,
+      "border": "rgb(196, 61, 75)",
+      "shadow": "color(srgb 0.768627 0.239216 0.294118 / 0.12) 0px 0px 0px 2px",
+      "invalid": [
+        {
+          "label": "采购合同 * 输入合同号或供应商搜索 请选择采购合同",
+          "tag": "DIV"
+        },
+        {
+          "label": "采购合同",
+          "tag": "INPUT"
+        }
+      ],
+      "alerts": [
+        {
+          "text": "这里只建立任务，不填写查验结果 负责人将在“我的 QC 任务”中开始查验并登记结果。",
+          "inside": true,
+          "toast": false
+        },
+        {
+          "text": "请完善以下 1 项信息 采购合同：请选择采购合同",
+          "inside": true,
+          "toast": false
+        }
+      ]
+    },
+    "refocusedShot": "screenshots/quality-inspections-invalid-draft-390-refocused.png",
+    "corrected": {
+      "title": "新增 QC 任务",
+      "text": "新增 QC 任务 建立 QC 任务 这里只建立任务，不填写查验结果 负责人将在“我的 QC 任务”中开始查验并登记结果。 任务信息 QC 任务单号 采购合同 * PC-HR36RU / QA261112 测试供应商 PC-HR36RU / QA261112 测试供应商 排期时间 * 负责人 * 系统管理员 / admin / 管理部 任务说明 附件组 取 消 创建 QC 任务",
+      "fieldValue": "",
+      "fieldInvalid": "false",
+      "native": "",
+      "focused": true,
+      "focusId": "quality-contract-id",
+      "active": "",
+      "description": "",
+      "localErrors": [],
+      "label": "采购合同 * PC-HR36RU / QA261112 测试供应商 PC-HR36RU / QA261112 测试供应商",
+      "star": true,
+      "border": "rgb(49, 91, 214)",
+      "shadow": "color(srgb 0.192157 0.356863 0.839216 / 0.14) 0px 0px 0px 3px, rgba(10, 14, 23, 0.06) 0px 2px 8px 0px",
+      "invalid": [],
+      "alerts": [
+        {
+          "text": "这里只建立任务，不填写查验结果 负责人将在“我的 QC 任务”中开始查验并登记结果。",
+          "inside": true,
+          "toast": false
+        }
+      ]
+    },
+    "correctedShot": "screenshots/quality-inspections-invalid-draft-390-corrected.png",
+    "after": [
+      "f2276b75-242c-4f11-a075-42924404b134"
+    ]
+  },
+  {
+    "route": "/warehouse/outbound-orders",
+    "view": [
+      1440,
+      900
+    ],
+    "guard": "native",
+    "build": "index-DZnz6Nwi.js",
+    "before": [
+      "d720a3af-84c3-40ee-b51c-e896fb43e75c"
+    ],
+    "pre": {
+      "title": "出库单生成和审批",
+      "action": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[1]/button[1]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[1]/label[3]/input[1]",
+      "value": "",
+      "invalid": true,
+      "fieldEnabled": true,
+      "safeNative": true,
+      "emptyLines": false,
+      "selectPlaceholder": "",
+      "selectEmpty": false
+    },
+    "triggered": {
+      "title": "出库单生成和审批",
+      "text": "出库单生成和审批 出库登记 从出库计划生成 出库计划 OP-SP-DAEPEG / SP-DAEPEG / 已关闭 出库单号 出库模式 正式出库 出库日期 仓库 QA261112 测试仓库 库位 QA261112-A01 先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。 经办人 请填写经办人 异常原因 生成出库单 提交和审批 提交审批 审批人 审批日期 授权负库存出库 审批出库",
+      "fieldValue": "",
+      "fieldInvalid": "true",
+      "native": "请填写此字段。",
+      "focused": true,
+      "focusId": "outbound-order-operator",
+      "active": "",
+      "description": "请填写经办人",
+      "localErrors": [
+        "请填写经办人"
+      ],
+      "label": "经办人 请填写经办人",
+      "star": true,
+      "border": "rgb(196, 61, 75)",
+      "shadow": "none",
+      "invalid": [
+        {
+          "label": "经办人 请填写经办人",
+          "tag": "INPUT"
+        }
+      ],
+      "alerts": [
+        {
+          "text": "请填写经办人",
+          "inside": true,
+          "toast": false
+        }
+      ]
+    },
+    "shot": "screenshots/warehouse-outbound-orders-invalid-draft-1440-initial.png",
+    "afterBlur": {
+      "title": "出库单生成和审批",
+      "text": "出库单生成和审批 出库登记 从出库计划生成 出库计划 OP-SP-DAEPEG / SP-DAEPEG / 已关闭 出库单号 出库模式 正式出库 出库日期 仓库 QA261112 测试仓库 库位 QA261112-A01 先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。 经办人 请填写经办人 异常原因 生成出库单 提交和审批 提交审批 审批人 审批日期 授权负库存出库 审批出库",
+      "fieldValue": "",
+      "fieldInvalid": "true",
+      "native": "请填写此字段。",
+      "focused": false,
+      "focusId": "",
+      "active": "",
+      "description": "请填写经办人",
+      "localErrors": [
+        "请填写经办人"
+      ],
+      "label": "经办人 请填写经办人",
+      "star": true,
+      "border": "rgb(196, 61, 75)",
+      "shadow": "none",
+      "invalid": [
+        {
+          "label": "经办人 请填写经办人",
+          "tag": "INPUT"
+        }
+      ],
+      "alerts": [
+        {
+          "text": "请填写经办人",
+          "inside": true,
+          "toast": false
+        }
+      ]
+    },
+    "persistentShot": "screenshots/warehouse-outbound-orders-invalid-draft-1440-persistent.png",
+    "refocused": {
+      "title": "出库单生成和审批",
+      "text": "出库单生成和审批 出库登记 从出库计划生成 出库计划 OP-SP-DAEPEG / SP-DAEPEG / 已关闭 出库单号 出库模式 正式出库 出库日期 仓库 QA261112 测试仓库 库位 QA261112-A01 先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。 经办人 请填写经办人 异常原因 生成出库单 提交和审批 提交审批 审批人 审批日期 授权负库存出库 审批出库",
+      "fieldValue": "",
+      "fieldInvalid": "true",
+      "native": "请填写此字段。",
+      "focused": true,
+      "focusId": "outbound-order-operator",
+      "active": "",
+      "description": "请填写经办人",
+      "localErrors": [
+        "请填写经办人"
+      ],
+      "label": "经办人 请填写经办人",
+      "star": true,
+      "border": "rgb(196, 61, 75)",
+      "shadow": "none",
+      "invalid": [
+        {
+          "label": "经办人 请填写经办人",
+          "tag": "INPUT"
+        }
+      ],
+      "alerts": [
+        {
+          "text": "请填写经办人",
+          "inside": true,
+          "toast": false
+        }
+      ]
+    },
+    "refocusedShot": "screenshots/warehouse-outbound-orders-invalid-draft-1440-refocused.png",
+    "corrected": {
+      "title": "出库单生成和审批",
+      "text": "出库单生成和审批 出库登记 从出库计划生成 出库计划 OP-SP-DAEPEG / SP-DAEPEG / 已关闭 出库单号 出库模式 正式出库 出库日期 仓库 QA261112 测试仓库 库位 QA261112-A01 先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。 经办人 异常原因 生成出库单 提交和审批 提交审批 审批人 审批日期 授权负库存出库 审批出库",
+      "fieldValue": "UIQA-未保存校验草稿",
+      "fieldInvalid": "false",
+      "native": "",
+      "focused": true,
+      "focusId": "outbound-order-operator",
+      "active": "",
+      "description": "",
+      "localErrors": [],
+      "label": "经办人",
+      "star": true,
+      "border": "rgb(223, 227, 232)",
+      "shadow": "none",
+      "invalid": [],
+      "alerts": []
+    },
+    "correctedShot": "screenshots/warehouse-outbound-orders-invalid-draft-1440-corrected.png",
+    "after": [
+      "d720a3af-84c3-40ee-b51c-e896fb43e75c"
+    ]
+  },
+  {
+    "route": "/warehouse/outbound-orders",
+    "view": [
+      1280,
+      720
+    ],
+    "guard": "native",
+    "build": "index-DZnz6Nwi.js",
+    "before": [
+      "d720a3af-84c3-40ee-b51c-e896fb43e75c"
+    ],
+    "pre": {
+      "title": "出库单生成和审批",
+      "action": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[1]/button[1]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[1]/label[3]/input[1]",
+      "value": "",
+      "invalid": true,
+      "fieldEnabled": true,
+      "safeNative": true,
+      "emptyLines": false,
+      "selectPlaceholder": "",
+      "selectEmpty": false
+    },
+    "triggered": {
+      "title": "出库单生成和审批",
+      "text": "出库单生成和审批 出库登记 从出库计划生成 出库计划 OP-SP-DAEPEG / SP-DAEPEG / 已关闭 出库单号 出库模式 正式出库 出库日期 仓库 QA261112 测试仓库 库位 QA261112-A01 先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。 经办人 请填写经办人 异常原因 生成出库单 提交和审批 提交审批 审批人 审批日期 授权负库存出库 审批出库",
+      "fieldValue": "",
+      "fieldInvalid": "true",
+      "native": "请填写此字段。",
+      "focused": true,
+      "focusId": "outbound-order-operator",
+      "active": "",
+      "description": "请填写经办人",
+      "localErrors": [
+        "请填写经办人"
+      ],
+      "label": "经办人 请填写经办人",
+      "star": true,
+      "border": "rgb(196, 61, 75)",
+      "shadow": "none",
+      "invalid": [
+        {
+          "label": "经办人 请填写经办人",
+          "tag": "INPUT"
+        }
+      ],
+      "alerts": [
+        {
+          "text": "请填写经办人",
+          "inside": true,
+          "toast": false
+        }
+      ]
+    },
+    "shot": "screenshots/warehouse-outbound-orders-invalid-draft-1280-initial.png",
+    "afterBlur": {
+      "title": "出库单生成和审批",
+      "text": "出库单生成和审批 出库登记 从出库计划生成 出库计划 OP-SP-DAEPEG / SP-DAEPEG / 已关闭 出库单号 出库模式 正式出库 出库日期 仓库 QA261112 测试仓库 库位 QA261112-A01 先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。 经办人 请填写经办人 异常原因 生成出库单 提交和审批 提交审批 审批人 审批日期 授权负库存出库 审批出库",
+      "fieldValue": "",
+      "fieldInvalid": "true",
+      "native": "请填写此字段。",
+      "focused": false,
+      "focusId": "",
+      "active": "",
+      "description": "请填写经办人",
+      "localErrors": [
+        "请填写经办人"
+      ],
+      "label": "经办人 请填写经办人",
+      "star": true,
+      "border": "rgb(196, 61, 75)",
+      "shadow": "none",
+      "invalid": [
+        {
+          "label": "经办人 请填写经办人",
+          "tag": "INPUT"
+        }
+      ],
+      "alerts": [
+        {
+          "text": "请填写经办人",
+          "inside": true,
+          "toast": false
+        }
+      ]
+    },
+    "persistentShot": "screenshots/warehouse-outbound-orders-invalid-draft-1280-persistent.png",
+    "refocused": {
+      "title": "出库单生成和审批",
+      "text": "出库单生成和审批 出库登记 从出库计划生成 出库计划 OP-SP-DAEPEG / SP-DAEPEG / 已关闭 出库单号 出库模式 正式出库 出库日期 仓库 QA261112 测试仓库 库位 QA261112-A01 先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。 经办人 请填写经办人 异常原因 生成出库单 提交和审批 提交审批 审批人 审批日期 授权负库存出库 审批出库",
+      "fieldValue": "",
+      "fieldInvalid": "true",
+      "native": "请填写此字段。",
+      "focused": true,
+      "focusId": "outbound-order-operator",
+      "active": "",
+      "description": "请填写经办人",
+      "localErrors": [
+        "请填写经办人"
+      ],
+      "label": "经办人 请填写经办人",
+      "star": true,
+      "border": "rgb(196, 61, 75)",
+      "shadow": "none",
+      "invalid": [
+        {
+          "label": "经办人 请填写经办人",
+          "tag": "INPUT"
+        }
+      ],
+      "alerts": [
+        {
+          "text": "请填写经办人",
+          "inside": true,
+          "toast": false
+        }
+      ]
+    },
+    "refocusedShot": "screenshots/warehouse-outbound-orders-invalid-draft-1280-refocused.png",
+    "corrected": {
+      "title": "出库单生成和审批",
+      "text": "出库单生成和审批 出库登记 从出库计划生成 出库计划 OP-SP-DAEPEG / SP-DAEPEG / 已关闭 出库单号 出库模式 正式出库 出库日期 仓库 QA261112 测试仓库 库位 QA261112-A01 先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。 经办人 异常原因 生成出库单 提交和审批 提交审批 审批人 审批日期 授权负库存出库 审批出库",
+      "fieldValue": "UIQA-未保存校验草稿",
+      "fieldInvalid": "false",
+      "native": "",
+      "focused": true,
+      "focusId": "outbound-order-operator",
+      "active": "",
+      "description": "",
+      "localErrors": [],
+      "label": "经办人",
+      "star": true,
+      "border": "rgb(223, 227, 232)",
+      "shadow": "none",
+      "invalid": [],
+      "alerts": []
+    },
+    "correctedShot": "screenshots/warehouse-outbound-orders-invalid-draft-1280-corrected.png",
+    "after": [
+      "d720a3af-84c3-40ee-b51c-e896fb43e75c"
+    ]
+  },
+  {
+    "route": "/warehouse/outbound-orders",
+    "view": [
+      390,
+      844
+    ],
+    "guard": "native",
+    "build": "index-DZnz6Nwi.js",
+    "before": [
+      "d720a3af-84c3-40ee-b51c-e896fb43e75c"
+    ],
+    "pre": {
+      "title": "出库单生成和审批",
+      "action": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[1]/button[1]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[1]/label[3]/input[1]",
+      "value": "",
+      "invalid": true,
+      "fieldEnabled": true,
+      "safeNative": true,
+      "emptyLines": false,
+      "selectPlaceholder": "",
+      "selectEmpty": false
+    },
+    "triggered": {
+      "title": "出库单生成和审批",
+      "text": "出库单生成和审批 出库登记 从出库计划生成 出库计划 OP-SP-DAEPEG / SP-DAEPEG / 已关闭 出库单号 出库模式 正式出库 出库日期 仓库 QA261112 测试仓库 库位 QA261112-A01 先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。 经办人 请填写经办人 异常原因 生成出库单 提交和审批 提交审批 审批人 审批日期 授权负库存出库 审批出库",
+      "fieldValue": "",
+      "fieldInvalid": "true",
+      "native": "请填写此字段。",
+      "focused": true,
+      "focusId": "outbound-order-operator",
+      "active": "",
+      "description": "请填写经办人",
+      "localErrors": [
+        "请填写经办人"
+      ],
+      "label": "经办人 请填写经办人",
+      "star": true,
+      "border": "rgb(196, 61, 75)",
+      "shadow": "none",
+      "invalid": [
+        {
+          "label": "经办人 请填写经办人",
+          "tag": "INPUT"
+        }
+      ],
+      "alerts": [
+        {
+          "text": "请填写经办人",
+          "inside": true,
+          "toast": false
+        }
+      ]
+    },
+    "shot": "screenshots/warehouse-outbound-orders-invalid-draft-390-initial.png",
+    "afterBlur": {
+      "title": "出库单生成和审批",
+      "text": "出库单生成和审批 出库登记 从出库计划生成 出库计划 OP-SP-DAEPEG / SP-DAEPEG / 已关闭 出库单号 出库模式 正式出库 出库日期 仓库 QA261112 测试仓库 库位 QA261112-A01 先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。 经办人 请填写经办人 异常原因 生成出库单 提交和审批 提交审批 审批人 审批日期 授权负库存出库 审批出库",
+      "fieldValue": "",
+      "fieldInvalid": "true",
+      "native": "请填写此字段。",
+      "focused": false,
+      "focusId": "",
+      "active": "",
+      "description": "请填写经办人",
+      "localErrors": [
+        "请填写经办人"
+      ],
+      "label": "经办人 请填写经办人",
+      "star": true,
+      "border": "rgb(196, 61, 75)",
+      "shadow": "none",
+      "invalid": [
+        {
+          "label": "经办人 请填写经办人",
+          "tag": "INPUT"
+        }
+      ],
+      "alerts": [
+        {
+          "text": "请填写经办人",
+          "inside": true,
+          "toast": false
+        }
+      ]
+    },
+    "persistentShot": "screenshots/warehouse-outbound-orders-invalid-draft-390-persistent.png",
+    "refocused": {
+      "title": "出库单生成和审批",
+      "text": "出库单生成和审批 出库登记 从出库计划生成 出库计划 OP-SP-DAEPEG / SP-DAEPEG / 已关闭 出库单号 出库模式 正式出库 出库日期 仓库 QA261112 测试仓库 库位 QA261112-A01 先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。 经办人 请填写经办人 异常原因 生成出库单 提交和审批 提交审批 审批人 审批日期 授权负库存出库 审批出库",
+      "fieldValue": "",
+      "fieldInvalid": "true",
+      "native": "请填写此字段。",
+      "focused": true,
+      "focusId": "outbound-order-operator",
+      "active": "",
+      "description": "请填写经办人",
+      "localErrors": [
+        "请填写经办人"
+      ],
+      "label": "经办人 请填写经办人",
+      "star": true,
+      "border": "rgb(196, 61, 75)",
+      "shadow": "none",
+      "invalid": [
+        {
+          "label": "经办人 请填写经办人",
+          "tag": "INPUT"
+        }
+      ],
+      "alerts": [
+        {
+          "text": "请填写经办人",
+          "inside": true,
+          "toast": false
+        }
+      ]
+    },
+    "refocusedShot": "screenshots/warehouse-outbound-orders-invalid-draft-390-refocused.png",
+    "corrected": {
+      "title": "出库单生成和审批",
+      "text": "出库单生成和审批 出库登记 从出库计划生成 出库计划 OP-SP-DAEPEG / SP-DAEPEG / 已关闭 出库单号 出库模式 正式出库 出库日期 仓库 QA261112 测试仓库 库位 QA261112-A01 先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。 经办人 异常原因 生成出库单 提交和审批 提交审批 审批人 审批日期 授权负库存出库 审批出库",
+      "fieldValue": "UIQA-未保存校验草稿",
+      "fieldInvalid": "false",
+      "native": "",
+      "focused": true,
+      "focusId": "outbound-order-operator",
+      "active": "",
+      "description": "",
+      "localErrors": [],
+      "label": "经办人",
+      "star": true,
+      "border": "rgb(223, 227, 232)",
+      "shadow": "none",
+      "invalid": [],
+      "alerts": []
+    },
+    "correctedShot": "screenshots/warehouse-outbound-orders-invalid-draft-390-corrected.png",
+    "after": [
+      "d720a3af-84c3-40ee-b51c-e896fb43e75c"
+    ]
+  },
+  {
+    "route": "/warehouse/stocktakes",
+    "view": [
+      1440,
+      900
+    ],
+    "guard": "blank",
+    "build": "index-DZnz6Nwi.js",
+    "before": [
+      "baf4fb86-410e-4f0c-8d9c-7bd518f29553"
+    ],
+    "pre": {
+      "title": "新建盘点单",
+      "action": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[3]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/label[5]/input[1]",
+      "value": "",
+      "invalid": false,
+      "fieldEnabled": true,
+      "safeNative": false,
+      "emptyLines": false,
+      "selectPlaceholder": "",
+      "selectEmpty": false
+    },
+    "triggered": {
+      "title": "新建盘点单",
+      "text": "新建盘点单 仓库 输入关键词搜索 请填写仓库 库位 输入关键词搜索 请填写库位 手动填写新库位 盘点日期 盘点人 请填写盘点人 备注 盘点明细 请填写商品名称 请填写实盘数 添加明细 取 消 创 建",
+      "fieldValue": "",
+      "fieldInvalid": "true",
+      "native": "",
+      "focused": false,
+      "focusId": "stocktake-warehouse",
+      "active": "",
+      "description": "请填写盘点人",
+      "localErrors": [
+        "请填写盘点人"
+      ],
+      "label": "盘点人 请填写盘点人",
+      "star": true,
+      "border": "rgb(196, 61, 75)",
+      "shadow": "color(srgb 0.768627 0.239216 0.294118 / 0.12) 0px 0px 0px 2px",
+      "invalid": [
+        {
+          "label": "仓库",
+          "tag": "INPUT"
+        },
+        {
+          "label": "库位",
+          "tag": "INPUT"
+        },
+        {
+          "label": "盘点人 请填写盘点人",
+          "tag": "INPUT"
+        },
+        {
+          "label": "商品",
+          "tag": "INPUT"
+        },
+        {
+          "label": "实盘数",
+          "tag": "INPUT"
+        }
+      ],
+      "alerts": [
+        {
+          "text": "请填写仓库",
+          "inside": true,
+          "toast": false
+        },
+        {
+          "text": "请填写库位",
+          "inside": true,
+          "toast": false
+        },
+        {
+          "text": "请填写盘点人",
+          "inside": true,
+          "toast": false
+        },
+        {
+          "text": "请填写商品名称",
+          "inside": true,
+          "toast": false
+        },
+        {
+          "text": "请填写实盘数",
+          "inside": true,
+          "toast": false
+        }
+      ]
+    },
+    "shot": "screenshots/warehouse-stocktakes-invalid-draft-1440-initial.png",
+    "afterBlur": {
+      "title": "新建盘点单",
+      "text": "新建盘点单 仓库 输入关键词搜索 请填写仓库 库位 输入关键词搜索 请填写库位 手动填写新库位 盘点日期 盘点人 请填写盘点人 备注 盘点明细 请填写商品名称 请填写实盘数 添加明细 取 消 创 建",
+      "fieldValue": "",
+      "fieldInvalid": "true",
+      "native": "",
+      "focused": false,
+      "focusId": "",
+      "active": "",
+      "description": "请填写盘点人",
+      "localErrors": [
+        "请填写盘点人"
+      ],
+      "label": "盘点人 请填写盘点人",
+      "star": true,
+      "border": "rgb(196, 61, 75)",
+      "shadow": "color(srgb 0.768627 0.239216 0.294118 / 0.12) 0px 0px 0px 2px",
+      "invalid": [
+        {
+          "label": "仓库",
+          "tag": "INPUT"
+        },
+        {
+          "label": "库位",
+          "tag": "INPUT"
+        },
+        {
+          "label": "盘点人 请填写盘点人",
+          "tag": "INPUT"
+        },
+        {
+          "label": "商品",
+          "tag": "INPUT"
+        },
+        {
+          "label": "实盘数",
+          "tag": "INPUT"
+        }
+      ],
+      "alerts": [
+        {
+          "text": "请填写仓库",
+          "inside": true,
+          "toast": false
+        },
+        {
+          "text": "请填写库位",
+          "inside": true,
+          "toast": false
+        },
+        {
+          "text": "请填写盘点人",
+          "inside": true,
+          "toast": false
+        },
+        {
+          "text": "请填写商品名称",
+          "inside": true,
+          "toast": false
+        },
+        {
+          "text": "请填写实盘数",
+          "inside": true,
+          "toast": false
+        }
+      ]
+    },
+    "persistentShot": "screenshots/warehouse-stocktakes-invalid-draft-1440-persistent.png",
+    "refocused": {
+      "title": "新建盘点单",
+      "text": "新建盘点单 仓库 输入关键词搜索 请填写仓库 库位 输入关键词搜索 请填写库位 手动填写新库位 盘点日期 盘点人 请填写盘点人 备注 盘点明细 请填写商品名称 请填写实盘数 添加明细 取 消 创 建",
+      "fieldValue": "",
+      "fieldInvalid": "true",
+      "native": "",
+      "focused": true,
+      "focusId": "stocktake-operator",
+      "active": "",
+      "description": "请填写盘点人",
+      "localErrors": [
+        "请填写盘点人"
+      ],
+      "label": "盘点人 请填写盘点人",
+      "star": true,
+      "border": "rgb(196, 61, 75)",
+      "shadow": "color(srgb 0.768627 0.239216 0.294118 / 0.12) 0px 0px 0px 2px",
+      "invalid": [
+        {
+          "label": "仓库",
+          "tag": "INPUT"
+        },
+        {
+          "label": "库位",
+          "tag": "INPUT"
+        },
+        {
+          "label": "盘点人 请填写盘点人",
+          "tag": "INPUT"
+        },
+        {
+          "label": "商品",
+          "tag": "INPUT"
+        },
+        {
+          "label": "实盘数",
+          "tag": "INPUT"
+        }
+      ],
+      "alerts": [
+        {
+          "text": "请填写仓库",
+          "inside": true,
+          "toast": false
+        },
+        {
+          "text": "请填写库位",
+          "inside": true,
+          "toast": false
+        },
+        {
+          "text": "请填写盘点人",
+          "inside": true,
+          "toast": false
+        },
+        {
+          "text": "请填写商品名称",
+          "inside": true,
+          "toast": false
+        },
+        {
+          "text": "请填写实盘数",
+          "inside": true,
+          "toast": false
+        }
+      ]
+    },
+    "refocusedShot": "screenshots/warehouse-stocktakes-invalid-draft-1440-refocused.png",
+    "corrected": {
+      "title": "新建盘点单",
+      "text": "新建盘点单 仓库 输入关键词搜索 请填写仓库 库位 输入关键词搜索 请填写库位 手动填写新库位 盘点日期 盘点人 备注 盘点明细 请填写商品名称 请填写实盘数 添加明细 取 消 创 建",
+      "fieldValue": "UIQA-未保存校验草稿",
+      "fieldInvalid": "false",
+      "native": "",
+      "focused": true,
+      "focusId": "stocktake-operator",
+      "active": "",
+      "description": "",
+      "localErrors": [],
+      "label": "盘点人",
+      "star": true,
+      "border": "rgb(49, 91, 214)",
+      "shadow": "color(srgb 0.192157 0.356863 0.839216 / 0.14) 0px 0px 0px 2px",
+      "invalid": [
+        {
+          "label": "仓库",
+          "tag": "INPUT"
+        },
+        {
+          "label": "库位",
+          "tag": "INPUT"
+        },
+        {
+          "label": "商品",
+          "tag": "INPUT"
+        },
+        {
+          "label": "实盘数",
+          "tag": "INPUT"
+        }
+      ],
+      "alerts": [
+        {
+          "text": "请填写仓库",
+          "inside": true,
+          "toast": false
+        },
+        {
+          "text": "请填写库位",
+          "inside": true,
+          "toast": false
+        },
+        {
+          "text": "请填写商品名称",
+          "inside": true,
+          "toast": false
+        },
+        {
+          "text": "请填写实盘数",
+          "inside": true,
+          "toast": false
+        }
+      ]
+    },
+    "correctedShot": "screenshots/warehouse-stocktakes-invalid-draft-1440-corrected.png",
+    "after": [
+      "baf4fb86-410e-4f0c-8d9c-7bd518f29553"
+    ]
+  },
+  {
+    "route": "/warehouse/stocktakes",
+    "view": [
+      1280,
+      720
+    ],
+    "guard": "blank",
+    "build": "index-DZnz6Nwi.js",
+    "before": [
+      "baf4fb86-410e-4f0c-8d9c-7bd518f29553"
+    ],
+    "pre": {
+      "title": "新建盘点单",
+      "action": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[3]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/label[5]/input[1]",
+      "value": "",
+      "invalid": false,
+      "fieldEnabled": true,
+      "safeNative": false,
+      "emptyLines": false,
+      "selectPlaceholder": "",
+      "selectEmpty": false
+    },
+    "triggered": {
+      "title": "新建盘点单",
+      "text": "新建盘点单 仓库 输入关键词搜索 请填写仓库 库位 输入关键词搜索 请填写库位 手动填写新库位 盘点日期 盘点人 请填写盘点人 备注 盘点明细 请填写商品名称 请填写实盘数 添加明细 取 消 创 建",
+      "fieldValue": "",
+      "fieldInvalid": "true",
+      "native": "",
+      "focused": false,
+      "focusId": "stocktake-warehouse",
+      "active": "",
+      "description": "请填写盘点人",
+      "localErrors": [
+        "请填写盘点人"
+      ],
+      "label": "盘点人 请填写盘点人",
+      "star": true,
+      "border": "rgb(196, 61, 75)",
+      "shadow": "color(srgb 0.768627 0.239216 0.294118 / 0.12) 0px 0px 0px 2px",
+      "invalid": [
+        {
+          "label": "仓库",
+          "tag": "INPUT"
+        },
+        {
+          "label": "库位",
+          "tag": "INPUT"
+        },
+        {
+          "label": "盘点人 请填写盘点人",
+          "tag": "INPUT"
+        },
+        {
+          "label": "商品",
+          "tag": "INPUT"
+        },
+        {
+          "label": "实盘数",
+          "tag": "INPUT"
+        }
+      ],
+      "alerts": [
+        {
+          "text": "请填写仓库",
+          "inside": true,
+          "toast": false
+        },
+        {
+          "text": "请填写库位",
+          "inside": true,
+          "toast": false
+        },
+        {
+          "text": "请填写盘点人",
+          "inside": true,
+          "toast": false
+        },
+        {
+          "text": "请填写商品名称",
+          "inside": true,
+          "toast": false
+        },
+        {
+          "text": "请填写实盘数",
+          "inside": true,
+          "toast": false
+        }
+      ]
+    },
+    "shot": "screenshots/warehouse-stocktakes-invalid-draft-1280-initial.png",
+    "afterBlur": {
+      "title": "新建盘点单",
+      "text": "新建盘点单 仓库 输入关键词搜索 请填写仓库 库位 输入关键词搜索 请填写库位 手动填写新库位 盘点日期 盘点人 请填写盘点人 备注 盘点明细 请填写商品名称 请填写实盘数 添加明细 取 消 创 建",
+      "fieldValue": "",
+      "fieldInvalid": "true",
+      "native": "",
+      "focused": false,
+      "focusId": "",
+      "active": "",
+      "description": "请填写盘点人",
+      "localErrors": [
+        "请填写盘点人"
+      ],
+      "label": "盘点人 请填写盘点人",
+      "star": true,
+      "border": "rgb(196, 61, 75)",
+      "shadow": "color(srgb 0.768627 0.239216 0.294118 / 0.12) 0px 0px 0px 2px",
+      "invalid": [
+        {
+          "label": "仓库",
+          "tag": "INPUT"
+        },
+        {
+          "label": "库位",
+          "tag": "INPUT"
+        },
+        {
+          "label": "盘点人 请填写盘点人",
+          "tag": "INPUT"
+        },
+        {
+          "label": "商品",
+          "tag": "INPUT"
+        },
+        {
+          "label": "实盘数",
+          "tag": "INPUT"
+        }
+      ],
+      "alerts": [
+        {
+          "text": "请填写仓库",
+          "inside": true,
+          "toast": false
+        },
+        {
+          "text": "请填写库位",
+          "inside": true,
+          "toast": false
+        },
+        {
+          "text": "请填写盘点人",
+          "inside": true,
+          "toast": false
+        },
+        {
+          "text": "请填写商品名称",
+          "inside": true,
+          "toast": false
+        },
+        {
+          "text": "请填写实盘数",
+          "inside": true,
+          "toast": false
+        }
+      ]
+    },
+    "persistentShot": "screenshots/warehouse-stocktakes-invalid-draft-1280-persistent.png",
+    "refocused": {
+      "title": "新建盘点单",
+      "text": "新建盘点单 仓库 输入关键词搜索 请填写仓库 库位 输入关键词搜索 请填写库位 手动填写新库位 盘点日期 盘点人 请填写盘点人 备注 盘点明细 请填写商品名称 请填写实盘数 添加明细 取 消 创 建",
+      "fieldValue": "",
+      "fieldInvalid": "true",
+      "native": "",
+      "focused": true,
+      "focusId": "stocktake-operator",
+      "active": "",
+      "description": "请填写盘点人",
+      "localErrors": [
+        "请填写盘点人"
+      ],
+      "label": "盘点人 请填写盘点人",
+      "star": true,
+      "border": "rgb(196, 61, 75)",
+      "shadow": "color(srgb 0.768627 0.239216 0.294118 / 0.12) 0px 0px 0px 2px",
+      "invalid": [
+        {
+          "label": "仓库",
+          "tag": "INPUT"
+        },
+        {
+          "label": "库位",
+          "tag": "INPUT"
+        },
+        {
+          "label": "盘点人 请填写盘点人",
+          "tag": "INPUT"
+        },
+        {
+          "label": "商品",
+          "tag": "INPUT"
+        },
+        {
+          "label": "实盘数",
+          "tag": "INPUT"
+        }
+      ],
+      "alerts": [
+        {
+          "text": "请填写仓库",
+          "inside": true,
+          "toast": false
+        },
+        {
+          "text": "请填写库位",
+          "inside": true,
+          "toast": false
+        },
+        {
+          "text": "请填写盘点人",
+          "inside": true,
+          "toast": false
+        },
+        {
+          "text": "请填写商品名称",
+          "inside": true,
+          "toast": false
+        },
+        {
+          "text": "请填写实盘数",
+          "inside": true,
+          "toast": false
+        }
+      ]
+    },
+    "refocusedShot": "screenshots/warehouse-stocktakes-invalid-draft-1280-refocused.png",
+    "corrected": {
+      "title": "新建盘点单",
+      "text": "新建盘点单 仓库 输入关键词搜索 请填写仓库 库位 输入关键词搜索 请填写库位 手动填写新库位 盘点日期 盘点人 备注 盘点明细 请填写商品名称 请填写实盘数 添加明细 取 消 创 建",
+      "fieldValue": "UIQA-未保存校验草稿",
+      "fieldInvalid": "false",
+      "native": "",
+      "focused": true,
+      "focusId": "stocktake-operator",
+      "active": "",
+      "description": "",
+      "localErrors": [],
+      "label": "盘点人",
+      "star": true,
+      "border": "rgb(49, 91, 214)",
+      "shadow": "color(srgb 0.192157 0.356863 0.839216 / 0.14) 0px 0px 0px 2px",
+      "invalid": [
+        {
+          "label": "仓库",
+          "tag": "INPUT"
+        },
+        {
+          "label": "库位",
+          "tag": "INPUT"
+        },
+        {
+          "label": "商品",
+          "tag": "INPUT"
+        },
+        {
+          "label": "实盘数",
+          "tag": "INPUT"
+        }
+      ],
+      "alerts": [
+        {
+          "text": "请填写仓库",
+          "inside": true,
+          "toast": false
+        },
+        {
+          "text": "请填写库位",
+          "inside": true,
+          "toast": false
+        },
+        {
+          "text": "请填写商品名称",
+          "inside": true,
+          "toast": false
+        },
+        {
+          "text": "请填写实盘数",
+          "inside": true,
+          "toast": false
+        }
+      ]
+    },
+    "correctedShot": "screenshots/warehouse-stocktakes-invalid-draft-1280-corrected.png",
+    "after": [
+      "baf4fb86-410e-4f0c-8d9c-7bd518f29553"
+    ]
+  },
+  {
+    "route": "/warehouse/stocktakes",
+    "view": [
+      390,
+      844
+    ],
+    "guard": "blank",
+    "build": "index-DZnz6Nwi.js",
+    "before": [
+      "baf4fb86-410e-4f0c-8d9c-7bd518f29553"
+    ],
+    "pre": {
+      "title": "新建盘点单",
+      "action": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[3]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/label[5]/input[1]",
+      "value": "",
+      "invalid": false,
+      "fieldEnabled": true,
+      "safeNative": false,
+      "emptyLines": false,
+      "selectPlaceholder": "",
+      "selectEmpty": false
+    },
+    "triggered": {
+      "title": "新建盘点单",
+      "text": "新建盘点单 仓库 输入关键词搜索 请填写仓库 库位 输入关键词搜索 请填写库位 手动填写新库位 盘点日期 盘点人 请填写盘点人 备注 盘点明细 请填写商品名称 请填写实盘数 添加明细 取 消 创 建",
+      "fieldValue": "",
+      "fieldInvalid": "true",
+      "native": "",
+      "focused": false,
+      "focusId": "stocktake-warehouse",
+      "active": "",
+      "description": "请填写盘点人",
+      "localErrors": [
+        "请填写盘点人"
+      ],
+      "label": "盘点人 请填写盘点人",
+      "star": true,
+      "border": "rgb(196, 61, 75)",
+      "shadow": "color(srgb 0.768627 0.239216 0.294118 / 0.12) 0px 0px 0px 2px",
+      "invalid": [
+        {
+          "label": "仓库",
+          "tag": "INPUT"
+        },
+        {
+          "label": "库位",
+          "tag": "INPUT"
+        },
+        {
+          "label": "盘点人 请填写盘点人",
+          "tag": "INPUT"
+        },
+        {
+          "label": "商品",
+          "tag": "INPUT"
+        },
+        {
+          "label": "实盘数",
+          "tag": "INPUT"
+        }
+      ],
+      "alerts": [
+        {
+          "text": "请填写仓库",
+          "inside": true,
+          "toast": false
+        },
+        {
+          "text": "请填写库位",
+          "inside": true,
+          "toast": false
+        },
+        {
+          "text": "请填写盘点人",
+          "inside": true,
+          "toast": false
+        },
+        {
+          "text": "请填写商品名称",
+          "inside": true,
+          "toast": false
+        },
+        {
+          "text": "请填写实盘数",
+          "inside": true,
+          "toast": false
+        }
+      ]
+    },
+    "shot": "screenshots/warehouse-stocktakes-invalid-draft-390-initial.png",
+    "afterBlur": {
+      "title": "新建盘点单",
+      "text": "新建盘点单 仓库 输入关键词搜索 请填写仓库 库位 输入关键词搜索 请填写库位 手动填写新库位 盘点日期 盘点人 请填写盘点人 备注 盘点明细 请填写商品名称 请填写实盘数 添加明细 取 消 创 建",
+      "fieldValue": "",
+      "fieldInvalid": "true",
+      "native": "",
+      "focused": false,
+      "focusId": "",
+      "active": "",
+      "description": "请填写盘点人",
+      "localErrors": [
+        "请填写盘点人"
+      ],
+      "label": "盘点人 请填写盘点人",
+      "star": true,
+      "border": "rgb(196, 61, 75)",
+      "shadow": "color(srgb 0.768627 0.239216 0.294118 / 0.12) 0px 0px 0px 2px",
+      "invalid": [
+        {
+          "label": "仓库",
+          "tag": "INPUT"
+        },
+        {
+          "label": "库位",
+          "tag": "INPUT"
+        },
+        {
+          "label": "盘点人 请填写盘点人",
+          "tag": "INPUT"
+        },
+        {
+          "label": "商品",
+          "tag": "INPUT"
+        },
+        {
+          "label": "实盘数",
+          "tag": "INPUT"
+        }
+      ],
+      "alerts": [
+        {
+          "text": "请填写仓库",
+          "inside": true,
+          "toast": false
+        },
+        {
+          "text": "请填写库位",
+          "inside": true,
+          "toast": false
+        },
+        {
+          "text": "请填写盘点人",
+          "inside": true,
+          "toast": false
+        },
+        {
+          "text": "请填写商品名称",
+          "inside": true,
+          "toast": false
+        },
+        {
+          "text": "请填写实盘数",
+          "inside": true,
+          "toast": false
+        }
+      ]
+    },
+    "persistentShot": "screenshots/warehouse-stocktakes-invalid-draft-390-persistent.png",
+    "refocused": {
+      "title": "新建盘点单",
+      "text": "新建盘点单 仓库 输入关键词搜索 请填写仓库 库位 输入关键词搜索 请填写库位 手动填写新库位 盘点日期 盘点人 请填写盘点人 备注 盘点明细 请填写商品名称 请填写实盘数 添加明细 取 消 创 建",
+      "fieldValue": "",
+      "fieldInvalid": "true",
+      "native": "",
+      "focused": true,
+      "focusId": "stocktake-operator",
+      "active": "",
+      "description": "请填写盘点人",
+      "localErrors": [
+        "请填写盘点人"
+      ],
+      "label": "盘点人 请填写盘点人",
+      "star": true,
+      "border": "rgb(196, 61, 75)",
+      "shadow": "color(srgb 0.768627 0.239216 0.294118 / 0.12) 0px 0px 0px 2px",
+      "invalid": [
+        {
+          "label": "仓库",
+          "tag": "INPUT"
+        },
+        {
+          "label": "库位",
+          "tag": "INPUT"
+        },
+        {
+          "label": "盘点人 请填写盘点人",
+          "tag": "INPUT"
+        },
+        {
+          "label": "商品",
+          "tag": "INPUT"
+        },
+        {
+          "label": "实盘数",
+          "tag": "INPUT"
+        }
+      ],
+      "alerts": [
+        {
+          "text": "请填写仓库",
+          "inside": true,
+          "toast": false
+        },
+        {
+          "text": "请填写库位",
+          "inside": true,
+          "toast": false
+        },
+        {
+          "text": "请填写盘点人",
+          "inside": true,
+          "toast": false
+        },
+        {
+          "text": "请填写商品名称",
+          "inside": true,
+          "toast": false
+        },
+        {
+          "text": "请填写实盘数",
+          "inside": true,
+          "toast": false
+        }
+      ]
+    },
+    "refocusedShot": "screenshots/warehouse-stocktakes-invalid-draft-390-refocused.png",
+    "corrected": {
+      "title": "新建盘点单",
+      "text": "新建盘点单 仓库 输入关键词搜索 请填写仓库 库位 输入关键词搜索 请填写库位 手动填写新库位 盘点日期 盘点人 备注 盘点明细 请填写商品名称 请填写实盘数 添加明细 取 消 创 建",
+      "fieldValue": "UIQA-未保存校验草稿",
+      "fieldInvalid": "false",
+      "native": "",
+      "focused": true,
+      "focusId": "stocktake-operator",
+      "active": "",
+      "description": "",
+      "localErrors": [],
+      "label": "盘点人",
+      "star": true,
+      "border": "rgb(49, 91, 214)",
+      "shadow": "color(srgb 0.192157 0.356863 0.839216 / 0.14) 0px 0px 0px 2px",
+      "invalid": [
+        {
+          "label": "仓库",
+          "tag": "INPUT"
+        },
+        {
+          "label": "库位",
+          "tag": "INPUT"
+        },
+        {
+          "label": "商品",
+          "tag": "INPUT"
+        },
+        {
+          "label": "实盘数",
+          "tag": "INPUT"
+        }
+      ],
+      "alerts": [
+        {
+          "text": "请填写仓库",
+          "inside": true,
+          "toast": false
+        },
+        {
+          "text": "请填写库位",
+          "inside": true,
+          "toast": false
+        },
+        {
+          "text": "请填写商品名称",
+          "inside": true,
+          "toast": false
+        },
+        {
+          "text": "请填写实盘数",
+          "inside": true,
+          "toast": false
+        }
+      ]
+    },
+    "correctedShot": "screenshots/warehouse-stocktakes-invalid-draft-390-corrected.png",
+    "after": [
+      "baf4fb86-410e-4f0c-8d9c-7bd518f29553"
+    ]
+  },
+  {
+    "route": "/",
+    "view": [
+      1440,
+      900
+    ],
+    "guard": "blank",
+    "build": "index-DZnz6Nwi.js",
+    "before": [],
+    "pre": {
+      "title": "新增日程",
+      "action": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[2]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/label[1]/input[1]",
+      "value": "",
+      "invalid": false,
+      "fieldEnabled": true,
+      "safeNative": false,
+      "emptyLines": false,
+      "selectPlaceholder": "",
+      "selectEmpty": false
+    },
+    "triggered": {
+      "title": "新增日程",
+      "text": "新增日程 标题 请填写日程标题 开始 结束 备注 取消 新增日程",
+      "fieldValue": "",
+      "fieldInvalid": "true",
+      "native": "",
+      "focused": true,
+      "focusId": "dashboard-schedule-title",
+      "active": "",
+      "description": "请填写日程标题",
+      "localErrors": [
+        "请填写日程标题"
+      ],
+      "label": "标题 请填写日程标题",
+      "star": true,
+      "border": "rgb(196, 61, 75)",
+      "shadow": "color(srgb 0.768627 0.239216 0.294118 / 0.12) 0px 0px 0px 2px",
+      "invalid": [
+        {
+          "label": "标题",
+          "tag": "INPUT"
+        }
+      ],
+      "alerts": [
+        {
+          "text": "请填写日程标题",
+          "inside": true,
+          "toast": false
+        }
+      ]
+    },
+    "shot": "screenshots/dashboard-invalid-draft-1440-initial.png",
+    "afterBlur": {
+      "title": "新增日程",
+      "text": "新增日程 标题 请填写日程标题 开始 结束 备注 取消 新增日程",
+      "fieldValue": "",
+      "fieldInvalid": "true",
+      "native": "",
+      "focused": false,
+      "focusId": "",
+      "active": "",
+      "description": "请填写日程标题",
+      "localErrors": [
+        "请填写日程标题"
+      ],
+      "label": "标题 请填写日程标题",
+      "star": true,
+      "border": "rgb(196, 61, 75)",
+      "shadow": "color(srgb 0.768627 0.239216 0.294118 / 0.12) 0px 0px 0px 2px",
+      "invalid": [
+        {
+          "label": "标题",
+          "tag": "INPUT"
+        }
+      ],
+      "alerts": [
+        {
+          "text": "请填写日程标题",
+          "inside": true,
+          "toast": false
+        }
+      ]
+    },
+    "persistentShot": "screenshots/dashboard-invalid-draft-1440-persistent.png",
+    "refocused": {
+      "title": "新增日程",
+      "text": "新增日程 标题 请填写日程标题 开始 结束 备注 取消 新增日程",
+      "fieldValue": "",
+      "fieldInvalid": "true",
+      "native": "",
+      "focused": true,
+      "focusId": "dashboard-schedule-title",
+      "active": "",
+      "description": "请填写日程标题",
+      "localErrors": [
+        "请填写日程标题"
+      ],
+      "label": "标题 请填写日程标题",
+      "star": true,
+      "border": "rgb(196, 61, 75)",
+      "shadow": "color(srgb 0.768627 0.239216 0.294118 / 0.12) 0px 0px 0px 2px",
+      "invalid": [
+        {
+          "label": "标题",
+          "tag": "INPUT"
+        }
+      ],
+      "alerts": [
+        {
+          "text": "请填写日程标题",
+          "inside": true,
+          "toast": false
+        }
+      ]
+    },
+    "refocusedShot": "screenshots/dashboard-invalid-draft-1440-refocused.png",
+    "corrected": {
+      "title": "新增日程",
+      "text": "新增日程 标题 开始 结束 备注 取消 新增日程",
+      "fieldValue": "UIQA-未保存校验草稿",
+      "fieldInvalid": "false",
+      "native": "",
+      "focused": true,
+      "focusId": "dashboard-schedule-title",
+      "active": "",
+      "description": "",
+      "localErrors": [],
+      "label": "标题",
+      "star": true,
+      "border": "color(srgb 0.835451 0.850667 0.874039)",
+      "shadow": "none",
+      "invalid": [],
+      "alerts": []
+    },
+    "correctedShot": "screenshots/dashboard-invalid-draft-1440-corrected.png",
+    "after": []
+  },
+  {
+    "route": "/",
+    "view": [
+      1280,
+      720
+    ],
+    "guard": "blank",
+    "build": "index-DZnz6Nwi.js",
+    "before": [],
+    "pre": {
+      "title": "新增日程",
+      "action": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[2]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/label[1]/input[1]",
+      "value": "",
+      "invalid": false,
+      "fieldEnabled": true,
+      "safeNative": false,
+      "emptyLines": false,
+      "selectPlaceholder": "",
+      "selectEmpty": false
+    },
+    "triggered": {
+      "title": "新增日程",
+      "text": "新增日程 标题 请填写日程标题 开始 结束 备注 取消 新增日程",
+      "fieldValue": "",
+      "fieldInvalid": "true",
+      "native": "",
+      "focused": true,
+      "focusId": "dashboard-schedule-title",
+      "active": "",
+      "description": "请填写日程标题",
+      "localErrors": [
+        "请填写日程标题"
+      ],
+      "label": "标题 请填写日程标题",
+      "star": true,
+      "border": "rgb(196, 61, 75)",
+      "shadow": "color(srgb 0.768627 0.239216 0.294118 / 0.12) 0px 0px 0px 2px",
+      "invalid": [
+        {
+          "label": "标题",
+          "tag": "INPUT"
+        }
+      ],
+      "alerts": [
+        {
+          "text": "请填写日程标题",
+          "inside": true,
+          "toast": false
+        }
+      ]
+    },
+    "shot": "screenshots/dashboard-invalid-draft-1280-initial.png",
+    "afterBlur": {
+      "title": "新增日程",
+      "text": "新增日程 标题 请填写日程标题 开始 结束 备注 取消 新增日程",
+      "fieldValue": "",
+      "fieldInvalid": "true",
+      "native": "",
+      "focused": false,
+      "focusId": "",
+      "active": "",
+      "description": "请填写日程标题",
+      "localErrors": [
+        "请填写日程标题"
+      ],
+      "label": "标题 请填写日程标题",
+      "star": true,
+      "border": "rgb(196, 61, 75)",
+      "shadow": "color(srgb 0.768627 0.239216 0.294118 / 0.12) 0px 0px 0px 2px",
+      "invalid": [
+        {
+          "label": "标题",
+          "tag": "INPUT"
+        }
+      ],
+      "alerts": [
+        {
+          "text": "请填写日程标题",
+          "inside": true,
+          "toast": false
+        }
+      ]
+    },
+    "persistentShot": "screenshots/dashboard-invalid-draft-1280-persistent.png",
+    "refocused": {
+      "title": "新增日程",
+      "text": "新增日程 标题 请填写日程标题 开始 结束 备注 取消 新增日程",
+      "fieldValue": "",
+      "fieldInvalid": "true",
+      "native": "",
+      "focused": true,
+      "focusId": "dashboard-schedule-title",
+      "active": "",
+      "description": "请填写日程标题",
+      "localErrors": [
+        "请填写日程标题"
+      ],
+      "label": "标题 请填写日程标题",
+      "star": true,
+      "border": "rgb(196, 61, 75)",
+      "shadow": "color(srgb 0.768627 0.239216 0.294118 / 0.12) 0px 0px 0px 2px",
+      "invalid": [
+        {
+          "label": "标题",
+          "tag": "INPUT"
+        }
+      ],
+      "alerts": [
+        {
+          "text": "请填写日程标题",
+          "inside": true,
+          "toast": false
+        }
+      ]
+    },
+    "refocusedShot": "screenshots/dashboard-invalid-draft-1280-refocused.png",
+    "corrected": {
+      "title": "新增日程",
+      "text": "新增日程 标题 开始 结束 备注 取消 新增日程",
+      "fieldValue": "UIQA-未保存校验草稿",
+      "fieldInvalid": "false",
+      "native": "",
+      "focused": true,
+      "focusId": "dashboard-schedule-title",
+      "active": "",
+      "description": "",
+      "localErrors": [],
+      "label": "标题",
+      "star": true,
+      "border": "color(srgb 0.835451 0.850667 0.874039)",
+      "shadow": "none",
+      "invalid": [],
+      "alerts": []
+    },
+    "correctedShot": "screenshots/dashboard-invalid-draft-1280-corrected.png",
+    "after": []
+  },
+  {
+    "route": "/",
+    "view": [
+      390,
+      844
+    ],
+    "guard": "blank",
+    "build": "index-DZnz6Nwi.js",
+    "before": [],
+    "pre": {
+      "title": "新增日程",
+      "action": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[2]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/label[1]/input[1]",
+      "value": "",
+      "invalid": false,
+      "fieldEnabled": true,
+      "safeNative": false,
+      "emptyLines": false,
+      "selectPlaceholder": "",
+      "selectEmpty": false
+    },
+    "triggered": {
+      "title": "新增日程",
+      "text": "新增日程 标题 请填写日程标题 开始 结束 备注 取消 新增日程",
+      "fieldValue": "",
+      "fieldInvalid": "true",
+      "native": "",
+      "focused": true,
+      "focusId": "dashboard-schedule-title",
+      "active": "",
+      "description": "请填写日程标题",
+      "localErrors": [
+        "请填写日程标题"
+      ],
+      "label": "标题 请填写日程标题",
+      "star": true,
+      "border": "rgb(196, 61, 75)",
+      "shadow": "color(srgb 0.768627 0.239216 0.294118 / 0.12) 0px 0px 0px 2px",
+      "invalid": [
+        {
+          "label": "标题",
+          "tag": "INPUT"
+        }
+      ],
+      "alerts": [
+        {
+          "text": "请填写日程标题",
+          "inside": true,
+          "toast": false
+        }
+      ]
+    },
+    "shot": "screenshots/dashboard-invalid-draft-390-initial.png",
+    "afterBlur": {
+      "title": "新增日程",
+      "text": "新增日程 标题 请填写日程标题 开始 结束 备注 取消 新增日程",
+      "fieldValue": "",
+      "fieldInvalid": "true",
+      "native": "",
+      "focused": false,
+      "focusId": "",
+      "active": "",
+      "description": "请填写日程标题",
+      "localErrors": [
+        "请填写日程标题"
+      ],
+      "label": "标题 请填写日程标题",
+      "star": true,
+      "border": "rgb(196, 61, 75)",
+      "shadow": "color(srgb 0.768627 0.239216 0.294118 / 0.12) 0px 0px 0px 2px",
+      "invalid": [
+        {
+          "label": "标题",
+          "tag": "INPUT"
+        }
+      ],
+      "alerts": [
+        {
+          "text": "请填写日程标题",
+          "inside": true,
+          "toast": false
+        }
+      ]
+    },
+    "persistentShot": "screenshots/dashboard-invalid-draft-390-persistent.png",
+    "refocused": {
+      "title": "新增日程",
+      "text": "新增日程 标题 请填写日程标题 开始 结束 备注 取消 新增日程",
+      "fieldValue": "",
+      "fieldInvalid": "true",
+      "native": "",
+      "focused": true,
+      "focusId": "dashboard-schedule-title",
+      "active": "",
+      "description": "请填写日程标题",
+      "localErrors": [
+        "请填写日程标题"
+      ],
+      "label": "标题 请填写日程标题",
+      "star": true,
+      "border": "rgb(196, 61, 75)",
+      "shadow": "color(srgb 0.768627 0.239216 0.294118 / 0.12) 0px 0px 0px 2px",
+      "invalid": [
+        {
+          "label": "标题",
+          "tag": "INPUT"
+        }
+      ],
+      "alerts": [
+        {
+          "text": "请填写日程标题",
+          "inside": true,
+          "toast": false
+        }
+      ]
+    },
+    "refocusedShot": "screenshots/dashboard-invalid-draft-390-refocused.png",
+    "corrected": {
+      "title": "新增日程",
+      "text": "新增日程 标题 开始 结束 备注 取消 新增日程",
+      "fieldValue": "UIQA-未保存校验草稿",
+      "fieldInvalid": "false",
+      "native": "",
+      "focused": true,
+      "focusId": "dashboard-schedule-title",
+      "active": "",
+      "description": "",
+      "localErrors": [],
+      "label": "标题",
+      "star": true,
+      "border": "color(srgb 0.835451 0.850667 0.874039)",
+      "shadow": "none",
+      "invalid": [],
+      "alerts": []
+    },
+    "correctedShot": "screenshots/dashboard-invalid-draft-390-corrected.png",
+    "after": []
+  },
+  {
+    "route": "/workspace/schedules",
+    "view": [
+      1440,
+      900
+    ],
+    "guard": "blank",
+    "build": "index-DZnz6Nwi.js",
+    "before": [],
+    "pre": {
+      "title": "编辑日程",
+      "action": "xpath=/html/body[1]/div[3]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[2]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[3]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/label[1]/input[1]",
+      "value": "",
+      "invalid": false,
+      "fieldEnabled": true,
+      "safeNative": false,
+      "emptyLines": false,
+      "selectPlaceholder": "",
+      "selectEmpty": false
+    },
+    "triggered": {
+      "title": "编辑日程",
+      "text": "编辑日程 标题 请填写日程标题 开始 结束 备注 取消 保存修改",
+      "fieldValue": "",
+      "fieldInvalid": "true",
+      "native": "",
+      "focused": true,
+      "focusId": "workspace-schedule-title",
+      "active": "",
+      "description": "请填写日程标题",
+      "localErrors": [
+        "请填写日程标题"
+      ],
+      "label": "标题 请填写日程标题",
+      "star": true,
+      "border": "rgb(196, 61, 75)",
+      "shadow": "color(srgb 0.768627 0.239216 0.294118 / 0.12) 0px 0px 0px 2px",
+      "invalid": [
+        {
+          "label": "标题",
+          "tag": "INPUT"
+        }
+      ],
+      "alerts": [
+        {
+          "text": "请填写日程标题",
+          "inside": true,
+          "toast": false
+        }
+      ]
+    },
+    "shot": "screenshots/workspace-schedules-invalid-draft-1440-initial.png",
+    "afterBlur": {
+      "title": "编辑日程",
+      "text": "编辑日程 标题 请填写日程标题 开始 结束 备注 取消 保存修改",
+      "fieldValue": "",
+      "fieldInvalid": "true",
+      "native": "",
+      "focused": false,
+      "focusId": "",
+      "active": "",
+      "description": "请填写日程标题",
+      "localErrors": [
+        "请填写日程标题"
+      ],
+      "label": "标题 请填写日程标题",
+      "star": true,
+      "border": "rgb(196, 61, 75)",
+      "shadow": "color(srgb 0.768627 0.239216 0.294118 / 0.12) 0px 0px 0px 2px",
+      "invalid": [
+        {
+          "label": "标题",
+          "tag": "INPUT"
+        }
+      ],
+      "alerts": [
+        {
+          "text": "请填写日程标题",
+          "inside": true,
+          "toast": false
+        }
+      ]
+    },
+    "persistentShot": "screenshots/workspace-schedules-invalid-draft-1440-persistent.png",
+    "refocused": {
+      "title": "编辑日程",
+      "text": "编辑日程 标题 请填写日程标题 开始 结束 备注 取消 保存修改",
+      "fieldValue": "",
+      "fieldInvalid": "true",
+      "native": "",
+      "focused": true,
+      "focusId": "workspace-schedule-title",
+      "active": "",
+      "description": "请填写日程标题",
+      "localErrors": [
+        "请填写日程标题"
+      ],
+      "label": "标题 请填写日程标题",
+      "star": true,
+      "border": "rgb(196, 61, 75)",
+      "shadow": "color(srgb 0.768627 0.239216 0.294118 / 0.12) 0px 0px 0px 2px",
+      "invalid": [
+        {
+          "label": "标题",
+          "tag": "INPUT"
+        }
+      ],
+      "alerts": [
+        {
+          "text": "请填写日程标题",
+          "inside": true,
+          "toast": false
+        }
+      ]
+    },
+    "refocusedShot": "screenshots/workspace-schedules-invalid-draft-1440-refocused.png",
+    "corrected": {
+      "title": "编辑日程",
+      "text": "编辑日程 标题 开始 结束 备注 取消 保存修改",
+      "fieldValue": "UIQA-未保存校验草稿",
+      "fieldInvalid": "false",
+      "native": "",
+      "focused": true,
+      "focusId": "workspace-schedule-title",
+      "active": "",
+      "description": "",
+      "localErrors": [],
+      "label": "标题",
+      "star": true,
+      "border": "color(srgb 0.835451 0.850667 0.874039)",
+      "shadow": "none",
+      "invalid": [],
+      "alerts": []
+    },
+    "correctedShot": "screenshots/workspace-schedules-invalid-draft-1440-corrected.png",
+    "after": []
+  },
+  {
+    "route": "/workspace/schedules",
+    "view": [
+      1280,
+      720
+    ],
+    "guard": "blank",
+    "build": "index-DZnz6Nwi.js",
+    "before": [],
+    "pre": {
+      "title": "编辑日程",
+      "action": "xpath=/html/body[1]/div[3]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[2]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[3]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/label[1]/input[1]",
+      "value": "",
+      "invalid": false,
+      "fieldEnabled": true,
+      "safeNative": false,
+      "emptyLines": false,
+      "selectPlaceholder": "",
+      "selectEmpty": false
+    },
+    "triggered": {
+      "title": "编辑日程",
+      "text": "编辑日程 标题 请填写日程标题 开始 结束 备注 取消 保存修改",
+      "fieldValue": "",
+      "fieldInvalid": "true",
+      "native": "",
+      "focused": true,
+      "focusId": "workspace-schedule-title",
+      "active": "",
+      "description": "请填写日程标题",
+      "localErrors": [
+        "请填写日程标题"
+      ],
+      "label": "标题 请填写日程标题",
+      "star": true,
+      "border": "rgb(196, 61, 75)",
+      "shadow": "color(srgb 0.768627 0.239216 0.294118 / 0.12) 0px 0px 0px 2px",
+      "invalid": [
+        {
+          "label": "标题",
+          "tag": "INPUT"
+        }
+      ],
+      "alerts": [
+        {
+          "text": "请填写日程标题",
+          "inside": true,
+          "toast": false
+        }
+      ]
+    },
+    "shot": "screenshots/workspace-schedules-invalid-draft-1280-initial.png",
+    "afterBlur": {
+      "title": "编辑日程",
+      "text": "编辑日程 标题 请填写日程标题 开始 结束 备注 取消 保存修改",
+      "fieldValue": "",
+      "fieldInvalid": "true",
+      "native": "",
+      "focused": false,
+      "focusId": "",
+      "active": "",
+      "description": "请填写日程标题",
+      "localErrors": [
+        "请填写日程标题"
+      ],
+      "label": "标题 请填写日程标题",
+      "star": true,
+      "border": "rgb(196, 61, 75)",
+      "shadow": "color(srgb 0.768627 0.239216 0.294118 / 0.12) 0px 0px 0px 2px",
+      "invalid": [
+        {
+          "label": "标题",
+          "tag": "INPUT"
+        }
+      ],
+      "alerts": [
+        {
+          "text": "请填写日程标题",
+          "inside": true,
+          "toast": false
+        }
+      ]
+    },
+    "persistentShot": "screenshots/workspace-schedules-invalid-draft-1280-persistent.png",
+    "refocused": {
+      "title": "编辑日程",
+      "text": "编辑日程 标题 请填写日程标题 开始 结束 备注 取消 保存修改",
+      "fieldValue": "",
+      "fieldInvalid": "true",
+      "native": "",
+      "focused": true,
+      "focusId": "workspace-schedule-title",
+      "active": "",
+      "description": "请填写日程标题",
+      "localErrors": [
+        "请填写日程标题"
+      ],
+      "label": "标题 请填写日程标题",
+      "star": true,
+      "border": "rgb(196, 61, 75)",
+      "shadow": "color(srgb 0.768627 0.239216 0.294118 / 0.12) 0px 0px 0px 2px",
+      "invalid": [
+        {
+          "label": "标题",
+          "tag": "INPUT"
+        }
+      ],
+      "alerts": [
+        {
+          "text": "请填写日程标题",
+          "inside": true,
+          "toast": false
+        }
+      ]
+    },
+    "refocusedShot": "screenshots/workspace-schedules-invalid-draft-1280-refocused.png",
+    "corrected": {
+      "title": "编辑日程",
+      "text": "编辑日程 标题 开始 结束 备注 取消 保存修改",
+      "fieldValue": "UIQA-未保存校验草稿",
+      "fieldInvalid": "false",
+      "native": "",
+      "focused": true,
+      "focusId": "workspace-schedule-title",
+      "active": "",
+      "description": "",
+      "localErrors": [],
+      "label": "标题",
+      "star": true,
+      "border": "color(srgb 0.835451 0.850667 0.874039)",
+      "shadow": "none",
+      "invalid": [],
+      "alerts": []
+    },
+    "correctedShot": "screenshots/workspace-schedules-invalid-draft-1280-corrected.png",
+    "after": []
+  },
+  {
+    "route": "/workspace/schedules",
+    "view": [
+      390,
+      844
+    ],
+    "guard": "blank",
+    "build": "index-DZnz6Nwi.js",
+    "before": [],
+    "pre": {
+      "title": "编辑日程",
+      "action": "xpath=/html/body[1]/div[3]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[2]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[3]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/label[1]/input[1]",
+      "value": "",
+      "invalid": false,
+      "fieldEnabled": true,
+      "safeNative": false,
+      "emptyLines": false,
+      "selectPlaceholder": "",
+      "selectEmpty": false
+    },
+    "triggered": {
+      "title": "编辑日程",
+      "text": "编辑日程 标题 请填写日程标题 开始 结束 备注 取消 保存修改",
+      "fieldValue": "",
+      "fieldInvalid": "true",
+      "native": "",
+      "focused": true,
+      "focusId": "workspace-schedule-title",
+      "active": "",
+      "description": "请填写日程标题",
+      "localErrors": [
+        "请填写日程标题"
+      ],
+      "label": "标题 请填写日程标题",
+      "star": true,
+      "border": "rgb(196, 61, 75)",
+      "shadow": "color(srgb 0.768627 0.239216 0.294118 / 0.12) 0px 0px 0px 2px",
+      "invalid": [
+        {
+          "label": "标题",
+          "tag": "INPUT"
+        }
+      ],
+      "alerts": [
+        {
+          "text": "请填写日程标题",
+          "inside": true,
+          "toast": false
+        }
+      ]
+    },
+    "shot": "screenshots/workspace-schedules-invalid-draft-390-initial.png",
+    "afterBlur": {
+      "title": "编辑日程",
+      "text": "编辑日程 标题 请填写日程标题 开始 结束 备注 取消 保存修改",
+      "fieldValue": "",
+      "fieldInvalid": "true",
+      "native": "",
+      "focused": false,
+      "focusId": "",
+      "active": "",
+      "description": "请填写日程标题",
+      "localErrors": [
+        "请填写日程标题"
+      ],
+      "label": "标题 请填写日程标题",
+      "star": true,
+      "border": "rgb(196, 61, 75)",
+      "shadow": "color(srgb 0.768627 0.239216 0.294118 / 0.12) 0px 0px 0px 2px",
+      "invalid": [
+        {
+          "label": "标题",
+          "tag": "INPUT"
+        }
+      ],
+      "alerts": [
+        {
+          "text": "请填写日程标题",
+          "inside": true,
+          "toast": false
+        }
+      ]
+    },
+    "persistentShot": "screenshots/workspace-schedules-invalid-draft-390-persistent.png",
+    "refocused": {
+      "title": "编辑日程",
+      "text": "编辑日程 标题 请填写日程标题 开始 结束 备注 取消 保存修改",
+      "fieldValue": "",
+      "fieldInvalid": "true",
+      "native": "",
+      "focused": true,
+      "focusId": "workspace-schedule-title",
+      "active": "",
+      "description": "请填写日程标题",
+      "localErrors": [
+        "请填写日程标题"
+      ],
+      "label": "标题 请填写日程标题",
+      "star": true,
+      "border": "rgb(196, 61, 75)",
+      "shadow": "color(srgb 0.768627 0.239216 0.294118 / 0.12) 0px 0px 0px 2px",
+      "invalid": [
+        {
+          "label": "标题",
+          "tag": "INPUT"
+        }
+      ],
+      "alerts": [
+        {
+          "text": "请填写日程标题",
+          "inside": true,
+          "toast": false
+        }
+      ]
+    },
+    "refocusedShot": "screenshots/workspace-schedules-invalid-draft-390-refocused.png",
+    "corrected": {
+      "title": "编辑日程",
+      "text": "编辑日程 标题 开始 结束 备注 取消 保存修改",
+      "fieldValue": "UIQA-未保存校验草稿",
+      "fieldInvalid": "false",
+      "native": "",
+      "focused": true,
+      "focusId": "workspace-schedule-title",
+      "active": "",
+      "description": "",
+      "localErrors": [],
+      "label": "标题",
+      "star": true,
+      "border": "color(srgb 0.835451 0.850667 0.874039)",
+      "shadow": "none",
+      "invalid": [],
+      "alerts": []
+    },
+    "correctedShot": "screenshots/workspace-schedules-invalid-draft-390-corrected.png",
+    "after": []
+  },
+  {
+    "route": "/organization/users",
+    "view": [
+      1440,
+      900
+    ],
+    "guard": "blank",
+    "build": "index-DZnz6Nwi.js",
+    "before": [],
+    "pre": {
+      "title": "新增用户",
+      "action": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[4]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[1]/label[1]/input[1]",
+      "value": "",
+      "invalid": false,
+      "fieldEnabled": true,
+      "safeNative": false,
+      "emptyLines": false,
+      "selectPlaceholder": "",
+      "selectEmpty": false
+    },
+    "triggered": {
+      "title": "新增用户",
+      "text": "新增用户 头像 短发眼镜 用户名 请填写用户名 姓名 请填写姓名 部门 QA261112 测试部门 角色 QC 专员 业务主管 仓库专员 财务 超级管理员 采购专员 账号启用 系统会自动生成初始密码，创建成功后只展示一次。 取消 创建用户",
+      "fieldValue": "",
+      "fieldInvalid": "true",
+      "native": "",
+      "focused": true,
+      "focusId": "organization-user-username",
+      "active": "",
+      "description": "请填写用户名",
+      "localErrors": [
+        "请填写用户名"
+      ],
+      "label": "用户名 请填写用户名",
+      "star": true,
+      "border": "rgb(196, 61, 75)",
+      "shadow": "color(srgb 0.768627 0.239216 0.294118 / 0.12) 0px 0px 0px 2px",
+      "invalid": [
+        {
+          "label": "用户名",
+          "tag": "INPUT"
+        },
+        {
+          "label": "姓名",
+          "tag": "INPUT"
+        }
+      ],
+      "alerts": [
+        {
+          "text": "请填写用户名",
+          "inside": true,
+          "toast": false
+        },
+        {
+          "text": "请填写姓名",
+          "inside": true,
+          "toast": false
+        }
+      ]
+    },
+    "shot": "screenshots/organization-users-invalid-draft-1440-initial.png",
+    "afterBlur": {
+      "title": "新增用户",
+      "text": "新增用户 头像 短发眼镜 用户名 请填写用户名 姓名 请填写姓名 部门 QA261112 测试部门 角色 QC 专员 业务主管 仓库专员 财务 超级管理员 采购专员 账号启用 系统会自动生成初始密码，创建成功后只展示一次。 取消 创建用户",
+      "fieldValue": "",
+      "fieldInvalid": "true",
+      "native": "",
+      "focused": false,
+      "focusId": "",
+      "active": "",
+      "description": "请填写用户名",
+      "localErrors": [
+        "请填写用户名"
+      ],
+      "label": "用户名 请填写用户名",
+      "star": true,
+      "border": "rgb(196, 61, 75)",
+      "shadow": "color(srgb 0.768627 0.239216 0.294118 / 0.12) 0px 0px 0px 2px",
+      "invalid": [
+        {
+          "label": "用户名",
+          "tag": "INPUT"
+        },
+        {
+          "label": "姓名",
+          "tag": "INPUT"
+        }
+      ],
+      "alerts": [
+        {
+          "text": "请填写用户名",
+          "inside": true,
+          "toast": false
+        },
+        {
+          "text": "请填写姓名",
+          "inside": true,
+          "toast": false
+        }
+      ]
+    },
+    "persistentShot": "screenshots/organization-users-invalid-draft-1440-persistent.png",
+    "refocused": {
+      "title": "新增用户",
+      "text": "新增用户 头像 短发眼镜 用户名 请填写用户名 姓名 请填写姓名 部门 QA261112 测试部门 角色 QC 专员 业务主管 仓库专员 财务 超级管理员 采购专员 账号启用 系统会自动生成初始密码，创建成功后只展示一次。 取消 创建用户",
+      "fieldValue": "",
+      "fieldInvalid": "true",
+      "native": "",
+      "focused": true,
+      "focusId": "organization-user-username",
+      "active": "",
+      "description": "请填写用户名",
+      "localErrors": [
+        "请填写用户名"
+      ],
+      "label": "用户名 请填写用户名",
+      "star": true,
+      "border": "rgb(196, 61, 75)",
+      "shadow": "color(srgb 0.768627 0.239216 0.294118 / 0.12) 0px 0px 0px 2px",
+      "invalid": [
+        {
+          "label": "用户名",
+          "tag": "INPUT"
+        },
+        {
+          "label": "姓名",
+          "tag": "INPUT"
+        }
+      ],
+      "alerts": [
+        {
+          "text": "请填写用户名",
+          "inside": true,
+          "toast": false
+        },
+        {
+          "text": "请填写姓名",
+          "inside": true,
+          "toast": false
+        }
+      ]
+    },
+    "refocusedShot": "screenshots/organization-users-invalid-draft-1440-refocused.png",
+    "corrected": {
+      "title": "新增用户",
+      "text": "新增用户 头像 短发眼镜 用户名 姓名 请填写姓名 部门 QA261112 测试部门 角色 QC 专员 业务主管 仓库专员 财务 超级管理员 采购专员 账号启用 系统会自动生成初始密码，创建成功后只展示一次。 取消 创建用户",
+      "fieldValue": "UIQA-未保存校验草稿",
+      "fieldInvalid": "false",
+      "native": "",
+      "focused": true,
+      "focusId": "organization-user-username",
+      "active": "",
+      "description": "",
+      "localErrors": [],
+      "label": "用户名",
+      "star": true,
+      "border": "color(srgb 0.835451 0.850667 0.874039)",
+      "shadow": "none",
+      "invalid": [
+        {
+          "label": "姓名",
+          "tag": "INPUT"
+        }
+      ],
+      "alerts": [
+        {
+          "text": "请填写姓名",
+          "inside": true,
+          "toast": false
+        }
+      ]
+    },
+    "correctedShot": "screenshots/organization-users-invalid-draft-1440-corrected.png",
+    "after": []
+  },
+  {
+    "route": "/organization/users",
+    "view": [
+      1280,
+      720
+    ],
+    "guard": "blank",
+    "build": "index-DZnz6Nwi.js",
+    "before": [],
+    "pre": {
+      "title": "新增用户",
+      "action": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[4]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[1]/label[1]/input[1]",
+      "value": "",
+      "invalid": false,
+      "fieldEnabled": true,
+      "safeNative": false,
+      "emptyLines": false,
+      "selectPlaceholder": "",
+      "selectEmpty": false
+    },
+    "triggered": {
+      "title": "新增用户",
+      "text": "新增用户 头像 短发眼镜 用户名 请填写用户名 姓名 请填写姓名 部门 QA261112 测试部门 角色 QC 专员 业务主管 仓库专员 财务 超级管理员 采购专员 账号启用 系统会自动生成初始密码，创建成功后只展示一次。 取消 创建用户",
+      "fieldValue": "",
+      "fieldInvalid": "true",
+      "native": "",
+      "focused": true,
+      "focusId": "organization-user-username",
+      "active": "",
+      "description": "请填写用户名",
+      "localErrors": [
+        "请填写用户名"
+      ],
+      "label": "用户名 请填写用户名",
+      "star": true,
+      "border": "rgb(196, 61, 75)",
+      "shadow": "color(srgb 0.768627 0.239216 0.294118 / 0.12) 0px 0px 0px 2px",
+      "invalid": [
+        {
+          "label": "用户名",
+          "tag": "INPUT"
+        },
+        {
+          "label": "姓名",
+          "tag": "INPUT"
+        }
+      ],
+      "alerts": [
+        {
+          "text": "请填写用户名",
+          "inside": true,
+          "toast": false
+        },
+        {
+          "text": "请填写姓名",
+          "inside": true,
+          "toast": false
+        }
+      ]
+    },
+    "shot": "screenshots/organization-users-invalid-draft-1280-initial.png",
+    "afterBlur": {
+      "title": "新增用户",
+      "text": "新增用户 头像 短发眼镜 用户名 请填写用户名 姓名 请填写姓名 部门 QA261112 测试部门 角色 QC 专员 业务主管 仓库专员 财务 超级管理员 采购专员 账号启用 系统会自动生成初始密码，创建成功后只展示一次。 取消 创建用户",
+      "fieldValue": "",
+      "fieldInvalid": "true",
+      "native": "",
+      "focused": false,
+      "focusId": "",
+      "active": "",
+      "description": "请填写用户名",
+      "localErrors": [
+        "请填写用户名"
+      ],
+      "label": "用户名 请填写用户名",
+      "star": true,
+      "border": "rgb(196, 61, 75)",
+      "shadow": "color(srgb 0.768627 0.239216 0.294118 / 0.12) 0px 0px 0px 2px",
+      "invalid": [
+        {
+          "label": "用户名",
+          "tag": "INPUT"
+        },
+        {
+          "label": "姓名",
+          "tag": "INPUT"
+        }
+      ],
+      "alerts": [
+        {
+          "text": "请填写用户名",
+          "inside": true,
+          "toast": false
+        },
+        {
+          "text": "请填写姓名",
+          "inside": true,
+          "toast": false
+        }
+      ]
+    },
+    "persistentShot": "screenshots/organization-users-invalid-draft-1280-persistent.png",
+    "refocused": {
+      "title": "新增用户",
+      "text": "新增用户 头像 短发眼镜 用户名 请填写用户名 姓名 请填写姓名 部门 QA261112 测试部门 角色 QC 专员 业务主管 仓库专员 财务 超级管理员 采购专员 账号启用 系统会自动生成初始密码，创建成功后只展示一次。 取消 创建用户",
+      "fieldValue": "",
+      "fieldInvalid": "true",
+      "native": "",
+      "focused": true,
+      "focusId": "organization-user-username",
+      "active": "",
+      "description": "请填写用户名",
+      "localErrors": [
+        "请填写用户名"
+      ],
+      "label": "用户名 请填写用户名",
+      "star": true,
+      "border": "rgb(196, 61, 75)",
+      "shadow": "color(srgb 0.768627 0.239216 0.294118 / 0.12) 0px 0px 0px 2px",
+      "invalid": [
+        {
+          "label": "用户名",
+          "tag": "INPUT"
+        },
+        {
+          "label": "姓名",
+          "tag": "INPUT"
+        }
+      ],
+      "alerts": [
+        {
+          "text": "请填写用户名",
+          "inside": true,
+          "toast": false
+        },
+        {
+          "text": "请填写姓名",
+          "inside": true,
+          "toast": false
+        }
+      ]
+    },
+    "refocusedShot": "screenshots/organization-users-invalid-draft-1280-refocused.png",
+    "corrected": {
+      "title": "新增用户",
+      "text": "新增用户 头像 短发眼镜 用户名 姓名 请填写姓名 部门 QA261112 测试部门 角色 QC 专员 业务主管 仓库专员 财务 超级管理员 采购专员 账号启用 系统会自动生成初始密码，创建成功后只展示一次。 取消 创建用户",
+      "fieldValue": "UIQA-未保存校验草稿",
+      "fieldInvalid": "false",
+      "native": "",
+      "focused": true,
+      "focusId": "organization-user-username",
+      "active": "",
+      "description": "",
+      "localErrors": [],
+      "label": "用户名",
+      "star": true,
+      "border": "color(srgb 0.835451 0.850667 0.874039)",
+      "shadow": "none",
+      "invalid": [
+        {
+          "label": "姓名",
+          "tag": "INPUT"
+        }
+      ],
+      "alerts": [
+        {
+          "text": "请填写姓名",
+          "inside": true,
+          "toast": false
+        }
+      ]
+    },
+    "correctedShot": "screenshots/organization-users-invalid-draft-1280-corrected.png",
+    "after": []
+  },
+  {
+    "route": "/organization/users",
+    "view": [
+      390,
+      844
+    ],
+    "guard": "blank",
+    "build": "index-DZnz6Nwi.js",
+    "before": [],
+    "pre": {
+      "title": "新增用户",
+      "action": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[4]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[1]/label[1]/input[1]",
+      "value": "",
+      "invalid": false,
+      "fieldEnabled": true,
+      "safeNative": false,
+      "emptyLines": false,
+      "selectPlaceholder": "",
+      "selectEmpty": false
+    },
+    "triggered": {
+      "title": "新增用户",
+      "text": "新增用户 头像 短发眼镜 用户名 请填写用户名 姓名 请填写姓名 部门 QA261112 测试部门 角色 QC 专员 业务主管 仓库专员 财务 超级管理员 采购专员 账号启用 系统会自动生成初始密码，创建成功后只展示一次。 取消 创建用户",
+      "fieldValue": "",
+      "fieldInvalid": "true",
+      "native": "",
+      "focused": true,
+      "focusId": "organization-user-username",
+      "active": "",
+      "description": "请填写用户名",
+      "localErrors": [
+        "请填写用户名"
+      ],
+      "label": "用户名 请填写用户名",
+      "star": true,
+      "border": "rgb(196, 61, 75)",
+      "shadow": "color(srgb 0.768627 0.239216 0.294118 / 0.12) 0px 0px 0px 2px",
+      "invalid": [
+        {
+          "label": "用户名",
+          "tag": "INPUT"
+        },
+        {
+          "label": "姓名",
+          "tag": "INPUT"
+        }
+      ],
+      "alerts": [
+        {
+          "text": "请填写用户名",
+          "inside": true,
+          "toast": false
+        },
+        {
+          "text": "请填写姓名",
+          "inside": true,
+          "toast": false
+        }
+      ]
+    },
+    "shot": "screenshots/organization-users-invalid-draft-390-initial.png",
+    "afterBlur": {
+      "title": "新增用户",
+      "text": "新增用户 头像 短发眼镜 用户名 请填写用户名 姓名 请填写姓名 部门 QA261112 测试部门 角色 QC 专员 业务主管 仓库专员 财务 超级管理员 采购专员 账号启用 系统会自动生成初始密码，创建成功后只展示一次。 取消 创建用户",
+      "fieldValue": "",
+      "fieldInvalid": "true",
+      "native": "",
+      "focused": false,
+      "focusId": "",
+      "active": "",
+      "description": "请填写用户名",
+      "localErrors": [
+        "请填写用户名"
+      ],
+      "label": "用户名 请填写用户名",
+      "star": true,
+      "border": "rgb(196, 61, 75)",
+      "shadow": "color(srgb 0.768627 0.239216 0.294118 / 0.12) 0px 0px 0px 2px",
+      "invalid": [
+        {
+          "label": "用户名",
+          "tag": "INPUT"
+        },
+        {
+          "label": "姓名",
+          "tag": "INPUT"
+        }
+      ],
+      "alerts": [
+        {
+          "text": "请填写用户名",
+          "inside": true,
+          "toast": false
+        },
+        {
+          "text": "请填写姓名",
+          "inside": true,
+          "toast": false
+        }
+      ]
+    },
+    "persistentShot": "screenshots/organization-users-invalid-draft-390-persistent.png",
+    "refocused": {
+      "title": "新增用户",
+      "text": "新增用户 头像 短发眼镜 用户名 请填写用户名 姓名 请填写姓名 部门 QA261112 测试部门 角色 QC 专员 业务主管 仓库专员 财务 超级管理员 采购专员 账号启用 系统会自动生成初始密码，创建成功后只展示一次。 取消 创建用户",
+      "fieldValue": "",
+      "fieldInvalid": "true",
+      "native": "",
+      "focused": true,
+      "focusId": "organization-user-username",
+      "active": "",
+      "description": "请填写用户名",
+      "localErrors": [
+        "请填写用户名"
+      ],
+      "label": "用户名 请填写用户名",
+      "star": true,
+      "border": "rgb(196, 61, 75)",
+      "shadow": "color(srgb 0.768627 0.239216 0.294118 / 0.12) 0px 0px 0px 2px",
+      "invalid": [
+        {
+          "label": "用户名",
+          "tag": "INPUT"
+        },
+        {
+          "label": "姓名",
+          "tag": "INPUT"
+        }
+      ],
+      "alerts": [
+        {
+          "text": "请填写用户名",
+          "inside": true,
+          "toast": false
+        },
+        {
+          "text": "请填写姓名",
+          "inside": true,
+          "toast": false
+        }
+      ]
+    },
+    "refocusedShot": "screenshots/organization-users-invalid-draft-390-refocused.png",
+    "corrected": {
+      "title": "新增用户",
+      "text": "新增用户 头像 短发眼镜 用户名 姓名 请填写姓名 部门 QA261112 测试部门 角色 QC 专员 业务主管 仓库专员 财务 超级管理员 采购专员 账号启用 系统会自动生成初始密码，创建成功后只展示一次。 取消 创建用户",
+      "fieldValue": "UIQA-未保存校验草稿",
+      "fieldInvalid": "false",
+      "native": "",
+      "focused": true,
+      "focusId": "organization-user-username",
+      "active": "",
+      "description": "",
+      "localErrors": [],
+      "label": "用户名",
+      "star": true,
+      "border": "color(srgb 0.835451 0.850667 0.874039)",
+      "shadow": "none",
+      "invalid": [
+        {
+          "label": "姓名",
+          "tag": "INPUT"
+        }
+      ],
+      "alerts": [
+        {
+          "text": "请填写姓名",
+          "inside": true,
+          "toast": false
+        }
+      ]
+    },
+    "correctedShot": "screenshots/organization-users-invalid-draft-390-corrected.png",
+    "after": []
+  }
+]
