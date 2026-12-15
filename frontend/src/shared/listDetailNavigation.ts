@@ -1,7 +1,16 @@
 /** Keep the originating list and its URL filters with the detail entry. */
-export function listDetailUrl(detailPath: string, listPath: string) {
+export function listDetailUrl(
+  detailPath: string,
+  listPath: string,
+  { keepListQuery = false } = {},
+) {
   if (window.location.pathname !== listPath) return detailPath
   const target = new URL(detailPath, window.location.origin)
+  if (keepListQuery) {
+    for (const [key, value] of new URLSearchParams(window.location.search)) {
+      if (!target.searchParams.has(key)) target.searchParams.set(key, value)
+    }
+  }
   target.searchParams.set('returnTo', listPath + window.location.search)
   return target.pathname + target.search
 }

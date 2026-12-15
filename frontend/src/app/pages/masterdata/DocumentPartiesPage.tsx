@@ -1,3 +1,4 @@
+import { detailListUrl, listDetailUrl } from '@/shared/listDetailNavigation'
 import { Alert, Button, Checkbox, Input, Modal, Select, Table, Tag } from 'antd'
 import {
   ArrowLeft,
@@ -206,7 +207,7 @@ export function DocumentPartiesPage({ detailId, onNavigate }: DocumentPartiesPag
 
   function openDetail(party: DocumentParty) {
     setSelectedId(party.id)
-    onNavigate(moduleDetailPath(documentPartyPath, party.id))
+    onNavigate(listDetailUrl(moduleDetailPath(documentPartyPath, party.id), documentPartyPath, { keepListQuery: true }))
   }
 
   function stopAndOpenDetail(event: MouseEvent<HTMLElement>, party: DocumentParty) {
@@ -512,7 +513,7 @@ export function DocumentPartiesPage({ detailId, onNavigate }: DocumentPartiesPag
             <PanelTitle icon={<Building2 size={18} />} title={t('masterdata.documentParty.detailTitle')} />
             {selectedParty ? (
               <div className="section-actions">
-                <Button icon={<ArrowLeft size={16} />} onClick={() => onNavigate(documentPartyPath)}>
+                <Button icon={<ArrowLeft size={16} />} onClick={() => onNavigate(detailListUrl(documentPartyPath))}>
                   {t('masterdata.action.backToList')}
                 </Button>
                 <Button icon={<FilePenLine size={16} />} onClick={openEdit}>

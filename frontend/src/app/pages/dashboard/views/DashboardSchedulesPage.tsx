@@ -1,6 +1,6 @@
 import { Modal, Skeleton } from 'antd'
 import { CalendarClock, Pencil, Trash2 } from 'lucide-react'
-import { useEffect, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import type { FormEvent } from 'react'
 import {
   deleteScheduleEvent,
@@ -33,6 +33,7 @@ export function DashboardSchedulesPage({
   loading: boolean
   onRefresh: () => Promise<void>
 }) {
+  const scheduleTrigger = useRef<HTMLButtonElement | null>(null)
   const [selectedSchedule, setSelectedSchedule] = useState<ScheduleEvent | null>(null)
   const [editingSchedule, setEditingSchedule] = useState<ScheduleEvent | null>(null)
   const [scheduleValidationShown, setScheduleValidationShown] = useState(false)
@@ -134,7 +135,10 @@ export function DashboardSchedulesPage({
           <DashboardScheduleTimeline
             currentTimeMs={currentTimeMs}
             events={schedules}
-            onSelect={(event) => setSelectedSchedule(event)}
+            onSelect={(event, trigger) => {
+              scheduleTrigger.current = trigger
+              setSelectedSchedule(event)
+            }}
           />
         ) : (
           <div className="dashboard-empty">{t('dashboard.noSchedules')}</div>
@@ -214,6 +218,12 @@ export function DashboardSchedulesPage({
         centered
         footer={null}
         open={Boolean(editingSchedule)}
+        afterOpenChange={(open) => {
+          if (open) return
+          const trigger = scheduleTrigger.current
+          scheduleTrigger.current = null
+          if (trigger) requestAnimationFrame(() => trigger.focus())
+        }}
         title={t('dashboard.editSchedule')}
         width={620}
         onCancel={() => setEditingSchedule(null)}

@@ -1,3 +1,4 @@
+import { ValidatedInput } from '@/shared/ui/RequiredInput'
 import { Button, Input, Modal } from 'antd'
 import { useEffect, useMemo, useRef, useState } from 'react'
 
@@ -183,7 +184,7 @@ export function PurchaseInquiryFormModal({ workflow }: Props) {
           <div className="form-pair two">
             <label>
               {t('purchase.inquiry.field.quantity')}
-              <Input
+              <ValidatedInput
                 type="number"
                 min="0.0001"
                 step="0.0001"

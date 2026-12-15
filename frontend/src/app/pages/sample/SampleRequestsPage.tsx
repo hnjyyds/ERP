@@ -1,3 +1,5 @@
+import { ValidatedInput } from '@/shared/ui/RequiredInput'
+import { detailListUrl, listDetailUrl } from '@/shared/listDetailNavigation'
 import { fetchCustomerSelectOptions, resolveCustomerSelectOption } from '@/shared/entityOptions'
 import { Alert, Button, Input, Modal, Table } from 'antd'
 import { Plus, Search } from 'lucide-react'
@@ -142,7 +144,7 @@ export function SampleRequestsPage({ currentUser, detailId, onNavigate }: Props)
 
   function openRequestDetail(request: SampleRequest) {
     setSelectedRequestId(request.id)
-    onNavigate(moduleDetailPath(sampleRequestPath, request.id))
+    onNavigate(listDetailUrl(moduleDetailPath(sampleRequestPath, request.id), sampleRequestPath, { keepListQuery: true }))
   }
 
   function stopAndOpenRequestDetail(event: MouseEvent<HTMLElement>, request: SampleRequest) {
@@ -796,7 +798,7 @@ export function SampleRequestsPage({ currentUser, detailId, onNavigate }: Props)
             </label>
             <label>
               {t('sample.request.field.lineQuantity')}
-              <Input
+              <ValidatedInput
                 type="number"
                 min="0.01"
                 step="0.01"
@@ -834,7 +836,7 @@ export function SampleRequestsPage({ currentUser, detailId, onNavigate }: Props)
           <SampleRequestDetailPanel
             selectedRequest={selectedRequest}
             currentUser={currentUser}
-            onBack={() => onNavigate(sampleRequestPath)}
+            onBack={() => onNavigate(detailListUrl(sampleRequestPath))}
             submitting={submitting}
             progressForm={progressForm}
             setProgressForm={setProgressForm}

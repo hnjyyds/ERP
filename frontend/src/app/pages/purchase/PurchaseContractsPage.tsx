@@ -1,3 +1,4 @@
+import { detailListUrl } from '@/shared/listDetailNavigation'
 import { Alert } from 'antd'
 import { useState } from 'react'
 
@@ -131,7 +132,7 @@ export function PurchaseContractsPage({ currentUser, detailId, onNavigate }: Pro
             approval={approval}
             cancelActions={cancelActions}
             loading={list.detailLoading}
-            onBack={() => onNavigate(purchaseContractPath)}
+            onBack={() => onNavigate(detailListUrl(purchaseContractPath))}
             onEdit={formModal.openEdit}
           />
         ) : null}

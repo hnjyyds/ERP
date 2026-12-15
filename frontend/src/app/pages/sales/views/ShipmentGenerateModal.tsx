@@ -1,3 +1,4 @@
+import { ValidatedInput } from '@/shared/ui/RequiredInput'
 import { Button, Input, Modal } from 'antd'
 
 import { FormSelect, RemoteSelect } from '@/shared/ui'
@@ -81,7 +82,7 @@ export function ShipmentGenerateModal({ workflow }: Props) {
           </label>
           <label>
             {t('sales.shipment.form.contractQuantityA')}
-            <Input
+            <ValidatedInput
               type="number"
               min="0.0001"
               step="0.0001"
@@ -104,7 +105,7 @@ export function ShipmentGenerateModal({ workflow }: Props) {
           </label>
           <label>
             {t('sales.shipment.form.contractQuantityB')}
-            <Input
+            <ValidatedInput
               type="number"
               min="0.0001"
               step="0.0001"

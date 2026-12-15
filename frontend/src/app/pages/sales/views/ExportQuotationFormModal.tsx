@@ -1,3 +1,4 @@
+import { ValidatedInput } from '@/shared/ui/RequiredInput'
 import { Button, Input, Modal, Select } from 'antd'
 
 import { freightMethodOptions } from '@/shared/formOptions'
@@ -202,7 +203,7 @@ export function ExportQuotationFormModal({
         <div className="form-pair three">
           <label>
             {t('sales.quotation.field.quantity')}
-            <Input
+            <ValidatedInput
               type="number"
               min="0.0001"
               step="0.0001"

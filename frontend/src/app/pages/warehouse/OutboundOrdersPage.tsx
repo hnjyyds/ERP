@@ -1,3 +1,4 @@
+import { detailListUrl } from '@/shared/listDetailNavigation'
 import { Alert } from 'antd'
 
 import type { CurrentUser } from '@/api'
@@ -86,7 +87,7 @@ export function OutboundOrdersPage({ currentUser, detailId, onNavigate }: Props)
             onRefreshInventory={(event) =>
               void inventory.refreshInventorySnapshot(event, list.selectedOrder)
             }
-            onBack={() => onNavigate(warehouseOutboundOrderPath)}
+            onBack={() => onNavigate(detailListUrl(warehouseOutboundOrderPath))}
             onOpenCancel={workflow.openCancelModal}
           />
         ) : null}

@@ -1,3 +1,4 @@
+import { detailListUrl, listDetailUrl } from '@/shared/listDetailNavigation'
 import { fetchCustomerSelectOptions, fetchPurchaseContractOptions, resolveCustomerSelectOption, resolvePurchaseContractOption } from '@/shared/entityOptions'
 import { Alert, Button, Input, Table } from 'antd'
 import { ArrowLeft, Images, LayoutDashboard, Plus, Search } from 'lucide-react'
@@ -248,7 +249,7 @@ export function SampleRecordsPage({ detailId, onNavigate }: RoutedDetailPageProp
 
   function openRecordDetail(record: SampleRecord) {
     setSelectedRecordId(record.id)
-    onNavigate(moduleDetailPath(sampleRecordPath, record.id))
+    onNavigate(listDetailUrl(moduleDetailPath(sampleRecordPath, record.id), sampleRecordPath, { keepListQuery: true }))
   }
 
   function stopAndOpenRecordDetail(event: MouseEvent<HTMLElement>, record: SampleRecord) {
@@ -657,7 +658,7 @@ export function SampleRecordsPage({ detailId, onNavigate }: RoutedDetailPageProp
           <section className="workspace-panel detail-panel product-detail-panel">
             <div className="panel-heading toolbar-heading">
               <PanelTitle icon={<LayoutDashboard size={18} />} title={t('sample.record.panel.detailTitle')} />
-              <Button icon={<ArrowLeft size={16} />} onClick={() => onNavigate(sampleRecordPath)}>
+              <Button icon={<ArrowLeft size={16} />} onClick={() => onNavigate(detailListUrl(sampleRecordPath))}>
                 {t('sample.record.action.backToList')}
               </Button>
             </div>

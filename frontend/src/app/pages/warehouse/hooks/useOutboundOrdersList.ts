@@ -1,3 +1,4 @@
+import { listDetailUrl } from '@/shared/listDetailNavigation'
 import type { MouseEvent } from 'react'
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 
@@ -206,7 +207,7 @@ export function useOutboundOrdersList({
 
   function openOutboundOrderDetail(order: OutboundOrder) {
     setSelectedOrderId(order.id)
-    onNavigate(moduleDetailPath(warehouseOutboundOrderPath, order.id))
+    onNavigate(listDetailUrl(moduleDetailPath(warehouseOutboundOrderPath, order.id), warehouseOutboundOrderPath))
   }
 
   function stopAndOpenOutboundOrderDetail(event: MouseEvent<HTMLElement>, order: OutboundOrder) {

@@ -4,7 +4,7 @@ import { useId, useState } from 'react'
 import { FieldFeedback } from './FieldFeedback'
 
 /** Keep the browser's submission guard and make its error available after blur. */
-export function RequiredInput({
+export function ValidatedInput({
   id,
   className,
   onInvalid,
@@ -24,7 +24,6 @@ export function RequiredInput({
         {...props}
         id={inputId}
         className={className ? `validated-native-input ${className}` : 'validated-native-input'}
-        required
         aria-invalid={error ? true : props['aria-invalid']}
         aria-describedby={describedBy || undefined}
         onInvalid={(event) => {
@@ -43,4 +42,8 @@ export function RequiredInput({
       <FieldFeedback id={`${inputId}-native`} error={error} />
     </>
   )
+}
+
+export function RequiredInput(props: InputProps) {
+  return <ValidatedInput {...props} required />
 }

@@ -1,3 +1,4 @@
+import { listDetailUrl } from '@/shared/listDetailNavigation'
 import { useEffect, useMemo, useRef, useState } from 'react'
 import type { MouseEvent } from 'react'
 
@@ -207,7 +208,7 @@ export function useExportContractsList({ detailId, onNavigate }: Options) {
 
   function openContractDetail(contract: ExportContract) {
     setSelectedContractId(contract.id)
-    onNavigate(moduleDetailPath(exportContractPath, contract.id))
+    onNavigate(listDetailUrl(moduleDetailPath(exportContractPath, contract.id), exportContractPath))
   }
 
   function stopAndOpenContractDetail(

@@ -39,7 +39,10 @@ export function ExportQuotationDetailPanel({
   return (
     <section className="workspace-panel detail-panel product-detail-panel">
       <div className="panel-heading toolbar-heading">
-        <PanelTitle icon={<LayoutDashboard size={18} />} title={t('sales.quotation.detail.title')} />
+        <PanelTitle
+          icon={<LayoutDashboard size={18} />}
+          title={[t('sales.quotation.detail.title'), quotation?.code].filter(Boolean).join(' ')}
+        />
         <Button icon={<ArrowLeft size={16} />} onClick={onBack}>
           {t('sales.quotation.action.backToList')}
         </Button>

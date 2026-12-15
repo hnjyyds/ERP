@@ -1,3 +1,4 @@
+import { detailListUrl } from '@/shared/listDetailNavigation'
 import { Alert } from 'antd'
 import { useState } from 'react'
 
@@ -139,7 +140,7 @@ export function ExportContractsPage({ currentUser, detailId, onNavigate }: Props
             exportActions={exportActions}
             cancelActions={cancelActions}
             loading={list.detailLoading}
-            onBack={() => onNavigate(exportContractPath)}
+            onBack={() => onNavigate(detailListUrl(exportContractPath))}
             onLoadForEdit={() => {
               if (list.selectedContract) formModal.loadContractIntoForm(list.selectedContract)
             }}

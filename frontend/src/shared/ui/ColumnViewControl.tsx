@@ -1,7 +1,7 @@
 /* eslint-disable react-refresh/only-export-components -- this module exports a hook that returns a memoized control */
 import { Button, Dropdown, Menu, Tooltip, type MenuProps } from 'antd'
 import { Columns3 } from 'lucide-react'
-import { useCallback, useMemo, useState } from 'react'
+import { useCallback, useMemo, useRef, useState } from 'react'
 
 import { t } from '@/app/appI18n'
 
@@ -83,6 +83,8 @@ type ControlProps = {
 }
 
 function ColumnViewControl({ options, isVisible, onToggle, onReset }: ControlProps) {
+  const triggerRef = useRef<HTMLButtonElement>(null)
+  const [open, setOpen] = useState(false)
   const menuItems: MenuProps['items'] = [
     ...options.map((option) => ({
       key: option.key,
@@ -121,8 +123,26 @@ function ColumnViewControl({ options, isVisible, onToggle, onReset }: ControlPro
 
   return (
     <Tooltip title={t('common.columnView.settings')}>
-      <Dropdown dropdownRender={() => <Menu selectable={false} items={menuItems} />} trigger={['click']}>
+      <Dropdown
+        open={open}
+        onOpenChange={setOpen}
+        dropdownRender={() => (
+          <Menu
+            selectable={false}
+            items={menuItems}
+            onKeyDown={(event) => {
+              if (event.key !== 'Escape') return
+              event.preventDefault()
+              event.stopPropagation()
+              setOpen(false)
+              requestAnimationFrame(() => triggerRef.current?.focus())
+            }}
+          />
+        )}
+        trigger={['click']}
+      >
         <Button
+          ref={triggerRef}
           aria-label={t('common.columnView.settings')}
           className="toolbar-icon-button"
           icon={<Columns3 size={16} />}

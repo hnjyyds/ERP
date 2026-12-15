@@ -1,10 +1,11 @@
 import { Button, Input } from 'antd'
 import { ImagePlus, Trash2 } from 'lucide-react'
-import { useRef, useState, type ChangeEvent } from 'react'
+import { useId, useRef, useState, type ChangeEvent } from 'react'
 
 import { uploadImage } from '@/api'
 import { t } from '@/app/appI18n'
-import { showError } from '@/shared/errors'
+import { resolveErrorMessage } from '@/shared/errors'
+import { FieldFeedback } from '@/shared/ui/FieldFeedback'
 
 export type SampleImageValue = {
   file_id: string
@@ -31,19 +32,19 @@ function readFileAsDataUrl(file: File): Promise<string> {
 /** 样品图片统一走文件上传，不再要求用户手填文件标识、文件名和地址。 */
 export function SampleImageUploadFields({ value, onChange }: Props) {
   const inputRef = useRef<HTMLInputElement>(null)
+  const fieldId = useId()
   const [uploading, setUploading] = useState(false)
+  const [uploadError, setUploadError] = useState('')
 
   async function handleFile(event: ChangeEvent<HTMLInputElement>) {
     const file = event.target.files?.[0]
     event.target.value = ''
     if (!file) return
     if (!file.type.startsWith('image/')) {
-      showError(
-        new Error(t('sample.record.message.imageTypeInvalid')),
-        t('sample.record.message.imageUploadFailed'),
-      )
+      setUploadError(t('sample.record.message.imageTypeInvalid'))
       return
     }
+    setUploadError('')
     setUploading(true)
     try {
       const contentBase64 = await readFileAsDataUrl(file)
@@ -54,7 +55,7 @@ export function SampleImageUploadFields({ value, onChange }: Props) {
         url: uploaded.url,
       })
     } catch (caught) {
-      showError(caught, t('sample.record.message.imageUploadFailed'))
+      setUploadError(resolveErrorMessage(caught, t('sample.record.message.imageUploadFailed')))
     } finally {
       setUploading(false)
     }
@@ -65,6 +66,7 @@ export function SampleImageUploadFields({ value, onChange }: Props) {
       <div className="sample-image-upload-head">
         <span className="sample-image-upload-label">{t('sample.record.field.image')}</span>
         <Button
+          aria-describedby={uploadError ? `${fieldId}-error` : undefined}
           icon={<ImagePlus size={14} />}
           loading={uploading}
           size="small"
@@ -77,7 +79,10 @@ export function SampleImageUploadFields({ value, onChange }: Props) {
             icon={<Trash2 size={14} />}
             size="small"
             type="text"
-            onClick={() => onChange({ file_id: '', filename: '', url: '' })}
+            onClick={() => {
+              setUploadError('')
+              onChange({ file_id: '', filename: '', url: '' })
+            }}
           >
             {t('sample.record.action.removeImage')}
           </Button>
@@ -91,6 +96,7 @@ export function SampleImageUploadFields({ value, onChange }: Props) {
         type="file"
         onChange={handleFile}
       />
+      <FieldFeedback id={fieldId} error={uploadError} />
       {value.url ? (
         <div className="sample-image-upload-preview">
           <img

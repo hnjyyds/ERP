@@ -1,3 +1,4 @@
+import { ValidatedInput } from '@/shared/ui/RequiredInput'
 import { Input, Modal } from 'antd'
 import type { FormEvent } from 'react'
 import { useState } from 'react'
@@ -276,7 +277,7 @@ export function SampleDeliveryFormModal({
         <div className="form-pair two">
           <label>
             {t('sample.delivery.field.quantity')}
-            <Input
+            <ValidatedInput
               type="number"
               min="0.0001"
               step="0.0001"
