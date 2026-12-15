@@ -543,9 +543,19 @@
         "id": "F05",
         "action": "从业务起点走到目标结果（仅授权动作）",
         "expected": "路径有下一步，缺少基础资料时有合理入口；中途取消不会丢失不该丢的内容",
-        "result": "未测",
-        "evidence": [],
-        "reason": "尚未执行"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261215/acceptance-500/逐项执行台账.md",
+          "../../UIQA-20261215/acceptance-500/screenshots/dashboard-flow-source-1440.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/dashboard-flow-target-1440.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/dashboard-visual-1440.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/dashboard-visual-1280.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/dashboard-visual-390.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/dashboard-list-1440.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/dashboard-list-1280.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/dashboard-list-390.png"
+        ],
+        "reason": "2026-12-15 续测。从工作台「今日优先处理」的确认样提醒进入对应采购合同节点，目标保留原单据及节点内容，返回工作台后同一待办仍可定位。"
       },
       {
         "id": "G01",
@@ -10111,21 +10121,30 @@
           "../../UIQA-20261215/remaining-500/screenshots/organization-users-visual-1440.png",
           "../../UIQA-20261215/remaining-500/screenshots/organization-users-visual-1280.png",
           "../../UIQA-20261215/remaining-500/四项复验/复验报告.md",
-          "../../UIQA-20261215/remaining-500/四项复验/screenshots/organization-status-list-390.png"
+          "../../UIQA-20261215/remaining-500/四项复验/screenshots/organization-status-list-390.png",
+          "../../UIQA-20261215/acceptance-500/逐项执行台账.md",
+          "../../UIQA-20261215/acceptance-500/screenshots/organization-users-visual-1440.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/organization-users-visual-1280.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/organization-users-visual-390.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/organization-users-list-1440.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/organization-users-list-1280.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/organization-users-list-390.png",
+          "../../UIQA-20261215/acceptance-500/说明对比度复验/复验报告.md",
+          "../../UIQA-20261215/acceptance-500/说明对比度复验/screenshots/Q1207-52-company-390.png"
         ],
-        "reason": "Q1207-51 原失败点三档通过。三档实测列表「启用」约 5.26∶1、详情「启用中」约 5.49∶1，达到 4.5∶1。其他说明、状态和禁用态待验。",
-        "defect_id": "Q1207-51",
+        "reason": "Q1207-52 原失败点三档复验通过。公司信息、部门管理和角色管理的说明文字对比度均为 5.42∶1，符合 4.5∶1。其他状态、占位和禁用态继续待验。",
+        "defect_id": "Q1207-52",
         "prior_defect_retest": {
-          "date": "2026-12-14",
-          "bundle": "index-Ch30npn5.js",
-          "result": "通过",
-          "evidence": "../../UIQA-20261214/business-layout-500/五项复验/复验报告.md"
-        },
-        "defect_retest": {
           "date": "2026-12-15",
           "bundle": "index-DYPG1YiE.js",
           "result": "通过",
           "evidence": "../../UIQA-20261215/remaining-500/四项复验/复验报告.md"
+        },
+        "defect_retest": {
+          "date": "2026-12-15",
+          "bundle": "index-yeKGSV3K.js",
+          "result": "通过",
+          "evidence": "../../UIQA-20261215/acceptance-500/说明对比度复验/复验报告.md"
         }
       },
       {
@@ -12400,12 +12419,19 @@
         "id": "B05",
         "action": "比较标题→说明→工具栏→表格间距",
         "expected": "间距有统一层级；不出现上方大片空白、下方贴在一起的失衡布局",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "system-pass/workspace-pages.json",
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261215/acceptance-500/逐项执行台账.md",
+          "../../UIQA-20261215/acceptance-500/screenshots/workspace-todos-list-1440.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/workspace-todos-list-1280.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/workspace-todos-list-390.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/workspace-todos-visual-1440.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/workspace-todos-visual-1280.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/workspace-todos-visual-390.png"
         ],
-        "reason": "三档标题、工具栏、表格位置已截图。详情和多段表单的页内间距还缺对应截图。"
+        "reason": "2026-12-15 续测。三档逐一对照标题、说明和业务区域。标题下是范围切换、筛选、当前结果数和表格。手机筛选控件逐行排列，表头紧跟结果说明。"
       },
       {
         "id": "B06",
@@ -13048,12 +13074,19 @@
         "id": "B05",
         "action": "比较标题→说明→工具栏→表格间距",
         "expected": "间距有统一层级；不出现上方大片空白、下方贴在一起的失衡布局",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "system-pass/workspace-pages.json",
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261215/acceptance-500/逐项执行台账.md",
+          "../../UIQA-20261215/acceptance-500/screenshots/workspace-schedules-list-1440.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/workspace-schedules-list-1280.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/workspace-schedules-list-390.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/workspace-schedules-visual-1440.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/workspace-schedules-visual-1280.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/workspace-schedules-visual-390.png"
         ],
-        "reason": "三档标题、工具栏、表格位置已截图。详情和多段表单的页内间距还缺对应截图。"
+        "reason": "2026-12-15 续测。三档逐一对照标题、说明和业务区域。标题和日程计数下是时间轴。时间和状态在同一列，标题和说明成组，三条日程按一致间距分隔。"
       },
       {
         "id": "B06",
@@ -13706,12 +13739,19 @@
         "id": "B05",
         "action": "比较标题→说明→工具栏→表格间距",
         "expected": "间距有统一层级；不出现上方大片空白、下方贴在一起的失衡布局",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "system-pass/workspace-pages.json",
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261215/acceptance-500/逐项执行台账.md",
+          "../../UIQA-20261215/acceptance-500/screenshots/workspace-notifications-list-1440.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/workspace-notifications-list-1280.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/workspace-notifications-list-390.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/workspace-notifications-visual-1440.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/workspace-notifications-visual-1280.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/workspace-notifications-visual-390.png"
         ],
-        "reason": "三档标题、工具栏、表格位置已截图。详情和多段表单的页内间距还缺对应截图。"
+        "reason": "2026-12-15 续测。三档逐一对照标题、说明和业务区域。标题及消息数量与顶层操作成组，下面的提醒各自保留标题、说明和操作间距。手机操作组随卡片换到说明下方。"
       },
       {
         "id": "B06",

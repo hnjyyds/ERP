@@ -1,0 +1,45 @@
+[
+  {
+    "route": "/workspace/todos",
+    "id": "B05",
+    "result": "通过",
+    "reason": "三档逐一对照标题、说明和业务区域。标题下是范围切换、筛选、当前结果数和表格。手机筛选控件逐行排列，表头紧跟结果说明。",
+    "shots": [
+      "screenshots/workspace-todos-list-1440.png",
+      "screenshots/workspace-todos-list-1280.png",
+      "screenshots/workspace-todos-list-390.png"
+    ]
+  },
+  {
+    "route": "/workspace/schedules",
+    "id": "B05",
+    "result": "通过",
+    "reason": "三档逐一对照标题、说明和业务区域。标题和日程计数下是时间轴。时间和状态在同一列，标题和说明成组，三条日程按一致间距分隔。",
+    "shots": [
+      "screenshots/workspace-schedules-list-1440.png",
+      "screenshots/workspace-schedules-list-1280.png",
+      "screenshots/workspace-schedules-list-390.png"
+    ]
+  },
+  {
+    "route": "/workspace/notifications",
+    "id": "B05",
+    "result": "通过",
+    "reason": "三档逐一对照标题、说明和业务区域。标题及消息数量与顶层操作成组，下面的提醒各自保留标题、说明和操作间距。手机操作组随卡片换到说明下方。",
+    "shots": [
+      "screenshots/workspace-notifications-list-1440.png",
+      "screenshots/workspace-notifications-list-1280.png",
+      "screenshots/workspace-notifications-list-390.png"
+    ]
+  },
+  {
+    "route": "/organization/users",
+    "id": "B06",
+    "result": "失败",
+    "defect_id": "Q1207-52",
+    "reason": "组织管理的公司信息、部门管理和角色管理三类正常业务说明实测约 3.10∶1，低于 4.5∶1。读取了实际前景、合成背景和不透明度。启用状态标签复核达到目标。",
+    "shots": [
+      "screenshots/organization-users-list-1440.png"
+    ]
+  }
+]

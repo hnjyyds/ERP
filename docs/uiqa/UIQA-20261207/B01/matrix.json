@@ -289,13 +289,22 @@
         "id": "C07",
         "action": "横向滚到表格最后一列，纵向滚到最后一行",
         "expected": "末列、行操作、分页可达；区分合理的表格局部滚动与整页被撑宽",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "../../UIQA-20261209/table-readonly.json",
           "../../UIQA-20261209/B01续检/details.json#masterdata-products-1440-detail",
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261215/acceptance-500/逐项执行台账.md",
+          "../../UIQA-20261215/acceptance-500/screenshots/products-last-row-page-one-1440.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/products-last-row-page-one-1280.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/products-last-row-page-one-390.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/products-last-row-last-page-1440.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/products-last-row-last-page-1280.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/products-last-row-last-page-390.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/products-last-row-pager-1440.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/products-last-row-pager-1280.png"
         ],
-        "reason": "已实际横滑 3 张次列表表格，确认 3 次到达末端。详情表格、最后一行的操作及分页没全部验齐。",
+        "reason": "2026-12-15 续测。三档实际滚至商品列表第一页的末行末列，再操作分页进入第二页并到达末行。两个页面的详情按钮中心均可命中。手机整页宽度保持 390px，横向滚动发生在表格内。",
         "verified_scenarios_20261209": {
           "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
           "result": "通过",
@@ -356,17 +365,37 @@
         "id": "D04",
         "action": "在已授权范围内留空必填后触发校验",
         "expected": "星号明确，字段旁错误常驻，红框及aria-invalid匹配，焦点到错误字段；toast不能作为唯一反馈",
-        "result": "未测",
-        "evidence": [],
-        "reason": "尚未进行业务提交、保存、上传或审批；沿用本会话只读业务边界，不能从未提交表单推定通过"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261215/acceptance-500/逐项执行台账.md",
+          "../../UIQA-20261215/acceptance-500/screenshots/masterdata-products-1440-invalid-code.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/masterdata-products-1440-invalid-cn_name.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/masterdata-products-1440-invalid-en_name.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/masterdata-products-1440-invalid-customs_code.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/masterdata-products-1440-invalid-unit.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/masterdata-products-1440-invalid-package_info.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/masterdata-products-1280-invalid-code.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/masterdata-products-1280-invalid-cn_name.png"
+        ],
+        "reason": "2026-12-15 续测。三档在确定必填留空的状态下触发 18 组校验。星号、字段旁提示、红色边框和 aria-invalid 匹配，焦点进入对应字段。退出后列表相同。"
       },
       {
         "id": "D05",
         "action": "触发错误后等待toast消失、移焦、补填",
         "expected": "未修正的字段仍有错误；聚焦蓝框不能覆盖错误色；补填后错误正确清除",
-        "result": "未测",
-        "evidence": [],
-        "reason": "尚未进行业务提交、保存、上传或审批；沿用本会话只读业务边界，不能从未提交表单推定通过"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261215/acceptance-500/逐项执行台账.md",
+          "../../UIQA-20261215/acceptance-500/screenshots/masterdata-products-1440-persistent.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/masterdata-products-1280-persistent.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/masterdata-products-390-persistent.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/masterdata-products-1440-corrected.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/masterdata-products-1280-corrected.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/masterdata-products-390-corrected.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/masterdata-products-1440-invalid-code.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/masterdata-products-1440-invalid-cn_name.png"
+        ],
+        "reason": "2026-12-15 续测。三档等待提示消失，移开再恢复焦点。必填为空时字段提示与红框保留，补填后错误解除。最后关闭草稿。"
       },
       {
         "id": "D06",
@@ -1017,17 +1046,37 @@
         "id": "D04",
         "action": "在已授权范围内留空必填后触发校验",
         "expected": "星号明确，字段旁错误常驻，红框及aria-invalid匹配，焦点到错误字段；toast不能作为唯一反馈",
-        "result": "未测",
-        "evidence": [],
-        "reason": "尚未进行业务提交、保存、上传或审批；沿用本会话只读业务边界，不能从未提交表单推定通过"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261215/acceptance-500/逐项执行台账.md",
+          "../../UIQA-20261215/acceptance-500/screenshots/masterdata-suppliers-1440-invalid-code.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/masterdata-suppliers-1440-invalid-cn_name.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/masterdata-suppliers-1440-invalid-en_name.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/masterdata-suppliers-1440-invalid-country.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/masterdata-suppliers-1280-invalid-code.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/masterdata-suppliers-1280-invalid-cn_name.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/masterdata-suppliers-1280-invalid-en_name.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/masterdata-suppliers-1280-invalid-country.png"
+        ],
+        "reason": "2026-12-15 续测。三档在确定必填留空的状态下触发 12 组校验。星号、字段旁提示、红色边框和 aria-invalid 匹配，焦点进入对应字段。退出后列表相同。"
       },
       {
         "id": "D05",
         "action": "触发错误后等待toast消失、移焦、补填",
         "expected": "未修正的字段仍有错误；聚焦蓝框不能覆盖错误色；补填后错误正确清除",
-        "result": "未测",
-        "evidence": [],
-        "reason": "尚未进行业务提交、保存、上传或审批；沿用本会话只读业务边界，不能从未提交表单推定通过"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261215/acceptance-500/逐项执行台账.md",
+          "../../UIQA-20261215/acceptance-500/screenshots/masterdata-suppliers-1440-persistent.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/masterdata-suppliers-1280-persistent.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/masterdata-suppliers-390-persistent.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/masterdata-suppliers-1440-corrected.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/masterdata-suppliers-1280-corrected.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/masterdata-suppliers-390-corrected.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/masterdata-suppliers-1440-invalid-code.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/masterdata-suppliers-1440-invalid-cn_name.png"
+        ],
+        "reason": "2026-12-15 续测。三档等待提示消失，移开再恢复焦点。必填为空时字段提示与红框保留，补填后错误解除。最后关闭草稿。"
       },
       {
         "id": "D06",
@@ -1700,17 +1749,37 @@
         "id": "D04",
         "action": "在已授权范围内留空必填后触发校验",
         "expected": "星号明确，字段旁错误常驻，红框及aria-invalid匹配，焦点到错误字段；toast不能作为唯一反馈",
-        "result": "未测",
-        "evidence": [],
-        "reason": "尚未进行业务提交、保存、上传或审批；沿用本会话只读业务边界，不能从未提交表单推定通过"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261215/acceptance-500/逐项执行台账.md",
+          "../../UIQA-20261215/acceptance-500/screenshots/masterdata-customers-1440-invalid-code.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/masterdata-customers-1440-invalid-cn_name.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/masterdata-customers-1440-invalid-en_name.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/masterdata-customers-1440-invalid-country.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/masterdata-customers-1280-invalid-code.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/masterdata-customers-1280-invalid-cn_name.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/masterdata-customers-1280-invalid-en_name.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/masterdata-customers-1280-invalid-country.png"
+        ],
+        "reason": "2026-12-15 续测。三档在确定必填留空的状态下触发 12 组校验。星号、字段旁提示、红色边框和 aria-invalid 匹配，焦点进入对应字段。退出后列表相同。"
       },
       {
         "id": "D05",
         "action": "触发错误后等待toast消失、移焦、补填",
         "expected": "未修正的字段仍有错误；聚焦蓝框不能覆盖错误色；补填后错误正确清除",
-        "result": "未测",
-        "evidence": [],
-        "reason": "尚未进行业务提交、保存、上传或审批；沿用本会话只读业务边界，不能从未提交表单推定通过"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261215/acceptance-500/逐项执行台账.md",
+          "../../UIQA-20261215/acceptance-500/screenshots/masterdata-customers-1440-persistent.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/masterdata-customers-1280-persistent.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/masterdata-customers-390-persistent.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/masterdata-customers-1440-corrected.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/masterdata-customers-1280-corrected.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/masterdata-customers-390-corrected.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/masterdata-customers-1440-invalid-code.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/masterdata-customers-1440-invalid-cn_name.png"
+        ],
+        "reason": "2026-12-15 续测。三档等待提示消失，移开再恢复焦点。必填为空时字段提示与红框保留，补填后错误解除。最后关闭草稿。"
       },
       {
         "id": "D06",
@@ -2383,17 +2452,37 @@
         "id": "D04",
         "action": "在已授权范围内留空必填后触发校验",
         "expected": "星号明确，字段旁错误常驻，红框及aria-invalid匹配，焦点到错误字段；toast不能作为唯一反馈",
-        "result": "未测",
-        "evidence": [],
-        "reason": "尚未进行业务提交、保存、上传或审批；沿用本会话只读业务边界，不能从未提交表单推定通过"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261215/acceptance-500/逐项执行台账.md",
+          "../../UIQA-20261215/acceptance-500/screenshots/masterdata-partners-1440-invalid-code.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/masterdata-partners-1440-invalid-cn_name.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/masterdata-partners-1440-invalid-en_name.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/masterdata-partners-1440-invalid-country.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/masterdata-partners-1280-invalid-code.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/masterdata-partners-1280-invalid-cn_name.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/masterdata-partners-1280-invalid-en_name.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/masterdata-partners-1280-invalid-country.png"
+        ],
+        "reason": "2026-12-15 续测。三档在确定必填留空的状态下触发 12 组校验。星号、字段旁提示、红色边框和 aria-invalid 匹配，焦点进入对应字段。退出后列表相同。"
       },
       {
         "id": "D05",
         "action": "触发错误后等待toast消失、移焦、补填",
         "expected": "未修正的字段仍有错误；聚焦蓝框不能覆盖错误色；补填后错误正确清除",
-        "result": "未测",
-        "evidence": [],
-        "reason": "尚未进行业务提交、保存、上传或审批；沿用本会话只读业务边界，不能从未提交表单推定通过"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261215/acceptance-500/逐项执行台账.md",
+          "../../UIQA-20261215/acceptance-500/screenshots/masterdata-partners-1440-persistent.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/masterdata-partners-1280-persistent.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/masterdata-partners-390-persistent.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/masterdata-partners-1440-corrected.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/masterdata-partners-1280-corrected.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/masterdata-partners-390-corrected.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/masterdata-partners-1440-invalid-code.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/masterdata-partners-1440-invalid-cn_name.png"
+        ],
+        "reason": "2026-12-15 续测。三档等待提示消失，移开再恢复焦点。必填为空时字段提示与红框保留，补填后错误解除。最后关闭草稿。"
       },
       {
         "id": "D06",
@@ -3043,17 +3132,37 @@
         "id": "D04",
         "action": "在已授权范围内留空必填后触发校验",
         "expected": "星号明确，字段旁错误常驻，红框及aria-invalid匹配，焦点到错误字段；toast不能作为唯一反馈",
-        "result": "未测",
-        "evidence": [],
-        "reason": "尚未进行业务提交、保存、上传或审批；沿用本会话只读业务边界，不能从未提交表单推定通过"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261215/acceptance-500/逐项执行台账.md",
+          "../../UIQA-20261215/acceptance-500/screenshots/masterdata-document-parties-1440-invalid-code.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/masterdata-document-parties-1440-invalid-display_name.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/masterdata-document-parties-1440-invalid-country.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/masterdata-document-parties-1280-invalid-code.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/masterdata-document-parties-1280-invalid-display_name.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/masterdata-document-parties-1280-invalid-country.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/masterdata-document-parties-390-invalid-code.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/masterdata-document-parties-390-invalid-display_name.png"
+        ],
+        "reason": "2026-12-15 续测。三档在确定必填留空的状态下触发 9 组校验。星号、字段旁提示、红色边框和 aria-invalid 匹配，焦点进入对应字段。退出后列表相同。"
       },
       {
         "id": "D05",
         "action": "触发错误后等待toast消失、移焦、补填",
         "expected": "未修正的字段仍有错误；聚焦蓝框不能覆盖错误色；补填后错误正确清除",
-        "result": "未测",
-        "evidence": [],
-        "reason": "尚未进行业务提交、保存、上传或审批；沿用本会话只读业务边界，不能从未提交表单推定通过"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261215/acceptance-500/逐项执行台账.md",
+          "../../UIQA-20261215/acceptance-500/screenshots/masterdata-document-parties-1440-persistent.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/masterdata-document-parties-1280-persistent.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/masterdata-document-parties-390-persistent.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/masterdata-document-parties-1440-corrected.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/masterdata-document-parties-1280-corrected.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/masterdata-document-parties-390-corrected.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/masterdata-document-parties-1440-invalid-code.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/masterdata-document-parties-1440-invalid-display_name.png"
+        ],
+        "reason": "2026-12-15 续测。三档等待提示消失，移开再恢复焦点。必填为空时字段提示与红框保留，补填后错误解除。最后关闭草稿。"
       },
       {
         "id": "D06",
@@ -3673,19 +3782,38 @@
         "id": "D02",
         "action": "按业务名称或编号选择关联资料",
         "expected": "无需用户手填内部ID；名称、规格、单位等正确带出；不能把仅显示选择器当作回填已验证",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "contract-picker-final.json"
+          "contract-picker-final.json",
+          "../../UIQA-20261215/acceptance-500/逐项执行台账.md",
+          "../../UIQA-20261215/acceptance-500/screenshots/sales-contracts-relation-selected-1440-0.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/sales-contracts-relation-selected-1280-0.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/sales-contracts-relation-selected-390-0.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/sales-contracts-draft-linked-product-1440.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/sales-contracts-draft-linked-product-1280.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/sales-contracts-draft-linked-product-390.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/sales-contracts-create-1440.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/sales-contracts-create-1280.png"
         ],
-        "reason": "Q1207-08 跨搜索 A/B 添加已在三档复验，两行、规格及 pcs/box 单位均保留，取消重开清空；其余关联编辑分支仍需补测，未将局部修复扩展为整项通过。"
+        "reason": "2026-12-15 续测。三档从业务资料选择并回显客户名称，再从商品抽屉按业务编号选择 QA261112-P01。明细同时回填规格、型号 QA-M01 和单位 pcs，退出未保存草稿。"
       },
       {
         "id": "D03",
         "action": "切换关联对象、清空选择",
         "expected": "旧对象的派生字段随之更新或清空；不会留下上一客户/商品的资料",
-        "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261215/acceptance-500/逐项执行台账.md",
+          "../../UIQA-20261215/acceptance-500/screenshots/sales-contracts-relation-cleared-1440-0.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/sales-contracts-relation-cleared-1280-0.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/sales-contracts-relation-cleared-390-0.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/sales-contracts-create-1440.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/sales-contracts-create-1280.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/sales-contracts-create-390.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/sales-contracts-form-bottom-1440.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/sales-contracts-form-bottom-1280.png"
+        ],
+        "reason": "2026-12-15 续测。三档切换并清空客户名称，旧名称归空。商品行从 QA261112-P01 切换到 UIQA-ACC-01 后，旧行已移除，清空第二条后明细恢复空白。"
       },
       {
         "id": "D04",
@@ -4146,7 +4274,7 @@
         "id": "B08",
         "action": "用正常长度及较长测试文字观察字段/表格",
         "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "../../UIQA-20261209/table-readonly.json",
           "../../UIQA-20261209/B01续检/details.json#purchase-contracts-1440-detail",
@@ -4168,9 +4296,18 @@
           "../../UIQA-20261215/remaining-500/screenshots/purchase-contracts-cell-list-390-1.png",
           "../../UIQA-20261215/remaining-500/screenshots/purchase-contracts-cell-list-390-2.png",
           "../../UIQA-20261215/remaining-500/四项复验/复验报告.md",
-          "../../UIQA-20261215/remaining-500/四项复验/screenshots/purchase-contracts-390-field-0.png"
+          "../../UIQA-20261215/remaining-500/四项复验/screenshots/purchase-contracts-390-field-0.png",
+          "../../UIQA-20261215/acceptance-500/逐项执行台账.md",
+          "../../UIQA-20261215/acceptance-500/screenshots/purchase-contracts-cell-list-1440-0.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/purchase-contracts-cell-list-1280-0.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/purchase-contracts-cell-list-390-0.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/purchase-contracts-cell-list-390-1.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/purchase-contracts-cell-list-390-2.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/purchase-contracts-cell-detail-0-1440-0.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/purchase-contracts-cell-detail-0-1280-0.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/purchase-contracts-cell-detail-0-390-0.png"
         ],
-        "reason": "Q1207-50 原失败点三档通过。PC-HR36RU 的商品编号、尺寸、型号和金额数字在三档完整单行显示。手机商品表横滑可到「未收」，整页宽度为 390px。其他长文本及业务样本待验。",
+        "reason": "2026-12-15 续测。三档逐个移入并检查 24 个长文本、日期、金额数字样本，可见边界内完整可读。抽查的日期或金额数字保持单行。",
         "verified_scenarios_20261209": {
           "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
           "result": "通过",
@@ -4303,9 +4440,19 @@
         "id": "D02",
         "action": "按业务名称或编号选择关联资料",
         "expected": "无需用户手填内部ID；名称、规格、单位等正确带出；不能把仅显示选择器当作回填已验证",
-        "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261215/acceptance-500/逐项执行台账.md",
+          "../../UIQA-20261215/acceptance-500/screenshots/purchase-contracts-relation-selected-1440-0.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/purchase-contracts-relation-selected-1280-0.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/purchase-contracts-relation-selected-390-0.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/purchase-contracts-draft-linked-product-1440.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/purchase-contracts-draft-linked-product-1280.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/purchase-contracts-draft-linked-product-390.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/purchase-contracts-create-1440.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/purchase-contracts-create-1280.png"
+        ],
+        "reason": "2026-12-15 续测。三档从业务资料选择并回显供应商名称，再从商品抽屉按业务编号选择 QA261112-P01。明细同时回填规格、型号 QA-M01 和单位 pcs，退出未保存草稿。"
       },
       {
         "id": "D03",

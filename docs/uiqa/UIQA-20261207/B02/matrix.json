@@ -185,7 +185,7 @@
         "id": "B08",
         "action": "用正常长度及较长测试文字观察字段/表格",
         "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "../../UIQA-20261209/table-readonly.json",
           "../../UIQA-20261214/norm-500/逐项执行台账.md",
@@ -199,9 +199,18 @@
           "../../UIQA-20261215/remaining-500/screenshots/quality-inspections-cell-list-390-1.png",
           "../../UIQA-20261215/remaining-500/screenshots/quality-inspections-cell-detail-0-390-1.png",
           "../../UIQA-20261215/remaining-500/四项复验/复验报告.md",
-          "../../UIQA-20261215/remaining-500/四项复验/screenshots/quality-inspections-390-field-0.png"
+          "../../UIQA-20261215/remaining-500/四项复验/screenshots/quality-inspections-390-field-0.png",
+          "../../UIQA-20261215/acceptance-500/逐项执行台账.md",
+          "../../UIQA-20261215/acceptance-500/screenshots/quality-inspections-cell-list-1440-0.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/quality-inspections-cell-list-1280-0.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/quality-inspections-cell-list-390-0.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/quality-inspections-cell-list-390-1.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/quality-inspections-cell-detail-0-1440-0.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/quality-inspections-cell-detail-0-1280-0.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/quality-inspections-cell-detail-0-390-0.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/quality-inspections-cell-detail-0-390-1.png"
         ],
-        "reason": "Q1207-50 原失败点三档通过。从 QC 中心打开 QC-8TXV57，商品标识和品名在三档完整可读。手机商品查验明细可横滑到「备注」。其他长文本及业务样本待验。",
+        "reason": "2026-12-15 续测。三档逐个移入并检查 12 个长文本、日期样本，可见边界内完整可读。抽查的日期或金额数字保持单行。",
         "verified_scenarios_20261209": {
           "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
           "result": "通过",
@@ -590,15 +599,24 @@
         "id": "G04",
         "action": "共享CSS/组件修复后检查使用页面",
         "expected": "先列出已知使用页；每个受影响布局至少验证一次，覆盖列表、详情、弹窗和移动端，不从单页通过推断全站",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "../全站表格对齐复验.md",
           "continuation/business-filters-reverify.json",
           "continuation/clear-hitbox-final.json",
           "continuation/help-layout-reverify.json",
-          "../../UIQA-20261209/table-readonly.json"
+          "../../UIQA-20261209/table-readonly.json",
+          "../../UIQA-20261215/acceptance-500/逐项执行台账.md",
+          "../../UIQA-20261215/acceptance-500/screenshots/quality-inspections-visual-1440.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/quality-inspections-visual-1280.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/quality-inspections-visual-390.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/quality-inspections-create-1440.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/quality-inspections-create-1280.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/quality-inspections-create-390.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/quality-inspections-detail-0-1440.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/quality-inspections-detail-0-1280.png"
         ],
-        "reason": "主列表当前数据的三档对齐/列宽/首末列与当页末行滚动已核验；详情、表单及其余控件/状态未完整覆盖，保留整项未测。",
+        "reason": "2026-12-15 续测。此页面使用共享表格行样式。三档累计 3 次行测量，普通内容、状态与详情操作的中心差最大为 0.4px。已核对可到达的详情及表单布局。",
         "verified_scenarios_20261209": {
           "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
           "result": "通过",
@@ -810,7 +828,7 @@
         "id": "B08",
         "action": "用正常长度及较长测试文字观察字段/表格",
         "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "../../UIQA-20261209/table-readonly.json",
           "../../UIQA-20261214/norm-500/逐项执行台账.md",
@@ -824,9 +842,18 @@
           "../../UIQA-20261215/remaining-500/screenshots/quality-tasks-cell-list-390-1.png",
           "../../UIQA-20261215/remaining-500/screenshots/quality-tasks-cell-detail-0-390-1.png",
           "../../UIQA-20261215/remaining-500/四项复验/复验报告.md",
-          "../../UIQA-20261215/remaining-500/四项复验/screenshots/quality-tasks-390-field-0.png"
+          "../../UIQA-20261215/remaining-500/四项复验/screenshots/quality-tasks-390-field-0.png",
+          "../../UIQA-20261215/acceptance-500/逐项执行台账.md",
+          "../../UIQA-20261215/acceptance-500/screenshots/quality-tasks-cell-list-1440-0.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/quality-tasks-cell-list-1280-0.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/quality-tasks-cell-list-390-0.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/quality-tasks-cell-list-390-1.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/quality-tasks-cell-detail-0-1440-0.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/quality-tasks-cell-detail-0-1280-0.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/quality-tasks-cell-detail-0-390-0.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/quality-tasks-cell-detail-0-390-1.png"
         ],
-        "reason": "Q1207-50 原失败点三档通过。从我的 QC 任务打开 QC-8TXV57，商品标识和品名在三档完整可读。手机商品查验明细可横滑到「备注」。其他长文本及业务样本待验。",
+        "reason": "2026-12-15 续测。三档逐个移入并检查 12 个长文本、日期样本，可见边界内完整可读。抽查的日期或金额数字保持单行。",
         "verified_scenarios_20261209": {
           "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
           "result": "通过",
@@ -1196,15 +1223,24 @@
         "id": "G04",
         "action": "共享CSS/组件修复后检查使用页面",
         "expected": "先列出已知使用页；每个受影响布局至少验证一次，覆盖列表、详情、弹窗和移动端，不从单页通过推断全站",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "../全站表格对齐复验.md",
           "continuation/business-filters-reverify.json",
           "continuation/clear-hitbox-final.json",
           "continuation/help-layout-reverify.json",
-          "../../UIQA-20261209/table-readonly.json"
+          "../../UIQA-20261209/table-readonly.json",
+          "../../UIQA-20261215/acceptance-500/逐项执行台账.md",
+          "../../UIQA-20261215/acceptance-500/screenshots/quality-tasks-visual-1440.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/quality-tasks-visual-1280.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/quality-tasks-visual-390.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/quality-tasks-detail-0-1440.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/quality-tasks-detail-0-1280.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/quality-tasks-detail-0-390.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/quality-tasks-list-1440.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/quality-tasks-list-1280.png"
         ],
-        "reason": "主列表当前数据的三档对齐/列宽/首末列与当页末行滚动已核验；详情、表单及其余控件/状态未完整覆盖，保留整项未测。",
+        "reason": "2026-12-15 续测。此页面使用共享表格行样式。三档累计 3 次行测量，普通内容、状态与详情操作的中心差最大为 0.4px。已核对可到达的详情及表单布局。",
         "verified_scenarios_20261209": {
           "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
           "result": "通过",
@@ -3459,13 +3495,22 @@
         "id": "D02",
         "action": "按业务名称或编号选择关联资料",
         "expected": "无需用户手填内部ID；名称、规格、单位等正确带出；不能把仅显示选择器当作回填已验证",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "continuation/warehouse-location-reverify.json",
           "continuation/remote-select-error-reverify.json",
-          "continuation/sample-form-links.json"
+          "continuation/sample-form-links.json",
+          "../../UIQA-20261215/acceptance-500/逐项执行台账.md",
+          "../../UIQA-20261215/acceptance-500/screenshots/sample-deliveries-relation-selected-1440-1.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/sample-deliveries-relation-selected-1280-1.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/sample-deliveries-relation-selected-390-1.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/sample-deliveries-create-1440.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/sample-deliveries-create-1280.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/sample-deliveries-create-390.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/sample-deliveries-form-bottom-1440.png",
+          "../../UIQA-20261215/acceptance-500/screenshots/sample-deliveries-form-bottom-1280.png"
         ],
-        "reason": "样品登记/打样/寄样主表单的产品、客户、供应商或样品/报价 A/B 与清空已在桌面操作；其他编辑/处理表单状态及手机同路径尚未全覆盖。"
+        "reason": "2026-12-15 续测。三档用业务编号关联现有报价，并在寄样草稿中选中样品登记 SM-D45XDB，样品编号和产品资料正确回填。退出草稿。"
       },
       {
         "id": "D03",
