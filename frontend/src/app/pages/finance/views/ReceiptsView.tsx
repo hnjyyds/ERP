@@ -5,7 +5,7 @@ import { useCallback, useRef } from 'react'
 import { listCustomers, type BankReceipt, type ReceivableItem } from '@/api'
 import { FormSelect, PanelTitle, RemoteSelect } from '@/shared/ui'
 import type { RemoteSelectOption } from '@/shared/ui/RemoteSelect'
-import { ListEmptyState } from '@/shared/ui/ListEmptyState'
+import { ListEmptyState, ListRefreshError } from '@/shared/ui/ListEmptyState'
 import {
   fetchCustomerSelectOptions,
   fetchExportContractSelectOptions,
@@ -207,6 +207,7 @@ export function ReceiptsView({ model, shell }: Props) {
               </span>
             </div>
 
+            <ListRefreshError error={receiptsLoadError} hasData={receipts.length > 0} onRetry={() => void loadReceipts()} />
             <Table<BankReceipt>
               scroll={{ x: 1100 }}
               locale={{
@@ -715,6 +716,7 @@ export function ReceiptsView({ model, shell }: Props) {
                 {formatFinanceAmount(totalReceivableAmount, receivables[0]?.currency ?? '')}
               </strong>
             </div>
+            <ListRefreshError error={receivablesLoadError} hasData={receivables.length > 0} onRetry={() => void loadReceivables()} />
             <Table<ReceivableItem>
               scroll={{ x: 1100 }}
               locale={{

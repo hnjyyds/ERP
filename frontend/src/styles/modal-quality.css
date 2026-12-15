@@ -573,6 +573,7 @@
 
 .entity-modal-form .ant-input-status-error,
 .entity-modal-form .ant-select-status-error .ant-select-selector,
+.validated-native-input[aria-invalid="true"],
 .ant-modal :is(input, textarea, button)[aria-invalid="true"]:not(.ant-select-input):not(.ant-input-number-input),
 .ant-modal .ant-input-number:has(input[aria-invalid="true"]),
 .ant-modal .ant-select.ant-select-status-error,

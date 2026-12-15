@@ -1,3 +1,4 @@
+import { detailListUrl } from '@/shared/listDetailNavigation'
 import { Alert } from 'antd'
 
 import type { CurrentUser } from '@/api'
@@ -72,7 +73,7 @@ export function ExportQuotationsPage({ currentUser, detailId, onNavigate }: Prop
             sampleDeliveries={list.sampleDeliveries}
             workflow={workflow}
             currentUser={currentUser}
-            onBack={() => onNavigate(exportQuotationPath)}
+            onBack={() => onNavigate(detailListUrl(exportQuotationPath))}
           />
         ) : null}
       </section>

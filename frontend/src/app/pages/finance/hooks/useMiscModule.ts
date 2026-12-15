@@ -1,3 +1,4 @@
+import { focusFormField } from '@/shared/ui/fieldValidation'
 import type { FormEvent } from 'react'
 import { useEffect, useMemo, useRef, useState } from 'react'
 import {
@@ -308,12 +309,13 @@ export function useMiscModule(env: FinanceModuleEnv) {
     event.preventDefault()
     if (!miscItemModal.form.code.trim()) {
       setMiscFeeItemCodeError(t('finance.misc.validation.codeRequired'))
+      focusFormField('misc-fee-item-code')
       return
     }
     setMiscFeeItemCodeError('')
     setMessage('')
     setError('')
-    await miscItemModal.runSubmit(
+    const saved = await miscItemModal.runSubmit(
       async () => {
         const created = await createMiscFeeItem(miscFeeItemPayload(miscItemModal.form))
         setMessage(t('finance.misc.message.itemCreated', { name: created.name }))
@@ -321,6 +323,7 @@ export function useMiscModule(env: FinanceModuleEnv) {
       },
       (caught) => showError(caught, t('finance.misc.message.itemCreateFailed')),
     )
+    if (saved) miscItemModal.close()
   }
 
   async function submitMiscFeeAllocation(event: FormEvent<HTMLFormElement>) {

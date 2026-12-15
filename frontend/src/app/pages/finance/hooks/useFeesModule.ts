@@ -1,3 +1,4 @@
+import { focusFormField } from '@/shared/ui/fieldValidation'
 import type { FormEvent } from 'react'
 import { useEffect, useMemo, useRef, useState } from 'react'
 import {
@@ -316,6 +317,7 @@ export function useFeesModule(env: FinanceModuleEnv) {
     event.preventDefault()
     if (!feeInvoiceModal.form.invoice_no.trim()) {
       setPartnerFeeInvoiceNoError(t('finance.fee.validation.invoiceNoRequired'))
+      focusFormField('partner-fee-invoice-no')
       return
     }
     setPartnerFeeInvoiceNoError('')

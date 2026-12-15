@@ -11,7 +11,7 @@ import {
 import { type VerificationDocument, type VerificationUsageItem } from '@/api'
 import { FormSelect, PanelTitle, RemoteSelect } from '@/shared/ui'
 import { fetchShipmentSelectOptions, fetchUserSelectOptions, resolveUserSelectOption } from '@/shared/entityOptions'
-import { ListEmptyState } from '@/shared/ui/ListEmptyState'
+import { ListEmptyState, ListRefreshError } from '@/shared/ui/ListEmptyState'
 import { t } from '@/app/appI18n'
 import {
   verificationDocumentStatusOptions,
@@ -192,6 +192,7 @@ export function TaxView({ model, shell }: Props) {
                 </div>
               </form>
             </div>
+            <ListRefreshError error={verificationDocumentsLoadError} hasData={verificationDocuments.length > 0} onRetry={() => void loadVerificationDocuments()} />
             <Table<VerificationDocument>
               scroll={{ x: 760 }}
               locale={{
@@ -762,6 +763,7 @@ export function TaxView({ model, shell }: Props) {
                 </Button>
               </form>
             </div>
+            <ListRefreshError error={verificationUsageLoadError} hasData={verificationUsage.length > 0} onRetry={() => void loadVerificationUsage()} />
             <Table<VerificationUsageItem>
               scroll={{ x: 1200 }}
               locale={{

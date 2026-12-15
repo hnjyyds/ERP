@@ -1,3 +1,4 @@
+import { RequiredMark } from '@/shared/ui/FieldFeedback'
 import { Alert, Button, Input, Modal, Table } from 'antd'
 import { ArrowLeft, Plus, Search, CheckCircle2, Save, ShieldCheck } from 'lucide-react'
 import {
@@ -284,8 +285,10 @@ export function PaymentsView({ model, shell }: Props) {
             <form className="record-form" onSubmit={submitSupplierInvoice}>
               <div className="form-pair two">
                 <label>
-                  {t('finance.payment.field.supplierInvoiceNo')}
+                  <span>{t('finance.payment.field.supplierInvoiceNo')}<RequiredMark /></span>
                   <Input
+                    id="supplier-invoice-no"
+                    aria-required="true"
                     aria-invalid={Boolean(supplierInvoiceNoError)}
                     aria-describedby="supplier-invoice-no-error"
                     value={supplierInvoiceForm.invoice_no}

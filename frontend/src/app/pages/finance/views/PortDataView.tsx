@@ -1,8 +1,10 @@
+import { RequiredInput } from '@/shared/ui/RequiredInput'
+import { RequiredMark } from '@/shared/ui/FieldFeedback'
 import { Button, Input, Table, Tag } from 'antd'
 import { FileText, Plus, Search, RefreshCw, Save, Ship } from 'lucide-react'
 import { type PortImportBatch, type CustomsDeclarationRecord } from '@/api'
 import { FormSelect, PanelTitle } from '@/shared/ui'
-import { ListEmptyState } from '@/shared/ui/ListEmptyState'
+import { ListEmptyState, ListRefreshError } from '@/shared/ui/ListEmptyState'
 import { formatFinanceAmount, nullableText } from '@/app/pages/appHelpers'
 import { t } from '@/app/appI18n'
 import type { PortDataModel } from '@/app/pages/finance/hooks/usePortDataModule'
@@ -101,6 +103,7 @@ export function PortDataView({ model, shell }: Props) {
               </div>
             </form>
           </div>
+          <ListRefreshError error={customsRecordsLoadError} hasData={customsRecords.length > 0} onRetry={() => void loadCustomsRecords()} />
           <Table<CustomsDeclarationRecord>
             scroll={{ x: 1100 }}
             locale={{
@@ -182,6 +185,7 @@ export function PortDataView({ model, shell }: Props) {
               title={t('finance.portData.panel.batches')}
             />
           </div>
+          <ListRefreshError error={portImportBatchesLoadError} hasData={portImportBatches.length > 0} onRetry={() => void loadPortImportBatches()} />
           <Table<PortImportBatch>
             scroll={{ x: 720 }}
             locale={{
@@ -225,46 +229,42 @@ export function PortDataView({ model, shell }: Props) {
           </div>
           <form className="record-form" onSubmit={submitPortBatch}>
             <label>
-              {t('finance.portData.field.batchNo')}
-              <Input
+              <span>{t('finance.portData.field.batchNo')}<RequiredMark /></span>
+              <RequiredInput
                 value={portBatchForm.batch_no}
                 onChange={(event) =>
                   setPortBatchForm((prev) => ({ ...prev, batch_no: event.target.value }))
                 }
-                required
               />
             </label>
             <label>
-              {t('finance.portData.field.dataSource')}
-              <Input
+              <span>{t('finance.portData.field.dataSource')}<RequiredMark /></span>
+              <RequiredInput
                 value={portBatchForm.source}
                 placeholder={t('finance.portData.field.sourcePlaceholder')}
                 onChange={(event) =>
                   setPortBatchForm((prev) => ({ ...prev, source: event.target.value }))
                 }
-                required
               />
             </label>
             <label>
-              {t('finance.portData.field.importedAt')}
-              <Input
+              <span>{t('finance.portData.field.importedAt')}<RequiredMark /></span>
+              <RequiredInput
                 type="date"
                 value={portBatchForm.imported_at}
-                onChange={(event) =>
-                  setPortBatchForm((prev) => ({ ...prev, imported_at: event.target.value }))
+                onInput={(event) =>
+                  setPortBatchForm((prev) => ({ ...prev, imported_at: event.currentTarget.value }))
                 }
-                required
               />
             </label>
             <div className="form-divider">{t('finance.portData.panel.recordDetails')}</div>
             <label>
-              {t('finance.portData.field.declarationNo')}
-              <Input
+              <span>{t('finance.portData.field.declarationNo')}<RequiredMark /></span>
+              <RequiredInput
                 value={portRecordForm.declaration_no}
                 onChange={(event) =>
                   setPortRecordForm((prev) => ({ ...prev, declaration_no: event.target.value }))
                 }
-                required
               />
             </label>
             <label>
@@ -292,33 +292,30 @@ export function PortDataView({ model, shell }: Props) {
               </FormSelect>
             </label>
             <label>
-              {t('finance.portData.field.productName')}
-              <Input
+              <span>{t('finance.portData.field.productName')}<RequiredMark /></span>
+              <RequiredInput
                 value={portRecordForm.product_name}
                 onChange={(event) =>
                   setPortRecordForm((prev) => ({ ...prev, product_name: event.target.value }))
                 }
-                required
               />
             </label>
             <label>
-              {t('finance.portData.field.customsAmount')}
-              <Input
+              <span>{t('finance.portData.field.customsAmount')}<RequiredMark /></span>
+              <RequiredInput
                 value={portRecordForm.amount}
                 onChange={(event) =>
                   setPortRecordForm((prev) => ({ ...prev, amount: event.target.value }))
                 }
-                required
               />
             </label>
             <label>
-              {t('finance.field.currency')}
-              <Input
+              <span>{t('finance.field.currency')}<RequiredMark /></span>
+              <RequiredInput
                 value={portRecordForm.currency}
                 onChange={(event) =>
                   setPortRecordForm((prev) => ({ ...prev, currency: event.target.value }))
                 }
-                required
               />
             </label>
             <Button

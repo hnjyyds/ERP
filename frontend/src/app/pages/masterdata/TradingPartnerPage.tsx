@@ -1,3 +1,5 @@
+import { detailListUrl } from '@/shared/listDetailNavigation'
+import { listDetailUrl } from '@/shared/listDetailNavigation'
 import { Alert, Button, Checkbox, Input, Modal, Select, Table, Tag, Tooltip } from 'antd'
 import type { ColumnsType } from 'antd/es/table'
 import {
@@ -253,7 +255,7 @@ export function TradingPartnerPage({
   const openDetail = useCallback(
     (record: PartnerEntity) => {
       setSelectedId(record.id)
-      onNavigate(detailPath(record.id))
+      onNavigate(listDetailUrl(detailPath(record.id), listPath))
     },
     [detailPath, onNavigate],
   )
@@ -878,7 +880,7 @@ export function TradingPartnerPage({
               <div className="section-actions">
                 <Button
                   icon={<ArrowLeft size={16} />}
-                  onClick={() => onNavigate(listPath)}
+                  onClick={() => onNavigate(detailListUrl(listPath))}
                 >
                   {t('masterdata.action.backToList')}
                 </Button>

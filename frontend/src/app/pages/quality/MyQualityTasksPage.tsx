@@ -1,3 +1,5 @@
+import { myQualityTasksPath } from '@/app/routes'
+import { listDetailUrl } from '@/shared/listDetailNavigation'
 import { Alert } from 'antd'
 
 import type { CurrentUser, QualityInspection } from '@/api'
@@ -22,7 +24,7 @@ export function MyQualityTasksPage({ currentUser, onNavigate }: Props) {
   const { pending_count, in_progress_count, completed_count, overdue_count } = list.summary
 
   function openTaskDetail(task: QualityInspection) {
-    onNavigate?.(moduleDetailPath(qualityInspectionPath, task.id))
+    onNavigate?.(listDetailUrl(moduleDetailPath(qualityInspectionPath, task.id), myQualityTasksPath))
   }
 
   return (

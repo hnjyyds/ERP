@@ -1,3 +1,4 @@
+import { detailListUrl } from '@/shared/listDetailNavigation'
 import { Alert } from 'antd'
 
 import type { RoutedDetailPageProps } from '@/app/pages/appHelpers'
@@ -48,7 +49,7 @@ export function PurchaseInquiriesPage({ detailId, onNavigate }: RoutedDetailPage
           <PurchaseInquiryDetailPanel
             model={list}
             workflow={workflow}
-            onBack={() => onNavigate(purchaseInquiryPath)}
+            onBack={() => onNavigate(detailListUrl(purchaseInquiryPath))}
           />
         ) : null}
       </section>

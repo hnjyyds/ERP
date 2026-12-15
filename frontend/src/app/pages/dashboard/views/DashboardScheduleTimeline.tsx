@@ -10,7 +10,7 @@ export function DashboardScheduleTimeline({
 }: {
   events: ScheduleEvent[]
   currentTimeMs: number
-  onSelect: (event: ScheduleEvent) => void
+  onSelect: (event: ScheduleEvent, trigger: HTMLButtonElement) => void
 }) {
   return (
     <div className="dashboard-timeline">
@@ -23,7 +23,7 @@ export function DashboardScheduleTimeline({
             className="dashboard-timeline-item"
             key={event.id}
             type="button"
-            onClick={() => onSelect(event)}
+            onClick={(click) => onSelect(event, click.currentTarget)}
           >
             <span className="dashboard-timeline-time">
               <strong>{formatTime(event.starts_at)}</strong>

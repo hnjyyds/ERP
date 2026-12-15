@@ -1,8 +1,9 @@
+import { RequiredMark } from '@/shared/ui/FieldFeedback'
 import { Button, Input, Modal, Table } from 'antd'
 import { ArrowLeft, LayoutDashboard, Plus, Search, Save, ShieldCheck, Wallet } from 'lucide-react'
 import { type MiscFeeAllocation, type MiscFeeItem } from '@/api'
 import { FormSelect, PanelTitle } from '@/shared/ui'
-import { ListEmptyState } from '@/shared/ui/ListEmptyState'
+import { ListEmptyState, ListRefreshError } from '@/shared/ui/ListEmptyState'
 import {
   miscFeeCategoryOptions,
   miscFeeAllocationMethodOptions,
@@ -160,6 +161,7 @@ export function MiscView({ model, shell }: Props) {
                 </div>
               </form>
             </div>
+            <ListRefreshError error={miscFeeItemsLoadError} hasData={miscFeeItems.length > 0} onRetry={() => void loadMiscFeeItems()} />
             <Table<MiscFeeItem>
               scroll={{ x: 720 }}
               locale={{
@@ -239,17 +241,13 @@ export function MiscView({ model, shell }: Props) {
             width={640}
             onCancel={() => setMiscItemModalOpen(false)}
           >
-            <form
-              className="record-form"
-              onSubmit={(e) => {
-                submitMiscFeeItem(e)
-                setMiscItemModalOpen(false)
-              }}
-            >
+            <form className="record-form" onSubmit={submitMiscFeeItem}>
               <div className="form-pair two">
                 <label>
-                  {t('finance.misc.field.code')}
+                  <span>{t('finance.misc.field.code')}<RequiredMark /></span>
                   <Input
+                    id="misc-fee-item-code"
+                    aria-required="true"
                     aria-invalid={Boolean(miscFeeItemCodeError)}
                     aria-describedby="misc-fee-item-code-error"
                     value={miscFeeItemForm.code}
@@ -615,6 +613,7 @@ export function MiscView({ model, shell }: Props) {
               </strong>
               <span>{t('finance.misc.metric.allocationHint')}</span>
             </div>
+            <ListRefreshError error={miscFeeAllocationsLoadError} hasData={miscFeeAllocations.length > 0} onRetry={() => void loadMiscFeeAllocations()} />
             <Table<MiscFeeAllocation>
               scroll={{ x: 1200 }}
               locale={{

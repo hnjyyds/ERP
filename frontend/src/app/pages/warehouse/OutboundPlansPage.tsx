@@ -1,3 +1,7 @@
+import { RequiredInput } from '@/shared/ui/RequiredInput'
+import { RequiredMark } from '@/shared/ui/FieldFeedback'
+import { detailListUrl } from '@/shared/listDetailNavigation'
+import { listDetailUrl } from '@/shared/listDetailNavigation'
 import { Alert, Button, Input, Modal, Select, Skeleton as _Skeleton, Table, Tag as _Tag } from 'antd'
 import {
   ArrowLeft,
@@ -395,7 +399,7 @@ export function OutboundPlansPage({ detailId, onNavigate }: RoutedDetailPageProp
 
   function openOutboundPlanDetail(plan: OutboundPlan) {
     setSelectedPlanId(plan.id)
-    onNavigate(moduleDetailPath(warehouseOutboundPlanPath, plan.id))
+    onNavigate(listDetailUrl(moduleDetailPath(warehouseOutboundPlanPath, plan.id), warehouseOutboundPlanPath))
   }
 
   function openOutboundPlanModal() {
@@ -841,14 +845,13 @@ export function OutboundPlansPage({ detailId, onNavigate }: RoutedDetailPageProp
             >
               <div className="form-divider">{t('warehouse.outboundPlan.form.scheduleSection')}</div>
               <label htmlFor="outbound-schedule-date">
-                {t('warehouse.outboundPlan.field.plannedDate')}
-                <Input
+                <span>{t('warehouse.outboundPlan.field.plannedDate')}<RequiredMark /></span>
+                <RequiredInput
                   id="outbound-schedule-date"
-                  required
                   type="date"
                   value={scheduleForm.planned_date}
-                  onChange={(event) =>
-                    setScheduleForm({ ...scheduleForm, planned_date: event.target.value })
+                  onInput={(event) =>
+                    setScheduleForm({ ...scheduleForm, planned_date: event.currentTarget.value })
                   }
                 />
               </label>
@@ -914,10 +917,9 @@ export function OutboundPlansPage({ detailId, onNavigate }: RoutedDetailPageProp
               </div>
               <p className="field-hint">{t('warehouse.common.locationSelectionHint')}</p>
               <label htmlFor="outbound-operator-name">
-                {t('warehouse.outboundPlan.field.operator')}
-                <Input
+                <span>{t('warehouse.outboundPlan.field.operator')}<RequiredMark /></span>
+                <RequiredInput
                   id="outbound-operator-name"
-                  required
                   value={scheduleForm.operator_name}
                   onChange={(event) =>
                     setScheduleForm({ ...scheduleForm, operator_name: event.target.value })
@@ -946,7 +948,7 @@ export function OutboundPlansPage({ detailId, onNavigate }: RoutedDetailPageProp
               />
               <Button
                 icon={<ArrowLeft size={16} />}
-                onClick={() => onNavigate(warehouseOutboundPlanPath)}
+                onClick={() => onNavigate(detailListUrl(warehouseOutboundPlanPath))}
               >
                 {t('warehouse.outboundPlan.action.backToList')}
               </Button>

@@ -1,8 +1,10 @@
+import { RequiredInput } from '@/shared/ui/RequiredInput'
+import { RequiredMark } from '@/shared/ui/FieldFeedback'
 import { Alert, Button, Descriptions, Input, Modal, Table } from 'antd'
 import { Plus, Search, ClipboardCheck, Receipt, Save } from 'lucide-react'
 import { type Reimbursement } from '@/api'
 import { FormSelect, PanelTitle } from '@/shared/ui'
-import { ListEmptyState } from '@/shared/ui/ListEmptyState'
+import { ListEmptyState, ListRefreshError } from '@/shared/ui/ListEmptyState'
 import { canApproveAssignedRecord, formatFinanceAmount } from '@/app/pages/appHelpers'
 import { reimbursementCategoryLabel, reimbursementStatusTag } from '@/app/pages/finance/financeHelpers'
 import { ApprovalAssigneeSelect } from '@/app/components/ApprovalAssigneeSelect'
@@ -120,6 +122,7 @@ export function ReimbursementsView({ model, shell }: Props) {
               </div>
             </form>
           </div>
+          <ListRefreshError error={reimbursementsLoadError} hasData={reimbursements.length > 0} onRetry={() => void loadReimbursements()} />
           <Table<Reimbursement>
             scroll={{ x: 850 }}
             locale={{
@@ -188,6 +191,7 @@ export function ReimbursementsView({ model, shell }: Props) {
 
         <section className="workspace-panel">
           <Modal
+            destroyOnHidden
             centered
             footer={null}
             open={reimbursementModalOpen}
@@ -197,8 +201,8 @@ export function ReimbursementsView({ model, shell }: Props) {
           >
             <form className="record-form" onSubmit={submitReimbursement}>
               <label>
-                {t('finance.reimbursement.field.reimbursementNo')}
-                <Input
+                <span>{t('finance.reimbursement.field.reimbursementNo')}<RequiredMark /></span>
+                <RequiredInput
                   value={reimbursementForm.reimbursement_no}
                   onChange={(event) =>
                     setReimbursementForm((prev) => ({
@@ -206,12 +210,11 @@ export function ReimbursementsView({ model, shell }: Props) {
                       reimbursement_no: event.target.value,
                     }))
                   }
-                  required
                 />
               </label>
               <label>
-                {t('finance.reimbursement.field.applicantUserId')}
-                <Input
+                <span>{t('finance.reimbursement.field.applicantUserId')}<RequiredMark /></span>
+                <RequiredInput
                   value={reimbursementForm.applicant_user_id}
                   onChange={(event) =>
                     setReimbursementForm((prev) => ({
@@ -219,12 +222,11 @@ export function ReimbursementsView({ model, shell }: Props) {
                       applicant_user_id: event.target.value,
                     }))
                   }
-                  required
                 />
               </label>
               <label>
-                {t('finance.reimbursement.field.applicantUserName')}
-                <Input
+                <span>{t('finance.reimbursement.field.applicantUserName')}<RequiredMark /></span>
+                <RequiredInput
                   value={reimbursementForm.applicant_user_name}
                   onChange={(event) =>
                     setReimbursementForm((prev) => ({
@@ -232,17 +234,15 @@ export function ReimbursementsView({ model, shell }: Props) {
                       applicant_user_name: event.target.value,
                     }))
                   }
-                  required
                 />
               </label>
               <label>
-                {t('finance.reimbursement.field.department')}
-                <Input
+                <span>{t('finance.reimbursement.field.department')}<RequiredMark /></span>
+                <RequiredInput
                   value={reimbursementForm.department}
                   onChange={(event) =>
                     setReimbursementForm((prev) => ({ ...prev, department: event.target.value }))
                   }
-                  required
                 />
               </label>
               <label>
@@ -262,23 +262,21 @@ export function ReimbursementsView({ model, shell }: Props) {
                 </FormSelect>
               </label>
               <label>
-                {t('finance.field.currency')}
-                <Input
+                <span>{t('finance.field.currency')}<RequiredMark /></span>
+                <RequiredInput
                   value={reimbursementForm.currency}
                   onChange={(event) =>
                     setReimbursementForm((prev) => ({ ...prev, currency: event.target.value }))
                   }
-                  required
                 />
               </label>
               <label>
-                {t('finance.field.amount')}
-                <Input
+                <span>{t('finance.field.amount')}<RequiredMark /></span>
+                <RequiredInput
                   value={reimbursementForm.amount}
                   onChange={(event) =>
                     setReimbursementForm((prev) => ({ ...prev, amount: event.target.value }))
                   }
-                  required
                 />
               </label>
               <label>

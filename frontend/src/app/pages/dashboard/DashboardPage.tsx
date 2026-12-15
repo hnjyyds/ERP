@@ -1,7 +1,7 @@
 import { Modal, Skeleton } from 'antd'
 import { AtSign, Bell, CalendarClock, CheckCircle2, ClipboardCheck, FileText } from 'lucide-react'
 import type { FormEvent } from 'react'
-import { useEffect, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import {
   createAnnouncement,
   createDashboardShortcut,
@@ -91,6 +91,7 @@ export function DashboardPage({
   const [assigneesLoadAttempt, setAssigneesLoadAttempt] = useState(0)
   const [assigneePickerOpen, setAssigneePickerOpen] = useState(false)
   const [createModal, setCreateModal] = useState<'todo' | 'schedule' | 'announcement' | null>(null)
+  const scheduleReturnFocus = useRef<HTMLButtonElement | null>(null)
   const [editingScheduleId, setEditingScheduleId] = useState<string | null>(null)
   const [selectedSchedule, setSelectedSchedule] = useState<ScheduleEvent | null>(null)
   const [busyAction, setBusyAction] = useState<string | null>(null)
@@ -170,6 +171,7 @@ export function DashboardPage({
   }
 
   function openScheduleModal() {
+    scheduleReturnFocus.current = null
     setScheduleValidationShown(false)
     setEditingScheduleId(null)
     setScheduleForm(initialDashboardScheduleForm())
@@ -413,7 +415,10 @@ export function DashboardPage({
           previewSchedules={previewSchedules}
           onNavigate={onNavigate}
           onOpenScheduleModal={openScheduleModal}
-          onSelect={(event) => setSelectedSchedule(event)}
+          onSelect={(event, button) => {
+            scheduleReturnFocus.current = button
+            setSelectedSchedule(event)
+          }}
         />
 
         <DashboardNotificationsPreviewPanel
@@ -571,6 +576,12 @@ export function DashboardPage({
         centered
         footer={null}
         open={createModal === 'schedule'}
+        afterOpenChange={(open) => {
+          if (open) return
+          const button = scheduleReturnFocus.current
+          scheduleReturnFocus.current = null
+          if (button) requestAnimationFrame(() => button.focus())
+        }}
         title={editingScheduleId ? t('dashboard.editSchedule') : t('dashboard.addSchedule')}
         width={620}
         onCancel={() => {

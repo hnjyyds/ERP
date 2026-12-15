@@ -1,3 +1,5 @@
+import { RequiredInput } from '@/shared/ui/RequiredInput'
+import { RequiredMark } from '@/shared/ui/FieldFeedback'
 import { Button, Descriptions, Input, Modal, Table } from 'antd'
 import { ArrowLeft, Plus, Search, CheckCircle2, PackagePlus, Save, Wallet } from 'lucide-react'
 import { useMemo, useRef } from 'react'
@@ -9,7 +11,7 @@ import {
   type ShipmentPlan,
 } from '@/api'
 import { FormSelect, PanelTitle, RemoteSelect } from '@/shared/ui'
-import { ListEmptyState } from '@/shared/ui/ListEmptyState'
+import { ListEmptyState, ListRefreshError } from '@/shared/ui/ListEmptyState'
 import { formatDate, formatFinanceAmount, formatPercent, nullableText } from '@/app/pages/appHelpers'
 import {
   initialManualProfitCostForm,
@@ -177,6 +179,7 @@ export function SettlementView({ model, shell }: Props) {
                 )}
               </span>
             </div>
+            <ListRefreshError error={financialSettlementsLoadError} hasData={financialSettlements.length > 0} onRetry={() => void loadFinancialSettlements()} />
             <Table<FinancialSettlement>
               scroll={{ x: 1400 }}
               locale={{
@@ -280,6 +283,7 @@ export function SettlementView({ model, shell }: Props) {
 
         {!detailId ? (
           <Modal
+            destroyOnHidden
             centered
             footer={null}
             open={settlementModalOpen}
@@ -314,13 +318,12 @@ export function SettlementView({ model, shell }: Props) {
                 />
               </label>
               <label>
-                {t('finance.settlement.field.settlementDate')}
-                <Input
-                  required
+                <span>{t('finance.settlement.field.settlementDate')}<RequiredMark /></span>
+                <RequiredInput
                   type="date"
                   value={settlementForm.settlement_date}
-                  onChange={(event) =>
-                    setSettlementForm({ ...settlementForm, settlement_date: event.target.value })
+                  onInput={(event) =>
+                    setSettlementForm({ ...settlementForm, settlement_date: event.currentTarget.value })
                   }
                 />
               </label>
@@ -565,6 +568,7 @@ export function SettlementView({ model, shell }: Props) {
               </strong>
               <span>{t('finance.settlement.metric.profitHint')}</span>
             </div>
+            <ListRefreshError error={profitCalculationsLoadError} hasData={profitCalculations.length > 0} onRetry={() => void loadProfitCalculations()} />
             <Table<FinancialSettlement>
               scroll={{ x: 1000 }}
               locale={{

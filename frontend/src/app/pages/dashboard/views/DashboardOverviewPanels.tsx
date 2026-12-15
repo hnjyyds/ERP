@@ -154,7 +154,7 @@ export function DashboardSchedulePreviewPanel({
 }: {
   previewSchedules: ScheduleEvent[]
   currentTimeMs: number
-  onSelect: (event: ScheduleEvent) => void
+  onSelect: (event: ScheduleEvent, trigger: HTMLButtonElement) => void
   onOpenScheduleModal: () => void
   onNavigate: (path: string) => void
 }) {

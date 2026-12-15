@@ -1,3 +1,4 @@
+import { RequiredMark } from '@/shared/ui/FieldFeedback'
 import { Alert, Button, Input, Modal, Table } from 'antd'
 import { ArrowLeft, Plus, Search, CheckCircle2, Save, ShieldCheck, Wallet } from 'lucide-react'
 import {
@@ -6,7 +7,7 @@ import {
   type PartnerFeeInvoice,
 } from '@/api'
 import { FormSelect, PanelTitle, RemoteSelect } from '@/shared/ui'
-import { ListEmptyState } from '@/shared/ui/ListEmptyState'
+import { ListEmptyState, ListRefreshError } from '@/shared/ui/ListEmptyState'
 import {
   fetchPartnerSelectOptions,
   fetchShipmentSelectOptions,
@@ -194,6 +195,7 @@ export function FeesView({ model, shell }: Props) {
                 </div>
               </form>
             </div>
+            <ListRefreshError error={partnerFeeInvoicesLoadError} hasData={partnerFeeInvoices.length > 0} onRetry={() => void loadPartnerFeeInvoices()} />
             <Table<PartnerFeeInvoice>
               scroll={{ x: 1000 }}
               locale={{
@@ -277,8 +279,10 @@ export function FeesView({ model, shell }: Props) {
             <form className="record-form" onSubmit={submitPartnerFeeInvoice}>
               <div className="form-pair two">
                 <label>
-                  {t('finance.fee.field.feeInvoiceNo')}
+                  <span>{t('finance.fee.field.feeInvoiceNo')}<RequiredMark /></span>
                   <Input
+                    id="partner-fee-invoice-no"
+                    aria-required="true"
                     aria-invalid={Boolean(partnerFeeInvoiceNoError)}
                     aria-describedby="partner-fee-invoice-no-error"
                     value={partnerFeeInvoiceForm.invoice_no}
@@ -825,6 +829,7 @@ export function FeesView({ model, shell }: Props) {
                 </Button>
               </form>
             </div>
+            <ListRefreshError error={feePayablesLoadError} hasData={feePayables.length > 0} onRetry={() => void loadFeePayables()} />
             <Table<FeePayableItem>
               scroll={{ x: 1100 }}
               locale={{

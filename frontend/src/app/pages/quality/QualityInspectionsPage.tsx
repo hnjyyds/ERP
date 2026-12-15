@@ -1,3 +1,6 @@
+import { myQualityTasksPath } from '@/app/routes'
+import { detailListUrl } from '@/shared/listDetailNavigation'
+import { listDetailUrl } from '@/shared/listDetailNavigation'
 import { Alert } from 'antd'
 import type { MouseEvent } from 'react'
 import { useState } from 'react'
@@ -46,7 +49,7 @@ export function QualityInspectionsPage({ currentUser, detailId, onNavigate }: Pr
   function openDetail(event: MouseEvent<HTMLElement>, inspection: QualityInspection) {
     event.stopPropagation()
     list.setSelectedInspectionId(inspection.id)
-    onNavigate(moduleDetailPath(qualityInspectionPath, inspection.id))
+    onNavigate(listDetailUrl(moduleDetailPath(qualityInspectionPath, inspection.id), qualityInspectionPath))
   }
 
   const { summary } = list
@@ -100,7 +103,7 @@ export function QualityInspectionsPage({ currentUser, detailId, onNavigate }: Pr
           <QualityInspectionDetailPanel
             inspection={list.selectedInspection}
             eligibility={list.eligibility}
-            onBack={() => onNavigate(qualityInspectionPath)}
+            onBack={() => onNavigate(detailListUrl(qualityInspectionPath, myQualityTasksPath))}
             onReinspection={reinspection.openReinspection}
             onResolveIssue={issueResolution.openIssueResolution}
           />

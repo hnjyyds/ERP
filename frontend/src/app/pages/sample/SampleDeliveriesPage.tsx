@@ -1,3 +1,5 @@
+import { detailListUrl } from '@/shared/listDetailNavigation'
+import { listDetailUrl } from '@/shared/listDetailNavigation'
 import { Alert } from 'antd'
 import type { FormEvent, MouseEvent } from 'react'
 import { useEffect, useMemo, useRef, useState } from 'react'
@@ -273,7 +275,7 @@ export function SampleDeliveriesPage({ currentUser, detailId, onNavigate }: Prop
 
   function openDeliveryDetail(delivery: SampleDelivery) {
     setSelectedDeliveryId(delivery.id)
-    onNavigate(moduleDetailPath(sampleDeliveryPath, delivery.id))
+    onNavigate(listDetailUrl(moduleDetailPath(sampleDeliveryPath, delivery.id), sampleDeliveryPath))
   }
 
   function stopAndOpenDeliveryDetail(event: MouseEvent<HTMLElement>, delivery: SampleDelivery) {
@@ -645,7 +647,7 @@ export function SampleDeliveriesPage({ currentUser, detailId, onNavigate }: Prop
             deliveryStatistics={deliveryStatistics}
             sampleHistory={sampleHistory}
             quoteHistory={quoteHistory}
-            onBack={() => onNavigate(sampleDeliveryPath)}
+            onBack={() => onNavigate(detailListUrl(sampleDeliveryPath))}
             onEdit={openEditDelivery}
             onSubmitReview={submitDeliveryForReview}
             onApprove={approveDelivery}

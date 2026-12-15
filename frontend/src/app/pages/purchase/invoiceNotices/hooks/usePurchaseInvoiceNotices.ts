@@ -1,3 +1,4 @@
+import { listDetailUrl } from '@/shared/listDetailNavigation'
 // 开票通知：列表数据、URL 筛选同步、生成/发送/收票动作
 
 import type { FormEvent } from 'react'
@@ -258,7 +259,7 @@ export function usePurchaseInvoiceNotices({
 
   function openInvoiceNoticeDetail(notice: PurchaseInvoiceNotice) {
     setSelectedNoticeId(notice.id)
-    onNavigate(moduleDetailPath(purchaseInvoiceNoticePath, notice.id))
+    onNavigate(listDetailUrl(moduleDetailPath(purchaseInvoiceNoticePath, notice.id), purchaseInvoiceNoticePath))
   }
 
   function openGenerateModal() {

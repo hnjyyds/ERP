@@ -1,3 +1,4 @@
+import { listDetailUrl } from '@/shared/listDetailNavigation'
 import type { MouseEvent } from 'react'
 import { useEffect, useMemo, useRef, useState } from 'react'
 
@@ -178,7 +179,7 @@ export function usePurchaseInquiriesList({ detailId, onNavigate }: Params) {
 
   function openInquiryDetail(inquiry: PurchaseInquiry) {
     setSelectedInquiryId(inquiry.id)
-    onNavigate(moduleDetailPath(purchaseInquiryPath, inquiry.id))
+    onNavigate(listDetailUrl(moduleDetailPath(purchaseInquiryPath, inquiry.id), purchaseInquiryPath))
   }
 
   function stopAndOpenInquiryDetail(event: MouseEvent<HTMLElement>, inquiry: PurchaseInquiry) {

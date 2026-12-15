@@ -156,10 +156,12 @@ describe('SampleDeliveriesPage', () => {
         expect.objectContaining({ limit: 50, offset: 50 }),
       ),
     )
-    const metrics = screen.getAllByTestId('metric').map((element) => element.textContent ?? '')
-    expect(metrics.some((text) => text.endsWith(': 90'))).toBe(true)
-    expect(metrics.some((text) => text.endsWith(': 12'))).toBe(true)
-    expect(metrics.some((text) => text.endsWith(': 40'))).toBe(true)
+    await waitFor(() => {
+      const metrics = screen.getAllByTestId('metric').map((element) => element.textContent ?? '')
+      expect(metrics.some((text) => text.endsWith(': 90'))).toBe(true)
+      expect(metrics.some((text) => text.endsWith(': 12'))).toBe(true)
+      expect(metrics.some((text) => text.endsWith(': 40'))).toBe(true)
+    })
   })
 
   it('URL 筛选参数进入服务端请求', async () => {

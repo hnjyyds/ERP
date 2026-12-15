@@ -1,3 +1,4 @@
+import { focusFormField } from '@/shared/ui/fieldValidation'
 import type { FormEvent } from 'react'
 import { useEffect, useMemo, useRef, useState } from 'react'
 import {
@@ -302,6 +303,7 @@ export function usePaymentsModule(env: FinanceModuleEnv) {
     event.preventDefault()
     if (!invoiceModal.form.invoice_no.trim()) {
       setSupplierInvoiceNoError(t('finance.payment.validation.invoiceNoRequired'))
+      focusFormField('supplier-invoice-no')
       return
     }
     setSupplierInvoiceNoError('')

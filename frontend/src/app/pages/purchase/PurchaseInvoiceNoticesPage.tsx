@@ -1,3 +1,4 @@
+import { detailListUrl } from '@/shared/listDetailNavigation'
 import { Alert } from 'antd'
 
 import { t } from '@/app/appI18n'
@@ -42,7 +43,7 @@ export function PurchaseInvoiceNoticesPage({ detailId, onNavigate }: RoutedDetai
         {detailId ? (
           <PurchaseInvoiceNoticeDetailView
             model={model}
-            onBack={() => onNavigate(purchaseInvoiceNoticePath)}
+            onBack={() => onNavigate(detailListUrl(purchaseInvoiceNoticePath))}
           />
         ) : null}
       </section>

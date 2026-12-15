@@ -1,3 +1,4 @@
+import { listDetailUrl } from '@/shared/listDetailNavigation'
 import type { MouseEvent } from 'react'
 import { useEffect, useMemo, useRef, useState } from 'react'
 
@@ -206,7 +207,7 @@ export function useExportQuotationsList({ detailId, onNavigate }: Params) {
 
   function openQuotationDetail(quotation: ExportQuotation) {
     setSelectedQuotationId(quotation.id)
-    onNavigate(moduleDetailPath(exportQuotationPath, quotation.id))
+    onNavigate(listDetailUrl(moduleDetailPath(exportQuotationPath, quotation.id), exportQuotationPath))
   }
 
   function stopAndOpenQuotationDetail(event: MouseEvent<HTMLElement>, quotation: ExportQuotation) {

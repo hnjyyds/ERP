@@ -1,7 +1,10 @@
+import { RequiredInput } from '@/shared/ui/RequiredInput'
+import { RequiredMark } from '@/shared/ui/FieldFeedback'
 // 开票通知：从报关单证生成开票通知的弹窗与行项目字段
 
 import { Button, Input, Modal } from 'antd'
 import { LayoutDashboard } from 'lucide-react'
+import { useRef } from 'react'
 
 import { t } from '@/app/appI18n'
 import { PanelTitle, RemoteSelect } from '@/shared/ui'
@@ -62,10 +65,9 @@ export function PurchaseInvoiceGenerateModal({ model }: Props) {
               </span>
             </label>
             <label htmlFor="purchase-invoice-customs-no">
-              {t('purchase.invoiceNotice.field.customsDeclarationNo')}
-              <Input
+              <span>{t('purchase.invoiceNotice.field.customsDeclarationNo')}<RequiredMark /></span>
+              <RequiredInput
                 id="purchase-invoice-customs-no"
-                required
                 aria-invalid={Boolean(customsDeclarationNoError)}
                 aria-describedby="purchase-invoice-customs-no-error"
                 value={form.customs_declaration_no}
@@ -83,30 +85,27 @@ export function PurchaseInvoiceGenerateModal({ model }: Props) {
           </div>
           <div className="form-pair three">
             <label htmlFor="purchase-invoice-declaration-date">
-              {t('purchase.invoiceNotice.field.declarationDate')}
-              <Input
+              <span>{t('purchase.invoiceNotice.field.declarationDate')}<RequiredMark /></span>
+              <RequiredInput
                 id="purchase-invoice-declaration-date"
-                required
                 type="date"
                 value={form.declaration_date}
-                onChange={(event) => setForm({ ...form, declaration_date: event.target.value })}
+                onInput={(event) => setForm({ ...form, declaration_date: event.currentTarget.value })}
               />
             </label>
             <label htmlFor="purchase-invoice-notice-date">
-              {t('purchase.invoiceNotice.field.noticeDate')}
-              <Input
+              <span>{t('purchase.invoiceNotice.field.noticeDate')}<RequiredMark /></span>
+              <RequiredInput
                 id="purchase-invoice-notice-date"
-                required
                 type="date"
                 value={form.notice_date}
-                onChange={(event) => setForm({ ...form, notice_date: event.target.value })}
+                onInput={(event) => setForm({ ...form, notice_date: event.currentTarget.value })}
               />
             </label>
             <label htmlFor="purchase-invoice-currency">
-              {t('purchase.invoiceNotice.field.currency')}
-              <Input
+              <span>{t('purchase.invoiceNotice.field.currency')}<RequiredMark /></span>
+              <RequiredInput
                 id="purchase-invoice-currency"
-                required
                 value={form.currency}
                 onChange={(event) => setForm({ ...form, currency: event.target.value })}
               />
@@ -158,6 +157,7 @@ function PurchaseInvoiceLineFields({
   title: string
 }) {
   const suffix = lineKey
+  const unitBeforeProduct = useRef<string | null>(null)
   const values = {
     supplier_id: form[`supplier_id_${suffix}`],
     supplier_name: form[`supplier_name_${suffix}`],
@@ -174,7 +174,14 @@ function PurchaseInvoiceLineFields({
     remark: form[`remark_${suffix}`],
   }
 
+  function restoreUnit() {
+    const unit = unitBeforeProduct.current ?? values.unit
+    unitBeforeProduct.current = null
+    return unit
+  }
+
   function update(field: keyof typeof values, value: string) {
+    if (field === 'unit') unitBeforeProduct.current = null
     setForm({
       ...form,
       [`${field}_${suffix}`]: value,
@@ -211,6 +218,7 @@ function PurchaseInvoiceLineFields({
                 [`product_id_${suffix}`]: '',
                 [`product_code_${suffix}`]: '',
                 [`product_name_${suffix}`]: '',
+                [`unit_${suffix}`]: restoreUnit(),
               } as PurchaseInvoiceNoticeFormState)
             }
           />
@@ -258,15 +266,23 @@ function PurchaseInvoiceLineFields({
           }
           placeholder={t('purchase.invoiceNotice.field.productPlaceholder')}
           value={values.product_id}
-          onChange={(productId, option) =>
+          onChange={(productId, option) => {
+            const productUnit = option?.unit?.trim()
+            let unit = values.unit
+            if (productUnit) {
+              unitBeforeProduct.current ??= values.unit
+              unit = productUnit
+            } else {
+              unit = restoreUnit()
+            }
             setForm({
               ...form,
               [`product_id_${suffix}`]: productId,
               [`product_code_${suffix}`]: option?.description ?? '',
               [`product_name_${suffix}`]: option?.label ?? '',
-              [`unit_${suffix}`]: option ? option.unit || values.unit : values.unit,
+              [`unit_${suffix}`]: unit,
             } as PurchaseInvoiceNoticeFormState)
-          }
+          }}
         />
       </label>
       <div className="form-pair two">

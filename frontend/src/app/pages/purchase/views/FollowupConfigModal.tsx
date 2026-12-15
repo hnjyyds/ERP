@@ -1,3 +1,5 @@
+import { RequiredInput } from '@/shared/ui/RequiredInput'
+import { RequiredMark } from '@/shared/ui/FieldFeedback'
 import { Button, Input, Modal, Segmented } from 'antd'
 import { LayoutDashboard } from 'lucide-react'
 
@@ -73,10 +75,9 @@ export function FollowupConfigModal({ model }: Props) {
         <form className="record-form" onSubmit={model.saveFollowupTemplate}>
           <div className="form-pair two">
             <label htmlFor="followup-template-name">
-              {t('purchase.followup.field.templateName')}
-              <Input
+              <span>{t('purchase.followup.field.templateName')}<RequiredMark /></span>
+              <RequiredInput
                 id="followup-template-name"
-                required
                 value={model.templateForm.name}
                 onChange={(event) =>
                   model.setTemplateForm({ ...model.templateForm, name: event.target.value })

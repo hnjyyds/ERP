@@ -1,3 +1,4 @@
+import { listDetailUrl } from '@/shared/listDetailNavigation'
 import type { MouseEvent } from 'react'
 import { useEffect, useMemo, useRef, useState } from 'react'
 
@@ -162,7 +163,7 @@ export function useShipmentsList({ detailId, onNavigate }: Params) {
 
   function openShipmentDetail(shipment: ShipmentPlan) {
     setSelectedShipmentId(shipment.id)
-    onNavigate(moduleDetailPath(shipmentPath, shipment.id))
+    onNavigate(listDetailUrl(moduleDetailPath(shipmentPath, shipment.id), shipmentPath))
   }
 
   function stopAndOpenShipmentDetail(event: MouseEvent<HTMLElement>, shipment: ShipmentPlan) {

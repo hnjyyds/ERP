@@ -1,3 +1,4 @@
+import { detailListUrl } from '@/shared/listDetailNavigation'
 import { Alert } from 'antd'
 
 import type { CurrentUser } from '@/api'
@@ -75,7 +76,7 @@ export function ShipmentsPage({ currentUser, detailId, onNavigate }: Props) {
             shipment={list.selectedShipment}
             reminders={list.reminders}
             workflow={workflow}
-            onBack={() => onNavigate(shipmentPath)}
+            onBack={() => onNavigate(detailListUrl(shipmentPath))}
           />
         ) : null}
       </section>
