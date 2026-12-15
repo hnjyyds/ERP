@@ -41,6 +41,8 @@ export type PurchaseInquiryTemplateFormState = {
   recipient_emails: string
 }
 
+export const defaultPurchaseInquiryUnit = 'pcs'
+
 export function initialPurchaseInquiryForm(): PurchaseInquiryFormState {
   return {
     code: '',
@@ -54,7 +56,7 @@ export function initialPurchaseInquiryForm(): PurchaseInquiryFormState {
     specification: '',
     model: '',
     quantity: '1000',
-    unit: 'pcs',
+    unit: defaultPurchaseInquiryUnit,
   }
 }
 

@@ -60,7 +60,6 @@ export function ExportQuotationsPage({ currentUser, detailId, onNavigate }: Prop
           customers={list.customers}
           loadingCustomers={list.loadingCustomers}
           onCustomerSearch={list.loadQuotationCustomerOptions}
-          selectedQuotation={list.selectedQuotation}
         />
 
         <ExportQuotationRejectModal workflow={workflow} />

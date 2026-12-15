@@ -66,7 +66,7 @@ export function useExportQuotationWorkflow({
   reloadQuotations,
 }: Params) {
   const [form, setForm] = useState<ExportQuotationFormState>(() => initialExportQuotationForm())
-  const [formOpen, setFormOpen] = useState(false)
+  const [formMode, setFormMode] = useState<{ kind: 'create' } | { kind: 'edit'; id: string } | null>(null)
   const [reviewerId, setReviewerId] = useState('')
   const [approveForm, setApproveForm] = useState<ExportQuotationApproveFormState>(() =>
     initialExportQuotationApproveForm(),
@@ -119,21 +119,26 @@ export function useExportQuotationWorkflow({
   function loadQuotationIntoForm(quotation: ExportQuotation) {
     setSelectedQuotationId(quotation.id)
     setForm(exportQuotationToForm(quotation))
-    setFormOpen(true)
+    setFormMode({ kind: 'edit', id: quotation.id })
     onNavigate(exportQuotationPath)
   }
 
   function openNewQuotationForm() {
     setForm(initialExportQuotationForm())
-    setFormOpen(true)
+    setFormMode({ kind: 'create' })
   }
 
   function closeQuotationForm() {
-    setFormOpen(false)
+    setFormMode(null)
   }
 
   async function submitQuotation(event: FormEvent<HTMLFormElement>) {
     event.preventDefault()
+    if (!formMode) return
+    if (formMode.kind === 'edit') {
+      await saveQuotationDraft(formMode.id)
+      return
+    }
     setSubmitting(true)
     setMessage('')
     setExportPreview('')
@@ -142,7 +147,7 @@ export function useExportQuotationWorkflow({
       setMessage(t('sales.quotation.message.created', { code: created.code }))
       setForm(initialExportQuotationForm())
       await applyCreatedQuotation(created)
-      setFormOpen(false)
+      closeQuotationForm()
     } catch (caught) {
       showError(caught, t('sales.quotation.message.createFailed'))
     } finally {
@@ -150,18 +155,17 @@ export function useExportQuotationWorkflow({
     }
   }
 
-  async function saveQuotationDraft() {
-    if (!selectedQuotation) return
+  async function saveQuotationDraft(quotationId: string) {
     setSubmitting(true)
     setMessage('')
     try {
       const updated = await updateExportQuotation(
-        selectedQuotation.id,
+        quotationId,
         exportQuotationPayload(form),
       )
       setMessage(t('sales.quotation.message.saved', { code: updated.code }))
       await applySavedQuotation(updated)
-      setFormOpen(false)
+      closeQuotationForm()
     } catch (caught) {
       showError(caught, t('sales.quotation.message.saveFailed'))
     } finally {
@@ -322,7 +326,7 @@ export function useExportQuotationWorkflow({
   return {
     form,
     setForm,
-    formOpen,
+    formMode,
     reviewerId,
     setReviewerId,
     approveForm,
@@ -343,7 +347,6 @@ export function useExportQuotationWorkflow({
     openNewQuotationForm,
     closeQuotationForm,
     submitQuotation,
-    saveQuotationDraft,
     submitQuotationForApproval,
     approveQuotation,
     rejectQuotation,

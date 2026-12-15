@@ -265,7 +265,7 @@ describe('PurchaseInquiriesPage', () => {
           tax_rate: '13',
           rebate_rate: '13',
           package_info: '1pc/box',
-          unit: 'pcs',
+          unit: 'kg',
           image_url: null,
           status: 'active',
           accessories: [],
@@ -281,16 +281,27 @@ describe('PurchaseInquiriesPage', () => {
 
     await userEvent.click(screen.getByRole('button', { name: '新增采购询价' }))
     const dialog = await screen.findByRole('dialog')
-    await userEvent.click(within(dialog).getByLabelText('商品'))
+    const product = within(dialog).getByLabelText('商品')
+    await userEvent.type(within(dialog).getByLabelText('询价备注'), '保留备注')
+    await userEvent.click(product)
     const productOptions = await screen.findAllByText('P-009 / 测试商品')
     await userEvent.click(productOptions[0])
+    expect(within(dialog).getByLabelText('单位')).toHaveValue('kg')
+    await userEvent.click(product.closest('.ant-select')!.querySelector('.ant-select-clear')!)
+    for (const label of ['商品编号', '商品名称', '规格', '型号']) {
+      expect(within(dialog).getByLabelText(label)).toHaveValue('')
+    }
+    expect(within(dialog).getByLabelText('单位')).toHaveValue('pcs')
+    expect(within(dialog).getByLabelText('询价备注')).toHaveValue('保留备注')
+    await userEvent.click(product)
+    await userEvent.click((await screen.findAllByText('P-009 / 测试商品'))[0])
     await userEvent.click(within(dialog).getByRole('button', { name: '新增采购询价' }))
 
     await waitFor(() => expect(createSpy).toHaveBeenCalledTimes(1))
     expect(createSpy.mock.calls[0][0].lines[0]).toMatchObject({
       product_name: '测试商品',
       quantity: '1000',
-      unit: 'pcs',
+      unit: 'kg',
     })
     expect(await screen.findByText('已新增采购询价 PI-002')).toBeTruthy()
     await waitFor(() => expect(listSpy).toHaveBeenCalled())

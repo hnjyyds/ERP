@@ -19,6 +19,7 @@ const mockCurrentUser: CurrentUser = {
 describe('OrganizationUsersPage', () => {
   beforeEach(() => {
     vi.clearAllMocks()
+    window.history.replaceState({}, '', '/organization/users')
     vi.spyOn(api, 'getOrganizationOptions').mockResolvedValue({
       departments: [{ id: 'dept-1', name: '管理部' }],
       roles: [{ id: 'role-1', name: '管理员', code: 'admin', permissions: [] }],
@@ -63,6 +64,22 @@ describe('OrganizationUsersPage', () => {
     expect(api.getOrganizationOptions).toHaveBeenCalledTimes(1)
     expect(api.listOrganizationUsers).toHaveBeenCalledTimes(1)
     expect(api.getCompanyInfo).toHaveBeenCalledTimes(1)
+  })
+
+  it('将显式选中的用户保留在 URL，重新挂载时恢复详情', async () => {
+    vi.spyOn(api, 'listOrganizationUsers').mockResolvedValue({
+      users: [
+        { id: 'user-1', username: 'alice', display_name: '爱丽丝', roles: [], is_active: true },
+        { id: 'user-2', username: 'bob', display_name: '鲍勃', roles: [], is_active: true },
+      ],
+    } as never)
+    const first = render(<OrganizationUsersPage currentUser={mockCurrentUser} />)
+    await userEvent.click(await screen.findByRole('button', { name: /鲍勃/ }))
+    expect(new URLSearchParams(window.location.search).get('user')).toBe('user-2')
+    first.unmount()
+
+    render(<OrganizationUsersPage currentUser={mockCurrentUser} />)
+    expect(await screen.findByRole('heading', { name: '鲍勃' })).toBeInTheDocument()
   })
 
   it('创建用户成功后展示初始密码并重新加载列表', async () => {

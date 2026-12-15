@@ -6,6 +6,7 @@ import { FormSelect, RemoteSelect } from '@/shared/ui'
 import { t } from '@/app/appI18n'
 
 import type { usePurchaseInquiryWorkflow } from '../hooks/usePurchaseInquiryWorkflow'
+import { defaultPurchaseInquiryUnit } from '../purchaseInquiryHelpers'
 
 type Props = {
   workflow: ReturnType<typeof usePurchaseInquiryWorkflow>
@@ -44,6 +45,19 @@ export function PurchaseInquiryFormModal({ workflow }: Props) {
   )
 
   function selectProduct(productId: string) {
+    if (!productId) {
+      setForm((current) => ({
+        ...current,
+        product_id: '',
+        product_code: '',
+        product_name: '',
+        specification: '',
+        model: '',
+        unit: defaultPurchaseInquiryUnit,
+      }))
+      return
+    }
+
     const product = productCache.current.get(productId)
     if (!product) {
       setForm({ ...form, product_id: productId })

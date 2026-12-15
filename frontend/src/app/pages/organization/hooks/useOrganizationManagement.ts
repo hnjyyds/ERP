@@ -36,7 +36,9 @@ import {
 } from '@/api'
 import { showError } from '@/shared/errors'
 import { defaultAvatarPreset } from '@/shared/ui'
+import { useUrlQuery } from '@/shared/useUrlQuery'
 import { t } from '@/app/appI18n'
+import { organizationUsersPath } from '@/app/routes'
 
 import {
   companyFormToPayload,
@@ -64,7 +66,8 @@ export function useOrganizationManagement({ currentUser }: Params) {
   const [departments, setDepartments] = useState<OrganizationDepartment[]>([])
   const [roles, setRoles] = useState<OrganizationRole[]>([])
   const [permissions, setPermissions] = useState<OrganizationPermission[]>([])
-  const [selectedUserId, setSelectedUserId] = useState('')
+  const userSelection = useUrlQuery()
+  const selectedUserId = userSelection.params.get('user') ?? ''
   const [selectedRoleId, setSelectedRoleId] = useState('')
   const [selectedDepartmentId, setSelectedDepartmentId] = useState('')
   const [permissionFormIds, setPermissionFormIds] = useState<string[]>([])
@@ -131,6 +134,12 @@ export function useOrganizationManagement({ currentUser }: Params) {
   })
   const selectedUser = filteredUsers.find((user) => user.id === selectedUserId) ?? filteredUsers[0] ?? null
 
+  function setSelectedUserId(id: string) {
+    if (window.location.pathname === organizationUsersPath) {
+      userSelection.update({ user: id })
+    }
+  }
+
   async function loadOrganization(nextSelectedId?: string, nextRoleId?: string, nextDepartmentId?: string) {
     setLoading(true)
     setActionError('')
@@ -142,10 +151,9 @@ export function useOrganizationManagement({ currentUser }: Params) {
       setRoles(normalizedOptions.roles)
       setPermissions(normalizedOptions.permissions)
       setUsers(normalizedUsers)
-      const preferredId =
-        nextSelectedId ??
-        (selectedUserId && normalizedUsers.some((user) => user.id === selectedUserId) ? selectedUserId : '')
-      setSelectedUserId(preferredId || normalizedUsers[0]?.id || '')
+      if (nextSelectedId) {
+        setSelectedUserId(normalizedUsers.some((user) => user.id === nextSelectedId) ? nextSelectedId : '')
+      }
       const preferredRoleId =
         nextRoleId ??
         (selectedRoleId && normalizedOptions.roles.some((role) => role.id === selectedRoleId)

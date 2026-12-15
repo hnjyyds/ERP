@@ -4,7 +4,7 @@ import { freightMethodOptions } from '@/shared/formOptions'
 import { FormSelect, RemoteSelect } from '@/shared/ui'
 import { fetchProductSelectOptions } from '@/shared/entityOptions'
 import { t } from '@/app/appI18n'
-import type { Customer, ExportQuotation } from '@/api'
+import type { Customer } from '@/api'
 
 import { renderCustomerOptions } from '../exportQuotationHelpers'
 import type { useExportQuotationWorkflow } from '../hooks/useExportQuotationWorkflow'
@@ -14,7 +14,6 @@ type Props = {
   customers: Customer[]
   loadingCustomers: boolean
   onCustomerSearch: (query: string) => void
-  selectedQuotation: ExportQuotation | null
 }
 
 export function ExportQuotationFormModal({
@@ -22,16 +21,16 @@ export function ExportQuotationFormModal({
   customers,
   loadingCustomers,
   onCustomerSearch,
-  selectedQuotation,
 }: Props) {
-  const { form } = workflow
+  const { form, formMode } = workflow
+  const editing = formMode?.kind === 'edit'
 
   return (
     <Modal
       destroyOnHidden
       footer={null}
-      open={workflow.formOpen}
-      title={t('sales.quotation.form.title')}
+      open={Boolean(formMode)}
+      title={t(editing ? 'sales.quotation.form.editTitle' : 'sales.quotation.form.createTitle')}
       width={920}
       onCancel={workflow.closeQuotationForm}
     >
@@ -293,18 +292,8 @@ export function ExportQuotationFormModal({
         </label>
         <div className="modal-actions">
           <Button onClick={workflow.closeQuotationForm}>{t('common.cancel')}</Button>
-          <Button
-            disabled={
-              !selectedQuotation ||
-              !['draft', 'rejected'].includes(selectedQuotation.approval_status)
-            }
-            loading={workflow.submitting}
-            onClick={() => void workflow.saveQuotationDraft()}
-          >
-            {t('sales.quotation.action.saveDraft')}
-          </Button>
           <Button htmlType="submit" loading={workflow.submitting} type="primary">
-            {t('sales.quotation.action.create')}
+            {t(editing ? 'sales.quotation.action.saveDraft' : 'sales.quotation.action.create')}
           </Button>
         </div>
       </form>

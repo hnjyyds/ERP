@@ -61,8 +61,9 @@ describe('ExportQuotationsPage', () => {
 
     fireEvent.click(screen.getByRole('button', { name: '新增出口报价' }))
 
-    expect(screen.getByRole('dialog')).toBeInTheDocument()
-    expect(screen.getByText('新增或编辑出口报价', { exact: true })).toBeInTheDocument()
+    const dialog = screen.getByRole('dialog')
+    expect(dialog.querySelector('.ant-modal-title')).toHaveTextContent('新增出口报价')
+    expect(within(dialog).getByRole('button', { name: '新增出口报价' })).toBeEnabled()
   })
 
   it('按服务端分页请求且在翻页时保持后端汇总指标不变', async () => {
@@ -182,6 +183,24 @@ describe('ExportQuotationsPage', () => {
     vi.spyOn(api, 'listCustomers').mockResolvedValue(emptyCustomers)
     vi.spyOn(api, 'listAssignableUsers').mockResolvedValue({ users: [] })
   }
+
+  it('编辑草稿时显示编辑标题并保存到载入的报价', async () => {
+    window.history.replaceState({}, '', '/sales/quotations/q-1')
+    const draft = quotationWith()
+    mockDetailReferences()
+    mockQuotationList(draft)
+    const update = vi.spyOn(api, 'updateExportQuotation').mockResolvedValue(draft)
+    const create = vi.spyOn(api, 'createExportQuotation')
+    render(<ExportQuotationsPage currentUser={currentUser} detailId={draft.id} onNavigate={onNavigate} />)
+
+    await userEvent.click(await screen.findByRole('button', { name: '载入编辑' }))
+    const dialog = await screen.findByRole('dialog')
+    expect(dialog.querySelector('.ant-modal-title')).toHaveTextContent('编辑出口报价')
+    expect(within(dialog).queryByRole('button', { name: '新增出口报价' })).toBeNull()
+    await userEvent.click(within(dialog).getByRole('button', { name: '保存草稿编辑' }))
+    expect(update).toHaveBeenCalledWith(draft.id, expect.any(Object))
+    expect(create).not.toHaveBeenCalled()
+  })
 
   it('从 URL 恢复筛选与页码，并在浏览器前进后退时重新读取', async () => {
     window.history.replaceState({}, '', '/sales/quotations?q=Q&status=approved&customer=c-1&page=2')
