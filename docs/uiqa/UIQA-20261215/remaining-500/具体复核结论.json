@@ -1,0 +1,53 @@
+[
+  {
+    "route": "/purchase/contracts",
+    "id": "B08",
+    "result": "失败",
+    "defect_id": "Q1207-50",
+    "reason": "在原采购合同 PC-HR36RU 实际滚到合同商品明细。390×844 下，商品单元格拆成 7 行，QA261112-P01 从连续数字中间断行，规格中的 180×70cm 和型号也被拆开。桌面两档同一编号完整可认。付款和交货提醒的到期日仍单行。",
+    "shots": [
+      "screenshots/purchase-contracts-cell-detail-0-1440-0.png",
+      "screenshots/purchase-contracts-cell-detail-0-1280-0.png",
+      "screenshots/purchase-contracts-cell-detail-0-390-0.png"
+    ]
+  },
+  {
+    "route": "/quality/inspections",
+    "id": "B08",
+    "result": "失败",
+    "defect_id": "Q1207-50",
+    "reason": "从QC 中心打开 QC-8TXV57，在 390×844 滚到商品查验明细。商品名称中的连续标识 QA261112 被拆成 QA261 和 112，整个名称在约一列宽内拆成 4 行。两档桌面保留连续标识。两个 QC 入口进入同一详情表格。",
+    "shots": [
+      "screenshots/quality-inspections-cell-detail-0-1440-0.png",
+      "screenshots/quality-inspections-cell-detail-0-1280-0.png",
+      "screenshots/quality-inspections-cell-detail-0-390-0.png"
+    ]
+  },
+  {
+    "route": "/quality/tasks",
+    "id": "B08",
+    "result": "失败",
+    "defect_id": "Q1207-50",
+    "reason": "从我的 QC 任务打开 QC-8TXV57，在 390×844 滚到商品查验明细。商品名称中的连续标识 QA261112 被拆成 QA261 和 112，整个名称在约一列宽内拆成 4 行。两档桌面保留连续标识。两个 QC 入口进入同一详情表格。",
+    "shots": [
+      "screenshots/quality-tasks-cell-detail-0-1440-0.png",
+      "screenshots/quality-tasks-cell-detail-0-1280-0.png",
+      "screenshots/quality-tasks-cell-detail-0-390-0.png"
+    ]
+  },
+  {
+    "route": "/organization/users",
+    "id": "B06",
+    "result": "失败",
+    "defect_id": "Q1207-51",
+    "reason": "三档实际滚到组织用户列表及选中账号详情。正常启用标签以 RGB (14, 165, 233) 显示，合成背景分别为 RGB (228, 233, 224) 与 RGB (231, 238, 234)，对比度分别约 2.25∶1 与 2.35∶1。字体为 10.56px，未达到 4.5∶1。",
+    "shots": [
+      "screenshots/organization-status-list-1440.png",
+      "screenshots/organization-status-detail-1440.png",
+      "screenshots/organization-status-list-1280.png",
+      "screenshots/organization-status-detail-1280.png",
+      "screenshots/organization-status-list-390.png",
+      "screenshots/organization-status-detail-390.png"
+    ]
+  }
+]

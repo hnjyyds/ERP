@@ -188,13 +188,31 @@
         "result": "未测",
         "evidence": [
           "../../UIQA-20261209/table-readonly.json",
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261215/remaining-500/逐项执行台账.md",
+          "../../UIQA-20261215/remaining-500/screenshots/quality-inspections-cell-detail-0-1440-0.png",
+          "../../UIQA-20261215/remaining-500/screenshots/quality-inspections-cell-detail-0-1280-0.png",
+          "../../UIQA-20261215/remaining-500/screenshots/quality-inspections-cell-detail-0-390-0.png",
+          "../../UIQA-20261215/remaining-500/screenshots/quality-inspections-cell-list-1440-0.png",
+          "../../UIQA-20261215/remaining-500/screenshots/quality-inspections-cell-list-1280-0.png",
+          "../../UIQA-20261215/remaining-500/screenshots/quality-inspections-cell-list-390-0.png",
+          "../../UIQA-20261215/remaining-500/screenshots/quality-inspections-cell-list-390-1.png",
+          "../../UIQA-20261215/remaining-500/screenshots/quality-inspections-cell-detail-0-390-1.png",
+          "../../UIQA-20261215/remaining-500/四项复验/复验报告.md",
+          "../../UIQA-20261215/remaining-500/四项复验/screenshots/quality-inspections-390-field-0.png"
         ],
-        "reason": "三档已有记录的表头初筛没有确认逐字换行。长文本、单号、金额及详情表格待完整核验。",
+        "reason": "Q1207-50 原失败点三档通过。从 QC 中心打开 QC-8TXV57，商品标识和品名在三档完整可读。手机商品查验明细可横滑到「备注」。其他长文本及业务样本待验。",
         "verified_scenarios_20261209": {
           "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
           "result": "通过",
           "evidence": "../../UIQA-20261209/逐场景执行台账.md"
+        },
+        "defect_id": "Q1207-50",
+        "defect_retest": {
+          "date": "2026-12-15",
+          "bundle": "index-DYPG1YiE.js",
+          "result": "通过",
+          "evidence": "../../UIQA-20261215/remaining-500/四项复验/复验报告.md"
         }
       },
       {
@@ -795,13 +813,31 @@
         "result": "未测",
         "evidence": [
           "../../UIQA-20261209/table-readonly.json",
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261215/remaining-500/逐项执行台账.md",
+          "../../UIQA-20261215/remaining-500/screenshots/quality-tasks-cell-detail-0-1440-0.png",
+          "../../UIQA-20261215/remaining-500/screenshots/quality-tasks-cell-detail-0-1280-0.png",
+          "../../UIQA-20261215/remaining-500/screenshots/quality-tasks-cell-detail-0-390-0.png",
+          "../../UIQA-20261215/remaining-500/screenshots/quality-tasks-cell-list-1440-0.png",
+          "../../UIQA-20261215/remaining-500/screenshots/quality-tasks-cell-list-1280-0.png",
+          "../../UIQA-20261215/remaining-500/screenshots/quality-tasks-cell-list-390-0.png",
+          "../../UIQA-20261215/remaining-500/screenshots/quality-tasks-cell-list-390-1.png",
+          "../../UIQA-20261215/remaining-500/screenshots/quality-tasks-cell-detail-0-390-1.png",
+          "../../UIQA-20261215/remaining-500/四项复验/复验报告.md",
+          "../../UIQA-20261215/remaining-500/四项复验/screenshots/quality-tasks-390-field-0.png"
         ],
-        "reason": "三档已有记录的表头初筛没有确认逐字换行。长文本、单号、金额及详情表格待完整核验。",
+        "reason": "Q1207-50 原失败点三档通过。从我的 QC 任务打开 QC-8TXV57，商品标识和品名在三档完整可读。手机商品查验明细可横滑到「备注」。其他长文本及业务样本待验。",
         "verified_scenarios_20261209": {
           "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
           "result": "通过",
           "evidence": "../../UIQA-20261209/逐场景执行台账.md"
+        },
+        "defect_id": "Q1207-50",
+        "defect_retest": {
+          "date": "2026-12-15",
+          "bundle": "index-DYPG1YiE.js",
+          "result": "通过",
+          "evidence": "../../UIQA-20261215/remaining-500/四项复验/复验报告.md"
         }
       },
       {
@@ -1377,14 +1413,23 @@
         "id": "B08",
         "action": "用正常长度及较长测试文字观察字段/表格",
         "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "followup-layout/before.json",
           "followup-layout/reverify.json",
           "../../UIQA-20261209/table-readonly.json",
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261215/remaining-500/逐项执行台账.md",
+          "../../UIQA-20261215/remaining-500/screenshots/purchase-followup-cell-list-1440-0.png",
+          "../../UIQA-20261215/remaining-500/screenshots/purchase-followup-cell-list-1280-0.png",
+          "../../UIQA-20261215/remaining-500/screenshots/purchase-followup-cell-list-390-0.png",
+          "../../UIQA-20261215/remaining-500/screenshots/purchase-followup-cell-list-390-1.png",
+          "../../UIQA-20261215/remaining-500/screenshots/purchase-followup-cell-detail-0-1440-0.png",
+          "../../UIQA-20261215/remaining-500/screenshots/purchase-followup-cell-detail-0-1280-0.png",
+          "../../UIQA-20261215/remaining-500/screenshots/purchase-followup-cell-detail-0-390-0.png",
+          "../../UIQA-20261215/remaining-500/screenshots/purchase-followup-cell-detail-0-390-1.png"
         ],
-        "reason": "三档已有记录的表头初筛没有确认逐字换行。长文本、单号、金额及详情表格待完整核验。",
+        "reason": "2026-12-15 剩余规范续验。三档逐个移入并检查 15 个长文本、日期样本，可见边界内完整可读。抽查的日期或金额数字保持单行。",
         "verified_scenarios_20261209": {
           "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
           "result": "通过",
@@ -2022,7 +2067,7 @@
         "id": "B08",
         "action": "用正常长度及较长测试文字观察字段/表格",
         "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "../../UIQA-20261209/table-readonly.json",
           "../../UIQA-20261214/norm-500/逐项执行台账.md",
@@ -2032,9 +2077,18 @@
           "../../UIQA-20261214/business-layout-500/screenshots/sample-records-problem-B08-1-390.png",
           "../../UIQA-20261214/business-layout-500/缺陷清单.md#q1207-45",
           "../../UIQA-20261214/business-layout-500/五项复验/复验报告.md",
-          "../../UIQA-20261214/business-layout-500/五项复验/screenshots/Q1207-45-sample-records-date-1-390.png"
+          "../../UIQA-20261214/business-layout-500/五项复验/screenshots/Q1207-45-sample-records-date-1-390.png",
+          "../../UIQA-20261215/remaining-500/逐项执行台账.md",
+          "../../UIQA-20261215/remaining-500/screenshots/sample-records-cell-list-1440-0.png",
+          "../../UIQA-20261215/remaining-500/screenshots/sample-records-cell-list-1280-0.png",
+          "../../UIQA-20261215/remaining-500/screenshots/sample-records-cell-list-390-0.png",
+          "../../UIQA-20261215/remaining-500/screenshots/sample-records-cell-detail-0-1440-0.png",
+          "../../UIQA-20261215/remaining-500/screenshots/sample-records-cell-detail-0-1280-0.png",
+          "../../UIQA-20261215/remaining-500/screenshots/sample-records-cell-detail-0-390-0.png",
+          "../../UIQA-20261215/remaining-500/screenshots/sample-records-cell-detail-1-1440-0.png",
+          "../../UIQA-20261215/remaining-500/screenshots/sample-records-cell-detail-1-1280-0.png"
         ],
-        "reason": "Q1207-45 原失败点三档复验通过。SM-D45XDB 库存事件日期 2026-11-12 三档均完整单行可见，手机能横滑至说明列。其他长文本和业务状态待验。",
+        "reason": "2026-12-15 剩余规范续验。三档逐个移入并检查 9 个长文本、日期样本，可见边界内完整可读。抽查的日期或金额数字保持单行。",
         "verified_scenarios_20261209": {
           "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
           "result": "通过",
@@ -2643,12 +2697,21 @@
         "id": "B08",
         "action": "用正常长度及较长测试文字观察字段/表格",
         "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "../../UIQA-20261209/table-readonly.json",
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261215/remaining-500/逐项执行台账.md",
+          "../../UIQA-20261215/remaining-500/screenshots/sample-requests-cell-list-1440-0.png",
+          "../../UIQA-20261215/remaining-500/screenshots/sample-requests-cell-list-1280-0.png",
+          "../../UIQA-20261215/remaining-500/screenshots/sample-requests-cell-list-390-0.png",
+          "../../UIQA-20261215/remaining-500/screenshots/sample-requests-cell-list-390-1.png",
+          "../../UIQA-20261215/remaining-500/screenshots/sample-requests-cell-detail-0-1440-0.png",
+          "../../UIQA-20261215/remaining-500/screenshots/sample-requests-cell-detail-0-1280-0.png",
+          "../../UIQA-20261215/remaining-500/screenshots/sample-requests-cell-detail-0-390-0.png",
+          "../../UIQA-20261215/remaining-500/screenshots/sample-requests-cell-detail-0-390-1.png"
         ],
-        "reason": "三档已有记录的表头初筛没有确认逐字换行。长文本、单号、金额及详情表格待完整核验。",
+        "reason": "2026-12-15 剩余规范续验。三档逐个移入并检查 12 个长文本、日期样本，可见边界内完整可读。抽查的日期或金额数字保持单行。",
         "verified_scenarios_20261209": {
           "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
           "result": "通过",
@@ -3251,7 +3314,7 @@
         "id": "B08",
         "action": "用正常长度及较长测试文字观察字段/表格",
         "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "../../UIQA-20261209/table-readonly.json",
           "../../UIQA-20261214/norm-500/逐项执行台账.md",
@@ -3261,9 +3324,18 @@
           "../../UIQA-20261214/business-layout-500/screenshots/sample-deliveries-problem-B08-2-390.png",
           "../../UIQA-20261214/business-layout-500/缺陷清单.md#q1207-45",
           "../../UIQA-20261214/business-layout-500/五项复验/复验报告.md",
-          "../../UIQA-20261214/business-layout-500/五项复验/screenshots/Q1207-45-sample-deliveries-date-1-390.png"
+          "../../UIQA-20261214/business-layout-500/五项复验/screenshots/Q1207-45-sample-deliveries-date-1-390.png",
+          "../../UIQA-20261215/remaining-500/逐项执行台账.md",
+          "../../UIQA-20261215/remaining-500/screenshots/sample-deliveries-cell-list-1440-0.png",
+          "../../UIQA-20261215/remaining-500/screenshots/sample-deliveries-cell-list-1280-0.png",
+          "../../UIQA-20261215/remaining-500/screenshots/sample-deliveries-cell-list-390-0.png",
+          "../../UIQA-20261215/remaining-500/screenshots/sample-deliveries-cell-list-390-1.png",
+          "../../UIQA-20261215/remaining-500/screenshots/sample-deliveries-cell-detail-0-1440-0.png",
+          "../../UIQA-20261215/remaining-500/screenshots/sample-deliveries-cell-detail-0-1280-0.png",
+          "../../UIQA-20261215/remaining-500/screenshots/sample-deliveries-cell-detail-0-390-0.png",
+          "../../UIQA-20261215/remaining-500/screenshots/sample-deliveries-cell-detail-0-390-1.png"
         ],
-        "reason": "Q1207-45 原失败点三档复验通过。SD-CXE849 寄样历史日期 2026-11-12 三档均完整单行可见，手机能横滑至快递列。其他长文本和业务状态待验。",
+        "reason": "2026-12-15 剩余规范续验。三档逐个移入并检查 21 个长文本、日期、金额数字样本，可见边界内完整可读。抽查的日期或金额数字保持单行。",
         "verified_scenarios_20261209": {
           "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
           "result": "通过",
@@ -3909,13 +3981,22 @@
         "id": "B08",
         "action": "用正常长度及较长测试文字观察字段/表格",
         "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "../../UIQA-20261209/table-readonly.json",
           "../../UIQA-20261210/warehouse-safe/逐项台账.md",
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261215/remaining-500/逐项执行台账.md",
+          "../../UIQA-20261215/remaining-500/screenshots/warehouse-inbound-orders-cell-list-1440-0.png",
+          "../../UIQA-20261215/remaining-500/screenshots/warehouse-inbound-orders-cell-list-1280-0.png",
+          "../../UIQA-20261215/remaining-500/screenshots/warehouse-inbound-orders-cell-list-390-0.png",
+          "../../UIQA-20261215/remaining-500/screenshots/warehouse-inbound-orders-cell-list-390-1.png",
+          "../../UIQA-20261215/remaining-500/screenshots/warehouse-inbound-orders-cell-detail-0-1440-0.png",
+          "../../UIQA-20261215/remaining-500/screenshots/warehouse-inbound-orders-cell-detail-0-1280-0.png",
+          "../../UIQA-20261215/remaining-500/screenshots/warehouse-inbound-orders-cell-detail-0-390-0.png",
+          "../../UIQA-20261215/remaining-500/screenshots/warehouse-inbound-orders-cell-detail-0-390-1.png"
         ],
-        "reason": "三档已有记录的表头初筛没有确认逐字换行。长文本、单号、金额及详情表格待完整核验。",
+        "reason": "2026-12-15 剩余规范续验。三档逐个移入并检查 18 个长文本、日期样本，可见边界内完整可读。抽查的日期或金额数字保持单行。",
         "verified_scenarios_20261209": {
           "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
           "result": "通过",
@@ -4547,12 +4628,21 @@
         "id": "B08",
         "action": "用正常长度及较长测试文字观察字段/表格",
         "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "../../UIQA-20261209/table-readonly.json",
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261215/remaining-500/逐项执行台账.md",
+          "../../UIQA-20261215/remaining-500/screenshots/warehouse-inbound-plans-cell-list-1440-0.png",
+          "../../UIQA-20261215/remaining-500/screenshots/warehouse-inbound-plans-cell-list-1280-0.png",
+          "../../UIQA-20261215/remaining-500/screenshots/warehouse-inbound-plans-cell-list-390-0.png",
+          "../../UIQA-20261215/remaining-500/screenshots/warehouse-inbound-plans-cell-list-390-1.png",
+          "../../UIQA-20261215/remaining-500/screenshots/warehouse-inbound-plans-cell-detail-0-1440-0.png",
+          "../../UIQA-20261215/remaining-500/screenshots/warehouse-inbound-plans-cell-detail-0-1280-0.png",
+          "../../UIQA-20261215/remaining-500/screenshots/warehouse-inbound-plans-cell-detail-0-390-0.png",
+          "../../UIQA-20261215/remaining-500/screenshots/warehouse-inbound-plans-detail-0-1440.png"
         ],
-        "reason": "三档已有记录的表头初筛没有确认逐字换行。长文本、单号、金额及详情表格待完整核验。",
+        "reason": "2026-12-15 剩余规范续验。三档逐个移入并检查 9 个长文本、日期样本，可见边界内完整可读。抽查的日期或金额数字保持单行。",
         "verified_scenarios_20261209": {
           "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
           "result": "通过",
@@ -5204,12 +5294,21 @@
         "id": "B08",
         "action": "用正常长度及较长测试文字观察字段/表格",
         "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "../../UIQA-20261209/table-readonly.json",
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261215/remaining-500/逐项执行台账.md",
+          "../../UIQA-20261215/remaining-500/screenshots/warehouse-outbound-plans-cell-list-1440-0.png",
+          "../../UIQA-20261215/remaining-500/screenshots/warehouse-outbound-plans-cell-list-1280-0.png",
+          "../../UIQA-20261215/remaining-500/screenshots/warehouse-outbound-plans-cell-list-390-0.png",
+          "../../UIQA-20261215/remaining-500/screenshots/warehouse-outbound-plans-cell-list-390-1.png",
+          "../../UIQA-20261215/remaining-500/screenshots/warehouse-outbound-plans-cell-detail-0-1440-0.png",
+          "../../UIQA-20261215/remaining-500/screenshots/warehouse-outbound-plans-cell-detail-0-1280-0.png",
+          "../../UIQA-20261215/remaining-500/screenshots/warehouse-outbound-plans-cell-detail-0-390-0.png",
+          "../../UIQA-20261215/remaining-500/screenshots/warehouse-outbound-plans-detail-0-1440.png"
         ],
-        "reason": "三档已有记录的表头初筛没有确认逐字换行。长文本、单号、金额及详情表格待完整核验。",
+        "reason": "2026-12-15 剩余规范续验。三档逐个移入并检查 9 个长文本、日期样本，可见边界内完整可读。抽查的日期或金额数字保持单行。",
         "verified_scenarios_20261209": {
           "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
           "result": "通过",
@@ -5864,13 +5963,22 @@
         "id": "B08",
         "action": "用正常长度及较长测试文字观察字段/表格",
         "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "../../UIQA-20261209/table-readonly.json",
           "../../UIQA-20261210/warehouse-safe/逐项台账.md",
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261215/remaining-500/逐项执行台账.md",
+          "../../UIQA-20261215/remaining-500/screenshots/warehouse-outbound-orders-cell-list-1440-0.png",
+          "../../UIQA-20261215/remaining-500/screenshots/warehouse-outbound-orders-cell-list-1280-0.png",
+          "../../UIQA-20261215/remaining-500/screenshots/warehouse-outbound-orders-cell-list-390-0.png",
+          "../../UIQA-20261215/remaining-500/screenshots/warehouse-outbound-orders-cell-list-390-1.png",
+          "../../UIQA-20261215/remaining-500/screenshots/warehouse-outbound-orders-cell-detail-0-1440-0.png",
+          "../../UIQA-20261215/remaining-500/screenshots/warehouse-outbound-orders-cell-detail-0-1280-0.png",
+          "../../UIQA-20261215/remaining-500/screenshots/warehouse-outbound-orders-cell-detail-0-390-0.png",
+          "../../UIQA-20261215/remaining-500/screenshots/warehouse-outbound-orders-cell-detail-0-390-1.png"
         ],
-        "reason": "三档已有记录的表头初筛没有确认逐字换行。长文本、单号、金额及详情表格待完整核验。",
+        "reason": "2026-12-15 剩余规范续验。三档逐个移入并检查 18 个长文本、日期样本，可见边界内完整可读。抽查的日期或金额数字保持单行。",
         "verified_scenarios_20261209": {
           "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
           "result": "通过",
@@ -6508,13 +6616,22 @@
         "id": "B08",
         "action": "用正常长度及较长测试文字观察字段/表格",
         "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "../../UIQA-20261209/table-readonly.json",
           "../../UIQA-20261210/warehouse-safe/逐项台账.md",
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261215/remaining-500/逐项执行台账.md",
+          "../../UIQA-20261215/remaining-500/screenshots/warehouse-stocktakes-cell-list-1440-0.png",
+          "../../UIQA-20261215/remaining-500/screenshots/warehouse-stocktakes-cell-list-1280-0.png",
+          "../../UIQA-20261215/remaining-500/screenshots/warehouse-stocktakes-cell-list-390-0.png",
+          "../../UIQA-20261215/remaining-500/screenshots/warehouse-stocktakes-cell-detail-0-1440-0.png",
+          "../../UIQA-20261215/remaining-500/screenshots/warehouse-stocktakes-cell-detail-0-1280-0.png",
+          "../../UIQA-20261215/remaining-500/screenshots/warehouse-stocktakes-cell-detail-0-390-0.png",
+          "../../UIQA-20261215/remaining-500/screenshots/warehouse-stocktakes-detail-0-1440.png",
+          "../../UIQA-20261215/remaining-500/screenshots/warehouse-stocktakes-detail-0-1280.png"
         ],
-        "reason": "三档已有记录的表头初筛没有确认逐字换行。长文本、单号、金额及详情表格待完整核验。",
+        "reason": "2026-12-15 剩余规范续验。三档逐个移入并检查 6 个长文本、日期样本，可见边界内完整可读。抽查的日期或金额数字保持单行。",
         "verified_scenarios_20261209": {
           "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
           "result": "通过",
