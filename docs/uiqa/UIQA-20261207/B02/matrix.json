@@ -560,12 +560,21 @@
         "id": "F01",
         "action": "对照同一记录的首页、列表、详情、提醒",
         "expected": "状态、负责人、截止时间和逾期标签一致；时区与自然日含义明确",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "continuation/detail-consistency.json",
-          "continuation/sample-original-record.json"
+          "continuation/sample-original-record.json",
+          "../../UIQA-20261215/continuation-500/逐项执行台账.md",
+          "../../UIQA-20261215/continuation-500/screenshots/quality-inspections-list-1440.png",
+          "../../UIQA-20261215/continuation-500/screenshots/quality-inspections-list-1280.png",
+          "../../UIQA-20261215/continuation-500/screenshots/quality-inspections-list-390.png",
+          "../../UIQA-20261215/continuation-500/screenshots/quality-inspections-detail-0-1440.png",
+          "../../UIQA-20261215/continuation-500/screenshots/quality-inspections-detail-0-1280.png",
+          "../../UIQA-20261215/continuation-500/screenshots/quality-inspections-detail-0-390.png",
+          "../../UIQA-20261215/continuation-500/screenshots/purchase-followup-detail-0-1440.png",
+          "../../UIQA-20261215/continuation-500/screenshots/purchase-followup-detail-0-1280.png"
         ],
-        "reason": "已有记录的状态/数量已核对：100−21−20=59，样品 3−1=2；其他记录状态、口径与授权闭环尚未完整覆盖"
+        "reason": "2026-12-15 剩余规范续验。三档核对 QC-8TXV57 在 QC 中心、我的 QC 任务的列表和详情，均为已完成、通过，排期 2026/11/13 09:00，详情责任人为系统管理员；对应采购跟单来源记录同一编号、已完成和实际查验日 2026-11-12。"
       },
       {
         "id": "F02",
@@ -1222,12 +1231,21 @@
         "id": "F01",
         "action": "对照同一记录的首页、列表、详情、提醒",
         "expected": "状态、负责人、截止时间和逾期标签一致；时区与自然日含义明确",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "continuation/detail-consistency.json",
-          "continuation/sample-original-record.json"
+          "continuation/sample-original-record.json",
+          "../../UIQA-20261215/continuation-500/逐项执行台账.md",
+          "../../UIQA-20261215/continuation-500/screenshots/quality-inspections-list-1440.png",
+          "../../UIQA-20261215/continuation-500/screenshots/quality-inspections-list-1280.png",
+          "../../UIQA-20261215/continuation-500/screenshots/quality-inspections-list-390.png",
+          "../../UIQA-20261215/continuation-500/screenshots/quality-inspections-detail-0-1440.png",
+          "../../UIQA-20261215/continuation-500/screenshots/quality-inspections-detail-0-1280.png",
+          "../../UIQA-20261215/continuation-500/screenshots/quality-inspections-detail-0-390.png",
+          "../../UIQA-20261215/continuation-500/screenshots/purchase-followup-detail-0-1440.png",
+          "../../UIQA-20261215/continuation-500/screenshots/purchase-followup-detail-0-1280.png"
         ],
-        "reason": "已有记录的状态/数量已核对：100−21−20=59，样品 3−1=2；其他记录状态、口径与授权闭环尚未完整覆盖"
+        "reason": "2026-12-15 剩余规范续验。三档核对 QC-8TXV57 在 QC 中心、我的 QC 任务的列表和详情，均为已完成、通过，排期 2026/11/13 09:00，详情责任人为系统管理员；对应采购跟单来源记录同一编号、已完成和实际查验日 2026-11-12。"
       },
       {
         "id": "F02",
@@ -1309,13 +1327,22 @@
         "id": "G01",
         "action": "三档视口分别打开并操作同一目标区域",
         "expected": "无整页无意横向溢出；换行有规则；手机单列/多列选择合理，不能只把桌面整体缩小",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "../../UIQA-20261209/table-readonly.json",
           "../../UIQA-20261214/batch-500/逐项执行台账.md",
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261215/continuation-500/逐项执行台账.md",
+          "../../UIQA-20261215/continuation-500/screenshots/quality-tasks-visual-1440.png",
+          "../../UIQA-20261215/continuation-500/screenshots/quality-tasks-visual-1280.png",
+          "../../UIQA-20261215/continuation-500/screenshots/quality-tasks-visual-390.png",
+          "../../UIQA-20261215/continuation-500/screenshots/quality-tasks-detail-0-1440.png",
+          "../../UIQA-20261215/continuation-500/screenshots/quality-tasks-detail-0-1280.png",
+          "../../UIQA-20261215/continuation-500/screenshots/quality-tasks-detail-0-390.png",
+          "../../UIQA-20261215/continuation-500/screenshots/quality-tasks-list-1440.png",
+          "../../UIQA-20261215/continuation-500/screenshots/quality-tasks-list-1280.png"
         ],
-        "reason": "三档已完成列表滚动与整页宽度检查。其余表单、详情与页面状态尚未全部达到该项所需覆盖。",
+        "reason": "2026-12-15 剩余规范续验。三档操作同一列表和已打开的详情或表单，工作区未撑宽整页，区域宽度和表格局部宽度均有测量证据。",
         "verified_scenarios_20261209": {
           "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
           "result": "通过",
@@ -2528,9 +2555,39 @@
         "id": "D05",
         "action": "触发错误后等待toast消失、移焦、补填",
         "expected": "未修正的字段仍有错误；聚焦蓝框不能覆盖错误色；补填后错误正确清除",
-        "result": "未测",
-        "evidence": [],
-        "reason": "未授权真实保存/审批等提交；未以单测代替业务写入验证。只读筛选的其他校验场景仍待补测"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261215/continuation-500/逐项执行台账.md",
+          "../../UIQA-20261215/continuation-500/screenshots/sample-records-required-1440-initial.png",
+          "../../UIQA-20261215/continuation-500/screenshots/sample-records-required-1440-blurred.png",
+          "../../UIQA-20261215/continuation-500/screenshots/sample-records-required-1440-corrected.png",
+          "../../UIQA-20261215/continuation-500/screenshots/sample-records-required-1280-initial.png",
+          "../../UIQA-20261215/continuation-500/screenshots/sample-records-required-1280-blurred.png",
+          "../../UIQA-20261215/continuation-500/screenshots/sample-records-required-1280-corrected.png",
+          "../../UIQA-20261215/continuation-500/screenshots/sample-records-required-390-initial.png",
+          "../../UIQA-20261215/continuation-500/screenshots/sample-records-required-390-blurred.png",
+          "../../UIQA-20261215/continuation-500/复验/复验报告.md",
+          "../../UIQA-20261215/continuation-500/复验/screenshots/sample-records-required-1440-initial.png",
+          "../../UIQA-20261215/continuation-500/复验/screenshots/sample-records-required-1440-blurred.png",
+          "../../UIQA-20261215/continuation-500/复验/screenshots/sample-records-required-1440-refocused.png",
+          "../../UIQA-20261215/continuation-500/复验/screenshots/sample-records-required-1440-corrected.png",
+          "../../UIQA-20261215/continuation-500/复验/screenshots/sample-records-required-1280-initial.png",
+          "../../UIQA-20261215/continuation-500/复验/screenshots/sample-records-required-1280-blurred.png",
+          "../../UIQA-20261215/continuation-500/复验/screenshots/sample-records-required-1280-refocused.png",
+          "../../UIQA-20261215/continuation-500/复验/screenshots/sample-records-required-1280-corrected.png",
+          "../../UIQA-20261215/continuation-500/复验/screenshots/sample-records-required-390-initial.png",
+          "../../UIQA-20261215/continuation-500/复验/screenshots/sample-records-required-390-blurred.png",
+          "../../UIQA-20261215/continuation-500/复验/screenshots/sample-records-required-390-refocused.png",
+          "../../UIQA-20261215/continuation-500/复验/screenshots/sample-records-required-390-corrected.png"
+        ],
+        "reason": "2026-12-15 三档失败点复验。数量为 0 时原生提交拦截生效，字段聚焦后显示就地错误。移开和恢复焦点时文案与 aria-invalid 保留，修正为 1 后清除。退出草稿后原列表记录一致。",
+        "defect_id": "Q1207-66",
+        "defect_retest": {
+          "date": "2026-12-15",
+          "bundle": "index-BarneG1y.js",
+          "result": "通过",
+          "evidence": "../../UIQA-20261215/continuation-500/复验/复验报告.md"
+        }
       },
       {
         "id": "D06",
@@ -2598,9 +2655,19 @@
         "id": "E01",
         "action": "用页面上传入口选择真实测试文件",
         "expected": "实际选择文件并得到上传结果；不能填图片URL或只检查按钮存在来代替上传",
-        "result": "未测",
-        "evidence": [],
-        "reason": "上传、替换、删除、保存链路未获业务写入授权；已存图片的只读查看不替代这些步骤"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261215/continuation-500/逐项执行台账.md",
+          "../../UIQA-20261215/continuation-500/screenshots/sample-test-upload-1440-uploaded.png",
+          "../../UIQA-20261215/continuation-500/screenshots/sample-test-upload-1280-uploaded.png",
+          "../../UIQA-20261215/continuation-500/screenshots/sample-test-upload-390-uploaded.png",
+          "../../UIQA-20261215/continuation-500/screenshots/sample-test-upload-1440-rejected.png",
+          "../../UIQA-20261215/continuation-500/screenshots/sample-test-upload-1280-rejected.png",
+          "../../UIQA-20261215/continuation-500/screenshots/sample-test-upload-390-rejected.png",
+          "../../UIQA-20261215/continuation-500/screenshots/sample-records-list-1440.png",
+          "../../UIQA-20261215/continuation-500/screenshots/sample-records-list-1280.png"
+        ],
+        "reason": "2026-12-15 剩余规范续验。三档在新增样品草稿中用真实文件选择器上传合成 PNG，出现可加载的预览与文件名。草稿已退出。"
       },
       {
         "id": "E02",
@@ -2630,9 +2697,33 @@
         "id": "E05",
         "action": "选择超限/不支持的无害测试文件",
         "expected": "明确拒绝并就地提示；原图保留，表单数据不丢失。不得上传恶意文件或真实敏感资料",
-        "result": "未测",
-        "evidence": [],
-        "reason": "上传、替换、删除、保存链路未获业务写入授权；已存图片的只读查看不替代这些步骤"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261215/continuation-500/逐项执行台账.md",
+          "../../UIQA-20261215/continuation-500/screenshots/sample-test-upload-1440-rejected.png",
+          "../../UIQA-20261215/continuation-500/screenshots/sample-test-upload-1280-rejected.png",
+          "../../UIQA-20261215/continuation-500/screenshots/sample-test-upload-390-rejected.png",
+          "../../UIQA-20261215/continuation-500/screenshots/sample-test-upload-1440-uploaded.png",
+          "../../UIQA-20261215/continuation-500/screenshots/sample-test-upload-1280-uploaded.png",
+          "../../UIQA-20261215/continuation-500/screenshots/sample-test-upload-390-uploaded.png",
+          "../../UIQA-20261215/continuation-500/screenshots/sample-records-list-1440.png",
+          "../../UIQA-20261215/continuation-500/screenshots/sample-records-list-1280.png",
+          "../../UIQA-20261215/continuation-500/复验/复验报告.md",
+          "../../UIQA-20261215/continuation-500/复验/screenshots/sample-file-1440-uploaded.png",
+          "../../UIQA-20261215/continuation-500/复验/screenshots/sample-file-1440-rejected.png",
+          "../../UIQA-20261215/continuation-500/复验/screenshots/sample-file-1280-uploaded.png",
+          "../../UIQA-20261215/continuation-500/复验/screenshots/sample-file-1280-rejected.png",
+          "../../UIQA-20261215/continuation-500/复验/screenshots/sample-file-390-uploaded.png",
+          "../../UIQA-20261215/continuation-500/复验/screenshots/sample-file-390-rejected.png"
+        ],
+        "reason": "2026-12-15 三档失败点复验。通过真实文件选择器上传合成 PNG，再选择纯文本。上传区域显示持续错误及可访问关联，原图片、文件名和草稿说明保留。",
+        "defect_id": "Q1207-67",
+        "defect_retest": {
+          "date": "2026-12-15",
+          "bundle": "index-BarneG1y.js",
+          "result": "通过",
+          "evidence": "../../UIQA-20261215/continuation-500/复验/复验报告.md"
+        }
       },
       {
         "id": "E06",
@@ -2707,12 +2798,38 @@
         "id": "F05",
         "action": "从业务起点走到目标结果（仅授权动作）",
         "expected": "路径有下一步，缺少基础资料时有合理入口；中途取消不会丢失不该丢的内容",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "continuation/detail-consistency.json",
-          "continuation/sample-original-record.json"
+          "continuation/sample-original-record.json",
+          "../../UIQA-20261215/continuation-500/逐项执行台账.md",
+          "../../UIQA-20261215/continuation-500/screenshots/sample-records-query-recovery-1440-flow-search.png",
+          "../../UIQA-20261215/continuation-500/screenshots/sample-records-query-recovery-1440-flow-return.png",
+          "../../UIQA-20261215/continuation-500/screenshots/sample-records-query-recovery-1280-flow-search.png",
+          "../../UIQA-20261215/continuation-500/screenshots/sample-records-query-recovery-1280-flow-return.png",
+          "../../UIQA-20261215/continuation-500/screenshots/sample-records-query-recovery-390-flow-search.png",
+          "../../UIQA-20261215/continuation-500/screenshots/sample-records-query-recovery-390-flow-return.png",
+          "../../UIQA-20261215/continuation-500/screenshots/sample-records-visual-1440.png",
+          "../../UIQA-20261215/continuation-500/screenshots/sample-records-visual-1280.png",
+          "../../UIQA-20261215/continuation-500/复验/复验报告.md",
+          "../../UIQA-20261215/continuation-500/复验/screenshots/sample-records-return-1440-search.png",
+          "../../UIQA-20261215/continuation-500/复验/screenshots/sample-records-return-1440-detail.png",
+          "../../UIQA-20261215/continuation-500/复验/screenshots/sample-records-return-1440-restored.png",
+          "../../UIQA-20261215/continuation-500/复验/screenshots/sample-records-return-1280-search.png",
+          "../../UIQA-20261215/continuation-500/复验/screenshots/sample-records-return-1280-detail.png",
+          "../../UIQA-20261215/continuation-500/复验/screenshots/sample-records-return-1280-restored.png",
+          "../../UIQA-20261215/continuation-500/复验/screenshots/sample-records-return-390-search.png",
+          "../../UIQA-20261215/continuation-500/复验/screenshots/sample-records-return-390-detail.png",
+          "../../UIQA-20261215/continuation-500/复验/screenshots/sample-records-return-390-restored.png"
         ],
-        "reason": "已有记录的状态/数量已核对：100−21−20=59，样品 3−1=2；其他记录状态、口径与授权闭环尚未完整覆盖"
+        "reason": "2026-12-15 三档失败点复验。查询后实际打开原单据，刷新详情后编号与地址稳定。点击返回列表，关键词、URL、首表分页和命中记录保持一致。",
+        "defect_id": "Q1207-65",
+        "defect_retest": {
+          "date": "2026-12-15",
+          "bundle": "index-BarneG1y.js",
+          "result": "通过",
+          "evidence": "../../UIQA-20261215/continuation-500/复验/复验报告.md"
+        }
       },
       {
         "id": "G01",
@@ -3103,12 +3220,21 @@
         "id": "C08",
         "action": "点击不同状态记录的编号/查看入口",
         "expected": "进入正确对象；已完成状态也保留允许的查看入口，不只有空操作列",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "continuation/menu-reverify.json",
-          "continuation/detail-consistency.json"
+          "continuation/detail-consistency.json",
+          "../../UIQA-20261215/continuation-500/逐项执行台账.md",
+          "../../UIQA-20261215/continuation-500/screenshots/sample-requests-detail-0-1440.png",
+          "../../UIQA-20261215/continuation-500/screenshots/sample-requests-detail-0-1280.png",
+          "../../UIQA-20261215/continuation-500/screenshots/sample-requests-detail-0-390.png",
+          "../../UIQA-20261215/continuation-500/screenshots/sample-request-fixture-1440-back.png",
+          "../../UIQA-20261215/continuation-500/screenshots/sample-request-fixture-1280-back.png",
+          "../../UIQA-20261215/continuation-500/screenshots/sample-request-fixture-390-back.png",
+          "../../UIQA-20261215/continuation-500/screenshots/sample-requests-list-1440.png",
+          "../../UIQA-20261215/continuation-500/screenshots/sample-requests-list-1280.png"
         ],
-        "reason": "当前可见记录查看通过；各列表缺少其他状态样本，未创建或改状态补数"
+        "reason": "2026-12-15 剩余规范续验。三档分别打开新保存的草稿和原有已完成样本，列表编号与详情字段一致。两个状态均可通过页面返回列表。"
       },
       {
         "id": "D01",
@@ -3185,9 +3311,39 @@
         "id": "D05",
         "action": "触发错误后等待toast消失、移焦、补填",
         "expected": "未修正的字段仍有错误；聚焦蓝框不能覆盖错误色；补填后错误正确清除",
-        "result": "未测",
-        "evidence": [],
-        "reason": "未授权真实保存/审批等提交；未以单测代替业务写入验证。只读筛选的其他校验场景仍待补测"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261215/continuation-500/逐项执行台账.md",
+          "../../UIQA-20261215/continuation-500/screenshots/sample-requests-required-1440-initial.png",
+          "../../UIQA-20261215/continuation-500/screenshots/sample-requests-required-1440-blurred.png",
+          "../../UIQA-20261215/continuation-500/screenshots/sample-requests-required-1440-corrected.png",
+          "../../UIQA-20261215/continuation-500/screenshots/sample-requests-required-1280-initial.png",
+          "../../UIQA-20261215/continuation-500/screenshots/sample-requests-required-1280-blurred.png",
+          "../../UIQA-20261215/continuation-500/screenshots/sample-requests-required-1280-corrected.png",
+          "../../UIQA-20261215/continuation-500/screenshots/sample-requests-required-390-initial.png",
+          "../../UIQA-20261215/continuation-500/screenshots/sample-requests-required-390-blurred.png",
+          "../../UIQA-20261215/continuation-500/复验/复验报告.md",
+          "../../UIQA-20261215/continuation-500/复验/screenshots/sample-requests-required-1440-initial.png",
+          "../../UIQA-20261215/continuation-500/复验/screenshots/sample-requests-required-1440-blurred.png",
+          "../../UIQA-20261215/continuation-500/复验/screenshots/sample-requests-required-1440-refocused.png",
+          "../../UIQA-20261215/continuation-500/复验/screenshots/sample-requests-required-1440-corrected.png",
+          "../../UIQA-20261215/continuation-500/复验/screenshots/sample-requests-required-1280-initial.png",
+          "../../UIQA-20261215/continuation-500/复验/screenshots/sample-requests-required-1280-blurred.png",
+          "../../UIQA-20261215/continuation-500/复验/screenshots/sample-requests-required-1280-refocused.png",
+          "../../UIQA-20261215/continuation-500/复验/screenshots/sample-requests-required-1280-corrected.png",
+          "../../UIQA-20261215/continuation-500/复验/screenshots/sample-requests-required-390-initial.png",
+          "../../UIQA-20261215/continuation-500/复验/screenshots/sample-requests-required-390-blurred.png",
+          "../../UIQA-20261215/continuation-500/复验/screenshots/sample-requests-required-390-refocused.png",
+          "../../UIQA-20261215/continuation-500/复验/screenshots/sample-requests-required-390-corrected.png"
+        ],
+        "reason": "2026-12-15 三档失败点复验。数量为 0 时原生提交拦截生效，字段聚焦后显示就地错误。移开和恢复焦点时文案与 aria-invalid 保留，修正为 1 后清除。退出草稿后原列表记录一致。",
+        "defect_id": "Q1207-66",
+        "defect_retest": {
+          "date": "2026-12-15",
+          "bundle": "index-BarneG1y.js",
+          "result": "通过",
+          "evidence": "../../UIQA-20261215/continuation-500/复验/复验报告.md"
+        }
       },
       {
         "id": "D06",
@@ -3220,9 +3376,19 @@
         "id": "D08",
         "action": "已授权保存→成功反馈→返回列表→刷新→打开详情",
         "expected": "保存内容正确且持久；记录数变化合理；不能用关闭弹窗或瞬时成功提示单独证明保存成功",
-        "result": "未测",
-        "evidence": [],
-        "reason": "未授权真实保存/审批等提交；未以单测代替业务写入验证。只读筛选的其他校验场景仍待补测"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261215/continuation-500/逐项执行台账.md",
+          "../../UIQA-20261215/continuation-500/screenshots/sample-request-fixture-1440-list.png",
+          "../../UIQA-20261215/continuation-500/screenshots/sample-request-fixture-1280-list.png",
+          "../../UIQA-20261215/continuation-500/screenshots/sample-request-fixture-390-list.png",
+          "../../UIQA-20261215/continuation-500/screenshots/sample-request-fixture-1440-refresh.png",
+          "../../UIQA-20261215/continuation-500/screenshots/sample-request-fixture-1280-refresh.png",
+          "../../UIQA-20261215/continuation-500/screenshots/sample-request-fixture-390-refresh.png",
+          "../../UIQA-20261215/continuation-500/screenshots/sample-requests-create-1440.png",
+          "../../UIQA-20261215/continuation-500/screenshots/sample-requests-create-1280.png"
+        ],
+        "reason": "2026-12-15 剩余规范续验。三档分别保存带验收标识的记录，核对成功反馈与列表增加一条。刷新后从同一编号进入详情，再刷新仍可回读。编号 SR-DJAXRW、SR-DBJZ85、SR-Q93BZZ。"
       },
       {
         "id": "D09",
@@ -3255,41 +3421,91 @@
         "id": "E01",
         "action": "用页面上传入口选择真实测试文件",
         "expected": "实际选择文件并得到上传结果；不能填图片URL或只检查按钮存在来代替上传",
-        "result": "未测",
-        "evidence": [],
-        "reason": "上传、替换、删除、保存链路未获业务写入授权；已存图片的只读查看不替代这些步骤"
+        "result": "不适用",
+        "evidence": [
+          "../../UIQA-20261215/continuation-500/逐项执行台账.md",
+          "../../UIQA-20261215/continuation-500/screenshots/sample-requests-create-1440.png",
+          "../../UIQA-20261215/continuation-500/screenshots/sample-requests-create-1280.png",
+          "../../UIQA-20261215/continuation-500/screenshots/sample-requests-create-390.png",
+          "../../UIQA-20261215/continuation-500/screenshots/sample-requests-detail-0-1440.png",
+          "../../UIQA-20261215/continuation-500/screenshots/sample-requests-detail-0-1280.png",
+          "../../UIQA-20261215/continuation-500/screenshots/sample-requests-detail-0-390.png",
+          "../../UIQA-20261215/continuation-500/screenshots/sample-requests-list-1440.png",
+          "../../UIQA-20261215/continuation-500/screenshots/sample-requests-list-1280.png"
+        ],
+        "reason": "2026-12-15 剩余规范续验。三档核对新建表单和现有单据详情。该单据没有直接上传、替换或多图管理入口。商品图片和文件查看另按对应入口验收。"
       },
       {
         "id": "E02",
         "action": "看预览，再保存并刷新查看",
         "expected": "图片能加载、比例正确、文件名可读；保存后提供缩略图/查看入口，不退化为两列内部长路径",
-        "result": "未测",
-        "evidence": [],
-        "reason": "上传、替换、删除、保存链路未获业务写入授权；已存图片的只读查看不替代这些步骤"
+        "result": "不适用",
+        "evidence": [
+          "../../UIQA-20261215/continuation-500/逐项执行台账.md",
+          "../../UIQA-20261215/continuation-500/screenshots/sample-requests-create-1440.png",
+          "../../UIQA-20261215/continuation-500/screenshots/sample-requests-create-1280.png",
+          "../../UIQA-20261215/continuation-500/screenshots/sample-requests-create-390.png",
+          "../../UIQA-20261215/continuation-500/screenshots/sample-requests-detail-0-1440.png",
+          "../../UIQA-20261215/continuation-500/screenshots/sample-requests-detail-0-1280.png",
+          "../../UIQA-20261215/continuation-500/screenshots/sample-requests-detail-0-390.png",
+          "../../UIQA-20261215/continuation-500/screenshots/sample-requests-list-1440.png",
+          "../../UIQA-20261215/continuation-500/screenshots/sample-requests-list-1280.png"
+        ],
+        "reason": "2026-12-15 剩余规范续验。三档核对新建表单和现有单据详情。该单据没有直接上传、替换或多图管理入口。商品图片和文件查看另按对应入口验收。"
       },
       {
         "id": "E03",
         "action": "点击已有缩略图替换（该产品约定如此时）",
         "expected": "入口可发现；仅替换目标图片，其他图片不丢失；详情页点击图片用于查看，不误触编辑",
-        "result": "未测",
-        "evidence": [],
-        "reason": "上传、替换、删除、保存链路未获业务写入授权；已存图片的只读查看不替代这些步骤"
+        "result": "不适用",
+        "evidence": [
+          "../../UIQA-20261215/continuation-500/逐项执行台账.md",
+          "../../UIQA-20261215/continuation-500/screenshots/sample-requests-create-1440.png",
+          "../../UIQA-20261215/continuation-500/screenshots/sample-requests-create-1280.png",
+          "../../UIQA-20261215/continuation-500/screenshots/sample-requests-create-390.png",
+          "../../UIQA-20261215/continuation-500/screenshots/sample-requests-detail-0-1440.png",
+          "../../UIQA-20261215/continuation-500/screenshots/sample-requests-detail-0-1280.png",
+          "../../UIQA-20261215/continuation-500/screenshots/sample-requests-detail-0-390.png",
+          "../../UIQA-20261215/continuation-500/screenshots/sample-requests-list-1440.png",
+          "../../UIQA-20261215/continuation-500/screenshots/sample-requests-list-1280.png"
+        ],
+        "reason": "2026-12-15 剩余规范续验。三档核对新建表单和现有单据详情。该单据没有直接上传、替换或多图管理入口。商品图片和文件查看另按对应入口验收。"
       },
       {
         "id": "E04",
         "action": "多选添加、删除、主图与顺序（功能存在时）",
         "expected": "数量正确、添加入口持续可用，删除作用于目标图；主图规则明确，保存刷新后状态保留",
-        "result": "未测",
-        "evidence": [],
-        "reason": "上传、替换、删除、保存链路未获业务写入授权；已存图片的只读查看不替代这些步骤"
+        "result": "不适用",
+        "evidence": [
+          "../../UIQA-20261215/continuation-500/逐项执行台账.md",
+          "../../UIQA-20261215/continuation-500/screenshots/sample-requests-create-1440.png",
+          "../../UIQA-20261215/continuation-500/screenshots/sample-requests-create-1280.png",
+          "../../UIQA-20261215/continuation-500/screenshots/sample-requests-create-390.png",
+          "../../UIQA-20261215/continuation-500/screenshots/sample-requests-detail-0-1440.png",
+          "../../UIQA-20261215/continuation-500/screenshots/sample-requests-detail-0-1280.png",
+          "../../UIQA-20261215/continuation-500/screenshots/sample-requests-detail-0-390.png",
+          "../../UIQA-20261215/continuation-500/screenshots/sample-requests-list-1440.png",
+          "../../UIQA-20261215/continuation-500/screenshots/sample-requests-list-1280.png"
+        ],
+        "reason": "2026-12-15 剩余规范续验。三档核对新建表单和现有单据详情。该单据没有直接上传、替换或多图管理入口。商品图片和文件查看另按对应入口验收。"
       },
       {
         "id": "E05",
         "action": "选择超限/不支持的无害测试文件",
         "expected": "明确拒绝并就地提示；原图保留，表单数据不丢失。不得上传恶意文件或真实敏感资料",
-        "result": "未测",
-        "evidence": [],
-        "reason": "上传、替换、删除、保存链路未获业务写入授权；已存图片的只读查看不替代这些步骤"
+        "result": "不适用",
+        "evidence": [
+          "../../UIQA-20261215/continuation-500/逐项执行台账.md",
+          "../../UIQA-20261215/continuation-500/screenshots/sample-requests-create-1440.png",
+          "../../UIQA-20261215/continuation-500/screenshots/sample-requests-create-1280.png",
+          "../../UIQA-20261215/continuation-500/screenshots/sample-requests-create-390.png",
+          "../../UIQA-20261215/continuation-500/screenshots/sample-requests-detail-0-1440.png",
+          "../../UIQA-20261215/continuation-500/screenshots/sample-requests-detail-0-1280.png",
+          "../../UIQA-20261215/continuation-500/screenshots/sample-requests-detail-0-390.png",
+          "../../UIQA-20261215/continuation-500/screenshots/sample-requests-list-1440.png",
+          "../../UIQA-20261215/continuation-500/screenshots/sample-requests-list-1280.png"
+        ],
+        "reason": "2026-12-15 剩余规范续验。三档核对新建表单和现有单据详情。该单据没有直接上传、替换或多图管理入口。商品图片和文件查看另按对应入口验收。"
       },
       {
         "id": "E06",
@@ -3351,12 +3567,38 @@
         "id": "F05",
         "action": "从业务起点走到目标结果（仅授权动作）",
         "expected": "路径有下一步，缺少基础资料时有合理入口；中途取消不会丢失不该丢的内容",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "continuation/detail-consistency.json",
-          "continuation/sample-original-record.json"
+          "continuation/sample-original-record.json",
+          "../../UIQA-20261215/continuation-500/逐项执行台账.md",
+          "../../UIQA-20261215/continuation-500/screenshots/sample-requests-query-recovery-1440-flow-search.png",
+          "../../UIQA-20261215/continuation-500/screenshots/sample-requests-query-recovery-1440-flow-return.png",
+          "../../UIQA-20261215/continuation-500/screenshots/sample-requests-query-recovery-1280-flow-search.png",
+          "../../UIQA-20261215/continuation-500/screenshots/sample-requests-query-recovery-1280-flow-return.png",
+          "../../UIQA-20261215/continuation-500/screenshots/sample-requests-query-recovery-390-flow-search.png",
+          "../../UIQA-20261215/continuation-500/screenshots/sample-requests-query-recovery-390-flow-return.png",
+          "../../UIQA-20261215/continuation-500/screenshots/sample-requests-list-1440.png",
+          "../../UIQA-20261215/continuation-500/screenshots/sample-requests-list-1280.png",
+          "../../UIQA-20261215/continuation-500/复验/复验报告.md",
+          "../../UIQA-20261215/continuation-500/复验/screenshots/sample-requests-return-1440-search.png",
+          "../../UIQA-20261215/continuation-500/复验/screenshots/sample-requests-return-1440-detail.png",
+          "../../UIQA-20261215/continuation-500/复验/screenshots/sample-requests-return-1440-restored.png",
+          "../../UIQA-20261215/continuation-500/复验/screenshots/sample-requests-return-1280-search.png",
+          "../../UIQA-20261215/continuation-500/复验/screenshots/sample-requests-return-1280-detail.png",
+          "../../UIQA-20261215/continuation-500/复验/screenshots/sample-requests-return-1280-restored.png",
+          "../../UIQA-20261215/continuation-500/复验/screenshots/sample-requests-return-390-search.png",
+          "../../UIQA-20261215/continuation-500/复验/screenshots/sample-requests-return-390-detail.png",
+          "../../UIQA-20261215/continuation-500/复验/screenshots/sample-requests-return-390-restored.png"
         ],
-        "reason": "已有记录的状态/数量已核对：100−21−20=59，样品 3−1=2；其他记录状态、口径与授权闭环尚未完整覆盖"
+        "reason": "2026-12-15 三档失败点复验。查询后实际打开原单据，刷新详情后编号与地址稳定。点击返回列表，关键词、URL、首表分页和命中记录保持一致。",
+        "defect_id": "Q1207-65",
+        "defect_retest": {
+          "date": "2026-12-15",
+          "bundle": "index-BarneG1y.js",
+          "result": "通过",
+          "evidence": "../../UIQA-20261215/continuation-500/复验/复验报告.md"
+        }
       },
       {
         "id": "G01",
@@ -3843,9 +4085,39 @@
         "id": "D05",
         "action": "触发错误后等待toast消失、移焦、补填",
         "expected": "未修正的字段仍有错误；聚焦蓝框不能覆盖错误色；补填后错误正确清除",
-        "result": "未测",
-        "evidence": [],
-        "reason": "未授权真实保存/审批等提交；未以单测代替业务写入验证。只读筛选的其他校验场景仍待补测"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261215/continuation-500/逐项执行台账.md",
+          "../../UIQA-20261215/continuation-500/screenshots/sample-deliveries-required-1440-initial.png",
+          "../../UIQA-20261215/continuation-500/screenshots/sample-deliveries-required-1440-blurred.png",
+          "../../UIQA-20261215/continuation-500/screenshots/sample-deliveries-required-1440-corrected.png",
+          "../../UIQA-20261215/continuation-500/screenshots/sample-deliveries-required-1280-initial.png",
+          "../../UIQA-20261215/continuation-500/screenshots/sample-deliveries-required-1280-blurred.png",
+          "../../UIQA-20261215/continuation-500/screenshots/sample-deliveries-required-1280-corrected.png",
+          "../../UIQA-20261215/continuation-500/screenshots/sample-deliveries-required-390-guard.png",
+          "../../UIQA-20261215/continuation-500/screenshots/sample-deliveries-create-1440.png",
+          "../../UIQA-20261215/continuation-500/复验/复验报告.md",
+          "../../UIQA-20261215/continuation-500/复验/screenshots/sample-deliveries-required-1440-initial.png",
+          "../../UIQA-20261215/continuation-500/复验/screenshots/sample-deliveries-required-1440-blurred.png",
+          "../../UIQA-20261215/continuation-500/复验/screenshots/sample-deliveries-required-1440-refocused.png",
+          "../../UIQA-20261215/continuation-500/复验/screenshots/sample-deliveries-required-1440-corrected.png",
+          "../../UIQA-20261215/continuation-500/复验/screenshots/sample-deliveries-required-1280-initial.png",
+          "../../UIQA-20261215/continuation-500/复验/screenshots/sample-deliveries-required-1280-blurred.png",
+          "../../UIQA-20261215/continuation-500/复验/screenshots/sample-deliveries-required-1280-refocused.png",
+          "../../UIQA-20261215/continuation-500/复验/screenshots/sample-deliveries-required-1280-corrected.png",
+          "../../UIQA-20261215/continuation-500/复验/screenshots/sample-deliveries-required-390-initial.png",
+          "../../UIQA-20261215/continuation-500/复验/screenshots/sample-deliveries-required-390-blurred.png",
+          "../../UIQA-20261215/continuation-500/复验/screenshots/sample-deliveries-required-390-refocused.png",
+          "../../UIQA-20261215/continuation-500/复验/screenshots/sample-deliveries-required-390-corrected.png"
+        ],
+        "reason": "2026-12-15 三档失败点复验。数量为 0 时原生提交拦截生效，字段聚焦后显示就地错误。移开和恢复焦点时文案与 aria-invalid 保留，修正为 1 后清除。退出草稿后原列表记录一致。",
+        "defect_id": "Q1207-66",
+        "defect_retest": {
+          "date": "2026-12-15",
+          "bundle": "index-BarneG1y.js",
+          "result": "通过",
+          "evidence": "../../UIQA-20261215/continuation-500/复验/复验报告.md"
+        }
       },
       {
         "id": "D06",
@@ -4732,12 +5004,21 @@
         "id": "F05",
         "action": "从业务起点走到目标结果（仅授权动作）",
         "expected": "路径有下一步，缺少基础资料时有合理入口；中途取消不会丢失不该丢的内容",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "continuation/detail-consistency.json",
-          "continuation/sample-original-record.json"
+          "continuation/sample-original-record.json",
+          "../../UIQA-20261215/continuation-500/逐项执行台账.md",
+          "../../UIQA-20261215/continuation-500/screenshots/warehouse-inbound-orders-query-recovery-1440-flow-search.png",
+          "../../UIQA-20261215/continuation-500/screenshots/warehouse-inbound-orders-query-recovery-1280-flow-search.png",
+          "../../UIQA-20261215/continuation-500/screenshots/warehouse-inbound-orders-query-recovery-390-flow-search.png",
+          "../../UIQA-20261215/continuation-500/screenshots/warehouse-inbound-orders-query-recovery-1440-flow-detail.png",
+          "../../UIQA-20261215/continuation-500/screenshots/warehouse-inbound-orders-query-recovery-1280-flow-detail.png",
+          "../../UIQA-20261215/continuation-500/screenshots/warehouse-inbound-orders-query-recovery-390-flow-detail.png",
+          "../../UIQA-20261215/continuation-500/screenshots/warehouse-inbound-orders-query-recovery-1440-flow-return.png",
+          "../../UIQA-20261215/continuation-500/screenshots/warehouse-inbound-orders-query-recovery-1280-flow-return.png"
         ],
-        "reason": "已有记录的状态/数量已核对：100−21−20=59，样品 3−1=2；其他记录状态、口径与授权闭环尚未完整覆盖"
+        "reason": "2026-12-15 剩余规范续验。三档按业务编号 XP-IN-MVU9CU 找到同一记录，沿页面入口打开详情核对编号，返回后原查询条件与命中行保持。"
       },
       {
         "id": "G01",
@@ -6999,12 +7280,38 @@
         "id": "F05",
         "action": "从业务起点走到目标结果（仅授权动作）",
         "expected": "路径有下一步，缺少基础资料时有合理入口；中途取消不会丢失不该丢的内容",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "continuation/detail-consistency.json",
-          "continuation/sample-original-record.json"
+          "continuation/sample-original-record.json",
+          "../../UIQA-20261215/continuation-500/逐项执行台账.md",
+          "../../UIQA-20261215/continuation-500/screenshots/warehouse-outbound-orders-query-recovery-1440-flow-search.png",
+          "../../UIQA-20261215/continuation-500/screenshots/warehouse-outbound-orders-query-recovery-1440-flow-return.png",
+          "../../UIQA-20261215/continuation-500/screenshots/warehouse-outbound-orders-query-recovery-1280-flow-search.png",
+          "../../UIQA-20261215/continuation-500/screenshots/warehouse-outbound-orders-query-recovery-1280-flow-return.png",
+          "../../UIQA-20261215/continuation-500/screenshots/warehouse-outbound-orders-query-recovery-390-flow-search.png",
+          "../../UIQA-20261215/continuation-500/screenshots/warehouse-outbound-orders-query-recovery-390-flow-return.png",
+          "../../UIQA-20261215/continuation-500/screenshots/warehouse-outbound-orders-list-1440.png",
+          "../../UIQA-20261215/continuation-500/screenshots/warehouse-outbound-orders-list-1280.png",
+          "../../UIQA-20261215/continuation-500/复验/复验报告.md",
+          "../../UIQA-20261215/continuation-500/复验/screenshots/warehouse-outbound-orders-return-1440-search.png",
+          "../../UIQA-20261215/continuation-500/复验/screenshots/warehouse-outbound-orders-return-1440-detail.png",
+          "../../UIQA-20261215/continuation-500/复验/screenshots/warehouse-outbound-orders-return-1440-restored.png",
+          "../../UIQA-20261215/continuation-500/复验/screenshots/warehouse-outbound-orders-return-1280-search.png",
+          "../../UIQA-20261215/continuation-500/复验/screenshots/warehouse-outbound-orders-return-1280-detail.png",
+          "../../UIQA-20261215/continuation-500/复验/screenshots/warehouse-outbound-orders-return-1280-restored.png",
+          "../../UIQA-20261215/continuation-500/复验/screenshots/warehouse-outbound-orders-return-390-search.png",
+          "../../UIQA-20261215/continuation-500/复验/screenshots/warehouse-outbound-orders-return-390-detail.png",
+          "../../UIQA-20261215/continuation-500/复验/screenshots/warehouse-outbound-orders-return-390-restored.png"
         ],
-        "reason": "已有记录的状态/数量已核对：100−21−20=59，样品 3−1=2；其他记录状态、口径与授权闭环尚未完整覆盖"
+        "reason": "2026-12-15 三档失败点复验。查询后实际打开原单据，刷新详情后编号与地址稳定。点击返回列表，关键词、URL、首表分页和命中记录保持一致。",
+        "defect_id": "Q1207-65",
+        "defect_retest": {
+          "date": "2026-12-15",
+          "bundle": "index-BarneG1y.js",
+          "result": "通过",
+          "evidence": "../../UIQA-20261215/continuation-500/复验/复验报告.md"
+        }
       },
       {
         "id": "G01",

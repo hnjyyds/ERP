@@ -1,0 +1,2726 @@
+[
+  {
+    "route": "/sales/quotations",
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-BarneG1y.js",
+    "guard": "range",
+    "before": [
+      "2c7e5e98-e4f4-497a-be6e-d2dc14ad65be",
+      "594826eb-ea2e-42ac-8f79-960b01b384b9",
+      "1782e9f4-e626-47a6-adef-298c479bf06b",
+      "ccdbe6c2-efee-40ca-be09-fc4ee1092365"
+    ],
+    "pre": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[10]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[7]/label[1]/input[1]",
+      "marker": null,
+      "name": "数量",
+      "type": "number",
+      "value": "0",
+      "native": true,
+      "validationMessage": "值必须大于或等于 0.0001。",
+      "invalid": null,
+      "focus": true,
+      "active": "_r_t_",
+      "description": [],
+      "local": [],
+      "errors": [],
+      "alerts": [],
+      "star": false,
+      "border": "rgb(223, 227, 232)"
+    },
+    "trigger": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[10]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[7]/label[1]/input[1]",
+      "marker": null,
+      "name": "数量 值必须大于或等于 0.0001。",
+      "type": "number",
+      "value": "0",
+      "native": true,
+      "validationMessage": "值必须大于或等于 0.0001。",
+      "invalid": "true",
+      "focus": true,
+      "active": "_r_t_",
+      "description": [
+        "值必须大于或等于 0.0001。"
+      ],
+      "local": [
+        "值必须大于或等于 0.0001。"
+      ],
+      "errors": [
+        "数量 值必须大于或等于 0.0001。"
+      ],
+      "alerts": [
+        "值必须大于或等于 0.0001。"
+      ],
+      "star": false,
+      "border": "rgb(196, 61, 75)"
+    },
+    "initialShot": "screenshots/sales-quotations-required-1440-initial.png",
+    "blurred": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[10]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[7]/label[1]/input[1]",
+      "marker": null,
+      "name": "数量 值必须大于或等于 0.0001。",
+      "type": "number",
+      "value": "0",
+      "native": true,
+      "validationMessage": "值必须大于或等于 0.0001。",
+      "invalid": "true",
+      "focus": false,
+      "active": "button",
+      "description": [
+        "值必须大于或等于 0.0001。"
+      ],
+      "local": [
+        "值必须大于或等于 0.0001。"
+      ],
+      "errors": [
+        "数量 值必须大于或等于 0.0001。"
+      ],
+      "alerts": [
+        "值必须大于或等于 0.0001。"
+      ],
+      "star": false,
+      "border": "rgb(196, 61, 75)"
+    },
+    "blurredShot": "screenshots/sales-quotations-required-1440-blurred.png",
+    "refocused": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[10]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[7]/label[1]/input[1]",
+      "marker": null,
+      "name": "数量 值必须大于或等于 0.0001。",
+      "type": "number",
+      "value": "0",
+      "native": true,
+      "validationMessage": "值必须大于或等于 0.0001。",
+      "invalid": "true",
+      "focus": true,
+      "active": "_r_t_",
+      "description": [
+        "值必须大于或等于 0.0001。"
+      ],
+      "local": [
+        "值必须大于或等于 0.0001。"
+      ],
+      "errors": [
+        "数量 值必须大于或等于 0.0001。"
+      ],
+      "alerts": [
+        "值必须大于或等于 0.0001。"
+      ],
+      "star": false,
+      "border": "rgb(196, 61, 75)"
+    },
+    "refocusedShot": "screenshots/sales-quotations-required-1440-refocused.png",
+    "corrected": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[10]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[7]/label[1]/input[1]",
+      "marker": null,
+      "name": "数量",
+      "type": "number",
+      "value": "1",
+      "native": false,
+      "validationMessage": "",
+      "invalid": null,
+      "focus": true,
+      "active": "_r_t_",
+      "description": [],
+      "local": [],
+      "errors": [],
+      "alerts": [],
+      "star": false,
+      "border": "rgb(223, 227, 232)"
+    },
+    "correctedShot": "screenshots/sales-quotations-required-1440-corrected.png",
+    "after": [
+      "2c7e5e98-e4f4-497a-be6e-d2dc14ad65be",
+      "594826eb-ea2e-42ac-8f79-960b01b384b9",
+      "1782e9f4-e626-47a6-adef-298c479bf06b",
+      "ccdbe6c2-efee-40ca-be09-fc4ee1092365"
+    ],
+    "passed": true
+  },
+  {
+    "route": "/sales/quotations",
+    "view": [
+      1280,
+      720
+    ],
+    "build": "index-BarneG1y.js",
+    "guard": "range",
+    "before": [
+      "2c7e5e98-e4f4-497a-be6e-d2dc14ad65be",
+      "594826eb-ea2e-42ac-8f79-960b01b384b9",
+      "1782e9f4-e626-47a6-adef-298c479bf06b",
+      "ccdbe6c2-efee-40ca-be09-fc4ee1092365"
+    ],
+    "pre": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[10]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[7]/label[1]/input[1]",
+      "marker": null,
+      "name": "数量",
+      "type": "number",
+      "value": "0",
+      "native": true,
+      "validationMessage": "值必须大于或等于 0.0001。",
+      "invalid": null,
+      "focus": true,
+      "active": "_r_17_",
+      "description": [],
+      "local": [],
+      "errors": [],
+      "alerts": [],
+      "star": false,
+      "border": "rgb(223, 227, 232)"
+    },
+    "trigger": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[10]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[7]/label[1]/input[1]",
+      "marker": null,
+      "name": "数量 值必须大于或等于 0.0001。",
+      "type": "number",
+      "value": "0",
+      "native": true,
+      "validationMessage": "值必须大于或等于 0.0001。",
+      "invalid": "true",
+      "focus": true,
+      "active": "_r_17_",
+      "description": [
+        "值必须大于或等于 0.0001。"
+      ],
+      "local": [
+        "值必须大于或等于 0.0001。"
+      ],
+      "errors": [
+        "数量 值必须大于或等于 0.0001。"
+      ],
+      "alerts": [
+        "值必须大于或等于 0.0001。"
+      ],
+      "star": false,
+      "border": "rgb(196, 61, 75)"
+    },
+    "initialShot": "screenshots/sales-quotations-required-1280-initial.png",
+    "blurred": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[10]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[7]/label[1]/input[1]",
+      "marker": null,
+      "name": "数量 值必须大于或等于 0.0001。",
+      "type": "number",
+      "value": "0",
+      "native": true,
+      "validationMessage": "值必须大于或等于 0.0001。",
+      "invalid": "true",
+      "focus": false,
+      "active": "button",
+      "description": [
+        "值必须大于或等于 0.0001。"
+      ],
+      "local": [
+        "值必须大于或等于 0.0001。"
+      ],
+      "errors": [
+        "数量 值必须大于或等于 0.0001。"
+      ],
+      "alerts": [
+        "值必须大于或等于 0.0001。"
+      ],
+      "star": false,
+      "border": "rgb(196, 61, 75)"
+    },
+    "blurredShot": "screenshots/sales-quotations-required-1280-blurred.png",
+    "refocused": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[10]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[7]/label[1]/input[1]",
+      "marker": null,
+      "name": "数量 值必须大于或等于 0.0001。",
+      "type": "number",
+      "value": "0",
+      "native": true,
+      "validationMessage": "值必须大于或等于 0.0001。",
+      "invalid": "true",
+      "focus": true,
+      "active": "_r_17_",
+      "description": [
+        "值必须大于或等于 0.0001。"
+      ],
+      "local": [
+        "值必须大于或等于 0.0001。"
+      ],
+      "errors": [
+        "数量 值必须大于或等于 0.0001。"
+      ],
+      "alerts": [
+        "值必须大于或等于 0.0001。"
+      ],
+      "star": false,
+      "border": "rgb(196, 61, 75)"
+    },
+    "refocusedShot": "screenshots/sales-quotations-required-1280-refocused.png",
+    "corrected": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[10]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[7]/label[1]/input[1]",
+      "marker": null,
+      "name": "数量",
+      "type": "number",
+      "value": "1",
+      "native": false,
+      "validationMessage": "",
+      "invalid": null,
+      "focus": true,
+      "active": "_r_17_",
+      "description": [],
+      "local": [],
+      "errors": [],
+      "alerts": [],
+      "star": false,
+      "border": "rgb(223, 227, 232)"
+    },
+    "correctedShot": "screenshots/sales-quotations-required-1280-corrected.png",
+    "after": [
+      "2c7e5e98-e4f4-497a-be6e-d2dc14ad65be",
+      "594826eb-ea2e-42ac-8f79-960b01b384b9",
+      "1782e9f4-e626-47a6-adef-298c479bf06b",
+      "ccdbe6c2-efee-40ca-be09-fc4ee1092365"
+    ],
+    "passed": true
+  },
+  {
+    "route": "/sales/quotations",
+    "view": [
+      390,
+      844
+    ],
+    "build": "index-BarneG1y.js",
+    "guard": "range",
+    "before": [
+      "2c7e5e98-e4f4-497a-be6e-d2dc14ad65be",
+      "594826eb-ea2e-42ac-8f79-960b01b384b9",
+      "1782e9f4-e626-47a6-adef-298c479bf06b",
+      "ccdbe6c2-efee-40ca-be09-fc4ee1092365"
+    ],
+    "pre": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[10]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[7]/label[1]/input[1]",
+      "marker": null,
+      "name": "数量",
+      "type": "number",
+      "value": "0",
+      "native": true,
+      "validationMessage": "值必须大于或等于 0.0001。",
+      "invalid": null,
+      "focus": true,
+      "active": "_r_1h_",
+      "description": [],
+      "local": [],
+      "errors": [],
+      "alerts": [],
+      "star": false,
+      "border": "rgb(223, 227, 232)"
+    },
+    "trigger": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[10]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[7]/label[1]/input[1]",
+      "marker": null,
+      "name": "数量 值必须大于或等于 0.0001。",
+      "type": "number",
+      "value": "0",
+      "native": true,
+      "validationMessage": "值必须大于或等于 0.0001。",
+      "invalid": "true",
+      "focus": true,
+      "active": "_r_1h_",
+      "description": [
+        "值必须大于或等于 0.0001。"
+      ],
+      "local": [
+        "值必须大于或等于 0.0001。"
+      ],
+      "errors": [
+        "数量 值必须大于或等于 0.0001。"
+      ],
+      "alerts": [
+        "值必须大于或等于 0.0001。"
+      ],
+      "star": false,
+      "border": "rgb(196, 61, 75)"
+    },
+    "initialShot": "screenshots/sales-quotations-required-390-initial.png",
+    "blurred": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[10]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[7]/label[1]/input[1]",
+      "marker": null,
+      "name": "数量 值必须大于或等于 0.0001。",
+      "type": "number",
+      "value": "0",
+      "native": true,
+      "validationMessage": "值必须大于或等于 0.0001。",
+      "invalid": "true",
+      "focus": false,
+      "active": "button",
+      "description": [
+        "值必须大于或等于 0.0001。"
+      ],
+      "local": [
+        "值必须大于或等于 0.0001。"
+      ],
+      "errors": [
+        "数量 值必须大于或等于 0.0001。"
+      ],
+      "alerts": [
+        "值必须大于或等于 0.0001。"
+      ],
+      "star": false,
+      "border": "rgb(196, 61, 75)"
+    },
+    "blurredShot": "screenshots/sales-quotations-required-390-blurred.png",
+    "refocused": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[10]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[7]/label[1]/input[1]",
+      "marker": null,
+      "name": "数量 值必须大于或等于 0.0001。",
+      "type": "number",
+      "value": "0",
+      "native": true,
+      "validationMessage": "值必须大于或等于 0.0001。",
+      "invalid": "true",
+      "focus": true,
+      "active": "_r_1h_",
+      "description": [
+        "值必须大于或等于 0.0001。"
+      ],
+      "local": [
+        "值必须大于或等于 0.0001。"
+      ],
+      "errors": [
+        "数量 值必须大于或等于 0.0001。"
+      ],
+      "alerts": [
+        "值必须大于或等于 0.0001。"
+      ],
+      "star": false,
+      "border": "rgb(196, 61, 75)"
+    },
+    "refocusedShot": "screenshots/sales-quotations-required-390-refocused.png",
+    "corrected": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[10]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[7]/label[1]/input[1]",
+      "marker": null,
+      "name": "数量",
+      "type": "number",
+      "value": "1",
+      "native": false,
+      "validationMessage": "",
+      "invalid": null,
+      "focus": true,
+      "active": "_r_1h_",
+      "description": [],
+      "local": [],
+      "errors": [],
+      "alerts": [],
+      "star": false,
+      "border": "rgb(223, 227, 232)"
+    },
+    "correctedShot": "screenshots/sales-quotations-required-390-corrected.png",
+    "after": [
+      "2c7e5e98-e4f4-497a-be6e-d2dc14ad65be",
+      "594826eb-ea2e-42ac-8f79-960b01b384b9",
+      "1782e9f4-e626-47a6-adef-298c479bf06b",
+      "ccdbe6c2-efee-40ca-be09-fc4ee1092365"
+    ],
+    "passed": true
+  },
+  {
+    "route": "/sales/shipments",
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-BarneG1y.js",
+    "guard": "range",
+    "before": [
+      "d6fc976b-09f5-41e4-a3b3-7aba1f636621"
+    ],
+    "pre": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[10]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[4]/label[2]/input[1]",
+      "marker": null,
+      "name": "合同 A 出货数量",
+      "type": "number",
+      "value": "0",
+      "native": true,
+      "validationMessage": "值必须大于或等于 0.0001。",
+      "invalid": null,
+      "focus": true,
+      "active": "_r_27_",
+      "description": [],
+      "local": [],
+      "errors": [],
+      "alerts": [],
+      "star": false,
+      "border": "rgb(223, 227, 232)"
+    },
+    "trigger": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[10]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[4]/label[2]/input[1]",
+      "marker": null,
+      "name": "合同 A 出货数量 值必须大于或等于 0.0001。",
+      "type": "number",
+      "value": "0",
+      "native": true,
+      "validationMessage": "值必须大于或等于 0.0001。",
+      "invalid": "true",
+      "focus": true,
+      "active": "_r_27_",
+      "description": [
+        "值必须大于或等于 0.0001。"
+      ],
+      "local": [
+        "值必须大于或等于 0.0001。"
+      ],
+      "errors": [
+        "合同 A 出货数量 值必须大于或等于 0.0001。"
+      ],
+      "alerts": [
+        "值必须大于或等于 0.0001。"
+      ],
+      "star": false,
+      "border": "rgb(196, 61, 75)"
+    },
+    "initialShot": "screenshots/sales-shipments-required-1440-initial.png",
+    "blurred": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[10]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[4]/label[2]/input[1]",
+      "marker": null,
+      "name": "合同 A 出货数量 值必须大于或等于 0.0001。",
+      "type": "number",
+      "value": "0",
+      "native": true,
+      "validationMessage": "值必须大于或等于 0.0001。",
+      "invalid": "true",
+      "focus": false,
+      "active": "button",
+      "description": [
+        "值必须大于或等于 0.0001。"
+      ],
+      "local": [
+        "值必须大于或等于 0.0001。"
+      ],
+      "errors": [
+        "合同 A 出货数量 值必须大于或等于 0.0001。"
+      ],
+      "alerts": [
+        "值必须大于或等于 0.0001。"
+      ],
+      "star": false,
+      "border": "rgb(196, 61, 75)"
+    },
+    "blurredShot": "screenshots/sales-shipments-required-1440-blurred.png",
+    "refocused": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[10]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[4]/label[2]/input[1]",
+      "marker": null,
+      "name": "合同 A 出货数量 值必须大于或等于 0.0001。",
+      "type": "number",
+      "value": "0",
+      "native": true,
+      "validationMessage": "值必须大于或等于 0.0001。",
+      "invalid": "true",
+      "focus": true,
+      "active": "_r_27_",
+      "description": [
+        "值必须大于或等于 0.0001。"
+      ],
+      "local": [
+        "值必须大于或等于 0.0001。"
+      ],
+      "errors": [
+        "合同 A 出货数量 值必须大于或等于 0.0001。"
+      ],
+      "alerts": [
+        "值必须大于或等于 0.0001。"
+      ],
+      "star": false,
+      "border": "rgb(196, 61, 75)"
+    },
+    "refocusedShot": "screenshots/sales-shipments-required-1440-refocused.png",
+    "corrected": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[10]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[4]/label[2]/input[1]",
+      "marker": null,
+      "name": "合同 A 出货数量",
+      "type": "number",
+      "value": "1",
+      "native": false,
+      "validationMessage": "",
+      "invalid": null,
+      "focus": true,
+      "active": "_r_27_",
+      "description": [],
+      "local": [],
+      "errors": [],
+      "alerts": [],
+      "star": false,
+      "border": "rgb(223, 227, 232)"
+    },
+    "correctedShot": "screenshots/sales-shipments-required-1440-corrected.png",
+    "after": [
+      "d6fc976b-09f5-41e4-a3b3-7aba1f636621"
+    ],
+    "passed": true
+  },
+  {
+    "route": "/sales/shipments",
+    "view": [
+      1280,
+      720
+    ],
+    "build": "index-BarneG1y.js",
+    "guard": "range",
+    "before": [
+      "d6fc976b-09f5-41e4-a3b3-7aba1f636621"
+    ],
+    "pre": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[10]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[4]/label[2]/input[1]",
+      "marker": null,
+      "name": "合同 A 出货数量",
+      "type": "number",
+      "value": "0",
+      "native": true,
+      "validationMessage": "值必须大于或等于 0.0001。",
+      "invalid": null,
+      "focus": true,
+      "active": "_r_2i_",
+      "description": [],
+      "local": [],
+      "errors": [],
+      "alerts": [],
+      "star": false,
+      "border": "rgb(223, 227, 232)"
+    },
+    "trigger": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[10]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[4]/label[2]/input[1]",
+      "marker": null,
+      "name": "合同 A 出货数量 值必须大于或等于 0.0001。",
+      "type": "number",
+      "value": "0",
+      "native": true,
+      "validationMessage": "值必须大于或等于 0.0001。",
+      "invalid": "true",
+      "focus": true,
+      "active": "_r_2i_",
+      "description": [
+        "值必须大于或等于 0.0001。"
+      ],
+      "local": [
+        "值必须大于或等于 0.0001。"
+      ],
+      "errors": [
+        "合同 A 出货数量 值必须大于或等于 0.0001。"
+      ],
+      "alerts": [
+        "值必须大于或等于 0.0001。"
+      ],
+      "star": false,
+      "border": "rgb(196, 61, 75)"
+    },
+    "initialShot": "screenshots/sales-shipments-required-1280-initial.png",
+    "blurred": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[10]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[4]/label[2]/input[1]",
+      "marker": null,
+      "name": "合同 A 出货数量 值必须大于或等于 0.0001。",
+      "type": "number",
+      "value": "0",
+      "native": true,
+      "validationMessage": "值必须大于或等于 0.0001。",
+      "invalid": "true",
+      "focus": false,
+      "active": "button",
+      "description": [
+        "值必须大于或等于 0.0001。"
+      ],
+      "local": [
+        "值必须大于或等于 0.0001。"
+      ],
+      "errors": [
+        "合同 A 出货数量 值必须大于或等于 0.0001。"
+      ],
+      "alerts": [
+        "值必须大于或等于 0.0001。"
+      ],
+      "star": false,
+      "border": "rgb(196, 61, 75)"
+    },
+    "blurredShot": "screenshots/sales-shipments-required-1280-blurred.png",
+    "refocused": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[10]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[4]/label[2]/input[1]",
+      "marker": null,
+      "name": "合同 A 出货数量 值必须大于或等于 0.0001。",
+      "type": "number",
+      "value": "0",
+      "native": true,
+      "validationMessage": "值必须大于或等于 0.0001。",
+      "invalid": "true",
+      "focus": true,
+      "active": "_r_2i_",
+      "description": [
+        "值必须大于或等于 0.0001。"
+      ],
+      "local": [
+        "值必须大于或等于 0.0001。"
+      ],
+      "errors": [
+        "合同 A 出货数量 值必须大于或等于 0.0001。"
+      ],
+      "alerts": [
+        "值必须大于或等于 0.0001。"
+      ],
+      "star": false,
+      "border": "rgb(196, 61, 75)"
+    },
+    "refocusedShot": "screenshots/sales-shipments-required-1280-refocused.png",
+    "corrected": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[10]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[4]/label[2]/input[1]",
+      "marker": null,
+      "name": "合同 A 出货数量",
+      "type": "number",
+      "value": "1",
+      "native": false,
+      "validationMessage": "",
+      "invalid": null,
+      "focus": true,
+      "active": "_r_2i_",
+      "description": [],
+      "local": [],
+      "errors": [],
+      "alerts": [],
+      "star": false,
+      "border": "rgb(223, 227, 232)"
+    },
+    "correctedShot": "screenshots/sales-shipments-required-1280-corrected.png",
+    "after": [
+      "d6fc976b-09f5-41e4-a3b3-7aba1f636621"
+    ],
+    "passed": true
+  },
+  {
+    "route": "/sales/shipments",
+    "view": [
+      390,
+      844
+    ],
+    "build": "index-BarneG1y.js",
+    "guard": "range",
+    "before": [
+      "d6fc976b-09f5-41e4-a3b3-7aba1f636621"
+    ],
+    "pre": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[10]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[4]/label[2]/input[1]",
+      "marker": null,
+      "name": "合同 A 出货数量",
+      "type": "number",
+      "value": "0",
+      "native": true,
+      "validationMessage": "值必须大于或等于 0.0001。",
+      "invalid": null,
+      "focus": true,
+      "active": "_r_2t_",
+      "description": [],
+      "local": [],
+      "errors": [],
+      "alerts": [],
+      "star": false,
+      "border": "rgb(223, 227, 232)"
+    },
+    "trigger": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[10]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[4]/label[2]/input[1]",
+      "marker": null,
+      "name": "合同 A 出货数量 值必须大于或等于 0.0001。",
+      "type": "number",
+      "value": "0",
+      "native": true,
+      "validationMessage": "值必须大于或等于 0.0001。",
+      "invalid": "true",
+      "focus": true,
+      "active": "_r_2t_",
+      "description": [
+        "值必须大于或等于 0.0001。"
+      ],
+      "local": [
+        "值必须大于或等于 0.0001。"
+      ],
+      "errors": [
+        "合同 A 出货数量 值必须大于或等于 0.0001。"
+      ],
+      "alerts": [
+        "值必须大于或等于 0.0001。"
+      ],
+      "star": false,
+      "border": "rgb(196, 61, 75)"
+    },
+    "initialShot": "screenshots/sales-shipments-required-390-initial.png",
+    "blurred": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[10]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[4]/label[2]/input[1]",
+      "marker": null,
+      "name": "合同 A 出货数量 值必须大于或等于 0.0001。",
+      "type": "number",
+      "value": "0",
+      "native": true,
+      "validationMessage": "值必须大于或等于 0.0001。",
+      "invalid": "true",
+      "focus": false,
+      "active": "button",
+      "description": [
+        "值必须大于或等于 0.0001。"
+      ],
+      "local": [
+        "值必须大于或等于 0.0001。"
+      ],
+      "errors": [
+        "合同 A 出货数量 值必须大于或等于 0.0001。"
+      ],
+      "alerts": [
+        "值必须大于或等于 0.0001。"
+      ],
+      "star": false,
+      "border": "rgb(196, 61, 75)"
+    },
+    "blurredShot": "screenshots/sales-shipments-required-390-blurred.png",
+    "refocused": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[10]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[4]/label[2]/input[1]",
+      "marker": null,
+      "name": "合同 A 出货数量 值必须大于或等于 0.0001。",
+      "type": "number",
+      "value": "0",
+      "native": true,
+      "validationMessage": "值必须大于或等于 0.0001。",
+      "invalid": "true",
+      "focus": true,
+      "active": "_r_2t_",
+      "description": [
+        "值必须大于或等于 0.0001。"
+      ],
+      "local": [
+        "值必须大于或等于 0.0001。"
+      ],
+      "errors": [
+        "合同 A 出货数量 值必须大于或等于 0.0001。"
+      ],
+      "alerts": [
+        "值必须大于或等于 0.0001。"
+      ],
+      "star": false,
+      "border": "rgb(196, 61, 75)"
+    },
+    "refocusedShot": "screenshots/sales-shipments-required-390-refocused.png",
+    "corrected": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[10]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[4]/label[2]/input[1]",
+      "marker": null,
+      "name": "合同 A 出货数量",
+      "type": "number",
+      "value": "1",
+      "native": false,
+      "validationMessage": "",
+      "invalid": null,
+      "focus": true,
+      "active": "_r_2t_",
+      "description": [],
+      "local": [],
+      "errors": [],
+      "alerts": [],
+      "star": false,
+      "border": "rgb(223, 227, 232)"
+    },
+    "correctedShot": "screenshots/sales-shipments-required-390-corrected.png",
+    "after": [
+      "d6fc976b-09f5-41e4-a3b3-7aba1f636621"
+    ],
+    "passed": true
+  },
+  {
+    "route": "/purchase/inquiries",
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-BarneG1y.js",
+    "guard": "range",
+    "before": [
+      "b4d57828-d264-489d-b196-989d07d911d0"
+    ],
+    "pre": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[1]/button[1]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[1]/div[5]/label[1]/input[1]",
+      "marker": null,
+      "name": "询价数量",
+      "type": "number",
+      "value": "0",
+      "native": true,
+      "validationMessage": "值必须大于或等于 0.0001。",
+      "invalid": null,
+      "focus": true,
+      "active": "_r_3o_",
+      "description": [],
+      "local": [],
+      "errors": [],
+      "alerts": [],
+      "star": false,
+      "border": "rgb(223, 227, 232)"
+    },
+    "trigger": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[1]/button[1]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[1]/div[5]/label[1]/input[1]",
+      "marker": null,
+      "name": "询价数量 值必须大于或等于 0.0001。",
+      "type": "number",
+      "value": "0",
+      "native": true,
+      "validationMessage": "值必须大于或等于 0.0001。",
+      "invalid": "true",
+      "focus": true,
+      "active": "_r_3o_",
+      "description": [
+        "值必须大于或等于 0.0001。"
+      ],
+      "local": [
+        "值必须大于或等于 0.0001。"
+      ],
+      "errors": [
+        "询价数量 值必须大于或等于 0.0001。"
+      ],
+      "alerts": [
+        "值必须大于或等于 0.0001。"
+      ],
+      "star": false,
+      "border": "rgb(196, 61, 75)"
+    },
+    "initialShot": "screenshots/purchase-inquiries-required-1440-initial.png",
+    "blurred": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[1]/button[1]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[1]/div[5]/label[1]/input[1]",
+      "marker": null,
+      "name": "询价数量 值必须大于或等于 0.0001。",
+      "type": "number",
+      "value": "0",
+      "native": true,
+      "validationMessage": "值必须大于或等于 0.0001。",
+      "invalid": "true",
+      "focus": false,
+      "active": "button",
+      "description": [
+        "值必须大于或等于 0.0001。"
+      ],
+      "local": [
+        "值必须大于或等于 0.0001。"
+      ],
+      "errors": [
+        "询价数量 值必须大于或等于 0.0001。"
+      ],
+      "alerts": [
+        "值必须大于或等于 0.0001。"
+      ],
+      "star": false,
+      "border": "rgb(196, 61, 75)"
+    },
+    "blurredShot": "screenshots/purchase-inquiries-required-1440-blurred.png",
+    "refocused": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[1]/button[1]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[1]/div[5]/label[1]/input[1]",
+      "marker": null,
+      "name": "询价数量 值必须大于或等于 0.0001。",
+      "type": "number",
+      "value": "0",
+      "native": true,
+      "validationMessage": "值必须大于或等于 0.0001。",
+      "invalid": "true",
+      "focus": true,
+      "active": "_r_3o_",
+      "description": [
+        "值必须大于或等于 0.0001。"
+      ],
+      "local": [
+        "值必须大于或等于 0.0001。"
+      ],
+      "errors": [
+        "询价数量 值必须大于或等于 0.0001。"
+      ],
+      "alerts": [
+        "值必须大于或等于 0.0001。"
+      ],
+      "star": false,
+      "border": "rgb(196, 61, 75)"
+    },
+    "refocusedShot": "screenshots/purchase-inquiries-required-1440-refocused.png",
+    "corrected": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[1]/button[1]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[1]/div[5]/label[1]/input[1]",
+      "marker": null,
+      "name": "询价数量",
+      "type": "number",
+      "value": "1",
+      "native": false,
+      "validationMessage": "",
+      "invalid": null,
+      "focus": true,
+      "active": "_r_3o_",
+      "description": [],
+      "local": [],
+      "errors": [],
+      "alerts": [],
+      "star": false,
+      "border": "rgb(223, 227, 232)"
+    },
+    "correctedShot": "screenshots/purchase-inquiries-required-1440-corrected.png",
+    "after": [
+      "b4d57828-d264-489d-b196-989d07d911d0"
+    ],
+    "passed": true
+  },
+  {
+    "route": "/purchase/inquiries",
+    "view": [
+      1280,
+      720
+    ],
+    "build": "index-BarneG1y.js",
+    "guard": "range",
+    "before": [
+      "b4d57828-d264-489d-b196-989d07d911d0"
+    ],
+    "pre": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[1]/button[1]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[1]/div[5]/label[1]/input[1]",
+      "marker": null,
+      "name": "询价数量",
+      "type": "number",
+      "value": "0",
+      "native": true,
+      "validationMessage": "值必须大于或等于 0.0001。",
+      "invalid": null,
+      "focus": true,
+      "active": "_r_40_",
+      "description": [],
+      "local": [],
+      "errors": [],
+      "alerts": [],
+      "star": false,
+      "border": "rgb(223, 227, 232)"
+    },
+    "trigger": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[1]/button[1]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[1]/div[5]/label[1]/input[1]",
+      "marker": null,
+      "name": "询价数量 值必须大于或等于 0.0001。",
+      "type": "number",
+      "value": "0",
+      "native": true,
+      "validationMessage": "值必须大于或等于 0.0001。",
+      "invalid": "true",
+      "focus": true,
+      "active": "_r_40_",
+      "description": [
+        "值必须大于或等于 0.0001。"
+      ],
+      "local": [
+        "值必须大于或等于 0.0001。"
+      ],
+      "errors": [
+        "询价数量 值必须大于或等于 0.0001。"
+      ],
+      "alerts": [
+        "值必须大于或等于 0.0001。"
+      ],
+      "star": false,
+      "border": "rgb(196, 61, 75)"
+    },
+    "initialShot": "screenshots/purchase-inquiries-required-1280-initial.png",
+    "blurred": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[1]/button[1]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[1]/div[5]/label[1]/input[1]",
+      "marker": null,
+      "name": "询价数量 值必须大于或等于 0.0001。",
+      "type": "number",
+      "value": "0",
+      "native": true,
+      "validationMessage": "值必须大于或等于 0.0001。",
+      "invalid": "true",
+      "focus": false,
+      "active": "button",
+      "description": [
+        "值必须大于或等于 0.0001。"
+      ],
+      "local": [
+        "值必须大于或等于 0.0001。"
+      ],
+      "errors": [
+        "询价数量 值必须大于或等于 0.0001。"
+      ],
+      "alerts": [
+        "值必须大于或等于 0.0001。"
+      ],
+      "star": false,
+      "border": "rgb(196, 61, 75)"
+    },
+    "blurredShot": "screenshots/purchase-inquiries-required-1280-blurred.png",
+    "refocused": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[1]/button[1]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[1]/div[5]/label[1]/input[1]",
+      "marker": null,
+      "name": "询价数量 值必须大于或等于 0.0001。",
+      "type": "number",
+      "value": "0",
+      "native": true,
+      "validationMessage": "值必须大于或等于 0.0001。",
+      "invalid": "true",
+      "focus": true,
+      "active": "_r_40_",
+      "description": [
+        "值必须大于或等于 0.0001。"
+      ],
+      "local": [
+        "值必须大于或等于 0.0001。"
+      ],
+      "errors": [
+        "询价数量 值必须大于或等于 0.0001。"
+      ],
+      "alerts": [
+        "值必须大于或等于 0.0001。"
+      ],
+      "star": false,
+      "border": "rgb(196, 61, 75)"
+    },
+    "refocusedShot": "screenshots/purchase-inquiries-required-1280-refocused.png",
+    "corrected": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[1]/button[1]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[1]/div[5]/label[1]/input[1]",
+      "marker": null,
+      "name": "询价数量",
+      "type": "number",
+      "value": "1",
+      "native": false,
+      "validationMessage": "",
+      "invalid": null,
+      "focus": true,
+      "active": "_r_40_",
+      "description": [],
+      "local": [],
+      "errors": [],
+      "alerts": [],
+      "star": false,
+      "border": "rgb(223, 227, 232)"
+    },
+    "correctedShot": "screenshots/purchase-inquiries-required-1280-corrected.png",
+    "after": [
+      "b4d57828-d264-489d-b196-989d07d911d0"
+    ],
+    "passed": true
+  },
+  {
+    "route": "/purchase/inquiries",
+    "view": [
+      390,
+      844
+    ],
+    "build": "index-BarneG1y.js",
+    "guard": "range",
+    "before": [
+      "b4d57828-d264-489d-b196-989d07d911d0"
+    ],
+    "pre": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[1]/button[1]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[1]/div[5]/label[1]/input[1]",
+      "marker": null,
+      "name": "询价数量",
+      "type": "number",
+      "value": "0",
+      "native": true,
+      "validationMessage": "值必须大于或等于 0.0001。",
+      "invalid": null,
+      "focus": true,
+      "active": "_r_48_",
+      "description": [],
+      "local": [],
+      "errors": [],
+      "alerts": [],
+      "star": false,
+      "border": "rgb(223, 227, 232)"
+    },
+    "trigger": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[1]/button[1]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[1]/div[5]/label[1]/input[1]",
+      "marker": null,
+      "name": "询价数量 值必须大于或等于 0.0001。",
+      "type": "number",
+      "value": "0",
+      "native": true,
+      "validationMessage": "值必须大于或等于 0.0001。",
+      "invalid": "true",
+      "focus": true,
+      "active": "_r_48_",
+      "description": [
+        "值必须大于或等于 0.0001。"
+      ],
+      "local": [
+        "值必须大于或等于 0.0001。"
+      ],
+      "errors": [
+        "询价数量 值必须大于或等于 0.0001。"
+      ],
+      "alerts": [
+        "值必须大于或等于 0.0001。"
+      ],
+      "star": false,
+      "border": "rgb(196, 61, 75)"
+    },
+    "initialShot": "screenshots/purchase-inquiries-required-390-initial.png",
+    "blurred": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[1]/button[1]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[1]/div[5]/label[1]/input[1]",
+      "marker": null,
+      "name": "询价数量 值必须大于或等于 0.0001。",
+      "type": "number",
+      "value": "0",
+      "native": true,
+      "validationMessage": "值必须大于或等于 0.0001。",
+      "invalid": "true",
+      "focus": false,
+      "active": "button",
+      "description": [
+        "值必须大于或等于 0.0001。"
+      ],
+      "local": [
+        "值必须大于或等于 0.0001。"
+      ],
+      "errors": [
+        "询价数量 值必须大于或等于 0.0001。"
+      ],
+      "alerts": [
+        "值必须大于或等于 0.0001。"
+      ],
+      "star": false,
+      "border": "rgb(196, 61, 75)"
+    },
+    "blurredShot": "screenshots/purchase-inquiries-required-390-blurred.png",
+    "refocused": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[1]/button[1]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[1]/div[5]/label[1]/input[1]",
+      "marker": null,
+      "name": "询价数量 值必须大于或等于 0.0001。",
+      "type": "number",
+      "value": "0",
+      "native": true,
+      "validationMessage": "值必须大于或等于 0.0001。",
+      "invalid": "true",
+      "focus": true,
+      "active": "_r_48_",
+      "description": [
+        "值必须大于或等于 0.0001。"
+      ],
+      "local": [
+        "值必须大于或等于 0.0001。"
+      ],
+      "errors": [
+        "询价数量 值必须大于或等于 0.0001。"
+      ],
+      "alerts": [
+        "值必须大于或等于 0.0001。"
+      ],
+      "star": false,
+      "border": "rgb(196, 61, 75)"
+    },
+    "refocusedShot": "screenshots/purchase-inquiries-required-390-refocused.png",
+    "corrected": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[1]/button[1]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[1]/div[5]/label[1]/input[1]",
+      "marker": null,
+      "name": "询价数量",
+      "type": "number",
+      "value": "1",
+      "native": false,
+      "validationMessage": "",
+      "invalid": null,
+      "focus": true,
+      "active": "_r_48_",
+      "description": [],
+      "local": [],
+      "errors": [],
+      "alerts": [],
+      "star": false,
+      "border": "rgb(223, 227, 232)"
+    },
+    "correctedShot": "screenshots/purchase-inquiries-required-390-corrected.png",
+    "after": [
+      "b4d57828-d264-489d-b196-989d07d911d0"
+    ],
+    "passed": true
+  },
+  {
+    "route": "/sample/records",
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-BarneG1y.js",
+    "guard": "range",
+    "before": [
+      "dbb51664-8f59-4075-af85-782117615fb7",
+      "46e58577-8651-45a6-b60d-984d2ab9be83"
+    ],
+    "pre": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[3]/button[3]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/label[4]/input[1]",
+      "marker": null,
+      "name": "收样数量",
+      "type": "number",
+      "value": "0",
+      "native": true,
+      "validationMessage": "值必须大于或等于 0.01。",
+      "invalid": null,
+      "focus": true,
+      "active": "_r_50_",
+      "description": [],
+      "local": [],
+      "errors": [],
+      "alerts": [],
+      "star": false,
+      "border": "rgb(223, 227, 232)"
+    },
+    "trigger": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[3]/button[3]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/label[4]/input[1]",
+      "marker": null,
+      "name": "收样数量 值必须大于或等于 0.01。",
+      "type": "number",
+      "value": "0",
+      "native": true,
+      "validationMessage": "值必须大于或等于 0.01。",
+      "invalid": "true",
+      "focus": true,
+      "active": "_r_50_",
+      "description": [
+        "值必须大于或等于 0.01。"
+      ],
+      "local": [
+        "值必须大于或等于 0.01。"
+      ],
+      "errors": [
+        "收样数量 值必须大于或等于 0.01。"
+      ],
+      "alerts": [
+        "值必须大于或等于 0.01。"
+      ],
+      "star": false,
+      "border": "rgb(196, 61, 75)"
+    },
+    "initialShot": "screenshots/sample-records-required-1440-initial.png",
+    "blurred": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[3]/button[3]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/label[4]/input[1]",
+      "marker": null,
+      "name": "收样数量 值必须大于或等于 0.01。",
+      "type": "number",
+      "value": "0",
+      "native": true,
+      "validationMessage": "值必须大于或等于 0.01。",
+      "invalid": "true",
+      "focus": false,
+      "active": "button",
+      "description": [
+        "值必须大于或等于 0.01。"
+      ],
+      "local": [
+        "值必须大于或等于 0.01。"
+      ],
+      "errors": [
+        "收样数量 值必须大于或等于 0.01。"
+      ],
+      "alerts": [
+        "值必须大于或等于 0.01。"
+      ],
+      "star": false,
+      "border": "rgb(196, 61, 75)"
+    },
+    "blurredShot": "screenshots/sample-records-required-1440-blurred.png",
+    "refocused": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[3]/button[3]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/label[4]/input[1]",
+      "marker": null,
+      "name": "收样数量 值必须大于或等于 0.01。",
+      "type": "number",
+      "value": "0",
+      "native": true,
+      "validationMessage": "值必须大于或等于 0.01。",
+      "invalid": "true",
+      "focus": true,
+      "active": "_r_50_",
+      "description": [
+        "值必须大于或等于 0.01。"
+      ],
+      "local": [
+        "值必须大于或等于 0.01。"
+      ],
+      "errors": [
+        "收样数量 值必须大于或等于 0.01。"
+      ],
+      "alerts": [
+        "值必须大于或等于 0.01。"
+      ],
+      "star": false,
+      "border": "rgb(196, 61, 75)"
+    },
+    "refocusedShot": "screenshots/sample-records-required-1440-refocused.png",
+    "corrected": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[3]/button[3]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/label[4]/input[1]",
+      "marker": null,
+      "name": "收样数量",
+      "type": "number",
+      "value": "1",
+      "native": false,
+      "validationMessage": "",
+      "invalid": null,
+      "focus": true,
+      "active": "_r_50_",
+      "description": [],
+      "local": [],
+      "errors": [],
+      "alerts": [],
+      "star": false,
+      "border": "rgb(223, 227, 232)"
+    },
+    "correctedShot": "screenshots/sample-records-required-1440-corrected.png",
+    "after": [
+      "dbb51664-8f59-4075-af85-782117615fb7",
+      "46e58577-8651-45a6-b60d-984d2ab9be83"
+    ],
+    "passed": true
+  },
+  {
+    "route": "/sample/records",
+    "view": [
+      1280,
+      720
+    ],
+    "build": "index-BarneG1y.js",
+    "guard": "range",
+    "before": [
+      "dbb51664-8f59-4075-af85-782117615fb7",
+      "46e58577-8651-45a6-b60d-984d2ab9be83"
+    ],
+    "pre": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[3]/button[3]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/label[4]/input[1]",
+      "marker": null,
+      "name": "收样数量",
+      "type": "number",
+      "value": "0",
+      "native": true,
+      "validationMessage": "值必须大于或等于 0.01。",
+      "invalid": null,
+      "focus": true,
+      "active": "_r_5h_",
+      "description": [],
+      "local": [],
+      "errors": [],
+      "alerts": [],
+      "star": false,
+      "border": "rgb(223, 227, 232)"
+    },
+    "trigger": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[3]/button[3]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/label[4]/input[1]",
+      "marker": null,
+      "name": "收样数量 值必须大于或等于 0.01。",
+      "type": "number",
+      "value": "0",
+      "native": true,
+      "validationMessage": "值必须大于或等于 0.01。",
+      "invalid": "true",
+      "focus": true,
+      "active": "_r_5h_",
+      "description": [
+        "值必须大于或等于 0.01。"
+      ],
+      "local": [
+        "值必须大于或等于 0.01。"
+      ],
+      "errors": [
+        "收样数量 值必须大于或等于 0.01。"
+      ],
+      "alerts": [
+        "值必须大于或等于 0.01。"
+      ],
+      "star": false,
+      "border": "rgb(196, 61, 75)"
+    },
+    "initialShot": "screenshots/sample-records-required-1280-initial.png",
+    "blurred": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[3]/button[3]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/label[4]/input[1]",
+      "marker": null,
+      "name": "收样数量 值必须大于或等于 0.01。",
+      "type": "number",
+      "value": "0",
+      "native": true,
+      "validationMessage": "值必须大于或等于 0.01。",
+      "invalid": "true",
+      "focus": false,
+      "active": "button",
+      "description": [
+        "值必须大于或等于 0.01。"
+      ],
+      "local": [
+        "值必须大于或等于 0.01。"
+      ],
+      "errors": [
+        "收样数量 值必须大于或等于 0.01。"
+      ],
+      "alerts": [
+        "值必须大于或等于 0.01。"
+      ],
+      "star": false,
+      "border": "rgb(196, 61, 75)"
+    },
+    "blurredShot": "screenshots/sample-records-required-1280-blurred.png",
+    "refocused": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[3]/button[3]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/label[4]/input[1]",
+      "marker": null,
+      "name": "收样数量 值必须大于或等于 0.01。",
+      "type": "number",
+      "value": "0",
+      "native": true,
+      "validationMessage": "值必须大于或等于 0.01。",
+      "invalid": "true",
+      "focus": true,
+      "active": "_r_5h_",
+      "description": [
+        "值必须大于或等于 0.01。"
+      ],
+      "local": [
+        "值必须大于或等于 0.01。"
+      ],
+      "errors": [
+        "收样数量 值必须大于或等于 0.01。"
+      ],
+      "alerts": [
+        "值必须大于或等于 0.01。"
+      ],
+      "star": false,
+      "border": "rgb(196, 61, 75)"
+    },
+    "refocusedShot": "screenshots/sample-records-required-1280-refocused.png",
+    "corrected": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[3]/button[3]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/label[4]/input[1]",
+      "marker": null,
+      "name": "收样数量",
+      "type": "number",
+      "value": "1",
+      "native": false,
+      "validationMessage": "",
+      "invalid": null,
+      "focus": true,
+      "active": "_r_5h_",
+      "description": [],
+      "local": [],
+      "errors": [],
+      "alerts": [],
+      "star": false,
+      "border": "rgb(223, 227, 232)"
+    },
+    "correctedShot": "screenshots/sample-records-required-1280-corrected.png",
+    "after": [
+      "dbb51664-8f59-4075-af85-782117615fb7",
+      "46e58577-8651-45a6-b60d-984d2ab9be83"
+    ],
+    "passed": true
+  },
+  {
+    "route": "/sample/records",
+    "view": [
+      390,
+      844
+    ],
+    "build": "index-BarneG1y.js",
+    "guard": "range",
+    "before": [
+      "dbb51664-8f59-4075-af85-782117615fb7",
+      "46e58577-8651-45a6-b60d-984d2ab9be83"
+    ],
+    "pre": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[3]/button[3]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/label[4]/input[1]",
+      "marker": null,
+      "name": "收样数量",
+      "type": "number",
+      "value": "0",
+      "native": true,
+      "validationMessage": "值必须大于或等于 0.01。",
+      "invalid": null,
+      "focus": true,
+      "active": "_r_62_",
+      "description": [],
+      "local": [],
+      "errors": [],
+      "alerts": [],
+      "star": false,
+      "border": "rgb(223, 227, 232)"
+    },
+    "trigger": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[3]/button[3]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/label[4]/input[1]",
+      "marker": null,
+      "name": "收样数量 值必须大于或等于 0.01。",
+      "type": "number",
+      "value": "0",
+      "native": true,
+      "validationMessage": "值必须大于或等于 0.01。",
+      "invalid": "true",
+      "focus": true,
+      "active": "_r_62_",
+      "description": [
+        "值必须大于或等于 0.01。"
+      ],
+      "local": [
+        "值必须大于或等于 0.01。"
+      ],
+      "errors": [
+        "收样数量 值必须大于或等于 0.01。"
+      ],
+      "alerts": [
+        "值必须大于或等于 0.01。"
+      ],
+      "star": false,
+      "border": "rgb(196, 61, 75)"
+    },
+    "initialShot": "screenshots/sample-records-required-390-initial.png",
+    "blurred": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[3]/button[3]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/label[4]/input[1]",
+      "marker": null,
+      "name": "收样数量 值必须大于或等于 0.01。",
+      "type": "number",
+      "value": "0",
+      "native": true,
+      "validationMessage": "值必须大于或等于 0.01。",
+      "invalid": "true",
+      "focus": false,
+      "active": "button",
+      "description": [
+        "值必须大于或等于 0.01。"
+      ],
+      "local": [
+        "值必须大于或等于 0.01。"
+      ],
+      "errors": [
+        "收样数量 值必须大于或等于 0.01。"
+      ],
+      "alerts": [
+        "值必须大于或等于 0.01。"
+      ],
+      "star": false,
+      "border": "rgb(196, 61, 75)"
+    },
+    "blurredShot": "screenshots/sample-records-required-390-blurred.png",
+    "refocused": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[3]/button[3]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/label[4]/input[1]",
+      "marker": null,
+      "name": "收样数量 值必须大于或等于 0.01。",
+      "type": "number",
+      "value": "0",
+      "native": true,
+      "validationMessage": "值必须大于或等于 0.01。",
+      "invalid": "true",
+      "focus": true,
+      "active": "_r_62_",
+      "description": [
+        "值必须大于或等于 0.01。"
+      ],
+      "local": [
+        "值必须大于或等于 0.01。"
+      ],
+      "errors": [
+        "收样数量 值必须大于或等于 0.01。"
+      ],
+      "alerts": [
+        "值必须大于或等于 0.01。"
+      ],
+      "star": false,
+      "border": "rgb(196, 61, 75)"
+    },
+    "refocusedShot": "screenshots/sample-records-required-390-refocused.png",
+    "corrected": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[3]/button[3]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/label[4]/input[1]",
+      "marker": null,
+      "name": "收样数量",
+      "type": "number",
+      "value": "1",
+      "native": false,
+      "validationMessage": "",
+      "invalid": null,
+      "focus": true,
+      "active": "_r_62_",
+      "description": [],
+      "local": [],
+      "errors": [],
+      "alerts": [],
+      "star": false,
+      "border": "rgb(223, 227, 232)"
+    },
+    "correctedShot": "screenshots/sample-records-required-390-corrected.png",
+    "after": [
+      "dbb51664-8f59-4075-af85-782117615fb7",
+      "46e58577-8651-45a6-b60d-984d2ab9be83"
+    ],
+    "passed": true
+  },
+  {
+    "route": "/sample/requests",
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-BarneG1y.js",
+    "guard": "range",
+    "before": [
+      "abbf9d4b-d4f4-46bc-b83a-9f5a75550711",
+      "a573ac7d-1aac-42d6-b6e6-94f72fc31b2f",
+      "7e7adb10-0864-4d15-87a6-6409b70c4b97",
+      "9c10a3ed-91e4-4823-9087-690dd887451d"
+    ],
+    "pre": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[2]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/label[14]/input[1]",
+      "marker": null,
+      "name": "明细数量",
+      "type": "number",
+      "value": "0",
+      "native": true,
+      "validationMessage": "值必须大于或等于 0.01。",
+      "invalid": null,
+      "focus": true,
+      "active": "_r_77_",
+      "description": [],
+      "local": [],
+      "errors": [],
+      "alerts": [],
+      "star": false,
+      "border": "rgb(223, 227, 232)"
+    },
+    "trigger": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[2]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/label[14]/input[1]",
+      "marker": null,
+      "name": "明细数量 值必须大于或等于 0.01。",
+      "type": "number",
+      "value": "0",
+      "native": true,
+      "validationMessage": "值必须大于或等于 0.01。",
+      "invalid": "true",
+      "focus": true,
+      "active": "_r_77_",
+      "description": [
+        "值必须大于或等于 0.01。"
+      ],
+      "local": [
+        "值必须大于或等于 0.01。"
+      ],
+      "errors": [
+        "明细数量 值必须大于或等于 0.01。"
+      ],
+      "alerts": [
+        "值必须大于或等于 0.01。"
+      ],
+      "star": false,
+      "border": "rgb(196, 61, 75)"
+    },
+    "initialShot": "screenshots/sample-requests-required-1440-initial.png",
+    "blurred": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[2]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/label[14]/input[1]",
+      "marker": null,
+      "name": "明细数量 值必须大于或等于 0.01。",
+      "type": "number",
+      "value": "0",
+      "native": true,
+      "validationMessage": "值必须大于或等于 0.01。",
+      "invalid": "true",
+      "focus": false,
+      "active": "button",
+      "description": [
+        "值必须大于或等于 0.01。"
+      ],
+      "local": [
+        "值必须大于或等于 0.01。"
+      ],
+      "errors": [
+        "明细数量 值必须大于或等于 0.01。"
+      ],
+      "alerts": [
+        "值必须大于或等于 0.01。"
+      ],
+      "star": false,
+      "border": "rgb(196, 61, 75)"
+    },
+    "blurredShot": "screenshots/sample-requests-required-1440-blurred.png",
+    "refocused": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[2]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/label[14]/input[1]",
+      "marker": null,
+      "name": "明细数量 值必须大于或等于 0.01。",
+      "type": "number",
+      "value": "0",
+      "native": true,
+      "validationMessage": "值必须大于或等于 0.01。",
+      "invalid": "true",
+      "focus": true,
+      "active": "_r_77_",
+      "description": [
+        "值必须大于或等于 0.01。"
+      ],
+      "local": [
+        "值必须大于或等于 0.01。"
+      ],
+      "errors": [
+        "明细数量 值必须大于或等于 0.01。"
+      ],
+      "alerts": [
+        "值必须大于或等于 0.01。"
+      ],
+      "star": false,
+      "border": "rgb(196, 61, 75)"
+    },
+    "refocusedShot": "screenshots/sample-requests-required-1440-refocused.png",
+    "corrected": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[2]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/label[14]/input[1]",
+      "marker": null,
+      "name": "明细数量",
+      "type": "number",
+      "value": "1",
+      "native": false,
+      "validationMessage": "",
+      "invalid": null,
+      "focus": true,
+      "active": "_r_77_",
+      "description": [],
+      "local": [],
+      "errors": [],
+      "alerts": [],
+      "star": false,
+      "border": "rgb(223, 227, 232)"
+    },
+    "correctedShot": "screenshots/sample-requests-required-1440-corrected.png",
+    "after": [
+      "abbf9d4b-d4f4-46bc-b83a-9f5a75550711",
+      "a573ac7d-1aac-42d6-b6e6-94f72fc31b2f",
+      "7e7adb10-0864-4d15-87a6-6409b70c4b97",
+      "9c10a3ed-91e4-4823-9087-690dd887451d"
+    ],
+    "passed": true
+  },
+  {
+    "route": "/sample/requests",
+    "view": [
+      1280,
+      720
+    ],
+    "build": "index-BarneG1y.js",
+    "guard": "range",
+    "before": [
+      "abbf9d4b-d4f4-46bc-b83a-9f5a75550711",
+      "a573ac7d-1aac-42d6-b6e6-94f72fc31b2f",
+      "7e7adb10-0864-4d15-87a6-6409b70c4b97",
+      "9c10a3ed-91e4-4823-9087-690dd887451d"
+    ],
+    "pre": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[2]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/label[14]/input[1]",
+      "marker": null,
+      "name": "明细数量",
+      "type": "number",
+      "value": "0",
+      "native": true,
+      "validationMessage": "值必须大于或等于 0.01。",
+      "invalid": null,
+      "focus": true,
+      "active": "_r_7n_",
+      "description": [],
+      "local": [],
+      "errors": [],
+      "alerts": [],
+      "star": false,
+      "border": "rgb(223, 227, 232)"
+    },
+    "trigger": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[2]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/label[14]/input[1]",
+      "marker": null,
+      "name": "明细数量 值必须大于或等于 0.01。",
+      "type": "number",
+      "value": "0",
+      "native": true,
+      "validationMessage": "值必须大于或等于 0.01。",
+      "invalid": "true",
+      "focus": true,
+      "active": "_r_7n_",
+      "description": [
+        "值必须大于或等于 0.01。"
+      ],
+      "local": [
+        "值必须大于或等于 0.01。"
+      ],
+      "errors": [
+        "明细数量 值必须大于或等于 0.01。"
+      ],
+      "alerts": [
+        "值必须大于或等于 0.01。"
+      ],
+      "star": false,
+      "border": "rgb(196, 61, 75)"
+    },
+    "initialShot": "screenshots/sample-requests-required-1280-initial.png",
+    "blurred": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[2]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/label[14]/input[1]",
+      "marker": null,
+      "name": "明细数量 值必须大于或等于 0.01。",
+      "type": "number",
+      "value": "0",
+      "native": true,
+      "validationMessage": "值必须大于或等于 0.01。",
+      "invalid": "true",
+      "focus": false,
+      "active": "button",
+      "description": [
+        "值必须大于或等于 0.01。"
+      ],
+      "local": [
+        "值必须大于或等于 0.01。"
+      ],
+      "errors": [
+        "明细数量 值必须大于或等于 0.01。"
+      ],
+      "alerts": [
+        "值必须大于或等于 0.01。"
+      ],
+      "star": false,
+      "border": "rgb(196, 61, 75)"
+    },
+    "blurredShot": "screenshots/sample-requests-required-1280-blurred.png",
+    "refocused": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[2]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/label[14]/input[1]",
+      "marker": null,
+      "name": "明细数量 值必须大于或等于 0.01。",
+      "type": "number",
+      "value": "0",
+      "native": true,
+      "validationMessage": "值必须大于或等于 0.01。",
+      "invalid": "true",
+      "focus": true,
+      "active": "_r_7n_",
+      "description": [
+        "值必须大于或等于 0.01。"
+      ],
+      "local": [
+        "值必须大于或等于 0.01。"
+      ],
+      "errors": [
+        "明细数量 值必须大于或等于 0.01。"
+      ],
+      "alerts": [
+        "值必须大于或等于 0.01。"
+      ],
+      "star": false,
+      "border": "rgb(196, 61, 75)"
+    },
+    "refocusedShot": "screenshots/sample-requests-required-1280-refocused.png",
+    "corrected": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[2]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/label[14]/input[1]",
+      "marker": null,
+      "name": "明细数量",
+      "type": "number",
+      "value": "1",
+      "native": false,
+      "validationMessage": "",
+      "invalid": null,
+      "focus": true,
+      "active": "_r_7n_",
+      "description": [],
+      "local": [],
+      "errors": [],
+      "alerts": [],
+      "star": false,
+      "border": "rgb(223, 227, 232)"
+    },
+    "correctedShot": "screenshots/sample-requests-required-1280-corrected.png",
+    "after": [
+      "abbf9d4b-d4f4-46bc-b83a-9f5a75550711",
+      "a573ac7d-1aac-42d6-b6e6-94f72fc31b2f",
+      "7e7adb10-0864-4d15-87a6-6409b70c4b97",
+      "9c10a3ed-91e4-4823-9087-690dd887451d"
+    ],
+    "passed": true
+  },
+  {
+    "route": "/sample/requests",
+    "view": [
+      390,
+      844
+    ],
+    "build": "index-BarneG1y.js",
+    "guard": "range",
+    "before": [
+      "abbf9d4b-d4f4-46bc-b83a-9f5a75550711",
+      "a573ac7d-1aac-42d6-b6e6-94f72fc31b2f",
+      "7e7adb10-0864-4d15-87a6-6409b70c4b97",
+      "9c10a3ed-91e4-4823-9087-690dd887451d"
+    ],
+    "pre": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[2]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/label[14]/input[1]",
+      "marker": null,
+      "name": "明细数量",
+      "type": "number",
+      "value": "0",
+      "native": true,
+      "validationMessage": "值必须大于或等于 0.01。",
+      "invalid": null,
+      "focus": true,
+      "active": "_r_87_",
+      "description": [],
+      "local": [],
+      "errors": [],
+      "alerts": [],
+      "star": false,
+      "border": "rgb(223, 227, 232)"
+    },
+    "trigger": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[2]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/label[14]/input[1]",
+      "marker": null,
+      "name": "明细数量 值必须大于或等于 0.01。",
+      "type": "number",
+      "value": "0",
+      "native": true,
+      "validationMessage": "值必须大于或等于 0.01。",
+      "invalid": "true",
+      "focus": true,
+      "active": "_r_87_",
+      "description": [
+        "值必须大于或等于 0.01。"
+      ],
+      "local": [
+        "值必须大于或等于 0.01。"
+      ],
+      "errors": [
+        "明细数量 值必须大于或等于 0.01。"
+      ],
+      "alerts": [
+        "值必须大于或等于 0.01。"
+      ],
+      "star": false,
+      "border": "rgb(196, 61, 75)"
+    },
+    "initialShot": "screenshots/sample-requests-required-390-initial.png",
+    "blurred": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[2]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/label[14]/input[1]",
+      "marker": null,
+      "name": "明细数量 值必须大于或等于 0.01。",
+      "type": "number",
+      "value": "0",
+      "native": true,
+      "validationMessage": "值必须大于或等于 0.01。",
+      "invalid": "true",
+      "focus": false,
+      "active": "button",
+      "description": [
+        "值必须大于或等于 0.01。"
+      ],
+      "local": [
+        "值必须大于或等于 0.01。"
+      ],
+      "errors": [
+        "明细数量 值必须大于或等于 0.01。"
+      ],
+      "alerts": [
+        "值必须大于或等于 0.01。"
+      ],
+      "star": false,
+      "border": "rgb(196, 61, 75)"
+    },
+    "blurredShot": "screenshots/sample-requests-required-390-blurred.png",
+    "refocused": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[2]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/label[14]/input[1]",
+      "marker": null,
+      "name": "明细数量 值必须大于或等于 0.01。",
+      "type": "number",
+      "value": "0",
+      "native": true,
+      "validationMessage": "值必须大于或等于 0.01。",
+      "invalid": "true",
+      "focus": true,
+      "active": "_r_87_",
+      "description": [
+        "值必须大于或等于 0.01。"
+      ],
+      "local": [
+        "值必须大于或等于 0.01。"
+      ],
+      "errors": [
+        "明细数量 值必须大于或等于 0.01。"
+      ],
+      "alerts": [
+        "值必须大于或等于 0.01。"
+      ],
+      "star": false,
+      "border": "rgb(196, 61, 75)"
+    },
+    "refocusedShot": "screenshots/sample-requests-required-390-refocused.png",
+    "corrected": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[2]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/label[14]/input[1]",
+      "marker": null,
+      "name": "明细数量",
+      "type": "number",
+      "value": "1",
+      "native": false,
+      "validationMessage": "",
+      "invalid": null,
+      "focus": true,
+      "active": "_r_87_",
+      "description": [],
+      "local": [],
+      "errors": [],
+      "alerts": [],
+      "star": false,
+      "border": "rgb(223, 227, 232)"
+    },
+    "correctedShot": "screenshots/sample-requests-required-390-corrected.png",
+    "after": [
+      "abbf9d4b-d4f4-46bc-b83a-9f5a75550711",
+      "a573ac7d-1aac-42d6-b6e6-94f72fc31b2f",
+      "7e7adb10-0864-4d15-87a6-6409b70c4b97",
+      "9c10a3ed-91e4-4823-9087-690dd887451d"
+    ],
+    "passed": true
+  },
+  {
+    "route": "/sample/deliveries",
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-BarneG1y.js",
+    "guard": "range",
+    "before": [
+      "06a298c2-6b07-4263-9ddc-1e67db6f6067"
+    ],
+    "pre": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[12]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[8]/label[1]/input[1]",
+      "marker": null,
+      "name": "寄样数量",
+      "type": "number",
+      "value": "0",
+      "native": true,
+      "validationMessage": "值必须大于或等于 0.0001。",
+      "invalid": null,
+      "focus": true,
+      "active": "_r_8t_",
+      "description": [],
+      "local": [],
+      "errors": [],
+      "alerts": [],
+      "star": false,
+      "border": "rgb(223, 227, 232)"
+    },
+    "trigger": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[12]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[8]/label[1]/input[1]",
+      "marker": null,
+      "name": "寄样数量 值必须大于或等于 0.0001。",
+      "type": "number",
+      "value": "0",
+      "native": true,
+      "validationMessage": "值必须大于或等于 0.0001。",
+      "invalid": "true",
+      "focus": true,
+      "active": "_r_8t_",
+      "description": [
+        "值必须大于或等于 0.0001。"
+      ],
+      "local": [
+        "值必须大于或等于 0.0001。"
+      ],
+      "errors": [
+        "寄样数量 值必须大于或等于 0.0001。"
+      ],
+      "alerts": [
+        "值必须大于或等于 0.0001。"
+      ],
+      "star": false,
+      "border": "rgb(196, 61, 75)"
+    },
+    "initialShot": "screenshots/sample-deliveries-required-1440-initial.png",
+    "blurred": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[12]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[8]/label[1]/input[1]",
+      "marker": null,
+      "name": "寄样数量 值必须大于或等于 0.0001。",
+      "type": "number",
+      "value": "0",
+      "native": true,
+      "validationMessage": "值必须大于或等于 0.0001。",
+      "invalid": "true",
+      "focus": false,
+      "active": "button",
+      "description": [
+        "值必须大于或等于 0.0001。"
+      ],
+      "local": [
+        "值必须大于或等于 0.0001。"
+      ],
+      "errors": [
+        "寄样数量 值必须大于或等于 0.0001。"
+      ],
+      "alerts": [
+        "值必须大于或等于 0.0001。"
+      ],
+      "star": false,
+      "border": "rgb(196, 61, 75)"
+    },
+    "blurredShot": "screenshots/sample-deliveries-required-1440-blurred.png",
+    "refocused": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[12]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[8]/label[1]/input[1]",
+      "marker": null,
+      "name": "寄样数量 值必须大于或等于 0.0001。",
+      "type": "number",
+      "value": "0",
+      "native": true,
+      "validationMessage": "值必须大于或等于 0.0001。",
+      "invalid": "true",
+      "focus": true,
+      "active": "_r_8t_",
+      "description": [
+        "值必须大于或等于 0.0001。"
+      ],
+      "local": [
+        "值必须大于或等于 0.0001。"
+      ],
+      "errors": [
+        "寄样数量 值必须大于或等于 0.0001。"
+      ],
+      "alerts": [
+        "值必须大于或等于 0.0001。"
+      ],
+      "star": false,
+      "border": "rgb(196, 61, 75)"
+    },
+    "refocusedShot": "screenshots/sample-deliveries-required-1440-refocused.png",
+    "corrected": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[12]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[8]/label[1]/input[1]",
+      "marker": null,
+      "name": "寄样数量",
+      "type": "number",
+      "value": "1",
+      "native": false,
+      "validationMessage": "",
+      "invalid": null,
+      "focus": true,
+      "active": "_r_8t_",
+      "description": [],
+      "local": [],
+      "errors": [],
+      "alerts": [],
+      "star": false,
+      "border": "rgb(223, 227, 232)"
+    },
+    "correctedShot": "screenshots/sample-deliveries-required-1440-corrected.png",
+    "after": [
+      "06a298c2-6b07-4263-9ddc-1e67db6f6067"
+    ],
+    "passed": true
+  },
+  {
+    "route": "/sample/deliveries",
+    "view": [
+      1280,
+      720
+    ],
+    "build": "index-BarneG1y.js",
+    "guard": "range",
+    "before": [
+      "06a298c2-6b07-4263-9ddc-1e67db6f6067"
+    ],
+    "pre": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[12]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[8]/label[1]/input[1]",
+      "marker": null,
+      "name": "寄样数量",
+      "type": "number",
+      "value": "0",
+      "native": true,
+      "validationMessage": "值必须大于或等于 0.0001。",
+      "invalid": null,
+      "focus": true,
+      "active": "_r_9b_",
+      "description": [],
+      "local": [],
+      "errors": [],
+      "alerts": [],
+      "star": false,
+      "border": "rgb(223, 227, 232)"
+    },
+    "trigger": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[12]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[8]/label[1]/input[1]",
+      "marker": null,
+      "name": "寄样数量 值必须大于或等于 0.0001。",
+      "type": "number",
+      "value": "0",
+      "native": true,
+      "validationMessage": "值必须大于或等于 0.0001。",
+      "invalid": "true",
+      "focus": true,
+      "active": "_r_9b_",
+      "description": [
+        "值必须大于或等于 0.0001。"
+      ],
+      "local": [
+        "值必须大于或等于 0.0001。"
+      ],
+      "errors": [
+        "寄样数量 值必须大于或等于 0.0001。"
+      ],
+      "alerts": [
+        "值必须大于或等于 0.0001。"
+      ],
+      "star": false,
+      "border": "rgb(196, 61, 75)"
+    },
+    "initialShot": "screenshots/sample-deliveries-required-1280-initial.png",
+    "blurred": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[12]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[8]/label[1]/input[1]",
+      "marker": null,
+      "name": "寄样数量 值必须大于或等于 0.0001。",
+      "type": "number",
+      "value": "0",
+      "native": true,
+      "validationMessage": "值必须大于或等于 0.0001。",
+      "invalid": "true",
+      "focus": false,
+      "active": "button",
+      "description": [
+        "值必须大于或等于 0.0001。"
+      ],
+      "local": [
+        "值必须大于或等于 0.0001。"
+      ],
+      "errors": [
+        "寄样数量 值必须大于或等于 0.0001。"
+      ],
+      "alerts": [
+        "值必须大于或等于 0.0001。"
+      ],
+      "star": false,
+      "border": "rgb(196, 61, 75)"
+    },
+    "blurredShot": "screenshots/sample-deliveries-required-1280-blurred.png",
+    "refocused": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[12]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[8]/label[1]/input[1]",
+      "marker": null,
+      "name": "寄样数量 值必须大于或等于 0.0001。",
+      "type": "number",
+      "value": "0",
+      "native": true,
+      "validationMessage": "值必须大于或等于 0.0001。",
+      "invalid": "true",
+      "focus": true,
+      "active": "_r_9b_",
+      "description": [
+        "值必须大于或等于 0.0001。"
+      ],
+      "local": [
+        "值必须大于或等于 0.0001。"
+      ],
+      "errors": [
+        "寄样数量 值必须大于或等于 0.0001。"
+      ],
+      "alerts": [
+        "值必须大于或等于 0.0001。"
+      ],
+      "star": false,
+      "border": "rgb(196, 61, 75)"
+    },
+    "refocusedShot": "screenshots/sample-deliveries-required-1280-refocused.png",
+    "corrected": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[12]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[8]/label[1]/input[1]",
+      "marker": null,
+      "name": "寄样数量",
+      "type": "number",
+      "value": "1",
+      "native": false,
+      "validationMessage": "",
+      "invalid": null,
+      "focus": true,
+      "active": "_r_9b_",
+      "description": [],
+      "local": [],
+      "errors": [],
+      "alerts": [],
+      "star": false,
+      "border": "rgb(223, 227, 232)"
+    },
+    "correctedShot": "screenshots/sample-deliveries-required-1280-corrected.png",
+    "after": [
+      "06a298c2-6b07-4263-9ddc-1e67db6f6067"
+    ],
+    "passed": true
+  },
+  {
+    "route": "/sample/deliveries",
+    "view": [
+      390,
+      844
+    ],
+    "build": "index-BarneG1y.js",
+    "guard": "range",
+    "before": [
+      "06a298c2-6b07-4263-9ddc-1e67db6f6067"
+    ],
+    "pre": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[12]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[8]/label[1]/input[1]",
+      "marker": null,
+      "name": "寄样数量",
+      "type": "number",
+      "value": "0",
+      "native": true,
+      "validationMessage": "值必须大于或等于 0.0001。",
+      "invalid": null,
+      "focus": true,
+      "active": "_r_v_",
+      "description": [],
+      "local": [],
+      "errors": [],
+      "alerts": [],
+      "star": false,
+      "border": "rgb(223, 227, 232)"
+    },
+    "trigger": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[12]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[8]/label[1]/input[1]",
+      "marker": null,
+      "name": "寄样数量 值必须大于或等于 0.0001。",
+      "type": "number",
+      "value": "0",
+      "native": true,
+      "validationMessage": "值必须大于或等于 0.0001。",
+      "invalid": "true",
+      "focus": true,
+      "active": "_r_v_",
+      "description": [
+        "值必须大于或等于 0.0001。"
+      ],
+      "local": [
+        "值必须大于或等于 0.0001。"
+      ],
+      "errors": [
+        "寄样数量 值必须大于或等于 0.0001。"
+      ],
+      "alerts": [
+        "值必须大于或等于 0.0001。"
+      ],
+      "star": false,
+      "border": "rgb(196, 61, 75)"
+    },
+    "initialShot": "screenshots/sample-deliveries-required-390-initial.png",
+    "blurred": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[12]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[8]/label[1]/input[1]",
+      "marker": null,
+      "name": "寄样数量 值必须大于或等于 0.0001。",
+      "type": "number",
+      "value": "0",
+      "native": true,
+      "validationMessage": "值必须大于或等于 0.0001。",
+      "invalid": "true",
+      "focus": false,
+      "active": "button",
+      "description": [
+        "值必须大于或等于 0.0001。"
+      ],
+      "local": [
+        "值必须大于或等于 0.0001。"
+      ],
+      "errors": [
+        "寄样数量 值必须大于或等于 0.0001。"
+      ],
+      "alerts": [
+        "值必须大于或等于 0.0001。"
+      ],
+      "star": false,
+      "border": "rgb(196, 61, 75)"
+    },
+    "blurredShot": "screenshots/sample-deliveries-required-390-blurred.png",
+    "refocused": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[12]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[8]/label[1]/input[1]",
+      "marker": null,
+      "name": "寄样数量 值必须大于或等于 0.0001。",
+      "type": "number",
+      "value": "0",
+      "native": true,
+      "validationMessage": "值必须大于或等于 0.0001。",
+      "invalid": "true",
+      "focus": true,
+      "active": "_r_v_",
+      "description": [
+        "值必须大于或等于 0.0001。"
+      ],
+      "local": [
+        "值必须大于或等于 0.0001。"
+      ],
+      "errors": [
+        "寄样数量 值必须大于或等于 0.0001。"
+      ],
+      "alerts": [
+        "值必须大于或等于 0.0001。"
+      ],
+      "star": false,
+      "border": "rgb(196, 61, 75)"
+    },
+    "refocusedShot": "screenshots/sample-deliveries-required-390-refocused.png",
+    "corrected": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[12]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[8]/label[1]/input[1]",
+      "marker": null,
+      "name": "寄样数量",
+      "type": "number",
+      "value": "1",
+      "native": false,
+      "validationMessage": "",
+      "invalid": null,
+      "focus": true,
+      "active": "_r_v_",
+      "description": [],
+      "local": [],
+      "errors": [],
+      "alerts": [],
+      "star": false,
+      "border": "rgb(223, 227, 232)"
+    },
+    "correctedShot": "screenshots/sample-deliveries-required-390-corrected.png",
+    "after": [
+      "06a298c2-6b07-4263-9ddc-1e67db6f6067"
+    ],
+    "passed": true
+  }
+]

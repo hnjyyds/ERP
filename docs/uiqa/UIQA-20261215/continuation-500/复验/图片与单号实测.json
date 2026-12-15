@@ -1,0 +1,170 @@
+[
+  {
+    "route": "/sample/records",
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-BarneG1y.js",
+    "valid": {
+      "name": "UIQA517-RETEST-IMAGE.png",
+      "src": "/uploads/images/ce1f63ae8e444e8d956a3c80d92f05b3-2dd78538cc4e5ac8.png",
+      "width": 80,
+      "linked": false,
+      "draft": "UIQA517-RETEST-1440"
+    },
+    "uploadShot": "screenshots/sample-file-1440-uploaded.png",
+    "rejected": {
+      "name": "UIQA517-RETEST-IMAGE.png",
+      "src": "/uploads/images/ce1f63ae8e444e8d956a3c80d92f05b3-2dd78538cc4e5ac8.png",
+      "width": 80,
+      "error": "请选择图片文件",
+      "linked": true,
+      "draft": "UIQA517-RETEST-1440"
+    },
+    "blurred": {
+      "name": "UIQA517-RETEST-IMAGE.png",
+      "src": "/uploads/images/ce1f63ae8e444e8d956a3c80d92f05b3-2dd78538cc4e5ac8.png",
+      "width": 80,
+      "error": "请选择图片文件",
+      "linked": true,
+      "draft": "UIQA517-RETEST-1440"
+    },
+    "rejectedShot": "screenshots/sample-file-1440-rejected.png",
+    "passed": true
+  },
+  {
+    "route": "/sample/records",
+    "view": [
+      1280,
+      720
+    ],
+    "build": "index-BarneG1y.js",
+    "valid": {
+      "name": "UIQA517-RETEST-IMAGE.png",
+      "src": "/uploads/images/613d4bdc4c4244febf578e9f78c56041-2dd78538cc4e5ac8.png",
+      "width": 80,
+      "linked": false,
+      "draft": "UIQA517-RETEST-1280"
+    },
+    "uploadShot": "screenshots/sample-file-1280-uploaded.png",
+    "rejected": {
+      "name": "UIQA517-RETEST-IMAGE.png",
+      "src": "/uploads/images/613d4bdc4c4244febf578e9f78c56041-2dd78538cc4e5ac8.png",
+      "width": 80,
+      "error": "请选择图片文件",
+      "linked": true,
+      "draft": "UIQA517-RETEST-1280"
+    },
+    "blurred": {
+      "name": "UIQA517-RETEST-IMAGE.png",
+      "src": "/uploads/images/613d4bdc4c4244febf578e9f78c56041-2dd78538cc4e5ac8.png",
+      "width": 80,
+      "error": "请选择图片文件",
+      "linked": true,
+      "draft": "UIQA517-RETEST-1280"
+    },
+    "rejectedShot": "screenshots/sample-file-1280-rejected.png",
+    "passed": true
+  },
+  {
+    "route": "/sample/records",
+    "view": [
+      390,
+      844
+    ],
+    "build": "index-BarneG1y.js",
+    "valid": {
+      "name": "UIQA517-RETEST-IMAGE.png",
+      "src": "/uploads/images/36c614bda23245e784877cbf83eeb7e8-2dd78538cc4e5ac8.png",
+      "width": 80,
+      "linked": false,
+      "draft": "UIQA517-RETEST-390"
+    },
+    "uploadShot": "screenshots/sample-file-390-uploaded.png",
+    "rejected": {
+      "name": "UIQA517-RETEST-IMAGE.png",
+      "src": "/uploads/images/36c614bda23245e784877cbf83eeb7e8-2dd78538cc4e5ac8.png",
+      "width": 80,
+      "error": "请选择图片文件",
+      "linked": true,
+      "draft": "UIQA517-RETEST-390"
+    },
+    "blurred": {
+      "name": "UIQA517-RETEST-IMAGE.png",
+      "src": "/uploads/images/36c614bda23245e784877cbf83eeb7e8-2dd78538cc4e5ac8.png",
+      "width": 80,
+      "error": "请选择图片文件",
+      "linked": true,
+      "draft": "UIQA517-RETEST-390"
+    },
+    "rejectedShot": "screenshots/sample-file-390-rejected.png",
+    "passed": true
+  },
+  {
+    "route": "/sales/quotations",
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-BarneG1y.js",
+    "code": "QT-9JKQ6X",
+    "first": {
+      "title": "报价单明细 QT-9JKQ6X",
+      "url": "http://localhost:8080/sales/quotations/2c7e5e98-e4f4-497a-be6e-d2dc14ad65be?returnTo=%2Fsales%2Fquotations",
+      "showsCode": true
+    },
+    "openShot": "screenshots/quotation-code-1440-detail.png",
+    "reload": {
+      "title": "报价单明细 QT-9JKQ6X",
+      "url": "http://localhost:8080/sales/quotations/2c7e5e98-e4f4-497a-be6e-d2dc14ad65be?returnTo=%2Fsales%2Fquotations",
+      "showsCode": true
+    },
+    "reloadedShot": "screenshots/quotation-code-1440-reload.png",
+    "passed": true
+  },
+  {
+    "route": "/sales/quotations",
+    "view": [
+      1280,
+      720
+    ],
+    "build": "index-BarneG1y.js",
+    "code": "QT-GF4E7Q",
+    "first": {
+      "title": "报价单明细 QT-GF4E7Q",
+      "url": "http://localhost:8080/sales/quotations/1782e9f4-e626-47a6-adef-298c479bf06b?returnTo=%2Fsales%2Fquotations",
+      "showsCode": true
+    },
+    "openShot": "screenshots/quotation-code-1280-detail.png",
+    "reload": {
+      "title": "报价单明细 QT-GF4E7Q",
+      "url": "http://localhost:8080/sales/quotations/1782e9f4-e626-47a6-adef-298c479bf06b?returnTo=%2Fsales%2Fquotations",
+      "showsCode": true
+    },
+    "reloadedShot": "screenshots/quotation-code-1280-reload.png",
+    "passed": true
+  },
+  {
+    "route": "/sales/quotations",
+    "view": [
+      390,
+      844
+    ],
+    "build": "index-BarneG1y.js",
+    "code": "QT-FDJ2GC",
+    "first": {
+      "title": "报价单明细 QT-FDJ2GC",
+      "url": "http://localhost:8080/sales/quotations/594826eb-ea2e-42ac-8f79-960b01b384b9?returnTo=%2Fsales%2Fquotations",
+      "showsCode": true
+    },
+    "openShot": "screenshots/quotation-code-390-detail.png",
+    "reload": {
+      "title": "报价单明细 QT-FDJ2GC",
+      "url": "http://localhost:8080/sales/quotations/594826eb-ea2e-42ac-8f79-960b01b384b9?returnTo=%2Fsales%2Fquotations",
+      "showsCode": true
+    },
+    "reloadedShot": "screenshots/quotation-code-390-reload.png",
+    "passed": true
+  }
+]

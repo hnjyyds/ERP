@@ -1,0 +1,299 @@
+[
+  {
+    "route": "/sales/quotations",
+    "id": "D05",
+    "defect_id": "Q1207-66",
+    "result": "失败",
+    "reason": "1440×900、1280×720、390×844 实测「数量」输入 0 后触发提交拦截。转移焦点后字段保持普通灰框，错误文案及 aria-invalid 均未保留。输入合法数量后浏览器校验解除。",
+    "shots": [
+      "screenshots/sales-quotations-required-1440-initial.png",
+      "screenshots/sales-quotations-required-1440-blurred.png",
+      "screenshots/sales-quotations-required-1440-corrected.png",
+      "screenshots/sales-quotations-required-1280-initial.png",
+      "screenshots/sales-quotations-required-1280-blurred.png",
+      "screenshots/sales-quotations-required-1280-corrected.png",
+      "screenshots/sales-quotations-required-390-initial.png",
+      "screenshots/sales-quotations-required-390-blurred.png",
+      "screenshots/sales-quotations-required-390-corrected.png"
+    ]
+  },
+  {
+    "route": "/sales/shipments",
+    "id": "D05",
+    "defect_id": "Q1207-66",
+    "result": "失败",
+    "reason": "1440×900、1280×720、390×844 实测「合同 A 出货数量」输入 0 后触发提交拦截。转移焦点后字段保持普通灰框，错误文案及 aria-invalid 均未保留。输入合法数量后浏览器校验解除。",
+    "shots": [
+      "screenshots/sales-shipments-required-1440-initial.png",
+      "screenshots/sales-shipments-required-1440-blurred.png",
+      "screenshots/sales-shipments-required-1440-corrected.png",
+      "screenshots/sales-shipments-required-1280-initial.png",
+      "screenshots/sales-shipments-required-1280-blurred.png",
+      "screenshots/sales-shipments-required-1280-corrected.png",
+      "screenshots/sales-shipments-required-390-initial.png",
+      "screenshots/sales-shipments-required-390-blurred.png",
+      "screenshots/sales-shipments-required-390-corrected.png"
+    ]
+  },
+  {
+    "route": "/purchase/inquiries",
+    "id": "D05",
+    "defect_id": "Q1207-66",
+    "result": "失败",
+    "reason": "1440×900、1280×720、390×844 实测「询价数量」输入 0 后触发提交拦截。转移焦点后字段保持普通灰框，错误文案及 aria-invalid 均未保留。输入合法数量后浏览器校验解除。",
+    "shots": [
+      "screenshots/purchase-inquiries-required-1440-initial.png",
+      "screenshots/purchase-inquiries-required-1440-blurred.png",
+      "screenshots/purchase-inquiries-required-1440-corrected.png",
+      "screenshots/purchase-inquiries-required-1280-initial.png",
+      "screenshots/purchase-inquiries-required-1280-blurred.png",
+      "screenshots/purchase-inquiries-required-1280-corrected.png",
+      "screenshots/purchase-inquiries-required-390-initial.png",
+      "screenshots/purchase-inquiries-required-390-blurred.png",
+      "screenshots/purchase-inquiries-required-390-corrected.png"
+    ]
+  },
+  {
+    "route": "/sample/records",
+    "id": "D05",
+    "defect_id": "Q1207-66",
+    "result": "失败",
+    "reason": "1440×900、1280×720、390×844 实测「收样数量」输入 0 后触发提交拦截。转移焦点后字段保持普通灰框，错误文案及 aria-invalid 均未保留。输入合法数量后浏览器校验解除。",
+    "shots": [
+      "screenshots/sample-records-required-1440-initial.png",
+      "screenshots/sample-records-required-1440-blurred.png",
+      "screenshots/sample-records-required-1440-corrected.png",
+      "screenshots/sample-records-required-1280-initial.png",
+      "screenshots/sample-records-required-1280-blurred.png",
+      "screenshots/sample-records-required-1280-corrected.png",
+      "screenshots/sample-records-required-390-initial.png",
+      "screenshots/sample-records-required-390-blurred.png",
+      "screenshots/sample-records-required-390-corrected.png"
+    ]
+  },
+  {
+    "route": "/sample/requests",
+    "id": "D05",
+    "defect_id": "Q1207-66",
+    "result": "失败",
+    "reason": "1440×900、1280×720、390×844 实测「明细数量」输入 0 后触发提交拦截。转移焦点后字段保持普通灰框，错误文案及 aria-invalid 均未保留。输入合法数量后浏览器校验解除。",
+    "shots": [
+      "screenshots/sample-requests-required-1440-initial.png",
+      "screenshots/sample-requests-required-1440-blurred.png",
+      "screenshots/sample-requests-required-1440-corrected.png",
+      "screenshots/sample-requests-required-1280-initial.png",
+      "screenshots/sample-requests-required-1280-blurred.png",
+      "screenshots/sample-requests-required-1280-corrected.png",
+      "screenshots/sample-requests-required-390-initial.png",
+      "screenshots/sample-requests-required-390-blurred.png",
+      "screenshots/sample-requests-required-390-corrected.png"
+    ]
+  },
+  {
+    "route": "/sample/deliveries",
+    "id": "D05",
+    "defect_id": "Q1207-66",
+    "result": "失败",
+    "reason": "1440×900、1280×720 实测「寄样数量」输入 0 后触发提交拦截。转移焦点后字段保持普通灰框，错误文案及 aria-invalid 均未保留。输入合法数量后浏览器校验解除。 390×844 未确认安全拦截，未触发该视口的提交。",
+    "shots": [
+      "screenshots/sample-deliveries-required-1440-initial.png",
+      "screenshots/sample-deliveries-required-1440-blurred.png",
+      "screenshots/sample-deliveries-required-1440-corrected.png",
+      "screenshots/sample-deliveries-required-1280-initial.png",
+      "screenshots/sample-deliveries-required-1280-blurred.png",
+      "screenshots/sample-deliveries-required-1280-corrected.png"
+    ]
+  },
+  {
+    "route": "/sample/records",
+    "id": "E05",
+    "defect_id": "Q1207-67",
+    "result": "失败",
+    "reason": "1440×900、1280×720、390×844 从样品草稿已有图片再选择纯文本，原图保留。拒绝原因仅显示在全局提示，上传控件旁没有错误文案。",
+    "shots": [
+      "screenshots/sample-test-upload-1440-rejected.png",
+      "screenshots/sample-test-upload-1280-rejected.png",
+      "screenshots/sample-test-upload-390-rejected.png"
+    ]
+  },
+  {
+    "route": "/masterdata/document-parties",
+    "id": "F05",
+    "defect_id": "Q1207-65",
+    "result": "失败",
+    "reason": "1440×900、1280×720、390×844 搜索 UIQA-20261117-05-DP01 只命中一条。查看该条详情并用页面返回，搜索框清空，列表回到无关键字筛选状态。",
+    "shots": [
+      "screenshots/masterdata-document-parties-query-recovery-1440-flow-search.png",
+      "screenshots/masterdata-document-parties-query-recovery-1440-flow-return.png",
+      "screenshots/masterdata-document-parties-query-recovery-1280-flow-search.png",
+      "screenshots/masterdata-document-parties-query-recovery-1280-flow-return.png",
+      "screenshots/masterdata-document-parties-query-recovery-390-flow-search.png",
+      "screenshots/masterdata-document-parties-query-recovery-390-flow-return.png"
+    ]
+  },
+  {
+    "route": "/sales/contracts",
+    "id": "F05",
+    "defect_id": "Q1207-65",
+    "result": "失败",
+    "reason": "1440×900、1280×720、390×844 搜索 EC-5FW46R 只命中一条。查看该条详情并用页面返回，搜索框清空，列表回到无关键字筛选状态。",
+    "shots": [
+      "screenshots/sales-contracts-query-recovery-1440-flow-search.png",
+      "screenshots/sales-contracts-query-recovery-1440-flow-return.png",
+      "screenshots/sales-contracts-query-recovery-1280-flow-search.png",
+      "screenshots/sales-contracts-query-recovery-1280-flow-return.png",
+      "screenshots/sales-contracts-query-recovery-390-flow-search.png",
+      "screenshots/sales-contracts-query-recovery-390-flow-return.png"
+    ]
+  },
+  {
+    "route": "/purchase/contracts",
+    "id": "F05",
+    "defect_id": "Q1207-65",
+    "result": "失败",
+    "reason": "1440×900、1280×720、390×844 搜索 PC-HR36RU 只命中一条。查看该条详情并用页面返回，搜索框清空，列表回到无关键字筛选状态。",
+    "shots": [
+      "screenshots/purchase-contracts-query-recovery-1440-flow-search.png",
+      "screenshots/purchase-contracts-query-recovery-1440-flow-return.png",
+      "screenshots/purchase-contracts-query-recovery-1280-flow-search.png",
+      "screenshots/purchase-contracts-query-recovery-1280-flow-return.png",
+      "screenshots/purchase-contracts-query-recovery-390-flow-search.png",
+      "screenshots/purchase-contracts-query-recovery-390-flow-return.png"
+    ]
+  },
+  {
+    "route": "/sample/records",
+    "id": "F05",
+    "defect_id": "Q1207-65",
+    "result": "失败",
+    "reason": "1440×900、1280×720、390×844 搜索 SM-D45XDB 只命中一条。查看该条详情并用页面返回，搜索框清空，列表回到无关键字筛选状态。",
+    "shots": [
+      "screenshots/sample-records-query-recovery-1440-flow-search.png",
+      "screenshots/sample-records-query-recovery-1440-flow-return.png",
+      "screenshots/sample-records-query-recovery-1280-flow-search.png",
+      "screenshots/sample-records-query-recovery-1280-flow-return.png",
+      "screenshots/sample-records-query-recovery-390-flow-search.png",
+      "screenshots/sample-records-query-recovery-390-flow-return.png"
+    ]
+  },
+  {
+    "route": "/sample/requests",
+    "id": "F05",
+    "defect_id": "Q1207-65",
+    "result": "失败",
+    "reason": "1440×900、1280×720、390×844 搜索 SR-DBJZ85 只命中一条。查看该条详情并用页面返回，搜索框清空，列表回到无关键字筛选状态。",
+    "shots": [
+      "screenshots/sample-requests-query-recovery-1440-flow-search.png",
+      "screenshots/sample-requests-query-recovery-1440-flow-return.png",
+      "screenshots/sample-requests-query-recovery-1280-flow-search.png",
+      "screenshots/sample-requests-query-recovery-1280-flow-return.png",
+      "screenshots/sample-requests-query-recovery-390-flow-search.png",
+      "screenshots/sample-requests-query-recovery-390-flow-return.png"
+    ]
+  },
+  {
+    "route": "/warehouse/outbound-orders",
+    "id": "F05",
+    "defect_id": "Q1207-65",
+    "result": "失败",
+    "reason": "1440×900、1280×720、390×844 搜索 XP-OUT-33A95C 只命中一条。查看该条详情并用页面返回，搜索框清空，列表回到无关键字筛选状态。",
+    "shots": [
+      "screenshots/warehouse-outbound-orders-query-recovery-1440-flow-search.png",
+      "screenshots/warehouse-outbound-orders-query-recovery-1440-flow-return.png",
+      "screenshots/warehouse-outbound-orders-query-recovery-1280-flow-search.png",
+      "screenshots/warehouse-outbound-orders-query-recovery-1280-flow-return.png",
+      "screenshots/warehouse-outbound-orders-query-recovery-390-flow-search.png",
+      "screenshots/warehouse-outbound-orders-query-recovery-390-flow-return.png"
+    ]
+  },
+  {
+    "route": "/sales/quotations",
+    "id": "C08",
+    "defect_id": "Q1207-70",
+    "result": "失败",
+    "reason": "1440×900、1280×720、390×844 打开本轮测试报价 QT-9JKQ6X、QT-GF4E7Q、QT-FDJ2GC。详情可回读该单的测试描述与客户，详情和刷新后均没有显示对应报价单号。",
+    "shots": [
+      "screenshots/quotation-fixture-1440-list.png",
+      "screenshots/quotation-fixture-1280-list.png",
+      "screenshots/quotation-fixture-390-list.png",
+      "screenshots/quotation-fixture-1440-refresh.png",
+      "screenshots/quotation-fixture-1280-refresh.png",
+      "screenshots/quotation-fixture-390-refresh.png"
+    ]
+  },
+  {
+    "route": "/masterdata/suppliers",
+    "id": "G03",
+    "defect_id": "Q1207-69",
+    "result": "失败",
+    "reason": "1440×900、1280×720、390×844 用 Enter 打开「设置列视图」，Tab 移到菜单项，从菜单内按 Escape。浮层消失，焦点落到页面根节点，未返回列视图按钮。",
+    "shots": [
+      "screenshots/masterdata-suppliers-keypath-1440-tab.png",
+      "screenshots/masterdata-suppliers-keypath-1440-escape.png",
+      "screenshots/masterdata-suppliers-keypath-1280-tab.png",
+      "screenshots/masterdata-suppliers-keypath-1280-escape.png",
+      "screenshots/masterdata-suppliers-keypath-390-tab.png",
+      "screenshots/masterdata-suppliers-keypath-390-escape.png"
+    ]
+  },
+  {
+    "route": "/masterdata/customers",
+    "id": "G03",
+    "defect_id": "Q1207-69",
+    "result": "失败",
+    "reason": "1440×900、1280×720、390×844 用 Enter 打开「设置列视图」，Tab 移到菜单项，从菜单内按 Escape。浮层消失，焦点落到页面根节点，未返回列视图按钮。",
+    "shots": [
+      "screenshots/masterdata-customers-keypath-1440-tab.png",
+      "screenshots/masterdata-customers-keypath-1440-escape.png",
+      "screenshots/masterdata-customers-keypath-1280-tab.png",
+      "screenshots/masterdata-customers-keypath-1280-escape.png",
+      "screenshots/masterdata-customers-keypath-390-tab.png",
+      "screenshots/masterdata-customers-keypath-390-escape.png"
+    ]
+  },
+  {
+    "route": "/masterdata/partners",
+    "id": "G03",
+    "defect_id": "Q1207-69",
+    "result": "失败",
+    "reason": "1440×900、1280×720、390×844 用 Enter 打开「设置列视图」，Tab 移到菜单项，从菜单内按 Escape。浮层消失，焦点落到页面根节点，未返回列视图按钮。",
+    "shots": [
+      "screenshots/masterdata-partners-keypath-1440-tab.png",
+      "screenshots/masterdata-partners-keypath-1440-escape.png",
+      "screenshots/masterdata-partners-keypath-1280-tab.png",
+      "screenshots/masterdata-partners-keypath-1280-escape.png",
+      "screenshots/masterdata-partners-keypath-390-tab.png",
+      "screenshots/masterdata-partners-keypath-390-escape.png"
+    ]
+  },
+  {
+    "route": "/workspace/schedules",
+    "id": "D10",
+    "defect_id": "Q1207-64",
+    "result": "失败",
+    "reason": "1440×900、1280×720、390×844 在独立日程页打开日程详情，再进入编辑，按 Escape 退出。遮罩回收，但焦点落回页面根节点，未返回该条日程。",
+    "shots": [
+      "screenshots/workspace-schedules-keypath-1440-open.png",
+      "screenshots/workspace-schedules-keypath-1440-escape.png",
+      "screenshots/workspace-schedules-keypath-1280-open.png",
+      "screenshots/workspace-schedules-keypath-1280-escape.png",
+      "screenshots/workspace-schedules-keypath-390-open.png",
+      "screenshots/workspace-schedules-keypath-390-escape.png"
+    ]
+  },
+  {
+    "route": "/workspace/schedules",
+    "id": "G03",
+    "defect_id": "Q1207-64",
+    "result": "失败",
+    "reason": "1440×900、1280×720、390×844 在独立日程页打开日程详情，再进入编辑，按 Escape 退出。遮罩回收，但焦点落回页面根节点，未返回该条日程。",
+    "shots": [
+      "screenshots/workspace-schedules-keypath-1440-open.png",
+      "screenshots/workspace-schedules-keypath-1440-escape.png",
+      "screenshots/workspace-schedules-keypath-1280-open.png",
+      "screenshots/workspace-schedules-keypath-1280-escape.png",
+      "screenshots/workspace-schedules-keypath-390-open.png",
+      "screenshots/workspace-schedules-keypath-390-escape.png"
+    ]
+  }
+]
