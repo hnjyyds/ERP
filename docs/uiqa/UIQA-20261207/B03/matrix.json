@@ -9793,7 +9793,7 @@
         "id": "A01",
         "action": "从菜单进入页面、返回列表、刷新详情",
         "expected": "标题、选中菜单、URL、内容对应；没有跳错页、空白页或无故丢失当前对象",
-        "result": "失败",
+        "result": "通过",
         "evidence": [
           "readonly/route-scroll-regression.json",
           "../../UIQA-20261214/batch-500/逐项执行台账.md",
@@ -9806,10 +9806,18 @@
           "../../UIQA-20261214/workflow-500/screenshots/organization-account-detail-selected-390.png",
           "../../UIQA-20261214/workflow-500/screenshots/organization-account-detail-refreshed-390.png",
           "../../UIQA-20261214/workflow-500/screenshots/organization-account-selected-390.png",
-          "../../UIQA-20261214/workflow-500/screenshots/organization-account-refreshed-390.png"
+          "../../UIQA-20261214/workflow-500/screenshots/organization-account-refreshed-390.png",
+          "../../UIQA-20261214/workflow-500/三项复验/复验报告.md",
+          "../../UIQA-20261214/workflow-500/三项复验/screenshots/Q1207-49-refreshed-390.png"
         ],
-        "reason": "2026-12-14 交互及业务续验。三档在用户列表选择演示仓库专员 warehouse，选中态和详情均匹配。正常刷新后，URL 仍为组织管理，选中态和详情都跳回演示 QC 专员 qc，用户须重新定位原对象。",
-        "defect_id": "Q1207-49"
+        "reason": "三档从组织管理选中仓库专员，刷新后 URL、选中态和详情仍对应 warehouse。",
+        "defect_id": "Q1207-49",
+        "defect_retest": {
+          "date": "2026-12-15",
+          "bundle": "index-BVtlAsVx.js",
+          "result": "通过",
+          "evidence": "../../UIQA-20261214/workflow-500/三项复验/复验报告.md"
+        }
       },
       {
         "id": "A02",

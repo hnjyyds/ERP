@@ -4733,7 +4733,7 @@
         "id": "D01",
         "action": "首次打开新增/编辑",
         "expected": "标题与模式正确；新增从顶部开始；默认值合理；编辑加载的是当前记录",
-        "result": "失败",
+        "result": "未测",
         "evidence": [
           "../../UIQA-20261214/workflow-500/逐项执行台账.md",
           "../../UIQA-20261214/workflow-500/screenshots/sales-quotations-create-1440.png",
@@ -4743,10 +4743,18 @@
           "../../UIQA-20261214/workflow-500/screenshots/sales-quotations-form-bottom-1280.png",
           "../../UIQA-20261214/workflow-500/screenshots/sales-quotations-form-bottom-390.png",
           "../../UIQA-20261214/workflow-500/screenshots/sales-quotations-form-reopen-1440.png",
-          "../../UIQA-20261214/workflow-500/screenshots/sales-quotations-form-reopen-1280.png"
+          "../../UIQA-20261214/workflow-500/screenshots/sales-quotations-form-reopen-1280.png",
+          "../../UIQA-20261214/workflow-500/三项复验/复验报告.md",
+          "../../UIQA-20261214/workflow-500/三项复验/screenshots/Q1207-48-create-390.png"
         ],
-        "reason": "2026-12-14 交互及业务续验。三档从列表的「新增出口报价」打开空白新增表单，报价单号等待系统生成，标题均为「新增或编辑出口报价」，没有明确显示当前为新增模式。未提交表单。",
-        "defect_id": "Q1207-48"
+        "reason": "三档新增标题与提交动作均为「新增出口报价」。自动化回归验证编辑标题和提交目标。8080 现有报价已生成合同，编辑分支待有可编辑样本后验收。",
+        "defect_id": "Q1207-48",
+        "defect_retest": {
+          "date": "2026-12-15",
+          "bundle": "index-BVtlAsVx.js",
+          "result": "通过",
+          "evidence": "../../UIQA-20261214/workflow-500/三项复验/复验报告.md"
+        }
       },
       {
         "id": "D02",
@@ -5998,7 +6006,7 @@
         "id": "D03",
         "action": "切换关联对象、清空选择",
         "expected": "旧对象的派生字段随之更新或清空；不会留下上一客户/商品的资料",
-        "result": "失败",
+        "result": "通过",
         "evidence": [
           "../../UIQA-20261214/workflow-500/逐项执行台账.md",
           "../../UIQA-20261214/workflow-500/screenshots/purchase-inquiries-relation-switched-1440-0.png",
@@ -6008,10 +6016,18 @@
           "../../UIQA-20261214/workflow-500/screenshots/purchase-inquiries-relation-switched-390-0.png",
           "../../UIQA-20261214/workflow-500/screenshots/purchase-inquiries-relation-cleared-390-0.png",
           "../../UIQA-20261214/workflow-500/screenshots/purchase-inquiries-product-cleared-1440.png",
-          "../../UIQA-20261214/workflow-500/screenshots/purchase-inquiries-product-cleared-1280.png"
+          "../../UIQA-20261214/workflow-500/screenshots/purchase-inquiries-product-cleared-1280.png",
+          "../../UIQA-20261214/workflow-500/三项复验/复验报告.md",
+          "../../UIQA-20261214/workflow-500/三项复验/screenshots/Q1207-47-cleared-390.png"
         ],
-        "reason": "2026-12-14 交互及业务续验。三档在新增采购询价选择 UIQA-ACC-01，再切换 UIQA-NAMES-01，编号和名称正确回填。点清空商品后，选择器已回到占位提示，两个只读派生字段仍显示 UIQA-NAMES-01 / UIQA图片文件名验收。已退出未提交草稿。 同样通过搜索选中 QA261112-P01 再清空。编号、名称、规格、型号和单位仍保留该商品的自动回填内容。",
-        "defect_id": "Q1207-47"
+        "reason": "三档切换演示商品后清空，商品编号、名称、规格、型号同步清空，单位回到 pcs，原询价数量和备注保留。",
+        "defect_id": "Q1207-47",
+        "defect_retest": {
+          "date": "2026-12-15",
+          "bundle": "index-BVtlAsVx.js",
+          "result": "通过",
+          "evidence": "../../UIQA-20261214/workflow-500/三项复验/复验报告.md"
+        }
       },
       {
         "id": "D04",
