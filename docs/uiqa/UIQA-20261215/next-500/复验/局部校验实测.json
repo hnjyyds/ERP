@@ -1,0 +1,4650 @@
+[
+  {
+    "route": "/purchase/invoice-notices",
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-CkjO3ahq.js",
+    "guard": "native",
+    "before": [
+      "013f0a7e-f0ad-4d1f-93f4-4f0fd2774dc0",
+      "4b72e0ac-a9fe-493c-8d8b-d2ac95a9bf3f",
+      "d4abb9be-0518-42d9-91e0-d4b431f67728"
+    ],
+    "pre": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[1]/button[1]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[1]/div[1]/label[2]/input[1]",
+      "marker": null,
+      "name": "报关单号",
+      "type": "text",
+      "value": "",
+      "native": true,
+      "validationMessage": "请填写此字段。",
+      "invalid": "false",
+      "focus": false,
+      "active": "button",
+      "description": [],
+      "local": [],
+      "errors": [],
+      "alerts": [],
+      "star": true,
+      "border": "rgb(223, 227, 232)"
+    },
+    "trigger": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[1]/button[1]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[1]/div[1]/label[2]/input[1]",
+      "marker": null,
+      "name": "报关单号",
+      "type": "text",
+      "value": "",
+      "native": true,
+      "validationMessage": "请填写此字段。",
+      "invalid": "true",
+      "focus": true,
+      "active": "purchase-invoice-customs-no",
+      "description": [
+        "请填写此字段。"
+      ],
+      "local": [
+        "请填写此字段。"
+      ],
+      "errors": [
+        "报关单号 请填写此字段。"
+      ],
+      "alerts": [
+        "请填写此字段。"
+      ],
+      "star": true,
+      "border": "rgb(196, 61, 75)"
+    },
+    "initialShot": "screenshots/purchase-invoice-notices-required-1440-initial.png",
+    "blurred": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[1]/button[1]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[1]/div[1]/label[2]/input[1]",
+      "marker": null,
+      "name": "报关单号",
+      "type": "text",
+      "value": "",
+      "native": true,
+      "validationMessage": "请填写此字段。",
+      "invalid": "true",
+      "focus": false,
+      "active": "button",
+      "description": [
+        "请填写此字段。"
+      ],
+      "local": [
+        "请填写此字段。"
+      ],
+      "errors": [
+        "报关单号 请填写此字段。"
+      ],
+      "alerts": [
+        "请填写此字段。"
+      ],
+      "star": true,
+      "border": "rgb(196, 61, 75)"
+    },
+    "blurredShot": "screenshots/purchase-invoice-notices-required-1440-blurred.png",
+    "refocused": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[1]/button[1]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[1]/div[1]/label[2]/input[1]",
+      "marker": null,
+      "name": "报关单号",
+      "type": "text",
+      "value": "",
+      "native": true,
+      "validationMessage": "请填写此字段。",
+      "invalid": "true",
+      "focus": true,
+      "active": "purchase-invoice-customs-no",
+      "description": [
+        "请填写此字段。"
+      ],
+      "local": [
+        "请填写此字段。"
+      ],
+      "errors": [
+        "报关单号 请填写此字段。"
+      ],
+      "alerts": [
+        "请填写此字段。"
+      ],
+      "star": true,
+      "border": "rgb(196, 61, 75)"
+    },
+    "corrected": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[1]/button[1]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[1]/div[1]/label[2]/input[1]",
+      "marker": null,
+      "name": "报关单号",
+      "type": "text",
+      "value": "UIQA-未保存字段",
+      "native": false,
+      "validationMessage": "",
+      "invalid": "false",
+      "focus": true,
+      "active": "purchase-invoice-customs-no",
+      "description": [],
+      "local": [],
+      "errors": [],
+      "alerts": [],
+      "star": true,
+      "border": "rgb(223, 227, 232)"
+    },
+    "correctedShot": "screenshots/purchase-invoice-notices-required-1440-corrected.png",
+    "after": [
+      "013f0a7e-f0ad-4d1f-93f4-4f0fd2774dc0",
+      "4b72e0ac-a9fe-493c-8d8b-d2ac95a9bf3f",
+      "d4abb9be-0518-42d9-91e0-d4b431f67728"
+    ]
+  },
+  {
+    "route": "/purchase/invoice-notices",
+    "view": [
+      1280,
+      720
+    ],
+    "build": "index-CkjO3ahq.js",
+    "guard": "native",
+    "before": [
+      "013f0a7e-f0ad-4d1f-93f4-4f0fd2774dc0",
+      "4b72e0ac-a9fe-493c-8d8b-d2ac95a9bf3f",
+      "d4abb9be-0518-42d9-91e0-d4b431f67728"
+    ],
+    "pre": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[1]/button[1]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[1]/div[1]/label[2]/input[1]",
+      "marker": null,
+      "name": "报关单号",
+      "type": "text",
+      "value": "",
+      "native": true,
+      "validationMessage": "请填写此字段。",
+      "invalid": "false",
+      "focus": false,
+      "active": "button",
+      "description": [],
+      "local": [],
+      "errors": [],
+      "alerts": [],
+      "star": true,
+      "border": "rgb(223, 227, 232)"
+    },
+    "trigger": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[1]/button[1]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[1]/div[1]/label[2]/input[1]",
+      "marker": null,
+      "name": "报关单号",
+      "type": "text",
+      "value": "",
+      "native": true,
+      "validationMessage": "请填写此字段。",
+      "invalid": "true",
+      "focus": true,
+      "active": "purchase-invoice-customs-no",
+      "description": [
+        "请填写此字段。"
+      ],
+      "local": [
+        "请填写此字段。"
+      ],
+      "errors": [
+        "报关单号 请填写此字段。"
+      ],
+      "alerts": [
+        "请填写此字段。"
+      ],
+      "star": true,
+      "border": "rgb(196, 61, 75)"
+    },
+    "initialShot": "screenshots/purchase-invoice-notices-required-1280-initial.png",
+    "blurred": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[1]/button[1]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[1]/div[1]/label[2]/input[1]",
+      "marker": null,
+      "name": "报关单号",
+      "type": "text",
+      "value": "",
+      "native": true,
+      "validationMessage": "请填写此字段。",
+      "invalid": "true",
+      "focus": false,
+      "active": "button",
+      "description": [
+        "请填写此字段。"
+      ],
+      "local": [
+        "请填写此字段。"
+      ],
+      "errors": [
+        "报关单号 请填写此字段。"
+      ],
+      "alerts": [
+        "请填写此字段。"
+      ],
+      "star": true,
+      "border": "rgb(196, 61, 75)"
+    },
+    "blurredShot": "screenshots/purchase-invoice-notices-required-1280-blurred.png",
+    "refocused": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[1]/button[1]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[1]/div[1]/label[2]/input[1]",
+      "marker": null,
+      "name": "报关单号",
+      "type": "text",
+      "value": "",
+      "native": true,
+      "validationMessage": "请填写此字段。",
+      "invalid": "true",
+      "focus": true,
+      "active": "purchase-invoice-customs-no",
+      "description": [
+        "请填写此字段。"
+      ],
+      "local": [
+        "请填写此字段。"
+      ],
+      "errors": [
+        "报关单号 请填写此字段。"
+      ],
+      "alerts": [
+        "请填写此字段。"
+      ],
+      "star": true,
+      "border": "rgb(196, 61, 75)"
+    },
+    "corrected": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[1]/button[1]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[1]/div[1]/label[2]/input[1]",
+      "marker": null,
+      "name": "报关单号",
+      "type": "text",
+      "value": "UIQA-未保存字段",
+      "native": false,
+      "validationMessage": "",
+      "invalid": "false",
+      "focus": true,
+      "active": "purchase-invoice-customs-no",
+      "description": [],
+      "local": [],
+      "errors": [],
+      "alerts": [],
+      "star": true,
+      "border": "rgb(223, 227, 232)"
+    },
+    "correctedShot": "screenshots/purchase-invoice-notices-required-1280-corrected.png",
+    "after": [
+      "013f0a7e-f0ad-4d1f-93f4-4f0fd2774dc0",
+      "4b72e0ac-a9fe-493c-8d8b-d2ac95a9bf3f",
+      "d4abb9be-0518-42d9-91e0-d4b431f67728"
+    ]
+  },
+  {
+    "route": "/purchase/invoice-notices",
+    "view": [
+      390,
+      844
+    ],
+    "build": "index-CkjO3ahq.js",
+    "guard": "native",
+    "before": [
+      "013f0a7e-f0ad-4d1f-93f4-4f0fd2774dc0",
+      "4b72e0ac-a9fe-493c-8d8b-d2ac95a9bf3f",
+      "d4abb9be-0518-42d9-91e0-d4b431f67728"
+    ],
+    "pre": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[1]/button[1]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[1]/div[1]/label[2]/input[1]",
+      "marker": null,
+      "name": "报关单号",
+      "type": "text",
+      "value": "",
+      "native": true,
+      "validationMessage": "请填写此字段。",
+      "invalid": "false",
+      "focus": false,
+      "active": "button",
+      "description": [],
+      "local": [],
+      "errors": [],
+      "alerts": [],
+      "star": true,
+      "border": "rgb(223, 227, 232)"
+    },
+    "trigger": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[1]/button[1]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[1]/div[1]/label[2]/input[1]",
+      "marker": null,
+      "name": "报关单号",
+      "type": "text",
+      "value": "",
+      "native": true,
+      "validationMessage": "请填写此字段。",
+      "invalid": "true",
+      "focus": true,
+      "active": "purchase-invoice-customs-no",
+      "description": [
+        "请填写此字段。"
+      ],
+      "local": [
+        "请填写此字段。"
+      ],
+      "errors": [
+        "报关单号 请填写此字段。"
+      ],
+      "alerts": [
+        "请填写此字段。"
+      ],
+      "star": true,
+      "border": "rgb(196, 61, 75)"
+    },
+    "initialShot": "screenshots/purchase-invoice-notices-required-390-initial.png",
+    "blurred": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[1]/button[1]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[1]/div[1]/label[2]/input[1]",
+      "marker": null,
+      "name": "报关单号",
+      "type": "text",
+      "value": "",
+      "native": true,
+      "validationMessage": "请填写此字段。",
+      "invalid": "true",
+      "focus": false,
+      "active": "button",
+      "description": [
+        "请填写此字段。"
+      ],
+      "local": [
+        "请填写此字段。"
+      ],
+      "errors": [
+        "报关单号 请填写此字段。"
+      ],
+      "alerts": [
+        "请填写此字段。"
+      ],
+      "star": true,
+      "border": "rgb(196, 61, 75)"
+    },
+    "blurredShot": "screenshots/purchase-invoice-notices-required-390-blurred.png",
+    "refocused": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[1]/button[1]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[1]/div[1]/label[2]/input[1]",
+      "marker": null,
+      "name": "报关单号",
+      "type": "text",
+      "value": "",
+      "native": true,
+      "validationMessage": "请填写此字段。",
+      "invalid": "true",
+      "focus": true,
+      "active": "purchase-invoice-customs-no",
+      "description": [
+        "请填写此字段。"
+      ],
+      "local": [
+        "请填写此字段。"
+      ],
+      "errors": [
+        "报关单号 请填写此字段。"
+      ],
+      "alerts": [
+        "请填写此字段。"
+      ],
+      "star": true,
+      "border": "rgb(196, 61, 75)"
+    },
+    "corrected": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[1]/button[1]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[1]/div[1]/label[2]/input[1]",
+      "marker": null,
+      "name": "报关单号",
+      "type": "text",
+      "value": "UIQA-未保存字段",
+      "native": false,
+      "validationMessage": "",
+      "invalid": "false",
+      "focus": true,
+      "active": "purchase-invoice-customs-no",
+      "description": [],
+      "local": [],
+      "errors": [],
+      "alerts": [],
+      "star": true,
+      "border": "rgb(223, 227, 232)"
+    },
+    "correctedShot": "screenshots/purchase-invoice-notices-required-390-corrected.png",
+    "after": [
+      "013f0a7e-f0ad-4d1f-93f4-4f0fd2774dc0",
+      "4b72e0ac-a9fe-493c-8d8b-d2ac95a9bf3f",
+      "d4abb9be-0518-42d9-91e0-d4b431f67728"
+    ]
+  },
+  {
+    "route": "/purchase/followup",
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-CkjO3ahq.js",
+    "guard": "native",
+    "before": [
+      "f4189d03-0570-4cd2-9a30-6818446320e3"
+    ],
+    "pre": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[1]/button[1]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[1]/div[1]/label[1]/input[1]",
+      "marker": null,
+      "name": "模板名称",
+      "type": "text",
+      "value": "",
+      "native": true,
+      "validationMessage": "请填写此字段。",
+      "invalid": null,
+      "focus": true,
+      "active": "followup-template-name",
+      "description": [],
+      "local": [],
+      "errors": [],
+      "alerts": [],
+      "star": true,
+      "border": "rgb(223, 227, 232)"
+    },
+    "trigger": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[1]/button[1]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[1]/div[1]/label[1]/input[1]",
+      "marker": null,
+      "name": "模板名称",
+      "type": "text",
+      "value": "",
+      "native": true,
+      "validationMessage": "请填写此字段。",
+      "invalid": "true",
+      "focus": true,
+      "active": "followup-template-name",
+      "description": [
+        "请填写此字段。"
+      ],
+      "local": [
+        "请填写此字段。"
+      ],
+      "errors": [
+        "模板名称 请填写此字段。"
+      ],
+      "alerts": [
+        "请填写此字段。"
+      ],
+      "star": true,
+      "border": "rgb(196, 61, 75)"
+    },
+    "initialShot": "screenshots/purchase-followup-required-1440-initial.png",
+    "blurred": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[1]/button[1]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[1]/div[1]/label[1]/input[1]",
+      "marker": null,
+      "name": "模板名称",
+      "type": "text",
+      "value": "",
+      "native": true,
+      "validationMessage": "请填写此字段。",
+      "invalid": "true",
+      "focus": false,
+      "active": "button",
+      "description": [
+        "请填写此字段。"
+      ],
+      "local": [
+        "请填写此字段。"
+      ],
+      "errors": [
+        "模板名称 请填写此字段。"
+      ],
+      "alerts": [
+        "请填写此字段。"
+      ],
+      "star": true,
+      "border": "rgb(196, 61, 75)"
+    },
+    "blurredShot": "screenshots/purchase-followup-required-1440-blurred.png",
+    "refocused": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[1]/button[1]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[1]/div[1]/label[1]/input[1]",
+      "marker": null,
+      "name": "模板名称",
+      "type": "text",
+      "value": "",
+      "native": true,
+      "validationMessage": "请填写此字段。",
+      "invalid": "true",
+      "focus": true,
+      "active": "followup-template-name",
+      "description": [
+        "请填写此字段。"
+      ],
+      "local": [
+        "请填写此字段。"
+      ],
+      "errors": [
+        "模板名称 请填写此字段。"
+      ],
+      "alerts": [
+        "请填写此字段。"
+      ],
+      "star": true,
+      "border": "rgb(196, 61, 75)"
+    },
+    "corrected": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[1]/button[1]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[1]/div[1]/label[1]/input[1]",
+      "marker": null,
+      "name": "模板名称",
+      "type": "text",
+      "value": "UIQA-未保存字段",
+      "native": false,
+      "validationMessage": "",
+      "invalid": null,
+      "focus": true,
+      "active": "followup-template-name",
+      "description": [],
+      "local": [],
+      "errors": [],
+      "alerts": [],
+      "star": true,
+      "border": "rgb(223, 227, 232)"
+    },
+    "correctedShot": "screenshots/purchase-followup-required-1440-corrected.png",
+    "after": [
+      "f4189d03-0570-4cd2-9a30-6818446320e3"
+    ]
+  },
+  {
+    "route": "/purchase/followup",
+    "view": [
+      1280,
+      720
+    ],
+    "build": "index-CkjO3ahq.js",
+    "guard": "native",
+    "before": [
+      "f4189d03-0570-4cd2-9a30-6818446320e3"
+    ],
+    "pre": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[1]/button[1]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[1]/div[1]/label[1]/input[1]",
+      "marker": null,
+      "name": "模板名称",
+      "type": "text",
+      "value": "",
+      "native": true,
+      "validationMessage": "请填写此字段。",
+      "invalid": null,
+      "focus": true,
+      "active": "followup-template-name",
+      "description": [],
+      "local": [],
+      "errors": [],
+      "alerts": [],
+      "star": true,
+      "border": "rgb(223, 227, 232)"
+    },
+    "trigger": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[1]/button[1]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[1]/div[1]/label[1]/input[1]",
+      "marker": null,
+      "name": "模板名称",
+      "type": "text",
+      "value": "",
+      "native": true,
+      "validationMessage": "请填写此字段。",
+      "invalid": "true",
+      "focus": true,
+      "active": "followup-template-name",
+      "description": [
+        "请填写此字段。"
+      ],
+      "local": [
+        "请填写此字段。"
+      ],
+      "errors": [
+        "模板名称 请填写此字段。"
+      ],
+      "alerts": [
+        "请填写此字段。"
+      ],
+      "star": true,
+      "border": "rgb(196, 61, 75)"
+    },
+    "initialShot": "screenshots/purchase-followup-required-1280-initial.png",
+    "blurred": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[1]/button[1]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[1]/div[1]/label[1]/input[1]",
+      "marker": null,
+      "name": "模板名称",
+      "type": "text",
+      "value": "",
+      "native": true,
+      "validationMessage": "请填写此字段。",
+      "invalid": "true",
+      "focus": false,
+      "active": "button",
+      "description": [
+        "请填写此字段。"
+      ],
+      "local": [
+        "请填写此字段。"
+      ],
+      "errors": [
+        "模板名称 请填写此字段。"
+      ],
+      "alerts": [
+        "请填写此字段。"
+      ],
+      "star": true,
+      "border": "rgb(196, 61, 75)"
+    },
+    "blurredShot": "screenshots/purchase-followup-required-1280-blurred.png",
+    "refocused": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[1]/button[1]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[1]/div[1]/label[1]/input[1]",
+      "marker": null,
+      "name": "模板名称",
+      "type": "text",
+      "value": "",
+      "native": true,
+      "validationMessage": "请填写此字段。",
+      "invalid": "true",
+      "focus": true,
+      "active": "followup-template-name",
+      "description": [
+        "请填写此字段。"
+      ],
+      "local": [
+        "请填写此字段。"
+      ],
+      "errors": [
+        "模板名称 请填写此字段。"
+      ],
+      "alerts": [
+        "请填写此字段。"
+      ],
+      "star": true,
+      "border": "rgb(196, 61, 75)"
+    },
+    "corrected": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[1]/button[1]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[1]/div[1]/label[1]/input[1]",
+      "marker": null,
+      "name": "模板名称",
+      "type": "text",
+      "value": "UIQA-未保存字段",
+      "native": false,
+      "validationMessage": "",
+      "invalid": null,
+      "focus": true,
+      "active": "followup-template-name",
+      "description": [],
+      "local": [],
+      "errors": [],
+      "alerts": [],
+      "star": true,
+      "border": "rgb(223, 227, 232)"
+    },
+    "correctedShot": "screenshots/purchase-followup-required-1280-corrected.png",
+    "after": [
+      "f4189d03-0570-4cd2-9a30-6818446320e3"
+    ]
+  },
+  {
+    "route": "/purchase/followup",
+    "view": [
+      390,
+      844
+    ],
+    "build": "index-CkjO3ahq.js",
+    "guard": "native",
+    "before": [
+      "f4189d03-0570-4cd2-9a30-6818446320e3"
+    ],
+    "pre": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[1]/button[1]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[1]/div[1]/label[1]/input[1]",
+      "marker": null,
+      "name": "模板名称",
+      "type": "text",
+      "value": "",
+      "native": true,
+      "validationMessage": "请填写此字段。",
+      "invalid": null,
+      "focus": true,
+      "active": "followup-template-name",
+      "description": [],
+      "local": [],
+      "errors": [],
+      "alerts": [],
+      "star": true,
+      "border": "rgb(223, 227, 232)"
+    },
+    "trigger": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[1]/button[1]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[1]/div[1]/label[1]/input[1]",
+      "marker": null,
+      "name": "模板名称",
+      "type": "text",
+      "value": "",
+      "native": true,
+      "validationMessage": "请填写此字段。",
+      "invalid": "true",
+      "focus": true,
+      "active": "followup-template-name",
+      "description": [
+        "请填写此字段。"
+      ],
+      "local": [
+        "请填写此字段。"
+      ],
+      "errors": [
+        "模板名称 请填写此字段。"
+      ],
+      "alerts": [
+        "请填写此字段。"
+      ],
+      "star": true,
+      "border": "rgb(196, 61, 75)"
+    },
+    "initialShot": "screenshots/purchase-followup-required-390-initial.png",
+    "blurred": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[1]/button[1]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[1]/div[1]/label[1]/input[1]",
+      "marker": null,
+      "name": "模板名称",
+      "type": "text",
+      "value": "",
+      "native": true,
+      "validationMessage": "请填写此字段。",
+      "invalid": "true",
+      "focus": false,
+      "active": "button",
+      "description": [
+        "请填写此字段。"
+      ],
+      "local": [
+        "请填写此字段。"
+      ],
+      "errors": [
+        "模板名称 请填写此字段。"
+      ],
+      "alerts": [
+        "请填写此字段。"
+      ],
+      "star": true,
+      "border": "rgb(196, 61, 75)"
+    },
+    "blurredShot": "screenshots/purchase-followup-required-390-blurred.png",
+    "refocused": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[1]/button[1]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[1]/div[1]/label[1]/input[1]",
+      "marker": null,
+      "name": "模板名称",
+      "type": "text",
+      "value": "",
+      "native": true,
+      "validationMessage": "请填写此字段。",
+      "invalid": "true",
+      "focus": true,
+      "active": "followup-template-name",
+      "description": [
+        "请填写此字段。"
+      ],
+      "local": [
+        "请填写此字段。"
+      ],
+      "errors": [
+        "模板名称 请填写此字段。"
+      ],
+      "alerts": [
+        "请填写此字段。"
+      ],
+      "star": true,
+      "border": "rgb(196, 61, 75)"
+    },
+    "corrected": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[1]/button[1]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[1]/div[1]/label[1]/input[1]",
+      "marker": null,
+      "name": "模板名称",
+      "type": "text",
+      "value": "UIQA-未保存字段",
+      "native": false,
+      "validationMessage": "",
+      "invalid": null,
+      "focus": true,
+      "active": "followup-template-name",
+      "description": [],
+      "local": [],
+      "errors": [],
+      "alerts": [],
+      "star": true,
+      "border": "rgb(223, 227, 232)"
+    },
+    "correctedShot": "screenshots/purchase-followup-required-390-corrected.png",
+    "after": [
+      "f4189d03-0570-4cd2-9a30-6818446320e3"
+    ]
+  },
+  {
+    "route": "/warehouse/inbound-plans",
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-CkjO3ahq.js",
+    "guard": "native",
+    "before": [
+      "0f1e8d8b-f7cc-4745-bf89-4062e8153de5"
+    ],
+    "pre": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[2]/button[1]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[2]/label[2]/input[1]",
+      "marker": null,
+      "name": "经办人",
+      "type": "text",
+      "value": "",
+      "native": true,
+      "validationMessage": "请填写此字段。",
+      "invalid": null,
+      "focus": false,
+      "active": "inbound-location-id",
+      "description": [],
+      "local": [],
+      "errors": [],
+      "alerts": [],
+      "star": true,
+      "border": "rgb(223, 227, 232)"
+    },
+    "trigger": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[2]/button[1]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[2]/label[2]/input[1]",
+      "marker": null,
+      "name": "经办人",
+      "type": "text",
+      "value": "",
+      "native": true,
+      "validationMessage": "请填写此字段。",
+      "invalid": "true",
+      "focus": true,
+      "active": "inbound-operator-name",
+      "description": [
+        "请填写此字段。"
+      ],
+      "local": [
+        "请填写此字段。"
+      ],
+      "errors": [
+        "经办人 请填写此字段。"
+      ],
+      "alerts": [
+        "请填写此字段。"
+      ],
+      "star": true,
+      "border": "rgb(196, 61, 75)"
+    },
+    "initialShot": "screenshots/warehouse-inbound-plans-required-1440-initial.png",
+    "blurred": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[2]/button[1]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[2]/label[2]/input[1]",
+      "marker": null,
+      "name": "经办人",
+      "type": "text",
+      "value": "",
+      "native": true,
+      "validationMessage": "请填写此字段。",
+      "invalid": "true",
+      "focus": false,
+      "active": "button",
+      "description": [
+        "请填写此字段。"
+      ],
+      "local": [
+        "请填写此字段。"
+      ],
+      "errors": [
+        "经办人 请填写此字段。"
+      ],
+      "alerts": [
+        "请填写此字段。"
+      ],
+      "star": true,
+      "border": "rgb(196, 61, 75)"
+    },
+    "blurredShot": "screenshots/warehouse-inbound-plans-required-1440-blurred.png",
+    "refocused": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[2]/button[1]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[2]/label[2]/input[1]",
+      "marker": null,
+      "name": "经办人",
+      "type": "text",
+      "value": "",
+      "native": true,
+      "validationMessage": "请填写此字段。",
+      "invalid": "true",
+      "focus": true,
+      "active": "inbound-operator-name",
+      "description": [
+        "请填写此字段。"
+      ],
+      "local": [
+        "请填写此字段。"
+      ],
+      "errors": [
+        "经办人 请填写此字段。"
+      ],
+      "alerts": [
+        "请填写此字段。"
+      ],
+      "star": true,
+      "border": "rgb(196, 61, 75)"
+    },
+    "corrected": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[2]/button[1]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[2]/label[2]/input[1]",
+      "marker": null,
+      "name": "经办人",
+      "type": "text",
+      "value": "UIQA-未保存字段",
+      "native": false,
+      "validationMessage": "",
+      "invalid": null,
+      "focus": true,
+      "active": "inbound-operator-name",
+      "description": [],
+      "local": [],
+      "errors": [],
+      "alerts": [],
+      "star": true,
+      "border": "rgb(223, 227, 232)"
+    },
+    "correctedShot": "screenshots/warehouse-inbound-plans-required-1440-corrected.png",
+    "after": [
+      "0f1e8d8b-f7cc-4745-bf89-4062e8153de5"
+    ]
+  },
+  {
+    "route": "/warehouse/inbound-plans",
+    "view": [
+      1280,
+      720
+    ],
+    "build": "index-CkjO3ahq.js",
+    "guard": "native",
+    "before": [
+      "0f1e8d8b-f7cc-4745-bf89-4062e8153de5"
+    ],
+    "pre": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[2]/button[1]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[2]/label[2]/input[1]",
+      "marker": null,
+      "name": "经办人",
+      "type": "text",
+      "value": "",
+      "native": true,
+      "validationMessage": "请填写此字段。",
+      "invalid": null,
+      "focus": false,
+      "active": "inbound-location-id",
+      "description": [],
+      "local": [],
+      "errors": [],
+      "alerts": [],
+      "star": true,
+      "border": "rgb(223, 227, 232)"
+    },
+    "trigger": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[2]/button[1]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[2]/label[2]/input[1]",
+      "marker": null,
+      "name": "经办人",
+      "type": "text",
+      "value": "",
+      "native": true,
+      "validationMessage": "请填写此字段。",
+      "invalid": "true",
+      "focus": true,
+      "active": "inbound-operator-name",
+      "description": [
+        "请填写此字段。"
+      ],
+      "local": [
+        "请填写此字段。"
+      ],
+      "errors": [
+        "经办人 请填写此字段。"
+      ],
+      "alerts": [
+        "请填写此字段。"
+      ],
+      "star": true,
+      "border": "rgb(196, 61, 75)"
+    },
+    "initialShot": "screenshots/warehouse-inbound-plans-required-1280-initial.png",
+    "blurred": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[2]/button[1]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[2]/label[2]/input[1]",
+      "marker": null,
+      "name": "经办人",
+      "type": "text",
+      "value": "",
+      "native": true,
+      "validationMessage": "请填写此字段。",
+      "invalid": "true",
+      "focus": false,
+      "active": "button",
+      "description": [
+        "请填写此字段。"
+      ],
+      "local": [
+        "请填写此字段。"
+      ],
+      "errors": [
+        "经办人 请填写此字段。"
+      ],
+      "alerts": [
+        "请填写此字段。"
+      ],
+      "star": true,
+      "border": "rgb(196, 61, 75)"
+    },
+    "blurredShot": "screenshots/warehouse-inbound-plans-required-1280-blurred.png",
+    "refocused": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[2]/button[1]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[2]/label[2]/input[1]",
+      "marker": null,
+      "name": "经办人",
+      "type": "text",
+      "value": "",
+      "native": true,
+      "validationMessage": "请填写此字段。",
+      "invalid": "true",
+      "focus": true,
+      "active": "inbound-operator-name",
+      "description": [
+        "请填写此字段。"
+      ],
+      "local": [
+        "请填写此字段。"
+      ],
+      "errors": [
+        "经办人 请填写此字段。"
+      ],
+      "alerts": [
+        "请填写此字段。"
+      ],
+      "star": true,
+      "border": "rgb(196, 61, 75)"
+    },
+    "corrected": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[2]/button[1]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[2]/label[2]/input[1]",
+      "marker": null,
+      "name": "经办人",
+      "type": "text",
+      "value": "UIQA-未保存字段",
+      "native": false,
+      "validationMessage": "",
+      "invalid": null,
+      "focus": true,
+      "active": "inbound-operator-name",
+      "description": [],
+      "local": [],
+      "errors": [],
+      "alerts": [],
+      "star": true,
+      "border": "rgb(223, 227, 232)"
+    },
+    "correctedShot": "screenshots/warehouse-inbound-plans-required-1280-corrected.png",
+    "after": [
+      "0f1e8d8b-f7cc-4745-bf89-4062e8153de5"
+    ]
+  },
+  {
+    "route": "/warehouse/inbound-plans",
+    "view": [
+      390,
+      844
+    ],
+    "build": "index-CkjO3ahq.js",
+    "guard": "native",
+    "before": [
+      "0f1e8d8b-f7cc-4745-bf89-4062e8153de5"
+    ],
+    "pre": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[2]/button[1]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[2]/label[2]/input[1]",
+      "marker": null,
+      "name": "经办人",
+      "type": "text",
+      "value": "",
+      "native": true,
+      "validationMessage": "请填写此字段。",
+      "invalid": null,
+      "focus": false,
+      "active": "inbound-location-id",
+      "description": [],
+      "local": [],
+      "errors": [],
+      "alerts": [],
+      "star": true,
+      "border": "rgb(223, 227, 232)"
+    },
+    "trigger": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[2]/button[1]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[2]/label[2]/input[1]",
+      "marker": null,
+      "name": "经办人",
+      "type": "text",
+      "value": "",
+      "native": true,
+      "validationMessage": "请填写此字段。",
+      "invalid": "true",
+      "focus": true,
+      "active": "inbound-operator-name",
+      "description": [
+        "请填写此字段。"
+      ],
+      "local": [
+        "请填写此字段。"
+      ],
+      "errors": [
+        "经办人 请填写此字段。"
+      ],
+      "alerts": [
+        "请填写此字段。"
+      ],
+      "star": true,
+      "border": "rgb(196, 61, 75)"
+    },
+    "initialShot": "screenshots/warehouse-inbound-plans-required-390-initial.png",
+    "blurred": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[2]/button[1]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[2]/label[2]/input[1]",
+      "marker": null,
+      "name": "经办人",
+      "type": "text",
+      "value": "",
+      "native": true,
+      "validationMessage": "请填写此字段。",
+      "invalid": "true",
+      "focus": false,
+      "active": "button",
+      "description": [
+        "请填写此字段。"
+      ],
+      "local": [
+        "请填写此字段。"
+      ],
+      "errors": [
+        "经办人 请填写此字段。"
+      ],
+      "alerts": [
+        "请填写此字段。"
+      ],
+      "star": true,
+      "border": "rgb(196, 61, 75)"
+    },
+    "blurredShot": "screenshots/warehouse-inbound-plans-required-390-blurred.png",
+    "refocused": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[2]/button[1]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[2]/label[2]/input[1]",
+      "marker": null,
+      "name": "经办人",
+      "type": "text",
+      "value": "",
+      "native": true,
+      "validationMessage": "请填写此字段。",
+      "invalid": "true",
+      "focus": true,
+      "active": "inbound-operator-name",
+      "description": [
+        "请填写此字段。"
+      ],
+      "local": [
+        "请填写此字段。"
+      ],
+      "errors": [
+        "经办人 请填写此字段。"
+      ],
+      "alerts": [
+        "请填写此字段。"
+      ],
+      "star": true,
+      "border": "rgb(196, 61, 75)"
+    },
+    "corrected": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[2]/button[1]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[2]/label[2]/input[1]",
+      "marker": null,
+      "name": "经办人",
+      "type": "text",
+      "value": "UIQA-未保存字段",
+      "native": false,
+      "validationMessage": "",
+      "invalid": null,
+      "focus": true,
+      "active": "inbound-operator-name",
+      "description": [],
+      "local": [],
+      "errors": [],
+      "alerts": [],
+      "star": true,
+      "border": "rgb(223, 227, 232)"
+    },
+    "correctedShot": "screenshots/warehouse-inbound-plans-required-390-corrected.png",
+    "after": [
+      "0f1e8d8b-f7cc-4745-bf89-4062e8153de5"
+    ]
+  },
+  {
+    "route": "/warehouse/outbound-plans",
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-CkjO3ahq.js",
+    "guard": "native",
+    "before": [
+      "ed854737-58ac-45de-8c22-39d2b51e8f57"
+    ],
+    "pre": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[2]/button[1]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[2]/label[2]/input[1]",
+      "marker": null,
+      "name": "经办人",
+      "type": "text",
+      "value": "",
+      "native": true,
+      "validationMessage": "请填写此字段。",
+      "invalid": null,
+      "focus": false,
+      "active": "outbound-location-id",
+      "description": [],
+      "local": [],
+      "errors": [],
+      "alerts": [],
+      "star": true,
+      "border": "rgb(223, 227, 232)"
+    },
+    "trigger": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[2]/button[1]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[2]/label[2]/input[1]",
+      "marker": null,
+      "name": "经办人",
+      "type": "text",
+      "value": "",
+      "native": true,
+      "validationMessage": "请填写此字段。",
+      "invalid": "true",
+      "focus": true,
+      "active": "outbound-operator-name",
+      "description": [
+        "请填写此字段。"
+      ],
+      "local": [
+        "请填写此字段。"
+      ],
+      "errors": [
+        "经办人 请填写此字段。"
+      ],
+      "alerts": [
+        "请填写此字段。"
+      ],
+      "star": true,
+      "border": "rgb(196, 61, 75)"
+    },
+    "initialShot": "screenshots/warehouse-outbound-plans-required-1440-initial.png",
+    "blurred": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[2]/button[1]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[2]/label[2]/input[1]",
+      "marker": null,
+      "name": "经办人",
+      "type": "text",
+      "value": "",
+      "native": true,
+      "validationMessage": "请填写此字段。",
+      "invalid": "true",
+      "focus": false,
+      "active": "button",
+      "description": [
+        "请填写此字段。"
+      ],
+      "local": [
+        "请填写此字段。"
+      ],
+      "errors": [
+        "经办人 请填写此字段。"
+      ],
+      "alerts": [
+        "请填写此字段。"
+      ],
+      "star": true,
+      "border": "rgb(196, 61, 75)"
+    },
+    "blurredShot": "screenshots/warehouse-outbound-plans-required-1440-blurred.png",
+    "refocused": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[2]/button[1]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[2]/label[2]/input[1]",
+      "marker": null,
+      "name": "经办人",
+      "type": "text",
+      "value": "",
+      "native": true,
+      "validationMessage": "请填写此字段。",
+      "invalid": "true",
+      "focus": true,
+      "active": "outbound-operator-name",
+      "description": [
+        "请填写此字段。"
+      ],
+      "local": [
+        "请填写此字段。"
+      ],
+      "errors": [
+        "经办人 请填写此字段。"
+      ],
+      "alerts": [
+        "请填写此字段。"
+      ],
+      "star": true,
+      "border": "rgb(196, 61, 75)"
+    },
+    "corrected": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[2]/button[1]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[2]/label[2]/input[1]",
+      "marker": null,
+      "name": "经办人",
+      "type": "text",
+      "value": "UIQA-未保存字段",
+      "native": false,
+      "validationMessage": "",
+      "invalid": null,
+      "focus": true,
+      "active": "outbound-operator-name",
+      "description": [],
+      "local": [],
+      "errors": [],
+      "alerts": [],
+      "star": true,
+      "border": "rgb(223, 227, 232)"
+    },
+    "correctedShot": "screenshots/warehouse-outbound-plans-required-1440-corrected.png",
+    "after": [
+      "ed854737-58ac-45de-8c22-39d2b51e8f57"
+    ]
+  },
+  {
+    "route": "/warehouse/outbound-plans",
+    "view": [
+      1280,
+      720
+    ],
+    "build": "index-CkjO3ahq.js",
+    "guard": "native",
+    "before": [
+      "ed854737-58ac-45de-8c22-39d2b51e8f57"
+    ],
+    "pre": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[2]/button[1]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[2]/label[2]/input[1]",
+      "marker": null,
+      "name": "经办人",
+      "type": "text",
+      "value": "",
+      "native": true,
+      "validationMessage": "请填写此字段。",
+      "invalid": null,
+      "focus": false,
+      "active": "outbound-location-id",
+      "description": [],
+      "local": [],
+      "errors": [],
+      "alerts": [],
+      "star": true,
+      "border": "rgb(223, 227, 232)"
+    },
+    "trigger": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[2]/button[1]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[2]/label[2]/input[1]",
+      "marker": null,
+      "name": "经办人",
+      "type": "text",
+      "value": "",
+      "native": true,
+      "validationMessage": "请填写此字段。",
+      "invalid": "true",
+      "focus": true,
+      "active": "outbound-operator-name",
+      "description": [
+        "请填写此字段。"
+      ],
+      "local": [
+        "请填写此字段。"
+      ],
+      "errors": [
+        "经办人 请填写此字段。"
+      ],
+      "alerts": [
+        "请填写此字段。"
+      ],
+      "star": true,
+      "border": "rgb(196, 61, 75)"
+    },
+    "initialShot": "screenshots/warehouse-outbound-plans-required-1280-initial.png",
+    "blurred": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[2]/button[1]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[2]/label[2]/input[1]",
+      "marker": null,
+      "name": "经办人",
+      "type": "text",
+      "value": "",
+      "native": true,
+      "validationMessage": "请填写此字段。",
+      "invalid": "true",
+      "focus": false,
+      "active": "button",
+      "description": [
+        "请填写此字段。"
+      ],
+      "local": [
+        "请填写此字段。"
+      ],
+      "errors": [
+        "经办人 请填写此字段。"
+      ],
+      "alerts": [
+        "请填写此字段。"
+      ],
+      "star": true,
+      "border": "rgb(196, 61, 75)"
+    },
+    "blurredShot": "screenshots/warehouse-outbound-plans-required-1280-blurred.png",
+    "refocused": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[2]/button[1]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[2]/label[2]/input[1]",
+      "marker": null,
+      "name": "经办人",
+      "type": "text",
+      "value": "",
+      "native": true,
+      "validationMessage": "请填写此字段。",
+      "invalid": "true",
+      "focus": true,
+      "active": "outbound-operator-name",
+      "description": [
+        "请填写此字段。"
+      ],
+      "local": [
+        "请填写此字段。"
+      ],
+      "errors": [
+        "经办人 请填写此字段。"
+      ],
+      "alerts": [
+        "请填写此字段。"
+      ],
+      "star": true,
+      "border": "rgb(196, 61, 75)"
+    },
+    "corrected": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[2]/button[1]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[2]/label[2]/input[1]",
+      "marker": null,
+      "name": "经办人",
+      "type": "text",
+      "value": "UIQA-未保存字段",
+      "native": false,
+      "validationMessage": "",
+      "invalid": null,
+      "focus": true,
+      "active": "outbound-operator-name",
+      "description": [],
+      "local": [],
+      "errors": [],
+      "alerts": [],
+      "star": true,
+      "border": "rgb(223, 227, 232)"
+    },
+    "correctedShot": "screenshots/warehouse-outbound-plans-required-1280-corrected.png",
+    "after": [
+      "ed854737-58ac-45de-8c22-39d2b51e8f57"
+    ]
+  },
+  {
+    "route": "/warehouse/outbound-plans",
+    "view": [
+      390,
+      844
+    ],
+    "build": "index-CkjO3ahq.js",
+    "guard": "native",
+    "before": [
+      "ed854737-58ac-45de-8c22-39d2b51e8f57"
+    ],
+    "pre": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[2]/button[1]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[2]/label[2]/input[1]",
+      "marker": null,
+      "name": "经办人",
+      "type": "text",
+      "value": "",
+      "native": true,
+      "validationMessage": "请填写此字段。",
+      "invalid": null,
+      "focus": false,
+      "active": "outbound-location-id",
+      "description": [],
+      "local": [],
+      "errors": [],
+      "alerts": [],
+      "star": true,
+      "border": "rgb(223, 227, 232)"
+    },
+    "trigger": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[2]/button[1]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[2]/label[2]/input[1]",
+      "marker": null,
+      "name": "经办人",
+      "type": "text",
+      "value": "",
+      "native": true,
+      "validationMessage": "请填写此字段。",
+      "invalid": "true",
+      "focus": true,
+      "active": "outbound-operator-name",
+      "description": [
+        "请填写此字段。"
+      ],
+      "local": [
+        "请填写此字段。"
+      ],
+      "errors": [
+        "经办人 请填写此字段。"
+      ],
+      "alerts": [
+        "请填写此字段。"
+      ],
+      "star": true,
+      "border": "rgb(196, 61, 75)"
+    },
+    "initialShot": "screenshots/warehouse-outbound-plans-required-390-initial.png",
+    "blurred": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[2]/button[1]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[2]/label[2]/input[1]",
+      "marker": null,
+      "name": "经办人",
+      "type": "text",
+      "value": "",
+      "native": true,
+      "validationMessage": "请填写此字段。",
+      "invalid": "true",
+      "focus": false,
+      "active": "button",
+      "description": [
+        "请填写此字段。"
+      ],
+      "local": [
+        "请填写此字段。"
+      ],
+      "errors": [
+        "经办人 请填写此字段。"
+      ],
+      "alerts": [
+        "请填写此字段。"
+      ],
+      "star": true,
+      "border": "rgb(196, 61, 75)"
+    },
+    "blurredShot": "screenshots/warehouse-outbound-plans-required-390-blurred.png",
+    "refocused": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[2]/button[1]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[2]/label[2]/input[1]",
+      "marker": null,
+      "name": "经办人",
+      "type": "text",
+      "value": "",
+      "native": true,
+      "validationMessage": "请填写此字段。",
+      "invalid": "true",
+      "focus": true,
+      "active": "outbound-operator-name",
+      "description": [
+        "请填写此字段。"
+      ],
+      "local": [
+        "请填写此字段。"
+      ],
+      "errors": [
+        "经办人 请填写此字段。"
+      ],
+      "alerts": [
+        "请填写此字段。"
+      ],
+      "star": true,
+      "border": "rgb(196, 61, 75)"
+    },
+    "corrected": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[2]/button[1]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/div[1]/form[2]/label[2]/input[1]",
+      "marker": null,
+      "name": "经办人",
+      "type": "text",
+      "value": "UIQA-未保存字段",
+      "native": false,
+      "validationMessage": "",
+      "invalid": null,
+      "focus": true,
+      "active": "outbound-operator-name",
+      "description": [],
+      "local": [],
+      "errors": [],
+      "alerts": [],
+      "star": true,
+      "border": "rgb(223, 227, 232)"
+    },
+    "correctedShot": "screenshots/warehouse-outbound-plans-required-390-corrected.png",
+    "after": [
+      "ed854737-58ac-45de-8c22-39d2b51e8f57"
+    ]
+  },
+  {
+    "route": "/finance/payments",
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-CkjO3ahq.js",
+    "guard": "explicit",
+    "before": [
+      "489f9619-6f86-433c-a412-47236257892a",
+      "015bcc0d-58cf-47cb-a10d-a0747860fd18",
+      "015bcc0d-58cf-47cb-a10d-a0747860fd18",
+      "489f9619-6f86-433c-a412-47236257892a"
+    ],
+    "pre": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[4]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[1]/label[1]/input[1]",
+      "marker": null,
+      "name": "供应商发票号",
+      "type": "text",
+      "value": "",
+      "native": false,
+      "validationMessage": "",
+      "invalid": "false",
+      "focus": false,
+      "active": "button",
+      "description": [],
+      "local": [],
+      "errors": [],
+      "alerts": [],
+      "star": true,
+      "border": "rgb(223, 227, 232)"
+    },
+    "trigger": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[4]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[1]/label[1]/input[1]",
+      "marker": null,
+      "name": "供应商发票号",
+      "type": "text",
+      "value": "",
+      "native": false,
+      "validationMessage": "",
+      "invalid": "true",
+      "focus": true,
+      "active": "supplier-invoice-no",
+      "description": [
+        "请填写供应商发票号"
+      ],
+      "local": [
+        "请填写供应商发票号"
+      ],
+      "errors": [
+        "供应商发票号 请填写供应商发票号"
+      ],
+      "alerts": [],
+      "star": true,
+      "border": "rgb(196, 61, 75)"
+    },
+    "initialShot": "screenshots/finance-payments-required-1440-initial.png",
+    "blurred": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[4]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[1]/label[1]/input[1]",
+      "marker": null,
+      "name": "供应商发票号",
+      "type": "text",
+      "value": "",
+      "native": false,
+      "validationMessage": "",
+      "invalid": "true",
+      "focus": false,
+      "active": "button",
+      "description": [
+        "请填写供应商发票号"
+      ],
+      "local": [
+        "请填写供应商发票号"
+      ],
+      "errors": [
+        "供应商发票号 请填写供应商发票号"
+      ],
+      "alerts": [],
+      "star": true,
+      "border": "rgb(196, 61, 75)"
+    },
+    "blurredShot": "screenshots/finance-payments-required-1440-blurred.png",
+    "refocused": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[4]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[1]/label[1]/input[1]",
+      "marker": null,
+      "name": "供应商发票号",
+      "type": "text",
+      "value": "",
+      "native": false,
+      "validationMessage": "",
+      "invalid": "true",
+      "focus": true,
+      "active": "supplier-invoice-no",
+      "description": [
+        "请填写供应商发票号"
+      ],
+      "local": [
+        "请填写供应商发票号"
+      ],
+      "errors": [
+        "供应商发票号 请填写供应商发票号"
+      ],
+      "alerts": [],
+      "star": true,
+      "border": "rgb(196, 61, 75)"
+    },
+    "corrected": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[4]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[1]/label[1]/input[1]",
+      "marker": null,
+      "name": "供应商发票号",
+      "type": "text",
+      "value": "UIQA-未保存字段",
+      "native": false,
+      "validationMessage": "",
+      "invalid": "false",
+      "focus": true,
+      "active": "supplier-invoice-no",
+      "description": [],
+      "local": [],
+      "errors": [],
+      "alerts": [],
+      "star": true,
+      "border": "rgb(223, 227, 232)"
+    },
+    "correctedShot": "screenshots/finance-payments-required-1440-corrected.png",
+    "after": [
+      "489f9619-6f86-433c-a412-47236257892a",
+      "015bcc0d-58cf-47cb-a10d-a0747860fd18",
+      "015bcc0d-58cf-47cb-a10d-a0747860fd18",
+      "489f9619-6f86-433c-a412-47236257892a"
+    ]
+  },
+  {
+    "route": "/finance/payments",
+    "view": [
+      1280,
+      720
+    ],
+    "build": "index-CkjO3ahq.js",
+    "guard": "explicit",
+    "before": [
+      "489f9619-6f86-433c-a412-47236257892a",
+      "015bcc0d-58cf-47cb-a10d-a0747860fd18",
+      "015bcc0d-58cf-47cb-a10d-a0747860fd18",
+      "489f9619-6f86-433c-a412-47236257892a"
+    ],
+    "pre": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[4]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[1]/label[1]/input[1]",
+      "marker": null,
+      "name": "供应商发票号",
+      "type": "text",
+      "value": "",
+      "native": false,
+      "validationMessage": "",
+      "invalid": "false",
+      "focus": false,
+      "description": [],
+      "local": [],
+      "errors": [],
+      "alerts": [],
+      "star": true,
+      "border": "rgb(223, 227, 232)"
+    },
+    "trigger": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[4]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[1]/label[1]/input[1]",
+      "marker": null,
+      "name": "供应商发票号",
+      "type": "text",
+      "value": "",
+      "native": false,
+      "validationMessage": "",
+      "invalid": "true",
+      "focus": true,
+      "active": "supplier-invoice-no",
+      "description": [
+        "请填写供应商发票号"
+      ],
+      "local": [
+        "请填写供应商发票号"
+      ],
+      "errors": [
+        "供应商发票号 请填写供应商发票号"
+      ],
+      "alerts": [],
+      "star": true,
+      "border": "rgb(196, 61, 75)"
+    },
+    "initialShot": "screenshots/finance-payments-required-1280-initial.png",
+    "blurred": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[4]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[1]/label[1]/input[1]",
+      "marker": null,
+      "name": "供应商发票号",
+      "type": "text",
+      "value": "",
+      "native": false,
+      "validationMessage": "",
+      "invalid": "true",
+      "focus": false,
+      "active": "button",
+      "description": [
+        "请填写供应商发票号"
+      ],
+      "local": [
+        "请填写供应商发票号"
+      ],
+      "errors": [
+        "供应商发票号 请填写供应商发票号"
+      ],
+      "alerts": [],
+      "star": true,
+      "border": "rgb(196, 61, 75)"
+    },
+    "blurredShot": "screenshots/finance-payments-required-1280-blurred.png",
+    "refocused": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[4]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[1]/label[1]/input[1]",
+      "marker": null,
+      "name": "供应商发票号",
+      "type": "text",
+      "value": "",
+      "native": false,
+      "validationMessage": "",
+      "invalid": "true",
+      "focus": true,
+      "active": "supplier-invoice-no",
+      "description": [
+        "请填写供应商发票号"
+      ],
+      "local": [
+        "请填写供应商发票号"
+      ],
+      "errors": [
+        "供应商发票号 请填写供应商发票号"
+      ],
+      "alerts": [],
+      "star": true,
+      "border": "rgb(196, 61, 75)"
+    },
+    "corrected": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[4]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[1]/label[1]/input[1]",
+      "marker": null,
+      "name": "供应商发票号",
+      "type": "text",
+      "value": "UIQA-未保存字段",
+      "native": false,
+      "validationMessage": "",
+      "invalid": "false",
+      "focus": true,
+      "active": "supplier-invoice-no",
+      "description": [],
+      "local": [],
+      "errors": [],
+      "alerts": [],
+      "star": true,
+      "border": "rgb(223, 227, 232)"
+    },
+    "correctedShot": "screenshots/finance-payments-required-1280-corrected.png",
+    "after": [
+      "489f9619-6f86-433c-a412-47236257892a",
+      "015bcc0d-58cf-47cb-a10d-a0747860fd18",
+      "015bcc0d-58cf-47cb-a10d-a0747860fd18",
+      "489f9619-6f86-433c-a412-47236257892a"
+    ]
+  },
+  {
+    "route": "/finance/payments",
+    "view": [
+      390,
+      844
+    ],
+    "build": "index-CkjO3ahq.js",
+    "guard": "explicit",
+    "before": [
+      "489f9619-6f86-433c-a412-47236257892a",
+      "015bcc0d-58cf-47cb-a10d-a0747860fd18",
+      "015bcc0d-58cf-47cb-a10d-a0747860fd18",
+      "489f9619-6f86-433c-a412-47236257892a"
+    ],
+    "pre": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[4]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[1]/label[1]/input[1]",
+      "marker": null,
+      "name": "供应商发票号",
+      "type": "text",
+      "value": "",
+      "native": false,
+      "validationMessage": "",
+      "invalid": "false",
+      "focus": false,
+      "description": [],
+      "local": [],
+      "errors": [],
+      "alerts": [],
+      "star": true,
+      "border": "rgb(223, 227, 232)"
+    },
+    "trigger": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[4]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[1]/label[1]/input[1]",
+      "marker": null,
+      "name": "供应商发票号",
+      "type": "text",
+      "value": "",
+      "native": false,
+      "validationMessage": "",
+      "invalid": "true",
+      "focus": true,
+      "active": "supplier-invoice-no",
+      "description": [
+        "请填写供应商发票号"
+      ],
+      "local": [
+        "请填写供应商发票号"
+      ],
+      "errors": [
+        "供应商发票号 请填写供应商发票号"
+      ],
+      "alerts": [],
+      "star": true,
+      "border": "rgb(196, 61, 75)"
+    },
+    "initialShot": "screenshots/finance-payments-required-390-initial.png",
+    "blurred": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[4]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[1]/label[1]/input[1]",
+      "marker": null,
+      "name": "供应商发票号",
+      "type": "text",
+      "value": "",
+      "native": false,
+      "validationMessage": "",
+      "invalid": "true",
+      "focus": false,
+      "active": "button",
+      "description": [
+        "请填写供应商发票号"
+      ],
+      "local": [
+        "请填写供应商发票号"
+      ],
+      "errors": [
+        "供应商发票号 请填写供应商发票号"
+      ],
+      "alerts": [],
+      "star": true,
+      "border": "rgb(196, 61, 75)"
+    },
+    "blurredShot": "screenshots/finance-payments-required-390-blurred.png",
+    "refocused": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[4]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[1]/label[1]/input[1]",
+      "marker": null,
+      "name": "供应商发票号",
+      "type": "text",
+      "value": "",
+      "native": false,
+      "validationMessage": "",
+      "invalid": "true",
+      "focus": true,
+      "active": "supplier-invoice-no",
+      "description": [
+        "请填写供应商发票号"
+      ],
+      "local": [
+        "请填写供应商发票号"
+      ],
+      "errors": [
+        "供应商发票号 请填写供应商发票号"
+      ],
+      "alerts": [],
+      "star": true,
+      "border": "rgb(196, 61, 75)"
+    },
+    "corrected": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[4]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[1]/label[1]/input[1]",
+      "marker": null,
+      "name": "供应商发票号",
+      "type": "text",
+      "value": "UIQA-未保存字段",
+      "native": false,
+      "validationMessage": "",
+      "invalid": "false",
+      "focus": true,
+      "active": "supplier-invoice-no",
+      "description": [],
+      "local": [],
+      "errors": [],
+      "alerts": [],
+      "star": true,
+      "border": "rgb(223, 227, 232)"
+    },
+    "correctedShot": "screenshots/finance-payments-required-390-corrected.png",
+    "after": [
+      "489f9619-6f86-433c-a412-47236257892a",
+      "015bcc0d-58cf-47cb-a10d-a0747860fd18",
+      "015bcc0d-58cf-47cb-a10d-a0747860fd18",
+      "489f9619-6f86-433c-a412-47236257892a"
+    ]
+  },
+  {
+    "route": "/finance/fees",
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-CkjO3ahq.js",
+    "guard": "explicit",
+    "before": [
+      "75ef17ef-1a7d-42a9-b16d-3bc0ef341993",
+      "75ef17ef-1a7d-42a9-b16d-3bc0ef341993"
+    ],
+    "pre": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[4]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[1]/label[1]/input[1]",
+      "marker": null,
+      "name": "费用发票号",
+      "type": "text",
+      "value": "",
+      "native": false,
+      "validationMessage": "",
+      "invalid": "false",
+      "focus": false,
+      "active": "button",
+      "description": [],
+      "local": [],
+      "errors": [],
+      "alerts": [],
+      "star": true,
+      "border": "rgb(223, 227, 232)"
+    },
+    "trigger": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[4]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[1]/label[1]/input[1]",
+      "marker": null,
+      "name": "费用发票号",
+      "type": "text",
+      "value": "",
+      "native": false,
+      "validationMessage": "",
+      "invalid": "true",
+      "focus": true,
+      "active": "partner-fee-invoice-no",
+      "description": [
+        "请填写合作伙伴费用发票号"
+      ],
+      "local": [
+        "请填写合作伙伴费用发票号"
+      ],
+      "errors": [
+        "费用发票号 请填写合作伙伴费用发票号"
+      ],
+      "alerts": [],
+      "star": true,
+      "border": "rgb(196, 61, 75)"
+    },
+    "initialShot": "screenshots/finance-fees-required-1440-initial.png",
+    "blurred": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[4]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[1]/label[1]/input[1]",
+      "marker": null,
+      "name": "费用发票号",
+      "type": "text",
+      "value": "",
+      "native": false,
+      "validationMessage": "",
+      "invalid": "true",
+      "focus": false,
+      "active": "button",
+      "description": [
+        "请填写合作伙伴费用发票号"
+      ],
+      "local": [
+        "请填写合作伙伴费用发票号"
+      ],
+      "errors": [
+        "费用发票号 请填写合作伙伴费用发票号"
+      ],
+      "alerts": [],
+      "star": true,
+      "border": "rgb(196, 61, 75)"
+    },
+    "blurredShot": "screenshots/finance-fees-required-1440-blurred.png",
+    "refocused": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[4]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[1]/label[1]/input[1]",
+      "marker": null,
+      "name": "费用发票号",
+      "type": "text",
+      "value": "",
+      "native": false,
+      "validationMessage": "",
+      "invalid": "true",
+      "focus": true,
+      "active": "partner-fee-invoice-no",
+      "description": [
+        "请填写合作伙伴费用发票号"
+      ],
+      "local": [
+        "请填写合作伙伴费用发票号"
+      ],
+      "errors": [
+        "费用发票号 请填写合作伙伴费用发票号"
+      ],
+      "alerts": [],
+      "star": true,
+      "border": "rgb(196, 61, 75)"
+    },
+    "corrected": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[4]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[1]/label[1]/input[1]",
+      "marker": null,
+      "name": "费用发票号",
+      "type": "text",
+      "value": "UIQA-未保存字段",
+      "native": false,
+      "validationMessage": "",
+      "invalid": "false",
+      "focus": true,
+      "active": "partner-fee-invoice-no",
+      "description": [],
+      "local": [],
+      "errors": [],
+      "alerts": [],
+      "star": true,
+      "border": "rgb(223, 227, 232)"
+    },
+    "correctedShot": "screenshots/finance-fees-required-1440-corrected.png",
+    "after": [
+      "75ef17ef-1a7d-42a9-b16d-3bc0ef341993",
+      "75ef17ef-1a7d-42a9-b16d-3bc0ef341993"
+    ]
+  },
+  {
+    "route": "/finance/fees",
+    "view": [
+      1280,
+      720
+    ],
+    "build": "index-CkjO3ahq.js",
+    "guard": "explicit",
+    "before": [
+      "75ef17ef-1a7d-42a9-b16d-3bc0ef341993",
+      "75ef17ef-1a7d-42a9-b16d-3bc0ef341993"
+    ],
+    "pre": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[4]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[1]/label[1]/input[1]",
+      "marker": null,
+      "name": "费用发票号",
+      "type": "text",
+      "value": "",
+      "native": false,
+      "validationMessage": "",
+      "invalid": "false",
+      "focus": false,
+      "description": [],
+      "local": [],
+      "errors": [],
+      "alerts": [],
+      "star": true,
+      "border": "rgb(223, 227, 232)"
+    },
+    "trigger": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[4]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[1]/label[1]/input[1]",
+      "marker": null,
+      "name": "费用发票号",
+      "type": "text",
+      "value": "",
+      "native": false,
+      "validationMessage": "",
+      "invalid": "true",
+      "focus": true,
+      "active": "partner-fee-invoice-no",
+      "description": [
+        "请填写合作伙伴费用发票号"
+      ],
+      "local": [
+        "请填写合作伙伴费用发票号"
+      ],
+      "errors": [
+        "费用发票号 请填写合作伙伴费用发票号"
+      ],
+      "alerts": [],
+      "star": true,
+      "border": "rgb(196, 61, 75)"
+    },
+    "initialShot": "screenshots/finance-fees-required-1280-initial.png",
+    "blurred": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[4]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[1]/label[1]/input[1]",
+      "marker": null,
+      "name": "费用发票号",
+      "type": "text",
+      "value": "",
+      "native": false,
+      "validationMessage": "",
+      "invalid": "true",
+      "focus": false,
+      "active": "button",
+      "description": [
+        "请填写合作伙伴费用发票号"
+      ],
+      "local": [
+        "请填写合作伙伴费用发票号"
+      ],
+      "errors": [
+        "费用发票号 请填写合作伙伴费用发票号"
+      ],
+      "alerts": [],
+      "star": true,
+      "border": "rgb(196, 61, 75)"
+    },
+    "blurredShot": "screenshots/finance-fees-required-1280-blurred.png",
+    "refocused": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[4]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[1]/label[1]/input[1]",
+      "marker": null,
+      "name": "费用发票号",
+      "type": "text",
+      "value": "",
+      "native": false,
+      "validationMessage": "",
+      "invalid": "true",
+      "focus": true,
+      "active": "partner-fee-invoice-no",
+      "description": [
+        "请填写合作伙伴费用发票号"
+      ],
+      "local": [
+        "请填写合作伙伴费用发票号"
+      ],
+      "errors": [
+        "费用发票号 请填写合作伙伴费用发票号"
+      ],
+      "alerts": [],
+      "star": true,
+      "border": "rgb(196, 61, 75)"
+    },
+    "corrected": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[4]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[1]/label[1]/input[1]",
+      "marker": null,
+      "name": "费用发票号",
+      "type": "text",
+      "value": "UIQA-未保存字段",
+      "native": false,
+      "validationMessage": "",
+      "invalid": "false",
+      "focus": true,
+      "active": "partner-fee-invoice-no",
+      "description": [],
+      "local": [],
+      "errors": [],
+      "alerts": [],
+      "star": true,
+      "border": "rgb(223, 227, 232)"
+    },
+    "correctedShot": "screenshots/finance-fees-required-1280-corrected.png",
+    "after": [
+      "75ef17ef-1a7d-42a9-b16d-3bc0ef341993",
+      "75ef17ef-1a7d-42a9-b16d-3bc0ef341993"
+    ]
+  },
+  {
+    "route": "/finance/fees",
+    "view": [
+      390,
+      844
+    ],
+    "build": "index-CkjO3ahq.js",
+    "guard": "explicit",
+    "before": [
+      "75ef17ef-1a7d-42a9-b16d-3bc0ef341993",
+      "75ef17ef-1a7d-42a9-b16d-3bc0ef341993"
+    ],
+    "pre": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[4]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[1]/label[1]/input[1]",
+      "marker": null,
+      "name": "费用发票号",
+      "type": "text",
+      "value": "",
+      "native": false,
+      "validationMessage": "",
+      "invalid": "false",
+      "focus": false,
+      "description": [],
+      "local": [],
+      "errors": [],
+      "alerts": [],
+      "star": true,
+      "border": "rgb(223, 227, 232)"
+    },
+    "trigger": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[4]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[1]/label[1]/input[1]",
+      "marker": null,
+      "name": "费用发票号",
+      "type": "text",
+      "value": "",
+      "native": false,
+      "validationMessage": "",
+      "invalid": "true",
+      "focus": true,
+      "active": "partner-fee-invoice-no",
+      "description": [
+        "请填写合作伙伴费用发票号"
+      ],
+      "local": [
+        "请填写合作伙伴费用发票号"
+      ],
+      "errors": [
+        "费用发票号 请填写合作伙伴费用发票号"
+      ],
+      "alerts": [],
+      "star": true,
+      "border": "rgb(196, 61, 75)"
+    },
+    "initialShot": "screenshots/finance-fees-required-390-initial.png",
+    "blurred": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[4]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[1]/label[1]/input[1]",
+      "marker": null,
+      "name": "费用发票号",
+      "type": "text",
+      "value": "",
+      "native": false,
+      "validationMessage": "",
+      "invalid": "true",
+      "focus": false,
+      "active": "button",
+      "description": [
+        "请填写合作伙伴费用发票号"
+      ],
+      "local": [
+        "请填写合作伙伴费用发票号"
+      ],
+      "errors": [
+        "费用发票号 请填写合作伙伴费用发票号"
+      ],
+      "alerts": [],
+      "star": true,
+      "border": "rgb(196, 61, 75)"
+    },
+    "blurredShot": "screenshots/finance-fees-required-390-blurred.png",
+    "refocused": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[4]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[1]/label[1]/input[1]",
+      "marker": null,
+      "name": "费用发票号",
+      "type": "text",
+      "value": "",
+      "native": false,
+      "validationMessage": "",
+      "invalid": "true",
+      "focus": true,
+      "active": "partner-fee-invoice-no",
+      "description": [
+        "请填写合作伙伴费用发票号"
+      ],
+      "local": [
+        "请填写合作伙伴费用发票号"
+      ],
+      "errors": [
+        "费用发票号 请填写合作伙伴费用发票号"
+      ],
+      "alerts": [],
+      "star": true,
+      "border": "rgb(196, 61, 75)"
+    },
+    "corrected": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[4]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[1]/label[1]/input[1]",
+      "marker": null,
+      "name": "费用发票号",
+      "type": "text",
+      "value": "UIQA-未保存字段",
+      "native": false,
+      "validationMessage": "",
+      "invalid": "false",
+      "focus": true,
+      "active": "partner-fee-invoice-no",
+      "description": [],
+      "local": [],
+      "errors": [],
+      "alerts": [],
+      "star": true,
+      "border": "rgb(223, 227, 232)"
+    },
+    "correctedShot": "screenshots/finance-fees-required-390-corrected.png",
+    "after": [
+      "75ef17ef-1a7d-42a9-b16d-3bc0ef341993",
+      "75ef17ef-1a7d-42a9-b16d-3bc0ef341993"
+    ]
+  },
+  {
+    "route": "/finance/misc",
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-CkjO3ahq.js",
+    "guard": "explicit",
+    "before": [
+      "9016bf9c-45e0-4e65-8602-e5d432717092",
+      "7e3c46c8-c331-4093-af85-d0a5c62d7982"
+    ],
+    "pre": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[3]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[1]/label[1]/input[1]",
+      "marker": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[1]/label[2]/input[1]",
+      "markerValue": "UIQA 未保存校验备注",
+      "name": "项目编码",
+      "type": "text",
+      "value": "",
+      "native": false,
+      "validationMessage": "",
+      "invalid": "false",
+      "focus": false,
+      "active": "text",
+      "description": [],
+      "local": [],
+      "errors": [],
+      "alerts": [],
+      "star": true,
+      "border": "rgb(223, 227, 232)"
+    },
+    "trigger": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[3]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[1]/label[1]/input[1]",
+      "marker": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[1]/label[2]/input[1]",
+      "markerValue": "UIQA 未保存校验备注",
+      "name": "项目编码",
+      "type": "text",
+      "value": "",
+      "native": false,
+      "validationMessage": "",
+      "invalid": "true",
+      "focus": true,
+      "active": "misc-fee-item-code",
+      "description": [
+        "请填写杂费项目编码"
+      ],
+      "local": [
+        "请填写杂费项目编码"
+      ],
+      "errors": [
+        "项目编码 请填写杂费项目编码"
+      ],
+      "alerts": [],
+      "star": true,
+      "border": "rgb(196, 61, 75)"
+    },
+    "initialShot": "screenshots/finance-misc-required-1440-initial.png",
+    "blurred": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[3]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[1]/label[1]/input[1]",
+      "marker": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[1]/label[2]/input[1]",
+      "markerValue": "UIQA 未保存校验备注",
+      "name": "项目编码",
+      "type": "text",
+      "value": "",
+      "native": false,
+      "validationMessage": "",
+      "invalid": "true",
+      "focus": false,
+      "active": "button",
+      "description": [
+        "请填写杂费项目编码"
+      ],
+      "local": [
+        "请填写杂费项目编码"
+      ],
+      "errors": [
+        "项目编码 请填写杂费项目编码"
+      ],
+      "alerts": [],
+      "star": true,
+      "border": "rgb(196, 61, 75)"
+    },
+    "blurredShot": "screenshots/finance-misc-required-1440-blurred.png",
+    "refocused": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[3]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[1]/label[1]/input[1]",
+      "marker": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[1]/label[2]/input[1]",
+      "markerValue": "UIQA 未保存校验备注",
+      "name": "项目编码",
+      "type": "text",
+      "value": "",
+      "native": false,
+      "validationMessage": "",
+      "invalid": "true",
+      "focus": true,
+      "active": "misc-fee-item-code",
+      "description": [
+        "请填写杂费项目编码"
+      ],
+      "local": [
+        "请填写杂费项目编码"
+      ],
+      "errors": [
+        "项目编码 请填写杂费项目编码"
+      ],
+      "alerts": [],
+      "star": true,
+      "border": "rgb(196, 61, 75)"
+    },
+    "corrected": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[3]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[1]/label[1]/input[1]",
+      "marker": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[1]/label[2]/input[1]",
+      "markerValue": "UIQA 未保存校验备注",
+      "name": "项目编码",
+      "type": "text",
+      "value": "UIQA-未保存字段",
+      "native": false,
+      "validationMessage": "",
+      "invalid": "false",
+      "focus": true,
+      "active": "misc-fee-item-code",
+      "description": [],
+      "local": [],
+      "errors": [],
+      "alerts": [],
+      "star": true,
+      "border": "rgb(223, 227, 232)"
+    },
+    "correctedShot": "screenshots/finance-misc-required-1440-corrected.png",
+    "after": [
+      "9016bf9c-45e0-4e65-8602-e5d432717092",
+      "7e3c46c8-c331-4093-af85-d0a5c62d7982"
+    ]
+  },
+  {
+    "route": "/finance/misc",
+    "view": [
+      1280,
+      720
+    ],
+    "build": "index-CkjO3ahq.js",
+    "guard": "explicit",
+    "before": [
+      "9016bf9c-45e0-4e65-8602-e5d432717092",
+      "7e3c46c8-c331-4093-af85-d0a5c62d7982"
+    ],
+    "pre": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[3]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[1]/label[1]/input[1]",
+      "marker": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[1]/label[2]/input[1]",
+      "markerValue": "UIQA 未保存校验备注",
+      "name": "项目编码",
+      "type": "text",
+      "value": "",
+      "native": false,
+      "validationMessage": "",
+      "invalid": "false",
+      "focus": false,
+      "active": "text",
+      "description": [],
+      "local": [],
+      "errors": [],
+      "alerts": [],
+      "star": true,
+      "border": "rgb(223, 227, 232)"
+    },
+    "trigger": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[3]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[1]/label[1]/input[1]",
+      "marker": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[1]/label[2]/input[1]",
+      "markerValue": "UIQA 未保存校验备注",
+      "name": "项目编码",
+      "type": "text",
+      "value": "",
+      "native": false,
+      "validationMessage": "",
+      "invalid": "true",
+      "focus": true,
+      "active": "misc-fee-item-code",
+      "description": [
+        "请填写杂费项目编码"
+      ],
+      "local": [
+        "请填写杂费项目编码"
+      ],
+      "errors": [
+        "项目编码 请填写杂费项目编码"
+      ],
+      "alerts": [],
+      "star": true,
+      "border": "rgb(196, 61, 75)"
+    },
+    "initialShot": "screenshots/finance-misc-required-1280-initial.png",
+    "blurred": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[3]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[1]/label[1]/input[1]",
+      "marker": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[1]/label[2]/input[1]",
+      "markerValue": "UIQA 未保存校验备注",
+      "name": "项目编码",
+      "type": "text",
+      "value": "",
+      "native": false,
+      "validationMessage": "",
+      "invalid": "true",
+      "focus": false,
+      "active": "button",
+      "description": [
+        "请填写杂费项目编码"
+      ],
+      "local": [
+        "请填写杂费项目编码"
+      ],
+      "errors": [
+        "项目编码 请填写杂费项目编码"
+      ],
+      "alerts": [],
+      "star": true,
+      "border": "rgb(196, 61, 75)"
+    },
+    "blurredShot": "screenshots/finance-misc-required-1280-blurred.png",
+    "refocused": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[3]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[1]/label[1]/input[1]",
+      "marker": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[1]/label[2]/input[1]",
+      "markerValue": "UIQA 未保存校验备注",
+      "name": "项目编码",
+      "type": "text",
+      "value": "",
+      "native": false,
+      "validationMessage": "",
+      "invalid": "true",
+      "focus": true,
+      "active": "misc-fee-item-code",
+      "description": [
+        "请填写杂费项目编码"
+      ],
+      "local": [
+        "请填写杂费项目编码"
+      ],
+      "errors": [
+        "项目编码 请填写杂费项目编码"
+      ],
+      "alerts": [],
+      "star": true,
+      "border": "rgb(196, 61, 75)"
+    },
+    "corrected": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[3]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[1]/label[1]/input[1]",
+      "marker": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[1]/label[2]/input[1]",
+      "markerValue": "UIQA 未保存校验备注",
+      "name": "项目编码",
+      "type": "text",
+      "value": "UIQA-未保存字段",
+      "native": false,
+      "validationMessage": "",
+      "invalid": "false",
+      "focus": true,
+      "active": "misc-fee-item-code",
+      "description": [],
+      "local": [],
+      "errors": [],
+      "alerts": [],
+      "star": true,
+      "border": "rgb(223, 227, 232)"
+    },
+    "correctedShot": "screenshots/finance-misc-required-1280-corrected.png",
+    "after": [
+      "9016bf9c-45e0-4e65-8602-e5d432717092",
+      "7e3c46c8-c331-4093-af85-d0a5c62d7982"
+    ]
+  },
+  {
+    "route": "/finance/misc",
+    "view": [
+      390,
+      844
+    ],
+    "build": "index-CkjO3ahq.js",
+    "guard": "explicit",
+    "before": [
+      "9016bf9c-45e0-4e65-8602-e5d432717092",
+      "7e3c46c8-c331-4093-af85-d0a5c62d7982"
+    ],
+    "pre": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[3]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[1]/label[1]/input[1]",
+      "marker": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[1]/label[2]/input[1]",
+      "markerValue": "UIQA 未保存校验备注",
+      "name": "项目编码",
+      "type": "text",
+      "value": "",
+      "native": false,
+      "validationMessage": "",
+      "invalid": "false",
+      "focus": false,
+      "active": "text",
+      "description": [],
+      "local": [],
+      "errors": [],
+      "alerts": [],
+      "star": true,
+      "border": "rgb(223, 227, 232)"
+    },
+    "trigger": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[3]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[1]/label[1]/input[1]",
+      "marker": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[1]/label[2]/input[1]",
+      "markerValue": "UIQA 未保存校验备注",
+      "name": "项目编码",
+      "type": "text",
+      "value": "",
+      "native": false,
+      "validationMessage": "",
+      "invalid": "true",
+      "focus": true,
+      "active": "misc-fee-item-code",
+      "description": [
+        "请填写杂费项目编码"
+      ],
+      "local": [
+        "请填写杂费项目编码"
+      ],
+      "errors": [
+        "项目编码 请填写杂费项目编码"
+      ],
+      "alerts": [],
+      "star": true,
+      "border": "rgb(196, 61, 75)"
+    },
+    "initialShot": "screenshots/finance-misc-required-390-initial.png",
+    "blurred": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[3]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[1]/label[1]/input[1]",
+      "marker": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[1]/label[2]/input[1]",
+      "markerValue": "UIQA 未保存校验备注",
+      "name": "项目编码",
+      "type": "text",
+      "value": "",
+      "native": false,
+      "validationMessage": "",
+      "invalid": "true",
+      "focus": false,
+      "active": "button",
+      "description": [
+        "请填写杂费项目编码"
+      ],
+      "local": [
+        "请填写杂费项目编码"
+      ],
+      "errors": [
+        "项目编码 请填写杂费项目编码"
+      ],
+      "alerts": [],
+      "star": true,
+      "border": "rgb(196, 61, 75)"
+    },
+    "blurredShot": "screenshots/finance-misc-required-390-blurred.png",
+    "refocused": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[3]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[1]/label[1]/input[1]",
+      "marker": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[1]/label[2]/input[1]",
+      "markerValue": "UIQA 未保存校验备注",
+      "name": "项目编码",
+      "type": "text",
+      "value": "",
+      "native": false,
+      "validationMessage": "",
+      "invalid": "true",
+      "focus": true,
+      "active": "misc-fee-item-code",
+      "description": [
+        "请填写杂费项目编码"
+      ],
+      "local": [
+        "请填写杂费项目编码"
+      ],
+      "errors": [
+        "项目编码 请填写杂费项目编码"
+      ],
+      "alerts": [],
+      "star": true,
+      "border": "rgb(196, 61, 75)"
+    },
+    "corrected": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[3]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[1]/label[1]/input[1]",
+      "marker": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[1]/label[2]/input[1]",
+      "markerValue": "UIQA 未保存校验备注",
+      "name": "项目编码",
+      "type": "text",
+      "value": "UIQA-未保存字段",
+      "native": false,
+      "validationMessage": "",
+      "invalid": "false",
+      "focus": true,
+      "active": "misc-fee-item-code",
+      "description": [],
+      "local": [],
+      "errors": [],
+      "alerts": [],
+      "star": true,
+      "border": "rgb(223, 227, 232)"
+    },
+    "correctedShot": "screenshots/finance-misc-required-390-corrected.png",
+    "after": [
+      "9016bf9c-45e0-4e65-8602-e5d432717092",
+      "7e3c46c8-c331-4093-af85-d0a5c62d7982"
+    ]
+  },
+  {
+    "route": "/finance/settlement",
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-CkjO3ahq.js",
+    "guard": "native",
+    "before": [
+      "16224733-261c-4ae4-aad2-dfc01b8a2441",
+      "16224733-261c-4ae4-aad2-dfc01b8a2441"
+    ],
+    "pre": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[1]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/label[3]/input[1]",
+      "marker": null,
+      "name": "结算日期",
+      "type": "date",
+      "value": "",
+      "native": true,
+      "validationMessage": "请填写此字段。",
+      "invalid": null,
+      "focus": true,
+      "active": "_r_b9_",
+      "description": [],
+      "local": [],
+      "errors": [],
+      "alerts": [],
+      "star": true,
+      "border": "rgb(223, 227, 232)"
+    },
+    "trigger": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[1]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/label[3]/input[1]",
+      "marker": null,
+      "name": "结算日期",
+      "type": "date",
+      "value": "",
+      "native": true,
+      "validationMessage": "请填写此字段。",
+      "invalid": "true",
+      "focus": true,
+      "active": "_r_b9_",
+      "description": [
+        "请填写此字段。"
+      ],
+      "local": [
+        "请填写此字段。"
+      ],
+      "errors": [
+        "结算日期 请填写此字段。"
+      ],
+      "alerts": [
+        "请填写此字段。"
+      ],
+      "star": true,
+      "border": "rgb(196, 61, 75)"
+    },
+    "initialShot": "screenshots/finance-settlement-required-1440-initial.png",
+    "blurred": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[1]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/label[3]/input[1]",
+      "marker": null,
+      "name": "结算日期",
+      "type": "date",
+      "value": "",
+      "native": true,
+      "validationMessage": "请填写此字段。",
+      "invalid": "true",
+      "focus": false,
+      "active": "button",
+      "description": [
+        "请填写此字段。"
+      ],
+      "local": [
+        "请填写此字段。"
+      ],
+      "errors": [
+        "结算日期 请填写此字段。"
+      ],
+      "alerts": [
+        "请填写此字段。"
+      ],
+      "star": true,
+      "border": "rgb(196, 61, 75)"
+    },
+    "blurredShot": "screenshots/finance-settlement-required-1440-blurred.png",
+    "refocused": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[1]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/label[3]/input[1]",
+      "marker": null,
+      "name": "结算日期",
+      "type": "date",
+      "value": "",
+      "native": true,
+      "validationMessage": "请填写此字段。",
+      "invalid": "true",
+      "focus": true,
+      "active": "_r_b9_",
+      "description": [
+        "请填写此字段。"
+      ],
+      "local": [
+        "请填写此字段。"
+      ],
+      "errors": [
+        "结算日期 请填写此字段。"
+      ],
+      "alerts": [
+        "请填写此字段。"
+      ],
+      "star": true,
+      "border": "rgb(196, 61, 75)"
+    },
+    "corrected": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[1]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/label[3]/input[1]",
+      "marker": null,
+      "name": "结算日期",
+      "type": "date",
+      "value": "2026-12-15",
+      "native": false,
+      "validationMessage": "",
+      "invalid": null,
+      "focus": true,
+      "active": "_r_b9_",
+      "description": [],
+      "local": [],
+      "errors": [],
+      "alerts": [],
+      "star": true,
+      "border": "rgb(223, 227, 232)"
+    },
+    "correctedShot": "screenshots/finance-settlement-required-1440-corrected.png",
+    "after": [
+      "16224733-261c-4ae4-aad2-dfc01b8a2441",
+      "16224733-261c-4ae4-aad2-dfc01b8a2441"
+    ]
+  },
+  {
+    "route": "/finance/settlement",
+    "view": [
+      1280,
+      720
+    ],
+    "build": "index-CkjO3ahq.js",
+    "guard": "native",
+    "before": [
+      "16224733-261c-4ae4-aad2-dfc01b8a2441",
+      "16224733-261c-4ae4-aad2-dfc01b8a2441"
+    ],
+    "pre": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[1]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/label[3]/input[1]",
+      "marker": null,
+      "name": "结算日期",
+      "type": "date",
+      "value": "",
+      "native": true,
+      "validationMessage": "请填写此字段。",
+      "invalid": null,
+      "focus": true,
+      "active": "_r_bf_",
+      "description": [],
+      "local": [],
+      "errors": [],
+      "alerts": [],
+      "star": true,
+      "border": "rgb(223, 227, 232)"
+    },
+    "trigger": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[1]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/label[3]/input[1]",
+      "marker": null,
+      "name": "结算日期",
+      "type": "date",
+      "value": "",
+      "native": true,
+      "validationMessage": "请填写此字段。",
+      "invalid": "true",
+      "focus": true,
+      "active": "_r_bf_",
+      "description": [
+        "请填写此字段。"
+      ],
+      "local": [
+        "请填写此字段。"
+      ],
+      "errors": [
+        "结算日期 请填写此字段。"
+      ],
+      "alerts": [
+        "请填写此字段。"
+      ],
+      "star": true,
+      "border": "rgb(196, 61, 75)"
+    },
+    "initialShot": "screenshots/finance-settlement-required-1280-initial.png",
+    "blurred": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[1]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/label[3]/input[1]",
+      "marker": null,
+      "name": "结算日期",
+      "type": "date",
+      "value": "",
+      "native": true,
+      "validationMessage": "请填写此字段。",
+      "invalid": "true",
+      "focus": false,
+      "active": "button",
+      "description": [
+        "请填写此字段。"
+      ],
+      "local": [
+        "请填写此字段。"
+      ],
+      "errors": [
+        "结算日期 请填写此字段。"
+      ],
+      "alerts": [
+        "请填写此字段。"
+      ],
+      "star": true,
+      "border": "rgb(196, 61, 75)"
+    },
+    "blurredShot": "screenshots/finance-settlement-required-1280-blurred.png",
+    "refocused": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[1]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/label[3]/input[1]",
+      "marker": null,
+      "name": "结算日期",
+      "type": "date",
+      "value": "",
+      "native": true,
+      "validationMessage": "请填写此字段。",
+      "invalid": "true",
+      "focus": true,
+      "active": "_r_bf_",
+      "description": [
+        "请填写此字段。"
+      ],
+      "local": [
+        "请填写此字段。"
+      ],
+      "errors": [
+        "结算日期 请填写此字段。"
+      ],
+      "alerts": [
+        "请填写此字段。"
+      ],
+      "star": true,
+      "border": "rgb(196, 61, 75)"
+    },
+    "corrected": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[1]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/label[3]/input[1]",
+      "marker": null,
+      "name": "结算日期",
+      "type": "date",
+      "value": "2026-12-15",
+      "native": false,
+      "validationMessage": "",
+      "invalid": null,
+      "focus": true,
+      "active": "_r_bf_",
+      "description": [],
+      "local": [],
+      "errors": [],
+      "alerts": [],
+      "star": true,
+      "border": "rgb(223, 227, 232)"
+    },
+    "correctedShot": "screenshots/finance-settlement-required-1280-corrected.png",
+    "after": [
+      "16224733-261c-4ae4-aad2-dfc01b8a2441",
+      "16224733-261c-4ae4-aad2-dfc01b8a2441"
+    ]
+  },
+  {
+    "route": "/finance/settlement",
+    "view": [
+      390,
+      844
+    ],
+    "build": "index-CkjO3ahq.js",
+    "guard": "native",
+    "before": [
+      "16224733-261c-4ae4-aad2-dfc01b8a2441",
+      "16224733-261c-4ae4-aad2-dfc01b8a2441"
+    ],
+    "pre": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[1]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/label[3]/input[1]",
+      "marker": null,
+      "name": "结算日期",
+      "type": "date",
+      "value": "",
+      "native": true,
+      "validationMessage": "请填写此字段。",
+      "invalid": null,
+      "focus": true,
+      "active": "_r_bl_",
+      "description": [],
+      "local": [],
+      "errors": [],
+      "alerts": [],
+      "star": true,
+      "border": "color(srgb 0.567451 0.650196 0.878039)"
+    },
+    "trigger": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[1]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/label[3]/input[1]",
+      "marker": null,
+      "name": "结算日期",
+      "type": "date",
+      "value": "",
+      "native": true,
+      "validationMessage": "请填写此字段。",
+      "invalid": "true",
+      "focus": true,
+      "active": "_r_bl_",
+      "description": [
+        "请填写此字段。"
+      ],
+      "local": [
+        "请填写此字段。"
+      ],
+      "errors": [
+        "结算日期 请填写此字段。"
+      ],
+      "alerts": [
+        "请填写此字段。"
+      ],
+      "star": true,
+      "border": "rgb(196, 61, 75)"
+    },
+    "initialShot": "screenshots/finance-settlement-required-390-initial.png",
+    "blurred": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[1]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/label[3]/input[1]",
+      "marker": null,
+      "name": "结算日期",
+      "type": "date",
+      "value": "",
+      "native": true,
+      "validationMessage": "请填写此字段。",
+      "invalid": "true",
+      "focus": false,
+      "active": "button",
+      "description": [
+        "请填写此字段。"
+      ],
+      "local": [
+        "请填写此字段。"
+      ],
+      "errors": [
+        "结算日期 请填写此字段。"
+      ],
+      "alerts": [
+        "请填写此字段。"
+      ],
+      "star": true,
+      "border": "rgb(196, 61, 75)"
+    },
+    "blurredShot": "screenshots/finance-settlement-required-390-blurred.png",
+    "refocused": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[1]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/label[3]/input[1]",
+      "marker": null,
+      "name": "结算日期",
+      "type": "date",
+      "value": "",
+      "native": true,
+      "validationMessage": "请填写此字段。",
+      "invalid": "true",
+      "focus": true,
+      "active": "_r_bl_",
+      "description": [
+        "请填写此字段。"
+      ],
+      "local": [
+        "请填写此字段。"
+      ],
+      "errors": [
+        "结算日期 请填写此字段。"
+      ],
+      "alerts": [
+        "请填写此字段。"
+      ],
+      "star": true,
+      "border": "rgb(196, 61, 75)"
+    },
+    "corrected": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/div[1]/button[2]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/label[3]/input[1]",
+      "marker": null,
+      "name": "结算日期",
+      "type": "date",
+      "value": "2026-12-15",
+      "native": false,
+      "validationMessage": "",
+      "invalid": null,
+      "focus": true,
+      "active": "_r_bl_",
+      "description": [],
+      "local": [],
+      "errors": [],
+      "alerts": [],
+      "star": true,
+      "border": "rgb(223, 227, 232)"
+    },
+    "correctedShot": "screenshots/finance-settlement-required-390-corrected.png",
+    "after": [
+      "16224733-261c-4ae4-aad2-dfc01b8a2441",
+      "16224733-261c-4ae4-aad2-dfc01b8a2441"
+    ]
+  },
+  {
+    "route": "/finance/reimbursements",
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-CkjO3ahq.js",
+    "guard": "native",
+    "before": [
+      "da3c19a0-0f43-4f42-838d-5d39868269c9"
+    ],
+    "pre": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/button[1]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/label[1]/input[1]",
+      "marker": null,
+      "name": "报销单号",
+      "type": "text",
+      "value": "",
+      "native": true,
+      "validationMessage": "请填写此字段。",
+      "invalid": null,
+      "focus": false,
+      "active": "_r_ca_",
+      "description": [],
+      "local": [],
+      "errors": [],
+      "alerts": [],
+      "star": true,
+      "border": "rgb(223, 227, 232)"
+    },
+    "trigger": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/button[1]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/label[1]/input[1]",
+      "marker": null,
+      "name": "报销单号",
+      "type": "text",
+      "value": "",
+      "native": true,
+      "validationMessage": "请填写此字段。",
+      "invalid": "true",
+      "focus": true,
+      "active": "_r_c2_",
+      "description": [
+        "请填写此字段。"
+      ],
+      "local": [
+        "请填写此字段。"
+      ],
+      "errors": [
+        "报销单号 请填写此字段。",
+        "申请人工号 请填写此字段。",
+        "申请人姓名 请填写此字段。",
+        "部门 请填写此字段。",
+        "金额 请填写此字段。"
+      ],
+      "alerts": [
+        "请填写此字段。",
+        "请填写此字段。",
+        "请填写此字段。",
+        "请填写此字段。",
+        "请填写此字段。"
+      ],
+      "star": true,
+      "border": "rgb(196, 61, 75)"
+    },
+    "initialShot": "screenshots/finance-reimbursements-required-1440-initial.png",
+    "blurred": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/button[1]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/label[1]/input[1]",
+      "marker": null,
+      "name": "报销单号",
+      "type": "text",
+      "value": "",
+      "native": true,
+      "validationMessage": "请填写此字段。",
+      "invalid": "true",
+      "focus": false,
+      "active": "button",
+      "description": [
+        "请填写此字段。"
+      ],
+      "local": [
+        "请填写此字段。"
+      ],
+      "errors": [
+        "报销单号 请填写此字段。",
+        "申请人工号 请填写此字段。",
+        "申请人姓名 请填写此字段。",
+        "部门 请填写此字段。",
+        "金额 请填写此字段。"
+      ],
+      "alerts": [
+        "请填写此字段。",
+        "请填写此字段。",
+        "请填写此字段。",
+        "请填写此字段。",
+        "请填写此字段。"
+      ],
+      "star": true,
+      "border": "rgb(196, 61, 75)"
+    },
+    "blurredShot": "screenshots/finance-reimbursements-required-1440-blurred.png",
+    "refocused": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/button[1]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/label[1]/input[1]",
+      "marker": null,
+      "name": "报销单号",
+      "type": "text",
+      "value": "",
+      "native": true,
+      "validationMessage": "请填写此字段。",
+      "invalid": "true",
+      "focus": true,
+      "active": "_r_c2_",
+      "description": [
+        "请填写此字段。"
+      ],
+      "local": [
+        "请填写此字段。"
+      ],
+      "errors": [
+        "报销单号 请填写此字段。",
+        "申请人工号 请填写此字段。",
+        "申请人姓名 请填写此字段。",
+        "部门 请填写此字段。",
+        "金额 请填写此字段。"
+      ],
+      "alerts": [
+        "请填写此字段。",
+        "请填写此字段。",
+        "请填写此字段。",
+        "请填写此字段。",
+        "请填写此字段。"
+      ],
+      "star": true,
+      "border": "rgb(196, 61, 75)"
+    },
+    "corrected": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/button[1]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/label[1]/input[1]",
+      "marker": null,
+      "name": "报销单号",
+      "type": "text",
+      "value": "UIQA-未保存字段",
+      "native": false,
+      "validationMessage": "",
+      "invalid": null,
+      "focus": true,
+      "active": "_r_c2_",
+      "description": [],
+      "local": [],
+      "errors": [
+        "申请人工号 请填写此字段。",
+        "申请人姓名 请填写此字段。",
+        "部门 请填写此字段。",
+        "金额 请填写此字段。"
+      ],
+      "alerts": [
+        "请填写此字段。",
+        "请填写此字段。",
+        "请填写此字段。",
+        "请填写此字段。"
+      ],
+      "star": true,
+      "border": "rgb(223, 227, 232)"
+    },
+    "correctedShot": "screenshots/finance-reimbursements-required-1440-corrected.png",
+    "after": [
+      "da3c19a0-0f43-4f42-838d-5d39868269c9"
+    ]
+  },
+  {
+    "route": "/finance/reimbursements",
+    "view": [
+      1280,
+      720
+    ],
+    "build": "index-CkjO3ahq.js",
+    "guard": "native",
+    "before": [
+      "da3c19a0-0f43-4f42-838d-5d39868269c9"
+    ],
+    "pre": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/button[1]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/label[1]/input[1]",
+      "marker": null,
+      "name": "报销单号",
+      "type": "text",
+      "value": "",
+      "native": true,
+      "validationMessage": "请填写此字段。",
+      "invalid": null,
+      "focus": false,
+      "active": "_r_co_",
+      "description": [],
+      "local": [],
+      "errors": [],
+      "alerts": [],
+      "star": true,
+      "border": "rgb(223, 227, 232)"
+    },
+    "trigger": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/button[1]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/label[1]/input[1]",
+      "marker": null,
+      "name": "报销单号",
+      "type": "text",
+      "value": "",
+      "native": true,
+      "validationMessage": "请填写此字段。",
+      "invalid": "true",
+      "focus": true,
+      "active": "_r_cg_",
+      "description": [
+        "请填写此字段。"
+      ],
+      "local": [
+        "请填写此字段。"
+      ],
+      "errors": [
+        "报销单号 请填写此字段。",
+        "申请人工号 请填写此字段。",
+        "申请人姓名 请填写此字段。",
+        "部门 请填写此字段。",
+        "金额 请填写此字段。"
+      ],
+      "alerts": [
+        "请填写此字段。",
+        "请填写此字段。",
+        "请填写此字段。",
+        "请填写此字段。",
+        "请填写此字段。"
+      ],
+      "star": true,
+      "border": "rgb(196, 61, 75)"
+    },
+    "initialShot": "screenshots/finance-reimbursements-required-1280-initial.png",
+    "blurred": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/button[1]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/label[1]/input[1]",
+      "marker": null,
+      "name": "报销单号",
+      "type": "text",
+      "value": "",
+      "native": true,
+      "validationMessage": "请填写此字段。",
+      "invalid": "true",
+      "focus": false,
+      "active": "button",
+      "description": [
+        "请填写此字段。"
+      ],
+      "local": [
+        "请填写此字段。"
+      ],
+      "errors": [
+        "报销单号 请填写此字段。",
+        "申请人工号 请填写此字段。",
+        "申请人姓名 请填写此字段。",
+        "部门 请填写此字段。",
+        "金额 请填写此字段。"
+      ],
+      "alerts": [
+        "请填写此字段。",
+        "请填写此字段。",
+        "请填写此字段。",
+        "请填写此字段。",
+        "请填写此字段。"
+      ],
+      "star": true,
+      "border": "rgb(196, 61, 75)"
+    },
+    "blurredShot": "screenshots/finance-reimbursements-required-1280-blurred.png",
+    "refocused": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/button[1]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/label[1]/input[1]",
+      "marker": null,
+      "name": "报销单号",
+      "type": "text",
+      "value": "",
+      "native": true,
+      "validationMessage": "请填写此字段。",
+      "invalid": "true",
+      "focus": true,
+      "active": "_r_cg_",
+      "description": [
+        "请填写此字段。"
+      ],
+      "local": [
+        "请填写此字段。"
+      ],
+      "errors": [
+        "报销单号 请填写此字段。",
+        "申请人工号 请填写此字段。",
+        "申请人姓名 请填写此字段。",
+        "部门 请填写此字段。",
+        "金额 请填写此字段。"
+      ],
+      "alerts": [
+        "请填写此字段。",
+        "请填写此字段。",
+        "请填写此字段。",
+        "请填写此字段。",
+        "请填写此字段。"
+      ],
+      "star": true,
+      "border": "rgb(196, 61, 75)"
+    },
+    "corrected": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/button[1]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/label[1]/input[1]",
+      "marker": null,
+      "name": "报销单号",
+      "type": "text",
+      "value": "UIQA-未保存字段",
+      "native": false,
+      "validationMessage": "",
+      "invalid": null,
+      "focus": true,
+      "active": "_r_cg_",
+      "description": [],
+      "local": [],
+      "errors": [
+        "申请人工号 请填写此字段。",
+        "申请人姓名 请填写此字段。",
+        "部门 请填写此字段。",
+        "金额 请填写此字段。"
+      ],
+      "alerts": [
+        "请填写此字段。",
+        "请填写此字段。",
+        "请填写此字段。",
+        "请填写此字段。"
+      ],
+      "star": true,
+      "border": "rgb(223, 227, 232)"
+    },
+    "correctedShot": "screenshots/finance-reimbursements-required-1280-corrected.png",
+    "after": [
+      "da3c19a0-0f43-4f42-838d-5d39868269c9"
+    ]
+  },
+  {
+    "route": "/finance/reimbursements",
+    "view": [
+      390,
+      844
+    ],
+    "build": "index-CkjO3ahq.js",
+    "guard": "native",
+    "before": [
+      "da3c19a0-0f43-4f42-838d-5d39868269c9"
+    ],
+    "pre": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/button[1]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/label[1]/input[1]",
+      "marker": null,
+      "name": "报销单号",
+      "type": "text",
+      "value": "",
+      "native": true,
+      "validationMessage": "请填写此字段。",
+      "invalid": null,
+      "focus": false,
+      "active": "_r_d6_",
+      "description": [],
+      "local": [],
+      "errors": [],
+      "alerts": [],
+      "star": true,
+      "border": "rgb(223, 227, 232)"
+    },
+    "trigger": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/button[1]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/label[1]/input[1]",
+      "marker": null,
+      "name": "报销单号",
+      "type": "text",
+      "value": "",
+      "native": true,
+      "validationMessage": "请填写此字段。",
+      "invalid": "true",
+      "focus": true,
+      "active": "_r_cu_",
+      "description": [
+        "请填写此字段。"
+      ],
+      "local": [
+        "请填写此字段。"
+      ],
+      "errors": [
+        "报销单号 请填写此字段。",
+        "申请人工号 请填写此字段。",
+        "申请人姓名 请填写此字段。",
+        "部门 请填写此字段。",
+        "金额 请填写此字段。"
+      ],
+      "alerts": [
+        "请填写此字段。",
+        "请填写此字段。",
+        "请填写此字段。",
+        "请填写此字段。",
+        "请填写此字段。"
+      ],
+      "star": true,
+      "border": "rgb(196, 61, 75)"
+    },
+    "initialShot": "screenshots/finance-reimbursements-required-390-initial.png",
+    "blurred": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/button[1]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/label[1]/input[1]",
+      "marker": null,
+      "name": "报销单号",
+      "type": "text",
+      "value": "",
+      "native": true,
+      "validationMessage": "请填写此字段。",
+      "invalid": "true",
+      "focus": false,
+      "active": "button",
+      "description": [
+        "请填写此字段。"
+      ],
+      "local": [
+        "请填写此字段。"
+      ],
+      "errors": [
+        "报销单号 请填写此字段。",
+        "申请人工号 请填写此字段。",
+        "申请人姓名 请填写此字段。",
+        "部门 请填写此字段。",
+        "金额 请填写此字段。"
+      ],
+      "alerts": [
+        "请填写此字段。",
+        "请填写此字段。",
+        "请填写此字段。",
+        "请填写此字段。",
+        "请填写此字段。"
+      ],
+      "star": true,
+      "border": "rgb(196, 61, 75)"
+    },
+    "blurredShot": "screenshots/finance-reimbursements-required-390-blurred.png",
+    "refocused": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/button[1]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/label[1]/input[1]",
+      "marker": null,
+      "name": "报销单号",
+      "type": "text",
+      "value": "",
+      "native": true,
+      "validationMessage": "请填写此字段。",
+      "invalid": "true",
+      "focus": true,
+      "active": "_r_cu_",
+      "description": [
+        "请填写此字段。"
+      ],
+      "local": [
+        "请填写此字段。"
+      ],
+      "errors": [
+        "报销单号 请填写此字段。",
+        "申请人工号 请填写此字段。",
+        "申请人姓名 请填写此字段。",
+        "部门 请填写此字段。",
+        "金额 请填写此字段。"
+      ],
+      "alerts": [
+        "请填写此字段。",
+        "请填写此字段。",
+        "请填写此字段。",
+        "请填写此字段。",
+        "请填写此字段。"
+      ],
+      "star": true,
+      "border": "rgb(196, 61, 75)"
+    },
+    "corrected": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/button[1]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[2]/div[1]/div[2]/div[1]/div[1]/div[2]/form[1]/label[1]/input[1]",
+      "marker": null,
+      "name": "报销单号",
+      "type": "text",
+      "value": "UIQA-未保存字段",
+      "native": false,
+      "validationMessage": "",
+      "invalid": null,
+      "focus": true,
+      "active": "_r_cu_",
+      "description": [],
+      "local": [],
+      "errors": [
+        "申请人工号 请填写此字段。",
+        "申请人姓名 请填写此字段。",
+        "部门 请填写此字段。",
+        "金额 请填写此字段。"
+      ],
+      "alerts": [
+        "请填写此字段。",
+        "请填写此字段。",
+        "请填写此字段。",
+        "请填写此字段。"
+      ],
+      "star": true,
+      "border": "rgb(223, 227, 232)"
+    },
+    "correctedShot": "screenshots/finance-reimbursements-required-390-corrected.png",
+    "after": [
+      "da3c19a0-0f43-4f42-838d-5d39868269c9"
+    ]
+  },
+  {
+    "route": "/finance/port-data",
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-CkjO3ahq.js",
+    "guard": "native",
+    "before": [
+      "159dd701-7a4d-44f8-acfd-f84975936b89",
+      "822fd03e-1768-4959-bef6-cfbbd36baf97"
+    ],
+    "pre": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[1]/main[1]/section[1]/section[1]/section[1]/section[2]/form[1]/button[1]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[1]/main[1]/section[1]/section[1]/section[1]/section[2]/form[1]/label[1]/input[1]",
+      "marker": null,
+      "name": "批次号",
+      "type": "text",
+      "value": "",
+      "native": true,
+      "validationMessage": "请填写此字段。",
+      "invalid": null,
+      "focus": false,
+      "active": "",
+      "description": [],
+      "local": [],
+      "errors": [],
+      "alerts": [],
+      "star": true,
+      "border": "rgb(223, 227, 232)"
+    },
+    "trigger": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[1]/main[1]/section[1]/section[1]/section[1]/section[2]/form[1]/button[1]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[1]/main[1]/section[1]/section[1]/section[1]/section[2]/form[1]/label[1]/input[1]",
+      "marker": null,
+      "name": "批次号",
+      "type": "text",
+      "value": "",
+      "native": true,
+      "validationMessage": "请填写此字段。",
+      "invalid": "true",
+      "focus": true,
+      "active": "_r_dh_",
+      "description": [
+        "请填写此字段。"
+      ],
+      "local": [
+        "请填写此字段。"
+      ],
+      "errors": [
+        "批次号 请填写此字段。",
+        "数据来源 请填写此字段。",
+        "导入日期 请填写此字段。",
+        "报关单号 请填写此字段。",
+        "商品名称 请填写此字段。",
+        "报关金额 请填写此字段。"
+      ],
+      "alerts": [
+        "请填写此字段。",
+        "请填写此字段。",
+        "请填写此字段。",
+        "请填写此字段。",
+        "请填写此字段。",
+        "请填写此字段。"
+      ],
+      "star": true,
+      "border": "rgb(196, 61, 75)"
+    },
+    "initialShot": "screenshots/finance-port-data-required-1440-initial.png",
+    "blurred": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[1]/main[1]/section[1]/section[1]/section[1]/section[2]/form[1]/button[1]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[1]/main[1]/section[1]/section[1]/section[1]/section[2]/form[1]/label[1]/input[1]",
+      "marker": null,
+      "name": "批次号",
+      "type": "text",
+      "value": "",
+      "native": true,
+      "validationMessage": "请填写此字段。",
+      "invalid": "true",
+      "focus": false,
+      "active": "_r_di_",
+      "description": [
+        "请填写此字段。"
+      ],
+      "local": [
+        "请填写此字段。"
+      ],
+      "errors": [
+        "批次号 请填写此字段。",
+        "数据来源 请填写此字段。",
+        "导入日期 请填写此字段。",
+        "报关单号 请填写此字段。",
+        "商品名称 请填写此字段。",
+        "报关金额 请填写此字段。"
+      ],
+      "alerts": [
+        "请填写此字段。",
+        "请填写此字段。",
+        "请填写此字段。",
+        "请填写此字段。",
+        "请填写此字段。",
+        "请填写此字段。"
+      ],
+      "star": true,
+      "border": "rgb(196, 61, 75)"
+    },
+    "blurredShot": "screenshots/finance-port-data-required-1440-blurred.png",
+    "refocused": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[1]/main[1]/section[1]/section[1]/section[1]/section[2]/form[1]/button[1]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[1]/main[1]/section[1]/section[1]/section[1]/section[2]/form[1]/label[1]/input[1]",
+      "marker": null,
+      "name": "批次号",
+      "type": "text",
+      "value": "",
+      "native": true,
+      "validationMessage": "请填写此字段。",
+      "invalid": "true",
+      "focus": true,
+      "active": "_r_dh_",
+      "description": [
+        "请填写此字段。"
+      ],
+      "local": [
+        "请填写此字段。"
+      ],
+      "errors": [
+        "批次号 请填写此字段。",
+        "数据来源 请填写此字段。",
+        "导入日期 请填写此字段。",
+        "报关单号 请填写此字段。",
+        "商品名称 请填写此字段。",
+        "报关金额 请填写此字段。"
+      ],
+      "alerts": [
+        "请填写此字段。",
+        "请填写此字段。",
+        "请填写此字段。",
+        "请填写此字段。",
+        "请填写此字段。",
+        "请填写此字段。"
+      ],
+      "star": true,
+      "border": "rgb(196, 61, 75)"
+    },
+    "corrected": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[1]/main[1]/section[1]/section[1]/section[1]/section[2]/form[1]/button[1]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[1]/main[1]/section[1]/section[1]/section[1]/section[2]/form[1]/label[1]/input[1]",
+      "marker": null,
+      "name": "批次号",
+      "type": "text",
+      "value": "UIQA-未保存字段",
+      "native": false,
+      "validationMessage": "",
+      "invalid": null,
+      "focus": true,
+      "active": "_r_dh_",
+      "description": [],
+      "local": [],
+      "errors": [
+        "数据来源 请填写此字段。",
+        "导入日期 请填写此字段。",
+        "报关单号 请填写此字段。",
+        "商品名称 请填写此字段。",
+        "报关金额 请填写此字段。"
+      ],
+      "alerts": [
+        "请填写此字段。",
+        "请填写此字段。",
+        "请填写此字段。",
+        "请填写此字段。",
+        "请填写此字段。"
+      ],
+      "star": true,
+      "border": "rgb(223, 227, 232)"
+    },
+    "correctedShot": "screenshots/finance-port-data-required-1440-corrected.png",
+    "after": [
+      "159dd701-7a4d-44f8-acfd-f84975936b89",
+      "822fd03e-1768-4959-bef6-cfbbd36baf97"
+    ]
+  },
+  {
+    "route": "/finance/port-data",
+    "view": [
+      1280,
+      720
+    ],
+    "build": "index-CkjO3ahq.js",
+    "guard": "native",
+    "before": [
+      "159dd701-7a4d-44f8-acfd-f84975936b89",
+      "822fd03e-1768-4959-bef6-cfbbd36baf97"
+    ],
+    "pre": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[1]/main[1]/section[1]/section[1]/section[1]/section[2]/form[1]/button[1]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[1]/main[1]/section[1]/section[1]/section[1]/section[2]/form[1]/label[1]/input[1]",
+      "marker": null,
+      "name": "批次号",
+      "type": "text",
+      "value": "",
+      "native": true,
+      "validationMessage": "请填写此字段。",
+      "invalid": null,
+      "focus": false,
+      "active": "",
+      "description": [],
+      "local": [],
+      "errors": [],
+      "alerts": [],
+      "star": true,
+      "border": "rgb(223, 227, 232)"
+    },
+    "trigger": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[1]/main[1]/section[1]/section[1]/section[1]/section[2]/form[1]/button[1]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[1]/main[1]/section[1]/section[1]/section[1]/section[2]/form[1]/label[1]/input[1]",
+      "marker": null,
+      "name": "批次号",
+      "type": "text",
+      "value": "",
+      "native": true,
+      "validationMessage": "请填写此字段。",
+      "invalid": "true",
+      "focus": true,
+      "active": "_r_l_",
+      "description": [
+        "请填写此字段。"
+      ],
+      "local": [
+        "请填写此字段。"
+      ],
+      "errors": [
+        "批次号 请填写此字段。",
+        "数据来源 请填写此字段。",
+        "导入日期 请填写此字段。",
+        "报关单号 请填写此字段。",
+        "商品名称 请填写此字段。",
+        "报关金额 请填写此字段。"
+      ],
+      "alerts": [
+        "请填写此字段。",
+        "请填写此字段。",
+        "请填写此字段。",
+        "请填写此字段。",
+        "请填写此字段。",
+        "请填写此字段。"
+      ],
+      "star": true,
+      "border": "rgb(196, 61, 75)"
+    },
+    "initialShot": "screenshots/finance-port-data-required-1280-initial.png",
+    "blurred": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[1]/main[1]/section[1]/section[1]/section[1]/section[2]/form[1]/button[1]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[1]/main[1]/section[1]/section[1]/section[1]/section[2]/form[1]/label[1]/input[1]",
+      "marker": null,
+      "name": "批次号",
+      "type": "text",
+      "value": "",
+      "native": true,
+      "validationMessage": "请填写此字段。",
+      "invalid": "true",
+      "focus": false,
+      "active": "_r_m_",
+      "description": [
+        "请填写此字段。"
+      ],
+      "local": [
+        "请填写此字段。"
+      ],
+      "errors": [
+        "批次号 请填写此字段。",
+        "数据来源 请填写此字段。",
+        "导入日期 请填写此字段。",
+        "报关单号 请填写此字段。",
+        "商品名称 请填写此字段。",
+        "报关金额 请填写此字段。"
+      ],
+      "alerts": [
+        "请填写此字段。",
+        "请填写此字段。",
+        "请填写此字段。",
+        "请填写此字段。",
+        "请填写此字段。",
+        "请填写此字段。"
+      ],
+      "star": true,
+      "border": "rgb(196, 61, 75)"
+    },
+    "blurredShot": "screenshots/finance-port-data-required-1280-blurred.png",
+    "refocused": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[1]/main[1]/section[1]/section[1]/section[1]/section[2]/form[1]/button[1]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[1]/main[1]/section[1]/section[1]/section[1]/section[2]/form[1]/label[1]/input[1]",
+      "marker": null,
+      "name": "批次号",
+      "type": "text",
+      "value": "",
+      "native": true,
+      "validationMessage": "请填写此字段。",
+      "invalid": "true",
+      "focus": true,
+      "active": "_r_l_",
+      "description": [
+        "请填写此字段。"
+      ],
+      "local": [
+        "请填写此字段。"
+      ],
+      "errors": [
+        "批次号 请填写此字段。",
+        "数据来源 请填写此字段。",
+        "导入日期 请填写此字段。",
+        "报关单号 请填写此字段。",
+        "商品名称 请填写此字段。",
+        "报关金额 请填写此字段。"
+      ],
+      "alerts": [
+        "请填写此字段。",
+        "请填写此字段。",
+        "请填写此字段。",
+        "请填写此字段。",
+        "请填写此字段。",
+        "请填写此字段。"
+      ],
+      "star": true,
+      "border": "rgb(196, 61, 75)"
+    },
+    "corrected": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[1]/main[1]/section[1]/section[1]/section[1]/section[2]/form[1]/button[1]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[1]/main[1]/section[1]/section[1]/section[1]/section[2]/form[1]/label[1]/input[1]",
+      "marker": null,
+      "name": "批次号",
+      "type": "text",
+      "value": "UIQA-未保存字段",
+      "native": false,
+      "validationMessage": "",
+      "invalid": null,
+      "focus": true,
+      "active": "_r_l_",
+      "description": [],
+      "local": [],
+      "errors": [
+        "数据来源 请填写此字段。",
+        "导入日期 请填写此字段。",
+        "报关单号 请填写此字段。",
+        "商品名称 请填写此字段。",
+        "报关金额 请填写此字段。"
+      ],
+      "alerts": [
+        "请填写此字段。",
+        "请填写此字段。",
+        "请填写此字段。",
+        "请填写此字段。",
+        "请填写此字段。"
+      ],
+      "star": true,
+      "border": "rgb(223, 227, 232)"
+    },
+    "correctedShot": "screenshots/finance-port-data-required-1280-corrected.png",
+    "after": [
+      "159dd701-7a4d-44f8-acfd-f84975936b89",
+      "822fd03e-1768-4959-bef6-cfbbd36baf97"
+    ]
+  },
+  {
+    "route": "/finance/port-data",
+    "view": [
+      390,
+      844
+    ],
+    "build": "index-CkjO3ahq.js",
+    "guard": "native",
+    "before": [
+      "159dd701-7a4d-44f8-acfd-f84975936b89",
+      "822fd03e-1768-4959-bef6-cfbbd36baf97"
+    ],
+    "pre": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[1]/main[1]/section[1]/section[1]/section[1]/section[2]/form[1]/button[1]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[1]/main[1]/section[1]/section[1]/section[1]/section[2]/form[1]/label[1]/input[1]",
+      "marker": null,
+      "name": "批次号",
+      "type": "text",
+      "value": "",
+      "native": true,
+      "validationMessage": "请填写此字段。",
+      "invalid": null,
+      "focus": false,
+      "description": [],
+      "local": [],
+      "errors": [],
+      "alerts": [],
+      "star": true,
+      "border": "rgb(223, 227, 232)"
+    },
+    "trigger": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[1]/main[1]/section[1]/section[1]/section[1]/section[2]/form[1]/button[1]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[1]/main[1]/section[1]/section[1]/section[1]/section[2]/form[1]/label[1]/input[1]",
+      "marker": null,
+      "name": "批次号",
+      "type": "text",
+      "value": "",
+      "native": true,
+      "validationMessage": "请填写此字段。",
+      "invalid": "true",
+      "focus": true,
+      "active": "_r_12_",
+      "description": [
+        "请填写此字段。"
+      ],
+      "local": [
+        "请填写此字段。"
+      ],
+      "errors": [
+        "批次号 请填写此字段。",
+        "数据来源 请填写此字段。",
+        "导入日期 请填写此字段。",
+        "报关单号 请填写此字段。",
+        "商品名称 请填写此字段。",
+        "报关金额 请填写此字段。"
+      ],
+      "alerts": [
+        "请填写此字段。",
+        "请填写此字段。",
+        "请填写此字段。",
+        "请填写此字段。",
+        "请填写此字段。",
+        "请填写此字段。"
+      ],
+      "star": true,
+      "border": "rgb(196, 61, 75)"
+    },
+    "initialShot": "screenshots/finance-port-data-required-390-initial.png",
+    "blurred": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[1]/main[1]/section[1]/section[1]/section[1]/section[2]/form[1]/button[1]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[1]/main[1]/section[1]/section[1]/section[1]/section[2]/form[1]/label[1]/input[1]",
+      "marker": null,
+      "name": "批次号",
+      "type": "text",
+      "value": "",
+      "native": true,
+      "validationMessage": "请填写此字段。",
+      "invalid": "true",
+      "focus": false,
+      "active": "_r_13_",
+      "description": [
+        "请填写此字段。"
+      ],
+      "local": [
+        "请填写此字段。"
+      ],
+      "errors": [
+        "批次号 请填写此字段。",
+        "数据来源 请填写此字段。",
+        "导入日期 请填写此字段。",
+        "报关单号 请填写此字段。",
+        "商品名称 请填写此字段。",
+        "报关金额 请填写此字段。"
+      ],
+      "alerts": [
+        "请填写此字段。",
+        "请填写此字段。",
+        "请填写此字段。",
+        "请填写此字段。",
+        "请填写此字段。",
+        "请填写此字段。"
+      ],
+      "star": true,
+      "border": "rgb(196, 61, 75)"
+    },
+    "blurredShot": "screenshots/finance-port-data-required-390-blurred.png",
+    "refocused": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[1]/main[1]/section[1]/section[1]/section[1]/section[2]/form[1]/button[1]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[1]/main[1]/section[1]/section[1]/section[1]/section[2]/form[1]/label[1]/input[1]",
+      "marker": null,
+      "name": "批次号",
+      "type": "text",
+      "value": "",
+      "native": true,
+      "validationMessage": "请填写此字段。",
+      "invalid": "true",
+      "focus": true,
+      "active": "_r_12_",
+      "description": [
+        "请填写此字段。"
+      ],
+      "local": [
+        "请填写此字段。"
+      ],
+      "errors": [
+        "批次号 请填写此字段。",
+        "数据来源 请填写此字段。",
+        "导入日期 请填写此字段。",
+        "报关单号 请填写此字段。",
+        "商品名称 请填写此字段。",
+        "报关金额 请填写此字段。"
+      ],
+      "alerts": [
+        "请填写此字段。",
+        "请填写此字段。",
+        "请填写此字段。",
+        "请填写此字段。",
+        "请填写此字段。",
+        "请填写此字段。"
+      ],
+      "star": true,
+      "border": "rgb(196, 61, 75)"
+    },
+    "corrected": {
+      "ready": true,
+      "button": "xpath=/html/body[1]/div[1]/main[1]/section[1]/section[1]/section[1]/section[2]/form[1]/button[1]",
+      "disabled": false,
+      "field": "xpath=/html/body[1]/div[1]/main[1]/section[1]/section[1]/section[1]/section[2]/form[1]/label[1]/input[1]",
+      "marker": null,
+      "name": "批次号",
+      "type": "text",
+      "value": "UIQA-未保存字段",
+      "native": false,
+      "validationMessage": "",
+      "invalid": null,
+      "focus": true,
+      "active": "_r_12_",
+      "description": [],
+      "local": [],
+      "errors": [
+        "数据来源 请填写此字段。",
+        "导入日期 请填写此字段。",
+        "报关单号 请填写此字段。",
+        "商品名称 请填写此字段。",
+        "报关金额 请填写此字段。"
+      ],
+      "alerts": [
+        "请填写此字段。",
+        "请填写此字段。",
+        "请填写此字段。",
+        "请填写此字段。",
+        "请填写此字段。"
+      ],
+      "star": true,
+      "border": "rgb(223, 227, 232)"
+    },
+    "correctedShot": "screenshots/finance-port-data-required-390-corrected.png",
+    "after": [
+      "159dd701-7a4d-44f8-acfd-f84975936b89",
+      "822fd03e-1768-4959-bef6-cfbbd36baf97"
+    ]
+  }
+]

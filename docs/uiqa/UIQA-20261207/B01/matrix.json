@@ -818,7 +818,7 @@
         "id": "B06",
         "action": "查看帮助文字、placeholder、状态和禁用态",
         "expected": "正常文字可读，禁用态单独区分。普通文字对比度以4.5:1为检查目标；记录实际颜色、背景和透明度，不凭截图猜数值",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "../../UIQA-20261214/norm-500/逐项执行台账.md",
           "../../UIQA-20261214/acceptance-500/逐项执行台账.md",
@@ -826,9 +826,18 @@
           "../../UIQA-20261214/acceptance-500/screenshots/masterdata-suppliers-contrast-1280.png",
           "../../UIQA-20261214/acceptance-500/screenshots/masterdata-suppliers-contrast-390.png",
           "../../UIQA-20261214/acceptance-500/缺陷清单.md#q1207-39",
-          "../../UIQA-20261214/acceptance-500/七项复验/复验报告.md"
+          "../../UIQA-20261214/acceptance-500/七项复验/复验报告.md",
+          "../../UIQA-20261215/next-500/逐项执行台账.md",
+          "../../UIQA-20261215/next-500/screenshots/masterdata-suppliers-disabled-color-1440.png",
+          "../../UIQA-20261215/next-500/screenshots/masterdata-suppliers-disabled-color-1280.png",
+          "../../UIQA-20261215/next-500/screenshots/masterdata-suppliers-disabled-color-390.png",
+          "../../UIQA-20261215/next-500/screenshots/masterdata-suppliers-visual-1440.png",
+          "../../UIQA-20261215/next-500/screenshots/masterdata-suppliers-visual-1280.png",
+          "../../UIQA-20261215/next-500/screenshots/masterdata-suppliers-visual-390.png",
+          "../../UIQA-20261215/next-500/screenshots/masterdata-suppliers-create-1440.png",
+          "../../UIQA-20261215/next-500/screenshots/masterdata-suppliers-create-1280.png"
         ],
-        "reason": "Q1207-39 原失败点三档复验通过，原目标文字对比度为 6.53∶1。B06 其余帮助、占位和禁用状态待逐项核对。",
+        "reason": "2026-12-15 剩余规范续验。三档测量 38 个正常文字和占位样本，最低 4.83∶1。另核对 12 个实际禁用控件的语义状态、前景色、不透明度和背景。",
         "defect_id": "Q1207-39",
         "defect_retest": {
           "date": "2026-12-14",
@@ -1237,9 +1246,19 @@
         "id": "F02",
         "action": "对照汇总与明细",
         "expected": "件数、剩余数量、余额、图片数口径一致；已完成任务不误计为待处理，筛选范围明确",
-        "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261215/next-500/逐项执行台账.md",
+          "../../UIQA-20261215/next-500/screenshots/masterdata-suppliers-list-1440.png",
+          "../../UIQA-20261215/next-500/screenshots/masterdata-suppliers-list-1280.png",
+          "../../UIQA-20261215/next-500/screenshots/masterdata-suppliers-list-390.png",
+          "../../UIQA-20261215/next-500/screenshots/masterdata-suppliers-detail-0-1440.png",
+          "../../UIQA-20261215/next-500/screenshots/masterdata-suppliers-detail-0-1280.png",
+          "../../UIQA-20261215/next-500/screenshots/masterdata-suppliers-detail-0-390.png",
+          "../../UIQA-20261215/next-500/screenshots/masterdata-suppliers-detail-1-1440.png",
+          "../../UIQA-20261215/next-500/screenshots/masterdata-suppliers-detail-1-1280.png"
+        ],
+        "reason": "2026-12-15 剩余规范续验。用三档实际列表的全部 3 条资料逐个打开详情，联系人卡片共 4 张，启用 2 条。统计与对应详情的联系人及信用资料或伙伴类型相符。"
       },
       {
         "id": "F03",
@@ -1261,9 +1280,35 @@
         "id": "F05",
         "action": "从业务起点走到目标结果（仅授权动作）",
         "expected": "路径有下一步，缺少基础资料时有合理入口；中途取消不会丢失不该丢的内容",
-        "result": "未测",
-        "evidence": [],
-        "reason": "尚未进行业务提交、保存、上传或审批；沿用本会话只读业务边界，不能从未提交表单推定通过"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261215/next-500/逐项执行台账.md",
+          "../../UIQA-20261215/next-500/screenshots/masterdata-suppliers-query-recovery-1440-flow-search.png",
+          "../../UIQA-20261215/next-500/screenshots/masterdata-suppliers-query-recovery-1280-flow-search.png",
+          "../../UIQA-20261215/next-500/screenshots/masterdata-suppliers-query-recovery-390-flow-search.png",
+          "../../UIQA-20261215/next-500/screenshots/masterdata-suppliers-query-recovery-1440-flow-detail.png",
+          "../../UIQA-20261215/next-500/screenshots/masterdata-suppliers-query-recovery-1280-flow-detail.png",
+          "../../UIQA-20261215/next-500/screenshots/masterdata-suppliers-query-recovery-390-flow-detail.png",
+          "../../UIQA-20261215/next-500/screenshots/masterdata-suppliers-query-recovery-1440-flow-return.png",
+          "../../UIQA-20261215/next-500/screenshots/masterdata-suppliers-query-recovery-1280-flow-return.png",
+          "../../UIQA-20261215/next-500/复验/复验报告.md",
+          "../../UIQA-20261215/next-500/复验/screenshots/masterdata-suppliers-query-recovery-1440-flow-search.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/masterdata-suppliers-query-recovery-1280-flow-search.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/masterdata-suppliers-query-recovery-390-flow-search.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/masterdata-suppliers-query-recovery-1440-flow-return.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/masterdata-suppliers-query-recovery-1280-flow-return.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/masterdata-suppliers-query-recovery-390-flow-return.png"
+        ],
+        "reason": "原失败点三档复验通过。查询真实编号并进入原业务详情。点击返回后恢复查询 URL、关键词和匹配行。我的 QC 任务返回原任务列表。",
+        "defect_id": "Q1207-65",
+        "defect_retest": {
+          "build": "index-CkjO3ahq.js",
+          "date": "2026-12-15",
+          "id": "Q1207-65",
+          "result": "通过",
+          "scope": "原失败点三档 CSS 视口",
+          "report": "../../UIQA-20261215/next-500/复验/复验报告.md#q1207-65"
+        }
       },
       {
         "id": "G01",
@@ -1521,7 +1566,7 @@
         "id": "B06",
         "action": "查看帮助文字、placeholder、状态和禁用态",
         "expected": "正常文字可读，禁用态单独区分。普通文字对比度以4.5:1为检查目标；记录实际颜色、背景和透明度，不凭截图猜数值",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "../../UIQA-20261214/norm-500/逐项执行台账.md",
           "../../UIQA-20261214/acceptance-500/逐项执行台账.md",
@@ -1529,9 +1574,18 @@
           "../../UIQA-20261214/acceptance-500/screenshots/masterdata-customers-contrast-1280.png",
           "../../UIQA-20261214/acceptance-500/screenshots/masterdata-customers-contrast-390.png",
           "../../UIQA-20261214/acceptance-500/缺陷清单.md#q1207-39",
-          "../../UIQA-20261214/acceptance-500/七项复验/复验报告.md"
+          "../../UIQA-20261214/acceptance-500/七项复验/复验报告.md",
+          "../../UIQA-20261215/next-500/逐项执行台账.md",
+          "../../UIQA-20261215/next-500/screenshots/masterdata-customers-disabled-color-1440.png",
+          "../../UIQA-20261215/next-500/screenshots/masterdata-customers-disabled-color-1280.png",
+          "../../UIQA-20261215/next-500/screenshots/masterdata-customers-disabled-color-390.png",
+          "../../UIQA-20261215/next-500/screenshots/masterdata-customers-visual-1440.png",
+          "../../UIQA-20261215/next-500/screenshots/masterdata-customers-visual-1280.png",
+          "../../UIQA-20261215/next-500/screenshots/masterdata-customers-visual-390.png",
+          "../../UIQA-20261215/next-500/screenshots/masterdata-customers-create-1440.png",
+          "../../UIQA-20261215/next-500/screenshots/masterdata-customers-create-1280.png"
         ],
-        "reason": "Q1207-39 原失败点三档复验通过，原目标文字对比度为 6.53∶1。B06 其余帮助、占位和禁用状态待逐项核对。",
+        "reason": "2026-12-15 剩余规范续验。三档测量 44 个正常文字和占位样本，最低 4.83∶1。另核对 12 个实际禁用控件的语义状态、前景色、不透明度和背景。",
         "defect_id": "Q1207-39",
         "defect_retest": {
           "date": "2026-12-14",
@@ -1940,9 +1994,19 @@
         "id": "F02",
         "action": "对照汇总与明细",
         "expected": "件数、剩余数量、余额、图片数口径一致；已完成任务不误计为待处理，筛选范围明确",
-        "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261215/next-500/逐项执行台账.md",
+          "../../UIQA-20261215/next-500/screenshots/masterdata-customers-list-1440.png",
+          "../../UIQA-20261215/next-500/screenshots/masterdata-customers-list-1280.png",
+          "../../UIQA-20261215/next-500/screenshots/masterdata-customers-list-390.png",
+          "../../UIQA-20261215/next-500/screenshots/masterdata-customers-detail-0-1440.png",
+          "../../UIQA-20261215/next-500/screenshots/masterdata-customers-detail-0-1280.png",
+          "../../UIQA-20261215/next-500/screenshots/masterdata-customers-detail-0-390.png",
+          "../../UIQA-20261215/next-500/screenshots/masterdata-customers-detail-1-1440.png",
+          "../../UIQA-20261215/next-500/screenshots/masterdata-customers-detail-1-1280.png"
+        ],
+        "reason": "2026-12-15 剩余规范续验。用三档实际列表的全部 4 条资料逐个打开详情，联系人卡片共 4 张，启用 3 条。统计与对应详情的联系人及信用资料或伙伴类型相符。"
       },
       {
         "id": "F03",
@@ -1964,9 +2028,35 @@
         "id": "F05",
         "action": "从业务起点走到目标结果（仅授权动作）",
         "expected": "路径有下一步，缺少基础资料时有合理入口；中途取消不会丢失不该丢的内容",
-        "result": "未测",
-        "evidence": [],
-        "reason": "尚未进行业务提交、保存、上传或审批；沿用本会话只读业务边界，不能从未提交表单推定通过"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261215/next-500/逐项执行台账.md",
+          "../../UIQA-20261215/next-500/screenshots/masterdata-customers-query-recovery-1440-flow-search.png",
+          "../../UIQA-20261215/next-500/screenshots/masterdata-customers-query-recovery-1280-flow-search.png",
+          "../../UIQA-20261215/next-500/screenshots/masterdata-customers-query-recovery-390-flow-search.png",
+          "../../UIQA-20261215/next-500/screenshots/masterdata-customers-query-recovery-1440-flow-detail.png",
+          "../../UIQA-20261215/next-500/screenshots/masterdata-customers-query-recovery-1280-flow-detail.png",
+          "../../UIQA-20261215/next-500/screenshots/masterdata-customers-query-recovery-390-flow-detail.png",
+          "../../UIQA-20261215/next-500/screenshots/masterdata-customers-query-recovery-1440-flow-return.png",
+          "../../UIQA-20261215/next-500/screenshots/masterdata-customers-query-recovery-1280-flow-return.png",
+          "../../UIQA-20261215/next-500/复验/复验报告.md",
+          "../../UIQA-20261215/next-500/复验/screenshots/masterdata-customers-query-recovery-1440-flow-search.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/masterdata-customers-query-recovery-1280-flow-search.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/masterdata-customers-query-recovery-390-flow-search.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/masterdata-customers-query-recovery-1440-flow-return.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/masterdata-customers-query-recovery-1280-flow-return.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/masterdata-customers-query-recovery-390-flow-return.png"
+        ],
+        "reason": "原失败点三档复验通过。查询真实编号并进入原业务详情。点击返回后恢复查询 URL、关键词和匹配行。我的 QC 任务返回原任务列表。",
+        "defect_id": "Q1207-65",
+        "defect_retest": {
+          "build": "index-CkjO3ahq.js",
+          "date": "2026-12-15",
+          "id": "Q1207-65",
+          "result": "通过",
+          "scope": "原失败点三档 CSS 视口",
+          "report": "../../UIQA-20261215/next-500/复验/复验报告.md#q1207-65"
+        }
       },
       {
         "id": "G01",
@@ -2224,7 +2314,7 @@
         "id": "B06",
         "action": "查看帮助文字、placeholder、状态和禁用态",
         "expected": "正常文字可读，禁用态单独区分。普通文字对比度以4.5:1为检查目标；记录实际颜色、背景和透明度，不凭截图猜数值",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "../../UIQA-20261214/norm-500/逐项执行台账.md",
           "../../UIQA-20261214/acceptance-500/逐项执行台账.md",
@@ -2232,9 +2322,18 @@
           "../../UIQA-20261214/acceptance-500/screenshots/masterdata-partners-contrast-1280.png",
           "../../UIQA-20261214/acceptance-500/screenshots/masterdata-partners-contrast-390.png",
           "../../UIQA-20261214/acceptance-500/缺陷清单.md#q1207-39",
-          "../../UIQA-20261214/acceptance-500/七项复验/复验报告.md"
+          "../../UIQA-20261214/acceptance-500/七项复验/复验报告.md",
+          "../../UIQA-20261215/next-500/逐项执行台账.md",
+          "../../UIQA-20261215/next-500/screenshots/masterdata-partners-disabled-color-1440.png",
+          "../../UIQA-20261215/next-500/screenshots/masterdata-partners-disabled-color-1280.png",
+          "../../UIQA-20261215/next-500/screenshots/masterdata-partners-disabled-color-390.png",
+          "../../UIQA-20261215/next-500/screenshots/masterdata-partners-visual-1440.png",
+          "../../UIQA-20261215/next-500/screenshots/masterdata-partners-visual-1280.png",
+          "../../UIQA-20261215/next-500/screenshots/masterdata-partners-visual-390.png",
+          "../../UIQA-20261215/next-500/screenshots/masterdata-partners-create-1440.png",
+          "../../UIQA-20261215/next-500/screenshots/masterdata-partners-create-1280.png"
         ],
-        "reason": "Q1207-39 原失败点三档复验通过，原目标文字对比度为 6.53∶1。B06 其余帮助、占位和禁用状态待逐项核对。",
+        "reason": "2026-12-15 剩余规范续验。三档测量 41 个正常文字和占位样本，最低 4.83∶1。另核对 12 个实际禁用控件的语义状态、前景色、不透明度和背景。",
         "defect_id": "Q1207-39",
         "defect_retest": {
           "date": "2026-12-14",
@@ -2643,9 +2742,19 @@
         "id": "F02",
         "action": "对照汇总与明细",
         "expected": "件数、剩余数量、余额、图片数口径一致；已完成任务不误计为待处理，筛选范围明确",
-        "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261215/next-500/逐项执行台账.md",
+          "../../UIQA-20261215/next-500/screenshots/masterdata-partners-list-1440.png",
+          "../../UIQA-20261215/next-500/screenshots/masterdata-partners-list-1280.png",
+          "../../UIQA-20261215/next-500/screenshots/masterdata-partners-list-390.png",
+          "../../UIQA-20261215/next-500/screenshots/masterdata-partners-detail-0-1440.png",
+          "../../UIQA-20261215/next-500/screenshots/masterdata-partners-detail-0-1280.png",
+          "../../UIQA-20261215/next-500/screenshots/masterdata-partners-detail-0-390.png",
+          "../../UIQA-20261215/next-500/screenshots/masterdata-partners-detail-1-1440.png",
+          "../../UIQA-20261215/next-500/screenshots/masterdata-partners-detail-1-1280.png"
+        ],
+        "reason": "2026-12-15 剩余规范续验。用三档实际列表的全部 4 条资料逐个打开详情，联系人卡片共 3 张，启用 3 条。统计与对应详情的联系人及信用资料或伙伴类型相符。"
       },
       {
         "id": "F03",
@@ -2667,9 +2776,35 @@
         "id": "F05",
         "action": "从业务起点走到目标结果（仅授权动作）",
         "expected": "路径有下一步，缺少基础资料时有合理入口；中途取消不会丢失不该丢的内容",
-        "result": "未测",
-        "evidence": [],
-        "reason": "尚未进行业务提交、保存、上传或审批；沿用本会话只读业务边界，不能从未提交表单推定通过"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261215/next-500/逐项执行台账.md",
+          "../../UIQA-20261215/next-500/screenshots/masterdata-partners-query-recovery-1440-flow-search.png",
+          "../../UIQA-20261215/next-500/screenshots/masterdata-partners-query-recovery-1280-flow-search.png",
+          "../../UIQA-20261215/next-500/screenshots/masterdata-partners-query-recovery-390-flow-search.png",
+          "../../UIQA-20261215/next-500/screenshots/masterdata-partners-query-recovery-1440-flow-detail.png",
+          "../../UIQA-20261215/next-500/screenshots/masterdata-partners-query-recovery-1280-flow-detail.png",
+          "../../UIQA-20261215/next-500/screenshots/masterdata-partners-query-recovery-390-flow-detail.png",
+          "../../UIQA-20261215/next-500/screenshots/masterdata-partners-query-recovery-1440-flow-return.png",
+          "../../UIQA-20261215/next-500/screenshots/masterdata-partners-query-recovery-1280-flow-return.png",
+          "../../UIQA-20261215/next-500/复验/复验报告.md",
+          "../../UIQA-20261215/next-500/复验/screenshots/masterdata-partners-query-recovery-1440-flow-search.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/masterdata-partners-query-recovery-1280-flow-search.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/masterdata-partners-query-recovery-390-flow-search.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/masterdata-partners-query-recovery-1440-flow-return.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/masterdata-partners-query-recovery-1280-flow-return.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/masterdata-partners-query-recovery-390-flow-return.png"
+        ],
+        "reason": "原失败点三档复验通过。查询真实编号并进入原业务详情。点击返回后恢复查询 URL、关键词和匹配行。我的 QC 任务返回原任务列表。",
+        "defect_id": "Q1207-65",
+        "defect_retest": {
+          "build": "index-CkjO3ahq.js",
+          "date": "2026-12-15",
+          "id": "Q1207-65",
+          "result": "通过",
+          "scope": "原失败点三档 CSS 视口",
+          "report": "../../UIQA-20261215/next-500/复验/复验报告.md#q1207-65"
+        }
       },
       {
         "id": "G01",
@@ -3313,9 +3448,19 @@
         "id": "F02",
         "action": "对照汇总与明细",
         "expected": "件数、剩余数量、余额、图片数口径一致；已完成任务不误计为待处理，筛选范围明确",
-        "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261215/next-500/逐项执行台账.md",
+          "../../UIQA-20261215/next-500/screenshots/masterdata-document-parties-list-1440.png",
+          "../../UIQA-20261215/next-500/screenshots/masterdata-document-parties-list-1280.png",
+          "../../UIQA-20261215/next-500/screenshots/masterdata-document-parties-list-390.png",
+          "../../UIQA-20261215/next-500/screenshots/masterdata-document-parties-detail-0-1440.png",
+          "../../UIQA-20261215/next-500/screenshots/masterdata-document-parties-detail-0-1280.png",
+          "../../UIQA-20261215/next-500/screenshots/masterdata-document-parties-detail-0-390.png",
+          "../../UIQA-20261215/next-500/screenshots/masterdata-document-parties-detail-1-1440.png",
+          "../../UIQA-20261215/next-500/screenshots/masterdata-document-parties-detail-1-1280.png"
+        ],
+        "reason": "2026-12-15 剩余规范续验。三档打开全部 3 条单证资料，逐一对照默认标识及资料类型。默认资料 1 条，收货人 2 条、开证行 0 条，与列表汇总一致。"
       },
       {
         "id": "F03",
@@ -4812,9 +4957,19 @@
         "id": "F04",
         "action": "查看异常数据展示",
         "expected": "超额/负值等异常得到一致解释；不在一处显示负数、另一处截成0。不得为了测试再次制造异常账务",
-        "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261215/next-500/逐项执行台账.md",
+          "../../UIQA-20261215/next-500/screenshots/purchase-contracts-detail-0-1440.png",
+          "../../UIQA-20261215/next-500/screenshots/purchase-contracts-detail-0-1280.png",
+          "../../UIQA-20261215/next-500/screenshots/purchase-contracts-detail-0-390.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-payments-list-1440.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-payments-list-1280.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-payments-list-390.png",
+          "../../UIQA-20261215/next-500/screenshots/purchase-contracts-list-1440.png",
+          "../../UIQA-20261215/next-500/screenshots/purchase-contracts-list-1280.png"
+        ],
+        "reason": "2026-12-15 剩余规范续验。三档用同一采购合同 PC-HR36RU 与供应商发票 QA261112-INV01 核对已有超付。发票 100.00、已付 120.00、超付 20.00，合同详情明示合同付款口径排除发票付款。币种均为 RMB。"
       },
       {
         "id": "F05",
@@ -5445,9 +5600,35 @@
         "id": "F05",
         "action": "从业务起点走到目标结果（仅授权动作）",
         "expected": "路径有下一步，缺少基础资料时有合理入口；中途取消不会丢失不该丢的内容",
-        "result": "未测",
-        "evidence": [],
-        "reason": "尚未进行业务提交、保存、上传或审批；沿用本会话只读业务边界，不能从未提交表单推定通过"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261215/next-500/逐项执行台账.md",
+          "../../UIQA-20261215/next-500/screenshots/sales-quotations-query-recovery-1440-flow-search.png",
+          "../../UIQA-20261215/next-500/screenshots/sales-quotations-query-recovery-1280-flow-search.png",
+          "../../UIQA-20261215/next-500/screenshots/sales-quotations-query-recovery-390-flow-search.png",
+          "../../UIQA-20261215/next-500/screenshots/sales-quotations-query-recovery-1440-flow-detail.png",
+          "../../UIQA-20261215/next-500/screenshots/sales-quotations-query-recovery-1280-flow-detail.png",
+          "../../UIQA-20261215/next-500/screenshots/sales-quotations-query-recovery-390-flow-detail.png",
+          "../../UIQA-20261215/next-500/screenshots/sales-quotations-query-recovery-1440-flow-return.png",
+          "../../UIQA-20261215/next-500/screenshots/sales-quotations-query-recovery-1280-flow-return.png",
+          "../../UIQA-20261215/next-500/复验/复验报告.md",
+          "../../UIQA-20261215/next-500/复验/screenshots/sales-quotations-query-recovery-1440-flow-search.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/sales-quotations-query-recovery-1280-flow-search.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/sales-quotations-query-recovery-390-flow-search.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/sales-quotations-query-recovery-1440-flow-return.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/sales-quotations-query-recovery-1280-flow-return.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/sales-quotations-query-recovery-390-flow-return.png"
+        ],
+        "reason": "原失败点三档复验通过。查询真实编号并进入原业务详情。点击返回后恢复查询 URL、关键词和匹配行。我的 QC 任务返回原任务列表。",
+        "defect_id": "Q1207-65",
+        "defect_retest": {
+          "build": "index-CkjO3ahq.js",
+          "date": "2026-12-15",
+          "id": "Q1207-65",
+          "result": "通过",
+          "scope": "原失败点三档 CSS 视口",
+          "report": "../../UIQA-20261215/next-500/复验/复验报告.md#q1207-65"
+        }
       },
       {
         "id": "G01",
@@ -6092,9 +6273,35 @@
         "id": "F05",
         "action": "从业务起点走到目标结果（仅授权动作）",
         "expected": "路径有下一步，缺少基础资料时有合理入口；中途取消不会丢失不该丢的内容",
-        "result": "未测",
-        "evidence": [],
-        "reason": "尚未进行业务提交、保存、上传或审批；沿用本会话只读业务边界，不能从未提交表单推定通过"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261215/next-500/逐项执行台账.md",
+          "../../UIQA-20261215/next-500/screenshots/sales-shipments-query-recovery-1440-flow-search.png",
+          "../../UIQA-20261215/next-500/screenshots/sales-shipments-query-recovery-1280-flow-search.png",
+          "../../UIQA-20261215/next-500/screenshots/sales-shipments-query-recovery-390-flow-search.png",
+          "../../UIQA-20261215/next-500/screenshots/sales-shipments-query-recovery-1440-flow-detail.png",
+          "../../UIQA-20261215/next-500/screenshots/sales-shipments-query-recovery-1280-flow-detail.png",
+          "../../UIQA-20261215/next-500/screenshots/sales-shipments-query-recovery-390-flow-detail.png",
+          "../../UIQA-20261215/next-500/screenshots/sales-shipments-query-recovery-1440-flow-return.png",
+          "../../UIQA-20261215/next-500/screenshots/sales-shipments-query-recovery-1280-flow-return.png",
+          "../../UIQA-20261215/next-500/复验/复验报告.md",
+          "../../UIQA-20261215/next-500/复验/screenshots/sales-shipments-query-recovery-1440-flow-search.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/sales-shipments-query-recovery-1280-flow-search.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/sales-shipments-query-recovery-390-flow-search.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/sales-shipments-query-recovery-1440-flow-return.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/sales-shipments-query-recovery-1280-flow-return.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/sales-shipments-query-recovery-390-flow-return.png"
+        ],
+        "reason": "原失败点三档复验通过。查询真实编号并进入原业务详情。点击返回后恢复查询 URL、关键词和匹配行。我的 QC 任务返回原任务列表。",
+        "defect_id": "Q1207-65",
+        "defect_retest": {
+          "build": "index-CkjO3ahq.js",
+          "date": "2026-12-15",
+          "id": "Q1207-65",
+          "result": "通过",
+          "scope": "原失败点三档 CSS 视口",
+          "report": "../../UIQA-20261215/next-500/复验/复验报告.md#q1207-65"
+        }
       },
       {
         "id": "G01",
@@ -6798,9 +7005,35 @@
         "id": "F05",
         "action": "从业务起点走到目标结果（仅授权动作）",
         "expected": "路径有下一步，缺少基础资料时有合理入口；中途取消不会丢失不该丢的内容",
-        "result": "未测",
-        "evidence": [],
-        "reason": "尚未进行业务提交、保存、上传或审批；沿用本会话只读业务边界，不能从未提交表单推定通过"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261215/next-500/逐项执行台账.md",
+          "../../UIQA-20261215/next-500/screenshots/purchase-inquiries-query-recovery-1440-flow-search.png",
+          "../../UIQA-20261215/next-500/screenshots/purchase-inquiries-query-recovery-1280-flow-search.png",
+          "../../UIQA-20261215/next-500/screenshots/purchase-inquiries-query-recovery-390-flow-search.png",
+          "../../UIQA-20261215/next-500/screenshots/purchase-inquiries-query-recovery-1440-flow-detail.png",
+          "../../UIQA-20261215/next-500/screenshots/purchase-inquiries-query-recovery-1280-flow-detail.png",
+          "../../UIQA-20261215/next-500/screenshots/purchase-inquiries-query-recovery-390-flow-detail.png",
+          "../../UIQA-20261215/next-500/screenshots/purchase-inquiries-query-recovery-1440-flow-return.png",
+          "../../UIQA-20261215/next-500/screenshots/purchase-inquiries-query-recovery-1280-flow-return.png",
+          "../../UIQA-20261215/next-500/复验/复验报告.md",
+          "../../UIQA-20261215/next-500/复验/screenshots/purchase-inquiries-query-recovery-1440-flow-search.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/purchase-inquiries-query-recovery-1280-flow-search.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/purchase-inquiries-query-recovery-390-flow-search.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/purchase-inquiries-query-recovery-1440-flow-return.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/purchase-inquiries-query-recovery-1280-flow-return.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/purchase-inquiries-query-recovery-390-flow-return.png"
+        ],
+        "reason": "原失败点三档复验通过。查询真实编号并进入原业务详情。点击返回后恢复查询 URL、关键词和匹配行。我的 QC 任务返回原任务列表。",
+        "defect_id": "Q1207-65",
+        "defect_retest": {
+          "build": "index-CkjO3ahq.js",
+          "date": "2026-12-15",
+          "id": "Q1207-65",
+          "result": "通过",
+          "scope": "原失败点三档 CSS 视口",
+          "report": "../../UIQA-20261215/next-500/复验/复验报告.md#q1207-65"
+        }
       },
       {
         "id": "G01",
@@ -7221,33 +7454,130 @@
         "id": "D02",
         "action": "按业务名称或编号选择关联资料",
         "expected": "无需用户手填内部ID；名称、规格、单位等正确带出；不能把仅显示选择器当作回填已验证",
-        "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261215/next-500/逐项执行台账.md",
+          "../../UIQA-20261215/next-500/screenshots/purchase-invoice-notices-draft-link-1440-switched.png",
+          "../../UIQA-20261215/next-500/screenshots/purchase-invoice-notices-draft-link-1280-switched.png",
+          "../../UIQA-20261215/next-500/screenshots/purchase-invoice-notices-draft-link-390-switched.png",
+          "../../UIQA-20261215/next-500/screenshots/purchase-invoice-notices-create-1440.png",
+          "../../UIQA-20261215/next-500/screenshots/purchase-invoice-notices-create-1280.png",
+          "../../UIQA-20261215/next-500/screenshots/purchase-invoice-notices-create-390.png",
+          "../../UIQA-20261215/next-500/screenshots/purchase-invoice-notices-draft-link-1440-cleared.png",
+          "../../UIQA-20261215/next-500/screenshots/purchase-invoice-notices-draft-link-1280-cleared.png"
+        ],
+        "reason": "2026-12-15 剩余规范续验。三档在供应商 A 草稿按编号选择供应商、采购合同和商品。回显供应商名称、合同编号，切换 P17 商品后单位按商品资料从 pcs 带为 box。"
       },
       {
         "id": "D03",
         "action": "切换关联对象、清空选择",
         "expected": "旧对象的派生字段随之更新或清空；不会留下上一客户/商品的资料",
-        "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261215/next-500/逐项执行台账.md",
+          "../../UIQA-20261215/next-500/screenshots/purchase-invoice-notices-draft-link-1440-cleared.png",
+          "../../UIQA-20261215/next-500/screenshots/purchase-invoice-notices-draft-link-1280-cleared.png",
+          "../../UIQA-20261215/next-500/screenshots/purchase-invoice-notices-draft-link-390-cleared.png",
+          "../../UIQA-20261215/next-500/screenshots/purchase-invoice-notices-draft-link-1440-unit.png",
+          "../../UIQA-20261215/next-500/screenshots/purchase-invoice-notices-draft-link-1280-unit.png",
+          "../../UIQA-20261215/next-500/screenshots/purchase-invoice-notices-draft-link-390-unit.png",
+          "../../UIQA-20261215/next-500/screenshots/purchase-invoice-notices-draft-link-1440-switched.png",
+          "../../UIQA-20261215/next-500/screenshots/purchase-invoice-notices-draft-link-1280-switched.png",
+          "../../UIQA-20261215/next-500/复验/复验报告.md",
+          "../../UIQA-20261215/next-500/复验/screenshots/purchase-invoice-notices-draft-link-1440-switched.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/purchase-invoice-notices-draft-link-1280-switched.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/purchase-invoice-notices-draft-link-390-switched.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/purchase-invoice-notices-draft-link-1440-cleared.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/purchase-invoice-notices-draft-link-1280-cleared.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/purchase-invoice-notices-draft-link-390-cleared.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/purchase-invoice-notices-draft-link-1440-unit.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/purchase-invoice-notices-draft-link-1280-unit.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/purchase-invoice-notices-draft-link-390-unit.png"
+        ],
+        "reason": "原失败点三档复验通过。选择商品后单位从 pcs 带为 box，清空商品后原单位 pcs 恢复。",
+        "defect_id": "Q1207-57",
+        "defect_retest": {
+          "build": "index-CkjO3ahq.js",
+          "date": "2026-12-15",
+          "id": "Q1207-57",
+          "result": "通过",
+          "scope": "原失败点三档 CSS 视口",
+          "report": "../../UIQA-20261215/next-500/复验/复验报告.md#q1207-57"
+        }
       },
       {
         "id": "D04",
         "action": "在已授权范围内留空必填后触发校验",
         "expected": "星号明确，字段旁错误常驻，红框及aria-invalid匹配，焦点到错误字段；toast不能作为唯一反馈",
-        "result": "未测",
-        "evidence": [],
-        "reason": "尚未进行业务提交、保存、上传或审批；沿用本会话只读业务边界，不能从未提交表单推定通过"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261215/next-500/逐项执行台账.md",
+          "../../UIQA-20261215/next-500/screenshots/purchase-invoice-notices-required-1440-initial.png",
+          "../../UIQA-20261215/next-500/screenshots/purchase-invoice-notices-required-1280-initial.png",
+          "../../UIQA-20261215/next-500/screenshots/purchase-invoice-notices-required-390-initial.png",
+          "../../UIQA-20261215/next-500/screenshots/purchase-invoice-notices-required-1440-blurred.png",
+          "../../UIQA-20261215/next-500/screenshots/purchase-invoice-notices-required-1280-blurred.png",
+          "../../UIQA-20261215/next-500/screenshots/purchase-invoice-notices-required-390-blurred.png",
+          "../../UIQA-20261215/next-500/screenshots/purchase-invoice-notices-required-1440-corrected.png",
+          "../../UIQA-20261215/next-500/screenshots/purchase-invoice-notices-required-1280-corrected.png",
+          "../../UIQA-20261215/next-500/复验/复验报告.md",
+          "../../UIQA-20261215/next-500/复验/screenshots/purchase-invoice-notices-required-1440-initial.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/purchase-invoice-notices-required-1280-initial.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/purchase-invoice-notices-required-390-initial.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/purchase-invoice-notices-required-1440-blurred.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/purchase-invoice-notices-required-1280-blurred.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/purchase-invoice-notices-required-390-blurred.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/purchase-invoice-notices-required-1440-corrected.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/purchase-invoice-notices-required-1280-corrected.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/purchase-invoice-notices-required-390-corrected.png"
+        ],
+        "reason": "原失败点三档复验通过。留空必填字段触发原生拦截，错误显示在字段旁并聚焦。移焦、回焦仍保留红框与错误提示，补齐后当前字段错误消失。",
+        "defect_id": "Q1207-60",
+        "defect_retest": {
+          "build": "index-CkjO3ahq.js",
+          "date": "2026-12-15",
+          "id": "Q1207-60",
+          "result": "通过",
+          "scope": "原失败点三档 CSS 视口",
+          "report": "../../UIQA-20261215/next-500/复验/复验报告.md#q1207-60"
+        }
       },
       {
         "id": "D05",
         "action": "触发错误后等待toast消失、移焦、补填",
         "expected": "未修正的字段仍有错误；聚焦蓝框不能覆盖错误色；补填后错误正确清除",
-        "result": "未测",
-        "evidence": [],
-        "reason": "尚未进行业务提交、保存、上传或审批；沿用本会话只读业务边界，不能从未提交表单推定通过"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261215/next-500/逐项执行台账.md",
+          "../../UIQA-20261215/next-500/screenshots/purchase-invoice-notices-required-1440-initial.png",
+          "../../UIQA-20261215/next-500/screenshots/purchase-invoice-notices-required-1280-initial.png",
+          "../../UIQA-20261215/next-500/screenshots/purchase-invoice-notices-required-390-initial.png",
+          "../../UIQA-20261215/next-500/screenshots/purchase-invoice-notices-required-1440-blurred.png",
+          "../../UIQA-20261215/next-500/screenshots/purchase-invoice-notices-required-1280-blurred.png",
+          "../../UIQA-20261215/next-500/screenshots/purchase-invoice-notices-required-390-blurred.png",
+          "../../UIQA-20261215/next-500/screenshots/purchase-invoice-notices-required-1440-corrected.png",
+          "../../UIQA-20261215/next-500/screenshots/purchase-invoice-notices-required-1280-corrected.png",
+          "../../UIQA-20261215/next-500/复验/复验报告.md",
+          "../../UIQA-20261215/next-500/复验/screenshots/purchase-invoice-notices-required-1440-initial.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/purchase-invoice-notices-required-1280-initial.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/purchase-invoice-notices-required-390-initial.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/purchase-invoice-notices-required-1440-blurred.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/purchase-invoice-notices-required-1280-blurred.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/purchase-invoice-notices-required-390-blurred.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/purchase-invoice-notices-required-1440-corrected.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/purchase-invoice-notices-required-1280-corrected.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/purchase-invoice-notices-required-390-corrected.png"
+        ],
+        "reason": "原失败点三档复验通过。留空必填字段触发原生拦截，错误显示在字段旁并聚焦。移焦、回焦仍保留红框与错误提示，补齐后当前字段错误消失。",
+        "defect_id": "Q1207-60",
+        "defect_retest": {
+          "build": "index-CkjO3ahq.js",
+          "date": "2026-12-15",
+          "id": "Q1207-60",
+          "result": "通过",
+          "scope": "原失败点三档 CSS 视口",
+          "report": "../../UIQA-20261215/next-500/复验/复验报告.md#q1207-60"
+        }
       },
       {
         "id": "D06",
@@ -7478,9 +7808,35 @@
         "id": "F05",
         "action": "从业务起点走到目标结果（仅授权动作）",
         "expected": "路径有下一步，缺少基础资料时有合理入口；中途取消不会丢失不该丢的内容",
-        "result": "未测",
-        "evidence": [],
-        "reason": "尚未进行业务提交、保存、上传或审批；沿用本会话只读业务边界，不能从未提交表单推定通过"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261215/next-500/逐项执行台账.md",
+          "../../UIQA-20261215/next-500/screenshots/purchase-invoice-notices-query-recovery-1440-flow-search.png",
+          "../../UIQA-20261215/next-500/screenshots/purchase-invoice-notices-query-recovery-1280-flow-search.png",
+          "../../UIQA-20261215/next-500/screenshots/purchase-invoice-notices-query-recovery-390-flow-search.png",
+          "../../UIQA-20261215/next-500/screenshots/purchase-invoice-notices-query-recovery-1440-flow-detail.png",
+          "../../UIQA-20261215/next-500/screenshots/purchase-invoice-notices-query-recovery-1280-flow-detail.png",
+          "../../UIQA-20261215/next-500/screenshots/purchase-invoice-notices-query-recovery-390-flow-detail.png",
+          "../../UIQA-20261215/next-500/screenshots/purchase-invoice-notices-query-recovery-1440-flow-return.png",
+          "../../UIQA-20261215/next-500/screenshots/purchase-invoice-notices-query-recovery-1280-flow-return.png",
+          "../../UIQA-20261215/next-500/复验/复验报告.md",
+          "../../UIQA-20261215/next-500/复验/screenshots/purchase-invoice-notices-query-recovery-1440-flow-search.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/purchase-invoice-notices-query-recovery-1280-flow-search.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/purchase-invoice-notices-query-recovery-390-flow-search.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/purchase-invoice-notices-query-recovery-1440-flow-return.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/purchase-invoice-notices-query-recovery-1280-flow-return.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/purchase-invoice-notices-query-recovery-390-flow-return.png"
+        ],
+        "reason": "原失败点三档复验通过。查询真实编号并进入原业务详情。点击返回后恢复查询 URL、关键词和匹配行。我的 QC 任务返回原任务列表。",
+        "defect_id": "Q1207-65",
+        "defect_retest": {
+          "build": "index-CkjO3ahq.js",
+          "date": "2026-12-15",
+          "id": "Q1207-65",
+          "result": "通过",
+          "scope": "原失败点三档 CSS 视口",
+          "report": "../../UIQA-20261215/next-500/复验/复验报告.md#q1207-65"
+        }
       },
       {
         "id": "G01",

@@ -296,11 +296,20 @@
         "id": "D01",
         "action": "首次打开新增/编辑",
         "expected": "标题与模式正确；新增从顶部开始；默认值合理；编辑加载的是当前记录",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "../../UIQA-20261209/shortcut-draft.json"
+          "../../UIQA-20261209/shortcut-draft.json",
+          "../../UIQA-20261215/next-500/逐项执行台账.md",
+          "../../UIQA-20261215/next-500/screenshots/dashboard-todo-lifecycle-1440-opened.png",
+          "../../UIQA-20261215/next-500/screenshots/dashboard-todo-lifecycle-1280-opened.png",
+          "../../UIQA-20261215/next-500/screenshots/dashboard-todo-lifecycle-390-opened.png",
+          "../../UIQA-20261215/next-500/screenshots/dashboard-schedule-lifecycle-1440-opened.png",
+          "../../UIQA-20261215/next-500/screenshots/dashboard-schedule-lifecycle-1280-opened.png",
+          "../../UIQA-20261215/next-500/screenshots/dashboard-schedule-lifecycle-390-opened.png",
+          "../../UIQA-20261215/next-500/screenshots/dashboard-announcement-lifecycle-1440-opened.png",
+          "../../UIQA-20261215/next-500/screenshots/dashboard-announcement-lifecycle-1280-opened.png"
         ],
-        "reason": "已实测快捷入口/核销领用可编辑字段草稿→明确取消/关闭→重开，三档恢复默认与顶部；其他表单、编辑切换、完整生命周期仍未测。"
+        "reason": "2026-12-15 剩余规范续验。三档实际打开新增待办、日程及公告，标题与新增模式一致。打开两条原日程进入编辑，分别回填各自的标题与起止时间。"
       },
       {
         "id": "D02",
@@ -432,11 +441,20 @@
         "id": "D07",
         "action": "填写草稿→取消→重开；编辑→取消→新增；切换记录",
         "expected": "滚动位置重置符合预期；不串用上一条数据；若保留草稿需有明确设计，不暗中残留",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "../../UIQA-20261209/shortcut-draft.json"
+          "../../UIQA-20261209/shortcut-draft.json",
+          "../../UIQA-20261215/next-500/逐项执行台账.md",
+          "../../UIQA-20261215/next-500/screenshots/dashboard-todo-lifecycle-1440-reopened.png",
+          "../../UIQA-20261215/next-500/screenshots/dashboard-todo-lifecycle-1280-reopened.png",
+          "../../UIQA-20261215/next-500/screenshots/dashboard-todo-lifecycle-390-reopened.png",
+          "../../UIQA-20261215/next-500/screenshots/dashboard-schedule-lifecycle-1440-reopened.png",
+          "../../UIQA-20261215/next-500/screenshots/dashboard-schedule-lifecycle-1280-reopened.png",
+          "../../UIQA-20261215/next-500/screenshots/dashboard-schedule-lifecycle-390-reopened.png",
+          "../../UIQA-20261215/next-500/screenshots/dashboard-announcement-lifecycle-1440-reopened.png",
+          "../../UIQA-20261215/next-500/screenshots/dashboard-announcement-lifecycle-1280-reopened.png"
         ],
-        "reason": "已实测快捷入口/核销领用可编辑字段草稿→明确取消/关闭→重开，三档恢复默认与顶部；其他表单、编辑切换、完整生命周期仍未测。"
+        "reason": "2026-12-15 剩余规范续验。三档实际填写并取消三类工作台草稿，重开后字段回到初始值。日程编辑取消后重开仍是原值，切换另一条和再开新增均使用各自数据。"
       },
       {
         "id": "D08",
@@ -458,9 +476,38 @@
         "id": "D10",
         "action": "点击取消、关闭、Escape并观察焦点",
         "expected": "行为符合设计；退出后焦点合理返回；没有留下遮罩、锁滚动或无法操作的页面",
-        "result": "未测",
-        "evidence": [],
-        "reason": "尚未执行"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261215/next-500/逐项执行台账.md",
+          "../../UIQA-20261215/next-500/screenshots/dashboard-schedule-edit-1440-opened.png",
+          "../../UIQA-20261215/next-500/screenshots/dashboard-schedule-edit-1280-opened.png",
+          "../../UIQA-20261215/next-500/screenshots/dashboard-schedule-edit-390-opened.png",
+          "../../UIQA-20261215/next-500/screenshots/dashboard-schedule-edit-1440-closed.png",
+          "../../UIQA-20261215/next-500/screenshots/dashboard-schedule-edit-1280-closed.png",
+          "../../UIQA-20261215/next-500/screenshots/dashboard-schedule-edit-390-closed.png",
+          "../../UIQA-20261215/next-500/screenshots/dashboard-create-1440.png",
+          "../../UIQA-20261215/next-500/screenshots/dashboard-create-1280.png",
+          "../../UIQA-20261215/next-500/复验/复验报告.md",
+          "../../UIQA-20261215/next-500/复验/screenshots/dashboard-schedule-edit-1440-opened.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/dashboard-schedule-edit-1280-opened.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/dashboard-schedule-edit-390-opened.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/dashboard-schedule-edit-1440-closed.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/dashboard-schedule-edit-1280-closed.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/dashboard-schedule-edit-390-closed.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/dashboard-schedule-edit-1440-reopened.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/dashboard-schedule-edit-1280-reopened.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/dashboard-schedule-edit-390-reopened.png"
+        ],
+        "reason": "原失败点三档复验通过。从工作台时间线进入已有日程编辑。取消、关闭或 Escape 后焦点回到原日程按钮。",
+        "defect_id": "Q1207-64",
+        "defect_retest": {
+          "build": "index-CkjO3ahq.js",
+          "date": "2026-12-15",
+          "id": "Q1207-64",
+          "result": "通过",
+          "scope": "原失败点三档 CSS 视口",
+          "report": "../../UIQA-20261215/next-500/复验/复验报告.md#q1207-64"
+        }
       },
       {
         "id": "E01",
@@ -2852,14 +2899,23 @@
         "id": "F04",
         "action": "查看异常数据展示",
         "expected": "超额/负值等异常得到一致解释；不在一处显示负数、另一处截成0。不得为了测试再次制造异常账务",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "../../UIQA-20261209/concentrated/overview.json",
           "../../UIQA-20261209/concentrated/finance-entry.json",
           "../../UIQA-20261209/concentrated/delivery.json",
-          "../../UIQA-20261209/concentrated/contrast-results.json"
+          "../../UIQA-20261209/concentrated/contrast-results.json",
+          "../../UIQA-20261215/next-500/逐项执行台账.md",
+          "../../UIQA-20261215/next-500/screenshots/finance-overview-list-1440.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-overview-list-1280.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-overview-list-390.png",
+          "../../UIQA-20261215/next-500/screenshots/sales-shipments-detail-0-1440.png",
+          "../../UIQA-20261215/next-500/screenshots/sales-shipments-detail-0-1280.png",
+          "../../UIQA-20261215/next-500/screenshots/sales-shipments-detail-0-390.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-settlement-list-1440.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-settlement-list-1280.png"
         ],
-        "reason": "本页其余超额/负值异常缺现有样本，未主动制造异常。",
+        "reason": "2026-12-15 剩余规范续验。三档追查经营总览出货 SP-DAEPEG 的 102.4% 利润率。出货详情显示预计利润 USD 210.00、应收 USD 205.00，并说明退税及杂费口径。锁定结算另计合作伙伴费与手工成本，显示 USD 188.00 与 91.7%。",
         "history": [
           {
             "run": "20261209-concentrated-before",
@@ -3066,9 +3122,35 @@
         "id": "A05",
         "action": "比较有数据、未建档、筛选无结果、加载失败",
         "expected": "文案准确区分原因；分别提供创建、清空条件、重试等适当入口，不一律显示暂无数据",
-        "result": "未测",
-        "evidence": [],
-        "reason": "尚未执行"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261215/next-500/逐项执行台账.md",
+          "../../UIQA-20261215/next-500/screenshots/finance-receipts-query-recovery-1440-failed.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-receipts-query-recovery-1280-failed.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-receipts-query-recovery-390-failed.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-receipts-query-recovery-1440-empty.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-receipts-query-recovery-1280-empty.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-receipts-query-recovery-390-empty.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-receipts-query-recovery-1440-restored.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-receipts-query-recovery-1280-restored.png",
+          "../../UIQA-20261215/next-500/复验/复验报告.md",
+          "../../UIQA-20261215/next-500/复验/screenshots/finance-receipts-query-recovery-1440-failed.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/finance-receipts-query-recovery-1280-failed.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/finance-receipts-query-recovery-390-failed.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/finance-receipts-query-recovery-1440-retried.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/finance-receipts-query-recovery-1280-retried.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/finance-receipts-query-recovery-390-retried.png"
+        ],
+        "reason": "原失败点三档复验通过。模拟原列表读取失败。旧数据保留并标明来自上次读取，页面提供重试。恢复连接后重试按当前条件查询，清空后原列表恢复。",
+        "defect_id": "Q1207-01",
+        "defect_retest": {
+          "build": "index-CkjO3ahq.js",
+          "date": "2026-12-15",
+          "id": "Q1207-01",
+          "result": "通过",
+          "scope": "原失败点三档 CSS 视口",
+          "report": "../../UIQA-20261215/next-500/复验/复验报告.md#q1207-01"
+        }
       },
       {
         "id": "A06",
@@ -3626,9 +3708,19 @@
         "id": "G04",
         "action": "共享CSS/组件修复后检查使用页面",
         "expected": "先列出已知使用页；每个受影响布局至少验证一次，覆盖列表、详情、弹窗和移动端，不从单页通过推断全站",
-        "result": "未测",
-        "evidence": [],
-        "reason": "尚未执行"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261215/next-500/逐项执行台账.md",
+          "../../UIQA-20261215/next-500/screenshots/finance-receipts-shared-row-1440.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-receipts-shared-row-1280.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-receipts-shared-row-390.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-receipts-detail-0-1440.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-receipts-detail-0-1280.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-receipts-detail-0-390.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-receipts-create-1440.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-receipts-create-1280.png"
+        ],
+        "reason": "2026-12-15 剩余规范续验。三档实测 3 个列表行中的普通文字、状态、操作按钮，垂直中心差最大为 0.4px。打开原详情核对布局，并核对适用主表单的容器内边距。"
       },
       {
         "id": "G05",
@@ -3677,9 +3769,19 @@
         "id": "A03",
         "action": "区分列表统计与单条详情",
         "expected": "统计注明范围、单位；全库数、筛选结果数、当前对象数不混用，例如有图商品件数与图片张数",
-        "result": "未测",
-        "evidence": [],
-        "reason": "尚未执行"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261215/next-500/逐项执行台账.md",
+          "../../UIQA-20261215/next-500/screenshots/finance-payments-query-recovery-1440-empty.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-payments-query-recovery-1280-empty.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-payments-query-recovery-390-empty.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-payments-query-recovery-1440-restored.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-payments-query-recovery-1280-restored.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-payments-query-recovery-390-restored.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-payments-detail-0-1440.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-payments-detail-0-1280.png"
+        ],
+        "reason": "2026-12-15 剩余规范续验。三档查询真实编号 UIQA-20261117-04-INV01，首张表缩为 1 条，无匹配时归零，清空后恢复原条数和首行。第二张表保留同一结果范围。已另外打开实际详情核对单笔对象。"
       },
       {
         "id": "A04",
@@ -3788,11 +3890,20 @@
         "id": "B06",
         "action": "查看帮助文字、placeholder、状态和禁用态",
         "expected": "正常文字可读，禁用态单独区分。普通文字对比度以4.5:1为检查目标；记录实际颜色、背景和透明度，不凭截图猜数值",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261215/next-500/逐项执行台账.md",
+          "../../UIQA-20261215/next-500/screenshots/finance-payments-disabled-color-1440.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-payments-disabled-color-1280.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-payments-disabled-color-390.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-payments-visual-1440.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-payments-visual-1280.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-payments-visual-390.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-payments-create-1440.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-payments-create-1280.png"
         ],
-        "reason": "三档帮助文字、状态和占位的颜色、背景及透明度已记录。提示、禁用和所有组合背景未达到完整对比度判定。"
+        "reason": "2026-12-15 剩余规范续验。三档测量 85 个正常文字和占位样本，最低 4.83∶1。另核对 24 个实际禁用控件的语义状态、前景色、不透明度和背景。"
       },
       {
         "id": "B07",
@@ -3961,17 +4072,56 @@
         "id": "D04",
         "action": "在已授权范围内留空必填后触发校验",
         "expected": "星号明确，字段旁错误常驻，红框及aria-invalid匹配，焦点到错误字段；toast不能作为唯一反馈",
-        "result": "未测",
-        "evidence": [],
-        "reason": "业务保存/上传/审批等动作未获具体授权；不以源码、单测或未提交草稿代替"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261215/next-500/逐项执行台账.md",
+          "../../UIQA-20261215/next-500/screenshots/finance-payments-required-1440-initial.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-payments-required-1280-initial.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-payments-required-390-initial.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-payments-required-1440-blurred.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-payments-required-1280-blurred.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-payments-required-390-blurred.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-payments-required-1440-corrected.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-payments-required-1280-corrected.png",
+          "../../UIQA-20261215/next-500/复验/复验报告.md",
+          "../../UIQA-20261215/next-500/复验/screenshots/finance-payments-required-1440-initial.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/finance-payments-required-1280-initial.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/finance-payments-required-390-initial.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/finance-payments-required-1440-blurred.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/finance-payments-required-1280-blurred.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/finance-payments-required-390-blurred.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/finance-payments-required-1440-corrected.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/finance-payments-required-1280-corrected.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/finance-payments-required-390-corrected.png"
+        ],
+        "reason": "原失败点三档复验通过。发票号必填星号可见。空输入触发校验时焦点到发票号，字段错误可持续查看。",
+        "defect_id": "Q1207-61",
+        "defect_retest": {
+          "build": "index-CkjO3ahq.js",
+          "date": "2026-12-15",
+          "id": "Q1207-61",
+          "result": "通过",
+          "scope": "原失败点三档 CSS 视口",
+          "report": "../../UIQA-20261215/next-500/复验/复验报告.md#q1207-61"
+        }
       },
       {
         "id": "D05",
         "action": "触发错误后等待toast消失、移焦、补填",
         "expected": "未修正的字段仍有错误；聚焦蓝框不能覆盖错误色；补填后错误正确清除",
-        "result": "未测",
-        "evidence": [],
-        "reason": "业务保存/上传/审批等动作未获具体授权；不以源码、单测或未提交草稿代替"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261215/next-500/逐项执行台账.md",
+          "../../UIQA-20261215/next-500/screenshots/finance-payments-required-1440-blurred.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-payments-required-1280-blurred.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-payments-required-390-blurred.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-payments-required-1440-corrected.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-payments-required-1280-corrected.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-payments-required-390-corrected.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-payments-required-1440-initial.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-payments-required-1280-initial.png"
+        ],
+        "reason": "2026-12-15 剩余规范续验。三档未修正字段移焦、回焦均保留提示与错误色，补齐后清除当前字段错误，最后退出未保存表单。"
       },
       {
         "id": "D06",
@@ -4214,9 +4364,19 @@
         "id": "G04",
         "action": "共享CSS/组件修复后检查使用页面",
         "expected": "先列出已知使用页；每个受影响布局至少验证一次，覆盖列表、详情、弹窗和移动端，不从单页通过推断全站",
-        "result": "未测",
-        "evidence": [],
-        "reason": "尚未执行"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261215/next-500/逐项执行台账.md",
+          "../../UIQA-20261215/next-500/screenshots/finance-payments-shared-row-1440.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-payments-shared-row-1280.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-payments-shared-row-390.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-payments-detail-0-1440.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-payments-detail-0-1280.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-payments-detail-0-390.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-payments-detail-1-1440.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-payments-detail-1-1280.png"
+        ],
+        "reason": "2026-12-15 剩余规范续验。三档实测 6 个列表行中的普通文字、状态、操作按钮，垂直中心差最大为 0.4px。打开原详情核对布局，并核对适用主表单的容器内边距。"
       },
       {
         "id": "G05",
@@ -4265,9 +4425,19 @@
         "id": "A03",
         "action": "区分列表统计与单条详情",
         "expected": "统计注明范围、单位；全库数、筛选结果数、当前对象数不混用，例如有图商品件数与图片张数",
-        "result": "未测",
-        "evidence": [],
-        "reason": "尚未执行"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261215/next-500/逐项执行台账.md",
+          "../../UIQA-20261215/next-500/screenshots/finance-fees-query-recovery-1440-empty.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-fees-query-recovery-1280-empty.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-fees-query-recovery-390-empty.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-fees-query-recovery-1440-restored.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-fees-query-recovery-1280-restored.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-fees-query-recovery-390-restored.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-fees-detail-0-1440.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-fees-detail-0-1280.png"
+        ],
+        "reason": "2026-12-15 剩余规范续验。三档查询真实编号 QA261112-FEE01，首张表缩为 1 条，无匹配时归零，清空后恢复原条数和首行。第二张表保留同一结果范围。已另外打开实际详情核对单笔对象。"
       },
       {
         "id": "A04",
@@ -4283,9 +4453,35 @@
         "id": "A05",
         "action": "比较有数据、未建档、筛选无结果、加载失败",
         "expected": "文案准确区分原因；分别提供创建、清空条件、重试等适当入口，不一律显示暂无数据",
-        "result": "未测",
-        "evidence": [],
-        "reason": "尚未执行"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261215/next-500/逐项执行台账.md",
+          "../../UIQA-20261215/next-500/screenshots/finance-fees-query-recovery-1440-failed.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-fees-query-recovery-1280-failed.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-fees-query-recovery-390-failed.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-fees-query-recovery-1440-empty.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-fees-query-recovery-1280-empty.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-fees-query-recovery-390-empty.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-fees-query-recovery-1440-restored.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-fees-query-recovery-1280-restored.png",
+          "../../UIQA-20261215/next-500/复验/复验报告.md",
+          "../../UIQA-20261215/next-500/复验/screenshots/finance-fees-query-recovery-1440-failed.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/finance-fees-query-recovery-1280-failed.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/finance-fees-query-recovery-390-failed.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/finance-fees-query-recovery-1440-retried.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/finance-fees-query-recovery-1280-retried.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/finance-fees-query-recovery-390-retried.png"
+        ],
+        "reason": "原失败点三档复验通过。模拟原列表读取失败。旧数据保留并标明来自上次读取，页面提供重试。恢复连接后重试按当前条件查询，清空后原列表恢复。",
+        "defect_id": "Q1207-01",
+        "defect_retest": {
+          "build": "index-CkjO3ahq.js",
+          "date": "2026-12-15",
+          "id": "Q1207-01",
+          "result": "通过",
+          "scope": "原失败点三档 CSS 视口",
+          "report": "../../UIQA-20261215/next-500/复验/复验报告.md#q1207-01"
+        }
       },
       {
         "id": "A06",
@@ -4376,11 +4572,20 @@
         "id": "B06",
         "action": "查看帮助文字、placeholder、状态和禁用态",
         "expected": "正常文字可读，禁用态单独区分。普通文字对比度以4.5:1为检查目标；记录实际颜色、背景和透明度，不凭截图猜数值",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261215/next-500/逐项执行台账.md",
+          "../../UIQA-20261215/next-500/screenshots/finance-fees-disabled-color-1440.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-fees-disabled-color-1280.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-fees-disabled-color-390.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-fees-visual-1440.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-fees-visual-1280.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-fees-visual-390.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-fees-create-1440.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-fees-create-1280.png"
         ],
-        "reason": "三档帮助文字、状态和占位的颜色、背景及透明度已记录。提示、禁用和所有组合背景未达到完整对比度判定。"
+        "reason": "2026-12-15 剩余规范续验。三档测量 46 个正常文字和占位样本，最低 4.83∶1。另核对 24 个实际禁用控件的语义状态、前景色、不透明度和背景。"
       },
       {
         "id": "B07",
@@ -4536,17 +4741,56 @@
         "id": "D04",
         "action": "在已授权范围内留空必填后触发校验",
         "expected": "星号明确，字段旁错误常驻，红框及aria-invalid匹配，焦点到错误字段；toast不能作为唯一反馈",
-        "result": "未测",
-        "evidence": [],
-        "reason": "业务保存/上传/审批等动作未获具体授权；不以源码、单测或未提交草稿代替"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261215/next-500/逐项执行台账.md",
+          "../../UIQA-20261215/next-500/screenshots/finance-fees-required-1440-initial.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-fees-required-1280-initial.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-fees-required-390-initial.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-fees-required-1440-blurred.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-fees-required-1280-blurred.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-fees-required-390-blurred.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-fees-required-1440-corrected.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-fees-required-1280-corrected.png",
+          "../../UIQA-20261215/next-500/复验/复验报告.md",
+          "../../UIQA-20261215/next-500/复验/screenshots/finance-fees-required-1440-initial.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/finance-fees-required-1280-initial.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/finance-fees-required-390-initial.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/finance-fees-required-1440-blurred.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/finance-fees-required-1280-blurred.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/finance-fees-required-390-blurred.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/finance-fees-required-1440-corrected.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/finance-fees-required-1280-corrected.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/finance-fees-required-390-corrected.png"
+        ],
+        "reason": "原失败点三档复验通过。发票号必填星号可见。空输入触发校验时焦点到发票号，字段错误可持续查看。",
+        "defect_id": "Q1207-61",
+        "defect_retest": {
+          "build": "index-CkjO3ahq.js",
+          "date": "2026-12-15",
+          "id": "Q1207-61",
+          "result": "通过",
+          "scope": "原失败点三档 CSS 视口",
+          "report": "../../UIQA-20261215/next-500/复验/复验报告.md#q1207-61"
+        }
       },
       {
         "id": "D05",
         "action": "触发错误后等待toast消失、移焦、补填",
         "expected": "未修正的字段仍有错误；聚焦蓝框不能覆盖错误色；补填后错误正确清除",
-        "result": "未测",
-        "evidence": [],
-        "reason": "业务保存/上传/审批等动作未获具体授权；不以源码、单测或未提交草稿代替"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261215/next-500/逐项执行台账.md",
+          "../../UIQA-20261215/next-500/screenshots/finance-fees-required-1440-blurred.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-fees-required-1280-blurred.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-fees-required-390-blurred.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-fees-required-1440-corrected.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-fees-required-1280-corrected.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-fees-required-390-corrected.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-fees-required-1440-initial.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-fees-required-1280-initial.png"
+        ],
+        "reason": "2026-12-15 剩余规范续验。三档未修正字段移焦、回焦均保留提示与错误色，补齐后清除当前字段错误，最后退出未保存表单。"
       },
       {
         "id": "D06",
@@ -4834,9 +5078,19 @@
         "id": "A03",
         "action": "区分列表统计与单条详情",
         "expected": "统计注明范围、单位；全库数、筛选结果数、当前对象数不混用，例如有图商品件数与图片张数",
-        "result": "未测",
-        "evidence": [],
-        "reason": "尚未执行"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261215/next-500/逐项执行台账.md",
+          "../../UIQA-20261215/next-500/screenshots/finance-tax-query-recovery-1440-empty.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-tax-query-recovery-1280-empty.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-tax-query-recovery-390-empty.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-tax-query-recovery-1440-restored.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-tax-query-recovery-1280-restored.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-tax-query-recovery-390-restored.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-tax-detail-0-1440.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-tax-detail-0-1280.png"
+        ],
+        "reason": "2026-12-15 剩余规范续验。三档查询真实编号 VD-DZAUMQ，首张表缩为 1 条，无匹配时归零，清空后恢复原条数和首行。第二张表保留同一结果范围。已另外打开实际详情核对单笔对象。"
       },
       {
         "id": "A04",
@@ -4852,9 +5106,35 @@
         "id": "A05",
         "action": "比较有数据、未建档、筛选无结果、加载失败",
         "expected": "文案准确区分原因；分别提供创建、清空条件、重试等适当入口，不一律显示暂无数据",
-        "result": "未测",
-        "evidence": [],
-        "reason": "尚未执行"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261215/next-500/逐项执行台账.md",
+          "../../UIQA-20261215/next-500/screenshots/finance-tax-query-recovery-1440-failed.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-tax-query-recovery-1280-failed.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-tax-query-recovery-390-failed.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-tax-query-recovery-1440-empty.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-tax-query-recovery-1280-empty.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-tax-query-recovery-390-empty.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-tax-query-recovery-1440-restored.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-tax-query-recovery-1280-restored.png",
+          "../../UIQA-20261215/next-500/复验/复验报告.md",
+          "../../UIQA-20261215/next-500/复验/screenshots/finance-tax-query-recovery-1440-failed.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/finance-tax-query-recovery-1280-failed.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/finance-tax-query-recovery-390-failed.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/finance-tax-query-recovery-1440-retried.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/finance-tax-query-recovery-1280-retried.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/finance-tax-query-recovery-390-retried.png"
+        ],
+        "reason": "原失败点三档复验通过。模拟原列表读取失败。旧数据保留并标明来自上次读取，页面提供重试。恢复连接后重试按当前条件查询，清空后原列表恢复。",
+        "defect_id": "Q1207-01",
+        "defect_retest": {
+          "build": "index-CkjO3ahq.js",
+          "date": "2026-12-15",
+          "id": "Q1207-01",
+          "result": "通过",
+          "scope": "原失败点三档 CSS 视口",
+          "report": "../../UIQA-20261215/next-500/复验/复验报告.md#q1207-01"
+        }
       },
       {
         "id": "A06",
@@ -4945,11 +5225,20 @@
         "id": "B06",
         "action": "查看帮助文字、placeholder、状态和禁用态",
         "expected": "正常文字可读，禁用态单独区分。普通文字对比度以4.5:1为检查目标；记录实际颜色、背景和透明度，不凭截图猜数值",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261215/next-500/逐项执行台账.md",
+          "../../UIQA-20261215/next-500/screenshots/finance-tax-disabled-color-1440.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-tax-disabled-color-1280.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-tax-disabled-color-390.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-tax-visual-1440.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-tax-visual-1280.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-tax-visual-390.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-tax-create-1440.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-tax-create-1280.png"
         ],
-        "reason": "三档帮助文字、状态和占位的颜色、背景及透明度已记录。提示、禁用和所有组合背景未达到完整对比度判定。"
+        "reason": "2026-12-15 剩余规范续验。三档测量 53 个正常文字和占位样本，最低 4.83∶1。另核对 12 个实际禁用控件的语义状态、前景色、不透明度和背景。"
       },
       {
         "id": "B07",
@@ -5391,9 +5680,19 @@
         "id": "G04",
         "action": "共享CSS/组件修复后检查使用页面",
         "expected": "先列出已知使用页；每个受影响布局至少验证一次，覆盖列表、详情、弹窗和移动端，不从单页通过推断全站",
-        "result": "未测",
-        "evidence": [],
-        "reason": "尚未执行"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261215/next-500/逐项执行台账.md",
+          "../../UIQA-20261215/next-500/screenshots/finance-tax-shared-row-1440.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-tax-shared-row-1280.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-tax-shared-row-390.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-tax-detail-0-1440.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-tax-detail-0-1280.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-tax-detail-0-390.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-tax-create-1440.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-tax-create-1280.png"
+        ],
+        "reason": "2026-12-15 剩余规范续验。三档实测 3 个列表行中的普通文字、状态、操作按钮，垂直中心差最大为 0.4px。打开原详情核对布局，并核对适用主表单的容器内边距。"
       },
       {
         "id": "G05",
@@ -5442,9 +5741,19 @@
         "id": "A03",
         "action": "区分列表统计与单条详情",
         "expected": "统计注明范围、单位；全库数、筛选结果数、当前对象数不混用，例如有图商品件数与图片张数",
-        "result": "未测",
-        "evidence": [],
-        "reason": "尚未执行"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261215/next-500/逐项执行台账.md",
+          "../../UIQA-20261215/next-500/screenshots/finance-misc-query-recovery-1440-empty.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-misc-query-recovery-1280-empty.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-misc-query-recovery-390-empty.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-misc-query-recovery-1440-restored.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-misc-query-recovery-1280-restored.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-misc-query-recovery-390-restored.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-misc-detail-0-1440.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-misc-detail-0-1280.png"
+        ],
+        "reason": "2026-12-15 剩余规范续验。三档查询真实编号 QA261112-MISC01，首张表缩为 1 条，无匹配时归零，清空后恢复原条数和首行。第二张表保留同一结果范围。已另外打开实际详情核对单笔对象。"
       },
       {
         "id": "A04",
@@ -5460,9 +5769,35 @@
         "id": "A05",
         "action": "比较有数据、未建档、筛选无结果、加载失败",
         "expected": "文案准确区分原因；分别提供创建、清空条件、重试等适当入口，不一律显示暂无数据",
-        "result": "未测",
-        "evidence": [],
-        "reason": "尚未执行"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261215/next-500/逐项执行台账.md",
+          "../../UIQA-20261215/next-500/screenshots/finance-misc-query-recovery-1440-failed.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-misc-query-recovery-1280-failed.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-misc-query-recovery-390-failed.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-misc-query-recovery-1440-empty.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-misc-query-recovery-1280-empty.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-misc-query-recovery-390-empty.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-misc-query-recovery-1440-restored.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-misc-query-recovery-1280-restored.png",
+          "../../UIQA-20261215/next-500/复验/复验报告.md",
+          "../../UIQA-20261215/next-500/复验/screenshots/finance-misc-query-recovery-1440-failed.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/finance-misc-query-recovery-1280-failed.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/finance-misc-query-recovery-390-failed.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/finance-misc-query-recovery-1440-retried.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/finance-misc-query-recovery-1280-retried.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/finance-misc-query-recovery-390-retried.png"
+        ],
+        "reason": "原失败点三档复验通过。模拟原列表读取失败。旧数据保留并标明来自上次读取，页面提供重试。恢复连接后重试按当前条件查询，清空后原列表恢复。",
+        "defect_id": "Q1207-01",
+        "defect_retest": {
+          "build": "index-CkjO3ahq.js",
+          "date": "2026-12-15",
+          "id": "Q1207-01",
+          "result": "通过",
+          "scope": "原失败点三档 CSS 视口",
+          "report": "../../UIQA-20261215/next-500/复验/复验报告.md#q1207-01"
+        }
       },
       {
         "id": "A06",
@@ -5551,11 +5886,20 @@
         "id": "B06",
         "action": "查看帮助文字、placeholder、状态和禁用态",
         "expected": "正常文字可读，禁用态单独区分。普通文字对比度以4.5:1为检查目标；记录实际颜色、背景和透明度，不凭截图猜数值",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261215/next-500/逐项执行台账.md",
+          "../../UIQA-20261215/next-500/screenshots/finance-misc-disabled-color-1440.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-misc-disabled-color-1280.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-misc-disabled-color-390.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-misc-visual-1440.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-misc-visual-1280.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-misc-visual-390.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-misc-create-1440.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-misc-create-1280.png"
         ],
-        "reason": "三档帮助文字、状态和占位的颜色、背景及透明度已记录。提示、禁用和所有组合背景未达到完整对比度判定。"
+        "reason": "2026-12-15 剩余规范续验。三档测量 28 个正常文字和占位样本，最低 4.83∶1。另核对 24 个实际禁用控件的语义状态、前景色、不透明度和背景。"
       },
       {
         "id": "B07",
@@ -5722,17 +6066,75 @@
         "id": "D04",
         "action": "在已授权范围内留空必填后触发校验",
         "expected": "星号明确，字段旁错误常驻，红框及aria-invalid匹配，焦点到错误字段；toast不能作为唯一反馈",
-        "result": "未测",
-        "evidence": [],
-        "reason": "业务保存/上传/审批等动作未获具体授权；不以源码、单测或未提交草稿代替"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261215/next-500/逐项执行台账.md",
+          "../../UIQA-20261215/next-500/screenshots/finance-misc-required-1440-initial.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-misc-required-1280-initial.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-misc-required-390-initial.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-misc-required-1440-reopened.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-misc-required-1280-reopened.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-misc-required-390-reopened.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-misc-create-1440.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-misc-create-1280.png",
+          "../../UIQA-20261215/next-500/复验/复验报告.md",
+          "../../UIQA-20261215/next-500/复验/screenshots/finance-misc-required-1440-initial.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/finance-misc-required-1280-initial.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/finance-misc-required-390-initial.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/finance-misc-required-1440-blurred.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/finance-misc-required-1280-blurred.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/finance-misc-required-390-blurred.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/finance-misc-required-1440-corrected.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/finance-misc-required-1280-corrected.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/finance-misc-required-390-corrected.png"
+        ],
+        "reason": "原失败点三档复验通过。项目编码留空时表单保持打开，已填项目名称保留，焦点到编码。补填后错误消失，随后取消草稿。",
+        "defect_id": "Q1207-62",
+        "defect_retest": {
+          "build": "index-CkjO3ahq.js",
+          "date": "2026-12-15",
+          "id": "Q1207-62",
+          "result": "通过",
+          "scope": "原失败点三档 CSS 视口",
+          "report": "../../UIQA-20261215/next-500/复验/复验报告.md#q1207-62"
+        }
       },
       {
         "id": "D05",
         "action": "触发错误后等待toast消失、移焦、补填",
         "expected": "未修正的字段仍有错误；聚焦蓝框不能覆盖错误色；补填后错误正确清除",
-        "result": "未测",
-        "evidence": [],
-        "reason": "业务保存/上传/审批等动作未获具体授权；不以源码、单测或未提交草稿代替"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261215/next-500/逐项执行台账.md",
+          "../../UIQA-20261215/next-500/screenshots/finance-misc-required-1440-initial.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-misc-required-1280-initial.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-misc-required-390-initial.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-misc-required-1440-reopened.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-misc-required-1280-reopened.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-misc-required-390-reopened.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-misc-create-1440.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-misc-create-1280.png",
+          "../../UIQA-20261215/next-500/复验/复验报告.md",
+          "../../UIQA-20261215/next-500/复验/screenshots/finance-misc-required-1440-initial.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/finance-misc-required-1280-initial.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/finance-misc-required-390-initial.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/finance-misc-required-1440-blurred.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/finance-misc-required-1280-blurred.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/finance-misc-required-390-blurred.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/finance-misc-required-1440-corrected.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/finance-misc-required-1280-corrected.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/finance-misc-required-390-corrected.png"
+        ],
+        "reason": "原失败点三档复验通过。项目编码留空时表单保持打开，已填项目名称保留，焦点到编码。补填后错误消失，随后取消草稿。",
+        "defect_id": "Q1207-62",
+        "defect_retest": {
+          "build": "index-CkjO3ahq.js",
+          "date": "2026-12-15",
+          "id": "Q1207-62",
+          "result": "通过",
+          "scope": "原失败点三档 CSS 视口",
+          "report": "../../UIQA-20261215/next-500/复验/复验报告.md#q1207-62"
+        }
       },
       {
         "id": "D06",
@@ -5970,9 +6372,19 @@
         "id": "G04",
         "action": "共享CSS/组件修复后检查使用页面",
         "expected": "先列出已知使用页；每个受影响布局至少验证一次，覆盖列表、详情、弹窗和移动端，不从单页通过推断全站",
-        "result": "未测",
-        "evidence": [],
-        "reason": "尚未执行"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261215/next-500/逐项执行台账.md",
+          "../../UIQA-20261215/next-500/screenshots/finance-misc-shared-row-1440.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-misc-shared-row-1280.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-misc-shared-row-390.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-misc-detail-0-1440.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-misc-detail-0-1280.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-misc-detail-0-390.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-misc-create-1440.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-misc-create-1280.png"
+        ],
+        "reason": "2026-12-15 剩余规范续验。三档实测 3 个列表行中的普通文字、状态、操作按钮，垂直中心差最大为 0.4px。打开原详情核对布局，并核对适用主表单的容器内边距。"
       },
       {
         "id": "G05",
@@ -6048,9 +6460,35 @@
         "id": "A05",
         "action": "比较有数据、未建档、筛选无结果、加载失败",
         "expected": "文案准确区分原因；分别提供创建、清空条件、重试等适当入口，不一律显示暂无数据",
-        "result": "未测",
-        "evidence": [],
-        "reason": "尚未执行"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261215/next-500/逐项执行台账.md",
+          "../../UIQA-20261215/next-500/screenshots/finance-settlement-query-recovery-1440-failed.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-settlement-query-recovery-1280-failed.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-settlement-query-recovery-390-failed.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-settlement-query-recovery-1440-empty.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-settlement-query-recovery-1280-empty.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-settlement-query-recovery-390-empty.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-settlement-query-recovery-1440-restored.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-settlement-query-recovery-1280-restored.png",
+          "../../UIQA-20261215/next-500/复验/复验报告.md",
+          "../../UIQA-20261215/next-500/复验/screenshots/finance-settlement-query-recovery-1440-failed.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/finance-settlement-query-recovery-1280-failed.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/finance-settlement-query-recovery-390-failed.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/finance-settlement-query-recovery-1440-retried.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/finance-settlement-query-recovery-1280-retried.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/finance-settlement-query-recovery-390-retried.png"
+        ],
+        "reason": "原失败点三档复验通过。模拟原列表读取失败。旧数据保留并标明来自上次读取，页面提供重试。恢复连接后重试按当前条件查询，清空后原列表恢复。",
+        "defect_id": "Q1207-01",
+        "defect_retest": {
+          "build": "index-CkjO3ahq.js",
+          "date": "2026-12-15",
+          "id": "Q1207-01",
+          "result": "通过",
+          "scope": "原失败点三档 CSS 视口",
+          "report": "../../UIQA-20261215/next-500/复验/复验报告.md#q1207-01"
+        }
       },
       {
         "id": "A06",
@@ -6153,11 +6591,20 @@
         "id": "B06",
         "action": "查看帮助文字、placeholder、状态和禁用态",
         "expected": "正常文字可读，禁用态单独区分。普通文字对比度以4.5:1为检查目标；记录实际颜色、背景和透明度，不凭截图猜数值",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261215/next-500/逐项执行台账.md",
+          "../../UIQA-20261215/next-500/screenshots/finance-settlement-disabled-color-1440.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-settlement-disabled-color-1280.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-settlement-disabled-color-390.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-settlement-visual-1440.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-settlement-visual-1280.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-settlement-visual-390.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-settlement-create-1440.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-settlement-create-1280.png"
         ],
-        "reason": "三档帮助文字、状态和占位的颜色、背景及透明度已记录。提示、禁用和所有组合背景未达到完整对比度判定。"
+        "reason": "2026-12-15 剩余规范续验。三档测量 31 个正常文字和占位样本，最低 4.83∶1。另核对 24 个实际禁用控件的语义状态、前景色、不透明度和背景。"
       },
       {
         "id": "B07",
@@ -6317,17 +6764,75 @@
         "id": "D04",
         "action": "在已授权范围内留空必填后触发校验",
         "expected": "星号明确，字段旁错误常驻，红框及aria-invalid匹配，焦点到错误字段；toast不能作为唯一反馈",
-        "result": "未测",
-        "evidence": [],
-        "reason": "业务保存/上传/审批等动作未获具体授权；不以源码、单测或未提交草稿代替"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261215/next-500/逐项执行台账.md",
+          "../../UIQA-20261215/next-500/screenshots/finance-settlement-required-1440-initial.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-settlement-required-1280-initial.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-settlement-required-390-initial.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-settlement-required-1440-blurred.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-settlement-required-1280-blurred.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-settlement-required-390-blurred.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-settlement-required-1440-corrected.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-settlement-required-1280-corrected.png",
+          "../../UIQA-20261215/next-500/复验/复验报告.md",
+          "../../UIQA-20261215/next-500/复验/screenshots/finance-settlement-required-1440-initial.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/finance-settlement-required-1280-initial.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/finance-settlement-required-390-initial.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/finance-settlement-required-1440-blurred.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/finance-settlement-required-1280-blurred.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/finance-settlement-required-390-blurred.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/finance-settlement-required-1440-corrected.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/finance-settlement-required-1280-corrected.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/finance-settlement-required-390-corrected.png"
+        ],
+        "reason": "原失败点三档复验通过。留空必填字段触发原生拦截，错误显示在字段旁并聚焦。移焦、回焦仍保留红框与错误提示，补齐后当前字段错误消失。",
+        "defect_id": "Q1207-60",
+        "defect_retest": {
+          "build": "index-CkjO3ahq.js",
+          "date": "2026-12-15",
+          "id": "Q1207-60",
+          "result": "通过",
+          "scope": "原失败点三档 CSS 视口",
+          "report": "../../UIQA-20261215/next-500/复验/复验报告.md#q1207-60"
+        }
       },
       {
         "id": "D05",
         "action": "触发错误后等待toast消失、移焦、补填",
         "expected": "未修正的字段仍有错误；聚焦蓝框不能覆盖错误色；补填后错误正确清除",
-        "result": "未测",
-        "evidence": [],
-        "reason": "业务保存/上传/审批等动作未获具体授权；不以源码、单测或未提交草稿代替"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261215/next-500/逐项执行台账.md",
+          "../../UIQA-20261215/next-500/screenshots/finance-settlement-required-1440-initial.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-settlement-required-1280-initial.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-settlement-required-390-initial.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-settlement-required-1440-blurred.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-settlement-required-1280-blurred.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-settlement-required-390-blurred.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-settlement-required-1440-corrected.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-settlement-required-1280-corrected.png",
+          "../../UIQA-20261215/next-500/复验/复验报告.md",
+          "../../UIQA-20261215/next-500/复验/screenshots/finance-settlement-required-1440-initial.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/finance-settlement-required-1280-initial.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/finance-settlement-required-390-initial.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/finance-settlement-required-1440-blurred.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/finance-settlement-required-1280-blurred.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/finance-settlement-required-390-blurred.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/finance-settlement-required-1440-corrected.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/finance-settlement-required-1280-corrected.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/finance-settlement-required-390-corrected.png"
+        ],
+        "reason": "原失败点三档复验通过。留空必填字段触发原生拦截，错误显示在字段旁并聚焦。移焦、回焦仍保留红框与错误提示，补齐后当前字段错误消失。",
+        "defect_id": "Q1207-60",
+        "defect_retest": {
+          "build": "index-CkjO3ahq.js",
+          "date": "2026-12-15",
+          "id": "Q1207-60",
+          "result": "通过",
+          "scope": "原失败点三档 CSS 视口",
+          "report": "../../UIQA-20261215/next-500/复验/复验报告.md#q1207-60"
+        }
       },
       {
         "id": "D06",
@@ -6508,9 +7013,19 @@
         "id": "F04",
         "action": "查看异常数据展示",
         "expected": "超额/负值等异常得到一致解释；不在一处显示负数、另一处截成0。不得为了测试再次制造异常账务",
-        "result": "未测",
-        "evidence": [],
-        "reason": "尚未执行"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261215/next-500/逐项执行台账.md",
+          "../../UIQA-20261215/next-500/screenshots/finance-settlement-list-1440.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-settlement-list-1280.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-settlement-list-390.png",
+          "../../UIQA-20261215/next-500/screenshots/sales-shipments-detail-0-1440.png",
+          "../../UIQA-20261215/next-500/screenshots/sales-shipments-detail-0-1280.png",
+          "../../UIQA-20261215/next-500/screenshots/sales-shipments-detail-0-390.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-overview-list-1440.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-overview-list-1280.png"
+        ],
+        "reason": "2026-12-15 剩余规范续验。三档从已锁定的 FS-PT3G9T 对照同一出运单的估算结果。估算口径显示 102.44%，锁定口径加入合作伙伴费及手工成本后为 91.7%，出货详情提供口径说明。"
       },
       {
         "id": "F05",
@@ -6642,9 +7157,35 @@
         "id": "A05",
         "action": "比较有数据、未建档、筛选无结果、加载失败",
         "expected": "文案准确区分原因；分别提供创建、清空条件、重试等适当入口，不一律显示暂无数据",
-        "result": "未测",
-        "evidence": [],
-        "reason": "尚未执行"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261215/next-500/逐项执行台账.md",
+          "../../UIQA-20261215/next-500/screenshots/finance-reimbursements-query-recovery-1440-failed.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-reimbursements-query-recovery-1280-failed.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-reimbursements-query-recovery-390-failed.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-reimbursements-query-recovery-1440-empty.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-reimbursements-query-recovery-1280-empty.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-reimbursements-query-recovery-390-empty.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-reimbursements-query-recovery-1440-restored.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-reimbursements-query-recovery-1280-restored.png",
+          "../../UIQA-20261215/next-500/复验/复验报告.md",
+          "../../UIQA-20261215/next-500/复验/screenshots/finance-reimbursements-query-recovery-1440-failed.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/finance-reimbursements-query-recovery-1280-failed.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/finance-reimbursements-query-recovery-390-failed.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/finance-reimbursements-query-recovery-1440-retried.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/finance-reimbursements-query-recovery-1280-retried.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/finance-reimbursements-query-recovery-390-retried.png"
+        ],
+        "reason": "原失败点三档复验通过。模拟原列表读取失败。旧数据保留并标明来自上次读取，页面提供重试。恢复连接后重试按当前条件查询，清空后原列表恢复。",
+        "defect_id": "Q1207-01",
+        "defect_retest": {
+          "build": "index-CkjO3ahq.js",
+          "date": "2026-12-15",
+          "id": "Q1207-01",
+          "result": "通过",
+          "scope": "原失败点三档 CSS 视口",
+          "report": "../../UIQA-20261215/next-500/复验/复验报告.md#q1207-01"
+        }
       },
       {
         "id": "A06",
@@ -6904,17 +7445,75 @@
         "id": "D04",
         "action": "在已授权范围内留空必填后触发校验",
         "expected": "星号明确，字段旁错误常驻，红框及aria-invalid匹配，焦点到错误字段；toast不能作为唯一反馈",
-        "result": "未测",
-        "evidence": [],
-        "reason": "业务保存/上传/审批等动作未获具体授权；不以源码、单测或未提交草稿代替"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261215/next-500/逐项执行台账.md",
+          "../../UIQA-20261215/next-500/screenshots/finance-reimbursements-required-1440-initial.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-reimbursements-required-1280-initial.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-reimbursements-required-390-initial.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-reimbursements-required-1440-blurred.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-reimbursements-required-1280-blurred.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-reimbursements-required-390-blurred.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-reimbursements-required-1440-corrected.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-reimbursements-required-1280-corrected.png",
+          "../../UIQA-20261215/next-500/复验/复验报告.md",
+          "../../UIQA-20261215/next-500/复验/screenshots/finance-reimbursements-required-1440-initial.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/finance-reimbursements-required-1280-initial.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/finance-reimbursements-required-390-initial.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/finance-reimbursements-required-1440-blurred.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/finance-reimbursements-required-1280-blurred.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/finance-reimbursements-required-390-blurred.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/finance-reimbursements-required-1440-corrected.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/finance-reimbursements-required-1280-corrected.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/finance-reimbursements-required-390-corrected.png"
+        ],
+        "reason": "原失败点三档复验通过。留空必填字段触发原生拦截，错误显示在字段旁并聚焦。移焦、回焦仍保留红框与错误提示，补齐后当前字段错误消失。",
+        "defect_id": "Q1207-60",
+        "defect_retest": {
+          "build": "index-CkjO3ahq.js",
+          "date": "2026-12-15",
+          "id": "Q1207-60",
+          "result": "通过",
+          "scope": "原失败点三档 CSS 视口",
+          "report": "../../UIQA-20261215/next-500/复验/复验报告.md#q1207-60"
+        }
       },
       {
         "id": "D05",
         "action": "触发错误后等待toast消失、移焦、补填",
         "expected": "未修正的字段仍有错误；聚焦蓝框不能覆盖错误色；补填后错误正确清除",
-        "result": "未测",
-        "evidence": [],
-        "reason": "业务保存/上传/审批等动作未获具体授权；不以源码、单测或未提交草稿代替"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261215/next-500/逐项执行台账.md",
+          "../../UIQA-20261215/next-500/screenshots/finance-reimbursements-required-1440-initial.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-reimbursements-required-1280-initial.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-reimbursements-required-390-initial.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-reimbursements-required-1440-blurred.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-reimbursements-required-1280-blurred.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-reimbursements-required-390-blurred.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-reimbursements-required-1440-corrected.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-reimbursements-required-1280-corrected.png",
+          "../../UIQA-20261215/next-500/复验/复验报告.md",
+          "../../UIQA-20261215/next-500/复验/screenshots/finance-reimbursements-required-1440-initial.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/finance-reimbursements-required-1280-initial.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/finance-reimbursements-required-390-initial.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/finance-reimbursements-required-1440-blurred.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/finance-reimbursements-required-1280-blurred.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/finance-reimbursements-required-390-blurred.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/finance-reimbursements-required-1440-corrected.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/finance-reimbursements-required-1280-corrected.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/finance-reimbursements-required-390-corrected.png"
+        ],
+        "reason": "原失败点三档复验通过。留空必填字段触发原生拦截，错误显示在字段旁并聚焦。移焦、回焦仍保留红框与错误提示，补齐后当前字段错误消失。",
+        "defect_id": "Q1207-60",
+        "defect_retest": {
+          "build": "index-CkjO3ahq.js",
+          "date": "2026-12-15",
+          "id": "Q1207-60",
+          "result": "通过",
+          "scope": "原失败点三档 CSS 视口",
+          "report": "../../UIQA-20261215/next-500/复验/复验报告.md#q1207-60"
+        }
       },
       {
         "id": "D06",
@@ -7229,9 +7828,35 @@
         "id": "A05",
         "action": "比较有数据、未建档、筛选无结果、加载失败",
         "expected": "文案准确区分原因；分别提供创建、清空条件、重试等适当入口，不一律显示暂无数据",
-        "result": "未测",
-        "evidence": [],
-        "reason": "尚未执行"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261215/next-500/逐项执行台账.md",
+          "../../UIQA-20261215/next-500/screenshots/finance-port-data-query-recovery-1440-failed.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-port-data-query-recovery-1280-failed.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-port-data-query-recovery-390-failed.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-port-data-query-recovery-1440-empty.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-port-data-query-recovery-1280-empty.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-port-data-query-recovery-390-empty.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-port-data-query-recovery-1440-restored.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-port-data-query-recovery-1280-restored.png",
+          "../../UIQA-20261215/next-500/复验/复验报告.md",
+          "../../UIQA-20261215/next-500/复验/screenshots/finance-port-data-query-recovery-1440-failed.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/finance-port-data-query-recovery-1280-failed.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/finance-port-data-query-recovery-390-failed.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/finance-port-data-query-recovery-1440-retried.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/finance-port-data-query-recovery-1280-retried.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/finance-port-data-query-recovery-390-retried.png"
+        ],
+        "reason": "原失败点三档复验通过。模拟原列表读取失败。旧数据保留并标明来自上次读取，页面提供重试。恢复连接后重试按当前条件查询，清空后原列表恢复。",
+        "defect_id": "Q1207-01",
+        "defect_retest": {
+          "build": "index-CkjO3ahq.js",
+          "date": "2026-12-15",
+          "id": "Q1207-01",
+          "result": "通过",
+          "scope": "原失败点三档 CSS 视口",
+          "report": "../../UIQA-20261215/next-500/复验/复验报告.md#q1207-01"
+        }
       },
       {
         "id": "A06",
@@ -7314,11 +7939,20 @@
         "id": "B06",
         "action": "查看帮助文字、placeholder、状态和禁用态",
         "expected": "正常文字可读，禁用态单独区分。普通文字对比度以4.5:1为检查目标；记录实际颜色、背景和透明度，不凭截图猜数值",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261215/next-500/逐项执行台账.md",
+          "../../UIQA-20261215/next-500/screenshots/finance-port-data-disabled-color-1440.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-port-data-disabled-color-1280.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-port-data-disabled-color-390.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-port-data-visual-1440.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-port-data-visual-1280.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-port-data-visual-390.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-port-data-list-1440.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-port-data-list-1280.png"
         ],
-        "reason": "三档帮助文字、状态和占位的颜色、背景及透明度已记录。提示、禁用和所有组合背景未达到完整对比度判定。"
+        "reason": "2026-12-15 剩余规范续验。三档测量 16 个正常文字和占位样本，最低 4.83∶1。另核对 24 个实际禁用控件的语义状态、前景色、不透明度和背景。"
       },
       {
         "id": "B07",
@@ -7472,17 +8106,75 @@
         "id": "D04",
         "action": "在已授权范围内留空必填后触发校验",
         "expected": "星号明确，字段旁错误常驻，红框及aria-invalid匹配，焦点到错误字段；toast不能作为唯一反馈",
-        "result": "未测",
-        "evidence": [],
-        "reason": "业务保存/上传/审批等动作未获具体授权；不以源码、单测或未提交草稿代替"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261215/next-500/逐项执行台账.md",
+          "../../UIQA-20261215/next-500/screenshots/finance-port-data-required-1440-initial.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-port-data-required-1280-initial.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-port-data-required-390-initial.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-port-data-required-1440-blurred.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-port-data-required-1280-blurred.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-port-data-required-390-blurred.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-port-data-required-1440-corrected.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-port-data-required-1280-corrected.png",
+          "../../UIQA-20261215/next-500/复验/复验报告.md",
+          "../../UIQA-20261215/next-500/复验/screenshots/finance-port-data-required-1440-initial.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/finance-port-data-required-1280-initial.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/finance-port-data-required-390-initial.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/finance-port-data-required-1440-blurred.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/finance-port-data-required-1280-blurred.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/finance-port-data-required-390-blurred.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/finance-port-data-required-1440-corrected.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/finance-port-data-required-1280-corrected.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/finance-port-data-required-390-corrected.png"
+        ],
+        "reason": "原失败点三档复验通过。留空必填字段触发原生拦截，错误显示在字段旁并聚焦。移焦、回焦仍保留红框与错误提示，补齐后当前字段错误消失。",
+        "defect_id": "Q1207-60",
+        "defect_retest": {
+          "build": "index-CkjO3ahq.js",
+          "date": "2026-12-15",
+          "id": "Q1207-60",
+          "result": "通过",
+          "scope": "原失败点三档 CSS 视口",
+          "report": "../../UIQA-20261215/next-500/复验/复验报告.md#q1207-60"
+        }
       },
       {
         "id": "D05",
         "action": "触发错误后等待toast消失、移焦、补填",
         "expected": "未修正的字段仍有错误；聚焦蓝框不能覆盖错误色；补填后错误正确清除",
-        "result": "未测",
-        "evidence": [],
-        "reason": "业务保存/上传/审批等动作未获具体授权；不以源码、单测或未提交草稿代替"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261215/next-500/逐项执行台账.md",
+          "../../UIQA-20261215/next-500/screenshots/finance-port-data-required-1440-initial.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-port-data-required-1280-initial.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-port-data-required-390-initial.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-port-data-required-1440-blurred.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-port-data-required-1280-blurred.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-port-data-required-390-blurred.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-port-data-required-1440-corrected.png",
+          "../../UIQA-20261215/next-500/screenshots/finance-port-data-required-1280-corrected.png",
+          "../../UIQA-20261215/next-500/复验/复验报告.md",
+          "../../UIQA-20261215/next-500/复验/screenshots/finance-port-data-required-1440-initial.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/finance-port-data-required-1280-initial.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/finance-port-data-required-390-initial.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/finance-port-data-required-1440-blurred.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/finance-port-data-required-1280-blurred.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/finance-port-data-required-390-blurred.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/finance-port-data-required-1440-corrected.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/finance-port-data-required-1280-corrected.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/finance-port-data-required-390-corrected.png"
+        ],
+        "reason": "原失败点三档复验通过。留空必填字段触发原生拦截，错误显示在字段旁并聚焦。移焦、回焦仍保留红框与错误提示，补齐后当前字段错误消失。",
+        "defect_id": "Q1207-60",
+        "defect_retest": {
+          "build": "index-CkjO3ahq.js",
+          "date": "2026-12-15",
+          "id": "Q1207-60",
+          "result": "通过",
+          "scope": "原失败点三档 CSS 视口",
+          "report": "../../UIQA-20261215/next-500/复验/复验报告.md#q1207-60"
+        }
       },
       {
         "id": "D06",
@@ -10765,11 +11457,20 @@
         "id": "A05",
         "action": "比较有数据、未建档、筛选无结果、加载失败",
         "expected": "文案准确区分原因；分别提供创建、清空条件、重试等适当入口，不一律显示暂无数据",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "system-pass/mcp-reverify.json"
+          "system-pass/mcp-reverify.json",
+          "../../UIQA-20261215/next-500/逐项执行台账.md",
+          "../../UIQA-20261215/next-500/screenshots/mcp-read-error-1440.png",
+          "../../UIQA-20261215/next-500/screenshots/mcp-read-error-1280.png",
+          "../../UIQA-20261215/next-500/screenshots/mcp-read-error-390.png",
+          "../../UIQA-20261215/next-500/screenshots/mcp-read-retry-1440.png",
+          "../../UIQA-20261215/next-500/screenshots/mcp-read-retry-1280.png",
+          "../../UIQA-20261215/next-500/screenshots/mcp-read-retry-390.png",
+          "../../UIQA-20261215/next-500/screenshots/mcp-disabled-layout-1440.png",
+          "../../UIQA-20261215/next-500/screenshots/mcp-disabled-layout-1280.png"
         ],
-        "reason": "三档未启用、GET读取失败与只读重试恢复已测；开启后场景及开关实际提交未授权，不能整项签收。"
+        "reason": "2026-12-15 剩余规范续验。三档读到已关闭的服务状态及启用后提示。隔离设置读取失败后出现错误和重试入口，重试恢复原服务状态。此设置页无需筛选业务记录。"
       },
       {
         "id": "A06",
@@ -10842,11 +11543,33 @@
         "id": "B05",
         "action": "比较标题→说明→工具栏→表格间距",
         "expected": "间距有统一层级；不出现上方大片空白、下方贴在一起的失衡布局",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261215/next-500/逐项执行台账.md",
+          "../../UIQA-20261215/next-500/screenshots/mcp-disabled-layout-1440.png",
+          "../../UIQA-20261215/next-500/screenshots/mcp-disabled-layout-1280.png",
+          "../../UIQA-20261215/next-500/screenshots/mcp-disabled-layout-390.png",
+          "../../UIQA-20261215/next-500/screenshots/system-mcp-visual-1440.png",
+          "../../UIQA-20261215/next-500/screenshots/system-mcp-visual-1280.png",
+          "../../UIQA-20261215/next-500/screenshots/system-mcp-visual-390.png",
+          "../../UIQA-20261215/next-500/screenshots/system-mcp-list-1440.png",
+          "../../UIQA-20261215/next-500/screenshots/system-mcp-list-1280.png",
+          "../../UIQA-20261215/next-500/复验/复验报告.md",
+          "../../UIQA-20261215/next-500/复验/screenshots/mcp-padding-1440.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/mcp-padding-1280.png",
+          "../../UIQA-20261215/next-500/复验/screenshots/mcp-padding-390.png"
         ],
-        "reason": "三档标题、工具栏、表格位置已截图。详情和多段表单的页内间距还缺对应截图。"
+        "reason": "原失败点三档复验通过。未启用 MCP 时，连接说明卡片的左右内容间距均达到 16 CSS 像素。",
+        "defect_id": "Q1207-63",
+        "defect_retest": {
+          "build": "index-CkjO3ahq.js",
+          "date": "2026-12-15",
+          "id": "Q1207-63",
+          "result": "通过",
+          "scope": "原失败点三档 CSS 视口",
+          "report": "../../UIQA-20261215/next-500/复验/复验报告.md#q1207-63"
+        }
       },
       {
         "id": "B06",
@@ -11191,9 +11914,17 @@
         "id": "F01",
         "action": "对照同一记录的首页、列表、详情、提醒",
         "expected": "状态、负责人、截止时间和逾期标签一致；时区与自然日含义明确",
-        "result": "未测",
-        "evidence": [],
-        "reason": "尚未执行"
+        "result": "不适用",
+        "evidence": [
+          "../../UIQA-20261215/next-500/逐项执行台账.md",
+          "../../UIQA-20261215/next-500/screenshots/mcp-disabled-layout-1440.png",
+          "../../UIQA-20261215/next-500/screenshots/mcp-disabled-layout-1280.png",
+          "../../UIQA-20261215/next-500/screenshots/mcp-disabled-layout-390.png",
+          "../../UIQA-20261215/next-500/screenshots/system-mcp-list-1440.png",
+          "../../UIQA-20261215/next-500/screenshots/system-mcp-list-1280.png",
+          "../../UIQA-20261215/next-500/screenshots/system-mcp-list-390.png"
+        ],
+        "reason": "2026-12-15 剩余规范续验。三档读取 MCP 服务配置并验证失败后的重试。页面运行状态与连接配置不属于具备负责人、截止时间和跨页提醒的业务单据。"
       },
       {
         "id": "F02",
@@ -11225,9 +11956,19 @@
         "id": "F04",
         "action": "查看异常数据展示",
         "expected": "超额/负值等异常得到一致解释；不在一处显示负数、另一处截成0。不得为了测试再次制造异常账务",
-        "result": "未测",
-        "evidence": [],
-        "reason": "尚未执行"
+        "result": "不适用",
+        "evidence": [
+          "../../UIQA-20261215/next-500/逐项执行台账.md",
+          "../../UIQA-20261215/next-500/screenshots/mcp-disabled-layout-1440.png",
+          "../../UIQA-20261215/next-500/screenshots/mcp-disabled-layout-1280.png",
+          "../../UIQA-20261215/next-500/screenshots/mcp-disabled-layout-390.png",
+          "../../UIQA-20261215/next-500/screenshots/system-mcp-visual-1440.png",
+          "../../UIQA-20261215/next-500/screenshots/system-mcp-visual-1280.png",
+          "../../UIQA-20261215/next-500/screenshots/system-mcp-visual-390.png",
+          "../../UIQA-20261215/next-500/screenshots/system-mcp-list-1440.png",
+          "../../UIQA-20261215/next-500/screenshots/system-mcp-list-1280.png"
+        ],
+        "reason": "2026-12-15 剩余规范续验。三档核对同一服务关闭状态及读取失败恢复。此入口管理连接配置，不展示交易金额、数量余额或超额业务数据。"
       },
       {
         "id": "F05",
@@ -13809,11 +14550,20 @@
         "id": "F05",
         "action": "从业务起点走到目标结果（仅授权动作）",
         "expected": "路径有下一步，缺少基础资料时有合理入口；中途取消不会丢失不该丢的内容",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "system-pass/workspace-pages.json"
+          "system-pass/workspace-pages.json",
+          "../../UIQA-20261215/next-500/逐项执行台账.md",
+          "../../UIQA-20261215/next-500/screenshots/workspace-schedules-workspace-count-1440.png",
+          "../../UIQA-20261215/next-500/screenshots/workspace-schedules-workspace-count-1280.png",
+          "../../UIQA-20261215/next-500/screenshots/workspace-schedules-workspace-count-390.png",
+          "../../UIQA-20261215/next-500/screenshots/workspace-schedules-workspace-detail-1440.png",
+          "../../UIQA-20261215/next-500/screenshots/workspace-schedules-workspace-detail-1280.png",
+          "../../UIQA-20261215/next-500/screenshots/workspace-schedules-workspace-detail-390.png",
+          "../../UIQA-20261215/next-500/screenshots/workspace-schedules-visual-1440.png",
+          "../../UIQA-20261215/next-500/screenshots/workspace-schedules-visual-1280.png"
         ],
-        "reason": "三档从工作台真实入口进入并滚到页末，已记录当前内容；其余适用控件/数据/权限状态尚未逐项核验，不以页面打开代替验收。"
+        "reason": "2026-12-15 剩余规范续验。三档从日程工作区选中同一既有日程，在详情核对原标题和日期，按 Escape 退出并返回原工作区。"
       },
       {
         "id": "G01",
@@ -14501,11 +15251,20 @@
         "id": "F05",
         "action": "从业务起点走到目标结果（仅授权动作）",
         "expected": "路径有下一步，缺少基础资料时有合理入口；中途取消不会丢失不该丢的内容",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "system-pass/workspace-pages.json"
+          "system-pass/workspace-pages.json",
+          "../../UIQA-20261215/next-500/逐项执行台账.md",
+          "../../UIQA-20261215/next-500/screenshots/notifications-read-source-1440.png",
+          "../../UIQA-20261215/next-500/screenshots/notifications-read-source-1280.png",
+          "../../UIQA-20261215/next-500/screenshots/notifications-read-source-390.png",
+          "../../UIQA-20261215/next-500/screenshots/notifications-quote-detail-1440.png",
+          "../../UIQA-20261215/next-500/screenshots/notifications-quote-detail-1280.png",
+          "../../UIQA-20261215/next-500/screenshots/notifications-quote-detail-390.png",
+          "../../UIQA-20261215/next-500/screenshots/workspace-notifications-visual-1440.png",
+          "../../UIQA-20261215/next-500/screenshots/workspace-notifications-visual-1280.png"
         ],
-        "reason": "三档从工作台真实入口进入并滚到页末，已记录当前内容；其余适用控件/数据/权限状态尚未逐项核验，不以页面打开代替验收。"
+        "reason": "2026-12-15 剩余规范续验。三档从同一已有已读通知的「查看单据」进入原出口报价，核对报价编号。使用详情返回按钮回到报价列表。"
       },
       {
         "id": "G01",

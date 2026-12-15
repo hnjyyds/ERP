@@ -1,0 +1,707 @@
+[
+  {
+    "route": "/purchase/invoice-notices",
+    "id": "D04",
+    "result": "失败",
+    "reason": "生成开票通知时留空报关单号。三档由原生必填校验拦截并聚焦，界面无必填星号，也没有移焦后保留的字段提示、红框和 aria-invalid。",
+    "defect_id": "Q1207-60",
+    "shots": [
+      "screenshots/purchase-invoice-notices-required-1440-initial.png",
+      "screenshots/purchase-invoice-notices-required-1280-initial.png",
+      "screenshots/purchase-invoice-notices-required-390-initial.png",
+      "screenshots/purchase-invoice-notices-required-1440-blurred.png",
+      "screenshots/purchase-invoice-notices-required-1280-blurred.png",
+      "screenshots/purchase-invoice-notices-required-390-blurred.png",
+      "screenshots/purchase-invoice-notices-required-1440-corrected.png",
+      "screenshots/purchase-invoice-notices-required-1280-corrected.png",
+      "screenshots/purchase-invoice-notices-required-390-corrected.png"
+    ]
+  },
+  {
+    "route": "/purchase/invoice-notices",
+    "id": "D05",
+    "result": "失败",
+    "reason": "生成开票通知时留空报关单号。三档由原生必填校验拦截并聚焦，界面无必填星号，也没有移焦后保留的字段提示、红框和 aria-invalid。",
+    "defect_id": "Q1207-60",
+    "shots": [
+      "screenshots/purchase-invoice-notices-required-1440-initial.png",
+      "screenshots/purchase-invoice-notices-required-1280-initial.png",
+      "screenshots/purchase-invoice-notices-required-390-initial.png",
+      "screenshots/purchase-invoice-notices-required-1440-blurred.png",
+      "screenshots/purchase-invoice-notices-required-1280-blurred.png",
+      "screenshots/purchase-invoice-notices-required-390-blurred.png",
+      "screenshots/purchase-invoice-notices-required-1440-corrected.png",
+      "screenshots/purchase-invoice-notices-required-1280-corrected.png",
+      "screenshots/purchase-invoice-notices-required-390-corrected.png"
+    ]
+  },
+  {
+    "route": "/purchase/followup",
+    "id": "D04",
+    "result": "失败",
+    "reason": "保存跟单模板时留空模板名称。三档由原生必填校验拦截并聚焦，界面无必填星号，也没有移焦后保留的字段提示、红框和 aria-invalid。",
+    "defect_id": "Q1207-60",
+    "shots": [
+      "screenshots/purchase-followup-required-1440-initial.png",
+      "screenshots/purchase-followup-required-1280-initial.png",
+      "screenshots/purchase-followup-required-390-initial.png",
+      "screenshots/purchase-followup-required-1440-blurred.png",
+      "screenshots/purchase-followup-required-1280-blurred.png",
+      "screenshots/purchase-followup-required-390-blurred.png",
+      "screenshots/purchase-followup-required-1440-corrected.png",
+      "screenshots/purchase-followup-required-1280-corrected.png",
+      "screenshots/purchase-followup-required-390-corrected.png"
+    ]
+  },
+  {
+    "route": "/purchase/followup",
+    "id": "D05",
+    "result": "失败",
+    "reason": "保存跟单模板时留空模板名称。三档由原生必填校验拦截并聚焦，界面无必填星号，也没有移焦后保留的字段提示、红框和 aria-invalid。",
+    "defect_id": "Q1207-60",
+    "shots": [
+      "screenshots/purchase-followup-required-1440-initial.png",
+      "screenshots/purchase-followup-required-1280-initial.png",
+      "screenshots/purchase-followup-required-390-initial.png",
+      "screenshots/purchase-followup-required-1440-blurred.png",
+      "screenshots/purchase-followup-required-1280-blurred.png",
+      "screenshots/purchase-followup-required-390-blurred.png",
+      "screenshots/purchase-followup-required-1440-corrected.png",
+      "screenshots/purchase-followup-required-1280-corrected.png",
+      "screenshots/purchase-followup-required-390-corrected.png"
+    ]
+  },
+  {
+    "route": "/warehouse/inbound-plans",
+    "id": "D04",
+    "result": "失败",
+    "reason": "入库计划保存库位安排时留空经办人。三档由原生必填校验拦截并聚焦，界面无必填星号，也没有移焦后保留的字段提示、红框和 aria-invalid。",
+    "defect_id": "Q1207-60",
+    "shots": [
+      "screenshots/warehouse-inbound-plans-required-1440-initial.png",
+      "screenshots/warehouse-inbound-plans-required-1280-initial.png",
+      "screenshots/warehouse-inbound-plans-required-390-initial.png",
+      "screenshots/warehouse-inbound-plans-required-1440-blurred.png",
+      "screenshots/warehouse-inbound-plans-required-1280-blurred.png",
+      "screenshots/warehouse-inbound-plans-required-390-blurred.png",
+      "screenshots/warehouse-inbound-plans-required-1440-corrected.png",
+      "screenshots/warehouse-inbound-plans-required-1280-corrected.png",
+      "screenshots/warehouse-inbound-plans-required-390-corrected.png"
+    ]
+  },
+  {
+    "route": "/warehouse/inbound-plans",
+    "id": "D05",
+    "result": "失败",
+    "reason": "入库计划保存库位安排时留空经办人。三档由原生必填校验拦截并聚焦，界面无必填星号，也没有移焦后保留的字段提示、红框和 aria-invalid。",
+    "defect_id": "Q1207-60",
+    "shots": [
+      "screenshots/warehouse-inbound-plans-required-1440-initial.png",
+      "screenshots/warehouse-inbound-plans-required-1280-initial.png",
+      "screenshots/warehouse-inbound-plans-required-390-initial.png",
+      "screenshots/warehouse-inbound-plans-required-1440-blurred.png",
+      "screenshots/warehouse-inbound-plans-required-1280-blurred.png",
+      "screenshots/warehouse-inbound-plans-required-390-blurred.png",
+      "screenshots/warehouse-inbound-plans-required-1440-corrected.png",
+      "screenshots/warehouse-inbound-plans-required-1280-corrected.png",
+      "screenshots/warehouse-inbound-plans-required-390-corrected.png"
+    ]
+  },
+  {
+    "route": "/warehouse/outbound-plans",
+    "id": "D04",
+    "result": "失败",
+    "reason": "出库计划保存库位安排时留空经办人。三档由原生必填校验拦截并聚焦，界面无必填星号，也没有移焦后保留的字段提示、红框和 aria-invalid。",
+    "defect_id": "Q1207-60",
+    "shots": [
+      "screenshots/warehouse-outbound-plans-required-1440-initial.png",
+      "screenshots/warehouse-outbound-plans-required-1280-initial.png",
+      "screenshots/warehouse-outbound-plans-required-390-initial.png",
+      "screenshots/warehouse-outbound-plans-required-1440-blurred.png",
+      "screenshots/warehouse-outbound-plans-required-1280-blurred.png",
+      "screenshots/warehouse-outbound-plans-required-390-blurred.png",
+      "screenshots/warehouse-outbound-plans-required-1440-corrected.png",
+      "screenshots/warehouse-outbound-plans-required-1280-corrected.png",
+      "screenshots/warehouse-outbound-plans-required-390-corrected.png"
+    ]
+  },
+  {
+    "route": "/warehouse/outbound-plans",
+    "id": "D05",
+    "result": "失败",
+    "reason": "出库计划保存库位安排时留空经办人。三档由原生必填校验拦截并聚焦，界面无必填星号，也没有移焦后保留的字段提示、红框和 aria-invalid。",
+    "defect_id": "Q1207-60",
+    "shots": [
+      "screenshots/warehouse-outbound-plans-required-1440-initial.png",
+      "screenshots/warehouse-outbound-plans-required-1280-initial.png",
+      "screenshots/warehouse-outbound-plans-required-390-initial.png",
+      "screenshots/warehouse-outbound-plans-required-1440-blurred.png",
+      "screenshots/warehouse-outbound-plans-required-1280-blurred.png",
+      "screenshots/warehouse-outbound-plans-required-390-blurred.png",
+      "screenshots/warehouse-outbound-plans-required-1440-corrected.png",
+      "screenshots/warehouse-outbound-plans-required-1280-corrected.png",
+      "screenshots/warehouse-outbound-plans-required-390-corrected.png"
+    ]
+  },
+  {
+    "route": "/finance/settlement",
+    "id": "D04",
+    "result": "失败",
+    "reason": "新建结算时留空结算日期。三档由原生必填校验拦截并聚焦，界面无必填星号，也没有移焦后保留的字段提示、红框和 aria-invalid。",
+    "defect_id": "Q1207-60",
+    "shots": [
+      "screenshots/finance-settlement-required-1440-initial.png",
+      "screenshots/finance-settlement-required-1280-initial.png",
+      "screenshots/finance-settlement-required-390-initial.png",
+      "screenshots/finance-settlement-required-1440-blurred.png",
+      "screenshots/finance-settlement-required-1280-blurred.png",
+      "screenshots/finance-settlement-required-390-blurred.png",
+      "screenshots/finance-settlement-required-1440-corrected.png",
+      "screenshots/finance-settlement-required-1280-corrected.png",
+      "screenshots/finance-settlement-required-390-corrected.png"
+    ]
+  },
+  {
+    "route": "/finance/settlement",
+    "id": "D05",
+    "result": "失败",
+    "reason": "新建结算时留空结算日期。三档由原生必填校验拦截并聚焦，界面无必填星号，也没有移焦后保留的字段提示、红框和 aria-invalid。",
+    "defect_id": "Q1207-60",
+    "shots": [
+      "screenshots/finance-settlement-required-1440-initial.png",
+      "screenshots/finance-settlement-required-1280-initial.png",
+      "screenshots/finance-settlement-required-390-initial.png",
+      "screenshots/finance-settlement-required-1440-blurred.png",
+      "screenshots/finance-settlement-required-1280-blurred.png",
+      "screenshots/finance-settlement-required-390-blurred.png",
+      "screenshots/finance-settlement-required-1440-corrected.png",
+      "screenshots/finance-settlement-required-1280-corrected.png",
+      "screenshots/finance-settlement-required-390-corrected.png"
+    ]
+  },
+  {
+    "route": "/finance/reimbursements",
+    "id": "D04",
+    "result": "失败",
+    "reason": "登记报销单时留空必填项。三档由原生必填校验拦截并聚焦，界面无必填星号，也没有移焦后保留的字段提示、红框和 aria-invalid。",
+    "defect_id": "Q1207-60",
+    "shots": [
+      "screenshots/finance-reimbursements-required-1440-initial.png",
+      "screenshots/finance-reimbursements-required-1280-initial.png",
+      "screenshots/finance-reimbursements-required-390-initial.png",
+      "screenshots/finance-reimbursements-required-1440-blurred.png",
+      "screenshots/finance-reimbursements-required-1280-blurred.png",
+      "screenshots/finance-reimbursements-required-390-blurred.png",
+      "screenshots/finance-reimbursements-required-1440-corrected.png",
+      "screenshots/finance-reimbursements-required-1280-corrected.png",
+      "screenshots/finance-reimbursements-required-390-corrected.png"
+    ]
+  },
+  {
+    "route": "/finance/reimbursements",
+    "id": "D05",
+    "result": "失败",
+    "reason": "登记报销单时留空必填项。三档由原生必填校验拦截并聚焦，界面无必填星号，也没有移焦后保留的字段提示、红框和 aria-invalid。",
+    "defect_id": "Q1207-60",
+    "shots": [
+      "screenshots/finance-reimbursements-required-1440-initial.png",
+      "screenshots/finance-reimbursements-required-1280-initial.png",
+      "screenshots/finance-reimbursements-required-390-initial.png",
+      "screenshots/finance-reimbursements-required-1440-blurred.png",
+      "screenshots/finance-reimbursements-required-1280-blurred.png",
+      "screenshots/finance-reimbursements-required-390-blurred.png",
+      "screenshots/finance-reimbursements-required-1440-corrected.png",
+      "screenshots/finance-reimbursements-required-1280-corrected.png",
+      "screenshots/finance-reimbursements-required-390-corrected.png"
+    ]
+  },
+  {
+    "route": "/finance/port-data",
+    "id": "D04",
+    "result": "失败",
+    "reason": "导入口岸数据时留空批次号。三档由原生必填校验拦截并聚焦，界面无必填星号，也没有移焦后保留的字段提示、红框和 aria-invalid。",
+    "defect_id": "Q1207-60",
+    "shots": [
+      "screenshots/finance-port-data-required-1440-initial.png",
+      "screenshots/finance-port-data-required-1280-initial.png",
+      "screenshots/finance-port-data-required-390-initial.png",
+      "screenshots/finance-port-data-required-1440-blurred.png",
+      "screenshots/finance-port-data-required-1280-blurred.png",
+      "screenshots/finance-port-data-required-390-blurred.png",
+      "screenshots/finance-port-data-required-1440-corrected.png",
+      "screenshots/finance-port-data-required-1280-corrected.png",
+      "screenshots/finance-port-data-required-390-corrected.png"
+    ]
+  },
+  {
+    "route": "/finance/port-data",
+    "id": "D05",
+    "result": "失败",
+    "reason": "导入口岸数据时留空批次号。三档由原生必填校验拦截并聚焦，界面无必填星号，也没有移焦后保留的字段提示、红框和 aria-invalid。",
+    "defect_id": "Q1207-60",
+    "shots": [
+      "screenshots/finance-port-data-required-1440-initial.png",
+      "screenshots/finance-port-data-required-1280-initial.png",
+      "screenshots/finance-port-data-required-390-initial.png",
+      "screenshots/finance-port-data-required-1440-blurred.png",
+      "screenshots/finance-port-data-required-1280-blurred.png",
+      "screenshots/finance-port-data-required-390-blurred.png",
+      "screenshots/finance-port-data-required-1440-corrected.png",
+      "screenshots/finance-port-data-required-1280-corrected.png",
+      "screenshots/finance-port-data-required-390-corrected.png"
+    ]
+  },
+  {
+    "route": "/finance/payments",
+    "id": "D04",
+    "result": "失败",
+    "reason": "留空供应商发票号触发校验，三档均出现就地错误，缺少必填星号和错误字段自动聚焦。",
+    "defect_id": "Q1207-61",
+    "shots": [
+      "screenshots/finance-payments-required-1440-initial.png",
+      "screenshots/finance-payments-required-1280-initial.png",
+      "screenshots/finance-payments-required-390-initial.png",
+      "screenshots/finance-payments-required-1440-blurred.png",
+      "screenshots/finance-payments-required-1280-blurred.png",
+      "screenshots/finance-payments-required-390-blurred.png",
+      "screenshots/finance-payments-required-1440-corrected.png",
+      "screenshots/finance-payments-required-1280-corrected.png",
+      "screenshots/finance-payments-required-390-corrected.png"
+    ]
+  },
+  {
+    "route": "/finance/fees",
+    "id": "D04",
+    "result": "失败",
+    "reason": "留空费用发票号触发校验，三档均出现就地错误，缺少必填星号和错误字段自动聚焦。",
+    "defect_id": "Q1207-61",
+    "shots": [
+      "screenshots/finance-fees-required-1440-initial.png",
+      "screenshots/finance-fees-required-1280-initial.png",
+      "screenshots/finance-fees-required-390-initial.png",
+      "screenshots/finance-fees-required-1440-blurred.png",
+      "screenshots/finance-fees-required-1280-blurred.png",
+      "screenshots/finance-fees-required-390-blurred.png",
+      "screenshots/finance-fees-required-1440-corrected.png",
+      "screenshots/finance-fees-required-1280-corrected.png",
+      "screenshots/finance-fees-required-390-corrected.png"
+    ]
+  },
+  {
+    "route": "/finance/misc",
+    "id": "D04",
+    "result": "失败",
+    "reason": "新增杂费项目时保留空项目编码，填写项目名称后点击保存。客户端拦截空编码，但弹窗立即关闭，无就地提示。重开后项目名称已丢失，原列表行未变化。",
+    "defect_id": "Q1207-62",
+    "shots": [
+      "screenshots/finance-misc-required-1440-initial.png",
+      "screenshots/finance-misc-required-1280-initial.png",
+      "screenshots/finance-misc-required-390-initial.png",
+      "screenshots/finance-misc-required-1440-reopened.png",
+      "screenshots/finance-misc-required-1280-reopened.png",
+      "screenshots/finance-misc-required-390-reopened.png"
+    ]
+  },
+  {
+    "route": "/finance/misc",
+    "id": "D05",
+    "result": "失败",
+    "reason": "新增杂费项目时保留空项目编码，填写项目名称后点击保存。客户端拦截空编码，但弹窗立即关闭，无就地提示。重开后项目名称已丢失，原列表行未变化。",
+    "defect_id": "Q1207-62",
+    "shots": [
+      "screenshots/finance-misc-required-1440-initial.png",
+      "screenshots/finance-misc-required-1280-initial.png",
+      "screenshots/finance-misc-required-390-initial.png",
+      "screenshots/finance-misc-required-1440-reopened.png",
+      "screenshots/finance-misc-required-1280-reopened.png",
+      "screenshots/finance-misc-required-390-reopened.png"
+    ]
+  },
+  {
+    "route": "/purchase/invoice-notices",
+    "id": "D03",
+    "result": "失败",
+    "reason": "1440×900、1280×720、390×844 在开票通知供应商 A 草稿选择 UIQA-20261117-05-P17，单位从 pcs 带为 box。清空商品后仍保留 box，期间未手工编辑此字段，也未保存。",
+    "defect_id": "Q1207-57",
+    "shots": [
+      "screenshots/purchase-invoice-notices-draft-link-1440-cleared.png",
+      "screenshots/purchase-invoice-notices-draft-link-1280-cleared.png",
+      "screenshots/purchase-invoice-notices-draft-link-390-cleared.png",
+      "screenshots/purchase-invoice-notices-draft-link-1440-unit.png",
+      "screenshots/purchase-invoice-notices-draft-link-1280-unit.png",
+      "screenshots/purchase-invoice-notices-draft-link-390-unit.png",
+      "screenshots/purchase-invoice-notices-draft-link-1440-switched.png",
+      "screenshots/purchase-invoice-notices-draft-link-1280-switched.png",
+      "screenshots/purchase-invoice-notices-draft-link-390-switched.png"
+    ]
+  },
+  {
+    "route": "/system/mcp",
+    "id": "B05",
+    "result": "失败",
+    "reason": "390×844 下，已关闭的 MCP 服务卡片正常留白，而下方提示卡片左右内边距为 0px，图标距卡片外边缘仅 1px，说明文字贴近右边缘。",
+    "defect_id": "Q1207-63",
+    "shots": [
+      "screenshots/mcp-disabled-layout-1440.png",
+      "screenshots/mcp-disabled-layout-1280.png",
+      "screenshots/mcp-disabled-layout-390.png"
+    ]
+  },
+  {
+    "route": "/",
+    "id": "D10",
+    "result": "失败",
+    "reason": "在工作台从现有日程进入编辑，退出后遮罩已回收，但焦点落在页面正文，键盘未回到原日程。",
+    "defect_id": "Q1207-64",
+    "shots": [
+      "screenshots/dashboard-schedule-edit-1440-opened.png",
+      "screenshots/dashboard-schedule-edit-1280-opened.png",
+      "screenshots/dashboard-schedule-edit-390-opened.png",
+      "screenshots/dashboard-schedule-edit-1440-closed.png",
+      "screenshots/dashboard-schedule-edit-1280-closed.png",
+      "screenshots/dashboard-schedule-edit-390-closed.png"
+    ]
+  },
+  {
+    "route": "/masterdata/suppliers",
+    "id": "F05",
+    "result": "失败",
+    "reason": "三档按已有编号 UIQA-20261117-05-S01 查询并打开对应详情。点击页面内「返回列表」后关键词清空，显示恢复到未筛选范围。",
+    "defect_id": "Q1207-65",
+    "shots": [
+      "screenshots/masterdata-suppliers-query-recovery-1440-flow-search.png",
+      "screenshots/masterdata-suppliers-query-recovery-1280-flow-search.png",
+      "screenshots/masterdata-suppliers-query-recovery-390-flow-search.png",
+      "screenshots/masterdata-suppliers-query-recovery-1440-flow-detail.png",
+      "screenshots/masterdata-suppliers-query-recovery-1280-flow-detail.png",
+      "screenshots/masterdata-suppliers-query-recovery-390-flow-detail.png",
+      "screenshots/masterdata-suppliers-query-recovery-1440-flow-return.png",
+      "screenshots/masterdata-suppliers-query-recovery-1280-flow-return.png",
+      "screenshots/masterdata-suppliers-query-recovery-390-flow-return.png"
+    ]
+  },
+  {
+    "route": "/masterdata/customers",
+    "id": "F05",
+    "result": "失败",
+    "reason": "三档按已有编号 UIQA-ACC-P03 查询并打开对应详情。点击页面内「返回列表」后关键词清空，显示恢复到未筛选范围。",
+    "defect_id": "Q1207-65",
+    "shots": [
+      "screenshots/masterdata-customers-query-recovery-1440-flow-search.png",
+      "screenshots/masterdata-customers-query-recovery-1280-flow-search.png",
+      "screenshots/masterdata-customers-query-recovery-390-flow-search.png",
+      "screenshots/masterdata-customers-query-recovery-1440-flow-detail.png",
+      "screenshots/masterdata-customers-query-recovery-1280-flow-detail.png",
+      "screenshots/masterdata-customers-query-recovery-390-flow-detail.png",
+      "screenshots/masterdata-customers-query-recovery-1440-flow-return.png",
+      "screenshots/masterdata-customers-query-recovery-1280-flow-return.png",
+      "screenshots/masterdata-customers-query-recovery-390-flow-return.png"
+    ]
+  },
+  {
+    "route": "/masterdata/partners",
+    "id": "F05",
+    "result": "失败",
+    "reason": "三档按已有编号 UIQA-ACC-P04 查询并打开对应详情。点击页面内「返回列表」后关键词清空，显示恢复到未筛选范围。",
+    "defect_id": "Q1207-65",
+    "shots": [
+      "screenshots/masterdata-partners-query-recovery-1440-flow-search.png",
+      "screenshots/masterdata-partners-query-recovery-1280-flow-search.png",
+      "screenshots/masterdata-partners-query-recovery-390-flow-search.png",
+      "screenshots/masterdata-partners-query-recovery-1440-flow-detail.png",
+      "screenshots/masterdata-partners-query-recovery-1280-flow-detail.png",
+      "screenshots/masterdata-partners-query-recovery-390-flow-detail.png",
+      "screenshots/masterdata-partners-query-recovery-1440-flow-return.png",
+      "screenshots/masterdata-partners-query-recovery-1280-flow-return.png",
+      "screenshots/masterdata-partners-query-recovery-390-flow-return.png"
+    ]
+  },
+  {
+    "route": "/sales/quotations",
+    "id": "F05",
+    "result": "失败",
+    "reason": "三档按已有编号 QT-A33KVZ 查询并打开对应详情。点击页面内「返回列表」后关键词清空，显示恢复到未筛选范围。",
+    "defect_id": "Q1207-65",
+    "shots": [
+      "screenshots/sales-quotations-query-recovery-1440-flow-search.png",
+      "screenshots/sales-quotations-query-recovery-1280-flow-search.png",
+      "screenshots/sales-quotations-query-recovery-390-flow-search.png",
+      "screenshots/sales-quotations-query-recovery-1440-flow-detail.png",
+      "screenshots/sales-quotations-query-recovery-1280-flow-detail.png",
+      "screenshots/sales-quotations-query-recovery-390-flow-detail.png",
+      "screenshots/sales-quotations-query-recovery-1440-flow-return.png",
+      "screenshots/sales-quotations-query-recovery-1280-flow-return.png",
+      "screenshots/sales-quotations-query-recovery-390-flow-return.png"
+    ]
+  },
+  {
+    "route": "/sales/shipments",
+    "id": "F05",
+    "result": "失败",
+    "reason": "三档按已有编号 SP-DAEPEG 查询并打开对应详情。点击页面内「返回列表」后关键词清空，显示恢复到未筛选范围。",
+    "defect_id": "Q1207-65",
+    "shots": [
+      "screenshots/sales-shipments-query-recovery-1440-flow-search.png",
+      "screenshots/sales-shipments-query-recovery-1280-flow-search.png",
+      "screenshots/sales-shipments-query-recovery-390-flow-search.png",
+      "screenshots/sales-shipments-query-recovery-1440-flow-detail.png",
+      "screenshots/sales-shipments-query-recovery-1280-flow-detail.png",
+      "screenshots/sales-shipments-query-recovery-390-flow-detail.png",
+      "screenshots/sales-shipments-query-recovery-1440-flow-return.png",
+      "screenshots/sales-shipments-query-recovery-1280-flow-return.png",
+      "screenshots/sales-shipments-query-recovery-390-flow-return.png"
+    ]
+  },
+  {
+    "route": "/purchase/inquiries",
+    "id": "F05",
+    "result": "失败",
+    "reason": "三档按已有编号 PI-KTPXTU 查询并打开对应详情。点击页面内「返回列表」后关键词清空，显示恢复到未筛选范围。",
+    "defect_id": "Q1207-65",
+    "shots": [
+      "screenshots/purchase-inquiries-query-recovery-1440-flow-search.png",
+      "screenshots/purchase-inquiries-query-recovery-1280-flow-search.png",
+      "screenshots/purchase-inquiries-query-recovery-390-flow-search.png",
+      "screenshots/purchase-inquiries-query-recovery-1440-flow-detail.png",
+      "screenshots/purchase-inquiries-query-recovery-1280-flow-detail.png",
+      "screenshots/purchase-inquiries-query-recovery-390-flow-detail.png",
+      "screenshots/purchase-inquiries-query-recovery-1440-flow-return.png",
+      "screenshots/purchase-inquiries-query-recovery-1280-flow-return.png",
+      "screenshots/purchase-inquiries-query-recovery-390-flow-return.png"
+    ]
+  },
+  {
+    "route": "/purchase/invoice-notices",
+    "id": "F05",
+    "result": "失败",
+    "reason": "三档按已有编号 PIN-UIQA-20261117-02-01 查询并打开对应详情。点击页面内「返回列表」后关键词清空，显示恢复到未筛选范围。",
+    "defect_id": "Q1207-65",
+    "shots": [
+      "screenshots/purchase-invoice-notices-query-recovery-1440-flow-search.png",
+      "screenshots/purchase-invoice-notices-query-recovery-1280-flow-search.png",
+      "screenshots/purchase-invoice-notices-query-recovery-390-flow-search.png",
+      "screenshots/purchase-invoice-notices-query-recovery-1440-flow-detail.png",
+      "screenshots/purchase-invoice-notices-query-recovery-1280-flow-detail.png",
+      "screenshots/purchase-invoice-notices-query-recovery-390-flow-detail.png",
+      "screenshots/purchase-invoice-notices-query-recovery-1440-flow-return.png",
+      "screenshots/purchase-invoice-notices-query-recovery-1280-flow-return.png",
+      "screenshots/purchase-invoice-notices-query-recovery-390-flow-return.png"
+    ]
+  },
+  {
+    "route": "/quality/inspections",
+    "id": "F05",
+    "result": "失败",
+    "reason": "三档按已有编号 QC-8TXV57 查询并打开对应详情。点击页面内「返回列表」后关键词清空，显示恢复到未筛选范围。",
+    "defect_id": "Q1207-65",
+    "shots": [
+      "screenshots/quality-inspections-query-recovery-1440-flow-search.png",
+      "screenshots/quality-inspections-query-recovery-1280-flow-search.png",
+      "screenshots/quality-inspections-query-recovery-390-flow-search.png",
+      "screenshots/quality-inspections-query-recovery-1440-flow-detail.png",
+      "screenshots/quality-inspections-query-recovery-1280-flow-detail.png",
+      "screenshots/quality-inspections-query-recovery-390-flow-detail.png",
+      "screenshots/quality-inspections-query-recovery-1440-flow-return.png",
+      "screenshots/quality-inspections-query-recovery-1280-flow-return.png",
+      "screenshots/quality-inspections-query-recovery-390-flow-return.png"
+    ]
+  },
+  {
+    "route": "/quality/tasks",
+    "id": "F05",
+    "result": "失败",
+    "reason": "三档在「我的 QC 任务」查询 QC-8TXV57，打开原任务。点击详情内「返回列表」后进入 QC 任务中心，原任务页和查询没有恢复。",
+    "defect_id": "Q1207-65",
+    "shots": [
+      "screenshots/quality-tasks-query-recovery-1440-flow-search.png",
+      "screenshots/quality-tasks-query-recovery-1280-flow-search.png",
+      "screenshots/quality-tasks-query-recovery-390-flow-search.png",
+      "screenshots/quality-tasks-query-recovery-1440-flow-detail.png",
+      "screenshots/quality-tasks-query-recovery-1280-flow-detail.png",
+      "screenshots/quality-tasks-query-recovery-390-flow-detail.png",
+      "screenshots/quality-tasks-query-recovery-1440-flow-return.png",
+      "screenshots/quality-tasks-query-recovery-1280-flow-return.png",
+      "screenshots/quality-tasks-query-recovery-390-flow-return.png"
+    ]
+  },
+  {
+    "route": "/sample/deliveries",
+    "id": "F05",
+    "result": "失败",
+    "reason": "三档按已有编号 SD-CXE849 查询并打开对应详情。点击页面内「返回列表」后关键词清空，显示恢复到未筛选范围。",
+    "defect_id": "Q1207-65",
+    "shots": [
+      "screenshots/sample-deliveries-query-recovery-1440-flow-search.png",
+      "screenshots/sample-deliveries-query-recovery-1280-flow-search.png",
+      "screenshots/sample-deliveries-query-recovery-390-flow-search.png",
+      "screenshots/sample-deliveries-query-recovery-1440-flow-detail.png",
+      "screenshots/sample-deliveries-query-recovery-1280-flow-detail.png",
+      "screenshots/sample-deliveries-query-recovery-390-flow-detail.png",
+      "screenshots/sample-deliveries-query-recovery-1440-flow-return.png",
+      "screenshots/sample-deliveries-query-recovery-1280-flow-return.png",
+      "screenshots/sample-deliveries-query-recovery-390-flow-return.png"
+    ]
+  },
+  {
+    "route": "/warehouse/inbound-plans",
+    "id": "F05",
+    "result": "失败",
+    "reason": "三档按已有编号 IP-PC-HR36RU 查询并打开对应详情。点击页面内「返回列表」后关键词清空，显示恢复到未筛选范围。",
+    "defect_id": "Q1207-65",
+    "shots": [
+      "screenshots/warehouse-inbound-plans-query-recovery-1440-flow-search.png",
+      "screenshots/warehouse-inbound-plans-query-recovery-1280-flow-search.png",
+      "screenshots/warehouse-inbound-plans-query-recovery-390-flow-search.png",
+      "screenshots/warehouse-inbound-plans-query-recovery-1440-flow-detail.png",
+      "screenshots/warehouse-inbound-plans-query-recovery-1280-flow-detail.png",
+      "screenshots/warehouse-inbound-plans-query-recovery-390-flow-detail.png",
+      "screenshots/warehouse-inbound-plans-query-recovery-1440-flow-return.png",
+      "screenshots/warehouse-inbound-plans-query-recovery-1280-flow-return.png",
+      "screenshots/warehouse-inbound-plans-query-recovery-390-flow-return.png"
+    ]
+  },
+  {
+    "route": "/warehouse/outbound-plans",
+    "id": "F05",
+    "result": "失败",
+    "reason": "三档按已有编号 OP-SP-DAEPEG 查询并打开对应详情。点击页面内「返回列表」后关键词清空，显示恢复到未筛选范围。",
+    "defect_id": "Q1207-65",
+    "shots": [
+      "screenshots/warehouse-outbound-plans-query-recovery-1440-flow-search.png",
+      "screenshots/warehouse-outbound-plans-query-recovery-1280-flow-search.png",
+      "screenshots/warehouse-outbound-plans-query-recovery-390-flow-search.png",
+      "screenshots/warehouse-outbound-plans-query-recovery-1440-flow-detail.png",
+      "screenshots/warehouse-outbound-plans-query-recovery-1280-flow-detail.png",
+      "screenshots/warehouse-outbound-plans-query-recovery-390-flow-detail.png",
+      "screenshots/warehouse-outbound-plans-query-recovery-1440-flow-return.png",
+      "screenshots/warehouse-outbound-plans-query-recovery-1280-flow-return.png",
+      "screenshots/warehouse-outbound-plans-query-recovery-390-flow-return.png"
+    ]
+  },
+  {
+    "route": "/finance/receipts",
+    "id": "A05",
+    "result": "失败",
+    "reason": "正常读取时不存在的关键词结果为 0 条。三档模拟该列表读取失败后，搜索框保留新关键词，表格仍显示上一次成功返回的 BR-MWYV53。页面稳定后无旧数据提示和重试入口。",
+    "defect_id": "Q1207-01",
+    "shots": [
+      "screenshots/finance-receipts-query-recovery-1440-failed.png",
+      "screenshots/finance-receipts-query-recovery-1280-failed.png",
+      "screenshots/finance-receipts-query-recovery-390-failed.png",
+      "screenshots/finance-receipts-query-recovery-1440-empty.png",
+      "screenshots/finance-receipts-query-recovery-1280-empty.png",
+      "screenshots/finance-receipts-query-recovery-390-empty.png",
+      "screenshots/finance-receipts-query-recovery-1440-restored.png",
+      "screenshots/finance-receipts-query-recovery-1280-restored.png",
+      "screenshots/finance-receipts-query-recovery-390-restored.png"
+    ]
+  },
+  {
+    "route": "/finance/fees",
+    "id": "A05",
+    "result": "失败",
+    "reason": "正常读取时不存在的关键词结果为 0 条。三档模拟该列表读取失败后，搜索框保留新关键词，表格仍显示上一次成功返回的 QA261112-FEE01。页面稳定后无旧数据提示和重试入口。",
+    "defect_id": "Q1207-01",
+    "shots": [
+      "screenshots/finance-fees-query-recovery-1440-failed.png",
+      "screenshots/finance-fees-query-recovery-1280-failed.png",
+      "screenshots/finance-fees-query-recovery-390-failed.png",
+      "screenshots/finance-fees-query-recovery-1440-empty.png",
+      "screenshots/finance-fees-query-recovery-1280-empty.png",
+      "screenshots/finance-fees-query-recovery-390-empty.png",
+      "screenshots/finance-fees-query-recovery-1440-restored.png",
+      "screenshots/finance-fees-query-recovery-1280-restored.png",
+      "screenshots/finance-fees-query-recovery-390-restored.png"
+    ]
+  },
+  {
+    "route": "/finance/tax",
+    "id": "A05",
+    "result": "失败",
+    "reason": "正常读取时不存在的关键词结果为 0 条。三档模拟该列表读取失败后，搜索框保留新关键词，表格仍显示上一次成功返回的 VD-DZAUMQ。页面稳定后无旧数据提示和重试入口。",
+    "defect_id": "Q1207-01",
+    "shots": [
+      "screenshots/finance-tax-query-recovery-1440-failed.png",
+      "screenshots/finance-tax-query-recovery-1280-failed.png",
+      "screenshots/finance-tax-query-recovery-390-failed.png",
+      "screenshots/finance-tax-query-recovery-1440-empty.png",
+      "screenshots/finance-tax-query-recovery-1280-empty.png",
+      "screenshots/finance-tax-query-recovery-390-empty.png",
+      "screenshots/finance-tax-query-recovery-1440-restored.png",
+      "screenshots/finance-tax-query-recovery-1280-restored.png",
+      "screenshots/finance-tax-query-recovery-390-restored.png"
+    ]
+  },
+  {
+    "route": "/finance/misc",
+    "id": "A05",
+    "result": "失败",
+    "reason": "正常读取时不存在的关键词结果为 0 条。三档模拟该列表读取失败后，搜索框保留新关键词，表格仍显示上一次成功返回的 QA261112-MISC01。页面稳定后无旧数据提示和重试入口。",
+    "defect_id": "Q1207-01",
+    "shots": [
+      "screenshots/finance-misc-query-recovery-1440-failed.png",
+      "screenshots/finance-misc-query-recovery-1280-failed.png",
+      "screenshots/finance-misc-query-recovery-390-failed.png",
+      "screenshots/finance-misc-query-recovery-1440-empty.png",
+      "screenshots/finance-misc-query-recovery-1280-empty.png",
+      "screenshots/finance-misc-query-recovery-390-empty.png",
+      "screenshots/finance-misc-query-recovery-1440-restored.png",
+      "screenshots/finance-misc-query-recovery-1280-restored.png",
+      "screenshots/finance-misc-query-recovery-390-restored.png"
+    ]
+  },
+  {
+    "route": "/finance/settlement",
+    "id": "A05",
+    "result": "失败",
+    "reason": "正常读取时不存在的关键词结果为 0 条。三档模拟该列表读取失败后，搜索框保留新关键词，表格仍显示上一次成功返回的 FS-PT3G9T。页面稳定后无旧数据提示和重试入口。",
+    "defect_id": "Q1207-01",
+    "shots": [
+      "screenshots/finance-settlement-query-recovery-1440-failed.png",
+      "screenshots/finance-settlement-query-recovery-1280-failed.png",
+      "screenshots/finance-settlement-query-recovery-390-failed.png",
+      "screenshots/finance-settlement-query-recovery-1440-empty.png",
+      "screenshots/finance-settlement-query-recovery-1280-empty.png",
+      "screenshots/finance-settlement-query-recovery-390-empty.png",
+      "screenshots/finance-settlement-query-recovery-1440-restored.png",
+      "screenshots/finance-settlement-query-recovery-1280-restored.png",
+      "screenshots/finance-settlement-query-recovery-390-restored.png"
+    ]
+  },
+  {
+    "route": "/finance/reimbursements",
+    "id": "A05",
+    "result": "失败",
+    "reason": "正常读取时不存在的关键词结果为 0 条。三档模拟该列表读取失败后，搜索框保留新关键词，表格仍显示上一次成功返回的 QA261112-RB01。页面稳定后无旧数据提示和重试入口。",
+    "defect_id": "Q1207-01",
+    "shots": [
+      "screenshots/finance-reimbursements-query-recovery-1440-failed.png",
+      "screenshots/finance-reimbursements-query-recovery-1280-failed.png",
+      "screenshots/finance-reimbursements-query-recovery-390-failed.png",
+      "screenshots/finance-reimbursements-query-recovery-1440-empty.png",
+      "screenshots/finance-reimbursements-query-recovery-1280-empty.png",
+      "screenshots/finance-reimbursements-query-recovery-390-empty.png",
+      "screenshots/finance-reimbursements-query-recovery-1440-restored.png",
+      "screenshots/finance-reimbursements-query-recovery-1280-restored.png",
+      "screenshots/finance-reimbursements-query-recovery-390-restored.png"
+    ]
+  },
+  {
+    "route": "/finance/port-data",
+    "id": "A05",
+    "result": "失败",
+    "reason": "正常读取时不存在的关键词结果为 0 条。三档模拟该列表读取失败后，搜索框保留新关键词，表格仍显示上一次成功返回的 QA261112-CD01。页面稳定后无旧数据提示和重试入口。",
+    "defect_id": "Q1207-01",
+    "shots": [
+      "screenshots/finance-port-data-query-recovery-1440-failed.png",
+      "screenshots/finance-port-data-query-recovery-1280-failed.png",
+      "screenshots/finance-port-data-query-recovery-390-failed.png",
+      "screenshots/finance-port-data-query-recovery-1440-empty.png",
+      "screenshots/finance-port-data-query-recovery-1280-empty.png",
+      "screenshots/finance-port-data-query-recovery-390-empty.png",
+      "screenshots/finance-port-data-query-recovery-1440-restored.png",
+      "screenshots/finance-port-data-query-recovery-1280-restored.png",
+      "screenshots/finance-port-data-query-recovery-390-restored.png"
+    ]
+  }
+]

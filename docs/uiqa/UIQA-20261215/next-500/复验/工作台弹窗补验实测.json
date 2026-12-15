@@ -1,0 +1,629 @@
+[
+  {
+    "route": "/",
+    "key": "scheduleEdit",
+    "name": "编辑日程",
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-CkjO3ahq.js",
+    "initial": {
+      "modal": true,
+      "title": "编辑日程",
+      "fields": [
+        [
+          "标题",
+          "QA261112 测试日程"
+        ],
+        [
+          "开始",
+          "2026-11-12T19:00"
+        ],
+        [
+          "结束",
+          "2026-11-12T19:30"
+        ],
+        [
+          "备注",
+          "QA261112"
+        ]
+      ],
+      "focus": {
+        "inside": true,
+        "name": "Close",
+        "tag": "BUTTON",
+        "outline": "rgba(0, 0, 0, 0.45) none 0px",
+        "shadow": "none"
+      },
+      "mask": true,
+      "bodyOverflow": "auto hidden"
+    },
+    "openShot": "screenshots/dashboard-schedule-edit-1440-opened.png",
+    "changed": {
+      "modal": true,
+      "title": "编辑日程",
+      "fields": [
+        [
+          "标题",
+          "UIQA 未保存既有日程"
+        ],
+        [
+          "开始",
+          "2026-11-12T19:00"
+        ],
+        [
+          "结束",
+          "2026-11-12T19:30"
+        ],
+        [
+          "备注",
+          "QA261112"
+        ]
+      ],
+      "focus": {
+        "inside": true,
+        "name": "标题",
+        "tag": "INPUT",
+        "outline": "rgba(154, 91, 22, 0.18) solid 2px",
+        "shadow": "none"
+      },
+      "mask": true,
+      "bodyOverflow": "auto hidden"
+    },
+    "cancel": {
+      "modal": false,
+      "fields": [],
+      "focus": {
+        "inside": false,
+        "name": "QA261112 测试日程",
+        "tag": "BUTTON",
+        "outline": "rgb(32, 36, 44) none 3px",
+        "shadow": "none"
+      },
+      "mask": false,
+      "bodyOverflow": "visible"
+    },
+    "closedShot": "screenshots/dashboard-schedule-edit-1440-closed.png",
+    "reopened": {
+      "modal": true,
+      "title": "编辑日程",
+      "fields": [
+        [
+          "标题",
+          "QA261112 测试日程"
+        ],
+        [
+          "开始",
+          "2026-11-12T19:00"
+        ],
+        [
+          "结束",
+          "2026-11-12T19:30"
+        ],
+        [
+          "备注",
+          "QA261112"
+        ]
+      ],
+      "focus": {
+        "inside": true,
+        "name": "Close",
+        "tag": "BUTTON",
+        "outline": "rgba(0, 0, 0, 0.45) none 0px",
+        "shadow": "none"
+      },
+      "mask": true,
+      "bodyOverflow": "auto hidden"
+    },
+    "reopenShot": "screenshots/dashboard-schedule-edit-1440-reopened.png",
+    "escaped": {
+      "modal": false,
+      "fields": [],
+      "focus": {
+        "inside": false,
+        "name": "QA261112 测试日程",
+        "tag": "BUTTON",
+        "outline": "color(srgb 0.192157 0.356863 0.839216 / 0.16) solid 2px",
+        "shadow": "none"
+      },
+      "mask": false,
+      "bodyOverflow": "visible"
+    },
+    "other": {
+      "modal": true,
+      "title": "编辑日程",
+      "fields": [
+        [
+          "标题",
+          "测试日程"
+        ],
+        [
+          "开始",
+          "2026-11-13T12:00"
+        ],
+        [
+          "结束",
+          "2026-11-13T13:00"
+        ],
+        [
+          "备注",
+          ""
+        ]
+      ],
+      "focus": {
+        "inside": true,
+        "name": "Close",
+        "tag": "BUTTON",
+        "outline": "rgba(0, 0, 0, 0.45) none 0px",
+        "shadow": "none"
+      },
+      "mask": true,
+      "bodyOverflow": "auto hidden"
+    },
+    "otherShot": "screenshots/dashboard-schedule-edit-1440-other.png",
+    "x": {
+      "modal": false,
+      "fields": [],
+      "focus": {
+        "inside": false,
+        "name": "测试日程",
+        "tag": "BUTTON",
+        "outline": "rgb(32, 36, 44) none 3px",
+        "shadow": "none"
+      },
+      "mask": false,
+      "bodyOverflow": "visible"
+    },
+    "newAfterEdit": {
+      "modal": true,
+      "title": "新增日程",
+      "fields": [
+        [
+          "标题",
+          ""
+        ],
+        [
+          "开始",
+          "2026-12-15T18:00"
+        ],
+        [
+          "结束",
+          "2026-12-15T19:00"
+        ],
+        [
+          "备注",
+          ""
+        ]
+      ],
+      "focus": {
+        "inside": true,
+        "name": "新增日程\n标题\n开始\n结束\n备注\n取消\n新增日程",
+        "tag": "DIV",
+        "outline": "rgba(0, 0, 0, 0.88) none 3px",
+        "shadow": "none"
+      },
+      "mask": true,
+      "bodyOverflow": "auto hidden"
+    },
+    "newShot": "screenshots/dashboard-schedule-edit-1440-new.png"
+  },
+  {
+    "route": "/",
+    "key": "scheduleEdit",
+    "name": "编辑日程",
+    "view": [
+      1280,
+      720
+    ],
+    "build": "index-CkjO3ahq.js",
+    "initial": {
+      "modal": true,
+      "title": "编辑日程",
+      "fields": [
+        [
+          "标题",
+          "QA261112 测试日程"
+        ],
+        [
+          "开始",
+          "2026-11-12T19:00"
+        ],
+        [
+          "结束",
+          "2026-11-12T19:30"
+        ],
+        [
+          "备注",
+          "QA261112"
+        ]
+      ],
+      "focus": {
+        "inside": true,
+        "name": "Close",
+        "tag": "BUTTON",
+        "outline": "rgba(0, 0, 0, 0.45) none 0px",
+        "shadow": "none"
+      },
+      "mask": true,
+      "bodyOverflow": "auto hidden"
+    },
+    "openShot": "screenshots/dashboard-schedule-edit-1280-opened.png",
+    "changed": {
+      "modal": true,
+      "title": "编辑日程",
+      "fields": [
+        [
+          "标题",
+          "UIQA 未保存既有日程"
+        ],
+        [
+          "开始",
+          "2026-11-12T19:00"
+        ],
+        [
+          "结束",
+          "2026-11-12T19:30"
+        ],
+        [
+          "备注",
+          "QA261112"
+        ]
+      ],
+      "focus": {
+        "inside": true,
+        "name": "标题",
+        "tag": "INPUT",
+        "outline": "rgba(154, 91, 22, 0.18) solid 2px",
+        "shadow": "none"
+      },
+      "mask": true,
+      "bodyOverflow": "auto hidden"
+    },
+    "cancel": {
+      "modal": false,
+      "fields": [],
+      "focus": {
+        "inside": false,
+        "name": "QA261112 测试日程",
+        "tag": "BUTTON",
+        "outline": "rgb(32, 36, 44) none 3px",
+        "shadow": "none"
+      },
+      "mask": false,
+      "bodyOverflow": "visible"
+    },
+    "closedShot": "screenshots/dashboard-schedule-edit-1280-closed.png",
+    "reopened": {
+      "modal": true,
+      "title": "编辑日程",
+      "fields": [
+        [
+          "标题",
+          "QA261112 测试日程"
+        ],
+        [
+          "开始",
+          "2026-11-12T19:00"
+        ],
+        [
+          "结束",
+          "2026-11-12T19:30"
+        ],
+        [
+          "备注",
+          "QA261112"
+        ]
+      ],
+      "focus": {
+        "inside": true,
+        "name": "Close",
+        "tag": "BUTTON",
+        "outline": "rgba(0, 0, 0, 0.45) none 0px",
+        "shadow": "none"
+      },
+      "mask": true,
+      "bodyOverflow": "auto hidden"
+    },
+    "reopenShot": "screenshots/dashboard-schedule-edit-1280-reopened.png",
+    "escaped": {
+      "modal": false,
+      "fields": [],
+      "focus": {
+        "inside": false,
+        "name": "QA261112 测试日程",
+        "tag": "BUTTON",
+        "outline": "color(srgb 0.192157 0.356863 0.839216 / 0.16) solid 2px",
+        "shadow": "none"
+      },
+      "mask": false,
+      "bodyOverflow": "visible"
+    },
+    "other": {
+      "modal": true,
+      "title": "编辑日程",
+      "fields": [
+        [
+          "标题",
+          "测试日程"
+        ],
+        [
+          "开始",
+          "2026-11-13T12:00"
+        ],
+        [
+          "结束",
+          "2026-11-13T13:00"
+        ],
+        [
+          "备注",
+          ""
+        ]
+      ],
+      "focus": {
+        "inside": true,
+        "name": "Close",
+        "tag": "BUTTON",
+        "outline": "rgba(0, 0, 0, 0.45) none 0px",
+        "shadow": "none"
+      },
+      "mask": true,
+      "bodyOverflow": "auto hidden"
+    },
+    "otherShot": "screenshots/dashboard-schedule-edit-1280-other.png",
+    "x": {
+      "modal": false,
+      "fields": [],
+      "focus": {
+        "inside": false,
+        "name": "测试日程",
+        "tag": "BUTTON",
+        "outline": "rgb(32, 36, 44) none 3px",
+        "shadow": "none"
+      },
+      "mask": false,
+      "bodyOverflow": "visible"
+    },
+    "newAfterEdit": {
+      "modal": true,
+      "title": "新增日程",
+      "fields": [
+        [
+          "标题",
+          ""
+        ],
+        [
+          "开始",
+          "2026-12-15T18:00"
+        ],
+        [
+          "结束",
+          "2026-12-15T19:00"
+        ],
+        [
+          "备注",
+          ""
+        ]
+      ],
+      "focus": {
+        "inside": true,
+        "name": "新增日程\n标题\n开始\n结束\n备注\n取消\n新增日程",
+        "tag": "DIV",
+        "outline": "rgba(0, 0, 0, 0.88) none 3px",
+        "shadow": "none"
+      },
+      "mask": true,
+      "bodyOverflow": "auto hidden"
+    },
+    "newShot": "screenshots/dashboard-schedule-edit-1280-new.png"
+  },
+  {
+    "route": "/",
+    "key": "scheduleEdit",
+    "name": "编辑日程",
+    "view": [
+      390,
+      844
+    ],
+    "build": "index-CkjO3ahq.js",
+    "initial": {
+      "modal": true,
+      "title": "编辑日程",
+      "fields": [
+        [
+          "标题",
+          "QA261112 测试日程"
+        ],
+        [
+          "开始",
+          "2026-11-12T19:00"
+        ],
+        [
+          "结束",
+          "2026-11-12T19:30"
+        ],
+        [
+          "备注",
+          "QA261112"
+        ]
+      ],
+      "focus": {
+        "inside": true,
+        "name": "Close",
+        "tag": "BUTTON",
+        "outline": "rgba(0, 0, 0, 0.45) none 0px",
+        "shadow": "none"
+      },
+      "mask": true,
+      "bodyOverflow": "auto hidden"
+    },
+    "openShot": "screenshots/dashboard-schedule-edit-390-opened.png",
+    "changed": {
+      "modal": true,
+      "title": "编辑日程",
+      "fields": [
+        [
+          "标题",
+          "UIQA 未保存既有日程"
+        ],
+        [
+          "开始",
+          "2026-11-12T19:00"
+        ],
+        [
+          "结束",
+          "2026-11-12T19:30"
+        ],
+        [
+          "备注",
+          "QA261112"
+        ]
+      ],
+      "focus": {
+        "inside": true,
+        "name": "标题",
+        "tag": "INPUT",
+        "outline": "rgba(154, 91, 22, 0.18) solid 2px",
+        "shadow": "none"
+      },
+      "mask": true,
+      "bodyOverflow": "auto hidden"
+    },
+    "cancel": {
+      "modal": false,
+      "fields": [],
+      "focus": {
+        "inside": false,
+        "name": "QA261112 测试日程",
+        "tag": "BUTTON",
+        "outline": "rgb(32, 36, 44) none 3px",
+        "shadow": "none"
+      },
+      "mask": false,
+      "bodyOverflow": "visible"
+    },
+    "closedShot": "screenshots/dashboard-schedule-edit-390-closed.png",
+    "reopened": {
+      "modal": true,
+      "title": "编辑日程",
+      "fields": [
+        [
+          "标题",
+          "QA261112 测试日程"
+        ],
+        [
+          "开始",
+          "2026-11-12T19:00"
+        ],
+        [
+          "结束",
+          "2026-11-12T19:30"
+        ],
+        [
+          "备注",
+          "QA261112"
+        ]
+      ],
+      "focus": {
+        "inside": true,
+        "name": "Close",
+        "tag": "BUTTON",
+        "outline": "rgba(0, 0, 0, 0.45) none 0px",
+        "shadow": "none"
+      },
+      "mask": true,
+      "bodyOverflow": "auto hidden"
+    },
+    "reopenShot": "screenshots/dashboard-schedule-edit-390-reopened.png",
+    "escaped": {
+      "modal": false,
+      "fields": [],
+      "focus": {
+        "inside": false,
+        "name": "QA261112 测试日程",
+        "tag": "BUTTON",
+        "outline": "color(srgb 0.192157 0.356863 0.839216 / 0.16) solid 2px",
+        "shadow": "none"
+      },
+      "mask": false,
+      "bodyOverflow": "visible"
+    },
+    "other": {
+      "modal": true,
+      "title": "编辑日程",
+      "fields": [
+        [
+          "标题",
+          "测试日程"
+        ],
+        [
+          "开始",
+          "2026-11-13T12:00"
+        ],
+        [
+          "结束",
+          "2026-11-13T13:00"
+        ],
+        [
+          "备注",
+          ""
+        ]
+      ],
+      "focus": {
+        "inside": true,
+        "name": "Close",
+        "tag": "BUTTON",
+        "outline": "rgba(0, 0, 0, 0.45) none 0px",
+        "shadow": "none"
+      },
+      "mask": true,
+      "bodyOverflow": "auto hidden"
+    },
+    "otherShot": "screenshots/dashboard-schedule-edit-390-other.png",
+    "x": {
+      "modal": false,
+      "fields": [],
+      "focus": {
+        "inside": false,
+        "name": "测试日程",
+        "tag": "BUTTON",
+        "outline": "rgb(32, 36, 44) none 3px",
+        "shadow": "none"
+      },
+      "mask": false,
+      "bodyOverflow": "visible"
+    },
+    "newAfterEdit": {
+      "modal": true,
+      "title": "新增日程",
+      "fields": [
+        [
+          "标题",
+          ""
+        ],
+        [
+          "开始",
+          "2026-12-15T18:00"
+        ],
+        [
+          "结束",
+          "2026-12-15T19:00"
+        ],
+        [
+          "备注",
+          ""
+        ]
+      ],
+      "focus": {
+        "inside": true,
+        "name": "新增日程\n标题\n开始\n结束\n备注\n取消\n新增日程",
+        "tag": "DIV",
+        "outline": "rgba(0, 0, 0, 0.88) none 3px",
+        "shadow": "none"
+      },
+      "mask": true,
+      "bodyOverflow": "auto hidden"
+    },
+    "newShot": "screenshots/dashboard-schedule-edit-390-new.png"
+  }
+]
