@@ -7,6 +7,7 @@ import {
   updatePurchaseContract,
   type PurchaseContract,
 } from '@/api'
+import { focusFormField } from '@/shared/ui/fieldValidation'
 import { showError, showWarningDialog } from '@/shared/errors'
 import { t } from '@/app/appI18n'
 import { usePendingSelection } from '@/shared/hooks/usePendingSelection'
@@ -41,6 +42,7 @@ export function usePurchaseContractFormModal({ contract, options, setMessage, on
   const [modalOpen, setModalOpen] = useState(false)
   const [mode, setMode] = useState<'manual' | 'generate'>('manual')
   const [submitting, setSubmitting] = useState(false)
+  const [missingSupplier, setMissingSupplier] = useState(false)
   const [productDrawerOpen, setProductDrawerOpen] = useState(false)
   const [productSearch, setProductSearch] = useState('')
   const pendingProducts = usePendingSelection(options.products)
@@ -179,7 +181,8 @@ export function usePurchaseContractFormModal({ contract, options, setMessage, on
   async function submitContractForm(event?: FormEvent<HTMLFormElement>) {
     event?.preventDefault()
     if (!form.supplier_name.trim()) {
-      showWarningDialog(t('purchase.contract.validation.supplierRequired'))
+      setMissingSupplier(true)
+      focusFormField('purchase-contract-supplier-name')
       return
     }
     if (!form.payment_terms.trim()) {
@@ -268,6 +271,7 @@ export function usePurchaseContractFormModal({ contract, options, setMessage, on
   }
 
   function openCreate() {
+    setMissingSupplier(false)
     setEditingContractId(null)
     setMode('manual')
     setForm(initialPurchaseContractForm())
@@ -286,6 +290,7 @@ export function usePurchaseContractFormModal({ contract, options, setMessage, on
   }
 
   function openEdit() {
+    setMissingSupplier(false)
     if (!contract) return
     setEditingContractId(contract.id)
     setMode('manual')
@@ -311,6 +316,8 @@ export function usePurchaseContractFormModal({ contract, options, setMessage, on
     setForm,
     setGenerateForm,
     submitting,
+    supplierError: missingSupplier && !form.supplier_name.trim()
+      ? t('common.fieldRequired', { field: t('purchase.contract.field.factoryName') }) : undefined,
     productDrawerOpen,
     productSearch,
     setProductSearch,

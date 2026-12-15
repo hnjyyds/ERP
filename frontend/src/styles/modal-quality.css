@@ -474,6 +474,11 @@
   font-weight: 800;
 }
 
+.form-required-mark:empty::before {
+  content: " *";
+  white-space: pre;
+}
+
 .form-field-error {
   color: var(--erp-danger);
   font-size: 12px;
@@ -568,7 +573,10 @@
 
 .entity-modal-form .ant-input-status-error,
 .entity-modal-form .ant-select-status-error .ant-select-selector,
-.entity-modal-form textarea.ant-input-status-error {
+.ant-modal :is(input, textarea, button)[aria-invalid="true"]:not(.ant-select-input):not(.ant-input-number-input),
+.ant-modal .ant-input-number:has(input[aria-invalid="true"]),
+.ant-modal .ant-select.ant-select-status-error,
+.ant-modal .ant-select:has(input[aria-invalid="true"]) {
   border-color: var(--erp-danger) !important;
   box-shadow: 0 0 0 2px color-mix(in srgb, var(--erp-danger) 12%, transparent) !important;
 }

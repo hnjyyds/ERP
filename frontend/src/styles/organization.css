@@ -97,6 +97,11 @@
   outline: none;
 }
 
+.organization-search input::placeholder {
+  color: var(--erp-text-secondary, #515b69);
+  opacity: 1;
+}
+
 .organization-toolbar .inline-submit,
 .organization-password-reveal .inline-submit,
 .organization-page .secondary-inline,

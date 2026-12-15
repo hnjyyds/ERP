@@ -1,5 +1,5 @@
 import { Input, Modal } from 'antd'
-import type { FormEvent } from 'react'
+import { useEffect, useRef, type FormEvent } from 'react'
 
 import { t } from '@/app/appI18n'
 import { FormSelect, RemoteSelect } from '@/shared/ui'
@@ -33,6 +33,15 @@ export function SampleRecordFormModal({
 }: Props) {
   const { fetchCustomers, fetchProducts, fetchSuppliers, getCustomer, getProduct, getSupplier } =
     useSampleFormOptions()
+  const unitBeforeProduct = useRef<string | null>(null)
+  const unitManuallyEdited = useRef(false)
+
+  useEffect(() => {
+    if (!open) {
+      unitBeforeProduct.current = null
+      unitManuallyEdited.current = false
+    }
+  }, [open])
 
   function applyCustomer(customerId: string) {
     if (!customerId) {
@@ -49,18 +58,22 @@ export function SampleRecordFormModal({
   }
 
   function applyProduct(productId: string) {
-    if (!productId) {
-      onFormChange({ ...form, product_id: '', product_code: '', product_name: '' })
-      return
+    const product = productId ? getProduct(productId) : undefined
+    const productUnit = product?.unit?.trim()
+    let unit = form.unit
+    if (productUnit && !unitManuallyEdited.current) {
+      unitBeforeProduct.current ??= form.unit
+      unit = productUnit
+    } else if (unitBeforeProduct.current !== null) {
+      unit = unitBeforeProduct.current
+      unitBeforeProduct.current = null
     }
-    const product = getProduct(productId)
     onFormChange({
       ...form,
       product_id: productId,
       product_code: product?.code ?? '',
-      product_name: product?.cn_name || product?.en_name || form.product_name,
-      // 切换商品时按商品资料带出单位；用户仍可手动改写。
-      unit: product?.unit?.trim() || form.unit,
+      product_name: product?.cn_name || product?.en_name || '',
+      unit,
     })
   }
 
@@ -233,7 +246,11 @@ export function SampleRecordFormModal({
           {t('sample.record.field.unit')}
           <Input
             value={form.unit}
-            onChange={(event) => onFormChange({ ...form, unit: event.target.value })}
+            onChange={(event) => {
+              unitManuallyEdited.current = true
+              unitBeforeProduct.current = null
+              onFormChange({ ...form, unit: event.target.value })
+            }}
           />
         </label>
         <label htmlFor="sample-record-source-type">

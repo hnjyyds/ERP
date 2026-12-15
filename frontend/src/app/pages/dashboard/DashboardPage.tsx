@@ -32,6 +32,8 @@ import {
 import { Metric, UserAvatar, defaultAvatarPreset } from '@/shared/ui'
 import { showError } from '@/shared/errors'
 import { t } from '@/app/appI18n'
+import { FieldFeedback, RequiredMark } from '@/shared/ui/FieldFeedback'
+import { focusFormField, invalidFieldProps } from '@/shared/ui/fieldValidation'
 import { canCreateAnnouncement } from '@/app/pages/appHelpers'
 import {
   dashboardScheduleFormFromEvent,
@@ -39,7 +41,7 @@ import {
   initialDashboardAnnouncementForm,
   initialDashboardScheduleForm,
   initialDashboardTodoForm,
-  parseDateTimeLocal,
+  scheduleFieldErrors,
   sortTodosByUrgency,
   todoDueState,
   type DashboardAnnouncementFormState,
@@ -73,6 +75,7 @@ export function DashboardPage({
   onRefresh: () => Promise<void>
 }) {
   const isSuperAdmin = currentUser.permissions.includes('system:super_admin')
+  const [scheduleValidationShown, setScheduleValidationShown] = useState(false)
   const [scheduleForm, setScheduleForm] = useState<DashboardScheduleFormState>(() =>
     initialDashboardScheduleForm(),
   )
@@ -167,12 +170,16 @@ export function DashboardPage({
   }
 
   function openScheduleModal() {
+    setScheduleValidationShown(false)
     setEditingScheduleId(null)
     setScheduleForm(initialDashboardScheduleForm())
     setCreateModal('schedule')
   }
 
+  const scheduleErrors = scheduleValidationShown ? scheduleFieldErrors(scheduleForm) : undefined
+
   function openScheduleEdit(schedule: ScheduleEvent) {
+    setScheduleValidationShown(false)
     setEditingScheduleId(schedule.id)
     setScheduleForm(dashboardScheduleFormFromEvent(schedule))
     setSelectedSchedule(null)
@@ -224,20 +231,11 @@ export function DashboardPage({
 
   async function submitSchedule(event: FormEvent<HTMLFormElement>) {
     event.preventDefault()
-    if (!scheduleForm.title.trim() || !scheduleForm.starts_at || !scheduleForm.ends_at) {
-      setActionError(t('dashboard.scheduleRequired'))
-      return
-    }
-    const startsAt = parseDateTimeLocal(scheduleForm.starts_at)
-    const endsAt = parseDateTimeLocal(scheduleForm.ends_at)
-    if (
-      !startsAt ||
-      !endsAt ||
-      Number.isNaN(startsAt.getTime()) ||
-      Number.isNaN(endsAt.getTime()) ||
-      endsAt <= startsAt
-    ) {
-      setActionError(t('dashboard.scheduleTimeInvalid'))
+    const errors = scheduleFieldErrors(scheduleForm)
+    const invalid = (['title', 'starts_at', 'ends_at'] as const).find((field) => errors[field])
+    if (invalid) {
+      setScheduleValidationShown(true)
+      focusFormField(`dashboard-schedule-${invalid}`)
       return
     }
     const payload: ScheduleCreatePayload = {
@@ -582,17 +580,22 @@ export function DashboardPage({
       >
         <form className="dashboard-form modal-dashboard-form" onSubmit={submitSchedule}>
           <label>
-            <span>{t('dashboard.title')}</span>
+            <span>{t('dashboard.title')}<RequiredMark /></span>
             <input
+              {...invalidFieldProps('dashboard-schedule-title', scheduleErrors?.title)}
+              aria-required="true"
               aria-label={t('dashboard.title')}
               value={scheduleForm.title}
               onChange={(event) => setScheduleForm({ ...scheduleForm, title: event.target.value })}
             />
+            <FieldFeedback id="dashboard-schedule-title" error={scheduleErrors?.title} />
           </label>
           <div className="dashboard-form-row">
             <label>
-              <span>{t('dashboard.start')}</span>
+              <span>{t('dashboard.start')}<RequiredMark /></span>
               <input
+                {...invalidFieldProps('dashboard-schedule-starts_at', scheduleErrors?.starts_at)}
+                aria-required="true"
                 aria-label={t('dashboard.start')}
                 type="datetime-local"
                 value={scheduleForm.starts_at}
@@ -600,10 +603,13 @@ export function DashboardPage({
                   setScheduleForm({ ...scheduleForm, starts_at: event.target.value })
                 }
               />
+              <FieldFeedback id="dashboard-schedule-starts_at" error={scheduleErrors?.starts_at} />
             </label>
             <label>
-              <span>{t('dashboard.end')}</span>
+              <span>{t('dashboard.end')}<RequiredMark /></span>
               <input
+                {...invalidFieldProps('dashboard-schedule-ends_at', scheduleErrors?.ends_at)}
+                aria-required="true"
                 aria-label={t('dashboard.end')}
                 type="datetime-local"
                 value={scheduleForm.ends_at}
@@ -611,6 +617,7 @@ export function DashboardPage({
                   setScheduleForm({ ...scheduleForm, ends_at: event.target.value })
                 }
               />
+              <FieldFeedback id="dashboard-schedule-ends_at" error={scheduleErrors?.ends_at} />
             </label>
           </div>
           <label>

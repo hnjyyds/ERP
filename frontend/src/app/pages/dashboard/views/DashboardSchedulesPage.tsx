@@ -12,12 +12,14 @@ import {
 import { PanelTitle } from '@/shared/ui'
 import { showError } from '@/shared/errors'
 import { t } from '@/app/appI18n'
+import { FieldFeedback, RequiredMark } from '@/shared/ui/FieldFeedback'
+import { focusFormField, invalidFieldProps } from '@/shared/ui/fieldValidation'
 import { formatDateTime } from '@/app/pages/appHelpers'
 import {
   dashboardScheduleFormFromEvent,
   dateTimeLocalToIso,
   initialDashboardScheduleForm,
-  parseDateTimeLocal,
+  scheduleFieldErrors,
   type DashboardScheduleFormState,
 } from '../dashboardHelpers'
 import { DashboardScheduleTimeline } from './DashboardScheduleTimeline'
@@ -33,6 +35,7 @@ export function DashboardSchedulesPage({
 }) {
   const [selectedSchedule, setSelectedSchedule] = useState<ScheduleEvent | null>(null)
   const [editingSchedule, setEditingSchedule] = useState<ScheduleEvent | null>(null)
+  const [scheduleValidationShown, setScheduleValidationShown] = useState(false)
   const [editForm, setEditForm] = useState<DashboardScheduleFormState>(() =>
     initialDashboardScheduleForm(),
   )
@@ -78,7 +81,10 @@ export function DashboardSchedulesPage({
     })
   }
 
+  const scheduleErrors = scheduleValidationShown ? scheduleFieldErrors(editForm) : undefined
+
   function openScheduleEdit(schedule: ScheduleEvent) {
+    setScheduleValidationShown(false)
     setEditingSchedule(schedule)
     setEditForm(dashboardScheduleFormFromEvent(schedule))
     setSelectedSchedule(null)
@@ -87,20 +93,11 @@ export function DashboardSchedulesPage({
   async function submitScheduleEdit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault()
     if (!editingSchedule) return
-    if (!editForm.title.trim() || !editForm.starts_at || !editForm.ends_at) {
-      setActionError(t('dashboard.scheduleRequired'))
-      return
-    }
-    const startsAt = parseDateTimeLocal(editForm.starts_at)
-    const endsAt = parseDateTimeLocal(editForm.ends_at)
-    if (
-      !startsAt ||
-      !endsAt ||
-      Number.isNaN(startsAt.getTime()) ||
-      Number.isNaN(endsAt.getTime()) ||
-      endsAt <= startsAt
-    ) {
-      setActionError(t('dashboard.scheduleTimeInvalid'))
+    const errors = scheduleFieldErrors(editForm)
+    const invalid = (['title', 'starts_at', 'ends_at'] as const).find((field) => errors[field])
+    if (invalid) {
+      setScheduleValidationShown(true)
+      focusFormField(`workspace-schedule-${invalid}`)
       return
     }
     const payload: ScheduleCreatePayload = {
@@ -223,31 +220,40 @@ export function DashboardSchedulesPage({
       >
         <form className="dashboard-form modal-dashboard-form" onSubmit={submitScheduleEdit}>
           <label>
-            <span>{t('dashboard.title')}</span>
+            <span>{t('dashboard.title')}<RequiredMark /></span>
             <input
+              {...invalidFieldProps('workspace-schedule-title', scheduleErrors?.title)}
+              aria-required="true"
               aria-label={t('dashboard.title')}
               value={editForm.title}
               onChange={(event) => setEditForm({ ...editForm, title: event.target.value })}
             />
+            <FieldFeedback id="workspace-schedule-title" error={scheduleErrors?.title} />
           </label>
           <div className="dashboard-form-row">
             <label>
-              <span>{t('dashboard.start')}</span>
+              <span>{t('dashboard.start')}<RequiredMark /></span>
               <input
+                {...invalidFieldProps('workspace-schedule-starts_at', scheduleErrors?.starts_at)}
+                aria-required="true"
                 aria-label={t('dashboard.start')}
                 type="datetime-local"
                 value={editForm.starts_at}
                 onChange={(event) => setEditForm({ ...editForm, starts_at: event.target.value })}
               />
+              <FieldFeedback id="workspace-schedule-starts_at" error={scheduleErrors?.starts_at} />
             </label>
             <label>
-              <span>{t('dashboard.end')}</span>
+              <span>{t('dashboard.end')}<RequiredMark /></span>
               <input
+                {...invalidFieldProps('workspace-schedule-ends_at', scheduleErrors?.ends_at)}
+                aria-required="true"
                 aria-label={t('dashboard.end')}
                 type="datetime-local"
                 value={editForm.ends_at}
                 onChange={(event) => setEditForm({ ...editForm, ends_at: event.target.value })}
               />
+              <FieldFeedback id="workspace-schedule-ends_at" error={scheduleErrors?.ends_at} />
             </label>
           </div>
           <label>

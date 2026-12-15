@@ -218,34 +218,36 @@ export function SampleRequestsPage({ currentUser, detailId, onNavigate }: Props)
     })
   }
 
+  const quotationFields = useRef({ customer: false, product: false })
+
   function openCreateRequest() {
+    quotationFields.current = { customer: false, product: false }
     openRequestModal()
   }
 
   function applyQuotationToForm(quotationId: string) {
-    if (!quotationId) {
-      setForm({ ...form, quotation_id: '', quotation_no: '' })
-      return
+    const quotation = quotationId ? getQuotation(quotationId) : undefined
+    const firstLine = quotation?.lines[0]
+    const updateCustomer = quotationFields.current.customer || (!form.customer_id && !form.customer_name)
+    const updateProduct = quotationFields.current.product || (!form.product_id && !form.product_name)
+    quotationFields.current = {
+      customer: Boolean(quotation && updateCustomer),
+      product: Boolean(quotation && updateProduct),
     }
-    const quotation = getQuotation(quotationId)
-    if (!quotation) {
-      setForm({ ...form, quotation_id: quotationId })
-      return
-    }
-    const firstLine = quotation.lines[0]
     setForm({
       ...form,
-      quotation_id: quotation.id,
-      quotation_no: quotation.code,
-      customer_id: quotation.customer_id ?? '',
-      customer_name: quotation.customer_name,
-      product_id: firstLine?.product_id ?? '',
-      product_code: firstLine?.product_code ?? '',
-      product_name: firstLine?.product_name ?? '',
+      quotation_id: quotationId,
+      quotation_no: quotation?.code ?? '',
+      customer_id: updateCustomer ? quotation?.customer_id ?? '' : form.customer_id,
+      customer_name: updateCustomer ? quotation?.customer_name ?? '' : form.customer_name,
+      product_id: updateProduct ? firstLine?.product_id ?? '' : form.product_id,
+      product_code: updateProduct ? firstLine?.product_code ?? '' : form.product_code,
+      product_name: updateProduct ? firstLine?.product_name ?? '' : form.product_name,
     })
   }
 
   function applyCustomerToForm(customerId: string) {
+    quotationFields.current.customer = false
     if (!customerId) {
       setForm({ ...form, customer_id: '', customer_name: '' })
       return
@@ -259,6 +261,7 @@ export function SampleRequestsPage({ currentUser, detailId, onNavigate }: Props)
   }
 
   function applyProductToForm(productId: string) {
+    quotationFields.current.product = false
     if (!productId) {
       setForm({ ...form, product_id: '', product_code: '', product_name: '' })
       return

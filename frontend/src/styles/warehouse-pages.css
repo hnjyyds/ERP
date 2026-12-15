@@ -169,6 +169,12 @@ body .stocktake-manual-location input[type='checkbox'] {
   padding-inline: 0;
 }
 
+.stocktake-line-feedback {
+  grid-column: 1 / -1;
+  display: grid;
+  gap: 4px;
+}
+
 .stocktake-lines > .ant-btn {
   justify-self: start;
   width: auto;

@@ -56,6 +56,20 @@ export function parseDateTimeLocal(value: string, settings: AppSettings = getRun
   return new Date(utcMs)
 }
 
+export function scheduleFieldErrors(form: DashboardScheduleFormState) {
+  const startsAt = parseDateTimeLocal(form.starts_at)
+  const endsAt = parseDateTimeLocal(form.ends_at)
+  const invalidStart = !startsAt || Number.isNaN(startsAt.getTime())
+  const invalidEnd = !endsAt || Number.isNaN(endsAt.getTime())
+  return {
+    title: form.title.trim() ? undefined : t('dashboard.scheduleRequired'),
+    starts_at: invalidStart ? t('common.fieldRequired', { field: t('dashboard.start') }) : undefined,
+    ends_at: invalidEnd
+      ? t('common.fieldRequired', { field: t('dashboard.end') })
+      : startsAt && endsAt && endsAt <= startsAt ? t('dashboard.scheduleTimeInvalid') : undefined,
+  }
+}
+
 export function dateTimeLocalToIso(value: string, settings: AppSettings = getRuntimeSettings()) {
   return parseDateTimeLocal(value, settings)?.toISOString() ?? ''
 }

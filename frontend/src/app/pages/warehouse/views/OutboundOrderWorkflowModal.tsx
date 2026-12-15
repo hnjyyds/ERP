@@ -4,6 +4,8 @@ import { useCallback } from 'react'
 
 import { outboundOrderModeOptions } from '@/shared/formOptions'
 import { FormSelect, PanelTitle, RemoteSelect } from '@/shared/ui'
+import { FieldFeedback, RequiredMark } from '@/shared/ui/FieldFeedback'
+import { invalidFieldProps } from '@/shared/ui/fieldValidation'
 import { fetchLocationSelectOptions, fetchWarehouseSelectOptions } from '@/shared/entityOptions'
 import { ApprovalAssigneeSelect } from '@/app/components/ApprovalAssigneeSelect'
 import { t } from '@/app/appI18n'
@@ -149,15 +151,17 @@ export function OutboundOrderWorkflowModal({
           </div>
           <p className="field-hint">{t('warehouse.common.locationSelectionHint')}</p>
           <label htmlFor="outbound-order-operator">
-            {t('warehouse.outboundOrder.field.operator')}
+            <span>{t('warehouse.outboundOrder.field.operator')}<RequiredMark /></span>
             <Input
-              id="outbound-order-operator"
+              {...invalidFieldProps('outbound-order-operator', workflow.operatorError)}
               required
+              onInvalid={() => workflow.setOperatorValidationShown(true)}
               value={workflow.form.operator_name}
               onChange={(event) =>
                 workflow.setForm({ ...workflow.form, operator_name: event.target.value })
               }
             />
+            <FieldFeedback id="outbound-order-operator" error={workflow.operatorError} />
           </label>
           <label htmlFor="outbound-exception-reason">
             {t('warehouse.outboundOrder.field.exceptionReason')}

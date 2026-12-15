@@ -1,6 +1,8 @@
 import { Button, Input, Modal, Select, Table } from 'antd'
 import { Plus, UserPlus } from 'lucide-react'
 import type { FormEvent } from 'react'
+import { FieldFeedback, RequiredMark } from '@/shared/ui/FieldFeedback'
+import { invalidFieldProps } from '@/shared/ui/fieldValidation'
 
 import type { AssignableUser, Customer } from '@/api'
 import { t } from '@/app/appI18n'
@@ -26,6 +28,7 @@ type ExportContractFormModalProps = {
   loadingAssignableUsers: boolean
   loadingProducts: boolean
   submitting: boolean
+  linesError?: string
   onClose: () => void
   onSubmit: (event: FormEvent<HTMLFormElement>) => void
   onCustomerSearch: (query: string) => void
@@ -51,6 +54,7 @@ export function ExportContractFormModal({
   loadingAssignableUsers,
   loadingProducts,
   submitting,
+  linesError,
   onClose,
   onSubmit,
   onCustomerSearch,
@@ -62,6 +66,7 @@ export function ExportContractFormModal({
 }: ExportContractFormModalProps) {
   return (
         <Modal
+          destroyOnHidden
           centered
           footer={null}
           open={open}
@@ -217,13 +222,14 @@ export function ExportContractFormModal({
             </div>
             <div className="contract-line-toolbar">
               <div>
-                <div className="form-divider">{t('sales.contract.form.linesTitle')}</div>
+                <div className="form-divider">{t('sales.contract.form.linesTitle')}<RequiredMark /></div>
                 <p>{t('sales.contract.form.linesHint', { count: form.lines.length })}</p>
               </div>
-              <Button icon={<Plus size={16} />} loading={loadingProducts} onClick={openProductDrawer}>
+              <Button {...invalidFieldProps('export-contract-add-products', linesError)} icon={<Plus size={16} />} loading={loadingProducts} onClick={openProductDrawer}>
                 {t('sales.contract.form.addProducts')}
               </Button>
             </div>
+            <FieldFeedback id="export-contract-add-products" error={linesError} />
             <Table<ExportContractLineFormState>
               className="contract-lines-table"
               dataSource={form.lines}

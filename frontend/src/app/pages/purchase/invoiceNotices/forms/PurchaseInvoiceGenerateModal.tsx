@@ -31,6 +31,7 @@ export function PurchaseInvoiceGenerateModal({ model }: Props) {
 
   return (
     <Modal
+      destroyOnHidden
       centered
       footer={null}
       open={invoiceModalOpen}

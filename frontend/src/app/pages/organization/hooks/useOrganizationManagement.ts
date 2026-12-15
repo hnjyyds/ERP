@@ -38,6 +38,7 @@ import { showError } from '@/shared/errors'
 import { defaultAvatarPreset } from '@/shared/ui'
 import { useUrlQuery } from '@/shared/useUrlQuery'
 import { t } from '@/app/appI18n'
+import { focusFormField } from '@/shared/ui/fieldValidation'
 import { organizationUsersPath } from '@/app/routes'
 
 import {
@@ -76,6 +77,7 @@ export function useOrganizationManagement({ currentUser }: Params) {
   const [busyAction, setBusyAction] = useState<string | null>(null)
   const [actionMessage, setActionMessage] = useState('')
   const [actionError, setActionError] = useState('')
+  const [userValidationShown, setUserValidationShown] = useState(false)
   const [userModalMode, setUserModalMode] = useState<'create' | 'edit' | null>(null)
   const [departmentModalMode, setDepartmentModalMode] = useState<'create' | 'edit' | null>(null)
   const [roleModalMode, setRoleModalMode] = useState<'create' | 'edit' | null>(null)
@@ -236,6 +238,7 @@ export function useOrganizationManagement({ currentUser }: Params) {
   }
 
   function openCreateModal() {
+    setUserValidationShown(false)
     if (!departments.length) {
       setActionError(t('organization.user.message.departmentRequiredFirst'))
       return
@@ -245,6 +248,7 @@ export function useOrganizationManagement({ currentUser }: Params) {
   }
 
   function openEditModal(user: OrganizationUser) {
+    setUserValidationShown(false)
     setForm({
       username: user.username,
       display_name: user.display_name,
@@ -377,12 +381,12 @@ export function useOrganizationManagement({ currentUser }: Params) {
       setActionError(t('organization.user.message.departmentRequiredFirst'))
       return
     }
-    if (!form.username.trim() || !form.display_name.trim()) {
-      setActionError(t('organization.user.validation.required'))
-      return
-    }
-    if (!form.department_id) {
-      setActionError(t('organization.user.validation.departmentRequired'))
+    const invalid = !form.username.trim() && userModalMode === 'create'
+      ? 'username'
+      : !form.display_name.trim() ? 'display-name' : !form.department_id ? 'department' : undefined
+    if (invalid) {
+      setUserValidationShown(true)
+      focusFormField(`organization-user-${invalid}`)
       return
     }
     setBusyAction(userModalMode ?? 'user')
@@ -702,6 +706,7 @@ export function useOrganizationManagement({ currentUser }: Params) {
     openEditModal,
     toggleRole,
     submitUserForm,
+    userValidationShown,
     departmentModalMode,
     setDepartmentModalMode,
     departmentForm,

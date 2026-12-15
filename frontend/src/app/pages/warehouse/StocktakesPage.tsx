@@ -16,6 +16,8 @@ import { todayInputValue } from '@/app/pages/appHelpers'
 import { ApprovalAssigneeSelect } from '@/app/components/ApprovalAssigneeSelect'
 import { resolveErrorMessage, showError, showSuccess } from '@/shared/errors'
 import { ListEmptyState, ListPageShell, PanelTitle, RemoteSelect } from '@/shared/ui'
+import { FieldFeedback, RequiredMark } from '@/shared/ui/FieldFeedback'
+import { focusFormField, invalidFieldProps } from '@/shared/ui/fieldValidation'
 import { fetchWarehouseSelectOptions, fetchLocationSelectOptions } from '@/shared/entityOptions'
 import { parsePageSizeParam, useTablePagination } from '@/shared/useTablePagination'
 import { parsePageParam, useUrlQuery } from '@/shared/useUrlQuery'
@@ -74,6 +76,23 @@ function createInitialForm(): CreateForm {
   }
 }
 
+function stocktakeFieldErrors(form: CreateForm): Record<string, string | undefined> {
+  const required = (field: string) => t('common.fieldRequired', { field })
+  return {
+    'stocktake-warehouse': !form.warehouse_id.trim() || !form.warehouse_name.trim()
+      ? required(t('warehouse.stocktake.create.warehouse')) : undefined,
+    'stocktake-location': !form.location_id.trim() || !form.location_name.trim()
+      ? required(t('warehouse.stocktake.create.location')) : undefined,
+    'stocktake-count-date': !form.count_date ? required(t('warehouse.stocktake.create.countDate')) : undefined,
+    'stocktake-operator': !form.operator_name.trim() ? required(t('warehouse.stocktake.create.operator')) : undefined,
+    ...Object.fromEntries(form.lines.flatMap((line) => [
+      [`stocktake-${line.key}-product`, !line.product_name.trim() ? t('warehouse.stocktake.create.productRequired') : undefined],
+      [`stocktake-${line.key}-unit`, !line.unit.trim() ? required(t('warehouse.stocktake.field.unit')) : undefined],
+      [`stocktake-${line.key}-quantity`, !line.actual_quantity.trim() ? t('warehouse.stocktake.create.actualRequired') : undefined],
+    ])),
+  }
+}
+
 function statusColor(status: string): string {
   if (status === 'approved') return 'green'
   if (status === 'submitted') return 'gold'
@@ -120,6 +139,8 @@ export function StocktakesPage({ currentUser }: Props) {
   const [createForm, setCreateForm] = useState<CreateForm>(createInitialForm)
   const [creating, setCreating] = useState(false)
   const [createError, setCreateError] = useState<string | null>(null)
+  const [createValidationShown, setCreateValidationShown] = useState(false)
+  const fieldErrors = createValidationShown ? stocktakeFieldErrors(createForm) : {}
   const fetchStocktakeLocations = useCallback(
     (query: string) => fetchLocationSelectOptions(query, createForm.warehouse_id || undefined),
     [createForm.warehouse_id],
@@ -253,34 +274,16 @@ export function StocktakesPage({ currentUser }: Props) {
 
   async function handleCreate() {
     const form = createForm
-    if (
-      !form.warehouse_id.trim() ||
-      !form.warehouse_name.trim() ||
-      !form.location_id.trim() ||
-      !form.location_name.trim() ||
-      !form.count_date ||
-      !form.operator_name.trim()
-    ) {
-      setCreateError(t('common.error.validation'))
+    const invalid = Object.entries(stocktakeFieldErrors(form)).find(([, error]) => error)
+    if (invalid) {
+      setCreateValidationShown(true)
+      setCreateError(null)
+      focusFormField(invalid[0])
       return
     }
     if (form.lines.length === 0) {
       setCreateError(t('warehouse.stocktake.create.emptyLines'))
       return
-    }
-    for (const line of form.lines) {
-      if (!line.product_name.trim()) {
-        setCreateError(t('warehouse.stocktake.create.productRequired'))
-        return
-      }
-      if (!line.unit.trim()) {
-        setCreateError(t('warehouse.stocktake.create.actualRequired'))
-        return
-      }
-      if (!line.actual_quantity.trim()) {
-        setCreateError(t('warehouse.stocktake.create.actualRequired'))
-        return
-      }
     }
     setCreating(true)
     setCreateError(null)
@@ -303,6 +306,7 @@ export function StocktakesPage({ currentUser }: Props) {
       })
       showSuccess(t('warehouse.stocktake.create.success'))
       setCreateOpen(false)
+      setCreateValidationShown(false)
       setCreateForm(createInitialForm())
       resetPage()
       await load()
@@ -493,6 +497,7 @@ export function StocktakesPage({ currentUser }: Props) {
         okText={t('warehouse.stocktake.action.confirmCreate')}
         onCancel={() => {
           setCreateOpen(false)
+          setCreateValidationShown(false)
           setCreateForm(createInitialForm())
           setCreateError(null)
         }}
@@ -503,8 +508,12 @@ export function StocktakesPage({ currentUser }: Props) {
       >
         <div className="form-grid">
           <label>
-            <span className="required-label">{t('warehouse.stocktake.create.warehouse')}</span>
+            <span>{t('warehouse.stocktake.create.warehouse')}<RequiredMark /></span>
             <RemoteSelect
+              id="stocktake-warehouse"
+              required
+              ariaInvalid={Boolean(fieldErrors['stocktake-warehouse'])}
+              ariaDescribedBy={fieldErrors['stocktake-warehouse'] ? "stocktake-warehouse-error" : undefined}
               allowClear
               ariaLabel={t('warehouse.stocktake.create.warehouse')}
               fetchOptions={fetchStocktakeWarehouses}
@@ -519,10 +528,13 @@ export function StocktakesPage({ currentUser }: Props) {
                 }))
               }}
             />
+            <FieldFeedback id="stocktake-warehouse" error={fieldErrors['stocktake-warehouse']} />
           </label>
           <label>
-            <span className="required-label">{t('warehouse.stocktake.create.location')}</span>
+            <span>{t('warehouse.stocktake.create.location')}<RequiredMark /></span>
             {createForm.manual_location ? <Input
+              {...invalidFieldProps('stocktake-location', fieldErrors['stocktake-location'])}
+              aria-required="true"
               disabled={!createForm.warehouse_id}
               placeholder={t('warehouse.inboundOrder.form.locationPlaceholder')}
               value={createForm.location_name}
@@ -534,6 +546,10 @@ export function StocktakesPage({ currentUser }: Props) {
                 }))
               }
             /> : <RemoteSelect
+              id="stocktake-location"
+              required
+              ariaInvalid={Boolean(fieldErrors['stocktake-location'])}
+              ariaDescribedBy={fieldErrors['stocktake-location'] ? "stocktake-location-error" : undefined}
               allowClear
               ariaLabel={t('warehouse.stocktake.create.location')}
               disabled={!createForm.warehouse_id}
@@ -545,6 +561,7 @@ export function StocktakesPage({ currentUser }: Props) {
                 location_name: option?.label ?? '',
               }))}
             />}
+            <FieldFeedback id="stocktake-location" error={fieldErrors['stocktake-location']} />
           </label>
           <label className="checkbox-label stocktake-manual-location">
             <input
@@ -561,23 +578,29 @@ export function StocktakesPage({ currentUser }: Props) {
             {t('warehouse.stocktake.create.manualLocation')}
           </label>
           <label>
-            <span className="required-label">{t('warehouse.stocktake.create.countDate')}</span>
+            <span>{t('warehouse.stocktake.create.countDate')}<RequiredMark /></span>
             <Input
+              {...invalidFieldProps('stocktake-count-date', fieldErrors['stocktake-count-date'])}
+              aria-required="true"
               type="date"
               value={createForm.count_date}
               onChange={(event) =>
                 setCreateForm((current) => ({ ...current, count_date: event.target.value }))
               }
             />
+            <FieldFeedback id="stocktake-count-date" error={fieldErrors['stocktake-count-date']} />
           </label>
           <label>
-            <span className="required-label">{t('warehouse.stocktake.create.operator')}</span>
+            <span>{t('warehouse.stocktake.create.operator')}<RequiredMark /></span>
             <Input
+              {...invalidFieldProps('stocktake-operator', fieldErrors['stocktake-operator'])}
+              aria-required="true"
               value={createForm.operator_name}
               onChange={(event) =>
                 setCreateForm((current) => ({ ...current, operator_name: event.target.value }))
               }
             />
+            <FieldFeedback id="stocktake-operator" error={fieldErrors['stocktake-operator']} />
           </label>
           <label>
             <span>{t('warehouse.stocktake.create.remark')}</span>
@@ -598,6 +621,8 @@ export function StocktakesPage({ currentUser }: Props) {
           {createForm.lines.map((line) => (
             <div className="stocktake-line" key={line.key}>
               <Input
+                {...invalidFieldProps(`stocktake-${line.key}-product`, fieldErrors[`stocktake-${line.key}-product`])}
+                aria-required="true"
                 aria-label={t('warehouse.stocktake.field.product')}
                 placeholder={t('warehouse.stocktake.field.product')}
                 value={line.product_name}
@@ -610,12 +635,16 @@ export function StocktakesPage({ currentUser }: Props) {
                 onChange={(event) => patchLine(line.key, { product_code: event.target.value })}
               />
               <Input
+                {...invalidFieldProps(`stocktake-${line.key}-unit`, fieldErrors[`stocktake-${line.key}-unit`])}
+                aria-required="true"
                 aria-label={t('warehouse.stocktake.field.unit')}
                 placeholder={t('warehouse.stocktake.field.unit')}
                 value={line.unit}
                 onChange={(event) => patchLine(line.key, { unit: event.target.value })}
               />
               <InputNumber
+                {...invalidFieldProps(`stocktake-${line.key}-quantity`, fieldErrors[`stocktake-${line.key}-quantity`])}
+                aria-required="true"
                 aria-label={t('warehouse.stocktake.field.actualQuantity')}
                 min={0}
                 placeholder={t('warehouse.stocktake.field.actualQuantity')}
@@ -638,6 +667,14 @@ export function StocktakesPage({ currentUser }: Props) {
                 }
                 type="text"
               />
+              {(['product', 'unit', 'quantity'] as const).some((field) => fieldErrors[`stocktake-${line.key}-${field}`]) ? (
+                <div className="stocktake-line-feedback">
+                  {(['product', 'unit', 'quantity'] as const).map((field) => {
+                    const id = `stocktake-${line.key}-${field}`
+                    return <FieldFeedback key={id} id={id} error={fieldErrors[id]} />
+                  })}
+                </div>
+              ) : null}
             </div>
           ))}
           <Button

@@ -7,6 +7,7 @@ import {
   type CurrentUser,
   type ExportContract,
 } from '@/api'
+import { focusFormField } from '@/shared/ui/fieldValidation'
 import { showError, showWarningDialog } from '@/shared/errors'
 import { t } from '@/app/appI18n'
 import { usePendingSelection } from '@/shared/hooks/usePendingSelection'
@@ -48,6 +49,7 @@ export function useExportContractFormModal({
   const pendingProducts = usePendingSelection(options.products)
   const pendingProductIds = pendingProducts.ids
   const [submitting, setSubmitting] = useState(false)
+  const [missingLines, setMissingLines] = useState(false)
 
   useEffect(() => {
     if (!modalOpen || options.assignableUsersLoaded) return
@@ -115,6 +117,7 @@ export function useExportContractFormModal({
     const picked = pendingProducts.getItems().filter(
       (product) => !selectedProductIds.has(product.id),
     )
+    if (picked.length) setMissingLines(false)
     picked.forEach(options.pinProduct)
     const additions = picked.map(productToContractLine)
     setForm((current) => ({ ...current, lines: [...current.lines, ...additions] }))
@@ -142,12 +145,14 @@ export function useExportContractFormModal({
   }
 
   function loadContractIntoForm(contract: ExportContract) {
+    setMissingLines(false)
     setEditingContractId(contract.id)
     setForm(exportContractToForm(contract))
     setModalOpen(true)
   }
 
   function openCreateContractModal() {
+    setMissingLines(false)
     setEditingContractId(null)
     setForm(initialExportContractForm(currentUser))
     closeProductDrawer()
@@ -163,7 +168,8 @@ export function useExportContractFormModal({
   async function submitContract(event: FormEvent<HTMLFormElement>) {
     event.preventDefault()
     if (form.lines.length === 0) {
-      showWarningDialog(t('sales.contract.validation.lineRequired'))
+      setMissingLines(true)
+      focusFormField('export-contract-add-products')
       return
     }
     const invalidLine = form.lines.find(
@@ -227,6 +233,7 @@ export function useExportContractFormModal({
     form,
     setForm,
     submitting,
+    linesError: missingLines && !form.lines.length ? t('sales.contract.validation.lineRequired') : undefined,
     productDrawerOpen,
     productSearch,
     setProductSearch,

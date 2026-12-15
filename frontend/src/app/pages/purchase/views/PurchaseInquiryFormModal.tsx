@@ -76,6 +76,7 @@ export function PurchaseInquiryFormModal({ workflow }: Props) {
 
   return (
     <Modal
+      destroyOnHidden
       centered
       footer={null}
       open={workflow.inquiryModalOpen}

@@ -101,6 +101,7 @@ export function PurchaseContractsPage({ currentUser, detailId, onNavigate }: Pro
           loadingProducts={options.loadingProducts}
           loadingExportContracts={options.loadingExportContracts}
           submitting={formModal.submitting}
+          supplierError={formModal.supplierError}
           productDrawerOpen={formModal.productDrawerOpen}
           productSearch={formModal.productSearch}
           pendingProductIds={formModal.pendingProductIds}

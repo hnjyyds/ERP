@@ -12,6 +12,7 @@ import {
 } from '@/api'
 import { showError } from '@/shared/errors'
 import { t } from '@/app/appI18n'
+import { focusFormField } from '@/shared/ui/fieldValidation'
 import { canApproveAssignedRecord } from '@/app/pages/appHelpers'
 
 import {
@@ -53,6 +54,7 @@ export function useOutboundOrderWorkflow({
   )
   const [outboundOrderModalOpen, setOutboundOrderModalOpen] = useState(false)
   const [generateSubmitting, setGenerateSubmitting] = useState(false)
+  const [operatorValidationShown, setOperatorValidationShown] = useState(false)
   const [submitSubmitting, setSubmitSubmitting] = useState(false)
   const [approveSubmitting, setApproveSubmitting] = useState(false)
   const [cancelSubmitting, setCancelSubmitting] = useState(false)
@@ -94,6 +96,7 @@ export function useOutboundOrderWorkflow({
   }
 
   function openOutboundOrderModal() {
+    setOperatorValidationShown(false)
     setForm(
       selectedOrder
         ? outboundOrderToForm(selectedOrder)
@@ -120,6 +123,11 @@ export function useOutboundOrderWorkflow({
 
   async function generateOutboundOrder(event: FormEvent<HTMLFormElement>) {
     event.preventDefault()
+    if (!form.operator_name.trim()) {
+      setOperatorValidationShown(true)
+      focusFormField('outbound-order-operator')
+      return
+    }
     if (!form.plan_id || !locationReady) return
     setGenerateSubmitting(true)
     setMessage('')
@@ -241,6 +249,9 @@ export function useOutboundOrderWorkflow({
     setApprovalForm,
     outboundOrderModalOpen,
     generateSubmitting,
+    setOperatorValidationShown,
+    operatorError: operatorValidationShown && !form.operator_name.trim()
+      ? t('common.fieldRequired', { field: t('warehouse.outboundOrder.field.operator') }) : undefined,
     submitSubmitting,
     approveSubmitting,
     cancelSubmitting,

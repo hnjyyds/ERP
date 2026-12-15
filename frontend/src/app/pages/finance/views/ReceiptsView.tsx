@@ -4,6 +4,7 @@ import { useCallback, useRef } from 'react'
 
 import { listCustomers, type BankReceipt, type ReceivableItem } from '@/api'
 import { FormSelect, PanelTitle, RemoteSelect } from '@/shared/ui'
+import type { RemoteSelectOption } from '@/shared/ui/RemoteSelect'
 import { ListEmptyState } from '@/shared/ui/ListEmptyState'
 import {
   fetchCustomerSelectOptions,
@@ -87,13 +88,12 @@ export function ReceiptsView({ model, shell }: Props) {
     totalUnallocatedAmount,
   } = model
   const { detailId, goModule, goDetail, moduleAlerts, moduleHeader } = shell
-  const customerNamesRef = useRef(new Map<string, string>())
+  const payerFromCustomer = useRef(false)
 
   const fetchCustomerOptions = useCallback(async (query: string) => {
     const result = await listCustomers({ q: query || undefined, limit: 20 })
     return result.items.map((customer) => {
       const name = customer.cn_name || customer.en_name || customer.code
-      customerNamesRef.current.set(customer.id, name)
       return {
         value: customer.id,
         label: name,
@@ -102,13 +102,15 @@ export function ReceiptsView({ model, shell }: Props) {
     })
   }, [])
 
-  function handleReceiptCustomerChange(customerId: string) {
-    const customerName = customerId ? customerNamesRef.current.get(customerId) ?? '' : ''
+  function handleReceiptCustomerChange(customerId: string, option: RemoteSelectOption | null) {
+    const customerName = option?.label ?? ''
+    const updatePayer = payerFromCustomer.current || !receiptForm.payer_name.trim()
+    payerFromCustomer.current = updatePayer && Boolean(customerName)
     setReceiptForm({
       ...receiptForm,
       customer_id: customerId,
       customer_name: customerName,
-      payer_name: customerId && !receiptForm.payer_name ? customerName : receiptForm.payer_name,
+      payer_name: updatePayer ? customerName : receiptForm.payer_name,
     })
   }
 
@@ -183,7 +185,10 @@ export function ReceiptsView({ model, shell }: Props) {
                   <Button
                     type="primary"
                     icon={<Plus size={16} />}
-                    onClick={() => setReceiptModalOpen(true)}
+                    onClick={() => {
+                      payerFromCustomer.current = false
+                      setReceiptModalOpen(true)
+                    }}
                   >
                     {t('finance.receipt.action.registerReceipt')}
                   </Button>
@@ -316,9 +321,10 @@ export function ReceiptsView({ model, shell }: Props) {
                 {t('finance.receipt.field.payerName')}
                 <Input
                   value={receiptForm.payer_name}
-                  onChange={(event) =>
+                  onChange={(event) => {
+                    payerFromCustomer.current = false
                     setReceiptForm({ ...receiptForm, payer_name: event.target.value })
-                  }
+                  }}
                 />
               </label>
               <div className="form-pair two">

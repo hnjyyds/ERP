@@ -1,4 +1,6 @@
 import { Button, Input, Modal, Select, Table } from 'antd'
+import { FieldFeedback, RequiredMark } from '@/shared/ui/FieldFeedback'
+import { invalidFieldProps } from '@/shared/ui/fieldValidation'
 import { FileStack, LayoutDashboard, Plus, UserPlus } from 'lucide-react'
 import type { Dispatch, FormEvent, SetStateAction } from 'react'
 
@@ -43,6 +45,7 @@ type PurchaseContractFormModalProps = {
   loadingProducts: boolean
   loadingExportContracts: boolean
   submitting: boolean
+  supplierError?: string
   productDrawerOpen: boolean
   productSearch: string
   pendingProductIds: string[]
@@ -88,6 +91,7 @@ export function PurchaseContractFormModal({
   loadingProducts,
   loadingExportContracts,
   submitting,
+  supplierError,
   productDrawerOpen,
   productSearch,
   pendingProductIds,
@@ -178,6 +182,7 @@ export function PurchaseContractFormModal({
   return (
     <>
       <Modal
+        destroyOnHidden
         centered
         className="purchase-contract-modal"
         footer={
@@ -255,12 +260,15 @@ export function PurchaseContractFormModal({
                 </label>
               </div>
               <div className="form-row">
-                <label>
-                  {t('purchase.contract.field.factoryName')}
+                <label htmlFor="purchase-contract-supplier-name">
+                  <span>{t('purchase.contract.field.factoryName')}<RequiredMark /></span>
                   <Input
+                    {...invalidFieldProps('purchase-contract-supplier-name', supplierError)}
+                    aria-required="true"
                     value={form.supplier_name}
                     onChange={(event) => setForm({ ...form, supplier_name: event.target.value })}
                   />
+                  <FieldFeedback id="purchase-contract-supplier-name" error={supplierError} />
                 </label>
                 <label>
                   {t('purchase.contract.field.buyer')}

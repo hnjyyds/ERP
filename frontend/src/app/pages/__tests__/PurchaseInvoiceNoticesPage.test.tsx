@@ -306,7 +306,7 @@ describe('PurchaseInvoiceNoticesPage', () => {
     render(<PurchaseInvoiceNoticesPage detailId="pin-1" onNavigate={onNavigate} />)
 
     expect(await screen.findByText('开票通知明细')).toBeInTheDocument()
-    await user.click(screen.getByRole('button', { name: '登记税票' }))
+    await user.click(await screen.findByRole('button', { name: '登记税票' }))
     const dialog = await screen.findByRole('dialog')
     await user.click(within(dialog).getByRole('button', { name: '登记税票' }))
 

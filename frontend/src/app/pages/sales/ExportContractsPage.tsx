@@ -116,6 +116,7 @@ export function ExportContractsPage({ currentUser, detailId, onNavigate }: Props
           loadingAssignableUsers={options.loadingAssignableUsers}
           loadingProducts={options.loadingProducts}
           submitting={formModal.submitting}
+          linesError={formModal.linesError}
           onClose={formModal.closeCreateContractModal}
           onSubmit={formModal.submitContract}
           onCustomerSearch={options.loadCustomers}
