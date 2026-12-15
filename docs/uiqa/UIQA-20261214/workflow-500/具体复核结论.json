@@ -1,0 +1,114 @@
+[
+  {
+    "route": "/purchase/inquiries",
+    "id": "D03",
+    "result": "失败",
+    "defect_id": "Q1207-47",
+    "reason": "三档在新增采购询价选择 UIQA-ACC-01，再切换 UIQA-NAMES-01，编号和名称正确回填。点清空商品后，选择器已回到占位提示，两个只读派生字段仍显示 UIQA-NAMES-01 / UIQA图片文件名验收。已退出未提交草稿。 同样通过搜索选中 QA261112-P01 再清空。编号、名称、规格、型号和单位仍保留该商品的自动回填内容。",
+    "shots": [
+      "screenshots/purchase-inquiries-relation-switched-1440-0.png",
+      "screenshots/purchase-inquiries-relation-cleared-1440-0.png",
+      "screenshots/purchase-inquiries-relation-switched-1280-0.png",
+      "screenshots/purchase-inquiries-relation-cleared-1280-0.png",
+      "screenshots/purchase-inquiries-relation-switched-390-0.png",
+      "screenshots/purchase-inquiries-relation-cleared-390-0.png",
+      "screenshots/purchase-inquiries-product-cleared-1440.png",
+      "screenshots/purchase-inquiries-product-cleared-1280.png",
+      "screenshots/purchase-inquiries-product-cleared-390.png"
+    ]
+  },
+  {
+    "route": "/sales/quotations",
+    "id": "D01",
+    "result": "失败",
+    "defect_id": "Q1207-48",
+    "reason": "三档从列表的「新增出口报价」打开空白新增表单，报价单号等待系统生成，标题均为「新增或编辑出口报价」，没有明确显示当前为新增模式。未提交表单。",
+    "shots": [
+      "screenshots/sales-quotations-create-1440.png",
+      "screenshots/sales-quotations-create-1280.png",
+      "screenshots/sales-quotations-create-390.png"
+    ]
+  },
+  {
+    "route": "/purchase/inquiries",
+    "id": "D02",
+    "result": "通过",
+    "reason": "三档从新增询价按业务编号搜索并选择 UIQA-ACC-01 和 QA261112-P01。实际核对第二个商品自动回填编号、名称、规格 180×70cm / 含中文与符号、型号 QA-M01 及单位 pcs。无需填写内部标识。",
+    "shots": [
+      "screenshots/purchase-inquiries-product-second-1440.png",
+      "screenshots/purchase-inquiries-product-second-1280.png",
+      "screenshots/purchase-inquiries-product-second-390.png"
+    ]
+  },
+  {
+    "route": "/sales/quotations",
+    "id": "D02",
+    "result": "通过",
+    "reason": "三档通过客户资料选择并回显客户名称，再按业务编号搜索报价商品。QA261112-P01 的规格、型号 QA-M01 和单位 pcs 在三档正确回填。客户内部标识由界面自动回填，字段只读。",
+    "shots": [
+      "screenshots/sales-quotations-relation-selected-1440-0.png",
+      "screenshots/sales-quotations-relation-selected-1280-0.png",
+      "screenshots/sales-quotations-relation-selected-390-0.png",
+      "screenshots/sales-quotations-product-second-1440.png",
+      "screenshots/sales-quotations-product-second-1280.png",
+      "screenshots/sales-quotations-product-second-390.png"
+    ]
+  },
+  {
+    "route": "/sales/quotations",
+    "id": "D03",
+    "result": "通过",
+    "reason": "三档分别切换客户和报价商品，再清空。客户名称随对象更换并归空。第二个商品的规格、型号及单位实际带出，清空后均恢复空白。",
+    "shots": [
+      "screenshots/sales-quotations-relation-cleared-1440-0.png",
+      "screenshots/sales-quotations-relation-cleared-1280-0.png",
+      "screenshots/sales-quotations-relation-cleared-390-0.png",
+      "screenshots/sales-quotations-product-cleared-1440.png",
+      "screenshots/sales-quotations-product-cleared-1280.png",
+      "screenshots/sales-quotations-product-cleared-390.png"
+    ]
+  },
+  {
+    "route": "/organization/users",
+    "id": "A01",
+    "result": "失败",
+    "defect_id": "Q1207-49",
+    "reason": "三档在用户列表选择演示仓库专员 warehouse，选中态和详情均匹配。正常刷新后，URL 仍为组织管理，选中态和详情都跳回演示 QC 专员 qc，用户须重新定位原对象。",
+    "shots": [
+      "screenshots/organization-account-selected-1440.png",
+      "screenshots/organization-account-refreshed-1440.png",
+      "screenshots/organization-account-selected-1280.png",
+      "screenshots/organization-account-refreshed-1280.png",
+      "screenshots/organization-account-detail-selected-390.png",
+      "screenshots/organization-account-detail-refreshed-390.png"
+    ]
+  },
+  {
+    "route": "/sales/contracts",
+    "id": "B07",
+    "result": "通过",
+    "reason": "三档在商品抽屉输入同一商品编号，实际点击标签选中，复选图形为 16 CSS 像素并与标签区域居中。把商品加入未保存草稿后重开，已添加项显示禁用，不能重复选择。最后关闭草稿。",
+    "shots": [
+      "screenshots/sales-contracts-drawer-checked-1440.png",
+      "screenshots/sales-contracts-drawer-disabled-1440.png",
+      "screenshots/sales-contracts-drawer-checked-1280.png",
+      "screenshots/sales-contracts-drawer-disabled-1280.png",
+      "screenshots/sales-contracts-drawer-checked-390.png",
+      "screenshots/sales-contracts-drawer-disabled-390.png"
+    ]
+  },
+  {
+    "route": "/purchase/contracts",
+    "id": "B07",
+    "result": "通过",
+    "reason": "三档在商品抽屉输入同一商品编号，实际点击标签选中，复选图形为 16 CSS 像素并与标签区域居中。把商品加入未保存草稿后重开，已添加项显示禁用，不能重复选择。最后关闭草稿。",
+    "shots": [
+      "screenshots/purchase-contracts-drawer-checked-1440.png",
+      "screenshots/purchase-contracts-drawer-disabled-1440.png",
+      "screenshots/purchase-contracts-drawer-checked-1280.png",
+      "screenshots/purchase-contracts-drawer-disabled-1280.png",
+      "screenshots/purchase-contracts-drawer-checked-390.png",
+      "screenshots/purchase-contracts-drawer-disabled-390.png"
+    ]
+  }
+]

@@ -105,9 +105,19 @@
         "id": "B03",
         "action": "查看数字+单位、百分号、搜索前缀等组合控件",
         "expected": "只有清晰完整的外框，无框套框、双重圆角或不协调的接缝；后缀不会挤压数值",
-        "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+        "result": "不适用",
+        "evidence": [
+          "../../UIQA-20261214/workflow-500/逐项执行台账.md",
+          "../../UIQA-20261214/workflow-500/screenshots/quality-inspections-visual-1440.png",
+          "../../UIQA-20261214/workflow-500/screenshots/quality-inspections-visual-1280.png",
+          "../../UIQA-20261214/workflow-500/screenshots/quality-inspections-visual-390.png",
+          "../../UIQA-20261214/workflow-500/screenshots/quality-inspections-create-1440.png",
+          "../../UIQA-20261214/workflow-500/screenshots/quality-inspections-create-1280.png",
+          "../../UIQA-20261214/workflow-500/screenshots/quality-inspections-create-390.png",
+          "../../UIQA-20261214/workflow-500/screenshots/quality-inspections-list-1440.png",
+          "../../UIQA-20261214/workflow-500/screenshots/quality-inspections-list-1280.png"
+        ],
+        "reason": "2026-12-14 交互及业务续验。三档核对当前页面及进入的表单布局，并对照对应前端模块的输入控件。可见字段未使用带单位、百分号或搜索前缀的组合控件。"
       },
       {
         "id": "B04",
@@ -156,11 +166,20 @@
         "id": "B07",
         "action": "查看复选框、单选框、开关与标签",
         "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查",
-        "result": "未测",
+        "result": "不适用",
         "evidence": [
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/workflow-500/逐项执行台账.md",
+          "../../UIQA-20261214/workflow-500/screenshots/quality-inspections-visual-1440.png",
+          "../../UIQA-20261214/workflow-500/screenshots/quality-inspections-visual-1280.png",
+          "../../UIQA-20261214/workflow-500/screenshots/quality-inspections-visual-390.png",
+          "../../UIQA-20261214/workflow-500/screenshots/quality-inspections-create-1440.png",
+          "../../UIQA-20261214/workflow-500/screenshots/quality-inspections-create-1280.png",
+          "../../UIQA-20261214/workflow-500/screenshots/quality-inspections-create-390.png",
+          "../../UIQA-20261214/workflow-500/screenshots/quality-inspections-list-1440.png",
+          "../../UIQA-20261214/workflow-500/screenshots/quality-inspections-list-1280.png"
         ],
-        "reason": "三档识别到 0 次复选、单选或开关观察。各分支的可见图形、点击区和标签尚未逐个验证。"
+        "reason": "2026-12-14 交互及业务续验。三档查看可进入的列表、详情与表单，并复核对应前端模块。已核对的业务区域没有独立的复选框、单选框或开关。"
       },
       {
         "id": "B08",
@@ -203,13 +222,22 @@
         "id": "C03",
         "action": "打开下拉、搜索选择、选中、点击外部",
         "expected": "选项可读可选；选中值保留；关联字段正确回填；没有残留空白标签或浮层遮挡",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "continuation/business-filters-reverify.json",
           "continuation/status-filters.json",
-          "continuation/remote-select-error-reverify.json"
+          "continuation/remote-select-error-reverify.json",
+          "../../UIQA-20261214/workflow-500/逐项执行台账.md",
+          "../../UIQA-20261214/workflow-500/screenshots/quality-inspections-popup-1440-0.png",
+          "../../UIQA-20261214/workflow-500/screenshots/quality-inspections-popup-1280-0.png",
+          "../../UIQA-20261214/workflow-500/screenshots/quality-inspections-popup-390-0.png",
+          "../../UIQA-20261214/workflow-500/screenshots/quality-inspections-advanced-medium-1440-0.png",
+          "../../UIQA-20261214/workflow-500/screenshots/quality-inspections-advanced-medium-1440-1.png",
+          "../../UIQA-20261214/workflow-500/screenshots/quality-inspections-advanced-medium-1440-2.png",
+          "../../UIQA-20261214/workflow-500/screenshots/quality-inspections-advanced-medium-1280-0.png",
+          "../../UIQA-20261214/workflow-500/screenshots/quality-inspections-advanced-medium-1280-1.png"
         ],
-        "reason": "已完成部分列表选择器；当前页其余筛选组合尚未补齐实测。"
+        "reason": "2026-12-14 交互及业务续验。三档逐个展开并选择 15 组筛选项，选中值回显，重开后点击外部可收起浮层。覆盖 任务状态 全部状态, 查验结果 全部结果, 供应商筛选, 采购合同筛选, 负责人范围 看全部。"
       },
       {
         "id": "C04",
@@ -329,11 +357,20 @@
         "id": "D06",
         "action": "滚动长表单和多段操作区",
         "expected": "所有字段、帮助文字和每段按钮可达；固定标题/底栏不遮住最终可操作内容",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "continuation/lifecycle-reverify.json"
+          "continuation/lifecycle-reverify.json",
+          "../../UIQA-20261214/workflow-500/逐项执行台账.md",
+          "../../UIQA-20261214/workflow-500/screenshots/quality-inspections-form-bottom-1440.png",
+          "../../UIQA-20261214/workflow-500/screenshots/quality-inspections-form-bottom-1280.png",
+          "../../UIQA-20261214/workflow-500/screenshots/quality-inspections-form-bottom-390.png",
+          "../../UIQA-20261214/workflow-500/screenshots/quality-inspections-create-1440.png",
+          "../../UIQA-20261214/workflow-500/screenshots/quality-inspections-create-1280.png",
+          "../../UIQA-20261214/workflow-500/screenshots/quality-inspections-create-390.png",
+          "../../UIQA-20261214/workflow-500/screenshots/quality-inspections-form-reopen-1440.png",
+          "../../UIQA-20261214/workflow-500/screenshots/quality-inspections-form-reopen-1280.png"
         ],
-        "reason": "10 个主要新增/生成表单三档默认、草稿、关闭重开已测，焦点与滚动已记录；其他编辑/处理分支及切换记录尚未完整覆盖"
+        "reason": "2026-12-14 交互及业务续验。三档实际滚至可滚动的表单区末端，最后一个操作按钮全部位于视口内且中心命中，底栏无覆盖。"
       },
       {
         "id": "D07",
@@ -597,9 +634,19 @@
         "id": "A03",
         "action": "区分列表统计与单条详情",
         "expected": "统计注明范围、单位；全库数、筛选结果数、当前对象数不混用，例如有图商品件数与图片张数",
-        "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261214/workflow-500/逐项执行台账.md",
+          "../../UIQA-20261214/workflow-500/screenshots/quality-tasks-scope-matching-1440.png",
+          "../../UIQA-20261214/workflow-500/screenshots/quality-tasks-scope-matching-1280.png",
+          "../../UIQA-20261214/workflow-500/screenshots/quality-tasks-scope-matching-390.png",
+          "../../UIQA-20261214/workflow-500/screenshots/quality-tasks-scope-empty-1440.png",
+          "../../UIQA-20261214/workflow-500/screenshots/quality-tasks-scope-empty-1280.png",
+          "../../UIQA-20261214/workflow-500/screenshots/quality-tasks-scope-empty-390.png",
+          "../../UIQA-20261214/workflow-500/screenshots/quality-tasks-list-1440.png",
+          "../../UIQA-20261214/workflow-500/screenshots/quality-tasks-list-1280.png"
+        ],
+        "reason": "2026-12-14 交互及业务续验。三档搜索我的 QC 任务 QC-8TXV57，列表为 1、已完成为 1，无匹配时均归零，恢复原条件后计数复原。单任务详情显示自己的状态和查验结果。"
       },
       {
         "id": "A04",
@@ -636,11 +683,18 @@
         "id": "B01",
         "action": "对照同一工具栏的输入、选择、日期、按钮",
         "expected": "同类控件高度与上下边缘一致；差异有明确设计目的；不能只检查外框而忽略内容",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/workflow-500/逐项执行台账.md",
+          "../../UIQA-20261214/workflow-500/screenshots/quality-tasks-visual-1440.png",
+          "../../UIQA-20261214/workflow-500/screenshots/quality-tasks-visual-1280.png",
+          "../../UIQA-20261214/workflow-500/screenshots/quality-tasks-visual-390.png",
+          "../../UIQA-20261214/workflow-500/screenshots/quality-tasks-list-1440.png",
+          "../../UIQA-20261214/workflow-500/screenshots/quality-tasks-list-1280.png",
+          "../../UIQA-20261214/workflow-500/screenshots/quality-tasks-list-390.png"
         ],
-        "reason": "三档已记录输入、日期和按钮外框。其余工具栏同规格上下边缘及内容对齐未逐个判定。"
+        "reason": "2026-12-14 交互及业务续验。在三档对照同排工具栏的可比控件，6 对外框高度和顶部差均在 1 CSS 像素内。可见前后缀位于各自外框中央。"
       },
       {
         "id": "B02",
@@ -666,9 +720,17 @@
         "id": "B03",
         "action": "查看数字+单位、百分号、搜索前缀等组合控件",
         "expected": "只有清晰完整的外框，无框套框、双重圆角或不协调的接缝；后缀不会挤压数值",
-        "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+        "result": "不适用",
+        "evidence": [
+          "../../UIQA-20261214/workflow-500/逐项执行台账.md",
+          "../../UIQA-20261214/workflow-500/screenshots/quality-tasks-visual-1440.png",
+          "../../UIQA-20261214/workflow-500/screenshots/quality-tasks-visual-1280.png",
+          "../../UIQA-20261214/workflow-500/screenshots/quality-tasks-visual-390.png",
+          "../../UIQA-20261214/workflow-500/screenshots/quality-tasks-list-1440.png",
+          "../../UIQA-20261214/workflow-500/screenshots/quality-tasks-list-1280.png",
+          "../../UIQA-20261214/workflow-500/screenshots/quality-tasks-list-390.png"
+        ],
+        "reason": "2026-12-14 交互及业务续验。三档核对当前页面及进入的表单布局，并对照对应前端模块的输入控件。可见字段未使用带单位、百分号或搜索前缀的组合控件。"
       },
       {
         "id": "B04",
@@ -713,11 +775,18 @@
         "id": "B07",
         "action": "查看复选框、单选框、开关与标签",
         "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查",
-        "result": "未测",
+        "result": "不适用",
         "evidence": [
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/workflow-500/逐项执行台账.md",
+          "../../UIQA-20261214/workflow-500/screenshots/quality-tasks-visual-1440.png",
+          "../../UIQA-20261214/workflow-500/screenshots/quality-tasks-visual-1280.png",
+          "../../UIQA-20261214/workflow-500/screenshots/quality-tasks-visual-390.png",
+          "../../UIQA-20261214/workflow-500/screenshots/quality-tasks-list-1440.png",
+          "../../UIQA-20261214/workflow-500/screenshots/quality-tasks-list-1280.png",
+          "../../UIQA-20261214/workflow-500/screenshots/quality-tasks-list-390.png"
         ],
-        "reason": "三档识别到 0 次复选、单选或开关观察。各分支的可见图形、点击区和标签尚未逐个验证。"
+        "reason": "2026-12-14 交互及业务续验。三档查看可进入的列表、详情与表单，并复核对应前端模块。已核对的业务区域没有独立的复选框、单选框或开关。"
       },
       {
         "id": "B08",
@@ -987,12 +1056,19 @@
         "id": "F02",
         "action": "对照汇总与明细",
         "expected": "件数、剩余数量、余额、图片数口径一致；已完成任务不误计为待处理，筛选范围明确",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "continuation/detail-consistency.json",
-          "continuation/sample-original-record.json"
+          "continuation/sample-original-record.json",
+          "../../UIQA-20261214/workflow-500/逐项执行台账.md",
+          "../../UIQA-20261214/workflow-500/screenshots/quality-tasks-list-1440.png",
+          "../../UIQA-20261214/workflow-500/screenshots/quality-tasks-list-1280.png",
+          "../../UIQA-20261214/workflow-500/screenshots/quality-tasks-list-390.png",
+          "../../UIQA-20261214/workflow-500/screenshots/quality-tasks-detail-0-1440.png",
+          "../../UIQA-20261214/workflow-500/screenshots/quality-tasks-detail-0-1280.png",
+          "../../UIQA-20261214/workflow-500/screenshots/quality-tasks-detail-0-390.png"
         ],
-        "reason": "已有记录的状态/数量已核对：100−21−20=59，样品 3−1=2；其他记录状态、口径与授权闭环尚未完整覆盖"
+        "reason": "2026-12-14 交互及业务续验。我的任务 1 条。逐行核对待查验 0、查验中 0、已完成 1，并打开 QC-8TXV57 核对同一状态。"
       },
       {
         "id": "F03",
@@ -1188,11 +1264,18 @@
         "id": "B01",
         "action": "对照同一工具栏的输入、选择、日期、按钮",
         "expected": "同类控件高度与上下边缘一致；差异有明确设计目的；不能只检查外框而忽略内容",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/workflow-500/逐项执行台账.md",
+          "../../UIQA-20261214/workflow-500/screenshots/purchase-followup-visual-1440.png",
+          "../../UIQA-20261214/workflow-500/screenshots/purchase-followup-visual-1280.png",
+          "../../UIQA-20261214/workflow-500/screenshots/purchase-followup-visual-390.png",
+          "../../UIQA-20261214/workflow-500/screenshots/purchase-followup-list-1440.png",
+          "../../UIQA-20261214/workflow-500/screenshots/purchase-followup-list-1280.png",
+          "../../UIQA-20261214/workflow-500/screenshots/purchase-followup-list-390.png"
         ],
-        "reason": "三档已记录输入、日期和按钮外框。其余工具栏同规格上下边缘及内容对齐未逐个判定。"
+        "reason": "2026-12-14 交互及业务续验。在三档对照同排工具栏的可比控件，60 对外框高度和顶部差均在 1 CSS 像素内。可见前后缀位于各自外框中央。"
       },
       {
         "id": "B02",
@@ -1218,9 +1301,19 @@
         "id": "B03",
         "action": "查看数字+单位、百分号、搜索前缀等组合控件",
         "expected": "只有清晰完整的外框，无框套框、双重圆角或不协调的接缝；后缀不会挤压数值",
-        "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+        "result": "不适用",
+        "evidence": [
+          "../../UIQA-20261214/workflow-500/逐项执行台账.md",
+          "../../UIQA-20261214/workflow-500/screenshots/purchase-followup-visual-1440.png",
+          "../../UIQA-20261214/workflow-500/screenshots/purchase-followup-visual-1280.png",
+          "../../UIQA-20261214/workflow-500/screenshots/purchase-followup-visual-390.png",
+          "../../UIQA-20261214/workflow-500/screenshots/purchase-followup-create-1440.png",
+          "../../UIQA-20261214/workflow-500/screenshots/purchase-followup-create-1280.png",
+          "../../UIQA-20261214/workflow-500/screenshots/purchase-followup-create-390.png",
+          "../../UIQA-20261214/workflow-500/screenshots/purchase-followup-list-1440.png",
+          "../../UIQA-20261214/workflow-500/screenshots/purchase-followup-list-1280.png"
+        ],
+        "reason": "2026-12-14 交互及业务续验。三档核对当前页面及进入的表单布局，并对照对应前端模块的输入控件。可见字段未使用带单位、百分号或搜索前缀的组合控件。"
       },
       {
         "id": "B04",
@@ -1612,12 +1705,19 @@
         "id": "F03",
         "action": "用页面现有金额核算比例、单位和舍入",
         "expected": "比例只转换一次；百分号、币种和小数位正确；不同币种不无说明相加",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "continuation/detail-consistency.json",
-          "continuation/sample-original-record.json"
+          "continuation/sample-original-record.json",
+          "../../UIQA-20261214/workflow-500/逐项执行台账.md",
+          "../../UIQA-20261214/workflow-500/screenshots/purchase-followup-list-1440.png",
+          "../../UIQA-20261214/workflow-500/screenshots/purchase-followup-list-1280.png",
+          "../../UIQA-20261214/workflow-500/screenshots/purchase-followup-list-390.png",
+          "../../UIQA-20261214/workflow-500/screenshots/purchase-followup-detail-0-1440.png",
+          "../../UIQA-20261214/workflow-500/screenshots/purchase-followup-detail-0-1280.png",
+          "../../UIQA-20261214/workflow-500/screenshots/purchase-followup-detail-0-390.png"
         ],
-        "reason": "已有记录的状态/数量已核对：100−21−20=59，样品 3−1=2；其他记录状态、口径与授权闭环尚未完整覆盖"
+        "reason": "2026-12-14 交互及业务续验。PC-HR36RU 的节点明细为 6 条，其中 3 条已完成，列表完成节点显示 3/6，分子和分母与同一计划一致。"
       },
       {
         "id": "F04",
@@ -1842,9 +1942,19 @@
         "id": "B03",
         "action": "查看数字+单位、百分号、搜索前缀等组合控件",
         "expected": "只有清晰完整的外框，无框套框、双重圆角或不协调的接缝；后缀不会挤压数值",
-        "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+        "result": "不适用",
+        "evidence": [
+          "../../UIQA-20261214/workflow-500/逐项执行台账.md",
+          "../../UIQA-20261214/workflow-500/screenshots/sample-records-visual-1440.png",
+          "../../UIQA-20261214/workflow-500/screenshots/sample-records-visual-1280.png",
+          "../../UIQA-20261214/workflow-500/screenshots/sample-records-visual-390.png",
+          "../../UIQA-20261214/workflow-500/screenshots/sample-records-create-1440.png",
+          "../../UIQA-20261214/workflow-500/screenshots/sample-records-create-1280.png",
+          "../../UIQA-20261214/workflow-500/screenshots/sample-records-create-390.png",
+          "../../UIQA-20261214/workflow-500/screenshots/sample-records-list-1440.png",
+          "../../UIQA-20261214/workflow-500/screenshots/sample-records-list-1280.png"
+        ],
+        "reason": "2026-12-14 交互及业务续验。三档核对当前页面及进入的表单布局，并对照对应前端模块的输入控件。可见字段未使用带单位、百分号或搜索前缀的组合控件。"
       },
       {
         "id": "B04",
@@ -1893,11 +2003,20 @@
         "id": "B07",
         "action": "查看复选框、单选框、开关与标签",
         "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查",
-        "result": "未测",
+        "result": "不适用",
         "evidence": [
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/workflow-500/逐项执行台账.md",
+          "../../UIQA-20261214/workflow-500/screenshots/sample-records-visual-1440.png",
+          "../../UIQA-20261214/workflow-500/screenshots/sample-records-visual-1280.png",
+          "../../UIQA-20261214/workflow-500/screenshots/sample-records-visual-390.png",
+          "../../UIQA-20261214/workflow-500/screenshots/sample-records-create-1440.png",
+          "../../UIQA-20261214/workflow-500/screenshots/sample-records-create-1280.png",
+          "../../UIQA-20261214/workflow-500/screenshots/sample-records-create-390.png",
+          "../../UIQA-20261214/workflow-500/screenshots/sample-records-list-1440.png",
+          "../../UIQA-20261214/workflow-500/screenshots/sample-records-list-1280.png"
         ],
-        "reason": "三档识别到 0 次复选、单选或开关观察。各分支的可见图形、点击区和标签尚未逐个验证。"
+        "reason": "2026-12-14 交互及业务续验。三档查看可进入的列表、详情与表单，并复核对应前端模块。已核对的业务区域没有独立的复选框、单选框或开关。"
       },
       {
         "id": "B08",
@@ -2118,11 +2237,20 @@
         "id": "D10",
         "action": "点击取消、关闭、Escape并观察焦点",
         "expected": "行为符合设计；退出后焦点合理返回；没有留下遮罩、锁滚动或无法操作的页面",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "continuation/lifecycle-reverify.json"
+          "continuation/lifecycle-reverify.json",
+          "../../UIQA-20261214/workflow-500/逐项执行台账.md",
+          "../../UIQA-20261214/workflow-500/screenshots/sample-records-create-1440.png",
+          "../../UIQA-20261214/workflow-500/screenshots/sample-records-create-1280.png",
+          "../../UIQA-20261214/workflow-500/screenshots/sample-records-create-390.png",
+          "../../UIQA-20261214/workflow-500/screenshots/sample-records-form-closed-1440.png",
+          "../../UIQA-20261214/workflow-500/screenshots/sample-records-form-closed-1280.png",
+          "../../UIQA-20261214/workflow-500/screenshots/sample-records-form-closed-390.png",
+          "../../UIQA-20261214/workflow-500/screenshots/sample-records-form-bottom-1440.png",
+          "../../UIQA-20261214/workflow-500/screenshots/sample-records-form-bottom-1280.png"
         ],
-        "reason": "10 个主要新增/生成表单三档默认、草稿、关闭重开已测，焦点与滚动已记录；其他编辑/处理分支及切换记录尚未完整覆盖"
+        "reason": "2026-12-14 交互及业务续验。三档分别执行 Escape 以及表单提供的关闭和取消。弹窗退出，遮罩回收，焦点回到原打开按钮。"
       },
       {
         "id": "E01",
@@ -2435,9 +2563,19 @@
         "id": "B03",
         "action": "查看数字+单位、百分号、搜索前缀等组合控件",
         "expected": "只有清晰完整的外框，无框套框、双重圆角或不协调的接缝；后缀不会挤压数值",
-        "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+        "result": "不适用",
+        "evidence": [
+          "../../UIQA-20261214/workflow-500/逐项执行台账.md",
+          "../../UIQA-20261214/workflow-500/screenshots/sample-requests-visual-1440.png",
+          "../../UIQA-20261214/workflow-500/screenshots/sample-requests-visual-1280.png",
+          "../../UIQA-20261214/workflow-500/screenshots/sample-requests-visual-390.png",
+          "../../UIQA-20261214/workflow-500/screenshots/sample-requests-create-1440.png",
+          "../../UIQA-20261214/workflow-500/screenshots/sample-requests-create-1280.png",
+          "../../UIQA-20261214/workflow-500/screenshots/sample-requests-create-390.png",
+          "../../UIQA-20261214/workflow-500/screenshots/sample-requests-list-1440.png",
+          "../../UIQA-20261214/workflow-500/screenshots/sample-requests-list-1280.png"
+        ],
+        "reason": "2026-12-14 交互及业务续验。三档核对当前页面及进入的表单布局，并对照对应前端模块的输入控件。可见字段未使用带单位、百分号或搜索前缀的组合控件。"
       },
       {
         "id": "B04",
@@ -2486,11 +2624,20 @@
         "id": "B07",
         "action": "查看复选框、单选框、开关与标签",
         "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查",
-        "result": "未测",
+        "result": "不适用",
         "evidence": [
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/workflow-500/逐项执行台账.md",
+          "../../UIQA-20261214/workflow-500/screenshots/sample-requests-visual-1440.png",
+          "../../UIQA-20261214/workflow-500/screenshots/sample-requests-visual-1280.png",
+          "../../UIQA-20261214/workflow-500/screenshots/sample-requests-visual-390.png",
+          "../../UIQA-20261214/workflow-500/screenshots/sample-requests-create-1440.png",
+          "../../UIQA-20261214/workflow-500/screenshots/sample-requests-create-1280.png",
+          "../../UIQA-20261214/workflow-500/screenshots/sample-requests-create-390.png",
+          "../../UIQA-20261214/workflow-500/screenshots/sample-requests-list-1440.png",
+          "../../UIQA-20261214/workflow-500/screenshots/sample-requests-list-1280.png"
         ],
-        "reason": "三档识别到 0 次复选、单选或开关观察。各分支的可见图形、点击区和标签尚未逐个验证。"
+        "reason": "2026-12-14 交互及业务续验。三档查看可进入的列表、详情与表单，并复核对应前端模块。已核对的业务区域没有独立的复选框、单选框或开关。"
       },
       {
         "id": "B08",
@@ -2701,11 +2848,20 @@
         "id": "D10",
         "action": "点击取消、关闭、Escape并观察焦点",
         "expected": "行为符合设计；退出后焦点合理返回；没有留下遮罩、锁滚动或无法操作的页面",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "continuation/lifecycle-reverify.json"
+          "continuation/lifecycle-reverify.json",
+          "../../UIQA-20261214/workflow-500/逐项执行台账.md",
+          "../../UIQA-20261214/workflow-500/screenshots/sample-requests-create-1440.png",
+          "../../UIQA-20261214/workflow-500/screenshots/sample-requests-create-1280.png",
+          "../../UIQA-20261214/workflow-500/screenshots/sample-requests-create-390.png",
+          "../../UIQA-20261214/workflow-500/screenshots/sample-requests-form-closed-1440.png",
+          "../../UIQA-20261214/workflow-500/screenshots/sample-requests-form-closed-1280.png",
+          "../../UIQA-20261214/workflow-500/screenshots/sample-requests-form-closed-390.png",
+          "../../UIQA-20261214/workflow-500/screenshots/sample-requests-form-bottom-1440.png",
+          "../../UIQA-20261214/workflow-500/screenshots/sample-requests-form-bottom-1280.png"
         ],
-        "reason": "10 个主要新增/生成表单三档默认、草稿、关闭重开已测，焦点与滚动已记录；其他编辑/处理分支及切换记录尚未完整覆盖"
+        "reason": "2026-12-14 交互及业务续验。三档分别执行 Escape 以及表单提供的关闭和取消。弹窗退出，遮罩回收，焦点回到原打开按钮。"
       },
       {
         "id": "E01",
@@ -3015,9 +3171,19 @@
         "id": "B03",
         "action": "查看数字+单位、百分号、搜索前缀等组合控件",
         "expected": "只有清晰完整的外框，无框套框、双重圆角或不协调的接缝；后缀不会挤压数值",
-        "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+        "result": "不适用",
+        "evidence": [
+          "../../UIQA-20261214/workflow-500/逐项执行台账.md",
+          "../../UIQA-20261214/workflow-500/screenshots/sample-deliveries-visual-1440.png",
+          "../../UIQA-20261214/workflow-500/screenshots/sample-deliveries-visual-1280.png",
+          "../../UIQA-20261214/workflow-500/screenshots/sample-deliveries-visual-390.png",
+          "../../UIQA-20261214/workflow-500/screenshots/sample-deliveries-create-1440.png",
+          "../../UIQA-20261214/workflow-500/screenshots/sample-deliveries-create-1280.png",
+          "../../UIQA-20261214/workflow-500/screenshots/sample-deliveries-create-390.png",
+          "../../UIQA-20261214/workflow-500/screenshots/sample-deliveries-list-1440.png",
+          "../../UIQA-20261214/workflow-500/screenshots/sample-deliveries-list-1280.png"
+        ],
+        "reason": "2026-12-14 交互及业务续验。三档核对当前页面及进入的表单布局，并对照对应前端模块的输入控件。可见字段未使用带单位、百分号或搜索前缀的组合控件。"
       },
       {
         "id": "B04",
@@ -3066,11 +3232,20 @@
         "id": "B07",
         "action": "查看复选框、单选框、开关与标签",
         "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查",
-        "result": "未测",
+        "result": "不适用",
         "evidence": [
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/workflow-500/逐项执行台账.md",
+          "../../UIQA-20261214/workflow-500/screenshots/sample-deliveries-visual-1440.png",
+          "../../UIQA-20261214/workflow-500/screenshots/sample-deliveries-visual-1280.png",
+          "../../UIQA-20261214/workflow-500/screenshots/sample-deliveries-visual-390.png",
+          "../../UIQA-20261214/workflow-500/screenshots/sample-deliveries-create-1440.png",
+          "../../UIQA-20261214/workflow-500/screenshots/sample-deliveries-create-1280.png",
+          "../../UIQA-20261214/workflow-500/screenshots/sample-deliveries-create-390.png",
+          "../../UIQA-20261214/workflow-500/screenshots/sample-deliveries-list-1440.png",
+          "../../UIQA-20261214/workflow-500/screenshots/sample-deliveries-list-1280.png"
         ],
-        "reason": "三档识别到 0 次复选、单选或开关观察。各分支的可见图形、点击区和标签尚未逐个验证。"
+        "reason": "2026-12-14 交互及业务续验。三档查看可进入的列表、详情与表单，并复核对应前端模块。已核对的业务区域没有独立的复选框、单选框或开关。"
       },
       {
         "id": "B08",
@@ -3252,11 +3427,20 @@
         "id": "D06",
         "action": "滚动长表单和多段操作区",
         "expected": "所有字段、帮助文字和每段按钮可达；固定标题/底栏不遮住最终可操作内容",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "continuation/lifecycle-reverify.json"
+          "continuation/lifecycle-reverify.json",
+          "../../UIQA-20261214/workflow-500/逐项执行台账.md",
+          "../../UIQA-20261214/workflow-500/screenshots/sample-deliveries-form-bottom-1440.png",
+          "../../UIQA-20261214/workflow-500/screenshots/sample-deliveries-form-bottom-1280.png",
+          "../../UIQA-20261214/workflow-500/screenshots/sample-deliveries-form-bottom-390.png",
+          "../../UIQA-20261214/workflow-500/screenshots/sample-deliveries-create-1440.png",
+          "../../UIQA-20261214/workflow-500/screenshots/sample-deliveries-create-1280.png",
+          "../../UIQA-20261214/workflow-500/screenshots/sample-deliveries-create-390.png",
+          "../../UIQA-20261214/workflow-500/screenshots/sample-deliveries-form-reopen-1440.png",
+          "../../UIQA-20261214/workflow-500/screenshots/sample-deliveries-form-reopen-1280.png"
         ],
-        "reason": "10 个主要新增/生成表单三档默认、草稿、关闭重开已测，焦点与滚动已记录；其他编辑/处理分支及切换记录尚未完整覆盖"
+        "reason": "2026-12-14 交互及业务续验。三档实际滚至可滚动的表单区末端，最后一个操作按钮全部位于视口内且中心命中，底栏无覆盖。"
       },
       {
         "id": "D07",
@@ -3608,11 +3792,18 @@
         "id": "B01",
         "action": "对照同一工具栏的输入、选择、日期、按钮",
         "expected": "同类控件高度与上下边缘一致；差异有明确设计目的；不能只检查外框而忽略内容",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/workflow-500/逐项执行台账.md",
+          "../../UIQA-20261214/workflow-500/screenshots/warehouse-inbound-orders-visual-1440.png",
+          "../../UIQA-20261214/workflow-500/screenshots/warehouse-inbound-orders-visual-1280.png",
+          "../../UIQA-20261214/workflow-500/screenshots/warehouse-inbound-orders-visual-390.png",
+          "../../UIQA-20261214/workflow-500/screenshots/warehouse-inbound-orders-list-1440.png",
+          "../../UIQA-20261214/workflow-500/screenshots/warehouse-inbound-orders-list-1280.png",
+          "../../UIQA-20261214/workflow-500/screenshots/warehouse-inbound-orders-list-390.png"
         ],
-        "reason": "三档已记录输入、日期和按钮外框。其余工具栏同规格上下边缘及内容对齐未逐个判定。"
+        "reason": "2026-12-14 交互及业务续验。在三档对照同排工具栏的可比控件，84 对外框高度和顶部差均在 1 CSS 像素内。可见前后缀位于各自外框中央。"
       },
       {
         "id": "B02",
@@ -3638,9 +3829,19 @@
         "id": "B03",
         "action": "查看数字+单位、百分号、搜索前缀等组合控件",
         "expected": "只有清晰完整的外框，无框套框、双重圆角或不协调的接缝；后缀不会挤压数值",
-        "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+        "result": "不适用",
+        "evidence": [
+          "../../UIQA-20261214/workflow-500/逐项执行台账.md",
+          "../../UIQA-20261214/workflow-500/screenshots/warehouse-inbound-orders-visual-1440.png",
+          "../../UIQA-20261214/workflow-500/screenshots/warehouse-inbound-orders-visual-1280.png",
+          "../../UIQA-20261214/workflow-500/screenshots/warehouse-inbound-orders-visual-390.png",
+          "../../UIQA-20261214/workflow-500/screenshots/warehouse-inbound-orders-create-1440.png",
+          "../../UIQA-20261214/workflow-500/screenshots/warehouse-inbound-orders-create-1280.png",
+          "../../UIQA-20261214/workflow-500/screenshots/warehouse-inbound-orders-create-390.png",
+          "../../UIQA-20261214/workflow-500/screenshots/warehouse-inbound-orders-list-1440.png",
+          "../../UIQA-20261214/workflow-500/screenshots/warehouse-inbound-orders-list-1280.png"
+        ],
+        "reason": "2026-12-14 交互及业务续验。三档核对当前页面及进入的表单布局，并对照对应前端模块的输入控件。可见字段未使用带单位、百分号或搜索前缀的组合控件。"
       },
       {
         "id": "B04",
@@ -3689,11 +3890,20 @@
         "id": "B07",
         "action": "查看复选框、单选框、开关与标签",
         "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查",
-        "result": "未测",
+        "result": "不适用",
         "evidence": [
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/workflow-500/逐项执行台账.md",
+          "../../UIQA-20261214/workflow-500/screenshots/warehouse-inbound-orders-visual-1440.png",
+          "../../UIQA-20261214/workflow-500/screenshots/warehouse-inbound-orders-visual-1280.png",
+          "../../UIQA-20261214/workflow-500/screenshots/warehouse-inbound-orders-visual-390.png",
+          "../../UIQA-20261214/workflow-500/screenshots/warehouse-inbound-orders-create-1440.png",
+          "../../UIQA-20261214/workflow-500/screenshots/warehouse-inbound-orders-create-1280.png",
+          "../../UIQA-20261214/workflow-500/screenshots/warehouse-inbound-orders-create-390.png",
+          "../../UIQA-20261214/workflow-500/screenshots/warehouse-inbound-orders-list-1440.png",
+          "../../UIQA-20261214/workflow-500/screenshots/warehouse-inbound-orders-list-1280.png"
         ],
-        "reason": "三档识别到 0 次复选、单选或开关观察。各分支的可见图形、点击区和标签尚未逐个验证。"
+        "reason": "2026-12-14 交互及业务续验。三档查看可进入的列表、详情与表单，并复核对应前端模块。已核对的业务区域没有独立的复选框、单选框或开关。"
       },
       {
         "id": "B08",
@@ -4257,9 +4467,19 @@
         "id": "B03",
         "action": "查看数字+单位、百分号、搜索前缀等组合控件",
         "expected": "只有清晰完整的外框，无框套框、双重圆角或不协调的接缝；后缀不会挤压数值",
-        "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+        "result": "不适用",
+        "evidence": [
+          "../../UIQA-20261214/workflow-500/逐项执行台账.md",
+          "../../UIQA-20261214/workflow-500/screenshots/warehouse-inbound-plans-visual-1440.png",
+          "../../UIQA-20261214/workflow-500/screenshots/warehouse-inbound-plans-visual-1280.png",
+          "../../UIQA-20261214/workflow-500/screenshots/warehouse-inbound-plans-visual-390.png",
+          "../../UIQA-20261214/workflow-500/screenshots/warehouse-inbound-plans-create-1440.png",
+          "../../UIQA-20261214/workflow-500/screenshots/warehouse-inbound-plans-create-1280.png",
+          "../../UIQA-20261214/workflow-500/screenshots/warehouse-inbound-plans-create-390.png",
+          "../../UIQA-20261214/workflow-500/screenshots/warehouse-inbound-plans-list-1440.png",
+          "../../UIQA-20261214/workflow-500/screenshots/warehouse-inbound-plans-list-1280.png"
+        ],
+        "reason": "2026-12-14 交互及业务续验。三档核对当前页面及进入的表单布局，并对照对应前端模块的输入控件。可见字段未使用带单位、百分号或搜索前缀的组合控件。"
       },
       {
         "id": "B04",
@@ -4308,11 +4528,20 @@
         "id": "B07",
         "action": "查看复选框、单选框、开关与标签",
         "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查",
-        "result": "未测",
+        "result": "不适用",
         "evidence": [
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/workflow-500/逐项执行台账.md",
+          "../../UIQA-20261214/workflow-500/screenshots/warehouse-inbound-plans-visual-1440.png",
+          "../../UIQA-20261214/workflow-500/screenshots/warehouse-inbound-plans-visual-1280.png",
+          "../../UIQA-20261214/workflow-500/screenshots/warehouse-inbound-plans-visual-390.png",
+          "../../UIQA-20261214/workflow-500/screenshots/warehouse-inbound-plans-create-1440.png",
+          "../../UIQA-20261214/workflow-500/screenshots/warehouse-inbound-plans-create-1280.png",
+          "../../UIQA-20261214/workflow-500/screenshots/warehouse-inbound-plans-create-390.png",
+          "../../UIQA-20261214/workflow-500/screenshots/warehouse-inbound-plans-list-1440.png",
+          "../../UIQA-20261214/workflow-500/screenshots/warehouse-inbound-plans-list-1280.png"
         ],
-        "reason": "三档识别到 0 次复选、单选或开关观察。各分支的可见图形、点击区和标签尚未逐个验证。"
+        "reason": "2026-12-14 交互及业务续验。三档查看可进入的列表、详情与表单，并复核对应前端模块。已核对的业务区域没有独立的复选框、单选框或开关。"
       },
       {
         "id": "B08",
@@ -4884,9 +5113,19 @@
         "id": "B03",
         "action": "查看数字+单位、百分号、搜索前缀等组合控件",
         "expected": "只有清晰完整的外框，无框套框、双重圆角或不协调的接缝；后缀不会挤压数值",
-        "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+        "result": "不适用",
+        "evidence": [
+          "../../UIQA-20261214/workflow-500/逐项执行台账.md",
+          "../../UIQA-20261214/workflow-500/screenshots/warehouse-outbound-plans-visual-1440.png",
+          "../../UIQA-20261214/workflow-500/screenshots/warehouse-outbound-plans-visual-1280.png",
+          "../../UIQA-20261214/workflow-500/screenshots/warehouse-outbound-plans-visual-390.png",
+          "../../UIQA-20261214/workflow-500/screenshots/warehouse-outbound-plans-create-1440.png",
+          "../../UIQA-20261214/workflow-500/screenshots/warehouse-outbound-plans-create-1280.png",
+          "../../UIQA-20261214/workflow-500/screenshots/warehouse-outbound-plans-create-390.png",
+          "../../UIQA-20261214/workflow-500/screenshots/warehouse-outbound-plans-list-1440.png",
+          "../../UIQA-20261214/workflow-500/screenshots/warehouse-outbound-plans-list-1280.png"
+        ],
+        "reason": "2026-12-14 交互及业务续验。三档核对当前页面及进入的表单布局，并对照对应前端模块的输入控件。可见字段未使用带单位、百分号或搜索前缀的组合控件。"
       },
       {
         "id": "B04",
@@ -4946,11 +5185,20 @@
         "id": "B07",
         "action": "查看复选框、单选框、开关与标签",
         "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查",
-        "result": "未测",
+        "result": "不适用",
         "evidence": [
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/workflow-500/逐项执行台账.md",
+          "../../UIQA-20261214/workflow-500/screenshots/warehouse-outbound-plans-visual-1440.png",
+          "../../UIQA-20261214/workflow-500/screenshots/warehouse-outbound-plans-visual-1280.png",
+          "../../UIQA-20261214/workflow-500/screenshots/warehouse-outbound-plans-visual-390.png",
+          "../../UIQA-20261214/workflow-500/screenshots/warehouse-outbound-plans-create-1440.png",
+          "../../UIQA-20261214/workflow-500/screenshots/warehouse-outbound-plans-create-1280.png",
+          "../../UIQA-20261214/workflow-500/screenshots/warehouse-outbound-plans-create-390.png",
+          "../../UIQA-20261214/workflow-500/screenshots/warehouse-outbound-plans-list-1440.png",
+          "../../UIQA-20261214/workflow-500/screenshots/warehouse-outbound-plans-list-1280.png"
         ],
-        "reason": "三档识别到 0 次复选、单选或开关观察。各分支的可见图形、点击区和标签尚未逐个验证。"
+        "reason": "2026-12-14 交互及业务续验。三档查看可进入的列表、详情与表单，并复核对应前端模块。已核对的业务区域没有独立的复选框、单选框或开关。"
       },
       {
         "id": "B08",
@@ -5536,9 +5784,19 @@
         "id": "B03",
         "action": "查看数字+单位、百分号、搜索前缀等组合控件",
         "expected": "只有清晰完整的外框，无框套框、双重圆角或不协调的接缝；后缀不会挤压数值",
-        "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+        "result": "不适用",
+        "evidence": [
+          "../../UIQA-20261214/workflow-500/逐项执行台账.md",
+          "../../UIQA-20261214/workflow-500/screenshots/warehouse-outbound-orders-visual-1440.png",
+          "../../UIQA-20261214/workflow-500/screenshots/warehouse-outbound-orders-visual-1280.png",
+          "../../UIQA-20261214/workflow-500/screenshots/warehouse-outbound-orders-visual-390.png",
+          "../../UIQA-20261214/workflow-500/screenshots/warehouse-outbound-orders-create-1440.png",
+          "../../UIQA-20261214/workflow-500/screenshots/warehouse-outbound-orders-create-1280.png",
+          "../../UIQA-20261214/workflow-500/screenshots/warehouse-outbound-orders-create-390.png",
+          "../../UIQA-20261214/workflow-500/screenshots/warehouse-outbound-orders-list-1440.png",
+          "../../UIQA-20261214/workflow-500/screenshots/warehouse-outbound-orders-list-1280.png"
+        ],
+        "reason": "2026-12-14 交互及业务续验。三档核对当前页面及进入的表单布局，并对照对应前端模块的输入控件。可见字段未使用带单位、百分号或搜索前缀的组合控件。"
       },
       {
         "id": "B04",
@@ -5587,11 +5845,20 @@
         "id": "B07",
         "action": "查看复选框、单选框、开关与标签",
         "expected": "图标不被输入框规则放大，文字同行居中；图形尺寸与点击区域分别检查",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/workflow-500/逐项执行台账.md",
+          "../../UIQA-20261214/workflow-500/screenshots/warehouse-outbound-orders-draft-checkbox-1440.png",
+          "../../UIQA-20261214/workflow-500/screenshots/warehouse-outbound-orders-draft-checkbox-1280.png",
+          "../../UIQA-20261214/workflow-500/screenshots/warehouse-outbound-orders-draft-checkbox-390.png",
+          "../../UIQA-20261214/workflow-500/screenshots/warehouse-outbound-orders-visual-1440.png",
+          "../../UIQA-20261214/workflow-500/screenshots/warehouse-outbound-orders-visual-1280.png",
+          "../../UIQA-20261214/workflow-500/screenshots/warehouse-outbound-orders-visual-390.png",
+          "../../UIQA-20261214/workflow-500/screenshots/warehouse-outbound-orders-list-1440.png",
+          "../../UIQA-20261214/workflow-500/screenshots/warehouse-outbound-orders-list-1280.png"
         ],
-        "reason": "三档识别到 0 次复选、单选或开关观察。各分支的可见图形、点击区和标签尚未逐个验证。"
+        "reason": "2026-12-14 交互及业务续验。三档实际通过标签选中并恢复复选框，测量 3 个 checkbox/radio 图形与标签包围盒，图形大小及垂直中心均在预期范围。"
       },
       {
         "id": "B08",
@@ -5913,12 +6180,19 @@
         "id": "F02",
         "action": "对照汇总与明细",
         "expected": "件数、剩余数量、余额、图片数口径一致；已完成任务不误计为待处理，筛选范围明确",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "continuation/detail-consistency.json",
-          "continuation/sample-original-record.json"
+          "continuation/sample-original-record.json",
+          "../../UIQA-20261214/workflow-500/逐项执行台账.md",
+          "../../UIQA-20261214/workflow-500/screenshots/warehouse-outbound-orders-list-1440.png",
+          "../../UIQA-20261214/workflow-500/screenshots/warehouse-outbound-orders-list-1280.png",
+          "../../UIQA-20261214/workflow-500/screenshots/warehouse-outbound-orders-list-390.png",
+          "../../UIQA-20261214/workflow-500/screenshots/warehouse-outbound-orders-detail-0-1440.png",
+          "../../UIQA-20261214/workflow-500/screenshots/warehouse-outbound-orders-detail-0-1280.png",
+          "../../UIQA-20261214/workflow-500/screenshots/warehouse-outbound-orders-detail-0-390.png"
         ],
-        "reason": "已有记录的状态/数量已核对：100−21−20=59，样品 3−1=2；其他记录状态、口径与授权闭环尚未完整覆盖"
+        "reason": "2026-12-14 交互及业务续验。XP-OUT-33A95C 的实际出库明细 1 行，数量合计 20.00，与列表行和出库统计一致。库存查询的可用库存按独立口径显示。"
       },
       {
         "id": "F03",
@@ -6118,11 +6392,18 @@
         "id": "B01",
         "action": "对照同一工具栏的输入、选择、日期、按钮",
         "expected": "同类控件高度与上下边缘一致；差异有明确设计目的；不能只检查外框而忽略内容",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261214/workflow-500/逐项执行台账.md",
+          "../../UIQA-20261214/workflow-500/screenshots/warehouse-stocktakes-visual-1440.png",
+          "../../UIQA-20261214/workflow-500/screenshots/warehouse-stocktakes-visual-1280.png",
+          "../../UIQA-20261214/workflow-500/screenshots/warehouse-stocktakes-visual-390.png",
+          "../../UIQA-20261214/workflow-500/screenshots/warehouse-stocktakes-list-1440.png",
+          "../../UIQA-20261214/workflow-500/screenshots/warehouse-stocktakes-list-1280.png",
+          "../../UIQA-20261214/workflow-500/screenshots/warehouse-stocktakes-list-390.png"
         ],
-        "reason": "三档已记录输入、日期和按钮外框。其余工具栏同规格上下边缘及内容对齐未逐个判定。"
+        "reason": "2026-12-14 交互及业务续验。在三档对照同排工具栏的可比控件，6 对外框高度和顶部差均在 1 CSS 像素内。可见前后缀位于各自外框中央。"
       },
       {
         "id": "B02",
@@ -6568,12 +6849,19 @@
         "id": "F03",
         "action": "用页面现有金额核算比例、单位和舍入",
         "expected": "比例只转换一次；百分号、币种和小数位正确；不同币种不无说明相加",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "continuation/detail-consistency.json",
-          "continuation/sample-original-record.json"
+          "continuation/sample-original-record.json",
+          "../../UIQA-20261214/workflow-500/逐项执行台账.md",
+          "../../UIQA-20261214/workflow-500/screenshots/warehouse-stocktakes-list-1440.png",
+          "../../UIQA-20261214/workflow-500/screenshots/warehouse-stocktakes-list-1280.png",
+          "../../UIQA-20261214/workflow-500/screenshots/warehouse-stocktakes-list-390.png",
+          "../../UIQA-20261214/workflow-500/screenshots/warehouse-stocktakes-detail-0-1440.png",
+          "../../UIQA-20261214/workflow-500/screenshots/warehouse-stocktakes-detail-0-1280.png",
+          "../../UIQA-20261214/workflow-500/screenshots/warehouse-stocktakes-detail-0-390.png"
         ],
-        "reason": "已有记录的状态/数量已核对：100−21−20=59，样品 3−1=2；其他记录状态、口径与授权闭环尚未完整覆盖"
+        "reason": "2026-12-14 交互及业务续验。打开 ST-Z5VPWB 核对实盘减账面及单位。明细 79 − 100 = -21 pcs，差异汇总与列表相符。"
       },
       {
         "id": "F04",

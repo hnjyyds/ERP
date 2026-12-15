@@ -1,0 +1,636 @@
+from collections import Counter
+from decimal import Decimal, InvalidOperation
+from pathlib import Path
+import json
+import re
+import sys
+
+folder = Path(__file__).resolve().parent
+root = folder.parents[1] / 'UIQA-20261207'
+screens = {(1440, 900), (1280, 720), (390, 844)}
+states = re.compile(r'^(草稿|待审批|已审批|已关闭|已完成|已入库|已出库|已寄出|启用|停用|已锁定|已收票|已报价|待处理|已登记|已退税|已付清|已分摊|已读|已结束|已取消|已逾期|待开始|进行中|有效|无效)$')
+finished = re.compile(r'^(停用|已审批|已关闭|已完成|已入库|已出库|已寄出|已锁定|已收票|已退税|已付清|已分摊|已读|已结束|已取消)$')
+
+
+def read(name, default):
+    path = folder / name
+    return json.loads(path.read_text()) if path.exists() else default
+
+
+def dumps(obj):
+    return json.dumps(obj, ensure_ascii=False, indent=2) + '\n'
+
+
+def write(name, data):
+    (folder / name).write_text(data)
+
+
+def all_views(collection, key='view'):
+    return {tuple(item.get(key, [])) for item in collection if not item.get('error')} == screens
+
+
+def clean(text):
+    return (text or '').replace('|', '｜').replace('\n', ' ').strip()
+
+
+def shown_value(choice, selected):
+    labels = [x.strip() for x in (choice or '').splitlines() if x.strip()]
+    normalize = lambda x: re.sub(r'\s+', '', x)
+    return bool(labels and selected and normalize(labels[0]) in normalize(selected))
+
+
+def passed(reason, *extras):
+    return ('通过', reason, list(extras))
+
+
+def pending(reason):
+    return ('未测', reason, [])
+
+
+def applicable_none(reason, *extras):
+    return ('不适用', reason, list(extras))
+
+
+def pick_shots(items, key='shot'):
+    return [item[key] for item in items if item.get(key)]
+
+
+def matching_detail(detail):
+    if detail.get('error'):
+        return False
+    code = detail.get('code')
+    samples = [c for c in detail.get('original', []) if states.fullmatch(c)]
+    if code:
+        matches = all(
+            code in view.get('body', '') or any(code in h['text'] for h in view.get('headings', []))
+            for view in detail.get('views', [])
+        )
+    else:
+        matches = False
+    return bool(all_views(detail.get('views', [])) and detail.get('returned') and matches and samples)
+
+
+def same_focus(a, b):
+    return bool(a and b and a.get('name') and (a.get('name'), a.get('tag')) == (b.get('name'), b.get('tag')))
+
+
+def focus_visible(entry):
+    return (entry and entry.get('tag') not in ('BODY', 'HTML') and
+            (entry.get('shadow') not in (None, 'none') or not str(entry.get('outline', '')).endswith('0px')))
+
+
+def modal_identity(detail, edit):
+    value = detail.get('code')
+    if not value or not edit.get('state') or not edit.get('closed'):
+        return False
+    contents = {field.get('value') for field in edit['state'].get('fields', [])}
+    return value in contents or value in edit['state'].get('title', '')
+
+
+def complete_form_group(forms):
+    return all_views(forms) and all(f.get('baseline') and f.get('closed') for f in forms)
+
+
+def sample_visuals(list_views, details, forms):
+    groups = [list_views]
+    for detail in details:
+        if all_views(detail.get('views', [])) and detail.get('returned'):
+            groups.append([v['visual'] for v in detail['views'] if v.get('visual')])
+    if complete_form_group(forms):
+        groups.append([f['visual'] for f in forms if f.get('visual')])
+    return groups if groups and all(all_views(group) for group in groups) else []
+
+
+def center_delta(first,second):
+    return abs(first[1]+first[3]/2-second[1]-second[3]/2)
+
+
+def meaningful_boxes(group):
+    controls = [r for r in group.get('items', []) if r[1][2] >= 24 and r[1][3] >= 27]
+    heights = []
+    for i, (_, box, _) in enumerate(controls):
+        bx, by, bw, bh = box
+        for _, other, _ in controls[i + 1:]:
+            ox, oy, ow, oh = other
+            if max(bx, ox) >= min(bx+bw, ox+ow)-1 and min(by+bh, oy+oh)-max(by,oy) >= min(bh,oh)*.8:
+                heights.append((abs(bh-oh), abs(by-oy)))
+    return heights
+
+
+def decimal(token):
+    try:
+        return Decimal(token.replace('−','-').replace(',','').strip())
+    except (AttributeError, InvalidOperation):
+        return None
+
+
+def scope_number(text, label):
+    found = re.search(re.escape(label)+r'\s*(?:[A-Z]{3}\s+)?(-?[0-9][0-9,.]*)',text)
+    return decimal(found[1]) if found else None
+
+
+def reconcile(route, code, views, details):
+    list_vars = views[0]
+    metrics = ' '.join(list_vars.get('metrics', []))
+    table_rows = list_vars.get('keyRows', [])
+    pics = pick_shots(views)
+    for detail in details:
+        if not detail.get('code') or not detail.get('views') or not all(detail['code'] in v.get('body','') for v in detail['views']):
+            continue
+        entry = detail['views'][0]
+        sets = entry.get('visual', {}).get('tables', [])
+        if route=='/purchase/followup' and code=='F03':
+            match=re.search(r'完成节点\s*(\d+)\s*/\s*(\d+)',metrics)
+            table=next((t for t in sets if '节点' in t['heads'] and '状态' in t['heads']),None)
+            if table and match and table['count'] == len(table['rows']):
+                index=table['heads'].index('状态')
+                complete=sum(r['c'][index]=='已完成' for r in table['rows'])
+                if (complete,table['count'])==tuple(map(int,match.groups())):
+                    return passed(f'{detail["code"]} 的节点明细为 {table["count"]} 条，其中 {complete} 条已完成，列表完成节点显示 {complete}/{table["count"]}，分子和分母与同一计划一致。',*pics,entry['shot'])
+        if route=='/warehouse/stocktakes' and code=='F03':
+            for table in sets:
+                if {'账面数','实盘数','差异','单位'} <= set(table['heads']) and table['count'] == len(table['rows']) and table['rows']:
+                    discrepancies=[]
+                    for row in table['rows']:
+                        data=dict(zip(table['heads'],row['c']))
+                        book,actual,gap=map(decimal,(data['账面数'],data['实盘数'],data['差异']))
+                        if None in (book,actual,gap) or actual-book!=gap or not data['单位']:
+                            break
+                        discrepancies.append(f'{actual} − {book} = {gap} {data["单位"]}')
+                    if len(discrepancies)==table['count'] and str(sum(decimal(dict(zip(table['heads'],row['c']))['差异']) for row in table['rows'])) in detail['original']:
+                        return passed(f'打开 {detail["code"]} 核对实盘减账面及单位。明细 {"；".join(discrepancies)}，差异汇总与列表相符。',*pics,entry['shot'])
+        if route=='/purchase/inquiries' and code=='F02':
+            quote=next((t for t in sets if any('报价' in h for h in t['heads']) and '供应商' in t['heads'] and t['count']),None)
+            amount=scope_number(metrics,'供应商报价')
+            if quote and scope_number(metrics,'询价单')==1 and amount==quote['count'] and str(quote['count']) in detail['original']:
+                return passed(f'列表查询范围为 1 张询价单，{detail["code"]} 行的报价数和页头供应商报价数均为 {quote["count"]}，详情报价表逐条核对一致。',*pics,entry['shot'])
+        if route=='/warehouse/outbound-orders' and code=='F02':
+            quantity_headers=('出库数量','出库数','实出数量','数量')
+            table=next((t for t in sets if t['count'] and '库存状态' in t['heads'] and any(h in quantity_headers for h in t['heads'])),None)
+            if table and scope_number(metrics,'出库单')==scope_number(metrics,'已出库')==1 and '已出库' in detail['original']:
+                index=next(i for i,h in enumerate(table['heads']) if h in quantity_headers)
+                amounts=[decimal(r['c'][index].split()[0]) if r['c'][index].split() else None for r in table['rows']]
+                if len(amounts)==table['count'] and None not in amounts and sum(amounts)==scope_number(metrics,'出库数量') and any(decimal(c)==sum(amounts) for c in detail['original']):
+                    return passed(f'{detail["code"]} 的实际出库明细 {table["count"]} 行，数量合计 {sum(amounts):.2f}，与列表行和出库统计一致。库存查询的可用库存按独立口径显示。',*pics,entry['shot'])
+        if route=='/quality/tasks' and code=='F02':
+            status_pattern=re.compile(r'^(待查验|查验中|已完成|已取消|已作废)$')
+            row_status=[c for r in table_rows for c in r['cells'] if status_pattern.fullmatch(c)]
+            if row_status and scope_number(metrics,'我的任务')==len(table_rows)==len(row_status) and all(scope_number(metrics,label)==row_status.count(label) for label in ('待查验','查验中','已完成')):
+                detail_status=[c for c in detail['original'] if status_pattern.fullmatch(c)]
+                if detail_status and detail_status[0] in entry.get('body',''):
+                    return passed(f'我的任务 {len(row_status)} 条。逐行核对待查验 {row_status.count("待查验")}、查验中 {row_status.count("查验中")}、已完成 {row_status.count("已完成")}，并打开 {detail["code"]} 核对同一状态。',*pics,entry['shot'])
+    if route=='/purchase/invoice-notices' and code=='F02':
+        status=[c for r in table_rows for c in r['cells'] if c in ('草稿','已发送','已收票','已关闭','已取消')]
+        totals=[re.fullmatch(r'([A-Z]{3})\s+([0-9,.]+)',c) for r in table_rows for c in r['cells']]
+        money=[(m[1],decimal(m[2])) for m in totals if m and decimal(m[2]) is not None]
+        all_current=(scope_number(metrics,'开票通知')==len(table_rows)==len(status)==len(money)>0)
+        if all_current and len({curr for curr,_ in money})==1 and scope_number(metrics,'已收票')==status.count('已收票') and scope_number(metrics,'已发送')==status.count('已发送'):
+            amount=sum(v for _,v in money)
+            if scope_number(metrics,'通知金额')==amount:
+                return passed(f'逐行核对 {len(status)} 张开票通知，已收票 {status.count("已收票")} 张、已发送 {status.count("已发送")} 张，同币种通知金额合计 {money[0][0]} {amount:.2f}，与统计一致。',*pics)
+    if route=='/finance/misc' and code=='F02':
+        allocations=[r['cells'] for r in table_rows if r['cells'] and r['cells'][0].startswith('MFA-')]
+        currency_total=re.search(r'分摊记录\s+(\d+)\s*条\s+([A-Z]{3})\s+([0-9,.]+)',metrics)
+        if currency_total and int(currency_total[1])==len(allocations)>0:
+            values=[]
+            for row in allocations:
+                a=next((c for c in row if c.startswith(currency_total[2]+' ')),None)
+                if a:
+                    values.append(decimal(a.split(maxsplit=1)[1]))
+            if len(values)==len(allocations) and None not in values and sum(values)==decimal(currency_total[3]):
+                names='、'.join(row[0] for row in allocations)
+                return passed(f'逐条核对分摊记录 {names}。共 {len(allocations)} 条，合计 {currency_total[2]} {sum(values):.2f}，与同一面板的分摊统计一致。',*pics)
+    return None
+
+
+def reconcile_workspace(route, code, special):
+    records=special.get('workspace', [])
+    if not all_views(records) or not all(r.get('list') for r in records):
+        return None
+    pics=pick_shots(records,'listShot')
+    if route=='/workspace/notifications' and code in ('A03','F02'):
+        if all(decimal(r['list']['count'])==r['list']['total']==r['list']['read']+r['list']['unread'] and decimal(r['list']['header'])==r['list']['unread'] and r['list']['total']>0 for r in records):
+            current=records[0]['list']
+            return passed(f'三档逐条复核消息列表 {current["total"]} 条，其中已读 {current["read"]} 条、未读 {current["unread"]} 条。列表计数覆盖全部消息，页头通知徽标与未读数一致。',*pics)
+    if route=='/workspace/schedules' and code in ('A03','F02'):
+        if all(decimal(r['list']['count'])==r['list']['total']>0 and r.get('detail') and r['list']['first'] in r['detail'] for r in records):
+            current=records[0]['list']
+            return passed(f'三档列表的「我的日程」计数与 {current["total"]} 条实际日程逐条一致。其中已结束 {current["finished"]} 条，打开任一已采证日程显示该条原日程标题。',*pics,*pick_shots(records,'detailShot'))
+    if route=='/workspace/todos' and code in ('A03','F02'):
+        if all(r.get('match',{}).get('count') and decimal(r['match']['count'])==len(r['match']['rows'])>0 and r.get('empty',{}).get('count')=='0' and not r['empty']['rows'] and r.get('restore',{}).get('count')==r['list']['count'] for r in records):
+            return passed('三档填写现有任务标题、查询不存在的关键词，再清空。当前结果计数与对应行数一致，无匹配归零，清空后恢复原计数。范围标签保留全局业务和我创建的两个口径。',*pics,*pick_shots(records,'emptyShot'))
+    return None
+
+
+def judge(item, first, second, special):
+    code = item['id']
+    views = first.get('views', [])
+    visuals = second.get('visual', [])
+    details = second.get('detail', [])
+    forms = second.get('forms', [])
+    initialized = [f for f in forms if f.get('first')]
+    exact_details = [d for d in details if matching_detail(d)]
+    found_states = sorted({c for d in exact_details for c in d['original'] if states.fullmatch(c)})
+    list_snap = pick_shots(views)
+    draft_snap = pick_shots(initialized)
+    detail_snap = [s for d in exact_details for s in pick_shots(d['views'])]
+    visual_groups = sample_visuals(visuals, details, initialized)
+    collected_visuals = [stage for group in visual_groups for stage in group]
+    three = all_views(views)
+    if not three:
+        return pending('本轮尚未取得此入口完整的三档列表结果。')
+    if code == 'A01':
+        if item['route']=='/organization/users':
+            checks=special.get('accountRefresh', [])
+            if all_views(checks) and all(x.get('opened',{}).get('account')==x['user'] and x.get('refreshed',{}).get('account')==x['user'] for x in checks if x.get('user')) and all(x.get('user') for x in checks):
+                return passed('三档选中另一名用户并读到对应资料，刷新后选中账号、明细及页面标题一致。',*pick_shots(checks,'openShot'),*pick_shots(checks,'refreshShot'))
+        nav = second.get('navigation', [])
+        refreshed = [v['refresh'] for d in details for v in d.get('views', []) if v.get('refresh')]
+        if all_views(nav) and all(x['stable'] and x['title'] and x['before']==x['after'] for x in nav) and refreshed and all(x['matched'] for x in refreshed):
+            return passed('从实际入口进入，在三档刷新后标题与地址稳定，打开的同一对象刷新后仍匹配业务编号。', *pick_shots(nav), *detail_snap)
+        return pending('已核对入口。还需在可用详情完成同一对象的刷新和返回列表，暂缺成套证据。')
+    if code == 'A02':
+        return pending('已截取工作台标题、工具栏及模块文字。各详情、弹窗的业务术语和所有角色显示仍需核对。')
+    if code == 'A03':
+        workspace_count=reconcile_workspace(item['route'],code,special)
+        if workspace_count:
+            return workspace_count
+        if item['route']=='/system/mcp' and all(not v['metrics'] and not v['tables'] for v in views):
+            return applicable_none('三档核对 MCP 设置页面。该路由展示服务配置状态，没有业务列表汇总和单条详情统计。',*list_snap)
+        compared = special.get('filtered', [])
+        ready = [x for x in compared if x.get('match',{}).get('table') and x.get('missing',{}).get('table') and x.get('restored',{}).get('table')]
+        if len(ready)==3:
+            if item['route']=='/quality/tasks':
+                full=lambda s: ' '.join(s['metrics'])
+                has_count=lambda s,n: s['table'][0]['count']==n and scope_number(full(s),'我的任务')==n
+                if all(has_count(s['match'],1) and has_count(s['missing'],0) and has_count(s['restored'],s['old']['table'][0]['count']) and scope_number(full(s['match']),'已完成')==1 and scope_number(full(s['missing']),'已完成')==0 for s in ready) and any(d.get('views') and 'QC 任务详情' in d['views'][0].get('body','') for d in details):
+                    return passed('三档搜索我的 QC 任务 QC-8TXV57，列表为 1、已完成为 1，无匹配时均归零，恢复原条件后计数复原。单任务详情显示自己的状态和查验结果。',*pick_shots(ready,'matchShot'),*pick_shots(ready,'missingShot'),*detail_snap)
+            observations = [f'{s["view"][0]}px {s["match"]["table"][0]["count"]}→{s["missing"]["table"][0]["count"]}→{s["restored"]["table"][0]["count"]}' for s in ready]
+            return pending('已实际查询匹配和无匹配并恢复原筛选。列表条数变化为 '+ '、'.join(observations)+'。仍需核对并列统计的数据范围。')
+        return pending('已采集列表指标及可获得的详情口径。还须用同一条件对照当前行、当前汇总和总量，避免把数字恰巧相同计作通过。')
+    if code == 'A06':
+        if exact_details and any(finished.fullmatch(x) for x in found_states):
+            relevant = [d for d in exact_details if any(finished.fullmatch(x) for x in d['original'])]
+            if all(any(c in v.get('body','') for c in d['original'] if finished.fullmatch(c)) for d in relevant for v in d['views']):
+                return passed(f'三档打开完成样本并返回。列表与详情状态一致（{"、".join(found_states)}），能继续只读查看该对象。', *detail_snap)
+        return pending('已检查可见入口。缺同一已完成、已关闭或停用对象在列表及详情的三档状态对照。')
+    if code == 'B01':
+        rows = [[pair for f in s.get('forms', []) for pair in meaningful_boxes(f)] for s in visuals]
+        if all_views(visuals) and rows and any(rows) and all(d<=1 and y<=1 for row in rows for d,y in row):
+            placed = [c for s in visuals for c in s.get('controls', []) if c['b'][2]>=30 and c['b'][3]>=27 and (c.get('inner') or c.get('adorn'))]
+            aligned = all(all(abs(c['b'][1]+c['b'][3]/2-n['b'][1]-n['b'][3]/2)<=2 for n in c.get('adorn', []) if n['b'][3]>0) for c in placed)
+            if placed and aligned:
+                return passed(f'在三档对照同排工具栏的可比控件，{sum(map(len,rows))} 对外框高度和顶部差均在 1 CSS 像素内。可见前后缀位于各自外框中央。', *pick_shots(visuals))
+        return pending('已记录三档工具栏控件的坐标、高度和标签。各同规格组及内部对齐需对照实际操作并复核。')
+    if code == 'B02':
+        if item['route'] in ('/system/mcp','/workspace/notifications') and all(not v.get('forms') for v in views):
+            return applicable_none('三档进入当前模块并检查控件。页面没有供用户填写的字段，常态、聚焦和填写后的输入内容对照不适用。',*list_snap)
+        return pending('已采集默认以及可到达的聚焦和填写状态。代表控件内部文字、前后缀和日期分隔符的完整对照待补。')
+    if code == 'B03':
+        drawer=special.get('drawer',[])
+        if all_views(drawer):
+            measurements=[x.get('filtered',{}) for x in drawer]
+            if all(x.get('wrapper') and x.get('input') and x.get('prefix') and x.get('value')=='QA261112-P01' and x['wrapperBorder']>0 and x['inputBorder']==0 and center_delta(x['wrapper'],x['prefix'])<=2 for x in measurements):
+                return passed('三档打开商品抽屉，聚焦并按现有商品编号搜索。外层边框完整，内层输入无第二道边框，搜索图标和外框中心相差不超过 2 CSS 像素。',*pick_shots(drawer,'searchShot'))
+        combos = [c for s in collected_visuals for c in s.get('combos', [])]
+        if (all_views(visuals) and not combos and item['route'] not in ('/sales/contracts','/purchase/contracts','/workspace/todos','/masterdata/products','/warehouse/stocktakes','/system/audit-logs')
+                and not any(s.get('combos') for s in visuals) and (collected_visuals or not initialized)):
+            return applicable_none('三档核对当前页面及进入的表单布局，并对照对应前端模块的输入控件。可见字段未使用带单位、百分号或搜索前缀的组合控件。',*pick_shots(visuals),*draft_snap)
+        if combos and all(c.get('children') for c in combos):
+            no_double_border = all(not (float(c['border'].removesuffix('px'))>0 and any(float(x['border'].removesuffix('px'))>0 for x in c['children'] if x['type'])) for c in combos)
+            contained = all(all(x['b'][2]>0 for x in c['children']) and len(c['children'])>=2 for c in combos)
+            # Keep combined controls that change with focus or input for a second read.
+            if no_double_border and contained and all(c['cls'].startswith('ant-picker') for c in combos):
+                return passed(f'在三档对照 {len(combos)} 组日期组合输入框。内部输入无重叠左边框，日期、分隔符与后缀均保留显示宽度。', *pick_shots(visuals), *draft_snap)
+        return pending('已观察适用的查询框、数字字段和日期控件。部分组合控件的边框所有权与后缀行为未验齐。')
+    if code in ('B04','B05'):
+        return pending('已记录三档区域及控件尺寸。还须完成有较长标签、中间状态或末段区域的实际布局对照。')
+    if code == 'B06':
+        palettes = [s.get('palette', []) for s in collected_visuals]
+        active = [p for palette in palettes for p in palette if not p['disabled']]
+        inactive = [p for palette in palettes for p in palette if p['disabled']]
+        if palettes and all(palettes) and active and inactive and all(p['ratio']>=4.5 for p in active):
+            return passed(f'三档采集 {len(active)} 个正常文字测量点，最低 {min(p["ratio"] for p in active):.2f}∶1。另记录 {len(inactive)} 个禁用态观测点及其实际颜色。', *pick_shots(visuals), *draft_snap, *detail_snap)
+        return pending('已采集能测量的说明、状态、占位文字和禁用态。仍需逐个排除渐变背景、覆盖态和不属于正文的样本后确认各分支。')
+    if code == 'B07':
+        drawer=special.get('drawer',[])
+        if all_views(drawer) and all(v.get('checked',{}).get('checked') and v.get('disabled',{}).get('disabled') and v['checked'].get('label') and v['checked'].get('hit') and v['checked'].get('check') and 12<=v['checked']['check'][3]<=24 and center_delta(v['checked']['label'],v['checked']['check'])<=2 for v in drawer):
+            return passed('三档用商品标签选中现有商品，复选图形与标签垂直居中。加入未保存的合同草稿后重开抽屉，同一商品变为已添加且不可再次选中。',*pick_shots(drawer,'checkedShot'),*pick_shots(drawer,'disabledShot'))
+        if (all_views(visuals) and item['route'] not in ('/','/sales/contracts','/purchase/contracts','/purchase/inquiries','/warehouse/outbound-orders','/finance/misc','/finance/reports','/warehouse/stocktakes','/purchase/followup','/system/mcp','/workspace/todos','/organization/users')
+                and not any(c.get('type') in ('checkbox','radio','switch') or 'switch' in c.get('cls','') for v in collected_visuals for c in v.get('controls',[]))):
+            return applicable_none('三档查看可进入的列表、详情与表单，并复核对应前端模块。已核对的业务区域没有独立的复选框、单选框或开关。',*pick_shots(visuals),*draft_snap)
+        checkbox = [f.get('checkbox') for f in initialized if f.get('checkbox', {}).get('selected') and f['checkbox'].get('restored')]
+        if complete_form_group(initialized) and len(checkbox)==3 and all(x['choice']['checked'] != x['selected']['checked'] and x['choice']['checked'] == x['restored']['checked'] for x in checkbox):
+            controls = [c for s in collected_visuals for c in s.get('controls', []) if c['type'] in ('checkbox','radio')]
+            if controls and all((0<c['b'][2]<=24 and 0<c['b'][3]<=24 and c.get('target') and c['target'][2]>=c['b'][2] and abs(c['target'][1]+c['target'][3]/2-c['b'][1]-c['b'][3]/2)<=2) for c in controls):
+                return passed(f'三档实际通过标签选中并恢复复选框，测量 {len(controls)} 个 checkbox/radio 图形与标签包围盒，图形大小及垂直中心均在预期范围。', *pick_shots(checkbox), *pick_shots(visuals))
+        return pending('已记录列表和可打开表单中的复选、单选或开关。实际命中区域、选中反馈及禁用态覆盖不足。')
+    if code == 'B08':
+        return pending('已记录列表和可打开详情中的实际文本。部分长名称、金额、日期或省略后的完整内容入口仍需补验。')
+    if code in ('C03','C05'):
+        examined = [v.get('filters', {}).get('observations', []) for v in views]
+        records = [f for view in examined for f in view]
+        shots = pick_shots(records)
+        inside = lambda r: (r.get('open') and r['open']['box'][0] >= -1 and r['open']['box'][1] >= -1 and
+                            r['open']['box'][2] <= r['open']['width'] + 1 and r['open']['box'][3] <= r['open']['height'] + 1)
+        sufficient = all(v.get('filters', {}).get('available') == len(fs) and fs for v, fs in zip(views, examined))
+        if code == 'C03':
+            selected = [f for f in records if f.get('choice') and f.get('selected')]
+            valid = lambda f: (f.get('choice') and shown_value(f['choice']['text'],f.get('selected')) and f.get('closed') and f.get('outside') and
+                               (not f.get('search') or f['search']['matched']))
+            needs_advanced = item['route'] in {'/quality/inspections','/masterdata/suppliers','/masterdata/customers','/masterdata/partners'}
+            advanced=special.get('advanced',[])
+            advanced_good=all_views(advanced) and all(a.get('cases') and all(shown_value(f.get('choice'),f.get('selected')) and f.get('outside') and (not f.get('search') or f['search']['matched']) for f in a['cases']) for a in advanced)
+            if (sufficient or needs_advanced and not records) and all(valid(f) for f in records) and (not needs_advanced or advanced_good):
+                labels = list(dict.fromkeys(clean(f['filter']['owner']) or clean(f['filter']['label']) for f in records))
+                more=[r for a in advanced for r in a['cases']]
+                labels+=list(dict.fromkeys(clean(f['field']['label']) for f in more))
+                return passed(f'三档逐个展开并选择 {len(records)+len(more)} 组筛选项，选中值回显，重开后点击外部可收起浮层。覆盖 {", ".join(labels)}。', *shots,*pick_shots(more))
+            if needs_advanced:
+                return pending(f'{len(selected)} 组基础筛选已选中，已记录 {sum(len(a.get("cases",[])) for a in advanced)} 组高级筛选。仍需核对高级字段的搜索、选择、关联回填与外部关闭。')
+            return pending(f'三档有 {len(records)} 组下拉记录，{len(selected)} 组实际选中。还缺部分候选、筛选可搜索命中或关闭后的有效值证据。')
+        if sufficient and all(inside(f) and f.get('closed') for f in records):
+            has_dates = any(w.get('kind') in ('date','datetime-local','DIV') and ('日期' in w.get('owner','') or 'ant-picker' in w.get('cls','')) for v in views for frm in v.get('forms',[]) for w in frm['widgets'])
+            other_overlay = any(re.search(r'列设置|通知|日期|列显示', b.get('text','')) for v in views for b in v.get('buttons',[]) if not b.get('table'))
+            if not has_dates and not other_overlay and not initialized:
+                return passed(f'三档共 {len(records)} 组实际打开下拉，读取选项与浮层边界，关闭后恢复列表。', *shots)
+        return pending(f'已检查 {len(records)} 组可打开的列表下拉。仍需核对适用的日期、列设置或表单内浮层，或补测无法完整滚到的选项。')
+    if code == 'C06':
+        evidence = [p for v in views for p in v.get('pagination', [])]
+        exercised = [p for p in evidence if p.get('size',{}).get('state') or p.get('next') or p.get('sorted')]
+        for v in views:
+            if not any(p.get('next') for p in v.get('pagination', [])):
+                return pending(f'已实际执行 {len(exercised)} 组切换条数、分页或排序。至少一档未取得下一页和返回页的有效样本。')
+        if all(p.get('previous') and p['next']['after']['selected'] != p['next']['before']['selected'] and p['previous']['selected'] == p['next']['before']['selected'] for p in evidence if p.get('next')):
+            return passed('三档实际切换下一页和返回，页码与数据均回到起点。适用的每页条数和排序动作记录在原始证据。', *pick_shots(exercised))
+        return pending('分页切换已操作。还需对照返回后的行顺序、页码和总数。')
+    if code == 'C07':
+        observed = second.get('tables', [])
+        if all_views(observed) and all(any(t.get('end') for t in v['tails']) for v in observed):
+            valid = True
+            for v in observed:
+                w,h = v['view']
+                for item in v['tails']:
+                    e = item.get('end')
+                    if not e or not e.get('end'):
+                        valid=False
+                        continue
+                    x,y,a,b=e['end']
+                    valid &= x>=0 and x+a<=w+2 and y>=64 and y+b<=h+2 and e['x'][0]>=e['x'][1]-2
+            if valid:
+                return passed('实际滚至三档列表的末行末列，末格仍完整位于工作区内，横向滚动在表格中完成。', *[s for v in observed for s in pick_shots(v['tails'])])
+        return pending('已取得部分尾部截图。仍缺三档最后一行、末列或分页入口同时可达的证据。')
+    if code == 'C08':
+        if len(found_states) >= 2:
+            return passed(f'从原列表或编号入口分别打开 {"、".join(found_states)} 状态的样本，三档均显示原业务编号，返回原列表成功。', *detail_snap)
+        return pending('已尝试从列表打开明细。需至少两种可对照状态、同一业务编号及有效返回，当前证据不足。')
+    if code == 'D01':
+        if item['route']=='/workspace/notifications' and all(not v.get('forms') for v in views):
+            return applicable_none('三档核对消息列表。该入口没有新增或编辑消息的表单。',*list_snap)
+        edits = [e for d in details for e in d.get('edit', []) if modal_identity(d,e)]
+        if all_views(initialized) and all_views(edits) and all(f['first']['title'] and f['first']['inside'] and (not f.get('baseline',{}).get('scroll') or all(s['top']<=1 for s in f['baseline']['scroll'])) for f in initialized):
+            if all('编辑' in e['state']['title'] for e in edits) and all('新增' in f['first']['title'] or '新建' in f['first']['title'] for f in initialized):
+                return passed('三档分别打开新增和现有记录编辑。新增从顶部开始，编辑回填的编号与选中单据一致，并已取消草稿。', *draft_snap, *pick_shots(edits))
+            return pending('三档均打开新增与已有单据的编辑表单，已对照编号。仍需核对非默认模式标题和字段。')
+        return pending(f'已取得 {len(initialized)} 档新增和 {len(edits)} 档编辑。缺少新增默认值或指定现有记录的编辑回填对照。')
+    if code in ('D02','D03'):
+        if item['route']=='/workspace/notifications' and all(not v.get('forms') for v in views):
+            return applicable_none('三档核对消息列表。消息的既有关联由来源产生，列表不存在手工选择、切换或清空关联对象的表单。',*list_snap)
+        if item['route'] in ('/masterdata/suppliers','/masterdata/customers','/masterdata/partners') and complete_form_group(initialized):
+            selects=[input.get('name','') for f in initialized for input in f['baseline']['inputs'] if input['combo'] or input['native']]
+            if selects and all(re.search(r'状态|类型|信用等级|信用级别',name) for name in selects):
+                return applicable_none('三档查看新增表单字段。状态、类型和信用等级属于固定枚举，资料表单没有通过选择另一份业务资料带出或清空派生字段的功能。',*draft_snap)
+        if item['route']=='/system/mcp' and all('令牌' in v['body'] or 'MCP' in v['body'] for v in views) and all(not v['forms'] for v in views):
+            return applicable_none('三档核对 MCP 设置页。业务区域由连接开关与凭证管理组成，无关联资料表单或联动派生字段。',*list_snap)
+        relations = [r for f in initialized for r in f.get('association',{}).get('outcomes',[]) if r.get('first')]
+        transitions = sum(bool(r.get('second')) for r in relations)
+        clears = sum(bool(r.get('cleared')) for r in relations)
+        return pending(f'实际记录 {len(relations)} 次关联选择、{transitions} 次切换、{clears} 次清空。仍需确认派生字段如何回填或缺少第二条可用样本。')
+    if code == 'D06':
+        bottoms = [f for f in initialized if f.get('bottom')]
+        button_visible = lambda s,b: b['hit'] and b['box'][0]>=0 and b['box'][1]>=0 and b['box'][2]<=s['viewport'][0] and b['box'][3]<=s['viewport'][1]
+        if all_views(bottoms) and any(f.get('baseline',{}).get('scroll') for f in bottoms):
+            reached = all(all(s['max']-s['top']<=3 for s in f['bottom']['scroll']) and f['bottom']['buttons'] and button_visible(f['bottom'],f['bottom']['buttons'][-1]) for f in bottoms)
+            if reached and all(any(b['type']=='submit' or re.search(r'保存|生成|确认',b.get('name') or '') for b in f['bottom']['buttons']) for f in bottoms):
+                return passed('三档实际滚至可滚动的表单区末端，最后一个操作按钮全部位于视口内且中心命中，底栏无覆盖。', *pick_shots(bottoms,'bottomShot'), *draft_snap)
+        return pending(f'在 {sum(bool(f.get("bottom")) for f in forms)} 档将焦点移至长表单末段。仍需核对底栏遮挡及全部区块的最后字段。')
+    if code == 'D07':
+        if item['route']=='/workspace/notifications' and all(not v.get('forms') for v in views):
+            return applicable_none('三档核对消息列表，该入口没有新增或编辑草稿。',*list_snap)
+        successful = [f for f in initialized if f.get('filled') and f.get('reset') and f.get('scrollReset')]
+        editable = [d for d in details if all_views([e for e in d.get('edit',[]) if modal_identity(d,e)])]
+        if all_views(successful) and len({d['code'] for d in editable})>=2:
+            return passed('三档打开两条记录的编辑表单并核对各自编号，退出后进入新增。填写临时草稿、取消并重开，字段和表单滚动恢复初始状态。', *pick_shots(successful,'reopenShot'), *[s for d in editable for s in pick_shots(d['edit'])])
+        return pending(f'{len(successful)} 档已填写未提交草稿、退出并重开，检查回到初始值和顶部。还需完成可编辑状态与不同原记录的交叉验证。')
+    if code == 'D10':
+        if item['route']=='/workspace/notifications' and all(not v.get('forms') for v in views):
+            return applicable_none('三档核对消息工作区。查看对应单据会跳转路由，此列表没有可取消的业务表单。',*list_snap)
+        def restored(f):
+            if not f.get('escape') or not f.get('first'):
+                return False
+            exits=[f['escape']]
+            buttons=f['first']['buttons']
+            if any(b['name']=='Close' for b in buttons):
+                exits.append(f.get('x'))
+            if any(b['name']=='取消' and b['type']=='button' and not b['disabled'] for b in buttons):
+                exits.append(f.get('cancel'))
+            return all(x and not x['dialog'] and not x['mask'] and x.get('tag') not in ('BODY','HTML') and clean(x.get('name')).replace(' ','')==clean(f['opener']).replace(' ','') for x in exits)
+        if all_views(initialized) and all(restored(f) for f in initialized):
+            single_forms={'/purchase/invoice-notices','/sample/records','/sample/requests','/warehouse/inbound-plans','/warehouse/outbound-plans'}
+            if item['route'] in single_forms:
+                return passed('三档分别执行 Escape 以及表单提供的关闭和取消。弹窗退出，遮罩回收，焦点回到原打开按钮。', *draft_snap, *pick_shots(initialized,'closedShot'))
+            return pending('三档已通过主表单的关闭、取消和 Escape，遮罩已回收且焦点返回入口。该页面的其他弹窗或抽屉仍待验。')
+        return pending(f'共 {len(initialized)} 档实际打开，{sum(bool(f.get("escape")) for f in initialized)} 档记录 Escape 后焦点。取消、关闭与恢复焦点至少一段待核。')
+    if code == 'E06':
+        return pending('检查了可见详情，未取得可确认归属并实际成功打开的图片或附件样本。')
+    if code in ('F01','F02','F03'):
+        workspace_count=reconcile_workspace(item['route'],code,special)
+        if workspace_count:
+            return workspace_count
+        if item['route']=='/system/mcp' and code=='F02' and all(not v['metrics'] and not v['tables'] for v in views):
+            return applicable_none('三档核对 MCP 设置页。服务配置不包含业务汇总或对应的交易明细。',*list_snap)
+        reconciliation=reconcile(item['route'],code,views,details)
+        if reconciliation:
+            return reconciliation
+        places = {'F01':'同一对象跨工作台、列表、详情、提醒的状态及时间', 'F02':'同一统计范围和对应明细的数量或金额', 'F03':'页面显示的同一记录的币种、计算基数和舍入结果'}
+        return pending(f'已采集当前可见业务数据，仍需完成{places[code]}对照。')
+    if code == 'G01':
+        if visual_groups and len(visual_groups)>=2 and all(s['width']==s['view'][0] for s in collected_visuals):
+            evidence = draft_snap+detail_snap
+            if evidence and all(len(s.get('headings',[])) and s['b'][2]<=s['view'][0]+1 for s in collected_visuals):
+                return passed('三档操作同一列表和已打开的详情或表单，工作区未撑宽整页，区域宽度和表格局部宽度均有测量证据。', *pick_shots(visuals), *evidence)
+        return pending('已记录三档工作区尺寸。还须复核表格局部横滚、移动布局与至少一个实际目标区的可达性。')
+    if code == 'G02':
+        touched=special.get('touch',{})
+        controls=[touched.get(k) for k in ('primary','closure','rowAction')]
+        if touched.get('opened') and all(p and p['hit'] and min(p['size'])>=43.99 for p in controls):
+            sizes='、'.join('×'.join(str(round(n,1)) for n in p['size']) for p in controls)
+            return passed(f'390×844 实际打开主操作、关闭未提交弹窗并进入详情。三种控件中心均可命中，实测 {sizes} CSS 像素。',*[touched[k] for k in ('primaryShot','closureShot','rowShot') if touched.get(k)])
+        return pending('已记录手机动作几何尺寸。待复核小尺寸目标实际命中、遮挡和关闭入口，防止把内层图标当作可点击区域。')
+    if code == 'G03':
+        keys=[v.get('keyboard',{}) for v in views]
+        if all(k.get('escape',{}).get('opened') and k['escape'].get('closed') and same_focus(k.get('first'),k.get('back')) and not same_focus(k.get('first'),k.get('second')) and focus_visible(k['first']) for k in keys if k.get('escape')) and len([k for k in keys if k.get('escape')])==3 and not initialized:
+            return passed('三档通过 Tab、Shift+Tab 在筛选控件间往返，Enter 展开下拉，Escape 收起并恢复可见焦点。', *pick_shots(keys))
+        return pending('已操作能到达的键盘代表控件。Enter/Escape、弹窗内的焦点循环或焦点恢复至少一个分支未完成。')
+    raise ValueError(item)
+
+
+def evidence_for(item, first, second, special):
+    code=item['id']
+    views=first.get('views',[])
+    forms=[f for f in second.get('forms',[]) if f.get('first')]
+    detail=[v for d in second.get('detail',[]) for v in d.get('views',[])]
+    visual=second.get('visual',[])
+    if code.startswith('D'):
+        extra=pick_shots(forms)+pick_shots(forms,'bottomShot')+pick_shots(forms,'reopenShot')
+    elif code=='A01' and special.get('accountRefresh'):
+        extra=pick_shots(special['accountRefresh'],'openShot')+pick_shots(special['accountRefresh'],'refreshShot')
+    elif code=='A03' and special.get('filtered'):
+        extra=pick_shots(special['filtered'],'matchShot')+pick_shots(special['filtered'],'missingShot')
+    elif code in ('B08','C08','A01','A06','E06','F01','F02','F03'):
+        extra=pick_shots(detail)
+    elif code in ('C03','C05'):
+        extra=[f['shot'] for v in views for f in v.get('filters',{}).get('observations',[]) if f.get('shot')]
+    elif code=='C06':
+        extra=[p['shot'] for v in views for p in v.get('pagination',[]) if p.get('shot')]
+    else:
+        extra=pick_shots(visual)
+    return extra+pick_shots(views)
+
+
+def observed_steps(item, first, second, special):
+    code=item['id']
+    lists=first.get('views',[])
+    details=second.get('detail',[])
+    current_details=[v for d in details for v in d.get('views',[])]
+    forms=[f for f in second.get('forms',[]) if f.get('first')]
+    layout=second.get('visual',[])+[f['visual'] for f in forms if f.get('visual')]+[v['visual'] for v in current_details if v.get('visual')]
+    if code=='A01':
+        return sum(x.get('stable',False) for x in second.get('navigation',[]))+sum('opened' in r for r in special.get('accountRefresh',[]))
+    if code=='A02':
+        return sum(bool(x.get('headings')) for x in layout)
+    if code=='A03':
+        return sum('match' in r for r in special.get('filtered',[]))+bool(special.get('business',{}).get('detail'))
+    if code in ('A06','C08'):
+        return len(current_details)+sum('destination' in r for r in special.get('readOnlyNotifications',[]))
+    if code in ('B01','B04','B05'):
+        return sum(bool(x.get('controls')) and bool(x.get('headings')) for x in layout)
+    if code=='B02':
+        return sum(bool(f.get('focusedVisual') and f.get('filledVisual')) for f in forms)
+    if code=='B03':
+        return sum(len(x.get('combos',[])) for x in layout)
+    if code=='B06':
+        return sum(len(x.get('palette',[])) for x in layout)
+    if code=='B07':
+        return sum(bool(f.get('checkbox',{}).get('selected')) for f in forms)+sum(any(x.get('type') in ('checkbox','radio','switch') for x in s.get('controls',[])) for s in layout)
+    if code=='B08':
+        return sum(bool(v.get('sampleCells')) for v in lists+current_details)+sum(bool(x.get('ranges')) for x in layout)
+    if code in ('C03','C05'):
+        base=[x for l in lists for x in l.get('filters',{}).get('observations',[])]
+        advanced=[x for v in special.get('advanced',[]) for x in v.get('cases',[])]
+        others=[x for v in special.get('floating',[]) for x in v['views']]
+        return sum(bool(x.get('choice') if code=='C03' else x.get('open')) for x in base)+sum(bool(x.get('choice') if code=='C03' else x.get('options')) for x in advanced)+sum(bool(x.get('before')) for x in others)
+    if code=='C06':
+        return sum(bool(x.get('size',{}).get('state') or x.get('next') or x.get('sorted')) for l in lists for x in l.get('pagination',[]))
+    if code=='C07':
+        return sum(bool(x.get('end')) for v in second.get('tables',[]) for x in v['tails'])
+    if code=='D01':
+        return len(forms)+sum(bool(x.get('state')) for d in details for x in d.get('edit',[]))
+    if code in ('D02','D03'):
+        return sum(bool(x.get('first') if code=='D02' else x.get('second') or x.get('cleared')) for f in forms for x in f.get('association',{}).get('outcomes',[]))
+    if code=='D06':
+        return sum('bottom' in f for f in forms)
+    if code=='D07':
+        return sum(bool(f.get('filled') and 'reopened' in f) for f in forms)
+    if code=='D10':
+        return sum(bool(f.get(key)) for f in forms for key in ('escape','cancel','x'))
+    if code=='E06':
+        return bool(special.get('attachment',{}).get('state'))
+    if code in ('F01','F02','F03'):
+        return len(current_details)+bool(special.get('business',{}).get('sample'))
+    if code=='G01':
+        return len(layout)
+    if code=='G02':
+        return sum(any(c['tag']=='BUTTON' and c.get('hit') for c in v.get('controls',[])) for v in layout if v['view'][0]==390)
+    if code=='G03':
+        return sum(bool(v.get('keyboard',{}).get('second')) for v in lists)+sum(bool(f.get('tab')) for f in forms)
+    return 0
+
+
+def assemble(final=False):
+    targets=read('覆盖矩阵.json',[])
+    assert len(targets)==len({(x['route'],x['id']) for x in targets})==500
+    lists={x['route']:x for x in read('列表实测.json',[])}
+    details={x['route']:x for x in read('详情表单实测.json',[])}
+    specialty={x['route']:x for x in read('专项实测.json',[])}
+    for capture in read('组合控件实测.json',[]):
+        specialty.setdefault(capture['route'],{}).setdefault('drawer',[]).append(capture)
+    reviewed={(p['route'],p['id']):p for p in read('具体复核结论.json',[])}
+    result=[]
+    for s in targets:
+        l,d,p=lists.get(s['route'],{}),details.get(s['route'],{}),specialty.get(s['route'],{})
+        status,reason,shots=judge(s,l,d,p)
+        verdict=reviewed.get((s['route'],s['id']))
+        if verdict:
+            status,reason,shots=verdict['result'],verdict['reason'],verdict['shots']
+        evidence=list(dict.fromkeys(shots+evidence_for(s,l,d,p)))[:8]
+        assert all((folder/path).is_file() for path in evidence),s
+        actions=observed_steps(s,l,d,p)
+        result.append(dict(s,result=status,reason=reason,evidence=evidence,defect_id=verdict.get('defect_id') if verdict else None,views=[v['view'] for v in l.get('views',[])],observed_steps=actions,captured=bool(l.get('views') or d.get('forms') or d.get('detail'))))
+    count=Counter(r['result'] for r in result)
+    eligible=[r for r in result if r['result']!='未测']
+    write('逐项结果.json',dumps(result))
+    current='通过 {通过}、失败 {失败}、不适用 {不适用}、未测 {未测}'.format(**{k:count[k] for k in ('通过','失败','不适用','未测')})
+    headings='| 序号 | 批次 | 页面 | 规范 | 操作 | 预期 | 实际及结论 | 结果 | 截图 |\n| ---: | --- | --- | --- | --- | --- | --- | --- | --- |\n'
+    rows=[]
+    for n,r in enumerate(result,1):
+        proof=' · '.join(f'[图{i}]({file})' for i,file in enumerate(r['evidence'],1))
+        rows.append(f'| {n} | {r["batch"]} | {r["page"]} | {r["id"]} | {clean(r["action"])} | {clean(r["expected"])} | {clean(r["reason"])} | {r["result"]} | {proof} |')
+    write('逐项执行台账.md',f'# 500 项交互与业务续验台账\n\n{current}。\n\n'+headings+'\n'.join(rows)+'\n')
+    pending_scope=[r for r in result if r['result']=='未测']
+    write('未测项.md','# 本轮目标中的未测项\n\n共 '+str(len(pending_scope))+' 项。\n\n| 页面 | 规范 | 仍缺证据 |\n| --- | --- | --- |\n' + ''.join(f'| {r["page"]} | {r["id"]} | {clean(r["reason"])} |\n' for r in pending_scope))
+    print(current,'，有针对性取证',sum(bool(r['observed_steps']) or r['result']!='未测' for r in result))
+    if not final:
+        return
+    assert len(lists)==len(set(s['route'] for s in targets))
+    assert len(details)==len(lists)
+    incoming={(r['route'],r['id']):r for r in eligible}
+    all_results=Counter()
+    relative='../../UIQA-20261214/workflow-500/'
+    changes={}
+    for path in sorted(root.glob('B0*/matrix.json')):
+        pages=json.loads(path.read_text())
+        for page in pages:
+            for item in page['checks']:
+                key=page['route'],item['id']
+                if key in incoming:
+                    r=incoming[key]
+                    assert item['result']=='未测',key
+                    item['result']=r['result']
+                    item['reason']='2026-12-14 交互及业务续验。'+r['reason']
+                    item['evidence']=list(dict.fromkeys(item.get('evidence',[])+[relative+'逐项执行台账.md']+[relative+p for p in r['evidence']]))
+                    if r.get('defect_id'):
+                        if item.get('defect_retest'):
+                            item['prior_defect_retest']=item.pop('defect_retest')
+                        item['defect_id']=r['defect_id']
+                all_results[item['result']]+=1
+        changes[path]=pages
+    summary_path=root/'ledger-summary.json'
+    summary=json.loads(summary_path.read_text())
+    assert sum(all_results.values())==summary['check_count']==2016
+    assert all_results['未测']==854-len(eligible)
+    for path,data in changes.items():
+        path.write_text(dumps(data))
+    summary['results']={k:all_results[k] for k in ('通过','失败','不适用','未测')}
+    summary['latest_report']='../UIQA-20261214/workflow-500/验收报告.md'
+    summary['latest_standard_ledger']='../UIQA-20261214/workflow-500/逐项执行台账.md'
+    summary['latest_standard_results']={k:count[k] for k in summary['results']}
+    summary['latest_standard_concluded']=len(eligible)
+    summary['latest_standard_unmeasured']=count['未测']
+    summary['latest_standard_additional_failures']=count['失败']
+    summary_path.write_text(dumps(summary))
+    print(dict(all_results))
+
+
+if __name__=='__main__':
+    assemble(final='--final' in sys.argv)
