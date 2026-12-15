@@ -440,6 +440,19 @@ h2 {
   font-size: 13px;
 }
 
+.data-table.product-detail-table {
+  min-width: 640px;
+  table-layout: auto;
+}
+
+.product-detail-table .product-detail-description {
+  min-width: 10rem;
+}
+
+.product-detail-identifier {
+  white-space: nowrap;
+}
+
 .customer-table {
   min-width: 700px;
 }

@@ -264,40 +264,52 @@ export function PurchaseContractDetailPanel({
               {t('purchase.contract.detail.lineCount', { count: contract.lines.length })}
             </span>
           </div>
-          <table className="data-table compact-table">
-            <thead>
-              <tr>
-                <th>{t('purchase.contract.field.product')}</th>
-                <th>{t('purchase.contract.field.specificationModel')}</th>
-                <th>{t('purchase.contract.field.quantity')}</th>
-                <th>{t('purchase.contract.field.unitPrice')}</th>
-                <th>{t('purchase.contract.field.amount')}</th>
-                <th>{t('purchase.contract.field.unreceived')}</th>
-              </tr>
-            </thead>
-            <tbody>
-              {contract.lines.map((line) => (
-                <tr key={line.id}>
-                  <td>
-                    {line.product_code ?? t('purchase.contract.detail.notFilled')} /{' '}
-                    {line.product_name}
-                  </td>
-                  <td>
-                    {line.specification ?? t('purchase.contract.detail.notFilled')} /{' '}
-                    {line.model ?? t('purchase.contract.detail.notFilled')}
-                  </td>
-                  <td>
-                    {line.quantity} {line.unit}
-                  </td>
-                  <td>{formatMoney(line.unit_price, contract.currency)}</td>
-                  <td>{formatMoney(line.amount, contract.currency)}</td>
-                  <td>
-                    {line.unreceived_quantity} {line.unit}
-                  </td>
+          <div
+            className="table-scroll"
+            role="region"
+            aria-label={t('purchase.contract.detail.linesTitle')}
+            // eslint-disable-next-line jsx-a11y/no-noninteractive-tabindex -- Allow keyboard scrolling within the table region.
+            tabIndex={0}
+          >
+            <table className="data-table compact-table product-detail-table">
+              <thead>
+                <tr>
+                  <th className="product-detail-description">{t('purchase.contract.field.product')}</th>
+                  <th className="product-detail-description">{t('purchase.contract.field.specificationModel')}</th>
+                  <th>{t('purchase.contract.field.quantity')}</th>
+                  <th>{t('purchase.contract.field.unitPrice')}</th>
+                  <th>{t('purchase.contract.field.amount')}</th>
+                  <th>{t('purchase.contract.field.unreceived')}</th>
                 </tr>
-              ))}
-            </tbody>
-          </table>
+              </thead>
+              <tbody>
+                {contract.lines.map((line) => (
+                  <tr key={line.id}>
+                    <td>
+                      <span className="product-detail-identifier">
+                        {line.product_code ?? t('purchase.contract.detail.notFilled')}
+                      </span>{' / '}
+                      {line.product_name}
+                    </td>
+                    <td>
+                      {line.specification ?? t('purchase.contract.detail.notFilled')} /{' '}
+                      <span className="product-detail-identifier">
+                        {line.model ?? t('purchase.contract.detail.notFilled')}
+                      </span>
+                    </td>
+                    <td>
+                      {line.quantity} {line.unit}
+                    </td>
+                    <td>{formatMoney(line.unit_price, contract.currency)}</td>
+                    <td>{formatMoney(line.amount, contract.currency)}</td>
+                    <td>
+                      {line.unreceived_quantity} {line.unit}
+                    </td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
 
           <PurchaseContractDetailTables contract={contract} reminders={reminders} />
         </>

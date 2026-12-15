@@ -162,37 +162,45 @@ export function QualityInspectionDetailPanel({
               })}
             </span>
           </div>
-          <table className="data-table compact-table">
-            <thead>
-              <tr>
-                <th>{t('quality.inspection.table.product')}</th>
-                <th>{t('quality.inspection.table.inspectedQuantity')}</th>
-                <th>{t('quality.inspection.table.failedQuantity')}</th>
-                <th>{t('quality.inspection.table.unit')}</th>
-                <th>{t('quality.inspection.table.lineResult')}</th>
-                <th>{t('quality.inspection.table.remark')}</th>
-              </tr>
-            </thead>
-            <tbody>
-              {inspection.lines.map((line) => (
-                <tr key={line.id}>
-                  <td>{line.product_name}</td>
-                  <td>{line.inspected_quantity}</td>
-                  <td>{line.failed_quantity}</td>
-                  <td>{line.unit}</td>
-                  <td>{resultLabel(line.result)}</td>
-                  <td>{nullableText(line.remark)}</td>
-                </tr>
-              ))}
-              {inspection.lines.length === 0 ? (
+          <div
+            className="table-scroll"
+            role="region"
+            aria-label={t('quality.inspection.panel.linesTitle')}
+            // eslint-disable-next-line jsx-a11y/no-noninteractive-tabindex -- Allow keyboard scrolling within the table region.
+            tabIndex={0}
+          >
+            <table className="data-table compact-table product-detail-table">
+              <thead>
                 <tr>
-                  <td className="empty-cell" colSpan={6}>
-                    {t('quality.inspection.panel.linesEmpty')}
-                  </td>
+                  <th className="product-detail-description">{t('quality.inspection.table.product')}</th>
+                  <th>{t('quality.inspection.table.inspectedQuantity')}</th>
+                  <th>{t('quality.inspection.table.failedQuantity')}</th>
+                  <th>{t('quality.inspection.table.unit')}</th>
+                  <th>{t('quality.inspection.table.lineResult')}</th>
+                  <th>{t('quality.inspection.table.remark')}</th>
                 </tr>
-              ) : null}
-            </tbody>
-          </table>
+              </thead>
+              <tbody>
+                {inspection.lines.map((line) => (
+                  <tr key={line.id}>
+                    <td>{line.product_name}</td>
+                    <td>{line.inspected_quantity}</td>
+                    <td>{line.failed_quantity}</td>
+                    <td>{line.unit}</td>
+                    <td>{resultLabel(line.result)}</td>
+                    <td>{nullableText(line.remark)}</td>
+                  </tr>
+                ))}
+                {inspection.lines.length === 0 ? (
+                  <tr>
+                    <td className="empty-cell" colSpan={6}>
+                      {t('quality.inspection.panel.linesEmpty')}
+                    </td>
+                  </tr>
+                ) : null}
+              </tbody>
+            </table>
+          </div>
 
           <div className="accessory-heading">
             <strong>{t('quality.inspection.panel.issuesTitle')}</strong>
