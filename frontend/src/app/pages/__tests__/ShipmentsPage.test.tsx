@@ -119,6 +119,19 @@ describe('ShipmentsPage', () => {
     expect(screen.queryByLabelText('合同标识 A')).not.toBeInTheDocument()
   })
 
+  it('生成出货明细前拦截空合同并将焦点移到合同 A', async () => {
+    const generate = vi.spyOn(api, 'generateShipmentFromContracts')
+    render(<ShipmentsPage currentUser={currentUser} detailId={null} onNavigate={onNavigate} />)
+    fireEvent.click(screen.getByRole('button', { name: '生成出货明细' }))
+    const dialog = within(await screen.findByRole('dialog'))
+    fireEvent.click(dialog.getByRole('button', { name: '生成出货明细' }))
+    const contract = dialog.getByRole('combobox', { name: '出口合同 A' })
+    expect(contract).toHaveAttribute('aria-invalid', 'true')
+    expect(contract).toHaveAccessibleDescription('请选择出口合同 A')
+    await waitFor(() => expect(contract).toHaveFocus())
+    expect(generate).not.toHaveBeenCalled()
+  })
+
   it('列表加载失败显示错误态并可重试', async () => {
     const user = userEvent.setup()
     const listSpy = vi

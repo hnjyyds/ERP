@@ -583,7 +583,8 @@
 }
 
 
-/* QC 新建弹窗：正文独立滚动，提交与取消固定在 footer，首屏即可见。 */
+/* 盘点和 QC 新建弹窗独立滚动正文，保留页脚的键盘操作区域。 */
+.stocktake-create-modal .ant-modal-body,
 .quality-task-modal .ant-modal-body {
   max-height: min(60vh, 560px);
   overflow-y: auto;

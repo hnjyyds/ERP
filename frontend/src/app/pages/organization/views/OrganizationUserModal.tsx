@@ -5,6 +5,7 @@ import { t } from '@/app/appI18n'
 import { UserAvatarPicker } from '@/shared/ui'
 import { FieldFeedback, RequiredMark } from '@/shared/ui/FieldFeedback'
 import { invalidFieldProps } from '@/shared/ui/fieldValidation'
+import { restoreModalFocus } from '@/shared/ui/restoreModalFocus'
 
 import type { useOrganizationManagement } from '../hooks/useOrganizationManagement'
 
@@ -24,6 +25,7 @@ export function OrganizationUserModal({ model }: Props) {
       centered
       footer={null}
       open={Boolean(model.userModalMode)}
+      afterClose={() => restoreModalFocus()}
       title={
         model.userModalMode === 'create'
           ? t('organization.user.modal.createTitle')

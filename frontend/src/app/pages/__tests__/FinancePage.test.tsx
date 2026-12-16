@@ -1044,6 +1044,27 @@ describe('FinancePage', () => {
     expect(await within(panel).findByText('VU-RETRY')).toBeInTheDocument()
   })
 
+  it('从杂费项目详情返回原筛选，并保留列表页码', async () => {
+    const source = '/finance/misc?misc_items_q=MISC&misc_items_page=2'
+    window.history.replaceState({}, '', source)
+    vi.spyOn(api, 'listMiscFeeItems').mockResolvedValue({ items: [miscFeeItemFixture], total: 51 })
+    const { rerender } = render(
+      <FinancePage currentUser={currentUser} view={{ module: 'misc', id: null }} onNavigate={onNavigate} />,
+    )
+    fireEvent.click(await screen.findByText('MISC-RETRY'))
+    const url = new URL(onNavigate.mock.lastCall?.[0], window.location.origin)
+    expect(url.searchParams.get('returnTo')).toBe(source)
+    expect(url.searchParams.get('misc_items_page')).toBe('2')
+    window.history.replaceState({}, '', url)
+    rerender(
+      <FinancePage currentUser={currentUser} view={{ module: 'misc', id: miscFeeItemFixture.id }} onNavigate={onNavigate} />,
+    )
+    expect(screen.getByDisplayValue('MISC-RETRY')).toHaveAttribute('readonly')
+    expect(screen.queryByDisplayValue(miscFeeItemFixture.id)).toBeNull()
+    fireEvent.click(screen.getByRole('button', { name: '杂费管理' }))
+    expect(onNavigate).toHaveBeenLastCalledWith(source)
+  })
+
   it('杂费项目加载失败显示独立错误态并可重试', async () => {
     const spy = vi
       .spyOn(api, 'listMiscFeeItems')

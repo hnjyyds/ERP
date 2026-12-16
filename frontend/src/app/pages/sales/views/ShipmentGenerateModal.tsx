@@ -1,4 +1,5 @@
 import { ValidatedInput } from '@/shared/ui/RequiredInput'
+import { FieldFeedback, RequiredMark } from '@/shared/ui/FieldFeedback'
 import { Button, Input, Modal } from 'antd'
 
 import { FormSelect, RemoteSelect } from '@/shared/ui'
@@ -69,8 +70,11 @@ export function ShipmentGenerateModal({ workflow }: Props) {
         <div className="form-divider">{t('sales.shipment.form.contractSection')}</div>
         <div className="form-pair two">
           <label htmlFor="shipment-contract-a">
-            {t('sales.shipment.form.contractA')}
+            <span>{t('sales.shipment.form.contractA')}<RequiredMark /></span>
             <RemoteSelect
+              ariaInvalid={Boolean(workflow.contractAError)}
+              ariaDescribedBy={workflow.contractAError ? 'shipment-contract-a-error' : undefined}
+              status={workflow.contractAError ? 'error' : undefined}
               ariaLabel={t('sales.shipment.form.contractA')}
               fetchOptions={workflow.fetchExportContractOptions}
               id="shipment-contract-a"
@@ -79,6 +83,7 @@ export function ShipmentGenerateModal({ workflow }: Props) {
               value={form.contract_id_a || null}
               onChange={(value) => setForm({ ...form, contract_id_a: value })}
             />
+            <FieldFeedback id="shipment-contract-a" error={workflow.contractAError} />
           </label>
           <label>
             {t('sales.shipment.form.contractQuantityA')}

@@ -115,18 +115,20 @@ export function useMiscModule(env: FinanceModuleEnv) {
 
   const [submittingMiscFeeAllocation, setSubmittingMiscFeeAllocation] = useState(false)
 
-  const selectedMiscFeeItem = useMemo(
-    () => miscFeeItems.find((item) => item.id === selectedMiscFeeItemId) ?? miscFeeItems[0] ?? null,
-    [miscFeeItems, selectedMiscFeeItemId],
-  )
+  const selectedMiscFeeItem = useMemo(() => {
+    if (activeModule === 'misc' && detailId) {
+      return miscFeeItems.find((item) => item.id === detailId) ?? null
+    }
+    return miscFeeItems.find((item) => item.id === selectedMiscFeeItemId) ?? miscFeeItems[0] ?? null
+  }, [activeModule, detailId, miscFeeItems, selectedMiscFeeItemId])
 
   useEffect(() => {
     if (!selectedMiscFeeItem) return
-    setMiscFeeAllocationForm((current) => ({
-      ...current,
-      item_id: selectedMiscFeeItem.id,
-      allocation_method: selectedMiscFeeItem.default_allocation_method,
-    }))
+    setMiscFeeAllocationForm((current) =>
+      current.item_id === selectedMiscFeeItem.id
+        ? { ...current, allocation_method: selectedMiscFeeItem.default_allocation_method }
+        : initialMiscFeeAllocationForm(selectedMiscFeeItem),
+    )
   }, [selectedMiscFeeItem?.id, selectedMiscFeeItem?.default_allocation_method])
 
   async function loadMiscFeeItems(
@@ -328,6 +330,8 @@ export function useMiscModule(env: FinanceModuleEnv) {
 
   async function submitMiscFeeAllocation(event: FormEvent<HTMLFormElement>) {
     event.preventDefault()
+    if (!selectedMiscFeeItem || selectedMiscFeeItem.id !== miscFeeAllocationForm.item_id ||
+        !miscFeeAllocationForm.shipment_plan_id || submittingMiscFeeAllocation) return
     setSubmittingMiscFeeAllocation(true)
     setMessage('')
     setError('')

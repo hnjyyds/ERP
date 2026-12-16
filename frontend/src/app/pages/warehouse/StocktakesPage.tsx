@@ -493,6 +493,8 @@ export function StocktakesPage({ currentUser }: Props) {
 
       <Modal
         cancelText={t('warehouse.stocktake.action.cancel')}
+        centered
+        className="stocktake-create-modal"
         confirmLoading={creating}
         okText={t('warehouse.stocktake.action.confirmCreate')}
         onCancel={() => {

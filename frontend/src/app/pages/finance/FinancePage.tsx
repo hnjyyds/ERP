@@ -21,6 +21,7 @@ import {
   type FinanceView,
 } from '@/app/routes'
 import { Metric } from '@/shared/ui'
+import { detailListUrl, listDetailUrl } from '@/shared/listDetailNavigation'
 import { ListEmptyState, ListRefreshError } from '@/shared/ui/ListEmptyState'
 import { t } from '@/app/appI18n'
 import { formatFinanceAmount, type ModuleNavigationProps } from '@/app/pages/appHelpers'
@@ -58,8 +59,14 @@ export function FinancePage({ currentUser, view, onNavigate }: FinancePageProps)
   const activeModule = view.module
   const detailId = view.id
   const itemId = view.itemId
-  const goModule = (module: FinanceModule) => onNavigate(financeModulePathByModule[module])
-  const goDetail = (module: FinanceModule, id: string) => onNavigate(financeDetailPath(module, id))
+  const goModule = (module: FinanceModule) => {
+    const path = financeModulePathByModule[module]
+    onNavigate(detailId && module === activeModule ? detailListUrl(path) : path)
+  }
+  const goDetail = (module: FinanceModule, id: string) => {
+    const path = financeModulePathByModule[module]
+    onNavigate(listDetailUrl(financeDetailPath(module, id), path, { keepListQuery: true }))
+  }
   const _goFinanceHome = () => onNavigate(financePath)
 
   const { message, setMessage, setError } = useFinanceFeedback()

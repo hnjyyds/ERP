@@ -16,6 +16,7 @@ import { canApproveAssignedRecord, formatDate, formatMoney, todayInputValue } fr
 import { showError } from '@/shared/errors'
 import { t } from '@/app/appI18n'
 import { useFormModal } from '@/shared/useFormModal'
+import { focusFormField } from '@/shared/ui/fieldValidation'
 
 import {
   initialShipmentApproveForm,
@@ -57,6 +58,7 @@ export function useShipmentWorkflow({
     close: closeShipmentForm,
     runSubmit: runShipmentSubmit,
   } = useFormModal<ShipmentFormState>(initialShipmentForm)
+  const [showContractValidation, setShowContractValidation] = useState(false)
   const [reviewerId, setReviewerId] = useState('')
   const [approveForm, setApproveForm] = useState<ShipmentApproveFormState>(() =>
     initialShipmentApproveForm(),
@@ -180,6 +182,11 @@ export function useShipmentWorkflow({
   async function submitGeneratedShipment(event: FormEvent<HTMLFormElement>) {
     event.preventDefault()
     setMessage('')
+    if (!form.contract_id_a.trim()) {
+      setShowContractValidation(true)
+      focusFormField('shipment-contract-a')
+      return
+    }
     const saved = await runShipmentSubmit(
       async () => {
         const created = await generateShipmentFromContracts(shipmentGeneratePayload(form))
@@ -265,12 +272,16 @@ export function useShipmentWorkflow({
   }
 
   function openGenerateForm() {
+    setShowContractValidation(false)
     openShipmentForm()
   }
 
   return {
     generateFormOpen: formOpen,
     generateForm: form,
+    contractAError: showContractValidation && !form.contract_id_a.trim()
+      ? t('sales.shipment.validation.contractRequired')
+      : undefined,
     setGenerateForm: setForm,
     submittingGenerate,
     submitting,

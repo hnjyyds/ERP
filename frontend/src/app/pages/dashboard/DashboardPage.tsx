@@ -34,6 +34,7 @@ import { showError } from '@/shared/errors'
 import { t } from '@/app/appI18n'
 import { FieldFeedback, RequiredMark } from '@/shared/ui/FieldFeedback'
 import { focusFormField, invalidFieldProps } from '@/shared/ui/fieldValidation'
+import { restoreModalFocus } from '@/shared/ui/restoreModalFocus'
 import { canCreateAnnouncement } from '@/app/pages/appHelpers'
 import {
   dashboardScheduleFormFromEvent,
@@ -596,7 +597,7 @@ export function DashboardPage({
           if (open) return
           const button = scheduleReturnFocus.current
           scheduleReturnFocus.current = null
-          if (button) requestAnimationFrame(() => button.focus())
+          restoreModalFocus(button)
         }}
         title={editingScheduleId ? t('dashboard.editSchedule') : t('dashboard.addSchedule')}
         width={620}

@@ -2,7 +2,8 @@ import { RequiredMark } from '@/shared/ui/FieldFeedback'
 import { Button, Input, Modal, Table } from 'antd'
 import { ArrowLeft, LayoutDashboard, Plus, Search, Save, ShieldCheck, Wallet } from 'lucide-react'
 import { type MiscFeeAllocation, type MiscFeeItem } from '@/api'
-import { FormSelect, PanelTitle } from '@/shared/ui'
+import { FormSelect, PanelTitle, RemoteSelect } from '@/shared/ui'
+import { fetchShipmentSelectOptions, fetchUserSelectOptions, resolveUserSelectOption } from '@/shared/entityOptions'
 import { ListEmptyState, ListRefreshError } from '@/shared/ui/ListEmptyState'
 import {
   miscFeeCategoryOptions,
@@ -384,66 +385,51 @@ export function MiscView({ model, shell }: Props) {
                   />
                 </label>
                 <label>
-                  {t('finance.misc.field.itemId')}
-                  <Input
-                    value={miscFeeAllocationForm.item_id}
-                    onChange={(event) =>
-                      setMiscFeeAllocationForm({
-                        ...miscFeeAllocationForm,
-                        item_id: event.target.value,
-                      })
-                    }
-                  />
+                  {t('finance.misc.field.code')}
+                  <Input readOnly value={selectedMiscFeeItem?.code ?? ''} />
                 </label>
               </div>
               <div className="form-pair two">
-                <label>
-                  {t('finance.misc.field.shipmentPlanId')}
-                  <Input
-                    value={miscFeeAllocationForm.shipment_plan_id}
-                    onChange={(event) =>
-                      setMiscFeeAllocationForm({
-                        ...miscFeeAllocationForm,
-                        shipment_plan_id: event.target.value,
-                      })
+                <label htmlFor="misc-shipment">
+                  <span>{t('finance.misc.field.shipmentNo')}<RequiredMark /></span>
+                  <RemoteSelect
+                    id="misc-shipment"
+                    required
+                    ariaLabel={t('finance.misc.field.shipmentNo')}
+                    fetchOptions={fetchShipmentSelectOptions}
+                    placeholder={t('finance.fee.field.shipmentPlaceholder')}
+                    value={miscFeeAllocationForm.shipment_plan_id || null}
+                    initialOption={miscFeeAllocationForm.shipment_plan_id ? {
+                      value: miscFeeAllocationForm.shipment_plan_id,
+                      label: miscFeeAllocationForm.shipment_no,
+                    } : undefined}
+                    onChange={(id, option) =>
+                      setMiscFeeAllocationForm((current) => ({
+                        ...current,
+                        shipment_plan_id: id,
+                        shipment_no: option?.label ?? '',
+                      }))
                     }
                   />
                 </label>
-                <label>
-                  {t('finance.misc.field.shipmentNo')}
-                  <Input
-                    value={miscFeeAllocationForm.shipment_no}
-                    onChange={(event) =>
-                      setMiscFeeAllocationForm({
-                        ...miscFeeAllocationForm,
-                        shipment_no: event.target.value,
-                      })
-                    }
-                  />
-                </label>
-              </div>
-              <div className="form-pair two">
-                <label>
-                  {t('finance.misc.field.salesUserId')}
-                  <Input
-                    value={miscFeeAllocationForm.sales_user_id}
-                    onChange={(event) =>
-                      setMiscFeeAllocationForm({
-                        ...miscFeeAllocationForm,
-                        sales_user_id: event.target.value,
-                      })
-                    }
-                  />
-                </label>
-                <label>
+                <label htmlFor="misc-salesperson">
                   {t('finance.misc.field.salesUserName')}
-                  <Input
-                    value={miscFeeAllocationForm.sales_user_name}
-                    onChange={(event) =>
-                      setMiscFeeAllocationForm({
-                        ...miscFeeAllocationForm,
-                        sales_user_name: event.target.value,
-                      })
+                  <RemoteSelect
+                    id="misc-salesperson"
+                    ariaLabel={t('finance.misc.field.salesUserName')}
+                    fetchOptions={fetchUserSelectOptions}
+                    placeholder={t('finance.fee.field.userPlaceholder')}
+                    value={miscFeeAllocationForm.sales_user_id || null}
+                    initialOption={miscFeeAllocationForm.sales_user_id ? {
+                      value: miscFeeAllocationForm.sales_user_id,
+                      label: miscFeeAllocationForm.sales_user_name,
+                    } : undefined}
+                    onChange={(id, option) =>
+                      setMiscFeeAllocationForm((current) => ({
+                        ...current,
+                        sales_user_id: id,
+                        sales_user_name: option?.label ?? '',
+                      }))
                     }
                   />
                 </label>
@@ -533,7 +519,7 @@ export function MiscView({ model, shell }: Props) {
                 htmlType="submit"
                 icon={<Save size={16} />}
                 loading={submittingMiscFeeAllocation}
-                disabled={!selectedMiscFeeItem}
+                disabled={!selectedMiscFeeItem || !miscFeeAllocationForm.shipment_plan_id}
               >
                 {t('finance.misc.action.saveAllocation')}
               </Button>
@@ -590,10 +576,14 @@ export function MiscView({ model, shell }: Props) {
                   />
                 </label>
                 <label>
-                  {t('finance.misc.filter.salesUserId')}
-                  <Input
-                    value={miscFeeAllocationSalesFilter}
-                    onChange={(event) => setMiscFeeAllocationSalesFilter(event.target.value)}
+                  {t('finance.misc.field.salesUserName')}
+                  <RemoteSelect
+                    ariaLabel={t('finance.misc.field.salesUserName')}
+                    fetchOptions={fetchUserSelectOptions}
+                    resolveOption={resolveUserSelectOption}
+                    placeholder={t('finance.fee.field.userPlaceholder')}
+                    value={miscFeeAllocationSalesFilter || null}
+                    onChange={setMiscFeeAllocationSalesFilter}
                   />
                 </label>
                 <Button htmlType="submit" icon={<Search size={16} />}>
