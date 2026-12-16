@@ -1,0 +1,716 @@
+[
+  {
+    "route": "/finance/port-data",
+    "id": "D01",
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-DW1BDKYn.js",
+    "initial": {
+      "fields": [
+        {
+          "name": "批次号",
+          "type": "text",
+          "role": null,
+          "value": ""
+        },
+        {
+          "name": "数据来源",
+          "type": "text",
+          "role": null,
+          "value": ""
+        },
+        {
+          "name": "导入日期",
+          "type": "date",
+          "role": null,
+          "value": ""
+        },
+        {
+          "name": "报关单号",
+          "type": "text",
+          "role": null,
+          "value": ""
+        },
+        {
+          "name": "报关回单号",
+          "type": "text",
+          "role": null,
+          "value": ""
+        },
+        {
+          "name": "进出口类型\n出口",
+          "type": "search",
+          "role": "combobox",
+          "value": ""
+        },
+        {
+          "name": "商品名称",
+          "type": "text",
+          "role": null,
+          "value": ""
+        },
+        {
+          "name": "报关金额",
+          "type": "text",
+          "role": null,
+          "value": ""
+        },
+        {
+          "name": "币种",
+          "type": "text",
+          "role": null,
+          "value": "USD"
+        }
+      ],
+      "buttons": [
+        "导入数据"
+      ],
+      "text": "批次号\n数据来源\n导入日期\n报关数据明细\n报关单号\n报关回单号\n进出口类型\n出口\n商品名称\n报关金额\n币种\n导入数据",
+      "scroll": 0,
+      "links": [
+        {
+          "text": "QA261112-CD01\tQA261112-CR01\t出口\tQA261112 验收测试围巾\t未匹配\t-\t2026-11-12\tUSD 205.00",
+          "links": 0
+        },
+        {
+          "text": "QA261112-PORT01\tQA261112\t2026-11-12\t1\t已导入",
+          "links": 0
+        }
+      ]
+    },
+    "headShot": "screenshots/port-batch-1440.png",
+    "choices": [
+      "出口",
+      "进口"
+    ],
+    "choiceShot": "screenshots/port-direction-1440.png",
+    "changed": {
+      "fields": [
+        {
+          "name": "批次号",
+          "type": "text",
+          "role": null,
+          "value": "UIQA522-PREVIEW-1440"
+        },
+        {
+          "name": "数据来源",
+          "type": "text",
+          "role": null,
+          "value": ""
+        },
+        {
+          "name": "导入日期",
+          "type": "date",
+          "role": null,
+          "value": ""
+        },
+        {
+          "name": "报关单号",
+          "type": "text",
+          "role": null,
+          "value": ""
+        },
+        {
+          "name": "报关回单号",
+          "type": "text",
+          "role": null,
+          "value": ""
+        },
+        {
+          "name": "进出口类型\n进口\n进口",
+          "type": "search",
+          "role": "combobox",
+          "value": ""
+        },
+        {
+          "name": "商品名称",
+          "type": "text",
+          "role": null,
+          "value": "UIQA522 仅核对输入，未提交"
+        },
+        {
+          "name": "报关金额",
+          "type": "text",
+          "role": null,
+          "value": ""
+        },
+        {
+          "name": "币种",
+          "type": "text",
+          "role": null,
+          "value": "USD"
+        }
+      ],
+      "buttons": [
+        "导入数据"
+      ],
+      "text": "批次号\n数据来源\n导入日期\n报关数据明细\n报关单号\n报关回单号\n进出口类型\n进口\n进口\n商品名称\n报关金额\n币种\n导入数据",
+      "scroll": 0,
+      "links": [
+        {
+          "text": "QA261112-CD01\tQA261112-CR01\t出口\tQA261112 验收测试围巾\t未匹配\t-\t2026-11-12\tUSD 205.00",
+          "links": 0
+        },
+        {
+          "text": "QA261112-PORT01\tQA261112\t2026-11-12\t1\t已导入",
+          "links": 0
+        }
+      ]
+    },
+    "bottomShot": "screenshots/port-form-end-1440.png",
+    "reopened": {
+      "fields": [
+        {
+          "name": "批次号",
+          "type": "text",
+          "role": null,
+          "value": ""
+        },
+        {
+          "name": "数据来源",
+          "type": "text",
+          "role": null,
+          "value": ""
+        },
+        {
+          "name": "导入日期",
+          "type": "date",
+          "role": null,
+          "value": ""
+        },
+        {
+          "name": "报关单号",
+          "type": "text",
+          "role": null,
+          "value": ""
+        },
+        {
+          "name": "报关回单号",
+          "type": "text",
+          "role": null,
+          "value": ""
+        },
+        {
+          "name": "进出口类型\n出口",
+          "type": "search",
+          "role": "combobox",
+          "value": ""
+        },
+        {
+          "name": "商品名称",
+          "type": "text",
+          "role": null,
+          "value": ""
+        },
+        {
+          "name": "报关金额",
+          "type": "text",
+          "role": null,
+          "value": ""
+        },
+        {
+          "name": "币种",
+          "type": "text",
+          "role": null,
+          "value": "USD"
+        }
+      ],
+      "buttons": [
+        "导入数据"
+      ],
+      "text": "批次号\n数据来源\n导入日期\n报关数据明细\n报关单号\n报关回单号\n进出口类型\n出口\n商品名称\n报关金额\n币种\n导入数据",
+      "scroll": 0,
+      "links": [
+        {
+          "text": "QA261112-CD01\tQA261112-CR01\t出口\tQA261112 验收测试围巾\t未匹配\t-\t2026-11-12\tUSD 205.00",
+          "links": 0
+        },
+        {
+          "text": "QA261112-PORT01\tQA261112\t2026-11-12\t1\t已导入",
+          "links": 0
+        }
+      ]
+    },
+    "againShot": "screenshots/port-form-after-reload-1440.png",
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/finance/port-data",
+    "id": "D01",
+    "view": [
+      1280,
+      720
+    ],
+    "build": "index-DW1BDKYn.js",
+    "initial": {
+      "fields": [
+        {
+          "name": "批次号",
+          "type": "text",
+          "role": null,
+          "value": ""
+        },
+        {
+          "name": "数据来源",
+          "type": "text",
+          "role": null,
+          "value": ""
+        },
+        {
+          "name": "导入日期",
+          "type": "date",
+          "role": null,
+          "value": ""
+        },
+        {
+          "name": "报关单号",
+          "type": "text",
+          "role": null,
+          "value": ""
+        },
+        {
+          "name": "报关回单号",
+          "type": "text",
+          "role": null,
+          "value": ""
+        },
+        {
+          "name": "进出口类型\n出口",
+          "type": "search",
+          "role": "combobox",
+          "value": ""
+        },
+        {
+          "name": "商品名称",
+          "type": "text",
+          "role": null,
+          "value": ""
+        },
+        {
+          "name": "报关金额",
+          "type": "text",
+          "role": null,
+          "value": ""
+        },
+        {
+          "name": "币种",
+          "type": "text",
+          "role": null,
+          "value": "USD"
+        }
+      ],
+      "buttons": [
+        "导入数据"
+      ],
+      "text": "批次号\n数据来源\n导入日期\n报关数据明细\n报关单号\n报关回单号\n进出口类型\n出口\n商品名称\n报关金额\n币种\n导入数据",
+      "scroll": 0,
+      "links": [
+        {
+          "text": "QA261112-CD01\tQA261112-CR01\t出口\tQA261112 验收测试围巾\t未匹配\t-\t2026-11-12\tUSD 205.00",
+          "links": 0
+        },
+        {
+          "text": "QA261112-PORT01\tQA261112\t2026-11-12\t1\t已导入",
+          "links": 0
+        }
+      ]
+    },
+    "headShot": "screenshots/port-batch-1280.png",
+    "choices": [
+      "出口",
+      "进口"
+    ],
+    "choiceShot": "screenshots/port-direction-1280.png",
+    "changed": {
+      "fields": [
+        {
+          "name": "批次号",
+          "type": "text",
+          "role": null,
+          "value": "UIQA522-PREVIEW-1280"
+        },
+        {
+          "name": "数据来源",
+          "type": "text",
+          "role": null,
+          "value": ""
+        },
+        {
+          "name": "导入日期",
+          "type": "date",
+          "role": null,
+          "value": ""
+        },
+        {
+          "name": "报关单号",
+          "type": "text",
+          "role": null,
+          "value": ""
+        },
+        {
+          "name": "报关回单号",
+          "type": "text",
+          "role": null,
+          "value": ""
+        },
+        {
+          "name": "进出口类型\n进口\n进口",
+          "type": "search",
+          "role": "combobox",
+          "value": ""
+        },
+        {
+          "name": "商品名称",
+          "type": "text",
+          "role": null,
+          "value": "UIQA522 仅核对输入，未提交"
+        },
+        {
+          "name": "报关金额",
+          "type": "text",
+          "role": null,
+          "value": ""
+        },
+        {
+          "name": "币种",
+          "type": "text",
+          "role": null,
+          "value": "USD"
+        }
+      ],
+      "buttons": [
+        "导入数据"
+      ],
+      "text": "批次号\n数据来源\n导入日期\n报关数据明细\n报关单号\n报关回单号\n进出口类型\n进口\n进口\n商品名称\n报关金额\n币种\n导入数据",
+      "scroll": 0,
+      "links": [
+        {
+          "text": "QA261112-CD01\tQA261112-CR01\t出口\tQA261112 验收测试围巾\t未匹配\t-\t2026-11-12\tUSD 205.00",
+          "links": 0
+        },
+        {
+          "text": "QA261112-PORT01\tQA261112\t2026-11-12\t1\t已导入",
+          "links": 0
+        }
+      ]
+    },
+    "bottomShot": "screenshots/port-form-end-1280.png",
+    "reopened": {
+      "fields": [
+        {
+          "name": "批次号",
+          "type": "text",
+          "role": null,
+          "value": ""
+        },
+        {
+          "name": "数据来源",
+          "type": "text",
+          "role": null,
+          "value": ""
+        },
+        {
+          "name": "导入日期",
+          "type": "date",
+          "role": null,
+          "value": ""
+        },
+        {
+          "name": "报关单号",
+          "type": "text",
+          "role": null,
+          "value": ""
+        },
+        {
+          "name": "报关回单号",
+          "type": "text",
+          "role": null,
+          "value": ""
+        },
+        {
+          "name": "进出口类型\n出口",
+          "type": "search",
+          "role": "combobox",
+          "value": ""
+        },
+        {
+          "name": "商品名称",
+          "type": "text",
+          "role": null,
+          "value": ""
+        },
+        {
+          "name": "报关金额",
+          "type": "text",
+          "role": null,
+          "value": ""
+        },
+        {
+          "name": "币种",
+          "type": "text",
+          "role": null,
+          "value": "USD"
+        }
+      ],
+      "buttons": [
+        "导入数据"
+      ],
+      "text": "批次号\n数据来源\n导入日期\n报关数据明细\n报关单号\n报关回单号\n进出口类型\n出口\n商品名称\n报关金额\n币种\n导入数据",
+      "scroll": 0,
+      "links": [
+        {
+          "text": "QA261112-CD01\tQA261112-CR01\t出口\tQA261112 验收测试围巾\t未匹配\t-\t2026-11-12\tUSD 205.00",
+          "links": 0
+        },
+        {
+          "text": "QA261112-PORT01\tQA261112\t2026-11-12\t1\t已导入",
+          "links": 0
+        }
+      ]
+    },
+    "againShot": "screenshots/port-form-after-reload-1280.png",
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/finance/port-data",
+    "id": "D01",
+    "view": [
+      390,
+      844
+    ],
+    "build": "index-DW1BDKYn.js",
+    "initial": {
+      "fields": [
+        {
+          "name": "批次号",
+          "type": "text",
+          "role": null,
+          "value": ""
+        },
+        {
+          "name": "数据来源",
+          "type": "text",
+          "role": null,
+          "value": ""
+        },
+        {
+          "name": "导入日期",
+          "type": "date",
+          "role": null,
+          "value": ""
+        },
+        {
+          "name": "报关单号",
+          "type": "text",
+          "role": null,
+          "value": ""
+        },
+        {
+          "name": "报关回单号",
+          "type": "text",
+          "role": null,
+          "value": ""
+        },
+        {
+          "name": "进出口类型\n出口",
+          "type": "search",
+          "role": "combobox",
+          "value": ""
+        },
+        {
+          "name": "商品名称",
+          "type": "text",
+          "role": null,
+          "value": ""
+        },
+        {
+          "name": "报关金额",
+          "type": "text",
+          "role": null,
+          "value": ""
+        },
+        {
+          "name": "币种",
+          "type": "text",
+          "role": null,
+          "value": "USD"
+        }
+      ],
+      "buttons": [
+        "导入数据"
+      ],
+      "text": "批次号\n数据来源\n导入日期\n报关数据明细\n报关单号\n报关回单号\n进出口类型\n出口\n商品名称\n报关金额\n币种\n导入数据",
+      "scroll": 0,
+      "links": [
+        {
+          "text": "QA261112-CD01\tQA261112-CR01\t出口\tQA261112 验收测试围巾\t未匹配\t-\t2026-11-12\tUSD 205.00",
+          "links": 0
+        },
+        {
+          "text": "QA261112-PORT01\tQA261112\t2026-11-12\t1\t已导入",
+          "links": 0
+        }
+      ]
+    },
+    "headShot": "screenshots/port-batch-390.png",
+    "choices": [
+      "出口",
+      "进口"
+    ],
+    "choiceShot": "screenshots/port-direction-390.png",
+    "changed": {
+      "fields": [
+        {
+          "name": "批次号",
+          "type": "text",
+          "role": null,
+          "value": "UIQA522-PREVIEW-390"
+        },
+        {
+          "name": "数据来源",
+          "type": "text",
+          "role": null,
+          "value": ""
+        },
+        {
+          "name": "导入日期",
+          "type": "date",
+          "role": null,
+          "value": ""
+        },
+        {
+          "name": "报关单号",
+          "type": "text",
+          "role": null,
+          "value": ""
+        },
+        {
+          "name": "报关回单号",
+          "type": "text",
+          "role": null,
+          "value": ""
+        },
+        {
+          "name": "进出口类型\n进口\n进口",
+          "type": "search",
+          "role": "combobox",
+          "value": ""
+        },
+        {
+          "name": "商品名称",
+          "type": "text",
+          "role": null,
+          "value": "UIQA522 仅核对输入，未提交"
+        },
+        {
+          "name": "报关金额",
+          "type": "text",
+          "role": null,
+          "value": ""
+        },
+        {
+          "name": "币种",
+          "type": "text",
+          "role": null,
+          "value": "USD"
+        }
+      ],
+      "buttons": [
+        "导入数据"
+      ],
+      "text": "批次号\n数据来源\n导入日期\n报关数据明细\n报关单号\n报关回单号\n进出口类型\n进口\n进口\n商品名称\n报关金额\n币种\n导入数据",
+      "scroll": 0,
+      "links": [
+        {
+          "text": "QA261112-CD01\tQA261112-CR01\t出口\tQA261112 验收测试围巾\t未匹配\t-\t2026-11-12\tUSD 205.00",
+          "links": 0
+        },
+        {
+          "text": "QA261112-PORT01\tQA261112\t2026-11-12\t1\t已导入",
+          "links": 0
+        }
+      ]
+    },
+    "bottomShot": "screenshots/port-form-end-390.png",
+    "reopened": {
+      "fields": [
+        {
+          "name": "批次号",
+          "type": "text",
+          "role": null,
+          "value": ""
+        },
+        {
+          "name": "数据来源",
+          "type": "text",
+          "role": null,
+          "value": ""
+        },
+        {
+          "name": "导入日期",
+          "type": "date",
+          "role": null,
+          "value": ""
+        },
+        {
+          "name": "报关单号",
+          "type": "text",
+          "role": null,
+          "value": ""
+        },
+        {
+          "name": "报关回单号",
+          "type": "text",
+          "role": null,
+          "value": ""
+        },
+        {
+          "name": "进出口类型\n出口",
+          "type": "search",
+          "role": "combobox",
+          "value": ""
+        },
+        {
+          "name": "商品名称",
+          "type": "text",
+          "role": null,
+          "value": ""
+        },
+        {
+          "name": "报关金额",
+          "type": "text",
+          "role": null,
+          "value": ""
+        },
+        {
+          "name": "币种",
+          "type": "text",
+          "role": null,
+          "value": "USD"
+        }
+      ],
+      "buttons": [
+        "导入数据"
+      ],
+      "text": "批次号\n数据来源\n导入日期\n报关数据明细\n报关单号\n报关回单号\n进出口类型\n出口\n商品名称\n报关金额\n币种\n导入数据",
+      "scroll": 0,
+      "links": [
+        {
+          "text": "QA261112-CD01\tQA261112-CR01\t出口\tQA261112 验收测试围巾\t未匹配\t-\t2026-11-12\tUSD 205.00",
+          "links": 0
+        },
+        {
+          "text": "QA261112-PORT01\tQA261112\t2026-11-12\t1\t已导入",
+          "links": 0
+        }
+      ]
+    },
+    "againShot": "screenshots/port-form-after-reload-390.png",
+    "result": "已采证",
+    "done": true
+  }
+]

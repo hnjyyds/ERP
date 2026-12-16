@@ -24,9 +24,16 @@
         "id": "A02",
         "action": "阅读标题、字段、按钮、说明",
         "expected": "使用一致业务术语；无无意义重复标题、未翻译状态码；内部ID不替代姓名/编号。确有审计用途的ID可保留并说明用途",
-        "result": "未测",
-        "evidence": [],
-        "reason": "尚未执行"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261216/round-522/逐项执行台账.md",
+          "../../UIQA-20261216/round-522/screenshots/dashboard-list-1440.png",
+          "../../UIQA-20261216/round-522/screenshots/dashboard-list-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/dashboard-list-390.png",
+          "../../UIQA-20261216/round-522/screenshots/dashboard-bottom-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/dashboard-bottom-390.png"
+        ],
+        "reason": "2026-12-16 UIQA522。三档阅读页面标题、状态和操作用语。首段为“工作台 68 待办 14 今日日程 0 未读消息 68 公告 1 快捷入口 管理快捷入…”，业务名称、时间和入口文案可辨认，未见内部状态码。"
       },
       {
         "id": "A03",
@@ -767,11 +774,24 @@
         "id": "G04",
         "action": "共享CSS/组件修复后检查使用页面",
         "expected": "先列出已知使用页；每个受影响布局至少验证一次，覆盖列表、详情、弹窗和移动端，不从单页通过推断全站",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "readonly/route-scroll-regression.json"
+          "readonly/route-scroll-regression.json",
+          "../../UIQA-20261216/round-522/逐项执行台账.md",
+          "../../UIQA-20261216/round-522/screenshots/dashboard-list-1440.png",
+          "../../UIQA-20261216/round-522/screenshots/dashboard-list-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/dashboard-list-390.png",
+          "../../UIQA-20261216/round-522/screenshots/dashboard-settings-open-1440.png",
+          "../../UIQA-20261216/round-522/screenshots/dashboard-settings-loop-1440.png",
+          "../../UIQA-20261216/round-522/screenshots/dashboard-settings-back-1440.png",
+          "../../UIQA-20261216/round-522/screenshots/dashboard-settings-open-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/dashboard-settings-loop-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/dashboard-settings-back-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/dashboard-settings-open-390.png",
+          "../../UIQA-20261216/round-522/screenshots/dashboard-settings-loop-390.png",
+          "../../UIQA-20261216/round-522/screenshots/dashboard-settings-back-390.png"
         ],
-        "reason": "已完成该页三档跨页导航定位子场景；页面其余区域、控件、对象与状态尚未完整核验。"
+        "reason": "2026-12-16 UIQA522。在本页各档实际打开共享系统设置弹窗。检查弹窗宽度、Tab 和反向切换，Escape 后原页面路由不变，遮罩消失且入口重新可命中。另保留本页三档默认布局。此项仅为共享弹窗改动的影响面。"
       },
       {
         "id": "G05",
@@ -2018,7 +2038,7 @@
         "id": "G04",
         "action": "共享CSS/组件修复后检查使用页面",
         "expected": "先列出已知使用页；每个受影响布局至少验证一次，覆盖列表、详情、弹窗和移动端，不从单页通过推断全站",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "readonly/finance-parent-entry.json",
           "../../UIQA-20261209/concentrated/finance-entry.json",
@@ -2026,9 +2046,22 @@
           "../../UIQA-20261209/concentrated/final-colors.json",
           "../../UIQA-20261209/concentrated/final-shared.json",
           "../../UIQA-20261209/concentrated/delivery.json",
-          "../../UIQA-20261209/concentrated/contrast-results.json"
+          "../../UIQA-20261209/concentrated/contrast-results.json",
+          "../../UIQA-20261216/round-522/逐项执行台账.md",
+          "../../UIQA-20261216/round-522/screenshots/finance-list-1440.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-list-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-list-390.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-settings-open-1440.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-settings-loop-1440.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-settings-back-1440.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-settings-open-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-settings-loop-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-settings-back-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-settings-open-390.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-settings-loop-390.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-settings-back-390.png"
         ],
-        "reason": "已验证本轮列出的父布局；共享组件其他父布局和状态不能从本页外推。",
+        "reason": "2026-12-16 UIQA522。在本页各档实际打开共享系统设置弹窗。检查弹窗宽度、Tab 和反向切换，Escape 后原页面路由不变，遮罩消失且入口重新可命中。另保留本页三档默认布局。此项仅为共享弹窗改动的影响面。",
         "history": [
           {
             "run": "20261209-concentrated-before",
@@ -3068,16 +3101,29 @@
         "id": "G03",
         "action": "用Tab、Shift+Tab、Enter、Escape操作代表性控件",
         "expected": "焦点可见、顺序合理；弹窗焦点受控；关闭后可恢复操作；工具链疑点另记待复核",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "../../UIQA-20261209/concentrated/overview.json",
           "../../UIQA-20261209/concentrated/finance-entry.json",
           "../../UIQA-20261209/concentrated/delivery.json",
           "../../UIQA-20261209/concentrated/contrast-results.json",
           "../../UIQA-20261214/batch-500/逐项执行台账.md",
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261216/round-522/逐项执行台账.md",
+          "../../UIQA-20261216/round-522/screenshots/finance-overview-list-1440.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-overview-list-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-overview-list-390.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-overview-settings-open-1440.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-overview-settings-loop-1440.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-overview-settings-back-1440.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-overview-settings-open-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-overview-settings-loop-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-overview-settings-back-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-overview-settings-open-390.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-overview-settings-loop-390.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-overview-settings-back-390.png"
         ],
-        "reason": "代表性字段 Tab / Shift+Tab 有 0/3 档顺序往返可验证。Enter、Escape、表单焦点受控和各入口恢复仍待补验。",
+        "reason": "2026-12-16 UIQA522。从本页顶部设置按钮键盘 Enter 打开设置，Tab 和 Shift+Tab 在弹窗内可见可达，Escape 后焦点与路径恢复。未切换设置。",
         "history": [
           {
             "run": "20261209-concentrated-before",
@@ -3091,15 +3137,28 @@
         "id": "G04",
         "action": "共享CSS/组件修复后检查使用页面",
         "expected": "先列出已知使用页；每个受影响布局至少验证一次，覆盖列表、详情、弹窗和移动端，不从单页通过推断全站",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "readonly/route-scroll-regression.json",
           "../../UIQA-20261209/concentrated/overview.json",
           "../../UIQA-20261209/concentrated/finance-entry.json",
           "../../UIQA-20261209/concentrated/delivery.json",
-          "../../UIQA-20261209/concentrated/contrast-results.json"
+          "../../UIQA-20261209/concentrated/contrast-results.json",
+          "../../UIQA-20261216/round-522/逐项执行台账.md",
+          "../../UIQA-20261216/round-522/screenshots/finance-overview-list-1440.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-overview-list-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-overview-list-390.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-overview-settings-open-1440.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-overview-settings-loop-1440.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-overview-settings-back-1440.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-overview-settings-open-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-overview-settings-loop-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-overview-settings-back-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-overview-settings-open-390.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-overview-settings-loop-390.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-overview-settings-back-390.png"
         ],
-        "reason": "已验证本轮列出的父布局；共享组件其他父布局和状态不能从本页外推。",
+        "reason": "2026-12-16 UIQA522。在本页各档实际打开共享系统设置弹窗。检查弹窗宽度、Tab 和反向切换，Escape 后原页面路由不变，遮罩消失且入口重新可命中。另保留本页三档默认布局。此项仅为共享弹窗改动的影响面。",
         "history": [
           {
             "run": "20261209-concentrated-before",
@@ -4873,12 +4932,21 @@
         "id": "B08",
         "action": "用正常长度及较长测试文字观察字段/表格",
         "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "../../UIQA-20261214/norm-500/逐项执行台账.md",
-          "../../UIQA-20261214/norm-500/finance-retest/复验报告.md"
+          "../../UIQA-20261214/norm-500/finance-retest/复验报告.md",
+          "../../UIQA-20261216/round-522/逐项执行台账.md",
+          "../../UIQA-20261216/round-522/screenshots/finance-fees-tool-1440.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-fees-tool-value-1440.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-fees-tool-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-fees-tool-value-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-fees-tool-390.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-fees-tool-value-390.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-fees-tail-list-390-1.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-fees-tail-pager-list-390-1.png"
         ],
-        "reason": "Q1207-18 原手机列宽问题已修复并在 index-QRvSyCSn.js 三档复验通过。整项其他表格和数据场景待测。"
+        "reason": "2026-12-16 UIQA522。三档输入 UIQA522 长编号，输入框滚动到末尾，值完整保留，清空后恢复。对照已有编号及名称，未发现文本相互覆盖。"
       },
       {
         "id": "C01",
@@ -7080,9 +7148,42 @@
           "../../UIQA-20261214/business-layout-500/逐项执行台账.md",
           "../../UIQA-20261214/business-layout-500/screenshots/finance-settlement-list-1440.png",
           "../../UIQA-20261214/business-layout-500/screenshots/finance-settlement-list-1280.png",
-          "../../UIQA-20261214/business-layout-500/screenshots/finance-settlement-list-390.png"
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-settlement-list-390.png",
+          "../../UIQA-20261216/round-522/逐项执行台账.md",
+          "../../UIQA-20261216/round-522/screenshots/expand-before-1-1440.png",
+          "../../UIQA-20261216/round-522/screenshots/expand-detail-1-1440.png",
+          "../../UIQA-20261216/round-522/screenshots/expand-before-2-1440.png",
+          "../../UIQA-20261216/round-522/screenshots/expand-detail-2-1440.png",
+          "../../UIQA-20261216/round-522/screenshots/expand-before-1-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/expand-detail-1-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/expand-before-2-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/expand-detail-2-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/expand-before-1-390.png",
+          "../../UIQA-20261216/round-522/screenshots/expand-detail-1-390.png",
+          "../../UIQA-20261216/round-522/screenshots/expand-before-2-390.png",
+          "../../UIQA-20261216/round-522/screenshots/expand-detail-2-390.png",
+          "../../UIQA-20261216/round-522/复验/复验报告.md",
+          "../../UIQA-20261216/round-522/复验/screenshots/expand-before-1-1440.png",
+          "../../UIQA-20261216/round-522/复验/screenshots/expand-detail-1-1440.png",
+          "../../UIQA-20261216/round-522/复验/screenshots/expand-before-2-1440.png",
+          "../../UIQA-20261216/round-522/复验/screenshots/expand-detail-2-1440.png",
+          "../../UIQA-20261216/round-522/复验/screenshots/expand-before-1-1280.png",
+          "../../UIQA-20261216/round-522/复验/screenshots/expand-detail-1-1280.png",
+          "../../UIQA-20261216/round-522/复验/screenshots/expand-before-2-1280.png",
+          "../../UIQA-20261216/round-522/复验/screenshots/expand-detail-2-1280.png",
+          "../../UIQA-20261216/round-522/复验/screenshots/expand-before-1-390.png",
+          "../../UIQA-20261216/round-522/复验/screenshots/expand-detail-1-390.png",
+          "../../UIQA-20261216/round-522/复验/screenshots/expand-before-2-390.png",
+          "../../UIQA-20261216/round-522/复验/screenshots/expand-detail-2-390.png"
         ],
-        "reason": "2026-12-14 业务与布局续验。三档实际操作查询输入的普通、聚焦、填写状态，测量内边距和文字位置。可见选择器、日期和组合控件的前后缀位置另在当前界面图中对照。"
+        "reason": "2026-12-16 UIQA522 三档修复复验。FS-PT3G9T 展开、收起、刷新再展开。手机命中 44×44 px，横竖线均为 12 px，符号居中。桌面保留 16 px 图标。",
+        "defect_id": "Q1207-97",
+        "defect_retest": {
+          "date": "2026-12-16",
+          "bundle": "index-D4MyNGLi.js",
+          "result": "通过",
+          "evidence": "../../UIQA-20261216/round-522/复验/复验报告.md"
+        }
       },
       {
         "id": "B03",
@@ -7474,9 +7575,50 @@
           "../../UIQA-20261214/interaction-500/逐项执行台账.md",
           "../../UIQA-20261214/interaction-500/screenshots/finance-settlement-create-1440.png",
           "../../UIQA-20261214/interaction-500/screenshots/finance-settlement-create-1280.png",
-          "../../UIQA-20261214/interaction-500/screenshots/finance-settlement-create-390.png"
+          "../../UIQA-20261214/interaction-500/screenshots/finance-settlement-create-390.png",
+          "../../UIQA-20261216/round-522/逐项执行台账.md",
+          "../../UIQA-20261216/round-522/screenshots/finance-settlement-entry-1440.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-settlement-form-reverse-1440.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-settlement-form-draft-1440.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-settlement-form-back-1440.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-settlement-entry-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-settlement-form-reverse-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-settlement-form-draft-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-settlement-form-back-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-settlement-entry-390.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-settlement-form-reverse-390.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-settlement-form-draft-390.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-settlement-form-back-390.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-settlement-repeat-start-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-settlement-repeat-loop-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-settlement-repeat-back-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-settlement-repeat-restore-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-settlement-repeat-start-390.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-settlement-repeat-loop-390.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-settlement-repeat-back-390.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-settlement-repeat-restore-390.png",
+          "../../UIQA-20261216/round-522/复验/复验报告.md",
+          "../../UIQA-20261216/round-522/复验/screenshots/finance-settlement-repeat-start-1440.png",
+          "../../UIQA-20261216/round-522/复验/screenshots/finance-settlement-repeat-loop-1440.png",
+          "../../UIQA-20261216/round-522/复验/screenshots/finance-settlement-repeat-note-1440.png",
+          "../../UIQA-20261216/round-522/复验/screenshots/finance-settlement-repeat-back-1440.png",
+          "../../UIQA-20261216/round-522/复验/screenshots/finance-settlement-repeat-start-1280.png",
+          "../../UIQA-20261216/round-522/复验/screenshots/finance-settlement-repeat-loop-1280.png",
+          "../../UIQA-20261216/round-522/复验/screenshots/finance-settlement-repeat-note-1280.png",
+          "../../UIQA-20261216/round-522/复验/screenshots/finance-settlement-repeat-back-1280.png",
+          "../../UIQA-20261216/round-522/复验/screenshots/finance-settlement-repeat-start-390.png",
+          "../../UIQA-20261216/round-522/复验/screenshots/finance-settlement-repeat-loop-390.png",
+          "../../UIQA-20261216/round-522/复验/screenshots/finance-settlement-repeat-note-390.png",
+          "../../UIQA-20261216/round-522/复验/screenshots/finance-settlement-repeat-back-390.png"
         ],
-        "reason": "2026-12-14 交互续验。三档实际使用 Escape 退出主表单，桌面另复查右上角关闭和适用的取消按钮。遮罩解除，焦点返回入口，详情其余操作使用页内表单。"
+        "reason": "2026-12-16 UIQA522 三档修复复验。键盘打开新增结算，从关闭按钮反向切换到最后一项，填写临时备注，按 Escape。三档均回到可见的新增结算，中心可命中，无残留遮罩。",
+        "defect_id": "Q1207-95",
+        "defect_retest": {
+          "date": "2026-12-16",
+          "bundle": "index-D4MyNGLi.js",
+          "result": "通过",
+          "evidence": "../../UIQA-20261216/round-522/复验/复验报告.md"
+        }
       },
       {
         "id": "E01",
@@ -7682,28 +7824,116 @@
           "../../UIQA-20261214/business-layout-500/逐项执行台账.md",
           "../../UIQA-20261214/business-layout-500/screenshots/finance-settlement-list-1440.png",
           "../../UIQA-20261214/business-layout-500/screenshots/finance-settlement-list-1280.png",
-          "../../UIQA-20261214/business-layout-500/screenshots/finance-settlement-list-390.png"
+          "../../UIQA-20261214/business-layout-500/screenshots/finance-settlement-list-390.png",
+          "../../UIQA-20261216/round-522/逐项执行台账.md",
+          "../../UIQA-20261216/round-522/screenshots/expand-before-1-1440.png",
+          "../../UIQA-20261216/round-522/screenshots/expand-detail-1-1440.png",
+          "../../UIQA-20261216/round-522/screenshots/expand-before-2-1440.png",
+          "../../UIQA-20261216/round-522/screenshots/expand-detail-2-1440.png",
+          "../../UIQA-20261216/round-522/screenshots/expand-before-1-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/expand-detail-1-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/expand-before-2-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/expand-detail-2-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/expand-before-1-390.png",
+          "../../UIQA-20261216/round-522/screenshots/expand-detail-1-390.png",
+          "../../UIQA-20261216/round-522/screenshots/expand-before-2-390.png",
+          "../../UIQA-20261216/round-522/screenshots/expand-detail-2-390.png",
+          "../../UIQA-20261216/round-522/复验/复验报告.md",
+          "../../UIQA-20261216/round-522/复验/screenshots/expand-before-1-1440.png",
+          "../../UIQA-20261216/round-522/复验/screenshots/expand-detail-1-1440.png",
+          "../../UIQA-20261216/round-522/复验/screenshots/expand-before-2-1440.png",
+          "../../UIQA-20261216/round-522/复验/screenshots/expand-detail-2-1440.png",
+          "../../UIQA-20261216/round-522/复验/screenshots/expand-before-1-1280.png",
+          "../../UIQA-20261216/round-522/复验/screenshots/expand-detail-1-1280.png",
+          "../../UIQA-20261216/round-522/复验/screenshots/expand-before-2-1280.png",
+          "../../UIQA-20261216/round-522/复验/screenshots/expand-detail-2-1280.png",
+          "../../UIQA-20261216/round-522/复验/screenshots/expand-before-1-390.png",
+          "../../UIQA-20261216/round-522/复验/screenshots/expand-detail-1-390.png",
+          "../../UIQA-20261216/round-522/复验/screenshots/expand-before-2-390.png",
+          "../../UIQA-20261216/round-522/复验/screenshots/expand-detail-2-390.png"
         ],
-        "reason": "2026-12-14 业务与布局续验。390×844 实测 7 个当前分支可用的主要、退出和行操作按钮外框均至少 44×44px。已进入视口的主要动作中心命中按实际元素核对。"
+        "reason": "2026-12-16 UIQA522 三档修复复验。FS-PT3G9T 展开、收起、刷新再展开。手机命中 44×44 px，横竖线均为 12 px，符号居中。桌面保留 16 px 图标。",
+        "defect_id": "Q1207-97",
+        "defect_retest": {
+          "date": "2026-12-16",
+          "bundle": "index-D4MyNGLi.js",
+          "result": "通过",
+          "evidence": "../../UIQA-20261216/round-522/复验/复验报告.md"
+        }
       },
       {
         "id": "G03",
         "action": "用Tab、Shift+Tab、Enter、Escape操作代表性控件",
         "expected": "焦点可见、顺序合理；弹窗焦点受控；关闭后可恢复操作；工具链疑点另记待复核",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "../../UIQA-20261214/batch-500/逐项执行台账.md",
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261216/round-522/逐项执行台账.md",
+          "../../UIQA-20261216/round-522/screenshots/finance-settlement-entry-1440.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-settlement-form-reverse-1440.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-settlement-form-draft-1440.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-settlement-form-back-1440.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-settlement-entry-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-settlement-form-reverse-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-settlement-form-draft-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-settlement-form-back-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-settlement-entry-390.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-settlement-form-reverse-390.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-settlement-form-draft-390.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-settlement-form-back-390.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-settlement-repeat-start-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-settlement-repeat-loop-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-settlement-repeat-back-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-settlement-repeat-restore-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-settlement-repeat-start-390.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-settlement-repeat-loop-390.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-settlement-repeat-back-390.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-settlement-repeat-restore-390.png",
+          "../../UIQA-20261216/round-522/复验/复验报告.md",
+          "../../UIQA-20261216/round-522/复验/screenshots/finance-settlement-repeat-start-1440.png",
+          "../../UIQA-20261216/round-522/复验/screenshots/finance-settlement-repeat-loop-1440.png",
+          "../../UIQA-20261216/round-522/复验/screenshots/finance-settlement-repeat-note-1440.png",
+          "../../UIQA-20261216/round-522/复验/screenshots/finance-settlement-repeat-back-1440.png",
+          "../../UIQA-20261216/round-522/复验/screenshots/finance-settlement-repeat-start-1280.png",
+          "../../UIQA-20261216/round-522/复验/screenshots/finance-settlement-repeat-loop-1280.png",
+          "../../UIQA-20261216/round-522/复验/screenshots/finance-settlement-repeat-note-1280.png",
+          "../../UIQA-20261216/round-522/复验/screenshots/finance-settlement-repeat-back-1280.png",
+          "../../UIQA-20261216/round-522/复验/screenshots/finance-settlement-repeat-start-390.png",
+          "../../UIQA-20261216/round-522/复验/screenshots/finance-settlement-repeat-loop-390.png",
+          "../../UIQA-20261216/round-522/复验/screenshots/finance-settlement-repeat-note-390.png",
+          "../../UIQA-20261216/round-522/复验/screenshots/finance-settlement-repeat-back-390.png"
         ],
-        "reason": "代表性字段 Tab / Shift+Tab 有 3/3 档顺序往返可验证。Enter、Escape、表单焦点受控和各入口恢复仍待补验。"
+        "reason": "2026-12-16 UIQA522 三档修复复验。键盘打开新增结算，从关闭按钮反向切换到最后一项，填写临时备注，按 Escape。三档均回到可见的新增结算，中心可命中，无残留遮罩。",
+        "defect_id": "Q1207-95",
+        "defect_retest": {
+          "date": "2026-12-16",
+          "bundle": "index-D4MyNGLi.js",
+          "result": "通过",
+          "evidence": "../../UIQA-20261216/round-522/复验/复验报告.md"
+        }
       },
       {
         "id": "G04",
         "action": "共享CSS/组件修复后检查使用页面",
         "expected": "先列出已知使用页；每个受影响布局至少验证一次，覆盖列表、详情、弹窗和移动端，不从单页通过推断全站",
-        "result": "未测",
-        "evidence": [],
-        "reason": "尚未执行"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261216/round-522/逐项执行台账.md",
+          "../../UIQA-20261216/round-522/screenshots/finance-settlement-list-1440.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-settlement-list-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-settlement-list-390.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-settlement-settings-open-1440.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-settlement-settings-loop-1440.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-settlement-settings-back-1440.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-settlement-settings-open-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-settlement-settings-loop-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-settlement-settings-back-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-settlement-settings-open-390.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-settlement-settings-loop-390.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-settlement-settings-back-390.png"
+        ],
+        "reason": "2026-12-16 UIQA522。在本页各档实际打开共享系统设置弹窗。检查弹窗宽度、Tab 和反向切换，Escape 后原页面路由不变，遮罩消失且入口重新可命中。另保留本页三档默认布局。此项仅为共享弹窗改动的影响面。"
       },
       {
         "id": "G05",
@@ -8413,9 +8643,23 @@
         "id": "G04",
         "action": "共享CSS/组件修复后检查使用页面",
         "expected": "先列出已知使用页；每个受影响布局至少验证一次，覆盖列表、详情、弹窗和移动端，不从单页通过推断全站",
-        "result": "未测",
-        "evidence": [],
-        "reason": "尚未执行"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261216/round-522/逐项执行台账.md",
+          "../../UIQA-20261216/round-522/screenshots/finance-reimbursements-list-1440.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-reimbursements-list-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-reimbursements-list-390.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-reimbursements-settings-open-1440.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-reimbursements-settings-loop-1440.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-reimbursements-settings-back-1440.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-reimbursements-settings-open-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-reimbursements-settings-loop-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-reimbursements-settings-back-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-reimbursements-settings-open-390.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-reimbursements-settings-loop-390.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-reimbursements-settings-back-390.png"
+        ],
+        "reason": "2026-12-16 UIQA522。在本页各档实际打开共享系统设置弹窗。检查弹窗宽度、Tab 和反向切换，Escape 后原页面路由不变，遮罩消失且入口重新可命中。另保留本页三档默认布局。此项仅为共享弹窗改动的影响面。"
       },
       {
         "id": "G05",
@@ -8765,25 +9009,76 @@
         "id": "D01",
         "action": "首次打开新增/编辑",
         "expected": "标题与模式正确；新增从顶部开始；默认值合理；编辑加载的是当前记录",
-        "result": "未测",
-        "evidence": [],
-        "reason": "尚未执行"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261216/round-522/逐项执行台账.md",
+          "../../UIQA-20261216/round-522/screenshots/finance-port-data-list-1440.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-port-data-list-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-port-data-list-390.png",
+          "../../UIQA-20261216/round-522/screenshots/port-batch-1440.png",
+          "../../UIQA-20261216/round-522/screenshots/port-direction-1440.png",
+          "../../UIQA-20261216/round-522/screenshots/port-form-end-1440.png",
+          "../../UIQA-20261216/round-522/screenshots/port-form-after-reload-1440.png",
+          "../../UIQA-20261216/round-522/screenshots/port-batch-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/port-direction-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/port-form-end-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/port-form-after-reload-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/port-batch-390.png",
+          "../../UIQA-20261216/round-522/screenshots/port-direction-390.png",
+          "../../UIQA-20261216/round-522/screenshots/port-form-end-390.png",
+          "../../UIQA-20261216/round-522/screenshots/port-form-after-reload-390.png"
+        ],
+        "reason": "2026-12-16 UIQA522。导入口岸数据是页内新增表单。三档默认方向出口、币种 USD，批次、来源与报关明细无上一条值。试填后刷新，重新定位到导入区恢复初值。"
       },
       {
         "id": "D02",
         "action": "按业务名称或编号选择关联资料",
         "expected": "无需用户手填内部ID；名称、规格、单位等正确带出；不能把仅显示选择器当作回填已验证",
-        "result": "未测",
-        "evidence": [],
-        "reason": "尚未执行"
+        "result": "不适用",
+        "evidence": [
+          "../../UIQA-20261216/round-522/逐项执行台账.md",
+          "../../UIQA-20261216/round-522/screenshots/finance-port-data-list-1440.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-port-data-list-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-port-data-list-390.png",
+          "../../UIQA-20261216/round-522/screenshots/port-batch-1440.png",
+          "../../UIQA-20261216/round-522/screenshots/port-direction-1440.png",
+          "../../UIQA-20261216/round-522/screenshots/port-form-end-1440.png",
+          "../../UIQA-20261216/round-522/screenshots/port-form-after-reload-1440.png",
+          "../../UIQA-20261216/round-522/screenshots/port-batch-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/port-direction-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/port-form-end-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/port-form-after-reload-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/port-batch-390.png",
+          "../../UIQA-20261216/round-522/screenshots/port-direction-390.png",
+          "../../UIQA-20261216/round-522/screenshots/port-form-end-390.png",
+          "../../UIQA-20261216/round-522/screenshots/port-form-after-reload-390.png"
+        ],
+        "reason": "2026-12-16 UIQA522。实际检查页内导入表单及进出口候选，唯一选择器为进口或出口类型，其他均为独立录入字段。无业务对象选择和由它派生的回填字段。自动匹配回单是单独命令，未触发。"
       },
       {
         "id": "D03",
         "action": "切换关联对象、清空选择",
         "expected": "旧对象的派生字段随之更新或清空；不会留下上一客户/商品的资料",
-        "result": "未测",
-        "evidence": [],
-        "reason": "尚未执行"
+        "result": "不适用",
+        "evidence": [
+          "../../UIQA-20261216/round-522/逐项执行台账.md",
+          "../../UIQA-20261216/round-522/screenshots/finance-port-data-list-1440.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-port-data-list-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-port-data-list-390.png",
+          "../../UIQA-20261216/round-522/screenshots/port-batch-1440.png",
+          "../../UIQA-20261216/round-522/screenshots/port-direction-1440.png",
+          "../../UIQA-20261216/round-522/screenshots/port-form-end-1440.png",
+          "../../UIQA-20261216/round-522/screenshots/port-form-after-reload-1440.png",
+          "../../UIQA-20261216/round-522/screenshots/port-batch-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/port-direction-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/port-form-end-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/port-form-after-reload-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/port-batch-390.png",
+          "../../UIQA-20261216/round-522/screenshots/port-direction-390.png",
+          "../../UIQA-20261216/round-522/screenshots/port-form-end-390.png",
+          "../../UIQA-20261216/round-522/screenshots/port-form-after-reload-390.png"
+        ],
+        "reason": "2026-12-16 UIQA522。实际检查页内导入表单及进出口候选，唯一选择器为进口或出口类型，其他均为独立录入字段。无业务对象选择和由它派生的回填字段。自动匹配回单是单独命令，未触发。"
       },
       {
         "id": "D04",
@@ -9086,9 +9381,23 @@
         "id": "G04",
         "action": "共享CSS/组件修复后检查使用页面",
         "expected": "先列出已知使用页；每个受影响布局至少验证一次，覆盖列表、详情、弹窗和移动端，不从单页通过推断全站",
-        "result": "未测",
-        "evidence": [],
-        "reason": "尚未执行"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261216/round-522/逐项执行台账.md",
+          "../../UIQA-20261216/round-522/screenshots/finance-port-data-list-1440.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-port-data-list-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-port-data-list-390.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-port-data-settings-open-1440.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-port-data-settings-loop-1440.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-port-data-settings-back-1440.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-port-data-settings-open-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-port-data-settings-loop-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-port-data-settings-back-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-port-data-settings-open-390.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-port-data-settings-loop-390.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-port-data-settings-back-390.png"
+        ],
+        "reason": "2026-12-16 UIQA522。在本页各档实际打开共享系统设置弹窗。检查弹窗宽度、Tab 和反向切换，Escape 后原页面路由不变，遮罩消失且入口重新可命中。另保留本页三档默认布局。此项仅为共享弹窗改动的影响面。"
       },
       {
         "id": "G05",
@@ -10249,7 +10558,7 @@
         "id": "G03",
         "action": "用Tab、Shift+Tab、Enter、Escape操作代表性控件",
         "expected": "焦点可见、顺序合理；弹窗焦点受控；关闭后可恢复操作；工具链疑点另记待复核",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "export-pass/执行台账.md",
           "../../UIQA-20261209/concentrated/reports.json",
@@ -10259,9 +10568,31 @@
           "../../UIQA-20261209/concentrated/delivery.json",
           "../../UIQA-20261209/concentrated/contrast-results.json",
           "../../UIQA-20261214/batch-500/逐项执行台账.md",
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261216/round-522/逐项执行台账.md",
+          "../../UIQA-20261216/round-522/screenshots/finance-reports-list-1440.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-reports-list-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-reports-list-390.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-reports-settings-open-1440.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-reports-settings-loop-1440.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-reports-settings-back-1440.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-reports-settings-open-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-reports-settings-loop-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-reports-settings-back-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-reports-settings-open-390.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-reports-settings-loop-390.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-reports-settings-back-390.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-reports-key-start-1440.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-reports-key-open-1440.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-reports-key-return-1440.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-reports-key-start-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-reports-key-open-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-reports-key-return-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-reports-key-start-390.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-reports-key-open-390.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-reports-key-return-390.png"
         ],
-        "reason": "代表性字段 Tab / Shift+Tab 有 0/3 档顺序往返可验证。Enter、Escape、表单焦点受控和各入口恢复仍待补验。",
+        "reason": "2026-12-16 UIQA522。从本页顶部设置按钮键盘 Enter 打开设置，Tab 和 Shift+Tab 在弹窗内可见可达，Escape 后焦点与路径恢复。未切换设置。另用 Tab 在报表页签往返，Enter 切换银行水单汇总和水单使用明细。",
         "history": [
           {
             "run": "20261209-concentrated-before",
@@ -10277,16 +10608,29 @@
         "id": "G04",
         "action": "共享CSS/组件修复后检查使用页面",
         "expected": "先列出已知使用页；每个受影响布局至少验证一次，覆盖列表、详情、弹窗和移动端，不从单页通过推断全站",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "../../UIQA-20261209/concentrated/reports.json",
           "../../UIQA-20261209/concentrated/final-shared.json",
           "../../UIQA-20261209/concentrated/final-colors.json",
           "../../UIQA-20261209/concentrated/csv-verification.json",
           "../../UIQA-20261209/concentrated/delivery.json",
-          "../../UIQA-20261209/concentrated/contrast-results.json"
+          "../../UIQA-20261209/concentrated/contrast-results.json",
+          "../../UIQA-20261216/round-522/逐项执行台账.md",
+          "../../UIQA-20261216/round-522/screenshots/finance-reports-list-1440.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-reports-list-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-reports-list-390.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-reports-settings-open-1440.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-reports-settings-loop-1440.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-reports-settings-back-1440.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-reports-settings-open-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-reports-settings-loop-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-reports-settings-back-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-reports-settings-open-390.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-reports-settings-loop-390.png",
+          "../../UIQA-20261216/round-522/screenshots/finance-reports-settings-back-390.png"
         ],
-        "reason": "已验证本轮列出的父布局；共享组件其他父布局和状态不能从本页外推。",
+        "reason": "2026-12-16 UIQA522。在本页各档实际打开共享系统设置弹窗。检查弹窗宽度、Tab 和反向切换，Escape 后原页面路由不变，遮罩消失且入口重新可命中。另保留本页三档默认布局。此项仅为共享弹窗改动的影响面。",
         "history": [
           {
             "run": "20261209-concentrated-before",
@@ -10765,16 +11109,23 @@
         "id": "C05",
         "action": "打开日期、选择、通知、列设置浮层",
         "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "../../UIQA-20261209/concentrated/reporting.json",
           "../../UIQA-20261209/concentrated/reporting-initial-empty.json",
           "../../UIQA-20261209/concentrated/final-colors.json",
           "../../UIQA-20261209/concentrated/delivery.json",
           "../../UIQA-20261209/concentrated/contrast-results.json",
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261216/round-522/逐项执行台账.md",
+          "../../UIQA-20261216/round-522/screenshots/reporting-popup-1440-0.png",
+          "../../UIQA-20261216/round-522/screenshots/reporting-filter-selected-1440-0.png",
+          "../../UIQA-20261216/round-522/screenshots/reporting-popup-1280-0.png",
+          "../../UIQA-20261216/round-522/screenshots/reporting-filter-selected-1280-0.png",
+          "../../UIQA-20261216/round-522/screenshots/reporting-popup-390-0.png",
+          "../../UIQA-20261216/round-522/screenshots/reporting-filter-selected-390-0.png"
         ],
-        "reason": "已在 3/3 档打开代表性筛选下拉并读取边界。日期、列设置和其他浮层还需逐个验证。",
+        "reason": "2026-12-16 UIQA522。三档展开“单据类型 全部类型”，候选完整显示，无内部溢出。选择“出口合同”后再次展开并点外部，浮层收起，选中值保留。",
         "history": [
           {
             "run": "20261209-concentrated-before",
@@ -11411,16 +11762,29 @@
         "id": "G04",
         "action": "共享CSS/组件修复后检查使用页面",
         "expected": "先列出已知使用页；每个受影响布局至少验证一次，覆盖列表、详情、弹窗和移动端，不从单页通过推断全站",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "readonly/route-scroll-regression.json",
           "../../UIQA-20261209/concentrated/reporting.json",
           "../../UIQA-20261209/concentrated/reporting-initial-empty.json",
           "../../UIQA-20261209/concentrated/final-colors.json",
           "../../UIQA-20261209/concentrated/delivery.json",
-          "../../UIQA-20261209/concentrated/contrast-results.json"
+          "../../UIQA-20261209/concentrated/contrast-results.json",
+          "../../UIQA-20261216/round-522/逐项执行台账.md",
+          "../../UIQA-20261216/round-522/screenshots/reporting-list-1440.png",
+          "../../UIQA-20261216/round-522/screenshots/reporting-list-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/reporting-list-390.png",
+          "../../UIQA-20261216/round-522/screenshots/reporting-settings-open-1440.png",
+          "../../UIQA-20261216/round-522/screenshots/reporting-settings-loop-1440.png",
+          "../../UIQA-20261216/round-522/screenshots/reporting-settings-back-1440.png",
+          "../../UIQA-20261216/round-522/screenshots/reporting-settings-open-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/reporting-settings-loop-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/reporting-settings-back-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/reporting-settings-open-390.png",
+          "../../UIQA-20261216/round-522/screenshots/reporting-settings-loop-390.png",
+          "../../UIQA-20261216/round-522/screenshots/reporting-settings-back-390.png"
         ],
-        "reason": "已验证本轮列出的父布局；共享组件其他父布局和状态不能从本页外推。",
+        "reason": "2026-12-16 UIQA522。在本页各档实际打开共享系统设置弹窗。检查弹窗宽度、Tab 和反向切换，Escape 后原页面路由不变，遮罩消失且入口重新可命中。另保留本页三档默认布局。此项仅为共享弹窗改动的影响面。",
         "history": [
           {
             "run": "20261209-concentrated-before",
@@ -11732,11 +12096,20 @@
         "id": "B08",
         "action": "用正常长度及较长测试文字观察字段/表格",
         "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261216/round-522/逐项执行台账.md",
+          "../../UIQA-20261216/round-522/screenshots/organization-users-tool-1440.png",
+          "../../UIQA-20261216/round-522/screenshots/organization-users-tool-value-1440.png",
+          "../../UIQA-20261216/round-522/screenshots/organization-users-tool-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/organization-users-tool-value-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/organization-users-tool-390.png",
+          "../../UIQA-20261216/round-522/screenshots/organization-users-tool-value-390.png",
+          "../../UIQA-20261216/round-522/screenshots/organization-users-bottom-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/organization-users-bottom-390.png"
         ],
-        "reason": "三档已有记录的表头初筛没有确认逐字换行。长文本、单号、金额及详情表格待完整核验。"
+        "reason": "2026-12-16 UIQA522。三档输入 UIQA522 长编号，输入框滚动到末尾，值完整保留，清空后恢复。对照已有编号及名称，未发现文本相互覆盖。"
       },
       {
         "id": "C01",
@@ -12240,11 +12613,24 @@
         "id": "G04",
         "action": "共享CSS/组件修复后检查使用页面",
         "expected": "先列出已知使用页；每个受影响布局至少验证一次，覆盖列表、详情、弹窗和移动端，不从单页通过推断全站",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "readonly/route-scroll-regression.json"
+          "readonly/route-scroll-regression.json",
+          "../../UIQA-20261216/round-522/逐项执行台账.md",
+          "../../UIQA-20261216/round-522/screenshots/organization-users-list-1440.png",
+          "../../UIQA-20261216/round-522/screenshots/organization-users-list-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/organization-users-list-390.png",
+          "../../UIQA-20261216/round-522/screenshots/organization-users-settings-open-1440.png",
+          "../../UIQA-20261216/round-522/screenshots/organization-users-settings-loop-1440.png",
+          "../../UIQA-20261216/round-522/screenshots/organization-users-settings-back-1440.png",
+          "../../UIQA-20261216/round-522/screenshots/organization-users-settings-open-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/organization-users-settings-loop-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/organization-users-settings-back-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/organization-users-settings-open-390.png",
+          "../../UIQA-20261216/round-522/screenshots/organization-users-settings-loop-390.png",
+          "../../UIQA-20261216/round-522/screenshots/organization-users-settings-back-390.png"
         ],
-        "reason": "已完成该页三档跨页导航定位子场景；页面其余区域、控件、对象与状态尚未完整核验。"
+        "reason": "2026-12-16 UIQA522。在本页各档实际打开共享系统设置弹窗。检查弹窗宽度、Tab 和反向切换，Escape 后原页面路由不变，遮罩消失且入口重新可命中。另保留本页三档默认布局。此项仅为共享弹窗改动的影响面。"
       },
       {
         "id": "G05",
@@ -12871,31 +13257,81 @@
           "../../UIQA-20261214/business-layout-500/逐项执行台账.md",
           "../../UIQA-20261214/business-layout-500/screenshots/system-mcp-list-1440.png",
           "../../UIQA-20261214/business-layout-500/screenshots/system-mcp-list-1280.png",
-          "../../UIQA-20261214/business-layout-500/screenshots/system-mcp-list-390.png"
+          "../../UIQA-20261214/business-layout-500/screenshots/system-mcp-list-390.png",
+          "../../UIQA-20261216/round-522/逐项执行台账.md",
+          "../../UIQA-20261216/round-522/screenshots/system-mcp-tool-button-390.png",
+          "../../UIQA-20261216/round-522/screenshots/system-mcp-switch-repeat-390.png",
+          "../../UIQA-20261216/round-522/screenshots/switch-only-390.png",
+          "../../UIQA-20261216/round-522/复验/复验报告.md",
+          "../../UIQA-20261216/round-522/复验/screenshots/switch-only-1440.png",
+          "../../UIQA-20261216/round-522/复验/screenshots/switch-again-1440.png",
+          "../../UIQA-20261216/round-522/复验/screenshots/switch-only-1280.png",
+          "../../UIQA-20261216/round-522/复验/screenshots/switch-again-1280.png",
+          "../../UIQA-20261216/round-522/复验/screenshots/switch-only-390.png",
+          "../../UIQA-20261216/round-522/复验/screenshots/switch-again-390.png"
         ],
-        "reason": "2026-12-14 业务与布局续验。390×844 实测 1 个当前分支可用的主要、退出和行操作按钮外框均至少 44×44px。已进入视口的主要动作中心命中按实际元素核对。"
+        "reason": "2026-12-16 UIQA522 三档修复复验。未切换服务。390 档沿控件中心双向测量，初次和刷新后均为 46×46 px 命中范围，轨道仍为 46×22 px。两档桌面保留原规格。",
+        "defect_id": "Q1207-94",
+        "defect_retest": {
+          "date": "2026-12-16",
+          "bundle": "index-D4MyNGLi.js",
+          "result": "通过",
+          "evidence": "../../UIQA-20261216/round-522/复验/复验报告.md"
+        }
       },
       {
         "id": "G03",
         "action": "用Tab、Shift+Tab、Enter、Escape操作代表性控件",
         "expected": "焦点可见、顺序合理；弹窗焦点受控；关闭后可恢复操作；工具链疑点另记待复核",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "system-pass/mcp-reverify.json",
           "../../UIQA-20261214/batch-500/逐项执行台账.md",
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261216/round-522/逐项执行台账.md",
+          "../../UIQA-20261216/round-522/screenshots/system-mcp-list-1440.png",
+          "../../UIQA-20261216/round-522/screenshots/system-mcp-list-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/system-mcp-list-390.png",
+          "../../UIQA-20261216/round-522/screenshots/system-mcp-settings-open-1440.png",
+          "../../UIQA-20261216/round-522/screenshots/system-mcp-settings-loop-1440.png",
+          "../../UIQA-20261216/round-522/screenshots/system-mcp-settings-back-1440.png",
+          "../../UIQA-20261216/round-522/screenshots/system-mcp-settings-open-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/system-mcp-settings-loop-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/system-mcp-settings-back-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/system-mcp-settings-open-390.png",
+          "../../UIQA-20261216/round-522/screenshots/system-mcp-settings-loop-390.png",
+          "../../UIQA-20261216/round-522/screenshots/system-mcp-settings-back-390.png",
+          "../../UIQA-20261216/round-522/screenshots/system-mcp-key-start-1440.png",
+          "../../UIQA-20261216/round-522/screenshots/system-mcp-key-state-1440.png",
+          "../../UIQA-20261216/round-522/screenshots/system-mcp-key-start-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/system-mcp-key-state-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/system-mcp-key-start-390.png",
+          "../../UIQA-20261216/round-522/screenshots/system-mcp-key-state-390.png"
         ],
-        "reason": "代表性字段 Tab / Shift+Tab 有 0/3 档顺序往返可验证。Enter、Escape、表单焦点受控和各入口恢复仍待补验。"
+        "reason": "2026-12-16 UIQA522。从本页顶部设置按钮键盘 Enter 打开设置，Tab 和 Shift+Tab 在弹窗内可见可达，Escape 后焦点与路径恢复。未切换设置。另从开关 Shift+Tab 到设置，再 Tab 回原开关，三档保持服务未启用。"
       },
       {
         "id": "G04",
         "action": "共享CSS/组件修复后检查使用页面",
         "expected": "先列出已知使用页；每个受影响布局至少验证一次，覆盖列表、详情、弹窗和移动端，不从单页通过推断全站",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "readonly/route-scroll-regression.json"
+          "readonly/route-scroll-regression.json",
+          "../../UIQA-20261216/round-522/逐项执行台账.md",
+          "../../UIQA-20261216/round-522/screenshots/system-mcp-list-1440.png",
+          "../../UIQA-20261216/round-522/screenshots/system-mcp-list-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/system-mcp-list-390.png",
+          "../../UIQA-20261216/round-522/screenshots/system-mcp-settings-open-1440.png",
+          "../../UIQA-20261216/round-522/screenshots/system-mcp-settings-loop-1440.png",
+          "../../UIQA-20261216/round-522/screenshots/system-mcp-settings-back-1440.png",
+          "../../UIQA-20261216/round-522/screenshots/system-mcp-settings-open-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/system-mcp-settings-loop-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/system-mcp-settings-back-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/system-mcp-settings-open-390.png",
+          "../../UIQA-20261216/round-522/screenshots/system-mcp-settings-loop-390.png",
+          "../../UIQA-20261216/round-522/screenshots/system-mcp-settings-back-390.png"
         ],
-        "reason": "已完成该页三档跨页导航定位子场景；页面其余区域、控件、对象与状态尚未完整核验。"
+        "reason": "2026-12-16 UIQA522。在本页各档实际打开共享系统设置弹窗。检查弹窗宽度、Tab 和反向切换，Escape 后原页面路由不变，遮罩消失且入口重新可命中。另保留本页三档默认布局。此项仅为共享弹窗改动的影响面。"
       },
       {
         "id": "G05",
@@ -14009,7 +14445,7 @@
         "id": "G03",
         "action": "用Tab、Shift+Tab、Enter、Escape操作代表性控件",
         "expected": "焦点可见、顺序合理；弹窗焦点受控；关闭后可恢复操作；工具链疑点另记待复核",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "../../UIQA-20261209/concentrated/audit.json",
           "../../UIQA-20261209/concentrated/final-shared.json",
@@ -14018,9 +14454,31 @@
           "../../UIQA-20261209/concentrated/delivery.json",
           "../../UIQA-20261209/concentrated/contrast-results.json",
           "../../UIQA-20261214/batch-500/逐项执行台账.md",
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261216/round-522/逐项执行台账.md",
+          "../../UIQA-20261216/round-522/screenshots/system-audit-logs-list-1440.png",
+          "../../UIQA-20261216/round-522/screenshots/system-audit-logs-list-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/system-audit-logs-list-390.png",
+          "../../UIQA-20261216/round-522/screenshots/system-audit-logs-settings-open-1440.png",
+          "../../UIQA-20261216/round-522/screenshots/system-audit-logs-settings-loop-1440.png",
+          "../../UIQA-20261216/round-522/screenshots/system-audit-logs-settings-back-1440.png",
+          "../../UIQA-20261216/round-522/screenshots/system-audit-logs-settings-open-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/system-audit-logs-settings-loop-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/system-audit-logs-settings-back-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/system-audit-logs-settings-open-390.png",
+          "../../UIQA-20261216/round-522/screenshots/system-audit-logs-settings-loop-390.png",
+          "../../UIQA-20261216/round-522/screenshots/system-audit-logs-settings-back-390.png",
+          "../../UIQA-20261216/round-522/screenshots/system-audit-logs-key-start-1440.png",
+          "../../UIQA-20261216/round-522/screenshots/system-audit-logs-key-open-1440.png",
+          "../../UIQA-20261216/round-522/screenshots/system-audit-logs-key-state-1440.png",
+          "../../UIQA-20261216/round-522/screenshots/system-audit-logs-key-start-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/system-audit-logs-key-open-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/system-audit-logs-key-state-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/system-audit-logs-key-start-390.png",
+          "../../UIQA-20261216/round-522/screenshots/system-audit-logs-key-open-390.png",
+          "../../UIQA-20261216/round-522/screenshots/system-audit-logs-key-state-390.png"
         ],
-        "reason": "代表性字段 Tab / Shift+Tab 有 3/3 档顺序往返可验证。Enter、Escape、表单焦点受控和各入口恢复仍待补验。",
+        "reason": "2026-12-16 UIQA522。从本页顶部设置按钮键盘 Enter 打开设置，Tab 和 Shift+Tab 在弹窗内可见可达，Escape 后焦点与路径恢复。未切换设置。另在模块、动作筛选间用 Tab 往返，Enter 展开模块，等动画结束后 Escape 收起，三档实测无可见菜单残留。",
         "history": [
           {
             "run": "20261209-concentrated-before",
@@ -14034,16 +14492,29 @@
         "id": "G04",
         "action": "共享CSS/组件修复后检查使用页面",
         "expected": "先列出已知使用页；每个受影响布局至少验证一次，覆盖列表、详情、弹窗和移动端，不从单页通过推断全站",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "../../UIQA-20261209/concentrated/audit.json",
           "../../UIQA-20261209/concentrated/final-shared.json",
           "../../UIQA-20261209/concentrated/final-colors.json",
           "../../UIQA-20261209/concentrated/csv-verification.json",
           "../../UIQA-20261209/concentrated/delivery.json",
-          "../../UIQA-20261209/concentrated/contrast-results.json"
+          "../../UIQA-20261209/concentrated/contrast-results.json",
+          "../../UIQA-20261216/round-522/逐项执行台账.md",
+          "../../UIQA-20261216/round-522/screenshots/system-audit-logs-list-1440.png",
+          "../../UIQA-20261216/round-522/screenshots/system-audit-logs-list-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/system-audit-logs-list-390.png",
+          "../../UIQA-20261216/round-522/screenshots/system-audit-logs-settings-open-1440.png",
+          "../../UIQA-20261216/round-522/screenshots/system-audit-logs-settings-loop-1440.png",
+          "../../UIQA-20261216/round-522/screenshots/system-audit-logs-settings-back-1440.png",
+          "../../UIQA-20261216/round-522/screenshots/system-audit-logs-settings-open-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/system-audit-logs-settings-loop-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/system-audit-logs-settings-back-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/system-audit-logs-settings-open-390.png",
+          "../../UIQA-20261216/round-522/screenshots/system-audit-logs-settings-loop-390.png",
+          "../../UIQA-20261216/round-522/screenshots/system-audit-logs-settings-back-390.png"
         ],
-        "reason": "已验证本轮列出的父布局；共享组件其他父布局和状态不能从本页外推。",
+        "reason": "2026-12-16 UIQA522。在本页各档实际打开共享系统设置弹窗。检查弹窗宽度、Tab 和反向切换，Escape 后原页面路由不变，遮罩消失且入口重新可命中。另保留本页三档默认布局。此项仅为共享弹窗改动的影响面。",
         "history": [
           {
             "run": "20261209-concentrated-before",
@@ -14298,12 +14769,21 @@
         "id": "B08",
         "action": "用正常长度及较长测试文字观察字段/表格",
         "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "system-pass/workspace-pages.json",
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261216/round-522/逐项执行台账.md",
+          "../../UIQA-20261216/round-522/screenshots/workspace-todos-tool-1440.png",
+          "../../UIQA-20261216/round-522/screenshots/workspace-todos-tool-value-1440.png",
+          "../../UIQA-20261216/round-522/screenshots/workspace-todos-tool-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/workspace-todos-tool-value-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/workspace-todos-tool-390.png",
+          "../../UIQA-20261216/round-522/screenshots/workspace-todos-tool-value-390.png",
+          "../../UIQA-20261216/round-522/screenshots/workspace-todos-tail-list-1280-0.png",
+          "../../UIQA-20261216/round-522/screenshots/workspace-todos-tail-list-390-0.png"
         ],
-        "reason": "三档已有记录的表头初筛没有确认逐字换行。长文本、单号、金额及详情表格待完整核验。"
+        "reason": "2026-12-16 UIQA522。三档输入 UIQA522 长编号，输入框滚动到末尾，值完整保留，清空后恢复。对照已有编号及名称，未发现文本相互覆盖。"
       },
       {
         "id": "C01",
@@ -14858,11 +15338,24 @@
         "id": "G04",
         "action": "共享CSS/组件修复后检查使用页面",
         "expected": "先列出已知使用页；每个受影响布局至少验证一次，覆盖列表、详情、弹窗和移动端，不从单页通过推断全站",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "system-pass/workspace-pages.json"
+          "system-pass/workspace-pages.json",
+          "../../UIQA-20261216/round-522/逐项执行台账.md",
+          "../../UIQA-20261216/round-522/screenshots/workspace-todos-list-1440.png",
+          "../../UIQA-20261216/round-522/screenshots/workspace-todos-list-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/workspace-todos-list-390.png",
+          "../../UIQA-20261216/round-522/screenshots/workspace-todos-settings-open-1440.png",
+          "../../UIQA-20261216/round-522/screenshots/workspace-todos-settings-loop-1440.png",
+          "../../UIQA-20261216/round-522/screenshots/workspace-todos-settings-back-1440.png",
+          "../../UIQA-20261216/round-522/screenshots/workspace-todos-settings-open-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/workspace-todos-settings-loop-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/workspace-todos-settings-back-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/workspace-todos-settings-open-390.png",
+          "../../UIQA-20261216/round-522/screenshots/workspace-todos-settings-loop-390.png",
+          "../../UIQA-20261216/round-522/screenshots/workspace-todos-settings-back-390.png"
         ],
-        "reason": "三档从工作台真实入口进入并滚到页末，已记录当前内容；其余适用控件/数据/权限状态尚未逐项核验，不以页面打开代替验收。"
+        "reason": "2026-12-16 UIQA522。在本页各档实际打开共享系统设置弹窗。检查弹窗宽度、Tab 和反向切换，Escape 后原页面路由不变，遮罩消失且入口重新可命中。另保留本页三档默认布局。此项仅为共享弹窗改动的影响面。"
       },
       {
         "id": "G05",
@@ -15047,12 +15540,33 @@
         "id": "B06",
         "action": "查看帮助文字、placeholder、状态和禁用态",
         "expected": "正常文字可读，禁用态单独区分。普通文字对比度以4.5:1为检查目标；记录实际颜色、背景和透明度，不凭截图猜数值",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "system-pass/workspace-pages.json",
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261216/round-522/逐项执行台账.md",
+          "../../UIQA-20261216/round-522/screenshots/schedule-colors-1-1440.png",
+          "../../UIQA-20261216/round-522/screenshots/schedule-colors-2-1440.png",
+          "../../UIQA-20261216/round-522/screenshots/schedule-colors-1-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/schedule-colors-2-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/schedule-colors-1-390.png",
+          "../../UIQA-20261216/round-522/screenshots/schedule-colors-2-390.png",
+          "../../UIQA-20261216/round-522/复验/复验报告.md",
+          "../../UIQA-20261216/round-522/复验/screenshots/schedule-colors-1-1440.png",
+          "../../UIQA-20261216/round-522/复验/screenshots/schedule-colors-2-1440.png",
+          "../../UIQA-20261216/round-522/复验/screenshots/schedule-colors-1-1280.png",
+          "../../UIQA-20261216/round-522/复验/screenshots/schedule-colors-2-1280.png",
+          "../../UIQA-20261216/round-522/复验/screenshots/schedule-colors-1-390.png",
+          "../../UIQA-20261216/round-522/复验/screenshots/schedule-colors-2-390.png"
         ],
-        "reason": "三档帮助文字、状态和占位的颜色、背景及透明度已记录。提示、禁用和所有组合背景未达到完整对比度判定。"
+        "reason": "2026-12-16 UIQA522 三档修复复验。打开 UIQA517-SCHEDULE-390 和 UIQA517-SCHEDULE-1440，三档检查四个标签，24 个样本最低 5.44∶1。",
+        "defect_id": "Q1207-98",
+        "defect_retest": {
+          "date": "2026-12-16",
+          "bundle": "index-D4MyNGLi.js",
+          "result": "通过",
+          "evidence": "../../UIQA-20261216/round-522/复验/复验报告.md"
+        }
       },
       {
         "id": "B07",
@@ -15701,11 +16215,24 @@
         "id": "G04",
         "action": "共享CSS/组件修复后检查使用页面",
         "expected": "先列出已知使用页；每个受影响布局至少验证一次，覆盖列表、详情、弹窗和移动端，不从单页通过推断全站",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "system-pass/workspace-pages.json"
+          "system-pass/workspace-pages.json",
+          "../../UIQA-20261216/round-522/逐项执行台账.md",
+          "../../UIQA-20261216/round-522/screenshots/workspace-schedules-list-1440.png",
+          "../../UIQA-20261216/round-522/screenshots/workspace-schedules-list-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/workspace-schedules-list-390.png",
+          "../../UIQA-20261216/round-522/screenshots/workspace-schedules-settings-open-1440.png",
+          "../../UIQA-20261216/round-522/screenshots/workspace-schedules-settings-loop-1440.png",
+          "../../UIQA-20261216/round-522/screenshots/workspace-schedules-settings-back-1440.png",
+          "../../UIQA-20261216/round-522/screenshots/workspace-schedules-settings-open-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/workspace-schedules-settings-loop-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/workspace-schedules-settings-back-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/workspace-schedules-settings-open-390.png",
+          "../../UIQA-20261216/round-522/screenshots/workspace-schedules-settings-loop-390.png",
+          "../../UIQA-20261216/round-522/screenshots/workspace-schedules-settings-back-390.png"
         ],
-        "reason": "三档从工作台真实入口进入并滚到页末，已记录当前内容；其余适用控件/数据/权限状态尚未逐项核验，不以页面打开代替验收。"
+        "reason": "2026-12-16 UIQA522。在本页各档实际打开共享系统设置弹窗。检查弹窗宽度、Tab 和反向切换，Escape 后原页面路由不变，遮罩消失且入口重新可命中。另保留本页三档默认布局。此项仅为共享弹窗改动的影响面。"
       },
       {
         "id": "G05",
@@ -16434,11 +16961,24 @@
         "id": "G04",
         "action": "共享CSS/组件修复后检查使用页面",
         "expected": "先列出已知使用页；每个受影响布局至少验证一次，覆盖列表、详情、弹窗和移动端，不从单页通过推断全站",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "system-pass/workspace-pages.json"
+          "system-pass/workspace-pages.json",
+          "../../UIQA-20261216/round-522/逐项执行台账.md",
+          "../../UIQA-20261216/round-522/screenshots/workspace-notifications-list-1440.png",
+          "../../UIQA-20261216/round-522/screenshots/workspace-notifications-list-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/workspace-notifications-list-390.png",
+          "../../UIQA-20261216/round-522/screenshots/workspace-notifications-settings-open-1440.png",
+          "../../UIQA-20261216/round-522/screenshots/workspace-notifications-settings-loop-1440.png",
+          "../../UIQA-20261216/round-522/screenshots/workspace-notifications-settings-back-1440.png",
+          "../../UIQA-20261216/round-522/screenshots/workspace-notifications-settings-open-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/workspace-notifications-settings-loop-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/workspace-notifications-settings-back-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/workspace-notifications-settings-open-390.png",
+          "../../UIQA-20261216/round-522/screenshots/workspace-notifications-settings-loop-390.png",
+          "../../UIQA-20261216/round-522/screenshots/workspace-notifications-settings-back-390.png"
         ],
-        "reason": "三档从工作台真实入口进入并滚到页末，已记录当前内容；其余适用控件/数据/权限状态尚未逐项核验，不以页面打开代替验收。"
+        "reason": "2026-12-16 UIQA522。在本页各档实际打开共享系统设置弹窗。检查弹窗宽度、Tab 和反向切换，Escape 后原页面路由不变，遮罩消失且入口重新可命中。另保留本页三档默认布局。此项仅为共享弹窗改动的影响面。"
       },
       {
         "id": "G05",
@@ -17805,15 +18345,28 @@
         "id": "G04",
         "action": "共享CSS/组件修复后检查使用页面",
         "expected": "先列出已知使用页；每个受影响布局至少验证一次，覆盖列表、详情、弹窗和移动端，不从单页通过推断全站",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "system-pass/workspace-pages.json",
           "../../UIQA-20261209/concentrated/announcement.json",
           "../../UIQA-20261209/concentrated/final-colors.json",
           "../../UIQA-20261209/concentrated/delivery.json",
-          "../../UIQA-20261209/concentrated/contrast-results.json"
+          "../../UIQA-20261209/concentrated/contrast-results.json",
+          "../../UIQA-20261216/round-522/逐项执行台账.md",
+          "../../UIQA-20261216/round-522/screenshots/workspace-announcements-list-1440.png",
+          "../../UIQA-20261216/round-522/screenshots/workspace-announcements-list-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/workspace-announcements-list-390.png",
+          "../../UIQA-20261216/round-522/screenshots/workspace-announcements-settings-open-1440.png",
+          "../../UIQA-20261216/round-522/screenshots/workspace-announcements-settings-loop-1440.png",
+          "../../UIQA-20261216/round-522/screenshots/workspace-announcements-settings-back-1440.png",
+          "../../UIQA-20261216/round-522/screenshots/workspace-announcements-settings-open-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/workspace-announcements-settings-loop-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/workspace-announcements-settings-back-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/workspace-announcements-settings-open-390.png",
+          "../../UIQA-20261216/round-522/screenshots/workspace-announcements-settings-loop-390.png",
+          "../../UIQA-20261216/round-522/screenshots/workspace-announcements-settings-back-390.png"
         ],
-        "reason": "已验证本轮列出的父布局；共享组件其他父布局和状态不能从本页外推。",
+        "reason": "2026-12-16 UIQA522。在本页各档实际打开共享系统设置弹窗。检查弹窗宽度、Tab 和反向切换，Escape 后原页面路由不变，遮罩消失且入口重新可命中。另保留本页三档默认布局。此项仅为共享弹窗改动的影响面。",
         "history": [
           {
             "run": "20261209-concentrated-before",

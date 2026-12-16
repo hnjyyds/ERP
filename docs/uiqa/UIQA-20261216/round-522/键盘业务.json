@@ -1,0 +1,656 @@
+[
+  {
+    "route": "/finance/reports",
+    "id": "G03",
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-DW1BDKYn.js",
+    "first": {
+      "tag": "BUTTON",
+      "name": "银行水单汇总",
+      "inside": false,
+      "hit": true,
+      "b": [
+        401.5625,
+        245.6484375,
+        109.5625,
+        28.9453125
+      ],
+      "outline": "rgb(95, 104, 117) none 3px",
+      "shadow": "none",
+      "mask": false
+    },
+    "startShot": "screenshots/finance-reports-key-start-1440.png",
+    "next": {
+      "tag": "BUTTON",
+      "name": "货款支付情况",
+      "inside": false,
+      "hit": true,
+      "b": [
+        517.125,
+        245.6484375,
+        109.5625,
+        28.9453125
+      ],
+      "outline": "rgb(0, 95, 204) auto 1px",
+      "shadow": "none",
+      "mask": false
+    },
+    "back": {
+      "tag": "BUTTON",
+      "name": "银行水单汇总",
+      "inside": false,
+      "hit": true,
+      "b": [
+        401.5625,
+        245.6484375,
+        109.5625,
+        28.9453125
+      ],
+      "outline": "rgb(0, 95, 204) auto 1px",
+      "shadow": "none",
+      "mask": false
+    },
+    "firstPage": {
+      "path": "/finance/reports",
+      "body": "业务模块\n\n财务报表\n68\n财务统计报表\n起始日期\n结束日期\n币种\n收款性质\n全部\n查询\n导出 CSV\n水单使用明细\n银行水单汇总\n货款支付情况\n费用支付情况\n报关回单催收\n申报退税统计\n币种\t水单数\t合计金额\t已分摊\t未分摊\n\n币种\n\t\n水单数\n\t\n合计金额\n\t\n已分摊\n\t\n未分摊\n\nUSD\t1\tUSD 100.00\tUSD 120.00\tUSD -20.00超额分摊",
+      "view": [
+        1440,
+        900
+      ],
+      "time": "Wed Dec 16 2026 20:34:03 GMT+0800 (中国标准时间)",
+      "utc": "2026-12-16T12:34:03.984Z",
+      "width": 1440,
+      "focus": "银行水单汇总"
+    },
+    "openShot": "screenshots/finance-reports-key-open-1440.png",
+    "secondPage": {
+      "path": "/finance/reports",
+      "body": "业务模块\n\n财务报表\n68\n财务统计报表\n起始日期\n结束日期\n币种\n水单号\n查询\n导出 CSV\n水单使用明细\n银行水单汇总\n货款支付情况\n费用支付情况\n报关回单催收\n申报退税统计\n水单号\t收款日期\t付款方\t分摊类型\t合同号\t发票号\t分摊金额\t下钻\n\n水单号\n\t\n收款日期\n\t\n付款方\n\t\n分摊类型\n\t\n合同号\n\t\n发票号\n\t\n分摊金额\n\t\n下钻\n\nBR-MWYV53\t2026-11-12\tQA261112 测试客户\t合同分摊\tEC-F8D7RX\t-\tUSD 60.00\t\n来 源\n\nBR-MWYV53\t2026-11-12\tQA261112 测试客户\t合同分摊\tEC-F8D7RX\t-\tUSD 60.00\t\n来 源",
+      "view": [
+        1440,
+        900
+      ],
+      "time": "Wed Dec 16 2026 20:34:04 GMT+0800 (中国标准时间)",
+      "utc": "2026-12-16T12:34:04.332Z",
+      "width": 1440,
+      "focus": "水单使用明细"
+    },
+    "endShot": "screenshots/finance-reports-key-return-1440.png",
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/finance/reports",
+    "id": "G03",
+    "view": [
+      1280,
+      720
+    ],
+    "build": "index-DW1BDKYn.js",
+    "first": {
+      "tag": "BUTTON",
+      "name": "银行水单汇总",
+      "inside": false,
+      "hit": true,
+      "b": [
+        401.5625,
+        245.6484375,
+        109.5625,
+        28.9453125
+      ],
+      "outline": "rgb(95, 104, 117) none 3px",
+      "shadow": "none",
+      "mask": false
+    },
+    "startShot": "screenshots/finance-reports-key-start-1280.png",
+    "next": {
+      "tag": "BUTTON",
+      "name": "货款支付情况",
+      "inside": false,
+      "hit": true,
+      "b": [
+        517.125,
+        245.6484375,
+        109.5625,
+        28.9453125
+      ],
+      "outline": "rgb(0, 95, 204) auto 1px",
+      "shadow": "none",
+      "mask": false
+    },
+    "back": {
+      "tag": "BUTTON",
+      "name": "银行水单汇总",
+      "inside": false,
+      "hit": true,
+      "b": [
+        401.5625,
+        245.6484375,
+        109.5625,
+        28.9453125
+      ],
+      "outline": "rgb(0, 95, 204) auto 1px",
+      "shadow": "none",
+      "mask": false
+    },
+    "firstPage": {
+      "path": "/finance/reports",
+      "body": "业务模块\n\n财务报表\n68\n财务统计报表\n起始日期\n结束日期\n币种\n收款性质\n全部\n查询\n导出 CSV\n水单使用明细\n银行水单汇总\n货款支付情况\n费用支付情况\n报关回单催收\n申报退税统计\n币种\t水单数\t合计金额\t已分摊\t未分摊\n\n币种\n\t\n水单数\n\t\n合计金额\n\t\n已分摊\n\t\n未分摊\n\nUSD\t1\tUSD 100.00\tUSD 120.00\tUSD -20.00超额分摊",
+      "view": [
+        1280,
+        720
+      ],
+      "time": "Wed Dec 16 2026 20:34:05 GMT+0800 (中国标准时间)",
+      "utc": "2026-12-16T12:34:05.342Z",
+      "width": 1280,
+      "focus": "银行水单汇总"
+    },
+    "openShot": "screenshots/finance-reports-key-open-1280.png",
+    "secondPage": {
+      "path": "/finance/reports",
+      "body": "业务模块\n\n财务报表\n68\n财务统计报表\n起始日期\n结束日期\n币种\n水单号\n查询\n导出 CSV\n水单使用明细\n银行水单汇总\n货款支付情况\n费用支付情况\n报关回单催收\n申报退税统计\n水单号\t收款日期\t付款方\t分摊类型\t合同号\t发票号\t分摊金额\t下钻\n\n水单号\n\t\n收款日期\n\t\n付款方\n\t\n分摊类型\n\t\n合同号\n\t\n发票号\n\t\n分摊金额\n\t\n下钻\n\nBR-MWYV53\t2026-11-12\tQA261112 测试客户\t合同分摊\tEC-F8D7RX\t-\tUSD 60.00\t\n来 源\n\nBR-MWYV53\t2026-11-12\tQA261112 测试客户\t合同分摊\tEC-F8D7RX\t-\tUSD 60.00\t\n来 源",
+      "view": [
+        1280,
+        720
+      ],
+      "time": "Wed Dec 16 2026 20:34:05 GMT+0800 (中国标准时间)",
+      "utc": "2026-12-16T12:34:05.880Z",
+      "width": 1280,
+      "focus": "水单使用明细"
+    },
+    "endShot": "screenshots/finance-reports-key-return-1280.png",
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/finance/reports",
+    "id": "G03",
+    "view": [
+      390,
+      844
+    ],
+    "build": "index-DW1BDKYn.js",
+    "first": {
+      "tag": "BUTTON",
+      "name": "银行水单汇总",
+      "inside": false,
+      "hit": true,
+      "b": [
+        151.5625,
+        603.6953125,
+        109.5625,
+        44
+      ],
+      "outline": "rgb(95, 104, 117) none 3px",
+      "shadow": "none",
+      "mask": false
+    },
+    "startShot": "screenshots/finance-reports-key-start-390.png",
+    "next": {
+      "tag": "BUTTON",
+      "name": "货款支付情况",
+      "inside": false,
+      "hit": true,
+      "b": [
+        267.125,
+        603.6953125,
+        109.5625,
+        44
+      ],
+      "outline": "rgb(0, 95, 204) auto 1px",
+      "shadow": "none",
+      "mask": false
+    },
+    "back": {
+      "tag": "BUTTON",
+      "name": "银行水单汇总",
+      "inside": false,
+      "hit": true,
+      "b": [
+        151.5625,
+        603.6953125,
+        109.5625,
+        44
+      ],
+      "outline": "rgb(0, 95, 204) auto 1px",
+      "shadow": "none",
+      "mask": false
+    },
+    "firstPage": {
+      "path": "/finance/reports",
+      "body": "业务模块\n\n财务报表\n68\n财务统计报表\n起始日期\n结束日期\n币种\n收款性质\n全部\n查询\n导出 CSV\n水单使用明细\n银行水单汇总\n货款支付情况\n费用支付情况\n报关回单催收\n申报退税统计\n币种\t水单数\t合计金额\t已分摊\t未分摊\n\n币种\n\t\n水单数\n\t\n合计金额\n\t\n已分摊\n\t\n未分摊\n\nUSD\t1\tUSD 100.00\tUSD 120.00\tUSD -20.00超额分摊",
+      "view": [
+        390,
+        844
+      ],
+      "time": "Wed Dec 16 2026 20:34:07 GMT+0800 (中国标准时间)",
+      "utc": "2026-12-16T12:34:07.156Z",
+      "width": 390,
+      "focus": "银行水单汇总"
+    },
+    "openShot": "screenshots/finance-reports-key-open-390.png",
+    "secondPage": {
+      "path": "/finance/reports",
+      "body": "业务模块\n\n财务报表\n68\n财务统计报表\n起始日期\n结束日期\n币种\n水单号\n查询\n导出 CSV\n水单使用明细\n银行水单汇总\n货款支付情况\n费用支付情况\n报关回单催收\n申报退税统计\n水单号\t收款日期\t付款方\t分摊类型\t合同号\t发票号\t分摊金额\t下钻\n\n水单号\n\t\n收款日期\n\t\n付款方\n\t\n分摊类型\n\t\n合同号\n\t\n发票号\n\t\n分摊金额\n\t\n下钻\n\nBR-MWYV53\t2026-11-12\tQA261112 测试客户\t合同分摊\tEC-F8D7RX\t-\tUSD 60.00\t\n来 源\n\nBR-MWYV53\t2026-11-12\tQA261112 测试客户\t合同分摊\tEC-F8D7RX\t-\tUSD 60.00\t\n来 源",
+      "view": [
+        390,
+        844
+      ],
+      "time": "Wed Dec 16 2026 20:34:07 GMT+0800 (中国标准时间)",
+      "utc": "2026-12-16T12:34:07.615Z",
+      "width": 390,
+      "focus": "水单使用明细"
+    },
+    "endShot": "screenshots/finance-reports-key-return-390.png",
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/system/audit-logs",
+    "id": "G03",
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-DW1BDKYn.js",
+    "first": {
+      "tag": "INPUT",
+      "name": "_r_a_",
+      "inside": false,
+      "hit": true,
+      "b": [
+        480.9765625,
+        213.6484375,
+        116.984375,
+        26
+      ],
+      "outline": "rgba(0, 0, 0, 0.88) none 0px",
+      "shadow": "none",
+      "mask": false
+    },
+    "startShot": "screenshots/system-audit-logs-key-start-1440.png",
+    "next": {
+      "tag": "INPUT",
+      "name": "_r_c_",
+      "inside": false,
+      "hit": true,
+      "b": [
+        649.9609375,
+        213.6484375,
+        101.9765625,
+        26
+      ],
+      "outline": "rgba(0, 0, 0, 0.88) none 0px",
+      "shadow": "none",
+      "mask": false
+    },
+    "back": {
+      "tag": "INPUT",
+      "name": "_r_a_",
+      "inside": false,
+      "hit": true,
+      "b": [
+        480.9765625,
+        213.6484375,
+        116.984375,
+        26
+      ],
+      "outline": "rgba(0, 0, 0, 0.88) none 0px",
+      "shadow": "none",
+      "mask": false
+    },
+    "popup": "product\ncustomer\n商品\n客户\n供应商\n合作伙伴\n报价\n出口合同\n采购合同\n寄样\n出货\n入库",
+    "openShot": "screenshots/system-audit-logs-key-open-1440.png",
+    "gone": false,
+    "final": {
+      "tag": "INPUT",
+      "name": "_r_a_",
+      "inside": false,
+      "hit": true,
+      "b": [
+        480.9765625,
+        213.6484375,
+        116.984375,
+        26
+      ],
+      "outline": "rgba(0, 0, 0, 0.88) none 0px",
+      "shadow": "none",
+      "mask": false
+    },
+    "endShot": "screenshots/system-audit-logs-key-state-1440.png",
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/system/audit-logs",
+    "id": "G03",
+    "view": [
+      1280,
+      720
+    ],
+    "build": "index-DW1BDKYn.js",
+    "first": {
+      "tag": "INPUT",
+      "name": "_r_g_",
+      "inside": false,
+      "hit": true,
+      "b": [
+        450.2109375,
+        213.6484375,
+        86.2109375,
+        26
+      ],
+      "outline": "rgba(0, 0, 0, 0.88) none 0px",
+      "shadow": "none",
+      "mask": false
+    },
+    "startShot": "screenshots/system-audit-logs-key-start-1280.png",
+    "next": {
+      "tag": "INPUT",
+      "name": "_r_i_",
+      "inside": false,
+      "hit": true,
+      "b": [
+        588.421875,
+        213.6484375,
+        71.2109375,
+        26
+      ],
+      "outline": "rgba(0, 0, 0, 0.88) none 0px",
+      "shadow": "none",
+      "mask": false
+    },
+    "back": {
+      "tag": "INPUT",
+      "name": "_r_g_",
+      "inside": false,
+      "hit": true,
+      "b": [
+        450.2109375,
+        213.6484375,
+        86.2109375,
+        26
+      ],
+      "outline": "rgba(0, 0, 0, 0.88) none 0px",
+      "shadow": "none",
+      "mask": false
+    },
+    "popup": "product\ncustomer\n商品\n客户\n供应商\n合作伙伴\n报价\n出口合同\n采购合同\n寄样\n出货\n入库",
+    "openShot": "screenshots/system-audit-logs-key-open-1280.png",
+    "gone": true,
+    "final": {
+      "tag": "INPUT",
+      "name": "_r_g_",
+      "inside": false,
+      "hit": true,
+      "b": [
+        450.2109375,
+        213.6484375,
+        86.2109375,
+        26
+      ],
+      "outline": "rgba(0, 0, 0, 0.88) none 0px",
+      "shadow": "none",
+      "mask": false
+    },
+    "endShot": "screenshots/system-audit-logs-key-state-1280.png",
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/system/audit-logs",
+    "id": "G03",
+    "view": [
+      390,
+      844
+    ],
+    "build": "index-DW1BDKYn.js",
+    "first": {
+      "tag": "INPUT",
+      "name": "_r_g_",
+      "inside": false,
+      "hit": true,
+      "b": [
+        222,
+        317.6953125,
+        108,
+        34
+      ],
+      "outline": "rgba(0, 0, 0, 0.88) none 0px",
+      "shadow": "none",
+      "mask": false
+    },
+    "startShot": "screenshots/system-audit-logs-key-start-390.png",
+    "next": {
+      "tag": "INPUT",
+      "name": "_r_i_",
+      "inside": false,
+      "hit": true,
+      "b": [
+        42,
+        395.6953125,
+        88,
+        34
+      ],
+      "outline": "rgba(0, 0, 0, 0.88) none 0px",
+      "shadow": "none",
+      "mask": false
+    },
+    "back": {
+      "tag": "INPUT",
+      "name": "_r_g_",
+      "inside": false,
+      "hit": true,
+      "b": [
+        222,
+        317.6953125,
+        108,
+        34
+      ],
+      "outline": "rgba(0, 0, 0, 0.88) none 0px",
+      "shadow": "none",
+      "mask": false
+    },
+    "popup": "product\ncustomer\n商品\n客户\n供应商\n合作伙伴\n报价\n出口合同\n采购合同\n寄样\n出货\n入库",
+    "openShot": "screenshots/system-audit-logs-key-open-390.png",
+    "gone": false,
+    "final": {
+      "tag": "INPUT",
+      "name": "_r_g_",
+      "inside": false,
+      "hit": true,
+      "b": [
+        222,
+        317.6953125,
+        108,
+        34
+      ],
+      "outline": "rgba(0, 0, 0, 0.88) none 0px",
+      "shadow": "none",
+      "mask": false
+    },
+    "endShot": "screenshots/system-audit-logs-key-state-390.png",
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/system/mcp",
+    "id": "G03",
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-DW1BDKYn.js",
+    "first": {
+      "tag": "BUTTON",
+      "name": "是否启用 MCP",
+      "inside": false,
+      "hit": true,
+      "b": [
+        1347,
+        122.6484375,
+        46,
+        22
+      ],
+      "outline": "rgba(0, 0, 0, 0.88) none 3px",
+      "shadow": "none",
+      "mask": false
+    },
+    "startShot": "screenshots/system-mcp-key-start-1440.png",
+    "next": {
+      "tag": "BUTTON",
+      "name": "系统设置",
+      "inside": false,
+      "hit": true,
+      "b": [
+        1378,
+        16.3203125,
+        38,
+        38
+      ],
+      "outline": "rgb(29, 33, 41) none 3px",
+      "shadow": "none",
+      "mask": false
+    },
+    "back": {
+      "tag": "BUTTON",
+      "name": "是否启用 MCP",
+      "inside": false,
+      "hit": true,
+      "b": [
+        1347,
+        122.6484375,
+        46,
+        22
+      ],
+      "outline": "rgb(145, 202, 255) solid 3px",
+      "shadow": "none",
+      "mask": false
+    },
+    "checked": "false",
+    "endShot": "screenshots/system-mcp-key-state-1440.png",
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/system/mcp",
+    "id": "G03",
+    "view": [
+      1280,
+      720
+    ],
+    "build": "index-DW1BDKYn.js",
+    "first": {
+      "tag": "BUTTON",
+      "name": "是否启用 MCP",
+      "inside": false,
+      "hit": true,
+      "b": [
+        1187,
+        122.6484375,
+        46,
+        22
+      ],
+      "outline": "rgba(0, 0, 0, 0.88) none 3px",
+      "shadow": "none",
+      "mask": false
+    },
+    "startShot": "screenshots/system-mcp-key-start-1280.png",
+    "next": {
+      "tag": "BUTTON",
+      "name": "系统设置",
+      "inside": false,
+      "hit": true,
+      "b": [
+        1218,
+        16.3203125,
+        38,
+        38
+      ],
+      "outline": "rgb(29, 33, 41) none 3px",
+      "shadow": "none",
+      "mask": false
+    },
+    "back": {
+      "tag": "BUTTON",
+      "name": "是否启用 MCP",
+      "inside": false,
+      "hit": true,
+      "b": [
+        1187,
+        122.6484375,
+        46,
+        22
+      ],
+      "outline": "rgb(145, 202, 255) solid 3px",
+      "shadow": "none",
+      "mask": false
+    },
+    "checked": "false",
+    "endShot": "screenshots/system-mcp-key-state-1280.png",
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/system/mcp",
+    "id": "G03",
+    "view": [
+      390,
+      844
+    ],
+    "build": "index-DW1BDKYn.js",
+    "first": {
+      "tag": "BUTTON",
+      "name": "是否启用 MCP",
+      "inside": false,
+      "hit": true,
+      "b": [
+        307,
+        250.4296875,
+        46,
+        22
+      ],
+      "outline": "rgba(0, 0, 0, 0.88) none 3px",
+      "shadow": "none",
+      "mask": false
+    },
+    "startShot": "screenshots/system-mcp-key-start-390.png",
+    "next": {
+      "tag": "BUTTON",
+      "name": "系统设置",
+      "inside": false,
+      "hit": true,
+      "b": [
+        332,
+        78.6953125,
+        44,
+        44
+      ],
+      "outline": "rgb(29, 33, 41) none 3px",
+      "shadow": "none",
+      "mask": false
+    },
+    "back": {
+      "tag": "BUTTON",
+      "name": "是否启用 MCP",
+      "inside": false,
+      "hit": true,
+      "b": [
+        307,
+        250.4296875,
+        46,
+        22
+      ],
+      "outline": "rgb(145, 202, 255) solid 3px",
+      "shadow": "none",
+      "mask": false
+    },
+    "checked": "false",
+    "endShot": "screenshots/system-mcp-key-state-390.png",
+    "result": "已采证",
+    "done": true
+  }
+]

@@ -8356,11 +8356,24 @@
         "id": "G04",
         "action": "共享CSS/组件修复后检查使用页面",
         "expected": "先列出已知使用页；每个受影响布局至少验证一次，覆盖列表、详情、弹窗和移动端，不从单页通过推断全站",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "../../UIQA-20261209/table-readonly.json"
+          "../../UIQA-20261209/table-readonly.json",
+          "../../UIQA-20261216/round-522/逐项执行台账.md",
+          "../../UIQA-20261216/round-522/screenshots/purchase-inquiries-list-1440.png",
+          "../../UIQA-20261216/round-522/screenshots/purchase-inquiries-list-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/purchase-inquiries-list-390.png",
+          "../../UIQA-20261216/round-522/screenshots/purchase-inquiries-settings-open-1440.png",
+          "../../UIQA-20261216/round-522/screenshots/purchase-inquiries-settings-loop-1440.png",
+          "../../UIQA-20261216/round-522/screenshots/purchase-inquiries-settings-back-1440.png",
+          "../../UIQA-20261216/round-522/screenshots/purchase-inquiries-settings-open-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/purchase-inquiries-settings-loop-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/purchase-inquiries-settings-back-1280.png",
+          "../../UIQA-20261216/round-522/screenshots/purchase-inquiries-settings-open-390.png",
+          "../../UIQA-20261216/round-522/screenshots/purchase-inquiries-settings-loop-390.png",
+          "../../UIQA-20261216/round-522/screenshots/purchase-inquiries-settings-back-390.png"
         ],
-        "reason": "主列表当前数据的三档对齐/列宽/首末列与当页末行滚动已核验；详情、表单及其余控件/状态未完整覆盖，保留整项未测。",
+        "reason": "2026-12-16 UIQA522。在本页各档实际打开共享系统设置弹窗。检查弹窗宽度、Tab 和反向切换，Escape 后原页面路由不变，遮罩消失且入口重新可命中。另保留本页三档默认布局。此项仅为共享弹窗改动的影响面。",
         "verified_scenarios_20261209": {
           "scope": "主列表当前数据；22页×3档首列/末列/当页末行专项",
           "result": "通过",
