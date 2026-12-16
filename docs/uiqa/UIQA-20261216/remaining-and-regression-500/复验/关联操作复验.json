@@ -1,0 +1,88 @@
+[
+  {
+    "route": "/sample/records",
+    "build": "index-DtquSbb1.js",
+    "view": [
+      390,
+      844
+    ],
+    "id": "按当前表单导入",
+    "start": {
+      "value": "",
+      "required": true,
+      "invalid": null,
+      "focus": false,
+      "mark": true
+    },
+    "invalid": {
+      "value": "",
+      "required": true,
+      "invalid": "true",
+      "focus": true,
+      "feedback": "请填写此字段。",
+      "mark": true
+    },
+    "invalidShot": "screenshots/records-extra-invalid.png",
+    "result": "通过"
+  },
+  {
+    "route": "/sample/deliveries",
+    "build": "index-DtquSbb1.js",
+    "view": [
+      390,
+      844
+    ],
+    "id": "保存草稿编辑",
+    "start": {
+      "value": "",
+      "required": true,
+      "invalid": null,
+      "focus": false,
+      "mark": true
+    },
+    "invalid": {
+      "value": "",
+      "required": true,
+      "invalid": "true",
+      "focus": true,
+      "feedback": "请填写此字段。",
+      "mark": true
+    },
+    "invalidShot": "screenshots/deliveries-extra-invalid.png",
+    "result": "通过"
+  },
+  {
+    "route": "/sample/requests",
+    "build": "index-DtquSbb1.js",
+    "view": [
+      390,
+      844
+    ],
+    "id": "新增打样单",
+    "start": {
+      "value": "",
+      "required": true,
+      "invalid": null,
+      "focus": false,
+      "mark": true
+    },
+    "invalid": {
+      "value": "",
+      "required": true,
+      "invalid": "true",
+      "focus": true,
+      "feedback": "请填写此字段。",
+      "mark": true
+    },
+    "invalidShot": "screenshots/requests-extra-invalid.png",
+    "cleared": {
+      "value": "",
+      "required": false,
+      "invalid": null,
+      "focus": false,
+      "mark": false
+    },
+    "clearShot": "screenshots/requests-extra-clear.png",
+    "result": "通过"
+  }
+]

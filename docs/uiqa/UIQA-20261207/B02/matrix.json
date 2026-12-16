@@ -32,9 +32,23 @@
         "id": "A03",
         "action": "区分列表统计与单条详情",
         "expected": "统计注明范围、单位；全库数、筛选结果数、当前对象数不混用，例如有图商品件数与图片张数",
-        "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261216/remaining-and-regression-500/逐项执行台账.md",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/quality-inspections-scope-matching-1440.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/quality-inspections-scope-empty-1440.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/quality-inspections-scope-matching-1280.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/quality-inspections-scope-empty-1280.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/quality-inspections-scope-matching-390.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/quality-inspections-scope-empty-390.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/quality-inspections-detail-0-1440.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/quality-inspections-detail-0-1280.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/quality-inspections-detail-0-390.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/quality-inspections-list-1440.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/quality-inspections-list-1280.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/quality-inspections-list-390.png"
+        ],
+        "reason": "2026-12-16 剩余验收与回归。三档查询 QC-8TXV57、查询不存在项并恢复。列表结果为 1→0→1 条，页首明确标为「我的待处理」，五项均为 0。打开唯一记录确认其状态为已完成，与待处理统计区分。"
       },
       {
         "id": "A04",
@@ -687,9 +701,31 @@
           "../../UIQA-20261214/business-layout-500/逐项执行台账.md",
           "../../UIQA-20261214/business-layout-500/screenshots/quality-inspections-list-1440.png",
           "../../UIQA-20261214/business-layout-500/screenshots/quality-inspections-list-1280.png",
-          "../../UIQA-20261214/business-layout-500/screenshots/quality-inspections-list-390.png"
+          "../../UIQA-20261214/business-layout-500/screenshots/quality-inspections-list-390.png",
+          "../../UIQA-20261216/remaining-and-regression-500/逐项执行台账.md",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/quality-inspections-touch-idle-rowAction-390.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/quality-inspections-visual-1440.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/quality-inspections-visual-1280.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/quality-inspections-visual-390.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/quality-inspections-list-1440.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/quality-inspections-list-1280.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/quality-inspections-list-390.png",
+          "../../UIQA-20261216/remaining-and-regression-500/复验/复验报告.md",
+          "../../UIQA-20261216/remaining-and-regression-500/复验/screenshots/quality-inspections-1440-row.png",
+          "../../UIQA-20261216/remaining-and-regression-500/复验/screenshots/quality-inspections-1440-opened.png",
+          "../../UIQA-20261216/remaining-and-regression-500/复验/screenshots/quality-inspections-1280-row.png",
+          "../../UIQA-20261216/remaining-and-regression-500/复验/screenshots/quality-inspections-1280-opened.png",
+          "../../UIQA-20261216/remaining-and-regression-500/复验/screenshots/quality-inspections-390-row.png",
+          "../../UIQA-20261216/remaining-and-regression-500/复验/screenshots/quality-inspections-390-opened.png"
         ],
-        "reason": "2026-12-14 业务与布局续验。390×844 实测 8 个当前分支可用的主要、退出和行操作按钮外框均至少 44×44px。已进入视口的主要动作中心命中按实际元素核对。"
+        "reason": "2026-12-16 修复复验。三档实际滚至末行及详情列，按钮顶部、中心、底部均可命中，点击后进入对应记录。手机可命中高度为 44 CSS px，桌面为 28 CSS px。",
+        "defect_id": "Q1207-80",
+        "defect_retest": {
+          "date": "2026-12-16",
+          "bundle": "index-DtquSbb1.js",
+          "result": "通过",
+          "evidence": "../../UIQA-20261216/remaining-and-regression-500/复验/复验报告.md"
+        }
       },
       {
         "id": "G03",
@@ -2586,9 +2622,40 @@
         "id": "D04",
         "action": "在已授权范围内留空必填后触发校验",
         "expected": "星号明确，字段旁错误常驻，红框及aria-invalid匹配，焦点到错误字段；toast不能作为唯一反馈",
-        "result": "未测",
-        "evidence": [],
-        "reason": "未授权真实保存/审批等提交；未以单测代替业务写入验证。只读筛选的其他校验场景仍待补测"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261216/remaining-and-regression-500/逐项执行台账.md",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/sample-records-required-qty-1440-before.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/sample-records-required-qty-1440-after.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/sample-records-required-qty-1280-before.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/sample-records-required-qty-1280-after.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/sample-records-required-qty-390-before.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/sample-records-required-qty-390-after.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/sample-records-create-1440.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/sample-records-create-1280.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/sample-records-create-390.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/sample-records-form-bottom-1440.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/sample-records-form-bottom-1280.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/sample-records-form-bottom-390.png",
+          "../../UIQA-20261216/remaining-and-regression-500/复验/复验报告.md",
+          "../../UIQA-20261216/remaining-and-regression-500/复验/screenshots/sample-records-required-qty-1440-before.png",
+          "../../UIQA-20261216/remaining-and-regression-500/复验/screenshots/sample-records-required-qty-1440-invalid.png",
+          "../../UIQA-20261216/remaining-and-regression-500/复验/screenshots/sample-records-required-qty-1440-corrected.png",
+          "../../UIQA-20261216/remaining-and-regression-500/复验/screenshots/sample-records-required-qty-1280-before.png",
+          "../../UIQA-20261216/remaining-and-regression-500/复验/screenshots/sample-records-required-qty-1280-invalid.png",
+          "../../UIQA-20261216/remaining-and-regression-500/复验/screenshots/sample-records-required-qty-1280-corrected.png",
+          "../../UIQA-20261216/remaining-and-regression-500/复验/screenshots/sample-records-required-qty-390-before.png",
+          "../../UIQA-20261216/remaining-and-regression-500/复验/screenshots/sample-records-required-qty-390-invalid.png",
+          "../../UIQA-20261216/remaining-and-regression-500/复验/screenshots/sample-records-required-qty-390-corrected.png"
+        ],
+        "reason": "2026-12-16 修复复验。三档选好关联资料，留空数量并点击新增。必填星号、红框和行内提示可见，焦点回到数量，移焦后提示保留，填入 2 后解除错误。刷新核对列表记录一致。",
+        "defect_id": "Q1207-81",
+        "defect_retest": {
+          "date": "2026-12-16",
+          "bundle": "index-DtquSbb1.js",
+          "result": "通过",
+          "evidence": "../../UIQA-20261216/remaining-and-regression-500/复验/复验报告.md"
+        }
       },
       {
         "id": "D05",
@@ -3384,9 +3451,40 @@
         "id": "D04",
         "action": "在已授权范围内留空必填后触发校验",
         "expected": "星号明确，字段旁错误常驻，红框及aria-invalid匹配，焦点到错误字段；toast不能作为唯一反馈",
-        "result": "未测",
-        "evidence": [],
-        "reason": "未授权真实保存/审批等提交；未以单测代替业务写入验证。只读筛选的其他校验场景仍待补测"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261216/remaining-and-regression-500/逐项执行台账.md",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/sample-requests-required-qty-1440-before.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/sample-requests-required-qty-1440-after.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/sample-requests-required-qty-1280-before.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/sample-requests-required-qty-1280-after.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/sample-requests-required-qty-390-before.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/sample-requests-required-qty-390-after.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/sample-requests-create-1440.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/sample-requests-create-1280.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/sample-requests-create-390.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/sample-requests-form-bottom-1440.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/sample-requests-form-bottom-1280.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/sample-requests-form-bottom-390.png",
+          "../../UIQA-20261216/remaining-and-regression-500/复验/复验报告.md",
+          "../../UIQA-20261216/remaining-and-regression-500/复验/screenshots/sample-requests-required-qty-1440-before.png",
+          "../../UIQA-20261216/remaining-and-regression-500/复验/screenshots/sample-requests-required-qty-1440-invalid.png",
+          "../../UIQA-20261216/remaining-and-regression-500/复验/screenshots/sample-requests-required-qty-1440-corrected.png",
+          "../../UIQA-20261216/remaining-and-regression-500/复验/screenshots/sample-requests-required-qty-1280-before.png",
+          "../../UIQA-20261216/remaining-and-regression-500/复验/screenshots/sample-requests-required-qty-1280-invalid.png",
+          "../../UIQA-20261216/remaining-and-regression-500/复验/screenshots/sample-requests-required-qty-1280-corrected.png",
+          "../../UIQA-20261216/remaining-and-regression-500/复验/screenshots/sample-requests-required-qty-390-before.png",
+          "../../UIQA-20261216/remaining-and-regression-500/复验/screenshots/sample-requests-required-qty-390-invalid.png",
+          "../../UIQA-20261216/remaining-and-regression-500/复验/screenshots/sample-requests-required-qty-390-corrected.png"
+        ],
+        "reason": "2026-12-16 修复复验。三档选好关联资料，留空数量并点击新增。必填星号、红框和行内提示可见，焦点回到数量，移焦后提示保留，填入 2 后解除错误。刷新核对列表记录一致。",
+        "defect_id": "Q1207-81",
+        "defect_retest": {
+          "date": "2026-12-16",
+          "bundle": "index-DtquSbb1.js",
+          "result": "通过",
+          "evidence": "../../UIQA-20261216/remaining-and-regression-500/复验/复验报告.md"
+        }
       },
       {
         "id": "D05",
@@ -4116,11 +4214,24 @@
         "id": "D01",
         "action": "首次打开新增/编辑",
         "expected": "标题与模式正确；新增从顶部开始；默认值合理；编辑加载的是当前记录",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "continuation/lifecycle-reverify.json"
+          "continuation/lifecycle-reverify.json",
+          "../../UIQA-20261216/remaining-and-regression-500/逐项执行台账.md",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/sample-deliveries-create-1440.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/sample-deliveries-create-1280.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/sample-deliveries-create-390.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/sample-deliveries-edit-0-1440.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/sample-deliveries-edit-0-1280.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/sample-deliveries-edit-0-390.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/sample-deliveries-form-bottom-1440.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/sample-deliveries-form-bottom-1280.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/sample-deliveries-form-bottom-390.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/sample-deliveries-form-reopen-1440.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/sample-deliveries-form-reopen-1280.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/sample-deliveries-form-reopen-390.png"
         ],
-        "reason": "10 个主要新增/生成表单三档默认、草稿、关闭重开已测，焦点与滚动已记录；其他编辑/处理分支及切换记录尚未完整覆盖"
+        "reason": "2026-12-16 剩余验收与回归。三档分别打开新增和现有记录编辑。新增从顶部开始，编辑回填的编号与选中单据一致，并已取消草稿。"
       },
       {
         "id": "D02",
@@ -4168,9 +4279,40 @@
         "id": "D04",
         "action": "在已授权范围内留空必填后触发校验",
         "expected": "星号明确，字段旁错误常驻，红框及aria-invalid匹配，焦点到错误字段；toast不能作为唯一反馈",
-        "result": "未测",
-        "evidence": [],
-        "reason": "未授权真实保存/审批等提交；未以单测代替业务写入验证。只读筛选的其他校验场景仍待补测"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261216/remaining-and-regression-500/逐项执行台账.md",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/sample-deliveries-required-qty-1440-before.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/sample-deliveries-required-qty-1440-after.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/sample-deliveries-required-qty-1280-before.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/sample-deliveries-required-qty-1280-after.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/sample-deliveries-required-qty-390-before.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/sample-deliveries-required-qty-390-after.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/sample-deliveries-create-1440.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/sample-deliveries-create-1280.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/sample-deliveries-create-390.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/sample-deliveries-form-bottom-1440.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/sample-deliveries-form-bottom-1280.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/sample-deliveries-form-bottom-390.png",
+          "../../UIQA-20261216/remaining-and-regression-500/复验/复验报告.md",
+          "../../UIQA-20261216/remaining-and-regression-500/复验/screenshots/sample-deliveries-required-qty-1440-before.png",
+          "../../UIQA-20261216/remaining-and-regression-500/复验/screenshots/sample-deliveries-required-qty-1440-invalid.png",
+          "../../UIQA-20261216/remaining-and-regression-500/复验/screenshots/sample-deliveries-required-qty-1440-corrected.png",
+          "../../UIQA-20261216/remaining-and-regression-500/复验/screenshots/sample-deliveries-required-qty-1280-before.png",
+          "../../UIQA-20261216/remaining-and-regression-500/复验/screenshots/sample-deliveries-required-qty-1280-invalid.png",
+          "../../UIQA-20261216/remaining-and-regression-500/复验/screenshots/sample-deliveries-required-qty-1280-corrected.png",
+          "../../UIQA-20261216/remaining-and-regression-500/复验/screenshots/sample-deliveries-required-qty-390-before.png",
+          "../../UIQA-20261216/remaining-and-regression-500/复验/screenshots/sample-deliveries-required-qty-390-invalid.png",
+          "../../UIQA-20261216/remaining-and-regression-500/复验/screenshots/sample-deliveries-required-qty-390-corrected.png"
+        ],
+        "reason": "2026-12-16 修复复验。三档选好关联资料，留空数量并点击新增。必填星号、红框和行内提示可见，焦点回到数量，移焦后提示保留，填入 2 后解除错误。刷新核对列表记录一致。",
+        "defect_id": "Q1207-81",
+        "defect_retest": {
+          "date": "2026-12-16",
+          "bundle": "index-DtquSbb1.js",
+          "result": "通过",
+          "evidence": "../../UIQA-20261216/remaining-and-regression-500/复验/复验报告.md"
+        }
       },
       {
         "id": "D05",
@@ -4268,9 +4410,23 @@
         "id": "D09",
         "action": "查看提交中、失败后恢复（可安全复现时）",
         "expected": "提交中避免重复动作；失败不丢草稿、不误报成功；无法安全触发时记未测，不制造破坏性故障",
-        "result": "未测",
-        "evidence": [],
-        "reason": "未授权真实保存/审批等提交；未以单测代替业务写入验证。只读筛选的其他校验场景仍待补测"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261216/remaining-and-regression-500/逐项执行台账.md",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/sample-deliveries-save-retry-1440-persisted.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/sample-deliveries-save-retry-1440-saving.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/sample-deliveries-save-retry-1440-failure.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/sample-deliveries-save-retry-1280-persisted.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/sample-deliveries-save-retry-1280-saving.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/sample-deliveries-save-retry-1280-failure.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/sample-deliveries-save-retry-390-persisted.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/sample-deliveries-save-retry-390-saving.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/sample-deliveries-save-retry-390-failure.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/sample-deliveries-create-1440.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/sample-deliveries-create-1280.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/sample-deliveries-create-390.png"
+        ],
+        "reason": "2026-12-16 剩余验收与回归。三档使已标识测试资料的首次保存受控失败，页面报错且保留草稿。恢复后慢网重试，观察提交按钮禁用，刷新核对同一资料。"
       },
       {
         "id": "D10",
@@ -5161,9 +5317,31 @@
           "../../UIQA-20261214/business-layout-500/逐项执行台账.md",
           "../../UIQA-20261214/business-layout-500/screenshots/warehouse-inbound-orders-list-1440.png",
           "../../UIQA-20261214/business-layout-500/screenshots/warehouse-inbound-orders-list-1280.png",
-          "../../UIQA-20261214/business-layout-500/screenshots/warehouse-inbound-orders-list-390.png"
+          "../../UIQA-20261214/business-layout-500/screenshots/warehouse-inbound-orders-list-390.png",
+          "../../UIQA-20261216/remaining-and-regression-500/逐项执行台账.md",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/warehouse-inbound-orders-touch-idle-rowAction-390.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/warehouse-inbound-orders-visual-1440.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/warehouse-inbound-orders-visual-1280.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/warehouse-inbound-orders-visual-390.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/warehouse-inbound-orders-list-1440.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/warehouse-inbound-orders-list-1280.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/warehouse-inbound-orders-list-390.png",
+          "../../UIQA-20261216/remaining-and-regression-500/复验/复验报告.md",
+          "../../UIQA-20261216/remaining-and-regression-500/复验/screenshots/warehouse-inbound-orders-1440-row.png",
+          "../../UIQA-20261216/remaining-and-regression-500/复验/screenshots/warehouse-inbound-orders-1440-opened.png",
+          "../../UIQA-20261216/remaining-and-regression-500/复验/screenshots/warehouse-inbound-orders-1280-row.png",
+          "../../UIQA-20261216/remaining-and-regression-500/复验/screenshots/warehouse-inbound-orders-1280-opened.png",
+          "../../UIQA-20261216/remaining-and-regression-500/复验/screenshots/warehouse-inbound-orders-390-row.png",
+          "../../UIQA-20261216/remaining-and-regression-500/复验/screenshots/warehouse-inbound-orders-390-opened.png"
         ],
-        "reason": "2026-12-14 业务与布局续验。390×844 实测 7 个当前分支可用的主要、退出和行操作按钮外框均至少 44×44px。已进入视口的主要动作中心命中按实际元素核对。"
+        "reason": "2026-12-16 修复复验。三档实际滚至末行及详情列，按钮顶部、中心、底部均可命中，点击后进入对应记录。手机可命中高度为 44 CSS px，桌面为 28 CSS px。",
+        "defect_id": "Q1207-80",
+        "defect_retest": {
+          "date": "2026-12-16",
+          "bundle": "index-DtquSbb1.js",
+          "result": "通过",
+          "evidence": "../../UIQA-20261216/remaining-and-regression-500/复验/复验报告.md"
+        }
       },
       {
         "id": "G03",
@@ -6720,9 +6898,31 @@
           "../../UIQA-20261214/business-layout-500/逐项执行台账.md",
           "../../UIQA-20261214/business-layout-500/screenshots/warehouse-outbound-plans-list-1440.png",
           "../../UIQA-20261214/business-layout-500/screenshots/warehouse-outbound-plans-list-1280.png",
-          "../../UIQA-20261214/business-layout-500/screenshots/warehouse-outbound-plans-list-390.png"
+          "../../UIQA-20261214/business-layout-500/screenshots/warehouse-outbound-plans-list-390.png",
+          "../../UIQA-20261216/remaining-and-regression-500/逐项执行台账.md",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/warehouse-outbound-plans-touch-idle-rowAction-390.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/warehouse-outbound-plans-visual-1440.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/warehouse-outbound-plans-visual-1280.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/warehouse-outbound-plans-visual-390.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/warehouse-outbound-plans-list-1440.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/warehouse-outbound-plans-list-1280.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/warehouse-outbound-plans-list-390.png",
+          "../../UIQA-20261216/remaining-and-regression-500/复验/复验报告.md",
+          "../../UIQA-20261216/remaining-and-regression-500/复验/screenshots/warehouse-outbound-plans-1440-row.png",
+          "../../UIQA-20261216/remaining-and-regression-500/复验/screenshots/warehouse-outbound-plans-1440-opened.png",
+          "../../UIQA-20261216/remaining-and-regression-500/复验/screenshots/warehouse-outbound-plans-1280-row.png",
+          "../../UIQA-20261216/remaining-and-regression-500/复验/screenshots/warehouse-outbound-plans-1280-opened.png",
+          "../../UIQA-20261216/remaining-and-regression-500/复验/screenshots/warehouse-outbound-plans-390-row.png",
+          "../../UIQA-20261216/remaining-and-regression-500/复验/screenshots/warehouse-outbound-plans-390-opened.png"
         ],
-        "reason": "2026-12-14 业务与布局续验。390×844 实测 8 个当前分支可用的主要、退出和行操作按钮外框均至少 44×44px。已进入视口的主要动作中心命中按实际元素核对。"
+        "reason": "2026-12-16 修复复验。三档实际滚至末行及详情列，按钮顶部、中心、底部均可命中，点击后进入对应记录。手机可命中高度为 44 CSS px，桌面为 28 CSS px。",
+        "defect_id": "Q1207-80",
+        "defect_retest": {
+          "date": "2026-12-16",
+          "bundle": "index-DtquSbb1.js",
+          "result": "通过",
+          "evidence": "../../UIQA-20261216/remaining-and-regression-500/复验/复验报告.md"
+        }
       },
       {
         "id": "G03",
@@ -7493,9 +7693,31 @@
           "../../UIQA-20261214/business-layout-500/逐项执行台账.md",
           "../../UIQA-20261214/business-layout-500/screenshots/warehouse-outbound-orders-list-1440.png",
           "../../UIQA-20261214/business-layout-500/screenshots/warehouse-outbound-orders-list-1280.png",
-          "../../UIQA-20261214/business-layout-500/screenshots/warehouse-outbound-orders-list-390.png"
+          "../../UIQA-20261214/business-layout-500/screenshots/warehouse-outbound-orders-list-390.png",
+          "../../UIQA-20261216/remaining-and-regression-500/逐项执行台账.md",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/warehouse-outbound-orders-touch-idle-rowAction-390.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/warehouse-outbound-orders-visual-1440.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/warehouse-outbound-orders-visual-1280.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/warehouse-outbound-orders-visual-390.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/warehouse-outbound-orders-list-1440.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/warehouse-outbound-orders-list-1280.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/warehouse-outbound-orders-list-390.png",
+          "../../UIQA-20261216/remaining-and-regression-500/复验/复验报告.md",
+          "../../UIQA-20261216/remaining-and-regression-500/复验/screenshots/warehouse-outbound-orders-1440-row.png",
+          "../../UIQA-20261216/remaining-and-regression-500/复验/screenshots/warehouse-outbound-orders-1440-opened.png",
+          "../../UIQA-20261216/remaining-and-regression-500/复验/screenshots/warehouse-outbound-orders-1280-row.png",
+          "../../UIQA-20261216/remaining-and-regression-500/复验/screenshots/warehouse-outbound-orders-1280-opened.png",
+          "../../UIQA-20261216/remaining-and-regression-500/复验/screenshots/warehouse-outbound-orders-390-row.png",
+          "../../UIQA-20261216/remaining-and-regression-500/复验/screenshots/warehouse-outbound-orders-390-opened.png"
         ],
-        "reason": "2026-12-14 业务与布局续验。390×844 实测 8 个当前分支可用的主要、退出和行操作按钮外框均至少 44×44px。已进入视口的主要动作中心命中按实际元素核对。"
+        "reason": "2026-12-16 修复复验。三档实际滚至末行及详情列，按钮顶部、中心、底部均可命中，点击后进入对应记录。手机可命中高度为 44 CSS px，桌面为 28 CSS px。",
+        "defect_id": "Q1207-80",
+        "defect_retest": {
+          "date": "2026-12-16",
+          "bundle": "index-DtquSbb1.js",
+          "result": "通过",
+          "evidence": "../../UIQA-20261216/remaining-and-regression-500/复验/复验报告.md"
+        }
       },
       {
         "id": "G03",

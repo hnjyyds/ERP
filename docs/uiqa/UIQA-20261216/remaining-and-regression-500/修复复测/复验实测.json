@@ -1,0 +1,536 @@
+[
+  {
+    "id": "Q1207-77",
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-Bp9L48ue.js",
+    "passed": true,
+    "code": "PC-8YXF7A",
+    "remark": "UIQA518 采购合同草稿 1440",
+    "detail": "screenshots/Q1207-77-1440-saved-remark.png",
+    "match": [
+      "PC-8YXF7A"
+    ],
+    "list": "screenshots/Q1207-77-1440-filtered-list.png"
+  },
+  {
+    "id": "Q1207-77",
+    "view": [
+      1280,
+      720
+    ],
+    "build": "index-Bp9L48ue.js",
+    "passed": true,
+    "code": "PC-JHXNHN",
+    "remark": "UIQA518 采购合同草稿 1280",
+    "detail": "screenshots/Q1207-77-1280-saved-remark.png",
+    "match": [
+      "PC-JHXNHN"
+    ],
+    "list": "screenshots/Q1207-77-1280-filtered-list.png"
+  },
+  {
+    "id": "Q1207-77",
+    "view": [
+      390,
+      844
+    ],
+    "build": "index-Bp9L48ue.js",
+    "passed": true,
+    "code": "PC-3SAUGX",
+    "remark": "UIQA518 采购合同草稿 390",
+    "detail": "screenshots/Q1207-77-390-saved-remark.png",
+    "match": [
+      "PC-3SAUGX"
+    ],
+    "list": "screenshots/Q1207-77-390-filtered-list.png"
+  },
+  {
+    "id": "Q1207-76",
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-Bp9L48ue.js",
+    "passed": true,
+    "first": "screenshots/Q1207-76-1440-edit.png",
+    "message": [],
+    "second": "screenshots/Q1207-76-1440-other-inquiry.png"
+  },
+  {
+    "id": "Q1207-76",
+    "view": [
+      1280,
+      720
+    ],
+    "build": "index-Bp9L48ue.js",
+    "passed": true,
+    "first": "screenshots/Q1207-76-1280-edit.png",
+    "message": [],
+    "second": "screenshots/Q1207-76-1280-other-inquiry.png"
+  },
+  {
+    "id": "Q1207-76",
+    "view": [
+      390,
+      844
+    ],
+    "build": "index-Bp9L48ue.js",
+    "passed": true,
+    "first": "screenshots/Q1207-76-390-edit.png",
+    "message": [],
+    "second": "screenshots/Q1207-76-390-other-inquiry.png"
+  },
+  {
+    "id": "Q1207-71",
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-Bp9L48ue.js",
+    "passed": true,
+    "before": [
+      "50b2abe7-16ec-489d-830f-c09d7e8572d6"
+    ],
+    "required": [
+      {
+        "id": "receipt-payer_name",
+        "value": "",
+        "active": true,
+        "invalid": true,
+        "feedback": "请填写付款人",
+        "marked": true,
+        "border": "rgb(196, 61, 75)"
+      },
+      {
+        "id": "receipt-amount",
+        "value": "",
+        "active": false,
+        "invalid": true,
+        "feedback": "请填写大于 0 的收款金额",
+        "marked": true,
+        "border": "rgb(196, 61, 75)"
+      },
+      {
+        "id": "receipt-bank_account",
+        "value": "",
+        "active": false,
+        "invalid": true,
+        "feedback": "请填写收款银行账号",
+        "marked": true,
+        "border": "rgb(196, 61, 75)"
+      }
+    ],
+    "initial": "screenshots/Q1207-71-1440-required.png",
+    "partial": [
+      {
+        "id": "receipt-payer_name",
+        "value": "UIQA519 无业务写入复验付款人",
+        "active": false,
+        "invalid": false,
+        "marked": true,
+        "border": "rgb(196, 61, 75)"
+      },
+      {
+        "id": "receipt-amount",
+        "value": "",
+        "active": true,
+        "invalid": true,
+        "feedback": "请填写大于 0 的收款金额",
+        "marked": true,
+        "border": "rgb(196, 61, 75)"
+      },
+      {
+        "id": "receipt-bank_account",
+        "value": "",
+        "active": false,
+        "invalid": true,
+        "feedback": "请填写收款银行账号",
+        "marked": true,
+        "border": "rgb(196, 61, 75)"
+      }
+    ],
+    "fixedOne": "screenshots/Q1207-71-1440-other-errors.png",
+    "afterFailure": [
+      {
+        "id": "receipt-payer_name",
+        "value": "UIQA519 无业务写入复验付款人",
+        "active": false,
+        "invalid": false,
+        "marked": true,
+        "border": "rgb(223, 227, 232)"
+      },
+      {
+        "id": "receipt-amount",
+        "value": "1.00",
+        "active": false,
+        "invalid": false,
+        "marked": true,
+        "border": "rgb(223, 227, 232)"
+      },
+      {
+        "id": "receipt-bank_account",
+        "value": "UIQA519 无业务写入复验测试银行编号",
+        "active": false,
+        "invalid": false,
+        "marked": true,
+        "border": "rgb(223, 226, 231)"
+      }
+    ],
+    "note": "UIQA519 无业务写入复验",
+    "failure": "screenshots/Q1207-71-1440-save-error.png",
+    "noCreated": true
+  },
+  {
+    "id": "Q1207-71",
+    "view": [
+      1280,
+      720
+    ],
+    "build": "index-Bp9L48ue.js",
+    "passed": true,
+    "before": [
+      "50b2abe7-16ec-489d-830f-c09d7e8572d6"
+    ],
+    "required": [
+      {
+        "id": "receipt-payer_name",
+        "value": "",
+        "active": true,
+        "invalid": true,
+        "feedback": "请填写付款人",
+        "marked": true,
+        "border": "rgb(196, 61, 75)"
+      },
+      {
+        "id": "receipt-amount",
+        "value": "",
+        "active": false,
+        "invalid": true,
+        "feedback": "请填写大于 0 的收款金额",
+        "marked": true,
+        "border": "rgb(196, 61, 75)"
+      },
+      {
+        "id": "receipt-bank_account",
+        "value": "",
+        "active": false,
+        "invalid": true,
+        "feedback": "请填写收款银行账号",
+        "marked": true,
+        "border": "rgb(196, 61, 75)"
+      }
+    ],
+    "initial": "screenshots/Q1207-71-1280-required.png",
+    "partial": [
+      {
+        "id": "receipt-payer_name",
+        "value": "UIQA519 无业务写入复验付款人",
+        "active": false,
+        "invalid": false,
+        "marked": true,
+        "border": "rgb(198, 73, 86)"
+      },
+      {
+        "id": "receipt-amount",
+        "value": "",
+        "active": true,
+        "invalid": true,
+        "feedback": "请填写大于 0 的收款金额",
+        "marked": true,
+        "border": "rgb(196, 61, 75)"
+      },
+      {
+        "id": "receipt-bank_account",
+        "value": "",
+        "active": false,
+        "invalid": true,
+        "feedback": "请填写收款银行账号",
+        "marked": true,
+        "border": "rgb(196, 61, 75)"
+      }
+    ],
+    "fixedOne": "screenshots/Q1207-71-1280-other-errors.png",
+    "afterFailure": [
+      {
+        "id": "receipt-payer_name",
+        "value": "UIQA519 无业务写入复验付款人",
+        "active": false,
+        "invalid": false,
+        "marked": true,
+        "border": "rgb(223, 227, 232)"
+      },
+      {
+        "id": "receipt-amount",
+        "value": "1.00",
+        "active": false,
+        "invalid": false,
+        "marked": true,
+        "border": "rgb(223, 227, 232)"
+      },
+      {
+        "id": "receipt-bank_account",
+        "value": "UIQA519 无业务写入复验测试银行编号",
+        "active": false,
+        "invalid": false,
+        "marked": true,
+        "border": "rgb(223, 227, 232)"
+      }
+    ],
+    "note": "UIQA519 无业务写入复验",
+    "failure": "screenshots/Q1207-71-1280-save-error.png",
+    "noCreated": true
+  },
+  {
+    "id": "Q1207-71",
+    "view": [
+      390,
+      844
+    ],
+    "build": "index-Bp9L48ue.js",
+    "passed": true,
+    "before": [
+      "50b2abe7-16ec-489d-830f-c09d7e8572d6"
+    ],
+    "required": [
+      {
+        "id": "receipt-payer_name",
+        "value": "",
+        "active": true,
+        "invalid": true,
+        "feedback": "请填写付款人",
+        "marked": true,
+        "border": "rgb(196, 61, 75)"
+      },
+      {
+        "id": "receipt-amount",
+        "value": "",
+        "active": false,
+        "invalid": true,
+        "feedback": "请填写大于 0 的收款金额",
+        "marked": true,
+        "border": "rgb(196, 61, 75)"
+      },
+      {
+        "id": "receipt-bank_account",
+        "value": "",
+        "active": false,
+        "invalid": true,
+        "feedback": "请填写收款银行账号",
+        "marked": true,
+        "border": "rgb(196, 61, 75)"
+      }
+    ],
+    "initial": "screenshots/Q1207-71-390-required.png",
+    "partial": [
+      {
+        "id": "receipt-payer_name",
+        "value": "UIQA519 无业务写入复验付款人",
+        "active": false,
+        "invalid": false,
+        "marked": true,
+        "border": "rgb(196, 61, 75)"
+      },
+      {
+        "id": "receipt-amount",
+        "value": "",
+        "active": true,
+        "invalid": true,
+        "feedback": "请填写大于 0 的收款金额",
+        "marked": true,
+        "border": "rgb(196, 61, 75)"
+      },
+      {
+        "id": "receipt-bank_account",
+        "value": "",
+        "active": false,
+        "invalid": true,
+        "feedback": "请填写收款银行账号",
+        "marked": true,
+        "border": "rgb(196, 61, 75)"
+      }
+    ],
+    "fixedOne": "screenshots/Q1207-71-390-other-errors.png",
+    "afterFailure": [
+      {
+        "id": "receipt-payer_name",
+        "value": "UIQA519 无业务写入复验付款人",
+        "active": false,
+        "invalid": false,
+        "marked": true,
+        "border": "rgb(223, 227, 232)"
+      },
+      {
+        "id": "receipt-amount",
+        "value": "1.00",
+        "active": false,
+        "invalid": false,
+        "marked": true,
+        "border": "rgb(223, 227, 232)"
+      },
+      {
+        "id": "receipt-bank_account",
+        "value": "UIQA519 无业务写入复验测试银行编号",
+        "active": false,
+        "invalid": false,
+        "marked": true,
+        "border": "rgb(223, 226, 231)"
+      }
+    ],
+    "note": "UIQA519 无业务写入复验",
+    "failure": "screenshots/Q1207-71-390-save-error.png",
+    "noCreated": true
+  },
+  {
+    "id": "Q1207-73",
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-Bp9L48ue.js",
+    "passed": true,
+    "required": [
+      {
+        "id": "dashboard-todo-title",
+        "value": "",
+        "active": true,
+        "invalid": true,
+        "feedback": "请填写待办标题",
+        "marked": true,
+        "border": "rgb(196, 61, 75)"
+      },
+      {
+        "id": "dashboard-todo-content",
+        "value": "",
+        "active": false,
+        "invalid": true,
+        "feedback": "请填写待办内容",
+        "marked": true,
+        "border": "rgb(196, 61, 75)"
+      }
+    ],
+    "initial": "screenshots/Q1207-73-1440-required.png",
+    "partial": [
+      {
+        "id": "dashboard-todo-title",
+        "value": "UIQA519 无业务写入复验",
+        "active": false,
+        "invalid": false,
+        "marked": true,
+        "border": "rgb(29, 37, 33) rgb(29, 37, 33) rgba(235, 238, 242, 0.72)"
+      },
+      {
+        "id": "dashboard-todo-content",
+        "value": "",
+        "active": true,
+        "invalid": true,
+        "feedback": "请填写待办内容",
+        "marked": true,
+        "border": "rgb(196, 61, 75)"
+      }
+    ],
+    "fixedOne": "screenshots/Q1207-73-1440-content-retained.png"
+  },
+  {
+    "id": "Q1207-73",
+    "view": [
+      1280,
+      720
+    ],
+    "build": "index-Bp9L48ue.js",
+    "passed": true,
+    "required": [
+      {
+        "id": "dashboard-todo-title",
+        "value": "",
+        "active": true,
+        "invalid": true,
+        "feedback": "请填写待办标题",
+        "marked": true,
+        "border": "rgb(196, 61, 75)"
+      },
+      {
+        "id": "dashboard-todo-content",
+        "value": "",
+        "active": false,
+        "invalid": true,
+        "feedback": "请填写待办内容",
+        "marked": true,
+        "border": "rgb(196, 61, 75)"
+      }
+    ],
+    "initial": "screenshots/Q1207-73-1280-required.png",
+    "partial": [
+      {
+        "id": "dashboard-todo-title",
+        "value": "UIQA519 无业务写入复验",
+        "active": false,
+        "invalid": false,
+        "marked": true,
+        "border": "rgb(29, 37, 33) rgb(29, 37, 33) rgba(235, 238, 242, 0.72)"
+      },
+      {
+        "id": "dashboard-todo-content",
+        "value": "",
+        "active": true,
+        "invalid": true,
+        "feedback": "请填写待办内容",
+        "marked": true,
+        "border": "rgb(196, 61, 75)"
+      }
+    ],
+    "fixedOne": "screenshots/Q1207-73-1280-content-retained.png"
+  },
+  {
+    "id": "Q1207-73",
+    "view": [
+      390,
+      844
+    ],
+    "build": "index-Bp9L48ue.js",
+    "passed": true,
+    "required": [
+      {
+        "id": "dashboard-todo-title",
+        "value": "",
+        "active": true,
+        "invalid": true,
+        "feedback": "请填写待办标题",
+        "marked": true,
+        "border": "rgb(196, 61, 75)"
+      },
+      {
+        "id": "dashboard-todo-content",
+        "value": "",
+        "active": false,
+        "invalid": true,
+        "feedback": "请填写待办内容",
+        "marked": true,
+        "border": "rgb(196, 61, 75)"
+      }
+    ],
+    "initial": "screenshots/Q1207-73-390-required.png",
+    "partial": [
+      {
+        "id": "dashboard-todo-title",
+        "value": "UIQA519 无业务写入复验",
+        "active": false,
+        "invalid": false,
+        "marked": true,
+        "border": "rgb(29, 37, 33) rgb(29, 37, 33) rgba(235, 238, 242, 0.72)"
+      },
+      {
+        "id": "dashboard-todo-content",
+        "value": "",
+        "active": true,
+        "invalid": true,
+        "feedback": "请填写待办内容",
+        "marked": true,
+        "border": "rgb(196, 61, 75)"
+      }
+    ],
+    "fixedOne": "screenshots/Q1207-73-390-content-retained.png"
+  }
+]

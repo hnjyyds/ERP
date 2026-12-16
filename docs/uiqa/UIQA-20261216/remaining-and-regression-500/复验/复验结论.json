@@ -1,0 +1,187 @@
+[
+  {
+    "route": "/sales/quotations",
+    "id": "D04",
+    "page": "出口报价",
+    "defect_id": "Q1207-81",
+    "result": "通过",
+    "reason": "三档选好关联资料，留空数量并点击新增。必填星号、红框和行内提示可见，焦点回到数量，移焦后提示保留，填入 2 后解除错误。刷新核对列表记录一致。",
+    "bundle": "index-DtquSbb1.js",
+    "evidence": [
+      "screenshots/sales-quotations-required-qty-1440-before.png",
+      "screenshots/sales-quotations-required-qty-1440-invalid.png",
+      "screenshots/sales-quotations-required-qty-1440-corrected.png",
+      "screenshots/sales-quotations-required-qty-1280-before.png",
+      "screenshots/sales-quotations-required-qty-1280-invalid.png",
+      "screenshots/sales-quotations-required-qty-1280-corrected.png",
+      "screenshots/sales-quotations-required-qty-390-before.png",
+      "screenshots/sales-quotations-required-qty-390-invalid.png",
+      "screenshots/sales-quotations-required-qty-390-corrected.png"
+    ]
+  },
+  {
+    "route": "/sales/shipments",
+    "id": "G02",
+    "page": "出货明细",
+    "defect_id": "Q1207-80",
+    "result": "通过",
+    "reason": "三档实际滚至末行及详情列，按钮顶部、中心、底部均可命中，点击后进入对应记录。手机可命中高度为 44 CSS px，桌面为 28 CSS px。",
+    "bundle": "index-DtquSbb1.js",
+    "evidence": [
+      "screenshots/sales-shipments-1440-row.png",
+      "screenshots/sales-shipments-1440-opened.png",
+      "screenshots/sales-shipments-1280-row.png",
+      "screenshots/sales-shipments-1280-opened.png",
+      "screenshots/sales-shipments-390-row.png",
+      "screenshots/sales-shipments-390-opened.png"
+    ]
+  },
+  {
+    "route": "/purchase/inquiries",
+    "id": "D04",
+    "page": "采购询价",
+    "defect_id": "Q1207-81",
+    "result": "通过",
+    "reason": "三档选好关联资料，留空数量并点击新增。必填星号、红框和行内提示可见，焦点回到数量，移焦后提示保留，填入 2 后解除错误。刷新核对列表记录一致。",
+    "bundle": "index-DtquSbb1.js",
+    "evidence": [
+      "screenshots/purchase-inquiries-required-qty-1440-before.png",
+      "screenshots/purchase-inquiries-required-qty-1440-invalid.png",
+      "screenshots/purchase-inquiries-required-qty-1440-corrected.png",
+      "screenshots/purchase-inquiries-required-qty-1280-before.png",
+      "screenshots/purchase-inquiries-required-qty-1280-invalid.png",
+      "screenshots/purchase-inquiries-required-qty-1280-corrected.png",
+      "screenshots/purchase-inquiries-required-qty-390-before.png",
+      "screenshots/purchase-inquiries-required-qty-390-invalid.png",
+      "screenshots/purchase-inquiries-required-qty-390-corrected.png"
+    ]
+  },
+  {
+    "route": "/quality/inspections",
+    "id": "G02",
+    "page": "QC 中心",
+    "defect_id": "Q1207-80",
+    "result": "通过",
+    "reason": "三档实际滚至末行及详情列，按钮顶部、中心、底部均可命中，点击后进入对应记录。手机可命中高度为 44 CSS px，桌面为 28 CSS px。",
+    "bundle": "index-DtquSbb1.js",
+    "evidence": [
+      "screenshots/quality-inspections-1440-row.png",
+      "screenshots/quality-inspections-1440-opened.png",
+      "screenshots/quality-inspections-1280-row.png",
+      "screenshots/quality-inspections-1280-opened.png",
+      "screenshots/quality-inspections-390-row.png",
+      "screenshots/quality-inspections-390-opened.png"
+    ]
+  },
+  {
+    "route": "/sample/records",
+    "id": "D04",
+    "page": "样品登记",
+    "defect_id": "Q1207-81",
+    "result": "通过",
+    "reason": "三档选好关联资料，留空数量并点击新增。必填星号、红框和行内提示可见，焦点回到数量，移焦后提示保留，填入 2 后解除错误。刷新核对列表记录一致。",
+    "bundle": "index-DtquSbb1.js",
+    "evidence": [
+      "screenshots/sample-records-required-qty-1440-before.png",
+      "screenshots/sample-records-required-qty-1440-invalid.png",
+      "screenshots/sample-records-required-qty-1440-corrected.png",
+      "screenshots/sample-records-required-qty-1280-before.png",
+      "screenshots/sample-records-required-qty-1280-invalid.png",
+      "screenshots/sample-records-required-qty-1280-corrected.png",
+      "screenshots/sample-records-required-qty-390-before.png",
+      "screenshots/sample-records-required-qty-390-invalid.png",
+      "screenshots/sample-records-required-qty-390-corrected.png"
+    ]
+  },
+  {
+    "route": "/sample/requests",
+    "id": "D04",
+    "page": "打样管理",
+    "defect_id": "Q1207-81",
+    "result": "通过",
+    "reason": "三档选好关联资料，留空数量并点击新增。必填星号、红框和行内提示可见，焦点回到数量，移焦后提示保留，填入 2 后解除错误。刷新核对列表记录一致。",
+    "bundle": "index-DtquSbb1.js",
+    "evidence": [
+      "screenshots/sample-requests-required-qty-1440-before.png",
+      "screenshots/sample-requests-required-qty-1440-invalid.png",
+      "screenshots/sample-requests-required-qty-1440-corrected.png",
+      "screenshots/sample-requests-required-qty-1280-before.png",
+      "screenshots/sample-requests-required-qty-1280-invalid.png",
+      "screenshots/sample-requests-required-qty-1280-corrected.png",
+      "screenshots/sample-requests-required-qty-390-before.png",
+      "screenshots/sample-requests-required-qty-390-invalid.png",
+      "screenshots/sample-requests-required-qty-390-corrected.png"
+    ]
+  },
+  {
+    "route": "/sample/deliveries",
+    "id": "D04",
+    "page": "寄样管理",
+    "defect_id": "Q1207-81",
+    "result": "通过",
+    "reason": "三档选好关联资料，留空数量并点击新增。必填星号、红框和行内提示可见，焦点回到数量，移焦后提示保留，填入 2 后解除错误。刷新核对列表记录一致。",
+    "bundle": "index-DtquSbb1.js",
+    "evidence": [
+      "screenshots/sample-deliveries-required-qty-1440-before.png",
+      "screenshots/sample-deliveries-required-qty-1440-invalid.png",
+      "screenshots/sample-deliveries-required-qty-1440-corrected.png",
+      "screenshots/sample-deliveries-required-qty-1280-before.png",
+      "screenshots/sample-deliveries-required-qty-1280-invalid.png",
+      "screenshots/sample-deliveries-required-qty-1280-corrected.png",
+      "screenshots/sample-deliveries-required-qty-390-before.png",
+      "screenshots/sample-deliveries-required-qty-390-invalid.png",
+      "screenshots/sample-deliveries-required-qty-390-corrected.png"
+    ]
+  },
+  {
+    "route": "/warehouse/inbound-orders",
+    "id": "G02",
+    "page": "入仓",
+    "defect_id": "Q1207-80",
+    "result": "通过",
+    "reason": "三档实际滚至末行及详情列，按钮顶部、中心、底部均可命中，点击后进入对应记录。手机可命中高度为 44 CSS px，桌面为 28 CSS px。",
+    "bundle": "index-DtquSbb1.js",
+    "evidence": [
+      "screenshots/warehouse-inbound-orders-1440-row.png",
+      "screenshots/warehouse-inbound-orders-1440-opened.png",
+      "screenshots/warehouse-inbound-orders-1280-row.png",
+      "screenshots/warehouse-inbound-orders-1280-opened.png",
+      "screenshots/warehouse-inbound-orders-390-row.png",
+      "screenshots/warehouse-inbound-orders-390-opened.png"
+    ]
+  },
+  {
+    "route": "/warehouse/outbound-plans",
+    "id": "G02",
+    "page": "出库计划",
+    "defect_id": "Q1207-80",
+    "result": "通过",
+    "reason": "三档实际滚至末行及详情列，按钮顶部、中心、底部均可命中，点击后进入对应记录。手机可命中高度为 44 CSS px，桌面为 28 CSS px。",
+    "bundle": "index-DtquSbb1.js",
+    "evidence": [
+      "screenshots/warehouse-outbound-plans-1440-row.png",
+      "screenshots/warehouse-outbound-plans-1440-opened.png",
+      "screenshots/warehouse-outbound-plans-1280-row.png",
+      "screenshots/warehouse-outbound-plans-1280-opened.png",
+      "screenshots/warehouse-outbound-plans-390-row.png",
+      "screenshots/warehouse-outbound-plans-390-opened.png"
+    ]
+  },
+  {
+    "route": "/warehouse/outbound-orders",
+    "id": "G02",
+    "page": "货物出库",
+    "defect_id": "Q1207-80",
+    "result": "通过",
+    "reason": "三档实际滚至末行及详情列，按钮顶部、中心、底部均可命中，点击后进入对应记录。手机可命中高度为 44 CSS px，桌面为 28 CSS px。",
+    "bundle": "index-DtquSbb1.js",
+    "evidence": [
+      "screenshots/warehouse-outbound-orders-1440-row.png",
+      "screenshots/warehouse-outbound-orders-1440-opened.png",
+      "screenshots/warehouse-outbound-orders-1280-row.png",
+      "screenshots/warehouse-outbound-orders-1280-opened.png",
+      "screenshots/warehouse-outbound-orders-390-row.png",
+      "screenshots/warehouse-outbound-orders-390-opened.png"
+    ]
+  }
+]

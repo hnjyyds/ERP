@@ -4490,9 +4490,23 @@
         "id": "D09",
         "action": "查看提交中、失败后恢复（可安全复现时）",
         "expected": "提交中避免重复动作；失败不丢草稿、不误报成功；无法安全触发时记未测，不制造破坏性故障",
-        "result": "未测",
-        "evidence": [],
-        "reason": "尚未进行业务提交、保存、上传或审批；沿用本会话只读业务边界，不能从未提交表单推定通过"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261216/remaining-and-regression-500/逐项执行台账.md",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/sales-contracts-save-retry-1440-persisted.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/sales-contracts-save-retry-1440-saving.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/sales-contracts-save-retry-1440-failure.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/sales-contracts-save-retry-1280-persisted.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/sales-contracts-save-retry-1280-saving.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/sales-contracts-save-retry-1280-failure.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/sales-contracts-save-retry-390-persisted.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/sales-contracts-save-retry-390-saving.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/sales-contracts-save-retry-390-failure.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/sales-contracts-create-1440.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/sales-contracts-create-1280.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/sales-contracts-create-390.png"
+        ],
+        "reason": "2026-12-16 剩余验收与回归。三档使已标识测试资料的首次保存受控失败，页面报错且保留草稿。恢复后慢网重试，观察提交按钮禁用，刷新核对同一资料。"
       },
       {
         "id": "D10",
@@ -5174,9 +5188,20 @@
         "id": "D01",
         "action": "首次打开新增/编辑",
         "expected": "标题与模式正确；新增从顶部开始；默认值合理；编辑加载的是当前记录",
-        "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261216/remaining-and-regression-500/逐项执行台账.md",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/purchase-contracts-create-1440.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/purchase-contracts-create-1280.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/purchase-contracts-create-390.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/purchase-contracts-edit-0-1440.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/purchase-contracts-edit-0-1280.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/purchase-contracts-edit-0-390.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/purchase-contracts-list-1440.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/purchase-contracts-list-1280.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/purchase-contracts-list-390.png"
+        ],
+        "reason": "2026-12-16 剩余验收与回归。三档分别打开新增和现有记录编辑。新增从顶部开始，编辑回填的编号与选中单据一致，并已取消草稿。"
       },
       {
         "id": "D02",
@@ -5360,9 +5385,23 @@
         "id": "D09",
         "action": "查看提交中、失败后恢复（可安全复现时）",
         "expected": "提交中避免重复动作；失败不丢草稿、不误报成功；无法安全触发时记未测，不制造破坏性故障",
-        "result": "未测",
-        "evidence": [],
-        "reason": "尚未进行业务提交、保存、上传或审批；沿用本会话只读业务边界，不能从未提交表单推定通过"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261216/remaining-and-regression-500/逐项执行台账.md",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/purchase-contracts-save-retry-1440-persisted.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/purchase-contracts-save-retry-1440-saving.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/purchase-contracts-save-retry-1440-failure.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/purchase-contracts-save-retry-1280-persisted.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/purchase-contracts-save-retry-1280-saving.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/purchase-contracts-save-retry-1280-failure.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/purchase-contracts-save-retry-390-persisted.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/purchase-contracts-save-retry-390-saving.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/purchase-contracts-save-retry-390-failure.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/purchase-contracts-create-1440.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/purchase-contracts-create-1280.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/purchase-contracts-create-390.png"
+        ],
+        "reason": "2026-12-16 剩余验收与回归。三档使已标识测试资料的首次保存受控失败，页面报错且保留草稿。恢复后慢网重试，观察提交按钮禁用，刷新核对同一资料。"
       },
       {
         "id": "D10",
@@ -6073,9 +6112,40 @@
         "id": "D04",
         "action": "在已授权范围内留空必填后触发校验",
         "expected": "星号明确，字段旁错误常驻，红框及aria-invalid匹配，焦点到错误字段；toast不能作为唯一反馈",
-        "result": "未测",
-        "evidence": [],
-        "reason": "尚未进行业务提交、保存、上传或审批；沿用本会话只读业务边界，不能从未提交表单推定通过"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261216/remaining-and-regression-500/逐项执行台账.md",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/sales-quotations-required-qty-1440-before.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/sales-quotations-required-qty-1440-after.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/sales-quotations-required-qty-1280-before.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/sales-quotations-required-qty-1280-after.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/sales-quotations-create-1440.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/sales-quotations-create-1280.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/sales-quotations-create-390.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/sales-quotations-form-bottom-1440.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/sales-quotations-form-bottom-1280.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/sales-quotations-form-bottom-390.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/sales-quotations-form-reopen-1440.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/sales-quotations-form-reopen-1280.png",
+          "../../UIQA-20261216/remaining-and-regression-500/复验/复验报告.md",
+          "../../UIQA-20261216/remaining-and-regression-500/复验/screenshots/sales-quotations-required-qty-1440-before.png",
+          "../../UIQA-20261216/remaining-and-regression-500/复验/screenshots/sales-quotations-required-qty-1440-invalid.png",
+          "../../UIQA-20261216/remaining-and-regression-500/复验/screenshots/sales-quotations-required-qty-1440-corrected.png",
+          "../../UIQA-20261216/remaining-and-regression-500/复验/screenshots/sales-quotations-required-qty-1280-before.png",
+          "../../UIQA-20261216/remaining-and-regression-500/复验/screenshots/sales-quotations-required-qty-1280-invalid.png",
+          "../../UIQA-20261216/remaining-and-regression-500/复验/screenshots/sales-quotations-required-qty-1280-corrected.png",
+          "../../UIQA-20261216/remaining-and-regression-500/复验/screenshots/sales-quotations-required-qty-390-before.png",
+          "../../UIQA-20261216/remaining-and-regression-500/复验/screenshots/sales-quotations-required-qty-390-invalid.png",
+          "../../UIQA-20261216/remaining-and-regression-500/复验/screenshots/sales-quotations-required-qty-390-corrected.png"
+        ],
+        "reason": "2026-12-16 修复复验。三档选好关联资料，留空数量并点击新增。必填星号、红框和行内提示可见，焦点回到数量，移焦后提示保留，填入 2 后解除错误。刷新核对列表记录一致。",
+        "defect_id": "Q1207-81",
+        "defect_retest": {
+          "date": "2026-12-16",
+          "bundle": "index-DtquSbb1.js",
+          "result": "通过",
+          "evidence": "../../UIQA-20261216/remaining-and-regression-500/复验/复验报告.md"
+        }
       },
       {
         "id": "D05",
@@ -6163,9 +6233,23 @@
         "id": "D09",
         "action": "查看提交中、失败后恢复（可安全复现时）",
         "expected": "提交中避免重复动作；失败不丢草稿、不误报成功；无法安全触发时记未测，不制造破坏性故障",
-        "result": "未测",
-        "evidence": [],
-        "reason": "尚未进行业务提交、保存、上传或审批；沿用本会话只读业务边界，不能从未提交表单推定通过"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261216/remaining-and-regression-500/逐项执行台账.md",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/sales-quotations-save-retry-1440-persisted.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/sales-quotations-save-retry-1440-saving.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/sales-quotations-save-retry-1440-failure.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/sales-quotations-save-retry-1280-persisted.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/sales-quotations-save-retry-1280-saving.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/sales-quotations-save-retry-1280-failure.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/sales-quotations-save-retry-390-persisted.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/sales-quotations-save-retry-390-saving.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/sales-quotations-save-retry-390-failure.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/sales-quotations-create-1440.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/sales-quotations-create-1280.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/sales-quotations-create-390.png"
+        ],
+        "reason": "2026-12-16 剩余验收与回归。三档使已标识测试资料的首次保存受控失败，页面报错且保留草稿。恢复后慢网重试，观察提交按钮禁用，刷新核对同一资料。"
       },
       {
         "id": "D10",
@@ -6975,9 +7059,20 @@
         "id": "F01",
         "action": "对照同一记录的首页、列表、详情、提醒",
         "expected": "状态、负责人、截止时间和逾期标签一致；时区与自然日含义明确",
-        "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261216/remaining-and-regression-500/逐项执行台账.md",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/finance-overview-list-1440.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/finance-overview-list-1280.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/finance-overview-list-390.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/sales-shipments-detail-0-1440.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/sales-shipments-detail-0-1280.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/sales-shipments-detail-0-390.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/sales-shipments-list-1440.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/sales-shipments-list-1280.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/sales-shipments-list-390.png"
+        ],
+        "reason": "2026-12-16 剩余验收与回归。三档核对出货单 SP-DAEPEG 在列表、原单详情和经营总览中显示同一客户、状态与日期。该单据的出运提醒也显示同一计划出运日 2026-11-25。"
       },
       {
         "id": "F02",
@@ -7090,9 +7185,31 @@
           "../../UIQA-20261214/workflow-500/screenshots/sales-shipments-visual-1280.png",
           "../../UIQA-20261214/workflow-500/screenshots/sales-shipments-visual-390.png",
           "../../UIQA-20261214/workflow-500/screenshots/sales-shipments-list-1440.png",
-          "../../UIQA-20261214/workflow-500/screenshots/sales-shipments-list-1280.png"
+          "../../UIQA-20261214/workflow-500/screenshots/sales-shipments-list-1280.png",
+          "../../UIQA-20261216/remaining-and-regression-500/逐项执行台账.md",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/sales-shipments-touch-idle-rowAction-390.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/sales-shipments-visual-1440.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/sales-shipments-visual-1280.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/sales-shipments-visual-390.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/sales-shipments-list-1440.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/sales-shipments-list-1280.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/sales-shipments-list-390.png",
+          "../../UIQA-20261216/remaining-and-regression-500/复验/复验报告.md",
+          "../../UIQA-20261216/remaining-and-regression-500/复验/screenshots/sales-shipments-1440-row.png",
+          "../../UIQA-20261216/remaining-and-regression-500/复验/screenshots/sales-shipments-1440-opened.png",
+          "../../UIQA-20261216/remaining-and-regression-500/复验/screenshots/sales-shipments-1280-row.png",
+          "../../UIQA-20261216/remaining-and-regression-500/复验/screenshots/sales-shipments-1280-opened.png",
+          "../../UIQA-20261216/remaining-and-regression-500/复验/screenshots/sales-shipments-390-row.png",
+          "../../UIQA-20261216/remaining-and-regression-500/复验/screenshots/sales-shipments-390-opened.png"
         ],
-        "reason": "2026-12-14 交互及业务续验。390×844 实际打开主操作、关闭未提交弹窗并进入详情。三种控件中心均可命中，实测 160×44、44×44、67.0×44 CSS 像素。"
+        "reason": "2026-12-16 修复复验。三档实际滚至末行及详情列，按钮顶部、中心、底部均可命中，点击后进入对应记录。手机可命中高度为 44 CSS px，桌面为 28 CSS px。",
+        "defect_id": "Q1207-80",
+        "defect_retest": {
+          "date": "2026-12-16",
+          "bundle": "index-DtquSbb1.js",
+          "result": "通过",
+          "evidence": "../../UIQA-20261216/remaining-and-regression-500/复验/复验报告.md"
+        }
       },
       {
         "id": "G03",
@@ -7563,9 +7680,40 @@
         "id": "D04",
         "action": "在已授权范围内留空必填后触发校验",
         "expected": "星号明确，字段旁错误常驻，红框及aria-invalid匹配，焦点到错误字段；toast不能作为唯一反馈",
-        "result": "未测",
-        "evidence": [],
-        "reason": "尚未进行业务提交、保存、上传或审批；沿用本会话只读业务边界，不能从未提交表单推定通过"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261216/remaining-and-regression-500/逐项执行台账.md",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/purchase-inquiries-required-qty-1440-before.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/purchase-inquiries-required-qty-1440-after.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/purchase-inquiries-required-qty-1280-before.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/purchase-inquiries-required-qty-1280-after.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/purchase-inquiries-required-qty-390-before.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/purchase-inquiries-required-qty-390-after.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/purchase-inquiries-create-1440.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/purchase-inquiries-create-1280.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/purchase-inquiries-create-390.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/purchase-inquiries-list-1440.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/purchase-inquiries-list-1280.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/purchase-inquiries-list-390.png",
+          "../../UIQA-20261216/remaining-and-regression-500/复验/复验报告.md",
+          "../../UIQA-20261216/remaining-and-regression-500/复验/screenshots/purchase-inquiries-required-qty-1440-before.png",
+          "../../UIQA-20261216/remaining-and-regression-500/复验/screenshots/purchase-inquiries-required-qty-1440-invalid.png",
+          "../../UIQA-20261216/remaining-and-regression-500/复验/screenshots/purchase-inquiries-required-qty-1440-corrected.png",
+          "../../UIQA-20261216/remaining-and-regression-500/复验/screenshots/purchase-inquiries-required-qty-1280-before.png",
+          "../../UIQA-20261216/remaining-and-regression-500/复验/screenshots/purchase-inquiries-required-qty-1280-invalid.png",
+          "../../UIQA-20261216/remaining-and-regression-500/复验/screenshots/purchase-inquiries-required-qty-1280-corrected.png",
+          "../../UIQA-20261216/remaining-and-regression-500/复验/screenshots/purchase-inquiries-required-qty-390-before.png",
+          "../../UIQA-20261216/remaining-and-regression-500/复验/screenshots/purchase-inquiries-required-qty-390-invalid.png",
+          "../../UIQA-20261216/remaining-and-regression-500/复验/screenshots/purchase-inquiries-required-qty-390-corrected.png"
+        ],
+        "reason": "2026-12-16 修复复验。三档选好关联资料，留空数量并点击新增。必填星号、红框和行内提示可见，焦点回到数量，移焦后提示保留，填入 2 后解除错误。刷新核对列表记录一致。",
+        "defect_id": "Q1207-81",
+        "defect_retest": {
+          "date": "2026-12-16",
+          "bundle": "index-DtquSbb1.js",
+          "result": "通过",
+          "evidence": "../../UIQA-20261216/remaining-and-regression-500/复验/复验报告.md"
+        }
       },
       {
         "id": "D05",
@@ -7672,9 +7820,23 @@
         "id": "D09",
         "action": "查看提交中、失败后恢复（可安全复现时）",
         "expected": "提交中避免重复动作；失败不丢草稿、不误报成功；无法安全触发时记未测，不制造破坏性故障",
-        "result": "未测",
-        "evidence": [],
-        "reason": "尚未进行业务提交、保存、上传或审批；沿用本会话只读业务边界，不能从未提交表单推定通过"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261216/remaining-and-regression-500/逐项执行台账.md",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/purchase-inquiries-save-retry-1440-persisted.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/purchase-inquiries-save-retry-1440-saving.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/purchase-inquiries-save-retry-1440-failure.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/purchase-inquiries-save-retry-1280-persisted.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/purchase-inquiries-save-retry-1280-saving.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/purchase-inquiries-save-retry-1280-failure.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/purchase-inquiries-save-retry-390-persisted.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/purchase-inquiries-save-retry-390-saving.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/purchase-inquiries-save-retry-390-failure.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/purchase-inquiries-create-1440.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/purchase-inquiries-create-1280.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/purchase-inquiries-create-390.png"
+        ],
+        "reason": "2026-12-16 剩余验收与回归。三档使已标识测试资料的首次保存受控失败，页面报错且保留草稿。恢复后慢网重试，观察提交按钮禁用，刷新核对同一资料。"
       },
       {
         "id": "D10",

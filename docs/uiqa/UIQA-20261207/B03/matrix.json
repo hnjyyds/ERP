@@ -5132,9 +5132,23 @@
         "id": "G04",
         "action": "共享CSS/组件修复后检查使用页面",
         "expected": "先列出已知使用页；每个受影响布局至少验证一次，覆盖列表、详情、弹窗和移动端，不从单页通过推断全站",
-        "result": "未测",
-        "evidence": [],
-        "reason": "尚未执行"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261216/remaining-and-regression-500/逐项执行台账.md",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/finance-fees-shared-row-1440.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/finance-fees-shared-row-1280.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/finance-fees-shared-row-390.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/finance-fees-detail-0-1440.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/finance-fees-detail-0-1280.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/finance-fees-detail-0-390.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/finance-fees-create-1440.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/finance-fees-create-1280.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/finance-fees-create-390.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/finance-fees-visual-1440.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/finance-fees-visual-1280.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/finance-fees-visual-390.png"
+        ],
+        "reason": "2026-12-16 剩余验收与回归。三档实测 3 个列表行中的普通文字、状态、操作按钮，垂直中心差最大为 0.4px。打开原详情核对布局，并核对适用主表单的容器内边距。"
       },
       {
         "id": "G05",
@@ -11251,9 +11265,23 @@
         "id": "D02",
         "action": "按业务名称或编号选择关联资料",
         "expected": "无需用户手填内部ID；名称、规格、单位等正确带出；不能把仅显示选择器当作回填已验证",
-        "result": "未测",
-        "evidence": [],
-        "reason": "尚未执行"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261216/remaining-and-regression-500/逐项执行台账.md",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/organization-users-relation-selected-1440-0.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/organization-users-relation-switched-1440-0.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/organization-users-relation-selected-1280-0.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/organization-users-relation-switched-1280-0.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/organization-users-relation-selected-390-0.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/organization-users-relation-switched-390-0.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/organization-users-create-1440.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/organization-users-create-1280.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/organization-users-create-390.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/organization-users-form-bottom-1440.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/organization-users-form-bottom-1280.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/organization-users-form-bottom-390.png"
+        ],
+        "reason": "2026-12-16 剩余验收与回归。三档在未保存的新增用户表单中选择「管理部」，部门字段显示业务名称。随后切到「QA261112 测试部门」并退出草稿。"
       },
       {
         "id": "D03",
@@ -11415,9 +11443,17 @@
         "id": "E04",
         "action": "多选添加、删除、主图与顺序（功能存在时）",
         "expected": "数量正确、添加入口持续可用，删除作用于目标图；主图规则明确，保存刷新后状态保留",
-        "result": "未测",
-        "evidence": [],
-        "reason": "业务保存/上传/审批等动作未获具体授权；不以源码、单测或未提交草稿代替"
+        "result": "不适用",
+        "evidence": [
+          "../../UIQA-20261216/remaining-and-regression-500/逐项执行台账.md",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/avatar-single-1440.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/avatar-single-1280.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/avatar-single-390.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/organization-users-list-1440.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/organization-users-list-1280.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/organization-users-list-390.png"
+        ],
+        "reason": "2026-12-16 剩余验收与回归。三档在未保存的用户表单中通过真实文件选择器读取合成头像。实际控制仅支持单图，没有多选、主图或顺序管理。"
       },
       {
         "id": "E05",
@@ -14619,21 +14655,47 @@
         "id": "D08",
         "action": "已授权保存→成功反馈→返回列表→刷新→打开详情",
         "expected": "保存内容正确且持久；记录数变化合理；不能用关闭弹窗或瞬时成功提示单独证明保存成功",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "system-pass/workspace-pages.json"
+          "system-pass/workspace-pages.json",
+          "../../UIQA-20261216/remaining-and-regression-500/逐项执行台账.md",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/schedule-save-1440-read-back.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/schedule-save-1440-loading.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/schedule-save-1440-saved.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/schedule-save-1440-failed.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/schedule-save-1280-read-back.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/schedule-save-1280-loading.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/schedule-save-1280-saved.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/schedule-save-1280-failed.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/schedule-save-390-read-back.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/schedule-save-390-loading.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/schedule-save-390-saved.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/schedule-save-390-failed.png"
         ],
-        "reason": "三档从工作台真实入口进入并滚到页末，已记录当前内容；其余适用控件/数据/权限状态尚未逐项核验，不以页面打开代替验收。"
+        "reason": "2026-12-16 剩余验收与回归。三档编辑个人验收日程的备注，取得保存反馈。刷新个人日程列表后，用原标题打开并回读新备注。"
       },
       {
         "id": "D09",
         "action": "查看提交中、失败后恢复（可安全复现时）",
         "expected": "提交中避免重复动作；失败不丢草稿、不误报成功；无法安全触发时记未测，不制造破坏性故障",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "system-pass/workspace-pages.json"
+          "system-pass/workspace-pages.json",
+          "../../UIQA-20261216/remaining-and-regression-500/逐项执行台账.md",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/schedule-save-1440-read-back.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/schedule-save-1440-loading.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/schedule-save-1440-saved.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/schedule-save-1440-failed.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/schedule-save-1280-read-back.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/schedule-save-1280-loading.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/schedule-save-1280-saved.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/schedule-save-1280-failed.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/schedule-save-390-read-back.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/schedule-save-390-loading.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/schedule-save-390-saved.png",
+          "../../UIQA-20261216/remaining-and-regression-500/screenshots/schedule-save-390-failed.png"
         ],
-        "reason": "三档从工作台真实入口进入并滚到页末，已记录当前内容；其余适用控件/数据/权限状态尚未逐项核验，不以页面打开代替验收。"
+        "reason": "2026-12-16 剩余验收与回归。三档使已标识测试资料的首次保存受控失败，页面报错且保留草稿。恢复后慢网重试，观察提交按钮禁用，刷新核对同一资料。"
       },
       {
         "id": "D10",

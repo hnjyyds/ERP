@@ -1,0 +1,125 @@
+[
+  {
+    "route": "/sales/shipments",
+    "id": "G02",
+    "result": "失败",
+    "reason": "390×844 稳定视口中，实际可命中区域为 列表详情 68×37 CSS px。",
+    "defect_id": "Q1207-80",
+    "shots": [
+      "screenshots/sales-shipments-touch-idle-rowAction-390.png"
+    ]
+  },
+  {
+    "route": "/quality/inspections",
+    "id": "G02",
+    "result": "失败",
+    "reason": "390×844 稳定视口中，实际可命中区域为 列表详情 68×37 CSS px。",
+    "defect_id": "Q1207-80",
+    "shots": [
+      "screenshots/quality-inspections-touch-idle-rowAction-390.png"
+    ]
+  },
+  {
+    "route": "/warehouse/inbound-orders",
+    "id": "G02",
+    "result": "失败",
+    "reason": "390×844 稳定视口中，实际可命中区域为 列表详情 68×37 CSS px。",
+    "defect_id": "Q1207-80",
+    "shots": [
+      "screenshots/warehouse-inbound-orders-touch-idle-rowAction-390.png"
+    ]
+  },
+  {
+    "route": "/warehouse/outbound-plans",
+    "id": "G02",
+    "result": "失败",
+    "reason": "390×844 稳定视口中，实际可命中区域为 列表详情 68×37 CSS px。",
+    "defect_id": "Q1207-80",
+    "shots": [
+      "screenshots/warehouse-outbound-plans-touch-idle-rowAction-390.png"
+    ]
+  },
+  {
+    "route": "/warehouse/outbound-orders",
+    "id": "G02",
+    "result": "失败",
+    "reason": "390×844 稳定视口中，实际可命中区域为 列表详情 68×37 CSS px。",
+    "defect_id": "Q1207-80",
+    "shots": [
+      "screenshots/warehouse-outbound-orders-touch-idle-rowAction-390.png"
+    ]
+  },
+  {
+    "route": "/sales/quotations",
+    "id": "D04",
+    "result": "失败",
+    "reason": "已选测试业务对象，数量留空时没有就地校验。受控离线提交仅显示请求错误，数量处没有必填提示、错误状态及首个错误的焦点。列表记录数一致。",
+    "defect_id": "Q1207-81",
+    "shots": [
+      "screenshots/sales-quotations-required-qty-1440-before.png",
+      "screenshots/sales-quotations-required-qty-1440-after.png",
+      "screenshots/sales-quotations-required-qty-1280-before.png",
+      "screenshots/sales-quotations-required-qty-1280-after.png"
+    ]
+  },
+  {
+    "route": "/purchase/inquiries",
+    "id": "D04",
+    "result": "失败",
+    "reason": "已选测试业务对象，数量留空时没有就地校验。受控离线提交仅显示请求错误，数量处没有必填提示、错误状态及首个错误的焦点。列表记录数一致。",
+    "defect_id": "Q1207-81",
+    "shots": [
+      "screenshots/purchase-inquiries-required-qty-1440-before.png",
+      "screenshots/purchase-inquiries-required-qty-1440-after.png",
+      "screenshots/purchase-inquiries-required-qty-1280-before.png",
+      "screenshots/purchase-inquiries-required-qty-1280-after.png",
+      "screenshots/purchase-inquiries-required-qty-390-before.png",
+      "screenshots/purchase-inquiries-required-qty-390-after.png"
+    ]
+  },
+  {
+    "route": "/sample/records",
+    "id": "D04",
+    "result": "失败",
+    "reason": "已选测试业务对象，数量留空时没有就地校验。受控离线提交仅显示请求错误，数量处没有必填提示、错误状态及首个错误的焦点。列表记录数一致。",
+    "defect_id": "Q1207-81",
+    "shots": [
+      "screenshots/sample-records-required-qty-1440-before.png",
+      "screenshots/sample-records-required-qty-1440-after.png",
+      "screenshots/sample-records-required-qty-1280-before.png",
+      "screenshots/sample-records-required-qty-1280-after.png",
+      "screenshots/sample-records-required-qty-390-before.png",
+      "screenshots/sample-records-required-qty-390-after.png"
+    ]
+  },
+  {
+    "route": "/sample/requests",
+    "id": "D04",
+    "result": "失败",
+    "reason": "已选测试业务对象，数量留空时没有就地校验。受控离线提交仅显示请求错误，数量处没有必填提示、错误状态及首个错误的焦点。列表记录数一致。",
+    "defect_id": "Q1207-81",
+    "shots": [
+      "screenshots/sample-requests-required-qty-1440-before.png",
+      "screenshots/sample-requests-required-qty-1440-after.png",
+      "screenshots/sample-requests-required-qty-1280-before.png",
+      "screenshots/sample-requests-required-qty-1280-after.png",
+      "screenshots/sample-requests-required-qty-390-before.png",
+      "screenshots/sample-requests-required-qty-390-after.png"
+    ]
+  },
+  {
+    "route": "/sample/deliveries",
+    "id": "D04",
+    "result": "失败",
+    "reason": "已选测试业务对象，数量留空时没有就地校验。受控离线提交仅显示请求错误，数量处没有必填提示、错误状态及首个错误的焦点。列表记录数一致。",
+    "defect_id": "Q1207-81",
+    "shots": [
+      "screenshots/sample-deliveries-required-qty-1440-before.png",
+      "screenshots/sample-deliveries-required-qty-1440-after.png",
+      "screenshots/sample-deliveries-required-qty-1280-before.png",
+      "screenshots/sample-deliveries-required-qty-1280-after.png",
+      "screenshots/sample-deliveries-required-qty-390-before.png",
+      "screenshots/sample-deliveries-required-qty-390-after.png"
+    ]
+  }
+]

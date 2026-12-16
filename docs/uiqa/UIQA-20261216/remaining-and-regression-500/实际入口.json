@@ -1,0 +1,1062 @@
+{
+  "url": "http://localhost:8080/",
+  "heading": "工作台",
+  "build": "index-Bp9L48ue.js",
+  "sidebarCount": 37,
+  "session": true,
+  "role": "超级管理员",
+  "language": "中文",
+  "timeZone": "UTC+8 / Asia Shanghai",
+  "routes": [
+    {
+      "route": "/masterdata/products",
+      "page": "商品资料",
+      "viewports": [
+        [
+          1440,
+          900
+        ],
+        [
+          1280,
+          720
+        ],
+        [
+          390,
+          844
+        ]
+      ],
+      "href": "/masterdata/products",
+      "title": "商品资料",
+      "screenshots": [
+        "screenshots/masterdata-products-list-1440.png",
+        "screenshots/masterdata-products-list-1280.png",
+        "screenshots/masterdata-products-list-390.png"
+      ]
+    },
+    {
+      "route": "/masterdata/suppliers",
+      "page": "供应商资料",
+      "viewports": [
+        [
+          1440,
+          900
+        ],
+        [
+          1280,
+          720
+        ],
+        [
+          390,
+          844
+        ]
+      ],
+      "href": "/masterdata/suppliers",
+      "title": "供应商资料",
+      "screenshots": [
+        "screenshots/masterdata-suppliers-list-1440.png",
+        "screenshots/masterdata-suppliers-list-1280.png",
+        "screenshots/masterdata-suppliers-list-390.png"
+      ]
+    },
+    {
+      "route": "/masterdata/customers",
+      "page": "客户资料",
+      "viewports": [
+        [
+          1440,
+          900
+        ],
+        [
+          1280,
+          720
+        ],
+        [
+          390,
+          844
+        ]
+      ],
+      "href": "/masterdata/customers",
+      "title": "客户资料和订单要求",
+      "screenshots": [
+        "screenshots/masterdata-customers-list-1440.png",
+        "screenshots/masterdata-customers-list-1280.png",
+        "screenshots/masterdata-customers-list-390.png"
+      ]
+    },
+    {
+      "route": "/masterdata/partners",
+      "page": "合作伙伴",
+      "viewports": [
+        [
+          1440,
+          900
+        ],
+        [
+          1280,
+          720
+        ],
+        [
+          390,
+          844
+        ]
+      ],
+      "href": "/masterdata/partners",
+      "title": "合作伙伴",
+      "screenshots": [
+        "screenshots/masterdata-partners-list-1440.png",
+        "screenshots/masterdata-partners-list-1280.png",
+        "screenshots/masterdata-partners-list-390.png"
+      ]
+    },
+    {
+      "route": "/masterdata/document-parties",
+      "page": "单证资料",
+      "viewports": [
+        [
+          1440,
+          900
+        ],
+        [
+          1280,
+          720
+        ],
+        [
+          390,
+          844
+        ]
+      ],
+      "href": "/masterdata/document-parties",
+      "title": "单证资料",
+      "screenshots": [
+        "screenshots/masterdata-document-parties-list-1440.png",
+        "screenshots/masterdata-document-parties-list-1280.png",
+        "screenshots/masterdata-document-parties-list-390.png"
+      ]
+    },
+    {
+      "route": "/sales/contracts",
+      "page": "出口合同",
+      "viewports": [
+        [
+          1440,
+          900
+        ],
+        [
+          1280,
+          720
+        ],
+        [
+          390,
+          844
+        ]
+      ],
+      "href": "/sales/contracts",
+      "title": "出口合同",
+      "screenshots": [
+        "screenshots/sales-contracts-list-1440.png",
+        "screenshots/sales-contracts-list-1280.png",
+        "screenshots/sales-contracts-list-390.png"
+      ]
+    },
+    {
+      "route": "/purchase/contracts",
+      "page": "采购合同",
+      "viewports": [
+        [
+          1440,
+          900
+        ],
+        [
+          1280,
+          720
+        ],
+        [
+          390,
+          844
+        ]
+      ],
+      "href": "/purchase/contracts",
+      "title": "采购合同",
+      "screenshots": [
+        "screenshots/purchase-contracts-list-1440.png",
+        "screenshots/purchase-contracts-list-1280.png",
+        "screenshots/purchase-contracts-list-390.png"
+      ]
+    },
+    {
+      "route": "/sales/quotations",
+      "page": "出口报价",
+      "viewports": [
+        [
+          1440,
+          900
+        ],
+        [
+          1280,
+          720
+        ],
+        [
+          390,
+          844
+        ]
+      ],
+      "href": "/sales/quotations",
+      "title": "出口报价",
+      "screenshots": [
+        "screenshots/sales-quotations-list-1440.png",
+        "screenshots/sales-quotations-list-1280.png",
+        "screenshots/sales-quotations-list-390.png"
+      ]
+    },
+    {
+      "route": "/sales/shipments",
+      "page": "出货明细",
+      "viewports": [
+        [
+          1440,
+          900
+        ],
+        [
+          1280,
+          720
+        ],
+        [
+          390,
+          844
+        ]
+      ],
+      "href": "/sales/shipments",
+      "title": "出货明细",
+      "screenshots": [
+        "screenshots/sales-shipments-list-1440.png",
+        "screenshots/sales-shipments-list-1280.png",
+        "screenshots/sales-shipments-list-390.png"
+      ]
+    },
+    {
+      "route": "/purchase/inquiries",
+      "page": "采购询价",
+      "viewports": [
+        [
+          1440,
+          900
+        ],
+        [
+          1280,
+          720
+        ],
+        [
+          390,
+          844
+        ]
+      ],
+      "href": "/purchase/inquiries",
+      "title": "采购询价",
+      "screenshots": [
+        "screenshots/purchase-inquiries-list-1440.png",
+        "screenshots/purchase-inquiries-list-1280.png",
+        "screenshots/purchase-inquiries-list-390.png"
+      ]
+    },
+    {
+      "route": "/purchase/invoice-notices",
+      "page": "开票通知",
+      "viewports": [
+        [
+          1440,
+          900
+        ],
+        [
+          1280,
+          720
+        ],
+        [
+          390,
+          844
+        ]
+      ],
+      "href": "/purchase/invoice-notices",
+      "title": "开票通知",
+      "screenshots": [
+        "screenshots/purchase-invoice-notices-list-1440.png",
+        "screenshots/purchase-invoice-notices-list-1280.png",
+        "screenshots/purchase-invoice-notices-list-390.png"
+      ]
+    },
+    {
+      "route": "/quality/inspections",
+      "page": "QC 中心",
+      "viewports": [
+        [
+          1440,
+          900
+        ],
+        [
+          1280,
+          720
+        ],
+        [
+          390,
+          844
+        ]
+      ],
+      "href": "/quality/inspections",
+      "title": "QC 任务中心",
+      "screenshots": [
+        "screenshots/quality-inspections-list-1440.png",
+        "screenshots/quality-inspections-list-1280.png",
+        "screenshots/quality-inspections-list-390.png"
+      ]
+    },
+    {
+      "route": "/quality/tasks",
+      "page": "我的 QC 任务",
+      "viewports": [
+        [
+          1440,
+          900
+        ],
+        [
+          1280,
+          720
+        ],
+        [
+          390,
+          844
+        ]
+      ],
+      "href": "/quality/tasks",
+      "title": "我的 QC 任务",
+      "screenshots": [
+        "screenshots/quality-tasks-list-1440.png",
+        "screenshots/quality-tasks-list-1280.png",
+        "screenshots/quality-tasks-list-390.png"
+      ]
+    },
+    {
+      "route": "/purchase/followup",
+      "page": "跟单中心",
+      "viewports": [
+        [
+          1440,
+          900
+        ],
+        [
+          1280,
+          720
+        ],
+        [
+          390,
+          844
+        ]
+      ],
+      "href": "/purchase/followup",
+      "title": "跟单任务中心",
+      "screenshots": [
+        "screenshots/purchase-followup-list-1440.png",
+        "screenshots/purchase-followup-list-1280.png",
+        "screenshots/purchase-followup-list-390.png"
+      ]
+    },
+    {
+      "route": "/sample/records",
+      "page": "样品登记",
+      "viewports": [
+        [
+          1440,
+          900
+        ],
+        [
+          1280,
+          720
+        ],
+        [
+          390,
+          844
+        ]
+      ],
+      "href": "/sample/records",
+      "title": "样品登记",
+      "screenshots": [
+        "screenshots/sample-records-list-1440.png",
+        "screenshots/sample-records-list-1280.png",
+        "screenshots/sample-records-list-390.png"
+      ]
+    },
+    {
+      "route": "/sample/requests",
+      "page": "打样管理",
+      "viewports": [
+        [
+          1440,
+          900
+        ],
+        [
+          1280,
+          720
+        ],
+        [
+          390,
+          844
+        ]
+      ],
+      "href": "/sample/requests",
+      "title": "打样管理",
+      "screenshots": [
+        "screenshots/sample-requests-list-1440.png",
+        "screenshots/sample-requests-list-1280.png",
+        "screenshots/sample-requests-list-390.png"
+      ]
+    },
+    {
+      "route": "/sample/deliveries",
+      "page": "寄样管理",
+      "viewports": [
+        [
+          1440,
+          900
+        ],
+        [
+          1280,
+          720
+        ],
+        [
+          390,
+          844
+        ]
+      ],
+      "href": "/sample/deliveries",
+      "title": "寄样管理",
+      "screenshots": [
+        "screenshots/sample-deliveries-list-1440.png",
+        "screenshots/sample-deliveries-list-1280.png",
+        "screenshots/sample-deliveries-list-390.png"
+      ]
+    },
+    {
+      "route": "/warehouse/inbound-orders",
+      "page": "入仓",
+      "viewports": [
+        [
+          1440,
+          900
+        ],
+        [
+          1280,
+          720
+        ],
+        [
+          390,
+          844
+        ]
+      ],
+      "href": "/warehouse/inbound-orders",
+      "title": "入仓和库存确认",
+      "screenshots": [
+        "screenshots/warehouse-inbound-orders-list-1440.png",
+        "screenshots/warehouse-inbound-orders-list-1280.png",
+        "screenshots/warehouse-inbound-orders-list-390.png"
+      ]
+    },
+    {
+      "route": "/warehouse/inbound-plans",
+      "page": "入库计划",
+      "viewports": [
+        [
+          1440,
+          900
+        ],
+        [
+          1280,
+          720
+        ],
+        [
+          390,
+          844
+        ]
+      ],
+      "href": "/warehouse/inbound-plans",
+      "title": "入库计划",
+      "screenshots": [
+        "screenshots/warehouse-inbound-plans-list-1440.png",
+        "screenshots/warehouse-inbound-plans-list-1280.png",
+        "screenshots/warehouse-inbound-plans-list-390.png"
+      ]
+    },
+    {
+      "route": "/warehouse/outbound-plans",
+      "page": "出库计划",
+      "viewports": [
+        [
+          1440,
+          900
+        ],
+        [
+          1280,
+          720
+        ],
+        [
+          390,
+          844
+        ]
+      ],
+      "href": "/warehouse/outbound-plans",
+      "title": "出库计划",
+      "screenshots": [
+        "screenshots/warehouse-outbound-plans-list-1440.png",
+        "screenshots/warehouse-outbound-plans-list-1280.png",
+        "screenshots/warehouse-outbound-plans-list-390.png"
+      ]
+    },
+    {
+      "route": "/warehouse/outbound-orders",
+      "page": "货物出库",
+      "viewports": [
+        [
+          1440,
+          900
+        ],
+        [
+          1280,
+          720
+        ],
+        [
+          390,
+          844
+        ]
+      ],
+      "href": "/warehouse/outbound-orders",
+      "title": "货物出库",
+      "screenshots": [
+        "screenshots/warehouse-outbound-orders-list-1440.png",
+        "screenshots/warehouse-outbound-orders-list-1280.png",
+        "screenshots/warehouse-outbound-orders-list-390.png"
+      ]
+    },
+    {
+      "route": "/warehouse/stocktakes",
+      "page": "库存盘点",
+      "viewports": [
+        [
+          1440,
+          900
+        ],
+        [
+          1280,
+          720
+        ],
+        [
+          390,
+          844
+        ]
+      ],
+      "href": "/warehouse/stocktakes",
+      "title": "库存盘点",
+      "screenshots": [
+        "screenshots/warehouse-stocktakes-list-1440.png",
+        "screenshots/warehouse-stocktakes-list-1280.png",
+        "screenshots/warehouse-stocktakes-list-390.png"
+      ]
+    },
+    {
+      "route": "/",
+      "page": "工作台",
+      "viewports": [
+        [
+          1440,
+          900
+        ],
+        [
+          1280,
+          720
+        ],
+        [
+          390,
+          844
+        ]
+      ],
+      "href": "/",
+      "title": "工作台",
+      "screenshots": [
+        "screenshots/dashboard-list-1440.png",
+        "screenshots/dashboard-list-1280.png",
+        "screenshots/dashboard-list-390.png"
+      ]
+    },
+    {
+      "route": "/finance",
+      "page": "财务摘要父入口",
+      "viewports": [
+        [
+          1440,
+          900
+        ],
+        [
+          1280,
+          720
+        ],
+        [
+          390,
+          844
+        ]
+      ],
+      "href": "/finance",
+      "title": "财务摘要和订单利润",
+      "screenshots": [
+        "screenshots/finance-list-1440.png",
+        "screenshots/finance-list-1280.png",
+        "screenshots/finance-list-390.png"
+      ]
+    },
+    {
+      "route": "/finance/overview",
+      "page": "经营总览",
+      "viewports": [
+        [
+          1440,
+          900
+        ],
+        [
+          1280,
+          720
+        ],
+        [
+          390,
+          844
+        ]
+      ],
+      "href": "/finance/overview",
+      "title": "经营总览",
+      "screenshots": [
+        "screenshots/finance-overview-list-1440.png",
+        "screenshots/finance-overview-list-1280.png",
+        "screenshots/finance-overview-list-390.png"
+      ]
+    },
+    {
+      "route": "/finance/receipts",
+      "page": "收款管理",
+      "viewports": [
+        [
+          1440,
+          900
+        ],
+        [
+          1280,
+          720
+        ],
+        [
+          390,
+          844
+        ]
+      ],
+      "href": "/finance/receipts",
+      "title": "收款管理",
+      "screenshots": [
+        "screenshots/finance-receipts-list-1440.png",
+        "screenshots/finance-receipts-list-1280.png",
+        "screenshots/finance-receipts-list-390.png"
+      ]
+    },
+    {
+      "route": "/finance/payments",
+      "page": "付款管理",
+      "viewports": [
+        [
+          1440,
+          900
+        ],
+        [
+          1280,
+          720
+        ],
+        [
+          390,
+          844
+        ]
+      ],
+      "href": "/finance/payments",
+      "title": "付款管理",
+      "screenshots": [
+        "screenshots/finance-payments-list-1440.png",
+        "screenshots/finance-payments-list-1280.png",
+        "screenshots/finance-payments-list-390.png"
+      ]
+    },
+    {
+      "route": "/finance/fees",
+      "page": "付费管理",
+      "viewports": [
+        [
+          1440,
+          900
+        ],
+        [
+          1280,
+          720
+        ],
+        [
+          390,
+          844
+        ]
+      ],
+      "href": "/finance/fees",
+      "title": "付费管理",
+      "screenshots": [
+        "screenshots/finance-fees-list-1440.png",
+        "screenshots/finance-fees-list-1280.png",
+        "screenshots/finance-fees-list-390.png"
+      ]
+    },
+    {
+      "route": "/finance/tax",
+      "page": "核销退税",
+      "viewports": [
+        [
+          1440,
+          900
+        ],
+        [
+          1280,
+          720
+        ],
+        [
+          390,
+          844
+        ]
+      ],
+      "href": "/finance/tax",
+      "title": "核销退税",
+      "screenshots": [
+        "screenshots/finance-tax-list-1440.png",
+        "screenshots/finance-tax-list-1280.png",
+        "screenshots/finance-tax-list-390.png"
+      ]
+    },
+    {
+      "route": "/finance/misc",
+      "page": "杂费管理",
+      "viewports": [
+        [
+          1440,
+          900
+        ],
+        [
+          1280,
+          720
+        ],
+        [
+          390,
+          844
+        ]
+      ],
+      "href": "/finance/misc",
+      "title": "杂费管理",
+      "screenshots": [
+        "screenshots/finance-misc-list-1440.png",
+        "screenshots/finance-misc-list-1280.png",
+        "screenshots/finance-misc-list-390.png"
+      ]
+    },
+    {
+      "route": "/finance/settlement",
+      "page": "结算核算",
+      "viewports": [
+        [
+          1440,
+          900
+        ],
+        [
+          1280,
+          720
+        ],
+        [
+          390,
+          844
+        ]
+      ],
+      "href": "/finance/settlement",
+      "title": "结算核算",
+      "screenshots": [
+        "screenshots/finance-settlement-list-1440.png",
+        "screenshots/finance-settlement-list-1280.png",
+        "screenshots/finance-settlement-list-390.png"
+      ]
+    },
+    {
+      "route": "/finance/reimbursements",
+      "page": "报销管理",
+      "viewports": [
+        [
+          1440,
+          900
+        ],
+        [
+          1280,
+          720
+        ],
+        [
+          390,
+          844
+        ]
+      ],
+      "href": "/finance/reimbursements",
+      "title": "报销管理",
+      "screenshots": [
+        "screenshots/finance-reimbursements-list-1440.png",
+        "screenshots/finance-reimbursements-list-1280.png",
+        "screenshots/finance-reimbursements-list-390.png"
+      ]
+    },
+    {
+      "route": "/finance/port-data",
+      "page": "口岸数据",
+      "viewports": [
+        [
+          1440,
+          900
+        ],
+        [
+          1280,
+          720
+        ],
+        [
+          390,
+          844
+        ]
+      ],
+      "href": "/finance/port-data",
+      "title": "口岸数据",
+      "screenshots": [
+        "screenshots/finance-port-data-list-1440.png",
+        "screenshots/finance-port-data-list-1280.png",
+        "screenshots/finance-port-data-list-390.png"
+      ]
+    },
+    {
+      "route": "/finance/reports",
+      "page": "财务报表",
+      "viewports": [
+        [
+          1440,
+          900
+        ],
+        [
+          1280,
+          720
+        ],
+        [
+          390,
+          844
+        ]
+      ],
+      "href": "/finance/reports",
+      "title": "财务报表",
+      "screenshots": [
+        "screenshots/finance-reports-list-1440.png",
+        "screenshots/finance-reports-list-1280.png",
+        "screenshots/finance-reports-list-390.png"
+      ]
+    },
+    {
+      "route": "/reporting",
+      "page": "老板看板",
+      "viewports": [
+        [
+          1440,
+          900
+        ],
+        [
+          1280,
+          720
+        ],
+        [
+          390,
+          844
+        ]
+      ],
+      "href": "/reporting",
+      "title": "老板看板和经营分析",
+      "screenshots": [
+        "screenshots/reporting-list-1440.png",
+        "screenshots/reporting-list-1280.png",
+        "screenshots/reporting-list-390.png"
+      ]
+    },
+    {
+      "route": "/organization/users",
+      "page": "组织管理",
+      "viewports": [
+        [
+          1440,
+          900
+        ],
+        [
+          1280,
+          720
+        ],
+        [
+          390,
+          844
+        ]
+      ],
+      "href": "/organization/users",
+      "title": "组织管理",
+      "screenshots": [
+        "screenshots/organization-users-list-1440.png",
+        "screenshots/organization-users-list-1280.png",
+        "screenshots/organization-users-list-390.png"
+      ]
+    },
+    {
+      "route": "/system/mcp",
+      "page": "MCP 接入",
+      "viewports": [
+        [
+          1440,
+          900
+        ],
+        [
+          1280,
+          720
+        ],
+        [
+          390,
+          844
+        ]
+      ],
+      "href": "/system/mcp",
+      "title": "MCP 与 AI 数据接入",
+      "screenshots": [
+        "screenshots/system-mcp-list-1440.png",
+        "screenshots/system-mcp-list-1280.png",
+        "screenshots/system-mcp-list-390.png"
+      ]
+    },
+    {
+      "route": "/system/audit-logs",
+      "page": "审计日志",
+      "viewports": [
+        [
+          1440,
+          900
+        ],
+        [
+          1280,
+          720
+        ],
+        [
+          390,
+          844
+        ]
+      ],
+      "href": "/system/audit-logs",
+      "title": "写操作审计流水",
+      "screenshots": [
+        "screenshots/system-audit-logs-list-1440.png",
+        "screenshots/system-audit-logs-list-1280.png",
+        "screenshots/system-audit-logs-list-390.png"
+      ]
+    },
+    {
+      "route": "/workspace/todos",
+      "page": "待办工作区",
+      "viewports": [
+        [
+          1440,
+          900
+        ],
+        [
+          1280,
+          720
+        ],
+        [
+          390,
+          844
+        ]
+      ],
+      "href": "/workspace/todos",
+      "title": "工作台",
+      "screenshots": [
+        "screenshots/workspace-todos-list-1440.png",
+        "screenshots/workspace-todos-list-1280.png",
+        "screenshots/workspace-todos-list-390.png"
+      ]
+    },
+    {
+      "route": "/workspace/schedules",
+      "page": "日程工作区",
+      "viewports": [
+        [
+          1440,
+          900
+        ],
+        [
+          1280,
+          720
+        ],
+        [
+          390,
+          844
+        ]
+      ],
+      "href": "/workspace/schedules",
+      "title": "工作台",
+      "screenshots": [
+        "screenshots/workspace-schedules-list-1440.png",
+        "screenshots/workspace-schedules-list-1280.png",
+        "screenshots/workspace-schedules-list-390.png"
+      ]
+    },
+    {
+      "route": "/workspace/notifications",
+      "page": "消息工作区",
+      "viewports": [
+        [
+          1440,
+          900
+        ],
+        [
+          1280,
+          720
+        ],
+        [
+          390,
+          844
+        ]
+      ],
+      "href": "/workspace/notifications",
+      "title": "工作台",
+      "screenshots": [
+        "screenshots/workspace-notifications-list-1440.png",
+        "screenshots/workspace-notifications-list-1280.png",
+        "screenshots/workspace-notifications-list-390.png"
+      ]
+    },
+    {
+      "route": "/workspace/announcements",
+      "page": "公告工作区",
+      "viewports": [
+        [
+          1440,
+          900
+        ],
+        [
+          1280,
+          720
+        ],
+        [
+          390,
+          844
+        ]
+      ],
+      "href": "/workspace/announcements",
+      "title": "工作台",
+      "screenshots": [
+        "screenshots/workspace-announcements-list-1440.png",
+        "screenshots/workspace-announcements-list-1280.png",
+        "screenshots/workspace-announcements-list-390.png"
+      ]
+    }
+  ]
+}
