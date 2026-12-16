@@ -1,0 +1,251 @@
+[
+  {
+    "route": "/sales/shipments",
+    "view": [
+      1440,
+      900
+    ],
+    "id": "D04",
+    "build": "index-BVsmUovz.js",
+    "initial": [
+      "d6fc976b-09f5-41e4-a3b3-7aba1f636621"
+    ],
+    "before": {
+      "title": "从出口合同生成出货明细",
+      "required": "true",
+      "invalid": "false",
+      "focus": false,
+      "mark": true,
+      "value": "输入合同号或客户搜索",
+      "border": "rgb(223, 227, 232)",
+      "notes": "UIQA520 未提交出货草稿 1440",
+      "errors": []
+    },
+    "beforeShot": "screenshots/shipment-contract-empty-1440.png",
+    "after": {
+      "title": "从出口合同生成出货明细",
+      "required": "true",
+      "invalid": "true",
+      "focus": true,
+      "feedback": "请选择出口合同 A",
+      "mark": true,
+      "value": "输入合同号或客户搜索",
+      "border": "rgb(196, 61, 75)",
+      "notes": "UIQA520 未提交出货草稿 1440",
+      "errors": [
+        "请选择出口合同 A"
+      ]
+    },
+    "afterShot": "screenshots/shipment-contract-after-1440.png",
+    "local": {
+      "title": "从出口合同生成出货明细",
+      "required": "true",
+      "invalid": "true",
+      "focus": true,
+      "feedback": "请选择出口合同 A",
+      "mark": true,
+      "value": "输入合同号或客户搜索",
+      "border": "rgb(196, 61, 75)",
+      "notes": "UIQA520 未提交出货草稿 1440",
+      "errors": [
+        "请选择出口合同 A"
+      ]
+    },
+    "fieldShot": "screenshots/shipment-contract-field-1440.png",
+    "blur": {
+      "title": "从出口合同生成出货明细",
+      "required": "true",
+      "invalid": "true",
+      "focus": false,
+      "feedback": "请选择出口合同 A",
+      "mark": true,
+      "value": "输入合同号或客户搜索",
+      "border": "rgb(196, 61, 75)",
+      "notes": "UIQA520 未提交出货草稿 1440",
+      "errors": [
+        "请选择出口合同 A"
+      ]
+    },
+    "blurShot": "screenshots/contract-blur-1440.png",
+    "corrected": {
+      "title": "从出口合同生成出货明细",
+      "required": "true",
+      "invalid": "false",
+      "focus": true,
+      "mark": true,
+      "value": "EC-F8D7RX / QA261112 测试客户",
+      "border": "rgb(49, 91, 214)",
+      "notes": "UIQA520 未提交出货草稿 1440",
+      "errors": []
+    },
+    "correctedShot": "screenshots/shipment-corrected-1440.png",
+    "sameRows": true,
+    "result": "通过"
+  },
+  {
+    "route": "/sales/shipments",
+    "view": [
+      1280,
+      720
+    ],
+    "id": "D04",
+    "build": "index-BVsmUovz.js",
+    "initial": [
+      "d6fc976b-09f5-41e4-a3b3-7aba1f636621"
+    ],
+    "before": {
+      "title": "从出口合同生成出货明细",
+      "required": "true",
+      "invalid": "false",
+      "focus": false,
+      "mark": true,
+      "value": "输入合同号或客户搜索",
+      "border": "rgb(223, 227, 232)",
+      "notes": "UIQA520 未提交出货草稿 1280",
+      "errors": []
+    },
+    "beforeShot": "screenshots/shipment-contract-empty-1280.png",
+    "after": {
+      "title": "从出口合同生成出货明细",
+      "required": "true",
+      "invalid": "true",
+      "focus": true,
+      "feedback": "请选择出口合同 A",
+      "mark": true,
+      "value": "输入合同号或客户搜索",
+      "border": "rgb(196, 61, 75)",
+      "notes": "UIQA520 未提交出货草稿 1280",
+      "errors": [
+        "请选择出口合同 A"
+      ]
+    },
+    "afterShot": "screenshots/shipment-contract-after-1280.png",
+    "local": {
+      "title": "从出口合同生成出货明细",
+      "required": "true",
+      "invalid": "true",
+      "focus": true,
+      "feedback": "请选择出口合同 A",
+      "mark": true,
+      "value": "输入合同号或客户搜索",
+      "border": "rgb(196, 61, 75)",
+      "notes": "UIQA520 未提交出货草稿 1280",
+      "errors": [
+        "请选择出口合同 A"
+      ]
+    },
+    "fieldShot": "screenshots/shipment-contract-field-1280.png",
+    "blur": {
+      "title": "从出口合同生成出货明细",
+      "required": "true",
+      "invalid": "true",
+      "focus": false,
+      "feedback": "请选择出口合同 A",
+      "mark": true,
+      "value": "输入合同号或客户搜索",
+      "border": "rgb(196, 61, 75)",
+      "notes": "UIQA520 未提交出货草稿 1280",
+      "errors": [
+        "请选择出口合同 A"
+      ]
+    },
+    "blurShot": "screenshots/contract-blur-1280.png",
+    "corrected": {
+      "title": "从出口合同生成出货明细",
+      "required": "true",
+      "invalid": "false",
+      "focus": true,
+      "mark": true,
+      "value": "EC-F8D7RX / QA261112 测试客户",
+      "border": "rgb(49, 91, 214)",
+      "notes": "UIQA520 未提交出货草稿 1280",
+      "errors": []
+    },
+    "correctedShot": "screenshots/shipment-corrected-1280.png",
+    "sameRows": true,
+    "result": "通过"
+  },
+  {
+    "route": "/sales/shipments",
+    "view": [
+      390,
+      844
+    ],
+    "id": "D04",
+    "build": "index-BVsmUovz.js",
+    "initial": [
+      "d6fc976b-09f5-41e4-a3b3-7aba1f636621"
+    ],
+    "before": {
+      "title": "从出口合同生成出货明细",
+      "required": "true",
+      "invalid": "false",
+      "focus": false,
+      "mark": true,
+      "value": "输入合同号或客户搜索",
+      "border": "rgb(223, 227, 232)",
+      "notes": "UIQA520 未提交出货草稿 390",
+      "errors": []
+    },
+    "beforeShot": "screenshots/shipment-contract-empty-390.png",
+    "after": {
+      "title": "从出口合同生成出货明细",
+      "required": "true",
+      "invalid": "true",
+      "focus": true,
+      "feedback": "请选择出口合同 A",
+      "mark": true,
+      "value": "输入合同号或客户搜索",
+      "border": "rgb(196, 61, 75)",
+      "notes": "UIQA520 未提交出货草稿 390",
+      "errors": [
+        "请选择出口合同 A"
+      ]
+    },
+    "afterShot": "screenshots/shipment-contract-after-390.png",
+    "local": {
+      "title": "从出口合同生成出货明细",
+      "required": "true",
+      "invalid": "true",
+      "focus": true,
+      "feedback": "请选择出口合同 A",
+      "mark": true,
+      "value": "输入合同号或客户搜索",
+      "border": "rgb(196, 61, 75)",
+      "notes": "UIQA520 未提交出货草稿 390",
+      "errors": [
+        "请选择出口合同 A"
+      ]
+    },
+    "fieldShot": "screenshots/shipment-contract-field-390.png",
+    "blur": {
+      "title": "从出口合同生成出货明细",
+      "required": "true",
+      "invalid": "true",
+      "focus": false,
+      "feedback": "请选择出口合同 A",
+      "mark": true,
+      "value": "输入合同号或客户搜索",
+      "border": "rgb(196, 61, 75)",
+      "notes": "UIQA520 未提交出货草稿 390",
+      "errors": [
+        "请选择出口合同 A"
+      ]
+    },
+    "blurShot": "screenshots/contract-blur-390.png",
+    "corrected": {
+      "title": "从出口合同生成出货明细",
+      "required": "true",
+      "invalid": "false",
+      "focus": true,
+      "mark": true,
+      "value": "EC-F8D7RX / QA261112 测试客户",
+      "border": "rgb(49, 91, 214)",
+      "notes": "UIQA520 未提交出货草稿 390",
+      "errors": []
+    },
+    "correctedShot": "screenshots/shipment-corrected-390.png",
+    "sameRows": true,
+    "result": "通过"
+  }
+]

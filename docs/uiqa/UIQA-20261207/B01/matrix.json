@@ -619,9 +619,23 @@
         "id": "F03",
         "action": "用页面现有金额核算比例、单位和舍入",
         "expected": "比例只转换一次；百分号、币种和小数位正确；不同币种不无说明相加",
-        "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261216/continuation-500/逐项执行台账.md",
+          "../../UIQA-20261216/continuation-500/screenshots/products-active-card-1440.png",
+          "../../UIQA-20261216/continuation-500/screenshots/product-rates-readback-1440.png",
+          "../../UIQA-20261216/continuation-500/screenshots/products-active-card-1280.png",
+          "../../UIQA-20261216/continuation-500/screenshots/product-rates-readback-1280.png",
+          "../../UIQA-20261216/continuation-500/screenshots/products-active-card-390.png",
+          "../../UIQA-20261216/continuation-500/screenshots/product-rates-readback-390.png",
+          "../../UIQA-20261216/continuation-500/screenshots/masterdata-products-detail-0-1440.png",
+          "../../UIQA-20261216/continuation-500/screenshots/masterdata-products-detail-0-1280.png",
+          "../../UIQA-20261216/continuation-500/screenshots/masterdata-products-detail-0-390.png",
+          "../../UIQA-20261216/continuation-500/screenshots/masterdata-products-list-1440.png",
+          "../../UIQA-20261216/continuation-500/screenshots/masterdata-products-list-1280.png",
+          "../../UIQA-20261216/continuation-500/screenshots/masterdata-products-list-390.png"
+        ],
+        "reason": "2026-12-16 剩余验收与回归。三档打开 UIQA-NAMES-01，详情的税率 13% 和退税率 9% 分别与编辑表单 13.00% 和 9.00% 对应，未重复放大。取消编辑。"
       },
       {
         "id": "F04",
@@ -1393,9 +1407,23 @@
         "id": "F03",
         "action": "用页面现有金额核算比例、单位和舍入",
         "expected": "比例只转换一次；百分号、币种和小数位正确；不同币种不无说明相加",
-        "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261216/continuation-500/逐项执行台账.md",
+          "../../UIQA-20261216/continuation-500/screenshots/suppliers-business-value-1440.png",
+          "../../UIQA-20261216/continuation-500/screenshots/suppliers-business-value-1280.png",
+          "../../UIQA-20261216/continuation-500/screenshots/suppliers-business-value-390.png",
+          "../../UIQA-20261216/continuation-500/screenshots/inquiry-quoted-price-1440.png",
+          "../../UIQA-20261216/continuation-500/screenshots/inquiry-quoted-price-1280.png",
+          "../../UIQA-20261216/continuation-500/screenshots/inquiry-quoted-price-390.png",
+          "../../UIQA-20261216/continuation-500/screenshots/finance-payments-list-1440.png",
+          "../../UIQA-20261216/continuation-500/screenshots/finance-payments-list-1280.png",
+          "../../UIQA-20261216/continuation-500/screenshots/finance-payments-list-390.png",
+          "../../UIQA-20261216/continuation-500/screenshots/masterdata-suppliers-detail-0-1440.png",
+          "../../UIQA-20261216/continuation-500/screenshots/masterdata-suppliers-detail-0-1280.png",
+          "../../UIQA-20261216/continuation-500/screenshots/masterdata-suppliers-detail-0-390.png"
+        ],
+        "reason": "2026-12-16 剩余验收与回归。三档核算 PI-KTPXTU 共 5 pcs × RMB 2.50，供应商交易记录为 12.50。合同 250.00、发票 100.00 与 CNY 0.01 分别与原单一致。"
       },
       {
         "id": "F04",
@@ -2205,9 +2233,23 @@
         "id": "F03",
         "action": "用页面现有金额核算比例、单位和舍入",
         "expected": "比例只转换一次；百分号、币种和小数位正确；不同币种不无说明相加",
-        "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261216/continuation-500/逐项执行台账.md",
+          "../../UIQA-20261216/continuation-500/screenshots/customers-business-value-1440.png",
+          "../../UIQA-20261216/continuation-500/screenshots/customers-business-value-1280.png",
+          "../../UIQA-20261216/continuation-500/screenshots/customers-business-value-390.png",
+          "../../UIQA-20261216/continuation-500/screenshots/sales-quotations-list-1440.png",
+          "../../UIQA-20261216/continuation-500/screenshots/sales-contracts-list-1440.png",
+          "../../UIQA-20261216/continuation-500/screenshots/sales-shipments-list-1440.png",
+          "../../UIQA-20261216/continuation-500/screenshots/masterdata-customers-detail-0-1440.png",
+          "../../UIQA-20261216/continuation-500/screenshots/masterdata-customers-detail-0-1280.png",
+          "../../UIQA-20261216/continuation-500/screenshots/masterdata-customers-detail-0-390.png",
+          "../../UIQA-20261216/continuation-500/screenshots/masterdata-customers-list-1440.png",
+          "../../UIQA-20261216/continuation-500/screenshots/masterdata-customers-list-1280.png",
+          "../../UIQA-20261216/continuation-500/screenshots/masterdata-customers-list-390.png"
+        ],
+        "reason": "2026-12-16 剩余验收与回归。三档将客户 QA261112-C01 业务记录与报价、两份出口合同和出货单逐号对照。USD 50.00、512.50、50.00、205.00 与原单币种及两位小数一致。"
       },
       {
         "id": "F04",
@@ -3017,9 +3059,23 @@
         "id": "F03",
         "action": "用页面现有金额核算比例、单位和舍入",
         "expected": "比例只转换一次；百分号、币种和小数位正确；不同币种不无说明相加",
-        "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261216/continuation-500/逐项执行台账.md",
+          "../../UIQA-20261216/continuation-500/screenshots/partners-business-value-1440.png",
+          "../../UIQA-20261216/continuation-500/screenshots/partners-business-value-1280.png",
+          "../../UIQA-20261216/continuation-500/screenshots/partners-business-value-390.png",
+          "../../UIQA-20261216/continuation-500/screenshots/finance-fees-detail-0-1440.png",
+          "../../UIQA-20261216/continuation-500/screenshots/finance-fees-detail-0-1280.png",
+          "../../UIQA-20261216/continuation-500/screenshots/finance-fees-detail-0-390.png",
+          "../../UIQA-20261216/continuation-500/screenshots/masterdata-partners-detail-0-1440.png",
+          "../../UIQA-20261216/continuation-500/screenshots/masterdata-partners-detail-0-1280.png",
+          "../../UIQA-20261216/continuation-500/screenshots/masterdata-partners-detail-0-390.png",
+          "../../UIQA-20261216/continuation-500/screenshots/masterdata-partners-list-1440.png",
+          "../../UIQA-20261216/continuation-500/screenshots/masterdata-partners-list-1280.png",
+          "../../UIQA-20261216/continuation-500/screenshots/masterdata-partners-list-390.png"
+        ],
+        "reason": "2026-12-16 剩余验收与回归。三档核对合作伙伴 QA261112-F01 的费用发票与付款申请。两行分别为 USD 20.00，与付费详情原单及申请 FPR-G7WTAX 一致。"
       },
       {
         "id": "F04",
@@ -3816,9 +3872,20 @@
         "id": "F04",
         "action": "查看异常数据展示",
         "expected": "超额/负值等异常得到一致解释；不在一处显示负数、另一处截成0。不得为了测试再次制造异常账务",
-        "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+        "result": "不适用",
+        "evidence": [
+          "../../UIQA-20261216/continuation-500/逐项执行台账.md",
+          "../../UIQA-20261216/continuation-500/screenshots/masterdata-document-parties-detail-0-1440.png",
+          "../../UIQA-20261216/continuation-500/screenshots/masterdata-document-parties-detail-0-1280.png",
+          "../../UIQA-20261216/continuation-500/screenshots/masterdata-document-parties-detail-0-390.png",
+          "../../UIQA-20261216/continuation-500/screenshots/masterdata-document-parties-visual-1440.png",
+          "../../UIQA-20261216/continuation-500/screenshots/masterdata-document-parties-visual-1280.png",
+          "../../UIQA-20261216/continuation-500/screenshots/masterdata-document-parties-visual-390.png",
+          "../../UIQA-20261216/continuation-500/screenshots/masterdata-document-parties-list-1440.png",
+          "../../UIQA-20261216/continuation-500/screenshots/masterdata-document-parties-list-1280.png",
+          "../../UIQA-20261216/continuation-500/screenshots/masterdata-document-parties-list-390.png"
+        ],
+        "reason": "2026-12-16 剩余验收与回归。三档核对单证资料列表和通知人详情。银行账号、SWIFT、联系人等是识别信息，页面无交易金额、库存或超额余额字段。"
       },
       {
         "id": "F05",
@@ -4288,9 +4355,20 @@
         "id": "D01",
         "action": "首次打开新增/编辑",
         "expected": "标题与模式正确；新增从顶部开始；默认值合理；编辑加载的是当前记录",
-        "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261216/continuation-500/逐项执行台账.md",
+          "../../UIQA-20261216/continuation-500/screenshots/sales-contracts-create-1440.png",
+          "../../UIQA-20261216/continuation-500/screenshots/sales-contracts-create-1280.png",
+          "../../UIQA-20261216/continuation-500/screenshots/sales-contracts-create-390.png",
+          "../../UIQA-20261216/continuation-500/screenshots/sales-contracts-edit-0-1440.png",
+          "../../UIQA-20261216/continuation-500/screenshots/sales-contracts-edit-0-1280.png",
+          "../../UIQA-20261216/continuation-500/screenshots/sales-contracts-edit-0-390.png",
+          "../../UIQA-20261216/continuation-500/screenshots/sales-contracts-list-1440.png",
+          "../../UIQA-20261216/continuation-500/screenshots/sales-contracts-list-1280.png",
+          "../../UIQA-20261216/continuation-500/screenshots/sales-contracts-list-390.png"
+        ],
+        "reason": "2026-12-16 剩余验收与回归。三档分别打开新增和现有记录编辑。新增从顶部开始，编辑回填的编号与选中单据一致，并已取消草稿。"
       },
       {
         "id": "D02",
@@ -6049,7 +6127,7 @@
         "id": "D01",
         "action": "首次打开新增/编辑",
         "expected": "标题与模式正确；新增从顶部开始；默认值合理；编辑加载的是当前记录",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "../../UIQA-20261214/workflow-500/逐项执行台账.md",
           "../../UIQA-20261214/workflow-500/screenshots/sales-quotations-create-1440.png",
@@ -6061,9 +6139,22 @@
           "../../UIQA-20261214/workflow-500/screenshots/sales-quotations-form-reopen-1440.png",
           "../../UIQA-20261214/workflow-500/screenshots/sales-quotations-form-reopen-1280.png",
           "../../UIQA-20261214/workflow-500/三项复验/复验报告.md",
-          "../../UIQA-20261214/workflow-500/三项复验/screenshots/Q1207-48-create-390.png"
+          "../../UIQA-20261214/workflow-500/三项复验/screenshots/Q1207-48-create-390.png",
+          "../../UIQA-20261216/continuation-500/逐项执行台账.md",
+          "../../UIQA-20261216/continuation-500/screenshots/QT-9JKQ6X-original-1440.png",
+          "../../UIQA-20261216/continuation-500/screenshots/QT-9JKQ6X-fresh-1440.png",
+          "../../UIQA-20261216/continuation-500/screenshots/QT-FDJ2GC-original-1440.png",
+          "../../UIQA-20261216/continuation-500/screenshots/QT-FDJ2GC-fresh-1440.png",
+          "../../UIQA-20261216/continuation-500/screenshots/QT-9JKQ6X-original-1280.png",
+          "../../UIQA-20261216/continuation-500/screenshots/QT-9JKQ6X-fresh-1280.png",
+          "../../UIQA-20261216/continuation-500/screenshots/QT-FDJ2GC-original-1280.png",
+          "../../UIQA-20261216/continuation-500/screenshots/QT-FDJ2GC-fresh-1280.png",
+          "../../UIQA-20261216/continuation-500/screenshots/QT-9JKQ6X-original-390.png",
+          "../../UIQA-20261216/continuation-500/screenshots/QT-9JKQ6X-fresh-390.png",
+          "../../UIQA-20261216/continuation-500/screenshots/QT-FDJ2GC-original-390.png",
+          "../../UIQA-20261216/continuation-500/screenshots/QT-FDJ2GC-fresh-390.png"
         ],
-        "reason": "三档新增标题与提交动作均为「新增出口报价」。自动化回归验证编辑标题和提交目标。8080 现有报价已生成合同，编辑分支待有可编辑样本后验收。",
+        "reason": "2026-12-16 剩余验收与回归。三档从 QT-9JKQ6X 和 QT-FDJ2GC 分别载入编辑并核对报价单号。返回新增后标题与模式相符，表单位于顶部，编号和报价描述为空，数量为 1。",
         "defect_id": "Q1207-48",
         "defect_retest": {
           "date": "2026-12-15",
@@ -6207,9 +6298,23 @@
         "id": "D07",
         "action": "填写草稿→取消→重开；编辑→取消→新增；切换记录",
         "expected": "滚动位置重置符合预期；不串用上一条数据；若保留草稿需有明确设计，不暗中残留",
-        "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261216/continuation-500/逐项执行台账.md",
+          "../../UIQA-20261216/continuation-500/screenshots/sales-quotations-form-reopen-1440.png",
+          "../../UIQA-20261216/continuation-500/screenshots/sales-quotations-form-reopen-1280.png",
+          "../../UIQA-20261216/continuation-500/screenshots/sales-quotations-form-reopen-390.png",
+          "../../UIQA-20261216/continuation-500/screenshots/QT-9JKQ6X-again-1440.png",
+          "../../UIQA-20261216/continuation-500/screenshots/QT-9JKQ6X-fresh-1440.png",
+          "../../UIQA-20261216/continuation-500/screenshots/QT-FDJ2GC-again-1440.png",
+          "../../UIQA-20261216/continuation-500/screenshots/QT-FDJ2GC-fresh-1440.png",
+          "../../UIQA-20261216/continuation-500/screenshots/QT-9JKQ6X-again-1280.png",
+          "../../UIQA-20261216/continuation-500/screenshots/QT-9JKQ6X-fresh-1280.png",
+          "../../UIQA-20261216/continuation-500/screenshots/QT-FDJ2GC-again-1280.png",
+          "../../UIQA-20261216/continuation-500/screenshots/QT-FDJ2GC-fresh-1280.png",
+          "../../UIQA-20261216/continuation-500/screenshots/QT-9JKQ6X-again-390.png"
+        ],
+        "reason": "2026-12-16 剩余验收与回归。三档对两张原报价临时改写描述后取消，重开时单号和原字段恢复，转新增后无残留。另核对新增草稿取消后字段及滚动位置复位。"
       },
       {
         "id": "D08",
@@ -6855,17 +6960,45 @@
         "id": "D01",
         "action": "首次打开新增/编辑",
         "expected": "标题与模式正确；新增从顶部开始；默认值合理；编辑加载的是当前记录",
-        "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261216/continuation-500/逐项执行台账.md",
+          "../../UIQA-20261216/continuation-500/screenshots/sales-shipments-create-1440.png",
+          "../../UIQA-20261216/continuation-500/screenshots/sales-shipments-create-1280.png",
+          "../../UIQA-20261216/continuation-500/screenshots/sales-shipments-create-390.png",
+          "../../UIQA-20261216/continuation-500/screenshots/sales-shipments-detail-0-1440.png",
+          "../../UIQA-20261216/continuation-500/screenshots/sales-shipments-detail-0-1280.png",
+          "../../UIQA-20261216/continuation-500/screenshots/sales-shipments-detail-0-390.png",
+          "../../UIQA-20261216/continuation-500/screenshots/sales-shipments-form-bottom-1440.png",
+          "../../UIQA-20261216/continuation-500/screenshots/sales-shipments-form-bottom-1280.png",
+          "../../UIQA-20261216/continuation-500/screenshots/sales-shipments-form-bottom-390.png",
+          "../../UIQA-20261216/continuation-500/screenshots/sales-shipments-form-reopen-1440.png",
+          "../../UIQA-20261216/continuation-500/screenshots/sales-shipments-form-reopen-1280.png",
+          "../../UIQA-20261216/continuation-500/screenshots/sales-shipments-form-reopen-390.png"
+        ],
+        "reason": "2026-12-16 剩余验收与回归。三档打开「从出口合同生成出货明细」，表单从顶部开始，编号初始为空，核对默认字段 出货日期 2026-12-16、预计付款成本 0.00。当前入口仅支持新建，已进入现有记录核对对应业务状态。"
       },
       {
         "id": "D02",
         "action": "按业务名称或编号选择关联资料",
         "expected": "无需用户手填内部ID；名称、规格、单位等正确带出；不能把仅显示选择器当作回填已验证",
-        "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261216/continuation-500/逐项执行台账.md",
+          "../../UIQA-20261216/continuation-500/screenshots/sales-shipments-relation-selected-1440-0.png",
+          "../../UIQA-20261216/continuation-500/screenshots/sales-shipments-relation-selected-1440-1.png",
+          "../../UIQA-20261216/continuation-500/screenshots/sales-shipments-relation-selected-1280-0.png",
+          "../../UIQA-20261216/continuation-500/screenshots/sales-shipments-relation-selected-1280-1.png",
+          "../../UIQA-20261216/continuation-500/screenshots/sales-shipments-relation-selected-390-0.png",
+          "../../UIQA-20261216/continuation-500/screenshots/sales-shipments-relation-selected-390-1.png",
+          "../../UIQA-20261216/continuation-500/screenshots/sales-shipments-create-1440.png",
+          "../../UIQA-20261216/continuation-500/screenshots/sales-shipments-create-1280.png",
+          "../../UIQA-20261216/continuation-500/screenshots/sales-shipments-create-390.png",
+          "../../UIQA-20261216/continuation-500/screenshots/sales-shipments-form-bottom-1440.png",
+          "../../UIQA-20261216/continuation-500/screenshots/sales-shipments-form-bottom-1280.png",
+          "../../UIQA-20261216/continuation-500/screenshots/sales-shipments-form-bottom-390.png"
+        ],
+        "reason": "2026-12-16 剩余验收与回归。三档在未提交草稿中选择出口合同 A、出口合同 B，逐项核对选择结果与候选名称或业务单号一致。随后关闭草稿。"
       },
       {
         "id": "D03",
@@ -6879,9 +7012,46 @@
         "id": "D04",
         "action": "在已授权范围内留空必填后触发校验",
         "expected": "星号明确，字段旁错误常驻，红框及aria-invalid匹配，焦点到错误字段；toast不能作为唯一反馈",
-        "result": "未测",
-        "evidence": [],
-        "reason": "尚未进行业务提交、保存、上传或审批；沿用本会话只读业务边界，不能从未提交表单推定通过"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261216/continuation-500/逐项执行台账.md",
+          "../../UIQA-20261216/continuation-500/screenshots/shipment-contract-empty-1440.png",
+          "../../UIQA-20261216/continuation-500/screenshots/shipment-contract-after-1440.png",
+          "../../UIQA-20261216/continuation-500/screenshots/shipment-contract-field-1440.png",
+          "../../UIQA-20261216/continuation-500/screenshots/shipment-contract-empty-1280.png",
+          "../../UIQA-20261216/continuation-500/screenshots/shipment-contract-after-1280.png",
+          "../../UIQA-20261216/continuation-500/screenshots/shipment-contract-field-1280.png",
+          "../../UIQA-20261216/continuation-500/screenshots/shipment-contract-empty-390.png",
+          "../../UIQA-20261216/continuation-500/screenshots/shipment-contract-after-390.png",
+          "../../UIQA-20261216/continuation-500/screenshots/shipment-contract-field-390.png",
+          "../../UIQA-20261216/continuation-500/screenshots/sales-shipments-create-1440.png",
+          "../../UIQA-20261216/continuation-500/screenshots/sales-shipments-create-1280.png",
+          "../../UIQA-20261216/continuation-500/screenshots/sales-shipments-create-390.png",
+          "../../UIQA-20261216/continuation-500/复验/复验报告.md",
+          "../../UIQA-20261216/continuation-500/复验/screenshots/shipment-contract-empty-1440.png",
+          "../../UIQA-20261216/continuation-500/复验/screenshots/shipment-contract-after-1440.png",
+          "../../UIQA-20261216/continuation-500/复验/screenshots/shipment-contract-field-1440.png",
+          "../../UIQA-20261216/continuation-500/复验/screenshots/contract-blur-1440.png",
+          "../../UIQA-20261216/continuation-500/复验/screenshots/shipment-corrected-1440.png",
+          "../../UIQA-20261216/continuation-500/复验/screenshots/shipment-contract-empty-1280.png",
+          "../../UIQA-20261216/continuation-500/复验/screenshots/shipment-contract-after-1280.png",
+          "../../UIQA-20261216/continuation-500/复验/screenshots/shipment-contract-field-1280.png",
+          "../../UIQA-20261216/continuation-500/复验/screenshots/contract-blur-1280.png",
+          "../../UIQA-20261216/continuation-500/复验/screenshots/shipment-corrected-1280.png",
+          "../../UIQA-20261216/continuation-500/复验/screenshots/shipment-contract-empty-390.png",
+          "../../UIQA-20261216/continuation-500/复验/screenshots/shipment-contract-after-390.png",
+          "../../UIQA-20261216/continuation-500/复验/screenshots/shipment-contract-field-390.png",
+          "../../UIQA-20261216/continuation-500/复验/screenshots/contract-blur-390.png",
+          "../../UIQA-20261216/continuation-500/复验/screenshots/shipment-corrected-390.png"
+        ],
+        "reason": "2026-12-16 三档修复复验。留空合同 A 触发必填星号、红框和就地提示，焦点回到选择器。移焦保留错误，补选 EC-F8D7RX 后解除提示并保留备注。",
+        "defect_id": "Q1207-82",
+        "defect_retest": {
+          "date": "2026-12-16",
+          "bundle": "index-BVsmUovz.js",
+          "result": "通过",
+          "evidence": "../../UIQA-20261216/continuation-500/复验/复验报告.md"
+        }
       },
       {
         "id": "D05",
@@ -6943,9 +7113,23 @@
         "id": "D07",
         "action": "填写草稿→取消→重开；编辑→取消→新增；切换记录",
         "expected": "滚动位置重置符合预期；不串用上一条数据；若保留草稿需有明确设计，不暗中残留",
-        "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261216/continuation-500/逐项执行台账.md",
+          "../../UIQA-20261216/continuation-500/screenshots/sales-shipments-form-bottom-1440.png",
+          "../../UIQA-20261216/continuation-500/screenshots/sales-shipments-form-reopen-1440.png",
+          "../../UIQA-20261216/continuation-500/screenshots/sales-shipments-form-bottom-1280.png",
+          "../../UIQA-20261216/continuation-500/screenshots/sales-shipments-form-reopen-1280.png",
+          "../../UIQA-20261216/continuation-500/screenshots/sales-shipments-form-bottom-390.png",
+          "../../UIQA-20261216/continuation-500/screenshots/sales-shipments-form-reopen-390.png",
+          "../../UIQA-20261216/continuation-500/screenshots/sales-shipments-detail-0-1440.png",
+          "../../UIQA-20261216/continuation-500/screenshots/sales-shipments-detail-0-1280.png",
+          "../../UIQA-20261216/continuation-500/screenshots/sales-shipments-detail-0-390.png",
+          "../../UIQA-20261216/continuation-500/screenshots/sales-shipments-create-1440.png",
+          "../../UIQA-20261216/continuation-500/screenshots/sales-shipments-create-1280.png",
+          "../../UIQA-20261216/continuation-500/screenshots/sales-shipments-create-390.png"
+        ],
+        "reason": "2026-12-16 剩余验收与回归。三档从现有记录返回，打开独立新建表单，在「出货备注」录入临时内容后退出并重开。逐字段与初值一致，滚动回到顶部。此表单只用于新建。"
       },
       {
         "id": "D08",
@@ -7812,9 +7996,23 @@
         "id": "D08",
         "action": "已授权保存→成功反馈→返回列表→刷新→打开详情",
         "expected": "保存内容正确且持久；记录数变化合理；不能用关闭弹窗或瞬时成功提示单独证明保存成功",
-        "result": "未测",
-        "evidence": [],
-        "reason": "尚未进行业务提交、保存、上传或审批；沿用本会话只读业务边界，不能从未提交表单推定通过"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261216/continuation-500/逐项执行台账.md",
+          "../../UIQA-20261216/continuation-500/screenshots/inquiry-feedback-1440.png",
+          "../../UIQA-20261216/continuation-500/screenshots/inquiry-back-1440.png",
+          "../../UIQA-20261216/continuation-500/screenshots/inquiry-readback-1440.png",
+          "../../UIQA-20261216/continuation-500/screenshots/inquiry-feedback-1280.png",
+          "../../UIQA-20261216/continuation-500/screenshots/inquiry-back-1280.png",
+          "../../UIQA-20261216/continuation-500/screenshots/inquiry-readback-1280.png",
+          "../../UIQA-20261216/continuation-500/screenshots/inquiry-feedback-390.png",
+          "../../UIQA-20261216/continuation-500/screenshots/inquiry-back-390.png",
+          "../../UIQA-20261216/continuation-500/screenshots/inquiry-readback-390.png",
+          "../../UIQA-20261216/continuation-500/screenshots/purchase-inquiries-create-1440.png",
+          "../../UIQA-20261216/continuation-500/screenshots/purchase-inquiries-create-1280.png",
+          "../../UIQA-20261216/continuation-500/screenshots/purchase-inquiries-create-390.png"
+        ],
+        "reason": "2026-12-16 剩余验收与回归。三档分别编辑既有测试询价备注，确认保存反馈含原单号。刷新后草稿编号、列表记录集一致，再进入原单核对备注已持久保存。"
       },
       {
         "id": "D09",
@@ -8423,9 +8621,20 @@
         "id": "D01",
         "action": "首次打开新增/编辑",
         "expected": "标题与模式正确；新增从顶部开始；默认值合理；编辑加载的是当前记录",
-        "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261216/continuation-500/逐项执行台账.md",
+          "../../UIQA-20261216/continuation-500/screenshots/purchase-invoice-notices-create-1440.png",
+          "../../UIQA-20261216/continuation-500/screenshots/purchase-invoice-notices-create-1280.png",
+          "../../UIQA-20261216/continuation-500/screenshots/purchase-invoice-notices-create-390.png",
+          "../../UIQA-20261216/continuation-500/screenshots/purchase-invoice-notices-detail-0-1440.png",
+          "../../UIQA-20261216/continuation-500/screenshots/purchase-invoice-notices-detail-0-1280.png",
+          "../../UIQA-20261216/continuation-500/screenshots/purchase-invoice-notices-detail-0-390.png",
+          "../../UIQA-20261216/continuation-500/screenshots/purchase-invoice-notices-list-1440.png",
+          "../../UIQA-20261216/continuation-500/screenshots/purchase-invoice-notices-list-1280.png",
+          "../../UIQA-20261216/continuation-500/screenshots/purchase-invoice-notices-list-390.png"
+        ],
+        "reason": "2026-12-16 剩余验收与回归。三档打开「从报关单证生成开票通知」，表单从顶部开始，编号初始为空，核对默认字段 报关日期 2026-12-16、通知日期 2026-12-16、币种 CNY。当前入口仅支持新建，已进入现有记录核对对应业务状态。"
       },
       {
         "id": "D02",

@@ -1,0 +1,203 @@
+[
+  {
+    "route": "/sales/shipments",
+    "id": "D04",
+    "result": "失败",
+    "defect_id": "Q1207-82",
+    "reason": "1440、1280、390 px 下均复现。出口合同 A 的 aria-required 为 true。空值提交仅显示网络错误，缺少星号、行内错误和 aria-invalid，焦点未回到合同。验收备注仍在，刷新后原列表一致。",
+    "shots": [
+      "screenshots/shipment-contract-empty-1440.png",
+      "screenshots/shipment-contract-after-1440.png",
+      "screenshots/shipment-contract-field-1440.png",
+      "screenshots/shipment-contract-empty-1280.png",
+      "screenshots/shipment-contract-after-1280.png",
+      "screenshots/shipment-contract-field-1280.png",
+      "screenshots/shipment-contract-empty-390.png",
+      "screenshots/shipment-contract-after-390.png",
+      "screenshots/shipment-contract-field-390.png"
+    ]
+  },
+  {
+    "route": "/finance/fees",
+    "id": "F05",
+    "result": "失败",
+    "defect_id": "Q1207-83",
+    "reason": "1440、1280、390 px 下均复现。按 QA261112-FEE01 搜索后地址为 /finance/fees?fee_invoices_q=QA261112-FEE01。详情身份匹配。点击「付费管理」返回到 /finance/fees，搜索框清空，首表由 1 行变为 1 行。",
+    "shots": [
+      "screenshots/fees-flow-source-1440.png",
+      "screenshots/fees-flow-detail-1440.png",
+      "screenshots/fees-flow-back-1440.png",
+      "screenshots/fees-flow-source-1280.png",
+      "screenshots/fees-flow-detail-1280.png",
+      "screenshots/fees-flow-back-1280.png",
+      "screenshots/fees-flow-source-390.png",
+      "screenshots/fees-flow-detail-390.png",
+      "screenshots/fees-flow-back-390.png"
+    ]
+  },
+  {
+    "route": "/finance/misc",
+    "id": "F05",
+    "result": "失败",
+    "defect_id": "Q1207-83",
+    "reason": "1440、1280、390 px 下均复现。按 QA261112-MISC01 搜索后地址为 /finance/misc?misc_items_q=QA261112-MISC01。详情身份匹配。点击「杂费管理」返回到 /finance/misc，搜索框清空，首表由 1 行变为 1 行。",
+    "shots": [
+      "screenshots/misc-flow-source-1440.png",
+      "screenshots/misc-flow-detail-1440.png",
+      "screenshots/misc-flow-back-1440.png",
+      "screenshots/misc-flow-source-1280.png",
+      "screenshots/misc-flow-detail-1280.png",
+      "screenshots/misc-flow-back-1280.png",
+      "screenshots/misc-flow-source-390.png",
+      "screenshots/misc-flow-detail-390.png",
+      "screenshots/misc-flow-back-390.png"
+    ]
+  },
+  {
+    "route": "/finance/payments",
+    "id": "F05",
+    "result": "失败",
+    "defect_id": "Q1207-83",
+    "reason": "1440、1280、390 px 下均复现。按 UIQA-20261117-04-INV01 搜索后地址为 /finance/payments?supplier_invoices_q=UIQA-20261117-04-INV01。详情身份匹配。点击「付款管理」返回到 /finance/payments，搜索框清空，首表由 1 行变为 2 行。",
+    "shots": [
+      "screenshots/payments-flow-source-1440.png",
+      "screenshots/payments-flow-detail-1440.png",
+      "screenshots/payments-flow-back-1440.png",
+      "screenshots/payments-flow-source-1280.png",
+      "screenshots/payments-flow-detail-1280.png",
+      "screenshots/payments-flow-back-1280.png",
+      "screenshots/payments-flow-source-390.png",
+      "screenshots/payments-flow-detail-390.png",
+      "screenshots/payments-flow-back-390.png"
+    ]
+  },
+  {
+    "route": "/finance/receipts",
+    "id": "F05",
+    "result": "失败",
+    "defect_id": "Q1207-83",
+    "reason": "1440、1280、390 px 下均复现。按 BR-MWYV53 搜索后地址为 /finance/receipts?receipts_q=BR-MWYV53。详情身份匹配。点击「收款管理」返回到 /finance/receipts，搜索框清空，首表由 1 行变为 1 行。",
+    "shots": [
+      "screenshots/receipts-flow-source-1440.png",
+      "screenshots/receipts-flow-detail-1440.png",
+      "screenshots/receipts-flow-back-1440.png",
+      "screenshots/receipts-flow-source-1280.png",
+      "screenshots/receipts-flow-detail-1280.png",
+      "screenshots/receipts-flow-back-1280.png",
+      "screenshots/receipts-flow-source-390.png",
+      "screenshots/receipts-flow-detail-390.png",
+      "screenshots/receipts-flow-back-390.png"
+    ]
+  },
+  {
+    "route": "/finance/settlement",
+    "id": "F05",
+    "result": "失败",
+    "defect_id": "Q1207-83",
+    "reason": "1440、1280、390 px 下均复现。按 FS-PT3G9T 搜索后地址为 /finance/settlement?settlements_q=FS-PT3G9T。详情身份匹配。点击「结算核算」返回到 /finance/settlement，搜索框清空，首表由 1 行变为 1 行。",
+    "shots": [
+      "screenshots/settlement-flow-source-1440.png",
+      "screenshots/settlement-flow-detail-1440.png",
+      "screenshots/settlement-flow-back-1440.png",
+      "screenshots/settlement-flow-source-1280.png",
+      "screenshots/settlement-flow-detail-1280.png",
+      "screenshots/settlement-flow-back-1280.png",
+      "screenshots/settlement-flow-source-390.png",
+      "screenshots/settlement-flow-detail-390.png",
+      "screenshots/settlement-flow-back-390.png"
+    ]
+  },
+  {
+    "route": "/finance/tax",
+    "id": "F05",
+    "result": "失败",
+    "defect_id": "Q1207-83",
+    "reason": "1440、1280、390 px 下均复现。按 VD-DZAUMQ 搜索后地址为 /finance/tax?documents_q=VD-DZAUMQ。详情身份匹配。点击「核销退税」返回到 /finance/tax，搜索框清空，首表由 1 行变为 1 行。",
+    "shots": [
+      "screenshots/tax-flow-source-1440.png",
+      "screenshots/tax-flow-detail-1440.png",
+      "screenshots/tax-flow-back-1440.png",
+      "screenshots/tax-flow-source-1280.png",
+      "screenshots/tax-flow-detail-1280.png",
+      "screenshots/tax-flow-back-1280.png",
+      "screenshots/tax-flow-source-390.png",
+      "screenshots/tax-flow-detail-390.png",
+      "screenshots/tax-flow-back-390.png"
+    ]
+  },
+  {
+    "route": "/finance/misc",
+    "id": "D02",
+    "result": "失败",
+    "defect_id": "Q1207-84",
+    "reason": "1440、1280、390 px 下均复现。项目标识直接显示可修改的 UUID，出运单标识和业务员标识均是普通文本输入。按现有单号及姓名填写后对应标识仍为空，未出现可选资料。",
+    "shots": [
+      "screenshots/misc-association-initial-1440.png",
+      "screenshots/misc-association-filled-1440.png",
+      "screenshots/misc-association-id-1440.png",
+      "screenshots/misc-association-initial-1280.png",
+      "screenshots/misc-association-filled-1280.png",
+      "screenshots/misc-association-id-1280.png",
+      "screenshots/misc-association-initial-390.png",
+      "screenshots/misc-association-filled-390.png",
+      "screenshots/misc-association-id-390.png"
+    ]
+  },
+  {
+    "route": "/organization/users",
+    "id": "B01",
+    "result": "失败",
+    "defect_id": "Q1207-85",
+    "reason": "1440、1280、390 px 下均复现。1440px 搜索外框高 36px、新增按钮高 32px，顶边相差 2.0px、1280px 搜索外框高 36px、新增按钮高 32px，顶边相差 2.0px、390px 搜索外框高 36px、新增按钮高 44px，顶边相差 4.0px。",
+    "shots": [
+      "screenshots/organization-toolbar-default-1440.png",
+      "screenshots/organization-toolbar-filled-1440.png",
+      "screenshots/organization-toolbar-default-1280.png",
+      "screenshots/organization-toolbar-filled-1280.png",
+      "screenshots/organization-toolbar-default-390.png",
+      "screenshots/organization-toolbar-filled-390.png"
+    ]
+  },
+  {
+    "route": "/",
+    "id": "G03",
+    "result": "失败",
+    "defect_id": "Q1207-86",
+    "reason": "两次退出均回到「新增日程」，但按钮顶部从 400.0px 移至 -14.0px，遮罩已消失，中心无法命中。",
+    "shots": [
+      "screenshots/dashboard-focus-before-390.png",
+      "screenshots/dashboard-focus-reverse-390.png",
+      "screenshots/dashboard-focus-back-390.png",
+      "screenshots/dashboard-keyboard-action-390-shift-tab.png",
+      "screenshots/dashboard-keyboard-action-390-escape.png"
+    ]
+  },
+  {
+    "route": "/organization/users",
+    "id": "G03",
+    "result": "失败",
+    "defect_id": "Q1207-86",
+    "reason": "两次退出均回到「新增用户」，但按钮顶部从 621.5px 移至 -402.0px，遮罩已消失，中心无法命中。",
+    "shots": [
+      "screenshots/users-focus-before-390.png",
+      "screenshots/users-focus-reverse-390.png",
+      "screenshots/users-focus-back-390.png",
+      "screenshots/organization-users-keyboard-action-390-shift-tab.png",
+      "screenshots/organization-users-keyboard-action-390-escape.png"
+    ]
+  },
+  {
+    "route": "/warehouse/stocktakes",
+    "id": "G03",
+    "result": "失败",
+    "defect_id": "Q1207-87",
+    "reason": "两次复现。焦点移到「创建」，按钮纵向范围为 978 至 1022px，超出 844px 的视口高度。",
+    "shots": [
+      "screenshots/stocktakes-focus-before-390.png",
+      "screenshots/stocktakes-focus-reverse-390.png",
+      "screenshots/stocktakes-focus-back-390.png",
+      "screenshots/warehouse-stocktakes-keyboard-action-390-shift-tab.png",
+      "screenshots/warehouse-stocktakes-keyboard-action-390-escape.png"
+    ]
+  }
+]

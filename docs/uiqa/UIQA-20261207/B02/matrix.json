@@ -350,11 +350,24 @@
         "id": "D01",
         "action": "首次打开新增/编辑",
         "expected": "标题与模式正确；新增从顶部开始；默认值合理；编辑加载的是当前记录",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "continuation/lifecycle-reverify.json"
+          "continuation/lifecycle-reverify.json",
+          "../../UIQA-20261216/continuation-500/逐项执行台账.md",
+          "../../UIQA-20261216/continuation-500/screenshots/quality-inspections-create-1440.png",
+          "../../UIQA-20261216/continuation-500/screenshots/quality-inspections-create-1280.png",
+          "../../UIQA-20261216/continuation-500/screenshots/quality-inspections-create-390.png",
+          "../../UIQA-20261216/continuation-500/screenshots/quality-inspections-detail-0-1440.png",
+          "../../UIQA-20261216/continuation-500/screenshots/quality-inspections-detail-0-1280.png",
+          "../../UIQA-20261216/continuation-500/screenshots/quality-inspections-detail-0-390.png",
+          "../../UIQA-20261216/continuation-500/screenshots/quality-inspections-form-bottom-1440.png",
+          "../../UIQA-20261216/continuation-500/screenshots/quality-inspections-form-bottom-1280.png",
+          "../../UIQA-20261216/continuation-500/screenshots/quality-inspections-form-bottom-390.png",
+          "../../UIQA-20261216/continuation-500/screenshots/quality-inspections-form-reopen-1440.png",
+          "../../UIQA-20261216/continuation-500/screenshots/quality-inspections-form-reopen-1280.png",
+          "../../UIQA-20261216/continuation-500/screenshots/quality-inspections-form-reopen-390.png"
         ],
-        "reason": "10 个主要新增/生成表单三档默认、草稿、关闭重开已测，焦点与滚动已记录；其他编辑/处理分支及切换记录尚未完整覆盖"
+        "reason": "2026-12-16 剩余验收与回归。三档打开「新增 QC 任务」，表单从顶部开始，编号初始为空，核对默认字段 采购合同* 输入合同号或供应商搜索、排期时间* 2026-12-17T09:00、负责人* 系统管理员 / admin / 管理部。当前入口仅支持新建，已进入现有记录核对对应业务状态。"
       },
       {
         "id": "D02",
@@ -612,12 +625,19 @@
         "id": "F03",
         "action": "用页面现有金额核算比例、单位和舍入",
         "expected": "比例只转换一次；百分号、币种和小数位正确；不同币种不无说明相加",
-        "result": "未测",
+        "result": "不适用",
         "evidence": [
           "continuation/detail-consistency.json",
-          "continuation/sample-original-record.json"
+          "continuation/sample-original-record.json",
+          "../../UIQA-20261216/continuation-500/逐项执行台账.md",
+          "../../UIQA-20261216/continuation-500/screenshots/quality-inspections-detail-0-1440.png",
+          "../../UIQA-20261216/continuation-500/screenshots/quality-inspections-detail-0-1280.png",
+          "../../UIQA-20261216/continuation-500/screenshots/quality-inspections-detail-0-390.png",
+          "../../UIQA-20261216/continuation-500/screenshots/quality-inspections-list-1440.png",
+          "../../UIQA-20261216/continuation-500/screenshots/quality-inspections-list-1280.png",
+          "../../UIQA-20261216/continuation-500/screenshots/quality-inspections-list-390.png"
         ],
-        "reason": "已有记录的状态/数量已核对：100−21−20=59，样品 3−1=2；其他记录状态、口径与授权闭环尚未完整覆盖"
+        "reason": "2026-12-16 剩余验收与回归。三档查看 QC-8TXV57 的商品查验明细，查验 100 pcs、不良 0 pcs。列表及任务详情仅展示数量和单位，没有金额、币种或比例换算。"
       },
       {
         "id": "F04",
@@ -1318,12 +1338,19 @@
         "id": "F03",
         "action": "用页面现有金额核算比例、单位和舍入",
         "expected": "比例只转换一次；百分号、币种和小数位正确；不同币种不无说明相加",
-        "result": "未测",
+        "result": "不适用",
         "evidence": [
           "continuation/detail-consistency.json",
-          "continuation/sample-original-record.json"
+          "continuation/sample-original-record.json",
+          "../../UIQA-20261216/continuation-500/逐项执行台账.md",
+          "../../UIQA-20261216/continuation-500/screenshots/quality-tasks-detail-0-1440.png",
+          "../../UIQA-20261216/continuation-500/screenshots/quality-tasks-detail-0-1280.png",
+          "../../UIQA-20261216/continuation-500/screenshots/quality-tasks-detail-0-390.png",
+          "../../UIQA-20261216/continuation-500/screenshots/quality-tasks-list-1440.png",
+          "../../UIQA-20261216/continuation-500/screenshots/quality-tasks-list-1280.png",
+          "../../UIQA-20261216/continuation-500/screenshots/quality-tasks-list-390.png"
         ],
-        "reason": "已有记录的状态/数量已核对：100−21−20=59，样品 3−1=2；其他记录状态、口径与授权闭环尚未完整覆盖"
+        "reason": "2026-12-16 剩余验收与回归。三档查看 QC-8TXV57 的商品查验明细，查验 100 pcs、不良 0 pcs。列表及任务详情仅展示数量和单位，没有金额、币种或比例换算。"
       },
       {
         "id": "F04",
@@ -1541,11 +1568,24 @@
         "id": "A06",
         "action": "查看已完成、已关闭、停用对象",
         "expected": "主标题和明细标题与状态一致；仍能执行被允许的只读查看；无需绕到别的模块找结果",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "continuation/detail-consistency.json"
+          "continuation/detail-consistency.json",
+          "../../UIQA-20261216/continuation-500/逐项执行台账.md",
+          "../../UIQA-20261216/continuation-500/screenshots/followup-contracts-source-1440.png",
+          "../../UIQA-20261216/continuation-500/screenshots/followup-inspections-source-1440.png",
+          "../../UIQA-20261216/continuation-500/screenshots/followup-inbound-orders-source-1440.png",
+          "../../UIQA-20261216/continuation-500/screenshots/followup-contracts-source-1280.png",
+          "../../UIQA-20261216/continuation-500/screenshots/followup-inspections-source-1280.png",
+          "../../UIQA-20261216/continuation-500/screenshots/followup-inbound-orders-source-1280.png",
+          "../../UIQA-20261216/continuation-500/screenshots/followup-contracts-source-390.png",
+          "../../UIQA-20261216/continuation-500/screenshots/followup-inspections-source-390.png",
+          "../../UIQA-20261216/continuation-500/screenshots/followup-inbound-orders-source-390.png",
+          "../../UIQA-20261216/continuation-500/screenshots/followup-contracts-node-1440.png",
+          "../../UIQA-20261216/continuation-500/screenshots/followup-inspections-node-1440.png",
+          "../../UIQA-20261216/continuation-500/screenshots/followup-inbound-orders-node-1440.png"
         ],
-        "reason": "已验证当前记录查看；无已完成跟单计划或已提交样品样本，未改变业务状态"
+        "reason": "2026-12-16 剩余验收与回归。三档进入 PC-HR36RU 跟单计划，从已完成的下单、QC 和入库节点逐一点击查看来源，分别核对采购合同、QC 单和入库单的编号及详情地址。"
       },
       {
         "id": "B01",
@@ -2110,12 +2150,25 @@
         "id": "F05",
         "action": "从业务起点走到目标结果（仅授权动作）",
         "expected": "路径有下一步，缺少基础资料时有合理入口；中途取消不会丢失不该丢的内容",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "continuation/detail-consistency.json",
-          "continuation/sample-original-record.json"
+          "continuation/sample-original-record.json",
+          "../../UIQA-20261216/continuation-500/逐项执行台账.md",
+          "../../UIQA-20261216/continuation-500/screenshots/followup-contracts-source-1440.png",
+          "../../UIQA-20261216/continuation-500/screenshots/followup-inspections-source-1440.png",
+          "../../UIQA-20261216/continuation-500/screenshots/followup-inbound-orders-source-1440.png",
+          "../../UIQA-20261216/continuation-500/screenshots/followup-contracts-source-1280.png",
+          "../../UIQA-20261216/continuation-500/screenshots/followup-inspections-source-1280.png",
+          "../../UIQA-20261216/continuation-500/screenshots/followup-inbound-orders-source-1280.png",
+          "../../UIQA-20261216/continuation-500/screenshots/followup-contracts-source-390.png",
+          "../../UIQA-20261216/continuation-500/screenshots/followup-inspections-source-390.png",
+          "../../UIQA-20261216/continuation-500/screenshots/followup-inbound-orders-source-390.png",
+          "../../UIQA-20261216/continuation-500/screenshots/followup-contracts-node-1440.png",
+          "../../UIQA-20261216/continuation-500/screenshots/followup-inspections-node-1440.png",
+          "../../UIQA-20261216/continuation-500/screenshots/followup-inbound-orders-node-1440.png"
         ],
-        "reason": "已有记录的状态/数量已核对：100−21−20=59，样品 3−1=2；其他记录状态、口径与授权闭环尚未完整覆盖"
+        "reason": "2026-12-16 剩余验收与回归。三档进入 PC-HR36RU 跟单计划，从已完成的下单、QC 和入库节点逐一点击查看来源，分别核对采购合同、QC 单和入库单的编号及详情地址。从原单据返回仍为原跟单计划。"
       },
       {
         "id": "G01",
@@ -2551,11 +2604,24 @@
         "id": "D01",
         "action": "首次打开新增/编辑",
         "expected": "标题与模式正确；新增从顶部开始；默认值合理；编辑加载的是当前记录",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "continuation/lifecycle-reverify.json"
+          "continuation/lifecycle-reverify.json",
+          "../../UIQA-20261216/continuation-500/逐项执行台账.md",
+          "../../UIQA-20261216/continuation-500/screenshots/sample-records-create-1440.png",
+          "../../UIQA-20261216/continuation-500/screenshots/sample-records-create-1280.png",
+          "../../UIQA-20261216/continuation-500/screenshots/sample-records-create-390.png",
+          "../../UIQA-20261216/continuation-500/screenshots/sample-records-detail-0-1440.png",
+          "../../UIQA-20261216/continuation-500/screenshots/sample-records-detail-0-1280.png",
+          "../../UIQA-20261216/continuation-500/screenshots/sample-records-detail-0-390.png",
+          "../../UIQA-20261216/continuation-500/screenshots/sample-records-form-bottom-1440.png",
+          "../../UIQA-20261216/continuation-500/screenshots/sample-records-form-bottom-1280.png",
+          "../../UIQA-20261216/continuation-500/screenshots/sample-records-form-bottom-390.png",
+          "../../UIQA-20261216/continuation-500/screenshots/sample-records-form-reopen-1440.png",
+          "../../UIQA-20261216/continuation-500/screenshots/sample-records-form-reopen-1280.png",
+          "../../UIQA-20261216/continuation-500/screenshots/sample-records-form-reopen-390.png"
         ],
-        "reason": "10 个主要新增/生成表单三档默认、草稿、关闭重开已测，焦点与滚动已记录；其他编辑/处理分支及切换记录尚未完整覆盖"
+        "reason": "2026-12-16 剩余验收与回归。三档打开「新增样品」，表单从顶部开始，编号初始为空，核对默认字段 收样日期 2026-12-16、收样数量 1、单位 pcs。当前入口仅支持新建，已进入现有记录核对对应业务状态。"
       },
       {
         "id": "D02",
@@ -2713,14 +2779,27 @@
         "id": "D07",
         "action": "填写草稿→取消→重开；编辑→取消→新增；切换记录",
         "expected": "滚动位置重置符合预期；不串用上一条数据；若保留草稿需有明确设计，不暗中残留",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "continuation/lifecycle-reverify.json",
           "detail-pass/draft-image-reverify.json",
           "detail-pass/other-drafts-reverify.json",
-          "detail-pass/clean-fields-keyboard.json"
+          "detail-pass/clean-fields-keyboard.json",
+          "../../UIQA-20261216/continuation-500/逐项执行台账.md",
+          "../../UIQA-20261216/continuation-500/screenshots/sample-records-form-bottom-1440.png",
+          "../../UIQA-20261216/continuation-500/screenshots/sample-records-form-reopen-1440.png",
+          "../../UIQA-20261216/continuation-500/screenshots/sample-records-form-bottom-1280.png",
+          "../../UIQA-20261216/continuation-500/screenshots/sample-records-form-reopen-1280.png",
+          "../../UIQA-20261216/continuation-500/screenshots/sample-records-form-bottom-390.png",
+          "../../UIQA-20261216/continuation-500/screenshots/sample-records-form-reopen-390.png",
+          "../../UIQA-20261216/continuation-500/screenshots/sample-records-detail-0-1440.png",
+          "../../UIQA-20261216/continuation-500/screenshots/sample-records-detail-0-1280.png",
+          "../../UIQA-20261216/continuation-500/screenshots/sample-records-detail-0-390.png",
+          "../../UIQA-20261216/continuation-500/screenshots/sample-records-create-1440.png",
+          "../../UIQA-20261216/continuation-500/screenshots/sample-records-create-1280.png",
+          "../../UIQA-20261216/continuation-500/screenshots/sample-records-create-390.png"
         ],
-        "reason": "已补主要详情草稿退出重开、样品跨记录清空以及物流恢复保存值；其他编辑/处理分支和上传相关生命周期未全部实测，不把本轮修复点扩展为整项通过。"
+        "reason": "2026-12-16 剩余验收与回归。三档从现有记录返回，打开独立新建表单，在「样品说明」录入临时内容后退出并重开。逐字段与初值一致，滚动回到顶部。此表单只用于新建。"
       },
       {
         "id": "D08",
@@ -3388,11 +3467,24 @@
         "id": "D01",
         "action": "首次打开新增/编辑",
         "expected": "标题与模式正确；新增从顶部开始；默认值合理；编辑加载的是当前记录",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "continuation/lifecycle-reverify.json"
+          "continuation/lifecycle-reverify.json",
+          "../../UIQA-20261216/continuation-500/逐项执行台账.md",
+          "../../UIQA-20261216/continuation-500/screenshots/sample-requests-create-1440.png",
+          "../../UIQA-20261216/continuation-500/screenshots/sample-requests-create-1280.png",
+          "../../UIQA-20261216/continuation-500/screenshots/sample-requests-create-390.png",
+          "../../UIQA-20261216/continuation-500/screenshots/sample-requests-detail-0-1440.png",
+          "../../UIQA-20261216/continuation-500/screenshots/sample-requests-detail-0-1280.png",
+          "../../UIQA-20261216/continuation-500/screenshots/sample-requests-detail-0-390.png",
+          "../../UIQA-20261216/continuation-500/screenshots/sample-requests-form-bottom-1440.png",
+          "../../UIQA-20261216/continuation-500/screenshots/sample-requests-form-bottom-1280.png",
+          "../../UIQA-20261216/continuation-500/screenshots/sample-requests-form-bottom-390.png",
+          "../../UIQA-20261216/continuation-500/screenshots/sample-requests-form-reopen-1440.png",
+          "../../UIQA-20261216/continuation-500/screenshots/sample-requests-form-reopen-1280.png",
+          "../../UIQA-20261216/continuation-500/screenshots/sample-requests-form-reopen-390.png"
         ],
-        "reason": "10 个主要新增/生成表单三档默认、草稿、关闭重开已测，焦点与滚动已记录；其他编辑/处理分支及切换记录尚未完整覆盖"
+        "reason": "2026-12-16 剩余验收与回归。三档打开「新增打样单」，表单从顶部开始，编号初始为空，核对默认字段 打样日期 2026-12-16、明细数量 1、明细单位 pcs。当前入口仅支持新建，已进入现有记录核对对应业务状态。"
       },
       {
         "id": "D02",
@@ -3542,14 +3634,27 @@
         "id": "D07",
         "action": "填写草稿→取消→重开；编辑→取消→新增；切换记录",
         "expected": "滚动位置重置符合预期；不串用上一条数据；若保留草稿需有明确设计，不暗中残留",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "continuation/lifecycle-reverify.json",
           "detail-pass/draft-image-reverify.json",
           "detail-pass/other-drafts-reverify.json",
-          "detail-pass/clean-fields-keyboard.json"
+          "detail-pass/clean-fields-keyboard.json",
+          "../../UIQA-20261216/continuation-500/逐项执行台账.md",
+          "../../UIQA-20261216/continuation-500/screenshots/sample-requests-form-bottom-1440.png",
+          "../../UIQA-20261216/continuation-500/screenshots/sample-requests-form-reopen-1440.png",
+          "../../UIQA-20261216/continuation-500/screenshots/sample-requests-form-bottom-1280.png",
+          "../../UIQA-20261216/continuation-500/screenshots/sample-requests-form-reopen-1280.png",
+          "../../UIQA-20261216/continuation-500/screenshots/sample-requests-form-bottom-390.png",
+          "../../UIQA-20261216/continuation-500/screenshots/sample-requests-form-reopen-390.png",
+          "../../UIQA-20261216/continuation-500/screenshots/sample-requests-detail-0-1440.png",
+          "../../UIQA-20261216/continuation-500/screenshots/sample-requests-detail-0-1280.png",
+          "../../UIQA-20261216/continuation-500/screenshots/sample-requests-detail-0-390.png",
+          "../../UIQA-20261216/continuation-500/screenshots/sample-requests-create-1440.png",
+          "../../UIQA-20261216/continuation-500/screenshots/sample-requests-create-1280.png",
+          "../../UIQA-20261216/continuation-500/screenshots/sample-requests-create-390.png"
         ],
-        "reason": "已补主要详情草稿退出重开、样品跨记录清空以及物流恢复保存值；其他编辑/处理分支和上传相关生命周期未全部实测，不把本轮修复点扩展为整项通过。"
+        "reason": "2026-12-16 剩余验收与回归。三档从现有记录返回，打开独立新建表单，在「客户打样要求」录入临时内容后退出并重开。逐字段与初值一致，滚动回到顶部。此表单只用于新建。"
       },
       {
         "id": "D08",
@@ -4375,14 +4480,27 @@
         "id": "D07",
         "action": "填写草稿→取消→重开；编辑→取消→新增；切换记录",
         "expected": "滚动位置重置符合预期；不串用上一条数据；若保留草稿需有明确设计，不暗中残留",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "continuation/lifecycle-reverify.json",
           "detail-pass/draft-image-reverify.json",
           "detail-pass/other-drafts-reverify.json",
-          "detail-pass/clean-fields-keyboard.json"
+          "detail-pass/clean-fields-keyboard.json",
+          "../../UIQA-20261216/continuation-500/逐项执行台账.md",
+          "../../UIQA-20261216/continuation-500/screenshots/sample-deliveries-form-reopen-1440.png",
+          "../../UIQA-20261216/continuation-500/screenshots/sample-deliveries-form-reopen-1280.png",
+          "../../UIQA-20261216/continuation-500/screenshots/sample-deliveries-form-reopen-390.png",
+          "../../UIQA-20261216/continuation-500/screenshots/sample-deliveries-edit-0-1440.png",
+          "../../UIQA-20261216/continuation-500/screenshots/sample-deliveries-edit-0-1280.png",
+          "../../UIQA-20261216/continuation-500/screenshots/sample-deliveries-edit-0-390.png",
+          "../../UIQA-20261216/continuation-500/screenshots/sample-deliveries-edit-1-1440.png",
+          "../../UIQA-20261216/continuation-500/screenshots/sample-deliveries-edit-1-1280.png",
+          "../../UIQA-20261216/continuation-500/screenshots/sample-deliveries-edit-1-390.png",
+          "../../UIQA-20261216/continuation-500/screenshots/sample-deliveries-create-1440.png",
+          "../../UIQA-20261216/continuation-500/screenshots/sample-deliveries-create-1280.png",
+          "../../UIQA-20261216/continuation-500/screenshots/sample-deliveries-create-390.png"
         ],
-        "reason": "已补主要详情草稿退出重开、样品跨记录清空以及物流恢复保存值；其他编辑/处理分支和上传相关生命周期未全部实测，不把本轮修复点扩展为整项通过。"
+        "reason": "2026-12-16 剩余验收与回归。三档打开两条记录的编辑表单并核对各自编号，退出后进入新增。填写临时草稿、取消并重开，字段和表单滚动恢复初始状态。"
       },
       {
         "id": "D08",
@@ -4948,13 +5066,26 @@
         "id": "C03",
         "action": "打开下拉、搜索选择、选中、点击外部",
         "expected": "选项可读可选；选中值保留；关联字段正确回填；没有残留空白标签或浮层遮挡",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "continuation/business-filters-reverify.json",
           "continuation/status-filters.json",
-          "continuation/remote-select-error-reverify.json"
+          "continuation/remote-select-error-reverify.json",
+          "../../UIQA-20261216/continuation-500/逐项执行台账.md",
+          "../../UIQA-20261216/continuation-500/screenshots/warehouse-inbound-orders-dropdown-1440-0-open.png",
+          "../../UIQA-20261216/continuation-500/screenshots/warehouse-inbound-orders-dropdown-1440-0-selected.png",
+          "../../UIQA-20261216/continuation-500/screenshots/warehouse-inbound-orders-dropdown-1440-1-open.png",
+          "../../UIQA-20261216/continuation-500/screenshots/warehouse-inbound-orders-dropdown-1440-1-selected.png",
+          "../../UIQA-20261216/continuation-500/screenshots/warehouse-inbound-orders-dropdown-1440-2-open.png",
+          "../../UIQA-20261216/continuation-500/screenshots/warehouse-inbound-orders-dropdown-1440-2-selected.png",
+          "../../UIQA-20261216/continuation-500/screenshots/warehouse-inbound-orders-dropdown-1440-3-open.png",
+          "../../UIQA-20261216/continuation-500/screenshots/warehouse-inbound-orders-dropdown-1440-3-selected.png",
+          "../../UIQA-20261216/continuation-500/screenshots/warehouse-inbound-orders-notification-1440.png",
+          "../../UIQA-20261216/continuation-500/screenshots/warehouse-inbound-orders-dropdown-1280-0-open.png",
+          "../../UIQA-20261216/continuation-500/screenshots/warehouse-inbound-orders-dropdown-1280-0-selected.png",
+          "../../UIQA-20261216/continuation-500/screenshots/warehouse-inbound-orders-dropdown-1280-1-open.png"
         ],
-        "reason": "已完成部分列表选择器；当前页其余筛选组合尚未补齐实测。"
+        "reason": "2026-12-16 剩余验收与回归。三档在实际列表展开适用的枚举与关联下拉，完成搜索或选中、值回显和点击外侧关闭。"
       },
       {
         "id": "C04",
@@ -5046,13 +5177,26 @@
         "id": "D03",
         "action": "切换关联对象、清空选择",
         "expected": "旧对象的派生字段随之更新或清空；不会留下上一客户/商品的资料",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "continuation/warehouse-location-reverify.json",
           "continuation/remote-select-error-reverify.json",
-          "../../UIQA-20261210/warehouse-safe/逐项台账.md"
+          "../../UIQA-20261210/warehouse-safe/逐项台账.md",
+          "../../UIQA-20261216/continuation-500/逐项执行台账.md",
+          "../../UIQA-20261216/continuation-500/screenshots/warehouse-inbound-orders-create-1440.png",
+          "../../UIQA-20261216/continuation-500/screenshots/warehouse-inbound-orders-create-1280.png",
+          "../../UIQA-20261216/continuation-500/screenshots/warehouse-inbound-orders-create-390.png",
+          "../../UIQA-20261216/continuation-500/screenshots/warehouse-inbound-orders-relation-selected-1440-1.png",
+          "../../UIQA-20261216/continuation-500/screenshots/warehouse-inbound-orders-relation-switched-1440-1.png",
+          "../../UIQA-20261216/continuation-500/screenshots/warehouse-inbound-orders-relation-cleared-1440-1.png",
+          "../../UIQA-20261216/continuation-500/screenshots/warehouse-inbound-orders-relation-selected-1280-1.png",
+          "../../UIQA-20261216/continuation-500/screenshots/warehouse-inbound-orders-relation-switched-1280-1.png",
+          "../../UIQA-20261216/continuation-500/screenshots/warehouse-inbound-orders-relation-cleared-1280-1.png",
+          "../../UIQA-20261216/continuation-500/screenshots/warehouse-inbound-orders-relation-selected-390-1.png",
+          "../../UIQA-20261216/continuation-500/screenshots/warehouse-inbound-orders-relation-switched-390-1.png",
+          "../../UIQA-20261216/continuation-500/screenshots/warehouse-inbound-orders-relation-cleared-390-1.png"
         ],
-        "reason": "主流程关联选择和清空已部分验证；其余关联对象组合缺样本或尚未逐项操作。；2026-12-10已有详情/仓库库位及关闭重开子场景补证，入库回填与两页详情表布局已修复；其他控件/状态见warehouse-safe未测项。"
+        "reason": "2026-12-16 剩余验收与回归。三档从原测试仓库及 QA261112-A01 库位切换到工厂、公司仓库，再清空仓库。三次操作均核实旧库位已清空，退出时未提交。"
       },
       {
         "id": "D04",
@@ -6456,7 +6600,7 @@
         "id": "C05",
         "action": "打开日期、选择、通知、列设置浮层",
         "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "../../UIQA-20261214/norm-500/逐项执行台账.md",
           "../../UIQA-20261214/standards-continue/逐项执行台账.md",
@@ -6464,9 +6608,22 @@
           "../../UIQA-20261214/standards-continue/screenshots/outbound-plan-source-1280-1-popup.png",
           "../../UIQA-20261214/standards-continue/screenshots/outbound-plan-source-390-1-selection.png",
           "../../UIQA-20261214/standards-continue/缺陷清单.md#q1207-32",
-          "../../UIQA-20261214/standards-continue/q1207-32-retest/复验报告.md"
+          "../../UIQA-20261214/standards-continue/q1207-32-retest/复验报告.md",
+          "../../UIQA-20261216/continuation-500/逐项执行台账.md",
+          "../../UIQA-20261216/continuation-500/screenshots/warehouse-outbound-plans-dropdown-1440-0-open.png",
+          "../../UIQA-20261216/continuation-500/screenshots/warehouse-outbound-plans-dropdown-1440-0-selected.png",
+          "../../UIQA-20261216/continuation-500/screenshots/warehouse-outbound-plans-dropdown-1440-1-open.png",
+          "../../UIQA-20261216/continuation-500/screenshots/warehouse-outbound-plans-dropdown-1440-1-selected.png",
+          "../../UIQA-20261216/continuation-500/screenshots/warehouse-outbound-plans-dropdown-1440-2-open.png",
+          "../../UIQA-20261216/continuation-500/screenshots/warehouse-outbound-plans-dropdown-1440-2-selected.png",
+          "../../UIQA-20261216/continuation-500/screenshots/warehouse-outbound-plans-dropdown-1440-3-open.png",
+          "../../UIQA-20261216/continuation-500/screenshots/warehouse-outbound-plans-dropdown-1440-3-selected.png",
+          "../../UIQA-20261216/continuation-500/screenshots/warehouse-outbound-plans-dropdown-1440-4-open.png",
+          "../../UIQA-20261216/continuation-500/screenshots/warehouse-outbound-plans-dropdown-1440-4-selected.png",
+          "../../UIQA-20261216/continuation-500/screenshots/warehouse-outbound-plans-notification-1440.png",
+          "../../UIQA-20261216/continuation-500/screenshots/warehouse-outbound-plans-dropdown-1280-0-open.png"
         ],
-        "reason": "Q1207-32 原浮层越界三档复验通过。日期、列设置和其他浮层仍需逐个验证。",
+        "reason": "2026-12-16 剩余验收与回归。三档测量适用筛选和通知浮层，打开可选项并验证关闭。所测内容在可用视口内。",
         "defect_id": "Q1207-32",
         "defect_retest": {
           "result": "通过",
@@ -7929,11 +8086,18 @@
         "id": "B05",
         "action": "比较标题→说明→工具栏→表格间距",
         "expected": "间距有统一层级；不出现上方大片空白、下方贴在一起的失衡布局",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261216/continuation-500/逐项执行台账.md",
+          "../../UIQA-20261216/continuation-500/screenshots/warehouse-stocktakes-visual-1440.png",
+          "../../UIQA-20261216/continuation-500/screenshots/warehouse-stocktakes-visual-1280.png",
+          "../../UIQA-20261216/continuation-500/screenshots/warehouse-stocktakes-visual-390.png",
+          "../../UIQA-20261216/continuation-500/screenshots/warehouse-stocktakes-list-1440.png",
+          "../../UIQA-20261216/continuation-500/screenshots/warehouse-stocktakes-list-1280.png",
+          "../../UIQA-20261216/continuation-500/screenshots/warehouse-stocktakes-list-390.png"
         ],
-        "reason": "三档标题、工具栏、表格位置已截图。详情和多段表单的页内间距还缺对应截图。"
+        "reason": "2026-12-16 剩余验收与回归。三档对照盘点单标题、创建入口、盘点说明和筛选区。手机端分行，查询按钮与表格的间距在三档均为 16 CSS px。"
       },
       {
         "id": "B06",
@@ -8509,15 +8673,44 @@
         "id": "G03",
         "action": "用Tab、Shift+Tab、Enter、Escape操作代表性控件",
         "expected": "焦点可见、顺序合理；弹窗焦点受控；关闭后可恢复操作；工具链疑点另记待复核",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "continuation/remote-select-error-reverify.json",
           "continuation/date-filters.json",
           "continuation/lifecycle-reverify.json",
           "../../UIQA-20261214/batch-500/逐项执行台账.md",
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261216/continuation-500/逐项执行台账.md",
+          "../../UIQA-20261216/continuation-500/screenshots/stocktakes-focus-before-390.png",
+          "../../UIQA-20261216/continuation-500/screenshots/stocktakes-focus-reverse-390.png",
+          "../../UIQA-20261216/continuation-500/screenshots/stocktakes-focus-back-390.png",
+          "../../UIQA-20261216/continuation-500/screenshots/warehouse-stocktakes-keyboard-action-390-shift-tab.png",
+          "../../UIQA-20261216/continuation-500/screenshots/warehouse-stocktakes-keyboard-action-390-escape.png",
+          "../../UIQA-20261216/continuation-500/screenshots/warehouse-stocktakes-visual-1440.png",
+          "../../UIQA-20261216/continuation-500/screenshots/warehouse-stocktakes-visual-1280.png",
+          "../../UIQA-20261216/continuation-500/screenshots/warehouse-stocktakes-visual-390.png",
+          "../../UIQA-20261216/continuation-500/screenshots/warehouse-stocktakes-list-1440.png",
+          "../../UIQA-20261216/continuation-500/screenshots/warehouse-stocktakes-list-1280.png",
+          "../../UIQA-20261216/continuation-500/screenshots/warehouse-stocktakes-list-390.png",
+          "../../UIQA-20261216/continuation-500/复验/复验报告.md",
+          "../../UIQA-20261216/continuation-500/复验/screenshots/stocktakes-focus-before-1440.png",
+          "../../UIQA-20261216/continuation-500/复验/screenshots/stocktakes-focus-reverse-1440.png",
+          "../../UIQA-20261216/continuation-500/复验/screenshots/stocktakes-focus-back-1440.png",
+          "../../UIQA-20261216/continuation-500/复验/screenshots/stocktakes-focus-before-1280.png",
+          "../../UIQA-20261216/continuation-500/复验/screenshots/stocktakes-focus-reverse-1280.png",
+          "../../UIQA-20261216/continuation-500/复验/screenshots/stocktakes-focus-back-1280.png",
+          "../../UIQA-20261216/continuation-500/复验/screenshots/stocktakes-focus-before-390.png",
+          "../../UIQA-20261216/continuation-500/复验/screenshots/stocktakes-focus-reverse-390.png",
+          "../../UIQA-20261216/continuation-500/复验/screenshots/stocktakes-focus-back-390.png"
         ],
-        "reason": "代表性字段 Tab / Shift+Tab 有 0/3 档顺序往返可验证。Enter、Escape、表单焦点受控和各入口恢复仍待补验。"
+        "reason": "2026-12-16 三档修复复验。从关闭按钮按 Shift+Tab 到创建按钮。底部按钮在可见范围内且中心可命中。Escape 退出后焦点返回新建盘点单。 手机端目标纵向范围为 675.2 至 719.2 px。",
+        "defect_id": "Q1207-87",
+        "defect_retest": {
+          "date": "2026-12-16",
+          "bundle": "index-BVsmUovz.js",
+          "result": "通过",
+          "evidence": "../../UIQA-20261216/continuation-500/复验/复验报告.md"
+        }
       },
       {
         "id": "G04",

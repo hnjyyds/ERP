@@ -1,0 +1,248 @@
+[
+  {
+    "route": "/sales/shipments",
+    "id": "D04",
+    "defect_id": "Q1207-82",
+    "page": "出货明细",
+    "result": "通过",
+    "reason": "留空合同 A 触发必填星号、红框和就地提示，焦点回到选择器。移焦保留错误，补选 EC-F8D7RX 后解除提示并保留备注。",
+    "evidence": [
+      "screenshots/shipment-contract-empty-1440.png",
+      "screenshots/shipment-contract-after-1440.png",
+      "screenshots/shipment-contract-field-1440.png",
+      "screenshots/contract-blur-1440.png",
+      "screenshots/shipment-corrected-1440.png",
+      "screenshots/shipment-contract-empty-1280.png",
+      "screenshots/shipment-contract-after-1280.png",
+      "screenshots/shipment-contract-field-1280.png",
+      "screenshots/contract-blur-1280.png",
+      "screenshots/shipment-corrected-1280.png",
+      "screenshots/shipment-contract-empty-390.png",
+      "screenshots/shipment-contract-after-390.png",
+      "screenshots/shipment-contract-field-390.png",
+      "screenshots/contract-blur-390.png",
+      "screenshots/shipment-corrected-390.png"
+    ],
+    "bundle": "index-BVsmUovz.js"
+  },
+  {
+    "route": "/finance/receipts",
+    "id": "F05",
+    "defect_id": "Q1207-83",
+    "page": "收款管理",
+    "result": "通过",
+    "reason": "按原单号搜索并进入相同记录详情。点击页面返回后，原地址、搜索词、结果与分页均恢复。 本次使用 BR-MWYV53。",
+    "evidence": [
+      "screenshots/receipts-flow-source-1440.png",
+      "screenshots/receipts-flow-detail-1440.png",
+      "screenshots/receipts-flow-back-1440.png",
+      "screenshots/receipts-flow-source-1280.png",
+      "screenshots/receipts-flow-detail-1280.png",
+      "screenshots/receipts-flow-back-1280.png",
+      "screenshots/receipts-flow-source-390.png",
+      "screenshots/receipts-flow-detail-390.png",
+      "screenshots/receipts-flow-back-390.png"
+    ],
+    "bundle": "index-BVsmUovz.js"
+  },
+  {
+    "route": "/finance/payments",
+    "id": "F05",
+    "defect_id": "Q1207-83",
+    "page": "付款管理",
+    "result": "通过",
+    "reason": "按原单号搜索并进入相同记录详情。点击页面返回后，原地址、搜索词、结果与分页均恢复。 本次使用 UIQA-20261117-04-INV01。",
+    "evidence": [
+      "screenshots/payments-flow-source-1440.png",
+      "screenshots/payments-flow-detail-1440.png",
+      "screenshots/payments-flow-back-1440.png",
+      "screenshots/payments-flow-source-1280.png",
+      "screenshots/payments-flow-detail-1280.png",
+      "screenshots/payments-flow-back-1280.png",
+      "screenshots/payments-flow-source-390.png",
+      "screenshots/payments-flow-detail-390.png",
+      "screenshots/payments-flow-back-390.png"
+    ],
+    "bundle": "index-BVsmUovz.js"
+  },
+  {
+    "route": "/finance/fees",
+    "id": "F05",
+    "defect_id": "Q1207-83",
+    "page": "付费管理",
+    "result": "通过",
+    "reason": "按原单号搜索并进入相同记录详情。点击页面返回后，原地址、搜索词、结果与分页均恢复。 本次使用 QA261112-FEE01。",
+    "evidence": [
+      "screenshots/fees-flow-source-1440.png",
+      "screenshots/fees-flow-detail-1440.png",
+      "screenshots/fees-flow-back-1440.png",
+      "screenshots/fees-flow-source-1280.png",
+      "screenshots/fees-flow-detail-1280.png",
+      "screenshots/fees-flow-back-1280.png",
+      "screenshots/fees-flow-source-390.png",
+      "screenshots/fees-flow-detail-390.png",
+      "screenshots/fees-flow-back-390.png"
+    ],
+    "bundle": "index-BVsmUovz.js"
+  },
+  {
+    "route": "/finance/tax",
+    "id": "F05",
+    "defect_id": "Q1207-83",
+    "page": "核销退税",
+    "result": "通过",
+    "reason": "按原单号搜索并进入相同记录详情。点击页面返回后，原地址、搜索词、结果与分页均恢复。 本次使用 VD-DZAUMQ。",
+    "evidence": [
+      "screenshots/tax-flow-source-1440.png",
+      "screenshots/tax-flow-detail-1440.png",
+      "screenshots/tax-flow-back-1440.png",
+      "screenshots/tax-flow-source-1280.png",
+      "screenshots/tax-flow-detail-1280.png",
+      "screenshots/tax-flow-back-1280.png",
+      "screenshots/tax-flow-source-390.png",
+      "screenshots/tax-flow-detail-390.png",
+      "screenshots/tax-flow-back-390.png"
+    ],
+    "bundle": "index-BVsmUovz.js"
+  },
+  {
+    "route": "/finance/misc",
+    "id": "F05",
+    "defect_id": "Q1207-83",
+    "page": "杂费管理",
+    "result": "通过",
+    "reason": "按原单号搜索并进入相同记录详情。点击页面返回后，原地址、搜索词、结果与分页均恢复。 本次使用 QA261112-MISC01。",
+    "evidence": [
+      "screenshots/misc-flow-source-1440.png",
+      "screenshots/misc-flow-detail-1440.png",
+      "screenshots/misc-flow-back-1440.png",
+      "screenshots/misc-flow-source-1280.png",
+      "screenshots/misc-flow-detail-1280.png",
+      "screenshots/misc-flow-back-1280.png",
+      "screenshots/misc-flow-source-390.png",
+      "screenshots/misc-flow-detail-390.png",
+      "screenshots/misc-flow-back-390.png"
+    ],
+    "bundle": "index-BVsmUovz.js"
+  },
+  {
+    "route": "/finance/settlement",
+    "id": "F05",
+    "defect_id": "Q1207-83",
+    "page": "结算核算",
+    "result": "通过",
+    "reason": "按原单号搜索并进入相同记录详情。点击页面返回后，原地址、搜索词、结果与分页均恢复。 本次使用 FS-PT3G9T。",
+    "evidence": [
+      "screenshots/settlement-flow-source-1440.png",
+      "screenshots/settlement-flow-detail-1440.png",
+      "screenshots/settlement-flow-back-1440.png",
+      "screenshots/settlement-flow-source-1280.png",
+      "screenshots/settlement-flow-detail-1280.png",
+      "screenshots/settlement-flow-back-1280.png",
+      "screenshots/settlement-flow-source-390.png",
+      "screenshots/settlement-flow-detail-390.png",
+      "screenshots/settlement-flow-back-390.png"
+    ],
+    "bundle": "index-BVsmUovz.js"
+  },
+  {
+    "route": "/finance/misc",
+    "id": "D02",
+    "defect_id": "Q1207-84",
+    "page": "杂费管理",
+    "result": "通过",
+    "reason": "项目编码 QA261112-MISC01 只读。选中 SP-DAEPEG 后选择、切换业务员，再清空两个控件。页面无可编辑的内部标识，出运单为空时保存禁用。",
+    "evidence": [
+      "screenshots/misc-initial-1440.png",
+      "screenshots/misc-selected-1440.png",
+      "screenshots/misc-switched-1440.png",
+      "screenshots/misc-cleared-1440.png",
+      "screenshots/misc-initial-1280.png",
+      "screenshots/misc-selected-1280.png",
+      "screenshots/misc-switched-1280.png",
+      "screenshots/misc-cleared-1280.png",
+      "screenshots/misc-initial-390.png",
+      "screenshots/misc-selected-390.png",
+      "screenshots/misc-switched-390.png",
+      "screenshots/misc-cleared-390.png"
+    ],
+    "bundle": "index-BVsmUovz.js"
+  },
+  {
+    "route": "/organization/users",
+    "id": "B01",
+    "defect_id": "Q1207-85",
+    "page": "组织管理",
+    "result": "通过",
+    "reason": "默认、输入和清空搜索三种状态下，搜索框和新增按钮同高同排。桌面高 36 px，手机高 44 px，按钮文字保持一行。",
+    "evidence": [
+      "screenshots/organization-toolbar-default-1440.png",
+      "screenshots/organization-toolbar-filled-1440.png",
+      "screenshots/organization-toolbar-default-1280.png",
+      "screenshots/organization-toolbar-filled-1280.png",
+      "screenshots/organization-toolbar-default-390.png",
+      "screenshots/organization-toolbar-filled-390.png"
+    ],
+    "bundle": "index-BVsmUovz.js"
+  },
+  {
+    "route": "/",
+    "id": "G03",
+    "defect_id": "Q1207-86",
+    "page": "工作台",
+    "result": "通过",
+    "reason": "从入口用 Enter 开启弹窗，Tab、Shift+Tab 循环后按 Escape。遮罩消退，原入口重新获得焦点且中心可命中。 手机端目标纵向范围为 400.0 至 444.0 px。",
+    "evidence": [
+      "screenshots/dashboard-focus-before-1440.png",
+      "screenshots/dashboard-focus-reverse-1440.png",
+      "screenshots/dashboard-focus-back-1440.png",
+      "screenshots/dashboard-focus-before-1280.png",
+      "screenshots/dashboard-focus-reverse-1280.png",
+      "screenshots/dashboard-focus-back-1280.png",
+      "screenshots/dashboard-focus-before-390.png",
+      "screenshots/dashboard-focus-reverse-390.png",
+      "screenshots/dashboard-focus-back-390.png"
+    ],
+    "bundle": "index-BVsmUovz.js"
+  },
+  {
+    "route": "/organization/users",
+    "id": "G03",
+    "defect_id": "Q1207-86",
+    "page": "组织管理",
+    "result": "通过",
+    "reason": "从入口用 Enter 开启弹窗，Tab、Shift+Tab 循环后按 Escape。遮罩消退，原入口重新获得焦点且中心可命中。 手机端目标纵向范围为 400.0 至 444.0 px。",
+    "evidence": [
+      "screenshots/users-focus-before-1440.png",
+      "screenshots/users-focus-reverse-1440.png",
+      "screenshots/users-focus-back-1440.png",
+      "screenshots/users-focus-before-1280.png",
+      "screenshots/users-focus-reverse-1280.png",
+      "screenshots/users-focus-back-1280.png",
+      "screenshots/users-focus-before-390.png",
+      "screenshots/users-focus-reverse-390.png",
+      "screenshots/users-focus-back-390.png"
+    ],
+    "bundle": "index-BVsmUovz.js"
+  },
+  {
+    "route": "/warehouse/stocktakes",
+    "id": "G03",
+    "defect_id": "Q1207-87",
+    "page": "库存盘点",
+    "result": "通过",
+    "reason": "从关闭按钮按 Shift+Tab 到创建按钮。底部按钮在可见范围内且中心可命中。Escape 退出后焦点返回新建盘点单。 手机端目标纵向范围为 675.2 至 719.2 px。",
+    "evidence": [
+      "screenshots/stocktakes-focus-before-1440.png",
+      "screenshots/stocktakes-focus-reverse-1440.png",
+      "screenshots/stocktakes-focus-back-1440.png",
+      "screenshots/stocktakes-focus-before-1280.png",
+      "screenshots/stocktakes-focus-reverse-1280.png",
+      "screenshots/stocktakes-focus-back-1280.png",
+      "screenshots/stocktakes-focus-before-390.png",
+      "screenshots/stocktakes-focus-reverse-390.png",
+      "screenshots/stocktakes-focus-back-390.png"
+    ],
+    "bundle": "index-BVsmUovz.js"
+  }
+]
