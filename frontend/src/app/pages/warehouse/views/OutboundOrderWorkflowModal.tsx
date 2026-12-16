@@ -11,7 +11,7 @@ import { ApprovalAssigneeSelect } from '@/app/components/ApprovalAssigneeSelect'
 import { t } from '@/app/appI18n'
 import type { CurrentUser, OutboundOrder, OutboundPlan } from '@/api'
 
-import { outboundPlanStatusLabel } from '../outboundOrderHelpers'
+import { canGenerateFromPlan, outboundPlanStatusLabel } from '../outboundOrderHelpers'
 import type { useOutboundOrderWorkflow } from '../hooks/useOutboundOrderWorkflow'
 
 type Props = {
@@ -61,11 +61,15 @@ export function OutboundOrderWorkflowModal({
                 { value: '', label: t('warehouse.outboundOrder.form.selectPlan') },
                 ...outboundPlans.map((plan) => ({
                   value: plan.id,
+                  disabled: !canGenerateFromPlan(plan),
                   label: `${plan.code} / ${plan.source_code ?? ''} / ${outboundPlanStatusLabel(plan.status)}`,
                 })),
               ]}
             />
           </label>
+          {!workflow.hasActivePlans && (
+            <Alert type="info" showIcon title={t('warehouse.outboundOrder.form.noActivePlans')} />
+          )}
           <label htmlFor="outbound-order-code">
             {t('warehouse.outboundOrder.field.codeNo')}
             <Input
@@ -175,7 +179,7 @@ export function OutboundOrderWorkflowModal({
             />
           </label>
           <Button
-            disabled={!workflow.form.plan_id || !workflow.locationReady}
+            disabled={!workflow.canGenerate}
             htmlType="submit"
             icon={<PackagePlus size={16} />}
             loading={workflow.generateSubmitting}

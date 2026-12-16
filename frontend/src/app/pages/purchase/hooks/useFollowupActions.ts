@@ -13,6 +13,7 @@ import {
   type PurchaseFollowPlan,
 } from '@/api'
 import { showError } from '@/shared/errors'
+import { focusFormField } from '@/shared/ui/fieldValidation'
 import { todayInputValue } from '@/app/pages/appHelpers'
 import { t } from '@/app/appI18n'
 import {
@@ -153,6 +154,15 @@ export function useFollowupActions({
 
   async function syncFollowupSourceEventFromForm(event: FormEvent<HTMLFormElement>) {
     event.preventDefault()
+    const missingContract = !sourceEventForm.purchase_contract_id
+    if (missingContract || !sourceEventForm.source_record_id) {
+      const field = missingContract
+        ? t('purchase.followup.field.purchaseContract')
+        : t('purchase.followup.field.sourceRecord')
+      showError(new Error(t('common.fieldRequired', { field })))
+      focusFormField(missingContract ? 'followup-source-contract-id' : 'followup-source-id')
+      return
+    }
     setSubmitting(true)
     setMessage('')
     try {

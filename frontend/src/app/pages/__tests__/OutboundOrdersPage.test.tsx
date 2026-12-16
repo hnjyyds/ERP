@@ -49,6 +49,8 @@ import {
   approveOutboundOrder,
   generateOutboundOrderFromPlan,
   listOutboundOrders,
+  listOutboundPlans,
+  type OutboundPlan,
   listInventoryBalances,
   type OutboundOrder,
   type InventoryBalance,
@@ -81,6 +83,24 @@ const orderFixture: OutboundOrder = {
   lines: [],
 }
 
+const planFixture: OutboundPlan = {
+  ...orderFixture,
+  id: orderFixture.plan_id,
+  code: 'OP-001',
+  source_code: 'SP-TEST-001',
+  planned_date: orderFixture.outbound_at,
+  status: 'scheduled',
+  lines: [],
+}
+
+function mockPlans(...items: OutboundPlan[]) {
+  vi.mocked(listOutboundPlans).mockResolvedValue({
+    items,
+    total: items.length,
+    summary: { planned_count: 0, scheduled_count: 0, total_quantity: '0', shipment_source_count: 0 },
+  })
+}
+
 const summaryFixture = {
   draft_count: 3,
   submitted_count: 2,
@@ -107,6 +127,7 @@ describe('OutboundOrdersPage', () => {
 
   beforeEach(() => {
     vi.clearAllMocks()
+    mockPlans(planFixture)
     window.history.replaceState({}, '', '/warehouse/outbound-orders')
     vi.mocked(listOutboundOrders).mockResolvedValue({
       items: [orderFixture],
@@ -315,6 +336,35 @@ describe('OutboundOrdersPage', () => {
 
     expect(modal.getByLabelText('出库日期')).toHaveValue('2026-09-02')
     expect(modal.getByLabelText('库位').closest('.ant-select')).toHaveTextContent('A-01')
+  })
+
+  it.each(['closed', 'cancelled'])('历史出库单关联 %s 计划时阻止生成，保留审批区', async (status) => {
+    mockPlans({ ...planFixture, status })
+    render(<OutboundOrdersPage currentUser={currentUser} detailId={null} onNavigate={onNavigate} />)
+    await screen.findByText('OO-TEST-001')
+    await userEvent.setup().click(screen.getByText('生成/审批出库单'))
+    const modal = within(screen.getByRole('dialog'))
+    expect(modal.getByText(/暂无可生成出库单的计划/)).toBeInTheDocument()
+    expect(modal.getByText('选择出库计划')).toBeInTheDocument()
+    expect(modal.getByLabelText('经办人')).toHaveValue('')
+    const generate = modal.getByRole('button', { name: '生成出库单' })
+    expect(generate).toBeDisabled()
+    fireEvent.submit(generate.closest('form')!)
+    expect(generateOutboundOrderFromPlan).not.toHaveBeenCalled()
+    expect(modal.getByRole('button', { name: '审批出库' })).toBeInTheDocument()
+  })
+
+  it('跳过已关闭的历史计划，仅按可用计划回填', async () => {
+    mockPlans({ ...planFixture, status: 'closed' }, {
+      ...planFixture, id: 'plan-2', code: 'OP-002', operator_name: '新经办人', status: 'planned',
+    })
+    render(<OutboundOrdersPage currentUser={currentUser} detailId={null} onNavigate={onNavigate} />)
+    await screen.findByText('OO-TEST-001')
+    await userEvent.setup().click(screen.getByText('生成/审批出库单'))
+    const modal = within(screen.getByRole('dialog'))
+    expect(modal.getByText(/OP-002/)).toBeInTheDocument()
+    expect(modal.getByLabelText('经办人')).toHaveValue('新经办人')
+    expect(modal.getByRole('button', { name: '生成出库单' })).toBeEnabled()
   })
 
   it('生成出库单失败时保留弹窗内已填写的库位与经办人', async () => {

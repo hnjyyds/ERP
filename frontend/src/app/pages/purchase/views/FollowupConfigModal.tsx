@@ -1,6 +1,7 @@
 import { RequiredInput } from '@/shared/ui/RequiredInput'
 import { RequiredMark } from '@/shared/ui/FieldFeedback'
 import { Button, Input, Modal, Segmented } from 'antd'
+import { useCallback } from 'react'
 import { LayoutDashboard } from 'lucide-react'
 
 import { followupNodeOptions, followupSourceTypeOptions } from '@/shared/formOptions'
@@ -8,7 +9,7 @@ import { FormSelect, PanelTitle, RemoteSelect } from '@/shared/ui'
 import { fetchFollowupSourceSelectOptions, fetchPurchaseContractOptions } from '@/shared/entityOptions'
 import { t } from '@/app/appI18n'
 
-import { followupSourceTypeForNode, type FollowupTemplateFormState } from '../followupHelpers'
+import { changeSourceContract, followupSourceTypeForNode, type FollowupTemplateFormState } from '../followupHelpers'
 import type { useFollowupActions } from '../hooks/useFollowupActions'
 
 type Props = {
@@ -57,6 +58,11 @@ function FollowupTemplateNodeFields({
 }
 
 export function FollowupConfigModal({ model }: Props) {
+  const { purchase_contract_id: contractId, source_record_type: sourceType } = model.sourceEventForm
+  const fetchSources = useCallback(
+    (query: string) => fetchFollowupSourceSelectOptions(sourceType, query, contractId),
+    [sourceType, contractId],
+  )
   return (
     <Modal
       destroyOnHidden
@@ -224,12 +230,7 @@ export function FollowupConfigModal({ model }: Props) {
               placeholder={t('purchase.followup.form.contractPlaceholder')}
               required
               value={model.sourceEventForm.purchase_contract_id}
-              onChange={(contractId) =>
-                model.setSourceEventForm({
-                  ...model.sourceEventForm,
-                  purchase_contract_id: contractId,
-                })
-              }
+              onChange={(id) => model.setSourceEventForm((current) => changeSourceContract(current, id))}
             />
           </label>
           <div className="form-pair two">
@@ -279,16 +280,12 @@ export function FollowupConfigModal({ model }: Props) {
             <label htmlFor="followup-source-id">
               {t('purchase.followup.field.sourceRecord')}
               <RemoteSelect
-                key={model.sourceEventForm.source_record_type}
+                key={contractId + ':' + sourceType}
+                disabled={!contractId}
                 id="followup-source-id"
                 allowClear
                 ariaLabel={t('purchase.followup.field.sourceRecord')}
-                fetchOptions={(query) =>
-                  fetchFollowupSourceSelectOptions(
-                    model.sourceEventForm.source_record_type,
-                    query,
-                  )
-                }
+                fetchOptions={fetchSources}
                 placeholder={t('purchase.followup.form.sourceRecordPlaceholder')}
                 required
                 value={model.sourceEventForm.source_record_id}

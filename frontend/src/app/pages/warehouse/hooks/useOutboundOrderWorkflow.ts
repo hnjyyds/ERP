@@ -16,6 +16,7 @@ import { focusFormField } from '@/shared/ui/fieldValidation'
 import { canApproveAssignedRecord } from '@/app/pages/appHelpers'
 
 import {
+  canGenerateFromPlan,
   initialOutboundOrderApprovalForm,
   initialOutboundOrderForm,
   outboundOrderApprovePayload,
@@ -66,13 +67,15 @@ export function useOutboundOrderWorkflow({
     form.warehouse_id.trim() && form.warehouse_name.trim() && form.location_id.trim() && form.location_name.trim(),
   )
 
+  const activePlans = outboundPlans.filter(canGenerateFromPlan)
+  const canGenerate = locationReady && activePlans.some((plan) => plan.id === form.plan_id)
+
   const canApproveSelectedOrder = Boolean(
     selectedOrder && canApproveAssignedRecord(currentUser, selectedOrder.reviewer_id, APPROVE_PERMISSION),
   )
 
   useEffect(() => {
     if (!selectedOrder) return
-    setForm(outboundOrderToForm(selectedOrder))
     setApprovalForm((current) => ({
       ...current,
       reviewer_name: selectedOrder.reviewer_name ?? '',
@@ -81,27 +84,20 @@ export function useOutboundOrderWorkflow({
     setReviewerId(selectedOrder.reviewer_id ?? '')
   }, [selectedOrder?.id, selectedOrder?.status])
 
-  useEffect(() => {
-    if (selectedOrder) return
-    const firstPlan = outboundPlans[0]
-    if (!firstPlan) return
-    setForm((current) => outboundOrderFormForPlan(firstPlan, current))
-  }, [outboundPlans, selectedOrder])
-
   function handleOutboundOrderPlanChange(planId: string) {
-    const plan = outboundPlans.find((item) => item.id === planId)
-    setForm((current) =>
-      plan ? outboundOrderFormForPlan(plan, current) : { ...current, plan_id: planId },
-    )
+    const plan = activePlans.find((item) => item.id === planId)
+    setForm((current) => plan ? outboundOrderFormForPlan(plan, current) : initialOutboundOrderForm())
   }
 
   function openOutboundOrderModal() {
     setOperatorValidationShown(false)
+    const firstPlan = activePlans[0]
+    const reuseOrder = selectedOrder && activePlans.some((plan) => plan.id === selectedOrder.plan_id)
     setForm(
-      selectedOrder
+      reuseOrder
         ? outboundOrderToForm(selectedOrder)
-        : outboundPlans[0]
-          ? outboundOrderFormForPlan(outboundPlans[0], initialOutboundOrderForm())
+        : firstPlan
+          ? outboundOrderFormForPlan(firstPlan, initialOutboundOrderForm())
           : initialOutboundOrderForm(),
     )
     setApprovalForm(
@@ -123,12 +119,12 @@ export function useOutboundOrderWorkflow({
 
   async function generateOutboundOrder(event: FormEvent<HTMLFormElement>) {
     event.preventDefault()
+    if (!canGenerate || generateSubmitting) return
     if (!form.operator_name.trim()) {
       setOperatorValidationShown(true)
       focusFormField('outbound-order-operator')
       return
     }
-    if (!form.plan_id || !locationReady) return
     setGenerateSubmitting(true)
     setMessage('')
     try {
@@ -241,7 +237,8 @@ export function useOutboundOrderWorkflow({
 
   return {
     form,
-    locationReady,
+    canGenerate,
+    hasActivePlans: activePlans.length > 0,
     setForm,
     reviewerId,
     setReviewerId,

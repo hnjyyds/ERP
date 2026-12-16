@@ -4,6 +4,22 @@
    用 :has(.entity-modal-form) 锚定这些实体表单弹窗，统一外壳、标题、
    输入框、分区与按钮风格，零 JSX 改动，不影响其它弹窗。 */
 
+/* Tab 循环滚动时为焦点轮廓留出空间。 */
+.ant-modal :focus-visible {
+  scroll-margin-block: 12px;
+}
+
+/* 贴近滚动区边缘的主按钮使用内侧焦点框，避免轮廓被裁切。 */
+.workflow-modal-content .record-form > .ant-btn-primary:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: -5px;
+}
+
+.workflow-modal-content .checkbox-line input[type="checkbox"]:focus-visible {
+  outline: 2px solid var(--ui-primary);
+  outline-offset: 2px;
+}
+
 /* 弹窗入场动画 */
 @keyframes modalFadeIn {
   from { opacity: 0; transform: scale(0.96) translateY(8px); }

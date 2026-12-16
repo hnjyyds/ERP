@@ -147,16 +147,21 @@ export function followupTemplateToForm(
   }
 }
 
+export function changeSourceContract(
+  current: FollowupSourceEventFormState,
+  contractId: string,
+): FollowupSourceEventFormState {
+  if (current.purchase_contract_id === contractId) return current
+  return { ...current, purchase_contract_id: contractId, source_record_id: '', source_summary: '' }
+}
+
 export function followupSourceEventFormForPlan(
   plan: PurchaseFollowPlan,
   current: FollowupSourceEventFormState,
 ): FollowupSourceEventFormState {
   const firstPending = plan.nodes.find((node) => node.status !== 'completed')
   if (!firstPending) {
-    return {
-      ...current,
-      purchase_contract_id: plan.purchase_contract_id,
-    }
+    return changeSourceContract(current, plan.purchase_contract_id)
   }
   return {
     purchase_contract_id: plan.purchase_contract_id,

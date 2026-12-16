@@ -19,6 +19,8 @@ import {
   listSuppliers,
   listAssignableUsers,
 } from '@/api'
+import { t } from '@/app/appI18n'
+import { qualityResultOptions, qualityTaskStatusOptions } from '@/shared/formOptions'
 import type { RemoteSelectOption } from '@/shared/ui'
 
 /** 供应商搜索选项：提交 UUID，编号与名称均可命中。 */
@@ -233,20 +235,25 @@ export async function fetchLocationSelectOptions(query: string, warehouseId?: st
 export async function fetchFollowupSourceSelectOptions(
   sourceType: string,
   query: string,
+  contractId: string,
 ): Promise<RemoteSelectOption[]> {
+  if (!contractId) return []
   const q = query.trim() || undefined
+  const filters = { q, limit: 20, purchase_contract_id: contractId }
   if (sourceType === 'quality_inspection') {
-    const result = await listQualityInspections({ q, limit: 20 })
-    return result.items.map((inspection) => ({
-      value: inspection.id,
-      label: inspection.code,
-      description: [inspection.supplier_name, inspection.result || inspection.status]
-        .filter(Boolean)
-        .join(' · '),
-    }))
+    const result = await listQualityInspections(filters)
+    return result.items.map((inspection) => {
+      const option = qualityResultOptions.find((item) => item.value === inspection.result)
+        ?? qualityTaskStatusOptions.find((item) => item.value === inspection.status)
+      return {
+        value: inspection.id,
+        label: inspection.code,
+        description: [inspection.supplier_name, option && t(option.labelKey)].filter(Boolean).join(' · '),
+      }
+    })
   }
   if (sourceType === 'inventory_inbound') {
-    const result = await listInboundOrders({ q, limit: 20 })
+    const result = await listInboundOrders(filters)
     return result.items.map((order) => ({
       value: order.id,
       label: order.code,
@@ -262,10 +269,11 @@ export async function fetchFollowupSourceSelectOptions(
     }))
   }
   if (sourceType === 'sample_followup_event') {
-    const result = await listSampleRecords({ q, limit: 20 })
+    const result = await listSampleRecords(filters)
     const options: RemoteSelectOption[] = []
     for (const record of result.items) {
       for (const event of record.followup_events ?? []) {
+        if (event.purchase_contract_id !== contractId) continue
         options.push({
           value: event.id,
           label: `${record.code} · ${event.node_label}`,

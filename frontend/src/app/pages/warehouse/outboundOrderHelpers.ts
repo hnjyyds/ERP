@@ -14,6 +14,10 @@ import {
 import { t } from '@/app/appI18n'
 import { todayInputValue } from '@/app/pages/appHelpers'
 
+export function canGenerateFromPlan(plan: OutboundPlan): boolean {
+  return plan.status === 'planned' || plan.status === 'scheduled'
+}
+
 export function outboundPlanStatusLabel(value: string): string {
   const option = outboundPlanStatusOptions.find((item) => item.value === value)
   return option ? t(option.labelKey) : value
@@ -79,9 +83,9 @@ export function initialOutboundOrderForm(): OutboundOrderFormState {
     plan_id: '',
     outbound_mode: 'formal',
     outbound_at: todayInputValue(),
-    warehouse_id: 'wh-ningbo',
+    warehouse_id: '',
     warehouse_name: '',
-    location_id: 'loc-fg-01',
+    location_id: '',
     location_name: '',
     operator_name: '',
     exception_reason: '',
@@ -104,9 +108,9 @@ export function outboundOrderFormForPlan(
     ...current,
     plan_id: plan.id,
     outbound_at: plan.planned_date,
-    warehouse_id: plan.warehouse_id ?? 'wh-ningbo',
+    warehouse_id: plan.warehouse_id ?? '',
     warehouse_name: plan.warehouse_name ?? '',
-    location_id: plan.location_id ?? 'loc-fg-01',
+    location_id: plan.location_id ?? '',
     location_name: plan.location_name ?? '',
     operator_name: plan.operator_name ?? '',
   }

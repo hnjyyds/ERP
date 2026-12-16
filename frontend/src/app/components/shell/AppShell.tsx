@@ -1,4 +1,4 @@
-import type { ComponentProps } from 'react'
+import type { ComponentProps, FocusEvent } from 'react'
 
 import type { AuthSession, Dashboard, MenuItem } from '@/api'
 import { dashboardPath } from '@/app/routes'
@@ -26,6 +26,16 @@ type Props = {
   settings: ComponentProps<typeof SettingsModal>
 }
 
+// The dialog focus trap wraps Tab with preventScroll, including in nested scroll areas.
+function revealDialogFocus({ target }: FocusEvent<HTMLElement>) {
+  if (!target.closest('[role="dialog"]') || target.tabIndex < 0 || !target.matches(':focus-visible')) return
+  requestAnimationFrame(() => {
+    if (document.activeElement === target) {
+      target.scrollIntoView?.({ block: 'nearest', inline: 'nearest', behavior: 'instant' })
+    }
+  })
+}
+
 export function AppShell({
   activePath,
   session,
@@ -45,6 +55,7 @@ export function AppShell({
   return (
     <>
       <main
+        onFocusCapture={revealDialogFocus}
         className={activePath === dashboardPath ? 'react-shell react-shell-home' : 'react-shell'}
       >
         <AppSidebar
