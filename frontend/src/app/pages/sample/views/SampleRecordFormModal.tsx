@@ -1,4 +1,5 @@
-import { ValidatedInput } from '@/shared/ui/RequiredInput'
+import { RequiredMark } from '@/shared/ui/FieldFeedback'
+import { RequiredInput } from '@/shared/ui/RequiredInput'
 import { Input, Modal } from 'antd'
 import { useEffect, useRef, type FormEvent } from 'react'
 
@@ -140,8 +141,8 @@ export function SampleRecordFormModal({
           </FormSelect>
         </label>
         <label>
-          {t('sample.record.field.receivedQuantity')}
-          <ValidatedInput
+          <span>{t('sample.record.field.receivedQuantity')}<RequiredMark /></span>
+          <RequiredInput
             type="number"
             min="0.01"
             step="0.01"
@@ -309,7 +310,9 @@ export function SampleRecordFormModal({
             className="secondary-inline"
             disabled={submitting}
             type="button"
-            onClick={onImport}
+            onClick={(event) => {
+              if (event.currentTarget.form?.reportValidity()) onImport()
+            }}
           >
             {t('sample.record.action.importFromForm')}
           </button>

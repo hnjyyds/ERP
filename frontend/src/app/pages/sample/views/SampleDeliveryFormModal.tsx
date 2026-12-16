@@ -1,4 +1,5 @@
-import { ValidatedInput } from '@/shared/ui/RequiredInput'
+import { RequiredMark } from '@/shared/ui/FieldFeedback'
+import { RequiredInput } from '@/shared/ui/RequiredInput'
 import { Input, Modal } from 'antd'
 import type { FormEvent } from 'react'
 import { useState } from 'react'
@@ -276,8 +277,8 @@ export function SampleDeliveryFormModal({
         </div>
         <div className="form-pair two">
           <label>
-            {t('sample.delivery.field.quantity')}
-            <ValidatedInput
+            <span>{t('sample.delivery.field.quantity')}<RequiredMark /></span>
+            <RequiredInput
               type="number"
               min="0.0001"
               step="0.0001"
@@ -374,20 +375,9 @@ export function SampleDeliveryFormModal({
           <button className="secondary-inline" type="button" onClick={onClose}>
             {t('sample.delivery.action.cancel')}
           </button>
-          {mode === 'edit' ? (
-            <button
-              className="inline-submit"
-              disabled={submitting}
-              type="button"
-              onClick={onSaveDraft}
-            >
-              {t('sample.delivery.action.saveDraft')}
-            </button>
-          ) : (
-            <button className="inline-submit" disabled={submitting} type="submit">
-              {t('sample.delivery.action.create')}
-            </button>
-          )}
+          <button className="inline-submit" disabled={submitting} type="submit">
+            {t(mode === 'edit' ? 'sample.delivery.action.saveDraft' : 'sample.delivery.action.create')}
+          </button>
         </div>
       </form>
     </Modal>

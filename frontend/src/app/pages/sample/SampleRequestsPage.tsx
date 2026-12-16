@@ -1,3 +1,4 @@
+import { RequiredMark } from '@/shared/ui/FieldFeedback'
 import { ValidatedInput } from '@/shared/ui/RequiredInput'
 import { detailListUrl, listDetailUrl } from '@/shared/listDetailNavigation'
 import { fetchCustomerSelectOptions, resolveCustomerSelectOption } from '@/shared/entityOptions'
@@ -90,6 +91,7 @@ export function SampleRequestsPage({ currentUser, detailId, onNavigate }: Props)
     close: closeRequestModal,
     runSubmit: runRequestSubmit,
   } = useFormModal(initialSampleRequestForm)
+  const hasLine = Boolean(form.line_product_name.trim())
   const [progressForm, setProgressForm] = useState<SampleProgressFormState>(() =>
     initialSampleProgressForm(),
   )
@@ -797,8 +799,10 @@ export function SampleRequestsPage({ currentUser, detailId, onNavigate }: Props)
               />
             </label>
             <label>
-              {t('sample.request.field.lineQuantity')}
+              <span>{t('sample.request.field.lineQuantity')}{hasLine && <RequiredMark />}</span>
               <ValidatedInput
+                key={hasLine ? 'line' : 'empty'}
+                required={hasLine}
                 type="number"
                 min="0.01"
                 step="0.01"

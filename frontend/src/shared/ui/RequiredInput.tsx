@@ -27,8 +27,17 @@ export function ValidatedInput({
         aria-invalid={error ? true : props['aria-invalid']}
         aria-describedby={describedBy || undefined}
         onInvalid={(event) => {
-          setError(event.currentTarget.validationMessage)
+          const input = event.currentTarget
+          setError(input.validationMessage)
           onInvalid?.(event)
+          // Keep the browser's validation guard, but don't cover the inline quantity error.
+          if (input.type === 'number' && input.required && !event.defaultPrevented) {
+            event.preventDefault()
+            if (!input.form || input.form.querySelector(':invalid') === input) {
+              input.focus({ preventScroll: true })
+              input.scrollIntoView?.({ block: 'center', inline: 'nearest' })
+            }
+          }
         }}
         onChange={(event) => {
           if (error) setError(event.currentTarget.validationMessage)

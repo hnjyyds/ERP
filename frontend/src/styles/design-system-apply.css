@@ -394,6 +394,11 @@ body section[class*="-page"] .inline-filters .filter-actions .ant-btn {
   min-height: var(--ui-control-height);
 }
 
+/* 横向滚动条会截获末行按钮底部的点击，在行外为它留出空间。 */
+body .ant-table-content:has(.ant-table-row:last-child button) {
+  padding-bottom: 8px;
+}
+
 /* 手机端操作组等宽单行：查询/导出/新增不再按内容宽度阶梯式换行。 */
 @media (max-width: 768px) {
   body section[class*="-page"] .inline-filters .filter-actions {
