@@ -93,6 +93,8 @@ import {
   updateQualityInspection,
   type QualityInspection,
 } from '@/api'
+import { getRuntimeSettings, setRuntimeSettings } from '@/app/pages/helpers/runtimeSettings'
+import { QualityInspectionDetailPanel } from '@/app/pages/quality/views/QualityInspectionDetailPanel'
 import { MyQualityTasksPage } from '@/app/pages/quality/MyQualityTasksPage'
 
 describe('MyQualityTasksPage', () => {
@@ -330,6 +332,66 @@ describe('MyQualityTasksPage', () => {
 
     expect(await screen.findByText('请修正 1 项查验信息')).toBeTruthy()
     expect(updateQualityInspection).not.toHaveBeenCalled()
+  })
+
+  it('审计记录按账号时区展示 UTC 时间，排期保留原时间', () => {
+    const settings = getRuntimeSettings()
+    const inspection: QualityInspection = {
+      ...pendingTask,
+      status: 'pending',
+      events: ['2026-12-16T16:30:00', '2026-12-16T16:30:00Z', '2026-12-17T00:30:00+08:00'].map(
+        (created_at, index) => ({
+          id: String(index), inspection_id: pendingTask.id, event_type: 'created',
+          from_status: null, to_status: 'pending', notes: null, actor_user_id: 'user-qc',
+          actor_user_name: '演示 QC 专员', created_at,
+        }),
+      ),
+    }
+    const panel = () => (
+      <QualityInspectionDetailPanel
+        inspection={inspection}
+        eligibility={null}
+        onBack={vi.fn()}
+        onReinspection={vi.fn()}
+        onResolveIssue={vi.fn()}
+      />
+    )
+    try {
+      setRuntimeSettings({ language: 'zh-CN', timeZone: 'Asia/Shanghai' })
+      const { rerender } = render(panel())
+      expect(screen.getAllByText('2026-12-17 00:30')).toHaveLength(3)
+      expect(screen.getByText('2026/08/20 09:30')).toBeInTheDocument()
+      setRuntimeSettings({ language: 'zh-CN', timeZone: 'UTC' })
+      rerender(panel())
+      expect(screen.getAllByText('2026-12-16 16:30')).toHaveLength(3)
+    } finally {
+      setRuntimeSettings(settings)
+    }
+  })
+
+  it('调整排期按顺序聚焦空字段，移焦保留错误，补填解除', async () => {
+    const user = userEvent.setup()
+    render(<MyQualityTasksPage currentUser={currentUser} />)
+    await user.click(await screen.findByRole('button', { name: '调整排期' }))
+    const when = screen.getByLabelText(/新排期时间/)
+    const reason = screen.getByRole('textbox', { name: /调整原因/ })
+    const save = screen.getByRole('button', { name: '保存排期' })
+    fireEvent.change(when, { target: { value: '' } })
+    await user.type(reason, '  ')
+    await user.click(save)
+    await waitFor(() => expect(when).toHaveFocus())
+    expect(when).toHaveAttribute('aria-invalid', 'true')
+    fireEvent.change(when, { target: { value: '2026-09-01T10:00' } })
+    expect(when).toHaveAttribute('aria-invalid', 'false')
+    await user.click(save)
+    await waitFor(() => expect(reason).toHaveFocus())
+    await user.tab()
+    expect(reason).toHaveAccessibleDescription('请填写调整排期原因')
+    expect(reason).toHaveAttribute('aria-invalid', 'true')
+    await user.type(reason, '验收')
+    expect(reason).toHaveAttribute('aria-invalid', 'false')
+    expect(reason).not.toHaveAttribute('aria-describedby')
+    expect(rescheduleQualityInspection).not.toHaveBeenCalled()
   })
 
   it('调整排期提交新的排期时间与原因', async () => {

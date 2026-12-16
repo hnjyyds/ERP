@@ -11,6 +11,7 @@ import {
 } from '@/api'
 import { showError, showWarningDialog } from '@/shared/errors'
 import { t } from '@/app/appI18n'
+import { focusFormField } from '@/shared/ui/fieldValidation'
 
 import {
   basePayload,
@@ -40,6 +41,16 @@ export function useQualityTaskWorkflow({ reloadTasks, upsertTask }: Params) {
   const [actionMode, setActionMode] = useState<'reschedule' | 'cancel' | null>(null)
   const [actionReason, setActionReason] = useState('')
   const [actionSchedule, setActionSchedule] = useState('')
+  const [actionValidationShown, setActionValidationShown] = useState(false)
+  const scheduleMissing = actionMode === 'reschedule' && !actionSchedule
+  const scheduleError = actionValidationShown && scheduleMissing
+    ? t('common.fieldRequired', { field: t('quality.task.field.newSchedule') })
+    : undefined
+  const reasonError = actionValidationShown && !actionReason.trim()
+    ? t(actionMode === 'cancel'
+        ? 'quality.task.message.cancelReasonRequired'
+        : 'quality.task.message.rescheduleReasonRequired')
+    : undefined
   const [uploadingEvidence, setUploadingEvidence] = useState(false)
 
   async function startTask(task: QualityInspection) {
@@ -217,6 +228,7 @@ export function useQualityTaskWorkflow({ reloadTasks, upsertTask }: Params) {
   }
 
   function openTaskAction(task: QualityInspection, mode: 'reschedule' | 'cancel') {
+    setActionValidationShown(false)
     setActionTask(task)
     setActionMode(mode)
     setActionReason('')
@@ -230,12 +242,10 @@ export function useQualityTaskWorkflow({ reloadTasks, upsertTask }: Params) {
 
   async function submitTaskAction(event: FormEvent<HTMLFormElement>) {
     event.preventDefault()
-    if (!actionTask || !actionMode || !actionReason.trim()) {
-      showWarningDialog(
-        actionMode === 'cancel'
-          ? t('quality.task.message.cancelReasonRequired')
-          : t('quality.task.message.rescheduleReasonRequired'),
-      )
+    if (!actionTask || !actionMode || submittingId === actionTask.id) return
+    setActionValidationShown(true)
+    if (scheduleMissing || !actionReason.trim()) {
+      focusFormField(scheduleMissing ? 'quality-action-schedule' : 'quality-action-reason')
       return
     }
     setSubmittingId(actionTask.id)
@@ -277,6 +287,8 @@ export function useQualityTaskWorkflow({ reloadTasks, upsertTask }: Params) {
     actionTask,
     actionMode,
     actionReason,
+    reasonError,
+    scheduleError,
     setActionReason,
     actionSchedule,
     setActionSchedule,

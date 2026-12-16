@@ -114,7 +114,7 @@
 
 .dashboard-detail-list dt,
 .dashboard-detail-note span {
-  color: #BFC2CC;
+  color: var(--ui-text-secondary);
   font-size: var(--dash-type-meta, 0.875rem);
   font-weight: var(--dash-weight-meta, 660);
 }

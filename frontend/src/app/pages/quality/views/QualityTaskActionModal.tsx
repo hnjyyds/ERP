@@ -1,6 +1,8 @@
 import { Alert, Button, Input, Modal } from 'antd'
 
 import { t } from '@/app/appI18n'
+import { FieldFeedback } from '@/shared/ui/FieldFeedback'
+import { invalidFieldProps } from '@/shared/ui/fieldValidation'
 
 import type { useQualityTaskWorkflow } from '../hooks/useQualityTaskWorkflow'
 import { RequiredLabel } from './QualityTaskFormFields'
@@ -27,7 +29,7 @@ export function QualityTaskActionModal({ workflow }: Props) {
       onCancel={workflow.closeTaskAction}
     >
       {actionTask && actionMode ? (
-        <form className="record-form" onSubmit={workflow.submitTaskAction}>
+        <form className="record-form" noValidate onSubmit={workflow.submitTaskAction}>
           <Alert
             showIcon
             title={`${actionTask.code} / ${actionTask.purchase_contract_no}`}
@@ -37,12 +39,13 @@ export function QualityTaskActionModal({ workflow }: Props) {
             <label htmlFor="quality-action-schedule">
               <RequiredLabel>{t('quality.task.field.newSchedule')}</RequiredLabel>
               <Input
-                id="quality-action-schedule"
+                {...invalidFieldProps('quality-action-schedule', workflow.scheduleError)}
                 required
                 type="datetime-local"
                 value={workflow.actionSchedule}
                 onChange={(event) => workflow.setActionSchedule(event.target.value)}
               />
+              <FieldFeedback id="quality-action-schedule" error={workflow.scheduleError} />
             </label>
           ) : null}
           <label htmlFor="quality-action-reason">
@@ -52,12 +55,13 @@ export function QualityTaskActionModal({ workflow }: Props) {
                 : t('quality.task.field.rescheduleReason')}
             </RequiredLabel>
             <Input.TextArea
-              id="quality-action-reason"
+              {...invalidFieldProps('quality-action-reason', workflow.reasonError)}
               required
               rows={3}
               value={workflow.actionReason}
               onChange={(event) => workflow.setActionReason(event.target.value)}
             />
+            <FieldFeedback id="quality-action-reason" error={workflow.reasonError} />
           </label>
           <Button
             danger={actionMode === 'cancel'}

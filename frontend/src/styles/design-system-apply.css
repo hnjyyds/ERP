@@ -780,6 +780,7 @@ body .record-form.entity-modal-form .ant-input[aria-invalid='true'] {
   border-color: var(--ui-danger) !important;
 }
 
+body .record-form textarea.ant-input[aria-invalid='true']:focus,
 body .record-form.entity-modal-form input:not([type="checkbox"]):not([type="radio"]):not(.ant-select-input)[aria-invalid='true']:focus,
 body .record-form.entity-modal-form .ant-input[aria-invalid='true']:focus {
   border-color: var(--ui-danger) !important;
@@ -2087,6 +2088,7 @@ body .ant-pagination .ant-pagination-item-active:hover a {
 /* Match the filled/disabled states in Ant Design's own selectors. */
 body .masterdata-entity-page .ant-tag.ant-tag-filled.ant-tag-gold:not(.ant-tag-disabled),
 body .finance-page .ant-tag.ant-tag-filled.ant-tag-gold:not(.ant-tag-disabled),
+body .quality-inspection-page .ant-tag.ant-tag-filled.ant-tag-warning:not(.ant-tag-disabled),
 body .finance-page .ant-tag.ant-tag-filled.ant-tag-warning:not(.ant-tag-disabled) {
   color: #874d00;
 }

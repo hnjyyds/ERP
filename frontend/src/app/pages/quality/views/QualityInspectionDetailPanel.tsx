@@ -11,7 +11,7 @@ import {
 import type { QualityInspection, QualityInspectionInboundEligibility } from '@/api'
 import { PanelTitle } from '@/shared/ui'
 import { t } from '@/app/appI18n'
-import { formatDate, nullableText } from '@/app/pages/appHelpers'
+import { formatDate, formatDateTime, nullableText } from '@/app/pages/appHelpers'
 
 import {
   formatScheduledAt,
@@ -303,7 +303,7 @@ export function QualityInspectionDetailPanel({
             <tbody>
               {(inspection.events ?? []).map((event) => (
                 <tr key={event.id}>
-                  <td>{formatScheduledAt(event.created_at)}</td>
+                  <td>{formatDateTime(event.created_at)}</td>
                   <td>{qualityEventLabel(event.event_type)}</td>
                   <td>{event.actor_user_name}</td>
                   <td>{event.notes || t('common.notSet')}</td>

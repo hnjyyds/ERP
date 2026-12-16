@@ -1,3 +1,4 @@
+import { restoreModalFocus } from '@/shared/ui/restoreModalFocus'
 import { RequiredInput } from '@/shared/ui/RequiredInput'
 import { RequiredMark } from '@/shared/ui/FieldFeedback'
 import { Button, Descriptions, Input, Modal, Table } from 'antd'
@@ -29,6 +30,7 @@ type Props = {
 }
 
 export function SettlementView({ model, shell }: Props) {
+  const createTrigger = useRef<HTMLButtonElement | null>(null)
   const shipmentCache = useRef(new Map<string, ShipmentPlan>())
   const fetchShipmentOptions = useMemo(
     () => async (query: string) => {
@@ -156,7 +158,10 @@ export function SettlementView({ model, shell }: Props) {
               <Button
                 type="primary"
                 icon={<Plus size={16} />}
-                onClick={() => setSettlementModalOpen(true)}
+                onClick={(event) => {
+                  createTrigger.current = event.currentTarget instanceof HTMLButtonElement ? event.currentTarget : null
+                  setSettlementModalOpen(true)
+                }}
               >
                 {t('finance.settlement.action.createSettlement')}
               </Button>
@@ -286,6 +291,7 @@ export function SettlementView({ model, shell }: Props) {
             destroyOnHidden
             centered
             footer={null}
+            afterClose={() => restoreModalFocus(createTrigger.current)}
             open={settlementModalOpen}
             title={t('finance.settlement.modal.lockTitle')}
             width={640}
@@ -629,6 +635,7 @@ export function SettlementView({ model, shell }: Props) {
               ]}
               dataSource={profitCalculations}
               expandable={{
+                columnWidth: 64,
                 expandedRowRender: (record) => (
                   <Table<ProfitCostItem>
                     scroll={{ x: 900 }}

@@ -71,6 +71,27 @@
     justify-content: center;
   }
 
+  /* 将展开按钮热区和内部加减号分开定尺寸。 */
+  .finance-profit-calculation-panel .ant-table-wrapper .ant-table-row-expand-icon {
+    width: 44px;
+    height: 44px;
+    transform: none;
+    vertical-align: middle;
+  }
+
+  .finance-profit-calculation-panel .ant-table-wrapper .ant-table-row-expand-icon::before,
+  .finance-profit-calculation-panel .ant-table-wrapper .ant-table-row-expand-icon::after {
+    inset: 0;
+    margin: auto;
+    width: 12px;
+    height: 2px;
+  }
+
+  .finance-profit-calculation-panel .ant-table-wrapper .ant-table-row-expand-icon::after {
+    width: 2px;
+    height: 12px;
+  }
+
   body .ant-table-wrapper .ant-btn {
     height: auto;
     min-height: 44px;
