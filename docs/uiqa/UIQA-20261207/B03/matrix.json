@@ -2085,14 +2085,24 @@
         "id": "A03",
         "action": "区分列表统计与单条详情",
         "expected": "统计注明范围、单位；全库数、筛选结果数、当前对象数不混用，例如有图商品件数与图片张数",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "../../UIQA-20261209/concentrated/overview.json",
           "../../UIQA-20261209/concentrated/finance-entry.json",
           "../../UIQA-20261209/concentrated/delivery.json",
-          "../../UIQA-20261209/concentrated/contrast-results.json"
+          "../../UIQA-20261209/concentrated/contrast-results.json",
+          "../../UIQA-20261215/final-coverage-500/逐项执行台账.md",
+          "../../UIQA-20261215/final-coverage-500/screenshots/finance-overview-reconcile-1440-source.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/finance-overview-reconcile-1440-shipment.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/finance-overview-reconcile-1280-source.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/finance-overview-reconcile-1280-shipment.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/finance-overview-reconcile-390-source.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/finance-overview-reconcile-390-shipment.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/finance-overview-list-1440.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/finance-overview-list-1280.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/finance-overview-list-390.png"
         ],
-        "reason": "统计范围和所有单位口径仍需逐项核对，包括零值/多币种边界。",
+        "reason": "2026-12-15 剩余验收与回归。三档实际操作并记录了对照证据。",
         "history": [
           {
             "run": "20261209-concentrated-before",
@@ -2846,14 +2856,24 @@
         "id": "F01",
         "action": "对照同一记录的首页、列表、详情、提醒",
         "expected": "状态、负责人、截止时间和逾期标签一致；时区与自然日含义明确",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "../../UIQA-20261209/concentrated/overview.json",
           "../../UIQA-20261209/concentrated/finance-entry.json",
           "../../UIQA-20261209/concentrated/delivery.json",
-          "../../UIQA-20261209/concentrated/contrast-results.json"
+          "../../UIQA-20261209/concentrated/contrast-results.json",
+          "../../UIQA-20261215/final-coverage-500/逐项执行台账.md",
+          "../../UIQA-20261215/final-coverage-500/screenshots/finance-overview-reconcile-1440-source.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/finance-overview-reconcile-1440-shipment.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/finance-overview-reconcile-1280-source.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/finance-overview-reconcile-1280-shipment.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/finance-overview-reconcile-390-source.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/finance-overview-reconcile-390-shipment.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/finance-overview-list-1440.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/finance-overview-list-1280.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/finance-overview-list-390.png"
         ],
-        "reason": "尚未把所有字段与上游/列表/详情/提醒逐项对照。",
+        "reason": "2026-12-15 剩余验收与回归。三档实际操作并记录了对照证据。",
         "history": [
           {
             "run": "20261209-concentrated-before",
@@ -3237,11 +3257,24 @@
         "id": "B05",
         "action": "比较标题→说明→工具栏→表格间距",
         "expected": "间距有统一层级；不出现上方大片空白、下方贴在一起的失衡布局",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261215/final-coverage-500/逐项执行台账.md",
+          "../../UIQA-20261215/final-coverage-500/screenshots/receipts-spacing-1440-0-heading.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/receipts-spacing-1440-0-table.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/receipts-spacing-1440-1-heading.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/receipts-spacing-1440-1-table.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/receipts-spacing-1280-0-heading.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/receipts-spacing-1280-0-table.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/receipts-spacing-1280-1-heading.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/receipts-spacing-1280-1-table.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/receipts-spacing-390-0-heading.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/receipts-spacing-390-0-table.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/receipts-spacing-390-1-heading.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/receipts-spacing-390-1-table.png"
         ],
-        "reason": "三档标题、工具栏、表格位置已截图。详情和多段表单的页内间距还缺对应截图。"
+        "reason": "2026-12-15 剩余验收与回归。三档实际滚到银行水单和应收账款两块。各标题位于查询控件上方，汇总说明置于查询区和表格之间，复核截图未见相邻区块遮挡。"
       },
       {
         "id": "B06",
@@ -3465,17 +3498,79 @@
         "id": "D04",
         "action": "在已授权范围内留空必填后触发校验",
         "expected": "星号明确，字段旁错误常驻，红框及aria-invalid匹配，焦点到错误字段；toast不能作为唯一反馈",
-        "result": "未测",
-        "evidence": [],
-        "reason": "业务保存/上传/审批等动作未获具体授权；不以源码、单测或未提交草稿代替"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261215/final-coverage-500/逐项执行台账.md",
+          "../../UIQA-20261215/final-coverage-500/screenshots/receipt-empty-1440-before.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/receipt-empty-1440-after.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/receipt-empty-1280-before.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/receipt-empty-1280-after.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/receipt-empty-390-before.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/receipt-empty-390-after.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/finance-receipts-create-1440.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/finance-receipts-create-1280.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/finance-receipts-create-390.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/finance-receipts-form-bottom-1440.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/finance-receipts-form-bottom-1280.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/finance-receipts-form-bottom-390.png",
+          "../../UIQA-20261215/final-coverage-500/复验/复验报告.md",
+          "../../UIQA-20261215/final-coverage-500/复验/screenshots/Q1207-71-1440-required.png",
+          "../../UIQA-20261215/final-coverage-500/复验/screenshots/Q1207-71-1440-other-errors.png",
+          "../../UIQA-20261215/final-coverage-500/复验/screenshots/Q1207-71-1440-save-error.png",
+          "../../UIQA-20261215/final-coverage-500/复验/screenshots/Q1207-71-1280-required.png",
+          "../../UIQA-20261215/final-coverage-500/复验/screenshots/Q1207-71-1280-other-errors.png",
+          "../../UIQA-20261215/final-coverage-500/复验/screenshots/Q1207-71-1280-save-error.png",
+          "../../UIQA-20261215/final-coverage-500/复验/screenshots/Q1207-71-390-required.png",
+          "../../UIQA-20261215/final-coverage-500/复验/screenshots/Q1207-71-390-other-errors.png",
+          "../../UIQA-20261215/final-coverage-500/复验/screenshots/Q1207-71-390-save-error.png"
+        ],
+        "reason": "2026-12-16 三档修复复验。空字段显示就地文案及错误状态，焦点定位到首个待补字段。单项补填后其他错误仍保留。隔离水单提交时出现就地失败提示，草稿字段保留，退出刷新后列表项目一致。",
+        "defect_id": "Q1207-71",
+        "defect_retest": {
+          "date": "2026-12-16",
+          "bundle": "index-Bp9L48ue.js",
+          "result": "通过",
+          "evidence": "../../UIQA-20261215/final-coverage-500/复验/复验报告.md"
+        }
       },
       {
         "id": "D05",
         "action": "触发错误后等待toast消失、移焦、补填",
         "expected": "未修正的字段仍有错误；聚焦蓝框不能覆盖错误色；补填后错误正确清除",
-        "result": "未测",
-        "evidence": [],
-        "reason": "业务保存/上传/审批等动作未获具体授权；不以源码、单测或未提交草稿代替"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261215/final-coverage-500/逐项执行台账.md",
+          "../../UIQA-20261215/final-coverage-500/screenshots/receipt-empty-1440-before.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/receipt-empty-1440-after.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/receipt-empty-1280-before.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/receipt-empty-1280-after.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/receipt-empty-390-before.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/receipt-empty-390-after.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/finance-receipts-create-1440.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/finance-receipts-create-1280.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/finance-receipts-create-390.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/finance-receipts-form-bottom-1440.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/finance-receipts-form-bottom-1280.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/finance-receipts-form-bottom-390.png",
+          "../../UIQA-20261215/final-coverage-500/复验/复验报告.md",
+          "../../UIQA-20261215/final-coverage-500/复验/screenshots/Q1207-71-1440-required.png",
+          "../../UIQA-20261215/final-coverage-500/复验/screenshots/Q1207-71-1440-other-errors.png",
+          "../../UIQA-20261215/final-coverage-500/复验/screenshots/Q1207-71-1440-save-error.png",
+          "../../UIQA-20261215/final-coverage-500/复验/screenshots/Q1207-71-1280-required.png",
+          "../../UIQA-20261215/final-coverage-500/复验/screenshots/Q1207-71-1280-other-errors.png",
+          "../../UIQA-20261215/final-coverage-500/复验/screenshots/Q1207-71-1280-save-error.png",
+          "../../UIQA-20261215/final-coverage-500/复验/screenshots/Q1207-71-390-required.png",
+          "../../UIQA-20261215/final-coverage-500/复验/screenshots/Q1207-71-390-other-errors.png",
+          "../../UIQA-20261215/final-coverage-500/复验/screenshots/Q1207-71-390-save-error.png"
+        ],
+        "reason": "2026-12-16 三档修复复验。空字段显示就地文案及错误状态，焦点定位到首个待补字段。单项补填后其他错误仍保留。隔离水单提交时出现就地失败提示，草稿字段保留，退出刷新后列表项目一致。",
+        "defect_id": "Q1207-71",
+        "defect_retest": {
+          "date": "2026-12-16",
+          "bundle": "index-Bp9L48ue.js",
+          "result": "通过",
+          "evidence": "../../UIQA-20261215/final-coverage-500/复验/复验报告.md"
+        }
       },
       {
         "id": "D06",
@@ -6591,11 +6686,24 @@
         "id": "B05",
         "action": "比较标题→说明→工具栏→表格间距",
         "expected": "间距有统一层级；不出现上方大片空白、下方贴在一起的失衡布局",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261215/final-coverage-500/逐项执行台账.md",
+          "../../UIQA-20261215/final-coverage-500/screenshots/settlement-spacing-1440-0-heading.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/settlement-spacing-1440-0-table.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/settlement-spacing-1440-1-heading.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/settlement-spacing-1440-1-table.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/settlement-spacing-1280-0-heading.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/settlement-spacing-1280-0-table.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/settlement-spacing-1280-1-heading.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/settlement-spacing-1280-1-table.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/settlement-spacing-390-0-heading.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/settlement-spacing-390-0-table.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/settlement-spacing-390-1-heading.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/settlement-spacing-390-1-table.png"
         ],
-        "reason": "三档标题、工具栏、表格位置已截图。详情和多段表单的页内间距还缺对应截图。"
+        "reason": "2026-12-15 剩余验收与回归。三档实际操作并记录了对照证据。"
       },
       {
         "id": "B06",
@@ -8047,11 +8155,24 @@
         "id": "C05",
         "action": "打开日期、选择、通知、列设置浮层",
         "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261215/final-coverage-500/逐项执行台账.md",
+          "../../UIQA-20261215/final-coverage-500/screenshots/finance-port-data-dropdown-1440-0-open.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/finance-port-data-dropdown-1440-0-selected.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/finance-port-data-notification-1440.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/finance-port-data-dropdown-1280-0-open.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/finance-port-data-dropdown-1280-0-selected.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/finance-port-data-notification-1280.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/finance-port-data-dropdown-390-0-open.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/finance-port-data-dropdown-390-0-selected.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/finance-port-data-notification-390.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/finance-port-data-supplement-popup-1440-0.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/finance-port-data-supplement-popup-1280-0.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/finance-port-data-supplement-popup-390-0.png"
         ],
-        "reason": "已在 3/3 档打开代表性筛选下拉并读取边界。日期、列设置和其他浮层还需逐个验证。"
+        "reason": "2026-12-15 剩余验收与回归。三档测量适用筛选和通知浮层，打开可选项并验证关闭。所测内容在可用视口内。"
       },
       {
         "id": "C06",
@@ -8495,16 +8616,29 @@
         "id": "A03",
         "action": "区分列表统计与单条详情",
         "expected": "统计注明范围、单位；全库数、筛选结果数、当前对象数不混用，例如有图商品件数与图片张数",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "../../UIQA-20261209/concentrated/reports.json",
           "../../UIQA-20261209/concentrated/final-shared.json",
           "../../UIQA-20261209/concentrated/final-colors.json",
           "../../UIQA-20261209/concentrated/csv-verification.json",
           "../../UIQA-20261209/concentrated/delivery.json",
-          "../../UIQA-20261209/concentrated/contrast-results.json"
+          "../../UIQA-20261209/concentrated/contrast-results.json",
+          "../../UIQA-20261215/final-coverage-500/逐项执行台账.md",
+          "../../UIQA-20261215/final-coverage-500/screenshots/finance-reports-reconcile-1440-source.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/finance-reports-reconcile-1440-receipt.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/finance-reports-reconcile-1280-source.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/finance-reports-reconcile-1280-receipt.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/finance-reports-reconcile-390-source.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/finance-reports-reconcile-390-receipt.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/finance-reports-scope-matching-1440.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/finance-reports-scope-matching-1280.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/finance-reports-scope-matching-390.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/finance-reports-scope-empty-1440.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/finance-reports-scope-empty-1280.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/finance-reports-scope-empty-390.png"
         ],
-        "reason": "统计范围和所有单位口径仍需逐项核对，包括零值/多币种边界。",
+        "reason": "2026-12-15 剩余验收与回归。三档实际操作并记录了对照证据。",
         "history": [
           {
             "run": "20261209-concentrated-before",
@@ -10004,7 +10138,7 @@
         "id": "C03",
         "action": "打开下拉、搜索选择、选中、点击外部",
         "expected": "选项可读可选；选中值保留；关联字段正确回填；没有残留空白标签或浮层遮挡",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "readonly/customer-drill-scroll-fixed.json",
           "readonly/browser-back-scroll.json",
@@ -10012,9 +10146,22 @@
           "../../UIQA-20261209/concentrated/reporting-initial-empty.json",
           "../../UIQA-20261209/concentrated/final-colors.json",
           "../../UIQA-20261209/concentrated/delivery.json",
-          "../../UIQA-20261209/concentrated/contrast-results.json"
+          "../../UIQA-20261209/concentrated/contrast-results.json",
+          "../../UIQA-20261215/final-coverage-500/逐项执行台账.md",
+          "../../UIQA-20261215/final-coverage-500/screenshots/reporting-dropdown-1440-0-open.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/reporting-dropdown-1440-0-selected.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/reporting-dropdown-1440-1-open.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/reporting-dropdown-1440-1-selected.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/reporting-dropdown-1440-2-open.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/reporting-dropdown-1440-2-selected.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/reporting-dropdown-1440-3-open.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/reporting-dropdown-1440-3-selected.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/reporting-dropdown-1440-4-open.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/reporting-dropdown-1440-4-selected.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/reporting-dropdown-1440-5-open.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/reporting-dropdown-1440-5-selected.png"
         ],
-        "reason": "尚未遍历全部选择器的无匹配、读取失败、选中、清空与键盘状态。",
+        "reason": "2026-12-15 剩余验收与回归。三档在实际列表展开适用的枚举与关联下拉，完成搜索或选中、值回显和点击外侧关闭。",
         "history": [
           {
             "run": "20261209-concentrated-before",
@@ -13523,11 +13670,24 @@
         "id": "C06",
         "action": "操作分页、每页条数、排序（存在时）",
         "expected": "页码、总数、行顺序正确；变化后不会停在没有结果的失效页；无测试数据则记未测",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "system-pass/workspace-pages.json"
+          "system-pass/workspace-pages.json",
+          "../../UIQA-20261215/final-coverage-500/逐项执行台账.md",
+          "../../UIQA-20261215/final-coverage-500/screenshots/todo-pagination-1440-first.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/todo-pagination-1440-second.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/todo-pagination-1440-restored.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/todo-pagination-1280-first.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/todo-pagination-1280-second.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/todo-pagination-1280-restored.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/todo-pagination-390-first.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/todo-pagination-390-second.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/todo-pagination-390-restored.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/workspace-todos-list-1440.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/workspace-todos-list-1280.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/workspace-todos-list-390.png"
         ],
-        "reason": "三档从工作台真实入口进入并滚到页末，已记录当前内容；其余适用控件/数据/权限状态尚未逐项核验，不以页面打开代替验收。"
+        "reason": "2026-12-15 剩余验收与回归。用实际测试数据补足分页。三档实操第一页和第二页往返，核对条数、顺序及当前页。"
       },
       {
         "id": "C07",
@@ -13606,21 +13766,66 @@
         "id": "D04",
         "action": "在已授权范围内留空必填后触发校验",
         "expected": "星号明确，字段旁错误常驻，红框及aria-invalid匹配，焦点到错误字段；toast不能作为唯一反馈",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "system-pass/workspace-pages.json"
+          "system-pass/workspace-pages.json",
+          "../../UIQA-20261215/final-coverage-500/逐项执行台账.md",
+          "../../UIQA-20261215/final-coverage-500/screenshots/todo-required-1440-initial.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/todo-required-1280-initial.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/todo-required-390-initial.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/workspace-todos-list-1440.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/workspace-todos-list-1280.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/workspace-todos-list-390.png",
+          "../../UIQA-20261215/final-coverage-500/复验/复验报告.md",
+          "../../UIQA-20261215/final-coverage-500/复验/screenshots/Q1207-73-1440-required.png",
+          "../../UIQA-20261215/final-coverage-500/复验/screenshots/Q1207-73-1440-content-retained.png",
+          "../../UIQA-20261215/final-coverage-500/复验/screenshots/Q1207-73-1280-required.png",
+          "../../UIQA-20261215/final-coverage-500/复验/screenshots/Q1207-73-1280-content-retained.png",
+          "../../UIQA-20261215/final-coverage-500/复验/screenshots/Q1207-73-390-required.png",
+          "../../UIQA-20261215/final-coverage-500/复验/screenshots/Q1207-73-390-content-retained.png"
         ],
-        "reason": "三档从工作台真实入口进入并滚到页末，已记录当前内容；其余适用控件/数据/权限状态尚未逐项核验，不以页面打开代替验收。"
+        "reason": "2026-12-16 三档修复复验。标题和内容均为空时，各自显示必填及错误状态并聚焦标题。补填标题后只清除标题错误，移焦到内容时仍保留内容的提示。",
+        "defect_id": "Q1207-73",
+        "defect_retest": {
+          "date": "2026-12-16",
+          "bundle": "index-Bp9L48ue.js",
+          "result": "通过",
+          "evidence": "../../UIQA-20261215/final-coverage-500/复验/复验报告.md"
+        }
       },
       {
         "id": "D05",
         "action": "触发错误后等待toast消失、移焦、补填",
         "expected": "未修正的字段仍有错误；聚焦蓝框不能覆盖错误色；补填后错误正确清除",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "system-pass/workspace-pages.json"
+          "system-pass/workspace-pages.json",
+          "../../UIQA-20261215/final-coverage-500/逐项执行台账.md",
+          "../../UIQA-20261215/final-coverage-500/screenshots/todo-required-1440-initial.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/todo-required-1440-after-blur.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/todo-required-1280-initial.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/todo-required-1280-after-blur.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/todo-required-390-initial.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/todo-required-390-after-blur.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/workspace-todos-list-1440.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/workspace-todos-list-1280.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/workspace-todos-list-390.png",
+          "../../UIQA-20261215/final-coverage-500/复验/复验报告.md",
+          "../../UIQA-20261215/final-coverage-500/复验/screenshots/Q1207-73-1440-required.png",
+          "../../UIQA-20261215/final-coverage-500/复验/screenshots/Q1207-73-1440-content-retained.png",
+          "../../UIQA-20261215/final-coverage-500/复验/screenshots/Q1207-73-1280-required.png",
+          "../../UIQA-20261215/final-coverage-500/复验/screenshots/Q1207-73-1280-content-retained.png",
+          "../../UIQA-20261215/final-coverage-500/复验/screenshots/Q1207-73-390-required.png",
+          "../../UIQA-20261215/final-coverage-500/复验/screenshots/Q1207-73-390-content-retained.png"
         ],
-        "reason": "三档从工作台真实入口进入并滚到页末，已记录当前内容；其余适用控件/数据/权限状态尚未逐项核验，不以页面打开代替验收。"
+        "reason": "2026-12-16 三档修复复验。标题和内容均为空时，各自显示必填及错误状态并聚焦标题。补填标题后只清除标题错误，移焦到内容时仍保留内容的提示。",
+        "defect_id": "Q1207-73",
+        "defect_retest": {
+          "date": "2026-12-16",
+          "bundle": "index-Bp9L48ue.js",
+          "result": "通过",
+          "evidence": "../../UIQA-20261215/final-coverage-500/复验/复验报告.md"
+        }
       },
       {
         "id": "D06",

@@ -1,0 +1,110 @@
+[
+  {
+    "defect_id": "Q1207-71",
+    "id": "D04",
+    "route": "/finance/receipts",
+    "page": "收款管理",
+    "result": "通过",
+    "reason": "空字段显示就地文案及错误状态，焦点定位到首个待补字段。单项补填后其他错误仍保留。隔离水单提交时出现就地失败提示，草稿字段保留，退出刷新后列表项目一致。",
+    "evidence": [
+      "screenshots/Q1207-71-1440-required.png",
+      "screenshots/Q1207-71-1440-other-errors.png",
+      "screenshots/Q1207-71-1440-save-error.png",
+      "screenshots/Q1207-71-1280-required.png",
+      "screenshots/Q1207-71-1280-other-errors.png",
+      "screenshots/Q1207-71-1280-save-error.png",
+      "screenshots/Q1207-71-390-required.png",
+      "screenshots/Q1207-71-390-other-errors.png",
+      "screenshots/Q1207-71-390-save-error.png"
+    ],
+    "bundle": "index-Bp9L48ue.js"
+  },
+  {
+    "defect_id": "Q1207-71",
+    "id": "D05",
+    "route": "/finance/receipts",
+    "page": "收款管理",
+    "result": "通过",
+    "reason": "空字段显示就地文案及错误状态，焦点定位到首个待补字段。单项补填后其他错误仍保留。隔离水单提交时出现就地失败提示，草稿字段保留，退出刷新后列表项目一致。",
+    "evidence": [
+      "screenshots/Q1207-71-1440-required.png",
+      "screenshots/Q1207-71-1440-other-errors.png",
+      "screenshots/Q1207-71-1440-save-error.png",
+      "screenshots/Q1207-71-1280-required.png",
+      "screenshots/Q1207-71-1280-other-errors.png",
+      "screenshots/Q1207-71-1280-save-error.png",
+      "screenshots/Q1207-71-390-required.png",
+      "screenshots/Q1207-71-390-other-errors.png",
+      "screenshots/Q1207-71-390-save-error.png"
+    ],
+    "bundle": "index-Bp9L48ue.js"
+  },
+  {
+    "defect_id": "Q1207-73",
+    "id": "D04",
+    "route": "/workspace/todos",
+    "page": "待办工作区",
+    "result": "通过",
+    "reason": "标题和内容均为空时，各自显示必填及错误状态并聚焦标题。补填标题后只清除标题错误，移焦到内容时仍保留内容的提示。",
+    "evidence": [
+      "screenshots/Q1207-73-1440-required.png",
+      "screenshots/Q1207-73-1440-content-retained.png",
+      "screenshots/Q1207-73-1280-required.png",
+      "screenshots/Q1207-73-1280-content-retained.png",
+      "screenshots/Q1207-73-390-required.png",
+      "screenshots/Q1207-73-390-content-retained.png"
+    ],
+    "bundle": "index-Bp9L48ue.js"
+  },
+  {
+    "defect_id": "Q1207-73",
+    "id": "D05",
+    "route": "/workspace/todos",
+    "page": "待办工作区",
+    "result": "通过",
+    "reason": "标题和内容均为空时，各自显示必填及错误状态并聚焦标题。补填标题后只清除标题错误，移焦到内容时仍保留内容的提示。",
+    "evidence": [
+      "screenshots/Q1207-73-1440-required.png",
+      "screenshots/Q1207-73-1440-content-retained.png",
+      "screenshots/Q1207-73-1280-required.png",
+      "screenshots/Q1207-73-1280-content-retained.png",
+      "screenshots/Q1207-73-390-required.png",
+      "screenshots/Q1207-73-390-content-retained.png"
+    ],
+    "bundle": "index-Bp9L48ue.js"
+  },
+  {
+    "defect_id": "Q1207-76",
+    "id": "C08",
+    "route": "/purchase/inquiries",
+    "page": "采购询价",
+    "result": "通过",
+    "reason": "在三档打开询价草稿，进入编辑后取消，再从列表打开已报价单据。详情页显示当前单号，已取消的编辑提示消失。",
+    "evidence": [
+      "screenshots/Q1207-76-1440-edit.png",
+      "screenshots/Q1207-76-1440-other-inquiry.png",
+      "screenshots/Q1207-76-1280-edit.png",
+      "screenshots/Q1207-76-1280-other-inquiry.png",
+      "screenshots/Q1207-76-390-edit.png",
+      "screenshots/Q1207-76-390-other-inquiry.png"
+    ],
+    "bundle": "index-Bp9L48ue.js"
+  },
+  {
+    "defect_id": "Q1207-77",
+    "id": "C01",
+    "route": "/purchase/contracts",
+    "page": "采购合同",
+    "result": "通过",
+    "reason": "在三档打开原测试采购合同并刷新，核对备注已保存。用原备注查询，每档只返回对应业务编号。",
+    "evidence": [
+      "screenshots/Q1207-77-1440-saved-remark.png",
+      "screenshots/Q1207-77-1440-filtered-list.png",
+      "screenshots/Q1207-77-1280-saved-remark.png",
+      "screenshots/Q1207-77-1280-filtered-list.png",
+      "screenshots/Q1207-77-390-saved-remark.png",
+      "screenshots/Q1207-77-390-filtered-list.png"
+    ],
+    "bundle": "index-Bp9L48ue.js"
+  }
+]

@@ -1,0 +1,85 @@
+[
+  {
+    "route": "/finance/receipts",
+    "id": "D04",
+    "result": "失败",
+    "defect_id": "Q1207-71",
+    "reason": "1440×900、1280×720、390×844。付款人和收款金额均为空，按钮仍可提交。在当前标签页阻断提交请求后，表单直接关闭，无法恢复草稿、定位空字段或补填。列表未新增记录。",
+    "shots": [
+      "screenshots/receipt-empty-1440-before.png",
+      "screenshots/receipt-empty-1440-after.png",
+      "screenshots/receipt-empty-1280-before.png",
+      "screenshots/receipt-empty-1280-after.png",
+      "screenshots/receipt-empty-390-before.png",
+      "screenshots/receipt-empty-390-after.png"
+    ]
+  },
+  {
+    "route": "/finance/receipts",
+    "id": "D05",
+    "result": "失败",
+    "defect_id": "Q1207-71",
+    "reason": "1440×900、1280×720、390×844。付款人和收款金额均为空，按钮仍可提交。在当前标签页阻断提交请求后，表单直接关闭，无法恢复草稿、定位空字段或补填。列表未新增记录。",
+    "shots": [
+      "screenshots/receipt-empty-1440-before.png",
+      "screenshots/receipt-empty-1440-after.png",
+      "screenshots/receipt-empty-1280-before.png",
+      "screenshots/receipt-empty-1280-after.png",
+      "screenshots/receipt-empty-390-before.png",
+      "screenshots/receipt-empty-390-after.png"
+    ]
+  },
+  {
+    "route": "/workspace/todos",
+    "id": "D04",
+    "result": "失败",
+    "defect_id": "Q1207-73",
+    "reason": "1440×900、1280×720、390×844。空标题和正文触发工作台全局错误，草稿对应字段没有就地文案和 aria-invalid。",
+    "shots": [
+      "screenshots/todo-required-1440-initial.png",
+      "screenshots/todo-required-1280-initial.png",
+      "screenshots/todo-required-390-initial.png"
+    ]
+  },
+  {
+    "route": "/workspace/todos",
+    "id": "D05",
+    "result": "失败",
+    "defect_id": "Q1207-73",
+    "reason": "1440×900、1280×720、390×844。空标题和正文触发工作台全局错误，草稿对应字段没有就地文案和 aria-invalid。 补填标题、换焦到仍为空的内容时，内容字段仍无就地错误。",
+    "shots": [
+      "screenshots/todo-required-1440-initial.png",
+      "screenshots/todo-required-1440-after-blur.png",
+      "screenshots/todo-required-1280-initial.png",
+      "screenshots/todo-required-1280-after-blur.png",
+      "screenshots/todo-required-390-initial.png",
+      "screenshots/todo-required-390-after-blur.png"
+    ]
+  },
+  {
+    "route": "/purchase/inquiries",
+    "id": "C08",
+    "result": "失败",
+    "defect_id": "Q1207-76",
+    "reason": "草稿 PI-PBCP2U 的明细标题和摘要未显示本单编号。切换到已报价的 PI-KTPXTU，仍显示「正在编辑采购询价 PI-PBCP2U」。",
+    "shots": [
+      "screenshots/purchase-inquiries-detail-0-1440.png",
+      "screenshots/purchase-inquiries-detail-1-1440.png"
+    ]
+  },
+  {
+    "route": "/purchase/contracts",
+    "id": "C01",
+    "result": "失败",
+    "defect_id": "Q1207-77",
+    "reason": "1440×900、1280×720、390×844。输入刚保存且已从详情回读的完整备注，列表出现无匹配。搜索框占位仍标明支持按备注搜索。",
+    "shots": [
+      "screenshots/purchase-contracts-draft-1440-refreshed.png",
+      "screenshots/purchase-contracts-draft-1440-by-remark.png",
+      "screenshots/purchase-contracts-draft-1280-refreshed.png",
+      "screenshots/purchase-contracts-draft-1280-by-remark.png",
+      "screenshots/purchase-contracts-draft-390-refreshed.png",
+      "screenshots/purchase-contracts-draft-390-by-remark.png"
+    ]
+  }
+]

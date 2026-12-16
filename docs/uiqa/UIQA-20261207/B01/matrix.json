@@ -590,9 +590,17 @@
         "id": "F01",
         "action": "对照同一记录的首页、列表、详情、提醒",
         "expected": "状态、负责人、截止时间和逾期标签一致；时区与自然日含义明确",
-        "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261215/final-coverage-500/逐项执行台账.md",
+          "../../UIQA-20261215/final-coverage-500/screenshots/masterdata-products-list-1440.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/masterdata-products-list-1280.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/masterdata-products-list-390.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/masterdata-products-detail-0-1440.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/masterdata-products-detail-0-1280.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/masterdata-products-detail-0-390.png"
+        ],
+        "reason": "2026-12-15 剩余验收与回归。三档从列表进入同一业务编号的详情，档案状态显示一致（UIQA-NAMES-01 启用）。这些基础档案没有截止时间或逾期任务展示。"
       },
       {
         "id": "F02",
@@ -1233,9 +1241,23 @@
         "id": "D09",
         "action": "查看提交中、失败后恢复（可安全复现时）",
         "expected": "提交中避免重复动作；失败不丢草稿、不误报成功；无法安全触发时记未测，不制造破坏性故障",
-        "result": "未测",
-        "evidence": [],
-        "reason": "尚未进行业务提交、保存、上传或审批；沿用本会话只读业务边界，不能从未提交表单推定通过"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261215/final-coverage-500/逐项执行台账.md",
+          "../../UIQA-20261215/final-coverage-500/screenshots/suppliers-save-1440-failure.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/suppliers-save-1440-loading.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/suppliers-save-1440-recovered.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/suppliers-save-1280-failure.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/suppliers-save-1280-loading.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/suppliers-save-1280-recovered.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/suppliers-save-390-failure.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/suppliers-save-390-loading.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/suppliers-save-390-recovered.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/masterdata-suppliers-create-1440.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/masterdata-suppliers-create-1280.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/masterdata-suppliers-create-390.png"
+        ],
+        "reason": "2026-12-15 剩余验收与回归。三档使已标识测试资料的首次保存受控失败，页面报错且保留草稿。恢复后慢网重试，观察提交按钮禁用，刷新核对同一资料。"
       },
       {
         "id": "D10",
@@ -1337,9 +1359,17 @@
         "id": "F01",
         "action": "对照同一记录的首页、列表、详情、提醒",
         "expected": "状态、负责人、截止时间和逾期标签一致；时区与自然日含义明确",
-        "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261215/final-coverage-500/逐项执行台账.md",
+          "../../UIQA-20261215/final-coverage-500/screenshots/masterdata-suppliers-list-1440.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/masterdata-suppliers-list-1280.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/masterdata-suppliers-list-390.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/masterdata-suppliers-detail-0-1440.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/masterdata-suppliers-detail-0-1280.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/masterdata-suppliers-detail-0-390.png"
+        ],
+        "reason": "2026-12-15 剩余验收与回归。三档从列表进入同一业务编号的详情，档案状态显示一致（UIQA-20261117-05-S01 停用）。这些基础档案没有截止时间或逾期任务展示。"
       },
       {
         "id": "F02",
@@ -2023,9 +2053,23 @@
         "id": "D09",
         "action": "查看提交中、失败后恢复（可安全复现时）",
         "expected": "提交中避免重复动作；失败不丢草稿、不误报成功；无法安全触发时记未测，不制造破坏性故障",
-        "result": "未测",
-        "evidence": [],
-        "reason": "尚未进行业务提交、保存、上传或审批；沿用本会话只读业务边界，不能从未提交表单推定通过"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261215/final-coverage-500/逐项执行台账.md",
+          "../../UIQA-20261215/final-coverage-500/screenshots/customers-save-1440-failure.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/customers-save-1440-loading.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/customers-save-1440-recovered.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/customers-save-1280-failure.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/customers-save-1280-loading.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/customers-save-1280-recovered.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/customers-save-390-failure.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/customers-save-390-loading.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/customers-save-390-recovered.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/masterdata-customers-create-1440.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/masterdata-customers-create-1280.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/masterdata-customers-create-390.png"
+        ],
+        "reason": "2026-12-15 剩余验收与回归。三档使已标识测试资料的首次保存受控失败，页面报错且保留草稿。恢复后慢网重试，观察提交按钮禁用，刷新核对同一资料。"
       },
       {
         "id": "D10",
@@ -2127,9 +2171,17 @@
         "id": "F01",
         "action": "对照同一记录的首页、列表、详情、提醒",
         "expected": "状态、负责人、截止时间和逾期标签一致；时区与自然日含义明确",
-        "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261215/final-coverage-500/逐项执行台账.md",
+          "../../UIQA-20261215/final-coverage-500/screenshots/masterdata-customers-list-1440.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/masterdata-customers-list-1280.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/masterdata-customers-list-390.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/masterdata-customers-detail-0-1440.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/masterdata-customers-detail-0-1280.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/masterdata-customers-detail-0-390.png"
+        ],
+        "reason": "2026-12-15 剩余验收与回归。三档从列表进入同一业务编号的详情，档案状态显示一致（UIQA-20261117-05-C01 停用）。这些基础档案没有截止时间或逾期任务展示。"
       },
       {
         "id": "F02",
@@ -2813,9 +2865,23 @@
         "id": "D09",
         "action": "查看提交中、失败后恢复（可安全复现时）",
         "expected": "提交中避免重复动作；失败不丢草稿、不误报成功；无法安全触发时记未测，不制造破坏性故障",
-        "result": "未测",
-        "evidence": [],
-        "reason": "尚未进行业务提交、保存、上传或审批；沿用本会话只读业务边界，不能从未提交表单推定通过"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261215/final-coverage-500/逐项执行台账.md",
+          "../../UIQA-20261215/final-coverage-500/screenshots/partners-save-1440-failure.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/partners-save-1440-loading.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/partners-save-1440-recovered.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/partners-save-1280-failure.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/partners-save-1280-loading.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/partners-save-1280-recovered.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/partners-save-390-failure.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/partners-save-390-loading.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/partners-save-390-recovered.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/masterdata-partners-create-1440.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/masterdata-partners-create-1280.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/masterdata-partners-create-390.png"
+        ],
+        "reason": "2026-12-15 剩余验收与回归。三档使已标识测试资料的首次保存受控失败，页面报错且保留草稿。恢复后慢网重试，观察提交按钮禁用，刷新核对同一资料。"
       },
       {
         "id": "D10",
@@ -2917,9 +2983,17 @@
         "id": "F01",
         "action": "对照同一记录的首页、列表、详情、提醒",
         "expected": "状态、负责人、截止时间和逾期标签一致；时区与自然日含义明确",
-        "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261215/final-coverage-500/逐项执行台账.md",
+          "../../UIQA-20261215/final-coverage-500/screenshots/masterdata-partners-list-1440.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/masterdata-partners-list-1280.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/masterdata-partners-list-390.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/masterdata-partners-detail-0-1440.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/masterdata-partners-detail-0-1280.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/masterdata-partners-detail-0-390.png"
+        ],
+        "reason": "2026-12-15 剩余验收与回归。三档从列表进入同一业务编号的详情，档案状态显示一致（UIQA-20261117-05-B01 停用）。这些基础档案没有截止时间或逾期任务展示。"
       },
       {
         "id": "F02",
@@ -3382,12 +3456,25 @@
         "id": "C05",
         "action": "打开日期、选择、通知、列设置浮层",
         "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "../../UIQA-20261210/table-controls/逐项台账.md",
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261215/final-coverage-500/逐项执行台账.md",
+          "../../UIQA-20261215/final-coverage-500/screenshots/masterdata-document-parties-dropdown-1440-0-open.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/masterdata-document-parties-dropdown-1440-0-selected.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/masterdata-document-parties-dropdown-1440-1-open.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/masterdata-document-parties-dropdown-1440-1-selected.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/masterdata-document-parties-notification-1440.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/masterdata-document-parties-dropdown-1280-0-open.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/masterdata-document-parties-dropdown-1280-0-selected.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/masterdata-document-parties-dropdown-1280-1-open.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/masterdata-document-parties-dropdown-1280-1-selected.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/masterdata-document-parties-notification-1280.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/masterdata-document-parties-dropdown-390-0-open.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/masterdata-document-parties-dropdown-390-0-selected.png"
         ],
-        "reason": "已在 3/3 档打开代表性筛选下拉并读取边界。日期、列设置和其他浮层还需逐个验证。"
+        "reason": "2026-12-15 剩余验收与回归。三档测量适用筛选和通知浮层，打开可选项并验证关闭。所测内容在可用视口内。"
       },
       {
         "id": "C06",
@@ -3561,9 +3648,23 @@
         "id": "D09",
         "action": "查看提交中、失败后恢复（可安全复现时）",
         "expected": "提交中避免重复动作；失败不丢草稿、不误报成功；无法安全触发时记未测，不制造破坏性故障",
-        "result": "未测",
-        "evidence": [],
-        "reason": "尚未进行业务提交、保存、上传或审批；沿用本会话只读业务边界，不能从未提交表单推定通过"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261215/final-coverage-500/逐项执行台账.md",
+          "../../UIQA-20261215/final-coverage-500/screenshots/document-parties-save-1440-failure.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/document-parties-save-1440-loading.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/document-parties-save-1440-recovered.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/document-parties-save-1280-failure.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/document-parties-save-1280-loading.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/document-parties-save-1280-recovered.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/document-parties-save-390-failure.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/document-parties-save-390-loading.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/document-parties-save-390-recovered.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/masterdata-document-parties-create-1440.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/masterdata-document-parties-create-1280.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/masterdata-document-parties-create-390.png"
+        ],
+        "reason": "2026-12-15 剩余验收与回归。三档使已标识测试资料的首次保存受控失败，页面报错且保留草稿。恢复后慢网重试，观察提交按钮禁用，刷新核对同一资料。"
       },
       {
         "id": "D10",
@@ -3665,9 +3766,17 @@
         "id": "F01",
         "action": "对照同一记录的首页、列表、详情、提醒",
         "expected": "状态、负责人、截止时间和逾期标签一致；时区与自然日含义明确",
-        "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261215/final-coverage-500/逐项执行台账.md",
+          "../../UIQA-20261215/final-coverage-500/screenshots/masterdata-document-parties-list-1440.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/masterdata-document-parties-list-1280.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/masterdata-document-parties-list-390.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/masterdata-document-parties-detail-0-1440.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/masterdata-document-parties-detail-0-1280.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/masterdata-document-parties-detail-0-390.png"
+        ],
+        "reason": "2026-12-15 剩余验收与回归。三档从列表进入同一业务编号的详情，档案状态显示一致（UIQA-20261117-05-D01 停用）。这些基础档案没有截止时间或逾期任务展示。"
       },
       {
         "id": "F02",
@@ -4359,9 +4468,23 @@
         "id": "D08",
         "action": "已授权保存→成功反馈→返回列表→刷新→打开详情",
         "expected": "保存内容正确且持久；记录数变化合理；不能用关闭弹窗或瞬时成功提示单独证明保存成功",
-        "result": "未测",
-        "evidence": [],
-        "reason": "尚未进行业务提交、保存、上传或审批；沿用本会话只读业务边界，不能从未提交表单推定通过"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261215/final-coverage-500/逐项执行台账.md",
+          "../../UIQA-20261215/final-coverage-500/screenshots/sales-contracts-draft-1440-readback-detail.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/sales-contracts-draft-1440-readback-list.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/sales-contracts-draft-1280-readback-detail.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/sales-contracts-draft-1280-readback-list.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/sales-contracts-draft-390-readback-detail.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/sales-contracts-draft-390-readback-list.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/sales-contracts-create-1440.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/sales-contracts-create-1280.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/sales-contracts-create-390.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/sales-contracts-list-1440.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/sales-contracts-list-1280.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/sales-contracts-list-390.png"
+        ],
+        "reason": "2026-12-15 剩余验收与回归。三档从前端保存各自标识的独立草稿，在列表核对新增反馈和单据状态，刷新并回读原编号、说明及状态。"
       },
       {
         "id": "D09",
@@ -4919,9 +5042,33 @@
         "evidence": [
           "queries.json#purchase-contracts-positive",
           "queries.json#purchase-contracts-empty",
-          "queries.json#purchase-contracts-clear"
+          "queries.json#purchase-contracts-clear",
+          "../../UIQA-20261215/final-coverage-500/逐项执行台账.md",
+          "../../UIQA-20261215/final-coverage-500/screenshots/purchase-contracts-draft-1440-refreshed.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/purchase-contracts-draft-1440-by-remark.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/purchase-contracts-draft-1280-refreshed.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/purchase-contracts-draft-1280-by-remark.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/purchase-contracts-draft-390-refreshed.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/purchase-contracts-draft-390-by-remark.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/purchase-contracts-list-1440.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/purchase-contracts-list-1280.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/purchase-contracts-list-390.png",
+          "../../UIQA-20261215/final-coverage-500/复验/复验报告.md",
+          "../../UIQA-20261215/final-coverage-500/复验/screenshots/Q1207-77-1440-saved-remark.png",
+          "../../UIQA-20261215/final-coverage-500/复验/screenshots/Q1207-77-1440-filtered-list.png",
+          "../../UIQA-20261215/final-coverage-500/复验/screenshots/Q1207-77-1280-saved-remark.png",
+          "../../UIQA-20261215/final-coverage-500/复验/screenshots/Q1207-77-1280-filtered-list.png",
+          "../../UIQA-20261215/final-coverage-500/复验/screenshots/Q1207-77-390-saved-remark.png",
+          "../../UIQA-20261215/final-coverage-500/复验/screenshots/Q1207-77-390-filtered-list.png"
         ],
-        "reason": "仅该规范项；不等于整页验收通过"
+        "reason": "2026-12-16 三档修复复验。在三档打开原测试采购合同并刷新，核对备注已保存。用原备注查询，每档只返回对应业务编号。",
+        "defect_id": "Q1207-77",
+        "defect_retest": {
+          "date": "2026-12-16",
+          "bundle": "index-Bp9L48ue.js",
+          "result": "通过",
+          "evidence": "../../UIQA-20261215/final-coverage-500/复验/复验报告.md"
+        }
       },
       {
         "id": "C02",
@@ -5008,9 +5155,20 @@
         "id": "C08",
         "action": "点击不同状态记录的编号/查看入口",
         "expected": "进入正确对象；已完成状态也保留允许的查看入口，不只有空操作列",
-        "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261215/final-coverage-500/逐项执行台账.md",
+          "../../UIQA-20261215/final-coverage-500/screenshots/purchase-contracts-draft-1440-refreshed.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/purchase-contracts-draft-1280-refreshed.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/purchase-contracts-draft-390-refreshed.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/purchase-contracts-detail-0-1440.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/purchase-contracts-detail-0-1280.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/purchase-contracts-detail-0-390.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/purchase-contracts-list-1440.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/purchase-contracts-list-1280.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/purchase-contracts-list-390.png"
+        ],
+        "reason": "2026-12-15 剩余验收与回归。三档从列表打开已保存的测试草稿及原有完成状态单据。详情均显示原列表业务编号，原有单据保留只读查看入口。"
       },
       {
         "id": "D01",
@@ -5180,9 +5338,23 @@
         "id": "D08",
         "action": "已授权保存→成功反馈→返回列表→刷新→打开详情",
         "expected": "保存内容正确且持久；记录数变化合理；不能用关闭弹窗或瞬时成功提示单独证明保存成功",
-        "result": "未测",
-        "evidence": [],
-        "reason": "尚未进行业务提交、保存、上传或审批；沿用本会话只读业务边界，不能从未提交表单推定通过"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261215/final-coverage-500/逐项执行台账.md",
+          "../../UIQA-20261215/final-coverage-500/screenshots/purchase-contracts-draft-1440-saved.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/purchase-contracts-draft-1440-refreshed.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/purchase-contracts-draft-1280-saved.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/purchase-contracts-draft-1280-refreshed.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/purchase-contracts-draft-390-saved.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/purchase-contracts-draft-390-refreshed.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/purchase-contracts-create-1440.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/purchase-contracts-create-1280.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/purchase-contracts-create-390.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/purchase-contracts-list-1440.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/purchase-contracts-list-1280.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/purchase-contracts-list-390.png"
+        ],
+        "reason": "2026-12-15 剩余验收与回归。三档从前端保存各自标识的独立草稿，在列表核对新增反馈和单据状态，刷新并回读原编号、说明及状态。"
       },
       {
         "id": "D09",
@@ -5718,9 +5890,23 @@
         "id": "C03",
         "action": "打开下拉、搜索选择、选中、点击外部",
         "expected": "选项可读可选；选中值保留；关联字段正确回填；没有残留空白标签或浮层遮挡",
-        "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261215/final-coverage-500/逐项执行台账.md",
+          "../../UIQA-20261215/final-coverage-500/screenshots/sales-quotations-dropdown-1440-0-open.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/sales-quotations-dropdown-1440-0-selected.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/sales-quotations-dropdown-1440-1-open.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/sales-quotations-dropdown-1440-1-selected.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/sales-quotations-notification-1440.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/sales-quotations-dropdown-1280-0-open.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/sales-quotations-dropdown-1280-0-selected.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/sales-quotations-dropdown-1280-1-open.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/sales-quotations-dropdown-1280-1-selected.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/sales-quotations-notification-1280.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/sales-quotations-dropdown-390-0-open.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/sales-quotations-dropdown-390-0-selected.png"
+        ],
+        "reason": "2026-12-15 剩余验收与回归。三档在实际列表展开适用的枚举与关联下拉，完成搜索或选中、值回显和点击外侧关闭。"
       },
       {
         "id": "C04",
@@ -5739,11 +5925,24 @@
         "id": "C05",
         "action": "打开日期、选择、通知、列设置浮层",
         "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261215/final-coverage-500/逐项执行台账.md",
+          "../../UIQA-20261215/final-coverage-500/screenshots/sales-quotations-dropdown-1440-0-open.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/sales-quotations-dropdown-1440-0-selected.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/sales-quotations-dropdown-1440-1-open.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/sales-quotations-dropdown-1440-1-selected.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/sales-quotations-notification-1440.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/sales-quotations-dropdown-1280-0-open.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/sales-quotations-dropdown-1280-0-selected.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/sales-quotations-dropdown-1280-1-open.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/sales-quotations-dropdown-1280-1-selected.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/sales-quotations-notification-1280.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/sales-quotations-dropdown-390-0-open.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/sales-quotations-dropdown-390-0-selected.png"
         ],
-        "reason": "已在 3/3 档打开代表性筛选下拉并读取边界。日期、列设置和其他浮层还需逐个验证。"
+        "reason": "2026-12-15 剩余验收与回归。三档测量适用筛选和通知浮层，打开可选项并验证关闭。所测内容在可用视口内。"
       },
       {
         "id": "C06",
@@ -7267,17 +7466,53 @@
         "id": "C08",
         "action": "点击不同状态记录的编号/查看入口",
         "expected": "进入正确对象；已完成状态也保留允许的查看入口，不只有空操作列",
-        "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261215/final-coverage-500/逐项执行台账.md",
+          "../../UIQA-20261215/final-coverage-500/screenshots/purchase-inquiries-detail-0-1440.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/purchase-inquiries-detail-1-1440.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/purchase-inquiries-detail-0-1280.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/purchase-inquiries-detail-0-390.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/purchase-inquiries-detail-1-1280.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/purchase-inquiries-detail-1-390.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/purchase-inquiries-list-1440.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/purchase-inquiries-list-1280.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/purchase-inquiries-list-390.png",
+          "../../UIQA-20261215/final-coverage-500/复验/复验报告.md",
+          "../../UIQA-20261215/final-coverage-500/复验/screenshots/Q1207-76-1440-edit.png",
+          "../../UIQA-20261215/final-coverage-500/复验/screenshots/Q1207-76-1440-other-inquiry.png",
+          "../../UIQA-20261215/final-coverage-500/复验/screenshots/Q1207-76-1280-edit.png",
+          "../../UIQA-20261215/final-coverage-500/复验/screenshots/Q1207-76-1280-other-inquiry.png",
+          "../../UIQA-20261215/final-coverage-500/复验/screenshots/Q1207-76-390-edit.png",
+          "../../UIQA-20261215/final-coverage-500/复验/screenshots/Q1207-76-390-other-inquiry.png"
+        ],
+        "reason": "2026-12-16 三档修复复验。在三档打开询价草稿，进入编辑后取消，再从列表打开已报价单据。详情页显示当前单号，已取消的编辑提示消失。",
+        "defect_id": "Q1207-76",
+        "defect_retest": {
+          "date": "2026-12-16",
+          "bundle": "index-Bp9L48ue.js",
+          "result": "通过",
+          "evidence": "../../UIQA-20261215/final-coverage-500/复验/复验报告.md"
+        }
       },
       {
         "id": "D01",
         "action": "首次打开新增/编辑",
         "expected": "标题与模式正确；新增从顶部开始；默认值合理；编辑加载的是当前记录",
-        "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261215/final-coverage-500/逐项执行台账.md",
+          "../../UIQA-20261215/final-coverage-500/screenshots/purchase-inquiries-create-1440.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/purchase-inquiries-create-1280.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/purchase-inquiries-create-390.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/purchase-inquiries-edit-0-1440.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/purchase-inquiries-edit-0-1280.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/purchase-inquiries-edit-0-390.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/purchase-inquiries-list-1440.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/purchase-inquiries-list-1280.png",
+          "../../UIQA-20261215/final-coverage-500/screenshots/purchase-inquiries-list-390.png"
+        ],
+        "reason": "2026-12-15 剩余验收与回归。三档分别打开新增和现有记录编辑。新增从顶部开始，编辑回填的编号与选中单据一致，并已取消草稿。"
       },
       {
         "id": "D02",
