@@ -478,6 +478,7 @@ class PurchaseContractRepository:
                     PurchaseContract.code.ilike(pattern),
                     PurchaseContract.supplier_name.ilike(pattern),
                     PurchaseContract.payment_terms.ilike(pattern),
+                    PurchaseContract.remarks.ilike(pattern),
                     line_exists,
                 )
             )

@@ -153,7 +153,7 @@ export function usePurchaseInquiryWorkflow({
   function loadSelectedInquiryForEdit() {
     if (!selectedInquiry) return
     setEditingInquiryId(selectedInquiry.id)
-    setMessage(t('purchase.inquiry.message.editing', { code: selectedInquiry.code }))
+    setMessage('')
     openInquiryModal(purchaseInquiryToForm(selectedInquiry))
   }
 

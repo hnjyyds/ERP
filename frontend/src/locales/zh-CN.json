@@ -297,6 +297,8 @@
     "selectAssignees": "选择指派人",
     "todoCreated": "待办已创建",
     "todoRequired": "请填写待办标题和内容",
+    "todoTitleRequired": "请填写待办标题",
+    "todoContentRequired": "请填写待办内容",
     "createdAt": "创建时间",
     "scheduleDetail": "日程详情",
     "deleteSchedule": "删除日程",
@@ -2741,6 +2743,13 @@
         "allocationRemark": "分摊备注",
         "userPlaceholder": "按姓名或账号检索业务员",
         "contractPlaceholder": "按合同号或客户检索"
+      },
+      "validation": {
+        "receivedDateRequired": "请选择收款日期",
+        "payerRequired": "请填写付款人",
+        "amountPositive": "请填写大于 0 的收款金额",
+        "currencyRequired": "请填写币种",
+        "bankAccountRequired": "请填写收款银行账号"
       },
       "tag": {
         "overAllocated": "超额分摊"

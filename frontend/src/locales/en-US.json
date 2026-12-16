@@ -297,6 +297,8 @@
     "selectAssignees": "Select assignees",
     "todoCreated": "Task created",
     "todoRequired": "Enter a task title and content",
+    "todoTitleRequired": "Enter a to-do title",
+    "todoContentRequired": "Enter the to-do content",
     "createdAt": "Created at",
     "scheduleDetail": "Event detail",
     "deleteSchedule": "Delete event",
@@ -2741,6 +2743,13 @@
         "allocationRemark": "Allocation Remarks",
         "userPlaceholder": "Search by name or username",
         "contractPlaceholder": "Search by contract number or customer"
+      },
+      "validation": {
+        "receivedDateRequired": "Choose a receipt date",
+        "payerRequired": "Enter the payer",
+        "amountPositive": "Enter a receipt amount greater than zero",
+        "currencyRequired": "Enter the currency",
+        "bankAccountRequired": "Enter the receiving bank account"
       },
       "tag": {
         "overAllocated": "Over-allocated"

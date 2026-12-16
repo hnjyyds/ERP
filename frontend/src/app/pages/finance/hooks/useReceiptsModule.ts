@@ -9,13 +9,15 @@ import {
   type BankReceipt,
   type ReceivableItem,
 } from '@/api'
-import { showError } from '@/shared/errors'
+import { resolveErrorMessage, showError } from '@/shared/errors'
+import { focusFormField } from '@/shared/ui/fieldValidation'
 import { parsePageParam, useUrlQuery } from '@/shared/useUrlQuery'
 import { useTablePagination } from '@/shared/useTablePagination'
 import { useFormModal } from '@/shared/useFormModal'
 import {
   ReceiptClaimFormState,
   ReceiptAllocationFormState,
+  type BankReceiptFormState,
   initialBankReceiptForm,
   initialReceiptClaimForm,
   initialReceiptAllocationForm,
@@ -30,6 +32,21 @@ import type { FinanceModuleEnv } from '@/app/pages/finance/financePageTypes'
 type ReceiptFilters = { q: string; status: string; customer: string }
 
 type ReceivableFilters = { q: string; contract: string; invoice: string }
+
+function receiptFieldErrors(form: BankReceiptFormState) {
+  const amount = form.amount.trim()
+  const numericAmount = Number(amount)
+  const positiveDecimal = /^[+-]?(?:\d+(?:\.\d*)?|\.\d+)(?:e[+-]?\d+)?$/i.test(amount)
+    && Number.isFinite(numericAmount) && numericAmount > 0
+
+  return {
+    received_at: form.received_at ? undefined : t('finance.receipt.validation.receivedDateRequired'),
+    payer_name: form.payer_name.trim() ? undefined : t('finance.receipt.validation.payerRequired'),
+    amount: positiveDecimal ? undefined : t('finance.receipt.validation.amountPositive'),
+    currency: form.currency.trim() ? undefined : t('finance.receipt.validation.currencyRequired'),
+    bank_account: form.bank_account.trim() ? undefined : t('finance.receipt.validation.bankAccountRequired'),
+  }
+}
 
 function receiptFiltersFromParams(params: URLSearchParams): ReceiptFilters {
   return {
@@ -100,6 +117,10 @@ export function useReceiptsModule(env: FinanceModuleEnv) {
   const [selectedReceiptId, setSelectedReceiptId] = useState<string | null>(null)
 
   const receiptModal = useFormModal(initialBankReceiptForm)
+  const [receiptValidationShown, setReceiptValidationShown] = useState(false)
+  const [receiptSaveError, setReceiptSaveError] = useState('')
+  const receiptErrors: Partial<ReturnType<typeof receiptFieldErrors>> =
+    receiptValidationShown ? receiptFieldErrors(receiptModal.form) : {}
 
   const [claimForm, setClaimForm] = useState<ReceiptClaimFormState>(() => initialReceiptClaimForm())
 
@@ -200,13 +221,21 @@ export function useReceiptsModule(env: FinanceModuleEnv) {
 
   async function submitReceipt(event: FormEvent<HTMLFormElement>) {
     event.preventDefault()
+    if (receiptModal.submitting) return
     setMessage('')
     setError('')
+    setReceiptSaveError('')
+    const firstError = Object.entries(receiptFieldErrors(receiptModal.form)).find(([, error]) => error)
+    if (firstError) {
+      setReceiptValidationShown(true)
+      focusFormField(`receipt-${firstError[0]}`)
+      return
+    }
     const created = await receiptModal.runSubmit(async () => {
       const saved = await createBankReceipt(bankReceiptPayload(receiptModal.form))
       setMessage(t('finance.receipt.message.receiptCreated', { code: saved.receipt_no }))
       await loadReceipts(saved.id, 1, receiptsPager.pageSize)
-    }, (caught) => showError(caught, t('finance.receipt.message.receiptCreateFailed')))
+    }, (caught) => setReceiptSaveError(resolveErrorMessage(caught, t('finance.receipt.message.receiptCreateFailed'))))
     if (created) receiptModal.close()
   }
 
@@ -360,8 +389,10 @@ export function useReceiptsModule(env: FinanceModuleEnv) {
     receivablesTotal: receivablesPager.total,
     totalReceivableAmount,
     receiptCustomerFilter: receiptFilters.customer,
+    receiptErrors,
     receiptForm: receiptModal.form,
     receiptModalOpen: receiptModal.open,
+    receiptSaveError,
     receiptSearch: receiptFilters.q,
     receiptStatusFilter: receiptFilters.status,
     receipts,
@@ -379,8 +410,13 @@ export function useReceiptsModule(env: FinanceModuleEnv) {
     setReceiptCustomerFilter: (value: string) =>
       setReceiptFilters((current) => ({ ...current, customer: value })),
     setReceiptForm: receiptModal.setForm,
-    setReceiptModalOpen: (open: boolean) =>
-      open ? receiptModal.openWith() : receiptModal.close(),
+    setReceiptModalOpen: (open: boolean) => {
+      if (receiptModal.submitting) return
+      setReceiptSaveError('')
+      setReceiptValidationShown(false)
+      if (open) receiptModal.openWith()
+      else receiptModal.close()
+    },
     setReceiptSearch: (value: string) =>
       setReceiptFilters((current) => ({ ...current, q: value })),
     setReceiptStatusFilter: (value: string) =>

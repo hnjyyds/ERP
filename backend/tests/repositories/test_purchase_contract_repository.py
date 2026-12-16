@@ -81,6 +81,14 @@ async def test_purchase_contract_repository_records_lines_sources_and_reminders(
             supplier_id="supplier-pack-a",
             owner_user_ids=None,
         )
+        by_remarks, remarks_total = await repository.list_contracts(
+            q="出口合同生成采购",
+            approval_status="draft",
+            supplier_id="supplier-pack-a",
+            owner_user_ids=None,
+        )
+        assert remarks_total == 1
+        assert [item.id for item in by_remarks] == [contract.id]
         lines = await repository.list_lines(contract.id)
         sources = await repository.list_source_links(contract.id)
         reminders = await repository.list_reminders(contract.id)

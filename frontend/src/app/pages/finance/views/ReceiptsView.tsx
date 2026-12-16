@@ -1,4 +1,4 @@
-import { Button, Input, Modal, Table, Tag } from 'antd'
+import { Alert, Button, Input, Modal, Table, Tag } from 'antd'
 import { ArrowLeft, Plus, Search, CheckCircle2, Save, ShieldCheck } from 'lucide-react'
 import { useCallback, useRef } from 'react'
 
@@ -6,6 +6,8 @@ import { listCustomers, type BankReceipt, type ReceivableItem } from '@/api'
 import { FormSelect, PanelTitle, RemoteSelect } from '@/shared/ui'
 import type { RemoteSelectOption } from '@/shared/ui/RemoteSelect'
 import { ListEmptyState, ListRefreshError } from '@/shared/ui/ListEmptyState'
+import { FieldFeedback, RequiredMark } from '@/shared/ui/FieldFeedback'
+import { invalidFieldProps } from '@/shared/ui/fieldValidation'
 import {
   fetchCustomerSelectOptions,
   fetchExportContractSelectOptions,
@@ -52,8 +54,10 @@ export function ReceiptsView({ model, shell }: Props) {
     receivablesPagination,
     receivablesTotal,
     receiptCustomerFilter,
+    receiptErrors,
     receiptForm,
     receiptModalOpen,
+    receiptSaveError,
     receiptSearch,
     receiptStatusFilter,
     receipts,
@@ -285,19 +289,15 @@ export function ReceiptsView({ model, shell }: Props) {
         {!detailId ? (
           <Modal
             centered
+            closable={!submittingReceipt}
             footer={null}
             open={receiptModalOpen}
             title={t('finance.receipt.modal.registerReceiptTitle')}
             width={720}
             onCancel={() => setReceiptModalOpen(false)}
           >
-            <form
-              className="record-form"
-              onSubmit={(e) => {
-                submitReceipt(e)
-                setReceiptModalOpen(false)
-              }}
-            >
+            <form className="record-form" onSubmit={submitReceipt}>
+              {receiptSaveError ? <Alert type="error" title={receiptSaveError} showIcon /> : null}
               <div className="form-pair two">
                 <label>
                   {t('finance.receipt.field.receiptNo')}
@@ -308,25 +308,31 @@ export function ReceiptsView({ model, shell }: Props) {
                   />
                 </label>
                 <label>
-                  {t('finance.receipt.field.receivedDate')}
+                  <span>{t('finance.receipt.field.receivedDate')}<RequiredMark /></span>
                   <Input
+                    {...invalidFieldProps('receipt-received_at', receiptErrors.received_at)}
+                    aria-required="true"
                     type="date"
                     value={receiptForm.received_at}
                     onChange={(event) =>
                       setReceiptForm({ ...receiptForm, received_at: event.target.value })
                     }
                   />
+                  <FieldFeedback id="receipt-received_at" error={receiptErrors.received_at} />
                 </label>
               </div>
               <label>
-                {t('finance.receipt.field.payerName')}
+                <span>{t('finance.receipt.field.payerName')}<RequiredMark /></span>
                 <Input
+                  {...invalidFieldProps('receipt-payer_name', receiptErrors.payer_name)}
+                  aria-required="true"
                   value={receiptForm.payer_name}
                   onChange={(event) => {
                     payerFromCustomer.current = false
                     setReceiptForm({ ...receiptForm, payer_name: event.target.value })
                   }}
                 />
+                <FieldFeedback id="receipt-payer_name" error={receiptErrors.payer_name} />
               </label>
               <div className="form-pair two">
                 <label>
@@ -350,22 +356,29 @@ export function ReceiptsView({ model, shell }: Props) {
               </div>
               <div className="form-pair three">
                 <label>
-                  {t('finance.receipt.field.receiptAmount')}
+                  <span>{t('finance.receipt.field.receiptAmount')}<RequiredMark /></span>
                   <Input
+                    {...invalidFieldProps('receipt-amount', receiptErrors.amount)}
+                    aria-required="true"
+                    inputMode="decimal"
                     value={receiptForm.amount}
                     onChange={(event) =>
                       setReceiptForm({ ...receiptForm, amount: event.target.value })
                     }
                   />
+                  <FieldFeedback id="receipt-amount" error={receiptErrors.amount} />
                 </label>
                 <label>
-                  {t('finance.field.currency')}
+                  <span>{t('finance.field.currency')}<RequiredMark /></span>
                   <Input
+                    {...invalidFieldProps('receipt-currency', receiptErrors.currency)}
+                    aria-required="true"
                     value={receiptForm.currency}
                     onChange={(event) =>
                       setReceiptForm({ ...receiptForm, currency: event.target.value })
                     }
                   />
+                  <FieldFeedback id="receipt-currency" error={receiptErrors.currency} />
                 </label>
                 <label>
                   {t('finance.receipt.field.receiptType')}
@@ -384,13 +397,16 @@ export function ReceiptsView({ model, shell }: Props) {
                 </label>
               </div>
               <label>
-                {t('finance.receipt.field.bankAccount')}
+                <span>{t('finance.receipt.field.bankAccount')}<RequiredMark /></span>
                 <Input
+                  {...invalidFieldProps('receipt-bank_account', receiptErrors.bank_account)}
+                  aria-required="true"
                   value={receiptForm.bank_account}
                   onChange={(event) =>
                     setReceiptForm({ ...receiptForm, bank_account: event.target.value })
                   }
                 />
+                <FieldFeedback id="receipt-bank_account" error={receiptErrors.bank_account} />
               </label>
               <label>
                 {t('finance.receipt.field.referenceNo')}
@@ -414,6 +430,7 @@ export function ReceiptsView({ model, shell }: Props) {
               <div className="modal-actions">
                 <button
                   className="secondary-inline"
+                  disabled={submittingReceipt}
                   type="button"
                   onClick={() => setReceiptModalOpen(false)}
                 >

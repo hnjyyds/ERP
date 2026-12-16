@@ -24,7 +24,10 @@ export function PurchaseInquiryDetailPanel({ model, workflow, onBack }: Props) {
   return (
     <section className="workspace-panel detail-panel product-detail-panel">
       <div className="panel-heading toolbar-heading">
-        <PanelTitle icon={<LayoutDashboard size={18} />} title={t('purchase.inquiry.detail.title')} />
+        <PanelTitle
+          icon={<LayoutDashboard size={18} />}
+          title={[t('purchase.inquiry.detail.title'), selectedInquiry?.code].filter(Boolean).join(' ')}
+        />
         <Button icon={<ArrowLeft size={16} />} onClick={onBack}>
           {t('purchase.inquiry.action.backToList')}
         </Button>

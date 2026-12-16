@@ -85,6 +85,9 @@ export function DashboardPage({
   const [todoForm, setTodoForm] = useState<DashboardTodoFormState>(() =>
     initialDashboardTodoForm(currentUser),
   )
+  const [todoValidationShown, setTodoValidationShown] = useState(false)
+  const todoTitleError = todoValidationShown && !todoForm.title.trim() ? t('dashboard.todoTitleRequired') : undefined
+  const todoContentError = todoValidationShown && !todoForm.content.trim() ? t('dashboard.todoContentRequired') : undefined
   const [assignableUsers, setAssignableUsers] = useState<AssignableUser[]>([])
   const [loadingAssignees, setLoadingAssignees] = useState(false)
   const [assigneesLoadError, setAssigneesLoadError] = useState(false)
@@ -200,6 +203,8 @@ export function DashboardPage({
 
   function openTodoModal() {
     setTodoForm(initialDashboardTodoForm(currentUser))
+    setTodoValidationShown(false)
+    setActionError('')
     setAssigneePickerOpen(false)
     setCreateModal('todo')
   }
@@ -297,7 +302,8 @@ export function DashboardPage({
       due_at: todoForm.due_at ? dateTimeLocalToIso(todoForm.due_at) : null,
     }
     if (!payload.title || !payload.content) {
-      setActionError(t('dashboard.todoRequired'))
+      setTodoValidationShown(true)
+      focusFormField(payload.title ? 'dashboard-todo-content' : 'dashboard-todo-title')
       return
     }
     if (!payload.assignee_user_ids.length) {
@@ -460,21 +466,31 @@ export function DashboardPage({
       >
         <form className="dashboard-form modal-dashboard-form todo-compose-form" onSubmit={submitTodo}>
           <section className="todo-composer" aria-label={t('dashboard.addTodo')}>
-            <input
-              aria-label={t('dashboard.title')}
-              className="todo-composer-title"
-              placeholder={t('dashboard.title')}
-              value={todoForm.title}
-              onChange={(event) => setTodoForm({ ...todoForm, title: event.target.value })}
-            />
-            <textarea
-              aria-label={t('dashboard.content')}
-              className="todo-composer-body"
-              placeholder={t('dashboard.content')}
-              rows={8}
-              value={todoForm.content}
-              onChange={(event) => setTodoForm({ ...todoForm, content: event.target.value })}
-            />
+            <label className="todo-composer-field">
+              <span>{t('dashboard.title')}<RequiredMark /></span>
+              <input
+                {...invalidFieldProps('dashboard-todo-title', todoTitleError)}
+                aria-required="true"
+                aria-label={t('dashboard.title')}
+                className="todo-composer-title"
+                value={todoForm.title}
+                onChange={(event) => setTodoForm({ ...todoForm, title: event.target.value })}
+              />
+              <FieldFeedback id="dashboard-todo-title" error={todoTitleError} />
+            </label>
+            <label className="todo-composer-field">
+              <span>{t('dashboard.content')}<RequiredMark /></span>
+              <textarea
+                {...invalidFieldProps('dashboard-todo-content', todoContentError)}
+                aria-required="true"
+                aria-label={t('dashboard.content')}
+                className="todo-composer-body"
+                rows={8}
+                value={todoForm.content}
+                onChange={(event) => setTodoForm({ ...todoForm, content: event.target.value })}
+              />
+              <FieldFeedback id="dashboard-todo-content" error={todoContentError} />
+            </label>
             <label>
               <span>{t('dashboard.dueAtOptional')}</span>
               <input
