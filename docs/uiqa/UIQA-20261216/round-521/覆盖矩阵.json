@@ -1,0 +1,5002 @@
+[
+  {
+    "route": "/masterdata/products",
+    "id": "A01",
+    "page": "商品资料",
+    "batch": "B01",
+    "scope": "导航复核",
+    "previous": "通过",
+    "action": "从菜单进入页面、返回列表、刷新详情",
+    "expected": "标题、选中菜单、URL、内容对应；没有跳错页、空白页或无故丢失当前对象"
+  },
+  {
+    "route": "/masterdata/products",
+    "id": "A05",
+    "page": "商品资料",
+    "batch": "B01",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "比较有数据、未建档、筛选无结果、加载失败",
+    "expected": "文案准确区分原因；分别提供创建、清空条件、重试等适当入口，不一律显示暂无数据"
+  },
+  {
+    "route": "/masterdata/products",
+    "id": "B06",
+    "page": "商品资料",
+    "batch": "B01",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "查看帮助文字、placeholder、状态和禁用态",
+    "expected": "正常文字可读，禁用态单独区分。普通文字对比度以4.5:1为检查目标；记录实际颜色、背景和透明度，不凭截图猜数值"
+  },
+  {
+    "route": "/masterdata/products",
+    "id": "C01",
+    "page": "商品资料",
+    "batch": "B01",
+    "scope": "查询回归",
+    "previous": "通过",
+    "action": "输入已有记录关键词→查询→清空/重置",
+    "expected": "结果正确变化；清空恢复原结果；不把只填写未查询误当作查询成功"
+  },
+  {
+    "route": "/masterdata/products",
+    "id": "C02",
+    "page": "商品资料",
+    "batch": "B01",
+    "scope": "查询回归",
+    "previous": "通过",
+    "action": "查询不存在的安全关键词",
+    "expected": "明确显示没有匹配结果，提供恢复入口；统计范围表达正确"
+  },
+  {
+    "route": "/masterdata/products",
+    "id": "C07",
+    "page": "商品资料",
+    "batch": "B01",
+    "scope": "列表及详情",
+    "previous": "通过",
+    "action": "横向滚到表格最后一列，纵向滚到最后一行",
+    "expected": "末列、行操作、分页可达；区分合理的表格局部滚动与整页被撑宽"
+  },
+  {
+    "route": "/masterdata/products",
+    "id": "D02",
+    "page": "商品资料",
+    "batch": "B01",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "按业务名称或编号选择关联资料",
+    "expected": "无需用户手填内部ID；名称、规格、单位等正确带出；不能把仅显示选择器当作回填已验证"
+  },
+  {
+    "route": "/masterdata/products",
+    "id": "D03",
+    "page": "商品资料",
+    "batch": "B01",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "切换关联对象、清空选择",
+    "expected": "旧对象的派生字段随之更新或清空；不会留下上一客户/商品的资料"
+  },
+  {
+    "route": "/masterdata/products",
+    "id": "D10",
+    "page": "商品资料",
+    "batch": "B01",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "点击取消、关闭、Escape并观察焦点",
+    "expected": "行为符合设计；退出后焦点合理返回；没有留下遮罩、锁滚动或无法操作的页面"
+  },
+  {
+    "route": "/masterdata/products",
+    "id": "F04",
+    "page": "商品资料",
+    "batch": "B01",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "查看异常数据展示",
+    "expected": "超额/负值等异常得到一致解释；不在一处显示负数、另一处截成0。不得为了测试再次制造异常账务"
+  },
+  {
+    "route": "/masterdata/products",
+    "id": "G01",
+    "page": "商品资料",
+    "batch": "B01",
+    "scope": "列表及详情",
+    "previous": "通过",
+    "action": "三档视口分别打开并操作同一目标区域",
+    "expected": "无整页无意横向溢出；换行有规则；手机单列/多列选择合理，不能只把桌面整体缩小"
+  },
+  {
+    "route": "/masterdata/products",
+    "id": "G02",
+    "page": "商品资料",
+    "batch": "B01",
+    "scope": "列表及详情",
+    "previous": "通过",
+    "action": "手机下测主要按钮、图标按钮和删除/关闭入口",
+    "expected": "按项目规范检查实际点击区域至少44×44px；不把图标尺寸当作点击区域；检查中心命中和遮挡"
+  },
+  {
+    "route": "/masterdata/products",
+    "id": "G05",
+    "page": "商品资料",
+    "batch": "B01",
+    "scope": "列表及详情",
+    "previous": "通过",
+    "action": "加载完成、动画结束后再次观察可疑尺寸",
+    "expected": "确认缺陷在稳定状态仍存在；不得把骨架屏、动画缩放或插件遮罩当成最终布局"
+  },
+  {
+    "route": "/masterdata/suppliers",
+    "id": "A01",
+    "page": "供应商资料",
+    "batch": "B01",
+    "scope": "导航复核",
+    "previous": "通过",
+    "action": "从菜单进入页面、返回列表、刷新详情",
+    "expected": "标题、选中菜单、URL、内容对应；没有跳错页、空白页或无故丢失当前对象"
+  },
+  {
+    "route": "/masterdata/suppliers",
+    "id": "A05",
+    "page": "供应商资料",
+    "batch": "B01",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "比较有数据、未建档、筛选无结果、加载失败",
+    "expected": "文案准确区分原因；分别提供创建、清空条件、重试等适当入口，不一律显示暂无数据"
+  },
+  {
+    "route": "/masterdata/suppliers",
+    "id": "C01",
+    "page": "供应商资料",
+    "batch": "B01",
+    "scope": "查询回归",
+    "previous": "通过",
+    "action": "输入已有记录关键词→查询→清空/重置",
+    "expected": "结果正确变化；清空恢复原结果；不把只填写未查询误当作查询成功"
+  },
+  {
+    "route": "/masterdata/suppliers",
+    "id": "C02",
+    "page": "供应商资料",
+    "batch": "B01",
+    "scope": "查询回归",
+    "previous": "通过",
+    "action": "查询不存在的安全关键词",
+    "expected": "明确显示没有匹配结果，提供恢复入口；统计范围表达正确"
+  },
+  {
+    "route": "/masterdata/suppliers",
+    "id": "C07",
+    "page": "供应商资料",
+    "batch": "B01",
+    "scope": "列表及详情",
+    "previous": "通过",
+    "action": "横向滚到表格最后一列，纵向滚到最后一行",
+    "expected": "末列、行操作、分页可达；区分合理的表格局部滚动与整页被撑宽"
+  },
+  {
+    "route": "/masterdata/suppliers",
+    "id": "F04",
+    "page": "供应商资料",
+    "batch": "B01",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "查看异常数据展示",
+    "expected": "超额/负值等异常得到一致解释；不在一处显示负数、另一处截成0。不得为了测试再次制造异常账务"
+  },
+  {
+    "route": "/masterdata/suppliers",
+    "id": "G01",
+    "page": "供应商资料",
+    "batch": "B01",
+    "scope": "列表及详情",
+    "previous": "通过",
+    "action": "三档视口分别打开并操作同一目标区域",
+    "expected": "无整页无意横向溢出；换行有规则；手机单列/多列选择合理，不能只把桌面整体缩小"
+  },
+  {
+    "route": "/masterdata/suppliers",
+    "id": "G02",
+    "page": "供应商资料",
+    "batch": "B01",
+    "scope": "列表及详情",
+    "previous": "通过",
+    "action": "手机下测主要按钮、图标按钮和删除/关闭入口",
+    "expected": "按项目规范检查实际点击区域至少44×44px；不把图标尺寸当作点击区域；检查中心命中和遮挡"
+  },
+  {
+    "route": "/masterdata/suppliers",
+    "id": "G05",
+    "page": "供应商资料",
+    "batch": "B01",
+    "scope": "列表及详情",
+    "previous": "通过",
+    "action": "加载完成、动画结束后再次观察可疑尺寸",
+    "expected": "确认缺陷在稳定状态仍存在；不得把骨架屏、动画缩放或插件遮罩当成最终布局"
+  },
+  {
+    "route": "/masterdata/customers",
+    "id": "A01",
+    "page": "客户资料",
+    "batch": "B01",
+    "scope": "导航复核",
+    "previous": "通过",
+    "action": "从菜单进入页面、返回列表、刷新详情",
+    "expected": "标题、选中菜单、URL、内容对应；没有跳错页、空白页或无故丢失当前对象"
+  },
+  {
+    "route": "/masterdata/customers",
+    "id": "A05",
+    "page": "客户资料",
+    "batch": "B01",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "比较有数据、未建档、筛选无结果、加载失败",
+    "expected": "文案准确区分原因；分别提供创建、清空条件、重试等适当入口，不一律显示暂无数据"
+  },
+  {
+    "route": "/masterdata/customers",
+    "id": "C01",
+    "page": "客户资料",
+    "batch": "B01",
+    "scope": "查询回归",
+    "previous": "通过",
+    "action": "输入已有记录关键词→查询→清空/重置",
+    "expected": "结果正确变化；清空恢复原结果；不把只填写未查询误当作查询成功"
+  },
+  {
+    "route": "/masterdata/customers",
+    "id": "C02",
+    "page": "客户资料",
+    "batch": "B01",
+    "scope": "查询回归",
+    "previous": "通过",
+    "action": "查询不存在的安全关键词",
+    "expected": "明确显示没有匹配结果，提供恢复入口；统计范围表达正确"
+  },
+  {
+    "route": "/masterdata/customers",
+    "id": "C07",
+    "page": "客户资料",
+    "batch": "B01",
+    "scope": "列表及详情",
+    "previous": "通过",
+    "action": "横向滚到表格最后一列，纵向滚到最后一行",
+    "expected": "末列、行操作、分页可达；区分合理的表格局部滚动与整页被撑宽"
+  },
+  {
+    "route": "/masterdata/customers",
+    "id": "F04",
+    "page": "客户资料",
+    "batch": "B01",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "查看异常数据展示",
+    "expected": "超额/负值等异常得到一致解释；不在一处显示负数、另一处截成0。不得为了测试再次制造异常账务"
+  },
+  {
+    "route": "/masterdata/customers",
+    "id": "G01",
+    "page": "客户资料",
+    "batch": "B01",
+    "scope": "列表及详情",
+    "previous": "通过",
+    "action": "三档视口分别打开并操作同一目标区域",
+    "expected": "无整页无意横向溢出；换行有规则；手机单列/多列选择合理，不能只把桌面整体缩小"
+  },
+  {
+    "route": "/masterdata/customers",
+    "id": "G02",
+    "page": "客户资料",
+    "batch": "B01",
+    "scope": "列表及详情",
+    "previous": "通过",
+    "action": "手机下测主要按钮、图标按钮和删除/关闭入口",
+    "expected": "按项目规范检查实际点击区域至少44×44px；不把图标尺寸当作点击区域；检查中心命中和遮挡"
+  },
+  {
+    "route": "/masterdata/customers",
+    "id": "G05",
+    "page": "客户资料",
+    "batch": "B01",
+    "scope": "列表及详情",
+    "previous": "通过",
+    "action": "加载完成、动画结束后再次观察可疑尺寸",
+    "expected": "确认缺陷在稳定状态仍存在；不得把骨架屏、动画缩放或插件遮罩当成最终布局"
+  },
+  {
+    "route": "/masterdata/partners",
+    "id": "A01",
+    "page": "合作伙伴",
+    "batch": "B01",
+    "scope": "导航复核",
+    "previous": "通过",
+    "action": "从菜单进入页面、返回列表、刷新详情",
+    "expected": "标题、选中菜单、URL、内容对应；没有跳错页、空白页或无故丢失当前对象"
+  },
+  {
+    "route": "/masterdata/partners",
+    "id": "A05",
+    "page": "合作伙伴",
+    "batch": "B01",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "比较有数据、未建档、筛选无结果、加载失败",
+    "expected": "文案准确区分原因；分别提供创建、清空条件、重试等适当入口，不一律显示暂无数据"
+  },
+  {
+    "route": "/masterdata/partners",
+    "id": "C01",
+    "page": "合作伙伴",
+    "batch": "B01",
+    "scope": "查询回归",
+    "previous": "通过",
+    "action": "输入已有记录关键词→查询→清空/重置",
+    "expected": "结果正确变化；清空恢复原结果；不把只填写未查询误当作查询成功"
+  },
+  {
+    "route": "/masterdata/partners",
+    "id": "C02",
+    "page": "合作伙伴",
+    "batch": "B01",
+    "scope": "查询回归",
+    "previous": "通过",
+    "action": "查询不存在的安全关键词",
+    "expected": "明确显示没有匹配结果，提供恢复入口；统计范围表达正确"
+  },
+  {
+    "route": "/masterdata/partners",
+    "id": "C07",
+    "page": "合作伙伴",
+    "batch": "B01",
+    "scope": "列表及详情",
+    "previous": "通过",
+    "action": "横向滚到表格最后一列，纵向滚到最后一行",
+    "expected": "末列、行操作、分页可达；区分合理的表格局部滚动与整页被撑宽"
+  },
+  {
+    "route": "/masterdata/partners",
+    "id": "F04",
+    "page": "合作伙伴",
+    "batch": "B01",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "查看异常数据展示",
+    "expected": "超额/负值等异常得到一致解释；不在一处显示负数、另一处截成0。不得为了测试再次制造异常账务"
+  },
+  {
+    "route": "/masterdata/partners",
+    "id": "G01",
+    "page": "合作伙伴",
+    "batch": "B01",
+    "scope": "列表及详情",
+    "previous": "通过",
+    "action": "三档视口分别打开并操作同一目标区域",
+    "expected": "无整页无意横向溢出；换行有规则；手机单列/多列选择合理，不能只把桌面整体缩小"
+  },
+  {
+    "route": "/masterdata/partners",
+    "id": "G02",
+    "page": "合作伙伴",
+    "batch": "B01",
+    "scope": "列表及详情",
+    "previous": "通过",
+    "action": "手机下测主要按钮、图标按钮和删除/关闭入口",
+    "expected": "按项目规范检查实际点击区域至少44×44px；不把图标尺寸当作点击区域；检查中心命中和遮挡"
+  },
+  {
+    "route": "/masterdata/partners",
+    "id": "G05",
+    "page": "合作伙伴",
+    "batch": "B01",
+    "scope": "列表及详情",
+    "previous": "通过",
+    "action": "加载完成、动画结束后再次观察可疑尺寸",
+    "expected": "确认缺陷在稳定状态仍存在；不得把骨架屏、动画缩放或插件遮罩当成最终布局"
+  },
+  {
+    "route": "/masterdata/document-parties",
+    "id": "A01",
+    "page": "单证资料",
+    "batch": "B01",
+    "scope": "导航复核",
+    "previous": "通过",
+    "action": "从菜单进入页面、返回列表、刷新详情",
+    "expected": "标题、选中菜单、URL、内容对应；没有跳错页、空白页或无故丢失当前对象"
+  },
+  {
+    "route": "/masterdata/document-parties",
+    "id": "A05",
+    "page": "单证资料",
+    "batch": "B01",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "比较有数据、未建档、筛选无结果、加载失败",
+    "expected": "文案准确区分原因；分别提供创建、清空条件、重试等适当入口，不一律显示暂无数据"
+  },
+  {
+    "route": "/masterdata/document-parties",
+    "id": "C01",
+    "page": "单证资料",
+    "batch": "B01",
+    "scope": "查询回归",
+    "previous": "通过",
+    "action": "输入已有记录关键词→查询→清空/重置",
+    "expected": "结果正确变化；清空恢复原结果；不把只填写未查询误当作查询成功"
+  },
+  {
+    "route": "/masterdata/document-parties",
+    "id": "C02",
+    "page": "单证资料",
+    "batch": "B01",
+    "scope": "查询回归",
+    "previous": "通过",
+    "action": "查询不存在的安全关键词",
+    "expected": "明确显示没有匹配结果，提供恢复入口；统计范围表达正确"
+  },
+  {
+    "route": "/masterdata/document-parties",
+    "id": "C07",
+    "page": "单证资料",
+    "batch": "B01",
+    "scope": "列表及详情",
+    "previous": "通过",
+    "action": "横向滚到表格最后一列，纵向滚到最后一行",
+    "expected": "末列、行操作、分页可达；区分合理的表格局部滚动与整页被撑宽"
+  },
+  {
+    "route": "/masterdata/document-parties",
+    "id": "G01",
+    "page": "单证资料",
+    "batch": "B01",
+    "scope": "列表及详情",
+    "previous": "通过",
+    "action": "三档视口分别打开并操作同一目标区域",
+    "expected": "无整页无意横向溢出；换行有规则；手机单列/多列选择合理，不能只把桌面整体缩小"
+  },
+  {
+    "route": "/masterdata/document-parties",
+    "id": "G02",
+    "page": "单证资料",
+    "batch": "B01",
+    "scope": "列表及详情",
+    "previous": "通过",
+    "action": "手机下测主要按钮、图标按钮和删除/关闭入口",
+    "expected": "按项目规范检查实际点击区域至少44×44px；不把图标尺寸当作点击区域；检查中心命中和遮挡"
+  },
+  {
+    "route": "/masterdata/document-parties",
+    "id": "G05",
+    "page": "单证资料",
+    "batch": "B01",
+    "scope": "列表及详情",
+    "previous": "通过",
+    "action": "加载完成、动画结束后再次观察可疑尺寸",
+    "expected": "确认缺陷在稳定状态仍存在；不得把骨架屏、动画缩放或插件遮罩当成最终布局"
+  },
+  {
+    "route": "/sales/contracts",
+    "id": "A01",
+    "page": "出口合同",
+    "batch": "B01",
+    "scope": "导航复核",
+    "previous": "通过",
+    "action": "从菜单进入页面、返回列表、刷新详情",
+    "expected": "标题、选中菜单、URL、内容对应；没有跳错页、空白页或无故丢失当前对象"
+  },
+  {
+    "route": "/sales/contracts",
+    "id": "A05",
+    "page": "出口合同",
+    "batch": "B01",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "比较有数据、未建档、筛选无结果、加载失败",
+    "expected": "文案准确区分原因；分别提供创建、清空条件、重试等适当入口，不一律显示暂无数据"
+  },
+  {
+    "route": "/sales/contracts",
+    "id": "C01",
+    "page": "出口合同",
+    "batch": "B01",
+    "scope": "查询回归",
+    "previous": "通过",
+    "action": "输入已有记录关键词→查询→清空/重置",
+    "expected": "结果正确变化；清空恢复原结果；不把只填写未查询误当作查询成功"
+  },
+  {
+    "route": "/sales/contracts",
+    "id": "C02",
+    "page": "出口合同",
+    "batch": "B01",
+    "scope": "查询回归",
+    "previous": "通过",
+    "action": "查询不存在的安全关键词",
+    "expected": "明确显示没有匹配结果，提供恢复入口；统计范围表达正确"
+  },
+  {
+    "route": "/sales/contracts",
+    "id": "C06",
+    "page": "出口合同",
+    "batch": "B01",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "操作分页、每页条数、排序（存在时）",
+    "expected": "页码、总数、行顺序正确；变化后不会停在没有结果的失效页；无测试数据则记未测"
+  },
+  {
+    "route": "/sales/contracts",
+    "id": "C07",
+    "page": "出口合同",
+    "batch": "B01",
+    "scope": "列表及详情",
+    "previous": "通过",
+    "action": "横向滚到表格最后一列，纵向滚到最后一行",
+    "expected": "末列、行操作、分页可达；区分合理的表格局部滚动与整页被撑宽"
+  },
+  {
+    "route": "/sales/contracts",
+    "id": "D10",
+    "page": "出口合同",
+    "batch": "B01",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "点击取消、关闭、Escape并观察焦点",
+    "expected": "行为符合设计；退出后焦点合理返回；没有留下遮罩、锁滚动或无法操作的页面"
+  },
+  {
+    "route": "/sales/contracts",
+    "id": "E06",
+    "page": "出口合同",
+    "batch": "B01",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "点击缩略图、“查看原图”或附件下载",
+    "expected": "实际打开/下载的是预期文件；没有404、空白页或只打开登录页；只读文件打开与上传权限分开"
+  },
+  {
+    "route": "/sales/contracts",
+    "id": "F01",
+    "page": "出口合同",
+    "batch": "B01",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "对照同一记录的首页、列表、详情、提醒",
+    "expected": "状态、负责人、截止时间和逾期标签一致；时区与自然日含义明确"
+  },
+  {
+    "route": "/sales/contracts",
+    "id": "F04",
+    "page": "出口合同",
+    "batch": "B01",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "查看异常数据展示",
+    "expected": "超额/负值等异常得到一致解释；不在一处显示负数、另一处截成0。不得为了测试再次制造异常账务"
+  },
+  {
+    "route": "/sales/contracts",
+    "id": "G01",
+    "page": "出口合同",
+    "batch": "B01",
+    "scope": "列表及详情",
+    "previous": "通过",
+    "action": "三档视口分别打开并操作同一目标区域",
+    "expected": "无整页无意横向溢出；换行有规则；手机单列/多列选择合理，不能只把桌面整体缩小"
+  },
+  {
+    "route": "/sales/contracts",
+    "id": "G02",
+    "page": "出口合同",
+    "batch": "B01",
+    "scope": "列表及详情",
+    "previous": "通过",
+    "action": "手机下测主要按钮、图标按钮和删除/关闭入口",
+    "expected": "按项目规范检查实际点击区域至少44×44px；不把图标尺寸当作点击区域；检查中心命中和遮挡"
+  },
+  {
+    "route": "/sales/contracts",
+    "id": "G05",
+    "page": "出口合同",
+    "batch": "B01",
+    "scope": "列表及详情",
+    "previous": "通过",
+    "action": "加载完成、动画结束后再次观察可疑尺寸",
+    "expected": "确认缺陷在稳定状态仍存在；不得把骨架屏、动画缩放或插件遮罩当成最终布局"
+  },
+  {
+    "route": "/purchase/contracts",
+    "id": "A05",
+    "page": "采购合同",
+    "batch": "B01",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "比较有数据、未建档、筛选无结果、加载失败",
+    "expected": "文案准确区分原因；分别提供创建、清空条件、重试等适当入口，不一律显示暂无数据"
+  },
+  {
+    "route": "/purchase/contracts",
+    "id": "C01",
+    "page": "采购合同",
+    "batch": "B01",
+    "scope": "查询回归",
+    "previous": "通过",
+    "action": "输入已有记录关键词→查询→清空/重置",
+    "expected": "结果正确变化；清空恢复原结果；不把只填写未查询误当作查询成功"
+  },
+  {
+    "route": "/purchase/contracts",
+    "id": "C06",
+    "page": "采购合同",
+    "batch": "B01",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "操作分页、每页条数、排序（存在时）",
+    "expected": "页码、总数、行顺序正确；变化后不会停在没有结果的失效页；无测试数据则记未测"
+  },
+  {
+    "route": "/purchase/contracts",
+    "id": "D03",
+    "page": "采购合同",
+    "batch": "B01",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "切换关联对象、清空选择",
+    "expected": "旧对象的派生字段随之更新或清空；不会留下上一客户/商品的资料"
+  },
+  {
+    "route": "/purchase/contracts",
+    "id": "D10",
+    "page": "采购合同",
+    "batch": "B01",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "点击取消、关闭、Escape并观察焦点",
+    "expected": "行为符合设计；退出后焦点合理返回；没有留下遮罩、锁滚动或无法操作的页面"
+  },
+  {
+    "route": "/purchase/contracts",
+    "id": "E06",
+    "page": "采购合同",
+    "batch": "B01",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "点击缩略图、“查看原图”或附件下载",
+    "expected": "实际打开/下载的是预期文件；没有404、空白页或只打开登录页；只读文件打开与上传权限分开"
+  },
+  {
+    "route": "/purchase/contracts",
+    "id": "F01",
+    "page": "采购合同",
+    "batch": "B01",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "对照同一记录的首页、列表、详情、提醒",
+    "expected": "状态、负责人、截止时间和逾期标签一致；时区与自然日含义明确"
+  },
+  {
+    "route": "/purchase/contracts",
+    "id": "G05",
+    "page": "采购合同",
+    "batch": "B01",
+    "scope": "稳定布局",
+    "previous": "通过",
+    "action": "加载完成、动画结束后再次观察可疑尺寸",
+    "expected": "确认缺陷在稳定状态仍存在；不得把骨架屏、动画缩放或插件遮罩当成最终布局"
+  },
+  {
+    "route": "/sales/quotations",
+    "id": "A01",
+    "page": "出口报价",
+    "batch": "B01",
+    "scope": "导航复核",
+    "previous": "通过",
+    "action": "从菜单进入页面、返回列表、刷新详情",
+    "expected": "标题、选中菜单、URL、内容对应；没有跳错页、空白页或无故丢失当前对象"
+  },
+  {
+    "route": "/sales/quotations",
+    "id": "A05",
+    "page": "出口报价",
+    "batch": "B01",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "比较有数据、未建档、筛选无结果、加载失败",
+    "expected": "文案准确区分原因；分别提供创建、清空条件、重试等适当入口，不一律显示暂无数据"
+  },
+  {
+    "route": "/sales/quotations",
+    "id": "C01",
+    "page": "出口报价",
+    "batch": "B01",
+    "scope": "查询回归",
+    "previous": "通过",
+    "action": "输入已有记录关键词→查询→清空/重置",
+    "expected": "结果正确变化；清空恢复原结果；不把只填写未查询误当作查询成功"
+  },
+  {
+    "route": "/sales/quotations",
+    "id": "C02",
+    "page": "出口报价",
+    "batch": "B01",
+    "scope": "查询回归",
+    "previous": "通过",
+    "action": "查询不存在的安全关键词",
+    "expected": "明确显示没有匹配结果，提供恢复入口；统计范围表达正确"
+  },
+  {
+    "route": "/sales/quotations",
+    "id": "C06",
+    "page": "出口报价",
+    "batch": "B01",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "操作分页、每页条数、排序（存在时）",
+    "expected": "页码、总数、行顺序正确；变化后不会停在没有结果的失效页；无测试数据则记未测"
+  },
+  {
+    "route": "/sales/quotations",
+    "id": "C07",
+    "page": "出口报价",
+    "batch": "B01",
+    "scope": "列表及详情",
+    "previous": "通过",
+    "action": "横向滚到表格最后一列，纵向滚到最后一行",
+    "expected": "末列、行操作、分页可达；区分合理的表格局部滚动与整页被撑宽"
+  },
+  {
+    "route": "/sales/quotations",
+    "id": "D04",
+    "page": "出口报价",
+    "batch": "B01",
+    "scope": "数量校验",
+    "previous": "通过",
+    "action": "在已授权范围内留空必填后触发校验",
+    "expected": "星号明确，字段旁错误常驻，红框及aria-invalid匹配，焦点到错误字段；toast不能作为唯一反馈"
+  },
+  {
+    "route": "/sales/quotations",
+    "id": "D05",
+    "page": "出口报价",
+    "batch": "B01",
+    "scope": "数量校验",
+    "previous": "通过",
+    "action": "触发错误后等待toast消失、移焦、补填",
+    "expected": "未修正的字段仍有错误；聚焦蓝框不能覆盖错误色；补填后错误正确清除"
+  },
+  {
+    "route": "/sales/quotations",
+    "id": "D10",
+    "page": "出口报价",
+    "batch": "B01",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "点击取消、关闭、Escape并观察焦点",
+    "expected": "行为符合设计；退出后焦点合理返回；没有留下遮罩、锁滚动或无法操作的页面"
+  },
+  {
+    "route": "/sales/quotations",
+    "id": "E06",
+    "page": "出口报价",
+    "batch": "B01",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "点击缩略图、“查看原图”或附件下载",
+    "expected": "实际打开/下载的是预期文件；没有404、空白页或只打开登录页；只读文件打开与上传权限分开"
+  },
+  {
+    "route": "/sales/quotations",
+    "id": "F01",
+    "page": "出口报价",
+    "batch": "B01",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "对照同一记录的首页、列表、详情、提醒",
+    "expected": "状态、负责人、截止时间和逾期标签一致；时区与自然日含义明确"
+  },
+  {
+    "route": "/sales/quotations",
+    "id": "F04",
+    "page": "出口报价",
+    "batch": "B01",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "查看异常数据展示",
+    "expected": "超额/负值等异常得到一致解释；不在一处显示负数、另一处截成0。不得为了测试再次制造异常账务"
+  },
+  {
+    "route": "/sales/quotations",
+    "id": "G01",
+    "page": "出口报价",
+    "batch": "B01",
+    "scope": "列表及详情",
+    "previous": "通过",
+    "action": "三档视口分别打开并操作同一目标区域",
+    "expected": "无整页无意横向溢出；换行有规则；手机单列/多列选择合理，不能只把桌面整体缩小"
+  },
+  {
+    "route": "/sales/quotations",
+    "id": "G02",
+    "page": "出口报价",
+    "batch": "B01",
+    "scope": "列表及详情",
+    "previous": "通过",
+    "action": "手机下测主要按钮、图标按钮和删除/关闭入口",
+    "expected": "按项目规范检查实际点击区域至少44×44px；不把图标尺寸当作点击区域；检查中心命中和遮挡"
+  },
+  {
+    "route": "/sales/quotations",
+    "id": "G05",
+    "page": "出口报价",
+    "batch": "B01",
+    "scope": "列表及详情",
+    "previous": "通过",
+    "action": "加载完成、动画结束后再次观察可疑尺寸",
+    "expected": "确认缺陷在稳定状态仍存在；不得把骨架屏、动画缩放或插件遮罩当成最终布局"
+  },
+  {
+    "route": "/sales/shipments",
+    "id": "A01",
+    "page": "出货明细",
+    "batch": "B01",
+    "scope": "导航复核",
+    "previous": "通过",
+    "action": "从菜单进入页面、返回列表、刷新详情",
+    "expected": "标题、选中菜单、URL、内容对应；没有跳错页、空白页或无故丢失当前对象"
+  },
+  {
+    "route": "/sales/shipments",
+    "id": "A05",
+    "page": "出货明细",
+    "batch": "B01",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "比较有数据、未建档、筛选无结果、加载失败",
+    "expected": "文案准确区分原因；分别提供创建、清空条件、重试等适当入口，不一律显示暂无数据"
+  },
+  {
+    "route": "/sales/shipments",
+    "id": "C01",
+    "page": "出货明细",
+    "batch": "B01",
+    "scope": "查询回归",
+    "previous": "通过",
+    "action": "输入已有记录关键词→查询→清空/重置",
+    "expected": "结果正确变化；清空恢复原结果；不把只填写未查询误当作查询成功"
+  },
+  {
+    "route": "/sales/shipments",
+    "id": "C02",
+    "page": "出货明细",
+    "batch": "B01",
+    "scope": "查询回归",
+    "previous": "通过",
+    "action": "查询不存在的安全关键词",
+    "expected": "明确显示没有匹配结果，提供恢复入口；统计范围表达正确"
+  },
+  {
+    "route": "/sales/shipments",
+    "id": "C06",
+    "page": "出货明细",
+    "batch": "B01",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "操作分页、每页条数、排序（存在时）",
+    "expected": "页码、总数、行顺序正确；变化后不会停在没有结果的失效页；无测试数据则记未测"
+  },
+  {
+    "route": "/sales/shipments",
+    "id": "C07",
+    "page": "出货明细",
+    "batch": "B01",
+    "scope": "列表及详情",
+    "previous": "通过",
+    "action": "横向滚到表格最后一列，纵向滚到最后一行",
+    "expected": "末列、行操作、分页可达；区分合理的表格局部滚动与整页被撑宽"
+  },
+  {
+    "route": "/sales/shipments",
+    "id": "C08",
+    "page": "出货明细",
+    "batch": "B01",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "点击不同状态记录的编号/查看入口",
+    "expected": "进入正确对象；已完成状态也保留允许的查看入口，不只有空操作列"
+  },
+  {
+    "route": "/sales/shipments",
+    "id": "D03",
+    "page": "出货明细",
+    "batch": "B01",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "切换关联对象、清空选择",
+    "expected": "旧对象的派生字段随之更新或清空；不会留下上一客户/商品的资料"
+  },
+  {
+    "route": "/sales/shipments",
+    "id": "D04",
+    "page": "出货明细",
+    "batch": "B01",
+    "scope": "修复复验",
+    "previous": "通过",
+    "action": "在已授权范围内留空必填后触发校验",
+    "expected": "星号明确，字段旁错误常驻，红框及aria-invalid匹配，焦点到错误字段；toast不能作为唯一反馈"
+  },
+  {
+    "route": "/sales/shipments",
+    "id": "D08",
+    "page": "出货明细",
+    "batch": "B01",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "已授权保存→成功反馈→返回列表→刷新→打开详情",
+    "expected": "保存内容正确且持久；记录数变化合理；不能用关闭弹窗或瞬时成功提示单独证明保存成功"
+  },
+  {
+    "route": "/sales/shipments",
+    "id": "D09",
+    "page": "出货明细",
+    "batch": "B01",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "查看提交中、失败后恢复（可安全复现时）",
+    "expected": "提交中避免重复动作；失败不丢草稿、不误报成功；无法安全触发时记未测，不制造破坏性故障"
+  },
+  {
+    "route": "/sales/shipments",
+    "id": "D10",
+    "page": "出货明细",
+    "batch": "B01",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "点击取消、关闭、Escape并观察焦点",
+    "expected": "行为符合设计；退出后焦点合理返回；没有留下遮罩、锁滚动或无法操作的页面"
+  },
+  {
+    "route": "/sales/shipments",
+    "id": "G01",
+    "page": "出货明细",
+    "batch": "B01",
+    "scope": "列表及详情",
+    "previous": "通过",
+    "action": "三档视口分别打开并操作同一目标区域",
+    "expected": "无整页无意横向溢出；换行有规则；手机单列/多列选择合理，不能只把桌面整体缩小"
+  },
+  {
+    "route": "/sales/shipments",
+    "id": "G02",
+    "page": "出货明细",
+    "batch": "B01",
+    "scope": "列表及详情",
+    "previous": "通过",
+    "action": "手机下测主要按钮、图标按钮和删除/关闭入口",
+    "expected": "按项目规范检查实际点击区域至少44×44px；不把图标尺寸当作点击区域；检查中心命中和遮挡"
+  },
+  {
+    "route": "/sales/shipments",
+    "id": "G05",
+    "page": "出货明细",
+    "batch": "B01",
+    "scope": "列表及详情",
+    "previous": "通过",
+    "action": "加载完成、动画结束后再次观察可疑尺寸",
+    "expected": "确认缺陷在稳定状态仍存在；不得把骨架屏、动画缩放或插件遮罩当成最终布局"
+  },
+  {
+    "route": "/purchase/inquiries",
+    "id": "A01",
+    "page": "采购询价",
+    "batch": "B01",
+    "scope": "导航复核",
+    "previous": "通过",
+    "action": "从菜单进入页面、返回列表、刷新详情",
+    "expected": "标题、选中菜单、URL、内容对应；没有跳错页、空白页或无故丢失当前对象"
+  },
+  {
+    "route": "/purchase/inquiries",
+    "id": "A05",
+    "page": "采购询价",
+    "batch": "B01",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "比较有数据、未建档、筛选无结果、加载失败",
+    "expected": "文案准确区分原因；分别提供创建、清空条件、重试等适当入口，不一律显示暂无数据"
+  },
+  {
+    "route": "/purchase/inquiries",
+    "id": "C01",
+    "page": "采购询价",
+    "batch": "B01",
+    "scope": "查询回归",
+    "previous": "通过",
+    "action": "输入已有记录关键词→查询→清空/重置",
+    "expected": "结果正确变化；清空恢复原结果；不把只填写未查询误当作查询成功"
+  },
+  {
+    "route": "/purchase/inquiries",
+    "id": "C02",
+    "page": "采购询价",
+    "batch": "B01",
+    "scope": "查询回归",
+    "previous": "通过",
+    "action": "查询不存在的安全关键词",
+    "expected": "明确显示没有匹配结果，提供恢复入口；统计范围表达正确"
+  },
+  {
+    "route": "/purchase/inquiries",
+    "id": "C06",
+    "page": "采购询价",
+    "batch": "B01",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "操作分页、每页条数、排序（存在时）",
+    "expected": "页码、总数、行顺序正确；变化后不会停在没有结果的失效页；无测试数据则记未测"
+  },
+  {
+    "route": "/purchase/inquiries",
+    "id": "C07",
+    "page": "采购询价",
+    "batch": "B01",
+    "scope": "列表及详情",
+    "previous": "通过",
+    "action": "横向滚到表格最后一列，纵向滚到最后一行",
+    "expected": "末列、行操作、分页可达；区分合理的表格局部滚动与整页被撑宽"
+  },
+  {
+    "route": "/purchase/inquiries",
+    "id": "D04",
+    "page": "采购询价",
+    "batch": "B01",
+    "scope": "数量校验",
+    "previous": "通过",
+    "action": "在已授权范围内留空必填后触发校验",
+    "expected": "星号明确，字段旁错误常驻，红框及aria-invalid匹配，焦点到错误字段；toast不能作为唯一反馈"
+  },
+  {
+    "route": "/purchase/inquiries",
+    "id": "D05",
+    "page": "采购询价",
+    "batch": "B01",
+    "scope": "数量校验",
+    "previous": "通过",
+    "action": "触发错误后等待toast消失、移焦、补填",
+    "expected": "未修正的字段仍有错误；聚焦蓝框不能覆盖错误色；补填后错误正确清除"
+  },
+  {
+    "route": "/purchase/inquiries",
+    "id": "D10",
+    "page": "采购询价",
+    "batch": "B01",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "点击取消、关闭、Escape并观察焦点",
+    "expected": "行为符合设计；退出后焦点合理返回；没有留下遮罩、锁滚动或无法操作的页面"
+  },
+  {
+    "route": "/purchase/inquiries",
+    "id": "F01",
+    "page": "采购询价",
+    "batch": "B01",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "对照同一记录的首页、列表、详情、提醒",
+    "expected": "状态、负责人、截止时间和逾期标签一致；时区与自然日含义明确"
+  },
+  {
+    "route": "/purchase/inquiries",
+    "id": "F04",
+    "page": "采购询价",
+    "batch": "B01",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "查看异常数据展示",
+    "expected": "超额/负值等异常得到一致解释；不在一处显示负数、另一处截成0。不得为了测试再次制造异常账务"
+  },
+  {
+    "route": "/purchase/inquiries",
+    "id": "G01",
+    "page": "采购询价",
+    "batch": "B01",
+    "scope": "列表及详情",
+    "previous": "通过",
+    "action": "三档视口分别打开并操作同一目标区域",
+    "expected": "无整页无意横向溢出；换行有规则；手机单列/多列选择合理，不能只把桌面整体缩小"
+  },
+  {
+    "route": "/purchase/inquiries",
+    "id": "G02",
+    "page": "采购询价",
+    "batch": "B01",
+    "scope": "列表及详情",
+    "previous": "通过",
+    "action": "手机下测主要按钮、图标按钮和删除/关闭入口",
+    "expected": "按项目规范检查实际点击区域至少44×44px；不把图标尺寸当作点击区域；检查中心命中和遮挡"
+  },
+  {
+    "route": "/purchase/inquiries",
+    "id": "G04",
+    "page": "采购询价",
+    "batch": "B01",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "共享CSS/组件修复后检查使用页面",
+    "expected": "先列出已知使用页；每个受影响布局至少验证一次，覆盖列表、详情、弹窗和移动端，不从单页通过推断全站"
+  },
+  {
+    "route": "/purchase/inquiries",
+    "id": "G05",
+    "page": "采购询价",
+    "batch": "B01",
+    "scope": "列表及详情",
+    "previous": "通过",
+    "action": "加载完成、动画结束后再次观察可疑尺寸",
+    "expected": "确认缺陷在稳定状态仍存在；不得把骨架屏、动画缩放或插件遮罩当成最终布局"
+  },
+  {
+    "route": "/purchase/invoice-notices",
+    "id": "A01",
+    "page": "开票通知",
+    "batch": "B01",
+    "scope": "导航复核",
+    "previous": "通过",
+    "action": "从菜单进入页面、返回列表、刷新详情",
+    "expected": "标题、选中菜单、URL、内容对应；没有跳错页、空白页或无故丢失当前对象"
+  },
+  {
+    "route": "/purchase/invoice-notices",
+    "id": "A05",
+    "page": "开票通知",
+    "batch": "B01",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "比较有数据、未建档、筛选无结果、加载失败",
+    "expected": "文案准确区分原因；分别提供创建、清空条件、重试等适当入口，不一律显示暂无数据"
+  },
+  {
+    "route": "/purchase/invoice-notices",
+    "id": "C01",
+    "page": "开票通知",
+    "batch": "B01",
+    "scope": "查询回归",
+    "previous": "通过",
+    "action": "输入已有记录关键词→查询→清空/重置",
+    "expected": "结果正确变化；清空恢复原结果；不把只填写未查询误当作查询成功"
+  },
+  {
+    "route": "/purchase/invoice-notices",
+    "id": "C02",
+    "page": "开票通知",
+    "batch": "B01",
+    "scope": "查询回归",
+    "previous": "通过",
+    "action": "查询不存在的安全关键词",
+    "expected": "明确显示没有匹配结果，提供恢复入口；统计范围表达正确"
+  },
+  {
+    "route": "/purchase/invoice-notices",
+    "id": "C06",
+    "page": "开票通知",
+    "batch": "B01",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "操作分页、每页条数、排序（存在时）",
+    "expected": "页码、总数、行顺序正确；变化后不会停在没有结果的失效页；无测试数据则记未测"
+  },
+  {
+    "route": "/purchase/invoice-notices",
+    "id": "C07",
+    "page": "开票通知",
+    "batch": "B01",
+    "scope": "列表及详情",
+    "previous": "通过",
+    "action": "横向滚到表格最后一列，纵向滚到最后一行",
+    "expected": "末列、行操作、分页可达；区分合理的表格局部滚动与整页被撑宽"
+  },
+  {
+    "route": "/purchase/invoice-notices",
+    "id": "D08",
+    "page": "开票通知",
+    "batch": "B01",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "已授权保存→成功反馈→返回列表→刷新→打开详情",
+    "expected": "保存内容正确且持久；记录数变化合理；不能用关闭弹窗或瞬时成功提示单独证明保存成功"
+  },
+  {
+    "route": "/purchase/invoice-notices",
+    "id": "D09",
+    "page": "开票通知",
+    "batch": "B01",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "查看提交中、失败后恢复（可安全复现时）",
+    "expected": "提交中避免重复动作；失败不丢草稿、不误报成功；无法安全触发时记未测，不制造破坏性故障"
+  },
+  {
+    "route": "/purchase/invoice-notices",
+    "id": "F01",
+    "page": "开票通知",
+    "batch": "B01",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "对照同一记录的首页、列表、详情、提醒",
+    "expected": "状态、负责人、截止时间和逾期标签一致；时区与自然日含义明确"
+  },
+  {
+    "route": "/purchase/invoice-notices",
+    "id": "F04",
+    "page": "开票通知",
+    "batch": "B01",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "查看异常数据展示",
+    "expected": "超额/负值等异常得到一致解释；不在一处显示负数、另一处截成0。不得为了测试再次制造异常账务"
+  },
+  {
+    "route": "/purchase/invoice-notices",
+    "id": "G01",
+    "page": "开票通知",
+    "batch": "B01",
+    "scope": "列表及详情",
+    "previous": "通过",
+    "action": "三档视口分别打开并操作同一目标区域",
+    "expected": "无整页无意横向溢出；换行有规则；手机单列/多列选择合理，不能只把桌面整体缩小"
+  },
+  {
+    "route": "/purchase/invoice-notices",
+    "id": "G02",
+    "page": "开票通知",
+    "batch": "B01",
+    "scope": "列表及详情",
+    "previous": "通过",
+    "action": "手机下测主要按钮、图标按钮和删除/关闭入口",
+    "expected": "按项目规范检查实际点击区域至少44×44px；不把图标尺寸当作点击区域；检查中心命中和遮挡"
+  },
+  {
+    "route": "/purchase/invoice-notices",
+    "id": "G05",
+    "page": "开票通知",
+    "batch": "B01",
+    "scope": "列表及详情",
+    "previous": "通过",
+    "action": "加载完成、动画结束后再次观察可疑尺寸",
+    "expected": "确认缺陷在稳定状态仍存在；不得把骨架屏、动画缩放或插件遮罩当成最终布局"
+  },
+  {
+    "route": "/quality/inspections",
+    "id": "A01",
+    "page": "QC 中心",
+    "batch": "B02",
+    "scope": "导航复核",
+    "previous": "通过",
+    "action": "从菜单进入页面、返回列表、刷新详情",
+    "expected": "标题、选中菜单、URL、内容对应；没有跳错页、空白页或无故丢失当前对象"
+  },
+  {
+    "route": "/quality/inspections",
+    "id": "A05",
+    "page": "QC 中心",
+    "batch": "B02",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "比较有数据、未建档、筛选无结果、加载失败",
+    "expected": "文案准确区分原因；分别提供创建、清空条件、重试等适当入口，不一律显示暂无数据"
+  },
+  {
+    "route": "/quality/inspections",
+    "id": "C01",
+    "page": "QC 中心",
+    "batch": "B02",
+    "scope": "查询回归",
+    "previous": "通过",
+    "action": "输入已有记录关键词→查询→清空/重置",
+    "expected": "结果正确变化；清空恢复原结果；不把只填写未查询误当作查询成功"
+  },
+  {
+    "route": "/quality/inspections",
+    "id": "C02",
+    "page": "QC 中心",
+    "batch": "B02",
+    "scope": "查询回归",
+    "previous": "通过",
+    "action": "查询不存在的安全关键词",
+    "expected": "明确显示没有匹配结果，提供恢复入口；统计范围表达正确"
+  },
+  {
+    "route": "/quality/inspections",
+    "id": "C06",
+    "page": "QC 中心",
+    "batch": "B02",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "操作分页、每页条数、排序（存在时）",
+    "expected": "页码、总数、行顺序正确；变化后不会停在没有结果的失效页；无测试数据则记未测"
+  },
+  {
+    "route": "/quality/inspections",
+    "id": "C07",
+    "page": "QC 中心",
+    "batch": "B02",
+    "scope": "列表及详情",
+    "previous": "通过",
+    "action": "横向滚到表格最后一列，纵向滚到最后一行",
+    "expected": "末列、行操作、分页可达；区分合理的表格局部滚动与整页被撑宽"
+  },
+  {
+    "route": "/quality/inspections",
+    "id": "C08",
+    "page": "QC 中心",
+    "batch": "B02",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "点击不同状态记录的编号/查看入口",
+    "expected": "进入正确对象；已完成状态也保留允许的查看入口，不只有空操作列"
+  },
+  {
+    "route": "/quality/inspections",
+    "id": "D03",
+    "page": "QC 中心",
+    "batch": "B02",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "切换关联对象、清空选择",
+    "expected": "旧对象的派生字段随之更新或清空；不会留下上一客户/商品的资料"
+  },
+  {
+    "route": "/quality/inspections",
+    "id": "D07",
+    "page": "QC 中心",
+    "batch": "B02",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "填写草稿→取消→重开；编辑→取消→新增；切换记录",
+    "expected": "滚动位置重置符合预期；不串用上一条数据；若保留草稿需有明确设计，不暗中残留"
+  },
+  {
+    "route": "/quality/inspections",
+    "id": "D08",
+    "page": "QC 中心",
+    "batch": "B02",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "已授权保存→成功反馈→返回列表→刷新→打开详情",
+    "expected": "保存内容正确且持久；记录数变化合理；不能用关闭弹窗或瞬时成功提示单独证明保存成功"
+  },
+  {
+    "route": "/quality/inspections",
+    "id": "D09",
+    "page": "QC 中心",
+    "batch": "B02",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "查看提交中、失败后恢复（可安全复现时）",
+    "expected": "提交中避免重复动作；失败不丢草稿、不误报成功；无法安全触发时记未测，不制造破坏性故障"
+  },
+  {
+    "route": "/quality/inspections",
+    "id": "D10",
+    "page": "QC 中心",
+    "batch": "B02",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "点击取消、关闭、Escape并观察焦点",
+    "expected": "行为符合设计；退出后焦点合理返回；没有留下遮罩、锁滚动或无法操作的页面"
+  },
+  {
+    "route": "/quality/inspections",
+    "id": "E01",
+    "page": "QC 中心",
+    "batch": "B02",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "用页面上传入口选择真实测试文件",
+    "expected": "实际选择文件并得到上传结果；不能填图片URL或只检查按钮存在来代替上传"
+  },
+  {
+    "route": "/quality/inspections",
+    "id": "E02",
+    "page": "QC 中心",
+    "batch": "B02",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "看预览，再保存并刷新查看",
+    "expected": "图片能加载、比例正确、文件名可读；保存后提供缩略图/查看入口，不退化为两列内部长路径"
+  },
+  {
+    "route": "/quality/inspections",
+    "id": "E03",
+    "page": "QC 中心",
+    "batch": "B02",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "点击已有缩略图替换（该产品约定如此时）",
+    "expected": "入口可发现；仅替换目标图片，其他图片不丢失；详情页点击图片用于查看，不误触编辑"
+  },
+  {
+    "route": "/quality/inspections",
+    "id": "E04",
+    "page": "QC 中心",
+    "batch": "B02",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "多选添加、删除、主图与顺序（功能存在时）",
+    "expected": "数量正确、添加入口持续可用，删除作用于目标图；主图规则明确，保存刷新后状态保留"
+  },
+  {
+    "route": "/quality/inspections",
+    "id": "E05",
+    "page": "QC 中心",
+    "batch": "B02",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "选择超限/不支持的无害测试文件",
+    "expected": "明确拒绝并就地提示；原图保留，表单数据不丢失。不得上传恶意文件或真实敏感资料"
+  },
+  {
+    "route": "/quality/inspections",
+    "id": "E06",
+    "page": "QC 中心",
+    "batch": "B02",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "点击缩略图、“查看原图”或附件下载",
+    "expected": "实际打开/下载的是预期文件；没有404、空白页或只打开登录页；只读文件打开与上传权限分开"
+  },
+  {
+    "route": "/quality/inspections",
+    "id": "F04",
+    "page": "QC 中心",
+    "batch": "B02",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "查看异常数据展示",
+    "expected": "超额/负值等异常得到一致解释；不在一处显示负数、另一处截成0。不得为了测试再次制造异常账务"
+  },
+  {
+    "route": "/quality/inspections",
+    "id": "G01",
+    "page": "QC 中心",
+    "batch": "B02",
+    "scope": "列表及详情",
+    "previous": "通过",
+    "action": "三档视口分别打开并操作同一目标区域",
+    "expected": "无整页无意横向溢出；换行有规则；手机单列/多列选择合理，不能只把桌面整体缩小"
+  },
+  {
+    "route": "/quality/inspections",
+    "id": "G02",
+    "page": "QC 中心",
+    "batch": "B02",
+    "scope": "列表及详情",
+    "previous": "通过",
+    "action": "手机下测主要按钮、图标按钮和删除/关闭入口",
+    "expected": "按项目规范检查实际点击区域至少44×44px；不把图标尺寸当作点击区域；检查中心命中和遮挡"
+  },
+  {
+    "route": "/quality/inspections",
+    "id": "G05",
+    "page": "QC 中心",
+    "batch": "B02",
+    "scope": "列表及详情",
+    "previous": "通过",
+    "action": "加载完成、动画结束后再次观察可疑尺寸",
+    "expected": "确认缺陷在稳定状态仍存在；不得把骨架屏、动画缩放或插件遮罩当成最终布局"
+  },
+  {
+    "route": "/quality/tasks",
+    "id": "A05",
+    "page": "我的 QC 任务",
+    "batch": "B02",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "比较有数据、未建档、筛选无结果、加载失败",
+    "expected": "文案准确区分原因；分别提供创建、清空条件、重试等适当入口，不一律显示暂无数据"
+  },
+  {
+    "route": "/quality/tasks",
+    "id": "C06",
+    "page": "我的 QC 任务",
+    "batch": "B02",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "操作分页、每页条数、排序（存在时）",
+    "expected": "页码、总数、行顺序正确；变化后不会停在没有结果的失效页；无测试数据则记未测"
+  },
+  {
+    "route": "/quality/tasks",
+    "id": "C08",
+    "page": "我的 QC 任务",
+    "batch": "B02",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "点击不同状态记录的编号/查看入口",
+    "expected": "进入正确对象；已完成状态也保留允许的查看入口，不只有空操作列"
+  },
+  {
+    "route": "/quality/tasks",
+    "id": "D01",
+    "page": "我的 QC 任务",
+    "batch": "B02",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "首次打开新增/编辑",
+    "expected": "标题与模式正确；新增从顶部开始；默认值合理；编辑加载的是当前记录"
+  },
+  {
+    "route": "/quality/tasks",
+    "id": "D02",
+    "page": "我的 QC 任务",
+    "batch": "B02",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "按业务名称或编号选择关联资料",
+    "expected": "无需用户手填内部ID；名称、规格、单位等正确带出；不能把仅显示选择器当作回填已验证"
+  },
+  {
+    "route": "/quality/tasks",
+    "id": "D03",
+    "page": "我的 QC 任务",
+    "batch": "B02",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "切换关联对象、清空选择",
+    "expected": "旧对象的派生字段随之更新或清空；不会留下上一客户/商品的资料"
+  },
+  {
+    "route": "/quality/tasks",
+    "id": "D04",
+    "page": "我的 QC 任务",
+    "batch": "B02",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "在已授权范围内留空必填后触发校验",
+    "expected": "星号明确，字段旁错误常驻，红框及aria-invalid匹配，焦点到错误字段；toast不能作为唯一反馈"
+  },
+  {
+    "route": "/quality/tasks",
+    "id": "D05",
+    "page": "我的 QC 任务",
+    "batch": "B02",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "触发错误后等待toast消失、移焦、补填",
+    "expected": "未修正的字段仍有错误；聚焦蓝框不能覆盖错误色；补填后错误正确清除"
+  },
+  {
+    "route": "/quality/tasks",
+    "id": "D06",
+    "page": "我的 QC 任务",
+    "batch": "B02",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "滚动长表单和多段操作区",
+    "expected": "所有字段、帮助文字和每段按钮可达；固定标题/底栏不遮住最终可操作内容"
+  },
+  {
+    "route": "/quality/tasks",
+    "id": "D07",
+    "page": "我的 QC 任务",
+    "batch": "B02",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "填写草稿→取消→重开；编辑→取消→新增；切换记录",
+    "expected": "滚动位置重置符合预期；不串用上一条数据；若保留草稿需有明确设计，不暗中残留"
+  },
+  {
+    "route": "/quality/tasks",
+    "id": "D08",
+    "page": "我的 QC 任务",
+    "batch": "B02",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "已授权保存→成功反馈→返回列表→刷新→打开详情",
+    "expected": "保存内容正确且持久；记录数变化合理；不能用关闭弹窗或瞬时成功提示单独证明保存成功"
+  },
+  {
+    "route": "/quality/tasks",
+    "id": "D09",
+    "page": "我的 QC 任务",
+    "batch": "B02",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "查看提交中、失败后恢复（可安全复现时）",
+    "expected": "提交中避免重复动作；失败不丢草稿、不误报成功；无法安全触发时记未测，不制造破坏性故障"
+  },
+  {
+    "route": "/quality/tasks",
+    "id": "D10",
+    "page": "我的 QC 任务",
+    "batch": "B02",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "点击取消、关闭、Escape并观察焦点",
+    "expected": "行为符合设计；退出后焦点合理返回；没有留下遮罩、锁滚动或无法操作的页面"
+  },
+  {
+    "route": "/quality/tasks",
+    "id": "E01",
+    "page": "我的 QC 任务",
+    "batch": "B02",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "用页面上传入口选择真实测试文件",
+    "expected": "实际选择文件并得到上传结果；不能填图片URL或只检查按钮存在来代替上传"
+  },
+  {
+    "route": "/quality/tasks",
+    "id": "E02",
+    "page": "我的 QC 任务",
+    "batch": "B02",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "看预览，再保存并刷新查看",
+    "expected": "图片能加载、比例正确、文件名可读；保存后提供缩略图/查看入口，不退化为两列内部长路径"
+  },
+  {
+    "route": "/quality/tasks",
+    "id": "E03",
+    "page": "我的 QC 任务",
+    "batch": "B02",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "点击已有缩略图替换（该产品约定如此时）",
+    "expected": "入口可发现；仅替换目标图片，其他图片不丢失；详情页点击图片用于查看，不误触编辑"
+  },
+  {
+    "route": "/quality/tasks",
+    "id": "E04",
+    "page": "我的 QC 任务",
+    "batch": "B02",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "多选添加、删除、主图与顺序（功能存在时）",
+    "expected": "数量正确、添加入口持续可用，删除作用于目标图；主图规则明确，保存刷新后状态保留"
+  },
+  {
+    "route": "/quality/tasks",
+    "id": "E05",
+    "page": "我的 QC 任务",
+    "batch": "B02",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "选择超限/不支持的无害测试文件",
+    "expected": "明确拒绝并就地提示；原图保留，表单数据不丢失。不得上传恶意文件或真实敏感资料"
+  },
+  {
+    "route": "/quality/tasks",
+    "id": "E06",
+    "page": "我的 QC 任务",
+    "batch": "B02",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "点击缩略图、“查看原图”或附件下载",
+    "expected": "实际打开/下载的是预期文件；没有404、空白页或只打开登录页；只读文件打开与上传权限分开"
+  },
+  {
+    "route": "/quality/tasks",
+    "id": "F04",
+    "page": "我的 QC 任务",
+    "batch": "B02",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "查看异常数据展示",
+    "expected": "超额/负值等异常得到一致解释；不在一处显示负数、另一处截成0。不得为了测试再次制造异常账务"
+  },
+  {
+    "route": "/quality/tasks",
+    "id": "G05",
+    "page": "我的 QC 任务",
+    "batch": "B02",
+    "scope": "稳定布局",
+    "previous": "通过",
+    "action": "加载完成、动画结束后再次观察可疑尺寸",
+    "expected": "确认缺陷在稳定状态仍存在；不得把骨架屏、动画缩放或插件遮罩当成最终布局"
+  },
+  {
+    "route": "/purchase/followup",
+    "id": "A05",
+    "page": "跟单中心",
+    "batch": "B02",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "比较有数据、未建档、筛选无结果、加载失败",
+    "expected": "文案准确区分原因；分别提供创建、清空条件、重试等适当入口，不一律显示暂无数据"
+  },
+  {
+    "route": "/purchase/followup",
+    "id": "C06",
+    "page": "跟单中心",
+    "batch": "B02",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "操作分页、每页条数、排序（存在时）",
+    "expected": "页码、总数、行顺序正确；变化后不会停在没有结果的失效页；无测试数据则记未测"
+  },
+  {
+    "route": "/purchase/followup",
+    "id": "C08",
+    "page": "跟单中心",
+    "batch": "B02",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "点击不同状态记录的编号/查看入口",
+    "expected": "进入正确对象；已完成状态也保留允许的查看入口，不只有空操作列"
+  },
+  {
+    "route": "/purchase/followup",
+    "id": "D01",
+    "page": "跟单中心",
+    "batch": "B02",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "首次打开新增/编辑",
+    "expected": "标题与模式正确；新增从顶部开始；默认值合理；编辑加载的是当前记录"
+  },
+  {
+    "route": "/purchase/followup",
+    "id": "D02",
+    "page": "跟单中心",
+    "batch": "B02",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "按业务名称或编号选择关联资料",
+    "expected": "无需用户手填内部ID；名称、规格、单位等正确带出；不能把仅显示选择器当作回填已验证"
+  },
+  {
+    "route": "/purchase/followup",
+    "id": "D03",
+    "page": "跟单中心",
+    "batch": "B02",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "切换关联对象、清空选择",
+    "expected": "旧对象的派生字段随之更新或清空；不会留下上一客户/商品的资料"
+  },
+  {
+    "route": "/purchase/followup",
+    "id": "D07",
+    "page": "跟单中心",
+    "batch": "B02",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "填写草稿→取消→重开；编辑→取消→新增；切换记录",
+    "expected": "滚动位置重置符合预期；不串用上一条数据；若保留草稿需有明确设计，不暗中残留"
+  },
+  {
+    "route": "/purchase/followup",
+    "id": "D08",
+    "page": "跟单中心",
+    "batch": "B02",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "已授权保存→成功反馈→返回列表→刷新→打开详情",
+    "expected": "保存内容正确且持久；记录数变化合理；不能用关闭弹窗或瞬时成功提示单独证明保存成功"
+  },
+  {
+    "route": "/purchase/followup",
+    "id": "D09",
+    "page": "跟单中心",
+    "batch": "B02",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "查看提交中、失败后恢复（可安全复现时）",
+    "expected": "提交中避免重复动作；失败不丢草稿、不误报成功；无法安全触发时记未测，不制造破坏性故障"
+  },
+  {
+    "route": "/purchase/followup",
+    "id": "D10",
+    "page": "跟单中心",
+    "batch": "B02",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "点击取消、关闭、Escape并观察焦点",
+    "expected": "行为符合设计；退出后焦点合理返回；没有留下遮罩、锁滚动或无法操作的页面"
+  },
+  {
+    "route": "/purchase/followup",
+    "id": "G05",
+    "page": "跟单中心",
+    "batch": "B02",
+    "scope": "稳定布局",
+    "previous": "通过",
+    "action": "加载完成、动画结束后再次观察可疑尺寸",
+    "expected": "确认缺陷在稳定状态仍存在；不得把骨架屏、动画缩放或插件遮罩当成最终布局"
+  },
+  {
+    "route": "/sample/records",
+    "id": "A01",
+    "page": "样品登记",
+    "batch": "B02",
+    "scope": "导航复核",
+    "previous": "通过",
+    "action": "从菜单进入页面、返回列表、刷新详情",
+    "expected": "标题、选中菜单、URL、内容对应；没有跳错页、空白页或无故丢失当前对象"
+  },
+  {
+    "route": "/sample/records",
+    "id": "A05",
+    "page": "样品登记",
+    "batch": "B02",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "比较有数据、未建档、筛选无结果、加载失败",
+    "expected": "文案准确区分原因；分别提供创建、清空条件、重试等适当入口，不一律显示暂无数据"
+  },
+  {
+    "route": "/sample/records",
+    "id": "A06",
+    "page": "样品登记",
+    "batch": "B02",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "查看已完成、已关闭、停用对象",
+    "expected": "主标题和明细标题与状态一致；仍能执行被允许的只读查看；无需绕到别的模块找结果"
+  },
+  {
+    "route": "/sample/records",
+    "id": "C01",
+    "page": "样品登记",
+    "batch": "B02",
+    "scope": "查询回归",
+    "previous": "通过",
+    "action": "输入已有记录关键词→查询→清空/重置",
+    "expected": "结果正确变化；清空恢复原结果；不把只填写未查询误当作查询成功"
+  },
+  {
+    "route": "/sample/records",
+    "id": "C02",
+    "page": "样品登记",
+    "batch": "B02",
+    "scope": "查询回归",
+    "previous": "通过",
+    "action": "查询不存在的安全关键词",
+    "expected": "明确显示没有匹配结果，提供恢复入口；统计范围表达正确"
+  },
+  {
+    "route": "/sample/records",
+    "id": "C06",
+    "page": "样品登记",
+    "batch": "B02",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "操作分页、每页条数、排序（存在时）",
+    "expected": "页码、总数、行顺序正确；变化后不会停在没有结果的失效页；无测试数据则记未测"
+  },
+  {
+    "route": "/sample/records",
+    "id": "C07",
+    "page": "样品登记",
+    "batch": "B02",
+    "scope": "列表及详情",
+    "previous": "通过",
+    "action": "横向滚到表格最后一列，纵向滚到最后一行",
+    "expected": "末列、行操作、分页可达；区分合理的表格局部滚动与整页被撑宽"
+  },
+  {
+    "route": "/sample/records",
+    "id": "C08",
+    "page": "样品登记",
+    "batch": "B02",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "点击不同状态记录的编号/查看入口",
+    "expected": "进入正确对象；已完成状态也保留允许的查看入口，不只有空操作列"
+  },
+  {
+    "route": "/sample/records",
+    "id": "D04",
+    "page": "样品登记",
+    "batch": "B02",
+    "scope": "数量校验",
+    "previous": "通过",
+    "action": "在已授权范围内留空必填后触发校验",
+    "expected": "星号明确，字段旁错误常驻，红框及aria-invalid匹配，焦点到错误字段；toast不能作为唯一反馈"
+  },
+  {
+    "route": "/sample/records",
+    "id": "D05",
+    "page": "样品登记",
+    "batch": "B02",
+    "scope": "数量校验",
+    "previous": "通过",
+    "action": "触发错误后等待toast消失、移焦、补填",
+    "expected": "未修正的字段仍有错误；聚焦蓝框不能覆盖错误色；补填后错误正确清除"
+  },
+  {
+    "route": "/sample/records",
+    "id": "D08",
+    "page": "样品登记",
+    "batch": "B02",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "已授权保存→成功反馈→返回列表→刷新→打开详情",
+    "expected": "保存内容正确且持久；记录数变化合理；不能用关闭弹窗或瞬时成功提示单独证明保存成功"
+  },
+  {
+    "route": "/sample/records",
+    "id": "D09",
+    "page": "样品登记",
+    "batch": "B02",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "查看提交中、失败后恢复（可安全复现时）",
+    "expected": "提交中避免重复动作；失败不丢草稿、不误报成功；无法安全触发时记未测，不制造破坏性故障"
+  },
+  {
+    "route": "/sample/records",
+    "id": "F01",
+    "page": "样品登记",
+    "batch": "B02",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "对照同一记录的首页、列表、详情、提醒",
+    "expected": "状态、负责人、截止时间和逾期标签一致；时区与自然日含义明确"
+  },
+  {
+    "route": "/sample/records",
+    "id": "F04",
+    "page": "样品登记",
+    "batch": "B02",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "查看异常数据展示",
+    "expected": "超额/负值等异常得到一致解释；不在一处显示负数、另一处截成0。不得为了测试再次制造异常账务"
+  },
+  {
+    "route": "/sample/records",
+    "id": "G01",
+    "page": "样品登记",
+    "batch": "B02",
+    "scope": "列表及详情",
+    "previous": "通过",
+    "action": "三档视口分别打开并操作同一目标区域",
+    "expected": "无整页无意横向溢出；换行有规则；手机单列/多列选择合理，不能只把桌面整体缩小"
+  },
+  {
+    "route": "/sample/records",
+    "id": "G02",
+    "page": "样品登记",
+    "batch": "B02",
+    "scope": "列表及详情",
+    "previous": "通过",
+    "action": "手机下测主要按钮、图标按钮和删除/关闭入口",
+    "expected": "按项目规范检查实际点击区域至少44×44px；不把图标尺寸当作点击区域；检查中心命中和遮挡"
+  },
+  {
+    "route": "/sample/records",
+    "id": "G04",
+    "page": "样品登记",
+    "batch": "B02",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "共享CSS/组件修复后检查使用页面",
+    "expected": "先列出已知使用页；每个受影响布局至少验证一次，覆盖列表、详情、弹窗和移动端，不从单页通过推断全站"
+  },
+  {
+    "route": "/sample/records",
+    "id": "G05",
+    "page": "样品登记",
+    "batch": "B02",
+    "scope": "列表及详情",
+    "previous": "通过",
+    "action": "加载完成、动画结束后再次观察可疑尺寸",
+    "expected": "确认缺陷在稳定状态仍存在；不得把骨架屏、动画缩放或插件遮罩当成最终布局"
+  },
+  {
+    "route": "/sample/requests",
+    "id": "A01",
+    "page": "打样管理",
+    "batch": "B02",
+    "scope": "导航复核",
+    "previous": "通过",
+    "action": "从菜单进入页面、返回列表、刷新详情",
+    "expected": "标题、选中菜单、URL、内容对应；没有跳错页、空白页或无故丢失当前对象"
+  },
+  {
+    "route": "/sample/requests",
+    "id": "A05",
+    "page": "打样管理",
+    "batch": "B02",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "比较有数据、未建档、筛选无结果、加载失败",
+    "expected": "文案准确区分原因；分别提供创建、清空条件、重试等适当入口，不一律显示暂无数据"
+  },
+  {
+    "route": "/sample/requests",
+    "id": "C01",
+    "page": "打样管理",
+    "batch": "B02",
+    "scope": "查询回归",
+    "previous": "通过",
+    "action": "输入已有记录关键词→查询→清空/重置",
+    "expected": "结果正确变化；清空恢复原结果；不把只填写未查询误当作查询成功"
+  },
+  {
+    "route": "/sample/requests",
+    "id": "C02",
+    "page": "打样管理",
+    "batch": "B02",
+    "scope": "查询回归",
+    "previous": "通过",
+    "action": "查询不存在的安全关键词",
+    "expected": "明确显示没有匹配结果，提供恢复入口；统计范围表达正确"
+  },
+  {
+    "route": "/sample/requests",
+    "id": "C05",
+    "page": "打样管理",
+    "batch": "B02",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "打开日期、选择、通知、列设置浮层",
+    "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误"
+  },
+  {
+    "route": "/sample/requests",
+    "id": "C06",
+    "page": "打样管理",
+    "batch": "B02",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "操作分页、每页条数、排序（存在时）",
+    "expected": "页码、总数、行顺序正确；变化后不会停在没有结果的失效页；无测试数据则记未测"
+  },
+  {
+    "route": "/sample/requests",
+    "id": "C07",
+    "page": "打样管理",
+    "batch": "B02",
+    "scope": "列表及详情",
+    "previous": "通过",
+    "action": "横向滚到表格最后一列，纵向滚到最后一行",
+    "expected": "末列、行操作、分页可达；区分合理的表格局部滚动与整页被撑宽"
+  },
+  {
+    "route": "/sample/requests",
+    "id": "D02",
+    "page": "打样管理",
+    "batch": "B02",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "按业务名称或编号选择关联资料",
+    "expected": "无需用户手填内部ID；名称、规格、单位等正确带出；不能把仅显示选择器当作回填已验证"
+  },
+  {
+    "route": "/sample/requests",
+    "id": "D04",
+    "page": "打样管理",
+    "batch": "B02",
+    "scope": "数量校验",
+    "previous": "通过",
+    "action": "在已授权范围内留空必填后触发校验",
+    "expected": "星号明确，字段旁错误常驻，红框及aria-invalid匹配，焦点到错误字段；toast不能作为唯一反馈"
+  },
+  {
+    "route": "/sample/requests",
+    "id": "D05",
+    "page": "打样管理",
+    "batch": "B02",
+    "scope": "数量校验",
+    "previous": "通过",
+    "action": "触发错误后等待toast消失、移焦、补填",
+    "expected": "未修正的字段仍有错误；聚焦蓝框不能覆盖错误色；补填后错误正确清除"
+  },
+  {
+    "route": "/sample/requests",
+    "id": "D09",
+    "page": "打样管理",
+    "batch": "B02",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "查看提交中、失败后恢复（可安全复现时）",
+    "expected": "提交中避免重复动作；失败不丢草稿、不误报成功；无法安全触发时记未测，不制造破坏性故障"
+  },
+  {
+    "route": "/sample/requests",
+    "id": "E06",
+    "page": "打样管理",
+    "batch": "B02",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "点击缩略图、“查看原图”或附件下载",
+    "expected": "实际打开/下载的是预期文件；没有404、空白页或只打开登录页；只读文件打开与上传权限分开"
+  },
+  {
+    "route": "/sample/requests",
+    "id": "F01",
+    "page": "打样管理",
+    "batch": "B02",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "对照同一记录的首页、列表、详情、提醒",
+    "expected": "状态、负责人、截止时间和逾期标签一致；时区与自然日含义明确"
+  },
+  {
+    "route": "/sample/requests",
+    "id": "F03",
+    "page": "打样管理",
+    "batch": "B02",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "用页面现有金额核算比例、单位和舍入",
+    "expected": "比例只转换一次；百分号、币种和小数位正确；不同币种不无说明相加"
+  },
+  {
+    "route": "/sample/requests",
+    "id": "F04",
+    "page": "打样管理",
+    "batch": "B02",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "查看异常数据展示",
+    "expected": "超额/负值等异常得到一致解释；不在一处显示负数、另一处截成0。不得为了测试再次制造异常账务"
+  },
+  {
+    "route": "/sample/requests",
+    "id": "G01",
+    "page": "打样管理",
+    "batch": "B02",
+    "scope": "列表及详情",
+    "previous": "通过",
+    "action": "三档视口分别打开并操作同一目标区域",
+    "expected": "无整页无意横向溢出；换行有规则；手机单列/多列选择合理，不能只把桌面整体缩小"
+  },
+  {
+    "route": "/sample/requests",
+    "id": "G02",
+    "page": "打样管理",
+    "batch": "B02",
+    "scope": "列表及详情",
+    "previous": "通过",
+    "action": "手机下测主要按钮、图标按钮和删除/关闭入口",
+    "expected": "按项目规范检查实际点击区域至少44×44px；不把图标尺寸当作点击区域；检查中心命中和遮挡"
+  },
+  {
+    "route": "/sample/requests",
+    "id": "G05",
+    "page": "打样管理",
+    "batch": "B02",
+    "scope": "列表及详情",
+    "previous": "通过",
+    "action": "加载完成、动画结束后再次观察可疑尺寸",
+    "expected": "确认缺陷在稳定状态仍存在；不得把骨架屏、动画缩放或插件遮罩当成最终布局"
+  },
+  {
+    "route": "/sample/deliveries",
+    "id": "A01",
+    "page": "寄样管理",
+    "batch": "B02",
+    "scope": "导航复核",
+    "previous": "通过",
+    "action": "从菜单进入页面、返回列表、刷新详情",
+    "expected": "标题、选中菜单、URL、内容对应；没有跳错页、空白页或无故丢失当前对象"
+  },
+  {
+    "route": "/sample/deliveries",
+    "id": "A05",
+    "page": "寄样管理",
+    "batch": "B02",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "比较有数据、未建档、筛选无结果、加载失败",
+    "expected": "文案准确区分原因；分别提供创建、清空条件、重试等适当入口，不一律显示暂无数据"
+  },
+  {
+    "route": "/sample/deliveries",
+    "id": "C01",
+    "page": "寄样管理",
+    "batch": "B02",
+    "scope": "查询回归",
+    "previous": "通过",
+    "action": "输入已有记录关键词→查询→清空/重置",
+    "expected": "结果正确变化；清空恢复原结果；不把只填写未查询误当作查询成功"
+  },
+  {
+    "route": "/sample/deliveries",
+    "id": "C02",
+    "page": "寄样管理",
+    "batch": "B02",
+    "scope": "查询回归",
+    "previous": "通过",
+    "action": "查询不存在的安全关键词",
+    "expected": "明确显示没有匹配结果，提供恢复入口；统计范围表达正确"
+  },
+  {
+    "route": "/sample/deliveries",
+    "id": "C05",
+    "page": "寄样管理",
+    "batch": "B02",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "打开日期、选择、通知、列设置浮层",
+    "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误"
+  },
+  {
+    "route": "/sample/deliveries",
+    "id": "C06",
+    "page": "寄样管理",
+    "batch": "B02",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "操作分页、每页条数、排序（存在时）",
+    "expected": "页码、总数、行顺序正确；变化后不会停在没有结果的失效页；无测试数据则记未测"
+  },
+  {
+    "route": "/sample/deliveries",
+    "id": "C07",
+    "page": "寄样管理",
+    "batch": "B02",
+    "scope": "列表及详情",
+    "previous": "通过",
+    "action": "横向滚到表格最后一列，纵向滚到最后一行",
+    "expected": "末列、行操作、分页可达；区分合理的表格局部滚动与整页被撑宽"
+  },
+  {
+    "route": "/sample/deliveries",
+    "id": "D04",
+    "page": "寄样管理",
+    "batch": "B02",
+    "scope": "数量校验",
+    "previous": "通过",
+    "action": "在已授权范围内留空必填后触发校验",
+    "expected": "星号明确，字段旁错误常驻，红框及aria-invalid匹配，焦点到错误字段；toast不能作为唯一反馈"
+  },
+  {
+    "route": "/sample/deliveries",
+    "id": "D05",
+    "page": "寄样管理",
+    "batch": "B02",
+    "scope": "数量校验",
+    "previous": "通过",
+    "action": "触发错误后等待toast消失、移焦、补填",
+    "expected": "未修正的字段仍有错误；聚焦蓝框不能覆盖错误色；补填后错误正确清除"
+  },
+  {
+    "route": "/sample/deliveries",
+    "id": "D10",
+    "page": "寄样管理",
+    "batch": "B02",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "点击取消、关闭、Escape并观察焦点",
+    "expected": "行为符合设计；退出后焦点合理返回；没有留下遮罩、锁滚动或无法操作的页面"
+  },
+  {
+    "route": "/sample/deliveries",
+    "id": "F01",
+    "page": "寄样管理",
+    "batch": "B02",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "对照同一记录的首页、列表、详情、提醒",
+    "expected": "状态、负责人、截止时间和逾期标签一致；时区与自然日含义明确"
+  },
+  {
+    "route": "/sample/deliveries",
+    "id": "F03",
+    "page": "寄样管理",
+    "batch": "B02",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "用页面现有金额核算比例、单位和舍入",
+    "expected": "比例只转换一次；百分号、币种和小数位正确；不同币种不无说明相加"
+  },
+  {
+    "route": "/sample/deliveries",
+    "id": "F04",
+    "page": "寄样管理",
+    "batch": "B02",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "查看异常数据展示",
+    "expected": "超额/负值等异常得到一致解释；不在一处显示负数、另一处截成0。不得为了测试再次制造异常账务"
+  },
+  {
+    "route": "/sample/deliveries",
+    "id": "G01",
+    "page": "寄样管理",
+    "batch": "B02",
+    "scope": "列表及详情",
+    "previous": "通过",
+    "action": "三档视口分别打开并操作同一目标区域",
+    "expected": "无整页无意横向溢出；换行有规则；手机单列/多列选择合理，不能只把桌面整体缩小"
+  },
+  {
+    "route": "/sample/deliveries",
+    "id": "G02",
+    "page": "寄样管理",
+    "batch": "B02",
+    "scope": "列表及详情",
+    "previous": "通过",
+    "action": "手机下测主要按钮、图标按钮和删除/关闭入口",
+    "expected": "按项目规范检查实际点击区域至少44×44px；不把图标尺寸当作点击区域；检查中心命中和遮挡"
+  },
+  {
+    "route": "/sample/deliveries",
+    "id": "G05",
+    "page": "寄样管理",
+    "batch": "B02",
+    "scope": "列表及详情",
+    "previous": "通过",
+    "action": "加载完成、动画结束后再次观察可疑尺寸",
+    "expected": "确认缺陷在稳定状态仍存在；不得把骨架屏、动画缩放或插件遮罩当成最终布局"
+  },
+  {
+    "route": "/warehouse/inbound-orders",
+    "id": "A01",
+    "page": "入仓",
+    "batch": "B02",
+    "scope": "导航复核",
+    "previous": "通过",
+    "action": "从菜单进入页面、返回列表、刷新详情",
+    "expected": "标题、选中菜单、URL、内容对应；没有跳错页、空白页或无故丢失当前对象"
+  },
+  {
+    "route": "/warehouse/inbound-orders",
+    "id": "A05",
+    "page": "入仓",
+    "batch": "B02",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "比较有数据、未建档、筛选无结果、加载失败",
+    "expected": "文案准确区分原因；分别提供创建、清空条件、重试等适当入口，不一律显示暂无数据"
+  },
+  {
+    "route": "/warehouse/inbound-orders",
+    "id": "C01",
+    "page": "入仓",
+    "batch": "B02",
+    "scope": "查询回归",
+    "previous": "通过",
+    "action": "输入已有记录关键词→查询→清空/重置",
+    "expected": "结果正确变化；清空恢复原结果；不把只填写未查询误当作查询成功"
+  },
+  {
+    "route": "/warehouse/inbound-orders",
+    "id": "C02",
+    "page": "入仓",
+    "batch": "B02",
+    "scope": "查询回归",
+    "previous": "通过",
+    "action": "查询不存在的安全关键词",
+    "expected": "明确显示没有匹配结果，提供恢复入口；统计范围表达正确"
+  },
+  {
+    "route": "/warehouse/inbound-orders",
+    "id": "C05",
+    "page": "入仓",
+    "batch": "B02",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "打开日期、选择、通知、列设置浮层",
+    "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误"
+  },
+  {
+    "route": "/warehouse/inbound-orders",
+    "id": "C06",
+    "page": "入仓",
+    "batch": "B02",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "操作分页、每页条数、排序（存在时）",
+    "expected": "页码、总数、行顺序正确；变化后不会停在没有结果的失效页；无测试数据则记未测"
+  },
+  {
+    "route": "/warehouse/inbound-orders",
+    "id": "C07",
+    "page": "入仓",
+    "batch": "B02",
+    "scope": "列表及详情",
+    "previous": "通过",
+    "action": "横向滚到表格最后一列，纵向滚到最后一行",
+    "expected": "末列、行操作、分页可达；区分合理的表格局部滚动与整页被撑宽"
+  },
+  {
+    "route": "/warehouse/inbound-orders",
+    "id": "C08",
+    "page": "入仓",
+    "batch": "B02",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "点击不同状态记录的编号/查看入口",
+    "expected": "进入正确对象；已完成状态也保留允许的查看入口，不只有空操作列"
+  },
+  {
+    "route": "/warehouse/inbound-orders",
+    "id": "D01",
+    "page": "入仓",
+    "batch": "B02",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "首次打开新增/编辑",
+    "expected": "标题与模式正确；新增从顶部开始；默认值合理；编辑加载的是当前记录"
+  },
+  {
+    "route": "/warehouse/inbound-orders",
+    "id": "D02",
+    "page": "入仓",
+    "batch": "B02",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "按业务名称或编号选择关联资料",
+    "expected": "无需用户手填内部ID；名称、规格、单位等正确带出；不能把仅显示选择器当作回填已验证"
+  },
+  {
+    "route": "/warehouse/inbound-orders",
+    "id": "D04",
+    "page": "入仓",
+    "batch": "B02",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "在已授权范围内留空必填后触发校验",
+    "expected": "星号明确，字段旁错误常驻，红框及aria-invalid匹配，焦点到错误字段；toast不能作为唯一反馈"
+  },
+  {
+    "route": "/warehouse/inbound-orders",
+    "id": "D05",
+    "page": "入仓",
+    "batch": "B02",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "触发错误后等待toast消失、移焦、补填",
+    "expected": "未修正的字段仍有错误；聚焦蓝框不能覆盖错误色；补填后错误正确清除"
+  },
+  {
+    "route": "/warehouse/inbound-orders",
+    "id": "D07",
+    "page": "入仓",
+    "batch": "B02",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "填写草稿→取消→重开；编辑→取消→新增；切换记录",
+    "expected": "滚动位置重置符合预期；不串用上一条数据；若保留草稿需有明确设计，不暗中残留"
+  },
+  {
+    "route": "/warehouse/inbound-orders",
+    "id": "D08",
+    "page": "入仓",
+    "batch": "B02",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "已授权保存→成功反馈→返回列表→刷新→打开详情",
+    "expected": "保存内容正确且持久；记录数变化合理；不能用关闭弹窗或瞬时成功提示单独证明保存成功"
+  },
+  {
+    "route": "/warehouse/inbound-orders",
+    "id": "D09",
+    "page": "入仓",
+    "batch": "B02",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "查看提交中、失败后恢复（可安全复现时）",
+    "expected": "提交中避免重复动作；失败不丢草稿、不误报成功；无法安全触发时记未测，不制造破坏性故障"
+  },
+  {
+    "route": "/warehouse/inbound-orders",
+    "id": "D10",
+    "page": "入仓",
+    "batch": "B02",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "点击取消、关闭、Escape并观察焦点",
+    "expected": "行为符合设计；退出后焦点合理返回；没有留下遮罩、锁滚动或无法操作的页面"
+  },
+  {
+    "route": "/warehouse/inbound-orders",
+    "id": "F01",
+    "page": "入仓",
+    "batch": "B02",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "对照同一记录的首页、列表、详情、提醒",
+    "expected": "状态、负责人、截止时间和逾期标签一致；时区与自然日含义明确"
+  },
+  {
+    "route": "/warehouse/inbound-orders",
+    "id": "F04",
+    "page": "入仓",
+    "batch": "B02",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "查看异常数据展示",
+    "expected": "超额/负值等异常得到一致解释；不在一处显示负数、另一处截成0。不得为了测试再次制造异常账务"
+  },
+  {
+    "route": "/warehouse/inbound-orders",
+    "id": "G01",
+    "page": "入仓",
+    "batch": "B02",
+    "scope": "列表及详情",
+    "previous": "通过",
+    "action": "三档视口分别打开并操作同一目标区域",
+    "expected": "无整页无意横向溢出；换行有规则；手机单列/多列选择合理，不能只把桌面整体缩小"
+  },
+  {
+    "route": "/warehouse/inbound-orders",
+    "id": "G02",
+    "page": "入仓",
+    "batch": "B02",
+    "scope": "列表及详情",
+    "previous": "通过",
+    "action": "手机下测主要按钮、图标按钮和删除/关闭入口",
+    "expected": "按项目规范检查实际点击区域至少44×44px；不把图标尺寸当作点击区域；检查中心命中和遮挡"
+  },
+  {
+    "route": "/warehouse/inbound-orders",
+    "id": "G05",
+    "page": "入仓",
+    "batch": "B02",
+    "scope": "列表及详情",
+    "previous": "通过",
+    "action": "加载完成、动画结束后再次观察可疑尺寸",
+    "expected": "确认缺陷在稳定状态仍存在；不得把骨架屏、动画缩放或插件遮罩当成最终布局"
+  },
+  {
+    "route": "/warehouse/inbound-plans",
+    "id": "A05",
+    "page": "入库计划",
+    "batch": "B02",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "比较有数据、未建档、筛选无结果、加载失败",
+    "expected": "文案准确区分原因；分别提供创建、清空条件、重试等适当入口，不一律显示暂无数据"
+  },
+  {
+    "route": "/warehouse/inbound-plans",
+    "id": "C06",
+    "page": "入库计划",
+    "batch": "B02",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "操作分页、每页条数、排序（存在时）",
+    "expected": "页码、总数、行顺序正确；变化后不会停在没有结果的失效页；无测试数据则记未测"
+  },
+  {
+    "route": "/warehouse/inbound-plans",
+    "id": "C08",
+    "page": "入库计划",
+    "batch": "B02",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "点击不同状态记录的编号/查看入口",
+    "expected": "进入正确对象；已完成状态也保留允许的查看入口，不只有空操作列"
+  },
+  {
+    "route": "/warehouse/inbound-plans",
+    "id": "D03",
+    "page": "入库计划",
+    "batch": "B02",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "切换关联对象、清空选择",
+    "expected": "旧对象的派生字段随之更新或清空；不会留下上一客户/商品的资料"
+  },
+  {
+    "route": "/warehouse/inbound-plans",
+    "id": "D07",
+    "page": "入库计划",
+    "batch": "B02",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "填写草稿→取消→重开；编辑→取消→新增；切换记录",
+    "expected": "滚动位置重置符合预期；不串用上一条数据；若保留草稿需有明确设计，不暗中残留"
+  },
+  {
+    "route": "/warehouse/inbound-plans",
+    "id": "D08",
+    "page": "入库计划",
+    "batch": "B02",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "已授权保存→成功反馈→返回列表→刷新→打开详情",
+    "expected": "保存内容正确且持久；记录数变化合理；不能用关闭弹窗或瞬时成功提示单独证明保存成功"
+  },
+  {
+    "route": "/warehouse/inbound-plans",
+    "id": "D09",
+    "page": "入库计划",
+    "batch": "B02",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "查看提交中、失败后恢复（可安全复现时）",
+    "expected": "提交中避免重复动作；失败不丢草稿、不误报成功；无法安全触发时记未测，不制造破坏性故障"
+  },
+  {
+    "route": "/warehouse/inbound-plans",
+    "id": "F01",
+    "page": "入库计划",
+    "batch": "B02",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "对照同一记录的首页、列表、详情、提醒",
+    "expected": "状态、负责人、截止时间和逾期标签一致；时区与自然日含义明确"
+  },
+  {
+    "route": "/warehouse/inbound-plans",
+    "id": "F04",
+    "page": "入库计划",
+    "batch": "B02",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "查看异常数据展示",
+    "expected": "超额/负值等异常得到一致解释；不在一处显示负数、另一处截成0。不得为了测试再次制造异常账务"
+  },
+  {
+    "route": "/warehouse/inbound-plans",
+    "id": "G05",
+    "page": "入库计划",
+    "batch": "B02",
+    "scope": "稳定布局",
+    "previous": "通过",
+    "action": "加载完成、动画结束后再次观察可疑尺寸",
+    "expected": "确认缺陷在稳定状态仍存在；不得把骨架屏、动画缩放或插件遮罩当成最终布局"
+  },
+  {
+    "route": "/warehouse/outbound-plans",
+    "id": "A01",
+    "page": "出库计划",
+    "batch": "B02",
+    "scope": "导航复核",
+    "previous": "通过",
+    "action": "从菜单进入页面、返回列表、刷新详情",
+    "expected": "标题、选中菜单、URL、内容对应；没有跳错页、空白页或无故丢失当前对象"
+  },
+  {
+    "route": "/warehouse/outbound-plans",
+    "id": "A05",
+    "page": "出库计划",
+    "batch": "B02",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "比较有数据、未建档、筛选无结果、加载失败",
+    "expected": "文案准确区分原因；分别提供创建、清空条件、重试等适当入口，不一律显示暂无数据"
+  },
+  {
+    "route": "/warehouse/outbound-plans",
+    "id": "C01",
+    "page": "出库计划",
+    "batch": "B02",
+    "scope": "查询回归",
+    "previous": "通过",
+    "action": "输入已有记录关键词→查询→清空/重置",
+    "expected": "结果正确变化；清空恢复原结果；不把只填写未查询误当作查询成功"
+  },
+  {
+    "route": "/warehouse/outbound-plans",
+    "id": "C02",
+    "page": "出库计划",
+    "batch": "B02",
+    "scope": "查询回归",
+    "previous": "通过",
+    "action": "查询不存在的安全关键词",
+    "expected": "明确显示没有匹配结果，提供恢复入口；统计范围表达正确"
+  },
+  {
+    "route": "/warehouse/outbound-plans",
+    "id": "C06",
+    "page": "出库计划",
+    "batch": "B02",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "操作分页、每页条数、排序（存在时）",
+    "expected": "页码、总数、行顺序正确；变化后不会停在没有结果的失效页；无测试数据则记未测"
+  },
+  {
+    "route": "/warehouse/outbound-plans",
+    "id": "C07",
+    "page": "出库计划",
+    "batch": "B02",
+    "scope": "列表及详情",
+    "previous": "通过",
+    "action": "横向滚到表格最后一列，纵向滚到最后一行",
+    "expected": "末列、行操作、分页可达；区分合理的表格局部滚动与整页被撑宽"
+  },
+  {
+    "route": "/warehouse/outbound-plans",
+    "id": "C08",
+    "page": "出库计划",
+    "batch": "B02",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "点击不同状态记录的编号/查看入口",
+    "expected": "进入正确对象；已完成状态也保留允许的查看入口，不只有空操作列"
+  },
+  {
+    "route": "/warehouse/outbound-plans",
+    "id": "D03",
+    "page": "出库计划",
+    "batch": "B02",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "切换关联对象、清空选择",
+    "expected": "旧对象的派生字段随之更新或清空；不会留下上一客户/商品的资料"
+  },
+  {
+    "route": "/warehouse/outbound-plans",
+    "id": "D07",
+    "page": "出库计划",
+    "batch": "B02",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "填写草稿→取消→重开；编辑→取消→新增；切换记录",
+    "expected": "滚动位置重置符合预期；不串用上一条数据；若保留草稿需有明确设计，不暗中残留"
+  },
+  {
+    "route": "/warehouse/outbound-plans",
+    "id": "D08",
+    "page": "出库计划",
+    "batch": "B02",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "已授权保存→成功反馈→返回列表→刷新→打开详情",
+    "expected": "保存内容正确且持久；记录数变化合理；不能用关闭弹窗或瞬时成功提示单独证明保存成功"
+  },
+  {
+    "route": "/warehouse/outbound-plans",
+    "id": "D09",
+    "page": "出库计划",
+    "batch": "B02",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "查看提交中、失败后恢复（可安全复现时）",
+    "expected": "提交中避免重复动作；失败不丢草稿、不误报成功；无法安全触发时记未测，不制造破坏性故障"
+  },
+  {
+    "route": "/warehouse/outbound-plans",
+    "id": "F01",
+    "page": "出库计划",
+    "batch": "B02",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "对照同一记录的首页、列表、详情、提醒",
+    "expected": "状态、负责人、截止时间和逾期标签一致；时区与自然日含义明确"
+  },
+  {
+    "route": "/warehouse/outbound-plans",
+    "id": "F04",
+    "page": "出库计划",
+    "batch": "B02",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "查看异常数据展示",
+    "expected": "超额/负值等异常得到一致解释；不在一处显示负数、另一处截成0。不得为了测试再次制造异常账务"
+  },
+  {
+    "route": "/warehouse/outbound-plans",
+    "id": "G01",
+    "page": "出库计划",
+    "batch": "B02",
+    "scope": "列表及详情",
+    "previous": "通过",
+    "action": "三档视口分别打开并操作同一目标区域",
+    "expected": "无整页无意横向溢出；换行有规则；手机单列/多列选择合理，不能只把桌面整体缩小"
+  },
+  {
+    "route": "/warehouse/outbound-plans",
+    "id": "G02",
+    "page": "出库计划",
+    "batch": "B02",
+    "scope": "列表及详情",
+    "previous": "通过",
+    "action": "手机下测主要按钮、图标按钮和删除/关闭入口",
+    "expected": "按项目规范检查实际点击区域至少44×44px；不把图标尺寸当作点击区域；检查中心命中和遮挡"
+  },
+  {
+    "route": "/warehouse/outbound-plans",
+    "id": "G05",
+    "page": "出库计划",
+    "batch": "B02",
+    "scope": "列表及详情",
+    "previous": "通过",
+    "action": "加载完成、动画结束后再次观察可疑尺寸",
+    "expected": "确认缺陷在稳定状态仍存在；不得把骨架屏、动画缩放或插件遮罩当成最终布局"
+  },
+  {
+    "route": "/warehouse/outbound-orders",
+    "id": "A01",
+    "page": "货物出库",
+    "batch": "B02",
+    "scope": "导航复核",
+    "previous": "通过",
+    "action": "从菜单进入页面、返回列表、刷新详情",
+    "expected": "标题、选中菜单、URL、内容对应；没有跳错页、空白页或无故丢失当前对象"
+  },
+  {
+    "route": "/warehouse/outbound-orders",
+    "id": "A05",
+    "page": "货物出库",
+    "batch": "B02",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "比较有数据、未建档、筛选无结果、加载失败",
+    "expected": "文案准确区分原因；分别提供创建、清空条件、重试等适当入口，不一律显示暂无数据"
+  },
+  {
+    "route": "/warehouse/outbound-orders",
+    "id": "C01",
+    "page": "货物出库",
+    "batch": "B02",
+    "scope": "查询回归",
+    "previous": "通过",
+    "action": "输入已有记录关键词→查询→清空/重置",
+    "expected": "结果正确变化；清空恢复原结果；不把只填写未查询误当作查询成功"
+  },
+  {
+    "route": "/warehouse/outbound-orders",
+    "id": "C02",
+    "page": "货物出库",
+    "batch": "B02",
+    "scope": "查询回归",
+    "previous": "通过",
+    "action": "查询不存在的安全关键词",
+    "expected": "明确显示没有匹配结果，提供恢复入口；统计范围表达正确"
+  },
+  {
+    "route": "/warehouse/outbound-orders",
+    "id": "C06",
+    "page": "货物出库",
+    "batch": "B02",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "操作分页、每页条数、排序（存在时）",
+    "expected": "页码、总数、行顺序正确；变化后不会停在没有结果的失效页；无测试数据则记未测"
+  },
+  {
+    "route": "/warehouse/outbound-orders",
+    "id": "C07",
+    "page": "货物出库",
+    "batch": "B02",
+    "scope": "列表及详情",
+    "previous": "通过",
+    "action": "横向滚到表格最后一列，纵向滚到最后一行",
+    "expected": "末列、行操作、分页可达；区分合理的表格局部滚动与整页被撑宽"
+  },
+  {
+    "route": "/warehouse/outbound-orders",
+    "id": "C08",
+    "page": "货物出库",
+    "batch": "B02",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "点击不同状态记录的编号/查看入口",
+    "expected": "进入正确对象；已完成状态也保留允许的查看入口，不只有空操作列"
+  },
+  {
+    "route": "/warehouse/outbound-orders",
+    "id": "D01",
+    "page": "货物出库",
+    "batch": "B02",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "首次打开新增/编辑",
+    "expected": "标题与模式正确；新增从顶部开始；默认值合理；编辑加载的是当前记录"
+  },
+  {
+    "route": "/warehouse/outbound-orders",
+    "id": "D03",
+    "page": "货物出库",
+    "batch": "B02",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "切换关联对象、清空选择",
+    "expected": "旧对象的派生字段随之更新或清空；不会留下上一客户/商品的资料"
+  },
+  {
+    "route": "/warehouse/outbound-orders",
+    "id": "D07",
+    "page": "货物出库",
+    "batch": "B02",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "填写草稿→取消→重开；编辑→取消→新增；切换记录",
+    "expected": "滚动位置重置符合预期；不串用上一条数据；若保留草稿需有明确设计，不暗中残留"
+  },
+  {
+    "route": "/warehouse/outbound-orders",
+    "id": "D08",
+    "page": "货物出库",
+    "batch": "B02",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "已授权保存→成功反馈→返回列表→刷新→打开详情",
+    "expected": "保存内容正确且持久；记录数变化合理；不能用关闭弹窗或瞬时成功提示单独证明保存成功"
+  },
+  {
+    "route": "/warehouse/outbound-orders",
+    "id": "D09",
+    "page": "货物出库",
+    "batch": "B02",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "查看提交中、失败后恢复（可安全复现时）",
+    "expected": "提交中避免重复动作；失败不丢草稿、不误报成功；无法安全触发时记未测，不制造破坏性故障"
+  },
+  {
+    "route": "/warehouse/outbound-orders",
+    "id": "D10",
+    "page": "货物出库",
+    "batch": "B02",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "点击取消、关闭、Escape并观察焦点",
+    "expected": "行为符合设计；退出后焦点合理返回；没有留下遮罩、锁滚动或无法操作的页面"
+  },
+  {
+    "route": "/warehouse/outbound-orders",
+    "id": "F01",
+    "page": "货物出库",
+    "batch": "B02",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "对照同一记录的首页、列表、详情、提醒",
+    "expected": "状态、负责人、截止时间和逾期标签一致；时区与自然日含义明确"
+  },
+  {
+    "route": "/warehouse/outbound-orders",
+    "id": "F04",
+    "page": "货物出库",
+    "batch": "B02",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "查看异常数据展示",
+    "expected": "超额/负值等异常得到一致解释；不在一处显示负数、另一处截成0。不得为了测试再次制造异常账务"
+  },
+  {
+    "route": "/warehouse/outbound-orders",
+    "id": "G01",
+    "page": "货物出库",
+    "batch": "B02",
+    "scope": "列表及详情",
+    "previous": "通过",
+    "action": "三档视口分别打开并操作同一目标区域",
+    "expected": "无整页无意横向溢出；换行有规则；手机单列/多列选择合理，不能只把桌面整体缩小"
+  },
+  {
+    "route": "/warehouse/outbound-orders",
+    "id": "G02",
+    "page": "货物出库",
+    "batch": "B02",
+    "scope": "列表及详情",
+    "previous": "通过",
+    "action": "手机下测主要按钮、图标按钮和删除/关闭入口",
+    "expected": "按项目规范检查实际点击区域至少44×44px；不把图标尺寸当作点击区域；检查中心命中和遮挡"
+  },
+  {
+    "route": "/warehouse/outbound-orders",
+    "id": "G05",
+    "page": "货物出库",
+    "batch": "B02",
+    "scope": "列表及详情",
+    "previous": "通过",
+    "action": "加载完成、动画结束后再次观察可疑尺寸",
+    "expected": "确认缺陷在稳定状态仍存在；不得把骨架屏、动画缩放或插件遮罩当成最终布局"
+  },
+  {
+    "route": "/warehouse/stocktakes",
+    "id": "A05",
+    "page": "库存盘点",
+    "batch": "B02",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "比较有数据、未建档、筛选无结果、加载失败",
+    "expected": "文案准确区分原因；分别提供创建、清空条件、重试等适当入口，不一律显示暂无数据"
+  },
+  {
+    "route": "/warehouse/stocktakes",
+    "id": "C06",
+    "page": "库存盘点",
+    "batch": "B02",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "操作分页、每页条数、排序（存在时）",
+    "expected": "页码、总数、行顺序正确；变化后不会停在没有结果的失效页；无测试数据则记未测"
+  },
+  {
+    "route": "/warehouse/stocktakes",
+    "id": "C08",
+    "page": "库存盘点",
+    "batch": "B02",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "点击不同状态记录的编号/查看入口",
+    "expected": "进入正确对象；已完成状态也保留允许的查看入口，不只有空操作列"
+  },
+  {
+    "route": "/warehouse/stocktakes",
+    "id": "D08",
+    "page": "库存盘点",
+    "batch": "B02",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "已授权保存→成功反馈→返回列表→刷新→打开详情",
+    "expected": "保存内容正确且持久；记录数变化合理；不能用关闭弹窗或瞬时成功提示单独证明保存成功"
+  },
+  {
+    "route": "/warehouse/stocktakes",
+    "id": "D09",
+    "page": "库存盘点",
+    "batch": "B02",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "查看提交中、失败后恢复（可安全复现时）",
+    "expected": "提交中避免重复动作；失败不丢草稿、不误报成功；无法安全触发时记未测，不制造破坏性故障"
+  },
+  {
+    "route": "/warehouse/stocktakes",
+    "id": "D10",
+    "page": "库存盘点",
+    "batch": "B02",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "点击取消、关闭、Escape并观察焦点",
+    "expected": "行为符合设计；退出后焦点合理返回；没有留下遮罩、锁滚动或无法操作的页面"
+  },
+  {
+    "route": "/warehouse/stocktakes",
+    "id": "F05",
+    "page": "库存盘点",
+    "batch": "B02",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "从业务起点走到目标结果（仅授权动作）",
+    "expected": "路径有下一步，缺少基础资料时有合理入口；中途取消不会丢失不该丢的内容"
+  },
+  {
+    "route": "/warehouse/stocktakes",
+    "id": "G03",
+    "page": "库存盘点",
+    "batch": "B02",
+    "scope": "修复复验",
+    "previous": "通过",
+    "action": "用Tab、Shift+Tab、Enter、Escape操作代表性控件",
+    "expected": "焦点可见、顺序合理；弹窗焦点受控；关闭后可恢复操作；工具链疑点另记待复核"
+  },
+  {
+    "route": "/warehouse/stocktakes",
+    "id": "G04",
+    "page": "库存盘点",
+    "batch": "B02",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "共享CSS/组件修复后检查使用页面",
+    "expected": "先列出已知使用页；每个受影响布局至少验证一次，覆盖列表、详情、弹窗和移动端，不从单页通过推断全站"
+  },
+  {
+    "route": "/warehouse/stocktakes",
+    "id": "G05",
+    "page": "库存盘点",
+    "batch": "B02",
+    "scope": "稳定布局",
+    "previous": "通过",
+    "action": "加载完成、动画结束后再次观察可疑尺寸",
+    "expected": "确认缺陷在稳定状态仍存在；不得把骨架屏、动画缩放或插件遮罩当成最终布局"
+  },
+  {
+    "route": "/",
+    "id": "A02",
+    "page": "工作台",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "阅读标题、字段、按钮、说明",
+    "expected": "使用一致业务术语；无无意义重复标题、未翻译状态码；内部ID不替代姓名/编号。确有审计用途的ID可保留并说明用途"
+  },
+  {
+    "route": "/",
+    "id": "A05",
+    "page": "工作台",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "比较有数据、未建档、筛选无结果、加载失败",
+    "expected": "文案准确区分原因；分别提供创建、清空条件、重试等适当入口，不一律显示暂无数据"
+  },
+  {
+    "route": "/",
+    "id": "B01",
+    "page": "工作台",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "对照同一工具栏的输入、选择、日期、按钮",
+    "expected": "同类控件高度与上下边缘一致；差异有明确设计目的；不能只检查外框而忽略内容"
+  },
+  {
+    "route": "/",
+    "id": "B02",
+    "page": "工作台",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "查看普通、聚焦、填写后的控件内容",
+    "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下"
+  },
+  {
+    "route": "/",
+    "id": "B05",
+    "page": "工作台",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "比较标题→说明→工具栏→表格间距",
+    "expected": "间距有统一层级；不出现上方大片空白、下方贴在一起的失衡布局"
+  },
+  {
+    "route": "/",
+    "id": "B06",
+    "page": "工作台",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "查看帮助文字、placeholder、状态和禁用态",
+    "expected": "正常文字可读，禁用态单独区分。普通文字对比度以4.5:1为检查目标；记录实际颜色、背景和透明度，不凭截图猜数值"
+  },
+  {
+    "route": "/",
+    "id": "C08",
+    "page": "工作台",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "点击不同状态记录的编号/查看入口",
+    "expected": "进入正确对象；已完成状态也保留允许的查看入口，不只有空操作列"
+  },
+  {
+    "route": "/",
+    "id": "D06",
+    "page": "工作台",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "滚动长表单和多段操作区",
+    "expected": "所有字段、帮助文字和每段按钮可达；固定标题/底栏不遮住最终可操作内容"
+  },
+  {
+    "route": "/",
+    "id": "D09",
+    "page": "工作台",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "查看提交中、失败后恢复（可安全复现时）",
+    "expected": "提交中避免重复动作；失败不丢草稿、不误报成功；无法安全触发时记未测，不制造破坏性故障"
+  },
+  {
+    "route": "/",
+    "id": "G03",
+    "page": "工作台",
+    "batch": "B03",
+    "scope": "修复复验",
+    "previous": "通过",
+    "action": "用Tab、Shift+Tab、Enter、Escape操作代表性控件",
+    "expected": "焦点可见、顺序合理；弹窗焦点受控；关闭后可恢复操作；工具链疑点另记待复核"
+  },
+  {
+    "route": "/",
+    "id": "G04",
+    "page": "工作台",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "共享CSS/组件修复后检查使用页面",
+    "expected": "先列出已知使用页；每个受影响布局至少验证一次，覆盖列表、详情、弹窗和移动端，不从单页通过推断全站"
+  },
+  {
+    "route": "/",
+    "id": "G05",
+    "page": "工作台",
+    "batch": "B03",
+    "scope": "稳定布局",
+    "previous": "通过",
+    "action": "加载完成、动画结束后再次观察可疑尺寸",
+    "expected": "确认缺陷在稳定状态仍存在；不得把骨架屏、动画缩放或插件遮罩当成最终布局"
+  },
+  {
+    "route": "/finance",
+    "id": "A05",
+    "page": "财务摘要父入口",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "比较有数据、未建档、筛选无结果、加载失败",
+    "expected": "文案准确区分原因；分别提供创建、清空条件、重试等适当入口，不一律显示暂无数据"
+  },
+  {
+    "route": "/finance",
+    "id": "F04",
+    "page": "财务摘要父入口",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "查看异常数据展示",
+    "expected": "超额/负值等异常得到一致解释；不在一处显示负数、另一处截成0。不得为了测试再次制造异常账务"
+  },
+  {
+    "route": "/finance",
+    "id": "G04",
+    "page": "财务摘要父入口",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "共享CSS/组件修复后检查使用页面",
+    "expected": "先列出已知使用页；每个受影响布局至少验证一次，覆盖列表、详情、弹窗和移动端，不从单页通过推断全站"
+  },
+  {
+    "route": "/finance",
+    "id": "G05",
+    "page": "财务摘要父入口",
+    "batch": "B03",
+    "scope": "稳定布局",
+    "previous": "通过",
+    "action": "加载完成、动画结束后再次观察可疑尺寸",
+    "expected": "确认缺陷在稳定状态仍存在；不得把骨架屏、动画缩放或插件遮罩当成最终布局"
+  },
+  {
+    "route": "/finance/overview",
+    "id": "A06",
+    "page": "经营总览",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "查看已完成、已关闭、停用对象",
+    "expected": "主标题和明细标题与状态一致；仍能执行被允许的只读查看；无需绕到别的模块找结果"
+  },
+  {
+    "route": "/finance/overview",
+    "id": "G03",
+    "page": "经营总览",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "用Tab、Shift+Tab、Enter、Escape操作代表性控件",
+    "expected": "焦点可见、顺序合理；弹窗焦点受控；关闭后可恢复操作；工具链疑点另记待复核"
+  },
+  {
+    "route": "/finance/overview",
+    "id": "G04",
+    "page": "经营总览",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "共享CSS/组件修复后检查使用页面",
+    "expected": "先列出已知使用页；每个受影响布局至少验证一次，覆盖列表、详情、弹窗和移动端，不从单页通过推断全站"
+  },
+  {
+    "route": "/finance/overview",
+    "id": "G05",
+    "page": "经营总览",
+    "batch": "B03",
+    "scope": "稳定布局",
+    "previous": "通过",
+    "action": "加载完成、动画结束后再次观察可疑尺寸",
+    "expected": "确认缺陷在稳定状态仍存在；不得把骨架屏、动画缩放或插件遮罩当成最终布局"
+  },
+  {
+    "route": "/finance/receipts",
+    "id": "A01",
+    "page": "收款管理",
+    "batch": "B03",
+    "scope": "导航复核",
+    "previous": "通过",
+    "action": "从菜单进入页面、返回列表、刷新详情",
+    "expected": "标题、选中菜单、URL、内容对应；没有跳错页、空白页或无故丢失当前对象"
+  },
+  {
+    "route": "/finance/receipts",
+    "id": "C06",
+    "page": "收款管理",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "操作分页、每页条数、排序（存在时）",
+    "expected": "页码、总数、行顺序正确；变化后不会停在没有结果的失效页；无测试数据则记未测"
+  },
+  {
+    "route": "/finance/receipts",
+    "id": "C08",
+    "page": "收款管理",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "点击不同状态记录的编号/查看入口",
+    "expected": "进入正确对象；已完成状态也保留允许的查看入口，不只有空操作列"
+  },
+  {
+    "route": "/finance/receipts",
+    "id": "D07",
+    "page": "收款管理",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "填写草稿→取消→重开；编辑→取消→新增；切换记录",
+    "expected": "滚动位置重置符合预期；不串用上一条数据；若保留草稿需有明确设计，不暗中残留"
+  },
+  {
+    "route": "/finance/receipts",
+    "id": "D08",
+    "page": "收款管理",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "已授权保存→成功反馈→返回列表→刷新→打开详情",
+    "expected": "保存内容正确且持久；记录数变化合理；不能用关闭弹窗或瞬时成功提示单独证明保存成功"
+  },
+  {
+    "route": "/finance/receipts",
+    "id": "D09",
+    "page": "收款管理",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "查看提交中、失败后恢复（可安全复现时）",
+    "expected": "提交中避免重复动作；失败不丢草稿、不误报成功；无法安全触发时记未测，不制造破坏性故障"
+  },
+  {
+    "route": "/finance/receipts",
+    "id": "F01",
+    "page": "收款管理",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "对照同一记录的首页、列表、详情、提醒",
+    "expected": "状态、负责人、截止时间和逾期标签一致；时区与自然日含义明确"
+  },
+  {
+    "route": "/finance/receipts",
+    "id": "F05",
+    "page": "收款管理",
+    "batch": "B03",
+    "scope": "修复复验",
+    "previous": "通过",
+    "action": "从业务起点走到目标结果（仅授权动作）",
+    "expected": "路径有下一步，缺少基础资料时有合理入口；中途取消不会丢失不该丢的内容"
+  },
+  {
+    "route": "/finance/receipts",
+    "id": "G05",
+    "page": "收款管理",
+    "batch": "B03",
+    "scope": "稳定布局",
+    "previous": "通过",
+    "action": "加载完成、动画结束后再次观察可疑尺寸",
+    "expected": "确认缺陷在稳定状态仍存在；不得把骨架屏、动画缩放或插件遮罩当成最终布局"
+  },
+  {
+    "route": "/finance/payments",
+    "id": "A01",
+    "page": "付款管理",
+    "batch": "B03",
+    "scope": "导航复核",
+    "previous": "通过",
+    "action": "从菜单进入页面、返回列表、刷新详情",
+    "expected": "标题、选中菜单、URL、内容对应；没有跳错页、空白页或无故丢失当前对象"
+  },
+  {
+    "route": "/finance/payments",
+    "id": "A05",
+    "page": "付款管理",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "比较有数据、未建档、筛选无结果、加载失败",
+    "expected": "文案准确区分原因；分别提供创建、清空条件、重试等适当入口，不一律显示暂无数据"
+  },
+  {
+    "route": "/finance/payments",
+    "id": "C06",
+    "page": "付款管理",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "操作分页、每页条数、排序（存在时）",
+    "expected": "页码、总数、行顺序正确；变化后不会停在没有结果的失效页；无测试数据则记未测"
+  },
+  {
+    "route": "/finance/payments",
+    "id": "C08",
+    "page": "付款管理",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "点击不同状态记录的编号/查看入口",
+    "expected": "进入正确对象；已完成状态也保留允许的查看入口，不只有空操作列"
+  },
+  {
+    "route": "/finance/payments",
+    "id": "D08",
+    "page": "付款管理",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "已授权保存→成功反馈→返回列表→刷新→打开详情",
+    "expected": "保存内容正确且持久；记录数变化合理；不能用关闭弹窗或瞬时成功提示单独证明保存成功"
+  },
+  {
+    "route": "/finance/payments",
+    "id": "D09",
+    "page": "付款管理",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "查看提交中、失败后恢复（可安全复现时）",
+    "expected": "提交中避免重复动作；失败不丢草稿、不误报成功；无法安全触发时记未测，不制造破坏性故障"
+  },
+  {
+    "route": "/finance/payments",
+    "id": "F01",
+    "page": "付款管理",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "对照同一记录的首页、列表、详情、提醒",
+    "expected": "状态、负责人、截止时间和逾期标签一致；时区与自然日含义明确"
+  },
+  {
+    "route": "/finance/payments",
+    "id": "F05",
+    "page": "付款管理",
+    "batch": "B03",
+    "scope": "修复复验",
+    "previous": "通过",
+    "action": "从业务起点走到目标结果（仅授权动作）",
+    "expected": "路径有下一步，缺少基础资料时有合理入口；中途取消不会丢失不该丢的内容"
+  },
+  {
+    "route": "/finance/payments",
+    "id": "G05",
+    "page": "付款管理",
+    "batch": "B03",
+    "scope": "稳定布局",
+    "previous": "通过",
+    "action": "加载完成、动画结束后再次观察可疑尺寸",
+    "expected": "确认缺陷在稳定状态仍存在；不得把骨架屏、动画缩放或插件遮罩当成最终布局"
+  },
+  {
+    "route": "/finance/fees",
+    "id": "B08",
+    "page": "付费管理",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "用正常长度及较长测试文字观察字段/表格",
+    "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式"
+  },
+  {
+    "route": "/finance/fees",
+    "id": "C06",
+    "page": "付费管理",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "操作分页、每页条数、排序（存在时）",
+    "expected": "页码、总数、行顺序正确；变化后不会停在没有结果的失效页；无测试数据则记未测"
+  },
+  {
+    "route": "/finance/fees",
+    "id": "C08",
+    "page": "付费管理",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "点击不同状态记录的编号/查看入口",
+    "expected": "进入正确对象；已完成状态也保留允许的查看入口，不只有空操作列"
+  },
+  {
+    "route": "/finance/fees",
+    "id": "D07",
+    "page": "付费管理",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "填写草稿→取消→重开；编辑→取消→新增；切换记录",
+    "expected": "滚动位置重置符合预期；不串用上一条数据；若保留草稿需有明确设计，不暗中残留"
+  },
+  {
+    "route": "/finance/fees",
+    "id": "D08",
+    "page": "付费管理",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "已授权保存→成功反馈→返回列表→刷新→打开详情",
+    "expected": "保存内容正确且持久；记录数变化合理；不能用关闭弹窗或瞬时成功提示单独证明保存成功"
+  },
+  {
+    "route": "/finance/fees",
+    "id": "D09",
+    "page": "付费管理",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "查看提交中、失败后恢复（可安全复现时）",
+    "expected": "提交中避免重复动作；失败不丢草稿、不误报成功；无法安全触发时记未测，不制造破坏性故障"
+  },
+  {
+    "route": "/finance/fees",
+    "id": "F01",
+    "page": "付费管理",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "对照同一记录的首页、列表、详情、提醒",
+    "expected": "状态、负责人、截止时间和逾期标签一致；时区与自然日含义明确"
+  },
+  {
+    "route": "/finance/fees",
+    "id": "F04",
+    "page": "付费管理",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "查看异常数据展示",
+    "expected": "超额/负值等异常得到一致解释；不在一处显示负数、另一处截成0。不得为了测试再次制造异常账务"
+  },
+  {
+    "route": "/finance/fees",
+    "id": "F05",
+    "page": "付费管理",
+    "batch": "B03",
+    "scope": "修复复验",
+    "previous": "通过",
+    "action": "从业务起点走到目标结果（仅授权动作）",
+    "expected": "路径有下一步，缺少基础资料时有合理入口；中途取消不会丢失不该丢的内容"
+  },
+  {
+    "route": "/finance/fees",
+    "id": "G05",
+    "page": "付费管理",
+    "batch": "B03",
+    "scope": "稳定布局",
+    "previous": "通过",
+    "action": "加载完成、动画结束后再次观察可疑尺寸",
+    "expected": "确认缺陷在稳定状态仍存在；不得把骨架屏、动画缩放或插件遮罩当成最终布局"
+  },
+  {
+    "route": "/finance/tax",
+    "id": "C06",
+    "page": "核销退税",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "操作分页、每页条数、排序（存在时）",
+    "expected": "页码、总数、行顺序正确；变化后不会停在没有结果的失效页；无测试数据则记未测"
+  },
+  {
+    "route": "/finance/tax",
+    "id": "D04",
+    "page": "核销退税",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "在已授权范围内留空必填后触发校验",
+    "expected": "星号明确，字段旁错误常驻，红框及aria-invalid匹配，焦点到错误字段；toast不能作为唯一反馈"
+  },
+  {
+    "route": "/finance/tax",
+    "id": "D05",
+    "page": "核销退税",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "触发错误后等待toast消失、移焦、补填",
+    "expected": "未修正的字段仍有错误；聚焦蓝框不能覆盖错误色；补填后错误正确清除"
+  },
+  {
+    "route": "/finance/tax",
+    "id": "D07",
+    "page": "核销退税",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "填写草稿→取消→重开；编辑→取消→新增；切换记录",
+    "expected": "滚动位置重置符合预期；不串用上一条数据；若保留草稿需有明确设计，不暗中残留"
+  },
+  {
+    "route": "/finance/tax",
+    "id": "D08",
+    "page": "核销退税",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "已授权保存→成功反馈→返回列表→刷新→打开详情",
+    "expected": "保存内容正确且持久；记录数变化合理；不能用关闭弹窗或瞬时成功提示单独证明保存成功"
+  },
+  {
+    "route": "/finance/tax",
+    "id": "D09",
+    "page": "核销退税",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "查看提交中、失败后恢复（可安全复现时）",
+    "expected": "提交中避免重复动作；失败不丢草稿、不误报成功；无法安全触发时记未测，不制造破坏性故障"
+  },
+  {
+    "route": "/finance/tax",
+    "id": "F01",
+    "page": "核销退税",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "对照同一记录的首页、列表、详情、提醒",
+    "expected": "状态、负责人、截止时间和逾期标签一致；时区与自然日含义明确"
+  },
+  {
+    "route": "/finance/tax",
+    "id": "F04",
+    "page": "核销退税",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "查看异常数据展示",
+    "expected": "超额/负值等异常得到一致解释；不在一处显示负数、另一处截成0。不得为了测试再次制造异常账务"
+  },
+  {
+    "route": "/finance/tax",
+    "id": "F05",
+    "page": "核销退税",
+    "batch": "B03",
+    "scope": "修复复验",
+    "previous": "通过",
+    "action": "从业务起点走到目标结果（仅授权动作）",
+    "expected": "路径有下一步，缺少基础资料时有合理入口；中途取消不会丢失不该丢的内容"
+  },
+  {
+    "route": "/finance/tax",
+    "id": "G05",
+    "page": "核销退税",
+    "batch": "B03",
+    "scope": "稳定布局",
+    "previous": "通过",
+    "action": "加载完成、动画结束后再次观察可疑尺寸",
+    "expected": "确认缺陷在稳定状态仍存在；不得把骨架屏、动画缩放或插件遮罩当成最终布局"
+  },
+  {
+    "route": "/finance/misc",
+    "id": "A06",
+    "page": "杂费管理",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "查看已完成、已关闭、停用对象",
+    "expected": "主标题和明细标题与状态一致；仍能执行被允许的只读查看；无需绕到别的模块找结果"
+  },
+  {
+    "route": "/finance/misc",
+    "id": "C06",
+    "page": "杂费管理",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "操作分页、每页条数、排序（存在时）",
+    "expected": "页码、总数、行顺序正确；变化后不会停在没有结果的失效页；无测试数据则记未测"
+  },
+  {
+    "route": "/finance/misc",
+    "id": "C08",
+    "page": "杂费管理",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "点击不同状态记录的编号/查看入口",
+    "expected": "进入正确对象；已完成状态也保留允许的查看入口，不只有空操作列"
+  },
+  {
+    "route": "/finance/misc",
+    "id": "D02",
+    "page": "杂费管理",
+    "batch": "B03",
+    "scope": "修复复验",
+    "previous": "通过",
+    "action": "按业务名称或编号选择关联资料",
+    "expected": "无需用户手填内部ID；名称、规格、单位等正确带出；不能把仅显示选择器当作回填已验证"
+  },
+  {
+    "route": "/finance/misc",
+    "id": "D03",
+    "page": "杂费管理",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "切换关联对象、清空选择",
+    "expected": "旧对象的派生字段随之更新或清空；不会留下上一客户/商品的资料"
+  },
+  {
+    "route": "/finance/misc",
+    "id": "D07",
+    "page": "杂费管理",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "填写草稿→取消→重开；编辑→取消→新增；切换记录",
+    "expected": "滚动位置重置符合预期；不串用上一条数据；若保留草稿需有明确设计，不暗中残留"
+  },
+  {
+    "route": "/finance/misc",
+    "id": "D08",
+    "page": "杂费管理",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "已授权保存→成功反馈→返回列表→刷新→打开详情",
+    "expected": "保存内容正确且持久；记录数变化合理；不能用关闭弹窗或瞬时成功提示单独证明保存成功"
+  },
+  {
+    "route": "/finance/misc",
+    "id": "D09",
+    "page": "杂费管理",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "查看提交中、失败后恢复（可安全复现时）",
+    "expected": "提交中避免重复动作；失败不丢草稿、不误报成功；无法安全触发时记未测，不制造破坏性故障"
+  },
+  {
+    "route": "/finance/misc",
+    "id": "F01",
+    "page": "杂费管理",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "对照同一记录的首页、列表、详情、提醒",
+    "expected": "状态、负责人、截止时间和逾期标签一致；时区与自然日含义明确"
+  },
+  {
+    "route": "/finance/misc",
+    "id": "F03",
+    "page": "杂费管理",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "用页面现有金额核算比例、单位和舍入",
+    "expected": "比例只转换一次；百分号、币种和小数位正确；不同币种不无说明相加"
+  },
+  {
+    "route": "/finance/misc",
+    "id": "F04",
+    "page": "杂费管理",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "查看异常数据展示",
+    "expected": "超额/负值等异常得到一致解释；不在一处显示负数、另一处截成0。不得为了测试再次制造异常账务"
+  },
+  {
+    "route": "/finance/misc",
+    "id": "F05",
+    "page": "杂费管理",
+    "batch": "B03",
+    "scope": "修复复验",
+    "previous": "通过",
+    "action": "从业务起点走到目标结果（仅授权动作）",
+    "expected": "路径有下一步，缺少基础资料时有合理入口；中途取消不会丢失不该丢的内容"
+  },
+  {
+    "route": "/finance/misc",
+    "id": "G05",
+    "page": "杂费管理",
+    "batch": "B03",
+    "scope": "稳定布局",
+    "previous": "通过",
+    "action": "加载完成、动画结束后再次观察可疑尺寸",
+    "expected": "确认缺陷在稳定状态仍存在；不得把骨架屏、动画缩放或插件遮罩当成最终布局"
+  },
+  {
+    "route": "/finance/settlement",
+    "id": "C03",
+    "page": "结算核算",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "打开下拉、搜索选择、选中、点击外部",
+    "expected": "选项可读可选；选中值保留；关联字段正确回填；没有残留空白标签或浮层遮挡"
+  },
+  {
+    "route": "/finance/settlement",
+    "id": "C06",
+    "page": "结算核算",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "操作分页、每页条数、排序（存在时）",
+    "expected": "页码、总数、行顺序正确；变化后不会停在没有结果的失效页；无测试数据则记未测"
+  },
+  {
+    "route": "/finance/settlement",
+    "id": "C08",
+    "page": "结算核算",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "点击不同状态记录的编号/查看入口",
+    "expected": "进入正确对象；已完成状态也保留允许的查看入口，不只有空操作列"
+  },
+  {
+    "route": "/finance/settlement",
+    "id": "D03",
+    "page": "结算核算",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "切换关联对象、清空选择",
+    "expected": "旧对象的派生字段随之更新或清空；不会留下上一客户/商品的资料"
+  },
+  {
+    "route": "/finance/settlement",
+    "id": "D07",
+    "page": "结算核算",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "填写草稿→取消→重开；编辑→取消→新增；切换记录",
+    "expected": "滚动位置重置符合预期；不串用上一条数据；若保留草稿需有明确设计，不暗中残留"
+  },
+  {
+    "route": "/finance/settlement",
+    "id": "D08",
+    "page": "结算核算",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "已授权保存→成功反馈→返回列表→刷新→打开详情",
+    "expected": "保存内容正确且持久；记录数变化合理；不能用关闭弹窗或瞬时成功提示单独证明保存成功"
+  },
+  {
+    "route": "/finance/settlement",
+    "id": "D09",
+    "page": "结算核算",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "查看提交中、失败后恢复（可安全复现时）",
+    "expected": "提交中避免重复动作；失败不丢草稿、不误报成功；无法安全触发时记未测，不制造破坏性故障"
+  },
+  {
+    "route": "/finance/settlement",
+    "id": "F01",
+    "page": "结算核算",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "对照同一记录的首页、列表、详情、提醒",
+    "expected": "状态、负责人、截止时间和逾期标签一致；时区与自然日含义明确"
+  },
+  {
+    "route": "/finance/settlement",
+    "id": "F05",
+    "page": "结算核算",
+    "batch": "B03",
+    "scope": "修复复验",
+    "previous": "通过",
+    "action": "从业务起点走到目标结果（仅授权动作）",
+    "expected": "路径有下一步，缺少基础资料时有合理入口；中途取消不会丢失不该丢的内容"
+  },
+  {
+    "route": "/finance/settlement",
+    "id": "G03",
+    "page": "结算核算",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "用Tab、Shift+Tab、Enter、Escape操作代表性控件",
+    "expected": "焦点可见、顺序合理；弹窗焦点受控；关闭后可恢复操作；工具链疑点另记待复核"
+  },
+  {
+    "route": "/finance/settlement",
+    "id": "G04",
+    "page": "结算核算",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "共享CSS/组件修复后检查使用页面",
+    "expected": "先列出已知使用页；每个受影响布局至少验证一次，覆盖列表、详情、弹窗和移动端，不从单页通过推断全站"
+  },
+  {
+    "route": "/finance/settlement",
+    "id": "G05",
+    "page": "结算核算",
+    "batch": "B03",
+    "scope": "稳定布局",
+    "previous": "通过",
+    "action": "加载完成、动画结束后再次观察可疑尺寸",
+    "expected": "确认缺陷在稳定状态仍存在；不得把骨架屏、动画缩放或插件遮罩当成最终布局"
+  },
+  {
+    "route": "/finance/reimbursements",
+    "id": "C06",
+    "page": "报销管理",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "操作分页、每页条数、排序（存在时）",
+    "expected": "页码、总数、行顺序正确；变化后不会停在没有结果的失效页；无测试数据则记未测"
+  },
+  {
+    "route": "/finance/reimbursements",
+    "id": "C08",
+    "page": "报销管理",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "点击不同状态记录的编号/查看入口",
+    "expected": "进入正确对象；已完成状态也保留允许的查看入口，不只有空操作列"
+  },
+  {
+    "route": "/finance/reimbursements",
+    "id": "D03",
+    "page": "报销管理",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "切换关联对象、清空选择",
+    "expected": "旧对象的派生字段随之更新或清空；不会留下上一客户/商品的资料"
+  },
+  {
+    "route": "/finance/reimbursements",
+    "id": "D08",
+    "page": "报销管理",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "已授权保存→成功反馈→返回列表→刷新→打开详情",
+    "expected": "保存内容正确且持久；记录数变化合理；不能用关闭弹窗或瞬时成功提示单独证明保存成功"
+  },
+  {
+    "route": "/finance/reimbursements",
+    "id": "D09",
+    "page": "报销管理",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "查看提交中、失败后恢复（可安全复现时）",
+    "expected": "提交中避免重复动作；失败不丢草稿、不误报成功；无法安全触发时记未测，不制造破坏性故障"
+  },
+  {
+    "route": "/finance/reimbursements",
+    "id": "F01",
+    "page": "报销管理",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "对照同一记录的首页、列表、详情、提醒",
+    "expected": "状态、负责人、截止时间和逾期标签一致；时区与自然日含义明确"
+  },
+  {
+    "route": "/finance/reimbursements",
+    "id": "F04",
+    "page": "报销管理",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "查看异常数据展示",
+    "expected": "超额/负值等异常得到一致解释；不在一处显示负数、另一处截成0。不得为了测试再次制造异常账务"
+  },
+  {
+    "route": "/finance/reimbursements",
+    "id": "F05",
+    "page": "报销管理",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "从业务起点走到目标结果（仅授权动作）",
+    "expected": "路径有下一步，缺少基础资料时有合理入口；中途取消不会丢失不该丢的内容"
+  },
+  {
+    "route": "/finance/reimbursements",
+    "id": "G04",
+    "page": "报销管理",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "共享CSS/组件修复后检查使用页面",
+    "expected": "先列出已知使用页；每个受影响布局至少验证一次，覆盖列表、详情、弹窗和移动端，不从单页通过推断全站"
+  },
+  {
+    "route": "/finance/reimbursements",
+    "id": "G05",
+    "page": "报销管理",
+    "batch": "B03",
+    "scope": "稳定布局",
+    "previous": "通过",
+    "action": "加载完成、动画结束后再次观察可疑尺寸",
+    "expected": "确认缺陷在稳定状态仍存在；不得把骨架屏、动画缩放或插件遮罩当成最终布局"
+  },
+  {
+    "route": "/finance/port-data",
+    "id": "A06",
+    "page": "口岸数据",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "查看已完成、已关闭、停用对象",
+    "expected": "主标题和明细标题与状态一致；仍能执行被允许的只读查看；无需绕到别的模块找结果"
+  },
+  {
+    "route": "/finance/port-data",
+    "id": "C06",
+    "page": "口岸数据",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "操作分页、每页条数、排序（存在时）",
+    "expected": "页码、总数、行顺序正确；变化后不会停在没有结果的失效页；无测试数据则记未测"
+  },
+  {
+    "route": "/finance/port-data",
+    "id": "D01",
+    "page": "口岸数据",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "首次打开新增/编辑",
+    "expected": "标题与模式正确；新增从顶部开始；默认值合理；编辑加载的是当前记录"
+  },
+  {
+    "route": "/finance/port-data",
+    "id": "D02",
+    "page": "口岸数据",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "按业务名称或编号选择关联资料",
+    "expected": "无需用户手填内部ID；名称、规格、单位等正确带出；不能把仅显示选择器当作回填已验证"
+  },
+  {
+    "route": "/finance/port-data",
+    "id": "D03",
+    "page": "口岸数据",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "切换关联对象、清空选择",
+    "expected": "旧对象的派生字段随之更新或清空；不会留下上一客户/商品的资料"
+  },
+  {
+    "route": "/finance/port-data",
+    "id": "D07",
+    "page": "口岸数据",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "填写草稿→取消→重开；编辑→取消→新增；切换记录",
+    "expected": "滚动位置重置符合预期；不串用上一条数据；若保留草稿需有明确设计，不暗中残留"
+  },
+  {
+    "route": "/finance/port-data",
+    "id": "D08",
+    "page": "口岸数据",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "已授权保存→成功反馈→返回列表→刷新→打开详情",
+    "expected": "保存内容正确且持久；记录数变化合理；不能用关闭弹窗或瞬时成功提示单独证明保存成功"
+  },
+  {
+    "route": "/finance/port-data",
+    "id": "D09",
+    "page": "口岸数据",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "查看提交中、失败后恢复（可安全复现时）",
+    "expected": "提交中避免重复动作；失败不丢草稿、不误报成功；无法安全触发时记未测，不制造破坏性故障"
+  },
+  {
+    "route": "/finance/port-data",
+    "id": "F01",
+    "page": "口岸数据",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "对照同一记录的首页、列表、详情、提醒",
+    "expected": "状态、负责人、截止时间和逾期标签一致；时区与自然日含义明确"
+  },
+  {
+    "route": "/finance/port-data",
+    "id": "F03",
+    "page": "口岸数据",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "用页面现有金额核算比例、单位和舍入",
+    "expected": "比例只转换一次；百分号、币种和小数位正确；不同币种不无说明相加"
+  },
+  {
+    "route": "/finance/port-data",
+    "id": "F04",
+    "page": "口岸数据",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "查看异常数据展示",
+    "expected": "超额/负值等异常得到一致解释；不在一处显示负数、另一处截成0。不得为了测试再次制造异常账务"
+  },
+  {
+    "route": "/finance/port-data",
+    "id": "F05",
+    "page": "口岸数据",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "从业务起点走到目标结果（仅授权动作）",
+    "expected": "路径有下一步，缺少基础资料时有合理入口；中途取消不会丢失不该丢的内容"
+  },
+  {
+    "route": "/finance/port-data",
+    "id": "G04",
+    "page": "口岸数据",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "共享CSS/组件修复后检查使用页面",
+    "expected": "先列出已知使用页；每个受影响布局至少验证一次，覆盖列表、详情、弹窗和移动端，不从单页通过推断全站"
+  },
+  {
+    "route": "/finance/port-data",
+    "id": "G05",
+    "page": "口岸数据",
+    "batch": "B03",
+    "scope": "稳定布局",
+    "previous": "通过",
+    "action": "加载完成、动画结束后再次观察可疑尺寸",
+    "expected": "确认缺陷在稳定状态仍存在；不得把骨架屏、动画缩放或插件遮罩当成最终布局"
+  },
+  {
+    "route": "/finance/reports",
+    "id": "A06",
+    "page": "财务报表",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "查看已完成、已关闭、停用对象",
+    "expected": "主标题和明细标题与状态一致；仍能执行被允许的只读查看；无需绕到别的模块找结果"
+  },
+  {
+    "route": "/finance/reports",
+    "id": "B06",
+    "page": "财务报表",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "查看帮助文字、placeholder、状态和禁用态",
+    "expected": "正常文字可读，禁用态单独区分。普通文字对比度以4.5:1为检查目标；记录实际颜色、背景和透明度，不凭截图猜数值"
+  },
+  {
+    "route": "/finance/reports",
+    "id": "C05",
+    "page": "财务报表",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "打开日期、选择、通知、列设置浮层",
+    "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误"
+  },
+  {
+    "route": "/finance/reports",
+    "id": "C08",
+    "page": "财务报表",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "点击不同状态记录的编号/查看入口",
+    "expected": "进入正确对象；已完成状态也保留允许的查看入口，不只有空操作列"
+  },
+  {
+    "route": "/finance/reports",
+    "id": "F01",
+    "page": "财务报表",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "对照同一记录的首页、列表、详情、提醒",
+    "expected": "状态、负责人、截止时间和逾期标签一致；时区与自然日含义明确"
+  },
+  {
+    "route": "/finance/reports",
+    "id": "G03",
+    "page": "财务报表",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "用Tab、Shift+Tab、Enter、Escape操作代表性控件",
+    "expected": "焦点可见、顺序合理；弹窗焦点受控；关闭后可恢复操作；工具链疑点另记待复核"
+  },
+  {
+    "route": "/finance/reports",
+    "id": "G04",
+    "page": "财务报表",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "共享CSS/组件修复后检查使用页面",
+    "expected": "先列出已知使用页；每个受影响布局至少验证一次，覆盖列表、详情、弹窗和移动端，不从单页通过推断全站"
+  },
+  {
+    "route": "/finance/reports",
+    "id": "G05",
+    "page": "财务报表",
+    "batch": "B03",
+    "scope": "稳定布局",
+    "previous": "通过",
+    "action": "加载完成、动画结束后再次观察可疑尺寸",
+    "expected": "确认缺陷在稳定状态仍存在；不得把骨架屏、动画缩放或插件遮罩当成最终布局"
+  },
+  {
+    "route": "/reporting",
+    "id": "A06",
+    "page": "老板看板",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "查看已完成、已关闭、停用对象",
+    "expected": "主标题和明细标题与状态一致；仍能执行被允许的只读查看；无需绕到别的模块找结果"
+  },
+  {
+    "route": "/reporting",
+    "id": "C05",
+    "page": "老板看板",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "打开日期、选择、通知、列设置浮层",
+    "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误"
+  },
+  {
+    "route": "/reporting",
+    "id": "C08",
+    "page": "老板看板",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "点击不同状态记录的编号/查看入口",
+    "expected": "进入正确对象；已完成状态也保留允许的查看入口，不只有空操作列"
+  },
+  {
+    "route": "/reporting",
+    "id": "F01",
+    "page": "老板看板",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "对照同一记录的首页、列表、详情、提醒",
+    "expected": "状态、负责人、截止时间和逾期标签一致；时区与自然日含义明确"
+  },
+  {
+    "route": "/reporting",
+    "id": "F04",
+    "page": "老板看板",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "查看异常数据展示",
+    "expected": "超额/负值等异常得到一致解释；不在一处显示负数、另一处截成0。不得为了测试再次制造异常账务"
+  },
+  {
+    "route": "/reporting",
+    "id": "G04",
+    "page": "老板看板",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "共享CSS/组件修复后检查使用页面",
+    "expected": "先列出已知使用页；每个受影响布局至少验证一次，覆盖列表、详情、弹窗和移动端，不从单页通过推断全站"
+  },
+  {
+    "route": "/reporting",
+    "id": "G05",
+    "page": "老板看板",
+    "batch": "B03",
+    "scope": "稳定布局",
+    "previous": "通过",
+    "action": "加载完成、动画结束后再次观察可疑尺寸",
+    "expected": "确认缺陷在稳定状态仍存在；不得把骨架屏、动画缩放或插件遮罩当成最终布局"
+  },
+  {
+    "route": "/organization/users",
+    "id": "A05",
+    "page": "组织管理",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "比较有数据、未建档、筛选无结果、加载失败",
+    "expected": "文案准确区分原因；分别提供创建、清空条件、重试等适当入口，不一律显示暂无数据"
+  },
+  {
+    "route": "/organization/users",
+    "id": "A06",
+    "page": "组织管理",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "查看已完成、已关闭、停用对象",
+    "expected": "主标题和明细标题与状态一致；仍能执行被允许的只读查看；无需绕到别的模块找结果"
+  },
+  {
+    "route": "/organization/users",
+    "id": "B01",
+    "page": "组织管理",
+    "batch": "B03",
+    "scope": "修复复验",
+    "previous": "通过",
+    "action": "对照同一工具栏的输入、选择、日期、按钮",
+    "expected": "同类控件高度与上下边缘一致；差异有明确设计目的；不能只检查外框而忽略内容"
+  },
+  {
+    "route": "/organization/users",
+    "id": "B05",
+    "page": "组织管理",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "比较标题→说明→工具栏→表格间距",
+    "expected": "间距有统一层级；不出现上方大片空白、下方贴在一起的失衡布局"
+  },
+  {
+    "route": "/organization/users",
+    "id": "B08",
+    "page": "组织管理",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "用正常长度及较长测试文字观察字段/表格",
+    "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式"
+  },
+  {
+    "route": "/organization/users",
+    "id": "C03",
+    "page": "组织管理",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "打开下拉、搜索选择、选中、点击外部",
+    "expected": "选项可读可选；选中值保留；关联字段正确回填；没有残留空白标签或浮层遮挡"
+  },
+  {
+    "route": "/organization/users",
+    "id": "C08",
+    "page": "组织管理",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "点击不同状态记录的编号/查看入口",
+    "expected": "进入正确对象；已完成状态也保留允许的查看入口，不只有空操作列"
+  },
+  {
+    "route": "/organization/users",
+    "id": "D03",
+    "page": "组织管理",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "切换关联对象、清空选择",
+    "expected": "旧对象的派生字段随之更新或清空；不会留下上一客户/商品的资料"
+  },
+  {
+    "route": "/organization/users",
+    "id": "D06",
+    "page": "组织管理",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "滚动长表单和多段操作区",
+    "expected": "所有字段、帮助文字和每段按钮可达；固定标题/底栏不遮住最终可操作内容"
+  },
+  {
+    "route": "/organization/users",
+    "id": "D08",
+    "page": "组织管理",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "已授权保存→成功反馈→返回列表→刷新→打开详情",
+    "expected": "保存内容正确且持久；记录数变化合理；不能用关闭弹窗或瞬时成功提示单独证明保存成功"
+  },
+  {
+    "route": "/organization/users",
+    "id": "D09",
+    "page": "组织管理",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "查看提交中、失败后恢复（可安全复现时）",
+    "expected": "提交中避免重复动作；失败不丢草稿、不误报成功；无法安全触发时记未测，不制造破坏性故障"
+  },
+  {
+    "route": "/organization/users",
+    "id": "D10",
+    "page": "组织管理",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "点击取消、关闭、Escape并观察焦点",
+    "expected": "行为符合设计；退出后焦点合理返回；没有留下遮罩、锁滚动或无法操作的页面"
+  },
+  {
+    "route": "/organization/users",
+    "id": "E01",
+    "page": "组织管理",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "用页面上传入口选择真实测试文件",
+    "expected": "实际选择文件并得到上传结果；不能填图片URL或只检查按钮存在来代替上传"
+  },
+  {
+    "route": "/organization/users",
+    "id": "E02",
+    "page": "组织管理",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "看预览，再保存并刷新查看",
+    "expected": "图片能加载、比例正确、文件名可读；保存后提供缩略图/查看入口，不退化为两列内部长路径"
+  },
+  {
+    "route": "/organization/users",
+    "id": "E03",
+    "page": "组织管理",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "点击已有缩略图替换（该产品约定如此时）",
+    "expected": "入口可发现；仅替换目标图片，其他图片不丢失；详情页点击图片用于查看，不误触编辑"
+  },
+  {
+    "route": "/organization/users",
+    "id": "E06",
+    "page": "组织管理",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "点击缩略图、“查看原图”或附件下载",
+    "expected": "实际打开/下载的是预期文件；没有404、空白页或只打开登录页；只读文件打开与上传权限分开"
+  },
+  {
+    "route": "/organization/users",
+    "id": "F01",
+    "page": "组织管理",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "对照同一记录的首页、列表、详情、提醒",
+    "expected": "状态、负责人、截止时间和逾期标签一致；时区与自然日含义明确"
+  },
+  {
+    "route": "/organization/users",
+    "id": "F05",
+    "page": "组织管理",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "从业务起点走到目标结果（仅授权动作）",
+    "expected": "路径有下一步，缺少基础资料时有合理入口；中途取消不会丢失不该丢的内容"
+  },
+  {
+    "route": "/organization/users",
+    "id": "G03",
+    "page": "组织管理",
+    "batch": "B03",
+    "scope": "修复复验",
+    "previous": "通过",
+    "action": "用Tab、Shift+Tab、Enter、Escape操作代表性控件",
+    "expected": "焦点可见、顺序合理；弹窗焦点受控；关闭后可恢复操作；工具链疑点另记待复核"
+  },
+  {
+    "route": "/organization/users",
+    "id": "G04",
+    "page": "组织管理",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "共享CSS/组件修复后检查使用页面",
+    "expected": "先列出已知使用页；每个受影响布局至少验证一次，覆盖列表、详情、弹窗和移动端，不从单页通过推断全站"
+  },
+  {
+    "route": "/organization/users",
+    "id": "G05",
+    "page": "组织管理",
+    "batch": "B03",
+    "scope": "稳定布局",
+    "previous": "通过",
+    "action": "加载完成、动画结束后再次观察可疑尺寸",
+    "expected": "确认缺陷在稳定状态仍存在；不得把骨架屏、动画缩放或插件遮罩当成最终布局"
+  },
+  {
+    "route": "/system/mcp",
+    "id": "B01",
+    "page": "MCP 接入",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "对照同一工具栏的输入、选择、日期、按钮",
+    "expected": "同类控件高度与上下边缘一致；差异有明确设计目的；不能只检查外框而忽略内容"
+  },
+  {
+    "route": "/system/mcp",
+    "id": "B06",
+    "page": "MCP 接入",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "查看帮助文字、placeholder、状态和禁用态",
+    "expected": "正常文字可读，禁用态单独区分。普通文字对比度以4.5:1为检查目标；记录实际颜色、背景和透明度，不凭截图猜数值"
+  },
+  {
+    "route": "/system/mcp",
+    "id": "B08",
+    "page": "MCP 接入",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "用正常长度及较长测试文字观察字段/表格",
+    "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式"
+  },
+  {
+    "route": "/system/mcp",
+    "id": "D08",
+    "page": "MCP 接入",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "已授权保存→成功反馈→返回列表→刷新→打开详情",
+    "expected": "保存内容正确且持久；记录数变化合理；不能用关闭弹窗或瞬时成功提示单独证明保存成功"
+  },
+  {
+    "route": "/system/mcp",
+    "id": "D09",
+    "page": "MCP 接入",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "查看提交中、失败后恢复（可安全复现时）",
+    "expected": "提交中避免重复动作；失败不丢草稿、不误报成功；无法安全触发时记未测，不制造破坏性故障"
+  },
+  {
+    "route": "/system/mcp",
+    "id": "D10",
+    "page": "MCP 接入",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "点击取消、关闭、Escape并观察焦点",
+    "expected": "行为符合设计；退出后焦点合理返回；没有留下遮罩、锁滚动或无法操作的页面"
+  },
+  {
+    "route": "/system/mcp",
+    "id": "F05",
+    "page": "MCP 接入",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "从业务起点走到目标结果（仅授权动作）",
+    "expected": "路径有下一步，缺少基础资料时有合理入口；中途取消不会丢失不该丢的内容"
+  },
+  {
+    "route": "/system/mcp",
+    "id": "G03",
+    "page": "MCP 接入",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "用Tab、Shift+Tab、Enter、Escape操作代表性控件",
+    "expected": "焦点可见、顺序合理；弹窗焦点受控；关闭后可恢复操作；工具链疑点另记待复核"
+  },
+  {
+    "route": "/system/mcp",
+    "id": "G04",
+    "page": "MCP 接入",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "共享CSS/组件修复后检查使用页面",
+    "expected": "先列出已知使用页；每个受影响布局至少验证一次，覆盖列表、详情、弹窗和移动端，不从单页通过推断全站"
+  },
+  {
+    "route": "/system/mcp",
+    "id": "G05",
+    "page": "MCP 接入",
+    "batch": "B03",
+    "scope": "稳定布局",
+    "previous": "通过",
+    "action": "加载完成、动画结束后再次观察可疑尺寸",
+    "expected": "确认缺陷在稳定状态仍存在；不得把骨架屏、动画缩放或插件遮罩当成最终布局"
+  },
+  {
+    "route": "/system/audit-logs",
+    "id": "A05",
+    "page": "审计日志",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "比较有数据、未建档、筛选无结果、加载失败",
+    "expected": "文案准确区分原因；分别提供创建、清空条件、重试等适当入口，不一律显示暂无数据"
+  },
+  {
+    "route": "/system/audit-logs",
+    "id": "G03",
+    "page": "审计日志",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "用Tab、Shift+Tab、Enter、Escape操作代表性控件",
+    "expected": "焦点可见、顺序合理；弹窗焦点受控；关闭后可恢复操作；工具链疑点另记待复核"
+  },
+  {
+    "route": "/system/audit-logs",
+    "id": "G04",
+    "page": "审计日志",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "共享CSS/组件修复后检查使用页面",
+    "expected": "先列出已知使用页；每个受影响布局至少验证一次，覆盖列表、详情、弹窗和移动端，不从单页通过推断全站"
+  },
+  {
+    "route": "/system/audit-logs",
+    "id": "G05",
+    "page": "审计日志",
+    "batch": "B03",
+    "scope": "稳定布局",
+    "previous": "通过",
+    "action": "加载完成、动画结束后再次观察可疑尺寸",
+    "expected": "确认缺陷在稳定状态仍存在；不得把骨架屏、动画缩放或插件遮罩当成最终布局"
+  },
+  {
+    "route": "/workspace/todos",
+    "id": "A05",
+    "page": "待办工作区",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "比较有数据、未建档、筛选无结果、加载失败",
+    "expected": "文案准确区分原因；分别提供创建、清空条件、重试等适当入口，不一律显示暂无数据"
+  },
+  {
+    "route": "/workspace/todos",
+    "id": "A06",
+    "page": "待办工作区",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "查看已完成、已关闭、停用对象",
+    "expected": "主标题和明细标题与状态一致；仍能执行被允许的只读查看；无需绕到别的模块找结果"
+  },
+  {
+    "route": "/workspace/todos",
+    "id": "B01",
+    "page": "待办工作区",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "对照同一工具栏的输入、选择、日期、按钮",
+    "expected": "同类控件高度与上下边缘一致；差异有明确设计目的；不能只检查外框而忽略内容"
+  },
+  {
+    "route": "/workspace/todos",
+    "id": "B06",
+    "page": "待办工作区",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "查看帮助文字、placeholder、状态和禁用态",
+    "expected": "正常文字可读，禁用态单独区分。普通文字对比度以4.5:1为检查目标；记录实际颜色、背景和透明度，不凭截图猜数值"
+  },
+  {
+    "route": "/workspace/todos",
+    "id": "B08",
+    "page": "待办工作区",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "用正常长度及较长测试文字观察字段/表格",
+    "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式"
+  },
+  {
+    "route": "/workspace/todos",
+    "id": "C08",
+    "page": "待办工作区",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "点击不同状态记录的编号/查看入口",
+    "expected": "进入正确对象；已完成状态也保留允许的查看入口，不只有空操作列"
+  },
+  {
+    "route": "/workspace/todos",
+    "id": "D01",
+    "page": "待办工作区",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "首次打开新增/编辑",
+    "expected": "标题与模式正确；新增从顶部开始；默认值合理；编辑加载的是当前记录"
+  },
+  {
+    "route": "/workspace/todos",
+    "id": "D06",
+    "page": "待办工作区",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "滚动长表单和多段操作区",
+    "expected": "所有字段、帮助文字和每段按钮可达；固定标题/底栏不遮住最终可操作内容"
+  },
+  {
+    "route": "/workspace/todos",
+    "id": "D07",
+    "page": "待办工作区",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "填写草稿→取消→重开；编辑→取消→新增；切换记录",
+    "expected": "滚动位置重置符合预期；不串用上一条数据；若保留草稿需有明确设计，不暗中残留"
+  },
+  {
+    "route": "/workspace/todos",
+    "id": "D08",
+    "page": "待办工作区",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "已授权保存→成功反馈→返回列表→刷新→打开详情",
+    "expected": "保存内容正确且持久；记录数变化合理；不能用关闭弹窗或瞬时成功提示单独证明保存成功"
+  },
+  {
+    "route": "/workspace/todos",
+    "id": "D09",
+    "page": "待办工作区",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "查看提交中、失败后恢复（可安全复现时）",
+    "expected": "提交中避免重复动作；失败不丢草稿、不误报成功；无法安全触发时记未测，不制造破坏性故障"
+  },
+  {
+    "route": "/workspace/todos",
+    "id": "D10",
+    "page": "待办工作区",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "点击取消、关闭、Escape并观察焦点",
+    "expected": "行为符合设计；退出后焦点合理返回；没有留下遮罩、锁滚动或无法操作的页面"
+  },
+  {
+    "route": "/workspace/todos",
+    "id": "G01",
+    "page": "待办工作区",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "三档视口分别打开并操作同一目标区域",
+    "expected": "无整页无意横向溢出；换行有规则；手机单列/多列选择合理，不能只把桌面整体缩小"
+  },
+  {
+    "route": "/workspace/todos",
+    "id": "G04",
+    "page": "待办工作区",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "共享CSS/组件修复后检查使用页面",
+    "expected": "先列出已知使用页；每个受影响布局至少验证一次，覆盖列表、详情、弹窗和移动端，不从单页通过推断全站"
+  },
+  {
+    "route": "/workspace/todos",
+    "id": "G05",
+    "page": "待办工作区",
+    "batch": "B03",
+    "scope": "稳定布局",
+    "previous": "通过",
+    "action": "加载完成、动画结束后再次观察可疑尺寸",
+    "expected": "确认缺陷在稳定状态仍存在；不得把骨架屏、动画缩放或插件遮罩当成最终布局"
+  },
+  {
+    "route": "/workspace/schedules",
+    "id": "A05",
+    "page": "日程工作区",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "比较有数据、未建档、筛选无结果、加载失败",
+    "expected": "文案准确区分原因；分别提供创建、清空条件、重试等适当入口，不一律显示暂无数据"
+  },
+  {
+    "route": "/workspace/schedules",
+    "id": "B01",
+    "page": "日程工作区",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "对照同一工具栏的输入、选择、日期、按钮",
+    "expected": "同类控件高度与上下边缘一致；差异有明确设计目的；不能只检查外框而忽略内容"
+  },
+  {
+    "route": "/workspace/schedules",
+    "id": "B02",
+    "page": "日程工作区",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "查看普通、聚焦、填写后的控件内容",
+    "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下"
+  },
+  {
+    "route": "/workspace/schedules",
+    "id": "B06",
+    "page": "日程工作区",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "查看帮助文字、placeholder、状态和禁用态",
+    "expected": "正常文字可读，禁用态单独区分。普通文字对比度以4.5:1为检查目标；记录实际颜色、背景和透明度，不凭截图猜数值"
+  },
+  {
+    "route": "/workspace/schedules",
+    "id": "C08",
+    "page": "日程工作区",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "点击不同状态记录的编号/查看入口",
+    "expected": "进入正确对象；已完成状态也保留允许的查看入口，不只有空操作列"
+  },
+  {
+    "route": "/workspace/schedules",
+    "id": "F01",
+    "page": "日程工作区",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "对照同一记录的首页、列表、详情、提醒",
+    "expected": "状态、负责人、截止时间和逾期标签一致；时区与自然日含义明确"
+  },
+  {
+    "route": "/workspace/schedules",
+    "id": "G04",
+    "page": "日程工作区",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "共享CSS/组件修复后检查使用页面",
+    "expected": "先列出已知使用页；每个受影响布局至少验证一次，覆盖列表、详情、弹窗和移动端，不从单页通过推断全站"
+  },
+  {
+    "route": "/workspace/schedules",
+    "id": "G05",
+    "page": "日程工作区",
+    "batch": "B03",
+    "scope": "稳定布局",
+    "previous": "通过",
+    "action": "加载完成、动画结束后再次观察可疑尺寸",
+    "expected": "确认缺陷在稳定状态仍存在；不得把骨架屏、动画缩放或插件遮罩当成最终布局"
+  },
+  {
+    "route": "/workspace/notifications",
+    "id": "A05",
+    "page": "消息工作区",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "比较有数据、未建档、筛选无结果、加载失败",
+    "expected": "文案准确区分原因；分别提供创建、清空条件、重试等适当入口，不一律显示暂无数据"
+  },
+  {
+    "route": "/workspace/notifications",
+    "id": "B01",
+    "page": "消息工作区",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "对照同一工具栏的输入、选择、日期、按钮",
+    "expected": "同类控件高度与上下边缘一致；差异有明确设计目的；不能只检查外框而忽略内容"
+  },
+  {
+    "route": "/workspace/notifications",
+    "id": "B06",
+    "page": "消息工作区",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "查看帮助文字、placeholder、状态和禁用态",
+    "expected": "正常文字可读，禁用态单独区分。普通文字对比度以4.5:1为检查目标；记录实际颜色、背景和透明度，不凭截图猜数值"
+  },
+  {
+    "route": "/workspace/notifications",
+    "id": "C08",
+    "page": "消息工作区",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "点击不同状态记录的编号/查看入口",
+    "expected": "进入正确对象；已完成状态也保留允许的查看入口，不只有空操作列"
+  },
+  {
+    "route": "/workspace/notifications",
+    "id": "D09",
+    "page": "消息工作区",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "查看提交中、失败后恢复（可安全复现时）",
+    "expected": "提交中避免重复动作；失败不丢草稿、不误报成功；无法安全触发时记未测，不制造破坏性故障"
+  },
+  {
+    "route": "/workspace/notifications",
+    "id": "G01",
+    "page": "消息工作区",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "三档视口分别打开并操作同一目标区域",
+    "expected": "无整页无意横向溢出；换行有规则；手机单列/多列选择合理，不能只把桌面整体缩小"
+  },
+  {
+    "route": "/workspace/notifications",
+    "id": "G04",
+    "page": "消息工作区",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "共享CSS/组件修复后检查使用页面",
+    "expected": "先列出已知使用页；每个受影响布局至少验证一次，覆盖列表、详情、弹窗和移动端，不从单页通过推断全站"
+  },
+  {
+    "route": "/workspace/notifications",
+    "id": "G05",
+    "page": "消息工作区",
+    "batch": "B03",
+    "scope": "稳定布局",
+    "previous": "通过",
+    "action": "加载完成、动画结束后再次观察可疑尺寸",
+    "expected": "确认缺陷在稳定状态仍存在；不得把骨架屏、动画缩放或插件遮罩当成最终布局"
+  },
+  {
+    "route": "/workspace/announcements",
+    "id": "A05",
+    "page": "公告工作区",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "比较有数据、未建档、筛选无结果、加载失败",
+    "expected": "文案准确区分原因；分别提供创建、清空条件、重试等适当入口，不一律显示暂无数据"
+  },
+  {
+    "route": "/workspace/announcements",
+    "id": "B08",
+    "page": "公告工作区",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "用正常长度及较长测试文字观察字段/表格",
+    "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式"
+  },
+  {
+    "route": "/workspace/announcements",
+    "id": "G04",
+    "page": "公告工作区",
+    "batch": "B03",
+    "scope": "首次判定",
+    "previous": "未测",
+    "action": "共享CSS/组件修复后检查使用页面",
+    "expected": "先列出已知使用页；每个受影响布局至少验证一次，覆盖列表、详情、弹窗和移动端，不从单页通过推断全站"
+  },
+  {
+    "route": "/workspace/announcements",
+    "id": "G05",
+    "page": "公告工作区",
+    "batch": "B03",
+    "scope": "稳定布局",
+    "previous": "通过",
+    "action": "加载完成、动画结束后再次观察可疑尺寸",
+    "expected": "确认缺陷在稳定状态仍存在；不得把骨架屏、动画缩放或插件遮罩当成最终布局"
+  }
+]

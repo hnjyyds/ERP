@@ -1,0 +1,140 @@
+[
+  {
+    "route": "/warehouse/outbound-orders",
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-DW1BDKYn.js",
+    "id": "D01",
+    "result": "通过",
+    "start": {
+      "plan": "选择出库计划",
+      "disabled": true,
+      "hit": true,
+      "viewport": [
+        1440,
+        900
+      ],
+      "messages": "暂无可生成出库单的计划，请先在出库计划中安排有效计划。"
+    },
+    "startShot": "screenshots/outbound-default-1440.png",
+    "options": {
+      "plan": "选择出库计划",
+      "option": "OP-SP-DAEPEG / SP-DAEPEG / 已关闭",
+      "disabledOption": true,
+      "disabled": true,
+      "hit": true,
+      "viewport": [
+        1440,
+        900
+      ],
+      "messages": "暂无可生成出库单的计划，请先在出库计划中安排有效计划。"
+    },
+    "optionsShot": "screenshots/outbound-options-1440.png",
+    "end": {
+      "plan": "选择出库计划",
+      "disabled": true,
+      "hit": true,
+      "viewport": [
+        1440,
+        900
+      ],
+      "messages": "暂无可生成出库单的计划，请先在出库计划中安排有效计划。"
+    },
+    "endShot": "screenshots/outbound-button-1440.png",
+    "sameRows": true
+  },
+  {
+    "route": "/warehouse/outbound-orders",
+    "view": [
+      1280,
+      720
+    ],
+    "build": "index-DW1BDKYn.js",
+    "id": "D01",
+    "result": "通过",
+    "start": {
+      "plan": "选择出库计划",
+      "disabled": true,
+      "hit": false,
+      "viewport": [
+        1280,
+        720
+      ],
+      "messages": "暂无可生成出库单的计划，请先在出库计划中安排有效计划。"
+    },
+    "startShot": "screenshots/outbound-default-1280.png",
+    "options": {
+      "plan": "选择出库计划",
+      "option": "OP-SP-DAEPEG / SP-DAEPEG / 已关闭",
+      "disabledOption": true,
+      "disabled": true,
+      "hit": false,
+      "viewport": [
+        1280,
+        720
+      ],
+      "messages": "暂无可生成出库单的计划，请先在出库计划中安排有效计划。"
+    },
+    "optionsShot": "screenshots/outbound-options-1280.png",
+    "end": {
+      "plan": "选择出库计划",
+      "disabled": true,
+      "hit": true,
+      "viewport": [
+        1280,
+        720
+      ],
+      "messages": "暂无可生成出库单的计划，请先在出库计划中安排有效计划。"
+    },
+    "endShot": "screenshots/outbound-button-1280.png",
+    "sameRows": true
+  },
+  {
+    "route": "/warehouse/outbound-orders",
+    "view": [
+      390,
+      844
+    ],
+    "build": "index-DW1BDKYn.js",
+    "id": "D01",
+    "result": "通过",
+    "start": {
+      "plan": "选择出库计划",
+      "disabled": true,
+      "hit": false,
+      "viewport": [
+        390,
+        844
+      ],
+      "messages": "暂无可生成出库单的计划，请先在出库计划中安排有效计划。"
+    },
+    "startShot": "screenshots/outbound-default-390.png",
+    "options": {
+      "plan": "选择出库计划",
+      "option": "OP-SP-DAEPEG / SP-DAEPEG / 已关闭",
+      "disabledOption": true,
+      "disabled": true,
+      "hit": false,
+      "viewport": [
+        390,
+        844
+      ],
+      "messages": "暂无可生成出库单的计划，请先在出库计划中安排有效计划。"
+    },
+    "optionsShot": "screenshots/outbound-options-390.png",
+    "end": {
+      "plan": "选择出库计划",
+      "disabled": true,
+      "hit": true,
+      "viewport": [
+        390,
+        844
+      ],
+      "messages": "暂无可生成出库单的计划，请先在出库计划中安排有效计划。"
+    },
+    "endShot": "screenshots/outbound-button-390.png",
+    "sameRows": true
+  }
+]

@@ -1,0 +1,131 @@
+[
+  {
+    "route": "/warehouse/outbound-orders",
+    "id": "D01",
+    "defect_id": "Q1207-89",
+    "result": "失败",
+    "reason": "初次三档打开均默认选中 OP-SP-DAEPEG / SP-DAEPEG / 已关闭。1440、1280、390 px 下复核生成按钮仍启用，中心可命中。未点击生成。",
+    "shots": [
+      "screenshots/outbound-default-1440.png",
+      "screenshots/outbound-options-1440.png",
+      "screenshots/outbound-button-1440.png",
+      "screenshots/outbound-default-1280.png",
+      "screenshots/outbound-options-1280.png",
+      "screenshots/outbound-button-1280.png",
+      "screenshots/outbound-default-390.png",
+      "screenshots/outbound-options-390.png",
+      "screenshots/outbound-button-390.png"
+    ]
+  },
+  {
+    "route": "/purchase/followup",
+    "id": "D03",
+    "defect_id": "Q1207-90",
+    "result": "失败",
+    "reason": "1440、1280、390 px 下换合同和清空合同后，来源与摘要仍为 QC-8TXV57。退出未保存草稿。",
+    "shots": [
+      "screenshots/followup-qc-source-1440.png",
+      "screenshots/followup-second-contract-1440.png",
+      "screenshots/followup-contract-cleared-1440.png",
+      "screenshots/followup-node-changed-1440.png",
+      "screenshots/followup-qc-source-1280.png",
+      "screenshots/followup-second-contract-1280.png",
+      "screenshots/followup-contract-cleared-1280.png",
+      "screenshots/followup-node-changed-1280.png",
+      "screenshots/followup-qc-source-390.png",
+      "screenshots/followup-second-contract-390.png",
+      "screenshots/followup-contract-cleared-390.png",
+      "screenshots/followup-node-changed-390.png"
+    ]
+  },
+  {
+    "route": "/sales/quotations",
+    "id": "G03",
+    "defect_id": "Q1207-88",
+    "result": "失败",
+    "reason": "从「新增出口报价」打开，焦点转至「新增出口报价」。1440×900（焦点纵向 1074.4 至 1110.4 px）、1280×720（焦点纵向 1074.4 至 1110.4 px）、390×844（焦点纵向 1872.4 至 1916.4 px）。390 宽度下两次均未滚到目标，中心无法命中。",
+    "shots": [
+      "screenshots/exit-sales-quotations-focus-before-390.png",
+      "screenshots/exit-sales-quotations-focus-reverse-390.png",
+      "screenshots/repeat-exit-sales-quotations-focus-reverse-1440.png",
+      "screenshots/repeat-exit-sales-quotations-focus-reverse-1280.png",
+      "screenshots/repeat-exit-sales-quotations-focus-reverse-390.png",
+      "screenshots/repeat-exit-sales-quotations-focus-back-390.png"
+    ]
+  },
+  {
+    "route": "/sales/shipments",
+    "id": "G03",
+    "defect_id": "Q1207-88",
+    "result": "失败",
+    "reason": "从「生成出货明细」打开，焦点转至「生成出货明细」。1440×900（焦点纵向 897.8 至 933.8 px）、1280×720（焦点纵向 897.8 至 933.8 px）、390×844（焦点纵向 1523.8 至 1567.8 px）。390 宽度下两次均未滚到目标，中心无法命中。",
+    "shots": [
+      "screenshots/exit-sales-shipments-focus-before-390.png",
+      "screenshots/exit-sales-shipments-focus-reverse-390.png",
+      "screenshots/repeat-exit-sales-shipments-focus-reverse-1440.png",
+      "screenshots/repeat-exit-sales-shipments-focus-reverse-1280.png",
+      "screenshots/repeat-exit-sales-shipments-focus-reverse-390.png",
+      "screenshots/repeat-exit-sales-shipments-focus-back-390.png"
+    ]
+  },
+  {
+    "route": "/purchase/inquiries",
+    "id": "G03",
+    "defect_id": "Q1207-88",
+    "result": "失败",
+    "reason": "从「新增采购询价」打开，焦点转至「新增采购询价」。1280×720（焦点纵向 692.3 至 728.3 px）、390×844（焦点纵向 1067.2 至 1111.2 px）。390 宽度下两次均未滚到目标，中心无法命中。",
+    "shots": [
+      "screenshots/exit-purchase-inquiries-focus-before-390.png",
+      "screenshots/exit-purchase-inquiries-focus-reverse-390.png",
+      "screenshots/repeat-exit-purchase-inquiries-focus-reverse-1440.png",
+      "screenshots/repeat-exit-purchase-inquiries-focus-reverse-1280.png",
+      "screenshots/repeat-exit-purchase-inquiries-focus-reverse-390.png",
+      "screenshots/repeat-exit-purchase-inquiries-focus-back-390.png"
+    ]
+  },
+  {
+    "route": "/purchase/followup",
+    "id": "G03",
+    "defect_id": "Q1207-88",
+    "result": "失败",
+    "reason": "从「配置/生成」打开，焦点转至「回写实际日期」。1440×900（焦点纵向 1488.3 至 1524.3 px）、1280×720（焦点纵向 1466.7 至 1502.7 px）、390×844（焦点纵向 2330.6 至 2374.6 px）。390 宽度下两次均未滚到目标，中心无法命中。",
+    "shots": [
+      "screenshots/exit-purchase-followup-focus-before-390.png",
+      "screenshots/exit-purchase-followup-focus-reverse-390.png",
+      "screenshots/repeat-exit-purchase-followup-focus-reverse-1440.png",
+      "screenshots/repeat-exit-purchase-followup-focus-reverse-1280.png",
+      "screenshots/repeat-exit-purchase-followup-focus-reverse-390.png",
+      "screenshots/repeat-exit-purchase-followup-focus-back-390.png"
+    ]
+  },
+  {
+    "route": "/warehouse/outbound-orders",
+    "id": "G03",
+    "defect_id": "Q1207-88",
+    "result": "失败",
+    "reason": "从「生成/审批出库单」打开，焦点转至「授权负库存出库」。1440×900（焦点纵向 998.7 至 1014.7 px）、1280×720（焦点纵向 977.1 至 993.1 px）、390×844（焦点纵向 1332.2 至 1348.2 px）。390 宽度下两次均未滚到目标，中心无法命中。",
+    "shots": [
+      "screenshots/exit-warehouse-outbound-orders-focus-before-390.png",
+      "screenshots/exit-warehouse-outbound-orders-focus-reverse-390.png",
+      "screenshots/repeat-exit-warehouse-outbound-orders-focus-reverse-1440.png",
+      "screenshots/repeat-exit-warehouse-outbound-orders-focus-reverse-1280.png",
+      "screenshots/repeat-exit-warehouse-outbound-orders-focus-reverse-390.png",
+      "screenshots/repeat-exit-warehouse-outbound-orders-focus-back-390.png"
+    ]
+  },
+  {
+    "route": "/purchase/followup",
+    "id": "A02",
+    "defect_id": "Q1207-91",
+    "result": "失败",
+    "reason": "三档下拉候选均显示「QA261112 测试供应商 · passed」，同一任务的 QC 详情显示「通过」。",
+    "shots": [
+      "screenshots/followup-qc-choice-1440.png",
+      "screenshots/followup-qc-choice-1280.png",
+      "screenshots/followup-qc-choice-390.png",
+      "screenshots/quality-inspections-detail-0-1440.png",
+      "screenshots/quality-inspections-detail-0-1280.png",
+      "screenshots/quality-inspections-detail-0-390.png"
+    ]
+  }
+]
