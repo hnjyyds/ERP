@@ -122,6 +122,15 @@ describe('RemoteSelect', () => {
 
     expect(await screen.findByText('历史客户（已停用）')).toBeTruthy()
     expect(fetchOptions).toHaveBeenCalledWith('')
+    const trigger = screen.getByRole('combobox')
+    fireEvent.mouseDown(trigger)
+    fireEvent.change(trigger, { target: { value: '不存在的客户' } })
+    expect(await screen.findByText('无匹配结果')).toHaveAttribute('role', 'listbox')
+    expect(trigger).toHaveAttribute('aria-expanded', 'true')
+    expect(fetchOptions).toHaveBeenLastCalledWith('不存在的客户')
+    expect(screen.queryByRole('option', { name: '历史客户（已停用）' })).toBeNull()
+    fireEvent.keyDown(trigger, { key: 'Escape', keyCode: 27 })
+    expect(screen.getByText('历史客户（已停用）')).toBeTruthy()
   })
 
   it('连续选择 A、B 时回传各自业务编号', async () => {

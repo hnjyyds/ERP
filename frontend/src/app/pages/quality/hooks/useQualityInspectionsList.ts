@@ -2,6 +2,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 
 import {
   getQualityInboundEligibility,
+  getQualityInspection,
   listPurchaseContracts,
   listQualityInspections,
   type CurrentUser,
@@ -56,7 +57,13 @@ export function useQualityInspectionsList({
   const [assigneeFilter, setAssigneeFilter] = useState<QualityInspectionAssigneeFilter>(
     () => (urlQuery.params.get('assignee') === 'mine' ? 'mine' : 'all'),
   )
-  const [eligibility, setEligibility] = useState<QualityInspectionInboundEligibility | null>(null)
+  const [linkedInspection, setLinkedInspection] = useState<QualityInspection | null>(null)
+  const [listReady, setListReady] = useState(false)
+  const [decision, setDecision] = useState<{
+    inspectionId: string
+    eligibility: QualityInspectionInboundEligibility | null
+  } | null>(null)
+  const [latestLookup, setLatestLookup] = useState<{ id: string; code?: string } | null>(null)
   const [loading, setLoading] = useState(false)
   const [loadError, setLoadError] = useState(false)
 
@@ -97,9 +104,12 @@ export function useQualityInspectionsList({
   )
 
   const selectedInspection = useMemo(() => {
-    if (detailId) return inspections.find((item) => item.id === detailId) ?? null
+    if (detailId) {
+      return inspections.find((item) => item.id === detailId) ??
+        (linkedInspection?.id === detailId ? linkedInspection : null)
+    }
     return inspections.find((item) => item.id === selectedInspectionId) ?? inspections[0] ?? null
-  }, [detailId, inspections, selectedInspectionId])
+  }, [detailId, inspections, selectedInspectionId, linkedInspection])
 
   useEffect(() => {
     void loadQualityInspections()
@@ -122,19 +132,66 @@ export function useQualityInspectionsList({
     void loadQualityInspections(undefined, nextPage, nextPageSize, nextFilters)
   }, [urlQuery.search])
 
+  // Direct links from "My tasks" or another QC may be outside this list page.
   useEffect(() => {
-    if (!detailId || !selectedInspection) {
-      setEligibility(null)
-      return
-    }
-    void refreshEligibility(selectedInspection.purchase_contract_id)
-  }, [detailId, selectedInspection?.id])
+    if (!detailId || !listReady || selectedInspection || loading || loadError) return
+    let cancelled = false
+    void getQualityInspection(detailId)
+      .then((item) => {
+        if (!cancelled && item.id === detailId) setLinkedInspection(item)
+      })
+      .catch((caught) => {
+        if (cancelled) return
+        showError(caught, t('quality.inspection.message.loadFailed'))
+        onNavigate(qualityInspectionPath)
+      })
+    return () => { cancelled = true }
+  }, [detailId, listReady, selectedInspection, loading, loadError, onNavigate])
+
+  const contractId = selectedInspection?.purchase_contract_id
+  useEffect(() => {
+    setDecision(null)
+    if (!detailId || !contractId) return
+    let cancelled = false
+    void getQualityInboundEligibility(contractId)
+      .then((result) => {
+        if (!cancelled) {
+          const eligibility = result?.purchase_contract_id === contractId ? result : null
+          setDecision({ inspectionId: detailId, eligibility })
+        }
+      })
+      .catch(() => {
+        if (!cancelled) setDecision({ inspectionId: detailId, eligibility: null })
+      })
+    return () => { cancelled = true }
+  }, [detailId, contractId])
+
+  const currentDecision = decision?.inspectionId === detailId ? decision : null
+  const eligibility = currentDecision?.eligibility ?? null
+  const latestId = eligibility?.latest_inspection_id
+  const knownCode = inspections.find(
+    (row) => row.id === latestId && row.purchase_contract_id === contractId,
+  )?.code
 
   useEffect(() => {
-    if (detailId && inspections.length > 0 && !selectedInspection) {
-      onNavigate(qualityInspectionPath)
-    }
-  }, [detailId, inspections, onNavigate, selectedInspection])
+    setLatestLookup(null)
+    if (!latestId || latestId === detailId || knownCode) return
+    let cancelled = false
+    void getQualityInspection(latestId)
+      .then((latest) => {
+        if (cancelled) return
+        const code = latest?.id === latestId && latest.purchase_contract_id === contractId
+          ? latest.code
+          : undefined
+        setLatestLookup({ id: latestId, code })
+      })
+      .catch(() => {
+        if (!cancelled) setLatestLookup({ id: latestId })
+      })
+    return () => { cancelled = true }
+  }, [latestId, detailId, knownCode, contractId])
+
+  const lookup = latestLookup?.id === latestId ? latestLookup : null
 
   async function loadQualityInspections(
     preferredInspectionId?: string,
@@ -182,6 +239,7 @@ export function useQualityInspectionsList({
         return
       }
       setInspections(result.items)
+      setListReady(true)
       setSelectedInspectionId((current) => {
         if (preferredInspectionId) return preferredInspectionId
         if (current && result.items.some((item) => item.id === current)) return current
@@ -247,16 +305,8 @@ export function useQualityInspectionsList({
     void loadQualityInspections(undefined, next.page, next.pageSize)
   }
 
-  async function refreshEligibility(purchaseContractId: string) {
-    try {
-      setEligibility(await getQualityInboundEligibility(purchaseContractId))
-    } catch (caught) {
-      setEligibility(null)
-      showError(caught, t('quality.inspection.message.eligibilityLoadFailed'))
-    }
-  }
-
   function replaceInspection(updated: QualityInspection) {
+    setLinkedInspection((current) => current?.id === updated.id ? updated : current)
     setInspections((current) =>
       current.map((inspection) => (inspection.id === updated.id ? updated : inspection)),
     )
@@ -294,6 +344,8 @@ export function useQualityInspectionsList({
     selectedInspection,
     setSelectedInspectionId,
     eligibility,
+    latestCode: knownCode ?? lookup?.code,
+    eligibilityUnavailable: Boolean(currentDecision && !eligibility) || Boolean(lookup && !lookup.code),
     fetchSupplierOptions,
     fetchFilterContractOptions,
     loadQualityInspections,

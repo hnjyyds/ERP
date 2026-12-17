@@ -15,7 +15,6 @@ import { formatDate, formatDateTime, nullableText } from '@/app/pages/appHelpers
 
 import {
   formatScheduledAt,
-  inboundReason,
   issueSeverityLabel,
   issueStatusLabel,
   qualityEventLabel,
@@ -26,6 +25,9 @@ import {
 type Props = {
   inspection: QualityInspection | null
   eligibility: QualityInspectionInboundEligibility | null
+  latestCode?: string
+  eligibilityUnavailable?: boolean
+  onViewLatest?: (id: string) => void
   onBack: () => void
   onReinspection: () => void
   onResolveIssue: (issueId: string) => void
@@ -34,10 +36,15 @@ type Props = {
 export function QualityInspectionDetailPanel({
   inspection,
   eligibility,
+  latestCode,
+  eligibilityUnavailable,
+  onViewLatest,
   onBack,
   onReinspection,
   onResolveIssue,
 }: Props) {
+  const latestId = eligibility?.latest_inspection_id
+  const differentTask = latestId && latestId !== inspection?.id
   return (
     <section className="workspace-panel detail-panel product-detail-panel">
       <div className="panel-heading toolbar-heading">
@@ -51,10 +58,8 @@ export function QualityInspectionDetailPanel({
       </div>
       {inspection ? (
         <>
-          <div
-            className={`quality-eligibility ${eligibility?.eligible ? 'eligible' : 'blocked'}`}
-          >
-            <strong>{eligibility?.reason ?? inboundReason(inspection)}</strong>
+          <div className="quality-eligibility">
+            <strong>{t('quality.inspection.panel.currentTask', { code: inspection.code })}</strong>
             <span>
               {t('quality.inspection.panel.taskSummary', {
                 status: taskStatusLabel(inspection.status),
@@ -62,6 +67,32 @@ export function QualityInspectionDetailPanel({
               })}
             </span>
           </div>
+          {eligibility && (
+            <div className={`quality-eligibility ${eligibility.eligible ? 'eligible' : 'blocked'}`}>
+              <strong>
+                {t('quality.inspection.panel.contractInbound', { contract: inspection.purchase_contract_no })}
+              </strong>
+              {differentTask && (
+                <span>
+                  {t('quality.inspection.panel.latestTask', {
+                    code: latestCode ?? t('quality.inspection.panel.otherTask'),
+                    status: eligibility.latest_status ? taskStatusLabel(eligibility.latest_status) : '—',
+                  })}
+                </span>
+              )}
+              <span>{eligibility.reason}</span>
+              {differentTask && latestCode && onViewLatest && (
+                <Button className="quality-latest-link" onClick={() => onViewLatest(latestId)}>
+                  {t('quality.inspection.panel.viewLatest')}
+                </Button>
+              )}
+            </div>
+          )}
+          {eligibilityUnavailable && (
+            <div className="dashboard-feedback error" role="alert">
+              {t(eligibility ? 'quality.inspection.panel.latestUnavailable' : 'quality.inspection.message.eligibilityLoadFailed')}
+            </div>
+          )}
           {inspection.status === 'completed' && inspection.result !== 'passed' ? (
             eligibility === null ? null : (
               <div className="detail-action-bar">

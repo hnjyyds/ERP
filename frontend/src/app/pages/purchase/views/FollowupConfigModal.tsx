@@ -1,11 +1,11 @@
 import { RequiredInput } from '@/shared/ui/RequiredInput'
 import { RequiredMark } from '@/shared/ui/FieldFeedback'
 import { Button, Input, Modal, Segmented } from 'antd'
-import { useCallback } from 'react'
+import { useCallback, useState } from 'react'
 import { LayoutDashboard } from 'lucide-react'
 
 import { followupNodeOptions, followupSourceTypeOptions } from '@/shared/formOptions'
-import { FormSelect, PanelTitle, RemoteSelect } from '@/shared/ui'
+import { FormSelect, PanelTitle, RemoteSelect, type RemoteSelectOption } from '@/shared/ui'
 import { fetchFollowupSourceSelectOptions, fetchPurchaseContractOptions } from '@/shared/entityOptions'
 import { t } from '@/app/appI18n'
 
@@ -14,6 +14,32 @@ import type { useFollowupActions } from '../hooks/useFollowupActions'
 
 type Props = {
   model: ReturnType<typeof useFollowupActions>
+}
+
+// The linked contract may be outside the first page of search suggestions.
+function FollowupContractSelect({ id, value, linked, onChange }: {
+  id: string
+  value: string
+  linked?: RemoteSelectOption
+  onChange: (id: string) => void
+}) {
+  const [picked, setPicked] = useState<RemoteSelectOption | null>(null)
+  const option = linked?.value === value ? linked : picked?.value === value ? picked : undefined
+  return (
+    <RemoteSelect
+      id={id}
+      ariaLabel={t('purchase.followup.field.purchaseContract')}
+      fetchOptions={fetchPurchaseContractOptions}
+      initialOption={option}
+      placeholder={t('purchase.followup.form.contractPlaceholder')}
+      required
+      value={value}
+      onChange={(next, selected) => {
+        setPicked(selected)
+        onChange(next)
+      }}
+    />
+  )
 }
 
 function FollowupTemplateNodeFields({
@@ -183,13 +209,9 @@ export function FollowupConfigModal({ model }: Props) {
           <div className="form-divider">{t('purchase.followup.form.generateDivider')}</div>
           <label htmlFor="followup-contract-id">
             {t('purchase.followup.field.purchaseContract')}
-            <RemoteSelect
+            <FollowupContractSelect
               id="followup-contract-id"
-              allowClear
-              ariaLabel={t('purchase.followup.field.purchaseContract')}
-              fetchOptions={fetchPurchaseContractOptions}
-              placeholder={t('purchase.followup.form.contractPlaceholder')}
-              required
+              linked={model.selectedContract}
               value={model.planForm.purchase_contract_id}
               onChange={(contractId) =>
                 model.setPlanForm({
@@ -222,13 +244,9 @@ export function FollowupConfigModal({ model }: Props) {
           <div className="form-divider">{t('purchase.followup.form.sourceDivider')}</div>
           <label htmlFor="followup-source-contract-id">
             {t('purchase.followup.field.purchaseContract')}
-            <RemoteSelect
+            <FollowupContractSelect
               id="followup-source-contract-id"
-              allowClear
-              ariaLabel={t('purchase.followup.field.purchaseContract')}
-              fetchOptions={fetchPurchaseContractOptions}
-              placeholder={t('purchase.followup.form.contractPlaceholder')}
-              required
+              linked={model.selectedContract}
               value={model.sourceEventForm.purchase_contract_id}
               onChange={(id) => model.setSourceEventForm((current) => changeSourceContract(current, id))}
             />

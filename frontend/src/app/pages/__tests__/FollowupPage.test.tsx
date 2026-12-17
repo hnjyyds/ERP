@@ -118,6 +118,38 @@ describe('FollowupPage', () => {
     expect(document.querySelector('.detail-list')).not.toHaveTextContent('purchase-contract-1')
   })
 
+  it('配置和来源回写各自保留业务单号，不依赖首批候选', async () => {
+    const user = userEvent.setup()
+    vi.spyOn(api, 'listFollowupPlans').mockResolvedValue({
+      items: [followupPlan], total: 1,
+      summary: { completed_plan_count: 0, overdue_plan_count: 1, completed_node_count: 0, total_node_count: 1 },
+    })
+    vi.spyOn(api, 'listFollowupTemplates').mockResolvedValue({ items: [], total: 0 })
+    vi.spyOn(api, 'listFollowupOverdueNodes').mockResolvedValue({ items: [], total: 0 })
+    vi.spyOn(api, 'listPurchaseContracts').mockResolvedValue({
+      items: [{ id: 'contract-two', code: 'PC-002', supplier_name: '测试供应商' }],
+      total: 21,
+    } as never)
+    render(<FollowupPage detailId={null} onNavigate={onNavigate} />)
+    await screen.findByText('PC-001')
+    await user.click(screen.getByRole('button', { name: '配置/生成' }))
+    const dialog = await screen.findByRole('dialog')
+    const [plan, source] = within(dialog).getAllByRole('combobox', { name: '采购合同' })
+    for (const field of [plan, source]) {
+      expect(field.closest('.ant-select')).toHaveTextContent('PC-001')
+    }
+    expect(dialog).not.toHaveTextContent(followupPlan.purchase_contract_id)
+    await user.click(plan)
+    await user.click(await screen.findByText('PC-002'))
+    expect(plan.closest('.ant-select')).toHaveTextContent('PC-002')
+    expect(source.closest('.ant-select')).toHaveTextContent('PC-001')
+    await user.click(source)
+    await user.type(source, 'missing')
+    await user.keyboard('{Escape}')
+    expect(source.closest('.ant-select')).toHaveTextContent('PC-001')
+    expect(dialog).not.toHaveTextContent(followupPlan.purchase_contract_id)
+  })
+
   it('可以在默认模板的是否选项间切换', async () => {
     render(<FollowupPage detailId={null} onNavigate={onNavigate} />)
 

@@ -18,6 +18,7 @@ vi.mock('@/api', async (importOriginal) => {
     ...actual,
     createQualityInspection: vi.fn().mockRejectedValue(new Error('stop after payload capture')),
     createQualityReinspection: vi.fn(),
+    getQualityInspection: vi.fn().mockRejectedValue(new Error('unavailable')),
     getQualityInboundEligibility: vi.fn().mockResolvedValue(null),
     listAssignableUsers: vi.fn().mockResolvedValue({
       users: [
@@ -67,6 +68,7 @@ import {
   createQualityInspection,
   createQualityReinspection,
   getQualityInboundEligibility,
+  getQualityInspection,
   listAssignableUsers,
   listPurchaseContracts,
   listQualityInspections,
@@ -395,6 +397,104 @@ describe('QualityInspectionsPage', () => {
         expect.objectContaining({ inspector_id: 'user-qc' }),
       )
     })
+  })
+
+  const older = {
+    id: 'old-id', code: 'QC-OLD', purchase_contract_id: 'contract', purchase_contract_no: 'PC-21',
+    status: 'completed', result: 'passed', lines: [], issues: [], events: [], attachments: [],
+    scheduled_at: '2026-11-13T09:00:00', inspected_at: '2026-11-13', inspector_name: '测试人员',
+  } as unknown as QualityInspection
+  const latest: QualityInspection = {
+    ...older, id: 'new-id', code: 'QC-NEW', status: 'pending', result: null, inspected_at: null,
+  }
+  const pendingDecision = {
+    purchase_contract_id: 'contract', latest_inspection_id: 'new-id', eligible: false,
+    latest_status: 'pending' as const, latest_result: null, inspected_at: null, reason: '最新 QC 任务尚未完成',
+  }
+  function mockPage(items: QualityInspection[]) {
+    vi.mocked(listQualityInspections).mockResolvedValueOnce({
+      items, total: items.length,
+      summary: {
+        pending_count: 1, in_progress_count: 0, completed_count: 1, cancelled_count: 0,
+        overdue_count: 0, open_issue_count: 0, my_action_count: 0,
+      },
+    })
+  }
+
+  it('分开显示已完成的当前任务和待查验的同合同最新任务，保留本人列表返回地址', async () => {
+    window.history.replaceState({}, '', '/quality/inspections/old-id?returnTo=%2Fquality%2Ftasks%3Fpage%3D2')
+    mockPage([latest, older])
+    vi.mocked(getQualityInboundEligibility).mockResolvedValueOnce(pendingDecision)
+    render(<QualityInspectionsPage detailId={older.id} currentUser={currentUser} onNavigate={onNavigate} />)
+    const current = await screen.findByText('当前任务 · QC-OLD')
+    expect(current.parentElement).toHaveTextContent('任务状态：已完成 / 查验结果：通过')
+    expect(current.parentElement).not.toHaveTextContent('尚未完成')
+    const other = await screen.findByText('同合同最新任务 · QC-NEW · 待查验')
+    expect(other.parentElement).toHaveTextContent('最新 QC 任务尚未完成')
+    expect(other.parentElement).not.toHaveTextContent('已完成 / 查验结果：通过')
+    expect(getQualityInspection).not.toHaveBeenCalled()
+    await userEvent.click(screen.getByRole('button', { name: '查看最新任务' }))
+    expect(onNavigate).toHaveBeenCalledWith('/quality/inspections/new-id?returnTo=%2Fquality%2Ftasks%3Fpage%3D2')
+  })
+
+  it('最新任务不在列表时按 ID 补查，切换到最新任务后不再出现重复入口', async () => {
+    mockPage([older])
+    vi.mocked(getQualityInboundEligibility).mockResolvedValueOnce(pendingDecision).mockResolvedValueOnce(pendingDecision)
+    vi.mocked(getQualityInspection).mockResolvedValueOnce(latest).mockResolvedValueOnce(latest)
+    const show = (detailId: string) => (
+      <QualityInspectionsPage detailId={detailId} currentUser={currentUser} onNavigate={onNavigate} />
+    )
+    const { rerender } = render(show(older.id))
+    expect(await screen.findByText('同合同最新任务 · QC-NEW · 待查验')).toBeVisible()
+    expect(getQualityInspection).toHaveBeenCalledWith(latest.id)
+    rerender(show(latest.id))
+    expect(await screen.findByText('当前任务 · QC-NEW')).toBeVisible()
+    expect(await screen.findByText(pendingDecision.reason)).toBeVisible()
+    expect(screen.queryByText('查看最新任务')).toBeNull()
+    expect(onNavigate).not.toHaveBeenCalled()
+  })
+
+  it('最新任务不可见时保留当前单，隐藏内部标识和不可用跳转', async () => {
+    mockPage([older])
+    vi.mocked(getQualityInboundEligibility).mockResolvedValueOnce(pendingDecision)
+    render(<QualityInspectionsPage detailId={older.id} currentUser={currentUser} onNavigate={onNavigate} />)
+    expect(await screen.findByText(/暂时无法读取最新任务的单号/)).toBeVisible()
+    expect(screen.getByText('当前任务 · QC-OLD')).toBeVisible()
+    expect(document.body).not.toHaveTextContent(latest.id)
+    expect(screen.queryByText('查看最新任务')).toBeNull()
+  })
+
+  it('切换合同后旧判定晚到，不能覆盖当前合同或显示错误的最新任务', async () => {
+    const second = {
+      ...latest, id: 'next-id', code: 'QC-NEXT', purchase_contract_id: 'pc-two', purchase_contract_no: 'PC-22',
+    }
+    mockPage([older, latest, second])
+    let finish!: (result: typeof pendingDecision) => void
+    vi.mocked(getQualityInboundEligibility)
+      .mockImplementationOnce(() => new Promise((resolve) => { finish = resolve }))
+      .mockResolvedValueOnce({
+        ...pendingDecision, purchase_contract_id: 'pc-two', latest_inspection_id: second.id,
+      })
+    const show = (id: string) => (
+      <QualityInspectionsPage detailId={id} currentUser={currentUser} onNavigate={onNavigate} />
+    )
+    const { rerender } = render(show(older.id))
+    await waitFor(() => expect(getQualityInboundEligibility).toHaveBeenCalledWith('contract'))
+    rerender(show(second.id))
+    expect(await screen.findByText('合同 PC-22 的入库判定')).toBeVisible()
+    await act(async () => { finish(pendingDecision) })
+    expect(screen.getByText('当前任务 · QC-NEXT')).toBeVisible()
+    expect(screen.queryByText(/同合同最新任务/)).toBeNull()
+    expect(screen.queryByText('查看最新任务')).toBeNull()
+  })
+
+  it('入库判定失败不以当前任务通过推断合同已经放行', async () => {
+    mockPage([older])
+    vi.mocked(getQualityInboundEligibility).mockRejectedValueOnce(new Error('offline'))
+    render(<QualityInspectionsPage detailId={older.id} currentUser={currentUser} onNavigate={onNavigate} />)
+    expect(await screen.findByText('入库判定加载失败')).toBeVisible()
+    expect(screen.getByText('当前任务 · QC-OLD')).toBeVisible()
+    expect(document.querySelector('.quality-eligibility.eligible')).toBeNull()
   })
 
   it('does not offer reinspection from a stale failed task', async () => {

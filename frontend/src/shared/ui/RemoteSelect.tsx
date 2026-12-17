@@ -50,6 +50,7 @@ export function RemoteSelect({
 }: RemoteSelectProps) {
   const [options, setOptions] = useState<RemoteSelectOption[]>([])
   const [loading, setLoading] = useState(false)
+  const [searching, setSearching] = useState(false)
   const [loadError, setLoadError] = useState<string | null>(null)
   const [resolvedOption, setResolvedOption] = useState<RemoteSelectOption | null>(null)
   const mountedRef = useRef(false)
@@ -60,6 +61,7 @@ export function RemoteSelect({
     async (query: string) => {
       const requestId = ++requestIdRef.current
       queryRef.current = query
+      setSearching(Boolean(query.trim()))
       setLoading(true)
       setLoadError(null)
       try {
@@ -149,7 +151,8 @@ export function RemoteSelect({
           </div>
         )
       }}
-      options={loading || loadError ? [] : resolvedOptions}
+      // An off-page selection still needs its label, but must not appear as a false search hit.
+      options={loading || loadError ? [] : searching ? options : resolvedOptions}
       placeholder={placeholder}
       showSearch
       status={status}

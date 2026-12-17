@@ -12,6 +12,7 @@
 
 
 .quality-eligibility {
+  overflow-wrap: anywhere;
   display: grid;
   gap: 5px;
   margin: 12px 0 14px;
@@ -23,6 +24,12 @@
 
 
 
+.quality-eligibility .quality-latest-link {
+  justify-self: start;
+  margin-top: 4px;
+  min-height: 44px;
+}
+
 .quality-eligibility strong {
   color: #1D2129;
   font-size: 15px;
@@ -30,7 +37,7 @@
 
 
 
-.quality-eligibility span {
+.quality-eligibility > span {
   color: #5d6962;
   font-size: 13px;
 }

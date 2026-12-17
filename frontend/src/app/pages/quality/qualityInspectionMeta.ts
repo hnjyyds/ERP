@@ -237,15 +237,6 @@ export function qualityEventLabel(value: string): string {
   return labelKey ? t(labelKey) : value
 }
 
-export function inboundReason(inspection: QualityInspection): string {
-  if (inspection.status !== 'completed') return t('quality.inspection.inbound.notCompleted')
-  if (inspection.result === 'passed') return t('quality.inspection.inbound.passed')
-  if (inspection.result === 'failed') return t('quality.inspection.inbound.failed')
-  if (inspection.result === 'partial_passed') return t('quality.inspection.inbound.partialPassed')
-  if (inspection.result === 'recheck_required') return t('quality.inspection.inbound.recheckRequired')
-  return t('quality.inspection.inbound.waiting')
-}
-
 // QC dates use Shanghai business days, independent of the browser's local zone.
 const qcDay = new Intl.DateTimeFormat('sv-SE', {
   timeZone: 'Asia/Shanghai', year: 'numeric', month: '2-digit', day: '2-digit',

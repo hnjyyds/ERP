@@ -180,6 +180,10 @@ export function listQualityInspections(filters: {
   return request<QualityInspectionList>(`/quality/inspections${suffix}`)
 }
 
+export function getQualityInspection(inspectionId: string): Promise<QualityInspection> {
+  return request<QualityInspection>(`/quality/inspections/${encodeURIComponent(inspectionId)}`)
+}
+
 export function createQualityInspection(
   payload: QualityInspectionPayload,
 ): Promise<QualityInspection> {

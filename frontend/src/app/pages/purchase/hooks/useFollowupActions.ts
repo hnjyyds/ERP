@@ -242,6 +242,11 @@ export function useFollowupActions({
     openFollowupModal,
     openNodeCompletion,
     planForm,
+    selectedContract: selectedPlan ? {
+      value: selectedPlan.purchase_contract_id,
+      label: selectedPlan.purchase_contract_no,
+      description: selectedPlan.supplier_name,
+    } : undefined,
     saveFollowupTemplate,
     scanFollowupOverdueNodes,
     setFollowupModalOpen,

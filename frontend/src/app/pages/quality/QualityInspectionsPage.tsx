@@ -1,6 +1,4 @@
-import { myQualityTasksPath } from '@/app/routes'
-import { detailListUrl } from '@/shared/listDetailNavigation'
-import { listDetailUrl } from '@/shared/listDetailNavigation'
+import { detailListUrl, listDetailUrl } from '@/shared/listDetailNavigation'
 import { Alert } from 'antd'
 import type { MouseEvent } from 'react'
 import { useState } from 'react'
@@ -8,7 +6,7 @@ import { useState } from 'react'
 import type { CurrentUser, QualityInspection } from '@/api'
 import { Metric } from '@/shared/ui'
 import { t } from '@/app/appI18n'
-import { moduleDetailPath, qualityInspectionPath } from '@/app/routes'
+import { moduleDetailPath, myQualityTasksPath, qualityInspectionPath } from '@/app/routes'
 import type { RoutedDetailPageProps } from '@/app/pages/appHelpers'
 
 import { useQualityInspectionsList } from './hooks/useQualityInspectionsList'
@@ -103,6 +101,13 @@ export function QualityInspectionsPage({ currentUser, detailId, onNavigate }: Pr
           <QualityInspectionDetailPanel
             inspection={list.selectedInspection}
             eligibility={list.eligibility}
+            latestCode={list.latestCode}
+            eligibilityUnavailable={list.eligibilityUnavailable}
+            onViewLatest={(id) => {
+              const origin = detailListUrl(qualityInspectionPath, myQualityTasksPath)
+              const query = new URLSearchParams({ returnTo: origin })
+              onNavigate(`${moduleDetailPath(qualityInspectionPath, id)}?${query}`)
+            }}
             onBack={() => onNavigate(detailListUrl(qualityInspectionPath, myQualityTasksPath))}
             onReinspection={reinspection.openReinspection}
             onResolveIssue={issueResolution.openIssueResolution}
