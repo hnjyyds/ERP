@@ -1,0 +1,4985 @@
+[
+  {
+    "route": "/warehouse/stocktakes",
+    "id": "A05",
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-Aek4smUD.js",
+    "time": "2026-12-17T12:28:30.817Z",
+    "before": {
+      "route": "/warehouse/stocktakes",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n库存盘点\n72\n盘点单列表\n新建盘点单\n\n按仓库与库位盘点，账面数为创建时快照，审批后按差异调整库存。\n\n全部状态\n查 询\n盘点单号\t仓库\t盘点日期\t明细数\t差异\t状态\t盘点人\t审批人\t\n\n盘点单号\n\t\n仓库\n\t\n盘点日期\n\t\n明细数\n\t\n差异\n\t\n状态\n\t\n盘点人\n\t\n审批人\n\t\n \n\nST-6PU7FE\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-20\t-\t\n查看\n\nST-SJSPFH\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-19\t-\t\n查看\n\nST-6T7TW9\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-18\t-\t\n查看\n\nST-UT3HQK\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-17\t-\t\n查看\n\nST-3X4NKJ\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-16\t-\t\n查看\n\nST-4GQ7GW\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-15\t-\t\n查看\n\nST-78E8TC\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-14\t-\t\n查看\n\nST-SF2K9M\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-13\t-\t\n查看\n\nST-5YM7GS\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-12\t-\t\n查看\n\nST-TRQDDU\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-11\t-\t\n查看\n\nST-PK3KMQ\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-10\t-\t\n查看\n\nST-JDVDZ4\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-09\t-\t\n查看\n\nST-ZGVB6R\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-08\t-\t\n查看\n\nST-JVAGWU\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-07\t-\t\n查看\n\nST-C7EQBN\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-06\t-\t\n查看\n\nST-A3HRWT\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-05\t-\t\n查看\n\nST-PBBKNM\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-04\t-\t\n查看\n\nST-XE6DPR\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-03\t-\t\n查看\n\nST-SWCCFB\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-02\t-\t\n查看\n\nST-SH8UC2\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-01\t-\t\n查看\n\nST-Z5VPWB\tQA261112 测试仓库 / QA261112-A01\t2026-11-12\t1\t-21\t已审批\tQA261112 测试经办\t演示业务主管\t\n查看\n共 21 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "新建盘点单",
+          false
+        ],
+        [
+          "查 询",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "盘点单号",
+            "仓库",
+            "盘点日期",
+            "明细数",
+            "差异",
+            "状态",
+            "盘点人",
+            "审批人",
+            ""
+          ],
+          "rows": [
+            "ST-6PU7FE QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-20 - 查看",
+            "ST-SJSPFH QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-19 - 查看",
+            "ST-6T7TW9 QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-18 - 查看",
+            "ST-UT3HQK QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-17 - 查看",
+            "ST-3X4NKJ QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-16 - 查看",
+            "ST-4GQ7GW QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-15 - 查看",
+            "ST-78E8TC QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-14 - 查看",
+            "ST-SF2K9M QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-13 - 查看",
+            "ST-5YM7GS QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-12 - 查看",
+            "ST-TRQDDU QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-11 - 查看",
+            "ST-PK3KMQ QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-10 - 查看",
+            "ST-JDVDZ4 QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-09 - 查看",
+            "ST-ZGVB6R QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-08 - 查看",
+            "ST-JVAGWU QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-07 - 查看",
+            "ST-C7EQBN QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-06 - 查看",
+            "ST-A3HRWT QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-05 - 查看",
+            "ST-PBBKNM QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-04 - 查看",
+            "ST-XE6DPR QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-03 - 查看",
+            "ST-SWCCFB QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-02 - 查看",
+            "ST-SH8UC2 QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-01 - 查看",
+            "ST-Z5VPWB QA261112 测试仓库 / QA261112-A01 2026-11-12 1 -21 已审批 QA261112 测试经办 演示业务主管 查看"
+          ],
+          "pager": "共 21 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "start": "screenshots/warehouse-stocktakes-link-from-1440.png",
+    "empty": {
+      "route": "/warehouse/stocktakes?q=UIQA527-NOT-EXIST",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n库存盘点\n72\n盘点单列表\n新建盘点单\n\n按仓库与库位盘点，账面数为创建时快照，审批后按差异调整库存。\n\n全部状态\n查 询\n盘点单号\t仓库\t盘点日期\t明细数\t差异\t状态\t盘点人\t审批人\t\n\n盘点单号\n\t\n仓库\n\t\n盘点日期\n\t\n明细数\n\t\n差异\n\t\n状态\n\t\n盘点人\n\t\n审批人\n\t\n \n\n\n\n没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "新建盘点单",
+          false
+        ],
+        [
+          null,
+          false
+        ],
+        [
+          "查 询",
+          false
+        ],
+        [
+          "清空筛选",
+          false
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "盘点单号",
+            "仓库",
+            "盘点日期",
+            "明细数",
+            "差异",
+            "状态",
+            "盘点人",
+            "审批人",
+            ""
+          ],
+          "rows": [],
+          "sorting": 0
+        }
+      ]
+    },
+    "emptyShot": "screenshots/warehouse-stocktakes-empty-filters-1440.png",
+    "reset": {
+      "route": "/warehouse/stocktakes",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n库存盘点\n72\n盘点单列表\n新建盘点单\n\n按仓库与库位盘点，账面数为创建时快照，审批后按差异调整库存。\n\n全部状态\n查 询\n盘点单号\t仓库\t盘点日期\t明细数\t差异\t状态\t盘点人\t审批人\t\n\n盘点单号\n\t\n仓库\n\t\n盘点日期\n\t\n明细数\n\t\n差异\n\t\n状态\n\t\n盘点人\n\t\n审批人\n\t\n \n\nST-6PU7FE\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-20\t-\t\n查看\n\nST-SJSPFH\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-19\t-\t\n查看\n\nST-6T7TW9\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-18\t-\t\n查看\n\nST-UT3HQK\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-17\t-\t\n查看\n\nST-3X4NKJ\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-16\t-\t\n查看\n\nST-4GQ7GW\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-15\t-\t\n查看\n\nST-78E8TC\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-14\t-\t\n查看\n\nST-SF2K9M\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-13\t-\t\n查看\n\nST-5YM7GS\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-12\t-\t\n查看\n\nST-TRQDDU\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-11\t-\t\n查看\n\nST-PK3KMQ\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-10\t-\t\n查看\n\nST-JDVDZ4\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-09\t-\t\n查看\n\nST-ZGVB6R\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-08\t-\t\n查看\n\nST-JVAGWU\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-07\t-\t\n查看\n\nST-C7EQBN\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-06\t-\t\n查看\n\nST-A3HRWT\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-05\t-\t\n查看\n\nST-PBBKNM\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-04\t-\t\n查看\n\nST-XE6DPR\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-03\t-\t\n查看\n\nST-SWCCFB\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-02\t-\t\n查看\n\nST-SH8UC2\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-01\t-\t\n查看\n\nST-Z5VPWB\tQA261112 测试仓库 / QA261112-A01\t2026-11-12\t1\t-21\t已审批\tQA261112 测试经办\t演示业务主管\t\n查看\n共 21 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "新建盘点单",
+          false
+        ],
+        [
+          "查 询",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "盘点单号",
+            "仓库",
+            "盘点日期",
+            "明细数",
+            "差异",
+            "状态",
+            "盘点人",
+            "审批人",
+            ""
+          ],
+          "rows": [
+            "ST-6PU7FE QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-20 - 查看",
+            "ST-SJSPFH QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-19 - 查看",
+            "ST-6T7TW9 QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-18 - 查看",
+            "ST-UT3HQK QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-17 - 查看",
+            "ST-3X4NKJ QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-16 - 查看",
+            "ST-4GQ7GW QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-15 - 查看",
+            "ST-78E8TC QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-14 - 查看",
+            "ST-SF2K9M QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-13 - 查看",
+            "ST-5YM7GS QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-12 - 查看",
+            "ST-TRQDDU QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-11 - 查看",
+            "ST-PK3KMQ QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-10 - 查看",
+            "ST-JDVDZ4 QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-09 - 查看",
+            "ST-ZGVB6R QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-08 - 查看",
+            "ST-JVAGWU QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-07 - 查看",
+            "ST-C7EQBN QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-06 - 查看",
+            "ST-A3HRWT QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-05 - 查看",
+            "ST-PBBKNM QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-04 - 查看",
+            "ST-XE6DPR QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-03 - 查看",
+            "ST-SWCCFB QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-02 - 查看",
+            "ST-SH8UC2 QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-01 - 查看",
+            "ST-Z5VPWB QA261112 测试仓库 / QA261112-A01 2026-11-12 1 -21 已审批 QA261112 测试经办 演示业务主管 查看"
+          ],
+          "pager": "共 21 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "clearShot": "screenshots/warehouse-stocktakes-clear-filters-1440.png",
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/warehouse/stocktakes",
+    "id": "A05",
+    "view": [
+      1280,
+      720
+    ],
+    "build": "index-Aek4smUD.js",
+    "time": "2026-12-17T12:28:34.251Z",
+    "before": {
+      "route": "/warehouse/stocktakes",
+      "size": [
+        1280,
+        720
+      ],
+      "body": "业务模块\n\n库存盘点\n72\n盘点单列表\n新建盘点单\n\n按仓库与库位盘点，账面数为创建时快照，审批后按差异调整库存。\n\n全部状态\n查 询\n盘点单号\t仓库\t盘点日期\t明细数\t差异\t状态\t盘点人\t审批人\t\n\n盘点单号\n\t\n仓库\n\t\n盘点日期\n\t\n明细数\n\t\n差异\n\t\n状态\n\t\n盘点人\n\t\n审批人\n\t\n \n\nST-6PU7FE\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-20\t-\t\n查看\n\nST-SJSPFH\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-19\t-\t\n查看\n\nST-6T7TW9\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-18\t-\t\n查看\n\nST-UT3HQK\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-17\t-\t\n查看\n\nST-3X4NKJ\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-16\t-\t\n查看\n\nST-4GQ7GW\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-15\t-\t\n查看\n\nST-78E8TC\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-14\t-\t\n查看\n\nST-SF2K9M\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-13\t-\t\n查看\n\nST-5YM7GS\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-12\t-\t\n查看\n\nST-TRQDDU\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-11\t-\t\n查看\n\nST-PK3KMQ\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-10\t-\t\n查看\n\nST-JDVDZ4\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-09\t-\t\n查看\n\nST-ZGVB6R\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-08\t-\t\n查看\n\nST-JVAGWU\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-07\t-\t\n查看\n\nST-C7EQBN\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-06\t-\t\n查看\n\nST-A3HRWT\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-05\t-\t\n查看\n\nST-PBBKNM\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-04\t-\t\n查看\n\nST-XE6DPR\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-03\t-\t\n查看\n\nST-SWCCFB\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-02\t-\t\n查看\n\nST-SH8UC2\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-01\t-\t\n查看\n\nST-Z5VPWB\tQA261112 测试仓库 / QA261112-A01\t2026-11-12\t1\t-21\t已审批\tQA261112 测试经办\t演示业务主管\t\n查看\n共 21 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "新建盘点单",
+          false
+        ],
+        [
+          "查 询",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "盘点单号",
+            "仓库",
+            "盘点日期",
+            "明细数",
+            "差异",
+            "状态",
+            "盘点人",
+            "审批人",
+            ""
+          ],
+          "rows": [
+            "ST-6PU7FE QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-20 - 查看",
+            "ST-SJSPFH QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-19 - 查看",
+            "ST-6T7TW9 QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-18 - 查看",
+            "ST-UT3HQK QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-17 - 查看",
+            "ST-3X4NKJ QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-16 - 查看",
+            "ST-4GQ7GW QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-15 - 查看",
+            "ST-78E8TC QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-14 - 查看",
+            "ST-SF2K9M QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-13 - 查看",
+            "ST-5YM7GS QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-12 - 查看",
+            "ST-TRQDDU QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-11 - 查看",
+            "ST-PK3KMQ QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-10 - 查看",
+            "ST-JDVDZ4 QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-09 - 查看",
+            "ST-ZGVB6R QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-08 - 查看",
+            "ST-JVAGWU QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-07 - 查看",
+            "ST-C7EQBN QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-06 - 查看",
+            "ST-A3HRWT QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-05 - 查看",
+            "ST-PBBKNM QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-04 - 查看",
+            "ST-XE6DPR QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-03 - 查看",
+            "ST-SWCCFB QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-02 - 查看",
+            "ST-SH8UC2 QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-01 - 查看",
+            "ST-Z5VPWB QA261112 测试仓库 / QA261112-A01 2026-11-12 1 -21 已审批 QA261112 测试经办 演示业务主管 查看"
+          ],
+          "pager": "共 21 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "start": "screenshots/warehouse-stocktakes-link-from-1280.png",
+    "empty": {
+      "route": "/warehouse/stocktakes?q=UIQA527-NOT-EXIST",
+      "size": [
+        1280,
+        720
+      ],
+      "body": "业务模块\n\n库存盘点\n72\n盘点单列表\n新建盘点单\n\n按仓库与库位盘点，账面数为创建时快照，审批后按差异调整库存。\n\n全部状态\n查 询\n盘点单号\t仓库\t盘点日期\t明细数\t差异\t状态\t盘点人\t审批人\t\n\n盘点单号\n\t\n仓库\n\t\n盘点日期\n\t\n明细数\n\t\n差异\n\t\n状态\n\t\n盘点人\n\t\n审批人\n\t\n \n\n\n\n没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "新建盘点单",
+          false
+        ],
+        [
+          null,
+          false
+        ],
+        [
+          "查 询",
+          false
+        ],
+        [
+          "清空筛选",
+          false
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "盘点单号",
+            "仓库",
+            "盘点日期",
+            "明细数",
+            "差异",
+            "状态",
+            "盘点人",
+            "审批人",
+            ""
+          ],
+          "rows": [],
+          "sorting": 0
+        }
+      ]
+    },
+    "emptyShot": "screenshots/warehouse-stocktakes-empty-filters-1280.png",
+    "reset": {
+      "route": "/warehouse/stocktakes",
+      "size": [
+        1280,
+        720
+      ],
+      "body": "业务模块\n\n库存盘点\n72\n盘点单列表\n新建盘点单\n\n按仓库与库位盘点，账面数为创建时快照，审批后按差异调整库存。\n\n全部状态\n查 询\n盘点单号\t仓库\t盘点日期\t明细数\t差异\t状态\t盘点人\t审批人\t\n\n盘点单号\n\t\n仓库\n\t\n盘点日期\n\t\n明细数\n\t\n差异\n\t\n状态\n\t\n盘点人\n\t\n审批人\n\t\n \n\nST-6PU7FE\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-20\t-\t\n查看\n\nST-SJSPFH\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-19\t-\t\n查看\n\nST-6T7TW9\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-18\t-\t\n查看\n\nST-UT3HQK\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-17\t-\t\n查看\n\nST-3X4NKJ\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-16\t-\t\n查看\n\nST-4GQ7GW\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-15\t-\t\n查看\n\nST-78E8TC\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-14\t-\t\n查看\n\nST-SF2K9M\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-13\t-\t\n查看\n\nST-5YM7GS\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-12\t-\t\n查看\n\nST-TRQDDU\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-11\t-\t\n查看\n\nST-PK3KMQ\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-10\t-\t\n查看\n\nST-JDVDZ4\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-09\t-\t\n查看\n\nST-ZGVB6R\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-08\t-\t\n查看\n\nST-JVAGWU\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-07\t-\t\n查看\n\nST-C7EQBN\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-06\t-\t\n查看\n\nST-A3HRWT\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-05\t-\t\n查看\n\nST-PBBKNM\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-04\t-\t\n查看\n\nST-XE6DPR\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-03\t-\t\n查看\n\nST-SWCCFB\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-02\t-\t\n查看\n\nST-SH8UC2\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-01\t-\t\n查看\n\nST-Z5VPWB\tQA261112 测试仓库 / QA261112-A01\t2026-11-12\t1\t-21\t已审批\tQA261112 测试经办\t演示业务主管\t\n查看\n共 21 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "新建盘点单",
+          false
+        ],
+        [
+          "查 询",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "盘点单号",
+            "仓库",
+            "盘点日期",
+            "明细数",
+            "差异",
+            "状态",
+            "盘点人",
+            "审批人",
+            ""
+          ],
+          "rows": [
+            "ST-6PU7FE QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-20 - 查看",
+            "ST-SJSPFH QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-19 - 查看",
+            "ST-6T7TW9 QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-18 - 查看",
+            "ST-UT3HQK QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-17 - 查看",
+            "ST-3X4NKJ QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-16 - 查看",
+            "ST-4GQ7GW QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-15 - 查看",
+            "ST-78E8TC QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-14 - 查看",
+            "ST-SF2K9M QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-13 - 查看",
+            "ST-5YM7GS QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-12 - 查看",
+            "ST-TRQDDU QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-11 - 查看",
+            "ST-PK3KMQ QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-10 - 查看",
+            "ST-JDVDZ4 QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-09 - 查看",
+            "ST-ZGVB6R QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-08 - 查看",
+            "ST-JVAGWU QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-07 - 查看",
+            "ST-C7EQBN QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-06 - 查看",
+            "ST-A3HRWT QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-05 - 查看",
+            "ST-PBBKNM QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-04 - 查看",
+            "ST-XE6DPR QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-03 - 查看",
+            "ST-SWCCFB QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-02 - 查看",
+            "ST-SH8UC2 QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-01 - 查看",
+            "ST-Z5VPWB QA261112 测试仓库 / QA261112-A01 2026-11-12 1 -21 已审批 QA261112 测试经办 演示业务主管 查看"
+          ],
+          "pager": "共 21 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "clearShot": "screenshots/warehouse-stocktakes-clear-filters-1280.png",
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/warehouse/stocktakes",
+    "id": "A05",
+    "view": [
+      390,
+      844
+    ],
+    "build": "index-Aek4smUD.js",
+    "time": "2026-12-17T12:28:37.880Z",
+    "before": {
+      "route": "/warehouse/stocktakes",
+      "size": [
+        390,
+        844
+      ],
+      "body": "业务模块\n\n库存盘点\n72\n盘点单列表\n新建盘点单\n\n按仓库与库位盘点，账面数为创建时快照，审批后按差异调整库存。\n\n全部状态\n查 询\n盘点单号\t仓库\t盘点日期\t明细数\t差异\t状态\t盘点人\t审批人\t\n\n盘点单号\n\t\n仓库\n\t\n盘点日期\n\t\n明细数\n\t\n差异\n\t\n状态\n\t\n盘点人\n\t\n审批人\n\t\n \n\nST-6PU7FE\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-20\t-\t\n查看\n\nST-SJSPFH\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-19\t-\t\n查看\n\nST-6T7TW9\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-18\t-\t\n查看\n\nST-UT3HQK\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-17\t-\t\n查看\n\nST-3X4NKJ\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-16\t-\t\n查看\n\nST-4GQ7GW\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-15\t-\t\n查看\n\nST-78E8TC\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-14\t-\t\n查看\n\nST-SF2K9M\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-13\t-\t\n查看\n\nST-5YM7GS\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-12\t-\t\n查看\n\nST-TRQDDU\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-11\t-\t\n查看\n\nST-PK3KMQ\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-10\t-\t\n查看\n\nST-JDVDZ4\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-09\t-\t\n查看\n\nST-ZGVB6R\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-08\t-\t\n查看\n\nST-JVAGWU\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-07\t-\t\n查看\n\nST-C7EQBN\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-06\t-\t\n查看\n\nST-A3HRWT\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-05\t-\t\n查看\n\nST-PBBKNM\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-04\t-\t\n查看\n\nST-XE6DPR\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-03\t-\t\n查看\n\nST-SWCCFB\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-02\t-\t\n查看\n\nST-SH8UC2\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-01\t-\t\n查看\n\nST-Z5VPWB\tQA261112 测试仓库 / QA261112-A01\t2026-11-12\t1\t-21\t已审批\tQA261112 测试经办\t演示业务主管\t\n查看\n共 21 条\n1",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "新建盘点单",
+          false
+        ],
+        [
+          "查 询",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "盘点单号",
+            "仓库",
+            "盘点日期",
+            "明细数",
+            "差异",
+            "状态",
+            "盘点人",
+            "审批人",
+            ""
+          ],
+          "rows": [
+            "ST-6PU7FE QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-20 - 查看",
+            "ST-SJSPFH QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-19 - 查看",
+            "ST-6T7TW9 QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-18 - 查看",
+            "ST-UT3HQK QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-17 - 查看",
+            "ST-3X4NKJ QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-16 - 查看",
+            "ST-4GQ7GW QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-15 - 查看",
+            "ST-78E8TC QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-14 - 查看",
+            "ST-SF2K9M QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-13 - 查看",
+            "ST-5YM7GS QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-12 - 查看",
+            "ST-TRQDDU QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-11 - 查看",
+            "ST-PK3KMQ QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-10 - 查看",
+            "ST-JDVDZ4 QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-09 - 查看",
+            "ST-ZGVB6R QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-08 - 查看",
+            "ST-JVAGWU QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-07 - 查看",
+            "ST-C7EQBN QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-06 - 查看",
+            "ST-A3HRWT QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-05 - 查看",
+            "ST-PBBKNM QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-04 - 查看",
+            "ST-XE6DPR QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-03 - 查看",
+            "ST-SWCCFB QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-02 - 查看",
+            "ST-SH8UC2 QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-01 - 查看",
+            "ST-Z5VPWB QA261112 测试仓库 / QA261112-A01 2026-11-12 1 -21 已审批 QA261112 测试经办 演示业务主管 查看"
+          ],
+          "pager": "共 21 条\n1",
+          "sorting": 0
+        }
+      ]
+    },
+    "start": "screenshots/warehouse-stocktakes-link-from-390.png",
+    "empty": {
+      "route": "/warehouse/stocktakes?q=UIQA527-NOT-EXIST",
+      "size": [
+        390,
+        844
+      ],
+      "body": "业务模块\n\n库存盘点\n72\n盘点单列表\n新建盘点单\n\n按仓库与库位盘点，账面数为创建时快照，审批后按差异调整库存。\n\n全部状态\n查 询\n盘点单号\t仓库\t盘点日期\t明细数\t差异\t状态\t盘点人\t审批人\t\n\n盘点单号\n\t\n仓库\n\t\n盘点日期\n\t\n明细数\n\t\n差异\n\t\n状态\n\t\n盘点人\n\t\n审批人\n\t\n \n\n\n\n没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "新建盘点单",
+          false
+        ],
+        [
+          null,
+          false
+        ],
+        [
+          "查 询",
+          false
+        ],
+        [
+          "清空筛选",
+          false
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "盘点单号",
+            "仓库",
+            "盘点日期",
+            "明细数",
+            "差异",
+            "状态",
+            "盘点人",
+            "审批人",
+            ""
+          ],
+          "rows": [],
+          "sorting": 0
+        }
+      ]
+    },
+    "emptyShot": "screenshots/warehouse-stocktakes-empty-filters-390.png",
+    "reset": {
+      "route": "/warehouse/stocktakes",
+      "size": [
+        390,
+        844
+      ],
+      "body": "业务模块\n\n库存盘点\n72\n盘点单列表\n新建盘点单\n\n按仓库与库位盘点，账面数为创建时快照，审批后按差异调整库存。\n\n全部状态\n查 询\n盘点单号\t仓库\t盘点日期\t明细数\t差异\t状态\t盘点人\t审批人\t\n\n盘点单号\n\t\n仓库\n\t\n盘点日期\n\t\n明细数\n\t\n差异\n\t\n状态\n\t\n盘点人\n\t\n审批人\n\t\n \n\nST-6PU7FE\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-20\t-\t\n查看\n\nST-SJSPFH\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-19\t-\t\n查看\n\nST-6T7TW9\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-18\t-\t\n查看\n\nST-UT3HQK\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-17\t-\t\n查看\n\nST-3X4NKJ\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-16\t-\t\n查看\n\nST-4GQ7GW\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-15\t-\t\n查看\n\nST-78E8TC\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-14\t-\t\n查看\n\nST-SF2K9M\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-13\t-\t\n查看\n\nST-5YM7GS\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-12\t-\t\n查看\n\nST-TRQDDU\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-11\t-\t\n查看\n\nST-PK3KMQ\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-10\t-\t\n查看\n\nST-JDVDZ4\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-09\t-\t\n查看\n\nST-ZGVB6R\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-08\t-\t\n查看\n\nST-JVAGWU\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-07\t-\t\n查看\n\nST-C7EQBN\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-06\t-\t\n查看\n\nST-A3HRWT\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-05\t-\t\n查看\n\nST-PBBKNM\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-04\t-\t\n查看\n\nST-XE6DPR\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-03\t-\t\n查看\n\nST-SWCCFB\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-02\t-\t\n查看\n\nST-SH8UC2\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-01\t-\t\n查看\n\nST-Z5VPWB\tQA261112 测试仓库 / QA261112-A01\t2026-11-12\t1\t-21\t已审批\tQA261112 测试经办\t演示业务主管\t\n查看\n共 21 条\n1",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "新建盘点单",
+          false
+        ],
+        [
+          "查 询",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "盘点单号",
+            "仓库",
+            "盘点日期",
+            "明细数",
+            "差异",
+            "状态",
+            "盘点人",
+            "审批人",
+            ""
+          ],
+          "rows": [
+            "ST-6PU7FE QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-20 - 查看",
+            "ST-SJSPFH QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-19 - 查看",
+            "ST-6T7TW9 QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-18 - 查看",
+            "ST-UT3HQK QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-17 - 查看",
+            "ST-3X4NKJ QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-16 - 查看",
+            "ST-4GQ7GW QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-15 - 查看",
+            "ST-78E8TC QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-14 - 查看",
+            "ST-SF2K9M QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-13 - 查看",
+            "ST-5YM7GS QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-12 - 查看",
+            "ST-TRQDDU QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-11 - 查看",
+            "ST-PK3KMQ QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-10 - 查看",
+            "ST-JDVDZ4 QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-09 - 查看",
+            "ST-ZGVB6R QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-08 - 查看",
+            "ST-JVAGWU QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-07 - 查看",
+            "ST-C7EQBN QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-06 - 查看",
+            "ST-A3HRWT QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-05 - 查看",
+            "ST-PBBKNM QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-04 - 查看",
+            "ST-XE6DPR QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-03 - 查看",
+            "ST-SWCCFB QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-02 - 查看",
+            "ST-SH8UC2 QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-01 - 查看",
+            "ST-Z5VPWB QA261112 测试仓库 / QA261112-A01 2026-11-12 1 -21 已审批 QA261112 测试经办 演示业务主管 查看"
+          ],
+          "pager": "共 21 条\n1",
+          "sorting": 0
+        }
+      ]
+    },
+    "clearShot": "screenshots/warehouse-stocktakes-clear-filters-390.png",
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/workspace/todos",
+    "id": "A05",
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-Aek4smUD.js",
+    "time": "2026-12-17T12:28:41.289Z",
+    "before": {
+      "route": "/workspace/todos",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n工作台\n72\n全局待办\n全局业务待办 4\n我创建的 12\n全部类型\n全部时效\n当前结果 4\n任务\t类型\t负责人\t截止时间\t操作\n\n任务\n\t\n类型\n\t\n负责人\n\t\n截止时间\n\t\n操作\n\n\n采购跟单 PC-HR36RU · 确认样提交日期\nQA261112 测试供应商\n\t跟单\t未分配\t\n2026-11-15\n已逾期\n\t\n去处理\n随单据状态自动关闭\n\n\n采购跟单 PC-HR36RU · 大货样提交日期\nQA261112 测试供应商\n\t跟单\t未分配\t\n2026-11-19\n已逾期\n\t\n去处理\n随单据状态自动关闭\n\n\n采购跟单 PC-HR36RU · 出库日期\nQA261112 测试供应商\n\t跟单\t未分配\t\n2026-12-07\n已逾期\n\t\n去处理\n随单据状态自动关闭\n\n\nQC 查验 QC-YWXN9M\nPC-HR36RU / QA261112 测试供应商 / UIQA522-QC-01 自测保存与回读，请勿登记实际查验结果\n\tQC 查验\t系统管理员\t\n2026-12-17\n今日到期\n\t\n去处理\n随单据状态自动关闭",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "去处理",
+          false
+        ],
+        [
+          "去处理",
+          false
+        ],
+        [
+          "去处理",
+          false
+        ],
+        [
+          "去处理",
+          false
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "任务",
+            "类型",
+            "负责人",
+            "截止时间",
+            "操作"
+          ],
+          "rows": [
+            "采购跟单 PC-HR36RU · 确认样提交日期 QA261112 测试供应商 跟单 未分配 2026-11-15 已逾期 去处理 随单据状态自动关闭",
+            "采购跟单 PC-HR36RU · 大货样提交日期 QA261112 测试供应商 跟单 未分配 2026-11-19 已逾期 去处理 随单据状态自动关闭",
+            "采购跟单 PC-HR36RU · 出库日期 QA261112 测试供应商 跟单 未分配 2026-12-07 已逾期 去处理 随单据状态自动关闭",
+            "QC 查验 QC-YWXN9M PC-HR36RU / QA261112 测试供应商 / UIQA522-QC-01 自测保存与回读，请勿登记实际查验结果 QC 查验 系统管理员 2026-12-17 今日到期 去处理 随单据状态自动关闭"
+          ],
+          "sorting": 0
+        }
+      ]
+    },
+    "start": "screenshots/workspace-todos-link-from-1440.png",
+    "empty": {
+      "route": "/workspace/todos",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n工作台\n72\n全局待办\n全局业务待办 4\n我创建的 12\n全部类型\n全部时效\n当前结果 0\n任务\t类型\t负责人\t截止时间\t操作\n\n任务\n\t\n类型\n\t\n负责人\n\t\n截止时间\n\t\n操作\n\n\n没有符合当前条件的待办\n清除筛选",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          null,
+          false
+        ],
+        [
+          "清除筛选",
+          false
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "任务",
+            "类型",
+            "负责人",
+            "截止时间",
+            "操作"
+          ],
+          "rows": [],
+          "sorting": 0
+        }
+      ]
+    },
+    "emptyShot": "screenshots/workspace-todos-empty-filters-1440.png",
+    "reset": {
+      "route": "/workspace/todos",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n工作台\n72\n全局待办\n全局业务待办 4\n我创建的 12\n全部类型\n全部时效\n当前结果 4\n任务\t类型\t负责人\t截止时间\t操作\n\n任务\n\t\n类型\n\t\n负责人\n\t\n截止时间\n\t\n操作\n\n\n采购跟单 PC-HR36RU · 确认样提交日期\nQA261112 测试供应商\n\t跟单\t未分配\t\n2026-11-15\n已逾期\n\t\n去处理\n随单据状态自动关闭\n\n\n采购跟单 PC-HR36RU · 大货样提交日期\nQA261112 测试供应商\n\t跟单\t未分配\t\n2026-11-19\n已逾期\n\t\n去处理\n随单据状态自动关闭\n\n\n采购跟单 PC-HR36RU · 出库日期\nQA261112 测试供应商\n\t跟单\t未分配\t\n2026-12-07\n已逾期\n\t\n去处理\n随单据状态自动关闭\n\n\nQC 查验 QC-YWXN9M\nPC-HR36RU / QA261112 测试供应商 / UIQA522-QC-01 自测保存与回读，请勿登记实际查验结果\n\tQC 查验\t系统管理员\t\n2026-12-17\n今日到期\n\t\n去处理\n随单据状态自动关闭",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "去处理",
+          false
+        ],
+        [
+          "去处理",
+          false
+        ],
+        [
+          "去处理",
+          false
+        ],
+        [
+          "去处理",
+          false
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "任务",
+            "类型",
+            "负责人",
+            "截止时间",
+            "操作"
+          ],
+          "rows": [
+            "采购跟单 PC-HR36RU · 确认样提交日期 QA261112 测试供应商 跟单 未分配 2026-11-15 已逾期 去处理 随单据状态自动关闭",
+            "采购跟单 PC-HR36RU · 大货样提交日期 QA261112 测试供应商 跟单 未分配 2026-11-19 已逾期 去处理 随单据状态自动关闭",
+            "采购跟单 PC-HR36RU · 出库日期 QA261112 测试供应商 跟单 未分配 2026-12-07 已逾期 去处理 随单据状态自动关闭",
+            "QC 查验 QC-YWXN9M PC-HR36RU / QA261112 测试供应商 / UIQA522-QC-01 自测保存与回读，请勿登记实际查验结果 QC 查验 系统管理员 2026-12-17 今日到期 去处理 随单据状态自动关闭"
+          ],
+          "sorting": 0
+        }
+      ]
+    },
+    "clearShot": "screenshots/workspace-todos-clear-filters-1440.png",
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/workspace/todos",
+    "id": "A05",
+    "view": [
+      1280,
+      720
+    ],
+    "build": "index-Aek4smUD.js",
+    "time": "2026-12-17T12:28:42.651Z",
+    "before": {
+      "route": "/workspace/todos",
+      "size": [
+        1280,
+        720
+      ],
+      "body": "业务模块\n\n工作台\n72\n全局待办\n全局业务待办 4\n我创建的 12\n全部类型\n全部时效\n当前结果 4\n任务\t类型\t负责人\t截止时间\t操作\n\n任务\n\t\n类型\n\t\n负责人\n\t\n截止时间\n\t\n操作\n\n\n采购跟单 PC-HR36RU · 确认样提交日期\nQA261112 测试供应商\n\t跟单\t未分配\t\n2026-11-15\n已逾期\n\t\n去处理\n随单据状态自动关闭\n\n\n采购跟单 PC-HR36RU · 大货样提交日期\nQA261112 测试供应商\n\t跟单\t未分配\t\n2026-11-19\n已逾期\n\t\n去处理\n随单据状态自动关闭\n\n\n采购跟单 PC-HR36RU · 出库日期\nQA261112 测试供应商\n\t跟单\t未分配\t\n2026-12-07\n已逾期\n\t\n去处理\n随单据状态自动关闭\n\n\nQC 查验 QC-YWXN9M\nPC-HR36RU / QA261112 测试供应商 / UIQA522-QC-01 自测保存与回读，请勿登记实际查验结果\n\tQC 查验\t系统管理员\t\n2026-12-17\n今日到期\n\t\n去处理\n随单据状态自动关闭",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "去处理",
+          false
+        ],
+        [
+          "去处理",
+          false
+        ],
+        [
+          "去处理",
+          false
+        ],
+        [
+          "去处理",
+          false
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "任务",
+            "类型",
+            "负责人",
+            "截止时间",
+            "操作"
+          ],
+          "rows": [
+            "采购跟单 PC-HR36RU · 确认样提交日期 QA261112 测试供应商 跟单 未分配 2026-11-15 已逾期 去处理 随单据状态自动关闭",
+            "采购跟单 PC-HR36RU · 大货样提交日期 QA261112 测试供应商 跟单 未分配 2026-11-19 已逾期 去处理 随单据状态自动关闭",
+            "采购跟单 PC-HR36RU · 出库日期 QA261112 测试供应商 跟单 未分配 2026-12-07 已逾期 去处理 随单据状态自动关闭",
+            "QC 查验 QC-YWXN9M PC-HR36RU / QA261112 测试供应商 / UIQA522-QC-01 自测保存与回读，请勿登记实际查验结果 QC 查验 系统管理员 2026-12-17 今日到期 去处理 随单据状态自动关闭"
+          ],
+          "sorting": 0
+        }
+      ]
+    },
+    "start": "screenshots/workspace-todos-link-from-1280.png",
+    "empty": {
+      "route": "/workspace/todos",
+      "size": [
+        1280,
+        720
+      ],
+      "body": "业务模块\n\n工作台\n72\n全局待办\n全局业务待办 4\n我创建的 12\n全部类型\n全部时效\n当前结果 0\n任务\t类型\t负责人\t截止时间\t操作\n\n任务\n\t\n类型\n\t\n负责人\n\t\n截止时间\n\t\n操作\n\n\n没有符合当前条件的待办\n清除筛选",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          null,
+          false
+        ],
+        [
+          "清除筛选",
+          false
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "任务",
+            "类型",
+            "负责人",
+            "截止时间",
+            "操作"
+          ],
+          "rows": [],
+          "sorting": 0
+        }
+      ]
+    },
+    "emptyShot": "screenshots/workspace-todos-empty-filters-1280.png",
+    "reset": {
+      "route": "/workspace/todos",
+      "size": [
+        1280,
+        720
+      ],
+      "body": "业务模块\n\n工作台\n72\n全局待办\n全局业务待办 4\n我创建的 12\n全部类型\n全部时效\n当前结果 4\n任务\t类型\t负责人\t截止时间\t操作\n\n任务\n\t\n类型\n\t\n负责人\n\t\n截止时间\n\t\n操作\n\n\n采购跟单 PC-HR36RU · 确认样提交日期\nQA261112 测试供应商\n\t跟单\t未分配\t\n2026-11-15\n已逾期\n\t\n去处理\n随单据状态自动关闭\n\n\n采购跟单 PC-HR36RU · 大货样提交日期\nQA261112 测试供应商\n\t跟单\t未分配\t\n2026-11-19\n已逾期\n\t\n去处理\n随单据状态自动关闭\n\n\n采购跟单 PC-HR36RU · 出库日期\nQA261112 测试供应商\n\t跟单\t未分配\t\n2026-12-07\n已逾期\n\t\n去处理\n随单据状态自动关闭\n\n\nQC 查验 QC-YWXN9M\nPC-HR36RU / QA261112 测试供应商 / UIQA522-QC-01 自测保存与回读，请勿登记实际查验结果\n\tQC 查验\t系统管理员\t\n2026-12-17\n今日到期\n\t\n去处理\n随单据状态自动关闭",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "去处理",
+          false
+        ],
+        [
+          "去处理",
+          false
+        ],
+        [
+          "去处理",
+          false
+        ],
+        [
+          "去处理",
+          false
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "任务",
+            "类型",
+            "负责人",
+            "截止时间",
+            "操作"
+          ],
+          "rows": [
+            "采购跟单 PC-HR36RU · 确认样提交日期 QA261112 测试供应商 跟单 未分配 2026-11-15 已逾期 去处理 随单据状态自动关闭",
+            "采购跟单 PC-HR36RU · 大货样提交日期 QA261112 测试供应商 跟单 未分配 2026-11-19 已逾期 去处理 随单据状态自动关闭",
+            "采购跟单 PC-HR36RU · 出库日期 QA261112 测试供应商 跟单 未分配 2026-12-07 已逾期 去处理 随单据状态自动关闭",
+            "QC 查验 QC-YWXN9M PC-HR36RU / QA261112 测试供应商 / UIQA522-QC-01 自测保存与回读，请勿登记实际查验结果 QC 查验 系统管理员 2026-12-17 今日到期 去处理 随单据状态自动关闭"
+          ],
+          "sorting": 0
+        }
+      ]
+    },
+    "clearShot": "screenshots/workspace-todos-clear-filters-1280.png",
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/workspace/todos",
+    "id": "A05",
+    "view": [
+      390,
+      844
+    ],
+    "build": "index-Aek4smUD.js",
+    "time": "2026-12-17T12:28:44.013Z",
+    "before": {
+      "route": "/workspace/todos",
+      "size": [
+        390,
+        844
+      ],
+      "body": "业务模块\n\n工作台\n72\n全局待办\n全局业务待办 4\n我创建的 12\n全部类型\n全部时效\n当前结果 4\n任务\t类型\t负责人\t截止时间\t操作\n\n任务\n\t\n类型\n\t\n负责人\n\t\n截止时间\n\t\n操作\n\n\n采购跟单 PC-HR36RU · 确认样提交日期\nQA261112 测试供应商\n\t跟单\t未分配\t\n2026-11-15\n已逾期\n\t\n去处理\n随单据状态自动关闭\n\n\n采购跟单 PC-HR36RU · 大货样提交日期\nQA261112 测试供应商\n\t跟单\t未分配\t\n2026-11-19\n已逾期\n\t\n去处理\n随单据状态自动关闭\n\n\n采购跟单 PC-HR36RU · 出库日期\nQA261112 测试供应商\n\t跟单\t未分配\t\n2026-12-07\n已逾期\n\t\n去处理\n随单据状态自动关闭\n\n\nQC 查验 QC-YWXN9M\nPC-HR36RU / QA261112 测试供应商 / UIQA522-QC-01 自测保存与回读，请勿登记实际查验结果\n\tQC 查验\t系统管理员\t\n2026-12-17\n今日到期\n\t\n去处理\n随单据状态自动关闭",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "去处理",
+          false
+        ],
+        [
+          "去处理",
+          false
+        ],
+        [
+          "去处理",
+          false
+        ],
+        [
+          "去处理",
+          false
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "任务",
+            "类型",
+            "负责人",
+            "截止时间",
+            "操作"
+          ],
+          "rows": [
+            "采购跟单 PC-HR36RU · 确认样提交日期 QA261112 测试供应商 跟单 未分配 2026-11-15 已逾期 去处理 随单据状态自动关闭",
+            "采购跟单 PC-HR36RU · 大货样提交日期 QA261112 测试供应商 跟单 未分配 2026-11-19 已逾期 去处理 随单据状态自动关闭",
+            "采购跟单 PC-HR36RU · 出库日期 QA261112 测试供应商 跟单 未分配 2026-12-07 已逾期 去处理 随单据状态自动关闭",
+            "QC 查验 QC-YWXN9M PC-HR36RU / QA261112 测试供应商 / UIQA522-QC-01 自测保存与回读，请勿登记实际查验结果 QC 查验 系统管理员 2026-12-17 今日到期 去处理 随单据状态自动关闭"
+          ],
+          "sorting": 0
+        }
+      ]
+    },
+    "start": "screenshots/workspace-todos-link-from-390.png",
+    "empty": {
+      "route": "/workspace/todos",
+      "size": [
+        390,
+        844
+      ],
+      "body": "业务模块\n\n工作台\n72\n全局待办\n全局业务待办 4\n我创建的 12\n全部类型\n全部时效\n当前结果 0\n任务\t类型\t负责人\t截止时间\t操作\n\n任务\n\t\n类型\n\t\n负责人\n\t\n截止时间\n\t\n操作\n\n\n没有符合当前条件的待办\n清除筛选",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          null,
+          false
+        ],
+        [
+          "清除筛选",
+          false
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "任务",
+            "类型",
+            "负责人",
+            "截止时间",
+            "操作"
+          ],
+          "rows": [],
+          "sorting": 0
+        }
+      ]
+    },
+    "emptyShot": "screenshots/workspace-todos-empty-filters-390.png",
+    "reset": {
+      "route": "/workspace/todos",
+      "size": [
+        390,
+        844
+      ],
+      "body": "业务模块\n\n工作台\n72\n全局待办\n全局业务待办 4\n我创建的 12\n全部类型\n全部时效\n当前结果 4\n任务\t类型\t负责人\t截止时间\t操作\n\n任务\n\t\n类型\n\t\n负责人\n\t\n截止时间\n\t\n操作\n\n\n采购跟单 PC-HR36RU · 确认样提交日期\nQA261112 测试供应商\n\t跟单\t未分配\t\n2026-11-15\n已逾期\n\t\n去处理\n随单据状态自动关闭\n\n\n采购跟单 PC-HR36RU · 大货样提交日期\nQA261112 测试供应商\n\t跟单\t未分配\t\n2026-11-19\n已逾期\n\t\n去处理\n随单据状态自动关闭\n\n\n采购跟单 PC-HR36RU · 出库日期\nQA261112 测试供应商\n\t跟单\t未分配\t\n2026-12-07\n已逾期\n\t\n去处理\n随单据状态自动关闭\n\n\nQC 查验 QC-YWXN9M\nPC-HR36RU / QA261112 测试供应商 / UIQA522-QC-01 自测保存与回读，请勿登记实际查验结果\n\tQC 查验\t系统管理员\t\n2026-12-17\n今日到期\n\t\n去处理\n随单据状态自动关闭",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "去处理",
+          false
+        ],
+        [
+          "去处理",
+          false
+        ],
+        [
+          "去处理",
+          false
+        ],
+        [
+          "去处理",
+          false
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "任务",
+            "类型",
+            "负责人",
+            "截止时间",
+            "操作"
+          ],
+          "rows": [
+            "采购跟单 PC-HR36RU · 确认样提交日期 QA261112 测试供应商 跟单 未分配 2026-11-15 已逾期 去处理 随单据状态自动关闭",
+            "采购跟单 PC-HR36RU · 大货样提交日期 QA261112 测试供应商 跟单 未分配 2026-11-19 已逾期 去处理 随单据状态自动关闭",
+            "采购跟单 PC-HR36RU · 出库日期 QA261112 测试供应商 跟单 未分配 2026-12-07 已逾期 去处理 随单据状态自动关闭",
+            "QC 查验 QC-YWXN9M PC-HR36RU / QA261112 测试供应商 / UIQA522-QC-01 自测保存与回读，请勿登记实际查验结果 QC 查验 系统管理员 2026-12-17 今日到期 去处理 随单据状态自动关闭"
+          ],
+          "sorting": 0
+        }
+      ]
+    },
+    "clearShot": "screenshots/workspace-todos-clear-filters-390.png",
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/purchase/contracts",
+    "id": "采购提醒",
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-Aek4smUD.js",
+    "time": "2026-12-17T12:28:45.382Z",
+    "before": {
+      "route": "/purchase/contracts",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n采购合同\n72\n采购合同\n21\n待审批\n0\n已审批\n1\n合同金额\nRMB 253.17\n全局待办提醒\n42\n采购合同列表\n合同搜索\n审批状态\n全部状态\n来源类型\n全部来源\n供应商标识\n输入供应商编号或名称\n查询\n新增采购合同\n从出口合同生成\n采购合同\t状态\t来源\t供应商\tQC 负责人\t交货日\t金额\t入口\n\n采购合同\n\t\n状态\n\t\n来源\n\t\n供应商\n\t\nQC 负责人\n\t\n交货日\n\t\n金额\n\t\n入口\n\nPC-2QFVJ3\t草稿\t手工采购\tUIQA517 分页测试供应商 UIQA517-S-01\t未设置\t2026-12-17\tRMB 0.01\t\n查看详情\n\nPC-3479SJ\t草稿\t手工采购\tUIQA517 分页测试供应商 UIQA517-S-01\t未设置\t2026-12-17\tRMB 0.01\t\n查看详情\n\nPC-6RVDCD\t草稿\t手工采购\tUIQA517 分页测试供应商 UIQA517-S-01\t未设置\t2026-12-17\tRMB 0.01\t\n查看详情\n\nPC-88SZQ8\t草稿\t手工采购\tUIQA517 分页测试供应商 UIQA517-S-01\t未设置\t2026-12-17\tRMB 0.01\t\n查看详情\n\nPC-967Q5C\t草稿\t手工采购\tUIQA517 分页测试供应商 UIQA517-S-01\t未设置\t2026-12-17\tRMB 0.01\t\n查看详情\n\nPC-A7CABH\t草稿\t手工采购\tUIQA517 分页测试供应商 UIQA517-S-01\t未设置\t2026-12-17\tRMB 0.01\t\n查看详情\n\nPC-AV8SSE\t草稿\t手工采购\tUIQA517 分页测试供应商 UIQA517-S-01\t未设置\t2026-12-17\tRMB 0.01\t\n查看详情\n\nPC-CYZPUN\t草稿\t手工采购\tUIQA517 分页测试供应商 UIQA517-S-01\t未设置\t2026-12-17\tRMB 0.01\t\n查看详情\n\nPC-EFJPU4\t草稿\t手工采购\tUIQA517 分页测试供应商 UIQA517-S-01\t未设置\t2026-12-17\tRMB 0.01\t\n查看详情\n\nPC-EWTCD3\t草稿\t手工采购\tUIQA517 分页测试供应商 UIQA517-S-01\t未设置\t2026-12-17\tRMB 0.01\t\n查看详情\n\nPC-GEDRCH\t草稿\t手工采购\tUIQA517 分页测试供应商 UIQA517-S-01\t未设置\t2026-12-17\tRMB 0.01\t\n查看详情\n\nPC-GPXFFA\t草稿\t手工采购\tUIQA517 分页测试供应商 UIQA517-S-01\t未设置\t2026-12-17\tRMB 0.01\t\n查看详情\n\nPC-KASFW9\t草稿\t手工采购\tUIQA517 分页测试供应商 UIQA517-S-01\t未设置\t2026-12-17\tRMB 0.01\t\n查看详情\n\nPC-QWSQYZ\t草稿\t手工采购\tUIQA517 分页测试供应商 UIQA517-S-01\t未设置\t2026-12-17\tRMB 0.01\t\n查看详情\n\nPC-STRVZP\t草稿\t手工采购\tUIQA517 分页测试供应商 UIQA517-S-01\t未设置\t2026-12-17\tRMB 0.01\t\n查看详情\n\nPC-UYMBA9\t草稿\t手工采购\tUIQA517 分页测试供应商 UIQA517-S-01\t未设置\t2026-12-17\tRMB 0.01\t\n查看详情\n\nPC-XZCDV2\t草稿\t手工采购\tUIQA517 分页测试供应商 UIQA517-S-01\t未设置\t2026-12-17\tRMB 0.01\t\n查看详情\n\nPC-3SAUGX\t草稿\t手工采购\tUIQA517 分页测试供应商 UIQA517-S-03\t未设置\t2026-12-16\tRMB 1.00\t\n查看详情\n\nPC-8YXF7A\t草稿\t手工采购\tUIQA517 分页测试供应商 UIQA517-S-01\t未设置\t2026-12-16\tRMB 1.00\t\n查看详情\n\nPC-JHXNHN\t草稿\t手工采购\tUIQA517 分页测试供应商 UIQA517-S-02\t未设置\t2026-12-16\tRMB 1.00\t\n查看详情\n\nPC-HR36RU\t已审批\t手工采购\tQA261112 测试供应商\t演示 QC 专员\t2026-11-12\tRMB 250.00\t\n查看详情\n共 21 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "新增采购合同",
+          false
+        ],
+        [
+          "从出口合同生成",
+          false
+        ],
+        [
+          "PC-2QFVJ3",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-3479SJ",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-6RVDCD",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-88SZQ8",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-967Q5C",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-A7CABH",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-AV8SSE",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-CYZPUN",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-EFJPU4",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-EWTCD3",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-GEDRCH",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-GPXFFA",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-KASFW9",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-QWSQYZ",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-STRVZP",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-UYMBA9",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-XZCDV2",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-3SAUGX",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-8YXF7A",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-JHXNHN",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-HR36RU",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "采购合同",
+            "状态",
+            "来源",
+            "供应商",
+            "QC 负责人",
+            "交货日",
+            "金额",
+            "入口"
+          ],
+          "rows": [
+            "PC-2QFVJ3 草稿 手工采购 UIQA517 分页测试供应商 UIQA517-S-01 未设置 2026-12-17 RMB 0.01 查看详情",
+            "PC-3479SJ 草稿 手工采购 UIQA517 分页测试供应商 UIQA517-S-01 未设置 2026-12-17 RMB 0.01 查看详情",
+            "PC-6RVDCD 草稿 手工采购 UIQA517 分页测试供应商 UIQA517-S-01 未设置 2026-12-17 RMB 0.01 查看详情",
+            "PC-88SZQ8 草稿 手工采购 UIQA517 分页测试供应商 UIQA517-S-01 未设置 2026-12-17 RMB 0.01 查看详情",
+            "PC-967Q5C 草稿 手工采购 UIQA517 分页测试供应商 UIQA517-S-01 未设置 2026-12-17 RMB 0.01 查看详情",
+            "PC-A7CABH 草稿 手工采购 UIQA517 分页测试供应商 UIQA517-S-01 未设置 2026-12-17 RMB 0.01 查看详情",
+            "PC-AV8SSE 草稿 手工采购 UIQA517 分页测试供应商 UIQA517-S-01 未设置 2026-12-17 RMB 0.01 查看详情",
+            "PC-CYZPUN 草稿 手工采购 UIQA517 分页测试供应商 UIQA517-S-01 未设置 2026-12-17 RMB 0.01 查看详情",
+            "PC-EFJPU4 草稿 手工采购 UIQA517 分页测试供应商 UIQA517-S-01 未设置 2026-12-17 RMB 0.01 查看详情",
+            "PC-EWTCD3 草稿 手工采购 UIQA517 分页测试供应商 UIQA517-S-01 未设置 2026-12-17 RMB 0.01 查看详情",
+            "PC-GEDRCH 草稿 手工采购 UIQA517 分页测试供应商 UIQA517-S-01 未设置 2026-12-17 RMB 0.01 查看详情",
+            "PC-GPXFFA 草稿 手工采购 UIQA517 分页测试供应商 UIQA517-S-01 未设置 2026-12-17 RMB 0.01 查看详情",
+            "PC-KASFW9 草稿 手工采购 UIQA517 分页测试供应商 UIQA517-S-01 未设置 2026-12-17 RMB 0.01 查看详情",
+            "PC-QWSQYZ 草稿 手工采购 UIQA517 分页测试供应商 UIQA517-S-01 未设置 2026-12-17 RMB 0.01 查看详情",
+            "PC-STRVZP 草稿 手工采购 UIQA517 分页测试供应商 UIQA517-S-01 未设置 2026-12-17 RMB 0.01 查看详情",
+            "PC-UYMBA9 草稿 手工采购 UIQA517 分页测试供应商 UIQA517-S-01 未设置 2026-12-17 RMB 0.01 查看详情",
+            "PC-XZCDV2 草稿 手工采购 UIQA517 分页测试供应商 UIQA517-S-01 未设置 2026-12-17 RMB 0.01 查看详情",
+            "PC-3SAUGX 草稿 手工采购 UIQA517 分页测试供应商 UIQA517-S-03 未设置 2026-12-16 RMB 1.00 查看详情",
+            "PC-8YXF7A 草稿 手工采购 UIQA517 分页测试供应商 UIQA517-S-01 未设置 2026-12-16 RMB 1.00 查看详情",
+            "PC-JHXNHN 草稿 手工采购 UIQA517 分页测试供应商 UIQA517-S-02 未设置 2026-12-16 RMB 1.00 查看详情",
+            "PC-HR36RU 已审批 手工采购 QA261112 测试供应商 演示 QC 专员 2026-11-12 RMB 250.00 查看详情"
+          ],
+          "pager": "共 21 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "start": "screenshots/purchase-contracts-link-from-1440.png",
+    "lineShot": "screenshots/purchase-contracts-row-src-1440.png",
+    "detail": {
+      "route": "/purchase/contracts/56cd6434-f367-4553-8caf-092a96ab097d?returnTo=%2Fpurchase%2Fcontracts",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n采购合同\n72\n采购合同\n21\n待审批\n0\n已审批\n1\n合同金额\nRMB 253.17\n全局待办提醒\n42\n采购合同明细\nPC-HR36RU\n返回列表\n合同摘要\n快速确认合同来源、执行节点、责任人和付款进度。\n合同概况\n\n合同从哪里生成，以及当前处于哪个审批阶段\n\n合同状态\n已审批\n合同日期\n2026-11-12\n合同来源\n手工采购\n供应商\nQA261112 测试供应商\n履约安排\n\n负责采购与查验的人员，以及计划交货时间\n\n采购负责人\n未设置\nQC 负责人\n演示 QC 专员\n预计交货日期\n2026-11-12\n金额与审批\n\n金额均按合同币种显示，待付款金额为尚未支付的部分\n\n合同金额\nRMB 250.00\n待付款金额\nRMB 250.00\n审批人\n演示业务主管\n付款条款\n\nQA261112 货到30天付款\n\n合同备注\n\nQA261112 全流程测试采购合同\n\n编辑合同\n提交采购合同\n审批采购合同\n用合同模板生成\n作废合同\n合同商品明细\n1 行\n商品\t规格/型号\t数量\t单价\t金额\t未收\nQA261112-P01 / QA261112 验收测试围巾\t180×70cm / 含中文与符号 / QA-M01\t100 pcs\tRMB 2.50\tRMB 250.00\t0 pcs\n来源出口合同\n0 条\n出口合同\t客户\t商品\t需求数量\n库存采购或手工采购，无来源出口合同\n付款和交货提醒\n2 条\n类型\t标题\t到期日\t金额\t状态\n交货提醒\tPC-HR36RU 供应商交货提醒\t2026-11-12\t无金额\t待处理\n付款提醒\tPC-HR36RU 供应商付款提醒\t2026-11-19\tRMB 75.00\t待处理\n进度概览\n0 未收\n总数量\t已收\t未收\t已付\t未付\n100\t100\t0\tRMB 0.00\tRMB 250.00\n\n已付/未付为采购合同自身记录的金额，不含供应商发票登记后的付款；发票维度的付款请查看付款管理。\n\n全局采购提醒\n42 条\n类型\t标题\t到期日\t金额\n交货提醒\tPC-HR36RU 供应商交货提醒\t2026-11-12\t无金额\n付款提醒\tPC-HR36RU 供应商付款提醒\t2026-11-19\tRMB 75.00\n交货提醒\tPC-8YXF7A 供应商交货提醒\t2026-12-16\t无金额\n交货提醒\tPC-JHXNHN 供应商交货提醒\t2026-12-16\t无金额\n交货提醒\tPC-3SAUGX 供应商交货提醒\t2026-12-16\t无金额\n交货提醒\tPC-88SZQ8 供应商交货提醒\t2026-12-17\t无金额\n交货提醒\tPC-A7CABH 供应商交货提醒\t2026-12-17\t无金额\n交货提醒\tPC-AV8SSE 供应商交货提醒\t2026-12-17\t无金额\n交货提醒\tPC-3479SJ 供应商交货提醒\t2026-12-17\t无金额\n交货提醒\tPC-STRVZP 供应商交货提醒\t2026-12-17\t无金额\n交货提醒\tPC-6RVDCD 供应商交货提醒\t2026-12-17\t无金额\n交货提醒\tPC-KASFW9 供应商交货提醒\t2026-12-17\t无金额\n交货提醒\tPC-2QFVJ3 供应商交货提醒\t2026-12-17\t无金额\n交货提醒\tPC-UYMBA9 供应商交货提醒\t2026-12-17\t无金额\n交货提醒\tPC-XZCDV2 供应商交货提醒\t2026-12-17\t无金额\n交货提醒\tPC-QWSQYZ 供应商交货提醒\t2026-12-17\t无金额\n交货提醒\tPC-EFJPU4 供应商交货提醒\t2026-12-17\t无金额\n交货提醒\tPC-GEDRCH 供应商交货提醒\t2026-12-17\t无金额\n交货提醒\tPC-967Q5C 供应商交货提醒\t2026-12-17\t无金额\n交货提醒\tPC-EWTCD3 供应商交货提醒\t2026-12-17\t无金额\n交货提醒\tPC-CYZPUN 供应商交货提醒\t2026-12-17\t无金额\n交货提醒\tPC-GPXFFA 供应商交货提醒\t2026-12-17\t无金额\n付款提醒\tPC-8YXF7A 供应商付款提醒\t2026-12-23\tRMB 0.30\n付款提醒\tPC-JHXNHN 供应商付款提醒\t2026-12-23\tRMB 0.30\n付款提醒\tPC-3SAUGX 供应商付款提醒\t2026-12-23\tRMB 0.30\n付款提醒\tPC-88SZQ8 供应商付款提醒\t2026-12-24\tRMB 0.00\n付款提醒\tPC-A7CABH 供应商付款提醒\t2026-12-24\tRMB 0.00\n付款提醒\tPC-AV8SSE 供应商付款提醒\t2026-12-24\tRMB 0.00\n付款提醒\tPC-3479SJ 供应商付款提醒\t2026-12-24\tRMB 0.00\n付款提醒\tPC-STRVZP 供应商付款提醒\t2026-12-24\tRMB 0.00\n付款提醒\tPC-6RVDCD 供应商付款提醒\t2026-12-24\tRMB 0.00\n付款提醒\tPC-KASFW9 供应商付款提醒\t2026-12-24\tRMB 0.00\n付款提醒\tPC-2QFVJ3 供应商付款提醒\t2026-12-24\tRMB 0.00\n付款提醒\tPC-UYMBA9 供应商付款提醒\t2026-12-24\tRMB 0.00\n付款提醒\tPC-XZCDV2 供应商付款提醒\t2026-12-24\tRMB 0.00\n付款提醒\tPC-QWSQYZ 供应商付款提醒\t2026-12-24\tRMB 0.00\n付款提醒\tPC-EFJPU4 供应商付款提醒\t2026-12-24\tRMB 0.00\n付款提醒\tPC-GEDRCH 供应商付款提醒\t2026-12-24\tRMB 0.00\n付款提醒\tPC-967Q5C 供应商付款提醒\t2026-12-24\tRMB 0.00\n付款提醒\tPC-EWTCD3 供应商付款提醒\t2026-12-24\tRMB 0.00\n付款提醒\tPC-CYZPUN 供应商付款提醒\t2026-12-24\tRMB 0.00\n付款提醒\tPC-GPXFFA 供应商付款提醒\t2026-12-24\tRMB 0.00",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "返回列表",
+          false
+        ],
+        [
+          "编辑合同",
+          true
+        ],
+        [
+          "提交采购合同",
+          true
+        ],
+        [
+          "审批采购合同",
+          true
+        ],
+        [
+          "用合同模板生成",
+          false
+        ],
+        [
+          "作废合同",
+          false
+        ]
+      ],
+      "tables": []
+    },
+    "detailShot": "screenshots/purchase-contracts-deadlines-1440.png",
+    "timeline": [
+      "全局待办提醒",
+      "合同日期",
+      "负责采购与查验的人员，以及计划交货时间",
+      "采购负责人",
+      "QC 负责人",
+      "演示 QC 专员",
+      "预计交货日期",
+      "演示业务主管",
+      "提交采购合同",
+      "付款和交货提醒",
+      "交货提醒\tPC-HR36RU 供应商交货提醒\t2026-11-12\t无金额\t待处理",
+      "付款提醒\tPC-HR36RU 供应商付款提醒\t2026-11-19\tRMB 75.00\t待处理",
+      "全局采购提醒",
+      "交货提醒\tPC-HR36RU 供应商交货提醒\t2026-11-12\t无金额",
+      "付款提醒\tPC-HR36RU 供应商付款提醒\t2026-11-19\tRMB 75.00",
+      "交货提醒\tPC-8YXF7A 供应商交货提醒\t2026-12-16\t无金额",
+      "交货提醒\tPC-JHXNHN 供应商交货提醒\t2026-12-16\t无金额",
+      "交货提醒\tPC-3SAUGX 供应商交货提醒\t2026-12-16\t无金额",
+      "交货提醒\tPC-88SZQ8 供应商交货提醒\t2026-12-17\t无金额",
+      "交货提醒\tPC-A7CABH 供应商交货提醒\t2026-12-17\t无金额",
+      "交货提醒\tPC-AV8SSE 供应商交货提醒\t2026-12-17\t无金额",
+      "交货提醒\tPC-3479SJ 供应商交货提醒\t2026-12-17\t无金额",
+      "交货提醒\tPC-STRVZP 供应商交货提醒\t2026-12-17\t无金额",
+      "交货提醒\tPC-6RVDCD 供应商交货提醒\t2026-12-17\t无金额",
+      "交货提醒\tPC-KASFW9 供应商交货提醒\t2026-12-17\t无金额",
+      "交货提醒\tPC-2QFVJ3 供应商交货提醒\t2026-12-17\t无金额",
+      "交货提醒\tPC-UYMBA9 供应商交货提醒\t2026-12-17\t无金额",
+      "交货提醒\tPC-XZCDV2 供应商交货提醒\t2026-12-17\t无金额",
+      "交货提醒\tPC-QWSQYZ 供应商交货提醒\t2026-12-17\t无金额",
+      "交货提醒\tPC-EFJPU4 供应商交货提醒\t2026-12-17\t无金额",
+      "交货提醒\tPC-GEDRCH 供应商交货提醒\t2026-12-17\t无金额",
+      "交货提醒\tPC-967Q5C 供应商交货提醒\t2026-12-17\t无金额",
+      "交货提醒\tPC-EWTCD3 供应商交货提醒\t2026-12-17\t无金额",
+      "交货提醒\tPC-CYZPUN 供应商交货提醒\t2026-12-17\t无金额",
+      "交货提醒\tPC-GPXFFA 供应商交货提醒\t2026-12-17\t无金额",
+      "付款提醒\tPC-8YXF7A 供应商付款提醒\t2026-12-23\tRMB 0.30",
+      "付款提醒\tPC-JHXNHN 供应商付款提醒\t2026-12-23\tRMB 0.30",
+      "付款提醒\tPC-3SAUGX 供应商付款提醒\t2026-12-23\tRMB 0.30",
+      "付款提醒\tPC-88SZQ8 供应商付款提醒\t2026-12-24\tRMB 0.00",
+      "付款提醒\tPC-A7CABH 供应商付款提醒\t2026-12-24\tRMB 0.00",
+      "付款提醒\tPC-AV8SSE 供应商付款提醒\t2026-12-24\tRMB 0.00",
+      "付款提醒\tPC-3479SJ 供应商付款提醒\t2026-12-24\tRMB 0.00",
+      "付款提醒\tPC-STRVZP 供应商付款提醒\t2026-12-24\tRMB 0.00",
+      "付款提醒\tPC-6RVDCD 供应商付款提醒\t2026-12-24\tRMB 0.00",
+      "付款提醒\tPC-KASFW9 供应商付款提醒\t2026-12-24\tRMB 0.00",
+      "付款提醒\tPC-2QFVJ3 供应商付款提醒\t2026-12-24\tRMB 0.00",
+      "付款提醒\tPC-UYMBA9 供应商付款提醒\t2026-12-24\tRMB 0.00",
+      "付款提醒\tPC-XZCDV2 供应商付款提醒\t2026-12-24\tRMB 0.00",
+      "付款提醒\tPC-QWSQYZ 供应商付款提醒\t2026-12-24\tRMB 0.00",
+      "付款提醒\tPC-EFJPU4 供应商付款提醒\t2026-12-24\tRMB 0.00",
+      "付款提醒\tPC-GEDRCH 供应商付款提醒\t2026-12-24\tRMB 0.00",
+      "付款提醒\tPC-967Q5C 供应商付款提醒\t2026-12-24\tRMB 0.00",
+      "付款提醒\tPC-EWTCD3 供应商付款提醒\t2026-12-24\tRMB 0.00",
+      "付款提醒\tPC-CYZPUN 供应商付款提醒\t2026-12-24\tRMB 0.00",
+      "付款提醒\tPC-GPXFFA 供应商付款提醒\t2026-12-24\tRMB 0.00"
+    ],
+    "remShot": "screenshots/purchase-contracts-rem-1440.png",
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/purchase/contracts",
+    "id": "采购提醒",
+    "view": [
+      1280,
+      720
+    ],
+    "build": "index-Aek4smUD.js",
+    "time": "2026-12-17T12:28:47.329Z",
+    "before": {
+      "route": "/purchase/contracts",
+      "size": [
+        1280,
+        720
+      ],
+      "body": "业务模块\n\n采购合同\n72\n采购合同\n21\n待审批\n0\n已审批\n1\n合同金额\nRMB 253.17\n全局待办提醒\n42\n采购合同列表\n合同搜索\n审批状态\n全部状态\n来源类型\n全部来源\n供应商标识\n输入供应商编号或名称\n查询\n新增采购合同\n从出口合同生成\n采购合同\t状态\t来源\t供应商\tQC 负责人\t交货日\t金额\t入口\n\n采购合同\n\t\n状态\n\t\n来源\n\t\n供应商\n\t\nQC 负责人\n\t\n交货日\n\t\n金额\n\t\n入口\n\nPC-2QFVJ3\t草稿\t手工采购\tUIQA517 分页测试供应商 UIQA517-S-01\t未设置\t2026-12-17\tRMB 0.01\t\n查看详情\n\nPC-3479SJ\t草稿\t手工采购\tUIQA517 分页测试供应商 UIQA517-S-01\t未设置\t2026-12-17\tRMB 0.01\t\n查看详情\n\nPC-6RVDCD\t草稿\t手工采购\tUIQA517 分页测试供应商 UIQA517-S-01\t未设置\t2026-12-17\tRMB 0.01\t\n查看详情\n\nPC-88SZQ8\t草稿\t手工采购\tUIQA517 分页测试供应商 UIQA517-S-01\t未设置\t2026-12-17\tRMB 0.01\t\n查看详情\n\nPC-967Q5C\t草稿\t手工采购\tUIQA517 分页测试供应商 UIQA517-S-01\t未设置\t2026-12-17\tRMB 0.01\t\n查看详情\n\nPC-A7CABH\t草稿\t手工采购\tUIQA517 分页测试供应商 UIQA517-S-01\t未设置\t2026-12-17\tRMB 0.01\t\n查看详情\n\nPC-AV8SSE\t草稿\t手工采购\tUIQA517 分页测试供应商 UIQA517-S-01\t未设置\t2026-12-17\tRMB 0.01\t\n查看详情\n\nPC-CYZPUN\t草稿\t手工采购\tUIQA517 分页测试供应商 UIQA517-S-01\t未设置\t2026-12-17\tRMB 0.01\t\n查看详情\n\nPC-EFJPU4\t草稿\t手工采购\tUIQA517 分页测试供应商 UIQA517-S-01\t未设置\t2026-12-17\tRMB 0.01\t\n查看详情\n\nPC-EWTCD3\t草稿\t手工采购\tUIQA517 分页测试供应商 UIQA517-S-01\t未设置\t2026-12-17\tRMB 0.01\t\n查看详情\n\nPC-GEDRCH\t草稿\t手工采购\tUIQA517 分页测试供应商 UIQA517-S-01\t未设置\t2026-12-17\tRMB 0.01\t\n查看详情\n\nPC-GPXFFA\t草稿\t手工采购\tUIQA517 分页测试供应商 UIQA517-S-01\t未设置\t2026-12-17\tRMB 0.01\t\n查看详情\n\nPC-KASFW9\t草稿\t手工采购\tUIQA517 分页测试供应商 UIQA517-S-01\t未设置\t2026-12-17\tRMB 0.01\t\n查看详情\n\nPC-QWSQYZ\t草稿\t手工采购\tUIQA517 分页测试供应商 UIQA517-S-01\t未设置\t2026-12-17\tRMB 0.01\t\n查看详情\n\nPC-STRVZP\t草稿\t手工采购\tUIQA517 分页测试供应商 UIQA517-S-01\t未设置\t2026-12-17\tRMB 0.01\t\n查看详情\n\nPC-UYMBA9\t草稿\t手工采购\tUIQA517 分页测试供应商 UIQA517-S-01\t未设置\t2026-12-17\tRMB 0.01\t\n查看详情\n\nPC-XZCDV2\t草稿\t手工采购\tUIQA517 分页测试供应商 UIQA517-S-01\t未设置\t2026-12-17\tRMB 0.01\t\n查看详情\n\nPC-3SAUGX\t草稿\t手工采购\tUIQA517 分页测试供应商 UIQA517-S-03\t未设置\t2026-12-16\tRMB 1.00\t\n查看详情\n\nPC-8YXF7A\t草稿\t手工采购\tUIQA517 分页测试供应商 UIQA517-S-01\t未设置\t2026-12-16\tRMB 1.00\t\n查看详情\n\nPC-JHXNHN\t草稿\t手工采购\tUIQA517 分页测试供应商 UIQA517-S-02\t未设置\t2026-12-16\tRMB 1.00\t\n查看详情\n\nPC-HR36RU\t已审批\t手工采购\tQA261112 测试供应商\t演示 QC 专员\t2026-11-12\tRMB 250.00\t\n查看详情\n共 21 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "新增采购合同",
+          false
+        ],
+        [
+          "从出口合同生成",
+          false
+        ],
+        [
+          "PC-2QFVJ3",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-3479SJ",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-6RVDCD",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-88SZQ8",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-967Q5C",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-A7CABH",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-AV8SSE",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-CYZPUN",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-EFJPU4",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-EWTCD3",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-GEDRCH",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-GPXFFA",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-KASFW9",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-QWSQYZ",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-STRVZP",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-UYMBA9",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-XZCDV2",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-3SAUGX",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-8YXF7A",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-JHXNHN",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-HR36RU",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "采购合同",
+            "状态",
+            "来源",
+            "供应商",
+            "QC 负责人",
+            "交货日",
+            "金额",
+            "入口"
+          ],
+          "rows": [
+            "PC-2QFVJ3 草稿 手工采购 UIQA517 分页测试供应商 UIQA517-S-01 未设置 2026-12-17 RMB 0.01 查看详情",
+            "PC-3479SJ 草稿 手工采购 UIQA517 分页测试供应商 UIQA517-S-01 未设置 2026-12-17 RMB 0.01 查看详情",
+            "PC-6RVDCD 草稿 手工采购 UIQA517 分页测试供应商 UIQA517-S-01 未设置 2026-12-17 RMB 0.01 查看详情",
+            "PC-88SZQ8 草稿 手工采购 UIQA517 分页测试供应商 UIQA517-S-01 未设置 2026-12-17 RMB 0.01 查看详情",
+            "PC-967Q5C 草稿 手工采购 UIQA517 分页测试供应商 UIQA517-S-01 未设置 2026-12-17 RMB 0.01 查看详情",
+            "PC-A7CABH 草稿 手工采购 UIQA517 分页测试供应商 UIQA517-S-01 未设置 2026-12-17 RMB 0.01 查看详情",
+            "PC-AV8SSE 草稿 手工采购 UIQA517 分页测试供应商 UIQA517-S-01 未设置 2026-12-17 RMB 0.01 查看详情",
+            "PC-CYZPUN 草稿 手工采购 UIQA517 分页测试供应商 UIQA517-S-01 未设置 2026-12-17 RMB 0.01 查看详情",
+            "PC-EFJPU4 草稿 手工采购 UIQA517 分页测试供应商 UIQA517-S-01 未设置 2026-12-17 RMB 0.01 查看详情",
+            "PC-EWTCD3 草稿 手工采购 UIQA517 分页测试供应商 UIQA517-S-01 未设置 2026-12-17 RMB 0.01 查看详情",
+            "PC-GEDRCH 草稿 手工采购 UIQA517 分页测试供应商 UIQA517-S-01 未设置 2026-12-17 RMB 0.01 查看详情",
+            "PC-GPXFFA 草稿 手工采购 UIQA517 分页测试供应商 UIQA517-S-01 未设置 2026-12-17 RMB 0.01 查看详情",
+            "PC-KASFW9 草稿 手工采购 UIQA517 分页测试供应商 UIQA517-S-01 未设置 2026-12-17 RMB 0.01 查看详情",
+            "PC-QWSQYZ 草稿 手工采购 UIQA517 分页测试供应商 UIQA517-S-01 未设置 2026-12-17 RMB 0.01 查看详情",
+            "PC-STRVZP 草稿 手工采购 UIQA517 分页测试供应商 UIQA517-S-01 未设置 2026-12-17 RMB 0.01 查看详情",
+            "PC-UYMBA9 草稿 手工采购 UIQA517 分页测试供应商 UIQA517-S-01 未设置 2026-12-17 RMB 0.01 查看详情",
+            "PC-XZCDV2 草稿 手工采购 UIQA517 分页测试供应商 UIQA517-S-01 未设置 2026-12-17 RMB 0.01 查看详情",
+            "PC-3SAUGX 草稿 手工采购 UIQA517 分页测试供应商 UIQA517-S-03 未设置 2026-12-16 RMB 1.00 查看详情",
+            "PC-8YXF7A 草稿 手工采购 UIQA517 分页测试供应商 UIQA517-S-01 未设置 2026-12-16 RMB 1.00 查看详情",
+            "PC-JHXNHN 草稿 手工采购 UIQA517 分页测试供应商 UIQA517-S-02 未设置 2026-12-16 RMB 1.00 查看详情",
+            "PC-HR36RU 已审批 手工采购 QA261112 测试供应商 演示 QC 专员 2026-11-12 RMB 250.00 查看详情"
+          ],
+          "pager": "共 21 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "start": "screenshots/purchase-contracts-link-from-1280.png",
+    "lineShot": "screenshots/purchase-contracts-row-src-1280.png",
+    "detail": {
+      "route": "/purchase/contracts/56cd6434-f367-4553-8caf-092a96ab097d?returnTo=%2Fpurchase%2Fcontracts",
+      "size": [
+        1280,
+        720
+      ],
+      "body": "业务模块\n\n采购合同\n72\n采购合同\n21\n待审批\n0\n已审批\n1\n合同金额\nRMB 253.17\n全局待办提醒\n42\n采购合同明细\nPC-HR36RU\n返回列表\n合同摘要\n快速确认合同来源、执行节点、责任人和付款进度。\n合同概况\n\n合同从哪里生成，以及当前处于哪个审批阶段\n\n合同状态\n已审批\n合同日期\n2026-11-12\n合同来源\n手工采购\n供应商\nQA261112 测试供应商\n履约安排\n\n负责采购与查验的人员，以及计划交货时间\n\n采购负责人\n未设置\nQC 负责人\n演示 QC 专员\n预计交货日期\n2026-11-12\n金额与审批\n\n金额均按合同币种显示，待付款金额为尚未支付的部分\n\n合同金额\nRMB 250.00\n待付款金额\nRMB 250.00\n审批人\n演示业务主管\n付款条款\n\nQA261112 货到30天付款\n\n合同备注\n\nQA261112 全流程测试采购合同\n\n编辑合同\n提交采购合同\n审批采购合同\n用合同模板生成\n作废合同\n合同商品明细\n1 行\n商品\t规格/型号\t数量\t单价\t金额\t未收\nQA261112-P01 / QA261112 验收测试围巾\t180×70cm / 含中文与符号 / QA-M01\t100 pcs\tRMB 2.50\tRMB 250.00\t0 pcs\n来源出口合同\n0 条\n出口合同\t客户\t商品\t需求数量\n库存采购或手工采购，无来源出口合同\n付款和交货提醒\n2 条\n类型\t标题\t到期日\t金额\t状态\n交货提醒\tPC-HR36RU 供应商交货提醒\t2026-11-12\t无金额\t待处理\n付款提醒\tPC-HR36RU 供应商付款提醒\t2026-11-19\tRMB 75.00\t待处理\n进度概览\n0 未收\n总数量\t已收\t未收\t已付\t未付\n100\t100\t0\tRMB 0.00\tRMB 250.00\n\n已付/未付为采购合同自身记录的金额，不含供应商发票登记后的付款；发票维度的付款请查看付款管理。\n\n全局采购提醒\n42 条\n类型\t标题\t到期日\t金额\n交货提醒\tPC-HR36RU 供应商交货提醒\t2026-11-12\t无金额\n付款提醒\tPC-HR36RU 供应商付款提醒\t2026-11-19\tRMB 75.00\n交货提醒\tPC-8YXF7A 供应商交货提醒\t2026-12-16\t无金额\n交货提醒\tPC-JHXNHN 供应商交货提醒\t2026-12-16\t无金额\n交货提醒\tPC-3SAUGX 供应商交货提醒\t2026-12-16\t无金额\n交货提醒\tPC-88SZQ8 供应商交货提醒\t2026-12-17\t无金额\n交货提醒\tPC-A7CABH 供应商交货提醒\t2026-12-17\t无金额\n交货提醒\tPC-AV8SSE 供应商交货提醒\t2026-12-17\t无金额\n交货提醒\tPC-3479SJ 供应商交货提醒\t2026-12-17\t无金额\n交货提醒\tPC-STRVZP 供应商交货提醒\t2026-12-17\t无金额\n交货提醒\tPC-6RVDCD 供应商交货提醒\t2026-12-17\t无金额\n交货提醒\tPC-KASFW9 供应商交货提醒\t2026-12-17\t无金额\n交货提醒\tPC-2QFVJ3 供应商交货提醒\t2026-12-17\t无金额\n交货提醒\tPC-UYMBA9 供应商交货提醒\t2026-12-17\t无金额\n交货提醒\tPC-XZCDV2 供应商交货提醒\t2026-12-17\t无金额\n交货提醒\tPC-QWSQYZ 供应商交货提醒\t2026-12-17\t无金额\n交货提醒\tPC-EFJPU4 供应商交货提醒\t2026-12-17\t无金额\n交货提醒\tPC-GEDRCH 供应商交货提醒\t2026-12-17\t无金额\n交货提醒\tPC-967Q5C 供应商交货提醒\t2026-12-17\t无金额\n交货提醒\tPC-EWTCD3 供应商交货提醒\t2026-12-17\t无金额\n交货提醒\tPC-CYZPUN 供应商交货提醒\t2026-12-17\t无金额\n交货提醒\tPC-GPXFFA 供应商交货提醒\t2026-12-17\t无金额\n付款提醒\tPC-8YXF7A 供应商付款提醒\t2026-12-23\tRMB 0.30\n付款提醒\tPC-JHXNHN 供应商付款提醒\t2026-12-23\tRMB 0.30\n付款提醒\tPC-3SAUGX 供应商付款提醒\t2026-12-23\tRMB 0.30\n付款提醒\tPC-88SZQ8 供应商付款提醒\t2026-12-24\tRMB 0.00\n付款提醒\tPC-A7CABH 供应商付款提醒\t2026-12-24\tRMB 0.00\n付款提醒\tPC-AV8SSE 供应商付款提醒\t2026-12-24\tRMB 0.00\n付款提醒\tPC-3479SJ 供应商付款提醒\t2026-12-24\tRMB 0.00\n付款提醒\tPC-STRVZP 供应商付款提醒\t2026-12-24\tRMB 0.00\n付款提醒\tPC-6RVDCD 供应商付款提醒\t2026-12-24\tRMB 0.00\n付款提醒\tPC-KASFW9 供应商付款提醒\t2026-12-24\tRMB 0.00\n付款提醒\tPC-2QFVJ3 供应商付款提醒\t2026-12-24\tRMB 0.00\n付款提醒\tPC-UYMBA9 供应商付款提醒\t2026-12-24\tRMB 0.00\n付款提醒\tPC-XZCDV2 供应商付款提醒\t2026-12-24\tRMB 0.00\n付款提醒\tPC-QWSQYZ 供应商付款提醒\t2026-12-24\tRMB 0.00\n付款提醒\tPC-EFJPU4 供应商付款提醒\t2026-12-24\tRMB 0.00\n付款提醒\tPC-GEDRCH 供应商付款提醒\t2026-12-24\tRMB 0.00\n付款提醒\tPC-967Q5C 供应商付款提醒\t2026-12-24\tRMB 0.00\n付款提醒\tPC-EWTCD3 供应商付款提醒\t2026-12-24\tRMB 0.00\n付款提醒\tPC-CYZPUN 供应商付款提醒\t2026-12-24\tRMB 0.00\n付款提醒\tPC-GPXFFA 供应商付款提醒\t2026-12-24\tRMB 0.00",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "返回列表",
+          false
+        ],
+        [
+          "编辑合同",
+          true
+        ],
+        [
+          "提交采购合同",
+          true
+        ],
+        [
+          "审批采购合同",
+          true
+        ],
+        [
+          "用合同模板生成",
+          false
+        ],
+        [
+          "作废合同",
+          false
+        ]
+      ],
+      "tables": []
+    },
+    "detailShot": "screenshots/purchase-contracts-deadlines-1280.png",
+    "timeline": [
+      "全局待办提醒",
+      "合同日期",
+      "负责采购与查验的人员，以及计划交货时间",
+      "采购负责人",
+      "QC 负责人",
+      "演示 QC 专员",
+      "预计交货日期",
+      "演示业务主管",
+      "提交采购合同",
+      "付款和交货提醒",
+      "交货提醒\tPC-HR36RU 供应商交货提醒\t2026-11-12\t无金额\t待处理",
+      "付款提醒\tPC-HR36RU 供应商付款提醒\t2026-11-19\tRMB 75.00\t待处理",
+      "全局采购提醒",
+      "交货提醒\tPC-HR36RU 供应商交货提醒\t2026-11-12\t无金额",
+      "付款提醒\tPC-HR36RU 供应商付款提醒\t2026-11-19\tRMB 75.00",
+      "交货提醒\tPC-8YXF7A 供应商交货提醒\t2026-12-16\t无金额",
+      "交货提醒\tPC-JHXNHN 供应商交货提醒\t2026-12-16\t无金额",
+      "交货提醒\tPC-3SAUGX 供应商交货提醒\t2026-12-16\t无金额",
+      "交货提醒\tPC-88SZQ8 供应商交货提醒\t2026-12-17\t无金额",
+      "交货提醒\tPC-A7CABH 供应商交货提醒\t2026-12-17\t无金额",
+      "交货提醒\tPC-AV8SSE 供应商交货提醒\t2026-12-17\t无金额",
+      "交货提醒\tPC-3479SJ 供应商交货提醒\t2026-12-17\t无金额",
+      "交货提醒\tPC-STRVZP 供应商交货提醒\t2026-12-17\t无金额",
+      "交货提醒\tPC-6RVDCD 供应商交货提醒\t2026-12-17\t无金额",
+      "交货提醒\tPC-KASFW9 供应商交货提醒\t2026-12-17\t无金额",
+      "交货提醒\tPC-2QFVJ3 供应商交货提醒\t2026-12-17\t无金额",
+      "交货提醒\tPC-UYMBA9 供应商交货提醒\t2026-12-17\t无金额",
+      "交货提醒\tPC-XZCDV2 供应商交货提醒\t2026-12-17\t无金额",
+      "交货提醒\tPC-QWSQYZ 供应商交货提醒\t2026-12-17\t无金额",
+      "交货提醒\tPC-EFJPU4 供应商交货提醒\t2026-12-17\t无金额",
+      "交货提醒\tPC-GEDRCH 供应商交货提醒\t2026-12-17\t无金额",
+      "交货提醒\tPC-967Q5C 供应商交货提醒\t2026-12-17\t无金额",
+      "交货提醒\tPC-EWTCD3 供应商交货提醒\t2026-12-17\t无金额",
+      "交货提醒\tPC-CYZPUN 供应商交货提醒\t2026-12-17\t无金额",
+      "交货提醒\tPC-GPXFFA 供应商交货提醒\t2026-12-17\t无金额",
+      "付款提醒\tPC-8YXF7A 供应商付款提醒\t2026-12-23\tRMB 0.30",
+      "付款提醒\tPC-JHXNHN 供应商付款提醒\t2026-12-23\tRMB 0.30",
+      "付款提醒\tPC-3SAUGX 供应商付款提醒\t2026-12-23\tRMB 0.30",
+      "付款提醒\tPC-88SZQ8 供应商付款提醒\t2026-12-24\tRMB 0.00",
+      "付款提醒\tPC-A7CABH 供应商付款提醒\t2026-12-24\tRMB 0.00",
+      "付款提醒\tPC-AV8SSE 供应商付款提醒\t2026-12-24\tRMB 0.00",
+      "付款提醒\tPC-3479SJ 供应商付款提醒\t2026-12-24\tRMB 0.00",
+      "付款提醒\tPC-STRVZP 供应商付款提醒\t2026-12-24\tRMB 0.00",
+      "付款提醒\tPC-6RVDCD 供应商付款提醒\t2026-12-24\tRMB 0.00",
+      "付款提醒\tPC-KASFW9 供应商付款提醒\t2026-12-24\tRMB 0.00",
+      "付款提醒\tPC-2QFVJ3 供应商付款提醒\t2026-12-24\tRMB 0.00",
+      "付款提醒\tPC-UYMBA9 供应商付款提醒\t2026-12-24\tRMB 0.00",
+      "付款提醒\tPC-XZCDV2 供应商付款提醒\t2026-12-24\tRMB 0.00",
+      "付款提醒\tPC-QWSQYZ 供应商付款提醒\t2026-12-24\tRMB 0.00",
+      "付款提醒\tPC-EFJPU4 供应商付款提醒\t2026-12-24\tRMB 0.00",
+      "付款提醒\tPC-GEDRCH 供应商付款提醒\t2026-12-24\tRMB 0.00",
+      "付款提醒\tPC-967Q5C 供应商付款提醒\t2026-12-24\tRMB 0.00",
+      "付款提醒\tPC-EWTCD3 供应商付款提醒\t2026-12-24\tRMB 0.00",
+      "付款提醒\tPC-CYZPUN 供应商付款提醒\t2026-12-24\tRMB 0.00",
+      "付款提醒\tPC-GPXFFA 供应商付款提醒\t2026-12-24\tRMB 0.00"
+    ],
+    "remShot": "screenshots/purchase-contracts-rem-1280.png",
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/purchase/contracts",
+    "id": "采购提醒",
+    "view": [
+      390,
+      844
+    ],
+    "build": "index-Aek4smUD.js",
+    "time": "2026-12-17T12:28:49.361Z",
+    "before": {
+      "route": "/purchase/contracts",
+      "size": [
+        390,
+        844
+      ],
+      "body": "业务模块\n\n采购合同\n72\n采购合同\n21\n待审批\n0\n已审批\n1\n合同金额\nRMB 253.17\n全局待办提醒\n42\n采购合同列表\n合同搜索\n审批状态\n全部状态\n来源类型\n全部来源\n供应商标识\n输入供应商编号或名称\n查询\n新增采购合同\n从出口合同生成\n采购合同\t状态\t来源\t供应商\tQC 负责人\t交货日\t金额\t入口\n\n采购合同\n\t\n状态\n\t\n来源\n\t\n供应商\n\t\nQC 负责人\n\t\n交货日\n\t\n金额\n\t\n入口\n\nPC-2QFVJ3\t草稿\t手工采购\tUIQA517 分页测试供应商 UIQA517-S-01\t未设置\t2026-12-17\tRMB 0.01\t\n查看详情\n\nPC-3479SJ\t草稿\t手工采购\tUIQA517 分页测试供应商 UIQA517-S-01\t未设置\t2026-12-17\tRMB 0.01\t\n查看详情\n\nPC-6RVDCD\t草稿\t手工采购\tUIQA517 分页测试供应商 UIQA517-S-01\t未设置\t2026-12-17\tRMB 0.01\t\n查看详情\n\nPC-88SZQ8\t草稿\t手工采购\tUIQA517 分页测试供应商 UIQA517-S-01\t未设置\t2026-12-17\tRMB 0.01\t\n查看详情\n\nPC-967Q5C\t草稿\t手工采购\tUIQA517 分页测试供应商 UIQA517-S-01\t未设置\t2026-12-17\tRMB 0.01\t\n查看详情\n\nPC-A7CABH\t草稿\t手工采购\tUIQA517 分页测试供应商 UIQA517-S-01\t未设置\t2026-12-17\tRMB 0.01\t\n查看详情\n\nPC-AV8SSE\t草稿\t手工采购\tUIQA517 分页测试供应商 UIQA517-S-01\t未设置\t2026-12-17\tRMB 0.01\t\n查看详情\n\nPC-CYZPUN\t草稿\t手工采购\tUIQA517 分页测试供应商 UIQA517-S-01\t未设置\t2026-12-17\tRMB 0.01\t\n查看详情\n\nPC-EFJPU4\t草稿\t手工采购\tUIQA517 分页测试供应商 UIQA517-S-01\t未设置\t2026-12-17\tRMB 0.01\t\n查看详情\n\nPC-EWTCD3\t草稿\t手工采购\tUIQA517 分页测试供应商 UIQA517-S-01\t未设置\t2026-12-17\tRMB 0.01\t\n查看详情\n\nPC-GEDRCH\t草稿\t手工采购\tUIQA517 分页测试供应商 UIQA517-S-01\t未设置\t2026-12-17\tRMB 0.01\t\n查看详情\n\nPC-GPXFFA\t草稿\t手工采购\tUIQA517 分页测试供应商 UIQA517-S-01\t未设置\t2026-12-17\tRMB 0.01\t\n查看详情\n\nPC-KASFW9\t草稿\t手工采购\tUIQA517 分页测试供应商 UIQA517-S-01\t未设置\t2026-12-17\tRMB 0.01\t\n查看详情\n\nPC-QWSQYZ\t草稿\t手工采购\tUIQA517 分页测试供应商 UIQA517-S-01\t未设置\t2026-12-17\tRMB 0.01\t\n查看详情\n\nPC-STRVZP\t草稿\t手工采购\tUIQA517 分页测试供应商 UIQA517-S-01\t未设置\t2026-12-17\tRMB 0.01\t\n查看详情\n\nPC-UYMBA9\t草稿\t手工采购\tUIQA517 分页测试供应商 UIQA517-S-01\t未设置\t2026-12-17\tRMB 0.01\t\n查看详情\n\nPC-XZCDV2\t草稿\t手工采购\tUIQA517 分页测试供应商 UIQA517-S-01\t未设置\t2026-12-17\tRMB 0.01\t\n查看详情\n\nPC-3SAUGX\t草稿\t手工采购\tUIQA517 分页测试供应商 UIQA517-S-03\t未设置\t2026-12-16\tRMB 1.00\t\n查看详情\n\nPC-8YXF7A\t草稿\t手工采购\tUIQA517 分页测试供应商 UIQA517-S-01\t未设置\t2026-12-16\tRMB 1.00\t\n查看详情\n\nPC-JHXNHN\t草稿\t手工采购\tUIQA517 分页测试供应商 UIQA517-S-02\t未设置\t2026-12-16\tRMB 1.00\t\n查看详情\n\nPC-HR36RU\t已审批\t手工采购\tQA261112 测试供应商\t演示 QC 专员\t2026-11-12\tRMB 250.00\t\n查看详情\n共 21 条\n1",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "新增采购合同",
+          false
+        ],
+        [
+          "从出口合同生成",
+          false
+        ],
+        [
+          "PC-2QFVJ3",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-3479SJ",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-6RVDCD",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-88SZQ8",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-967Q5C",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-A7CABH",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-AV8SSE",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-CYZPUN",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-EFJPU4",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-EWTCD3",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-GEDRCH",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-GPXFFA",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-KASFW9",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-QWSQYZ",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-STRVZP",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-UYMBA9",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-XZCDV2",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-3SAUGX",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-8YXF7A",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-JHXNHN",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-HR36RU",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "采购合同",
+            "状态",
+            "来源",
+            "供应商",
+            "QC 负责人",
+            "交货日",
+            "金额",
+            "入口"
+          ],
+          "rows": [
+            "PC-2QFVJ3 草稿 手工采购 UIQA517 分页测试供应商 UIQA517-S-01 未设置 2026-12-17 RMB 0.01 查看详情",
+            "PC-3479SJ 草稿 手工采购 UIQA517 分页测试供应商 UIQA517-S-01 未设置 2026-12-17 RMB 0.01 查看详情",
+            "PC-6RVDCD 草稿 手工采购 UIQA517 分页测试供应商 UIQA517-S-01 未设置 2026-12-17 RMB 0.01 查看详情",
+            "PC-88SZQ8 草稿 手工采购 UIQA517 分页测试供应商 UIQA517-S-01 未设置 2026-12-17 RMB 0.01 查看详情",
+            "PC-967Q5C 草稿 手工采购 UIQA517 分页测试供应商 UIQA517-S-01 未设置 2026-12-17 RMB 0.01 查看详情",
+            "PC-A7CABH 草稿 手工采购 UIQA517 分页测试供应商 UIQA517-S-01 未设置 2026-12-17 RMB 0.01 查看详情",
+            "PC-AV8SSE 草稿 手工采购 UIQA517 分页测试供应商 UIQA517-S-01 未设置 2026-12-17 RMB 0.01 查看详情",
+            "PC-CYZPUN 草稿 手工采购 UIQA517 分页测试供应商 UIQA517-S-01 未设置 2026-12-17 RMB 0.01 查看详情",
+            "PC-EFJPU4 草稿 手工采购 UIQA517 分页测试供应商 UIQA517-S-01 未设置 2026-12-17 RMB 0.01 查看详情",
+            "PC-EWTCD3 草稿 手工采购 UIQA517 分页测试供应商 UIQA517-S-01 未设置 2026-12-17 RMB 0.01 查看详情",
+            "PC-GEDRCH 草稿 手工采购 UIQA517 分页测试供应商 UIQA517-S-01 未设置 2026-12-17 RMB 0.01 查看详情",
+            "PC-GPXFFA 草稿 手工采购 UIQA517 分页测试供应商 UIQA517-S-01 未设置 2026-12-17 RMB 0.01 查看详情",
+            "PC-KASFW9 草稿 手工采购 UIQA517 分页测试供应商 UIQA517-S-01 未设置 2026-12-17 RMB 0.01 查看详情",
+            "PC-QWSQYZ 草稿 手工采购 UIQA517 分页测试供应商 UIQA517-S-01 未设置 2026-12-17 RMB 0.01 查看详情",
+            "PC-STRVZP 草稿 手工采购 UIQA517 分页测试供应商 UIQA517-S-01 未设置 2026-12-17 RMB 0.01 查看详情",
+            "PC-UYMBA9 草稿 手工采购 UIQA517 分页测试供应商 UIQA517-S-01 未设置 2026-12-17 RMB 0.01 查看详情",
+            "PC-XZCDV2 草稿 手工采购 UIQA517 分页测试供应商 UIQA517-S-01 未设置 2026-12-17 RMB 0.01 查看详情",
+            "PC-3SAUGX 草稿 手工采购 UIQA517 分页测试供应商 UIQA517-S-03 未设置 2026-12-16 RMB 1.00 查看详情",
+            "PC-8YXF7A 草稿 手工采购 UIQA517 分页测试供应商 UIQA517-S-01 未设置 2026-12-16 RMB 1.00 查看详情",
+            "PC-JHXNHN 草稿 手工采购 UIQA517 分页测试供应商 UIQA517-S-02 未设置 2026-12-16 RMB 1.00 查看详情",
+            "PC-HR36RU 已审批 手工采购 QA261112 测试供应商 演示 QC 专员 2026-11-12 RMB 250.00 查看详情"
+          ],
+          "pager": "共 21 条\n1",
+          "sorting": 0
+        }
+      ]
+    },
+    "start": "screenshots/purchase-contracts-link-from-390.png",
+    "lineShot": "screenshots/purchase-contracts-row-src-390.png",
+    "detail": {
+      "route": "/purchase/contracts/56cd6434-f367-4553-8caf-092a96ab097d?returnTo=%2Fpurchase%2Fcontracts",
+      "size": [
+        390,
+        844
+      ],
+      "body": "业务模块\n\n采购合同\n72\n采购合同\n21\n待审批\n0\n已审批\n1\n合同金额\nRMB 253.17\n全局待办提醒\n42\n采购合同明细\nPC-HR36RU\n返回列表\n合同摘要\n快速确认合同来源、执行节点、责任人和付款进度。\n合同概况\n\n合同从哪里生成，以及当前处于哪个审批阶段\n\n合同状态\n已审批\n合同日期\n2026-11-12\n合同来源\n手工采购\n供应商\nQA261112 测试供应商\n履约安排\n\n负责采购与查验的人员，以及计划交货时间\n\n采购负责人\n未设置\nQC 负责人\n演示 QC 专员\n预计交货日期\n2026-11-12\n金额与审批\n\n金额均按合同币种显示，待付款金额为尚未支付的部分\n\n合同金额\nRMB 250.00\n待付款金额\nRMB 250.00\n审批人\n演示业务主管\n付款条款\n\nQA261112 货到30天付款\n\n合同备注\n\nQA261112 全流程测试采购合同\n\n编辑合同\n提交采购合同\n审批采购合同\n用合同模板生成\n作废合同\n合同商品明细\n1 行\n商品\t规格/型号\t数量\t单价\t金额\t未收\nQA261112-P01 / QA261112 验收测试围巾\t180×70cm / 含中文与符号 / QA-M01\t100 pcs\tRMB 2.50\tRMB 250.00\t0 pcs\n来源出口合同\n0 条\n出口合同\t客户\t商品\t需求数量\n库存采购或手工采购，无来源出口合同\n付款和交货提醒\n2 条\n类型\t标题\t到期日\t金额\t状态\n交货提醒\tPC-HR36RU 供应商交货提醒\t2026-11-12\t无金额\t待处理\n付款提醒\tPC-HR36RU 供应商付款提醒\t2026-11-19\tRMB 75.00\t待处理\n进度概览\n0 未收\n总数量\t已收\t未收\t已付\t未付\n100\t100\t0\tRMB 0.00\tRMB 250.00\n\n已付/未付为采购合同自身记录的金额，不含供应商发票登记后的付款；发票维度的付款请查看付款管理。\n\n全局采购提醒\n42 条\n类型\t标题\t到期日\t金额\n交货提醒\tPC-HR36RU 供应商交货提醒\t2026-11-12\t无金额\n付款提醒\tPC-HR36RU 供应商付款提醒\t2026-11-19\tRMB 75.00\n交货提醒\tPC-8YXF7A 供应商交货提醒\t2026-12-16\t无金额\n交货提醒\tPC-JHXNHN 供应商交货提醒\t2026-12-16\t无金额\n交货提醒\tPC-3SAUGX 供应商交货提醒\t2026-12-16\t无金额\n交货提醒\tPC-88SZQ8 供应商交货提醒\t2026-12-17\t无金额\n交货提醒\tPC-A7CABH 供应商交货提醒\t2026-12-17\t无金额\n交货提醒\tPC-AV8SSE 供应商交货提醒\t2026-12-17\t无金额\n交货提醒\tPC-3479SJ 供应商交货提醒\t2026-12-17\t无金额\n交货提醒\tPC-STRVZP 供应商交货提醒\t2026-12-17\t无金额\n交货提醒\tPC-6RVDCD 供应商交货提醒\t2026-12-17\t无金额\n交货提醒\tPC-KASFW9 供应商交货提醒\t2026-12-17\t无金额\n交货提醒\tPC-2QFVJ3 供应商交货提醒\t2026-12-17\t无金额\n交货提醒\tPC-UYMBA9 供应商交货提醒\t2026-12-17\t无金额\n交货提醒\tPC-XZCDV2 供应商交货提醒\t2026-12-17\t无金额\n交货提醒\tPC-QWSQYZ 供应商交货提醒\t2026-12-17\t无金额\n交货提醒\tPC-EFJPU4 供应商交货提醒\t2026-12-17\t无金额\n交货提醒\tPC-GEDRCH 供应商交货提醒\t2026-12-17\t无金额\n交货提醒\tPC-967Q5C 供应商交货提醒\t2026-12-17\t无金额\n交货提醒\tPC-EWTCD3 供应商交货提醒\t2026-12-17\t无金额\n交货提醒\tPC-CYZPUN 供应商交货提醒\t2026-12-17\t无金额\n交货提醒\tPC-GPXFFA 供应商交货提醒\t2026-12-17\t无金额\n付款提醒\tPC-8YXF7A 供应商付款提醒\t2026-12-23\tRMB 0.30\n付款提醒\tPC-JHXNHN 供应商付款提醒\t2026-12-23\tRMB 0.30\n付款提醒\tPC-3SAUGX 供应商付款提醒\t2026-12-23\tRMB 0.30\n付款提醒\tPC-88SZQ8 供应商付款提醒\t2026-12-24\tRMB 0.00\n付款提醒\tPC-A7CABH 供应商付款提醒\t2026-12-24\tRMB 0.00\n付款提醒\tPC-AV8SSE 供应商付款提醒\t2026-12-24\tRMB 0.00\n付款提醒\tPC-3479SJ 供应商付款提醒\t2026-12-24\tRMB 0.00\n付款提醒\tPC-STRVZP 供应商付款提醒\t2026-12-24\tRMB 0.00\n付款提醒\tPC-6RVDCD 供应商付款提醒\t2026-12-24\tRMB 0.00\n付款提醒\tPC-KASFW9 供应商付款提醒\t2026-12-24\tRMB 0.00\n付款提醒\tPC-2QFVJ3 供应商付款提醒\t2026-12-24\tRMB 0.00\n付款提醒\tPC-UYMBA9 供应商付款提醒\t2026-12-24\tRMB 0.00\n付款提醒\tPC-XZCDV2 供应商付款提醒\t2026-12-24\tRMB 0.00\n付款提醒\tPC-QWSQYZ 供应商付款提醒\t2026-12-24\tRMB 0.00\n付款提醒\tPC-EFJPU4 供应商付款提醒\t2026-12-24\tRMB 0.00\n付款提醒\tPC-GEDRCH 供应商付款提醒\t2026-12-24\tRMB 0.00\n付款提醒\tPC-967Q5C 供应商付款提醒\t2026-12-24\tRMB 0.00\n付款提醒\tPC-EWTCD3 供应商付款提醒\t2026-12-24\tRMB 0.00\n付款提醒\tPC-CYZPUN 供应商付款提醒\t2026-12-24\tRMB 0.00\n付款提醒\tPC-GPXFFA 供应商付款提醒\t2026-12-24\tRMB 0.00",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "返回列表",
+          false
+        ],
+        [
+          "编辑合同",
+          true
+        ],
+        [
+          "提交采购合同",
+          true
+        ],
+        [
+          "审批采购合同",
+          true
+        ],
+        [
+          "用合同模板生成",
+          false
+        ],
+        [
+          "作废合同",
+          false
+        ]
+      ],
+      "tables": []
+    },
+    "detailShot": "screenshots/purchase-contracts-deadlines-390.png",
+    "timeline": [
+      "全局待办提醒",
+      "合同日期",
+      "负责采购与查验的人员，以及计划交货时间",
+      "采购负责人",
+      "QC 负责人",
+      "演示 QC 专员",
+      "预计交货日期",
+      "演示业务主管",
+      "提交采购合同",
+      "付款和交货提醒",
+      "交货提醒\tPC-HR36RU 供应商交货提醒\t2026-11-12\t无金额\t待处理",
+      "付款提醒\tPC-HR36RU 供应商付款提醒\t2026-11-19\tRMB 75.00\t待处理",
+      "全局采购提醒",
+      "交货提醒\tPC-HR36RU 供应商交货提醒\t2026-11-12\t无金额",
+      "付款提醒\tPC-HR36RU 供应商付款提醒\t2026-11-19\tRMB 75.00",
+      "交货提醒\tPC-8YXF7A 供应商交货提醒\t2026-12-16\t无金额",
+      "交货提醒\tPC-JHXNHN 供应商交货提醒\t2026-12-16\t无金额",
+      "交货提醒\tPC-3SAUGX 供应商交货提醒\t2026-12-16\t无金额",
+      "交货提醒\tPC-88SZQ8 供应商交货提醒\t2026-12-17\t无金额",
+      "交货提醒\tPC-A7CABH 供应商交货提醒\t2026-12-17\t无金额",
+      "交货提醒\tPC-AV8SSE 供应商交货提醒\t2026-12-17\t无金额",
+      "交货提醒\tPC-3479SJ 供应商交货提醒\t2026-12-17\t无金额",
+      "交货提醒\tPC-STRVZP 供应商交货提醒\t2026-12-17\t无金额",
+      "交货提醒\tPC-6RVDCD 供应商交货提醒\t2026-12-17\t无金额",
+      "交货提醒\tPC-KASFW9 供应商交货提醒\t2026-12-17\t无金额",
+      "交货提醒\tPC-2QFVJ3 供应商交货提醒\t2026-12-17\t无金额",
+      "交货提醒\tPC-UYMBA9 供应商交货提醒\t2026-12-17\t无金额",
+      "交货提醒\tPC-XZCDV2 供应商交货提醒\t2026-12-17\t无金额",
+      "交货提醒\tPC-QWSQYZ 供应商交货提醒\t2026-12-17\t无金额",
+      "交货提醒\tPC-EFJPU4 供应商交货提醒\t2026-12-17\t无金额",
+      "交货提醒\tPC-GEDRCH 供应商交货提醒\t2026-12-17\t无金额",
+      "交货提醒\tPC-967Q5C 供应商交货提醒\t2026-12-17\t无金额",
+      "交货提醒\tPC-EWTCD3 供应商交货提醒\t2026-12-17\t无金额",
+      "交货提醒\tPC-CYZPUN 供应商交货提醒\t2026-12-17\t无金额",
+      "交货提醒\tPC-GPXFFA 供应商交货提醒\t2026-12-17\t无金额",
+      "付款提醒\tPC-8YXF7A 供应商付款提醒\t2026-12-23\tRMB 0.30",
+      "付款提醒\tPC-JHXNHN 供应商付款提醒\t2026-12-23\tRMB 0.30",
+      "付款提醒\tPC-3SAUGX 供应商付款提醒\t2026-12-23\tRMB 0.30",
+      "付款提醒\tPC-88SZQ8 供应商付款提醒\t2026-12-24\tRMB 0.00",
+      "付款提醒\tPC-A7CABH 供应商付款提醒\t2026-12-24\tRMB 0.00",
+      "付款提醒\tPC-AV8SSE 供应商付款提醒\t2026-12-24\tRMB 0.00",
+      "付款提醒\tPC-3479SJ 供应商付款提醒\t2026-12-24\tRMB 0.00",
+      "付款提醒\tPC-STRVZP 供应商付款提醒\t2026-12-24\tRMB 0.00",
+      "付款提醒\tPC-6RVDCD 供应商付款提醒\t2026-12-24\tRMB 0.00",
+      "付款提醒\tPC-KASFW9 供应商付款提醒\t2026-12-24\tRMB 0.00",
+      "付款提醒\tPC-2QFVJ3 供应商付款提醒\t2026-12-24\tRMB 0.00",
+      "付款提醒\tPC-UYMBA9 供应商付款提醒\t2026-12-24\tRMB 0.00",
+      "付款提醒\tPC-XZCDV2 供应商付款提醒\t2026-12-24\tRMB 0.00",
+      "付款提醒\tPC-QWSQYZ 供应商付款提醒\t2026-12-24\tRMB 0.00",
+      "付款提醒\tPC-EFJPU4 供应商付款提醒\t2026-12-24\tRMB 0.00",
+      "付款提醒\tPC-GEDRCH 供应商付款提醒\t2026-12-24\tRMB 0.00",
+      "付款提醒\tPC-967Q5C 供应商付款提醒\t2026-12-24\tRMB 0.00",
+      "付款提醒\tPC-EWTCD3 供应商付款提醒\t2026-12-24\tRMB 0.00",
+      "付款提醒\tPC-CYZPUN 供应商付款提醒\t2026-12-24\tRMB 0.00",
+      "付款提醒\tPC-GPXFFA 供应商付款提醒\t2026-12-24\tRMB 0.00"
+    ],
+    "remShot": "screenshots/purchase-contracts-rem-390.png",
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/",
+    "id": "待办摘要",
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-Aek4smUD.js",
+    "time": "2026-12-17T12:28:51.851Z",
+    "before": {
+      "route": "/",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n工作台\n72\n待办\n16\n今日日程\n1\n未读消息\n72\n公告\n1\n快捷入口\n管理快捷入口\n推荐入口\n商品资料\n供应商资料\n客户资料\n出口合同\n今日优先处理\n全局待办\n逾期 3\n今日到期 1\n查看全部\n采购跟单 PC-HR36RU · 确认样提交日期\n已逾期\n\nQA261112 测试供应商\n\n来源：跟单\n截止：2026-11-15 17:00\n去处理\n采购跟单 PC-HR36RU · 大货样提交日期\n已逾期\n\nQA261112 测试供应商\n\n来源：跟单\n截止：2026-11-19 17:00\n去处理\n采购跟单 PC-HR36RU · 出库日期\n已逾期\n\nQA261112 测试供应商\n\n来源：跟单\n截止：2026-12-07 17:00\n去处理\n我的日程\n新增日程\n查看全部\n12:00\n2026-12-17\n已结束\nUIQA523-个人日程验收\nUIQA523 数据，仅用于检查本人日程的失败恢复和时间显示，无需处理\n19:00\n2026-12-15\n已结束\nUIQA517-SCHEDULE-1440\nUIQA517-SCHEDULE-1440 仅用于前端验收 · UIQA519 日程验收 1440\n19:00\n2026-12-15\n已结束\nUIQA517-SCHEDULE-1280\nUIQA517-SCHEDULE-1280 仅用于前端验收 · UIQA519 日程验收 1280\n消息\n查看全部\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「出库日期」已逾期 10 天，请尽快更新进度\n高优先级\n处理\n公司公告\n发布公告\n查看全部\n外贸业务系统启动\n\n请关注采购跟单、QC 查验和仓库入出库提醒。",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "待办 16",
+          false
+        ],
+        [
+          "今日日程 1",
+          false
+        ],
+        [
+          "未读消息 72",
+          false
+        ],
+        [
+          "公告 1",
+          false
+        ],
+        [
+          "管理快捷入口",
+          false
+        ],
+        [
+          "商品资料",
+          false
+        ],
+        [
+          "供应商资料",
+          false
+        ],
+        [
+          "客户资料",
+          false
+        ],
+        [
+          "出口合同",
+          false
+        ],
+        [
+          "新增待办",
+          false
+        ],
+        [
+          "查看全部",
+          false
+        ],
+        [
+          "去处理",
+          false
+        ],
+        [
+          "去处理",
+          false
+        ],
+        [
+          "去处理",
+          false
+        ],
+        [
+          "新增日程",
+          false
+        ],
+        [
+          "查看全部",
+          false
+        ],
+        [
+          "12:00 2026-12-17 已结束 UIQA523-个人日程验收 UIQA523 数据，仅用于检查本人日程的失败恢复和时间显示，无需处理",
+          false
+        ],
+        [
+          "19:00 2026-12-15 已结束 UIQA517-SCHEDULE-1440 UIQA517-SCHEDULE-1440 仅用于前端验收 · UIQA519 日程验收 1440",
+          false
+        ],
+        [
+          "19:00 2026-12-15 已结束 UIQA517-SCHEDULE-1280 UIQA517-SCHEDULE-1280 仅用于前端验收 · UIQA519 日程验收 1280",
+          false
+        ],
+        [
+          "查看全部",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "发布公告",
+          false
+        ],
+        [
+          "查看全部",
+          false
+        ]
+      ],
+      "tables": []
+    },
+    "start": "screenshots/dashboard-link-from-1440.png",
+    "lineShot": "screenshots/dashboard-row-src-1440.png",
+    "detail": {
+      "route": "/purchase/followup/f4189d03-0570-4cd2-9a30-6818446320e3/a9cfc2e5-8895-46e6-a77e-6bbbb691918b",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n跟单任务中心\n72\n跟单计划\n1\n已完成计划\n0\n逾期计划\n1\n完成节点\n3/6\n逾期节点（可见范围）\n3\n\n逾期节点按最近一次逾期查询的截至日期统计可见范围，不随计划列表筛选变化。\n\n节点进度查询\n返回列表\n整体状态\n已逾期\n供应商\nQA261112 测试供应商\n基准日期\n2026-11-12\n采购合同\nPC-HR36RU\n同步样品事件\n查询逾期节点\n采购合同节点进度\n已定位：确认样提交日期\n节点\t预计\t提醒\t实际\t状态\t来源\t操作\n下单日期\t2026-11-12\t2026-11-12\t2026-11-12\t已完成\t采购合同\t\n查看来源\n\n确认样提交日期当前待办\t2026-11-15\t2026-11-14\t待回写\t已逾期\t未回写\t\n登记提交\n\n大货样提交日期\t2026-11-19\t2026-11-17\t待回写\t已逾期\t未回写\t\n登记提交\n\nQC查验日期\t2026-11-26\t2026-11-24\t2026-11-12\t已完成\tQC 查验\nQC-8TXV57 QC 查验通过\n\t\n查看来源\n\n入库日期\t2026-12-02\t2026-11-29\t2026-11-12\t已完成\t入库单\nXP-IN-MVU9CU 正式入库\n\t\n查看来源\n\n出库日期\t2026-12-07\t2026-12-04\t待回写\t已逾期\t未回写\t\n进入出库\n逾期节点预警\n3 条\n截至日期\n查询\n采购合同\t供应商\t节点\t预计\t逾期\nPC-HR36RU\tQA261112 测试供应商\t确认样提交日期\t2026-11-15\t32 天\nPC-HR36RU\tQA261112 测试供应商\t大货样提交日期\t2026-11-19\t28 天\nPC-HR36RU\tQA261112 测试供应商\t出库日期\t2026-12-07\t10 天",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "返回列表",
+          false
+        ],
+        [
+          "同步样品事件",
+          false
+        ],
+        [
+          "查询逾期节点",
+          false
+        ],
+        [
+          "查看来源",
+          false
+        ],
+        [
+          "登记提交",
+          false
+        ],
+        [
+          "登记提交",
+          false
+        ],
+        [
+          "查看来源",
+          false
+        ],
+        [
+          "查看来源",
+          false
+        ],
+        [
+          "进入出库",
+          false
+        ],
+        [
+          "查询",
+          false
+        ]
+      ],
+      "tables": []
+    },
+    "detailShot": "screenshots/dashboard-deadlines-1440.png",
+    "timeline": [
+      "逾期计划",
+      "逾期节点（可见范围）",
+      "逾期节点按最近一次逾期查询的截至日期统计可见范围，不随计划列表筛选变化。",
+      "已逾期",
+      "基准日期",
+      "查询逾期节点",
+      "已定位：确认样提交日期",
+      "节点\t预计\t提醒\t实际\t状态\t来源\t操作",
+      "下单日期\t2026-11-12\t2026-11-12\t2026-11-12\t已完成\t采购合同\t",
+      "确认样提交日期当前待办\t2026-11-15\t2026-11-14\t待回写\t已逾期\t未回写\t",
+      "登记提交",
+      "大货样提交日期\t2026-11-19\t2026-11-17\t待回写\t已逾期\t未回写\t",
+      "登记提交",
+      "QC查验日期\t2026-11-26\t2026-11-24\t2026-11-12\t已完成\tQC 查验",
+      "入库日期\t2026-12-02\t2026-11-29\t2026-11-12\t已完成\t入库单",
+      "出库日期\t2026-12-07\t2026-12-04\t待回写\t已逾期\t未回写\t",
+      "逾期节点预警",
+      "截至日期",
+      "采购合同\t供应商\t节点\t预计\t逾期",
+      "PC-HR36RU\tQA261112 测试供应商\t确认样提交日期\t2026-11-15\t32 天",
+      "PC-HR36RU\tQA261112 测试供应商\t大货样提交日期\t2026-11-19\t28 天",
+      "PC-HR36RU\tQA261112 测试供应商\t出库日期\t2026-12-07\t10 天"
+    ],
+    "remShot": "screenshots/dashboard-rem-1440.png",
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/",
+    "id": "待办摘要",
+    "view": [
+      1280,
+      720
+    ],
+    "build": "index-Aek4smUD.js",
+    "time": "2026-12-17T12:28:53.756Z",
+    "before": {
+      "route": "/",
+      "size": [
+        1280,
+        720
+      ],
+      "body": "业务模块\n\n工作台\n72\n待办\n16\n今日日程\n1\n未读消息\n72\n公告\n1\n快捷入口\n管理快捷入口\n推荐入口\n商品资料\n供应商资料\n客户资料\n出口合同\n今日优先处理\n全局待办\n逾期 3\n今日到期 1\n查看全部\n采购跟单 PC-HR36RU · 确认样提交日期\n已逾期\n\nQA261112 测试供应商\n\n来源：跟单\n截止：2026-11-15 17:00\n去处理\n采购跟单 PC-HR36RU · 大货样提交日期\n已逾期\n\nQA261112 测试供应商\n\n来源：跟单\n截止：2026-11-19 17:00\n去处理\n采购跟单 PC-HR36RU · 出库日期\n已逾期\n\nQA261112 测试供应商\n\n来源：跟单\n截止：2026-12-07 17:00\n去处理\n我的日程\n新增日程\n查看全部\n12:00\n2026-12-17\n已结束\nUIQA523-个人日程验收\nUIQA523 数据，仅用于检查本人日程的失败恢复和时间显示，无需处理\n19:00\n2026-12-15\n已结束\nUIQA517-SCHEDULE-1440\nUIQA517-SCHEDULE-1440 仅用于前端验收 · UIQA519 日程验收 1440\n19:00\n2026-12-15\n已结束\nUIQA517-SCHEDULE-1280\nUIQA517-SCHEDULE-1280 仅用于前端验收 · UIQA519 日程验收 1280\n消息\n查看全部\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「出库日期」已逾期 10 天，请尽快更新进度\n高优先级\n处理\n公司公告\n发布公告\n查看全部\n外贸业务系统启动\n\n请关注采购跟单、QC 查验和仓库入出库提醒。",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "待办 16",
+          false
+        ],
+        [
+          "今日日程 1",
+          false
+        ],
+        [
+          "未读消息 72",
+          false
+        ],
+        [
+          "公告 1",
+          false
+        ],
+        [
+          "管理快捷入口",
+          false
+        ],
+        [
+          "商品资料",
+          false
+        ],
+        [
+          "供应商资料",
+          false
+        ],
+        [
+          "客户资料",
+          false
+        ],
+        [
+          "出口合同",
+          false
+        ],
+        [
+          "新增待办",
+          false
+        ],
+        [
+          "查看全部",
+          false
+        ],
+        [
+          "去处理",
+          false
+        ],
+        [
+          "去处理",
+          false
+        ],
+        [
+          "去处理",
+          false
+        ],
+        [
+          "新增日程",
+          false
+        ],
+        [
+          "查看全部",
+          false
+        ],
+        [
+          "12:00 2026-12-17 已结束 UIQA523-个人日程验收 UIQA523 数据，仅用于检查本人日程的失败恢复和时间显示，无需处理",
+          false
+        ],
+        [
+          "19:00 2026-12-15 已结束 UIQA517-SCHEDULE-1440 UIQA517-SCHEDULE-1440 仅用于前端验收 · UIQA519 日程验收 1440",
+          false
+        ],
+        [
+          "19:00 2026-12-15 已结束 UIQA517-SCHEDULE-1280 UIQA517-SCHEDULE-1280 仅用于前端验收 · UIQA519 日程验收 1280",
+          false
+        ],
+        [
+          "查看全部",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "发布公告",
+          false
+        ],
+        [
+          "查看全部",
+          false
+        ]
+      ],
+      "tables": []
+    },
+    "start": "screenshots/dashboard-link-from-1280.png",
+    "lineShot": "screenshots/dashboard-row-src-1280.png",
+    "detail": {
+      "route": "/purchase/followup/f4189d03-0570-4cd2-9a30-6818446320e3/a9cfc2e5-8895-46e6-a77e-6bbbb691918b",
+      "size": [
+        1280,
+        720
+      ],
+      "body": "业务模块\n\n跟单任务中心\n72\n跟单计划\n1\n已完成计划\n0\n逾期计划\n1\n完成节点\n3/6\n逾期节点（可见范围）\n3\n\n逾期节点按最近一次逾期查询的截至日期统计可见范围，不随计划列表筛选变化。\n\n节点进度查询\n返回列表\n整体状态\n已逾期\n供应商\nQA261112 测试供应商\n基准日期\n2026-11-12\n采购合同\nPC-HR36RU\n同步样品事件\n查询逾期节点\n采购合同节点进度\n已定位：确认样提交日期\n节点\t预计\t提醒\t实际\t状态\t来源\t操作\n下单日期\t2026-11-12\t2026-11-12\t2026-11-12\t已完成\t采购合同\t\n查看来源\n\n确认样提交日期当前待办\t2026-11-15\t2026-11-14\t待回写\t已逾期\t未回写\t\n登记提交\n\n大货样提交日期\t2026-11-19\t2026-11-17\t待回写\t已逾期\t未回写\t\n登记提交\n\nQC查验日期\t2026-11-26\t2026-11-24\t2026-11-12\t已完成\tQC 查验\nQC-8TXV57 QC 查验通过\n\t\n查看来源\n\n入库日期\t2026-12-02\t2026-11-29\t2026-11-12\t已完成\t入库单\nXP-IN-MVU9CU 正式入库\n\t\n查看来源\n\n出库日期\t2026-12-07\t2026-12-04\t待回写\t已逾期\t未回写\t\n进入出库\n逾期节点预警\n3 条\n截至日期\n查询\n采购合同\t供应商\t节点\t预计\t逾期\nPC-HR36RU\tQA261112 测试供应商\t确认样提交日期\t2026-11-15\t32 天\nPC-HR36RU\tQA261112 测试供应商\t大货样提交日期\t2026-11-19\t28 天\nPC-HR36RU\tQA261112 测试供应商\t出库日期\t2026-12-07\t10 天",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "返回列表",
+          false
+        ],
+        [
+          "同步样品事件",
+          false
+        ],
+        [
+          "查询逾期节点",
+          false
+        ],
+        [
+          "查看来源",
+          false
+        ],
+        [
+          "登记提交",
+          false
+        ],
+        [
+          "登记提交",
+          false
+        ],
+        [
+          "查看来源",
+          false
+        ],
+        [
+          "查看来源",
+          false
+        ],
+        [
+          "进入出库",
+          false
+        ],
+        [
+          "查询",
+          false
+        ]
+      ],
+      "tables": []
+    },
+    "detailShot": "screenshots/dashboard-deadlines-1280.png",
+    "timeline": [
+      "逾期计划",
+      "逾期节点（可见范围）",
+      "逾期节点按最近一次逾期查询的截至日期统计可见范围，不随计划列表筛选变化。",
+      "已逾期",
+      "基准日期",
+      "查询逾期节点",
+      "已定位：确认样提交日期",
+      "节点\t预计\t提醒\t实际\t状态\t来源\t操作",
+      "下单日期\t2026-11-12\t2026-11-12\t2026-11-12\t已完成\t采购合同\t",
+      "确认样提交日期当前待办\t2026-11-15\t2026-11-14\t待回写\t已逾期\t未回写\t",
+      "登记提交",
+      "大货样提交日期\t2026-11-19\t2026-11-17\t待回写\t已逾期\t未回写\t",
+      "登记提交",
+      "QC查验日期\t2026-11-26\t2026-11-24\t2026-11-12\t已完成\tQC 查验",
+      "入库日期\t2026-12-02\t2026-11-29\t2026-11-12\t已完成\t入库单",
+      "出库日期\t2026-12-07\t2026-12-04\t待回写\t已逾期\t未回写\t",
+      "逾期节点预警",
+      "截至日期",
+      "采购合同\t供应商\t节点\t预计\t逾期",
+      "PC-HR36RU\tQA261112 测试供应商\t确认样提交日期\t2026-11-15\t32 天",
+      "PC-HR36RU\tQA261112 测试供应商\t大货样提交日期\t2026-11-19\t28 天",
+      "PC-HR36RU\tQA261112 测试供应商\t出库日期\t2026-12-07\t10 天"
+    ],
+    "remShot": "screenshots/dashboard-rem-1280.png",
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/",
+    "id": "待办摘要",
+    "view": [
+      390,
+      844
+    ],
+    "build": "index-Aek4smUD.js",
+    "time": "2026-12-17T12:28:55.211Z",
+    "before": {
+      "route": "/",
+      "size": [
+        390,
+        844
+      ],
+      "body": "业务模块\n\n工作台\n72\n待办\n16\n今日日程\n1\n未读消息\n72\n公告\n1\n快捷入口\n管理快捷入口\n推荐入口\n商品资料\n供应商资料\n客户资料\n出口合同\n今日优先处理\n全局待办\n逾期 3\n今日到期 1\n查看全部\n采购跟单 PC-HR36RU · 确认样提交日期\n已逾期\n\nQA261112 测试供应商\n\n来源：跟单\n截止：2026-11-15 17:00\n去处理\n采购跟单 PC-HR36RU · 大货样提交日期\n已逾期\n\nQA261112 测试供应商\n\n来源：跟单\n截止：2026-11-19 17:00\n去处理\n采购跟单 PC-HR36RU · 出库日期\n已逾期\n\nQA261112 测试供应商\n\n来源：跟单\n截止：2026-12-07 17:00\n去处理\n我的日程\n新增日程\n查看全部\n12:00\n2026-12-17\n已结束\nUIQA523-个人日程验收\nUIQA523 数据，仅用于检查本人日程的失败恢复和时间显示，无需处理\n19:00\n2026-12-15\n已结束\nUIQA517-SCHEDULE-1440\nUIQA517-SCHEDULE-1440 仅用于前端验收 · UIQA519 日程验收 1440\n19:00\n2026-12-15\n已结束\nUIQA517-SCHEDULE-1280\nUIQA517-SCHEDULE-1280 仅用于前端验收 · UIQA519 日程验收 1280\n消息\n查看全部\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「出库日期」已逾期 10 天，请尽快更新进度\n高优先级\n处理\n公司公告\n发布公告\n查看全部\n外贸业务系统启动\n\n请关注采购跟单、QC 查验和仓库入出库提醒。",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "待办 16",
+          false
+        ],
+        [
+          "今日日程 1",
+          false
+        ],
+        [
+          "未读消息 72",
+          false
+        ],
+        [
+          "公告 1",
+          false
+        ],
+        [
+          "管理快捷入口",
+          false
+        ],
+        [
+          "商品资料",
+          false
+        ],
+        [
+          "供应商资料",
+          false
+        ],
+        [
+          "客户资料",
+          false
+        ],
+        [
+          "出口合同",
+          false
+        ],
+        [
+          "新增待办",
+          false
+        ],
+        [
+          "查看全部",
+          false
+        ],
+        [
+          "去处理",
+          false
+        ],
+        [
+          "去处理",
+          false
+        ],
+        [
+          "去处理",
+          false
+        ],
+        [
+          "新增日程",
+          false
+        ],
+        [
+          "查看全部",
+          false
+        ],
+        [
+          "12:00 2026-12-17 已结束 UIQA523-个人日程验收 UIQA523 数据，仅用于检查本人日程的失败恢复和时间显示，无需处理",
+          false
+        ],
+        [
+          "19:00 2026-12-15 已结束 UIQA517-SCHEDULE-1440 UIQA517-SCHEDULE-1440 仅用于前端验收 · UIQA519 日程验收 1440",
+          false
+        ],
+        [
+          "19:00 2026-12-15 已结束 UIQA517-SCHEDULE-1280 UIQA517-SCHEDULE-1280 仅用于前端验收 · UIQA519 日程验收 1280",
+          false
+        ],
+        [
+          "查看全部",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "发布公告",
+          false
+        ],
+        [
+          "查看全部",
+          false
+        ]
+      ],
+      "tables": []
+    },
+    "start": "screenshots/dashboard-link-from-390.png",
+    "lineShot": "screenshots/dashboard-row-src-390.png",
+    "detail": {
+      "route": "/purchase/followup/f4189d03-0570-4cd2-9a30-6818446320e3/a9cfc2e5-8895-46e6-a77e-6bbbb691918b",
+      "size": [
+        390,
+        844
+      ],
+      "body": "业务模块\n\n跟单任务中心\n72\n跟单计划\n1\n已完成计划\n0\n逾期计划\n1\n完成节点\n3/6\n逾期节点（可见范围）\n3\n\n逾期节点按最近一次逾期查询的截至日期统计可见范围，不随计划列表筛选变化。\n\n节点进度查询\n返回列表\n整体状态\n已逾期\n供应商\nQA261112 测试供应商\n基准日期\n2026-11-12\n采购合同\nPC-HR36RU\n同步样品事件\n查询逾期节点\n采购合同节点进度\n已定位：确认样提交日期\n节点\t预计\t提醒\t实际\t状态\t来源\t操作\n下单日期\t2026-11-12\t2026-11-12\t2026-11-12\t已完成\t采购合同\t\n查看来源\n\n确认样提交日期当前待办\t2026-11-15\t2026-11-14\t待回写\t已逾期\t未回写\t\n登记提交\n\n大货样提交日期\t2026-11-19\t2026-11-17\t待回写\t已逾期\t未回写\t\n登记提交\n\nQC查验日期\t2026-11-26\t2026-11-24\t2026-11-12\t已完成\tQC 查验\nQC-8TXV57 QC 查验通过\n\t\n查看来源\n\n入库日期\t2026-12-02\t2026-11-29\t2026-11-12\t已完成\t入库单\nXP-IN-MVU9CU 正式入库\n\t\n查看来源\n\n出库日期\t2026-12-07\t2026-12-04\t待回写\t已逾期\t未回写\t\n进入出库\n逾期节点预警\n3 条\n截至日期\n查询\n采购合同\t供应商\t节点\t预计\t逾期\nPC-HR36RU\tQA261112 测试供应商\t确认样提交日期\t2026-11-15\t32 天\nPC-HR36RU\tQA261112 测试供应商\t大货样提交日期\t2026-11-19\t28 天\nPC-HR36RU\tQA261112 测试供应商\t出库日期\t2026-12-07\t10 天",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "返回列表",
+          false
+        ],
+        [
+          "同步样品事件",
+          false
+        ],
+        [
+          "查询逾期节点",
+          false
+        ],
+        [
+          "查看来源",
+          false
+        ],
+        [
+          "登记提交",
+          false
+        ],
+        [
+          "登记提交",
+          false
+        ],
+        [
+          "查看来源",
+          false
+        ],
+        [
+          "查看来源",
+          false
+        ],
+        [
+          "进入出库",
+          false
+        ],
+        [
+          "查询",
+          false
+        ]
+      ],
+      "tables": []
+    },
+    "detailShot": "screenshots/dashboard-deadlines-390.png",
+    "timeline": [
+      "逾期计划",
+      "逾期节点（可见范围）",
+      "逾期节点按最近一次逾期查询的截至日期统计可见范围，不随计划列表筛选变化。",
+      "已逾期",
+      "基准日期",
+      "查询逾期节点",
+      "已定位：确认样提交日期",
+      "节点\t预计\t提醒\t实际\t状态\t来源\t操作",
+      "下单日期\t2026-11-12\t2026-11-12\t2026-11-12\t已完成\t采购合同\t",
+      "确认样提交日期当前待办\t2026-11-15\t2026-11-14\t待回写\t已逾期\t未回写\t",
+      "登记提交",
+      "大货样提交日期\t2026-11-19\t2026-11-17\t待回写\t已逾期\t未回写\t",
+      "登记提交",
+      "QC查验日期\t2026-11-26\t2026-11-24\t2026-11-12\t已完成\tQC 查验",
+      "入库日期\t2026-12-02\t2026-11-29\t2026-11-12\t已完成\t入库单",
+      "出库日期\t2026-12-07\t2026-12-04\t待回写\t已逾期\t未回写\t",
+      "逾期节点预警",
+      "截至日期",
+      "采购合同\t供应商\t节点\t预计\t逾期",
+      "PC-HR36RU\tQA261112 测试供应商\t确认样提交日期\t2026-11-15\t32 天",
+      "PC-HR36RU\tQA261112 测试供应商\t大货样提交日期\t2026-11-19\t28 天",
+      "PC-HR36RU\tQA261112 测试供应商\t出库日期\t2026-12-07\t10 天"
+    ],
+    "remShot": "screenshots/dashboard-rem-390.png",
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/workspace/notifications",
+    "id": "跟单日期",
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-Aek4smUD.js",
+    "time": "2026-12-17T12:28:57.107Z",
+    "before": {
+      "route": "/workspace/notifications",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n工作台\n72\n消息\n84\n全部已读\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「出库日期」已逾期 10 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 28 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 32 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\nQC 查验提醒\nQC 任务 QC-YWXN9M 将于 2026-12-17 到期（还剩 0 天），请及时安排查验\n提醒\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「出库日期」已逾期 9 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 27 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 31 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「出库日期」已逾期 8 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 26 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 30 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「出库日期」已逾期 7 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 25 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 29 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「出库日期」已逾期 6 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 24 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 28 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「出库日期」已逾期 5 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 23 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 27 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「出库日期」已逾期 4 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 22 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 26 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「出库日期」已逾期 3 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 21 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 25 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「出库日期」已逾期 2 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 20 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 24 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「出库日期」已逾期 1 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 19 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 23 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 18 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 22 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 17 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 21 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 16 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 20 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 15 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 19 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 14 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 18 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 13 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 17 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 12 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 16 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 11 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 15 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 10 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 14 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 9 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 13 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 8 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 12 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 7 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 11 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 6 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 10 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 5 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 9 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 4 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 8 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 3 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 7 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 2 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "全部已读",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ]
+      ],
+      "tables": []
+    },
+    "start": "screenshots/workspace-notifications-link-from-1440.png",
+    "line": [
+      "采购合同 PC-HR36RU 的跟单节点「出库日期」已逾期 10 天，请尽快更新进度",
+      "采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 28 天，请尽快更新进度",
+      "采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 32 天，请尽快更新进度",
+      "采购合同 PC-HR36RU 的跟单节点「出库日期」已逾期 9 天，请尽快更新进度",
+      "采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 27 天，请尽快更新进度",
+      "采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 31 天，请尽快更新进度"
+    ],
+    "stamp": "Thu Dec 17 2026 20:28:57 GMT+0800 (中国标准时间)",
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/workspace/notifications",
+    "id": "跟单日期",
+    "view": [
+      1280,
+      720
+    ],
+    "build": "index-Aek4smUD.js",
+    "time": "2026-12-17T12:28:57.808Z",
+    "before": {
+      "route": "/workspace/notifications",
+      "size": [
+        1280,
+        720
+      ],
+      "body": "业务模块\n\n工作台\n72\n消息\n84\n全部已读\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「出库日期」已逾期 10 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 28 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 32 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\nQC 查验提醒\nQC 任务 QC-YWXN9M 将于 2026-12-17 到期（还剩 0 天），请及时安排查验\n提醒\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「出库日期」已逾期 9 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 27 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 31 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「出库日期」已逾期 8 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 26 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 30 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「出库日期」已逾期 7 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 25 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 29 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「出库日期」已逾期 6 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 24 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 28 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「出库日期」已逾期 5 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 23 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 27 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「出库日期」已逾期 4 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 22 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 26 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「出库日期」已逾期 3 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 21 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 25 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「出库日期」已逾期 2 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 20 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 24 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「出库日期」已逾期 1 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 19 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 23 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 18 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 22 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 17 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 21 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 16 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 20 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 15 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 19 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 14 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 18 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 13 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 17 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 12 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 16 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 11 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 15 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 10 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 14 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 9 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 13 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 8 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 12 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 7 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 11 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 6 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 10 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 5 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 9 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 4 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 8 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 3 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 7 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 2 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "全部已读",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ]
+      ],
+      "tables": []
+    },
+    "start": "screenshots/workspace-notifications-link-from-1280.png",
+    "line": [
+      "采购合同 PC-HR36RU 的跟单节点「出库日期」已逾期 10 天，请尽快更新进度",
+      "采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 28 天，请尽快更新进度",
+      "采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 32 天，请尽快更新进度",
+      "采购合同 PC-HR36RU 的跟单节点「出库日期」已逾期 9 天，请尽快更新进度",
+      "采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 27 天，请尽快更新进度",
+      "采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 31 天，请尽快更新进度"
+    ],
+    "stamp": "Thu Dec 17 2026 20:28:58 GMT+0800 (中国标准时间)",
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/workspace/notifications",
+    "id": "跟单日期",
+    "view": [
+      390,
+      844
+    ],
+    "build": "index-Aek4smUD.js",
+    "time": "2026-12-17T12:28:58.506Z",
+    "before": {
+      "route": "/workspace/notifications",
+      "size": [
+        390,
+        844
+      ],
+      "body": "业务模块\n\n工作台\n72\n消息\n84\n全部已读\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「出库日期」已逾期 10 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 28 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 32 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\nQC 查验提醒\nQC 任务 QC-YWXN9M 将于 2026-12-17 到期（还剩 0 天），请及时安排查验\n提醒\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「出库日期」已逾期 9 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 27 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 31 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「出库日期」已逾期 8 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 26 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 30 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「出库日期」已逾期 7 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 25 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 29 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「出库日期」已逾期 6 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 24 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 28 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「出库日期」已逾期 5 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 23 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 27 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「出库日期」已逾期 4 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 22 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 26 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「出库日期」已逾期 3 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 21 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 25 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「出库日期」已逾期 2 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 20 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 24 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「出库日期」已逾期 1 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 19 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 23 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 18 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 22 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 17 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 21 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 16 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 20 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 15 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 19 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 14 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 18 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 13 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 17 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 12 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 16 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 11 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 15 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 10 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 14 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 9 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 13 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 8 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 12 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 7 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 11 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 6 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 10 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 5 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 9 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 4 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 8 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 3 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 7 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 2 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "全部已读",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ]
+      ],
+      "tables": []
+    },
+    "start": "screenshots/workspace-notifications-link-from-390.png",
+    "line": [
+      "采购合同 PC-HR36RU 的跟单节点「出库日期」已逾期 10 天，请尽快更新进度",
+      "采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 28 天，请尽快更新进度",
+      "采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 32 天，请尽快更新进度",
+      "采购合同 PC-HR36RU 的跟单节点「出库日期」已逾期 9 天，请尽快更新进度",
+      "采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 27 天，请尽快更新进度",
+      "采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 31 天，请尽快更新进度"
+    ],
+    "stamp": "Thu Dec 17 2026 20:28:59 GMT+0800 (中国标准时间)",
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/purchase/followup",
+    "id": "节点详情",
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-Aek4smUD.js",
+    "time": "2026-12-17T12:28:59.140Z",
+    "before": {
+      "route": "/purchase/followup",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n跟单任务中心\n72\n跟单计划\n1\n已完成计划\n0\n逾期计划\n1\n完成节点\n3/6\n逾期节点（可见范围）\n3\n\n逾期节点按最近一次逾期查询的截至日期统计可见范围，不随计划列表筛选变化。\n\n采购跟单计划\n计划搜索\n整体状态\n全部状态\n供应商\n输入供应商编号或名称\n采购合同\n输入采购合同号\n查询\n配置/生成\n采购合同\t状态\t供应商\t基准日\t节点\t入口\n\n采购合同\n\t\n状态\n\t\n供应商\n\t\n基准日\n\t\n节点\n\t\n入口\n\nPC-HR36RU\t已逾期\tQA261112 测试供应商\t2026-11-12\t3/6\t\n查看详情\n共 1 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "配置/生成",
+          false
+        ],
+        [
+          "PC-HR36RU",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "采购合同",
+            "状态",
+            "供应商",
+            "基准日",
+            "节点",
+            "入口"
+          ],
+          "rows": [
+            "PC-HR36RU 已逾期 QA261112 测试供应商 2026-11-12 3/6 查看详情"
+          ],
+          "pager": "共 1 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "start": "screenshots/purchase-followup-link-from-1440.png",
+    "lineShot": "screenshots/purchase-followup-row-src-1440.png",
+    "detail": {
+      "route": "/purchase/followup/f4189d03-0570-4cd2-9a30-6818446320e3",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n跟单任务中心\n72\n跟单计划\n1\n已完成计划\n0\n逾期计划\n1\n完成节点\n3/6\n逾期节点（可见范围）\n3\n\n逾期节点按最近一次逾期查询的截至日期统计可见范围，不随计划列表筛选变化。\n\n节点进度查询\n返回列表\n整体状态\n已逾期\n供应商\nQA261112 测试供应商\n基准日期\n2026-11-12\n采购合同\nPC-HR36RU\n同步样品事件\n查询逾期节点\n采购合同节点进度\n6 个节点\n节点\t预计\t提醒\t实际\t状态\t来源\t操作\n下单日期\t2026-11-12\t2026-11-12\t2026-11-12\t已完成\t采购合同\t\n查看来源\n\n确认样提交日期\t2026-11-15\t2026-11-14\t待回写\t已逾期\t未回写\t\n登记提交\n\n大货样提交日期\t2026-11-19\t2026-11-17\t待回写\t已逾期\t未回写\t\n登记提交\n\nQC查验日期\t2026-11-26\t2026-11-24\t2026-11-12\t已完成\tQC 查验\nQC-8TXV57 QC 查验通过\n\t\n查看来源\n\n入库日期\t2026-12-02\t2026-11-29\t2026-11-12\t已完成\t入库单\nXP-IN-MVU9CU 正式入库\n\t\n查看来源\n\n出库日期\t2026-12-07\t2026-12-04\t待回写\t已逾期\t未回写\t\n进入出库\n逾期节点预警\n3 条\n截至日期\n查询\n采购合同\t供应商\t节点\t预计\t逾期\nPC-HR36RU\tQA261112 测试供应商\t确认样提交日期\t2026-11-15\t32 天\nPC-HR36RU\tQA261112 测试供应商\t大货样提交日期\t2026-11-19\t28 天\nPC-HR36RU\tQA261112 测试供应商\t出库日期\t2026-12-07\t10 天",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "返回列表",
+          false
+        ],
+        [
+          "同步样品事件",
+          false
+        ],
+        [
+          "查询逾期节点",
+          false
+        ],
+        [
+          "查看来源",
+          false
+        ],
+        [
+          "登记提交",
+          false
+        ],
+        [
+          "登记提交",
+          false
+        ],
+        [
+          "查看来源",
+          false
+        ],
+        [
+          "查看来源",
+          false
+        ],
+        [
+          "进入出库",
+          false
+        ],
+        [
+          "查询",
+          false
+        ]
+      ],
+      "tables": []
+    },
+    "detailShot": "screenshots/purchase-followup-deadlines-1440.png",
+    "timeline": [
+      "逾期计划",
+      "逾期节点（可见范围）",
+      "逾期节点按最近一次逾期查询的截至日期统计可见范围，不随计划列表筛选变化。",
+      "已逾期",
+      "基准日期",
+      "查询逾期节点",
+      "节点\t预计\t提醒\t实际\t状态\t来源\t操作",
+      "下单日期\t2026-11-12\t2026-11-12\t2026-11-12\t已完成\t采购合同\t",
+      "确认样提交日期\t2026-11-15\t2026-11-14\t待回写\t已逾期\t未回写\t",
+      "登记提交",
+      "大货样提交日期\t2026-11-19\t2026-11-17\t待回写\t已逾期\t未回写\t",
+      "登记提交",
+      "QC查验日期\t2026-11-26\t2026-11-24\t2026-11-12\t已完成\tQC 查验",
+      "入库日期\t2026-12-02\t2026-11-29\t2026-11-12\t已完成\t入库单",
+      "出库日期\t2026-12-07\t2026-12-04\t待回写\t已逾期\t未回写\t",
+      "逾期节点预警",
+      "截至日期",
+      "采购合同\t供应商\t节点\t预计\t逾期",
+      "PC-HR36RU\tQA261112 测试供应商\t确认样提交日期\t2026-11-15\t32 天",
+      "PC-HR36RU\tQA261112 测试供应商\t大货样提交日期\t2026-11-19\t28 天",
+      "PC-HR36RU\tQA261112 测试供应商\t出库日期\t2026-12-07\t10 天"
+    ],
+    "remShot": "screenshots/purchase-followup-rem-1440.png",
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/purchase/followup",
+    "id": "节点详情",
+    "view": [
+      1280,
+      720
+    ],
+    "build": "index-Aek4smUD.js",
+    "time": "2026-12-17T12:29:00.570Z",
+    "before": {
+      "route": "/purchase/followup",
+      "size": [
+        1280,
+        720
+      ],
+      "body": "业务模块\n\n跟单任务中心\n72\n跟单计划\n1\n已完成计划\n0\n逾期计划\n1\n完成节点\n3/6\n逾期节点（可见范围）\n3\n\n逾期节点按最近一次逾期查询的截至日期统计可见范围，不随计划列表筛选变化。\n\n采购跟单计划\n计划搜索\n整体状态\n全部状态\n供应商\n输入供应商编号或名称\n采购合同\n输入采购合同号\n查询\n配置/生成\n采购合同\t状态\t供应商\t基准日\t节点\t入口\n\n采购合同\n\t\n状态\n\t\n供应商\n\t\n基准日\n\t\n节点\n\t\n入口\n\nPC-HR36RU\t已逾期\tQA261112 测试供应商\t2026-11-12\t3/6\t\n查看详情\n共 1 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "配置/生成",
+          false
+        ],
+        [
+          "PC-HR36RU",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "采购合同",
+            "状态",
+            "供应商",
+            "基准日",
+            "节点",
+            "入口"
+          ],
+          "rows": [
+            "PC-HR36RU 已逾期 QA261112 测试供应商 2026-11-12 3/6 查看详情"
+          ],
+          "pager": "共 1 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "start": "screenshots/purchase-followup-link-from-1280.png",
+    "lineShot": "screenshots/purchase-followup-row-src-1280.png",
+    "detail": {
+      "route": "/purchase/followup/f4189d03-0570-4cd2-9a30-6818446320e3",
+      "size": [
+        1280,
+        720
+      ],
+      "body": "业务模块\n\n跟单任务中心\n72\n跟单计划\n1\n已完成计划\n0\n逾期计划\n1\n完成节点\n3/6\n逾期节点（可见范围）\n3\n\n逾期节点按最近一次逾期查询的截至日期统计可见范围，不随计划列表筛选变化。\n\n节点进度查询\n返回列表\n整体状态\n已逾期\n供应商\nQA261112 测试供应商\n基准日期\n2026-11-12\n采购合同\nPC-HR36RU\n同步样品事件\n查询逾期节点\n采购合同节点进度\n6 个节点\n节点\t预计\t提醒\t实际\t状态\t来源\t操作\n下单日期\t2026-11-12\t2026-11-12\t2026-11-12\t已完成\t采购合同\t\n查看来源\n\n确认样提交日期\t2026-11-15\t2026-11-14\t待回写\t已逾期\t未回写\t\n登记提交\n\n大货样提交日期\t2026-11-19\t2026-11-17\t待回写\t已逾期\t未回写\t\n登记提交\n\nQC查验日期\t2026-11-26\t2026-11-24\t2026-11-12\t已完成\tQC 查验\nQC-8TXV57 QC 查验通过\n\t\n查看来源\n\n入库日期\t2026-12-02\t2026-11-29\t2026-11-12\t已完成\t入库单\nXP-IN-MVU9CU 正式入库\n\t\n查看来源\n\n出库日期\t2026-12-07\t2026-12-04\t待回写\t已逾期\t未回写\t\n进入出库\n逾期节点预警\n3 条\n截至日期\n查询\n采购合同\t供应商\t节点\t预计\t逾期\nPC-HR36RU\tQA261112 测试供应商\t确认样提交日期\t2026-11-15\t32 天\nPC-HR36RU\tQA261112 测试供应商\t大货样提交日期\t2026-11-19\t28 天\nPC-HR36RU\tQA261112 测试供应商\t出库日期\t2026-12-07\t10 天",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "返回列表",
+          false
+        ],
+        [
+          "同步样品事件",
+          false
+        ],
+        [
+          "查询逾期节点",
+          false
+        ],
+        [
+          "查看来源",
+          false
+        ],
+        [
+          "登记提交",
+          false
+        ],
+        [
+          "登记提交",
+          false
+        ],
+        [
+          "查看来源",
+          false
+        ],
+        [
+          "查看来源",
+          false
+        ],
+        [
+          "进入出库",
+          false
+        ],
+        [
+          "查询",
+          false
+        ]
+      ],
+      "tables": []
+    },
+    "detailShot": "screenshots/purchase-followup-deadlines-1280.png",
+    "timeline": [
+      "逾期计划",
+      "逾期节点（可见范围）",
+      "逾期节点按最近一次逾期查询的截至日期统计可见范围，不随计划列表筛选变化。",
+      "已逾期",
+      "基准日期",
+      "查询逾期节点",
+      "节点\t预计\t提醒\t实际\t状态\t来源\t操作",
+      "下单日期\t2026-11-12\t2026-11-12\t2026-11-12\t已完成\t采购合同\t",
+      "确认样提交日期\t2026-11-15\t2026-11-14\t待回写\t已逾期\t未回写\t",
+      "登记提交",
+      "大货样提交日期\t2026-11-19\t2026-11-17\t待回写\t已逾期\t未回写\t",
+      "登记提交",
+      "QC查验日期\t2026-11-26\t2026-11-24\t2026-11-12\t已完成\tQC 查验",
+      "入库日期\t2026-12-02\t2026-11-29\t2026-11-12\t已完成\t入库单",
+      "出库日期\t2026-12-07\t2026-12-04\t待回写\t已逾期\t未回写\t",
+      "逾期节点预警",
+      "截至日期",
+      "采购合同\t供应商\t节点\t预计\t逾期",
+      "PC-HR36RU\tQA261112 测试供应商\t确认样提交日期\t2026-11-15\t32 天",
+      "PC-HR36RU\tQA261112 测试供应商\t大货样提交日期\t2026-11-19\t28 天",
+      "PC-HR36RU\tQA261112 测试供应商\t出库日期\t2026-12-07\t10 天"
+    ],
+    "remShot": "screenshots/purchase-followup-rem-1280.png",
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/purchase/followup",
+    "id": "节点详情",
+    "view": [
+      390,
+      844
+    ],
+    "build": "index-Aek4smUD.js",
+    "time": "2026-12-17T12:29:01.991Z",
+    "before": {
+      "route": "/purchase/followup",
+      "size": [
+        390,
+        844
+      ],
+      "body": "业务模块\n\n跟单任务中心\n72\n跟单计划\n1\n已完成计划\n0\n逾期计划\n1\n完成节点\n3/6\n逾期节点（可见范围）\n3\n\n逾期节点按最近一次逾期查询的截至日期统计可见范围，不随计划列表筛选变化。\n\n采购跟单计划\n计划搜索\n整体状态\n全部状态\n供应商\n输入供应商编号或名称\n采购合同\n输入采购合同号\n查询\n配置/生成\n采购合同\t状态\t供应商\t基准日\t节点\t入口\n\n采购合同\n\t\n状态\n\t\n供应商\n\t\n基准日\n\t\n节点\n\t\n入口\n\nPC-HR36RU\t已逾期\tQA261112 测试供应商\t2026-11-12\t3/6\t\n查看详情\n共 1 条\n1",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "配置/生成",
+          false
+        ],
+        [
+          "PC-HR36RU",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "采购合同",
+            "状态",
+            "供应商",
+            "基准日",
+            "节点",
+            "入口"
+          ],
+          "rows": [
+            "PC-HR36RU 已逾期 QA261112 测试供应商 2026-11-12 3/6 查看详情"
+          ],
+          "pager": "共 1 条\n1",
+          "sorting": 0
+        }
+      ]
+    },
+    "start": "screenshots/purchase-followup-link-from-390.png",
+    "lineShot": "screenshots/purchase-followup-row-src-390.png",
+    "detail": {
+      "route": "/purchase/followup/f4189d03-0570-4cd2-9a30-6818446320e3",
+      "size": [
+        390,
+        844
+      ],
+      "body": "业务模块\n\n跟单任务中心\n72\n跟单计划\n1\n已完成计划\n0\n逾期计划\n1\n完成节点\n3/6\n逾期节点（可见范围）\n3\n\n逾期节点按最近一次逾期查询的截至日期统计可见范围，不随计划列表筛选变化。\n\n节点进度查询\n返回列表\n整体状态\n已逾期\n供应商\nQA261112 测试供应商\n基准日期\n2026-11-12\n采购合同\nPC-HR36RU\n同步样品事件\n查询逾期节点\n采购合同节点进度\n6 个节点\n节点\t预计\t提醒\t实际\t状态\t来源\t操作\n下单日期\t2026-11-12\t2026-11-12\t2026-11-12\t已完成\t采购合同\t\n查看来源\n\n确认样提交日期\t2026-11-15\t2026-11-14\t待回写\t已逾期\t未回写\t\n登记提交\n\n大货样提交日期\t2026-11-19\t2026-11-17\t待回写\t已逾期\t未回写\t\n登记提交\n\nQC查验日期\t2026-11-26\t2026-11-24\t2026-11-12\t已完成\tQC 查验\nQC-8TXV57 QC 查验通过\n\t\n查看来源\n\n入库日期\t2026-12-02\t2026-11-29\t2026-11-12\t已完成\t入库单\nXP-IN-MVU9CU 正式入库\n\t\n查看来源\n\n出库日期\t2026-12-07\t2026-12-04\t待回写\t已逾期\t未回写\t\n进入出库\n逾期节点预警\n3 条\n截至日期\n查询\n采购合同\t供应商\t节点\t预计\t逾期\nPC-HR36RU\tQA261112 测试供应商\t确认样提交日期\t2026-11-15\t32 天\nPC-HR36RU\tQA261112 测试供应商\t大货样提交日期\t2026-11-19\t28 天\nPC-HR36RU\tQA261112 测试供应商\t出库日期\t2026-12-07\t10 天",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "返回列表",
+          false
+        ],
+        [
+          "同步样品事件",
+          false
+        ],
+        [
+          "查询逾期节点",
+          false
+        ],
+        [
+          "查看来源",
+          false
+        ],
+        [
+          "登记提交",
+          false
+        ],
+        [
+          "登记提交",
+          false
+        ],
+        [
+          "查看来源",
+          false
+        ],
+        [
+          "查看来源",
+          false
+        ],
+        [
+          "进入出库",
+          false
+        ],
+        [
+          "查询",
+          false
+        ]
+      ],
+      "tables": []
+    },
+    "detailShot": "screenshots/purchase-followup-deadlines-390.png",
+    "timeline": [
+      "逾期计划",
+      "逾期节点（可见范围）",
+      "逾期节点按最近一次逾期查询的截至日期统计可见范围，不随计划列表筛选变化。",
+      "已逾期",
+      "基准日期",
+      "查询逾期节点",
+      "节点\t预计\t提醒\t实际\t状态\t来源\t操作",
+      "下单日期\t2026-11-12\t2026-11-12\t2026-11-12\t已完成\t采购合同\t",
+      "确认样提交日期\t2026-11-15\t2026-11-14\t待回写\t已逾期\t未回写\t",
+      "登记提交",
+      "大货样提交日期\t2026-11-19\t2026-11-17\t待回写\t已逾期\t未回写\t",
+      "登记提交",
+      "QC查验日期\t2026-11-26\t2026-11-24\t2026-11-12\t已完成\tQC 查验",
+      "入库日期\t2026-12-02\t2026-11-29\t2026-11-12\t已完成\t入库单",
+      "出库日期\t2026-12-07\t2026-12-04\t待回写\t已逾期\t未回写\t",
+      "逾期节点预警",
+      "截至日期",
+      "采购合同\t供应商\t节点\t预计\t逾期",
+      "PC-HR36RU\tQA261112 测试供应商\t确认样提交日期\t2026-11-15\t32 天",
+      "PC-HR36RU\tQA261112 测试供应商\t大货样提交日期\t2026-11-19\t28 天",
+      "PC-HR36RU\tQA261112 测试供应商\t出库日期\t2026-12-07\t10 天"
+    ],
+    "remShot": "screenshots/purchase-followup-rem-390.png",
+    "result": "已采证",
+    "done": true
+  }
+]

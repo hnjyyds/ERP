@@ -1,0 +1,848 @@
+[
+  {
+    "route": "/warehouse/inbound-orders",
+    "id": "F02",
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-Qi5eNmuL.js",
+    "time": "2026-12-17T13:00:00.621Z",
+    "start": {
+      "route": "/warehouse/inbound-orders/5bf1413c-53e6-466a-805d-199a515a81aa",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n入仓和库存确认\n72\n入库单\n1\n草稿\n0\n待审批\n0\n已审批\n1\n可用库存（库存查询）\n59.00\n待检库存（库存查询）\n0.00\n\n库存数量按库存搜索条件统计，不随单据筛选变化。\n\n明细和库存\n返回列表\n入库单\nXP-IN-MVU9CU\n采购合同\nPC-HR36RU\n供应商\nQA261112 测试供应商\n入库模式\n正式入库\n单据状态\n已审批\n入库日期\n2026-11-12\n库位\nQA261112 测试仓库 / QA261112-A01\n入库明细\n1 条\n商品\t规格\t数量\t库存状态\nQA261112-P01 QA261112 验收测试围巾\t180×70cm / 含中文与符号\t100 pcs\t可用\n库存搜索\n查库存\n库存余额\n1 条\n商品\t库位\t可用\t待检\t锁定\nQA261112-P01 QA261112 验收测试围巾\tQA261112 测试仓库 / QA261112-A01\t59 pcs\t0 pcs\t0 pcs\n库存流水\n1 条\n日期\t方向\t商品\t数量\t来源\n2026-11-12\t入库 / 可用\tQA261112-P01 QA261112 验收测试围巾\t100 pcs\tXP-IN-MVU9CU",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "返回列表",
+          false
+        ],
+        [
+          "查库存",
+          false
+        ]
+      ],
+      "tables": []
+    },
+    "startShot": "screenshots/balance-start-1440.png",
+    "steps": [
+      {
+        "term": "UIQA517-P-1440",
+        "display": {
+          "route": "/warehouse/inbound-orders/5bf1413c-53e6-466a-805d-199a515a81aa",
+          "size": [
+            1440,
+            900
+          ],
+          "body": "业务模块\n\n入仓和库存确认\n72\n入库单\n1\n草稿\n0\n待审批\n0\n已审批\n1\n可用库存（库存查询）\n0.00\n待检库存（库存查询）\n0.00\n\n库存数量按库存搜索条件统计，不随单据筛选变化。\n\n明细和库存\n返回列表\n入库单\nXP-IN-MVU9CU\n采购合同\nPC-HR36RU\n供应商\nQA261112 测试供应商\n入库模式\n正式入库\n单据状态\n已审批\n入库日期\n2026-11-12\n库位\nQA261112 测试仓库 / QA261112-A01\n入库明细\n1 条\n商品\t规格\t数量\t库存状态\nQA261112-P01 QA261112 验收测试围巾\t180×70cm / 含中文与符号\t100 pcs\t可用\n库存搜索\n查库存\n库存余额\n0 条\n商品\t库位\t可用\t待检\t锁定\n暂无库存余额\n库存流水\n0 条\n日期\t方向\t商品\t数量\t来源\n暂无库存流水",
+          "buttons": [
+            [
+              "72",
+              false
+            ],
+            [
+              "系统设置",
+              false
+            ],
+            [
+              "返回列表",
+              false
+            ],
+            [
+              "查库存",
+              false
+            ]
+          ],
+          "tables": []
+        },
+        "field": "UIQA517-P-1440",
+        "bodyShot": "screenshots/balance-search-0-1440.png",
+        "top": {
+          "route": "/warehouse/inbound-orders/5bf1413c-53e6-466a-805d-199a515a81aa",
+          "size": [
+            1440,
+            900
+          ],
+          "body": "业务模块\n\n入仓和库存确认\n72\n入库单\n1\n草稿\n0\n待审批\n0\n已审批\n1\n可用库存（库存查询）\n0.00\n待检库存（库存查询）\n0.00\n\n库存数量按库存搜索条件统计，不随单据筛选变化。\n\n明细和库存\n返回列表\n入库单\nXP-IN-MVU9CU\n采购合同\nPC-HR36RU\n供应商\nQA261112 测试供应商\n入库模式\n正式入库\n单据状态\n已审批\n入库日期\n2026-11-12\n库位\nQA261112 测试仓库 / QA261112-A01\n入库明细\n1 条\n商品\t规格\t数量\t库存状态\nQA261112-P01 QA261112 验收测试围巾\t180×70cm / 含中文与符号\t100 pcs\t可用\n库存搜索\n查库存\n库存余额\n0 条\n商品\t库位\t可用\t待检\t锁定\n暂无库存余额\n库存流水\n0 条\n日期\t方向\t商品\t数量\t来源\n暂无库存流水",
+          "buttons": [
+            [
+              "72",
+              false
+            ],
+            [
+              "系统设置",
+              false
+            ],
+            [
+              "返回列表",
+              false
+            ],
+            [
+              "查库存",
+              false
+            ]
+          ],
+          "tables": []
+        },
+        "topShot": "screenshots/balance-top-0-1440.png"
+      },
+      {
+        "term": "QA261112-P01",
+        "display": {
+          "route": "/warehouse/inbound-orders/5bf1413c-53e6-466a-805d-199a515a81aa",
+          "size": [
+            1440,
+            900
+          ],
+          "body": "业务模块\n\n入仓和库存确认\n72\n入库单\n1\n草稿\n0\n待审批\n0\n已审批\n1\n可用库存（库存查询）\n59.00\n待检库存（库存查询）\n0.00\n\n库存数量按库存搜索条件统计，不随单据筛选变化。\n\n明细和库存\n返回列表\n入库单\nXP-IN-MVU9CU\n采购合同\nPC-HR36RU\n供应商\nQA261112 测试供应商\n入库模式\n正式入库\n单据状态\n已审批\n入库日期\n2026-11-12\n库位\nQA261112 测试仓库 / QA261112-A01\n入库明细\n1 条\n商品\t规格\t数量\t库存状态\nQA261112-P01 QA261112 验收测试围巾\t180×70cm / 含中文与符号\t100 pcs\t可用\n库存搜索\n查库存\n库存余额\n1 条\n商品\t库位\t可用\t待检\t锁定\nQA261112-P01 QA261112 验收测试围巾\tQA261112 测试仓库 / QA261112-A01\t59 pcs\t0 pcs\t0 pcs\n库存流水\n1 条\n日期\t方向\t商品\t数量\t来源\n2026-11-12\t入库 / 可用\tQA261112-P01 QA261112 验收测试围巾\t100 pcs\tXP-IN-MVU9CU",
+          "buttons": [
+            [
+              "72",
+              false
+            ],
+            [
+              "系统设置",
+              false
+            ],
+            [
+              "返回列表",
+              false
+            ],
+            [
+              "查库存",
+              false
+            ]
+          ],
+          "tables": []
+        },
+        "field": "QA261112-P01",
+        "bodyShot": "screenshots/balance-search-1-1440.png",
+        "top": {
+          "route": "/warehouse/inbound-orders/5bf1413c-53e6-466a-805d-199a515a81aa",
+          "size": [
+            1440,
+            900
+          ],
+          "body": "业务模块\n\n入仓和库存确认\n72\n入库单\n1\n草稿\n0\n待审批\n0\n已审批\n1\n可用库存（库存查询）\n59.00\n待检库存（库存查询）\n0.00\n\n库存数量按库存搜索条件统计，不随单据筛选变化。\n\n明细和库存\n返回列表\n入库单\nXP-IN-MVU9CU\n采购合同\nPC-HR36RU\n供应商\nQA261112 测试供应商\n入库模式\n正式入库\n单据状态\n已审批\n入库日期\n2026-11-12\n库位\nQA261112 测试仓库 / QA261112-A01\n入库明细\n1 条\n商品\t规格\t数量\t库存状态\nQA261112-P01 QA261112 验收测试围巾\t180×70cm / 含中文与符号\t100 pcs\t可用\n库存搜索\n查库存\n库存余额\n1 条\n商品\t库位\t可用\t待检\t锁定\nQA261112-P01 QA261112 验收测试围巾\tQA261112 测试仓库 / QA261112-A01\t59 pcs\t0 pcs\t0 pcs\n库存流水\n1 条\n日期\t方向\t商品\t数量\t来源\n2026-11-12\t入库 / 可用\tQA261112-P01 QA261112 验收测试围巾\t100 pcs\tXP-IN-MVU9CU",
+          "buttons": [
+            [
+              "72",
+              false
+            ],
+            [
+              "系统设置",
+              false
+            ],
+            [
+              "返回列表",
+              false
+            ],
+            [
+              "查库存",
+              false
+            ]
+          ],
+          "tables": []
+        },
+        "topShot": "screenshots/balance-top-1-1440.png"
+      },
+      {
+        "term": "UIQA527-UNKNOWN",
+        "display": {
+          "route": "/warehouse/inbound-orders/5bf1413c-53e6-466a-805d-199a515a81aa",
+          "size": [
+            1440,
+            900
+          ],
+          "body": "业务模块\n\n入仓和库存确认\n72\n入库单\n1\n草稿\n0\n待审批\n0\n已审批\n1\n可用库存（库存查询）\n0.00\n待检库存（库存查询）\n0.00\n\n库存数量按库存搜索条件统计，不随单据筛选变化。\n\n明细和库存\n返回列表\n入库单\nXP-IN-MVU9CU\n采购合同\nPC-HR36RU\n供应商\nQA261112 测试供应商\n入库模式\n正式入库\n单据状态\n已审批\n入库日期\n2026-11-12\n库位\nQA261112 测试仓库 / QA261112-A01\n入库明细\n1 条\n商品\t规格\t数量\t库存状态\nQA261112-P01 QA261112 验收测试围巾\t180×70cm / 含中文与符号\t100 pcs\t可用\n库存搜索\n查库存\n库存余额\n0 条\n商品\t库位\t可用\t待检\t锁定\n暂无库存余额\n库存流水\n0 条\n日期\t方向\t商品\t数量\t来源\n暂无库存流水",
+          "buttons": [
+            [
+              "72",
+              false
+            ],
+            [
+              "系统设置",
+              false
+            ],
+            [
+              "返回列表",
+              false
+            ],
+            [
+              "查库存",
+              false
+            ]
+          ],
+          "tables": []
+        },
+        "field": "UIQA527-UNKNOWN",
+        "bodyShot": "screenshots/balance-search-2-1440.png",
+        "top": {
+          "route": "/warehouse/inbound-orders/5bf1413c-53e6-466a-805d-199a515a81aa",
+          "size": [
+            1440,
+            900
+          ],
+          "body": "业务模块\n\n入仓和库存确认\n72\n入库单\n1\n草稿\n0\n待审批\n0\n已审批\n1\n可用库存（库存查询）\n0.00\n待检库存（库存查询）\n0.00\n\n库存数量按库存搜索条件统计，不随单据筛选变化。\n\n明细和库存\n返回列表\n入库单\nXP-IN-MVU9CU\n采购合同\nPC-HR36RU\n供应商\nQA261112 测试供应商\n入库模式\n正式入库\n单据状态\n已审批\n入库日期\n2026-11-12\n库位\nQA261112 测试仓库 / QA261112-A01\n入库明细\n1 条\n商品\t规格\t数量\t库存状态\nQA261112-P01 QA261112 验收测试围巾\t180×70cm / 含中文与符号\t100 pcs\t可用\n库存搜索\n查库存\n库存余额\n0 条\n商品\t库位\t可用\t待检\t锁定\n暂无库存余额\n库存流水\n0 条\n日期\t方向\t商品\t数量\t来源\n暂无库存流水",
+          "buttons": [
+            [
+              "72",
+              false
+            ],
+            [
+              "系统设置",
+              false
+            ],
+            [
+              "返回列表",
+              false
+            ],
+            [
+              "查库存",
+              false
+            ]
+          ],
+          "tables": []
+        },
+        "topShot": "screenshots/balance-top-2-1440.png"
+      },
+      {
+        "term": "",
+        "display": {
+          "route": "/warehouse/inbound-orders/5bf1413c-53e6-466a-805d-199a515a81aa",
+          "size": [
+            1440,
+            900
+          ],
+          "body": "业务模块\n\n入仓和库存确认\n72\n入库单\n1\n草稿\n0\n待审批\n0\n已审批\n1\n可用库存（库存查询）\n59.00\n待检库存（库存查询）\n0.00\n\n库存数量按库存搜索条件统计，不随单据筛选变化。\n\n明细和库存\n返回列表\n入库单\nXP-IN-MVU9CU\n采购合同\nPC-HR36RU\n供应商\nQA261112 测试供应商\n入库模式\n正式入库\n单据状态\n已审批\n入库日期\n2026-11-12\n库位\nQA261112 测试仓库 / QA261112-A01\n入库明细\n1 条\n商品\t规格\t数量\t库存状态\nQA261112-P01 QA261112 验收测试围巾\t180×70cm / 含中文与符号\t100 pcs\t可用\n库存搜索\n查库存\n库存余额\n1 条\n商品\t库位\t可用\t待检\t锁定\nQA261112-P01 QA261112 验收测试围巾\tQA261112 测试仓库 / QA261112-A01\t59 pcs\t0 pcs\t0 pcs\n库存流水\n1 条\n日期\t方向\t商品\t数量\t来源\n2026-11-12\t入库 / 可用\tQA261112-P01 QA261112 验收测试围巾\t100 pcs\tXP-IN-MVU9CU",
+          "buttons": [
+            [
+              "72",
+              false
+            ],
+            [
+              "系统设置",
+              false
+            ],
+            [
+              "返回列表",
+              false
+            ],
+            [
+              "查库存",
+              false
+            ]
+          ],
+          "tables": []
+        },
+        "field": "",
+        "bodyShot": "screenshots/balance-search-3-1440.png",
+        "top": {
+          "route": "/warehouse/inbound-orders/5bf1413c-53e6-466a-805d-199a515a81aa",
+          "size": [
+            1440,
+            900
+          ],
+          "body": "业务模块\n\n入仓和库存确认\n72\n入库单\n1\n草稿\n0\n待审批\n0\n已审批\n1\n可用库存（库存查询）\n59.00\n待检库存（库存查询）\n0.00\n\n库存数量按库存搜索条件统计，不随单据筛选变化。\n\n明细和库存\n返回列表\n入库单\nXP-IN-MVU9CU\n采购合同\nPC-HR36RU\n供应商\nQA261112 测试供应商\n入库模式\n正式入库\n单据状态\n已审批\n入库日期\n2026-11-12\n库位\nQA261112 测试仓库 / QA261112-A01\n入库明细\n1 条\n商品\t规格\t数量\t库存状态\nQA261112-P01 QA261112 验收测试围巾\t180×70cm / 含中文与符号\t100 pcs\t可用\n库存搜索\n查库存\n库存余额\n1 条\n商品\t库位\t可用\t待检\t锁定\nQA261112-P01 QA261112 验收测试围巾\tQA261112 测试仓库 / QA261112-A01\t59 pcs\t0 pcs\t0 pcs\n库存流水\n1 条\n日期\t方向\t商品\t数量\t来源\n2026-11-12\t入库 / 可用\tQA261112-P01 QA261112 验收测试围巾\t100 pcs\tXP-IN-MVU9CU",
+          "buttons": [
+            [
+              "72",
+              false
+            ],
+            [
+              "系统设置",
+              false
+            ],
+            [
+              "返回列表",
+              false
+            ],
+            [
+              "查库存",
+              false
+            ]
+          ],
+          "tables": []
+        },
+        "topShot": "screenshots/balance-top-3-1440.png"
+      }
+    ],
+    "result": "实测",
+    "done": true
+  },
+  {
+    "route": "/warehouse/inbound-orders",
+    "id": "F02",
+    "view": [
+      1280,
+      720
+    ],
+    "build": "index-Qi5eNmuL.js",
+    "time": "2026-12-17T13:00:13.936Z",
+    "start": {
+      "route": "/warehouse/inbound-orders/5bf1413c-53e6-466a-805d-199a515a81aa",
+      "size": [
+        1280,
+        720
+      ],
+      "body": "业务模块\n\n入仓和库存确认\n72\n入库单\n1\n草稿\n0\n待审批\n0\n已审批\n1\n可用库存（库存查询）\n59.00\n待检库存（库存查询）\n0.00\n\n库存数量按库存搜索条件统计，不随单据筛选变化。\n\n明细和库存\n返回列表\n入库单\nXP-IN-MVU9CU\n采购合同\nPC-HR36RU\n供应商\nQA261112 测试供应商\n入库模式\n正式入库\n单据状态\n已审批\n入库日期\n2026-11-12\n库位\nQA261112 测试仓库 / QA261112-A01\n入库明细\n1 条\n商品\t规格\t数量\t库存状态\nQA261112-P01 QA261112 验收测试围巾\t180×70cm / 含中文与符号\t100 pcs\t可用\n库存搜索\n查库存\n库存余额\n1 条\n商品\t库位\t可用\t待检\t锁定\nQA261112-P01 QA261112 验收测试围巾\tQA261112 测试仓库 / QA261112-A01\t59 pcs\t0 pcs\t0 pcs\n库存流水\n1 条\n日期\t方向\t商品\t数量\t来源\n2026-11-12\t入库 / 可用\tQA261112-P01 QA261112 验收测试围巾\t100 pcs\tXP-IN-MVU9CU",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "返回列表",
+          false
+        ],
+        [
+          "查库存",
+          false
+        ]
+      ],
+      "tables": []
+    },
+    "startShot": "screenshots/balance-start-1280.png",
+    "steps": [
+      {
+        "term": "UIQA517-P-1440",
+        "display": {
+          "route": "/warehouse/inbound-orders/5bf1413c-53e6-466a-805d-199a515a81aa",
+          "size": [
+            1280,
+            720
+          ],
+          "body": "业务模块\n\n入仓和库存确认\n72\n入库单\n1\n草稿\n0\n待审批\n0\n已审批\n1\n可用库存（库存查询）\n0.00\n待检库存（库存查询）\n0.00\n\n库存数量按库存搜索条件统计，不随单据筛选变化。\n\n明细和库存\n返回列表\n入库单\nXP-IN-MVU9CU\n采购合同\nPC-HR36RU\n供应商\nQA261112 测试供应商\n入库模式\n正式入库\n单据状态\n已审批\n入库日期\n2026-11-12\n库位\nQA261112 测试仓库 / QA261112-A01\n入库明细\n1 条\n商品\t规格\t数量\t库存状态\nQA261112-P01 QA261112 验收测试围巾\t180×70cm / 含中文与符号\t100 pcs\t可用\n库存搜索\n查库存\n库存余额\n0 条\n商品\t库位\t可用\t待检\t锁定\n暂无库存余额\n库存流水\n0 条\n日期\t方向\t商品\t数量\t来源\n暂无库存流水",
+          "buttons": [
+            [
+              "72",
+              false
+            ],
+            [
+              "系统设置",
+              false
+            ],
+            [
+              "返回列表",
+              false
+            ],
+            [
+              "查库存",
+              false
+            ]
+          ],
+          "tables": []
+        },
+        "field": "UIQA517-P-1440",
+        "bodyShot": "screenshots/balance-search-0-1280.png",
+        "top": {
+          "route": "/warehouse/inbound-orders/5bf1413c-53e6-466a-805d-199a515a81aa",
+          "size": [
+            1280,
+            720
+          ],
+          "body": "业务模块\n\n入仓和库存确认\n72\n入库单\n1\n草稿\n0\n待审批\n0\n已审批\n1\n可用库存（库存查询）\n0.00\n待检库存（库存查询）\n0.00\n\n库存数量按库存搜索条件统计，不随单据筛选变化。\n\n明细和库存\n返回列表\n入库单\nXP-IN-MVU9CU\n采购合同\nPC-HR36RU\n供应商\nQA261112 测试供应商\n入库模式\n正式入库\n单据状态\n已审批\n入库日期\n2026-11-12\n库位\nQA261112 测试仓库 / QA261112-A01\n入库明细\n1 条\n商品\t规格\t数量\t库存状态\nQA261112-P01 QA261112 验收测试围巾\t180×70cm / 含中文与符号\t100 pcs\t可用\n库存搜索\n查库存\n库存余额\n0 条\n商品\t库位\t可用\t待检\t锁定\n暂无库存余额\n库存流水\n0 条\n日期\t方向\t商品\t数量\t来源\n暂无库存流水",
+          "buttons": [
+            [
+              "72",
+              false
+            ],
+            [
+              "系统设置",
+              false
+            ],
+            [
+              "返回列表",
+              false
+            ],
+            [
+              "查库存",
+              false
+            ]
+          ],
+          "tables": []
+        },
+        "topShot": "screenshots/balance-top-0-1280.png"
+      },
+      {
+        "term": "QA261112-P01",
+        "display": {
+          "route": "/warehouse/inbound-orders/5bf1413c-53e6-466a-805d-199a515a81aa",
+          "size": [
+            1280,
+            720
+          ],
+          "body": "业务模块\n\n入仓和库存确认\n72\n入库单\n1\n草稿\n0\n待审批\n0\n已审批\n1\n可用库存（库存查询）\n59.00\n待检库存（库存查询）\n0.00\n\n库存数量按库存搜索条件统计，不随单据筛选变化。\n\n明细和库存\n返回列表\n入库单\nXP-IN-MVU9CU\n采购合同\nPC-HR36RU\n供应商\nQA261112 测试供应商\n入库模式\n正式入库\n单据状态\n已审批\n入库日期\n2026-11-12\n库位\nQA261112 测试仓库 / QA261112-A01\n入库明细\n1 条\n商品\t规格\t数量\t库存状态\nQA261112-P01 QA261112 验收测试围巾\t180×70cm / 含中文与符号\t100 pcs\t可用\n库存搜索\n查库存\n库存余额\n1 条\n商品\t库位\t可用\t待检\t锁定\nQA261112-P01 QA261112 验收测试围巾\tQA261112 测试仓库 / QA261112-A01\t59 pcs\t0 pcs\t0 pcs\n库存流水\n1 条\n日期\t方向\t商品\t数量\t来源\n2026-11-12\t入库 / 可用\tQA261112-P01 QA261112 验收测试围巾\t100 pcs\tXP-IN-MVU9CU",
+          "buttons": [
+            [
+              "72",
+              false
+            ],
+            [
+              "系统设置",
+              false
+            ],
+            [
+              "返回列表",
+              false
+            ],
+            [
+              "查库存",
+              false
+            ]
+          ],
+          "tables": []
+        },
+        "field": "QA261112-P01",
+        "bodyShot": "screenshots/balance-search-1-1280.png",
+        "top": {
+          "route": "/warehouse/inbound-orders/5bf1413c-53e6-466a-805d-199a515a81aa",
+          "size": [
+            1280,
+            720
+          ],
+          "body": "业务模块\n\n入仓和库存确认\n72\n入库单\n1\n草稿\n0\n待审批\n0\n已审批\n1\n可用库存（库存查询）\n59.00\n待检库存（库存查询）\n0.00\n\n库存数量按库存搜索条件统计，不随单据筛选变化。\n\n明细和库存\n返回列表\n入库单\nXP-IN-MVU9CU\n采购合同\nPC-HR36RU\n供应商\nQA261112 测试供应商\n入库模式\n正式入库\n单据状态\n已审批\n入库日期\n2026-11-12\n库位\nQA261112 测试仓库 / QA261112-A01\n入库明细\n1 条\n商品\t规格\t数量\t库存状态\nQA261112-P01 QA261112 验收测试围巾\t180×70cm / 含中文与符号\t100 pcs\t可用\n库存搜索\n查库存\n库存余额\n1 条\n商品\t库位\t可用\t待检\t锁定\nQA261112-P01 QA261112 验收测试围巾\tQA261112 测试仓库 / QA261112-A01\t59 pcs\t0 pcs\t0 pcs\n库存流水\n1 条\n日期\t方向\t商品\t数量\t来源\n2026-11-12\t入库 / 可用\tQA261112-P01 QA261112 验收测试围巾\t100 pcs\tXP-IN-MVU9CU",
+          "buttons": [
+            [
+              "72",
+              false
+            ],
+            [
+              "系统设置",
+              false
+            ],
+            [
+              "返回列表",
+              false
+            ],
+            [
+              "查库存",
+              false
+            ]
+          ],
+          "tables": []
+        },
+        "topShot": "screenshots/balance-top-1-1280.png"
+      },
+      {
+        "term": "UIQA527-UNKNOWN",
+        "display": {
+          "route": "/warehouse/inbound-orders/5bf1413c-53e6-466a-805d-199a515a81aa",
+          "size": [
+            1280,
+            720
+          ],
+          "body": "业务模块\n\n入仓和库存确认\n72\n入库单\n1\n草稿\n0\n待审批\n0\n已审批\n1\n可用库存（库存查询）\n0.00\n待检库存（库存查询）\n0.00\n\n库存数量按库存搜索条件统计，不随单据筛选变化。\n\n明细和库存\n返回列表\n入库单\nXP-IN-MVU9CU\n采购合同\nPC-HR36RU\n供应商\nQA261112 测试供应商\n入库模式\n正式入库\n单据状态\n已审批\n入库日期\n2026-11-12\n库位\nQA261112 测试仓库 / QA261112-A01\n入库明细\n1 条\n商品\t规格\t数量\t库存状态\nQA261112-P01 QA261112 验收测试围巾\t180×70cm / 含中文与符号\t100 pcs\t可用\n库存搜索\n查库存\n库存余额\n0 条\n商品\t库位\t可用\t待检\t锁定\n暂无库存余额\n库存流水\n0 条\n日期\t方向\t商品\t数量\t来源\n暂无库存流水",
+          "buttons": [
+            [
+              "72",
+              false
+            ],
+            [
+              "系统设置",
+              false
+            ],
+            [
+              "返回列表",
+              false
+            ],
+            [
+              "查库存",
+              false
+            ]
+          ],
+          "tables": []
+        },
+        "field": "UIQA527-UNKNOWN",
+        "bodyShot": "screenshots/balance-search-2-1280.png",
+        "top": {
+          "route": "/warehouse/inbound-orders/5bf1413c-53e6-466a-805d-199a515a81aa",
+          "size": [
+            1280,
+            720
+          ],
+          "body": "业务模块\n\n入仓和库存确认\n72\n入库单\n1\n草稿\n0\n待审批\n0\n已审批\n1\n可用库存（库存查询）\n0.00\n待检库存（库存查询）\n0.00\n\n库存数量按库存搜索条件统计，不随单据筛选变化。\n\n明细和库存\n返回列表\n入库单\nXP-IN-MVU9CU\n采购合同\nPC-HR36RU\n供应商\nQA261112 测试供应商\n入库模式\n正式入库\n单据状态\n已审批\n入库日期\n2026-11-12\n库位\nQA261112 测试仓库 / QA261112-A01\n入库明细\n1 条\n商品\t规格\t数量\t库存状态\nQA261112-P01 QA261112 验收测试围巾\t180×70cm / 含中文与符号\t100 pcs\t可用\n库存搜索\n查库存\n库存余额\n0 条\n商品\t库位\t可用\t待检\t锁定\n暂无库存余额\n库存流水\n0 条\n日期\t方向\t商品\t数量\t来源\n暂无库存流水",
+          "buttons": [
+            [
+              "72",
+              false
+            ],
+            [
+              "系统设置",
+              false
+            ],
+            [
+              "返回列表",
+              false
+            ],
+            [
+              "查库存",
+              false
+            ]
+          ],
+          "tables": []
+        },
+        "topShot": "screenshots/balance-top-2-1280.png"
+      },
+      {
+        "term": "",
+        "display": {
+          "route": "/warehouse/inbound-orders/5bf1413c-53e6-466a-805d-199a515a81aa",
+          "size": [
+            1280,
+            720
+          ],
+          "body": "业务模块\n\n入仓和库存确认\n72\n入库单\n1\n草稿\n0\n待审批\n0\n已审批\n1\n可用库存（库存查询）\n59.00\n待检库存（库存查询）\n0.00\n\n库存数量按库存搜索条件统计，不随单据筛选变化。\n\n明细和库存\n返回列表\n入库单\nXP-IN-MVU9CU\n采购合同\nPC-HR36RU\n供应商\nQA261112 测试供应商\n入库模式\n正式入库\n单据状态\n已审批\n入库日期\n2026-11-12\n库位\nQA261112 测试仓库 / QA261112-A01\n入库明细\n1 条\n商品\t规格\t数量\t库存状态\nQA261112-P01 QA261112 验收测试围巾\t180×70cm / 含中文与符号\t100 pcs\t可用\n库存搜索\n查库存\n库存余额\n1 条\n商品\t库位\t可用\t待检\t锁定\nQA261112-P01 QA261112 验收测试围巾\tQA261112 测试仓库 / QA261112-A01\t59 pcs\t0 pcs\t0 pcs\n库存流水\n1 条\n日期\t方向\t商品\t数量\t来源\n2026-11-12\t入库 / 可用\tQA261112-P01 QA261112 验收测试围巾\t100 pcs\tXP-IN-MVU9CU",
+          "buttons": [
+            [
+              "72",
+              false
+            ],
+            [
+              "系统设置",
+              false
+            ],
+            [
+              "返回列表",
+              false
+            ],
+            [
+              "查库存",
+              false
+            ]
+          ],
+          "tables": []
+        },
+        "field": "",
+        "bodyShot": "screenshots/balance-search-3-1280.png",
+        "top": {
+          "route": "/warehouse/inbound-orders/5bf1413c-53e6-466a-805d-199a515a81aa",
+          "size": [
+            1280,
+            720
+          ],
+          "body": "业务模块\n\n入仓和库存确认\n72\n入库单\n1\n草稿\n0\n待审批\n0\n已审批\n1\n可用库存（库存查询）\n59.00\n待检库存（库存查询）\n0.00\n\n库存数量按库存搜索条件统计，不随单据筛选变化。\n\n明细和库存\n返回列表\n入库单\nXP-IN-MVU9CU\n采购合同\nPC-HR36RU\n供应商\nQA261112 测试供应商\n入库模式\n正式入库\n单据状态\n已审批\n入库日期\n2026-11-12\n库位\nQA261112 测试仓库 / QA261112-A01\n入库明细\n1 条\n商品\t规格\t数量\t库存状态\nQA261112-P01 QA261112 验收测试围巾\t180×70cm / 含中文与符号\t100 pcs\t可用\n库存搜索\n查库存\n库存余额\n1 条\n商品\t库位\t可用\t待检\t锁定\nQA261112-P01 QA261112 验收测试围巾\tQA261112 测试仓库 / QA261112-A01\t59 pcs\t0 pcs\t0 pcs\n库存流水\n1 条\n日期\t方向\t商品\t数量\t来源\n2026-11-12\t入库 / 可用\tQA261112-P01 QA261112 验收测试围巾\t100 pcs\tXP-IN-MVU9CU",
+          "buttons": [
+            [
+              "72",
+              false
+            ],
+            [
+              "系统设置",
+              false
+            ],
+            [
+              "返回列表",
+              false
+            ],
+            [
+              "查库存",
+              false
+            ]
+          ],
+          "tables": []
+        },
+        "topShot": "screenshots/balance-top-3-1280.png"
+      }
+    ],
+    "result": "实测",
+    "done": true
+  },
+  {
+    "route": "/warehouse/inbound-orders",
+    "id": "F02",
+    "view": [
+      390,
+      844
+    ],
+    "build": "index-Qi5eNmuL.js",
+    "time": "2026-12-17T13:00:27.285Z",
+    "start": {
+      "route": "/warehouse/inbound-orders/5bf1413c-53e6-466a-805d-199a515a81aa",
+      "size": [
+        390,
+        844
+      ],
+      "body": "业务模块\n\n入仓和库存确认\n72\n入库单\n1\n草稿\n0\n待审批\n0\n已审批\n1\n可用库存（库存查询）\n59.00\n待检库存（库存查询）\n0.00\n\n库存数量按库存搜索条件统计，不随单据筛选变化。\n\n明细和库存\n返回列表\n入库单\nXP-IN-MVU9CU\n采购合同\nPC-HR36RU\n供应商\nQA261112 测试供应商\n入库模式\n正式入库\n单据状态\n已审批\n入库日期\n2026-11-12\n库位\nQA261112 测试仓库 / QA261112-A01\n入库明细\n1 条\n商品\t规格\t数量\t库存状态\nQA261112-P01 QA261112 验收测试围巾\t180×70cm / 含中文与符号\t100 pcs\t可用\n库存搜索\n查库存\n库存余额\n1 条\n商品\t库位\t可用\t待检\t锁定\nQA261112-P01 QA261112 验收测试围巾\tQA261112 测试仓库 / QA261112-A01\t59 pcs\t0 pcs\t0 pcs\n库存流水\n1 条\n日期\t方向\t商品\t数量\t来源\n2026-11-12\t入库 / 可用\tQA261112-P01 QA261112 验收测试围巾\t100 pcs\tXP-IN-MVU9CU",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "返回列表",
+          false
+        ],
+        [
+          "查库存",
+          false
+        ]
+      ],
+      "tables": []
+    },
+    "startShot": "screenshots/balance-start-390.png",
+    "steps": [
+      {
+        "term": "UIQA517-P-1440",
+        "display": {
+          "route": "/warehouse/inbound-orders/5bf1413c-53e6-466a-805d-199a515a81aa",
+          "size": [
+            390,
+            844
+          ],
+          "body": "业务模块\n\n入仓和库存确认\n72\n入库单\n1\n草稿\n0\n待审批\n0\n已审批\n1\n可用库存（库存查询）\n0.00\n待检库存（库存查询）\n0.00\n\n库存数量按库存搜索条件统计，不随单据筛选变化。\n\n明细和库存\n返回列表\n入库单\nXP-IN-MVU9CU\n采购合同\nPC-HR36RU\n供应商\nQA261112 测试供应商\n入库模式\n正式入库\n单据状态\n已审批\n入库日期\n2026-11-12\n库位\nQA261112 测试仓库 / QA261112-A01\n入库明细\n1 条\n商品\t规格\t数量\t库存状态\nQA261112-P01 QA261112 验收测试围巾\t180×70cm / 含中文与符号\t100 pcs\t可用\n库存搜索\n查库存\n库存余额\n0 条\n商品\t库位\t可用\t待检\t锁定\n暂无库存余额\n库存流水\n0 条\n日期\t方向\t商品\t数量\t来源\n暂无库存流水",
+          "buttons": [
+            [
+              "72",
+              false
+            ],
+            [
+              "系统设置",
+              false
+            ],
+            [
+              "返回列表",
+              false
+            ],
+            [
+              "查库存",
+              false
+            ]
+          ],
+          "tables": []
+        },
+        "field": "UIQA517-P-1440",
+        "bodyShot": "screenshots/balance-search-0-390.png",
+        "top": {
+          "route": "/warehouse/inbound-orders/5bf1413c-53e6-466a-805d-199a515a81aa",
+          "size": [
+            390,
+            844
+          ],
+          "body": "业务模块\n\n入仓和库存确认\n72\n入库单\n1\n草稿\n0\n待审批\n0\n已审批\n1\n可用库存（库存查询）\n0.00\n待检库存（库存查询）\n0.00\n\n库存数量按库存搜索条件统计，不随单据筛选变化。\n\n明细和库存\n返回列表\n入库单\nXP-IN-MVU9CU\n采购合同\nPC-HR36RU\n供应商\nQA261112 测试供应商\n入库模式\n正式入库\n单据状态\n已审批\n入库日期\n2026-11-12\n库位\nQA261112 测试仓库 / QA261112-A01\n入库明细\n1 条\n商品\t规格\t数量\t库存状态\nQA261112-P01 QA261112 验收测试围巾\t180×70cm / 含中文与符号\t100 pcs\t可用\n库存搜索\n查库存\n库存余额\n0 条\n商品\t库位\t可用\t待检\t锁定\n暂无库存余额\n库存流水\n0 条\n日期\t方向\t商品\t数量\t来源\n暂无库存流水",
+          "buttons": [
+            [
+              "72",
+              false
+            ],
+            [
+              "系统设置",
+              false
+            ],
+            [
+              "返回列表",
+              false
+            ],
+            [
+              "查库存",
+              false
+            ]
+          ],
+          "tables": []
+        },
+        "topShot": "screenshots/balance-top-0-390.png"
+      },
+      {
+        "term": "QA261112-P01",
+        "display": {
+          "route": "/warehouse/inbound-orders/5bf1413c-53e6-466a-805d-199a515a81aa",
+          "size": [
+            390,
+            844
+          ],
+          "body": "业务模块\n\n入仓和库存确认\n72\n入库单\n1\n草稿\n0\n待审批\n0\n已审批\n1\n可用库存（库存查询）\n59.00\n待检库存（库存查询）\n0.00\n\n库存数量按库存搜索条件统计，不随单据筛选变化。\n\n明细和库存\n返回列表\n入库单\nXP-IN-MVU9CU\n采购合同\nPC-HR36RU\n供应商\nQA261112 测试供应商\n入库模式\n正式入库\n单据状态\n已审批\n入库日期\n2026-11-12\n库位\nQA261112 测试仓库 / QA261112-A01\n入库明细\n1 条\n商品\t规格\t数量\t库存状态\nQA261112-P01 QA261112 验收测试围巾\t180×70cm / 含中文与符号\t100 pcs\t可用\n库存搜索\n查库存\n库存余额\n1 条\n商品\t库位\t可用\t待检\t锁定\nQA261112-P01 QA261112 验收测试围巾\tQA261112 测试仓库 / QA261112-A01\t59 pcs\t0 pcs\t0 pcs\n库存流水\n1 条\n日期\t方向\t商品\t数量\t来源\n2026-11-12\t入库 / 可用\tQA261112-P01 QA261112 验收测试围巾\t100 pcs\tXP-IN-MVU9CU",
+          "buttons": [
+            [
+              "72",
+              false
+            ],
+            [
+              "系统设置",
+              false
+            ],
+            [
+              "返回列表",
+              false
+            ],
+            [
+              "查库存",
+              false
+            ]
+          ],
+          "tables": []
+        },
+        "field": "QA261112-P01",
+        "bodyShot": "screenshots/balance-search-1-390.png",
+        "top": {
+          "route": "/warehouse/inbound-orders/5bf1413c-53e6-466a-805d-199a515a81aa",
+          "size": [
+            390,
+            844
+          ],
+          "body": "业务模块\n\n入仓和库存确认\n72\n入库单\n1\n草稿\n0\n待审批\n0\n已审批\n1\n可用库存（库存查询）\n59.00\n待检库存（库存查询）\n0.00\n\n库存数量按库存搜索条件统计，不随单据筛选变化。\n\n明细和库存\n返回列表\n入库单\nXP-IN-MVU9CU\n采购合同\nPC-HR36RU\n供应商\nQA261112 测试供应商\n入库模式\n正式入库\n单据状态\n已审批\n入库日期\n2026-11-12\n库位\nQA261112 测试仓库 / QA261112-A01\n入库明细\n1 条\n商品\t规格\t数量\t库存状态\nQA261112-P01 QA261112 验收测试围巾\t180×70cm / 含中文与符号\t100 pcs\t可用\n库存搜索\n查库存\n库存余额\n1 条\n商品\t库位\t可用\t待检\t锁定\nQA261112-P01 QA261112 验收测试围巾\tQA261112 测试仓库 / QA261112-A01\t59 pcs\t0 pcs\t0 pcs\n库存流水\n1 条\n日期\t方向\t商品\t数量\t来源\n2026-11-12\t入库 / 可用\tQA261112-P01 QA261112 验收测试围巾\t100 pcs\tXP-IN-MVU9CU",
+          "buttons": [
+            [
+              "72",
+              false
+            ],
+            [
+              "系统设置",
+              false
+            ],
+            [
+              "返回列表",
+              false
+            ],
+            [
+              "查库存",
+              false
+            ]
+          ],
+          "tables": []
+        },
+        "topShot": "screenshots/balance-top-1-390.png"
+      },
+      {
+        "term": "UIQA527-UNKNOWN",
+        "display": {
+          "route": "/warehouse/inbound-orders/5bf1413c-53e6-466a-805d-199a515a81aa",
+          "size": [
+            390,
+            844
+          ],
+          "body": "业务模块\n\n入仓和库存确认\n72\n入库单\n1\n草稿\n0\n待审批\n0\n已审批\n1\n可用库存（库存查询）\n0.00\n待检库存（库存查询）\n0.00\n\n库存数量按库存搜索条件统计，不随单据筛选变化。\n\n明细和库存\n返回列表\n入库单\nXP-IN-MVU9CU\n采购合同\nPC-HR36RU\n供应商\nQA261112 测试供应商\n入库模式\n正式入库\n单据状态\n已审批\n入库日期\n2026-11-12\n库位\nQA261112 测试仓库 / QA261112-A01\n入库明细\n1 条\n商品\t规格\t数量\t库存状态\nQA261112-P01 QA261112 验收测试围巾\t180×70cm / 含中文与符号\t100 pcs\t可用\n库存搜索\n查库存\n库存余额\n0 条\n商品\t库位\t可用\t待检\t锁定\n暂无库存余额\n库存流水\n0 条\n日期\t方向\t商品\t数量\t来源\n暂无库存流水",
+          "buttons": [
+            [
+              "72",
+              false
+            ],
+            [
+              "系统设置",
+              false
+            ],
+            [
+              "返回列表",
+              false
+            ],
+            [
+              "查库存",
+              false
+            ]
+          ],
+          "tables": []
+        },
+        "field": "UIQA527-UNKNOWN",
+        "bodyShot": "screenshots/balance-search-2-390.png",
+        "top": {
+          "route": "/warehouse/inbound-orders/5bf1413c-53e6-466a-805d-199a515a81aa",
+          "size": [
+            390,
+            844
+          ],
+          "body": "业务模块\n\n入仓和库存确认\n72\n入库单\n1\n草稿\n0\n待审批\n0\n已审批\n1\n可用库存（库存查询）\n0.00\n待检库存（库存查询）\n0.00\n\n库存数量按库存搜索条件统计，不随单据筛选变化。\n\n明细和库存\n返回列表\n入库单\nXP-IN-MVU9CU\n采购合同\nPC-HR36RU\n供应商\nQA261112 测试供应商\n入库模式\n正式入库\n单据状态\n已审批\n入库日期\n2026-11-12\n库位\nQA261112 测试仓库 / QA261112-A01\n入库明细\n1 条\n商品\t规格\t数量\t库存状态\nQA261112-P01 QA261112 验收测试围巾\t180×70cm / 含中文与符号\t100 pcs\t可用\n库存搜索\n查库存\n库存余额\n0 条\n商品\t库位\t可用\t待检\t锁定\n暂无库存余额\n库存流水\n0 条\n日期\t方向\t商品\t数量\t来源\n暂无库存流水",
+          "buttons": [
+            [
+              "72",
+              false
+            ],
+            [
+              "系统设置",
+              false
+            ],
+            [
+              "返回列表",
+              false
+            ],
+            [
+              "查库存",
+              false
+            ]
+          ],
+          "tables": []
+        },
+        "topShot": "screenshots/balance-top-2-390.png"
+      },
+      {
+        "term": "",
+        "display": {
+          "route": "/warehouse/inbound-orders/5bf1413c-53e6-466a-805d-199a515a81aa",
+          "size": [
+            390,
+            844
+          ],
+          "body": "业务模块\n\n入仓和库存确认\n72\n入库单\n1\n草稿\n0\n待审批\n0\n已审批\n1\n可用库存（库存查询）\n59.00\n待检库存（库存查询）\n0.00\n\n库存数量按库存搜索条件统计，不随单据筛选变化。\n\n明细和库存\n返回列表\n入库单\nXP-IN-MVU9CU\n采购合同\nPC-HR36RU\n供应商\nQA261112 测试供应商\n入库模式\n正式入库\n单据状态\n已审批\n入库日期\n2026-11-12\n库位\nQA261112 测试仓库 / QA261112-A01\n入库明细\n1 条\n商品\t规格\t数量\t库存状态\nQA261112-P01 QA261112 验收测试围巾\t180×70cm / 含中文与符号\t100 pcs\t可用\n库存搜索\n查库存\n库存余额\n1 条\n商品\t库位\t可用\t待检\t锁定\nQA261112-P01 QA261112 验收测试围巾\tQA261112 测试仓库 / QA261112-A01\t59 pcs\t0 pcs\t0 pcs\n库存流水\n1 条\n日期\t方向\t商品\t数量\t来源\n2026-11-12\t入库 / 可用\tQA261112-P01 QA261112 验收测试围巾\t100 pcs\tXP-IN-MVU9CU",
+          "buttons": [
+            [
+              "72",
+              false
+            ],
+            [
+              "系统设置",
+              false
+            ],
+            [
+              "返回列表",
+              false
+            ],
+            [
+              "查库存",
+              false
+            ]
+          ],
+          "tables": []
+        },
+        "field": "",
+        "bodyShot": "screenshots/balance-search-3-390.png",
+        "top": {
+          "route": "/warehouse/inbound-orders/5bf1413c-53e6-466a-805d-199a515a81aa",
+          "size": [
+            390,
+            844
+          ],
+          "body": "业务模块\n\n入仓和库存确认\n72\n入库单\n1\n草稿\n0\n待审批\n0\n已审批\n1\n可用库存（库存查询）\n59.00\n待检库存（库存查询）\n0.00\n\n库存数量按库存搜索条件统计，不随单据筛选变化。\n\n明细和库存\n返回列表\n入库单\nXP-IN-MVU9CU\n采购合同\nPC-HR36RU\n供应商\nQA261112 测试供应商\n入库模式\n正式入库\n单据状态\n已审批\n入库日期\n2026-11-12\n库位\nQA261112 测试仓库 / QA261112-A01\n入库明细\n1 条\n商品\t规格\t数量\t库存状态\nQA261112-P01 QA261112 验收测试围巾\t180×70cm / 含中文与符号\t100 pcs\t可用\n库存搜索\n查库存\n库存余额\n1 条\n商品\t库位\t可用\t待检\t锁定\nQA261112-P01 QA261112 验收测试围巾\tQA261112 测试仓库 / QA261112-A01\t59 pcs\t0 pcs\t0 pcs\n库存流水\n1 条\n日期\t方向\t商品\t数量\t来源\n2026-11-12\t入库 / 可用\tQA261112-P01 QA261112 验收测试围巾\t100 pcs\tXP-IN-MVU9CU",
+          "buttons": [
+            [
+              "72",
+              false
+            ],
+            [
+              "系统设置",
+              false
+            ],
+            [
+              "返回列表",
+              false
+            ],
+            [
+              "查库存",
+              false
+            ]
+          ],
+          "tables": []
+        },
+        "topShot": "screenshots/balance-top-3-390.png"
+      }
+    ],
+    "result": "实测",
+    "done": true
+  }
+]

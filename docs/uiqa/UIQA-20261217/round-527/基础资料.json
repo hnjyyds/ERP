@@ -1,0 +1,1958 @@
+[
+  {
+    "route": "/masterdata/products",
+    "id": "F04",
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-Aek4smUD.js",
+    "time": "2026-12-17T12:29:04.029Z",
+    "code": "UIQA-20261117-05-P02",
+    "match": {
+      "route": "/masterdata/products?status=inactive",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n商品资料\n72\n商品\n1\n配件明细\n0\n有图商品\n0 件\n商品资料\n搜索\n状态\n停用\n新增商品\n导入\n导出\n\t编号\t中文名称\t英文名称\t海关编码\t单位\t状态\t配件\t入口\n\n\t\n编号\n\t\n中文名称\n\t\n英文名称\n\t\n海关编码\n\t\n单位\n\t\n状态\n\t\n配件\n\t\n入口\n\n\n\tUIQA-20261117-05-P02\tUIQA分页验收商品02\tUIQA Paging Test Product 02\t0000000000\tpcs\t停用\t0\t\n查看详情\n共 1 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询商品",
+          false
+        ],
+        [
+          "新增商品",
+          false
+        ],
+        [
+          "导入",
+          false
+        ],
+        [
+          "导出",
+          false
+        ],
+        [
+          "设置列视图",
+          false
+        ],
+        [
+          "UIQA-20261117-05-P02",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "",
+            "编号",
+            "中文名称",
+            "英文名称",
+            "海关编码",
+            "单位",
+            "状态",
+            "配件",
+            "入口"
+          ],
+          "rows": [
+            "UIQA-20261117-05-P02 UIQA分页验收商品02 UIQA Paging Test Product 02 0000000000 pcs 停用 0 查看详情"
+          ],
+          "pager": "共 1 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "matchShot": "screenshots/check-state-masterdata-products-1440.png",
+    "detail": {
+      "route": "/masterdata/products/2fded9d3-11cd-4bb7-a6b5-b25d9d77dbed?status=inactive",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n商品资料\n72\n商品明细\n返回列表\n编辑商品\n停用\n商品图片\n共 0 张\n暂无图片\n编号\nUIQA-20261117-05-P02\n中文名称\nUIQA分页验收商品02\n英文名称\nUIQA Paging Test Product 02\n规格/型号\nUIQA-SPEC-02 / UIQA-M02\n海关编码\n0000000000\n税率/退税率\n0% / 0%\n状态\n停用\n包装资料\nUIQA分页测试资料，不用于真实交易。\n追加配件\n配件名称\t单耗\t单位\t默认供应商\t采购拆分\t操作\n\n\n暂无数据\n\n相关客户与交易\n客户\t合同数\t累计数量\t累计金额\t最近合同\n暂无关联客户，出口合同生成后自动汇总\n业务记录\n来源\t单号\t日期\t往来方\t数量\t金额\t摘要\n暂无业务记录，报价/合同/出货/采购引用该商品后自动汇总",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "返回列表",
+          false
+        ],
+        [
+          "编辑商品",
+          false
+        ],
+        [
+          "停用",
+          false
+        ],
+        [
+          "追加配件",
+          false
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "配件名称",
+            "单耗",
+            "单位",
+            "默认供应商",
+            "采购拆分",
+            "操作"
+          ],
+          "rows": [],
+          "sorting": 0
+        },
+        {
+          "heads": [
+            "客户",
+            "合同数",
+            "累计数量",
+            "累计金额",
+            "最近合同"
+          ],
+          "rows": [],
+          "sorting": 0
+        },
+        {
+          "heads": [
+            "来源",
+            "单号",
+            "日期",
+            "往来方",
+            "数量",
+            "金额",
+            "摘要"
+          ],
+          "rows": [],
+          "sorting": 0
+        }
+      ]
+    },
+    "detailShot": "screenshots/check-item-masterdata-products-1440.png",
+    "end": {
+      "path": "/masterdata/products/2fded9d3-11cd-4bb7-a6b5-b25d9d77dbed?status=inactive",
+      "body": "业务模块\n\n商品资料\n72\n商品明细\n返回列表\n编辑商品\n停用\n商品图片\n共 0 张\n暂无图片\n编号\nUIQA-20261117-05-P02\n中文名称\nUIQA分页验收商品02\n英文名称\nUIQA Paging Test Product 02\n规格/型号\nUIQA-SPEC-02 / UIQA-M02\n海关编码\n0000000000\n税率/退税率\n0% / 0%\n状态\n停用\n包装资料\nUIQA分页测试资料，不用于真实交易。\n追加配件\n配件名称\t单耗\t单位\t默认供应商\t采购拆分\t操作\n\n\n暂无数据\n\n相关客户与交易\n客户\t合同数\t累计数量\t累计金额\t最近合同\n暂无关联客户，出口合同生成后自动汇总\n业务记录\n来源\t单号\t日期\t往来方\t数量\t金额\t摘要\n暂无业务记录，报价/合同/出货/采购引用该商品后自动汇总",
+      "view": [
+        1440,
+        900
+      ],
+      "time": "Thu Dec 17 2026 20:29:08 GMT+0800 (中国标准时间)",
+      "utc": "2026-12-17T12:29:08.691Z",
+      "width": 1440,
+      "focus": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n商品资料\n供应商资料\n"
+    },
+    "endShot": "screenshots/check-extra-masterdata-products-1440.png",
+    "result": "实测",
+    "done": true
+  },
+  {
+    "route": "/masterdata/products",
+    "id": "F04",
+    "view": [
+      1280,
+      720
+    ],
+    "build": "index-Aek4smUD.js",
+    "time": "2026-12-17T12:29:08.760Z",
+    "code": "UIQA-20261117-05-P02",
+    "match": {
+      "route": "/masterdata/products?status=inactive",
+      "size": [
+        1280,
+        720
+      ],
+      "body": "业务模块\n\n商品资料\n72\n商品\n1\n配件明细\n0\n有图商品\n0 件\n商品资料\n搜索\n状态\n停用\n新增商品\n导入\n导出\n\t编号\t中文名称\t英文名称\t海关编码\t单位\t状态\t配件\t入口\n\n\t\n编号\n\t\n中文名称\n\t\n英文名称\n\t\n海关编码\n\t\n单位\n\t\n状态\n\t\n配件\n\t\n入口\n\n\n\tUIQA-20261117-05-P02\tUIQA分页验收商品02\tUIQA Paging Test Product 02\t0000000000\tpcs\t停用\t0\t\n查看详情\n共 1 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询商品",
+          false
+        ],
+        [
+          "新增商品",
+          false
+        ],
+        [
+          "导入",
+          false
+        ],
+        [
+          "导出",
+          false
+        ],
+        [
+          "设置列视图",
+          false
+        ],
+        [
+          "UIQA-20261117-05-P02",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "",
+            "编号",
+            "中文名称",
+            "英文名称",
+            "海关编码",
+            "单位",
+            "状态",
+            "配件",
+            "入口"
+          ],
+          "rows": [
+            "UIQA-20261117-05-P02 UIQA分页验收商品02 UIQA Paging Test Product 02 0000000000 pcs 停用 0 查看详情"
+          ],
+          "pager": "共 1 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "matchShot": "screenshots/check-state-masterdata-products-1280.png",
+    "detail": {
+      "route": "/masterdata/products/2fded9d3-11cd-4bb7-a6b5-b25d9d77dbed?status=inactive",
+      "size": [
+        1280,
+        720
+      ],
+      "body": "业务模块\n\n商品资料\n72\n商品明细\n返回列表\n编辑商品\n停用\n商品图片\n共 0 张\n暂无图片\n编号\nUIQA-20261117-05-P02\n中文名称\nUIQA分页验收商品02\n英文名称\nUIQA Paging Test Product 02\n规格/型号\nUIQA-SPEC-02 / UIQA-M02\n海关编码\n0000000000\n税率/退税率\n0% / 0%\n状态\n停用\n包装资料\nUIQA分页测试资料，不用于真实交易。\n追加配件\n配件名称\t单耗\t单位\t默认供应商\t采购拆分\t操作\n\n\n暂无数据\n\n相关客户与交易\n客户\t合同数\t累计数量\t累计金额\t最近合同\n暂无关联客户，出口合同生成后自动汇总\n业务记录\n来源\t单号\t日期\t往来方\t数量\t金额\t摘要\n暂无业务记录，报价/合同/出货/采购引用该商品后自动汇总",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "返回列表",
+          false
+        ],
+        [
+          "编辑商品",
+          false
+        ],
+        [
+          "停用",
+          false
+        ],
+        [
+          "追加配件",
+          false
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "配件名称",
+            "单耗",
+            "单位",
+            "默认供应商",
+            "采购拆分",
+            "操作"
+          ],
+          "rows": [],
+          "sorting": 0
+        },
+        {
+          "heads": [
+            "客户",
+            "合同数",
+            "累计数量",
+            "累计金额",
+            "最近合同"
+          ],
+          "rows": [],
+          "sorting": 0
+        },
+        {
+          "heads": [
+            "来源",
+            "单号",
+            "日期",
+            "往来方",
+            "数量",
+            "金额",
+            "摘要"
+          ],
+          "rows": [],
+          "sorting": 0
+        }
+      ]
+    },
+    "detailShot": "screenshots/check-item-masterdata-products-1280.png",
+    "end": {
+      "path": "/masterdata/products/2fded9d3-11cd-4bb7-a6b5-b25d9d77dbed?status=inactive",
+      "body": "业务模块\n\n商品资料\n72\n商品明细\n返回列表\n编辑商品\n停用\n商品图片\n共 0 张\n暂无图片\n编号\nUIQA-20261117-05-P02\n中文名称\nUIQA分页验收商品02\n英文名称\nUIQA Paging Test Product 02\n规格/型号\nUIQA-SPEC-02 / UIQA-M02\n海关编码\n0000000000\n税率/退税率\n0% / 0%\n状态\n停用\n包装资料\nUIQA分页测试资料，不用于真实交易。\n追加配件\n配件名称\t单耗\t单位\t默认供应商\t采购拆分\t操作\n\n\n暂无数据\n\n相关客户与交易\n客户\t合同数\t累计数量\t累计金额\t最近合同\n暂无关联客户，出口合同生成后自动汇总\n业务记录\n来源\t单号\t日期\t往来方\t数量\t金额\t摘要\n暂无业务记录，报价/合同/出货/采购引用该商品后自动汇总",
+      "view": [
+        1280,
+        720
+      ],
+      "time": "Thu Dec 17 2026 20:29:13 GMT+0800 (中国标准时间)",
+      "utc": "2026-12-17T12:29:13.489Z",
+      "width": 1280,
+      "focus": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n商品资料\n供应商资料\n"
+    },
+    "endShot": "screenshots/check-extra-masterdata-products-1280.png",
+    "result": "实测",
+    "done": true
+  },
+  {
+    "route": "/masterdata/products",
+    "id": "F04",
+    "view": [
+      390,
+      844
+    ],
+    "build": "index-Aek4smUD.js",
+    "time": "2026-12-17T12:29:13.558Z",
+    "code": "UIQA-20261117-05-P02",
+    "match": {
+      "route": "/masterdata/products?status=inactive",
+      "size": [
+        390,
+        844
+      ],
+      "body": "业务模块\n\n商品资料\n72\n商品\n1\n配件明细\n0\n有图商品\n0 件\n商品资料\n搜索\n状态\n停用\n新增商品\n导入\n导出\n\t编号\t中文名称\t英文名称\t海关编码\t单位\t状态\t配件\t入口\n\n\t\n编号\n\t\n中文名称\n\t\n英文名称\n\t\n海关编码\n\t\n单位\n\t\n状态\n\t\n配件\n\t\n入口\n\n\n\tUIQA-20261117-05-P02\tUIQA分页验收商品02\tUIQA Paging Test Product 02\t0000000000\tpcs\t停用\t0\t\n查看详情\n共 1 条\n1",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询商品",
+          false
+        ],
+        [
+          "新增商品",
+          false
+        ],
+        [
+          "导入",
+          false
+        ],
+        [
+          "导出",
+          false
+        ],
+        [
+          "设置列视图",
+          false
+        ],
+        [
+          "UIQA-20261117-05-P02",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "",
+            "编号",
+            "中文名称",
+            "英文名称",
+            "海关编码",
+            "单位",
+            "状态",
+            "配件",
+            "入口"
+          ],
+          "rows": [
+            "UIQA-20261117-05-P02 UIQA分页验收商品02 UIQA Paging Test Product 02 0000000000 pcs 停用 0 查看详情"
+          ],
+          "pager": "共 1 条\n1",
+          "sorting": 0
+        }
+      ]
+    },
+    "matchShot": "screenshots/check-state-masterdata-products-390.png",
+    "detail": {
+      "route": "/masterdata/products/2fded9d3-11cd-4bb7-a6b5-b25d9d77dbed?status=inactive",
+      "size": [
+        390,
+        844
+      ],
+      "body": "业务模块\n\n商品资料\n72\n商品明细\n返回列表\n编辑商品\n停用\n商品图片\n共 0 张\n暂无图片\n编号\nUIQA-20261117-05-P02\n中文名称\nUIQA分页验收商品02\n英文名称\nUIQA Paging Test Product 02\n规格/型号\nUIQA-SPEC-02 / UIQA-M02\n海关编码\n0000000000\n税率/退税率\n0% / 0%\n状态\n停用\n包装资料\nUIQA分页测试资料，不用于真实交易。\n追加配件\n配件名称\t单耗\t单位\t默认供应商\t采购拆分\t操作\n\n\n暂无数据\n\n相关客户与交易\n客户\t合同数\t累计数量\t累计金额\t最近合同\n暂无关联客户，出口合同生成后自动汇总\n业务记录\n来源\t单号\t日期\t往来方\t数量\t金额\t摘要\n暂无业务记录，报价/合同/出货/采购引用该商品后自动汇总",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "返回列表",
+          false
+        ],
+        [
+          "编辑商品",
+          false
+        ],
+        [
+          "停用",
+          false
+        ],
+        [
+          "追加配件",
+          false
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "配件名称",
+            "单耗",
+            "单位",
+            "默认供应商",
+            "采购拆分",
+            "操作"
+          ],
+          "rows": [],
+          "sorting": 0
+        },
+        {
+          "heads": [
+            "客户",
+            "合同数",
+            "累计数量",
+            "累计金额",
+            "最近合同"
+          ],
+          "rows": [],
+          "sorting": 0
+        },
+        {
+          "heads": [
+            "来源",
+            "单号",
+            "日期",
+            "往来方",
+            "数量",
+            "金额",
+            "摘要"
+          ],
+          "rows": [],
+          "sorting": 0
+        }
+      ]
+    },
+    "detailShot": "screenshots/check-item-masterdata-products-390.png",
+    "end": {
+      "path": "/masterdata/products/2fded9d3-11cd-4bb7-a6b5-b25d9d77dbed?status=inactive",
+      "body": "业务模块\n\n商品资料\n72\n商品明细\n返回列表\n编辑商品\n停用\n商品图片\n共 0 张\n暂无图片\n编号\nUIQA-20261117-05-P02\n中文名称\nUIQA分页验收商品02\n英文名称\nUIQA Paging Test Product 02\n规格/型号\nUIQA-SPEC-02 / UIQA-M02\n海关编码\n0000000000\n税率/退税率\n0% / 0%\n状态\n停用\n包装资料\nUIQA分页测试资料，不用于真实交易。\n追加配件\n配件名称\t单耗\t单位\t默认供应商\t采购拆分\t操作\n\n\n暂无数据\n\n相关客户与交易\n客户\t合同数\t累计数量\t累计金额\t最近合同\n暂无关联客户，出口合同生成后自动汇总\n业务记录\n来源\t单号\t日期\t往来方\t数量\t金额\t摘要\n暂无业务记录，报价/合同/出货/采购引用该商品后自动汇总",
+      "view": [
+        390,
+        844
+      ],
+      "time": "Thu Dec 17 2026 20:29:18 GMT+0800 (中国标准时间)",
+      "utc": "2026-12-17T12:29:18.253Z",
+      "width": 390,
+      "focus": "新裴贸易\n业务管理系统\n导航\n\n业务模块\n\n商品资料\n72\n商品明细\n返回列表\n"
+    },
+    "endShot": "screenshots/check-extra-masterdata-products-390.png",
+    "result": "实测",
+    "done": true
+  },
+  {
+    "route": "/masterdata/suppliers",
+    "id": "F04",
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-Aek4smUD.js",
+    "time": "2026-12-17T12:29:18.337Z",
+    "code": "UIQA-20261117-05-S01",
+    "match": {
+      "route": "/masterdata/suppliers?q=UIQA-20261117-05-S01",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n供应商资料\n72\n供应商\n1\n启用\n0\n联系人\n2\n有信用资料\n1\n供应商资料\n搜索\n新增供应商\n编号\t中文名称\t英文名称\t国家/地区\t联系人\t状态\t入口\n\n编号\n\t\n中文名称\n\t\n英文名称\n\t\n国家/地区\n\t\n联系人\n\t\n状态\n\t\n入口\n\nUIQA-20261117-05-S01\tUIQA全量验收停用供应商样本\tUIQA Inactive Supplier Test Record\tCN\tUIQA测试联系人\t停用\t\n查看详情\n共 1 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询供应商",
+          false
+        ],
+        [
+          "新增供应商",
+          false
+        ],
+        [
+          "高级筛选",
+          false
+        ],
+        [
+          "设置列视图",
+          false
+        ],
+        [
+          "UIQA-20261117-05-S01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "编号",
+            "中文名称",
+            "英文名称",
+            "国家/地区",
+            "联系人",
+            "状态",
+            "入口"
+          ],
+          "rows": [
+            "UIQA-20261117-05-S01 UIQA全量验收停用供应商样本 UIQA Inactive Supplier Test Record CN UIQA测试联系人 停用 查看详情"
+          ],
+          "pager": "共 1 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "matchShot": "screenshots/check-state-masterdata-suppliers-1440.png",
+    "detail": {
+      "route": "/masterdata/suppliers/3a96df3a-848e-41be-b08a-6460a458024d?returnTo=%2Fmasterdata%2Fsuppliers%3Fq%3DUIQA-20261117-05-S01",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n供应商资料\n72\n供应商\n21\n启用\n20\n联系人\n4\n有信用资料\n21\n供应商资料\n返回列表\n新增联系人\n编辑资料\n停用\nU\nUIQA-20261117-05-S01\nUIQA全量验收停用供应商样本\n\nUIQA Inactive Supplier Test Record\n\n停用\n国家/地区\nCN\n地址\nUIQA测试资料，非真实地址\n网站\n未维护\n信用等级\nA\n授信额度\n0.00 USD\n账期\n未维护\n风险备注\n无\n负责人\n系统管理员\n联系人\nUIQA测试联系人\n未填写职务\n\nuiqa-supplier@example.invalid\n\n未填写电话\n\n主要联系人\n编 辑\n删 除\nUIQA-20261117-05-S01 联系人二\nUIQA S01 职务已更新\n\nuiqa-s01-02@example.invalid\n\n00000000002\n\n编 辑\n删 除\n业务记录\n来源\t编号\t摘要\t金额\t时间\n\n\n暂无数据",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "返回列表",
+          false
+        ],
+        [
+          "新增联系人",
+          false
+        ],
+        [
+          "编辑资料",
+          false
+        ],
+        [
+          "停用",
+          false
+        ],
+        [
+          "编 辑",
+          false
+        ],
+        [
+          "删 除",
+          false
+        ],
+        [
+          "编 辑",
+          false
+        ],
+        [
+          "删 除",
+          false
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "来源",
+            "编号",
+            "摘要",
+            "金额",
+            "时间"
+          ],
+          "rows": [],
+          "sorting": 0
+        }
+      ]
+    },
+    "detailShot": "screenshots/check-item-masterdata-suppliers-1440.png",
+    "end": {
+      "path": "/masterdata/suppliers/3a96df3a-848e-41be-b08a-6460a458024d?returnTo=%2Fmasterdata%2Fsuppliers%3Fq%3DUIQA-20261117-05-S01",
+      "body": "业务模块\n\n供应商资料\n72\n供应商\n21\n启用\n20\n联系人\n4\n有信用资料\n21\n供应商资料\n返回列表\n新增联系人\n编辑资料\n停用\nU\nUIQA-20261117-05-S01\nUIQA全量验收停用供应商样本\n\nUIQA Inactive Supplier Test Record\n\n停用\n国家/地区\nCN\n地址\nUIQA测试资料，非真实地址\n网站\n未维护\n信用等级\nA\n授信额度\n0.00 USD\n账期\n未维护\n风险备注\n无\n负责人\n系统管理员\n联系人\nUIQA测试联系人\n未填写职务\n\nuiqa-supplier@example.invalid\n\n未填写电话\n\n主要联系人\n编 辑\n删 除\nUIQA-20261117-05-S01 联系人二\nUIQA S01 职务已更新\n\nuiqa-s01-02@example.invalid\n\n00000000002\n\n编 辑\n删 除\n业务记录\n来源\t编号\t摘要\t金额\t时间\n\n\n暂无数据",
+      "view": [
+        1440,
+        900
+      ],
+      "time": "Thu Dec 17 2026 20:29:21 GMT+0800 (中国标准时间)",
+      "utc": "2026-12-17T12:29:21.896Z",
+      "width": 1440,
+      "focus": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n商品资料\n供应商资料\n"
+    },
+    "endShot": "screenshots/check-extra-masterdata-suppliers-1440.png",
+    "result": "实测",
+    "done": true
+  },
+  {
+    "route": "/masterdata/suppliers",
+    "id": "F04",
+    "view": [
+      1280,
+      720
+    ],
+    "build": "index-Aek4smUD.js",
+    "time": "2026-12-17T12:29:21.961Z",
+    "code": "UIQA-20261117-05-S01",
+    "match": {
+      "route": "/masterdata/suppliers?q=UIQA-20261117-05-S01",
+      "size": [
+        1280,
+        720
+      ],
+      "body": "业务模块\n\n供应商资料\n72\n供应商\n1\n启用\n0\n联系人\n2\n有信用资料\n1\n供应商资料\n搜索\n新增供应商\n编号\t中文名称\t英文名称\t国家/地区\t联系人\t状态\t入口\n\n编号\n\t\n中文名称\n\t\n英文名称\n\t\n国家/地区\n\t\n联系人\n\t\n状态\n\t\n入口\n\nUIQA-20261117-05-S01\tUIQA全量验收停用供应商样本\tUIQA Inactive Supplier Test Record\tCN\tUIQA测试联系人\t停用\t\n查看详情\n共 1 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询供应商",
+          false
+        ],
+        [
+          "新增供应商",
+          false
+        ],
+        [
+          "高级筛选",
+          false
+        ],
+        [
+          "设置列视图",
+          false
+        ],
+        [
+          "UIQA-20261117-05-S01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "编号",
+            "中文名称",
+            "英文名称",
+            "国家/地区",
+            "联系人",
+            "状态",
+            "入口"
+          ],
+          "rows": [
+            "UIQA-20261117-05-S01 UIQA全量验收停用供应商样本 UIQA Inactive Supplier Test Record CN UIQA测试联系人 停用 查看详情"
+          ],
+          "pager": "共 1 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "matchShot": "screenshots/check-state-masterdata-suppliers-1280.png",
+    "detail": {
+      "route": "/masterdata/suppliers/3a96df3a-848e-41be-b08a-6460a458024d?returnTo=%2Fmasterdata%2Fsuppliers%3Fq%3DUIQA-20261117-05-S01",
+      "size": [
+        1280,
+        720
+      ],
+      "body": "业务模块\n\n供应商资料\n72\n供应商\n21\n启用\n20\n联系人\n4\n有信用资料\n21\n供应商资料\n返回列表\n新增联系人\n编辑资料\n停用\nU\nUIQA-20261117-05-S01\nUIQA全量验收停用供应商样本\n\nUIQA Inactive Supplier Test Record\n\n停用\n国家/地区\nCN\n地址\nUIQA测试资料，非真实地址\n网站\n未维护\n信用等级\nA\n授信额度\n0.00 USD\n账期\n未维护\n风险备注\n无\n负责人\n系统管理员\n联系人\nUIQA测试联系人\n未填写职务\n\nuiqa-supplier@example.invalid\n\n未填写电话\n\n主要联系人\n编 辑\n删 除\nUIQA-20261117-05-S01 联系人二\nUIQA S01 职务已更新\n\nuiqa-s01-02@example.invalid\n\n00000000002\n\n编 辑\n删 除\n业务记录\n来源\t编号\t摘要\t金额\t时间\n\n\n暂无数据",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "返回列表",
+          false
+        ],
+        [
+          "新增联系人",
+          false
+        ],
+        [
+          "编辑资料",
+          false
+        ],
+        [
+          "停用",
+          false
+        ],
+        [
+          "编 辑",
+          false
+        ],
+        [
+          "删 除",
+          false
+        ],
+        [
+          "编 辑",
+          false
+        ],
+        [
+          "删 除",
+          false
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "来源",
+            "编号",
+            "摘要",
+            "金额",
+            "时间"
+          ],
+          "rows": [],
+          "sorting": 0
+        }
+      ]
+    },
+    "detailShot": "screenshots/check-item-masterdata-suppliers-1280.png",
+    "end": {
+      "path": "/masterdata/suppliers/3a96df3a-848e-41be-b08a-6460a458024d?returnTo=%2Fmasterdata%2Fsuppliers%3Fq%3DUIQA-20261117-05-S01",
+      "body": "业务模块\n\n供应商资料\n72\n供应商\n21\n启用\n20\n联系人\n4\n有信用资料\n21\n供应商资料\n返回列表\n新增联系人\n编辑资料\n停用\nU\nUIQA-20261117-05-S01\nUIQA全量验收停用供应商样本\n\nUIQA Inactive Supplier Test Record\n\n停用\n国家/地区\nCN\n地址\nUIQA测试资料，非真实地址\n网站\n未维护\n信用等级\nA\n授信额度\n0.00 USD\n账期\n未维护\n风险备注\n无\n负责人\n系统管理员\n联系人\nUIQA测试联系人\n未填写职务\n\nuiqa-supplier@example.invalid\n\n未填写电话\n\n主要联系人\n编 辑\n删 除\nUIQA-20261117-05-S01 联系人二\nUIQA S01 职务已更新\n\nuiqa-s01-02@example.invalid\n\n00000000002\n\n编 辑\n删 除\n业务记录\n来源\t编号\t摘要\t金额\t时间\n\n\n暂无数据",
+      "view": [
+        1280,
+        720
+      ],
+      "time": "Thu Dec 17 2026 20:29:25 GMT+0800 (中国标准时间)",
+      "utc": "2026-12-17T12:29:25.621Z",
+      "width": 1280,
+      "focus": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n商品资料\n供应商资料\n"
+    },
+    "endShot": "screenshots/check-extra-masterdata-suppliers-1280.png",
+    "result": "实测",
+    "done": true
+  },
+  {
+    "route": "/masterdata/suppliers",
+    "id": "F04",
+    "view": [
+      390,
+      844
+    ],
+    "build": "index-Aek4smUD.js",
+    "time": "2026-12-17T12:29:25.688Z",
+    "code": "UIQA-20261117-05-S01",
+    "match": {
+      "route": "/masterdata/suppliers?q=UIQA-20261117-05-S01",
+      "size": [
+        390,
+        844
+      ],
+      "body": "业务模块\n\n供应商资料\n72\n供应商\n1\n启用\n0\n联系人\n2\n有信用资料\n1\n供应商资料\n搜索\n新增供应商\n编号\t中文名称\t英文名称\t国家/地区\t联系人\t状态\t入口\n\n编号\n\t\n中文名称\n\t\n英文名称\n\t\n国家/地区\n\t\n联系人\n\t\n状态\n\t\n入口\n\nUIQA-20261117-05-S01\tUIQA全量验收停用供应商样本\tUIQA Inactive Supplier Test Record\tCN\tUIQA测试联系人\t停用\t\n查看详情\n共 1 条\n1",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询供应商",
+          false
+        ],
+        [
+          "新增供应商",
+          false
+        ],
+        [
+          "高级筛选",
+          false
+        ],
+        [
+          "设置列视图",
+          false
+        ],
+        [
+          "UIQA-20261117-05-S01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "编号",
+            "中文名称",
+            "英文名称",
+            "国家/地区",
+            "联系人",
+            "状态",
+            "入口"
+          ],
+          "rows": [
+            "UIQA-20261117-05-S01 UIQA全量验收停用供应商样本 UIQA Inactive Supplier Test Record CN UIQA测试联系人 停用 查看详情"
+          ],
+          "pager": "共 1 条\n1",
+          "sorting": 0
+        }
+      ]
+    },
+    "matchShot": "screenshots/check-state-masterdata-suppliers-390.png",
+    "detail": {
+      "route": "/masterdata/suppliers/3a96df3a-848e-41be-b08a-6460a458024d?returnTo=%2Fmasterdata%2Fsuppliers%3Fq%3DUIQA-20261117-05-S01",
+      "size": [
+        390,
+        844
+      ],
+      "body": "业务模块\n\n供应商资料\n72\n供应商\n21\n启用\n20\n联系人\n4\n有信用资料\n21\n供应商资料\n返回列表\n新增联系人\n编辑资料\n停用\nU\nUIQA-20261117-05-S01\nUIQA全量验收停用供应商样本\n\nUIQA Inactive Supplier Test Record\n\n停用\n国家/地区\nCN\n地址\nUIQA测试资料，非真实地址\n网站\n未维护\n信用等级\nA\n授信额度\n0.00 USD\n账期\n未维护\n风险备注\n无\n负责人\n系统管理员\n联系人\nUIQA测试联系人\n未填写职务\n\nuiqa-supplier@example.invalid\n\n未填写电话\n\n主要联系人\n编 辑\n删 除\nUIQA-20261117-05-S01 联系人二\nUIQA S01 职务已更新\n\nuiqa-s01-02@example.invalid\n\n00000000002\n\n编 辑\n删 除\n业务记录\n来源\t编号\t摘要\t金额\t时间\n\n\n暂无数据",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "返回列表",
+          false
+        ],
+        [
+          "新增联系人",
+          false
+        ],
+        [
+          "编辑资料",
+          false
+        ],
+        [
+          "停用",
+          false
+        ],
+        [
+          "编 辑",
+          false
+        ],
+        [
+          "删 除",
+          false
+        ],
+        [
+          "编 辑",
+          false
+        ],
+        [
+          "删 除",
+          false
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "来源",
+            "编号",
+            "摘要",
+            "金额",
+            "时间"
+          ],
+          "rows": [],
+          "sorting": 0
+        }
+      ]
+    },
+    "detailShot": "screenshots/check-item-masterdata-suppliers-390.png",
+    "end": {
+      "path": "/masterdata/suppliers/3a96df3a-848e-41be-b08a-6460a458024d?returnTo=%2Fmasterdata%2Fsuppliers%3Fq%3DUIQA-20261117-05-S01",
+      "body": "业务模块\n\n供应商资料\n72\n供应商\n21\n启用\n20\n联系人\n4\n有信用资料\n21\n供应商资料\n返回列表\n新增联系人\n编辑资料\n停用\nU\nUIQA-20261117-05-S01\nUIQA全量验收停用供应商样本\n\nUIQA Inactive Supplier Test Record\n\n停用\n国家/地区\nCN\n地址\nUIQA测试资料，非真实地址\n网站\n未维护\n信用等级\nA\n授信额度\n0.00 USD\n账期\n未维护\n风险备注\n无\n负责人\n系统管理员\n联系人\nUIQA测试联系人\n未填写职务\n\nuiqa-supplier@example.invalid\n\n未填写电话\n\n主要联系人\n编 辑\n删 除\nUIQA-20261117-05-S01 联系人二\nUIQA S01 职务已更新\n\nuiqa-s01-02@example.invalid\n\n00000000002\n\n编 辑\n删 除\n业务记录\n来源\t编号\t摘要\t金额\t时间\n\n\n暂无数据",
+      "view": [
+        390,
+        844
+      ],
+      "time": "Thu Dec 17 2026 20:29:29 GMT+0800 (中国标准时间)",
+      "utc": "2026-12-17T12:29:29.359Z",
+      "width": 390,
+      "focus": "新裴贸易\n业务管理系统\n导航\n\n业务模块\n\n供应商资料\n72\n供应商\n21\n启用"
+    },
+    "endShot": "screenshots/check-extra-masterdata-suppliers-390.png",
+    "result": "实测",
+    "done": true
+  },
+  {
+    "route": "/masterdata/customers",
+    "id": "F04",
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-Aek4smUD.js",
+    "time": "2026-12-17T12:29:29.429Z",
+    "code": "UIQA-20261117-05-C01",
+    "match": {
+      "route": "/masterdata/customers?q=UIQA-20261117-05-C01",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n客户资料和订单要求\n72\n客户\n1\n启用\n0\n联系人\n2\n有信用资料\n1\n客户资料\n搜索\n新增客户\n编号\t中文名称\t英文名称\t国家/地区\t联系人\t状态\t入口\n\n编号\n\t\n中文名称\n\t\n英文名称\n\t\n国家/地区\n\t\n联系人\n\t\n状态\n\t\n入口\n\nUIQA-20261117-05-C01\tUIQA全量验收停用客户样本\tUIQA Inactive P03 Test Record\tCN\tUIQA测试联系人\t停用\t\n查看详情\n共 1 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询客户",
+          false
+        ],
+        [
+          "新增客户",
+          false
+        ],
+        [
+          "高级筛选",
+          false
+        ],
+        [
+          "设置列视图",
+          false
+        ],
+        [
+          "UIQA-20261117-05-C01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "编号",
+            "中文名称",
+            "英文名称",
+            "国家/地区",
+            "联系人",
+            "状态",
+            "入口"
+          ],
+          "rows": [
+            "UIQA-20261117-05-C01 UIQA全量验收停用客户样本 UIQA Inactive P03 Test Record CN UIQA测试联系人 停用 查看详情"
+          ],
+          "pager": "共 1 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "matchShot": "screenshots/check-state-masterdata-customers-1440.png",
+    "detail": {
+      "route": "/masterdata/customers/451c5b86-de27-4970-8219-5bdd0573e126?returnTo=%2Fmasterdata%2Fcustomers%3Fq%3DUIQA-20261117-05-C01",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n客户资料和订单要求\n72\n客户\n21\n启用\n20\n联系人\n4\n有信用资料\n21\n客户资料\n返回列表\n新增联系人\n编辑资料\n停用\nU\nUIQA-20261117-05-C01\nUIQA全量验收停用客户样本\n\nUIQA Inactive P03 Test Record\n\n停用\n国家/地区\nCN\n地址\nUIQA测试资料，非真实地址\n网站\n未维护\n信用等级\nA\n授信额度\n0.00 USD\n账期\n未维护\n风险备注\n无\n负责人\n系统管理员\n联系人\nUIQA测试联系人\n未填写职务\n\nuiqa-p03@example.invalid\n\n未填写电话\n\n主要联系人\n编 辑\n删 除\nUIQA-20261117-05-C01 联系人二\nUIQA C01 职务已更新\n\nuiqa-c01-02@example.invalid\n\n00000000002\n\n编 辑\n删 除\n业务记录\n来源\t编号\t摘要\t金额\t时间\n\n\n暂无数据",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "返回列表",
+          false
+        ],
+        [
+          "新增联系人",
+          false
+        ],
+        [
+          "编辑资料",
+          false
+        ],
+        [
+          "停用",
+          false
+        ],
+        [
+          "编 辑",
+          false
+        ],
+        [
+          "删 除",
+          false
+        ],
+        [
+          "编 辑",
+          false
+        ],
+        [
+          "删 除",
+          false
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "来源",
+            "编号",
+            "摘要",
+            "金额",
+            "时间"
+          ],
+          "rows": [],
+          "sorting": 0
+        }
+      ]
+    },
+    "detailShot": "screenshots/check-item-masterdata-customers-1440.png",
+    "end": {
+      "path": "/masterdata/customers/451c5b86-de27-4970-8219-5bdd0573e126?returnTo=%2Fmasterdata%2Fcustomers%3Fq%3DUIQA-20261117-05-C01",
+      "body": "业务模块\n\n客户资料和订单要求\n72\n客户\n21\n启用\n20\n联系人\n4\n有信用资料\n21\n客户资料\n返回列表\n新增联系人\n编辑资料\n停用\nU\nUIQA-20261117-05-C01\nUIQA全量验收停用客户样本\n\nUIQA Inactive P03 Test Record\n\n停用\n国家/地区\nCN\n地址\nUIQA测试资料，非真实地址\n网站\n未维护\n信用等级\nA\n授信额度\n0.00 USD\n账期\n未维护\n风险备注\n无\n负责人\n系统管理员\n联系人\nUIQA测试联系人\n未填写职务\n\nuiqa-p03@example.invalid\n\n未填写电话\n\n主要联系人\n编 辑\n删 除\nUIQA-20261117-05-C01 联系人二\nUIQA C01 职务已更新\n\nuiqa-c01-02@example.invalid\n\n00000000002\n\n编 辑\n删 除\n业务记录\n来源\t编号\t摘要\t金额\t时间\n\n\n暂无数据",
+      "view": [
+        1440,
+        900
+      ],
+      "time": "Thu Dec 17 2026 20:29:32 GMT+0800 (中国标准时间)",
+      "utc": "2026-12-17T12:29:32.985Z",
+      "width": 1440,
+      "focus": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n商品资料\n供应商资料\n"
+    },
+    "endShot": "screenshots/check-extra-masterdata-customers-1440.png",
+    "result": "实测",
+    "done": true
+  },
+  {
+    "route": "/masterdata/customers",
+    "id": "F04",
+    "view": [
+      1280,
+      720
+    ],
+    "build": "index-Aek4smUD.js",
+    "time": "2026-12-17T12:29:33.063Z",
+    "code": "UIQA-20261117-05-C01",
+    "match": {
+      "route": "/masterdata/customers?q=UIQA-20261117-05-C01",
+      "size": [
+        1280,
+        720
+      ],
+      "body": "业务模块\n\n客户资料和订单要求\n72\n客户\n1\n启用\n0\n联系人\n2\n有信用资料\n1\n客户资料\n搜索\n新增客户\n编号\t中文名称\t英文名称\t国家/地区\t联系人\t状态\t入口\n\n编号\n\t\n中文名称\n\t\n英文名称\n\t\n国家/地区\n\t\n联系人\n\t\n状态\n\t\n入口\n\nUIQA-20261117-05-C01\tUIQA全量验收停用客户样本\tUIQA Inactive P03 Test Record\tCN\tUIQA测试联系人\t停用\t\n查看详情\n共 1 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询客户",
+          false
+        ],
+        [
+          "新增客户",
+          false
+        ],
+        [
+          "高级筛选",
+          false
+        ],
+        [
+          "设置列视图",
+          false
+        ],
+        [
+          "UIQA-20261117-05-C01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "编号",
+            "中文名称",
+            "英文名称",
+            "国家/地区",
+            "联系人",
+            "状态",
+            "入口"
+          ],
+          "rows": [
+            "UIQA-20261117-05-C01 UIQA全量验收停用客户样本 UIQA Inactive P03 Test Record CN UIQA测试联系人 停用 查看详情"
+          ],
+          "pager": "共 1 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "matchShot": "screenshots/check-state-masterdata-customers-1280.png",
+    "detail": {
+      "route": "/masterdata/customers/451c5b86-de27-4970-8219-5bdd0573e126?returnTo=%2Fmasterdata%2Fcustomers%3Fq%3DUIQA-20261117-05-C01",
+      "size": [
+        1280,
+        720
+      ],
+      "body": "业务模块\n\n客户资料和订单要求\n72\n客户\n21\n启用\n20\n联系人\n4\n有信用资料\n21\n客户资料\n返回列表\n新增联系人\n编辑资料\n停用\nU\nUIQA-20261117-05-C01\nUIQA全量验收停用客户样本\n\nUIQA Inactive P03 Test Record\n\n停用\n国家/地区\nCN\n地址\nUIQA测试资料，非真实地址\n网站\n未维护\n信用等级\nA\n授信额度\n0.00 USD\n账期\n未维护\n风险备注\n无\n负责人\n系统管理员\n联系人\nUIQA测试联系人\n未填写职务\n\nuiqa-p03@example.invalid\n\n未填写电话\n\n主要联系人\n编 辑\n删 除\nUIQA-20261117-05-C01 联系人二\nUIQA C01 职务已更新\n\nuiqa-c01-02@example.invalid\n\n00000000002\n\n编 辑\n删 除\n业务记录\n来源\t编号\t摘要\t金额\t时间\n\n\n暂无数据",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "返回列表",
+          false
+        ],
+        [
+          "新增联系人",
+          false
+        ],
+        [
+          "编辑资料",
+          false
+        ],
+        [
+          "停用",
+          false
+        ],
+        [
+          "编 辑",
+          false
+        ],
+        [
+          "删 除",
+          false
+        ],
+        [
+          "编 辑",
+          false
+        ],
+        [
+          "删 除",
+          false
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "来源",
+            "编号",
+            "摘要",
+            "金额",
+            "时间"
+          ],
+          "rows": [],
+          "sorting": 0
+        }
+      ]
+    },
+    "detailShot": "screenshots/check-item-masterdata-customers-1280.png",
+    "end": {
+      "path": "/masterdata/customers/451c5b86-de27-4970-8219-5bdd0573e126?returnTo=%2Fmasterdata%2Fcustomers%3Fq%3DUIQA-20261117-05-C01",
+      "body": "业务模块\n\n客户资料和订单要求\n72\n客户\n21\n启用\n20\n联系人\n4\n有信用资料\n21\n客户资料\n返回列表\n新增联系人\n编辑资料\n停用\nU\nUIQA-20261117-05-C01\nUIQA全量验收停用客户样本\n\nUIQA Inactive P03 Test Record\n\n停用\n国家/地区\nCN\n地址\nUIQA测试资料，非真实地址\n网站\n未维护\n信用等级\nA\n授信额度\n0.00 USD\n账期\n未维护\n风险备注\n无\n负责人\n系统管理员\n联系人\nUIQA测试联系人\n未填写职务\n\nuiqa-p03@example.invalid\n\n未填写电话\n\n主要联系人\n编 辑\n删 除\nUIQA-20261117-05-C01 联系人二\nUIQA C01 职务已更新\n\nuiqa-c01-02@example.invalid\n\n00000000002\n\n编 辑\n删 除\n业务记录\n来源\t编号\t摘要\t金额\t时间\n\n\n暂无数据",
+      "view": [
+        1280,
+        720
+      ],
+      "time": "Thu Dec 17 2026 20:29:36 GMT+0800 (中国标准时间)",
+      "utc": "2026-12-17T12:29:36.710Z",
+      "width": 1280,
+      "focus": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n商品资料\n供应商资料\n"
+    },
+    "endShot": "screenshots/check-extra-masterdata-customers-1280.png",
+    "result": "实测",
+    "done": true
+  },
+  {
+    "route": "/masterdata/customers",
+    "id": "F04",
+    "view": [
+      390,
+      844
+    ],
+    "build": "index-Aek4smUD.js",
+    "time": "2026-12-17T12:29:36.776Z",
+    "code": "UIQA-20261117-05-C01",
+    "match": {
+      "route": "/masterdata/customers?q=UIQA-20261117-05-C01",
+      "size": [
+        390,
+        844
+      ],
+      "body": "业务模块\n\n客户资料和订单要求\n72\n客户\n1\n启用\n0\n联系人\n2\n有信用资料\n1\n客户资料\n搜索\n新增客户\n编号\t中文名称\t英文名称\t国家/地区\t联系人\t状态\t入口\n\n编号\n\t\n中文名称\n\t\n英文名称\n\t\n国家/地区\n\t\n联系人\n\t\n状态\n\t\n入口\n\nUIQA-20261117-05-C01\tUIQA全量验收停用客户样本\tUIQA Inactive P03 Test Record\tCN\tUIQA测试联系人\t停用\t\n查看详情\n共 1 条\n1",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询客户",
+          false
+        ],
+        [
+          "新增客户",
+          false
+        ],
+        [
+          "高级筛选",
+          false
+        ],
+        [
+          "设置列视图",
+          false
+        ],
+        [
+          "UIQA-20261117-05-C01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "编号",
+            "中文名称",
+            "英文名称",
+            "国家/地区",
+            "联系人",
+            "状态",
+            "入口"
+          ],
+          "rows": [
+            "UIQA-20261117-05-C01 UIQA全量验收停用客户样本 UIQA Inactive P03 Test Record CN UIQA测试联系人 停用 查看详情"
+          ],
+          "pager": "共 1 条\n1",
+          "sorting": 0
+        }
+      ]
+    },
+    "matchShot": "screenshots/check-state-masterdata-customers-390.png",
+    "detail": {
+      "route": "/masterdata/customers/451c5b86-de27-4970-8219-5bdd0573e126?returnTo=%2Fmasterdata%2Fcustomers%3Fq%3DUIQA-20261117-05-C01",
+      "size": [
+        390,
+        844
+      ],
+      "body": "业务模块\n\n客户资料和订单要求\n72\n客户\n21\n启用\n20\n联系人\n4\n有信用资料\n21\n客户资料\n返回列表\n新增联系人\n编辑资料\n停用\nU\nUIQA-20261117-05-C01\nUIQA全量验收停用客户样本\n\nUIQA Inactive P03 Test Record\n\n停用\n国家/地区\nCN\n地址\nUIQA测试资料，非真实地址\n网站\n未维护\n信用等级\nA\n授信额度\n0.00 USD\n账期\n未维护\n风险备注\n无\n负责人\n系统管理员\n联系人\nUIQA测试联系人\n未填写职务\n\nuiqa-p03@example.invalid\n\n未填写电话\n\n主要联系人\n编 辑\n删 除\nUIQA-20261117-05-C01 联系人二\nUIQA C01 职务已更新\n\nuiqa-c01-02@example.invalid\n\n00000000002\n\n编 辑\n删 除\n业务记录\n来源\t编号\t摘要\t金额\t时间\n\n\n暂无数据",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "返回列表",
+          false
+        ],
+        [
+          "新增联系人",
+          false
+        ],
+        [
+          "编辑资料",
+          false
+        ],
+        [
+          "停用",
+          false
+        ],
+        [
+          "编 辑",
+          false
+        ],
+        [
+          "删 除",
+          false
+        ],
+        [
+          "编 辑",
+          false
+        ],
+        [
+          "删 除",
+          false
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "来源",
+            "编号",
+            "摘要",
+            "金额",
+            "时间"
+          ],
+          "rows": [],
+          "sorting": 0
+        }
+      ]
+    },
+    "detailShot": "screenshots/check-item-masterdata-customers-390.png",
+    "end": {
+      "path": "/masterdata/customers/451c5b86-de27-4970-8219-5bdd0573e126?returnTo=%2Fmasterdata%2Fcustomers%3Fq%3DUIQA-20261117-05-C01",
+      "body": "业务模块\n\n客户资料和订单要求\n72\n客户\n21\n启用\n20\n联系人\n4\n有信用资料\n21\n客户资料\n返回列表\n新增联系人\n编辑资料\n停用\nU\nUIQA-20261117-05-C01\nUIQA全量验收停用客户样本\n\nUIQA Inactive P03 Test Record\n\n停用\n国家/地区\nCN\n地址\nUIQA测试资料，非真实地址\n网站\n未维护\n信用等级\nA\n授信额度\n0.00 USD\n账期\n未维护\n风险备注\n无\n负责人\n系统管理员\n联系人\nUIQA测试联系人\n未填写职务\n\nuiqa-p03@example.invalid\n\n未填写电话\n\n主要联系人\n编 辑\n删 除\nUIQA-20261117-05-C01 联系人二\nUIQA C01 职务已更新\n\nuiqa-c01-02@example.invalid\n\n00000000002\n\n编 辑\n删 除\n业务记录\n来源\t编号\t摘要\t金额\t时间\n\n\n暂无数据",
+      "view": [
+        390,
+        844
+      ],
+      "time": "Thu Dec 17 2026 20:29:40 GMT+0800 (中国标准时间)",
+      "utc": "2026-12-17T12:29:40.350Z",
+      "width": 390,
+      "focus": "新裴贸易\n业务管理系统\n导航\n\n业务模块\n\n客户资料和订单要求\n72\n客户\n21"
+    },
+    "endShot": "screenshots/check-extra-masterdata-customers-390.png",
+    "result": "实测",
+    "done": true
+  },
+  {
+    "route": "/masterdata/partners",
+    "id": "F04",
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-Aek4smUD.js",
+    "time": "2026-12-17T12:29:40.419Z",
+    "code": "UIQA-20261117-05-B01",
+    "match": {
+      "route": "/masterdata/partners?q=UIQA-20261117-05-B01",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n合作伙伴\n72\n合作伙伴\n1\n启用\n0\n联系人\n2\n类型数\n1\n合作伙伴资料\n搜索\n新增合作伙伴\n编号\t中文名称\t英文名称\t类型\t国家/地区\t联系人\t状态\t入口\n\n编号\n\t\n中文名称\n\t\n英文名称\n\t\n类型\n\t\n国家/地区\n\t\n联系人\n\t\n状态\n\t\n入口\n\nUIQA-20261117-05-B01\tUIQA全量验收停用合作伙伴样本\tUIQA Inactive P04 Test Record\t保险公司\tCN\tUIQA测试联系人\t停用\t\n查看详情\n共 1 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询合作伙伴",
+          false
+        ],
+        [
+          "新增合作伙伴",
+          false
+        ],
+        [
+          "高级筛选",
+          false
+        ],
+        [
+          "设置列视图",
+          false
+        ],
+        [
+          "UIQA-20261117-05-B01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "编号",
+            "中文名称",
+            "英文名称",
+            "类型",
+            "国家/地区",
+            "联系人",
+            "状态",
+            "入口"
+          ],
+          "rows": [
+            "UIQA-20261117-05-B01 UIQA全量验收停用合作伙伴样本 UIQA Inactive P04 Test Record 保险公司 CN UIQA测试联系人 停用 查看详情"
+          ],
+          "pager": "共 1 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "matchShot": "screenshots/check-state-masterdata-partners-1440.png",
+    "detail": {
+      "route": "/masterdata/partners/3e4df6ca-23ff-41b4-a522-6afc9f2b8d3e?returnTo=%2Fmasterdata%2Fpartners%3Fq%3DUIQA-20261117-05-B01",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n合作伙伴\n72\n合作伙伴\n21\n启用\n20\n联系人\n3\n类型数\n2\n合作伙伴\n返回列表\n新增联系人\n编辑资料\n停用\nU\nUIQA-20261117-05-B01\nUIQA全量验收停用合作伙伴样本\n\nUIQA Inactive P04 Test Record\n\n停用\n国家/地区\nCN\n地址\nUIQA测试资料，非真实地址\n网站\n未维护\n伙伴类型\n保险公司\n负责人\n系统管理员\n联系人\nUIQA测试联系人\n未填写职务\n\nuiqa-p04@example.invalid\n\n未填写电话\n\n主要联系人\n编 辑\n删 除\nUIQA-20261117-05-B01 联系人二\nUIQA B01 职务已更新\n\nuiqa-b01-02@example.invalid\n\n00000000002\n\n编 辑\n删 除\n费用记录\n来源\t编号\t摘要\t金额\t时间\n\n\n暂无数据",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "返回列表",
+          false
+        ],
+        [
+          "新增联系人",
+          false
+        ],
+        [
+          "编辑资料",
+          false
+        ],
+        [
+          "停用",
+          false
+        ],
+        [
+          "编 辑",
+          false
+        ],
+        [
+          "删 除",
+          false
+        ],
+        [
+          "编 辑",
+          false
+        ],
+        [
+          "删 除",
+          false
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "来源",
+            "编号",
+            "摘要",
+            "金额",
+            "时间"
+          ],
+          "rows": [],
+          "sorting": 0
+        }
+      ]
+    },
+    "detailShot": "screenshots/check-item-masterdata-partners-1440.png",
+    "end": {
+      "path": "/masterdata/partners/3e4df6ca-23ff-41b4-a522-6afc9f2b8d3e?returnTo=%2Fmasterdata%2Fpartners%3Fq%3DUIQA-20261117-05-B01",
+      "body": "业务模块\n\n合作伙伴\n72\n合作伙伴\n21\n启用\n20\n联系人\n3\n类型数\n2\n合作伙伴\n返回列表\n新增联系人\n编辑资料\n停用\nU\nUIQA-20261117-05-B01\nUIQA全量验收停用合作伙伴样本\n\nUIQA Inactive P04 Test Record\n\n停用\n国家/地区\nCN\n地址\nUIQA测试资料，非真实地址\n网站\n未维护\n伙伴类型\n保险公司\n负责人\n系统管理员\n联系人\nUIQA测试联系人\n未填写职务\n\nuiqa-p04@example.invalid\n\n未填写电话\n\n主要联系人\n编 辑\n删 除\nUIQA-20261117-05-B01 联系人二\nUIQA B01 职务已更新\n\nuiqa-b01-02@example.invalid\n\n00000000002\n\n编 辑\n删 除\n费用记录\n来源\t编号\t摘要\t金额\t时间\n\n\n暂无数据",
+      "view": [
+        1440,
+        900
+      ],
+      "time": "Thu Dec 17 2026 20:29:44 GMT+0800 (中国标准时间)",
+      "utc": "2026-12-17T12:29:44.063Z",
+      "width": 1440,
+      "focus": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n商品资料\n供应商资料\n"
+    },
+    "endShot": "screenshots/check-extra-masterdata-partners-1440.png",
+    "result": "实测",
+    "done": true
+  },
+  {
+    "route": "/masterdata/partners",
+    "id": "F04",
+    "view": [
+      1280,
+      720
+    ],
+    "build": "index-Aek4smUD.js",
+    "time": "2026-12-17T12:29:44.148Z",
+    "code": "UIQA-20261117-05-B01",
+    "match": {
+      "route": "/masterdata/partners?q=UIQA-20261117-05-B01",
+      "size": [
+        1280,
+        720
+      ],
+      "body": "业务模块\n\n合作伙伴\n72\n合作伙伴\n1\n启用\n0\n联系人\n2\n类型数\n1\n合作伙伴资料\n搜索\n新增合作伙伴\n编号\t中文名称\t英文名称\t类型\t国家/地区\t联系人\t状态\t入口\n\n编号\n\t\n中文名称\n\t\n英文名称\n\t\n类型\n\t\n国家/地区\n\t\n联系人\n\t\n状态\n\t\n入口\n\nUIQA-20261117-05-B01\tUIQA全量验收停用合作伙伴样本\tUIQA Inactive P04 Test Record\t保险公司\tCN\tUIQA测试联系人\t停用\t\n查看详情\n共 1 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询合作伙伴",
+          false
+        ],
+        [
+          "新增合作伙伴",
+          false
+        ],
+        [
+          "高级筛选",
+          false
+        ],
+        [
+          "设置列视图",
+          false
+        ],
+        [
+          "UIQA-20261117-05-B01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "编号",
+            "中文名称",
+            "英文名称",
+            "类型",
+            "国家/地区",
+            "联系人",
+            "状态",
+            "入口"
+          ],
+          "rows": [
+            "UIQA-20261117-05-B01 UIQA全量验收停用合作伙伴样本 UIQA Inactive P04 Test Record 保险公司 CN UIQA测试联系人 停用 查看详情"
+          ],
+          "pager": "共 1 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "matchShot": "screenshots/check-state-masterdata-partners-1280.png",
+    "detail": {
+      "route": "/masterdata/partners/3e4df6ca-23ff-41b4-a522-6afc9f2b8d3e?returnTo=%2Fmasterdata%2Fpartners%3Fq%3DUIQA-20261117-05-B01",
+      "size": [
+        1280,
+        720
+      ],
+      "body": "业务模块\n\n合作伙伴\n72\n合作伙伴\n21\n启用\n20\n联系人\n3\n类型数\n2\n合作伙伴\n返回列表\n新增联系人\n编辑资料\n停用\nU\nUIQA-20261117-05-B01\nUIQA全量验收停用合作伙伴样本\n\nUIQA Inactive P04 Test Record\n\n停用\n国家/地区\nCN\n地址\nUIQA测试资料，非真实地址\n网站\n未维护\n伙伴类型\n保险公司\n负责人\n系统管理员\n联系人\nUIQA测试联系人\n未填写职务\n\nuiqa-p04@example.invalid\n\n未填写电话\n\n主要联系人\n编 辑\n删 除\nUIQA-20261117-05-B01 联系人二\nUIQA B01 职务已更新\n\nuiqa-b01-02@example.invalid\n\n00000000002\n\n编 辑\n删 除\n费用记录\n来源\t编号\t摘要\t金额\t时间\n\n\n暂无数据",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "返回列表",
+          false
+        ],
+        [
+          "新增联系人",
+          false
+        ],
+        [
+          "编辑资料",
+          false
+        ],
+        [
+          "停用",
+          false
+        ],
+        [
+          "编 辑",
+          false
+        ],
+        [
+          "删 除",
+          false
+        ],
+        [
+          "编 辑",
+          false
+        ],
+        [
+          "删 除",
+          false
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "来源",
+            "编号",
+            "摘要",
+            "金额",
+            "时间"
+          ],
+          "rows": [],
+          "sorting": 0
+        }
+      ]
+    },
+    "detailShot": "screenshots/check-item-masterdata-partners-1280.png",
+    "end": {
+      "path": "/masterdata/partners/3e4df6ca-23ff-41b4-a522-6afc9f2b8d3e?returnTo=%2Fmasterdata%2Fpartners%3Fq%3DUIQA-20261117-05-B01",
+      "body": "业务模块\n\n合作伙伴\n72\n合作伙伴\n21\n启用\n20\n联系人\n3\n类型数\n2\n合作伙伴\n返回列表\n新增联系人\n编辑资料\n停用\nU\nUIQA-20261117-05-B01\nUIQA全量验收停用合作伙伴样本\n\nUIQA Inactive P04 Test Record\n\n停用\n国家/地区\nCN\n地址\nUIQA测试资料，非真实地址\n网站\n未维护\n伙伴类型\n保险公司\n负责人\n系统管理员\n联系人\nUIQA测试联系人\n未填写职务\n\nuiqa-p04@example.invalid\n\n未填写电话\n\n主要联系人\n编 辑\n删 除\nUIQA-20261117-05-B01 联系人二\nUIQA B01 职务已更新\n\nuiqa-b01-02@example.invalid\n\n00000000002\n\n编 辑\n删 除\n费用记录\n来源\t编号\t摘要\t金额\t时间\n\n\n暂无数据",
+      "view": [
+        1280,
+        720
+      ],
+      "time": "Thu Dec 17 2026 20:29:47 GMT+0800 (中国标准时间)",
+      "utc": "2026-12-17T12:29:47.758Z",
+      "width": 1280,
+      "focus": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n商品资料\n供应商资料\n"
+    },
+    "endShot": "screenshots/check-extra-masterdata-partners-1280.png",
+    "result": "实测",
+    "done": true
+  },
+  {
+    "route": "/masterdata/partners",
+    "id": "F04",
+    "view": [
+      390,
+      844
+    ],
+    "build": "index-Aek4smUD.js",
+    "time": "2026-12-17T12:29:47.825Z",
+    "code": "UIQA-20261117-05-B01",
+    "match": {
+      "route": "/masterdata/partners?q=UIQA-20261117-05-B01",
+      "size": [
+        390,
+        844
+      ],
+      "body": "业务模块\n\n合作伙伴\n72\n合作伙伴\n1\n启用\n0\n联系人\n2\n类型数\n1\n合作伙伴资料\n搜索\n新增合作伙伴\n编号\t中文名称\t英文名称\t类型\t国家/地区\t联系人\t状态\t入口\n\n编号\n\t\n中文名称\n\t\n英文名称\n\t\n类型\n\t\n国家/地区\n\t\n联系人\n\t\n状态\n\t\n入口\n\nUIQA-20261117-05-B01\tUIQA全量验收停用合作伙伴样本\tUIQA Inactive P04 Test Record\t保险公司\tCN\tUIQA测试联系人\t停用\t\n查看详情\n共 1 条\n1",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询合作伙伴",
+          false
+        ],
+        [
+          "新增合作伙伴",
+          false
+        ],
+        [
+          "高级筛选",
+          false
+        ],
+        [
+          "设置列视图",
+          false
+        ],
+        [
+          "UIQA-20261117-05-B01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "编号",
+            "中文名称",
+            "英文名称",
+            "类型",
+            "国家/地区",
+            "联系人",
+            "状态",
+            "入口"
+          ],
+          "rows": [
+            "UIQA-20261117-05-B01 UIQA全量验收停用合作伙伴样本 UIQA Inactive P04 Test Record 保险公司 CN UIQA测试联系人 停用 查看详情"
+          ],
+          "pager": "共 1 条\n1",
+          "sorting": 0
+        }
+      ]
+    },
+    "matchShot": "screenshots/check-state-masterdata-partners-390.png",
+    "detail": {
+      "route": "/masterdata/partners/3e4df6ca-23ff-41b4-a522-6afc9f2b8d3e?returnTo=%2Fmasterdata%2Fpartners%3Fq%3DUIQA-20261117-05-B01",
+      "size": [
+        390,
+        844
+      ],
+      "body": "业务模块\n\n合作伙伴\n72\n合作伙伴\n21\n启用\n20\n联系人\n3\n类型数\n2\n合作伙伴\n返回列表\n新增联系人\n编辑资料\n停用\nU\nUIQA-20261117-05-B01\nUIQA全量验收停用合作伙伴样本\n\nUIQA Inactive P04 Test Record\n\n停用\n国家/地区\nCN\n地址\nUIQA测试资料，非真实地址\n网站\n未维护\n伙伴类型\n保险公司\n负责人\n系统管理员\n联系人\nUIQA测试联系人\n未填写职务\n\nuiqa-p04@example.invalid\n\n未填写电话\n\n主要联系人\n编 辑\n删 除\nUIQA-20261117-05-B01 联系人二\nUIQA B01 职务已更新\n\nuiqa-b01-02@example.invalid\n\n00000000002\n\n编 辑\n删 除\n费用记录\n来源\t编号\t摘要\t金额\t时间\n\n\n暂无数据",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "返回列表",
+          false
+        ],
+        [
+          "新增联系人",
+          false
+        ],
+        [
+          "编辑资料",
+          false
+        ],
+        [
+          "停用",
+          false
+        ],
+        [
+          "编 辑",
+          false
+        ],
+        [
+          "删 除",
+          false
+        ],
+        [
+          "编 辑",
+          false
+        ],
+        [
+          "删 除",
+          false
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "来源",
+            "编号",
+            "摘要",
+            "金额",
+            "时间"
+          ],
+          "rows": [],
+          "sorting": 0
+        }
+      ]
+    },
+    "detailShot": "screenshots/check-item-masterdata-partners-390.png",
+    "end": {
+      "path": "/masterdata/partners/3e4df6ca-23ff-41b4-a522-6afc9f2b8d3e?returnTo=%2Fmasterdata%2Fpartners%3Fq%3DUIQA-20261117-05-B01",
+      "body": "业务模块\n\n合作伙伴\n72\n合作伙伴\n21\n启用\n20\n联系人\n3\n类型数\n2\n合作伙伴\n返回列表\n新增联系人\n编辑资料\n停用\nU\nUIQA-20261117-05-B01\nUIQA全量验收停用合作伙伴样本\n\nUIQA Inactive P04 Test Record\n\n停用\n国家/地区\nCN\n地址\nUIQA测试资料，非真实地址\n网站\n未维护\n伙伴类型\n保险公司\n负责人\n系统管理员\n联系人\nUIQA测试联系人\n未填写职务\n\nuiqa-p04@example.invalid\n\n未填写电话\n\n主要联系人\n编 辑\n删 除\nUIQA-20261117-05-B01 联系人二\nUIQA B01 职务已更新\n\nuiqa-b01-02@example.invalid\n\n00000000002\n\n编 辑\n删 除\n费用记录\n来源\t编号\t摘要\t金额\t时间\n\n\n暂无数据",
+      "view": [
+        390,
+        844
+      ],
+      "time": "Thu Dec 17 2026 20:29:51 GMT+0800 (中国标准时间)",
+      "utc": "2026-12-17T12:29:51.564Z",
+      "width": 390,
+      "focus": "新裴贸易\n业务管理系统\n导航\n\n业务模块\n\n合作伙伴\n72\n合作伙伴\n21\n启用"
+    },
+    "endShot": "screenshots/check-extra-masterdata-partners-390.png",
+    "result": "实测",
+    "done": true
+  }
+]

@@ -1,0 +1,58 @@
+[
+  {
+    "route": "/warehouse/inbound-orders",
+    "page": "入仓",
+    "id": "F02",
+    "defect_id": "Q1207-111",
+    "result": "失败",
+    "observed": "打开 XP-IN-MVU9CU 的明细和库存，交替查询无余额的 UIQA517-P-1440、有余额的 QA261112-P01、不存在的编号，再清空查询。",
+    "expected": "标注按库存搜索条件统计的可用库存应与当前查询余额一致。",
+    "reason": "三档余额条数依次为 0、1、0、1，有结果时 59 pcs，顶部可用库存始终为 59.00。",
+    "scope": "三档",
+    "evidence": [
+      "screenshots/balance-start-1440.png",
+      "screenshots/balance-search-0-1440.png",
+      "screenshots/balance-top-0-1440.png",
+      "screenshots/balance-search-1-1440.png",
+      "screenshots/balance-top-1-1440.png",
+      "screenshots/balance-search-2-1440.png",
+      "screenshots/balance-top-2-1440.png",
+      "screenshots/balance-search-3-1440.png",
+      "screenshots/balance-top-3-1440.png",
+      "screenshots/balance-start-1280.png",
+      "screenshots/balance-search-0-1280.png",
+      "screenshots/balance-top-0-1280.png",
+      "screenshots/balance-search-1-1280.png",
+      "screenshots/balance-top-1-1280.png",
+      "screenshots/balance-search-2-1280.png",
+      "screenshots/balance-top-2-1280.png",
+      "screenshots/balance-search-3-1280.png",
+      "screenshots/balance-top-3-1280.png",
+      "screenshots/balance-start-390.png",
+      "screenshots/balance-search-0-390.png",
+      "screenshots/balance-top-0-390.png",
+      "screenshots/balance-search-1-390.png",
+      "screenshots/balance-top-1-390.png",
+      "screenshots/balance-search-2-390.png",
+      "screenshots/balance-top-2-390.png",
+      "screenshots/balance-search-3-390.png",
+      "screenshots/balance-top-3-390.png"
+    ]
+  },
+  {
+    "route": "/warehouse/stocktakes",
+    "page": "库存盘点",
+    "id": "A02",
+    "defect_id": "Q1207-112",
+    "result": "失败",
+    "observed": "新建零差异演示盘点单，填完后模拟离线，点击创建。",
+    "expected": "中文界面说明网络异常、未保存及重试方法。",
+    "reason": "三档仅显示 Failed to fetch。桌面重试成功，窄屏直接取消。没有丢失已填数据。",
+    "scope": "三档",
+    "evidence": [
+      "screenshots/UIQA527-ST-01-offline-1440.png",
+      "screenshots/st-offline-1280.png",
+      "screenshots/st-offline-390.png"
+    ]
+  }
+]

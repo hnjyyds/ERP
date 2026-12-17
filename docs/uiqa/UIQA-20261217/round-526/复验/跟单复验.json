@@ -1,0 +1,1421 @@
+[
+  {
+    "route": "/purchase/followup",
+    "id": "A02",
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-Aek4smUD.js",
+    "time": "2026-12-17T12:00:51.564Z",
+    "list": {
+      "route": "/purchase/followup",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n跟单任务中心\n72\n跟单计划\n1\n已完成计划\n0\n逾期计划\n1\n完成节点\n3/6\n逾期节点（可见范围）\n3\n\n逾期节点按最近一次逾期查询的截至日期统计可见范围，不随计划列表筛选变化。\n\n采购跟单计划\n计划搜索\n整体状态\n全部状态\n供应商\n输入供应商编号或名称\n采购合同\n输入采购合同号\n查询\n配置/生成\n采购合同\t状态\t供应商\t基准日\t节点\t入口\n\n采购合同\n\t\n状态\n\t\n供应商\n\t\n基准日\n\t\n节点\n\t\n入口\n\nPC-HR36RU\t已逾期\tQA261112 测试供应商\t2026-11-12\t3/6\t\n查看详情\n共 1 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "配置/生成",
+          false
+        ],
+        [
+          "PC-HR36RU",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "采购合同",
+            "状态",
+            "供应商",
+            "基准日",
+            "节点",
+            "入口"
+          ],
+          "rows": [
+            "PC-HR36RU 已逾期 QA261112 测试供应商 2026-11-12 3/6 查看详情"
+          ],
+          "pager": "共 1 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "listShot": "screenshots/follow-list-1440.png",
+    "plan": {
+      "fields": [
+        {
+          "label": "PC-HR36RU",
+          "visible": true,
+          "box": [
+            267,
+            460.4296875,
+            906,
+            36
+          ]
+        },
+        {
+          "label": "PC-HR36RU",
+          "visible": true,
+          "box": [
+            267,
+            761.28125,
+            906,
+            36
+          ]
+        }
+      ],
+      "source": {
+        "label": "按编号或名称检索来源记录",
+        "visible": false,
+        "box": [
+          267,
+          901.28125,
+          445,
+          36
+        ]
+      },
+      "options": [],
+      "size": [
+        1440,
+        900
+      ]
+    },
+    "planShot": "screenshots/follow-plan-1440.png",
+    "source": {
+      "fields": [
+        {
+          "label": "PC-HR36RU",
+          "visible": true,
+          "box": [
+            267,
+            461.4296875,
+            906,
+            36
+          ]
+        },
+        {
+          "label": "PC-HR36RU",
+          "visible": true,
+          "box": [
+            267,
+            760.28125,
+            906,
+            36
+          ]
+        }
+      ],
+      "source": {
+        "label": "按编号或名称检索来源记录",
+        "visible": false,
+        "box": [
+          267,
+          901.28125,
+          445,
+          36
+        ]
+      },
+      "options": [],
+      "size": [
+        1440,
+        900
+      ]
+    },
+    "sourceShot": "screenshots/follow-source-1440.png",
+    "empty": {
+      "fields": [
+        {
+          "label": "PC-HR36RU",
+          "visible": true,
+          "box": [
+            267,
+            460.4296875,
+            906,
+            36
+          ]
+        },
+        {
+          "label": "PC-HR36RU",
+          "visible": true,
+          "box": [
+            267,
+            761.28125,
+            906,
+            36
+          ]
+        }
+      ],
+      "source": {
+        "label": "按编号或名称检索来源记录",
+        "visible": false,
+        "box": [
+          267,
+          901.28125,
+          445,
+          36
+        ]
+      },
+      "popup": "无匹配结果",
+      "options": [],
+      "size": [
+        1440,
+        900
+      ]
+    },
+    "emptyShot": "screenshots/follow-empty-1440.png",
+    "afterEmpty": {
+      "fields": [
+        {
+          "label": "PC-HR36RU",
+          "visible": true,
+          "box": [
+            267,
+            460.4296875,
+            906,
+            36
+          ]
+        },
+        {
+          "label": "PC-HR36RU",
+          "visible": true,
+          "box": [
+            267,
+            761.28125,
+            906,
+            36
+          ]
+        }
+      ],
+      "source": {
+        "label": "按编号或名称检索来源记录",
+        "visible": false,
+        "box": [
+          267,
+          901.28125,
+          445,
+          36
+        ]
+      },
+      "options": [],
+      "size": [
+        1440,
+        900
+      ]
+    },
+    "afterEmptyShot": "screenshots/follow-afterEmpty-1440.png",
+    "changed": {
+      "fields": [
+        {
+          "label": "PC-2QFVJ3",
+          "visible": true,
+          "box": [
+            267,
+            460.4296875,
+            906,
+            36
+          ]
+        },
+        {
+          "label": "PC-HR36RU",
+          "visible": true,
+          "box": [
+            267,
+            761.28125,
+            906,
+            36
+          ]
+        }
+      ],
+      "source": {
+        "label": "按编号或名称检索来源记录",
+        "visible": false,
+        "box": [
+          267,
+          901.28125,
+          445,
+          36
+        ]
+      },
+      "options": [],
+      "size": [
+        1440,
+        900
+      ]
+    },
+    "changedShot": "screenshots/follow-changed-1440.png",
+    "cleared": {
+      "fields": [
+        {
+          "label": "输入合同号或供应商检索",
+          "visible": true,
+          "box": [
+            267,
+            460.4296875,
+            906,
+            36
+          ]
+        },
+        {
+          "label": "PC-HR36RU",
+          "visible": true,
+          "box": [
+            267,
+            761.28125,
+            906,
+            36
+          ]
+        }
+      ],
+      "source": {
+        "label": "按编号或名称检索来源记录",
+        "visible": false,
+        "box": [
+          267,
+          901.28125,
+          445,
+          36
+        ]
+      },
+      "options": [],
+      "size": [
+        1440,
+        900
+      ]
+    },
+    "clearedShot": "screenshots/follow-cleared-1440.png",
+    "restored": {
+      "fields": [
+        {
+          "label": "PC-HR36RU",
+          "visible": true,
+          "box": [
+            267,
+            460.4296875,
+            906,
+            36
+          ]
+        },
+        {
+          "label": "PC-HR36RU",
+          "visible": true,
+          "box": [
+            267,
+            761.28125,
+            906,
+            36
+          ]
+        }
+      ],
+      "source": {
+        "label": "按编号或名称检索来源记录",
+        "visible": false,
+        "box": [
+          267,
+          901.28125,
+          445,
+          36
+        ]
+      },
+      "options": [],
+      "size": [
+        1440,
+        900
+      ]
+    },
+    "restoredShot": "screenshots/follow-restored-1440.png",
+    "sourceChanged": {
+      "fields": [
+        {
+          "label": "PC-HR36RU",
+          "visible": true,
+          "box": [
+            267,
+            461.4296875,
+            906,
+            36
+          ]
+        },
+        {
+          "label": "PC-2QFVJ3",
+          "visible": true,
+          "box": [
+            267,
+            760.28125,
+            906,
+            36
+          ]
+        }
+      ],
+      "source": {
+        "label": "按编号或名称检索来源记录",
+        "visible": false,
+        "box": [
+          267,
+          901.28125,
+          445,
+          36
+        ]
+      },
+      "options": [],
+      "size": [
+        1440,
+        900
+      ]
+    },
+    "sourceChangedShot": "screenshots/follow-sourceChanged-1440.png",
+    "reopen": {
+      "fields": [
+        {
+          "label": "PC-HR36RU",
+          "visible": true,
+          "box": [
+            267,
+            208.4296875,
+            906,
+            36
+          ]
+        },
+        {
+          "label": "PC-HR36RU",
+          "visible": true,
+          "box": [
+            267,
+            507.28125,
+            906,
+            36
+          ]
+        }
+      ],
+      "source": {
+        "label": "按编号或名称检索来源记录",
+        "visible": true,
+        "box": [
+          267,
+          648.28125,
+          445,
+          36
+        ]
+      },
+      "options": [],
+      "size": [
+        1440,
+        900
+      ]
+    },
+    "reopenShot": "screenshots/follow-reopen-1440.png",
+    "refresh": {
+      "fields": [
+        {
+          "label": "PC-HR36RU",
+          "visible": true,
+          "box": [
+            267,
+            460.4296875,
+            906,
+            36
+          ]
+        },
+        {
+          "label": "PC-HR36RU",
+          "visible": true,
+          "box": [
+            267,
+            761.28125,
+            906,
+            36
+          ]
+        }
+      ],
+      "source": {
+        "label": "按编号或名称检索来源记录",
+        "visible": false,
+        "box": [
+          267,
+          901.28125,
+          445,
+          36
+        ]
+      },
+      "options": [],
+      "size": [
+        1440,
+        900
+      ]
+    },
+    "refreshShot": "screenshots/follow-refresh-1440.png",
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/purchase/followup",
+    "id": "A02",
+    "view": [
+      1280,
+      720
+    ],
+    "build": "index-Aek4smUD.js",
+    "time": "2026-12-17T12:01:07.323Z",
+    "list": {
+      "route": "/purchase/followup",
+      "size": [
+        1280,
+        720
+      ],
+      "body": "业务模块\n\n跟单任务中心\n72\n跟单计划\n1\n已完成计划\n0\n逾期计划\n1\n完成节点\n3/6\n逾期节点（可见范围）\n3\n\n逾期节点按最近一次逾期查询的截至日期统计可见范围，不随计划列表筛选变化。\n\n采购跟单计划\n计划搜索\n整体状态\n全部状态\n供应商\n输入供应商编号或名称\n采购合同\n输入采购合同号\n查询\n配置/生成\n采购合同\t状态\t供应商\t基准日\t节点\t入口\n\n采购合同\n\t\n状态\n\t\n供应商\n\t\n基准日\n\t\n节点\n\t\n入口\n\nPC-HR36RU\t已逾期\tQA261112 测试供应商\t2026-11-12\t3/6\t\n查看详情\n共 1 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "配置/生成",
+          false
+        ],
+        [
+          "PC-HR36RU",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "采购合同",
+            "状态",
+            "供应商",
+            "基准日",
+            "节点",
+            "入口"
+          ],
+          "rows": [
+            "PC-HR36RU 已逾期 QA261112 测试供应商 2026-11-12 3/6 查看详情"
+          ],
+          "pager": "共 1 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "listShot": "screenshots/follow-list-1280.png",
+    "plan": {
+      "fields": [
+        {
+          "label": "PC-HR36RU",
+          "visible": true,
+          "box": [
+            187,
+            370.328125,
+            906,
+            36
+          ]
+        },
+        {
+          "label": "PC-HR36RU",
+          "visible": false,
+          "box": [
+            187,
+            671.1796875,
+            906,
+            36
+          ]
+        }
+      ],
+      "source": {
+        "label": "按编号或名称检索来源记录",
+        "visible": false,
+        "box": [
+          187,
+          811.1796875,
+          445,
+          36
+        ]
+      },
+      "options": [],
+      "size": [
+        1280,
+        720
+      ]
+    },
+    "planShot": "screenshots/follow-plan-1280.png",
+    "source": {
+      "fields": [
+        {
+          "label": "PC-HR36RU",
+          "visible": false,
+          "box": [
+            187,
+            71.328125,
+            906,
+            36
+          ]
+        },
+        {
+          "label": "PC-HR36RU",
+          "visible": true,
+          "box": [
+            187,
+            370.1796875,
+            906,
+            36
+          ]
+        }
+      ],
+      "source": {
+        "label": "按编号或名称检索来源记录",
+        "visible": true,
+        "box": [
+          187,
+          511.1796875,
+          445,
+          36
+        ]
+      },
+      "options": [],
+      "size": [
+        1280,
+        720
+      ]
+    },
+    "sourceShot": "screenshots/follow-source-1280.png",
+    "empty": {
+      "fields": [
+        {
+          "label": "PC-HR36RU",
+          "visible": true,
+          "box": [
+            187,
+            370.328125,
+            906,
+            36
+          ]
+        },
+        {
+          "label": "PC-HR36RU",
+          "visible": false,
+          "box": [
+            187,
+            671.1796875,
+            906,
+            36
+          ]
+        }
+      ],
+      "source": {
+        "label": "按编号或名称检索来源记录",
+        "visible": false,
+        "box": [
+          187,
+          811.1796875,
+          445,
+          36
+        ]
+      },
+      "popup": "无匹配结果",
+      "options": [],
+      "size": [
+        1280,
+        720
+      ]
+    },
+    "emptyShot": "screenshots/follow-empty-1280.png",
+    "afterEmpty": {
+      "fields": [
+        {
+          "label": "PC-HR36RU",
+          "visible": true,
+          "box": [
+            187,
+            370.328125,
+            906,
+            36
+          ]
+        },
+        {
+          "label": "PC-HR36RU",
+          "visible": false,
+          "box": [
+            187,
+            671.1796875,
+            906,
+            36
+          ]
+        }
+      ],
+      "source": {
+        "label": "按编号或名称检索来源记录",
+        "visible": false,
+        "box": [
+          187,
+          811.1796875,
+          445,
+          36
+        ]
+      },
+      "options": [],
+      "size": [
+        1280,
+        720
+      ]
+    },
+    "afterEmptyShot": "screenshots/follow-afterEmpty-1280.png",
+    "changed": {
+      "fields": [
+        {
+          "label": "PC-2QFVJ3",
+          "visible": true,
+          "box": [
+            187,
+            370.328125,
+            906,
+            36
+          ]
+        },
+        {
+          "label": "PC-HR36RU",
+          "visible": false,
+          "box": [
+            187,
+            671.1796875,
+            906,
+            36
+          ]
+        }
+      ],
+      "source": {
+        "label": "按编号或名称检索来源记录",
+        "visible": false,
+        "box": [
+          187,
+          811.1796875,
+          445,
+          36
+        ]
+      },
+      "options": [],
+      "size": [
+        1280,
+        720
+      ]
+    },
+    "changedShot": "screenshots/follow-changed-1280.png",
+    "cleared": {
+      "fields": [
+        {
+          "label": "输入合同号或供应商检索",
+          "visible": true,
+          "box": [
+            187,
+            370.328125,
+            906,
+            36
+          ]
+        },
+        {
+          "label": "PC-HR36RU",
+          "visible": false,
+          "box": [
+            187,
+            671.1796875,
+            906,
+            36
+          ]
+        }
+      ],
+      "source": {
+        "label": "按编号或名称检索来源记录",
+        "visible": false,
+        "box": [
+          187,
+          811.1796875,
+          445,
+          36
+        ]
+      },
+      "options": [],
+      "size": [
+        1280,
+        720
+      ]
+    },
+    "clearedShot": "screenshots/follow-cleared-1280.png",
+    "restored": {
+      "fields": [
+        {
+          "label": "PC-HR36RU",
+          "visible": true,
+          "box": [
+            187,
+            370.328125,
+            906,
+            36
+          ]
+        },
+        {
+          "label": "PC-HR36RU",
+          "visible": false,
+          "box": [
+            187,
+            671.1796875,
+            906,
+            36
+          ]
+        }
+      ],
+      "source": {
+        "label": "按编号或名称检索来源记录",
+        "visible": false,
+        "box": [
+          187,
+          811.1796875,
+          445,
+          36
+        ]
+      },
+      "options": [],
+      "size": [
+        1280,
+        720
+      ]
+    },
+    "restoredShot": "screenshots/follow-restored-1280.png",
+    "sourceChanged": {
+      "fields": [
+        {
+          "label": "PC-HR36RU",
+          "visible": false,
+          "box": [
+            187,
+            71.328125,
+            906,
+            36
+          ]
+        },
+        {
+          "label": "PC-2QFVJ3",
+          "visible": true,
+          "box": [
+            187,
+            370.1796875,
+            906,
+            36
+          ]
+        }
+      ],
+      "source": {
+        "label": "按编号或名称检索来源记录",
+        "visible": true,
+        "box": [
+          187,
+          511.1796875,
+          445,
+          36
+        ]
+      },
+      "options": [],
+      "size": [
+        1280,
+        720
+      ]
+    },
+    "sourceChangedShot": "screenshots/follow-sourceChanged-1280.png",
+    "reopen": {
+      "fields": [
+        {
+          "label": "PC-HR36RU",
+          "visible": false,
+          "box": [
+            187,
+            71.328125,
+            906,
+            36
+          ]
+        },
+        {
+          "label": "PC-HR36RU",
+          "visible": true,
+          "box": [
+            187,
+            370.1796875,
+            906,
+            36
+          ]
+        }
+      ],
+      "source": {
+        "label": "按编号或名称检索来源记录",
+        "visible": true,
+        "box": [
+          187,
+          511.1796875,
+          445,
+          36
+        ]
+      },
+      "options": [],
+      "size": [
+        1280,
+        720
+      ]
+    },
+    "reopenShot": "screenshots/follow-reopen-1280.png",
+    "refresh": {
+      "fields": [
+        {
+          "label": "PC-HR36RU",
+          "visible": true,
+          "box": [
+            187,
+            370.328125,
+            906,
+            36
+          ]
+        },
+        {
+          "label": "PC-HR36RU",
+          "visible": false,
+          "box": [
+            187,
+            671.1796875,
+            906,
+            36
+          ]
+        }
+      ],
+      "source": {
+        "label": "按编号或名称检索来源记录",
+        "visible": false,
+        "box": [
+          187,
+          811.1796875,
+          445,
+          36
+        ]
+      },
+      "options": [],
+      "size": [
+        1280,
+        720
+      ]
+    },
+    "refreshShot": "screenshots/follow-refresh-1280.png",
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/purchase/followup",
+    "id": "A02",
+    "view": [
+      390,
+      844
+    ],
+    "build": "index-Aek4smUD.js",
+    "time": "2026-12-17T12:01:22.991Z",
+    "list": {
+      "route": "/purchase/followup",
+      "size": [
+        390,
+        844
+      ],
+      "body": "业务模块\n\n跟单任务中心\n72\n跟单计划\n1\n已完成计划\n0\n逾期计划\n1\n完成节点\n3/6\n逾期节点（可见范围）\n3\n\n逾期节点按最近一次逾期查询的截至日期统计可见范围，不随计划列表筛选变化。\n\n采购跟单计划\n计划搜索\n整体状态\n全部状态\n供应商\n输入供应商编号或名称\n采购合同\n输入采购合同号\n查询\n配置/生成\n采购合同\t状态\t供应商\t基准日\t节点\t入口\n\n采购合同\n\t\n状态\n\t\n供应商\n\t\n基准日\n\t\n节点\n\t\n入口\n\nPC-HR36RU\t已逾期\tQA261112 测试供应商\t2026-11-12\t3/6\t\n查看详情\n共 1 条\n1",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "配置/生成",
+          false
+        ],
+        [
+          "PC-HR36RU",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "采购合同",
+            "状态",
+            "供应商",
+            "基准日",
+            "节点",
+            "入口"
+          ],
+          "rows": [
+            "PC-HR36RU 已逾期 QA261112 测试供应商 2026-11-12 3/6 查看详情"
+          ],
+          "pager": "共 1 条\n1",
+          "sorting": 0
+        }
+      ]
+    },
+    "listShot": "screenshots/follow-list-390.png",
+    "plan": {
+      "fields": [
+        {
+          "label": "PC-HR36RU",
+          "visible": true,
+          "box": [
+            75,
+            428.2109375,
+            240,
+            44
+          ]
+        },
+        {
+          "label": "PC-HR36RU",
+          "visible": false,
+          "box": [
+            75,
+            753.0625,
+            240,
+            44
+          ]
+        }
+      ],
+      "source": {
+        "label": "按编号或名称检索来源记录",
+        "visible": false,
+        "box": [
+          75,
+          987.0625,
+          240,
+          44
+        ]
+      },
+      "options": [],
+      "size": [
+        390,
+        844
+      ]
+    },
+    "planShot": "screenshots/follow-plan-390.png",
+    "source": {
+      "fields": [
+        {
+          "label": "PC-HR36RU",
+          "visible": true,
+          "box": [
+            75,
+            397.2109375,
+            240,
+            44
+          ]
+        },
+        {
+          "label": "PC-HR36RU",
+          "visible": true,
+          "box": [
+            75,
+            720.0625,
+            240,
+            44
+          ]
+        }
+      ],
+      "source": {
+        "label": "按编号或名称检索来源记录",
+        "visible": false,
+        "box": [
+          75,
+          955.0625,
+          240,
+          44
+        ]
+      },
+      "options": [],
+      "size": [
+        390,
+        844
+      ]
+    },
+    "sourceShot": "screenshots/follow-source-390.png",
+    "empty": {
+      "fields": [
+        {
+          "label": "PC-HR36RU",
+          "visible": true,
+          "box": [
+            75,
+            396.2109375,
+            240,
+            44
+          ]
+        },
+        {
+          "label": "PC-HR36RU",
+          "visible": true,
+          "box": [
+            75,
+            721.0625,
+            240,
+            44
+          ]
+        }
+      ],
+      "source": {
+        "label": "按编号或名称检索来源记录",
+        "visible": false,
+        "box": [
+          75,
+          955.0625,
+          240,
+          44
+        ]
+      },
+      "popup": "无匹配结果",
+      "options": [],
+      "size": [
+        390,
+        844
+      ]
+    },
+    "emptyShot": "screenshots/follow-empty-390.png",
+    "afterEmpty": {
+      "fields": [
+        {
+          "label": "PC-HR36RU",
+          "visible": true,
+          "box": [
+            75,
+            396.2109375,
+            240,
+            44
+          ]
+        },
+        {
+          "label": "PC-HR36RU",
+          "visible": true,
+          "box": [
+            75,
+            721.0625,
+            240,
+            44
+          ]
+        }
+      ],
+      "source": {
+        "label": "按编号或名称检索来源记录",
+        "visible": false,
+        "box": [
+          75,
+          955.0625,
+          240,
+          44
+        ]
+      },
+      "options": [],
+      "size": [
+        390,
+        844
+      ]
+    },
+    "afterEmptyShot": "screenshots/follow-afterEmpty-390.png",
+    "changed": {
+      "fields": [
+        {
+          "label": "PC-2QFVJ3",
+          "visible": true,
+          "box": [
+            75,
+            396.2109375,
+            240,
+            44
+          ]
+        },
+        {
+          "label": "PC-HR36RU",
+          "visible": true,
+          "box": [
+            75,
+            721.0625,
+            240,
+            44
+          ]
+        }
+      ],
+      "source": {
+        "label": "按编号或名称检索来源记录",
+        "visible": false,
+        "box": [
+          75,
+          955.0625,
+          240,
+          44
+        ]
+      },
+      "options": [],
+      "size": [
+        390,
+        844
+      ]
+    },
+    "changedShot": "screenshots/follow-changed-390.png",
+    "cleared": {
+      "fields": [
+        {
+          "label": "输入合同号或供应商检索",
+          "visible": true,
+          "box": [
+            75,
+            396.2109375,
+            240,
+            44
+          ]
+        },
+        {
+          "label": "PC-HR36RU",
+          "visible": true,
+          "box": [
+            75,
+            721.0625,
+            240,
+            44
+          ]
+        }
+      ],
+      "source": {
+        "label": "按编号或名称检索来源记录",
+        "visible": false,
+        "box": [
+          75,
+          955.0625,
+          240,
+          44
+        ]
+      },
+      "options": [],
+      "size": [
+        390,
+        844
+      ]
+    },
+    "clearedShot": "screenshots/follow-cleared-390.png",
+    "restored": {
+      "fields": [
+        {
+          "label": "PC-HR36RU",
+          "visible": true,
+          "box": [
+            75,
+            396.2109375,
+            240,
+            44
+          ]
+        },
+        {
+          "label": "PC-HR36RU",
+          "visible": true,
+          "box": [
+            75,
+            721.0625,
+            240,
+            44
+          ]
+        }
+      ],
+      "source": {
+        "label": "按编号或名称检索来源记录",
+        "visible": false,
+        "box": [
+          75,
+          955.0625,
+          240,
+          44
+        ]
+      },
+      "options": [],
+      "size": [
+        390,
+        844
+      ]
+    },
+    "restoredShot": "screenshots/follow-restored-390.png",
+    "sourceChanged": {
+      "fields": [
+        {
+          "label": "PC-HR36RU",
+          "visible": true,
+          "box": [
+            75,
+            397.2109375,
+            240,
+            44
+          ]
+        },
+        {
+          "label": "PC-2QFVJ3",
+          "visible": true,
+          "box": [
+            75,
+            720.0625,
+            240,
+            44
+          ]
+        }
+      ],
+      "source": {
+        "label": "按编号或名称检索来源记录",
+        "visible": false,
+        "box": [
+          75,
+          955.0625,
+          240,
+          44
+        ]
+      },
+      "options": [],
+      "size": [
+        390,
+        844
+      ]
+    },
+    "sourceChangedShot": "screenshots/follow-sourceChanged-390.png",
+    "reopen": {
+      "fields": [
+        {
+          "label": "PC-HR36RU",
+          "visible": false,
+          "box": [
+            75,
+            105.2109375,
+            240,
+            44
+          ]
+        },
+        {
+          "label": "PC-HR36RU",
+          "visible": true,
+          "box": [
+            75,
+            428.0625,
+            240,
+            44
+          ]
+        }
+      ],
+      "source": {
+        "label": "按编号或名称检索来源记录",
+        "visible": true,
+        "box": [
+          75,
+          663.0625,
+          240,
+          44
+        ]
+      },
+      "options": [],
+      "size": [
+        390,
+        844
+      ]
+    },
+    "reopenShot": "screenshots/follow-reopen-390.png",
+    "refresh": {
+      "fields": [
+        {
+          "label": "PC-HR36RU",
+          "visible": true,
+          "box": [
+            75,
+            428.2109375,
+            240,
+            44
+          ]
+        },
+        {
+          "label": "PC-HR36RU",
+          "visible": false,
+          "box": [
+            75,
+            753.0625,
+            240,
+            44
+          ]
+        }
+      ],
+      "source": {
+        "label": "按编号或名称检索来源记录",
+        "visible": false,
+        "box": [
+          75,
+          987.0625,
+          240,
+          44
+        ]
+      },
+      "options": [],
+      "size": [
+        390,
+        844
+      ]
+    },
+    "refreshShot": "screenshots/follow-refresh-390.png",
+    "result": "已采证",
+    "done": true
+  }
+]

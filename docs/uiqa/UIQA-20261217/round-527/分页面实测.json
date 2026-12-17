@@ -1,0 +1,4372 @@
+[
+  {
+    "route": "/purchase/invoice-notices",
+    "id": "C06",
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-Aek4smUD.js",
+    "time": "2026-12-17T12:13:55.395Z",
+    "before": {
+      "route": "/purchase/invoice-notices",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n开票通知\n72\n开票通知\n21\n已发送\n0\n已收票\n1\n通知金额\nCNY 0.01\n待催收\n0\n开票通知列表\n通知搜索\n通知状态\n全部状态\n供应商\n输入供应商编号或名称\n报关单证 ID\n查询\n生成开票通知\n开票通知\t状态\t供应商\t报关单\t金额\t提醒\t入口\n\n开票通知\n\t\n状态\n\t\n供应商\n\t\n报关单\n\t\n金额\n\t\n提醒\n\t\n入口\n\nPIN-UIQA527-PIN-01-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-01\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-02-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-02\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-03-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-03\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-04-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-04\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-05-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-05\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-06-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-06\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-07-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-07\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-08-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-08\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-09-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-09\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-10-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-10\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-11-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-11\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-12-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-12\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-13-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-13\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-14-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-14\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-15-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-15\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-16-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-16\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-17-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-17\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-18-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-18\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA-20261117-02-01\t草稿\tUIQA-20261117-02 测试供应商A\tUIQA-20261117-02\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA-20261117-02-02\t草稿\tUIQA-20261117-02 测试供应商B\tUIQA-20261117-02\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA-20261117-04-01\t已收票\tQA261112 测试供应商\tUIQA-20261117-04\tCNY 0.01\t0 个\t\n查看详情\n共 21 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "生成开票通知",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-01-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-02-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-03-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-04-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-05-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-06-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-07-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-08-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-09-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-10-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-11-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-12-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-13-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-14-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-15-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-16-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-17-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-18-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA-20261117-02-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA-20261117-02-02",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA-20261117-04-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "开票通知",
+            "状态",
+            "供应商",
+            "报关单",
+            "金额",
+            "提醒",
+            "入口"
+          ],
+          "rows": [
+            "PIN-UIQA527-PIN-01-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-01 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-02-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-02 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-03-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-03 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-04-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-04 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-05-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-05 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-06-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-06 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-07-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-07 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-08-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-08 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-09-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-09 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-10-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-10 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-11-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-11 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-12-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-12 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-13-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-13 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-14-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-14 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-15-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-15 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-16-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-16 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-17-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-17 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-18-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-18 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA-20261117-02-01 草稿 UIQA-20261117-02 测试供应商A UIQA-20261117-02 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA-20261117-02-02 草稿 UIQA-20261117-02 测试供应商B UIQA-20261117-02 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA-20261117-04-01 已收票 QA261112 测试供应商 UIQA-20261117-04 CNY 0.01 0 个 查看详情"
+          ],
+          "pager": "共 21 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "small": {
+      "route": "/purchase/invoice-notices?page_size=20",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n开票通知\n72\n开票通知\n21\n已发送\n0\n已收票\n1\n通知金额\nCNY 0.01\n待催收\n0\n开票通知列表\n通知搜索\n通知状态\n全部状态\n供应商\n输入供应商编号或名称\n报关单证 ID\n查询\n生成开票通知\n开票通知\t状态\t供应商\t报关单\t金额\t提醒\t入口\n\n开票通知\n\t\n状态\n\t\n供应商\n\t\n报关单\n\t\n金额\n\t\n提醒\n\t\n入口\n\nPIN-UIQA527-PIN-01-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-01\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-02-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-02\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-03-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-03\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-04-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-04\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-05-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-05\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-06-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-06\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-07-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-07\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-08-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-08\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-09-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-09\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-10-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-10\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-11-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-11\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-12-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-12\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-13-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-13\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-14-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-14\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-15-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-15\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-16-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-16\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-17-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-17\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-18-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-18\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA-20261117-02-01\t草稿\tUIQA-20261117-02 测试供应商A\tUIQA-20261117-02\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA-20261117-02-02\t草稿\tUIQA-20261117-02 测试供应商B\tUIQA-20261117-02\tCNY 0.00\t0 个\t\n查看详情\n共 21 条\n1\n2\n20 条/页",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "生成开票通知",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-01-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-02-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-03-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-04-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-05-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-06-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-07-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-08-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-09-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-10-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-11-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-12-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-13-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-14-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-15-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-16-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-17-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-18-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA-20261117-02-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA-20261117-02-02",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          false
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "开票通知",
+            "状态",
+            "供应商",
+            "报关单",
+            "金额",
+            "提醒",
+            "入口"
+          ],
+          "rows": [
+            "PIN-UIQA527-PIN-01-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-01 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-02-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-02 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-03-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-03 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-04-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-04 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-05-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-05 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-06-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-06 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-07-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-07 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-08-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-08 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-09-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-09 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-10-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-10 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-11-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-11 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-12-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-12 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-13-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-13 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-14-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-14 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-15-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-15 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-16-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-16 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-17-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-17 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-18-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-18 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA-20261117-02-01 草稿 UIQA-20261117-02 测试供应商A UIQA-20261117-02 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA-20261117-02-02 草稿 UIQA-20261117-02 测试供应商B UIQA-20261117-02 CNY 0.00 0 个 查看详情"
+          ],
+          "pager": "共 21 条\n1\n2\n20 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "smallShot": "screenshots/pg-purchase-invoice-notices-1-1440.png",
+    "second": {
+      "route": "/purchase/invoice-notices?page_size=20&page=2",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n开票通知\n72\n开票通知\n21\n已发送\n0\n已收票\n1\n通知金额\nCNY 0.01\n待催收\n0\n开票通知列表\n通知搜索\n通知状态\n全部状态\n供应商\n输入供应商编号或名称\n报关单证 ID\n查询\n生成开票通知\n开票通知\t状态\t供应商\t报关单\t金额\t提醒\t入口\n\n开票通知\n\t\n状态\n\t\n供应商\n\t\n报关单\n\t\n金额\n\t\n提醒\n\t\n入口\n\nPIN-UIQA-20261117-04-01\t已收票\tQA261112 测试供应商\tUIQA-20261117-04\tCNY 0.01\t0 个\t\n查看详情\n共 21 条\n1\n2\n20 条/页",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "生成开票通知",
+          false
+        ],
+        [
+          "PIN-UIQA-20261117-04-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          false
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "开票通知",
+            "状态",
+            "供应商",
+            "报关单",
+            "金额",
+            "提醒",
+            "入口"
+          ],
+          "rows": [
+            "PIN-UIQA-20261117-04-01 已收票 QA261112 测试供应商 UIQA-20261117-04 CNY 0.01 0 个 查看详情"
+          ],
+          "pager": "共 21 条\n1\n2\n20 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "secondShot": "screenshots/pg-purchase-invoice-notices-2-1440.png",
+    "reset": {
+      "route": "/purchase/invoice-notices",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n开票通知\n72\n开票通知\n21\n已发送\n0\n已收票\n1\n通知金额\nCNY 0.01\n待催收\n0\n开票通知列表\n通知搜索\n通知状态\n全部状态\n供应商\n输入供应商编号或名称\n报关单证 ID\n查询\n生成开票通知\n开票通知\t状态\t供应商\t报关单\t金额\t提醒\t入口\n\n开票通知\n\t\n状态\n\t\n供应商\n\t\n报关单\n\t\n金额\n\t\n提醒\n\t\n入口\n\nPIN-UIQA527-PIN-01-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-01\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-02-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-02\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-03-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-03\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-04-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-04\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-05-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-05\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-06-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-06\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-07-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-07\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-08-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-08\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-09-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-09\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-10-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-10\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-11-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-11\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-12-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-12\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-13-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-13\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-14-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-14\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-15-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-15\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-16-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-16\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-17-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-17\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-18-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-18\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA-20261117-02-01\t草稿\tUIQA-20261117-02 测试供应商A\tUIQA-20261117-02\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA-20261117-02-02\t草稿\tUIQA-20261117-02 测试供应商B\tUIQA-20261117-02\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA-20261117-04-01\t已收票\tQA261112 测试供应商\tUIQA-20261117-04\tCNY 0.01\t0 个\t\n查看详情\n共 21 条\n1\n50 条/页\n50 条/页",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "生成开票通知",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-01-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-02-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-03-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-04-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-05-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-06-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-07-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-08-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-09-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-10-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-11-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-12-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-13-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-14-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-15-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-16-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-17-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-18-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA-20261117-02-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA-20261117-02-02",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA-20261117-04-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "开票通知",
+            "状态",
+            "供应商",
+            "报关单",
+            "金额",
+            "提醒",
+            "入口"
+          ],
+          "rows": [
+            "PIN-UIQA527-PIN-01-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-01 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-02-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-02 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-03-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-03 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-04-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-04 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-05-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-05 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-06-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-06 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-07-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-07 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-08-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-08 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-09-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-09 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-10-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-10 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-11-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-11 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-12-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-12 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-13-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-13 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-14-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-14 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-15-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-15 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-16-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-16 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-17-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-17 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-18-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-18 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA-20261117-02-01 草稿 UIQA-20261117-02 测试供应商A UIQA-20261117-02 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA-20261117-02-02 草稿 UIQA-20261117-02 测试供应商B UIQA-20261117-02 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA-20261117-04-01 已收票 QA261112 测试供应商 UIQA-20261117-04 CNY 0.01 0 个 查看详情"
+          ],
+          "pager": "共 21 条\n1\n50 条/页\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "lastShot": "screenshots/pg-purchase-invoice-notices-50-1440.png",
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/purchase/invoice-notices",
+    "id": "C06",
+    "view": [
+      1280,
+      720
+    ],
+    "build": "index-Aek4smUD.js",
+    "time": "2026-12-17T12:13:58.931Z",
+    "before": {
+      "route": "/purchase/invoice-notices",
+      "size": [
+        1280,
+        720
+      ],
+      "body": "业务模块\n\n开票通知\n72\n开票通知\n21\n已发送\n0\n已收票\n1\n通知金额\nCNY 0.01\n待催收\n0\n开票通知列表\n通知搜索\n通知状态\n全部状态\n供应商\n输入供应商编号或名称\n报关单证 ID\n查询\n生成开票通知\n开票通知\t状态\t供应商\t报关单\t金额\t提醒\t入口\n\n开票通知\n\t\n状态\n\t\n供应商\n\t\n报关单\n\t\n金额\n\t\n提醒\n\t\n入口\n\nPIN-UIQA527-PIN-01-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-01\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-02-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-02\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-03-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-03\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-04-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-04\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-05-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-05\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-06-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-06\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-07-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-07\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-08-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-08\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-09-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-09\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-10-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-10\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-11-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-11\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-12-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-12\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-13-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-13\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-14-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-14\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-15-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-15\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-16-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-16\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-17-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-17\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-18-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-18\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA-20261117-02-01\t草稿\tUIQA-20261117-02 测试供应商A\tUIQA-20261117-02\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA-20261117-02-02\t草稿\tUIQA-20261117-02 测试供应商B\tUIQA-20261117-02\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA-20261117-04-01\t已收票\tQA261112 测试供应商\tUIQA-20261117-04\tCNY 0.01\t0 个\t\n查看详情\n共 21 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "生成开票通知",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-01-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-02-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-03-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-04-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-05-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-06-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-07-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-08-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-09-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-10-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-11-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-12-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-13-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-14-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-15-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-16-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-17-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-18-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA-20261117-02-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA-20261117-02-02",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA-20261117-04-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "开票通知",
+            "状态",
+            "供应商",
+            "报关单",
+            "金额",
+            "提醒",
+            "入口"
+          ],
+          "rows": [
+            "PIN-UIQA527-PIN-01-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-01 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-02-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-02 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-03-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-03 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-04-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-04 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-05-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-05 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-06-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-06 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-07-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-07 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-08-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-08 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-09-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-09 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-10-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-10 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-11-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-11 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-12-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-12 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-13-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-13 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-14-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-14 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-15-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-15 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-16-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-16 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-17-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-17 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-18-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-18 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA-20261117-02-01 草稿 UIQA-20261117-02 测试供应商A UIQA-20261117-02 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA-20261117-02-02 草稿 UIQA-20261117-02 测试供应商B UIQA-20261117-02 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA-20261117-04-01 已收票 QA261112 测试供应商 UIQA-20261117-04 CNY 0.01 0 个 查看详情"
+          ],
+          "pager": "共 21 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "small": {
+      "route": "/purchase/invoice-notices?page_size=20",
+      "size": [
+        1280,
+        720
+      ],
+      "body": "业务模块\n\n开票通知\n72\n开票通知\n21\n已发送\n0\n已收票\n1\n通知金额\nCNY 0.01\n待催收\n0\n开票通知列表\n通知搜索\n通知状态\n全部状态\n供应商\n输入供应商编号或名称\n报关单证 ID\n查询\n生成开票通知\n开票通知\t状态\t供应商\t报关单\t金额\t提醒\t入口\n\n开票通知\n\t\n状态\n\t\n供应商\n\t\n报关单\n\t\n金额\n\t\n提醒\n\t\n入口\n\nPIN-UIQA527-PIN-01-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-01\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-02-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-02\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-03-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-03\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-04-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-04\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-05-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-05\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-06-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-06\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-07-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-07\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-08-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-08\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-09-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-09\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-10-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-10\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-11-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-11\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-12-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-12\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-13-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-13\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-14-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-14\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-15-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-15\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-16-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-16\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-17-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-17\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-18-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-18\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA-20261117-02-01\t草稿\tUIQA-20261117-02 测试供应商A\tUIQA-20261117-02\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA-20261117-02-02\t草稿\tUIQA-20261117-02 测试供应商B\tUIQA-20261117-02\tCNY 0.00\t0 个\t\n查看详情\n共 21 条\n1\n2\n20 条/页",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "生成开票通知",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-01-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-02-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-03-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-04-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-05-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-06-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-07-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-08-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-09-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-10-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-11-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-12-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-13-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-14-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-15-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-16-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-17-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-18-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA-20261117-02-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA-20261117-02-02",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          false
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "开票通知",
+            "状态",
+            "供应商",
+            "报关单",
+            "金额",
+            "提醒",
+            "入口"
+          ],
+          "rows": [
+            "PIN-UIQA527-PIN-01-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-01 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-02-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-02 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-03-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-03 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-04-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-04 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-05-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-05 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-06-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-06 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-07-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-07 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-08-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-08 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-09-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-09 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-10-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-10 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-11-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-11 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-12-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-12 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-13-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-13 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-14-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-14 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-15-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-15 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-16-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-16 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-17-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-17 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-18-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-18 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA-20261117-02-01 草稿 UIQA-20261117-02 测试供应商A UIQA-20261117-02 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA-20261117-02-02 草稿 UIQA-20261117-02 测试供应商B UIQA-20261117-02 CNY 0.00 0 个 查看详情"
+          ],
+          "pager": "共 21 条\n1\n2\n20 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "smallShot": "screenshots/pg-purchase-invoice-notices-1-1280.png",
+    "second": {
+      "route": "/purchase/invoice-notices?page_size=20&page=2",
+      "size": [
+        1280,
+        720
+      ],
+      "body": "业务模块\n\n开票通知\n72\n开票通知\n21\n已发送\n0\n已收票\n1\n通知金额\nCNY 0.01\n待催收\n0\n开票通知列表\n通知搜索\n通知状态\n全部状态\n供应商\n输入供应商编号或名称\n报关单证 ID\n查询\n生成开票通知\n开票通知\t状态\t供应商\t报关单\t金额\t提醒\t入口\n\n开票通知\n\t\n状态\n\t\n供应商\n\t\n报关单\n\t\n金额\n\t\n提醒\n\t\n入口\n\nPIN-UIQA-20261117-04-01\t已收票\tQA261112 测试供应商\tUIQA-20261117-04\tCNY 0.01\t0 个\t\n查看详情\n共 21 条\n1\n2\n20 条/页",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "生成开票通知",
+          false
+        ],
+        [
+          "PIN-UIQA-20261117-04-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          false
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "开票通知",
+            "状态",
+            "供应商",
+            "报关单",
+            "金额",
+            "提醒",
+            "入口"
+          ],
+          "rows": [
+            "PIN-UIQA-20261117-04-01 已收票 QA261112 测试供应商 UIQA-20261117-04 CNY 0.01 0 个 查看详情"
+          ],
+          "pager": "共 21 条\n1\n2\n20 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "secondShot": "screenshots/pg-purchase-invoice-notices-2-1280.png",
+    "reset": {
+      "route": "/purchase/invoice-notices",
+      "size": [
+        1280,
+        720
+      ],
+      "body": "业务模块\n\n开票通知\n72\n开票通知\n21\n已发送\n0\n已收票\n1\n通知金额\nCNY 0.01\n待催收\n0\n开票通知列表\n通知搜索\n通知状态\n全部状态\n供应商\n输入供应商编号或名称\n报关单证 ID\n查询\n生成开票通知\n开票通知\t状态\t供应商\t报关单\t金额\t提醒\t入口\n\n开票通知\n\t\n状态\n\t\n供应商\n\t\n报关单\n\t\n金额\n\t\n提醒\n\t\n入口\n\nPIN-UIQA527-PIN-01-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-01\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-02-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-02\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-03-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-03\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-04-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-04\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-05-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-05\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-06-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-06\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-07-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-07\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-08-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-08\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-09-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-09\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-10-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-10\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-11-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-11\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-12-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-12\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-13-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-13\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-14-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-14\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-15-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-15\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-16-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-16\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-17-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-17\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-18-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-18\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA-20261117-02-01\t草稿\tUIQA-20261117-02 测试供应商A\tUIQA-20261117-02\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA-20261117-02-02\t草稿\tUIQA-20261117-02 测试供应商B\tUIQA-20261117-02\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA-20261117-04-01\t已收票\tQA261112 测试供应商\tUIQA-20261117-04\tCNY 0.01\t0 个\t\n查看详情\n共 21 条\n1\n50 条/页\n50 条/页",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "生成开票通知",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-01-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-02-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-03-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-04-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-05-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-06-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-07-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-08-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-09-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-10-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-11-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-12-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-13-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-14-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-15-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-16-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-17-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-18-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA-20261117-02-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA-20261117-02-02",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA-20261117-04-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "开票通知",
+            "状态",
+            "供应商",
+            "报关单",
+            "金额",
+            "提醒",
+            "入口"
+          ],
+          "rows": [
+            "PIN-UIQA527-PIN-01-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-01 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-02-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-02 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-03-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-03 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-04-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-04 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-05-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-05 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-06-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-06 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-07-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-07 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-08-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-08 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-09-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-09 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-10-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-10 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-11-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-11 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-12-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-12 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-13-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-13 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-14-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-14 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-15-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-15 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-16-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-16 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-17-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-17 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-18-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-18 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA-20261117-02-01 草稿 UIQA-20261117-02 测试供应商A UIQA-20261117-02 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA-20261117-02-02 草稿 UIQA-20261117-02 测试供应商B UIQA-20261117-02 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA-20261117-04-01 已收票 QA261112 测试供应商 UIQA-20261117-04 CNY 0.01 0 个 查看详情"
+          ],
+          "pager": "共 21 条\n1\n50 条/页\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "lastShot": "screenshots/pg-purchase-invoice-notices-50-1280.png",
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/purchase/invoice-notices",
+    "id": "C06",
+    "view": [
+      390,
+      844
+    ],
+    "build": "index-Aek4smUD.js",
+    "time": "2026-12-17T12:14:02.447Z",
+    "before": {
+      "route": "/purchase/invoice-notices",
+      "size": [
+        390,
+        844
+      ],
+      "body": "业务模块\n\n开票通知\n72\n开票通知\n21\n已发送\n0\n已收票\n1\n通知金额\nCNY 0.01\n待催收\n0\n开票通知列表\n通知搜索\n通知状态\n全部状态\n供应商\n输入供应商编号或名称\n报关单证 ID\n查询\n生成开票通知\n开票通知\t状态\t供应商\t报关单\t金额\t提醒\t入口\n\n开票通知\n\t\n状态\n\t\n供应商\n\t\n报关单\n\t\n金额\n\t\n提醒\n\t\n入口\n\nPIN-UIQA527-PIN-01-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-01\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-02-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-02\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-03-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-03\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-04-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-04\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-05-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-05\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-06-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-06\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-07-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-07\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-08-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-08\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-09-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-09\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-10-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-10\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-11-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-11\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-12-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-12\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-13-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-13\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-14-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-14\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-15-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-15\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-16-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-16\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-17-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-17\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-18-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-18\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA-20261117-02-01\t草稿\tUIQA-20261117-02 测试供应商A\tUIQA-20261117-02\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA-20261117-02-02\t草稿\tUIQA-20261117-02 测试供应商B\tUIQA-20261117-02\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA-20261117-04-01\t已收票\tQA261112 测试供应商\tUIQA-20261117-04\tCNY 0.01\t0 个\t\n查看详情\n共 21 条\n1",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "生成开票通知",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-01-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-02-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-03-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-04-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-05-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-06-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-07-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-08-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-09-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-10-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-11-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-12-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-13-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-14-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-15-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-16-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-17-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-18-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA-20261117-02-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA-20261117-02-02",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA-20261117-04-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "开票通知",
+            "状态",
+            "供应商",
+            "报关单",
+            "金额",
+            "提醒",
+            "入口"
+          ],
+          "rows": [
+            "PIN-UIQA527-PIN-01-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-01 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-02-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-02 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-03-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-03 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-04-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-04 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-05-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-05 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-06-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-06 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-07-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-07 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-08-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-08 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-09-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-09 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-10-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-10 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-11-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-11 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-12-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-12 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-13-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-13 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-14-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-14 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-15-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-15 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-16-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-16 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-17-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-17 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-18-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-18 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA-20261117-02-01 草稿 UIQA-20261117-02 测试供应商A UIQA-20261117-02 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA-20261117-02-02 草稿 UIQA-20261117-02 测试供应商B UIQA-20261117-02 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA-20261117-04-01 已收票 QA261112 测试供应商 UIQA-20261117-04 CNY 0.01 0 个 查看详情"
+          ],
+          "pager": "共 21 条\n1",
+          "sorting": 0
+        }
+      ]
+    },
+    "small": {
+      "route": "/purchase/invoice-notices?page_size=20",
+      "size": [
+        390,
+        844
+      ],
+      "body": "业务模块\n\n开票通知\n72\n开票通知\n21\n已发送\n0\n已收票\n1\n通知金额\nCNY 0.01\n待催收\n0\n开票通知列表\n通知搜索\n通知状态\n全部状态\n供应商\n输入供应商编号或名称\n报关单证 ID\n查询\n生成开票通知\n开票通知\t状态\t供应商\t报关单\t金额\t提醒\t入口\n\n开票通知\n\t\n状态\n\t\n供应商\n\t\n报关单\n\t\n金额\n\t\n提醒\n\t\n入口\n\nPIN-UIQA527-PIN-01-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-01\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-02-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-02\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-03-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-03\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-04-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-04\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-05-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-05\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-06-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-06\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-07-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-07\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-08-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-08\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-09-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-09\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-10-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-10\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-11-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-11\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-12-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-12\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-13-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-13\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-14-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-14\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-15-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-15\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-16-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-16\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-17-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-17\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-18-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-18\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA-20261117-02-01\t草稿\tUIQA-20261117-02 测试供应商A\tUIQA-20261117-02\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA-20261117-02-02\t草稿\tUIQA-20261117-02 测试供应商B\tUIQA-20261117-02\tCNY 0.00\t0 个\t\n查看详情\n共 21 条\n1\n2",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "生成开票通知",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-01-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-02-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-03-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-04-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-05-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-06-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-07-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-08-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-09-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-10-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-11-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-12-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-13-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-14-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-15-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-16-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-17-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-18-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA-20261117-02-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA-20261117-02-02",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          false
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "开票通知",
+            "状态",
+            "供应商",
+            "报关单",
+            "金额",
+            "提醒",
+            "入口"
+          ],
+          "rows": [
+            "PIN-UIQA527-PIN-01-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-01 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-02-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-02 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-03-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-03 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-04-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-04 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-05-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-05 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-06-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-06 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-07-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-07 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-08-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-08 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-09-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-09 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-10-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-10 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-11-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-11 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-12-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-12 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-13-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-13 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-14-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-14 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-15-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-15 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-16-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-16 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-17-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-17 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-18-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-18 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA-20261117-02-01 草稿 UIQA-20261117-02 测试供应商A UIQA-20261117-02 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA-20261117-02-02 草稿 UIQA-20261117-02 测试供应商B UIQA-20261117-02 CNY 0.00 0 个 查看详情"
+          ],
+          "pager": "共 21 条\n1\n2",
+          "sorting": 0
+        }
+      ]
+    },
+    "smallShot": "screenshots/pg-purchase-invoice-notices-1-390.png",
+    "second": {
+      "route": "/purchase/invoice-notices?page_size=20&page=2",
+      "size": [
+        390,
+        844
+      ],
+      "body": "业务模块\n\n开票通知\n72\n开票通知\n21\n已发送\n0\n已收票\n1\n通知金额\nCNY 0.01\n待催收\n0\n开票通知列表\n通知搜索\n通知状态\n全部状态\n供应商\n输入供应商编号或名称\n报关单证 ID\n查询\n生成开票通知\n开票通知\t状态\t供应商\t报关单\t金额\t提醒\t入口\n\n开票通知\n\t\n状态\n\t\n供应商\n\t\n报关单\n\t\n金额\n\t\n提醒\n\t\n入口\n\nPIN-UIQA-20261117-04-01\t已收票\tQA261112 测试供应商\tUIQA-20261117-04\tCNY 0.01\t0 个\t\n查看详情\n共 21 条\n1\n2",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "生成开票通知",
+          false
+        ],
+        [
+          "PIN-UIQA-20261117-04-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          false
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "开票通知",
+            "状态",
+            "供应商",
+            "报关单",
+            "金额",
+            "提醒",
+            "入口"
+          ],
+          "rows": [
+            "PIN-UIQA-20261117-04-01 已收票 QA261112 测试供应商 UIQA-20261117-04 CNY 0.01 0 个 查看详情"
+          ],
+          "pager": "共 21 条\n1\n2",
+          "sorting": 0
+        }
+      ]
+    },
+    "secondShot": "screenshots/pg-purchase-invoice-notices-2-390.png",
+    "first": {
+      "route": "/purchase/invoice-notices?page_size=20",
+      "size": [
+        390,
+        844
+      ],
+      "body": "业务模块\n\n开票通知\n72\n开票通知\n21\n已发送\n0\n已收票\n1\n通知金额\nCNY 0.01\n待催收\n0\n开票通知列表\n通知搜索\n通知状态\n全部状态\n供应商\n输入供应商编号或名称\n报关单证 ID\n查询\n生成开票通知\n开票通知\t状态\t供应商\t报关单\t金额\t提醒\t入口\n\n开票通知\n\t\n状态\n\t\n供应商\n\t\n报关单\n\t\n金额\n\t\n提醒\n\t\n入口\n\nPIN-UIQA527-PIN-01-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-01\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-02-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-02\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-03-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-03\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-04-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-04\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-05-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-05\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-06-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-06\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-07-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-07\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-08-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-08\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-09-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-09\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-10-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-10\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-11-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-11\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-12-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-12\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-13-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-13\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-14-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-14\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-15-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-15\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-16-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-16\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-17-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-17\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-18-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-18\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA-20261117-02-01\t草稿\tUIQA-20261117-02 测试供应商A\tUIQA-20261117-02\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA-20261117-02-02\t草稿\tUIQA-20261117-02 测试供应商B\tUIQA-20261117-02\tCNY 0.00\t0 个\t\n查看详情\n共 21 条\n1\n2",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "生成开票通知",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-01-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-02-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-03-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-04-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-05-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-06-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-07-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-08-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-09-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-10-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-11-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-12-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-13-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-14-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-15-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-16-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-17-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-18-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA-20261117-02-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA-20261117-02-02",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          false
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "开票通知",
+            "状态",
+            "供应商",
+            "报关单",
+            "金额",
+            "提醒",
+            "入口"
+          ],
+          "rows": [
+            "PIN-UIQA527-PIN-01-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-01 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-02-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-02 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-03-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-03 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-04-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-04 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-05-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-05 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-06-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-06 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-07-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-07 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-08-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-08 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-09-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-09 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-10-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-10 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-11-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-11 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-12-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-12 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-13-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-13 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-14-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-14 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-15-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-15 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-16-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-16 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-17-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-17 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-18-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-18 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA-20261117-02-01 草稿 UIQA-20261117-02 测试供应商A UIQA-20261117-02 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA-20261117-02-02 草稿 UIQA-20261117-02 测试供应商B UIQA-20261117-02 CNY 0.00 0 个 查看详情"
+          ],
+          "pager": "共 21 条\n1\n2",
+          "sorting": 0
+        }
+      ]
+    },
+    "firstShot": "screenshots/pg-purchase-invoice-notices-back-390.png",
+    "reset": {
+      "route": "/purchase/invoice-notices",
+      "size": [
+        390,
+        844
+      ],
+      "body": "业务模块\n\n开票通知\n72\n开票通知\n21\n已发送\n0\n已收票\n1\n通知金额\nCNY 0.01\n待催收\n0\n开票通知列表\n通知搜索\n通知状态\n全部状态\n供应商\n输入供应商编号或名称\n报关单证 ID\n查询\n生成开票通知\n开票通知\t状态\t供应商\t报关单\t金额\t提醒\t入口\n\n开票通知\n\t\n状态\n\t\n供应商\n\t\n报关单\n\t\n金额\n\t\n提醒\n\t\n入口\n\nPIN-UIQA527-PIN-01-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-01\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-02-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-02\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-03-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-03\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-04-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-04\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-05-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-05\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-06-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-06\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-07-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-07\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-08-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-08\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-09-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-09\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-10-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-10\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-11-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-11\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-12-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-12\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-13-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-13\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-14-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-14\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-15-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-15\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-16-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-16\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-17-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-17\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA527-PIN-18-01\t草稿\tUIQA517 分页测试供应商 UIQA517-S-18\tUIQA527-PIN-18\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA-20261117-02-01\t草稿\tUIQA-20261117-02 测试供应商A\tUIQA-20261117-02\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA-20261117-02-02\t草稿\tUIQA-20261117-02 测试供应商B\tUIQA-20261117-02\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA-20261117-04-01\t已收票\tQA261112 测试供应商\tUIQA-20261117-04\tCNY 0.01\t0 个\t\n查看详情\n共 21 条\n1",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "生成开票通知",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-01-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-02-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-03-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-04-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-05-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-06-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-07-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-08-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-09-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-10-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-11-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-12-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-13-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-14-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-15-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-16-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-17-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA527-PIN-18-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA-20261117-02-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA-20261117-02-02",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA-20261117-04-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "开票通知",
+            "状态",
+            "供应商",
+            "报关单",
+            "金额",
+            "提醒",
+            "入口"
+          ],
+          "rows": [
+            "PIN-UIQA527-PIN-01-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-01 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-02-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-02 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-03-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-03 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-04-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-04 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-05-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-05 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-06-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-06 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-07-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-07 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-08-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-08 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-09-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-09 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-10-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-10 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-11-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-11 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-12-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-12 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-13-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-13 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-14-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-14 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-15-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-15 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-16-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-16 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-17-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-17 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA527-PIN-18-01 草稿 UIQA517 分页测试供应商 UIQA517-S-18 UIQA527-PIN-18 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA-20261117-02-01 草稿 UIQA-20261117-02 测试供应商A UIQA-20261117-02 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA-20261117-02-02 草稿 UIQA-20261117-02 测试供应商B UIQA-20261117-02 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA-20261117-04-01 已收票 QA261112 测试供应商 UIQA-20261117-04 CNY 0.01 0 个 查看详情"
+          ],
+          "pager": "共 21 条\n1",
+          "sorting": 0
+        }
+      ]
+    },
+    "lastShot": "screenshots/pg-purchase-invoice-notices-50-390.png",
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/warehouse/stocktakes",
+    "id": "C06",
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-Aek4smUD.js",
+    "time": "2026-12-17T12:23:52.158Z",
+    "before": {
+      "route": "/warehouse/stocktakes",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n库存盘点\n72\n盘点单列表\n新建盘点单\n\n按仓库与库位盘点，账面数为创建时快照，审批后按差异调整库存。\n\n全部状态\n查 询\n盘点单号\t仓库\t盘点日期\t明细数\t差异\t状态\t盘点人\t审批人\t\n\n盘点单号\n\t\n仓库\n\t\n盘点日期\n\t\n明细数\n\t\n差异\n\t\n状态\n\t\n盘点人\n\t\n审批人\n\t\n \n\nST-6PU7FE\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-20\t-\t\n查看\n\nST-SJSPFH\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-19\t-\t\n查看\n\nST-6T7TW9\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-18\t-\t\n查看\n\nST-UT3HQK\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-17\t-\t\n查看\n\nST-3X4NKJ\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-16\t-\t\n查看\n\nST-4GQ7GW\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-15\t-\t\n查看\n\nST-78E8TC\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-14\t-\t\n查看\n\nST-SF2K9M\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-13\t-\t\n查看\n\nST-5YM7GS\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-12\t-\t\n查看\n\nST-TRQDDU\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-11\t-\t\n查看\n\nST-PK3KMQ\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-10\t-\t\n查看\n\nST-JDVDZ4\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-09\t-\t\n查看\n\nST-ZGVB6R\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-08\t-\t\n查看\n\nST-JVAGWU\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-07\t-\t\n查看\n\nST-C7EQBN\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-06\t-\t\n查看\n\nST-A3HRWT\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-05\t-\t\n查看\n\nST-PBBKNM\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-04\t-\t\n查看\n\nST-XE6DPR\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-03\t-\t\n查看\n\nST-SWCCFB\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-02\t-\t\n查看\n\nST-SH8UC2\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-01\t-\t\n查看\n\nST-Z5VPWB\tQA261112 测试仓库 / QA261112-A01\t2026-11-12\t1\t-21\t已审批\tQA261112 测试经办\t演示业务主管\t\n查看\n共 21 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "新建盘点单",
+          false
+        ],
+        [
+          "查 询",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "盘点单号",
+            "仓库",
+            "盘点日期",
+            "明细数",
+            "差异",
+            "状态",
+            "盘点人",
+            "审批人",
+            ""
+          ],
+          "rows": [
+            "ST-6PU7FE QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-20 - 查看",
+            "ST-SJSPFH QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-19 - 查看",
+            "ST-6T7TW9 QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-18 - 查看",
+            "ST-UT3HQK QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-17 - 查看",
+            "ST-3X4NKJ QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-16 - 查看",
+            "ST-4GQ7GW QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-15 - 查看",
+            "ST-78E8TC QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-14 - 查看",
+            "ST-SF2K9M QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-13 - 查看",
+            "ST-5YM7GS QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-12 - 查看",
+            "ST-TRQDDU QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-11 - 查看",
+            "ST-PK3KMQ QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-10 - 查看",
+            "ST-JDVDZ4 QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-09 - 查看",
+            "ST-ZGVB6R QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-08 - 查看",
+            "ST-JVAGWU QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-07 - 查看",
+            "ST-C7EQBN QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-06 - 查看",
+            "ST-A3HRWT QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-05 - 查看",
+            "ST-PBBKNM QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-04 - 查看",
+            "ST-XE6DPR QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-03 - 查看",
+            "ST-SWCCFB QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-02 - 查看",
+            "ST-SH8UC2 QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-01 - 查看",
+            "ST-Z5VPWB QA261112 测试仓库 / QA261112-A01 2026-11-12 1 -21 已审批 QA261112 测试经办 演示业务主管 查看"
+          ],
+          "pager": "共 21 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "small": {
+      "route": "/warehouse/stocktakes?page_size=20",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n库存盘点\n72\n盘点单列表\n新建盘点单\n\n按仓库与库位盘点，账面数为创建时快照，审批后按差异调整库存。\n\n全部状态\n查 询\n盘点单号\t仓库\t盘点日期\t明细数\t差异\t状态\t盘点人\t审批人\t\n\n盘点单号\n\t\n仓库\n\t\n盘点日期\n\t\n明细数\n\t\n差异\n\t\n状态\n\t\n盘点人\n\t\n审批人\n\t\n \n\nST-6PU7FE\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-20\t-\t\n查看\n\nST-SJSPFH\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-19\t-\t\n查看\n\nST-6T7TW9\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-18\t-\t\n查看\n\nST-UT3HQK\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-17\t-\t\n查看\n\nST-3X4NKJ\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-16\t-\t\n查看\n\nST-4GQ7GW\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-15\t-\t\n查看\n\nST-78E8TC\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-14\t-\t\n查看\n\nST-SF2K9M\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-13\t-\t\n查看\n\nST-5YM7GS\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-12\t-\t\n查看\n\nST-TRQDDU\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-11\t-\t\n查看\n\nST-PK3KMQ\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-10\t-\t\n查看\n\nST-JDVDZ4\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-09\t-\t\n查看\n\nST-ZGVB6R\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-08\t-\t\n查看\n\nST-JVAGWU\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-07\t-\t\n查看\n\nST-C7EQBN\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-06\t-\t\n查看\n\nST-A3HRWT\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-05\t-\t\n查看\n\nST-PBBKNM\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-04\t-\t\n查看\n\nST-XE6DPR\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-03\t-\t\n查看\n\nST-SWCCFB\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-02\t-\t\n查看\n\nST-SH8UC2\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-01\t-\t\n查看\n共 21 条\n1\n2\n20 条/页",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "新建盘点单",
+          false
+        ],
+        [
+          "查 询",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          false
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "盘点单号",
+            "仓库",
+            "盘点日期",
+            "明细数",
+            "差异",
+            "状态",
+            "盘点人",
+            "审批人",
+            ""
+          ],
+          "rows": [
+            "ST-6PU7FE QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-20 - 查看",
+            "ST-SJSPFH QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-19 - 查看",
+            "ST-6T7TW9 QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-18 - 查看",
+            "ST-UT3HQK QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-17 - 查看",
+            "ST-3X4NKJ QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-16 - 查看",
+            "ST-4GQ7GW QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-15 - 查看",
+            "ST-78E8TC QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-14 - 查看",
+            "ST-SF2K9M QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-13 - 查看",
+            "ST-5YM7GS QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-12 - 查看",
+            "ST-TRQDDU QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-11 - 查看",
+            "ST-PK3KMQ QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-10 - 查看",
+            "ST-JDVDZ4 QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-09 - 查看",
+            "ST-ZGVB6R QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-08 - 查看",
+            "ST-JVAGWU QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-07 - 查看",
+            "ST-C7EQBN QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-06 - 查看",
+            "ST-A3HRWT QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-05 - 查看",
+            "ST-PBBKNM QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-04 - 查看",
+            "ST-XE6DPR QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-03 - 查看",
+            "ST-SWCCFB QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-02 - 查看",
+            "ST-SH8UC2 QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-01 - 查看"
+          ],
+          "pager": "共 21 条\n1\n2\n20 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "smallShot": "screenshots/pg-warehouse-stocktakes-1-1440.png",
+    "second": {
+      "route": "/warehouse/stocktakes?page_size=20&page=2",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n库存盘点\n72\n盘点单列表\n新建盘点单\n\n按仓库与库位盘点，账面数为创建时快照，审批后按差异调整库存。\n\n全部状态\n查 询\n盘点单号\t仓库\t盘点日期\t明细数\t差异\t状态\t盘点人\t审批人\t\n\n盘点单号\n\t\n仓库\n\t\n盘点日期\n\t\n明细数\n\t\n差异\n\t\n状态\n\t\n盘点人\n\t\n审批人\n\t\n \n\nST-Z5VPWB\tQA261112 测试仓库 / QA261112-A01\t2026-11-12\t1\t-21\t已审批\tQA261112 测试经办\t演示业务主管\t\n查看\n共 21 条\n1\n2\n20 条/页",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "新建盘点单",
+          false
+        ],
+        [
+          "查 询",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          null,
+          false
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "盘点单号",
+            "仓库",
+            "盘点日期",
+            "明细数",
+            "差异",
+            "状态",
+            "盘点人",
+            "审批人",
+            ""
+          ],
+          "rows": [
+            "ST-Z5VPWB QA261112 测试仓库 / QA261112-A01 2026-11-12 1 -21 已审批 QA261112 测试经办 演示业务主管 查看"
+          ],
+          "pager": "共 21 条\n1\n2\n20 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "secondShot": "screenshots/pg-warehouse-stocktakes-2-1440.png",
+    "reset": {
+      "route": "/warehouse/stocktakes",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n库存盘点\n72\n盘点单列表\n新建盘点单\n\n按仓库与库位盘点，账面数为创建时快照，审批后按差异调整库存。\n\n全部状态\n查 询\n盘点单号\t仓库\t盘点日期\t明细数\t差异\t状态\t盘点人\t审批人\t\n\n盘点单号\n\t\n仓库\n\t\n盘点日期\n\t\n明细数\n\t\n差异\n\t\n状态\n\t\n盘点人\n\t\n审批人\n\t\n \n\nST-6PU7FE\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-20\t-\t\n查看\n\nST-SJSPFH\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-19\t-\t\n查看\n\nST-6T7TW9\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-18\t-\t\n查看\n\nST-UT3HQK\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-17\t-\t\n查看\n\nST-3X4NKJ\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-16\t-\t\n查看\n\nST-4GQ7GW\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-15\t-\t\n查看\n\nST-78E8TC\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-14\t-\t\n查看\n\nST-SF2K9M\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-13\t-\t\n查看\n\nST-5YM7GS\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-12\t-\t\n查看\n\nST-TRQDDU\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-11\t-\t\n查看\n\nST-PK3KMQ\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-10\t-\t\n查看\n\nST-JDVDZ4\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-09\t-\t\n查看\n\nST-ZGVB6R\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-08\t-\t\n查看\n\nST-JVAGWU\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-07\t-\t\n查看\n\nST-C7EQBN\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-06\t-\t\n查看\n\nST-A3HRWT\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-05\t-\t\n查看\n\nST-PBBKNM\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-04\t-\t\n查看\n\nST-XE6DPR\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-03\t-\t\n查看\n\nST-SWCCFB\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-02\t-\t\n查看\n\nST-SH8UC2\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-01\t-\t\n查看\n\nST-Z5VPWB\tQA261112 测试仓库 / QA261112-A01\t2026-11-12\t1\t-21\t已审批\tQA261112 测试经办\t演示业务主管\t\n查看\n共 21 条\n1\n50 条/页\n50 条/页",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "新建盘点单",
+          false
+        ],
+        [
+          "查 询",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "盘点单号",
+            "仓库",
+            "盘点日期",
+            "明细数",
+            "差异",
+            "状态",
+            "盘点人",
+            "审批人",
+            ""
+          ],
+          "rows": [
+            "ST-6PU7FE QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-20 - 查看",
+            "ST-SJSPFH QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-19 - 查看",
+            "ST-6T7TW9 QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-18 - 查看",
+            "ST-UT3HQK QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-17 - 查看",
+            "ST-3X4NKJ QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-16 - 查看",
+            "ST-4GQ7GW QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-15 - 查看",
+            "ST-78E8TC QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-14 - 查看",
+            "ST-SF2K9M QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-13 - 查看",
+            "ST-5YM7GS QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-12 - 查看",
+            "ST-TRQDDU QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-11 - 查看",
+            "ST-PK3KMQ QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-10 - 查看",
+            "ST-JDVDZ4 QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-09 - 查看",
+            "ST-ZGVB6R QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-08 - 查看",
+            "ST-JVAGWU QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-07 - 查看",
+            "ST-C7EQBN QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-06 - 查看",
+            "ST-A3HRWT QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-05 - 查看",
+            "ST-PBBKNM QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-04 - 查看",
+            "ST-XE6DPR QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-03 - 查看",
+            "ST-SWCCFB QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-02 - 查看",
+            "ST-SH8UC2 QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-01 - 查看",
+            "ST-Z5VPWB QA261112 测试仓库 / QA261112-A01 2026-11-12 1 -21 已审批 QA261112 测试经办 演示业务主管 查看"
+          ],
+          "pager": "共 21 条\n1\n50 条/页\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "lastShot": "screenshots/pg-warehouse-stocktakes-50-1440.png",
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/warehouse/stocktakes",
+    "id": "C06",
+    "view": [
+      1280,
+      720
+    ],
+    "build": "index-Aek4smUD.js",
+    "time": "2026-12-17T12:23:55.496Z",
+    "before": {
+      "route": "/warehouse/stocktakes",
+      "size": [
+        1280,
+        720
+      ],
+      "body": "业务模块\n\n库存盘点\n72\n盘点单列表\n新建盘点单\n\n按仓库与库位盘点，账面数为创建时快照，审批后按差异调整库存。\n\n全部状态\n查 询\n盘点单号\t仓库\t盘点日期\t明细数\t差异\t状态\t盘点人\t审批人\t\n\n盘点单号\n\t\n仓库\n\t\n盘点日期\n\t\n明细数\n\t\n差异\n\t\n状态\n\t\n盘点人\n\t\n审批人\n\t\n \n\nST-6PU7FE\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-20\t-\t\n查看\n\nST-SJSPFH\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-19\t-\t\n查看\n\nST-6T7TW9\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-18\t-\t\n查看\n\nST-UT3HQK\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-17\t-\t\n查看\n\nST-3X4NKJ\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-16\t-\t\n查看\n\nST-4GQ7GW\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-15\t-\t\n查看\n\nST-78E8TC\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-14\t-\t\n查看\n\nST-SF2K9M\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-13\t-\t\n查看\n\nST-5YM7GS\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-12\t-\t\n查看\n\nST-TRQDDU\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-11\t-\t\n查看\n\nST-PK3KMQ\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-10\t-\t\n查看\n\nST-JDVDZ4\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-09\t-\t\n查看\n\nST-ZGVB6R\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-08\t-\t\n查看\n\nST-JVAGWU\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-07\t-\t\n查看\n\nST-C7EQBN\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-06\t-\t\n查看\n\nST-A3HRWT\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-05\t-\t\n查看\n\nST-PBBKNM\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-04\t-\t\n查看\n\nST-XE6DPR\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-03\t-\t\n查看\n\nST-SWCCFB\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-02\t-\t\n查看\n\nST-SH8UC2\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-01\t-\t\n查看\n\nST-Z5VPWB\tQA261112 测试仓库 / QA261112-A01\t2026-11-12\t1\t-21\t已审批\tQA261112 测试经办\t演示业务主管\t\n查看\n共 21 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "新建盘点单",
+          false
+        ],
+        [
+          "查 询",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "盘点单号",
+            "仓库",
+            "盘点日期",
+            "明细数",
+            "差异",
+            "状态",
+            "盘点人",
+            "审批人",
+            ""
+          ],
+          "rows": [
+            "ST-6PU7FE QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-20 - 查看",
+            "ST-SJSPFH QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-19 - 查看",
+            "ST-6T7TW9 QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-18 - 查看",
+            "ST-UT3HQK QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-17 - 查看",
+            "ST-3X4NKJ QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-16 - 查看",
+            "ST-4GQ7GW QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-15 - 查看",
+            "ST-78E8TC QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-14 - 查看",
+            "ST-SF2K9M QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-13 - 查看",
+            "ST-5YM7GS QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-12 - 查看",
+            "ST-TRQDDU QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-11 - 查看",
+            "ST-PK3KMQ QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-10 - 查看",
+            "ST-JDVDZ4 QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-09 - 查看",
+            "ST-ZGVB6R QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-08 - 查看",
+            "ST-JVAGWU QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-07 - 查看",
+            "ST-C7EQBN QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-06 - 查看",
+            "ST-A3HRWT QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-05 - 查看",
+            "ST-PBBKNM QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-04 - 查看",
+            "ST-XE6DPR QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-03 - 查看",
+            "ST-SWCCFB QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-02 - 查看",
+            "ST-SH8UC2 QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-01 - 查看",
+            "ST-Z5VPWB QA261112 测试仓库 / QA261112-A01 2026-11-12 1 -21 已审批 QA261112 测试经办 演示业务主管 查看"
+          ],
+          "pager": "共 21 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "small": {
+      "route": "/warehouse/stocktakes?page_size=20",
+      "size": [
+        1280,
+        720
+      ],
+      "body": "业务模块\n\n库存盘点\n72\n盘点单列表\n新建盘点单\n\n按仓库与库位盘点，账面数为创建时快照，审批后按差异调整库存。\n\n全部状态\n查 询\n盘点单号\t仓库\t盘点日期\t明细数\t差异\t状态\t盘点人\t审批人\t\n\n盘点单号\n\t\n仓库\n\t\n盘点日期\n\t\n明细数\n\t\n差异\n\t\n状态\n\t\n盘点人\n\t\n审批人\n\t\n \n\nST-6PU7FE\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-20\t-\t\n查看\n\nST-SJSPFH\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-19\t-\t\n查看\n\nST-6T7TW9\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-18\t-\t\n查看\n\nST-UT3HQK\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-17\t-\t\n查看\n\nST-3X4NKJ\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-16\t-\t\n查看\n\nST-4GQ7GW\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-15\t-\t\n查看\n\nST-78E8TC\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-14\t-\t\n查看\n\nST-SF2K9M\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-13\t-\t\n查看\n\nST-5YM7GS\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-12\t-\t\n查看\n\nST-TRQDDU\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-11\t-\t\n查看\n\nST-PK3KMQ\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-10\t-\t\n查看\n\nST-JDVDZ4\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-09\t-\t\n查看\n\nST-ZGVB6R\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-08\t-\t\n查看\n\nST-JVAGWU\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-07\t-\t\n查看\n\nST-C7EQBN\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-06\t-\t\n查看\n\nST-A3HRWT\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-05\t-\t\n查看\n\nST-PBBKNM\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-04\t-\t\n查看\n\nST-XE6DPR\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-03\t-\t\n查看\n\nST-SWCCFB\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-02\t-\t\n查看\n\nST-SH8UC2\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-01\t-\t\n查看\n共 21 条\n1\n2\n20 条/页",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "新建盘点单",
+          false
+        ],
+        [
+          "查 询",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          false
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "盘点单号",
+            "仓库",
+            "盘点日期",
+            "明细数",
+            "差异",
+            "状态",
+            "盘点人",
+            "审批人",
+            ""
+          ],
+          "rows": [
+            "ST-6PU7FE QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-20 - 查看",
+            "ST-SJSPFH QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-19 - 查看",
+            "ST-6T7TW9 QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-18 - 查看",
+            "ST-UT3HQK QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-17 - 查看",
+            "ST-3X4NKJ QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-16 - 查看",
+            "ST-4GQ7GW QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-15 - 查看",
+            "ST-78E8TC QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-14 - 查看",
+            "ST-SF2K9M QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-13 - 查看",
+            "ST-5YM7GS QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-12 - 查看",
+            "ST-TRQDDU QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-11 - 查看",
+            "ST-PK3KMQ QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-10 - 查看",
+            "ST-JDVDZ4 QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-09 - 查看",
+            "ST-ZGVB6R QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-08 - 查看",
+            "ST-JVAGWU QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-07 - 查看",
+            "ST-C7EQBN QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-06 - 查看",
+            "ST-A3HRWT QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-05 - 查看",
+            "ST-PBBKNM QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-04 - 查看",
+            "ST-XE6DPR QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-03 - 查看",
+            "ST-SWCCFB QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-02 - 查看",
+            "ST-SH8UC2 QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-01 - 查看"
+          ],
+          "pager": "共 21 条\n1\n2\n20 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "smallShot": "screenshots/pg-warehouse-stocktakes-1-1280.png",
+    "second": {
+      "route": "/warehouse/stocktakes?page_size=20&page=2",
+      "size": [
+        1280,
+        720
+      ],
+      "body": "业务模块\n\n库存盘点\n72\n盘点单列表\n新建盘点单\n\n按仓库与库位盘点，账面数为创建时快照，审批后按差异调整库存。\n\n全部状态\n查 询\n盘点单号\t仓库\t盘点日期\t明细数\t差异\t状态\t盘点人\t审批人\t\n\n盘点单号\n\t\n仓库\n\t\n盘点日期\n\t\n明细数\n\t\n差异\n\t\n状态\n\t\n盘点人\n\t\n审批人\n\t\n \n\nST-Z5VPWB\tQA261112 测试仓库 / QA261112-A01\t2026-11-12\t1\t-21\t已审批\tQA261112 测试经办\t演示业务主管\t\n查看\n共 21 条\n1\n2\n20 条/页",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "新建盘点单",
+          false
+        ],
+        [
+          "查 询",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          null,
+          false
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "盘点单号",
+            "仓库",
+            "盘点日期",
+            "明细数",
+            "差异",
+            "状态",
+            "盘点人",
+            "审批人",
+            ""
+          ],
+          "rows": [
+            "ST-Z5VPWB QA261112 测试仓库 / QA261112-A01 2026-11-12 1 -21 已审批 QA261112 测试经办 演示业务主管 查看"
+          ],
+          "pager": "共 21 条\n1\n2\n20 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "secondShot": "screenshots/pg-warehouse-stocktakes-2-1280.png",
+    "reset": {
+      "route": "/warehouse/stocktakes",
+      "size": [
+        1280,
+        720
+      ],
+      "body": "业务模块\n\n库存盘点\n72\n盘点单列表\n新建盘点单\n\n按仓库与库位盘点，账面数为创建时快照，审批后按差异调整库存。\n\n全部状态\n查 询\n盘点单号\t仓库\t盘点日期\t明细数\t差异\t状态\t盘点人\t审批人\t\n\n盘点单号\n\t\n仓库\n\t\n盘点日期\n\t\n明细数\n\t\n差异\n\t\n状态\n\t\n盘点人\n\t\n审批人\n\t\n \n\nST-6PU7FE\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-20\t-\t\n查看\n\nST-SJSPFH\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-19\t-\t\n查看\n\nST-6T7TW9\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-18\t-\t\n查看\n\nST-UT3HQK\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-17\t-\t\n查看\n\nST-3X4NKJ\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-16\t-\t\n查看\n\nST-4GQ7GW\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-15\t-\t\n查看\n\nST-78E8TC\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-14\t-\t\n查看\n\nST-SF2K9M\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-13\t-\t\n查看\n\nST-5YM7GS\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-12\t-\t\n查看\n\nST-TRQDDU\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-11\t-\t\n查看\n\nST-PK3KMQ\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-10\t-\t\n查看\n\nST-JDVDZ4\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-09\t-\t\n查看\n\nST-ZGVB6R\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-08\t-\t\n查看\n\nST-JVAGWU\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-07\t-\t\n查看\n\nST-C7EQBN\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-06\t-\t\n查看\n\nST-A3HRWT\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-05\t-\t\n查看\n\nST-PBBKNM\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-04\t-\t\n查看\n\nST-XE6DPR\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-03\t-\t\n查看\n\nST-SWCCFB\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-02\t-\t\n查看\n\nST-SH8UC2\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-01\t-\t\n查看\n\nST-Z5VPWB\tQA261112 测试仓库 / QA261112-A01\t2026-11-12\t1\t-21\t已审批\tQA261112 测试经办\t演示业务主管\t\n查看\n共 21 条\n1\n50 条/页\n50 条/页",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "新建盘点单",
+          false
+        ],
+        [
+          "查 询",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "盘点单号",
+            "仓库",
+            "盘点日期",
+            "明细数",
+            "差异",
+            "状态",
+            "盘点人",
+            "审批人",
+            ""
+          ],
+          "rows": [
+            "ST-6PU7FE QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-20 - 查看",
+            "ST-SJSPFH QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-19 - 查看",
+            "ST-6T7TW9 QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-18 - 查看",
+            "ST-UT3HQK QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-17 - 查看",
+            "ST-3X4NKJ QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-16 - 查看",
+            "ST-4GQ7GW QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-15 - 查看",
+            "ST-78E8TC QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-14 - 查看",
+            "ST-SF2K9M QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-13 - 查看",
+            "ST-5YM7GS QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-12 - 查看",
+            "ST-TRQDDU QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-11 - 查看",
+            "ST-PK3KMQ QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-10 - 查看",
+            "ST-JDVDZ4 QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-09 - 查看",
+            "ST-ZGVB6R QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-08 - 查看",
+            "ST-JVAGWU QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-07 - 查看",
+            "ST-C7EQBN QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-06 - 查看",
+            "ST-A3HRWT QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-05 - 查看",
+            "ST-PBBKNM QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-04 - 查看",
+            "ST-XE6DPR QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-03 - 查看",
+            "ST-SWCCFB QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-02 - 查看",
+            "ST-SH8UC2 QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-01 - 查看",
+            "ST-Z5VPWB QA261112 测试仓库 / QA261112-A01 2026-11-12 1 -21 已审批 QA261112 测试经办 演示业务主管 查看"
+          ],
+          "pager": "共 21 条\n1\n50 条/页\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "lastShot": "screenshots/pg-warehouse-stocktakes-50-1280.png",
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/warehouse/stocktakes",
+    "id": "C06",
+    "view": [
+      390,
+      844
+    ],
+    "build": "index-Aek4smUD.js",
+    "time": "2026-12-17T12:23:59.215Z",
+    "before": {
+      "route": "/warehouse/stocktakes",
+      "size": [
+        390,
+        844
+      ],
+      "body": "业务模块\n\n库存盘点\n72\n盘点单列表\n新建盘点单\n\n按仓库与库位盘点，账面数为创建时快照，审批后按差异调整库存。\n\n全部状态\n查 询\n盘点单号\t仓库\t盘点日期\t明细数\t差异\t状态\t盘点人\t审批人\t\n\n盘点单号\n\t\n仓库\n\t\n盘点日期\n\t\n明细数\n\t\n差异\n\t\n状态\n\t\n盘点人\n\t\n审批人\n\t\n \n\nST-6PU7FE\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-20\t-\t\n查看\n\nST-SJSPFH\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-19\t-\t\n查看\n\nST-6T7TW9\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-18\t-\t\n查看\n\nST-UT3HQK\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-17\t-\t\n查看\n\nST-3X4NKJ\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-16\t-\t\n查看\n\nST-4GQ7GW\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-15\t-\t\n查看\n\nST-78E8TC\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-14\t-\t\n查看\n\nST-SF2K9M\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-13\t-\t\n查看\n\nST-5YM7GS\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-12\t-\t\n查看\n\nST-TRQDDU\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-11\t-\t\n查看\n\nST-PK3KMQ\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-10\t-\t\n查看\n\nST-JDVDZ4\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-09\t-\t\n查看\n\nST-ZGVB6R\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-08\t-\t\n查看\n\nST-JVAGWU\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-07\t-\t\n查看\n\nST-C7EQBN\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-06\t-\t\n查看\n\nST-A3HRWT\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-05\t-\t\n查看\n\nST-PBBKNM\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-04\t-\t\n查看\n\nST-XE6DPR\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-03\t-\t\n查看\n\nST-SWCCFB\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-02\t-\t\n查看\n\nST-SH8UC2\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-01\t-\t\n查看\n\nST-Z5VPWB\tQA261112 测试仓库 / QA261112-A01\t2026-11-12\t1\t-21\t已审批\tQA261112 测试经办\t演示业务主管\t\n查看\n共 21 条\n1",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "新建盘点单",
+          false
+        ],
+        [
+          "查 询",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "盘点单号",
+            "仓库",
+            "盘点日期",
+            "明细数",
+            "差异",
+            "状态",
+            "盘点人",
+            "审批人",
+            ""
+          ],
+          "rows": [
+            "ST-6PU7FE QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-20 - 查看",
+            "ST-SJSPFH QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-19 - 查看",
+            "ST-6T7TW9 QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-18 - 查看",
+            "ST-UT3HQK QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-17 - 查看",
+            "ST-3X4NKJ QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-16 - 查看",
+            "ST-4GQ7GW QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-15 - 查看",
+            "ST-78E8TC QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-14 - 查看",
+            "ST-SF2K9M QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-13 - 查看",
+            "ST-5YM7GS QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-12 - 查看",
+            "ST-TRQDDU QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-11 - 查看",
+            "ST-PK3KMQ QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-10 - 查看",
+            "ST-JDVDZ4 QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-09 - 查看",
+            "ST-ZGVB6R QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-08 - 查看",
+            "ST-JVAGWU QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-07 - 查看",
+            "ST-C7EQBN QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-06 - 查看",
+            "ST-A3HRWT QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-05 - 查看",
+            "ST-PBBKNM QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-04 - 查看",
+            "ST-XE6DPR QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-03 - 查看",
+            "ST-SWCCFB QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-02 - 查看",
+            "ST-SH8UC2 QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-01 - 查看",
+            "ST-Z5VPWB QA261112 测试仓库 / QA261112-A01 2026-11-12 1 -21 已审批 QA261112 测试经办 演示业务主管 查看"
+          ],
+          "pager": "共 21 条\n1",
+          "sorting": 0
+        }
+      ]
+    },
+    "small": {
+      "route": "/warehouse/stocktakes?page_size=20",
+      "size": [
+        390,
+        844
+      ],
+      "body": "业务模块\n\n库存盘点\n72\n盘点单列表\n新建盘点单\n\n按仓库与库位盘点，账面数为创建时快照，审批后按差异调整库存。\n\n全部状态\n查 询\n盘点单号\t仓库\t盘点日期\t明细数\t差异\t状态\t盘点人\t审批人\t\n\n盘点单号\n\t\n仓库\n\t\n盘点日期\n\t\n明细数\n\t\n差异\n\t\n状态\n\t\n盘点人\n\t\n审批人\n\t\n \n\nST-6PU7FE\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-20\t-\t\n查看\n\nST-SJSPFH\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-19\t-\t\n查看\n\nST-6T7TW9\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-18\t-\t\n查看\n\nST-UT3HQK\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-17\t-\t\n查看\n\nST-3X4NKJ\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-16\t-\t\n查看\n\nST-4GQ7GW\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-15\t-\t\n查看\n\nST-78E8TC\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-14\t-\t\n查看\n\nST-SF2K9M\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-13\t-\t\n查看\n\nST-5YM7GS\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-12\t-\t\n查看\n\nST-TRQDDU\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-11\t-\t\n查看\n\nST-PK3KMQ\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-10\t-\t\n查看\n\nST-JDVDZ4\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-09\t-\t\n查看\n\nST-ZGVB6R\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-08\t-\t\n查看\n\nST-JVAGWU\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-07\t-\t\n查看\n\nST-C7EQBN\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-06\t-\t\n查看\n\nST-A3HRWT\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-05\t-\t\n查看\n\nST-PBBKNM\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-04\t-\t\n查看\n\nST-XE6DPR\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-03\t-\t\n查看\n\nST-SWCCFB\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-02\t-\t\n查看\n\nST-SH8UC2\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-01\t-\t\n查看\n共 21 条\n1\n2",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "新建盘点单",
+          false
+        ],
+        [
+          "查 询",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          false
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "盘点单号",
+            "仓库",
+            "盘点日期",
+            "明细数",
+            "差异",
+            "状态",
+            "盘点人",
+            "审批人",
+            ""
+          ],
+          "rows": [
+            "ST-6PU7FE QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-20 - 查看",
+            "ST-SJSPFH QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-19 - 查看",
+            "ST-6T7TW9 QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-18 - 查看",
+            "ST-UT3HQK QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-17 - 查看",
+            "ST-3X4NKJ QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-16 - 查看",
+            "ST-4GQ7GW QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-15 - 查看",
+            "ST-78E8TC QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-14 - 查看",
+            "ST-SF2K9M QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-13 - 查看",
+            "ST-5YM7GS QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-12 - 查看",
+            "ST-TRQDDU QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-11 - 查看",
+            "ST-PK3KMQ QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-10 - 查看",
+            "ST-JDVDZ4 QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-09 - 查看",
+            "ST-ZGVB6R QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-08 - 查看",
+            "ST-JVAGWU QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-07 - 查看",
+            "ST-C7EQBN QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-06 - 查看",
+            "ST-A3HRWT QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-05 - 查看",
+            "ST-PBBKNM QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-04 - 查看",
+            "ST-XE6DPR QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-03 - 查看",
+            "ST-SWCCFB QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-02 - 查看",
+            "ST-SH8UC2 QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-01 - 查看"
+          ],
+          "pager": "共 21 条\n1\n2",
+          "sorting": 0
+        }
+      ]
+    },
+    "smallShot": "screenshots/pg-warehouse-stocktakes-1-390.png",
+    "second": {
+      "route": "/warehouse/stocktakes?page_size=20&page=2",
+      "size": [
+        390,
+        844
+      ],
+      "body": "业务模块\n\n库存盘点\n72\n盘点单列表\n新建盘点单\n\n按仓库与库位盘点，账面数为创建时快照，审批后按差异调整库存。\n\n全部状态\n查 询\n盘点单号\t仓库\t盘点日期\t明细数\t差异\t状态\t盘点人\t审批人\t\n\n盘点单号\n\t\n仓库\n\t\n盘点日期\n\t\n明细数\n\t\n差异\n\t\n状态\n\t\n盘点人\n\t\n审批人\n\t\n \n\nST-Z5VPWB\tQA261112 测试仓库 / QA261112-A01\t2026-11-12\t1\t-21\t已审批\tQA261112 测试经办\t演示业务主管\t\n查看\n共 21 条\n1\n2",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "新建盘点单",
+          false
+        ],
+        [
+          "查 询",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          null,
+          false
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "盘点单号",
+            "仓库",
+            "盘点日期",
+            "明细数",
+            "差异",
+            "状态",
+            "盘点人",
+            "审批人",
+            ""
+          ],
+          "rows": [
+            "ST-Z5VPWB QA261112 测试仓库 / QA261112-A01 2026-11-12 1 -21 已审批 QA261112 测试经办 演示业务主管 查看"
+          ],
+          "pager": "共 21 条\n1\n2",
+          "sorting": 0
+        }
+      ]
+    },
+    "secondShot": "screenshots/pg-warehouse-stocktakes-2-390.png",
+    "first": {
+      "route": "/warehouse/stocktakes?page_size=20",
+      "size": [
+        390,
+        844
+      ],
+      "body": "业务模块\n\n库存盘点\n72\n盘点单列表\n新建盘点单\n\n按仓库与库位盘点，账面数为创建时快照，审批后按差异调整库存。\n\n全部状态\n查 询\n盘点单号\t仓库\t盘点日期\t明细数\t差异\t状态\t盘点人\t审批人\t\n\n盘点单号\n\t\n仓库\n\t\n盘点日期\n\t\n明细数\n\t\n差异\n\t\n状态\n\t\n盘点人\n\t\n审批人\n\t\n \n\nST-6PU7FE\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-20\t-\t\n查看\n\nST-SJSPFH\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-19\t-\t\n查看\n\nST-6T7TW9\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-18\t-\t\n查看\n\nST-UT3HQK\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-17\t-\t\n查看\n\nST-3X4NKJ\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-16\t-\t\n查看\n\nST-4GQ7GW\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-15\t-\t\n查看\n\nST-78E8TC\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-14\t-\t\n查看\n\nST-SF2K9M\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-13\t-\t\n查看\n\nST-5YM7GS\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-12\t-\t\n查看\n\nST-TRQDDU\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-11\t-\t\n查看\n\nST-PK3KMQ\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-10\t-\t\n查看\n\nST-JDVDZ4\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-09\t-\t\n查看\n\nST-ZGVB6R\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-08\t-\t\n查看\n\nST-JVAGWU\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-07\t-\t\n查看\n\nST-C7EQBN\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-06\t-\t\n查看\n\nST-A3HRWT\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-05\t-\t\n查看\n\nST-PBBKNM\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-04\t-\t\n查看\n\nST-XE6DPR\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-03\t-\t\n查看\n\nST-SWCCFB\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-02\t-\t\n查看\n\nST-SH8UC2\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-01\t-\t\n查看\n共 21 条\n1\n2",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "新建盘点单",
+          false
+        ],
+        [
+          "查 询",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          false
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "盘点单号",
+            "仓库",
+            "盘点日期",
+            "明细数",
+            "差异",
+            "状态",
+            "盘点人",
+            "审批人",
+            ""
+          ],
+          "rows": [
+            "ST-6PU7FE QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-20 - 查看",
+            "ST-SJSPFH QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-19 - 查看",
+            "ST-6T7TW9 QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-18 - 查看",
+            "ST-UT3HQK QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-17 - 查看",
+            "ST-3X4NKJ QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-16 - 查看",
+            "ST-4GQ7GW QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-15 - 查看",
+            "ST-78E8TC QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-14 - 查看",
+            "ST-SF2K9M QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-13 - 查看",
+            "ST-5YM7GS QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-12 - 查看",
+            "ST-TRQDDU QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-11 - 查看",
+            "ST-PK3KMQ QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-10 - 查看",
+            "ST-JDVDZ4 QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-09 - 查看",
+            "ST-ZGVB6R QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-08 - 查看",
+            "ST-JVAGWU QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-07 - 查看",
+            "ST-C7EQBN QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-06 - 查看",
+            "ST-A3HRWT QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-05 - 查看",
+            "ST-PBBKNM QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-04 - 查看",
+            "ST-XE6DPR QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-03 - 查看",
+            "ST-SWCCFB QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-02 - 查看",
+            "ST-SH8UC2 QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-01 - 查看"
+          ],
+          "pager": "共 21 条\n1\n2",
+          "sorting": 0
+        }
+      ]
+    },
+    "firstShot": "screenshots/pg-warehouse-stocktakes-back-390.png",
+    "reset": {
+      "route": "/warehouse/stocktakes",
+      "size": [
+        390,
+        844
+      ],
+      "body": "业务模块\n\n库存盘点\n72\n盘点单列表\n新建盘点单\n\n按仓库与库位盘点，账面数为创建时快照，审批后按差异调整库存。\n\n全部状态\n查 询\n盘点单号\t仓库\t盘点日期\t明细数\t差异\t状态\t盘点人\t审批人\t\n\n盘点单号\n\t\n仓库\n\t\n盘点日期\n\t\n明细数\n\t\n差异\n\t\n状态\n\t\n盘点人\n\t\n审批人\n\t\n \n\nST-6PU7FE\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-20\t-\t\n查看\n\nST-SJSPFH\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-19\t-\t\n查看\n\nST-6T7TW9\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-18\t-\t\n查看\n\nST-UT3HQK\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-17\t-\t\n查看\n\nST-3X4NKJ\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-16\t-\t\n查看\n\nST-4GQ7GW\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-15\t-\t\n查看\n\nST-78E8TC\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-14\t-\t\n查看\n\nST-SF2K9M\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-13\t-\t\n查看\n\nST-5YM7GS\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-12\t-\t\n查看\n\nST-TRQDDU\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-11\t-\t\n查看\n\nST-PK3KMQ\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-10\t-\t\n查看\n\nST-JDVDZ4\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-09\t-\t\n查看\n\nST-ZGVB6R\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-08\t-\t\n查看\n\nST-JVAGWU\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-07\t-\t\n查看\n\nST-C7EQBN\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-06\t-\t\n查看\n\nST-A3HRWT\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-05\t-\t\n查看\n\nST-PBBKNM\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-04\t-\t\n查看\n\nST-XE6DPR\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-03\t-\t\n查看\n\nST-SWCCFB\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-02\t-\t\n查看\n\nST-SH8UC2\tQA261112 测试仓库 / QA261112-A01\t2026-12-17\t1\t0\t草稿\tUIQA527-ST-01\t-\t\n查看\n\nST-Z5VPWB\tQA261112 测试仓库 / QA261112-A01\t2026-11-12\t1\t-21\t已审批\tQA261112 测试经办\t演示业务主管\t\n查看\n共 21 条\n1",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "新建盘点单",
+          false
+        ],
+        [
+          "查 询",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "盘点单号",
+            "仓库",
+            "盘点日期",
+            "明细数",
+            "差异",
+            "状态",
+            "盘点人",
+            "审批人",
+            ""
+          ],
+          "rows": [
+            "ST-6PU7FE QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-20 - 查看",
+            "ST-SJSPFH QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-19 - 查看",
+            "ST-6T7TW9 QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-18 - 查看",
+            "ST-UT3HQK QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-17 - 查看",
+            "ST-3X4NKJ QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-16 - 查看",
+            "ST-4GQ7GW QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-15 - 查看",
+            "ST-78E8TC QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-14 - 查看",
+            "ST-SF2K9M QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-13 - 查看",
+            "ST-5YM7GS QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-12 - 查看",
+            "ST-TRQDDU QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-11 - 查看",
+            "ST-PK3KMQ QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-10 - 查看",
+            "ST-JDVDZ4 QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-09 - 查看",
+            "ST-ZGVB6R QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-08 - 查看",
+            "ST-JVAGWU QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-07 - 查看",
+            "ST-C7EQBN QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-06 - 查看",
+            "ST-A3HRWT QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-05 - 查看",
+            "ST-PBBKNM QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-04 - 查看",
+            "ST-XE6DPR QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-03 - 查看",
+            "ST-SWCCFB QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-02 - 查看",
+            "ST-SH8UC2 QA261112 测试仓库 / QA261112-A01 2026-12-17 1 0 草稿 UIQA527-ST-01 - 查看",
+            "ST-Z5VPWB QA261112 测试仓库 / QA261112-A01 2026-11-12 1 -21 已审批 QA261112 测试经办 演示业务主管 查看"
+          ],
+          "pager": "共 21 条\n1",
+          "sorting": 0
+        }
+      ]
+    },
+    "lastShot": "screenshots/pg-warehouse-stocktakes-50-390.png",
+    "result": "已采证",
+    "done": true
+  }
+]

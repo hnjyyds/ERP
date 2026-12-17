@@ -1,0 +1,2690 @@
+[
+  {
+    "route": "/quality/inspections",
+    "id": "A06",
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-Aek4smUD.js",
+    "time": "2026-12-17T12:01:38.766Z",
+    "list": {
+      "route": "/quality/inspections",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\nQC 任务中心\n72\n我的待处理\n1\n待查验\n1\n查验中\n0\n已逾期\n0\n异常待关闭\n0\nQC 任务列表\n任务搜索\n任务状态\n全部状态\n查验结果\n全部结果\n更多筛选\n查询\n新增 QC 单\nQC 任务单号\t任务状态\t查验结果\t采购合同\t供应商\t负责人\t排期时间\t下一步\t入口\n\nQC 任务单号\n\t\n任务状态\n\t\n查验结果\n\t\n采购合同\n\t\n供应商\n\t\n负责人\n\t\n排期时间\n\t\n下一步\n\t\n入口\n\nQC-YWXN9M\t待查验\t未判定\tPC-HR36RU\tQA261112 测试供应商\t系统管理员\t2026/12/17 09:00\t今日到期，开始查验\t\n查看详情\n\nQC-8TXV57\t已完成\t通过\tPC-HR36RU\tQA261112 测试供应商\t系统管理员\t2026/11/13 09:00\t查看结果\t\n查看详情\n共 2 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "更多筛选",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "重置筛选",
+          false
+        ],
+        [
+          "刷新列表",
+          false
+        ],
+        [
+          "新增 QC 单",
+          false
+        ],
+        [
+          "QC-YWXN9M",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "QC-8TXV57",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "QC 任务单号",
+            "任务状态",
+            "查验结果",
+            "采购合同",
+            "供应商",
+            "负责人",
+            "排期时间",
+            "下一步",
+            "入口"
+          ],
+          "rows": [
+            "QC-YWXN9M 待查验 未判定 PC-HR36RU QA261112 测试供应商 系统管理员 2026/12/17 09:00 今日到期，开始查验 查看详情",
+            "QC-8TXV57 已完成 通过 PC-HR36RU QA261112 测试供应商 系统管理员 2026/11/13 09:00 查看结果 查看详情"
+          ],
+          "pager": "共 2 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "listShot": "screenshots/quality-inspections-source-1440.png",
+    "historical": {
+      "url": "/quality/inspections/f2276b75-242c-4f11-a075-42924404b134?returnTo=%2Fquality%2Finspections",
+      "size": [
+        1440,
+        900
+      ],
+      "pageWidth": 1440,
+      "panels": [
+        {
+          "text": "当前任务 · QC-8TXV57\n任务状态：已完成 / 查验结果：通过",
+          "rect": [
+            281,
+            261.4453125,
+            1399,
+            324.640625
+          ],
+          "wide": 0
+        },
+        {
+          "text": "合同 PC-HR36RU 的入库判定\n同合同最新任务 · QC-YWXN9M · 待查验\n最新 QC 任务尚未完成\n查看最新任务",
+          "rect": [
+            281,
+            338.640625,
+            1399,
+            474.78125
+          ],
+          "wide": 0
+        }
+      ],
+      "labels": [
+        [
+          "QC 任务单号",
+          "QC-8TXV57"
+        ],
+        [
+          "任务状态",
+          "已完成"
+        ],
+        [
+          "排期时间",
+          "2026/11/13 09:00"
+        ],
+        [
+          "负责人",
+          "系统管理员"
+        ],
+        [
+          "采购合同",
+          "PC-HR36RU"
+        ],
+        [
+          "供应商",
+          "QA261112 测试供应商"
+        ],
+        [
+          "实际查验日期",
+          "2026-11-12"
+        ],
+        [
+          "查验结果",
+          "通过"
+        ]
+      ],
+      "button": {
+        "label": "查看最新任务",
+        "box": [
+          296,
+          417.78125,
+          409.5625,
+          461.78125
+        ],
+        "hit": true
+      }
+    },
+    "historicalShot": "screenshots/quality-inspections-historical-1440.png",
+    "refresh": {
+      "url": "/quality/inspections/f2276b75-242c-4f11-a075-42924404b134?returnTo=%2Fquality%2Finspections",
+      "size": [
+        1440,
+        900
+      ],
+      "pageWidth": 1440,
+      "panels": [
+        {
+          "text": "当前任务 · QC-8TXV57\n任务状态：已完成 / 查验结果：通过",
+          "rect": [
+            281,
+            261.4453125,
+            1399,
+            324.640625
+          ],
+          "wide": 0
+        },
+        {
+          "text": "合同 PC-HR36RU 的入库判定\n同合同最新任务 · QC-YWXN9M · 待查验\n最新 QC 任务尚未完成\n查看最新任务",
+          "rect": [
+            281,
+            338.640625,
+            1399,
+            474.78125
+          ],
+          "wide": 0
+        }
+      ],
+      "labels": [
+        [
+          "QC 任务单号",
+          "QC-8TXV57"
+        ],
+        [
+          "任务状态",
+          "已完成"
+        ],
+        [
+          "排期时间",
+          "2026/11/13 09:00"
+        ],
+        [
+          "负责人",
+          "系统管理员"
+        ],
+        [
+          "采购合同",
+          "PC-HR36RU"
+        ],
+        [
+          "供应商",
+          "QA261112 测试供应商"
+        ],
+        [
+          "实际查验日期",
+          "2026-11-12"
+        ],
+        [
+          "查验结果",
+          "通过"
+        ]
+      ],
+      "button": {
+        "label": "查看最新任务",
+        "box": [
+          296,
+          417.78125,
+          409.5625,
+          461.78125
+        ],
+        "hit": true
+      }
+    },
+    "refreshShot": "screenshots/quality-inspections-refresh-1440.png",
+    "latest": {
+      "url": "/quality/inspections/ddde26ed-2193-4d43-9cce-8cbb97a42497?returnTo=%2Fquality%2Finspections",
+      "size": [
+        1440,
+        900
+      ],
+      "pageWidth": 1440,
+      "panels": [
+        {
+          "text": "当前任务 · QC-YWXN9M\n任务状态：待查验 / 查验结果：未判定",
+          "rect": [
+            281,
+            261.4453125,
+            1399,
+            324.640625
+          ],
+          "wide": 0
+        },
+        {
+          "text": "合同 PC-HR36RU 的入库判定\n最新 QC 任务尚未完成",
+          "rect": [
+            281,
+            338.640625,
+            1399,
+            401.8359375
+          ],
+          "wide": 0
+        }
+      ],
+      "labels": [
+        [
+          "QC 任务单号",
+          "QC-YWXN9M"
+        ],
+        [
+          "任务状态",
+          "待查验"
+        ],
+        [
+          "排期时间",
+          "2026/12/17 09:00"
+        ],
+        [
+          "负责人",
+          "系统管理员"
+        ],
+        [
+          "采购合同",
+          "PC-HR36RU"
+        ],
+        [
+          "供应商",
+          "QA261112 测试供应商"
+        ],
+        [
+          "实际查验日期",
+          "未开始"
+        ],
+        [
+          "查验结果",
+          "未判定"
+        ]
+      ],
+      "button": null
+    },
+    "latestShot": "screenshots/quality-inspections-latest-1440.png",
+    "latestAgain": {
+      "url": "/quality/inspections/ddde26ed-2193-4d43-9cce-8cbb97a42497?returnTo=%2Fquality%2Finspections",
+      "size": [
+        1440,
+        900
+      ],
+      "pageWidth": 1440,
+      "panels": [
+        {
+          "text": "当前任务 · QC-YWXN9M\n任务状态：待查验 / 查验结果：未判定",
+          "rect": [
+            281,
+            261.4453125,
+            1399,
+            324.640625
+          ],
+          "wide": 0
+        },
+        {
+          "text": "合同 PC-HR36RU 的入库判定\n最新 QC 任务尚未完成",
+          "rect": [
+            281,
+            338.640625,
+            1399,
+            401.8359375
+          ],
+          "wide": 0
+        }
+      ],
+      "labels": [
+        [
+          "QC 任务单号",
+          "QC-YWXN9M"
+        ],
+        [
+          "任务状态",
+          "待查验"
+        ],
+        [
+          "排期时间",
+          "2026/12/17 09:00"
+        ],
+        [
+          "负责人",
+          "系统管理员"
+        ],
+        [
+          "采购合同",
+          "PC-HR36RU"
+        ],
+        [
+          "供应商",
+          "QA261112 测试供应商"
+        ],
+        [
+          "实际查验日期",
+          "未开始"
+        ],
+        [
+          "查验结果",
+          "未判定"
+        ]
+      ],
+      "button": null
+    },
+    "latestAgainShot": "screenshots/quality-inspections-latest-again-1440.png",
+    "back": {
+      "route": "/quality/inspections",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\nQC 任务中心\n72\n我的待处理\n1\n待查验\n1\n查验中\n0\n已逾期\n0\n异常待关闭\n0\nQC 任务列表\n任务搜索\n任务状态\n全部状态\n查验结果\n全部结果\n更多筛选\n查询\n新增 QC 单\nQC 任务单号\t任务状态\t查验结果\t采购合同\t供应商\t负责人\t排期时间\t下一步\t入口\n\nQC 任务单号\n\t\n任务状态\n\t\n查验结果\n\t\n采购合同\n\t\n供应商\n\t\n负责人\n\t\n排期时间\n\t\n下一步\n\t\n入口\n\nQC-YWXN9M\t待查验\t未判定\tPC-HR36RU\tQA261112 测试供应商\t系统管理员\t2026/12/17 09:00\t今日到期，开始查验\t\n查看详情\n\nQC-8TXV57\t已完成\t通过\tPC-HR36RU\tQA261112 测试供应商\t系统管理员\t2026/11/13 09:00\t查看结果\t\n查看详情\n共 2 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "更多筛选",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "重置筛选",
+          false
+        ],
+        [
+          "刷新列表",
+          false
+        ],
+        [
+          "新增 QC 单",
+          false
+        ],
+        [
+          "QC-YWXN9M",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "QC-8TXV57",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "QC 任务单号",
+            "任务状态",
+            "查验结果",
+            "采购合同",
+            "供应商",
+            "负责人",
+            "排期时间",
+            "下一步",
+            "入口"
+          ],
+          "rows": [
+            "QC-YWXN9M 待查验 未判定 PC-HR36RU QA261112 测试供应商 系统管理员 2026/12/17 09:00 今日到期，开始查验 查看详情",
+            "QC-8TXV57 已完成 通过 PC-HR36RU QA261112 测试供应商 系统管理员 2026/11/13 09:00 查看结果 查看详情"
+          ],
+          "pager": "共 2 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "backShot": "screenshots/quality-inspections-back-1440.png",
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/quality/inspections",
+    "id": "A06",
+    "view": [
+      1280,
+      720
+    ],
+    "build": "index-Aek4smUD.js",
+    "time": "2026-12-17T12:01:43.465Z",
+    "list": {
+      "route": "/quality/inspections",
+      "size": [
+        1280,
+        720
+      ],
+      "body": "业务模块\n\nQC 任务中心\n72\n我的待处理\n1\n待查验\n1\n查验中\n0\n已逾期\n0\n异常待关闭\n0\nQC 任务列表\n任务搜索\n任务状态\n全部状态\n查验结果\n全部结果\n更多筛选\n查询\n新增 QC 单\nQC 任务单号\t任务状态\t查验结果\t采购合同\t供应商\t负责人\t排期时间\t下一步\t入口\n\nQC 任务单号\n\t\n任务状态\n\t\n查验结果\n\t\n采购合同\n\t\n供应商\n\t\n负责人\n\t\n排期时间\n\t\n下一步\n\t\n入口\n\nQC-YWXN9M\t待查验\t未判定\tPC-HR36RU\tQA261112 测试供应商\t系统管理员\t2026/12/17 09:00\t今日到期，开始查验\t\n查看详情\n\nQC-8TXV57\t已完成\t通过\tPC-HR36RU\tQA261112 测试供应商\t系统管理员\t2026/11/13 09:00\t查看结果\t\n查看详情\n共 2 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "更多筛选",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "重置筛选",
+          false
+        ],
+        [
+          "刷新列表",
+          false
+        ],
+        [
+          "新增 QC 单",
+          false
+        ],
+        [
+          "QC-YWXN9M",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "QC-8TXV57",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "QC 任务单号",
+            "任务状态",
+            "查验结果",
+            "采购合同",
+            "供应商",
+            "负责人",
+            "排期时间",
+            "下一步",
+            "入口"
+          ],
+          "rows": [
+            "QC-YWXN9M 待查验 未判定 PC-HR36RU QA261112 测试供应商 系统管理员 2026/12/17 09:00 今日到期，开始查验 查看详情",
+            "QC-8TXV57 已完成 通过 PC-HR36RU QA261112 测试供应商 系统管理员 2026/11/13 09:00 查看结果 查看详情"
+          ],
+          "pager": "共 2 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "listShot": "screenshots/quality-inspections-source-1280.png",
+    "historical": {
+      "url": "/quality/inspections/f2276b75-242c-4f11-a075-42924404b134?returnTo=%2Fquality%2Finspections",
+      "size": [
+        1280,
+        720
+      ],
+      "pageWidth": 1280,
+      "panels": [
+        {
+          "text": "当前任务 · QC-8TXV57\n任务状态：已完成 / 查验结果：通过",
+          "rect": [
+            281,
+            261.4453125,
+            1239,
+            324.640625
+          ],
+          "wide": 0
+        },
+        {
+          "text": "合同 PC-HR36RU 的入库判定\n同合同最新任务 · QC-YWXN9M · 待查验\n最新 QC 任务尚未完成\n查看最新任务",
+          "rect": [
+            281,
+            338.640625,
+            1239,
+            474.78125
+          ],
+          "wide": 0
+        }
+      ],
+      "labels": [
+        [
+          "QC 任务单号",
+          "QC-8TXV57"
+        ],
+        [
+          "任务状态",
+          "已完成"
+        ],
+        [
+          "排期时间",
+          "2026/11/13 09:00"
+        ],
+        [
+          "负责人",
+          "系统管理员"
+        ],
+        [
+          "采购合同",
+          "PC-HR36RU"
+        ],
+        [
+          "供应商",
+          "QA261112 测试供应商"
+        ],
+        [
+          "实际查验日期",
+          "2026-11-12"
+        ],
+        [
+          "查验结果",
+          "通过"
+        ]
+      ],
+      "button": {
+        "label": "查看最新任务",
+        "box": [
+          296,
+          417.78125,
+          409.5625,
+          461.78125
+        ],
+        "hit": true
+      }
+    },
+    "historicalShot": "screenshots/quality-inspections-historical-1280.png",
+    "refresh": {
+      "url": "/quality/inspections/f2276b75-242c-4f11-a075-42924404b134?returnTo=%2Fquality%2Finspections",
+      "size": [
+        1280,
+        720
+      ],
+      "pageWidth": 1280,
+      "panels": [
+        {
+          "text": "当前任务 · QC-8TXV57\n任务状态：已完成 / 查验结果：通过",
+          "rect": [
+            281,
+            261.4453125,
+            1239,
+            324.640625
+          ],
+          "wide": 0
+        },
+        {
+          "text": "合同 PC-HR36RU 的入库判定\n同合同最新任务 · QC-YWXN9M · 待查验\n最新 QC 任务尚未完成\n查看最新任务",
+          "rect": [
+            281,
+            338.640625,
+            1239,
+            474.78125
+          ],
+          "wide": 0
+        }
+      ],
+      "labels": [
+        [
+          "QC 任务单号",
+          "QC-8TXV57"
+        ],
+        [
+          "任务状态",
+          "已完成"
+        ],
+        [
+          "排期时间",
+          "2026/11/13 09:00"
+        ],
+        [
+          "负责人",
+          "系统管理员"
+        ],
+        [
+          "采购合同",
+          "PC-HR36RU"
+        ],
+        [
+          "供应商",
+          "QA261112 测试供应商"
+        ],
+        [
+          "实际查验日期",
+          "2026-11-12"
+        ],
+        [
+          "查验结果",
+          "通过"
+        ]
+      ],
+      "button": {
+        "label": "查看最新任务",
+        "box": [
+          296,
+          417.78125,
+          409.5625,
+          461.78125
+        ],
+        "hit": true
+      }
+    },
+    "refreshShot": "screenshots/quality-inspections-refresh-1280.png",
+    "latest": {
+      "url": "/quality/inspections/ddde26ed-2193-4d43-9cce-8cbb97a42497?returnTo=%2Fquality%2Finspections",
+      "size": [
+        1280,
+        720
+      ],
+      "pageWidth": 1280,
+      "panels": [
+        {
+          "text": "当前任务 · QC-YWXN9M\n任务状态：待查验 / 查验结果：未判定",
+          "rect": [
+            281,
+            261.4453125,
+            1239,
+            324.640625
+          ],
+          "wide": 0
+        },
+        {
+          "text": "合同 PC-HR36RU 的入库判定\n最新 QC 任务尚未完成",
+          "rect": [
+            281,
+            338.640625,
+            1239,
+            401.8359375
+          ],
+          "wide": 0
+        }
+      ],
+      "labels": [
+        [
+          "QC 任务单号",
+          "QC-YWXN9M"
+        ],
+        [
+          "任务状态",
+          "待查验"
+        ],
+        [
+          "排期时间",
+          "2026/12/17 09:00"
+        ],
+        [
+          "负责人",
+          "系统管理员"
+        ],
+        [
+          "采购合同",
+          "PC-HR36RU"
+        ],
+        [
+          "供应商",
+          "QA261112 测试供应商"
+        ],
+        [
+          "实际查验日期",
+          "未开始"
+        ],
+        [
+          "查验结果",
+          "未判定"
+        ]
+      ],
+      "button": null
+    },
+    "latestShot": "screenshots/quality-inspections-latest-1280.png",
+    "latestAgain": {
+      "url": "/quality/inspections/ddde26ed-2193-4d43-9cce-8cbb97a42497?returnTo=%2Fquality%2Finspections",
+      "size": [
+        1280,
+        720
+      ],
+      "pageWidth": 1280,
+      "panels": [
+        {
+          "text": "当前任务 · QC-YWXN9M\n任务状态：待查验 / 查验结果：未判定",
+          "rect": [
+            281,
+            261.4453125,
+            1239,
+            324.640625
+          ],
+          "wide": 0
+        },
+        {
+          "text": "合同 PC-HR36RU 的入库判定\n最新 QC 任务尚未完成",
+          "rect": [
+            281,
+            338.640625,
+            1239,
+            401.8359375
+          ],
+          "wide": 0
+        }
+      ],
+      "labels": [
+        [
+          "QC 任务单号",
+          "QC-YWXN9M"
+        ],
+        [
+          "任务状态",
+          "待查验"
+        ],
+        [
+          "排期时间",
+          "2026/12/17 09:00"
+        ],
+        [
+          "负责人",
+          "系统管理员"
+        ],
+        [
+          "采购合同",
+          "PC-HR36RU"
+        ],
+        [
+          "供应商",
+          "QA261112 测试供应商"
+        ],
+        [
+          "实际查验日期",
+          "未开始"
+        ],
+        [
+          "查验结果",
+          "未判定"
+        ]
+      ],
+      "button": null
+    },
+    "latestAgainShot": "screenshots/quality-inspections-latest-again-1280.png",
+    "back": {
+      "route": "/quality/inspections",
+      "size": [
+        1280,
+        720
+      ],
+      "body": "业务模块\n\nQC 任务中心\n72\n我的待处理\n1\n待查验\n1\n查验中\n0\n已逾期\n0\n异常待关闭\n0\nQC 任务列表\n任务搜索\n任务状态\n全部状态\n查验结果\n全部结果\n更多筛选\n查询\n新增 QC 单\nQC 任务单号\t任务状态\t查验结果\t采购合同\t供应商\t负责人\t排期时间\t下一步\t入口\n\nQC 任务单号\n\t\n任务状态\n\t\n查验结果\n\t\n采购合同\n\t\n供应商\n\t\n负责人\n\t\n排期时间\n\t\n下一步\n\t\n入口\n\nQC-YWXN9M\t待查验\t未判定\tPC-HR36RU\tQA261112 测试供应商\t系统管理员\t2026/12/17 09:00\t今日到期，开始查验\t\n查看详情\n\nQC-8TXV57\t已完成\t通过\tPC-HR36RU\tQA261112 测试供应商\t系统管理员\t2026/11/13 09:00\t查看结果\t\n查看详情\n共 2 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "更多筛选",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "重置筛选",
+          false
+        ],
+        [
+          "刷新列表",
+          false
+        ],
+        [
+          "新增 QC 单",
+          false
+        ],
+        [
+          "QC-YWXN9M",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "QC-8TXV57",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "QC 任务单号",
+            "任务状态",
+            "查验结果",
+            "采购合同",
+            "供应商",
+            "负责人",
+            "排期时间",
+            "下一步",
+            "入口"
+          ],
+          "rows": [
+            "QC-YWXN9M 待查验 未判定 PC-HR36RU QA261112 测试供应商 系统管理员 2026/12/17 09:00 今日到期，开始查验 查看详情",
+            "QC-8TXV57 已完成 通过 PC-HR36RU QA261112 测试供应商 系统管理员 2026/11/13 09:00 查看结果 查看详情"
+          ],
+          "pager": "共 2 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "backShot": "screenshots/quality-inspections-back-1280.png",
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/quality/inspections",
+    "id": "A06",
+    "view": [
+      390,
+      844
+    ],
+    "build": "index-Aek4smUD.js",
+    "time": "2026-12-17T12:01:48.191Z",
+    "list": {
+      "route": "/quality/inspections",
+      "size": [
+        390,
+        844
+      ],
+      "body": "业务模块\n\nQC 任务中心\n72\n我的待处理\n1\n待查验\n1\n查验中\n0\n已逾期\n0\n异常待关闭\n0\nQC 任务列表\n任务搜索\n任务状态\n全部状态\n查验结果\n全部结果\n更多筛选\n查询\n新增 QC 单\nQC 任务单号\t任务状态\t查验结果\t采购合同\t供应商\t负责人\t排期时间\t下一步\t入口\n\nQC 任务单号\n\t\n任务状态\n\t\n查验结果\n\t\n采购合同\n\t\n供应商\n\t\n负责人\n\t\n排期时间\n\t\n下一步\n\t\n入口\n\nQC-YWXN9M\t待查验\t未判定\tPC-HR36RU\tQA261112 测试供应商\t系统管理员\t2026/12/17 09:00\t今日到期，开始查验\t\n查看详情\n\nQC-8TXV57\t已完成\t通过\tPC-HR36RU\tQA261112 测试供应商\t系统管理员\t2026/11/13 09:00\t查看结果\t\n查看详情\n共 2 条\n1",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "更多筛选",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "重置筛选",
+          false
+        ],
+        [
+          "刷新列表",
+          false
+        ],
+        [
+          "新增 QC 单",
+          false
+        ],
+        [
+          "QC-YWXN9M",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "QC-8TXV57",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "QC 任务单号",
+            "任务状态",
+            "查验结果",
+            "采购合同",
+            "供应商",
+            "负责人",
+            "排期时间",
+            "下一步",
+            "入口"
+          ],
+          "rows": [
+            "QC-YWXN9M 待查验 未判定 PC-HR36RU QA261112 测试供应商 系统管理员 2026/12/17 09:00 今日到期，开始查验 查看详情",
+            "QC-8TXV57 已完成 通过 PC-HR36RU QA261112 测试供应商 系统管理员 2026/11/13 09:00 查看结果 查看详情"
+          ],
+          "pager": "共 2 条\n1",
+          "sorting": 0
+        }
+      ]
+    },
+    "listShot": "screenshots/quality-inspections-source-390.png",
+    "historical": {
+      "url": "/quality/inspections/f2276b75-242c-4f11-a075-42924404b134?returnTo=%2Fquality%2Finspections",
+      "size": [
+        390,
+        844
+      ],
+      "pageWidth": 390,
+      "panels": [
+        {
+          "text": "当前任务 · QC-8TXV57\n任务状态：已完成 / 查验结果：通过",
+          "rect": [
+            31,
+            526.0859375,
+            359,
+            589.28125
+          ],
+          "wide": 0
+        },
+        {
+          "text": "合同 PC-HR36RU 的入库判定\n同合同最新任务 · QC-YWXN9M · 待查验\n最新 QC 任务尚未完成\n查看最新任务",
+          "rect": [
+            31,
+            603.28125,
+            359,
+            739.421875
+          ],
+          "wide": 0
+        }
+      ],
+      "labels": [
+        [
+          "QC 任务单号",
+          "QC-8TXV57"
+        ],
+        [
+          "任务状态",
+          "已完成"
+        ],
+        [
+          "排期时间",
+          "2026/11/13 09:00"
+        ],
+        [
+          "负责人",
+          "系统管理员"
+        ],
+        [
+          "采购合同",
+          "PC-HR36RU"
+        ],
+        [
+          "供应商",
+          "QA261112 测试供应商"
+        ],
+        [
+          "实际查验日期",
+          "2026-11-12"
+        ],
+        [
+          "查验结果",
+          "通过"
+        ]
+      ],
+      "button": {
+        "label": "查看最新任务",
+        "box": [
+          46,
+          682.421875,
+          159.5625,
+          726.421875
+        ],
+        "hit": true
+      }
+    },
+    "historicalShot": "screenshots/quality-inspections-historical-390.png",
+    "refresh": {
+      "url": "/quality/inspections/f2276b75-242c-4f11-a075-42924404b134?returnTo=%2Fquality%2Finspections",
+      "size": [
+        390,
+        844
+      ],
+      "pageWidth": 390,
+      "panels": [
+        {
+          "text": "当前任务 · QC-8TXV57\n任务状态：已完成 / 查验结果：通过",
+          "rect": [
+            31,
+            526.0859375,
+            359,
+            589.28125
+          ],
+          "wide": 0
+        },
+        {
+          "text": "合同 PC-HR36RU 的入库判定\n同合同最新任务 · QC-YWXN9M · 待查验\n最新 QC 任务尚未完成\n查看最新任务",
+          "rect": [
+            31,
+            603.28125,
+            359,
+            739.421875
+          ],
+          "wide": 0
+        }
+      ],
+      "labels": [
+        [
+          "QC 任务单号",
+          "QC-8TXV57"
+        ],
+        [
+          "任务状态",
+          "已完成"
+        ],
+        [
+          "排期时间",
+          "2026/11/13 09:00"
+        ],
+        [
+          "负责人",
+          "系统管理员"
+        ],
+        [
+          "采购合同",
+          "PC-HR36RU"
+        ],
+        [
+          "供应商",
+          "QA261112 测试供应商"
+        ],
+        [
+          "实际查验日期",
+          "2026-11-12"
+        ],
+        [
+          "查验结果",
+          "通过"
+        ]
+      ],
+      "button": {
+        "label": "查看最新任务",
+        "box": [
+          46,
+          682.421875,
+          159.5625,
+          726.421875
+        ],
+        "hit": true
+      }
+    },
+    "refreshShot": "screenshots/quality-inspections-refresh-390.png",
+    "latest": {
+      "url": "/quality/inspections/ddde26ed-2193-4d43-9cce-8cbb97a42497?returnTo=%2Fquality%2Finspections",
+      "size": [
+        390,
+        844
+      ],
+      "pageWidth": 390,
+      "panels": [
+        {
+          "text": "当前任务 · QC-YWXN9M\n任务状态：待查验 / 查验结果：未判定",
+          "rect": [
+            31,
+            526.0859375,
+            359,
+            589.28125
+          ],
+          "wide": 0
+        },
+        {
+          "text": "合同 PC-HR36RU 的入库判定\n最新 QC 任务尚未完成",
+          "rect": [
+            31,
+            603.28125,
+            359,
+            666.4765625
+          ],
+          "wide": 0
+        }
+      ],
+      "labels": [
+        [
+          "QC 任务单号",
+          "QC-YWXN9M"
+        ],
+        [
+          "任务状态",
+          "待查验"
+        ],
+        [
+          "排期时间",
+          "2026/12/17 09:00"
+        ],
+        [
+          "负责人",
+          "系统管理员"
+        ],
+        [
+          "采购合同",
+          "PC-HR36RU"
+        ],
+        [
+          "供应商",
+          "QA261112 测试供应商"
+        ],
+        [
+          "实际查验日期",
+          "未开始"
+        ],
+        [
+          "查验结果",
+          "未判定"
+        ]
+      ],
+      "button": null
+    },
+    "latestShot": "screenshots/quality-inspections-latest-390.png",
+    "latestAgain": {
+      "url": "/quality/inspections/ddde26ed-2193-4d43-9cce-8cbb97a42497?returnTo=%2Fquality%2Finspections",
+      "size": [
+        390,
+        844
+      ],
+      "pageWidth": 390,
+      "panels": [
+        {
+          "text": "当前任务 · QC-YWXN9M\n任务状态：待查验 / 查验结果：未判定",
+          "rect": [
+            31,
+            526.0859375,
+            359,
+            589.28125
+          ],
+          "wide": 0
+        },
+        {
+          "text": "合同 PC-HR36RU 的入库判定\n最新 QC 任务尚未完成",
+          "rect": [
+            31,
+            603.28125,
+            359,
+            666.4765625
+          ],
+          "wide": 0
+        }
+      ],
+      "labels": [
+        [
+          "QC 任务单号",
+          "QC-YWXN9M"
+        ],
+        [
+          "任务状态",
+          "待查验"
+        ],
+        [
+          "排期时间",
+          "2026/12/17 09:00"
+        ],
+        [
+          "负责人",
+          "系统管理员"
+        ],
+        [
+          "采购合同",
+          "PC-HR36RU"
+        ],
+        [
+          "供应商",
+          "QA261112 测试供应商"
+        ],
+        [
+          "实际查验日期",
+          "未开始"
+        ],
+        [
+          "查验结果",
+          "未判定"
+        ]
+      ],
+      "button": null
+    },
+    "latestAgainShot": "screenshots/quality-inspections-latest-again-390.png",
+    "back": {
+      "route": "/quality/inspections",
+      "size": [
+        390,
+        844
+      ],
+      "body": "业务模块\n\nQC 任务中心\n72\n我的待处理\n1\n待查验\n1\n查验中\n0\n已逾期\n0\n异常待关闭\n0\nQC 任务列表\n任务搜索\n任务状态\n全部状态\n查验结果\n全部结果\n更多筛选\n查询\n新增 QC 单\nQC 任务单号\t任务状态\t查验结果\t采购合同\t供应商\t负责人\t排期时间\t下一步\t入口\n\nQC 任务单号\n\t\n任务状态\n\t\n查验结果\n\t\n采购合同\n\t\n供应商\n\t\n负责人\n\t\n排期时间\n\t\n下一步\n\t\n入口\n\nQC-YWXN9M\t待查验\t未判定\tPC-HR36RU\tQA261112 测试供应商\t系统管理员\t2026/12/17 09:00\t今日到期，开始查验\t\n查看详情\n\nQC-8TXV57\t已完成\t通过\tPC-HR36RU\tQA261112 测试供应商\t系统管理员\t2026/11/13 09:00\t查看结果\t\n查看详情\n共 2 条\n1",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "更多筛选",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "重置筛选",
+          false
+        ],
+        [
+          "刷新列表",
+          false
+        ],
+        [
+          "新增 QC 单",
+          false
+        ],
+        [
+          "QC-YWXN9M",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "QC-8TXV57",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "QC 任务单号",
+            "任务状态",
+            "查验结果",
+            "采购合同",
+            "供应商",
+            "负责人",
+            "排期时间",
+            "下一步",
+            "入口"
+          ],
+          "rows": [
+            "QC-YWXN9M 待查验 未判定 PC-HR36RU QA261112 测试供应商 系统管理员 2026/12/17 09:00 今日到期，开始查验 查看详情",
+            "QC-8TXV57 已完成 通过 PC-HR36RU QA261112 测试供应商 系统管理员 2026/11/13 09:00 查看结果 查看详情"
+          ],
+          "pager": "共 2 条\n1",
+          "sorting": 0
+        }
+      ]
+    },
+    "backShot": "screenshots/quality-inspections-back-390.png",
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/quality/tasks",
+    "id": "A06",
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-Aek4smUD.js",
+    "time": "2026-12-17T12:01:52.848Z",
+    "list": {
+      "route": "/quality/tasks",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n我的 QC 任务\n72\n我的任务\n2\n待查验\n1\n查验中\n0\n已完成\n1\n已逾期\n0\n任务列表\n任务搜索\n任务状态\n全部状态\n \n查询\nQC 任务单号\t采购合同\t供应商\t排期时间\t状态\t结果\t操作\n\nQC 任务单号\n\t\n采购合同\n\t\n供应商\n\t\n排期时间\n\t\n状态\n\t\n结果\n\t\n操作\n\nQC-YWXN9M\tPC-HR36RU\tQA261112 测试供应商\t2026/12/17 09:00\t待查验\t未判定\t\n查看详情\n开始查验\n调整排期\n取消\n\nQC-8TXV57\tPC-HR36RU\tQA261112 测试供应商\t2026/11/13 09:00\t已完成\t通过\t\n查看详情\n共 2 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "开始查验",
+          false
+        ],
+        [
+          "调整排期",
+          false
+        ],
+        [
+          "取消",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "QC 任务单号",
+            "采购合同",
+            "供应商",
+            "排期时间",
+            "状态",
+            "结果",
+            "操作"
+          ],
+          "rows": [
+            "QC-YWXN9M PC-HR36RU QA261112 测试供应商 2026/12/17 09:00 待查验 未判定 查看详情 开始查验 调整排期 取消",
+            "QC-8TXV57 PC-HR36RU QA261112 测试供应商 2026/11/13 09:00 已完成 通过 查看详情"
+          ],
+          "pager": "共 2 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "listShot": "screenshots/quality-tasks-source-1440.png",
+    "historical": {
+      "url": "/quality/inspections/f2276b75-242c-4f11-a075-42924404b134?returnTo=%2Fquality%2Ftasks",
+      "size": [
+        1440,
+        900
+      ],
+      "pageWidth": 1440,
+      "panels": [
+        {
+          "text": "当前任务 · QC-8TXV57\n任务状态：已完成 / 查验结果：通过",
+          "rect": [
+            281,
+            261.4453125,
+            1399,
+            324.640625
+          ],
+          "wide": 0
+        },
+        {
+          "text": "合同 PC-HR36RU 的入库判定\n同合同最新任务 · QC-YWXN9M · 待查验\n最新 QC 任务尚未完成\n查看最新任务",
+          "rect": [
+            281,
+            338.640625,
+            1399,
+            474.78125
+          ],
+          "wide": 0
+        }
+      ],
+      "labels": [
+        [
+          "QC 任务单号",
+          "QC-8TXV57"
+        ],
+        [
+          "任务状态",
+          "已完成"
+        ],
+        [
+          "排期时间",
+          "2026/11/13 09:00"
+        ],
+        [
+          "负责人",
+          "系统管理员"
+        ],
+        [
+          "采购合同",
+          "PC-HR36RU"
+        ],
+        [
+          "供应商",
+          "QA261112 测试供应商"
+        ],
+        [
+          "实际查验日期",
+          "2026-11-12"
+        ],
+        [
+          "查验结果",
+          "通过"
+        ]
+      ],
+      "button": {
+        "label": "查看最新任务",
+        "box": [
+          296,
+          417.78125,
+          409.5625,
+          461.78125
+        ],
+        "hit": true
+      }
+    },
+    "historicalShot": "screenshots/quality-tasks-historical-1440.png",
+    "refresh": {
+      "url": "/quality/inspections/f2276b75-242c-4f11-a075-42924404b134?returnTo=%2Fquality%2Ftasks",
+      "size": [
+        1440,
+        900
+      ],
+      "pageWidth": 1440,
+      "panels": [
+        {
+          "text": "当前任务 · QC-8TXV57\n任务状态：已完成 / 查验结果：通过",
+          "rect": [
+            281,
+            261.4453125,
+            1399,
+            324.640625
+          ],
+          "wide": 0
+        },
+        {
+          "text": "合同 PC-HR36RU 的入库判定\n同合同最新任务 · QC-YWXN9M · 待查验\n最新 QC 任务尚未完成\n查看最新任务",
+          "rect": [
+            281,
+            338.640625,
+            1399,
+            474.78125
+          ],
+          "wide": 0
+        }
+      ],
+      "labels": [
+        [
+          "QC 任务单号",
+          "QC-8TXV57"
+        ],
+        [
+          "任务状态",
+          "已完成"
+        ],
+        [
+          "排期时间",
+          "2026/11/13 09:00"
+        ],
+        [
+          "负责人",
+          "系统管理员"
+        ],
+        [
+          "采购合同",
+          "PC-HR36RU"
+        ],
+        [
+          "供应商",
+          "QA261112 测试供应商"
+        ],
+        [
+          "实际查验日期",
+          "2026-11-12"
+        ],
+        [
+          "查验结果",
+          "通过"
+        ]
+      ],
+      "button": {
+        "label": "查看最新任务",
+        "box": [
+          296,
+          417.78125,
+          409.5625,
+          461.78125
+        ],
+        "hit": true
+      }
+    },
+    "refreshShot": "screenshots/quality-tasks-refresh-1440.png",
+    "latest": {
+      "url": "/quality/inspections/ddde26ed-2193-4d43-9cce-8cbb97a42497?returnTo=%2Fquality%2Ftasks",
+      "size": [
+        1440,
+        900
+      ],
+      "pageWidth": 1440,
+      "panels": [
+        {
+          "text": "当前任务 · QC-YWXN9M\n任务状态：待查验 / 查验结果：未判定",
+          "rect": [
+            281,
+            261.4453125,
+            1399,
+            324.640625
+          ],
+          "wide": 0
+        },
+        {
+          "text": "合同 PC-HR36RU 的入库判定\n最新 QC 任务尚未完成",
+          "rect": [
+            281,
+            338.640625,
+            1399,
+            401.8359375
+          ],
+          "wide": 0
+        }
+      ],
+      "labels": [
+        [
+          "QC 任务单号",
+          "QC-YWXN9M"
+        ],
+        [
+          "任务状态",
+          "待查验"
+        ],
+        [
+          "排期时间",
+          "2026/12/17 09:00"
+        ],
+        [
+          "负责人",
+          "系统管理员"
+        ],
+        [
+          "采购合同",
+          "PC-HR36RU"
+        ],
+        [
+          "供应商",
+          "QA261112 测试供应商"
+        ],
+        [
+          "实际查验日期",
+          "未开始"
+        ],
+        [
+          "查验结果",
+          "未判定"
+        ]
+      ],
+      "button": null
+    },
+    "latestShot": "screenshots/quality-tasks-latest-1440.png",
+    "latestAgain": {
+      "url": "/quality/inspections/ddde26ed-2193-4d43-9cce-8cbb97a42497?returnTo=%2Fquality%2Ftasks",
+      "size": [
+        1440,
+        900
+      ],
+      "pageWidth": 1440,
+      "panels": [
+        {
+          "text": "当前任务 · QC-YWXN9M\n任务状态：待查验 / 查验结果：未判定",
+          "rect": [
+            281,
+            261.4453125,
+            1399,
+            324.640625
+          ],
+          "wide": 0
+        },
+        {
+          "text": "合同 PC-HR36RU 的入库判定\n最新 QC 任务尚未完成",
+          "rect": [
+            281,
+            338.640625,
+            1399,
+            401.8359375
+          ],
+          "wide": 0
+        }
+      ],
+      "labels": [
+        [
+          "QC 任务单号",
+          "QC-YWXN9M"
+        ],
+        [
+          "任务状态",
+          "待查验"
+        ],
+        [
+          "排期时间",
+          "2026/12/17 09:00"
+        ],
+        [
+          "负责人",
+          "系统管理员"
+        ],
+        [
+          "采购合同",
+          "PC-HR36RU"
+        ],
+        [
+          "供应商",
+          "QA261112 测试供应商"
+        ],
+        [
+          "实际查验日期",
+          "未开始"
+        ],
+        [
+          "查验结果",
+          "未判定"
+        ]
+      ],
+      "button": null
+    },
+    "latestAgainShot": "screenshots/quality-tasks-latest-again-1440.png",
+    "back": {
+      "route": "/quality/tasks",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n我的 QC 任务\n72\n我的任务\n2\n待查验\n1\n查验中\n0\n已完成\n1\n已逾期\n0\n任务列表\n任务搜索\n任务状态\n全部状态\n \n查询\nQC 任务单号\t采购合同\t供应商\t排期时间\t状态\t结果\t操作\n\nQC 任务单号\n\t\n采购合同\n\t\n供应商\n\t\n排期时间\n\t\n状态\n\t\n结果\n\t\n操作\n\nQC-YWXN9M\tPC-HR36RU\tQA261112 测试供应商\t2026/12/17 09:00\t待查验\t未判定\t\n查看详情\n开始查验\n调整排期\n取消\n\nQC-8TXV57\tPC-HR36RU\tQA261112 测试供应商\t2026/11/13 09:00\t已完成\t通过\t\n查看详情\n共 2 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "开始查验",
+          false
+        ],
+        [
+          "调整排期",
+          false
+        ],
+        [
+          "取消",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "QC 任务单号",
+            "采购合同",
+            "供应商",
+            "排期时间",
+            "状态",
+            "结果",
+            "操作"
+          ],
+          "rows": [
+            "QC-YWXN9M PC-HR36RU QA261112 测试供应商 2026/12/17 09:00 待查验 未判定 查看详情 开始查验 调整排期 取消",
+            "QC-8TXV57 PC-HR36RU QA261112 测试供应商 2026/11/13 09:00 已完成 通过 查看详情"
+          ],
+          "pager": "共 2 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "backShot": "screenshots/quality-tasks-back-1440.png",
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/quality/tasks",
+    "id": "A06",
+    "view": [
+      1280,
+      720
+    ],
+    "build": "index-Aek4smUD.js",
+    "time": "2026-12-17T12:01:57.041Z",
+    "list": {
+      "route": "/quality/tasks",
+      "size": [
+        1280,
+        720
+      ],
+      "body": "业务模块\n\n我的 QC 任务\n72\n我的任务\n2\n待查验\n1\n查验中\n0\n已完成\n1\n已逾期\n0\n任务列表\n任务搜索\n任务状态\n全部状态\n \n查询\nQC 任务单号\t采购合同\t供应商\t排期时间\t状态\t结果\t操作\n\nQC 任务单号\n\t\n采购合同\n\t\n供应商\n\t\n排期时间\n\t\n状态\n\t\n结果\n\t\n操作\n\nQC-YWXN9M\tPC-HR36RU\tQA261112 测试供应商\t2026/12/17 09:00\t待查验\t未判定\t\n查看详情\n开始查验\n调整排期\n取消\n\nQC-8TXV57\tPC-HR36RU\tQA261112 测试供应商\t2026/11/13 09:00\t已完成\t通过\t\n查看详情\n共 2 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "开始查验",
+          false
+        ],
+        [
+          "调整排期",
+          false
+        ],
+        [
+          "取消",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "QC 任务单号",
+            "采购合同",
+            "供应商",
+            "排期时间",
+            "状态",
+            "结果",
+            "操作"
+          ],
+          "rows": [
+            "QC-YWXN9M PC-HR36RU QA261112 测试供应商 2026/12/17 09:00 待查验 未判定 查看详情 开始查验 调整排期 取消",
+            "QC-8TXV57 PC-HR36RU QA261112 测试供应商 2026/11/13 09:00 已完成 通过 查看详情"
+          ],
+          "pager": "共 2 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "listShot": "screenshots/quality-tasks-source-1280.png",
+    "historical": {
+      "url": "/quality/inspections/f2276b75-242c-4f11-a075-42924404b134?returnTo=%2Fquality%2Ftasks",
+      "size": [
+        1280,
+        720
+      ],
+      "pageWidth": 1280,
+      "panels": [
+        {
+          "text": "当前任务 · QC-8TXV57\n任务状态：已完成 / 查验结果：通过",
+          "rect": [
+            281,
+            261.4453125,
+            1239,
+            324.640625
+          ],
+          "wide": 0
+        },
+        {
+          "text": "合同 PC-HR36RU 的入库判定\n同合同最新任务 · QC-YWXN9M · 待查验\n最新 QC 任务尚未完成\n查看最新任务",
+          "rect": [
+            281,
+            338.640625,
+            1239,
+            474.78125
+          ],
+          "wide": 0
+        }
+      ],
+      "labels": [
+        [
+          "QC 任务单号",
+          "QC-8TXV57"
+        ],
+        [
+          "任务状态",
+          "已完成"
+        ],
+        [
+          "排期时间",
+          "2026/11/13 09:00"
+        ],
+        [
+          "负责人",
+          "系统管理员"
+        ],
+        [
+          "采购合同",
+          "PC-HR36RU"
+        ],
+        [
+          "供应商",
+          "QA261112 测试供应商"
+        ],
+        [
+          "实际查验日期",
+          "2026-11-12"
+        ],
+        [
+          "查验结果",
+          "通过"
+        ]
+      ],
+      "button": {
+        "label": "查看最新任务",
+        "box": [
+          296,
+          417.78125,
+          409.5625,
+          461.78125
+        ],
+        "hit": true
+      }
+    },
+    "historicalShot": "screenshots/quality-tasks-historical-1280.png",
+    "refresh": {
+      "url": "/quality/inspections/f2276b75-242c-4f11-a075-42924404b134?returnTo=%2Fquality%2Ftasks",
+      "size": [
+        1280,
+        720
+      ],
+      "pageWidth": 1280,
+      "panels": [
+        {
+          "text": "当前任务 · QC-8TXV57\n任务状态：已完成 / 查验结果：通过",
+          "rect": [
+            281,
+            261.4453125,
+            1239,
+            324.640625
+          ],
+          "wide": 0
+        },
+        {
+          "text": "合同 PC-HR36RU 的入库判定\n同合同最新任务 · QC-YWXN9M · 待查验\n最新 QC 任务尚未完成\n查看最新任务",
+          "rect": [
+            281,
+            338.640625,
+            1239,
+            474.78125
+          ],
+          "wide": 0
+        }
+      ],
+      "labels": [
+        [
+          "QC 任务单号",
+          "QC-8TXV57"
+        ],
+        [
+          "任务状态",
+          "已完成"
+        ],
+        [
+          "排期时间",
+          "2026/11/13 09:00"
+        ],
+        [
+          "负责人",
+          "系统管理员"
+        ],
+        [
+          "采购合同",
+          "PC-HR36RU"
+        ],
+        [
+          "供应商",
+          "QA261112 测试供应商"
+        ],
+        [
+          "实际查验日期",
+          "2026-11-12"
+        ],
+        [
+          "查验结果",
+          "通过"
+        ]
+      ],
+      "button": {
+        "label": "查看最新任务",
+        "box": [
+          296,
+          417.78125,
+          409.5625,
+          461.78125
+        ],
+        "hit": true
+      }
+    },
+    "refreshShot": "screenshots/quality-tasks-refresh-1280.png",
+    "latest": {
+      "url": "/quality/inspections/ddde26ed-2193-4d43-9cce-8cbb97a42497?returnTo=%2Fquality%2Ftasks",
+      "size": [
+        1280,
+        720
+      ],
+      "pageWidth": 1280,
+      "panels": [
+        {
+          "text": "当前任务 · QC-YWXN9M\n任务状态：待查验 / 查验结果：未判定",
+          "rect": [
+            281,
+            261.4453125,
+            1239,
+            324.640625
+          ],
+          "wide": 0
+        },
+        {
+          "text": "合同 PC-HR36RU 的入库判定\n最新 QC 任务尚未完成",
+          "rect": [
+            281,
+            338.640625,
+            1239,
+            401.8359375
+          ],
+          "wide": 0
+        }
+      ],
+      "labels": [
+        [
+          "QC 任务单号",
+          "QC-YWXN9M"
+        ],
+        [
+          "任务状态",
+          "待查验"
+        ],
+        [
+          "排期时间",
+          "2026/12/17 09:00"
+        ],
+        [
+          "负责人",
+          "系统管理员"
+        ],
+        [
+          "采购合同",
+          "PC-HR36RU"
+        ],
+        [
+          "供应商",
+          "QA261112 测试供应商"
+        ],
+        [
+          "实际查验日期",
+          "未开始"
+        ],
+        [
+          "查验结果",
+          "未判定"
+        ]
+      ],
+      "button": null
+    },
+    "latestShot": "screenshots/quality-tasks-latest-1280.png",
+    "latestAgain": {
+      "url": "/quality/inspections/ddde26ed-2193-4d43-9cce-8cbb97a42497?returnTo=%2Fquality%2Ftasks",
+      "size": [
+        1280,
+        720
+      ],
+      "pageWidth": 1280,
+      "panels": [
+        {
+          "text": "当前任务 · QC-YWXN9M\n任务状态：待查验 / 查验结果：未判定",
+          "rect": [
+            281,
+            261.4453125,
+            1239,
+            324.640625
+          ],
+          "wide": 0
+        },
+        {
+          "text": "合同 PC-HR36RU 的入库判定\n最新 QC 任务尚未完成",
+          "rect": [
+            281,
+            338.640625,
+            1239,
+            401.8359375
+          ],
+          "wide": 0
+        }
+      ],
+      "labels": [
+        [
+          "QC 任务单号",
+          "QC-YWXN9M"
+        ],
+        [
+          "任务状态",
+          "待查验"
+        ],
+        [
+          "排期时间",
+          "2026/12/17 09:00"
+        ],
+        [
+          "负责人",
+          "系统管理员"
+        ],
+        [
+          "采购合同",
+          "PC-HR36RU"
+        ],
+        [
+          "供应商",
+          "QA261112 测试供应商"
+        ],
+        [
+          "实际查验日期",
+          "未开始"
+        ],
+        [
+          "查验结果",
+          "未判定"
+        ]
+      ],
+      "button": null
+    },
+    "latestAgainShot": "screenshots/quality-tasks-latest-again-1280.png",
+    "back": {
+      "route": "/quality/tasks",
+      "size": [
+        1280,
+        720
+      ],
+      "body": "业务模块\n\n我的 QC 任务\n72\n我的任务\n2\n待查验\n1\n查验中\n0\n已完成\n1\n已逾期\n0\n任务列表\n任务搜索\n任务状态\n全部状态\n \n查询\nQC 任务单号\t采购合同\t供应商\t排期时间\t状态\t结果\t操作\n\nQC 任务单号\n\t\n采购合同\n\t\n供应商\n\t\n排期时间\n\t\n状态\n\t\n结果\n\t\n操作\n\nQC-YWXN9M\tPC-HR36RU\tQA261112 测试供应商\t2026/12/17 09:00\t待查验\t未判定\t\n查看详情\n开始查验\n调整排期\n取消\n\nQC-8TXV57\tPC-HR36RU\tQA261112 测试供应商\t2026/11/13 09:00\t已完成\t通过\t\n查看详情\n共 2 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "开始查验",
+          false
+        ],
+        [
+          "调整排期",
+          false
+        ],
+        [
+          "取消",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "QC 任务单号",
+            "采购合同",
+            "供应商",
+            "排期时间",
+            "状态",
+            "结果",
+            "操作"
+          ],
+          "rows": [
+            "QC-YWXN9M PC-HR36RU QA261112 测试供应商 2026/12/17 09:00 待查验 未判定 查看详情 开始查验 调整排期 取消",
+            "QC-8TXV57 PC-HR36RU QA261112 测试供应商 2026/11/13 09:00 已完成 通过 查看详情"
+          ],
+          "pager": "共 2 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "backShot": "screenshots/quality-tasks-back-1280.png",
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/quality/tasks",
+    "id": "A06",
+    "view": [
+      390,
+      844
+    ],
+    "build": "index-Aek4smUD.js",
+    "time": "2026-12-17T12:02:01.220Z",
+    "list": {
+      "route": "/quality/tasks",
+      "size": [
+        390,
+        844
+      ],
+      "body": "业务模块\n\n我的 QC 任务\n72\n我的任务\n2\n待查验\n1\n查验中\n0\n已完成\n1\n已逾期\n0\n任务列表\n任务搜索\n任务状态\n全部状态\n \n查询\nQC 任务单号\t采购合同\t供应商\t排期时间\t状态\t结果\t操作\n\nQC 任务单号\n\t\n采购合同\n\t\n供应商\n\t\n排期时间\n\t\n状态\n\t\n结果\n\t\n操作\n\nQC-YWXN9M\tPC-HR36RU\tQA261112 测试供应商\t2026/12/17 09:00\t待查验\t未判定\t\n查看详情\n开始查验\n调整排期\n取消\n\nQC-8TXV57\tPC-HR36RU\tQA261112 测试供应商\t2026/11/13 09:00\t已完成\t通过\t\n查看详情\n共 2 条\n1",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "开始查验",
+          false
+        ],
+        [
+          "调整排期",
+          false
+        ],
+        [
+          "取消",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "QC 任务单号",
+            "采购合同",
+            "供应商",
+            "排期时间",
+            "状态",
+            "结果",
+            "操作"
+          ],
+          "rows": [
+            "QC-YWXN9M PC-HR36RU QA261112 测试供应商 2026/12/17 09:00 待查验 未判定 查看详情 开始查验 调整排期 取消",
+            "QC-8TXV57 PC-HR36RU QA261112 测试供应商 2026/11/13 09:00 已完成 通过 查看详情"
+          ],
+          "pager": "共 2 条\n1",
+          "sorting": 0
+        }
+      ]
+    },
+    "listShot": "screenshots/quality-tasks-source-390.png",
+    "historical": {
+      "url": "/quality/inspections/f2276b75-242c-4f11-a075-42924404b134?returnTo=%2Fquality%2Ftasks",
+      "size": [
+        390,
+        844
+      ],
+      "pageWidth": 390,
+      "panels": [
+        {
+          "text": "当前任务 · QC-8TXV57\n任务状态：已完成 / 查验结果：通过",
+          "rect": [
+            31,
+            526.0859375,
+            359,
+            589.28125
+          ],
+          "wide": 0
+        },
+        {
+          "text": "合同 PC-HR36RU 的入库判定\n同合同最新任务 · QC-YWXN9M · 待查验\n最新 QC 任务尚未完成\n查看最新任务",
+          "rect": [
+            31,
+            603.28125,
+            359,
+            739.421875
+          ],
+          "wide": 0
+        }
+      ],
+      "labels": [
+        [
+          "QC 任务单号",
+          "QC-8TXV57"
+        ],
+        [
+          "任务状态",
+          "已完成"
+        ],
+        [
+          "排期时间",
+          "2026/11/13 09:00"
+        ],
+        [
+          "负责人",
+          "系统管理员"
+        ],
+        [
+          "采购合同",
+          "PC-HR36RU"
+        ],
+        [
+          "供应商",
+          "QA261112 测试供应商"
+        ],
+        [
+          "实际查验日期",
+          "2026-11-12"
+        ],
+        [
+          "查验结果",
+          "通过"
+        ]
+      ],
+      "button": {
+        "label": "查看最新任务",
+        "box": [
+          46,
+          682.421875,
+          159.5625,
+          726.421875
+        ],
+        "hit": true
+      }
+    },
+    "historicalShot": "screenshots/quality-tasks-historical-390.png",
+    "refresh": {
+      "url": "/quality/inspections/f2276b75-242c-4f11-a075-42924404b134?returnTo=%2Fquality%2Ftasks",
+      "size": [
+        390,
+        844
+      ],
+      "pageWidth": 390,
+      "panels": [
+        {
+          "text": "当前任务 · QC-8TXV57\n任务状态：已完成 / 查验结果：通过",
+          "rect": [
+            31,
+            526.0859375,
+            359,
+            589.28125
+          ],
+          "wide": 0
+        },
+        {
+          "text": "合同 PC-HR36RU 的入库判定\n同合同最新任务 · QC-YWXN9M · 待查验\n最新 QC 任务尚未完成\n查看最新任务",
+          "rect": [
+            31,
+            603.28125,
+            359,
+            739.421875
+          ],
+          "wide": 0
+        }
+      ],
+      "labels": [
+        [
+          "QC 任务单号",
+          "QC-8TXV57"
+        ],
+        [
+          "任务状态",
+          "已完成"
+        ],
+        [
+          "排期时间",
+          "2026/11/13 09:00"
+        ],
+        [
+          "负责人",
+          "系统管理员"
+        ],
+        [
+          "采购合同",
+          "PC-HR36RU"
+        ],
+        [
+          "供应商",
+          "QA261112 测试供应商"
+        ],
+        [
+          "实际查验日期",
+          "2026-11-12"
+        ],
+        [
+          "查验结果",
+          "通过"
+        ]
+      ],
+      "button": {
+        "label": "查看最新任务",
+        "box": [
+          46,
+          682.421875,
+          159.5625,
+          726.421875
+        ],
+        "hit": true
+      }
+    },
+    "refreshShot": "screenshots/quality-tasks-refresh-390.png",
+    "latest": {
+      "url": "/quality/inspections/ddde26ed-2193-4d43-9cce-8cbb97a42497?returnTo=%2Fquality%2Ftasks",
+      "size": [
+        390,
+        844
+      ],
+      "pageWidth": 390,
+      "panels": [
+        {
+          "text": "当前任务 · QC-YWXN9M\n任务状态：待查验 / 查验结果：未判定",
+          "rect": [
+            31,
+            526.0859375,
+            359,
+            589.28125
+          ],
+          "wide": 0
+        },
+        {
+          "text": "合同 PC-HR36RU 的入库判定\n最新 QC 任务尚未完成",
+          "rect": [
+            31,
+            603.28125,
+            359,
+            666.4765625
+          ],
+          "wide": 0
+        }
+      ],
+      "labels": [
+        [
+          "QC 任务单号",
+          "QC-YWXN9M"
+        ],
+        [
+          "任务状态",
+          "待查验"
+        ],
+        [
+          "排期时间",
+          "2026/12/17 09:00"
+        ],
+        [
+          "负责人",
+          "系统管理员"
+        ],
+        [
+          "采购合同",
+          "PC-HR36RU"
+        ],
+        [
+          "供应商",
+          "QA261112 测试供应商"
+        ],
+        [
+          "实际查验日期",
+          "未开始"
+        ],
+        [
+          "查验结果",
+          "未判定"
+        ]
+      ],
+      "button": null
+    },
+    "latestShot": "screenshots/quality-tasks-latest-390.png",
+    "latestAgain": {
+      "url": "/quality/inspections/ddde26ed-2193-4d43-9cce-8cbb97a42497?returnTo=%2Fquality%2Ftasks",
+      "size": [
+        390,
+        844
+      ],
+      "pageWidth": 390,
+      "panels": [
+        {
+          "text": "当前任务 · QC-YWXN9M\n任务状态：待查验 / 查验结果：未判定",
+          "rect": [
+            31,
+            526.0859375,
+            359,
+            589.28125
+          ],
+          "wide": 0
+        },
+        {
+          "text": "合同 PC-HR36RU 的入库判定\n最新 QC 任务尚未完成",
+          "rect": [
+            31,
+            603.28125,
+            359,
+            666.4765625
+          ],
+          "wide": 0
+        }
+      ],
+      "labels": [
+        [
+          "QC 任务单号",
+          "QC-YWXN9M"
+        ],
+        [
+          "任务状态",
+          "待查验"
+        ],
+        [
+          "排期时间",
+          "2026/12/17 09:00"
+        ],
+        [
+          "负责人",
+          "系统管理员"
+        ],
+        [
+          "采购合同",
+          "PC-HR36RU"
+        ],
+        [
+          "供应商",
+          "QA261112 测试供应商"
+        ],
+        [
+          "实际查验日期",
+          "未开始"
+        ],
+        [
+          "查验结果",
+          "未判定"
+        ]
+      ],
+      "button": null
+    },
+    "latestAgainShot": "screenshots/quality-tasks-latest-again-390.png",
+    "back": {
+      "route": "/quality/tasks",
+      "size": [
+        390,
+        844
+      ],
+      "body": "业务模块\n\n我的 QC 任务\n72\n我的任务\n2\n待查验\n1\n查验中\n0\n已完成\n1\n已逾期\n0\n任务列表\n任务搜索\n任务状态\n全部状态\n \n查询\nQC 任务单号\t采购合同\t供应商\t排期时间\t状态\t结果\t操作\n\nQC 任务单号\n\t\n采购合同\n\t\n供应商\n\t\n排期时间\n\t\n状态\n\t\n结果\n\t\n操作\n\nQC-YWXN9M\tPC-HR36RU\tQA261112 测试供应商\t2026/12/17 09:00\t待查验\t未判定\t\n查看详情\n开始查验\n调整排期\n取消\n\nQC-8TXV57\tPC-HR36RU\tQA261112 测试供应商\t2026/11/13 09:00\t已完成\t通过\t\n查看详情\n共 2 条\n1",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "开始查验",
+          false
+        ],
+        [
+          "调整排期",
+          false
+        ],
+        [
+          "取消",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "QC 任务单号",
+            "采购合同",
+            "供应商",
+            "排期时间",
+            "状态",
+            "结果",
+            "操作"
+          ],
+          "rows": [
+            "QC-YWXN9M PC-HR36RU QA261112 测试供应商 2026/12/17 09:00 待查验 未判定 查看详情 开始查验 调整排期 取消",
+            "QC-8TXV57 PC-HR36RU QA261112 测试供应商 2026/11/13 09:00 已完成 通过 查看详情"
+          ],
+          "pager": "共 2 条\n1",
+          "sorting": 0
+        }
+      ]
+    },
+    "backShot": "screenshots/quality-tasks-back-390.png",
+    "result": "已采证",
+    "done": true
+  }
+]

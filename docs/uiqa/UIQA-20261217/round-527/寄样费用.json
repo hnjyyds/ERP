@@ -1,0 +1,1748 @@
+{
+  "route": "/sample/deliveries",
+  "marker": "UIQA527-FEE-01",
+  "build": "index-Aek4smUD.js",
+  "time": "2026-12-17T12:09:06.424Z",
+  "view": [
+    1440,
+    900
+  ],
+  "stockBefore": "业务模块\n\n样品登记\n72\n样品\n21\n确认样\n20\n图片（当前页）\n4\n留样（当前页，按单位分列）\n24 pcs\n样品明细\n返回列表\n样品编号\nSM-XP6S7Q\n分类/状态\n确认样 / 已登记\n产品\nUIQA517-P-1440 / UIQA517 测试图册 1440\n客户/供应商\nUIQA517 分页测试客户 UIQA517-C-01 / -\n客户货号\nUIQA525-SM-01\n供应商货号\n-\n采购合同\n-\n样品来源\n客户提供\n来源单号\nUIQA517-C-01\n收样/提交\n2026-12-17 / 2026-12-17\n收样数\t寄样数\t公司留样\t单位\n1\t0\t1\tpcs\n图片预览\t图片文件\t说明\t主图\n暂无样品图片\n跟单节点\t实际日期\t采购合同\t事件\n确认样提交\t2026-12-17\t-\tsample_completed\n追加图片\n样品图片\n上传图片\n\n尚未上传样品图片\n\n图片说明\n追加样品图片\n数量事件\n事件类型\n寄样\n数量\n日期\n单位\n寄样单号\n接收方\n事件备注\n登记样品数量\n事件类型\t数量\t单位\t日期\t寄样单号\t接收方\t说明\n\n事件类型\n\t\n数量\n\t\n单位\n\t\n日期\n\t\n寄样单号\n\t\n接收方\n\t\n说明\n\n收样\t1\tpcs\t2026-12-17\t-\t-\t-",
+  "before": {
+    "route": "/sample/deliveries",
+    "size": [
+      1440,
+      900
+    ],
+    "body": "业务模块\n\n寄样管理\n72\n寄样单\n21\n待审核\n0\n已审核\n1\n寄样数量（统计范围）\n21\n费用（已审核）\nUSD 0.00\n\n单据指标随列表筛选变化。寄样数量与报表导出按客户、快递公司和日期覆盖各状态，不受关键词和审核状态筛选影响；导出最多 500 条。费用仅含已审核或已寄出记录，使用同一客户、快递和日期范围。\n\n寄样单列表\n寄样搜索\n审核状态\n全部状态\n客户\n输入客户编号或名称\n快递公司\n寄样起始日期\n寄样截止日期\n查询\n导出寄样报表\n新增寄样单\n寄样单号\t状态\t客户\t快递\t报价单\t费用\t入口\n\n寄样单号\n\t\n状态\n\t\n客户\n\t\n快递\n\t\n报价单\n\t\n费用\n\t\n入口\n\nSD-2GVTEQ\t草稿\tQA261112 测试客户\tUIQA 验收模拟承运方 / 未填\t-\tUSD 0.00\t\n查看详情\n\nSD-3MZZC8\t草稿\tQA261112 测试客户\tUIQA 验收模拟承运方 / 未填\t-\tUSD 0.00\t\n查看详情\n\nSD-4D7NBH\t草稿\tQA261112 测试客户\tUIQA 验收模拟承运方 / 未填\t-\tUSD 0.00\t\n查看详情\n\nSD-626UJQ\t草稿\tQA261112 测试客户\tUIQA 验收模拟承运方 / 未填\t-\tUSD 0.00\t\n查看详情\n\nSD-9NZ9BK\t草稿\tQA261112 测试客户\tUIQA 验收模拟承运方 / 未填\t-\tUSD 0.00\t\n查看详情\n\nSD-CZWGYR\t草稿\tQA261112 测试客户\tUIQA 验收模拟承运方 / 未填\t-\tUSD 0.00\t\n查看详情\n\nSD-EB3JKV\t草稿\tQA261112 测试客户\tUIQA 验收模拟承运方 / 未填\t-\tUSD 0.00\t\n查看详情\n\nSD-FEYSUK\t草稿\tQA261112 测试客户\tUIQA 验收模拟承运方 / 未填\t-\tUSD 0.00\t\n查看详情\n\nSD-HSVNAU\t草稿\tQA261112 测试客户\tUIQA 验收模拟承运方 / 未填\t-\tUSD 0.00\t\n查看详情\n\nSD-K58YKM\t草稿\tQA261112 测试客户\tUIQA 验收模拟承运方 / 未填\t-\tUSD 0.00\t\n查看详情\n\nSD-MWCWPJ\t草稿\tQA261112 测试客户\tUIQA 验收模拟承运方 / 未填\t-\tUSD 0.00\t\n查看详情\n\nSD-Q7XK8W\t草稿\tQA261112 测试客户\tUIQA 验收模拟承运方 / 未填\t-\tUSD 0.00\t\n查看详情\n\nSD-V6E5QF\t草稿\tQA261112 测试客户\tUIQA 验收模拟承运方 / 未填\t-\tUSD 0.00\t\n查看详情\n\nSD-W5NX2N\t草稿\tQA261112 测试客户\tUIQA 验收模拟承运方 / 未填\t-\tUSD 0.00\t\n查看详情\n\nSD-YBM9KA\t草稿\tQA261112 测试客户\tUIQA 验收模拟承运方 / 未填\t-\tUSD 0.00\t\n查看详情\n\nSD-Z4EG64\t草稿\tQA261112 测试客户\tUIQA 验收模拟承运方 / 未填\t-\tUSD 0.00\t\n查看详情\n\nSD-ZMD6Z9\t草稿\tQA261112 测试客户\tUIQA 验收模拟承运方 / 未填\t-\tUSD 0.00\t\n查看详情\n\nSD-2PWA36\t草稿\tQA261112 测试客户\tUIQA 验收模拟承运方 / 未填\t-\tUSD 0.00\t\n查看详情\n\nSD-P5AJJF\t草稿\tQA261112 测试客户\tUIQA 验收模拟承运方 / 未填\t-\tUSD 0.00\t\n查看详情\n\nSD-RXMWY5\t草稿\tQA261112 测试客户\tUIQA 验收模拟承运方 / 未填\t-\tUSD 0.00\t\n查看详情\n\nSD-CXE849\t已寄出\tQA261112 测试客户\tQA261112-MOCK / QA261112-NOT-SHIPPED\t-\tUSD 0.00\t\n查看详情\n共 21 条\n1\n50 条/页",
+    "buttons": [
+      [
+        "72",
+        false
+      ],
+      [
+        "系统设置",
+        false
+      ],
+      [
+        "查询",
+        false
+      ],
+      [
+        "导出寄样报表",
+        false
+      ],
+      [
+        "新增寄样单",
+        false
+      ],
+      [
+        "SD-2GVTEQ",
+        false
+      ],
+      [
+        "查看详情",
+        false
+      ],
+      [
+        "SD-3MZZC8",
+        false
+      ],
+      [
+        "查看详情",
+        false
+      ],
+      [
+        "SD-4D7NBH",
+        false
+      ],
+      [
+        "查看详情",
+        false
+      ],
+      [
+        "SD-626UJQ",
+        false
+      ],
+      [
+        "查看详情",
+        false
+      ],
+      [
+        "SD-9NZ9BK",
+        false
+      ],
+      [
+        "查看详情",
+        false
+      ],
+      [
+        "SD-CZWGYR",
+        false
+      ],
+      [
+        "查看详情",
+        false
+      ],
+      [
+        "SD-EB3JKV",
+        false
+      ],
+      [
+        "查看详情",
+        false
+      ],
+      [
+        "SD-FEYSUK",
+        false
+      ],
+      [
+        "查看详情",
+        false
+      ],
+      [
+        "SD-HSVNAU",
+        false
+      ],
+      [
+        "查看详情",
+        false
+      ],
+      [
+        "SD-K58YKM",
+        false
+      ],
+      [
+        "查看详情",
+        false
+      ],
+      [
+        "SD-MWCWPJ",
+        false
+      ],
+      [
+        "查看详情",
+        false
+      ],
+      [
+        "SD-Q7XK8W",
+        false
+      ],
+      [
+        "查看详情",
+        false
+      ],
+      [
+        "SD-V6E5QF",
+        false
+      ],
+      [
+        "查看详情",
+        false
+      ],
+      [
+        "SD-W5NX2N",
+        false
+      ],
+      [
+        "查看详情",
+        false
+      ],
+      [
+        "SD-YBM9KA",
+        false
+      ],
+      [
+        "查看详情",
+        false
+      ],
+      [
+        "SD-Z4EG64",
+        false
+      ],
+      [
+        "查看详情",
+        false
+      ],
+      [
+        "SD-ZMD6Z9",
+        false
+      ],
+      [
+        "查看详情",
+        false
+      ],
+      [
+        "SD-2PWA36",
+        false
+      ],
+      [
+        "查看详情",
+        false
+      ],
+      [
+        "SD-P5AJJF",
+        false
+      ],
+      [
+        "查看详情",
+        false
+      ],
+      [
+        "SD-RXMWY5",
+        false
+      ],
+      [
+        "查看详情",
+        false
+      ],
+      [
+        "SD-CXE849",
+        false
+      ],
+      [
+        "查看详情",
+        false
+      ],
+      [
+        null,
+        true
+      ],
+      [
+        null,
+        true
+      ]
+    ],
+    "tables": [
+      {
+        "heads": [
+          "寄样单号",
+          "状态",
+          "客户",
+          "快递",
+          "报价单",
+          "费用",
+          "入口"
+        ],
+        "rows": [
+          "SD-2GVTEQ 草稿 QA261112 测试客户 UIQA 验收模拟承运方 / 未填 - USD 0.00 查看详情",
+          "SD-3MZZC8 草稿 QA261112 测试客户 UIQA 验收模拟承运方 / 未填 - USD 0.00 查看详情",
+          "SD-4D7NBH 草稿 QA261112 测试客户 UIQA 验收模拟承运方 / 未填 - USD 0.00 查看详情",
+          "SD-626UJQ 草稿 QA261112 测试客户 UIQA 验收模拟承运方 / 未填 - USD 0.00 查看详情",
+          "SD-9NZ9BK 草稿 QA261112 测试客户 UIQA 验收模拟承运方 / 未填 - USD 0.00 查看详情",
+          "SD-CZWGYR 草稿 QA261112 测试客户 UIQA 验收模拟承运方 / 未填 - USD 0.00 查看详情",
+          "SD-EB3JKV 草稿 QA261112 测试客户 UIQA 验收模拟承运方 / 未填 - USD 0.00 查看详情",
+          "SD-FEYSUK 草稿 QA261112 测试客户 UIQA 验收模拟承运方 / 未填 - USD 0.00 查看详情",
+          "SD-HSVNAU 草稿 QA261112 测试客户 UIQA 验收模拟承运方 / 未填 - USD 0.00 查看详情",
+          "SD-K58YKM 草稿 QA261112 测试客户 UIQA 验收模拟承运方 / 未填 - USD 0.00 查看详情",
+          "SD-MWCWPJ 草稿 QA261112 测试客户 UIQA 验收模拟承运方 / 未填 - USD 0.00 查看详情",
+          "SD-Q7XK8W 草稿 QA261112 测试客户 UIQA 验收模拟承运方 / 未填 - USD 0.00 查看详情",
+          "SD-V6E5QF 草稿 QA261112 测试客户 UIQA 验收模拟承运方 / 未填 - USD 0.00 查看详情",
+          "SD-W5NX2N 草稿 QA261112 测试客户 UIQA 验收模拟承运方 / 未填 - USD 0.00 查看详情",
+          "SD-YBM9KA 草稿 QA261112 测试客户 UIQA 验收模拟承运方 / 未填 - USD 0.00 查看详情",
+          "SD-Z4EG64 草稿 QA261112 测试客户 UIQA 验收模拟承运方 / 未填 - USD 0.00 查看详情",
+          "SD-ZMD6Z9 草稿 QA261112 测试客户 UIQA 验收模拟承运方 / 未填 - USD 0.00 查看详情",
+          "SD-2PWA36 草稿 QA261112 测试客户 UIQA 验收模拟承运方 / 未填 - USD 0.00 查看详情",
+          "SD-P5AJJF 草稿 QA261112 测试客户 UIQA 验收模拟承运方 / 未填 - USD 0.00 查看详情",
+          "SD-RXMWY5 草稿 QA261112 测试客户 UIQA 验收模拟承运方 / 未填 - USD 0.00 查看详情",
+          "SD-CXE849 已寄出 QA261112 测试客户 QA261112-MOCK / QA261112-NOT-SHIPPED - USD 0.00 查看详情"
+        ],
+        "pager": "共 21 条\n1\n50 条/页",
+        "sorting": 0
+      }
+    ]
+  },
+  "top": "screenshots/demo-fee-first-1440.png",
+  "draft": {
+    "text": "新增寄样单\n寄样单号\n寄样日期\n客户\nUIQA517 分页测试客户 UIQA517-C-01\n供应商\n工厂\n收件人\n收件公司\n收件地址\n快递公司\n快递单号\n关联报价\n输入关键词搜索\n寄样明细\n样品登记\nSM-XP6S7Q / UIQA517 测试图册 1440\n样品编号\n样品分类\n产品编号\n产品名称\n寄样数量\n单位\n留样数量: 1 pcs\n明细备注\n费用登记\n费用类型\n快递费\n金额\n币种\n承担方\n公司承担\n费用备注\n寄样备注\n取消\n新增寄样单",
+    "values": {
+      "寄样单号": "",
+      "寄样日期": "2026-12-17",
+      "客户": "UIQA517 分页测试客户 UIQA517-C-01",
+      "供应商": "",
+      "工厂": "",
+      "收件人": "UIQA527-FEE-01",
+      "收件公司": "",
+      "收件地址": "UIQA 模拟测试，不寄送",
+      "快递公司": "UIQA 模拟承运方，不寄送",
+      "快递单号": "",
+      "关联报价": "输入关键词搜索",
+      "样品登记": "SM-XP6S7Q / UIQA517 测试图册 1440",
+      "样品编号": "SM-XP6S7Q",
+      "样品分类": "确认样",
+      "产品编号": "UIQA517-P-1440",
+      "产品名称": "UIQA517 测试图册 1440",
+      "寄样数量": "1",
+      "单位": "pcs",
+      "明细备注": "",
+      "费用类型": "快递费",
+      "金额": "12.34",
+      "币种": "USD",
+      "承担方": "公司承担",
+      "费用备注": "UIQA527-FEE-01 金额显示测试，仅草稿，不报销",
+      "寄样备注": "UIQA527-FEE-01 仅验收金额显示，无实物，不审批，不寄送"
+    },
+    "submit": [
+      "新增寄样单"
+    ]
+  },
+  "filled": "screenshots/demo-fee-bottom-1440.png",
+  "attempt": true,
+  "after": {
+    "route": "/sample/deliveries",
+    "size": [
+      1440,
+      900
+    ],
+    "body": "业务模块\n\n寄样管理\n72\n寄样单\n22\n待审核\n0\n已审核\n1\n寄样数量（统计范围）\n22\n费用（已审核）\nUSD 0.00\n\n单据指标随列表筛选变化。寄样数量与报表导出按客户、快递公司和日期覆盖各状态，不受关键词和审核状态筛选影响；导出最多 500 条。费用仅含已审核或已寄出记录，使用同一客户、快递和日期范围。\n\n已新增寄样单 SD-9E7MTH\n寄样单列表\n寄样搜索\n审核状态\n全部状态\n客户\n输入客户编号或名称\n快递公司\n寄样起始日期\n寄样截止日期\n查询\n导出寄样报表\n新增寄样单\n寄样单号\t状态\t客户\t快递\t报价单\t费用\t入口\n\n寄样单号\n\t\n状态\n\t\n客户\n\t\n快递\n\t\n报价单\n\t\n费用\n\t\n入口\n\nSD-2GVTEQ\t草稿\tQA261112 测试客户\tUIQA 验收模拟承运方 / 未填\t-\tUSD 0.00\t\n查看详情\n\nSD-3MZZC8\t草稿\tQA261112 测试客户\tUIQA 验收模拟承运方 / 未填\t-\tUSD 0.00\t\n查看详情\n\nSD-4D7NBH\t草稿\tQA261112 测试客户\tUIQA 验收模拟承运方 / 未填\t-\tUSD 0.00\t\n查看详情\n\nSD-626UJQ\t草稿\tQA261112 测试客户\tUIQA 验收模拟承运方 / 未填\t-\tUSD 0.00\t\n查看详情\n\nSD-9E7MTH\t草稿\tUIQA517 分页测试客户 UIQA517-C-01\tUIQA 模拟承运方，不寄送 / 未填\t-\tUSD 12.34\t\n查看详情\n\nSD-9NZ9BK\t草稿\tQA261112 测试客户\tUIQA 验收模拟承运方 / 未填\t-\tUSD 0.00\t\n查看详情\n\nSD-CZWGYR\t草稿\tQA261112 测试客户\tUIQA 验收模拟承运方 / 未填\t-\tUSD 0.00\t\n查看详情\n\nSD-EB3JKV\t草稿\tQA261112 测试客户\tUIQA 验收模拟承运方 / 未填\t-\tUSD 0.00\t\n查看详情\n\nSD-FEYSUK\t草稿\tQA261112 测试客户\tUIQA 验收模拟承运方 / 未填\t-\tUSD 0.00\t\n查看详情\n\nSD-HSVNAU\t草稿\tQA261112 测试客户\tUIQA 验收模拟承运方 / 未填\t-\tUSD 0.00\t\n查看详情\n\nSD-K58YKM\t草稿\tQA261112 测试客户\tUIQA 验收模拟承运方 / 未填\t-\tUSD 0.00\t\n查看详情\n\nSD-MWCWPJ\t草稿\tQA261112 测试客户\tUIQA 验收模拟承运方 / 未填\t-\tUSD 0.00\t\n查看详情\n\nSD-Q7XK8W\t草稿\tQA261112 测试客户\tUIQA 验收模拟承运方 / 未填\t-\tUSD 0.00\t\n查看详情\n\nSD-V6E5QF\t草稿\tQA261112 测试客户\tUIQA 验收模拟承运方 / 未填\t-\tUSD 0.00\t\n查看详情\n\nSD-W5NX2N\t草稿\tQA261112 测试客户\tUIQA 验收模拟承运方 / 未填\t-\tUSD 0.00\t\n查看详情\n\nSD-YBM9KA\t草稿\tQA261112 测试客户\tUIQA 验收模拟承运方 / 未填\t-\tUSD 0.00\t\n查看详情\n\nSD-Z4EG64\t草稿\tQA261112 测试客户\tUIQA 验收模拟承运方 / 未填\t-\tUSD 0.00\t\n查看详情\n\nSD-ZMD6Z9\t草稿\tQA261112 测试客户\tUIQA 验收模拟承运方 / 未填\t-\tUSD 0.00\t\n查看详情\n\nSD-2PWA36\t草稿\tQA261112 测试客户\tUIQA 验收模拟承运方 / 未填\t-\tUSD 0.00\t\n查看详情\n\nSD-P5AJJF\t草稿\tQA261112 测试客户\tUIQA 验收模拟承运方 / 未填\t-\tUSD 0.00\t\n查看详情\n\nSD-RXMWY5\t草稿\tQA261112 测试客户\tUIQA 验收模拟承运方 / 未填\t-\tUSD 0.00\t\n查看详情\n\nSD-CXE849\t已寄出\tQA261112 测试客户\tQA261112-MOCK / QA261112-NOT-SHIPPED\t-\tUSD 0.00\t\n查看详情\n共 22 条\n1\n50 条/页",
+    "buttons": [
+      [
+        "72",
+        false
+      ],
+      [
+        "系统设置",
+        false
+      ],
+      [
+        "查询",
+        false
+      ],
+      [
+        "导出寄样报表",
+        false
+      ],
+      [
+        "新增寄样单",
+        false
+      ],
+      [
+        "SD-2GVTEQ",
+        false
+      ],
+      [
+        "查看详情",
+        false
+      ],
+      [
+        "SD-3MZZC8",
+        false
+      ],
+      [
+        "查看详情",
+        false
+      ],
+      [
+        "SD-4D7NBH",
+        false
+      ],
+      [
+        "查看详情",
+        false
+      ],
+      [
+        "SD-626UJQ",
+        false
+      ],
+      [
+        "查看详情",
+        false
+      ],
+      [
+        "SD-9E7MTH",
+        false
+      ],
+      [
+        "查看详情",
+        false
+      ],
+      [
+        "SD-9NZ9BK",
+        false
+      ],
+      [
+        "查看详情",
+        false
+      ],
+      [
+        "SD-CZWGYR",
+        false
+      ],
+      [
+        "查看详情",
+        false
+      ],
+      [
+        "SD-EB3JKV",
+        false
+      ],
+      [
+        "查看详情",
+        false
+      ],
+      [
+        "SD-FEYSUK",
+        false
+      ],
+      [
+        "查看详情",
+        false
+      ],
+      [
+        "SD-HSVNAU",
+        false
+      ],
+      [
+        "查看详情",
+        false
+      ],
+      [
+        "SD-K58YKM",
+        false
+      ],
+      [
+        "查看详情",
+        false
+      ],
+      [
+        "SD-MWCWPJ",
+        false
+      ],
+      [
+        "查看详情",
+        false
+      ],
+      [
+        "SD-Q7XK8W",
+        false
+      ],
+      [
+        "查看详情",
+        false
+      ],
+      [
+        "SD-V6E5QF",
+        false
+      ],
+      [
+        "查看详情",
+        false
+      ],
+      [
+        "SD-W5NX2N",
+        false
+      ],
+      [
+        "查看详情",
+        false
+      ],
+      [
+        "SD-YBM9KA",
+        false
+      ],
+      [
+        "查看详情",
+        false
+      ],
+      [
+        "SD-Z4EG64",
+        false
+      ],
+      [
+        "查看详情",
+        false
+      ],
+      [
+        "SD-ZMD6Z9",
+        false
+      ],
+      [
+        "查看详情",
+        false
+      ],
+      [
+        "SD-2PWA36",
+        false
+      ],
+      [
+        "查看详情",
+        false
+      ],
+      [
+        "SD-P5AJJF",
+        false
+      ],
+      [
+        "查看详情",
+        false
+      ],
+      [
+        "SD-RXMWY5",
+        false
+      ],
+      [
+        "查看详情",
+        false
+      ],
+      [
+        "SD-CXE849",
+        false
+      ],
+      [
+        "查看详情",
+        false
+      ],
+      [
+        null,
+        true
+      ],
+      [
+        null,
+        true
+      ]
+    ],
+    "tables": [
+      {
+        "heads": [
+          "寄样单号",
+          "状态",
+          "客户",
+          "快递",
+          "报价单",
+          "费用",
+          "入口"
+        ],
+        "rows": [
+          "SD-2GVTEQ 草稿 QA261112 测试客户 UIQA 验收模拟承运方 / 未填 - USD 0.00 查看详情",
+          "SD-3MZZC8 草稿 QA261112 测试客户 UIQA 验收模拟承运方 / 未填 - USD 0.00 查看详情",
+          "SD-4D7NBH 草稿 QA261112 测试客户 UIQA 验收模拟承运方 / 未填 - USD 0.00 查看详情",
+          "SD-626UJQ 草稿 QA261112 测试客户 UIQA 验收模拟承运方 / 未填 - USD 0.00 查看详情",
+          "SD-9E7MTH 草稿 UIQA517 分页测试客户 UIQA517-C-01 UIQA 模拟承运方，不寄送 / 未填 - USD 12.34 查看详情",
+          "SD-9NZ9BK 草稿 QA261112 测试客户 UIQA 验收模拟承运方 / 未填 - USD 0.00 查看详情",
+          "SD-CZWGYR 草稿 QA261112 测试客户 UIQA 验收模拟承运方 / 未填 - USD 0.00 查看详情",
+          "SD-EB3JKV 草稿 QA261112 测试客户 UIQA 验收模拟承运方 / 未填 - USD 0.00 查看详情",
+          "SD-FEYSUK 草稿 QA261112 测试客户 UIQA 验收模拟承运方 / 未填 - USD 0.00 查看详情",
+          "SD-HSVNAU 草稿 QA261112 测试客户 UIQA 验收模拟承运方 / 未填 - USD 0.00 查看详情",
+          "SD-K58YKM 草稿 QA261112 测试客户 UIQA 验收模拟承运方 / 未填 - USD 0.00 查看详情",
+          "SD-MWCWPJ 草稿 QA261112 测试客户 UIQA 验收模拟承运方 / 未填 - USD 0.00 查看详情",
+          "SD-Q7XK8W 草稿 QA261112 测试客户 UIQA 验收模拟承运方 / 未填 - USD 0.00 查看详情",
+          "SD-V6E5QF 草稿 QA261112 测试客户 UIQA 验收模拟承运方 / 未填 - USD 0.00 查看详情",
+          "SD-W5NX2N 草稿 QA261112 测试客户 UIQA 验收模拟承运方 / 未填 - USD 0.00 查看详情",
+          "SD-YBM9KA 草稿 QA261112 测试客户 UIQA 验收模拟承运方 / 未填 - USD 0.00 查看详情",
+          "SD-Z4EG64 草稿 QA261112 测试客户 UIQA 验收模拟承运方 / 未填 - USD 0.00 查看详情",
+          "SD-ZMD6Z9 草稿 QA261112 测试客户 UIQA 验收模拟承运方 / 未填 - USD 0.00 查看详情",
+          "SD-2PWA36 草稿 QA261112 测试客户 UIQA 验收模拟承运方 / 未填 - USD 0.00 查看详情",
+          "SD-P5AJJF 草稿 QA261112 测试客户 UIQA 验收模拟承运方 / 未填 - USD 0.00 查看详情",
+          "SD-RXMWY5 草稿 QA261112 测试客户 UIQA 验收模拟承运方 / 未填 - USD 0.00 查看详情",
+          "SD-CXE849 已寄出 QA261112 测试客户 QA261112-MOCK / QA261112-NOT-SHIPPED - USD 0.00 查看详情"
+        ],
+        "pager": "共 22 条\n1\n50 条/页",
+        "sorting": 0
+      }
+    ]
+  },
+  "afterShot": "screenshots/demo-fee-saved-1440.png",
+  "diff": [
+    "SD-9E7MTH 草稿 UIQA517 分页测试客户 UIQA517-C-01 UIQA 模拟承运方，不寄送 / 未填 - USD 12.34 查看详情"
+  ],
+  "code": "SD-9E7MTH",
+  "views": [
+    {
+      "view": [
+        1440,
+        900
+      ],
+      "body": {
+        "route": "/sample/deliveries",
+        "size": [
+          1440,
+          900
+        ],
+        "body": "业务模块\n\n寄样管理\n72\n寄样单\n22\n待审核\n0\n已审核\n1\n寄样数量（统计范围）\n22\n费用（已审核）\nUSD 0.00\n\n单据指标随列表筛选变化。寄样数量与报表导出按客户、快递公司和日期覆盖各状态，不受关键词和审核状态筛选影响；导出最多 500 条。费用仅含已审核或已寄出记录，使用同一客户、快递和日期范围。\n\n寄样单列表\n寄样搜索\n审核状态\n全部状态\n客户\n输入客户编号或名称\n快递公司\n寄样起始日期\n寄样截止日期\n查询\n导出寄样报表\n新增寄样单\n寄样单号\t状态\t客户\t快递\t报价单\t费用\t入口\n\n寄样单号\n\t\n状态\n\t\n客户\n\t\n快递\n\t\n报价单\n\t\n费用\n\t\n入口\n\nSD-2GVTEQ\t草稿\tQA261112 测试客户\tUIQA 验收模拟承运方 / 未填\t-\tUSD 0.00\t\n查看详情\n\nSD-3MZZC8\t草稿\tQA261112 测试客户\tUIQA 验收模拟承运方 / 未填\t-\tUSD 0.00\t\n查看详情\n\nSD-4D7NBH\t草稿\tQA261112 测试客户\tUIQA 验收模拟承运方 / 未填\t-\tUSD 0.00\t\n查看详情\n\nSD-626UJQ\t草稿\tQA261112 测试客户\tUIQA 验收模拟承运方 / 未填\t-\tUSD 0.00\t\n查看详情\n\nSD-9E7MTH\t草稿\tUIQA517 分页测试客户 UIQA517-C-01\tUIQA 模拟承运方，不寄送 / 未填\t-\tUSD 12.34\t\n查看详情\n\nSD-9NZ9BK\t草稿\tQA261112 测试客户\tUIQA 验收模拟承运方 / 未填\t-\tUSD 0.00\t\n查看详情\n\nSD-CZWGYR\t草稿\tQA261112 测试客户\tUIQA 验收模拟承运方 / 未填\t-\tUSD 0.00\t\n查看详情\n\nSD-EB3JKV\t草稿\tQA261112 测试客户\tUIQA 验收模拟承运方 / 未填\t-\tUSD 0.00\t\n查看详情\n\nSD-FEYSUK\t草稿\tQA261112 测试客户\tUIQA 验收模拟承运方 / 未填\t-\tUSD 0.00\t\n查看详情\n\nSD-HSVNAU\t草稿\tQA261112 测试客户\tUIQA 验收模拟承运方 / 未填\t-\tUSD 0.00\t\n查看详情\n\nSD-K58YKM\t草稿\tQA261112 测试客户\tUIQA 验收模拟承运方 / 未填\t-\tUSD 0.00\t\n查看详情\n\nSD-MWCWPJ\t草稿\tQA261112 测试客户\tUIQA 验收模拟承运方 / 未填\t-\tUSD 0.00\t\n查看详情\n\nSD-Q7XK8W\t草稿\tQA261112 测试客户\tUIQA 验收模拟承运方 / 未填\t-\tUSD 0.00\t\n查看详情\n\nSD-V6E5QF\t草稿\tQA261112 测试客户\tUIQA 验收模拟承运方 / 未填\t-\tUSD 0.00\t\n查看详情\n\nSD-W5NX2N\t草稿\tQA261112 测试客户\tUIQA 验收模拟承运方 / 未填\t-\tUSD 0.00\t\n查看详情\n\nSD-YBM9KA\t草稿\tQA261112 测试客户\tUIQA 验收模拟承运方 / 未填\t-\tUSD 0.00\t\n查看详情\n\nSD-Z4EG64\t草稿\tQA261112 测试客户\tUIQA 验收模拟承运方 / 未填\t-\tUSD 0.00\t\n查看详情\n\nSD-ZMD6Z9\t草稿\tQA261112 测试客户\tUIQA 验收模拟承运方 / 未填\t-\tUSD 0.00\t\n查看详情\n\nSD-2PWA36\t草稿\tQA261112 测试客户\tUIQA 验收模拟承运方 / 未填\t-\tUSD 0.00\t\n查看详情\n\nSD-P5AJJF\t草稿\tQA261112 测试客户\tUIQA 验收模拟承运方 / 未填\t-\tUSD 0.00\t\n查看详情\n\nSD-RXMWY5\t草稿\tQA261112 测试客户\tUIQA 验收模拟承运方 / 未填\t-\tUSD 0.00\t\n查看详情\n\nSD-CXE849\t已寄出\tQA261112 测试客户\tQA261112-MOCK / QA261112-NOT-SHIPPED\t-\tUSD 0.00\t\n查看详情\n共 22 条\n1\n50 条/页",
+        "buttons": [
+          [
+            "72",
+            false
+          ],
+          [
+            "系统设置",
+            false
+          ],
+          [
+            "查询",
+            false
+          ],
+          [
+            "导出寄样报表",
+            false
+          ],
+          [
+            "新增寄样单",
+            false
+          ],
+          [
+            "SD-2GVTEQ",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "SD-3MZZC8",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "SD-4D7NBH",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "SD-626UJQ",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "SD-9E7MTH",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "SD-9NZ9BK",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "SD-CZWGYR",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "SD-EB3JKV",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "SD-FEYSUK",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "SD-HSVNAU",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "SD-K58YKM",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "SD-MWCWPJ",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "SD-Q7XK8W",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "SD-V6E5QF",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "SD-W5NX2N",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "SD-YBM9KA",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "SD-Z4EG64",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "SD-ZMD6Z9",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "SD-2PWA36",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "SD-P5AJJF",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "SD-RXMWY5",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "SD-CXE849",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            null,
+            true
+          ],
+          [
+            null,
+            true
+          ]
+        ],
+        "tables": [
+          {
+            "heads": [
+              "寄样单号",
+              "状态",
+              "客户",
+              "快递",
+              "报价单",
+              "费用",
+              "入口"
+            ],
+            "rows": [
+              "SD-2GVTEQ 草稿 QA261112 测试客户 UIQA 验收模拟承运方 / 未填 - USD 0.00 查看详情",
+              "SD-3MZZC8 草稿 QA261112 测试客户 UIQA 验收模拟承运方 / 未填 - USD 0.00 查看详情",
+              "SD-4D7NBH 草稿 QA261112 测试客户 UIQA 验收模拟承运方 / 未填 - USD 0.00 查看详情",
+              "SD-626UJQ 草稿 QA261112 测试客户 UIQA 验收模拟承运方 / 未填 - USD 0.00 查看详情",
+              "SD-9E7MTH 草稿 UIQA517 分页测试客户 UIQA517-C-01 UIQA 模拟承运方，不寄送 / 未填 - USD 12.34 查看详情",
+              "SD-9NZ9BK 草稿 QA261112 测试客户 UIQA 验收模拟承运方 / 未填 - USD 0.00 查看详情",
+              "SD-CZWGYR 草稿 QA261112 测试客户 UIQA 验收模拟承运方 / 未填 - USD 0.00 查看详情",
+              "SD-EB3JKV 草稿 QA261112 测试客户 UIQA 验收模拟承运方 / 未填 - USD 0.00 查看详情",
+              "SD-FEYSUK 草稿 QA261112 测试客户 UIQA 验收模拟承运方 / 未填 - USD 0.00 查看详情",
+              "SD-HSVNAU 草稿 QA261112 测试客户 UIQA 验收模拟承运方 / 未填 - USD 0.00 查看详情",
+              "SD-K58YKM 草稿 QA261112 测试客户 UIQA 验收模拟承运方 / 未填 - USD 0.00 查看详情",
+              "SD-MWCWPJ 草稿 QA261112 测试客户 UIQA 验收模拟承运方 / 未填 - USD 0.00 查看详情",
+              "SD-Q7XK8W 草稿 QA261112 测试客户 UIQA 验收模拟承运方 / 未填 - USD 0.00 查看详情",
+              "SD-V6E5QF 草稿 QA261112 测试客户 UIQA 验收模拟承运方 / 未填 - USD 0.00 查看详情",
+              "SD-W5NX2N 草稿 QA261112 测试客户 UIQA 验收模拟承运方 / 未填 - USD 0.00 查看详情",
+              "SD-YBM9KA 草稿 QA261112 测试客户 UIQA 验收模拟承运方 / 未填 - USD 0.00 查看详情",
+              "SD-Z4EG64 草稿 QA261112 测试客户 UIQA 验收模拟承运方 / 未填 - USD 0.00 查看详情",
+              "SD-ZMD6Z9 草稿 QA261112 测试客户 UIQA 验收模拟承运方 / 未填 - USD 0.00 查看详情",
+              "SD-2PWA36 草稿 QA261112 测试客户 UIQA 验收模拟承运方 / 未填 - USD 0.00 查看详情",
+              "SD-P5AJJF 草稿 QA261112 测试客户 UIQA 验收模拟承运方 / 未填 - USD 0.00 查看详情",
+              "SD-RXMWY5 草稿 QA261112 测试客户 UIQA 验收模拟承运方 / 未填 - USD 0.00 查看详情",
+              "SD-CXE849 已寄出 QA261112 测试客户 QA261112-MOCK / QA261112-NOT-SHIPPED - USD 0.00 查看详情"
+            ],
+            "pager": "共 22 条\n1\n50 条/页",
+            "sorting": 0
+          }
+        ]
+      },
+      "listShot": "screenshots/demo-fee-list-1440.png",
+      "detail": {
+        "route": "/sample/deliveries/b537e558-083e-42e8-93ca-39cf88763a0e?returnTo=%2Fsample%2Fdeliveries",
+        "size": [
+          1440,
+          900
+        ],
+        "body": "业务模块\n\n寄样管理\n72\n寄样单\n22\n待审核\n0\n已审核\n1\n寄样数量（统计范围）\n22\n费用（已审核）\nUSD 0.00\n\n单据指标随列表筛选变化。寄样数量与报表导出按客户、快递公司和日期覆盖各状态，不受关键词和审核状态筛选影响；导出最多 500 条。费用仅含已审核或已寄出记录，使用同一客户、快递和日期范围。\n\n寄样明细\n返回列表\n状态/日期\n草稿 / 2026-12-17\n客户\nUIQA517 分页测试客户 UIQA517-C-01\n供应商/工厂\n未填 / 未填\n收件方\nUIQA527-FEE-01 / 未填\n快递\nUIQA 模拟承运方，不寄送 / 未填\n报价单\n未关联\n费用合计\nUSD 12.34\n审核人\n未审核\n寄样备注\n\nUIQA527-FEE-01 仅验收金额显示，无实物，不审批，不寄送\n\n编辑草稿\n审批人\n选择审批人\n提交审核\n审核通过\n物流跟踪\n快递公司\n快递单号\n物流状态\n待审核\n更新物流\n样品编号\t产品\t数量\t分类\t备注\nSM-XP6S7Q\tUIQA517-P-1440 / UIQA517 测试图册 1440\t1 pcs\t确认样\t-\n费用类型\t金额\t承担方\t备注\n快递费\tUSD 12.34\t公司承担\tUIQA527-FEE-01 金额显示测试，仅草稿，不报销\n费用统计\nUSD 0.00\n客户\t快递公司\t寄样单数\t费用合计\n暂无已审核费用\n寄样统计\n22 单 / 22 件\n状态\t寄样单数\t寄样数量\n草稿\t21\t21\n已寄出\t1\t1\n客户\t寄样单数\t寄样数量\nQA261112 测试客户\t21\t21\nUIQA517 分页测试客户 UIQA517-C-01\t1\t1\n快递公司\t寄样单数\t寄样数量\nQA261112-MOCK\t1\t1\nUIQA 模拟承运方，不寄送\t1\t1\nUIQA 验收模拟承运方\t20\t20\n样品寄样历史\n1 条\n寄样单\t客户\t日期\t状态\t快递\n\n寄样单\n\t\n客户\n\t\n日期\n\t\n状态\n\t\n快递\n\nSD-9E7MTH\tUIQA517 分页测试客户 UIQA517-C-01\t2026-12-17\t草稿\tUIQA 模拟承运方，不寄送 / 未填\n报价关联寄样\n0 条\n报价单\t寄样单\t客户\t产品\t审核日期\n暂无报价关联寄样记录",
+        "buttons": [
+          [
+            "72",
+            false
+          ],
+          [
+            "系统设置",
+            false
+          ],
+          [
+            "返回列表",
+            false
+          ],
+          [
+            "编辑草稿",
+            false
+          ],
+          [
+            "提交审核",
+            true
+          ],
+          [
+            "审核通过",
+            true
+          ],
+          [
+            "更新物流",
+            true
+          ]
+        ],
+        "tables": [
+          {
+            "heads": [
+              "样品编号",
+              "产品",
+              "数量",
+              "分类",
+              "备注"
+            ],
+            "rows": [
+              "SM-XP6S7Q UIQA517-P-1440 / UIQA517 测试图册 1440 1 pcs 确认样 -"
+            ],
+            "sorting": 0
+          },
+          {
+            "heads": [
+              "费用类型",
+              "金额",
+              "承担方",
+              "备注"
+            ],
+            "rows": [
+              "快递费 USD 12.34 公司承担 UIQA527-FEE-01 金额显示测试，仅草稿，不报销"
+            ],
+            "sorting": 0
+          },
+          {
+            "heads": [
+              "客户",
+              "快递公司",
+              "寄样单数",
+              "费用合计"
+            ],
+            "rows": [],
+            "sorting": 0
+          },
+          {
+            "heads": [
+              "状态",
+              "寄样单数",
+              "寄样数量"
+            ],
+            "rows": [
+              "草稿 21 21",
+              "已寄出 1 1"
+            ],
+            "sorting": 0
+          },
+          {
+            "heads": [
+              "客户",
+              "寄样单数",
+              "寄样数量"
+            ],
+            "rows": [
+              "QA261112 测试客户 21 21",
+              "UIQA517 分页测试客户 UIQA517-C-01 1 1"
+            ],
+            "sorting": 0
+          },
+          {
+            "heads": [
+              "快递公司",
+              "寄样单数",
+              "寄样数量"
+            ],
+            "rows": [
+              "QA261112-MOCK 1 1",
+              "UIQA 模拟承运方，不寄送 1 1",
+              "UIQA 验收模拟承运方 20 20"
+            ],
+            "sorting": 0
+          },
+          {
+            "heads": [
+              "寄样单",
+              "客户",
+              "日期",
+              "状态",
+              "快递"
+            ],
+            "rows": [
+              "SD-9E7MTH UIQA517 分页测试客户 UIQA517-C-01 2026-12-17 草稿 UIQA 模拟承运方，不寄送 / 未填"
+            ],
+            "sorting": 0
+          },
+          {
+            "heads": [
+              "报价单",
+              "寄样单",
+              "客户",
+              "产品",
+              "审核日期"
+            ],
+            "rows": [],
+            "sorting": 0
+          }
+        ]
+      },
+      "topShot": "screenshots/demo-fee-detail-1440.png",
+      "amountShot": "screenshots/demo-fee-amount-1440.png"
+    },
+    {
+      "view": [
+        1280,
+        720
+      ],
+      "body": {
+        "route": "/sample/deliveries",
+        "size": [
+          1280,
+          720
+        ],
+        "body": "业务模块\n\n寄样管理\n72\n寄样单\n22\n待审核\n0\n已审核\n1\n寄样数量（统计范围）\n22\n费用（已审核）\nUSD 0.00\n\n单据指标随列表筛选变化。寄样数量与报表导出按客户、快递公司和日期覆盖各状态，不受关键词和审核状态筛选影响；导出最多 500 条。费用仅含已审核或已寄出记录，使用同一客户、快递和日期范围。\n\n寄样单列表\n寄样搜索\n审核状态\n全部状态\n客户\n输入客户编号或名称\n快递公司\n寄样起始日期\n寄样截止日期\n查询\n导出寄样报表\n新增寄样单\n寄样单号\t状态\t客户\t快递\t报价单\t费用\t入口\n\n寄样单号\n\t\n状态\n\t\n客户\n\t\n快递\n\t\n报价单\n\t\n费用\n\t\n入口\n\nSD-2GVTEQ\t草稿\tQA261112 测试客户\tUIQA 验收模拟承运方 / 未填\t-\tUSD 0.00\t\n查看详情\n\nSD-3MZZC8\t草稿\tQA261112 测试客户\tUIQA 验收模拟承运方 / 未填\t-\tUSD 0.00\t\n查看详情\n\nSD-4D7NBH\t草稿\tQA261112 测试客户\tUIQA 验收模拟承运方 / 未填\t-\tUSD 0.00\t\n查看详情\n\nSD-626UJQ\t草稿\tQA261112 测试客户\tUIQA 验收模拟承运方 / 未填\t-\tUSD 0.00\t\n查看详情\n\nSD-9E7MTH\t草稿\tUIQA517 分页测试客户 UIQA517-C-01\tUIQA 模拟承运方，不寄送 / 未填\t-\tUSD 12.34\t\n查看详情\n\nSD-9NZ9BK\t草稿\tQA261112 测试客户\tUIQA 验收模拟承运方 / 未填\t-\tUSD 0.00\t\n查看详情\n\nSD-CZWGYR\t草稿\tQA261112 测试客户\tUIQA 验收模拟承运方 / 未填\t-\tUSD 0.00\t\n查看详情\n\nSD-EB3JKV\t草稿\tQA261112 测试客户\tUIQA 验收模拟承运方 / 未填\t-\tUSD 0.00\t\n查看详情\n\nSD-FEYSUK\t草稿\tQA261112 测试客户\tUIQA 验收模拟承运方 / 未填\t-\tUSD 0.00\t\n查看详情\n\nSD-HSVNAU\t草稿\tQA261112 测试客户\tUIQA 验收模拟承运方 / 未填\t-\tUSD 0.00\t\n查看详情\n\nSD-K58YKM\t草稿\tQA261112 测试客户\tUIQA 验收模拟承运方 / 未填\t-\tUSD 0.00\t\n查看详情\n\nSD-MWCWPJ\t草稿\tQA261112 测试客户\tUIQA 验收模拟承运方 / 未填\t-\tUSD 0.00\t\n查看详情\n\nSD-Q7XK8W\t草稿\tQA261112 测试客户\tUIQA 验收模拟承运方 / 未填\t-\tUSD 0.00\t\n查看详情\n\nSD-V6E5QF\t草稿\tQA261112 测试客户\tUIQA 验收模拟承运方 / 未填\t-\tUSD 0.00\t\n查看详情\n\nSD-W5NX2N\t草稿\tQA261112 测试客户\tUIQA 验收模拟承运方 / 未填\t-\tUSD 0.00\t\n查看详情\n\nSD-YBM9KA\t草稿\tQA261112 测试客户\tUIQA 验收模拟承运方 / 未填\t-\tUSD 0.00\t\n查看详情\n\nSD-Z4EG64\t草稿\tQA261112 测试客户\tUIQA 验收模拟承运方 / 未填\t-\tUSD 0.00\t\n查看详情\n\nSD-ZMD6Z9\t草稿\tQA261112 测试客户\tUIQA 验收模拟承运方 / 未填\t-\tUSD 0.00\t\n查看详情\n\nSD-2PWA36\t草稿\tQA261112 测试客户\tUIQA 验收模拟承运方 / 未填\t-\tUSD 0.00\t\n查看详情\n\nSD-P5AJJF\t草稿\tQA261112 测试客户\tUIQA 验收模拟承运方 / 未填\t-\tUSD 0.00\t\n查看详情\n\nSD-RXMWY5\t草稿\tQA261112 测试客户\tUIQA 验收模拟承运方 / 未填\t-\tUSD 0.00\t\n查看详情\n\nSD-CXE849\t已寄出\tQA261112 测试客户\tQA261112-MOCK / QA261112-NOT-SHIPPED\t-\tUSD 0.00\t\n查看详情\n共 22 条\n1\n50 条/页",
+        "buttons": [
+          [
+            "72",
+            false
+          ],
+          [
+            "系统设置",
+            false
+          ],
+          [
+            "查询",
+            false
+          ],
+          [
+            "导出寄样报表",
+            false
+          ],
+          [
+            "新增寄样单",
+            false
+          ],
+          [
+            "SD-2GVTEQ",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "SD-3MZZC8",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "SD-4D7NBH",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "SD-626UJQ",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "SD-9E7MTH",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "SD-9NZ9BK",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "SD-CZWGYR",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "SD-EB3JKV",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "SD-FEYSUK",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "SD-HSVNAU",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "SD-K58YKM",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "SD-MWCWPJ",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "SD-Q7XK8W",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "SD-V6E5QF",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "SD-W5NX2N",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "SD-YBM9KA",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "SD-Z4EG64",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "SD-ZMD6Z9",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "SD-2PWA36",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "SD-P5AJJF",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "SD-RXMWY5",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "SD-CXE849",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            null,
+            true
+          ],
+          [
+            null,
+            true
+          ]
+        ],
+        "tables": [
+          {
+            "heads": [
+              "寄样单号",
+              "状态",
+              "客户",
+              "快递",
+              "报价单",
+              "费用",
+              "入口"
+            ],
+            "rows": [
+              "SD-2GVTEQ 草稿 QA261112 测试客户 UIQA 验收模拟承运方 / 未填 - USD 0.00 查看详情",
+              "SD-3MZZC8 草稿 QA261112 测试客户 UIQA 验收模拟承运方 / 未填 - USD 0.00 查看详情",
+              "SD-4D7NBH 草稿 QA261112 测试客户 UIQA 验收模拟承运方 / 未填 - USD 0.00 查看详情",
+              "SD-626UJQ 草稿 QA261112 测试客户 UIQA 验收模拟承运方 / 未填 - USD 0.00 查看详情",
+              "SD-9E7MTH 草稿 UIQA517 分页测试客户 UIQA517-C-01 UIQA 模拟承运方，不寄送 / 未填 - USD 12.34 查看详情",
+              "SD-9NZ9BK 草稿 QA261112 测试客户 UIQA 验收模拟承运方 / 未填 - USD 0.00 查看详情",
+              "SD-CZWGYR 草稿 QA261112 测试客户 UIQA 验收模拟承运方 / 未填 - USD 0.00 查看详情",
+              "SD-EB3JKV 草稿 QA261112 测试客户 UIQA 验收模拟承运方 / 未填 - USD 0.00 查看详情",
+              "SD-FEYSUK 草稿 QA261112 测试客户 UIQA 验收模拟承运方 / 未填 - USD 0.00 查看详情",
+              "SD-HSVNAU 草稿 QA261112 测试客户 UIQA 验收模拟承运方 / 未填 - USD 0.00 查看详情",
+              "SD-K58YKM 草稿 QA261112 测试客户 UIQA 验收模拟承运方 / 未填 - USD 0.00 查看详情",
+              "SD-MWCWPJ 草稿 QA261112 测试客户 UIQA 验收模拟承运方 / 未填 - USD 0.00 查看详情",
+              "SD-Q7XK8W 草稿 QA261112 测试客户 UIQA 验收模拟承运方 / 未填 - USD 0.00 查看详情",
+              "SD-V6E5QF 草稿 QA261112 测试客户 UIQA 验收模拟承运方 / 未填 - USD 0.00 查看详情",
+              "SD-W5NX2N 草稿 QA261112 测试客户 UIQA 验收模拟承运方 / 未填 - USD 0.00 查看详情",
+              "SD-YBM9KA 草稿 QA261112 测试客户 UIQA 验收模拟承运方 / 未填 - USD 0.00 查看详情",
+              "SD-Z4EG64 草稿 QA261112 测试客户 UIQA 验收模拟承运方 / 未填 - USD 0.00 查看详情",
+              "SD-ZMD6Z9 草稿 QA261112 测试客户 UIQA 验收模拟承运方 / 未填 - USD 0.00 查看详情",
+              "SD-2PWA36 草稿 QA261112 测试客户 UIQA 验收模拟承运方 / 未填 - USD 0.00 查看详情",
+              "SD-P5AJJF 草稿 QA261112 测试客户 UIQA 验收模拟承运方 / 未填 - USD 0.00 查看详情",
+              "SD-RXMWY5 草稿 QA261112 测试客户 UIQA 验收模拟承运方 / 未填 - USD 0.00 查看详情",
+              "SD-CXE849 已寄出 QA261112 测试客户 QA261112-MOCK / QA261112-NOT-SHIPPED - USD 0.00 查看详情"
+            ],
+            "pager": "共 22 条\n1\n50 条/页",
+            "sorting": 0
+          }
+        ]
+      },
+      "listShot": "screenshots/demo-fee-list-1280.png",
+      "detail": {
+        "route": "/sample/deliveries/b537e558-083e-42e8-93ca-39cf88763a0e?returnTo=%2Fsample%2Fdeliveries",
+        "size": [
+          1280,
+          720
+        ],
+        "body": "业务模块\n\n寄样管理\n72\n寄样单\n22\n待审核\n0\n已审核\n1\n寄样数量（统计范围）\n22\n费用（已审核）\nUSD 0.00\n\n单据指标随列表筛选变化。寄样数量与报表导出按客户、快递公司和日期覆盖各状态，不受关键词和审核状态筛选影响；导出最多 500 条。费用仅含已审核或已寄出记录，使用同一客户、快递和日期范围。\n\n寄样明细\n返回列表\n状态/日期\n草稿 / 2026-12-17\n客户\nUIQA517 分页测试客户 UIQA517-C-01\n供应商/工厂\n未填 / 未填\n收件方\nUIQA527-FEE-01 / 未填\n快递\nUIQA 模拟承运方，不寄送 / 未填\n报价单\n未关联\n费用合计\nUSD 12.34\n审核人\n未审核\n寄样备注\n\nUIQA527-FEE-01 仅验收金额显示，无实物，不审批，不寄送\n\n编辑草稿\n审批人\n选择审批人\n提交审核\n审核通过\n物流跟踪\n快递公司\n快递单号\n物流状态\n待审核\n更新物流\n样品编号\t产品\t数量\t分类\t备注\nSM-XP6S7Q\tUIQA517-P-1440 / UIQA517 测试图册 1440\t1 pcs\t确认样\t-\n费用类型\t金额\t承担方\t备注\n快递费\tUSD 12.34\t公司承担\tUIQA527-FEE-01 金额显示测试，仅草稿，不报销\n费用统计\nUSD 0.00\n客户\t快递公司\t寄样单数\t费用合计\n暂无已审核费用\n寄样统计\n22 单 / 22 件\n状态\t寄样单数\t寄样数量\n草稿\t21\t21\n已寄出\t1\t1\n客户\t寄样单数\t寄样数量\nQA261112 测试客户\t21\t21\nUIQA517 分页测试客户 UIQA517-C-01\t1\t1\n快递公司\t寄样单数\t寄样数量\nQA261112-MOCK\t1\t1\nUIQA 模拟承运方，不寄送\t1\t1\nUIQA 验收模拟承运方\t20\t20\n样品寄样历史\n1 条\n寄样单\t客户\t日期\t状态\t快递\n\n寄样单\n\t\n客户\n\t\n日期\n\t\n状态\n\t\n快递\n\nSD-9E7MTH\tUIQA517 分页测试客户 UIQA517-C-01\t2026-12-17\t草稿\tUIQA 模拟承运方，不寄送 / 未填\n报价关联寄样\n0 条\n报价单\t寄样单\t客户\t产品\t审核日期\n暂无报价关联寄样记录",
+        "buttons": [
+          [
+            "72",
+            false
+          ],
+          [
+            "系统设置",
+            false
+          ],
+          [
+            "返回列表",
+            false
+          ],
+          [
+            "编辑草稿",
+            false
+          ],
+          [
+            "提交审核",
+            true
+          ],
+          [
+            "审核通过",
+            true
+          ],
+          [
+            "更新物流",
+            true
+          ]
+        ],
+        "tables": [
+          {
+            "heads": [
+              "样品编号",
+              "产品",
+              "数量",
+              "分类",
+              "备注"
+            ],
+            "rows": [
+              "SM-XP6S7Q UIQA517-P-1440 / UIQA517 测试图册 1440 1 pcs 确认样 -"
+            ],
+            "sorting": 0
+          },
+          {
+            "heads": [
+              "费用类型",
+              "金额",
+              "承担方",
+              "备注"
+            ],
+            "rows": [
+              "快递费 USD 12.34 公司承担 UIQA527-FEE-01 金额显示测试，仅草稿，不报销"
+            ],
+            "sorting": 0
+          },
+          {
+            "heads": [
+              "客户",
+              "快递公司",
+              "寄样单数",
+              "费用合计"
+            ],
+            "rows": [],
+            "sorting": 0
+          },
+          {
+            "heads": [
+              "状态",
+              "寄样单数",
+              "寄样数量"
+            ],
+            "rows": [
+              "草稿 21 21",
+              "已寄出 1 1"
+            ],
+            "sorting": 0
+          },
+          {
+            "heads": [
+              "客户",
+              "寄样单数",
+              "寄样数量"
+            ],
+            "rows": [
+              "QA261112 测试客户 21 21",
+              "UIQA517 分页测试客户 UIQA517-C-01 1 1"
+            ],
+            "sorting": 0
+          },
+          {
+            "heads": [
+              "快递公司",
+              "寄样单数",
+              "寄样数量"
+            ],
+            "rows": [
+              "QA261112-MOCK 1 1",
+              "UIQA 模拟承运方，不寄送 1 1",
+              "UIQA 验收模拟承运方 20 20"
+            ],
+            "sorting": 0
+          },
+          {
+            "heads": [
+              "寄样单",
+              "客户",
+              "日期",
+              "状态",
+              "快递"
+            ],
+            "rows": [
+              "SD-9E7MTH UIQA517 分页测试客户 UIQA517-C-01 2026-12-17 草稿 UIQA 模拟承运方，不寄送 / 未填"
+            ],
+            "sorting": 0
+          },
+          {
+            "heads": [
+              "报价单",
+              "寄样单",
+              "客户",
+              "产品",
+              "审核日期"
+            ],
+            "rows": [],
+            "sorting": 0
+          }
+        ]
+      },
+      "topShot": "screenshots/demo-fee-detail-1280.png",
+      "amountShot": "screenshots/demo-fee-amount-1280.png"
+    },
+    {
+      "view": [
+        390,
+        844
+      ],
+      "body": {
+        "route": "/sample/deliveries",
+        "size": [
+          390,
+          844
+        ],
+        "body": "业务模块\n\n寄样管理\n72\n寄样单\n22\n待审核\n0\n已审核\n1\n寄样数量（统计范围）\n22\n费用（已审核）\nUSD 0.00\n\n单据指标随列表筛选变化。寄样数量与报表导出按客户、快递公司和日期覆盖各状态，不受关键词和审核状态筛选影响；导出最多 500 条。费用仅含已审核或已寄出记录，使用同一客户、快递和日期范围。\n\n寄样单列表\n寄样搜索\n审核状态\n全部状态\n客户\n输入客户编号或名称\n快递公司\n寄样起始日期\n寄样截止日期\n查询\n导出寄样报表\n新增寄样单\n寄样单号\t状态\t客户\t快递\t报价单\t费用\t入口\n\n寄样单号\n\t\n状态\n\t\n客户\n\t\n快递\n\t\n报价单\n\t\n费用\n\t\n入口\n\nSD-2GVTEQ\t草稿\tQA261112 测试客户\tUIQA 验收模拟承运方 / 未填\t-\tUSD 0.00\t\n查看详情\n\nSD-3MZZC8\t草稿\tQA261112 测试客户\tUIQA 验收模拟承运方 / 未填\t-\tUSD 0.00\t\n查看详情\n\nSD-4D7NBH\t草稿\tQA261112 测试客户\tUIQA 验收模拟承运方 / 未填\t-\tUSD 0.00\t\n查看详情\n\nSD-626UJQ\t草稿\tQA261112 测试客户\tUIQA 验收模拟承运方 / 未填\t-\tUSD 0.00\t\n查看详情\n\nSD-9E7MTH\t草稿\tUIQA517 分页测试客户 UIQA517-C-01\tUIQA 模拟承运方，不寄送 / 未填\t-\tUSD 12.34\t\n查看详情\n\nSD-9NZ9BK\t草稿\tQA261112 测试客户\tUIQA 验收模拟承运方 / 未填\t-\tUSD 0.00\t\n查看详情\n\nSD-CZWGYR\t草稿\tQA261112 测试客户\tUIQA 验收模拟承运方 / 未填\t-\tUSD 0.00\t\n查看详情\n\nSD-EB3JKV\t草稿\tQA261112 测试客户\tUIQA 验收模拟承运方 / 未填\t-\tUSD 0.00\t\n查看详情\n\nSD-FEYSUK\t草稿\tQA261112 测试客户\tUIQA 验收模拟承运方 / 未填\t-\tUSD 0.00\t\n查看详情\n\nSD-HSVNAU\t草稿\tQA261112 测试客户\tUIQA 验收模拟承运方 / 未填\t-\tUSD 0.00\t\n查看详情\n\nSD-K58YKM\t草稿\tQA261112 测试客户\tUIQA 验收模拟承运方 / 未填\t-\tUSD 0.00\t\n查看详情\n\nSD-MWCWPJ\t草稿\tQA261112 测试客户\tUIQA 验收模拟承运方 / 未填\t-\tUSD 0.00\t\n查看详情\n\nSD-Q7XK8W\t草稿\tQA261112 测试客户\tUIQA 验收模拟承运方 / 未填\t-\tUSD 0.00\t\n查看详情\n\nSD-V6E5QF\t草稿\tQA261112 测试客户\tUIQA 验收模拟承运方 / 未填\t-\tUSD 0.00\t\n查看详情\n\nSD-W5NX2N\t草稿\tQA261112 测试客户\tUIQA 验收模拟承运方 / 未填\t-\tUSD 0.00\t\n查看详情\n\nSD-YBM9KA\t草稿\tQA261112 测试客户\tUIQA 验收模拟承运方 / 未填\t-\tUSD 0.00\t\n查看详情\n\nSD-Z4EG64\t草稿\tQA261112 测试客户\tUIQA 验收模拟承运方 / 未填\t-\tUSD 0.00\t\n查看详情\n\nSD-ZMD6Z9\t草稿\tQA261112 测试客户\tUIQA 验收模拟承运方 / 未填\t-\tUSD 0.00\t\n查看详情\n\nSD-2PWA36\t草稿\tQA261112 测试客户\tUIQA 验收模拟承运方 / 未填\t-\tUSD 0.00\t\n查看详情\n\nSD-P5AJJF\t草稿\tQA261112 测试客户\tUIQA 验收模拟承运方 / 未填\t-\tUSD 0.00\t\n查看详情\n\nSD-RXMWY5\t草稿\tQA261112 测试客户\tUIQA 验收模拟承运方 / 未填\t-\tUSD 0.00\t\n查看详情\n\nSD-CXE849\t已寄出\tQA261112 测试客户\tQA261112-MOCK / QA261112-NOT-SHIPPED\t-\tUSD 0.00\t\n查看详情\n共 22 条\n1",
+        "buttons": [
+          [
+            "72",
+            false
+          ],
+          [
+            "系统设置",
+            false
+          ],
+          [
+            "查询",
+            false
+          ],
+          [
+            "导出寄样报表",
+            false
+          ],
+          [
+            "新增寄样单",
+            false
+          ],
+          [
+            "SD-2GVTEQ",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "SD-3MZZC8",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "SD-4D7NBH",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "SD-626UJQ",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "SD-9E7MTH",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "SD-9NZ9BK",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "SD-CZWGYR",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "SD-EB3JKV",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "SD-FEYSUK",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "SD-HSVNAU",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "SD-K58YKM",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "SD-MWCWPJ",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "SD-Q7XK8W",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "SD-V6E5QF",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "SD-W5NX2N",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "SD-YBM9KA",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "SD-Z4EG64",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "SD-ZMD6Z9",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "SD-2PWA36",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "SD-P5AJJF",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "SD-RXMWY5",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "SD-CXE849",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            null,
+            true
+          ],
+          [
+            null,
+            true
+          ]
+        ],
+        "tables": [
+          {
+            "heads": [
+              "寄样单号",
+              "状态",
+              "客户",
+              "快递",
+              "报价单",
+              "费用",
+              "入口"
+            ],
+            "rows": [
+              "SD-2GVTEQ 草稿 QA261112 测试客户 UIQA 验收模拟承运方 / 未填 - USD 0.00 查看详情",
+              "SD-3MZZC8 草稿 QA261112 测试客户 UIQA 验收模拟承运方 / 未填 - USD 0.00 查看详情",
+              "SD-4D7NBH 草稿 QA261112 测试客户 UIQA 验收模拟承运方 / 未填 - USD 0.00 查看详情",
+              "SD-626UJQ 草稿 QA261112 测试客户 UIQA 验收模拟承运方 / 未填 - USD 0.00 查看详情",
+              "SD-9E7MTH 草稿 UIQA517 分页测试客户 UIQA517-C-01 UIQA 模拟承运方，不寄送 / 未填 - USD 12.34 查看详情",
+              "SD-9NZ9BK 草稿 QA261112 测试客户 UIQA 验收模拟承运方 / 未填 - USD 0.00 查看详情",
+              "SD-CZWGYR 草稿 QA261112 测试客户 UIQA 验收模拟承运方 / 未填 - USD 0.00 查看详情",
+              "SD-EB3JKV 草稿 QA261112 测试客户 UIQA 验收模拟承运方 / 未填 - USD 0.00 查看详情",
+              "SD-FEYSUK 草稿 QA261112 测试客户 UIQA 验收模拟承运方 / 未填 - USD 0.00 查看详情",
+              "SD-HSVNAU 草稿 QA261112 测试客户 UIQA 验收模拟承运方 / 未填 - USD 0.00 查看详情",
+              "SD-K58YKM 草稿 QA261112 测试客户 UIQA 验收模拟承运方 / 未填 - USD 0.00 查看详情",
+              "SD-MWCWPJ 草稿 QA261112 测试客户 UIQA 验收模拟承运方 / 未填 - USD 0.00 查看详情",
+              "SD-Q7XK8W 草稿 QA261112 测试客户 UIQA 验收模拟承运方 / 未填 - USD 0.00 查看详情",
+              "SD-V6E5QF 草稿 QA261112 测试客户 UIQA 验收模拟承运方 / 未填 - USD 0.00 查看详情",
+              "SD-W5NX2N 草稿 QA261112 测试客户 UIQA 验收模拟承运方 / 未填 - USD 0.00 查看详情",
+              "SD-YBM9KA 草稿 QA261112 测试客户 UIQA 验收模拟承运方 / 未填 - USD 0.00 查看详情",
+              "SD-Z4EG64 草稿 QA261112 测试客户 UIQA 验收模拟承运方 / 未填 - USD 0.00 查看详情",
+              "SD-ZMD6Z9 草稿 QA261112 测试客户 UIQA 验收模拟承运方 / 未填 - USD 0.00 查看详情",
+              "SD-2PWA36 草稿 QA261112 测试客户 UIQA 验收模拟承运方 / 未填 - USD 0.00 查看详情",
+              "SD-P5AJJF 草稿 QA261112 测试客户 UIQA 验收模拟承运方 / 未填 - USD 0.00 查看详情",
+              "SD-RXMWY5 草稿 QA261112 测试客户 UIQA 验收模拟承运方 / 未填 - USD 0.00 查看详情",
+              "SD-CXE849 已寄出 QA261112 测试客户 QA261112-MOCK / QA261112-NOT-SHIPPED - USD 0.00 查看详情"
+            ],
+            "pager": "共 22 条\n1",
+            "sorting": 0
+          }
+        ]
+      },
+      "listShot": "screenshots/demo-fee-list-390.png",
+      "detail": {
+        "route": "/sample/deliveries/b537e558-083e-42e8-93ca-39cf88763a0e?returnTo=%2Fsample%2Fdeliveries",
+        "size": [
+          390,
+          844
+        ],
+        "body": "业务模块\n\n寄样管理\n72\n寄样单\n22\n待审核\n0\n已审核\n1\n寄样数量（统计范围）\n22\n费用（已审核）\nUSD 0.00\n\n单据指标随列表筛选变化。寄样数量与报表导出按客户、快递公司和日期覆盖各状态，不受关键词和审核状态筛选影响；导出最多 500 条。费用仅含已审核或已寄出记录，使用同一客户、快递和日期范围。\n\n寄样明细\n返回列表\n状态/日期\n草稿 / 2026-12-17\n客户\nUIQA517 分页测试客户 UIQA517-C-01\n供应商/工厂\n未填 / 未填\n收件方\nUIQA527-FEE-01 / 未填\n快递\nUIQA 模拟承运方，不寄送 / 未填\n报价单\n未关联\n费用合计\nUSD 12.34\n审核人\n未审核\n寄样备注\n\nUIQA527-FEE-01 仅验收金额显示，无实物，不审批，不寄送\n\n编辑草稿\n审批人\n选择审批人\n提交审核\n审核通过\n物流跟踪\n快递公司\n快递单号\n物流状态\n待审核\n更新物流\n样品编号\t产品\t数量\t分类\t备注\nSM-XP6S7Q\tUIQA517-P-1440 / UIQA517 测试图册 1440\t1 pcs\t确认样\t-\n费用类型\t金额\t承担方\t备注\n快递费\tUSD 12.34\t公司承担\tUIQA527-FEE-01 金额显示测试，仅草稿，不报销\n费用统计\nUSD 0.00\n客户\t快递公司\t寄样单数\t费用合计\n暂无已审核费用\n寄样统计\n22 单 / 22 件\n状态\t寄样单数\t寄样数量\n草稿\t21\t21\n已寄出\t1\t1\n客户\t寄样单数\t寄样数量\nQA261112 测试客户\t21\t21\nUIQA517 分页测试客户 UIQA517-C-01\t1\t1\n快递公司\t寄样单数\t寄样数量\nQA261112-MOCK\t1\t1\nUIQA 模拟承运方，不寄送\t1\t1\nUIQA 验收模拟承运方\t20\t20\n样品寄样历史\n1 条\n寄样单\t客户\t日期\t状态\t快递\n\n寄样单\n\t\n客户\n\t\n日期\n\t\n状态\n\t\n快递\n\nSD-9E7MTH\tUIQA517 分页测试客户 UIQA517-C-01\t2026-12-17\t草稿\tUIQA 模拟承运方，不寄送 / 未填\n报价关联寄样\n0 条\n报价单\t寄样单\t客户\t产品\t审核日期\n暂无报价关联寄样记录",
+        "buttons": [
+          [
+            "72",
+            false
+          ],
+          [
+            "系统设置",
+            false
+          ],
+          [
+            "返回列表",
+            false
+          ],
+          [
+            "编辑草稿",
+            false
+          ],
+          [
+            "提交审核",
+            true
+          ],
+          [
+            "审核通过",
+            true
+          ],
+          [
+            "更新物流",
+            true
+          ]
+        ],
+        "tables": [
+          {
+            "heads": [
+              "样品编号",
+              "产品",
+              "数量",
+              "分类",
+              "备注"
+            ],
+            "rows": [
+              "SM-XP6S7Q UIQA517-P-1440 / UIQA517 测试图册 1440 1 pcs 确认样 -"
+            ],
+            "sorting": 0
+          },
+          {
+            "heads": [
+              "费用类型",
+              "金额",
+              "承担方",
+              "备注"
+            ],
+            "rows": [
+              "快递费 USD 12.34 公司承担 UIQA527-FEE-01 金额显示测试，仅草稿，不报销"
+            ],
+            "sorting": 0
+          },
+          {
+            "heads": [
+              "客户",
+              "快递公司",
+              "寄样单数",
+              "费用合计"
+            ],
+            "rows": [],
+            "sorting": 0
+          },
+          {
+            "heads": [
+              "状态",
+              "寄样单数",
+              "寄样数量"
+            ],
+            "rows": [
+              "草稿 21 21",
+              "已寄出 1 1"
+            ],
+            "sorting": 0
+          },
+          {
+            "heads": [
+              "客户",
+              "寄样单数",
+              "寄样数量"
+            ],
+            "rows": [
+              "QA261112 测试客户 21 21",
+              "UIQA517 分页测试客户 UIQA517-C-01 1 1"
+            ],
+            "sorting": 0
+          },
+          {
+            "heads": [
+              "快递公司",
+              "寄样单数",
+              "寄样数量"
+            ],
+            "rows": [
+              "QA261112-MOCK 1 1",
+              "UIQA 模拟承运方，不寄送 1 1",
+              "UIQA 验收模拟承运方 20 20"
+            ],
+            "sorting": 0
+          },
+          {
+            "heads": [
+              "寄样单",
+              "客户",
+              "日期",
+              "状态",
+              "快递"
+            ],
+            "rows": [
+              "SD-9E7MTH UIQA517 分页测试客户 UIQA517-C-01 2026-12-17 草稿 UIQA 模拟承运方，不寄送 / 未填"
+            ],
+            "sorting": 0
+          },
+          {
+            "heads": [
+              "报价单",
+              "寄样单",
+              "客户",
+              "产品",
+              "审核日期"
+            ],
+            "rows": [],
+            "sorting": 0
+          }
+        ]
+      },
+      "topShot": "screenshots/demo-fee-detail-390.png",
+      "amountShot": "screenshots/demo-fee-amount-390.png"
+    }
+  ],
+  "stockAfter": "业务模块\n\n样品登记\n72\n样品\n21\n确认样\n20\n图片（当前页）\n4\n留样（当前页，按单位分列）\n24 pcs\n样品明细\n返回列表\n样品编号\nSM-XP6S7Q\n分类/状态\n确认样 / 已登记\n产品\nUIQA517-P-1440 / UIQA517 测试图册 1440\n客户/供应商\nUIQA517 分页测试客户 UIQA517-C-01 / -\n客户货号\nUIQA525-SM-01\n供应商货号\n-\n采购合同\n-\n样品来源\n客户提供\n来源单号\nUIQA517-C-01\n收样/提交\n2026-12-17 / 2026-12-17\n收样数\t寄样数\t公司留样\t单位\n1\t0\t1\tpcs\n图片预览\t图片文件\t说明\t主图\n暂无样品图片\n跟单节点\t实际日期\t采购合同\t事件\n确认样提交\t2026-12-17\t-\tsample_completed\n追加图片\n样品图片\n上传图片\n\n尚未上传样品图片\n\n图片说明\n追加样品图片\n数量事件\n事件类型\n寄样\n数量\n日期\n单位\n寄样单号\n接收方\n事件备注\n登记样品数量\n事件类型\t数量\t单位\t日期\t寄样单号\t接收方\t说明\n\n事件类型\n\t\n数量\n\t\n单位\n\t\n日期\n\t\n寄样单号\n\t\n接收方\n\t\n说明\n\n收样\t1\tpcs\t2026-12-17\t-\t-\t-",
+  "stockShot": "screenshots/sample-after-draft-1440.png",
+  "done": true
+}

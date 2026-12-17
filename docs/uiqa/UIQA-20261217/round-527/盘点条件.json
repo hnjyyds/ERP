@@ -1,0 +1,1223 @@
+[
+  {
+    "route": "/warehouse/stocktakes",
+    "id": "F05",
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-Aek4smUD.js",
+    "time": "2026-12-17T12:16:56.854Z",
+    "initial": {
+      "text": "新建盘点单\n仓库\n输入关键词搜索\n库位\n输入关键词搜索\n手动填写新库位\n盘点日期\n盘点人\n备注\n盘点明细\n添加明细\n取 消\n创 建",
+      "fields": [
+        [
+          "仓库",
+          "输入关键词搜索",
+          "stocktake-warehouse"
+        ],
+        [
+          "库位",
+          "输入关键词搜索",
+          "stocktake-location"
+        ],
+        [
+          "手动填写新库位",
+          "on",
+          ""
+        ],
+        [
+          "",
+          "2026-12-17",
+          "stocktake-count-date"
+        ],
+        [
+          "",
+          "",
+          "stocktake-operator"
+        ],
+        [
+          "",
+          "",
+          ""
+        ],
+        [
+          "商品",
+          "",
+          "stocktake-line-2-product"
+        ],
+        [
+          "商品编码",
+          "",
+          ""
+        ],
+        [
+          "单位",
+          "pcs",
+          "stocktake-line-2-unit"
+        ],
+        [
+          "实盘数",
+          "",
+          "stocktake-line-2-quantity"
+        ]
+      ],
+      "actions": [
+        [
+          "",
+          false
+        ],
+        [
+          "",
+          true
+        ],
+        [
+          "添加明细",
+          false
+        ],
+        [
+          "取 消",
+          false
+        ],
+        [
+          "创 建",
+          false
+        ]
+      ]
+    },
+    "initialShot": "screenshots/stock-empty-1440.png",
+    "draft": {
+      "text": "新建盘点单\n仓库\nQA261112 测试仓库\n库位\nQA261112-A01\n手动填写新库位\n盘点日期\n盘点人\n备注\n盘点明细\n添加明细\n取 消\n创 建",
+      "fields": [
+        [
+          "仓库",
+          "QA261112 测试仓库",
+          "stocktake-warehouse"
+        ],
+        [
+          "库位",
+          "QA261112-A01",
+          "stocktake-location"
+        ],
+        [
+          "手动填写新库位",
+          "on",
+          ""
+        ],
+        [
+          "",
+          "2026-12-17",
+          "stocktake-count-date"
+        ],
+        [
+          "",
+          "UIQA527 未保存",
+          "stocktake-operator"
+        ],
+        [
+          "",
+          "",
+          ""
+        ],
+        [
+          "商品",
+          "UIQA517 测试图册 1440",
+          "stocktake-line-2-product"
+        ],
+        [
+          "商品编码",
+          "UIQA517-P-1440",
+          ""
+        ],
+        [
+          "单位",
+          "pcs",
+          "stocktake-line-2-unit"
+        ],
+        [
+          "实盘数",
+          "0",
+          "stocktake-line-2-quantity"
+        ]
+      ],
+      "actions": [
+        [
+          "",
+          false
+        ],
+        [
+          "",
+          true
+        ],
+        [
+          "添加明细",
+          false
+        ],
+        [
+          "取 消",
+          false
+        ],
+        [
+          "创 建",
+          false
+        ]
+      ]
+    },
+    "draftShot": "screenshots/stock-draft-1440.png",
+    "more": {
+      "text": "新建盘点单\n仓库\nQA261112 测试仓库\n库位\nQA261112-A01\n手动填写新库位\n盘点日期\n盘点人\n备注\n盘点明细\n添加明细\n取 消\n创 建",
+      "fields": [
+        [
+          "仓库",
+          "QA261112 测试仓库",
+          "stocktake-warehouse"
+        ],
+        [
+          "库位",
+          "QA261112-A01",
+          "stocktake-location"
+        ],
+        [
+          "手动填写新库位",
+          "on",
+          ""
+        ],
+        [
+          "",
+          "2026-12-17",
+          "stocktake-count-date"
+        ],
+        [
+          "",
+          "UIQA527 未保存",
+          "stocktake-operator"
+        ],
+        [
+          "",
+          "",
+          ""
+        ],
+        [
+          "商品",
+          "UIQA517 测试图册 1440",
+          "stocktake-line-2-product"
+        ],
+        [
+          "商品编码",
+          "UIQA517-P-1440",
+          ""
+        ],
+        [
+          "单位",
+          "pcs",
+          "stocktake-line-2-unit"
+        ],
+        [
+          "实盘数",
+          "0",
+          "stocktake-line-2-quantity"
+        ],
+        [
+          "商品",
+          "",
+          "stocktake-line-3-product"
+        ],
+        [
+          "商品编码",
+          "",
+          ""
+        ],
+        [
+          "单位",
+          "pcs",
+          "stocktake-line-3-unit"
+        ],
+        [
+          "实盘数",
+          "",
+          "stocktake-line-3-quantity"
+        ]
+      ],
+      "actions": [
+        [
+          "",
+          false
+        ],
+        [
+          "",
+          false
+        ],
+        [
+          "",
+          false
+        ],
+        [
+          "添加明细",
+          false
+        ],
+        [
+          "取 消",
+          false
+        ],
+        [
+          "创 建",
+          false
+        ]
+      ]
+    },
+    "moreShot": "screenshots/stock-added-line-1440.png",
+    "list": {
+      "route": "/warehouse/stocktakes",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n库存盘点\n72\n盘点单列表\n新建盘点单\n\n按仓库与库位盘点，账面数为创建时快照，审批后按差异调整库存。\n\n全部状态\n查 询\n盘点单号\t仓库\t盘点日期\t明细数\t差异\t状态\t盘点人\t审批人\t\n\n盘点单号\n\t\n仓库\n\t\n盘点日期\n\t\n明细数\n\t\n差异\n\t\n状态\n\t\n盘点人\n\t\n审批人\n\t\n \n\nST-Z5VPWB\tQA261112 测试仓库 / QA261112-A01\t2026-11-12\t1\t-21\t已审批\tQA261112 测试经办\t演示业务主管\t\n查看\n共 1 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "新建盘点单",
+          false
+        ],
+        [
+          "查 询",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "盘点单号",
+            "仓库",
+            "盘点日期",
+            "明细数",
+            "差异",
+            "状态",
+            "盘点人",
+            "审批人",
+            ""
+          ],
+          "rows": [
+            "ST-Z5VPWB QA261112 测试仓库 / QA261112-A01 2026-11-12 1 -21 已审批 QA261112 测试经办 演示业务主管 查看"
+          ],
+          "pager": "共 1 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ],
+      "dialog": "新建盘点单仓库QA261112 测试仓库库位QA261112-A01手动填写新库位盘点日期盘点人备注盘点明细添加明细取 消创 建"
+    },
+    "again": {
+      "text": "新建盘点单\n仓库\n输入关键词搜索\n库位\n输入关键词搜索\n手动填写新库位\n盘点日期\n盘点人\n备注\n盘点明细\n添加明细\n取 消\n创 建",
+      "fields": [
+        [
+          "仓库",
+          "输入关键词搜索",
+          "stocktake-warehouse"
+        ],
+        [
+          "库位",
+          "输入关键词搜索",
+          "stocktake-location"
+        ],
+        [
+          "手动填写新库位",
+          "on",
+          ""
+        ],
+        [
+          "",
+          "2026-12-17",
+          "stocktake-count-date"
+        ],
+        [
+          "",
+          "",
+          "stocktake-operator"
+        ],
+        [
+          "",
+          "",
+          ""
+        ],
+        [
+          "商品",
+          "",
+          "stocktake-line-4-product"
+        ],
+        [
+          "商品编码",
+          "",
+          ""
+        ],
+        [
+          "单位",
+          "pcs",
+          "stocktake-line-4-unit"
+        ],
+        [
+          "实盘数",
+          "",
+          "stocktake-line-4-quantity"
+        ]
+      ],
+      "actions": [
+        [
+          "",
+          false
+        ],
+        [
+          "",
+          true
+        ],
+        [
+          "添加明细",
+          false
+        ],
+        [
+          "取 消",
+          false
+        ],
+        [
+          "创 建",
+          false
+        ]
+      ]
+    },
+    "againShot": "screenshots/stock-again-1440.png",
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/warehouse/stocktakes",
+    "id": "F05",
+    "view": [
+      1280,
+      720
+    ],
+    "build": "index-Aek4smUD.js",
+    "time": "2026-12-17T12:17:07.046Z",
+    "initial": {
+      "text": "新建盘点单\n仓库\n输入关键词搜索\n库位\n输入关键词搜索\n手动填写新库位\n盘点日期\n盘点人\n备注\n盘点明细\n添加明细\n取 消\n创 建",
+      "fields": [
+        [
+          "仓库",
+          "输入关键词搜索",
+          "stocktake-warehouse"
+        ],
+        [
+          "库位",
+          "输入关键词搜索",
+          "stocktake-location"
+        ],
+        [
+          "手动填写新库位",
+          "on",
+          ""
+        ],
+        [
+          "",
+          "2026-12-17",
+          "stocktake-count-date"
+        ],
+        [
+          "",
+          "",
+          "stocktake-operator"
+        ],
+        [
+          "",
+          "",
+          ""
+        ],
+        [
+          "商品",
+          "",
+          "stocktake-line-2-product"
+        ],
+        [
+          "商品编码",
+          "",
+          ""
+        ],
+        [
+          "单位",
+          "pcs",
+          "stocktake-line-2-unit"
+        ],
+        [
+          "实盘数",
+          "",
+          "stocktake-line-2-quantity"
+        ]
+      ],
+      "actions": [
+        [
+          "",
+          false
+        ],
+        [
+          "",
+          true
+        ],
+        [
+          "添加明细",
+          false
+        ],
+        [
+          "取 消",
+          false
+        ],
+        [
+          "创 建",
+          false
+        ]
+      ]
+    },
+    "initialShot": "screenshots/stock-empty-1280.png",
+    "draft": {
+      "text": "新建盘点单\n仓库\nQA261112 测试仓库\n库位\nQA261112-A01\n手动填写新库位\n盘点日期\n盘点人\n备注\n盘点明细\n添加明细\n取 消\n创 建",
+      "fields": [
+        [
+          "仓库",
+          "QA261112 测试仓库",
+          "stocktake-warehouse"
+        ],
+        [
+          "库位",
+          "QA261112-A01",
+          "stocktake-location"
+        ],
+        [
+          "手动填写新库位",
+          "on",
+          ""
+        ],
+        [
+          "",
+          "2026-12-17",
+          "stocktake-count-date"
+        ],
+        [
+          "",
+          "UIQA527 未保存",
+          "stocktake-operator"
+        ],
+        [
+          "",
+          "",
+          ""
+        ],
+        [
+          "商品",
+          "UIQA517 测试图册 1440",
+          "stocktake-line-2-product"
+        ],
+        [
+          "商品编码",
+          "UIQA517-P-1440",
+          ""
+        ],
+        [
+          "单位",
+          "pcs",
+          "stocktake-line-2-unit"
+        ],
+        [
+          "实盘数",
+          "0",
+          "stocktake-line-2-quantity"
+        ]
+      ],
+      "actions": [
+        [
+          "",
+          false
+        ],
+        [
+          "",
+          true
+        ],
+        [
+          "添加明细",
+          false
+        ],
+        [
+          "取 消",
+          false
+        ],
+        [
+          "创 建",
+          false
+        ]
+      ]
+    },
+    "draftShot": "screenshots/stock-draft-1280.png",
+    "more": {
+      "text": "新建盘点单\n仓库\nQA261112 测试仓库\n库位\nQA261112-A01\n手动填写新库位\n盘点日期\n盘点人\n备注\n盘点明细\n添加明细\n取 消\n创 建",
+      "fields": [
+        [
+          "仓库",
+          "QA261112 测试仓库",
+          "stocktake-warehouse"
+        ],
+        [
+          "库位",
+          "QA261112-A01",
+          "stocktake-location"
+        ],
+        [
+          "手动填写新库位",
+          "on",
+          ""
+        ],
+        [
+          "",
+          "2026-12-17",
+          "stocktake-count-date"
+        ],
+        [
+          "",
+          "UIQA527 未保存",
+          "stocktake-operator"
+        ],
+        [
+          "",
+          "",
+          ""
+        ],
+        [
+          "商品",
+          "UIQA517 测试图册 1440",
+          "stocktake-line-2-product"
+        ],
+        [
+          "商品编码",
+          "UIQA517-P-1440",
+          ""
+        ],
+        [
+          "单位",
+          "pcs",
+          "stocktake-line-2-unit"
+        ],
+        [
+          "实盘数",
+          "0",
+          "stocktake-line-2-quantity"
+        ],
+        [
+          "商品",
+          "",
+          "stocktake-line-3-product"
+        ],
+        [
+          "商品编码",
+          "",
+          ""
+        ],
+        [
+          "单位",
+          "pcs",
+          "stocktake-line-3-unit"
+        ],
+        [
+          "实盘数",
+          "",
+          "stocktake-line-3-quantity"
+        ]
+      ],
+      "actions": [
+        [
+          "",
+          false
+        ],
+        [
+          "",
+          false
+        ],
+        [
+          "",
+          false
+        ],
+        [
+          "添加明细",
+          false
+        ],
+        [
+          "取 消",
+          false
+        ],
+        [
+          "创 建",
+          false
+        ]
+      ]
+    },
+    "moreShot": "screenshots/stock-added-line-1280.png",
+    "list": {
+      "route": "/warehouse/stocktakes",
+      "size": [
+        1280,
+        720
+      ],
+      "body": "业务模块\n\n库存盘点\n72\n盘点单列表\n新建盘点单\n\n按仓库与库位盘点，账面数为创建时快照，审批后按差异调整库存。\n\n全部状态\n查 询\n盘点单号\t仓库\t盘点日期\t明细数\t差异\t状态\t盘点人\t审批人\t\n\n盘点单号\n\t\n仓库\n\t\n盘点日期\n\t\n明细数\n\t\n差异\n\t\n状态\n\t\n盘点人\n\t\n审批人\n\t\n \n\nST-Z5VPWB\tQA261112 测试仓库 / QA261112-A01\t2026-11-12\t1\t-21\t已审批\tQA261112 测试经办\t演示业务主管\t\n查看\n共 1 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "新建盘点单",
+          false
+        ],
+        [
+          "查 询",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "盘点单号",
+            "仓库",
+            "盘点日期",
+            "明细数",
+            "差异",
+            "状态",
+            "盘点人",
+            "审批人",
+            ""
+          ],
+          "rows": [
+            "ST-Z5VPWB QA261112 测试仓库 / QA261112-A01 2026-11-12 1 -21 已审批 QA261112 测试经办 演示业务主管 查看"
+          ],
+          "pager": "共 1 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ],
+      "dialog": "新建盘点单仓库QA261112 测试仓库库位QA261112-A01手动填写新库位盘点日期盘点人备注盘点明细添加明细取 消创 建"
+    },
+    "again": {
+      "text": "新建盘点单\n仓库\n输入关键词搜索\n库位\n输入关键词搜索\n手动填写新库位\n盘点日期\n盘点人\n备注\n盘点明细\n添加明细\n取 消\n创 建",
+      "fields": [
+        [
+          "仓库",
+          "输入关键词搜索",
+          "stocktake-warehouse"
+        ],
+        [
+          "库位",
+          "输入关键词搜索",
+          "stocktake-location"
+        ],
+        [
+          "手动填写新库位",
+          "on",
+          ""
+        ],
+        [
+          "",
+          "2026-12-17",
+          "stocktake-count-date"
+        ],
+        [
+          "",
+          "",
+          "stocktake-operator"
+        ],
+        [
+          "",
+          "",
+          ""
+        ],
+        [
+          "商品",
+          "",
+          "stocktake-line-4-product"
+        ],
+        [
+          "商品编码",
+          "",
+          ""
+        ],
+        [
+          "单位",
+          "pcs",
+          "stocktake-line-4-unit"
+        ],
+        [
+          "实盘数",
+          "",
+          "stocktake-line-4-quantity"
+        ]
+      ],
+      "actions": [
+        [
+          "",
+          false
+        ],
+        [
+          "",
+          true
+        ],
+        [
+          "添加明细",
+          false
+        ],
+        [
+          "取 消",
+          false
+        ],
+        [
+          "创 建",
+          false
+        ]
+      ]
+    },
+    "againShot": "screenshots/stock-again-1280.png",
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/warehouse/stocktakes",
+    "id": "F05",
+    "view": [
+      390,
+      844
+    ],
+    "build": "index-Aek4smUD.js",
+    "time": "2026-12-17T12:17:17.139Z",
+    "initial": {
+      "text": "新建盘点单\n仓库\n输入关键词搜索\n库位\n输入关键词搜索\n手动填写新库位\n盘点日期\n盘点人\n备注\n盘点明细\n添加明细\n取 消\n创 建",
+      "fields": [
+        [
+          "仓库",
+          "输入关键词搜索",
+          "stocktake-warehouse"
+        ],
+        [
+          "库位",
+          "输入关键词搜索",
+          "stocktake-location"
+        ],
+        [
+          "手动填写新库位",
+          "on",
+          ""
+        ],
+        [
+          "",
+          "2026-12-17",
+          "stocktake-count-date"
+        ],
+        [
+          "",
+          "",
+          "stocktake-operator"
+        ],
+        [
+          "",
+          "",
+          ""
+        ],
+        [
+          "商品",
+          "",
+          "stocktake-line-2-product"
+        ],
+        [
+          "商品编码",
+          "",
+          ""
+        ],
+        [
+          "单位",
+          "pcs",
+          "stocktake-line-2-unit"
+        ],
+        [
+          "实盘数",
+          "",
+          "stocktake-line-2-quantity"
+        ]
+      ],
+      "actions": [
+        [
+          "",
+          false
+        ],
+        [
+          "",
+          true
+        ],
+        [
+          "添加明细",
+          false
+        ],
+        [
+          "取 消",
+          false
+        ],
+        [
+          "创 建",
+          false
+        ]
+      ]
+    },
+    "initialShot": "screenshots/stock-empty-390.png",
+    "draft": {
+      "text": "新建盘点单\n仓库\nQA261112 测试仓库\n库位\nQA261112-A01\n手动填写新库位\n盘点日期\n盘点人\n备注\n盘点明细\n添加明细\n取 消\n创 建",
+      "fields": [
+        [
+          "仓库",
+          "QA261112 测试仓库",
+          "stocktake-warehouse"
+        ],
+        [
+          "库位",
+          "QA261112-A01",
+          "stocktake-location"
+        ],
+        [
+          "手动填写新库位",
+          "on",
+          ""
+        ],
+        [
+          "",
+          "2026-12-17",
+          "stocktake-count-date"
+        ],
+        [
+          "",
+          "UIQA527 未保存",
+          "stocktake-operator"
+        ],
+        [
+          "",
+          "",
+          ""
+        ],
+        [
+          "商品",
+          "UIQA517 测试图册 1440",
+          "stocktake-line-2-product"
+        ],
+        [
+          "商品编码",
+          "UIQA517-P-1440",
+          ""
+        ],
+        [
+          "单位",
+          "pcs",
+          "stocktake-line-2-unit"
+        ],
+        [
+          "实盘数",
+          "0",
+          "stocktake-line-2-quantity"
+        ]
+      ],
+      "actions": [
+        [
+          "",
+          false
+        ],
+        [
+          "",
+          true
+        ],
+        [
+          "添加明细",
+          false
+        ],
+        [
+          "取 消",
+          false
+        ],
+        [
+          "创 建",
+          false
+        ]
+      ]
+    },
+    "draftShot": "screenshots/stock-draft-390.png",
+    "more": {
+      "text": "新建盘点单\n仓库\nQA261112 测试仓库\n库位\nQA261112-A01\n手动填写新库位\n盘点日期\n盘点人\n备注\n盘点明细\n添加明细\n取 消\n创 建",
+      "fields": [
+        [
+          "仓库",
+          "QA261112 测试仓库",
+          "stocktake-warehouse"
+        ],
+        [
+          "库位",
+          "QA261112-A01",
+          "stocktake-location"
+        ],
+        [
+          "手动填写新库位",
+          "on",
+          ""
+        ],
+        [
+          "",
+          "2026-12-17",
+          "stocktake-count-date"
+        ],
+        [
+          "",
+          "UIQA527 未保存",
+          "stocktake-operator"
+        ],
+        [
+          "",
+          "",
+          ""
+        ],
+        [
+          "商品",
+          "UIQA517 测试图册 1440",
+          "stocktake-line-2-product"
+        ],
+        [
+          "商品编码",
+          "UIQA517-P-1440",
+          ""
+        ],
+        [
+          "单位",
+          "pcs",
+          "stocktake-line-2-unit"
+        ],
+        [
+          "实盘数",
+          "0",
+          "stocktake-line-2-quantity"
+        ],
+        [
+          "商品",
+          "",
+          "stocktake-line-3-product"
+        ],
+        [
+          "商品编码",
+          "",
+          ""
+        ],
+        [
+          "单位",
+          "pcs",
+          "stocktake-line-3-unit"
+        ],
+        [
+          "实盘数",
+          "",
+          "stocktake-line-3-quantity"
+        ]
+      ],
+      "actions": [
+        [
+          "",
+          false
+        ],
+        [
+          "",
+          false
+        ],
+        [
+          "",
+          false
+        ],
+        [
+          "添加明细",
+          false
+        ],
+        [
+          "取 消",
+          false
+        ],
+        [
+          "创 建",
+          false
+        ]
+      ]
+    },
+    "moreShot": "screenshots/stock-added-line-390.png",
+    "list": {
+      "route": "/warehouse/stocktakes",
+      "size": [
+        390,
+        844
+      ],
+      "body": "业务模块\n\n库存盘点\n72\n盘点单列表\n新建盘点单\n\n按仓库与库位盘点，账面数为创建时快照，审批后按差异调整库存。\n\n全部状态\n查 询\n盘点单号\t仓库\t盘点日期\t明细数\t差异\t状态\t盘点人\t审批人\t\n\n盘点单号\n\t\n仓库\n\t\n盘点日期\n\t\n明细数\n\t\n差异\n\t\n状态\n\t\n盘点人\n\t\n审批人\n\t\n \n\nST-Z5VPWB\tQA261112 测试仓库 / QA261112-A01\t2026-11-12\t1\t-21\t已审批\tQA261112 测试经办\t演示业务主管\t\n查看\n共 1 条\n1",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "新建盘点单",
+          false
+        ],
+        [
+          "查 询",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "盘点单号",
+            "仓库",
+            "盘点日期",
+            "明细数",
+            "差异",
+            "状态",
+            "盘点人",
+            "审批人",
+            ""
+          ],
+          "rows": [
+            "ST-Z5VPWB QA261112 测试仓库 / QA261112-A01 2026-11-12 1 -21 已审批 QA261112 测试经办 演示业务主管 查看"
+          ],
+          "pager": "共 1 条\n1",
+          "sorting": 0
+        }
+      ],
+      "dialog": "新建盘点单仓库QA261112 测试仓库库位QA261112-A01手动填写新库位盘点日期盘点人备注盘点明细添加明细取 消创 建"
+    },
+    "again": {
+      "text": "新建盘点单\n仓库\n输入关键词搜索\n库位\n输入关键词搜索\n手动填写新库位\n盘点日期\n盘点人\n备注\n盘点明细\n添加明细\n取 消\n创 建",
+      "fields": [
+        [
+          "仓库",
+          "输入关键词搜索",
+          "stocktake-warehouse"
+        ],
+        [
+          "库位",
+          "输入关键词搜索",
+          "stocktake-location"
+        ],
+        [
+          "手动填写新库位",
+          "on",
+          ""
+        ],
+        [
+          "",
+          "2026-12-17",
+          "stocktake-count-date"
+        ],
+        [
+          "",
+          "",
+          "stocktake-operator"
+        ],
+        [
+          "",
+          "",
+          ""
+        ],
+        [
+          "商品",
+          "",
+          "stocktake-line-4-product"
+        ],
+        [
+          "商品编码",
+          "",
+          ""
+        ],
+        [
+          "单位",
+          "pcs",
+          "stocktake-line-4-unit"
+        ],
+        [
+          "实盘数",
+          "",
+          "stocktake-line-4-quantity"
+        ]
+      ],
+      "actions": [
+        [
+          "",
+          false
+        ],
+        [
+          "",
+          true
+        ],
+        [
+          "添加明细",
+          false
+        ],
+        [
+          "取 消",
+          false
+        ],
+        [
+          "创 建",
+          false
+        ]
+      ]
+    },
+    "againShot": "screenshots/stock-again-390.png",
+    "result": "已采证",
+    "done": true
+  }
+]
