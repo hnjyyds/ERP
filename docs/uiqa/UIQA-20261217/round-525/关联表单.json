@@ -1,0 +1,7301 @@
+[
+  {
+    "route": "/masterdata/products",
+    "id": "关联",
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-D5rDLm6b.js",
+    "time": "2026-12-17T07:32:33.855Z",
+    "initial": {
+      "text": "新增商品\n产品编号\n*\n商品单位\n*\n中文名称\n*\n英文名称\n*\n规格\n型号\n海关编码\n*\n税率\n%\n按百分比填写，例如 13 表示 13%\n退税率\n%\n按百分比填写，例如 13 表示 13%\n状态\n启用\n商品图片\n共 0 张\n添加图片\n\n支持 PNG、JPG，图片需小于 2MB；第一张为主图，点击缩略图可更换。\n\n包装资料\n*\n首个配件，可留空后续追加\n配件名称\n单耗\n配件单位\n默认供应商\n采购拆分\n按供应商分单\n取消\n新增商品",
+      "active": "Close",
+      "inputs": [
+        [
+          "产品编号",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "商品单位",
+          "pcs",
+          "",
+          false,
+          false
+        ],
+        [
+          "中文名称",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "英文名称",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "规格",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "型号",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "海关编码",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "税率",
+          "13.00",
+          "",
+          false,
+          false
+        ],
+        [
+          "退税率",
+          "9.00",
+          "",
+          false,
+          false
+        ],
+        [
+          "状态",
+          "启用",
+          "",
+          false,
+          false
+        ],
+        [
+          "添加图片",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "包装资料",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "配件名称",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "单耗",
+          "1",
+          "",
+          false,
+          false
+        ],
+        [
+          "配件单位",
+          "pcs",
+          "",
+          false,
+          false
+        ],
+        [
+          "默认供应商",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "采购拆分",
+          "按供应商分单",
+          "",
+          false,
+          false
+        ]
+      ],
+      "options": [],
+      "clear": false
+    },
+    "fill0": {
+      "text": "新增商品\n产品编号\n*\n商品单位\n*\n中文名称\n*\n英文名称\n*\n规格\n型号\n海关编码\n*\n税率\n%\n按百分比填写，例如 13 表示 13%\n退税率\n%\n按百分比填写，例如 13 表示 13%\n状态\n启用\n商品图片\n共 0 张\n添加图片\n\n支持 PNG、JPG，图片需小于 2MB；第一张为主图，点击缩略图可更换。\n\n包装资料\n*\n首个配件，可留空后续追加\n配件名称\n单耗\n配件单位\n默认供应商\n采购拆分\n按供应商分单\n取消\n新增商品",
+      "active": "",
+      "inputs": [
+        [
+          "产品编号",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "商品单位",
+          "pcs",
+          "",
+          false,
+          false
+        ],
+        [
+          "中文名称",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "英文名称",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "规格",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "型号",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "海关编码",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "税率",
+          "13.00",
+          "",
+          false,
+          false
+        ],
+        [
+          "退税率",
+          "9.00",
+          "",
+          false,
+          false
+        ],
+        [
+          "状态",
+          "启用",
+          "",
+          false,
+          false
+        ],
+        [
+          "添加图片",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "包装资料",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "配件名称",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "单耗",
+          "1",
+          "",
+          false,
+          false
+        ],
+        [
+          "配件单位",
+          "pcs",
+          "",
+          false,
+          false
+        ],
+        [
+          "默认供应商",
+          "UIQA517-S-17",
+          "",
+          false,
+          false
+        ],
+        [
+          "采购拆分",
+          "按供应商分单",
+          "",
+          false,
+          false
+        ]
+      ],
+      "options": [],
+      "clear": false
+    },
+    "fill0Shot": "screenshots/masterdata-products-rel-fill0-1440.png",
+    "fill1": {
+      "text": "新增商品\n产品编号\n*\n商品单位\n*\n中文名称\n*\n英文名称\n*\n规格\n型号\n海关编码\n*\n税率\n%\n按百分比填写，例如 13 表示 13%\n退税率\n%\n按百分比填写，例如 13 表示 13%\n状态\n启用\n商品图片\n共 0 张\n添加图片\n\n支持 PNG、JPG，图片需小于 2MB；第一张为主图，点击缩略图可更换。\n\n包装资料\n*\n首个配件，可留空后续追加\n配件名称\n单耗\n配件单位\n默认供应商\n采购拆分\n按供应商分单\n取消\n新增商品",
+      "active": "",
+      "inputs": [
+        [
+          "产品编号",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "商品单位",
+          "pcs",
+          "",
+          false,
+          false
+        ],
+        [
+          "中文名称",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "英文名称",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "规格",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "型号",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "海关编码",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "税率",
+          "13.00",
+          "",
+          false,
+          false
+        ],
+        [
+          "退税率",
+          "9.00",
+          "",
+          false,
+          false
+        ],
+        [
+          "状态",
+          "启用",
+          "",
+          false,
+          false
+        ],
+        [
+          "添加图片",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "包装资料",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "配件名称",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "单耗",
+          "1",
+          "",
+          false,
+          false
+        ],
+        [
+          "配件单位",
+          "pcs",
+          "",
+          false,
+          false
+        ],
+        [
+          "默认供应商",
+          "UIQA517-S-18",
+          "",
+          false,
+          false
+        ],
+        [
+          "采购拆分",
+          "按供应商分单",
+          "",
+          false,
+          false
+        ]
+      ],
+      "options": [],
+      "clear": false
+    },
+    "fill1Shot": "screenshots/masterdata-products-rel-fill1-1440.png",
+    "fill2": {
+      "text": "新增商品\n产品编号\n*\n商品单位\n*\n中文名称\n*\n英文名称\n*\n规格\n型号\n海关编码\n*\n税率\n%\n按百分比填写，例如 13 表示 13%\n退税率\n%\n按百分比填写，例如 13 表示 13%\n状态\n启用\n商品图片\n共 0 张\n添加图片\n\n支持 PNG、JPG，图片需小于 2MB；第一张为主图，点击缩略图可更换。\n\n包装资料\n*\n首个配件，可留空后续追加\n配件名称\n单耗\n配件单位\n默认供应商\n采购拆分\n按供应商分单\n取消\n新增商品",
+      "active": "",
+      "inputs": [
+        [
+          "产品编号",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "商品单位",
+          "pcs",
+          "",
+          false,
+          false
+        ],
+        [
+          "中文名称",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "英文名称",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "规格",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "型号",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "海关编码",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "税率",
+          "13.00",
+          "",
+          false,
+          false
+        ],
+        [
+          "退税率",
+          "9.00",
+          "",
+          false,
+          false
+        ],
+        [
+          "状态",
+          "启用",
+          "",
+          false,
+          false
+        ],
+        [
+          "添加图片",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "包装资料",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "配件名称",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "单耗",
+          "1",
+          "",
+          false,
+          false
+        ],
+        [
+          "配件单位",
+          "pcs",
+          "",
+          false,
+          false
+        ],
+        [
+          "默认供应商",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "采购拆分",
+          "按供应商分单",
+          "",
+          false,
+          false
+        ]
+      ],
+      "options": [],
+      "clear": false
+    },
+    "fill2Shot": "screenshots/masterdata-products-rel-fill2-1440.png",
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/masterdata/products",
+    "id": "关联",
+    "view": [
+      1280,
+      720
+    ],
+    "build": "index-D5rDLm6b.js",
+    "time": "2026-12-17T07:32:35.113Z",
+    "initial": {
+      "text": "新增商品\n产品编号\n*\n商品单位\n*\n中文名称\n*\n英文名称\n*\n规格\n型号\n海关编码\n*\n税率\n%\n按百分比填写，例如 13 表示 13%\n退税率\n%\n按百分比填写，例如 13 表示 13%\n状态\n启用\n商品图片\n共 0 张\n添加图片\n\n支持 PNG、JPG，图片需小于 2MB；第一张为主图，点击缩略图可更换。\n\n包装资料\n*\n首个配件，可留空后续追加\n配件名称\n单耗\n配件单位\n默认供应商\n采购拆分\n按供应商分单\n取消\n新增商品",
+      "active": "Close",
+      "inputs": [
+        [
+          "产品编号",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "商品单位",
+          "pcs",
+          "",
+          false,
+          false
+        ],
+        [
+          "中文名称",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "英文名称",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "规格",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "型号",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "海关编码",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "税率",
+          "13.00",
+          "",
+          false,
+          false
+        ],
+        [
+          "退税率",
+          "9.00",
+          "",
+          false,
+          false
+        ],
+        [
+          "状态",
+          "启用",
+          "",
+          false,
+          false
+        ],
+        [
+          "添加图片",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "包装资料",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "配件名称",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "单耗",
+          "1",
+          "",
+          false,
+          false
+        ],
+        [
+          "配件单位",
+          "pcs",
+          "",
+          false,
+          false
+        ],
+        [
+          "默认供应商",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "采购拆分",
+          "按供应商分单",
+          "",
+          false,
+          false
+        ]
+      ],
+      "options": [],
+      "clear": false
+    },
+    "fill0": {
+      "text": "新增商品\n产品编号\n*\n商品单位\n*\n中文名称\n*\n英文名称\n*\n规格\n型号\n海关编码\n*\n税率\n%\n按百分比填写，例如 13 表示 13%\n退税率\n%\n按百分比填写，例如 13 表示 13%\n状态\n启用\n商品图片\n共 0 张\n添加图片\n\n支持 PNG、JPG，图片需小于 2MB；第一张为主图，点击缩略图可更换。\n\n包装资料\n*\n首个配件，可留空后续追加\n配件名称\n单耗\n配件单位\n默认供应商\n采购拆分\n按供应商分单\n取消\n新增商品",
+      "active": "",
+      "inputs": [
+        [
+          "产品编号",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "商品单位",
+          "pcs",
+          "",
+          false,
+          false
+        ],
+        [
+          "中文名称",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "英文名称",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "规格",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "型号",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "海关编码",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "税率",
+          "13.00",
+          "",
+          false,
+          false
+        ],
+        [
+          "退税率",
+          "9.00",
+          "",
+          false,
+          false
+        ],
+        [
+          "状态",
+          "启用",
+          "",
+          false,
+          false
+        ],
+        [
+          "添加图片",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "包装资料",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "配件名称",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "单耗",
+          "1",
+          "",
+          false,
+          false
+        ],
+        [
+          "配件单位",
+          "pcs",
+          "",
+          false,
+          false
+        ],
+        [
+          "默认供应商",
+          "UIQA517-S-17",
+          "",
+          false,
+          false
+        ],
+        [
+          "采购拆分",
+          "按供应商分单",
+          "",
+          false,
+          false
+        ]
+      ],
+      "options": [],
+      "clear": false
+    },
+    "fill0Shot": "screenshots/masterdata-products-rel-fill0-1280.png",
+    "fill1": {
+      "text": "新增商品\n产品编号\n*\n商品单位\n*\n中文名称\n*\n英文名称\n*\n规格\n型号\n海关编码\n*\n税率\n%\n按百分比填写，例如 13 表示 13%\n退税率\n%\n按百分比填写，例如 13 表示 13%\n状态\n启用\n商品图片\n共 0 张\n添加图片\n\n支持 PNG、JPG，图片需小于 2MB；第一张为主图，点击缩略图可更换。\n\n包装资料\n*\n首个配件，可留空后续追加\n配件名称\n单耗\n配件单位\n默认供应商\n采购拆分\n按供应商分单\n取消\n新增商品",
+      "active": "",
+      "inputs": [
+        [
+          "产品编号",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "商品单位",
+          "pcs",
+          "",
+          false,
+          false
+        ],
+        [
+          "中文名称",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "英文名称",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "规格",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "型号",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "海关编码",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "税率",
+          "13.00",
+          "",
+          false,
+          false
+        ],
+        [
+          "退税率",
+          "9.00",
+          "",
+          false,
+          false
+        ],
+        [
+          "状态",
+          "启用",
+          "",
+          false,
+          false
+        ],
+        [
+          "添加图片",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "包装资料",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "配件名称",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "单耗",
+          "1",
+          "",
+          false,
+          false
+        ],
+        [
+          "配件单位",
+          "pcs",
+          "",
+          false,
+          false
+        ],
+        [
+          "默认供应商",
+          "UIQA517-S-18",
+          "",
+          false,
+          false
+        ],
+        [
+          "采购拆分",
+          "按供应商分单",
+          "",
+          false,
+          false
+        ]
+      ],
+      "options": [],
+      "clear": false
+    },
+    "fill1Shot": "screenshots/masterdata-products-rel-fill1-1280.png",
+    "fill2": {
+      "text": "新增商品\n产品编号\n*\n商品单位\n*\n中文名称\n*\n英文名称\n*\n规格\n型号\n海关编码\n*\n税率\n%\n按百分比填写，例如 13 表示 13%\n退税率\n%\n按百分比填写，例如 13 表示 13%\n状态\n启用\n商品图片\n共 0 张\n添加图片\n\n支持 PNG、JPG，图片需小于 2MB；第一张为主图，点击缩略图可更换。\n\n包装资料\n*\n首个配件，可留空后续追加\n配件名称\n单耗\n配件单位\n默认供应商\n采购拆分\n按供应商分单\n取消\n新增商品",
+      "active": "",
+      "inputs": [
+        [
+          "产品编号",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "商品单位",
+          "pcs",
+          "",
+          false,
+          false
+        ],
+        [
+          "中文名称",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "英文名称",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "规格",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "型号",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "海关编码",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "税率",
+          "13.00",
+          "",
+          false,
+          false
+        ],
+        [
+          "退税率",
+          "9.00",
+          "",
+          false,
+          false
+        ],
+        [
+          "状态",
+          "启用",
+          "",
+          false,
+          false
+        ],
+        [
+          "添加图片",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "包装资料",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "配件名称",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "单耗",
+          "1",
+          "",
+          false,
+          false
+        ],
+        [
+          "配件单位",
+          "pcs",
+          "",
+          false,
+          false
+        ],
+        [
+          "默认供应商",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "采购拆分",
+          "按供应商分单",
+          "",
+          false,
+          false
+        ]
+      ],
+      "options": [],
+      "clear": false
+    },
+    "fill2Shot": "screenshots/masterdata-products-rel-fill2-1280.png",
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/masterdata/products",
+    "id": "关联",
+    "view": [
+      390,
+      844
+    ],
+    "build": "index-D5rDLm6b.js",
+    "time": "2026-12-17T07:32:36.357Z",
+    "initial": {
+      "text": "新增商品\n产品编号\n*\n商品单位\n*\n中文名称\n*\n英文名称\n*\n规格\n型号\n海关编码\n*\n税率\n%\n按百分比填写，例如 13 表示 13%\n退税率\n%\n按百分比填写，例如 13 表示 13%\n状态\n启用\n商品图片\n共 0 张\n添加图片\n\n支持 PNG、JPG，图片需小于 2MB；第一张为主图，点击缩略图可更换。\n\n包装资料\n*\n首个配件，可留空后续追加\n配件名称\n单耗\n配件单位\n默认供应商\n采购拆分\n按供应商分单\n取消\n新增商品",
+      "active": "Close",
+      "inputs": [
+        [
+          "产品编号",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "商品单位",
+          "pcs",
+          "",
+          false,
+          false
+        ],
+        [
+          "中文名称",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "英文名称",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "规格",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "型号",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "海关编码",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "税率",
+          "13.00",
+          "",
+          false,
+          false
+        ],
+        [
+          "退税率",
+          "9.00",
+          "",
+          false,
+          false
+        ],
+        [
+          "状态",
+          "启用",
+          "",
+          false,
+          false
+        ],
+        [
+          "添加图片",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "包装资料",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "配件名称",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "单耗",
+          "1",
+          "",
+          false,
+          false
+        ],
+        [
+          "配件单位",
+          "pcs",
+          "",
+          false,
+          false
+        ],
+        [
+          "默认供应商",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "采购拆分",
+          "按供应商分单",
+          "",
+          false,
+          false
+        ]
+      ],
+      "options": [],
+      "clear": false
+    },
+    "fill0": {
+      "text": "新增商品\n产品编号\n*\n商品单位\n*\n中文名称\n*\n英文名称\n*\n规格\n型号\n海关编码\n*\n税率\n%\n按百分比填写，例如 13 表示 13%\n退税率\n%\n按百分比填写，例如 13 表示 13%\n状态\n启用\n商品图片\n共 0 张\n添加图片\n\n支持 PNG、JPG，图片需小于 2MB；第一张为主图，点击缩略图可更换。\n\n包装资料\n*\n首个配件，可留空后续追加\n配件名称\n单耗\n配件单位\n默认供应商\n采购拆分\n按供应商分单\n取消\n新增商品",
+      "active": "",
+      "inputs": [
+        [
+          "产品编号",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "商品单位",
+          "pcs",
+          "",
+          false,
+          false
+        ],
+        [
+          "中文名称",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "英文名称",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "规格",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "型号",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "海关编码",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "税率",
+          "13.00",
+          "",
+          false,
+          false
+        ],
+        [
+          "退税率",
+          "9.00",
+          "",
+          false,
+          false
+        ],
+        [
+          "状态",
+          "启用",
+          "",
+          false,
+          false
+        ],
+        [
+          "添加图片",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "包装资料",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "配件名称",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "单耗",
+          "1",
+          "",
+          false,
+          false
+        ],
+        [
+          "配件单位",
+          "pcs",
+          "",
+          false,
+          false
+        ],
+        [
+          "默认供应商",
+          "UIQA517-S-17",
+          "",
+          false,
+          false
+        ],
+        [
+          "采购拆分",
+          "按供应商分单",
+          "",
+          false,
+          false
+        ]
+      ],
+      "options": [],
+      "clear": false
+    },
+    "fill0Shot": "screenshots/masterdata-products-rel-fill0-390.png",
+    "fill1": {
+      "text": "新增商品\n产品编号\n*\n商品单位\n*\n中文名称\n*\n英文名称\n*\n规格\n型号\n海关编码\n*\n税率\n%\n按百分比填写，例如 13 表示 13%\n退税率\n%\n按百分比填写，例如 13 表示 13%\n状态\n启用\n商品图片\n共 0 张\n添加图片\n\n支持 PNG、JPG，图片需小于 2MB；第一张为主图，点击缩略图可更换。\n\n包装资料\n*\n首个配件，可留空后续追加\n配件名称\n单耗\n配件单位\n默认供应商\n采购拆分\n按供应商分单\n取消\n新增商品",
+      "active": "",
+      "inputs": [
+        [
+          "产品编号",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "商品单位",
+          "pcs",
+          "",
+          false,
+          false
+        ],
+        [
+          "中文名称",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "英文名称",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "规格",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "型号",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "海关编码",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "税率",
+          "13.00",
+          "",
+          false,
+          false
+        ],
+        [
+          "退税率",
+          "9.00",
+          "",
+          false,
+          false
+        ],
+        [
+          "状态",
+          "启用",
+          "",
+          false,
+          false
+        ],
+        [
+          "添加图片",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "包装资料",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "配件名称",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "单耗",
+          "1",
+          "",
+          false,
+          false
+        ],
+        [
+          "配件单位",
+          "pcs",
+          "",
+          false,
+          false
+        ],
+        [
+          "默认供应商",
+          "UIQA517-S-18",
+          "",
+          false,
+          false
+        ],
+        [
+          "采购拆分",
+          "按供应商分单",
+          "",
+          false,
+          false
+        ]
+      ],
+      "options": [],
+      "clear": false
+    },
+    "fill1Shot": "screenshots/masterdata-products-rel-fill1-390.png",
+    "fill2": {
+      "text": "新增商品\n产品编号\n*\n商品单位\n*\n中文名称\n*\n英文名称\n*\n规格\n型号\n海关编码\n*\n税率\n%\n按百分比填写，例如 13 表示 13%\n退税率\n%\n按百分比填写，例如 13 表示 13%\n状态\n启用\n商品图片\n共 0 张\n添加图片\n\n支持 PNG、JPG，图片需小于 2MB；第一张为主图，点击缩略图可更换。\n\n包装资料\n*\n首个配件，可留空后续追加\n配件名称\n单耗\n配件单位\n默认供应商\n采购拆分\n按供应商分单\n取消\n新增商品",
+      "active": "",
+      "inputs": [
+        [
+          "产品编号",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "商品单位",
+          "pcs",
+          "",
+          false,
+          false
+        ],
+        [
+          "中文名称",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "英文名称",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "规格",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "型号",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "海关编码",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "税率",
+          "13.00",
+          "",
+          false,
+          false
+        ],
+        [
+          "退税率",
+          "9.00",
+          "",
+          false,
+          false
+        ],
+        [
+          "状态",
+          "启用",
+          "",
+          false,
+          false
+        ],
+        [
+          "添加图片",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "包装资料",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "配件名称",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "单耗",
+          "1",
+          "",
+          false,
+          false
+        ],
+        [
+          "配件单位",
+          "pcs",
+          "",
+          false,
+          false
+        ],
+        [
+          "默认供应商",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "采购拆分",
+          "按供应商分单",
+          "",
+          false,
+          false
+        ]
+      ],
+      "options": [],
+      "clear": false
+    },
+    "fill2Shot": "screenshots/masterdata-products-rel-fill2-390.png",
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/purchase/contracts",
+    "id": "关联",
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-D5rDLm6b.js",
+    "time": "2026-12-17T07:32:38.340Z",
+    "initial": {
+      "text": "新增采购合同\n库存/手工采购合同\n合同号\n合同日期\n选择供应商\n从供应商资料选择\n供应商名称\n采购员\n选择采购员\nQC 负责人\n从系统用户选择\n币种\n交货日期\n来源\n手工采购\n付款条款\n合同备注\n合同商品明细\n\n已添加 0 个商品，可分别调整规格、数量、单位和采购单价。\n\n添加商品\n商品\t规格/型号\t数量\t单位\t单价\t金额\t行备注\t操作\n\n商品\n\t\n规格/型号\n\t\n数量\n\t\n单位\n\t\n单价\n\t\n金额\n\t\n行备注\n\t\n操作\n\n\n暂未添加商品，请点击“添加商品”批量选择\n取 消\n新增采购合同",
+      "active": "Close",
+      "inputs": [
+        [
+          "合同号",
+          "",
+          "系统自动生成",
+          false,
+          false
+        ],
+        [
+          "合同日期",
+          "2026-12-17",
+          "",
+          false,
+          false
+        ],
+        [
+          "选择供应商",
+          "从供应商资料选择",
+          "",
+          false,
+          false
+        ],
+        [
+          "供应商名称",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "采购员",
+          "选择采购员",
+          "",
+          false,
+          false
+        ],
+        [
+          "QC 负责人",
+          "从系统用户选择",
+          "",
+          false,
+          false
+        ],
+        [
+          "币种",
+          "RMB",
+          "",
+          false,
+          false
+        ],
+        [
+          "交货日期",
+          "2026-12-17",
+          "",
+          false,
+          false
+        ],
+        [
+          "来源",
+          "手工采购",
+          "",
+          false,
+          false
+        ],
+        [
+          "付款条款",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "合同备注",
+          "",
+          "",
+          false,
+          false
+        ]
+      ],
+      "options": [],
+      "clear": false
+    },
+    "open": {
+      "text": "新增采购合同\n库存/手工采购合同\n合同号\n合同日期\n选择供应商\n从供应商资料选择\n供应商名称\n采购员\n选择采购员\nQC 负责人\n从系统用户选择\n币种\n交货日期\n来源\n手工采购\n付款条款\n合同备注\n合同商品明细\n\n已添加 0 个商品，可分别调整规格、数量、单位和采购单价。\n\n添加商品\n商品\t规格/型号\t数量\t单位\t单价\t金额\t行备注\t操作\n\n商品\n\t\n规格/型号\n\t\n数量\n\t\n单位\n\t\n单价\n\t\n金额\n\t\n行备注\n\t\n操作\n\n\n暂未添加商品，请点击“添加商品”批量选择\n取 消\n新增采购合同",
+      "active": "",
+      "inputs": [
+        [
+          "合同号",
+          "",
+          "系统自动生成",
+          false,
+          false
+        ],
+        [
+          "合同日期",
+          "2026-12-17",
+          "",
+          false,
+          false
+        ],
+        [
+          "选择供应商",
+          "从供应商资料选择",
+          "",
+          false,
+          false
+        ],
+        [
+          "供应商名称",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "采购员",
+          "选择采购员",
+          "",
+          false,
+          false
+        ],
+        [
+          "QC 负责人",
+          "从系统用户选择",
+          "",
+          false,
+          false
+        ],
+        [
+          "币种",
+          "RMB",
+          "",
+          false,
+          false
+        ],
+        [
+          "交货日期",
+          "2026-12-17",
+          "",
+          false,
+          false
+        ],
+        [
+          "来源",
+          "手工采购",
+          "",
+          false,
+          false
+        ],
+        [
+          "付款条款",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "合同备注",
+          "",
+          "",
+          false,
+          false
+        ]
+      ],
+      "options": [
+        [
+          "UIQA517-S-18 / UIQA517 分页测试供应商 UIQA517-S-18 / UIQA517 QA Fixture UIQA517-S-18",
+          "ant-select-item ant-select-item-option ant-select-item-option-active"
+        ],
+        [
+          "UIQA517-S-17 / UIQA517 分页测试供应商 UIQA517-S-17 / UIQA517 QA Fixture UIQA517-S-17",
+          "ant-select-item ant-select-item-option"
+        ],
+        [
+          "UIQA517-S-16 / UIQA517 分页测试供应商 UIQA517-S-16 / UIQA517 QA Fixture UIQA517-S-16",
+          "ant-select-item ant-select-item-option"
+        ],
+        [
+          "UIQA517-S-15 / UIQA517 分页测试供应商 UIQA517-S-15 / UIQA517 QA Fixture UIQA517-S-15",
+          "ant-select-item ant-select-item-option"
+        ],
+        [
+          "UIQA517-S-14 / UIQA517 分页测试供应商 UIQA517-S-14 / UIQA517 QA Fixture UIQA517-S-14",
+          "ant-select-item ant-select-item-option"
+        ],
+        [
+          "UIQA517-S-13 / UIQA517 分页测试供应商 UIQA517-S-13 / UIQA517 QA Fixture UIQA517-S-13",
+          "ant-select-item ant-select-item-option"
+        ],
+        [
+          "UIQA517-S-12 / UIQA517 分页测试供应商 UIQA517-S-12 / UIQA517 QA Fixture UIQA517-S-12",
+          "ant-select-item ant-select-item-option"
+        ],
+        [
+          "UIQA517-S-11 / UIQA517 分页测试供应商 UIQA517-S-11 / UIQA517 QA Fixture UIQA517-S-11",
+          "ant-select-item ant-select-item-option"
+        ],
+        [
+          "UIQA517-S-10 / UIQA517 分页测试供应商 UIQA517-S-10 / UIQA517 QA Fixture UIQA517-S-10",
+          "ant-select-item ant-select-item-option"
+        ],
+        [
+          "UIQA517-S-09 / UIQA517 分页测试供应商 UIQA517-S-09 / UIQA517 QA Fixture UIQA517-S-09",
+          "ant-select-item ant-select-item-option"
+        ]
+      ],
+      "clear": false
+    },
+    "openShot": "screenshots/purchase-contracts-rel-open-1440.png",
+    "pick0": {
+      "text": "新增采购合同\n库存/手工采购合同\n合同号\n合同日期\n选择供应商\nUIQA517-S-17 / UIQA517 分页测试供应商 UIQA517-S-17 / UIQA517 QA Fixture UIQA517-S-17\nUIQA517-S-17 / UIQA517 分页测试供应商 UIQA517-S-17 / UIQA517 QA Fixture UIQA517-S-17\n供应商名称\n采购员\n选择采购员\nQC 负责人\n从系统用户选择\n币种\n交货日期\n来源\n手工采购\n付款条款\n合同备注\n合同商品明细\n\n已添加 0 个商品，可分别调整规格、数量、单位和采购单价。\n\n添加商品\n商品\t规格/型号\t数量\t单位\t单价\t金额\t行备注\t操作\n\n商品\n\t\n规格/型号\n\t\n数量\n\t\n单位\n\t\n单价\n\t\n金额\n\t\n行备注\n\t\n操作\n\n\n暂未添加商品，请点击“添加商品”批量选择\n取 消\n新增采购合同",
+      "active": "",
+      "inputs": [
+        [
+          "合同号",
+          "",
+          "系统自动生成",
+          false,
+          false
+        ],
+        [
+          "合同日期",
+          "2026-12-17",
+          "",
+          false,
+          false
+        ],
+        [
+          "选择供应商",
+          "UIQA517-S-17 / UIQA517 分页测试供应商 UIQA517-S-17 / UIQA517 QA Fixture UIQA517-S-17",
+          "",
+          false,
+          false
+        ],
+        [
+          "供应商名称",
+          "UIQA517 分页测试供应商 UIQA517-S-17",
+          "",
+          false,
+          false
+        ],
+        [
+          "采购员",
+          "选择采购员",
+          "",
+          false,
+          false
+        ],
+        [
+          "QC 负责人",
+          "从系统用户选择",
+          "",
+          false,
+          false
+        ],
+        [
+          "币种",
+          "RMB",
+          "",
+          false,
+          false
+        ],
+        [
+          "交货日期",
+          "2026-12-17",
+          "",
+          false,
+          false
+        ],
+        [
+          "来源",
+          "手工采购",
+          "",
+          false,
+          false
+        ],
+        [
+          "付款条款",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "合同备注",
+          "",
+          "",
+          false,
+          false
+        ]
+      ],
+      "options": [],
+      "clear": false
+    },
+    "pick0Shot": "screenshots/purchase-contracts-rel-pick0-1440.png",
+    "pick1": {
+      "text": "新增采购合同\n库存/手工采购合同\n合同号\n合同日期\n选择供应商\nUIQA517-S-18 / UIQA517 分页测试供应商 UIQA517-S-18 / UIQA517 QA Fixture UIQA517-S-18\nUIQA517-S-18 / UIQA517 分页测试供应商 UIQA517-S-18 / UIQA517 QA Fixture UIQA517-S-18\n供应商名称\n采购员\n选择采购员\nQC 负责人\n从系统用户选择\n币种\n交货日期\n来源\n手工采购\n付款条款\n合同备注\n合同商品明细\n\n已添加 0 个商品，可分别调整规格、数量、单位和采购单价。\n\n添加商品\n商品\t规格/型号\t数量\t单位\t单价\t金额\t行备注\t操作\n\n商品\n\t\n规格/型号\n\t\n数量\n\t\n单位\n\t\n单价\n\t\n金额\n\t\n行备注\n\t\n操作\n\n\n暂未添加商品，请点击“添加商品”批量选择\n取 消\n新增采购合同",
+      "active": "",
+      "inputs": [
+        [
+          "合同号",
+          "",
+          "系统自动生成",
+          false,
+          false
+        ],
+        [
+          "合同日期",
+          "2026-12-17",
+          "",
+          false,
+          false
+        ],
+        [
+          "选择供应商",
+          "UIQA517-S-18 / UIQA517 分页测试供应商 UIQA517-S-18 / UIQA517 QA Fixture UIQA517-S-18",
+          "",
+          false,
+          false
+        ],
+        [
+          "供应商名称",
+          "UIQA517 分页测试供应商 UIQA517-S-18",
+          "",
+          false,
+          false
+        ],
+        [
+          "采购员",
+          "选择采购员",
+          "",
+          false,
+          false
+        ],
+        [
+          "QC 负责人",
+          "从系统用户选择",
+          "",
+          false,
+          false
+        ],
+        [
+          "币种",
+          "RMB",
+          "",
+          false,
+          false
+        ],
+        [
+          "交货日期",
+          "2026-12-17",
+          "",
+          false,
+          false
+        ],
+        [
+          "来源",
+          "手工采购",
+          "",
+          false,
+          false
+        ],
+        [
+          "付款条款",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "合同备注",
+          "",
+          "",
+          false,
+          false
+        ]
+      ],
+      "options": [],
+      "clear": false
+    },
+    "pick1Shot": "screenshots/purchase-contracts-rel-pick1-1440.png",
+    "clearButtons": [],
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/purchase/contracts",
+    "id": "关联",
+    "view": [
+      1280,
+      720
+    ],
+    "build": "index-D5rDLm6b.js",
+    "time": "2026-12-17T07:32:42.025Z",
+    "initial": {
+      "text": "新增采购合同\n库存/手工采购合同\n合同号\n合同日期\n选择供应商\n从供应商资料选择\n供应商名称\n采购员\n选择采购员\nQC 负责人\n从系统用户选择\n币种\n交货日期\n来源\n手工采购\n付款条款\n合同备注\n合同商品明细\n\n已添加 0 个商品，可分别调整规格、数量、单位和采购单价。\n\n添加商品\n商品\t规格/型号\t数量\t单位\t单价\t金额\t行备注\t操作\n\n商品\n\t\n规格/型号\n\t\n数量\n\t\n单位\n\t\n单价\n\t\n金额\n\t\n行备注\n\t\n操作\n\n\n暂未添加商品，请点击“添加商品”批量选择\n取 消\n新增采购合同",
+      "active": "Close",
+      "inputs": [
+        [
+          "合同号",
+          "",
+          "系统自动生成",
+          false,
+          false
+        ],
+        [
+          "合同日期",
+          "2026-12-17",
+          "",
+          false,
+          false
+        ],
+        [
+          "选择供应商",
+          "从供应商资料选择",
+          "",
+          false,
+          false
+        ],
+        [
+          "供应商名称",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "采购员",
+          "选择采购员",
+          "",
+          false,
+          false
+        ],
+        [
+          "QC 负责人",
+          "从系统用户选择",
+          "",
+          false,
+          false
+        ],
+        [
+          "币种",
+          "RMB",
+          "",
+          false,
+          false
+        ],
+        [
+          "交货日期",
+          "2026-12-17",
+          "",
+          false,
+          false
+        ],
+        [
+          "来源",
+          "手工采购",
+          "",
+          false,
+          false
+        ],
+        [
+          "付款条款",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "合同备注",
+          "",
+          "",
+          false,
+          false
+        ]
+      ],
+      "options": [],
+      "clear": false
+    },
+    "open": {
+      "text": "新增采购合同\n库存/手工采购合同\n合同号\n合同日期\n选择供应商\n从供应商资料选择\n供应商名称\n采购员\n选择采购员\nQC 负责人\n从系统用户选择\n币种\n交货日期\n来源\n手工采购\n付款条款\n合同备注\n合同商品明细\n\n已添加 0 个商品，可分别调整规格、数量、单位和采购单价。\n\n添加商品\n商品\t规格/型号\t数量\t单位\t单价\t金额\t行备注\t操作\n\n商品\n\t\n规格/型号\n\t\n数量\n\t\n单位\n\t\n单价\n\t\n金额\n\t\n行备注\n\t\n操作\n\n\n暂未添加商品，请点击“添加商品”批量选择\n取 消\n新增采购合同",
+      "active": "",
+      "inputs": [
+        [
+          "合同号",
+          "",
+          "系统自动生成",
+          false,
+          false
+        ],
+        [
+          "合同日期",
+          "2026-12-17",
+          "",
+          false,
+          false
+        ],
+        [
+          "选择供应商",
+          "从供应商资料选择",
+          "",
+          false,
+          false
+        ],
+        [
+          "供应商名称",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "采购员",
+          "选择采购员",
+          "",
+          false,
+          false
+        ],
+        [
+          "QC 负责人",
+          "从系统用户选择",
+          "",
+          false,
+          false
+        ],
+        [
+          "币种",
+          "RMB",
+          "",
+          false,
+          false
+        ],
+        [
+          "交货日期",
+          "2026-12-17",
+          "",
+          false,
+          false
+        ],
+        [
+          "来源",
+          "手工采购",
+          "",
+          false,
+          false
+        ],
+        [
+          "付款条款",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "合同备注",
+          "",
+          "",
+          false,
+          false
+        ]
+      ],
+      "options": [
+        [
+          "UIQA517-S-18 / UIQA517 分页测试供应商 UIQA517-S-18 / UIQA517 QA Fixture UIQA517-S-18",
+          "ant-select-item ant-select-item-option ant-select-item-option-active"
+        ],
+        [
+          "UIQA517-S-17 / UIQA517 分页测试供应商 UIQA517-S-17 / UIQA517 QA Fixture UIQA517-S-17",
+          "ant-select-item ant-select-item-option"
+        ],
+        [
+          "UIQA517-S-16 / UIQA517 分页测试供应商 UIQA517-S-16 / UIQA517 QA Fixture UIQA517-S-16",
+          "ant-select-item ant-select-item-option"
+        ],
+        [
+          "UIQA517-S-15 / UIQA517 分页测试供应商 UIQA517-S-15 / UIQA517 QA Fixture UIQA517-S-15",
+          "ant-select-item ant-select-item-option"
+        ],
+        [
+          "UIQA517-S-14 / UIQA517 分页测试供应商 UIQA517-S-14 / UIQA517 QA Fixture UIQA517-S-14",
+          "ant-select-item ant-select-item-option"
+        ],
+        [
+          "UIQA517-S-13 / UIQA517 分页测试供应商 UIQA517-S-13 / UIQA517 QA Fixture UIQA517-S-13",
+          "ant-select-item ant-select-item-option"
+        ],
+        [
+          "UIQA517-S-12 / UIQA517 分页测试供应商 UIQA517-S-12 / UIQA517 QA Fixture UIQA517-S-12",
+          "ant-select-item ant-select-item-option"
+        ],
+        [
+          "UIQA517-S-11 / UIQA517 分页测试供应商 UIQA517-S-11 / UIQA517 QA Fixture UIQA517-S-11",
+          "ant-select-item ant-select-item-option"
+        ],
+        [
+          "UIQA517-S-10 / UIQA517 分页测试供应商 UIQA517-S-10 / UIQA517 QA Fixture UIQA517-S-10",
+          "ant-select-item ant-select-item-option"
+        ],
+        [
+          "UIQA517-S-09 / UIQA517 分页测试供应商 UIQA517-S-09 / UIQA517 QA Fixture UIQA517-S-09",
+          "ant-select-item ant-select-item-option"
+        ]
+      ],
+      "clear": false
+    },
+    "openShot": "screenshots/purchase-contracts-rel-open-1280.png",
+    "pick0": {
+      "text": "新增采购合同\n库存/手工采购合同\n合同号\n合同日期\n选择供应商\nUIQA517-S-17 / UIQA517 分页测试供应商 UIQA517-S-17 / UIQA517 QA Fixture UIQA517-S-17\nUIQA517-S-17 / UIQA517 分页测试供应商 UIQA517-S-17 / UIQA517 QA Fixture UIQA517-S-17\n供应商名称\n采购员\n选择采购员\nQC 负责人\n从系统用户选择\n币种\n交货日期\n来源\n手工采购\n付款条款\n合同备注\n合同商品明细\n\n已添加 0 个商品，可分别调整规格、数量、单位和采购单价。\n\n添加商品\n商品\t规格/型号\t数量\t单位\t单价\t金额\t行备注\t操作\n\n商品\n\t\n规格/型号\n\t\n数量\n\t\n单位\n\t\n单价\n\t\n金额\n\t\n行备注\n\t\n操作\n\n\n暂未添加商品，请点击“添加商品”批量选择\n取 消\n新增采购合同",
+      "active": "",
+      "inputs": [
+        [
+          "合同号",
+          "",
+          "系统自动生成",
+          false,
+          false
+        ],
+        [
+          "合同日期",
+          "2026-12-17",
+          "",
+          false,
+          false
+        ],
+        [
+          "选择供应商",
+          "UIQA517-S-17 / UIQA517 分页测试供应商 UIQA517-S-17 / UIQA517 QA Fixture UIQA517-S-17",
+          "",
+          false,
+          false
+        ],
+        [
+          "供应商名称",
+          "UIQA517 分页测试供应商 UIQA517-S-17",
+          "",
+          false,
+          false
+        ],
+        [
+          "采购员",
+          "选择采购员",
+          "",
+          false,
+          false
+        ],
+        [
+          "QC 负责人",
+          "从系统用户选择",
+          "",
+          false,
+          false
+        ],
+        [
+          "币种",
+          "RMB",
+          "",
+          false,
+          false
+        ],
+        [
+          "交货日期",
+          "2026-12-17",
+          "",
+          false,
+          false
+        ],
+        [
+          "来源",
+          "手工采购",
+          "",
+          false,
+          false
+        ],
+        [
+          "付款条款",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "合同备注",
+          "",
+          "",
+          false,
+          false
+        ]
+      ],
+      "options": [],
+      "clear": false
+    },
+    "pick0Shot": "screenshots/purchase-contracts-rel-pick0-1280.png",
+    "pick1": {
+      "text": "新增采购合同\n库存/手工采购合同\n合同号\n合同日期\n选择供应商\nUIQA517-S-18 / UIQA517 分页测试供应商 UIQA517-S-18 / UIQA517 QA Fixture UIQA517-S-18\nUIQA517-S-18 / UIQA517 分页测试供应商 UIQA517-S-18 / UIQA517 QA Fixture UIQA517-S-18\n供应商名称\n采购员\n选择采购员\nQC 负责人\n从系统用户选择\n币种\n交货日期\n来源\n手工采购\n付款条款\n合同备注\n合同商品明细\n\n已添加 0 个商品，可分别调整规格、数量、单位和采购单价。\n\n添加商品\n商品\t规格/型号\t数量\t单位\t单价\t金额\t行备注\t操作\n\n商品\n\t\n规格/型号\n\t\n数量\n\t\n单位\n\t\n单价\n\t\n金额\n\t\n行备注\n\t\n操作\n\n\n暂未添加商品，请点击“添加商品”批量选择\n取 消\n新增采购合同",
+      "active": "",
+      "inputs": [
+        [
+          "合同号",
+          "",
+          "系统自动生成",
+          false,
+          false
+        ],
+        [
+          "合同日期",
+          "2026-12-17",
+          "",
+          false,
+          false
+        ],
+        [
+          "选择供应商",
+          "UIQA517-S-18 / UIQA517 分页测试供应商 UIQA517-S-18 / UIQA517 QA Fixture UIQA517-S-18",
+          "",
+          false,
+          false
+        ],
+        [
+          "供应商名称",
+          "UIQA517 分页测试供应商 UIQA517-S-18",
+          "",
+          false,
+          false
+        ],
+        [
+          "采购员",
+          "选择采购员",
+          "",
+          false,
+          false
+        ],
+        [
+          "QC 负责人",
+          "从系统用户选择",
+          "",
+          false,
+          false
+        ],
+        [
+          "币种",
+          "RMB",
+          "",
+          false,
+          false
+        ],
+        [
+          "交货日期",
+          "2026-12-17",
+          "",
+          false,
+          false
+        ],
+        [
+          "来源",
+          "手工采购",
+          "",
+          false,
+          false
+        ],
+        [
+          "付款条款",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "合同备注",
+          "",
+          "",
+          false,
+          false
+        ]
+      ],
+      "options": [],
+      "clear": false
+    },
+    "pick1Shot": "screenshots/purchase-contracts-rel-pick1-1280.png",
+    "clearButtons": [],
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/purchase/contracts",
+    "id": "关联",
+    "view": [
+      390,
+      844
+    ],
+    "build": "index-D5rDLm6b.js",
+    "time": "2026-12-17T07:32:45.683Z",
+    "initial": {
+      "text": "新增采购合同\n库存/手工采购合同\n合同号\n合同日期\n选择供应商\n从供应商资料选择\n供应商名称\n采购员\n选择采购员\nQC 负责人\n从系统用户选择\n币种\n交货日期\n来源\n手工采购\n付款条款\n合同备注\n合同商品明细\n\n已添加 0 个商品，可分别调整规格、数量、单位和采购单价。\n\n添加商品\n商品\t规格/型号\t数量\t单位\t单价\t金额\t行备注\t操作\n\n商品\n\t\n规格/型号\n\t\n数量\n\t\n单位\n\t\n单价\n\t\n金额\n\t\n行备注\n\t\n操作\n\n\n暂未添加商品，请点击“添加商品”批量选择\n取 消\n新增采购合同",
+      "active": "Close",
+      "inputs": [
+        [
+          "合同号",
+          "",
+          "系统自动生成",
+          false,
+          false
+        ],
+        [
+          "合同日期",
+          "2026-12-17",
+          "",
+          false,
+          false
+        ],
+        [
+          "选择供应商",
+          "从供应商资料选择",
+          "",
+          false,
+          false
+        ],
+        [
+          "供应商名称",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "采购员",
+          "选择采购员",
+          "",
+          false,
+          false
+        ],
+        [
+          "QC 负责人",
+          "从系统用户选择",
+          "",
+          false,
+          false
+        ],
+        [
+          "币种",
+          "RMB",
+          "",
+          false,
+          false
+        ],
+        [
+          "交货日期",
+          "2026-12-17",
+          "",
+          false,
+          false
+        ],
+        [
+          "来源",
+          "手工采购",
+          "",
+          false,
+          false
+        ],
+        [
+          "付款条款",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "合同备注",
+          "",
+          "",
+          false,
+          false
+        ]
+      ],
+      "options": [],
+      "clear": false
+    },
+    "open": {
+      "text": "新增采购合同\n库存/手工采购合同\n合同号\n合同日期\n选择供应商\n从供应商资料选择\n供应商名称\n采购员\n选择采购员\nQC 负责人\n从系统用户选择\n币种\n交货日期\n来源\n手工采购\n付款条款\n合同备注\n合同商品明细\n\n已添加 0 个商品，可分别调整规格、数量、单位和采购单价。\n\n添加商品\n商品\t规格/型号\t数量\t单位\t单价\t金额\t行备注\t操作\n\n商品\n\t\n规格/型号\n\t\n数量\n\t\n单位\n\t\n单价\n\t\n金额\n\t\n行备注\n\t\n操作\n\n\n暂未添加商品，请点击“添加商品”批量选择\n取 消\n新增采购合同",
+      "active": "",
+      "inputs": [
+        [
+          "合同号",
+          "",
+          "系统自动生成",
+          false,
+          false
+        ],
+        [
+          "合同日期",
+          "2026-12-17",
+          "",
+          false,
+          false
+        ],
+        [
+          "选择供应商",
+          "从供应商资料选择",
+          "",
+          false,
+          false
+        ],
+        [
+          "供应商名称",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "采购员",
+          "选择采购员",
+          "",
+          false,
+          false
+        ],
+        [
+          "QC 负责人",
+          "从系统用户选择",
+          "",
+          false,
+          false
+        ],
+        [
+          "币种",
+          "RMB",
+          "",
+          false,
+          false
+        ],
+        [
+          "交货日期",
+          "2026-12-17",
+          "",
+          false,
+          false
+        ],
+        [
+          "来源",
+          "手工采购",
+          "",
+          false,
+          false
+        ],
+        [
+          "付款条款",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "合同备注",
+          "",
+          "",
+          false,
+          false
+        ]
+      ],
+      "options": [
+        [
+          "UIQA517-S-18 / UIQA517 分页测试供应商 UIQA517-S-18 / UIQA517 QA Fixture UIQA517-S-18",
+          "ant-select-item ant-select-item-option ant-select-item-option-active"
+        ],
+        [
+          "UIQA517-S-17 / UIQA517 分页测试供应商 UIQA517-S-17 / UIQA517 QA Fixture UIQA517-S-17",
+          "ant-select-item ant-select-item-option"
+        ],
+        [
+          "UIQA517-S-16 / UIQA517 分页测试供应商 UIQA517-S-16 / UIQA517 QA Fixture UIQA517-S-16",
+          "ant-select-item ant-select-item-option"
+        ],
+        [
+          "UIQA517-S-15 / UIQA517 分页测试供应商 UIQA517-S-15 / UIQA517 QA Fixture UIQA517-S-15",
+          "ant-select-item ant-select-item-option"
+        ],
+        [
+          "UIQA517-S-14 / UIQA517 分页测试供应商 UIQA517-S-14 / UIQA517 QA Fixture UIQA517-S-14",
+          "ant-select-item ant-select-item-option"
+        ],
+        [
+          "UIQA517-S-13 / UIQA517 分页测试供应商 UIQA517-S-13 / UIQA517 QA Fixture UIQA517-S-13",
+          "ant-select-item ant-select-item-option"
+        ],
+        [
+          "UIQA517-S-12 / UIQA517 分页测试供应商 UIQA517-S-12 / UIQA517 QA Fixture UIQA517-S-12",
+          "ant-select-item ant-select-item-option"
+        ],
+        [
+          "UIQA517-S-11 / UIQA517 分页测试供应商 UIQA517-S-11 / UIQA517 QA Fixture UIQA517-S-11",
+          "ant-select-item ant-select-item-option"
+        ],
+        [
+          "UIQA517-S-10 / UIQA517 分页测试供应商 UIQA517-S-10 / UIQA517 QA Fixture UIQA517-S-10",
+          "ant-select-item ant-select-item-option"
+        ],
+        [
+          "UIQA517-S-09 / UIQA517 分页测试供应商 UIQA517-S-09 / UIQA517 QA Fixture UIQA517-S-09",
+          "ant-select-item ant-select-item-option"
+        ]
+      ],
+      "clear": false
+    },
+    "openShot": "screenshots/purchase-contracts-rel-open-390.png",
+    "pick0": {
+      "text": "新增采购合同\n库存/手工采购合同\n合同号\n合同日期\n选择供应商\nUIQA517-S-17 / UIQA517 分页测试供应商 UIQA517-S-17 / UIQA517 QA Fixture UIQA517-S-17\nUIQA517-S-17 / UIQA517 分页测试供应商 UIQA517-S-17 / UIQA517 QA Fixture UIQA517-S-17\n供应商名称\n采购员\n选择采购员\nQC 负责人\n从系统用户选择\n币种\n交货日期\n来源\n手工采购\n付款条款\n合同备注\n合同商品明细\n\n已添加 0 个商品，可分别调整规格、数量、单位和采购单价。\n\n添加商品\n商品\t规格/型号\t数量\t单位\t单价\t金额\t行备注\t操作\n\n商品\n\t\n规格/型号\n\t\n数量\n\t\n单位\n\t\n单价\n\t\n金额\n\t\n行备注\n\t\n操作\n\n\n暂未添加商品，请点击“添加商品”批量选择\n取 消\n新增采购合同",
+      "active": "",
+      "inputs": [
+        [
+          "合同号",
+          "",
+          "系统自动生成",
+          false,
+          false
+        ],
+        [
+          "合同日期",
+          "2026-12-17",
+          "",
+          false,
+          false
+        ],
+        [
+          "选择供应商",
+          "UIQA517-S-17 / UIQA517 分页测试供应商 UIQA517-S-17 / UIQA517 QA Fixture UIQA517-S-17",
+          "",
+          false,
+          false
+        ],
+        [
+          "供应商名称",
+          "UIQA517 分页测试供应商 UIQA517-S-17",
+          "",
+          false,
+          false
+        ],
+        [
+          "采购员",
+          "选择采购员",
+          "",
+          false,
+          false
+        ],
+        [
+          "QC 负责人",
+          "从系统用户选择",
+          "",
+          false,
+          false
+        ],
+        [
+          "币种",
+          "RMB",
+          "",
+          false,
+          false
+        ],
+        [
+          "交货日期",
+          "2026-12-17",
+          "",
+          false,
+          false
+        ],
+        [
+          "来源",
+          "手工采购",
+          "",
+          false,
+          false
+        ],
+        [
+          "付款条款",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "合同备注",
+          "",
+          "",
+          false,
+          false
+        ]
+      ],
+      "options": [],
+      "clear": false
+    },
+    "pick0Shot": "screenshots/purchase-contracts-rel-pick0-390.png",
+    "pick1": {
+      "text": "新增采购合同\n库存/手工采购合同\n合同号\n合同日期\n选择供应商\nUIQA517-S-18 / UIQA517 分页测试供应商 UIQA517-S-18 / UIQA517 QA Fixture UIQA517-S-18\nUIQA517-S-18 / UIQA517 分页测试供应商 UIQA517-S-18 / UIQA517 QA Fixture UIQA517-S-18\n供应商名称\n采购员\n选择采购员\nQC 负责人\n从系统用户选择\n币种\n交货日期\n来源\n手工采购\n付款条款\n合同备注\n合同商品明细\n\n已添加 0 个商品，可分别调整规格、数量、单位和采购单价。\n\n添加商品\n商品\t规格/型号\t数量\t单位\t单价\t金额\t行备注\t操作\n\n商品\n\t\n规格/型号\n\t\n数量\n\t\n单位\n\t\n单价\n\t\n金额\n\t\n行备注\n\t\n操作\n\n\n暂未添加商品，请点击“添加商品”批量选择\n取 消\n新增采购合同",
+      "active": "",
+      "inputs": [
+        [
+          "合同号",
+          "",
+          "系统自动生成",
+          false,
+          false
+        ],
+        [
+          "合同日期",
+          "2026-12-17",
+          "",
+          false,
+          false
+        ],
+        [
+          "选择供应商",
+          "UIQA517-S-18 / UIQA517 分页测试供应商 UIQA517-S-18 / UIQA517 QA Fixture UIQA517-S-18",
+          "",
+          false,
+          false
+        ],
+        [
+          "供应商名称",
+          "UIQA517 分页测试供应商 UIQA517-S-18",
+          "",
+          false,
+          false
+        ],
+        [
+          "采购员",
+          "选择采购员",
+          "",
+          false,
+          false
+        ],
+        [
+          "QC 负责人",
+          "从系统用户选择",
+          "",
+          false,
+          false
+        ],
+        [
+          "币种",
+          "RMB",
+          "",
+          false,
+          false
+        ],
+        [
+          "交货日期",
+          "2026-12-17",
+          "",
+          false,
+          false
+        ],
+        [
+          "来源",
+          "手工采购",
+          "",
+          false,
+          false
+        ],
+        [
+          "付款条款",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "合同备注",
+          "",
+          "",
+          false,
+          false
+        ]
+      ],
+      "options": [],
+      "clear": false
+    },
+    "pick1Shot": "screenshots/purchase-contracts-rel-pick1-390.png",
+    "clearButtons": [],
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/sales/shipments",
+    "id": "关联",
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-D5rDLm6b.js",
+    "time": "2026-12-17T07:32:49.493Z",
+    "initial": {
+      "text": "从出口合同生成出货明细\n出货单号\n出货日期\n计划出运日\n运输方式\n海运\n出口合同选择\n出口合同 A\n输入合同号或客户搜索\n合同 A 出货数量\n出口合同 B（可选）\n需要合并出货时选择第二份合同\n合同 B 出货数量\n物流单证\n起运港\n目的港\n船名航次\n箱号\n订舱号\n单证负责人\n预计付款成本\n出货备注\n取 消\n生成出货明细",
+      "active": "Close",
+      "inputs": [
+        [
+          "出货单号",
+          "",
+          "系统自动生成",
+          false,
+          false
+        ],
+        [
+          "出货日期",
+          "2026-12-17",
+          "",
+          false,
+          false
+        ],
+        [
+          "计划出运日",
+          "2026-12-17",
+          "",
+          false,
+          false
+        ],
+        [
+          "运输方式",
+          "海运",
+          "",
+          false,
+          false
+        ],
+        [
+          "出口合同 A",
+          "输入合同号或客户搜索",
+          "",
+          false,
+          false
+        ],
+        [
+          "合同 A 出货数量",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "出口合同 B（可选）",
+          "需要合并出货时选择第二份合同",
+          "",
+          false,
+          false
+        ],
+        [
+          "合同 B 出货数量",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "起运港",
+          "Ningbo",
+          "",
+          false,
+          false
+        ],
+        [
+          "目的港",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "船名航次",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "箱号",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "订舱号",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "单证负责人",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "预计付款成本",
+          "0.00",
+          "",
+          false,
+          false
+        ],
+        [
+          "出货备注",
+          "",
+          "",
+          false,
+          false
+        ]
+      ],
+      "options": [],
+      "clear": false
+    },
+    "open": {
+      "text": "从出口合同生成出货明细\n出货单号\n出货日期\n计划出运日\n运输方式\n海运\n出口合同选择\n出口合同 A\n输入合同号或客户搜索\n合同 A 出货数量\n出口合同 B（可选）\n需要合并出货时选择第二份合同\n合同 B 出货数量\n物流单证\n起运港\n目的港\n船名航次\n箱号\n订舱号\n单证负责人\n预计付款成本\n出货备注\n取 消\n生成出货明细",
+      "active": "出口合同 A",
+      "inputs": [
+        [
+          "出货单号",
+          "",
+          "系统自动生成",
+          false,
+          false
+        ],
+        [
+          "出货日期",
+          "2026-12-17",
+          "",
+          false,
+          false
+        ],
+        [
+          "计划出运日",
+          "2026-12-17",
+          "",
+          false,
+          false
+        ],
+        [
+          "运输方式",
+          "海运",
+          "",
+          false,
+          false
+        ],
+        [
+          "出口合同 A",
+          "输入合同号或客户搜索",
+          "",
+          false,
+          false
+        ],
+        [
+          "合同 A 出货数量",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "出口合同 B（可选）",
+          "需要合并出货时选择第二份合同",
+          "",
+          false,
+          false
+        ],
+        [
+          "合同 B 出货数量",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "起运港",
+          "Ningbo",
+          "",
+          false,
+          false
+        ],
+        [
+          "目的港",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "船名航次",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "箱号",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "订舱号",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "单证负责人",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "预计付款成本",
+          "0.00",
+          "",
+          false,
+          false
+        ],
+        [
+          "出货备注",
+          "",
+          "",
+          false,
+          false
+        ]
+      ],
+      "options": [
+        [
+          "EC-F8D7RX / QA261112 测试客户\n出运 2026-11-25 USD 512.50",
+          "ant-select-item ant-select-item-option ant-select-item-option-active"
+        ]
+      ],
+      "clear": false
+    },
+    "openShot": "screenshots/sales-shipments-rel-open-1440.png",
+    "pick0": {
+      "text": "从出口合同生成出货明细\n出货单号\n出货日期\n计划出运日\n运输方式\n海运\n出口合同选择\n出口合同 A\nEC-F8D7RX / QA261112 测试客户\nEC-F8D7RX / QA261112 测试客户\n合同 A 出货数量\n出口合同 B（可选）\n需要合并出货时选择第二份合同\n合同 B 出货数量\n物流单证\n起运港\n目的港\n船名航次\n箱号\n订舱号\n单证负责人\n预计付款成本\n出货备注\n取 消\n生成出货明细",
+      "active": "出口合同 A",
+      "inputs": [
+        [
+          "出货单号",
+          "",
+          "系统自动生成",
+          false,
+          false
+        ],
+        [
+          "出货日期",
+          "2026-12-17",
+          "",
+          false,
+          false
+        ],
+        [
+          "计划出运日",
+          "2026-12-17",
+          "",
+          false,
+          false
+        ],
+        [
+          "运输方式",
+          "海运",
+          "",
+          false,
+          false
+        ],
+        [
+          "出口合同 A",
+          "EC-F8D7RX / QA261112 测试客户",
+          "",
+          false,
+          false
+        ],
+        [
+          "合同 A 出货数量",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "出口合同 B（可选）",
+          "需要合并出货时选择第二份合同",
+          "",
+          false,
+          false
+        ],
+        [
+          "合同 B 出货数量",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "起运港",
+          "Ningbo",
+          "",
+          false,
+          false
+        ],
+        [
+          "目的港",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "船名航次",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "箱号",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "订舱号",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "单证负责人",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "预计付款成本",
+          "0.00",
+          "",
+          false,
+          false
+        ],
+        [
+          "出货备注",
+          "",
+          "",
+          false,
+          false
+        ]
+      ],
+      "options": [
+        [
+          "EC-F8D7RX / QA261112 测试客户\n出运 2026-11-25 USD 512.50",
+          "ant-select-item ant-select-item-option ant-select-item-option-active ant-select-item-option-selected"
+        ]
+      ],
+      "clear": true
+    },
+    "pick0Shot": "screenshots/sales-shipments-rel-pick0-1440.png",
+    "clearButtons": [
+      [
+        "shipment-contract-a",
+        "EC-F8D7RX / QA261112 测试客户"
+      ]
+    ],
+    "clear": {
+      "text": "从出口合同生成出货明细\n出货单号\n出货日期\n计划出运日\n运输方式\n海运\n出口合同选择\n出口合同 A\n输入合同号或客户搜索\n合同 A 出货数量\n出口合同 B（可选）\n需要合并出货时选择第二份合同\n合同 B 出货数量\n物流单证\n起运港\n目的港\n船名航次\n箱号\n订舱号\n单证负责人\n预计付款成本\n出货备注\n取 消\n生成出货明细",
+      "active": "出口合同 A",
+      "inputs": [
+        [
+          "出货单号",
+          "",
+          "系统自动生成",
+          false,
+          false
+        ],
+        [
+          "出货日期",
+          "2026-12-17",
+          "",
+          false,
+          false
+        ],
+        [
+          "计划出运日",
+          "2026-12-17",
+          "",
+          false,
+          false
+        ],
+        [
+          "运输方式",
+          "海运",
+          "",
+          false,
+          false
+        ],
+        [
+          "出口合同 A",
+          "输入合同号或客户搜索",
+          "",
+          false,
+          false
+        ],
+        [
+          "合同 A 出货数量",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "出口合同 B（可选）",
+          "需要合并出货时选择第二份合同",
+          "",
+          false,
+          false
+        ],
+        [
+          "合同 B 出货数量",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "起运港",
+          "Ningbo",
+          "",
+          false,
+          false
+        ],
+        [
+          "目的港",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "船名航次",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "箱号",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "订舱号",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "单证负责人",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "预计付款成本",
+          "0.00",
+          "",
+          false,
+          false
+        ],
+        [
+          "出货备注",
+          "",
+          "",
+          false,
+          false
+        ]
+      ],
+      "options": [],
+      "clear": false
+    },
+    "clearShot": "screenshots/sales-shipments-rel-clear-1440.png",
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/sales/shipments",
+    "id": "关联",
+    "view": [
+      1280,
+      720
+    ],
+    "build": "index-D5rDLm6b.js",
+    "time": "2026-12-17T07:32:51.717Z",
+    "initial": {
+      "text": "从出口合同生成出货明细\n出货单号\n出货日期\n计划出运日\n运输方式\n海运\n出口合同选择\n出口合同 A\n输入合同号或客户搜索\n合同 A 出货数量\n出口合同 B（可选）\n需要合并出货时选择第二份合同\n合同 B 出货数量\n物流单证\n起运港\n目的港\n船名航次\n箱号\n订舱号\n单证负责人\n预计付款成本\n出货备注\n取 消\n生成出货明细",
+      "active": "Close",
+      "inputs": [
+        [
+          "出货单号",
+          "",
+          "系统自动生成",
+          false,
+          false
+        ],
+        [
+          "出货日期",
+          "2026-12-17",
+          "",
+          false,
+          false
+        ],
+        [
+          "计划出运日",
+          "2026-12-17",
+          "",
+          false,
+          false
+        ],
+        [
+          "运输方式",
+          "海运",
+          "",
+          false,
+          false
+        ],
+        [
+          "出口合同 A",
+          "输入合同号或客户搜索",
+          "",
+          false,
+          false
+        ],
+        [
+          "合同 A 出货数量",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "出口合同 B（可选）",
+          "需要合并出货时选择第二份合同",
+          "",
+          false,
+          false
+        ],
+        [
+          "合同 B 出货数量",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "起运港",
+          "Ningbo",
+          "",
+          false,
+          false
+        ],
+        [
+          "目的港",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "船名航次",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "箱号",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "订舱号",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "单证负责人",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "预计付款成本",
+          "0.00",
+          "",
+          false,
+          false
+        ],
+        [
+          "出货备注",
+          "",
+          "",
+          false,
+          false
+        ]
+      ],
+      "options": [],
+      "clear": false
+    },
+    "open": {
+      "text": "从出口合同生成出货明细\n出货单号\n出货日期\n计划出运日\n运输方式\n海运\n出口合同选择\n出口合同 A\n输入合同号或客户搜索\n合同 A 出货数量\n出口合同 B（可选）\n需要合并出货时选择第二份合同\n合同 B 出货数量\n物流单证\n起运港\n目的港\n船名航次\n箱号\n订舱号\n单证负责人\n预计付款成本\n出货备注\n取 消\n生成出货明细",
+      "active": "出口合同 A",
+      "inputs": [
+        [
+          "出货单号",
+          "",
+          "系统自动生成",
+          false,
+          false
+        ],
+        [
+          "出货日期",
+          "2026-12-17",
+          "",
+          false,
+          false
+        ],
+        [
+          "计划出运日",
+          "2026-12-17",
+          "",
+          false,
+          false
+        ],
+        [
+          "运输方式",
+          "海运",
+          "",
+          false,
+          false
+        ],
+        [
+          "出口合同 A",
+          "输入合同号或客户搜索",
+          "",
+          false,
+          false
+        ],
+        [
+          "合同 A 出货数量",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "出口合同 B（可选）",
+          "需要合并出货时选择第二份合同",
+          "",
+          false,
+          false
+        ],
+        [
+          "合同 B 出货数量",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "起运港",
+          "Ningbo",
+          "",
+          false,
+          false
+        ],
+        [
+          "目的港",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "船名航次",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "箱号",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "订舱号",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "单证负责人",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "预计付款成本",
+          "0.00",
+          "",
+          false,
+          false
+        ],
+        [
+          "出货备注",
+          "",
+          "",
+          false,
+          false
+        ]
+      ],
+      "options": [
+        [
+          "EC-F8D7RX / QA261112 测试客户\n出运 2026-11-25 USD 512.50",
+          "ant-select-item ant-select-item-option ant-select-item-option-active"
+        ]
+      ],
+      "clear": false
+    },
+    "openShot": "screenshots/sales-shipments-rel-open-1280.png",
+    "pick0": {
+      "text": "从出口合同生成出货明细\n出货单号\n出货日期\n计划出运日\n运输方式\n海运\n出口合同选择\n出口合同 A\nEC-F8D7RX / QA261112 测试客户\nEC-F8D7RX / QA261112 测试客户\n合同 A 出货数量\n出口合同 B（可选）\n需要合并出货时选择第二份合同\n合同 B 出货数量\n物流单证\n起运港\n目的港\n船名航次\n箱号\n订舱号\n单证负责人\n预计付款成本\n出货备注\n取 消\n生成出货明细",
+      "active": "出口合同 A",
+      "inputs": [
+        [
+          "出货单号",
+          "",
+          "系统自动生成",
+          false,
+          false
+        ],
+        [
+          "出货日期",
+          "2026-12-17",
+          "",
+          false,
+          false
+        ],
+        [
+          "计划出运日",
+          "2026-12-17",
+          "",
+          false,
+          false
+        ],
+        [
+          "运输方式",
+          "海运",
+          "",
+          false,
+          false
+        ],
+        [
+          "出口合同 A",
+          "EC-F8D7RX / QA261112 测试客户",
+          "",
+          false,
+          false
+        ],
+        [
+          "合同 A 出货数量",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "出口合同 B（可选）",
+          "需要合并出货时选择第二份合同",
+          "",
+          false,
+          false
+        ],
+        [
+          "合同 B 出货数量",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "起运港",
+          "Ningbo",
+          "",
+          false,
+          false
+        ],
+        [
+          "目的港",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "船名航次",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "箱号",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "订舱号",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "单证负责人",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "预计付款成本",
+          "0.00",
+          "",
+          false,
+          false
+        ],
+        [
+          "出货备注",
+          "",
+          "",
+          false,
+          false
+        ]
+      ],
+      "options": [
+        [
+          "EC-F8D7RX / QA261112 测试客户\n出运 2026-11-25 USD 512.50",
+          "ant-select-item ant-select-item-option ant-select-item-option-active ant-select-item-option-selected"
+        ]
+      ],
+      "clear": true
+    },
+    "pick0Shot": "screenshots/sales-shipments-rel-pick0-1280.png",
+    "clearButtons": [
+      [
+        "shipment-contract-a",
+        "EC-F8D7RX / QA261112 测试客户"
+      ]
+    ],
+    "clear": {
+      "text": "从出口合同生成出货明细\n出货单号\n出货日期\n计划出运日\n运输方式\n海运\n出口合同选择\n出口合同 A\n输入合同号或客户搜索\n合同 A 出货数量\n出口合同 B（可选）\n需要合并出货时选择第二份合同\n合同 B 出货数量\n物流单证\n起运港\n目的港\n船名航次\n箱号\n订舱号\n单证负责人\n预计付款成本\n出货备注\n取 消\n生成出货明细",
+      "active": "出口合同 A",
+      "inputs": [
+        [
+          "出货单号",
+          "",
+          "系统自动生成",
+          false,
+          false
+        ],
+        [
+          "出货日期",
+          "2026-12-17",
+          "",
+          false,
+          false
+        ],
+        [
+          "计划出运日",
+          "2026-12-17",
+          "",
+          false,
+          false
+        ],
+        [
+          "运输方式",
+          "海运",
+          "",
+          false,
+          false
+        ],
+        [
+          "出口合同 A",
+          "输入合同号或客户搜索",
+          "",
+          false,
+          false
+        ],
+        [
+          "合同 A 出货数量",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "出口合同 B（可选）",
+          "需要合并出货时选择第二份合同",
+          "",
+          false,
+          false
+        ],
+        [
+          "合同 B 出货数量",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "起运港",
+          "Ningbo",
+          "",
+          false,
+          false
+        ],
+        [
+          "目的港",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "船名航次",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "箱号",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "订舱号",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "单证负责人",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "预计付款成本",
+          "0.00",
+          "",
+          false,
+          false
+        ],
+        [
+          "出货备注",
+          "",
+          "",
+          false,
+          false
+        ]
+      ],
+      "options": [],
+      "clear": false
+    },
+    "clearShot": "screenshots/sales-shipments-rel-clear-1280.png",
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/sales/shipments",
+    "id": "关联",
+    "view": [
+      390,
+      844
+    ],
+    "build": "index-D5rDLm6b.js",
+    "time": "2026-12-17T07:32:53.559Z",
+    "initial": {
+      "text": "从出口合同生成出货明细\n出货单号\n出货日期\n计划出运日\n运输方式\n海运\n出口合同选择\n出口合同 A\n输入合同号或客户搜索\n合同 A 出货数量\n出口合同 B（可选）\n需要合并出货时选择第二份合同\n合同 B 出货数量\n物流单证\n起运港\n目的港\n船名航次\n箱号\n订舱号\n单证负责人\n预计付款成本\n出货备注\n取 消\n生成出货明细",
+      "active": "Close",
+      "inputs": [
+        [
+          "出货单号",
+          "",
+          "系统自动生成",
+          false,
+          false
+        ],
+        [
+          "出货日期",
+          "2026-12-17",
+          "",
+          false,
+          false
+        ],
+        [
+          "计划出运日",
+          "2026-12-17",
+          "",
+          false,
+          false
+        ],
+        [
+          "运输方式",
+          "海运",
+          "",
+          false,
+          false
+        ],
+        [
+          "出口合同 A",
+          "输入合同号或客户搜索",
+          "",
+          false,
+          false
+        ],
+        [
+          "合同 A 出货数量",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "出口合同 B（可选）",
+          "需要合并出货时选择第二份合同",
+          "",
+          false,
+          false
+        ],
+        [
+          "合同 B 出货数量",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "起运港",
+          "Ningbo",
+          "",
+          false,
+          false
+        ],
+        [
+          "目的港",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "船名航次",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "箱号",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "订舱号",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "单证负责人",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "预计付款成本",
+          "0.00",
+          "",
+          false,
+          false
+        ],
+        [
+          "出货备注",
+          "",
+          "",
+          false,
+          false
+        ]
+      ],
+      "options": [],
+      "clear": false
+    },
+    "open": {
+      "text": "从出口合同生成出货明细\n出货单号\n出货日期\n计划出运日\n运输方式\n海运\n出口合同选择\n出口合同 A\n输入合同号或客户搜索\n合同 A 出货数量\n出口合同 B（可选）\n需要合并出货时选择第二份合同\n合同 B 出货数量\n物流单证\n起运港\n目的港\n船名航次\n箱号\n订舱号\n单证负责人\n预计付款成本\n出货备注\n取 消\n生成出货明细",
+      "active": "出口合同 A",
+      "inputs": [
+        [
+          "出货单号",
+          "",
+          "系统自动生成",
+          false,
+          false
+        ],
+        [
+          "出货日期",
+          "2026-12-17",
+          "",
+          false,
+          false
+        ],
+        [
+          "计划出运日",
+          "2026-12-17",
+          "",
+          false,
+          false
+        ],
+        [
+          "运输方式",
+          "海运",
+          "",
+          false,
+          false
+        ],
+        [
+          "出口合同 A",
+          "输入合同号或客户搜索",
+          "",
+          false,
+          false
+        ],
+        [
+          "合同 A 出货数量",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "出口合同 B（可选）",
+          "需要合并出货时选择第二份合同",
+          "",
+          false,
+          false
+        ],
+        [
+          "合同 B 出货数量",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "起运港",
+          "Ningbo",
+          "",
+          false,
+          false
+        ],
+        [
+          "目的港",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "船名航次",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "箱号",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "订舱号",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "单证负责人",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "预计付款成本",
+          "0.00",
+          "",
+          false,
+          false
+        ],
+        [
+          "出货备注",
+          "",
+          "",
+          false,
+          false
+        ]
+      ],
+      "options": [
+        [
+          "EC-F8D7RX / QA261112 测试客户\n出运 2026-11-25 USD 512.50",
+          "ant-select-item ant-select-item-option ant-select-item-option-active"
+        ]
+      ],
+      "clear": false
+    },
+    "openShot": "screenshots/sales-shipments-rel-open-390.png",
+    "pick0": {
+      "text": "从出口合同生成出货明细\n出货单号\n出货日期\n计划出运日\n运输方式\n海运\n出口合同选择\n出口合同 A\nEC-F8D7RX / QA261112 测试客户\nEC-F8D7RX / QA261112 测试客户\n合同 A 出货数量\n出口合同 B（可选）\n需要合并出货时选择第二份合同\n合同 B 出货数量\n物流单证\n起运港\n目的港\n船名航次\n箱号\n订舱号\n单证负责人\n预计付款成本\n出货备注\n取 消\n生成出货明细",
+      "active": "出口合同 A",
+      "inputs": [
+        [
+          "出货单号",
+          "",
+          "系统自动生成",
+          false,
+          false
+        ],
+        [
+          "出货日期",
+          "2026-12-17",
+          "",
+          false,
+          false
+        ],
+        [
+          "计划出运日",
+          "2026-12-17",
+          "",
+          false,
+          false
+        ],
+        [
+          "运输方式",
+          "海运",
+          "",
+          false,
+          false
+        ],
+        [
+          "出口合同 A",
+          "EC-F8D7RX / QA261112 测试客户",
+          "",
+          false,
+          false
+        ],
+        [
+          "合同 A 出货数量",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "出口合同 B（可选）",
+          "需要合并出货时选择第二份合同",
+          "",
+          false,
+          false
+        ],
+        [
+          "合同 B 出货数量",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "起运港",
+          "Ningbo",
+          "",
+          false,
+          false
+        ],
+        [
+          "目的港",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "船名航次",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "箱号",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "订舱号",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "单证负责人",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "预计付款成本",
+          "0.00",
+          "",
+          false,
+          false
+        ],
+        [
+          "出货备注",
+          "",
+          "",
+          false,
+          false
+        ]
+      ],
+      "options": [
+        [
+          "EC-F8D7RX / QA261112 测试客户\n出运 2026-11-25 USD 512.50",
+          "ant-select-item ant-select-item-option ant-select-item-option-active ant-select-item-option-selected"
+        ]
+      ],
+      "clear": true
+    },
+    "pick0Shot": "screenshots/sales-shipments-rel-pick0-390.png",
+    "clearButtons": [
+      [
+        "shipment-contract-a",
+        "EC-F8D7RX / QA261112 测试客户"
+      ]
+    ],
+    "clear": {
+      "text": "从出口合同生成出货明细\n出货单号\n出货日期\n计划出运日\n运输方式\n海运\n出口合同选择\n出口合同 A\n输入合同号或客户搜索\n合同 A 出货数量\n出口合同 B（可选）\n需要合并出货时选择第二份合同\n合同 B 出货数量\n物流单证\n起运港\n目的港\n船名航次\n箱号\n订舱号\n单证负责人\n预计付款成本\n出货备注\n取 消\n生成出货明细",
+      "active": "出口合同 A",
+      "inputs": [
+        [
+          "出货单号",
+          "",
+          "系统自动生成",
+          false,
+          false
+        ],
+        [
+          "出货日期",
+          "2026-12-17",
+          "",
+          false,
+          false
+        ],
+        [
+          "计划出运日",
+          "2026-12-17",
+          "",
+          false,
+          false
+        ],
+        [
+          "运输方式",
+          "海运",
+          "",
+          false,
+          false
+        ],
+        [
+          "出口合同 A",
+          "输入合同号或客户搜索",
+          "",
+          false,
+          false
+        ],
+        [
+          "合同 A 出货数量",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "出口合同 B（可选）",
+          "需要合并出货时选择第二份合同",
+          "",
+          false,
+          false
+        ],
+        [
+          "合同 B 出货数量",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "起运港",
+          "Ningbo",
+          "",
+          false,
+          false
+        ],
+        [
+          "目的港",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "船名航次",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "箱号",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "订舱号",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "单证负责人",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "预计付款成本",
+          "0.00",
+          "",
+          false,
+          false
+        ],
+        [
+          "出货备注",
+          "",
+          "",
+          false,
+          false
+        ]
+      ],
+      "options": [],
+      "clear": false
+    },
+    "clearShot": "screenshots/sales-shipments-rel-clear-390.png",
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/finance/settlement",
+    "id": "关联",
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-D5rDLm6b.js",
+    "time": "2026-12-17T07:32:55.388Z",
+    "initial": {
+      "text": "单票结算锁定\n结算单号\n出运单号\n搜索出运单号或客户\n结算日期\n备注\n取消\n锁定结算",
+      "active": "Close",
+      "inputs": [
+        [
+          "结算单号",
+          "",
+          "保存后自动生成",
+          false,
+          false
+        ],
+        [
+          "出运单号",
+          "搜索出运单号或客户",
+          "",
+          false,
+          false
+        ],
+        [
+          "结算日期",
+          "2026-12-17",
+          "",
+          true,
+          false
+        ],
+        [
+          "结算备注",
+          "",
+          "",
+          false,
+          false
+        ]
+      ],
+      "options": [],
+      "clear": false
+    },
+    "open": {
+      "text": "单票结算锁定\n结算单号\n出运单号\n搜索出运单号或客户\n结算日期\n备注\n取消\n锁定结算",
+      "active": "出运单号",
+      "inputs": [
+        [
+          "结算单号",
+          "",
+          "保存后自动生成",
+          false,
+          false
+        ],
+        [
+          "出运单号",
+          "搜索出运单号或客户",
+          "",
+          false,
+          false
+        ],
+        [
+          "结算日期",
+          "2026-12-17",
+          "",
+          true,
+          false
+        ],
+        [
+          "结算备注",
+          "",
+          "",
+          false,
+          false
+        ]
+      ],
+      "options": [
+        [
+          "SP-DAEPEG / QA261112 测试客户\n2026-11-12",
+          "ant-select-item ant-select-item-option ant-select-item-option-active"
+        ]
+      ],
+      "clear": false
+    },
+    "openShot": "screenshots/finance-settlement-rel-open-1440.png",
+    "pick0": {
+      "text": "单票结算锁定\n结算单号\n出运单号\nSP-DAEPEG / QA261112 测试客户\nSP-DAEPEG / QA261112 测试客户\n结算日期\n备注\n取消\n锁定结算",
+      "active": "出运单号",
+      "inputs": [
+        [
+          "结算单号",
+          "",
+          "保存后自动生成",
+          false,
+          false
+        ],
+        [
+          "出运单号",
+          "SP-DAEPEG / QA261112 测试客户",
+          "",
+          false,
+          false
+        ],
+        [
+          "结算日期",
+          "2026-12-17",
+          "",
+          true,
+          false
+        ],
+        [
+          "结算备注",
+          "",
+          "",
+          false,
+          false
+        ]
+      ],
+      "options": [
+        [
+          "SP-DAEPEG / QA261112 测试客户\n2026-11-12",
+          "ant-select-item ant-select-item-option ant-select-item-option-active ant-select-item-option-selected"
+        ]
+      ],
+      "clear": true
+    },
+    "pick0Shot": "screenshots/finance-settlement-rel-pick0-1440.png",
+    "clearButtons": [
+      [
+        "_r_f_",
+        "SP-DAEPEG / QA261112 测试客户"
+      ]
+    ],
+    "clear": {
+      "text": "单票结算锁定\n结算单号\n出运单号\n搜索出运单号或客户\n结算日期\n备注\n取消\n锁定结算",
+      "active": "出运单号",
+      "inputs": [
+        [
+          "结算单号",
+          "",
+          "保存后自动生成",
+          false,
+          false
+        ],
+        [
+          "出运单号",
+          "搜索出运单号或客户",
+          "",
+          false,
+          false
+        ],
+        [
+          "结算日期",
+          "2026-12-17",
+          "",
+          true,
+          false
+        ],
+        [
+          "结算备注",
+          "",
+          "",
+          false,
+          false
+        ]
+      ],
+      "options": [],
+      "clear": false
+    },
+    "clearShot": "screenshots/finance-settlement-rel-clear-1440.png",
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/finance/settlement",
+    "id": "关联",
+    "view": [
+      1280,
+      720
+    ],
+    "build": "index-D5rDLm6b.js",
+    "time": "2026-12-17T07:32:57.451Z",
+    "initial": {
+      "text": "单票结算锁定\n结算单号\n出运单号\n搜索出运单号或客户\n结算日期\n备注\n取消\n锁定结算",
+      "active": "Close",
+      "inputs": [
+        [
+          "结算单号",
+          "",
+          "保存后自动生成",
+          false,
+          false
+        ],
+        [
+          "出运单号",
+          "搜索出运单号或客户",
+          "",
+          false,
+          false
+        ],
+        [
+          "结算日期",
+          "2026-12-17",
+          "",
+          true,
+          false
+        ],
+        [
+          "结算备注",
+          "",
+          "",
+          false,
+          false
+        ]
+      ],
+      "options": [],
+      "clear": false
+    },
+    "open": {
+      "text": "单票结算锁定\n结算单号\n出运单号\n搜索出运单号或客户\n结算日期\n备注\n取消\n锁定结算",
+      "active": "出运单号",
+      "inputs": [
+        [
+          "结算单号",
+          "",
+          "保存后自动生成",
+          false,
+          false
+        ],
+        [
+          "出运单号",
+          "搜索出运单号或客户",
+          "",
+          false,
+          false
+        ],
+        [
+          "结算日期",
+          "2026-12-17",
+          "",
+          true,
+          false
+        ],
+        [
+          "结算备注",
+          "",
+          "",
+          false,
+          false
+        ]
+      ],
+      "options": [
+        [
+          "SP-DAEPEG / QA261112 测试客户\n2026-11-12",
+          "ant-select-item ant-select-item-option ant-select-item-option-active"
+        ]
+      ],
+      "clear": false
+    },
+    "openShot": "screenshots/finance-settlement-rel-open-1280.png",
+    "pick0": {
+      "text": "单票结算锁定\n结算单号\n出运单号\nSP-DAEPEG / QA261112 测试客户\nSP-DAEPEG / QA261112 测试客户\n结算日期\n备注\n取消\n锁定结算",
+      "active": "出运单号",
+      "inputs": [
+        [
+          "结算单号",
+          "",
+          "保存后自动生成",
+          false,
+          false
+        ],
+        [
+          "出运单号",
+          "SP-DAEPEG / QA261112 测试客户",
+          "",
+          false,
+          false
+        ],
+        [
+          "结算日期",
+          "2026-12-17",
+          "",
+          true,
+          false
+        ],
+        [
+          "结算备注",
+          "",
+          "",
+          false,
+          false
+        ]
+      ],
+      "options": [
+        [
+          "SP-DAEPEG / QA261112 测试客户\n2026-11-12",
+          "ant-select-item ant-select-item-option ant-select-item-option-active ant-select-item-option-selected"
+        ]
+      ],
+      "clear": true
+    },
+    "pick0Shot": "screenshots/finance-settlement-rel-pick0-1280.png",
+    "clearButtons": [
+      [
+        "_r_h_",
+        "SP-DAEPEG / QA261112 测试客户"
+      ]
+    ],
+    "clear": {
+      "text": "单票结算锁定\n结算单号\n出运单号\n搜索出运单号或客户\n结算日期\n备注\n取消\n锁定结算",
+      "active": "出运单号",
+      "inputs": [
+        [
+          "结算单号",
+          "",
+          "保存后自动生成",
+          false,
+          false
+        ],
+        [
+          "出运单号",
+          "搜索出运单号或客户",
+          "",
+          false,
+          false
+        ],
+        [
+          "结算日期",
+          "2026-12-17",
+          "",
+          true,
+          false
+        ],
+        [
+          "结算备注",
+          "",
+          "",
+          false,
+          false
+        ]
+      ],
+      "options": [],
+      "clear": false
+    },
+    "clearShot": "screenshots/finance-settlement-rel-clear-1280.png",
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/finance/settlement",
+    "id": "关联",
+    "view": [
+      390,
+      844
+    ],
+    "build": "index-D5rDLm6b.js",
+    "time": "2026-12-17T07:32:59.285Z",
+    "initial": {
+      "text": "单票结算锁定\n结算单号\n出运单号\n搜索出运单号或客户\n结算日期\n备注\n取消\n锁定结算",
+      "active": "Close",
+      "inputs": [
+        [
+          "结算单号",
+          "",
+          "保存后自动生成",
+          false,
+          false
+        ],
+        [
+          "出运单号",
+          "搜索出运单号或客户",
+          "",
+          false,
+          false
+        ],
+        [
+          "结算日期",
+          "2026-12-17",
+          "",
+          true,
+          false
+        ],
+        [
+          "结算备注",
+          "",
+          "",
+          false,
+          false
+        ]
+      ],
+      "options": [],
+      "clear": false
+    },
+    "open": {
+      "text": "单票结算锁定\n结算单号\n出运单号\n搜索出运单号或客户\n结算日期\n备注\n取消\n锁定结算",
+      "active": "出运单号",
+      "inputs": [
+        [
+          "结算单号",
+          "",
+          "保存后自动生成",
+          false,
+          false
+        ],
+        [
+          "出运单号",
+          "搜索出运单号或客户",
+          "",
+          false,
+          false
+        ],
+        [
+          "结算日期",
+          "2026-12-17",
+          "",
+          true,
+          false
+        ],
+        [
+          "结算备注",
+          "",
+          "",
+          false,
+          false
+        ]
+      ],
+      "options": [
+        [
+          "SP-DAEPEG / QA261112 测试客户\n2026-11-12",
+          "ant-select-item ant-select-item-option ant-select-item-option-active"
+        ]
+      ],
+      "clear": false
+    },
+    "openShot": "screenshots/finance-settlement-rel-open-390.png",
+    "pick0": {
+      "text": "单票结算锁定\n结算单号\n出运单号\nSP-DAEPEG / QA261112 测试客户\nSP-DAEPEG / QA261112 测试客户\n结算日期\n备注\n取消\n锁定结算",
+      "active": "出运单号",
+      "inputs": [
+        [
+          "结算单号",
+          "",
+          "保存后自动生成",
+          false,
+          false
+        ],
+        [
+          "出运单号",
+          "SP-DAEPEG / QA261112 测试客户",
+          "",
+          false,
+          false
+        ],
+        [
+          "结算日期",
+          "2026-12-17",
+          "",
+          true,
+          false
+        ],
+        [
+          "结算备注",
+          "",
+          "",
+          false,
+          false
+        ]
+      ],
+      "options": [
+        [
+          "SP-DAEPEG / QA261112 测试客户\n2026-11-12",
+          "ant-select-item ant-select-item-option ant-select-item-option-active ant-select-item-option-selected"
+        ]
+      ],
+      "clear": true
+    },
+    "pick0Shot": "screenshots/finance-settlement-rel-pick0-390.png",
+    "clearButtons": [
+      [
+        "_r_h_",
+        "SP-DAEPEG / QA261112 测试客户"
+      ]
+    ],
+    "clear": {
+      "text": "单票结算锁定\n结算单号\n出运单号\n搜索出运单号或客户\n结算日期\n备注\n取消\n锁定结算",
+      "active": "出运单号",
+      "inputs": [
+        [
+          "结算单号",
+          "",
+          "保存后自动生成",
+          false,
+          false
+        ],
+        [
+          "出运单号",
+          "搜索出运单号或客户",
+          "",
+          false,
+          false
+        ],
+        [
+          "结算日期",
+          "2026-12-17",
+          "",
+          true,
+          false
+        ],
+        [
+          "结算备注",
+          "",
+          "",
+          false,
+          false
+        ]
+      ],
+      "options": [],
+      "clear": false
+    },
+    "clearShot": "screenshots/finance-settlement-rel-clear-390.png",
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/finance/reimbursements",
+    "id": "关联",
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-D5rDLm6b.js",
+    "time": "2026-12-17T07:33:01.088Z",
+    "initial": {
+      "text": "新增报销单\n报销单号\n申请人工号\n申请人姓名\n部门\n分类\n差旅\n币种\n金额\n事由\n审批人\n选择审批人\n登记报销单",
+      "active": "Close",
+      "inputs": [
+        [
+          "报销单号",
+          "",
+          "",
+          true,
+          false
+        ],
+        [
+          "申请人工号",
+          "",
+          "",
+          true,
+          false
+        ],
+        [
+          "申请人姓名",
+          "",
+          "",
+          true,
+          false
+        ],
+        [
+          "部门",
+          "",
+          "",
+          true,
+          false
+        ],
+        [
+          "分类",
+          "差旅",
+          "",
+          false,
+          false
+        ],
+        [
+          "币种",
+          "CNY",
+          "",
+          true,
+          false
+        ],
+        [
+          "金额",
+          "",
+          "",
+          true,
+          false
+        ],
+        [
+          "事由",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "审批人",
+          "选择审批人",
+          "",
+          false,
+          false
+        ]
+      ],
+      "options": [],
+      "clear": false
+    },
+    "open": {
+      "text": "新增报销单\n报销单号\n申请人工号\n申请人姓名\n部门\n分类\n差旅\n币种\n金额\n事由\n审批人\n选择审批人\n登记报销单",
+      "active": "审批人",
+      "inputs": [
+        [
+          "报销单号",
+          "",
+          "",
+          true,
+          false
+        ],
+        [
+          "申请人工号",
+          "",
+          "",
+          true,
+          false
+        ],
+        [
+          "申请人姓名",
+          "",
+          "",
+          true,
+          false
+        ],
+        [
+          "部门",
+          "",
+          "",
+          true,
+          false
+        ],
+        [
+          "分类",
+          "差旅",
+          "",
+          false,
+          false
+        ],
+        [
+          "币种",
+          "CNY",
+          "",
+          true,
+          false
+        ],
+        [
+          "金额",
+          "",
+          "",
+          true,
+          false
+        ],
+        [
+          "事由",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "审批人",
+          "选择审批人",
+          "",
+          false,
+          false
+        ]
+      ],
+      "options": [
+        [
+          "演示财务 / 财务部",
+          "ant-select-item ant-select-item-option ant-select-item-option-active"
+        ],
+        [
+          "演示财务主管 / 财务部",
+          "ant-select-item ant-select-item-option"
+        ]
+      ],
+      "clear": false
+    },
+    "openShot": "screenshots/finance-reimbursements-rel-open-1440.png",
+    "pick0": {
+      "text": "新增报销单\n报销单号\n申请人工号\n申请人姓名\n部门\n分类\n差旅\n币种\n金额\n事由\n审批人\n演示财务 / 财务部\n演示财务 / 财务部\n登记报销单",
+      "active": "审批人",
+      "inputs": [
+        [
+          "报销单号",
+          "",
+          "",
+          true,
+          false
+        ],
+        [
+          "申请人工号",
+          "",
+          "",
+          true,
+          false
+        ],
+        [
+          "申请人姓名",
+          "",
+          "",
+          true,
+          false
+        ],
+        [
+          "部门",
+          "",
+          "",
+          true,
+          false
+        ],
+        [
+          "分类",
+          "差旅",
+          "",
+          false,
+          false
+        ],
+        [
+          "币种",
+          "CNY",
+          "",
+          true,
+          false
+        ],
+        [
+          "金额",
+          "",
+          "",
+          true,
+          false
+        ],
+        [
+          "事由",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "审批人",
+          "演示财务 / 财务部",
+          "",
+          false,
+          false
+        ]
+      ],
+      "options": [
+        [
+          "演示财务 / 财务部",
+          "ant-select-item ant-select-item-option ant-select-item-option-active ant-select-item-option-selected"
+        ],
+        [
+          "演示财务主管 / 财务部",
+          "ant-select-item ant-select-item-option"
+        ]
+      ],
+      "clear": false
+    },
+    "pick0Shot": "screenshots/finance-reimbursements-rel-pick0-1440.png",
+    "pick1": {
+      "text": "新增报销单\n报销单号\n申请人工号\n申请人姓名\n部门\n分类\n差旅\n币种\n金额\n事由\n审批人\n演示财务主管 / 财务部\n演示财务主管 / 财务部\n登记报销单",
+      "active": "审批人",
+      "inputs": [
+        [
+          "报销单号",
+          "",
+          "",
+          true,
+          false
+        ],
+        [
+          "申请人工号",
+          "",
+          "",
+          true,
+          false
+        ],
+        [
+          "申请人姓名",
+          "",
+          "",
+          true,
+          false
+        ],
+        [
+          "部门",
+          "",
+          "",
+          true,
+          false
+        ],
+        [
+          "分类",
+          "差旅",
+          "",
+          false,
+          false
+        ],
+        [
+          "币种",
+          "CNY",
+          "",
+          true,
+          false
+        ],
+        [
+          "金额",
+          "",
+          "",
+          true,
+          false
+        ],
+        [
+          "事由",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "审批人",
+          "演示财务主管 / 财务部",
+          "",
+          false,
+          false
+        ]
+      ],
+      "options": [
+        [
+          "演示财务 / 财务部",
+          "ant-select-item ant-select-item-option"
+        ],
+        [
+          "演示财务主管 / 财务部",
+          "ant-select-item ant-select-item-option ant-select-item-option-active ant-select-item-option-selected"
+        ]
+      ],
+      "clear": false
+    },
+    "pick1Shot": "screenshots/finance-reimbursements-rel-pick1-1440.png",
+    "clearButtons": [],
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/finance/reimbursements",
+    "id": "关联",
+    "view": [
+      1280,
+      720
+    ],
+    "build": "index-D5rDLm6b.js",
+    "time": "2026-12-17T07:33:03.068Z",
+    "initial": {
+      "text": "新增报销单\n报销单号\n申请人工号\n申请人姓名\n部门\n分类\n差旅\n币种\n金额\n事由\n审批人\n选择审批人\n登记报销单",
+      "active": "Close",
+      "inputs": [
+        [
+          "报销单号",
+          "",
+          "",
+          true,
+          false
+        ],
+        [
+          "申请人工号",
+          "",
+          "",
+          true,
+          false
+        ],
+        [
+          "申请人姓名",
+          "",
+          "",
+          true,
+          false
+        ],
+        [
+          "部门",
+          "",
+          "",
+          true,
+          false
+        ],
+        [
+          "分类",
+          "差旅",
+          "",
+          false,
+          false
+        ],
+        [
+          "币种",
+          "CNY",
+          "",
+          true,
+          false
+        ],
+        [
+          "金额",
+          "",
+          "",
+          true,
+          false
+        ],
+        [
+          "事由",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "审批人",
+          "选择审批人",
+          "",
+          false,
+          false
+        ]
+      ],
+      "options": [],
+      "clear": false
+    },
+    "open": {
+      "text": "新增报销单\n报销单号\n申请人工号\n申请人姓名\n部门\n分类\n差旅\n币种\n金额\n事由\n审批人\n选择审批人\n登记报销单",
+      "active": "审批人",
+      "inputs": [
+        [
+          "报销单号",
+          "",
+          "",
+          true,
+          false
+        ],
+        [
+          "申请人工号",
+          "",
+          "",
+          true,
+          false
+        ],
+        [
+          "申请人姓名",
+          "",
+          "",
+          true,
+          false
+        ],
+        [
+          "部门",
+          "",
+          "",
+          true,
+          false
+        ],
+        [
+          "分类",
+          "差旅",
+          "",
+          false,
+          false
+        ],
+        [
+          "币种",
+          "CNY",
+          "",
+          true,
+          false
+        ],
+        [
+          "金额",
+          "",
+          "",
+          true,
+          false
+        ],
+        [
+          "事由",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "审批人",
+          "选择审批人",
+          "",
+          false,
+          false
+        ]
+      ],
+      "options": [
+        [
+          "演示财务 / 财务部",
+          "ant-select-item ant-select-item-option ant-select-item-option-active"
+        ],
+        [
+          "演示财务主管 / 财务部",
+          "ant-select-item ant-select-item-option"
+        ]
+      ],
+      "clear": false
+    },
+    "openShot": "screenshots/finance-reimbursements-rel-open-1280.png",
+    "pick0": {
+      "text": "新增报销单\n报销单号\n申请人工号\n申请人姓名\n部门\n分类\n差旅\n币种\n金额\n事由\n审批人\n演示财务 / 财务部\n演示财务 / 财务部\n登记报销单",
+      "active": "审批人",
+      "inputs": [
+        [
+          "报销单号",
+          "",
+          "",
+          true,
+          false
+        ],
+        [
+          "申请人工号",
+          "",
+          "",
+          true,
+          false
+        ],
+        [
+          "申请人姓名",
+          "",
+          "",
+          true,
+          false
+        ],
+        [
+          "部门",
+          "",
+          "",
+          true,
+          false
+        ],
+        [
+          "分类",
+          "差旅",
+          "",
+          false,
+          false
+        ],
+        [
+          "币种",
+          "CNY",
+          "",
+          true,
+          false
+        ],
+        [
+          "金额",
+          "",
+          "",
+          true,
+          false
+        ],
+        [
+          "事由",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "审批人",
+          "演示财务 / 财务部",
+          "",
+          false,
+          false
+        ]
+      ],
+      "options": [
+        [
+          "演示财务 / 财务部",
+          "ant-select-item ant-select-item-option ant-select-item-option-active ant-select-item-option-selected"
+        ],
+        [
+          "演示财务主管 / 财务部",
+          "ant-select-item ant-select-item-option"
+        ]
+      ],
+      "clear": false
+    },
+    "pick0Shot": "screenshots/finance-reimbursements-rel-pick0-1280.png",
+    "pick1": {
+      "text": "新增报销单\n报销单号\n申请人工号\n申请人姓名\n部门\n分类\n差旅\n币种\n金额\n事由\n审批人\n演示财务主管 / 财务部\n演示财务主管 / 财务部\n登记报销单",
+      "active": "审批人",
+      "inputs": [
+        [
+          "报销单号",
+          "",
+          "",
+          true,
+          false
+        ],
+        [
+          "申请人工号",
+          "",
+          "",
+          true,
+          false
+        ],
+        [
+          "申请人姓名",
+          "",
+          "",
+          true,
+          false
+        ],
+        [
+          "部门",
+          "",
+          "",
+          true,
+          false
+        ],
+        [
+          "分类",
+          "差旅",
+          "",
+          false,
+          false
+        ],
+        [
+          "币种",
+          "CNY",
+          "",
+          true,
+          false
+        ],
+        [
+          "金额",
+          "",
+          "",
+          true,
+          false
+        ],
+        [
+          "事由",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "审批人",
+          "演示财务主管 / 财务部",
+          "",
+          false,
+          false
+        ]
+      ],
+      "options": [
+        [
+          "演示财务 / 财务部",
+          "ant-select-item ant-select-item-option"
+        ],
+        [
+          "演示财务主管 / 财务部",
+          "ant-select-item ant-select-item-option ant-select-item-option-active ant-select-item-option-selected"
+        ]
+      ],
+      "clear": false
+    },
+    "pick1Shot": "screenshots/finance-reimbursements-rel-pick1-1280.png",
+    "clearButtons": [],
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/finance/reimbursements",
+    "id": "关联",
+    "view": [
+      390,
+      844
+    ],
+    "build": "index-D5rDLm6b.js",
+    "time": "2026-12-17T07:33:05.230Z",
+    "initial": {
+      "text": "新增报销单\n报销单号\n申请人工号\n申请人姓名\n部门\n分类\n差旅\n币种\n金额\n事由\n审批人\n选择审批人\n登记报销单",
+      "active": "Close",
+      "inputs": [
+        [
+          "报销单号",
+          "",
+          "",
+          true,
+          false
+        ],
+        [
+          "申请人工号",
+          "",
+          "",
+          true,
+          false
+        ],
+        [
+          "申请人姓名",
+          "",
+          "",
+          true,
+          false
+        ],
+        [
+          "部门",
+          "",
+          "",
+          true,
+          false
+        ],
+        [
+          "分类",
+          "差旅",
+          "",
+          false,
+          false
+        ],
+        [
+          "币种",
+          "CNY",
+          "",
+          true,
+          false
+        ],
+        [
+          "金额",
+          "",
+          "",
+          true,
+          false
+        ],
+        [
+          "事由",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "审批人",
+          "选择审批人",
+          "",
+          false,
+          false
+        ]
+      ],
+      "options": [],
+      "clear": false
+    },
+    "open": {
+      "text": "新增报销单\n报销单号\n申请人工号\n申请人姓名\n部门\n分类\n差旅\n币种\n金额\n事由\n审批人\n选择审批人\n登记报销单",
+      "active": "审批人",
+      "inputs": [
+        [
+          "报销单号",
+          "",
+          "",
+          true,
+          false
+        ],
+        [
+          "申请人工号",
+          "",
+          "",
+          true,
+          false
+        ],
+        [
+          "申请人姓名",
+          "",
+          "",
+          true,
+          false
+        ],
+        [
+          "部门",
+          "",
+          "",
+          true,
+          false
+        ],
+        [
+          "分类",
+          "差旅",
+          "",
+          false,
+          false
+        ],
+        [
+          "币种",
+          "CNY",
+          "",
+          true,
+          false
+        ],
+        [
+          "金额",
+          "",
+          "",
+          true,
+          false
+        ],
+        [
+          "事由",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "审批人",
+          "选择审批人",
+          "",
+          false,
+          false
+        ]
+      ],
+      "options": [
+        [
+          "演示财务 / 财务部",
+          "ant-select-item ant-select-item-option ant-select-item-option-active"
+        ],
+        [
+          "演示财务主管 / 财务部",
+          "ant-select-item ant-select-item-option"
+        ]
+      ],
+      "clear": false
+    },
+    "openShot": "screenshots/finance-reimbursements-rel-open-390.png",
+    "pick0": {
+      "text": "新增报销单\n报销单号\n申请人工号\n申请人姓名\n部门\n分类\n差旅\n币种\n金额\n事由\n审批人\n演示财务 / 财务部\n演示财务 / 财务部\n登记报销单",
+      "active": "审批人",
+      "inputs": [
+        [
+          "报销单号",
+          "",
+          "",
+          true,
+          false
+        ],
+        [
+          "申请人工号",
+          "",
+          "",
+          true,
+          false
+        ],
+        [
+          "申请人姓名",
+          "",
+          "",
+          true,
+          false
+        ],
+        [
+          "部门",
+          "",
+          "",
+          true,
+          false
+        ],
+        [
+          "分类",
+          "差旅",
+          "",
+          false,
+          false
+        ],
+        [
+          "币种",
+          "CNY",
+          "",
+          true,
+          false
+        ],
+        [
+          "金额",
+          "",
+          "",
+          true,
+          false
+        ],
+        [
+          "事由",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "审批人",
+          "演示财务 / 财务部",
+          "",
+          false,
+          false
+        ]
+      ],
+      "options": [
+        [
+          "演示财务 / 财务部",
+          "ant-select-item ant-select-item-option ant-select-item-option-active ant-select-item-option-selected"
+        ],
+        [
+          "演示财务主管 / 财务部",
+          "ant-select-item ant-select-item-option"
+        ]
+      ],
+      "clear": false
+    },
+    "pick0Shot": "screenshots/finance-reimbursements-rel-pick0-390.png",
+    "pick1": {
+      "text": "新增报销单\n报销单号\n申请人工号\n申请人姓名\n部门\n分类\n差旅\n币种\n金额\n事由\n审批人\n演示财务主管 / 财务部\n演示财务主管 / 财务部\n登记报销单",
+      "active": "审批人",
+      "inputs": [
+        [
+          "报销单号",
+          "",
+          "",
+          true,
+          false
+        ],
+        [
+          "申请人工号",
+          "",
+          "",
+          true,
+          false
+        ],
+        [
+          "申请人姓名",
+          "",
+          "",
+          true,
+          false
+        ],
+        [
+          "部门",
+          "",
+          "",
+          true,
+          false
+        ],
+        [
+          "分类",
+          "差旅",
+          "",
+          false,
+          false
+        ],
+        [
+          "币种",
+          "CNY",
+          "",
+          true,
+          false
+        ],
+        [
+          "金额",
+          "",
+          "",
+          true,
+          false
+        ],
+        [
+          "事由",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "审批人",
+          "演示财务主管 / 财务部",
+          "",
+          false,
+          false
+        ]
+      ],
+      "options": [
+        [
+          "演示财务 / 财务部",
+          "ant-select-item ant-select-item-option"
+        ],
+        [
+          "演示财务主管 / 财务部",
+          "ant-select-item ant-select-item-option ant-select-item-option-active ant-select-item-option-selected"
+        ]
+      ],
+      "clear": false
+    },
+    "pick1Shot": "screenshots/finance-reimbursements-rel-pick1-390.png",
+    "clearButtons": [],
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/warehouse/inbound-orders",
+    "id": "关联",
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-D5rDLm6b.js",
+    "time": "2026-12-17T07:33:07.175Z",
+    "initial": {
+      "text": "入库单生成和审批\n入库登记\n从入库计划生成\n采购订单号\nPC-HR36RU\n入库单\n入库模式\n正式入库\n入库日期\n仓库\nQA261112 测试仓库\n库位\n经办人\n生成入库单\n提交和审批\n提交审批\n审批人\n演示业务主管 / demo / 业务部\n审批日期\n审批入库",
+      "active": "Close",
+      "inputs": [
+        [
+          "采购订单号",
+          "PC-HR36RU",
+          "",
+          false,
+          false
+        ],
+        [
+          "入库单",
+          "",
+          "系统自动生成",
+          false,
+          false
+        ],
+        [
+          "入库模式",
+          "正式入库",
+          "",
+          false,
+          false
+        ],
+        [
+          "入库日期",
+          "2026-11-12",
+          "",
+          true,
+          false
+        ],
+        [
+          "仓库",
+          "QA261112 测试仓库",
+          "",
+          false,
+          false
+        ],
+        [
+          "库位",
+          "QA261112-A01",
+          "填写实际库位名称，例如 A-01",
+          true,
+          false
+        ],
+        [
+          "经办人",
+          "QA261112 测试经办",
+          "",
+          true,
+          false
+        ],
+        [
+          "审批人",
+          "演示业务主管 / demo / 业务部",
+          "",
+          false,
+          true
+        ],
+        [
+          "审批日期",
+          "2026-11-12",
+          "",
+          true,
+          false
+        ]
+      ],
+      "options": [],
+      "clear": false
+    },
+    "open": {
+      "text": "入库单生成和审批\n入库登记\n从入库计划生成\n采购订单号\nPC-HR36RU\n入库单\n入库模式\n正式入库\n入库日期\n仓库\nQA261112 测试仓库\n库位\n经办人\n生成入库单\n提交和审批\n提交审批\n审批人\n演示业务主管 / demo / 业务部\n审批日期\n审批入库",
+      "active": "采购订单号",
+      "inputs": [
+        [
+          "采购订单号",
+          "PC-HR36RU",
+          "",
+          false,
+          false
+        ],
+        [
+          "入库单",
+          "",
+          "系统自动生成",
+          false,
+          false
+        ],
+        [
+          "入库模式",
+          "正式入库",
+          "",
+          false,
+          false
+        ],
+        [
+          "入库日期",
+          "2026-11-12",
+          "",
+          true,
+          false
+        ],
+        [
+          "仓库",
+          "QA261112 测试仓库",
+          "",
+          false,
+          false
+        ],
+        [
+          "库位",
+          "QA261112-A01",
+          "填写实际库位名称，例如 A-01",
+          true,
+          false
+        ],
+        [
+          "经办人",
+          "QA261112 测试经办",
+          "",
+          true,
+          false
+        ],
+        [
+          "审批人",
+          "演示业务主管 / demo / 业务部",
+          "",
+          false,
+          true
+        ],
+        [
+          "审批日期",
+          "2026-11-12",
+          "",
+          true,
+          false
+        ]
+      ],
+      "options": [
+        [
+          "PC-HR36RU\nQA261112 测试供应商 · 入库计划 IP-PC-HR36RU · 已关闭",
+          "ant-select-item ant-select-item-option ant-select-item-option-disabled ant-select-item-option-selected"
+        ]
+      ],
+      "clear": true
+    },
+    "openShot": "screenshots/warehouse-inbound-orders-rel-open-1440.png",
+    "clearButtons": [
+      [
+        "inbound-order-plan-id",
+        "PC-HR36RU"
+      ],
+      [
+        "inbound-order-warehouse-name",
+        "QA261112 测试仓库"
+      ]
+    ],
+    "clear": {
+      "text": "入库单生成和审批\n入库登记\n从入库计划生成\n采购订单号\n输入采购订单号或供应商\n入库单\n入库模式\n正式入库\n入库日期\n仓库\nQA261112 测试仓库\n库位\n经办人\n生成入库单\n提交和审批\n提交审批\n审批人\n演示业务主管 / demo / 业务部\n审批日期\n审批入库",
+      "active": "采购订单号",
+      "inputs": [
+        [
+          "采购订单号",
+          "输入采购订单号或供应商",
+          "",
+          false,
+          false
+        ],
+        [
+          "入库单",
+          "",
+          "系统自动生成",
+          false,
+          false
+        ],
+        [
+          "入库模式",
+          "正式入库",
+          "",
+          false,
+          false
+        ],
+        [
+          "入库日期",
+          "2026-11-12",
+          "",
+          true,
+          false
+        ],
+        [
+          "仓库",
+          "QA261112 测试仓库",
+          "",
+          false,
+          false
+        ],
+        [
+          "库位",
+          "QA261112-A01",
+          "填写实际库位名称，例如 A-01",
+          true,
+          false
+        ],
+        [
+          "经办人",
+          "QA261112 测试经办",
+          "",
+          true,
+          false
+        ],
+        [
+          "审批人",
+          "演示业务主管 / demo / 业务部",
+          "",
+          false,
+          true
+        ],
+        [
+          "审批日期",
+          "2026-11-12",
+          "",
+          true,
+          false
+        ]
+      ],
+      "options": [
+        [
+          "PC-HR36RU\nQA261112 测试供应商 · 入库计划 IP-PC-HR36RU · 已关闭",
+          "ant-select-item ant-select-item-option ant-select-item-option-disabled"
+        ]
+      ],
+      "clear": false
+    },
+    "clearShot": "screenshots/warehouse-inbound-orders-rel-clear-1440.png",
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/warehouse/inbound-orders",
+    "id": "关联",
+    "view": [
+      1280,
+      720
+    ],
+    "build": "index-D5rDLm6b.js",
+    "time": "2026-12-17T07:33:08.791Z",
+    "initial": {
+      "text": "入库单生成和审批\n入库登记\n从入库计划生成\n采购订单号\nPC-HR36RU\n入库单\n入库模式\n正式入库\n入库日期\n仓库\nQA261112 测试仓库\n库位\n经办人\n生成入库单\n提交和审批\n提交审批\n审批人\n演示业务主管 / demo / 业务部\n审批日期\n审批入库",
+      "active": "Close",
+      "inputs": [
+        [
+          "采购订单号",
+          "PC-HR36RU",
+          "",
+          false,
+          false
+        ],
+        [
+          "入库单",
+          "",
+          "系统自动生成",
+          false,
+          false
+        ],
+        [
+          "入库模式",
+          "正式入库",
+          "",
+          false,
+          false
+        ],
+        [
+          "入库日期",
+          "2026-11-12",
+          "",
+          true,
+          false
+        ],
+        [
+          "仓库",
+          "QA261112 测试仓库",
+          "",
+          false,
+          false
+        ],
+        [
+          "库位",
+          "QA261112-A01",
+          "填写实际库位名称，例如 A-01",
+          true,
+          false
+        ],
+        [
+          "经办人",
+          "QA261112 测试经办",
+          "",
+          true,
+          false
+        ],
+        [
+          "审批人",
+          "演示业务主管 / demo / 业务部",
+          "",
+          false,
+          true
+        ],
+        [
+          "审批日期",
+          "2026-11-12",
+          "",
+          true,
+          false
+        ]
+      ],
+      "options": [],
+      "clear": false
+    },
+    "open": {
+      "text": "入库单生成和审批\n入库登记\n从入库计划生成\n采购订单号\nPC-HR36RU\n入库单\n入库模式\n正式入库\n入库日期\n仓库\nQA261112 测试仓库\n库位\n经办人\n生成入库单\n提交和审批\n提交审批\n审批人\n演示业务主管 / demo / 业务部\n审批日期\n审批入库",
+      "active": "采购订单号",
+      "inputs": [
+        [
+          "采购订单号",
+          "PC-HR36RU",
+          "",
+          false,
+          false
+        ],
+        [
+          "入库单",
+          "",
+          "系统自动生成",
+          false,
+          false
+        ],
+        [
+          "入库模式",
+          "正式入库",
+          "",
+          false,
+          false
+        ],
+        [
+          "入库日期",
+          "2026-11-12",
+          "",
+          true,
+          false
+        ],
+        [
+          "仓库",
+          "QA261112 测试仓库",
+          "",
+          false,
+          false
+        ],
+        [
+          "库位",
+          "QA261112-A01",
+          "填写实际库位名称，例如 A-01",
+          true,
+          false
+        ],
+        [
+          "经办人",
+          "QA261112 测试经办",
+          "",
+          true,
+          false
+        ],
+        [
+          "审批人",
+          "演示业务主管 / demo / 业务部",
+          "",
+          false,
+          true
+        ],
+        [
+          "审批日期",
+          "2026-11-12",
+          "",
+          true,
+          false
+        ]
+      ],
+      "options": [
+        [
+          "PC-HR36RU\nQA261112 测试供应商 · 入库计划 IP-PC-HR36RU · 已关闭",
+          "ant-select-item ant-select-item-option ant-select-item-option-disabled ant-select-item-option-selected"
+        ]
+      ],
+      "clear": true
+    },
+    "openShot": "screenshots/warehouse-inbound-orders-rel-open-1280.png",
+    "clearButtons": [
+      [
+        "inbound-order-plan-id",
+        "PC-HR36RU"
+      ],
+      [
+        "inbound-order-warehouse-name",
+        "QA261112 测试仓库"
+      ]
+    ],
+    "clear": {
+      "text": "入库单生成和审批\n入库登记\n从入库计划生成\n采购订单号\n输入采购订单号或供应商\n入库单\n入库模式\n正式入库\n入库日期\n仓库\nQA261112 测试仓库\n库位\n经办人\n生成入库单\n提交和审批\n提交审批\n审批人\n演示业务主管 / demo / 业务部\n审批日期\n审批入库",
+      "active": "采购订单号",
+      "inputs": [
+        [
+          "采购订单号",
+          "输入采购订单号或供应商",
+          "",
+          false,
+          false
+        ],
+        [
+          "入库单",
+          "",
+          "系统自动生成",
+          false,
+          false
+        ],
+        [
+          "入库模式",
+          "正式入库",
+          "",
+          false,
+          false
+        ],
+        [
+          "入库日期",
+          "2026-11-12",
+          "",
+          true,
+          false
+        ],
+        [
+          "仓库",
+          "QA261112 测试仓库",
+          "",
+          false,
+          false
+        ],
+        [
+          "库位",
+          "QA261112-A01",
+          "填写实际库位名称，例如 A-01",
+          true,
+          false
+        ],
+        [
+          "经办人",
+          "QA261112 测试经办",
+          "",
+          true,
+          false
+        ],
+        [
+          "审批人",
+          "演示业务主管 / demo / 业务部",
+          "",
+          false,
+          true
+        ],
+        [
+          "审批日期",
+          "2026-11-12",
+          "",
+          true,
+          false
+        ]
+      ],
+      "options": [
+        [
+          "PC-HR36RU\nQA261112 测试供应商 · 入库计划 IP-PC-HR36RU · 已关闭",
+          "ant-select-item ant-select-item-option ant-select-item-option-disabled"
+        ]
+      ],
+      "clear": false
+    },
+    "clearShot": "screenshots/warehouse-inbound-orders-rel-clear-1280.png",
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/warehouse/inbound-orders",
+    "id": "关联",
+    "view": [
+      390,
+      844
+    ],
+    "build": "index-D5rDLm6b.js",
+    "time": "2026-12-17T07:33:10.319Z",
+    "initial": {
+      "text": "入库单生成和审批\n入库登记\n从入库计划生成\n采购订单号\nPC-HR36RU\n入库单\n入库模式\n正式入库\n入库日期\n仓库\nQA261112 测试仓库\n库位\n经办人\n生成入库单\n提交和审批\n提交审批\n审批人\n演示业务主管 / demo / 业务部\n审批日期\n审批入库",
+      "active": "Close",
+      "inputs": [
+        [
+          "采购订单号",
+          "PC-HR36RU",
+          "",
+          false,
+          false
+        ],
+        [
+          "入库单",
+          "",
+          "系统自动生成",
+          false,
+          false
+        ],
+        [
+          "入库模式",
+          "正式入库",
+          "",
+          false,
+          false
+        ],
+        [
+          "入库日期",
+          "2026-11-12",
+          "",
+          true,
+          false
+        ],
+        [
+          "仓库",
+          "QA261112 测试仓库",
+          "",
+          false,
+          false
+        ],
+        [
+          "库位",
+          "QA261112-A01",
+          "填写实际库位名称，例如 A-01",
+          true,
+          false
+        ],
+        [
+          "经办人",
+          "QA261112 测试经办",
+          "",
+          true,
+          false
+        ],
+        [
+          "审批人",
+          "演示业务主管 / demo / 业务部",
+          "",
+          false,
+          true
+        ],
+        [
+          "审批日期",
+          "2026-11-12",
+          "",
+          true,
+          false
+        ]
+      ],
+      "options": [],
+      "clear": false
+    },
+    "open": {
+      "text": "入库单生成和审批\n入库登记\n从入库计划生成\n采购订单号\nPC-HR36RU\n入库单\n入库模式\n正式入库\n入库日期\n仓库\nQA261112 测试仓库\n库位\n经办人\n生成入库单\n提交和审批\n提交审批\n审批人\n演示业务主管 / demo / 业务部\n审批日期\n审批入库",
+      "active": "采购订单号",
+      "inputs": [
+        [
+          "采购订单号",
+          "PC-HR36RU",
+          "",
+          false,
+          false
+        ],
+        [
+          "入库单",
+          "",
+          "系统自动生成",
+          false,
+          false
+        ],
+        [
+          "入库模式",
+          "正式入库",
+          "",
+          false,
+          false
+        ],
+        [
+          "入库日期",
+          "2026-11-12",
+          "",
+          true,
+          false
+        ],
+        [
+          "仓库",
+          "QA261112 测试仓库",
+          "",
+          false,
+          false
+        ],
+        [
+          "库位",
+          "QA261112-A01",
+          "填写实际库位名称，例如 A-01",
+          true,
+          false
+        ],
+        [
+          "经办人",
+          "QA261112 测试经办",
+          "",
+          true,
+          false
+        ],
+        [
+          "审批人",
+          "演示业务主管 / demo / 业务部",
+          "",
+          false,
+          true
+        ],
+        [
+          "审批日期",
+          "2026-11-12",
+          "",
+          true,
+          false
+        ]
+      ],
+      "options": [
+        [
+          "PC-HR36RU\nQA261112 测试供应商 · 入库计划 IP-PC-HR36RU · 已关闭",
+          "ant-select-item ant-select-item-option ant-select-item-option-disabled ant-select-item-option-selected"
+        ]
+      ],
+      "clear": true
+    },
+    "openShot": "screenshots/warehouse-inbound-orders-rel-open-390.png",
+    "clearButtons": [
+      [
+        "inbound-order-plan-id",
+        "PC-HR36RU"
+      ],
+      [
+        "inbound-order-warehouse-name",
+        "QA261112 测试仓库"
+      ]
+    ],
+    "clear": {
+      "text": "入库单生成和审批\n入库登记\n从入库计划生成\n采购订单号\n输入采购订单号或供应商\n入库单\n入库模式\n正式入库\n入库日期\n仓库\nQA261112 测试仓库\n库位\n经办人\n生成入库单\n提交和审批\n提交审批\n审批人\n演示业务主管 / demo / 业务部\n审批日期\n审批入库",
+      "active": "采购订单号",
+      "inputs": [
+        [
+          "采购订单号",
+          "输入采购订单号或供应商",
+          "",
+          false,
+          false
+        ],
+        [
+          "入库单",
+          "",
+          "系统自动生成",
+          false,
+          false
+        ],
+        [
+          "入库模式",
+          "正式入库",
+          "",
+          false,
+          false
+        ],
+        [
+          "入库日期",
+          "2026-11-12",
+          "",
+          true,
+          false
+        ],
+        [
+          "仓库",
+          "QA261112 测试仓库",
+          "",
+          false,
+          false
+        ],
+        [
+          "库位",
+          "QA261112-A01",
+          "填写实际库位名称，例如 A-01",
+          true,
+          false
+        ],
+        [
+          "经办人",
+          "QA261112 测试经办",
+          "",
+          true,
+          false
+        ],
+        [
+          "审批人",
+          "演示业务主管 / demo / 业务部",
+          "",
+          false,
+          true
+        ],
+        [
+          "审批日期",
+          "2026-11-12",
+          "",
+          true,
+          false
+        ]
+      ],
+      "options": [
+        [
+          "PC-HR36RU\nQA261112 测试供应商 · 入库计划 IP-PC-HR36RU · 已关闭",
+          "ant-select-item ant-select-item-option ant-select-item-option-disabled"
+        ]
+      ],
+      "clear": false
+    },
+    "clearShot": "screenshots/warehouse-inbound-orders-rel-clear-390.png",
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/organization/users",
+    "id": "关联",
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-D5rDLm6b.js",
+    "time": "2026-12-17T07:33:12.041Z",
+    "initial": {
+      "text": "新增用户\n头像\n短发眼镜\n用户名\n姓名\n部门\nQA261112 测试部门\n角色\nQC 专员\n业务主管\n仓库专员\n财务\n超级管理员\n采购专员\n账号启用\n系统会自动生成初始密码，创建成功后只展示一次。\n取消\n创建用户",
+      "active": "Close",
+      "inputs": [
+        [
+          "用户名",
+          "",
+          "用于登录，如 sales.chen",
+          false,
+          false
+        ],
+        [
+          "姓名",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "部门",
+          "QA261112 测试部门",
+          "",
+          false,
+          false
+        ],
+        [
+          "账号启用",
+          "on",
+          "",
+          false,
+          false
+        ]
+      ],
+      "options": [],
+      "clear": false
+    },
+    "open": {
+      "text": "新增用户\n头像\n短发眼镜\n用户名\n姓名\n部门\nQA261112 测试部门\n角色\nQC 专员\n业务主管\n仓库专员\n财务\n超级管理员\n采购专员\n账号启用\n系统会自动生成初始密码，创建成功后只展示一次。\n取消\n创建用户",
+      "active": "",
+      "inputs": [
+        [
+          "用户名",
+          "",
+          "用于登录，如 sales.chen",
+          false,
+          false
+        ],
+        [
+          "姓名",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "部门",
+          "QA261112 测试部门",
+          "",
+          false,
+          false
+        ],
+        [
+          "账号启用",
+          "on",
+          "",
+          false,
+          false
+        ]
+      ],
+      "options": [
+        [
+          "QA261112 测试部门",
+          "ant-select-item ant-select-item-option ant-select-item-option-active ant-select-item-option-selected"
+        ],
+        [
+          "管理部",
+          "ant-select-item ant-select-item-option"
+        ],
+        [
+          "业务部",
+          "ant-select-item ant-select-item-option"
+        ],
+        [
+          "采购部",
+          "ant-select-item ant-select-item-option"
+        ],
+        [
+          "财务部",
+          "ant-select-item ant-select-item-option"
+        ],
+        [
+          "仓储部",
+          "ant-select-item ant-select-item-option"
+        ],
+        [
+          "品质部",
+          "ant-select-item ant-select-item-option"
+        ]
+      ],
+      "clear": false
+    },
+    "openShot": "screenshots/organization-users-rel-open-1440.png",
+    "pick0": {
+      "text": "新增用户\n头像\n短发眼镜\n用户名\n姓名\n部门\n管理部\n管理部\n角色\nQC 专员\n业务主管\n仓库专员\n财务\n超级管理员\n采购专员\n账号启用\n系统会自动生成初始密码，创建成功后只展示一次。\n取消\n创建用户",
+      "active": "",
+      "inputs": [
+        [
+          "用户名",
+          "",
+          "用于登录，如 sales.chen",
+          false,
+          false
+        ],
+        [
+          "姓名",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "部门",
+          "管理部",
+          "",
+          false,
+          false
+        ],
+        [
+          "账号启用",
+          "on",
+          "",
+          false,
+          false
+        ]
+      ],
+      "options": [
+        [
+          "QA261112 测试部门",
+          "ant-select-item ant-select-item-option"
+        ],
+        [
+          "管理部",
+          "ant-select-item ant-select-item-option ant-select-item-option-active ant-select-item-option-selected"
+        ],
+        [
+          "业务部",
+          "ant-select-item ant-select-item-option"
+        ],
+        [
+          "采购部",
+          "ant-select-item ant-select-item-option"
+        ],
+        [
+          "财务部",
+          "ant-select-item ant-select-item-option"
+        ],
+        [
+          "仓储部",
+          "ant-select-item ant-select-item-option"
+        ],
+        [
+          "品质部",
+          "ant-select-item ant-select-item-option"
+        ]
+      ],
+      "clear": false
+    },
+    "pick0Shot": "screenshots/organization-users-rel-pick0-1440.png",
+    "pick1": {
+      "text": "新增用户\n头像\n短发眼镜\n用户名\n姓名\n部门\n业务部\n业务部\n角色\nQC 专员\n业务主管\n仓库专员\n财务\n超级管理员\n采购专员\n账号启用\n系统会自动生成初始密码，创建成功后只展示一次。\n取消\n创建用户",
+      "active": "",
+      "inputs": [
+        [
+          "用户名",
+          "",
+          "用于登录，如 sales.chen",
+          false,
+          false
+        ],
+        [
+          "姓名",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "部门",
+          "业务部",
+          "",
+          false,
+          false
+        ],
+        [
+          "账号启用",
+          "on",
+          "",
+          false,
+          false
+        ]
+      ],
+      "options": [
+        [
+          "QA261112 测试部门",
+          "ant-select-item ant-select-item-option"
+        ],
+        [
+          "管理部",
+          "ant-select-item ant-select-item-option"
+        ],
+        [
+          "业务部",
+          "ant-select-item ant-select-item-option ant-select-item-option-active ant-select-item-option-selected"
+        ],
+        [
+          "采购部",
+          "ant-select-item ant-select-item-option"
+        ],
+        [
+          "财务部",
+          "ant-select-item ant-select-item-option"
+        ],
+        [
+          "仓储部",
+          "ant-select-item ant-select-item-option"
+        ],
+        [
+          "品质部",
+          "ant-select-item ant-select-item-option"
+        ]
+      ],
+      "clear": false
+    },
+    "pick1Shot": "screenshots/organization-users-rel-pick1-1440.png",
+    "clearButtons": [],
+    "avatar": {
+      "text": "\n编辑公司信息\n当前抬头\n新裴贸易\n暂无英文名称或单证抬头\n电话\n-\n邮箱\n-\n开户行\n-\n银行账号\n-\n用户管理\n部门与角色\n演示 QC 专员\nqc · 品质部\n启用\n演示仓库专员\nwarehouse · 仓储部\n启用\n演示财务主管\nfinance_manager · 财务部\n启用\n演示财务\nfinance · 财务部\n启用\n演示采购专员\npurchase · 采购部\n启用\n演示业务主管\ndemo · 业务部\n启用\n系统管理员\nadmin · 管理部\n启用\n\nqc\n\n演示 QC 专员\n启用中\n部门\n品质部\n角色\nQC 专员\n密码\n******\n创建时间\n2026-11-11 08:35\n编辑资料\n编辑所属角色权限\n重置密码\n删除用户\n新增用户\n头像\n短发眼镜\n人物头像\n表情\n自定义上传\n科技类\n短发眼镜\n圆框顾问\n侧分工程师\n产品经理\n络腮开发\n棒球帽\n衬衫专员\n耳机支持\n系统顾问\n技术主管\n运营支持\n审核专员\n客服顾问\n质检工程师\n商务类\n业务专员\n采购专员\n单证专员\n跟单客服\n财务审核\n仓库主管\n经理角色\n管理员\n用户名\n姓名\n部门\n业务部\n角色\nQC 专员\n业务主管\n仓库专员\n财务\n超级管理员\n采购专员\n账号启用\n系统会自动生成初始密码，创建成功后只展示一次。\n取消\n创建用户",
+      "files": 0,
+      "images": []
+    },
+    "avatarShot": "screenshots/avatar-choices-1440.png",
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/organization/users",
+    "id": "关联",
+    "view": [
+      1280,
+      720
+    ],
+    "build": "index-D5rDLm6b.js",
+    "time": "2026-12-17T07:39:02.421Z",
+    "initial": {
+      "text": "新增用户\n头像\n短发眼镜\n用户名\n姓名\n部门\nQA261112 测试部门\n角色\nQC 专员\n业务主管\n仓库专员\n财务\n超级管理员\n采购专员\n账号启用\n系统会自动生成初始密码，创建成功后只展示一次。\n取消\n创建用户",
+      "active": "Close",
+      "inputs": [
+        [
+          "用户名",
+          "",
+          "用于登录，如 sales.chen",
+          false,
+          false
+        ],
+        [
+          "姓名",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "部门",
+          "QA261112 测试部门",
+          "",
+          false,
+          false
+        ],
+        [
+          "账号启用",
+          "on",
+          "",
+          false,
+          false
+        ]
+      ],
+      "options": [],
+      "clear": false
+    },
+    "open": {
+      "text": "新增用户\n头像\n短发眼镜\n用户名\n姓名\n部门\nQA261112 测试部门\n角色\nQC 专员\n业务主管\n仓库专员\n财务\n超级管理员\n采购专员\n账号启用\n系统会自动生成初始密码，创建成功后只展示一次。\n取消\n创建用户",
+      "active": "",
+      "inputs": [
+        [
+          "用户名",
+          "",
+          "用于登录，如 sales.chen",
+          false,
+          false
+        ],
+        [
+          "姓名",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "部门",
+          "QA261112 测试部门",
+          "",
+          false,
+          false
+        ],
+        [
+          "账号启用",
+          "on",
+          "",
+          false,
+          false
+        ]
+      ],
+      "options": [
+        [
+          "QA261112 测试部门",
+          "ant-select-item ant-select-item-option ant-select-item-option-active ant-select-item-option-selected"
+        ],
+        [
+          "管理部",
+          "ant-select-item ant-select-item-option"
+        ],
+        [
+          "业务部",
+          "ant-select-item ant-select-item-option"
+        ],
+        [
+          "采购部",
+          "ant-select-item ant-select-item-option"
+        ],
+        [
+          "财务部",
+          "ant-select-item ant-select-item-option"
+        ],
+        [
+          "仓储部",
+          "ant-select-item ant-select-item-option"
+        ],
+        [
+          "品质部",
+          "ant-select-item ant-select-item-option"
+        ]
+      ],
+      "clear": false
+    },
+    "openShot": "screenshots/organization-users-rel-open-1280.png",
+    "pick0": {
+      "text": "新增用户\n头像\n短发眼镜\n用户名\n姓名\n部门\n管理部\n管理部\n角色\nQC 专员\n业务主管\n仓库专员\n财务\n超级管理员\n采购专员\n账号启用\n系统会自动生成初始密码，创建成功后只展示一次。\n取消\n创建用户",
+      "active": "",
+      "inputs": [
+        [
+          "用户名",
+          "",
+          "用于登录，如 sales.chen",
+          false,
+          false
+        ],
+        [
+          "姓名",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "部门",
+          "管理部",
+          "",
+          false,
+          false
+        ],
+        [
+          "账号启用",
+          "on",
+          "",
+          false,
+          false
+        ]
+      ],
+      "options": [
+        [
+          "QA261112 测试部门",
+          "ant-select-item ant-select-item-option"
+        ],
+        [
+          "管理部",
+          "ant-select-item ant-select-item-option ant-select-item-option-active ant-select-item-option-selected"
+        ],
+        [
+          "业务部",
+          "ant-select-item ant-select-item-option"
+        ],
+        [
+          "采购部",
+          "ant-select-item ant-select-item-option"
+        ],
+        [
+          "财务部",
+          "ant-select-item ant-select-item-option"
+        ],
+        [
+          "仓储部",
+          "ant-select-item ant-select-item-option"
+        ],
+        [
+          "品质部",
+          "ant-select-item ant-select-item-option"
+        ]
+      ],
+      "clear": false
+    },
+    "pick0Shot": "screenshots/organization-users-rel-pick0-1280.png",
+    "pick1": {
+      "text": "新增用户\n头像\n短发眼镜\n用户名\n姓名\n部门\n业务部\n业务部\n角色\nQC 专员\n业务主管\n仓库专员\n财务\n超级管理员\n采购专员\n账号启用\n系统会自动生成初始密码，创建成功后只展示一次。\n取消\n创建用户",
+      "active": "",
+      "inputs": [
+        [
+          "用户名",
+          "",
+          "用于登录，如 sales.chen",
+          false,
+          false
+        ],
+        [
+          "姓名",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "部门",
+          "业务部",
+          "",
+          false,
+          false
+        ],
+        [
+          "账号启用",
+          "on",
+          "",
+          false,
+          false
+        ]
+      ],
+      "options": [
+        [
+          "QA261112 测试部门",
+          "ant-select-item ant-select-item-option"
+        ],
+        [
+          "管理部",
+          "ant-select-item ant-select-item-option"
+        ],
+        [
+          "业务部",
+          "ant-select-item ant-select-item-option ant-select-item-option-active ant-select-item-option-selected"
+        ],
+        [
+          "采购部",
+          "ant-select-item ant-select-item-option"
+        ],
+        [
+          "财务部",
+          "ant-select-item ant-select-item-option"
+        ],
+        [
+          "仓储部",
+          "ant-select-item ant-select-item-option"
+        ],
+        [
+          "品质部",
+          "ant-select-item ant-select-item-option"
+        ]
+      ],
+      "clear": false
+    },
+    "pick1Shot": "screenshots/organization-users-rel-pick1-1280.png",
+    "clearButtons": [],
+    "avatar": {
+      "text": "c · 品质部\n启用\n演示仓库专员\nwarehouse · 仓储部\n启用\n演示财务主管\nfinance_manager · 财务部\n启用\n演示财务\nfinance · 财务部\n启用\n演示采购专员\npurchase · 采购部\n启用\n演示业务主管\ndemo · 业务部\n启用\n系统管理员\nadmin · 管理部\n启用\n\nqc\n\n演示 QC 专员\n启用中\n部门\n品质部\n角色\nQC 专员\n密码\n******\n创建时间\n2026-11-11 08:35\n编辑资料\n编辑所属角色权限\n重置密码\n删除用户\n新增用户\n头像\n短发眼镜\n人物头像\n表情\n自定义上传\n科技类\n短发眼镜\n圆框顾问\n侧分工程师\n产品经理\n络腮开发\n棒球帽\n衬衫专员\n耳机支持\n系统顾问\n技术主管\n运营支持\n审核专员\n客服顾问\n质检工程师\n商务类\n业务专员\n采购专员\n单证专员\n跟单客服\n财务审核\n仓库主管\n经理角色\n管理员\n用户名\n姓名\n部门\n业务部\n角色\nQC 专员\n业务主管\n仓库专员\n财务\n超级管理员\n采购专员\n账号启用\n系统会自动生成初始密码，创建成功后只展示一次。\n取消\n创建用户\ndept-admin\ndept-sales\ndept-purchase\nQA261112 测试部门\n管理部\n业务部\n采购部\n财务部\n仓储部\n品质部",
+      "files": 0,
+      "images": []
+    },
+    "avatarShot": "screenshots/avatar-choices-1280.png",
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/organization/users",
+    "id": "关联",
+    "view": [
+      390,
+      844
+    ],
+    "build": "index-D5rDLm6b.js",
+    "time": "2026-12-17T07:33:17.522Z",
+    "initial": {
+      "text": "新增用户\n头像\n短发眼镜\n用户名\n姓名\n部门\nQA261112 测试部门\n角色\nQC 专员\n业务主管\n仓库专员\n财务\n超级管理员\n采购专员\n账号启用\n系统会自动生成初始密码，创建成功后只展示一次。\n取消\n创建用户",
+      "active": "Close",
+      "inputs": [
+        [
+          "用户名",
+          "",
+          "用于登录，如 sales.chen",
+          false,
+          false
+        ],
+        [
+          "姓名",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "部门",
+          "QA261112 测试部门",
+          "",
+          false,
+          false
+        ],
+        [
+          "账号启用",
+          "on",
+          "",
+          false,
+          false
+        ]
+      ],
+      "options": [],
+      "clear": false
+    },
+    "open": {
+      "text": "新增用户\n头像\n短发眼镜\n用户名\n姓名\n部门\nQA261112 测试部门\n角色\nQC 专员\n业务主管\n仓库专员\n财务\n超级管理员\n采购专员\n账号启用\n系统会自动生成初始密码，创建成功后只展示一次。\n取消\n创建用户",
+      "active": "",
+      "inputs": [
+        [
+          "用户名",
+          "",
+          "用于登录，如 sales.chen",
+          false,
+          false
+        ],
+        [
+          "姓名",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "部门",
+          "QA261112 测试部门",
+          "",
+          false,
+          false
+        ],
+        [
+          "账号启用",
+          "on",
+          "",
+          false,
+          false
+        ]
+      ],
+      "options": [
+        [
+          "QA261112 测试部门",
+          "ant-select-item ant-select-item-option ant-select-item-option-active ant-select-item-option-selected"
+        ],
+        [
+          "管理部",
+          "ant-select-item ant-select-item-option"
+        ],
+        [
+          "业务部",
+          "ant-select-item ant-select-item-option"
+        ],
+        [
+          "采购部",
+          "ant-select-item ant-select-item-option"
+        ],
+        [
+          "财务部",
+          "ant-select-item ant-select-item-option"
+        ],
+        [
+          "仓储部",
+          "ant-select-item ant-select-item-option"
+        ],
+        [
+          "品质部",
+          "ant-select-item ant-select-item-option"
+        ]
+      ],
+      "clear": false
+    },
+    "openShot": "screenshots/organization-users-rel-open-390.png",
+    "pick0": {
+      "text": "新增用户\n头像\n短发眼镜\n用户名\n姓名\n部门\n管理部\n管理部\n角色\nQC 专员\n业务主管\n仓库专员\n财务\n超级管理员\n采购专员\n账号启用\n系统会自动生成初始密码，创建成功后只展示一次。\n取消\n创建用户",
+      "active": "",
+      "inputs": [
+        [
+          "用户名",
+          "",
+          "用于登录，如 sales.chen",
+          false,
+          false
+        ],
+        [
+          "姓名",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "部门",
+          "管理部",
+          "",
+          false,
+          false
+        ],
+        [
+          "账号启用",
+          "on",
+          "",
+          false,
+          false
+        ]
+      ],
+      "options": [
+        [
+          "QA261112 测试部门",
+          "ant-select-item ant-select-item-option"
+        ],
+        [
+          "管理部",
+          "ant-select-item ant-select-item-option ant-select-item-option-active ant-select-item-option-selected"
+        ],
+        [
+          "业务部",
+          "ant-select-item ant-select-item-option"
+        ],
+        [
+          "采购部",
+          "ant-select-item ant-select-item-option"
+        ],
+        [
+          "财务部",
+          "ant-select-item ant-select-item-option"
+        ],
+        [
+          "仓储部",
+          "ant-select-item ant-select-item-option"
+        ],
+        [
+          "品质部",
+          "ant-select-item ant-select-item-option"
+        ]
+      ],
+      "clear": false
+    },
+    "pick0Shot": "screenshots/organization-users-rel-pick0-390.png",
+    "pick1": {
+      "text": "新增用户\n头像\n短发眼镜\n用户名\n姓名\n部门\n业务部\n业务部\n角色\nQC 专员\n业务主管\n仓库专员\n财务\n超级管理员\n采购专员\n账号启用\n系统会自动生成初始密码，创建成功后只展示一次。\n取消\n创建用户",
+      "active": "",
+      "inputs": [
+        [
+          "用户名",
+          "",
+          "用于登录，如 sales.chen",
+          false,
+          false
+        ],
+        [
+          "姓名",
+          "",
+          "",
+          false,
+          false
+        ],
+        [
+          "部门",
+          "业务部",
+          "",
+          false,
+          false
+        ],
+        [
+          "账号启用",
+          "on",
+          "",
+          false,
+          false
+        ]
+      ],
+      "options": [
+        [
+          "QA261112 测试部门",
+          "ant-select-item ant-select-item-option"
+        ],
+        [
+          "管理部",
+          "ant-select-item ant-select-item-option"
+        ],
+        [
+          "业务部",
+          "ant-select-item ant-select-item-option ant-select-item-option-active ant-select-item-option-selected"
+        ],
+        [
+          "采购部",
+          "ant-select-item ant-select-item-option"
+        ],
+        [
+          "财务部",
+          "ant-select-item ant-select-item-option"
+        ],
+        [
+          "仓储部",
+          "ant-select-item ant-select-item-option"
+        ],
+        [
+          "品质部",
+          "ant-select-item ant-select-item-option"
+        ]
+      ],
+      "clear": false
+    },
+    "pick1Shot": "screenshots/organization-users-rel-pick1-390.png",
+    "clearButtons": [],
+    "avatar": {
+      "text": "\n编辑公司信息\n当前抬头\n新裴贸易\n暂无英文名称或单证抬头\n电话\n-\n邮箱\n-\n开户行\n-\n银行账号\n-\n用户管理\n部门与角色\n演示 QC 专员\nqc · 品质部\n启用\n演示仓库专员\nwarehouse · 仓储部\n启用\n演示财务主管\nfinance_manager · 财务部\n启用\n演示财务\nfinance · 财务部\n启用\n演示采购专员\npurchase · 采购部\n启用\n演示业务主管\ndemo · 业务部\n启用\n系统管理员\nadmin · 管理部\n启用\n\nqc\n\n演示 QC 专员\n启用中\n部门\n品质部\n角色\nQC 专员\n密码\n******\n创建时间\n2026-11-11 08:35\n编辑资料\n编辑所属角色权限\n重置密码\n删除用户\n新增用户\n头像\n短发眼镜\n人物头像\n表情\n自定义上传\n科技类\n短发眼镜\n圆框顾问\n侧分工程师\n产品经理\n络腮开发\n棒球帽\n衬衫专员\n耳机支持\n系统顾问\n技术主管\n运营支持\n审核专员\n客服顾问\n质检工程师\n商务类\n业务专员\n采购专员\n单证专员\n跟单客服\n财务审核\n仓库主管\n经理角色\n管理员\n用户名\n姓名\n部门\n业务部\n角色\nQC 专员\n业务主管\n仓库专员\n财务\n超级管理员\n采购专员\n账号启用\n系统会自动生成初始密码，创建成功后只展示一次。\n取消\n创建用户",
+      "files": 0,
+      "images": []
+    },
+    "avatarShot": "screenshots/avatar-choices-390.png",
+    "result": "已采证",
+    "done": true
+  }
+]

@@ -1,0 +1,869 @@
+[
+  {
+    "route": "/organization/users",
+    "id": "A05",
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-Ck1qdGfq.js",
+    "time": "2026-12-17T08:49:49.503Z",
+    "start": {
+      "route": "/organization/users",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n组织管理\n72\n用户\n7\n启用\n7\n停用\n0\n部门\n7\n角色\n6\n新增用户\n公司信息\n\n公司抬头、银行信息用于单证和对外文件。\n\n编辑公司信息\n当前抬头\n新裴贸易\n暂无英文名称或单证抬头\n电话\n-\n邮箱\n-\n开户行\n-\n银行账号\n-\n用户管理\n部门与角色\n演示 QC 专员\nqc · 品质部\n启用\n演示仓库专员\nwarehouse · 仓储部\n启用\n演示财务主管\nfinance_manager · 财务部\n启用\n演示财务\nfinance · 财务部\n启用\n演示采购专员\npurchase · 采购部\n启用\n演示业务主管\ndemo · 业务部\n启用\n系统管理员\nadmin · 管理部\n启用\n\nqc\n\n演示 QC 专员\n启用中\n部门\n品质部\n角色\nQC 专员\n密码\n******\n创建时间\n2026-11-11 08:35\n编辑资料\n编辑所属角色权限\n重置密码\n删除用户",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "新增用户",
+          false
+        ],
+        [
+          "编辑公司信息",
+          false
+        ],
+        [
+          "演示 QC 专员 qc · 品质部 启用",
+          false
+        ],
+        [
+          "演示仓库专员 warehouse · 仓储部 启用",
+          false
+        ],
+        [
+          "演示财务主管 finance_manager · 财务部 启用",
+          false
+        ],
+        [
+          "演示财务 finance · 财务部 启用",
+          false
+        ],
+        [
+          "演示采购专员 purchase · 采购部 启用",
+          false
+        ],
+        [
+          "演示业务主管 demo · 业务部 启用",
+          false
+        ],
+        [
+          "系统管理员 admin · 管理部 启用",
+          false
+        ],
+        [
+          "编辑资料",
+          false
+        ],
+        [
+          "编辑所属角色权限",
+          false
+        ],
+        [
+          "重置密码",
+          false
+        ],
+        [
+          "删除用户",
+          false
+        ]
+      ],
+      "tables": []
+    },
+    "startShot": "screenshots/organization-users-base-1440.png",
+    "toast": [
+      "网络连接异常，请检查网络后重试"
+    ],
+    "errShot": "screenshots/organization-users-message-1440.png",
+    "delayedToast": [],
+    "later": {
+      "route": "/organization/users",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n组织管理\n72\n\n加载失败\n\n数据读取失败，请重试；当前筛选条件会保留\n\n重 试",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "重 试",
+          false
+        ]
+      ],
+      "tables": []
+    },
+    "laterShot": "screenshots/organization-users-after-message-1440.png",
+    "recover": {
+      "route": "/organization/users",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n组织管理\n72\n用户\n7\n启用\n7\n停用\n0\n部门\n7\n角色\n6\n新增用户\n公司信息\n\n公司抬头、银行信息用于单证和对外文件。\n\n编辑公司信息\n当前抬头\n新裴贸易\n暂无英文名称或单证抬头\n电话\n-\n邮箱\n-\n开户行\n-\n银行账号\n-\n用户管理\n部门与角色\n演示 QC 专员\nqc · 品质部\n启用\n演示仓库专员\nwarehouse · 仓储部\n启用\n演示财务主管\nfinance_manager · 财务部\n启用\n演示财务\nfinance · 财务部\n启用\n演示采购专员\npurchase · 采购部\n启用\n演示业务主管\ndemo · 业务部\n启用\n系统管理员\nadmin · 管理部\n启用\n\nqc\n\n演示 QC 专员\n启用中\n部门\n品质部\n角色\nQC 专员\n密码\n******\n创建时间\n2026-11-11 08:35\n编辑资料\n编辑所属角色权限\n重置密码\n删除用户",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "新增用户",
+          false
+        ],
+        [
+          "编辑公司信息",
+          false
+        ],
+        [
+          "演示 QC 专员 qc · 品质部 启用",
+          false
+        ],
+        [
+          "演示仓库专员 warehouse · 仓储部 启用",
+          false
+        ],
+        [
+          "演示财务主管 finance_manager · 财务部 启用",
+          false
+        ],
+        [
+          "演示财务 finance · 财务部 启用",
+          false
+        ],
+        [
+          "演示采购专员 purchase · 采购部 启用",
+          false
+        ],
+        [
+          "演示业务主管 demo · 业务部 启用",
+          false
+        ],
+        [
+          "系统管理员 admin · 管理部 启用",
+          false
+        ],
+        [
+          "编辑资料",
+          false
+        ],
+        [
+          "编辑所属角色权限",
+          false
+        ],
+        [
+          "重置密码",
+          false
+        ],
+        [
+          "删除用户",
+          false
+        ]
+      ],
+      "tables": []
+    },
+    "recoverShot": "screenshots/organization-users-recheck-1440.png",
+    "query": {
+      "route": "/organization/users",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n组织管理\n72\n用户\n7\n启用\n7\n停用\n0\n部门\n7\n角色\n6\n新增用户\n公司信息\n\n公司抬头、银行信息用于单证和对外文件。\n\n编辑公司信息\n当前抬头\n新裴贸易\n暂无英文名称或单证抬头\n电话\n-\n邮箱\n-\n开户行\n-\n银行账号\n-\n用户管理\n部门与角色\n\n没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选\n请选择用户",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "新增用户",
+          false
+        ],
+        [
+          "编辑公司信息",
+          false
+        ],
+        [
+          "清空筛选",
+          false
+        ]
+      ],
+      "tables": []
+    },
+    "queryShot": "screenshots/organization-users-query-1440.png",
+    "reset": {
+      "route": "/organization/users",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n组织管理\n72\n用户\n7\n启用\n7\n停用\n0\n部门\n7\n角色\n6\n新增用户\n公司信息\n\n公司抬头、银行信息用于单证和对外文件。\n\n编辑公司信息\n当前抬头\n新裴贸易\n暂无英文名称或单证抬头\n电话\n-\n邮箱\n-\n开户行\n-\n银行账号\n-\n用户管理\n部门与角色\n演示 QC 专员\nqc · 品质部\n启用\n演示仓库专员\nwarehouse · 仓储部\n启用\n演示财务主管\nfinance_manager · 财务部\n启用\n演示财务\nfinance · 财务部\n启用\n演示采购专员\npurchase · 采购部\n启用\n演示业务主管\ndemo · 业务部\n启用\n系统管理员\nadmin · 管理部\n启用\n\nqc\n\n演示 QC 专员\n启用中\n部门\n品质部\n角色\nQC 专员\n密码\n******\n创建时间\n2026-11-11 08:35\n编辑资料\n编辑所属角色权限\n重置密码\n删除用户",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "新增用户",
+          false
+        ],
+        [
+          "编辑公司信息",
+          false
+        ],
+        [
+          "演示 QC 专员 qc · 品质部 启用",
+          false
+        ],
+        [
+          "演示仓库专员 warehouse · 仓储部 启用",
+          false
+        ],
+        [
+          "演示财务主管 finance_manager · 财务部 启用",
+          false
+        ],
+        [
+          "演示财务 finance · 财务部 启用",
+          false
+        ],
+        [
+          "演示采购专员 purchase · 采购部 启用",
+          false
+        ],
+        [
+          "演示业务主管 demo · 业务部 启用",
+          false
+        ],
+        [
+          "系统管理员 admin · 管理部 启用",
+          false
+        ],
+        [
+          "编辑资料",
+          false
+        ],
+        [
+          "编辑所属角色权限",
+          false
+        ],
+        [
+          "重置密码",
+          false
+        ],
+        [
+          "删除用户",
+          false
+        ]
+      ],
+      "tables": []
+    },
+    "resetShot": "screenshots/organization-users-reset-1440.png",
+    "result": "已复验",
+    "done": true
+  },
+  {
+    "route": "/organization/users",
+    "id": "A05",
+    "view": [
+      1280,
+      720
+    ],
+    "build": "index-Ck1qdGfq.js",
+    "time": "2026-12-17T08:49:55.882Z",
+    "start": {
+      "route": "/organization/users",
+      "size": [
+        1280,
+        720
+      ],
+      "body": "业务模块\n\n组织管理\n72\n用户\n7\n启用\n7\n停用\n0\n部门\n7\n角色\n6\n新增用户\n公司信息\n\n公司抬头、银行信息用于单证和对外文件。\n\n编辑公司信息\n当前抬头\n新裴贸易\n暂无英文名称或单证抬头\n电话\n-\n邮箱\n-\n开户行\n-\n银行账号\n-\n用户管理\n部门与角色\n演示 QC 专员\nqc · 品质部\n启用\n演示仓库专员\nwarehouse · 仓储部\n启用\n演示财务主管\nfinance_manager · 财务部\n启用\n演示财务\nfinance · 财务部\n启用\n演示采购专员\npurchase · 采购部\n启用\n演示业务主管\ndemo · 业务部\n启用\n系统管理员\nadmin · 管理部\n启用\n\nqc\n\n演示 QC 专员\n启用中\n部门\n品质部\n角色\nQC 专员\n密码\n******\n创建时间\n2026-11-11 08:35\n编辑资料\n编辑所属角色权限\n重置密码\n删除用户",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "新增用户",
+          false
+        ],
+        [
+          "编辑公司信息",
+          false
+        ],
+        [
+          "演示 QC 专员 qc · 品质部 启用",
+          false
+        ],
+        [
+          "演示仓库专员 warehouse · 仓储部 启用",
+          false
+        ],
+        [
+          "演示财务主管 finance_manager · 财务部 启用",
+          false
+        ],
+        [
+          "演示财务 finance · 财务部 启用",
+          false
+        ],
+        [
+          "演示采购专员 purchase · 采购部 启用",
+          false
+        ],
+        [
+          "演示业务主管 demo · 业务部 启用",
+          false
+        ],
+        [
+          "系统管理员 admin · 管理部 启用",
+          false
+        ],
+        [
+          "编辑资料",
+          false
+        ],
+        [
+          "编辑所属角色权限",
+          false
+        ],
+        [
+          "重置密码",
+          false
+        ],
+        [
+          "删除用户",
+          false
+        ]
+      ],
+      "tables": []
+    },
+    "startShot": "screenshots/organization-users-base-1280.png",
+    "toast": [
+      "网络连接异常，请检查网络后重试"
+    ],
+    "errShot": "screenshots/organization-users-message-1280.png",
+    "delayedToast": [],
+    "later": {
+      "route": "/organization/users",
+      "size": [
+        1280,
+        720
+      ],
+      "body": "业务模块\n\n组织管理\n72\n\n加载失败\n\n数据读取失败，请重试；当前筛选条件会保留\n\n重 试",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "重 试",
+          false
+        ]
+      ],
+      "tables": []
+    },
+    "laterShot": "screenshots/organization-users-after-message-1280.png",
+    "recover": {
+      "route": "/organization/users",
+      "size": [
+        1280,
+        720
+      ],
+      "body": "业务模块\n\n组织管理\n72\n用户\n7\n启用\n7\n停用\n0\n部门\n7\n角色\n6\n新增用户\n公司信息\n\n公司抬头、银行信息用于单证和对外文件。\n\n编辑公司信息\n当前抬头\n新裴贸易\n暂无英文名称或单证抬头\n电话\n-\n邮箱\n-\n开户行\n-\n银行账号\n-\n用户管理\n部门与角色\n演示 QC 专员\nqc · 品质部\n启用\n演示仓库专员\nwarehouse · 仓储部\n启用\n演示财务主管\nfinance_manager · 财务部\n启用\n演示财务\nfinance · 财务部\n启用\n演示采购专员\npurchase · 采购部\n启用\n演示业务主管\ndemo · 业务部\n启用\n系统管理员\nadmin · 管理部\n启用\n\nqc\n\n演示 QC 专员\n启用中\n部门\n品质部\n角色\nQC 专员\n密码\n******\n创建时间\n2026-11-11 08:35\n编辑资料\n编辑所属角色权限\n重置密码\n删除用户",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "新增用户",
+          false
+        ],
+        [
+          "编辑公司信息",
+          false
+        ],
+        [
+          "演示 QC 专员 qc · 品质部 启用",
+          false
+        ],
+        [
+          "演示仓库专员 warehouse · 仓储部 启用",
+          false
+        ],
+        [
+          "演示财务主管 finance_manager · 财务部 启用",
+          false
+        ],
+        [
+          "演示财务 finance · 财务部 启用",
+          false
+        ],
+        [
+          "演示采购专员 purchase · 采购部 启用",
+          false
+        ],
+        [
+          "演示业务主管 demo · 业务部 启用",
+          false
+        ],
+        [
+          "系统管理员 admin · 管理部 启用",
+          false
+        ],
+        [
+          "编辑资料",
+          false
+        ],
+        [
+          "编辑所属角色权限",
+          false
+        ],
+        [
+          "重置密码",
+          false
+        ],
+        [
+          "删除用户",
+          false
+        ]
+      ],
+      "tables": []
+    },
+    "recoverShot": "screenshots/organization-users-recheck-1280.png",
+    "query": {
+      "route": "/organization/users",
+      "size": [
+        1280,
+        720
+      ],
+      "body": "业务模块\n\n组织管理\n72\n用户\n7\n启用\n7\n停用\n0\n部门\n7\n角色\n6\n新增用户\n公司信息\n\n公司抬头、银行信息用于单证和对外文件。\n\n编辑公司信息\n当前抬头\n新裴贸易\n暂无英文名称或单证抬头\n电话\n-\n邮箱\n-\n开户行\n-\n银行账号\n-\n用户管理\n部门与角色\n\n没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选\n请选择用户",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "新增用户",
+          false
+        ],
+        [
+          "编辑公司信息",
+          false
+        ],
+        [
+          "清空筛选",
+          false
+        ]
+      ],
+      "tables": []
+    },
+    "queryShot": "screenshots/organization-users-query-1280.png",
+    "reset": {
+      "route": "/organization/users",
+      "size": [
+        1280,
+        720
+      ],
+      "body": "业务模块\n\n组织管理\n72\n用户\n7\n启用\n7\n停用\n0\n部门\n7\n角色\n6\n新增用户\n公司信息\n\n公司抬头、银行信息用于单证和对外文件。\n\n编辑公司信息\n当前抬头\n新裴贸易\n暂无英文名称或单证抬头\n电话\n-\n邮箱\n-\n开户行\n-\n银行账号\n-\n用户管理\n部门与角色\n演示 QC 专员\nqc · 品质部\n启用\n演示仓库专员\nwarehouse · 仓储部\n启用\n演示财务主管\nfinance_manager · 财务部\n启用\n演示财务\nfinance · 财务部\n启用\n演示采购专员\npurchase · 采购部\n启用\n演示业务主管\ndemo · 业务部\n启用\n系统管理员\nadmin · 管理部\n启用\n\nqc\n\n演示 QC 专员\n启用中\n部门\n品质部\n角色\nQC 专员\n密码\n******\n创建时间\n2026-11-11 08:35\n编辑资料\n编辑所属角色权限\n重置密码\n删除用户",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "新增用户",
+          false
+        ],
+        [
+          "编辑公司信息",
+          false
+        ],
+        [
+          "演示 QC 专员 qc · 品质部 启用",
+          false
+        ],
+        [
+          "演示仓库专员 warehouse · 仓储部 启用",
+          false
+        ],
+        [
+          "演示财务主管 finance_manager · 财务部 启用",
+          false
+        ],
+        [
+          "演示财务 finance · 财务部 启用",
+          false
+        ],
+        [
+          "演示采购专员 purchase · 采购部 启用",
+          false
+        ],
+        [
+          "演示业务主管 demo · 业务部 启用",
+          false
+        ],
+        [
+          "系统管理员 admin · 管理部 启用",
+          false
+        ],
+        [
+          "编辑资料",
+          false
+        ],
+        [
+          "编辑所属角色权限",
+          false
+        ],
+        [
+          "重置密码",
+          false
+        ],
+        [
+          "删除用户",
+          false
+        ]
+      ],
+      "tables": []
+    },
+    "resetShot": "screenshots/organization-users-reset-1280.png",
+    "result": "已复验",
+    "done": true
+  },
+  {
+    "route": "/organization/users",
+    "id": "A05",
+    "view": [
+      390,
+      844
+    ],
+    "build": "index-Ck1qdGfq.js",
+    "time": "2026-12-17T08:50:02.027Z",
+    "start": {
+      "route": "/organization/users",
+      "size": [
+        390,
+        844
+      ],
+      "body": "业务模块\n\n组织管理\n72\n用户\n7\n启用\n7\n停用\n0\n部门\n7\n角色\n6\n新增用户\n公司信息\n\n公司抬头、银行信息用于单证和对外文件。\n\n编辑公司信息\n当前抬头\n新裴贸易\n暂无英文名称或单证抬头\n电话\n-\n邮箱\n-\n开户行\n-\n银行账号\n-\n用户管理\n部门与角色\n演示 QC 专员\nqc · 品质部\n启用\n演示仓库专员\nwarehouse · 仓储部\n启用\n演示财务主管\nfinance_manager · 财务部\n启用\n演示财务\nfinance · 财务部\n启用\n演示采购专员\npurchase · 采购部\n启用\n演示业务主管\ndemo · 业务部\n启用\n系统管理员\nadmin · 管理部\n启用\n\nqc\n\n演示 QC 专员\n启用中\n部门\n品质部\n角色\nQC 专员\n密码\n******\n创建时间\n2026-11-11 08:35\n编辑资料\n编辑所属角色权限\n重置密码\n删除用户",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "新增用户",
+          false
+        ],
+        [
+          "编辑公司信息",
+          false
+        ],
+        [
+          "演示 QC 专员 qc · 品质部 启用",
+          false
+        ],
+        [
+          "演示仓库专员 warehouse · 仓储部 启用",
+          false
+        ],
+        [
+          "演示财务主管 finance_manager · 财务部 启用",
+          false
+        ],
+        [
+          "演示财务 finance · 财务部 启用",
+          false
+        ],
+        [
+          "演示采购专员 purchase · 采购部 启用",
+          false
+        ],
+        [
+          "演示业务主管 demo · 业务部 启用",
+          false
+        ],
+        [
+          "系统管理员 admin · 管理部 启用",
+          false
+        ],
+        [
+          "编辑资料",
+          false
+        ],
+        [
+          "编辑所属角色权限",
+          false
+        ],
+        [
+          "重置密码",
+          false
+        ],
+        [
+          "删除用户",
+          false
+        ]
+      ],
+      "tables": []
+    },
+    "startShot": "screenshots/organization-users-base-390.png",
+    "toast": [
+      "网络连接异常，请检查网络后重试"
+    ],
+    "errShot": "screenshots/organization-users-message-390.png",
+    "delayedToast": [],
+    "later": {
+      "route": "/organization/users",
+      "size": [
+        390,
+        844
+      ],
+      "body": "业务模块\n\n组织管理\n72\n\n加载失败\n\n数据读取失败，请重试；当前筛选条件会保留\n\n重 试",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "重 试",
+          false
+        ]
+      ],
+      "tables": []
+    },
+    "laterShot": "screenshots/organization-users-after-message-390.png",
+    "recover": {
+      "route": "/organization/users",
+      "size": [
+        390,
+        844
+      ],
+      "body": "业务模块\n\n组织管理\n72\n用户\n7\n启用\n7\n停用\n0\n部门\n7\n角色\n6\n新增用户\n公司信息\n\n公司抬头、银行信息用于单证和对外文件。\n\n编辑公司信息\n当前抬头\n新裴贸易\n暂无英文名称或单证抬头\n电话\n-\n邮箱\n-\n开户行\n-\n银行账号\n-\n用户管理\n部门与角色\n演示 QC 专员\nqc · 品质部\n启用\n演示仓库专员\nwarehouse · 仓储部\n启用\n演示财务主管\nfinance_manager · 财务部\n启用\n演示财务\nfinance · 财务部\n启用\n演示采购专员\npurchase · 采购部\n启用\n演示业务主管\ndemo · 业务部\n启用\n系统管理员\nadmin · 管理部\n启用\n\nqc\n\n演示 QC 专员\n启用中\n部门\n品质部\n角色\nQC 专员\n密码\n******\n创建时间\n2026-11-11 08:35\n编辑资料\n编辑所属角色权限\n重置密码\n删除用户",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "新增用户",
+          false
+        ],
+        [
+          "编辑公司信息",
+          false
+        ],
+        [
+          "演示 QC 专员 qc · 品质部 启用",
+          false
+        ],
+        [
+          "演示仓库专员 warehouse · 仓储部 启用",
+          false
+        ],
+        [
+          "演示财务主管 finance_manager · 财务部 启用",
+          false
+        ],
+        [
+          "演示财务 finance · 财务部 启用",
+          false
+        ],
+        [
+          "演示采购专员 purchase · 采购部 启用",
+          false
+        ],
+        [
+          "演示业务主管 demo · 业务部 启用",
+          false
+        ],
+        [
+          "系统管理员 admin · 管理部 启用",
+          false
+        ],
+        [
+          "编辑资料",
+          false
+        ],
+        [
+          "编辑所属角色权限",
+          false
+        ],
+        [
+          "重置密码",
+          false
+        ],
+        [
+          "删除用户",
+          false
+        ]
+      ],
+      "tables": []
+    },
+    "recoverShot": "screenshots/organization-users-recheck-390.png",
+    "query": {
+      "route": "/organization/users",
+      "size": [
+        390,
+        844
+      ],
+      "body": "业务模块\n\n组织管理\n72\n用户\n7\n启用\n7\n停用\n0\n部门\n7\n角色\n6\n新增用户\n公司信息\n\n公司抬头、银行信息用于单证和对外文件。\n\n编辑公司信息\n当前抬头\n新裴贸易\n暂无英文名称或单证抬头\n电话\n-\n邮箱\n-\n开户行\n-\n银行账号\n-\n用户管理\n部门与角色\n\n没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选\n请选择用户",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "新增用户",
+          false
+        ],
+        [
+          "编辑公司信息",
+          false
+        ],
+        [
+          "清空筛选",
+          false
+        ]
+      ],
+      "tables": []
+    },
+    "queryShot": "screenshots/organization-users-query-390.png",
+    "reset": {
+      "route": "/organization/users",
+      "size": [
+        390,
+        844
+      ],
+      "body": "业务模块\n\n组织管理\n72\n用户\n7\n启用\n7\n停用\n0\n部门\n7\n角色\n6\n新增用户\n公司信息\n\n公司抬头、银行信息用于单证和对外文件。\n\n编辑公司信息\n当前抬头\n新裴贸易\n暂无英文名称或单证抬头\n电话\n-\n邮箱\n-\n开户行\n-\n银行账号\n-\n用户管理\n部门与角色\n演示 QC 专员\nqc · 品质部\n启用\n演示仓库专员\nwarehouse · 仓储部\n启用\n演示财务主管\nfinance_manager · 财务部\n启用\n演示财务\nfinance · 财务部\n启用\n演示采购专员\npurchase · 采购部\n启用\n演示业务主管\ndemo · 业务部\n启用\n系统管理员\nadmin · 管理部\n启用\n\nqc\n\n演示 QC 专员\n启用中\n部门\n品质部\n角色\nQC 专员\n密码\n******\n创建时间\n2026-11-11 08:35\n编辑资料\n编辑所属角色权限\n重置密码\n删除用户",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "新增用户",
+          false
+        ],
+        [
+          "编辑公司信息",
+          false
+        ],
+        [
+          "演示 QC 专员 qc · 品质部 启用",
+          false
+        ],
+        [
+          "演示仓库专员 warehouse · 仓储部 启用",
+          false
+        ],
+        [
+          "演示财务主管 finance_manager · 财务部 启用",
+          false
+        ],
+        [
+          "演示财务 finance · 财务部 启用",
+          false
+        ],
+        [
+          "演示采购专员 purchase · 采购部 启用",
+          false
+        ],
+        [
+          "演示业务主管 demo · 业务部 启用",
+          false
+        ],
+        [
+          "系统管理员 admin · 管理部 启用",
+          false
+        ],
+        [
+          "编辑资料",
+          false
+        ],
+        [
+          "编辑所属角色权限",
+          false
+        ],
+        [
+          "重置密码",
+          false
+        ],
+        [
+          "删除用户",
+          false
+        ]
+      ],
+      "tables": []
+    },
+    "resetShot": "screenshots/organization-users-reset-390.png",
+    "result": "已复验",
+    "done": true
+  }
+]

@@ -1,0 +1,3737 @@
+[
+  {
+    "route": "/organization/users",
+    "id": "A05",
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-D5rDLm6b.js",
+    "time": "2026-12-17T07:21:35.621Z",
+    "start": {
+      "route": "/organization/users",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n组织管理\n72\n用户\n7\n启用\n7\n停用\n0\n部门\n7\n角色\n6\n新增用户\n公司信息\n\n公司抬头、银行信息用于单证和对外文件。\n\n编辑公司信息\n当前抬头\n新裴贸易\n暂无英文名称或单证抬头\n电话\n-\n邮箱\n-\n开户行\n-\n银行账号\n-\n用户管理\n部门与角色\n演示 QC 专员\nqc · 品质部\n启用\n演示仓库专员\nwarehouse · 仓储部\n启用\n演示财务主管\nfinance_manager · 财务部\n启用\n演示财务\nfinance · 财务部\n启用\n演示采购专员\npurchase · 采购部\n启用\n演示业务主管\ndemo · 业务部\n启用\n系统管理员\nadmin · 管理部\n启用\n\nqc\n\n演示 QC 专员\n启用中\n部门\n品质部\n角色\nQC 专员\n密码\n******\n创建时间\n2026-11-11 08:35\n编辑资料\n编辑所属角色权限\n重置密码\n删除用户",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "新增用户",
+          false
+        ],
+        [
+          "编辑公司信息",
+          false
+        ],
+        [
+          "演示 QC 专员 qc · 品质部 启用",
+          false
+        ],
+        [
+          "演示仓库专员 warehouse · 仓储部 启用",
+          false
+        ],
+        [
+          "演示财务主管 finance_manager · 财务部 启用",
+          false
+        ],
+        [
+          "演示财务 finance · 财务部 启用",
+          false
+        ],
+        [
+          "演示采购专员 purchase · 采购部 启用",
+          false
+        ],
+        [
+          "演示业务主管 demo · 业务部 启用",
+          false
+        ],
+        [
+          "系统管理员 admin · 管理部 启用",
+          false
+        ],
+        [
+          "编辑资料",
+          false
+        ],
+        [
+          "编辑所属角色权限",
+          false
+        ],
+        [
+          "重置密码",
+          false
+        ],
+        [
+          "删除用户",
+          false
+        ]
+      ],
+      "tables": []
+    },
+    "startShot": "screenshots/organization-users-base-1440.png",
+    "toast": [
+      "网络连接异常，请检查网络后重试",
+      "网络连接异常，请检查网络后重试"
+    ],
+    "errShot": "screenshots/organization-users-message-1440.png",
+    "delayedToast": [],
+    "later": {
+      "route": "/organization/users",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n组织管理\n72\n用户\n0\n启用\n0\n停用\n0\n部门\n0\n角色\n0\n请先新增部门后再添加成员\n新增用户\n公司信息\n\n公司抬头、银行信息用于单证和对外文件。\n\n编辑公司信息\n当前抬头\n未填写公司名称\n暂无英文名称或单证抬头\n电话\n-\n邮箱\n-\n开户行\n-\n银行账号\n-\n用户管理\n部门与角色\n\n没有匹配的用户\n\n完成首次录入后，这里会显示对应记录\n\n请选择用户",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "新增用户",
+          true
+        ],
+        [
+          "编辑公司信息",
+          false
+        ]
+      ],
+      "tables": []
+    },
+    "laterShot": "screenshots/organization-users-after-message-1440.png",
+    "recover": {
+      "route": "/organization/users",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n组织管理\n72\n用户\n7\n启用\n7\n停用\n0\n部门\n7\n角色\n6\n新增用户\n公司信息\n\n公司抬头、银行信息用于单证和对外文件。\n\n编辑公司信息\n当前抬头\n新裴贸易\n暂无英文名称或单证抬头\n电话\n-\n邮箱\n-\n开户行\n-\n银行账号\n-\n用户管理\n部门与角色\n演示 QC 专员\nqc · 品质部\n启用\n演示仓库专员\nwarehouse · 仓储部\n启用\n演示财务主管\nfinance_manager · 财务部\n启用\n演示财务\nfinance · 财务部\n启用\n演示采购专员\npurchase · 采购部\n启用\n演示业务主管\ndemo · 业务部\n启用\n系统管理员\nadmin · 管理部\n启用\n\nqc\n\n演示 QC 专员\n启用中\n部门\n品质部\n角色\nQC 专员\n密码\n******\n创建时间\n2026-11-11 08:35\n编辑资料\n编辑所属角色权限\n重置密码\n删除用户",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "新增用户",
+          false
+        ],
+        [
+          "编辑公司信息",
+          false
+        ],
+        [
+          "演示 QC 专员 qc · 品质部 启用",
+          false
+        ],
+        [
+          "演示仓库专员 warehouse · 仓储部 启用",
+          false
+        ],
+        [
+          "演示财务主管 finance_manager · 财务部 启用",
+          false
+        ],
+        [
+          "演示财务 finance · 财务部 启用",
+          false
+        ],
+        [
+          "演示采购专员 purchase · 采购部 启用",
+          false
+        ],
+        [
+          "演示业务主管 demo · 业务部 启用",
+          false
+        ],
+        [
+          "系统管理员 admin · 管理部 启用",
+          false
+        ],
+        [
+          "编辑资料",
+          false
+        ],
+        [
+          "编辑所属角色权限",
+          false
+        ],
+        [
+          "重置密码",
+          false
+        ],
+        [
+          "删除用户",
+          false
+        ]
+      ],
+      "tables": []
+    },
+    "recoverShot": "screenshots/organization-users-recheck-1440.png",
+    "query": {
+      "route": "/organization/users",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n组织管理\n72\n用户\n7\n启用\n7\n停用\n0\n部门\n7\n角色\n6\n新增用户\n公司信息\n\n公司抬头、银行信息用于单证和对外文件。\n\n编辑公司信息\n当前抬头\n新裴贸易\n暂无英文名称或单证抬头\n电话\n-\n邮箱\n-\n开户行\n-\n银行账号\n-\n用户管理\n部门与角色\n\n没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选\n请选择用户",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "新增用户",
+          false
+        ],
+        [
+          "编辑公司信息",
+          false
+        ],
+        [
+          "清空筛选",
+          false
+        ]
+      ],
+      "tables": []
+    },
+    "queryShot": "screenshots/organization-users-query-1440.png",
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/organization/users",
+    "id": "A05",
+    "view": [
+      1280,
+      720
+    ],
+    "build": "index-D5rDLm6b.js",
+    "time": "2026-12-17T07:21:41.359Z",
+    "start": {
+      "route": "/organization/users",
+      "size": [
+        1280,
+        720
+      ],
+      "body": "业务模块\n\n组织管理\n72\n用户\n7\n启用\n7\n停用\n0\n部门\n7\n角色\n6\n新增用户\n公司信息\n\n公司抬头、银行信息用于单证和对外文件。\n\n编辑公司信息\n当前抬头\n新裴贸易\n暂无英文名称或单证抬头\n电话\n-\n邮箱\n-\n开户行\n-\n银行账号\n-\n用户管理\n部门与角色\n演示 QC 专员\nqc · 品质部\n启用\n演示仓库专员\nwarehouse · 仓储部\n启用\n演示财务主管\nfinance_manager · 财务部\n启用\n演示财务\nfinance · 财务部\n启用\n演示采购专员\npurchase · 采购部\n启用\n演示业务主管\ndemo · 业务部\n启用\n系统管理员\nadmin · 管理部\n启用\n\nqc\n\n演示 QC 专员\n启用中\n部门\n品质部\n角色\nQC 专员\n密码\n******\n创建时间\n2026-11-11 08:35\n编辑资料\n编辑所属角色权限\n重置密码\n删除用户",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "新增用户",
+          false
+        ],
+        [
+          "编辑公司信息",
+          false
+        ],
+        [
+          "演示 QC 专员 qc · 品质部 启用",
+          false
+        ],
+        [
+          "演示仓库专员 warehouse · 仓储部 启用",
+          false
+        ],
+        [
+          "演示财务主管 finance_manager · 财务部 启用",
+          false
+        ],
+        [
+          "演示财务 finance · 财务部 启用",
+          false
+        ],
+        [
+          "演示采购专员 purchase · 采购部 启用",
+          false
+        ],
+        [
+          "演示业务主管 demo · 业务部 启用",
+          false
+        ],
+        [
+          "系统管理员 admin · 管理部 启用",
+          false
+        ],
+        [
+          "编辑资料",
+          false
+        ],
+        [
+          "编辑所属角色权限",
+          false
+        ],
+        [
+          "重置密码",
+          false
+        ],
+        [
+          "删除用户",
+          false
+        ]
+      ],
+      "tables": []
+    },
+    "startShot": "screenshots/organization-users-base-1280.png",
+    "toast": [
+      "网络连接异常，请检查网络后重试",
+      "网络连接异常，请检查网络后重试"
+    ],
+    "errShot": "screenshots/organization-users-message-1280.png",
+    "delayedToast": [],
+    "later": {
+      "route": "/organization/users",
+      "size": [
+        1280,
+        720
+      ],
+      "body": "业务模块\n\n组织管理\n72\n用户\n0\n启用\n0\n停用\n0\n部门\n0\n角色\n0\n请先新增部门后再添加成员\n新增用户\n公司信息\n\n公司抬头、银行信息用于单证和对外文件。\n\n编辑公司信息\n当前抬头\n未填写公司名称\n暂无英文名称或单证抬头\n电话\n-\n邮箱\n-\n开户行\n-\n银行账号\n-\n用户管理\n部门与角色\n\n没有匹配的用户\n\n完成首次录入后，这里会显示对应记录\n\n请选择用户",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "新增用户",
+          true
+        ],
+        [
+          "编辑公司信息",
+          false
+        ]
+      ],
+      "tables": []
+    },
+    "laterShot": "screenshots/organization-users-after-message-1280.png",
+    "recover": {
+      "route": "/organization/users",
+      "size": [
+        1280,
+        720
+      ],
+      "body": "业务模块\n\n组织管理\n72\n用户\n7\n启用\n7\n停用\n0\n部门\n7\n角色\n6\n新增用户\n公司信息\n\n公司抬头、银行信息用于单证和对外文件。\n\n编辑公司信息\n当前抬头\n新裴贸易\n暂无英文名称或单证抬头\n电话\n-\n邮箱\n-\n开户行\n-\n银行账号\n-\n用户管理\n部门与角色\n演示 QC 专员\nqc · 品质部\n启用\n演示仓库专员\nwarehouse · 仓储部\n启用\n演示财务主管\nfinance_manager · 财务部\n启用\n演示财务\nfinance · 财务部\n启用\n演示采购专员\npurchase · 采购部\n启用\n演示业务主管\ndemo · 业务部\n启用\n系统管理员\nadmin · 管理部\n启用\n\nqc\n\n演示 QC 专员\n启用中\n部门\n品质部\n角色\nQC 专员\n密码\n******\n创建时间\n2026-11-11 08:35\n编辑资料\n编辑所属角色权限\n重置密码\n删除用户",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "新增用户",
+          false
+        ],
+        [
+          "编辑公司信息",
+          false
+        ],
+        [
+          "演示 QC 专员 qc · 品质部 启用",
+          false
+        ],
+        [
+          "演示仓库专员 warehouse · 仓储部 启用",
+          false
+        ],
+        [
+          "演示财务主管 finance_manager · 财务部 启用",
+          false
+        ],
+        [
+          "演示财务 finance · 财务部 启用",
+          false
+        ],
+        [
+          "演示采购专员 purchase · 采购部 启用",
+          false
+        ],
+        [
+          "演示业务主管 demo · 业务部 启用",
+          false
+        ],
+        [
+          "系统管理员 admin · 管理部 启用",
+          false
+        ],
+        [
+          "编辑资料",
+          false
+        ],
+        [
+          "编辑所属角色权限",
+          false
+        ],
+        [
+          "重置密码",
+          false
+        ],
+        [
+          "删除用户",
+          false
+        ]
+      ],
+      "tables": []
+    },
+    "recoverShot": "screenshots/organization-users-recheck-1280.png",
+    "query": {
+      "route": "/organization/users",
+      "size": [
+        1280,
+        720
+      ],
+      "body": "业务模块\n\n组织管理\n72\n用户\n7\n启用\n7\n停用\n0\n部门\n7\n角色\n6\n新增用户\n公司信息\n\n公司抬头、银行信息用于单证和对外文件。\n\n编辑公司信息\n当前抬头\n新裴贸易\n暂无英文名称或单证抬头\n电话\n-\n邮箱\n-\n开户行\n-\n银行账号\n-\n用户管理\n部门与角色\n\n没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选\n请选择用户",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "新增用户",
+          false
+        ],
+        [
+          "编辑公司信息",
+          false
+        ],
+        [
+          "清空筛选",
+          false
+        ]
+      ],
+      "tables": []
+    },
+    "queryShot": "screenshots/organization-users-query-1280.png",
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/organization/users",
+    "id": "A05",
+    "view": [
+      390,
+      844
+    ],
+    "build": "index-D5rDLm6b.js",
+    "time": "2026-12-17T07:23:32.137Z",
+    "start": {
+      "route": "/organization/users",
+      "size": [
+        390,
+        844
+      ],
+      "body": "业务模块\n\n组织管理\n72\n用户\n7\n启用\n7\n停用\n0\n部门\n7\n角色\n6\n新增用户\n公司信息\n\n公司抬头、银行信息用于单证和对外文件。\n\n编辑公司信息\n当前抬头\n新裴贸易\n暂无英文名称或单证抬头\n电话\n-\n邮箱\n-\n开户行\n-\n银行账号\n-\n用户管理\n部门与角色\n演示 QC 专员\nqc · 品质部\n启用\n演示仓库专员\nwarehouse · 仓储部\n启用\n演示财务主管\nfinance_manager · 财务部\n启用\n演示财务\nfinance · 财务部\n启用\n演示采购专员\npurchase · 采购部\n启用\n演示业务主管\ndemo · 业务部\n启用\n系统管理员\nadmin · 管理部\n启用\n\nqc\n\n演示 QC 专员\n启用中\n部门\n品质部\n角色\nQC 专员\n密码\n******\n创建时间\n2026-11-11 08:35\n编辑资料\n编辑所属角色权限\n重置密码\n删除用户",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "新增用户",
+          false
+        ],
+        [
+          "编辑公司信息",
+          false
+        ],
+        [
+          "演示 QC 专员 qc · 品质部 启用",
+          false
+        ],
+        [
+          "演示仓库专员 warehouse · 仓储部 启用",
+          false
+        ],
+        [
+          "演示财务主管 finance_manager · 财务部 启用",
+          false
+        ],
+        [
+          "演示财务 finance · 财务部 启用",
+          false
+        ],
+        [
+          "演示采购专员 purchase · 采购部 启用",
+          false
+        ],
+        [
+          "演示业务主管 demo · 业务部 启用",
+          false
+        ],
+        [
+          "系统管理员 admin · 管理部 启用",
+          false
+        ],
+        [
+          "编辑资料",
+          false
+        ],
+        [
+          "编辑所属角色权限",
+          false
+        ],
+        [
+          "重置密码",
+          false
+        ],
+        [
+          "删除用户",
+          false
+        ]
+      ],
+      "tables": []
+    },
+    "startShot": "screenshots/organization-users-base-390.png",
+    "toast": [
+      "网络连接异常，请检查网络后重试",
+      "网络连接异常，请检查网络后重试"
+    ],
+    "errShot": "screenshots/organization-users-message-390.png",
+    "delayedToast": [],
+    "later": {
+      "route": "/organization/users",
+      "size": [
+        390,
+        844
+      ],
+      "body": "业务模块\n\n组织管理\n72\n用户\n0\n启用\n0\n停用\n0\n部门\n0\n角色\n0\n请先新增部门后再添加成员\n新增用户\n公司信息\n\n公司抬头、银行信息用于单证和对外文件。\n\n编辑公司信息\n当前抬头\n未填写公司名称\n暂无英文名称或单证抬头\n电话\n-\n邮箱\n-\n开户行\n-\n银行账号\n-\n用户管理\n部门与角色\n\n没有匹配的用户\n\n完成首次录入后，这里会显示对应记录\n\n请选择用户",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "新增用户",
+          true
+        ],
+        [
+          "编辑公司信息",
+          false
+        ]
+      ],
+      "tables": []
+    },
+    "laterShot": "screenshots/organization-users-after-message-390.png",
+    "recover": {
+      "route": "/organization/users",
+      "size": [
+        390,
+        844
+      ],
+      "body": "业务模块\n\n组织管理\n72\n用户\n7\n启用\n7\n停用\n0\n部门\n7\n角色\n6\n新增用户\n公司信息\n\n公司抬头、银行信息用于单证和对外文件。\n\n编辑公司信息\n当前抬头\n新裴贸易\n暂无英文名称或单证抬头\n电话\n-\n邮箱\n-\n开户行\n-\n银行账号\n-\n用户管理\n部门与角色\n演示 QC 专员\nqc · 品质部\n启用\n演示仓库专员\nwarehouse · 仓储部\n启用\n演示财务主管\nfinance_manager · 财务部\n启用\n演示财务\nfinance · 财务部\n启用\n演示采购专员\npurchase · 采购部\n启用\n演示业务主管\ndemo · 业务部\n启用\n系统管理员\nadmin · 管理部\n启用\n\nqc\n\n演示 QC 专员\n启用中\n部门\n品质部\n角色\nQC 专员\n密码\n******\n创建时间\n2026-11-11 08:35\n编辑资料\n编辑所属角色权限\n重置密码\n删除用户",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "新增用户",
+          false
+        ],
+        [
+          "编辑公司信息",
+          false
+        ],
+        [
+          "演示 QC 专员 qc · 品质部 启用",
+          false
+        ],
+        [
+          "演示仓库专员 warehouse · 仓储部 启用",
+          false
+        ],
+        [
+          "演示财务主管 finance_manager · 财务部 启用",
+          false
+        ],
+        [
+          "演示财务 finance · 财务部 启用",
+          false
+        ],
+        [
+          "演示采购专员 purchase · 采购部 启用",
+          false
+        ],
+        [
+          "演示业务主管 demo · 业务部 启用",
+          false
+        ],
+        [
+          "系统管理员 admin · 管理部 启用",
+          false
+        ],
+        [
+          "编辑资料",
+          false
+        ],
+        [
+          "编辑所属角色权限",
+          false
+        ],
+        [
+          "重置密码",
+          false
+        ],
+        [
+          "删除用户",
+          false
+        ]
+      ],
+      "tables": []
+    },
+    "recoverShot": "screenshots/organization-users-recheck-390.png",
+    "query": {
+      "route": "/organization/users",
+      "size": [
+        390,
+        844
+      ],
+      "body": "业务模块\n\n组织管理\n72\n用户\n7\n启用\n7\n停用\n0\n部门\n7\n角色\n6\n新增用户\n公司信息\n\n公司抬头、银行信息用于单证和对外文件。\n\n编辑公司信息\n当前抬头\n新裴贸易\n暂无英文名称或单证抬头\n电话\n-\n邮箱\n-\n开户行\n-\n银行账号\n-\n用户管理\n部门与角色\n\n没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选\n请选择用户",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "新增用户",
+          false
+        ],
+        [
+          "编辑公司信息",
+          false
+        ],
+        [
+          "清空筛选",
+          false
+        ]
+      ],
+      "tables": []
+    },
+    "queryShot": "screenshots/organization-users-query-390.png",
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/system/mcp",
+    "id": "B01",
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-D5rDLm6b.js",
+    "time": "2026-12-17T07:16:52.298Z",
+    "start": {
+      "route": "/system/mcp",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\nMCP 与 AI 数据接入\n72\nMCP 服务未启用\n已关闭\n\n允许受信任的 AI 客户端通过标准 MCP 协议查询和维护 ERP 数据。关闭后不会影响现有业务页面和 API。\n\n是否启用 MCP\n启用后即可查看 AI 连接信息\n\n连接地址、鉴权令牌、客户端配置和全部可用工具只在 MCP 开启时展示。",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "是否启用 MCP",
+          false
+        ]
+      ],
+      "tables": []
+    },
+    "startShot": "screenshots/system-mcp-base-1440.png",
+    "switch": {
+      "nodes": [
+        [
+          "ant-switch css-xsuzon css-var-root",
+          "",
+          [
+            1347,
+            122.6484375,
+            46,
+            22
+          ]
+        ],
+        [
+          "mcp-status-control",
+          "是否启用 MCP",
+          [
+            1244.96875,
+            122.6484375,
+            148.03125,
+            22
+          ]
+        ],
+        [
+          "",
+          "是否启用 MCP",
+          [
+            1263.96875,
+            127.578125,
+            71.03125,
+            12.140625
+          ]
+        ],
+        [
+          "ant-switch css-xsuzon css-var-root",
+          "",
+          [
+            1347,
+            122.6484375,
+            46,
+            22
+          ]
+        ],
+        [
+          "ant-switch-handle",
+          "",
+          [
+            1349,
+            124.6484375,
+            18,
+            18
+          ]
+        ],
+        [
+          "ant-switch-inner",
+          "",
+          [
+            1347,
+            122.6484375,
+            46,
+            22
+          ]
+        ],
+        [
+          "ant-switch-inner-checked",
+          "",
+          [
+            1332,
+            122.6484375,
+            13,
+            22
+          ]
+        ],
+        [
+          "[object SVGAnimatedString]",
+          null,
+          [
+            1332,
+            125.1484375,
+            13,
+            13
+          ]
+        ],
+        [
+          "ant-switch-inner-unchecked",
+          "",
+          [
+            1371,
+            122.6484375,
+            13,
+            22
+          ]
+        ]
+      ],
+      "check": "false",
+      "count": 0
+    },
+    "back": {
+      "tag": "BUTTON",
+      "name": "是否启用 MCP",
+      "inside": false,
+      "hit": true,
+      "b": [
+        1347,
+        122.6484375,
+        46,
+        22
+      ],
+      "outline": "rgb(145, 202, 255) solid 3px",
+      "shadow": "none",
+      "mask": false
+    },
+    "shot": "screenshots/system-mcp-focus-1440.png",
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/system/mcp",
+    "id": "B01",
+    "view": [
+      1280,
+      720
+    ],
+    "build": "index-D5rDLm6b.js",
+    "time": "2026-12-17T07:16:53.091Z",
+    "start": {
+      "route": "/system/mcp",
+      "size": [
+        1280,
+        720
+      ],
+      "body": "业务模块\n\nMCP 与 AI 数据接入\n72\nMCP 服务未启用\n已关闭\n\n允许受信任的 AI 客户端通过标准 MCP 协议查询和维护 ERP 数据。关闭后不会影响现有业务页面和 API。\n\n是否启用 MCP\n启用后即可查看 AI 连接信息\n\n连接地址、鉴权令牌、客户端配置和全部可用工具只在 MCP 开启时展示。",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "是否启用 MCP",
+          false
+        ]
+      ],
+      "tables": []
+    },
+    "startShot": "screenshots/system-mcp-base-1280.png",
+    "switch": {
+      "nodes": [
+        [
+          "ant-switch css-xsuzon css-var-root",
+          "",
+          [
+            1187,
+            122.6484375,
+            46,
+            22
+          ]
+        ],
+        [
+          "mcp-status-control",
+          "是否启用 MCP",
+          [
+            1084.96875,
+            122.6484375,
+            148.03125,
+            22
+          ]
+        ],
+        [
+          "",
+          "是否启用 MCP",
+          [
+            1103.96875,
+            127.578125,
+            71.03125,
+            12.140625
+          ]
+        ],
+        [
+          "ant-switch css-xsuzon css-var-root",
+          "",
+          [
+            1187,
+            122.6484375,
+            46,
+            22
+          ]
+        ],
+        [
+          "ant-switch-handle",
+          "",
+          [
+            1189,
+            124.6484375,
+            18,
+            18
+          ]
+        ],
+        [
+          "ant-switch-inner",
+          "",
+          [
+            1187,
+            122.6484375,
+            46,
+            22
+          ]
+        ],
+        [
+          "ant-switch-inner-checked",
+          "",
+          [
+            1172,
+            122.6484375,
+            13,
+            22
+          ]
+        ],
+        [
+          "[object SVGAnimatedString]",
+          null,
+          [
+            1172,
+            125.1484375,
+            13,
+            13
+          ]
+        ],
+        [
+          "ant-switch-inner-unchecked",
+          "",
+          [
+            1211,
+            122.6484375,
+            13,
+            22
+          ]
+        ]
+      ],
+      "check": "false",
+      "count": 0
+    },
+    "back": {
+      "tag": "BUTTON",
+      "name": "是否启用 MCP",
+      "inside": false,
+      "hit": true,
+      "b": [
+        1187,
+        122.6484375,
+        46,
+        22
+      ],
+      "outline": "rgb(145, 202, 255) solid 3px",
+      "shadow": "none",
+      "mask": false
+    },
+    "shot": "screenshots/system-mcp-focus-1280.png",
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/system/mcp",
+    "id": "B01",
+    "view": [
+      390,
+      844
+    ],
+    "build": "index-D5rDLm6b.js",
+    "time": "2026-12-17T07:16:53.955Z",
+    "start": {
+      "route": "/system/mcp",
+      "size": [
+        390,
+        844
+      ],
+      "body": "业务模块\n\nMCP 与 AI 数据接入\n72\nMCP 服务未启用\n已关闭\n\n允许受信任的 AI 客户端通过标准 MCP 协议查询和维护 ERP 数据。关闭后不会影响现有业务页面和 API。\n\n是否启用 MCP\n启用后即可查看 AI 连接信息\n\n连接地址、鉴权令牌、客户端配置和全部可用工具只在 MCP 开启时展示。",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "是否启用 MCP",
+          false
+        ]
+      ],
+      "tables": []
+    },
+    "startShot": "screenshots/system-mcp-base-390.png",
+    "switch": {
+      "nodes": [
+        [
+          "ant-switch css-xsuzon css-var-root",
+          "",
+          [
+            307,
+            262.9296875,
+            46,
+            22
+          ]
+        ],
+        [
+          "mcp-status-control",
+          "是否启用 MCP",
+          [
+            33,
+            237.4296875,
+            320,
+            60
+          ]
+        ],
+        [
+          "",
+          "是否启用 MCP",
+          [
+            33,
+            267.859375,
+            71.03125,
+            12.140625
+          ]
+        ],
+        [
+          "ant-switch css-xsuzon css-var-root",
+          "",
+          [
+            307,
+            262.9296875,
+            46,
+            22
+          ]
+        ],
+        [
+          "ant-switch-handle",
+          "",
+          [
+            309,
+            264.9296875,
+            18,
+            18
+          ]
+        ],
+        [
+          "ant-switch-inner",
+          "",
+          [
+            307,
+            262.9296875,
+            46,
+            22
+          ]
+        ],
+        [
+          "ant-switch-inner-checked",
+          "",
+          [
+            292,
+            262.9296875,
+            13,
+            22
+          ]
+        ],
+        [
+          "[object SVGAnimatedString]",
+          null,
+          [
+            292,
+            265.4296875,
+            13,
+            13
+          ]
+        ],
+        [
+          "ant-switch-inner-unchecked",
+          "",
+          [
+            331,
+            262.9296875,
+            13,
+            22
+          ]
+        ]
+      ],
+      "check": "false",
+      "count": 0
+    },
+    "back": {
+      "tag": "BUTTON",
+      "name": "是否启用 MCP",
+      "inside": false,
+      "hit": true,
+      "b": [
+        307,
+        262.9296875,
+        46,
+        22
+      ],
+      "outline": "rgb(145, 202, 255) solid 3px",
+      "shadow": "none",
+      "mask": false
+    },
+    "shot": "screenshots/system-mcp-focus-390.png",
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/workspace/todos",
+    "id": "D01",
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-D5rDLm6b.js",
+    "time": "2026-12-17T07:16:54.771Z",
+    "start": {
+      "route": "/workspace/todos",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n工作台\n72\n全局待办\n全局业务待办 4\n我创建的 11\n全部类型\n全部时效\n当前结果 4\n任务\t类型\t负责人\t截止时间\t操作\n\n任务\n\t\n类型\n\t\n负责人\n\t\n截止时间\n\t\n操作\n\n\n采购跟单 PC-HR36RU · 确认样提交日期\nQA261112 测试供应商\n\t跟单\t未分配\t\n2026-11-15\n已逾期\n\t\n去处理\n随单据状态自动关闭\n\n\n采购跟单 PC-HR36RU · 大货样提交日期\nQA261112 测试供应商\n\t跟单\t未分配\t\n2026-11-19\n已逾期\n\t\n去处理\n随单据状态自动关闭\n\n\n采购跟单 PC-HR36RU · 出库日期\nQA261112 测试供应商\n\t跟单\t未分配\t\n2026-12-07\n已逾期\n\t\n去处理\n随单据状态自动关闭\n\n\nQC 查验 QC-YWXN9M\nPC-HR36RU / QA261112 测试供应商 / UIQA522-QC-01 自测保存与回读，请勿登记实际查验结果\n\tQC 查验\t系统管理员\t\n2026-12-17\n今日到期\n\t\n去处理\n随单据状态自动关闭",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "去处理",
+          false
+        ],
+        [
+          "去处理",
+          false
+        ],
+        [
+          "去处理",
+          false
+        ],
+        [
+          "去处理",
+          false
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "任务",
+            "类型",
+            "负责人",
+            "截止时间",
+            "操作"
+          ],
+          "rows": [
+            "采购跟单 PC-HR36RU · 确认样提交日期 QA261112 测试供应商 跟单 未分配 2026-11-15 已逾期 去处理 随单据状态自动关闭",
+            "采购跟单 PC-HR36RU · 大货样提交日期 QA261112 测试供应商 跟单 未分配 2026-11-19 已逾期 去处理 随单据状态自动关闭",
+            "采购跟单 PC-HR36RU · 出库日期 QA261112 测试供应商 跟单 未分配 2026-12-07 已逾期 去处理 随单据状态自动关闭",
+            "QC 查验 QC-YWXN9M PC-HR36RU / QA261112 测试供应商 / UIQA522-QC-01 自测保存与回读，请勿登记实际查验结果 QC 查验 系统管理员 2026-12-17 今日到期 去处理 随单据状态自动关闭"
+          ],
+          "sorting": 0
+        }
+      ]
+    },
+    "startShot": "screenshots/workspace-todos-base-1440.png",
+    "own": {
+      "route": "/workspace/todos",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n工作台\n72\n全局待办\n全局业务待办 4\n我创建的 11\n全部类型\n全部时效\n当前结果 11\n任务\t类型\t负责人\t截止时间\t操作\n\n任务\n\t\n类型\n\t\n负责人\n\t\n截止时间\n\t\n操作\n\n\nQA261112 自测待办\nQA261112 仅分配给测试操作者\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 01\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 02\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 03\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 04\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 05\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 06\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 07\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 08\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 09\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n1\n2",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "去处理",
+          false
+        ],
+        [
+          "完成",
+          false
+        ],
+        [
+          "改派",
+          false
+        ],
+        [
+          "取消",
+          false
+        ],
+        [
+          "去处理",
+          false
+        ],
+        [
+          "完成",
+          false
+        ],
+        [
+          "改派",
+          false
+        ],
+        [
+          "取消",
+          false
+        ],
+        [
+          "去处理",
+          false
+        ],
+        [
+          "完成",
+          false
+        ],
+        [
+          "改派",
+          false
+        ],
+        [
+          "取消",
+          false
+        ],
+        [
+          "去处理",
+          false
+        ],
+        [
+          "完成",
+          false
+        ],
+        [
+          "改派",
+          false
+        ],
+        [
+          "取消",
+          false
+        ],
+        [
+          "去处理",
+          false
+        ],
+        [
+          "完成",
+          false
+        ],
+        [
+          "改派",
+          false
+        ],
+        [
+          "取消",
+          false
+        ],
+        [
+          "去处理",
+          false
+        ],
+        [
+          "完成",
+          false
+        ],
+        [
+          "改派",
+          false
+        ],
+        [
+          "取消",
+          false
+        ],
+        [
+          "去处理",
+          false
+        ],
+        [
+          "完成",
+          false
+        ],
+        [
+          "改派",
+          false
+        ],
+        [
+          "取消",
+          false
+        ],
+        [
+          "去处理",
+          false
+        ],
+        [
+          "完成",
+          false
+        ],
+        [
+          "改派",
+          false
+        ],
+        [
+          "取消",
+          false
+        ],
+        [
+          "去处理",
+          false
+        ],
+        [
+          "完成",
+          false
+        ],
+        [
+          "改派",
+          false
+        ],
+        [
+          "取消",
+          false
+        ],
+        [
+          "去处理",
+          false
+        ],
+        [
+          "完成",
+          false
+        ],
+        [
+          "改派",
+          false
+        ],
+        [
+          "取消",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          false
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "任务",
+            "类型",
+            "负责人",
+            "截止时间",
+            "操作"
+          ],
+          "rows": [
+            "QA261112 自测待办 QA261112 仅分配给测试操作者 手动 系统管理员 未设置 未排期 去处理 完成 改派 取消",
+            "UIQA518 自建分页验收 01 分页专项测试资料。仅保留在当前账号。 手动 系统管理员 未设置 未排期 去处理 完成 改派 取消",
+            "UIQA518 自建分页验收 02 分页专项测试资料。仅保留在当前账号。 手动 系统管理员 未设置 未排期 去处理 完成 改派 取消",
+            "UIQA518 自建分页验收 03 分页专项测试资料。仅保留在当前账号。 手动 系统管理员 未设置 未排期 去处理 完成 改派 取消",
+            "UIQA518 自建分页验收 04 分页专项测试资料。仅保留在当前账号。 手动 系统管理员 未设置 未排期 去处理 完成 改派 取消",
+            "UIQA518 自建分页验收 05 分页专项测试资料。仅保留在当前账号。 手动 系统管理员 未设置 未排期 去处理 完成 改派 取消",
+            "UIQA518 自建分页验收 06 分页专项测试资料。仅保留在当前账号。 手动 系统管理员 未设置 未排期 去处理 完成 改派 取消",
+            "UIQA518 自建分页验收 07 分页专项测试资料。仅保留在当前账号。 手动 系统管理员 未设置 未排期 去处理 完成 改派 取消",
+            "UIQA518 自建分页验收 08 分页专项测试资料。仅保留在当前账号。 手动 系统管理员 未设置 未排期 去处理 完成 改派 取消",
+            "UIQA518 自建分页验收 09 分页专项测试资料。仅保留在当前账号。 手动 系统管理员 未设置 未排期 去处理 完成 改派 取消"
+          ],
+          "pager": "1\n2",
+          "sorting": 0
+        }
+      ]
+    },
+    "ownShot": "screenshots/workspace-todos-own-1440.png",
+    "last": {
+      "route": "/workspace/todos",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n工作台\n72\n全局待办\n全局业务待办 4\n我创建的 11\n全部类型\n全部时效\n当前结果 11\n任务\t类型\t负责人\t截止时间\t操作\n\n任务\n\t\n类型\n\t\n负责人\n\t\n截止时间\n\t\n操作\n\n\nQA261112 自测待办\nQA261112 仅分配给测试操作者\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 01\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 02\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 03\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 04\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 05\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 06\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 07\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 08\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 09\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n1\n2",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "去处理",
+          false
+        ],
+        [
+          "完成",
+          false
+        ],
+        [
+          "改派",
+          false
+        ],
+        [
+          "取消",
+          false
+        ],
+        [
+          "去处理",
+          false
+        ],
+        [
+          "完成",
+          false
+        ],
+        [
+          "改派",
+          false
+        ],
+        [
+          "取消",
+          false
+        ],
+        [
+          "去处理",
+          false
+        ],
+        [
+          "完成",
+          false
+        ],
+        [
+          "改派",
+          false
+        ],
+        [
+          "取消",
+          false
+        ],
+        [
+          "去处理",
+          false
+        ],
+        [
+          "完成",
+          false
+        ],
+        [
+          "改派",
+          false
+        ],
+        [
+          "取消",
+          false
+        ],
+        [
+          "去处理",
+          false
+        ],
+        [
+          "完成",
+          false
+        ],
+        [
+          "改派",
+          false
+        ],
+        [
+          "取消",
+          false
+        ],
+        [
+          "去处理",
+          false
+        ],
+        [
+          "完成",
+          false
+        ],
+        [
+          "改派",
+          false
+        ],
+        [
+          "取消",
+          false
+        ],
+        [
+          "去处理",
+          false
+        ],
+        [
+          "完成",
+          false
+        ],
+        [
+          "改派",
+          false
+        ],
+        [
+          "取消",
+          false
+        ],
+        [
+          "去处理",
+          false
+        ],
+        [
+          "完成",
+          false
+        ],
+        [
+          "改派",
+          false
+        ],
+        [
+          "取消",
+          false
+        ],
+        [
+          "去处理",
+          false
+        ],
+        [
+          "完成",
+          false
+        ],
+        [
+          "改派",
+          false
+        ],
+        [
+          "取消",
+          false
+        ],
+        [
+          "去处理",
+          false
+        ],
+        [
+          "完成",
+          false
+        ],
+        [
+          "改派",
+          false
+        ],
+        [
+          "取消",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          false
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "任务",
+            "类型",
+            "负责人",
+            "截止时间",
+            "操作"
+          ],
+          "rows": [
+            "QA261112 自测待办 QA261112 仅分配给测试操作者 手动 系统管理员 未设置 未排期 去处理 完成 改派 取消",
+            "UIQA518 自建分页验收 01 分页专项测试资料。仅保留在当前账号。 手动 系统管理员 未设置 未排期 去处理 完成 改派 取消",
+            "UIQA518 自建分页验收 02 分页专项测试资料。仅保留在当前账号。 手动 系统管理员 未设置 未排期 去处理 完成 改派 取消",
+            "UIQA518 自建分页验收 03 分页专项测试资料。仅保留在当前账号。 手动 系统管理员 未设置 未排期 去处理 完成 改派 取消",
+            "UIQA518 自建分页验收 04 分页专项测试资料。仅保留在当前账号。 手动 系统管理员 未设置 未排期 去处理 完成 改派 取消",
+            "UIQA518 自建分页验收 05 分页专项测试资料。仅保留在当前账号。 手动 系统管理员 未设置 未排期 去处理 完成 改派 取消",
+            "UIQA518 自建分页验收 06 分页专项测试资料。仅保留在当前账号。 手动 系统管理员 未设置 未排期 去处理 完成 改派 取消",
+            "UIQA518 自建分页验收 07 分页专项测试资料。仅保留在当前账号。 手动 系统管理员 未设置 未排期 去处理 完成 改派 取消",
+            "UIQA518 自建分页验收 08 分页专项测试资料。仅保留在当前账号。 手动 系统管理员 未设置 未排期 去处理 完成 改派 取消",
+            "UIQA518 自建分页验收 09 分页专项测试资料。仅保留在当前账号。 手动 系统管理员 未设置 未排期 去处理 完成 改派 取消"
+          ],
+          "pager": "1\n2",
+          "sorting": 0
+        }
+      ]
+    },
+    "lastShot": "screenshots/workspace-todos-own-end-1440.png",
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/workspace/todos",
+    "id": "D01",
+    "view": [
+      1280,
+      720
+    ],
+    "build": "index-D5rDLm6b.js",
+    "time": "2026-12-17T07:16:56.938Z",
+    "start": {
+      "route": "/workspace/todos",
+      "size": [
+        1280,
+        720
+      ],
+      "body": "业务模块\n\n工作台\n72\n全局待办\n全局业务待办 4\n我创建的 11\n全部类型\n全部时效\n当前结果 4\n任务\t类型\t负责人\t截止时间\t操作\n\n任务\n\t\n类型\n\t\n负责人\n\t\n截止时间\n\t\n操作\n\n\n采购跟单 PC-HR36RU · 确认样提交日期\nQA261112 测试供应商\n\t跟单\t未分配\t\n2026-11-15\n已逾期\n\t\n去处理\n随单据状态自动关闭\n\n\n采购跟单 PC-HR36RU · 大货样提交日期\nQA261112 测试供应商\n\t跟单\t未分配\t\n2026-11-19\n已逾期\n\t\n去处理\n随单据状态自动关闭\n\n\n采购跟单 PC-HR36RU · 出库日期\nQA261112 测试供应商\n\t跟单\t未分配\t\n2026-12-07\n已逾期\n\t\n去处理\n随单据状态自动关闭\n\n\nQC 查验 QC-YWXN9M\nPC-HR36RU / QA261112 测试供应商 / UIQA522-QC-01 自测保存与回读，请勿登记实际查验结果\n\tQC 查验\t系统管理员\t\n2026-12-17\n今日到期\n\t\n去处理\n随单据状态自动关闭",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "去处理",
+          false
+        ],
+        [
+          "去处理",
+          false
+        ],
+        [
+          "去处理",
+          false
+        ],
+        [
+          "去处理",
+          false
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "任务",
+            "类型",
+            "负责人",
+            "截止时间",
+            "操作"
+          ],
+          "rows": [
+            "采购跟单 PC-HR36RU · 确认样提交日期 QA261112 测试供应商 跟单 未分配 2026-11-15 已逾期 去处理 随单据状态自动关闭",
+            "采购跟单 PC-HR36RU · 大货样提交日期 QA261112 测试供应商 跟单 未分配 2026-11-19 已逾期 去处理 随单据状态自动关闭",
+            "采购跟单 PC-HR36RU · 出库日期 QA261112 测试供应商 跟单 未分配 2026-12-07 已逾期 去处理 随单据状态自动关闭",
+            "QC 查验 QC-YWXN9M PC-HR36RU / QA261112 测试供应商 / UIQA522-QC-01 自测保存与回读，请勿登记实际查验结果 QC 查验 系统管理员 2026-12-17 今日到期 去处理 随单据状态自动关闭"
+          ],
+          "sorting": 0
+        }
+      ]
+    },
+    "startShot": "screenshots/workspace-todos-base-1280.png",
+    "own": {
+      "route": "/workspace/todos",
+      "size": [
+        1280,
+        720
+      ],
+      "body": "业务模块\n\n工作台\n72\n全局待办\n全局业务待办 4\n我创建的 11\n全部类型\n全部时效\n当前结果 11\n任务\t类型\t负责人\t截止时间\t操作\n\n任务\n\t\n类型\n\t\n负责人\n\t\n截止时间\n\t\n操作\n\n\nQA261112 自测待办\nQA261112 仅分配给测试操作者\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 01\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 02\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 03\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 04\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 05\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 06\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 07\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 08\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 09\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n1\n2",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "去处理",
+          false
+        ],
+        [
+          "完成",
+          false
+        ],
+        [
+          "改派",
+          false
+        ],
+        [
+          "取消",
+          false
+        ],
+        [
+          "去处理",
+          false
+        ],
+        [
+          "完成",
+          false
+        ],
+        [
+          "改派",
+          false
+        ],
+        [
+          "取消",
+          false
+        ],
+        [
+          "去处理",
+          false
+        ],
+        [
+          "完成",
+          false
+        ],
+        [
+          "改派",
+          false
+        ],
+        [
+          "取消",
+          false
+        ],
+        [
+          "去处理",
+          false
+        ],
+        [
+          "完成",
+          false
+        ],
+        [
+          "改派",
+          false
+        ],
+        [
+          "取消",
+          false
+        ],
+        [
+          "去处理",
+          false
+        ],
+        [
+          "完成",
+          false
+        ],
+        [
+          "改派",
+          false
+        ],
+        [
+          "取消",
+          false
+        ],
+        [
+          "去处理",
+          false
+        ],
+        [
+          "完成",
+          false
+        ],
+        [
+          "改派",
+          false
+        ],
+        [
+          "取消",
+          false
+        ],
+        [
+          "去处理",
+          false
+        ],
+        [
+          "完成",
+          false
+        ],
+        [
+          "改派",
+          false
+        ],
+        [
+          "取消",
+          false
+        ],
+        [
+          "去处理",
+          false
+        ],
+        [
+          "完成",
+          false
+        ],
+        [
+          "改派",
+          false
+        ],
+        [
+          "取消",
+          false
+        ],
+        [
+          "去处理",
+          false
+        ],
+        [
+          "完成",
+          false
+        ],
+        [
+          "改派",
+          false
+        ],
+        [
+          "取消",
+          false
+        ],
+        [
+          "去处理",
+          false
+        ],
+        [
+          "完成",
+          false
+        ],
+        [
+          "改派",
+          false
+        ],
+        [
+          "取消",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          false
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "任务",
+            "类型",
+            "负责人",
+            "截止时间",
+            "操作"
+          ],
+          "rows": [
+            "QA261112 自测待办 QA261112 仅分配给测试操作者 手动 系统管理员 未设置 未排期 去处理 完成 改派 取消",
+            "UIQA518 自建分页验收 01 分页专项测试资料。仅保留在当前账号。 手动 系统管理员 未设置 未排期 去处理 完成 改派 取消",
+            "UIQA518 自建分页验收 02 分页专项测试资料。仅保留在当前账号。 手动 系统管理员 未设置 未排期 去处理 完成 改派 取消",
+            "UIQA518 自建分页验收 03 分页专项测试资料。仅保留在当前账号。 手动 系统管理员 未设置 未排期 去处理 完成 改派 取消",
+            "UIQA518 自建分页验收 04 分页专项测试资料。仅保留在当前账号。 手动 系统管理员 未设置 未排期 去处理 完成 改派 取消",
+            "UIQA518 自建分页验收 05 分页专项测试资料。仅保留在当前账号。 手动 系统管理员 未设置 未排期 去处理 完成 改派 取消",
+            "UIQA518 自建分页验收 06 分页专项测试资料。仅保留在当前账号。 手动 系统管理员 未设置 未排期 去处理 完成 改派 取消",
+            "UIQA518 自建分页验收 07 分页专项测试资料。仅保留在当前账号。 手动 系统管理员 未设置 未排期 去处理 完成 改派 取消",
+            "UIQA518 自建分页验收 08 分页专项测试资料。仅保留在当前账号。 手动 系统管理员 未设置 未排期 去处理 完成 改派 取消",
+            "UIQA518 自建分页验收 09 分页专项测试资料。仅保留在当前账号。 手动 系统管理员 未设置 未排期 去处理 完成 改派 取消"
+          ],
+          "pager": "1\n2",
+          "sorting": 0
+        }
+      ]
+    },
+    "ownShot": "screenshots/workspace-todos-own-1280.png",
+    "last": {
+      "route": "/workspace/todos",
+      "size": [
+        1280,
+        720
+      ],
+      "body": "业务模块\n\n工作台\n72\n全局待办\n全局业务待办 4\n我创建的 11\n全部类型\n全部时效\n当前结果 11\n任务\t类型\t负责人\t截止时间\t操作\n\n任务\n\t\n类型\n\t\n负责人\n\t\n截止时间\n\t\n操作\n\n\nQA261112 自测待办\nQA261112 仅分配给测试操作者\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 01\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 02\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 03\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 04\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 05\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 06\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 07\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 08\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 09\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n1\n2",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "去处理",
+          false
+        ],
+        [
+          "完成",
+          false
+        ],
+        [
+          "改派",
+          false
+        ],
+        [
+          "取消",
+          false
+        ],
+        [
+          "去处理",
+          false
+        ],
+        [
+          "完成",
+          false
+        ],
+        [
+          "改派",
+          false
+        ],
+        [
+          "取消",
+          false
+        ],
+        [
+          "去处理",
+          false
+        ],
+        [
+          "完成",
+          false
+        ],
+        [
+          "改派",
+          false
+        ],
+        [
+          "取消",
+          false
+        ],
+        [
+          "去处理",
+          false
+        ],
+        [
+          "完成",
+          false
+        ],
+        [
+          "改派",
+          false
+        ],
+        [
+          "取消",
+          false
+        ],
+        [
+          "去处理",
+          false
+        ],
+        [
+          "完成",
+          false
+        ],
+        [
+          "改派",
+          false
+        ],
+        [
+          "取消",
+          false
+        ],
+        [
+          "去处理",
+          false
+        ],
+        [
+          "完成",
+          false
+        ],
+        [
+          "改派",
+          false
+        ],
+        [
+          "取消",
+          false
+        ],
+        [
+          "去处理",
+          false
+        ],
+        [
+          "完成",
+          false
+        ],
+        [
+          "改派",
+          false
+        ],
+        [
+          "取消",
+          false
+        ],
+        [
+          "去处理",
+          false
+        ],
+        [
+          "完成",
+          false
+        ],
+        [
+          "改派",
+          false
+        ],
+        [
+          "取消",
+          false
+        ],
+        [
+          "去处理",
+          false
+        ],
+        [
+          "完成",
+          false
+        ],
+        [
+          "改派",
+          false
+        ],
+        [
+          "取消",
+          false
+        ],
+        [
+          "去处理",
+          false
+        ],
+        [
+          "完成",
+          false
+        ],
+        [
+          "改派",
+          false
+        ],
+        [
+          "取消",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          false
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "任务",
+            "类型",
+            "负责人",
+            "截止时间",
+            "操作"
+          ],
+          "rows": [
+            "QA261112 自测待办 QA261112 仅分配给测试操作者 手动 系统管理员 未设置 未排期 去处理 完成 改派 取消",
+            "UIQA518 自建分页验收 01 分页专项测试资料。仅保留在当前账号。 手动 系统管理员 未设置 未排期 去处理 完成 改派 取消",
+            "UIQA518 自建分页验收 02 分页专项测试资料。仅保留在当前账号。 手动 系统管理员 未设置 未排期 去处理 完成 改派 取消",
+            "UIQA518 自建分页验收 03 分页专项测试资料。仅保留在当前账号。 手动 系统管理员 未设置 未排期 去处理 完成 改派 取消",
+            "UIQA518 自建分页验收 04 分页专项测试资料。仅保留在当前账号。 手动 系统管理员 未设置 未排期 去处理 完成 改派 取消",
+            "UIQA518 自建分页验收 05 分页专项测试资料。仅保留在当前账号。 手动 系统管理员 未设置 未排期 去处理 完成 改派 取消",
+            "UIQA518 自建分页验收 06 分页专项测试资料。仅保留在当前账号。 手动 系统管理员 未设置 未排期 去处理 完成 改派 取消",
+            "UIQA518 自建分页验收 07 分页专项测试资料。仅保留在当前账号。 手动 系统管理员 未设置 未排期 去处理 完成 改派 取消",
+            "UIQA518 自建分页验收 08 分页专项测试资料。仅保留在当前账号。 手动 系统管理员 未设置 未排期 去处理 完成 改派 取消",
+            "UIQA518 自建分页验收 09 分页专项测试资料。仅保留在当前账号。 手动 系统管理员 未设置 未排期 去处理 完成 改派 取消"
+          ],
+          "pager": "1\n2",
+          "sorting": 0
+        }
+      ]
+    },
+    "lastShot": "screenshots/workspace-todos-own-end-1280.png",
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/workspace/todos",
+    "id": "D01",
+    "view": [
+      390,
+      844
+    ],
+    "build": "index-D5rDLm6b.js",
+    "time": "2026-12-17T07:16:58.985Z",
+    "start": {
+      "route": "/workspace/todos",
+      "size": [
+        390,
+        844
+      ],
+      "body": "业务模块\n\n工作台\n72\n全局待办\n全局业务待办 4\n我创建的 11\n全部类型\n全部时效\n当前结果 4\n任务\t类型\t负责人\t截止时间\t操作\n\n任务\n\t\n类型\n\t\n负责人\n\t\n截止时间\n\t\n操作\n\n\n采购跟单 PC-HR36RU · 确认样提交日期\nQA261112 测试供应商\n\t跟单\t未分配\t\n2026-11-15\n已逾期\n\t\n去处理\n随单据状态自动关闭\n\n\n采购跟单 PC-HR36RU · 大货样提交日期\nQA261112 测试供应商\n\t跟单\t未分配\t\n2026-11-19\n已逾期\n\t\n去处理\n随单据状态自动关闭\n\n\n采购跟单 PC-HR36RU · 出库日期\nQA261112 测试供应商\n\t跟单\t未分配\t\n2026-12-07\n已逾期\n\t\n去处理\n随单据状态自动关闭\n\n\nQC 查验 QC-YWXN9M\nPC-HR36RU / QA261112 测试供应商 / UIQA522-QC-01 自测保存与回读，请勿登记实际查验结果\n\tQC 查验\t系统管理员\t\n2026-12-17\n今日到期\n\t\n去处理\n随单据状态自动关闭",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "去处理",
+          false
+        ],
+        [
+          "去处理",
+          false
+        ],
+        [
+          "去处理",
+          false
+        ],
+        [
+          "去处理",
+          false
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "任务",
+            "类型",
+            "负责人",
+            "截止时间",
+            "操作"
+          ],
+          "rows": [
+            "采购跟单 PC-HR36RU · 确认样提交日期 QA261112 测试供应商 跟单 未分配 2026-11-15 已逾期 去处理 随单据状态自动关闭",
+            "采购跟单 PC-HR36RU · 大货样提交日期 QA261112 测试供应商 跟单 未分配 2026-11-19 已逾期 去处理 随单据状态自动关闭",
+            "采购跟单 PC-HR36RU · 出库日期 QA261112 测试供应商 跟单 未分配 2026-12-07 已逾期 去处理 随单据状态自动关闭",
+            "QC 查验 QC-YWXN9M PC-HR36RU / QA261112 测试供应商 / UIQA522-QC-01 自测保存与回读，请勿登记实际查验结果 QC 查验 系统管理员 2026-12-17 今日到期 去处理 随单据状态自动关闭"
+          ],
+          "sorting": 0
+        }
+      ]
+    },
+    "startShot": "screenshots/workspace-todos-base-390.png",
+    "own": {
+      "route": "/workspace/todos",
+      "size": [
+        390,
+        844
+      ],
+      "body": "业务模块\n\n工作台\n72\n全局待办\n全局业务待办 4\n我创建的 11\n全部类型\n全部时效\n当前结果 11\n任务\t类型\t负责人\t截止时间\t操作\n\n任务\n\t\n类型\n\t\n负责人\n\t\n截止时间\n\t\n操作\n\n\nQA261112 自测待办\nQA261112 仅分配给测试操作者\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 01\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 02\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 03\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 04\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 05\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 06\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 07\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 08\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 09\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n1\n2",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "去处理",
+          false
+        ],
+        [
+          "完成",
+          false
+        ],
+        [
+          "改派",
+          false
+        ],
+        [
+          "取消",
+          false
+        ],
+        [
+          "去处理",
+          false
+        ],
+        [
+          "完成",
+          false
+        ],
+        [
+          "改派",
+          false
+        ],
+        [
+          "取消",
+          false
+        ],
+        [
+          "去处理",
+          false
+        ],
+        [
+          "完成",
+          false
+        ],
+        [
+          "改派",
+          false
+        ],
+        [
+          "取消",
+          false
+        ],
+        [
+          "去处理",
+          false
+        ],
+        [
+          "完成",
+          false
+        ],
+        [
+          "改派",
+          false
+        ],
+        [
+          "取消",
+          false
+        ],
+        [
+          "去处理",
+          false
+        ],
+        [
+          "完成",
+          false
+        ],
+        [
+          "改派",
+          false
+        ],
+        [
+          "取消",
+          false
+        ],
+        [
+          "去处理",
+          false
+        ],
+        [
+          "完成",
+          false
+        ],
+        [
+          "改派",
+          false
+        ],
+        [
+          "取消",
+          false
+        ],
+        [
+          "去处理",
+          false
+        ],
+        [
+          "完成",
+          false
+        ],
+        [
+          "改派",
+          false
+        ],
+        [
+          "取消",
+          false
+        ],
+        [
+          "去处理",
+          false
+        ],
+        [
+          "完成",
+          false
+        ],
+        [
+          "改派",
+          false
+        ],
+        [
+          "取消",
+          false
+        ],
+        [
+          "去处理",
+          false
+        ],
+        [
+          "完成",
+          false
+        ],
+        [
+          "改派",
+          false
+        ],
+        [
+          "取消",
+          false
+        ],
+        [
+          "去处理",
+          false
+        ],
+        [
+          "完成",
+          false
+        ],
+        [
+          "改派",
+          false
+        ],
+        [
+          "取消",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          false
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "任务",
+            "类型",
+            "负责人",
+            "截止时间",
+            "操作"
+          ],
+          "rows": [
+            "QA261112 自测待办 QA261112 仅分配给测试操作者 手动 系统管理员 未设置 未排期 去处理 完成 改派 取消",
+            "UIQA518 自建分页验收 01 分页专项测试资料。仅保留在当前账号。 手动 系统管理员 未设置 未排期 去处理 完成 改派 取消",
+            "UIQA518 自建分页验收 02 分页专项测试资料。仅保留在当前账号。 手动 系统管理员 未设置 未排期 去处理 完成 改派 取消",
+            "UIQA518 自建分页验收 03 分页专项测试资料。仅保留在当前账号。 手动 系统管理员 未设置 未排期 去处理 完成 改派 取消",
+            "UIQA518 自建分页验收 04 分页专项测试资料。仅保留在当前账号。 手动 系统管理员 未设置 未排期 去处理 完成 改派 取消",
+            "UIQA518 自建分页验收 05 分页专项测试资料。仅保留在当前账号。 手动 系统管理员 未设置 未排期 去处理 完成 改派 取消",
+            "UIQA518 自建分页验收 06 分页专项测试资料。仅保留在当前账号。 手动 系统管理员 未设置 未排期 去处理 完成 改派 取消",
+            "UIQA518 自建分页验收 07 分页专项测试资料。仅保留在当前账号。 手动 系统管理员 未设置 未排期 去处理 完成 改派 取消",
+            "UIQA518 自建分页验收 08 分页专项测试资料。仅保留在当前账号。 手动 系统管理员 未设置 未排期 去处理 完成 改派 取消",
+            "UIQA518 自建分页验收 09 分页专项测试资料。仅保留在当前账号。 手动 系统管理员 未设置 未排期 去处理 完成 改派 取消"
+          ],
+          "pager": "1\n2",
+          "sorting": 0
+        }
+      ]
+    },
+    "ownShot": "screenshots/workspace-todos-own-390.png",
+    "last": {
+      "route": "/workspace/todos",
+      "size": [
+        390,
+        844
+      ],
+      "body": "业务模块\n\n工作台\n72\n全局待办\n全局业务待办 4\n我创建的 11\n全部类型\n全部时效\n当前结果 11\n任务\t类型\t负责人\t截止时间\t操作\n\n任务\n\t\n类型\n\t\n负责人\n\t\n截止时间\n\t\n操作\n\n\nQA261112 自测待办\nQA261112 仅分配给测试操作者\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 01\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 02\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 03\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 04\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 05\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 06\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 07\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 08\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n\n\nUIQA518 自建分页验收 09\n分页专项测试资料。仅保留在当前账号。\n\t手动\t系统管理员\t\n未设置\n未排期\n\t\n去处理\n完成\n改派\n取消\n1\n2",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "去处理",
+          false
+        ],
+        [
+          "完成",
+          false
+        ],
+        [
+          "改派",
+          false
+        ],
+        [
+          "取消",
+          false
+        ],
+        [
+          "去处理",
+          false
+        ],
+        [
+          "完成",
+          false
+        ],
+        [
+          "改派",
+          false
+        ],
+        [
+          "取消",
+          false
+        ],
+        [
+          "去处理",
+          false
+        ],
+        [
+          "完成",
+          false
+        ],
+        [
+          "改派",
+          false
+        ],
+        [
+          "取消",
+          false
+        ],
+        [
+          "去处理",
+          false
+        ],
+        [
+          "完成",
+          false
+        ],
+        [
+          "改派",
+          false
+        ],
+        [
+          "取消",
+          false
+        ],
+        [
+          "去处理",
+          false
+        ],
+        [
+          "完成",
+          false
+        ],
+        [
+          "改派",
+          false
+        ],
+        [
+          "取消",
+          false
+        ],
+        [
+          "去处理",
+          false
+        ],
+        [
+          "完成",
+          false
+        ],
+        [
+          "改派",
+          false
+        ],
+        [
+          "取消",
+          false
+        ],
+        [
+          "去处理",
+          false
+        ],
+        [
+          "完成",
+          false
+        ],
+        [
+          "改派",
+          false
+        ],
+        [
+          "取消",
+          false
+        ],
+        [
+          "去处理",
+          false
+        ],
+        [
+          "完成",
+          false
+        ],
+        [
+          "改派",
+          false
+        ],
+        [
+          "取消",
+          false
+        ],
+        [
+          "去处理",
+          false
+        ],
+        [
+          "完成",
+          false
+        ],
+        [
+          "改派",
+          false
+        ],
+        [
+          "取消",
+          false
+        ],
+        [
+          "去处理",
+          false
+        ],
+        [
+          "完成",
+          false
+        ],
+        [
+          "改派",
+          false
+        ],
+        [
+          "取消",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          false
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "任务",
+            "类型",
+            "负责人",
+            "截止时间",
+            "操作"
+          ],
+          "rows": [
+            "QA261112 自测待办 QA261112 仅分配给测试操作者 手动 系统管理员 未设置 未排期 去处理 完成 改派 取消",
+            "UIQA518 自建分页验收 01 分页专项测试资料。仅保留在当前账号。 手动 系统管理员 未设置 未排期 去处理 完成 改派 取消",
+            "UIQA518 自建分页验收 02 分页专项测试资料。仅保留在当前账号。 手动 系统管理员 未设置 未排期 去处理 完成 改派 取消",
+            "UIQA518 自建分页验收 03 分页专项测试资料。仅保留在当前账号。 手动 系统管理员 未设置 未排期 去处理 完成 改派 取消",
+            "UIQA518 自建分页验收 04 分页专项测试资料。仅保留在当前账号。 手动 系统管理员 未设置 未排期 去处理 完成 改派 取消",
+            "UIQA518 自建分页验收 05 分页专项测试资料。仅保留在当前账号。 手动 系统管理员 未设置 未排期 去处理 完成 改派 取消",
+            "UIQA518 自建分页验收 06 分页专项测试资料。仅保留在当前账号。 手动 系统管理员 未设置 未排期 去处理 完成 改派 取消",
+            "UIQA518 自建分页验收 07 分页专项测试资料。仅保留在当前账号。 手动 系统管理员 未设置 未排期 去处理 完成 改派 取消",
+            "UIQA518 自建分页验收 08 分页专项测试资料。仅保留在当前账号。 手动 系统管理员 未设置 未排期 去处理 完成 改派 取消",
+            "UIQA518 自建分页验收 09 分页专项测试资料。仅保留在当前账号。 手动 系统管理员 未设置 未排期 去处理 完成 改派 取消"
+          ],
+          "pager": "1\n2",
+          "sorting": 0
+        }
+      ]
+    },
+    "lastShot": "screenshots/workspace-todos-own-end-390.png",
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/workspace/notifications",
+    "id": "C08",
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-D5rDLm6b.js",
+    "time": "2026-12-17T07:21:50.690Z",
+    "start": {
+      "route": "/workspace/notifications",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n工作台\n72\n消息\n84\n全部已读\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「出库日期」已逾期 10 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 28 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 32 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\nQC 查验提醒\nQC 任务 QC-YWXN9M 将于 2026-12-17 到期（还剩 0 天），请及时安排查验\n提醒\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「出库日期」已逾期 9 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 27 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 31 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「出库日期」已逾期 8 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 26 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 30 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「出库日期」已逾期 7 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 25 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 29 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「出库日期」已逾期 6 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 24 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 28 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「出库日期」已逾期 5 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 23 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 27 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「出库日期」已逾期 4 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 22 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 26 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「出库日期」已逾期 3 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 21 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 25 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「出库日期」已逾期 2 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 20 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 24 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「出库日期」已逾期 1 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 19 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 23 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 18 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 22 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 17 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 21 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 16 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 20 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 15 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 19 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 14 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 18 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 13 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 17 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 12 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 16 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 11 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 15 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 10 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 14 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 9 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 13 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 8 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 12 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 7 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 11 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 6 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 10 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 5 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 9 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 4 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 8 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 3 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 7 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 2 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "全部已读",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ]
+      ],
+      "tables": []
+    },
+    "startShot": "screenshots/workspace-notifications-base-1440.png",
+    "notices": "业务模块\n\n工作台\n72\n消息\n84\n全部已读\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「出库日期」已逾期 10 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 28 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 32 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\nQC 查验提醒\nQC 任务 QC-YWXN9M 将于 2026-12-17 到期（还剩 0 天），请及时安排查验\n提醒\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「出库日期」已逾期 9 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 27 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 31 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「出库日期」已逾期 8 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 26 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 30 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「出库日期」已逾期 7 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 25 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 29 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「出库日期」已逾期 6 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 24 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 28 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「出库日期」已逾期 5 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 23 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 27 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「出库日期」已逾期 4 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 22 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 26 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「出库日期」已逾期 3 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 21 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 25 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「出库日期」已逾期 2 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 20 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 24 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「出库日期」已逾期 1 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 19 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 23 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 18 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 22 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 17 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 21 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 16 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 20 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 15 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 19 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 14 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 18 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 13 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 17 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 12 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 16 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 11 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 15 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 10 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 14 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 9 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 13 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 8 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 12 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 7 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 11 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 6 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 10 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 5 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 9 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 4 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 8 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 3 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 7 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 2 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 6 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 1 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 5 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 4 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 3 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n审批通知\n演示财务主管 已审批通过付款 PR-PG3X2P\n已通过\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 2 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 1 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n审批通知\n演示业务主管 已审批通过出口报价 QT-A33KVZ\n已通过\n已读\n查看单据\n删除\n审批通知\n演示业务主管 驳回了出口报价 QT-A33KVZ，原因：QA261112 驳回测试\n提醒\n已读\n查看单据\n删除\n审批通知\n演示财务主管 已审批通过报销单 QA261112-RB01\n已通过\n已读\n查看单据\n删除\n审批通知\n演示财务主管 已审批通过合作方费用付款 FPR-G7WTAX\n已通过\n已读\n查看单据\n删除\n审批通知\n演示业务主管 已审批通过寄样单 SD-CXE849\n已通过\n已读\n查看单据\n删除\n审批通知\n演示财务主管 已审批通过付款 PR-ZAWWF6\n已通过\n已读\n查看单据\n删除\n审批通知\n演示财务主管 已审批通过付款 PR-GZN8H6\n已通过\n已读\n查看单据\n删除\n审批通知\n演示业务主管 已审批通过出库单 XP-OUT-33A95C\n已通过\n已读\n查看单据\n删除\n审批通知\n演示业务主管 已审批通过出运计划 SP-DAEPEG\n已通过\n已读\n查看单据\n删除\n审批通知\n演示业务主管 已审批通过入库单 XP-IN-MVU9CU\n已通过\n已读\n查看单据\n删除\n审批通知\n演示业务主管 已审批通过采购合同 PC-HR36RU\n已通过\n已读\n查看单据\n删除\n审批通知\n演示业务主管 已审批通过出口合同 EC-F8D7RX\n已通过\n已读\n查看单据\n删除",
+    "endShot": "screenshots/workspace-notifications-notices-bottom-1440.png",
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/workspace/notifications",
+    "id": "C08",
+    "view": [
+      1280,
+      720
+    ],
+    "build": "index-D5rDLm6b.js",
+    "time": "2026-12-17T07:21:51.636Z",
+    "start": {
+      "route": "/workspace/notifications",
+      "size": [
+        1280,
+        720
+      ],
+      "body": "业务模块\n\n工作台\n72\n消息\n84\n全部已读\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「出库日期」已逾期 10 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 28 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 32 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\nQC 查验提醒\nQC 任务 QC-YWXN9M 将于 2026-12-17 到期（还剩 0 天），请及时安排查验\n提醒\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「出库日期」已逾期 9 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 27 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 31 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「出库日期」已逾期 8 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 26 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 30 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「出库日期」已逾期 7 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 25 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 29 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「出库日期」已逾期 6 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 24 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 28 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「出库日期」已逾期 5 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 23 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 27 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「出库日期」已逾期 4 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 22 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 26 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「出库日期」已逾期 3 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 21 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 25 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「出库日期」已逾期 2 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 20 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 24 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「出库日期」已逾期 1 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 19 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 23 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 18 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 22 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 17 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 21 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 16 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 20 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 15 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 19 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 14 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 18 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 13 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 17 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 12 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 16 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 11 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 15 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 10 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 14 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 9 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 13 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 8 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 12 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 7 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 11 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 6 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 10 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 5 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 9 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 4 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 8 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 3 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 7 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 2 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "全部已读",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ]
+      ],
+      "tables": []
+    },
+    "startShot": "screenshots/workspace-notifications-base-1280.png",
+    "notices": "业务模块\n\n工作台\n72\n消息\n84\n全部已读\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「出库日期」已逾期 10 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 28 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 32 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\nQC 查验提醒\nQC 任务 QC-YWXN9M 将于 2026-12-17 到期（还剩 0 天），请及时安排查验\n提醒\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「出库日期」已逾期 9 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 27 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 31 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「出库日期」已逾期 8 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 26 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 30 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「出库日期」已逾期 7 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 25 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 29 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「出库日期」已逾期 6 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 24 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 28 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「出库日期」已逾期 5 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 23 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 27 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「出库日期」已逾期 4 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 22 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 26 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「出库日期」已逾期 3 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 21 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 25 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「出库日期」已逾期 2 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 20 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 24 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「出库日期」已逾期 1 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 19 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 23 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 18 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 22 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 17 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 21 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 16 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 20 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 15 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 19 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 14 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 18 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 13 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 17 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 12 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 16 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 11 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 15 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 10 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 14 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 9 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 13 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 8 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 12 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 7 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 11 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 6 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 10 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 5 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 9 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 4 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 8 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 3 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 7 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 2 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 6 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 1 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 5 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 4 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 3 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n审批通知\n演示财务主管 已审批通过付款 PR-PG3X2P\n已通过\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 2 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 1 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n审批通知\n演示业务主管 已审批通过出口报价 QT-A33KVZ\n已通过\n已读\n查看单据\n删除\n审批通知\n演示业务主管 驳回了出口报价 QT-A33KVZ，原因：QA261112 驳回测试\n提醒\n已读\n查看单据\n删除\n审批通知\n演示财务主管 已审批通过报销单 QA261112-RB01\n已通过\n已读\n查看单据\n删除\n审批通知\n演示财务主管 已审批通过合作方费用付款 FPR-G7WTAX\n已通过\n已读\n查看单据\n删除\n审批通知\n演示业务主管 已审批通过寄样单 SD-CXE849\n已通过\n已读\n查看单据\n删除\n审批通知\n演示财务主管 已审批通过付款 PR-ZAWWF6\n已通过\n已读\n查看单据\n删除\n审批通知\n演示财务主管 已审批通过付款 PR-GZN8H6\n已通过\n已读\n查看单据\n删除\n审批通知\n演示业务主管 已审批通过出库单 XP-OUT-33A95C\n已通过\n已读\n查看单据\n删除\n审批通知\n演示业务主管 已审批通过出运计划 SP-DAEPEG\n已通过\n已读\n查看单据\n删除\n审批通知\n演示业务主管 已审批通过入库单 XP-IN-MVU9CU\n已通过\n已读\n查看单据\n删除\n审批通知\n演示业务主管 已审批通过采购合同 PC-HR36RU\n已通过\n已读\n查看单据\n删除\n审批通知\n演示业务主管 已审批通过出口合同 EC-F8D7RX\n已通过\n已读\n查看单据\n删除",
+    "endShot": "screenshots/workspace-notifications-notices-bottom-1280.png",
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/workspace/notifications",
+    "id": "C08",
+    "view": [
+      390,
+      844
+    ],
+    "build": "index-D5rDLm6b.js",
+    "time": "2026-12-17T07:21:52.521Z",
+    "start": {
+      "route": "/workspace/notifications",
+      "size": [
+        390,
+        844
+      ],
+      "body": "业务模块\n\n工作台\n72\n消息\n84\n全部已读\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「出库日期」已逾期 10 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 28 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 32 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\nQC 查验提醒\nQC 任务 QC-YWXN9M 将于 2026-12-17 到期（还剩 0 天），请及时安排查验\n提醒\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「出库日期」已逾期 9 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 27 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 31 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「出库日期」已逾期 8 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 26 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 30 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「出库日期」已逾期 7 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 25 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 29 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「出库日期」已逾期 6 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 24 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 28 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「出库日期」已逾期 5 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 23 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 27 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「出库日期」已逾期 4 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 22 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 26 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「出库日期」已逾期 3 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 21 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 25 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「出库日期」已逾期 2 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 20 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 24 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「出库日期」已逾期 1 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 19 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 23 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 18 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 22 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 17 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 21 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 16 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 20 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 15 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 19 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 14 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 18 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 13 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 17 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 12 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 16 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 11 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 15 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 10 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 14 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 9 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 13 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 8 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 12 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 7 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 11 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 6 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 10 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 5 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 9 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 4 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 8 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 3 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 7 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 2 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "全部已读",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ],
+        [
+          "处理",
+          false
+        ],
+        [
+          "查看单据",
+          false
+        ],
+        [
+          "删除",
+          false
+        ]
+      ],
+      "tables": []
+    },
+    "startShot": "screenshots/workspace-notifications-base-390.png",
+    "notices": "业务模块\n\n工作台\n72\n消息\n84\n全部已读\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「出库日期」已逾期 10 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 28 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 32 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\nQC 查验提醒\nQC 任务 QC-YWXN9M 将于 2026-12-17 到期（还剩 0 天），请及时安排查验\n提醒\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「出库日期」已逾期 9 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 27 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 31 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「出库日期」已逾期 8 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 26 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 30 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「出库日期」已逾期 7 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 25 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 29 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「出库日期」已逾期 6 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 24 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 28 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「出库日期」已逾期 5 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 23 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 27 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「出库日期」已逾期 4 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 22 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 26 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「出库日期」已逾期 3 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 21 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 25 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「出库日期」已逾期 2 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 20 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 24 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「出库日期」已逾期 1 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 19 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 23 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 18 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 22 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 17 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 21 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 16 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 20 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 15 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 19 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 14 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 18 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 13 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 17 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 12 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 16 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 11 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 15 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 10 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 14 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 9 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 13 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 8 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 12 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 7 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 11 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 6 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 10 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 5 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 9 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 4 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 8 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 3 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 7 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 2 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 6 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「大货样提交日期」已逾期 1 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 5 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 4 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 3 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n审批通知\n演示财务主管 已审批通过付款 PR-PG3X2P\n已通过\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 2 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「确认样提交日期」已逾期 1 天，请尽快更新进度\n高优先级\n处理\n查看单据\n删除\n审批通知\n演示业务主管 已审批通过出口报价 QT-A33KVZ\n已通过\n已读\n查看单据\n删除\n审批通知\n演示业务主管 驳回了出口报价 QT-A33KVZ，原因：QA261112 驳回测试\n提醒\n已读\n查看单据\n删除\n审批通知\n演示财务主管 已审批通过报销单 QA261112-RB01\n已通过\n已读\n查看单据\n删除\n审批通知\n演示财务主管 已审批通过合作方费用付款 FPR-G7WTAX\n已通过\n已读\n查看单据\n删除\n审批通知\n演示业务主管 已审批通过寄样单 SD-CXE849\n已通过\n已读\n查看单据\n删除\n审批通知\n演示财务主管 已审批通过付款 PR-ZAWWF6\n已通过\n已读\n查看单据\n删除\n审批通知\n演示财务主管 已审批通过付款 PR-GZN8H6\n已通过\n已读\n查看单据\n删除\n审批通知\n演示业务主管 已审批通过出库单 XP-OUT-33A95C\n已通过\n已读\n查看单据\n删除\n审批通知\n演示业务主管 已审批通过出运计划 SP-DAEPEG\n已通过\n已读\n查看单据\n删除\n审批通知\n演示业务主管 已审批通过入库单 XP-IN-MVU9CU\n已通过\n已读\n查看单据\n删除\n审批通知\n演示业务主管 已审批通过采购合同 PC-HR36RU\n已通过\n已读\n查看单据\n删除\n审批通知\n演示业务主管 已审批通过出口合同 EC-F8D7RX\n已通过\n已读\n查看单据\n删除",
+    "endShot": "screenshots/workspace-notifications-notices-bottom-390.png",
+    "result": "已采证",
+    "done": true
+  }
+]

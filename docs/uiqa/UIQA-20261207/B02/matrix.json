@@ -67,9 +67,24 @@
         "expected": "文案准确区分原因；分别提供创建、清空条件、重试等适当入口，不一律显示暂无数据",
         "result": "未测",
         "evidence": [
-          "continuation/errors-reverify.json"
+          "continuation/errors-reverify.json",
+          "../../UIQA-20261217/round-525/逐项执行台账.md",
+          "../../UIQA-20261217/round-525/screenshots/quality-inspections-list-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/quality-inspections-list-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/quality-inspections-list-390.png",
+          "../../UIQA-20261217/round-525/screenshots/quality-inspections-fail-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/quality-inspections-recovered-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/quality-inspections-reset-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/quality-inspections-search-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/quality-inspections-empty-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/quality-inspections-reset-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/quality-inspections-search-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/quality-inspections-empty-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/quality-inspections-reset-390.png",
+          "../../UIQA-20261217/round-525/screenshots/quality-inspections-search-390.png",
+          "../../UIQA-20261217/round-525/screenshots/quality-inspections-empty-390.png"
         ],
-        "reason": "主列表有数据/无匹配/失败重试已测；真实未建档空库状态缺样本，未删除或造数"
+        "reason": "2026-12-17 UIQA525。网络恢复后重试已离开失败态。安全关键词返回空结果并提供清空。当前账套已有记录，无法同时验证首次建档空态。"
       },
       {
         "id": "A06",
@@ -361,9 +376,16 @@
         "expected": "页码、总数、行顺序正确；变化后不会停在没有结果的失效页；无测试数据则记未测",
         "result": "未测",
         "evidence": [
-          "continuation/page-size-reverify.json"
+          "continuation/page-size-reverify.json",
+          "../../UIQA-20261217/round-525/逐项执行台账.md",
+          "../../UIQA-20261217/round-525/screenshots/quality-inspections-list-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/quality-inspections-list-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/quality-inspections-list-390.png",
+          "../../UIQA-20261217/round-525/screenshots/quality-inspections-page-choices-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/quality-inspections-small-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/quality-inspections-page-reset-1440.png"
         ],
-        "reason": "每页 20 条设置与三档刷新保留通过；数据量不足 20 条，无法实际翻多页。手机端不声称已操作隐藏的页容量入口"
+        "reason": "2026-12-17 UIQA525。首表 2 条。最小选项每页 20 条，只有第 1 页，未见排序入口。缺可合法补足的 19 条独立记录，不能验证第二页和页码回退。"
       },
       {
         "id": "C07",
@@ -682,48 +704,114 @@
         "action": "用页面上传入口选择真实测试文件",
         "expected": "实际选择文件并得到上传结果；不能填图片URL或只检查按钮存在来代替上传",
         "result": "未测",
-        "evidence": [],
-        "reason": "上传、替换、删除、保存链路未获业务写入授权；已存图片的只读查看不替代这些步骤"
+        "evidence": [
+          "../../UIQA-20261217/round-525/逐项执行台账.md",
+          "../../UIQA-20261217/round-525/screenshots/quality-inspections-list-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/quality-inspections-list-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/quality-inspections-list-390.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-quality-inspections-0-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-quality-inspections-1-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-quality-inspections-0-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-quality-inspections-1-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-quality-inspections-0-390.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-quality-inspections-1-390.png"
+        ],
+        "reason": "2026-12-17 UIQA525。QC-YWXN9M 待查验，QC-8TXV57 已完成。两个详情均无凭证附件，未获实际开始查验或提交查验结论授权，不能在该状态操作附件。"
       },
       {
         "id": "E02",
         "action": "看预览，再保存并刷新查看",
         "expected": "图片能加载、比例正确、文件名可读；保存后提供缩略图/查看入口，不退化为两列内部长路径",
         "result": "未测",
-        "evidence": [],
-        "reason": "上传、替换、删除、保存链路未获业务写入授权；已存图片的只读查看不替代这些步骤"
+        "evidence": [
+          "../../UIQA-20261217/round-525/逐项执行台账.md",
+          "../../UIQA-20261217/round-525/screenshots/quality-inspections-list-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/quality-inspections-list-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/quality-inspections-list-390.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-quality-inspections-0-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-quality-inspections-1-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-quality-inspections-0-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-quality-inspections-1-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-quality-inspections-0-390.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-quality-inspections-1-390.png"
+        ],
+        "reason": "2026-12-17 UIQA525。QC-YWXN9M 待查验，QC-8TXV57 已完成。两个详情均无凭证附件，未获实际开始查验或提交查验结论授权，不能在该状态操作附件。"
       },
       {
         "id": "E03",
         "action": "点击已有缩略图替换（该产品约定如此时）",
         "expected": "入口可发现；仅替换目标图片，其他图片不丢失；详情页点击图片用于查看，不误触编辑",
         "result": "未测",
-        "evidence": [],
-        "reason": "上传、替换、删除、保存链路未获业务写入授权；已存图片的只读查看不替代这些步骤"
+        "evidence": [
+          "../../UIQA-20261217/round-525/逐项执行台账.md",
+          "../../UIQA-20261217/round-525/screenshots/quality-inspections-list-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/quality-inspections-list-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/quality-inspections-list-390.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-quality-inspections-0-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-quality-inspections-1-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-quality-inspections-0-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-quality-inspections-1-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-quality-inspections-0-390.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-quality-inspections-1-390.png"
+        ],
+        "reason": "2026-12-17 UIQA525。QC-YWXN9M 待查验，QC-8TXV57 已完成。两个详情均无凭证附件，未获实际开始查验或提交查验结论授权，不能在该状态操作附件。"
       },
       {
         "id": "E04",
         "action": "多选添加、删除、主图与顺序（功能存在时）",
         "expected": "数量正确、添加入口持续可用，删除作用于目标图；主图规则明确，保存刷新后状态保留",
         "result": "未测",
-        "evidence": [],
-        "reason": "上传、替换、删除、保存链路未获业务写入授权；已存图片的只读查看不替代这些步骤"
+        "evidence": [
+          "../../UIQA-20261217/round-525/逐项执行台账.md",
+          "../../UIQA-20261217/round-525/screenshots/quality-inspections-list-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/quality-inspections-list-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/quality-inspections-list-390.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-quality-inspections-0-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-quality-inspections-1-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-quality-inspections-0-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-quality-inspections-1-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-quality-inspections-0-390.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-quality-inspections-1-390.png"
+        ],
+        "reason": "2026-12-17 UIQA525。QC-YWXN9M 待查验，QC-8TXV57 已完成。两个详情均无凭证附件，未获实际开始查验或提交查验结论授权，不能在该状态操作附件。"
       },
       {
         "id": "E05",
         "action": "选择超限/不支持的无害测试文件",
         "expected": "明确拒绝并就地提示；原图保留，表单数据不丢失。不得上传恶意文件或真实敏感资料",
         "result": "未测",
-        "evidence": [],
-        "reason": "上传、替换、删除、保存链路未获业务写入授权；已存图片的只读查看不替代这些步骤"
+        "evidence": [
+          "../../UIQA-20261217/round-525/逐项执行台账.md",
+          "../../UIQA-20261217/round-525/screenshots/quality-inspections-list-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/quality-inspections-list-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/quality-inspections-list-390.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-quality-inspections-0-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-quality-inspections-1-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-quality-inspections-0-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-quality-inspections-1-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-quality-inspections-0-390.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-quality-inspections-1-390.png"
+        ],
+        "reason": "2026-12-17 UIQA525。QC-YWXN9M 待查验，QC-8TXV57 已完成。两个详情均无凭证附件，未获实际开始查验或提交查验结论授权，不能在该状态操作附件。"
       },
       {
         "id": "E06",
         "action": "点击缩略图、“查看原图”或附件下载",
         "expected": "实际打开/下载的是预期文件；没有404、空白页或只打开登录页；只读文件打开与上传权限分开",
         "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+        "evidence": [
+          "../../UIQA-20261217/round-525/逐项执行台账.md",
+          "../../UIQA-20261217/round-525/screenshots/quality-inspections-list-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/quality-inspections-list-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/quality-inspections-list-390.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-quality-inspections-0-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-quality-inspections-1-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-quality-inspections-0-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-quality-inspections-1-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-quality-inspections-0-390.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-quality-inspections-1-390.png"
+        ],
+        "reason": "2026-12-17 UIQA525。QC-YWXN9M 待查验，QC-8TXV57 已完成。两个详情均无凭证附件，未获实际开始查验或提交查验结论授权，不能在该状态操作附件。"
       },
       {
         "id": "F01",
@@ -995,9 +1083,19 @@
         "result": "未测",
         "evidence": [
           "continuation/detail-consistency.json",
-          "continuation/sample-original-record.json"
+          "continuation/sample-original-record.json",
+          "../../UIQA-20261217/round-525/逐项执行台账.md",
+          "../../UIQA-20261217/round-525/screenshots/quality-inspections-list-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/quality-inspections-list-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/quality-inspections-list-390.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-quality-inspections-0-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-quality-inspections-1-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-quality-inspections-0-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-quality-inspections-1-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-quality-inspections-0-390.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-quality-inspections-1-390.png"
         ],
-        "reason": "已有记录的状态/数量已核对：100−21−20=59，样品 3−1=2；其他记录状态、口径与授权闭环尚未完整覆盖"
+        "reason": "2026-12-17 UIQA525。查看现有列表、汇总及可用明细。当前可见样本未提供同一异常的多处显示可比对，未主动制造超额或负值。"
       },
       {
         "id": "F05",
@@ -1220,9 +1318,24 @@
         "expected": "文案准确区分原因；分别提供创建、清空条件、重试等适当入口，不一律显示暂无数据",
         "result": "未测",
         "evidence": [
-          "continuation/errors-reverify.json"
+          "continuation/errors-reverify.json",
+          "../../UIQA-20261217/round-525/逐项执行台账.md",
+          "../../UIQA-20261217/round-525/screenshots/quality-tasks-list-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/quality-tasks-list-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/quality-tasks-list-390.png",
+          "../../UIQA-20261217/round-525/screenshots/quality-tasks-fail-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/quality-tasks-recovered-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/quality-tasks-reset-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/quality-tasks-search-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/quality-tasks-empty-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/quality-tasks-reset-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/quality-tasks-search-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/quality-tasks-empty-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/quality-tasks-reset-390.png",
+          "../../UIQA-20261217/round-525/screenshots/quality-tasks-search-390.png",
+          "../../UIQA-20261217/round-525/screenshots/quality-tasks-empty-390.png"
         ],
-        "reason": "主列表有数据/无匹配/失败重试已测；真实未建档空库状态缺样本，未删除或造数"
+        "reason": "2026-12-17 UIQA525。网络恢复后重试已离开失败态。安全关键词返回空结果并提供清空。当前账套已有记录，无法同时验证首次建档空态。"
       },
       {
         "id": "A06",
@@ -1492,9 +1605,16 @@
         "expected": "页码、总数、行顺序正确；变化后不会停在没有结果的失效页；无测试数据则记未测",
         "result": "未测",
         "evidence": [
-          "continuation/page-size-reverify.json"
+          "continuation/page-size-reverify.json",
+          "../../UIQA-20261217/round-525/逐项执行台账.md",
+          "../../UIQA-20261217/round-525/screenshots/quality-tasks-list-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/quality-tasks-list-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/quality-tasks-list-390.png",
+          "../../UIQA-20261217/round-525/screenshots/quality-tasks-page-choices-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/quality-tasks-small-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/quality-tasks-page-reset-1440.png"
         ],
-        "reason": "每页 20 条设置与三档刷新保留通过；数据量不足 20 条，无法实际翻多页。手机端不声称已操作隐藏的页容量入口"
+        "reason": "2026-12-17 UIQA525。首表 2 条。最小选项每页 20 条，只有第 1 页，未见排序入口。缺可合法补足的 19 条独立记录，不能验证第二页和页码回退。"
       },
       {
         "id": "C07",
@@ -1582,9 +1702,25 @@
         "result": "未测",
         "evidence": [
           "continuation/warehouse-location-reverify.json",
-          "continuation/remote-select-error-reverify.json"
+          "continuation/remote-select-error-reverify.json",
+          "../../UIQA-20261217/round-525/逐项执行台账.md",
+          "../../UIQA-20261217/round-525/screenshots/quality-tasks-list-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/quality-tasks-list-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/quality-tasks-list-390.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-quality-tasks-0-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-quality-tasks-1-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-quality-tasks-0-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-quality-tasks-1-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-quality-tasks-0-390.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-quality-tasks-1-390.png",
+          "../../UIQA-20261217/round-525/screenshots/form-quality-tasks-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/bottom-quality-tasks-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/form-quality-tasks-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/bottom-quality-tasks-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/form-quality-tasks-390.png",
+          "../../UIQA-20261217/round-525/screenshots/bottom-quality-tasks-390.png"
         ],
-        "reason": "主流程关联选择和清空已部分验证；其余关联对象组合缺样本或尚未逐项操作。"
+        "reason": "2026-12-17 UIQA525。已完成单只读，待查验单仅打开排期弹窗。未推进查验，未进入关联录入状态。"
       },
       {
         "id": "D03",
@@ -1593,9 +1729,25 @@
         "result": "未测",
         "evidence": [
           "continuation/warehouse-location-reverify.json",
-          "continuation/remote-select-error-reverify.json"
+          "continuation/remote-select-error-reverify.json",
+          "../../UIQA-20261217/round-525/逐项执行台账.md",
+          "../../UIQA-20261217/round-525/screenshots/quality-tasks-list-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/quality-tasks-list-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/quality-tasks-list-390.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-quality-tasks-0-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-quality-tasks-1-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-quality-tasks-0-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-quality-tasks-1-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-quality-tasks-0-390.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-quality-tasks-1-390.png",
+          "../../UIQA-20261217/round-525/screenshots/form-quality-tasks-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/bottom-quality-tasks-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/form-quality-tasks-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/bottom-quality-tasks-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/form-quality-tasks-390.png",
+          "../../UIQA-20261217/round-525/screenshots/bottom-quality-tasks-390.png"
         ],
-        "reason": "主流程关联选择和清空已部分验证；其余关联对象组合缺样本或尚未逐项操作。"
+        "reason": "2026-12-17 UIQA525。待查验任务只在排期弹窗操作，未进入正式查验中的关联切换。"
       },
       {
         "id": "D04",
@@ -1705,9 +1857,19 @@
         "expected": "所有字段、帮助文字和每段按钮可达；固定标题/底栏不遮住最终可操作内容",
         "result": "未测",
         "evidence": [
-          "continuation/lifecycle-reverify.json"
+          "continuation/lifecycle-reverify.json",
+          "../../UIQA-20261217/round-525/逐项执行台账.md",
+          "../../UIQA-20261217/round-525/screenshots/quality-tasks-list-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/quality-tasks-list-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/quality-tasks-list-390.png",
+          "../../UIQA-20261217/round-525/screenshots/form-quality-tasks-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/bottom-quality-tasks-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/form-quality-tasks-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/bottom-quality-tasks-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/form-quality-tasks-390.png",
+          "../../UIQA-20261217/round-525/screenshots/bottom-quality-tasks-390.png"
         ],
-        "reason": "10 个主要新增/生成表单三档默认、草稿、关闭重开已测，焦点与滚动已记录；其他编辑/处理分支及切换记录尚未完整覆盖"
+        "reason": "2026-12-17 UIQA525。三档排期表单没有内滚动，末端保存可命中。正式查验的多段长表单需先开始查验，未进入。"
       },
       {
         "id": "D07",
@@ -1806,48 +1968,114 @@
         "action": "用页面上传入口选择真实测试文件",
         "expected": "实际选择文件并得到上传结果；不能填图片URL或只检查按钮存在来代替上传",
         "result": "未测",
-        "evidence": [],
-        "reason": "上传、替换、删除、保存链路未获业务写入授权；已存图片的只读查看不替代这些步骤"
+        "evidence": [
+          "../../UIQA-20261217/round-525/逐项执行台账.md",
+          "../../UIQA-20261217/round-525/screenshots/quality-tasks-list-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/quality-tasks-list-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/quality-tasks-list-390.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-quality-tasks-0-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-quality-tasks-1-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-quality-tasks-0-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-quality-tasks-1-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-quality-tasks-0-390.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-quality-tasks-1-390.png"
+        ],
+        "reason": "2026-12-17 UIQA525。QC-YWXN9M 待查验，QC-8TXV57 已完成。两个详情均无凭证附件，未获实际开始查验或提交查验结论授权，不能在该状态操作附件。"
       },
       {
         "id": "E02",
         "action": "看预览，再保存并刷新查看",
         "expected": "图片能加载、比例正确、文件名可读；保存后提供缩略图/查看入口，不退化为两列内部长路径",
         "result": "未测",
-        "evidence": [],
-        "reason": "上传、替换、删除、保存链路未获业务写入授权；已存图片的只读查看不替代这些步骤"
+        "evidence": [
+          "../../UIQA-20261217/round-525/逐项执行台账.md",
+          "../../UIQA-20261217/round-525/screenshots/quality-tasks-list-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/quality-tasks-list-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/quality-tasks-list-390.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-quality-tasks-0-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-quality-tasks-1-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-quality-tasks-0-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-quality-tasks-1-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-quality-tasks-0-390.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-quality-tasks-1-390.png"
+        ],
+        "reason": "2026-12-17 UIQA525。QC-YWXN9M 待查验，QC-8TXV57 已完成。两个详情均无凭证附件，未获实际开始查验或提交查验结论授权，不能在该状态操作附件。"
       },
       {
         "id": "E03",
         "action": "点击已有缩略图替换（该产品约定如此时）",
         "expected": "入口可发现；仅替换目标图片，其他图片不丢失；详情页点击图片用于查看，不误触编辑",
         "result": "未测",
-        "evidence": [],
-        "reason": "上传、替换、删除、保存链路未获业务写入授权；已存图片的只读查看不替代这些步骤"
+        "evidence": [
+          "../../UIQA-20261217/round-525/逐项执行台账.md",
+          "../../UIQA-20261217/round-525/screenshots/quality-tasks-list-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/quality-tasks-list-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/quality-tasks-list-390.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-quality-tasks-0-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-quality-tasks-1-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-quality-tasks-0-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-quality-tasks-1-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-quality-tasks-0-390.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-quality-tasks-1-390.png"
+        ],
+        "reason": "2026-12-17 UIQA525。QC-YWXN9M 待查验，QC-8TXV57 已完成。两个详情均无凭证附件，未获实际开始查验或提交查验结论授权，不能在该状态操作附件。"
       },
       {
         "id": "E04",
         "action": "多选添加、删除、主图与顺序（功能存在时）",
         "expected": "数量正确、添加入口持续可用，删除作用于目标图；主图规则明确，保存刷新后状态保留",
         "result": "未测",
-        "evidence": [],
-        "reason": "上传、替换、删除、保存链路未获业务写入授权；已存图片的只读查看不替代这些步骤"
+        "evidence": [
+          "../../UIQA-20261217/round-525/逐项执行台账.md",
+          "../../UIQA-20261217/round-525/screenshots/quality-tasks-list-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/quality-tasks-list-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/quality-tasks-list-390.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-quality-tasks-0-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-quality-tasks-1-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-quality-tasks-0-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-quality-tasks-1-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-quality-tasks-0-390.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-quality-tasks-1-390.png"
+        ],
+        "reason": "2026-12-17 UIQA525。QC-YWXN9M 待查验，QC-8TXV57 已完成。两个详情均无凭证附件，未获实际开始查验或提交查验结论授权，不能在该状态操作附件。"
       },
       {
         "id": "E05",
         "action": "选择超限/不支持的无害测试文件",
         "expected": "明确拒绝并就地提示；原图保留，表单数据不丢失。不得上传恶意文件或真实敏感资料",
         "result": "未测",
-        "evidence": [],
-        "reason": "上传、替换、删除、保存链路未获业务写入授权；已存图片的只读查看不替代这些步骤"
+        "evidence": [
+          "../../UIQA-20261217/round-525/逐项执行台账.md",
+          "../../UIQA-20261217/round-525/screenshots/quality-tasks-list-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/quality-tasks-list-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/quality-tasks-list-390.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-quality-tasks-0-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-quality-tasks-1-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-quality-tasks-0-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-quality-tasks-1-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-quality-tasks-0-390.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-quality-tasks-1-390.png"
+        ],
+        "reason": "2026-12-17 UIQA525。QC-YWXN9M 待查验，QC-8TXV57 已完成。两个详情均无凭证附件，未获实际开始查验或提交查验结论授权，不能在该状态操作附件。"
       },
       {
         "id": "E06",
         "action": "点击缩略图、“查看原图”或附件下载",
         "expected": "实际打开/下载的是预期文件；没有404、空白页或只打开登录页；只读文件打开与上传权限分开",
         "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+        "evidence": [
+          "../../UIQA-20261217/round-525/逐项执行台账.md",
+          "../../UIQA-20261217/round-525/screenshots/quality-tasks-list-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/quality-tasks-list-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/quality-tasks-list-390.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-quality-tasks-0-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-quality-tasks-1-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-quality-tasks-0-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-quality-tasks-1-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-quality-tasks-0-390.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-quality-tasks-1-390.png"
+        ],
+        "reason": "2026-12-17 UIQA525。QC-YWXN9M 待查验，QC-8TXV57 已完成。两个详情均无凭证附件，未获实际开始查验或提交查验结论授权，不能在该状态操作附件。"
       },
       {
         "id": "F01",
@@ -1956,9 +2184,19 @@
         "result": "未测",
         "evidence": [
           "continuation/detail-consistency.json",
-          "continuation/sample-original-record.json"
+          "continuation/sample-original-record.json",
+          "../../UIQA-20261217/round-525/逐项执行台账.md",
+          "../../UIQA-20261217/round-525/screenshots/quality-tasks-list-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/quality-tasks-list-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/quality-tasks-list-390.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-quality-tasks-0-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-quality-tasks-1-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-quality-tasks-0-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-quality-tasks-1-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-quality-tasks-0-390.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-quality-tasks-1-390.png"
         ],
-        "reason": "已有记录的状态/数量已核对：100−21−20=59，样品 3−1=2；其他记录状态、口径与授权闭环尚未完整覆盖"
+        "reason": "2026-12-17 UIQA525。查看现有列表、汇总及可用明细。当前可见样本未提供同一异常的多处显示可比对，未主动制造超额或负值。"
       },
       {
         "id": "F05",
@@ -2181,9 +2419,24 @@
         "expected": "文案准确区分原因；分别提供创建、清空条件、重试等适当入口，不一律显示暂无数据",
         "result": "未测",
         "evidence": [
-          "continuation/errors-reverify.json"
+          "continuation/errors-reverify.json",
+          "../../UIQA-20261217/round-525/逐项执行台账.md",
+          "../../UIQA-20261217/round-525/screenshots/purchase-followup-list-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/purchase-followup-list-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/purchase-followup-list-390.png",
+          "../../UIQA-20261217/round-525/screenshots/purchase-followup-fail-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/purchase-followup-recovered-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/purchase-followup-reset-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/purchase-followup-search-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/purchase-followup-empty-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/purchase-followup-reset-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/purchase-followup-search-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/purchase-followup-empty-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/purchase-followup-reset-390.png",
+          "../../UIQA-20261217/round-525/screenshots/purchase-followup-search-390.png",
+          "../../UIQA-20261217/round-525/screenshots/purchase-followup-empty-390.png"
         ],
-        "reason": "主列表有数据/无匹配/失败重试已测；真实未建档空库状态缺样本，未删除或造数"
+        "reason": "2026-12-17 UIQA525。网络恢复后重试已离开失败态。安全关键词返回空结果并提供清空。当前账套已有记录，无法同时验证首次建档空态。"
       },
       {
         "id": "A06",
@@ -2425,9 +2678,16 @@
         "expected": "页码、总数、行顺序正确；变化后不会停在没有结果的失效页；无测试数据则记未测",
         "result": "未测",
         "evidence": [
-          "continuation/page-size-reverify.json"
+          "continuation/page-size-reverify.json",
+          "../../UIQA-20261217/round-525/逐项执行台账.md",
+          "../../UIQA-20261217/round-525/screenshots/purchase-followup-list-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/purchase-followup-list-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/purchase-followup-list-390.png",
+          "../../UIQA-20261217/round-525/screenshots/purchase-followup-page-choices-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/purchase-followup-small-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/purchase-followup-page-reset-1440.png"
         ],
-        "reason": "每页 20 条设置与三档刷新保留通过；数据量不足 20 条，无法实际翻多页。手机端不声称已操作隐藏的页容量入口"
+        "reason": "2026-12-17 UIQA525。首表 1 条。最小选项每页 20 条，只有第 1 页，未见排序入口。缺可合法补足的 20 条独立记录，不能验证第二页和页码回退。"
       },
       {
         "id": "C07",
@@ -2453,9 +2713,16 @@
         "result": "未测",
         "evidence": [
           "continuation/menu-reverify.json",
-          "continuation/detail-consistency.json"
+          "continuation/detail-consistency.json",
+          "../../UIQA-20261217/round-525/逐项执行台账.md",
+          "../../UIQA-20261217/round-525/screenshots/purchase-followup-list-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/purchase-followup-list-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/purchase-followup-list-390.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-purchase-followup-0-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-purchase-followup-0-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-purchase-followup-0-390.png"
         ],
-        "reason": "当前可见记录查看通过；各列表缺少其他状态样本，未创建或改状态补数"
+        "reason": "2026-12-17 UIQA525。只有一个跟单计划。节点完成与逾期不能代替不同计划的详情跳转。"
       },
       {
         "id": "D01",
@@ -2672,16 +2939,38 @@
         "action": "已授权保存→成功反馈→返回列表→刷新→打开详情",
         "expected": "保存内容正确且持久；记录数变化合理；不能用关闭弹窗或瞬时成功提示单独证明保存成功",
         "result": "未测",
-        "evidence": [],
-        "reason": "未授权真实保存/审批等提交；未以单测代替业务写入验证。只读筛选的其他校验场景仍待补测"
+        "evidence": [
+          "../../UIQA-20261217/round-525/逐项执行台账.md",
+          "../../UIQA-20261217/round-525/screenshots/purchase-followup-list-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/purchase-followup-list-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/purchase-followup-list-390.png",
+          "../../UIQA-20261217/round-525/screenshots/form-purchase-followup-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/form-purchase-followup-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/form-purchase-followup-390.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-purchase-followup-0-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-purchase-followup-0-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-purchase-followup-0-390.png"
+        ],
+        "reason": "2026-12-17 UIQA525。现存计划来自已审批合同。新增模板涉及配置，写回或生成会改变现有跟单流程。未取得该条款的完整业务闭环。"
       },
       {
         "id": "D09",
         "action": "查看提交中、失败后恢复（可安全复现时）",
         "expected": "提交中避免重复动作；失败不丢草稿、不误报成功；无法安全触发时记未测，不制造破坏性故障",
         "result": "未测",
-        "evidence": [],
-        "reason": "未授权真实保存/审批等提交；未以单测代替业务写入验证。只读筛选的其他校验场景仍待补测"
+        "evidence": [
+          "../../UIQA-20261217/round-525/逐项执行台账.md",
+          "../../UIQA-20261217/round-525/screenshots/purchase-followup-list-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/purchase-followup-list-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/purchase-followup-list-390.png",
+          "../../UIQA-20261217/round-525/screenshots/form-purchase-followup-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/form-purchase-followup-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/form-purchase-followup-390.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-purchase-followup-0-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-purchase-followup-0-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-purchase-followup-0-390.png"
+        ],
+        "reason": "2026-12-17 UIQA525。现存计划来自已审批合同。新增模板涉及配置，写回或生成会改变现有跟单流程。未取得该条款的完整业务闭环。"
       },
       {
         "id": "D10",
@@ -3070,9 +3359,24 @@
         "expected": "文案准确区分原因；分别提供创建、清空条件、重试等适当入口，不一律显示暂无数据",
         "result": "未测",
         "evidence": [
-          "continuation/errors-reverify.json"
+          "continuation/errors-reverify.json",
+          "../../UIQA-20261217/round-525/逐项执行台账.md",
+          "../../UIQA-20261217/round-525/screenshots/sample-records-list-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/sample-records-list-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/sample-records-list-390.png",
+          "../../UIQA-20261217/round-525/screenshots/sample-records-fail-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/sample-records-recovered-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/sample-records-reset-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/sample-records-search-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/sample-records-empty-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/sample-records-reset-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/sample-records-search-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/sample-records-empty-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/sample-records-reset-390.png",
+          "../../UIQA-20261217/round-525/screenshots/sample-records-search-390.png",
+          "../../UIQA-20261217/round-525/screenshots/sample-records-empty-390.png"
         ],
-        "reason": "主列表有数据/无匹配/失败重试已测；真实未建档空库状态缺样本，未删除或造数"
+        "reason": "2026-12-17 UIQA525。网络恢复后重试已离开失败态。安全关键词返回空结果并提供清空。当前账套已有记录，无法同时验证首次建档空态。"
       },
       {
         "id": "A06",
@@ -3080,9 +3384,19 @@
         "expected": "主标题和明细标题与状态一致；仍能执行被允许的只读查看；无需绕到别的模块找结果",
         "result": "未测",
         "evidence": [
-          "continuation/detail-consistency.json"
+          "continuation/detail-consistency.json",
+          "../../UIQA-20261217/round-525/逐项执行台账.md",
+          "../../UIQA-20261217/round-525/screenshots/sample-records-list-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/sample-records-list-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/sample-records-list-390.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-sample-records-0-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-sample-records-1-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-sample-records-0-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-sample-records-1-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-sample-records-0-390.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-sample-records-1-390.png"
         ],
-        "reason": "已验证当前记录查看；无已完成跟单计划或已提交样品样本，未改变业务状态"
+        "reason": "2026-12-17 UIQA525。两条样品都是已登记，来样和确认样是分类而非完成状态。"
       },
       {
         "id": "B01",
@@ -3310,9 +3624,16 @@
         "expected": "页码、总数、行顺序正确；变化后不会停在没有结果的失效页；无测试数据则记未测",
         "result": "未测",
         "evidence": [
-          "continuation/page-size-reverify.json"
+          "continuation/page-size-reverify.json",
+          "../../UIQA-20261217/round-525/逐项执行台账.md",
+          "../../UIQA-20261217/round-525/screenshots/sample-records-list-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/sample-records-list-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/sample-records-list-390.png",
+          "../../UIQA-20261217/round-525/screenshots/sample-records-page-choices-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/sample-records-small-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/sample-records-page-reset-1440.png"
         ],
-        "reason": "每页 20 条设置与三档刷新保留通过；数据量不足 20 条，无法实际翻多页。手机端不声称已操作隐藏的页容量入口"
+        "reason": "2026-12-17 UIQA525。首表 2 条。最小选项每页 20 条，只有第 1 页，未见排序入口。缺可合法补足的 19 条独立记录，不能验证第二页和页码回退。"
       },
       {
         "id": "C07",
@@ -3338,9 +3659,19 @@
         "result": "未测",
         "evidence": [
           "continuation/menu-reverify.json",
-          "continuation/detail-consistency.json"
+          "continuation/detail-consistency.json",
+          "../../UIQA-20261217/round-525/逐项执行台账.md",
+          "../../UIQA-20261217/round-525/screenshots/sample-records-list-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/sample-records-list-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/sample-records-list-390.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-sample-records-0-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-sample-records-1-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-sample-records-0-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-sample-records-1-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-sample-records-0-390.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-sample-records-1-390.png"
         ],
-        "reason": "当前可见记录查看通过；各列表缺少其他状态样本，未创建或改状态补数"
+        "reason": "2026-12-17 UIQA525。两条均已登记，分类有别，非状态差异。"
       },
       {
         "id": "D01",
@@ -3567,17 +3898,94 @@
         "id": "D08",
         "action": "已授权保存→成功反馈→返回列表→刷新→打开详情",
         "expected": "保存内容正确且持久；记录数变化合理；不能用关闭弹窗或瞬时成功提示单独证明保存成功",
-        "result": "未测",
-        "evidence": [],
-        "reason": "未授权真实保存/审批等提交；未以单测代替业务写入验证。只读筛选的其他校验场景仍待补测"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261217/round-525/逐项执行台账.md",
+          "../../UIQA-20261217/round-525/screenshots/sample-records-list-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/sample-records-list-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/sample-records-list-390.png",
+          "../../UIQA-20261217/round-525/screenshots/sample-open-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/sample-association-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/sample-filled-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/sample-fail-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/sample-saving-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/sample-online-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/source-open-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/source-association-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/source-filled-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/sample-source-code-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/sample-with-code-1440.png",
+          "../../UIQA-20261217/round-525/复验/复验报告.md",
+          "../../UIQA-20261217/round-525/复验/screenshots/final-customer-source-1440.png",
+          "../../UIQA-20261217/round-525/复验/screenshots/offline-1440.png",
+          "../../UIQA-20261217/round-525/复验/screenshots/pending-1440.png",
+          "../../UIQA-20261217/round-525/复验/screenshots/saved-1440.png",
+          "../../UIQA-20261217/round-525/复验/screenshots/refresh-list-1440.png",
+          "../../UIQA-20261217/round-525/复验/screenshots/detail-1440.png",
+          "../../UIQA-20261217/round-525/复验/screenshots/detail-end-1440.png",
+          "../../UIQA-20261217/round-525/复验/screenshots/refresh-list-1280.png",
+          "../../UIQA-20261217/round-525/复验/screenshots/detail-1280.png",
+          "../../UIQA-20261217/round-525/复验/screenshots/detail-end-1280.png",
+          "../../UIQA-20261217/round-525/复验/screenshots/refresh-list-390.png",
+          "../../UIQA-20261217/round-525/复验/screenshots/detail-390.png",
+          "../../UIQA-20261217/round-525/复验/screenshots/detail-end-390.png",
+          "../../UIQA-20261217/round-525/复验/screenshots/final-sample-detail-1440.png",
+          "../../UIQA-20261217/round-525/复验/screenshots/blank-1440.png",
+          "../../UIQA-20261217/round-525/复验/screenshots/sample-records-customer-1440.png",
+          "../../UIQA-20261217/round-525/复验/screenshots/sample-records-unlinked-1440.png",
+          "../../UIQA-20261217/round-525/复验/screenshots/sample-records-supplier-1440.png",
+          "../../UIQA-20261217/round-525/复验/screenshots/sample-records-contract-1440.png",
+          "../../UIQA-20261217/round-525/复验/screenshots/sample-records-returned-1440.png",
+          "../../UIQA-20261217/round-525/复验/screenshots/reopened-1440.png",
+          "../../UIQA-20261217/round-525/复验/screenshots/final-sample-detail-1280.png",
+          "../../UIQA-20261217/round-525/复验/screenshots/blank-1280.png",
+          "../../UIQA-20261217/round-525/复验/screenshots/sample-records-customer-1280.png",
+          "../../UIQA-20261217/round-525/复验/screenshots/sample-records-unlinked-1280.png",
+          "../../UIQA-20261217/round-525/复验/screenshots/sample-records-supplier-1280.png",
+          "../../UIQA-20261217/round-525/复验/screenshots/sample-records-contract-1280.png",
+          "../../UIQA-20261217/round-525/复验/screenshots/sample-records-returned-1280.png",
+          "../../UIQA-20261217/round-525/复验/screenshots/reopened-1280.png",
+          "../../UIQA-20261217/round-525/复验/screenshots/final-sample-detail-390.png",
+          "../../UIQA-20261217/round-525/复验/screenshots/blank-390.png",
+          "../../UIQA-20261217/round-525/复验/screenshots/sample-records-customer-390.png",
+          "../../UIQA-20261217/round-525/复验/screenshots/sample-records-unlinked-390.png",
+          "../../UIQA-20261217/round-525/复验/screenshots/sample-records-supplier-390.png",
+          "../../UIQA-20261217/round-525/复验/screenshots/sample-records-contract-390.png",
+          "../../UIQA-20261217/round-525/复验/screenshots/sample-records-returned-390.png",
+          "../../UIQA-20261217/round-525/复验/screenshots/reopened-390.png"
+        ],
+        "reason": "2026-12-17 UIQA525 复验。桌面保存 UIQA525-SM-01 后得到 SM-XP6S7Q，总数 2 到 3。三档刷新后详情的客户、来源编号、货号和商品一致。关联切换时清空旧来源，取消重开无残留。",
+        "defect_id": "Q1207-107",
+        "defect_retest": {
+          "date": "2026-12-17",
+          "bundle": "index-Ck1qdGfq.js",
+          "result": "通过",
+          "evidence": "../../UIQA-20261217/round-525/复验/复验报告.md"
+        }
       },
       {
         "id": "D09",
         "action": "查看提交中、失败后恢复（可安全复现时）",
         "expected": "提交中避免重复动作；失败不丢草稿、不误报成功；无法安全触发时记未测，不制造破坏性故障",
-        "result": "未测",
-        "evidence": [],
-        "reason": "未授权真实保存/审批等提交；未以单测代替业务写入验证。只读筛选的其他校验场景仍待补测"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261217/round-525/逐项执行台账.md",
+          "../../UIQA-20261217/round-525/screenshots/sample-records-list-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/sample-records-list-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/sample-records-list-390.png",
+          "../../UIQA-20261217/round-525/screenshots/sample-open-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/sample-association-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/sample-filled-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/sample-fail-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/sample-saving-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/sample-online-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/source-open-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/source-association-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/source-filled-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/sample-source-code-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/sample-with-code-1440.png"
+        ],
+        "reason": "2026-12-17 UIQA525。1440 视口离线保存明确报错，全部草稿字段与选择保留，重试期间提交按钮禁用；再次被业务校验拒绝，没有误报成功。保存失败另见 D08 失败。"
       },
       {
         "id": "D10",
@@ -3733,9 +4141,21 @@
         "result": "未测",
         "evidence": [
           "continuation/detail-consistency.json",
-          "continuation/sample-original-record.json"
+          "continuation/sample-original-record.json",
+          "../../UIQA-20261217/round-525/逐项执行台账.md",
+          "../../UIQA-20261217/round-525/screenshots/sample-records-list-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/sample-records-list-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/sample-records-list-390.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-sample-records-0-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-sample-records-1-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-sample-records-0-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-sample-records-1-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-sample-records-0-390.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-sample-records-1-390.png",
+          "../../UIQA-20261217/round-525/screenshots/dashboard-list-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/workspace-notifications-base-1440.png"
         ],
-        "reason": "已有记录的状态/数量已核对：100−21−20=59，样品 3−1=2；其他记录状态、口径与授权闭环尚未完整覆盖"
+        "reason": "2026-12-17 UIQA525。未取得能与当前对象逐一对应的消息。工作台、列表、详情和提醒缺少四处同时可核验的负责人、时间及状态，不能据单据状态推定提醒一致。"
       },
       {
         "id": "F02",
@@ -3779,9 +4199,19 @@
         "result": "未测",
         "evidence": [
           "continuation/detail-consistency.json",
-          "continuation/sample-original-record.json"
+          "continuation/sample-original-record.json",
+          "../../UIQA-20261217/round-525/逐项执行台账.md",
+          "../../UIQA-20261217/round-525/screenshots/sample-records-list-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/sample-records-list-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/sample-records-list-390.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-sample-records-0-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-sample-records-1-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-sample-records-0-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-sample-records-1-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-sample-records-0-390.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-sample-records-1-390.png"
         ],
-        "reason": "已有记录的状态/数量已核对：100−21−20=59，样品 3−1=2；其他记录状态、口径与授权闭环尚未完整覆盖"
+        "reason": "2026-12-17 UIQA525。查看现有列表、汇总及可用明细。当前可见样本未提供同一异常的多处显示可比对，未主动制造超额或负值。"
       },
       {
         "id": "F05",
@@ -4001,9 +4431,24 @@
         "expected": "文案准确区分原因；分别提供创建、清空条件、重试等适当入口，不一律显示暂无数据",
         "result": "未测",
         "evidence": [
-          "continuation/errors-reverify.json"
+          "continuation/errors-reverify.json",
+          "../../UIQA-20261217/round-525/逐项执行台账.md",
+          "../../UIQA-20261217/round-525/screenshots/sample-requests-list-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/sample-requests-list-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/sample-requests-list-390.png",
+          "../../UIQA-20261217/round-525/screenshots/sample-requests-fail-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/sample-requests-recovered-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/sample-requests-reset-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/sample-requests-search-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/sample-requests-empty-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/sample-requests-reset-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/sample-requests-search-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/sample-requests-empty-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/sample-requests-reset-390.png",
+          "../../UIQA-20261217/round-525/screenshots/sample-requests-search-390.png",
+          "../../UIQA-20261217/round-525/screenshots/sample-requests-empty-390.png"
         ],
-        "reason": "主列表有数据/无匹配/失败重试已测；真实未建档空库状态缺样本，未删除或造数"
+        "reason": "2026-12-17 UIQA525。网络恢复后重试已离开失败态。安全关键词返回空结果并提供清空。当前账套已有记录，无法同时验证首次建档空态。"
       },
       {
         "id": "A06",
@@ -4222,11 +4667,29 @@
         "id": "C06",
         "action": "操作分页、每页条数、排序（存在时）",
         "expected": "页码、总数、行顺序正确；变化后不会停在没有结果的失效页；无测试数据则记未测",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "continuation/page-size-reverify.json"
+          "continuation/page-size-reverify.json",
+          "../../UIQA-20261217/round-525/逐项执行台账.md",
+          "../../UIQA-20261217/round-525/screenshots/sample-requests-list-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/sample-requests-list-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/sample-requests-list-390.png",
+          "../../UIQA-20261217/round-525/screenshots/page21-sample-requests-page-choices-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/page21-sample-requests-small-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/page21-sample-requests-second-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/page21-sample-requests-page-reset-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/page21-sample-requests-page-choices-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/page21-sample-requests-small-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/page21-sample-requests-second-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/page21-sample-requests-page-reset-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/mobile-page-initial-390.png",
+          "../../UIQA-20261217/round-525/screenshots/mobile-page-settings-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/mobile-page-small-390.png",
+          "../../UIQA-20261217/round-525/screenshots/mobile-page-second-390.png",
+          "../../UIQA-20261217/round-525/screenshots/mobile-page-first-390.png",
+          "../../UIQA-20261217/round-525/screenshots/mobile-page-reset-390.png"
         ],
-        "reason": "每页 20 条设置与三档刷新保留通过；数据量不足 20 条，无法实际翻多页。手机端不声称已操作隐藏的页容量入口"
+        "reason": "2026-12-17 UIQA525。初始 7 条。20 条与第 2 页末笔拼接后与 50 条模式下的 21 条顺序相同，无重复。窄屏沿用宽屏设定后实际前后翻页，未将条数设置算作手机操作。未显示排序入口。"
       },
       {
         "id": "C07",
@@ -4706,8 +5169,19 @@
         "action": "点击缩略图、“查看原图”或附件下载",
         "expected": "实际打开/下载的是预期文件；没有404、空白页或只打开登录页；只读文件打开与上传权限分开",
         "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景证据；当前页其余适用控件和状态尚未完成逐项审定。"
+        "evidence": [
+          "../../UIQA-20261217/round-525/逐项执行台账.md",
+          "../../UIQA-20261217/round-525/screenshots/sample-requests-list-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/sample-requests-list-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/sample-requests-list-390.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-sample-requests-0-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-sample-requests-1-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-sample-requests-0-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-sample-requests-1-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-sample-requests-0-390.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-sample-requests-1-390.png"
+        ],
+        "reason": "2026-12-17 UIQA525。核对了详情的商品、单据及图片入口，未找到可打开的对应附件。打印和生成 PDF 不替代查看既有附件。"
       },
       {
         "id": "F01",
@@ -4716,9 +5190,21 @@
         "result": "未测",
         "evidence": [
           "continuation/detail-consistency.json",
-          "continuation/sample-original-record.json"
+          "continuation/sample-original-record.json",
+          "../../UIQA-20261217/round-525/逐项执行台账.md",
+          "../../UIQA-20261217/round-525/screenshots/sample-requests-list-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/sample-requests-list-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/sample-requests-list-390.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-sample-requests-0-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-sample-requests-1-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-sample-requests-0-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-sample-requests-1-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-sample-requests-0-390.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-sample-requests-1-390.png",
+          "../../UIQA-20261217/round-525/screenshots/dashboard-list-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/workspace-notifications-base-1440.png"
         ],
-        "reason": "已有记录的状态/数量已核对：100−21−20=59，样品 3−1=2；其他记录状态、口径与授权闭环尚未完整覆盖"
+        "reason": "2026-12-17 UIQA525。未取得能与当前对象逐一对应的消息。工作台、列表、详情和提醒缺少四处同时可核验的负责人、时间及状态，不能据单据状态推定提醒一致。"
       },
       {
         "id": "F02",
@@ -4742,9 +5228,19 @@
         "result": "未测",
         "evidence": [
           "continuation/detail-consistency.json",
-          "continuation/sample-original-record.json"
+          "continuation/sample-original-record.json",
+          "../../UIQA-20261217/round-525/逐项执行台账.md",
+          "../../UIQA-20261217/round-525/screenshots/sample-requests-list-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/sample-requests-list-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/sample-requests-list-390.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-sample-requests-0-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-sample-requests-1-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-sample-requests-0-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-sample-requests-1-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-sample-requests-0-390.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-sample-requests-1-390.png"
         ],
-        "reason": "已有记录的状态/数量已核对：100−21−20=59，样品 3−1=2；其他记录状态、口径与授权闭环尚未完整覆盖"
+        "reason": "2026-12-17 UIQA525。现有明细费用为空或为零，不能复核非零金额的比例及舍入，未新登记费用。"
       },
       {
         "id": "F04",
@@ -4753,9 +5249,19 @@
         "result": "未测",
         "evidence": [
           "continuation/detail-consistency.json",
-          "continuation/sample-original-record.json"
+          "continuation/sample-original-record.json",
+          "../../UIQA-20261217/round-525/逐项执行台账.md",
+          "../../UIQA-20261217/round-525/screenshots/sample-requests-list-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/sample-requests-list-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/sample-requests-list-390.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-sample-requests-0-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-sample-requests-1-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-sample-requests-0-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-sample-requests-1-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-sample-requests-0-390.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-sample-requests-1-390.png"
         ],
-        "reason": "已有记录的状态/数量已核对：100−21−20=59，样品 3−1=2；其他记录状态、口径与授权闭环尚未完整覆盖"
+        "reason": "2026-12-17 UIQA525。查看现有列表、汇总及可用明细。当前可见样本未提供同一异常的多处显示可比对，未主动制造超额或负值。"
       },
       {
         "id": "F05",
@@ -4998,9 +5504,24 @@
         "result": "未测",
         "evidence": [
           "continuation/errors-reverify.json",
-          "continuation/final-scope-reverify.json"
+          "continuation/final-scope-reverify.json",
+          "../../UIQA-20261217/round-525/逐项执行台账.md",
+          "../../UIQA-20261217/round-525/screenshots/sample-deliveries-list-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/sample-deliveries-list-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/sample-deliveries-list-390.png",
+          "../../UIQA-20261217/round-525/screenshots/sample-deliveries-fail-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/sample-deliveries-recovered-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/sample-deliveries-reset-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/sample-deliveries-search-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/sample-deliveries-empty-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/sample-deliveries-reset-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/sample-deliveries-search-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/sample-deliveries-empty-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/sample-deliveries-reset-390.png",
+          "../../UIQA-20261217/round-525/screenshots/sample-deliveries-search-390.png",
+          "../../UIQA-20261217/round-525/screenshots/sample-deliveries-empty-390.png"
         ],
-        "reason": "主列表与费用统计独立失败、常驻旧结果说明、重试当前查询已三档复验；真实未建档空库仍缺样本。"
+        "reason": "2026-12-17 UIQA525。网络恢复后重试已离开失败态。安全关键词返回空结果并提供清空。当前账套已有记录，无法同时验证首次建档空态。"
       },
       {
         "id": "A06",
@@ -5234,11 +5755,25 @@
         "id": "C06",
         "action": "操作分页、每页条数、排序（存在时）",
         "expected": "页码、总数、行顺序正确；变化后不会停在没有结果的失效页；无测试数据则记未测",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "continuation/page-size-reverify.json"
+          "continuation/page-size-reverify.json",
+          "../../UIQA-20261217/round-525/逐项执行台账.md",
+          "../../UIQA-20261217/round-525/screenshots/sample-deliveries-list-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/sample-deliveries-list-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/sample-deliveries-list-390.png",
+          "../../UIQA-20261217/round-525/screenshots/pg-sample-deliveries-1-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/pg-sample-deliveries-2-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/pg-sample-deliveries-50-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/pg-sample-deliveries-1-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/pg-sample-deliveries-2-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/pg-sample-deliveries-50-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/pg-sample-deliveries-1-390.png",
+          "../../UIQA-20261217/round-525/screenshots/pg-sample-deliveries-2-390.png",
+          "../../UIQA-20261217/round-525/screenshots/pg-sample-deliveries-back-390.png",
+          "../../UIQA-20261217/round-525/screenshots/pg-sample-deliveries-50-390.png"
         ],
-        "reason": "每页 20 条设置与三档刷新保留通过；数据量不足 20 条，无法实际翻多页。手机端不声称已操作隐藏的页容量入口"
+        "reason": "2026-12-17 UIQA525。初始 4 条。20 条与第 2 页末笔拼接后与 50 条模式下的 21 条顺序相同，无重复。窄屏沿用宽屏设定后实际前后翻页，未将条数设置算作手机操作。未显示排序入口。"
       },
       {
         "id": "C07",
@@ -5674,9 +6209,21 @@
         "result": "未测",
         "evidence": [
           "continuation/detail-consistency.json",
-          "continuation/sample-original-record.json"
+          "continuation/sample-original-record.json",
+          "../../UIQA-20261217/round-525/逐项执行台账.md",
+          "../../UIQA-20261217/round-525/screenshots/sample-deliveries-list-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/sample-deliveries-list-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/sample-deliveries-list-390.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-sample-deliveries-0-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-sample-deliveries-1-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-sample-deliveries-0-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-sample-deliveries-1-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-sample-deliveries-0-390.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-sample-deliveries-1-390.png",
+          "../../UIQA-20261217/round-525/screenshots/dashboard-list-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/workspace-notifications-base-1440.png"
         ],
-        "reason": "已有记录的状态/数量已核对：100−21−20=59，样品 3−1=2；其他记录状态、口径与授权闭环尚未完整覆盖"
+        "reason": "2026-12-17 UIQA525。消息中出现 SD-CXE849。工作台、列表、详情和提醒缺少四处同时可核验的负责人、时间及状态，不能据单据状态推定提醒一致。"
       },
       {
         "id": "F02",
@@ -5700,9 +6247,19 @@
         "result": "未测",
         "evidence": [
           "continuation/detail-consistency.json",
-          "continuation/sample-original-record.json"
+          "continuation/sample-original-record.json",
+          "../../UIQA-20261217/round-525/逐项执行台账.md",
+          "../../UIQA-20261217/round-525/screenshots/sample-deliveries-list-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/sample-deliveries-list-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/sample-deliveries-list-390.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-sample-deliveries-0-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-sample-deliveries-1-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-sample-deliveries-0-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-sample-deliveries-1-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-sample-deliveries-0-390.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-sample-deliveries-1-390.png"
         ],
-        "reason": "已有记录的状态/数量已核对：100−21−20=59，样品 3−1=2；其他记录状态、口径与授权闭环尚未完整覆盖"
+        "reason": "2026-12-17 UIQA525。现有明细费用为空或为零，不能复核非零金额的比例及舍入，未新登记费用。"
       },
       {
         "id": "F04",
@@ -5711,9 +6268,19 @@
         "result": "未测",
         "evidence": [
           "continuation/detail-consistency.json",
-          "continuation/sample-original-record.json"
+          "continuation/sample-original-record.json",
+          "../../UIQA-20261217/round-525/逐项执行台账.md",
+          "../../UIQA-20261217/round-525/screenshots/sample-deliveries-list-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/sample-deliveries-list-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/sample-deliveries-list-390.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-sample-deliveries-0-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-sample-deliveries-1-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-sample-deliveries-0-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-sample-deliveries-1-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-sample-deliveries-0-390.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-sample-deliveries-1-390.png"
         ],
-        "reason": "已有记录的状态/数量已核对：100−21−20=59，样品 3−1=2；其他记录状态、口径与授权闭环尚未完整覆盖"
+        "reason": "2026-12-17 UIQA525。查看现有列表、汇总及可用明细。当前可见样本未提供同一异常的多处显示可比对，未主动制造超额或负值。"
       },
       {
         "id": "F05",
@@ -5937,9 +6504,24 @@
         "expected": "文案准确区分原因；分别提供创建、清空条件、重试等适当入口，不一律显示暂无数据",
         "result": "未测",
         "evidence": [
-          "continuation/errors-reverify.json"
+          "continuation/errors-reverify.json",
+          "../../UIQA-20261217/round-525/逐项执行台账.md",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-inbound-orders-list-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-inbound-orders-list-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-inbound-orders-list-390.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-inbound-orders-fail-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-inbound-orders-recovered-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-inbound-orders-reset-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-inbound-orders-search-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-inbound-orders-empty-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-inbound-orders-reset-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-inbound-orders-search-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-inbound-orders-empty-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-inbound-orders-reset-390.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-inbound-orders-search-390.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-inbound-orders-empty-390.png"
         ],
-        "reason": "主列表有数据/无匹配/失败重试已测；真实未建档空库状态缺样本，未删除或造数"
+        "reason": "2026-12-17 UIQA525。网络恢复后重试已离开失败态。安全关键词返回空结果并提供清空。当前账套已有记录，无法同时验证首次建档空态。"
       },
       {
         "id": "A06",
@@ -6175,9 +6757,16 @@
         "expected": "页码、总数、行顺序正确；变化后不会停在没有结果的失效页；无测试数据则记未测",
         "result": "未测",
         "evidence": [
-          "continuation/page-size-reverify.json"
+          "continuation/page-size-reverify.json",
+          "../../UIQA-20261217/round-525/逐项执行台账.md",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-inbound-orders-list-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-inbound-orders-list-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-inbound-orders-list-390.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-inbound-orders-page-choices-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-inbound-orders-small-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-inbound-orders-page-reset-1440.png"
         ],
-        "reason": "每页 20 条设置与三档刷新保留通过；数据量不足 20 条，无法实际翻多页。手机端不声称已操作隐藏的页容量入口"
+        "reason": "2026-12-17 UIQA525。首表 1 条。最小选项每页 20 条，只有第 1 页，未见排序入口。缺可合法补足的 20 条独立记录，不能验证第二页和页码回退。"
       },
       {
         "id": "C07",
@@ -6207,9 +6796,16 @@
         "result": "未测",
         "evidence": [
           "continuation/menu-reverify.json",
-          "continuation/detail-consistency.json"
+          "continuation/detail-consistency.json",
+          "../../UIQA-20261217/round-525/逐项执行台账.md",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-inbound-orders-list-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-inbound-orders-list-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-inbound-orders-list-390.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-warehouse-inbound-orders-0-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-warehouse-inbound-orders-0-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-warehouse-inbound-orders-0-390.png"
         ],
-        "reason": "当前可见记录查看通过；各列表缺少其他状态样本，未创建或改状态补数"
+        "reason": "2026-12-17 UIQA525。本次首表只有一种可供核对的业务状态，无法在同页对照另一状态。"
       },
       {
         "id": "D01",
@@ -6243,9 +6839,34 @@
         "evidence": [
           "continuation/warehouse-location-reverify.json",
           "continuation/remote-select-error-reverify.json",
-          "../../UIQA-20261210/warehouse-safe/逐项台账.md"
+          "../../UIQA-20261210/warehouse-safe/逐项台账.md",
+          "../../UIQA-20261217/round-525/逐项执行台账.md",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-inbound-orders-list-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-inbound-orders-list-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-inbound-orders-list-390.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-inbound-orders-rel-open-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-inbound-orders-rel-clear-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-inbound-orders-rel-open-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-inbound-orders-rel-clear-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-inbound-orders-rel-open-390.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-inbound-orders-rel-clear-390.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-inbound-orders-initial-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-inbound-orders-blur-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-inbound-orders-change-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-inbound-orders-draft-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-inbound-orders-reopened-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-inbound-orders-initial-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-inbound-orders-blur-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-inbound-orders-change-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-inbound-orders-draft-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-inbound-orders-reopened-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-inbound-orders-initial-390.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-inbound-orders-blur-390.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-inbound-orders-change-390.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-inbound-orders-draft-390.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-inbound-orders-reopened-390.png"
         ],
-        "reason": "主流程关联选择和清空已部分验证；其余关联对象组合缺样本或尚未逐项操作。；2026-12-10已有详情/仓库库位及关闭重开子场景补证，入库回填与两页详情表布局已修复；其他控件/状态见warehouse-safe未测项。"
+        "reason": "2026-12-17 UIQA525。原计划 IP-PC-HR36RU 已关闭且禁选。可以切换工厂并清除原库位，缺开放的采购计划供选中后验证商品、数量及库位完整回填。"
       },
       {
         "id": "D03",
@@ -6277,16 +6898,68 @@
         "action": "在已授权范围内留空必填后触发校验",
         "expected": "星号明确，字段旁错误常驻，红框及aria-invalid匹配，焦点到错误字段；toast不能作为唯一反馈",
         "result": "未测",
-        "evidence": [],
-        "reason": "未授权真实保存/审批等提交；未以单测代替业务写入验证。只读筛选的其他校验场景仍待补测"
+        "evidence": [
+          "../../UIQA-20261217/round-525/逐项执行台账.md",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-inbound-orders-list-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-inbound-orders-list-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-inbound-orders-list-390.png",
+          "../../UIQA-20261217/round-525/screenshots/form-warehouse-inbound-orders-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/bottom-warehouse-inbound-orders-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/form-warehouse-inbound-orders-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/bottom-warehouse-inbound-orders-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/form-warehouse-inbound-orders-390.png",
+          "../../UIQA-20261217/round-525/screenshots/bottom-warehouse-inbound-orders-390.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-inbound-orders-initial-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-inbound-orders-blur-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-inbound-orders-change-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-inbound-orders-draft-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-inbound-orders-reopened-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-inbound-orders-initial-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-inbound-orders-blur-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-inbound-orders-change-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-inbound-orders-draft-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-inbound-orders-reopened-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-inbound-orders-initial-390.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-inbound-orders-blur-390.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-inbound-orders-change-390.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-inbound-orders-draft-390.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-inbound-orders-reopened-390.png"
+        ],
+        "reason": "2026-12-17 UIQA525。生成入库单在当前已审批记录下禁用。已清空经办人并移焦、补填。没有在授权范围内触发正式提交校验，不能判定错误常驻及消除。"
       },
       {
         "id": "D05",
         "action": "触发错误后等待toast消失、移焦、补填",
         "expected": "未修正的字段仍有错误；聚焦蓝框不能覆盖错误色；补填后错误正确清除",
         "result": "未测",
-        "evidence": [],
-        "reason": "未授权真实保存/审批等提交；未以单测代替业务写入验证。只读筛选的其他校验场景仍待补测"
+        "evidence": [
+          "../../UIQA-20261217/round-525/逐项执行台账.md",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-inbound-orders-list-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-inbound-orders-list-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-inbound-orders-list-390.png",
+          "../../UIQA-20261217/round-525/screenshots/form-warehouse-inbound-orders-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/bottom-warehouse-inbound-orders-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/form-warehouse-inbound-orders-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/bottom-warehouse-inbound-orders-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/form-warehouse-inbound-orders-390.png",
+          "../../UIQA-20261217/round-525/screenshots/bottom-warehouse-inbound-orders-390.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-inbound-orders-initial-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-inbound-orders-blur-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-inbound-orders-change-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-inbound-orders-draft-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-inbound-orders-reopened-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-inbound-orders-initial-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-inbound-orders-blur-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-inbound-orders-change-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-inbound-orders-draft-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-inbound-orders-reopened-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-inbound-orders-initial-390.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-inbound-orders-blur-390.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-inbound-orders-change-390.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-inbound-orders-draft-390.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-inbound-orders-reopened-390.png"
+        ],
+        "reason": "2026-12-17 UIQA525。生成入库单在当前已审批记录下禁用。已清空经办人并移焦、补填。没有在授权范围内触发正式提交校验，不能判定错误常驻及消除。"
       },
       {
         "id": "D06",
@@ -6310,25 +6983,96 @@
         "result": "未测",
         "evidence": [
           "continuation/lifecycle-reverify.json",
-          "../../UIQA-20261210/warehouse-safe/逐项台账.md"
+          "../../UIQA-20261210/warehouse-safe/逐项台账.md",
+          "../../UIQA-20261217/round-525/逐项执行台账.md",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-inbound-orders-list-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-inbound-orders-list-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-inbound-orders-list-390.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-inbound-orders-initial-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-inbound-orders-blur-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-inbound-orders-change-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-inbound-orders-draft-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-inbound-orders-reopened-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-inbound-orders-initial-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-inbound-orders-blur-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-inbound-orders-change-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-inbound-orders-draft-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-inbound-orders-reopened-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-inbound-orders-initial-390.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-inbound-orders-blur-390.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-inbound-orders-change-390.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-inbound-orders-draft-390.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-inbound-orders-reopened-390.png"
         ],
-        "reason": "10 个主要新增/生成表单三档默认、草稿、关闭重开已测，焦点与滚动已记录；其他编辑/处理分支及切换记录尚未完整覆盖；2026-12-10已有详情/仓库库位及关闭重开子场景补证，入库回填与两页详情表布局已修复；其他控件/状态见warehouse-safe未测项。"
+        "reason": "2026-12-17 UIQA525。填写临时经办人并退出重开，未见测试值残留。缺可编辑的第二张源单，未核对跨单隔离。"
       },
       {
         "id": "D08",
         "action": "已授权保存→成功反馈→返回列表→刷新→打开详情",
         "expected": "保存内容正确且持久；记录数变化合理；不能用关闭弹窗或瞬时成功提示单独证明保存成功",
         "result": "未测",
-        "evidence": [],
-        "reason": "未授权真实保存/审批等提交；未以单测代替业务写入验证。只读筛选的其他校验场景仍待补测"
+        "evidence": [
+          "../../UIQA-20261217/round-525/逐项执行台账.md",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-inbound-orders-list-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-inbound-orders-list-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-inbound-orders-list-390.png",
+          "../../UIQA-20261217/round-525/screenshots/form-warehouse-inbound-orders-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/form-warehouse-inbound-orders-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/form-warehouse-inbound-orders-390.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-warehouse-inbound-orders-0-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-warehouse-inbound-orders-0-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-warehouse-inbound-orders-0-390.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-inbound-orders-initial-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-inbound-orders-blur-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-inbound-orders-change-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-inbound-orders-draft-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-inbound-orders-reopened-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-inbound-orders-initial-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-inbound-orders-blur-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-inbound-orders-change-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-inbound-orders-draft-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-inbound-orders-reopened-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-inbound-orders-initial-390.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-inbound-orders-blur-390.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-inbound-orders-change-390.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-inbound-orders-draft-390.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-inbound-orders-reopened-390.png"
+        ],
+        "reason": "2026-12-17 UIQA525。库存、仓库单据和盘点业务未授权写入。未取得该条款的完整业务闭环。"
       },
       {
         "id": "D09",
         "action": "查看提交中、失败后恢复（可安全复现时）",
         "expected": "提交中避免重复动作；失败不丢草稿、不误报成功；无法安全触发时记未测，不制造破坏性故障",
         "result": "未测",
-        "evidence": [],
-        "reason": "未授权真实保存/审批等提交；未以单测代替业务写入验证。只读筛选的其他校验场景仍待补测"
+        "evidence": [
+          "../../UIQA-20261217/round-525/逐项执行台账.md",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-inbound-orders-list-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-inbound-orders-list-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-inbound-orders-list-390.png",
+          "../../UIQA-20261217/round-525/screenshots/form-warehouse-inbound-orders-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/form-warehouse-inbound-orders-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/form-warehouse-inbound-orders-390.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-warehouse-inbound-orders-0-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-warehouse-inbound-orders-0-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-warehouse-inbound-orders-0-390.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-inbound-orders-initial-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-inbound-orders-blur-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-inbound-orders-change-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-inbound-orders-draft-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-inbound-orders-reopened-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-inbound-orders-initial-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-inbound-orders-blur-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-inbound-orders-change-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-inbound-orders-draft-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-inbound-orders-reopened-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-inbound-orders-initial-390.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-inbound-orders-blur-390.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-inbound-orders-change-390.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-inbound-orders-draft-390.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-inbound-orders-reopened-390.png"
+        ],
+        "reason": "2026-12-17 UIQA525。库存、仓库单据和盘点业务未授权写入。未取得该条款的完整业务闭环。"
       },
       {
         "id": "D10",
@@ -6444,9 +7188,18 @@
         "result": "未测",
         "evidence": [
           "continuation/detail-consistency.json",
-          "continuation/sample-original-record.json"
+          "continuation/sample-original-record.json",
+          "../../UIQA-20261217/round-525/逐项执行台账.md",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-inbound-orders-list-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-inbound-orders-list-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-inbound-orders-list-390.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-warehouse-inbound-orders-0-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-warehouse-inbound-orders-0-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-warehouse-inbound-orders-0-390.png",
+          "../../UIQA-20261217/round-525/screenshots/dashboard-list-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/workspace-notifications-base-1440.png"
         ],
-        "reason": "已有记录的状态/数量已核对：100−21−20=59，样品 3−1=2；其他记录状态、口径与授权闭环尚未完整覆盖"
+        "reason": "2026-12-17 UIQA525。消息中出现 XP-IN-MVU9CU。工作台、列表、详情和提醒缺少四处同时可核验的负责人、时间及状态，不能据单据状态推定提醒一致。"
       },
       {
         "id": "F02",
@@ -6488,9 +7241,16 @@
         "result": "未测",
         "evidence": [
           "continuation/detail-consistency.json",
-          "continuation/sample-original-record.json"
+          "continuation/sample-original-record.json",
+          "../../UIQA-20261217/round-525/逐项执行台账.md",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-inbound-orders-list-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-inbound-orders-list-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-inbound-orders-list-390.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-warehouse-inbound-orders-0-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-warehouse-inbound-orders-0-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-warehouse-inbound-orders-0-390.png"
         ],
-        "reason": "已有记录的状态/数量已核对：100−21−20=59，样品 3−1=2；其他记录状态、口径与授权闭环尚未完整覆盖"
+        "reason": "2026-12-17 UIQA525。查看现有列表、汇总及可用明细。当前可见样本未提供同一异常的多处显示可比对，未主动制造超额或负值。"
       },
       {
         "id": "F05",
@@ -6693,9 +7453,24 @@
         "expected": "文案准确区分原因；分别提供创建、清空条件、重试等适当入口，不一律显示暂无数据",
         "result": "未测",
         "evidence": [
-          "continuation/errors-reverify.json"
+          "continuation/errors-reverify.json",
+          "../../UIQA-20261217/round-525/逐项执行台账.md",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-inbound-plans-list-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-inbound-plans-list-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-inbound-plans-list-390.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-inbound-plans-fail-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-inbound-plans-recovered-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-inbound-plans-reset-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-inbound-plans-search-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-inbound-plans-empty-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-inbound-plans-reset-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-inbound-plans-search-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-inbound-plans-empty-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-inbound-plans-reset-390.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-inbound-plans-search-390.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-inbound-plans-empty-390.png"
         ],
-        "reason": "主列表有数据/无匹配/失败重试已测；真实未建档空库状态缺样本，未删除或造数"
+        "reason": "2026-12-17 UIQA525。网络恢复后重试已离开失败态。安全关键词返回空结果并提供清空。当前账套已有记录，无法同时验证首次建档空态。"
       },
       {
         "id": "A06",
@@ -6934,9 +7709,16 @@
         "expected": "页码、总数、行顺序正确；变化后不会停在没有结果的失效页；无测试数据则记未测",
         "result": "未测",
         "evidence": [
-          "continuation/page-size-reverify.json"
+          "continuation/page-size-reverify.json",
+          "../../UIQA-20261217/round-525/逐项执行台账.md",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-inbound-plans-list-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-inbound-plans-list-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-inbound-plans-list-390.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-inbound-plans-page-choices-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-inbound-plans-small-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-inbound-plans-page-reset-1440.png"
         ],
-        "reason": "每页 20 条设置与三档刷新保留通过；数据量不足 20 条，无法实际翻多页。手机端不声称已操作隐藏的页容量入口"
+        "reason": "2026-12-17 UIQA525。首表 1 条。最小选项每页 20 条，只有第 1 页，未见排序入口。缺可合法补足的 20 条独立记录，不能验证第二页和页码回退。"
       },
       {
         "id": "C07",
@@ -6967,9 +7749,16 @@
         "evidence": [
           "continuation/menu-reverify.json",
           "continuation/detail-consistency.json",
-          "../../UIQA-20261214/batch-500/逐项执行台账.md"
+          "../../UIQA-20261214/batch-500/逐项执行台账.md",
+          "../../UIQA-20261217/round-525/逐项执行台账.md",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-inbound-plans-list-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-inbound-plans-list-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-inbound-plans-list-390.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-warehouse-inbound-plans-0-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-warehouse-inbound-plans-0-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-warehouse-inbound-plans-0-390.png"
         ],
-        "reason": "当前可见记录查看通过；各列表缺少其他状态样本，未创建或改状态补数 2026-12-14 增补部分场景证据，整项其余状态待验收。"
+        "reason": "2026-12-17 UIQA525。本次首表只有一种可供核对的业务状态，无法在同页对照另一状态。"
       },
       {
         "id": "D01",
@@ -7119,25 +7908,78 @@
         "result": "未测",
         "evidence": [
           "continuation/lifecycle-reverify.json",
-          "../../UIQA-20261214/batch-500/逐项执行台账.md"
+          "../../UIQA-20261214/batch-500/逐项执行台账.md",
+          "../../UIQA-20261217/round-525/逐项执行台账.md",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-inbound-plans-list-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-inbound-plans-list-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-inbound-plans-list-390.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-inbound-plans-initial-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-inbound-plans-draft-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-inbound-plans-reopened-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-inbound-plans-initial-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-inbound-plans-draft-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-inbound-plans-reopened-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-inbound-plans-initial-390.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-inbound-plans-draft-390.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-inbound-plans-reopened-390.png"
         ],
-        "reason": "10 个主要新增/生成表单三档默认、草稿、关闭重开已测，焦点与滚动已记录；其他编辑/处理分支及切换记录尚未完整覆盖 2026-12-14 增补部分场景证据，整项其余状态待验收。"
+        "reason": "2026-12-17 UIQA525。填写临时经办人并退出重开，未见测试值残留。缺可编辑的第二张源单，未核对跨单隔离。"
       },
       {
         "id": "D08",
         "action": "已授权保存→成功反馈→返回列表→刷新→打开详情",
         "expected": "保存内容正确且持久；记录数变化合理；不能用关闭弹窗或瞬时成功提示单独证明保存成功",
         "result": "未测",
-        "evidence": [],
-        "reason": "未授权真实保存/审批等提交；未以单测代替业务写入验证。只读筛选的其他校验场景仍待补测"
+        "evidence": [
+          "../../UIQA-20261217/round-525/逐项执行台账.md",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-inbound-plans-list-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-inbound-plans-list-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-inbound-plans-list-390.png",
+          "../../UIQA-20261217/round-525/screenshots/form-warehouse-inbound-plans-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/form-warehouse-inbound-plans-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/form-warehouse-inbound-plans-390.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-warehouse-inbound-plans-0-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-warehouse-inbound-plans-0-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-warehouse-inbound-plans-0-390.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-inbound-plans-initial-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-inbound-plans-draft-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-inbound-plans-reopened-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-inbound-plans-initial-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-inbound-plans-draft-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-inbound-plans-reopened-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-inbound-plans-initial-390.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-inbound-plans-draft-390.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-inbound-plans-reopened-390.png"
+        ],
+        "reason": "2026-12-17 UIQA525。库存、仓库单据和盘点业务未授权写入。未取得该条款的完整业务闭环。"
       },
       {
         "id": "D09",
         "action": "查看提交中、失败后恢复（可安全复现时）",
         "expected": "提交中避免重复动作；失败不丢草稿、不误报成功；无法安全触发时记未测，不制造破坏性故障",
         "result": "未测",
-        "evidence": [],
-        "reason": "未授权真实保存/审批等提交；未以单测代替业务写入验证。只读筛选的其他校验场景仍待补测"
+        "evidence": [
+          "../../UIQA-20261217/round-525/逐项执行台账.md",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-inbound-plans-list-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-inbound-plans-list-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-inbound-plans-list-390.png",
+          "../../UIQA-20261217/round-525/screenshots/form-warehouse-inbound-plans-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/form-warehouse-inbound-plans-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/form-warehouse-inbound-plans-390.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-warehouse-inbound-plans-0-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-warehouse-inbound-plans-0-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-warehouse-inbound-plans-0-390.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-inbound-plans-initial-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-inbound-plans-draft-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-inbound-plans-reopened-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-inbound-plans-initial-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-inbound-plans-draft-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-inbound-plans-reopened-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-inbound-plans-initial-390.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-inbound-plans-draft-390.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-inbound-plans-reopened-390.png"
+        ],
+        "reason": "2026-12-17 UIQA525。库存、仓库单据和盘点业务未授权写入。未取得该条款的完整业务闭环。"
       },
       {
         "id": "D10",
@@ -7244,9 +8086,18 @@
         "result": "未测",
         "evidence": [
           "continuation/detail-consistency.json",
-          "continuation/sample-original-record.json"
+          "continuation/sample-original-record.json",
+          "../../UIQA-20261217/round-525/逐项执行台账.md",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-inbound-plans-list-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-inbound-plans-list-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-inbound-plans-list-390.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-warehouse-inbound-plans-0-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-warehouse-inbound-plans-0-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-warehouse-inbound-plans-0-390.png",
+          "../../UIQA-20261217/round-525/screenshots/dashboard-list-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/workspace-notifications-base-1440.png"
         ],
-        "reason": "已有记录的状态/数量已核对：100−21−20=59，样品 3−1=2；其他记录状态、口径与授权闭环尚未完整覆盖"
+        "reason": "2026-12-17 UIQA525。未取得能与当前对象逐一对应的消息。工作台、列表、详情和提醒缺少四处同时可核验的负责人、时间及状态，不能据单据状态推定提醒一致。"
       },
       {
         "id": "F02",
@@ -7288,9 +8139,16 @@
         "result": "未测",
         "evidence": [
           "continuation/detail-consistency.json",
-          "continuation/sample-original-record.json"
+          "continuation/sample-original-record.json",
+          "../../UIQA-20261217/round-525/逐项执行台账.md",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-inbound-plans-list-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-inbound-plans-list-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-inbound-plans-list-390.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-warehouse-inbound-plans-0-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-warehouse-inbound-plans-0-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-warehouse-inbound-plans-0-390.png"
         ],
-        "reason": "已有记录的状态/数量已核对：100−21−20=59，样品 3−1=2；其他记录状态、口径与授权闭环尚未完整覆盖"
+        "reason": "2026-12-17 UIQA525。查看现有列表、汇总及可用明细。当前可见样本未提供同一异常的多处显示可比对，未主动制造超额或负值。"
       },
       {
         "id": "F05",
@@ -7486,9 +8344,24 @@
         "expected": "文案准确区分原因；分别提供创建、清空条件、重试等适当入口，不一律显示暂无数据",
         "result": "未测",
         "evidence": [
-          "continuation/errors-reverify.json"
+          "continuation/errors-reverify.json",
+          "../../UIQA-20261217/round-525/逐项执行台账.md",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-outbound-plans-list-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-outbound-plans-list-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-outbound-plans-list-390.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-outbound-plans-fail-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-outbound-plans-recovered-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-outbound-plans-reset-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-outbound-plans-search-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-outbound-plans-empty-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-outbound-plans-reset-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-outbound-plans-search-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-outbound-plans-empty-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-outbound-plans-reset-390.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-outbound-plans-search-390.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-outbound-plans-empty-390.png"
         ],
-        "reason": "主列表有数据/无匹配/失败重试已测；真实未建档空库状态缺样本，未删除或造数"
+        "reason": "2026-12-17 UIQA525。网络恢复后重试已离开失败态。安全关键词返回空结果并提供清空。当前账套已有记录，无法同时验证首次建档空态。"
       },
       {
         "id": "A06",
@@ -7739,9 +8612,16 @@
         "expected": "页码、总数、行顺序正确；变化后不会停在没有结果的失效页；无测试数据则记未测",
         "result": "未测",
         "evidence": [
-          "continuation/page-size-reverify.json"
+          "continuation/page-size-reverify.json",
+          "../../UIQA-20261217/round-525/逐项执行台账.md",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-outbound-plans-list-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-outbound-plans-list-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-outbound-plans-list-390.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-outbound-plans-page-choices-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-outbound-plans-small-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-outbound-plans-page-reset-1440.png"
         ],
-        "reason": "每页 20 条设置与三档刷新保留通过；数据量不足 20 条，无法实际翻多页。手机端不声称已操作隐藏的页容量入口"
+        "reason": "2026-12-17 UIQA525。首表 1 条。最小选项每页 20 条，只有第 1 页，未见排序入口。缺可合法补足的 20 条独立记录，不能验证第二页和页码回退。"
       },
       {
         "id": "C07",
@@ -7772,9 +8652,16 @@
         "evidence": [
           "continuation/menu-reverify.json",
           "continuation/detail-consistency.json",
-          "../../UIQA-20261214/batch-500/逐项执行台账.md"
+          "../../UIQA-20261214/batch-500/逐项执行台账.md",
+          "../../UIQA-20261217/round-525/逐项执行台账.md",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-outbound-plans-list-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-outbound-plans-list-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-outbound-plans-list-390.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-warehouse-outbound-plans-0-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-warehouse-outbound-plans-0-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-warehouse-outbound-plans-0-390.png"
         ],
-        "reason": "当前可见记录查看通过；各列表缺少其他状态样本，未创建或改状态补数 2026-12-14 增补部分场景证据，整项其余状态待验收。"
+        "reason": "2026-12-17 UIQA525。本次首表只有一种可供核对的业务状态，无法在同页对照另一状态。"
       },
       {
         "id": "D01",
@@ -7924,25 +8811,78 @@
         "result": "未测",
         "evidence": [
           "continuation/lifecycle-reverify.json",
-          "../../UIQA-20261214/batch-500/逐项执行台账.md"
+          "../../UIQA-20261214/batch-500/逐项执行台账.md",
+          "../../UIQA-20261217/round-525/逐项执行台账.md",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-outbound-plans-list-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-outbound-plans-list-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-outbound-plans-list-390.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-outbound-plans-initial-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-outbound-plans-draft-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-outbound-plans-reopened-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-outbound-plans-initial-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-outbound-plans-draft-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-outbound-plans-reopened-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-outbound-plans-initial-390.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-outbound-plans-draft-390.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-outbound-plans-reopened-390.png"
         ],
-        "reason": "10 个主要新增/生成表单三档默认、草稿、关闭重开已测，焦点与滚动已记录；其他编辑/处理分支及切换记录尚未完整覆盖 2026-12-14 增补部分场景证据，整项其余状态待验收。"
+        "reason": "2026-12-17 UIQA525。填写临时经办人并退出重开，未见测试值残留。缺可编辑的第二张源单，未核对跨单隔离。"
       },
       {
         "id": "D08",
         "action": "已授权保存→成功反馈→返回列表→刷新→打开详情",
         "expected": "保存内容正确且持久；记录数变化合理；不能用关闭弹窗或瞬时成功提示单独证明保存成功",
         "result": "未测",
-        "evidence": [],
-        "reason": "未授权真实保存/审批等提交；未以单测代替业务写入验证。只读筛选的其他校验场景仍待补测"
+        "evidence": [
+          "../../UIQA-20261217/round-525/逐项执行台账.md",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-outbound-plans-list-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-outbound-plans-list-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-outbound-plans-list-390.png",
+          "../../UIQA-20261217/round-525/screenshots/form-warehouse-outbound-plans-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/form-warehouse-outbound-plans-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/form-warehouse-outbound-plans-390.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-warehouse-outbound-plans-0-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-warehouse-outbound-plans-0-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-warehouse-outbound-plans-0-390.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-outbound-plans-initial-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-outbound-plans-draft-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-outbound-plans-reopened-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-outbound-plans-initial-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-outbound-plans-draft-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-outbound-plans-reopened-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-outbound-plans-initial-390.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-outbound-plans-draft-390.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-outbound-plans-reopened-390.png"
+        ],
+        "reason": "2026-12-17 UIQA525。库存、仓库单据和盘点业务未授权写入。未取得该条款的完整业务闭环。"
       },
       {
         "id": "D09",
         "action": "查看提交中、失败后恢复（可安全复现时）",
         "expected": "提交中避免重复动作；失败不丢草稿、不误报成功；无法安全触发时记未测，不制造破坏性故障",
         "result": "未测",
-        "evidence": [],
-        "reason": "未授权真实保存/审批等提交；未以单测代替业务写入验证。只读筛选的其他校验场景仍待补测"
+        "evidence": [
+          "../../UIQA-20261217/round-525/逐项执行台账.md",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-outbound-plans-list-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-outbound-plans-list-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-outbound-plans-list-390.png",
+          "../../UIQA-20261217/round-525/screenshots/form-warehouse-outbound-plans-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/form-warehouse-outbound-plans-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/form-warehouse-outbound-plans-390.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-warehouse-outbound-plans-0-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-warehouse-outbound-plans-0-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-warehouse-outbound-plans-0-390.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-outbound-plans-initial-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-outbound-plans-draft-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-outbound-plans-reopened-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-outbound-plans-initial-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-outbound-plans-draft-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-outbound-plans-reopened-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-outbound-plans-initial-390.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-outbound-plans-draft-390.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-outbound-plans-reopened-390.png"
+        ],
+        "reason": "2026-12-17 UIQA525。库存、仓库单据和盘点业务未授权写入。未取得该条款的完整业务闭环。"
       },
       {
         "id": "D10",
@@ -8049,9 +8989,18 @@
         "result": "未测",
         "evidence": [
           "continuation/detail-consistency.json",
-          "continuation/sample-original-record.json"
+          "continuation/sample-original-record.json",
+          "../../UIQA-20261217/round-525/逐项执行台账.md",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-outbound-plans-list-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-outbound-plans-list-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-outbound-plans-list-390.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-warehouse-outbound-plans-0-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-warehouse-outbound-plans-0-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-warehouse-outbound-plans-0-390.png",
+          "../../UIQA-20261217/round-525/screenshots/dashboard-list-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/workspace-notifications-base-1440.png"
         ],
-        "reason": "已有记录的状态/数量已核对：100−21−20=59，样品 3−1=2；其他记录状态、口径与授权闭环尚未完整覆盖"
+        "reason": "2026-12-17 UIQA525。未取得能与当前对象逐一对应的消息。工作台、列表、详情和提醒缺少四处同时可核验的负责人、时间及状态，不能据单据状态推定提醒一致。"
       },
       {
         "id": "F02",
@@ -8093,9 +9042,16 @@
         "result": "未测",
         "evidence": [
           "continuation/detail-consistency.json",
-          "continuation/sample-original-record.json"
+          "continuation/sample-original-record.json",
+          "../../UIQA-20261217/round-525/逐项执行台账.md",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-outbound-plans-list-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-outbound-plans-list-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-outbound-plans-list-390.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-warehouse-outbound-plans-0-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-warehouse-outbound-plans-0-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-warehouse-outbound-plans-0-390.png"
         ],
-        "reason": "已有记录的状态/数量已核对：100−21−20=59，样品 3−1=2；其他记录状态、口径与授权闭环尚未完整覆盖"
+        "reason": "2026-12-17 UIQA525。查看现有列表、汇总及可用明细。当前可见样本未提供同一异常的多处显示可比对，未主动制造超额或负值。"
       },
       {
         "id": "F05",
@@ -8313,9 +9269,21 @@
         "expected": "文案准确区分原因；分别提供创建、清空条件、重试等适当入口，不一律显示暂无数据",
         "result": "未测",
         "evidence": [
-          "continuation/errors-reverify.json"
+          "continuation/errors-reverify.json",
+          "../../UIQA-20261217/round-525/逐项执行台账.md",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-outbound-orders-list-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-outbound-orders-list-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-outbound-orders-list-390.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-outbound-orders-fail-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-outbound-orders-recovered-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-outbound-orders-reset-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-outbound-orders-search-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-outbound-orders-empty-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-outbound-orders-reset-390.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-outbound-orders-search-390.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-outbound-orders-empty-390.png"
         ],
-        "reason": "主列表有数据/无匹配/失败重试已测；真实未建档空库状态缺样本，未删除或造数"
+        "reason": "2026-12-17 UIQA525。网络恢复后重试已离开失败态。安全关键词返回空结果并提供清空。当前账套已有记录，无法同时验证首次建档空态。"
       },
       {
         "id": "A06",
@@ -8541,9 +9509,16 @@
         "expected": "页码、总数、行顺序正确；变化后不会停在没有结果的失效页；无测试数据则记未测",
         "result": "未测",
         "evidence": [
-          "continuation/page-size-reverify.json"
+          "continuation/page-size-reverify.json",
+          "../../UIQA-20261217/round-525/逐项执行台账.md",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-outbound-orders-list-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-outbound-orders-list-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-outbound-orders-list-390.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-outbound-orders-page-choices-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-outbound-orders-small-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-outbound-orders-page-reset-1440.png"
         ],
-        "reason": "每页 20 条设置与三档刷新保留通过；数据量不足 20 条，无法实际翻多页。手机端不声称已操作隐藏的页容量入口"
+        "reason": "2026-12-17 UIQA525。首表 1 条。最小选项每页 20 条，只有第 1 页，未见排序入口。缺可合法补足的 20 条独立记录，不能验证第二页和页码回退。"
       },
       {
         "id": "C07",
@@ -8573,9 +9548,16 @@
         "result": "未测",
         "evidence": [
           "continuation/menu-reverify.json",
-          "continuation/detail-consistency.json"
+          "continuation/detail-consistency.json",
+          "../../UIQA-20261217/round-525/逐项执行台账.md",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-outbound-orders-list-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-outbound-orders-list-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-outbound-orders-list-390.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-warehouse-outbound-orders-0-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-warehouse-outbound-orders-0-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-warehouse-outbound-orders-0-390.png"
         ],
-        "reason": "当前可见记录查看通过；各列表缺少其他状态样本，未创建或改状态补数"
+        "reason": "2026-12-17 UIQA525。本次首表只有一种可供核对的业务状态，无法在同页对照另一状态。"
       },
       {
         "id": "D01",
@@ -8761,25 +9743,78 @@
         "result": "未测",
         "evidence": [
           "continuation/lifecycle-reverify.json",
-          "../../UIQA-20261210/warehouse-safe/逐项台账.md"
+          "../../UIQA-20261210/warehouse-safe/逐项台账.md",
+          "../../UIQA-20261217/round-525/逐项执行台账.md",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-outbound-orders-list-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-outbound-orders-list-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-outbound-orders-list-390.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-outbound-orders-initial-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-outbound-orders-draft-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-outbound-orders-reopened-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-outbound-orders-initial-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-outbound-orders-draft-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-outbound-orders-reopened-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-outbound-orders-initial-390.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-outbound-orders-draft-390.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-outbound-orders-reopened-390.png"
         ],
-        "reason": "10 个主要新增/生成表单三档默认、草稿、关闭重开已测，焦点与滚动已记录；其他编辑/处理分支及切换记录尚未完整覆盖；2026-12-10已有详情/仓库库位及关闭重开子场景补证，入库回填与两页详情表布局已修复；其他控件/状态见warehouse-safe未测项。"
+        "reason": "2026-12-17 UIQA525。填写临时经办人并退出重开，未见测试值残留。缺可编辑的第二张源单，未核对跨单隔离。"
       },
       {
         "id": "D08",
         "action": "已授权保存→成功反馈→返回列表→刷新→打开详情",
         "expected": "保存内容正确且持久；记录数变化合理；不能用关闭弹窗或瞬时成功提示单独证明保存成功",
         "result": "未测",
-        "evidence": [],
-        "reason": "未授权真实保存/审批等提交；未以单测代替业务写入验证。只读筛选的其他校验场景仍待补测"
+        "evidence": [
+          "../../UIQA-20261217/round-525/逐项执行台账.md",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-outbound-orders-list-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-outbound-orders-list-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-outbound-orders-list-390.png",
+          "../../UIQA-20261217/round-525/screenshots/form-warehouse-outbound-orders-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/form-warehouse-outbound-orders-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/form-warehouse-outbound-orders-390.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-warehouse-outbound-orders-0-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-warehouse-outbound-orders-0-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-warehouse-outbound-orders-0-390.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-outbound-orders-initial-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-outbound-orders-draft-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-outbound-orders-reopened-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-outbound-orders-initial-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-outbound-orders-draft-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-outbound-orders-reopened-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-outbound-orders-initial-390.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-outbound-orders-draft-390.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-outbound-orders-reopened-390.png"
+        ],
+        "reason": "2026-12-17 UIQA525。库存、仓库单据和盘点业务未授权写入。未取得该条款的完整业务闭环。"
       },
       {
         "id": "D09",
         "action": "查看提交中、失败后恢复（可安全复现时）",
         "expected": "提交中避免重复动作；失败不丢草稿、不误报成功；无法安全触发时记未测，不制造破坏性故障",
         "result": "未测",
-        "evidence": [],
-        "reason": "未授权真实保存/审批等提交；未以单测代替业务写入验证。只读筛选的其他校验场景仍待补测"
+        "evidence": [
+          "../../UIQA-20261217/round-525/逐项执行台账.md",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-outbound-orders-list-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-outbound-orders-list-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-outbound-orders-list-390.png",
+          "../../UIQA-20261217/round-525/screenshots/form-warehouse-outbound-orders-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/form-warehouse-outbound-orders-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/form-warehouse-outbound-orders-390.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-warehouse-outbound-orders-0-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-warehouse-outbound-orders-0-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-warehouse-outbound-orders-0-390.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-outbound-orders-initial-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-outbound-orders-draft-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-outbound-orders-reopened-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-outbound-orders-initial-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-outbound-orders-draft-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-outbound-orders-reopened-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-outbound-orders-initial-390.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-outbound-orders-draft-390.png",
+          "../../UIQA-20261217/round-525/screenshots/extra-warehouse-outbound-orders-reopened-390.png"
+        ],
+        "reason": "2026-12-17 UIQA525。库存、仓库单据和盘点业务未授权写入。未取得该条款的完整业务闭环。"
       },
       {
         "id": "D10",
@@ -8895,9 +9930,18 @@
         "result": "未测",
         "evidence": [
           "continuation/detail-consistency.json",
-          "continuation/sample-original-record.json"
+          "continuation/sample-original-record.json",
+          "../../UIQA-20261217/round-525/逐项执行台账.md",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-outbound-orders-list-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-outbound-orders-list-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-outbound-orders-list-390.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-warehouse-outbound-orders-0-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-warehouse-outbound-orders-0-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-warehouse-outbound-orders-0-390.png",
+          "../../UIQA-20261217/round-525/screenshots/dashboard-list-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/workspace-notifications-base-1440.png"
         ],
-        "reason": "已有记录的状态/数量已核对：100−21−20=59，样品 3−1=2；其他记录状态、口径与授权闭环尚未完整覆盖"
+        "reason": "2026-12-17 UIQA525。消息中出现 XP-OUT-33A95C。工作台、列表、详情和提醒缺少四处同时可核验的负责人、时间及状态，不能据单据状态推定提醒一致。"
       },
       {
         "id": "F02",
@@ -8942,9 +9986,16 @@
         "result": "未测",
         "evidence": [
           "continuation/detail-consistency.json",
-          "continuation/sample-original-record.json"
+          "continuation/sample-original-record.json",
+          "../../UIQA-20261217/round-525/逐项执行台账.md",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-outbound-orders-list-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-outbound-orders-list-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-outbound-orders-list-390.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-warehouse-outbound-orders-0-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-warehouse-outbound-orders-0-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-warehouse-outbound-orders-0-390.png"
         ],
-        "reason": "已有记录的状态/数量已核对：100−21−20=59，样品 3−1=2；其他记录状态、口径与授权闭环尚未完整覆盖"
+        "reason": "2026-12-17 UIQA525。查看现有列表、汇总及可用明细。当前可见样本未提供同一异常的多处显示可比对，未主动制造超额或负值。"
       },
       {
         "id": "F05",
@@ -9202,9 +10253,15 @@
         "expected": "文案准确区分原因；分别提供创建、清空条件、重试等适当入口，不一律显示暂无数据",
         "result": "未测",
         "evidence": [
-          "continuation/errors-reverify.json"
+          "continuation/errors-reverify.json",
+          "../../UIQA-20261217/round-525/逐项执行台账.md",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-stocktakes-list-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-stocktakes-list-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-stocktakes-list-390.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-stocktakes-fail-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-stocktakes-recovered-1440.png"
         ],
-        "reason": "主列表有数据/无匹配/失败重试已测；真实未建档空库状态缺样本，未删除或造数"
+        "reason": "2026-12-17 UIQA525。网络恢复后重试已离开失败态。未完整取得该页独立筛选空态。当前账套已有记录，无法同时验证首次建档空态。"
       },
       {
         "id": "A06",
@@ -9429,9 +10486,16 @@
         "expected": "页码、总数、行顺序正确；变化后不会停在没有结果的失效页；无测试数据则记未测",
         "result": "未测",
         "evidence": [
-          "continuation/page-size-reverify.json"
+          "continuation/page-size-reverify.json",
+          "../../UIQA-20261217/round-525/逐项执行台账.md",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-stocktakes-list-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-stocktakes-list-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-stocktakes-list-390.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-stocktakes-page-choices-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-stocktakes-small-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-stocktakes-page-reset-1440.png"
         ],
-        "reason": "每页 20 条设置与三档刷新保留通过；数据量不足 20 条，无法实际翻多页。手机端不声称已操作隐藏的页容量入口"
+        "reason": "2026-12-17 UIQA525。首表 1 条。最小选项每页 20 条，只有第 1 页，未见排序入口。缺可合法补足的 20 条独立记录，不能验证第二页和页码回退。"
       },
       {
         "id": "C07",
@@ -9461,9 +10525,16 @@
         "result": "未测",
         "evidence": [
           "continuation/menu-reverify.json",
-          "continuation/detail-consistency.json"
+          "continuation/detail-consistency.json",
+          "../../UIQA-20261217/round-525/逐项执行台账.md",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-stocktakes-list-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-stocktakes-list-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-stocktakes-list-390.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-warehouse-stocktakes-0-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-warehouse-stocktakes-0-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-warehouse-stocktakes-0-390.png"
         ],
-        "reason": "当前可见记录查看通过；各列表缺少其他状态样本，未创建或改状态补数"
+        "reason": "2026-12-17 UIQA525。本次首表只有一种可供核对的业务状态，无法在同页对照另一状态。"
       },
       {
         "id": "D01",
@@ -9640,16 +10711,38 @@
         "action": "已授权保存→成功反馈→返回列表→刷新→打开详情",
         "expected": "保存内容正确且持久；记录数变化合理；不能用关闭弹窗或瞬时成功提示单独证明保存成功",
         "result": "未测",
-        "evidence": [],
-        "reason": "未授权真实保存/审批等提交；未以单测代替业务写入验证。只读筛选的其他校验场景仍待补测"
+        "evidence": [
+          "../../UIQA-20261217/round-525/逐项执行台账.md",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-stocktakes-list-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-stocktakes-list-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-stocktakes-list-390.png",
+          "../../UIQA-20261217/round-525/screenshots/form-warehouse-stocktakes-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/form-warehouse-stocktakes-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/form-warehouse-stocktakes-390.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-warehouse-stocktakes-0-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-warehouse-stocktakes-0-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-warehouse-stocktakes-0-390.png"
+        ],
+        "reason": "2026-12-17 UIQA525。库存、仓库单据和盘点业务未授权写入。未取得该条款的完整业务闭环。"
       },
       {
         "id": "D09",
         "action": "查看提交中、失败后恢复（可安全复现时）",
         "expected": "提交中避免重复动作；失败不丢草稿、不误报成功；无法安全触发时记未测，不制造破坏性故障",
         "result": "未测",
-        "evidence": [],
-        "reason": "未授权真实保存/审批等提交；未以单测代替业务写入验证。只读筛选的其他校验场景仍待补测"
+        "evidence": [
+          "../../UIQA-20261217/round-525/逐项执行台账.md",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-stocktakes-list-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-stocktakes-list-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-stocktakes-list-390.png",
+          "../../UIQA-20261217/round-525/screenshots/form-warehouse-stocktakes-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/form-warehouse-stocktakes-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/form-warehouse-stocktakes-390.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-warehouse-stocktakes-0-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-warehouse-stocktakes-0-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-warehouse-stocktakes-0-390.png"
+        ],
+        "reason": "2026-12-17 UIQA525。库存、仓库单据和盘点业务未授权写入。未取得该条款的完整业务闭环。"
       },
       {
         "id": "D10",
@@ -9855,9 +10948,19 @@
         "result": "未测",
         "evidence": [
           "continuation/detail-consistency.json",
-          "continuation/sample-original-record.json"
+          "continuation/sample-original-record.json",
+          "../../UIQA-20261217/round-525/逐项执行台账.md",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-stocktakes-list-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-stocktakes-list-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/warehouse-stocktakes-list-390.png",
+          "../../UIQA-20261217/round-525/screenshots/form-warehouse-stocktakes-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/form-warehouse-stocktakes-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/form-warehouse-stocktakes-390.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-warehouse-stocktakes-0-1440.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-warehouse-stocktakes-0-1280.png",
+          "../../UIQA-20261217/round-525/screenshots/detail-warehouse-stocktakes-0-390.png"
         ],
-        "reason": "已有记录的状态/数量已核对：100−21−20=59，样品 3−1=2；其他记录状态、口径与授权闭环尚未完整覆盖"
+        "reason": "2026-12-17 UIQA525。库存、仓库单据和盘点业务未授权写入。未取得该条款的完整业务闭环。"
       },
       {
         "id": "G01",
