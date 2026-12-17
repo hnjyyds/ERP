@@ -121,6 +121,8 @@ export type SampleRequestFormState = {
   line_product_code: string
   line_product_name: string
   line_specification: string
+  lineSpecificationEdited: boolean
+  lineUnitEdited: boolean
   line_quantity: string
   line_unit: string
   line_requirement: string
@@ -175,6 +177,8 @@ export function initialSampleRecordForm(): SampleRecordFormState {
   }
 }
 
+const defaultLineUnit = 'pcs'
+
 export function initialSampleRequestForm(): SampleRequestFormState {
   return {
     code: '',
@@ -199,10 +203,39 @@ export function initialSampleRequestForm(): SampleRequestFormState {
     line_product_name: '',
     line_specification: '',
     line_quantity: '1',
-    line_unit: 'pcs',
+    line_unit: defaultLineUnit,
+    lineSpecificationEdited: false,
+    lineUnitEdited: false,
     line_requirement: '',
   }
 }
+
+type RequestProduct = Pick<SampleRequestFormState, 'product_id' | 'product_code' | 'product_name'>
+
+export function withRequestProduct(
+  form: SampleRequestFormState,
+  product: RequestProduct,
+  source?: { specification: string | null; unit: string } | null,
+) {
+  // Treat code and name as a pair so a manual line never mixes two products.
+  const followHeader =
+    (!form.line_product_code && !form.line_product_name) ||
+    (form.line_product_id === form.product_id &&
+      form.line_product_code === form.product_code &&
+      form.line_product_name === form.product_name)
+  if (!followHeader) return { ...form, ...product }
+
+  return {
+    ...form,
+    ...product,
+    line_product_id: product.product_id,
+    line_product_code: product.product_code,
+    line_product_name: product.product_name,
+    line_specification: form.lineSpecificationEdited ? form.line_specification : source?.specification ?? '',
+    line_unit: form.lineUnitEdited ? form.line_unit : source?.unit?.trim() || defaultLineUnit,
+  }
+}
+
 export function initialSampleProgressForm(): SampleProgressFormState {
   return {
     stage: 'sent_to_factory',

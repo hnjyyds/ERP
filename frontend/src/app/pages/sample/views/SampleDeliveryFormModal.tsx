@@ -5,6 +5,7 @@ import type { FormEvent } from 'react'
 import { useState } from 'react'
 import { t } from '@/app/appI18n'
 import { FormSelect, RemoteSelect } from '@/shared/ui'
+import { restoreModalFocus } from '@/shared/ui/restoreModalFocus'
 import {
   sampleDeliveryFeeTypeOptions,
   sampleDeliveryPayerTypeOptions,
@@ -118,6 +119,7 @@ export function SampleDeliveryFormModal({
       }
       width={1040}
       onCancel={onClose}
+      afterClose={() => restoreModalFocus()}
     >
       <form
         className="record-form entity-modal-form sample-modal-form"

@@ -10,12 +10,14 @@ export function DashboardScheduleDetailModal({
   onEdit,
   onDelete,
   onClose,
+  afterClose,
 }: {
   schedule: ScheduleEvent | null
   deleting: boolean
   onEdit: (schedule: ScheduleEvent) => void
   onDelete: (schedule: ScheduleEvent) => void
   onClose: () => void
+  afterClose: () => void
 }) {
   return (
     <Modal
@@ -25,6 +27,7 @@ export function DashboardScheduleDetailModal({
       title={t('dashboard.scheduleDetail')}
       width={560}
       onCancel={onClose}
+      afterClose={afterClose}
     >
       {schedule ? (
         <section className="dashboard-detail">

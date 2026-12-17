@@ -3,6 +3,11 @@ import { act, fireEvent, render, screen, waitFor, within } from '@testing-librar
 import userEvent from '@testing-library/user-event'
 import * as api from '@/api'
 import type { SampleRequest } from '@/api'
+import {
+  initialSampleRequestForm,
+  sampleRequestPayload,
+  withRequestProduct,
+} from '@/app/pages/sample/sampleRequestHelpers'
 import { sampleRequestPath } from '@/app/routes'
 import { openSampleRequestPrint } from '@/shared/print'
 import { SampleRequestsPage } from '@/app/pages/sample/SampleRequestsPage'
@@ -179,7 +184,8 @@ describe('SampleRequestsPage', () => {
     await userEvent.click(await screen.findByText('客户B'))
     await userEvent.click(within(dialog).getByLabelText('打样产品'))
     await userEvent.click(await screen.findByText('P-2 / 新品杯'))
-    await userEvent.type(within(dialog).getByLabelText('明细产品名称'), '新品杯')
+    expect(within(dialog).getByLabelText('明细产品编号')).toHaveProperty('value', 'P-2')
+    expect(within(dialog).getByLabelText('明细产品名称')).toHaveProperty('value', '新品杯')
     await userEvent.click(within(dialog).getByRole('button', { name: '新增打样单' }))
 
     await waitFor(() => expect(createSpy).toHaveBeenCalledTimes(1))
@@ -188,11 +194,56 @@ describe('SampleRequestsPage', () => {
       customer_name: '客户B',
       product_id: 'p-2',
       product_name: '新品杯',
-      lines: [expect.objectContaining({ product_name: '新品杯' })],
+      lines: [expect.objectContaining({ product_id: 'p-2', product_code: 'P-2', product_name: '新品杯' })],
     })
     expect(await screen.findByText('已新增打样单 SR-002')).toBeTruthy()
     await waitFor(() => {
       expect(listSpy).toHaveBeenLastCalledWith(expect.objectContaining({ offset: 0 }))
+    })
+  })
+
+  it('换选和清空产品时同步自动明细，保留独立规格和数量', () => {
+    const first = withRequestProduct(initialSampleRequestForm(), {
+      product_id: 'p1', product_code: 'P1', product_name: '杯子',
+    })
+    const product = { product_id: 'p2', product_code: 'P2', product_name: '盘子' }
+    const second = withRequestProduct(
+      { ...first, line_quantity: '5', line_specification: '白色', lineSpecificationEdited: true },
+      product,
+      { specification: '蓝色', unit: '箱' },
+    )
+    expect(sampleRequestPayload(second).lines).toMatchObject([
+      { ...product, quantity: '5', specification: '白色', unit: '箱' },
+    ])
+    const cleared = withRequestProduct(second, { product_id: '', product_code: '', product_name: '' })
+    expect(cleared).toMatchObject({ line_product_id: '', line_product_name: '', line_product_code: '' })
+    expect(cleared.line_unit).toBe('pcs')
+    expect(sampleRequestPayload(cleared).lines).toEqual([])
+  })
+
+  it('手改编号后换选表头不覆盖明细，也不把手工编号作为产品 ID', async () => {
+    vi.spyOn(api, 'listSampleRequests').mockResolvedValue(listResult([request]))
+    const create = vi.spyOn(api, 'createSampleRequest').mockResolvedValue(request)
+    vi.spyOn(api, 'listProducts').mockResolvedValue({
+      items: [
+        { id: 'p1', code: 'P1', cn_name: '杯子' },
+        { id: 'p2', code: 'P2', cn_name: '盘子' },
+      ],
+      total: 2,
+    } as never)
+    render(<SampleRequestsPage currentUser={currentUser} detailId={null} onNavigate={onNavigate} />)
+    await userEvent.click(screen.getByRole('button', { name: '新增打样单' }))
+    const modal = within(await screen.findByRole('dialog'))
+    await userEvent.click(modal.getByLabelText('打样产品'))
+    await userEvent.click(await screen.findByText('P1 / 杯子'))
+    fireEvent.change(modal.getByLabelText('明细产品编号'), { target: { value: 'CUSTOM' } })
+    await userEvent.click(modal.getByLabelText('打样产品'))
+    await userEvent.click(await screen.findByText('P2 / 盘子'))
+    await userEvent.click(modal.getByRole('button', { name: '新增打样单' }))
+    await waitFor(() => expect(create).toHaveBeenCalledTimes(1))
+    expect(create.mock.calls[0][0]).toMatchObject({
+      product_id: 'p2',
+      lines: [expect.objectContaining({ product_id: null, product_code: 'CUSTOM', product_name: '杯子' })],
     })
   })
 
@@ -215,10 +266,10 @@ describe('SampleRequestsPage', () => {
               product_id: 'p-9',
               product_code: 'P-9',
               product_name: '带出产品',
-              specification: null,
+              specification: '陶瓷',
               model: null,
               quantity: '10',
-              unit: 'pcs',
+              unit: '套',
               unit_price: '2',
               amount: '20',
               freight_method: 'sea',
@@ -247,7 +298,7 @@ describe('SampleRequestsPage', () => {
       expect(productSelect?.textContent).toContain('P-9 / 带出产品')
     })
 
-    await userEvent.type(within(dialog).getByLabelText('明细产品名称'), '带出产品')
+    expect(within(dialog).getByLabelText('明细产品名称')).toHaveProperty('value', '带出产品')
     await userEvent.click(within(dialog).getByRole('button', { name: '新增打样单' }))
 
     await waitFor(() => expect(createSpy).toHaveBeenCalledTimes(1))
@@ -259,6 +310,14 @@ describe('SampleRequestsPage', () => {
       product_id: 'p-9',
       product_code: 'P-9',
       product_name: '带出产品',
+      lines: [expect.objectContaining({
+        product_id: 'p-9',
+        product_code: 'P-9',
+        product_name: '带出产品',
+        specification: '陶瓷',
+        unit: '套',
+        quantity: '1',
+      })],
     })
   })
 

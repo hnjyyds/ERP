@@ -175,6 +175,12 @@ export function DashboardPage({
     })
   }
 
+  function restoreScheduleFocus() {
+    const button = scheduleReturnFocus.current
+    scheduleReturnFocus.current = null
+    restoreModalFocus(button)
+  }
+
   function openScheduleModal() {
     scheduleReturnFocus.current = null
     setScheduleValidationShown(false)
@@ -451,6 +457,9 @@ export function DashboardPage({
         }
         schedule={selectedSchedule}
         onClose={() => setSelectedSchedule(null)}
+        afterClose={() => {
+          if (!createModal && !selectedSchedule && scheduleReturnFocus.current) restoreScheduleFocus()
+        }}
         onDelete={confirmRemoveSchedule}
         onEdit={openScheduleEdit}
       />
@@ -594,12 +603,7 @@ export function DashboardPage({
         centered
         footer={null}
         open={createModal === 'schedule'}
-        afterOpenChange={(open) => {
-          if (open) return
-          const button = scheduleReturnFocus.current
-          scheduleReturnFocus.current = null
-          restoreModalFocus(button)
-        }}
+        afterClose={restoreScheduleFocus}
         title={editingScheduleId ? t('dashboard.editSchedule') : t('dashboard.addSchedule')}
         width={620}
         onCancel={() => {

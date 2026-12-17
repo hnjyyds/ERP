@@ -1,4 +1,4 @@
-import type { ComponentProps, FocusEvent } from 'react'
+import type { ComponentProps } from 'react'
 
 import type { AuthSession, Dashboard, MenuItem } from '@/api'
 import { dashboardPath } from '@/app/routes'
@@ -7,6 +7,7 @@ import { SettingsModal } from '@/app/components/settings/SettingsModal'
 import { AppSidebar } from '@/app/components/sidebar/AppSidebar'
 import { AppTopbar } from '@/app/components/topbar/AppTopbar'
 import { ListEmptyState, ListRefreshError } from '@/shared/ui/ListEmptyState'
+import { revealDialogFocus } from '@/shared/ui/revealDialogFocus'
 import { t } from '@/app/appI18n'
 import type { SidebarGroup } from '@/app/components/sidebar/sidebarNavigation'
 
@@ -24,16 +25,6 @@ type Props = {
   onRefreshDashboard: () => Promise<void>
   onOpenSettings: () => void
   settings: ComponentProps<typeof SettingsModal>
-}
-
-// The dialog focus trap wraps Tab with preventScroll, including in nested scroll areas.
-function revealDialogFocus({ target }: FocusEvent<HTMLElement>) {
-  if (!target.closest('[role="dialog"]') || target.tabIndex < 0 || !target.matches(':focus-visible')) return
-  requestAnimationFrame(() => {
-    if (document.activeElement === target) {
-      target.scrollIntoView?.({ block: 'nearest', inline: 'nearest', behavior: 'instant' })
-    }
-  })
 }
 
 export function AppShell({

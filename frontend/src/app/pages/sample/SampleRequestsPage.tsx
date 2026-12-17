@@ -30,6 +30,7 @@ import { formatDate, nullableText, type RoutedDetailPageProps } from '@/app/page
 import {
   initialSampleRecordForm,
   initialSampleRequestForm,
+  withRequestProduct,
   initialSampleProgressForm,
   initialSampleFeeForm,
   sampleRecordFormFromRequest,
@@ -238,16 +239,22 @@ export function SampleRequestsPage({ currentUser, detailId, onNavigate }: Props)
       customer: Boolean(quotation && updateCustomer),
       product: Boolean(quotation && updateProduct),
     }
-    setForm({
+    const next = {
       ...form,
       quotation_id: quotationId,
       quotation_no: quotation?.code ?? '',
       customer_id: updateCustomer ? quotation?.customer_id ?? '' : form.customer_id,
       customer_name: updateCustomer ? quotation?.customer_name ?? '' : form.customer_name,
-      product_id: updateProduct ? firstLine?.product_id ?? '' : form.product_id,
-      product_code: updateProduct ? firstLine?.product_code ?? '' : form.product_code,
-      product_name: updateProduct ? firstLine?.product_name ?? '' : form.product_name,
-    })
+    }
+    setForm(
+      updateProduct
+        ? withRequestProduct(next, {
+            product_id: firstLine?.product_id ?? '',
+            product_code: firstLine?.product_code ?? '',
+            product_name: firstLine?.product_name ?? '',
+          }, firstLine)
+        : next,
+    )
   }
 
   function applyCustomerToForm(customerId: string) {
@@ -266,17 +273,14 @@ export function SampleRequestsPage({ currentUser, detailId, onNavigate }: Props)
 
   function applyProductToForm(productId: string) {
     quotationFields.current.product = false
-    if (!productId) {
-      setForm({ ...form, product_id: '', product_code: '', product_name: '' })
-      return
-    }
-    const product = getProduct(productId)
-    setForm({
-      ...form,
-      product_id: productId,
-      product_code: product?.code ?? '',
-      product_name: product?.cn_name || product?.en_name || form.product_name,
-    })
+    const product = productId ? getProduct(productId) : undefined
+    setForm(
+      withRequestProduct(form, {
+        product_id: productId,
+        product_code: product?.code ?? '',
+        product_name: product?.cn_name || product?.en_name || '',
+      }, product),
+    )
   }
 
   function applySupplierToForm(supplierId: string) {
@@ -779,7 +783,7 @@ export function SampleRequestsPage({ currentUser, detailId, onNavigate }: Props)
                   setForm({
                     ...form,
                     line_product_code: event.target.value,
-                    line_product_id: event.target.value,
+                    line_product_id: '',
                   })
                 }
               />
@@ -788,14 +792,18 @@ export function SampleRequestsPage({ currentUser, detailId, onNavigate }: Props)
               {t('sample.request.field.lineProductName')}
               <Input
                 value={form.line_product_name}
-                onChange={(event) => setForm({ ...form, line_product_name: event.target.value })}
+                onChange={(event) =>
+                  setForm({ ...form, line_product_name: event.target.value, line_product_id: '' })
+                }
               />
             </label>
             <label>
               {t('sample.request.field.lineSpecification')}
               <Input
                 value={form.line_specification}
-                onChange={(event) => setForm({ ...form, line_specification: event.target.value })}
+                onChange={(event) =>
+                  setForm({ ...form, line_specification: event.target.value, lineSpecificationEdited: true })
+                }
               />
             </label>
             <label>
@@ -814,7 +822,9 @@ export function SampleRequestsPage({ currentUser, detailId, onNavigate }: Props)
               {t('sample.request.field.lineUnit')}
               <Input
                 value={form.line_unit}
-                onChange={(event) => setForm({ ...form, line_unit: event.target.value })}
+                onChange={(event) =>
+                  setForm({ ...form, line_unit: event.target.value, lineUnitEdited: true })
+                }
               />
             </label>
             <label>
