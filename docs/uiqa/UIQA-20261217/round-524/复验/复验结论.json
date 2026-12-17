@@ -1,0 +1,322 @@
+[
+  {
+    "page": "打样管理",
+    "route": "/sample/requests",
+    "id": "D02",
+    "defect_id": "Q1207-104",
+    "result": "通过",
+    "reason": "选择 UIQA517-P-1440 后更换为 P-390，首行编号和名称均同步。清空时移除自动值，手改名称后再换选、清空均保留手工明细，取消重开恢复初始状态。",
+    "bundle": "index-D5rDLm6b.js",
+    "evidence": [
+      "screenshots/sample-requests-lines-1440.png",
+      "screenshots/sample-requests-other-lines-1440.png",
+      "screenshots/sample-requests-reset-1440.png",
+      "screenshots/sample-requests-manual-1440.png",
+      "screenshots/sample-requests-clear-1440.png",
+      "screenshots/sample-requests-opened-again-1440.png",
+      "screenshots/sample-requests-lines-1280.png",
+      "screenshots/sample-requests-other-lines-1280.png",
+      "screenshots/sample-requests-reset-1280.png",
+      "screenshots/sample-requests-manual-1280.png",
+      "screenshots/sample-requests-clear-1280.png",
+      "screenshots/sample-requests-opened-again-1280.png",
+      "screenshots/sample-requests-lines-390.png",
+      "screenshots/sample-requests-other-lines-390.png",
+      "screenshots/sample-requests-reset-390.png",
+      "screenshots/sample-requests-manual-390.png",
+      "screenshots/sample-requests-clear-390.png",
+      "screenshots/sample-requests-opened-again-390.png"
+    ]
+  },
+  {
+    "page": "客户资料",
+    "route": "/masterdata/customers",
+    "id": "G03",
+    "defect_id": "Q1207-105",
+    "result": "通过",
+    "reason": "1440 宽的姓名、1280 宽的风险备注、390 宽的职务均重新定位。逐次 Tab、反向移动并用 Escape 退出，焦点可见，原入口可命中。",
+    "bundle": "index-D5rDLm6b.js",
+    "evidence": [
+      "screenshots/full-masterdata-customers-tab-1-12-1440.png",
+      "screenshots/full-masterdata-customers-tab-1-11-1280.png",
+      "screenshots/full-masterdata-customers-tab-1-13-390.png"
+    ]
+  },
+  {
+    "page": "单证资料",
+    "route": "/masterdata/document-parties",
+    "id": "G03",
+    "defect_id": "Q1207-105",
+    "result": "通过",
+    "reason": "1280 宽的银行名称、390 宽的SWIFT均重新定位。逐次 Tab、反向移动并用 Escape 退出，焦点可见，原入口可命中。",
+    "bundle": "index-D5rDLm6b.js",
+    "evidence": [
+      "screenshots/full-masterdata-document-parties-bottom-1-1440.png",
+      "screenshots/full-masterdata-document-parties-tab-1-10-1280.png",
+      "screenshots/full-masterdata-document-parties-tab-1-11-390.png"
+    ]
+  },
+  {
+    "page": "合作伙伴",
+    "route": "/masterdata/partners",
+    "id": "G03",
+    "defect_id": "Q1207-105",
+    "result": "通过",
+    "reason": "1280 宽的电话、390 宽的地址均重新定位。逐次 Tab、反向移动并用 Escape 退出，焦点可见，原入口可命中。",
+    "bundle": "index-D5rDLm6b.js",
+    "evidence": [
+      "screenshots/full-masterdata-partners-bottom-1-1440.png",
+      "screenshots/full-masterdata-partners-tab-1-11-1280.png",
+      "screenshots/full-masterdata-partners-tab-1-7-390.png"
+    ]
+  },
+  {
+    "page": "商品资料",
+    "route": "/masterdata/products",
+    "id": "G03",
+    "defect_id": "Q1207-105",
+    "result": "通过",
+    "reason": "390 宽的税率均重新定位。逐次 Tab、反向移动并用 Escape 退出，焦点可见，原入口可命中。",
+    "bundle": "index-D5rDLm6b.js",
+    "evidence": [
+      "screenshots/full-masterdata-products-bottom-1-1440.png",
+      "screenshots/full-masterdata-products-bottom-1-1280.png",
+      "screenshots/full-masterdata-products-tab-1-7-390.png"
+    ]
+  },
+  {
+    "page": "供应商资料",
+    "route": "/masterdata/suppliers",
+    "id": "G03",
+    "defect_id": "Q1207-105",
+    "result": "通过",
+    "reason": "1440 宽的姓名、1280 宽的风险备注、390 宽的职务均重新定位。逐次 Tab、反向移动并用 Escape 退出，焦点可见，原入口可命中。",
+    "bundle": "index-D5rDLm6b.js",
+    "evidence": [
+      "screenshots/full-masterdata-suppliers-tab-1-12-1440.png",
+      "screenshots/full-masterdata-suppliers-tab-1-11-1280.png",
+      "screenshots/full-masterdata-suppliers-tab-1-13-390.png"
+    ]
+  },
+  {
+    "page": "出口合同",
+    "route": "/sales/contracts",
+    "id": "G03",
+    "defect_id": "Q1207-105",
+    "result": "通过",
+    "reason": "390 宽的付款条款均重新定位。逐次 Tab、反向移动并用 Escape 退出，焦点可见，原入口可命中。",
+    "bundle": "index-D5rDLm6b.js",
+    "evidence": [
+      "screenshots/full-sales-contracts-bottom-1-1440.png",
+      "screenshots/full-sales-contracts-bottom-1-1280.png",
+      "screenshots/full-sales-contracts-tab-1-10-390.png"
+    ]
+  },
+  {
+    "page": "寄样管理",
+    "route": "/sample/deliveries",
+    "id": "G03",
+    "defect_id": "Q1207-105",
+    "result": "通过",
+    "reason": "1440 宽的费用类型、1280 宽的单位、390 宽的收件地址均重新定位。逐次 Tab、反向移动并用 Escape 退出，焦点可见，原入口可命中。",
+    "bundle": "index-D5rDLm6b.js",
+    "evidence": [
+      "screenshots/full-sample-deliveries-tab-1-22-1440.png",
+      "screenshots/full-sample-deliveries-close-1-1440.png",
+      "screenshots/full-sample-deliveries-tab-1-20-1280.png",
+      "screenshots/full-sample-deliveries-close-1-1280.png",
+      "screenshots/full-sample-deliveries-tab-1-10-390.png",
+      "screenshots/full-sample-deliveries-close-1-390.png"
+    ]
+  },
+  {
+    "page": "样品登记",
+    "route": "/sample/records",
+    "id": "G03",
+    "defect_id": "Q1207-105",
+    "result": "通过",
+    "reason": "1280 宽的样品说明、390 宽的产品均重新定位。逐次 Tab、反向移动并用 Escape 退出，焦点可见，原入口可命中。",
+    "bundle": "index-D5rDLm6b.js",
+    "evidence": [
+      "screenshots/full-sample-records-bottom-1-1440.png",
+      "screenshots/full-sample-records-tab-1-21-1280.png",
+      "screenshots/full-sample-records-tab-1-12-390.png"
+    ]
+  },
+  {
+    "page": "打样管理",
+    "route": "/sample/requests",
+    "id": "G03",
+    "defect_id": "Q1207-105",
+    "result": "通过",
+    "reason": "明细编号、名称、规格、数量、单位和要求均重新定位。逐次 Tab、反向移动并用 Escape 退出，焦点可见，原入口可命中。",
+    "bundle": "index-D5rDLm6b.js",
+    "evidence": [
+      "screenshots/sample-tab-1-0-1440.png",
+      "screenshots/sample-tab-1-1-1440.png",
+      "screenshots/sample-tab-1-2-1440.png",
+      "screenshots/sample-tab-1-3-1440.png",
+      "screenshots/sample-tab-1-4-1440.png",
+      "screenshots/sample-tab-1-5-1440.png",
+      "screenshots/sample-tab-1-6-1440.png",
+      "screenshots/sample-tab-1-0-1280.png",
+      "screenshots/sample-tab-1-1-1280.png",
+      "screenshots/sample-tab-1-2-1280.png",
+      "screenshots/sample-tab-1-3-1280.png",
+      "screenshots/sample-tab-1-4-1280.png",
+      "screenshots/sample-tab-1-5-1280.png",
+      "screenshots/sample-tab-1-6-1280.png",
+      "screenshots/sample-tab-1-0-390.png",
+      "screenshots/sample-tab-1-1-390.png",
+      "screenshots/sample-tab-1-2-390.png",
+      "screenshots/sample-tab-1-3-390.png",
+      "screenshots/sample-tab-1-4-390.png",
+      "screenshots/sample-tab-1-5-390.png",
+      "screenshots/sample-tab-1-6-390.png"
+    ]
+  },
+  {
+    "page": "客户资料",
+    "route": "/masterdata/customers",
+    "id": "D06",
+    "defect_id": "Q1207-105",
+    "result": "通过",
+    "reason": "1440 宽的姓名、1280 宽的风险备注、390 宽的职务均重新定位。三档滚至表单末端，输入框与底栏最小间距分别为 13.2 / 13.2 / 12.3 px。",
+    "bundle": "index-D5rDLm6b.js",
+    "evidence": [
+      "screenshots/full-masterdata-customers-tab-1-12-1440.png",
+      "screenshots/full-masterdata-customers-tab-1-11-1280.png",
+      "screenshots/full-masterdata-customers-tab-1-13-390.png"
+    ]
+  },
+  {
+    "page": "单证资料",
+    "route": "/masterdata/document-parties",
+    "id": "D06",
+    "defect_id": "Q1207-105",
+    "result": "通过",
+    "reason": "1280 宽的银行名称、390 宽的SWIFT均重新定位。三档滚至表单末端，输入框与底栏最小间距分别为 12.4 / 12.6 / 12.4 px。",
+    "bundle": "index-D5rDLm6b.js",
+    "evidence": [
+      "screenshots/full-masterdata-document-parties-bottom-1-1440.png",
+      "screenshots/full-masterdata-document-parties-tab-1-10-1280.png",
+      "screenshots/full-masterdata-document-parties-tab-1-11-390.png"
+    ]
+  },
+  {
+    "page": "合作伙伴",
+    "route": "/masterdata/partners",
+    "id": "D06",
+    "defect_id": "Q1207-105",
+    "result": "通过",
+    "reason": "1280 宽的电话、390 宽的地址均重新定位。三档滚至表单末端，输入框与底栏最小间距分别为 36.3 / 12.7 / 12.1 px。",
+    "bundle": "index-D5rDLm6b.js",
+    "evidence": [
+      "screenshots/full-masterdata-partners-bottom-1-1440.png",
+      "screenshots/full-masterdata-partners-tab-1-11-1280.png",
+      "screenshots/full-masterdata-partners-tab-1-7-390.png"
+    ]
+  },
+  {
+    "page": "商品资料",
+    "route": "/masterdata/products",
+    "id": "D06",
+    "defect_id": "Q1207-105",
+    "result": "通过",
+    "reason": "390 宽的税率均重新定位。三档滚至表单末端，输入框与底栏最小间距分别为 12.7 / 12.4 / 12.6 px。",
+    "bundle": "index-D5rDLm6b.js",
+    "evidence": [
+      "screenshots/full-masterdata-products-bottom-1-1440.png",
+      "screenshots/full-masterdata-products-bottom-1-1280.png",
+      "screenshots/full-masterdata-products-tab-1-7-390.png"
+    ]
+  },
+  {
+    "page": "供应商资料",
+    "route": "/masterdata/suppliers",
+    "id": "D06",
+    "defect_id": "Q1207-105",
+    "result": "通过",
+    "reason": "1440 宽的姓名、1280 宽的风险备注、390 宽的职务均重新定位。三档滚至表单末端，输入框与底栏最小间距分别为 13.2 / 13.2 / 12.3 px。",
+    "bundle": "index-D5rDLm6b.js",
+    "evidence": [
+      "screenshots/full-masterdata-suppliers-tab-1-12-1440.png",
+      "screenshots/full-masterdata-suppliers-tab-1-11-1280.png",
+      "screenshots/full-masterdata-suppliers-tab-1-13-390.png"
+    ]
+  },
+  {
+    "page": "出口合同",
+    "route": "/sales/contracts",
+    "id": "D06",
+    "defect_id": "Q1207-105",
+    "result": "通过",
+    "reason": "390 宽的付款条款均重新定位。三档滚至表单末端，输入框与底栏最小间距分别为 239.6 / 200.5 / 12.8 px。",
+    "bundle": "index-D5rDLm6b.js",
+    "evidence": [
+      "screenshots/full-sales-contracts-bottom-1-1440.png",
+      "screenshots/full-sales-contracts-bottom-1-1280.png",
+      "screenshots/full-sales-contracts-tab-1-10-390.png"
+    ]
+  },
+  {
+    "page": "寄样管理",
+    "route": "/sample/deliveries",
+    "id": "D06",
+    "defect_id": "Q1207-105",
+    "result": "通过",
+    "reason": "1440 宽的费用类型、1280 宽的单位、390 宽的收件地址均重新定位。三档滚至表单末端，输入框与底栏最小间距分别为 12.4 / 13.2 / 12.4 px。",
+    "bundle": "index-D5rDLm6b.js",
+    "evidence": [
+      "screenshots/full-sample-deliveries-tab-1-22-1440.png",
+      "screenshots/full-sample-deliveries-tab-1-20-1280.png",
+      "screenshots/full-sample-deliveries-tab-1-10-390.png"
+    ]
+  },
+  {
+    "page": "样品登记",
+    "route": "/sample/records",
+    "id": "D06",
+    "defect_id": "Q1207-105",
+    "result": "通过",
+    "reason": "1280 宽的样品说明、390 宽的产品均重新定位。三档滚至表单末端，输入框与底栏最小间距分别为 12.6 / 12.6 / 12.8 px。",
+    "bundle": "index-D5rDLm6b.js",
+    "evidence": [
+      "screenshots/full-sample-records-bottom-1-1440.png",
+      "screenshots/full-sample-records-tab-1-21-1280.png",
+      "screenshots/full-sample-records-tab-1-12-390.png"
+    ]
+  },
+  {
+    "page": "打样管理",
+    "route": "/sample/requests",
+    "id": "D06",
+    "defect_id": "Q1207-105",
+    "result": "通过",
+    "reason": "明细编号、名称、规格、数量、单位和要求均重新定位。三档滚至表单末端，输入框与底栏最小间距分别为 13.0 / 12.4 / 12.5 px。",
+    "bundle": "index-D5rDLm6b.js",
+    "evidence": [
+      "screenshots/sample-tab-1-0-1440.png",
+      "screenshots/sample-tab-1-1-1440.png",
+      "screenshots/sample-tab-1-2-1440.png",
+      "screenshots/sample-tab-1-3-1440.png",
+      "screenshots/sample-tab-1-4-1440.png",
+      "screenshots/sample-tab-1-5-1440.png",
+      "screenshots/sample-tab-1-6-1440.png",
+      "screenshots/sample-tab-1-0-1280.png",
+      "screenshots/sample-tab-1-1-1280.png",
+      "screenshots/sample-tab-1-2-1280.png",
+      "screenshots/sample-tab-1-3-1280.png",
+      "screenshots/sample-tab-1-4-1280.png",
+      "screenshots/sample-tab-1-5-1280.png",
+      "screenshots/sample-tab-1-6-1280.png",
+      "screenshots/sample-tab-1-0-390.png",
+      "screenshots/sample-tab-1-1-390.png",
+      "screenshots/sample-tab-1-2-390.png",
+      "screenshots/sample-tab-1-3-390.png",
+      "screenshots/sample-tab-1-4-390.png",
+      "screenshots/sample-tab-1-5-390.png",
+      "screenshots/sample-tab-1-6-390.png"
+    ]
+  }
+]

@@ -1,0 +1,4370 @@
+[
+  {
+    "route": "/sample/requests",
+    "id": "D02",
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-D5rDLm6b.js",
+    "initial": {
+      "title": "新增打样单",
+      "txt": "新增打样单\n打样单号\n打样状态\n草稿\n关联报价\n输入关键词搜索\n打样日期\n要求完成日期\n打样客户\n输入关键词搜索\n打样产品\n输入关键词搜索\n供应商\n输入关键词搜索\n打样去向\n内部打样\n客户打样要求\n内部打样单明细\n明细产品编号\n明细产品名称\n明细规格\n明细数量\n明细单位\n明细要求\n取消\n新增打样单",
+      "values": [
+        [
+          "打样单号",
+          "",
+          "text",
+          false
+        ],
+        [
+          "打样状态\n草稿",
+          "草稿",
+          "search",
+          false
+        ],
+        [
+          "关联报价",
+          "输入关键词搜索",
+          "search",
+          false
+        ],
+        [
+          "打样日期",
+          "2026-12-17",
+          "date",
+          false
+        ],
+        [
+          "要求完成日期",
+          "2026-12-17",
+          "date",
+          false
+        ],
+        [
+          "打样客户",
+          "输入关键词搜索",
+          "search",
+          false
+        ],
+        [
+          "打样产品",
+          "输入关键词搜索",
+          "search",
+          false
+        ],
+        [
+          "供应商",
+          "输入关键词搜索",
+          "search",
+          false
+        ],
+        [
+          "打样去向\n内部打样",
+          "内部打样",
+          "search",
+          false
+        ],
+        [
+          "客户打样要求",
+          "",
+          "textarea",
+          false
+        ],
+        [
+          "明细产品编号",
+          "",
+          "text",
+          false
+        ],
+        [
+          "明细产品名称",
+          "",
+          "text",
+          false
+        ],
+        [
+          "明细规格",
+          "",
+          "text",
+          false
+        ],
+        [
+          "明细数量",
+          "1",
+          "number",
+          false
+        ],
+        [
+          "明细单位",
+          "pcs",
+          "text",
+          false
+        ],
+        [
+          "明细要求",
+          "",
+          "textarea",
+          false
+        ]
+      ],
+      "scroll": [
+        [
+          0,
+          84
+        ]
+      ],
+      "focus": "Close",
+      "buttons": [
+        [
+          "",
+          "button",
+          false
+        ],
+        [
+          "取消",
+          "button",
+          false
+        ],
+        [
+          "新增打样单",
+          "submit",
+          false
+        ]
+      ]
+    },
+    "startShot": "screenshots/sample-requests-draft-new-1440.png",
+    "customer": {
+      "title": "新增打样单",
+      "txt": "新增打样单\n打样单号\n打样状态\n草稿\n关联报价\n输入关键词搜索\n打样日期\n要求完成日期\n打样客户\nUIQA517 分页测试客户 UIQA517-C-01\nUIQA517 分页测试客户 UIQA517-C-01\n打样产品\n输入关键词搜索\n供应商\n输入关键词搜索\n打样去向\n内部打样\n客户打样要求\n内部打样单明细\n明细产品编号\n明细产品名称\n明细规格\n明细数量\n明细单位\n明细要求\n取消\n新增打样单",
+      "values": [
+        [
+          "打样单号",
+          "",
+          "text",
+          false
+        ],
+        [
+          "打样状态\n草稿",
+          "草稿",
+          "search",
+          false
+        ],
+        [
+          "关联报价",
+          "输入关键词搜索",
+          "search",
+          false
+        ],
+        [
+          "打样日期",
+          "2026-12-17",
+          "date",
+          false
+        ],
+        [
+          "要求完成日期",
+          "2026-12-17",
+          "date",
+          false
+        ],
+        [
+          "打样客户",
+          "UIQA517 分页测试客户 UIQA517-C-01",
+          "search",
+          false
+        ],
+        [
+          "打样产品",
+          "输入关键词搜索",
+          "search",
+          false
+        ],
+        [
+          "供应商",
+          "输入关键词搜索",
+          "search",
+          false
+        ],
+        [
+          "打样去向\n内部打样",
+          "内部打样",
+          "search",
+          false
+        ],
+        [
+          "客户打样要求",
+          "",
+          "textarea",
+          false
+        ],
+        [
+          "明细产品编号",
+          "",
+          "text",
+          false
+        ],
+        [
+          "明细产品名称",
+          "",
+          "text",
+          false
+        ],
+        [
+          "明细规格",
+          "",
+          "text",
+          false
+        ],
+        [
+          "明细数量",
+          "1",
+          "number",
+          false
+        ],
+        [
+          "明细单位",
+          "pcs",
+          "text",
+          false
+        ],
+        [
+          "明细要求",
+          "",
+          "textarea",
+          false
+        ]
+      ],
+      "scroll": [
+        [
+          0,
+          84
+        ]
+      ],
+      "focus": "打样客户",
+      "buttons": [
+        [
+          "",
+          "button",
+          false
+        ],
+        [
+          "取消",
+          "button",
+          false
+        ],
+        [
+          "新增打样单",
+          "submit",
+          false
+        ]
+      ]
+    },
+    "customerShot": "screenshots/sample-requests-customer-1440.png",
+    "product": {
+      "title": "新增打样单",
+      "txt": "新增打样单\n打样单号\n打样状态\n草稿\n关联报价\n输入关键词搜索\n打样日期\n要求完成日期\n打样客户\nUIQA517 分页测试客户 UIQA517-C-01\n打样产品\nUIQA517-P-1440 / UIQA517 测试图册 1440\nUIQA517-P-1440 / UIQA517 测试图册 1440\n供应商\n输入关键词搜索\n打样去向\n内部打样\n客户打样要求\n内部打样单明细\n明细产品编号\n明细产品名称\n明细规格\n明细数量\n明细单位\n明细要求\n取消\n新增打样单",
+      "values": [
+        [
+          "打样单号",
+          "",
+          "text",
+          false
+        ],
+        [
+          "打样状态\n草稿",
+          "草稿",
+          "search",
+          false
+        ],
+        [
+          "关联报价",
+          "输入关键词搜索",
+          "search",
+          false
+        ],
+        [
+          "打样日期",
+          "2026-12-17",
+          "date",
+          false
+        ],
+        [
+          "要求完成日期",
+          "2026-12-17",
+          "date",
+          false
+        ],
+        [
+          "打样客户",
+          "UIQA517 分页测试客户 UIQA517-C-01",
+          "search",
+          false
+        ],
+        [
+          "打样产品",
+          "UIQA517-P-1440 / UIQA517 测试图册 1440",
+          "search",
+          false
+        ],
+        [
+          "供应商",
+          "输入关键词搜索",
+          "search",
+          false
+        ],
+        [
+          "打样去向\n内部打样",
+          "内部打样",
+          "search",
+          false
+        ],
+        [
+          "客户打样要求",
+          "",
+          "textarea",
+          false
+        ],
+        [
+          "明细产品编号",
+          "UIQA517-P-1440",
+          "text",
+          false
+        ],
+        [
+          "明细产品名称",
+          "UIQA517 测试图册 1440",
+          "text",
+          false
+        ],
+        [
+          "明细规格",
+          "",
+          "text",
+          false
+        ],
+        [
+          "明细数量",
+          "1",
+          "number",
+          false
+        ],
+        [
+          "明细单位",
+          "pcs",
+          "text",
+          false
+        ],
+        [
+          "明细要求",
+          "",
+          "textarea",
+          false
+        ]
+      ],
+      "scroll": [
+        [
+          0,
+          84
+        ]
+      ],
+      "focus": "打样产品",
+      "buttons": [
+        [
+          "",
+          "button",
+          false
+        ],
+        [
+          "取消",
+          "button",
+          false
+        ],
+        [
+          "新增打样单",
+          "submit",
+          false
+        ]
+      ]
+    },
+    "productShot": "screenshots/sample-requests-product-1440.png",
+    "supplier": {
+      "title": "新增打样单",
+      "txt": "新增打样单\n打样单号\n打样状态\n草稿\n关联报价\n输入关键词搜索\n打样日期\n要求完成日期\n打样客户\nUIQA517 分页测试客户 UIQA517-C-01\n打样产品\nUIQA517-P-1440 / UIQA517 测试图册 1440\n供应商\nUIQA517 分页测试供应商 UIQA517-S-17\nUIQA517 分页测试供应商 UIQA517-S-17\n打样去向\n内部打样\n客户打样要求\n内部打样单明细\n明细产品编号\n明细产品名称\n明细规格\n明细数量\n明细单位\n明细要求\n取消\n新增打样单",
+      "values": [
+        [
+          "打样单号",
+          "",
+          "text",
+          false
+        ],
+        [
+          "打样状态\n草稿",
+          "草稿",
+          "search",
+          false
+        ],
+        [
+          "关联报价",
+          "输入关键词搜索",
+          "search",
+          false
+        ],
+        [
+          "打样日期",
+          "2026-12-17",
+          "date",
+          false
+        ],
+        [
+          "要求完成日期",
+          "2026-12-17",
+          "date",
+          false
+        ],
+        [
+          "打样客户",
+          "UIQA517 分页测试客户 UIQA517-C-01",
+          "search",
+          false
+        ],
+        [
+          "打样产品",
+          "UIQA517-P-1440 / UIQA517 测试图册 1440",
+          "search",
+          false
+        ],
+        [
+          "供应商",
+          "UIQA517 分页测试供应商 UIQA517-S-17",
+          "search",
+          false
+        ],
+        [
+          "打样去向\n内部打样",
+          "内部打样",
+          "search",
+          false
+        ],
+        [
+          "客户打样要求",
+          "",
+          "textarea",
+          false
+        ],
+        [
+          "明细产品编号",
+          "UIQA517-P-1440",
+          "text",
+          false
+        ],
+        [
+          "明细产品名称",
+          "UIQA517 测试图册 1440",
+          "text",
+          false
+        ],
+        [
+          "明细规格",
+          "",
+          "text",
+          false
+        ],
+        [
+          "明细数量",
+          "1",
+          "number",
+          false
+        ],
+        [
+          "明细单位",
+          "pcs",
+          "text",
+          false
+        ],
+        [
+          "明细要求",
+          "",
+          "textarea",
+          false
+        ]
+      ],
+      "scroll": [
+        [
+          0,
+          84
+        ]
+      ],
+      "focus": "供应商",
+      "buttons": [
+        [
+          "",
+          "button",
+          false
+        ],
+        [
+          "取消",
+          "button",
+          false
+        ],
+        [
+          "新增打样单",
+          "submit",
+          false
+        ]
+      ]
+    },
+    "supplierShot": "screenshots/sample-requests-supplier-1440.png",
+    "linesShot": "screenshots/sample-requests-lines-1440.png",
+    "switched": {
+      "title": "新增打样单",
+      "txt": "新增打样单\n打样单号\n打样状态\n草稿\n关联报价\n输入关键词搜索\n打样日期\n要求完成日期\n打样客户\nUIQA517 分页测试客户 UIQA517-C-01\n打样产品\nUIQA517-P-390 / UIQA517 测试图册 390\nUIQA517-P-390 / UIQA517 测试图册 390\n供应商\nUIQA517 分页测试供应商 UIQA517-S-17\n打样去向\n内部打样\n客户打样要求\n内部打样单明细\n明细产品编号\n明细产品名称\n明细规格\n明细数量\n明细单位\n明细要求\n取消\n新增打样单",
+      "values": [
+        [
+          "打样单号",
+          "",
+          "text",
+          false
+        ],
+        [
+          "打样状态\n草稿",
+          "草稿",
+          "search",
+          false
+        ],
+        [
+          "关联报价",
+          "输入关键词搜索",
+          "search",
+          false
+        ],
+        [
+          "打样日期",
+          "2026-12-17",
+          "date",
+          false
+        ],
+        [
+          "要求完成日期",
+          "2026-12-17",
+          "date",
+          false
+        ],
+        [
+          "打样客户",
+          "UIQA517 分页测试客户 UIQA517-C-01",
+          "search",
+          false
+        ],
+        [
+          "打样产品",
+          "UIQA517-P-390 / UIQA517 测试图册 390",
+          "search",
+          false
+        ],
+        [
+          "供应商",
+          "UIQA517 分页测试供应商 UIQA517-S-17",
+          "search",
+          false
+        ],
+        [
+          "打样去向\n内部打样",
+          "内部打样",
+          "search",
+          false
+        ],
+        [
+          "客户打样要求",
+          "",
+          "textarea",
+          false
+        ],
+        [
+          "明细产品编号",
+          "UIQA517-P-390",
+          "text",
+          false
+        ],
+        [
+          "明细产品名称",
+          "UIQA517 测试图册 390",
+          "text",
+          false
+        ],
+        [
+          "明细规格",
+          "",
+          "text",
+          false
+        ],
+        [
+          "明细数量",
+          "1",
+          "number",
+          false
+        ],
+        [
+          "明细单位",
+          "pcs",
+          "text",
+          false
+        ],
+        [
+          "明细要求",
+          "",
+          "textarea",
+          false
+        ]
+      ],
+      "scroll": [
+        [
+          0,
+          84
+        ]
+      ],
+      "focus": "打样产品",
+      "buttons": [
+        [
+          "",
+          "button",
+          false
+        ],
+        [
+          "取消",
+          "button",
+          false
+        ],
+        [
+          "新增打样单",
+          "submit",
+          false
+        ]
+      ]
+    },
+    "switchShot": "screenshots/sample-requests-other-product-1440.png",
+    "otherShot": "screenshots/sample-requests-other-lines-1440.png",
+    "reset": {
+      "title": "新增打样单",
+      "txt": "新增打样单\n打样单号\n打样状态\n草稿\n关联报价\n输入关键词搜索\n打样日期\n要求完成日期\n打样客户\nUIQA517 分页测试客户 UIQA517-C-01\n打样产品\n输入关键词搜索\n供应商\nUIQA517 分页测试供应商 UIQA517-S-17\n打样去向\n内部打样\n客户打样要求\n内部打样单明细\n明细产品编号\n明细产品名称\n明细规格\n明细数量\n明细单位\n明细要求\n取消\n新增打样单",
+      "values": [
+        [
+          "打样单号",
+          "",
+          "text",
+          false
+        ],
+        [
+          "打样状态\n草稿",
+          "草稿",
+          "search",
+          false
+        ],
+        [
+          "关联报价",
+          "输入关键词搜索",
+          "search",
+          false
+        ],
+        [
+          "打样日期",
+          "2026-12-17",
+          "date",
+          false
+        ],
+        [
+          "要求完成日期",
+          "2026-12-17",
+          "date",
+          false
+        ],
+        [
+          "打样客户",
+          "UIQA517 分页测试客户 UIQA517-C-01",
+          "search",
+          false
+        ],
+        [
+          "打样产品",
+          "输入关键词搜索",
+          "search",
+          false
+        ],
+        [
+          "供应商",
+          "UIQA517 分页测试供应商 UIQA517-S-17",
+          "search",
+          false
+        ],
+        [
+          "打样去向\n内部打样",
+          "内部打样",
+          "search",
+          false
+        ],
+        [
+          "客户打样要求",
+          "",
+          "textarea",
+          false
+        ],
+        [
+          "明细产品编号",
+          "",
+          "text",
+          false
+        ],
+        [
+          "明细产品名称",
+          "",
+          "text",
+          false
+        ],
+        [
+          "明细规格",
+          "",
+          "text",
+          false
+        ],
+        [
+          "明细数量",
+          "1",
+          "number",
+          false
+        ],
+        [
+          "明细单位",
+          "pcs",
+          "text",
+          false
+        ],
+        [
+          "明细要求",
+          "",
+          "textarea",
+          false
+        ]
+      ],
+      "scroll": [
+        [
+          0,
+          84
+        ]
+      ],
+      "focus": "",
+      "buttons": [
+        [
+          "",
+          "button",
+          false
+        ],
+        [
+          "取消",
+          "button",
+          false
+        ],
+        [
+          "新增打样单",
+          "submit",
+          false
+        ]
+      ]
+    },
+    "resetShot": "screenshots/sample-requests-reset-1440.png",
+    "manual": {
+      "title": "新增打样单",
+      "txt": "新增打样单\n打样单号\n打样状态\n草稿\n关联报价\n输入关键词搜索\n打样日期\n要求完成日期\n打样客户\nUIQA517 分页测试客户 UIQA517-C-01\n打样产品\nUIQA517-P-1440 / UIQA517 测试图册 1440\n供应商\nUIQA517 分页测试供应商 UIQA517-S-17\n打样去向\n内部打样\n客户打样要求\n内部打样单明细\n明细产品编号\n明细产品名称\n明细规格\n明细数量\n明细单位\n明细要求\n取消\n新增打样单",
+      "values": [
+        [
+          "打样单号",
+          "",
+          "text",
+          false
+        ],
+        [
+          "打样状态\n草稿",
+          "草稿",
+          "search",
+          false
+        ],
+        [
+          "关联报价",
+          "输入关键词搜索",
+          "search",
+          false
+        ],
+        [
+          "打样日期",
+          "2026-12-17",
+          "date",
+          false
+        ],
+        [
+          "要求完成日期",
+          "2026-12-17",
+          "date",
+          false
+        ],
+        [
+          "打样客户",
+          "UIQA517 分页测试客户 UIQA517-C-01",
+          "search",
+          false
+        ],
+        [
+          "打样产品",
+          "UIQA517-P-1440 / UIQA517 测试图册 1440",
+          "search",
+          false
+        ],
+        [
+          "供应商",
+          "UIQA517 分页测试供应商 UIQA517-S-17",
+          "search",
+          false
+        ],
+        [
+          "打样去向\n内部打样",
+          "内部打样",
+          "search",
+          false
+        ],
+        [
+          "客户打样要求",
+          "",
+          "textarea",
+          false
+        ],
+        [
+          "明细产品编号",
+          "UIQA517-P-390",
+          "text",
+          false
+        ],
+        [
+          "明细产品名称",
+          "UIQA524 手工明细",
+          "text",
+          false
+        ],
+        [
+          "明细规格",
+          "",
+          "text",
+          false
+        ],
+        [
+          "明细数量",
+          "1",
+          "number",
+          false
+        ],
+        [
+          "明细单位",
+          "pcs",
+          "text",
+          false
+        ],
+        [
+          "明细要求",
+          "",
+          "textarea",
+          false
+        ]
+      ],
+      "scroll": [
+        [
+          0,
+          84
+        ]
+      ],
+      "focus": "",
+      "buttons": [
+        [
+          "",
+          "button",
+          false
+        ],
+        [
+          "取消",
+          "button",
+          false
+        ],
+        [
+          "新增打样单",
+          "submit",
+          false
+        ]
+      ]
+    },
+    "manualShot": "screenshots/sample-requests-manual-1440.png",
+    "cleared": {
+      "title": "新增打样单",
+      "txt": "新增打样单\n打样单号\n打样状态\n草稿\n关联报价\n输入关键词搜索\n打样日期\n要求完成日期\n打样客户\nUIQA517 分页测试客户 UIQA517-C-01\n打样产品\n输入关键词搜索\n供应商\nUIQA517 分页测试供应商 UIQA517-S-17\n打样去向\n内部打样\n客户打样要求\n内部打样单明细\n明细产品编号\n明细产品名称\n明细规格\n明细数量\n明细单位\n明细要求\n取消\n新增打样单",
+      "values": [
+        [
+          "打样单号",
+          "",
+          "text",
+          false
+        ],
+        [
+          "打样状态\n草稿",
+          "草稿",
+          "search",
+          false
+        ],
+        [
+          "关联报价",
+          "输入关键词搜索",
+          "search",
+          false
+        ],
+        [
+          "打样日期",
+          "2026-12-17",
+          "date",
+          false
+        ],
+        [
+          "要求完成日期",
+          "2026-12-17",
+          "date",
+          false
+        ],
+        [
+          "打样客户",
+          "UIQA517 分页测试客户 UIQA517-C-01",
+          "search",
+          false
+        ],
+        [
+          "打样产品",
+          "输入关键词搜索",
+          "search",
+          false
+        ],
+        [
+          "供应商",
+          "UIQA517 分页测试供应商 UIQA517-S-17",
+          "search",
+          false
+        ],
+        [
+          "打样去向\n内部打样",
+          "内部打样",
+          "search",
+          false
+        ],
+        [
+          "客户打样要求",
+          "",
+          "textarea",
+          false
+        ],
+        [
+          "明细产品编号",
+          "UIQA517-P-390",
+          "text",
+          false
+        ],
+        [
+          "明细产品名称",
+          "UIQA524 手工明细",
+          "text",
+          false
+        ],
+        [
+          "明细规格",
+          "",
+          "text",
+          false
+        ],
+        [
+          "明细数量",
+          "1",
+          "number",
+          false
+        ],
+        [
+          "明细单位",
+          "pcs",
+          "text",
+          false
+        ],
+        [
+          "明细要求",
+          "",
+          "textarea",
+          false
+        ]
+      ],
+      "scroll": [
+        [
+          0,
+          84
+        ]
+      ],
+      "focus": "",
+      "buttons": [
+        [
+          "",
+          "button",
+          false
+        ],
+        [
+          "取消",
+          "button",
+          false
+        ],
+        [
+          "新增打样单",
+          "submit",
+          false
+        ]
+      ]
+    },
+    "clearedShot": "screenshots/sample-requests-clear-1440.png",
+    "changed": {
+      "title": "新增打样单",
+      "txt": "新增打样单\n打样单号\n打样状态\n草稿\n关联报价\n输入关键词搜索\n打样日期\n要求完成日期\n打样客户\nUIQA517 分页测试客户 UIQA517-C-01\n打样产品\n输入关键词搜索\n供应商\nUIQA517 分页测试供应商 UIQA517-S-17\n打样去向\n内部打样\n客户打样要求\n内部打样单明细\n明细产品编号\n明细产品名称\n明细规格\n明细数量\n明细单位\n明细要求\n取消\n新增打样单",
+      "values": [
+        [
+          "打样单号",
+          "",
+          "text",
+          false
+        ],
+        [
+          "打样状态\n草稿",
+          "草稿",
+          "search",
+          false
+        ],
+        [
+          "关联报价",
+          "输入关键词搜索",
+          "search",
+          false
+        ],
+        [
+          "打样日期",
+          "2026-12-17",
+          "date",
+          false
+        ],
+        [
+          "要求完成日期",
+          "2026-12-17",
+          "date",
+          false
+        ],
+        [
+          "打样客户",
+          "UIQA517 分页测试客户 UIQA517-C-01",
+          "search",
+          false
+        ],
+        [
+          "打样产品",
+          "输入关键词搜索",
+          "search",
+          false
+        ],
+        [
+          "供应商",
+          "UIQA517 分页测试供应商 UIQA517-S-17",
+          "search",
+          false
+        ],
+        [
+          "打样去向\n内部打样",
+          "内部打样",
+          "search",
+          false
+        ],
+        [
+          "客户打样要求",
+          "",
+          "textarea",
+          false
+        ],
+        [
+          "明细产品编号",
+          "UIQA517-P-390",
+          "text",
+          false
+        ],
+        [
+          "明细产品名称",
+          "UIQA524 手工明细",
+          "text",
+          false
+        ],
+        [
+          "明细规格",
+          "",
+          "text",
+          false
+        ],
+        [
+          "明细数量",
+          "1",
+          "number",
+          false
+        ],
+        [
+          "明细单位",
+          "pcs",
+          "text",
+          false
+        ],
+        [
+          "明细要求",
+          "",
+          "textarea",
+          false
+        ]
+      ],
+      "scroll": [
+        [
+          0,
+          84
+        ]
+      ],
+      "focus": "",
+      "buttons": [
+        [
+          "",
+          "button",
+          false
+        ],
+        [
+          "取消",
+          "button",
+          false
+        ],
+        [
+          "新增打样单",
+          "submit",
+          false
+        ]
+      ]
+    },
+    "filledShot": "screenshots/sample-requests-filled-state-1440.png",
+    "bottom": {
+      "title": "新增打样单",
+      "txt": "新增打样单\n打样单号\n打样状态\n草稿\n关联报价\n输入关键词搜索\n打样日期\n要求完成日期\n打样客户\nUIQA517 分页测试客户 UIQA517-C-01\n打样产品\n输入关键词搜索\n供应商\nUIQA517 分页测试供应商 UIQA517-S-17\n打样去向\n内部打样\n客户打样要求\n内部打样单明细\n明细产品编号\n明细产品名称\n明细规格\n明细数量\n明细单位\n明细要求\n取消\n新增打样单",
+      "values": [
+        [
+          "打样单号",
+          "",
+          "text",
+          false
+        ],
+        [
+          "打样状态\n草稿",
+          "草稿",
+          "search",
+          false
+        ],
+        [
+          "关联报价",
+          "输入关键词搜索",
+          "search",
+          false
+        ],
+        [
+          "打样日期",
+          "2026-12-17",
+          "date",
+          false
+        ],
+        [
+          "要求完成日期",
+          "2026-12-17",
+          "date",
+          false
+        ],
+        [
+          "打样客户",
+          "UIQA517 分页测试客户 UIQA517-C-01",
+          "search",
+          false
+        ],
+        [
+          "打样产品",
+          "输入关键词搜索",
+          "search",
+          false
+        ],
+        [
+          "供应商",
+          "UIQA517 分页测试供应商 UIQA517-S-17",
+          "search",
+          false
+        ],
+        [
+          "打样去向\n内部打样",
+          "内部打样",
+          "search",
+          false
+        ],
+        [
+          "客户打样要求",
+          "",
+          "textarea",
+          false
+        ],
+        [
+          "明细产品编号",
+          "UIQA517-P-390",
+          "text",
+          false
+        ],
+        [
+          "明细产品名称",
+          "UIQA524 手工明细",
+          "text",
+          false
+        ],
+        [
+          "明细规格",
+          "",
+          "text",
+          false
+        ],
+        [
+          "明细数量",
+          "1",
+          "number",
+          false
+        ],
+        [
+          "明细单位",
+          "pcs",
+          "text",
+          false
+        ],
+        [
+          "明细要求",
+          "",
+          "textarea",
+          false
+        ]
+      ],
+      "scroll": [
+        [
+          16,
+          84
+        ]
+      ],
+      "focus": "新增打样单",
+      "buttons": [
+        [
+          "",
+          "button",
+          false
+        ],
+        [
+          "取消",
+          "button",
+          false
+        ],
+        [
+          "新增打样单",
+          "submit",
+          false
+        ]
+      ]
+    },
+    "bottomShot": "screenshots/sample-requests-lower-1440.png",
+    "after": {
+      "tag": "BUTTON",
+      "name": "新增打样单",
+      "inside": false,
+      "hit": true,
+      "b": [
+        1272.6953125,
+        257.4453125,
+        124.3046875,
+        36
+      ],
+      "outline": "rgb(255, 255, 255) none 3px",
+      "shadow": "none",
+      "mask": false
+    },
+    "afterShot": "screenshots/sample-requests-after-exit-1440.png",
+    "reopened": {
+      "title": "新增打样单",
+      "txt": "新增打样单\n打样单号\n打样状态\n草稿\n关联报价\n输入关键词搜索\n打样日期\n要求完成日期\n打样客户\n输入关键词搜索\n打样产品\n输入关键词搜索\n供应商\n输入关键词搜索\n打样去向\n内部打样\n客户打样要求\n内部打样单明细\n明细产品编号\n明细产品名称\n明细规格\n明细数量\n明细单位\n明细要求\n取消\n新增打样单",
+      "values": [
+        [
+          "打样单号",
+          "",
+          "text",
+          false
+        ],
+        [
+          "打样状态\n草稿",
+          "草稿",
+          "search",
+          false
+        ],
+        [
+          "关联报价",
+          "输入关键词搜索",
+          "search",
+          false
+        ],
+        [
+          "打样日期",
+          "2026-12-17",
+          "date",
+          false
+        ],
+        [
+          "要求完成日期",
+          "2026-12-17",
+          "date",
+          false
+        ],
+        [
+          "打样客户",
+          "输入关键词搜索",
+          "search",
+          false
+        ],
+        [
+          "打样产品",
+          "输入关键词搜索",
+          "search",
+          false
+        ],
+        [
+          "供应商",
+          "输入关键词搜索",
+          "search",
+          false
+        ],
+        [
+          "打样去向\n内部打样",
+          "内部打样",
+          "search",
+          false
+        ],
+        [
+          "客户打样要求",
+          "",
+          "textarea",
+          false
+        ],
+        [
+          "明细产品编号",
+          "",
+          "text",
+          false
+        ],
+        [
+          "明细产品名称",
+          "",
+          "text",
+          false
+        ],
+        [
+          "明细规格",
+          "",
+          "text",
+          false
+        ],
+        [
+          "明细数量",
+          "1",
+          "number",
+          false
+        ],
+        [
+          "明细单位",
+          "pcs",
+          "text",
+          false
+        ],
+        [
+          "明细要求",
+          "",
+          "textarea",
+          false
+        ]
+      ],
+      "scroll": [
+        [
+          0,
+          84
+        ]
+      ],
+      "focus": "Close",
+      "buttons": [
+        [
+          "",
+          "button",
+          false
+        ],
+        [
+          "取消",
+          "button",
+          false
+        ],
+        [
+          "新增打样单",
+          "submit",
+          false
+        ]
+      ]
+    },
+    "reopenShot": "screenshots/sample-requests-opened-again-1440.png",
+    "cross": {
+      "tag": "BUTTON",
+      "name": "新增打样单",
+      "inside": false,
+      "hit": true,
+      "b": [
+        1272.6953125,
+        257.4453125,
+        124.3046875,
+        36
+      ],
+      "outline": "rgb(145, 202, 255) solid 3px",
+      "shadow": "color(srgb 0.192157 0.356863 0.839216 / 0.16) 0px 0px 0px 2px",
+      "mask": false
+    },
+    "escape": {
+      "tag": "BUTTON",
+      "name": "新增打样单",
+      "inside": false,
+      "hit": true,
+      "b": [
+        1272.6953125,
+        257.4453125,
+        124.3046875,
+        36
+      ],
+      "outline": "rgb(145, 202, 255) solid 3px",
+      "shadow": "color(srgb 0.192157 0.356863 0.839216 / 0.16) 0px 0px 0px 2px",
+      "mask": false
+    },
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/sample/requests",
+    "id": "D02",
+    "view": [
+      1280,
+      720
+    ],
+    "build": "index-D5rDLm6b.js",
+    "initial": {
+      "title": "新增打样单",
+      "txt": "新增打样单\n打样单号\n打样状态\n草稿\n关联报价\n输入关键词搜索\n打样日期\n要求完成日期\n打样客户\n输入关键词搜索\n打样产品\n输入关键词搜索\n供应商\n输入关键词搜索\n打样去向\n内部打样\n客户打样要求\n内部打样单明细\n明细产品编号\n明细产品名称\n明细规格\n明细数量\n明细单位\n明细要求\n取消\n新增打样单",
+      "values": [
+        [
+          "打样单号",
+          "",
+          "text",
+          false
+        ],
+        [
+          "打样状态\n草稿",
+          "草稿",
+          "search",
+          false
+        ],
+        [
+          "关联报价",
+          "输入关键词搜索",
+          "search",
+          false
+        ],
+        [
+          "打样日期",
+          "2026-12-17",
+          "date",
+          false
+        ],
+        [
+          "要求完成日期",
+          "2026-12-17",
+          "date",
+          false
+        ],
+        [
+          "打样客户",
+          "输入关键词搜索",
+          "search",
+          false
+        ],
+        [
+          "打样产品",
+          "输入关键词搜索",
+          "search",
+          false
+        ],
+        [
+          "供应商",
+          "输入关键词搜索",
+          "search",
+          false
+        ],
+        [
+          "打样去向\n内部打样",
+          "内部打样",
+          "search",
+          false
+        ],
+        [
+          "客户打样要求",
+          "",
+          "textarea",
+          false
+        ],
+        [
+          "明细产品编号",
+          "",
+          "text",
+          false
+        ],
+        [
+          "明细产品名称",
+          "",
+          "text",
+          false
+        ],
+        [
+          "明细规格",
+          "",
+          "text",
+          false
+        ],
+        [
+          "明细数量",
+          "1",
+          "number",
+          false
+        ],
+        [
+          "明细单位",
+          "pcs",
+          "text",
+          false
+        ],
+        [
+          "明细要求",
+          "",
+          "textarea",
+          false
+        ]
+      ],
+      "scroll": [
+        [
+          0,
+          221
+        ]
+      ],
+      "focus": "Close",
+      "buttons": [
+        [
+          "",
+          "button",
+          false
+        ],
+        [
+          "取消",
+          "button",
+          false
+        ],
+        [
+          "新增打样单",
+          "submit",
+          false
+        ]
+      ]
+    },
+    "startShot": "screenshots/sample-requests-draft-new-1280.png",
+    "customer": {
+      "title": "新增打样单",
+      "txt": "新增打样单\n打样单号\n打样状态\n草稿\n关联报价\n输入关键词搜索\n打样日期\n要求完成日期\n打样客户\nUIQA517 分页测试客户 UIQA517-C-01\nUIQA517 分页测试客户 UIQA517-C-01\n打样产品\n输入关键词搜索\n供应商\n输入关键词搜索\n打样去向\n内部打样\n客户打样要求\n内部打样单明细\n明细产品编号\n明细产品名称\n明细规格\n明细数量\n明细单位\n明细要求\n取消\n新增打样单",
+      "values": [
+        [
+          "打样单号",
+          "",
+          "text",
+          false
+        ],
+        [
+          "打样状态\n草稿",
+          "草稿",
+          "search",
+          false
+        ],
+        [
+          "关联报价",
+          "输入关键词搜索",
+          "search",
+          false
+        ],
+        [
+          "打样日期",
+          "2026-12-17",
+          "date",
+          false
+        ],
+        [
+          "要求完成日期",
+          "2026-12-17",
+          "date",
+          false
+        ],
+        [
+          "打样客户",
+          "UIQA517 分页测试客户 UIQA517-C-01",
+          "search",
+          false
+        ],
+        [
+          "打样产品",
+          "输入关键词搜索",
+          "search",
+          false
+        ],
+        [
+          "供应商",
+          "输入关键词搜索",
+          "search",
+          false
+        ],
+        [
+          "打样去向\n内部打样",
+          "内部打样",
+          "search",
+          false
+        ],
+        [
+          "客户打样要求",
+          "",
+          "textarea",
+          false
+        ],
+        [
+          "明细产品编号",
+          "",
+          "text",
+          false
+        ],
+        [
+          "明细产品名称",
+          "",
+          "text",
+          false
+        ],
+        [
+          "明细规格",
+          "",
+          "text",
+          false
+        ],
+        [
+          "明细数量",
+          "1",
+          "number",
+          false
+        ],
+        [
+          "明细单位",
+          "pcs",
+          "text",
+          false
+        ],
+        [
+          "明细要求",
+          "",
+          "textarea",
+          false
+        ]
+      ],
+      "scroll": [
+        [
+          0,
+          221
+        ]
+      ],
+      "focus": "打样客户",
+      "buttons": [
+        [
+          "",
+          "button",
+          false
+        ],
+        [
+          "取消",
+          "button",
+          false
+        ],
+        [
+          "新增打样单",
+          "submit",
+          false
+        ]
+      ]
+    },
+    "customerShot": "screenshots/sample-requests-customer-1280.png",
+    "product": {
+      "title": "新增打样单",
+      "txt": "新增打样单\n打样单号\n打样状态\n草稿\n关联报价\n输入关键词搜索\n打样日期\n要求完成日期\n打样客户\nUIQA517 分页测试客户 UIQA517-C-01\n打样产品\nUIQA517-P-1440 / UIQA517 测试图册 1440\nUIQA517-P-1440 / UIQA517 测试图册 1440\n供应商\n输入关键词搜索\n打样去向\n内部打样\n客户打样要求\n内部打样单明细\n明细产品编号\n明细产品名称\n明细规格\n明细数量\n明细单位\n明细要求\n取消\n新增打样单",
+      "values": [
+        [
+          "打样单号",
+          "",
+          "text",
+          false
+        ],
+        [
+          "打样状态\n草稿",
+          "草稿",
+          "search",
+          false
+        ],
+        [
+          "关联报价",
+          "输入关键词搜索",
+          "search",
+          false
+        ],
+        [
+          "打样日期",
+          "2026-12-17",
+          "date",
+          false
+        ],
+        [
+          "要求完成日期",
+          "2026-12-17",
+          "date",
+          false
+        ],
+        [
+          "打样客户",
+          "UIQA517 分页测试客户 UIQA517-C-01",
+          "search",
+          false
+        ],
+        [
+          "打样产品",
+          "UIQA517-P-1440 / UIQA517 测试图册 1440",
+          "search",
+          false
+        ],
+        [
+          "供应商",
+          "输入关键词搜索",
+          "search",
+          false
+        ],
+        [
+          "打样去向\n内部打样",
+          "内部打样",
+          "search",
+          false
+        ],
+        [
+          "客户打样要求",
+          "",
+          "textarea",
+          false
+        ],
+        [
+          "明细产品编号",
+          "UIQA517-P-1440",
+          "text",
+          false
+        ],
+        [
+          "明细产品名称",
+          "UIQA517 测试图册 1440",
+          "text",
+          false
+        ],
+        [
+          "明细规格",
+          "",
+          "text",
+          false
+        ],
+        [
+          "明细数量",
+          "1",
+          "number",
+          false
+        ],
+        [
+          "明细单位",
+          "pcs",
+          "text",
+          false
+        ],
+        [
+          "明细要求",
+          "",
+          "textarea",
+          false
+        ]
+      ],
+      "scroll": [
+        [
+          0,
+          221
+        ]
+      ],
+      "focus": "打样产品",
+      "buttons": [
+        [
+          "",
+          "button",
+          false
+        ],
+        [
+          "取消",
+          "button",
+          false
+        ],
+        [
+          "新增打样单",
+          "submit",
+          false
+        ]
+      ]
+    },
+    "productShot": "screenshots/sample-requests-product-1280.png",
+    "supplier": {
+      "title": "新增打样单",
+      "txt": "新增打样单\n打样单号\n打样状态\n草稿\n关联报价\n输入关键词搜索\n打样日期\n要求完成日期\n打样客户\nUIQA517 分页测试客户 UIQA517-C-01\n打样产品\nUIQA517-P-1440 / UIQA517 测试图册 1440\n供应商\nUIQA517 分页测试供应商 UIQA517-S-17\nUIQA517 分页测试供应商 UIQA517-S-17\n打样去向\n内部打样\n客户打样要求\n内部打样单明细\n明细产品编号\n明细产品名称\n明细规格\n明细数量\n明细单位\n明细要求\n取消\n新增打样单",
+      "values": [
+        [
+          "打样单号",
+          "",
+          "text",
+          false
+        ],
+        [
+          "打样状态\n草稿",
+          "草稿",
+          "search",
+          false
+        ],
+        [
+          "关联报价",
+          "输入关键词搜索",
+          "search",
+          false
+        ],
+        [
+          "打样日期",
+          "2026-12-17",
+          "date",
+          false
+        ],
+        [
+          "要求完成日期",
+          "2026-12-17",
+          "date",
+          false
+        ],
+        [
+          "打样客户",
+          "UIQA517 分页测试客户 UIQA517-C-01",
+          "search",
+          false
+        ],
+        [
+          "打样产品",
+          "UIQA517-P-1440 / UIQA517 测试图册 1440",
+          "search",
+          false
+        ],
+        [
+          "供应商",
+          "UIQA517 分页测试供应商 UIQA517-S-17",
+          "search",
+          false
+        ],
+        [
+          "打样去向\n内部打样",
+          "内部打样",
+          "search",
+          false
+        ],
+        [
+          "客户打样要求",
+          "",
+          "textarea",
+          false
+        ],
+        [
+          "明细产品编号",
+          "UIQA517-P-1440",
+          "text",
+          false
+        ],
+        [
+          "明细产品名称",
+          "UIQA517 测试图册 1440",
+          "text",
+          false
+        ],
+        [
+          "明细规格",
+          "",
+          "text",
+          false
+        ],
+        [
+          "明细数量",
+          "1",
+          "number",
+          false
+        ],
+        [
+          "明细单位",
+          "pcs",
+          "text",
+          false
+        ],
+        [
+          "明细要求",
+          "",
+          "textarea",
+          false
+        ]
+      ],
+      "scroll": [
+        [
+          0,
+          221
+        ]
+      ],
+      "focus": "供应商",
+      "buttons": [
+        [
+          "",
+          "button",
+          false
+        ],
+        [
+          "取消",
+          "button",
+          false
+        ],
+        [
+          "新增打样单",
+          "submit",
+          false
+        ]
+      ]
+    },
+    "supplierShot": "screenshots/sample-requests-supplier-1280.png",
+    "linesShot": "screenshots/sample-requests-lines-1280.png",
+    "switched": {
+      "title": "新增打样单",
+      "txt": "新增打样单\n打样单号\n打样状态\n草稿\n关联报价\n输入关键词搜索\n打样日期\n要求完成日期\n打样客户\nUIQA517 分页测试客户 UIQA517-C-01\n打样产品\nUIQA517-P-390 / UIQA517 测试图册 390\nUIQA517-P-390 / UIQA517 测试图册 390\n供应商\nUIQA517 分页测试供应商 UIQA517-S-17\n打样去向\n内部打样\n客户打样要求\n内部打样单明细\n明细产品编号\n明细产品名称\n明细规格\n明细数量\n明细单位\n明细要求\n取消\n新增打样单",
+      "values": [
+        [
+          "打样单号",
+          "",
+          "text",
+          false
+        ],
+        [
+          "打样状态\n草稿",
+          "草稿",
+          "search",
+          false
+        ],
+        [
+          "关联报价",
+          "输入关键词搜索",
+          "search",
+          false
+        ],
+        [
+          "打样日期",
+          "2026-12-17",
+          "date",
+          false
+        ],
+        [
+          "要求完成日期",
+          "2026-12-17",
+          "date",
+          false
+        ],
+        [
+          "打样客户",
+          "UIQA517 分页测试客户 UIQA517-C-01",
+          "search",
+          false
+        ],
+        [
+          "打样产品",
+          "UIQA517-P-390 / UIQA517 测试图册 390",
+          "search",
+          false
+        ],
+        [
+          "供应商",
+          "UIQA517 分页测试供应商 UIQA517-S-17",
+          "search",
+          false
+        ],
+        [
+          "打样去向\n内部打样",
+          "内部打样",
+          "search",
+          false
+        ],
+        [
+          "客户打样要求",
+          "",
+          "textarea",
+          false
+        ],
+        [
+          "明细产品编号",
+          "UIQA517-P-390",
+          "text",
+          false
+        ],
+        [
+          "明细产品名称",
+          "UIQA517 测试图册 390",
+          "text",
+          false
+        ],
+        [
+          "明细规格",
+          "",
+          "text",
+          false
+        ],
+        [
+          "明细数量",
+          "1",
+          "number",
+          false
+        ],
+        [
+          "明细单位",
+          "pcs",
+          "text",
+          false
+        ],
+        [
+          "明细要求",
+          "",
+          "textarea",
+          false
+        ]
+      ],
+      "scroll": [
+        [
+          35,
+          221
+        ]
+      ],
+      "focus": "打样产品",
+      "buttons": [
+        [
+          "",
+          "button",
+          false
+        ],
+        [
+          "取消",
+          "button",
+          false
+        ],
+        [
+          "新增打样单",
+          "submit",
+          false
+        ]
+      ]
+    },
+    "switchShot": "screenshots/sample-requests-other-product-1280.png",
+    "otherShot": "screenshots/sample-requests-other-lines-1280.png",
+    "reset": {
+      "title": "新增打样单",
+      "txt": "新增打样单\n打样单号\n打样状态\n草稿\n关联报价\n输入关键词搜索\n打样日期\n要求完成日期\n打样客户\nUIQA517 分页测试客户 UIQA517-C-01\n打样产品\n输入关键词搜索\n供应商\nUIQA517 分页测试供应商 UIQA517-S-17\n打样去向\n内部打样\n客户打样要求\n内部打样单明细\n明细产品编号\n明细产品名称\n明细规格\n明细数量\n明细单位\n明细要求\n取消\n新增打样单",
+      "values": [
+        [
+          "打样单号",
+          "",
+          "text",
+          false
+        ],
+        [
+          "打样状态\n草稿",
+          "草稿",
+          "search",
+          false
+        ],
+        [
+          "关联报价",
+          "输入关键词搜索",
+          "search",
+          false
+        ],
+        [
+          "打样日期",
+          "2026-12-17",
+          "date",
+          false
+        ],
+        [
+          "要求完成日期",
+          "2026-12-17",
+          "date",
+          false
+        ],
+        [
+          "打样客户",
+          "UIQA517 分页测试客户 UIQA517-C-01",
+          "search",
+          false
+        ],
+        [
+          "打样产品",
+          "输入关键词搜索",
+          "search",
+          false
+        ],
+        [
+          "供应商",
+          "UIQA517 分页测试供应商 UIQA517-S-17",
+          "search",
+          false
+        ],
+        [
+          "打样去向\n内部打样",
+          "内部打样",
+          "search",
+          false
+        ],
+        [
+          "客户打样要求",
+          "",
+          "textarea",
+          false
+        ],
+        [
+          "明细产品编号",
+          "",
+          "text",
+          false
+        ],
+        [
+          "明细产品名称",
+          "",
+          "text",
+          false
+        ],
+        [
+          "明细规格",
+          "",
+          "text",
+          false
+        ],
+        [
+          "明细数量",
+          "1",
+          "number",
+          false
+        ],
+        [
+          "明细单位",
+          "pcs",
+          "text",
+          false
+        ],
+        [
+          "明细要求",
+          "",
+          "textarea",
+          false
+        ]
+      ],
+      "scroll": [
+        [
+          35,
+          221
+        ]
+      ],
+      "focus": "",
+      "buttons": [
+        [
+          "",
+          "button",
+          false
+        ],
+        [
+          "取消",
+          "button",
+          false
+        ],
+        [
+          "新增打样单",
+          "submit",
+          false
+        ]
+      ]
+    },
+    "resetShot": "screenshots/sample-requests-reset-1280.png",
+    "manual": {
+      "title": "新增打样单",
+      "txt": "新增打样单\n打样单号\n打样状态\n草稿\n关联报价\n输入关键词搜索\n打样日期\n要求完成日期\n打样客户\nUIQA517 分页测试客户 UIQA517-C-01\n打样产品\nUIQA517-P-1440 / UIQA517 测试图册 1440\n供应商\nUIQA517 分页测试供应商 UIQA517-S-17\n打样去向\n内部打样\n客户打样要求\n内部打样单明细\n明细产品编号\n明细产品名称\n明细规格\n明细数量\n明细单位\n明细要求\n取消\n新增打样单",
+      "values": [
+        [
+          "打样单号",
+          "",
+          "text",
+          false
+        ],
+        [
+          "打样状态\n草稿",
+          "草稿",
+          "search",
+          false
+        ],
+        [
+          "关联报价",
+          "输入关键词搜索",
+          "search",
+          false
+        ],
+        [
+          "打样日期",
+          "2026-12-17",
+          "date",
+          false
+        ],
+        [
+          "要求完成日期",
+          "2026-12-17",
+          "date",
+          false
+        ],
+        [
+          "打样客户",
+          "UIQA517 分页测试客户 UIQA517-C-01",
+          "search",
+          false
+        ],
+        [
+          "打样产品",
+          "UIQA517-P-1440 / UIQA517 测试图册 1440",
+          "search",
+          false
+        ],
+        [
+          "供应商",
+          "UIQA517 分页测试供应商 UIQA517-S-17",
+          "search",
+          false
+        ],
+        [
+          "打样去向\n内部打样",
+          "内部打样",
+          "search",
+          false
+        ],
+        [
+          "客户打样要求",
+          "",
+          "textarea",
+          false
+        ],
+        [
+          "明细产品编号",
+          "UIQA517-P-390",
+          "text",
+          false
+        ],
+        [
+          "明细产品名称",
+          "UIQA524 手工明细",
+          "text",
+          false
+        ],
+        [
+          "明细规格",
+          "",
+          "text",
+          false
+        ],
+        [
+          "明细数量",
+          "1",
+          "number",
+          false
+        ],
+        [
+          "明细单位",
+          "pcs",
+          "text",
+          false
+        ],
+        [
+          "明细要求",
+          "",
+          "textarea",
+          false
+        ]
+      ],
+      "scroll": [
+        [
+          35,
+          221
+        ]
+      ],
+      "focus": "",
+      "buttons": [
+        [
+          "",
+          "button",
+          false
+        ],
+        [
+          "取消",
+          "button",
+          false
+        ],
+        [
+          "新增打样单",
+          "submit",
+          false
+        ]
+      ]
+    },
+    "manualShot": "screenshots/sample-requests-manual-1280.png",
+    "cleared": {
+      "title": "新增打样单",
+      "txt": "新增打样单\n打样单号\n打样状态\n草稿\n关联报价\n输入关键词搜索\n打样日期\n要求完成日期\n打样客户\nUIQA517 分页测试客户 UIQA517-C-01\n打样产品\n输入关键词搜索\n供应商\nUIQA517 分页测试供应商 UIQA517-S-17\n打样去向\n内部打样\n客户打样要求\n内部打样单明细\n明细产品编号\n明细产品名称\n明细规格\n明细数量\n明细单位\n明细要求\n取消\n新增打样单",
+      "values": [
+        [
+          "打样单号",
+          "",
+          "text",
+          false
+        ],
+        [
+          "打样状态\n草稿",
+          "草稿",
+          "search",
+          false
+        ],
+        [
+          "关联报价",
+          "输入关键词搜索",
+          "search",
+          false
+        ],
+        [
+          "打样日期",
+          "2026-12-17",
+          "date",
+          false
+        ],
+        [
+          "要求完成日期",
+          "2026-12-17",
+          "date",
+          false
+        ],
+        [
+          "打样客户",
+          "UIQA517 分页测试客户 UIQA517-C-01",
+          "search",
+          false
+        ],
+        [
+          "打样产品",
+          "输入关键词搜索",
+          "search",
+          false
+        ],
+        [
+          "供应商",
+          "UIQA517 分页测试供应商 UIQA517-S-17",
+          "search",
+          false
+        ],
+        [
+          "打样去向\n内部打样",
+          "内部打样",
+          "search",
+          false
+        ],
+        [
+          "客户打样要求",
+          "",
+          "textarea",
+          false
+        ],
+        [
+          "明细产品编号",
+          "UIQA517-P-390",
+          "text",
+          false
+        ],
+        [
+          "明细产品名称",
+          "UIQA524 手工明细",
+          "text",
+          false
+        ],
+        [
+          "明细规格",
+          "",
+          "text",
+          false
+        ],
+        [
+          "明细数量",
+          "1",
+          "number",
+          false
+        ],
+        [
+          "明细单位",
+          "pcs",
+          "text",
+          false
+        ],
+        [
+          "明细要求",
+          "",
+          "textarea",
+          false
+        ]
+      ],
+      "scroll": [
+        [
+          35,
+          221
+        ]
+      ],
+      "focus": "",
+      "buttons": [
+        [
+          "",
+          "button",
+          false
+        ],
+        [
+          "取消",
+          "button",
+          false
+        ],
+        [
+          "新增打样单",
+          "submit",
+          false
+        ]
+      ]
+    },
+    "clearedShot": "screenshots/sample-requests-clear-1280.png",
+    "changed": {
+      "title": "新增打样单",
+      "txt": "新增打样单\n打样单号\n打样状态\n草稿\n关联报价\n输入关键词搜索\n打样日期\n要求完成日期\n打样客户\nUIQA517 分页测试客户 UIQA517-C-01\n打样产品\n输入关键词搜索\n供应商\nUIQA517 分页测试供应商 UIQA517-S-17\n打样去向\n内部打样\n客户打样要求\n内部打样单明细\n明细产品编号\n明细产品名称\n明细规格\n明细数量\n明细单位\n明细要求\n取消\n新增打样单",
+      "values": [
+        [
+          "打样单号",
+          "",
+          "text",
+          false
+        ],
+        [
+          "打样状态\n草稿",
+          "草稿",
+          "search",
+          false
+        ],
+        [
+          "关联报价",
+          "输入关键词搜索",
+          "search",
+          false
+        ],
+        [
+          "打样日期",
+          "2026-12-17",
+          "date",
+          false
+        ],
+        [
+          "要求完成日期",
+          "2026-12-17",
+          "date",
+          false
+        ],
+        [
+          "打样客户",
+          "UIQA517 分页测试客户 UIQA517-C-01",
+          "search",
+          false
+        ],
+        [
+          "打样产品",
+          "输入关键词搜索",
+          "search",
+          false
+        ],
+        [
+          "供应商",
+          "UIQA517 分页测试供应商 UIQA517-S-17",
+          "search",
+          false
+        ],
+        [
+          "打样去向\n内部打样",
+          "内部打样",
+          "search",
+          false
+        ],
+        [
+          "客户打样要求",
+          "",
+          "textarea",
+          false
+        ],
+        [
+          "明细产品编号",
+          "UIQA517-P-390",
+          "text",
+          false
+        ],
+        [
+          "明细产品名称",
+          "UIQA524 手工明细",
+          "text",
+          false
+        ],
+        [
+          "明细规格",
+          "",
+          "text",
+          false
+        ],
+        [
+          "明细数量",
+          "1",
+          "number",
+          false
+        ],
+        [
+          "明细单位",
+          "pcs",
+          "text",
+          false
+        ],
+        [
+          "明细要求",
+          "",
+          "textarea",
+          false
+        ]
+      ],
+      "scroll": [
+        [
+          35,
+          221
+        ]
+      ],
+      "focus": "",
+      "buttons": [
+        [
+          "",
+          "button",
+          false
+        ],
+        [
+          "取消",
+          "button",
+          false
+        ],
+        [
+          "新增打样单",
+          "submit",
+          false
+        ]
+      ]
+    },
+    "filledShot": "screenshots/sample-requests-filled-state-1280.png",
+    "bottom": {
+      "title": "新增打样单",
+      "txt": "新增打样单\n打样单号\n打样状态\n草稿\n关联报价\n输入关键词搜索\n打样日期\n要求完成日期\n打样客户\nUIQA517 分页测试客户 UIQA517-C-01\n打样产品\n输入关键词搜索\n供应商\nUIQA517 分页测试供应商 UIQA517-S-17\n打样去向\n内部打样\n客户打样要求\n内部打样单明细\n明细产品编号\n明细产品名称\n明细规格\n明细数量\n明细单位\n明细要求\n取消\n新增打样单",
+      "values": [
+        [
+          "打样单号",
+          "",
+          "text",
+          false
+        ],
+        [
+          "打样状态\n草稿",
+          "草稿",
+          "search",
+          false
+        ],
+        [
+          "关联报价",
+          "输入关键词搜索",
+          "search",
+          false
+        ],
+        [
+          "打样日期",
+          "2026-12-17",
+          "date",
+          false
+        ],
+        [
+          "要求完成日期",
+          "2026-12-17",
+          "date",
+          false
+        ],
+        [
+          "打样客户",
+          "UIQA517 分页测试客户 UIQA517-C-01",
+          "search",
+          false
+        ],
+        [
+          "打样产品",
+          "输入关键词搜索",
+          "search",
+          false
+        ],
+        [
+          "供应商",
+          "UIQA517 分页测试供应商 UIQA517-S-17",
+          "search",
+          false
+        ],
+        [
+          "打样去向\n内部打样",
+          "内部打样",
+          "search",
+          false
+        ],
+        [
+          "客户打样要求",
+          "",
+          "textarea",
+          false
+        ],
+        [
+          "明细产品编号",
+          "UIQA517-P-390",
+          "text",
+          false
+        ],
+        [
+          "明细产品名称",
+          "UIQA524 手工明细",
+          "text",
+          false
+        ],
+        [
+          "明细规格",
+          "",
+          "text",
+          false
+        ],
+        [
+          "明细数量",
+          "1",
+          "number",
+          false
+        ],
+        [
+          "明细单位",
+          "pcs",
+          "text",
+          false
+        ],
+        [
+          "明细要求",
+          "",
+          "textarea",
+          false
+        ]
+      ],
+      "scroll": [
+        [
+          51,
+          221
+        ]
+      ],
+      "focus": "新增打样单",
+      "buttons": [
+        [
+          "",
+          "button",
+          false
+        ],
+        [
+          "取消",
+          "button",
+          false
+        ],
+        [
+          "新增打样单",
+          "submit",
+          false
+        ]
+      ]
+    },
+    "bottomShot": "screenshots/sample-requests-lower-1280.png",
+    "after": {
+      "tag": "BUTTON",
+      "name": "新增打样单",
+      "inside": false,
+      "hit": true,
+      "b": [
+        1112.6953125,
+        305.4453125,
+        124.3046875,
+        36
+      ],
+      "outline": "rgb(255, 255, 255) none 3px",
+      "shadow": "none",
+      "mask": false
+    },
+    "afterShot": "screenshots/sample-requests-after-exit-1280.png",
+    "reopened": {
+      "title": "新增打样单",
+      "txt": "新增打样单\n打样单号\n打样状态\n草稿\n关联报价\n输入关键词搜索\n打样日期\n要求完成日期\n打样客户\n输入关键词搜索\n打样产品\n输入关键词搜索\n供应商\n输入关键词搜索\n打样去向\n内部打样\n客户打样要求\n内部打样单明细\n明细产品编号\n明细产品名称\n明细规格\n明细数量\n明细单位\n明细要求\n取消\n新增打样单",
+      "values": [
+        [
+          "打样单号",
+          "",
+          "text",
+          false
+        ],
+        [
+          "打样状态\n草稿",
+          "草稿",
+          "search",
+          false
+        ],
+        [
+          "关联报价",
+          "输入关键词搜索",
+          "search",
+          false
+        ],
+        [
+          "打样日期",
+          "2026-12-17",
+          "date",
+          false
+        ],
+        [
+          "要求完成日期",
+          "2026-12-17",
+          "date",
+          false
+        ],
+        [
+          "打样客户",
+          "输入关键词搜索",
+          "search",
+          false
+        ],
+        [
+          "打样产品",
+          "输入关键词搜索",
+          "search",
+          false
+        ],
+        [
+          "供应商",
+          "输入关键词搜索",
+          "search",
+          false
+        ],
+        [
+          "打样去向\n内部打样",
+          "内部打样",
+          "search",
+          false
+        ],
+        [
+          "客户打样要求",
+          "",
+          "textarea",
+          false
+        ],
+        [
+          "明细产品编号",
+          "",
+          "text",
+          false
+        ],
+        [
+          "明细产品名称",
+          "",
+          "text",
+          false
+        ],
+        [
+          "明细规格",
+          "",
+          "text",
+          false
+        ],
+        [
+          "明细数量",
+          "1",
+          "number",
+          false
+        ],
+        [
+          "明细单位",
+          "pcs",
+          "text",
+          false
+        ],
+        [
+          "明细要求",
+          "",
+          "textarea",
+          false
+        ]
+      ],
+      "scroll": [
+        [
+          0,
+          221
+        ]
+      ],
+      "focus": "Close",
+      "buttons": [
+        [
+          "",
+          "button",
+          false
+        ],
+        [
+          "取消",
+          "button",
+          false
+        ],
+        [
+          "新增打样单",
+          "submit",
+          false
+        ]
+      ]
+    },
+    "reopenShot": "screenshots/sample-requests-opened-again-1280.png",
+    "cross": {
+      "tag": "BUTTON",
+      "name": "新增打样单",
+      "inside": false,
+      "hit": true,
+      "b": [
+        1112.6953125,
+        305.4453125,
+        124.3046875,
+        36
+      ],
+      "outline": "rgb(145, 202, 255) solid 3px",
+      "shadow": "color(srgb 0.192157 0.356863 0.839216 / 0.16) 0px 0px 0px 2px",
+      "mask": false
+    },
+    "escape": {
+      "tag": "BUTTON",
+      "name": "新增打样单",
+      "inside": false,
+      "hit": true,
+      "b": [
+        1112.6953125,
+        305.4453125,
+        124.3046875,
+        36
+      ],
+      "outline": "rgb(145, 202, 255) solid 3px",
+      "shadow": "color(srgb 0.192157 0.356863 0.839216 / 0.16) 0px 0px 0px 2px",
+      "mask": false
+    },
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/sample/requests",
+    "id": "D02",
+    "view": [
+      390,
+      844
+    ],
+    "build": "index-D5rDLm6b.js",
+    "initial": {
+      "title": "新增打样单",
+      "txt": "新增打样单\n打样单号\n打样状态\n草稿\n关联报价\n输入关键词搜索\n打样日期\n要求完成日期\n打样客户\n输入关键词搜索\n打样产品\n输入关键词搜索\n供应商\n输入关键词搜索\n打样去向\n内部打样\n客户打样要求\n内部打样单明细\n明细产品编号\n明细产品名称\n明细规格\n明细数量\n明细单位\n明细要求\n取消\n新增打样单",
+      "values": [
+        [
+          "打样单号",
+          "",
+          "text",
+          false
+        ],
+        [
+          "打样状态\n草稿",
+          "草稿",
+          "search",
+          false
+        ],
+        [
+          "关联报价",
+          "输入关键词搜索",
+          "search",
+          false
+        ],
+        [
+          "打样日期",
+          "2026-12-17",
+          "date",
+          false
+        ],
+        [
+          "要求完成日期",
+          "2026-12-17",
+          "date",
+          false
+        ],
+        [
+          "打样客户",
+          "输入关键词搜索",
+          "search",
+          false
+        ],
+        [
+          "打样产品",
+          "输入关键词搜索",
+          "search",
+          false
+        ],
+        [
+          "供应商",
+          "输入关键词搜索",
+          "search",
+          false
+        ],
+        [
+          "打样去向\n内部打样",
+          "内部打样",
+          "search",
+          false
+        ],
+        [
+          "客户打样要求",
+          "",
+          "textarea",
+          false
+        ],
+        [
+          "明细产品编号",
+          "",
+          "text",
+          false
+        ],
+        [
+          "明细产品名称",
+          "",
+          "text",
+          false
+        ],
+        [
+          "明细规格",
+          "",
+          "text",
+          false
+        ],
+        [
+          "明细数量",
+          "1",
+          "number",
+          false
+        ],
+        [
+          "明细单位",
+          "pcs",
+          "text",
+          false
+        ],
+        [
+          "明细要求",
+          "",
+          "textarea",
+          false
+        ]
+      ],
+      "scroll": [
+        [
+          0,
+          863
+        ]
+      ],
+      "focus": "Close",
+      "buttons": [
+        [
+          "",
+          "button",
+          false
+        ],
+        [
+          "取消",
+          "button",
+          false
+        ],
+        [
+          "新增打样单",
+          "submit",
+          false
+        ]
+      ]
+    },
+    "startShot": "screenshots/sample-requests-draft-new-390.png",
+    "customer": {
+      "title": "新增打样单",
+      "txt": "新增打样单\n打样单号\n打样状态\n草稿\n关联报价\n输入关键词搜索\n打样日期\n要求完成日期\n打样客户\nUIQA517 分页测试客户 UIQA517-C-01\nUIQA517 分页测试客户 UIQA517-C-01\n打样产品\n输入关键词搜索\n供应商\n输入关键词搜索\n打样去向\n内部打样\n客户打样要求\n内部打样单明细\n明细产品编号\n明细产品名称\n明细规格\n明细数量\n明细单位\n明细要求\n取消\n新增打样单",
+      "values": [
+        [
+          "打样单号",
+          "",
+          "text",
+          false
+        ],
+        [
+          "打样状态\n草稿",
+          "草稿",
+          "search",
+          false
+        ],
+        [
+          "关联报价",
+          "输入关键词搜索",
+          "search",
+          false
+        ],
+        [
+          "打样日期",
+          "2026-12-17",
+          "date",
+          false
+        ],
+        [
+          "要求完成日期",
+          "2026-12-17",
+          "date",
+          false
+        ],
+        [
+          "打样客户",
+          "UIQA517 分页测试客户 UIQA517-C-01",
+          "search",
+          false
+        ],
+        [
+          "打样产品",
+          "输入关键词搜索",
+          "search",
+          false
+        ],
+        [
+          "供应商",
+          "输入关键词搜索",
+          "search",
+          false
+        ],
+        [
+          "打样去向\n内部打样",
+          "内部打样",
+          "search",
+          false
+        ],
+        [
+          "客户打样要求",
+          "",
+          "textarea",
+          false
+        ],
+        [
+          "明细产品编号",
+          "",
+          "text",
+          false
+        ],
+        [
+          "明细产品名称",
+          "",
+          "text",
+          false
+        ],
+        [
+          "明细规格",
+          "",
+          "text",
+          false
+        ],
+        [
+          "明细数量",
+          "1",
+          "number",
+          false
+        ],
+        [
+          "明细单位",
+          "pcs",
+          "text",
+          false
+        ],
+        [
+          "明细要求",
+          "",
+          "textarea",
+          false
+        ]
+      ],
+      "scroll": [
+        [
+          0,
+          863
+        ]
+      ],
+      "focus": "打样客户",
+      "buttons": [
+        [
+          "",
+          "button",
+          false
+        ],
+        [
+          "取消",
+          "button",
+          false
+        ],
+        [
+          "新增打样单",
+          "submit",
+          false
+        ]
+      ]
+    },
+    "customerShot": "screenshots/sample-requests-customer-390.png",
+    "product": {
+      "title": "新增打样单",
+      "txt": "新增打样单\n打样单号\n打样状态\n草稿\n关联报价\n输入关键词搜索\n打样日期\n要求完成日期\n打样客户\nUIQA517 分页测试客户 UIQA517-C-01\n打样产品\nUIQA517-P-1440 / UIQA517 测试图册 1440\nUIQA517-P-1440 / UIQA517 测试图册 1440\n供应商\n输入关键词搜索\n打样去向\n内部打样\n客户打样要求\n内部打样单明细\n明细产品编号\n明细产品名称\n明细规格\n明细数量\n明细单位\n明细要求\n取消\n新增打样单",
+      "values": [
+        [
+          "打样单号",
+          "",
+          "text",
+          false
+        ],
+        [
+          "打样状态\n草稿",
+          "草稿",
+          "search",
+          false
+        ],
+        [
+          "关联报价",
+          "输入关键词搜索",
+          "search",
+          false
+        ],
+        [
+          "打样日期",
+          "2026-12-17",
+          "date",
+          false
+        ],
+        [
+          "要求完成日期",
+          "2026-12-17",
+          "date",
+          false
+        ],
+        [
+          "打样客户",
+          "UIQA517 分页测试客户 UIQA517-C-01",
+          "search",
+          false
+        ],
+        [
+          "打样产品",
+          "UIQA517-P-1440 / UIQA517 测试图册 1440",
+          "search",
+          false
+        ],
+        [
+          "供应商",
+          "输入关键词搜索",
+          "search",
+          false
+        ],
+        [
+          "打样去向\n内部打样",
+          "内部打样",
+          "search",
+          false
+        ],
+        [
+          "客户打样要求",
+          "",
+          "textarea",
+          false
+        ],
+        [
+          "明细产品编号",
+          "UIQA517-P-1440",
+          "text",
+          false
+        ],
+        [
+          "明细产品名称",
+          "UIQA517 测试图册 1440",
+          "text",
+          false
+        ],
+        [
+          "明细规格",
+          "",
+          "text",
+          false
+        ],
+        [
+          "明细数量",
+          "1",
+          "number",
+          false
+        ],
+        [
+          "明细单位",
+          "pcs",
+          "text",
+          false
+        ],
+        [
+          "明细要求",
+          "",
+          "textarea",
+          false
+        ]
+      ],
+      "scroll": [
+        [
+          28,
+          863
+        ]
+      ],
+      "focus": "打样产品",
+      "buttons": [
+        [
+          "",
+          "button",
+          false
+        ],
+        [
+          "取消",
+          "button",
+          false
+        ],
+        [
+          "新增打样单",
+          "submit",
+          false
+        ]
+      ]
+    },
+    "productShot": "screenshots/sample-requests-product-390.png",
+    "supplier": {
+      "title": "新增打样单",
+      "txt": "新增打样单\n打样单号\n打样状态\n草稿\n关联报价\n输入关键词搜索\n打样日期\n要求完成日期\n打样客户\nUIQA517 分页测试客户 UIQA517-C-01\n打样产品\nUIQA517-P-1440 / UIQA517 测试图册 1440\n供应商\nUIQA517 分页测试供应商 UIQA517-S-17\nUIQA517 分页测试供应商 UIQA517-S-17\n打样去向\n内部打样\n客户打样要求\n内部打样单明细\n明细产品编号\n明细产品名称\n明细规格\n明细数量\n明细单位\n明细要求\n取消\n新增打样单",
+      "values": [
+        [
+          "打样单号",
+          "",
+          "text",
+          false
+        ],
+        [
+          "打样状态\n草稿",
+          "草稿",
+          "search",
+          false
+        ],
+        [
+          "关联报价",
+          "输入关键词搜索",
+          "search",
+          false
+        ],
+        [
+          "打样日期",
+          "2026-12-17",
+          "date",
+          false
+        ],
+        [
+          "要求完成日期",
+          "2026-12-17",
+          "date",
+          false
+        ],
+        [
+          "打样客户",
+          "UIQA517 分页测试客户 UIQA517-C-01",
+          "search",
+          false
+        ],
+        [
+          "打样产品",
+          "UIQA517-P-1440 / UIQA517 测试图册 1440",
+          "search",
+          false
+        ],
+        [
+          "供应商",
+          "UIQA517 分页测试供应商 UIQA517-S-17",
+          "search",
+          false
+        ],
+        [
+          "打样去向\n内部打样",
+          "内部打样",
+          "search",
+          false
+        ],
+        [
+          "客户打样要求",
+          "",
+          "textarea",
+          false
+        ],
+        [
+          "明细产品编号",
+          "UIQA517-P-1440",
+          "text",
+          false
+        ],
+        [
+          "明细产品名称",
+          "UIQA517 测试图册 1440",
+          "text",
+          false
+        ],
+        [
+          "明细规格",
+          "",
+          "text",
+          false
+        ],
+        [
+          "明细数量",
+          "1",
+          "number",
+          false
+        ],
+        [
+          "明细单位",
+          "pcs",
+          "text",
+          false
+        ],
+        [
+          "明细要求",
+          "",
+          "textarea",
+          false
+        ]
+      ],
+      "scroll": [
+        [
+          106,
+          863
+        ]
+      ],
+      "focus": "供应商",
+      "buttons": [
+        [
+          "",
+          "button",
+          false
+        ],
+        [
+          "取消",
+          "button",
+          false
+        ],
+        [
+          "新增打样单",
+          "submit",
+          false
+        ]
+      ]
+    },
+    "supplierShot": "screenshots/sample-requests-supplier-390.png",
+    "linesShot": "screenshots/sample-requests-lines-390.png",
+    "switched": {
+      "title": "新增打样单",
+      "txt": "新增打样单\n打样单号\n打样状态\n草稿\n关联报价\n输入关键词搜索\n打样日期\n要求完成日期\n打样客户\nUIQA517 分页测试客户 UIQA517-C-01\n打样产品\nUIQA517-P-390 / UIQA517 测试图册 390\nUIQA517-P-390 / UIQA517 测试图册 390\n供应商\nUIQA517 分页测试供应商 UIQA517-S-17\n打样去向\n内部打样\n客户打样要求\n内部打样单明细\n明细产品编号\n明细产品名称\n明细规格\n明细数量\n明细单位\n明细要求\n取消\n新增打样单",
+      "values": [
+        [
+          "打样单号",
+          "",
+          "text",
+          false
+        ],
+        [
+          "打样状态\n草稿",
+          "草稿",
+          "search",
+          false
+        ],
+        [
+          "关联报价",
+          "输入关键词搜索",
+          "search",
+          false
+        ],
+        [
+          "打样日期",
+          "2026-12-17",
+          "date",
+          false
+        ],
+        [
+          "要求完成日期",
+          "2026-12-17",
+          "date",
+          false
+        ],
+        [
+          "打样客户",
+          "UIQA517 分页测试客户 UIQA517-C-01",
+          "search",
+          false
+        ],
+        [
+          "打样产品",
+          "UIQA517-P-390 / UIQA517 测试图册 390",
+          "search",
+          false
+        ],
+        [
+          "供应商",
+          "UIQA517 分页测试供应商 UIQA517-S-17",
+          "search",
+          false
+        ],
+        [
+          "打样去向\n内部打样",
+          "内部打样",
+          "search",
+          false
+        ],
+        [
+          "客户打样要求",
+          "",
+          "textarea",
+          false
+        ],
+        [
+          "明细产品编号",
+          "UIQA517-P-390",
+          "text",
+          false
+        ],
+        [
+          "明细产品名称",
+          "UIQA517 测试图册 390",
+          "text",
+          false
+        ],
+        [
+          "明细规格",
+          "",
+          "text",
+          false
+        ],
+        [
+          "明细数量",
+          "1",
+          "number",
+          false
+        ],
+        [
+          "明细单位",
+          "pcs",
+          "text",
+          false
+        ],
+        [
+          "明细要求",
+          "",
+          "textarea",
+          false
+        ]
+      ],
+      "scroll": [
+        [
+          191.5,
+          863
+        ]
+      ],
+      "focus": "打样产品",
+      "buttons": [
+        [
+          "",
+          "button",
+          false
+        ],
+        [
+          "取消",
+          "button",
+          false
+        ],
+        [
+          "新增打样单",
+          "submit",
+          false
+        ]
+      ]
+    },
+    "switchShot": "screenshots/sample-requests-other-product-390.png",
+    "otherShot": "screenshots/sample-requests-other-lines-390.png",
+    "reset": {
+      "title": "新增打样单",
+      "txt": "新增打样单\n打样单号\n打样状态\n草稿\n关联报价\n输入关键词搜索\n打样日期\n要求完成日期\n打样客户\nUIQA517 分页测试客户 UIQA517-C-01\n打样产品\n输入关键词搜索\n供应商\nUIQA517 分页测试供应商 UIQA517-S-17\n打样去向\n内部打样\n客户打样要求\n内部打样单明细\n明细产品编号\n明细产品名称\n明细规格\n明细数量\n明细单位\n明细要求\n取消\n新增打样单",
+      "values": [
+        [
+          "打样单号",
+          "",
+          "text",
+          false
+        ],
+        [
+          "打样状态\n草稿",
+          "草稿",
+          "search",
+          false
+        ],
+        [
+          "关联报价",
+          "输入关键词搜索",
+          "search",
+          false
+        ],
+        [
+          "打样日期",
+          "2026-12-17",
+          "date",
+          false
+        ],
+        [
+          "要求完成日期",
+          "2026-12-17",
+          "date",
+          false
+        ],
+        [
+          "打样客户",
+          "UIQA517 分页测试客户 UIQA517-C-01",
+          "search",
+          false
+        ],
+        [
+          "打样产品",
+          "输入关键词搜索",
+          "search",
+          false
+        ],
+        [
+          "供应商",
+          "UIQA517 分页测试供应商 UIQA517-S-17",
+          "search",
+          false
+        ],
+        [
+          "打样去向\n内部打样",
+          "内部打样",
+          "search",
+          false
+        ],
+        [
+          "客户打样要求",
+          "",
+          "textarea",
+          false
+        ],
+        [
+          "明细产品编号",
+          "",
+          "text",
+          false
+        ],
+        [
+          "明细产品名称",
+          "",
+          "text",
+          false
+        ],
+        [
+          "明细规格",
+          "",
+          "text",
+          false
+        ],
+        [
+          "明细数量",
+          "1",
+          "number",
+          false
+        ],
+        [
+          "明细单位",
+          "pcs",
+          "text",
+          false
+        ],
+        [
+          "明细要求",
+          "",
+          "textarea",
+          false
+        ]
+      ],
+      "scroll": [
+        [
+          675.5,
+          863
+        ]
+      ],
+      "focus": "",
+      "buttons": [
+        [
+          "",
+          "button",
+          false
+        ],
+        [
+          "取消",
+          "button",
+          false
+        ],
+        [
+          "新增打样单",
+          "submit",
+          false
+        ]
+      ]
+    },
+    "resetShot": "screenshots/sample-requests-reset-390.png",
+    "manual": {
+      "title": "新增打样单",
+      "txt": "新增打样单\n打样单号\n打样状态\n草稿\n关联报价\n输入关键词搜索\n打样日期\n要求完成日期\n打样客户\nUIQA517 分页测试客户 UIQA517-C-01\n打样产品\nUIQA517-P-1440 / UIQA517 测试图册 1440\n供应商\nUIQA517 分页测试供应商 UIQA517-S-17\n打样去向\n内部打样\n客户打样要求\n内部打样单明细\n明细产品编号\n明细产品名称\n明细规格\n明细数量\n明细单位\n明细要求\n取消\n新增打样单",
+      "values": [
+        [
+          "打样单号",
+          "",
+          "text",
+          false
+        ],
+        [
+          "打样状态\n草稿",
+          "草稿",
+          "search",
+          false
+        ],
+        [
+          "关联报价",
+          "输入关键词搜索",
+          "search",
+          false
+        ],
+        [
+          "打样日期",
+          "2026-12-17",
+          "date",
+          false
+        ],
+        [
+          "要求完成日期",
+          "2026-12-17",
+          "date",
+          false
+        ],
+        [
+          "打样客户",
+          "UIQA517 分页测试客户 UIQA517-C-01",
+          "search",
+          false
+        ],
+        [
+          "打样产品",
+          "UIQA517-P-1440 / UIQA517 测试图册 1440",
+          "search",
+          false
+        ],
+        [
+          "供应商",
+          "UIQA517 分页测试供应商 UIQA517-S-17",
+          "search",
+          false
+        ],
+        [
+          "打样去向\n内部打样",
+          "内部打样",
+          "search",
+          false
+        ],
+        [
+          "客户打样要求",
+          "",
+          "textarea",
+          false
+        ],
+        [
+          "明细产品编号",
+          "UIQA517-P-390",
+          "text",
+          false
+        ],
+        [
+          "明细产品名称",
+          "UIQA524 手工明细",
+          "text",
+          false
+        ],
+        [
+          "明细规格",
+          "",
+          "text",
+          false
+        ],
+        [
+          "明细数量",
+          "1",
+          "number",
+          false
+        ],
+        [
+          "明细单位",
+          "pcs",
+          "text",
+          false
+        ],
+        [
+          "明细要求",
+          "",
+          "textarea",
+          false
+        ]
+      ],
+      "scroll": [
+        [
+          675.5,
+          863
+        ]
+      ],
+      "focus": "",
+      "buttons": [
+        [
+          "",
+          "button",
+          false
+        ],
+        [
+          "取消",
+          "button",
+          false
+        ],
+        [
+          "新增打样单",
+          "submit",
+          false
+        ]
+      ]
+    },
+    "manualShot": "screenshots/sample-requests-manual-390.png",
+    "cleared": {
+      "title": "新增打样单",
+      "txt": "新增打样单\n打样单号\n打样状态\n草稿\n关联报价\n输入关键词搜索\n打样日期\n要求完成日期\n打样客户\nUIQA517 分页测试客户 UIQA517-C-01\n打样产品\n输入关键词搜索\n供应商\nUIQA517 分页测试供应商 UIQA517-S-17\n打样去向\n内部打样\n客户打样要求\n内部打样单明细\n明细产品编号\n明细产品名称\n明细规格\n明细数量\n明细单位\n明细要求\n取消\n新增打样单",
+      "values": [
+        [
+          "打样单号",
+          "",
+          "text",
+          false
+        ],
+        [
+          "打样状态\n草稿",
+          "草稿",
+          "search",
+          false
+        ],
+        [
+          "关联报价",
+          "输入关键词搜索",
+          "search",
+          false
+        ],
+        [
+          "打样日期",
+          "2026-12-17",
+          "date",
+          false
+        ],
+        [
+          "要求完成日期",
+          "2026-12-17",
+          "date",
+          false
+        ],
+        [
+          "打样客户",
+          "UIQA517 分页测试客户 UIQA517-C-01",
+          "search",
+          false
+        ],
+        [
+          "打样产品",
+          "输入关键词搜索",
+          "search",
+          false
+        ],
+        [
+          "供应商",
+          "UIQA517 分页测试供应商 UIQA517-S-17",
+          "search",
+          false
+        ],
+        [
+          "打样去向\n内部打样",
+          "内部打样",
+          "search",
+          false
+        ],
+        [
+          "客户打样要求",
+          "",
+          "textarea",
+          false
+        ],
+        [
+          "明细产品编号",
+          "UIQA517-P-390",
+          "text",
+          false
+        ],
+        [
+          "明细产品名称",
+          "UIQA524 手工明细",
+          "text",
+          false
+        ],
+        [
+          "明细规格",
+          "",
+          "text",
+          false
+        ],
+        [
+          "明细数量",
+          "1",
+          "number",
+          false
+        ],
+        [
+          "明细单位",
+          "pcs",
+          "text",
+          false
+        ],
+        [
+          "明细要求",
+          "",
+          "textarea",
+          false
+        ]
+      ],
+      "scroll": [
+        [
+          675.5,
+          863
+        ]
+      ],
+      "focus": "",
+      "buttons": [
+        [
+          "",
+          "button",
+          false
+        ],
+        [
+          "取消",
+          "button",
+          false
+        ],
+        [
+          "新增打样单",
+          "submit",
+          false
+        ]
+      ]
+    },
+    "clearedShot": "screenshots/sample-requests-clear-390.png",
+    "changed": {
+      "title": "新增打样单",
+      "txt": "新增打样单\n打样单号\n打样状态\n草稿\n关联报价\n输入关键词搜索\n打样日期\n要求完成日期\n打样客户\nUIQA517 分页测试客户 UIQA517-C-01\n打样产品\n输入关键词搜索\n供应商\nUIQA517 分页测试供应商 UIQA517-S-17\n打样去向\n内部打样\n客户打样要求\n内部打样单明细\n明细产品编号\n明细产品名称\n明细规格\n明细数量\n明细单位\n明细要求\n取消\n新增打样单",
+      "values": [
+        [
+          "打样单号",
+          "",
+          "text",
+          false
+        ],
+        [
+          "打样状态\n草稿",
+          "草稿",
+          "search",
+          false
+        ],
+        [
+          "关联报价",
+          "输入关键词搜索",
+          "search",
+          false
+        ],
+        [
+          "打样日期",
+          "2026-12-17",
+          "date",
+          false
+        ],
+        [
+          "要求完成日期",
+          "2026-12-17",
+          "date",
+          false
+        ],
+        [
+          "打样客户",
+          "UIQA517 分页测试客户 UIQA517-C-01",
+          "search",
+          false
+        ],
+        [
+          "打样产品",
+          "输入关键词搜索",
+          "search",
+          false
+        ],
+        [
+          "供应商",
+          "UIQA517 分页测试供应商 UIQA517-S-17",
+          "search",
+          false
+        ],
+        [
+          "打样去向\n内部打样",
+          "内部打样",
+          "search",
+          false
+        ],
+        [
+          "客户打样要求",
+          "",
+          "textarea",
+          false
+        ],
+        [
+          "明细产品编号",
+          "UIQA517-P-390",
+          "text",
+          false
+        ],
+        [
+          "明细产品名称",
+          "UIQA524 手工明细",
+          "text",
+          false
+        ],
+        [
+          "明细规格",
+          "",
+          "text",
+          false
+        ],
+        [
+          "明细数量",
+          "1",
+          "number",
+          false
+        ],
+        [
+          "明细单位",
+          "pcs",
+          "text",
+          false
+        ],
+        [
+          "明细要求",
+          "",
+          "textarea",
+          false
+        ]
+      ],
+      "scroll": [
+        [
+          675.5,
+          863
+        ]
+      ],
+      "focus": "",
+      "buttons": [
+        [
+          "",
+          "button",
+          false
+        ],
+        [
+          "取消",
+          "button",
+          false
+        ],
+        [
+          "新增打样单",
+          "submit",
+          false
+        ]
+      ]
+    },
+    "filledShot": "screenshots/sample-requests-filled-state-390.png",
+    "bottom": {
+      "title": "新增打样单",
+      "txt": "新增打样单\n打样单号\n打样状态\n草稿\n关联报价\n输入关键词搜索\n打样日期\n要求完成日期\n打样客户\nUIQA517 分页测试客户 UIQA517-C-01\n打样产品\n输入关键词搜索\n供应商\nUIQA517 分页测试供应商 UIQA517-S-17\n打样去向\n内部打样\n客户打样要求\n内部打样单明细\n明细产品编号\n明细产品名称\n明细规格\n明细数量\n明细单位\n明细要求\n取消\n新增打样单",
+      "values": [
+        [
+          "打样单号",
+          "",
+          "text",
+          false
+        ],
+        [
+          "打样状态\n草稿",
+          "草稿",
+          "search",
+          false
+        ],
+        [
+          "关联报价",
+          "输入关键词搜索",
+          "search",
+          false
+        ],
+        [
+          "打样日期",
+          "2026-12-17",
+          "date",
+          false
+        ],
+        [
+          "要求完成日期",
+          "2026-12-17",
+          "date",
+          false
+        ],
+        [
+          "打样客户",
+          "UIQA517 分页测试客户 UIQA517-C-01",
+          "search",
+          false
+        ],
+        [
+          "打样产品",
+          "输入关键词搜索",
+          "search",
+          false
+        ],
+        [
+          "供应商",
+          "UIQA517 分页测试供应商 UIQA517-S-17",
+          "search",
+          false
+        ],
+        [
+          "打样去向\n内部打样",
+          "内部打样",
+          "search",
+          false
+        ],
+        [
+          "客户打样要求",
+          "",
+          "textarea",
+          false
+        ],
+        [
+          "明细产品编号",
+          "UIQA517-P-390",
+          "text",
+          false
+        ],
+        [
+          "明细产品名称",
+          "UIQA524 手工明细",
+          "text",
+          false
+        ],
+        [
+          "明细规格",
+          "",
+          "text",
+          false
+        ],
+        [
+          "明细数量",
+          "1",
+          "number",
+          false
+        ],
+        [
+          "明细单位",
+          "pcs",
+          "text",
+          false
+        ],
+        [
+          "明细要求",
+          "",
+          "textarea",
+          false
+        ]
+      ],
+      "scroll": [
+        [
+          691.5,
+          863
+        ]
+      ],
+      "focus": "新增打样单",
+      "buttons": [
+        [
+          "",
+          "button",
+          false
+        ],
+        [
+          "取消",
+          "button",
+          false
+        ],
+        [
+          "新增打样单",
+          "submit",
+          false
+        ]
+      ]
+    },
+    "bottomShot": "screenshots/sample-requests-lower-390.png",
+    "after": {
+      "tag": "BUTTON",
+      "name": "新增打样单",
+      "inside": false,
+      "hit": true,
+      "b": [
+        199,
+        605.2890625,
+        158,
+        44
+      ],
+      "outline": "rgb(255, 255, 255) none 3px",
+      "shadow": "none",
+      "mask": false
+    },
+    "afterShot": "screenshots/sample-requests-after-exit-390.png",
+    "reopened": {
+      "title": "新增打样单",
+      "txt": "新增打样单\n打样单号\n打样状态\n草稿\n关联报价\n输入关键词搜索\n打样日期\n要求完成日期\n打样客户\n输入关键词搜索\n打样产品\n输入关键词搜索\n供应商\n输入关键词搜索\n打样去向\n内部打样\n客户打样要求\n内部打样单明细\n明细产品编号\n明细产品名称\n明细规格\n明细数量\n明细单位\n明细要求\n取消\n新增打样单",
+      "values": [
+        [
+          "打样单号",
+          "",
+          "text",
+          false
+        ],
+        [
+          "打样状态\n草稿",
+          "草稿",
+          "search",
+          false
+        ],
+        [
+          "关联报价",
+          "输入关键词搜索",
+          "search",
+          false
+        ],
+        [
+          "打样日期",
+          "2026-12-17",
+          "date",
+          false
+        ],
+        [
+          "要求完成日期",
+          "2026-12-17",
+          "date",
+          false
+        ],
+        [
+          "打样客户",
+          "输入关键词搜索",
+          "search",
+          false
+        ],
+        [
+          "打样产品",
+          "输入关键词搜索",
+          "search",
+          false
+        ],
+        [
+          "供应商",
+          "输入关键词搜索",
+          "search",
+          false
+        ],
+        [
+          "打样去向\n内部打样",
+          "内部打样",
+          "search",
+          false
+        ],
+        [
+          "客户打样要求",
+          "",
+          "textarea",
+          false
+        ],
+        [
+          "明细产品编号",
+          "",
+          "text",
+          false
+        ],
+        [
+          "明细产品名称",
+          "",
+          "text",
+          false
+        ],
+        [
+          "明细规格",
+          "",
+          "text",
+          false
+        ],
+        [
+          "明细数量",
+          "1",
+          "number",
+          false
+        ],
+        [
+          "明细单位",
+          "pcs",
+          "text",
+          false
+        ],
+        [
+          "明细要求",
+          "",
+          "textarea",
+          false
+        ]
+      ],
+      "scroll": [
+        [
+          0,
+          863
+        ]
+      ],
+      "focus": "Close",
+      "buttons": [
+        [
+          "",
+          "button",
+          false
+        ],
+        [
+          "取消",
+          "button",
+          false
+        ],
+        [
+          "新增打样单",
+          "submit",
+          false
+        ]
+      ]
+    },
+    "reopenShot": "screenshots/sample-requests-opened-again-390.png",
+    "cross": {
+      "tag": "BUTTON",
+      "name": "新增打样单",
+      "inside": false,
+      "hit": true,
+      "b": [
+        199,
+        605.2890625,
+        158,
+        44
+      ],
+      "outline": "rgb(145, 202, 255) solid 3px",
+      "shadow": "color(srgb 0.192157 0.356863 0.839216 / 0.16) 0px 0px 0px 2px",
+      "mask": false
+    },
+    "escape": {
+      "tag": "BUTTON",
+      "name": "新增打样单",
+      "inside": false,
+      "hit": true,
+      "b": [
+        199,
+        605.2890625,
+        158,
+        44
+      ],
+      "outline": "rgb(145, 202, 255) solid 3px",
+      "shadow": "color(srgb 0.192157 0.356863 0.839216 / 0.16) 0px 0px 0px 2px",
+      "mask": false
+    },
+    "result": "已采证",
+    "done": true
+  }
+]

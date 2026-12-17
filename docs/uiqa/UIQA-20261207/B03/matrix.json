@@ -344,9 +344,23 @@
         "id": "C08",
         "action": "点击不同状态记录的编号/查看入口",
         "expected": "进入正确对象；已完成状态也保留允许的查看入口，不只有空操作列",
-        "result": "未测",
-        "evidence": [],
-        "reason": "尚未执行"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261217/round-524/逐项执行台账.md",
+          "../../UIQA-20261217/round-524/screenshots/dashboard-time-0-1440.png",
+          "../../UIQA-20261217/round-524/screenshots/dashboard-time-detail-0-1440.png",
+          "../../UIQA-20261217/round-524/screenshots/dashboard-time-1-1440.png",
+          "../../UIQA-20261217/round-524/screenshots/dashboard-time-detail-1-1440.png",
+          "../../UIQA-20261217/round-524/screenshots/dashboard-time-0-1280.png",
+          "../../UIQA-20261217/round-524/screenshots/dashboard-time-detail-0-1280.png",
+          "../../UIQA-20261217/round-524/screenshots/dashboard-time-1-1280.png",
+          "../../UIQA-20261217/round-524/screenshots/dashboard-time-detail-1-1280.png",
+          "../../UIQA-20261217/round-524/screenshots/dashboard-time-0-390.png",
+          "../../UIQA-20261217/round-524/screenshots/dashboard-time-detail-0-390.png",
+          "../../UIQA-20261217/round-524/screenshots/dashboard-time-1-390.png",
+          "../../UIQA-20261217/round-524/screenshots/dashboard-time-detail-1-390.png"
+        ],
+        "reason": "2026-12-17 UIQA524。首页日程预览按状态依次打开 12 月 17 日进行中的 UIQA523 和 12 月 15 日已结束的 UIQA517-SCHEDULE-1440，逐档确认标题与日期，关闭后返回对应卡片。"
       },
       {
         "id": "D01",
@@ -11249,15 +11263,40 @@
         "id": "C08",
         "action": "点击不同状态记录的编号/查看入口",
         "expected": "进入正确对象；已完成状态也保留允许的查看入口，不只有空操作列",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "../../UIQA-20261209/concentrated/reporting.json",
           "../../UIQA-20261209/concentrated/reporting-initial-empty.json",
           "../../UIQA-20261209/concentrated/final-colors.json",
           "../../UIQA-20261209/concentrated/delivery.json",
-          "../../UIQA-20261209/concentrated/contrast-results.json"
+          "../../UIQA-20261209/concentrated/contrast-results.json",
+          "../../UIQA-20261217/round-524/逐项执行台账.md",
+          "../../UIQA-20261217/round-524/screenshots/reporting-0-link-1440.png",
+          "../../UIQA-20261217/round-524/screenshots/reporting-0-details-1440.png",
+          "../../UIQA-20261217/round-524/screenshots/reporting-0-reloaded-1440.png",
+          "../../UIQA-20261217/round-524/screenshots/reporting-0-details-bottom-1440.png",
+          "../../UIQA-20261217/round-524/screenshots/reporting-1-link-1440.png",
+          "../../UIQA-20261217/round-524/screenshots/reporting-1-details-1440.png",
+          "../../UIQA-20261217/round-524/screenshots/reporting-1-reloaded-1440.png",
+          "../../UIQA-20261217/round-524/screenshots/reporting-1-details-bottom-1440.png",
+          "../../UIQA-20261217/round-524/screenshots/reporting-0-link-1280.png",
+          "../../UIQA-20261217/round-524/screenshots/reporting-0-details-1280.png",
+          "../../UIQA-20261217/round-524/screenshots/reporting-0-reloaded-1280.png",
+          "../../UIQA-20261217/round-524/screenshots/reporting-0-details-bottom-1280.png",
+          "../../UIQA-20261217/round-524/screenshots/reporting-1-link-1280.png",
+          "../../UIQA-20261217/round-524/screenshots/reporting-1-details-1280.png",
+          "../../UIQA-20261217/round-524/screenshots/reporting-1-reloaded-1280.png",
+          "../../UIQA-20261217/round-524/screenshots/reporting-1-details-bottom-1280.png",
+          "../../UIQA-20261217/round-524/screenshots/reporting-0-link-390.png",
+          "../../UIQA-20261217/round-524/screenshots/reporting-0-details-390.png",
+          "../../UIQA-20261217/round-524/screenshots/reporting-0-reloaded-390.png",
+          "../../UIQA-20261217/round-524/screenshots/reporting-0-details-bottom-390.png",
+          "../../UIQA-20261217/round-524/screenshots/reporting-1-link-390.png",
+          "../../UIQA-20261217/round-524/screenshots/reporting-1-details-390.png",
+          "../../UIQA-20261217/round-524/screenshots/reporting-1-reloaded-390.png",
+          "../../UIQA-20261217/round-524/screenshots/reporting-1-details-bottom-390.png"
         ],
-        "reason": "已审批出口/采购详情及客户下钻已操作；草稿、待审批等其他状态未齐，业务员/月度下钻尚未接入，不按通过处理。",
+        "reason": "2026-12-17 UIQA524。在老板看板分别点击 EC-9AVJXT 草稿、EC-F8D7RX 已审批行的查看出口合同。两种状态均能进入相应合同，刷新后仍显示同一单号和状态。",
         "history": [
           {
             "run": "20261209-concentrated-before",
@@ -12069,11 +12108,21 @@
         "id": "B05",
         "action": "比较标题→说明→工具栏→表格间距",
         "expected": "间距有统一层级；不出现上方大片空白、下方贴在一起的失衡布局",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261217/round-524/逐项执行台账.md",
+          "../../UIQA-20261217/round-524/screenshots/organization-users-header-review-1440.png",
+          "../../UIQA-20261217/round-524/screenshots/organization-users-groups-1440.png",
+          "../../UIQA-20261217/round-524/screenshots/organization-users-end-review-1440.png",
+          "../../UIQA-20261217/round-524/screenshots/organization-users-header-review-1280.png",
+          "../../UIQA-20261217/round-524/screenshots/organization-users-groups-1280.png",
+          "../../UIQA-20261217/round-524/screenshots/organization-users-end-review-1280.png",
+          "../../UIQA-20261217/round-524/screenshots/organization-users-header-review-390.png",
+          "../../UIQA-20261217/round-524/screenshots/organization-users-groups-390.png",
+          "../../UIQA-20261217/round-524/screenshots/organization-users-end-review-390.png"
         ],
-        "reason": "三档标题、工具栏、表格位置已截图。详情和多段表单的页内间距还缺对应截图。"
+        "reason": "2026-12-17 UIQA524。逐档对照用户工具栏、公司信息、页签与内容，切换至部门与角色再返回。手机单列排列，工具栏与后续内容分开，页签未遮住主体。"
       },
       {
         "id": "B06",
@@ -12985,11 +13034,18 @@
         "id": "B08",
         "action": "用正常长度及较长测试文字观察字段/表格",
         "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261217/round-524/逐项执行台账.md",
+          "../../UIQA-20261217/round-524/screenshots/system-mcp-header-review-1440.png",
+          "../../UIQA-20261217/round-524/screenshots/system-mcp-end-review-1440.png",
+          "../../UIQA-20261217/round-524/screenshots/system-mcp-header-review-1280.png",
+          "../../UIQA-20261217/round-524/screenshots/system-mcp-end-review-1280.png",
+          "../../UIQA-20261217/round-524/screenshots/system-mcp-header-review-390.png",
+          "../../UIQA-20261217/round-524/screenshots/system-mcp-end-review-390.png"
         ],
-        "reason": "三档已有记录的表头初筛没有确认逐字换行。长文本、单号、金额及详情表格待完整核验。"
+        "reason": "2026-12-17 UIQA524。当前服务关闭，三档核对已有长说明的完整折行与可见性，聚焦开关后未切换服务，说明仍可读。仅覆盖当前关闭状态。"
       },
       {
         "id": "C01",

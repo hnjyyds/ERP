@@ -1,0 +1,19 @@
+{
+  "before": "QC-YWXN9M\tPC-HR36RU\tQA261112 测试供应商\t2026/12/17 09:00\t待查验\t未判定\t\n查看详情\n开始查验\n调整排期\n取消",
+  "from": "2026-12-17T09:00",
+  "to": "2026-12-16T09:00",
+  "reason": "UIQA524 验收专用任务，检查跨日逾期显示",
+  "time": "2026-12-17T04:11:09.341Z",
+  "build": "index-DlplOuHW.js",
+  "beforeShot": "screenshots/qc-before-1440.png",
+  "failure": {
+    "value": "2026-12-16T09:00",
+    "reason": "UIQA524 验收专用任务，检查跨日逾期显示",
+    "busy": false,
+    "feedback": [
+      "QC-YWXN9M / PC-HR36RU",
+      "网络连接异常，请检查网络后重试"
+    ]
+  },
+  "failureShot": "screenshots/qc-save-error-1440.png"
+}

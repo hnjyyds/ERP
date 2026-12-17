@@ -1,0 +1,1502 @@
+[
+  {
+    "route": "/",
+    "id": "C08",
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-DlplOuHW.js",
+    "start": {
+      "path": "/",
+      "body": "业务模块\n\n工作台\n72\n待办\n15\n今日日程\n1\n未读消息\n72\n公告\n1\n快捷入口\n管理快捷入口\n推荐入口\n商品资料\n供应商资料\n客户资料\n出口合同\n今日优先处理\n全局待办\n逾期 3\n今日到期 1\n查看全部\n采购跟单 PC-HR36RU · 确认样提交日期\n已逾期\n\nQA261112 测试供应商\n\n来源：跟单\n截止：2026-11-15 17:00\n去处理\n采购跟单 PC-HR36RU · 大货样提交日期\n已逾期\n\nQA261112 测试供应商\n\n来源：跟单\n截止：2026-11-19 17:00\n去处理\n采购跟单 PC-HR36RU · 出库日期\n已逾期\n\nQA261112 测试供应商\n\n来源：跟单\n截止：2026-12-07 17:00\n去处理\n我的日程\n新增日程\n查看全部\n12:00\n2026-12-17\n进行中\nUIQA523-个人日程验收\nUIQA523 数据，仅用于检查本人日程的失败恢复和时间显示，无需处理\n19:00\n2026-12-15\n已结束\nUIQA517-SCHEDULE-1440\nUIQA517-SCHEDULE-1440 仅用于前端验收 · UIQA519 日程验收 1440\n19:00\n2026-12-15\n已结束\nUIQA517-SCHEDULE-1280\nUIQA517-SCHEDULE-1280 仅用于前端验收 · UIQA519 日程验收 1280\n消息\n查看全部\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「出库日期」已逾期 10 天，请尽快更新进度\n高优先级\n处理\n公司公告\n发布公告\n查看全部\n外贸业务系统启动\n\n请关注采购跟单、QC 查验和仓库入出库提醒。",
+      "view": [
+        1440,
+        900
+      ],
+      "time": "Thu Dec 17 2026 12:20:26 GMT+0800 (中国标准时间)",
+      "utc": "2026-12-17T04:20:26.905Z",
+      "width": 1440,
+      "focus": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟"
+    },
+    "items": [
+      {
+        "name": "UIQA523-个人日程验收",
+        "row": "12:00\n2026-12-17\n进行中\nUIQA523-个人日程验收\nUIQA523 数据，仅用于检查本人日程的失败恢复和时间显示，无需处理",
+        "colors": [
+          {
+            "txt": "进行中",
+            "fg": "rgb(23, 91, 67)",
+            "bg": [
+              223,
+              231,
+              230
+            ],
+            "opacity": 1,
+            "ratio": 6.39,
+            "disabled": false,
+            "gradient": false,
+            "font": "9.75px",
+            "weight": "760",
+            "b": [
+              295,
+              856.4453125,
+              43.8984375,
+              24
+            ],
+            "cls": "dashboard-timeline-countdown active"
+          },
+          {
+            "txt": "已结束",
+            "fg": "rgb(95, 104, 117)",
+            "bg": [
+              241,
+              240,
+              239
+            ],
+            "opacity": 1,
+            "ratio": 4.97,
+            "disabled": false,
+            "gradient": false,
+            "font": "9.75px",
+            "weight": "760",
+            "b": [
+              295,
+              944.4453125,
+              43.8984375,
+              24
+            ],
+            "cls": "dashboard-timeline-countdown done"
+          }
+        ],
+        "cardShot": "screenshots/dashboard-time-0-1440.png",
+        "detail": {
+          "path": "/",
+          "body": "业务模块\n\n工作台\n72\n待办\n15\n今日日程\n1\n未读消息\n72\n公告\n1\n快捷入口\n管理快捷入口\n推荐入口\n商品资料\n供应商资料\n客户资料\n出口合同\n今日优先处理\n全局待办\n逾期 3\n今日到期 1\n查看全部\n采购跟单 PC-HR36RU · 确认样提交日期\n已逾期\n\nQA261112 测试供应商\n\n来源：跟单\n截止：2026-11-15 17:00\n去处理\n采购跟单 PC-HR36RU · 大货样提交日期\n已逾期\n\nQA261112 测试供应商\n\n来源：跟单\n截止：2026-11-19 17:00\n去处理\n采购跟单 PC-HR36RU · 出库日期\n已逾期\n\nQA261112 测试供应商\n\n来源：跟单\n截止：2026-12-07 17:00\n去处理\n我的日程\n新增日程\n查看全部\n12:00\n2026-12-17\n进行中\nUIQA523-个人日程验收\nUIQA523 数据，仅用于检查本人日程的失败恢复和时间显示，无需处理\n19:00\n2026-12-15\n已结束\nUIQA517-SCHEDULE-1440\nUIQA517-SCHEDULE-1440 仅用于前端验收 · UIQA519 日程验收 1440\n19:00\n2026-12-15\n已结束\nUIQA517-SCHEDULE-1280\nUIQA517-SCHEDULE-1280 仅用于前端验收 · UIQA519 日程验收 1280\n消息\n查看全部\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「出库日期」已逾期 10 天，请尽快更新进度\n高优先级\n处理\n公司公告\n发布公告\n查看全部\n外贸业务系统启动\n\n请关注采购跟单、QC 查验和仓库入出库提醒。",
+          "dialog": "日程详情\nUIQA523-个人日程验收\n2026-12-17 12:00 至 2026-12-17 13:00\n开始\n2026-12-17 12:00\n结束\n2026-12-17 13:00\n创建时间\n2026-12-17 11:06\n备注\n\nUIQA523 数据，仅用于检查本人日程的失败恢复和时间显示，无需处理\n\n编辑日程\n删除日程\n关闭",
+          "view": [
+            1440,
+            900
+          ],
+          "time": "Thu Dec 17 2026 12:20:27 GMT+0800 (中国标准时间)",
+          "utc": "2026-12-17T04:20:27.653Z",
+          "width": 1440,
+          "focus": ""
+        },
+        "detailShot": "screenshots/dashboard-time-detail-0-1440.png",
+        "close": {
+          "tag": "BUTTON",
+          "name": "UIQA523-个人日程验收",
+          "inside": false,
+          "hit": true,
+          "b": [
+            283,
+            806.4453125,
+            702.796875,
+            86
+          ],
+          "outline": "color(srgb 0.192157 0.356863 0.839216 / 0.16) solid 2px",
+          "shadow": "none",
+          "mask": false
+        },
+        "focus": {
+          "tag": "BUTTON",
+          "name": "UIQA523-个人日程验收",
+          "inside": false,
+          "hit": true,
+          "b": [
+            283,
+            806.4453125,
+            702.796875,
+            86
+          ],
+          "outline": "color(srgb 0.192157 0.356863 0.839216 / 0.16) solid 2px",
+          "shadow": "none",
+          "mask": false
+        }
+      },
+      {
+        "name": "UIQA517-SCHEDULE-1440",
+        "row": "19:00\n2026-12-15\n已结束\nUIQA517-SCHEDULE-1440\nUIQA517-SCHEDULE-1440 仅用于前端验收 · UIQA519 日程验收 1440",
+        "colors": [
+          {
+            "txt": "进行中",
+            "fg": "rgb(23, 91, 67)",
+            "bg": [
+              221,
+              229,
+              229
+            ],
+            "opacity": 1,
+            "ratio": 6.3,
+            "disabled": false,
+            "gradient": false,
+            "font": "9.75px",
+            "weight": "760",
+            "b": [
+              295,
+              856.4453125,
+              43.8984375,
+              24
+            ],
+            "cls": "dashboard-timeline-countdown active"
+          },
+          {
+            "txt": "已结束",
+            "fg": "rgb(95, 104, 117)",
+            "bg": [
+              236,
+              236,
+              236
+            ],
+            "opacity": 1,
+            "ratio": 4.76,
+            "disabled": false,
+            "gradient": false,
+            "font": "9.75px",
+            "weight": "760",
+            "b": [
+              295,
+              944.4453125,
+              43.8984375,
+              24
+            ],
+            "cls": "dashboard-timeline-countdown done"
+          },
+          {
+            "txt": "已结束",
+            "fg": "rgb(95, 104, 117)",
+            "bg": [
+              241,
+              240,
+              239
+            ],
+            "opacity": 1,
+            "ratio": 4.97,
+            "disabled": false,
+            "gradient": false,
+            "font": "9.75px",
+            "weight": "760",
+            "b": [
+              295,
+              1032.4453125,
+              43.8984375,
+              24
+            ],
+            "cls": "dashboard-timeline-countdown done"
+          }
+        ],
+        "cardShot": "screenshots/dashboard-time-1-1440.png",
+        "detail": {
+          "path": "/",
+          "body": "业务模块\n\n工作台\n72\n待办\n15\n今日日程\n1\n未读消息\n72\n公告\n1\n快捷入口\n管理快捷入口\n推荐入口\n商品资料\n供应商资料\n客户资料\n出口合同\n今日优先处理\n全局待办\n逾期 3\n今日到期 1\n查看全部\n采购跟单 PC-HR36RU · 确认样提交日期\n已逾期\n\nQA261112 测试供应商\n\n来源：跟单\n截止：2026-11-15 17:00\n去处理\n采购跟单 PC-HR36RU · 大货样提交日期\n已逾期\n\nQA261112 测试供应商\n\n来源：跟单\n截止：2026-11-19 17:00\n去处理\n采购跟单 PC-HR36RU · 出库日期\n已逾期\n\nQA261112 测试供应商\n\n来源：跟单\n截止：2026-12-07 17:00\n去处理\n我的日程\n新增日程\n查看全部\n12:00\n2026-12-17\n进行中\nUIQA523-个人日程验收\nUIQA523 数据，仅用于检查本人日程的失败恢复和时间显示，无需处理\n19:00\n2026-12-15\n已结束\nUIQA517-SCHEDULE-1440\nUIQA517-SCHEDULE-1440 仅用于前端验收 · UIQA519 日程验收 1440\n19:00\n2026-12-15\n已结束\nUIQA517-SCHEDULE-1280\nUIQA517-SCHEDULE-1280 仅用于前端验收 · UIQA519 日程验收 1280\n消息\n查看全部\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「出库日期」已逾期 10 天，请尽快更新进度\n高优先级\n处理\n公司公告\n发布公告\n查看全部\n外贸业务系统启动\n\n请关注采购跟单、QC 查验和仓库入出库提醒。",
+          "dialog": "日程详情\nUIQA517-SCHEDULE-1440\n2026-12-15 19:00 至 2026-12-15 20:00\n开始\n2026-12-15 19:00\n结束\n2026-12-15 20:00\n创建时间\n2026-12-15 18:34\n备注\n\nUIQA517-SCHEDULE-1440 仅用于前端验收 · UIQA519 日程验收 1440\n\n编辑日程\n删除日程\n关闭",
+          "view": [
+            1440,
+            900
+          ],
+          "time": "Thu Dec 17 2026 12:20:29 GMT+0800 (中国标准时间)",
+          "utc": "2026-12-17T04:20:29.235Z",
+          "width": 1440,
+          "focus": "日程详情\nUIQA517-SCHEDULE-1440\n2026-12-15 19"
+        },
+        "detailShot": "screenshots/dashboard-time-detail-1-1440.png",
+        "close": {
+          "tag": "BUTTON",
+          "name": "UIQA517-SCHEDULE-1440",
+          "inside": false,
+          "hit": false,
+          "b": [
+            283,
+            894.4453125,
+            702.796875,
+            86
+          ],
+          "outline": "color(srgb 0.192157 0.356863 0.839216 / 0.16) solid 2px",
+          "shadow": "none",
+          "mask": false
+        },
+        "focus": {
+          "tag": "BUTTON",
+          "name": "UIQA517-SCHEDULE-1440",
+          "inside": false,
+          "hit": false,
+          "b": [
+            283,
+            894.4453125,
+            702.796875,
+            86
+          ],
+          "outline": "color(srgb 0.192157 0.356863 0.839216 / 0.16) solid 2px",
+          "shadow": "none",
+          "mask": false
+        }
+      }
+    ],
+    "after": {
+      "path": "/",
+      "body": "业务模块\n\n工作台\n72\n待办\n15\n今日日程\n1\n未读消息\n72\n公告\n1\n快捷入口\n管理快捷入口\n推荐入口\n商品资料\n供应商资料\n客户资料\n出口合同\n今日优先处理\n全局待办\n逾期 3\n今日到期 1\n查看全部\n采购跟单 PC-HR36RU · 确认样提交日期\n已逾期\n\nQA261112 测试供应商\n\n来源：跟单\n截止：2026-11-15 17:00\n去处理\n采购跟单 PC-HR36RU · 大货样提交日期\n已逾期\n\nQA261112 测试供应商\n\n来源：跟单\n截止：2026-11-19 17:00\n去处理\n采购跟单 PC-HR36RU · 出库日期\n已逾期\n\nQA261112 测试供应商\n\n来源：跟单\n截止：2026-12-07 17:00\n去处理\n我的日程\n新增日程\n查看全部\n12:00\n2026-12-17\n进行中\nUIQA523-个人日程验收\nUIQA523 数据，仅用于检查本人日程的失败恢复和时间显示，无需处理\n19:00\n2026-12-15\n已结束\nUIQA517-SCHEDULE-1440\nUIQA517-SCHEDULE-1440 仅用于前端验收 · UIQA519 日程验收 1440\n19:00\n2026-12-15\n已结束\nUIQA517-SCHEDULE-1280\nUIQA517-SCHEDULE-1280 仅用于前端验收 · UIQA519 日程验收 1280\n消息\n查看全部\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「出库日期」已逾期 10 天，请尽快更新进度\n高优先级\n处理\n公司公告\n发布公告\n查看全部\n外贸业务系统启动\n\n请关注采购跟单、QC 查验和仓库入出库提醒。",
+      "dialog": "日程详情UIQA517-SCHEDULE-14402026-12-15 19:00 至 2026-12-15 20:00开始2026-12-15 19:00结束2026-12-15 20:00创建时间2026-12-15 18:34备注UIQA517-SCHEDULE-1440 仅用于前端验收 · UIQA519 日程验收 1440编辑日程删除日程关闭",
+      "view": [
+        1440,
+        900
+      ],
+      "time": "Thu Dec 17 2026 12:20:29 GMT+0800 (中国标准时间)",
+      "utc": "2026-12-17T04:20:29.791Z",
+      "width": 1440,
+      "focus": "19:00\n2026-12-15\n已结束\nUIQA517-SCHEDULE-14"
+    },
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/",
+    "id": "C08",
+    "view": [
+      1280,
+      720
+    ],
+    "build": "index-DlplOuHW.js",
+    "start": {
+      "path": "/",
+      "body": "业务模块\n\n工作台\n72\n待办\n15\n今日日程\n1\n未读消息\n72\n公告\n1\n快捷入口\n管理快捷入口\n推荐入口\n商品资料\n供应商资料\n客户资料\n出口合同\n今日优先处理\n全局待办\n逾期 3\n今日到期 1\n查看全部\n采购跟单 PC-HR36RU · 确认样提交日期\n已逾期\n\nQA261112 测试供应商\n\n来源：跟单\n截止：2026-11-15 17:00\n去处理\n采购跟单 PC-HR36RU · 大货样提交日期\n已逾期\n\nQA261112 测试供应商\n\n来源：跟单\n截止：2026-11-19 17:00\n去处理\n采购跟单 PC-HR36RU · 出库日期\n已逾期\n\nQA261112 测试供应商\n\n来源：跟单\n截止：2026-12-07 17:00\n去处理\n我的日程\n新增日程\n查看全部\n12:00\n2026-12-17\n进行中\nUIQA523-个人日程验收\nUIQA523 数据，仅用于检查本人日程的失败恢复和时间显示，无需处理\n19:00\n2026-12-15\n已结束\nUIQA517-SCHEDULE-1440\nUIQA517-SCHEDULE-1440 仅用于前端验收 · UIQA519 日程验收 1440\n19:00\n2026-12-15\n已结束\nUIQA517-SCHEDULE-1280\nUIQA517-SCHEDULE-1280 仅用于前端验收 · UIQA519 日程验收 1280\n消息\n查看全部\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「出库日期」已逾期 10 天，请尽快更新进度\n高优先级\n处理\n公司公告\n发布公告\n查看全部\n外贸业务系统启动\n\n请关注采购跟单、QC 查验和仓库入出库提醒。",
+      "view": [
+        1280,
+        720
+      ],
+      "time": "Thu Dec 17 2026 12:20:30 GMT+0800 (中国标准时间)",
+      "utc": "2026-12-17T04:20:30.294Z",
+      "width": 1280,
+      "focus": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟"
+    },
+    "items": [
+      {
+        "name": "UIQA523-个人日程验收",
+        "row": "12:00\n2026-12-17\n进行中\nUIQA523-个人日程验收\nUIQA523 数据，仅用于检查本人日程的失败恢复和时间显示，无需处理",
+        "colors": [
+          {
+            "txt": "进行中",
+            "fg": "rgb(23, 91, 67)",
+            "bg": [
+              224,
+              232,
+              230
+            ],
+            "opacity": 1,
+            "ratio": 6.45,
+            "disabled": false,
+            "gradient": false,
+            "font": "9.75px",
+            "weight": "760",
+            "b": [
+              295,
+              466.9453125,
+              43.8984375,
+              24
+            ],
+            "cls": "dashboard-timeline-countdown active"
+          },
+          {
+            "txt": "已结束",
+            "fg": "rgb(95, 104, 117)",
+            "bg": [
+              241,
+              240,
+              239
+            ],
+            "opacity": 1,
+            "ratio": 4.97,
+            "disabled": false,
+            "gradient": false,
+            "font": "9.75px",
+            "weight": "760",
+            "b": [
+              295,
+              554.9453125,
+              43.8984375,
+              24
+            ],
+            "cls": "dashboard-timeline-countdown done"
+          }
+        ],
+        "cardShot": "screenshots/dashboard-time-0-1280.png",
+        "detail": {
+          "path": "/",
+          "body": "业务模块\n\n工作台\n72\n待办\n15\n今日日程\n1\n未读消息\n72\n公告\n1\n快捷入口\n管理快捷入口\n推荐入口\n商品资料\n供应商资料\n客户资料\n出口合同\n今日优先处理\n全局待办\n逾期 3\n今日到期 1\n查看全部\n采购跟单 PC-HR36RU · 确认样提交日期\n已逾期\n\nQA261112 测试供应商\n\n来源：跟单\n截止：2026-11-15 17:00\n去处理\n采购跟单 PC-HR36RU · 大货样提交日期\n已逾期\n\nQA261112 测试供应商\n\n来源：跟单\n截止：2026-11-19 17:00\n去处理\n采购跟单 PC-HR36RU · 出库日期\n已逾期\n\nQA261112 测试供应商\n\n来源：跟单\n截止：2026-12-07 17:00\n去处理\n我的日程\n新增日程\n查看全部\n12:00\n2026-12-17\n进行中\nUIQA523-个人日程验收\nUIQA523 数据，仅用于检查本人日程的失败恢复和时间显示，无需处理\n19:00\n2026-12-15\n已结束\nUIQA517-SCHEDULE-1440\nUIQA517-SCHEDULE-1440 仅用于前端验收 · UIQA519 日程验收 1440\n19:00\n2026-12-15\n已结束\nUIQA517-SCHEDULE-1280\nUIQA517-SCHEDULE-1280 仅用于前端验收 · UIQA519 日程验收 1280\n消息\n查看全部\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「出库日期」已逾期 10 天，请尽快更新进度\n高优先级\n处理\n公司公告\n发布公告\n查看全部\n外贸业务系统启动\n\n请关注采购跟单、QC 查验和仓库入出库提醒。",
+          "dialog": "日程详情\nUIQA523-个人日程验收\n2026-12-17 12:00 至 2026-12-17 13:00\n开始\n2026-12-17 12:00\n结束\n2026-12-17 13:00\n创建时间\n2026-12-17 11:06\n备注\n\nUIQA523 数据，仅用于检查本人日程的失败恢复和时间显示，无需处理\n\n编辑日程\n删除日程\n关闭",
+          "view": [
+            1280,
+            720
+          ],
+          "time": "Thu Dec 17 2026 12:20:31 GMT+0800 (中国标准时间)",
+          "utc": "2026-12-17T04:20:31.168Z",
+          "width": 1280,
+          "focus": ""
+        },
+        "detailShot": "screenshots/dashboard-time-detail-0-1280.png",
+        "close": {
+          "tag": "BUTTON",
+          "name": "UIQA523-个人日程验收",
+          "inside": false,
+          "hit": true,
+          "b": [
+            283,
+            416.9453125,
+            598.734375,
+            86
+          ],
+          "outline": "color(srgb 0.192157 0.356863 0.839216 / 0.16) solid 2px",
+          "shadow": "none",
+          "mask": false
+        },
+        "focus": {
+          "tag": "BUTTON",
+          "name": "UIQA523-个人日程验收",
+          "inside": false,
+          "hit": true,
+          "b": [
+            283,
+            416.9453125,
+            598.734375,
+            86
+          ],
+          "outline": "color(srgb 0.192157 0.356863 0.839216 / 0.16) solid 2px",
+          "shadow": "none",
+          "mask": false
+        }
+      },
+      {
+        "name": "UIQA517-SCHEDULE-1440",
+        "row": "19:00\n2026-12-15\n已结束\nUIQA517-SCHEDULE-1440\nUIQA517-SCHEDULE-1440 仅用于前端验收 · UIQA519 日程验收 1440",
+        "colors": [
+          {
+            "txt": "进行中",
+            "fg": "rgb(23, 91, 67)",
+            "bg": [
+              221,
+              229,
+              229
+            ],
+            "opacity": 1,
+            "ratio": 6.3,
+            "disabled": false,
+            "gradient": false,
+            "font": "9.75px",
+            "weight": "760",
+            "b": [
+              295,
+              466.9453125,
+              43.8984375,
+              24
+            ],
+            "cls": "dashboard-timeline-countdown active"
+          },
+          {
+            "txt": "已结束",
+            "fg": "rgb(95, 104, 117)",
+            "bg": [
+              236,
+              236,
+              236
+            ],
+            "opacity": 1,
+            "ratio": 4.76,
+            "disabled": false,
+            "gradient": false,
+            "font": "9.75px",
+            "weight": "760",
+            "b": [
+              295,
+              554.9453125,
+              43.8984375,
+              24
+            ],
+            "cls": "dashboard-timeline-countdown done"
+          },
+          {
+            "txt": "已结束",
+            "fg": "rgb(95, 104, 117)",
+            "bg": [
+              241,
+              240,
+              239
+            ],
+            "opacity": 1,
+            "ratio": 4.97,
+            "disabled": false,
+            "gradient": false,
+            "font": "9.75px",
+            "weight": "760",
+            "b": [
+              295,
+              642.9453125,
+              43.8984375,
+              24
+            ],
+            "cls": "dashboard-timeline-countdown done"
+          }
+        ],
+        "cardShot": "screenshots/dashboard-time-1-1280.png",
+        "detail": {
+          "path": "/",
+          "body": "业务模块\n\n工作台\n72\n待办\n15\n今日日程\n1\n未读消息\n72\n公告\n1\n快捷入口\n管理快捷入口\n推荐入口\n商品资料\n供应商资料\n客户资料\n出口合同\n今日优先处理\n全局待办\n逾期 3\n今日到期 1\n查看全部\n采购跟单 PC-HR36RU · 确认样提交日期\n已逾期\n\nQA261112 测试供应商\n\n来源：跟单\n截止：2026-11-15 17:00\n去处理\n采购跟单 PC-HR36RU · 大货样提交日期\n已逾期\n\nQA261112 测试供应商\n\n来源：跟单\n截止：2026-11-19 17:00\n去处理\n采购跟单 PC-HR36RU · 出库日期\n已逾期\n\nQA261112 测试供应商\n\n来源：跟单\n截止：2026-12-07 17:00\n去处理\n我的日程\n新增日程\n查看全部\n12:00\n2026-12-17\n进行中\nUIQA523-个人日程验收\nUIQA523 数据，仅用于检查本人日程的失败恢复和时间显示，无需处理\n19:00\n2026-12-15\n已结束\nUIQA517-SCHEDULE-1440\nUIQA517-SCHEDULE-1440 仅用于前端验收 · UIQA519 日程验收 1440\n19:00\n2026-12-15\n已结束\nUIQA517-SCHEDULE-1280\nUIQA517-SCHEDULE-1280 仅用于前端验收 · UIQA519 日程验收 1280\n消息\n查看全部\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「出库日期」已逾期 10 天，请尽快更新进度\n高优先级\n处理\n公司公告\n发布公告\n查看全部\n外贸业务系统启动\n\n请关注采购跟单、QC 查验和仓库入出库提醒。",
+          "dialog": "日程详情\nUIQA517-SCHEDULE-1440\n2026-12-15 19:00 至 2026-12-15 20:00\n开始\n2026-12-15 19:00\n结束\n2026-12-15 20:00\n创建时间\n2026-12-15 18:34\n备注\n\nUIQA517-SCHEDULE-1440 仅用于前端验收 · UIQA519 日程验收 1440\n\n编辑日程\n删除日程\n关闭",
+          "view": [
+            1280,
+            720
+          ],
+          "time": "Thu Dec 17 2026 12:20:32 GMT+0800 (中国标准时间)",
+          "utc": "2026-12-17T04:20:32.609Z",
+          "width": 1280,
+          "focus": "日程详情\nUIQA517-SCHEDULE-1440\n2026-12-15 19"
+        },
+        "detailShot": "screenshots/dashboard-time-detail-1-1280.png",
+        "close": {
+          "tag": "BUTTON",
+          "name": "UIQA517-SCHEDULE-1440",
+          "inside": false,
+          "hit": true,
+          "b": [
+            283,
+            504.9453125,
+            598.734375,
+            86
+          ],
+          "outline": "color(srgb 0.192157 0.356863 0.839216 / 0.16) solid 2px",
+          "shadow": "none",
+          "mask": false
+        },
+        "focus": {
+          "tag": "BUTTON",
+          "name": "UIQA517-SCHEDULE-1440",
+          "inside": false,
+          "hit": true,
+          "b": [
+            283,
+            504.9453125,
+            598.734375,
+            86
+          ],
+          "outline": "color(srgb 0.192157 0.356863 0.839216 / 0.16) solid 2px",
+          "shadow": "none",
+          "mask": false
+        }
+      }
+    ],
+    "after": {
+      "path": "/",
+      "body": "业务模块\n\n工作台\n72\n待办\n15\n今日日程\n1\n未读消息\n72\n公告\n1\n快捷入口\n管理快捷入口\n推荐入口\n商品资料\n供应商资料\n客户资料\n出口合同\n今日优先处理\n全局待办\n逾期 3\n今日到期 1\n查看全部\n采购跟单 PC-HR36RU · 确认样提交日期\n已逾期\n\nQA261112 测试供应商\n\n来源：跟单\n截止：2026-11-15 17:00\n去处理\n采购跟单 PC-HR36RU · 大货样提交日期\n已逾期\n\nQA261112 测试供应商\n\n来源：跟单\n截止：2026-11-19 17:00\n去处理\n采购跟单 PC-HR36RU · 出库日期\n已逾期\n\nQA261112 测试供应商\n\n来源：跟单\n截止：2026-12-07 17:00\n去处理\n我的日程\n新增日程\n查看全部\n12:00\n2026-12-17\n进行中\nUIQA523-个人日程验收\nUIQA523 数据，仅用于检查本人日程的失败恢复和时间显示，无需处理\n19:00\n2026-12-15\n已结束\nUIQA517-SCHEDULE-1440\nUIQA517-SCHEDULE-1440 仅用于前端验收 · UIQA519 日程验收 1440\n19:00\n2026-12-15\n已结束\nUIQA517-SCHEDULE-1280\nUIQA517-SCHEDULE-1280 仅用于前端验收 · UIQA519 日程验收 1280\n消息\n查看全部\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「出库日期」已逾期 10 天，请尽快更新进度\n高优先级\n处理\n公司公告\n发布公告\n查看全部\n外贸业务系统启动\n\n请关注采购跟单、QC 查验和仓库入出库提醒。",
+      "dialog": "日程详情UIQA517-SCHEDULE-14402026-12-15 19:00 至 2026-12-15 20:00开始2026-12-15 19:00结束2026-12-15 20:00创建时间2026-12-15 18:34备注UIQA517-SCHEDULE-1440 仅用于前端验收 · UIQA519 日程验收 1440编辑日程删除日程关闭",
+      "view": [
+        1280,
+        720
+      ],
+      "time": "Thu Dec 17 2026 12:20:33 GMT+0800 (中国标准时间)",
+      "utc": "2026-12-17T04:20:33.251Z",
+      "width": 1280,
+      "focus": "19:00\n2026-12-15\n已结束\nUIQA517-SCHEDULE-14"
+    },
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/",
+    "id": "C08",
+    "view": [
+      390,
+      844
+    ],
+    "build": "index-DlplOuHW.js",
+    "start": {
+      "path": "/",
+      "body": "业务模块\n\n工作台\n72\n待办\n15\n今日日程\n1\n未读消息\n72\n公告\n1\n快捷入口\n管理快捷入口\n推荐入口\n商品资料\n供应商资料\n客户资料\n出口合同\n今日优先处理\n全局待办\n逾期 3\n今日到期 1\n查看全部\n采购跟单 PC-HR36RU · 确认样提交日期\n已逾期\n\nQA261112 测试供应商\n\n来源：跟单\n截止：2026-11-15 17:00\n去处理\n采购跟单 PC-HR36RU · 大货样提交日期\n已逾期\n\nQA261112 测试供应商\n\n来源：跟单\n截止：2026-11-19 17:00\n去处理\n采购跟单 PC-HR36RU · 出库日期\n已逾期\n\nQA261112 测试供应商\n\n来源：跟单\n截止：2026-12-07 17:00\n去处理\n我的日程\n新增日程\n查看全部\n12:00\n2026-12-17\n进行中\nUIQA523-个人日程验收\nUIQA523 数据，仅用于检查本人日程的失败恢复和时间显示，无需处理\n19:00\n2026-12-15\n已结束\nUIQA517-SCHEDULE-1440\nUIQA517-SCHEDULE-1440 仅用于前端验收 · UIQA519 日程验收 1440\n19:00\n2026-12-15\n已结束\nUIQA517-SCHEDULE-1280\nUIQA517-SCHEDULE-1280 仅用于前端验收 · UIQA519 日程验收 1280\n消息\n查看全部\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「出库日期」已逾期 10 天，请尽快更新进度\n高优先级\n处理\n公司公告\n发布公告\n查看全部\n外贸业务系统启动\n\n请关注采购跟单、QC 查验和仓库入出库提醒。",
+      "view": [
+        390,
+        844
+      ],
+      "time": "Thu Dec 17 2026 12:20:33 GMT+0800 (中国标准时间)",
+      "utc": "2026-12-17T04:20:33.751Z",
+      "width": 390,
+      "focus": "新裴贸易\n业务管理系统\n导航\n\n业务模块\n\n工作台\n72\n待办\n15\n今日日程\n"
+    },
+    "items": [
+      {
+        "name": "UIQA523-个人日程验收",
+        "row": "12:00\n2026-12-17\n进行中\nUIQA523-个人日程验收\nUIQA523 数据，仅用于检查本人日程的失败恢复和时间显示，无需处理",
+        "colors": [
+          {
+            "txt": "进行中",
+            "fg": "rgb(23, 91, 67)",
+            "bg": [
+              223,
+              231,
+              230
+            ],
+            "opacity": 1,
+            "ratio": 6.39,
+            "disabled": false,
+            "gradient": false,
+            "font": "9.75px",
+            "weight": "760",
+            "b": [
+              45,
+              415.4921875,
+              43.8984375,
+              24
+            ],
+            "cls": "dashboard-timeline-countdown active"
+          },
+          {
+            "txt": "已结束",
+            "fg": "rgb(95, 104, 117)",
+            "bg": [
+              241,
+              240,
+              239
+            ],
+            "opacity": 1,
+            "ratio": 4.97,
+            "disabled": false,
+            "gradient": false,
+            "font": "9.75px",
+            "weight": "760",
+            "b": [
+              45,
+              530.8828125,
+              43.8984375,
+              24
+            ],
+            "cls": "dashboard-timeline-countdown done"
+          }
+        ],
+        "cardShot": "screenshots/dashboard-time-0-390.png",
+        "detail": {
+          "path": "/",
+          "body": "业务模块\n\n工作台\n72\n待办\n15\n今日日程\n1\n未读消息\n72\n公告\n1\n快捷入口\n管理快捷入口\n推荐入口\n商品资料\n供应商资料\n客户资料\n出口合同\n今日优先处理\n全局待办\n逾期 3\n今日到期 1\n查看全部\n采购跟单 PC-HR36RU · 确认样提交日期\n已逾期\n\nQA261112 测试供应商\n\n来源：跟单\n截止：2026-11-15 17:00\n去处理\n采购跟单 PC-HR36RU · 大货样提交日期\n已逾期\n\nQA261112 测试供应商\n\n来源：跟单\n截止：2026-11-19 17:00\n去处理\n采购跟单 PC-HR36RU · 出库日期\n已逾期\n\nQA261112 测试供应商\n\n来源：跟单\n截止：2026-12-07 17:00\n去处理\n我的日程\n新增日程\n查看全部\n12:00\n2026-12-17\n进行中\nUIQA523-个人日程验收\nUIQA523 数据，仅用于检查本人日程的失败恢复和时间显示，无需处理\n19:00\n2026-12-15\n已结束\nUIQA517-SCHEDULE-1440\nUIQA517-SCHEDULE-1440 仅用于前端验收 · UIQA519 日程验收 1440\n19:00\n2026-12-15\n已结束\nUIQA517-SCHEDULE-1280\nUIQA517-SCHEDULE-1280 仅用于前端验收 · UIQA519 日程验收 1280\n消息\n查看全部\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「出库日期」已逾期 10 天，请尽快更新进度\n高优先级\n处理\n公司公告\n发布公告\n查看全部\n外贸业务系统启动\n\n请关注采购跟单、QC 查验和仓库入出库提醒。",
+          "dialog": "日程详情\nUIQA523-个人日程验收\n2026-12-17 12:00 至 2026-12-17 13:00\n开始\n2026-12-17 12:00\n结束\n2026-12-17 13:00\n创建时间\n2026-12-17 11:06\n备注\n\nUIQA523 数据，仅用于检查本人日程的失败恢复和时间显示，无需处理\n\n编辑日程\n删除日程\n关闭",
+          "view": [
+            390,
+            844
+          ],
+          "time": "Thu Dec 17 2026 12:20:34 GMT+0800 (中国标准时间)",
+          "utc": "2026-12-17T04:20:34.720Z",
+          "width": 390,
+          "focus": ""
+        },
+        "detailShot": "screenshots/dashboard-time-detail-0-390.png",
+        "close": {
+          "tag": "BUTTON",
+          "name": "UIQA523-个人日程验收",
+          "inside": false,
+          "hit": true,
+          "b": [
+            33,
+            365.4921875,
+            326,
+            113.390625
+          ],
+          "outline": "color(srgb 0.192157 0.356863 0.839216 / 0.16) solid 2px",
+          "shadow": "none",
+          "mask": false
+        },
+        "focus": {
+          "tag": "BUTTON",
+          "name": "UIQA523-个人日程验收",
+          "inside": false,
+          "hit": true,
+          "b": [
+            33,
+            365.4921875,
+            326,
+            113.390625
+          ],
+          "outline": "color(srgb 0.192157 0.356863 0.839216 / 0.16) solid 2px",
+          "shadow": "none",
+          "mask": false
+        }
+      },
+      {
+        "name": "UIQA517-SCHEDULE-1440",
+        "row": "19:00\n2026-12-15\n已结束\nUIQA517-SCHEDULE-1440\nUIQA517-SCHEDULE-1440 仅用于前端验收 · UIQA519 日程验收 1440",
+        "colors": [
+          {
+            "txt": "进行中",
+            "fg": "rgb(23, 91, 67)",
+            "bg": [
+              221,
+              229,
+              229
+            ],
+            "opacity": 1,
+            "ratio": 6.3,
+            "disabled": false,
+            "gradient": false,
+            "font": "9.75px",
+            "weight": "760",
+            "b": [
+              45,
+              415.4921875,
+              43.8984375,
+              24
+            ],
+            "cls": "dashboard-timeline-countdown active"
+          },
+          {
+            "txt": "已结束",
+            "fg": "rgb(95, 104, 117)",
+            "bg": [
+              236,
+              236,
+              236
+            ],
+            "opacity": 1,
+            "ratio": 4.76,
+            "disabled": false,
+            "gradient": false,
+            "font": "9.75px",
+            "weight": "760",
+            "b": [
+              45,
+              530.8828125,
+              43.8984375,
+              24
+            ],
+            "cls": "dashboard-timeline-countdown done"
+          },
+          {
+            "txt": "已结束",
+            "fg": "rgb(95, 104, 117)",
+            "bg": [
+              241,
+              240,
+              239
+            ],
+            "opacity": 1,
+            "ratio": 4.97,
+            "disabled": false,
+            "gradient": false,
+            "font": "9.75px",
+            "weight": "760",
+            "b": [
+              45,
+              646.2734375,
+              43.8984375,
+              24
+            ],
+            "cls": "dashboard-timeline-countdown done"
+          }
+        ],
+        "cardShot": "screenshots/dashboard-time-1-390.png",
+        "detail": {
+          "path": "/",
+          "body": "业务模块\n\n工作台\n72\n待办\n15\n今日日程\n1\n未读消息\n72\n公告\n1\n快捷入口\n管理快捷入口\n推荐入口\n商品资料\n供应商资料\n客户资料\n出口合同\n今日优先处理\n全局待办\n逾期 3\n今日到期 1\n查看全部\n采购跟单 PC-HR36RU · 确认样提交日期\n已逾期\n\nQA261112 测试供应商\n\n来源：跟单\n截止：2026-11-15 17:00\n去处理\n采购跟单 PC-HR36RU · 大货样提交日期\n已逾期\n\nQA261112 测试供应商\n\n来源：跟单\n截止：2026-11-19 17:00\n去处理\n采购跟单 PC-HR36RU · 出库日期\n已逾期\n\nQA261112 测试供应商\n\n来源：跟单\n截止：2026-12-07 17:00\n去处理\n我的日程\n新增日程\n查看全部\n12:00\n2026-12-17\n进行中\nUIQA523-个人日程验收\nUIQA523 数据，仅用于检查本人日程的失败恢复和时间显示，无需处理\n19:00\n2026-12-15\n已结束\nUIQA517-SCHEDULE-1440\nUIQA517-SCHEDULE-1440 仅用于前端验收 · UIQA519 日程验收 1440\n19:00\n2026-12-15\n已结束\nUIQA517-SCHEDULE-1280\nUIQA517-SCHEDULE-1280 仅用于前端验收 · UIQA519 日程验收 1280\n消息\n查看全部\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「出库日期」已逾期 10 天，请尽快更新进度\n高优先级\n处理\n公司公告\n发布公告\n查看全部\n外贸业务系统启动\n\n请关注采购跟单、QC 查验和仓库入出库提醒。",
+          "dialog": "日程详情\nUIQA517-SCHEDULE-1440\n2026-12-15 19:00 至 2026-12-15 20:00\n开始\n2026-12-15 19:00\n结束\n2026-12-15 20:00\n创建时间\n2026-12-15 18:34\n备注\n\nUIQA517-SCHEDULE-1440 仅用于前端验收 · UIQA519 日程验收 1440\n\n编辑日程\n删除日程\n关闭",
+          "view": [
+            390,
+            844
+          ],
+          "time": "Thu Dec 17 2026 12:20:36 GMT+0800 (中国标准时间)",
+          "utc": "2026-12-17T04:20:36.245Z",
+          "width": 390,
+          "focus": "日程详情\nUIQA517-SCHEDULE-1440\n2026-12-15 19"
+        },
+        "detailShot": "screenshots/dashboard-time-detail-1-390.png",
+        "close": {
+          "tag": "BUTTON",
+          "name": "UIQA517-SCHEDULE-1440",
+          "inside": false,
+          "hit": true,
+          "b": [
+            33,
+            480.8828125,
+            326,
+            113.390625
+          ],
+          "outline": "color(srgb 0.192157 0.356863 0.839216 / 0.16) solid 2px",
+          "shadow": "none",
+          "mask": false
+        },
+        "focus": {
+          "tag": "BUTTON",
+          "name": "UIQA517-SCHEDULE-1440",
+          "inside": false,
+          "hit": true,
+          "b": [
+            33,
+            480.8828125,
+            326,
+            113.390625
+          ],
+          "outline": "color(srgb 0.192157 0.356863 0.839216 / 0.16) solid 2px",
+          "shadow": "none",
+          "mask": false
+        }
+      }
+    ],
+    "after": {
+      "path": "/",
+      "body": "业务模块\n\n工作台\n72\n待办\n15\n今日日程\n1\n未读消息\n72\n公告\n1\n快捷入口\n管理快捷入口\n推荐入口\n商品资料\n供应商资料\n客户资料\n出口合同\n今日优先处理\n全局待办\n逾期 3\n今日到期 1\n查看全部\n采购跟单 PC-HR36RU · 确认样提交日期\n已逾期\n\nQA261112 测试供应商\n\n来源：跟单\n截止：2026-11-15 17:00\n去处理\n采购跟单 PC-HR36RU · 大货样提交日期\n已逾期\n\nQA261112 测试供应商\n\n来源：跟单\n截止：2026-11-19 17:00\n去处理\n采购跟单 PC-HR36RU · 出库日期\n已逾期\n\nQA261112 测试供应商\n\n来源：跟单\n截止：2026-12-07 17:00\n去处理\n我的日程\n新增日程\n查看全部\n12:00\n2026-12-17\n进行中\nUIQA523-个人日程验收\nUIQA523 数据，仅用于检查本人日程的失败恢复和时间显示，无需处理\n19:00\n2026-12-15\n已结束\nUIQA517-SCHEDULE-1440\nUIQA517-SCHEDULE-1440 仅用于前端验收 · UIQA519 日程验收 1440\n19:00\n2026-12-15\n已结束\nUIQA517-SCHEDULE-1280\nUIQA517-SCHEDULE-1280 仅用于前端验收 · UIQA519 日程验收 1280\n消息\n查看全部\n采购跟单提醒\n采购合同 PC-HR36RU 的跟单节点「出库日期」已逾期 10 天，请尽快更新进度\n高优先级\n处理\n公司公告\n发布公告\n查看全部\n外贸业务系统启动\n\n请关注采购跟单、QC 查验和仓库入出库提醒。",
+      "dialog": "日程详情UIQA517-SCHEDULE-14402026-12-15 19:00 至 2026-12-15 20:00开始2026-12-15 19:00结束2026-12-15 20:00创建时间2026-12-15 18:34备注UIQA517-SCHEDULE-1440 仅用于前端验收 · UIQA519 日程验收 1440编辑日程删除日程关闭",
+      "view": [
+        390,
+        844
+      ],
+      "time": "Thu Dec 17 2026 12:20:36 GMT+0800 (中国标准时间)",
+      "utc": "2026-12-17T04:20:36.875Z",
+      "width": 390,
+      "focus": "19:00\n2026-12-15\n已结束\nUIQA517-SCHEDULE-14"
+    },
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/workspace/schedules",
+    "id": "F01",
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-DlplOuHW.js",
+    "start": {
+      "path": "/workspace/schedules",
+      "body": "业务模块\n\n工作台\n72\n我的日程\n7\n19:00\n2026-11-12\n已结束\nQA261112 测试日程\nQA261112\n12:00\n2026-11-13\n已结束\n测试日程\n12:00 至 13:00\n04:00\n2026-11-15\n已结束\n测试\n04:00 至 05:00\n19:00\n2026-12-15\n已结束\nUIQA517-SCHEDULE-1440\nUIQA517-SCHEDULE-1440 仅用于前端验收 · UIQA519 日程验收 1440\n19:00\n2026-12-15\n已结束\nUIQA517-SCHEDULE-1280\nUIQA517-SCHEDULE-1280 仅用于前端验收 · UIQA519 日程验收 1280\n19:00\n2026-12-15\n已结束\nUIQA517-SCHEDULE-390\nUIQA517-SCHEDULE-390 仅用于前端验收 · UIQA519 日程验收 390\n12:00\n2026-12-17\n进行中\nUIQA523-个人日程验收\nUIQA523 数据，仅用于检查本人日程的失败恢复和时间显示，无需处理",
+      "view": [
+        1440,
+        900
+      ],
+      "time": "Thu Dec 17 2026 12:11:43 GMT+0800 (中国标准时间)",
+      "utc": "2026-12-17T04:11:43.839Z",
+      "width": 1440,
+      "focus": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟"
+    },
+    "items": [
+      {
+        "name": "UIQA523-个人日程验收",
+        "row": "12:00\n2026-12-17\n进行中\nUIQA523-个人日程验收\nUIQA523 数据，仅用于检查本人日程的失败恢复和时间显示，无需处理",
+        "colors": [
+          {
+            "txt": "已结束",
+            "fg": "rgb(95, 104, 117)",
+            "bg": [
+              241,
+              240,
+              239
+            ],
+            "opacity": 1,
+            "ratio": 4.97,
+            "disabled": false,
+            "gradient": false,
+            "font": "9.75px",
+            "weight": "760",
+            "b": [
+              301,
+              222.8984375,
+              43.8984375,
+              24
+            ],
+            "cls": "dashboard-timeline-countdown done"
+          },
+          {
+            "txt": "进行中",
+            "fg": "rgb(23, 91, 67)",
+            "bg": [
+              223,
+              232,
+              231
+            ],
+            "opacity": 1,
+            "ratio": 6.44,
+            "disabled": false,
+            "gradient": false,
+            "font": "9.75px",
+            "weight": "760",
+            "b": [
+              301,
+              906.8984375,
+              43.8984375,
+              24
+            ],
+            "cls": "dashboard-timeline-countdown active"
+          }
+        ],
+        "cardShot": "screenshots/workspace-schedules-time-0-1440.png",
+        "detail": {
+          "path": "/workspace/schedules",
+          "body": "业务模块\n\n工作台\n72\n我的日程\n7\n19:00\n2026-11-12\n已结束\nQA261112 测试日程\nQA261112\n12:00\n2026-11-13\n已结束\n测试日程\n12:00 至 13:00\n04:00\n2026-11-15\n已结束\n测试\n04:00 至 05:00\n19:00\n2026-12-15\n已结束\nUIQA517-SCHEDULE-1440\nUIQA517-SCHEDULE-1440 仅用于前端验收 · UIQA519 日程验收 1440\n19:00\n2026-12-15\n已结束\nUIQA517-SCHEDULE-1280\nUIQA517-SCHEDULE-1280 仅用于前端验收 · UIQA519 日程验收 1280\n19:00\n2026-12-15\n已结束\nUIQA517-SCHEDULE-390\nUIQA517-SCHEDULE-390 仅用于前端验收 · UIQA519 日程验收 390\n12:00\n2026-12-17\n进行中\nUIQA523-个人日程验收\nUIQA523 数据，仅用于检查本人日程的失败恢复和时间显示，无需处理",
+          "dialog": "日程详情\nUIQA523-个人日程验收\n2026-12-17 12:00 至 2026-12-17 13:00\n开始\n2026-12-17 12:00\n结束\n2026-12-17 13:00\n创建时间\n2026-12-17 11:06\n备注\n\nUIQA523 数据，仅用于检查本人日程的失败恢复和时间显示，无需处理\n\n编辑日程\n删除日程\n关闭",
+          "view": [
+            1440,
+            900
+          ],
+          "time": "Thu Dec 17 2026 12:11:44 GMT+0800 (中国标准时间)",
+          "utc": "2026-12-17T04:11:44.526Z",
+          "width": 1440,
+          "focus": ""
+        },
+        "detailShot": "screenshots/workspace-schedules-time-detail-0-1440.png",
+        "close": {
+          "tag": "BUTTON",
+          "name": "UIQA523-个人日程验收",
+          "inside": false,
+          "hit": true,
+          "b": [
+            283,
+            739.1484375,
+            1116,
+            112
+          ],
+          "outline": "rgb(32, 36, 44) none 3px",
+          "shadow": "none",
+          "mask": false
+        },
+        "focus": {
+          "tag": "BUTTON",
+          "name": "UIQA523-个人日程验收",
+          "inside": false,
+          "hit": true,
+          "b": [
+            283,
+            739.1484375,
+            1116,
+            112
+          ],
+          "outline": "rgb(32, 36, 44) none 3px",
+          "shadow": "none",
+          "mask": false
+        }
+      },
+      {
+        "name": "UIQA517-SCHEDULE-390",
+        "row": "19:00\n2026-12-15\n已结束\nUIQA517-SCHEDULE-390\nUIQA517-SCHEDULE-390 仅用于前端验收 · UIQA519 日程验收 390",
+        "colors": [
+          {
+            "txt": "已结束",
+            "fg": "rgb(95, 104, 117)",
+            "bg": [
+              241,
+              240,
+              239
+            ],
+            "opacity": 1,
+            "ratio": 4.97,
+            "disabled": false,
+            "gradient": false,
+            "font": "9.75px",
+            "weight": "760",
+            "b": [
+              301,
+              110.3984375,
+              43.8984375,
+              24
+            ],
+            "cls": "dashboard-timeline-countdown done"
+          },
+          {
+            "txt": "已结束",
+            "fg": "rgb(95, 104, 117)",
+            "bg": [
+              236,
+              237,
+              237
+            ],
+            "opacity": 1,
+            "ratio": 4.8,
+            "disabled": false,
+            "gradient": false,
+            "font": "9.75px",
+            "weight": "760",
+            "b": [
+              301,
+              680.3984375,
+              43.8984375,
+              24
+            ],
+            "cls": "dashboard-timeline-countdown done"
+          },
+          {
+            "txt": "进行中",
+            "fg": "rgb(23, 91, 67)",
+            "bg": [
+              222,
+              230,
+              230
+            ],
+            "opacity": 1,
+            "ratio": 6.36,
+            "disabled": false,
+            "gradient": false,
+            "font": "9.75px",
+            "weight": "760",
+            "b": [
+              301,
+              794.3984375,
+              43.8984375,
+              24
+            ],
+            "cls": "dashboard-timeline-countdown active"
+          }
+        ],
+        "cardShot": "screenshots/workspace-schedules-time-1-1440.png",
+        "detail": {
+          "path": "/workspace/schedules",
+          "body": "业务模块\n\n工作台\n72\n我的日程\n7\n19:00\n2026-11-12\n已结束\nQA261112 测试日程\nQA261112\n12:00\n2026-11-13\n已结束\n测试日程\n12:00 至 13:00\n04:00\n2026-11-15\n已结束\n测试\n04:00 至 05:00\n19:00\n2026-12-15\n已结束\nUIQA517-SCHEDULE-1440\nUIQA517-SCHEDULE-1440 仅用于前端验收 · UIQA519 日程验收 1440\n19:00\n2026-12-15\n已结束\nUIQA517-SCHEDULE-1280\nUIQA517-SCHEDULE-1280 仅用于前端验收 · UIQA519 日程验收 1280\n19:00\n2026-12-15\n已结束\nUIQA517-SCHEDULE-390\nUIQA517-SCHEDULE-390 仅用于前端验收 · UIQA519 日程验收 390\n12:00\n2026-12-17\n进行中\nUIQA523-个人日程验收\nUIQA523 数据，仅用于检查本人日程的失败恢复和时间显示，无需处理",
+          "dialog": "日程详情\nUIQA517-SCHEDULE-390\n2026-12-15 19:00 至 2026-12-15 20:00\n开始\n2026-12-15 19:00\n结束\n2026-12-15 20:00\n创建时间\n2026-12-15 18:35\n备注\n\nUIQA517-SCHEDULE-390 仅用于前端验收 · UIQA519 日程验收 390\n\n编辑日程\n删除日程\n关闭",
+          "view": [
+            1440,
+            900
+          ],
+          "time": "Thu Dec 17 2026 12:11:45 GMT+0800 (中国标准时间)",
+          "utc": "2026-12-17T04:11:45.998Z",
+          "width": 1440,
+          "focus": "日程详情\nUIQA517-SCHEDULE-390\n2026-12-15 19:"
+        },
+        "detailShot": "screenshots/workspace-schedules-time-detail-1-1440.png",
+        "close": {
+          "tag": "BUTTON",
+          "name": "UIQA517-SCHEDULE-390",
+          "inside": false,
+          "hit": true,
+          "b": [
+            283,
+            625.1484375,
+            1116,
+            112
+          ],
+          "outline": "rgb(32, 36, 44) none 3px",
+          "shadow": "none",
+          "mask": false
+        },
+        "focus": {
+          "tag": "BUTTON",
+          "name": "UIQA517-SCHEDULE-390",
+          "inside": false,
+          "hit": true,
+          "b": [
+            283,
+            625.1484375,
+            1116,
+            112
+          ],
+          "outline": "rgb(32, 36, 44) none 3px",
+          "shadow": "none",
+          "mask": false
+        }
+      }
+    ],
+    "after": {
+      "path": "/workspace/schedules",
+      "body": "业务模块\n\n工作台\n72\n我的日程\n7\n19:00\n2026-11-12\n已结束\nQA261112 测试日程\nQA261112\n12:00\n2026-11-13\n已结束\n测试日程\n12:00 至 13:00\n04:00\n2026-11-15\n已结束\n测试\n04:00 至 05:00\n19:00\n2026-12-15\n已结束\nUIQA517-SCHEDULE-1440\nUIQA517-SCHEDULE-1440 仅用于前端验收 · UIQA519 日程验收 1440\n19:00\n2026-12-15\n已结束\nUIQA517-SCHEDULE-1280\nUIQA517-SCHEDULE-1280 仅用于前端验收 · UIQA519 日程验收 1280\n19:00\n2026-12-15\n已结束\nUIQA517-SCHEDULE-390\nUIQA517-SCHEDULE-390 仅用于前端验收 · UIQA519 日程验收 390\n12:00\n2026-12-17\n进行中\nUIQA523-个人日程验收\nUIQA523 数据，仅用于检查本人日程的失败恢复和时间显示，无需处理",
+      "dialog": "日程详情UIQA517-SCHEDULE-3902026-12-15 19:00 至 2026-12-15 20:00开始2026-12-15 19:00结束2026-12-15 20:00创建时间2026-12-15 18:35备注UIQA517-SCHEDULE-390 仅用于前端验收 · UIQA519 日程验收 390编辑日程删除日程关闭",
+      "view": [
+        1440,
+        900
+      ],
+      "time": "Thu Dec 17 2026 12:11:46 GMT+0800 (中国标准时间)",
+      "utc": "2026-12-17T04:11:46.623Z",
+      "width": 1440,
+      "focus": "19:00\n2026-12-15\n已结束\nUIQA517-SCHEDULE-39"
+    },
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/workspace/schedules",
+    "id": "F01",
+    "view": [
+      1280,
+      720
+    ],
+    "build": "index-DlplOuHW.js",
+    "start": {
+      "path": "/workspace/schedules",
+      "body": "业务模块\n\n工作台\n72\n我的日程\n7\n19:00\n2026-11-12\n已结束\nQA261112 测试日程\nQA261112\n12:00\n2026-11-13\n已结束\n测试日程\n12:00 至 13:00\n04:00\n2026-11-15\n已结束\n测试\n04:00 至 05:00\n19:00\n2026-12-15\n已结束\nUIQA517-SCHEDULE-1440\nUIQA517-SCHEDULE-1440 仅用于前端验收 · UIQA519 日程验收 1440\n19:00\n2026-12-15\n已结束\nUIQA517-SCHEDULE-1280\nUIQA517-SCHEDULE-1280 仅用于前端验收 · UIQA519 日程验收 1280\n19:00\n2026-12-15\n已结束\nUIQA517-SCHEDULE-390\nUIQA517-SCHEDULE-390 仅用于前端验收 · UIQA519 日程验收 390\n12:00\n2026-12-17\n进行中\nUIQA523-个人日程验收\nUIQA523 数据，仅用于检查本人日程的失败恢复和时间显示，无需处理",
+      "view": [
+        1280,
+        720
+      ],
+      "time": "Thu Dec 17 2026 12:11:47 GMT+0800 (中国标准时间)",
+      "utc": "2026-12-17T04:11:47.107Z",
+      "width": 1280,
+      "focus": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\nQC / 跟"
+    },
+    "items": [
+      {
+        "name": "UIQA523-个人日程验收",
+        "row": "12:00\n2026-12-17\n进行中\nUIQA523-个人日程验收\nUIQA523 数据，仅用于检查本人日程的失败恢复和时间显示，无需处理",
+        "colors": [
+          {
+            "txt": "已结束",
+            "fg": "rgb(95, 104, 117)",
+            "bg": [
+              241,
+              240,
+              239
+            ],
+            "opacity": 1,
+            "ratio": 4.97,
+            "disabled": false,
+            "gradient": false,
+            "font": "9.75px",
+            "weight": "760",
+            "b": [
+              301,
+              -69.6015625,
+              43.8984375,
+              24
+            ],
+            "cls": "dashboard-timeline-countdown done"
+          },
+          {
+            "txt": "进行中",
+            "fg": "rgb(23, 91, 67)",
+            "bg": [
+              224,
+              233,
+              231
+            ],
+            "opacity": 1,
+            "ratio": 6.49,
+            "disabled": false,
+            "gradient": false,
+            "font": "9.75px",
+            "weight": "760",
+            "b": [
+              301,
+              614.3984375,
+              43.8984375,
+              24
+            ],
+            "cls": "dashboard-timeline-countdown active"
+          }
+        ],
+        "cardShot": "screenshots/workspace-schedules-time-0-1280.png",
+        "detail": {
+          "path": "/workspace/schedules",
+          "body": "业务模块\n\n工作台\n72\n我的日程\n7\n19:00\n2026-11-12\n已结束\nQA261112 测试日程\nQA261112\n12:00\n2026-11-13\n已结束\n测试日程\n12:00 至 13:00\n04:00\n2026-11-15\n已结束\n测试\n04:00 至 05:00\n19:00\n2026-12-15\n已结束\nUIQA517-SCHEDULE-1440\nUIQA517-SCHEDULE-1440 仅用于前端验收 · UIQA519 日程验收 1440\n19:00\n2026-12-15\n已结束\nUIQA517-SCHEDULE-1280\nUIQA517-SCHEDULE-1280 仅用于前端验收 · UIQA519 日程验收 1280\n19:00\n2026-12-15\n已结束\nUIQA517-SCHEDULE-390\nUIQA517-SCHEDULE-390 仅用于前端验收 · UIQA519 日程验收 390\n12:00\n2026-12-17\n进行中\nUIQA523-个人日程验收\nUIQA523 数据，仅用于检查本人日程的失败恢复和时间显示，无需处理",
+          "dialog": "日程详情\nUIQA523-个人日程验收\n2026-12-17 12:00 至 2026-12-17 13:00\n开始\n2026-12-17 12:00\n结束\n2026-12-17 13:00\n创建时间\n2026-12-17 11:06\n备注\n\nUIQA523 数据，仅用于检查本人日程的失败恢复和时间显示，无需处理\n\n编辑日程\n删除日程\n关闭",
+          "view": [
+            1280,
+            720
+          ],
+          "time": "Thu Dec 17 2026 12:11:47 GMT+0800 (中国标准时间)",
+          "utc": "2026-12-17T04:11:47.536Z",
+          "width": 1280,
+          "focus": ""
+        },
+        "detailShot": "screenshots/workspace-schedules-time-detail-0-1280.png",
+        "close": {
+          "tag": "BUTTON",
+          "name": "UIQA523-个人日程验收",
+          "inside": false,
+          "hit": true,
+          "b": [
+            283,
+            559.1484375,
+            956,
+            112
+          ],
+          "outline": "rgb(32, 36, 44) none 3px",
+          "shadow": "none",
+          "mask": false
+        },
+        "focus": {
+          "tag": "BUTTON",
+          "name": "UIQA523-个人日程验收",
+          "inside": false,
+          "hit": true,
+          "b": [
+            283,
+            559.1484375,
+            956,
+            112
+          ],
+          "outline": "rgb(32, 36, 44) none 3px",
+          "shadow": "none",
+          "mask": false
+        }
+      },
+      {
+        "name": "UIQA517-SCHEDULE-390",
+        "row": "19:00\n2026-12-15\n已结束\nUIQA517-SCHEDULE-390\nUIQA517-SCHEDULE-390 仅用于前端验收 · UIQA519 日程验收 390",
+        "colors": [
+          {
+            "txt": "已结束",
+            "fg": "rgb(95, 104, 117)",
+            "bg": [
+              241,
+              240,
+              239
+            ],
+            "opacity": 1,
+            "ratio": 4.97,
+            "disabled": false,
+            "gradient": false,
+            "font": "9.75px",
+            "weight": "760",
+            "b": [
+              301,
+              -69.6015625,
+              43.8984375,
+              24
+            ],
+            "cls": "dashboard-timeline-countdown done"
+          },
+          {
+            "txt": "已结束",
+            "fg": "rgb(95, 104, 117)",
+            "bg": [
+              236,
+              237,
+              237
+            ],
+            "opacity": 1,
+            "ratio": 4.8,
+            "disabled": false,
+            "gradient": false,
+            "font": "9.75px",
+            "weight": "760",
+            "b": [
+              301,
+              500.3984375,
+              43.8984375,
+              24
+            ],
+            "cls": "dashboard-timeline-countdown done"
+          },
+          {
+            "txt": "进行中",
+            "fg": "rgb(23, 91, 67)",
+            "bg": [
+              222,
+              230,
+              230
+            ],
+            "opacity": 1,
+            "ratio": 6.36,
+            "disabled": false,
+            "gradient": false,
+            "font": "9.75px",
+            "weight": "760",
+            "b": [
+              301,
+              614.3984375,
+              43.8984375,
+              24
+            ],
+            "cls": "dashboard-timeline-countdown active"
+          }
+        ],
+        "cardShot": "screenshots/workspace-schedules-time-1-1280.png",
+        "detail": {
+          "path": "/workspace/schedules",
+          "body": "业务模块\n\n工作台\n72\n我的日程\n7\n19:00\n2026-11-12\n已结束\nQA261112 测试日程\nQA261112\n12:00\n2026-11-13\n已结束\n测试日程\n12:00 至 13:00\n04:00\n2026-11-15\n已结束\n测试\n04:00 至 05:00\n19:00\n2026-12-15\n已结束\nUIQA517-SCHEDULE-1440\nUIQA517-SCHEDULE-1440 仅用于前端验收 · UIQA519 日程验收 1440\n19:00\n2026-12-15\n已结束\nUIQA517-SCHEDULE-1280\nUIQA517-SCHEDULE-1280 仅用于前端验收 · UIQA519 日程验收 1280\n19:00\n2026-12-15\n已结束\nUIQA517-SCHEDULE-390\nUIQA517-SCHEDULE-390 仅用于前端验收 · UIQA519 日程验收 390\n12:00\n2026-12-17\n进行中\nUIQA523-个人日程验收\nUIQA523 数据，仅用于检查本人日程的失败恢复和时间显示，无需处理",
+          "dialog": "日程详情\nUIQA517-SCHEDULE-390\n2026-12-15 19:00 至 2026-12-15 20:00\n开始\n2026-12-15 19:00\n结束\n2026-12-15 20:00\n创建时间\n2026-12-15 18:35\n备注\n\nUIQA517-SCHEDULE-390 仅用于前端验收 · UIQA519 日程验收 390\n\n编辑日程\n删除日程\n关闭",
+          "view": [
+            1280,
+            720
+          ],
+          "time": "Thu Dec 17 2026 12:11:49 GMT+0800 (中国标准时间)",
+          "utc": "2026-12-17T04:11:49.076Z",
+          "width": 1280,
+          "focus": "日程详情\nUIQA517-SCHEDULE-390\n2026-12-15 19:"
+        },
+        "detailShot": "screenshots/workspace-schedules-time-detail-1-1280.png",
+        "close": {
+          "tag": "BUTTON",
+          "name": "UIQA517-SCHEDULE-390",
+          "inside": false,
+          "hit": true,
+          "b": [
+            283,
+            445.1484375,
+            956,
+            112
+          ],
+          "outline": "rgb(32, 36, 44) none 3px",
+          "shadow": "none",
+          "mask": false
+        },
+        "focus": {
+          "tag": "BUTTON",
+          "name": "UIQA517-SCHEDULE-390",
+          "inside": false,
+          "hit": true,
+          "b": [
+            283,
+            445.1484375,
+            956,
+            112
+          ],
+          "outline": "rgb(32, 36, 44) none 3px",
+          "shadow": "none",
+          "mask": false
+        }
+      }
+    ],
+    "after": {
+      "path": "/workspace/schedules",
+      "body": "业务模块\n\n工作台\n72\n我的日程\n7\n19:00\n2026-11-12\n已结束\nQA261112 测试日程\nQA261112\n12:00\n2026-11-13\n已结束\n测试日程\n12:00 至 13:00\n04:00\n2026-11-15\n已结束\n测试\n04:00 至 05:00\n19:00\n2026-12-15\n已结束\nUIQA517-SCHEDULE-1440\nUIQA517-SCHEDULE-1440 仅用于前端验收 · UIQA519 日程验收 1440\n19:00\n2026-12-15\n已结束\nUIQA517-SCHEDULE-1280\nUIQA517-SCHEDULE-1280 仅用于前端验收 · UIQA519 日程验收 1280\n19:00\n2026-12-15\n已结束\nUIQA517-SCHEDULE-390\nUIQA517-SCHEDULE-390 仅用于前端验收 · UIQA519 日程验收 390\n12:00\n2026-12-17\n进行中\nUIQA523-个人日程验收\nUIQA523 数据，仅用于检查本人日程的失败恢复和时间显示，无需处理",
+      "dialog": "日程详情UIQA517-SCHEDULE-3902026-12-15 19:00 至 2026-12-15 20:00开始2026-12-15 19:00结束2026-12-15 20:00创建时间2026-12-15 18:35备注UIQA517-SCHEDULE-390 仅用于前端验收 · UIQA519 日程验收 390编辑日程删除日程关闭",
+      "view": [
+        1280,
+        720
+      ],
+      "time": "Thu Dec 17 2026 12:11:49 GMT+0800 (中国标准时间)",
+      "utc": "2026-12-17T04:11:49.698Z",
+      "width": 1280,
+      "focus": "19:00\n2026-12-15\n已结束\nUIQA517-SCHEDULE-39"
+    },
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/workspace/schedules",
+    "id": "F01",
+    "view": [
+      390,
+      844
+    ],
+    "build": "index-DlplOuHW.js",
+    "start": {
+      "path": "/workspace/schedules",
+      "body": "业务模块\n\n工作台\n72\n我的日程\n7\n19:00\n2026-11-12\n已结束\nQA261112 测试日程\nQA261112\n12:00\n2026-11-13\n已结束\n测试日程\n12:00 至 13:00\n04:00\n2026-11-15\n已结束\n测试\n04:00 至 05:00\n19:00\n2026-12-15\n已结束\nUIQA517-SCHEDULE-1440\nUIQA517-SCHEDULE-1440 仅用于前端验收 · UIQA519 日程验收 1440\n19:00\n2026-12-15\n已结束\nUIQA517-SCHEDULE-1280\nUIQA517-SCHEDULE-1280 仅用于前端验收 · UIQA519 日程验收 1280\n19:00\n2026-12-15\n已结束\nUIQA517-SCHEDULE-390\nUIQA517-SCHEDULE-390 仅用于前端验收 · UIQA519 日程验收 390\n12:00\n2026-12-17\n进行中\nUIQA523-个人日程验收\nUIQA523 数据，仅用于检查本人日程的失败恢复和时间显示，无需处理",
+      "view": [
+        390,
+        844
+      ],
+      "time": "Thu Dec 17 2026 12:11:50 GMT+0800 (中国标准时间)",
+      "utc": "2026-12-17T04:11:50.282Z",
+      "width": 390,
+      "focus": "新裴贸易\n业务管理系统\n导航\n\n业务模块\n\n工作台\n72\n我的日程\n7\n19:0"
+    },
+    "items": [
+      {
+        "name": "UIQA523-个人日程验收",
+        "row": "12:00\n2026-12-17\n进行中\nUIQA523-个人日程验收\nUIQA523 数据，仅用于检查本人日程的失败恢复和时间显示，无需处理",
+        "colors": [
+          {
+            "txt": "已结束",
+            "fg": "rgb(95, 104, 117)",
+            "bg": [
+              241,
+              240,
+              239
+            ],
+            "opacity": 1,
+            "ratio": 4.97,
+            "disabled": false,
+            "gradient": false,
+            "font": "9.75px",
+            "weight": "760",
+            "b": [
+              45,
+              115.9453125,
+              43.8984375,
+              24
+            ],
+            "cls": "dashboard-timeline-countdown done"
+          },
+          {
+            "txt": "进行中",
+            "fg": "rgb(23, 91, 67)",
+            "bg": [
+              225,
+              233,
+              231
+            ],
+            "opacity": 1,
+            "ratio": 6.49,
+            "disabled": false,
+            "gradient": false,
+            "font": "9.75px",
+            "weight": "760",
+            "b": [
+              45,
+              753.09375,
+              43.8984375,
+              24
+            ],
+            "cls": "dashboard-timeline-countdown active"
+          }
+        ],
+        "cardShot": "screenshots/workspace-schedules-time-0-390.png",
+        "detail": {
+          "path": "/workspace/schedules",
+          "body": "业务模块\n\n工作台\n72\n我的日程\n7\n19:00\n2026-11-12\n已结束\nQA261112 测试日程\nQA261112\n12:00\n2026-11-13\n已结束\n测试日程\n12:00 至 13:00\n04:00\n2026-11-15\n已结束\n测试\n04:00 至 05:00\n19:00\n2026-12-15\n已结束\nUIQA517-SCHEDULE-1440\nUIQA517-SCHEDULE-1440 仅用于前端验收 · UIQA519 日程验收 1440\n19:00\n2026-12-15\n已结束\nUIQA517-SCHEDULE-1280\nUIQA517-SCHEDULE-1280 仅用于前端验收 · UIQA519 日程验收 1280\n19:00\n2026-12-15\n已结束\nUIQA517-SCHEDULE-390\nUIQA517-SCHEDULE-390 仅用于前端验收 · UIQA519 日程验收 390\n12:00\n2026-12-17\n进行中\nUIQA523-个人日程验收\nUIQA523 数据，仅用于检查本人日程的失败恢复和时间显示，无需处理",
+          "dialog": "日程详情\nUIQA523-个人日程验收\n2026-12-17 12:00 至 2026-12-17 13:00\n开始\n2026-12-17 12:00\n结束\n2026-12-17 13:00\n创建时间\n2026-12-17 11:06\n备注\n\nUIQA523 数据，仅用于检查本人日程的失败恢复和时间显示，无需处理\n\n编辑日程\n删除日程\n关闭",
+          "view": [
+            390,
+            844
+          ],
+          "time": "Thu Dec 17 2026 12:11:51 GMT+0800 (中国标准时间)",
+          "utc": "2026-12-17T04:11:51.092Z",
+          "width": 390,
+          "focus": ""
+        },
+        "detailShot": "screenshots/workspace-schedules-time-detail-0-390.png",
+        "close": {
+          "tag": "BUTTON",
+          "name": "UIQA523-个人日程验收",
+          "inside": false,
+          "hit": true,
+          "b": [
+            33,
+            697.84375,
+            326,
+            115.1328125
+          ],
+          "outline": "rgb(32, 36, 44) none 3px",
+          "shadow": "none",
+          "mask": false
+        },
+        "focus": {
+          "tag": "BUTTON",
+          "name": "UIQA523-个人日程验收",
+          "inside": false,
+          "hit": true,
+          "b": [
+            33,
+            697.84375,
+            326,
+            115.1328125
+          ],
+          "outline": "rgb(32, 36, 44) none 3px",
+          "shadow": "none",
+          "mask": false
+        }
+      },
+      {
+        "name": "UIQA517-SCHEDULE-390",
+        "row": "19:00\n2026-12-15\n已结束\nUIQA517-SCHEDULE-390\nUIQA517-SCHEDULE-390 仅用于前端验收 · UIQA519 日程验收 390",
+        "colors": [
+          {
+            "txt": "已结束",
+            "fg": "rgb(95, 104, 117)",
+            "bg": [
+              241,
+              240,
+              239
+            ],
+            "opacity": 1,
+            "ratio": 4.97,
+            "disabled": false,
+            "gradient": false,
+            "font": "9.75px",
+            "weight": "760",
+            "b": [
+              45,
+              115.9453125,
+              43.8984375,
+              24
+            ],
+            "cls": "dashboard-timeline-countdown done"
+          },
+          {
+            "txt": "已结束",
+            "fg": "rgb(95, 104, 117)",
+            "bg": [
+              236,
+              237,
+              237
+            ],
+            "opacity": 1,
+            "ratio": 4.79,
+            "disabled": false,
+            "gradient": false,
+            "font": "9.75px",
+            "weight": "760",
+            "b": [
+              45,
+              635.9609375,
+              43.8984375,
+              24
+            ],
+            "cls": "dashboard-timeline-countdown done"
+          },
+          {
+            "txt": "进行中",
+            "fg": "rgb(23, 91, 67)",
+            "bg": [
+              222,
+              230,
+              230
+            ],
+            "opacity": 1,
+            "ratio": 6.36,
+            "disabled": false,
+            "gradient": false,
+            "font": "9.75px",
+            "weight": "760",
+            "b": [
+              45,
+              753.09375,
+              43.8984375,
+              24
+            ],
+            "cls": "dashboard-timeline-countdown active"
+          }
+        ],
+        "cardShot": "screenshots/workspace-schedules-time-1-390.png",
+        "detail": {
+          "path": "/workspace/schedules",
+          "body": "业务模块\n\n工作台\n72\n我的日程\n7\n19:00\n2026-11-12\n已结束\nQA261112 测试日程\nQA261112\n12:00\n2026-11-13\n已结束\n测试日程\n12:00 至 13:00\n04:00\n2026-11-15\n已结束\n测试\n04:00 至 05:00\n19:00\n2026-12-15\n已结束\nUIQA517-SCHEDULE-1440\nUIQA517-SCHEDULE-1440 仅用于前端验收 · UIQA519 日程验收 1440\n19:00\n2026-12-15\n已结束\nUIQA517-SCHEDULE-1280\nUIQA517-SCHEDULE-1280 仅用于前端验收 · UIQA519 日程验收 1280\n19:00\n2026-12-15\n已结束\nUIQA517-SCHEDULE-390\nUIQA517-SCHEDULE-390 仅用于前端验收 · UIQA519 日程验收 390\n12:00\n2026-12-17\n进行中\nUIQA523-个人日程验收\nUIQA523 数据，仅用于检查本人日程的失败恢复和时间显示，无需处理",
+          "dialog": "日程详情\nUIQA517-SCHEDULE-390\n2026-12-15 19:00 至 2026-12-15 20:00\n开始\n2026-12-15 19:00\n结束\n2026-12-15 20:00\n创建时间\n2026-12-15 18:35\n备注\n\nUIQA517-SCHEDULE-390 仅用于前端验收 · UIQA519 日程验收 390\n\n编辑日程\n删除日程\n关闭",
+          "view": [
+            390,
+            844
+          ],
+          "time": "Thu Dec 17 2026 12:11:52 GMT+0800 (中国标准时间)",
+          "utc": "2026-12-17T04:11:52.606Z",
+          "width": 390,
+          "focus": "日程详情\nUIQA517-SCHEDULE-390\n2026-12-15 19:"
+        },
+        "detailShot": "screenshots/workspace-schedules-time-detail-1-390.png",
+        "close": {
+          "tag": "BUTTON",
+          "name": "UIQA517-SCHEDULE-390",
+          "inside": false,
+          "hit": true,
+          "b": [
+            33,
+            580.7109375,
+            326,
+            115.1328125
+          ],
+          "outline": "rgb(32, 36, 44) none 3px",
+          "shadow": "none",
+          "mask": false
+        },
+        "focus": {
+          "tag": "BUTTON",
+          "name": "UIQA517-SCHEDULE-390",
+          "inside": false,
+          "hit": true,
+          "b": [
+            33,
+            580.7109375,
+            326,
+            115.1328125
+          ],
+          "outline": "rgb(32, 36, 44) none 3px",
+          "shadow": "none",
+          "mask": false
+        }
+      }
+    ],
+    "after": {
+      "path": "/workspace/schedules",
+      "body": "业务模块\n\n工作台\n72\n我的日程\n7\n19:00\n2026-11-12\n已结束\nQA261112 测试日程\nQA261112\n12:00\n2026-11-13\n已结束\n测试日程\n12:00 至 13:00\n04:00\n2026-11-15\n已结束\n测试\n04:00 至 05:00\n19:00\n2026-12-15\n已结束\nUIQA517-SCHEDULE-1440\nUIQA517-SCHEDULE-1440 仅用于前端验收 · UIQA519 日程验收 1440\n19:00\n2026-12-15\n已结束\nUIQA517-SCHEDULE-1280\nUIQA517-SCHEDULE-1280 仅用于前端验收 · UIQA519 日程验收 1280\n19:00\n2026-12-15\n已结束\nUIQA517-SCHEDULE-390\nUIQA517-SCHEDULE-390 仅用于前端验收 · UIQA519 日程验收 390\n12:00\n2026-12-17\n进行中\nUIQA523-个人日程验收\nUIQA523 数据，仅用于检查本人日程的失败恢复和时间显示，无需处理",
+      "dialog": "日程详情UIQA517-SCHEDULE-3902026-12-15 19:00 至 2026-12-15 20:00开始2026-12-15 19:00结束2026-12-15 20:00创建时间2026-12-15 18:35备注UIQA517-SCHEDULE-390 仅用于前端验收 · UIQA519 日程验收 390编辑日程删除日程关闭",
+      "view": [
+        390,
+        844
+      ],
+      "time": "Thu Dec 17 2026 12:11:53 GMT+0800 (中国标准时间)",
+      "utc": "2026-12-17T04:11:53.224Z",
+      "width": 390,
+      "focus": "19:00\n2026-12-15\n已结束\nUIQA517-SCHEDULE-39"
+    },
+    "result": "已采证",
+    "done": true
+  }
+]

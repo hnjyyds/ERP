@@ -415,9 +415,25 @@
           "../../UIQA-20261214/workflow-500/screenshots/masterdata-products-create-1280.png",
           "../../UIQA-20261214/workflow-500/screenshots/masterdata-products-create-390.png",
           "../../UIQA-20261214/workflow-500/screenshots/masterdata-products-form-reopen-1440.png",
-          "../../UIQA-20261214/workflow-500/screenshots/masterdata-products-form-reopen-1280.png"
+          "../../UIQA-20261214/workflow-500/screenshots/masterdata-products-form-reopen-1280.png",
+          "../../UIQA-20261217/round-524/逐项执行台账.md",
+          "../../UIQA-20261217/round-524/screenshots/masterdata-products-tabtop-1-390.png",
+          "../../UIQA-20261217/round-524/screenshots/masterdata-products-obscured-1-390.png",
+          "../../UIQA-20261217/round-524/screenshots/masterdata-products-tabtop-2-390.png",
+          "../../UIQA-20261217/round-524/screenshots/masterdata-products-obscured-2-390.png",
+          "../../UIQA-20261217/round-524/复验/复验报告.md",
+          "../../UIQA-20261217/round-524/复验/screenshots/full-masterdata-products-bottom-1-1440.png",
+          "../../UIQA-20261217/round-524/复验/screenshots/full-masterdata-products-bottom-1-1280.png",
+          "../../UIQA-20261217/round-524/复验/screenshots/full-masterdata-products-tab-1-7-390.png"
         ],
-        "reason": "2026-12-14 交互及业务续验。三档实际滚至可滚动的表单区末端，最后一个操作按钮全部位于视口内且中心命中，底栏无覆盖。"
+        "reason": "2026-12-17 UIQA524 三档复验。390 宽的税率均重新定位。三档滚至表单末端，输入框与底栏最小间距分别为 12.7 / 12.4 / 12.6 px。",
+        "defect_id": "Q1207-105",
+        "defect_retest": {
+          "date": "2026-12-17",
+          "bundle": "index-D5rDLm6b.js",
+          "result": "通过",
+          "evidence": "../../UIQA-20261217/round-524/复验/复验报告.md"
+        }
       },
       {
         "id": "D07",
@@ -760,9 +776,25 @@
           "../../UIQA-20261214/interaction-500/逐项执行台账.md",
           "../../UIQA-20261214/interaction-500/screenshots/masterdata-products-focus-retest-1440.png",
           "../../UIQA-20261214/interaction-500/screenshots/masterdata-products-focus-retest-1280.png",
-          "../../UIQA-20261214/interaction-500/screenshots/masterdata-products-focus-retest-390.png"
+          "../../UIQA-20261214/interaction-500/screenshots/masterdata-products-focus-retest-390.png",
+          "../../UIQA-20261217/round-524/逐项执行台账.md",
+          "../../UIQA-20261217/round-524/screenshots/masterdata-products-tabtop-1-390.png",
+          "../../UIQA-20261217/round-524/screenshots/masterdata-products-obscured-1-390.png",
+          "../../UIQA-20261217/round-524/screenshots/masterdata-products-tabtop-2-390.png",
+          "../../UIQA-20261217/round-524/screenshots/masterdata-products-obscured-2-390.png",
+          "../../UIQA-20261217/round-524/复验/复验报告.md",
+          "../../UIQA-20261217/round-524/复验/screenshots/full-masterdata-products-bottom-1-1440.png",
+          "../../UIQA-20261217/round-524/复验/screenshots/full-masterdata-products-bottom-1-1280.png",
+          "../../UIQA-20261217/round-524/复验/screenshots/full-masterdata-products-tab-1-7-390.png"
         ],
-        "reason": "2026-12-14 交互续验。三档实按 Tab 与 Shift+Tab 对照焦点顺序，核对聚焦样式。Enter 打开代表性下拉、Escape 关闭并保留焦点。现有主表单同时复查表单内按键与退出后的焦点。"
+        "reason": "2026-12-17 UIQA524 三档复验。390 宽的税率均重新定位。逐次 Tab、反向移动并用 Escape 退出，焦点可见，原入口可命中。",
+        "defect_id": "Q1207-105",
+        "defect_retest": {
+          "date": "2026-12-17",
+          "bundle": "index-D5rDLm6b.js",
+          "result": "通过",
+          "evidence": "../../UIQA-20261217/round-524/复验/复验报告.md"
+        }
       },
       {
         "id": "G04",
@@ -1251,9 +1283,33 @@
           "../../UIQA-20261214/business-layout-500/逐项执行台账.md",
           "../../UIQA-20261214/business-layout-500/screenshots/masterdata-suppliers-list-1440.png",
           "../../UIQA-20261214/business-layout-500/screenshots/masterdata-suppliers-list-1280.png",
-          "../../UIQA-20261214/business-layout-500/screenshots/masterdata-suppliers-list-390.png"
+          "../../UIQA-20261214/business-layout-500/screenshots/masterdata-suppliers-list-390.png",
+          "../../UIQA-20261217/round-524/逐项执行台账.md",
+          "../../UIQA-20261217/round-524/screenshots/masterdata-suppliers-tabtop-1-1440.png",
+          "../../UIQA-20261217/round-524/screenshots/masterdata-suppliers-obscured-1-1440.png",
+          "../../UIQA-20261217/round-524/screenshots/masterdata-suppliers-tabtop-2-1440.png",
+          "../../UIQA-20261217/round-524/screenshots/masterdata-suppliers-obscured-2-1440.png",
+          "../../UIQA-20261217/round-524/screenshots/masterdata-suppliers-tabtop-1-1280.png",
+          "../../UIQA-20261217/round-524/screenshots/masterdata-suppliers-obscured-1-1280.png",
+          "../../UIQA-20261217/round-524/screenshots/masterdata-suppliers-tabtop-2-1280.png",
+          "../../UIQA-20261217/round-524/screenshots/masterdata-suppliers-obscured-2-1280.png",
+          "../../UIQA-20261217/round-524/screenshots/masterdata-suppliers-tabtop-1-390.png",
+          "../../UIQA-20261217/round-524/screenshots/masterdata-suppliers-obscured-1-390.png",
+          "../../UIQA-20261217/round-524/screenshots/masterdata-suppliers-tabtop-2-390.png",
+          "../../UIQA-20261217/round-524/screenshots/masterdata-suppliers-obscured-2-390.png",
+          "../../UIQA-20261217/round-524/复验/复验报告.md",
+          "../../UIQA-20261217/round-524/复验/screenshots/full-masterdata-suppliers-tab-1-12-1440.png",
+          "../../UIQA-20261217/round-524/复验/screenshots/full-masterdata-suppliers-tab-1-11-1280.png",
+          "../../UIQA-20261217/round-524/复验/screenshots/full-masterdata-suppliers-tab-1-13-390.png"
         ],
-        "reason": "2026-12-14 业务与布局续验。三档分别滚到主表单及适用的「新增联系人、编辑资料」操作末段。按钮中心命中且完整显示，滚动区和固定底栏未挡住已测操作。未提交草稿。"
+        "reason": "2026-12-17 UIQA524 三档复验。1440 宽的姓名、1280 宽的风险备注、390 宽的职务均重新定位。三档滚至表单末端，输入框与底栏最小间距分别为 13.2 / 13.2 / 12.3 px。",
+        "defect_id": "Q1207-105",
+        "defect_retest": {
+          "date": "2026-12-17",
+          "bundle": "index-D5rDLm6b.js",
+          "result": "通过",
+          "evidence": "../../UIQA-20261217/round-524/复验/复验报告.md"
+        }
       },
       {
         "id": "D07",
@@ -1574,15 +1630,38 @@
           "../../UIQA-20261215/continuation-500/复验/screenshots/masterdata-suppliers-keypath-1280-tab.png",
           "../../UIQA-20261215/continuation-500/复验/screenshots/masterdata-suppliers-keypath-1280-escape.png",
           "../../UIQA-20261215/continuation-500/复验/screenshots/masterdata-suppliers-keypath-390-tab.png",
-          "../../UIQA-20261215/continuation-500/复验/screenshots/masterdata-suppliers-keypath-390-escape.png"
+          "../../UIQA-20261215/continuation-500/复验/screenshots/masterdata-suppliers-keypath-390-escape.png",
+          "../../UIQA-20261217/round-524/逐项执行台账.md",
+          "../../UIQA-20261217/round-524/screenshots/masterdata-suppliers-tabtop-1-1440.png",
+          "../../UIQA-20261217/round-524/screenshots/masterdata-suppliers-obscured-1-1440.png",
+          "../../UIQA-20261217/round-524/screenshots/masterdata-suppliers-tabtop-2-1440.png",
+          "../../UIQA-20261217/round-524/screenshots/masterdata-suppliers-obscured-2-1440.png",
+          "../../UIQA-20261217/round-524/screenshots/masterdata-suppliers-tabtop-1-1280.png",
+          "../../UIQA-20261217/round-524/screenshots/masterdata-suppliers-obscured-1-1280.png",
+          "../../UIQA-20261217/round-524/screenshots/masterdata-suppliers-tabtop-2-1280.png",
+          "../../UIQA-20261217/round-524/screenshots/masterdata-suppliers-obscured-2-1280.png",
+          "../../UIQA-20261217/round-524/screenshots/masterdata-suppliers-tabtop-1-390.png",
+          "../../UIQA-20261217/round-524/screenshots/masterdata-suppliers-obscured-1-390.png",
+          "../../UIQA-20261217/round-524/screenshots/masterdata-suppliers-tabtop-2-390.png",
+          "../../UIQA-20261217/round-524/screenshots/masterdata-suppliers-obscured-2-390.png",
+          "../../UIQA-20261217/round-524/复验/复验报告.md",
+          "../../UIQA-20261217/round-524/复验/screenshots/full-masterdata-suppliers-tab-1-12-1440.png",
+          "../../UIQA-20261217/round-524/复验/screenshots/full-masterdata-suppliers-tab-1-11-1280.png",
+          "../../UIQA-20261217/round-524/复验/screenshots/full-masterdata-suppliers-tab-1-13-390.png"
         ],
-        "reason": "2026-12-15 三档失败点复验。Enter 打开列视图菜单，Tab 进入菜单项，Escape 收起后焦点回到可操作的原按钮。",
-        "defect_id": "Q1207-69",
-        "defect_retest": {
+        "reason": "2026-12-17 UIQA524 三档复验。1440 宽的姓名、1280 宽的风险备注、390 宽的职务均重新定位。逐次 Tab、反向移动并用 Escape 退出，焦点可见，原入口可命中。",
+        "defect_id": "Q1207-105",
+        "prior_defect_retest": {
           "date": "2026-12-15",
           "bundle": "index-BarneG1y.js",
           "result": "通过",
           "evidence": "../../UIQA-20261215/continuation-500/复验/复验报告.md"
+        },
+        "defect_retest": {
+          "date": "2026-12-17",
+          "bundle": "index-D5rDLm6b.js",
+          "result": "通过",
+          "evidence": "../../UIQA-20261217/round-524/复验/复验报告.md"
         }
       },
       {
@@ -2077,9 +2156,33 @@
           "../../UIQA-20261214/business-layout-500/逐项执行台账.md",
           "../../UIQA-20261214/business-layout-500/screenshots/masterdata-customers-list-1440.png",
           "../../UIQA-20261214/business-layout-500/screenshots/masterdata-customers-list-1280.png",
-          "../../UIQA-20261214/business-layout-500/screenshots/masterdata-customers-list-390.png"
+          "../../UIQA-20261214/business-layout-500/screenshots/masterdata-customers-list-390.png",
+          "../../UIQA-20261217/round-524/逐项执行台账.md",
+          "../../UIQA-20261217/round-524/screenshots/masterdata-customers-tabtop-1-1440.png",
+          "../../UIQA-20261217/round-524/screenshots/masterdata-customers-obscured-1-1440.png",
+          "../../UIQA-20261217/round-524/screenshots/masterdata-customers-tabtop-2-1440.png",
+          "../../UIQA-20261217/round-524/screenshots/masterdata-customers-obscured-2-1440.png",
+          "../../UIQA-20261217/round-524/screenshots/masterdata-customers-tabtop-1-1280.png",
+          "../../UIQA-20261217/round-524/screenshots/masterdata-customers-obscured-1-1280.png",
+          "../../UIQA-20261217/round-524/screenshots/masterdata-customers-tabtop-2-1280.png",
+          "../../UIQA-20261217/round-524/screenshots/masterdata-customers-obscured-2-1280.png",
+          "../../UIQA-20261217/round-524/screenshots/masterdata-customers-tabtop-1-390.png",
+          "../../UIQA-20261217/round-524/screenshots/masterdata-customers-obscured-1-390.png",
+          "../../UIQA-20261217/round-524/screenshots/masterdata-customers-tabtop-2-390.png",
+          "../../UIQA-20261217/round-524/screenshots/masterdata-customers-obscured-2-390.png",
+          "../../UIQA-20261217/round-524/复验/复验报告.md",
+          "../../UIQA-20261217/round-524/复验/screenshots/full-masterdata-customers-tab-1-12-1440.png",
+          "../../UIQA-20261217/round-524/复验/screenshots/full-masterdata-customers-tab-1-11-1280.png",
+          "../../UIQA-20261217/round-524/复验/screenshots/full-masterdata-customers-tab-1-13-390.png"
         ],
-        "reason": "2026-12-14 业务与布局续验。三档分别滚到主表单及适用的「新增联系人、编辑资料」操作末段。按钮中心命中且完整显示，滚动区和固定底栏未挡住已测操作。未提交草稿。"
+        "reason": "2026-12-17 UIQA524 三档复验。1440 宽的姓名、1280 宽的风险备注、390 宽的职务均重新定位。三档滚至表单末端，输入框与底栏最小间距分别为 13.2 / 13.2 / 12.3 px。",
+        "defect_id": "Q1207-105",
+        "defect_retest": {
+          "date": "2026-12-17",
+          "bundle": "index-D5rDLm6b.js",
+          "result": "通过",
+          "evidence": "../../UIQA-20261217/round-524/复验/复验报告.md"
+        }
       },
       {
         "id": "D07",
@@ -2400,15 +2503,38 @@
           "../../UIQA-20261215/continuation-500/复验/screenshots/masterdata-customers-keypath-1280-tab.png",
           "../../UIQA-20261215/continuation-500/复验/screenshots/masterdata-customers-keypath-1280-escape.png",
           "../../UIQA-20261215/continuation-500/复验/screenshots/masterdata-customers-keypath-390-tab.png",
-          "../../UIQA-20261215/continuation-500/复验/screenshots/masterdata-customers-keypath-390-escape.png"
+          "../../UIQA-20261215/continuation-500/复验/screenshots/masterdata-customers-keypath-390-escape.png",
+          "../../UIQA-20261217/round-524/逐项执行台账.md",
+          "../../UIQA-20261217/round-524/screenshots/masterdata-customers-tabtop-1-1440.png",
+          "../../UIQA-20261217/round-524/screenshots/masterdata-customers-obscured-1-1440.png",
+          "../../UIQA-20261217/round-524/screenshots/masterdata-customers-tabtop-2-1440.png",
+          "../../UIQA-20261217/round-524/screenshots/masterdata-customers-obscured-2-1440.png",
+          "../../UIQA-20261217/round-524/screenshots/masterdata-customers-tabtop-1-1280.png",
+          "../../UIQA-20261217/round-524/screenshots/masterdata-customers-obscured-1-1280.png",
+          "../../UIQA-20261217/round-524/screenshots/masterdata-customers-tabtop-2-1280.png",
+          "../../UIQA-20261217/round-524/screenshots/masterdata-customers-obscured-2-1280.png",
+          "../../UIQA-20261217/round-524/screenshots/masterdata-customers-tabtop-1-390.png",
+          "../../UIQA-20261217/round-524/screenshots/masterdata-customers-obscured-1-390.png",
+          "../../UIQA-20261217/round-524/screenshots/masterdata-customers-tabtop-2-390.png",
+          "../../UIQA-20261217/round-524/screenshots/masterdata-customers-obscured-2-390.png",
+          "../../UIQA-20261217/round-524/复验/复验报告.md",
+          "../../UIQA-20261217/round-524/复验/screenshots/full-masterdata-customers-tab-1-12-1440.png",
+          "../../UIQA-20261217/round-524/复验/screenshots/full-masterdata-customers-tab-1-11-1280.png",
+          "../../UIQA-20261217/round-524/复验/screenshots/full-masterdata-customers-tab-1-13-390.png"
         ],
-        "reason": "2026-12-15 三档失败点复验。Enter 打开列视图菜单，Tab 进入菜单项，Escape 收起后焦点回到可操作的原按钮。",
-        "defect_id": "Q1207-69",
-        "defect_retest": {
+        "reason": "2026-12-17 UIQA524 三档复验。1440 宽的姓名、1280 宽的风险备注、390 宽的职务均重新定位。逐次 Tab、反向移动并用 Escape 退出，焦点可见，原入口可命中。",
+        "defect_id": "Q1207-105",
+        "prior_defect_retest": {
           "date": "2026-12-15",
           "bundle": "index-BarneG1y.js",
           "result": "通过",
           "evidence": "../../UIQA-20261215/continuation-500/复验/复验报告.md"
+        },
+        "defect_retest": {
+          "date": "2026-12-17",
+          "bundle": "index-D5rDLm6b.js",
+          "result": "通过",
+          "evidence": "../../UIQA-20261217/round-524/复验/复验报告.md"
         }
       },
       {
@@ -2903,9 +3029,29 @@
           "../../UIQA-20261214/business-layout-500/逐项执行台账.md",
           "../../UIQA-20261214/business-layout-500/screenshots/masterdata-partners-list-1440.png",
           "../../UIQA-20261214/business-layout-500/screenshots/masterdata-partners-list-1280.png",
-          "../../UIQA-20261214/business-layout-500/screenshots/masterdata-partners-list-390.png"
+          "../../UIQA-20261214/business-layout-500/screenshots/masterdata-partners-list-390.png",
+          "../../UIQA-20261217/round-524/逐项执行台账.md",
+          "../../UIQA-20261217/round-524/screenshots/masterdata-partners-tabtop-1-1280.png",
+          "../../UIQA-20261217/round-524/screenshots/masterdata-partners-obscured-1-1280.png",
+          "../../UIQA-20261217/round-524/screenshots/masterdata-partners-tabtop-2-1280.png",
+          "../../UIQA-20261217/round-524/screenshots/masterdata-partners-obscured-2-1280.png",
+          "../../UIQA-20261217/round-524/screenshots/masterdata-partners-tabtop-1-390.png",
+          "../../UIQA-20261217/round-524/screenshots/masterdata-partners-obscured-1-390.png",
+          "../../UIQA-20261217/round-524/screenshots/masterdata-partners-tabtop-2-390.png",
+          "../../UIQA-20261217/round-524/screenshots/masterdata-partners-obscured-2-390.png",
+          "../../UIQA-20261217/round-524/复验/复验报告.md",
+          "../../UIQA-20261217/round-524/复验/screenshots/full-masterdata-partners-bottom-1-1440.png",
+          "../../UIQA-20261217/round-524/复验/screenshots/full-masterdata-partners-tab-1-11-1280.png",
+          "../../UIQA-20261217/round-524/复验/screenshots/full-masterdata-partners-tab-1-7-390.png"
         ],
-        "reason": "2026-12-14 业务与布局续验。三档分别滚到主表单及适用的「新增联系人、编辑资料」操作末段。按钮中心命中且完整显示，滚动区和固定底栏未挡住已测操作。未提交草稿。"
+        "reason": "2026-12-17 UIQA524 三档复验。1280 宽的电话、390 宽的地址均重新定位。三档滚至表单末端，输入框与底栏最小间距分别为 36.3 / 12.7 / 12.1 px。",
+        "defect_id": "Q1207-105",
+        "defect_retest": {
+          "date": "2026-12-17",
+          "bundle": "index-D5rDLm6b.js",
+          "result": "通过",
+          "evidence": "../../UIQA-20261217/round-524/复验/复验报告.md"
+        }
       },
       {
         "id": "D07",
@@ -3226,15 +3372,34 @@
           "../../UIQA-20261215/continuation-500/复验/screenshots/masterdata-partners-keypath-1280-tab.png",
           "../../UIQA-20261215/continuation-500/复验/screenshots/masterdata-partners-keypath-1280-escape.png",
           "../../UIQA-20261215/continuation-500/复验/screenshots/masterdata-partners-keypath-390-tab.png",
-          "../../UIQA-20261215/continuation-500/复验/screenshots/masterdata-partners-keypath-390-escape.png"
+          "../../UIQA-20261215/continuation-500/复验/screenshots/masterdata-partners-keypath-390-escape.png",
+          "../../UIQA-20261217/round-524/逐项执行台账.md",
+          "../../UIQA-20261217/round-524/screenshots/masterdata-partners-tabtop-1-1280.png",
+          "../../UIQA-20261217/round-524/screenshots/masterdata-partners-obscured-1-1280.png",
+          "../../UIQA-20261217/round-524/screenshots/masterdata-partners-tabtop-2-1280.png",
+          "../../UIQA-20261217/round-524/screenshots/masterdata-partners-obscured-2-1280.png",
+          "../../UIQA-20261217/round-524/screenshots/masterdata-partners-tabtop-1-390.png",
+          "../../UIQA-20261217/round-524/screenshots/masterdata-partners-obscured-1-390.png",
+          "../../UIQA-20261217/round-524/screenshots/masterdata-partners-tabtop-2-390.png",
+          "../../UIQA-20261217/round-524/screenshots/masterdata-partners-obscured-2-390.png",
+          "../../UIQA-20261217/round-524/复验/复验报告.md",
+          "../../UIQA-20261217/round-524/复验/screenshots/full-masterdata-partners-bottom-1-1440.png",
+          "../../UIQA-20261217/round-524/复验/screenshots/full-masterdata-partners-tab-1-11-1280.png",
+          "../../UIQA-20261217/round-524/复验/screenshots/full-masterdata-partners-tab-1-7-390.png"
         ],
-        "reason": "2026-12-15 三档失败点复验。Enter 打开列视图菜单，Tab 进入菜单项，Escape 收起后焦点回到可操作的原按钮。",
-        "defect_id": "Q1207-69",
-        "defect_retest": {
+        "reason": "2026-12-17 UIQA524 三档复验。1280 宽的电话、390 宽的地址均重新定位。逐次 Tab、反向移动并用 Escape 退出，焦点可见，原入口可命中。",
+        "defect_id": "Q1207-105",
+        "prior_defect_retest": {
           "date": "2026-12-15",
           "bundle": "index-BarneG1y.js",
           "result": "通过",
           "evidence": "../../UIQA-20261215/continuation-500/复验/复验报告.md"
+        },
+        "defect_retest": {
+          "date": "2026-12-17",
+          "bundle": "index-D5rDLm6b.js",
+          "result": "通过",
+          "evidence": "../../UIQA-20261217/round-524/复验/复验报告.md"
         }
       },
       {
@@ -3710,9 +3875,29 @@
           "../../UIQA-20261214/business-layout-500/逐项执行台账.md",
           "../../UIQA-20261214/business-layout-500/screenshots/masterdata-document-parties-list-1440.png",
           "../../UIQA-20261214/business-layout-500/screenshots/masterdata-document-parties-list-1280.png",
-          "../../UIQA-20261214/business-layout-500/screenshots/masterdata-document-parties-list-390.png"
+          "../../UIQA-20261214/business-layout-500/screenshots/masterdata-document-parties-list-390.png",
+          "../../UIQA-20261217/round-524/逐项执行台账.md",
+          "../../UIQA-20261217/round-524/screenshots/masterdata-document-parties-tabtop-1-1280.png",
+          "../../UIQA-20261217/round-524/screenshots/masterdata-document-parties-obscured-1-1280.png",
+          "../../UIQA-20261217/round-524/screenshots/masterdata-document-parties-tabtop-2-1280.png",
+          "../../UIQA-20261217/round-524/screenshots/masterdata-document-parties-obscured-2-1280.png",
+          "../../UIQA-20261217/round-524/screenshots/masterdata-document-parties-tabtop-1-390.png",
+          "../../UIQA-20261217/round-524/screenshots/masterdata-document-parties-obscured-1-390.png",
+          "../../UIQA-20261217/round-524/screenshots/masterdata-document-parties-tabtop-2-390.png",
+          "../../UIQA-20261217/round-524/screenshots/masterdata-document-parties-obscured-2-390.png",
+          "../../UIQA-20261217/round-524/复验/复验报告.md",
+          "../../UIQA-20261217/round-524/复验/screenshots/full-masterdata-document-parties-bottom-1-1440.png",
+          "../../UIQA-20261217/round-524/复验/screenshots/full-masterdata-document-parties-tab-1-10-1280.png",
+          "../../UIQA-20261217/round-524/复验/screenshots/full-masterdata-document-parties-tab-1-11-390.png"
         ],
-        "reason": "2026-12-14 业务与布局续验。三档分别滚到主表单及适用的「编辑资料」操作末段。按钮中心命中且完整显示，滚动区和固定底栏未挡住已测操作。未提交草稿。"
+        "reason": "2026-12-17 UIQA524 三档复验。1280 宽的银行名称、390 宽的SWIFT均重新定位。三档滚至表单末端，输入框与底栏最小间距分别为 12.4 / 12.6 / 12.4 px。",
+        "defect_id": "Q1207-105",
+        "defect_retest": {
+          "date": "2026-12-17",
+          "bundle": "index-D5rDLm6b.js",
+          "result": "通过",
+          "evidence": "../../UIQA-20261217/round-524/复验/复验报告.md"
+        }
       },
       {
         "id": "D07",
@@ -4016,9 +4201,29 @@
           "../../UIQA-20261214/interaction-500/逐项执行台账.md",
           "../../UIQA-20261214/interaction-500/screenshots/masterdata-document-parties-focus-retest-1440.png",
           "../../UIQA-20261214/interaction-500/screenshots/masterdata-document-parties-focus-retest-1280.png",
-          "../../UIQA-20261214/interaction-500/screenshots/masterdata-document-parties-focus-retest-390.png"
+          "../../UIQA-20261214/interaction-500/screenshots/masterdata-document-parties-focus-retest-390.png",
+          "../../UIQA-20261217/round-524/逐项执行台账.md",
+          "../../UIQA-20261217/round-524/screenshots/masterdata-document-parties-tabtop-1-1280.png",
+          "../../UIQA-20261217/round-524/screenshots/masterdata-document-parties-obscured-1-1280.png",
+          "../../UIQA-20261217/round-524/screenshots/masterdata-document-parties-tabtop-2-1280.png",
+          "../../UIQA-20261217/round-524/screenshots/masterdata-document-parties-obscured-2-1280.png",
+          "../../UIQA-20261217/round-524/screenshots/masterdata-document-parties-tabtop-1-390.png",
+          "../../UIQA-20261217/round-524/screenshots/masterdata-document-parties-obscured-1-390.png",
+          "../../UIQA-20261217/round-524/screenshots/masterdata-document-parties-tabtop-2-390.png",
+          "../../UIQA-20261217/round-524/screenshots/masterdata-document-parties-obscured-2-390.png",
+          "../../UIQA-20261217/round-524/复验/复验报告.md",
+          "../../UIQA-20261217/round-524/复验/screenshots/full-masterdata-document-parties-bottom-1-1440.png",
+          "../../UIQA-20261217/round-524/复验/screenshots/full-masterdata-document-parties-tab-1-10-1280.png",
+          "../../UIQA-20261217/round-524/复验/screenshots/full-masterdata-document-parties-tab-1-11-390.png"
         ],
-        "reason": "2026-12-14 交互续验。三档实按 Tab 与 Shift+Tab 对照焦点顺序，核对聚焦样式。Enter 打开代表性下拉、Escape 关闭并保留焦点。现有主表单同时复查表单内按键与退出后的焦点。"
+        "reason": "2026-12-17 UIQA524 三档复验。1280 宽的银行名称、390 宽的SWIFT均重新定位。逐次 Tab、反向移动并用 Escape 退出，焦点可见，原入口可命中。",
+        "defect_id": "Q1207-105",
+        "defect_retest": {
+          "date": "2026-12-17",
+          "bundle": "index-D5rDLm6b.js",
+          "result": "通过",
+          "evidence": "../../UIQA-20261217/round-524/复验/复验报告.md"
+        }
       },
       {
         "id": "G04",
@@ -4545,9 +4750,25 @@
           "../../UIQA-20261214/workflow-500/screenshots/sales-contracts-create-1280.png",
           "../../UIQA-20261214/workflow-500/screenshots/sales-contracts-create-390.png",
           "../../UIQA-20261214/workflow-500/screenshots/sales-contracts-form-reopen-1440.png",
-          "../../UIQA-20261214/workflow-500/screenshots/sales-contracts-form-reopen-1280.png"
+          "../../UIQA-20261214/workflow-500/screenshots/sales-contracts-form-reopen-1280.png",
+          "../../UIQA-20261217/round-524/逐项执行台账.md",
+          "../../UIQA-20261217/round-524/screenshots/sales-contracts-tabtop-1-390.png",
+          "../../UIQA-20261217/round-524/screenshots/sales-contracts-obscured-1-390.png",
+          "../../UIQA-20261217/round-524/screenshots/sales-contracts-tabtop-2-390.png",
+          "../../UIQA-20261217/round-524/screenshots/sales-contracts-obscured-2-390.png",
+          "../../UIQA-20261217/round-524/复验/复验报告.md",
+          "../../UIQA-20261217/round-524/复验/screenshots/full-sales-contracts-bottom-1-1440.png",
+          "../../UIQA-20261217/round-524/复验/screenshots/full-sales-contracts-bottom-1-1280.png",
+          "../../UIQA-20261217/round-524/复验/screenshots/full-sales-contracts-tab-1-10-390.png"
         ],
-        "reason": "2026-12-14 交互及业务续验。三档实际滚至可滚动的表单区末端，最后一个操作按钮全部位于视口内且中心命中，底栏无覆盖。"
+        "reason": "2026-12-17 UIQA524 三档复验。390 宽的付款条款均重新定位。三档滚至表单末端，输入框与底栏最小间距分别为 239.6 / 200.5 / 12.8 px。",
+        "defect_id": "Q1207-105",
+        "defect_retest": {
+          "date": "2026-12-17",
+          "bundle": "index-D5rDLm6b.js",
+          "result": "通过",
+          "evidence": "../../UIQA-20261217/round-524/复验/复验报告.md"
+        }
       },
       {
         "id": "D07",
@@ -4903,9 +5124,25 @@
           "../../UIQA-20261214/interaction-500/逐项执行台账.md",
           "../../UIQA-20261214/interaction-500/screenshots/sales-contracts-focus-retest-1440.png",
           "../../UIQA-20261214/interaction-500/screenshots/sales-contracts-focus-retest-1280.png",
-          "../../UIQA-20261214/interaction-500/screenshots/sales-contracts-focus-retest-390.png"
+          "../../UIQA-20261214/interaction-500/screenshots/sales-contracts-focus-retest-390.png",
+          "../../UIQA-20261217/round-524/逐项执行台账.md",
+          "../../UIQA-20261217/round-524/screenshots/sales-contracts-tabtop-1-390.png",
+          "../../UIQA-20261217/round-524/screenshots/sales-contracts-obscured-1-390.png",
+          "../../UIQA-20261217/round-524/screenshots/sales-contracts-tabtop-2-390.png",
+          "../../UIQA-20261217/round-524/screenshots/sales-contracts-obscured-2-390.png",
+          "../../UIQA-20261217/round-524/复验/复验报告.md",
+          "../../UIQA-20261217/round-524/复验/screenshots/full-sales-contracts-bottom-1-1440.png",
+          "../../UIQA-20261217/round-524/复验/screenshots/full-sales-contracts-bottom-1-1280.png",
+          "../../UIQA-20261217/round-524/复验/screenshots/full-sales-contracts-tab-1-10-390.png"
         ],
-        "reason": "2026-12-14 交互续验。三档实按 Tab 与 Shift+Tab 对照焦点顺序，核对聚焦样式。Enter 打开代表性下拉、Escape 关闭并保留焦点。现有主表单同时复查表单内按键与退出后的焦点。"
+        "reason": "2026-12-17 UIQA524 三档复验。390 宽的付款条款均重新定位。逐次 Tab、反向移动并用 Escape 退出，焦点可见，原入口可命中。",
+        "defect_id": "Q1207-105",
+        "defect_retest": {
+          "date": "2026-12-17",
+          "bundle": "index-D5rDLm6b.js",
+          "result": "通过",
+          "evidence": "../../UIQA-20261217/round-524/复验/复验报告.md"
+        }
       },
       {
         "id": "G04",
@@ -7576,9 +7813,26 @@
         "id": "D10",
         "action": "点击取消、关闭、Escape并观察焦点",
         "expected": "行为符合设计；退出后焦点合理返回；没有留下遮罩、锁滚动或无法操作的页面",
-        "result": "未测",
-        "evidence": [],
-        "reason": "已有部分场景采证，但本规范项的适用控件/状态尚未全部核验；待补测及逐项审定"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261217/round-524/逐项执行台账.md",
+          "../../UIQA-20261217/round-524/screenshots/sales-shipments-draft-new-1440.png",
+          "../../UIQA-20261217/round-524/screenshots/sales-shipments-filled-state-1440.png",
+          "../../UIQA-20261217/round-524/screenshots/sales-shipments-lower-1440.png",
+          "../../UIQA-20261217/round-524/screenshots/sales-shipments-after-exit-1440.png",
+          "../../UIQA-20261217/round-524/screenshots/sales-shipments-opened-again-1440.png",
+          "../../UIQA-20261217/round-524/screenshots/sales-shipments-draft-new-1280.png",
+          "../../UIQA-20261217/round-524/screenshots/sales-shipments-filled-state-1280.png",
+          "../../UIQA-20261217/round-524/screenshots/sales-shipments-lower-1280.png",
+          "../../UIQA-20261217/round-524/screenshots/sales-shipments-after-exit-1280.png",
+          "../../UIQA-20261217/round-524/screenshots/sales-shipments-opened-again-1280.png",
+          "../../UIQA-20261217/round-524/screenshots/sales-shipments-draft-new-390.png",
+          "../../UIQA-20261217/round-524/screenshots/sales-shipments-filled-state-390.png",
+          "../../UIQA-20261217/round-524/screenshots/sales-shipments-lower-390.png",
+          "../../UIQA-20261217/round-524/screenshots/sales-shipments-after-exit-390.png",
+          "../../UIQA-20261217/round-524/screenshots/sales-shipments-opened-again-390.png"
+        ],
+        "reason": "2026-12-17 UIQA524。从主入口打开并按业务单号选择关联记录，三档分别经取消、右上关闭和 Escape 退出。重开时检查焦点命中、可再次操作和遮罩回收。"
       },
       {
         "id": "E01",
