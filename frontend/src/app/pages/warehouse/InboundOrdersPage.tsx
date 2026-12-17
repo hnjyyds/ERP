@@ -1,4 +1,4 @@
-import { Alert } from 'antd'
+import { Alert, Button } from 'antd'
 
 import type { CurrentUser } from '@/api'
 import { Metric } from '@/shared/ui'
@@ -19,14 +19,11 @@ type InboundOrdersPageProps = RoutedDetailPageProps & {
 }
 
 export function InboundOrdersPage({ currentUser, detailId, onNavigate }: InboundOrdersPageProps) {
-  const inventory = useInboundInventory()
+  const inventory = useInboundInventory(detailId)
   const list = useInboundOrdersList({
     detailId,
     onNavigate,
-    inventorySearch: inventory.inventorySearch,
-    setInventorySearch: inventory.setInventorySearch,
-    setInventorySummary: inventory.setInventorySummary,
-    loadInventorySnapshotForOrder: inventory.loadInventorySnapshotForOrder,
+    refreshAfterOrderChange: inventory.refreshAfterOrderChange,
   })
   const workflow = useInboundOrderWorkflow({
     currentUser,
@@ -41,8 +38,7 @@ export function InboundOrdersPage({ currentUser, detailId, onNavigate }: Inbound
   const draftCount = list.statusSummary.draft_count
   const submittedCount = list.statusSummary.submitted_count
   const approvedCount = list.statusSummary.approved_count
-  const availableQuantity = Number(inventory.inventorySummary.available_quantity || 0)
-  const pendingQuantity = Number(inventory.inventorySummary.pending_inspection_quantity || 0)
+  const summary = inventory.inventorySummary
 
   return (
     <section className="inbound-order-page">
@@ -57,15 +53,28 @@ export function InboundOrdersPage({ currentUser, detailId, onNavigate }: Inbound
         <Metric label={t('warehouse.inboundOrder.metric.approvedCount')} value={approvedCount} />
         <Metric
           label={t('warehouse.inboundOrder.metric.availableQuantity')}
-          value={availableQuantity.toFixed(2)}
+          value={summary ? Number(summary.available_quantity).toFixed(2) : '—'}
         />
         <Metric
           label={t('warehouse.inboundOrder.metric.pendingQuantity')}
-          value={pendingQuantity.toFixed(2)}
+          value={summary ? Number(summary.pending_inspection_quantity).toFixed(2) : '—'}
         />
       </div>
 
-      <p className="field-hint">{t('warehouse.common.inventoryScope')}</p>
+      <p className="field-hint">
+        {inventory.failed && summary
+          ? t('warehouse.inboundOrder.message.staleInventory')
+          : t('warehouse.common.inventoryScope')}
+      </p>
+
+      {!detailId && inventory.failed && (
+        <Alert
+          type="error"
+          showIcon
+          title={t('warehouse.inboundOrder.message.inventoryLoadFailed')}
+          action={<Button onClick={inventory.retry}>{t('common.empty.retry')}</Button>}
+        />
+      )}
 
       {workflow.message ? (
         <Alert className="workspace-alert" title={workflow.message} type="success" showIcon />
@@ -87,9 +96,7 @@ export function InboundOrdersPage({ currentUser, detailId, onNavigate }: Inbound
           <InboundOrderDetailPanel
             order={list.selectedOrder}
             inventory={inventory}
-            onRefreshInventory={(event) =>
-              inventory.refreshInventorySnapshot(event, list.selectedOrder)
-            }
+            onRefreshInventory={inventory.refreshInventorySnapshot}
             onBack={() => onNavigate(`${warehouseInboundOrderPath}${list.urlQuery.search}`)}
             onOpenCancel={workflow.openCancelModal}
           />

@@ -311,11 +311,7 @@ export function StocktakesPage({ currentUser }: Props) {
       resetPage()
       await load()
     } catch (caught) {
-      setCreateError(
-        caught instanceof Error
-          ? caught.message
-          : t('warehouse.stocktake.create.failed'),
-      )
+      setCreateError(resolveErrorMessage(caught, t('warehouse.stocktake.create.failed')))
     } finally {
       setCreating(false)
     }
@@ -337,11 +333,7 @@ export function StocktakesPage({ currentUser }: Props) {
       setDetail(updated)
       await load()
     } catch (caught) {
-      setSubmitError(
-        caught instanceof Error
-          ? caught.message
-          : t('warehouse.stocktake.submit.failed'),
-      )
+      setSubmitError(resolveErrorMessage(caught, t('warehouse.stocktake.submit.failed')))
     } finally {
       setSubmitting(false)
     }
@@ -496,6 +488,20 @@ export function StocktakesPage({ currentUser }: Props) {
         centered
         className="stocktake-create-modal"
         confirmLoading={creating}
+        footer={(buttons) => (
+          <div className="stocktake-create-footer">
+            {createError && (
+              <Alert
+                className="stocktake-create-error"
+                title={t('warehouse.stocktake.create.failed')}
+                description={createError === t('warehouse.stocktake.create.failed') ? undefined : createError}
+                showIcon
+                type="error"
+              />
+            )}
+            <div className="stocktake-create-buttons">{buttons}</div>
+          </div>
+        )}
         okText={t('warehouse.stocktake.action.confirmCreate')}
         onCancel={() => {
           setCreateOpen(false)
@@ -689,7 +695,6 @@ export function StocktakesPage({ currentUser }: Props) {
             {t('warehouse.stocktake.action.addLine')}
           </Button>
         </div>
-        {createError ? <Alert message={createError} showIcon type="error" /> : null}
       </Modal>
 
       <Modal
@@ -799,7 +804,7 @@ export function StocktakesPage({ currentUser }: Props) {
           requiredPermission="warehouse:stocktake:approve"
           value={reviewerId}
         />
-        {submitError ? <Alert message={submitError} showIcon type="error" /> : null}
+        {submitError ? <Alert title={submitError} showIcon type="error" /> : null}
       </Modal>
 
       <Modal

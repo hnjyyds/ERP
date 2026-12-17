@@ -1,5 +1,5 @@
 import type { FormEvent } from 'react'
-import { Button, Input } from 'antd'
+import { Alert, Button, Input } from 'antd'
 import { ArrowLeft, LayoutDashboard, Search, Warehouse } from 'lucide-react'
 
 import { PanelTitle } from '@/shared/ui'
@@ -138,10 +138,20 @@ export function InboundOrderDetailPanel({
                 onChange={(event) => inventory.setInventorySearch(event.target.value)}
               />
             </label>
-            <Button htmlType="submit" icon={<Search size={16} />}>
+            <Button htmlType="submit" loading={inventory.loading} icon={<Search size={16} />}>
               {t('warehouse.inboundOrder.action.searchInventory')}
             </Button>
           </form>
+
+          {inventory.failed && (
+            <Alert
+              type="error"
+              showIcon
+              title={t('warehouse.inboundOrder.message.inventoryLoadFailed')}
+              description={inventory.inventorySummary ? t('warehouse.inboundOrder.message.staleInventory') : undefined}
+              action={<Button onClick={inventory.retry}>{t('common.empty.retry')}</Button>}
+            />
+          )}
 
           <div className="accessory-heading">
             <strong>{t('warehouse.inboundOrder.detail.balancesTitle')}</strong>
@@ -172,7 +182,7 @@ export function InboundOrderDetailPanel({
                   <td>{trimDecimal(balance.locked_quantity)} {balance.unit}</td>
                 </tr>
               ))}
-              {inventory.inventoryBalances.length === 0 ? (
+              {inventory.inventorySummary && inventory.inventoryBalances.length === 0 ? (
                 <tr>
                   <td className="empty-cell" colSpan={5}>
                     {t('warehouse.inboundOrder.detail.noBalances')}
@@ -212,7 +222,7 @@ export function InboundOrderDetailPanel({
                   <td>{ledger.source_code}</td>
                 </tr>
               ))}
-              {inventory.inventoryLedgers.length === 0 ? (
+              {inventory.inventorySummary && inventory.inventoryLedgers.length === 0 ? (
                 <tr>
                   <td className="empty-cell" colSpan={5}>
                     {t('warehouse.inboundOrder.detail.noLedgers')}

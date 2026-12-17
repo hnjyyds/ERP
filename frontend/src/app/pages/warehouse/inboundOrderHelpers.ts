@@ -65,13 +65,6 @@ export const emptyInboundOrderStatusSummary = {
   approved_count: 0,
 }
 
-export function initialInventorySummary() {
-  return {
-    available_quantity: '0',
-    pending_inspection_quantity: '0',
-  }
-}
-
 export function initialInboundOrderForm(): InboundOrderFormState {
   return {
     plan_id: '',

@@ -86,6 +86,8 @@ import {
   listInboundOrders,
   listInboundPlans,
   listInventoryBalances,
+  listInventoryLedgers,
+  type InventoryBalanceList,
   listPurchaseContracts,
   submitInboundOrder,
   type CurrentUser,
@@ -185,6 +187,83 @@ describe('InboundOrdersPage', () => {
         }),
       )
     })
+  })
+
+  const balances = (available: string, pending: string): InventoryBalanceList => {
+    const summary = { available_quantity: available, pending_inspection_quantity: pending }
+    const items = Number(available) + Number(pending) > 0 ? [{
+      ...summary, id: 'bl-1', warehouse_id: 'wh', warehouse_name: '测试仓库',
+      location_id: 'loc', location_name: '货架', product_id: 'product',
+      product_code: 'P-1', product_name: '测试商品', locked_quantity: '0', unit: 'pcs',
+    }] : []
+    return { summary, items, total: items.length }
+  }
+
+  it('库存行、可用及待检数同一响应更新，查无结果为零，清空查全部', async () => {
+    vi.mocked(listInventoryBalances)
+      .mockResolvedValueOnce(balances('59', '8'))
+      .mockResolvedValueOnce(balances('0', '0'))
+      .mockResolvedValueOnce(balances('59', '8'))
+    render(<InboundOrdersPage currentUser={currentUser} detailId="inbound-order-1" onNavigate={onNavigate} />)
+    const strip = within(screen.getByLabelText('货物入库概览'))
+    expect(await strip.findByText('59.00')).toBeVisible()
+    expect(strip.getByText('8.00')).toBeVisible()
+    const input = await screen.findByLabelText('库存搜索')
+    fireEvent.change(input, { target: { value: '  missing  ' } })
+    await userEvent.click(screen.getByRole('button', { name: '查库存' }))
+    expect(await screen.findByText('暂无库存余额')).toBeVisible()
+    expect(strip.getAllByText('0.00')).toHaveLength(2)
+    expect(vi.mocked(listInventoryBalances)).toHaveBeenLastCalledWith({ q: 'missing' })
+    expect(listInventoryLedgers).toHaveBeenLastCalledWith({ q: 'missing', source_id: 'inbound-order-1' })
+    await userEvent.clear(input)
+    await userEvent.click(screen.getByRole('button', { name: '查库存' }))
+    expect(await strip.findByText('59.00')).toBeVisible()
+    expect(strip.getByText('8.00')).toBeVisible()
+    expect(screen.getByText('59 pcs')).toBeVisible()
+    expect(listInventoryBalances).toHaveBeenLastCalledWith({ q: undefined })
+    expect(listInventoryBalances).toHaveBeenCalledTimes(3)
+  })
+
+  it('流水查询失败时不发布半次库存结果，按原关键词重试', async () => {
+    vi.mocked(listInventoryBalances)
+      .mockResolvedValueOnce(balances('59', '0'))
+      .mockResolvedValueOnce(balances('0', '0'))
+      .mockResolvedValueOnce(balances('0', '0'))
+    vi.mocked(listInventoryLedgers)
+      .mockResolvedValueOnce({ items: [], total: 0 })
+      .mockRejectedValueOnce(new TypeError('Failed to fetch'))
+    render(<InboundOrdersPage currentUser={currentUser} detailId="inbound-order-1" onNavigate={onNavigate} />)
+    expect(await screen.findByText('59 pcs')).toBeVisible()
+    fireEvent.change(screen.getByLabelText('库存搜索'), { target: { value: 'no-stock' } })
+    await userEvent.click(screen.getByRole('button', { name: '查库存' }))
+    expect(await screen.findByText('库存快照加载失败')).toBeVisible()
+    expect(screen.getByText('59.00')).toBeVisible()
+    expect(screen.getByText('59 pcs')).toBeVisible()
+    await userEvent.click(screen.getByRole('button', { name: /重\s*试/ }))
+    expect(await screen.findByText('暂无库存余额')).toBeVisible()
+    expect(listInventoryBalances).toHaveBeenLastCalledWith({ q: 'no-stock' })
+    expect(screen.queryByText('59.00')).toBeNull()
+    expect(screen.queryByText('库存快照加载失败')).toBeNull()
+  })
+
+  it('连续查询时慢响应不会覆盖新库存', async () => {
+    let finish!: (data: InventoryBalanceList) => void
+    vi.mocked(listInventoryBalances)
+      .mockResolvedValueOnce(balances('59', '0'))
+      .mockImplementationOnce(() => new Promise((resolve) => { finish = resolve }))
+      .mockResolvedValueOnce(balances('6', '4'))
+    render(<InboundOrdersPage currentUser={currentUser} detailId="inbound-order-1" onNavigate={onNavigate} />)
+    await screen.findByText('59 pcs')
+    const input = screen.getByLabelText('库存搜索')
+    for (const term of ['slow', 'latest']) {
+      fireEvent.change(input, { target: { value: term } })
+      fireEvent.submit(input.closest('form')!)
+    }
+    expect(await screen.findByText('6 pcs')).toBeVisible()
+    await act(async () => finish(balances('0', '0')))
+    expect(screen.getByText('6.00')).toBeVisible()
+    expect(screen.getByText('4.00')).toBeVisible()
+    expect(screen.getByText('6 pcs')).toBeVisible()
   })
 
   it('单据关键词只筛选列表，不改变库存统计和详情库存查询', async () => {

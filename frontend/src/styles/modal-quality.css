@@ -607,6 +607,29 @@
   overflow-y: auto;
 }
 
+.stocktake-create-footer {
+  display: grid;
+  gap: 12px;
+  width: 100%;
+  min-width: 0;
+}
+
+.stocktake-create-footer .stocktake-create-error {
+  padding: 10px 12px;
+  text-align: start;
+  overflow-wrap: anywhere;
+}
+
+.stocktake-create-buttons {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+.stocktake-create-buttons .ant-btn + .ant-btn {
+  margin-inline-start: 0;
+}
+
 .quality-task-modal .ant-modal-footer {
   margin-top: 0;
   border-top: 1px solid var(--erp-border-soft);

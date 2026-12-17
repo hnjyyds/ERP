@@ -1,4 +1,5 @@
 import { act, fireEvent, render, screen, waitFor, within } from '@testing-library/react'
+import { ConfigProvider } from 'antd'
 import userEvent from '@testing-library/user-event'
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
 import * as api from '@/api'
@@ -53,6 +54,41 @@ describe('StocktakesPage empty state', () => {
     await waitFor(() => expect(create).toHaveBeenCalledWith(expect.objectContaining({
       warehouse_id: 'wh-real', warehouse_name: '业务仓库', location_id: 'loc-real', location_name: '业务库位',
     })))
+  })
+
+  it('离线创建在页脚显示中文错误，保持草稿与重试参数', async () => {
+    vi.spyOn(api, 'listStocktakes').mockResolvedValue({ items: [], total: 0 })
+    vi.spyOn(api, 'listInventoryBalances').mockResolvedValue({ items: [], total: 0 } as never)
+    const create = vi.spyOn(api, 'createStocktake')
+      .mockRejectedValueOnce(new TypeError('Failed to fetch'))
+      .mockResolvedValueOnce(order)
+    const user = userEvent.setup()
+    render(
+      <ConfigProvider theme={{ token: { motion: false } }}>
+        <StocktakesPage currentUser={currentUser} />
+      </ConfigProvider>,
+    )
+    await user.click(screen.getByRole('button', { name: '新建盘点单' }))
+    const dialog = await screen.findByRole('dialog')
+    const form = within(dialog)
+    await user.click(form.getByRole('combobox', { name: '仓库' }))
+    await user.click(await screen.findByText('公司仓库', { selector: '.remote-select-option-title' }))
+    await user.click(form.getByRole('checkbox', { name: '手动填写新库位' }))
+    fireEvent.change(form.getByLabelText('库位'), { target: { value: 'A01' } })
+    fireEvent.change(form.getByLabelText('盘点人'), { target: { value: 'UIQA-TEST' } })
+    fireEvent.change(form.getByRole('textbox', { name: '商品' }), { target: { value: '测试商品' } })
+    fireEvent.change(form.getByRole('spinbutton', { name: '实盘数' }), { target: { value: '0' } })
+    await user.click(form.getByRole('button', { name: /创\s*建/ }))
+    const feedback = await form.findByText('网络连接异常，请检查网络后重试')
+    expect(feedback.closest('.ant-modal-footer')).toBeTruthy()
+    expect(form.getByText('盘点单创建失败')).toBeVisible()
+    expect(form.queryByText('Failed to fetch')).toBeNull()
+    expect(form.getByLabelText('盘点人')).toHaveValue('UIQA-TEST')
+    expect(form.getByRole('textbox', { name: '商品' })).toHaveValue('测试商品')
+    await user.click(form.getByRole('button', { name: /创\s*建/ }))
+    await waitFor(() => expect(create).toHaveBeenCalledTimes(2))
+    expect(create.mock.calls[1]).toEqual(create.mock.calls[0])
+    await waitFor(() => expect(screen.queryByRole('dialog')).toBeNull())
   })
 
   it('手动新库位保留原有流程，切换回已有库位时不残留手动值', async () => {

@@ -4,7 +4,6 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import {
   listInboundOrders,
   listInboundPlans,
-  listInventoryBalances,
   listPurchaseContracts,
   type InboundOrder,
   type InboundPlan,
@@ -28,17 +27,7 @@ type Filters = {
 type Params = {
   detailId: string | null
   onNavigate: (path: string) => void
-  inventorySearch: string
-  setInventorySearch: (value: string) => void
-  setInventorySummary: (summary: {
-    available_quantity: string
-    pending_inspection_quantity: string
-  }) => void
-  loadInventorySnapshotForOrder: (
-    order: InboundOrder | null,
-    inventoryQuery?: string,
-    fallbackSearch?: string,
-  ) => Promise<void>
+  refreshAfterOrderChange: (query?: string) => Promise<void>
 }
 
 function filtersFromParams(params: URLSearchParams): Filters {
@@ -54,10 +43,7 @@ function filtersFromParams(params: URLSearchParams): Filters {
 export function useInboundOrdersList({
   detailId,
   onNavigate,
-  inventorySearch,
-  setInventorySearch,
-  setInventorySummary,
-  loadInventorySnapshotForOrder,
+  refreshAfterOrderChange,
 }: Params) {
   const urlQuery = useUrlQuery()
   const appliedUrlSearchRef = useRef(urlQuery.search)
@@ -176,12 +162,10 @@ export function useInboundOrdersList({
     const resolvedContract = queryOverride?.contract ?? contractFilter
     const resolvedPage = queryOverride?.page ?? page
     const resolvedPageSize = queryOverride?.pageSize ?? pageSize
-    // 库存统计只服务库存搜索或全库，不复用单据列表关键词。
-    const summaryInventoryQuery = inventorySearch.trim() || undefined
     setLoading(true)
     setLoadError(false)
     try {
-      const [orderResult, planOptions, balanceSummary] = await Promise.all([
+      const [orderResult, planOptions] = await Promise.all([
         listInboundOrders({
           q: preferredOrder?.code ?? (resolvedQuery.trim() || undefined),
           status: resolvedStatus || undefined,
@@ -195,11 +179,9 @@ export function useInboundOrdersList({
           throw caught
         }),
         loadInboundOrderPlanOptions(),
-        listInventoryBalances({ q: summaryInventoryQuery, limit: 1 }),
       ])
       setTotal(orderResult.total)
       setStatusSummary(orderResult.summary)
-      setInventorySummary(balanceSummary.summary)
       const nextOrders = preferredOrder
         ? [preferredOrder, ...orderResult.items.filter((item) => item.id !== preferredOrder.id)]
         : orderResult.items
@@ -208,11 +190,10 @@ export function useInboundOrdersList({
         (nextOrders.some((item) => item.id === selectedOrderId) ? selectedOrderId : null) ??
         nextOrders[0]?.id ??
         null
-      const nextOrder = nextOrders.find((item) => item.id === nextSelectedId) ?? null
       setOrders(nextOrders)
       setInboundPlans(planOptions)
       setSelectedOrderId(nextSelectedId)
-      await loadInventorySnapshotForOrder(nextOrder, inventoryQuery)
+      if (preferredOrder) await refreshAfterOrderChange(inventoryQuery)
     } catch (caught) {
       showError(caught, t('warehouse.inboundOrder.list.loadFailed'))
     } finally {
@@ -330,7 +311,6 @@ export function useInboundOrdersList({
     setSearch(nextFilters.q)
     setStatusFilter(nextFilters.status)
     setContractFilter(nextFilters.contract)
-    setInventorySearch(inventoryQuery)
     setPage(1)
     appliedUrlSearchRef.current = writeFiltersToUrl(nextFilters)
     upsertInboundOrder(order)
@@ -346,7 +326,6 @@ export function useInboundOrdersList({
 
   async function applyApprovedOrder(order: InboundOrder, inventoryQuery: string) {
     setStatusFilter('approved')
-    setInventorySearch(inventoryQuery)
     setPage(1)
     appliedUrlSearchRef.current = urlQuery.update({ status: 'approved', page: null })
     upsertInboundOrder(order)

@@ -56,7 +56,7 @@ describe('McpSettingsPage', () => {
     render(<McpSettingsPage />)
 
     await waitFor(() => expect(api.getMcpSettings).toHaveBeenCalledTimes(1))
-    expect(screen.getByText('MCP 服务未启用')).toBeTruthy()
+    expect(await screen.findByText('MCP 服务未启用')).toBeTruthy()
     expect(screen.queryByText('连接与鉴权')).toBeNull()
   })
 
@@ -77,7 +77,7 @@ describe('McpSettingsPage', () => {
     render(<McpSettingsPage />)
     await waitFor(() => expect(api.getMcpSettings).toHaveBeenCalledTimes(1))
 
-    fireEvent.click(screen.getByRole('switch', { name: '是否启用 MCP' }))
+    fireEvent.click(await screen.findByRole('switch', { name: '是否启用 MCP' }))
 
     await waitFor(() => expect(api.updateMcpSettings).toHaveBeenCalledWith({ enabled: true }))
     expect(await screen.findByText('连接与鉴权')).toBeTruthy()
@@ -88,7 +88,9 @@ describe('McpSettingsPage', () => {
     fireEvent.click(await screen.findByRole('button', { name: '确认生成' }))
 
     await waitFor(() => expect(api.createMcpCredential).toHaveBeenCalledTimes(1))
-    fireEvent.click(screen.getByRole('button', { name: '复制全部连接信息' }))
+    const copy = screen.getByRole('button', { name: '复制全部连接信息' })
+    await waitFor(() => expect(copy).toBeEnabled())
+    fireEvent.click(copy)
     await waitFor(() => expect(navigator.clipboard.writeText).toHaveBeenCalledTimes(1))
     const copied = vi.mocked(navigator.clipboard.writeText).mock.calls[0][0]
     expect(copied).toContain('mcp-dedicated-token')
