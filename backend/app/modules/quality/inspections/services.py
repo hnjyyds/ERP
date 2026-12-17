@@ -1,4 +1,4 @@
-from datetime import UTC, datetime, time
+from datetime import datetime, time
 
 from app.db.uow import UnitOfWork
 from app.modules.followup.services import FollowupService
@@ -11,6 +11,7 @@ from app.modules.quality.inspections.repositories import (
     QualityInspectionRow,
 )
 from app.modules.quality.inspections.response_builder import QualityInspectionResponseBuilder
+from app.modules.quality.inspections.schedule import QC_ZONE, qc_today
 from app.modules.quality.inspections.schemas import (
     VALID_QUALITY_INSPECTION_RESULTS,
     VALID_QUALITY_INSPECTION_STATUSES,
@@ -274,7 +275,7 @@ class QualityInspectionService:
                 assignee_user_id=resolved_assignee_user_id,
                 inspector_user_id=resolved_inspector_user_id,
                 current_user_id=current_user.id,
-                now=datetime.now(UTC),
+                overdue_before=datetime.combine(qc_today(), time.min, tzinfo=QC_ZONE),
             )
         )
         return QualityInspectionListResponse(

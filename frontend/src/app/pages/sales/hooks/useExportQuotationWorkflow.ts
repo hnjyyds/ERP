@@ -16,7 +16,6 @@ import {
   type ExportQuotation,
   type ExportQuotationContract,
 } from '@/api'
-import { exportQuotationPath } from '@/app/routes'
 import { showError } from '@/shared/errors'
 import { canApproveAssignedRecord, todayInputValue } from '@/app/pages/appHelpers'
 import { t } from '@/app/appI18n'
@@ -44,7 +43,6 @@ type Params = {
   currentUser: CurrentUser
   selectedQuotation: ExportQuotation | null
   customers: Customer[]
-  onNavigate: (path: string) => void
   setSelectedQuotationId: (id: string) => void
   applyCreatedQuotation: (quotation: ExportQuotation) => Promise<void>
   applySavedQuotation: (quotation: ExportQuotation) => Promise<void>
@@ -57,7 +55,6 @@ export function useExportQuotationWorkflow({
   currentUser,
   selectedQuotation,
   customers,
-  onNavigate,
   setSelectedQuotationId,
   applyCreatedQuotation,
   applySavedQuotation,
@@ -120,7 +117,6 @@ export function useExportQuotationWorkflow({
     setSelectedQuotationId(quotation.id)
     setForm(exportQuotationToForm(quotation))
     setFormMode({ kind: 'edit', id: quotation.id })
-    onNavigate(exportQuotationPath)
   }
 
   function openNewQuotationForm() {

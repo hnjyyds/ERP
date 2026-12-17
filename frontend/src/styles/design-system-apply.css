@@ -2093,6 +2093,14 @@ body .finance-page .ant-tag.ant-tag-filled.ant-tag-warning:not(.ant-tag-disabled
   color: #874d00;
 }
 
+body .quality-inspection-page .ant-tag.ant-tag-filled.ant-tag-error:not(.ant-tag-disabled) {
+  color: #a61d24;
+}
+
+body .organization-tabs .ant-tabs-tab.ant-tabs-tab-active .ant-tabs-tab-btn {
+  color: var(--ui-primary-hover);
+}
+
 body .reporting-page .ant-tag.ant-tag-filled.ant-tag-processing:not(.ant-tag-disabled) {
   color: #0958d9;
 }

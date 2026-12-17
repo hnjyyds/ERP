@@ -10,6 +10,7 @@ import {
   type ScheduleEvent,
 } from '@/api'
 import { PanelTitle } from '@/shared/ui'
+import { restoreModalFocus } from '@/shared/ui/restoreModalFocus'
 import { showError } from '@/shared/errors'
 import { t } from '@/app/appI18n'
 import { FieldFeedback, RequiredMark } from '@/shared/ui/FieldFeedback'
@@ -91,6 +92,12 @@ export function DashboardSchedulesPage({
     setSelectedSchedule(null)
   }
 
+  function restoreScheduleFocus() {
+    const trigger = scheduleTrigger.current
+    scheduleTrigger.current = null
+    if (trigger) restoreModalFocus(trigger)
+  }
+
   async function submitScheduleEdit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault()
     if (!editingSchedule) return
@@ -149,6 +156,9 @@ export function DashboardSchedulesPage({
         centered
         footer={null}
         open={Boolean(selectedSchedule)}
+        afterClose={() => {
+          if (!editingSchedule) restoreScheduleFocus()
+        }}
         title={t('dashboard.scheduleDetail')}
         width={560}
         onCancel={() => setSelectedSchedule(null)}
@@ -218,12 +228,7 @@ export function DashboardSchedulesPage({
         centered
         footer={null}
         open={Boolean(editingSchedule)}
-        afterOpenChange={(open) => {
-          if (open) return
-          const trigger = scheduleTrigger.current
-          scheduleTrigger.current = null
-          if (trigger) requestAnimationFrame(() => trigger.focus())
-        }}
+        afterClose={restoreScheduleFocus}
         title={t('dashboard.editSchedule')}
         width={620}
         onCancel={() => setEditingSchedule(null)}

@@ -43,6 +43,7 @@ import {
   initialDashboardScheduleForm,
   initialDashboardTodoForm,
   scheduleFieldErrors,
+  schedulePreview,
   sortTodosByUrgency,
   todoDueState,
   type DashboardAnnouncementFormState,
@@ -145,7 +146,7 @@ export function DashboardPage({
     (todo) => todoDueState(todo.due_at, todo.is_overdue) === 'today',
   ).length
   const previewNotifications = dashboard?.notifications.slice(0, 1) ?? []
-  const previewSchedules = dashboard?.schedule_events.slice(0, 3) ?? []
+  const previewSchedules = schedulePreview(dashboard?.schedule_events ?? [], currentTimeMs)
   const previewAnnouncements = dashboard?.announcements.slice(0, 1) ?? []
   const canPublishAnnouncement = canCreateAnnouncement(currentUser)
   const selectedTodoAssignees = todoForm.assignee_user_ids

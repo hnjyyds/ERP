@@ -157,7 +157,7 @@ async def test_dashboard_includes_only_active_quality_tasks_assigned_to_current_
             "content": "PC-DASHBOARD-ACTIVE / 首期供应商 / 宁波仓验货",
             "source_type": "quality_inspection",
             "source_id": "qc-dashboard-active",
-            "due_at": "2026-08-20T09:30:00",
+            "due_at": "2026-08-20T09:30:00+08:00",
             "status": "pending",
             "assignment_type": "assigned",
         }

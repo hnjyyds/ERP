@@ -196,3 +196,46 @@ def test_worker_settings_expose_two_daily_cron_jobs_without_connecting() -> None
     }
     assert [job.hour for job in WorkerSettings.cron_jobs] == [{9}, {9}]
     assert [job.minute for job in WorkerSettings.cron_jobs] == [{0}, {10}]
+
+
+async def test_qc_rolls_over_at_shanghai_midnight(
+    session_factory: async_sessionmaker[AsyncSession],
+) -> None:
+    from app.modules.quality.inspections.repositories import QualityInspectionRepository
+    from app.modules.quality.inspections.schedule import QC_ZONE, qc_today
+
+    before = datetime(2026, 12, 17, 15, 59, tzinfo=UTC)
+    after = before + timedelta(minutes=1)
+    async with session_factory() as session:
+        session.add_all(
+            [
+                _inspection(code="QC-PENDING", scheduled_at=datetime(2026, 12, 17, 9)),
+                _inspection(code="QC-NEXT", scheduled_at=datetime(2026, 12, 18, 0)),
+                _inspection(
+                    code="QC-DONE", scheduled_at=datetime(2026, 12, 14, 9), status="completed"
+                ),
+            ]
+        )
+        await session.flush()
+        repository = QualityInspectionRepository(session)
+        for now, expected in [(before, 0), (after, 1)]:
+            _, overdue_count, _, _ = await repository.summarize_inspections(
+                q=None,
+                status=None,
+                result=None,
+                supplier_id=None,
+                purchase_contract_id=None,
+                owner_user_ids=None,
+                visible_assignee_user_id=None,
+                assignee_user_id=None,
+                inspector_user_id=None,
+                current_user_id="u-qc",
+                overdue_before=datetime.combine(qc_today(now), time.min, tzinfo=QC_ZONE),
+            )
+            assert overdue_count == expected
+            await scan_quality_inspection_reminders(session, now=now)
+            await session.flush()
+            reminders = await session.scalars(
+                select(Notification).where(Notification.event.like("qc.overdue.%"))
+            )
+            assert len(list(reminders)) == expected

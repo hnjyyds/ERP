@@ -22,7 +22,6 @@ export function ExportQuotationsPage({ currentUser, detailId, onNavigate }: Prop
     currentUser,
     selectedQuotation: list.selectedQuotation,
     customers: list.customers,
-    onNavigate,
     setSelectedQuotationId: list.setSelectedQuotationId,
     applyCreatedQuotation: list.applyCreatedQuotation,
     applySavedQuotation: list.applySavedQuotation,

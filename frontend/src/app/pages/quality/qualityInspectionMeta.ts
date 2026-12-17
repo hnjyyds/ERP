@@ -246,10 +246,25 @@ export function inboundReason(inspection: QualityInspection): string {
   return t('quality.inspection.inbound.waiting')
 }
 
+// QC dates use Shanghai business days, independent of the browser's local zone.
+const qcDay = new Intl.DateTimeFormat('sv-SE', {
+  timeZone: 'Asia/Shanghai', year: 'numeric', month: '2-digit', day: '2-digit',
+})
+
+export function inspectionDueState(inspection: QualityInspection, now = Date.now()) {
+  if (inspection.status === 'completed' || inspection.status === 'cancelled') return 'none'
+  const schedule = inspection.scheduled_at
+  if (!schedule || Number.isNaN(Date.parse(schedule))) return 'none'
+  const today = qcDay.format(now)
+  const due = /[zZ]$|[+-]\d{2}:?\d{2}$/.test(schedule)
+    ? qcDay.format(new Date(schedule))
+    : schedule.slice(0, 10)
+  if (due < today) return 'overdue'
+  return due === today ? 'today' : 'upcoming'
+}
+
 export function isInspectionOverdue(inspection: QualityInspection, now = Date.now()): boolean {
-  if (inspection.status === 'completed' || inspection.status === 'cancelled') return false
-  const scheduledAt = new Date(inspection.scheduled_at).getTime()
-  return !Number.isNaN(scheduledAt) && scheduledAt < now
+  return inspectionDueState(inspection, now) === 'overdue'
 }
 
 export function hasOpenIssue(inspection: QualityInspection): boolean {
@@ -257,7 +272,8 @@ export function hasOpenIssue(inspection: QualityInspection): boolean {
 }
 
 export function nextAction(inspection: QualityInspection): { label: string; color?: string } {
-  if (isInspectionOverdue(inspection)) {
+  const due = inspectionDueState(inspection)
+  if (due === 'overdue') {
     return { label: t('quality.inspection.nextAction.overdue'), color: 'error' }
   }
   if (hasOpenIssue(inspection)) {
@@ -268,6 +284,14 @@ export function nextAction(inspection: QualityInspection): { label: string; colo
   }
   if (inspection.result === 'failed') {
     return { label: t('quality.inspection.nextAction.followUp'), color: 'warning' }
+  }
+  if (due === 'today') {
+    return {
+      label: t(inspection.status === 'pending'
+        ? 'quality.inspection.nextAction.startToday'
+        : 'quality.inspection.nextAction.completeToday'),
+      color: 'warning',
+    }
   }
   if (inspection.status === 'pending') {
     return { label: t('quality.inspection.nextAction.start'), color: 'warning' }

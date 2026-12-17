@@ -13,6 +13,7 @@ import type { QualityInspection, QualityInspectionStatus } from '@/api'
 import { FormSelect, ListPageShell } from '@/shared/ui'
 import { ListEmptyState, ListRefreshError } from '@/shared/ui/ListEmptyState'
 import { t } from '@/app/appI18n'
+import { isInspectionOverdue } from '../qualityInspectionMeta'
 
 import {
   formatScheduledAt,
@@ -103,7 +104,7 @@ export function QualityTaskListPanel({ model, workflow, onOpenDetail }: Props) {
             render: (value: string, task) => (
               <span
                 className={
-                  task.status === 'pending' && new Date(value).getTime() < Date.now()
+                  isInspectionOverdue(task)
                     ? 'task-schedule-overdue'
                     : undefined
                 }

@@ -218,6 +218,21 @@ export function todoDueSortValue(todo: TodoTask) {
   return [rank, parseApiDate(todo.due_at)?.getTime() ?? Number.MAX_SAFE_INTEGER] as const
 }
 
+export function schedulePreview(events: ScheduleEvent[], now: number) {
+  return events
+    .map((event) => {
+      const start = parseApiDate(event.starts_at)?.getTime() ?? 0
+      const end = parseApiDate(event.ends_at)?.getTime() ?? start
+      return { event, start, end, ended: end < now }
+    })
+    .sort((a, b) => {
+      if (a.ended !== b.ended) return a.ended ? 1 : -1
+      return a.ended ? b.end - a.end : a.start - b.start
+    })
+    .slice(0, 3)
+    .map(({ event }) => event)
+}
+
 export function sortTodosByUrgency(todos: TodoTask[]) {
   return todos
     .map((todo, index) => ({ index, todo, sortValue: todoDueSortValue(todo) }))

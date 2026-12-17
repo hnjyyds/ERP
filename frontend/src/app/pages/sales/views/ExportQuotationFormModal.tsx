@@ -6,6 +6,7 @@ import { freightMethodOptions } from '@/shared/formOptions'
 import { FormSelect, RemoteSelect } from '@/shared/ui'
 import { fetchProductSelectOptions } from '@/shared/entityOptions'
 import { t } from '@/app/appI18n'
+import { restoreModalFocus } from '@/shared/ui/restoreModalFocus'
 import type { Customer } from '@/api'
 
 import { renderCustomerOptions } from '../exportQuotationHelpers'
@@ -31,6 +32,7 @@ export function ExportQuotationFormModal({
     <Modal
       destroyOnHidden
       footer={null}
+      afterClose={() => restoreModalFocus()}
       open={Boolean(formMode)}
       title={t(editing ? 'sales.quotation.form.editTitle' : 'sales.quotation.form.createTitle')}
       width={920}

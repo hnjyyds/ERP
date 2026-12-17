@@ -2,6 +2,7 @@ from datetime import UTC, datetime, time, timedelta
 from zoneinfo import ZoneInfo
 
 from app.db.uow import UnitOfWork
+from app.modules.quality.inspections.schedule import qc_local_time, qc_today
 from app.modules.system.auth.permissions import SUPER_ADMIN_PERMISSION
 from app.modules.system.auth.schemas import AssignableUserResponse, CurrentUserResponse
 from app.modules.system.dashboard.business_task_repositories import (
@@ -440,6 +441,7 @@ class DashboardService:
         )
 
     def _quality_todo_response(self, row: QualityTodoRow) -> TodoTaskResponse:
+        due_at = qc_local_time(row.scheduled_at) if row.scheduled_at else None
         content_parts = [row.purchase_contract_no, row.supplier_name]
         if row.issue_summary:
             content_parts.append(row.issue_summary)
@@ -453,9 +455,9 @@ class DashboardService:
             content=" / ".join(content_parts),
             source_type="quality_inspection",
             source_id=row.id,
-            due_at=row.scheduled_at,
+            due_at=due_at,
             status=row.status,
-            is_overdue=_is_overdue(row.scheduled_at),
+            is_overdue=due_at is not None and due_at.date() < qc_today(),
             assignment_type="assigned",
         )
 

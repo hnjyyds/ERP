@@ -10,6 +10,7 @@ from sqlalchemy.ext.asyncio import AsyncSession
 
 from app.modules.followup.repositories import FollowupRepository
 from app.modules.quality.inspections.repositories import QualityInspectionRepository
+from app.modules.quality.inspections.schedule import QC_ZONE, qc_local_time, qc_today
 from app.modules.system.dashboard.notification_writer import notify_reminder
 
 # 临期阈值：排期当日起 3 天内（含当天）提醒。
@@ -25,19 +26,18 @@ async def scan_quality_inspection_reminders(
     due_soon_days: int = QC_DUE_SOON_DAYS,
 ) -> int:
     """扫描未完成的 QC 任务：临期或已逾期时提醒责任人，返回新写入条数。"""
-    current = now or datetime.now(UTC)
-    today = current.date()
+    today = qc_today(now)
     window_end = datetime.combine(
         today + timedelta(days=due_soon_days + 1),
         time.min,
-        tzinfo=UTC,
+        tzinfo=QC_ZONE,
     )
     rows = await QualityInspectionRepository(session).list_scheduled_reminders(
         window_end=window_end
     )
     created = 0
     for row in rows:
-        scheduled_date = row.scheduled_at.date()
+        scheduled_date = qc_local_time(row.scheduled_at).date()
         owner_user_id = row.inspector_id or row.qc_user_id or row.owner_user_id
         target_path = f"/quality/inspections?q={quote(row.code)}"
         if scheduled_date < today:

@@ -1,5 +1,6 @@
 import { describe, it, expect, vi, beforeEach } from 'vitest'
 import { act, fireEvent, render, screen, waitFor, within } from '@testing-library/react'
+import { ConfigProvider } from 'antd'
 import userEvent from '@testing-library/user-event'
 import * as api from '@/api'
 import type { ExportQuotation } from '@/api'
@@ -183,6 +184,29 @@ describe('ExportQuotationsPage', () => {
     vi.spyOn(api, 'listCustomers').mockResolvedValue(emptyCustomers)
     vi.spyOn(api, 'listAssignableUsers').mockResolvedValue({ users: [] })
   }
+
+  it.each(['escape', 'cancel', 'close'])('编辑报价以 %s 退出后保留原详情和筛选', async (mode) => {
+    const user = userEvent.setup()
+    const source = '/sales/quotations?q=Q-001&status=draft'
+    window.history.replaceState({}, '', '/sales/quotations/q-1?returnTo=' + encodeURIComponent(source))
+    const draft = quotationWith()
+    mockDetailReferences()
+    mockQuotationList(draft)
+    render(
+      <ConfigProvider theme={{ token: { motion: false } }}>
+        <ExportQuotationsPage currentUser={currentUser} detailId={draft.id} onNavigate={onNavigate} />
+      </ConfigProvider>,
+    )
+    const trigger = await screen.findByRole('button', { name: '载入编辑' })
+    await user.click(trigger)
+    const dialog = within(await screen.findByRole('dialog'))
+    if (mode === 'escape') await user.keyboard('{Escape}')
+    else await user.click(dialog.getByRole('button', { name: mode === 'cancel' ? /取\s*消/ : 'Close' }))
+    await waitFor(() => expect(screen.queryByRole('dialog')).toBeNull())
+    expect(onNavigate).not.toHaveBeenCalled()
+    await user.click(screen.getByRole('button', { name: '返回列表' }))
+    expect(onNavigate).toHaveBeenCalledWith(source)
+  })
 
   it('编辑草稿时显示编辑标题并保存到载入的报价', async () => {
     window.history.replaceState({}, '', '/sales/quotations/q-1')

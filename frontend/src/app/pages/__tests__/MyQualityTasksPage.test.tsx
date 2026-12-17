@@ -95,6 +95,7 @@ import {
 } from '@/api'
 import { getRuntimeSettings, setRuntimeSettings } from '@/app/pages/helpers/runtimeSettings'
 import { QualityInspectionDetailPanel } from '@/app/pages/quality/views/QualityInspectionDetailPanel'
+import { inspectionDueState } from '@/app/pages/quality/qualityInspectionMeta'
 import { MyQualityTasksPage } from '@/app/pages/quality/MyQualityTasksPage'
 
 describe('MyQualityTasksPage', () => {
@@ -117,6 +118,18 @@ describe('MyQualityTasksPage', () => {
   function metricTexts() {
     return screen.getAllByTestId('metric').map((element) => element.textContent)
   }
+
+  it('排期当天过了具体时刻仍为今日到期，上海午夜切换为逾期', () => {
+    const task: QualityInspection = { ...pendingTask, status: 'pending' }
+    const today = Date.parse('2026-08-20T15:59:59Z')
+    const tomorrow = today + 1000
+    expect(inspectionDueState(task, today)).toBe('today')
+    expect(inspectionDueState(task, tomorrow)).toBe('overdue')
+    expect(inspectionDueState({ ...task, status: 'in_progress' }, tomorrow)).toBe('overdue')
+    expect(inspectionDueState({ ...task, status: 'completed' }, tomorrow)).toBe('none')
+    expect(inspectionDueState({ ...task, status: 'cancelled' }, tomorrow)).toBe('none')
+    expect(inspectionDueState({ ...task, scheduled_at: '2026-08-20T16:30:00Z' }, today)).toBe('upcoming')
+  })
 
   it('loads only tasks assigned to the current user and starts a pending task', async () => {
     const user = userEvent.setup()

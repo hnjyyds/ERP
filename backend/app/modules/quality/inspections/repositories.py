@@ -433,7 +433,7 @@ class QualityInspectionRepository:
         assignee_user_id: str | None,
         inspector_user_id: str | None,
         current_user_id: str,
-        now: datetime,
+        overdue_before: datetime,
     ) -> tuple[dict[str, int], int, int, int]:
         """同一筛选条件下的状态分布、逾期数、未关闭问题数与待我处理数，不受分页影响。"""
         conditions = self._inspection_conditions(
@@ -456,7 +456,7 @@ class QualityInspectionRepository:
             select(func.count())
             .select_from(QualityInspection)
             .where(QualityInspection.scheduled_at.is_not(None))
-            .where(QualityInspection.scheduled_at < now)
+            .where(QualityInspection.scheduled_at < overdue_before)
             .where(QualityInspection.status.notin_(("completed", "cancelled")))
         )
         issue_statement = (
