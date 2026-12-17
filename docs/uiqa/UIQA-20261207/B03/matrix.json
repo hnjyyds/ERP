@@ -92,21 +92,47 @@
         "id": "B01",
         "action": "对照同一工具栏的输入、选择、日期、按钮",
         "expected": "同类控件高度与上下边缘一致；差异有明确设计目的；不能只检查外框而忽略内容",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261217/round-523/逐项执行台账.md",
+          "../../UIQA-20261217/round-523/screenshots/dashboard-palette-1440.png",
+          "../../UIQA-20261217/round-523/screenshots/dashboard-input-open-1440.png",
+          "../../UIQA-20261217/round-523/screenshots/dashboard-input-focus-1440.png",
+          "../../UIQA-20261217/round-523/screenshots/dashboard-input-text-1440.png",
+          "../../UIQA-20261217/round-523/screenshots/dashboard-palette-1280.png",
+          "../../UIQA-20261217/round-523/screenshots/dashboard-input-open-1280.png",
+          "../../UIQA-20261217/round-523/screenshots/dashboard-input-focus-1280.png",
+          "../../UIQA-20261217/round-523/screenshots/dashboard-input-text-1280.png",
+          "../../UIQA-20261217/round-523/screenshots/dashboard-palette-390.png",
+          "../../UIQA-20261217/round-523/screenshots/dashboard-input-open-390.png",
+          "../../UIQA-20261217/round-523/screenshots/dashboard-input-focus-390.png",
+          "../../UIQA-20261217/round-523/screenshots/dashboard-input-text-390.png"
         ],
-        "reason": "三档已记录输入、日期和按钮外框。其余工具栏同规格上下边缘及内容对齐未逐个判定。"
+        "reason": "2026-12-17 UIQA523。三档在“新增日程”中核对起止时间同高、输入框及底部操作组的内部文案居中，普通、聚焦和填入状态无尺寸跳变。"
       },
       {
         "id": "B02",
         "action": "查看普通、聚焦、填写后的控件内容",
         "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261217/round-523/逐项执行台账.md",
+          "../../UIQA-20261217/round-523/screenshots/dashboard-palette-1440.png",
+          "../../UIQA-20261217/round-523/screenshots/dashboard-input-open-1440.png",
+          "../../UIQA-20261217/round-523/screenshots/dashboard-input-focus-1440.png",
+          "../../UIQA-20261217/round-523/screenshots/dashboard-input-text-1440.png",
+          "../../UIQA-20261217/round-523/screenshots/dashboard-palette-1280.png",
+          "../../UIQA-20261217/round-523/screenshots/dashboard-input-open-1280.png",
+          "../../UIQA-20261217/round-523/screenshots/dashboard-input-focus-1280.png",
+          "../../UIQA-20261217/round-523/screenshots/dashboard-input-text-1280.png",
+          "../../UIQA-20261217/round-523/screenshots/dashboard-palette-390.png",
+          "../../UIQA-20261217/round-523/screenshots/dashboard-input-open-390.png",
+          "../../UIQA-20261217/round-523/screenshots/dashboard-input-focus-390.png",
+          "../../UIQA-20261217/round-523/screenshots/dashboard-input-text-390.png"
         ],
-        "reason": "已测三档默认字高及 0 档代表性字段聚焦。输入后、带图标和日期分隔符未全部核验。"
+        "reason": "2026-12-17 UIQA523。聚焦日程标题、填入临时名称，三档对照填入前后上下内边距、文字和日期框显示。退出未提交。"
       },
       {
         "id": "B03",
@@ -145,21 +171,44 @@
         "id": "B05",
         "action": "比较标题→说明→工具栏→表格间距",
         "expected": "间距有统一层级；不出现上方大片空白、下方贴在一起的失衡布局",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261217/round-523/逐项执行台账.md",
+          "../../UIQA-20261217/round-523/screenshots/dashboard-list-1440.png",
+          "../../UIQA-20261217/round-523/screenshots/dashboard-list-1280.png",
+          "../../UIQA-20261217/round-523/screenshots/dashboard-list-390.png",
+          "../../UIQA-20261217/round-523/screenshots/dashboard-bottom-1440.png",
+          "../../UIQA-20261217/round-523/screenshots/dashboard-bottom-1280.png",
+          "../../UIQA-20261217/round-523/screenshots/dashboard-bottom-390.png",
+          "../../UIQA-20261217/round-523/screenshots/dashboard-palette-1440.png",
+          "../../UIQA-20261217/round-523/screenshots/dashboard-palette-1280.png",
+          "../../UIQA-20261217/round-523/screenshots/dashboard-palette-390.png"
         ],
-        "reason": "三档标题、工具栏、表格位置已截图。详情和多段表单的页内间距还缺对应截图。"
+        "reason": "2026-12-17 UIQA523。对照快捷入口、今日优先处理、我的日程、消息及公告。前三个面板的上下间隔实测均为 16 px，窄屏按顺序单列排列。"
       },
       {
         "id": "B06",
         "action": "查看帮助文字、placeholder、状态和禁用态",
         "expected": "正常文字可读，禁用态单独区分。普通文字对比度以4.5:1为检查目标；记录实际颜色、背景和透明度，不凭截图猜数值",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261217/round-523/逐项执行台账.md",
+          "../../UIQA-20261217/round-523/screenshots/dashboard-palette-1440.png",
+          "../../UIQA-20261217/round-523/screenshots/dashboard-input-open-1440.png",
+          "../../UIQA-20261217/round-523/screenshots/dashboard-input-focus-1440.png",
+          "../../UIQA-20261217/round-523/screenshots/dashboard-input-text-1440.png",
+          "../../UIQA-20261217/round-523/screenshots/dashboard-palette-1280.png",
+          "../../UIQA-20261217/round-523/screenshots/dashboard-input-open-1280.png",
+          "../../UIQA-20261217/round-523/screenshots/dashboard-input-focus-1280.png",
+          "../../UIQA-20261217/round-523/screenshots/dashboard-input-text-1280.png",
+          "../../UIQA-20261217/round-523/screenshots/dashboard-palette-390.png",
+          "../../UIQA-20261217/round-523/screenshots/dashboard-input-open-390.png",
+          "../../UIQA-20261217/round-523/screenshots/dashboard-input-focus-390.png",
+          "../../UIQA-20261217/round-523/screenshots/dashboard-input-text-390.png"
         ],
-        "reason": "三档帮助文字、状态和占位的颜色、背景及透明度已记录。提示、禁用和所有组合背景未达到完整对比度判定。"
+        "reason": "2026-12-17 UIQA523。三档检查列表可见文本和占位提示共 165 个有效普通文字样本，最低为“逾期 3”，rgb(196, 50, 43) / [255, 241, 240]，有效不透明度 1，4.97∶1。渐变和禁用态单列，不套用普通文字标准。"
       },
       {
         "id": "B07",
@@ -485,9 +534,19 @@
         "id": "D09",
         "action": "查看提交中、失败后恢复（可安全复现时）",
         "expected": "提交中避免重复动作；失败不丢草稿、不误报成功；无法安全触发时记未测，不制造破坏性故障",
-        "result": "未测",
-        "evidence": [],
-        "reason": "业务保存/上传/审批等动作未获具体授权；不以源码、单测或未提交草稿代替"
+        "result": "通过",
+        "evidence": [
+          "../../UIQA-20261217/round-523/逐项执行台账.md",
+          "../../UIQA-20261217/round-523/screenshots/schedule-draft-1440.png",
+          "../../UIQA-20261217/round-523/screenshots/schedule-failure-1440.png",
+          "../../UIQA-20261217/round-523/screenshots/schedule-busy-1440.png",
+          "../../UIQA-20261217/round-523/screenshots/schedule-saved-1440.png",
+          "../../UIQA-20261217/round-523/screenshots/schedule-read-1440.png",
+          "../../UIQA-20261217/round-523/screenshots/workspace-schedules-event-detail-0-1440.png",
+          "../../UIQA-20261217/round-523/screenshots/workspace-schedules-event-detail-0-1280.png",
+          "../../UIQA-20261217/round-523/screenshots/workspace-schedules-event-detail-0-390.png"
+        ],
+        "reason": "2026-12-17 UIQA523。1440 档本人个人日程断网保存后保留标题、起止时间和备注。恢复连接，延迟 2 秒重试一次，按钮进入忙碌状态。列表从 6 增至 7，刷新后只有 1 条本轮标记。"
       },
       {
         "id": "D10",
@@ -9705,7 +9764,7 @@
         "id": "B06",
         "action": "查看帮助文字、placeholder、状态和禁用态",
         "expected": "正常文字可读，禁用态单独区分。普通文字对比度以4.5:1为检查目标；记录实际颜色、背景和透明度，不凭截图猜数值",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "../../UIQA-20261209/concentrated/reports.json",
           "../../UIQA-20261209/concentrated/final-shared.json",
@@ -9713,9 +9772,16 @@
           "../../UIQA-20261209/concentrated/csv-verification.json",
           "../../UIQA-20261209/concentrated/delivery.json",
           "../../UIQA-20261209/concentrated/contrast-results.json",
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261217/round-523/逐项执行台账.md",
+          "../../UIQA-20261217/round-523/screenshots/finance-reports-palette-1440.png",
+          "../../UIQA-20261217/round-523/screenshots/finance-reports-bank-total-1440.png",
+          "../../UIQA-20261217/round-523/screenshots/finance-reports-palette-1280.png",
+          "../../UIQA-20261217/round-523/screenshots/finance-reports-bank-total-1280.png",
+          "../../UIQA-20261217/round-523/screenshots/finance-reports-palette-390.png",
+          "../../UIQA-20261217/round-523/screenshots/finance-reports-bank-total-390.png"
         ],
-        "reason": "三档帮助文字、状态和占位的颜色、背景及透明度已记录。提示、禁用和所有组合背景未达到完整对比度判定。",
+        "reason": "2026-12-17 UIQA523。三档检查列表可见文本和占位提示共 192 个有效普通文字样本，最低为“业务模块”，rgb(104, 112, 125) / [244, 246, 248]，有效不透明度 1，4.61∶1。渐变和禁用态单列，不套用普通文字标准。",
         "history": [
           {
             "run": "20261209-concentrated-before",
@@ -12059,23 +12125,49 @@
           "../../UIQA-20261215/followup-500/复验/复验报告.md",
           "../../UIQA-20261215/followup-500/复验/screenshots/organization-users-retest-1440-contrast.png",
           "../../UIQA-20261215/followup-500/复验/screenshots/organization-users-retest-1280-contrast.png",
-          "../../UIQA-20261215/followup-500/复验/screenshots/organization-users-retest-390-contrast.png"
+          "../../UIQA-20261215/followup-500/复验/screenshots/organization-users-retest-390-contrast.png",
+          "../../UIQA-20261217/round-523/逐项执行台账.md",
+          "../../UIQA-20261217/round-523/screenshots/organization-users-tab-review-1-1440.png",
+          "../../UIQA-20261217/round-523/screenshots/organization-users-label-review-1-1440.png",
+          "../../UIQA-20261217/round-523/screenshots/organization-users-tab-review-2-1440.png",
+          "../../UIQA-20261217/round-523/screenshots/organization-users-label-review-2-1440.png",
+          "../../UIQA-20261217/round-523/screenshots/organization-users-tab-review-1-1280.png",
+          "../../UIQA-20261217/round-523/screenshots/organization-users-label-review-1-1280.png",
+          "../../UIQA-20261217/round-523/screenshots/organization-users-tab-review-2-1280.png",
+          "../../UIQA-20261217/round-523/screenshots/organization-users-label-review-2-1280.png",
+          "../../UIQA-20261217/round-523/screenshots/organization-users-tab-review-1-390.png",
+          "../../UIQA-20261217/round-523/screenshots/organization-users-label-review-1-390.png",
+          "../../UIQA-20261217/round-523/screenshots/organization-users-tab-review-2-390.png",
+          "../../UIQA-20261217/round-523/screenshots/organization-users-label-review-2-390.png",
+          "../../UIQA-20261217/round-523/复验/复验报告.md",
+          "../../UIQA-20261217/round-523/复验/screenshots/organization-users-tab-review-1-1440.png",
+          "../../UIQA-20261217/round-523/复验/screenshots/organization-users-label-review-1-1440.png",
+          "../../UIQA-20261217/round-523/复验/screenshots/organization-users-tab-review-2-1440.png",
+          "../../UIQA-20261217/round-523/复验/screenshots/organization-users-label-review-2-1440.png",
+          "../../UIQA-20261217/round-523/复验/screenshots/organization-users-tab-review-1-1280.png",
+          "../../UIQA-20261217/round-523/复验/screenshots/organization-users-label-review-1-1280.png",
+          "../../UIQA-20261217/round-523/复验/screenshots/organization-users-tab-review-2-1280.png",
+          "../../UIQA-20261217/round-523/复验/screenshots/organization-users-label-review-2-1280.png",
+          "../../UIQA-20261217/round-523/复验/screenshots/organization-users-tab-review-1-390.png",
+          "../../UIQA-20261217/round-523/复验/screenshots/organization-users-label-review-1-390.png",
+          "../../UIQA-20261217/round-523/复验/screenshots/organization-users-tab-review-2-390.png",
+          "../../UIQA-20261217/round-523/复验/screenshots/organization-users-label-review-2-390.png"
         ],
-        "reason": "复验通过。空搜索框的占位文字按 CSS 计算颜色和背景测量，三档对比度均达到 4.5∶1。 原失败记录保留在本轮原始执行台账。",
-        "defect_id": "Q1207-59",
+        "reason": "2026-12-17 UIQA523 三档复验。三档首次与刷新后复核选中页签和演示 QC 专员信息。用户管理为 6.88∶1，部门、角色、密码标签为 5.22∶1。",
+        "defect_id": "Q1207-102",
         "prior_defect_retest": {
-          "date": "2026-12-15",
-          "bundle": "index-yeKGSV3K.js",
-          "result": "通过",
-          "evidence": "../../UIQA-20261215/acceptance-500/说明对比度复验/复验报告.md"
-        },
-        "defect_retest": {
           "id": "Q1207-59",
           "result": "通过",
           "date": "2026-12-15",
           "build": "index-DZnz6Nwi.js",
           "scope": "原失败路径，三档 CSS 视口",
           "report": "../../UIQA-20261215/followup-500/复验/复验报告.md#q1207-59"
+        },
+        "defect_retest": {
+          "date": "2026-12-17",
+          "bundle": "index-DlplOuHW.js",
+          "result": "通过",
+          "evidence": "../../UIQA-20261217/round-523/复验/复验报告.md"
         }
       },
       {
@@ -12409,11 +12501,48 @@
         "id": "D10",
         "action": "点击取消、关闭、Escape并观察焦点",
         "expected": "行为符合设计；退出后焦点合理返回；没有留下遮罩、锁滚动或无法操作的页面",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "system-pass/organization-reverify.json"
+          "system-pass/organization-reverify.json",
+          "../../UIQA-20261217/round-523/逐项执行台账.md",
+          "../../UIQA-20261217/round-523/screenshots/organization-users-new-escape-opened-1440.png",
+          "../../UIQA-20261217/round-523/screenshots/organization-users-new-escape-closed-1440.png",
+          "../../UIQA-20261217/round-523/screenshots/organization-users-new-cancel-opened-1440.png",
+          "../../UIQA-20261217/round-523/screenshots/organization-users-new-cancel-closed-1440.png",
+          "../../UIQA-20261217/round-523/screenshots/organization-users-new-close-opened-1440.png",
+          "../../UIQA-20261217/round-523/screenshots/organization-users-new-close-closed-1440.png",
+          "../../UIQA-20261217/round-523/screenshots/organization-users-existing-escape-opened-1440.png",
+          "../../UIQA-20261217/round-523/screenshots/organization-users-existing-escape-closed-1440.png",
+          "../../UIQA-20261217/round-523/screenshots/organization-users-existing-cancel-opened-1440.png",
+          "../../UIQA-20261217/round-523/screenshots/organization-users-existing-cancel-closed-1440.png",
+          "../../UIQA-20261217/round-523/screenshots/organization-users-existing-close-opened-1440.png",
+          "../../UIQA-20261217/round-523/screenshots/organization-users-existing-close-closed-1440.png",
+          "../../UIQA-20261217/round-523/screenshots/organization-users-new-escape-opened-1280.png",
+          "../../UIQA-20261217/round-523/screenshots/organization-users-new-escape-closed-1280.png",
+          "../../UIQA-20261217/round-523/screenshots/organization-users-new-cancel-opened-1280.png",
+          "../../UIQA-20261217/round-523/screenshots/organization-users-new-cancel-closed-1280.png",
+          "../../UIQA-20261217/round-523/screenshots/organization-users-new-close-opened-1280.png",
+          "../../UIQA-20261217/round-523/screenshots/organization-users-new-close-closed-1280.png",
+          "../../UIQA-20261217/round-523/screenshots/organization-users-existing-escape-opened-1280.png",
+          "../../UIQA-20261217/round-523/screenshots/organization-users-existing-escape-closed-1280.png",
+          "../../UIQA-20261217/round-523/screenshots/organization-users-existing-cancel-opened-1280.png",
+          "../../UIQA-20261217/round-523/screenshots/organization-users-existing-cancel-closed-1280.png",
+          "../../UIQA-20261217/round-523/screenshots/organization-users-existing-close-opened-1280.png",
+          "../../UIQA-20261217/round-523/screenshots/organization-users-existing-close-closed-1280.png",
+          "../../UIQA-20261217/round-523/screenshots/organization-users-new-escape-opened-390.png",
+          "../../UIQA-20261217/round-523/screenshots/organization-users-new-escape-closed-390.png",
+          "../../UIQA-20261217/round-523/screenshots/organization-users-new-cancel-opened-390.png",
+          "../../UIQA-20261217/round-523/screenshots/organization-users-new-cancel-closed-390.png",
+          "../../UIQA-20261217/round-523/screenshots/organization-users-new-close-opened-390.png",
+          "../../UIQA-20261217/round-523/screenshots/organization-users-new-close-closed-390.png",
+          "../../UIQA-20261217/round-523/screenshots/organization-users-existing-escape-opened-390.png",
+          "../../UIQA-20261217/round-523/screenshots/organization-users-existing-escape-closed-390.png",
+          "../../UIQA-20261217/round-523/screenshots/organization-users-existing-cancel-opened-390.png",
+          "../../UIQA-20261217/round-523/screenshots/organization-users-existing-cancel-closed-390.png",
+          "../../UIQA-20261217/round-523/screenshots/organization-users-existing-close-opened-390.png",
+          "../../UIQA-20261217/round-523/screenshots/organization-users-existing-close-closed-390.png"
         ],
-        "reason": "新增用户姓名草稿取消重开已三档实测；其他编辑/角色权限等分支未全覆盖。"
+        "reason": "2026-12-17 UIQA523。逐档核验新增用户、编辑公司信息，用 Escape、关闭图标及存在的独立取消按钮退出，共 18 次。每次等遮罩退出，核对焦点仍为可命中的原入口，再次打开。"
       },
       {
         "id": "E01",
@@ -12828,11 +12957,15 @@
         "id": "B06",
         "action": "查看帮助文字、placeholder、状态和禁用态",
         "expected": "正常文字可读，禁用态单独区分。普通文字对比度以4.5:1为检查目标；记录实际颜色、背景和透明度，不凭截图猜数值",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261217/round-523/逐项执行台账.md",
+          "../../UIQA-20261217/round-523/screenshots/system-mcp-palette-1440.png",
+          "../../UIQA-20261217/round-523/screenshots/system-mcp-palette-1280.png",
+          "../../UIQA-20261217/round-523/screenshots/system-mcp-palette-390.png"
         ],
-        "reason": "三档帮助文字、状态和占位的颜色、背景及透明度已记录。提示、禁用和所有组合背景未达到完整对比度判定。"
+        "reason": "2026-12-17 UIQA523。三档检查列表可见文本和占位提示共 30 个有效普通文字样本，最低为“业务模块”，rgb(104, 112, 125) / [244, 246, 248]，有效不透明度 1，4.61∶1。渐变和禁用态单列，不套用普通文字标准。"
       },
       {
         "id": "B07",
@@ -14738,12 +14871,19 @@
         "id": "B06",
         "action": "查看帮助文字、placeholder、状态和禁用态",
         "expected": "正常文字可读，禁用态单独区分。普通文字对比度以4.5:1为检查目标；记录实际颜色、背景和透明度，不凭截图猜数值",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "system-pass/workspace-pages.json",
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261217/round-523/逐项执行台账.md",
+          "../../UIQA-20261217/round-523/screenshots/workspace-todos-palette-1440.png",
+          "../../UIQA-20261217/round-523/screenshots/workspace-todos-due-1440.png",
+          "../../UIQA-20261217/round-523/screenshots/workspace-todos-palette-1280.png",
+          "../../UIQA-20261217/round-523/screenshots/workspace-todos-due-1280.png",
+          "../../UIQA-20261217/round-523/screenshots/workspace-todos-palette-390.png",
+          "../../UIQA-20261217/round-523/screenshots/workspace-todos-due-390.png"
         ],
-        "reason": "三档帮助文字、状态和占位的颜色、背景及透明度已记录。提示、禁用和所有组合背景未达到完整对比度判定。"
+        "reason": "2026-12-17 UIQA523。三档检查列表可见文本和占位提示共 105 个有效普通文字样本，最低为“业务模块”，rgb(104, 112, 125) / [244, 246, 248]，有效不透明度 1，4.61∶1。渐变和禁用态单列，不套用普通文字标准。"
       },
       {
         "id": "B07",
@@ -15470,23 +15610,49 @@
         "id": "B01",
         "action": "对照同一工具栏的输入、选择、日期、按钮",
         "expected": "同类控件高度与上下边缘一致；差异有明确设计目的；不能只检查外框而忽略内容",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "system-pass/workspace-pages.json",
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261217/round-523/逐项执行台账.md",
+          "../../UIQA-20261217/round-523/screenshots/workspace-schedules-palette-1440.png",
+          "../../UIQA-20261217/round-523/screenshots/workspace-schedules-input-open-1440.png",
+          "../../UIQA-20261217/round-523/screenshots/workspace-schedules-input-focus-1440.png",
+          "../../UIQA-20261217/round-523/screenshots/workspace-schedules-input-text-1440.png",
+          "../../UIQA-20261217/round-523/screenshots/workspace-schedules-palette-1280.png",
+          "../../UIQA-20261217/round-523/screenshots/workspace-schedules-input-open-1280.png",
+          "../../UIQA-20261217/round-523/screenshots/workspace-schedules-input-focus-1280.png",
+          "../../UIQA-20261217/round-523/screenshots/workspace-schedules-input-text-1280.png",
+          "../../UIQA-20261217/round-523/screenshots/workspace-schedules-palette-390.png",
+          "../../UIQA-20261217/round-523/screenshots/workspace-schedules-input-open-390.png",
+          "../../UIQA-20261217/round-523/screenshots/workspace-schedules-input-focus-390.png",
+          "../../UIQA-20261217/round-523/screenshots/workspace-schedules-input-text-390.png"
         ],
-        "reason": "三档已记录输入、日期和按钮外框。其余工具栏同规格上下边缘及内容对齐未逐个判定。"
+        "reason": "2026-12-17 UIQA523。三档在“编辑日程”中核对起止时间同高、输入框及底部操作组的内部文案居中，普通、聚焦和填入状态无尺寸跳变。"
       },
       {
         "id": "B02",
         "action": "查看普通、聚焦、填写后的控件内容",
         "expected": "文字、前缀图标、后缀图标、日期分隔符垂直居中，无明显偏上/偏下",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "system-pass/workspace-pages.json",
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261217/round-523/逐项执行台账.md",
+          "../../UIQA-20261217/round-523/screenshots/workspace-schedules-palette-1440.png",
+          "../../UIQA-20261217/round-523/screenshots/workspace-schedules-input-open-1440.png",
+          "../../UIQA-20261217/round-523/screenshots/workspace-schedules-input-focus-1440.png",
+          "../../UIQA-20261217/round-523/screenshots/workspace-schedules-input-text-1440.png",
+          "../../UIQA-20261217/round-523/screenshots/workspace-schedules-palette-1280.png",
+          "../../UIQA-20261217/round-523/screenshots/workspace-schedules-input-open-1280.png",
+          "../../UIQA-20261217/round-523/screenshots/workspace-schedules-input-focus-1280.png",
+          "../../UIQA-20261217/round-523/screenshots/workspace-schedules-input-text-1280.png",
+          "../../UIQA-20261217/round-523/screenshots/workspace-schedules-palette-390.png",
+          "../../UIQA-20261217/round-523/screenshots/workspace-schedules-input-open-390.png",
+          "../../UIQA-20261217/round-523/screenshots/workspace-schedules-input-focus-390.png",
+          "../../UIQA-20261217/round-523/screenshots/workspace-schedules-input-text-390.png"
         ],
-        "reason": "已测三档默认字高及 0 档代表性字段聚焦。输入后、带图标和日期分隔符未全部核验。"
+        "reason": "2026-12-17 UIQA523。聚焦日程标题、填入临时名称，三档对照填入前后上下内边距、文字和日期框显示。退出未提交。"
       },
       {
         "id": "B03",
@@ -15557,15 +15723,35 @@
           "../../UIQA-20261216/round-522/复验/screenshots/schedule-colors-1-1280.png",
           "../../UIQA-20261216/round-522/复验/screenshots/schedule-colors-2-1280.png",
           "../../UIQA-20261216/round-522/复验/screenshots/schedule-colors-1-390.png",
-          "../../UIQA-20261216/round-522/复验/screenshots/schedule-colors-2-390.png"
+          "../../UIQA-20261216/round-522/复验/screenshots/schedule-colors-2-390.png",
+          "../../UIQA-20261217/round-523/逐项执行台账.md",
+          "../../UIQA-20261217/round-523/screenshots/countdown-1-1440.png",
+          "../../UIQA-20261217/round-523/screenshots/countdown-2-1440.png",
+          "../../UIQA-20261217/round-523/screenshots/countdown-1-1280.png",
+          "../../UIQA-20261217/round-523/screenshots/countdown-2-1280.png",
+          "../../UIQA-20261217/round-523/screenshots/countdown-1-390.png",
+          "../../UIQA-20261217/round-523/screenshots/countdown-2-390.png",
+          "../../UIQA-20261217/round-523/复验/复验报告.md",
+          "../../UIQA-20261217/round-523/复验/screenshots/countdown-1-1440.png",
+          "../../UIQA-20261217/round-523/复验/screenshots/countdown-2-1440.png",
+          "../../UIQA-20261217/round-523/复验/screenshots/countdown-1-1280.png",
+          "../../UIQA-20261217/round-523/复验/screenshots/countdown-2-1280.png",
+          "../../UIQA-20261217/round-523/复验/screenshots/countdown-1-390.png",
+          "../../UIQA-20261217/round-523/复验/screenshots/countdown-2-390.png"
         ],
-        "reason": "2026-12-16 UIQA522 三档修复复验。打开 UIQA517-SCHEDULE-390 和 UIQA517-SCHEDULE-1440，三档检查四个标签，24 个样本最低 5.44∶1。",
-        "defect_id": "Q1207-98",
-        "defect_retest": {
+        "reason": "2026-12-17 UIQA523 三档复验。日程开始前一小时取样。三档刷新前后倒计时的数字和单位对比度均达到 6.00∶1 以上。",
+        "defect_id": "Q1207-103",
+        "prior_defect_retest": {
           "date": "2026-12-16",
           "bundle": "index-D4MyNGLi.js",
           "result": "通过",
           "evidence": "../../UIQA-20261216/round-522/复验/复验报告.md"
+        },
+        "defect_retest": {
+          "date": "2026-12-17",
+          "bundle": "index-DlplOuHW.js",
+          "result": "通过",
+          "evidence": "../../UIQA-20261217/round-523/复验/复验报告.md"
         }
       },
       {
@@ -15706,11 +15892,30 @@
         "id": "C08",
         "action": "点击不同状态记录的编号/查看入口",
         "expected": "进入正确对象；已完成状态也保留允许的查看入口，不只有空操作列",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
-          "system-pass/workspace-pages.json"
+          "system-pass/workspace-pages.json",
+          "../../UIQA-20261217/round-523/逐项执行台账.md",
+          "../../UIQA-20261217/round-523/screenshots/workspace-schedules-timeline-1440.png",
+          "../../UIQA-20261217/round-523/screenshots/workspace-schedules-event-0-1440.png",
+          "../../UIQA-20261217/round-523/screenshots/workspace-schedules-event-detail-0-1440.png",
+          "../../UIQA-20261217/round-523/screenshots/workspace-schedules-event-1-1440.png",
+          "../../UIQA-20261217/round-523/screenshots/workspace-schedules-event-detail-1-1440.png",
+          "../../UIQA-20261217/round-523/screenshots/workspace-schedules-timeline-back-1440.png",
+          "../../UIQA-20261217/round-523/screenshots/workspace-schedules-timeline-1280.png",
+          "../../UIQA-20261217/round-523/screenshots/workspace-schedules-event-0-1280.png",
+          "../../UIQA-20261217/round-523/screenshots/workspace-schedules-event-detail-0-1280.png",
+          "../../UIQA-20261217/round-523/screenshots/workspace-schedules-event-1-1280.png",
+          "../../UIQA-20261217/round-523/screenshots/workspace-schedules-event-detail-1-1280.png",
+          "../../UIQA-20261217/round-523/screenshots/workspace-schedules-timeline-back-1280.png",
+          "../../UIQA-20261217/round-523/screenshots/workspace-schedules-timeline-390.png",
+          "../../UIQA-20261217/round-523/screenshots/workspace-schedules-event-0-390.png",
+          "../../UIQA-20261217/round-523/screenshots/workspace-schedules-event-detail-0-390.png",
+          "../../UIQA-20261217/round-523/screenshots/workspace-schedules-event-1-390.png",
+          "../../UIQA-20261217/round-523/screenshots/workspace-schedules-event-detail-1-390.png",
+          "../../UIQA-20261217/round-523/screenshots/workspace-schedules-timeline-back-390.png"
         ],
-        "reason": "三档从工作台真实入口进入并滚到页末，已记录当前内容；其余适用控件/数据/权限状态尚未逐项核验，不以页面打开代替验收。"
+        "reason": "2026-12-17 UIQA523。在 7 条个人日程中分别查看未开始的 UIQA523-个人日程验收、已结束的 UIQA517-SCHEDULE-390。三档核对标题、日期、时间区间和备注，两条均可进入正确详情。1440 档退出新日程时行中心在视口下方，未据此判定退出可见性。"
       },
       {
         "id": "D01",
@@ -16354,12 +16559,19 @@
         "id": "B01",
         "action": "对照同一工具栏的输入、选择、日期、按钮",
         "expected": "同类控件高度与上下边缘一致；差异有明确设计目的；不能只检查外框而忽略内容",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "system-pass/workspace-pages.json",
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261217/round-523/逐项执行台账.md",
+          "../../UIQA-20261217/round-523/screenshots/workspace-notifications-palette-1440.png",
+          "../../UIQA-20261217/round-523/screenshots/workspace-notifications-due-1440.png",
+          "../../UIQA-20261217/round-523/screenshots/workspace-notifications-palette-1280.png",
+          "../../UIQA-20261217/round-523/screenshots/workspace-notifications-due-1280.png",
+          "../../UIQA-20261217/round-523/screenshots/workspace-notifications-palette-390.png",
+          "../../UIQA-20261217/round-523/screenshots/workspace-notifications-due-390.png"
         ],
-        "reason": "三档已记录输入、日期和按钮外框。其余工具栏同规格上下边缘及内容对齐未逐个判定。"
+        "reason": "2026-12-17 UIQA523。三档对比首条提醒的处理、查看单据、删除控件，外框和内部文字的中心偏差均不超过 2 px。未点击处理或删除。"
       },
       {
         "id": "B02",
@@ -16430,12 +16642,19 @@
         "id": "B06",
         "action": "查看帮助文字、placeholder、状态和禁用态",
         "expected": "正常文字可读，禁用态单独区分。普通文字对比度以4.5:1为检查目标；记录实际颜色、背景和透明度，不凭截图猜数值",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "system-pass/workspace-pages.json",
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261217/round-523/逐项执行台账.md",
+          "../../UIQA-20261217/round-523/screenshots/workspace-notifications-palette-1440.png",
+          "../../UIQA-20261217/round-523/screenshots/workspace-notifications-due-1440.png",
+          "../../UIQA-20261217/round-523/screenshots/workspace-notifications-palette-1280.png",
+          "../../UIQA-20261217/round-523/screenshots/workspace-notifications-due-1280.png",
+          "../../UIQA-20261217/round-523/screenshots/workspace-notifications-palette-390.png",
+          "../../UIQA-20261217/round-523/screenshots/workspace-notifications-due-390.png"
         ],
-        "reason": "三档帮助文字、状态和占位的颜色、背景及透明度已记录。提示、禁用和所有组合背景未达到完整对比度判定。"
+        "reason": "2026-12-17 UIQA523。三档检查列表可见文本和占位提示共 33 个有效普通文字样本，最低为“业务模块”，rgb(104, 112, 125) / [244, 246, 248]，有效不透明度 1，4.61∶1。渐变和禁用态单列，不套用普通文字标准。"
       },
       {
         "id": "B07",
@@ -17378,16 +17597,23 @@
         "id": "B08",
         "action": "用正常长度及较长测试文字观察字段/表格",
         "expected": "名称、日期、单号、金额可辨认；金额的小数不拆开；有意省略时提供可用的完整内容查看方式",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "system-pass/workspace-pages.json",
           "../../UIQA-20261209/concentrated/announcement.json",
           "../../UIQA-20261209/concentrated/final-colors.json",
           "../../UIQA-20261209/concentrated/delivery.json",
           "../../UIQA-20261209/concentrated/contrast-results.json",
-          "../../UIQA-20261214/norm-500/逐项执行台账.md"
+          "../../UIQA-20261214/norm-500/逐项执行台账.md",
+          "../../UIQA-20261217/round-523/逐项执行台账.md",
+          "../../UIQA-20261217/round-523/screenshots/workspace-announcements-palette-1440.png",
+          "../../UIQA-20261217/round-523/screenshots/workspace-announcements-palette-1280.png",
+          "../../UIQA-20261217/round-523/screenshots/workspace-announcements-palette-390.png",
+          "../../UIQA-20261217/round-523/screenshots/workspace-announcements-bottom-1440.png",
+          "../../UIQA-20261217/round-523/screenshots/workspace-announcements-bottom-1280.png",
+          "../../UIQA-20261217/round-523/screenshots/workspace-announcements-bottom-390.png"
         ],
-        "reason": "三档已有记录的表头初筛没有确认逐字换行。长文本、单号、金额及详情表格待完整核验。",
+        "reason": "2026-12-17 UIQA523。对照 2026-06-13 公告的日期、标题与完整正文，桌面和手机均可读至“出库提醒”，换行未覆盖。",
         "history": [
           {
             "run": "20261209-concentrated-before",

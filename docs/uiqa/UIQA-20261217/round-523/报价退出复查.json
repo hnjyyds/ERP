@@ -1,0 +1,1508 @@
+[
+  {
+    "route": "/sales/quotations",
+    "id": "D10",
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-D4MyNGLi.js",
+    "events": [
+      {
+        "mode": "escape",
+        "filtered": {
+          "path": "/sales/quotations?q=QT-9JKQ6X",
+          "body": "业务模块\n\n出口报价\n72\n报价单\n1\n待审批\n0\n已审批\n0\n报价金额\nUSD 1.00\n报价单列表\n报价搜索\n审批状态\n全部状态\n客户筛选\n从客户资料筛选\n查询\n新增出口报价\n报价单号\t状态\t客户\t贸易条款\t金额\t合同\t入口\n\n报价单号\n\t\n状态\n\t\n客户\n\t\n贸易条款\n\t\n金额\n\t\n合同\n\t\n入口\n\nQT-9JKQ6X\t草稿\tUIQA517 分页测试客户 UIQA517-C-01\tFOB Ningbo\tUSD 1.00\t-\t\n查看详情\n共 1 条\n1\n50 条/页",
+          "view": [
+            1440,
+            900
+          ],
+          "time": "Thu Dec 17 2026 11:05:10 GMT+0800 (中国标准时间)",
+          "utc": "2026-12-17T03:05:10.880Z",
+          "width": 1440,
+          "focus": "",
+          "active": {
+            "tag": "INPUT",
+            "name": "单号 / 客户 / 产品 / 条款",
+            "inside": false,
+            "hit": true,
+            "b": [
+              281,
+              267.4453125,
+              377.2265625,
+              36
+            ],
+            "outline": "rgb(32, 36, 44) none 0px",
+            "shadow": "color(srgb 0.192157 0.356863 0.839216 / 0.14) 0px 0px 0px 2px",
+            "mask": false
+          },
+          "filter": "QT-9JKQ6X"
+        },
+        "filterShot": "screenshots/sales-quotations-escape-filtered-1440.png",
+        "detail": {
+          "path": "/sales/quotations/2c7e5e98-e4f4-497a-be6e-d2dc14ad65be?returnTo=%2Fsales%2Fquotations%3Fq%3DQT-9JKQ6X",
+          "body": "业务模块\n\n出口报价\n72\n报价单\n4\n待审批\n0\n已审批\n1\n报价金额\nUSD 53.00\n报价单明细 QT-9JKQ6X\n返回列表\n状态/日期\n草稿 / 2026-12-15\n客户\nUIQA517 分页测试客户 UIQA517-C-01\n业务员\n未填\n贸易条款\nFOB Ningbo\n报价金额\nUSD 1.00\n审核人\n未审批\n合同号\n未生成\n有效期\n2026-12-15\n报价描述\n\nUIQA517-QT-1440 浏览器验收报价草稿 · UIQA519 保存恢复 QT-9JKQ6X\n\n载入编辑\n审批人\n选择审批人\n提交审批\n审批通过\n打印 / 另存 PDF\n报价确认生成出口合同\n确认日期\n合同号\n生成出口合同\n商品编号\t商品名称\t规格\t型号\t数量\t销售单价\t金额\t货运方式\t运费\n\n商品编号\n\t\n商品名称\n\t\n规格\n\t\n型号\n\t\n数量\n\t\n销售单价\n\t\n金额\n\t\n货运方式\n\t\n运费\n\nUIQA517-P-1440\tUIQA517 测试图册 1440\t-\t-\t1 pcs\t1\t1.00\t海运\t0.00\n历史报价\n0 条\n报价单\t客户\t日期\t状态\t金额\n\n报价单\n\t\n客户\n\t\n日期\n\t\n状态\n\t\n金额\n\n\n暂无历史报价\n采购询价参考\n0 条\n供应商\t参考价\t日期\t来源单号\n暂无采购询价参考\n打样单\n从该报价发起打样\n打样单号\t状态\t最新进度\t样品登记\t日期\n暂无打样单\n寄样关联\n0 条\n寄样单\t客户\t日期\t状态\t快递\n\n寄样单\n\t\n客户\n\t\n日期\n\t\n状态\n\t\n快递\n\n\n暂无寄样关联",
+          "view": [
+            1440,
+            900
+          ],
+          "time": "Thu Dec 17 2026 11:05:11 GMT+0800 (中国标准时间)",
+          "utc": "2026-12-17T03:05:11.413Z",
+          "width": 1440,
+          "focus": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\n出口合同\n采",
+          "active": {
+            "tag": "BODY",
+            "name": "D-DUTCH新裴贸易业务管理系统工作台基础资料订单流程出口合同采购合同出口报价",
+            "inside": false,
+            "hit": true,
+            "b": [
+              0,
+              0,
+              1440,
+              900
+            ],
+            "outline": "rgb(32, 36, 44) none 3px",
+            "shadow": "none",
+            "mask": false
+          },
+          "filter": null
+        },
+        "trigger": {
+          "path": "/sales/quotations/2c7e5e98-e4f4-497a-be6e-d2dc14ad65be?returnTo=%2Fsales%2Fquotations%3Fq%3DQT-9JKQ6X",
+          "body": "业务模块\n\n出口报价\n72\n报价单\n4\n待审批\n0\n已审批\n1\n报价金额\nUSD 53.00\n报价单明细 QT-9JKQ6X\n返回列表\n状态/日期\n草稿 / 2026-12-15\n客户\nUIQA517 分页测试客户 UIQA517-C-01\n业务员\n未填\n贸易条款\nFOB Ningbo\n报价金额\nUSD 1.00\n审核人\n未审批\n合同号\n未生成\n有效期\n2026-12-15\n报价描述\n\nUIQA517-QT-1440 浏览器验收报价草稿 · UIQA519 保存恢复 QT-9JKQ6X\n\n载入编辑\n审批人\n选择审批人\n提交审批\n审批通过\n打印 / 另存 PDF\n报价确认生成出口合同\n确认日期\n合同号\n生成出口合同\n商品编号\t商品名称\t规格\t型号\t数量\t销售单价\t金额\t货运方式\t运费\n\n商品编号\n\t\n商品名称\n\t\n规格\n\t\n型号\n\t\n数量\n\t\n销售单价\n\t\n金额\n\t\n货运方式\n\t\n运费\n\nUIQA517-P-1440\tUIQA517 测试图册 1440\t-\t-\t1 pcs\t1\t1.00\t海运\t0.00\n历史报价\n0 条\n报价单\t客户\t日期\t状态\t金额\n\n报价单\n\t\n客户\n\t\n日期\n\t\n状态\n\t\n金额\n\n\n暂无历史报价\n采购询价参考\n0 条\n供应商\t参考价\t日期\t来源单号\n暂无采购询价参考\n打样单\n从该报价发起打样\n打样单号\t状态\t最新进度\t样品登记\t日期\n暂无打样单\n寄样关联\n0 条\n寄样单\t客户\t日期\t状态\t快递\n\n寄样单\n\t\n客户\n\t\n日期\n\t\n状态\n\t\n快递\n\n\n暂无寄样关联",
+          "view": [
+            1440,
+            900
+          ],
+          "time": "Thu Dec 17 2026 11:05:11 GMT+0800 (中国标准时间)",
+          "utc": "2026-12-17T03:05:11.449Z",
+          "width": 1440,
+          "focus": "载入编辑",
+          "active": {
+            "tag": "BUTTON",
+            "name": "载入编辑",
+            "inside": false,
+            "hit": true,
+            "b": [
+              281,
+              464.375,
+              87.046875,
+              36
+            ],
+            "outline": "rgb(32, 36, 44) none 3px",
+            "shadow": "none",
+            "mask": false
+          },
+          "filter": null
+        },
+        "detailShot": "screenshots/sales-quotations-escape-detail-1440.png",
+        "modal": {
+          "path": "/sales/quotations",
+          "body": "业务模块\n\n出口报价\n72\n报价单\n4\n待审批\n0\n已审批\n1\n报价金额\nUSD 53.00\n报价单列表\n报价搜索\n审批状态\n全部状态\n客户筛选\n从客户资料筛选\n查询\n新增出口报价\n报价单号\t状态\t客户\t贸易条款\t金额\t合同\t入口\n\n报价单号\n\t\n状态\n\t\n客户\n\t\n贸易条款\n\t\n金额\n\t\n合同\n\t\n入口\n\nQT-9JKQ6X\t草稿\tUIQA517 分页测试客户 UIQA517-C-01\tFOB Ningbo\tUSD 1.00\t-\t\n查看详情\n\nQT-FDJ2GC\t草稿\tUIQA517 分页测试客户 UIQA517-C-03\tFOB Ningbo\tUSD 1.00\t-\t\n查看详情\n\nQT-GF4E7Q\t草稿\tUIQA517 分页测试客户 UIQA517-C-02\tFOB Ningbo\tUSD 1.00\t-\t\n查看详情\n\nQT-A33KVZ\t已生成合同\tQA261112 测试客户\tFOB Ningbo\tUSD 50.00\tEC-5FW46R\t\n查看详情\n共 4 条\n1\n50 条/页",
+          "dialog": "编辑出口报价\n报价单号\n报价日期\n选择客户\nUIQA517-C-01 / UIQA517 分页测试客户 UIQA517-C-01 / 中国\n客户标识\n客户名称\n业务员\n币种\n贸易条款\n有效期\n报价描述\n报价商品明细\n商品\nUIQA517 测试图册 1440\n规格\n型号\n数量\n单位\n销售单价\n货运方式\n海运\n运费\n采购参考供应商\n采购参考价\n明细备注\n取 消\n保存草稿编辑",
+          "view": [
+            1440,
+            900
+          ],
+          "time": "Thu Dec 17 2026 11:05:12 GMT+0800 (中国标准时间)",
+          "utc": "2026-12-17T03:05:12.084Z",
+          "width": 1440,
+          "focus": "",
+          "active": {
+            "tag": "BUTTON",
+            "name": "Close",
+            "inside": true,
+            "hit": true,
+            "b": [
+              1136,
+              112,
+              32,
+              32
+            ],
+            "outline": "rgb(145, 202, 255) solid 3px",
+            "shadow": "none",
+            "mask": true
+          },
+          "filter": ""
+        },
+        "openShot": "screenshots/sales-quotations-escape-opened-1440.png",
+        "after": {
+          "path": "/sales/quotations",
+          "body": "业务模块\n\n出口报价\n72\n报价单\n4\n待审批\n0\n已审批\n1\n报价金额\nUSD 53.00\n报价单列表\n报价搜索\n审批状态\n全部状态\n客户筛选\n从客户资料筛选\n查询\n新增出口报价\n报价单号\t状态\t客户\t贸易条款\t金额\t合同\t入口\n\n报价单号\n\t\n状态\n\t\n客户\n\t\n贸易条款\n\t\n金额\n\t\n合同\n\t\n入口\n\nQT-9JKQ6X\t草稿\tUIQA517 分页测试客户 UIQA517-C-01\tFOB Ningbo\tUSD 1.00\t-\t\n查看详情\n\nQT-FDJ2GC\t草稿\tUIQA517 分页测试客户 UIQA517-C-03\tFOB Ningbo\tUSD 1.00\t-\t\n查看详情\n\nQT-GF4E7Q\t草稿\tUIQA517 分页测试客户 UIQA517-C-02\tFOB Ningbo\tUSD 1.00\t-\t\n查看详情\n\nQT-A33KVZ\t已生成合同\tQA261112 测试客户\tFOB Ningbo\tUSD 50.00\tEC-5FW46R\t\n查看详情\n共 4 条\n1\n50 条/页",
+          "view": [
+            1440,
+            900
+          ],
+          "time": "Thu Dec 17 2026 11:05:12 GMT+0800 (中国标准时间)",
+          "utc": "2026-12-17T03:05:12.787Z",
+          "width": 1440,
+          "focus": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\n出口合同\n采",
+          "active": {
+            "tag": "BODY",
+            "name": "D-DUTCH新裴贸易业务管理系统工作台基础资料订单流程出口合同采购合同出口报价",
+            "inside": false,
+            "hit": true,
+            "b": [
+              0,
+              0,
+              1440,
+              900
+            ],
+            "outline": "rgb(32, 36, 44) none 3px",
+            "shadow": "none",
+            "mask": false
+          },
+          "filter": ""
+        },
+        "backShot": "screenshots/sales-quotations-escape-return-1440.png",
+        "tab": {
+          "tag": "BODY",
+          "name": "D-DUTCH新裴贸易业务管理系统工作台基础资料订单流程出口合同采购合同出口报价",
+          "inside": false,
+          "hit": true,
+          "b": [
+            0,
+            0,
+            1440,
+            900
+          ],
+          "outline": "rgb(32, 36, 44) none 3px",
+          "shadow": "none",
+          "mask": false
+        }
+      },
+      {
+        "mode": "cancel",
+        "filtered": {
+          "path": "/sales/quotations?q=QT-9JKQ6X",
+          "body": "业务模块\n\n出口报价\n72\n报价单\n1\n待审批\n0\n已审批\n0\n报价金额\nUSD 1.00\n报价单列表\n报价搜索\n审批状态\n全部状态\n客户筛选\n从客户资料筛选\n查询\n新增出口报价\n报价单号\t状态\t客户\t贸易条款\t金额\t合同\t入口\n\n报价单号\n\t\n状态\n\t\n客户\n\t\n贸易条款\n\t\n金额\n\t\n合同\n\t\n入口\n\nQT-9JKQ6X\t草稿\tUIQA517 分页测试客户 UIQA517-C-01\tFOB Ningbo\tUSD 1.00\t-\t\n查看详情\n共 1 条\n1\n50 条/页",
+          "view": [
+            1440,
+            900
+          ],
+          "time": "Thu Dec 17 2026 11:05:16 GMT+0800 (中国标准时间)",
+          "utc": "2026-12-17T03:05:16.199Z",
+          "width": 1440,
+          "focus": "",
+          "active": {
+            "tag": "INPUT",
+            "name": "单号 / 客户 / 产品 / 条款",
+            "inside": false,
+            "hit": true,
+            "b": [
+              281,
+              267.4453125,
+              377.2265625,
+              36
+            ],
+            "outline": "rgb(32, 36, 44) none 0px",
+            "shadow": "color(srgb 0.192157 0.356863 0.839216 / 0.14) 0px 0px 0px 2px",
+            "mask": false
+          },
+          "filter": "QT-9JKQ6X"
+        },
+        "filterShot": "screenshots/sales-quotations-cancel-filtered-1440.png",
+        "detail": {
+          "path": "/sales/quotations/2c7e5e98-e4f4-497a-be6e-d2dc14ad65be?returnTo=%2Fsales%2Fquotations%3Fq%3DQT-9JKQ6X",
+          "body": "业务模块\n\n出口报价\n72\n报价单\n4\n待审批\n0\n已审批\n1\n报价金额\nUSD 53.00\n报价单明细 QT-9JKQ6X\n返回列表\n状态/日期\n草稿 / 2026-12-15\n客户\nUIQA517 分页测试客户 UIQA517-C-01\n业务员\n未填\n贸易条款\nFOB Ningbo\n报价金额\nUSD 1.00\n审核人\n未审批\n合同号\n未生成\n有效期\n2026-12-15\n报价描述\n\nUIQA517-QT-1440 浏览器验收报价草稿 · UIQA519 保存恢复 QT-9JKQ6X\n\n载入编辑\n审批人\n选择审批人\n提交审批\n审批通过\n打印 / 另存 PDF\n报价确认生成出口合同\n确认日期\n合同号\n生成出口合同\n商品编号\t商品名称\t规格\t型号\t数量\t销售单价\t金额\t货运方式\t运费\n\n商品编号\n\t\n商品名称\n\t\n规格\n\t\n型号\n\t\n数量\n\t\n销售单价\n\t\n金额\n\t\n货运方式\n\t\n运费\n\nUIQA517-P-1440\tUIQA517 测试图册 1440\t-\t-\t1 pcs\t1\t1.00\t海运\t0.00\n历史报价\n0 条\n报价单\t客户\t日期\t状态\t金额\n\n报价单\n\t\n客户\n\t\n日期\n\t\n状态\n\t\n金额\n\n\n暂无历史报价\n采购询价参考\n0 条\n供应商\t参考价\t日期\t来源单号\n暂无采购询价参考\n打样单\n从该报价发起打样\n打样单号\t状态\t最新进度\t样品登记\t日期\n暂无打样单\n寄样关联\n0 条\n寄样单\t客户\t日期\t状态\t快递\n\n寄样单\n\t\n客户\n\t\n日期\n\t\n状态\n\t\n快递\n\n\n暂无寄样关联",
+          "view": [
+            1440,
+            900
+          ],
+          "time": "Thu Dec 17 2026 11:05:17 GMT+0800 (中国标准时间)",
+          "utc": "2026-12-17T03:05:17.041Z",
+          "width": 1440,
+          "focus": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\n出口合同\n采",
+          "active": {
+            "tag": "BODY",
+            "name": "D-DUTCH新裴贸易业务管理系统工作台基础资料订单流程出口合同采购合同出口报价",
+            "inside": false,
+            "hit": true,
+            "b": [
+              0,
+              0,
+              1440,
+              900
+            ],
+            "outline": "rgb(32, 36, 44) none 3px",
+            "shadow": "none",
+            "mask": false
+          },
+          "filter": null
+        },
+        "trigger": {
+          "path": "/sales/quotations/2c7e5e98-e4f4-497a-be6e-d2dc14ad65be?returnTo=%2Fsales%2Fquotations%3Fq%3DQT-9JKQ6X",
+          "body": "业务模块\n\n出口报价\n72\n报价单\n4\n待审批\n0\n已审批\n1\n报价金额\nUSD 53.00\n报价单明细 QT-9JKQ6X\n返回列表\n状态/日期\n草稿 / 2026-12-15\n客户\nUIQA517 分页测试客户 UIQA517-C-01\n业务员\n未填\n贸易条款\nFOB Ningbo\n报价金额\nUSD 1.00\n审核人\n未审批\n合同号\n未生成\n有效期\n2026-12-15\n报价描述\n\nUIQA517-QT-1440 浏览器验收报价草稿 · UIQA519 保存恢复 QT-9JKQ6X\n\n载入编辑\n审批人\n选择审批人\n提交审批\n审批通过\n打印 / 另存 PDF\n报价确认生成出口合同\n确认日期\n合同号\n生成出口合同\n商品编号\t商品名称\t规格\t型号\t数量\t销售单价\t金额\t货运方式\t运费\n\n商品编号\n\t\n商品名称\n\t\n规格\n\t\n型号\n\t\n数量\n\t\n销售单价\n\t\n金额\n\t\n货运方式\n\t\n运费\n\nUIQA517-P-1440\tUIQA517 测试图册 1440\t-\t-\t1 pcs\t1\t1.00\t海运\t0.00\n历史报价\n0 条\n报价单\t客户\t日期\t状态\t金额\n\n报价单\n\t\n客户\n\t\n日期\n\t\n状态\n\t\n金额\n\n\n暂无历史报价\n采购询价参考\n0 条\n供应商\t参考价\t日期\t来源单号\n暂无采购询价参考\n打样单\n从该报价发起打样\n打样单号\t状态\t最新进度\t样品登记\t日期\n暂无打样单\n寄样关联\n0 条\n寄样单\t客户\t日期\t状态\t快递\n\n寄样单\n\t\n客户\n\t\n日期\n\t\n状态\n\t\n快递\n\n\n暂无寄样关联",
+          "view": [
+            1440,
+            900
+          ],
+          "time": "Thu Dec 17 2026 11:05:17 GMT+0800 (中国标准时间)",
+          "utc": "2026-12-17T03:05:17.080Z",
+          "width": 1440,
+          "focus": "载入编辑",
+          "active": {
+            "tag": "BUTTON",
+            "name": "载入编辑",
+            "inside": false,
+            "hit": true,
+            "b": [
+              281,
+              464.375,
+              87.046875,
+              36
+            ],
+            "outline": "rgb(32, 36, 44) none 3px",
+            "shadow": "none",
+            "mask": false
+          },
+          "filter": null
+        },
+        "detailShot": "screenshots/sales-quotations-cancel-detail-1440.png",
+        "modal": {
+          "path": "/sales/quotations",
+          "body": "业务模块\n\n出口报价\n72\n报价单\n4\n待审批\n0\n已审批\n1\n报价金额\nUSD 53.00\n报价单列表\n报价搜索\n审批状态\n全部状态\n客户筛选\n从客户资料筛选\n查询\n新增出口报价\n报价单号\t状态\t客户\t贸易条款\t金额\t合同\t入口\n\n报价单号\n\t\n状态\n\t\n客户\n\t\n贸易条款\n\t\n金额\n\t\n合同\n\t\n入口\n\nQT-9JKQ6X\t草稿\tUIQA517 分页测试客户 UIQA517-C-01\tFOB Ningbo\tUSD 1.00\t-\t\n查看详情\n\nQT-FDJ2GC\t草稿\tUIQA517 分页测试客户 UIQA517-C-03\tFOB Ningbo\tUSD 1.00\t-\t\n查看详情\n\nQT-GF4E7Q\t草稿\tUIQA517 分页测试客户 UIQA517-C-02\tFOB Ningbo\tUSD 1.00\t-\t\n查看详情\n\nQT-A33KVZ\t已生成合同\tQA261112 测试客户\tFOB Ningbo\tUSD 50.00\tEC-5FW46R\t\n查看详情\n共 4 条\n1\n50 条/页",
+          "dialog": "编辑出口报价\n报价单号\n报价日期\n选择客户\nUIQA517-C-01 / UIQA517 分页测试客户 UIQA517-C-01 / 中国\n客户标识\n客户名称\n业务员\n币种\n贸易条款\n有效期\n报价描述\n报价商品明细\n商品\nUIQA517 测试图册 1440\n规格\n型号\n数量\n单位\n销售单价\n货运方式\n海运\n运费\n采购参考供应商\n采购参考价\n明细备注\n取 消\n保存草稿编辑",
+          "view": [
+            1440,
+            900
+          ],
+          "time": "Thu Dec 17 2026 11:05:17 GMT+0800 (中国标准时间)",
+          "utc": "2026-12-17T03:05:17.661Z",
+          "width": 1440,
+          "focus": "",
+          "active": {
+            "tag": "BUTTON",
+            "name": "Close",
+            "inside": true,
+            "hit": true,
+            "b": [
+              1136,
+              112,
+              32,
+              32
+            ],
+            "outline": "rgb(145, 202, 255) solid 3px",
+            "shadow": "none",
+            "mask": true
+          },
+          "filter": ""
+        },
+        "openShot": "screenshots/sales-quotations-cancel-opened-1440.png",
+        "after": {
+          "path": "/sales/quotations",
+          "body": "业务模块\n\n出口报价\n72\n报价单\n4\n待审批\n0\n已审批\n1\n报价金额\nUSD 53.00\n报价单列表\n报价搜索\n审批状态\n全部状态\n客户筛选\n从客户资料筛选\n查询\n新增出口报价\n报价单号\t状态\t客户\t贸易条款\t金额\t合同\t入口\n\n报价单号\n\t\n状态\n\t\n客户\n\t\n贸易条款\n\t\n金额\n\t\n合同\n\t\n入口\n\nQT-9JKQ6X\t草稿\tUIQA517 分页测试客户 UIQA517-C-01\tFOB Ningbo\tUSD 1.00\t-\t\n查看详情\n\nQT-FDJ2GC\t草稿\tUIQA517 分页测试客户 UIQA517-C-03\tFOB Ningbo\tUSD 1.00\t-\t\n查看详情\n\nQT-GF4E7Q\t草稿\tUIQA517 分页测试客户 UIQA517-C-02\tFOB Ningbo\tUSD 1.00\t-\t\n查看详情\n\nQT-A33KVZ\t已生成合同\tQA261112 测试客户\tFOB Ningbo\tUSD 50.00\tEC-5FW46R\t\n查看详情\n共 4 条\n1\n50 条/页",
+          "view": [
+            1440,
+            900
+          ],
+          "time": "Thu Dec 17 2026 11:05:18 GMT+0800 (中国标准时间)",
+          "utc": "2026-12-17T03:05:18.365Z",
+          "width": 1440,
+          "focus": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\n出口合同\n采",
+          "active": {
+            "tag": "BODY",
+            "name": "D-DUTCH新裴贸易业务管理系统工作台基础资料订单流程出口合同采购合同出口报价",
+            "inside": false,
+            "hit": true,
+            "b": [
+              0,
+              0,
+              1440,
+              900
+            ],
+            "outline": "rgb(32, 36, 44) none 3px",
+            "shadow": "none",
+            "mask": false
+          },
+          "filter": ""
+        },
+        "backShot": "screenshots/sales-quotations-cancel-return-1440.png",
+        "tab": {
+          "tag": "BODY",
+          "name": "D-DUTCH新裴贸易业务管理系统工作台基础资料订单流程出口合同采购合同出口报价",
+          "inside": false,
+          "hit": true,
+          "b": [
+            0,
+            0,
+            1440,
+            900
+          ],
+          "outline": "rgb(32, 36, 44) none 3px",
+          "shadow": "none",
+          "mask": false
+        }
+      },
+      {
+        "mode": "close",
+        "filtered": {
+          "path": "/sales/quotations?q=QT-9JKQ6X",
+          "body": "业务模块\n\n出口报价\n72\n报价单\n1\n待审批\n0\n已审批\n0\n报价金额\nUSD 1.00\n报价单列表\n报价搜索\n审批状态\n全部状态\n客户筛选\n从客户资料筛选\n查询\n新增出口报价\n报价单号\t状态\t客户\t贸易条款\t金额\t合同\t入口\n\n报价单号\n\t\n状态\n\t\n客户\n\t\n贸易条款\n\t\n金额\n\t\n合同\n\t\n入口\n\nQT-9JKQ6X\t草稿\tUIQA517 分页测试客户 UIQA517-C-01\tFOB Ningbo\tUSD 1.00\t-\t\n查看详情\n共 1 条\n1\n50 条/页",
+          "view": [
+            1440,
+            900
+          ],
+          "time": "Thu Dec 17 2026 11:05:21 GMT+0800 (中国标准时间)",
+          "utc": "2026-12-17T03:05:21.268Z",
+          "width": 1440,
+          "focus": "",
+          "active": {
+            "tag": "INPUT",
+            "name": "单号 / 客户 / 产品 / 条款",
+            "inside": false,
+            "hit": true,
+            "b": [
+              281,
+              267.4453125,
+              377.2265625,
+              36
+            ],
+            "outline": "rgb(32, 36, 44) none 0px",
+            "shadow": "color(srgb 0.192157 0.356863 0.839216 / 0.14) 0px 0px 0px 2px",
+            "mask": false
+          },
+          "filter": "QT-9JKQ6X"
+        },
+        "filterShot": "screenshots/sales-quotations-close-filtered-1440.png",
+        "detail": {
+          "path": "/sales/quotations/2c7e5e98-e4f4-497a-be6e-d2dc14ad65be?returnTo=%2Fsales%2Fquotations%3Fq%3DQT-9JKQ6X",
+          "body": "业务模块\n\n出口报价\n72\n报价单\n4\n待审批\n0\n已审批\n1\n报价金额\nUSD 53.00\n报价单明细 QT-9JKQ6X\n返回列表\n状态/日期\n草稿 / 2026-12-15\n客户\nUIQA517 分页测试客户 UIQA517-C-01\n业务员\n未填\n贸易条款\nFOB Ningbo\n报价金额\nUSD 1.00\n审核人\n未审批\n合同号\n未生成\n有效期\n2026-12-15\n报价描述\n\nUIQA517-QT-1440 浏览器验收报价草稿 · UIQA519 保存恢复 QT-9JKQ6X\n\n载入编辑\n审批人\n选择审批人\n提交审批\n审批通过\n打印 / 另存 PDF\n报价确认生成出口合同\n确认日期\n合同号\n生成出口合同\n商品编号\t商品名称\t规格\t型号\t数量\t销售单价\t金额\t货运方式\t运费\n\n商品编号\n\t\n商品名称\n\t\n规格\n\t\n型号\n\t\n数量\n\t\n销售单价\n\t\n金额\n\t\n货运方式\n\t\n运费\n\nUIQA517-P-1440\tUIQA517 测试图册 1440\t-\t-\t1 pcs\t1\t1.00\t海运\t0.00\n历史报价\n0 条\n报价单\t客户\t日期\t状态\t金额\n\n报价单\n\t\n客户\n\t\n日期\n\t\n状态\n\t\n金额\n\n\n暂无历史报价\n采购询价参考\n0 条\n供应商\t参考价\t日期\t来源单号\n暂无采购询价参考\n打样单\n从该报价发起打样\n打样单号\t状态\t最新进度\t样品登记\t日期\n暂无打样单\n寄样关联\n0 条\n寄样单\t客户\t日期\t状态\t快递\n\n寄样单\n\t\n客户\n\t\n日期\n\t\n状态\n\t\n快递\n\n\n暂无寄样关联",
+          "view": [
+            1440,
+            900
+          ],
+          "time": "Thu Dec 17 2026 11:05:23 GMT+0800 (中国标准时间)",
+          "utc": "2026-12-17T03:05:23.215Z",
+          "width": 1440,
+          "focus": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\n出口合同\n采",
+          "active": {
+            "tag": "BODY",
+            "name": "D-DUTCH新裴贸易业务管理系统工作台基础资料订单流程出口合同采购合同出口报价",
+            "inside": false,
+            "hit": true,
+            "b": [
+              0,
+              0,
+              1440,
+              900
+            ],
+            "outline": "rgb(32, 36, 44) none 3px",
+            "shadow": "none",
+            "mask": false
+          },
+          "filter": null
+        },
+        "trigger": {
+          "path": "/sales/quotations/2c7e5e98-e4f4-497a-be6e-d2dc14ad65be?returnTo=%2Fsales%2Fquotations%3Fq%3DQT-9JKQ6X",
+          "body": "业务模块\n\n出口报价\n72\n报价单\n4\n待审批\n0\n已审批\n1\n报价金额\nUSD 53.00\n报价单明细 QT-9JKQ6X\n返回列表\n状态/日期\n草稿 / 2026-12-15\n客户\nUIQA517 分页测试客户 UIQA517-C-01\n业务员\n未填\n贸易条款\nFOB Ningbo\n报价金额\nUSD 1.00\n审核人\n未审批\n合同号\n未生成\n有效期\n2026-12-15\n报价描述\n\nUIQA517-QT-1440 浏览器验收报价草稿 · UIQA519 保存恢复 QT-9JKQ6X\n\n载入编辑\n审批人\n选择审批人\n提交审批\n审批通过\n打印 / 另存 PDF\n报价确认生成出口合同\n确认日期\n合同号\n生成出口合同\n商品编号\t商品名称\t规格\t型号\t数量\t销售单价\t金额\t货运方式\t运费\n\n商品编号\n\t\n商品名称\n\t\n规格\n\t\n型号\n\t\n数量\n\t\n销售单价\n\t\n金额\n\t\n货运方式\n\t\n运费\n\nUIQA517-P-1440\tUIQA517 测试图册 1440\t-\t-\t1 pcs\t1\t1.00\t海运\t0.00\n历史报价\n0 条\n报价单\t客户\t日期\t状态\t金额\n\n报价单\n\t\n客户\n\t\n日期\n\t\n状态\n\t\n金额\n\n\n暂无历史报价\n采购询价参考\n0 条\n供应商\t参考价\t日期\t来源单号\n暂无采购询价参考\n打样单\n从该报价发起打样\n打样单号\t状态\t最新进度\t样品登记\t日期\n暂无打样单\n寄样关联\n0 条\n寄样单\t客户\t日期\t状态\t快递\n\n寄样单\n\t\n客户\n\t\n日期\n\t\n状态\n\t\n快递\n\n\n暂无寄样关联",
+          "view": [
+            1440,
+            900
+          ],
+          "time": "Thu Dec 17 2026 11:05:23 GMT+0800 (中国标准时间)",
+          "utc": "2026-12-17T03:05:23.286Z",
+          "width": 1440,
+          "focus": "载入编辑",
+          "active": {
+            "tag": "BUTTON",
+            "name": "载入编辑",
+            "inside": false,
+            "hit": true,
+            "b": [
+              281,
+              464.375,
+              87.046875,
+              36
+            ],
+            "outline": "rgb(32, 36, 44) none 3px",
+            "shadow": "none",
+            "mask": false
+          },
+          "filter": null
+        },
+        "detailShot": "screenshots/sales-quotations-close-detail-1440.png",
+        "modal": {
+          "path": "/sales/quotations",
+          "body": "业务模块\n\n出口报价\n72\n报价单\n4\n待审批\n0\n已审批\n1\n报价金额\nUSD 53.00\n报价单列表\n报价搜索\n审批状态\n全部状态\n客户筛选\n从客户资料筛选\n查询\n新增出口报价\n报价单号\t状态\t客户\t贸易条款\t金额\t合同\t入口\n\n报价单号\n\t\n状态\n\t\n客户\n\t\n贸易条款\n\t\n金额\n\t\n合同\n\t\n入口\n\nQT-9JKQ6X\t草稿\tUIQA517 分页测试客户 UIQA517-C-01\tFOB Ningbo\tUSD 1.00\t-\t\n查看详情\n\nQT-FDJ2GC\t草稿\tUIQA517 分页测试客户 UIQA517-C-03\tFOB Ningbo\tUSD 1.00\t-\t\n查看详情\n\nQT-GF4E7Q\t草稿\tUIQA517 分页测试客户 UIQA517-C-02\tFOB Ningbo\tUSD 1.00\t-\t\n查看详情\n\nQT-A33KVZ\t已生成合同\tQA261112 测试客户\tFOB Ningbo\tUSD 50.00\tEC-5FW46R\t\n查看详情\n共 4 条\n1\n50 条/页",
+          "dialog": "编辑出口报价\n报价单号\n报价日期\n选择客户\nUIQA517-C-01 / UIQA517 分页测试客户 UIQA517-C-01 / 中国\n客户标识\n客户名称\n业务员\n币种\n贸易条款\n有效期\n报价描述\n报价商品明细\n商品\nUIQA517 测试图册 1440\n规格\n型号\n数量\n单位\n销售单价\n货运方式\n海运\n运费\n采购参考供应商\n采购参考价\n明细备注\n取 消\n保存草稿编辑",
+          "view": [
+            1440,
+            900
+          ],
+          "time": "Thu Dec 17 2026 11:05:24 GMT+0800 (中国标准时间)",
+          "utc": "2026-12-17T03:05:24.231Z",
+          "width": 1440,
+          "focus": "",
+          "active": {
+            "tag": "BUTTON",
+            "name": "Close",
+            "inside": true,
+            "hit": true,
+            "b": [
+              1136,
+              112,
+              32,
+              32
+            ],
+            "outline": "rgb(145, 202, 255) solid 3px",
+            "shadow": "none",
+            "mask": true
+          },
+          "filter": ""
+        },
+        "openShot": "screenshots/sales-quotations-close-opened-1440.png",
+        "after": {
+          "path": "/sales/quotations",
+          "body": "业务模块\n\n出口报价\n72\n报价单\n4\n待审批\n0\n已审批\n1\n报价金额\nUSD 53.00\n报价单列表\n报价搜索\n审批状态\n全部状态\n客户筛选\n从客户资料筛选\n查询\n新增出口报价\n报价单号\t状态\t客户\t贸易条款\t金额\t合同\t入口\n\n报价单号\n\t\n状态\n\t\n客户\n\t\n贸易条款\n\t\n金额\n\t\n合同\n\t\n入口\n\nQT-9JKQ6X\t草稿\tUIQA517 分页测试客户 UIQA517-C-01\tFOB Ningbo\tUSD 1.00\t-\t\n查看详情\n\nQT-FDJ2GC\t草稿\tUIQA517 分页测试客户 UIQA517-C-03\tFOB Ningbo\tUSD 1.00\t-\t\n查看详情\n\nQT-GF4E7Q\t草稿\tUIQA517 分页测试客户 UIQA517-C-02\tFOB Ningbo\tUSD 1.00\t-\t\n查看详情\n\nQT-A33KVZ\t已生成合同\tQA261112 测试客户\tFOB Ningbo\tUSD 50.00\tEC-5FW46R\t\n查看详情\n共 4 条\n1\n50 条/页",
+          "view": [
+            1440,
+            900
+          ],
+          "time": "Thu Dec 17 2026 11:05:24 GMT+0800 (中国标准时间)",
+          "utc": "2026-12-17T03:05:24.849Z",
+          "width": 1440,
+          "focus": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\n出口合同\n采",
+          "active": {
+            "tag": "BODY",
+            "name": "D-DUTCH新裴贸易业务管理系统工作台基础资料订单流程出口合同采购合同出口报价",
+            "inside": false,
+            "hit": true,
+            "b": [
+              0,
+              0,
+              1440,
+              900
+            ],
+            "outline": "rgb(32, 36, 44) none 3px",
+            "shadow": "none",
+            "mask": false
+          },
+          "filter": ""
+        },
+        "backShot": "screenshots/sales-quotations-close-return-1440.png",
+        "tab": {
+          "tag": "BODY",
+          "name": "D-DUTCH新裴贸易业务管理系统工作台基础资料订单流程出口合同采购合同出口报价",
+          "inside": false,
+          "hit": true,
+          "b": [
+            0,
+            0,
+            1440,
+            900
+          ],
+          "outline": "rgb(32, 36, 44) none 3px",
+          "shadow": "none",
+          "mask": false
+        }
+      }
+    ],
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/sales/quotations",
+    "id": "D10",
+    "view": [
+      1280,
+      720
+    ],
+    "build": "index-D4MyNGLi.js",
+    "events": [
+      {
+        "mode": "escape",
+        "filtered": {
+          "path": "/sales/quotations?q=QT-9JKQ6X",
+          "body": "业务模块\n\n出口报价\n72\n报价单\n1\n待审批\n0\n已审批\n0\n报价金额\nUSD 1.00\n报价单列表\n报价搜索\n审批状态\n全部状态\n客户筛选\n从客户资料筛选\n查询\n新增出口报价\n报价单号\t状态\t客户\t贸易条款\t金额\t合同\t入口\n\n报价单号\n\t\n状态\n\t\n客户\n\t\n贸易条款\n\t\n金额\n\t\n合同\n\t\n入口\n\nQT-9JKQ6X\t草稿\tUIQA517 分页测试客户 UIQA517-C-01\tFOB Ningbo\tUSD 1.00\t-\t\n查看详情\n共 1 条\n1\n50 条/页",
+          "view": [
+            1280,
+            720
+          ],
+          "time": "Thu Dec 17 2026 11:05:28 GMT+0800 (中国标准时间)",
+          "utc": "2026-12-17T03:05:28.055Z",
+          "width": 1280,
+          "focus": "",
+          "active": {
+            "tag": "INPUT",
+            "name": "单号 / 客户 / 产品 / 条款",
+            "inside": false,
+            "hit": true,
+            "b": [
+              281,
+              267.4453125,
+              301.4296875,
+              36
+            ],
+            "outline": "rgb(32, 36, 44) none 0px",
+            "shadow": "color(srgb 0.192157 0.356863 0.839216 / 0.14) 0px 0px 0px 2px",
+            "mask": false
+          },
+          "filter": "QT-9JKQ6X"
+        },
+        "filterShot": "screenshots/sales-quotations-escape-filtered-1280.png",
+        "detail": {
+          "path": "/sales/quotations/2c7e5e98-e4f4-497a-be6e-d2dc14ad65be?returnTo=%2Fsales%2Fquotations%3Fq%3DQT-9JKQ6X",
+          "body": "业务模块\n\n出口报价\n72\n报价单\n4\n待审批\n0\n已审批\n1\n报价金额\nUSD 53.00\n报价单明细 QT-9JKQ6X\n返回列表\n状态/日期\n草稿 / 2026-12-15\n客户\nUIQA517 分页测试客户 UIQA517-C-01\n业务员\n未填\n贸易条款\nFOB Ningbo\n报价金额\nUSD 1.00\n审核人\n未审批\n合同号\n未生成\n有效期\n2026-12-15\n报价描述\n\nUIQA517-QT-1440 浏览器验收报价草稿 · UIQA519 保存恢复 QT-9JKQ6X\n\n载入编辑\n审批人\n选择审批人\n提交审批\n审批通过\n打印 / 另存 PDF\n报价确认生成出口合同\n确认日期\n合同号\n生成出口合同\n商品编号\t商品名称\t规格\t型号\t数量\t销售单价\t金额\t货运方式\t运费\n\n商品编号\n\t\n商品名称\n\t\n规格\n\t\n型号\n\t\n数量\n\t\n销售单价\n\t\n金额\n\t\n货运方式\n\t\n运费\n\nUIQA517-P-1440\tUIQA517 测试图册 1440\t-\t-\t1 pcs\t1\t1.00\t海运\t0.00\n历史报价\n0 条\n报价单\t客户\t日期\t状态\t金额\n\n报价单\n\t\n客户\n\t\n日期\n\t\n状态\n\t\n金额\n\n\n暂无历史报价\n采购询价参考\n0 条\n供应商\t参考价\t日期\t来源单号\n暂无采购询价参考\n打样单\n从该报价发起打样\n打样单号\t状态\t最新进度\t样品登记\t日期\n暂无打样单\n寄样关联\n0 条\n寄样单\t客户\t日期\t状态\t快递\n\n寄样单\n\t\n客户\n\t\n日期\n\t\n状态\n\t\n快递\n\n\n暂无寄样关联",
+          "view": [
+            1280,
+            720
+          ],
+          "time": "Thu Dec 17 2026 11:05:29 GMT+0800 (中国标准时间)",
+          "utc": "2026-12-17T03:05:29.303Z",
+          "width": 1280,
+          "focus": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\n出口合同\n采",
+          "active": {
+            "tag": "BODY",
+            "name": "D-DUTCH新裴贸易业务管理系统工作台基础资料订单流程出口合同采购合同出口报价",
+            "inside": false,
+            "hit": true,
+            "b": [
+              0,
+              0,
+              1280,
+              720
+            ],
+            "outline": "rgb(32, 36, 44) none 3px",
+            "shadow": "none",
+            "mask": false
+          },
+          "filter": null
+        },
+        "trigger": {
+          "path": "/sales/quotations/2c7e5e98-e4f4-497a-be6e-d2dc14ad65be?returnTo=%2Fsales%2Fquotations%3Fq%3DQT-9JKQ6X",
+          "body": "业务模块\n\n出口报价\n72\n报价单\n4\n待审批\n0\n已审批\n1\n报价金额\nUSD 53.00\n报价单明细 QT-9JKQ6X\n返回列表\n状态/日期\n草稿 / 2026-12-15\n客户\nUIQA517 分页测试客户 UIQA517-C-01\n业务员\n未填\n贸易条款\nFOB Ningbo\n报价金额\nUSD 1.00\n审核人\n未审批\n合同号\n未生成\n有效期\n2026-12-15\n报价描述\n\nUIQA517-QT-1440 浏览器验收报价草稿 · UIQA519 保存恢复 QT-9JKQ6X\n\n载入编辑\n审批人\n选择审批人\n提交审批\n审批通过\n打印 / 另存 PDF\n报价确认生成出口合同\n确认日期\n合同号\n生成出口合同\n商品编号\t商品名称\t规格\t型号\t数量\t销售单价\t金额\t货运方式\t运费\n\n商品编号\n\t\n商品名称\n\t\n规格\n\t\n型号\n\t\n数量\n\t\n销售单价\n\t\n金额\n\t\n货运方式\n\t\n运费\n\nUIQA517-P-1440\tUIQA517 测试图册 1440\t-\t-\t1 pcs\t1\t1.00\t海运\t0.00\n历史报价\n0 条\n报价单\t客户\t日期\t状态\t金额\n\n报价单\n\t\n客户\n\t\n日期\n\t\n状态\n\t\n金额\n\n\n暂无历史报价\n采购询价参考\n0 条\n供应商\t参考价\t日期\t来源单号\n暂无采购询价参考\n打样单\n从该报价发起打样\n打样单号\t状态\t最新进度\t样品登记\t日期\n暂无打样单\n寄样关联\n0 条\n寄样单\t客户\t日期\t状态\t快递\n\n寄样单\n\t\n客户\n\t\n日期\n\t\n状态\n\t\n快递\n\n\n暂无寄样关联",
+          "view": [
+            1280,
+            720
+          ],
+          "time": "Thu Dec 17 2026 11:05:29 GMT+0800 (中国标准时间)",
+          "utc": "2026-12-17T03:05:29.353Z",
+          "width": 1280,
+          "focus": "载入编辑",
+          "active": {
+            "tag": "BUTTON",
+            "name": "载入编辑",
+            "inside": false,
+            "hit": true,
+            "b": [
+              281,
+              479.3203125,
+              87.046875,
+              36
+            ],
+            "outline": "rgb(32, 36, 44) none 3px",
+            "shadow": "none",
+            "mask": false
+          },
+          "filter": null
+        },
+        "detailShot": "screenshots/sales-quotations-escape-detail-1280.png",
+        "modal": {
+          "path": "/sales/quotations",
+          "body": "业务模块\n\n出口报价\n72\n报价单\n4\n待审批\n0\n已审批\n1\n报价金额\nUSD 53.00\n报价单列表\n报价搜索\n审批状态\n全部状态\n客户筛选\n从客户资料筛选\n查询\n新增出口报价\n报价单号\t状态\t客户\t贸易条款\t金额\t合同\t入口\n\n报价单号\n\t\n状态\n\t\n客户\n\t\n贸易条款\n\t\n金额\n\t\n合同\n\t\n入口\n\nQT-9JKQ6X\t草稿\tUIQA517 分页测试客户 UIQA517-C-01\tFOB Ningbo\tUSD 1.00\t-\t\n查看详情\n\nQT-FDJ2GC\t草稿\tUIQA517 分页测试客户 UIQA517-C-03\tFOB Ningbo\tUSD 1.00\t-\t\n查看详情\n\nQT-GF4E7Q\t草稿\tUIQA517 分页测试客户 UIQA517-C-02\tFOB Ningbo\tUSD 1.00\t-\t\n查看详情\n\nQT-A33KVZ\t已生成合同\tQA261112 测试客户\tFOB Ningbo\tUSD 50.00\tEC-5FW46R\t\n查看详情\n共 4 条\n1\n50 条/页",
+          "dialog": "编辑出口报价\n报价单号\n报价日期\n选择客户\nUIQA517-C-01 / UIQA517 分页测试客户 UIQA517-C-01 / 中国\n客户标识\n客户名称\n业务员\n币种\n贸易条款\n有效期\n报价描述\n报价商品明细\n商品\nUIQA517 测试图册 1440\n规格\n型号\n数量\n单位\n销售单价\n货运方式\n海运\n运费\n采购参考供应商\n采购参考价\n明细备注\n取 消\n保存草稿编辑",
+          "view": [
+            1280,
+            720
+          ],
+          "time": "Thu Dec 17 2026 11:05:29 GMT+0800 (中国标准时间)",
+          "utc": "2026-12-17T03:05:29.876Z",
+          "width": 1280,
+          "focus": "",
+          "active": {
+            "tag": "BUTTON",
+            "name": "Close",
+            "inside": true,
+            "hit": true,
+            "b": [
+              1056,
+              112,
+              32,
+              32
+            ],
+            "outline": "rgb(145, 202, 255) solid 3px",
+            "shadow": "none",
+            "mask": true
+          },
+          "filter": ""
+        },
+        "openShot": "screenshots/sales-quotations-escape-opened-1280.png",
+        "after": {
+          "path": "/sales/quotations",
+          "body": "业务模块\n\n出口报价\n72\n报价单\n4\n待审批\n0\n已审批\n1\n报价金额\nUSD 53.00\n报价单列表\n报价搜索\n审批状态\n全部状态\n客户筛选\n从客户资料筛选\n查询\n新增出口报价\n报价单号\t状态\t客户\t贸易条款\t金额\t合同\t入口\n\n报价单号\n\t\n状态\n\t\n客户\n\t\n贸易条款\n\t\n金额\n\t\n合同\n\t\n入口\n\nQT-9JKQ6X\t草稿\tUIQA517 分页测试客户 UIQA517-C-01\tFOB Ningbo\tUSD 1.00\t-\t\n查看详情\n\nQT-FDJ2GC\t草稿\tUIQA517 分页测试客户 UIQA517-C-03\tFOB Ningbo\tUSD 1.00\t-\t\n查看详情\n\nQT-GF4E7Q\t草稿\tUIQA517 分页测试客户 UIQA517-C-02\tFOB Ningbo\tUSD 1.00\t-\t\n查看详情\n\nQT-A33KVZ\t已生成合同\tQA261112 测试客户\tFOB Ningbo\tUSD 50.00\tEC-5FW46R\t\n查看详情\n共 4 条\n1\n50 条/页",
+          "view": [
+            1280,
+            720
+          ],
+          "time": "Thu Dec 17 2026 11:05:30 GMT+0800 (中国标准时间)",
+          "utc": "2026-12-17T03:05:30.520Z",
+          "width": 1280,
+          "focus": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\n出口合同\n采",
+          "active": {
+            "tag": "BODY",
+            "name": "D-DUTCH新裴贸易业务管理系统工作台基础资料订单流程出口合同采购合同出口报价",
+            "inside": false,
+            "hit": true,
+            "b": [
+              0,
+              0,
+              1280,
+              720
+            ],
+            "outline": "rgb(32, 36, 44) none 3px",
+            "shadow": "none",
+            "mask": false
+          },
+          "filter": ""
+        },
+        "backShot": "screenshots/sales-quotations-escape-return-1280.png",
+        "tab": {
+          "tag": "BODY",
+          "name": "D-DUTCH新裴贸易业务管理系统工作台基础资料订单流程出口合同采购合同出口报价",
+          "inside": false,
+          "hit": true,
+          "b": [
+            0,
+            0,
+            1280,
+            720
+          ],
+          "outline": "rgb(32, 36, 44) none 3px",
+          "shadow": "none",
+          "mask": false
+        }
+      },
+      {
+        "mode": "cancel",
+        "filtered": {
+          "path": "/sales/quotations?q=QT-9JKQ6X",
+          "body": "业务模块\n\n出口报价\n72\n报价单\n1\n待审批\n0\n已审批\n0\n报价金额\nUSD 1.00\n报价单列表\n报价搜索\n审批状态\n全部状态\n客户筛选\n从客户资料筛选\n查询\n新增出口报价\n报价单号\t状态\t客户\t贸易条款\t金额\t合同\t入口\n\n报价单号\n\t\n状态\n\t\n客户\n\t\n贸易条款\n\t\n金额\n\t\n合同\n\t\n入口\n\nQT-9JKQ6X\t草稿\tUIQA517 分页测试客户 UIQA517-C-01\tFOB Ningbo\tUSD 1.00\t-\t\n查看详情\n共 1 条\n1\n50 条/页",
+          "view": [
+            1280,
+            720
+          ],
+          "time": "Thu Dec 17 2026 11:05:33 GMT+0800 (中国标准时间)",
+          "utc": "2026-12-17T03:05:33.369Z",
+          "width": 1280,
+          "focus": "",
+          "active": {
+            "tag": "INPUT",
+            "name": "单号 / 客户 / 产品 / 条款",
+            "inside": false,
+            "hit": true,
+            "b": [
+              281,
+              267.4453125,
+              301.4296875,
+              36
+            ],
+            "outline": "rgb(32, 36, 44) none 0px",
+            "shadow": "color(srgb 0.192157 0.356863 0.839216 / 0.14) 0px 0px 0px 2px",
+            "mask": false
+          },
+          "filter": "QT-9JKQ6X"
+        },
+        "filterShot": "screenshots/sales-quotations-cancel-filtered-1280.png",
+        "detail": {
+          "path": "/sales/quotations/2c7e5e98-e4f4-497a-be6e-d2dc14ad65be?returnTo=%2Fsales%2Fquotations%3Fq%3DQT-9JKQ6X",
+          "body": "业务模块\n\n出口报价\n72\n报价单\n4\n待审批\n0\n已审批\n1\n报价金额\nUSD 53.00\n报价单明细 QT-9JKQ6X\n返回列表\n状态/日期\n草稿 / 2026-12-15\n客户\nUIQA517 分页测试客户 UIQA517-C-01\n业务员\n未填\n贸易条款\nFOB Ningbo\n报价金额\nUSD 1.00\n审核人\n未审批\n合同号\n未生成\n有效期\n2026-12-15\n报价描述\n\nUIQA517-QT-1440 浏览器验收报价草稿 · UIQA519 保存恢复 QT-9JKQ6X\n\n载入编辑\n审批人\n选择审批人\n提交审批\n审批通过\n打印 / 另存 PDF\n报价确认生成出口合同\n确认日期\n合同号\n生成出口合同\n商品编号\t商品名称\t规格\t型号\t数量\t销售单价\t金额\t货运方式\t运费\n\n商品编号\n\t\n商品名称\n\t\n规格\n\t\n型号\n\t\n数量\n\t\n销售单价\n\t\n金额\n\t\n货运方式\n\t\n运费\n\nUIQA517-P-1440\tUIQA517 测试图册 1440\t-\t-\t1 pcs\t1\t1.00\t海运\t0.00\n历史报价\n0 条\n报价单\t客户\t日期\t状态\t金额\n\n报价单\n\t\n客户\n\t\n日期\n\t\n状态\n\t\n金额\n\n\n暂无历史报价\n采购询价参考\n0 条\n供应商\t参考价\t日期\t来源单号\n暂无采购询价参考\n打样单\n从该报价发起打样\n打样单号\t状态\t最新进度\t样品登记\t日期\n暂无打样单\n寄样关联\n0 条\n寄样单\t客户\t日期\t状态\t快递\n\n寄样单\n\t\n客户\n\t\n日期\n\t\n状态\n\t\n快递\n\n\n暂无寄样关联",
+          "view": [
+            1280,
+            720
+          ],
+          "time": "Thu Dec 17 2026 11:05:34 GMT+0800 (中国标准时间)",
+          "utc": "2026-12-17T03:05:34.178Z",
+          "width": 1280,
+          "focus": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\n出口合同\n采",
+          "active": {
+            "tag": "BODY",
+            "name": "D-DUTCH新裴贸易业务管理系统工作台基础资料订单流程出口合同采购合同出口报价",
+            "inside": false,
+            "hit": true,
+            "b": [
+              0,
+              0,
+              1280,
+              720
+            ],
+            "outline": "rgb(32, 36, 44) none 3px",
+            "shadow": "none",
+            "mask": false
+          },
+          "filter": null
+        },
+        "trigger": {
+          "path": "/sales/quotations/2c7e5e98-e4f4-497a-be6e-d2dc14ad65be?returnTo=%2Fsales%2Fquotations%3Fq%3DQT-9JKQ6X",
+          "body": "业务模块\n\n出口报价\n72\n报价单\n4\n待审批\n0\n已审批\n1\n报价金额\nUSD 53.00\n报价单明细 QT-9JKQ6X\n返回列表\n状态/日期\n草稿 / 2026-12-15\n客户\nUIQA517 分页测试客户 UIQA517-C-01\n业务员\n未填\n贸易条款\nFOB Ningbo\n报价金额\nUSD 1.00\n审核人\n未审批\n合同号\n未生成\n有效期\n2026-12-15\n报价描述\n\nUIQA517-QT-1440 浏览器验收报价草稿 · UIQA519 保存恢复 QT-9JKQ6X\n\n载入编辑\n审批人\n选择审批人\n提交审批\n审批通过\n打印 / 另存 PDF\n报价确认生成出口合同\n确认日期\n合同号\n生成出口合同\n商品编号\t商品名称\t规格\t型号\t数量\t销售单价\t金额\t货运方式\t运费\n\n商品编号\n\t\n商品名称\n\t\n规格\n\t\n型号\n\t\n数量\n\t\n销售单价\n\t\n金额\n\t\n货运方式\n\t\n运费\n\nUIQA517-P-1440\tUIQA517 测试图册 1440\t-\t-\t1 pcs\t1\t1.00\t海运\t0.00\n历史报价\n0 条\n报价单\t客户\t日期\t状态\t金额\n\n报价单\n\t\n客户\n\t\n日期\n\t\n状态\n\t\n金额\n\n\n暂无历史报价\n采购询价参考\n0 条\n供应商\t参考价\t日期\t来源单号\n暂无采购询价参考\n打样单\n从该报价发起打样\n打样单号\t状态\t最新进度\t样品登记\t日期\n暂无打样单\n寄样关联\n0 条\n寄样单\t客户\t日期\t状态\t快递\n\n寄样单\n\t\n客户\n\t\n日期\n\t\n状态\n\t\n快递\n\n\n暂无寄样关联",
+          "view": [
+            1280,
+            720
+          ],
+          "time": "Thu Dec 17 2026 11:05:34 GMT+0800 (中国标准时间)",
+          "utc": "2026-12-17T03:05:34.234Z",
+          "width": 1280,
+          "focus": "载入编辑",
+          "active": {
+            "tag": "BUTTON",
+            "name": "载入编辑",
+            "inside": false,
+            "hit": true,
+            "b": [
+              281,
+              479.3203125,
+              87.046875,
+              36
+            ],
+            "outline": "rgb(32, 36, 44) none 3px",
+            "shadow": "none",
+            "mask": false
+          },
+          "filter": null
+        },
+        "detailShot": "screenshots/sales-quotations-cancel-detail-1280.png",
+        "modal": {
+          "path": "/sales/quotations",
+          "body": "业务模块\n\n出口报价\n72\n报价单\n4\n待审批\n0\n已审批\n1\n报价金额\nUSD 53.00\n报价单列表\n报价搜索\n审批状态\n全部状态\n客户筛选\n从客户资料筛选\n查询\n新增出口报价\n报价单号\t状态\t客户\t贸易条款\t金额\t合同\t入口\n\n报价单号\n\t\n状态\n\t\n客户\n\t\n贸易条款\n\t\n金额\n\t\n合同\n\t\n入口\n\nQT-9JKQ6X\t草稿\tUIQA517 分页测试客户 UIQA517-C-01\tFOB Ningbo\tUSD 1.00\t-\t\n查看详情\n\nQT-FDJ2GC\t草稿\tUIQA517 分页测试客户 UIQA517-C-03\tFOB Ningbo\tUSD 1.00\t-\t\n查看详情\n\nQT-GF4E7Q\t草稿\tUIQA517 分页测试客户 UIQA517-C-02\tFOB Ningbo\tUSD 1.00\t-\t\n查看详情\n\nQT-A33KVZ\t已生成合同\tQA261112 测试客户\tFOB Ningbo\tUSD 50.00\tEC-5FW46R\t\n查看详情\n共 4 条\n1\n50 条/页",
+          "dialog": "编辑出口报价\n报价单号\n报价日期\n选择客户\nUIQA517-C-01 / UIQA517 分页测试客户 UIQA517-C-01 / 中国\n客户标识\n客户名称\n业务员\n币种\n贸易条款\n有效期\n报价描述\n报价商品明细\n商品\nUIQA517 测试图册 1440\n规格\n型号\n数量\n单位\n销售单价\n货运方式\n海运\n运费\n采购参考供应商\n采购参考价\n明细备注\n取 消\n保存草稿编辑",
+          "view": [
+            1280,
+            720
+          ],
+          "time": "Thu Dec 17 2026 11:05:34 GMT+0800 (中国标准时间)",
+          "utc": "2026-12-17T03:05:34.810Z",
+          "width": 1280,
+          "focus": "",
+          "active": {
+            "tag": "BUTTON",
+            "name": "Close",
+            "inside": true,
+            "hit": true,
+            "b": [
+              1056,
+              112,
+              32,
+              32
+            ],
+            "outline": "rgb(145, 202, 255) solid 3px",
+            "shadow": "none",
+            "mask": true
+          },
+          "filter": ""
+        },
+        "openShot": "screenshots/sales-quotations-cancel-opened-1280.png",
+        "after": {
+          "path": "/sales/quotations",
+          "body": "业务模块\n\n出口报价\n72\n报价单\n4\n待审批\n0\n已审批\n1\n报价金额\nUSD 53.00\n报价单列表\n报价搜索\n审批状态\n全部状态\n客户筛选\n从客户资料筛选\n查询\n新增出口报价\n报价单号\t状态\t客户\t贸易条款\t金额\t合同\t入口\n\n报价单号\n\t\n状态\n\t\n客户\n\t\n贸易条款\n\t\n金额\n\t\n合同\n\t\n入口\n\nQT-9JKQ6X\t草稿\tUIQA517 分页测试客户 UIQA517-C-01\tFOB Ningbo\tUSD 1.00\t-\t\n查看详情\n\nQT-FDJ2GC\t草稿\tUIQA517 分页测试客户 UIQA517-C-03\tFOB Ningbo\tUSD 1.00\t-\t\n查看详情\n\nQT-GF4E7Q\t草稿\tUIQA517 分页测试客户 UIQA517-C-02\tFOB Ningbo\tUSD 1.00\t-\t\n查看详情\n\nQT-A33KVZ\t已生成合同\tQA261112 测试客户\tFOB Ningbo\tUSD 50.00\tEC-5FW46R\t\n查看详情\n共 4 条\n1\n50 条/页",
+          "view": [
+            1280,
+            720
+          ],
+          "time": "Thu Dec 17 2026 11:05:35 GMT+0800 (中国标准时间)",
+          "utc": "2026-12-17T03:05:35.565Z",
+          "width": 1280,
+          "focus": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\n出口合同\n采",
+          "active": {
+            "tag": "BODY",
+            "name": "D-DUTCH新裴贸易业务管理系统工作台基础资料订单流程出口合同采购合同出口报价",
+            "inside": false,
+            "hit": true,
+            "b": [
+              0,
+              0,
+              1280,
+              720
+            ],
+            "outline": "rgb(32, 36, 44) none 3px",
+            "shadow": "none",
+            "mask": false
+          },
+          "filter": ""
+        },
+        "backShot": "screenshots/sales-quotations-cancel-return-1280.png",
+        "tab": {
+          "tag": "BODY",
+          "name": "D-DUTCH新裴贸易业务管理系统工作台基础资料订单流程出口合同采购合同出口报价",
+          "inside": false,
+          "hit": true,
+          "b": [
+            0,
+            0,
+            1280,
+            720
+          ],
+          "outline": "rgb(32, 36, 44) none 3px",
+          "shadow": "none",
+          "mask": false
+        }
+      },
+      {
+        "mode": "close",
+        "filtered": {
+          "path": "/sales/quotations?q=QT-9JKQ6X",
+          "body": "业务模块\n\n出口报价\n72\n报价单\n1\n待审批\n0\n已审批\n0\n报价金额\nUSD 1.00\n报价单列表\n报价搜索\n审批状态\n全部状态\n客户筛选\n从客户资料筛选\n查询\n新增出口报价\n报价单号\t状态\t客户\t贸易条款\t金额\t合同\t入口\n\n报价单号\n\t\n状态\n\t\n客户\n\t\n贸易条款\n\t\n金额\n\t\n合同\n\t\n入口\n\nQT-9JKQ6X\t草稿\tUIQA517 分页测试客户 UIQA517-C-01\tFOB Ningbo\tUSD 1.00\t-\t\n查看详情\n共 1 条\n1\n50 条/页",
+          "view": [
+            1280,
+            720
+          ],
+          "time": "Thu Dec 17 2026 11:05:38 GMT+0800 (中国标准时间)",
+          "utc": "2026-12-17T03:05:38.574Z",
+          "width": 1280,
+          "focus": "",
+          "active": {
+            "tag": "INPUT",
+            "name": "单号 / 客户 / 产品 / 条款",
+            "inside": false,
+            "hit": true,
+            "b": [
+              281,
+              267.4453125,
+              301.4296875,
+              36
+            ],
+            "outline": "rgb(32, 36, 44) none 0px",
+            "shadow": "color(srgb 0.192157 0.356863 0.839216 / 0.14) 0px 0px 0px 2px",
+            "mask": false
+          },
+          "filter": "QT-9JKQ6X"
+        },
+        "filterShot": "screenshots/sales-quotations-close-filtered-1280.png",
+        "detail": {
+          "path": "/sales/quotations/2c7e5e98-e4f4-497a-be6e-d2dc14ad65be?returnTo=%2Fsales%2Fquotations%3Fq%3DQT-9JKQ6X",
+          "body": "业务模块\n\n出口报价\n72\n报价单\n4\n待审批\n0\n已审批\n1\n报价金额\nUSD 53.00\n报价单明细 QT-9JKQ6X\n返回列表\n状态/日期\n草稿 / 2026-12-15\n客户\nUIQA517 分页测试客户 UIQA517-C-01\n业务员\n未填\n贸易条款\nFOB Ningbo\n报价金额\nUSD 1.00\n审核人\n未审批\n合同号\n未生成\n有效期\n2026-12-15\n报价描述\n\nUIQA517-QT-1440 浏览器验收报价草稿 · UIQA519 保存恢复 QT-9JKQ6X\n\n载入编辑\n审批人\n选择审批人\n提交审批\n审批通过\n打印 / 另存 PDF\n报价确认生成出口合同\n确认日期\n合同号\n生成出口合同\n商品编号\t商品名称\t规格\t型号\t数量\t销售单价\t金额\t货运方式\t运费\n\n商品编号\n\t\n商品名称\n\t\n规格\n\t\n型号\n\t\n数量\n\t\n销售单价\n\t\n金额\n\t\n货运方式\n\t\n运费\n\nUIQA517-P-1440\tUIQA517 测试图册 1440\t-\t-\t1 pcs\t1\t1.00\t海运\t0.00\n历史报价\n0 条\n报价单\t客户\t日期\t状态\t金额\n\n报价单\n\t\n客户\n\t\n日期\n\t\n状态\n\t\n金额\n\n\n暂无历史报价\n采购询价参考\n0 条\n供应商\t参考价\t日期\t来源单号\n暂无采购询价参考\n打样单\n从该报价发起打样\n打样单号\t状态\t最新进度\t样品登记\t日期\n暂无打样单\n寄样关联\n0 条\n寄样单\t客户\t日期\t状态\t快递\n\n寄样单\n\t\n客户\n\t\n日期\n\t\n状态\n\t\n快递\n\n\n暂无寄样关联",
+          "view": [
+            1280,
+            720
+          ],
+          "time": "Thu Dec 17 2026 11:05:39 GMT+0800 (中国标准时间)",
+          "utc": "2026-12-17T03:05:39.493Z",
+          "width": 1280,
+          "focus": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\n出口合同\n采",
+          "active": {
+            "tag": "BODY",
+            "name": "D-DUTCH新裴贸易业务管理系统工作台基础资料订单流程出口合同采购合同出口报价",
+            "inside": false,
+            "hit": true,
+            "b": [
+              0,
+              0,
+              1280,
+              720
+            ],
+            "outline": "rgb(32, 36, 44) none 3px",
+            "shadow": "none",
+            "mask": false
+          },
+          "filter": null
+        },
+        "trigger": {
+          "path": "/sales/quotations/2c7e5e98-e4f4-497a-be6e-d2dc14ad65be?returnTo=%2Fsales%2Fquotations%3Fq%3DQT-9JKQ6X",
+          "body": "业务模块\n\n出口报价\n72\n报价单\n4\n待审批\n0\n已审批\n1\n报价金额\nUSD 53.00\n报价单明细 QT-9JKQ6X\n返回列表\n状态/日期\n草稿 / 2026-12-15\n客户\nUIQA517 分页测试客户 UIQA517-C-01\n业务员\n未填\n贸易条款\nFOB Ningbo\n报价金额\nUSD 1.00\n审核人\n未审批\n合同号\n未生成\n有效期\n2026-12-15\n报价描述\n\nUIQA517-QT-1440 浏览器验收报价草稿 · UIQA519 保存恢复 QT-9JKQ6X\n\n载入编辑\n审批人\n选择审批人\n提交审批\n审批通过\n打印 / 另存 PDF\n报价确认生成出口合同\n确认日期\n合同号\n生成出口合同\n商品编号\t商品名称\t规格\t型号\t数量\t销售单价\t金额\t货运方式\t运费\n\n商品编号\n\t\n商品名称\n\t\n规格\n\t\n型号\n\t\n数量\n\t\n销售单价\n\t\n金额\n\t\n货运方式\n\t\n运费\n\nUIQA517-P-1440\tUIQA517 测试图册 1440\t-\t-\t1 pcs\t1\t1.00\t海运\t0.00\n历史报价\n0 条\n报价单\t客户\t日期\t状态\t金额\n\n报价单\n\t\n客户\n\t\n日期\n\t\n状态\n\t\n金额\n\n\n暂无历史报价\n采购询价参考\n0 条\n供应商\t参考价\t日期\t来源单号\n暂无采购询价参考\n打样单\n从该报价发起打样\n打样单号\t状态\t最新进度\t样品登记\t日期\n暂无打样单\n寄样关联\n0 条\n寄样单\t客户\t日期\t状态\t快递\n\n寄样单\n\t\n客户\n\t\n日期\n\t\n状态\n\t\n快递\n\n\n暂无寄样关联",
+          "view": [
+            1280,
+            720
+          ],
+          "time": "Thu Dec 17 2026 11:05:39 GMT+0800 (中国标准时间)",
+          "utc": "2026-12-17T03:05:39.539Z",
+          "width": 1280,
+          "focus": "载入编辑",
+          "active": {
+            "tag": "BUTTON",
+            "name": "载入编辑",
+            "inside": false,
+            "hit": true,
+            "b": [
+              281,
+              479.3203125,
+              87.046875,
+              36
+            ],
+            "outline": "rgb(32, 36, 44) none 3px",
+            "shadow": "none",
+            "mask": false
+          },
+          "filter": null
+        },
+        "detailShot": "screenshots/sales-quotations-close-detail-1280.png",
+        "modal": {
+          "path": "/sales/quotations",
+          "body": "业务模块\n\n出口报价\n72\n报价单\n4\n待审批\n0\n已审批\n1\n报价金额\nUSD 53.00\n报价单列表\n报价搜索\n审批状态\n全部状态\n客户筛选\n从客户资料筛选\n查询\n新增出口报价\n报价单号\t状态\t客户\t贸易条款\t金额\t合同\t入口\n\n报价单号\n\t\n状态\n\t\n客户\n\t\n贸易条款\n\t\n金额\n\t\n合同\n\t\n入口\n\nQT-9JKQ6X\t草稿\tUIQA517 分页测试客户 UIQA517-C-01\tFOB Ningbo\tUSD 1.00\t-\t\n查看详情\n\nQT-FDJ2GC\t草稿\tUIQA517 分页测试客户 UIQA517-C-03\tFOB Ningbo\tUSD 1.00\t-\t\n查看详情\n\nQT-GF4E7Q\t草稿\tUIQA517 分页测试客户 UIQA517-C-02\tFOB Ningbo\tUSD 1.00\t-\t\n查看详情\n\nQT-A33KVZ\t已生成合同\tQA261112 测试客户\tFOB Ningbo\tUSD 50.00\tEC-5FW46R\t\n查看详情\n共 4 条\n1\n50 条/页",
+          "dialog": "编辑出口报价\n报价单号\n报价日期\n选择客户\nUIQA517-C-01 / UIQA517 分页测试客户 UIQA517-C-01 / 中国\n客户标识\n客户名称\n业务员\n币种\n贸易条款\n有效期\n报价描述\n报价商品明细\n商品\nUIQA517 测试图册 1440\n规格\n型号\n数量\n单位\n销售单价\n货运方式\n海运\n运费\n采购参考供应商\n采购参考价\n明细备注\n取 消\n保存草稿编辑",
+          "view": [
+            1280,
+            720
+          ],
+          "time": "Thu Dec 17 2026 11:05:40 GMT+0800 (中国标准时间)",
+          "utc": "2026-12-17T03:05:40.079Z",
+          "width": 1280,
+          "focus": "",
+          "active": {
+            "tag": "BUTTON",
+            "name": "Close",
+            "inside": true,
+            "hit": true,
+            "b": [
+              1056,
+              112,
+              32,
+              32
+            ],
+            "outline": "rgb(145, 202, 255) solid 3px",
+            "shadow": "none",
+            "mask": true
+          },
+          "filter": ""
+        },
+        "openShot": "screenshots/sales-quotations-close-opened-1280.png",
+        "after": {
+          "path": "/sales/quotations",
+          "body": "业务模块\n\n出口报价\n72\n报价单\n4\n待审批\n0\n已审批\n1\n报价金额\nUSD 53.00\n报价单列表\n报价搜索\n审批状态\n全部状态\n客户筛选\n从客户资料筛选\n查询\n新增出口报价\n报价单号\t状态\t客户\t贸易条款\t金额\t合同\t入口\n\n报价单号\n\t\n状态\n\t\n客户\n\t\n贸易条款\n\t\n金额\n\t\n合同\n\t\n入口\n\nQT-9JKQ6X\t草稿\tUIQA517 分页测试客户 UIQA517-C-01\tFOB Ningbo\tUSD 1.00\t-\t\n查看详情\n\nQT-FDJ2GC\t草稿\tUIQA517 分页测试客户 UIQA517-C-03\tFOB Ningbo\tUSD 1.00\t-\t\n查看详情\n\nQT-GF4E7Q\t草稿\tUIQA517 分页测试客户 UIQA517-C-02\tFOB Ningbo\tUSD 1.00\t-\t\n查看详情\n\nQT-A33KVZ\t已生成合同\tQA261112 测试客户\tFOB Ningbo\tUSD 50.00\tEC-5FW46R\t\n查看详情\n共 4 条\n1\n50 条/页",
+          "view": [
+            1280,
+            720
+          ],
+          "time": "Thu Dec 17 2026 11:05:40 GMT+0800 (中国标准时间)",
+          "utc": "2026-12-17T03:05:40.601Z",
+          "width": 1280,
+          "focus": "D-DUTCH\n新裴贸易\n业务管理系统\n工作台\n基础资料\n订单流程\n出口合同\n采",
+          "active": {
+            "tag": "BODY",
+            "name": "D-DUTCH新裴贸易业务管理系统工作台基础资料订单流程出口合同采购合同出口报价",
+            "inside": false,
+            "hit": true,
+            "b": [
+              0,
+              0,
+              1280,
+              720
+            ],
+            "outline": "rgb(32, 36, 44) none 3px",
+            "shadow": "none",
+            "mask": false
+          },
+          "filter": ""
+        },
+        "backShot": "screenshots/sales-quotations-close-return-1280.png",
+        "tab": {
+          "tag": "BODY",
+          "name": "D-DUTCH新裴贸易业务管理系统工作台基础资料订单流程出口合同采购合同出口报价",
+          "inside": false,
+          "hit": true,
+          "b": [
+            0,
+            0,
+            1280,
+            720
+          ],
+          "outline": "rgb(32, 36, 44) none 3px",
+          "shadow": "none",
+          "mask": false
+        }
+      }
+    ],
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/sales/quotations",
+    "id": "D10",
+    "view": [
+      390,
+      844
+    ],
+    "build": "index-D4MyNGLi.js",
+    "events": [
+      {
+        "mode": "escape",
+        "filtered": {
+          "path": "/sales/quotations?q=QT-9JKQ6X",
+          "body": "业务模块\n\n出口报价\n72\n报价单\n1\n待审批\n0\n已审批\n0\n报价金额\nUSD 1.00\n报价单列表\n报价搜索\n审批状态\n全部状态\n客户筛选\n从客户资料筛选\n查询\n新增出口报价\n报价单号\t状态\t客户\t贸易条款\t金额\t合同\t入口\n\n报价单号\n\t\n状态\n\t\n客户\n\t\n贸易条款\n\t\n金额\n\t\n合同\n\t\n入口\n\nQT-9JKQ6X\t草稿\tUIQA517 分页测试客户 UIQA517-C-01\tFOB Ningbo\tUSD 1.00\t-\t\n查看详情\n共 1 条\n1",
+          "view": [
+            390,
+            844
+          ],
+          "time": "Thu Dec 17 2026 11:05:43 GMT+0800 (中国标准时间)",
+          "utc": "2026-12-17T03:05:43.813Z",
+          "width": 390,
+          "focus": "",
+          "active": {
+            "tag": "INPUT",
+            "name": "单号 / 客户 / 产品 / 条款",
+            "inside": false,
+            "hit": true,
+            "b": [
+              31,
+              403.2890625,
+              328,
+              44
+            ],
+            "outline": "rgb(32, 36, 44) none 0px",
+            "shadow": "color(srgb 0.192157 0.356863 0.839216 / 0.14) 0px 0px 0px 2px",
+            "mask": false
+          },
+          "filter": "QT-9JKQ6X"
+        },
+        "filterShot": "screenshots/sales-quotations-escape-filtered-390.png",
+        "detail": {
+          "path": "/sales/quotations/2c7e5e98-e4f4-497a-be6e-d2dc14ad65be?returnTo=%2Fsales%2Fquotations%3Fq%3DQT-9JKQ6X",
+          "body": "业务模块\n\n出口报价\n72\n报价单\n4\n待审批\n0\n已审批\n1\n报价金额\nUSD 53.00\n报价单明细 QT-9JKQ6X\n返回列表\n状态/日期\n草稿 / 2026-12-15\n客户\nUIQA517 分页测试客户 UIQA517-C-01\n业务员\n未填\n贸易条款\nFOB Ningbo\n报价金额\nUSD 1.00\n审核人\n未审批\n合同号\n未生成\n有效期\n2026-12-15\n报价描述\n\nUIQA517-QT-1440 浏览器验收报价草稿 · UIQA519 保存恢复 QT-9JKQ6X\n\n载入编辑\n审批人\n选择审批人\n提交审批\n审批通过\n打印 / 另存 PDF\n报价确认生成出口合同\n确认日期\n合同号\n生成出口合同\n商品编号\t商品名称\t规格\t型号\t数量\t销售单价\t金额\t货运方式\t运费\n\n商品编号\n\t\n商品名称\n\t\n规格\n\t\n型号\n\t\n数量\n\t\n销售单价\n\t\n金额\n\t\n货运方式\n\t\n运费\n\nUIQA517-P-1440\tUIQA517 测试图册 1440\t-\t-\t1 pcs\t1\t1.00\t海运\t0.00\n历史报价\n0 条\n报价单\t客户\t日期\t状态\t金额\n\n报价单\n\t\n客户\n\t\n日期\n\t\n状态\n\t\n金额\n\n\n暂无历史报价\n采购询价参考\n0 条\n供应商\t参考价\t日期\t来源单号\n暂无采购询价参考\n打样单\n从该报价发起打样\n打样单号\t状态\t最新进度\t样品登记\t日期\n暂无打样单\n寄样关联\n0 条\n寄样单\t客户\t日期\t状态\t快递\n\n寄样单\n\t\n客户\n\t\n日期\n\t\n状态\n\t\n快递\n\n\n暂无寄样关联",
+          "view": [
+            390,
+            844
+          ],
+          "time": "Thu Dec 17 2026 11:05:44 GMT+0800 (中国标准时间)",
+          "utc": "2026-12-17T03:05:44.934Z",
+          "width": 390,
+          "focus": "新裴贸易\n业务管理系统\n导航\n\n业务模块\n\n出口报价\n72\n报价单\n4\n待审批\n",
+          "active": {
+            "tag": "BODY",
+            "name": "新裴贸易业务管理系统导航业务模块出口报价72报价单4待审批0已审批1报价金额US",
+            "inside": false,
+            "hit": true,
+            "b": [
+              0,
+              0,
+              390,
+              844
+            ],
+            "outline": "rgb(32, 36, 44) none 3px",
+            "shadow": "none",
+            "mask": false
+          },
+          "filter": null
+        },
+        "trigger": {
+          "path": "/sales/quotations/2c7e5e98-e4f4-497a-be6e-d2dc14ad65be?returnTo=%2Fsales%2Fquotations%3Fq%3DQT-9JKQ6X",
+          "body": "业务模块\n\n出口报价\n72\n报价单\n4\n待审批\n0\n已审批\n1\n报价金额\nUSD 53.00\n报价单明细 QT-9JKQ6X\n返回列表\n状态/日期\n草稿 / 2026-12-15\n客户\nUIQA517 分页测试客户 UIQA517-C-01\n业务员\n未填\n贸易条款\nFOB Ningbo\n报价金额\nUSD 1.00\n审核人\n未审批\n合同号\n未生成\n有效期\n2026-12-15\n报价描述\n\nUIQA517-QT-1440 浏览器验收报价草稿 · UIQA519 保存恢复 QT-9JKQ6X\n\n载入编辑\n审批人\n选择审批人\n提交审批\n审批通过\n打印 / 另存 PDF\n报价确认生成出口合同\n确认日期\n合同号\n生成出口合同\n商品编号\t商品名称\t规格\t型号\t数量\t销售单价\t金额\t货运方式\t运费\n\n商品编号\n\t\n商品名称\n\t\n规格\n\t\n型号\n\t\n数量\n\t\n销售单价\n\t\n金额\n\t\n货运方式\n\t\n运费\n\nUIQA517-P-1440\tUIQA517 测试图册 1440\t-\t-\t1 pcs\t1\t1.00\t海运\t0.00\n历史报价\n0 条\n报价单\t客户\t日期\t状态\t金额\n\n报价单\n\t\n客户\n\t\n日期\n\t\n状态\n\t\n金额\n\n\n暂无历史报价\n采购询价参考\n0 条\n供应商\t参考价\t日期\t来源单号\n暂无采购询价参考\n打样单\n从该报价发起打样\n打样单号\t状态\t最新进度\t样品登记\t日期\n暂无打样单\n寄样关联\n0 条\n寄样单\t客户\t日期\t状态\t快递\n\n寄样单\n\t\n客户\n\t\n日期\n\t\n状态\n\t\n快递\n\n\n暂无寄样关联",
+          "view": [
+            390,
+            844
+          ],
+          "time": "Thu Dec 17 2026 11:05:44 GMT+0800 (中国标准时间)",
+          "utc": "2026-12-17T03:05:44.968Z",
+          "width": 390,
+          "focus": "载入编辑",
+          "active": {
+            "tag": "BUTTON",
+            "name": "载入编辑",
+            "inside": false,
+            "hit": true,
+            "b": [
+              31,
+              400.171875,
+              87.046875,
+              44
+            ],
+            "outline": "rgb(32, 36, 44) none 3px",
+            "shadow": "none",
+            "mask": false
+          },
+          "filter": null
+        },
+        "detailShot": "screenshots/sales-quotations-escape-detail-390.png",
+        "modal": {
+          "path": "/sales/quotations",
+          "body": "业务模块\n\n出口报价\n72\n报价单\n4\n待审批\n0\n已审批\n1\n报价金额\nUSD 53.00\n报价单列表\n报价搜索\n审批状态\n全部状态\n客户筛选\n从客户资料筛选\n查询\n新增出口报价\n报价单号\t状态\t客户\t贸易条款\t金额\t合同\t入口\n\n报价单号\n\t\n状态\n\t\n客户\n\t\n贸易条款\n\t\n金额\n\t\n合同\n\t\n入口\n\nQT-9JKQ6X\t草稿\tUIQA517 分页测试客户 UIQA517-C-01\tFOB Ningbo\tUSD 1.00\t-\t\n查看详情\n\nQT-FDJ2GC\t草稿\tUIQA517 分页测试客户 UIQA517-C-03\tFOB Ningbo\tUSD 1.00\t-\t\n查看详情\n\nQT-GF4E7Q\t草稿\tUIQA517 分页测试客户 UIQA517-C-02\tFOB Ningbo\tUSD 1.00\t-\t\n查看详情\n\nQT-A33KVZ\t已生成合同\tQA261112 测试客户\tFOB Ningbo\tUSD 50.00\tEC-5FW46R\t\n查看详情\n共 4 条\n1",
+          "dialog": "编辑出口报价\n报价单号\n报价日期\n选择客户\nUIQA517-C-01 / UIQA517 分页测试客户 UIQA517-C-01 / 中国\n客户标识\n客户名称\n业务员\n币种\n贸易条款\n有效期\n报价描述\n报价商品明细\n商品\nUIQA517 测试图册 1440\n规格\n型号\n数量\n单位\n销售单价\n货运方式\n海运\n运费\n采购参考供应商\n采购参考价\n明细备注\n取 消\n保存草稿编辑",
+          "view": [
+            390,
+            844
+          ],
+          "time": "Thu Dec 17 2026 11:05:45 GMT+0800 (中国标准时间)",
+          "utc": "2026-12-17T03:05:45.570Z",
+          "width": 390,
+          "focus": "",
+          "active": {
+            "tag": "BUTTON",
+            "name": "Close",
+            "inside": true,
+            "hit": true,
+            "b": [
+              326,
+              120,
+              44,
+              44
+            ],
+            "outline": "rgb(145, 202, 255) solid 3px",
+            "shadow": "none",
+            "mask": true
+          },
+          "filter": ""
+        },
+        "openShot": "screenshots/sales-quotations-escape-opened-390.png",
+        "after": {
+          "path": "/sales/quotations",
+          "body": "业务模块\n\n出口报价\n72\n报价单\n4\n待审批\n0\n已审批\n1\n报价金额\nUSD 53.00\n报价单列表\n报价搜索\n审批状态\n全部状态\n客户筛选\n从客户资料筛选\n查询\n新增出口报价\n报价单号\t状态\t客户\t贸易条款\t金额\t合同\t入口\n\n报价单号\n\t\n状态\n\t\n客户\n\t\n贸易条款\n\t\n金额\n\t\n合同\n\t\n入口\n\nQT-9JKQ6X\t草稿\tUIQA517 分页测试客户 UIQA517-C-01\tFOB Ningbo\tUSD 1.00\t-\t\n查看详情\n\nQT-FDJ2GC\t草稿\tUIQA517 分页测试客户 UIQA517-C-03\tFOB Ningbo\tUSD 1.00\t-\t\n查看详情\n\nQT-GF4E7Q\t草稿\tUIQA517 分页测试客户 UIQA517-C-02\tFOB Ningbo\tUSD 1.00\t-\t\n查看详情\n\nQT-A33KVZ\t已生成合同\tQA261112 测试客户\tFOB Ningbo\tUSD 50.00\tEC-5FW46R\t\n查看详情\n共 4 条\n1",
+          "view": [
+            390,
+            844
+          ],
+          "time": "Thu Dec 17 2026 11:05:46 GMT+0800 (中国标准时间)",
+          "utc": "2026-12-17T03:05:46.250Z",
+          "width": 390,
+          "focus": "新裴贸易\n业务管理系统\n导航\n\n业务模块\n\n出口报价\n72\n报价单\n4\n待审批\n",
+          "active": {
+            "tag": "BODY",
+            "name": "新裴贸易业务管理系统导航业务模块出口报价72报价单4待审批0已审批1报价金额US",
+            "inside": false,
+            "hit": true,
+            "b": [
+              0,
+              0,
+              390,
+              844
+            ],
+            "outline": "rgb(32, 36, 44) none 3px",
+            "shadow": "none",
+            "mask": false
+          },
+          "filter": ""
+        },
+        "backShot": "screenshots/sales-quotations-escape-return-390.png",
+        "tab": {
+          "tag": "BODY",
+          "name": "新裴贸易业务管理系统导航业务模块出口报价72报价单4待审批0已审批1报价金额US",
+          "inside": false,
+          "hit": true,
+          "b": [
+            0,
+            0,
+            390,
+            844
+          ],
+          "outline": "rgb(32, 36, 44) none 3px",
+          "shadow": "none",
+          "mask": false
+        }
+      },
+      {
+        "mode": "cancel",
+        "filtered": {
+          "path": "/sales/quotations?q=QT-9JKQ6X",
+          "body": "业务模块\n\n出口报价\n72\n报价单\n1\n待审批\n0\n已审批\n0\n报价金额\nUSD 1.00\n报价单列表\n报价搜索\n审批状态\n全部状态\n客户筛选\n从客户资料筛选\n查询\n新增出口报价\n报价单号\t状态\t客户\t贸易条款\t金额\t合同\t入口\n\n报价单号\n\t\n状态\n\t\n客户\n\t\n贸易条款\n\t\n金额\n\t\n合同\n\t\n入口\n\nQT-9JKQ6X\t草稿\tUIQA517 分页测试客户 UIQA517-C-01\tFOB Ningbo\tUSD 1.00\t-\t\n查看详情\n共 1 条\n1",
+          "view": [
+            390,
+            844
+          ],
+          "time": "Thu Dec 17 2026 11:05:49 GMT+0800 (中国标准时间)",
+          "utc": "2026-12-17T03:05:49.801Z",
+          "width": 390,
+          "focus": "",
+          "active": {
+            "tag": "INPUT",
+            "name": "单号 / 客户 / 产品 / 条款",
+            "inside": false,
+            "hit": true,
+            "b": [
+              31,
+              403.2890625,
+              328,
+              44
+            ],
+            "outline": "rgb(32, 36, 44) none 0px",
+            "shadow": "color(srgb 0.192157 0.356863 0.839216 / 0.14) 0px 0px 0px 2px",
+            "mask": false
+          },
+          "filter": "QT-9JKQ6X"
+        },
+        "filterShot": "screenshots/sales-quotations-cancel-filtered-390.png",
+        "detail": {
+          "path": "/sales/quotations/2c7e5e98-e4f4-497a-be6e-d2dc14ad65be?returnTo=%2Fsales%2Fquotations%3Fq%3DQT-9JKQ6X",
+          "body": "业务模块\n\n出口报价\n72\n报价单\n4\n待审批\n0\n已审批\n1\n报价金额\nUSD 53.00\n报价单明细 QT-9JKQ6X\n返回列表\n状态/日期\n草稿 / 2026-12-15\n客户\nUIQA517 分页测试客户 UIQA517-C-01\n业务员\n未填\n贸易条款\nFOB Ningbo\n报价金额\nUSD 1.00\n审核人\n未审批\n合同号\n未生成\n有效期\n2026-12-15\n报价描述\n\nUIQA517-QT-1440 浏览器验收报价草稿 · UIQA519 保存恢复 QT-9JKQ6X\n\n载入编辑\n审批人\n选择审批人\n提交审批\n审批通过\n打印 / 另存 PDF\n报价确认生成出口合同\n确认日期\n合同号\n生成出口合同\n商品编号\t商品名称\t规格\t型号\t数量\t销售单价\t金额\t货运方式\t运费\n\n商品编号\n\t\n商品名称\n\t\n规格\n\t\n型号\n\t\n数量\n\t\n销售单价\n\t\n金额\n\t\n货运方式\n\t\n运费\n\nUIQA517-P-1440\tUIQA517 测试图册 1440\t-\t-\t1 pcs\t1\t1.00\t海运\t0.00\n历史报价\n0 条\n报价单\t客户\t日期\t状态\t金额\n\n报价单\n\t\n客户\n\t\n日期\n\t\n状态\n\t\n金额\n\n\n暂无历史报价\n采购询价参考\n0 条\n供应商\t参考价\t日期\t来源单号\n暂无采购询价参考\n打样单\n从该报价发起打样\n打样单号\t状态\t最新进度\t样品登记\t日期\n暂无打样单\n寄样关联\n0 条\n寄样单\t客户\t日期\t状态\t快递\n\n寄样单\n\t\n客户\n\t\n日期\n\t\n状态\n\t\n快递\n\n\n暂无寄样关联",
+          "view": [
+            390,
+            844
+          ],
+          "time": "Thu Dec 17 2026 11:05:51 GMT+0800 (中国标准时间)",
+          "utc": "2026-12-17T03:05:51.325Z",
+          "width": 390,
+          "focus": "新裴贸易\n业务管理系统\n导航\n\n业务模块\n\n出口报价\n72\n报价单\n4\n待审批\n",
+          "active": {
+            "tag": "BODY",
+            "name": "新裴贸易业务管理系统导航业务模块出口报价72报价单4待审批0已审批1报价金额US",
+            "inside": false,
+            "hit": true,
+            "b": [
+              0,
+              0,
+              390,
+              844
+            ],
+            "outline": "rgb(32, 36, 44) none 3px",
+            "shadow": "none",
+            "mask": false
+          },
+          "filter": null
+        },
+        "trigger": {
+          "path": "/sales/quotations/2c7e5e98-e4f4-497a-be6e-d2dc14ad65be?returnTo=%2Fsales%2Fquotations%3Fq%3DQT-9JKQ6X",
+          "body": "业务模块\n\n出口报价\n72\n报价单\n4\n待审批\n0\n已审批\n1\n报价金额\nUSD 53.00\n报价单明细 QT-9JKQ6X\n返回列表\n状态/日期\n草稿 / 2026-12-15\n客户\nUIQA517 分页测试客户 UIQA517-C-01\n业务员\n未填\n贸易条款\nFOB Ningbo\n报价金额\nUSD 1.00\n审核人\n未审批\n合同号\n未生成\n有效期\n2026-12-15\n报价描述\n\nUIQA517-QT-1440 浏览器验收报价草稿 · UIQA519 保存恢复 QT-9JKQ6X\n\n载入编辑\n审批人\n选择审批人\n提交审批\n审批通过\n打印 / 另存 PDF\n报价确认生成出口合同\n确认日期\n合同号\n生成出口合同\n商品编号\t商品名称\t规格\t型号\t数量\t销售单价\t金额\t货运方式\t运费\n\n商品编号\n\t\n商品名称\n\t\n规格\n\t\n型号\n\t\n数量\n\t\n销售单价\n\t\n金额\n\t\n货运方式\n\t\n运费\n\nUIQA517-P-1440\tUIQA517 测试图册 1440\t-\t-\t1 pcs\t1\t1.00\t海运\t0.00\n历史报价\n0 条\n报价单\t客户\t日期\t状态\t金额\n\n报价单\n\t\n客户\n\t\n日期\n\t\n状态\n\t\n金额\n\n\n暂无历史报价\n采购询价参考\n0 条\n供应商\t参考价\t日期\t来源单号\n暂无采购询价参考\n打样单\n从该报价发起打样\n打样单号\t状态\t最新进度\t样品登记\t日期\n暂无打样单\n寄样关联\n0 条\n寄样单\t客户\t日期\t状态\t快递\n\n寄样单\n\t\n客户\n\t\n日期\n\t\n状态\n\t\n快递\n\n\n暂无寄样关联",
+          "view": [
+            390,
+            844
+          ],
+          "time": "Thu Dec 17 2026 11:05:51 GMT+0800 (中国标准时间)",
+          "utc": "2026-12-17T03:05:51.362Z",
+          "width": 390,
+          "focus": "载入编辑",
+          "active": {
+            "tag": "BUTTON",
+            "name": "载入编辑",
+            "inside": false,
+            "hit": true,
+            "b": [
+              31,
+              400.171875,
+              87.046875,
+              44
+            ],
+            "outline": "rgb(32, 36, 44) none 3px",
+            "shadow": "none",
+            "mask": false
+          },
+          "filter": null
+        },
+        "detailShot": "screenshots/sales-quotations-cancel-detail-390.png",
+        "modal": {
+          "path": "/sales/quotations",
+          "body": "业务模块\n\n出口报价\n72\n报价单\n4\n待审批\n0\n已审批\n1\n报价金额\nUSD 53.00\n报价单列表\n报价搜索\n审批状态\n全部状态\n客户筛选\n从客户资料筛选\n查询\n新增出口报价\n报价单号\t状态\t客户\t贸易条款\t金额\t合同\t入口\n\n报价单号\n\t\n状态\n\t\n客户\n\t\n贸易条款\n\t\n金额\n\t\n合同\n\t\n入口\n\nQT-9JKQ6X\t草稿\tUIQA517 分页测试客户 UIQA517-C-01\tFOB Ningbo\tUSD 1.00\t-\t\n查看详情\n\nQT-FDJ2GC\t草稿\tUIQA517 分页测试客户 UIQA517-C-03\tFOB Ningbo\tUSD 1.00\t-\t\n查看详情\n\nQT-GF4E7Q\t草稿\tUIQA517 分页测试客户 UIQA517-C-02\tFOB Ningbo\tUSD 1.00\t-\t\n查看详情\n\nQT-A33KVZ\t已生成合同\tQA261112 测试客户\tFOB Ningbo\tUSD 50.00\tEC-5FW46R\t\n查看详情\n共 4 条\n1",
+          "dialog": "编辑出口报价\n报价单号\n报价日期\n选择客户\nUIQA517-C-01 / UIQA517 分页测试客户 UIQA517-C-01 / 中国\n客户标识\n客户名称\n业务员\n币种\n贸易条款\n有效期\n报价描述\n报价商品明细\n商品\nUIQA517 测试图册 1440\n规格\n型号\n数量\n单位\n销售单价\n货运方式\n海运\n运费\n采购参考供应商\n采购参考价\n明细备注\n取 消\n保存草稿编辑",
+          "view": [
+            390,
+            844
+          ],
+          "time": "Thu Dec 17 2026 11:05:52 GMT+0800 (中国标准时间)",
+          "utc": "2026-12-17T03:05:52.181Z",
+          "width": 390,
+          "focus": "",
+          "active": {
+            "tag": "BUTTON",
+            "name": "Close",
+            "inside": true,
+            "hit": true,
+            "b": [
+              326,
+              120,
+              44,
+              44
+            ],
+            "outline": "rgb(145, 202, 255) solid 3px",
+            "shadow": "none",
+            "mask": true
+          },
+          "filter": ""
+        },
+        "openShot": "screenshots/sales-quotations-cancel-opened-390.png",
+        "after": {
+          "path": "/sales/quotations",
+          "body": "业务模块\n\n出口报价\n72\n报价单\n4\n待审批\n0\n已审批\n1\n报价金额\nUSD 53.00\n报价单列表\n报价搜索\n审批状态\n全部状态\n客户筛选\n从客户资料筛选\n查询\n新增出口报价\n报价单号\t状态\t客户\t贸易条款\t金额\t合同\t入口\n\n报价单号\n\t\n状态\n\t\n客户\n\t\n贸易条款\n\t\n金额\n\t\n合同\n\t\n入口\n\nQT-9JKQ6X\t草稿\tUIQA517 分页测试客户 UIQA517-C-01\tFOB Ningbo\tUSD 1.00\t-\t\n查看详情\n\nQT-FDJ2GC\t草稿\tUIQA517 分页测试客户 UIQA517-C-03\tFOB Ningbo\tUSD 1.00\t-\t\n查看详情\n\nQT-GF4E7Q\t草稿\tUIQA517 分页测试客户 UIQA517-C-02\tFOB Ningbo\tUSD 1.00\t-\t\n查看详情\n\nQT-A33KVZ\t已生成合同\tQA261112 测试客户\tFOB Ningbo\tUSD 50.00\tEC-5FW46R\t\n查看详情\n共 4 条\n1",
+          "view": [
+            390,
+            844
+          ],
+          "time": "Thu Dec 17 2026 11:05:53 GMT+0800 (中国标准时间)",
+          "utc": "2026-12-17T03:05:53.371Z",
+          "width": 390,
+          "focus": "新裴贸易\n业务管理系统\n导航\n\n业务模块\n\n出口报价\n72\n报价单\n4\n待审批\n",
+          "active": {
+            "tag": "BODY",
+            "name": "新裴贸易业务管理系统导航业务模块出口报价72报价单4待审批0已审批1报价金额US",
+            "inside": false,
+            "hit": true,
+            "b": [
+              0,
+              0,
+              390,
+              844
+            ],
+            "outline": "rgb(32, 36, 44) none 3px",
+            "shadow": "none",
+            "mask": false
+          },
+          "filter": ""
+        },
+        "backShot": "screenshots/sales-quotations-cancel-return-390.png",
+        "tab": {
+          "tag": "BODY",
+          "name": "新裴贸易业务管理系统导航业务模块出口报价72报价单4待审批0已审批1报价金额US",
+          "inside": false,
+          "hit": true,
+          "b": [
+            0,
+            0,
+            390,
+            844
+          ],
+          "outline": "rgb(32, 36, 44) none 3px",
+          "shadow": "none",
+          "mask": false
+        }
+      },
+      {
+        "mode": "close",
+        "filtered": {
+          "path": "/sales/quotations?q=QT-9JKQ6X",
+          "body": "业务模块\n\n出口报价\n72\n报价单\n1\n待审批\n0\n已审批\n0\n报价金额\nUSD 1.00\n报价单列表\n报价搜索\n审批状态\n全部状态\n客户筛选\n从客户资料筛选\n查询\n新增出口报价\n报价单号\t状态\t客户\t贸易条款\t金额\t合同\t入口\n\n报价单号\n\t\n状态\n\t\n客户\n\t\n贸易条款\n\t\n金额\n\t\n合同\n\t\n入口\n\nQT-9JKQ6X\t草稿\tUIQA517 分页测试客户 UIQA517-C-01\tFOB Ningbo\tUSD 1.00\t-\t\n查看详情\n共 1 条\n1",
+          "view": [
+            390,
+            844
+          ],
+          "time": "Thu Dec 17 2026 11:05:57 GMT+0800 (中国标准时间)",
+          "utc": "2026-12-17T03:05:57.054Z",
+          "width": 390,
+          "focus": "",
+          "active": {
+            "tag": "INPUT",
+            "name": "单号 / 客户 / 产品 / 条款",
+            "inside": false,
+            "hit": true,
+            "b": [
+              31,
+              403.2890625,
+              328,
+              44
+            ],
+            "outline": "rgb(32, 36, 44) none 0px",
+            "shadow": "color(srgb 0.192157 0.356863 0.839216 / 0.14) 0px 0px 0px 2px",
+            "mask": false
+          },
+          "filter": "QT-9JKQ6X"
+        },
+        "filterShot": "screenshots/sales-quotations-close-filtered-390.png",
+        "detail": {
+          "path": "/sales/quotations/2c7e5e98-e4f4-497a-be6e-d2dc14ad65be?returnTo=%2Fsales%2Fquotations%3Fq%3DQT-9JKQ6X",
+          "body": "业务模块\n\n出口报价\n72\n报价单\n4\n待审批\n0\n已审批\n1\n报价金额\nUSD 53.00\n报价单明细 QT-9JKQ6X\n返回列表\n状态/日期\n草稿 / 2026-12-15\n客户\nUIQA517 分页测试客户 UIQA517-C-01\n业务员\n未填\n贸易条款\nFOB Ningbo\n报价金额\nUSD 1.00\n审核人\n未审批\n合同号\n未生成\n有效期\n2026-12-15\n报价描述\n\nUIQA517-QT-1440 浏览器验收报价草稿 · UIQA519 保存恢复 QT-9JKQ6X\n\n载入编辑\n审批人\n选择审批人\n提交审批\n审批通过\n打印 / 另存 PDF\n报价确认生成出口合同\n确认日期\n合同号\n生成出口合同\n商品编号\t商品名称\t规格\t型号\t数量\t销售单价\t金额\t货运方式\t运费\n\n商品编号\n\t\n商品名称\n\t\n规格\n\t\n型号\n\t\n数量\n\t\n销售单价\n\t\n金额\n\t\n货运方式\n\t\n运费\n\nUIQA517-P-1440\tUIQA517 测试图册 1440\t-\t-\t1 pcs\t1\t1.00\t海运\t0.00\n历史报价\n0 条\n报价单\t客户\t日期\t状态\t金额\n\n报价单\n\t\n客户\n\t\n日期\n\t\n状态\n\t\n金额\n\n\n暂无历史报价\n采购询价参考\n0 条\n供应商\t参考价\t日期\t来源单号\n暂无采购询价参考\n打样单\n从该报价发起打样\n打样单号\t状态\t最新进度\t样品登记\t日期\n暂无打样单\n寄样关联\n0 条\n寄样单\t客户\t日期\t状态\t快递\n\n寄样单\n\t\n客户\n\t\n日期\n\t\n状态\n\t\n快递\n\n\n暂无寄样关联",
+          "view": [
+            390,
+            844
+          ],
+          "time": "Thu Dec 17 2026 11:05:58 GMT+0800 (中国标准时间)",
+          "utc": "2026-12-17T03:05:58.525Z",
+          "width": 390,
+          "focus": "新裴贸易\n业务管理系统\n导航\n\n业务模块\n\n出口报价\n72\n报价单\n4\n待审批\n",
+          "active": {
+            "tag": "BODY",
+            "name": "新裴贸易业务管理系统导航业务模块出口报价72报价单4待审批0已审批1报价金额US",
+            "inside": false,
+            "hit": true,
+            "b": [
+              0,
+              0,
+              390,
+              844
+            ],
+            "outline": "rgb(32, 36, 44) none 3px",
+            "shadow": "none",
+            "mask": false
+          },
+          "filter": null
+        },
+        "trigger": {
+          "path": "/sales/quotations/2c7e5e98-e4f4-497a-be6e-d2dc14ad65be?returnTo=%2Fsales%2Fquotations%3Fq%3DQT-9JKQ6X",
+          "body": "业务模块\n\n出口报价\n72\n报价单\n4\n待审批\n0\n已审批\n1\n报价金额\nUSD 53.00\n报价单明细 QT-9JKQ6X\n返回列表\n状态/日期\n草稿 / 2026-12-15\n客户\nUIQA517 分页测试客户 UIQA517-C-01\n业务员\n未填\n贸易条款\nFOB Ningbo\n报价金额\nUSD 1.00\n审核人\n未审批\n合同号\n未生成\n有效期\n2026-12-15\n报价描述\n\nUIQA517-QT-1440 浏览器验收报价草稿 · UIQA519 保存恢复 QT-9JKQ6X\n\n载入编辑\n审批人\n选择审批人\n提交审批\n审批通过\n打印 / 另存 PDF\n报价确认生成出口合同\n确认日期\n合同号\n生成出口合同\n商品编号\t商品名称\t规格\t型号\t数量\t销售单价\t金额\t货运方式\t运费\n\n商品编号\n\t\n商品名称\n\t\n规格\n\t\n型号\n\t\n数量\n\t\n销售单价\n\t\n金额\n\t\n货运方式\n\t\n运费\n\nUIQA517-P-1440\tUIQA517 测试图册 1440\t-\t-\t1 pcs\t1\t1.00\t海运\t0.00\n历史报价\n0 条\n报价单\t客户\t日期\t状态\t金额\n\n报价单\n\t\n客户\n\t\n日期\n\t\n状态\n\t\n金额\n\n\n暂无历史报价\n采购询价参考\n0 条\n供应商\t参考价\t日期\t来源单号\n暂无采购询价参考\n打样单\n从该报价发起打样\n打样单号\t状态\t最新进度\t样品登记\t日期\n暂无打样单\n寄样关联\n0 条\n寄样单\t客户\t日期\t状态\t快递\n\n寄样单\n\t\n客户\n\t\n日期\n\t\n状态\n\t\n快递\n\n\n暂无寄样关联",
+          "view": [
+            390,
+            844
+          ],
+          "time": "Thu Dec 17 2026 11:05:58 GMT+0800 (中国标准时间)",
+          "utc": "2026-12-17T03:05:58.565Z",
+          "width": 390,
+          "focus": "载入编辑",
+          "active": {
+            "tag": "BUTTON",
+            "name": "载入编辑",
+            "inside": false,
+            "hit": true,
+            "b": [
+              31,
+              400.171875,
+              87.046875,
+              44
+            ],
+            "outline": "rgb(32, 36, 44) none 3px",
+            "shadow": "none",
+            "mask": false
+          },
+          "filter": null
+        },
+        "detailShot": "screenshots/sales-quotations-close-detail-390.png",
+        "modal": {
+          "path": "/sales/quotations",
+          "body": "业务模块\n\n出口报价\n72\n报价单\n4\n待审批\n0\n已审批\n1\n报价金额\nUSD 53.00\n报价单列表\n报价搜索\n审批状态\n全部状态\n客户筛选\n从客户资料筛选\n查询\n新增出口报价\n报价单号\t状态\t客户\t贸易条款\t金额\t合同\t入口\n\n报价单号\n\t\n状态\n\t\n客户\n\t\n贸易条款\n\t\n金额\n\t\n合同\n\t\n入口\n\nQT-9JKQ6X\t草稿\tUIQA517 分页测试客户 UIQA517-C-01\tFOB Ningbo\tUSD 1.00\t-\t\n查看详情\n\nQT-FDJ2GC\t草稿\tUIQA517 分页测试客户 UIQA517-C-03\tFOB Ningbo\tUSD 1.00\t-\t\n查看详情\n\nQT-GF4E7Q\t草稿\tUIQA517 分页测试客户 UIQA517-C-02\tFOB Ningbo\tUSD 1.00\t-\t\n查看详情\n\nQT-A33KVZ\t已生成合同\tQA261112 测试客户\tFOB Ningbo\tUSD 50.00\tEC-5FW46R\t\n查看详情\n共 4 条\n1",
+          "dialog": "编辑出口报价\n报价单号\n报价日期\n选择客户\nUIQA517-C-01 / UIQA517 分页测试客户 UIQA517-C-01 / 中国\n客户标识\n客户名称\n业务员\n币种\n贸易条款\n有效期\n报价描述\n报价商品明细\n商品\nUIQA517 测试图册 1440\n规格\n型号\n数量\n单位\n销售单价\n货运方式\n海运\n运费\n采购参考供应商\n采购参考价\n明细备注\n取 消\n保存草稿编辑",
+          "view": [
+            390,
+            844
+          ],
+          "time": "Thu Dec 17 2026 11:05:59 GMT+0800 (中国标准时间)",
+          "utc": "2026-12-17T03:05:59.350Z",
+          "width": 390,
+          "focus": "",
+          "active": {
+            "tag": "BUTTON",
+            "name": "Close",
+            "inside": true,
+            "hit": true,
+            "b": [
+              326,
+              120,
+              44,
+              44
+            ],
+            "outline": "rgb(145, 202, 255) solid 3px",
+            "shadow": "none",
+            "mask": true
+          },
+          "filter": ""
+        },
+        "openShot": "screenshots/sales-quotations-close-opened-390.png",
+        "after": {
+          "path": "/sales/quotations",
+          "body": "业务模块\n\n出口报价\n72\n报价单\n4\n待审批\n0\n已审批\n1\n报价金额\nUSD 53.00\n报价单列表\n报价搜索\n审批状态\n全部状态\n客户筛选\n从客户资料筛选\n查询\n新增出口报价\n报价单号\t状态\t客户\t贸易条款\t金额\t合同\t入口\n\n报价单号\n\t\n状态\n\t\n客户\n\t\n贸易条款\n\t\n金额\n\t\n合同\n\t\n入口\n\nQT-9JKQ6X\t草稿\tUIQA517 分页测试客户 UIQA517-C-01\tFOB Ningbo\tUSD 1.00\t-\t\n查看详情\n\nQT-FDJ2GC\t草稿\tUIQA517 分页测试客户 UIQA517-C-03\tFOB Ningbo\tUSD 1.00\t-\t\n查看详情\n\nQT-GF4E7Q\t草稿\tUIQA517 分页测试客户 UIQA517-C-02\tFOB Ningbo\tUSD 1.00\t-\t\n查看详情\n\nQT-A33KVZ\t已生成合同\tQA261112 测试客户\tFOB Ningbo\tUSD 50.00\tEC-5FW46R\t\n查看详情\n共 4 条\n1",
+          "view": [
+            390,
+            844
+          ],
+          "time": "Thu Dec 17 2026 11:05:59 GMT+0800 (中国标准时间)",
+          "utc": "2026-12-17T03:05:59.870Z",
+          "width": 390,
+          "focus": "新裴贸易\n业务管理系统\n导航\n\n业务模块\n\n出口报价\n72\n报价单\n4\n待审批\n",
+          "active": {
+            "tag": "BODY",
+            "name": "新裴贸易业务管理系统导航业务模块出口报价72报价单4待审批0已审批1报价金额US",
+            "inside": false,
+            "hit": true,
+            "b": [
+              0,
+              0,
+              390,
+              844
+            ],
+            "outline": "rgb(32, 36, 44) none 3px",
+            "shadow": "none",
+            "mask": false
+          },
+          "filter": ""
+        },
+        "backShot": "screenshots/sales-quotations-close-return-390.png",
+        "tab": {
+          "tag": "BODY",
+          "name": "新裴贸易业务管理系统导航业务模块出口报价72报价单4待审批0已审批1报价金额US",
+          "inside": false,
+          "hit": true,
+          "b": [
+            0,
+            0,
+            390,
+            844
+          ],
+          "outline": "rgb(32, 36, 44) none 3px",
+          "shadow": "none",
+          "mask": false
+        }
+      }
+    ],
+    "result": "已采证",
+    "done": true
+  }
+]

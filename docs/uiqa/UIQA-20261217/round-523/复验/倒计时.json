@@ -1,0 +1,4781 @@
+[
+  {
+    "route": "/workspace/schedules",
+    "id": "B06",
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-DlplOuHW.js",
+    "samples1": [
+      {
+        "txt": "业务模块",
+        "fg": "rgb(104, 112, 125)",
+        "bg": [
+          244,
+          246,
+          248
+        ],
+        "opacity": 1,
+        "ratio": 4.61,
+        "disabled": false,
+        "gradient": false,
+        "font": "11px",
+        "weight": "650",
+        "b": [
+          264,
+          12,
+          72.9375,
+          12.6484375
+        ],
+        "cls": "eyebrow"
+      },
+      {
+        "txt": "工作台",
+        "fg": "rgb(32, 36, 44)",
+        "bg": [
+          244,
+          246,
+          248
+        ],
+        "opacity": 1,
+        "ratio": 14.36,
+        "disabled": false,
+        "gradient": false,
+        "font": "24px",
+        "weight": "700",
+        "b": [
+          264,
+          26.6484375,
+          72.9375,
+          32
+        ],
+        "cls": ""
+      },
+      {
+        "txt": "7",
+        "fg": "rgb(255, 255, 255)",
+        "bg": [
+          180,
+          35,
+          24
+        ],
+        "opacity": 1,
+        "ratio": 6.57,
+        "disabled": false,
+        "gradient": false,
+        "font": "12px",
+        "weight": "400",
+        "b": [
+          1360.9609375,
+          19.3203125,
+          6.8359375,
+          14
+        ],
+        "cls": "ant-scroll-number-only-unit current"
+      },
+      {
+        "txt": "2",
+        "fg": "rgb(255, 255, 255)",
+        "bg": [
+          180,
+          35,
+          24
+        ],
+        "opacity": 1,
+        "ratio": 6.57,
+        "disabled": false,
+        "gradient": false,
+        "font": "12px",
+        "weight": "400",
+        "b": [
+          1367.796875,
+          19.3203125,
+          7.2421875,
+          14
+        ],
+        "cls": "ant-scroll-number-only-unit current"
+      },
+      {
+        "txt": "我的日程",
+        "fg": "rgb(32, 36, 44)",
+        "bg": [
+          255,
+          255,
+          255
+        ],
+        "opacity": 1,
+        "ratio": 15.55,
+        "disabled": false,
+        "gradient": false,
+        "font": "19.5px",
+        "weight": "820",
+        "b": [
+          307.875,
+          112.140625,
+          79.484375,
+          23.0078125
+        ],
+        "cls": "ant-typography css-xsuzon css-var-root"
+      },
+      {
+        "txt": "7",
+        "fg": "rgb(123, 110, 55)",
+        "bg": [
+          244,
+          244,
+          245
+        ],
+        "opacity": 1,
+        "ratio": 4.62,
+        "disabled": false,
+        "gradient": false,
+        "font": "14.625px",
+        "weight": "820",
+        "b": [
+          1361,
+          106.6484375,
+          38,
+          34
+        ],
+        "cls": "dashboard-section-count"
+      },
+      {
+        "txt": "19:00",
+        "fg": "rgb(29, 33, 41)",
+        "bg": [
+          255,
+          255,
+          255
+        ],
+        "opacity": 1,
+        "ratio": 16.13,
+        "disabled": false,
+        "gradient": false,
+        "font": "17.875px",
+        "weight": "820",
+        "b": [
+          301,
+          181.6484375,
+          56.84375,
+          17.875
+        ],
+        "cls": ""
+      },
+      {
+        "txt": "2026-11-12",
+        "fg": "rgb(95, 104, 117)",
+        "bg": [
+          255,
+          255,
+          255
+        ],
+        "opacity": 1,
+        "ratio": 5.64,
+        "disabled": false,
+        "gradient": false,
+        "font": "11.375px",
+        "weight": "660",
+        "b": [
+          301,
+          205.5234375,
+          66.203125,
+          11.375
+        ],
+        "cls": ""
+      },
+      {
+        "txt": "已结束",
+        "fg": "rgb(95, 104, 117)",
+        "bg": [
+          241,
+          240,
+          239
+        ],
+        "opacity": 1,
+        "ratio": 4.97,
+        "disabled": false,
+        "gradient": false,
+        "font": "9.75px",
+        "weight": "760",
+        "b": [
+          301,
+          222.8984375,
+          43.8984375,
+          24
+        ],
+        "cls": "dashboard-timeline-countdown done"
+      },
+      {
+        "txt": "QA261112 测试日程",
+        "fg": "rgb(29, 33, 41)",
+        "bg": [
+          255,
+          255,
+          255
+        ],
+        "opacity": 1,
+        "ratio": 16.13,
+        "disabled": false,
+        "gradient": false,
+        "font": "14.625px",
+        "weight": "760",
+        "b": [
+          509,
+          181.6484375,
+          872,
+          19.7421875
+        ],
+        "cls": "dashboard-timeline-title"
+      },
+      {
+        "txt": "QA261112",
+        "fg": "rgb(95, 104, 117)",
+        "bg": [
+          255,
+          255,
+          255
+        ],
+        "opacity": 1,
+        "ratio": 5.64,
+        "disabled": false,
+        "gradient": false,
+        "font": "13px",
+        "weight": "500",
+        "b": [
+          509,
+          206.390625,
+          872,
+          20.796875
+        ],
+        "cls": "dashboard-timeline-note"
+      },
+      {
+        "txt": "12:00",
+        "fg": "rgb(29, 33, 41)",
+        "bg": [
+          255,
+          255,
+          255
+        ],
+        "opacity": 1,
+        "ratio": 16.13,
+        "disabled": false,
+        "gradient": false,
+        "font": "17.875px",
+        "weight": "820",
+        "b": [
+          301,
+          295.6484375,
+          56.84375,
+          17.875
+        ],
+        "cls": ""
+      },
+      {
+        "txt": "2026-11-13",
+        "fg": "rgb(95, 104, 117)",
+        "bg": [
+          255,
+          255,
+          255
+        ],
+        "opacity": 1,
+        "ratio": 5.64,
+        "disabled": false,
+        "gradient": false,
+        "font": "11.375px",
+        "weight": "660",
+        "b": [
+          301,
+          319.5234375,
+          66.203125,
+          11.375
+        ],
+        "cls": ""
+      },
+      {
+        "txt": "测试日程",
+        "fg": "rgb(29, 33, 41)",
+        "bg": [
+          255,
+          255,
+          255
+        ],
+        "opacity": 1,
+        "ratio": 16.13,
+        "disabled": false,
+        "gradient": false,
+        "font": "14.625px",
+        "weight": "760",
+        "b": [
+          509,
+          295.6484375,
+          872,
+          19.7421875
+        ],
+        "cls": "dashboard-timeline-title"
+      },
+      {
+        "txt": "12:00 至 13:00",
+        "fg": "rgb(95, 104, 117)",
+        "bg": [
+          255,
+          255,
+          255
+        ],
+        "opacity": 1,
+        "ratio": 5.64,
+        "disabled": false,
+        "gradient": false,
+        "font": "13px",
+        "weight": "500",
+        "b": [
+          509,
+          320.390625,
+          872,
+          20.796875
+        ],
+        "cls": "dashboard-timeline-note"
+      },
+      {
+        "txt": "04:00",
+        "fg": "rgb(29, 33, 41)",
+        "bg": [
+          255,
+          255,
+          255
+        ],
+        "opacity": 1,
+        "ratio": 16.13,
+        "disabled": false,
+        "gradient": false,
+        "font": "17.875px",
+        "weight": "820",
+        "b": [
+          301,
+          409.6484375,
+          56.84375,
+          17.875
+        ],
+        "cls": ""
+      },
+      {
+        "txt": "2026-11-15",
+        "fg": "rgb(95, 104, 117)",
+        "bg": [
+          255,
+          255,
+          255
+        ],
+        "opacity": 1,
+        "ratio": 5.64,
+        "disabled": false,
+        "gradient": false,
+        "font": "11.375px",
+        "weight": "660",
+        "b": [
+          301,
+          433.5234375,
+          66.203125,
+          11.375
+        ],
+        "cls": ""
+      },
+      {
+        "txt": "测试",
+        "fg": "rgb(29, 33, 41)",
+        "bg": [
+          255,
+          255,
+          255
+        ],
+        "opacity": 1,
+        "ratio": 16.13,
+        "disabled": false,
+        "gradient": false,
+        "font": "14.625px",
+        "weight": "760",
+        "b": [
+          509,
+          409.6484375,
+          872,
+          19.7421875
+        ],
+        "cls": "dashboard-timeline-title"
+      },
+      {
+        "txt": "04:00 至 05:00",
+        "fg": "rgb(95, 104, 117)",
+        "bg": [
+          255,
+          255,
+          255
+        ],
+        "opacity": 1,
+        "ratio": 5.64,
+        "disabled": false,
+        "gradient": false,
+        "font": "13px",
+        "weight": "500",
+        "b": [
+          509,
+          434.390625,
+          872,
+          20.796875
+        ],
+        "cls": "dashboard-timeline-note"
+      },
+      {
+        "txt": "2026-12-15",
+        "fg": "rgb(95, 104, 117)",
+        "bg": [
+          255,
+          255,
+          255
+        ],
+        "opacity": 1,
+        "ratio": 5.64,
+        "disabled": false,
+        "gradient": false,
+        "font": "11.375px",
+        "weight": "660",
+        "b": [
+          301,
+          547.5234375,
+          66.203125,
+          11.375
+        ],
+        "cls": ""
+      },
+      {
+        "txt": "UIQA517-SCHEDULE-1440",
+        "fg": "rgb(29, 33, 41)",
+        "bg": [
+          255,
+          255,
+          255
+        ],
+        "opacity": 1,
+        "ratio": 16.13,
+        "disabled": false,
+        "gradient": false,
+        "font": "14.625px",
+        "weight": "760",
+        "b": [
+          509,
+          523.6484375,
+          872,
+          19.7421875
+        ],
+        "cls": "dashboard-timeline-title"
+      },
+      {
+        "txt": "UIQA517-SCHEDULE-1440 仅用于前端验收 · UIQA519 日程验收 1440",
+        "fg": "rgb(95, 104, 117)",
+        "bg": [
+          255,
+          255,
+          255
+        ],
+        "opacity": 1,
+        "ratio": 5.64,
+        "disabled": false,
+        "gradient": false,
+        "font": "13px",
+        "weight": "500",
+        "b": [
+          509,
+          548.390625,
+          872,
+          20.796875
+        ],
+        "cls": "dashboard-timeline-note"
+      },
+      {
+        "txt": "12:00",
+        "fg": "rgb(29, 33, 41)",
+        "bg": [
+          250,
+          251,
+          252
+        ],
+        "opacity": 1,
+        "ratio": 15.54,
+        "disabled": false,
+        "gradient": false,
+        "font": "17.875px",
+        "weight": "820",
+        "b": [
+          301,
+          865.6484375,
+          56.84375,
+          17.875
+        ],
+        "cls": ""
+      },
+      {
+        "txt": "2026-12-17",
+        "fg": "rgb(95, 104, 117)",
+        "bg": [
+          250,
+          251,
+          252
+        ],
+        "opacity": 1,
+        "ratio": 5.43,
+        "disabled": false,
+        "gradient": false,
+        "font": "11.375px",
+        "weight": "660",
+        "b": [
+          301,
+          889.5234375,
+          66.203125,
+          11.375
+        ],
+        "cls": ""
+      },
+      {
+        "txt": "17",
+        "fg": "rgb(128, 73, 0)",
+        "bg": [
+          238,
+          232,
+          225
+        ],
+        "opacity": 1,
+        "ratio": 6,
+        "disabled": false,
+        "gradient": false,
+        "font": "10.5625px",
+        "weight": "840",
+        "b": [
+          308,
+          913.484375,
+          14.7890625,
+          10.5625
+        ],
+        "cls": "dashboard-timeline-countdown-value"
+      },
+      {
+        "txt": "分",
+        "fg": "rgb(128, 73, 0)",
+        "bg": [
+          238,
+          232,
+          225
+        ],
+        "opacity": 1,
+        "ratio": 6,
+        "disabled": false,
+        "gradient": false,
+        "font": "8.9375px",
+        "weight": "760",
+        "b": [
+          323.7890625,
+          914.484375,
+          9.1328125,
+          9.828125
+        ],
+        "cls": "dashboard-timeline-countdown-unit"
+      },
+      {
+        "txt": "13",
+        "fg": "rgb(128, 73, 0)",
+        "bg": [
+          238,
+          232,
+          225
+        ],
+        "opacity": 1,
+        "ratio": 6,
+        "disabled": false,
+        "gradient": false,
+        "font": "10.5625px",
+        "weight": "840",
+        "b": [
+          346.921875,
+          913.484375,
+          14.7890625,
+          10.5625
+        ],
+        "cls": "dashboard-timeline-countdown-value"
+      },
+      {
+        "txt": "秒",
+        "fg": "rgb(128, 73, 0)",
+        "bg": [
+          238,
+          232,
+          225
+        ],
+        "opacity": 1,
+        "ratio": 6,
+        "disabled": false,
+        "gradient": false,
+        "font": "8.9375px",
+        "weight": "760",
+        "b": [
+          362.7109375,
+          914.484375,
+          9.1328125,
+          9.828125
+        ],
+        "cls": "dashboard-timeline-countdown-unit"
+      },
+      {
+        "txt": "UIQA523-个人日程验收",
+        "fg": "rgb(29, 33, 41)",
+        "bg": [
+          250,
+          251,
+          252
+        ],
+        "opacity": 1,
+        "ratio": 15.54,
+        "disabled": false,
+        "gradient": false,
+        "font": "14.625px",
+        "weight": "760",
+        "b": [
+          509,
+          865.6484375,
+          872,
+          19.7421875
+        ],
+        "cls": "dashboard-timeline-title"
+      },
+      {
+        "txt": "UIQA523 数据，仅用于检查本人日程的失败恢复和时间显示，无需处理",
+        "fg": "rgb(95, 104, 117)",
+        "bg": [
+          250,
+          251,
+          252
+        ],
+        "opacity": 1,
+        "ratio": 5.43,
+        "disabled": false,
+        "gradient": false,
+        "font": "13px",
+        "weight": "500",
+        "b": [
+          509,
+          890.390625,
+          872,
+          20.796875
+        ],
+        "cls": "dashboard-timeline-note"
+      }
+    ],
+    "extra1": [
+      [
+        "SPAN",
+        "dashboard-timeline-time",
+        "12:00\n2026-12-17\n17\n分\n1",
+        "rgb(32, 36, 44)",
+        "rgba(0, 0, 0, 0)",
+        "1",
+        "13px"
+      ],
+      [
+        "STRONG",
+        "",
+        "12:00",
+        "rgb(29, 33, 41)",
+        "rgba(0, 0, 0, 0)",
+        "1",
+        "17.875px"
+      ],
+      [
+        "SMALL",
+        "",
+        "2026-12-17",
+        "rgb(95, 104, 117)",
+        "rgba(0, 0, 0, 0)",
+        "1",
+        "11.375px"
+      ],
+      [
+        "EM",
+        "dashboard-timeline-countdown soon",
+        "17\n分\n13\n秒",
+        "rgb(128, 73, 0)",
+        "rgba(154, 91, 22, 0.12)",
+        "1",
+        "9.75px"
+      ],
+      [
+        "SPAN",
+        "dashboard-timeline-countdown-parts",
+        "17\n分\n13\n秒",
+        "rgb(128, 73, 0)",
+        "rgba(0, 0, 0, 0)",
+        "1",
+        "9.75px"
+      ],
+      [
+        "SPAN",
+        "dashboard-timeline-countdown-piece",
+        "17\n分",
+        "rgb(128, 73, 0)",
+        "rgba(0, 0, 0, 0)",
+        "1",
+        "9.75px"
+      ],
+      [
+        "SPAN",
+        "dashboard-timeline-countdown-value",
+        "17",
+        "rgb(128, 73, 0)",
+        "rgba(0, 0, 0, 0)",
+        "1",
+        "10.5625px"
+      ],
+      [
+        "SPAN",
+        "dashboard-timeline-countdown-unit",
+        "分",
+        "rgb(128, 73, 0)",
+        "rgba(0, 0, 0, 0)",
+        "1",
+        "8.9375px"
+      ],
+      [
+        "SPAN",
+        "dashboard-timeline-countdown-piece",
+        "13\n秒",
+        "rgb(128, 73, 0)",
+        "rgba(0, 0, 0, 0)",
+        "1",
+        "9.75px"
+      ],
+      [
+        "SPAN",
+        "dashboard-timeline-countdown-value",
+        "13",
+        "rgb(128, 73, 0)",
+        "rgba(0, 0, 0, 0)",
+        "1",
+        "10.5625px"
+      ],
+      [
+        "SPAN",
+        "dashboard-timeline-countdown-unit",
+        "秒",
+        "rgb(128, 73, 0)",
+        "rgba(0, 0, 0, 0)",
+        "1",
+        "8.9375px"
+      ],
+      [
+        "SPAN",
+        "dashboard-timeline-content",
+        "UIQA523-个人日程验收\nUIQA523 ",
+        "rgb(32, 36, 44)",
+        "rgba(0, 0, 0, 0)",
+        "1",
+        "13px"
+      ],
+      [
+        "SPAN",
+        "dashboard-timeline-title",
+        "UIQA523-个人日程验收",
+        "rgb(29, 33, 41)",
+        "rgba(0, 0, 0, 0)",
+        "1",
+        "14.625px"
+      ],
+      [
+        "SPAN",
+        "dashboard-timeline-note",
+        "UIQA523 数据，仅用于检查本人日程的失败",
+        "rgb(95, 104, 117)",
+        "rgba(0, 0, 0, 0)",
+        "1",
+        "13px"
+      ]
+    ],
+    "shot1": "screenshots/countdown-1-1440.png",
+    "samples2": [
+      {
+        "txt": "业务模块",
+        "fg": "rgb(104, 112, 125)",
+        "bg": [
+          244,
+          246,
+          248
+        ],
+        "opacity": 1,
+        "ratio": 4.61,
+        "disabled": false,
+        "gradient": false,
+        "font": "11px",
+        "weight": "650",
+        "b": [
+          264,
+          12,
+          72.9375,
+          12.6484375
+        ],
+        "cls": "eyebrow"
+      },
+      {
+        "txt": "工作台",
+        "fg": "rgb(32, 36, 44)",
+        "bg": [
+          244,
+          246,
+          248
+        ],
+        "opacity": 1,
+        "ratio": 14.36,
+        "disabled": false,
+        "gradient": false,
+        "font": "24px",
+        "weight": "700",
+        "b": [
+          264,
+          26.6484375,
+          72.9375,
+          32
+        ],
+        "cls": ""
+      },
+      {
+        "txt": "7",
+        "fg": "rgb(255, 255, 255)",
+        "bg": [
+          180,
+          35,
+          24
+        ],
+        "opacity": 1,
+        "ratio": 6.57,
+        "disabled": false,
+        "gradient": false,
+        "font": "12px",
+        "weight": "400",
+        "b": [
+          1360.9609375,
+          19.3203125,
+          6.8359375,
+          14
+        ],
+        "cls": "ant-scroll-number-only-unit current"
+      },
+      {
+        "txt": "2",
+        "fg": "rgb(255, 255, 255)",
+        "bg": [
+          180,
+          35,
+          24
+        ],
+        "opacity": 1,
+        "ratio": 6.57,
+        "disabled": false,
+        "gradient": false,
+        "font": "12px",
+        "weight": "400",
+        "b": [
+          1367.796875,
+          19.3203125,
+          7.2421875,
+          14
+        ],
+        "cls": "ant-scroll-number-only-unit current"
+      },
+      {
+        "txt": "我的日程",
+        "fg": "rgb(32, 36, 44)",
+        "bg": [
+          255,
+          255,
+          255
+        ],
+        "opacity": 1,
+        "ratio": 15.55,
+        "disabled": false,
+        "gradient": false,
+        "font": "19.5px",
+        "weight": "820",
+        "b": [
+          307.875,
+          112.140625,
+          79.484375,
+          23.0078125
+        ],
+        "cls": "ant-typography css-xsuzon css-var-root"
+      },
+      {
+        "txt": "7",
+        "fg": "rgb(123, 110, 55)",
+        "bg": [
+          244,
+          244,
+          245
+        ],
+        "opacity": 1,
+        "ratio": 4.62,
+        "disabled": false,
+        "gradient": false,
+        "font": "14.625px",
+        "weight": "820",
+        "b": [
+          1361,
+          106.6484375,
+          38,
+          34
+        ],
+        "cls": "dashboard-section-count"
+      },
+      {
+        "txt": "19:00",
+        "fg": "rgb(29, 33, 41)",
+        "bg": [
+          255,
+          255,
+          255
+        ],
+        "opacity": 1,
+        "ratio": 16.13,
+        "disabled": false,
+        "gradient": false,
+        "font": "17.875px",
+        "weight": "820",
+        "b": [
+          301,
+          181.6484375,
+          56.84375,
+          17.875
+        ],
+        "cls": ""
+      },
+      {
+        "txt": "2026-11-12",
+        "fg": "rgb(95, 104, 117)",
+        "bg": [
+          255,
+          255,
+          255
+        ],
+        "opacity": 1,
+        "ratio": 5.64,
+        "disabled": false,
+        "gradient": false,
+        "font": "11.375px",
+        "weight": "660",
+        "b": [
+          301,
+          205.5234375,
+          66.203125,
+          11.375
+        ],
+        "cls": ""
+      },
+      {
+        "txt": "已结束",
+        "fg": "rgb(95, 104, 117)",
+        "bg": [
+          241,
+          240,
+          239
+        ],
+        "opacity": 1,
+        "ratio": 4.97,
+        "disabled": false,
+        "gradient": false,
+        "font": "9.75px",
+        "weight": "760",
+        "b": [
+          301,
+          222.8984375,
+          43.8984375,
+          24
+        ],
+        "cls": "dashboard-timeline-countdown done"
+      },
+      {
+        "txt": "QA261112 测试日程",
+        "fg": "rgb(29, 33, 41)",
+        "bg": [
+          255,
+          255,
+          255
+        ],
+        "opacity": 1,
+        "ratio": 16.13,
+        "disabled": false,
+        "gradient": false,
+        "font": "14.625px",
+        "weight": "760",
+        "b": [
+          509,
+          181.6484375,
+          872,
+          19.7421875
+        ],
+        "cls": "dashboard-timeline-title"
+      },
+      {
+        "txt": "QA261112",
+        "fg": "rgb(95, 104, 117)",
+        "bg": [
+          255,
+          255,
+          255
+        ],
+        "opacity": 1,
+        "ratio": 5.64,
+        "disabled": false,
+        "gradient": false,
+        "font": "13px",
+        "weight": "500",
+        "b": [
+          509,
+          206.390625,
+          872,
+          20.796875
+        ],
+        "cls": "dashboard-timeline-note"
+      },
+      {
+        "txt": "12:00",
+        "fg": "rgb(29, 33, 41)",
+        "bg": [
+          255,
+          255,
+          255
+        ],
+        "opacity": 1,
+        "ratio": 16.13,
+        "disabled": false,
+        "gradient": false,
+        "font": "17.875px",
+        "weight": "820",
+        "b": [
+          301,
+          295.6484375,
+          56.84375,
+          17.875
+        ],
+        "cls": ""
+      },
+      {
+        "txt": "2026-11-13",
+        "fg": "rgb(95, 104, 117)",
+        "bg": [
+          255,
+          255,
+          255
+        ],
+        "opacity": 1,
+        "ratio": 5.64,
+        "disabled": false,
+        "gradient": false,
+        "font": "11.375px",
+        "weight": "660",
+        "b": [
+          301,
+          319.5234375,
+          66.203125,
+          11.375
+        ],
+        "cls": ""
+      },
+      {
+        "txt": "测试日程",
+        "fg": "rgb(29, 33, 41)",
+        "bg": [
+          255,
+          255,
+          255
+        ],
+        "opacity": 1,
+        "ratio": 16.13,
+        "disabled": false,
+        "gradient": false,
+        "font": "14.625px",
+        "weight": "760",
+        "b": [
+          509,
+          295.6484375,
+          872,
+          19.7421875
+        ],
+        "cls": "dashboard-timeline-title"
+      },
+      {
+        "txt": "12:00 至 13:00",
+        "fg": "rgb(95, 104, 117)",
+        "bg": [
+          255,
+          255,
+          255
+        ],
+        "opacity": 1,
+        "ratio": 5.64,
+        "disabled": false,
+        "gradient": false,
+        "font": "13px",
+        "weight": "500",
+        "b": [
+          509,
+          320.390625,
+          872,
+          20.796875
+        ],
+        "cls": "dashboard-timeline-note"
+      },
+      {
+        "txt": "04:00",
+        "fg": "rgb(29, 33, 41)",
+        "bg": [
+          255,
+          255,
+          255
+        ],
+        "opacity": 1,
+        "ratio": 16.13,
+        "disabled": false,
+        "gradient": false,
+        "font": "17.875px",
+        "weight": "820",
+        "b": [
+          301,
+          409.6484375,
+          56.84375,
+          17.875
+        ],
+        "cls": ""
+      },
+      {
+        "txt": "2026-11-15",
+        "fg": "rgb(95, 104, 117)",
+        "bg": [
+          255,
+          255,
+          255
+        ],
+        "opacity": 1,
+        "ratio": 5.64,
+        "disabled": false,
+        "gradient": false,
+        "font": "11.375px",
+        "weight": "660",
+        "b": [
+          301,
+          433.5234375,
+          66.203125,
+          11.375
+        ],
+        "cls": ""
+      },
+      {
+        "txt": "测试",
+        "fg": "rgb(29, 33, 41)",
+        "bg": [
+          255,
+          255,
+          255
+        ],
+        "opacity": 1,
+        "ratio": 16.13,
+        "disabled": false,
+        "gradient": false,
+        "font": "14.625px",
+        "weight": "760",
+        "b": [
+          509,
+          409.6484375,
+          872,
+          19.7421875
+        ],
+        "cls": "dashboard-timeline-title"
+      },
+      {
+        "txt": "04:00 至 05:00",
+        "fg": "rgb(95, 104, 117)",
+        "bg": [
+          255,
+          255,
+          255
+        ],
+        "opacity": 1,
+        "ratio": 5.64,
+        "disabled": false,
+        "gradient": false,
+        "font": "13px",
+        "weight": "500",
+        "b": [
+          509,
+          434.390625,
+          872,
+          20.796875
+        ],
+        "cls": "dashboard-timeline-note"
+      },
+      {
+        "txt": "2026-12-15",
+        "fg": "rgb(95, 104, 117)",
+        "bg": [
+          255,
+          255,
+          255
+        ],
+        "opacity": 1,
+        "ratio": 5.64,
+        "disabled": false,
+        "gradient": false,
+        "font": "11.375px",
+        "weight": "660",
+        "b": [
+          301,
+          547.5234375,
+          66.203125,
+          11.375
+        ],
+        "cls": ""
+      },
+      {
+        "txt": "UIQA517-SCHEDULE-1440",
+        "fg": "rgb(29, 33, 41)",
+        "bg": [
+          255,
+          255,
+          255
+        ],
+        "opacity": 1,
+        "ratio": 16.13,
+        "disabled": false,
+        "gradient": false,
+        "font": "14.625px",
+        "weight": "760",
+        "b": [
+          509,
+          523.6484375,
+          872,
+          19.7421875
+        ],
+        "cls": "dashboard-timeline-title"
+      },
+      {
+        "txt": "UIQA517-SCHEDULE-1440 仅用于前端验收 · UIQA519 日程验收 1440",
+        "fg": "rgb(95, 104, 117)",
+        "bg": [
+          255,
+          255,
+          255
+        ],
+        "opacity": 1,
+        "ratio": 5.64,
+        "disabled": false,
+        "gradient": false,
+        "font": "13px",
+        "weight": "500",
+        "b": [
+          509,
+          548.390625,
+          872,
+          20.796875
+        ],
+        "cls": "dashboard-timeline-note"
+      },
+      {
+        "txt": "12:00",
+        "fg": "rgb(29, 33, 41)",
+        "bg": [
+          250,
+          251,
+          252
+        ],
+        "opacity": 1,
+        "ratio": 15.54,
+        "disabled": false,
+        "gradient": false,
+        "font": "17.875px",
+        "weight": "820",
+        "b": [
+          301,
+          865.6484375,
+          56.84375,
+          17.875
+        ],
+        "cls": ""
+      },
+      {
+        "txt": "2026-12-17",
+        "fg": "rgb(95, 104, 117)",
+        "bg": [
+          250,
+          251,
+          252
+        ],
+        "opacity": 1,
+        "ratio": 5.43,
+        "disabled": false,
+        "gradient": false,
+        "font": "11.375px",
+        "weight": "660",
+        "b": [
+          301,
+          889.5234375,
+          66.203125,
+          11.375
+        ],
+        "cls": ""
+      },
+      {
+        "txt": "17",
+        "fg": "rgb(128, 73, 0)",
+        "bg": [
+          238,
+          232,
+          225
+        ],
+        "opacity": 1,
+        "ratio": 6,
+        "disabled": false,
+        "gradient": false,
+        "font": "10.5625px",
+        "weight": "840",
+        "b": [
+          308,
+          913.484375,
+          14.7890625,
+          10.5625
+        ],
+        "cls": "dashboard-timeline-countdown-value"
+      },
+      {
+        "txt": "分",
+        "fg": "rgb(128, 73, 0)",
+        "bg": [
+          238,
+          232,
+          225
+        ],
+        "opacity": 1,
+        "ratio": 6,
+        "disabled": false,
+        "gradient": false,
+        "font": "8.9375px",
+        "weight": "760",
+        "b": [
+          323.7890625,
+          914.484375,
+          9.1328125,
+          9.828125
+        ],
+        "cls": "dashboard-timeline-countdown-unit"
+      },
+      {
+        "txt": "12",
+        "fg": "rgb(128, 73, 0)",
+        "bg": [
+          238,
+          232,
+          225
+        ],
+        "opacity": 1,
+        "ratio": 6,
+        "disabled": false,
+        "gradient": false,
+        "font": "10.5625px",
+        "weight": "840",
+        "b": [
+          346.921875,
+          913.484375,
+          14.7890625,
+          10.5625
+        ],
+        "cls": "dashboard-timeline-countdown-value"
+      },
+      {
+        "txt": "秒",
+        "fg": "rgb(128, 73, 0)",
+        "bg": [
+          238,
+          232,
+          225
+        ],
+        "opacity": 1,
+        "ratio": 6,
+        "disabled": false,
+        "gradient": false,
+        "font": "8.9375px",
+        "weight": "760",
+        "b": [
+          362.7109375,
+          914.484375,
+          9.1328125,
+          9.828125
+        ],
+        "cls": "dashboard-timeline-countdown-unit"
+      },
+      {
+        "txt": "UIQA523-个人日程验收",
+        "fg": "rgb(29, 33, 41)",
+        "bg": [
+          250,
+          251,
+          252
+        ],
+        "opacity": 1,
+        "ratio": 15.54,
+        "disabled": false,
+        "gradient": false,
+        "font": "14.625px",
+        "weight": "760",
+        "b": [
+          509,
+          865.6484375,
+          872,
+          19.7421875
+        ],
+        "cls": "dashboard-timeline-title"
+      },
+      {
+        "txt": "UIQA523 数据，仅用于检查本人日程的失败恢复和时间显示，无需处理",
+        "fg": "rgb(95, 104, 117)",
+        "bg": [
+          250,
+          251,
+          252
+        ],
+        "opacity": 1,
+        "ratio": 5.43,
+        "disabled": false,
+        "gradient": false,
+        "font": "13px",
+        "weight": "500",
+        "b": [
+          509,
+          890.390625,
+          872,
+          20.796875
+        ],
+        "cls": "dashboard-timeline-note"
+      }
+    ],
+    "extra2": [
+      [
+        "SPAN",
+        "dashboard-timeline-time",
+        "12:00\n2026-12-17\n17\n分\n1",
+        "rgb(32, 36, 44)",
+        "rgba(0, 0, 0, 0)",
+        "1",
+        "13px"
+      ],
+      [
+        "STRONG",
+        "",
+        "12:00",
+        "rgb(29, 33, 41)",
+        "rgba(0, 0, 0, 0)",
+        "1",
+        "17.875px"
+      ],
+      [
+        "SMALL",
+        "",
+        "2026-12-17",
+        "rgb(95, 104, 117)",
+        "rgba(0, 0, 0, 0)",
+        "1",
+        "11.375px"
+      ],
+      [
+        "EM",
+        "dashboard-timeline-countdown soon",
+        "17\n分\n12\n秒",
+        "rgb(128, 73, 0)",
+        "rgba(154, 91, 22, 0.12)",
+        "1",
+        "9.75px"
+      ],
+      [
+        "SPAN",
+        "dashboard-timeline-countdown-parts",
+        "17\n分\n12\n秒",
+        "rgb(128, 73, 0)",
+        "rgba(0, 0, 0, 0)",
+        "1",
+        "9.75px"
+      ],
+      [
+        "SPAN",
+        "dashboard-timeline-countdown-piece",
+        "17\n分",
+        "rgb(128, 73, 0)",
+        "rgba(0, 0, 0, 0)",
+        "1",
+        "9.75px"
+      ],
+      [
+        "SPAN",
+        "dashboard-timeline-countdown-value",
+        "17",
+        "rgb(128, 73, 0)",
+        "rgba(0, 0, 0, 0)",
+        "1",
+        "10.5625px"
+      ],
+      [
+        "SPAN",
+        "dashboard-timeline-countdown-unit",
+        "分",
+        "rgb(128, 73, 0)",
+        "rgba(0, 0, 0, 0)",
+        "1",
+        "8.9375px"
+      ],
+      [
+        "SPAN",
+        "dashboard-timeline-countdown-piece",
+        "12\n秒",
+        "rgb(128, 73, 0)",
+        "rgba(0, 0, 0, 0)",
+        "1",
+        "9.75px"
+      ],
+      [
+        "SPAN",
+        "dashboard-timeline-countdown-value",
+        "12",
+        "rgb(128, 73, 0)",
+        "rgba(0, 0, 0, 0)",
+        "1",
+        "10.5625px"
+      ],
+      [
+        "SPAN",
+        "dashboard-timeline-countdown-unit",
+        "秒",
+        "rgb(128, 73, 0)",
+        "rgba(0, 0, 0, 0)",
+        "1",
+        "8.9375px"
+      ],
+      [
+        "SPAN",
+        "dashboard-timeline-content",
+        "UIQA523-个人日程验收\nUIQA523 ",
+        "rgb(32, 36, 44)",
+        "rgba(0, 0, 0, 0)",
+        "1",
+        "13px"
+      ],
+      [
+        "SPAN",
+        "dashboard-timeline-title",
+        "UIQA523-个人日程验收",
+        "rgb(29, 33, 41)",
+        "rgba(0, 0, 0, 0)",
+        "1",
+        "14.625px"
+      ],
+      [
+        "SPAN",
+        "dashboard-timeline-note",
+        "UIQA523 数据，仅用于检查本人日程的失败",
+        "rgb(95, 104, 117)",
+        "rgba(0, 0, 0, 0)",
+        "1",
+        "13px"
+      ]
+    ],
+    "shot2": "screenshots/countdown-2-1440.png",
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/workspace/schedules",
+    "id": "B06",
+    "view": [
+      1280,
+      720
+    ],
+    "build": "index-DlplOuHW.js",
+    "samples1": [
+      {
+        "txt": "业务模块",
+        "fg": "rgb(104, 112, 125)",
+        "bg": [
+          244,
+          246,
+          248
+        ],
+        "opacity": 1,
+        "ratio": 4.61,
+        "disabled": false,
+        "gradient": false,
+        "font": "11px",
+        "weight": "650",
+        "b": [
+          264,
+          12,
+          72.9375,
+          12.6484375
+        ],
+        "cls": "eyebrow"
+      },
+      {
+        "txt": "工作台",
+        "fg": "rgb(32, 36, 44)",
+        "bg": [
+          244,
+          246,
+          248
+        ],
+        "opacity": 1,
+        "ratio": 14.36,
+        "disabled": false,
+        "gradient": false,
+        "font": "24px",
+        "weight": "700",
+        "b": [
+          264,
+          26.6484375,
+          72.9375,
+          32
+        ],
+        "cls": ""
+      },
+      {
+        "txt": "7",
+        "fg": "rgb(255, 255, 255)",
+        "bg": [
+          180,
+          35,
+          24
+        ],
+        "opacity": 1,
+        "ratio": 6.57,
+        "disabled": false,
+        "gradient": false,
+        "font": "12px",
+        "weight": "400",
+        "b": [
+          1200.9609375,
+          19.3203125,
+          6.8359375,
+          14
+        ],
+        "cls": "ant-scroll-number-only-unit current"
+      },
+      {
+        "txt": "2",
+        "fg": "rgb(255, 255, 255)",
+        "bg": [
+          180,
+          35,
+          24
+        ],
+        "opacity": 1,
+        "ratio": 6.57,
+        "disabled": false,
+        "gradient": false,
+        "font": "12px",
+        "weight": "400",
+        "b": [
+          1207.796875,
+          19.3203125,
+          7.2421875,
+          14
+        ],
+        "cls": "ant-scroll-number-only-unit current"
+      },
+      {
+        "txt": "我的日程",
+        "fg": "rgb(32, 36, 44)",
+        "bg": [
+          255,
+          255,
+          255
+        ],
+        "opacity": 1,
+        "ratio": 15.55,
+        "disabled": false,
+        "gradient": false,
+        "font": "19.5px",
+        "weight": "820",
+        "b": [
+          307.875,
+          -180.359375,
+          79.484375,
+          23.0078125
+        ],
+        "cls": "ant-typography css-xsuzon css-var-root"
+      },
+      {
+        "txt": "7",
+        "fg": "rgb(123, 110, 55)",
+        "bg": [
+          244,
+          244,
+          245
+        ],
+        "opacity": 1,
+        "ratio": 4.62,
+        "disabled": false,
+        "gradient": false,
+        "font": "14.625px",
+        "weight": "820",
+        "b": [
+          1201,
+          -185.8515625,
+          38,
+          34
+        ],
+        "cls": "dashboard-section-count"
+      },
+      {
+        "txt": "19:00",
+        "fg": "rgb(29, 33, 41)",
+        "bg": [
+          255,
+          255,
+          255
+        ],
+        "opacity": 1,
+        "ratio": 16.13,
+        "disabled": false,
+        "gradient": false,
+        "font": "17.875px",
+        "weight": "820",
+        "b": [
+          301,
+          -110.8515625,
+          56.84375,
+          17.875
+        ],
+        "cls": ""
+      },
+      {
+        "txt": "2026-11-12",
+        "fg": "rgb(95, 104, 117)",
+        "bg": [
+          255,
+          255,
+          255
+        ],
+        "opacity": 1,
+        "ratio": 5.64,
+        "disabled": false,
+        "gradient": false,
+        "font": "11.375px",
+        "weight": "660",
+        "b": [
+          301,
+          -86.9765625,
+          66.203125,
+          11.375
+        ],
+        "cls": ""
+      },
+      {
+        "txt": "已结束",
+        "fg": "rgb(95, 104, 117)",
+        "bg": [
+          241,
+          240,
+          239
+        ],
+        "opacity": 1,
+        "ratio": 4.97,
+        "disabled": false,
+        "gradient": false,
+        "font": "9.75px",
+        "weight": "760",
+        "b": [
+          301,
+          -69.6015625,
+          43.8984375,
+          24
+        ],
+        "cls": "dashboard-timeline-countdown done"
+      },
+      {
+        "txt": "QA261112 测试日程",
+        "fg": "rgb(29, 33, 41)",
+        "bg": [
+          255,
+          255,
+          255
+        ],
+        "opacity": 1,
+        "ratio": 16.13,
+        "disabled": false,
+        "gradient": false,
+        "font": "14.625px",
+        "weight": "760",
+        "b": [
+          509,
+          -110.8515625,
+          712,
+          19.7421875
+        ],
+        "cls": "dashboard-timeline-title"
+      },
+      {
+        "txt": "QA261112",
+        "fg": "rgb(95, 104, 117)",
+        "bg": [
+          255,
+          255,
+          255
+        ],
+        "opacity": 1,
+        "ratio": 5.64,
+        "disabled": false,
+        "gradient": false,
+        "font": "13px",
+        "weight": "500",
+        "b": [
+          509,
+          -86.109375,
+          712,
+          20.796875
+        ],
+        "cls": "dashboard-timeline-note"
+      },
+      {
+        "txt": "12:00",
+        "fg": "rgb(29, 33, 41)",
+        "bg": [
+          255,
+          255,
+          255
+        ],
+        "opacity": 1,
+        "ratio": 16.13,
+        "disabled": false,
+        "gradient": false,
+        "font": "17.875px",
+        "weight": "820",
+        "b": [
+          301,
+          3.1484375,
+          56.84375,
+          17.875
+        ],
+        "cls": ""
+      },
+      {
+        "txt": "2026-11-13",
+        "fg": "rgb(95, 104, 117)",
+        "bg": [
+          255,
+          255,
+          255
+        ],
+        "opacity": 1,
+        "ratio": 5.64,
+        "disabled": false,
+        "gradient": false,
+        "font": "11.375px",
+        "weight": "660",
+        "b": [
+          301,
+          27.0234375,
+          66.203125,
+          11.375
+        ],
+        "cls": ""
+      },
+      {
+        "txt": "测试日程",
+        "fg": "rgb(29, 33, 41)",
+        "bg": [
+          255,
+          255,
+          255
+        ],
+        "opacity": 1,
+        "ratio": 16.13,
+        "disabled": false,
+        "gradient": false,
+        "font": "14.625px",
+        "weight": "760",
+        "b": [
+          509,
+          3.1484375,
+          712,
+          19.7421875
+        ],
+        "cls": "dashboard-timeline-title"
+      },
+      {
+        "txt": "12:00 至 13:00",
+        "fg": "rgb(95, 104, 117)",
+        "bg": [
+          255,
+          255,
+          255
+        ],
+        "opacity": 1,
+        "ratio": 5.64,
+        "disabled": false,
+        "gradient": false,
+        "font": "13px",
+        "weight": "500",
+        "b": [
+          509,
+          27.890625,
+          712,
+          20.796875
+        ],
+        "cls": "dashboard-timeline-note"
+      },
+      {
+        "txt": "04:00",
+        "fg": "rgb(29, 33, 41)",
+        "bg": [
+          255,
+          255,
+          255
+        ],
+        "opacity": 1,
+        "ratio": 16.13,
+        "disabled": false,
+        "gradient": false,
+        "font": "17.875px",
+        "weight": "820",
+        "b": [
+          301,
+          117.1484375,
+          56.84375,
+          17.875
+        ],
+        "cls": ""
+      },
+      {
+        "txt": "2026-11-15",
+        "fg": "rgb(95, 104, 117)",
+        "bg": [
+          255,
+          255,
+          255
+        ],
+        "opacity": 1,
+        "ratio": 5.64,
+        "disabled": false,
+        "gradient": false,
+        "font": "11.375px",
+        "weight": "660",
+        "b": [
+          301,
+          141.0234375,
+          66.203125,
+          11.375
+        ],
+        "cls": ""
+      },
+      {
+        "txt": "测试",
+        "fg": "rgb(29, 33, 41)",
+        "bg": [
+          255,
+          255,
+          255
+        ],
+        "opacity": 1,
+        "ratio": 16.13,
+        "disabled": false,
+        "gradient": false,
+        "font": "14.625px",
+        "weight": "760",
+        "b": [
+          509,
+          117.1484375,
+          712,
+          19.7421875
+        ],
+        "cls": "dashboard-timeline-title"
+      },
+      {
+        "txt": "04:00 至 05:00",
+        "fg": "rgb(95, 104, 117)",
+        "bg": [
+          255,
+          255,
+          255
+        ],
+        "opacity": 1,
+        "ratio": 5.64,
+        "disabled": false,
+        "gradient": false,
+        "font": "13px",
+        "weight": "500",
+        "b": [
+          509,
+          141.890625,
+          712,
+          20.796875
+        ],
+        "cls": "dashboard-timeline-note"
+      },
+      {
+        "txt": "2026-12-15",
+        "fg": "rgb(95, 104, 117)",
+        "bg": [
+          255,
+          255,
+          255
+        ],
+        "opacity": 1,
+        "ratio": 5.64,
+        "disabled": false,
+        "gradient": false,
+        "font": "11.375px",
+        "weight": "660",
+        "b": [
+          301,
+          255.0234375,
+          66.203125,
+          11.375
+        ],
+        "cls": ""
+      },
+      {
+        "txt": "UIQA517-SCHEDULE-1440",
+        "fg": "rgb(29, 33, 41)",
+        "bg": [
+          255,
+          255,
+          255
+        ],
+        "opacity": 1,
+        "ratio": 16.13,
+        "disabled": false,
+        "gradient": false,
+        "font": "14.625px",
+        "weight": "760",
+        "b": [
+          509,
+          231.1484375,
+          712,
+          19.7421875
+        ],
+        "cls": "dashboard-timeline-title"
+      },
+      {
+        "txt": "UIQA517-SCHEDULE-1440 仅用于前端验收 · UIQA519 日程验收 1440",
+        "fg": "rgb(95, 104, 117)",
+        "bg": [
+          255,
+          255,
+          255
+        ],
+        "opacity": 1,
+        "ratio": 5.64,
+        "disabled": false,
+        "gradient": false,
+        "font": "13px",
+        "weight": "500",
+        "b": [
+          509,
+          255.890625,
+          712,
+          20.796875
+        ],
+        "cls": "dashboard-timeline-note"
+      },
+      {
+        "txt": "12:00",
+        "fg": "rgb(29, 33, 41)",
+        "bg": [
+          251,
+          252,
+          253
+        ],
+        "opacity": 1,
+        "ratio": 15.67,
+        "disabled": false,
+        "gradient": false,
+        "font": "17.875px",
+        "weight": "820",
+        "b": [
+          301,
+          573.1484375,
+          56.84375,
+          17.875
+        ],
+        "cls": ""
+      },
+      {
+        "txt": "2026-12-17",
+        "fg": "rgb(95, 104, 117)",
+        "bg": [
+          251,
+          252,
+          253
+        ],
+        "opacity": 1,
+        "ratio": 5.48,
+        "disabled": false,
+        "gradient": false,
+        "font": "11.375px",
+        "weight": "660",
+        "b": [
+          301,
+          597.0234375,
+          66.203125,
+          11.375
+        ],
+        "cls": ""
+      },
+      {
+        "txt": "17",
+        "fg": "rgb(128, 73, 0)",
+        "bg": [
+          239,
+          232,
+          225
+        ],
+        "opacity": 1,
+        "ratio": 6.04,
+        "disabled": false,
+        "gradient": false,
+        "font": "10.5625px",
+        "weight": "840",
+        "b": [
+          308,
+          620.984375,
+          14.7890625,
+          10.5625
+        ],
+        "cls": "dashboard-timeline-countdown-value"
+      },
+      {
+        "txt": "分",
+        "fg": "rgb(128, 73, 0)",
+        "bg": [
+          239,
+          232,
+          225
+        ],
+        "opacity": 1,
+        "ratio": 6.04,
+        "disabled": false,
+        "gradient": false,
+        "font": "8.9375px",
+        "weight": "760",
+        "b": [
+          323.7890625,
+          621.984375,
+          9.1328125,
+          9.828125
+        ],
+        "cls": "dashboard-timeline-countdown-unit"
+      },
+      {
+        "txt": "11",
+        "fg": "rgb(128, 73, 0)",
+        "bg": [
+          239,
+          232,
+          225
+        ],
+        "opacity": 1,
+        "ratio": 6.04,
+        "disabled": false,
+        "gradient": false,
+        "font": "10.5625px",
+        "weight": "840",
+        "b": [
+          346.921875,
+          620.984375,
+          14.7890625,
+          10.5625
+        ],
+        "cls": "dashboard-timeline-countdown-value"
+      },
+      {
+        "txt": "秒",
+        "fg": "rgb(128, 73, 0)",
+        "bg": [
+          239,
+          232,
+          225
+        ],
+        "opacity": 1,
+        "ratio": 6.04,
+        "disabled": false,
+        "gradient": false,
+        "font": "8.9375px",
+        "weight": "760",
+        "b": [
+          362.7109375,
+          621.984375,
+          9.1328125,
+          9.828125
+        ],
+        "cls": "dashboard-timeline-countdown-unit"
+      },
+      {
+        "txt": "UIQA523-个人日程验收",
+        "fg": "rgb(29, 33, 41)",
+        "bg": [
+          251,
+          252,
+          253
+        ],
+        "opacity": 1,
+        "ratio": 15.67,
+        "disabled": false,
+        "gradient": false,
+        "font": "14.625px",
+        "weight": "760",
+        "b": [
+          509,
+          573.1484375,
+          712,
+          19.7421875
+        ],
+        "cls": "dashboard-timeline-title"
+      },
+      {
+        "txt": "UIQA523 数据，仅用于检查本人日程的失败恢复和时间显示，无需处理",
+        "fg": "rgb(95, 104, 117)",
+        "bg": [
+          251,
+          252,
+          253
+        ],
+        "opacity": 1,
+        "ratio": 5.48,
+        "disabled": false,
+        "gradient": false,
+        "font": "13px",
+        "weight": "500",
+        "b": [
+          509,
+          597.890625,
+          712,
+          20.796875
+        ],
+        "cls": "dashboard-timeline-note"
+      }
+    ],
+    "extra1": [
+      [
+        "SPAN",
+        "dashboard-timeline-time",
+        "12:00\n2026-12-17\n17\n分\n1",
+        "rgb(32, 36, 44)",
+        "rgba(0, 0, 0, 0)",
+        "1",
+        "13px"
+      ],
+      [
+        "STRONG",
+        "",
+        "12:00",
+        "rgb(29, 33, 41)",
+        "rgba(0, 0, 0, 0)",
+        "1",
+        "17.875px"
+      ],
+      [
+        "SMALL",
+        "",
+        "2026-12-17",
+        "rgb(95, 104, 117)",
+        "rgba(0, 0, 0, 0)",
+        "1",
+        "11.375px"
+      ],
+      [
+        "EM",
+        "dashboard-timeline-countdown soon",
+        "17\n分\n11\n秒",
+        "rgb(128, 73, 0)",
+        "rgba(154, 91, 22, 0.12)",
+        "1",
+        "9.75px"
+      ],
+      [
+        "SPAN",
+        "dashboard-timeline-countdown-parts",
+        "17\n分\n11\n秒",
+        "rgb(128, 73, 0)",
+        "rgba(0, 0, 0, 0)",
+        "1",
+        "9.75px"
+      ],
+      [
+        "SPAN",
+        "dashboard-timeline-countdown-piece",
+        "17\n分",
+        "rgb(128, 73, 0)",
+        "rgba(0, 0, 0, 0)",
+        "1",
+        "9.75px"
+      ],
+      [
+        "SPAN",
+        "dashboard-timeline-countdown-value",
+        "17",
+        "rgb(128, 73, 0)",
+        "rgba(0, 0, 0, 0)",
+        "1",
+        "10.5625px"
+      ],
+      [
+        "SPAN",
+        "dashboard-timeline-countdown-unit",
+        "分",
+        "rgb(128, 73, 0)",
+        "rgba(0, 0, 0, 0)",
+        "1",
+        "8.9375px"
+      ],
+      [
+        "SPAN",
+        "dashboard-timeline-countdown-piece",
+        "11\n秒",
+        "rgb(128, 73, 0)",
+        "rgba(0, 0, 0, 0)",
+        "1",
+        "9.75px"
+      ],
+      [
+        "SPAN",
+        "dashboard-timeline-countdown-value",
+        "11",
+        "rgb(128, 73, 0)",
+        "rgba(0, 0, 0, 0)",
+        "1",
+        "10.5625px"
+      ],
+      [
+        "SPAN",
+        "dashboard-timeline-countdown-unit",
+        "秒",
+        "rgb(128, 73, 0)",
+        "rgba(0, 0, 0, 0)",
+        "1",
+        "8.9375px"
+      ],
+      [
+        "SPAN",
+        "dashboard-timeline-content",
+        "UIQA523-个人日程验收\nUIQA523 ",
+        "rgb(32, 36, 44)",
+        "rgba(0, 0, 0, 0)",
+        "1",
+        "13px"
+      ],
+      [
+        "SPAN",
+        "dashboard-timeline-title",
+        "UIQA523-个人日程验收",
+        "rgb(29, 33, 41)",
+        "rgba(0, 0, 0, 0)",
+        "1",
+        "14.625px"
+      ],
+      [
+        "SPAN",
+        "dashboard-timeline-note",
+        "UIQA523 数据，仅用于检查本人日程的失败",
+        "rgb(95, 104, 117)",
+        "rgba(0, 0, 0, 0)",
+        "1",
+        "13px"
+      ]
+    ],
+    "shot1": "screenshots/countdown-1-1280.png",
+    "samples2": [
+      {
+        "txt": "业务模块",
+        "fg": "rgb(104, 112, 125)",
+        "bg": [
+          244,
+          246,
+          248
+        ],
+        "opacity": 1,
+        "ratio": 4.61,
+        "disabled": false,
+        "gradient": false,
+        "font": "11px",
+        "weight": "650",
+        "b": [
+          264,
+          12,
+          72.9375,
+          12.6484375
+        ],
+        "cls": "eyebrow"
+      },
+      {
+        "txt": "工作台",
+        "fg": "rgb(32, 36, 44)",
+        "bg": [
+          244,
+          246,
+          248
+        ],
+        "opacity": 1,
+        "ratio": 14.36,
+        "disabled": false,
+        "gradient": false,
+        "font": "24px",
+        "weight": "700",
+        "b": [
+          264,
+          26.6484375,
+          72.9375,
+          32
+        ],
+        "cls": ""
+      },
+      {
+        "txt": "7",
+        "fg": "rgb(255, 255, 255)",
+        "bg": [
+          180,
+          35,
+          24
+        ],
+        "opacity": 1,
+        "ratio": 6.57,
+        "disabled": false,
+        "gradient": false,
+        "font": "12px",
+        "weight": "400",
+        "b": [
+          1200.9609375,
+          19.3203125,
+          6.8359375,
+          14
+        ],
+        "cls": "ant-scroll-number-only-unit current"
+      },
+      {
+        "txt": "2",
+        "fg": "rgb(255, 255, 255)",
+        "bg": [
+          180,
+          35,
+          24
+        ],
+        "opacity": 1,
+        "ratio": 6.57,
+        "disabled": false,
+        "gradient": false,
+        "font": "12px",
+        "weight": "400",
+        "b": [
+          1207.796875,
+          19.3203125,
+          7.2421875,
+          14
+        ],
+        "cls": "ant-scroll-number-only-unit current"
+      },
+      {
+        "txt": "我的日程",
+        "fg": "rgb(32, 36, 44)",
+        "bg": [
+          255,
+          255,
+          255
+        ],
+        "opacity": 1,
+        "ratio": 15.55,
+        "disabled": false,
+        "gradient": false,
+        "font": "19.5px",
+        "weight": "820",
+        "b": [
+          307.875,
+          -180.359375,
+          79.484375,
+          23.0078125
+        ],
+        "cls": "ant-typography css-xsuzon css-var-root"
+      },
+      {
+        "txt": "7",
+        "fg": "rgb(123, 110, 55)",
+        "bg": [
+          244,
+          244,
+          245
+        ],
+        "opacity": 1,
+        "ratio": 4.62,
+        "disabled": false,
+        "gradient": false,
+        "font": "14.625px",
+        "weight": "820",
+        "b": [
+          1201,
+          -185.8515625,
+          38,
+          34
+        ],
+        "cls": "dashboard-section-count"
+      },
+      {
+        "txt": "19:00",
+        "fg": "rgb(29, 33, 41)",
+        "bg": [
+          255,
+          255,
+          255
+        ],
+        "opacity": 1,
+        "ratio": 16.13,
+        "disabled": false,
+        "gradient": false,
+        "font": "17.875px",
+        "weight": "820",
+        "b": [
+          301,
+          -110.8515625,
+          56.84375,
+          17.875
+        ],
+        "cls": ""
+      },
+      {
+        "txt": "2026-11-12",
+        "fg": "rgb(95, 104, 117)",
+        "bg": [
+          255,
+          255,
+          255
+        ],
+        "opacity": 1,
+        "ratio": 5.64,
+        "disabled": false,
+        "gradient": false,
+        "font": "11.375px",
+        "weight": "660",
+        "b": [
+          301,
+          -86.9765625,
+          66.203125,
+          11.375
+        ],
+        "cls": ""
+      },
+      {
+        "txt": "已结束",
+        "fg": "rgb(95, 104, 117)",
+        "bg": [
+          241,
+          240,
+          239
+        ],
+        "opacity": 1,
+        "ratio": 4.97,
+        "disabled": false,
+        "gradient": false,
+        "font": "9.75px",
+        "weight": "760",
+        "b": [
+          301,
+          -69.6015625,
+          43.8984375,
+          24
+        ],
+        "cls": "dashboard-timeline-countdown done"
+      },
+      {
+        "txt": "QA261112 测试日程",
+        "fg": "rgb(29, 33, 41)",
+        "bg": [
+          255,
+          255,
+          255
+        ],
+        "opacity": 1,
+        "ratio": 16.13,
+        "disabled": false,
+        "gradient": false,
+        "font": "14.625px",
+        "weight": "760",
+        "b": [
+          509,
+          -110.8515625,
+          712,
+          19.7421875
+        ],
+        "cls": "dashboard-timeline-title"
+      },
+      {
+        "txt": "QA261112",
+        "fg": "rgb(95, 104, 117)",
+        "bg": [
+          255,
+          255,
+          255
+        ],
+        "opacity": 1,
+        "ratio": 5.64,
+        "disabled": false,
+        "gradient": false,
+        "font": "13px",
+        "weight": "500",
+        "b": [
+          509,
+          -86.109375,
+          712,
+          20.796875
+        ],
+        "cls": "dashboard-timeline-note"
+      },
+      {
+        "txt": "12:00",
+        "fg": "rgb(29, 33, 41)",
+        "bg": [
+          255,
+          255,
+          255
+        ],
+        "opacity": 1,
+        "ratio": 16.13,
+        "disabled": false,
+        "gradient": false,
+        "font": "17.875px",
+        "weight": "820",
+        "b": [
+          301,
+          3.1484375,
+          56.84375,
+          17.875
+        ],
+        "cls": ""
+      },
+      {
+        "txt": "2026-11-13",
+        "fg": "rgb(95, 104, 117)",
+        "bg": [
+          255,
+          255,
+          255
+        ],
+        "opacity": 1,
+        "ratio": 5.64,
+        "disabled": false,
+        "gradient": false,
+        "font": "11.375px",
+        "weight": "660",
+        "b": [
+          301,
+          27.0234375,
+          66.203125,
+          11.375
+        ],
+        "cls": ""
+      },
+      {
+        "txt": "测试日程",
+        "fg": "rgb(29, 33, 41)",
+        "bg": [
+          255,
+          255,
+          255
+        ],
+        "opacity": 1,
+        "ratio": 16.13,
+        "disabled": false,
+        "gradient": false,
+        "font": "14.625px",
+        "weight": "760",
+        "b": [
+          509,
+          3.1484375,
+          712,
+          19.7421875
+        ],
+        "cls": "dashboard-timeline-title"
+      },
+      {
+        "txt": "12:00 至 13:00",
+        "fg": "rgb(95, 104, 117)",
+        "bg": [
+          255,
+          255,
+          255
+        ],
+        "opacity": 1,
+        "ratio": 5.64,
+        "disabled": false,
+        "gradient": false,
+        "font": "13px",
+        "weight": "500",
+        "b": [
+          509,
+          27.890625,
+          712,
+          20.796875
+        ],
+        "cls": "dashboard-timeline-note"
+      },
+      {
+        "txt": "04:00",
+        "fg": "rgb(29, 33, 41)",
+        "bg": [
+          255,
+          255,
+          255
+        ],
+        "opacity": 1,
+        "ratio": 16.13,
+        "disabled": false,
+        "gradient": false,
+        "font": "17.875px",
+        "weight": "820",
+        "b": [
+          301,
+          117.1484375,
+          56.84375,
+          17.875
+        ],
+        "cls": ""
+      },
+      {
+        "txt": "2026-11-15",
+        "fg": "rgb(95, 104, 117)",
+        "bg": [
+          255,
+          255,
+          255
+        ],
+        "opacity": 1,
+        "ratio": 5.64,
+        "disabled": false,
+        "gradient": false,
+        "font": "11.375px",
+        "weight": "660",
+        "b": [
+          301,
+          141.0234375,
+          66.203125,
+          11.375
+        ],
+        "cls": ""
+      },
+      {
+        "txt": "测试",
+        "fg": "rgb(29, 33, 41)",
+        "bg": [
+          255,
+          255,
+          255
+        ],
+        "opacity": 1,
+        "ratio": 16.13,
+        "disabled": false,
+        "gradient": false,
+        "font": "14.625px",
+        "weight": "760",
+        "b": [
+          509,
+          117.1484375,
+          712,
+          19.7421875
+        ],
+        "cls": "dashboard-timeline-title"
+      },
+      {
+        "txt": "04:00 至 05:00",
+        "fg": "rgb(95, 104, 117)",
+        "bg": [
+          255,
+          255,
+          255
+        ],
+        "opacity": 1,
+        "ratio": 5.64,
+        "disabled": false,
+        "gradient": false,
+        "font": "13px",
+        "weight": "500",
+        "b": [
+          509,
+          141.890625,
+          712,
+          20.796875
+        ],
+        "cls": "dashboard-timeline-note"
+      },
+      {
+        "txt": "2026-12-15",
+        "fg": "rgb(95, 104, 117)",
+        "bg": [
+          255,
+          255,
+          255
+        ],
+        "opacity": 1,
+        "ratio": 5.64,
+        "disabled": false,
+        "gradient": false,
+        "font": "11.375px",
+        "weight": "660",
+        "b": [
+          301,
+          255.0234375,
+          66.203125,
+          11.375
+        ],
+        "cls": ""
+      },
+      {
+        "txt": "UIQA517-SCHEDULE-1440",
+        "fg": "rgb(29, 33, 41)",
+        "bg": [
+          255,
+          255,
+          255
+        ],
+        "opacity": 1,
+        "ratio": 16.13,
+        "disabled": false,
+        "gradient": false,
+        "font": "14.625px",
+        "weight": "760",
+        "b": [
+          509,
+          231.1484375,
+          712,
+          19.7421875
+        ],
+        "cls": "dashboard-timeline-title"
+      },
+      {
+        "txt": "UIQA517-SCHEDULE-1440 仅用于前端验收 · UIQA519 日程验收 1440",
+        "fg": "rgb(95, 104, 117)",
+        "bg": [
+          255,
+          255,
+          255
+        ],
+        "opacity": 1,
+        "ratio": 5.64,
+        "disabled": false,
+        "gradient": false,
+        "font": "13px",
+        "weight": "500",
+        "b": [
+          509,
+          255.890625,
+          712,
+          20.796875
+        ],
+        "cls": "dashboard-timeline-note"
+      },
+      {
+        "txt": "12:00",
+        "fg": "rgb(29, 33, 41)",
+        "bg": [
+          251,
+          252,
+          253
+        ],
+        "opacity": 1,
+        "ratio": 15.67,
+        "disabled": false,
+        "gradient": false,
+        "font": "17.875px",
+        "weight": "820",
+        "b": [
+          301,
+          573.1484375,
+          56.84375,
+          17.875
+        ],
+        "cls": ""
+      },
+      {
+        "txt": "2026-12-17",
+        "fg": "rgb(95, 104, 117)",
+        "bg": [
+          251,
+          252,
+          253
+        ],
+        "opacity": 1,
+        "ratio": 5.48,
+        "disabled": false,
+        "gradient": false,
+        "font": "11.375px",
+        "weight": "660",
+        "b": [
+          301,
+          597.0234375,
+          66.203125,
+          11.375
+        ],
+        "cls": ""
+      },
+      {
+        "txt": "17",
+        "fg": "rgb(128, 73, 0)",
+        "bg": [
+          239,
+          232,
+          225
+        ],
+        "opacity": 1,
+        "ratio": 6.04,
+        "disabled": false,
+        "gradient": false,
+        "font": "10.5625px",
+        "weight": "840",
+        "b": [
+          308,
+          620.984375,
+          14.7890625,
+          10.5625
+        ],
+        "cls": "dashboard-timeline-countdown-value"
+      },
+      {
+        "txt": "分",
+        "fg": "rgb(128, 73, 0)",
+        "bg": [
+          239,
+          232,
+          225
+        ],
+        "opacity": 1,
+        "ratio": 6.04,
+        "disabled": false,
+        "gradient": false,
+        "font": "8.9375px",
+        "weight": "760",
+        "b": [
+          323.7890625,
+          621.984375,
+          9.1328125,
+          9.828125
+        ],
+        "cls": "dashboard-timeline-countdown-unit"
+      },
+      {
+        "txt": "11",
+        "fg": "rgb(128, 73, 0)",
+        "bg": [
+          239,
+          232,
+          225
+        ],
+        "opacity": 1,
+        "ratio": 6.04,
+        "disabled": false,
+        "gradient": false,
+        "font": "10.5625px",
+        "weight": "840",
+        "b": [
+          346.921875,
+          620.984375,
+          14.7890625,
+          10.5625
+        ],
+        "cls": "dashboard-timeline-countdown-value"
+      },
+      {
+        "txt": "秒",
+        "fg": "rgb(128, 73, 0)",
+        "bg": [
+          239,
+          232,
+          225
+        ],
+        "opacity": 1,
+        "ratio": 6.04,
+        "disabled": false,
+        "gradient": false,
+        "font": "8.9375px",
+        "weight": "760",
+        "b": [
+          362.7109375,
+          621.984375,
+          9.1328125,
+          9.828125
+        ],
+        "cls": "dashboard-timeline-countdown-unit"
+      },
+      {
+        "txt": "UIQA523-个人日程验收",
+        "fg": "rgb(29, 33, 41)",
+        "bg": [
+          251,
+          252,
+          253
+        ],
+        "opacity": 1,
+        "ratio": 15.67,
+        "disabled": false,
+        "gradient": false,
+        "font": "14.625px",
+        "weight": "760",
+        "b": [
+          509,
+          573.1484375,
+          712,
+          19.7421875
+        ],
+        "cls": "dashboard-timeline-title"
+      },
+      {
+        "txt": "UIQA523 数据，仅用于检查本人日程的失败恢复和时间显示，无需处理",
+        "fg": "rgb(95, 104, 117)",
+        "bg": [
+          251,
+          252,
+          253
+        ],
+        "opacity": 1,
+        "ratio": 5.48,
+        "disabled": false,
+        "gradient": false,
+        "font": "13px",
+        "weight": "500",
+        "b": [
+          509,
+          597.890625,
+          712,
+          20.796875
+        ],
+        "cls": "dashboard-timeline-note"
+      }
+    ],
+    "extra2": [
+      [
+        "SPAN",
+        "dashboard-timeline-time",
+        "12:00\n2026-12-17\n17\n分\n1",
+        "rgb(32, 36, 44)",
+        "rgba(0, 0, 0, 0)",
+        "1",
+        "13px"
+      ],
+      [
+        "STRONG",
+        "",
+        "12:00",
+        "rgb(29, 33, 41)",
+        "rgba(0, 0, 0, 0)",
+        "1",
+        "17.875px"
+      ],
+      [
+        "SMALL",
+        "",
+        "2026-12-17",
+        "rgb(95, 104, 117)",
+        "rgba(0, 0, 0, 0)",
+        "1",
+        "11.375px"
+      ],
+      [
+        "EM",
+        "dashboard-timeline-countdown soon",
+        "17\n分\n11\n秒",
+        "rgb(128, 73, 0)",
+        "rgba(154, 91, 22, 0.12)",
+        "1",
+        "9.75px"
+      ],
+      [
+        "SPAN",
+        "dashboard-timeline-countdown-parts",
+        "17\n分\n11\n秒",
+        "rgb(128, 73, 0)",
+        "rgba(0, 0, 0, 0)",
+        "1",
+        "9.75px"
+      ],
+      [
+        "SPAN",
+        "dashboard-timeline-countdown-piece",
+        "17\n分",
+        "rgb(128, 73, 0)",
+        "rgba(0, 0, 0, 0)",
+        "1",
+        "9.75px"
+      ],
+      [
+        "SPAN",
+        "dashboard-timeline-countdown-value",
+        "17",
+        "rgb(128, 73, 0)",
+        "rgba(0, 0, 0, 0)",
+        "1",
+        "10.5625px"
+      ],
+      [
+        "SPAN",
+        "dashboard-timeline-countdown-unit",
+        "分",
+        "rgb(128, 73, 0)",
+        "rgba(0, 0, 0, 0)",
+        "1",
+        "8.9375px"
+      ],
+      [
+        "SPAN",
+        "dashboard-timeline-countdown-piece",
+        "11\n秒",
+        "rgb(128, 73, 0)",
+        "rgba(0, 0, 0, 0)",
+        "1",
+        "9.75px"
+      ],
+      [
+        "SPAN",
+        "dashboard-timeline-countdown-value",
+        "11",
+        "rgb(128, 73, 0)",
+        "rgba(0, 0, 0, 0)",
+        "1",
+        "10.5625px"
+      ],
+      [
+        "SPAN",
+        "dashboard-timeline-countdown-unit",
+        "秒",
+        "rgb(128, 73, 0)",
+        "rgba(0, 0, 0, 0)",
+        "1",
+        "8.9375px"
+      ],
+      [
+        "SPAN",
+        "dashboard-timeline-content",
+        "UIQA523-个人日程验收\nUIQA523 ",
+        "rgb(32, 36, 44)",
+        "rgba(0, 0, 0, 0)",
+        "1",
+        "13px"
+      ],
+      [
+        "SPAN",
+        "dashboard-timeline-title",
+        "UIQA523-个人日程验收",
+        "rgb(29, 33, 41)",
+        "rgba(0, 0, 0, 0)",
+        "1",
+        "14.625px"
+      ],
+      [
+        "SPAN",
+        "dashboard-timeline-note",
+        "UIQA523 数据，仅用于检查本人日程的失败",
+        "rgb(95, 104, 117)",
+        "rgba(0, 0, 0, 0)",
+        "1",
+        "13px"
+      ]
+    ],
+    "shot2": "screenshots/countdown-2-1280.png",
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/workspace/schedules",
+    "id": "B06",
+    "view": [
+      390,
+      844
+    ],
+    "build": "index-DlplOuHW.js",
+    "samples1": [
+      {
+        "txt": "业务模块",
+        "fg": "rgb(104, 112, 125)",
+        "bg": [
+          244,
+          246,
+          248
+        ],
+        "opacity": 1,
+        "ratio": 4.61,
+        "disabled": false,
+        "gradient": false,
+        "font": "11px",
+        "weight": "650",
+        "b": [
+          14,
+          -87.6328125,
+          61.140625,
+          12.6484375
+        ],
+        "cls": "eyebrow"
+      },
+      {
+        "txt": "工作台",
+        "fg": "rgb(32, 36, 44)",
+        "bg": [
+          244,
+          246,
+          248
+        ],
+        "opacity": 1,
+        "ratio": 14.36,
+        "disabled": false,
+        "gradient": false,
+        "font": "20px",
+        "weight": "700",
+        "b": [
+          14,
+          -72.984375,
+          61.140625,
+          28
+        ],
+        "cls": ""
+      },
+      {
+        "txt": "7",
+        "fg": "rgb(255, 255, 255)",
+        "bg": [
+          180,
+          35,
+          24
+        ],
+        "opacity": 1,
+        "ratio": 6.57,
+        "disabled": false,
+        "gradient": false,
+        "font": "12px",
+        "weight": "400",
+        "b": [
+          311.9609375,
+          -82.3046875,
+          6.8359375,
+          14
+        ],
+        "cls": "ant-scroll-number-only-unit current"
+      },
+      {
+        "txt": "2",
+        "fg": "rgb(255, 255, 255)",
+        "bg": [
+          180,
+          35,
+          24
+        ],
+        "opacity": 1,
+        "ratio": 6.57,
+        "disabled": false,
+        "gradient": false,
+        "font": "12px",
+        "weight": "400",
+        "b": [
+          318.796875,
+          -82.3046875,
+          7.2421875,
+          14
+        ],
+        "cls": "ant-scroll-number-only-unit current"
+      },
+      {
+        "txt": "我的日程",
+        "fg": "rgb(32, 36, 44)",
+        "bg": [
+          255,
+          255,
+          255
+        ],
+        "opacity": 1,
+        "ratio": 15.55,
+        "disabled": false,
+        "gradient": false,
+        "font": "19.5px",
+        "weight": "820",
+        "b": [
+          57.875,
+          5.1875,
+          79.484375,
+          23.0078125
+        ],
+        "cls": "ant-typography css-xsuzon css-var-root"
+      },
+      {
+        "txt": "7",
+        "fg": "rgb(123, 110, 55)",
+        "bg": [
+          244,
+          244,
+          245
+        ],
+        "opacity": 1,
+        "ratio": 4.62,
+        "disabled": false,
+        "gradient": false,
+        "font": "14.625px",
+        "weight": "820",
+        "b": [
+          321,
+          -0.3046875,
+          38,
+          34
+        ],
+        "cls": "dashboard-section-count"
+      },
+      {
+        "txt": "19:00",
+        "fg": "rgb(29, 33, 41)",
+        "bg": [
+          255,
+          255,
+          255
+        ],
+        "opacity": 1,
+        "ratio": 16.13,
+        "disabled": false,
+        "gradient": false,
+        "font": "17.875px",
+        "weight": "820",
+        "b": [
+          45,
+          74.6953125,
+          56.84375,
+          17.875
+        ],
+        "cls": ""
+      },
+      {
+        "txt": "2026-11-12",
+        "fg": "rgb(95, 104, 117)",
+        "bg": [
+          255,
+          255,
+          255
+        ],
+        "opacity": 1,
+        "ratio": 5.64,
+        "disabled": false,
+        "gradient": false,
+        "font": "11.375px",
+        "weight": "660",
+        "b": [
+          45,
+          98.5703125,
+          66.203125,
+          11.375
+        ],
+        "cls": ""
+      },
+      {
+        "txt": "已结束",
+        "fg": "rgb(95, 104, 117)",
+        "bg": [
+          241,
+          240,
+          239
+        ],
+        "opacity": 1,
+        "ratio": 4.97,
+        "disabled": false,
+        "gradient": false,
+        "font": "9.75px",
+        "weight": "760",
+        "b": [
+          45,
+          115.9453125,
+          43.8984375,
+          24
+        ],
+        "cls": "dashboard-timeline-countdown done"
+      },
+      {
+        "txt": "QA261112 测试日程",
+        "fg": "rgb(29, 33, 41)",
+        "bg": [
+          255,
+          255,
+          255
+        ],
+        "opacity": 1,
+        "ratio": 16.13,
+        "disabled": false,
+        "gradient": false,
+        "font": "14.625px",
+        "weight": "760",
+        "b": [
+          199,
+          74.6953125,
+          148,
+          19.7421875
+        ],
+        "cls": "dashboard-timeline-title"
+      },
+      {
+        "txt": "QA261112",
+        "fg": "rgb(95, 104, 117)",
+        "bg": [
+          255,
+          255,
+          255
+        ],
+        "opacity": 1,
+        "ratio": 5.64,
+        "disabled": false,
+        "gradient": false,
+        "font": "13px",
+        "weight": "500",
+        "b": [
+          199,
+          99.4375,
+          148,
+          20.796875
+        ],
+        "cls": "dashboard-timeline-note"
+      },
+      {
+        "txt": "12:00",
+        "fg": "rgb(29, 33, 41)",
+        "bg": [
+          255,
+          255,
+          255
+        ],
+        "opacity": 1,
+        "ratio": 16.13,
+        "disabled": false,
+        "gradient": false,
+        "font": "17.875px",
+        "weight": "820",
+        "b": [
+          45,
+          169.9453125,
+          56.84375,
+          17.875
+        ],
+        "cls": ""
+      },
+      {
+        "txt": "2026-11-13",
+        "fg": "rgb(95, 104, 117)",
+        "bg": [
+          255,
+          255,
+          255
+        ],
+        "opacity": 1,
+        "ratio": 5.64,
+        "disabled": false,
+        "gradient": false,
+        "font": "11.375px",
+        "weight": "660",
+        "b": [
+          45,
+          193.8203125,
+          66.203125,
+          11.375
+        ],
+        "cls": ""
+      },
+      {
+        "txt": "测试日程",
+        "fg": "rgb(29, 33, 41)",
+        "bg": [
+          255,
+          255,
+          255
+        ],
+        "opacity": 1,
+        "ratio": 16.13,
+        "disabled": false,
+        "gradient": false,
+        "font": "14.625px",
+        "weight": "760",
+        "b": [
+          199,
+          169.9453125,
+          148,
+          19.7421875
+        ],
+        "cls": "dashboard-timeline-title"
+      },
+      {
+        "txt": "12:00 至 13:00",
+        "fg": "rgb(95, 104, 117)",
+        "bg": [
+          255,
+          255,
+          255
+        ],
+        "opacity": 1,
+        "ratio": 5.64,
+        "disabled": false,
+        "gradient": false,
+        "font": "13px",
+        "weight": "500",
+        "b": [
+          199,
+          194.6875,
+          148,
+          20.796875
+        ],
+        "cls": "dashboard-timeline-note"
+      },
+      {
+        "txt": "04:00",
+        "fg": "rgb(29, 33, 41)",
+        "bg": [
+          255,
+          255,
+          255
+        ],
+        "opacity": 1,
+        "ratio": 16.13,
+        "disabled": false,
+        "gradient": false,
+        "font": "17.875px",
+        "weight": "820",
+        "b": [
+          45,
+          265.1953125,
+          56.84375,
+          17.875
+        ],
+        "cls": ""
+      },
+      {
+        "txt": "2026-11-15",
+        "fg": "rgb(95, 104, 117)",
+        "bg": [
+          255,
+          255,
+          255
+        ],
+        "opacity": 1,
+        "ratio": 5.64,
+        "disabled": false,
+        "gradient": false,
+        "font": "11.375px",
+        "weight": "660",
+        "b": [
+          45,
+          289.0703125,
+          66.203125,
+          11.375
+        ],
+        "cls": ""
+      },
+      {
+        "txt": "测试",
+        "fg": "rgb(29, 33, 41)",
+        "bg": [
+          255,
+          255,
+          255
+        ],
+        "opacity": 1,
+        "ratio": 16.13,
+        "disabled": false,
+        "gradient": false,
+        "font": "14.625px",
+        "weight": "760",
+        "b": [
+          199,
+          265.1953125,
+          148,
+          19.7421875
+        ],
+        "cls": "dashboard-timeline-title"
+      },
+      {
+        "txt": "04:00 至 05:00",
+        "fg": "rgb(95, 104, 117)",
+        "bg": [
+          255,
+          255,
+          255
+        ],
+        "opacity": 1,
+        "ratio": 5.64,
+        "disabled": false,
+        "gradient": false,
+        "font": "13px",
+        "weight": "500",
+        "b": [
+          199,
+          289.9375,
+          148,
+          20.796875
+        ],
+        "cls": "dashboard-timeline-note"
+      },
+      {
+        "txt": "2026-12-15",
+        "fg": "rgb(95, 104, 117)",
+        "bg": [
+          255,
+          255,
+          255
+        ],
+        "opacity": 1,
+        "ratio": 5.64,
+        "disabled": false,
+        "gradient": false,
+        "font": "11.375px",
+        "weight": "660",
+        "b": [
+          45,
+          384.3203125,
+          66.203125,
+          11.375
+        ],
+        "cls": ""
+      },
+      {
+        "txt": "UIQA517-SCHEDULE-1440",
+        "fg": "rgb(29, 33, 41)",
+        "bg": [
+          255,
+          255,
+          255
+        ],
+        "opacity": 1,
+        "ratio": 16.13,
+        "disabled": false,
+        "gradient": false,
+        "font": "14.625px",
+        "weight": "760",
+        "b": [
+          199,
+          360.4453125,
+          148,
+          19.7421875
+        ],
+        "cls": "dashboard-timeline-title"
+      },
+      {
+        "txt": "UIQA517-SCHEDULE-1440 仅用于前端验收 · UIQA519 日程验收 1440",
+        "fg": "rgb(95, 104, 117)",
+        "bg": [
+          255,
+          255,
+          255
+        ],
+        "opacity": 1,
+        "ratio": 5.64,
+        "disabled": false,
+        "gradient": false,
+        "font": "13px",
+        "weight": "500",
+        "b": [
+          199,
+          385.1875,
+          148,
+          62.390625
+        ],
+        "cls": "dashboard-timeline-note"
+      },
+      {
+        "txt": "12:00",
+        "fg": "rgb(29, 33, 41)",
+        "bg": [
+          251,
+          252,
+          253
+        ],
+        "opacity": 1,
+        "ratio": 15.67,
+        "disabled": false,
+        "gradient": false,
+        "font": "17.875px",
+        "weight": "820",
+        "b": [
+          45,
+          711.84375,
+          56.84375,
+          17.875
+        ],
+        "cls": ""
+      },
+      {
+        "txt": "2026-12-17",
+        "fg": "rgb(95, 104, 117)",
+        "bg": [
+          251,
+          252,
+          253
+        ],
+        "opacity": 1,
+        "ratio": 5.48,
+        "disabled": false,
+        "gradient": false,
+        "font": "11.375px",
+        "weight": "660",
+        "b": [
+          45,
+          735.71875,
+          66.203125,
+          11.375
+        ],
+        "cls": ""
+      },
+      {
+        "txt": "17",
+        "fg": "rgb(128, 73, 0)",
+        "bg": [
+          239,
+          232,
+          225
+        ],
+        "opacity": 1,
+        "ratio": 6.04,
+        "disabled": false,
+        "gradient": false,
+        "font": "10.5625px",
+        "weight": "840",
+        "b": [
+          52,
+          759.6796875,
+          14.7890625,
+          10.5625
+        ],
+        "cls": "dashboard-timeline-countdown-value"
+      },
+      {
+        "txt": "分",
+        "fg": "rgb(128, 73, 0)",
+        "bg": [
+          239,
+          232,
+          225
+        ],
+        "opacity": 1,
+        "ratio": 6.04,
+        "disabled": false,
+        "gradient": false,
+        "font": "8.9375px",
+        "weight": "760",
+        "b": [
+          67.7890625,
+          760.6796875,
+          9.1328125,
+          9.828125
+        ],
+        "cls": "dashboard-timeline-countdown-unit"
+      },
+      {
+        "txt": "10",
+        "fg": "rgb(128, 73, 0)",
+        "bg": [
+          239,
+          232,
+          225
+        ],
+        "opacity": 1,
+        "ratio": 6.04,
+        "disabled": false,
+        "gradient": false,
+        "font": "10.5625px",
+        "weight": "840",
+        "b": [
+          90.921875,
+          759.6796875,
+          14.7890625,
+          10.5625
+        ],
+        "cls": "dashboard-timeline-countdown-value"
+      },
+      {
+        "txt": "秒",
+        "fg": "rgb(128, 73, 0)",
+        "bg": [
+          239,
+          232,
+          225
+        ],
+        "opacity": 1,
+        "ratio": 6.04,
+        "disabled": false,
+        "gradient": false,
+        "font": "8.9375px",
+        "weight": "760",
+        "b": [
+          106.7109375,
+          760.6796875,
+          9.1328125,
+          9.828125
+        ],
+        "cls": "dashboard-timeline-countdown-unit"
+      },
+      {
+        "txt": "UIQA523-个人日程验收",
+        "fg": "rgb(29, 33, 41)",
+        "bg": [
+          251,
+          252,
+          253
+        ],
+        "opacity": 1,
+        "ratio": 15.67,
+        "disabled": false,
+        "gradient": false,
+        "font": "14.625px",
+        "weight": "760",
+        "b": [
+          199,
+          711.84375,
+          148,
+          19.7421875
+        ],
+        "cls": "dashboard-timeline-title"
+      },
+      {
+        "txt": "UIQA523 数据，仅用于检查本人日程的失败恢复和时间显示，无需处理",
+        "fg": "rgb(95, 104, 117)",
+        "bg": [
+          251,
+          252,
+          253
+        ],
+        "opacity": 1,
+        "ratio": 5.48,
+        "disabled": false,
+        "gradient": false,
+        "font": "13px",
+        "weight": "500",
+        "b": [
+          199,
+          736.5859375,
+          148,
+          62.390625
+        ],
+        "cls": "dashboard-timeline-note"
+      }
+    ],
+    "extra1": [
+      [
+        "SPAN",
+        "dashboard-timeline-time",
+        "12:00\n2026-12-17\n17\n分\n1",
+        "rgb(32, 36, 44)",
+        "rgba(0, 0, 0, 0)",
+        "1",
+        "13px"
+      ],
+      [
+        "STRONG",
+        "",
+        "12:00",
+        "rgb(29, 33, 41)",
+        "rgba(0, 0, 0, 0)",
+        "1",
+        "17.875px"
+      ],
+      [
+        "SMALL",
+        "",
+        "2026-12-17",
+        "rgb(95, 104, 117)",
+        "rgba(0, 0, 0, 0)",
+        "1",
+        "11.375px"
+      ],
+      [
+        "EM",
+        "dashboard-timeline-countdown soon",
+        "17\n分\n10\n秒",
+        "rgb(128, 73, 0)",
+        "rgba(154, 91, 22, 0.12)",
+        "1",
+        "9.75px"
+      ],
+      [
+        "SPAN",
+        "dashboard-timeline-countdown-parts",
+        "17\n分\n10\n秒",
+        "rgb(128, 73, 0)",
+        "rgba(0, 0, 0, 0)",
+        "1",
+        "9.75px"
+      ],
+      [
+        "SPAN",
+        "dashboard-timeline-countdown-piece",
+        "17\n分",
+        "rgb(128, 73, 0)",
+        "rgba(0, 0, 0, 0)",
+        "1",
+        "9.75px"
+      ],
+      [
+        "SPAN",
+        "dashboard-timeline-countdown-value",
+        "17",
+        "rgb(128, 73, 0)",
+        "rgba(0, 0, 0, 0)",
+        "1",
+        "10.5625px"
+      ],
+      [
+        "SPAN",
+        "dashboard-timeline-countdown-unit",
+        "分",
+        "rgb(128, 73, 0)",
+        "rgba(0, 0, 0, 0)",
+        "1",
+        "8.9375px"
+      ],
+      [
+        "SPAN",
+        "dashboard-timeline-countdown-piece",
+        "10\n秒",
+        "rgb(128, 73, 0)",
+        "rgba(0, 0, 0, 0)",
+        "1",
+        "9.75px"
+      ],
+      [
+        "SPAN",
+        "dashboard-timeline-countdown-value",
+        "10",
+        "rgb(128, 73, 0)",
+        "rgba(0, 0, 0, 0)",
+        "1",
+        "10.5625px"
+      ],
+      [
+        "SPAN",
+        "dashboard-timeline-countdown-unit",
+        "秒",
+        "rgb(128, 73, 0)",
+        "rgba(0, 0, 0, 0)",
+        "1",
+        "8.9375px"
+      ],
+      [
+        "SPAN",
+        "dashboard-timeline-content",
+        "UIQA523-个人日程验收\nUIQA523 ",
+        "rgb(32, 36, 44)",
+        "rgba(0, 0, 0, 0)",
+        "1",
+        "13px"
+      ],
+      [
+        "SPAN",
+        "dashboard-timeline-title",
+        "UIQA523-个人日程验收",
+        "rgb(29, 33, 41)",
+        "rgba(0, 0, 0, 0)",
+        "1",
+        "14.625px"
+      ],
+      [
+        "SPAN",
+        "dashboard-timeline-note",
+        "UIQA523 数据，仅用于检查本人日程的失败",
+        "rgb(95, 104, 117)",
+        "rgba(0, 0, 0, 0)",
+        "1",
+        "13px"
+      ]
+    ],
+    "shot1": "screenshots/countdown-1-390.png",
+    "samples2": [
+      {
+        "txt": "业务模块",
+        "fg": "rgb(104, 112, 125)",
+        "bg": [
+          244,
+          246,
+          248
+        ],
+        "opacity": 1,
+        "ratio": 4.61,
+        "disabled": false,
+        "gradient": false,
+        "font": "11px",
+        "weight": "650",
+        "b": [
+          14,
+          -87.6328125,
+          61.140625,
+          12.6484375
+        ],
+        "cls": "eyebrow"
+      },
+      {
+        "txt": "工作台",
+        "fg": "rgb(32, 36, 44)",
+        "bg": [
+          244,
+          246,
+          248
+        ],
+        "opacity": 1,
+        "ratio": 14.36,
+        "disabled": false,
+        "gradient": false,
+        "font": "20px",
+        "weight": "700",
+        "b": [
+          14,
+          -72.984375,
+          61.140625,
+          28
+        ],
+        "cls": ""
+      },
+      {
+        "txt": "7",
+        "fg": "rgb(255, 255, 255)",
+        "bg": [
+          180,
+          35,
+          24
+        ],
+        "opacity": 1,
+        "ratio": 6.57,
+        "disabled": false,
+        "gradient": false,
+        "font": "12px",
+        "weight": "400",
+        "b": [
+          311.9609375,
+          -82.3046875,
+          6.8359375,
+          14
+        ],
+        "cls": "ant-scroll-number-only-unit current"
+      },
+      {
+        "txt": "2",
+        "fg": "rgb(255, 255, 255)",
+        "bg": [
+          180,
+          35,
+          24
+        ],
+        "opacity": 1,
+        "ratio": 6.57,
+        "disabled": false,
+        "gradient": false,
+        "font": "12px",
+        "weight": "400",
+        "b": [
+          318.796875,
+          -82.3046875,
+          7.2421875,
+          14
+        ],
+        "cls": "ant-scroll-number-only-unit current"
+      },
+      {
+        "txt": "我的日程",
+        "fg": "rgb(32, 36, 44)",
+        "bg": [
+          255,
+          255,
+          255
+        ],
+        "opacity": 1,
+        "ratio": 15.55,
+        "disabled": false,
+        "gradient": false,
+        "font": "19.5px",
+        "weight": "820",
+        "b": [
+          57.875,
+          5.1875,
+          79.484375,
+          23.0078125
+        ],
+        "cls": "ant-typography css-xsuzon css-var-root"
+      },
+      {
+        "txt": "7",
+        "fg": "rgb(123, 110, 55)",
+        "bg": [
+          244,
+          244,
+          245
+        ],
+        "opacity": 1,
+        "ratio": 4.62,
+        "disabled": false,
+        "gradient": false,
+        "font": "14.625px",
+        "weight": "820",
+        "b": [
+          321,
+          -0.3046875,
+          38,
+          34
+        ],
+        "cls": "dashboard-section-count"
+      },
+      {
+        "txt": "19:00",
+        "fg": "rgb(29, 33, 41)",
+        "bg": [
+          255,
+          255,
+          255
+        ],
+        "opacity": 1,
+        "ratio": 16.13,
+        "disabled": false,
+        "gradient": false,
+        "font": "17.875px",
+        "weight": "820",
+        "b": [
+          45,
+          74.6953125,
+          56.84375,
+          17.875
+        ],
+        "cls": ""
+      },
+      {
+        "txt": "2026-11-12",
+        "fg": "rgb(95, 104, 117)",
+        "bg": [
+          255,
+          255,
+          255
+        ],
+        "opacity": 1,
+        "ratio": 5.64,
+        "disabled": false,
+        "gradient": false,
+        "font": "11.375px",
+        "weight": "660",
+        "b": [
+          45,
+          98.5703125,
+          66.203125,
+          11.375
+        ],
+        "cls": ""
+      },
+      {
+        "txt": "已结束",
+        "fg": "rgb(95, 104, 117)",
+        "bg": [
+          241,
+          240,
+          239
+        ],
+        "opacity": 1,
+        "ratio": 4.97,
+        "disabled": false,
+        "gradient": false,
+        "font": "9.75px",
+        "weight": "760",
+        "b": [
+          45,
+          115.9453125,
+          43.8984375,
+          24
+        ],
+        "cls": "dashboard-timeline-countdown done"
+      },
+      {
+        "txt": "QA261112 测试日程",
+        "fg": "rgb(29, 33, 41)",
+        "bg": [
+          255,
+          255,
+          255
+        ],
+        "opacity": 1,
+        "ratio": 16.13,
+        "disabled": false,
+        "gradient": false,
+        "font": "14.625px",
+        "weight": "760",
+        "b": [
+          199,
+          74.6953125,
+          148,
+          19.7421875
+        ],
+        "cls": "dashboard-timeline-title"
+      },
+      {
+        "txt": "QA261112",
+        "fg": "rgb(95, 104, 117)",
+        "bg": [
+          255,
+          255,
+          255
+        ],
+        "opacity": 1,
+        "ratio": 5.64,
+        "disabled": false,
+        "gradient": false,
+        "font": "13px",
+        "weight": "500",
+        "b": [
+          199,
+          99.4375,
+          148,
+          20.796875
+        ],
+        "cls": "dashboard-timeline-note"
+      },
+      {
+        "txt": "12:00",
+        "fg": "rgb(29, 33, 41)",
+        "bg": [
+          255,
+          255,
+          255
+        ],
+        "opacity": 1,
+        "ratio": 16.13,
+        "disabled": false,
+        "gradient": false,
+        "font": "17.875px",
+        "weight": "820",
+        "b": [
+          45,
+          169.9453125,
+          56.84375,
+          17.875
+        ],
+        "cls": ""
+      },
+      {
+        "txt": "2026-11-13",
+        "fg": "rgb(95, 104, 117)",
+        "bg": [
+          255,
+          255,
+          255
+        ],
+        "opacity": 1,
+        "ratio": 5.64,
+        "disabled": false,
+        "gradient": false,
+        "font": "11.375px",
+        "weight": "660",
+        "b": [
+          45,
+          193.8203125,
+          66.203125,
+          11.375
+        ],
+        "cls": ""
+      },
+      {
+        "txt": "测试日程",
+        "fg": "rgb(29, 33, 41)",
+        "bg": [
+          255,
+          255,
+          255
+        ],
+        "opacity": 1,
+        "ratio": 16.13,
+        "disabled": false,
+        "gradient": false,
+        "font": "14.625px",
+        "weight": "760",
+        "b": [
+          199,
+          169.9453125,
+          148,
+          19.7421875
+        ],
+        "cls": "dashboard-timeline-title"
+      },
+      {
+        "txt": "12:00 至 13:00",
+        "fg": "rgb(95, 104, 117)",
+        "bg": [
+          255,
+          255,
+          255
+        ],
+        "opacity": 1,
+        "ratio": 5.64,
+        "disabled": false,
+        "gradient": false,
+        "font": "13px",
+        "weight": "500",
+        "b": [
+          199,
+          194.6875,
+          148,
+          20.796875
+        ],
+        "cls": "dashboard-timeline-note"
+      },
+      {
+        "txt": "04:00",
+        "fg": "rgb(29, 33, 41)",
+        "bg": [
+          255,
+          255,
+          255
+        ],
+        "opacity": 1,
+        "ratio": 16.13,
+        "disabled": false,
+        "gradient": false,
+        "font": "17.875px",
+        "weight": "820",
+        "b": [
+          45,
+          265.1953125,
+          56.84375,
+          17.875
+        ],
+        "cls": ""
+      },
+      {
+        "txt": "2026-11-15",
+        "fg": "rgb(95, 104, 117)",
+        "bg": [
+          255,
+          255,
+          255
+        ],
+        "opacity": 1,
+        "ratio": 5.64,
+        "disabled": false,
+        "gradient": false,
+        "font": "11.375px",
+        "weight": "660",
+        "b": [
+          45,
+          289.0703125,
+          66.203125,
+          11.375
+        ],
+        "cls": ""
+      },
+      {
+        "txt": "测试",
+        "fg": "rgb(29, 33, 41)",
+        "bg": [
+          255,
+          255,
+          255
+        ],
+        "opacity": 1,
+        "ratio": 16.13,
+        "disabled": false,
+        "gradient": false,
+        "font": "14.625px",
+        "weight": "760",
+        "b": [
+          199,
+          265.1953125,
+          148,
+          19.7421875
+        ],
+        "cls": "dashboard-timeline-title"
+      },
+      {
+        "txt": "04:00 至 05:00",
+        "fg": "rgb(95, 104, 117)",
+        "bg": [
+          255,
+          255,
+          255
+        ],
+        "opacity": 1,
+        "ratio": 5.64,
+        "disabled": false,
+        "gradient": false,
+        "font": "13px",
+        "weight": "500",
+        "b": [
+          199,
+          289.9375,
+          148,
+          20.796875
+        ],
+        "cls": "dashboard-timeline-note"
+      },
+      {
+        "txt": "2026-12-15",
+        "fg": "rgb(95, 104, 117)",
+        "bg": [
+          255,
+          255,
+          255
+        ],
+        "opacity": 1,
+        "ratio": 5.64,
+        "disabled": false,
+        "gradient": false,
+        "font": "11.375px",
+        "weight": "660",
+        "b": [
+          45,
+          384.3203125,
+          66.203125,
+          11.375
+        ],
+        "cls": ""
+      },
+      {
+        "txt": "UIQA517-SCHEDULE-1440",
+        "fg": "rgb(29, 33, 41)",
+        "bg": [
+          255,
+          255,
+          255
+        ],
+        "opacity": 1,
+        "ratio": 16.13,
+        "disabled": false,
+        "gradient": false,
+        "font": "14.625px",
+        "weight": "760",
+        "b": [
+          199,
+          360.4453125,
+          148,
+          19.7421875
+        ],
+        "cls": "dashboard-timeline-title"
+      },
+      {
+        "txt": "UIQA517-SCHEDULE-1440 仅用于前端验收 · UIQA519 日程验收 1440",
+        "fg": "rgb(95, 104, 117)",
+        "bg": [
+          255,
+          255,
+          255
+        ],
+        "opacity": 1,
+        "ratio": 5.64,
+        "disabled": false,
+        "gradient": false,
+        "font": "13px",
+        "weight": "500",
+        "b": [
+          199,
+          385.1875,
+          148,
+          62.390625
+        ],
+        "cls": "dashboard-timeline-note"
+      },
+      {
+        "txt": "12:00",
+        "fg": "rgb(29, 33, 41)",
+        "bg": [
+          251,
+          252,
+          253
+        ],
+        "opacity": 1,
+        "ratio": 15.67,
+        "disabled": false,
+        "gradient": false,
+        "font": "17.875px",
+        "weight": "820",
+        "b": [
+          45,
+          711.84375,
+          56.84375,
+          17.875
+        ],
+        "cls": ""
+      },
+      {
+        "txt": "2026-12-17",
+        "fg": "rgb(95, 104, 117)",
+        "bg": [
+          251,
+          252,
+          253
+        ],
+        "opacity": 1,
+        "ratio": 5.48,
+        "disabled": false,
+        "gradient": false,
+        "font": "11.375px",
+        "weight": "660",
+        "b": [
+          45,
+          735.71875,
+          66.203125,
+          11.375
+        ],
+        "cls": ""
+      },
+      {
+        "txt": "17",
+        "fg": "rgb(128, 73, 0)",
+        "bg": [
+          239,
+          232,
+          225
+        ],
+        "opacity": 1,
+        "ratio": 6.05,
+        "disabled": false,
+        "gradient": false,
+        "font": "10.5625px",
+        "weight": "840",
+        "b": [
+          52,
+          759.6796875,
+          14.7890625,
+          10.5625
+        ],
+        "cls": "dashboard-timeline-countdown-value"
+      },
+      {
+        "txt": "分",
+        "fg": "rgb(128, 73, 0)",
+        "bg": [
+          239,
+          232,
+          225
+        ],
+        "opacity": 1,
+        "ratio": 6.05,
+        "disabled": false,
+        "gradient": false,
+        "font": "8.9375px",
+        "weight": "760",
+        "b": [
+          67.7890625,
+          760.6796875,
+          9.1328125,
+          9.828125
+        ],
+        "cls": "dashboard-timeline-countdown-unit"
+      },
+      {
+        "txt": "09",
+        "fg": "rgb(128, 73, 0)",
+        "bg": [
+          239,
+          232,
+          225
+        ],
+        "opacity": 1,
+        "ratio": 6.05,
+        "disabled": false,
+        "gradient": false,
+        "font": "10.5625px",
+        "weight": "840",
+        "b": [
+          90.921875,
+          759.6796875,
+          14.7890625,
+          10.5625
+        ],
+        "cls": "dashboard-timeline-countdown-value"
+      },
+      {
+        "txt": "秒",
+        "fg": "rgb(128, 73, 0)",
+        "bg": [
+          239,
+          232,
+          225
+        ],
+        "opacity": 1,
+        "ratio": 6.05,
+        "disabled": false,
+        "gradient": false,
+        "font": "8.9375px",
+        "weight": "760",
+        "b": [
+          106.7109375,
+          760.6796875,
+          9.1328125,
+          9.828125
+        ],
+        "cls": "dashboard-timeline-countdown-unit"
+      },
+      {
+        "txt": "UIQA523-个人日程验收",
+        "fg": "rgb(29, 33, 41)",
+        "bg": [
+          251,
+          252,
+          253
+        ],
+        "opacity": 1,
+        "ratio": 15.67,
+        "disabled": false,
+        "gradient": false,
+        "font": "14.625px",
+        "weight": "760",
+        "b": [
+          199,
+          711.84375,
+          148,
+          19.7421875
+        ],
+        "cls": "dashboard-timeline-title"
+      },
+      {
+        "txt": "UIQA523 数据，仅用于检查本人日程的失败恢复和时间显示，无需处理",
+        "fg": "rgb(95, 104, 117)",
+        "bg": [
+          251,
+          252,
+          253
+        ],
+        "opacity": 1,
+        "ratio": 5.48,
+        "disabled": false,
+        "gradient": false,
+        "font": "13px",
+        "weight": "500",
+        "b": [
+          199,
+          736.5859375,
+          148,
+          62.390625
+        ],
+        "cls": "dashboard-timeline-note"
+      }
+    ],
+    "extra2": [
+      [
+        "SPAN",
+        "dashboard-timeline-time",
+        "12:00\n2026-12-17\n17\n分\n0",
+        "rgb(32, 36, 44)",
+        "rgba(0, 0, 0, 0)",
+        "1",
+        "13px"
+      ],
+      [
+        "STRONG",
+        "",
+        "12:00",
+        "rgb(29, 33, 41)",
+        "rgba(0, 0, 0, 0)",
+        "1",
+        "17.875px"
+      ],
+      [
+        "SMALL",
+        "",
+        "2026-12-17",
+        "rgb(95, 104, 117)",
+        "rgba(0, 0, 0, 0)",
+        "1",
+        "11.375px"
+      ],
+      [
+        "EM",
+        "dashboard-timeline-countdown soon",
+        "17\n分\n09\n秒",
+        "rgb(128, 73, 0)",
+        "rgba(154, 91, 22, 0.12)",
+        "1",
+        "9.75px"
+      ],
+      [
+        "SPAN",
+        "dashboard-timeline-countdown-parts",
+        "17\n分\n09\n秒",
+        "rgb(128, 73, 0)",
+        "rgba(0, 0, 0, 0)",
+        "1",
+        "9.75px"
+      ],
+      [
+        "SPAN",
+        "dashboard-timeline-countdown-piece",
+        "17\n分",
+        "rgb(128, 73, 0)",
+        "rgba(0, 0, 0, 0)",
+        "1",
+        "9.75px"
+      ],
+      [
+        "SPAN",
+        "dashboard-timeline-countdown-value",
+        "17",
+        "rgb(128, 73, 0)",
+        "rgba(0, 0, 0, 0)",
+        "1",
+        "10.5625px"
+      ],
+      [
+        "SPAN",
+        "dashboard-timeline-countdown-unit",
+        "分",
+        "rgb(128, 73, 0)",
+        "rgba(0, 0, 0, 0)",
+        "1",
+        "8.9375px"
+      ],
+      [
+        "SPAN",
+        "dashboard-timeline-countdown-piece",
+        "09\n秒",
+        "rgb(128, 73, 0)",
+        "rgba(0, 0, 0, 0)",
+        "1",
+        "9.75px"
+      ],
+      [
+        "SPAN",
+        "dashboard-timeline-countdown-value",
+        "09",
+        "rgb(128, 73, 0)",
+        "rgba(0, 0, 0, 0)",
+        "1",
+        "10.5625px"
+      ],
+      [
+        "SPAN",
+        "dashboard-timeline-countdown-unit",
+        "秒",
+        "rgb(128, 73, 0)",
+        "rgba(0, 0, 0, 0)",
+        "1",
+        "8.9375px"
+      ],
+      [
+        "SPAN",
+        "dashboard-timeline-content",
+        "UIQA523-个人日程验收\nUIQA523 ",
+        "rgb(32, 36, 44)",
+        "rgba(0, 0, 0, 0)",
+        "1",
+        "13px"
+      ],
+      [
+        "SPAN",
+        "dashboard-timeline-title",
+        "UIQA523-个人日程验收",
+        "rgb(29, 33, 41)",
+        "rgba(0, 0, 0, 0)",
+        "1",
+        "14.625px"
+      ],
+      [
+        "SPAN",
+        "dashboard-timeline-note",
+        "UIQA523 数据，仅用于检查本人日程的失败",
+        "rgb(95, 104, 117)",
+        "rgba(0, 0, 0, 0)",
+        "1",
+        "13px"
+      ]
+    ],
+    "shot2": "screenshots/countdown-2-390.png",
+    "result": "已采证",
+    "done": true
+  }
+]
