@@ -1,4 +1,4 @@
-import { Alert, Button, Input, Table } from 'antd'
+import { Alert, Button, Image, Input, Table } from 'antd'
 import { ArrowLeft, FileStack, LayoutDashboard } from 'lucide-react'
 
 import type {
@@ -7,6 +7,7 @@ import type {
   ExportContractLine,
   ExportQuotation,
 } from '@/api'
+import { ProductImagePreview } from '@/shared/ui/ProductImagePreview'
 import { PanelTitle } from '@/shared/ui'
 import { openExportContractPrint } from '@/shared/print'
 import {
@@ -403,7 +404,13 @@ export function ExportContractDetailPanel({
           <div className="contract-media-row">
             <div className="product-photo compact-photo">
               {contract.lines[0]?.image_url ? (
-                <img src={contract.lines[0].image_url} alt="" />
+                <ProductImagePreview name={contract.lines[0].product_name}>
+                  <Image
+                    src={contract.lines[0].image_url}
+                    alt={contract.lines[0].product_name}
+                    preview={{ mask: t('masterdata.product.viewLargeImage') }}
+                  />
+                </ProductImagePreview>
               ) : (
                 <span>{t('sales.contract.detail.noImage')}</span>
               )}

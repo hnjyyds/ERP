@@ -63,6 +63,7 @@ describe('SampleRecordsPage', () => {
   beforeEach(() => {
     vi.clearAllMocks()
     window.history.replaceState({}, '', '/sample/records')
+    vi.spyOn(api, 'listPurchaseContracts').mockResolvedValue({ items: [], total: 0 } as never)
     vi.spyOn(api, 'listCustomers').mockResolvedValue({ items: [], total: 0 } as never)
     vi.spyOn(api, 'listProducts').mockResolvedValue({ items: [], total: 0 } as never)
     vi.spyOn(api, 'listSuppliers').mockResolvedValue({ items: [], total: 0 } as never)
@@ -229,8 +230,66 @@ describe('SampleRecordsPage', () => {
     expect(createSpy.mock.calls[0][0]).toMatchObject({
       product_id: 'p-2',
       product_name: '新品杯',
+      source_type: null,
+      source_id: null,
+      source_code: null,
     })
     expect(await screen.findByText('已新增样品 SP-002')).toBeTruthy()
+  })
+
+  it('客户来源使用真实关联，切换来源后清除旧编号并拦截缺失关联的新增和导入', async () => {
+    const user = userEvent.setup()
+    vi.spyOn(api, 'listSampleRecords').mockResolvedValue({ items: [record], total: 1 })
+    vi.spyOn(api, 'listProducts').mockResolvedValue({
+      items: [{ id: 'p-11', code: 'P-11', cn_name: '瓷盘' }], total: 1,
+    } as never)
+    vi.spyOn(api, 'listCustomers').mockResolvedValue({
+      items: [{ id: 'cust-17', code: 'C-17', cn_name: '华北客户' }], total: 1,
+    } as never)
+    const create = vi.spyOn(api, 'createSampleRecord').mockResolvedValue(record)
+    const batch = vi.spyOn(api, 'importSampleRecords')
+    render(<SampleRecordsPage detailId={null} onNavigate={onNavigate} />)
+    await user.click(screen.getByRole('button', { name: '新增样品' }))
+    const form = within(await screen.findByRole('dialog'))
+    const select = async (field: string, text: string) => {
+      await user.click(form.getByLabelText(field))
+      await user.click(await screen.findByText(text))
+    }
+    await select('产品', 'P-11 / 瓷盘')
+    await select('客户', '华北客户')
+    await select('样品来源', '客户提供')
+    expect(form.getByLabelText('来源单号')).toHaveValue('C-17')
+    await select('样品来源', '供应商提供')
+    expect(form.getByLabelText('来源单号')).toHaveValue('')
+    await user.click(form.getByRole('button', { name: '按当前表单导入' }))
+    expect(form.getByLabelText('供应商')).toHaveAttribute('aria-invalid', 'true')
+    expect(batch).not.toHaveBeenCalled()
+    await user.click(form.getByRole('button', { name: '新增样品' }))
+    expect(create).not.toHaveBeenCalled()
+    await select('样品来源', '客户提供')
+    await user.click(form.getByRole('button', { name: '新增样品' }))
+    expect(create).toHaveBeenCalledWith(expect.objectContaining({
+      source_type: 'customer', source_id: 'cust-17', source_code: 'C-17', customer_id: 'cust-17',
+    }))
+  })
+
+  it('选择已完成的打样单走已有转登记流程，不能用普通导入跳过重复校验', async () => {
+    const user = userEvent.setup()
+    vi.spyOn(api, 'listSampleRecords').mockResolvedValue({ items: [record], total: 1 })
+    vi.spyOn(api, 'listSampleRequests').mockResolvedValue({
+      items: [{ id: 'req-1', code: 'SR-678', customer_name: '华北客户' }], total: 1,
+    } as never)
+    const transfer = vi.spyOn(api, 'createSampleRecordFromRequest').mockResolvedValue(record)
+    render(<SampleRecordsPage detailId={null} onNavigate={onNavigate} />)
+    await user.click(screen.getByRole('button', { name: '新增样品' }))
+    const form = within(await screen.findByRole('dialog'))
+    await user.click(form.getByLabelText('样品来源'))
+    await user.click(await screen.findByText('打样单'))
+    expect(form.getByRole('button', { name: '按当前表单导入' })).toBeDisabled()
+    await user.click(form.getByLabelText('来源单号'))
+    await user.click(await screen.findByText('SR-678'))
+    await user.click(form.getByRole('button', { name: '新增样品' }))
+    expect(transfer).toHaveBeenCalledWith('req-1', expect.objectContaining({ quantity: '1' }))
   })
 
   it('选择商品后按商品资料回填单位，并随单据提交', async () => {

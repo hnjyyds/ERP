@@ -40,6 +40,32 @@ describe('OrganizationUsersPage', () => {
     expect(api.getCompanyInfo).not.toHaveBeenCalled()
   })
 
+  it('组织和公司同时读取失败时不显示空数据，重试后一起恢复', async () => {
+    vi.mocked(api.listOrganizationUsers).mockRejectedValueOnce(new Error('offline'))
+    vi.mocked(api.getCompanyInfo)
+      .mockRejectedValueOnce(new Error('offline'))
+      .mockResolvedValue({ name: '测试抬头' } as never)
+    render(<OrganizationUsersPage currentUser={mockCurrentUser} />)
+    expect(await screen.findByText('加载失败')).toBeVisible()
+    expect(screen.queryByText('没有匹配的用户')).toBeNull()
+    expect(screen.queryByText('未填写公司名称')).toBeNull()
+    await userEvent.click(screen.getByRole('button', { name: /重\s*试/ }))
+    expect(await screen.findByText('测试抬头')).toBeVisible()
+    expect(api.listOrganizationUsers).toHaveBeenCalledTimes(2)
+    expect(api.getCompanyInfo).toHaveBeenCalledTimes(2)
+  })
+
+  it('公司读取单独失败时用户列表可用且不允许编辑空白公司', async () => {
+    render(<OrganizationUsersPage currentUser={mockCurrentUser} />)
+    expect(await screen.findByText('加载失败')).toBeVisible()
+    expect(screen.queryByRole('button', { name: '编辑公司信息' })).toBeNull()
+    expect(screen.getByRole('button', { name: '新增用户' })).toBeVisible()
+    vi.mocked(api.getCompanyInfo).mockResolvedValue({ name: '补载抬头' } as never)
+    await userEvent.click(screen.getByRole('button', { name: /重\s*试/ }))
+    expect(await screen.findByText('补载抬头')).toBeVisible()
+    expect(api.listOrganizationUsers).toHaveBeenCalledTimes(1)
+  })
+
   it('超级管理员首屏加载组织选项与用户列表', async () => {
     vi.spyOn(api, 'listOrganizationUsers').mockResolvedValue({
       users: [

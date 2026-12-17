@@ -9,6 +9,7 @@ vi.mock('@/api', async (importOriginal) => {
   return {
     ...actual,
     listProducts: vi.fn(),
+    listSuppliers: vi.fn().mockResolvedValue({ items: [], total: 0 }),
     listProductCustomers: vi.fn().mockResolvedValue({ items: [], total: 0 }),
     listProductTransactions: vi.fn().mockResolvedValue({ items: [], total: 0 }),
     createProduct: vi.fn(),
@@ -29,6 +30,7 @@ import {
   listProductCustomers,
   listProductTransactions,
   listProducts,
+  listSuppliers,
   updateProduct,
   uploadImage,
   type Product,
@@ -326,6 +328,27 @@ describe('ProductsPage', () => {
     ).toBeInTheDocument()
     expect(within(dialog).getByLabelText(/配件名称/)).toHaveFocus()
     expect(createProduct).not.toHaveBeenCalled()
+  })
+
+  it('首个配件从档案选择默认供应商，保存名称而非内部编号', async () => {
+    const user = userEvent.setup()
+    vi.mocked(listSuppliers).mockResolvedValue({
+      items: [{ id: 'supplier-8', code: 'S-08', cn_name: '测试辅料供应商' }], total: 1,
+    } as never)
+    vi.mocked(createProduct).mockResolvedValue(productFixture)
+    render(<ProductsPage detailId={null} onNavigate={onNavigate} />)
+    await user.click(await screen.findByRole('button', { name: '新增商品' }))
+    const form = within(await screen.findByRole('dialog'))
+    for (const [label, value] of [
+      ['产品编号', 'P-809'], ['中文名称', '咖啡杯'], ['英文名称', 'Cup'], ['海关编码', '8481804090'],
+      ['包装资料', '12 pcs'], ['配件名称', '杯盖'],
+    ]) fireEvent.change(form.getByLabelText(new RegExp(label)), { target: { value } })
+    await user.click(form.getByLabelText('默认供应商'))
+    await user.click(await screen.findByText('测试辅料供应商'))
+    await user.click(form.getByRole('button', { name: '新增商品' }))
+    await waitFor(() => expect(createProduct).toHaveBeenCalledWith(expect.objectContaining({
+      accessories: [expect.objectContaining({ default_supplier_name: '测试辅料供应商' })],
+    })))
   })
 
   it('新增商品：校验必填、提交创建 payload 并回到第一页刷新', async () => {

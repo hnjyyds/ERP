@@ -1,6 +1,6 @@
 import { Modal } from 'antd'
 import type { FormEvent } from 'react'
-import { useEffect, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 
 import {
   createOrganizationDepartment,
@@ -74,6 +74,10 @@ export function useOrganizationManagement({ currentUser }: Params) {
   const [permissionFormIds, setPermissionFormIds] = useState<string[]>([])
   const [query, setQuery] = useState('')
   const [loading, setLoading] = useState(true)
+  const [loadFailed, setLoadFailed] = useState(false)
+  const [companyFailed, setCompanyFailed] = useState(false)
+  const organizationRequest = useRef(0)
+  const companyRequest = useRef(0)
   const [busyAction, setBusyAction] = useState<string | null>(null)
   const [actionMessage, setActionMessage] = useState('')
   const [actionError, setActionError] = useState('')
@@ -116,8 +120,11 @@ export function useOrganizationManagement({ currentUser }: Params) {
       setActionError(t('organization.message.noPermission'))
       return
     }
-    void loadOrganization()
-    void loadCompanyInfo()
+    retryOrganization()
+    return () => {
+      organizationRequest.current++
+      companyRequest.current++
+    }
   }, [canManageOrganization])
 
   const activeUsers = users.filter((user) => user.is_active)
@@ -142,11 +149,19 @@ export function useOrganizationManagement({ currentUser }: Params) {
     }
   }
 
+  function retryOrganization() {
+    void loadOrganization()
+    if (!companyLoaded || companyFailed) void loadCompanyInfo()
+  }
+
   async function loadOrganization(nextSelectedId?: string, nextRoleId?: string, nextDepartmentId?: string) {
+    const request = ++organizationRequest.current
     setLoading(true)
+    setLoadFailed(false)
     setActionError('')
     try {
       const [options, userList] = await Promise.all([getOrganizationOptions(), listOrganizationUsers()])
+      if (request !== organizationRequest.current) return
       const normalizedOptions = normalizeOrganizationOptions(options)
       const normalizedUsers = normalizeOrganizationUserList(userList)
       setDepartments(normalizedOptions.departments)
@@ -172,23 +187,27 @@ export function useOrganizationManagement({ currentUser }: Params) {
           ? selectedDepartmentId
           : '')
       setSelectedDepartmentId(preferredDepartmentId || normalizedOptions.departments[0]?.id || '')
-    } catch (caught) {
-      showError(caught, t('organization.message.loadFailed'))
+    } catch {
+      if (request === organizationRequest.current) setLoadFailed(true)
     } finally {
-      setLoading(false)
+      if (request === organizationRequest.current) setLoading(false)
     }
   }
 
   async function loadCompanyInfo() {
+    const request = ++companyRequest.current
+    setCompanyFailed(false)
+    setCompanyLoaded(false)
     try {
       const info = await getCompanyInfo()
+      if (request !== companyRequest.current) return
       setCompanyInfo(info)
       setCompanyForm(companyInfoToForm(info))
       setCompanyUpdatedAt(info.updated_at)
     } catch {
-      // 公司信息加载失败不阻塞组织管理主流程。
+      if (request === companyRequest.current) setCompanyFailed(true)
     } finally {
-      setCompanyLoaded(true)
+      if (request === companyRequest.current) setCompanyLoaded(true)
     }
   }
 
@@ -686,6 +705,10 @@ export function useOrganizationManagement({ currentUser }: Params) {
     query,
     setQuery,
     loading,
+    loadFailed,
+    companyFailed,
+    retryOrganization,
+    loadCompanyInfo,
     busyAction,
     actionMessage,
     actionError,

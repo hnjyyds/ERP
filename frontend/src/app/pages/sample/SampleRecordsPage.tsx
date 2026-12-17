@@ -6,6 +6,7 @@ import type { FormEvent, MouseEvent } from 'react'
 import { useEffect, useMemo, useRef, useState } from 'react'
 import {
   createSampleRecord,
+  createSampleRecordFromRequest,
   addSampleRecordImage,
   addSampleRecordStockEvent,
   listSampleRecords,
@@ -44,6 +45,7 @@ import {
   sampleRecordPayload,
   type SampleRecordFormState,
 } from './sampleRecordFormHelpers'
+import { sampleRequestToRecordPayload } from './sampleRequestHelpers'
 import { SampleImageUploadFields } from './views/SampleImageUploadFields'
 import { SampleRecordFormModal } from './views/SampleRecordFormModal'
 
@@ -334,7 +336,9 @@ export function SampleRecordsPage({ detailId, onNavigate }: RoutedDetailPageProp
     setSubmitting(true)
     setMessage('')
     try {
-      const created = await createSampleRecord(sampleRecordPayload(form))
+      const created = form.source_type === 'sample_request'
+        ? await createSampleRecordFromRequest(form.source_id, sampleRequestToRecordPayload(form))
+        : await createSampleRecord(sampleRecordPayload(form))
       setMessage(t('sample.record.message.created', { code: created.code }))
       setForm(initialSampleRecordForm())
       setRecordModalOpen(false)

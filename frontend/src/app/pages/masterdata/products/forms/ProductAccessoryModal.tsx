@@ -4,6 +4,7 @@ import { Input, Modal, Select } from 'antd'
 import { useEffect, type FormEvent } from 'react'
 
 import { t } from '@/app/appI18n'
+import { AccessorySupplierSelect } from './AccessorySupplierSelect'
 import {
   accessoryRuleOptions,
   type ProductAccessoryFormError,
@@ -109,9 +110,9 @@ export function ProductAccessoryModal({
           </label>
           <label>
             {t('masterdata.product.field.defaultSupplier')}
-            <Input
+            <AccessorySupplierSelect
               value={form.supplier}
-              onChange={(event) => setForm({ ...form, supplier: event.target.value })}
+              onChange={(supplier) => setForm({ ...form, supplier })}
             />
           </label>
           <label className="entity-modal-span">

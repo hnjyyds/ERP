@@ -5,6 +5,7 @@ import { ImagePlus, X } from 'lucide-react'
 import { useEffect, useRef, type FormEvent } from 'react'
 
 import { t } from '@/app/appI18n'
+import { AccessorySupplierSelect } from './AccessorySupplierSelect'
 import {
   accessoryRuleOptions,
   productStatusOptions,
@@ -351,9 +352,9 @@ export function ProductFormModal({
               </label>
               <label>
                 {t('masterdata.product.field.defaultSupplier')}
-                <Input
+                <AccessorySupplierSelect
                   value={form.accessory_supplier}
-                  onChange={(event) => setForm({ ...form, accessory_supplier: event.target.value })}
+                  onChange={(name) => setForm({ ...form, accessory_supplier: name })}
                 />
               </label>
               <label>

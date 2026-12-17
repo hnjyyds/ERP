@@ -1,8 +1,7 @@
 // 商品资料：独立详情页（图片、基础信息、配件、关联客户、业务记录）
 
 import { Button, Image, Table } from 'antd'
-import { cloneElement, type ReactElement } from 'react'
-import { ArrowLeft, FilePenLine, LayoutDashboard, Plus, Trash2, Users, X } from 'lucide-react'
+import { ArrowLeft, FilePenLine, LayoutDashboard, Plus, Trash2, Users } from 'lucide-react'
 
 import type {
   Product,
@@ -11,6 +10,7 @@ import type {
   ProductTransaction,
 } from '@/api'
 import { t } from '@/app/appI18n'
+import { ProductImagePreview } from '@/shared/ui/ProductImagePreview'
 import { PanelTitle } from '@/shared/ui'
 import { accessoryRuleLabel, productImageNames, productImages, productTransactionSourceLabel } from '../productHelpers'
 import { formatRatePercent } from '../formatters'
@@ -74,42 +74,7 @@ export function ProductDetailView({
                 </span>
               </div>
               {images.length > 0 ? (
-                <Image.PreviewGroup
-                  classNames={{ popup: { root: 'product-image-preview' } }}
-                  preview={{
-                    closeIcon: (
-                      <span role="img" aria-label={t('masterdata.product.preview.close')}>
-                        <X size={20} aria-hidden />
-                      </span>
-                    ),
-                    actionsRender: (originalNode, { icons }) => cloneElement(originalNode, {},
-                      (['prev', 'flipY', 'flipX', 'rotateLeft', 'rotateRight', 'zoomOut', 'zoomIn', 'next'] as const).map((action) => {
-                        const icon = icons[`${action}Icon`]
-                        return icon ? cloneElement(icon as ReactElement<{ 'aria-label': string }>, {
-                          key: action,
-                          'aria-label': t(`masterdata.product.preview.${action}`),
-                        }) : null
-                      }),
-                    ),
-                    // 大图预览同样保留文件名与可访问名称，避免多图时只能看到图片本身。
-                    imageRender: (originalNode, { current }) => {
-                      const fileName =
-                        imageNames[current] ||
-                        t('masterdata.product.imageFallbackName', { index: current + 1 })
-                      const alt = t('masterdata.product.imageAccessibleName', {
-                        name: product.cn_name,
-                        index: current + 1,
-                        fileName,
-                      })
-                      return (
-                        <figure className="product-preview-figure">
-                          {cloneElement(originalNode as ReactElement<{ alt?: string }>, { alt })}
-                          <figcaption className="product-preview-name">{fileName}</figcaption>
-                        </figure>
-                      )
-                    },
-                  }}
-                >
+                <ProductImagePreview name={product.cn_name} imageNames={imageNames}>
                   <div className="product-gallery-grid">
                     {images.map((url, index) => (
                       <div
@@ -138,7 +103,7 @@ export function ProductDetailView({
                       </div>
                     ))}
                   </div>
-                </Image.PreviewGroup>
+                </ProductImagePreview>
               ) : (
                 <div className="product-gallery-empty">{t('masterdata.product.noImage')}</div>
               )}

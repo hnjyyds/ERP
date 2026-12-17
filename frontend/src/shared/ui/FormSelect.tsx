@@ -8,6 +8,7 @@ type FormSelectChangeEvent = {
 }
 
 type FormSelectProps = {
+  'aria-label'?: string
   'aria-describedby'?: string
   'aria-invalid'?: boolean
   children?: ReactNode

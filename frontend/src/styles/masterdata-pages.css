@@ -490,17 +490,21 @@
 }
 
 /* 大图预览：保留文件名，避免多图时只能凭图片内容辨认。 */
+/* 缩放以预览视口为坐标系，避免小图的 offsetParent 变成图片自身大小的容器。 */
 .product-preview-figure {
-  display: inline-block;
-  position: relative;
-  margin: 0;
+  display: contents;
+}
+
+.product-image-preview .ant-image-preview-actions,
+.product-image-preview .ant-image-preview-close {
+  background: rgba(17, 24, 39, 0.86);
 }
 
 .product-preview-name {
   position: absolute;
-  bottom: 18px;
+  top: 16px;
   left: 50%;
-  max-width: min(80vw, 520px);
+  max-width: min(calc(100vw - 120px), 520px);
   padding: 6px 14px;
   transform: translateX(-50%);
   border-radius: 999px;

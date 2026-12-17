@@ -452,10 +452,13 @@ describe('MyQualityTasksPage', () => {
         expect.objectContaining({ limit: 50, offset: 0, inspector_user_id: currentUser.id }),
       ),
     )
-    const before = metricTexts()
-    for (const value of [120, 5, 2, 100, 3]) {
-      expect(before.some((text) => text?.endsWith(`: ${value}`))).toBe(true)
-    }
+    const before = await waitFor(() => {
+      const metrics = metricTexts()
+      for (const value of [120, 5, 2, 100, 3]) {
+        expect(metrics.some((text) => text?.endsWith(`: ${value}`))).toBe(true)
+      }
+      return metrics
+    })
 
     await user.click(await screen.findByTitle('2'))
 
