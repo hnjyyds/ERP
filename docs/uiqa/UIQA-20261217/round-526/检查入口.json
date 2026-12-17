@@ -1,0 +1,2171 @@
+[
+  {
+    "route": "/sample/records",
+    "id": "入口",
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-Ck1qdGfq.js",
+    "time": "2026-12-17T09:17:44.057Z",
+    "base": {
+      "route": "/sample/records",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n样品登记\n72\n样品\n3\n确认样\n2\n图片（当前页）\n4\n留样（当前页，按单位分列）\n6 pcs\n样品列表\n样品搜索\n样品分类筛选\n全部分类\n客户\n输入客户编号或名称\n采购合同\n输入采购合同号\n查询\n导出台账\n新增样品\n样品编号\t分类\t来源类型\t来源单号\t产品\t客户货号\t供应商货号\t数量\t入口\n\n样品编号\n\t\n分类\n\t\n来源类型\n\t\n来源单号\n\t\n产品\n\t\n客户货号\n\t\n供应商货号\n\t\n数量\n\t\n入口\n\nSM-XP6S7Q\t确认样\t客户提供\tUIQA517-C-01\tUIQA517 测试图册 1440\tUIQA525-SM-01\t-\t1\t\n查看详情\n\nSM-D45XDB\t确认样\t打样单\tSR-W3C3DV\tQA261112 验收测试围巾\t-\t-\t3\t\n查看详情\n\nSM-ZB334N\t来样\t\t-\tQA261112 验收测试围巾\t-\t-\t3\t\n查看详情\n共 3 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "导出台账",
+          false
+        ],
+        [
+          "新增样品",
+          false
+        ],
+        [
+          "SM-XP6S7Q",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SM-D45XDB",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SM-ZB334N",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "样品编号",
+            "分类",
+            "来源类型",
+            "来源单号",
+            "产品",
+            "客户货号",
+            "供应商货号",
+            "数量",
+            "入口"
+          ],
+          "rows": [
+            "SM-XP6S7Q 确认样 客户提供 UIQA517-C-01 UIQA517 测试图册 1440 UIQA525-SM-01 - 1 查看详情",
+            "SM-D45XDB 确认样 打样单 SR-W3C3DV QA261112 验收测试围巾 - - 3 查看详情",
+            "SM-ZB334N 来样 - QA261112 验收测试围巾 - - 3 查看详情"
+          ],
+          "pager": "共 3 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "baseShot": "screenshots/sample-records-list-1440.png",
+    "open": {
+      "route": "/sample/records",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n样品登记\n72\n样品\n3\n确认样\n2\n图片（当前页）\n4\n留样（当前页，按单位分列）\n6 pcs\n样品列表\n样品搜索\n样品分类筛选\n全部分类\n客户\n输入客户编号或名称\n采购合同\n输入采购合同号\n查询\n导出台账\n新增样品\n样品编号\t分类\t来源类型\t来源单号\t产品\t客户货号\t供应商货号\t数量\t入口\n\n样品编号\n\t\n分类\n\t\n来源类型\n\t\n来源单号\n\t\n产品\n\t\n客户货号\n\t\n供应商货号\n\t\n数量\n\t\n入口\n\nSM-XP6S7Q\t确认样\t客户提供\tUIQA517-C-01\tUIQA517 测试图册 1440\tUIQA525-SM-01\t-\t1\t\n查看详情\n\nSM-D45XDB\t确认样\t打样单\tSR-W3C3DV\tQA261112 验收测试围巾\t-\t-\t3\t\n查看详情\n\nSM-ZB334N\t来样\t\t-\tQA261112 验收测试围巾\t-\t-\t3\t\n查看详情\n共 3 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "导出台账",
+          false
+        ],
+        [
+          "新增样品",
+          false
+        ],
+        [
+          "SM-XP6S7Q",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SM-D45XDB",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SM-ZB334N",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "样品编号",
+            "分类",
+            "来源类型",
+            "来源单号",
+            "产品",
+            "客户货号",
+            "供应商货号",
+            "数量",
+            "入口"
+          ],
+          "rows": [
+            "SM-XP6S7Q 确认样 客户提供 UIQA517-C-01 UIQA517 测试图册 1440 UIQA525-SM-01 - 1 查看详情",
+            "SM-D45XDB 确认样 打样单 SR-W3C3DV QA261112 验收测试围巾 - - 3 查看详情",
+            "SM-ZB334N 来样 - QA261112 验收测试围巾 - - 3 查看详情"
+          ],
+          "pager": "共 3 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ],
+      "dialog": "新增样品\n样品编号\n样品分类\n确认样\n样品状态\n已登记\n收样数量\n收样日期\n提交日期\n样品来源\n无关联来源\n产品\n输入关键词搜索\n客户货号\n供应商货号\n客户\n输入关键词搜索\n供应商\n输入关键词搜索\n采购合同号\n输入关键词搜索\n单位\n样品说明\n样品图片\n样品图片\n上传图片\n\n尚未上传样品图片\n\n图片说明\n取消\n按当前表单导入\n新增样品"
+    },
+    "fields": [
+      [
+        "Close",
+        "",
+        "button",
+        "",
+        false,
+        null
+      ],
+      [
+        "样品编号",
+        "",
+        "text",
+        "",
+        false,
+        true
+      ],
+      [
+        "样品分类",
+        "sample-record-type",
+        "search",
+        "",
+        false,
+        true
+      ],
+      [
+        "样品状态",
+        "sample-record-status",
+        "search",
+        "",
+        false,
+        true
+      ],
+      [
+        "收样数量",
+        "_r_r_",
+        "number",
+        "1",
+        false,
+        false
+      ],
+      [
+        "收样日期",
+        "",
+        "date",
+        "2026-12-17",
+        false,
+        false
+      ],
+      [
+        "提交日期",
+        "",
+        "date",
+        "2026-12-17",
+        false,
+        false
+      ],
+      [
+        "样品来源",
+        "sample-record-source-type",
+        "search",
+        "",
+        false,
+        true
+      ],
+      [
+        "产品",
+        "_r_u_",
+        "search",
+        "",
+        false,
+        false
+      ],
+      [
+        "客户货号",
+        "",
+        "text",
+        "",
+        false,
+        false
+      ],
+      [
+        "供应商货号",
+        "",
+        "text",
+        "",
+        false,
+        false
+      ],
+      [
+        "客户",
+        "sample-record-customer",
+        "search",
+        "",
+        false,
+        false
+      ],
+      [
+        "供应商",
+        "sample-record-supplier",
+        "search",
+        "",
+        false,
+        false
+      ],
+      [
+        "采购合同号",
+        "sample-record-contract",
+        "search",
+        "",
+        false,
+        false
+      ],
+      [
+        "单位",
+        "",
+        "text",
+        "pcs",
+        false,
+        false
+      ],
+      [
+        "样品说明",
+        "",
+        "textarea",
+        "",
+        false,
+        false
+      ],
+      [
+        "上传图片",
+        "",
+        "button",
+        "",
+        false,
+        null
+      ],
+      [
+        "上传图片",
+        "",
+        "file",
+        "",
+        false,
+        false
+      ],
+      [
+        "图片说明",
+        "",
+        "text",
+        "",
+        false,
+        false
+      ],
+      [
+        "取消",
+        "",
+        "button",
+        "",
+        false,
+        null
+      ],
+      [
+        "按当前表单导入",
+        "",
+        "button",
+        "",
+        false,
+        null
+      ],
+      [
+        "新增样品",
+        "",
+        "submit",
+        "",
+        false,
+        null
+      ]
+    ],
+    "top": "screenshots/sample-records-draft-1440.png",
+    "states": [
+      "已登记",
+      "已提交",
+      "已确认",
+      "已归档"
+    ],
+    "statesShot": "screenshots/sample-records-options-1440.png",
+    "bottom": "screenshots/sample-records-actions-1440.png",
+    "result": "实测",
+    "done": true
+  },
+  {
+    "route": "/quality/inspections",
+    "id": "入口",
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-Ck1qdGfq.js",
+    "time": "2026-12-17T09:17:48.184Z",
+    "base": {
+      "route": "/quality/inspections",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\nQC 任务中心\n72\n我的待处理\n1\n待查验\n1\n查验中\n0\n已逾期\n0\n异常待关闭\n0\nQC 任务列表\n任务搜索\n任务状态\n全部状态\n查验结果\n全部结果\n更多筛选\n查询\n新增 QC 单\nQC 任务单号\t任务状态\t查验结果\t采购合同\t供应商\t负责人\t排期时间\t下一步\t入口\n\nQC 任务单号\n\t\n任务状态\n\t\n查验结果\n\t\n采购合同\n\t\n供应商\n\t\n负责人\n\t\n排期时间\n\t\n下一步\n\t\n入口\n\nQC-YWXN9M\t待查验\t未判定\tPC-HR36RU\tQA261112 测试供应商\t系统管理员\t2026/12/17 09:00\t今日到期，开始查验\t\n查看详情\n\nQC-8TXV57\t已完成\t通过\tPC-HR36RU\tQA261112 测试供应商\t系统管理员\t2026/11/13 09:00\t查看结果\t\n查看详情\n共 2 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "更多筛选",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "重置筛选",
+          false
+        ],
+        [
+          "刷新列表",
+          false
+        ],
+        [
+          "新增 QC 单",
+          false
+        ],
+        [
+          "QC-YWXN9M",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "QC-8TXV57",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "QC 任务单号",
+            "任务状态",
+            "查验结果",
+            "采购合同",
+            "供应商",
+            "负责人",
+            "排期时间",
+            "下一步",
+            "入口"
+          ],
+          "rows": [
+            "QC-YWXN9M 待查验 未判定 PC-HR36RU QA261112 测试供应商 系统管理员 2026/12/17 09:00 今日到期，开始查验 查看详情",
+            "QC-8TXV57 已完成 通过 PC-HR36RU QA261112 测试供应商 系统管理员 2026/11/13 09:00 查看结果 查看详情"
+          ],
+          "pager": "共 2 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "baseShot": "screenshots/quality-inspections-list-1440.png",
+    "open": {
+      "route": "/quality/inspections",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\nQC 任务中心\n72\n我的待处理\n1\n待查验\n1\n查验中\n0\n已逾期\n0\n异常待关闭\n0\nQC 任务列表\n任务搜索\n任务状态\n全部状态\n查验结果\n全部结果\n更多筛选\n查询\n新增 QC 单\nQC 任务单号\t任务状态\t查验结果\t采购合同\t供应商\t负责人\t排期时间\t下一步\t入口\n\nQC 任务单号\n\t\n任务状态\n\t\n查验结果\n\t\n采购合同\n\t\n供应商\n\t\n负责人\n\t\n排期时间\n\t\n下一步\n\t\n入口\n\nQC-YWXN9M\t待查验\t未判定\tPC-HR36RU\tQA261112 测试供应商\t系统管理员\t2026/12/17 09:00\t今日到期，开始查验\t\n查看详情\n\nQC-8TXV57\t已完成\t通过\tPC-HR36RU\tQA261112 测试供应商\t系统管理员\t2026/11/13 09:00\t查看结果\t\n查看详情\n共 2 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "更多筛选",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "重置筛选",
+          false
+        ],
+        [
+          "刷新列表",
+          false
+        ],
+        [
+          "新增 QC 单",
+          false
+        ],
+        [
+          "QC-YWXN9M",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "QC-8TXV57",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "QC 任务单号",
+            "任务状态",
+            "查验结果",
+            "采购合同",
+            "供应商",
+            "负责人",
+            "排期时间",
+            "下一步",
+            "入口"
+          ],
+          "rows": [
+            "QC-YWXN9M 待查验 未判定 PC-HR36RU QA261112 测试供应商 系统管理员 2026/12/17 09:00 今日到期，开始查验 查看详情",
+            "QC-8TXV57 已完成 通过 PC-HR36RU QA261112 测试供应商 系统管理员 2026/11/13 09:00 查看结果 查看详情"
+          ],
+          "pager": "共 2 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ],
+      "dialog": "新增 QC 任务\n建立 QC 任务\n这里只建立任务，不填写查验结果\n负责人将在“我的 QC 任务”中开始查验并登记结果。\n任务信息\nQC 任务单号\n采购合同\n*\n输入合同号或供应商搜索\n排期时间\n*\n负责人\n*\n系统管理员 / admin / 管理部\n任务说明\n附件组\n取 消\n创建 QC 任务"
+    },
+    "fields": [
+      [
+        "Close",
+        "",
+        "button",
+        "",
+        false,
+        null
+      ],
+      [
+        "QC 任务单号",
+        "quality-code",
+        "text",
+        "",
+        false,
+        true
+      ],
+      [
+        "采购合同",
+        "quality-contract-id",
+        "search",
+        "",
+        false,
+        false
+      ],
+      [
+        "排期时间",
+        "quality-scheduled-at",
+        "datetime-local",
+        "2026-12-18T09:00",
+        false,
+        false
+      ],
+      [
+        "负责人",
+        "quality-inspector-id",
+        "search",
+        "",
+        false,
+        false
+      ],
+      [
+        "任务说明",
+        "quality-task-note",
+        "textarea",
+        "",
+        false,
+        false
+      ],
+      [
+        "附件组",
+        "quality-attachment-group",
+        "text",
+        "",
+        false,
+        false
+      ],
+      [
+        "取 消",
+        "",
+        "button",
+        "",
+        false,
+        null
+      ],
+      [
+        "创建 QC 任务",
+        "",
+        "submit",
+        "",
+        false,
+        null
+      ]
+    ],
+    "top": "screenshots/quality-inspections-draft-1440.png",
+    "bottom": "screenshots/quality-inspections-actions-1440.png",
+    "result": "实测",
+    "done": true
+  },
+  {
+    "route": "/finance/misc",
+    "id": "入口",
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-Ck1qdGfq.js",
+    "time": "2026-12-17T09:17:51.402Z",
+    "base": {
+      "route": "/finance/misc",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n杂费管理\n72\n杂费项目配置\n项目搜索\n项目分类\n全部分类\n启停状态\n全部状态\n查询\n新增杂费\n项目编码\t项目名称\t分类\t默认分摊\t状态\n\n项目编码\n\t\n项目名称\n\t\n分类\n\t\n默认分摊\n\t\n状态\n\nQA261112-MISC01\tQA261112 测试杂费\t其他杂费\t手工分摊\t启用\n共 1 条\n1\n50 条/页\n杂费分摊查询\n分摊搜索\n分类\n全部分类\n出运单号\n业务员姓名\n按姓名或账号检索业务员\n查询\n分摊记录 1 条\nUSD 5.00\n已进入单票利润成本\n分摊单号\t杂费项目\t分类\t出运单\t客户\t业务员\t分摊日\t金额\t方式\n\n分摊单号\n\t\n杂费项目\n\t\n分类\n\t\n出运单\n\t\n客户\n\t\n业务员\n\t\n分摊日\n\t\n金额\n\t\n方式\n\nMFA-SN2JDU\tQA261112 测试杂费\t其他杂费\tSP-DAEPEG\tQA261112 测试客户\t-\t2026-11-12\tUSD 5.00\t手工分摊\n共 1 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "新增杂费",
+          false
+        ],
+        [
+          "QA261112-MISC01",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "项目编码",
+            "项目名称",
+            "分类",
+            "默认分摊",
+            "状态"
+          ],
+          "rows": [
+            "QA261112-MISC01 QA261112 测试杂费 其他杂费 手工分摊 启用"
+          ],
+          "pager": "共 1 条\n1\n50 条/页",
+          "sorting": 0
+        },
+        {
+          "heads": [
+            "分摊单号",
+            "杂费项目",
+            "分类",
+            "出运单",
+            "客户",
+            "业务员",
+            "分摊日",
+            "金额",
+            "方式"
+          ],
+          "rows": [
+            "MFA-SN2JDU QA261112 测试杂费 其他杂费 SP-DAEPEG QA261112 测试客户 - 2026-11-12 USD 5.00 手工分摊"
+          ],
+          "pager": "共 1 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "baseShot": "screenshots/finance-misc-list-1440.png",
+    "open": {
+      "route": "/finance/misc",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n杂费管理\n72\n杂费项目配置\n项目搜索\n项目分类\n全部分类\n启停状态\n全部状态\n查询\n新增杂费\n项目编码\t项目名称\t分类\t默认分摊\t状态\n\n项目编码\n\t\n项目名称\n\t\n分类\n\t\n默认分摊\n\t\n状态\n\nQA261112-MISC01\tQA261112 测试杂费\t其他杂费\t手工分摊\t启用\n共 1 条\n1\n50 条/页\n杂费分摊查询\n分摊搜索\n分类\n全部分类\n出运单号\n业务员姓名\n按姓名或账号检索业务员\n查询\n分摊记录 1 条\nUSD 5.00\n已进入单票利润成本\n分摊单号\t杂费项目\t分类\t出运单\t客户\t业务员\t分摊日\t金额\t方式\n\n分摊单号\n\t\n杂费项目\n\t\n分类\n\t\n出运单\n\t\n客户\n\t\n业务员\n\t\n分摊日\n\t\n金额\n\t\n方式\n\nMFA-SN2JDU\tQA261112 测试杂费\t其他杂费\tSP-DAEPEG\tQA261112 测试客户\t-\t2026-11-12\tUSD 5.00\t手工分摊\n共 1 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "新增杂费",
+          false
+        ],
+        [
+          "QA261112-MISC01",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "项目编码",
+            "项目名称",
+            "分类",
+            "默认分摊",
+            "状态"
+          ],
+          "rows": [
+            "QA261112-MISC01 QA261112 测试杂费 其他杂费 手工分摊 启用"
+          ],
+          "pager": "共 1 条\n1\n50 条/页",
+          "sorting": 0
+        },
+        {
+          "heads": [
+            "分摊单号",
+            "杂费项目",
+            "分类",
+            "出运单",
+            "客户",
+            "业务员",
+            "分摊日",
+            "金额",
+            "方式"
+          ],
+          "rows": [
+            "MFA-SN2JDU QA261112 测试杂费 其他杂费 SP-DAEPEG QA261112 测试客户 - 2026-11-12 USD 5.00 手工分摊"
+          ],
+          "pager": "共 1 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ],
+      "dialog": "新增杂费项目\n项目编码\n项目名称\n分类\n办公费用\n默认分摊方式\n手工分摊\n启用项目\n备注\n取消\n保存项目"
+    },
+    "fields": [
+      [
+        "Close",
+        "",
+        "button",
+        "",
+        false,
+        null
+      ],
+      [
+        "项目编码",
+        "misc-fee-item-code",
+        "text",
+        "",
+        false,
+        false
+      ],
+      [
+        "项目名称",
+        "",
+        "text",
+        "",
+        false,
+        false
+      ],
+      [
+        "分类",
+        "_r_10_",
+        "search",
+        "",
+        false,
+        true
+      ],
+      [
+        "默认分摊方式",
+        "_r_12_",
+        "search",
+        "",
+        false,
+        true
+      ],
+      [
+        "启用项目",
+        "",
+        "checkbox",
+        "on",
+        false,
+        false
+      ],
+      [
+        "备注",
+        "",
+        "text",
+        "",
+        false,
+        false
+      ],
+      [
+        "取消",
+        "",
+        "button",
+        "",
+        false,
+        null
+      ],
+      [
+        "保存项目",
+        "",
+        "submit",
+        "",
+        false,
+        null
+      ]
+    ],
+    "top": "screenshots/finance-misc-draft-1440.png",
+    "bottom": "screenshots/finance-misc-actions-1440.png",
+    "result": "实测",
+    "done": true
+  },
+  {
+    "route": "/purchase/invoice-notices",
+    "id": "入口",
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-Ck1qdGfq.js",
+    "time": "2026-12-17T09:17:55.196Z",
+    "base": {
+      "route": "/purchase/invoice-notices",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n开票通知\n72\n开票通知\n3\n已发送\n0\n已收票\n1\n通知金额\nCNY 0.01\n待催收\n0\n开票通知列表\n通知搜索\n通知状态\n全部状态\n供应商\n输入供应商编号或名称\n报关单证 ID\n查询\n生成开票通知\n开票通知\t状态\t供应商\t报关单\t金额\t提醒\t入口\n\n开票通知\n\t\n状态\n\t\n供应商\n\t\n报关单\n\t\n金额\n\t\n提醒\n\t\n入口\n\nPIN-UIQA-20261117-02-01\t草稿\tUIQA-20261117-02 测试供应商A\tUIQA-20261117-02\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA-20261117-02-02\t草稿\tUIQA-20261117-02 测试供应商B\tUIQA-20261117-02\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA-20261117-04-01\t已收票\tQA261112 测试供应商\tUIQA-20261117-04\tCNY 0.01\t0 个\t\n查看详情\n共 3 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "生成开票通知",
+          false
+        ],
+        [
+          "PIN-UIQA-20261117-02-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA-20261117-02-02",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA-20261117-04-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "开票通知",
+            "状态",
+            "供应商",
+            "报关单",
+            "金额",
+            "提醒",
+            "入口"
+          ],
+          "rows": [
+            "PIN-UIQA-20261117-02-01 草稿 UIQA-20261117-02 测试供应商A UIQA-20261117-02 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA-20261117-02-02 草稿 UIQA-20261117-02 测试供应商B UIQA-20261117-02 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA-20261117-04-01 已收票 QA261112 测试供应商 UIQA-20261117-04 CNY 0.01 0 个 查看详情"
+          ],
+          "pager": "共 3 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "baseShot": "screenshots/purchase-invoice-notices-list-1440.png",
+    "open": {
+      "route": "/purchase/invoice-notices",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n开票通知\n72\n开票通知\n3\n已发送\n0\n已收票\n1\n通知金额\nCNY 0.01\n待催收\n0\n开票通知列表\n通知搜索\n通知状态\n全部状态\n供应商\n输入供应商编号或名称\n报关单证 ID\n查询\n生成开票通知\n开票通知\t状态\t供应商\t报关单\t金额\t提醒\t入口\n\n开票通知\n\t\n状态\n\t\n供应商\n\t\n报关单\n\t\n金额\n\t\n提醒\n\t\n入口\n\nPIN-UIQA-20261117-02-01\t草稿\tUIQA-20261117-02 测试供应商A\tUIQA-20261117-02\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA-20261117-02-02\t草稿\tUIQA-20261117-02 测试供应商B\tUIQA-20261117-02\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA-20261117-04-01\t已收票\tQA261112 测试供应商\tUIQA-20261117-04\tCNY 0.01\t0 个\t\n查看详情\n共 3 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "生成开票通知",
+          false
+        ],
+        [
+          "PIN-UIQA-20261117-02-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA-20261117-02-02",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA-20261117-04-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "开票通知",
+            "状态",
+            "供应商",
+            "报关单",
+            "金额",
+            "提醒",
+            "入口"
+          ],
+          "rows": [
+            "PIN-UIQA-20261117-02-01 草稿 UIQA-20261117-02 测试供应商A UIQA-20261117-02 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA-20261117-02-02 草稿 UIQA-20261117-02 测试供应商B UIQA-20261117-02 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA-20261117-04-01 已收票 QA261112 测试供应商 UIQA-20261117-04 CNY 0.01 0 个 查看详情"
+          ],
+          "pager": "共 3 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ],
+      "dialog": "从报关单证生成开票通知\n从报关单证生成\n报关单证 ID\n系统默认生成，用于归集同一报关单证的开票通知；业务单号请填写在“报关单号”字段。\n报关单号\n报关日期\n通知日期\n币种\n生成备注\n供应商 A 开票要求\n供应商\n按供应商编号或名称搜索\n采购合同号\n按合同号或供应商搜索\n商品\n按商品编号或名称搜索\n报关品名\n开票品名\n开票数量\n单位\n金额\n行备注\n供应商 B 开票要求\n供应商\n按供应商编号或名称搜索\n采购合同号\n按合同号或供应商搜索\n商品\n按商品编号或名称搜索\n报关品名\n开票品名\n开票数量\n单位\n金额\n行备注\n生成开票通知"
+    },
+    "fields": [
+      [
+        "Close",
+        "",
+        "button",
+        "",
+        false,
+        null
+      ],
+      [
+        "报关单证 ID",
+        "purchase-invoice-customs-id",
+        "text",
+        "6554b469-3344-45d1-b688-5d8182ccb040",
+        false,
+        false
+      ],
+      [
+        "报关单号",
+        "purchase-invoice-customs-no",
+        "text",
+        "",
+        false,
+        false
+      ],
+      [
+        "报关日期",
+        "purchase-invoice-declaration-date",
+        "date",
+        "2026-12-17",
+        false,
+        false
+      ],
+      [
+        "通知日期",
+        "purchase-invoice-notice-date",
+        "date",
+        "2026-12-17",
+        false,
+        false
+      ],
+      [
+        "币种",
+        "purchase-invoice-currency",
+        "text",
+        "CNY",
+        false,
+        false
+      ],
+      [
+        "生成备注",
+        "purchase-invoice-remarks",
+        "text",
+        "",
+        false,
+        false
+      ],
+      [
+        "供应商",
+        "_r_n_",
+        "search",
+        "",
+        false,
+        false
+      ],
+      [
+        "采购合同号",
+        "_r_p_",
+        "search",
+        "",
+        false,
+        false
+      ],
+      [
+        "商品",
+        "_r_r_",
+        "search",
+        "",
+        false,
+        false
+      ],
+      [
+        "报关品名",
+        "purchase-invoice-customs-name-a",
+        "text",
+        "",
+        false,
+        false
+      ],
+      [
+        "开票品名",
+        "purchase-invoice-name-a",
+        "text",
+        "",
+        false,
+        false
+      ],
+      [
+        "开票数量",
+        "purchase-invoice-quantity-a",
+        "number",
+        "",
+        false,
+        false
+      ],
+      [
+        "单位",
+        "purchase-invoice-unit-a",
+        "text",
+        "pcs",
+        false,
+        false
+      ],
+      [
+        "金额",
+        "purchase-invoice-amount-a",
+        "number",
+        "",
+        false,
+        false
+      ],
+      [
+        "行备注",
+        "purchase-invoice-remark-a",
+        "text",
+        "",
+        false,
+        false
+      ],
+      [
+        "供应商",
+        "_r_t_",
+        "search",
+        "",
+        false,
+        false
+      ],
+      [
+        "采购合同号",
+        "_r_v_",
+        "search",
+        "",
+        false,
+        false
+      ],
+      [
+        "商品",
+        "_r_11_",
+        "search",
+        "",
+        false,
+        false
+      ],
+      [
+        "报关品名",
+        "purchase-invoice-customs-name-b",
+        "text",
+        "",
+        false,
+        false
+      ],
+      [
+        "开票品名",
+        "purchase-invoice-name-b",
+        "text",
+        "",
+        false,
+        false
+      ],
+      [
+        "开票数量",
+        "purchase-invoice-quantity-b",
+        "number",
+        "",
+        false,
+        false
+      ],
+      [
+        "单位",
+        "purchase-invoice-unit-b",
+        "text",
+        "pcs",
+        false,
+        false
+      ],
+      [
+        "金额",
+        "purchase-invoice-amount-b",
+        "number",
+        "",
+        false,
+        false
+      ],
+      [
+        "行备注",
+        "purchase-invoice-remark-b",
+        "text",
+        "",
+        false,
+        false
+      ],
+      [
+        "生成开票通知",
+        "",
+        "submit",
+        "",
+        false,
+        null
+      ]
+    ],
+    "top": "screenshots/purchase-invoice-notices-draft-1440.png",
+    "bottom": "screenshots/purchase-invoice-notices-actions-1440.png",
+    "result": "实测",
+    "done": true
+  },
+  {
+    "route": "/sales/shipments",
+    "id": "入口",
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-Ck1qdGfq.js",
+    "time": "2026-12-17T09:17:58.470Z",
+    "base": {
+      "route": "/sales/shipments",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n出货明细\n72\n出货单\n1\n待审批\n0\n已审批\n1\n应收金额\nUSD 205.00\n预计利润\nUSD 210.00\n出货计划列表\n出货搜索\n审批状态\n全部状态\n客户编号\n输入客户编号\n出口合同编号\n查询\n生成出货明细\n出货单号\t状态\t客户\t出货日期\t计划出运日\t应收\t入口\n\n出货单号\n\t\n状态\n\t\n客户\n\t\n出货日期\n\t\n计划出运日\n\t\n应收\n\t\n入口\n\nSP-DAEPEG\t已审批\tQA261112 测试客户\t2026-11-12\t2026-11-25\tUSD 205.00\t\n查看详情\n共 1 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "生成出货明细",
+          false
+        ],
+        [
+          "SP-DAEPEG",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "出货单号",
+            "状态",
+            "客户",
+            "出货日期",
+            "计划出运日",
+            "应收",
+            "入口"
+          ],
+          "rows": [
+            "SP-DAEPEG 已审批 QA261112 测试客户 2026-11-12 2026-11-25 USD 205.00 查看详情"
+          ],
+          "pager": "共 1 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "baseShot": "screenshots/sales-shipments-list-1440.png",
+    "open": {
+      "route": "/sales/shipments",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n出货明细\n72\n出货单\n1\n待审批\n0\n已审批\n1\n应收金额\nUSD 205.00\n预计利润\nUSD 210.00\n出货计划列表\n出货搜索\n审批状态\n全部状态\n客户编号\n输入客户编号\n出口合同编号\n查询\n生成出货明细\n出货单号\t状态\t客户\t出货日期\t计划出运日\t应收\t入口\n\n出货单号\n\t\n状态\n\t\n客户\n\t\n出货日期\n\t\n计划出运日\n\t\n应收\n\t\n入口\n\nSP-DAEPEG\t已审批\tQA261112 测试客户\t2026-11-12\t2026-11-25\tUSD 205.00\t\n查看详情\n共 1 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "生成出货明细",
+          false
+        ],
+        [
+          "SP-DAEPEG",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "出货单号",
+            "状态",
+            "客户",
+            "出货日期",
+            "计划出运日",
+            "应收",
+            "入口"
+          ],
+          "rows": [
+            "SP-DAEPEG 已审批 QA261112 测试客户 2026-11-12 2026-11-25 USD 205.00 查看详情"
+          ],
+          "pager": "共 1 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ],
+      "dialog": "从出口合同生成出货明细\n出货单号\n出货日期\n计划出运日\n运输方式\n海运\n出口合同选择\n出口合同 A\n输入合同号或客户搜索\n合同 A 出货数量\n出口合同 B（可选）\n需要合并出货时选择第二份合同\n合同 B 出货数量\n物流单证\n起运港\n目的港\n船名航次\n箱号\n订舱号\n单证负责人\n预计付款成本\n出货备注\n取 消\n生成出货明细"
+    },
+    "fields": [
+      [
+        "Close",
+        "",
+        "button",
+        "",
+        false,
+        null
+      ],
+      [
+        "出货单号",
+        "",
+        "text",
+        "",
+        false,
+        true
+      ],
+      [
+        "出货日期",
+        "",
+        "date",
+        "2026-12-17",
+        false,
+        false
+      ],
+      [
+        "计划出运日",
+        "",
+        "date",
+        "2026-12-17",
+        false,
+        false
+      ],
+      [
+        "运输方式",
+        "_r_j_",
+        "search",
+        "",
+        false,
+        true
+      ],
+      [
+        "出口合同 A",
+        "shipment-contract-a",
+        "search",
+        "",
+        false,
+        false
+      ],
+      [
+        "合同 A 出货数量",
+        "_r_n_",
+        "number",
+        "",
+        false,
+        false
+      ],
+      [
+        "出口合同 B（可选）",
+        "shipment-contract-b",
+        "search",
+        "",
+        false,
+        false
+      ],
+      [
+        "合同 B 出货数量",
+        "_r_q_",
+        "number",
+        "",
+        false,
+        false
+      ],
+      [
+        "起运港",
+        "",
+        "text",
+        "Ningbo",
+        false,
+        false
+      ],
+      [
+        "目的港",
+        "",
+        "text",
+        "",
+        false,
+        false
+      ],
+      [
+        "船名航次",
+        "",
+        "text",
+        "",
+        false,
+        false
+      ],
+      [
+        "箱号",
+        "",
+        "text",
+        "",
+        false,
+        false
+      ],
+      [
+        "订舱号",
+        "",
+        "text",
+        "",
+        false,
+        false
+      ],
+      [
+        "单证负责人",
+        "",
+        "text",
+        "",
+        false,
+        false
+      ],
+      [
+        "预计付款成本",
+        "",
+        "number",
+        "0.00",
+        false,
+        false
+      ],
+      [
+        "出货备注",
+        "",
+        "text",
+        "",
+        false,
+        false
+      ],
+      [
+        "取 消",
+        "",
+        "button",
+        "",
+        false,
+        null
+      ],
+      [
+        "生成出货明细",
+        "",
+        "submit",
+        "",
+        false,
+        null
+      ]
+    ],
+    "top": "screenshots/sales-shipments-draft-1440.png",
+    "bottom": "screenshots/sales-shipments-actions-1440.png",
+    "result": "实测",
+    "done": true
+  },
+  {
+    "route": "/purchase/followup",
+    "id": "入口",
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-Ck1qdGfq.js",
+    "time": "2026-12-17T09:18:01.670Z",
+    "base": {
+      "route": "/purchase/followup",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n跟单任务中心\n72\n跟单计划\n1\n已完成计划\n0\n逾期计划\n1\n完成节点\n3/6\n逾期节点（可见范围）\n3\n\n逾期节点按最近一次逾期查询的截至日期统计可见范围，不随计划列表筛选变化。\n\n采购跟单计划\n计划搜索\n整体状态\n全部状态\n供应商\n输入供应商编号或名称\n采购合同\n输入采购合同号\n查询\n配置/生成\n采购合同\t状态\t供应商\t基准日\t节点\t入口\n\n采购合同\n\t\n状态\n\t\n供应商\n\t\n基准日\n\t\n节点\n\t\n入口\n\nPC-HR36RU\t已逾期\tQA261112 测试供应商\t2026-11-12\t3/6\t\n查看详情\n共 1 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "配置/生成",
+          false
+        ],
+        [
+          "PC-HR36RU",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "采购合同",
+            "状态",
+            "供应商",
+            "基准日",
+            "节点",
+            "入口"
+          ],
+          "rows": [
+            "PC-HR36RU 已逾期 QA261112 测试供应商 2026-11-12 3/6 查看详情"
+          ],
+          "pager": "共 1 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "baseShot": "screenshots/purchase-followup-list-1440.png",
+    "open": {
+      "route": "/purchase/followup",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n跟单任务中心\n72\n跟单计划\n1\n已完成计划\n0\n逾期计划\n1\n完成节点\n3/6\n逾期节点（可见范围）\n3\n\n逾期节点按最近一次逾期查询的截至日期统计可见范围，不随计划列表筛选变化。\n\n采购跟单计划\n计划搜索\n整体状态\n全部状态\n供应商\n输入供应商编号或名称\n采购合同\n输入采购合同号\n查询\n配置/生成\n采购合同\t状态\t供应商\t基准日\t节点\t入口\n\n采购合同\n\t\n状态\n\t\n供应商\n\t\n基准日\n\t\n节点\n\t\n入口\n\nPC-HR36RU\t已逾期\tQA261112 测试供应商\t2026-11-12\t3/6\t\n查看详情\n共 1 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "配置/生成",
+          false
+        ],
+        [
+          "PC-HR36RU",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "采购合同",
+            "状态",
+            "供应商",
+            "基准日",
+            "节点",
+            "入口"
+          ],
+          "rows": [
+            "PC-HR36RU 已逾期 QA261112 测试供应商 2026-11-12 3/6 查看详情"
+          ],
+          "pager": "共 1 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ],
+      "dialog": "跟单模板和计划生成\n跟单流程模板\n模板名称\n默认模板\n是\n否\n启用模板\n节点标准天数 / 提前提醒天数\n下单日期\n合同提醒\n确认样提交日期\n确认样提醒\n大货样提交日期\n大货样提醒\nQC查验日期\nQC 提醒\n入库日期\n入库提醒\n出库日期\n出库提醒\n保存跟单模板\n采购合同生成跟单计划\n采购合同\n56cd6434-f367-4553-8caf-092a96ab097d\n基准日期\n生成跟单计划\n业务来源回写\n采购合同\n56cd6434-f367-4553-8caf-092a96ab097d\n节点\n确认样提交日期\n来源类型\n样品事件\n来源记录\n按编号或名称检索来源记录\n实际日期\n来源摘要\n回写实际日期"
+    },
+    "fields": [
+      [
+        "Close",
+        "",
+        "button",
+        "",
+        false,
+        null
+      ],
+      [
+        "模板名称",
+        "followup-template-name",
+        "text",
+        "标准采购跟单流程",
+        false,
+        false
+      ],
+      [
+        "是",
+        "",
+        "radio",
+        "on",
+        false,
+        false
+      ],
+      [
+        "否",
+        "",
+        "radio",
+        "on",
+        false,
+        false
+      ],
+      [
+        "启用模板",
+        "followup-template-enabled",
+        "checkbox",
+        "on",
+        false,
+        false
+      ],
+      [
+        "下单日期",
+        "",
+        "number",
+        "0",
+        false,
+        false
+      ],
+      [
+        "合同提醒",
+        "",
+        "number",
+        "0",
+        false,
+        false
+      ],
+      [
+        "确认样提交日期",
+        "",
+        "number",
+        "3",
+        false,
+        false
+      ],
+      [
+        "确认样提醒",
+        "",
+        "number",
+        "1",
+        false,
+        false
+      ],
+      [
+        "大货样提交日期",
+        "",
+        "number",
+        "7",
+        false,
+        false
+      ],
+      [
+        "大货样提醒",
+        "",
+        "number",
+        "2",
+        false,
+        false
+      ],
+      [
+        "QC查验日期",
+        "",
+        "number",
+        "14",
+        false,
+        false
+      ],
+      [
+        "QC 提醒",
+        "",
+        "number",
+        "2",
+        false,
+        false
+      ],
+      [
+        "入库日期",
+        "",
+        "number",
+        "20",
+        false,
+        false
+      ],
+      [
+        "入库提醒",
+        "",
+        "number",
+        "3",
+        false,
+        false
+      ],
+      [
+        "出库日期",
+        "",
+        "number",
+        "25",
+        false,
+        false
+      ],
+      [
+        "出库提醒",
+        "",
+        "number",
+        "3",
+        false,
+        false
+      ],
+      [
+        "保存跟单模板",
+        "",
+        "submit",
+        "",
+        false,
+        null
+      ],
+      [
+        "采购合同",
+        "followup-contract-id",
+        "search",
+        "",
+        false,
+        false
+      ],
+      [
+        "基准日期",
+        "followup-base-date",
+        "date",
+        "2026-11-12",
+        false,
+        false
+      ],
+      [
+        "生成跟单计划",
+        "",
+        "submit",
+        "",
+        false,
+        null
+      ],
+      [
+        "采购合同",
+        "followup-source-contract-id",
+        "search",
+        "",
+        false,
+        false
+      ],
+      [
+        "节点",
+        "_r_v_",
+        "search",
+        "",
+        false,
+        true
+      ],
+      [
+        "来源类型",
+        "_r_11_",
+        "search",
+        "",
+        false,
+        true
+      ],
+      [
+        "来源记录",
+        "followup-source-id",
+        "search",
+        "",
+        false,
+        false
+      ],
+      [
+        "实际日期",
+        "followup-actual-date",
+        "date",
+        "2026-11-15",
+        false,
+        false
+      ],
+      [
+        "来源摘要",
+        "followup-source-summary",
+        "text",
+        "",
+        false,
+        false
+      ],
+      [
+        "回写实际日期",
+        "",
+        "submit",
+        "",
+        false,
+        null
+      ]
+    ],
+    "top": "screenshots/purchase-followup-draft-1440.png",
+    "bottom": "screenshots/purchase-followup-actions-1440.png",
+    "result": "实测",
+    "done": true
+  },
+  {
+    "route": "/warehouse/stocktakes",
+    "id": "入口",
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-Ck1qdGfq.js",
+    "time": "2026-12-17T09:18:04.877Z",
+    "base": {
+      "route": "/warehouse/stocktakes",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n库存盘点\n72\n盘点单列表\n新建盘点单\n\n按仓库与库位盘点，账面数为创建时快照，审批后按差异调整库存。\n\n全部状态\n查 询\n盘点单号\t仓库\t盘点日期\t明细数\t差异\t状态\t盘点人\t审批人\t\n\n盘点单号\n\t\n仓库\n\t\n盘点日期\n\t\n明细数\n\t\n差异\n\t\n状态\n\t\n盘点人\n\t\n审批人\n\t\n \n\nST-Z5VPWB\tQA261112 测试仓库 / QA261112-A01\t2026-11-12\t1\t-21\t已审批\tQA261112 测试经办\t演示业务主管\t\n查看\n共 1 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "新建盘点单",
+          false
+        ],
+        [
+          "查 询",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "盘点单号",
+            "仓库",
+            "盘点日期",
+            "明细数",
+            "差异",
+            "状态",
+            "盘点人",
+            "审批人",
+            ""
+          ],
+          "rows": [
+            "ST-Z5VPWB QA261112 测试仓库 / QA261112-A01 2026-11-12 1 -21 已审批 QA261112 测试经办 演示业务主管 查看"
+          ],
+          "pager": "共 1 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "baseShot": "screenshots/warehouse-stocktakes-list-1440.png",
+    "open": {
+      "route": "/warehouse/stocktakes",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n库存盘点\n72\n盘点单列表\n新建盘点单\n\n按仓库与库位盘点，账面数为创建时快照，审批后按差异调整库存。\n\n全部状态\n查 询\n盘点单号\t仓库\t盘点日期\t明细数\t差异\t状态\t盘点人\t审批人\t\n\n盘点单号\n\t\n仓库\n\t\n盘点日期\n\t\n明细数\n\t\n差异\n\t\n状态\n\t\n盘点人\n\t\n审批人\n\t\n \n\nST-Z5VPWB\tQA261112 测试仓库 / QA261112-A01\t2026-11-12\t1\t-21\t已审批\tQA261112 测试经办\t演示业务主管\t\n查看\n共 1 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "新建盘点单",
+          false
+        ],
+        [
+          "查 询",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "盘点单号",
+            "仓库",
+            "盘点日期",
+            "明细数",
+            "差异",
+            "状态",
+            "盘点人",
+            "审批人",
+            ""
+          ],
+          "rows": [
+            "ST-Z5VPWB QA261112 测试仓库 / QA261112-A01 2026-11-12 1 -21 已审批 QA261112 测试经办 演示业务主管 查看"
+          ],
+          "pager": "共 1 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ],
+      "dialog": "新建盘点单\n仓库\n输入关键词搜索\n库位\n输入关键词搜索\n手动填写新库位\n盘点日期\n盘点人\n备注\n盘点明细\n添加明细\n取 消\n创 建"
+    },
+    "fields": [
+      [
+        "Close",
+        "",
+        "button",
+        "",
+        false,
+        null
+      ],
+      [
+        "仓库",
+        "stocktake-warehouse",
+        "search",
+        "",
+        false,
+        false
+      ],
+      [
+        "库位",
+        "stocktake-location",
+        "search",
+        "",
+        true,
+        false
+      ],
+      [
+        "手动填写新库位",
+        "",
+        "checkbox",
+        "on",
+        false,
+        false
+      ],
+      [
+        "盘点日期",
+        "stocktake-count-date",
+        "date",
+        "2026-12-17",
+        false,
+        false
+      ],
+      [
+        "盘点人",
+        "stocktake-operator",
+        "text",
+        "",
+        false,
+        false
+      ],
+      [
+        "备注",
+        "",
+        "text",
+        "",
+        false,
+        false
+      ],
+      [
+        "商品",
+        "stocktake-line-2-product",
+        "text",
+        "",
+        false,
+        false
+      ],
+      [
+        "商品编码",
+        "",
+        "text",
+        "",
+        false,
+        false
+      ],
+      [
+        "单位",
+        "stocktake-line-2-unit",
+        "text",
+        "pcs",
+        false,
+        false
+      ],
+      [
+        "实盘数",
+        "stocktake-line-2-quantity",
+        "text",
+        "",
+        false,
+        false
+      ],
+      [
+        "删除",
+        "",
+        "button",
+        "",
+        true,
+        null
+      ],
+      [
+        "添加明细",
+        "",
+        "button",
+        "",
+        false,
+        null
+      ],
+      [
+        "取 消",
+        "",
+        "button",
+        "",
+        false,
+        null
+      ],
+      [
+        "创 建",
+        "",
+        "button",
+        "",
+        false,
+        null
+      ]
+    ],
+    "top": "screenshots/warehouse-stocktakes-draft-1440.png",
+    "bottom": "screenshots/warehouse-stocktakes-actions-1440.png",
+    "result": "实测",
+    "done": true
+  }
+]

@@ -1,0 +1,4262 @@
+[
+  {
+    "token": "UIQA526-M-01",
+    "name": "UIQA526 未启用测试项目 1",
+    "route": "/finance/misc",
+    "build": "index-Ck1qdGfq.js",
+    "time": "2026-12-17T09:21:40.004Z",
+    "view": [
+      1440,
+      900
+    ],
+    "before": 1,
+    "draft": {
+      "text": "新增杂费项目\n项目编码\n项目名称\n分类\n办公费用\n默认分摊方式\n手工分摊\n启用项目\n备注\n取消\n保存项目",
+      "fields": [
+        "UIQA526-M-01",
+        "UIQA526 未启用测试项目 1",
+        "",
+        "",
+        false,
+        "UIQA526 测试档案，不启用、不分摊、不关联业务单"
+      ],
+      "busy": false,
+      "message": []
+    },
+    "filled": "screenshots/UIQA526-M-01-disabled-1440.png",
+    "failure": {
+      "text": "新增杂费项目\n项目编码\n项目名称\n分类\n办公费用\n默认分摊方式\n手工分摊\n启用项目\n备注\n取消\n保存项目",
+      "fields": [
+        "UIQA526-M-01",
+        "UIQA526 未启用测试项目 1",
+        "",
+        "",
+        false,
+        "UIQA526 测试档案，不启用、不分摊、不关联业务单"
+      ],
+      "busy": false,
+      "message": [
+        "网络连接异常，请检查网络后重试"
+      ]
+    },
+    "failShot": "screenshots/UIQA526-M-01-failed-1440.png",
+    "submitting": {
+      "text": "新增杂费项目\n项目编码\n项目名称\n分类\n办公费用\n默认分摊方式\n手工分摊\n启用项目\n备注\n取消\n保存项目",
+      "fields": [
+        "UIQA526-M-01",
+        "UIQA526 未启用测试项目 1",
+        "",
+        "",
+        false,
+        "UIQA526 测试档案，不启用、不分摊、不关联业务单"
+      ],
+      "busy": true,
+      "message": []
+    },
+    "busyShot": "screenshots/UIQA526-M-01-submitting-1440.png",
+    "reply": {
+      "text": "新增杂费项目项目编码项目名称分类办公费用默认分摊方式手工分摊启用项目备注取消保存项目",
+      "fields": [
+        "UIQA526-M-01",
+        "UIQA526 未启用测试项目 1",
+        "",
+        "",
+        false,
+        "UIQA526 测试档案，不启用、不分摊、不关联业务单"
+      ],
+      "busy": true,
+      "message": [
+        "已配置杂费项目 UIQA526 未启用测试项目 1"
+      ]
+    },
+    "afterSave": {
+      "route": "/finance/misc",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n杂费管理\n72\n已配置杂费项目 UIQA526 未启用测试项目 1\n杂费项目配置\n项目搜索\n项目分类\n全部分类\n启停状态\n全部状态\n查询\n新增杂费\n项目编码\t项目名称\t分类\t默认分摊\t状态\n\n项目编码\n\t\n项目名称\n\t\n分类\n\t\n默认分摊\n\t\n状态\n\nUIQA526-M-01\tUIQA526 未启用测试项目 1\t办公费用\t手工分摊\t停用\nQA261112-MISC01\tQA261112 测试杂费\t其他杂费\t手工分摊\t启用\n共 2 条\n1\n50 条/页\n杂费分摊查询\n分摊搜索\n分类\n全部分类\n出运单号\n业务员姓名\n按姓名或账号检索业务员\n查询\n分摊记录 1 条\nUSD 5.00\n已进入单票利润成本\n分摊单号\t杂费项目\t分类\t出运单\t客户\t业务员\t分摊日\t金额\t方式\n\n分摊单号\n\t\n杂费项目\n\t\n分类\n\t\n出运单\n\t\n客户\n\t\n业务员\n\t\n分摊日\n\t\n金额\n\t\n方式\n\nMFA-SN2JDU\tQA261112 测试杂费\t其他杂费\tSP-DAEPEG\tQA261112 测试客户\t-\t2026-11-12\tUSD 5.00\t手工分摊\n共 1 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "新增杂费",
+          false
+        ],
+        [
+          "UIQA526-M-01",
+          false
+        ],
+        [
+          "QA261112-MISC01",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "项目编码",
+            "项目名称",
+            "分类",
+            "默认分摊",
+            "状态"
+          ],
+          "rows": [
+            "UIQA526-M-01 UIQA526 未启用测试项目 1 办公费用 手工分摊 停用",
+            "QA261112-MISC01 QA261112 测试杂费 其他杂费 手工分摊 启用"
+          ],
+          "pager": "共 2 条\n1\n50 条/页",
+          "sorting": 0
+        },
+        {
+          "heads": [
+            "分摊单号",
+            "杂费项目",
+            "分类",
+            "出运单",
+            "客户",
+            "业务员",
+            "分摊日",
+            "金额",
+            "方式"
+          ],
+          "rows": [
+            "MFA-SN2JDU QA261112 测试杂费 其他杂费 SP-DAEPEG QA261112 测试客户 - 2026-11-12 USD 5.00 手工分摊"
+          ],
+          "pager": "共 1 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ],
+      "dialog": "新增杂费项目项目编码项目名称分类办公费用默认分摊方式手工分摊启用项目备注取消保存项目"
+    },
+    "saved": "screenshots/UIQA526-M-01-saved-1440.png",
+    "after": 2,
+    "row": "UIQA526-M-01 UIQA526 未启用测试项目 1 办公费用 手工分摊 停用",
+    "detail": {
+      "route": "/finance/misc/0805bc20-2a24-4dd9-9a09-68ffbc760c04?returnTo=%2Ffinance%2Fmisc",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n杂费管理\n72\n杂费管理\n单票杂费分摊\n当前项目\nUIQA526 未启用测试项目 1\n分类\n办公费用\n默认方式\n手工分摊\n状态\n停用\n分摊单号\n项目编码\n出运单号\n按出货单号或客户检索\n业务员姓名\n按姓名或账号检索业务员\n分摊日期\n金额\n币种\n分摊方式\n手工分摊\n分摊依据\n备注\n保存分摊",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "杂费管理",
+          false
+        ],
+        [
+          "保存分摊",
+          true
+        ]
+      ],
+      "tables": []
+    },
+    "detailShot": "screenshots/UIQA526-M-01-details-1440.png",
+    "complete": true,
+    "field": "UIQA526-M-01"
+  },
+  {
+    "token": "UIQA526-M-02",
+    "name": "UIQA526 未启用测试项目 2",
+    "route": "/finance/misc",
+    "build": "index-Ck1qdGfq.js",
+    "time": "2026-12-17T10:01:30.407Z",
+    "view": [
+      1440,
+      900
+    ],
+    "before": 2,
+    "draft": {
+      "text": "新增杂费项目\n项目编码\n项目名称\n分类\n办公费用\n默认分摊方式\n手工分摊\n启用项目\n备注\n取消\n保存项目",
+      "fields": [
+        "UIQA526-M-02",
+        "UIQA526 未启用测试项目 2",
+        "",
+        "",
+        false,
+        "UIQA526 测试档案，不启用、不分摊、不关联业务单"
+      ],
+      "busy": false,
+      "message": []
+    },
+    "filled": "screenshots/UIQA526-M-02-disabled-1440.png",
+    "reply": {
+      "text": "新增杂费项目项目编码项目名称分类办公费用默认分摊方式手工分摊启用项目备注取消保存项目",
+      "fields": [
+        "UIQA526-M-02",
+        "UIQA526 未启用测试项目 2",
+        "",
+        "",
+        false,
+        "UIQA526 测试档案，不启用、不分摊、不关联业务单"
+      ],
+      "busy": true,
+      "message": [
+        "已配置杂费项目 UIQA526 未启用测试项目 2"
+      ]
+    },
+    "afterSave": {
+      "route": "/finance/misc",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n杂费管理\n72\n已配置杂费项目 UIQA526 未启用测试项目 2\n杂费项目配置\n项目搜索\n项目分类\n全部分类\n启停状态\n全部状态\n查询\n新增杂费\n项目编码\t项目名称\t分类\t默认分摊\t状态\n\n项目编码\n\t\n项目名称\n\t\n分类\n\t\n默认分摊\n\t\n状态\n\nUIQA526-M-01\tUIQA526 未启用测试项目 1\t办公费用\t手工分摊\t停用\nUIQA526-M-02\tUIQA526 未启用测试项目 2\t办公费用\t手工分摊\t停用\nQA261112-MISC01\tQA261112 测试杂费\t其他杂费\t手工分摊\t启用\n共 3 条\n1\n50 条/页\n杂费分摊查询\n分摊搜索\n分类\n全部分类\n出运单号\n业务员姓名\n按姓名或账号检索业务员\n查询\n分摊记录 1 条\nUSD 5.00\n已进入单票利润成本\n分摊单号\t杂费项目\t分类\t出运单\t客户\t业务员\t分摊日\t金额\t方式\n\n分摊单号\n\t\n杂费项目\n\t\n分类\n\t\n出运单\n\t\n客户\n\t\n业务员\n\t\n分摊日\n\t\n金额\n\t\n方式\n\nMFA-SN2JDU\tQA261112 测试杂费\t其他杂费\tSP-DAEPEG\tQA261112 测试客户\t-\t2026-11-12\tUSD 5.00\t手工分摊\n共 1 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "新增杂费",
+          false
+        ],
+        [
+          "UIQA526-M-01",
+          false
+        ],
+        [
+          "UIQA526-M-02",
+          false
+        ],
+        [
+          "QA261112-MISC01",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "项目编码",
+            "项目名称",
+            "分类",
+            "默认分摊",
+            "状态"
+          ],
+          "rows": [
+            "UIQA526-M-01 UIQA526 未启用测试项目 1 办公费用 手工分摊 停用",
+            "UIQA526-M-02 UIQA526 未启用测试项目 2 办公费用 手工分摊 停用",
+            "QA261112-MISC01 QA261112 测试杂费 其他杂费 手工分摊 启用"
+          ],
+          "pager": "共 3 条\n1\n50 条/页",
+          "sorting": 0
+        },
+        {
+          "heads": [
+            "分摊单号",
+            "杂费项目",
+            "分类",
+            "出运单",
+            "客户",
+            "业务员",
+            "分摊日",
+            "金额",
+            "方式"
+          ],
+          "rows": [
+            "MFA-SN2JDU QA261112 测试杂费 其他杂费 SP-DAEPEG QA261112 测试客户 - 2026-11-12 USD 5.00 手工分摊"
+          ],
+          "pager": "共 1 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ],
+      "dialog": "新增杂费项目项目编码项目名称分类办公费用默认分摊方式手工分摊启用项目备注取消保存项目"
+    },
+    "saved": "screenshots/UIQA526-M-02-saved-1440.png",
+    "after": 3,
+    "row": "UIQA526-M-02 UIQA526 未启用测试项目 2 办公费用 手工分摊 停用",
+    "detail": {
+      "route": "/finance/misc/980f1933-d8d5-4eb4-9018-6995a295536c?returnTo=%2Ffinance%2Fmisc",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n杂费管理\n72\n杂费管理\n单票杂费分摊\n当前项目\nUIQA526 未启用测试项目 2\n分类\n办公费用\n默认方式\n手工分摊\n状态\n停用\n分摊单号\n项目编码\n出运单号\n按出货单号或客户检索\n业务员姓名\n按姓名或账号检索业务员\n分摊日期\n金额\n币种\n分摊方式\n手工分摊\n分摊依据\n备注\n保存分摊",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "杂费管理",
+          false
+        ],
+        [
+          "保存分摊",
+          true
+        ]
+      ],
+      "tables": []
+    },
+    "detailShot": "screenshots/UIQA526-M-02-details-1440.png",
+    "field": "UIQA526-M-02",
+    "complete": true
+  },
+  {
+    "token": "UIQA526-M-03",
+    "name": "UIQA526 未启用测试项目 3",
+    "route": "/finance/misc",
+    "build": "index-Ck1qdGfq.js",
+    "time": "2026-12-17T10:01:36.214Z",
+    "view": [
+      1440,
+      900
+    ],
+    "before": 3,
+    "draft": {
+      "text": "新增杂费项目\n项目编码\n项目名称\n分类\n办公费用\n默认分摊方式\n手工分摊\n启用项目\n备注\n取消\n保存项目",
+      "fields": [
+        "UIQA526-M-03",
+        "UIQA526 未启用测试项目 3",
+        "",
+        "",
+        false,
+        "UIQA526 测试档案，不启用、不分摊、不关联业务单"
+      ],
+      "busy": false,
+      "message": []
+    },
+    "filled": "screenshots/UIQA526-M-03-disabled-1440.png",
+    "reply": {
+      "text": "新增杂费项目项目编码项目名称分类办公费用默认分摊方式手工分摊启用项目备注取消保存项目",
+      "fields": [
+        "UIQA526-M-03",
+        "UIQA526 未启用测试项目 3",
+        "",
+        "",
+        false,
+        "UIQA526 测试档案，不启用、不分摊、不关联业务单"
+      ],
+      "busy": true,
+      "message": [
+        "已配置杂费项目 UIQA526 未启用测试项目 3"
+      ]
+    },
+    "afterSave": {
+      "route": "/finance/misc",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n杂费管理\n72\n已配置杂费项目 UIQA526 未启用测试项目 3\n杂费项目配置\n项目搜索\n项目分类\n全部分类\n启停状态\n全部状态\n查询\n新增杂费\n项目编码\t项目名称\t分类\t默认分摊\t状态\n\n项目编码\n\t\n项目名称\n\t\n分类\n\t\n默认分摊\n\t\n状态\n\nUIQA526-M-01\tUIQA526 未启用测试项目 1\t办公费用\t手工分摊\t停用\nUIQA526-M-02\tUIQA526 未启用测试项目 2\t办公费用\t手工分摊\t停用\nUIQA526-M-03\tUIQA526 未启用测试项目 3\t办公费用\t手工分摊\t停用\nQA261112-MISC01\tQA261112 测试杂费\t其他杂费\t手工分摊\t启用\n共 4 条\n1\n50 条/页\n杂费分摊查询\n分摊搜索\n分类\n全部分类\n出运单号\n业务员姓名\n按姓名或账号检索业务员\n查询\n分摊记录 1 条\nUSD 5.00\n已进入单票利润成本\n分摊单号\t杂费项目\t分类\t出运单\t客户\t业务员\t分摊日\t金额\t方式\n\n分摊单号\n\t\n杂费项目\n\t\n分类\n\t\n出运单\n\t\n客户\n\t\n业务员\n\t\n分摊日\n\t\n金额\n\t\n方式\n\nMFA-SN2JDU\tQA261112 测试杂费\t其他杂费\tSP-DAEPEG\tQA261112 测试客户\t-\t2026-11-12\tUSD 5.00\t手工分摊\n共 1 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "新增杂费",
+          false
+        ],
+        [
+          "UIQA526-M-01",
+          false
+        ],
+        [
+          "UIQA526-M-02",
+          false
+        ],
+        [
+          "UIQA526-M-03",
+          false
+        ],
+        [
+          "QA261112-MISC01",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "项目编码",
+            "项目名称",
+            "分类",
+            "默认分摊",
+            "状态"
+          ],
+          "rows": [
+            "UIQA526-M-01 UIQA526 未启用测试项目 1 办公费用 手工分摊 停用",
+            "UIQA526-M-02 UIQA526 未启用测试项目 2 办公费用 手工分摊 停用",
+            "UIQA526-M-03 UIQA526 未启用测试项目 3 办公费用 手工分摊 停用",
+            "QA261112-MISC01 QA261112 测试杂费 其他杂费 手工分摊 启用"
+          ],
+          "pager": "共 4 条\n1\n50 条/页",
+          "sorting": 0
+        },
+        {
+          "heads": [
+            "分摊单号",
+            "杂费项目",
+            "分类",
+            "出运单",
+            "客户",
+            "业务员",
+            "分摊日",
+            "金额",
+            "方式"
+          ],
+          "rows": [
+            "MFA-SN2JDU QA261112 测试杂费 其他杂费 SP-DAEPEG QA261112 测试客户 - 2026-11-12 USD 5.00 手工分摊"
+          ],
+          "pager": "共 1 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ],
+      "dialog": "新增杂费项目项目编码项目名称分类办公费用默认分摊方式手工分摊启用项目备注取消保存项目"
+    },
+    "saved": "screenshots/UIQA526-M-03-saved-1440.png",
+    "after": 4,
+    "row": "UIQA526-M-03 UIQA526 未启用测试项目 3 办公费用 手工分摊 停用",
+    "detail": {
+      "route": "/finance/misc/6306e63d-fc15-4a65-afd7-2c18c1c5dbd2?returnTo=%2Ffinance%2Fmisc",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n杂费管理\n72\n杂费管理\n单票杂费分摊\n当前项目\nUIQA526 未启用测试项目 3\n分类\n办公费用\n默认方式\n手工分摊\n状态\n停用\n分摊单号\n项目编码\n出运单号\n按出货单号或客户检索\n业务员姓名\n按姓名或账号检索业务员\n分摊日期\n金额\n币种\n分摊方式\n手工分摊\n分摊依据\n备注\n保存分摊",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "杂费管理",
+          false
+        ],
+        [
+          "保存分摊",
+          true
+        ]
+      ],
+      "tables": []
+    },
+    "detailShot": "screenshots/UIQA526-M-03-details-1440.png",
+    "field": "UIQA526-M-03",
+    "complete": true
+  },
+  {
+    "token": "UIQA526-M-04",
+    "name": "UIQA526 未启用测试项目 4",
+    "route": "/finance/misc",
+    "build": "index-Ck1qdGfq.js",
+    "time": "2026-12-17T10:01:41.842Z",
+    "view": [
+      1440,
+      900
+    ],
+    "before": 4,
+    "draft": {
+      "text": "新增杂费项目\n项目编码\n项目名称\n分类\n办公费用\n默认分摊方式\n手工分摊\n启用项目\n备注\n取消\n保存项目",
+      "fields": [
+        "UIQA526-M-04",
+        "UIQA526 未启用测试项目 4",
+        "",
+        "",
+        false,
+        "UIQA526 测试档案，不启用、不分摊、不关联业务单"
+      ],
+      "busy": false,
+      "message": []
+    },
+    "filled": "screenshots/UIQA526-M-04-disabled-1440.png",
+    "reply": {
+      "text": "新增杂费项目项目编码项目名称分类办公费用默认分摊方式手工分摊启用项目备注取消保存项目",
+      "fields": [
+        "UIQA526-M-04",
+        "UIQA526 未启用测试项目 4",
+        "",
+        "",
+        false,
+        "UIQA526 测试档案，不启用、不分摊、不关联业务单"
+      ],
+      "busy": true,
+      "message": [
+        "已配置杂费项目 UIQA526 未启用测试项目 4"
+      ]
+    },
+    "afterSave": {
+      "route": "/finance/misc",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n杂费管理\n72\n已配置杂费项目 UIQA526 未启用测试项目 4\n杂费项目配置\n项目搜索\n项目分类\n全部分类\n启停状态\n全部状态\n查询\n新增杂费\n项目编码\t项目名称\t分类\t默认分摊\t状态\n\n项目编码\n\t\n项目名称\n\t\n分类\n\t\n默认分摊\n\t\n状态\n\nUIQA526-M-01\tUIQA526 未启用测试项目 1\t办公费用\t手工分摊\t停用\nUIQA526-M-02\tUIQA526 未启用测试项目 2\t办公费用\t手工分摊\t停用\nUIQA526-M-03\tUIQA526 未启用测试项目 3\t办公费用\t手工分摊\t停用\nUIQA526-M-04\tUIQA526 未启用测试项目 4\t办公费用\t手工分摊\t停用\nQA261112-MISC01\tQA261112 测试杂费\t其他杂费\t手工分摊\t启用\n共 5 条\n1\n50 条/页\n杂费分摊查询\n分摊搜索\n分类\n全部分类\n出运单号\n业务员姓名\n按姓名或账号检索业务员\n查询\n分摊记录 1 条\nUSD 5.00\n已进入单票利润成本\n分摊单号\t杂费项目\t分类\t出运单\t客户\t业务员\t分摊日\t金额\t方式\n\n分摊单号\n\t\n杂费项目\n\t\n分类\n\t\n出运单\n\t\n客户\n\t\n业务员\n\t\n分摊日\n\t\n金额\n\t\n方式\n\nMFA-SN2JDU\tQA261112 测试杂费\t其他杂费\tSP-DAEPEG\tQA261112 测试客户\t-\t2026-11-12\tUSD 5.00\t手工分摊\n共 1 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "新增杂费",
+          false
+        ],
+        [
+          "UIQA526-M-01",
+          false
+        ],
+        [
+          "UIQA526-M-02",
+          false
+        ],
+        [
+          "UIQA526-M-03",
+          false
+        ],
+        [
+          "UIQA526-M-04",
+          false
+        ],
+        [
+          "QA261112-MISC01",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "项目编码",
+            "项目名称",
+            "分类",
+            "默认分摊",
+            "状态"
+          ],
+          "rows": [
+            "UIQA526-M-01 UIQA526 未启用测试项目 1 办公费用 手工分摊 停用",
+            "UIQA526-M-02 UIQA526 未启用测试项目 2 办公费用 手工分摊 停用",
+            "UIQA526-M-03 UIQA526 未启用测试项目 3 办公费用 手工分摊 停用",
+            "UIQA526-M-04 UIQA526 未启用测试项目 4 办公费用 手工分摊 停用",
+            "QA261112-MISC01 QA261112 测试杂费 其他杂费 手工分摊 启用"
+          ],
+          "pager": "共 5 条\n1\n50 条/页",
+          "sorting": 0
+        },
+        {
+          "heads": [
+            "分摊单号",
+            "杂费项目",
+            "分类",
+            "出运单",
+            "客户",
+            "业务员",
+            "分摊日",
+            "金额",
+            "方式"
+          ],
+          "rows": [
+            "MFA-SN2JDU QA261112 测试杂费 其他杂费 SP-DAEPEG QA261112 测试客户 - 2026-11-12 USD 5.00 手工分摊"
+          ],
+          "pager": "共 1 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ],
+      "dialog": "新增杂费项目项目编码项目名称分类办公费用默认分摊方式手工分摊启用项目备注取消保存项目"
+    },
+    "saved": "screenshots/UIQA526-M-04-saved-1440.png",
+    "after": 5,
+    "row": "UIQA526-M-04 UIQA526 未启用测试项目 4 办公费用 手工分摊 停用",
+    "detail": {
+      "route": "/finance/misc/f37c53f4-2501-42b4-9e90-89462ec7fe68?returnTo=%2Ffinance%2Fmisc",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n杂费管理\n72\n杂费管理\n单票杂费分摊\n当前项目\nUIQA526 未启用测试项目 4\n分类\n办公费用\n默认方式\n手工分摊\n状态\n停用\n分摊单号\n项目编码\n出运单号\n按出货单号或客户检索\n业务员姓名\n按姓名或账号检索业务员\n分摊日期\n金额\n币种\n分摊方式\n手工分摊\n分摊依据\n备注\n保存分摊",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "杂费管理",
+          false
+        ],
+        [
+          "保存分摊",
+          true
+        ]
+      ],
+      "tables": []
+    },
+    "detailShot": "screenshots/UIQA526-M-04-details-1440.png",
+    "field": "UIQA526-M-04",
+    "complete": true
+  },
+  {
+    "token": "UIQA526-M-05",
+    "name": "UIQA526 未启用测试项目 5",
+    "route": "/finance/misc",
+    "build": "index-Ck1qdGfq.js",
+    "time": "2026-12-17T10:01:47.850Z",
+    "view": [
+      1440,
+      900
+    ],
+    "before": 5,
+    "draft": {
+      "text": "新增杂费项目\n项目编码\n项目名称\n分类\n办公费用\n默认分摊方式\n手工分摊\n启用项目\n备注\n取消\n保存项目",
+      "fields": [
+        "UIQA526-M-05",
+        "UIQA526 未启用测试项目 5",
+        "",
+        "",
+        false,
+        "UIQA526 测试档案，不启用、不分摊、不关联业务单"
+      ],
+      "busy": false,
+      "message": []
+    },
+    "filled": "screenshots/UIQA526-M-05-disabled-1440.png",
+    "reply": {
+      "text": "新增杂费项目项目编码项目名称分类办公费用默认分摊方式手工分摊启用项目备注取消保存项目",
+      "fields": [
+        "UIQA526-M-05",
+        "UIQA526 未启用测试项目 5",
+        "",
+        "",
+        false,
+        "UIQA526 测试档案，不启用、不分摊、不关联业务单"
+      ],
+      "busy": true,
+      "message": [
+        "已配置杂费项目 UIQA526 未启用测试项目 5"
+      ]
+    },
+    "afterSave": {
+      "route": "/finance/misc",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n杂费管理\n72\n已配置杂费项目 UIQA526 未启用测试项目 5\n杂费项目配置\n项目搜索\n项目分类\n全部分类\n启停状态\n全部状态\n查询\n新增杂费\n项目编码\t项目名称\t分类\t默认分摊\t状态\n\n项目编码\n\t\n项目名称\n\t\n分类\n\t\n默认分摊\n\t\n状态\n\nUIQA526-M-01\tUIQA526 未启用测试项目 1\t办公费用\t手工分摊\t停用\nUIQA526-M-02\tUIQA526 未启用测试项目 2\t办公费用\t手工分摊\t停用\nUIQA526-M-03\tUIQA526 未启用测试项目 3\t办公费用\t手工分摊\t停用\nUIQA526-M-04\tUIQA526 未启用测试项目 4\t办公费用\t手工分摊\t停用\nUIQA526-M-05\tUIQA526 未启用测试项目 5\t办公费用\t手工分摊\t停用\nQA261112-MISC01\tQA261112 测试杂费\t其他杂费\t手工分摊\t启用\n共 6 条\n1\n50 条/页\n杂费分摊查询\n分摊搜索\n分类\n全部分类\n出运单号\n业务员姓名\n按姓名或账号检索业务员\n查询\n分摊记录 1 条\nUSD 5.00\n已进入单票利润成本\n分摊单号\t杂费项目\t分类\t出运单\t客户\t业务员\t分摊日\t金额\t方式\n\n分摊单号\n\t\n杂费项目\n\t\n分类\n\t\n出运单\n\t\n客户\n\t\n业务员\n\t\n分摊日\n\t\n金额\n\t\n方式\n\nMFA-SN2JDU\tQA261112 测试杂费\t其他杂费\tSP-DAEPEG\tQA261112 测试客户\t-\t2026-11-12\tUSD 5.00\t手工分摊\n共 1 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "新增杂费",
+          false
+        ],
+        [
+          "UIQA526-M-01",
+          false
+        ],
+        [
+          "UIQA526-M-02",
+          false
+        ],
+        [
+          "UIQA526-M-03",
+          false
+        ],
+        [
+          "UIQA526-M-04",
+          false
+        ],
+        [
+          "UIQA526-M-05",
+          false
+        ],
+        [
+          "QA261112-MISC01",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "项目编码",
+            "项目名称",
+            "分类",
+            "默认分摊",
+            "状态"
+          ],
+          "rows": [
+            "UIQA526-M-01 UIQA526 未启用测试项目 1 办公费用 手工分摊 停用",
+            "UIQA526-M-02 UIQA526 未启用测试项目 2 办公费用 手工分摊 停用",
+            "UIQA526-M-03 UIQA526 未启用测试项目 3 办公费用 手工分摊 停用",
+            "UIQA526-M-04 UIQA526 未启用测试项目 4 办公费用 手工分摊 停用",
+            "UIQA526-M-05 UIQA526 未启用测试项目 5 办公费用 手工分摊 停用",
+            "QA261112-MISC01 QA261112 测试杂费 其他杂费 手工分摊 启用"
+          ],
+          "pager": "共 6 条\n1\n50 条/页",
+          "sorting": 0
+        },
+        {
+          "heads": [
+            "分摊单号",
+            "杂费项目",
+            "分类",
+            "出运单",
+            "客户",
+            "业务员",
+            "分摊日",
+            "金额",
+            "方式"
+          ],
+          "rows": [
+            "MFA-SN2JDU QA261112 测试杂费 其他杂费 SP-DAEPEG QA261112 测试客户 - 2026-11-12 USD 5.00 手工分摊"
+          ],
+          "pager": "共 1 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ],
+      "dialog": "新增杂费项目项目编码项目名称分类办公费用默认分摊方式手工分摊启用项目备注取消保存项目"
+    },
+    "saved": "screenshots/UIQA526-M-05-saved-1440.png",
+    "after": 6,
+    "row": "UIQA526-M-05 UIQA526 未启用测试项目 5 办公费用 手工分摊 停用",
+    "detail": {
+      "route": "/finance/misc/6e314af1-df74-4145-a314-c061bbb86a4d?returnTo=%2Ffinance%2Fmisc",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n杂费管理\n72\n杂费管理\n单票杂费分摊\n当前项目\nUIQA526 未启用测试项目 5\n分类\n办公费用\n默认方式\n手工分摊\n状态\n停用\n分摊单号\n项目编码\n出运单号\n按出货单号或客户检索\n业务员姓名\n按姓名或账号检索业务员\n分摊日期\n金额\n币种\n分摊方式\n手工分摊\n分摊依据\n备注\n保存分摊",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "杂费管理",
+          false
+        ],
+        [
+          "保存分摊",
+          true
+        ]
+      ],
+      "tables": []
+    },
+    "detailShot": "screenshots/UIQA526-M-05-details-1440.png",
+    "field": "UIQA526-M-05",
+    "complete": true
+  },
+  {
+    "token": "UIQA526-M-06",
+    "name": "UIQA526 未启用测试项目 6",
+    "route": "/finance/misc",
+    "build": "index-Ck1qdGfq.js",
+    "time": "2026-12-17T10:01:53.091Z",
+    "view": [
+      1440,
+      900
+    ],
+    "before": 6,
+    "draft": {
+      "text": "新增杂费项目\n项目编码\n项目名称\n分类\n办公费用\n默认分摊方式\n手工分摊\n启用项目\n备注\n取消\n保存项目",
+      "fields": [
+        "UIQA526-M-06",
+        "UIQA526 未启用测试项目 6",
+        "",
+        "",
+        false,
+        "UIQA526 测试档案，不启用、不分摊、不关联业务单"
+      ],
+      "busy": false,
+      "message": []
+    },
+    "filled": "screenshots/UIQA526-M-06-disabled-1440.png",
+    "reply": {
+      "text": "新增杂费项目项目编码项目名称分类办公费用默认分摊方式手工分摊启用项目备注取消保存项目",
+      "fields": [
+        "UIQA526-M-06",
+        "UIQA526 未启用测试项目 6",
+        "",
+        "",
+        false,
+        "UIQA526 测试档案，不启用、不分摊、不关联业务单"
+      ],
+      "busy": true,
+      "message": [
+        "已配置杂费项目 UIQA526 未启用测试项目 6"
+      ]
+    },
+    "afterSave": {
+      "route": "/finance/misc",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n杂费管理\n72\n已配置杂费项目 UIQA526 未启用测试项目 6\n杂费项目配置\n项目搜索\n项目分类\n全部分类\n启停状态\n全部状态\n查询\n新增杂费\n项目编码\t项目名称\t分类\t默认分摊\t状态\n\n项目编码\n\t\n项目名称\n\t\n分类\n\t\n默认分摊\n\t\n状态\n\nUIQA526-M-01\tUIQA526 未启用测试项目 1\t办公费用\t手工分摊\t停用\nUIQA526-M-02\tUIQA526 未启用测试项目 2\t办公费用\t手工分摊\t停用\nUIQA526-M-03\tUIQA526 未启用测试项目 3\t办公费用\t手工分摊\t停用\nUIQA526-M-04\tUIQA526 未启用测试项目 4\t办公费用\t手工分摊\t停用\nUIQA526-M-05\tUIQA526 未启用测试项目 5\t办公费用\t手工分摊\t停用\nUIQA526-M-06\tUIQA526 未启用测试项目 6\t办公费用\t手工分摊\t停用\nQA261112-MISC01\tQA261112 测试杂费\t其他杂费\t手工分摊\t启用\n共 7 条\n1\n50 条/页\n杂费分摊查询\n分摊搜索\n分类\n全部分类\n出运单号\n业务员姓名\n按姓名或账号检索业务员\n查询\n分摊记录 1 条\nUSD 5.00\n已进入单票利润成本\n分摊单号\t杂费项目\t分类\t出运单\t客户\t业务员\t分摊日\t金额\t方式\n\n分摊单号\n\t\n杂费项目\n\t\n分类\n\t\n出运单\n\t\n客户\n\t\n业务员\n\t\n分摊日\n\t\n金额\n\t\n方式\n\nMFA-SN2JDU\tQA261112 测试杂费\t其他杂费\tSP-DAEPEG\tQA261112 测试客户\t-\t2026-11-12\tUSD 5.00\t手工分摊\n共 1 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "新增杂费",
+          false
+        ],
+        [
+          "UIQA526-M-01",
+          false
+        ],
+        [
+          "UIQA526-M-02",
+          false
+        ],
+        [
+          "UIQA526-M-03",
+          false
+        ],
+        [
+          "UIQA526-M-04",
+          false
+        ],
+        [
+          "UIQA526-M-05",
+          false
+        ],
+        [
+          "UIQA526-M-06",
+          false
+        ],
+        [
+          "QA261112-MISC01",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "项目编码",
+            "项目名称",
+            "分类",
+            "默认分摊",
+            "状态"
+          ],
+          "rows": [
+            "UIQA526-M-01 UIQA526 未启用测试项目 1 办公费用 手工分摊 停用",
+            "UIQA526-M-02 UIQA526 未启用测试项目 2 办公费用 手工分摊 停用",
+            "UIQA526-M-03 UIQA526 未启用测试项目 3 办公费用 手工分摊 停用",
+            "UIQA526-M-04 UIQA526 未启用测试项目 4 办公费用 手工分摊 停用",
+            "UIQA526-M-05 UIQA526 未启用测试项目 5 办公费用 手工分摊 停用",
+            "UIQA526-M-06 UIQA526 未启用测试项目 6 办公费用 手工分摊 停用",
+            "QA261112-MISC01 QA261112 测试杂费 其他杂费 手工分摊 启用"
+          ],
+          "pager": "共 7 条\n1\n50 条/页",
+          "sorting": 0
+        },
+        {
+          "heads": [
+            "分摊单号",
+            "杂费项目",
+            "分类",
+            "出运单",
+            "客户",
+            "业务员",
+            "分摊日",
+            "金额",
+            "方式"
+          ],
+          "rows": [
+            "MFA-SN2JDU QA261112 测试杂费 其他杂费 SP-DAEPEG QA261112 测试客户 - 2026-11-12 USD 5.00 手工分摊"
+          ],
+          "pager": "共 1 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ],
+      "dialog": "新增杂费项目项目编码项目名称分类办公费用默认分摊方式手工分摊启用项目备注取消保存项目"
+    },
+    "saved": "screenshots/UIQA526-M-06-saved-1440.png",
+    "after": 7,
+    "row": "UIQA526-M-06 UIQA526 未启用测试项目 6 办公费用 手工分摊 停用",
+    "detail": {
+      "route": "/finance/misc/d3ddd285-f725-4ef8-9480-dc938e03dd22?returnTo=%2Ffinance%2Fmisc",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n杂费管理\n72\n杂费管理\n单票杂费分摊\n当前项目\nUIQA526 未启用测试项目 6\n分类\n办公费用\n默认方式\n手工分摊\n状态\n停用\n分摊单号\n项目编码\n出运单号\n按出货单号或客户检索\n业务员姓名\n按姓名或账号检索业务员\n分摊日期\n金额\n币种\n分摊方式\n手工分摊\n分摊依据\n备注\n保存分摊",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "杂费管理",
+          false
+        ],
+        [
+          "保存分摊",
+          true
+        ]
+      ],
+      "tables": []
+    },
+    "detailShot": "screenshots/UIQA526-M-06-details-1440.png",
+    "field": "UIQA526-M-06",
+    "complete": true
+  },
+  {
+    "token": "UIQA526-M-07",
+    "name": "UIQA526 未启用测试项目 7",
+    "route": "/finance/misc",
+    "build": "index-Ck1qdGfq.js",
+    "time": "2026-12-17T10:01:58.701Z",
+    "view": [
+      1440,
+      900
+    ],
+    "before": 7,
+    "draft": {
+      "text": "新增杂费项目\n项目编码\n项目名称\n分类\n办公费用\n默认分摊方式\n手工分摊\n启用项目\n备注\n取消\n保存项目",
+      "fields": [
+        "UIQA526-M-07",
+        "UIQA526 未启用测试项目 7",
+        "",
+        "",
+        false,
+        "UIQA526 测试档案，不启用、不分摊、不关联业务单"
+      ],
+      "busy": false,
+      "message": []
+    },
+    "filled": "screenshots/UIQA526-M-07-disabled-1440.png",
+    "reply": {
+      "text": "新增杂费项目项目编码项目名称分类办公费用默认分摊方式手工分摊启用项目备注取消保存项目",
+      "fields": [
+        "UIQA526-M-07",
+        "UIQA526 未启用测试项目 7",
+        "",
+        "",
+        false,
+        "UIQA526 测试档案，不启用、不分摊、不关联业务单"
+      ],
+      "busy": true,
+      "message": [
+        "已配置杂费项目 UIQA526 未启用测试项目 7"
+      ]
+    },
+    "afterSave": {
+      "route": "/finance/misc",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n杂费管理\n72\n已配置杂费项目 UIQA526 未启用测试项目 7\n杂费项目配置\n项目搜索\n项目分类\n全部分类\n启停状态\n全部状态\n查询\n新增杂费\n项目编码\t项目名称\t分类\t默认分摊\t状态\n\n项目编码\n\t\n项目名称\n\t\n分类\n\t\n默认分摊\n\t\n状态\n\nUIQA526-M-01\tUIQA526 未启用测试项目 1\t办公费用\t手工分摊\t停用\nUIQA526-M-02\tUIQA526 未启用测试项目 2\t办公费用\t手工分摊\t停用\nUIQA526-M-03\tUIQA526 未启用测试项目 3\t办公费用\t手工分摊\t停用\nUIQA526-M-04\tUIQA526 未启用测试项目 4\t办公费用\t手工分摊\t停用\nUIQA526-M-05\tUIQA526 未启用测试项目 5\t办公费用\t手工分摊\t停用\nUIQA526-M-06\tUIQA526 未启用测试项目 6\t办公费用\t手工分摊\t停用\nUIQA526-M-07\tUIQA526 未启用测试项目 7\t办公费用\t手工分摊\t停用\nQA261112-MISC01\tQA261112 测试杂费\t其他杂费\t手工分摊\t启用\n共 8 条\n1\n50 条/页\n杂费分摊查询\n分摊搜索\n分类\n全部分类\n出运单号\n业务员姓名\n按姓名或账号检索业务员\n查询\n分摊记录 1 条\nUSD 5.00\n已进入单票利润成本\n分摊单号\t杂费项目\t分类\t出运单\t客户\t业务员\t分摊日\t金额\t方式\n\n分摊单号\n\t\n杂费项目\n\t\n分类\n\t\n出运单\n\t\n客户\n\t\n业务员\n\t\n分摊日\n\t\n金额\n\t\n方式\n\nMFA-SN2JDU\tQA261112 测试杂费\t其他杂费\tSP-DAEPEG\tQA261112 测试客户\t-\t2026-11-12\tUSD 5.00\t手工分摊\n共 1 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "新增杂费",
+          false
+        ],
+        [
+          "UIQA526-M-01",
+          false
+        ],
+        [
+          "UIQA526-M-02",
+          false
+        ],
+        [
+          "UIQA526-M-03",
+          false
+        ],
+        [
+          "UIQA526-M-04",
+          false
+        ],
+        [
+          "UIQA526-M-05",
+          false
+        ],
+        [
+          "UIQA526-M-06",
+          false
+        ],
+        [
+          "UIQA526-M-07",
+          false
+        ],
+        [
+          "QA261112-MISC01",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "项目编码",
+            "项目名称",
+            "分类",
+            "默认分摊",
+            "状态"
+          ],
+          "rows": [
+            "UIQA526-M-01 UIQA526 未启用测试项目 1 办公费用 手工分摊 停用",
+            "UIQA526-M-02 UIQA526 未启用测试项目 2 办公费用 手工分摊 停用",
+            "UIQA526-M-03 UIQA526 未启用测试项目 3 办公费用 手工分摊 停用",
+            "UIQA526-M-04 UIQA526 未启用测试项目 4 办公费用 手工分摊 停用",
+            "UIQA526-M-05 UIQA526 未启用测试项目 5 办公费用 手工分摊 停用",
+            "UIQA526-M-06 UIQA526 未启用测试项目 6 办公费用 手工分摊 停用",
+            "UIQA526-M-07 UIQA526 未启用测试项目 7 办公费用 手工分摊 停用",
+            "QA261112-MISC01 QA261112 测试杂费 其他杂费 手工分摊 启用"
+          ],
+          "pager": "共 8 条\n1\n50 条/页",
+          "sorting": 0
+        },
+        {
+          "heads": [
+            "分摊单号",
+            "杂费项目",
+            "分类",
+            "出运单",
+            "客户",
+            "业务员",
+            "分摊日",
+            "金额",
+            "方式"
+          ],
+          "rows": [
+            "MFA-SN2JDU QA261112 测试杂费 其他杂费 SP-DAEPEG QA261112 测试客户 - 2026-11-12 USD 5.00 手工分摊"
+          ],
+          "pager": "共 1 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ],
+      "dialog": "新增杂费项目项目编码项目名称分类办公费用默认分摊方式手工分摊启用项目备注取消保存项目"
+    },
+    "saved": "screenshots/UIQA526-M-07-saved-1440.png",
+    "after": 8,
+    "row": "UIQA526-M-07 UIQA526 未启用测试项目 7 办公费用 手工分摊 停用",
+    "detail": {
+      "route": "/finance/misc/9f902865-11e4-487e-a141-0248213f0172?returnTo=%2Ffinance%2Fmisc",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n杂费管理\n72\n杂费管理\n单票杂费分摊\n当前项目\nUIQA526 未启用测试项目 7\n分类\n办公费用\n默认方式\n手工分摊\n状态\n停用\n分摊单号\n项目编码\n出运单号\n按出货单号或客户检索\n业务员姓名\n按姓名或账号检索业务员\n分摊日期\n金额\n币种\n分摊方式\n手工分摊\n分摊依据\n备注\n保存分摊",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "杂费管理",
+          false
+        ],
+        [
+          "保存分摊",
+          true
+        ]
+      ],
+      "tables": []
+    },
+    "detailShot": "screenshots/UIQA526-M-07-details-1440.png",
+    "field": "UIQA526-M-07",
+    "complete": true
+  },
+  {
+    "token": "UIQA526-M-08",
+    "name": "UIQA526 未启用测试项目 8",
+    "route": "/finance/misc",
+    "build": "index-Ck1qdGfq.js",
+    "time": "2026-12-17T10:02:04.322Z",
+    "view": [
+      1440,
+      900
+    ],
+    "before": 8,
+    "draft": {
+      "text": "新增杂费项目\n项目编码\n项目名称\n分类\n办公费用\n默认分摊方式\n手工分摊\n启用项目\n备注\n取消\n保存项目",
+      "fields": [
+        "UIQA526-M-08",
+        "UIQA526 未启用测试项目 8",
+        "",
+        "",
+        false,
+        "UIQA526 测试档案，不启用、不分摊、不关联业务单"
+      ],
+      "busy": false,
+      "message": []
+    },
+    "filled": "screenshots/UIQA526-M-08-disabled-1440.png",
+    "reply": {
+      "text": "新增杂费项目项目编码项目名称分类办公费用默认分摊方式手工分摊启用项目备注取消保存项目",
+      "fields": [
+        "UIQA526-M-08",
+        "UIQA526 未启用测试项目 8",
+        "",
+        "",
+        false,
+        "UIQA526 测试档案，不启用、不分摊、不关联业务单"
+      ],
+      "busy": true,
+      "message": [
+        "已配置杂费项目 UIQA526 未启用测试项目 8"
+      ]
+    },
+    "afterSave": {
+      "route": "/finance/misc",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n杂费管理\n72\n已配置杂费项目 UIQA526 未启用测试项目 8\n杂费项目配置\n项目搜索\n项目分类\n全部分类\n启停状态\n全部状态\n查询\n新增杂费\n项目编码\t项目名称\t分类\t默认分摊\t状态\n\n项目编码\n\t\n项目名称\n\t\n分类\n\t\n默认分摊\n\t\n状态\n\nUIQA526-M-01\tUIQA526 未启用测试项目 1\t办公费用\t手工分摊\t停用\nUIQA526-M-02\tUIQA526 未启用测试项目 2\t办公费用\t手工分摊\t停用\nUIQA526-M-03\tUIQA526 未启用测试项目 3\t办公费用\t手工分摊\t停用\nUIQA526-M-04\tUIQA526 未启用测试项目 4\t办公费用\t手工分摊\t停用\nUIQA526-M-05\tUIQA526 未启用测试项目 5\t办公费用\t手工分摊\t停用\nUIQA526-M-06\tUIQA526 未启用测试项目 6\t办公费用\t手工分摊\t停用\nUIQA526-M-07\tUIQA526 未启用测试项目 7\t办公费用\t手工分摊\t停用\nUIQA526-M-08\tUIQA526 未启用测试项目 8\t办公费用\t手工分摊\t停用\nQA261112-MISC01\tQA261112 测试杂费\t其他杂费\t手工分摊\t启用\n共 9 条\n1\n50 条/页\n杂费分摊查询\n分摊搜索\n分类\n全部分类\n出运单号\n业务员姓名\n按姓名或账号检索业务员\n查询\n分摊记录 1 条\nUSD 5.00\n已进入单票利润成本\n分摊单号\t杂费项目\t分类\t出运单\t客户\t业务员\t分摊日\t金额\t方式\n\n分摊单号\n\t\n杂费项目\n\t\n分类\n\t\n出运单\n\t\n客户\n\t\n业务员\n\t\n分摊日\n\t\n金额\n\t\n方式\n\nMFA-SN2JDU\tQA261112 测试杂费\t其他杂费\tSP-DAEPEG\tQA261112 测试客户\t-\t2026-11-12\tUSD 5.00\t手工分摊\n共 1 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "新增杂费",
+          false
+        ],
+        [
+          "UIQA526-M-01",
+          false
+        ],
+        [
+          "UIQA526-M-02",
+          false
+        ],
+        [
+          "UIQA526-M-03",
+          false
+        ],
+        [
+          "UIQA526-M-04",
+          false
+        ],
+        [
+          "UIQA526-M-05",
+          false
+        ],
+        [
+          "UIQA526-M-06",
+          false
+        ],
+        [
+          "UIQA526-M-07",
+          false
+        ],
+        [
+          "UIQA526-M-08",
+          false
+        ],
+        [
+          "QA261112-MISC01",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "项目编码",
+            "项目名称",
+            "分类",
+            "默认分摊",
+            "状态"
+          ],
+          "rows": [
+            "UIQA526-M-01 UIQA526 未启用测试项目 1 办公费用 手工分摊 停用",
+            "UIQA526-M-02 UIQA526 未启用测试项目 2 办公费用 手工分摊 停用",
+            "UIQA526-M-03 UIQA526 未启用测试项目 3 办公费用 手工分摊 停用",
+            "UIQA526-M-04 UIQA526 未启用测试项目 4 办公费用 手工分摊 停用",
+            "UIQA526-M-05 UIQA526 未启用测试项目 5 办公费用 手工分摊 停用",
+            "UIQA526-M-06 UIQA526 未启用测试项目 6 办公费用 手工分摊 停用",
+            "UIQA526-M-07 UIQA526 未启用测试项目 7 办公费用 手工分摊 停用",
+            "UIQA526-M-08 UIQA526 未启用测试项目 8 办公费用 手工分摊 停用",
+            "QA261112-MISC01 QA261112 测试杂费 其他杂费 手工分摊 启用"
+          ],
+          "pager": "共 9 条\n1\n50 条/页",
+          "sorting": 0
+        },
+        {
+          "heads": [
+            "分摊单号",
+            "杂费项目",
+            "分类",
+            "出运单",
+            "客户",
+            "业务员",
+            "分摊日",
+            "金额",
+            "方式"
+          ],
+          "rows": [
+            "MFA-SN2JDU QA261112 测试杂费 其他杂费 SP-DAEPEG QA261112 测试客户 - 2026-11-12 USD 5.00 手工分摊"
+          ],
+          "pager": "共 1 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ],
+      "dialog": "新增杂费项目项目编码项目名称分类办公费用默认分摊方式手工分摊启用项目备注取消保存项目"
+    },
+    "saved": "screenshots/UIQA526-M-08-saved-1440.png",
+    "after": 9,
+    "row": "UIQA526-M-08 UIQA526 未启用测试项目 8 办公费用 手工分摊 停用",
+    "detail": {
+      "route": "/finance/misc/2530235a-35ad-458c-9d3d-f89d8dbc454f?returnTo=%2Ffinance%2Fmisc",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n杂费管理\n72\n杂费管理\n单票杂费分摊\n当前项目\nUIQA526 未启用测试项目 8\n分类\n办公费用\n默认方式\n手工分摊\n状态\n停用\n分摊单号\n项目编码\n出运单号\n按出货单号或客户检索\n业务员姓名\n按姓名或账号检索业务员\n分摊日期\n金额\n币种\n分摊方式\n手工分摊\n分摊依据\n备注\n保存分摊",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "杂费管理",
+          false
+        ],
+        [
+          "保存分摊",
+          true
+        ]
+      ],
+      "tables": []
+    },
+    "detailShot": "screenshots/UIQA526-M-08-details-1440.png",
+    "field": "UIQA526-M-08",
+    "complete": true
+  },
+  {
+    "token": "UIQA526-M-09",
+    "name": "UIQA526 未启用测试项目 9",
+    "route": "/finance/misc",
+    "build": "index-Ck1qdGfq.js",
+    "time": "2026-12-17T10:02:09.662Z",
+    "view": [
+      1440,
+      900
+    ],
+    "before": 9,
+    "draft": {
+      "text": "新增杂费项目\n项目编码\n项目名称\n分类\n办公费用\n默认分摊方式\n手工分摊\n启用项目\n备注\n取消\n保存项目",
+      "fields": [
+        "UIQA526-M-09",
+        "UIQA526 未启用测试项目 9",
+        "",
+        "",
+        false,
+        "UIQA526 测试档案，不启用、不分摊、不关联业务单"
+      ],
+      "busy": false,
+      "message": []
+    },
+    "filled": "screenshots/UIQA526-M-09-disabled-1440.png",
+    "reply": {
+      "text": "新增杂费项目项目编码项目名称分类办公费用默认分摊方式手工分摊启用项目备注取消保存项目",
+      "fields": [
+        "UIQA526-M-09",
+        "UIQA526 未启用测试项目 9",
+        "",
+        "",
+        false,
+        "UIQA526 测试档案，不启用、不分摊、不关联业务单"
+      ],
+      "busy": true,
+      "message": [
+        "已配置杂费项目 UIQA526 未启用测试项目 9"
+      ]
+    },
+    "afterSave": {
+      "route": "/finance/misc",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n杂费管理\n72\n已配置杂费项目 UIQA526 未启用测试项目 9\n杂费项目配置\n项目搜索\n项目分类\n全部分类\n启停状态\n全部状态\n查询\n新增杂费\n项目编码\t项目名称\t分类\t默认分摊\t状态\n\n项目编码\n\t\n项目名称\n\t\n分类\n\t\n默认分摊\n\t\n状态\n\nUIQA526-M-01\tUIQA526 未启用测试项目 1\t办公费用\t手工分摊\t停用\nUIQA526-M-02\tUIQA526 未启用测试项目 2\t办公费用\t手工分摊\t停用\nUIQA526-M-03\tUIQA526 未启用测试项目 3\t办公费用\t手工分摊\t停用\nUIQA526-M-04\tUIQA526 未启用测试项目 4\t办公费用\t手工分摊\t停用\nUIQA526-M-05\tUIQA526 未启用测试项目 5\t办公费用\t手工分摊\t停用\nUIQA526-M-06\tUIQA526 未启用测试项目 6\t办公费用\t手工分摊\t停用\nUIQA526-M-07\tUIQA526 未启用测试项目 7\t办公费用\t手工分摊\t停用\nUIQA526-M-08\tUIQA526 未启用测试项目 8\t办公费用\t手工分摊\t停用\nUIQA526-M-09\tUIQA526 未启用测试项目 9\t办公费用\t手工分摊\t停用\nQA261112-MISC01\tQA261112 测试杂费\t其他杂费\t手工分摊\t启用\n共 10 条\n1\n50 条/页\n杂费分摊查询\n分摊搜索\n分类\n全部分类\n出运单号\n业务员姓名\n按姓名或账号检索业务员\n查询\n分摊记录 1 条\nUSD 5.00\n已进入单票利润成本\n分摊单号\t杂费项目\t分类\t出运单\t客户\t业务员\t分摊日\t金额\t方式\n\n分摊单号\n\t\n杂费项目\n\t\n分类\n\t\n出运单\n\t\n客户\n\t\n业务员\n\t\n分摊日\n\t\n金额\n\t\n方式\n\nMFA-SN2JDU\tQA261112 测试杂费\t其他杂费\tSP-DAEPEG\tQA261112 测试客户\t-\t2026-11-12\tUSD 5.00\t手工分摊\n共 1 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "新增杂费",
+          false
+        ],
+        [
+          "UIQA526-M-01",
+          false
+        ],
+        [
+          "UIQA526-M-02",
+          false
+        ],
+        [
+          "UIQA526-M-03",
+          false
+        ],
+        [
+          "UIQA526-M-04",
+          false
+        ],
+        [
+          "UIQA526-M-05",
+          false
+        ],
+        [
+          "UIQA526-M-06",
+          false
+        ],
+        [
+          "UIQA526-M-07",
+          false
+        ],
+        [
+          "UIQA526-M-08",
+          false
+        ],
+        [
+          "UIQA526-M-09",
+          false
+        ],
+        [
+          "QA261112-MISC01",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "项目编码",
+            "项目名称",
+            "分类",
+            "默认分摊",
+            "状态"
+          ],
+          "rows": [
+            "UIQA526-M-01 UIQA526 未启用测试项目 1 办公费用 手工分摊 停用",
+            "UIQA526-M-02 UIQA526 未启用测试项目 2 办公费用 手工分摊 停用",
+            "UIQA526-M-03 UIQA526 未启用测试项目 3 办公费用 手工分摊 停用",
+            "UIQA526-M-04 UIQA526 未启用测试项目 4 办公费用 手工分摊 停用",
+            "UIQA526-M-05 UIQA526 未启用测试项目 5 办公费用 手工分摊 停用",
+            "UIQA526-M-06 UIQA526 未启用测试项目 6 办公费用 手工分摊 停用",
+            "UIQA526-M-07 UIQA526 未启用测试项目 7 办公费用 手工分摊 停用",
+            "UIQA526-M-08 UIQA526 未启用测试项目 8 办公费用 手工分摊 停用",
+            "UIQA526-M-09 UIQA526 未启用测试项目 9 办公费用 手工分摊 停用",
+            "QA261112-MISC01 QA261112 测试杂费 其他杂费 手工分摊 启用"
+          ],
+          "pager": "共 10 条\n1\n50 条/页",
+          "sorting": 0
+        },
+        {
+          "heads": [
+            "分摊单号",
+            "杂费项目",
+            "分类",
+            "出运单",
+            "客户",
+            "业务员",
+            "分摊日",
+            "金额",
+            "方式"
+          ],
+          "rows": [
+            "MFA-SN2JDU QA261112 测试杂费 其他杂费 SP-DAEPEG QA261112 测试客户 - 2026-11-12 USD 5.00 手工分摊"
+          ],
+          "pager": "共 1 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ],
+      "dialog": "新增杂费项目项目编码项目名称分类办公费用默认分摊方式手工分摊启用项目备注取消保存项目"
+    },
+    "saved": "screenshots/UIQA526-M-09-saved-1440.png",
+    "after": 10,
+    "row": "UIQA526-M-09 UIQA526 未启用测试项目 9 办公费用 手工分摊 停用",
+    "detail": {
+      "route": "/finance/misc/15180be3-e9c0-4266-8bac-58dbc8b82bb9?returnTo=%2Ffinance%2Fmisc",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n杂费管理\n72\n杂费管理\n单票杂费分摊\n当前项目\nUIQA526 未启用测试项目 9\n分类\n办公费用\n默认方式\n手工分摊\n状态\n停用\n分摊单号\n项目编码\n出运单号\n按出货单号或客户检索\n业务员姓名\n按姓名或账号检索业务员\n分摊日期\n金额\n币种\n分摊方式\n手工分摊\n分摊依据\n备注\n保存分摊",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "杂费管理",
+          false
+        ],
+        [
+          "保存分摊",
+          true
+        ]
+      ],
+      "tables": []
+    },
+    "detailShot": "screenshots/UIQA526-M-09-details-1440.png",
+    "field": "UIQA526-M-09",
+    "complete": true
+  },
+  {
+    "token": "UIQA526-M-10",
+    "name": "UIQA526 未启用测试项目 10",
+    "route": "/finance/misc",
+    "build": "index-Ck1qdGfq.js",
+    "time": "2026-12-17T10:02:15.390Z",
+    "view": [
+      1440,
+      900
+    ],
+    "before": 10,
+    "draft": {
+      "text": "新增杂费项目\n项目编码\n项目名称\n分类\n办公费用\n默认分摊方式\n手工分摊\n启用项目\n备注\n取消\n保存项目",
+      "fields": [
+        "UIQA526-M-10",
+        "UIQA526 未启用测试项目 10",
+        "",
+        "",
+        false,
+        "UIQA526 测试档案，不启用、不分摊、不关联业务单"
+      ],
+      "busy": false,
+      "message": []
+    },
+    "filled": "screenshots/UIQA526-M-10-disabled-1440.png",
+    "reply": {
+      "text": "新增杂费项目项目编码项目名称分类办公费用默认分摊方式手工分摊启用项目备注取消保存项目",
+      "fields": [
+        "UIQA526-M-10",
+        "UIQA526 未启用测试项目 10",
+        "",
+        "",
+        false,
+        "UIQA526 测试档案，不启用、不分摊、不关联业务单"
+      ],
+      "busy": true,
+      "message": [
+        "已配置杂费项目 UIQA526 未启用测试项目 10"
+      ]
+    },
+    "afterSave": {
+      "route": "/finance/misc",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n杂费管理\n72\n已配置杂费项目 UIQA526 未启用测试项目 10\n杂费项目配置\n项目搜索\n项目分类\n全部分类\n启停状态\n全部状态\n查询\n新增杂费\n项目编码\t项目名称\t分类\t默认分摊\t状态\n\n项目编码\n\t\n项目名称\n\t\n分类\n\t\n默认分摊\n\t\n状态\n\nUIQA526-M-01\tUIQA526 未启用测试项目 1\t办公费用\t手工分摊\t停用\nUIQA526-M-02\tUIQA526 未启用测试项目 2\t办公费用\t手工分摊\t停用\nUIQA526-M-03\tUIQA526 未启用测试项目 3\t办公费用\t手工分摊\t停用\nUIQA526-M-04\tUIQA526 未启用测试项目 4\t办公费用\t手工分摊\t停用\nUIQA526-M-05\tUIQA526 未启用测试项目 5\t办公费用\t手工分摊\t停用\nUIQA526-M-06\tUIQA526 未启用测试项目 6\t办公费用\t手工分摊\t停用\nUIQA526-M-07\tUIQA526 未启用测试项目 7\t办公费用\t手工分摊\t停用\nUIQA526-M-08\tUIQA526 未启用测试项目 8\t办公费用\t手工分摊\t停用\nUIQA526-M-09\tUIQA526 未启用测试项目 9\t办公费用\t手工分摊\t停用\nUIQA526-M-10\tUIQA526 未启用测试项目 10\t办公费用\t手工分摊\t停用\nQA261112-MISC01\tQA261112 测试杂费\t其他杂费\t手工分摊\t启用\n共 11 条\n1\n50 条/页\n杂费分摊查询\n分摊搜索\n分类\n全部分类\n出运单号\n业务员姓名\n按姓名或账号检索业务员\n查询\n分摊记录 1 条\nUSD 5.00\n已进入单票利润成本\n分摊单号\t杂费项目\t分类\t出运单\t客户\t业务员\t分摊日\t金额\t方式\n\n分摊单号\n\t\n杂费项目\n\t\n分类\n\t\n出运单\n\t\n客户\n\t\n业务员\n\t\n分摊日\n\t\n金额\n\t\n方式\n\nMFA-SN2JDU\tQA261112 测试杂费\t其他杂费\tSP-DAEPEG\tQA261112 测试客户\t-\t2026-11-12\tUSD 5.00\t手工分摊\n共 1 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "新增杂费",
+          false
+        ],
+        [
+          "UIQA526-M-01",
+          false
+        ],
+        [
+          "UIQA526-M-02",
+          false
+        ],
+        [
+          "UIQA526-M-03",
+          false
+        ],
+        [
+          "UIQA526-M-04",
+          false
+        ],
+        [
+          "UIQA526-M-05",
+          false
+        ],
+        [
+          "UIQA526-M-06",
+          false
+        ],
+        [
+          "UIQA526-M-07",
+          false
+        ],
+        [
+          "UIQA526-M-08",
+          false
+        ],
+        [
+          "UIQA526-M-09",
+          false
+        ],
+        [
+          "UIQA526-M-10",
+          false
+        ],
+        [
+          "QA261112-MISC01",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "项目编码",
+            "项目名称",
+            "分类",
+            "默认分摊",
+            "状态"
+          ],
+          "rows": [
+            "UIQA526-M-01 UIQA526 未启用测试项目 1 办公费用 手工分摊 停用",
+            "UIQA526-M-02 UIQA526 未启用测试项目 2 办公费用 手工分摊 停用",
+            "UIQA526-M-03 UIQA526 未启用测试项目 3 办公费用 手工分摊 停用",
+            "UIQA526-M-04 UIQA526 未启用测试项目 4 办公费用 手工分摊 停用",
+            "UIQA526-M-05 UIQA526 未启用测试项目 5 办公费用 手工分摊 停用",
+            "UIQA526-M-06 UIQA526 未启用测试项目 6 办公费用 手工分摊 停用",
+            "UIQA526-M-07 UIQA526 未启用测试项目 7 办公费用 手工分摊 停用",
+            "UIQA526-M-08 UIQA526 未启用测试项目 8 办公费用 手工分摊 停用",
+            "UIQA526-M-09 UIQA526 未启用测试项目 9 办公费用 手工分摊 停用",
+            "UIQA526-M-10 UIQA526 未启用测试项目 10 办公费用 手工分摊 停用",
+            "QA261112-MISC01 QA261112 测试杂费 其他杂费 手工分摊 启用"
+          ],
+          "pager": "共 11 条\n1\n50 条/页",
+          "sorting": 0
+        },
+        {
+          "heads": [
+            "分摊单号",
+            "杂费项目",
+            "分类",
+            "出运单",
+            "客户",
+            "业务员",
+            "分摊日",
+            "金额",
+            "方式"
+          ],
+          "rows": [
+            "MFA-SN2JDU QA261112 测试杂费 其他杂费 SP-DAEPEG QA261112 测试客户 - 2026-11-12 USD 5.00 手工分摊"
+          ],
+          "pager": "共 1 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ],
+      "dialog": "新增杂费项目项目编码项目名称分类办公费用默认分摊方式手工分摊启用项目备注取消保存项目"
+    },
+    "saved": "screenshots/UIQA526-M-10-saved-1440.png",
+    "after": 11,
+    "row": "UIQA526-M-10 UIQA526 未启用测试项目 10 办公费用 手工分摊 停用",
+    "detail": {
+      "route": "/finance/misc/b4042122-ba4f-4443-83de-427afd08cd6e?returnTo=%2Ffinance%2Fmisc",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n杂费管理\n72\n杂费管理\n单票杂费分摊\n当前项目\nUIQA526 未启用测试项目 10\n分类\n办公费用\n默认方式\n手工分摊\n状态\n停用\n分摊单号\n项目编码\n出运单号\n按出货单号或客户检索\n业务员姓名\n按姓名或账号检索业务员\n分摊日期\n金额\n币种\n分摊方式\n手工分摊\n分摊依据\n备注\n保存分摊",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "杂费管理",
+          false
+        ],
+        [
+          "保存分摊",
+          true
+        ]
+      ],
+      "tables": []
+    },
+    "detailShot": "screenshots/UIQA526-M-10-details-1440.png",
+    "field": "UIQA526-M-10",
+    "complete": true
+  },
+  {
+    "token": "UIQA526-M-11",
+    "name": "UIQA526 未启用测试项目 11",
+    "route": "/finance/misc",
+    "build": "index-Ck1qdGfq.js",
+    "time": "2026-12-17T10:02:20.792Z",
+    "view": [
+      1440,
+      900
+    ],
+    "before": 11,
+    "draft": {
+      "text": "新增杂费项目\n项目编码\n项目名称\n分类\n办公费用\n默认分摊方式\n手工分摊\n启用项目\n备注\n取消\n保存项目",
+      "fields": [
+        "UIQA526-M-11",
+        "UIQA526 未启用测试项目 11",
+        "",
+        "",
+        false,
+        "UIQA526 测试档案，不启用、不分摊、不关联业务单"
+      ],
+      "busy": false,
+      "message": []
+    },
+    "filled": "screenshots/UIQA526-M-11-disabled-1440.png",
+    "reply": {
+      "text": "新增杂费项目项目编码项目名称分类办公费用默认分摊方式手工分摊启用项目备注取消保存项目",
+      "fields": [
+        "UIQA526-M-11",
+        "UIQA526 未启用测试项目 11",
+        "",
+        "",
+        false,
+        "UIQA526 测试档案，不启用、不分摊、不关联业务单"
+      ],
+      "busy": true,
+      "message": [
+        "已配置杂费项目 UIQA526 未启用测试项目 11"
+      ]
+    },
+    "afterSave": {
+      "route": "/finance/misc",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n杂费管理\n72\n已配置杂费项目 UIQA526 未启用测试项目 11\n杂费项目配置\n项目搜索\n项目分类\n全部分类\n启停状态\n全部状态\n查询\n新增杂费\n项目编码\t项目名称\t分类\t默认分摊\t状态\n\n项目编码\n\t\n项目名称\n\t\n分类\n\t\n默认分摊\n\t\n状态\n\nUIQA526-M-01\tUIQA526 未启用测试项目 1\t办公费用\t手工分摊\t停用\nUIQA526-M-02\tUIQA526 未启用测试项目 2\t办公费用\t手工分摊\t停用\nUIQA526-M-03\tUIQA526 未启用测试项目 3\t办公费用\t手工分摊\t停用\nUIQA526-M-04\tUIQA526 未启用测试项目 4\t办公费用\t手工分摊\t停用\nUIQA526-M-05\tUIQA526 未启用测试项目 5\t办公费用\t手工分摊\t停用\nUIQA526-M-06\tUIQA526 未启用测试项目 6\t办公费用\t手工分摊\t停用\nUIQA526-M-07\tUIQA526 未启用测试项目 7\t办公费用\t手工分摊\t停用\nUIQA526-M-08\tUIQA526 未启用测试项目 8\t办公费用\t手工分摊\t停用\nUIQA526-M-09\tUIQA526 未启用测试项目 9\t办公费用\t手工分摊\t停用\nUIQA526-M-10\tUIQA526 未启用测试项目 10\t办公费用\t手工分摊\t停用\nUIQA526-M-11\tUIQA526 未启用测试项目 11\t办公费用\t手工分摊\t停用\nQA261112-MISC01\tQA261112 测试杂费\t其他杂费\t手工分摊\t启用\n共 12 条\n1\n50 条/页\n杂费分摊查询\n分摊搜索\n分类\n全部分类\n出运单号\n业务员姓名\n按姓名或账号检索业务员\n查询\n分摊记录 1 条\nUSD 5.00\n已进入单票利润成本\n分摊单号\t杂费项目\t分类\t出运单\t客户\t业务员\t分摊日\t金额\t方式\n\n分摊单号\n\t\n杂费项目\n\t\n分类\n\t\n出运单\n\t\n客户\n\t\n业务员\n\t\n分摊日\n\t\n金额\n\t\n方式\n\nMFA-SN2JDU\tQA261112 测试杂费\t其他杂费\tSP-DAEPEG\tQA261112 测试客户\t-\t2026-11-12\tUSD 5.00\t手工分摊\n共 1 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "新增杂费",
+          false
+        ],
+        [
+          "UIQA526-M-01",
+          false
+        ],
+        [
+          "UIQA526-M-02",
+          false
+        ],
+        [
+          "UIQA526-M-03",
+          false
+        ],
+        [
+          "UIQA526-M-04",
+          false
+        ],
+        [
+          "UIQA526-M-05",
+          false
+        ],
+        [
+          "UIQA526-M-06",
+          false
+        ],
+        [
+          "UIQA526-M-07",
+          false
+        ],
+        [
+          "UIQA526-M-08",
+          false
+        ],
+        [
+          "UIQA526-M-09",
+          false
+        ],
+        [
+          "UIQA526-M-10",
+          false
+        ],
+        [
+          "UIQA526-M-11",
+          false
+        ],
+        [
+          "QA261112-MISC01",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "项目编码",
+            "项目名称",
+            "分类",
+            "默认分摊",
+            "状态"
+          ],
+          "rows": [
+            "UIQA526-M-01 UIQA526 未启用测试项目 1 办公费用 手工分摊 停用",
+            "UIQA526-M-02 UIQA526 未启用测试项目 2 办公费用 手工分摊 停用",
+            "UIQA526-M-03 UIQA526 未启用测试项目 3 办公费用 手工分摊 停用",
+            "UIQA526-M-04 UIQA526 未启用测试项目 4 办公费用 手工分摊 停用",
+            "UIQA526-M-05 UIQA526 未启用测试项目 5 办公费用 手工分摊 停用",
+            "UIQA526-M-06 UIQA526 未启用测试项目 6 办公费用 手工分摊 停用",
+            "UIQA526-M-07 UIQA526 未启用测试项目 7 办公费用 手工分摊 停用",
+            "UIQA526-M-08 UIQA526 未启用测试项目 8 办公费用 手工分摊 停用",
+            "UIQA526-M-09 UIQA526 未启用测试项目 9 办公费用 手工分摊 停用",
+            "UIQA526-M-10 UIQA526 未启用测试项目 10 办公费用 手工分摊 停用",
+            "UIQA526-M-11 UIQA526 未启用测试项目 11 办公费用 手工分摊 停用",
+            "QA261112-MISC01 QA261112 测试杂费 其他杂费 手工分摊 启用"
+          ],
+          "pager": "共 12 条\n1\n50 条/页",
+          "sorting": 0
+        },
+        {
+          "heads": [
+            "分摊单号",
+            "杂费项目",
+            "分类",
+            "出运单",
+            "客户",
+            "业务员",
+            "分摊日",
+            "金额",
+            "方式"
+          ],
+          "rows": [
+            "MFA-SN2JDU QA261112 测试杂费 其他杂费 SP-DAEPEG QA261112 测试客户 - 2026-11-12 USD 5.00 手工分摊"
+          ],
+          "pager": "共 1 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ],
+      "dialog": "新增杂费项目项目编码项目名称分类办公费用默认分摊方式手工分摊启用项目备注取消保存项目"
+    },
+    "saved": "screenshots/UIQA526-M-11-saved-1440.png",
+    "after": 12,
+    "row": "UIQA526-M-11 UIQA526 未启用测试项目 11 办公费用 手工分摊 停用",
+    "detail": {
+      "route": "/finance/misc/beecf8f5-bcf6-4c58-b8a9-f58b1fc3570e?returnTo=%2Ffinance%2Fmisc",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n杂费管理\n72\n杂费管理\n单票杂费分摊\n当前项目\nUIQA526 未启用测试项目 11\n分类\n办公费用\n默认方式\n手工分摊\n状态\n停用\n分摊单号\n项目编码\n出运单号\n按出货单号或客户检索\n业务员姓名\n按姓名或账号检索业务员\n分摊日期\n金额\n币种\n分摊方式\n手工分摊\n分摊依据\n备注\n保存分摊",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "杂费管理",
+          false
+        ],
+        [
+          "保存分摊",
+          true
+        ]
+      ],
+      "tables": []
+    },
+    "detailShot": "screenshots/UIQA526-M-11-details-1440.png",
+    "field": "UIQA526-M-11",
+    "complete": true
+  },
+  {
+    "token": "UIQA526-M-12",
+    "name": "UIQA526 未启用测试项目 12",
+    "route": "/finance/misc",
+    "build": "index-Ck1qdGfq.js",
+    "time": "2026-12-17T10:02:26.275Z",
+    "view": [
+      1440,
+      900
+    ],
+    "before": 12,
+    "draft": {
+      "text": "新增杂费项目\n项目编码\n项目名称\n分类\n办公费用\n默认分摊方式\n手工分摊\n启用项目\n备注\n取消\n保存项目",
+      "fields": [
+        "UIQA526-M-12",
+        "UIQA526 未启用测试项目 12",
+        "",
+        "",
+        false,
+        "UIQA526 测试档案，不启用、不分摊、不关联业务单"
+      ],
+      "busy": false,
+      "message": []
+    },
+    "filled": "screenshots/UIQA526-M-12-disabled-1440.png",
+    "reply": {
+      "text": "新增杂费项目项目编码项目名称分类办公费用默认分摊方式手工分摊启用项目备注取消保存项目",
+      "fields": [
+        "UIQA526-M-12",
+        "UIQA526 未启用测试项目 12",
+        "",
+        "",
+        false,
+        "UIQA526 测试档案，不启用、不分摊、不关联业务单"
+      ],
+      "busy": true,
+      "message": [
+        "已配置杂费项目 UIQA526 未启用测试项目 12"
+      ]
+    },
+    "afterSave": {
+      "route": "/finance/misc",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n杂费管理\n72\n已配置杂费项目 UIQA526 未启用测试项目 12\n杂费项目配置\n项目搜索\n项目分类\n全部分类\n启停状态\n全部状态\n查询\n新增杂费\n项目编码\t项目名称\t分类\t默认分摊\t状态\n\n项目编码\n\t\n项目名称\n\t\n分类\n\t\n默认分摊\n\t\n状态\n\nUIQA526-M-01\tUIQA526 未启用测试项目 1\t办公费用\t手工分摊\t停用\nUIQA526-M-02\tUIQA526 未启用测试项目 2\t办公费用\t手工分摊\t停用\nUIQA526-M-03\tUIQA526 未启用测试项目 3\t办公费用\t手工分摊\t停用\nUIQA526-M-04\tUIQA526 未启用测试项目 4\t办公费用\t手工分摊\t停用\nUIQA526-M-05\tUIQA526 未启用测试项目 5\t办公费用\t手工分摊\t停用\nUIQA526-M-06\tUIQA526 未启用测试项目 6\t办公费用\t手工分摊\t停用\nUIQA526-M-07\tUIQA526 未启用测试项目 7\t办公费用\t手工分摊\t停用\nUIQA526-M-08\tUIQA526 未启用测试项目 8\t办公费用\t手工分摊\t停用\nUIQA526-M-09\tUIQA526 未启用测试项目 9\t办公费用\t手工分摊\t停用\nUIQA526-M-10\tUIQA526 未启用测试项目 10\t办公费用\t手工分摊\t停用\nUIQA526-M-11\tUIQA526 未启用测试项目 11\t办公费用\t手工分摊\t停用\nUIQA526-M-12\tUIQA526 未启用测试项目 12\t办公费用\t手工分摊\t停用\nQA261112-MISC01\tQA261112 测试杂费\t其他杂费\t手工分摊\t启用\n共 13 条\n1\n50 条/页\n杂费分摊查询\n分摊搜索\n分类\n全部分类\n出运单号\n业务员姓名\n按姓名或账号检索业务员\n查询\n分摊记录 1 条\nUSD 5.00\n已进入单票利润成本\n分摊单号\t杂费项目\t分类\t出运单\t客户\t业务员\t分摊日\t金额\t方式\n\n分摊单号\n\t\n杂费项目\n\t\n分类\n\t\n出运单\n\t\n客户\n\t\n业务员\n\t\n分摊日\n\t\n金额\n\t\n方式\n\nMFA-SN2JDU\tQA261112 测试杂费\t其他杂费\tSP-DAEPEG\tQA261112 测试客户\t-\t2026-11-12\tUSD 5.00\t手工分摊\n共 1 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "新增杂费",
+          false
+        ],
+        [
+          "UIQA526-M-01",
+          false
+        ],
+        [
+          "UIQA526-M-02",
+          false
+        ],
+        [
+          "UIQA526-M-03",
+          false
+        ],
+        [
+          "UIQA526-M-04",
+          false
+        ],
+        [
+          "UIQA526-M-05",
+          false
+        ],
+        [
+          "UIQA526-M-06",
+          false
+        ],
+        [
+          "UIQA526-M-07",
+          false
+        ],
+        [
+          "UIQA526-M-08",
+          false
+        ],
+        [
+          "UIQA526-M-09",
+          false
+        ],
+        [
+          "UIQA526-M-10",
+          false
+        ],
+        [
+          "UIQA526-M-11",
+          false
+        ],
+        [
+          "UIQA526-M-12",
+          false
+        ],
+        [
+          "QA261112-MISC01",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "项目编码",
+            "项目名称",
+            "分类",
+            "默认分摊",
+            "状态"
+          ],
+          "rows": [
+            "UIQA526-M-01 UIQA526 未启用测试项目 1 办公费用 手工分摊 停用",
+            "UIQA526-M-02 UIQA526 未启用测试项目 2 办公费用 手工分摊 停用",
+            "UIQA526-M-03 UIQA526 未启用测试项目 3 办公费用 手工分摊 停用",
+            "UIQA526-M-04 UIQA526 未启用测试项目 4 办公费用 手工分摊 停用",
+            "UIQA526-M-05 UIQA526 未启用测试项目 5 办公费用 手工分摊 停用",
+            "UIQA526-M-06 UIQA526 未启用测试项目 6 办公费用 手工分摊 停用",
+            "UIQA526-M-07 UIQA526 未启用测试项目 7 办公费用 手工分摊 停用",
+            "UIQA526-M-08 UIQA526 未启用测试项目 8 办公费用 手工分摊 停用",
+            "UIQA526-M-09 UIQA526 未启用测试项目 9 办公费用 手工分摊 停用",
+            "UIQA526-M-10 UIQA526 未启用测试项目 10 办公费用 手工分摊 停用",
+            "UIQA526-M-11 UIQA526 未启用测试项目 11 办公费用 手工分摊 停用",
+            "UIQA526-M-12 UIQA526 未启用测试项目 12 办公费用 手工分摊 停用",
+            "QA261112-MISC01 QA261112 测试杂费 其他杂费 手工分摊 启用"
+          ],
+          "pager": "共 13 条\n1\n50 条/页",
+          "sorting": 0
+        },
+        {
+          "heads": [
+            "分摊单号",
+            "杂费项目",
+            "分类",
+            "出运单",
+            "客户",
+            "业务员",
+            "分摊日",
+            "金额",
+            "方式"
+          ],
+          "rows": [
+            "MFA-SN2JDU QA261112 测试杂费 其他杂费 SP-DAEPEG QA261112 测试客户 - 2026-11-12 USD 5.00 手工分摊"
+          ],
+          "pager": "共 1 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ],
+      "dialog": "新增杂费项目项目编码项目名称分类办公费用默认分摊方式手工分摊启用项目备注取消保存项目"
+    },
+    "saved": "screenshots/UIQA526-M-12-saved-1440.png",
+    "after": 13,
+    "row": "UIQA526-M-12 UIQA526 未启用测试项目 12 办公费用 手工分摊 停用",
+    "detail": {
+      "route": "/finance/misc/f9c870aa-f88c-49f5-8b02-dbb79f228040?returnTo=%2Ffinance%2Fmisc",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n杂费管理\n72\n杂费管理\n单票杂费分摊\n当前项目\nUIQA526 未启用测试项目 12\n分类\n办公费用\n默认方式\n手工分摊\n状态\n停用\n分摊单号\n项目编码\n出运单号\n按出货单号或客户检索\n业务员姓名\n按姓名或账号检索业务员\n分摊日期\n金额\n币种\n分摊方式\n手工分摊\n分摊依据\n备注\n保存分摊",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "杂费管理",
+          false
+        ],
+        [
+          "保存分摊",
+          true
+        ]
+      ],
+      "tables": []
+    },
+    "detailShot": "screenshots/UIQA526-M-12-details-1440.png",
+    "field": "UIQA526-M-12",
+    "complete": true
+  },
+  {
+    "token": "UIQA526-M-13",
+    "name": "UIQA526 未启用测试项目 13",
+    "route": "/finance/misc",
+    "build": "index-Ck1qdGfq.js",
+    "time": "2026-12-17T10:02:31.545Z",
+    "view": [
+      1440,
+      900
+    ],
+    "before": 13,
+    "draft": {
+      "text": "新增杂费项目\n项目编码\n项目名称\n分类\n办公费用\n默认分摊方式\n手工分摊\n启用项目\n备注\n取消\n保存项目",
+      "fields": [
+        "UIQA526-M-13",
+        "UIQA526 未启用测试项目 13",
+        "",
+        "",
+        false,
+        "UIQA526 测试档案，不启用、不分摊、不关联业务单"
+      ],
+      "busy": false,
+      "message": []
+    },
+    "filled": "screenshots/UIQA526-M-13-disabled-1440.png",
+    "reply": {
+      "text": "新增杂费项目项目编码项目名称分类办公费用默认分摊方式手工分摊启用项目备注取消保存项目",
+      "fields": [
+        "UIQA526-M-13",
+        "UIQA526 未启用测试项目 13",
+        "",
+        "",
+        false,
+        "UIQA526 测试档案，不启用、不分摊、不关联业务单"
+      ],
+      "busy": true,
+      "message": [
+        "已配置杂费项目 UIQA526 未启用测试项目 13"
+      ]
+    },
+    "afterSave": {
+      "route": "/finance/misc",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n杂费管理\n72\n已配置杂费项目 UIQA526 未启用测试项目 13\n杂费项目配置\n项目搜索\n项目分类\n全部分类\n启停状态\n全部状态\n查询\n新增杂费\n项目编码\t项目名称\t分类\t默认分摊\t状态\n\n项目编码\n\t\n项目名称\n\t\n分类\n\t\n默认分摊\n\t\n状态\n\nUIQA526-M-01\tUIQA526 未启用测试项目 1\t办公费用\t手工分摊\t停用\nUIQA526-M-02\tUIQA526 未启用测试项目 2\t办公费用\t手工分摊\t停用\nUIQA526-M-03\tUIQA526 未启用测试项目 3\t办公费用\t手工分摊\t停用\nUIQA526-M-04\tUIQA526 未启用测试项目 4\t办公费用\t手工分摊\t停用\nUIQA526-M-05\tUIQA526 未启用测试项目 5\t办公费用\t手工分摊\t停用\nUIQA526-M-06\tUIQA526 未启用测试项目 6\t办公费用\t手工分摊\t停用\nUIQA526-M-07\tUIQA526 未启用测试项目 7\t办公费用\t手工分摊\t停用\nUIQA526-M-08\tUIQA526 未启用测试项目 8\t办公费用\t手工分摊\t停用\nUIQA526-M-09\tUIQA526 未启用测试项目 9\t办公费用\t手工分摊\t停用\nUIQA526-M-10\tUIQA526 未启用测试项目 10\t办公费用\t手工分摊\t停用\nUIQA526-M-11\tUIQA526 未启用测试项目 11\t办公费用\t手工分摊\t停用\nUIQA526-M-12\tUIQA526 未启用测试项目 12\t办公费用\t手工分摊\t停用\nUIQA526-M-13\tUIQA526 未启用测试项目 13\t办公费用\t手工分摊\t停用\nQA261112-MISC01\tQA261112 测试杂费\t其他杂费\t手工分摊\t启用\n共 14 条\n1\n50 条/页\n杂费分摊查询\n分摊搜索\n分类\n全部分类\n出运单号\n业务员姓名\n按姓名或账号检索业务员\n查询\n分摊记录 1 条\nUSD 5.00\n已进入单票利润成本\n分摊单号\t杂费项目\t分类\t出运单\t客户\t业务员\t分摊日\t金额\t方式\n\n分摊单号\n\t\n杂费项目\n\t\n分类\n\t\n出运单\n\t\n客户\n\t\n业务员\n\t\n分摊日\n\t\n金额\n\t\n方式\n\nMFA-SN2JDU\tQA261112 测试杂费\t其他杂费\tSP-DAEPEG\tQA261112 测试客户\t-\t2026-11-12\tUSD 5.00\t手工分摊\n共 1 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "新增杂费",
+          false
+        ],
+        [
+          "UIQA526-M-01",
+          false
+        ],
+        [
+          "UIQA526-M-02",
+          false
+        ],
+        [
+          "UIQA526-M-03",
+          false
+        ],
+        [
+          "UIQA526-M-04",
+          false
+        ],
+        [
+          "UIQA526-M-05",
+          false
+        ],
+        [
+          "UIQA526-M-06",
+          false
+        ],
+        [
+          "UIQA526-M-07",
+          false
+        ],
+        [
+          "UIQA526-M-08",
+          false
+        ],
+        [
+          "UIQA526-M-09",
+          false
+        ],
+        [
+          "UIQA526-M-10",
+          false
+        ],
+        [
+          "UIQA526-M-11",
+          false
+        ],
+        [
+          "UIQA526-M-12",
+          false
+        ],
+        [
+          "UIQA526-M-13",
+          false
+        ],
+        [
+          "QA261112-MISC01",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "项目编码",
+            "项目名称",
+            "分类",
+            "默认分摊",
+            "状态"
+          ],
+          "rows": [
+            "UIQA526-M-01 UIQA526 未启用测试项目 1 办公费用 手工分摊 停用",
+            "UIQA526-M-02 UIQA526 未启用测试项目 2 办公费用 手工分摊 停用",
+            "UIQA526-M-03 UIQA526 未启用测试项目 3 办公费用 手工分摊 停用",
+            "UIQA526-M-04 UIQA526 未启用测试项目 4 办公费用 手工分摊 停用",
+            "UIQA526-M-05 UIQA526 未启用测试项目 5 办公费用 手工分摊 停用",
+            "UIQA526-M-06 UIQA526 未启用测试项目 6 办公费用 手工分摊 停用",
+            "UIQA526-M-07 UIQA526 未启用测试项目 7 办公费用 手工分摊 停用",
+            "UIQA526-M-08 UIQA526 未启用测试项目 8 办公费用 手工分摊 停用",
+            "UIQA526-M-09 UIQA526 未启用测试项目 9 办公费用 手工分摊 停用",
+            "UIQA526-M-10 UIQA526 未启用测试项目 10 办公费用 手工分摊 停用",
+            "UIQA526-M-11 UIQA526 未启用测试项目 11 办公费用 手工分摊 停用",
+            "UIQA526-M-12 UIQA526 未启用测试项目 12 办公费用 手工分摊 停用",
+            "UIQA526-M-13 UIQA526 未启用测试项目 13 办公费用 手工分摊 停用",
+            "QA261112-MISC01 QA261112 测试杂费 其他杂费 手工分摊 启用"
+          ],
+          "pager": "共 14 条\n1\n50 条/页",
+          "sorting": 0
+        },
+        {
+          "heads": [
+            "分摊单号",
+            "杂费项目",
+            "分类",
+            "出运单",
+            "客户",
+            "业务员",
+            "分摊日",
+            "金额",
+            "方式"
+          ],
+          "rows": [
+            "MFA-SN2JDU QA261112 测试杂费 其他杂费 SP-DAEPEG QA261112 测试客户 - 2026-11-12 USD 5.00 手工分摊"
+          ],
+          "pager": "共 1 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ],
+      "dialog": "新增杂费项目项目编码项目名称分类办公费用默认分摊方式手工分摊启用项目备注取消保存项目"
+    },
+    "saved": "screenshots/UIQA526-M-13-saved-1440.png",
+    "after": 14,
+    "row": "UIQA526-M-13 UIQA526 未启用测试项目 13 办公费用 手工分摊 停用",
+    "detail": {
+      "route": "/finance/misc/9c088a56-a588-47e1-9865-9ec8971d2ec3?returnTo=%2Ffinance%2Fmisc",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n杂费管理\n72\n杂费管理\n单票杂费分摊\n当前项目\nUIQA526 未启用测试项目 13\n分类\n办公费用\n默认方式\n手工分摊\n状态\n停用\n分摊单号\n项目编码\n出运单号\n按出货单号或客户检索\n业务员姓名\n按姓名或账号检索业务员\n分摊日期\n金额\n币种\n分摊方式\n手工分摊\n分摊依据\n备注\n保存分摊",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "杂费管理",
+          false
+        ],
+        [
+          "保存分摊",
+          true
+        ]
+      ],
+      "tables": []
+    },
+    "detailShot": "screenshots/UIQA526-M-13-details-1440.png",
+    "field": "UIQA526-M-13",
+    "complete": true
+  },
+  {
+    "token": "UIQA526-M-14",
+    "name": "UIQA526 未启用测试项目 14",
+    "route": "/finance/misc",
+    "build": "index-Ck1qdGfq.js",
+    "time": "2026-12-17T10:02:37.333Z",
+    "view": [
+      1440,
+      900
+    ],
+    "before": 14,
+    "draft": {
+      "text": "新增杂费项目\n项目编码\n项目名称\n分类\n办公费用\n默认分摊方式\n手工分摊\n启用项目\n备注\n取消\n保存项目",
+      "fields": [
+        "UIQA526-M-14",
+        "UIQA526 未启用测试项目 14",
+        "",
+        "",
+        false,
+        "UIQA526 测试档案，不启用、不分摊、不关联业务单"
+      ],
+      "busy": false,
+      "message": []
+    },
+    "filled": "screenshots/UIQA526-M-14-disabled-1440.png",
+    "reply": {
+      "text": "新增杂费项目项目编码项目名称分类办公费用默认分摊方式手工分摊启用项目备注取消保存项目",
+      "fields": [
+        "UIQA526-M-14",
+        "UIQA526 未启用测试项目 14",
+        "",
+        "",
+        false,
+        "UIQA526 测试档案，不启用、不分摊、不关联业务单"
+      ],
+      "busy": true,
+      "message": [
+        "已配置杂费项目 UIQA526 未启用测试项目 14"
+      ]
+    },
+    "afterSave": {
+      "route": "/finance/misc",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n杂费管理\n72\n已配置杂费项目 UIQA526 未启用测试项目 14\n杂费项目配置\n项目搜索\n项目分类\n全部分类\n启停状态\n全部状态\n查询\n新增杂费\n项目编码\t项目名称\t分类\t默认分摊\t状态\n\n项目编码\n\t\n项目名称\n\t\n分类\n\t\n默认分摊\n\t\n状态\n\nUIQA526-M-01\tUIQA526 未启用测试项目 1\t办公费用\t手工分摊\t停用\nUIQA526-M-02\tUIQA526 未启用测试项目 2\t办公费用\t手工分摊\t停用\nUIQA526-M-03\tUIQA526 未启用测试项目 3\t办公费用\t手工分摊\t停用\nUIQA526-M-04\tUIQA526 未启用测试项目 4\t办公费用\t手工分摊\t停用\nUIQA526-M-05\tUIQA526 未启用测试项目 5\t办公费用\t手工分摊\t停用\nUIQA526-M-06\tUIQA526 未启用测试项目 6\t办公费用\t手工分摊\t停用\nUIQA526-M-07\tUIQA526 未启用测试项目 7\t办公费用\t手工分摊\t停用\nUIQA526-M-08\tUIQA526 未启用测试项目 8\t办公费用\t手工分摊\t停用\nUIQA526-M-09\tUIQA526 未启用测试项目 9\t办公费用\t手工分摊\t停用\nUIQA526-M-10\tUIQA526 未启用测试项目 10\t办公费用\t手工分摊\t停用\nUIQA526-M-11\tUIQA526 未启用测试项目 11\t办公费用\t手工分摊\t停用\nUIQA526-M-12\tUIQA526 未启用测试项目 12\t办公费用\t手工分摊\t停用\nUIQA526-M-13\tUIQA526 未启用测试项目 13\t办公费用\t手工分摊\t停用\nUIQA526-M-14\tUIQA526 未启用测试项目 14\t办公费用\t手工分摊\t停用\nQA261112-MISC01\tQA261112 测试杂费\t其他杂费\t手工分摊\t启用\n共 15 条\n1\n50 条/页\n杂费分摊查询\n分摊搜索\n分类\n全部分类\n出运单号\n业务员姓名\n按姓名或账号检索业务员\n查询\n分摊记录 1 条\nUSD 5.00\n已进入单票利润成本\n分摊单号\t杂费项目\t分类\t出运单\t客户\t业务员\t分摊日\t金额\t方式\n\n分摊单号\n\t\n杂费项目\n\t\n分类\n\t\n出运单\n\t\n客户\n\t\n业务员\n\t\n分摊日\n\t\n金额\n\t\n方式\n\nMFA-SN2JDU\tQA261112 测试杂费\t其他杂费\tSP-DAEPEG\tQA261112 测试客户\t-\t2026-11-12\tUSD 5.00\t手工分摊\n共 1 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "新增杂费",
+          false
+        ],
+        [
+          "UIQA526-M-01",
+          false
+        ],
+        [
+          "UIQA526-M-02",
+          false
+        ],
+        [
+          "UIQA526-M-03",
+          false
+        ],
+        [
+          "UIQA526-M-04",
+          false
+        ],
+        [
+          "UIQA526-M-05",
+          false
+        ],
+        [
+          "UIQA526-M-06",
+          false
+        ],
+        [
+          "UIQA526-M-07",
+          false
+        ],
+        [
+          "UIQA526-M-08",
+          false
+        ],
+        [
+          "UIQA526-M-09",
+          false
+        ],
+        [
+          "UIQA526-M-10",
+          false
+        ],
+        [
+          "UIQA526-M-11",
+          false
+        ],
+        [
+          "UIQA526-M-12",
+          false
+        ],
+        [
+          "UIQA526-M-13",
+          false
+        ],
+        [
+          "UIQA526-M-14",
+          false
+        ],
+        [
+          "QA261112-MISC01",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "项目编码",
+            "项目名称",
+            "分类",
+            "默认分摊",
+            "状态"
+          ],
+          "rows": [
+            "UIQA526-M-01 UIQA526 未启用测试项目 1 办公费用 手工分摊 停用",
+            "UIQA526-M-02 UIQA526 未启用测试项目 2 办公费用 手工分摊 停用",
+            "UIQA526-M-03 UIQA526 未启用测试项目 3 办公费用 手工分摊 停用",
+            "UIQA526-M-04 UIQA526 未启用测试项目 4 办公费用 手工分摊 停用",
+            "UIQA526-M-05 UIQA526 未启用测试项目 5 办公费用 手工分摊 停用",
+            "UIQA526-M-06 UIQA526 未启用测试项目 6 办公费用 手工分摊 停用",
+            "UIQA526-M-07 UIQA526 未启用测试项目 7 办公费用 手工分摊 停用",
+            "UIQA526-M-08 UIQA526 未启用测试项目 8 办公费用 手工分摊 停用",
+            "UIQA526-M-09 UIQA526 未启用测试项目 9 办公费用 手工分摊 停用",
+            "UIQA526-M-10 UIQA526 未启用测试项目 10 办公费用 手工分摊 停用",
+            "UIQA526-M-11 UIQA526 未启用测试项目 11 办公费用 手工分摊 停用",
+            "UIQA526-M-12 UIQA526 未启用测试项目 12 办公费用 手工分摊 停用",
+            "UIQA526-M-13 UIQA526 未启用测试项目 13 办公费用 手工分摊 停用",
+            "UIQA526-M-14 UIQA526 未启用测试项目 14 办公费用 手工分摊 停用",
+            "QA261112-MISC01 QA261112 测试杂费 其他杂费 手工分摊 启用"
+          ],
+          "pager": "共 15 条\n1\n50 条/页",
+          "sorting": 0
+        },
+        {
+          "heads": [
+            "分摊单号",
+            "杂费项目",
+            "分类",
+            "出运单",
+            "客户",
+            "业务员",
+            "分摊日",
+            "金额",
+            "方式"
+          ],
+          "rows": [
+            "MFA-SN2JDU QA261112 测试杂费 其他杂费 SP-DAEPEG QA261112 测试客户 - 2026-11-12 USD 5.00 手工分摊"
+          ],
+          "pager": "共 1 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ],
+      "dialog": "新增杂费项目项目编码项目名称分类办公费用默认分摊方式手工分摊启用项目备注取消保存项目"
+    },
+    "saved": "screenshots/UIQA526-M-14-saved-1440.png",
+    "after": 15,
+    "row": "UIQA526-M-14 UIQA526 未启用测试项目 14 办公费用 手工分摊 停用",
+    "detail": {
+      "route": "/finance/misc/8e49d1e5-8af6-453b-a05f-21d0641f25a9?returnTo=%2Ffinance%2Fmisc",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n杂费管理\n72\n杂费管理\n单票杂费分摊\n当前项目\nUIQA526 未启用测试项目 14\n分类\n办公费用\n默认方式\n手工分摊\n状态\n停用\n分摊单号\n项目编码\n出运单号\n按出货单号或客户检索\n业务员姓名\n按姓名或账号检索业务员\n分摊日期\n金额\n币种\n分摊方式\n手工分摊\n分摊依据\n备注\n保存分摊",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "杂费管理",
+          false
+        ],
+        [
+          "保存分摊",
+          true
+        ]
+      ],
+      "tables": []
+    },
+    "detailShot": "screenshots/UIQA526-M-14-details-1440.png",
+    "field": "UIQA526-M-14",
+    "complete": true
+  },
+  {
+    "token": "UIQA526-M-15",
+    "name": "UIQA526 未启用测试项目 15",
+    "route": "/finance/misc",
+    "build": "index-Ck1qdGfq.js",
+    "time": "2026-12-17T10:02:42.552Z",
+    "view": [
+      1440,
+      900
+    ],
+    "before": 15,
+    "draft": {
+      "text": "新增杂费项目\n项目编码\n项目名称\n分类\n办公费用\n默认分摊方式\n手工分摊\n启用项目\n备注\n取消\n保存项目",
+      "fields": [
+        "UIQA526-M-15",
+        "UIQA526 未启用测试项目 15",
+        "",
+        "",
+        false,
+        "UIQA526 测试档案，不启用、不分摊、不关联业务单"
+      ],
+      "busy": false,
+      "message": []
+    },
+    "filled": "screenshots/UIQA526-M-15-disabled-1440.png",
+    "reply": {
+      "text": "新增杂费项目项目编码项目名称分类办公费用默认分摊方式手工分摊启用项目备注取消保存项目",
+      "fields": [
+        "UIQA526-M-15",
+        "UIQA526 未启用测试项目 15",
+        "",
+        "",
+        false,
+        "UIQA526 测试档案，不启用、不分摊、不关联业务单"
+      ],
+      "busy": true,
+      "message": [
+        "已配置杂费项目 UIQA526 未启用测试项目 15"
+      ]
+    },
+    "afterSave": {
+      "route": "/finance/misc",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n杂费管理\n72\n已配置杂费项目 UIQA526 未启用测试项目 15\n杂费项目配置\n项目搜索\n项目分类\n全部分类\n启停状态\n全部状态\n查询\n新增杂费\n项目编码\t项目名称\t分类\t默认分摊\t状态\n\n项目编码\n\t\n项目名称\n\t\n分类\n\t\n默认分摊\n\t\n状态\n\nUIQA526-M-01\tUIQA526 未启用测试项目 1\t办公费用\t手工分摊\t停用\nUIQA526-M-02\tUIQA526 未启用测试项目 2\t办公费用\t手工分摊\t停用\nUIQA526-M-03\tUIQA526 未启用测试项目 3\t办公费用\t手工分摊\t停用\nUIQA526-M-04\tUIQA526 未启用测试项目 4\t办公费用\t手工分摊\t停用\nUIQA526-M-05\tUIQA526 未启用测试项目 5\t办公费用\t手工分摊\t停用\nUIQA526-M-06\tUIQA526 未启用测试项目 6\t办公费用\t手工分摊\t停用\nUIQA526-M-07\tUIQA526 未启用测试项目 7\t办公费用\t手工分摊\t停用\nUIQA526-M-08\tUIQA526 未启用测试项目 8\t办公费用\t手工分摊\t停用\nUIQA526-M-09\tUIQA526 未启用测试项目 9\t办公费用\t手工分摊\t停用\nUIQA526-M-10\tUIQA526 未启用测试项目 10\t办公费用\t手工分摊\t停用\nUIQA526-M-11\tUIQA526 未启用测试项目 11\t办公费用\t手工分摊\t停用\nUIQA526-M-12\tUIQA526 未启用测试项目 12\t办公费用\t手工分摊\t停用\nUIQA526-M-13\tUIQA526 未启用测试项目 13\t办公费用\t手工分摊\t停用\nUIQA526-M-14\tUIQA526 未启用测试项目 14\t办公费用\t手工分摊\t停用\nUIQA526-M-15\tUIQA526 未启用测试项目 15\t办公费用\t手工分摊\t停用\nQA261112-MISC01\tQA261112 测试杂费\t其他杂费\t手工分摊\t启用\n共 16 条\n1\n50 条/页\n杂费分摊查询\n分摊搜索\n分类\n全部分类\n出运单号\n业务员姓名\n按姓名或账号检索业务员\n查询\n分摊记录 1 条\nUSD 5.00\n已进入单票利润成本\n分摊单号\t杂费项目\t分类\t出运单\t客户\t业务员\t分摊日\t金额\t方式\n\n分摊单号\n\t\n杂费项目\n\t\n分类\n\t\n出运单\n\t\n客户\n\t\n业务员\n\t\n分摊日\n\t\n金额\n\t\n方式\n\nMFA-SN2JDU\tQA261112 测试杂费\t其他杂费\tSP-DAEPEG\tQA261112 测试客户\t-\t2026-11-12\tUSD 5.00\t手工分摊\n共 1 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "新增杂费",
+          false
+        ],
+        [
+          "UIQA526-M-01",
+          false
+        ],
+        [
+          "UIQA526-M-02",
+          false
+        ],
+        [
+          "UIQA526-M-03",
+          false
+        ],
+        [
+          "UIQA526-M-04",
+          false
+        ],
+        [
+          "UIQA526-M-05",
+          false
+        ],
+        [
+          "UIQA526-M-06",
+          false
+        ],
+        [
+          "UIQA526-M-07",
+          false
+        ],
+        [
+          "UIQA526-M-08",
+          false
+        ],
+        [
+          "UIQA526-M-09",
+          false
+        ],
+        [
+          "UIQA526-M-10",
+          false
+        ],
+        [
+          "UIQA526-M-11",
+          false
+        ],
+        [
+          "UIQA526-M-12",
+          false
+        ],
+        [
+          "UIQA526-M-13",
+          false
+        ],
+        [
+          "UIQA526-M-14",
+          false
+        ],
+        [
+          "UIQA526-M-15",
+          false
+        ],
+        [
+          "QA261112-MISC01",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "项目编码",
+            "项目名称",
+            "分类",
+            "默认分摊",
+            "状态"
+          ],
+          "rows": [
+            "UIQA526-M-01 UIQA526 未启用测试项目 1 办公费用 手工分摊 停用",
+            "UIQA526-M-02 UIQA526 未启用测试项目 2 办公费用 手工分摊 停用",
+            "UIQA526-M-03 UIQA526 未启用测试项目 3 办公费用 手工分摊 停用",
+            "UIQA526-M-04 UIQA526 未启用测试项目 4 办公费用 手工分摊 停用",
+            "UIQA526-M-05 UIQA526 未启用测试项目 5 办公费用 手工分摊 停用",
+            "UIQA526-M-06 UIQA526 未启用测试项目 6 办公费用 手工分摊 停用",
+            "UIQA526-M-07 UIQA526 未启用测试项目 7 办公费用 手工分摊 停用",
+            "UIQA526-M-08 UIQA526 未启用测试项目 8 办公费用 手工分摊 停用",
+            "UIQA526-M-09 UIQA526 未启用测试项目 9 办公费用 手工分摊 停用",
+            "UIQA526-M-10 UIQA526 未启用测试项目 10 办公费用 手工分摊 停用",
+            "UIQA526-M-11 UIQA526 未启用测试项目 11 办公费用 手工分摊 停用",
+            "UIQA526-M-12 UIQA526 未启用测试项目 12 办公费用 手工分摊 停用",
+            "UIQA526-M-13 UIQA526 未启用测试项目 13 办公费用 手工分摊 停用",
+            "UIQA526-M-14 UIQA526 未启用测试项目 14 办公费用 手工分摊 停用",
+            "UIQA526-M-15 UIQA526 未启用测试项目 15 办公费用 手工分摊 停用",
+            "QA261112-MISC01 QA261112 测试杂费 其他杂费 手工分摊 启用"
+          ],
+          "pager": "共 16 条\n1\n50 条/页",
+          "sorting": 0
+        },
+        {
+          "heads": [
+            "分摊单号",
+            "杂费项目",
+            "分类",
+            "出运单",
+            "客户",
+            "业务员",
+            "分摊日",
+            "金额",
+            "方式"
+          ],
+          "rows": [
+            "MFA-SN2JDU QA261112 测试杂费 其他杂费 SP-DAEPEG QA261112 测试客户 - 2026-11-12 USD 5.00 手工分摊"
+          ],
+          "pager": "共 1 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ],
+      "dialog": "新增杂费项目项目编码项目名称分类办公费用默认分摊方式手工分摊启用项目备注取消保存项目"
+    },
+    "saved": "screenshots/UIQA526-M-15-saved-1440.png",
+    "after": 16,
+    "row": "UIQA526-M-15 UIQA526 未启用测试项目 15 办公费用 手工分摊 停用",
+    "detail": {
+      "route": "/finance/misc/c0cad91b-d3d8-45f0-b60b-053e6ee0d43a?returnTo=%2Ffinance%2Fmisc",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n杂费管理\n72\n杂费管理\n单票杂费分摊\n当前项目\nUIQA526 未启用测试项目 15\n分类\n办公费用\n默认方式\n手工分摊\n状态\n停用\n分摊单号\n项目编码\n出运单号\n按出货单号或客户检索\n业务员姓名\n按姓名或账号检索业务员\n分摊日期\n金额\n币种\n分摊方式\n手工分摊\n分摊依据\n备注\n保存分摊",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "杂费管理",
+          false
+        ],
+        [
+          "保存分摊",
+          true
+        ]
+      ],
+      "tables": []
+    },
+    "detailShot": "screenshots/UIQA526-M-15-details-1440.png",
+    "field": "UIQA526-M-15",
+    "complete": true
+  },
+  {
+    "token": "UIQA526-M-16",
+    "name": "UIQA526 未启用测试项目 16",
+    "route": "/finance/misc",
+    "build": "index-Ck1qdGfq.js",
+    "time": "2026-12-17T10:02:47.973Z",
+    "view": [
+      1440,
+      900
+    ],
+    "before": 16,
+    "draft": {
+      "text": "新增杂费项目\n项目编码\n项目名称\n分类\n办公费用\n默认分摊方式\n手工分摊\n启用项目\n备注\n取消\n保存项目",
+      "fields": [
+        "UIQA526-M-16",
+        "UIQA526 未启用测试项目 16",
+        "",
+        "",
+        false,
+        "UIQA526 测试档案，不启用、不分摊、不关联业务单"
+      ],
+      "busy": false,
+      "message": []
+    },
+    "filled": "screenshots/UIQA526-M-16-disabled-1440.png",
+    "reply": {
+      "text": "新增杂费项目项目编码项目名称分类办公费用默认分摊方式手工分摊启用项目备注取消保存项目",
+      "fields": [
+        "UIQA526-M-16",
+        "UIQA526 未启用测试项目 16",
+        "",
+        "",
+        false,
+        "UIQA526 测试档案，不启用、不分摊、不关联业务单"
+      ],
+      "busy": true,
+      "message": [
+        "已配置杂费项目 UIQA526 未启用测试项目 16"
+      ]
+    },
+    "afterSave": {
+      "route": "/finance/misc",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n杂费管理\n72\n已配置杂费项目 UIQA526 未启用测试项目 16\n杂费项目配置\n项目搜索\n项目分类\n全部分类\n启停状态\n全部状态\n查询\n新增杂费\n项目编码\t项目名称\t分类\t默认分摊\t状态\n\n项目编码\n\t\n项目名称\n\t\n分类\n\t\n默认分摊\n\t\n状态\n\nUIQA526-M-01\tUIQA526 未启用测试项目 1\t办公费用\t手工分摊\t停用\nUIQA526-M-02\tUIQA526 未启用测试项目 2\t办公费用\t手工分摊\t停用\nUIQA526-M-03\tUIQA526 未启用测试项目 3\t办公费用\t手工分摊\t停用\nUIQA526-M-04\tUIQA526 未启用测试项目 4\t办公费用\t手工分摊\t停用\nUIQA526-M-05\tUIQA526 未启用测试项目 5\t办公费用\t手工分摊\t停用\nUIQA526-M-06\tUIQA526 未启用测试项目 6\t办公费用\t手工分摊\t停用\nUIQA526-M-07\tUIQA526 未启用测试项目 7\t办公费用\t手工分摊\t停用\nUIQA526-M-08\tUIQA526 未启用测试项目 8\t办公费用\t手工分摊\t停用\nUIQA526-M-09\tUIQA526 未启用测试项目 9\t办公费用\t手工分摊\t停用\nUIQA526-M-10\tUIQA526 未启用测试项目 10\t办公费用\t手工分摊\t停用\nUIQA526-M-11\tUIQA526 未启用测试项目 11\t办公费用\t手工分摊\t停用\nUIQA526-M-12\tUIQA526 未启用测试项目 12\t办公费用\t手工分摊\t停用\nUIQA526-M-13\tUIQA526 未启用测试项目 13\t办公费用\t手工分摊\t停用\nUIQA526-M-14\tUIQA526 未启用测试项目 14\t办公费用\t手工分摊\t停用\nUIQA526-M-15\tUIQA526 未启用测试项目 15\t办公费用\t手工分摊\t停用\nUIQA526-M-16\tUIQA526 未启用测试项目 16\t办公费用\t手工分摊\t停用\nQA261112-MISC01\tQA261112 测试杂费\t其他杂费\t手工分摊\t启用\n共 17 条\n1\n50 条/页\n杂费分摊查询\n分摊搜索\n分类\n全部分类\n出运单号\n业务员姓名\n按姓名或账号检索业务员\n查询\n分摊记录 1 条\nUSD 5.00\n已进入单票利润成本\n分摊单号\t杂费项目\t分类\t出运单\t客户\t业务员\t分摊日\t金额\t方式\n\n分摊单号\n\t\n杂费项目\n\t\n分类\n\t\n出运单\n\t\n客户\n\t\n业务员\n\t\n分摊日\n\t\n金额\n\t\n方式\n\nMFA-SN2JDU\tQA261112 测试杂费\t其他杂费\tSP-DAEPEG\tQA261112 测试客户\t-\t2026-11-12\tUSD 5.00\t手工分摊\n共 1 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "新增杂费",
+          false
+        ],
+        [
+          "UIQA526-M-01",
+          false
+        ],
+        [
+          "UIQA526-M-02",
+          false
+        ],
+        [
+          "UIQA526-M-03",
+          false
+        ],
+        [
+          "UIQA526-M-04",
+          false
+        ],
+        [
+          "UIQA526-M-05",
+          false
+        ],
+        [
+          "UIQA526-M-06",
+          false
+        ],
+        [
+          "UIQA526-M-07",
+          false
+        ],
+        [
+          "UIQA526-M-08",
+          false
+        ],
+        [
+          "UIQA526-M-09",
+          false
+        ],
+        [
+          "UIQA526-M-10",
+          false
+        ],
+        [
+          "UIQA526-M-11",
+          false
+        ],
+        [
+          "UIQA526-M-12",
+          false
+        ],
+        [
+          "UIQA526-M-13",
+          false
+        ],
+        [
+          "UIQA526-M-14",
+          false
+        ],
+        [
+          "UIQA526-M-15",
+          false
+        ],
+        [
+          "UIQA526-M-16",
+          false
+        ],
+        [
+          "QA261112-MISC01",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "项目编码",
+            "项目名称",
+            "分类",
+            "默认分摊",
+            "状态"
+          ],
+          "rows": [
+            "UIQA526-M-01 UIQA526 未启用测试项目 1 办公费用 手工分摊 停用",
+            "UIQA526-M-02 UIQA526 未启用测试项目 2 办公费用 手工分摊 停用",
+            "UIQA526-M-03 UIQA526 未启用测试项目 3 办公费用 手工分摊 停用",
+            "UIQA526-M-04 UIQA526 未启用测试项目 4 办公费用 手工分摊 停用",
+            "UIQA526-M-05 UIQA526 未启用测试项目 5 办公费用 手工分摊 停用",
+            "UIQA526-M-06 UIQA526 未启用测试项目 6 办公费用 手工分摊 停用",
+            "UIQA526-M-07 UIQA526 未启用测试项目 7 办公费用 手工分摊 停用",
+            "UIQA526-M-08 UIQA526 未启用测试项目 8 办公费用 手工分摊 停用",
+            "UIQA526-M-09 UIQA526 未启用测试项目 9 办公费用 手工分摊 停用",
+            "UIQA526-M-10 UIQA526 未启用测试项目 10 办公费用 手工分摊 停用",
+            "UIQA526-M-11 UIQA526 未启用测试项目 11 办公费用 手工分摊 停用",
+            "UIQA526-M-12 UIQA526 未启用测试项目 12 办公费用 手工分摊 停用",
+            "UIQA526-M-13 UIQA526 未启用测试项目 13 办公费用 手工分摊 停用",
+            "UIQA526-M-14 UIQA526 未启用测试项目 14 办公费用 手工分摊 停用",
+            "UIQA526-M-15 UIQA526 未启用测试项目 15 办公费用 手工分摊 停用",
+            "UIQA526-M-16 UIQA526 未启用测试项目 16 办公费用 手工分摊 停用",
+            "QA261112-MISC01 QA261112 测试杂费 其他杂费 手工分摊 启用"
+          ],
+          "pager": "共 17 条\n1\n50 条/页",
+          "sorting": 0
+        },
+        {
+          "heads": [
+            "分摊单号",
+            "杂费项目",
+            "分类",
+            "出运单",
+            "客户",
+            "业务员",
+            "分摊日",
+            "金额",
+            "方式"
+          ],
+          "rows": [
+            "MFA-SN2JDU QA261112 测试杂费 其他杂费 SP-DAEPEG QA261112 测试客户 - 2026-11-12 USD 5.00 手工分摊"
+          ],
+          "pager": "共 1 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ],
+      "dialog": "新增杂费项目项目编码项目名称分类办公费用默认分摊方式手工分摊启用项目备注取消保存项目"
+    },
+    "saved": "screenshots/UIQA526-M-16-saved-1440.png",
+    "after": 17,
+    "row": "UIQA526-M-16 UIQA526 未启用测试项目 16 办公费用 手工分摊 停用",
+    "detail": {
+      "route": "/finance/misc/faaaff41-8a44-4774-858f-f8a2a7fb8f12?returnTo=%2Ffinance%2Fmisc",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n杂费管理\n72\n杂费管理\n单票杂费分摊\n当前项目\nUIQA526 未启用测试项目 16\n分类\n办公费用\n默认方式\n手工分摊\n状态\n停用\n分摊单号\n项目编码\n出运单号\n按出货单号或客户检索\n业务员姓名\n按姓名或账号检索业务员\n分摊日期\n金额\n币种\n分摊方式\n手工分摊\n分摊依据\n备注\n保存分摊",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "杂费管理",
+          false
+        ],
+        [
+          "保存分摊",
+          true
+        ]
+      ],
+      "tables": []
+    },
+    "detailShot": "screenshots/UIQA526-M-16-details-1440.png",
+    "field": "UIQA526-M-16",
+    "complete": true
+  },
+  {
+    "token": "UIQA526-M-17",
+    "name": "UIQA526 未启用测试项目 17",
+    "route": "/finance/misc",
+    "build": "index-Ck1qdGfq.js",
+    "time": "2026-12-17T10:02:53.690Z",
+    "view": [
+      1440,
+      900
+    ],
+    "before": 17,
+    "draft": {
+      "text": "新增杂费项目\n项目编码\n项目名称\n分类\n办公费用\n默认分摊方式\n手工分摊\n启用项目\n备注\n取消\n保存项目",
+      "fields": [
+        "UIQA526-M-17",
+        "UIQA526 未启用测试项目 17",
+        "",
+        "",
+        false,
+        "UIQA526 测试档案，不启用、不分摊、不关联业务单"
+      ],
+      "busy": false,
+      "message": []
+    },
+    "filled": "screenshots/UIQA526-M-17-disabled-1440.png",
+    "reply": {
+      "text": "新增杂费项目项目编码项目名称分类办公费用默认分摊方式手工分摊启用项目备注取消保存项目",
+      "fields": [
+        "UIQA526-M-17",
+        "UIQA526 未启用测试项目 17",
+        "",
+        "",
+        false,
+        "UIQA526 测试档案，不启用、不分摊、不关联业务单"
+      ],
+      "busy": true,
+      "message": [
+        "已配置杂费项目 UIQA526 未启用测试项目 17"
+      ]
+    },
+    "afterSave": {
+      "route": "/finance/misc",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n杂费管理\n72\n已配置杂费项目 UIQA526 未启用测试项目 17\n杂费项目配置\n项目搜索\n项目分类\n全部分类\n启停状态\n全部状态\n查询\n新增杂费\n项目编码\t项目名称\t分类\t默认分摊\t状态\n\n项目编码\n\t\n项目名称\n\t\n分类\n\t\n默认分摊\n\t\n状态\n\nUIQA526-M-01\tUIQA526 未启用测试项目 1\t办公费用\t手工分摊\t停用\nUIQA526-M-02\tUIQA526 未启用测试项目 2\t办公费用\t手工分摊\t停用\nUIQA526-M-03\tUIQA526 未启用测试项目 3\t办公费用\t手工分摊\t停用\nUIQA526-M-04\tUIQA526 未启用测试项目 4\t办公费用\t手工分摊\t停用\nUIQA526-M-05\tUIQA526 未启用测试项目 5\t办公费用\t手工分摊\t停用\nUIQA526-M-06\tUIQA526 未启用测试项目 6\t办公费用\t手工分摊\t停用\nUIQA526-M-07\tUIQA526 未启用测试项目 7\t办公费用\t手工分摊\t停用\nUIQA526-M-08\tUIQA526 未启用测试项目 8\t办公费用\t手工分摊\t停用\nUIQA526-M-09\tUIQA526 未启用测试项目 9\t办公费用\t手工分摊\t停用\nUIQA526-M-10\tUIQA526 未启用测试项目 10\t办公费用\t手工分摊\t停用\nUIQA526-M-11\tUIQA526 未启用测试项目 11\t办公费用\t手工分摊\t停用\nUIQA526-M-12\tUIQA526 未启用测试项目 12\t办公费用\t手工分摊\t停用\nUIQA526-M-13\tUIQA526 未启用测试项目 13\t办公费用\t手工分摊\t停用\nUIQA526-M-14\tUIQA526 未启用测试项目 14\t办公费用\t手工分摊\t停用\nUIQA526-M-15\tUIQA526 未启用测试项目 15\t办公费用\t手工分摊\t停用\nUIQA526-M-16\tUIQA526 未启用测试项目 16\t办公费用\t手工分摊\t停用\nUIQA526-M-17\tUIQA526 未启用测试项目 17\t办公费用\t手工分摊\t停用\nQA261112-MISC01\tQA261112 测试杂费\t其他杂费\t手工分摊\t启用\n共 18 条\n1\n50 条/页\n杂费分摊查询\n分摊搜索\n分类\n全部分类\n出运单号\n业务员姓名\n按姓名或账号检索业务员\n查询\n分摊记录 1 条\nUSD 5.00\n已进入单票利润成本\n分摊单号\t杂费项目\t分类\t出运单\t客户\t业务员\t分摊日\t金额\t方式\n\n分摊单号\n\t\n杂费项目\n\t\n分类\n\t\n出运单\n\t\n客户\n\t\n业务员\n\t\n分摊日\n\t\n金额\n\t\n方式\n\nMFA-SN2JDU\tQA261112 测试杂费\t其他杂费\tSP-DAEPEG\tQA261112 测试客户\t-\t2026-11-12\tUSD 5.00\t手工分摊\n共 1 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "新增杂费",
+          false
+        ],
+        [
+          "UIQA526-M-01",
+          false
+        ],
+        [
+          "UIQA526-M-02",
+          false
+        ],
+        [
+          "UIQA526-M-03",
+          false
+        ],
+        [
+          "UIQA526-M-04",
+          false
+        ],
+        [
+          "UIQA526-M-05",
+          false
+        ],
+        [
+          "UIQA526-M-06",
+          false
+        ],
+        [
+          "UIQA526-M-07",
+          false
+        ],
+        [
+          "UIQA526-M-08",
+          false
+        ],
+        [
+          "UIQA526-M-09",
+          false
+        ],
+        [
+          "UIQA526-M-10",
+          false
+        ],
+        [
+          "UIQA526-M-11",
+          false
+        ],
+        [
+          "UIQA526-M-12",
+          false
+        ],
+        [
+          "UIQA526-M-13",
+          false
+        ],
+        [
+          "UIQA526-M-14",
+          false
+        ],
+        [
+          "UIQA526-M-15",
+          false
+        ],
+        [
+          "UIQA526-M-16",
+          false
+        ],
+        [
+          "UIQA526-M-17",
+          false
+        ],
+        [
+          "QA261112-MISC01",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "项目编码",
+            "项目名称",
+            "分类",
+            "默认分摊",
+            "状态"
+          ],
+          "rows": [
+            "UIQA526-M-01 UIQA526 未启用测试项目 1 办公费用 手工分摊 停用",
+            "UIQA526-M-02 UIQA526 未启用测试项目 2 办公费用 手工分摊 停用",
+            "UIQA526-M-03 UIQA526 未启用测试项目 3 办公费用 手工分摊 停用",
+            "UIQA526-M-04 UIQA526 未启用测试项目 4 办公费用 手工分摊 停用",
+            "UIQA526-M-05 UIQA526 未启用测试项目 5 办公费用 手工分摊 停用",
+            "UIQA526-M-06 UIQA526 未启用测试项目 6 办公费用 手工分摊 停用",
+            "UIQA526-M-07 UIQA526 未启用测试项目 7 办公费用 手工分摊 停用",
+            "UIQA526-M-08 UIQA526 未启用测试项目 8 办公费用 手工分摊 停用",
+            "UIQA526-M-09 UIQA526 未启用测试项目 9 办公费用 手工分摊 停用",
+            "UIQA526-M-10 UIQA526 未启用测试项目 10 办公费用 手工分摊 停用",
+            "UIQA526-M-11 UIQA526 未启用测试项目 11 办公费用 手工分摊 停用",
+            "UIQA526-M-12 UIQA526 未启用测试项目 12 办公费用 手工分摊 停用",
+            "UIQA526-M-13 UIQA526 未启用测试项目 13 办公费用 手工分摊 停用",
+            "UIQA526-M-14 UIQA526 未启用测试项目 14 办公费用 手工分摊 停用",
+            "UIQA526-M-15 UIQA526 未启用测试项目 15 办公费用 手工分摊 停用",
+            "UIQA526-M-16 UIQA526 未启用测试项目 16 办公费用 手工分摊 停用",
+            "UIQA526-M-17 UIQA526 未启用测试项目 17 办公费用 手工分摊 停用",
+            "QA261112-MISC01 QA261112 测试杂费 其他杂费 手工分摊 启用"
+          ],
+          "pager": "共 18 条\n1\n50 条/页",
+          "sorting": 0
+        },
+        {
+          "heads": [
+            "分摊单号",
+            "杂费项目",
+            "分类",
+            "出运单",
+            "客户",
+            "业务员",
+            "分摊日",
+            "金额",
+            "方式"
+          ],
+          "rows": [
+            "MFA-SN2JDU QA261112 测试杂费 其他杂费 SP-DAEPEG QA261112 测试客户 - 2026-11-12 USD 5.00 手工分摊"
+          ],
+          "pager": "共 1 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ],
+      "dialog": "新增杂费项目项目编码项目名称分类办公费用默认分摊方式手工分摊启用项目备注取消保存项目"
+    },
+    "saved": "screenshots/UIQA526-M-17-saved-1440.png",
+    "after": 18,
+    "row": "UIQA526-M-17 UIQA526 未启用测试项目 17 办公费用 手工分摊 停用",
+    "detail": {
+      "route": "/finance/misc/18016b9d-9ceb-484e-942f-54c9e761eded?returnTo=%2Ffinance%2Fmisc",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n杂费管理\n72\n杂费管理\n单票杂费分摊\n当前项目\nUIQA526 未启用测试项目 17\n分类\n办公费用\n默认方式\n手工分摊\n状态\n停用\n分摊单号\n项目编码\n出运单号\n按出货单号或客户检索\n业务员姓名\n按姓名或账号检索业务员\n分摊日期\n金额\n币种\n分摊方式\n手工分摊\n分摊依据\n备注\n保存分摊",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "杂费管理",
+          false
+        ],
+        [
+          "保存分摊",
+          true
+        ]
+      ],
+      "tables": []
+    },
+    "detailShot": "screenshots/UIQA526-M-17-details-1440.png",
+    "field": "UIQA526-M-17",
+    "complete": true
+  },
+  {
+    "token": "UIQA526-M-18",
+    "name": "UIQA526 未启用测试项目 18",
+    "route": "/finance/misc",
+    "build": "index-Ck1qdGfq.js",
+    "time": "2026-12-17T10:02:59.520Z",
+    "view": [
+      1440,
+      900
+    ],
+    "before": 18,
+    "draft": {
+      "text": "新增杂费项目\n项目编码\n项目名称\n分类\n办公费用\n默认分摊方式\n手工分摊\n启用项目\n备注\n取消\n保存项目",
+      "fields": [
+        "UIQA526-M-18",
+        "UIQA526 未启用测试项目 18",
+        "",
+        "",
+        false,
+        "UIQA526 测试档案，不启用、不分摊、不关联业务单"
+      ],
+      "busy": false,
+      "message": []
+    },
+    "filled": "screenshots/UIQA526-M-18-disabled-1440.png",
+    "reply": {
+      "text": "新增杂费项目项目编码项目名称分类办公费用默认分摊方式手工分摊启用项目备注取消保存项目",
+      "fields": [
+        "UIQA526-M-18",
+        "UIQA526 未启用测试项目 18",
+        "",
+        "",
+        false,
+        "UIQA526 测试档案，不启用、不分摊、不关联业务单"
+      ],
+      "busy": true,
+      "message": [
+        "已配置杂费项目 UIQA526 未启用测试项目 18"
+      ]
+    },
+    "afterSave": {
+      "route": "/finance/misc",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n杂费管理\n72\n已配置杂费项目 UIQA526 未启用测试项目 18\n杂费项目配置\n项目搜索\n项目分类\n全部分类\n启停状态\n全部状态\n查询\n新增杂费\n项目编码\t项目名称\t分类\t默认分摊\t状态\n\n项目编码\n\t\n项目名称\n\t\n分类\n\t\n默认分摊\n\t\n状态\n\nUIQA526-M-01\tUIQA526 未启用测试项目 1\t办公费用\t手工分摊\t停用\nUIQA526-M-02\tUIQA526 未启用测试项目 2\t办公费用\t手工分摊\t停用\nUIQA526-M-03\tUIQA526 未启用测试项目 3\t办公费用\t手工分摊\t停用\nUIQA526-M-04\tUIQA526 未启用测试项目 4\t办公费用\t手工分摊\t停用\nUIQA526-M-05\tUIQA526 未启用测试项目 5\t办公费用\t手工分摊\t停用\nUIQA526-M-06\tUIQA526 未启用测试项目 6\t办公费用\t手工分摊\t停用\nUIQA526-M-07\tUIQA526 未启用测试项目 7\t办公费用\t手工分摊\t停用\nUIQA526-M-08\tUIQA526 未启用测试项目 8\t办公费用\t手工分摊\t停用\nUIQA526-M-09\tUIQA526 未启用测试项目 9\t办公费用\t手工分摊\t停用\nUIQA526-M-10\tUIQA526 未启用测试项目 10\t办公费用\t手工分摊\t停用\nUIQA526-M-11\tUIQA526 未启用测试项目 11\t办公费用\t手工分摊\t停用\nUIQA526-M-12\tUIQA526 未启用测试项目 12\t办公费用\t手工分摊\t停用\nUIQA526-M-13\tUIQA526 未启用测试项目 13\t办公费用\t手工分摊\t停用\nUIQA526-M-14\tUIQA526 未启用测试项目 14\t办公费用\t手工分摊\t停用\nUIQA526-M-15\tUIQA526 未启用测试项目 15\t办公费用\t手工分摊\t停用\nUIQA526-M-16\tUIQA526 未启用测试项目 16\t办公费用\t手工分摊\t停用\nUIQA526-M-17\tUIQA526 未启用测试项目 17\t办公费用\t手工分摊\t停用\nUIQA526-M-18\tUIQA526 未启用测试项目 18\t办公费用\t手工分摊\t停用\nQA261112-MISC01\tQA261112 测试杂费\t其他杂费\t手工分摊\t启用\n共 19 条\n1\n50 条/页\n杂费分摊查询\n分摊搜索\n分类\n全部分类\n出运单号\n业务员姓名\n按姓名或账号检索业务员\n查询\n分摊记录 1 条\nUSD 5.00\n已进入单票利润成本\n分摊单号\t杂费项目\t分类\t出运单\t客户\t业务员\t分摊日\t金额\t方式\n\n分摊单号\n\t\n杂费项目\n\t\n分类\n\t\n出运单\n\t\n客户\n\t\n业务员\n\t\n分摊日\n\t\n金额\n\t\n方式\n\nMFA-SN2JDU\tQA261112 测试杂费\t其他杂费\tSP-DAEPEG\tQA261112 测试客户\t-\t2026-11-12\tUSD 5.00\t手工分摊\n共 1 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "新增杂费",
+          false
+        ],
+        [
+          "UIQA526-M-01",
+          false
+        ],
+        [
+          "UIQA526-M-02",
+          false
+        ],
+        [
+          "UIQA526-M-03",
+          false
+        ],
+        [
+          "UIQA526-M-04",
+          false
+        ],
+        [
+          "UIQA526-M-05",
+          false
+        ],
+        [
+          "UIQA526-M-06",
+          false
+        ],
+        [
+          "UIQA526-M-07",
+          false
+        ],
+        [
+          "UIQA526-M-08",
+          false
+        ],
+        [
+          "UIQA526-M-09",
+          false
+        ],
+        [
+          "UIQA526-M-10",
+          false
+        ],
+        [
+          "UIQA526-M-11",
+          false
+        ],
+        [
+          "UIQA526-M-12",
+          false
+        ],
+        [
+          "UIQA526-M-13",
+          false
+        ],
+        [
+          "UIQA526-M-14",
+          false
+        ],
+        [
+          "UIQA526-M-15",
+          false
+        ],
+        [
+          "UIQA526-M-16",
+          false
+        ],
+        [
+          "UIQA526-M-17",
+          false
+        ],
+        [
+          "UIQA526-M-18",
+          false
+        ],
+        [
+          "QA261112-MISC01",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "项目编码",
+            "项目名称",
+            "分类",
+            "默认分摊",
+            "状态"
+          ],
+          "rows": [
+            "UIQA526-M-01 UIQA526 未启用测试项目 1 办公费用 手工分摊 停用",
+            "UIQA526-M-02 UIQA526 未启用测试项目 2 办公费用 手工分摊 停用",
+            "UIQA526-M-03 UIQA526 未启用测试项目 3 办公费用 手工分摊 停用",
+            "UIQA526-M-04 UIQA526 未启用测试项目 4 办公费用 手工分摊 停用",
+            "UIQA526-M-05 UIQA526 未启用测试项目 5 办公费用 手工分摊 停用",
+            "UIQA526-M-06 UIQA526 未启用测试项目 6 办公费用 手工分摊 停用",
+            "UIQA526-M-07 UIQA526 未启用测试项目 7 办公费用 手工分摊 停用",
+            "UIQA526-M-08 UIQA526 未启用测试项目 8 办公费用 手工分摊 停用",
+            "UIQA526-M-09 UIQA526 未启用测试项目 9 办公费用 手工分摊 停用",
+            "UIQA526-M-10 UIQA526 未启用测试项目 10 办公费用 手工分摊 停用",
+            "UIQA526-M-11 UIQA526 未启用测试项目 11 办公费用 手工分摊 停用",
+            "UIQA526-M-12 UIQA526 未启用测试项目 12 办公费用 手工分摊 停用",
+            "UIQA526-M-13 UIQA526 未启用测试项目 13 办公费用 手工分摊 停用",
+            "UIQA526-M-14 UIQA526 未启用测试项目 14 办公费用 手工分摊 停用",
+            "UIQA526-M-15 UIQA526 未启用测试项目 15 办公费用 手工分摊 停用",
+            "UIQA526-M-16 UIQA526 未启用测试项目 16 办公费用 手工分摊 停用",
+            "UIQA526-M-17 UIQA526 未启用测试项目 17 办公费用 手工分摊 停用",
+            "UIQA526-M-18 UIQA526 未启用测试项目 18 办公费用 手工分摊 停用",
+            "QA261112-MISC01 QA261112 测试杂费 其他杂费 手工分摊 启用"
+          ],
+          "pager": "共 19 条\n1\n50 条/页",
+          "sorting": 0
+        },
+        {
+          "heads": [
+            "分摊单号",
+            "杂费项目",
+            "分类",
+            "出运单",
+            "客户",
+            "业务员",
+            "分摊日",
+            "金额",
+            "方式"
+          ],
+          "rows": [
+            "MFA-SN2JDU QA261112 测试杂费 其他杂费 SP-DAEPEG QA261112 测试客户 - 2026-11-12 USD 5.00 手工分摊"
+          ],
+          "pager": "共 1 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ],
+      "dialog": "新增杂费项目项目编码项目名称分类办公费用默认分摊方式手工分摊启用项目备注取消保存项目"
+    },
+    "saved": "screenshots/UIQA526-M-18-saved-1440.png",
+    "after": 19,
+    "row": "UIQA526-M-18 UIQA526 未启用测试项目 18 办公费用 手工分摊 停用",
+    "detail": {
+      "route": "/finance/misc/b2c5bfff-f904-4ce7-83f7-02e9787b0383?returnTo=%2Ffinance%2Fmisc",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n杂费管理\n72\n杂费管理\n单票杂费分摊\n当前项目\nUIQA526 未启用测试项目 18\n分类\n办公费用\n默认方式\n手工分摊\n状态\n停用\n分摊单号\n项目编码\n出运单号\n按出货单号或客户检索\n业务员姓名\n按姓名或账号检索业务员\n分摊日期\n金额\n币种\n分摊方式\n手工分摊\n分摊依据\n备注\n保存分摊",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "杂费管理",
+          false
+        ],
+        [
+          "保存分摊",
+          true
+        ]
+      ],
+      "tables": []
+    },
+    "detailShot": "screenshots/UIQA526-M-18-details-1440.png",
+    "field": "UIQA526-M-18",
+    "complete": true
+  },
+  {
+    "token": "UIQA526-M-19",
+    "name": "UIQA526 未启用测试项目 19",
+    "route": "/finance/misc",
+    "build": "index-Ck1qdGfq.js",
+    "time": "2026-12-17T10:03:05.432Z",
+    "view": [
+      1440,
+      900
+    ],
+    "before": 19,
+    "draft": {
+      "text": "新增杂费项目\n项目编码\n项目名称\n分类\n办公费用\n默认分摊方式\n手工分摊\n启用项目\n备注\n取消\n保存项目",
+      "fields": [
+        "UIQA526-M-19",
+        "UIQA526 未启用测试项目 19",
+        "",
+        "",
+        false,
+        "UIQA526 测试档案，不启用、不分摊、不关联业务单"
+      ],
+      "busy": false,
+      "message": []
+    },
+    "filled": "screenshots/UIQA526-M-19-disabled-1440.png",
+    "reply": {
+      "text": "新增杂费项目项目编码项目名称分类办公费用默认分摊方式手工分摊启用项目备注取消保存项目",
+      "fields": [
+        "UIQA526-M-19",
+        "UIQA526 未启用测试项目 19",
+        "",
+        "",
+        false,
+        "UIQA526 测试档案，不启用、不分摊、不关联业务单"
+      ],
+      "busy": true,
+      "message": [
+        "已配置杂费项目 UIQA526 未启用测试项目 19"
+      ]
+    },
+    "afterSave": {
+      "route": "/finance/misc",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n杂费管理\n72\n已配置杂费项目 UIQA526 未启用测试项目 19\n杂费项目配置\n项目搜索\n项目分类\n全部分类\n启停状态\n全部状态\n查询\n新增杂费\n项目编码\t项目名称\t分类\t默认分摊\t状态\n\n项目编码\n\t\n项目名称\n\t\n分类\n\t\n默认分摊\n\t\n状态\n\nUIQA526-M-01\tUIQA526 未启用测试项目 1\t办公费用\t手工分摊\t停用\nUIQA526-M-02\tUIQA526 未启用测试项目 2\t办公费用\t手工分摊\t停用\nUIQA526-M-03\tUIQA526 未启用测试项目 3\t办公费用\t手工分摊\t停用\nUIQA526-M-04\tUIQA526 未启用测试项目 4\t办公费用\t手工分摊\t停用\nUIQA526-M-05\tUIQA526 未启用测试项目 5\t办公费用\t手工分摊\t停用\nUIQA526-M-06\tUIQA526 未启用测试项目 6\t办公费用\t手工分摊\t停用\nUIQA526-M-07\tUIQA526 未启用测试项目 7\t办公费用\t手工分摊\t停用\nUIQA526-M-08\tUIQA526 未启用测试项目 8\t办公费用\t手工分摊\t停用\nUIQA526-M-09\tUIQA526 未启用测试项目 9\t办公费用\t手工分摊\t停用\nUIQA526-M-10\tUIQA526 未启用测试项目 10\t办公费用\t手工分摊\t停用\nUIQA526-M-11\tUIQA526 未启用测试项目 11\t办公费用\t手工分摊\t停用\nUIQA526-M-12\tUIQA526 未启用测试项目 12\t办公费用\t手工分摊\t停用\nUIQA526-M-13\tUIQA526 未启用测试项目 13\t办公费用\t手工分摊\t停用\nUIQA526-M-14\tUIQA526 未启用测试项目 14\t办公费用\t手工分摊\t停用\nUIQA526-M-15\tUIQA526 未启用测试项目 15\t办公费用\t手工分摊\t停用\nUIQA526-M-16\tUIQA526 未启用测试项目 16\t办公费用\t手工分摊\t停用\nUIQA526-M-17\tUIQA526 未启用测试项目 17\t办公费用\t手工分摊\t停用\nUIQA526-M-18\tUIQA526 未启用测试项目 18\t办公费用\t手工分摊\t停用\nUIQA526-M-19\tUIQA526 未启用测试项目 19\t办公费用\t手工分摊\t停用\nQA261112-MISC01\tQA261112 测试杂费\t其他杂费\t手工分摊\t启用\n共 20 条\n1\n50 条/页\n杂费分摊查询\n分摊搜索\n分类\n全部分类\n出运单号\n业务员姓名\n按姓名或账号检索业务员\n查询\n分摊记录 1 条\nUSD 5.00\n已进入单票利润成本\n分摊单号\t杂费项目\t分类\t出运单\t客户\t业务员\t分摊日\t金额\t方式\n\n分摊单号\n\t\n杂费项目\n\t\n分类\n\t\n出运单\n\t\n客户\n\t\n业务员\n\t\n分摊日\n\t\n金额\n\t\n方式\n\nMFA-SN2JDU\tQA261112 测试杂费\t其他杂费\tSP-DAEPEG\tQA261112 测试客户\t-\t2026-11-12\tUSD 5.00\t手工分摊\n共 1 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "新增杂费",
+          false
+        ],
+        [
+          "UIQA526-M-01",
+          false
+        ],
+        [
+          "UIQA526-M-02",
+          false
+        ],
+        [
+          "UIQA526-M-03",
+          false
+        ],
+        [
+          "UIQA526-M-04",
+          false
+        ],
+        [
+          "UIQA526-M-05",
+          false
+        ],
+        [
+          "UIQA526-M-06",
+          false
+        ],
+        [
+          "UIQA526-M-07",
+          false
+        ],
+        [
+          "UIQA526-M-08",
+          false
+        ],
+        [
+          "UIQA526-M-09",
+          false
+        ],
+        [
+          "UIQA526-M-10",
+          false
+        ],
+        [
+          "UIQA526-M-11",
+          false
+        ],
+        [
+          "UIQA526-M-12",
+          false
+        ],
+        [
+          "UIQA526-M-13",
+          false
+        ],
+        [
+          "UIQA526-M-14",
+          false
+        ],
+        [
+          "UIQA526-M-15",
+          false
+        ],
+        [
+          "UIQA526-M-16",
+          false
+        ],
+        [
+          "UIQA526-M-17",
+          false
+        ],
+        [
+          "UIQA526-M-18",
+          false
+        ],
+        [
+          "UIQA526-M-19",
+          false
+        ],
+        [
+          "QA261112-MISC01",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "项目编码",
+            "项目名称",
+            "分类",
+            "默认分摊",
+            "状态"
+          ],
+          "rows": [
+            "UIQA526-M-01 UIQA526 未启用测试项目 1 办公费用 手工分摊 停用",
+            "UIQA526-M-02 UIQA526 未启用测试项目 2 办公费用 手工分摊 停用",
+            "UIQA526-M-03 UIQA526 未启用测试项目 3 办公费用 手工分摊 停用",
+            "UIQA526-M-04 UIQA526 未启用测试项目 4 办公费用 手工分摊 停用",
+            "UIQA526-M-05 UIQA526 未启用测试项目 5 办公费用 手工分摊 停用",
+            "UIQA526-M-06 UIQA526 未启用测试项目 6 办公费用 手工分摊 停用",
+            "UIQA526-M-07 UIQA526 未启用测试项目 7 办公费用 手工分摊 停用",
+            "UIQA526-M-08 UIQA526 未启用测试项目 8 办公费用 手工分摊 停用",
+            "UIQA526-M-09 UIQA526 未启用测试项目 9 办公费用 手工分摊 停用",
+            "UIQA526-M-10 UIQA526 未启用测试项目 10 办公费用 手工分摊 停用",
+            "UIQA526-M-11 UIQA526 未启用测试项目 11 办公费用 手工分摊 停用",
+            "UIQA526-M-12 UIQA526 未启用测试项目 12 办公费用 手工分摊 停用",
+            "UIQA526-M-13 UIQA526 未启用测试项目 13 办公费用 手工分摊 停用",
+            "UIQA526-M-14 UIQA526 未启用测试项目 14 办公费用 手工分摊 停用",
+            "UIQA526-M-15 UIQA526 未启用测试项目 15 办公费用 手工分摊 停用",
+            "UIQA526-M-16 UIQA526 未启用测试项目 16 办公费用 手工分摊 停用",
+            "UIQA526-M-17 UIQA526 未启用测试项目 17 办公费用 手工分摊 停用",
+            "UIQA526-M-18 UIQA526 未启用测试项目 18 办公费用 手工分摊 停用",
+            "UIQA526-M-19 UIQA526 未启用测试项目 19 办公费用 手工分摊 停用",
+            "QA261112-MISC01 QA261112 测试杂费 其他杂费 手工分摊 启用"
+          ],
+          "pager": "共 20 条\n1\n50 条/页",
+          "sorting": 0
+        },
+        {
+          "heads": [
+            "分摊单号",
+            "杂费项目",
+            "分类",
+            "出运单",
+            "客户",
+            "业务员",
+            "分摊日",
+            "金额",
+            "方式"
+          ],
+          "rows": [
+            "MFA-SN2JDU QA261112 测试杂费 其他杂费 SP-DAEPEG QA261112 测试客户 - 2026-11-12 USD 5.00 手工分摊"
+          ],
+          "pager": "共 1 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ],
+      "dialog": "新增杂费项目项目编码项目名称分类办公费用默认分摊方式手工分摊启用项目备注取消保存项目"
+    },
+    "saved": "screenshots/UIQA526-M-19-saved-1440.png",
+    "after": 20,
+    "row": "UIQA526-M-19 UIQA526 未启用测试项目 19 办公费用 手工分摊 停用",
+    "detail": {
+      "route": "/finance/misc/464b9c27-1c0c-4848-81cd-56c250b4ee4c?returnTo=%2Ffinance%2Fmisc",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n杂费管理\n72\n杂费管理\n单票杂费分摊\n当前项目\nUIQA526 未启用测试项目 19\n分类\n办公费用\n默认方式\n手工分摊\n状态\n停用\n分摊单号\n项目编码\n出运单号\n按出货单号或客户检索\n业务员姓名\n按姓名或账号检索业务员\n分摊日期\n金额\n币种\n分摊方式\n手工分摊\n分摊依据\n备注\n保存分摊",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "杂费管理",
+          false
+        ],
+        [
+          "保存分摊",
+          true
+        ]
+      ],
+      "tables": []
+    },
+    "detailShot": "screenshots/UIQA526-M-19-details-1440.png",
+    "field": "UIQA526-M-19",
+    "complete": true
+  },
+  {
+    "token": "UIQA526-M-20",
+    "name": "UIQA526 未启用测试项目 20",
+    "route": "/finance/misc",
+    "build": "index-Ck1qdGfq.js",
+    "time": "2026-12-17T10:03:12.132Z",
+    "view": [
+      1440,
+      900
+    ],
+    "before": 20,
+    "draft": {
+      "text": "新增杂费项目\n项目编码\n项目名称\n分类\n办公费用\n默认分摊方式\n手工分摊\n启用项目\n备注\n取消\n保存项目",
+      "fields": [
+        "UIQA526-M-20",
+        "UIQA526 未启用测试项目 20",
+        "",
+        "",
+        false,
+        "UIQA526 测试档案，不启用、不分摊、不关联业务单"
+      ],
+      "busy": false,
+      "message": []
+    },
+    "filled": "screenshots/UIQA526-M-20-disabled-1440.png",
+    "reply": {
+      "text": "新增杂费项目项目编码项目名称分类办公费用默认分摊方式手工分摊启用项目备注取消保存项目",
+      "fields": [
+        "UIQA526-M-20",
+        "UIQA526 未启用测试项目 20",
+        "",
+        "",
+        false,
+        "UIQA526 测试档案，不启用、不分摊、不关联业务单"
+      ],
+      "busy": true,
+      "message": [
+        "已配置杂费项目 UIQA526 未启用测试项目 20"
+      ]
+    },
+    "afterSave": {
+      "route": "/finance/misc",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n杂费管理\n72\n已配置杂费项目 UIQA526 未启用测试项目 20\n杂费项目配置\n项目搜索\n项目分类\n全部分类\n启停状态\n全部状态\n查询\n新增杂费\n项目编码\t项目名称\t分类\t默认分摊\t状态\n\n项目编码\n\t\n项目名称\n\t\n分类\n\t\n默认分摊\n\t\n状态\n\nUIQA526-M-01\tUIQA526 未启用测试项目 1\t办公费用\t手工分摊\t停用\nUIQA526-M-02\tUIQA526 未启用测试项目 2\t办公费用\t手工分摊\t停用\nUIQA526-M-03\tUIQA526 未启用测试项目 3\t办公费用\t手工分摊\t停用\nUIQA526-M-04\tUIQA526 未启用测试项目 4\t办公费用\t手工分摊\t停用\nUIQA526-M-05\tUIQA526 未启用测试项目 5\t办公费用\t手工分摊\t停用\nUIQA526-M-06\tUIQA526 未启用测试项目 6\t办公费用\t手工分摊\t停用\nUIQA526-M-07\tUIQA526 未启用测试项目 7\t办公费用\t手工分摊\t停用\nUIQA526-M-08\tUIQA526 未启用测试项目 8\t办公费用\t手工分摊\t停用\nUIQA526-M-09\tUIQA526 未启用测试项目 9\t办公费用\t手工分摊\t停用\nUIQA526-M-10\tUIQA526 未启用测试项目 10\t办公费用\t手工分摊\t停用\nUIQA526-M-11\tUIQA526 未启用测试项目 11\t办公费用\t手工分摊\t停用\nUIQA526-M-12\tUIQA526 未启用测试项目 12\t办公费用\t手工分摊\t停用\nUIQA526-M-13\tUIQA526 未启用测试项目 13\t办公费用\t手工分摊\t停用\nUIQA526-M-14\tUIQA526 未启用测试项目 14\t办公费用\t手工分摊\t停用\nUIQA526-M-15\tUIQA526 未启用测试项目 15\t办公费用\t手工分摊\t停用\nUIQA526-M-16\tUIQA526 未启用测试项目 16\t办公费用\t手工分摊\t停用\nUIQA526-M-17\tUIQA526 未启用测试项目 17\t办公费用\t手工分摊\t停用\nUIQA526-M-18\tUIQA526 未启用测试项目 18\t办公费用\t手工分摊\t停用\nUIQA526-M-19\tUIQA526 未启用测试项目 19\t办公费用\t手工分摊\t停用\nUIQA526-M-20\tUIQA526 未启用测试项目 20\t办公费用\t手工分摊\t停用\nQA261112-MISC01\tQA261112 测试杂费\t其他杂费\t手工分摊\t启用\n共 21 条\n1\n50 条/页\n杂费分摊查询\n分摊搜索\n分类\n全部分类\n出运单号\n业务员姓名\n按姓名或账号检索业务员\n查询\n分摊记录 1 条\nUSD 5.00\n已进入单票利润成本\n分摊单号\t杂费项目\t分类\t出运单\t客户\t业务员\t分摊日\t金额\t方式\n\n分摊单号\n\t\n杂费项目\n\t\n分类\n\t\n出运单\n\t\n客户\n\t\n业务员\n\t\n分摊日\n\t\n金额\n\t\n方式\n\nMFA-SN2JDU\tQA261112 测试杂费\t其他杂费\tSP-DAEPEG\tQA261112 测试客户\t-\t2026-11-12\tUSD 5.00\t手工分摊\n共 1 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "新增杂费",
+          false
+        ],
+        [
+          "UIQA526-M-01",
+          false
+        ],
+        [
+          "UIQA526-M-02",
+          false
+        ],
+        [
+          "UIQA526-M-03",
+          false
+        ],
+        [
+          "UIQA526-M-04",
+          false
+        ],
+        [
+          "UIQA526-M-05",
+          false
+        ],
+        [
+          "UIQA526-M-06",
+          false
+        ],
+        [
+          "UIQA526-M-07",
+          false
+        ],
+        [
+          "UIQA526-M-08",
+          false
+        ],
+        [
+          "UIQA526-M-09",
+          false
+        ],
+        [
+          "UIQA526-M-10",
+          false
+        ],
+        [
+          "UIQA526-M-11",
+          false
+        ],
+        [
+          "UIQA526-M-12",
+          false
+        ],
+        [
+          "UIQA526-M-13",
+          false
+        ],
+        [
+          "UIQA526-M-14",
+          false
+        ],
+        [
+          "UIQA526-M-15",
+          false
+        ],
+        [
+          "UIQA526-M-16",
+          false
+        ],
+        [
+          "UIQA526-M-17",
+          false
+        ],
+        [
+          "UIQA526-M-18",
+          false
+        ],
+        [
+          "UIQA526-M-19",
+          false
+        ],
+        [
+          "UIQA526-M-20",
+          false
+        ],
+        [
+          "QA261112-MISC01",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "项目编码",
+            "项目名称",
+            "分类",
+            "默认分摊",
+            "状态"
+          ],
+          "rows": [
+            "UIQA526-M-01 UIQA526 未启用测试项目 1 办公费用 手工分摊 停用",
+            "UIQA526-M-02 UIQA526 未启用测试项目 2 办公费用 手工分摊 停用",
+            "UIQA526-M-03 UIQA526 未启用测试项目 3 办公费用 手工分摊 停用",
+            "UIQA526-M-04 UIQA526 未启用测试项目 4 办公费用 手工分摊 停用",
+            "UIQA526-M-05 UIQA526 未启用测试项目 5 办公费用 手工分摊 停用",
+            "UIQA526-M-06 UIQA526 未启用测试项目 6 办公费用 手工分摊 停用",
+            "UIQA526-M-07 UIQA526 未启用测试项目 7 办公费用 手工分摊 停用",
+            "UIQA526-M-08 UIQA526 未启用测试项目 8 办公费用 手工分摊 停用",
+            "UIQA526-M-09 UIQA526 未启用测试项目 9 办公费用 手工分摊 停用",
+            "UIQA526-M-10 UIQA526 未启用测试项目 10 办公费用 手工分摊 停用",
+            "UIQA526-M-11 UIQA526 未启用测试项目 11 办公费用 手工分摊 停用",
+            "UIQA526-M-12 UIQA526 未启用测试项目 12 办公费用 手工分摊 停用",
+            "UIQA526-M-13 UIQA526 未启用测试项目 13 办公费用 手工分摊 停用",
+            "UIQA526-M-14 UIQA526 未启用测试项目 14 办公费用 手工分摊 停用",
+            "UIQA526-M-15 UIQA526 未启用测试项目 15 办公费用 手工分摊 停用",
+            "UIQA526-M-16 UIQA526 未启用测试项目 16 办公费用 手工分摊 停用",
+            "UIQA526-M-17 UIQA526 未启用测试项目 17 办公费用 手工分摊 停用",
+            "UIQA526-M-18 UIQA526 未启用测试项目 18 办公费用 手工分摊 停用",
+            "UIQA526-M-19 UIQA526 未启用测试项目 19 办公费用 手工分摊 停用",
+            "UIQA526-M-20 UIQA526 未启用测试项目 20 办公费用 手工分摊 停用",
+            "QA261112-MISC01 QA261112 测试杂费 其他杂费 手工分摊 启用"
+          ],
+          "pager": "共 21 条\n1\n50 条/页",
+          "sorting": 0
+        },
+        {
+          "heads": [
+            "分摊单号",
+            "杂费项目",
+            "分类",
+            "出运单",
+            "客户",
+            "业务员",
+            "分摊日",
+            "金额",
+            "方式"
+          ],
+          "rows": [
+            "MFA-SN2JDU QA261112 测试杂费 其他杂费 SP-DAEPEG QA261112 测试客户 - 2026-11-12 USD 5.00 手工分摊"
+          ],
+          "pager": "共 1 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ],
+      "dialog": "新增杂费项目项目编码项目名称分类办公费用默认分摊方式手工分摊启用项目备注取消保存项目"
+    },
+    "saved": "screenshots/UIQA526-M-20-saved-1440.png",
+    "after": 21,
+    "row": "UIQA526-M-20 UIQA526 未启用测试项目 20 办公费用 手工分摊 停用",
+    "detail": {
+      "route": "/finance/misc/23181f55-d844-468c-8324-bc4ce6ee8e32?returnTo=%2Ffinance%2Fmisc",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n杂费管理\n72\n杂费管理\n单票杂费分摊\n当前项目\nUIQA526 未启用测试项目 20\n分类\n办公费用\n默认方式\n手工分摊\n状态\n停用\n分摊单号\n项目编码\n出运单号\n按出货单号或客户检索\n业务员姓名\n按姓名或账号检索业务员\n分摊日期\n金额\n币种\n分摊方式\n手工分摊\n分摊依据\n备注\n保存分摊",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "杂费管理",
+          false
+        ],
+        [
+          "保存分摊",
+          true
+        ]
+      ],
+      "tables": []
+    },
+    "detailShot": "screenshots/UIQA526-M-20-details-1440.png",
+    "field": "UIQA526-M-20",
+    "complete": true
+  }
+]

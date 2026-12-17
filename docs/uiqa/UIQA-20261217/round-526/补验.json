@@ -1,0 +1,7720 @@
+[
+  {
+    "route": "/finance/receipts",
+    "id": "入口",
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-Ck1qdGfq.js",
+    "time": "2026-12-17T10:33:26.840Z",
+    "before": {
+      "heading": "水单录入",
+      "txt": "水单录入\n银行水单号\n收款日期\n付款人\n客户\n搜索客户编号或名称\n客户名称\n收款金额\n币种\n收款性质\n预收款\n收款银行账号\n银行流水号\n备注\n取消\n保存水单",
+      "buttons": [
+        [
+          "Close",
+          false
+        ],
+        [
+          "取消",
+          false
+        ],
+        [
+          "保存水单",
+          false
+        ]
+      ],
+      "fields": [
+        [
+          "银行水单号",
+          "text",
+          "",
+          true,
+          false,
+          false
+        ],
+        [
+          "收款日期",
+          "date",
+          "2026-12-17",
+          false,
+          false,
+          false
+        ],
+        [
+          "付款人",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "客户",
+          "search",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "客户名称",
+          "text",
+          "",
+          true,
+          false,
+          false
+        ],
+        [
+          "收款金额",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "币种",
+          "text",
+          "USD",
+          false,
+          false,
+          false
+        ],
+        [
+          "收款性质\n预收款",
+          "search",
+          "",
+          true,
+          false,
+          false
+        ],
+        [
+          "收款银行账号",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "银行流水号",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "备注",
+          "textarea",
+          "",
+          false,
+          false,
+          false
+        ]
+      ]
+    },
+    "start": "screenshots/verify-finance-receipts-open-1440.png",
+    "bottom": {
+      "heading": "水单录入",
+      "txt": "水单录入\n银行水单号\n收款日期\n付款人\n客户\n搜索客户编号或名称\n客户名称\n收款金额\n币种\n收款性质\n预收款\n收款银行账号\n银行流水号\n备注\n取消\n保存水单",
+      "buttons": [
+        [
+          "Close",
+          false
+        ],
+        [
+          "取消",
+          false
+        ],
+        [
+          "保存水单",
+          false
+        ]
+      ],
+      "fields": [
+        [
+          "银行水单号",
+          "text",
+          "",
+          true,
+          false,
+          false
+        ],
+        [
+          "收款日期",
+          "date",
+          "2026-12-17",
+          false,
+          false,
+          false
+        ],
+        [
+          "付款人",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "客户",
+          "search",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "客户名称",
+          "text",
+          "",
+          true,
+          false,
+          false
+        ],
+        [
+          "收款金额",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "币种",
+          "text",
+          "USD",
+          false,
+          false,
+          false
+        ],
+        [
+          "收款性质\n预收款",
+          "search",
+          "",
+          true,
+          false,
+          false
+        ],
+        [
+          "收款银行账号",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "银行流水号",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "备注",
+          "textarea",
+          "",
+          false,
+          false,
+          false
+        ]
+      ]
+    },
+    "endShot": "screenshots/verify-finance-receipts-end-1440.png",
+    "after": {
+      "route": "/finance/receipts",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n收款管理\n72\n银行水单列表\n水单搜索\n水单状态\n全部状态\n客户标识\n输入客户编号或名称\n查询\n水单录入\n本次列表 1 条\nUSD 100.00\n未分摊 USD -20.00\n水单号\t状态\t性质\t收款日\t付款人\t客户\t金额\t未分摊\n\n水单号\n\t\n状态\n\t\n性质\n\t\n收款日\n\t\n付款人\n\t\n客户\n\t\n金额\n\t\n未分摊\n\nBR-MWYV53\t已分摊\t普通收款\t2026-11-12\tQA261112 测试客户\tQA261112 测试客户\tUSD 100.00\tUSD -20.00超额分摊\n共 1 条\n1\n50 条/页\n应收账款查询\n应收搜索\n出口合同号\n发票号\n查询\n本次列表 1 条\nUSD 392.50\n出口合同\t客户\t业务员\t合同金额\t已收款\t应收余额\t状态\n\n出口合同\n\t\n客户\n\t\n业务员\n\t\n合同金额\n\t\n已收款\n\t\n应收余额\n\t\n状态\n\nEC-F8D7RX\tQA261112 测试客户\t系统管理员\tUSD 512.50\tUSD 120.00\tUSD 392.50\t部分收款\n共 1 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "水单录入",
+          false
+        ],
+        [
+          "BR-MWYV53",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "水单号",
+            "状态",
+            "性质",
+            "收款日",
+            "付款人",
+            "客户",
+            "金额",
+            "未分摊"
+          ],
+          "rows": [
+            "BR-MWYV53 已分摊 普通收款 2026-11-12 QA261112 测试客户 QA261112 测试客户 USD 100.00 USD -20.00超额分摊"
+          ],
+          "pager": "共 1 条\n1\n50 条/页",
+          "sorting": 0
+        },
+        {
+          "heads": [
+            "出口合同",
+            "客户",
+            "业务员",
+            "合同金额",
+            "已收款",
+            "应收余额",
+            "状态"
+          ],
+          "rows": [
+            "EC-F8D7RX QA261112 测试客户 系统管理员 USD 512.50 USD 120.00 USD 392.50 部分收款"
+          ],
+          "pager": "共 1 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ],
+      "dialog": "水单录入银行水单号收款日期付款人客户搜索客户编号或名称客户名称收款金额币种收款性质预收款收款银行账号银行流水号备注取消保存水单"
+    },
+    "closed": {
+      "tag": "BUTTON",
+      "name": "水单录入",
+      "inside": false,
+      "hit": true,
+      "b": [
+        1287.953125,
+        176.6484375,
+        111.046875,
+        36
+      ],
+      "outline": "rgb(145, 202, 255) solid 3px",
+      "shadow": "color(srgb 0.192157 0.356863 0.839216 / 0.16) 0px 0px 0px 2px",
+      "mask": false
+    },
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/finance/receipts",
+    "id": "入口",
+    "view": [
+      1280,
+      720
+    ],
+    "build": "index-Ck1qdGfq.js",
+    "time": "2026-12-17T10:33:30.364Z",
+    "before": {
+      "heading": "水单录入",
+      "txt": "水单录入\n银行水单号\n收款日期\n付款人\n客户\n搜索客户编号或名称\n客户名称\n收款金额\n币种\n收款性质\n预收款\n收款银行账号\n银行流水号\n备注\n取消\n保存水单",
+      "buttons": [
+        [
+          "Close",
+          false
+        ],
+        [
+          "取消",
+          false
+        ],
+        [
+          "保存水单",
+          false
+        ]
+      ],
+      "fields": [
+        [
+          "银行水单号",
+          "text",
+          "",
+          true,
+          false,
+          false
+        ],
+        [
+          "收款日期",
+          "date",
+          "2026-12-17",
+          false,
+          false,
+          false
+        ],
+        [
+          "付款人",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "客户",
+          "search",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "客户名称",
+          "text",
+          "",
+          true,
+          false,
+          false
+        ],
+        [
+          "收款金额",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "币种",
+          "text",
+          "USD",
+          false,
+          false,
+          false
+        ],
+        [
+          "收款性质\n预收款",
+          "search",
+          "",
+          true,
+          false,
+          false
+        ],
+        [
+          "收款银行账号",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "银行流水号",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "备注",
+          "textarea",
+          "",
+          false,
+          false,
+          false
+        ]
+      ]
+    },
+    "start": "screenshots/verify-finance-receipts-open-1280.png",
+    "bottom": {
+      "heading": "水单录入",
+      "txt": "水单录入\n银行水单号\n收款日期\n付款人\n客户\n搜索客户编号或名称\n客户名称\n收款金额\n币种\n收款性质\n预收款\n收款银行账号\n银行流水号\n备注\n取消\n保存水单",
+      "buttons": [
+        [
+          "Close",
+          false
+        ],
+        [
+          "取消",
+          false
+        ],
+        [
+          "保存水单",
+          false
+        ]
+      ],
+      "fields": [
+        [
+          "银行水单号",
+          "text",
+          "",
+          true,
+          false,
+          false
+        ],
+        [
+          "收款日期",
+          "date",
+          "2026-12-17",
+          false,
+          false,
+          false
+        ],
+        [
+          "付款人",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "客户",
+          "search",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "客户名称",
+          "text",
+          "",
+          true,
+          false,
+          false
+        ],
+        [
+          "收款金额",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "币种",
+          "text",
+          "USD",
+          false,
+          false,
+          false
+        ],
+        [
+          "收款性质\n预收款",
+          "search",
+          "",
+          true,
+          false,
+          false
+        ],
+        [
+          "收款银行账号",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "银行流水号",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "备注",
+          "textarea",
+          "",
+          false,
+          false,
+          false
+        ]
+      ]
+    },
+    "endShot": "screenshots/verify-finance-receipts-end-1280.png",
+    "after": {
+      "route": "/finance/receipts",
+      "size": [
+        1280,
+        720
+      ],
+      "body": "业务模块\n\n收款管理\n72\n银行水单列表\n水单搜索\n水单状态\n全部状态\n客户标识\n输入客户编号或名称\n查询\n水单录入\n本次列表 1 条\nUSD 100.00\n未分摊 USD -20.00\n水单号\t状态\t性质\t收款日\t付款人\t客户\t金额\t未分摊\n\n水单号\n\t\n状态\n\t\n性质\n\t\n收款日\n\t\n付款人\n\t\n客户\n\t\n金额\n\t\n未分摊\n\nBR-MWYV53\t已分摊\t普通收款\t2026-11-12\tQA261112 测试客户\tQA261112 测试客户\tUSD 100.00\tUSD -20.00超额分摊\n共 1 条\n1\n50 条/页\n应收账款查询\n应收搜索\n出口合同号\n发票号\n查询\n本次列表 1 条\nUSD 392.50\n出口合同\t客户\t业务员\t合同金额\t已收款\t应收余额\t状态\n\n出口合同\n\t\n客户\n\t\n业务员\n\t\n合同金额\n\t\n已收款\n\t\n应收余额\n\t\n状态\n\nEC-F8D7RX\tQA261112 测试客户\t系统管理员\tUSD 512.50\tUSD 120.00\tUSD 392.50\t部分收款\n共 1 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "水单录入",
+          false
+        ],
+        [
+          "BR-MWYV53",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "水单号",
+            "状态",
+            "性质",
+            "收款日",
+            "付款人",
+            "客户",
+            "金额",
+            "未分摊"
+          ],
+          "rows": [
+            "BR-MWYV53 已分摊 普通收款 2026-11-12 QA261112 测试客户 QA261112 测试客户 USD 100.00 USD -20.00超额分摊"
+          ],
+          "pager": "共 1 条\n1\n50 条/页",
+          "sorting": 0
+        },
+        {
+          "heads": [
+            "出口合同",
+            "客户",
+            "业务员",
+            "合同金额",
+            "已收款",
+            "应收余额",
+            "状态"
+          ],
+          "rows": [
+            "EC-F8D7RX QA261112 测试客户 系统管理员 USD 512.50 USD 120.00 USD 392.50 部分收款"
+          ],
+          "pager": "共 1 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ],
+      "dialog": "水单录入银行水单号收款日期付款人客户搜索客户编号或名称客户名称收款金额币种收款性质预收款收款银行账号银行流水号备注取消保存水单"
+    },
+    "closed": {
+      "tag": "BUTTON",
+      "name": "水单录入",
+      "inside": false,
+      "hit": true,
+      "b": [
+        1127.953125,
+        176.6484375,
+        111.046875,
+        36
+      ],
+      "outline": "rgb(145, 202, 255) solid 3px",
+      "shadow": "color(srgb 0.192157 0.356863 0.839216 / 0.16) 0px 0px 0px 2px",
+      "mask": false
+    },
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/finance/receipts",
+    "id": "入口",
+    "view": [
+      390,
+      844
+    ],
+    "build": "index-Ck1qdGfq.js",
+    "time": "2026-12-17T10:33:34.045Z",
+    "before": {
+      "heading": "水单录入",
+      "txt": "水单录入\n银行水单号\n收款日期\n付款人\n客户\n搜索客户编号或名称\n客户名称\n收款金额\n币种\n收款性质\n预收款\n收款银行账号\n银行流水号\n备注\n取消\n保存水单",
+      "buttons": [
+        [
+          "Close",
+          false
+        ],
+        [
+          "取消",
+          false
+        ],
+        [
+          "保存水单",
+          false
+        ]
+      ],
+      "fields": [
+        [
+          "银行水单号",
+          "text",
+          "",
+          true,
+          false,
+          false
+        ],
+        [
+          "收款日期",
+          "date",
+          "2026-12-17",
+          false,
+          false,
+          false
+        ],
+        [
+          "付款人",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "客户",
+          "search",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "客户名称",
+          "text",
+          "",
+          true,
+          false,
+          false
+        ],
+        [
+          "收款金额",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "币种",
+          "text",
+          "USD",
+          false,
+          false,
+          false
+        ],
+        [
+          "收款性质\n预收款",
+          "search",
+          "",
+          true,
+          false,
+          false
+        ],
+        [
+          "收款银行账号",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "银行流水号",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "备注",
+          "textarea",
+          "",
+          false,
+          false,
+          false
+        ]
+      ]
+    },
+    "start": "screenshots/verify-finance-receipts-open-390.png",
+    "bottom": {
+      "heading": "水单录入",
+      "txt": "水单录入\n银行水单号\n收款日期\n付款人\n客户\n搜索客户编号或名称\n客户名称\n收款金额\n币种\n收款性质\n预收款\n收款银行账号\n银行流水号\n备注\n取消\n保存水单",
+      "buttons": [
+        [
+          "Close",
+          false
+        ],
+        [
+          "取消",
+          false
+        ],
+        [
+          "保存水单",
+          false
+        ]
+      ],
+      "fields": [
+        [
+          "银行水单号",
+          "text",
+          "",
+          true,
+          false,
+          false
+        ],
+        [
+          "收款日期",
+          "date",
+          "2026-12-17",
+          false,
+          false,
+          false
+        ],
+        [
+          "付款人",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "客户",
+          "search",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "客户名称",
+          "text",
+          "",
+          true,
+          false,
+          false
+        ],
+        [
+          "收款金额",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "币种",
+          "text",
+          "USD",
+          false,
+          false,
+          false
+        ],
+        [
+          "收款性质\n预收款",
+          "search",
+          "",
+          true,
+          false,
+          false
+        ],
+        [
+          "收款银行账号",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "银行流水号",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "备注",
+          "textarea",
+          "",
+          false,
+          false,
+          false
+        ]
+      ]
+    },
+    "endShot": "screenshots/verify-finance-receipts-end-390.png",
+    "after": {
+      "route": "/finance/receipts",
+      "size": [
+        390,
+        844
+      ],
+      "body": "业务模块\n\n收款管理\n72\n银行水单列表\n水单搜索\n水单状态\n全部状态\n客户标识\n输入客户编号或名称\n查询\n水单录入\n本次列表 1 条\nUSD 100.00\n未分摊 USD -20.00\n水单号\t状态\t性质\t收款日\t付款人\t客户\t金额\t未分摊\n\n水单号\n\t\n状态\n\t\n性质\n\t\n收款日\n\t\n付款人\n\t\n客户\n\t\n金额\n\t\n未分摊\n\nBR-MWYV53\t已分摊\t普通收款\t2026-11-12\tQA261112 测试客户\tQA261112 测试客户\tUSD 100.00\tUSD -20.00超额分摊\n共 1 条\n1\n应收账款查询\n应收搜索\n出口合同号\n发票号\n查询\n本次列表 1 条\nUSD 392.50\n出口合同\t客户\t业务员\t合同金额\t已收款\t应收余额\t状态\n\n出口合同\n\t\n客户\n\t\n业务员\n\t\n合同金额\n\t\n已收款\n\t\n应收余额\n\t\n状态\n\nEC-F8D7RX\tQA261112 测试客户\t系统管理员\tUSD 512.50\tUSD 120.00\tUSD 392.50\t部分收款\n共 1 条\n1",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "水单录入",
+          false
+        ],
+        [
+          "BR-MWYV53",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "水单号",
+            "状态",
+            "性质",
+            "收款日",
+            "付款人",
+            "客户",
+            "金额",
+            "未分摊"
+          ],
+          "rows": [
+            "BR-MWYV53 已分摊 普通收款 2026-11-12 QA261112 测试客户 QA261112 测试客户 USD 100.00 USD -20.00超额分摊"
+          ],
+          "pager": "共 1 条\n1",
+          "sorting": 0
+        },
+        {
+          "heads": [
+            "出口合同",
+            "客户",
+            "业务员",
+            "合同金额",
+            "已收款",
+            "应收余额",
+            "状态"
+          ],
+          "rows": [
+            "EC-F8D7RX QA261112 测试客户 系统管理员 USD 512.50 USD 120.00 USD 392.50 部分收款"
+          ],
+          "pager": "共 1 条\n1",
+          "sorting": 0
+        }
+      ],
+      "dialog": "水单录入银行水单号收款日期付款人客户搜索客户编号或名称客户名称收款金额币种收款性质预收款收款银行账号银行流水号备注取消保存水单"
+    },
+    "closed": {
+      "tag": "BUTTON",
+      "name": "水单录入",
+      "inside": false,
+      "hit": true,
+      "b": [
+        199,
+        450.6953125,
+        160,
+        44
+      ],
+      "outline": "rgb(145, 202, 255) solid 3px",
+      "shadow": "color(srgb 0.192157 0.356863 0.839216 / 0.16) 0px 0px 0px 2px",
+      "mask": false
+    },
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/finance/payments",
+    "id": "入口",
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-Ck1qdGfq.js",
+    "time": "2026-12-17T10:33:38.215Z",
+    "before": {
+      "heading": "供应商发票登记",
+      "txt": "供应商发票登记\n供应商发票号\n发票日期\n供应商\n输入供应商编号或名称\n开票通知\n输入关键词搜索\n采购合同\n输入关键词搜索\n发票金额\n币种\n到期日\n备注\n取消\n登记供应商发票",
+      "buttons": [
+        [
+          "Close",
+          false
+        ],
+        [
+          "取消",
+          false
+        ],
+        [
+          "登记供应商发票",
+          false
+        ]
+      ],
+      "fields": [
+        [
+          "供应商发票号",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "发票日期",
+          "date",
+          "2026-12-17",
+          false,
+          false,
+          false
+        ],
+        [
+          "供应商",
+          "search",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "开票通知",
+          "search",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "采购合同",
+          "search",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "发票金额",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "币种",
+          "text",
+          "CNY",
+          false,
+          false,
+          false
+        ],
+        [
+          "到期日",
+          "date",
+          "2027-01-16",
+          false,
+          false,
+          false
+        ],
+        [
+          "备注",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ]
+      ]
+    },
+    "start": "screenshots/verify-finance-payments-open-1440.png",
+    "bottom": {
+      "heading": "供应商发票登记",
+      "txt": "供应商发票登记\n供应商发票号\n发票日期\n供应商\n输入供应商编号或名称\n开票通知\n输入关键词搜索\n采购合同\n输入关键词搜索\n发票金额\n币种\n到期日\n备注\n取消\n登记供应商发票",
+      "buttons": [
+        [
+          "Close",
+          false
+        ],
+        [
+          "取消",
+          false
+        ],
+        [
+          "登记供应商发票",
+          false
+        ]
+      ],
+      "fields": [
+        [
+          "供应商发票号",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "发票日期",
+          "date",
+          "2026-12-17",
+          false,
+          false,
+          false
+        ],
+        [
+          "供应商",
+          "search",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "开票通知",
+          "search",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "采购合同",
+          "search",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "发票金额",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "币种",
+          "text",
+          "CNY",
+          false,
+          false,
+          false
+        ],
+        [
+          "到期日",
+          "date",
+          "2027-01-16",
+          false,
+          false,
+          false
+        ],
+        [
+          "备注",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ]
+      ]
+    },
+    "endShot": "screenshots/verify-finance-payments-end-1440.png",
+    "after": {
+      "route": "/finance/payments",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n付款管理\n72\n供应商发票列表\n发票搜索\n付款状态\n全部状态\n供应商\n输入供应商编号或名称\n采购合同号\n查询\n发票登记\n供应商发票\t状态\t供应商\t采购合同\t发票金额\t已付\t未付\t超付\nUIQA-20261117-04-INV01\t已付清\tQA261112 测试供应商\tPC-HR36RU\tCNY 0.01\tCNY 0.01\tCNY 0.00\t-\nQA261112-INV01\t已付清\tQA261112 测试供应商\tPC-HR36RU\tRMB 100.00\tRMB 120.00\tRMB 0.00\tRMB 20.00\n共 2 条\n1\n50 条/页\n应付账款查询\n应付搜索\n应付状态\n全部状态\n供应商\n输入供应商编号或名称\n采购合同号\n查询\n供应商发票\t供应商\t采购合同\t发票金额\t已付款\t应付余额\t超付\t状态\nQA261112-INV01\tQA261112 测试供应商\tPC-HR36RU\tRMB 100.00\tRMB 120.00\tRMB 0.00\tRMB 20.00\t已付清\nUIQA-20261117-04-INV01\tQA261112 测试供应商\tPC-HR36RU\tCNY 0.01\tCNY 0.01\tCNY 0.00\t-\t已付清\n共 2 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "发票登记",
+          false
+        ],
+        [
+          "UIQA-20261117-04-INV01",
+          false
+        ],
+        [
+          "QA261112-INV01",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "供应商发票",
+            "状态",
+            "供应商",
+            "采购合同",
+            "发票金额",
+            "已付",
+            "未付",
+            "超付"
+          ],
+          "rows": [
+            "UIQA-20261117-04-INV01 已付清 QA261112 测试供应商 PC-HR36RU CNY 0.01 CNY 0.01 CNY 0.00 -",
+            "QA261112-INV01 已付清 QA261112 测试供应商 PC-HR36RU RMB 100.00 RMB 120.00 RMB 0.00 RMB 20.00"
+          ],
+          "pager": "共 2 条\n1\n50 条/页",
+          "sorting": 0
+        },
+        {
+          "heads": [
+            "供应商发票",
+            "供应商",
+            "采购合同",
+            "发票金额",
+            "已付款",
+            "应付余额",
+            "超付",
+            "状态"
+          ],
+          "rows": [
+            "QA261112-INV01 QA261112 测试供应商 PC-HR36RU RMB 100.00 RMB 120.00 RMB 0.00 RMB 20.00 已付清",
+            "UIQA-20261117-04-INV01 QA261112 测试供应商 PC-HR36RU CNY 0.01 CNY 0.01 CNY 0.00 - 已付清"
+          ],
+          "pager": "共 2 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ],
+      "dialog": "供应商发票登记供应商发票号发票日期供应商输入供应商编号或名称开票通知输入关键词搜索采购合同输入关键词搜索发票金额币种到期日备注取消登记供应商发票"
+    },
+    "closed": {
+      "tag": "BUTTON",
+      "name": "发票登记",
+      "inside": false,
+      "hit": true,
+      "b": [
+        1287.953125,
+        176.6484375,
+        111.046875,
+        36
+      ],
+      "outline": "rgb(145, 202, 255) solid 3px",
+      "shadow": "color(srgb 0.192157 0.356863 0.839216 / 0.16) 0px 0px 0px 2px",
+      "mask": false
+    },
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/finance/payments",
+    "id": "入口",
+    "view": [
+      1280,
+      720
+    ],
+    "build": "index-Ck1qdGfq.js",
+    "time": "2026-12-17T10:33:41.977Z",
+    "before": {
+      "heading": "供应商发票登记",
+      "txt": "供应商发票登记\n供应商发票号\n发票日期\n供应商\n输入供应商编号或名称\n开票通知\n输入关键词搜索\n采购合同\n输入关键词搜索\n发票金额\n币种\n到期日\n备注\n取消\n登记供应商发票",
+      "buttons": [
+        [
+          "Close",
+          false
+        ],
+        [
+          "取消",
+          false
+        ],
+        [
+          "登记供应商发票",
+          false
+        ]
+      ],
+      "fields": [
+        [
+          "供应商发票号",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "发票日期",
+          "date",
+          "2026-12-17",
+          false,
+          false,
+          false
+        ],
+        [
+          "供应商",
+          "search",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "开票通知",
+          "search",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "采购合同",
+          "search",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "发票金额",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "币种",
+          "text",
+          "CNY",
+          false,
+          false,
+          false
+        ],
+        [
+          "到期日",
+          "date",
+          "2027-01-16",
+          false,
+          false,
+          false
+        ],
+        [
+          "备注",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ]
+      ]
+    },
+    "start": "screenshots/verify-finance-payments-open-1280.png",
+    "bottom": {
+      "heading": "供应商发票登记",
+      "txt": "供应商发票登记\n供应商发票号\n发票日期\n供应商\n输入供应商编号或名称\n开票通知\n输入关键词搜索\n采购合同\n输入关键词搜索\n发票金额\n币种\n到期日\n备注\n取消\n登记供应商发票",
+      "buttons": [
+        [
+          "Close",
+          false
+        ],
+        [
+          "取消",
+          false
+        ],
+        [
+          "登记供应商发票",
+          false
+        ]
+      ],
+      "fields": [
+        [
+          "供应商发票号",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "发票日期",
+          "date",
+          "2026-12-17",
+          false,
+          false,
+          false
+        ],
+        [
+          "供应商",
+          "search",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "开票通知",
+          "search",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "采购合同",
+          "search",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "发票金额",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "币种",
+          "text",
+          "CNY",
+          false,
+          false,
+          false
+        ],
+        [
+          "到期日",
+          "date",
+          "2027-01-16",
+          false,
+          false,
+          false
+        ],
+        [
+          "备注",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ]
+      ]
+    },
+    "endShot": "screenshots/verify-finance-payments-end-1280.png",
+    "after": {
+      "route": "/finance/payments",
+      "size": [
+        1280,
+        720
+      ],
+      "body": "业务模块\n\n付款管理\n72\n供应商发票列表\n发票搜索\n付款状态\n全部状态\n供应商\n输入供应商编号或名称\n采购合同号\n查询\n发票登记\n供应商发票\t状态\t供应商\t采购合同\t发票金额\t已付\t未付\t超付\nUIQA-20261117-04-INV01\t已付清\tQA261112 测试供应商\tPC-HR36RU\tCNY 0.01\tCNY 0.01\tCNY 0.00\t-\nQA261112-INV01\t已付清\tQA261112 测试供应商\tPC-HR36RU\tRMB 100.00\tRMB 120.00\tRMB 0.00\tRMB 20.00\n共 2 条\n1\n50 条/页\n应付账款查询\n应付搜索\n应付状态\n全部状态\n供应商\n输入供应商编号或名称\n采购合同号\n查询\n供应商发票\t供应商\t采购合同\t发票金额\t已付款\t应付余额\t超付\t状态\nQA261112-INV01\tQA261112 测试供应商\tPC-HR36RU\tRMB 100.00\tRMB 120.00\tRMB 0.00\tRMB 20.00\t已付清\nUIQA-20261117-04-INV01\tQA261112 测试供应商\tPC-HR36RU\tCNY 0.01\tCNY 0.01\tCNY 0.00\t-\t已付清\n共 2 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "发票登记",
+          false
+        ],
+        [
+          "UIQA-20261117-04-INV01",
+          false
+        ],
+        [
+          "QA261112-INV01",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "供应商发票",
+            "状态",
+            "供应商",
+            "采购合同",
+            "发票金额",
+            "已付",
+            "未付",
+            "超付"
+          ],
+          "rows": [
+            "UIQA-20261117-04-INV01 已付清 QA261112 测试供应商 PC-HR36RU CNY 0.01 CNY 0.01 CNY 0.00 -",
+            "QA261112-INV01 已付清 QA261112 测试供应商 PC-HR36RU RMB 100.00 RMB 120.00 RMB 0.00 RMB 20.00"
+          ],
+          "pager": "共 2 条\n1\n50 条/页",
+          "sorting": 0
+        },
+        {
+          "heads": [
+            "供应商发票",
+            "供应商",
+            "采购合同",
+            "发票金额",
+            "已付款",
+            "应付余额",
+            "超付",
+            "状态"
+          ],
+          "rows": [
+            "QA261112-INV01 QA261112 测试供应商 PC-HR36RU RMB 100.00 RMB 120.00 RMB 0.00 RMB 20.00 已付清",
+            "UIQA-20261117-04-INV01 QA261112 测试供应商 PC-HR36RU CNY 0.01 CNY 0.01 CNY 0.00 - 已付清"
+          ],
+          "pager": "共 2 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ],
+      "dialog": "供应商发票登记供应商发票号发票日期供应商输入供应商编号或名称开票通知输入关键词搜索采购合同输入关键词搜索发票金额币种到期日备注取消登记供应商发票"
+    },
+    "closed": {
+      "tag": "BUTTON",
+      "name": "发票登记",
+      "inside": false,
+      "hit": true,
+      "b": [
+        1127.953125,
+        176.6484375,
+        111.046875,
+        36
+      ],
+      "outline": "rgb(145, 202, 255) solid 3px",
+      "shadow": "color(srgb 0.192157 0.356863 0.839216 / 0.16) 0px 0px 0px 2px",
+      "mask": false
+    },
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/finance/payments",
+    "id": "入口",
+    "view": [
+      390,
+      844
+    ],
+    "build": "index-Ck1qdGfq.js",
+    "time": "2026-12-17T10:33:45.616Z",
+    "before": {
+      "heading": "供应商发票登记",
+      "txt": "供应商发票登记\n供应商发票号\n发票日期\n供应商\n输入供应商编号或名称\n开票通知\n输入关键词搜索\n采购合同\n输入关键词搜索\n发票金额\n币种\n到期日\n备注\n取消\n登记供应商发票",
+      "buttons": [
+        [
+          "Close",
+          false
+        ],
+        [
+          "取消",
+          false
+        ],
+        [
+          "登记供应商发票",
+          false
+        ]
+      ],
+      "fields": [
+        [
+          "供应商发票号",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "发票日期",
+          "date",
+          "2026-12-17",
+          false,
+          false,
+          false
+        ],
+        [
+          "供应商",
+          "search",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "开票通知",
+          "search",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "采购合同",
+          "search",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "发票金额",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "币种",
+          "text",
+          "CNY",
+          false,
+          false,
+          false
+        ],
+        [
+          "到期日",
+          "date",
+          "2027-01-16",
+          false,
+          false,
+          false
+        ],
+        [
+          "备注",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ]
+      ]
+    },
+    "start": "screenshots/verify-finance-payments-open-390.png",
+    "bottom": {
+      "heading": "供应商发票登记",
+      "txt": "供应商发票登记\n供应商发票号\n发票日期\n供应商\n输入供应商编号或名称\n开票通知\n输入关键词搜索\n采购合同\n输入关键词搜索\n发票金额\n币种\n到期日\n备注\n取消\n登记供应商发票",
+      "buttons": [
+        [
+          "Close",
+          false
+        ],
+        [
+          "取消",
+          false
+        ],
+        [
+          "登记供应商发票",
+          false
+        ]
+      ],
+      "fields": [
+        [
+          "供应商发票号",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "发票日期",
+          "date",
+          "2026-12-17",
+          false,
+          false,
+          false
+        ],
+        [
+          "供应商",
+          "search",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "开票通知",
+          "search",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "采购合同",
+          "search",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "发票金额",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "币种",
+          "text",
+          "CNY",
+          false,
+          false,
+          false
+        ],
+        [
+          "到期日",
+          "date",
+          "2027-01-16",
+          false,
+          false,
+          false
+        ],
+        [
+          "备注",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ]
+      ]
+    },
+    "endShot": "screenshots/verify-finance-payments-end-390.png",
+    "after": {
+      "route": "/finance/payments",
+      "size": [
+        390,
+        844
+      ],
+      "body": "业务模块\n\n付款管理\n72\n供应商发票列表\n发票搜索\n付款状态\n全部状态\n供应商\n输入供应商编号或名称\n采购合同号\n查询\n发票登记\n供应商发票\t状态\t供应商\t采购合同\t发票金额\t已付\t未付\t超付\nUIQA-20261117-04-INV01\t已付清\tQA261112 测试供应商\tPC-HR36RU\tCNY 0.01\tCNY 0.01\tCNY 0.00\t-\nQA261112-INV01\t已付清\tQA261112 测试供应商\tPC-HR36RU\tRMB 100.00\tRMB 120.00\tRMB 0.00\tRMB 20.00\n共 2 条\n1\n应付账款查询\n应付搜索\n应付状态\n全部状态\n供应商\n输入供应商编号或名称\n采购合同号\n查询\n供应商发票\t供应商\t采购合同\t发票金额\t已付款\t应付余额\t超付\t状态\nQA261112-INV01\tQA261112 测试供应商\tPC-HR36RU\tRMB 100.00\tRMB 120.00\tRMB 0.00\tRMB 20.00\t已付清\nUIQA-20261117-04-INV01\tQA261112 测试供应商\tPC-HR36RU\tCNY 0.01\tCNY 0.01\tCNY 0.00\t-\t已付清\n共 2 条\n1",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "发票登记",
+          false
+        ],
+        [
+          "UIQA-20261117-04-INV01",
+          false
+        ],
+        [
+          "QA261112-INV01",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "供应商发票",
+            "状态",
+            "供应商",
+            "采购合同",
+            "发票金额",
+            "已付",
+            "未付",
+            "超付"
+          ],
+          "rows": [
+            "UIQA-20261117-04-INV01 已付清 QA261112 测试供应商 PC-HR36RU CNY 0.01 CNY 0.01 CNY 0.00 -",
+            "QA261112-INV01 已付清 QA261112 测试供应商 PC-HR36RU RMB 100.00 RMB 120.00 RMB 0.00 RMB 20.00"
+          ],
+          "pager": "共 2 条\n1",
+          "sorting": 0
+        },
+        {
+          "heads": [
+            "供应商发票",
+            "供应商",
+            "采购合同",
+            "发票金额",
+            "已付款",
+            "应付余额",
+            "超付",
+            "状态"
+          ],
+          "rows": [
+            "QA261112-INV01 QA261112 测试供应商 PC-HR36RU RMB 100.00 RMB 120.00 RMB 0.00 RMB 20.00 已付清",
+            "UIQA-20261117-04-INV01 QA261112 测试供应商 PC-HR36RU CNY 0.01 CNY 0.01 CNY 0.00 - 已付清"
+          ],
+          "pager": "共 2 条\n1",
+          "sorting": 0
+        }
+      ],
+      "dialog": "供应商发票登记供应商发票号发票日期供应商输入供应商编号或名称开票通知输入关键词搜索采购合同输入关键词搜索发票金额币种到期日备注取消登记供应商发票"
+    },
+    "closed": {
+      "tag": "BUTTON",
+      "name": "发票登记",
+      "inside": false,
+      "hit": true,
+      "b": [
+        199,
+        528.6953125,
+        160,
+        44
+      ],
+      "outline": "rgb(145, 202, 255) solid 3px",
+      "shadow": "color(srgb 0.192157 0.356863 0.839216 / 0.16) 0px 0px 0px 2px",
+      "mask": false
+    },
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/finance/fees",
+    "id": "入口",
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-Ck1qdGfq.js",
+    "time": "2026-12-17T10:33:49.276Z",
+    "before": {
+      "heading": "费用发票登记",
+      "txt": "费用发票登记\n费用发票号\n发票日期\n合作伙伴名称\n按名称或编号检索合作伙伴\n合作伙伴类型\n货代公司\n费用类型\n货代费\n出运单号\n按出货单号或客户检索\n业务员姓名\n按姓名或账号检索业务员\n发票金额\n币种\n到期日\n备注\n取消\n登记费用发票",
+      "buttons": [
+        [
+          "Close",
+          false
+        ],
+        [
+          "取消",
+          false
+        ],
+        [
+          "登记费用发票",
+          false
+        ]
+      ],
+      "fields": [
+        [
+          "费用发票号",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "发票日期",
+          "date",
+          "2026-12-17",
+          false,
+          false,
+          false
+        ],
+        [
+          "合作伙伴名称",
+          "search",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "合作伙伴类型\n货代公司",
+          "search",
+          "",
+          true,
+          false,
+          false
+        ],
+        [
+          "费用类型\n货代费",
+          "search",
+          "",
+          true,
+          false,
+          false
+        ],
+        [
+          "出运单号",
+          "search",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "业务员姓名",
+          "search",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "发票金额",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "币种",
+          "text",
+          "USD",
+          false,
+          false,
+          false
+        ],
+        [
+          "到期日",
+          "date",
+          "2027-01-16",
+          false,
+          false,
+          false
+        ],
+        [
+          "备注",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ]
+      ]
+    },
+    "start": "screenshots/verify-finance-fees-open-1440.png",
+    "bottom": {
+      "heading": "费用发票登记",
+      "txt": "费用发票登记\n费用发票号\n发票日期\n合作伙伴名称\n按名称或编号检索合作伙伴\n合作伙伴类型\n货代公司\n费用类型\n货代费\n出运单号\n按出货单号或客户检索\n业务员姓名\n按姓名或账号检索业务员\n发票金额\n币种\n到期日\n备注\n取消\n登记费用发票",
+      "buttons": [
+        [
+          "Close",
+          false
+        ],
+        [
+          "取消",
+          false
+        ],
+        [
+          "登记费用发票",
+          false
+        ]
+      ],
+      "fields": [
+        [
+          "费用发票号",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "发票日期",
+          "date",
+          "2026-12-17",
+          false,
+          false,
+          false
+        ],
+        [
+          "合作伙伴名称",
+          "search",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "合作伙伴类型\n货代公司",
+          "search",
+          "",
+          true,
+          false,
+          false
+        ],
+        [
+          "费用类型\n货代费",
+          "search",
+          "",
+          true,
+          false,
+          false
+        ],
+        [
+          "出运单号",
+          "search",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "业务员姓名",
+          "search",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "发票金额",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "币种",
+          "text",
+          "USD",
+          false,
+          false,
+          false
+        ],
+        [
+          "到期日",
+          "date",
+          "2027-01-16",
+          false,
+          false,
+          false
+        ],
+        [
+          "备注",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ]
+      ]
+    },
+    "endShot": "screenshots/verify-finance-fees-end-1440.png",
+    "after": {
+      "route": "/finance/fees",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n付费管理\n72\n合作伙伴费用发票\n费用发票搜索\n发票状态\n全部状态\n费用类型\n全部类型\n合作伙伴标识\n出运单号\n查询\n发票登记\n费用发票\t状态\t合作伙伴\t出运单\t费用类型\t发票金额\t未付\n\n费用发票\n\t\n状态\n\t\n合作伙伴\n\t\n出运单\n\t\n费用类型\n\t\n发票金额\n\t\n未付\n\nQA261112-FEE01\t已付清\tQA261112 测试货代\tSP-DAEPEG\t货代费\tUSD 20.00\tUSD 0.00\n共 1 条\n1\n50 条/页\n应付费用查询\n应付费用搜索\n应付状态\n全部状态\n费用类型\n全部类型\n合作伙伴标识\n出运单号\n查询\n费用发票\t合作伙伴\t出运单\t费用类型\t发票金额\t已付费\t应付余额\t状态\n\n费用发票\n\t\n合作伙伴\n\t\n出运单\n\t\n费用类型\n\t\n发票金额\n\t\n已付费\n\t\n应付余额\n\t\n状态\n\nQA261112-FEE01\tQA261112 测试货代\tSP-DAEPEG\t货代费\tUSD 20.00\tUSD 20.00\tUSD 0.00\t已付清\n共 1 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "发票登记",
+          false
+        ],
+        [
+          "QA261112-FEE01",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "费用发票",
+            "状态",
+            "合作伙伴",
+            "出运单",
+            "费用类型",
+            "发票金额",
+            "未付"
+          ],
+          "rows": [
+            "QA261112-FEE01 已付清 QA261112 测试货代 SP-DAEPEG 货代费 USD 20.00 USD 0.00"
+          ],
+          "pager": "共 1 条\n1\n50 条/页",
+          "sorting": 0
+        },
+        {
+          "heads": [
+            "费用发票",
+            "合作伙伴",
+            "出运单",
+            "费用类型",
+            "发票金额",
+            "已付费",
+            "应付余额",
+            "状态"
+          ],
+          "rows": [
+            "QA261112-FEE01 QA261112 测试货代 SP-DAEPEG 货代费 USD 20.00 USD 20.00 USD 0.00 已付清"
+          ],
+          "pager": "共 1 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ],
+      "dialog": "费用发票登记费用发票号发票日期合作伙伴名称按名称或编号检索合作伙伴合作伙伴类型货代公司费用类型货代费出运单号按出货单号或客户检索业务员姓名按姓名或账号检索业务员发票金额币种到期日备注取消登记费用发票"
+    },
+    "closed": {
+      "tag": "BUTTON",
+      "name": "发票登记",
+      "inside": false,
+      "hit": true,
+      "b": [
+        1287.953125,
+        176.6484375,
+        111.046875,
+        36
+      ],
+      "outline": "rgb(145, 202, 255) solid 3px",
+      "shadow": "color(srgb 0.192157 0.356863 0.839216 / 0.16) 0px 0px 0px 2px",
+      "mask": false
+    },
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/finance/fees",
+    "id": "入口",
+    "view": [
+      1280,
+      720
+    ],
+    "build": "index-Ck1qdGfq.js",
+    "time": "2026-12-17T10:33:53.118Z",
+    "before": {
+      "heading": "费用发票登记",
+      "txt": "费用发票登记\n费用发票号\n发票日期\n合作伙伴名称\n按名称或编号检索合作伙伴\n合作伙伴类型\n货代公司\n费用类型\n货代费\n出运单号\n按出货单号或客户检索\n业务员姓名\n按姓名或账号检索业务员\n发票金额\n币种\n到期日\n备注\n取消\n登记费用发票",
+      "buttons": [
+        [
+          "Close",
+          false
+        ],
+        [
+          "取消",
+          false
+        ],
+        [
+          "登记费用发票",
+          false
+        ]
+      ],
+      "fields": [
+        [
+          "费用发票号",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "发票日期",
+          "date",
+          "2026-12-17",
+          false,
+          false,
+          false
+        ],
+        [
+          "合作伙伴名称",
+          "search",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "合作伙伴类型\n货代公司",
+          "search",
+          "",
+          true,
+          false,
+          false
+        ],
+        [
+          "费用类型\n货代费",
+          "search",
+          "",
+          true,
+          false,
+          false
+        ],
+        [
+          "出运单号",
+          "search",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "业务员姓名",
+          "search",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "发票金额",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "币种",
+          "text",
+          "USD",
+          false,
+          false,
+          false
+        ],
+        [
+          "到期日",
+          "date",
+          "2027-01-16",
+          false,
+          false,
+          false
+        ],
+        [
+          "备注",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ]
+      ]
+    },
+    "start": "screenshots/verify-finance-fees-open-1280.png",
+    "bottom": {
+      "heading": "费用发票登记",
+      "txt": "费用发票登记\n费用发票号\n发票日期\n合作伙伴名称\n按名称或编号检索合作伙伴\n合作伙伴类型\n货代公司\n费用类型\n货代费\n出运单号\n按出货单号或客户检索\n业务员姓名\n按姓名或账号检索业务员\n发票金额\n币种\n到期日\n备注\n取消\n登记费用发票",
+      "buttons": [
+        [
+          "Close",
+          false
+        ],
+        [
+          "取消",
+          false
+        ],
+        [
+          "登记费用发票",
+          false
+        ]
+      ],
+      "fields": [
+        [
+          "费用发票号",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "发票日期",
+          "date",
+          "2026-12-17",
+          false,
+          false,
+          false
+        ],
+        [
+          "合作伙伴名称",
+          "search",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "合作伙伴类型\n货代公司",
+          "search",
+          "",
+          true,
+          false,
+          false
+        ],
+        [
+          "费用类型\n货代费",
+          "search",
+          "",
+          true,
+          false,
+          false
+        ],
+        [
+          "出运单号",
+          "search",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "业务员姓名",
+          "search",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "发票金额",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "币种",
+          "text",
+          "USD",
+          false,
+          false,
+          false
+        ],
+        [
+          "到期日",
+          "date",
+          "2027-01-16",
+          false,
+          false,
+          false
+        ],
+        [
+          "备注",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ]
+      ]
+    },
+    "endShot": "screenshots/verify-finance-fees-end-1280.png",
+    "after": {
+      "route": "/finance/fees",
+      "size": [
+        1280,
+        720
+      ],
+      "body": "业务模块\n\n付费管理\n72\n合作伙伴费用发票\n费用发票搜索\n发票状态\n全部状态\n费用类型\n全部类型\n合作伙伴标识\n出运单号\n查询\n发票登记\n费用发票\t状态\t合作伙伴\t出运单\t费用类型\t发票金额\t未付\n\n费用发票\n\t\n状态\n\t\n合作伙伴\n\t\n出运单\n\t\n费用类型\n\t\n发票金额\n\t\n未付\n\nQA261112-FEE01\t已付清\tQA261112 测试货代\tSP-DAEPEG\t货代费\tUSD 20.00\tUSD 0.00\n共 1 条\n1\n50 条/页\n应付费用查询\n应付费用搜索\n应付状态\n全部状态\n费用类型\n全部类型\n合作伙伴标识\n出运单号\n查询\n费用发票\t合作伙伴\t出运单\t费用类型\t发票金额\t已付费\t应付余额\t状态\n\n费用发票\n\t\n合作伙伴\n\t\n出运单\n\t\n费用类型\n\t\n发票金额\n\t\n已付费\n\t\n应付余额\n\t\n状态\n\nQA261112-FEE01\tQA261112 测试货代\tSP-DAEPEG\t货代费\tUSD 20.00\tUSD 20.00\tUSD 0.00\t已付清\n共 1 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "发票登记",
+          false
+        ],
+        [
+          "QA261112-FEE01",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "费用发票",
+            "状态",
+            "合作伙伴",
+            "出运单",
+            "费用类型",
+            "发票金额",
+            "未付"
+          ],
+          "rows": [
+            "QA261112-FEE01 已付清 QA261112 测试货代 SP-DAEPEG 货代费 USD 20.00 USD 0.00"
+          ],
+          "pager": "共 1 条\n1\n50 条/页",
+          "sorting": 0
+        },
+        {
+          "heads": [
+            "费用发票",
+            "合作伙伴",
+            "出运单",
+            "费用类型",
+            "发票金额",
+            "已付费",
+            "应付余额",
+            "状态"
+          ],
+          "rows": [
+            "QA261112-FEE01 QA261112 测试货代 SP-DAEPEG 货代费 USD 20.00 USD 20.00 USD 0.00 已付清"
+          ],
+          "pager": "共 1 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ],
+      "dialog": "费用发票登记费用发票号发票日期合作伙伴名称按名称或编号检索合作伙伴合作伙伴类型货代公司费用类型货代费出运单号按出货单号或客户检索业务员姓名按姓名或账号检索业务员发票金额币种到期日备注取消登记费用发票"
+    },
+    "closed": {
+      "tag": "BUTTON",
+      "name": "发票登记",
+      "inside": false,
+      "hit": true,
+      "b": [
+        1127.953125,
+        176.6484375,
+        111.046875,
+        36
+      ],
+      "outline": "rgb(145, 202, 255) solid 3px",
+      "shadow": "color(srgb 0.192157 0.356863 0.839216 / 0.16) 0px 0px 0px 2px",
+      "mask": false
+    },
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/finance/fees",
+    "id": "入口",
+    "view": [
+      390,
+      844
+    ],
+    "build": "index-Ck1qdGfq.js",
+    "time": "2026-12-17T10:33:56.652Z",
+    "before": {
+      "heading": "费用发票登记",
+      "txt": "费用发票登记\n费用发票号\n发票日期\n合作伙伴名称\n按名称或编号检索合作伙伴\n合作伙伴类型\n货代公司\n费用类型\n货代费\n出运单号\n按出货单号或客户检索\n业务员姓名\n按姓名或账号检索业务员\n发票金额\n币种\n到期日\n备注\n取消\n登记费用发票",
+      "buttons": [
+        [
+          "Close",
+          false
+        ],
+        [
+          "取消",
+          false
+        ],
+        [
+          "登记费用发票",
+          false
+        ]
+      ],
+      "fields": [
+        [
+          "费用发票号",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "发票日期",
+          "date",
+          "2026-12-17",
+          false,
+          false,
+          false
+        ],
+        [
+          "合作伙伴名称",
+          "search",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "合作伙伴类型\n货代公司",
+          "search",
+          "",
+          true,
+          false,
+          false
+        ],
+        [
+          "费用类型\n货代费",
+          "search",
+          "",
+          true,
+          false,
+          false
+        ],
+        [
+          "出运单号",
+          "search",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "业务员姓名",
+          "search",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "发票金额",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "币种",
+          "text",
+          "USD",
+          false,
+          false,
+          false
+        ],
+        [
+          "到期日",
+          "date",
+          "2027-01-16",
+          false,
+          false,
+          false
+        ],
+        [
+          "备注",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ]
+      ]
+    },
+    "start": "screenshots/verify-finance-fees-open-390.png",
+    "bottom": {
+      "heading": "费用发票登记",
+      "txt": "费用发票登记\n费用发票号\n发票日期\n合作伙伴名称\n按名称或编号检索合作伙伴\n合作伙伴类型\n货代公司\n费用类型\n货代费\n出运单号\n按出货单号或客户检索\n业务员姓名\n按姓名或账号检索业务员\n发票金额\n币种\n到期日\n备注\n取消\n登记费用发票",
+      "buttons": [
+        [
+          "Close",
+          false
+        ],
+        [
+          "取消",
+          false
+        ],
+        [
+          "登记费用发票",
+          false
+        ]
+      ],
+      "fields": [
+        [
+          "费用发票号",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "发票日期",
+          "date",
+          "2026-12-17",
+          false,
+          false,
+          false
+        ],
+        [
+          "合作伙伴名称",
+          "search",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "合作伙伴类型\n货代公司",
+          "search",
+          "",
+          true,
+          false,
+          false
+        ],
+        [
+          "费用类型\n货代费",
+          "search",
+          "",
+          true,
+          false,
+          false
+        ],
+        [
+          "出运单号",
+          "search",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "业务员姓名",
+          "search",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "发票金额",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "币种",
+          "text",
+          "USD",
+          false,
+          false,
+          false
+        ],
+        [
+          "到期日",
+          "date",
+          "2027-01-16",
+          false,
+          false,
+          false
+        ],
+        [
+          "备注",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ]
+      ]
+    },
+    "endShot": "screenshots/verify-finance-fees-end-390.png",
+    "after": {
+      "route": "/finance/fees",
+      "size": [
+        390,
+        844
+      ],
+      "body": "业务模块\n\n付费管理\n72\n合作伙伴费用发票\n费用发票搜索\n发票状态\n全部状态\n费用类型\n全部类型\n合作伙伴标识\n出运单号\n查询\n发票登记\n费用发票\t状态\t合作伙伴\t出运单\t费用类型\t发票金额\t未付\n\n费用发票\n\t\n状态\n\t\n合作伙伴\n\t\n出运单\n\t\n费用类型\n\t\n发票金额\n\t\n未付\n\nQA261112-FEE01\t已付清\tQA261112 测试货代\tSP-DAEPEG\t货代费\tUSD 20.00\tUSD 0.00\n共 1 条\n1\n应付费用查询\n应付费用搜索\n应付状态\n全部状态\n费用类型\n全部类型\n合作伙伴标识\n出运单号\n查询\n费用发票\t合作伙伴\t出运单\t费用类型\t发票金额\t已付费\t应付余额\t状态\n\n费用发票\n\t\n合作伙伴\n\t\n出运单\n\t\n费用类型\n\t\n发票金额\n\t\n已付费\n\t\n应付余额\n\t\n状态\n\nQA261112-FEE01\tQA261112 测试货代\tSP-DAEPEG\t货代费\tUSD 20.00\tUSD 20.00\tUSD 0.00\t已付清\n共 1 条\n1",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "发票登记",
+          false
+        ],
+        [
+          "QA261112-FEE01",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "费用发票",
+            "状态",
+            "合作伙伴",
+            "出运单",
+            "费用类型",
+            "发票金额",
+            "未付"
+          ],
+          "rows": [
+            "QA261112-FEE01 已付清 QA261112 测试货代 SP-DAEPEG 货代费 USD 20.00 USD 0.00"
+          ],
+          "pager": "共 1 条\n1",
+          "sorting": 0
+        },
+        {
+          "heads": [
+            "费用发票",
+            "合作伙伴",
+            "出运单",
+            "费用类型",
+            "发票金额",
+            "已付费",
+            "应付余额",
+            "状态"
+          ],
+          "rows": [
+            "QA261112-FEE01 QA261112 测试货代 SP-DAEPEG 货代费 USD 20.00 USD 20.00 USD 0.00 已付清"
+          ],
+          "pager": "共 1 条\n1",
+          "sorting": 0
+        }
+      ],
+      "dialog": "费用发票登记费用发票号发票日期合作伙伴名称按名称或编号检索合作伙伴合作伙伴类型货代公司费用类型货代费出运单号按出货单号或客户检索业务员姓名按姓名或账号检索业务员发票金额币种到期日备注取消登记费用发票"
+    },
+    "closed": {
+      "tag": "BUTTON",
+      "name": "发票登记",
+      "inside": false,
+      "hit": true,
+      "b": [
+        199,
+        606.6953125,
+        160,
+        44
+      ],
+      "outline": "rgb(145, 202, 255) solid 3px",
+      "shadow": "color(srgb 0.192157 0.356863 0.839216 / 0.16) 0px 0px 0px 2px",
+      "mask": false
+    },
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/finance/reimbursements",
+    "id": "入口",
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-Ck1qdGfq.js",
+    "time": "2026-12-17T10:34:00.279Z",
+    "before": {
+      "heading": "新增报销单",
+      "txt": "新增报销单\n报销单号\n申请人工号\n申请人姓名\n部门\n分类\n差旅\n币种\n金额\n事由\n审批人\n选择审批人\n登记报销单",
+      "buttons": [
+        [
+          "Close",
+          false
+        ],
+        [
+          "登记报销单",
+          true
+        ]
+      ],
+      "fields": [
+        [
+          "报销单号",
+          "text",
+          "",
+          false,
+          true,
+          false
+        ],
+        [
+          "申请人工号",
+          "text",
+          "",
+          false,
+          true,
+          false
+        ],
+        [
+          "申请人姓名",
+          "text",
+          "",
+          false,
+          true,
+          false
+        ],
+        [
+          "部门",
+          "text",
+          "",
+          false,
+          true,
+          false
+        ],
+        [
+          "分类\n差旅",
+          "search",
+          "",
+          true,
+          false,
+          false
+        ],
+        [
+          "币种",
+          "text",
+          "CNY",
+          false,
+          true,
+          false
+        ],
+        [
+          "金额",
+          "text",
+          "",
+          false,
+          true,
+          false
+        ],
+        [
+          "事由",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "审批人",
+          "search",
+          "",
+          false,
+          false,
+          false
+        ]
+      ]
+    },
+    "start": "screenshots/verify-finance-reimbursements-open-1440.png",
+    "bottom": {
+      "heading": "新增报销单",
+      "txt": "新增报销单\n报销单号\n申请人工号\n申请人姓名\n部门\n分类\n差旅\n币种\n金额\n事由\n审批人\n选择审批人\n登记报销单",
+      "buttons": [
+        [
+          "Close",
+          false
+        ],
+        [
+          "登记报销单",
+          true
+        ]
+      ],
+      "fields": [
+        [
+          "报销单号",
+          "text",
+          "",
+          false,
+          true,
+          false
+        ],
+        [
+          "申请人工号",
+          "text",
+          "",
+          false,
+          true,
+          false
+        ],
+        [
+          "申请人姓名",
+          "text",
+          "",
+          false,
+          true,
+          false
+        ],
+        [
+          "部门",
+          "text",
+          "",
+          false,
+          true,
+          false
+        ],
+        [
+          "分类\n差旅",
+          "search",
+          "",
+          true,
+          false,
+          false
+        ],
+        [
+          "币种",
+          "text",
+          "CNY",
+          false,
+          true,
+          false
+        ],
+        [
+          "金额",
+          "text",
+          "",
+          false,
+          true,
+          false
+        ],
+        [
+          "事由",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "审批人",
+          "search",
+          "",
+          false,
+          false,
+          false
+        ]
+      ]
+    },
+    "endShot": "screenshots/verify-finance-reimbursements-end-1440.png",
+    "after": {
+      "route": "/finance/reimbursements",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n报销管理\n72\n报销单列表\n搜索\n状态\n全部状态\n分类\n全部分类\n查询\n新增报销\n报销单号\t申请人\t部门\t分类\t金额\t状态\n\n报销单号\n\t\n申请人\n\t\n部门\n\t\n分类\n\t\n金额\n\t\n状态\n\nQA261112-RB01\t系统管理员\t管理部\t差旅\tCNY 10.00\t已付款\n共 1 条\n1\n50 条/页\n报销单 1 条\nCNY 10.00\n审批与付款\n报销单号\nQA261112-RB01\n\n\n当前状态\n已付款\n\n\n金额\nCNY 10.00\n\n\n审批人\n演示财务主管\n审批通过\n驳 回\n银行转账\n确认付款",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "新增报销",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          "审批通过",
+          true
+        ],
+        [
+          "驳 回",
+          true
+        ],
+        [
+          "确认付款",
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "报销单号",
+            "申请人",
+            "部门",
+            "分类",
+            "金额",
+            "状态"
+          ],
+          "rows": [
+            "QA261112-RB01 系统管理员 管理部 差旅 CNY 10.00 已付款"
+          ],
+          "pager": "共 1 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ],
+      "dialog": "新增报销单\n报销单号\n申请人工号\n申请人姓名\n部门\n分类\n差旅\n币种\n金额\n事由\n审批人\n选择审批人\n登记报销单"
+    },
+    "closed": {
+      "tag": "BUTTON",
+      "name": "Close",
+      "inside": true,
+      "hit": false,
+      "b": [
+        1036,
+        89.5,
+        32,
+        32
+      ],
+      "outline": "rgb(145, 202, 255) solid 3px",
+      "shadow": "none",
+      "mask": true
+    },
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/finance/reimbursements",
+    "id": "入口",
+    "view": [
+      1280,
+      720
+    ],
+    "build": "index-Ck1qdGfq.js",
+    "time": "2026-12-17T10:34:03.498Z",
+    "before": {
+      "heading": "新增报销单",
+      "txt": "新增报销单\n报销单号\n申请人工号\n申请人姓名\n部门\n分类\n差旅\n币种\n金额\n事由\n审批人\n选择审批人\n登记报销单",
+      "buttons": [
+        [
+          "Close",
+          false
+        ],
+        [
+          "登记报销单",
+          true
+        ]
+      ],
+      "fields": [
+        [
+          "报销单号",
+          "text",
+          "",
+          false,
+          true,
+          false
+        ],
+        [
+          "申请人工号",
+          "text",
+          "",
+          false,
+          true,
+          false
+        ],
+        [
+          "申请人姓名",
+          "text",
+          "",
+          false,
+          true,
+          false
+        ],
+        [
+          "部门",
+          "text",
+          "",
+          false,
+          true,
+          false
+        ],
+        [
+          "分类\n差旅",
+          "search",
+          "",
+          true,
+          false,
+          false
+        ],
+        [
+          "币种",
+          "text",
+          "CNY",
+          false,
+          true,
+          false
+        ],
+        [
+          "金额",
+          "text",
+          "",
+          false,
+          true,
+          false
+        ],
+        [
+          "事由",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "审批人",
+          "search",
+          "",
+          false,
+          false,
+          false
+        ]
+      ]
+    },
+    "start": "screenshots/verify-finance-reimbursements-open-1280.png",
+    "bottom": {
+      "heading": "新增报销单",
+      "txt": "新增报销单\n报销单号\n申请人工号\n申请人姓名\n部门\n分类\n差旅\n币种\n金额\n事由\n审批人\n选择审批人\n登记报销单",
+      "buttons": [
+        [
+          "Close",
+          false
+        ],
+        [
+          "登记报销单",
+          true
+        ]
+      ],
+      "fields": [
+        [
+          "报销单号",
+          "text",
+          "",
+          false,
+          true,
+          false
+        ],
+        [
+          "申请人工号",
+          "text",
+          "",
+          false,
+          true,
+          false
+        ],
+        [
+          "申请人姓名",
+          "text",
+          "",
+          false,
+          true,
+          false
+        ],
+        [
+          "部门",
+          "text",
+          "",
+          false,
+          true,
+          false
+        ],
+        [
+          "分类\n差旅",
+          "search",
+          "",
+          true,
+          false,
+          false
+        ],
+        [
+          "币种",
+          "text",
+          "CNY",
+          false,
+          true,
+          false
+        ],
+        [
+          "金额",
+          "text",
+          "",
+          false,
+          true,
+          false
+        ],
+        [
+          "事由",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "审批人",
+          "search",
+          "",
+          false,
+          false,
+          false
+        ]
+      ]
+    },
+    "endShot": "screenshots/verify-finance-reimbursements-end-1280.png",
+    "after": {
+      "route": "/finance/reimbursements",
+      "size": [
+        1280,
+        720
+      ],
+      "body": "业务模块\n\n报销管理\n72\n报销单列表\n搜索\n状态\n全部状态\n分类\n全部分类\n查询\n新增报销\n报销单号\t申请人\t部门\t分类\t金额\t状态\n\n报销单号\n\t\n申请人\n\t\n部门\n\t\n分类\n\t\n金额\n\t\n状态\n\nQA261112-RB01\t系统管理员\t管理部\t差旅\tCNY 10.00\t已付款\n共 1 条\n1\n50 条/页\n报销单 1 条\nCNY 10.00\n审批与付款\n报销单号\nQA261112-RB01\n\n\n当前状态\n已付款\n\n\n金额\nCNY 10.00\n\n\n审批人\n演示财务主管\n审批通过\n驳 回\n银行转账\n确认付款",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "新增报销",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          "审批通过",
+          true
+        ],
+        [
+          "驳 回",
+          true
+        ],
+        [
+          "确认付款",
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "报销单号",
+            "申请人",
+            "部门",
+            "分类",
+            "金额",
+            "状态"
+          ],
+          "rows": [
+            "QA261112-RB01 系统管理员 管理部 差旅 CNY 10.00 已付款"
+          ],
+          "pager": "共 1 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "closed": {
+      "tag": "BUTTON",
+      "name": "新增报销",
+      "inside": false,
+      "hit": true,
+      "b": [
+        1127.953125,
+        176.6484375,
+        111.046875,
+        36
+      ],
+      "outline": "rgb(145, 202, 255) solid 3px",
+      "shadow": "color(srgb 0.192157 0.356863 0.839216 / 0.16) 0px 0px 0px 2px",
+      "mask": false
+    },
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/finance/reimbursements",
+    "id": "入口",
+    "view": [
+      390,
+      844
+    ],
+    "build": "index-Ck1qdGfq.js",
+    "time": "2026-12-17T10:34:07.222Z",
+    "before": {
+      "heading": "新增报销单",
+      "txt": "新增报销单\n报销单号\n申请人工号\n申请人姓名\n部门\n分类\n差旅\n币种\n金额\n事由\n审批人\n选择审批人\n登记报销单",
+      "buttons": [
+        [
+          "Close",
+          false
+        ],
+        [
+          "登记报销单",
+          true
+        ]
+      ],
+      "fields": [
+        [
+          "报销单号",
+          "text",
+          "",
+          false,
+          true,
+          false
+        ],
+        [
+          "申请人工号",
+          "text",
+          "",
+          false,
+          true,
+          false
+        ],
+        [
+          "申请人姓名",
+          "text",
+          "",
+          false,
+          true,
+          false
+        ],
+        [
+          "部门",
+          "text",
+          "",
+          false,
+          true,
+          false
+        ],
+        [
+          "分类\n差旅",
+          "search",
+          "",
+          true,
+          false,
+          false
+        ],
+        [
+          "币种",
+          "text",
+          "CNY",
+          false,
+          true,
+          false
+        ],
+        [
+          "金额",
+          "text",
+          "",
+          false,
+          true,
+          false
+        ],
+        [
+          "事由",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "审批人",
+          "search",
+          "",
+          false,
+          false,
+          false
+        ]
+      ]
+    },
+    "start": "screenshots/verify-finance-reimbursements-open-390.png",
+    "bottom": {
+      "heading": "新增报销单",
+      "txt": "新增报销单\n报销单号\n申请人工号\n申请人姓名\n部门\n分类\n差旅\n币种\n金额\n事由\n审批人\n选择审批人\n登记报销单",
+      "buttons": [
+        [
+          "Close",
+          false
+        ],
+        [
+          "登记报销单",
+          true
+        ]
+      ],
+      "fields": [
+        [
+          "报销单号",
+          "text",
+          "",
+          false,
+          true,
+          false
+        ],
+        [
+          "申请人工号",
+          "text",
+          "",
+          false,
+          true,
+          false
+        ],
+        [
+          "申请人姓名",
+          "text",
+          "",
+          false,
+          true,
+          false
+        ],
+        [
+          "部门",
+          "text",
+          "",
+          false,
+          true,
+          false
+        ],
+        [
+          "分类\n差旅",
+          "search",
+          "",
+          true,
+          false,
+          false
+        ],
+        [
+          "币种",
+          "text",
+          "CNY",
+          false,
+          true,
+          false
+        ],
+        [
+          "金额",
+          "text",
+          "",
+          false,
+          true,
+          false
+        ],
+        [
+          "事由",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "审批人",
+          "search",
+          "",
+          false,
+          false,
+          false
+        ]
+      ]
+    },
+    "endShot": "screenshots/verify-finance-reimbursements-end-390.png",
+    "after": {
+      "route": "/finance/reimbursements",
+      "size": [
+        390,
+        844
+      ],
+      "body": "业务模块\n\n报销管理\n72\n报销单列表\n搜索\n状态\n全部状态\n分类\n全部分类\n查询\n新增报销\n报销单号\t申请人\t部门\t分类\t金额\t状态\n\n报销单号\n\t\n申请人\n\t\n部门\n\t\n分类\n\t\n金额\n\t\n状态\n\nQA261112-RB01\t系统管理员\t管理部\t差旅\tCNY 10.00\t已付款\n共 1 条\n1\n报销单 1 条\nCNY 10.00\n审批与付款\n报销单号\nQA261112-RB01\n\n\n当前状态\n已付款\n\n\n金额\nCNY 10.00\n\n\n审批人\n演示财务主管\n审批通过\n驳 回\n银行转账\n确认付款",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "新增报销",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          "审批通过",
+          true
+        ],
+        [
+          "驳 回",
+          true
+        ],
+        [
+          "确认付款",
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "报销单号",
+            "申请人",
+            "部门",
+            "分类",
+            "金额",
+            "状态"
+          ],
+          "rows": [
+            "QA261112-RB01 系统管理员 管理部 差旅 CNY 10.00 已付款"
+          ],
+          "pager": "共 1 条\n1",
+          "sorting": 0
+        }
+      ]
+    },
+    "closed": {
+      "tag": "BUTTON",
+      "name": "新增报销",
+      "inside": false,
+      "hit": true,
+      "b": [
+        199,
+        450.6953125,
+        160,
+        44
+      ],
+      "outline": "rgb(145, 202, 255) solid 3px",
+      "shadow": "color(srgb 0.192157 0.356863 0.839216 / 0.16) 0px 0px 0px 2px",
+      "mask": false
+    },
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/warehouse/stocktakes",
+    "id": "入口",
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-Ck1qdGfq.js",
+    "time": "2026-12-17T10:34:10.991Z",
+    "before": {
+      "heading": "新建盘点单",
+      "txt": "新建盘点单\n仓库\n输入关键词搜索\n库位\n输入关键词搜索\n手动填写新库位\n盘点日期\n盘点人\n备注\n盘点明细\n添加明细\n取 消\n创 建",
+      "buttons": [
+        [
+          "Close",
+          false
+        ],
+        [
+          "删除",
+          true
+        ],
+        [
+          "添加明细",
+          false
+        ],
+        [
+          "取 消",
+          false
+        ],
+        [
+          "创 建",
+          false
+        ]
+      ],
+      "fields": [
+        [
+          "仓库",
+          "search",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "库位",
+          "search",
+          "",
+          false,
+          false,
+          true
+        ],
+        [
+          "手动填写新库位",
+          "checkbox",
+          "on",
+          false,
+          false,
+          false
+        ],
+        [
+          "盘点日期",
+          "date",
+          "2026-12-17",
+          false,
+          false,
+          false
+        ],
+        [
+          "盘点人",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "备注",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "商品",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "商品编码",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "单位",
+          "text",
+          "pcs",
+          false,
+          false,
+          false
+        ],
+        [
+          "实盘数",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ]
+      ]
+    },
+    "start": "screenshots/verify-warehouse-stocktakes-open-1440.png",
+    "bottom": {
+      "heading": "新建盘点单",
+      "txt": "新建盘点单\n仓库\n输入关键词搜索\n库位\n输入关键词搜索\n手动填写新库位\n盘点日期\n盘点人\n备注\n盘点明细\n添加明细\n取 消\n创 建",
+      "buttons": [
+        [
+          "Close",
+          false
+        ],
+        [
+          "删除",
+          true
+        ],
+        [
+          "添加明细",
+          false
+        ],
+        [
+          "取 消",
+          false
+        ],
+        [
+          "创 建",
+          false
+        ]
+      ],
+      "fields": [
+        [
+          "仓库",
+          "search",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "库位",
+          "search",
+          "",
+          false,
+          false,
+          true
+        ],
+        [
+          "手动填写新库位",
+          "checkbox",
+          "on",
+          false,
+          false,
+          false
+        ],
+        [
+          "盘点日期",
+          "date",
+          "2026-12-17",
+          false,
+          false,
+          false
+        ],
+        [
+          "盘点人",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "备注",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "商品",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "商品编码",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "单位",
+          "text",
+          "pcs",
+          false,
+          false,
+          false
+        ],
+        [
+          "实盘数",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ]
+      ]
+    },
+    "endShot": "screenshots/verify-warehouse-stocktakes-end-1440.png",
+    "after": {
+      "route": "/warehouse/stocktakes",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n库存盘点\n72\n盘点单列表\n新建盘点单\n\n按仓库与库位盘点，账面数为创建时快照，审批后按差异调整库存。\n\n全部状态\n查 询\n盘点单号\t仓库\t盘点日期\t明细数\t差异\t状态\t盘点人\t审批人\t\n\n盘点单号\n\t\n仓库\n\t\n盘点日期\n\t\n明细数\n\t\n差异\n\t\n状态\n\t\n盘点人\n\t\n审批人\n\t\n \n\nST-Z5VPWB\tQA261112 测试仓库 / QA261112-A01\t2026-11-12\t1\t-21\t已审批\tQA261112 测试经办\t演示业务主管\t\n查看\n共 1 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "新建盘点单",
+          false
+        ],
+        [
+          "查 询",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "盘点单号",
+            "仓库",
+            "盘点日期",
+            "明细数",
+            "差异",
+            "状态",
+            "盘点人",
+            "审批人",
+            ""
+          ],
+          "rows": [
+            "ST-Z5VPWB QA261112 测试仓库 / QA261112-A01 2026-11-12 1 -21 已审批 QA261112 测试经办 演示业务主管 查看"
+          ],
+          "pager": "共 1 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ],
+      "dialog": "新建盘点单仓库输入关键词搜索库位输入关键词搜索手动填写新库位盘点日期盘点人备注盘点明细添加明细取 消创 建"
+    },
+    "closed": {
+      "tag": "BUTTON",
+      "name": "新建盘点单",
+      "inside": false,
+      "hit": true,
+      "b": [
+        1274.6953125,
+        104.6484375,
+        124.3046875,
+        36
+      ],
+      "outline": "rgb(145, 202, 255) solid 3px",
+      "shadow": "color(srgb 0.192157 0.356863 0.839216 / 0.16) 0px 0px 0px 2px",
+      "mask": false
+    },
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/warehouse/stocktakes",
+    "id": "入口",
+    "view": [
+      1280,
+      720
+    ],
+    "build": "index-Ck1qdGfq.js",
+    "time": "2026-12-17T10:34:14.830Z",
+    "before": {
+      "heading": "新建盘点单",
+      "txt": "新建盘点单\n仓库\n输入关键词搜索\n库位\n输入关键词搜索\n手动填写新库位\n盘点日期\n盘点人\n备注\n盘点明细\n添加明细\n取 消\n创 建",
+      "buttons": [
+        [
+          "Close",
+          false
+        ],
+        [
+          "删除",
+          true
+        ],
+        [
+          "添加明细",
+          false
+        ],
+        [
+          "取 消",
+          false
+        ],
+        [
+          "创 建",
+          false
+        ]
+      ],
+      "fields": [
+        [
+          "仓库",
+          "search",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "库位",
+          "search",
+          "",
+          false,
+          false,
+          true
+        ],
+        [
+          "手动填写新库位",
+          "checkbox",
+          "on",
+          false,
+          false,
+          false
+        ],
+        [
+          "盘点日期",
+          "date",
+          "2026-12-17",
+          false,
+          false,
+          false
+        ],
+        [
+          "盘点人",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "备注",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "商品",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "商品编码",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "单位",
+          "text",
+          "pcs",
+          false,
+          false,
+          false
+        ],
+        [
+          "实盘数",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ]
+      ]
+    },
+    "start": "screenshots/verify-warehouse-stocktakes-open-1280.png",
+    "bottom": {
+      "heading": "新建盘点单",
+      "txt": "新建盘点单\n仓库\n输入关键词搜索\n库位\n输入关键词搜索\n手动填写新库位\n盘点日期\n盘点人\n备注\n盘点明细\n添加明细\n取 消\n创 建",
+      "buttons": [
+        [
+          "Close",
+          false
+        ],
+        [
+          "删除",
+          true
+        ],
+        [
+          "添加明细",
+          false
+        ],
+        [
+          "取 消",
+          false
+        ],
+        [
+          "创 建",
+          false
+        ]
+      ],
+      "fields": [
+        [
+          "仓库",
+          "search",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "库位",
+          "search",
+          "",
+          false,
+          false,
+          true
+        ],
+        [
+          "手动填写新库位",
+          "checkbox",
+          "on",
+          false,
+          false,
+          false
+        ],
+        [
+          "盘点日期",
+          "date",
+          "2026-12-17",
+          false,
+          false,
+          false
+        ],
+        [
+          "盘点人",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "备注",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "商品",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "商品编码",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "单位",
+          "text",
+          "pcs",
+          false,
+          false,
+          false
+        ],
+        [
+          "实盘数",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ]
+      ]
+    },
+    "endShot": "screenshots/verify-warehouse-stocktakes-end-1280.png",
+    "after": {
+      "route": "/warehouse/stocktakes",
+      "size": [
+        1280,
+        720
+      ],
+      "body": "业务模块\n\n库存盘点\n72\n盘点单列表\n新建盘点单\n\n按仓库与库位盘点，账面数为创建时快照，审批后按差异调整库存。\n\n全部状态\n查 询\n盘点单号\t仓库\t盘点日期\t明细数\t差异\t状态\t盘点人\t审批人\t\n\n盘点单号\n\t\n仓库\n\t\n盘点日期\n\t\n明细数\n\t\n差异\n\t\n状态\n\t\n盘点人\n\t\n审批人\n\t\n \n\nST-Z5VPWB\tQA261112 测试仓库 / QA261112-A01\t2026-11-12\t1\t-21\t已审批\tQA261112 测试经办\t演示业务主管\t\n查看\n共 1 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "新建盘点单",
+          false
+        ],
+        [
+          "查 询",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "盘点单号",
+            "仓库",
+            "盘点日期",
+            "明细数",
+            "差异",
+            "状态",
+            "盘点人",
+            "审批人",
+            ""
+          ],
+          "rows": [
+            "ST-Z5VPWB QA261112 测试仓库 / QA261112-A01 2026-11-12 1 -21 已审批 QA261112 测试经办 演示业务主管 查看"
+          ],
+          "pager": "共 1 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ],
+      "dialog": "新建盘点单仓库输入关键词搜索库位输入关键词搜索手动填写新库位盘点日期盘点人备注盘点明细添加明细取 消创 建"
+    },
+    "closed": {
+      "tag": "BUTTON",
+      "name": "新建盘点单",
+      "inside": false,
+      "hit": true,
+      "b": [
+        1114.6953125,
+        104.6484375,
+        124.3046875,
+        36
+      ],
+      "outline": "rgb(145, 202, 255) solid 3px",
+      "shadow": "color(srgb 0.192157 0.356863 0.839216 / 0.16) 0px 0px 0px 2px",
+      "mask": false
+    },
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/warehouse/stocktakes",
+    "id": "入口",
+    "view": [
+      390,
+      844
+    ],
+    "build": "index-Ck1qdGfq.js",
+    "time": "2026-12-17T10:34:18.233Z",
+    "before": {
+      "heading": "新建盘点单",
+      "txt": "新建盘点单\n仓库\n输入关键词搜索\n库位\n输入关键词搜索\n手动填写新库位\n盘点日期\n盘点人\n备注\n盘点明细\n添加明细\n取 消\n创 建",
+      "buttons": [
+        [
+          "Close",
+          false
+        ],
+        [
+          "删除",
+          true
+        ],
+        [
+          "添加明细",
+          false
+        ],
+        [
+          "取 消",
+          false
+        ],
+        [
+          "创 建",
+          false
+        ]
+      ],
+      "fields": [
+        [
+          "仓库",
+          "search",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "库位",
+          "search",
+          "",
+          false,
+          false,
+          true
+        ],
+        [
+          "手动填写新库位",
+          "checkbox",
+          "on",
+          false,
+          false,
+          false
+        ],
+        [
+          "盘点日期",
+          "date",
+          "2026-12-17",
+          false,
+          false,
+          false
+        ],
+        [
+          "盘点人",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "备注",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "商品",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "商品编码",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "单位",
+          "text",
+          "pcs",
+          false,
+          false,
+          false
+        ],
+        [
+          "实盘数",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ]
+      ]
+    },
+    "start": "screenshots/verify-warehouse-stocktakes-open-390.png",
+    "bottom": {
+      "heading": "新建盘点单",
+      "txt": "新建盘点单\n仓库\n输入关键词搜索\n库位\n输入关键词搜索\n手动填写新库位\n盘点日期\n盘点人\n备注\n盘点明细\n添加明细\n取 消\n创 建",
+      "buttons": [
+        [
+          "Close",
+          false
+        ],
+        [
+          "删除",
+          true
+        ],
+        [
+          "添加明细",
+          false
+        ],
+        [
+          "取 消",
+          false
+        ],
+        [
+          "创 建",
+          false
+        ]
+      ],
+      "fields": [
+        [
+          "仓库",
+          "search",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "库位",
+          "search",
+          "",
+          false,
+          false,
+          true
+        ],
+        [
+          "手动填写新库位",
+          "checkbox",
+          "on",
+          false,
+          false,
+          false
+        ],
+        [
+          "盘点日期",
+          "date",
+          "2026-12-17",
+          false,
+          false,
+          false
+        ],
+        [
+          "盘点人",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "备注",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "商品",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "商品编码",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "单位",
+          "text",
+          "pcs",
+          false,
+          false,
+          false
+        ],
+        [
+          "实盘数",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ]
+      ]
+    },
+    "endShot": "screenshots/verify-warehouse-stocktakes-end-390.png",
+    "after": {
+      "route": "/warehouse/stocktakes",
+      "size": [
+        390,
+        844
+      ],
+      "body": "业务模块\n\n库存盘点\n72\n盘点单列表\n新建盘点单\n\n按仓库与库位盘点，账面数为创建时快照，审批后按差异调整库存。\n\n全部状态\n查 询\n盘点单号\t仓库\t盘点日期\t明细数\t差异\t状态\t盘点人\t审批人\t\n\n盘点单号\n\t\n仓库\n\t\n盘点日期\n\t\n明细数\n\t\n差异\n\t\n状态\n\t\n盘点人\n\t\n审批人\n\t\n \n\nST-Z5VPWB\tQA261112 测试仓库 / QA261112-A01\t2026-11-12\t1\t-21\t已审批\tQA261112 测试经办\t演示业务主管\t\n查看\n共 1 条\n1",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "新建盘点单",
+          false
+        ],
+        [
+          "查 询",
+          false
+        ],
+        [
+          "查看",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "盘点单号",
+            "仓库",
+            "盘点日期",
+            "明细数",
+            "差异",
+            "状态",
+            "盘点人",
+            "审批人",
+            ""
+          ],
+          "rows": [
+            "ST-Z5VPWB QA261112 测试仓库 / QA261112-A01 2026-11-12 1 -21 已审批 QA261112 测试经办 演示业务主管 查看"
+          ],
+          "pager": "共 1 条\n1",
+          "sorting": 0
+        }
+      ],
+      "dialog": "新建盘点单\n仓库\n输入关键词搜索\n库位\n输入关键词搜索\n手动填写新库位\n盘点日期\n盘点人\n备注\n盘点明细\n添加明细\n取 消\n创 建"
+    },
+    "closed": {
+      "tag": "BUTTON",
+      "name": "创建",
+      "inside": true,
+      "hit": false,
+      "b": [
+        294.1484375,
+        675.1953125,
+        63.8515625,
+        44
+      ],
+      "outline": "rgb(145, 202, 255) solid 3px",
+      "shadow": "color(srgb 0.192157 0.356863 0.839216 / 0.16) 0px 0px 0px 2px",
+      "mask": true
+    },
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/quality/inspections",
+    "id": "入口",
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-Ck1qdGfq.js",
+    "time": "2026-12-17T10:34:21.307Z",
+    "before": {
+      "heading": "新增 QC 任务",
+      "txt": "新增 QC 任务\n建立 QC 任务\n这里只建立任务，不填写查验结果\n负责人将在“我的 QC 任务”中开始查验并登记结果。\n任务信息\nQC 任务单号\n采购合同\n*\n输入合同号或供应商搜索\n排期时间\n*\n负责人\n*\n系统管理员 / admin / 管理部\n任务说明\n附件组\n取 消\n创建 QC 任务",
+      "buttons": [
+        [
+          "Close",
+          false
+        ],
+        [
+          "取 消",
+          false
+        ],
+        [
+          "创建 QC 任务",
+          false
+        ]
+      ],
+      "fields": [
+        [
+          "QC 任务单号",
+          "text",
+          "",
+          true,
+          false,
+          false
+        ],
+        [
+          "采购合同",
+          "search",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "排期时间\n*",
+          "datetime-local",
+          "2026-12-18T09:00",
+          false,
+          true,
+          false
+        ],
+        [
+          "负责人",
+          "search",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "任务说明",
+          "textarea",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "附件组",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ]
+      ]
+    },
+    "start": "screenshots/verify-quality-inspections-open-1440.png",
+    "bottom": {
+      "heading": "新增 QC 任务",
+      "txt": "新增 QC 任务\n建立 QC 任务\n这里只建立任务，不填写查验结果\n负责人将在“我的 QC 任务”中开始查验并登记结果。\n任务信息\nQC 任务单号\n采购合同\n*\n输入合同号或供应商搜索\n排期时间\n*\n负责人\n*\n系统管理员 / admin / 管理部\n任务说明\n附件组\n取 消\n创建 QC 任务",
+      "buttons": [
+        [
+          "Close",
+          false
+        ],
+        [
+          "取 消",
+          false
+        ],
+        [
+          "创建 QC 任务",
+          false
+        ]
+      ],
+      "fields": [
+        [
+          "QC 任务单号",
+          "text",
+          "",
+          true,
+          false,
+          false
+        ],
+        [
+          "采购合同",
+          "search",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "排期时间\n*",
+          "datetime-local",
+          "2026-12-18T09:00",
+          false,
+          true,
+          false
+        ],
+        [
+          "负责人",
+          "search",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "任务说明",
+          "textarea",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "附件组",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ]
+      ]
+    },
+    "endShot": "screenshots/verify-quality-inspections-end-1440.png",
+    "after": {
+      "route": "/quality/inspections",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\nQC 任务中心\n72\n我的待处理\n1\n待查验\n1\n查验中\n0\n已逾期\n0\n异常待关闭\n0\nQC 任务列表\n任务搜索\n任务状态\n全部状态\n查验结果\n全部结果\n更多筛选\n查询\n新增 QC 单\nQC 任务单号\t任务状态\t查验结果\t采购合同\t供应商\t负责人\t排期时间\t下一步\t入口\n\nQC 任务单号\n\t\n任务状态\n\t\n查验结果\n\t\n采购合同\n\t\n供应商\n\t\n负责人\n\t\n排期时间\n\t\n下一步\n\t\n入口\n\nQC-YWXN9M\t待查验\t未判定\tPC-HR36RU\tQA261112 测试供应商\t系统管理员\t2026/12/17 09:00\t今日到期，开始查验\t\n查看详情\n\nQC-8TXV57\t已完成\t通过\tPC-HR36RU\tQA261112 测试供应商\t系统管理员\t2026/11/13 09:00\t查看结果\t\n查看详情\n共 2 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "更多筛选",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "重置筛选",
+          false
+        ],
+        [
+          "刷新列表",
+          false
+        ],
+        [
+          "新增 QC 单",
+          false
+        ],
+        [
+          "QC-YWXN9M",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "QC-8TXV57",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "QC 任务单号",
+            "任务状态",
+            "查验结果",
+            "采购合同",
+            "供应商",
+            "负责人",
+            "排期时间",
+            "下一步",
+            "入口"
+          ],
+          "rows": [
+            "QC-YWXN9M 待查验 未判定 PC-HR36RU QA261112 测试供应商 系统管理员 2026/12/17 09:00 今日到期，开始查验 查看详情",
+            "QC-8TXV57 已完成 通过 PC-HR36RU QA261112 测试供应商 系统管理员 2026/11/13 09:00 查看结果 查看详情"
+          ],
+          "pager": "共 2 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "closed": {
+      "tag": "BUTTON",
+      "name": "新增QC单",
+      "inside": false,
+      "hit": true,
+      "b": [
+        1274.953125,
+        283.4453125,
+        124.046875,
+        36
+      ],
+      "outline": "rgb(145, 202, 255) solid 3px",
+      "shadow": "color(srgb 0.192157 0.356863 0.839216 / 0.16) 0px 0px 0px 2px",
+      "mask": false
+    },
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/quality/inspections",
+    "id": "入口",
+    "view": [
+      1280,
+      720
+    ],
+    "build": "index-Ck1qdGfq.js",
+    "time": "2026-12-17T10:34:25.085Z",
+    "before": {
+      "heading": "新增 QC 任务",
+      "txt": "新增 QC 任务\n建立 QC 任务\n这里只建立任务，不填写查验结果\n负责人将在“我的 QC 任务”中开始查验并登记结果。\n任务信息\nQC 任务单号\n采购合同\n*\n输入合同号或供应商搜索\n排期时间\n*\n负责人\n*\n系统管理员 / admin / 管理部\n任务说明\n附件组\n取 消\n创建 QC 任务",
+      "buttons": [
+        [
+          "Close",
+          false
+        ],
+        [
+          "取 消",
+          false
+        ],
+        [
+          "创建 QC 任务",
+          false
+        ]
+      ],
+      "fields": [
+        [
+          "QC 任务单号",
+          "text",
+          "",
+          true,
+          false,
+          false
+        ],
+        [
+          "采购合同",
+          "search",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "排期时间\n*",
+          "datetime-local",
+          "2026-12-18T09:00",
+          false,
+          true,
+          false
+        ],
+        [
+          "负责人",
+          "search",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "任务说明",
+          "textarea",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "附件组",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ]
+      ]
+    },
+    "start": "screenshots/verify-quality-inspections-open-1280.png",
+    "bottom": {
+      "heading": "新增 QC 任务",
+      "txt": "新增 QC 任务\n建立 QC 任务\n这里只建立任务，不填写查验结果\n负责人将在“我的 QC 任务”中开始查验并登记结果。\n任务信息\nQC 任务单号\n采购合同\n*\n输入合同号或供应商搜索\n排期时间\n*\n负责人\n*\n系统管理员 / admin / 管理部\n任务说明\n附件组\n取 消\n创建 QC 任务",
+      "buttons": [
+        [
+          "Close",
+          false
+        ],
+        [
+          "取 消",
+          false
+        ],
+        [
+          "创建 QC 任务",
+          false
+        ]
+      ],
+      "fields": [
+        [
+          "QC 任务单号",
+          "text",
+          "",
+          true,
+          false,
+          false
+        ],
+        [
+          "采购合同",
+          "search",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "排期时间\n*",
+          "datetime-local",
+          "2026-12-18T09:00",
+          false,
+          true,
+          false
+        ],
+        [
+          "负责人",
+          "search",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "任务说明",
+          "textarea",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "附件组",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ]
+      ]
+    },
+    "endShot": "screenshots/verify-quality-inspections-end-1280.png",
+    "after": {
+      "route": "/quality/inspections",
+      "size": [
+        1280,
+        720
+      ],
+      "body": "业务模块\n\nQC 任务中心\n72\n我的待处理\n1\n待查验\n1\n查验中\n0\n已逾期\n0\n异常待关闭\n0\nQC 任务列表\n任务搜索\n任务状态\n全部状态\n查验结果\n全部结果\n更多筛选\n查询\n新增 QC 单\nQC 任务单号\t任务状态\t查验结果\t采购合同\t供应商\t负责人\t排期时间\t下一步\t入口\n\nQC 任务单号\n\t\n任务状态\n\t\n查验结果\n\t\n采购合同\n\t\n供应商\n\t\n负责人\n\t\n排期时间\n\t\n下一步\n\t\n入口\n\nQC-YWXN9M\t待查验\t未判定\tPC-HR36RU\tQA261112 测试供应商\t系统管理员\t2026/12/17 09:00\t今日到期，开始查验\t\n查看详情\n\nQC-8TXV57\t已完成\t通过\tPC-HR36RU\tQA261112 测试供应商\t系统管理员\t2026/11/13 09:00\t查看结果\t\n查看详情\n共 2 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "更多筛选",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "重置筛选",
+          false
+        ],
+        [
+          "刷新列表",
+          false
+        ],
+        [
+          "新增 QC 单",
+          false
+        ],
+        [
+          "QC-YWXN9M",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "QC-8TXV57",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "QC 任务单号",
+            "任务状态",
+            "查验结果",
+            "采购合同",
+            "供应商",
+            "负责人",
+            "排期时间",
+            "下一步",
+            "入口"
+          ],
+          "rows": [
+            "QC-YWXN9M 待查验 未判定 PC-HR36RU QA261112 测试供应商 系统管理员 2026/12/17 09:00 今日到期，开始查验 查看详情",
+            "QC-8TXV57 已完成 通过 PC-HR36RU QA261112 测试供应商 系统管理员 2026/11/13 09:00 查看结果 查看详情"
+          ],
+          "pager": "共 2 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ],
+      "dialog": "新增 QC 任务\n建立 QC 任务\n这里只建立任务，不填写查验结果\n负责人将在“我的 QC 任务”中开始查验并登记结果。\n任务信息\nQC 任务单号\n采购合同\n*\n输入合同号或供应商搜索\n排期时间\n*\n负责人\n*\n系统管理员 / admin / 管理部\n任务说明\n附件组\n取 消\n创建 QC 任务"
+    },
+    "closed": {
+      "tag": "BUTTON",
+      "name": "创建QC任务",
+      "inside": true,
+      "hit": false,
+      "b": [
+        932.6875,
+        595.71875,
+        113.3125,
+        36
+      ],
+      "outline": "rgb(145, 202, 255) solid 3px",
+      "shadow": "color(srgb 0.192157 0.356863 0.839216 / 0.16) 0px 0px 0px 2px",
+      "mask": true
+    },
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/quality/inspections",
+    "id": "入口",
+    "view": [
+      390,
+      844
+    ],
+    "build": "index-Ck1qdGfq.js",
+    "time": "2026-12-17T10:34:28.279Z",
+    "before": {
+      "heading": "新增 QC 任务",
+      "txt": "新增 QC 任务\n建立 QC 任务\n这里只建立任务，不填写查验结果\n负责人将在“我的 QC 任务”中开始查验并登记结果。\n任务信息\nQC 任务单号\n采购合同\n*\n输入合同号或供应商搜索\n排期时间\n*\n负责人\n*\n系统管理员 / admin / 管理部\n任务说明\n附件组\n取 消\n创建 QC 任务",
+      "buttons": [
+        [
+          "Close",
+          false
+        ],
+        [
+          "取 消",
+          false
+        ],
+        [
+          "创建 QC 任务",
+          false
+        ]
+      ],
+      "fields": [
+        [
+          "QC 任务单号",
+          "text",
+          "",
+          true,
+          false,
+          false
+        ],
+        [
+          "采购合同",
+          "search",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "排期时间\n*",
+          "datetime-local",
+          "2026-12-18T09:00",
+          false,
+          true,
+          false
+        ],
+        [
+          "负责人",
+          "search",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "任务说明",
+          "textarea",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "附件组",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ]
+      ]
+    },
+    "start": "screenshots/verify-quality-inspections-open-390.png",
+    "bottom": {
+      "heading": "新增 QC 任务",
+      "txt": "新增 QC 任务\n建立 QC 任务\n这里只建立任务，不填写查验结果\n负责人将在“我的 QC 任务”中开始查验并登记结果。\n任务信息\nQC 任务单号\n采购合同\n*\n输入合同号或供应商搜索\n排期时间\n*\n负责人\n*\n系统管理员 / admin / 管理部\n任务说明\n附件组\n取 消\n创建 QC 任务",
+      "buttons": [
+        [
+          "Close",
+          false
+        ],
+        [
+          "取 消",
+          false
+        ],
+        [
+          "创建 QC 任务",
+          false
+        ]
+      ],
+      "fields": [
+        [
+          "QC 任务单号",
+          "text",
+          "",
+          true,
+          false,
+          false
+        ],
+        [
+          "采购合同",
+          "search",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "排期时间\n*",
+          "datetime-local",
+          "2026-12-18T09:00",
+          false,
+          true,
+          false
+        ],
+        [
+          "负责人",
+          "search",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "任务说明",
+          "textarea",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "附件组",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ]
+      ]
+    },
+    "endShot": "screenshots/verify-quality-inspections-end-390.png",
+    "after": {
+      "route": "/quality/inspections",
+      "size": [
+        390,
+        844
+      ],
+      "body": "业务模块\n\nQC 任务中心\n72\n我的待处理\n1\n待查验\n1\n查验中\n0\n已逾期\n0\n异常待关闭\n0\nQC 任务列表\n任务搜索\n任务状态\n全部状态\n查验结果\n全部结果\n更多筛选\n查询\n新增 QC 单\nQC 任务单号\t任务状态\t查验结果\t采购合同\t供应商\t负责人\t排期时间\t下一步\t入口\n\nQC 任务单号\n\t\n任务状态\n\t\n查验结果\n\t\n采购合同\n\t\n供应商\n\t\n负责人\n\t\n排期时间\n\t\n下一步\n\t\n入口\n\nQC-YWXN9M\t待查验\t未判定\tPC-HR36RU\tQA261112 测试供应商\t系统管理员\t2026/12/17 09:00\t今日到期，开始查验\t\n查看详情\n\nQC-8TXV57\t已完成\t通过\tPC-HR36RU\tQA261112 测试供应商\t系统管理员\t2026/11/13 09:00\t查看结果\t\n查看详情\n共 2 条\n1",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "更多筛选",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "重置筛选",
+          false
+        ],
+        [
+          "刷新列表",
+          false
+        ],
+        [
+          "新增 QC 单",
+          false
+        ],
+        [
+          "QC-YWXN9M",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "QC-8TXV57",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "QC 任务单号",
+            "任务状态",
+            "查验结果",
+            "采购合同",
+            "供应商",
+            "负责人",
+            "排期时间",
+            "下一步",
+            "入口"
+          ],
+          "rows": [
+            "QC-YWXN9M 待查验 未判定 PC-HR36RU QA261112 测试供应商 系统管理员 2026/12/17 09:00 今日到期，开始查验 查看详情",
+            "QC-8TXV57 已完成 通过 PC-HR36RU QA261112 测试供应商 系统管理员 2026/11/13 09:00 查看结果 查看详情"
+          ],
+          "pager": "共 2 条\n1",
+          "sorting": 0
+        }
+      ]
+    },
+    "closed": {
+      "tag": "BUTTON",
+      "name": "新增QC单",
+      "inside": false,
+      "hit": true,
+      "b": [
+        254.6796875,
+        758.0859375,
+        104.3203125,
+        44
+      ],
+      "outline": "rgb(145, 202, 255) solid 3px",
+      "shadow": "color(srgb 0.192157 0.356863 0.839216 / 0.16) 0px 0px 0px 2px",
+      "mask": false
+    },
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/purchase/invoice-notices",
+    "id": "入口",
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-Ck1qdGfq.js",
+    "time": "2026-12-17T10:34:31.651Z",
+    "before": {
+      "heading": "从报关单证生成开票通知",
+      "txt": "从报关单证生成开票通知\n从报关单证生成\n报关单证 ID\n系统默认生成，用于归集同一报关单证的开票通知；业务单号请填写在“报关单号”字段。\n报关单号\n报关日期\n通知日期\n币种\n生成备注\n供应商 A 开票要求\n供应商\n按供应商编号或名称搜索\n采购合同号\n按合同号或供应商搜索\n商品\n按商品编号或名称搜索\n报关品名\n开票品名\n开票数量\n单位\n金额\n行备注\n供应商 B 开票要求\n供应商\n按供应商编号或名称搜索\n采购合同号\n按合同号或供应商搜索\n商品\n按商品编号或名称搜索\n报关品名\n开票品名\n开票数量\n单位\n金额\n行备注\n生成开票通知",
+      "buttons": [
+        [
+          "Close",
+          false
+        ],
+        [
+          "生成开票通知",
+          false
+        ]
+      ],
+      "fields": [
+        [
+          "报关单证 ID",
+          "text",
+          "aad92f5f-e6c8-4f2e-8482-9ffb70b01e3c",
+          false,
+          false,
+          false
+        ],
+        [
+          "报关单号",
+          "text",
+          "",
+          false,
+          true,
+          false
+        ],
+        [
+          "报关日期",
+          "date",
+          "2026-12-17",
+          false,
+          true,
+          false
+        ],
+        [
+          "通知日期",
+          "date",
+          "2026-12-17",
+          false,
+          true,
+          false
+        ],
+        [
+          "币种",
+          "text",
+          "CNY",
+          false,
+          true,
+          false
+        ],
+        [
+          "生成备注",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "供应商",
+          "search",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "采购合同号",
+          "search",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "商品",
+          "search",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "报关品名",
+          "text",
+          "",
+          false,
+          true,
+          false
+        ],
+        [
+          "开票品名",
+          "text",
+          "",
+          false,
+          true,
+          false
+        ],
+        [
+          "开票数量",
+          "number",
+          "",
+          false,
+          true,
+          false
+        ],
+        [
+          "单位",
+          "text",
+          "pcs",
+          false,
+          true,
+          false
+        ],
+        [
+          "金额",
+          "number",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "行备注",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "供应商",
+          "search",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "采购合同号",
+          "search",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "商品",
+          "search",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "报关品名",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "开票品名",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "开票数量",
+          "number",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "单位",
+          "text",
+          "pcs",
+          false,
+          false,
+          false
+        ],
+        [
+          "金额",
+          "number",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "行备注",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ]
+      ]
+    },
+    "start": "screenshots/verify-purchase-invoice-notices-open-1440.png",
+    "bottom": {
+      "heading": "从报关单证生成开票通知",
+      "txt": "从报关单证生成开票通知\n从报关单证生成\n报关单证 ID\n系统默认生成，用于归集同一报关单证的开票通知；业务单号请填写在“报关单号”字段。\n报关单号\n报关日期\n通知日期\n币种\n生成备注\n供应商 A 开票要求\n供应商\n按供应商编号或名称搜索\n采购合同号\n按合同号或供应商搜索\n商品\n按商品编号或名称搜索\n报关品名\n开票品名\n开票数量\n单位\n金额\n行备注\n供应商 B 开票要求\n供应商\n按供应商编号或名称搜索\n采购合同号\n按合同号或供应商搜索\n商品\n按商品编号或名称搜索\n报关品名\n开票品名\n开票数量\n单位\n金额\n行备注\n生成开票通知",
+      "buttons": [
+        [
+          "Close",
+          false
+        ],
+        [
+          "生成开票通知",
+          false
+        ]
+      ],
+      "fields": [
+        [
+          "报关单证 ID",
+          "text",
+          "aad92f5f-e6c8-4f2e-8482-9ffb70b01e3c",
+          false,
+          false,
+          false
+        ],
+        [
+          "报关单号",
+          "text",
+          "",
+          false,
+          true,
+          false
+        ],
+        [
+          "报关日期",
+          "date",
+          "2026-12-17",
+          false,
+          true,
+          false
+        ],
+        [
+          "通知日期",
+          "date",
+          "2026-12-17",
+          false,
+          true,
+          false
+        ],
+        [
+          "币种",
+          "text",
+          "CNY",
+          false,
+          true,
+          false
+        ],
+        [
+          "生成备注",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "供应商",
+          "search",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "采购合同号",
+          "search",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "商品",
+          "search",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "报关品名",
+          "text",
+          "",
+          false,
+          true,
+          false
+        ],
+        [
+          "开票品名",
+          "text",
+          "",
+          false,
+          true,
+          false
+        ],
+        [
+          "开票数量",
+          "number",
+          "",
+          false,
+          true,
+          false
+        ],
+        [
+          "单位",
+          "text",
+          "pcs",
+          false,
+          true,
+          false
+        ],
+        [
+          "金额",
+          "number",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "行备注",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "供应商",
+          "search",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "采购合同号",
+          "search",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "商品",
+          "search",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "报关品名",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "开票品名",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "开票数量",
+          "number",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "单位",
+          "text",
+          "pcs",
+          false,
+          false,
+          false
+        ],
+        [
+          "金额",
+          "number",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "行备注",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ]
+      ]
+    },
+    "endShot": "screenshots/verify-purchase-invoice-notices-end-1440.png",
+    "after": {
+      "route": "/purchase/invoice-notices",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n开票通知\n72\n开票通知\n3\n已发送\n0\n已收票\n1\n通知金额\nCNY 0.01\n待催收\n0\n开票通知列表\n通知搜索\n通知状态\n全部状态\n供应商\n输入供应商编号或名称\n报关单证 ID\n查询\n生成开票通知\n开票通知\t状态\t供应商\t报关单\t金额\t提醒\t入口\n\n开票通知\n\t\n状态\n\t\n供应商\n\t\n报关单\n\t\n金额\n\t\n提醒\n\t\n入口\n\nPIN-UIQA-20261117-02-01\t草稿\tUIQA-20261117-02 测试供应商A\tUIQA-20261117-02\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA-20261117-02-02\t草稿\tUIQA-20261117-02 测试供应商B\tUIQA-20261117-02\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA-20261117-04-01\t已收票\tQA261112 测试供应商\tUIQA-20261117-04\tCNY 0.01\t0 个\t\n查看详情\n共 3 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "生成开票通知",
+          false
+        ],
+        [
+          "PIN-UIQA-20261117-02-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA-20261117-02-02",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA-20261117-04-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "开票通知",
+            "状态",
+            "供应商",
+            "报关单",
+            "金额",
+            "提醒",
+            "入口"
+          ],
+          "rows": [
+            "PIN-UIQA-20261117-02-01 草稿 UIQA-20261117-02 测试供应商A UIQA-20261117-02 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA-20261117-02-02 草稿 UIQA-20261117-02 测试供应商B UIQA-20261117-02 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA-20261117-04-01 已收票 QA261112 测试供应商 UIQA-20261117-04 CNY 0.01 0 个 查看详情"
+          ],
+          "pager": "共 3 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "closed": {
+      "tag": "BUTTON",
+      "name": "生成开票通知",
+      "inside": false,
+      "hit": true,
+      "b": [
+        1259.4375,
+        285.4453125,
+        137.5625,
+        36
+      ],
+      "outline": "rgb(145, 202, 255) solid 3px",
+      "shadow": "none",
+      "mask": false
+    },
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/purchase/invoice-notices",
+    "id": "入口",
+    "view": [
+      1280,
+      720
+    ],
+    "build": "index-Ck1qdGfq.js",
+    "time": "2026-12-17T10:34:35.349Z",
+    "before": {
+      "heading": "从报关单证生成开票通知",
+      "txt": "从报关单证生成开票通知\n从报关单证生成\n报关单证 ID\n系统默认生成，用于归集同一报关单证的开票通知；业务单号请填写在“报关单号”字段。\n报关单号\n报关日期\n通知日期\n币种\n生成备注\n供应商 A 开票要求\n供应商\n按供应商编号或名称搜索\n采购合同号\n按合同号或供应商搜索\n商品\n按商品编号或名称搜索\n报关品名\n开票品名\n开票数量\n单位\n金额\n行备注\n供应商 B 开票要求\n供应商\n按供应商编号或名称搜索\n采购合同号\n按合同号或供应商搜索\n商品\n按商品编号或名称搜索\n报关品名\n开票品名\n开票数量\n单位\n金额\n行备注\n生成开票通知",
+      "buttons": [
+        [
+          "Close",
+          false
+        ],
+        [
+          "生成开票通知",
+          false
+        ]
+      ],
+      "fields": [
+        [
+          "报关单证 ID",
+          "text",
+          "22cc70ed-2a8f-45ac-9373-bb937e646e75",
+          false,
+          false,
+          false
+        ],
+        [
+          "报关单号",
+          "text",
+          "",
+          false,
+          true,
+          false
+        ],
+        [
+          "报关日期",
+          "date",
+          "2026-12-17",
+          false,
+          true,
+          false
+        ],
+        [
+          "通知日期",
+          "date",
+          "2026-12-17",
+          false,
+          true,
+          false
+        ],
+        [
+          "币种",
+          "text",
+          "CNY",
+          false,
+          true,
+          false
+        ],
+        [
+          "生成备注",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "供应商",
+          "search",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "采购合同号",
+          "search",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "商品",
+          "search",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "报关品名",
+          "text",
+          "",
+          false,
+          true,
+          false
+        ],
+        [
+          "开票品名",
+          "text",
+          "",
+          false,
+          true,
+          false
+        ],
+        [
+          "开票数量",
+          "number",
+          "",
+          false,
+          true,
+          false
+        ],
+        [
+          "单位",
+          "text",
+          "pcs",
+          false,
+          true,
+          false
+        ],
+        [
+          "金额",
+          "number",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "行备注",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "供应商",
+          "search",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "采购合同号",
+          "search",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "商品",
+          "search",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "报关品名",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "开票品名",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "开票数量",
+          "number",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "单位",
+          "text",
+          "pcs",
+          false,
+          false,
+          false
+        ],
+        [
+          "金额",
+          "number",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "行备注",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ]
+      ]
+    },
+    "start": "screenshots/verify-purchase-invoice-notices-open-1280.png",
+    "bottom": {
+      "heading": "从报关单证生成开票通知",
+      "txt": "从报关单证生成开票通知\n从报关单证生成\n报关单证 ID\n系统默认生成，用于归集同一报关单证的开票通知；业务单号请填写在“报关单号”字段。\n报关单号\n报关日期\n通知日期\n币种\n生成备注\n供应商 A 开票要求\n供应商\n按供应商编号或名称搜索\n采购合同号\n按合同号或供应商搜索\n商品\n按商品编号或名称搜索\n报关品名\n开票品名\n开票数量\n单位\n金额\n行备注\n供应商 B 开票要求\n供应商\n按供应商编号或名称搜索\n采购合同号\n按合同号或供应商搜索\n商品\n按商品编号或名称搜索\n报关品名\n开票品名\n开票数量\n单位\n金额\n行备注\n生成开票通知",
+      "buttons": [
+        [
+          "Close",
+          false
+        ],
+        [
+          "生成开票通知",
+          false
+        ]
+      ],
+      "fields": [
+        [
+          "报关单证 ID",
+          "text",
+          "22cc70ed-2a8f-45ac-9373-bb937e646e75",
+          false,
+          false,
+          false
+        ],
+        [
+          "报关单号",
+          "text",
+          "",
+          false,
+          true,
+          false
+        ],
+        [
+          "报关日期",
+          "date",
+          "2026-12-17",
+          false,
+          true,
+          false
+        ],
+        [
+          "通知日期",
+          "date",
+          "2026-12-17",
+          false,
+          true,
+          false
+        ],
+        [
+          "币种",
+          "text",
+          "CNY",
+          false,
+          true,
+          false
+        ],
+        [
+          "生成备注",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "供应商",
+          "search",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "采购合同号",
+          "search",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "商品",
+          "search",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "报关品名",
+          "text",
+          "",
+          false,
+          true,
+          false
+        ],
+        [
+          "开票品名",
+          "text",
+          "",
+          false,
+          true,
+          false
+        ],
+        [
+          "开票数量",
+          "number",
+          "",
+          false,
+          true,
+          false
+        ],
+        [
+          "单位",
+          "text",
+          "pcs",
+          false,
+          true,
+          false
+        ],
+        [
+          "金额",
+          "number",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "行备注",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "供应商",
+          "search",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "采购合同号",
+          "search",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "商品",
+          "search",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "报关品名",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "开票品名",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "开票数量",
+          "number",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "单位",
+          "text",
+          "pcs",
+          false,
+          false,
+          false
+        ],
+        [
+          "金额",
+          "number",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "行备注",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ]
+      ]
+    },
+    "endShot": "screenshots/verify-purchase-invoice-notices-end-1280.png",
+    "after": {
+      "route": "/purchase/invoice-notices",
+      "size": [
+        1280,
+        720
+      ],
+      "body": "业务模块\n\n开票通知\n72\n开票通知\n3\n已发送\n0\n已收票\n1\n通知金额\nCNY 0.01\n待催收\n0\n开票通知列表\n通知搜索\n通知状态\n全部状态\n供应商\n输入供应商编号或名称\n报关单证 ID\n查询\n生成开票通知\n开票通知\t状态\t供应商\t报关单\t金额\t提醒\t入口\n\n开票通知\n\t\n状态\n\t\n供应商\n\t\n报关单\n\t\n金额\n\t\n提醒\n\t\n入口\n\nPIN-UIQA-20261117-02-01\t草稿\tUIQA-20261117-02 测试供应商A\tUIQA-20261117-02\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA-20261117-02-02\t草稿\tUIQA-20261117-02 测试供应商B\tUIQA-20261117-02\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA-20261117-04-01\t已收票\tQA261112 测试供应商\tUIQA-20261117-04\tCNY 0.01\t0 个\t\n查看详情\n共 3 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "生成开票通知",
+          false
+        ],
+        [
+          "PIN-UIQA-20261117-02-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA-20261117-02-02",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA-20261117-04-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "开票通知",
+            "状态",
+            "供应商",
+            "报关单",
+            "金额",
+            "提醒",
+            "入口"
+          ],
+          "rows": [
+            "PIN-UIQA-20261117-02-01 草稿 UIQA-20261117-02 测试供应商A UIQA-20261117-02 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA-20261117-02-02 草稿 UIQA-20261117-02 测试供应商B UIQA-20261117-02 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA-20261117-04-01 已收票 QA261112 测试供应商 UIQA-20261117-04 CNY 0.01 0 个 查看详情"
+          ],
+          "pager": "共 3 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "closed": {
+      "tag": "BUTTON",
+      "name": "生成开票通知",
+      "inside": false,
+      "hit": true,
+      "b": [
+        1099.4375,
+        285.4453125,
+        137.5625,
+        36
+      ],
+      "outline": "rgb(145, 202, 255) solid 3px",
+      "shadow": "none",
+      "mask": false
+    },
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/purchase/invoice-notices",
+    "id": "入口",
+    "view": [
+      390,
+      844
+    ],
+    "build": "index-Ck1qdGfq.js",
+    "time": "2026-12-17T10:34:39.041Z",
+    "before": {
+      "heading": "从报关单证生成开票通知",
+      "txt": "从报关单证生成开票通知\n从报关单证生成\n报关单证 ID\n系统默认生成，用于归集同一报关单证的开票通知；业务单号请填写在“报关单号”字段。\n报关单号\n报关日期\n通知日期\n币种\n生成备注\n供应商 A 开票要求\n供应商\n按供应商编号或名称搜索\n采购合同号\n按合同号或供应商搜索\n商品\n按商品编号或名称搜索\n报关品名\n开票品名\n开票数量\n单位\n金额\n行备注\n供应商 B 开票要求\n供应商\n按供应商编号或名称搜索\n采购合同号\n按合同号或供应商搜索\n商品\n按商品编号或名称搜索\n报关品名\n开票品名\n开票数量\n单位\n金额\n行备注\n生成开票通知",
+      "buttons": [
+        [
+          "Close",
+          false
+        ],
+        [
+          "生成开票通知",
+          false
+        ]
+      ],
+      "fields": [
+        [
+          "报关单证 ID",
+          "text",
+          "43dd3444-413a-46a8-bf96-c1a40982569e",
+          false,
+          false,
+          false
+        ],
+        [
+          "报关单号",
+          "text",
+          "",
+          false,
+          true,
+          false
+        ],
+        [
+          "报关日期",
+          "date",
+          "2026-12-17",
+          false,
+          true,
+          false
+        ],
+        [
+          "通知日期",
+          "date",
+          "2026-12-17",
+          false,
+          true,
+          false
+        ],
+        [
+          "币种",
+          "text",
+          "CNY",
+          false,
+          true,
+          false
+        ],
+        [
+          "生成备注",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "供应商",
+          "search",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "采购合同号",
+          "search",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "商品",
+          "search",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "报关品名",
+          "text",
+          "",
+          false,
+          true,
+          false
+        ],
+        [
+          "开票品名",
+          "text",
+          "",
+          false,
+          true,
+          false
+        ],
+        [
+          "开票数量",
+          "number",
+          "",
+          false,
+          true,
+          false
+        ],
+        [
+          "单位",
+          "text",
+          "pcs",
+          false,
+          true,
+          false
+        ],
+        [
+          "金额",
+          "number",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "行备注",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "供应商",
+          "search",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "采购合同号",
+          "search",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "商品",
+          "search",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "报关品名",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "开票品名",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "开票数量",
+          "number",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "单位",
+          "text",
+          "pcs",
+          false,
+          false,
+          false
+        ],
+        [
+          "金额",
+          "number",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "行备注",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ]
+      ]
+    },
+    "start": "screenshots/verify-purchase-invoice-notices-open-390.png",
+    "bottom": {
+      "heading": "从报关单证生成开票通知",
+      "txt": "从报关单证生成开票通知\n从报关单证生成\n报关单证 ID\n系统默认生成，用于归集同一报关单证的开票通知；业务单号请填写在“报关单号”字段。\n报关单号\n报关日期\n通知日期\n币种\n生成备注\n供应商 A 开票要求\n供应商\n按供应商编号或名称搜索\n采购合同号\n按合同号或供应商搜索\n商品\n按商品编号或名称搜索\n报关品名\n开票品名\n开票数量\n单位\n金额\n行备注\n供应商 B 开票要求\n供应商\n按供应商编号或名称搜索\n采购合同号\n按合同号或供应商搜索\n商品\n按商品编号或名称搜索\n报关品名\n开票品名\n开票数量\n单位\n金额\n行备注\n生成开票通知",
+      "buttons": [
+        [
+          "Close",
+          false
+        ],
+        [
+          "生成开票通知",
+          false
+        ]
+      ],
+      "fields": [
+        [
+          "报关单证 ID",
+          "text",
+          "43dd3444-413a-46a8-bf96-c1a40982569e",
+          false,
+          false,
+          false
+        ],
+        [
+          "报关单号",
+          "text",
+          "",
+          false,
+          true,
+          false
+        ],
+        [
+          "报关日期",
+          "date",
+          "2026-12-17",
+          false,
+          true,
+          false
+        ],
+        [
+          "通知日期",
+          "date",
+          "2026-12-17",
+          false,
+          true,
+          false
+        ],
+        [
+          "币种",
+          "text",
+          "CNY",
+          false,
+          true,
+          false
+        ],
+        [
+          "生成备注",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "供应商",
+          "search",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "采购合同号",
+          "search",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "商品",
+          "search",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "报关品名",
+          "text",
+          "",
+          false,
+          true,
+          false
+        ],
+        [
+          "开票品名",
+          "text",
+          "",
+          false,
+          true,
+          false
+        ],
+        [
+          "开票数量",
+          "number",
+          "",
+          false,
+          true,
+          false
+        ],
+        [
+          "单位",
+          "text",
+          "pcs",
+          false,
+          true,
+          false
+        ],
+        [
+          "金额",
+          "number",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "行备注",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "供应商",
+          "search",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "采购合同号",
+          "search",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "商品",
+          "search",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "报关品名",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "开票品名",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "开票数量",
+          "number",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "单位",
+          "text",
+          "pcs",
+          false,
+          false,
+          false
+        ],
+        [
+          "金额",
+          "number",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "行备注",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ]
+      ]
+    },
+    "endShot": "screenshots/verify-purchase-invoice-notices-end-390.png",
+    "after": {
+      "route": "/purchase/invoice-notices",
+      "size": [
+        390,
+        844
+      ],
+      "body": "业务模块\n\n开票通知\n72\n开票通知\n3\n已发送\n0\n已收票\n1\n通知金额\nCNY 0.01\n待催收\n0\n开票通知列表\n通知搜索\n通知状态\n全部状态\n供应商\n输入供应商编号或名称\n报关单证 ID\n查询\n生成开票通知\n开票通知\t状态\t供应商\t报关单\t金额\t提醒\t入口\n\n开票通知\n\t\n状态\n\t\n供应商\n\t\n报关单\n\t\n金额\n\t\n提醒\n\t\n入口\n\nPIN-UIQA-20261117-02-01\t草稿\tUIQA-20261117-02 测试供应商A\tUIQA-20261117-02\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA-20261117-02-02\t草稿\tUIQA-20261117-02 测试供应商B\tUIQA-20261117-02\tCNY 0.00\t0 个\t\n查看详情\n\nPIN-UIQA-20261117-04-01\t已收票\tQA261112 测试供应商\tUIQA-20261117-04\tCNY 0.01\t0 个\t\n查看详情\n共 3 条\n1",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "生成开票通知",
+          false
+        ],
+        [
+          "PIN-UIQA-20261117-02-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA-20261117-02-02",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PIN-UIQA-20261117-04-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "开票通知",
+            "状态",
+            "供应商",
+            "报关单",
+            "金额",
+            "提醒",
+            "入口"
+          ],
+          "rows": [
+            "PIN-UIQA-20261117-02-01 草稿 UIQA-20261117-02 测试供应商A UIQA-20261117-02 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA-20261117-02-02 草稿 UIQA-20261117-02 测试供应商B UIQA-20261117-02 CNY 0.00 0 个 查看详情",
+            "PIN-UIQA-20261117-04-01 已收票 QA261112 测试供应商 UIQA-20261117-04 CNY 0.01 0 个 查看详情"
+          ],
+          "pager": "共 3 条\n1",
+          "sorting": 0
+        }
+      ]
+    },
+    "closed": {
+      "tag": "BUTTON",
+      "name": "生成开票通知",
+      "inside": false,
+      "hit": true,
+      "b": [
+        199,
+        786.0859375,
+        158,
+        44
+      ],
+      "outline": "rgb(145, 202, 255) solid 3px",
+      "shadow": "none",
+      "mask": false
+    },
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/organization/users",
+    "id": "入口",
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-Ck1qdGfq.js",
+    "time": "2026-12-17T10:34:42.753Z",
+    "before": {
+      "heading": "新增用户",
+      "txt": "新增用户\n头像\n短发眼镜\n用户名\n姓名\n部门\nQA261112 测试部门\n角色\nQC 专员\n业务主管\n仓库专员\n财务\n超级管理员\n采购专员\n账号启用\n系统会自动生成初始密码，创建成功后只展示一次。\n取消\n创建用户",
+      "buttons": [
+        [
+          "Close",
+          false
+        ],
+        [
+          "头像\n短发眼镜",
+          false
+        ],
+        [
+          "QC 专员",
+          false
+        ],
+        [
+          "业务主管",
+          false
+        ],
+        [
+          "仓库专员",
+          false
+        ],
+        [
+          "财务",
+          false
+        ],
+        [
+          "超级管理员",
+          false
+        ],
+        [
+          "采购专员",
+          false
+        ],
+        [
+          "取消",
+          false
+        ],
+        [
+          "创建用户",
+          false
+        ]
+      ],
+      "fields": [
+        [
+          "用户名",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "姓名",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "部门\nQA261112 测试部门",
+          "search",
+          "",
+          true,
+          false,
+          false
+        ],
+        [
+          "账号启用",
+          "checkbox",
+          "on",
+          false,
+          false,
+          false
+        ]
+      ]
+    },
+    "start": "screenshots/verify-organization-users-open-1440.png",
+    "bottom": {
+      "heading": "新增用户",
+      "txt": "新增用户\n头像\n短发眼镜\n用户名\n姓名\n部门\nQA261112 测试部门\n角色\nQC 专员\n业务主管\n仓库专员\n财务\n超级管理员\n采购专员\n账号启用\n系统会自动生成初始密码，创建成功后只展示一次。\n取消\n创建用户",
+      "buttons": [
+        [
+          "Close",
+          false
+        ],
+        [
+          "头像\n短发眼镜",
+          false
+        ],
+        [
+          "QC 专员",
+          false
+        ],
+        [
+          "业务主管",
+          false
+        ],
+        [
+          "仓库专员",
+          false
+        ],
+        [
+          "财务",
+          false
+        ],
+        [
+          "超级管理员",
+          false
+        ],
+        [
+          "采购专员",
+          false
+        ],
+        [
+          "取消",
+          false
+        ],
+        [
+          "创建用户",
+          false
+        ]
+      ],
+      "fields": [
+        [
+          "用户名",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "姓名",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "部门\nQA261112 测试部门",
+          "search",
+          "",
+          true,
+          false,
+          false
+        ],
+        [
+          "账号启用",
+          "checkbox",
+          "on",
+          false,
+          false,
+          false
+        ]
+      ]
+    },
+    "endShot": "screenshots/verify-organization-users-end-1440.png",
+    "after": {
+      "route": "/organization/users",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n组织管理\n72\n用户\n7\n启用\n7\n停用\n0\n部门\n7\n角色\n6\n新增用户\n公司信息\n\n公司抬头、银行信息用于单证和对外文件。\n\n编辑公司信息\n当前抬头\n新裴贸易\n暂无英文名称或单证抬头\n电话\n-\n邮箱\n-\n开户行\n-\n银行账号\n-\n用户管理\n部门与角色\n演示 QC 专员\nqc · 品质部\n启用\n演示仓库专员\nwarehouse · 仓储部\n启用\n演示财务主管\nfinance_manager · 财务部\n启用\n演示财务\nfinance · 财务部\n启用\n演示采购专员\npurchase · 采购部\n启用\n演示业务主管\ndemo · 业务部\n启用\n系统管理员\nadmin · 管理部\n启用\n\nqc\n\n演示 QC 专员\n启用中\n部门\n品质部\n角色\nQC 专员\n密码\n******\n创建时间\n2026-11-11 08:35\n编辑资料\n编辑所属角色权限\n重置密码\n删除用户",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "新增用户",
+          false
+        ],
+        [
+          "编辑公司信息",
+          false
+        ],
+        [
+          "演示 QC 专员 qc · 品质部 启用",
+          false
+        ],
+        [
+          "演示仓库专员 warehouse · 仓储部 启用",
+          false
+        ],
+        [
+          "演示财务主管 finance_manager · 财务部 启用",
+          false
+        ],
+        [
+          "演示财务 finance · 财务部 启用",
+          false
+        ],
+        [
+          "演示采购专员 purchase · 采购部 启用",
+          false
+        ],
+        [
+          "演示业务主管 demo · 业务部 启用",
+          false
+        ],
+        [
+          "系统管理员 admin · 管理部 启用",
+          false
+        ],
+        [
+          "编辑资料",
+          false
+        ],
+        [
+          "编辑所属角色权限",
+          false
+        ],
+        [
+          "重置密码",
+          false
+        ],
+        [
+          "删除用户",
+          false
+        ]
+      ],
+      "tables": [],
+      "dialog": "新增用户头像短发眼镜用户名姓名部门QA261112 测试部门角色QC 专员业务主管仓库专员财务超级管理员采购专员账号启用系统会自动生成初始密码，创建成功后只展示一次。取消创建用户"
+    },
+    "closed": {
+      "tag": "BUTTON",
+      "name": "新增用户",
+      "inside": false,
+      "hit": true,
+      "b": [
+        1324.515625,
+        199.8046875,
+        91.484375,
+        36
+      ],
+      "outline": "rgb(0, 95, 204) auto 1px",
+      "shadow": "color(srgb 0.192157 0.356863 0.839216 / 0.16) 0px 0px 0px 3px",
+      "mask": false
+    },
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/organization/users",
+    "id": "入口",
+    "view": [
+      1280,
+      720
+    ],
+    "build": "index-Ck1qdGfq.js",
+    "time": "2026-12-17T10:34:44.534Z",
+    "before": {
+      "heading": "新增用户",
+      "txt": "新增用户\n头像\n短发眼镜\n用户名\n姓名\n部门\nQA261112 测试部门\n角色\nQC 专员\n业务主管\n仓库专员\n财务\n超级管理员\n采购专员\n账号启用\n系统会自动生成初始密码，创建成功后只展示一次。\n取消\n创建用户",
+      "buttons": [
+        [
+          "Close",
+          false
+        ],
+        [
+          "头像\n短发眼镜",
+          false
+        ],
+        [
+          "QC 专员",
+          false
+        ],
+        [
+          "业务主管",
+          false
+        ],
+        [
+          "仓库专员",
+          false
+        ],
+        [
+          "财务",
+          false
+        ],
+        [
+          "超级管理员",
+          false
+        ],
+        [
+          "采购专员",
+          false
+        ],
+        [
+          "取消",
+          false
+        ],
+        [
+          "创建用户",
+          false
+        ]
+      ],
+      "fields": [
+        [
+          "用户名",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "姓名",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "部门\nQA261112 测试部门",
+          "search",
+          "",
+          true,
+          false,
+          false
+        ],
+        [
+          "账号启用",
+          "checkbox",
+          "on",
+          false,
+          false,
+          false
+        ]
+      ]
+    },
+    "start": "screenshots/verify-organization-users-open-1280.png",
+    "bottom": {
+      "heading": "新增用户",
+      "txt": "新增用户\n头像\n短发眼镜\n用户名\n姓名\n部门\nQA261112 测试部门\n角色\nQC 专员\n业务主管\n仓库专员\n财务\n超级管理员\n采购专员\n账号启用\n系统会自动生成初始密码，创建成功后只展示一次。\n取消\n创建用户",
+      "buttons": [
+        [
+          "Close",
+          false
+        ],
+        [
+          "头像\n短发眼镜",
+          false
+        ],
+        [
+          "QC 专员",
+          false
+        ],
+        [
+          "业务主管",
+          false
+        ],
+        [
+          "仓库专员",
+          false
+        ],
+        [
+          "财务",
+          false
+        ],
+        [
+          "超级管理员",
+          false
+        ],
+        [
+          "采购专员",
+          false
+        ],
+        [
+          "取消",
+          false
+        ],
+        [
+          "创建用户",
+          false
+        ]
+      ],
+      "fields": [
+        [
+          "用户名",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "姓名",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "部门\nQA261112 测试部门",
+          "search",
+          "",
+          true,
+          false,
+          false
+        ],
+        [
+          "账号启用",
+          "checkbox",
+          "on",
+          false,
+          false,
+          false
+        ]
+      ]
+    },
+    "endShot": "screenshots/verify-organization-users-end-1280.png",
+    "after": {
+      "route": "/organization/users",
+      "size": [
+        1280,
+        720
+      ],
+      "body": "业务模块\n\n组织管理\n72\n用户\n7\n启用\n7\n停用\n0\n部门\n7\n角色\n6\n新增用户\n公司信息\n\n公司抬头、银行信息用于单证和对外文件。\n\n编辑公司信息\n当前抬头\n新裴贸易\n暂无英文名称或单证抬头\n电话\n-\n邮箱\n-\n开户行\n-\n银行账号\n-\n用户管理\n部门与角色\n演示 QC 专员\nqc · 品质部\n启用\n演示仓库专员\nwarehouse · 仓储部\n启用\n演示财务主管\nfinance_manager · 财务部\n启用\n演示财务\nfinance · 财务部\n启用\n演示采购专员\npurchase · 采购部\n启用\n演示业务主管\ndemo · 业务部\n启用\n系统管理员\nadmin · 管理部\n启用\n\nqc\n\n演示 QC 专员\n启用中\n部门\n品质部\n角色\nQC 专员\n密码\n******\n创建时间\n2026-11-11 08:35\n编辑资料\n编辑所属角色权限\n重置密码\n删除用户",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "新增用户",
+          false
+        ],
+        [
+          "编辑公司信息",
+          false
+        ],
+        [
+          "演示 QC 专员 qc · 品质部 启用",
+          false
+        ],
+        [
+          "演示仓库专员 warehouse · 仓储部 启用",
+          false
+        ],
+        [
+          "演示财务主管 finance_manager · 财务部 启用",
+          false
+        ],
+        [
+          "演示财务 finance · 财务部 启用",
+          false
+        ],
+        [
+          "演示采购专员 purchase · 采购部 启用",
+          false
+        ],
+        [
+          "演示业务主管 demo · 业务部 启用",
+          false
+        ],
+        [
+          "系统管理员 admin · 管理部 启用",
+          false
+        ],
+        [
+          "编辑资料",
+          false
+        ],
+        [
+          "编辑所属角色权限",
+          false
+        ],
+        [
+          "重置密码",
+          false
+        ],
+        [
+          "删除用户",
+          false
+        ]
+      ],
+      "tables": [],
+      "dialog": "新增用户头像短发眼镜用户名姓名部门QA261112 测试部门角色QC 专员业务主管仓库专员财务超级管理员采购专员账号启用系统会自动生成初始密码，创建成功后只展示一次。取消创建用户"
+    },
+    "closed": {
+      "tag": "BUTTON",
+      "name": "新增用户",
+      "inside": false,
+      "hit": true,
+      "b": [
+        1164.515625,
+        199.8046875,
+        91.484375,
+        36
+      ],
+      "outline": "rgb(0, 95, 204) auto 1px",
+      "shadow": "color(srgb 0.192157 0.356863 0.839216 / 0.16) 0px 0px 0px 3px",
+      "mask": false
+    },
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/organization/users",
+    "id": "入口",
+    "view": [
+      390,
+      844
+    ],
+    "build": "index-Ck1qdGfq.js",
+    "time": "2026-12-17T10:34:46.314Z",
+    "before": {
+      "heading": "新增用户",
+      "txt": "新增用户\n头像\n短发眼镜\n用户名\n姓名\n部门\nQA261112 测试部门\n角色\nQC 专员\n业务主管\n仓库专员\n财务\n超级管理员\n采购专员\n账号启用\n系统会自动生成初始密码，创建成功后只展示一次。\n取消\n创建用户",
+      "buttons": [
+        [
+          "Close",
+          false
+        ],
+        [
+          "头像\n短发眼镜",
+          false
+        ],
+        [
+          "QC 专员",
+          false
+        ],
+        [
+          "业务主管",
+          false
+        ],
+        [
+          "仓库专员",
+          false
+        ],
+        [
+          "财务",
+          false
+        ],
+        [
+          "超级管理员",
+          false
+        ],
+        [
+          "采购专员",
+          false
+        ],
+        [
+          "取消",
+          false
+        ],
+        [
+          "创建用户",
+          false
+        ]
+      ],
+      "fields": [
+        [
+          "用户名",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "姓名",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "部门\nQA261112 测试部门",
+          "search",
+          "",
+          true,
+          false,
+          false
+        ],
+        [
+          "账号启用",
+          "checkbox",
+          "on",
+          false,
+          false,
+          false
+        ]
+      ]
+    },
+    "start": "screenshots/verify-organization-users-open-390.png",
+    "bottom": {
+      "heading": "新增用户",
+      "txt": "新增用户\n头像\n短发眼镜\n用户名\n姓名\n部门\nQA261112 测试部门\n角色\nQC 专员\n业务主管\n仓库专员\n财务\n超级管理员\n采购专员\n账号启用\n系统会自动生成初始密码，创建成功后只展示一次。\n取消\n创建用户",
+      "buttons": [
+        [
+          "Close",
+          false
+        ],
+        [
+          "头像\n短发眼镜",
+          false
+        ],
+        [
+          "QC 专员",
+          false
+        ],
+        [
+          "业务主管",
+          false
+        ],
+        [
+          "仓库专员",
+          false
+        ],
+        [
+          "财务",
+          false
+        ],
+        [
+          "超级管理员",
+          false
+        ],
+        [
+          "采购专员",
+          false
+        ],
+        [
+          "取消",
+          false
+        ],
+        [
+          "创建用户",
+          false
+        ]
+      ],
+      "fields": [
+        [
+          "用户名",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "姓名",
+          "text",
+          "",
+          false,
+          false,
+          false
+        ],
+        [
+          "部门\nQA261112 测试部门",
+          "search",
+          "",
+          true,
+          false,
+          false
+        ],
+        [
+          "账号启用",
+          "checkbox",
+          "on",
+          false,
+          false,
+          false
+        ]
+      ]
+    },
+    "endShot": "screenshots/verify-organization-users-end-390.png",
+    "after": {
+      "route": "/organization/users",
+      "size": [
+        390,
+        844
+      ],
+      "body": "业务模块\n\n组织管理\n72\n用户\n7\n启用\n7\n停用\n0\n部门\n7\n角色\n6\n新增用户\n公司信息\n\n公司抬头、银行信息用于单证和对外文件。\n\n编辑公司信息\n当前抬头\n新裴贸易\n暂无英文名称或单证抬头\n电话\n-\n邮箱\n-\n开户行\n-\n银行账号\n-\n用户管理\n部门与角色\n演示 QC 专员\nqc · 品质部\n启用\n演示仓库专员\nwarehouse · 仓储部\n启用\n演示财务主管\nfinance_manager · 财务部\n启用\n演示财务\nfinance · 财务部\n启用\n演示采购专员\npurchase · 采购部\n启用\n演示业务主管\ndemo · 业务部\n启用\n系统管理员\nadmin · 管理部\n启用\n\nqc\n\n演示 QC 专员\n启用中\n部门\n品质部\n角色\nQC 专员\n密码\n******\n创建时间\n2026-11-11 08:35\n编辑资料\n编辑所属角色权限\n重置密码\n删除用户",
+      "buttons": [
+        [
+          "72",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "新增用户",
+          false
+        ],
+        [
+          "编辑公司信息",
+          false
+        ],
+        [
+          "演示 QC 专员 qc · 品质部 启用",
+          false
+        ],
+        [
+          "演示仓库专员 warehouse · 仓储部 启用",
+          false
+        ],
+        [
+          "演示财务主管 finance_manager · 财务部 启用",
+          false
+        ],
+        [
+          "演示财务 finance · 财务部 启用",
+          false
+        ],
+        [
+          "演示采购专员 purchase · 采购部 启用",
+          false
+        ],
+        [
+          "演示业务主管 demo · 业务部 启用",
+          false
+        ],
+        [
+          "系统管理员 admin · 管理部 启用",
+          false
+        ],
+        [
+          "编辑资料",
+          false
+        ],
+        [
+          "编辑所属角色权限",
+          false
+        ],
+        [
+          "重置密码",
+          false
+        ],
+        [
+          "删除用户",
+          false
+        ]
+      ],
+      "tables": [],
+      "dialog": "新增用户头像短发眼镜用户名姓名部门QA261112 测试部门角色QC 专员业务主管仓库专员财务超级管理员采购专员账号启用系统会自动生成初始密码，创建成功后只展示一次。取消创建用户"
+    },
+    "closed": {
+      "tag": "BUTTON",
+      "name": "新增用户",
+      "inside": false,
+      "hit": true,
+      "b": [
+        284.515625,
+        621.4765625,
+        91.484375,
+        44
+      ],
+      "outline": "rgb(0, 95, 204) auto 1px",
+      "shadow": "color(srgb 0.192157 0.356863 0.839216 / 0.16) 0px 0px 0px 3px",
+      "mask": false
+    },
+    "result": "已采证",
+    "done": true
+  }
+]
