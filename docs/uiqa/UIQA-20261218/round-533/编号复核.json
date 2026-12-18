@@ -1,0 +1,298 @@
+{
+  "note": [
+    "供应商不存在"
+  ],
+  "pair": {
+    "left": {
+      "url": "http://127.0.0.1:18530/purchase/inquiries/7f1ba870-95de-4eef-a7b3-50962b723609?returnTo=%2Fpurchase%2Finquiries",
+      "view": [
+        1440,
+        900
+      ],
+      "time": "2026-12-18T13:00:22.180Z",
+      "text": "业务模块\n\n采购询价\n69\n询价单\n1\n已发模板\n0\n已报价\n0\n供应商报价\n0\n询价明细 PI-BTHC6A\n返回列表\n状态/询价日\n草稿 / 2026-12-18\n业务员\n未指定\n模板\n未发送\n模板发送日\n-\n询价备注\n\nUIQA531-PI-01 不发邮件\n\n编辑询价\n发送询价模板\n登记供应商报价\n询价商品明细\n1 行\n商品\t规格/型号\t数量\t单位\nUIQA530-P-01 / UIQA530 验收围巾 01\t150×70 cm / M01\t1\tpcs\n供应商报价比较\n0 条\n供应商\t商品\t单价\t交期\t最小起订量\t样品\t备注\n暂无供应商报价\n供应商样品关联\n0 条\n样品编号\t供应商\t商品\t收样日期\t数量\t状态\n暂无供应商样品\n采购参考价\n0 条\n询价单\t商品\t供应商\t参考价\t报价日\n暂无采购参考价",
+      "links": [
+        [
+          "BUTTON",
+          "69",
+          false
+        ],
+        [
+          "BUTTON",
+          "系统设置",
+          false
+        ],
+        [
+          "BUTTON",
+          "返回列表",
+          false
+        ],
+        [
+          "BUTTON",
+          "编辑询价",
+          false
+        ],
+        [
+          "BUTTON",
+          "发送询价模板",
+          false
+        ],
+        [
+          "BUTTON",
+          "登记供应商报价",
+          false
+        ]
+      ],
+      "files": [],
+      "dialog": [
+        "登记供应商报价\n供应商报价明细\n供应商标识\n供应商名称\n报价日期\n单价\n币种\n交期天数\n最小起订量\n可提供样品\n报价备注\n登记供应商报价"
+      ],
+      "rows": [
+        "商品 规格/型号 数量 单位",
+        "UIQA530-P-01 / UIQA530 验收围巾 01 150×70 cm / M01 1 pcs",
+        "供应商 商品 单价 交期 最小起订量 样品 备注",
+        "暂无供应商报价",
+        "样品编号 供应商 商品 收样日期 数量 状态",
+        "暂无供应商样品",
+        "询价单 商品 供应商 参考价 报价日",
+        "暂无采购参考价"
+      ],
+      "shot": "screenshots/sup-code-a-1440.png"
+    },
+    "right": {
+      "url": "http://127.0.0.1:18530/masterdata/suppliers/e1b19b26-5419-44cf-8fea-e57d0f82b8d8?returnTo=%2Fmasterdata%2Fsuppliers",
+      "view": [
+        1440,
+        900
+      ],
+      "time": "2026-12-18T13:00:22.390Z",
+      "text": "业务模块\n\n供应商资料\n69\n供应商\n21\n启用\n21\n联系人\n21\n有信用资料\n21\n供应商资料\n返回列表\n新增联系人\n编辑资料\n停用\nU\nUIQA530-S-01\nUIQA530 测试供应商 01\n\nUIQA530 Demo S 01\n\n启用\n国家/地区\n中国\n地址\n未维护\n网站\n未维护\n信用等级\nA\n授信额度\n0.00 USD\n账期\n未维护\n风险备注\n无\n负责人\n系统管理员\n联系人\nQA01\n未填写职务\n\ns01@example.invalid\n\n未填写电话\n\n主要联系人\n编 辑\n删 除\n业务记录\n来源\t编号\t摘要\t金额\t时间\n采购合同\tPC-BAG2EA\t采购合同 PC-BAG2EA（CNY）\t30.00\t2026-12-18\n供应商发票\tUIQA532-INV-01\t供应商发票 UIQA532-INV-01（CNY）\t61.20\t2026-12-18\n采购合同\tPC-FWJFPW\t采购合同 PC-FWJFPW（CNY）\t61.20\t2026-12-04",
+      "links": [
+        [
+          "BUTTON",
+          "69",
+          false
+        ],
+        [
+          "BUTTON",
+          "系统设置",
+          false
+        ],
+        [
+          "BUTTON",
+          "返回列表",
+          false
+        ],
+        [
+          "BUTTON",
+          "新增联系人",
+          false
+        ],
+        [
+          "BUTTON",
+          "编辑资料",
+          false
+        ],
+        [
+          "BUTTON",
+          "停用",
+          false
+        ],
+        [
+          "BUTTON",
+          "编 辑",
+          false
+        ],
+        [
+          "BUTTON",
+          "删 除",
+          false
+        ]
+      ],
+      "files": [],
+      "dialog": [],
+      "rows": [
+        "来源 编号 摘要 金额 时间",
+        "采购合同 PC-BAG2EA 采购合同 PC-BAG2EA（CNY） 30.00 2026-12-18",
+        "供应商发票 UIQA532-INV-01 供应商发票 UIQA532-INV-01（CNY） 61.20 2026-12-18",
+        "采购合同 PC-FWJFPW 采购合同 PC-FWJFPW（CNY） 61.20 2026-12-04"
+      ],
+      "shot": "screenshots/sup-code-b-1440.png"
+    }
+  },
+  "correct": {
+    "url": "http://127.0.0.1:18530/purchase/inquiries/7f1ba870-95de-4eef-a7b3-50962b723609?returnTo=%2Fpurchase%2Finquiries",
+    "time": "2026-12-18T13:00:22.806Z",
+    "shot": "screenshots/sup-id-1440.png",
+    "info": {
+      "route": "/purchase/inquiries/7f1ba870-95de-4eef-a7b3-50962b723609?returnTo=%2Fpurchase%2Finquiries",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n采购询价\n69\n询价单\n1\n已发模板\n0\n已报价\n0\n供应商报价\n0\n询价明细 PI-BTHC6A\n返回列表\n状态/询价日\n草稿 / 2026-12-18\n业务员\n未指定\n模板\n未发送\n模板发送日\n-\n询价备注\n\nUIQA531-PI-01 不发邮件\n\n编辑询价\n发送询价模板\n登记供应商报价\n询价商品明细\n1 行\n商品\t规格/型号\t数量\t单位\nUIQA530-P-01 / UIQA530 验收围巾 01\t150×70 cm / M01\t1\tpcs\n供应商报价比较\n0 条\n供应商\t商品\t单价\t交期\t最小起订量\t样品\t备注\n暂无供应商报价\n供应商样品关联\n0 条\n样品编号\t供应商\t商品\t收样日期\t数量\t状态\n暂无供应商样品\n采购参考价\n0 条\n询价单\t商品\t供应商\t参考价\t报价日\n暂无采购参考价",
+      "buttons": [
+        [
+          "69",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "返回列表",
+          false
+        ],
+        [
+          "编辑询价",
+          false
+        ],
+        [
+          "发送询价模板",
+          false
+        ],
+        [
+          "登记供应商报价",
+          false
+        ]
+      ],
+      "tables": [],
+      "dialog": "登记供应商报价\n供应商报价明细\n供应商标识\n供应商名称\n报价日期\n单价\n币种\n交期天数\n最小起订量\n可提供样品\n报价备注\n登记供应商报价"
+    },
+    "dialog": {
+      "text": "登记供应商报价\n供应商报价明细\n供应商标识\n供应商名称\n报价日期\n单价\n币种\n交期天数\n最小起订量\n可提供样品\n报价备注\n登记供应商报价",
+      "fields": [
+        [
+          "供应商标识",
+          null,
+          "",
+          "text",
+          false,
+          "e1b19b26-5419-44cf-8fea-e57d0f82b8d8"
+        ],
+        [
+          "供应商名称",
+          null,
+          "",
+          "text",
+          false,
+          "UIQA530 测试供应商 01"
+        ],
+        [
+          "报价日期",
+          null,
+          "",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "单价",
+          null,
+          "",
+          "number",
+          false,
+          "0.78"
+        ],
+        [
+          "币种",
+          null,
+          "",
+          "text",
+          false,
+          "USD"
+        ],
+        [
+          "交期天数",
+          null,
+          "",
+          "number",
+          false,
+          "18"
+        ],
+        [
+          "最小起订量",
+          null,
+          "",
+          "number",
+          false,
+          "800"
+        ],
+        [
+          "可提供样品",
+          "可提供样品",
+          "",
+          "checkbox",
+          false,
+          true
+        ],
+        [
+          "报价备注",
+          null,
+          "",
+          "text",
+          false,
+          "UIQA533 样品询价一件，批量起订八百件，仅作参考，无采购付款"
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "登记供应商报价",
+          false,
+          "submit"
+        ]
+      ]
+    }
+  },
+  "newNote": [
+    "已登记供应商报价 UIQA530 测试供应商 01"
+  ],
+  "after": {
+    "url": "http://127.0.0.1:18530/purchase/inquiries/7f1ba870-95de-4eef-a7b3-50962b723609?returnTo=%2Fpurchase%2Finquiries",
+    "time": "2026-12-18T13:00:23.593Z",
+    "shot": "screenshots/moq-save-1440.png",
+    "info": {
+      "route": "/purchase/inquiries/7f1ba870-95de-4eef-a7b3-50962b723609?returnTo=%2Fpurchase%2Finquiries",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n采购询价\n69\n询价单\n1\n已发模板\n0\n已报价\n1\n供应商报价\n1\n已登记供应商报价 UIQA530 测试供应商 01\n询价明细 PI-BTHC6A\n返回列表\n状态/询价日\n已报价 / 2026-12-18\n业务员\n未指定\n模板\n未发送\n模板发送日\n-\n询价备注\n\nUIQA531-PI-01 不发邮件\n\n编辑询价\n发送询价模板\n登记供应商报价\n询价商品明细\n1 行\n商品\t规格/型号\t数量\t单位\nUIQA530-P-01 / UIQA530 验收围巾 01\t150×70 cm / M01\t1\tpcs\n供应商报价比较\n1 条\n供应商\t商品\t单价\t交期\t最小起订量\t样品\t备注\nUIQA530 测试供应商 01\tUIQA530-P-01 / UIQA530 验收围巾 01\tUSD 0.78\t18 天\t800\t有样品\tUIQA533 样品询价一件，批量起订八百件，仅作参考，无采购付款\n供应商样品关联\n0 条\n样品编号\t供应商\t商品\t收样日期\t数量\t状态\n暂无供应商样品\n采购参考价\n1 条\n询价单\t商品\t供应商\t参考价\t报价日\nPI-BTHC6A\tUIQA530-P-01 / UIQA530 验收围巾 01\tUIQA530 测试供应商 01\tUSD 0.78\t2026-12-18",
+      "buttons": [
+        [
+          "69",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "返回列表",
+          false
+        ],
+        [
+          "编辑询价",
+          true
+        ],
+        [
+          "发送询价模板",
+          false
+        ],
+        [
+          "登记供应商报价",
+          false
+        ]
+      ],
+      "tables": [],
+      "dialog": "登记供应商报价供应商报价明细供应商标识供应商名称报价日期单价币种交期天数最小起订量可提供样品报价备注登记供应商报价"
+    },
+    "dialog": null
+  }
+}

@@ -1,0 +1,1048 @@
+{
+  "initial": {
+    "route": "/warehouse/outbound-orders",
+    "size": [
+      1440,
+      900
+    ],
+    "body": "业务模块\n\n货物出库\n92\n出库单\n21\n草稿\n19\n待审批\n1\n已出库\n1\n出库数量\n420.00\n可用库存（库存查询）\n0.00\n\n库存数量按库存搜索条件统计，不随单据筛选变化。\n\n出库单\n出库搜索\n单据状态\n全部状态\n出库模式\n全部模式\n出库类型\n全部类型\n客户\n输入客户编号或名称\n来源单\n按来源单号搜索\n查询\n生成/审批出库单\n出库单\t状态\t模式\t出库类型\t来源单\t客户\t出库日\t数量\t入口\n\n出库单\n\t\n状态\n\t\n模式\n\t\n出库类型\n\t\n来源单\n\t\n客户\n\t\n出库日\n\t\n数量\n\t\n入口\n\nXP-OUT-ZWGSCP\t草稿\t正式出库\t成品出库\tSP-4UMZYZ\tUIQA530 测试客户 08\t2026-12-18\t17.00\t\n查看详情\n\nXP-OUT-X2SB82\t草稿\t正式出库\t成品出库\tSP-ZHMZR9\tUIQA530 测试客户 06\t2026-12-18\t15.00\t\n查看详情\n\nXP-OUT-W4CSYB\t草稿\t正式出库\t成品出库\tSP-R37WVJ\tUIQA530 测试客户 14\t2026-12-18\t23.00\t\n查看详情\n\nXP-OUT-UK86DH\t草稿\t正式出库\t成品出库\tSP-57E9J4\tUIQA530 测试客户 02\t2026-12-18\t11.00\t\n查看详情\n\nXP-OUT-QWXTMZ\t待审批\t正式出库\t成品出库\tSP-2EFUKA\tUIQA530 测试客户 03\t2026-12-18\t12.00\t\n查看详情\n\nXP-OUT-QD5PN3\t草稿\t正式出库\t成品出库\tSP-G8P827\tUIQA530 测试客户 10\t2026-12-18\t19.00\t\n查看详情\n\nXP-OUT-PDFAKR\t草稿\t正式出库\t成品出库\tSP-R7P752\tUIQA530 测试客户 12\t2026-12-18\t21.00\t\n查看详情\n\nXP-OUT-NQBZAG\t草稿\t正式出库\t成品出库\tSP-JG7DDW\tUIQA530 测试客户 21\t2026-12-18\t30.00\t\n查看详情\n\nXP-OUT-MQP8FZ\t草稿\t正式出库\t成品出库\tSP-EC3HG7\tUIQA530 测试客户 04\t2026-12-18\t13.00\t\n查看详情\n\nXP-OUT-FW35F7\t草稿\t正式出库\t成品出库\tSP-R3NQK3\tUIQA530 测试客户 11\t2026-12-18\t20.00\t\n查看详情\n\nXP-OUT-F2UKFP\t草稿\t正式出库\t成品出库\tSP-DVAZ2K\tUIQA530 测试客户 07\t2026-12-18\t16.00\t\n查看详情\n\nXP-OUT-EFJRXC\t草稿\t正式出库\t成品出库\tSP-HMZF9H\tUIQA530 测试客户 09\t2026-12-18\t18.00\t\n查看详情\n\nXP-OUT-DBDHTK\t草稿\t正式出库\t成品出库\tSP-X6TTHZ\tUIQA530 测试客户 13\t2026-12-18\t22.00\t\n查看详情\n\nXP-OUT-CAAK9B\t草稿\t正式出库\t成品出库\tSP-A75N36\tUIQA530 测试客户 16\t2026-12-18\t25.00\t\n查看详情\n\nXP-OUT-AMVT37\t草稿\t正式出库\t成品出库\tSP-JA8WMC\tUIQA530 测试客户 17\t2026-12-18\t26.00\t\n查看详情\n\nXP-OUT-6Y4JEM\t草稿\t正式出库\t成品出库\tSP-U4482H\tUIQA530 测试客户 15\t2026-12-18\t24.00\t\n查看详情\n\nXP-OUT-5VZYPQ\t草稿\t正式出库\t成品出库\tSP-9HDSMZ\tUIQA530 测试客户 20\t2026-12-18\t29.00\t\n查看详情\n\nXP-OUT-5SYNN6\t已出库\t正式出库\t成品出库\tSP-E3S5WZ\tUIQA530 测试客户 01\t2026-12-18\t10.00\t\n查看详情\n\nXP-OUT-4QXWSK\t草稿\t正式出库\t成品出库\tSP-YWMCP6\tUIQA530 测试客户 18\t2026-12-18\t27.00\t\n查看详情\n\nXP-OUT-3Q2D9C\t草稿\t正式出库\t成品出库\tSP-MND8H3\tUIQA530 测试客户 05\t2026-12-18\t14.00\t\n查看详情\n\nXP-OUT-2SUK9U\t草稿\t正式出库\t成品出库\tSP-RWN87H\tUIQA530 测试客户 19\t2026-12-18\t28.00\t\n查看详情\n共 21 条\n1\n50 条/页",
+    "buttons": [
+      [
+        "92",
+        false
+      ],
+      [
+        "系统设置",
+        false
+      ],
+      [
+        "查询",
+        false
+      ],
+      [
+        "生成/审批出库单",
+        false
+      ],
+      [
+        "XP-OUT-ZWGSCP",
+        false
+      ],
+      [
+        "查看详情",
+        false
+      ],
+      [
+        "XP-OUT-X2SB82",
+        false
+      ],
+      [
+        "查看详情",
+        false
+      ],
+      [
+        "XP-OUT-W4CSYB",
+        false
+      ],
+      [
+        "查看详情",
+        false
+      ],
+      [
+        "XP-OUT-UK86DH",
+        false
+      ],
+      [
+        "查看详情",
+        false
+      ],
+      [
+        "XP-OUT-QWXTMZ",
+        false
+      ],
+      [
+        "查看详情",
+        false
+      ],
+      [
+        "XP-OUT-QD5PN3",
+        false
+      ],
+      [
+        "查看详情",
+        false
+      ],
+      [
+        "XP-OUT-PDFAKR",
+        false
+      ],
+      [
+        "查看详情",
+        false
+      ],
+      [
+        "XP-OUT-NQBZAG",
+        false
+      ],
+      [
+        "查看详情",
+        false
+      ],
+      [
+        "XP-OUT-MQP8FZ",
+        false
+      ],
+      [
+        "查看详情",
+        false
+      ],
+      [
+        "XP-OUT-FW35F7",
+        false
+      ],
+      [
+        "查看详情",
+        false
+      ],
+      [
+        "XP-OUT-F2UKFP",
+        false
+      ],
+      [
+        "查看详情",
+        false
+      ],
+      [
+        "XP-OUT-EFJRXC",
+        false
+      ],
+      [
+        "查看详情",
+        false
+      ],
+      [
+        "XP-OUT-DBDHTK",
+        false
+      ],
+      [
+        "查看详情",
+        false
+      ],
+      [
+        "XP-OUT-CAAK9B",
+        false
+      ],
+      [
+        "查看详情",
+        false
+      ],
+      [
+        "XP-OUT-AMVT37",
+        false
+      ],
+      [
+        "查看详情",
+        false
+      ],
+      [
+        "XP-OUT-6Y4JEM",
+        false
+      ],
+      [
+        "查看详情",
+        false
+      ],
+      [
+        "XP-OUT-5VZYPQ",
+        false
+      ],
+      [
+        "查看详情",
+        false
+      ],
+      [
+        "XP-OUT-5SYNN6",
+        false
+      ],
+      [
+        "查看详情",
+        false
+      ],
+      [
+        "XP-OUT-4QXWSK",
+        false
+      ],
+      [
+        "查看详情",
+        false
+      ],
+      [
+        "XP-OUT-3Q2D9C",
+        false
+      ],
+      [
+        "查看详情",
+        false
+      ],
+      [
+        "XP-OUT-2SUK9U",
+        false
+      ],
+      [
+        "查看详情",
+        false
+      ],
+      [
+        null,
+        true
+      ],
+      [
+        null,
+        true
+      ]
+    ],
+    "tables": [
+      {
+        "heads": [
+          "出库单",
+          "状态",
+          "模式",
+          "出库类型",
+          "来源单",
+          "客户",
+          "出库日",
+          "数量",
+          "入口"
+        ],
+        "rows": [
+          "XP-OUT-ZWGSCP 草稿 正式出库 成品出库 SP-4UMZYZ UIQA530 测试客户 08 2026-12-18 17.00 查看详情",
+          "XP-OUT-X2SB82 草稿 正式出库 成品出库 SP-ZHMZR9 UIQA530 测试客户 06 2026-12-18 15.00 查看详情",
+          "XP-OUT-W4CSYB 草稿 正式出库 成品出库 SP-R37WVJ UIQA530 测试客户 14 2026-12-18 23.00 查看详情",
+          "XP-OUT-UK86DH 草稿 正式出库 成品出库 SP-57E9J4 UIQA530 测试客户 02 2026-12-18 11.00 查看详情",
+          "XP-OUT-QWXTMZ 待审批 正式出库 成品出库 SP-2EFUKA UIQA530 测试客户 03 2026-12-18 12.00 查看详情",
+          "XP-OUT-QD5PN3 草稿 正式出库 成品出库 SP-G8P827 UIQA530 测试客户 10 2026-12-18 19.00 查看详情",
+          "XP-OUT-PDFAKR 草稿 正式出库 成品出库 SP-R7P752 UIQA530 测试客户 12 2026-12-18 21.00 查看详情",
+          "XP-OUT-NQBZAG 草稿 正式出库 成品出库 SP-JG7DDW UIQA530 测试客户 21 2026-12-18 30.00 查看详情",
+          "XP-OUT-MQP8FZ 草稿 正式出库 成品出库 SP-EC3HG7 UIQA530 测试客户 04 2026-12-18 13.00 查看详情",
+          "XP-OUT-FW35F7 草稿 正式出库 成品出库 SP-R3NQK3 UIQA530 测试客户 11 2026-12-18 20.00 查看详情",
+          "XP-OUT-F2UKFP 草稿 正式出库 成品出库 SP-DVAZ2K UIQA530 测试客户 07 2026-12-18 16.00 查看详情",
+          "XP-OUT-EFJRXC 草稿 正式出库 成品出库 SP-HMZF9H UIQA530 测试客户 09 2026-12-18 18.00 查看详情",
+          "XP-OUT-DBDHTK 草稿 正式出库 成品出库 SP-X6TTHZ UIQA530 测试客户 13 2026-12-18 22.00 查看详情",
+          "XP-OUT-CAAK9B 草稿 正式出库 成品出库 SP-A75N36 UIQA530 测试客户 16 2026-12-18 25.00 查看详情",
+          "XP-OUT-AMVT37 草稿 正式出库 成品出库 SP-JA8WMC UIQA530 测试客户 17 2026-12-18 26.00 查看详情",
+          "XP-OUT-6Y4JEM 草稿 正式出库 成品出库 SP-U4482H UIQA530 测试客户 15 2026-12-18 24.00 查看详情",
+          "XP-OUT-5VZYPQ 草稿 正式出库 成品出库 SP-9HDSMZ UIQA530 测试客户 20 2026-12-18 29.00 查看详情",
+          "XP-OUT-5SYNN6 已出库 正式出库 成品出库 SP-E3S5WZ UIQA530 测试客户 01 2026-12-18 10.00 查看详情",
+          "XP-OUT-4QXWSK 草稿 正式出库 成品出库 SP-YWMCP6 UIQA530 测试客户 18 2026-12-18 27.00 查看详情",
+          "XP-OUT-3Q2D9C 草稿 正式出库 成品出库 SP-MND8H3 UIQA530 测试客户 05 2026-12-18 14.00 查看详情",
+          "XP-OUT-2SUK9U 草稿 正式出库 成品出库 SP-RWN87H UIQA530 测试客户 19 2026-12-18 28.00 查看详情"
+        ],
+        "pager": "共 21 条\n1\n50 条/页",
+        "sorting": 0
+      }
+    ]
+  },
+  "detail": {
+    "url": "http://localhost:18530/warehouse/outbound-orders/b9344491-8df4-40f8-9a65-79e56bc67a85?returnTo=%2Fwarehouse%2Foutbound-orders",
+    "time": "2026-12-18T13:13:20.580Z",
+    "shot": "screenshots/short-review-1440.png",
+    "info": {
+      "route": "/warehouse/outbound-orders/b9344491-8df4-40f8-9a65-79e56bc67a85?returnTo=%2Fwarehouse%2Foutbound-orders",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n货物出库\n92\n出库单\n21\n草稿\n19\n待审批\n1\n已出库\n1\n出库数量\n420.00\n可用库存（库存查询）\n0.00\n\n库存数量按库存搜索条件统计，不随单据筛选变化。\n\n出库明细和库存流水\n作废出库单\n返回列表\n出库单\nXP-OUT-QWXTMZ\n来源单据\n发货计划 / SP-2EFUKA\n客户\nUIQA530 测试客户 03\n出库模式\n正式出库\n状态\n待审批\n出库日期\n2026-12-18\n库位\n公司仓库 / UIQA532-A01\n出库明细\n1 条\n商品\t规格\t数量\t库存状态\nUIQA530-P-03 UIQA530 验收围巾 03\t152×70 cm\t12 pcs\t可用\n库存搜索\n查库存\n库存余额\n0 条\n商品\t库位\t可用\t待检\t锁定\n暂无库存余额\n出库流水\n0 条\n日期\t方向\t商品\t数量\t来源\n暂无出库流水",
+      "buttons": [
+        [
+          "92",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "作废出库单",
+          false
+        ],
+        [
+          "返回列表",
+          false
+        ],
+        [
+          "查库存",
+          false
+        ]
+      ],
+      "tables": []
+    },
+    "dialog": null
+  },
+  "before": {
+    "url": "http://localhost:18530/warehouse/outbound-orders",
+    "time": "2026-12-18T13:13:23.514Z",
+    "shot": "screenshots/short-review-options-1440.png",
+    "info": {
+      "route": "/warehouse/outbound-orders",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n货物出库\n92\n出库单\n21\n草稿\n19\n待审批\n1\n已出库\n1\n出库数量\n420.00\n可用库存（库存查询）\n0.00\n\n库存数量按库存搜索条件统计，不随单据筛选变化。\n\n出库单\n出库搜索\n单据状态\n全部状态\n出库模式\n全部模式\n出库类型\n全部类型\n客户\n输入客户编号或名称\n来源单\n按来源单号搜索\n查询\n生成/审批出库单\n出库单\t状态\t模式\t出库类型\t来源单\t客户\t出库日\t数量\t入口\n\n出库单\n\t\n状态\n\t\n模式\n\t\n出库类型\n\t\n来源单\n\t\n客户\n\t\n出库日\n\t\n数量\n\t\n入口\n\nXP-OUT-ZWGSCP\t草稿\t正式出库\t成品出库\tSP-4UMZYZ\tUIQA530 测试客户 08\t2026-12-18\t17.00\t\n查看详情\n\nXP-OUT-X2SB82\t草稿\t正式出库\t成品出库\tSP-ZHMZR9\tUIQA530 测试客户 06\t2026-12-18\t15.00\t\n查看详情\n\nXP-OUT-W4CSYB\t草稿\t正式出库\t成品出库\tSP-R37WVJ\tUIQA530 测试客户 14\t2026-12-18\t23.00\t\n查看详情\n\nXP-OUT-UK86DH\t草稿\t正式出库\t成品出库\tSP-57E9J4\tUIQA530 测试客户 02\t2026-12-18\t11.00\t\n查看详情\n\nXP-OUT-QWXTMZ\t待审批\t正式出库\t成品出库\tSP-2EFUKA\tUIQA530 测试客户 03\t2026-12-18\t12.00\t\n查看详情\n\nXP-OUT-QD5PN3\t草稿\t正式出库\t成品出库\tSP-G8P827\tUIQA530 测试客户 10\t2026-12-18\t19.00\t\n查看详情\n\nXP-OUT-PDFAKR\t草稿\t正式出库\t成品出库\tSP-R7P752\tUIQA530 测试客户 12\t2026-12-18\t21.00\t\n查看详情\n\nXP-OUT-NQBZAG\t草稿\t正式出库\t成品出库\tSP-JG7DDW\tUIQA530 测试客户 21\t2026-12-18\t30.00\t\n查看详情\n\nXP-OUT-MQP8FZ\t草稿\t正式出库\t成品出库\tSP-EC3HG7\tUIQA530 测试客户 04\t2026-12-18\t13.00\t\n查看详情\n\nXP-OUT-FW35F7\t草稿\t正式出库\t成品出库\tSP-R3NQK3\tUIQA530 测试客户 11\t2026-12-18\t20.00\t\n查看详情\n\nXP-OUT-F2UKFP\t草稿\t正式出库\t成品出库\tSP-DVAZ2K\tUIQA530 测试客户 07\t2026-12-18\t16.00\t\n查看详情\n\nXP-OUT-EFJRXC\t草稿\t正式出库\t成品出库\tSP-HMZF9H\tUIQA530 测试客户 09\t2026-12-18\t18.00\t\n查看详情\n\nXP-OUT-DBDHTK\t草稿\t正式出库\t成品出库\tSP-X6TTHZ\tUIQA530 测试客户 13\t2026-12-18\t22.00\t\n查看详情\n\nXP-OUT-CAAK9B\t草稿\t正式出库\t成品出库\tSP-A75N36\tUIQA530 测试客户 16\t2026-12-18\t25.00\t\n查看详情\n\nXP-OUT-AMVT37\t草稿\t正式出库\t成品出库\tSP-JA8WMC\tUIQA530 测试客户 17\t2026-12-18\t26.00\t\n查看详情\n\nXP-OUT-6Y4JEM\t草稿\t正式出库\t成品出库\tSP-U4482H\tUIQA530 测试客户 15\t2026-12-18\t24.00\t\n查看详情\n\nXP-OUT-5VZYPQ\t草稿\t正式出库\t成品出库\tSP-9HDSMZ\tUIQA530 测试客户 20\t2026-12-18\t29.00\t\n查看详情\n\nXP-OUT-5SYNN6\t已出库\t正式出库\t成品出库\tSP-E3S5WZ\tUIQA530 测试客户 01\t2026-12-18\t10.00\t\n查看详情\n\nXP-OUT-4QXWSK\t草稿\t正式出库\t成品出库\tSP-YWMCP6\tUIQA530 测试客户 18\t2026-12-18\t27.00\t\n查看详情\n\nXP-OUT-3Q2D9C\t草稿\t正式出库\t成品出库\tSP-MND8H3\tUIQA530 测试客户 05\t2026-12-18\t14.00\t\n查看详情\n\nXP-OUT-2SUK9U\t草稿\t正式出库\t成品出库\tSP-RWN87H\tUIQA530 测试客户 19\t2026-12-18\t28.00\t\n查看详情\n共 21 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "92",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "生成/审批出库单",
+          false
+        ],
+        [
+          "XP-OUT-ZWGSCP",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "XP-OUT-X2SB82",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "XP-OUT-W4CSYB",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "XP-OUT-UK86DH",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "XP-OUT-QWXTMZ",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "XP-OUT-QD5PN3",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "XP-OUT-PDFAKR",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "XP-OUT-NQBZAG",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "XP-OUT-MQP8FZ",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "XP-OUT-FW35F7",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "XP-OUT-F2UKFP",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "XP-OUT-EFJRXC",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "XP-OUT-DBDHTK",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "XP-OUT-CAAK9B",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "XP-OUT-AMVT37",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "XP-OUT-6Y4JEM",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "XP-OUT-5VZYPQ",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "XP-OUT-5SYNN6",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "XP-OUT-4QXWSK",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "XP-OUT-3Q2D9C",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "XP-OUT-2SUK9U",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "出库单",
+            "状态",
+            "模式",
+            "出库类型",
+            "来源单",
+            "客户",
+            "出库日",
+            "数量",
+            "入口"
+          ],
+          "rows": [
+            "XP-OUT-ZWGSCP 草稿 正式出库 成品出库 SP-4UMZYZ UIQA530 测试客户 08 2026-12-18 17.00 查看详情",
+            "XP-OUT-X2SB82 草稿 正式出库 成品出库 SP-ZHMZR9 UIQA530 测试客户 06 2026-12-18 15.00 查看详情",
+            "XP-OUT-W4CSYB 草稿 正式出库 成品出库 SP-R37WVJ UIQA530 测试客户 14 2026-12-18 23.00 查看详情",
+            "XP-OUT-UK86DH 草稿 正式出库 成品出库 SP-57E9J4 UIQA530 测试客户 02 2026-12-18 11.00 查看详情",
+            "XP-OUT-QWXTMZ 待审批 正式出库 成品出库 SP-2EFUKA UIQA530 测试客户 03 2026-12-18 12.00 查看详情",
+            "XP-OUT-QD5PN3 草稿 正式出库 成品出库 SP-G8P827 UIQA530 测试客户 10 2026-12-18 19.00 查看详情",
+            "XP-OUT-PDFAKR 草稿 正式出库 成品出库 SP-R7P752 UIQA530 测试客户 12 2026-12-18 21.00 查看详情",
+            "XP-OUT-NQBZAG 草稿 正式出库 成品出库 SP-JG7DDW UIQA530 测试客户 21 2026-12-18 30.00 查看详情",
+            "XP-OUT-MQP8FZ 草稿 正式出库 成品出库 SP-EC3HG7 UIQA530 测试客户 04 2026-12-18 13.00 查看详情",
+            "XP-OUT-FW35F7 草稿 正式出库 成品出库 SP-R3NQK3 UIQA530 测试客户 11 2026-12-18 20.00 查看详情",
+            "XP-OUT-F2UKFP 草稿 正式出库 成品出库 SP-DVAZ2K UIQA530 测试客户 07 2026-12-18 16.00 查看详情",
+            "XP-OUT-EFJRXC 草稿 正式出库 成品出库 SP-HMZF9H UIQA530 测试客户 09 2026-12-18 18.00 查看详情",
+            "XP-OUT-DBDHTK 草稿 正式出库 成品出库 SP-X6TTHZ UIQA530 测试客户 13 2026-12-18 22.00 查看详情",
+            "XP-OUT-CAAK9B 草稿 正式出库 成品出库 SP-A75N36 UIQA530 测试客户 16 2026-12-18 25.00 查看详情",
+            "XP-OUT-AMVT37 草稿 正式出库 成品出库 SP-JA8WMC UIQA530 测试客户 17 2026-12-18 26.00 查看详情",
+            "XP-OUT-6Y4JEM 草稿 正式出库 成品出库 SP-U4482H UIQA530 测试客户 15 2026-12-18 24.00 查看详情",
+            "XP-OUT-5VZYPQ 草稿 正式出库 成品出库 SP-9HDSMZ UIQA530 测试客户 20 2026-12-18 29.00 查看详情",
+            "XP-OUT-5SYNN6 已出库 正式出库 成品出库 SP-E3S5WZ UIQA530 测试客户 01 2026-12-18 10.00 查看详情",
+            "XP-OUT-4QXWSK 草稿 正式出库 成品出库 SP-YWMCP6 UIQA530 测试客户 18 2026-12-18 27.00 查看详情",
+            "XP-OUT-3Q2D9C 草稿 正式出库 成品出库 SP-MND8H3 UIQA530 测试客户 05 2026-12-18 14.00 查看详情",
+            "XP-OUT-2SUK9U 草稿 正式出库 成品出库 SP-RWN87H UIQA530 测试客户 19 2026-12-18 28.00 查看详情"
+          ],
+          "pager": "共 21 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ],
+      "dialog": "出库单生成和审批\n出库登记\n从出库计划生成\n出库计划\nOP-SP-2EFUKA / SP-2EFUKA / 待安排\n出库单号\n出库模式\n正式出库\n出库日期\n仓库\n公司仓库\n库位\nUIQA532-A01\n\n先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。\n\n经办人\n异常原因\n生成出库单\n提交和审批\n提交审批\n审批人\n审批日期\n授权负库存出库\n审批出库"
+    },
+    "dialog": {
+      "text": "出库单生成和审批\n出库登记\n从出库计划生成\n出库计划\nOP-SP-2EFUKA / SP-2EFUKA / 待安排\n出库单号\n出库模式\n正式出库\n出库日期\n仓库\n公司仓库\n库位\nUIQA532-A01\n\n先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。\n\n经办人\n异常原因\n生成出库单\n提交和审批\n提交审批\n审批人\n审批日期\n授权负库存出库\n审批出库",
+      "fields": [
+        [
+          "出库计划",
+          null,
+          "outbound-order-plan-id",
+          "search",
+          false,
+          "OP-SP-2EFUKA / SP-2EFUKA / 待安排"
+        ],
+        [
+          "出库单号",
+          null,
+          "outbound-order-code",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "出库模式",
+          null,
+          "outbound-order-mode",
+          "search",
+          false,
+          "正式出库"
+        ],
+        [
+          "出库日期",
+          null,
+          "outbound-order-date",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "仓库",
+          "仓库",
+          "outbound-order-warehouse-id",
+          "search",
+          false,
+          "公司仓库"
+        ],
+        [
+          "库位",
+          "库位",
+          "outbound-order-location-id",
+          "search",
+          false,
+          "UIQA532-A01"
+        ],
+        [
+          "经办人",
+          null,
+          "outbound-order-operator",
+          "text",
+          false,
+          "UIQA532 模拟经办人"
+        ],
+        [
+          "异常原因",
+          null,
+          "outbound-exception-reason",
+          "textarea",
+          false,
+          ""
+        ],
+        [
+          "审批人",
+          null,
+          "outbound-reviewer-name",
+          "text",
+          true,
+          "验收审批员"
+        ],
+        [
+          "审批日期",
+          null,
+          "outbound-approved-at",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "授权负库存出库",
+          "授权负库存出库",
+          "outbound-allow-negative",
+          "checkbox",
+          false,
+          false
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "生成出库单",
+          false,
+          "submit"
+        ],
+        [
+          "提交审批",
+          true,
+          "button"
+        ],
+        [
+          "审批出库",
+          false,
+          "submit"
+        ]
+      ]
+    }
+  },
+  "msg": [
+    "库存不足，不能造成非授权负库存"
+  ],
+  "result": {
+    "url": "http://localhost:18530/warehouse/outbound-orders",
+    "time": "2026-12-18T13:13:26.000Z",
+    "shot": "screenshots/short-error-1440.png",
+    "info": {
+      "route": "/warehouse/outbound-orders",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n货物出库\n92\n出库单\n21\n草稿\n19\n待审批\n1\n已出库\n1\n出库数量\n420.00\n可用库存（库存查询）\n0.00\n\n库存数量按库存搜索条件统计，不随单据筛选变化。\n\n出库单\n出库搜索\n单据状态\n全部状态\n出库模式\n全部模式\n出库类型\n全部类型\n客户\n输入客户编号或名称\n来源单\n按来源单号搜索\n查询\n生成/审批出库单\n出库单\t状态\t模式\t出库类型\t来源单\t客户\t出库日\t数量\t入口\n\n出库单\n\t\n状态\n\t\n模式\n\t\n出库类型\n\t\n来源单\n\t\n客户\n\t\n出库日\n\t\n数量\n\t\n入口\n\nXP-OUT-ZWGSCP\t草稿\t正式出库\t成品出库\tSP-4UMZYZ\tUIQA530 测试客户 08\t2026-12-18\t17.00\t\n查看详情\n\nXP-OUT-X2SB82\t草稿\t正式出库\t成品出库\tSP-ZHMZR9\tUIQA530 测试客户 06\t2026-12-18\t15.00\t\n查看详情\n\nXP-OUT-W4CSYB\t草稿\t正式出库\t成品出库\tSP-R37WVJ\tUIQA530 测试客户 14\t2026-12-18\t23.00\t\n查看详情\n\nXP-OUT-UK86DH\t草稿\t正式出库\t成品出库\tSP-57E9J4\tUIQA530 测试客户 02\t2026-12-18\t11.00\t\n查看详情\n\nXP-OUT-QWXTMZ\t待审批\t正式出库\t成品出库\tSP-2EFUKA\tUIQA530 测试客户 03\t2026-12-18\t12.00\t\n查看详情\n\nXP-OUT-QD5PN3\t草稿\t正式出库\t成品出库\tSP-G8P827\tUIQA530 测试客户 10\t2026-12-18\t19.00\t\n查看详情\n\nXP-OUT-PDFAKR\t草稿\t正式出库\t成品出库\tSP-R7P752\tUIQA530 测试客户 12\t2026-12-18\t21.00\t\n查看详情\n\nXP-OUT-NQBZAG\t草稿\t正式出库\t成品出库\tSP-JG7DDW\tUIQA530 测试客户 21\t2026-12-18\t30.00\t\n查看详情\n\nXP-OUT-MQP8FZ\t草稿\t正式出库\t成品出库\tSP-EC3HG7\tUIQA530 测试客户 04\t2026-12-18\t13.00\t\n查看详情\n\nXP-OUT-FW35F7\t草稿\t正式出库\t成品出库\tSP-R3NQK3\tUIQA530 测试客户 11\t2026-12-18\t20.00\t\n查看详情\n\nXP-OUT-F2UKFP\t草稿\t正式出库\t成品出库\tSP-DVAZ2K\tUIQA530 测试客户 07\t2026-12-18\t16.00\t\n查看详情\n\nXP-OUT-EFJRXC\t草稿\t正式出库\t成品出库\tSP-HMZF9H\tUIQA530 测试客户 09\t2026-12-18\t18.00\t\n查看详情\n\nXP-OUT-DBDHTK\t草稿\t正式出库\t成品出库\tSP-X6TTHZ\tUIQA530 测试客户 13\t2026-12-18\t22.00\t\n查看详情\n\nXP-OUT-CAAK9B\t草稿\t正式出库\t成品出库\tSP-A75N36\tUIQA530 测试客户 16\t2026-12-18\t25.00\t\n查看详情\n\nXP-OUT-AMVT37\t草稿\t正式出库\t成品出库\tSP-JA8WMC\tUIQA530 测试客户 17\t2026-12-18\t26.00\t\n查看详情\n\nXP-OUT-6Y4JEM\t草稿\t正式出库\t成品出库\tSP-U4482H\tUIQA530 测试客户 15\t2026-12-18\t24.00\t\n查看详情\n\nXP-OUT-5VZYPQ\t草稿\t正式出库\t成品出库\tSP-9HDSMZ\tUIQA530 测试客户 20\t2026-12-18\t29.00\t\n查看详情\n\nXP-OUT-5SYNN6\t已出库\t正式出库\t成品出库\tSP-E3S5WZ\tUIQA530 测试客户 01\t2026-12-18\t10.00\t\n查看详情\n\nXP-OUT-4QXWSK\t草稿\t正式出库\t成品出库\tSP-YWMCP6\tUIQA530 测试客户 18\t2026-12-18\t27.00\t\n查看详情\n\nXP-OUT-3Q2D9C\t草稿\t正式出库\t成品出库\tSP-MND8H3\tUIQA530 测试客户 05\t2026-12-18\t14.00\t\n查看详情\n\nXP-OUT-2SUK9U\t草稿\t正式出库\t成品出库\tSP-RWN87H\tUIQA530 测试客户 19\t2026-12-18\t28.00\t\n查看详情\n共 21 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "92",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "生成/审批出库单",
+          false
+        ],
+        [
+          "XP-OUT-ZWGSCP",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "XP-OUT-X2SB82",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "XP-OUT-W4CSYB",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "XP-OUT-UK86DH",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "XP-OUT-QWXTMZ",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "XP-OUT-QD5PN3",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "XP-OUT-PDFAKR",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "XP-OUT-NQBZAG",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "XP-OUT-MQP8FZ",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "XP-OUT-FW35F7",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "XP-OUT-F2UKFP",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "XP-OUT-EFJRXC",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "XP-OUT-DBDHTK",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "XP-OUT-CAAK9B",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "XP-OUT-AMVT37",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "XP-OUT-6Y4JEM",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "XP-OUT-5VZYPQ",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "XP-OUT-5SYNN6",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "XP-OUT-4QXWSK",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "XP-OUT-3Q2D9C",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "XP-OUT-2SUK9U",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "出库单",
+            "状态",
+            "模式",
+            "出库类型",
+            "来源单",
+            "客户",
+            "出库日",
+            "数量",
+            "入口"
+          ],
+          "rows": [
+            "XP-OUT-ZWGSCP 草稿 正式出库 成品出库 SP-4UMZYZ UIQA530 测试客户 08 2026-12-18 17.00 查看详情",
+            "XP-OUT-X2SB82 草稿 正式出库 成品出库 SP-ZHMZR9 UIQA530 测试客户 06 2026-12-18 15.00 查看详情",
+            "XP-OUT-W4CSYB 草稿 正式出库 成品出库 SP-R37WVJ UIQA530 测试客户 14 2026-12-18 23.00 查看详情",
+            "XP-OUT-UK86DH 草稿 正式出库 成品出库 SP-57E9J4 UIQA530 测试客户 02 2026-12-18 11.00 查看详情",
+            "XP-OUT-QWXTMZ 待审批 正式出库 成品出库 SP-2EFUKA UIQA530 测试客户 03 2026-12-18 12.00 查看详情",
+            "XP-OUT-QD5PN3 草稿 正式出库 成品出库 SP-G8P827 UIQA530 测试客户 10 2026-12-18 19.00 查看详情",
+            "XP-OUT-PDFAKR 草稿 正式出库 成品出库 SP-R7P752 UIQA530 测试客户 12 2026-12-18 21.00 查看详情",
+            "XP-OUT-NQBZAG 草稿 正式出库 成品出库 SP-JG7DDW UIQA530 测试客户 21 2026-12-18 30.00 查看详情",
+            "XP-OUT-MQP8FZ 草稿 正式出库 成品出库 SP-EC3HG7 UIQA530 测试客户 04 2026-12-18 13.00 查看详情",
+            "XP-OUT-FW35F7 草稿 正式出库 成品出库 SP-R3NQK3 UIQA530 测试客户 11 2026-12-18 20.00 查看详情",
+            "XP-OUT-F2UKFP 草稿 正式出库 成品出库 SP-DVAZ2K UIQA530 测试客户 07 2026-12-18 16.00 查看详情",
+            "XP-OUT-EFJRXC 草稿 正式出库 成品出库 SP-HMZF9H UIQA530 测试客户 09 2026-12-18 18.00 查看详情",
+            "XP-OUT-DBDHTK 草稿 正式出库 成品出库 SP-X6TTHZ UIQA530 测试客户 13 2026-12-18 22.00 查看详情",
+            "XP-OUT-CAAK9B 草稿 正式出库 成品出库 SP-A75N36 UIQA530 测试客户 16 2026-12-18 25.00 查看详情",
+            "XP-OUT-AMVT37 草稿 正式出库 成品出库 SP-JA8WMC UIQA530 测试客户 17 2026-12-18 26.00 查看详情",
+            "XP-OUT-6Y4JEM 草稿 正式出库 成品出库 SP-U4482H UIQA530 测试客户 15 2026-12-18 24.00 查看详情",
+            "XP-OUT-5VZYPQ 草稿 正式出库 成品出库 SP-9HDSMZ UIQA530 测试客户 20 2026-12-18 29.00 查看详情",
+            "XP-OUT-5SYNN6 已出库 正式出库 成品出库 SP-E3S5WZ UIQA530 测试客户 01 2026-12-18 10.00 查看详情",
+            "XP-OUT-4QXWSK 草稿 正式出库 成品出库 SP-YWMCP6 UIQA530 测试客户 18 2026-12-18 27.00 查看详情",
+            "XP-OUT-3Q2D9C 草稿 正式出库 成品出库 SP-MND8H3 UIQA530 测试客户 05 2026-12-18 14.00 查看详情",
+            "XP-OUT-2SUK9U 草稿 正式出库 成品出库 SP-RWN87H UIQA530 测试客户 19 2026-12-18 28.00 查看详情"
+          ],
+          "pager": "共 21 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ],
+      "dialog": "出库单生成和审批\n出库登记\n从出库计划生成\n出库计划\nOP-SP-2EFUKA / SP-2EFUKA / 待安排\n出库单号\n出库模式\n正式出库\n出库日期\n仓库\n公司仓库\n库位\nUIQA532-A01\n\n先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。\n\n经办人\n异常原因\n生成出库单\n提交和审批\n提交审批\n审批人\n审批日期\n授权负库存出库\n审批出库"
+    },
+    "dialog": {
+      "text": "出库单生成和审批\n出库登记\n从出库计划生成\n出库计划\nOP-SP-2EFUKA / SP-2EFUKA / 待安排\n出库单号\n出库模式\n正式出库\n出库日期\n仓库\n公司仓库\n库位\nUIQA532-A01\n\n先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。\n\n经办人\n异常原因\n生成出库单\n提交和审批\n提交审批\n审批人\n审批日期\n授权负库存出库\n审批出库",
+      "fields": [
+        [
+          "出库计划",
+          null,
+          "outbound-order-plan-id",
+          "search",
+          false,
+          "OP-SP-2EFUKA / SP-2EFUKA / 待安排"
+        ],
+        [
+          "出库单号",
+          null,
+          "outbound-order-code",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "出库模式",
+          null,
+          "outbound-order-mode",
+          "search",
+          false,
+          "正式出库"
+        ],
+        [
+          "出库日期",
+          null,
+          "outbound-order-date",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "仓库",
+          "仓库",
+          "outbound-order-warehouse-id",
+          "search",
+          false,
+          "公司仓库"
+        ],
+        [
+          "库位",
+          "库位",
+          "outbound-order-location-id",
+          "search",
+          false,
+          "UIQA532-A01"
+        ],
+        [
+          "经办人",
+          null,
+          "outbound-order-operator",
+          "text",
+          false,
+          "UIQA532 模拟经办人"
+        ],
+        [
+          "异常原因",
+          null,
+          "outbound-exception-reason",
+          "textarea",
+          false,
+          ""
+        ],
+        [
+          "审批人",
+          null,
+          "outbound-reviewer-name",
+          "text",
+          true,
+          "验收审批员"
+        ],
+        [
+          "审批日期",
+          null,
+          "outbound-approved-at",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "授权负库存出库",
+          "授权负库存出库",
+          "outbound-allow-negative",
+          "checkbox",
+          false,
+          false
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "生成出库单",
+          false,
+          "submit"
+        ],
+        [
+          "提交审批",
+          true,
+          "button"
+        ],
+        [
+          "审批出库",
+          false,
+          "submit"
+        ]
+      ]
+    }
+  },
+  "line": "XP-OUT-QWXTMZ 待审批 正式出库 成品出库 SP-2EFUKA UIQA530 测试客户 03 2026-12-18 12.00 查看详情",
+  "final": {
+    "url": "http://localhost:18530/warehouse/outbound-orders/b9344491-8df4-40f8-9a65-79e56bc67a85?returnTo=%2Fwarehouse%2Foutbound-orders",
+    "time": "2026-12-18T13:13:27.306Z",
+    "shot": "screenshots/short-final-1440.png",
+    "info": {
+      "route": "/warehouse/outbound-orders/b9344491-8df4-40f8-9a65-79e56bc67a85?returnTo=%2Fwarehouse%2Foutbound-orders",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n货物出库\n92\n出库单\n21\n草稿\n19\n待审批\n1\n已出库\n1\n出库数量\n420.00\n可用库存（库存查询）\n0.00\n\n库存数量按库存搜索条件统计，不随单据筛选变化。\n\n出库明细和库存流水\n作废出库单\n返回列表\n出库单\nXP-OUT-QWXTMZ\n来源单据\n发货计划 / SP-2EFUKA\n客户\nUIQA530 测试客户 03\n出库模式\n正式出库\n状态\n待审批\n出库日期\n2026-12-18\n库位\n公司仓库 / UIQA532-A01\n出库明细\n1 条\n商品\t规格\t数量\t库存状态\nUIQA530-P-03 UIQA530 验收围巾 03\t152×70 cm\t12 pcs\t可用\n库存搜索\n查库存\n库存余额\n0 条\n商品\t库位\t可用\t待检\t锁定\n暂无库存余额\n出库流水\n0 条\n日期\t方向\t商品\t数量\t来源\n暂无出库流水",
+      "buttons": [
+        [
+          "92",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "作废出库单",
+          false
+        ],
+        [
+          "返回列表",
+          false
+        ],
+        [
+          "查库存",
+          false
+        ]
+      ],
+      "tables": []
+    },
+    "dialog": null
+  }
+}

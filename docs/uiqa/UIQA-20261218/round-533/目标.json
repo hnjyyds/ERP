@@ -1,0 +1,466 @@
+[
+  {
+    "batch": "B01",
+    "route": "/masterdata/products",
+    "page": "商品资料",
+    "id": "F04",
+    "action": "查看异常数据展示",
+    "expected": "超额/负值等异常得到一致解释；不在一处显示负数、另一处截成0。不得为了测试再次制造异常账务",
+    "last_observation": "检查首条测试档案的零值、关联信息或未维护字段，未见可比较的异常显示。合法零值不代表异常。",
+    "result": "未测",
+    "reason": "该次扫描未找到能在两个位置核对的异常记录。未因正常金额和余额判通过，不为验收制造异常账务。",
+    "observed": "核对隔离账套可见列表和已有明细中的异常样本。",
+    "scope": "桌面现有记录",
+    "evidence": [
+      "screenshots/risk-masterdata-products-1440.png"
+    ]
+  },
+  {
+    "batch": "B01",
+    "route": "/masterdata/suppliers",
+    "page": "供应商资料",
+    "id": "F04",
+    "action": "查看异常数据展示",
+    "expected": "超额/负值等异常得到一致解释；不在一处显示负数、另一处截成0。不得为了测试再次制造异常账务",
+    "last_observation": "检查首条测试档案的零值、关联信息或未维护字段，未见可比较的异常显示。合法零值不代表异常。",
+    "result": "未测",
+    "reason": "该次扫描未找到能在两个位置核对的异常记录。未因正常金额和余额判通过，不为验收制造异常账务。",
+    "observed": "核对隔离账套可见列表和已有明细中的异常样本。",
+    "scope": "桌面现有记录",
+    "evidence": [
+      "screenshots/risk-masterdata-suppliers-1440.png"
+    ]
+  },
+  {
+    "batch": "B01",
+    "route": "/masterdata/customers",
+    "page": "客户资料",
+    "id": "F04",
+    "action": "查看异常数据展示",
+    "expected": "超额/负值等异常得到一致解释；不在一处显示负数、另一处截成0。不得为了测试再次制造异常账务",
+    "last_observation": "检查首条测试档案的零值、关联信息或未维护字段，未见可比较的异常显示。合法零值不代表异常。",
+    "result": "未测",
+    "reason": "该次扫描未找到能在两个位置核对的异常记录。未因正常金额和余额判通过，不为验收制造异常账务。",
+    "observed": "核对隔离账套可见列表和已有明细中的异常样本。",
+    "scope": "桌面现有记录",
+    "evidence": [
+      "screenshots/risk-masterdata-customers-1440.png"
+    ]
+  },
+  {
+    "batch": "B01",
+    "route": "/masterdata/partners",
+    "page": "合作伙伴",
+    "id": "F04",
+    "action": "查看异常数据展示",
+    "expected": "超额/负值等异常得到一致解释；不在一处显示负数、另一处截成0。不得为了测试再次制造异常账务",
+    "last_observation": "检查首条测试档案的零值、关联信息或未维护字段，未见可比较的异常显示。合法零值不代表异常。",
+    "result": "未测",
+    "reason": "该次扫描未找到能在两个位置核对的异常记录。未因正常金额和余额判通过，不为验收制造异常账务。",
+    "observed": "核对隔离账套可见列表和已有明细中的异常样本。",
+    "scope": "桌面现有记录",
+    "evidence": [
+      "screenshots/risk-masterdata-partners-1440.png"
+    ]
+  },
+  {
+    "batch": "B01",
+    "route": "/sales/contracts",
+    "page": "出口合同",
+    "id": "F04",
+    "action": "查看异常数据展示",
+    "expected": "超额/负值等异常得到一致解释；不在一处显示负数、另一处截成0。不得为了测试再次制造异常账务",
+    "last_observation": "未找到可对照的已有异常数值。不制造负库存、超额或异常账务。",
+    "result": "未测",
+    "reason": "该次扫描未找到能在两个位置核对的异常记录。未因正常金额和余额判通过，不为验收制造异常账务。",
+    "observed": "核对隔离账套可见列表和已有明细中的异常样本。",
+    "scope": "桌面现有记录",
+    "evidence": [
+      "screenshots/risk-sales-contracts-1440.png"
+    ]
+  },
+  {
+    "batch": "B01",
+    "route": "/purchase/contracts",
+    "page": "采购合同",
+    "id": "E06",
+    "action": "点击缩略图、“查看原图”或附件下载",
+    "expected": "实际打开/下载的是预期文件；没有404、空白页或只打开登录页；只读文件打开与上传权限分开",
+    "last_observation": "已给 UIQA530-P-01 保存三幅 PNG，原商品图可打开。关联单据只显示产品信息，详情和可用表单无原图或可下载附件，未用打印件替代。",
+    "result": "未测",
+    "reason": "在这份单据上未取得可点击的原图或附件，未将打印文件、商品资料图片当成该页的附件。",
+    "observed": "重开 PC-BAG2EA 详情，检查页面底部和附件入口。",
+    "scope": "桌面详情",
+    "evidence": [
+      "screenshots/ck-purchase-contracts-1440.png",
+      "screenshots/ckend-purchase-contracts-1440.png"
+    ]
+  },
+  {
+    "batch": "B01",
+    "route": "/sales/quotations",
+    "page": "出口报价",
+    "id": "E06",
+    "action": "点击缩略图、“查看原图”或附件下载",
+    "expected": "实际打开/下载的是预期文件；没有404、空白页或只打开登录页；只读文件打开与上传权限分开",
+    "last_observation": "已给 UIQA530-P-01 保存三幅 PNG，原商品图可打开。关联单据只显示产品信息，详情和可用表单无原图或可下载附件，未用打印件替代。",
+    "result": "未测",
+    "reason": "在这份单据上未取得可点击的原图或附件，未将打印文件、商品资料图片当成该页的附件。",
+    "observed": "重开 QT-XCGPKR 详情，检查页面底部和附件入口。",
+    "scope": "桌面详情",
+    "evidence": [
+      "screenshots/ck-sales-quotations-1440.png",
+      "screenshots/ckend-sales-quotations-1440.png"
+    ]
+  },
+  {
+    "batch": "B01",
+    "route": "/sales/quotations",
+    "page": "出口报价",
+    "id": "F04",
+    "action": "查看异常数据展示",
+    "expected": "超额/负值等异常得到一致解释；不在一处显示负数、另一处截成0。不得为了测试再次制造异常账务",
+    "last_observation": "草稿以 3 × USD 0.01 得 USD 0.03，属于合法小额，未替代异常价格测试。",
+    "result": "未测",
+    "reason": "该次扫描未找到能在两个位置核对的异常记录。未因正常金额和余额判通过，不为验收制造异常账务。",
+    "observed": "核对隔离账套可见列表和已有明细中的异常样本。",
+    "scope": "桌面现有记录",
+    "evidence": [
+      "screenshots/risk-sales-quotations-1440.png"
+    ]
+  },
+  {
+    "batch": "B01",
+    "route": "/purchase/inquiries",
+    "page": "采购询价",
+    "id": "F04",
+    "action": "查看异常数据展示",
+    "expected": "超额/负值等异常得到一致解释；不在一处显示负数、另一处截成0。不得为了测试再次制造异常账务",
+    "last_observation": "未找到可对照的已有异常数值。不制造负库存、超额或异常账务。",
+    "result": "未测",
+    "reason": "该次扫描未找到能在两个位置核对的异常记录。未因正常金额和余额判通过，不为验收制造异常账务。",
+    "observed": "核对隔离账套可见列表和已有明细中的异常样本。",
+    "scope": "桌面现有记录",
+    "evidence": [
+      "screenshots/risk-purchase-inquiries-1440.png"
+    ]
+  },
+  {
+    "batch": "B01",
+    "route": "/purchase/invoice-notices",
+    "page": "开票通知",
+    "id": "F04",
+    "action": "查看异常数据展示",
+    "expected": "超额/负值等异常得到一致解释；不在一处显示负数、另一处截成0。不得为了测试再次制造异常账务",
+    "last_observation": "未找到可对照的已有异常数值。不制造负库存、超额或异常账务。",
+    "result": "未测",
+    "reason": "该次扫描未找到能在两个位置核对的异常记录。未因正常金额和余额判通过，不为验收制造异常账务。",
+    "observed": "核对隔离账套可见列表和已有明细中的异常样本。",
+    "scope": "桌面现有记录",
+    "evidence": [
+      "screenshots/risk-purchase-invoice-notices-1440.png"
+    ]
+  },
+  {
+    "batch": "B02",
+    "route": "/sample/records",
+    "page": "样品登记",
+    "id": "F04",
+    "action": "查看异常数据展示",
+    "expected": "超额/负值等异常得到一致解释；不在一处显示负数、另一处截成0。不得为了测试再次制造异常账务",
+    "last_observation": "未找到可对照的已有异常数值。不制造负库存、超额或异常账务。",
+    "result": "未测",
+    "reason": "该次扫描未找到能在两个位置核对的异常记录。未因正常金额和余额判通过，不为验收制造异常账务。",
+    "observed": "核对隔离账套可见列表和已有明细中的异常样本。",
+    "scope": "桌面现有记录",
+    "evidence": [
+      "screenshots/risk-sample-records-1440.png"
+    ]
+  },
+  {
+    "batch": "B02",
+    "route": "/sample/requests",
+    "page": "打样管理",
+    "id": "E06",
+    "action": "点击缩略图、“查看原图”或附件下载",
+    "expected": "实际打开/下载的是预期文件；没有404、空白页或只打开登录页；只读文件打开与上传权限分开",
+    "last_observation": "已给 UIQA530-P-01 保存三幅 PNG，原商品图可打开。关联单据只显示产品信息，详情和可用表单无原图或可下载附件，未用打印件替代。",
+    "result": "未测",
+    "reason": "在这份单据上未取得可点击的原图或附件，未将打印文件、商品资料图片当成该页的附件。",
+    "observed": "重开 SR-77JA3W 详情，检查页面底部和附件入口。",
+    "scope": "桌面详情",
+    "evidence": [
+      "screenshots/ck-sample-requests-1440.png",
+      "screenshots/ckend-sample-requests-1440.png"
+    ]
+  },
+  {
+    "batch": "B02",
+    "route": "/sample/requests",
+    "page": "打样管理",
+    "id": "F04",
+    "action": "查看异常数据展示",
+    "expected": "超额/负值等异常得到一致解释；不在一处显示负数、另一处截成0。不得为了测试再次制造异常账务",
+    "last_observation": "两种币种明细均为正常正值，跨币种合计失败另列财务 F03。未取得本页异常费用记录。",
+    "result": "未测",
+    "reason": "该次扫描未找到能在两个位置核对的异常记录。未因正常金额和余额判通过，不为验收制造异常账务。",
+    "observed": "核对隔离账套可见列表和已有明细中的异常样本。",
+    "scope": "桌面现有记录",
+    "evidence": [
+      "screenshots/risk-sample-requests-1440.png"
+    ]
+  },
+  {
+    "batch": "B02",
+    "route": "/sample/deliveries",
+    "page": "寄样管理",
+    "id": "F04",
+    "action": "查看异常数据展示",
+    "expected": "超额/负值等异常得到一致解释；不在一处显示负数、另一处截成0。不得为了测试再次制造异常账务",
+    "last_observation": "USD 0.01 草稿费用和已审核费用 0 有口径说明。留样仍为 1。未超寄或产生异常账务。",
+    "result": "未测",
+    "reason": "该次扫描未找到能在两个位置核对的异常记录。未因正常金额和余额判通过，不为验收制造异常账务。",
+    "observed": "核对隔离账套可见列表和已有明细中的异常样本。",
+    "scope": "桌面现有记录",
+    "evidence": [
+      "screenshots/risk-sample-deliveries-1440.png"
+    ]
+  },
+  {
+    "batch": "B02",
+    "route": "/warehouse/inbound-orders",
+    "page": "入仓",
+    "id": "F04",
+    "action": "查看异常数据展示",
+    "expected": "超额/负值等异常得到一致解释；不在一处显示负数、另一处截成0。不得为了测试再次制造异常账务",
+    "last_observation": "未找到可对照的已有异常数值。不制造负库存、超额或异常账务。",
+    "result": "未测",
+    "reason": "该次扫描未找到能在两个位置核对的异常记录。未因正常金额和余额判通过，不为验收制造异常账务。",
+    "observed": "核对隔离账套可见列表和已有明细中的异常样本。",
+    "scope": "桌面现有记录",
+    "evidence": [
+      "screenshots/risk-warehouse-inbound-orders-1440.png"
+    ]
+  },
+  {
+    "batch": "B02",
+    "route": "/warehouse/inbound-plans",
+    "page": "入库计划",
+    "id": "F04",
+    "action": "查看异常数据展示",
+    "expected": "超额/负值等异常得到一致解释；不在一处显示负数、另一处截成0。不得为了测试再次制造异常账务",
+    "last_observation": "未找到可对照的已有异常数值。不制造负库存、超额或异常账务。",
+    "result": "未测",
+    "reason": "该次扫描未找到能在两个位置核对的异常记录。未因正常金额和余额判通过，不为验收制造异常账务。",
+    "observed": "核对隔离账套可见列表和已有明细中的异常样本。",
+    "scope": "桌面现有记录",
+    "evidence": [
+      "screenshots/risk-warehouse-inbound-plans-1440.png"
+    ]
+  },
+  {
+    "batch": "B02",
+    "route": "/warehouse/outbound-plans",
+    "page": "出库计划",
+    "id": "F04",
+    "action": "查看异常数据展示",
+    "expected": "超额/负值等异常得到一致解释；不在一处显示负数、另一处截成0。不得为了测试再次制造异常账务",
+    "last_observation": "未找到可对照的已有异常数值。不制造负库存、超额或异常账务。",
+    "result": "未测",
+    "reason": "该次扫描未找到能在两个位置核对的异常记录。未因正常金额和余额判通过，不为验收制造异常账务。",
+    "observed": "核对隔离账套可见列表和已有明细中的异常样本。",
+    "scope": "桌面现有记录",
+    "evidence": [
+      "screenshots/risk-warehouse-outbound-plans-1440.png"
+    ]
+  },
+  {
+    "batch": "B02",
+    "route": "/warehouse/outbound-orders",
+    "page": "货物出库",
+    "id": "F04",
+    "action": "查看异常数据展示",
+    "expected": "超额/负值等异常得到一致解释；不在一处显示负数、另一处截成0。不得为了测试再次制造异常账务",
+    "last_observation": "未找到可对照的已有异常数值。不制造负库存、超额或异常账务。",
+    "result": "未测",
+    "reason": "该次扫描未找到能在两个位置核对的异常记录。未因正常金额和余额判通过，不为验收制造异常账务。",
+    "observed": "核对隔离账套可见列表和已有明细中的异常样本。",
+    "scope": "桌面现有记录",
+    "evidence": [
+      "screenshots/risk-warehouse-outbound-orders-1440.png"
+    ]
+  },
+  {
+    "batch": "B03",
+    "route": "/finance/fees",
+    "page": "付费管理",
+    "id": "F04",
+    "action": "查看异常数据展示",
+    "expected": "超额/负值等异常得到一致解释；不在一处显示负数、另一处截成0。不得为了测试再次制造异常账务",
+    "last_observation": "未找到可对照的已有异常数值。不制造负库存、超额或异常账务。",
+    "result": "未测",
+    "reason": "该次扫描未找到能在两个位置核对的异常记录。未因正常金额和余额判通过，不为验收制造异常账务。",
+    "observed": "核对隔离账套可见列表和已有明细中的异常样本。",
+    "scope": "桌面现有记录",
+    "evidence": [
+      "screenshots/risk-finance-fees-1440.png"
+    ]
+  },
+  {
+    "batch": "B03",
+    "route": "/finance/tax",
+    "page": "核销退税",
+    "id": "F04",
+    "action": "查看异常数据展示",
+    "expected": "超额/负值等异常得到一致解释；不在一处显示负数、另一处截成0。不得为了测试再次制造异常账务",
+    "last_observation": "未找到可对照的已有异常数值。不制造负库存、超额或异常账务。",
+    "result": "未测",
+    "reason": "该次扫描未找到能在两个位置核对的异常记录。未因正常金额和余额判通过，不为验收制造异常账务。",
+    "observed": "核对隔离账套可见列表和已有明细中的异常样本。",
+    "scope": "桌面现有记录",
+    "evidence": [
+      "screenshots/risk-finance-tax-1440.png"
+    ]
+  },
+  {
+    "batch": "B03",
+    "route": "/finance/misc",
+    "page": "杂费管理",
+    "id": "F04",
+    "action": "查看异常数据展示",
+    "expected": "超额/负值等异常得到一致解释；不在一处显示负数、另一处截成0。不得为了测试再次制造异常账务",
+    "last_observation": "未找到可对照的已有异常数值。不制造负库存、超额或异常账务。",
+    "result": "未测",
+    "reason": "该次扫描未找到能在两个位置核对的异常记录。未因正常金额和余额判通过，不为验收制造异常账务。",
+    "observed": "核对隔离账套可见列表和已有明细中的异常样本。",
+    "scope": "桌面现有记录",
+    "evidence": [
+      "screenshots/risk-finance-misc-1440.png"
+    ]
+  },
+  {
+    "batch": "B03",
+    "route": "/finance/settlement",
+    "page": "结算核算",
+    "id": "C08",
+    "action": "点击不同状态记录的编号/查看入口",
+    "expected": "进入正确对象；已完成状态也保留允许的查看入口，不只有空操作列",
+    "last_observation": "缺可从该列表打开的两种业务状态。当前可见资料和其他模块状态未作为替代。",
+    "result": "未测",
+    "reason": "21 张均为已锁定。文档 17 记载结算创建即锁定，当前无第二状态。保留未测，未以单状态代替。",
+    "observed": "检查所有 21 份结算和来源详情。",
+    "scope": "桌面清单",
+    "evidence": [
+      "screenshots/st-only-1440.png"
+    ]
+  },
+  {
+    "batch": "B03",
+    "route": "/finance/reimbursements",
+    "page": "报销管理",
+    "id": "F04",
+    "action": "查看异常数据展示",
+    "expected": "超额/负值等异常得到一致解释；不在一处显示负数、另一处截成0。不得为了测试再次制造异常账务",
+    "last_observation": "未找到可对照的已有异常数值。不制造负库存、超额或异常账务。",
+    "result": "未测",
+    "reason": "该次扫描未找到能在两个位置核对的异常记录。未因正常金额和余额判通过，不为验收制造异常账务。",
+    "observed": "核对隔离账套可见列表和已有明细中的异常样本。",
+    "scope": "桌面现有记录",
+    "evidence": [
+      "screenshots/risk-finance-reimbursements-1440.png"
+    ]
+  },
+  {
+    "batch": "B03",
+    "route": "/finance/port-data",
+    "page": "口岸数据",
+    "id": "F04",
+    "action": "查看异常数据展示",
+    "expected": "超额/负值等异常得到一致解释；不在一处显示负数、另一处截成0。不得为了测试再次制造异常账务",
+    "last_observation": "21 笔合成记录金额为正，未匹配属于当前正常阶段。缺异常金额或匹配冲突的既有记录。",
+    "result": "未测",
+    "reason": "该次扫描未找到能在两个位置核对的异常记录。未因正常金额和余额判通过，不为验收制造异常账务。",
+    "observed": "核对隔离账套可见列表和已有明细中的异常样本。",
+    "scope": "桌面现有记录",
+    "evidence": [
+      "screenshots/risk-finance-port-data-1440.png"
+    ]
+  },
+  {
+    "batch": "B03",
+    "route": "/finance/reports",
+    "page": "财务报表",
+    "id": "C05",
+    "action": "打开日期、选择、通知、列设置浮层",
+    "expected": "动画结束后浮层在可用区域内，关键选项可滚到并可点击；合理避让窗口边缘不算错误",
+    "last_observation": "四个业务下拉均实测末项和还原。点击原生日期图标和 Alt+方向键后，页面截图及无障碍树未捕获日历定位，无法核实边缘日期可点击。",
+    "result": "未测",
+    "reason": "原生日历面板未被浏览器截图和页面树捕获，无法核对边缘日期是否可点。",
+    "observed": "对起止日期使用 Alt+下方向键，记录可见范围并退出。",
+    "scope": "三档",
+    "evidence": [
+      "screenshots/calendar-0-1440.png",
+      "screenshots/calendar-1-1440.png",
+      "screenshots/calendar-0-1280.png",
+      "screenshots/calendar-1-1280.png",
+      "screenshots/calendar-0-390.png",
+      "screenshots/calendar-1-390.png"
+    ]
+  },
+  {
+    "batch": "B03",
+    "route": "/system/mcp",
+    "page": "MCP 接入",
+    "id": "D08",
+    "action": "已授权保存→成功反馈→返回列表→刷新→打开详情",
+    "expected": "保存内容正确且持久；记录数变化合理；不能用关闭弹窗或瞬时成功提示单独证明保存成功",
+    "last_observation": "服务关闭。未启用服务、查看凭据或变更接入配置。",
+    "result": "未测",
+    "reason": "独立业务审批授权未包含开启 MCP 服务或修改接入配置。保持关闭。",
+    "observed": "沿用上轮缺口，本轮未完成指定场景。",
+    "scope": "待补条件",
+    "evidence": []
+  },
+  {
+    "batch": "B03",
+    "route": "/system/mcp",
+    "page": "MCP 接入",
+    "id": "D09",
+    "action": "查看提交中、失败后恢复（可安全复现时）",
+    "expected": "提交中避免重复动作；失败不丢草稿、不误报成功；无法安全触发时记未测，不制造破坏性故障",
+    "last_observation": "服务关闭。未启用服务、查看凭据或变更接入配置。",
+    "result": "未测",
+    "reason": "独立业务审批授权未包含开启 MCP 服务或修改接入配置。保持关闭。",
+    "observed": "沿用上轮缺口，本轮未完成指定场景。",
+    "scope": "待补条件",
+    "evidence": []
+  },
+  {
+    "batch": "B03",
+    "route": "/system/mcp",
+    "page": "MCP 接入",
+    "id": "D10",
+    "action": "点击取消、关闭、Escape并观察焦点",
+    "expected": "行为符合设计；退出后焦点合理返回；没有留下遮罩、锁滚动或无法操作的页面",
+    "last_observation": "服务关闭。未启用服务、查看凭据或变更接入配置。",
+    "result": "未测",
+    "reason": "独立业务审批授权未包含开启 MCP 服务或修改接入配置。保持关闭。",
+    "observed": "沿用上轮缺口，本轮未完成指定场景。",
+    "scope": "待补条件",
+    "evidence": []
+  },
+  {
+    "batch": "B03",
+    "route": "/system/mcp",
+    "page": "MCP 接入",
+    "id": "F05",
+    "action": "从业务起点走到目标结果（仅授权动作）",
+    "expected": "路径有下一步，缺少基础资料时有合理入口；中途取消不会丢失不该丢的内容",
+    "last_observation": "服务关闭。未启用服务、查看凭据或变更接入配置。",
+    "result": "未测",
+    "reason": "独立业务审批授权未包含开启 MCP 服务或修改接入配置。保持关闭。",
+    "observed": "沿用上轮缺口，本轮未完成指定场景。",
+    "scope": "待补条件",
+    "evidence": []
+  }
+]

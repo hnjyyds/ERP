@@ -1,0 +1,220 @@
+{
+  "form": {
+    "text": "编辑客户\n编号\n中文名称\n*\n英文名称\n*\n国家/地区\n*\n状态\n启用\n网站\n地址\n信用资料\n信用等级\nC\n授信额度\n币种\n账期\n风险备注\n取消\n保存客户",
+    "fields": [
+      [
+        "编号",
+        null,
+        "partner-field-code",
+        "text",
+        true,
+        "UIQA533-C01"
+      ],
+      [
+        "中文名称",
+        null,
+        "partner-field-cn_name",
+        "text",
+        false,
+        "UIQA533 零授信测试客户"
+      ],
+      [
+        "英文名称",
+        null,
+        "partner-field-en_name",
+        "text",
+        false,
+        "UIQA533 Zero Credit"
+      ],
+      [
+        "国家/地区",
+        null,
+        "partner-field-country",
+        "text",
+        false,
+        "中国"
+      ],
+      [
+        "状态",
+        null,
+        "_r_r_",
+        "search",
+        false,
+        "启用"
+      ],
+      [
+        "网站",
+        null,
+        "",
+        "text",
+        false,
+        ""
+      ],
+      [
+        "地址",
+        null,
+        "",
+        "text",
+        false,
+        ""
+      ],
+      [
+        "信用等级",
+        null,
+        "_r_t_",
+        "search",
+        false,
+        "C"
+      ],
+      [
+        "授信额度",
+        null,
+        "",
+        "number",
+        false,
+        "0.00"
+      ],
+      [
+        "币种",
+        null,
+        "",
+        "text",
+        false,
+        "CNY"
+      ],
+      [
+        "账期",
+        null,
+        "",
+        "text",
+        false,
+        ""
+      ],
+      [
+        "风险备注",
+        null,
+        "",
+        "textarea",
+        false,
+        "UIQA533 零授信，仅允许预付。模拟数据，不实际交易。"
+      ]
+    ],
+    "buttons": [
+      [
+        "",
+        false,
+        "button"
+      ],
+      [
+        "取消",
+        false,
+        "button"
+      ],
+      [
+        "保存客户",
+        false,
+        "submit"
+      ]
+    ]
+  },
+  "pair": {
+    "left": {
+      "url": "http://127.0.0.1:18530/masterdata/customers/08421d66-6f57-416e-a6f4-df45aad509ca?returnTo=%2Fmasterdata%2Fcustomers",
+      "view": [
+        1440,
+        900
+      ],
+      "time": "2026-12-18T13:16:58.436Z",
+      "text": "业务模块\n\n客户资料和订单要求\n70\n客户\n22\n启用\n22\n联系人\n21\n有信用资料\n22\n客户资料\n返回列表\n新增联系人\n编辑资料\n停用\nU\nUIQA533-C01\nUIQA533 零授信测试客户\n\nUIQA533 Zero Credit\n\n启用\n国家/地区\n中国\n地址\n未维护\n网站\n未维护\n信用等级\nC\n授信额度\n0.00 CNY\n账期\n未维护\n风险备注\nUIQA533 零授信，仅允许预付。模拟数据，不实际交易。\n负责人\n系统管理员\n联系人\n暂无联系人\n业务记录\n来源\t编号\t摘要\t金额\t时间\n\n\n暂无数据",
+      "links": [
+        [
+          "BUTTON",
+          "70",
+          false
+        ],
+        [
+          "BUTTON",
+          "系统设置",
+          false
+        ],
+        [
+          "BUTTON",
+          "返回列表",
+          false
+        ],
+        [
+          "BUTTON",
+          "新增联系人",
+          false
+        ],
+        [
+          "BUTTON",
+          "编辑资料",
+          false
+        ],
+        [
+          "BUTTON",
+          "停用",
+          false
+        ]
+      ],
+      "files": [],
+      "dialog": [
+        "编辑客户\n编号\n中文名称\n*\n英文名称\n*\n国家/地区\n*\n状态\n启用\n网站\n地址\n信用资料\n信用等级\nC\n授信额度\n币种\n账期\n风险备注\n取消\n保存客户"
+      ],
+      "rows": [
+        "来源 编号 摘要 金额 时间",
+        "暂无数据"
+      ],
+      "shot": "screenshots/credit-focused-a-1440.png"
+    },
+    "right": {
+      "url": "http://127.0.0.1:18530/masterdata/customers/08421d66-6f57-416e-a6f4-df45aad509ca?returnTo=%2Fmasterdata%2Fcustomers",
+      "view": [
+        1440,
+        900
+      ],
+      "time": "2026-12-18T13:16:58.644Z",
+      "text": "业务模块\n\n客户资料和订单要求\n70\n客户\n22\n启用\n22\n联系人\n21\n有信用资料\n22\n客户资料\n返回列表\n新增联系人\n编辑资料\n停用\nU\nUIQA533-C01\nUIQA533 零授信测试客户\n\nUIQA533 Zero Credit\n\n启用\n国家/地区\n中国\n地址\n未维护\n网站\n未维护\n信用等级\nC\n授信额度\n0.00 CNY\n账期\n未维护\n风险备注\nUIQA533 零授信，仅允许预付。模拟数据，不实际交易。\n负责人\n系统管理员\n联系人\n暂无联系人\n业务记录\n来源\t编号\t摘要\t金额\t时间\n\n\n暂无数据",
+      "links": [
+        [
+          "BUTTON",
+          "70",
+          false
+        ],
+        [
+          "BUTTON",
+          "系统设置",
+          false
+        ],
+        [
+          "BUTTON",
+          "返回列表",
+          false
+        ],
+        [
+          "BUTTON",
+          "新增联系人",
+          false
+        ],
+        [
+          "BUTTON",
+          "编辑资料",
+          false
+        ],
+        [
+          "BUTTON",
+          "停用",
+          false
+        ]
+      ],
+      "files": [],
+      "dialog": [],
+      "rows": [
+        "来源 编号 摘要 金额 时间",
+        "暂无数据"
+      ],
+      "shot": "screenshots/credit-focused-b-1440.png"
+    }
+  }
+}

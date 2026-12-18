@@ -1,0 +1,449 @@
+[
+  {
+    "route": "/finance/reports",
+    "id": "C05",
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-cY6eVB3v.js",
+    "time": "2026-12-18T13:14:39.655Z",
+    "dates": [
+      {
+        "loc": [
+          522,
+          194.6484375
+        ],
+        "open": false,
+        "shot": "screenshots/date-open-0-1440.png",
+        "labels": [],
+        "value": "2026-12-01"
+      },
+      {
+        "loc": [
+          736.5,
+          194.6484375
+        ],
+        "open": false,
+        "shot": "screenshots/date-open-1-1440.png",
+        "labels": [],
+        "value": "2026-12-31"
+      }
+    ],
+    "candidates": [
+      "全部",
+      "待审批",
+      "已审批",
+      "已退回"
+    ],
+    "dropdown": "screenshots/rpt-open-1440.png",
+    "rect": [
+      [
+        "全部",
+        221,
+        253,
+        1393.5,
+        true
+      ],
+      [
+        "待审批",
+        253,
+        285,
+        1393.5,
+        true
+      ],
+      [
+        "已审批",
+        285,
+        317,
+        1393.5,
+        true
+      ],
+      [
+        "已退回",
+        317,
+        349,
+        1393.5,
+        true
+      ]
+    ],
+    "choice": {
+      "route": "/finance/reports",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n财务报表\n70\n财务统计报表\n起始日期\n结束日期\n币种\n供应商\n状态\n已退回\n已退回\n查询\n导出 CSV\n水单使用明细\n银行水单汇总\n货款支付情况\n费用支付情况\n报关回单催收\n申报退税统计\n付款单号\t日期\t供应商\t发票号\t申请金额\t已付\t未付\t状态\t下钻\n\n付款单号\n\t\n日期\n\t\n供应商\n\t\n发票号\n\t\n申请金额\n\t\n已付\n\t\n未付\n\t\n状态\n\t\n下钻\n\nPR-MW4N4R\t2026-12-18\tUIQA530 测试供应商 02\tUIQA532-INV-02\tCNY 67.43\tCNY 0.00\tCNY 67.43\t待审批\t\n来 源\n\nPR-YTC3HZ\t2026-12-18\tUIQA530 测试供应商 01\tUIQA532-INV-01\tCNY 61.20\tCNY 61.20\tCNY 0.00\t已审批\t\n来 源",
+      "buttons": [
+        [
+          "70",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "导出 CSV",
+          false
+        ],
+        [
+          "水单使用明细",
+          false
+        ],
+        [
+          "银行水单汇总",
+          false
+        ],
+        [
+          "货款支付情况",
+          false
+        ],
+        [
+          "费用支付情况",
+          false
+        ],
+        [
+          "报关回单催收",
+          false
+        ],
+        [
+          "申报退税统计",
+          false
+        ],
+        [
+          "来 源",
+          false
+        ],
+        [
+          "来 源",
+          false
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "付款单号",
+            "日期",
+            "供应商",
+            "发票号",
+            "申请金额",
+            "已付",
+            "未付",
+            "状态",
+            "下钻"
+          ],
+          "rows": [
+            "PR-MW4N4R 2026-12-18 UIQA530 测试供应商 02 UIQA532-INV-02 CNY 67.43 CNY 0.00 CNY 67.43 待审批 来 源",
+            "PR-YTC3HZ 2026-12-18 UIQA530 测试供应商 01 UIQA532-INV-01 CNY 61.20 CNY 61.20 CNY 0.00 已审批 来 源"
+          ],
+          "sorting": 0
+        }
+      ]
+    },
+    "end": "screenshots/rpt-selected-1440.png",
+    "done": true
+  },
+  {
+    "route": "/finance/reports",
+    "id": "C05",
+    "view": [
+      1280,
+      720
+    ],
+    "build": "index-cY6eVB3v.js",
+    "time": "2026-12-18T13:14:43.184Z",
+    "dates": [
+      {
+        "loc": [
+          509.9375,
+          194.6484375
+        ],
+        "open": false,
+        "shot": "screenshots/date-open-0-1280.png",
+        "labels": [],
+        "value": "2026-12-01"
+      },
+      {
+        "loc": [
+          687.453125,
+          194.6484375
+        ],
+        "open": false,
+        "shot": "screenshots/date-open-1-1280.png",
+        "labels": [],
+        "value": "2026-12-31"
+      }
+    ],
+    "candidates": [
+      "全部",
+      "待审批",
+      "已审批",
+      "已退回"
+    ],
+    "dropdown": "screenshots/rpt-open-1280.png",
+    "rect": [
+      [
+        "全部",
+        221,
+        253,
+        1233.515625,
+        true
+      ],
+      [
+        "待审批",
+        253,
+        285,
+        1233.515625,
+        true
+      ],
+      [
+        "已审批",
+        285,
+        317,
+        1233.515625,
+        true
+      ],
+      [
+        "已退回",
+        317,
+        349,
+        1233.515625,
+        true
+      ]
+    ],
+    "choice": {
+      "route": "/finance/reports",
+      "size": [
+        1280,
+        720
+      ],
+      "body": "业务模块\n\n财务报表\n70\n财务统计报表\n起始日期\n结束日期\n币种\n供应商\n状态\n已退回\n已退回\n查询\n导出 CSV\n水单使用明细\n银行水单汇总\n货款支付情况\n费用支付情况\n报关回单催收\n申报退税统计\n付款单号\t日期\t供应商\t发票号\t申请金额\t已付\t未付\t状态\t下钻\n\n付款单号\n\t\n日期\n\t\n供应商\n\t\n发票号\n\t\n申请金额\n\t\n已付\n\t\n未付\n\t\n状态\n\t\n下钻\n\nPR-MW4N4R\t2026-12-18\tUIQA530 测试供应商 02\tUIQA532-INV-02\tCNY 67.43\tCNY 0.00\tCNY 67.43\t待审批\t\n来 源\n\nPR-YTC3HZ\t2026-12-18\tUIQA530 测试供应商 01\tUIQA532-INV-01\tCNY 61.20\tCNY 61.20\tCNY 0.00\t已审批\t\n来 源",
+      "buttons": [
+        [
+          "70",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "导出 CSV",
+          false
+        ],
+        [
+          "水单使用明细",
+          false
+        ],
+        [
+          "银行水单汇总",
+          false
+        ],
+        [
+          "货款支付情况",
+          false
+        ],
+        [
+          "费用支付情况",
+          false
+        ],
+        [
+          "报关回单催收",
+          false
+        ],
+        [
+          "申报退税统计",
+          false
+        ],
+        [
+          "来 源",
+          false
+        ],
+        [
+          "来 源",
+          false
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "付款单号",
+            "日期",
+            "供应商",
+            "发票号",
+            "申请金额",
+            "已付",
+            "未付",
+            "状态",
+            "下钻"
+          ],
+          "rows": [
+            "PR-MW4N4R 2026-12-18 UIQA530 测试供应商 02 UIQA532-INV-02 CNY 67.43 CNY 0.00 CNY 67.43 待审批 来 源",
+            "PR-YTC3HZ 2026-12-18 UIQA530 测试供应商 01 UIQA532-INV-01 CNY 61.20 CNY 61.20 CNY 0.00 已审批 来 源"
+          ],
+          "sorting": 0
+        }
+      ]
+    },
+    "end": "screenshots/rpt-selected-1280.png",
+    "done": true
+  },
+  {
+    "route": "/finance/reports",
+    "id": "C05",
+    "view": [
+      390,
+      844
+    ],
+    "build": "index-cY6eVB3v.js",
+    "time": "2026-12-18T13:14:46.613Z",
+    "dates": [
+      {
+        "loc": [
+          340,
+          258.6953125
+        ],
+        "open": false,
+        "shot": "screenshots/date-open-0-390.png",
+        "labels": [],
+        "value": "2026-12-01"
+      },
+      {
+        "loc": [
+          340,
+          336.6953125
+        ],
+        "open": false,
+        "shot": "screenshots/date-open-1-390.png",
+        "labels": [],
+        "value": "2026-12-31"
+      }
+    ],
+    "candidates": [
+      "全部",
+      "待审批",
+      "已审批",
+      "已退回"
+    ],
+    "dropdown": "screenshots/rpt-open-390.png",
+    "rect": [
+      [
+        "全部",
+        601,
+        633,
+        354,
+        true
+      ],
+      [
+        "待审批",
+        633,
+        665,
+        354,
+        true
+      ],
+      [
+        "已审批",
+        665,
+        697,
+        354,
+        true
+      ],
+      [
+        "已退回",
+        697,
+        729,
+        354,
+        true
+      ]
+    ],
+    "choice": {
+      "route": "/finance/reports",
+      "size": [
+        390,
+        844
+      ],
+      "body": "业务模块\n\n财务报表\n70\n财务统计报表\n起始日期\n结束日期\n币种\n供应商\n状态\n已退回\n已退回\n查询\n导出 CSV\n水单使用明细\n银行水单汇总\n货款支付情况\n费用支付情况\n报关回单催收\n申报退税统计\n付款单号\t日期\t供应商\t发票号\t申请金额\t已付\t未付\t状态\t下钻\n\n付款单号\n\t\n日期\n\t\n供应商\n\t\n发票号\n\t\n申请金额\n\t\n已付\n\t\n未付\n\t\n状态\n\t\n下钻\n\nPR-MW4N4R\t2026-12-18\tUIQA530 测试供应商 02\tUIQA532-INV-02\tCNY 67.43\tCNY 0.00\tCNY 67.43\t待审批\t\n来 源\n\nPR-YTC3HZ\t2026-12-18\tUIQA530 测试供应商 01\tUIQA532-INV-01\tCNY 61.20\tCNY 61.20\tCNY 0.00\t已审批\t\n来 源",
+      "buttons": [
+        [
+          "70",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "导出 CSV",
+          false
+        ],
+        [
+          "水单使用明细",
+          false
+        ],
+        [
+          "银行水单汇总",
+          false
+        ],
+        [
+          "货款支付情况",
+          false
+        ],
+        [
+          "费用支付情况",
+          false
+        ],
+        [
+          "报关回单催收",
+          false
+        ],
+        [
+          "申报退税统计",
+          false
+        ],
+        [
+          "来 源",
+          false
+        ],
+        [
+          "来 源",
+          false
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "付款单号",
+            "日期",
+            "供应商",
+            "发票号",
+            "申请金额",
+            "已付",
+            "未付",
+            "状态",
+            "下钻"
+          ],
+          "rows": [
+            "PR-MW4N4R 2026-12-18 UIQA530 测试供应商 02 UIQA532-INV-02 CNY 67.43 CNY 0.00 CNY 67.43 待审批 来 源",
+            "PR-YTC3HZ 2026-12-18 UIQA530 测试供应商 01 UIQA532-INV-01 CNY 61.20 CNY 61.20 CNY 0.00 已审批 来 源"
+          ],
+          "sorting": 0
+        }
+      ]
+    },
+    "end": "screenshots/rpt-selected-390.png",
+    "done": true
+  }
+]

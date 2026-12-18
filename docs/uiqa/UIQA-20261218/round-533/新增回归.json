@@ -1,0 +1,68 @@
+[
+  {
+    "route": "/purchase/inquiries",
+    "id": "D02",
+    "page": "采购询价",
+    "batch": "B01",
+    "action": "按业务名称或编号选择关联资料",
+    "expected": "无需手填内部 ID，候选有效且正确回填。",
+    "observed": "打开已启用供应商 UIQA530-S-01，对照询价报价表单，输入档案编号失败后重试，再改用同一详情地址中的内部标识。",
+    "reason": "档案编号两次提示供应商不存在。保留相同名称和金额，替换为内部标识后才成功建立关联。",
+    "scope": "桌面双页，三档回读",
+    "result": "失败",
+    "evidence": [
+      "screenshots/moq-form-1440.png",
+      "screenshots/moq-saved-1440.png",
+      "screenshots/sup-code-a-1440.png",
+      "screenshots/sup-code-b-1440.png",
+      "screenshots/sup-id-1440.png",
+      "screenshots/moq-save-1440.png",
+      "screenshots/起订量-a-1440.png",
+      "screenshots/起订量-b-1440.png",
+      "screenshots/起订量-a-1280.png",
+      "screenshots/起订量-b-1280.png",
+      "screenshots/起订量-a-390.png",
+      "screenshots/起订量-b-390.png"
+    ],
+    "records": [
+      "供应商报价",
+      "编号复核",
+      "起订量"
+    ],
+    "defect_id": "Q1207-134"
+  },
+  {
+    "route": "/finance/fees",
+    "id": "D02",
+    "page": "付费管理",
+    "batch": "B03",
+    "action": "按业务名称或编号选择关联资料",
+    "expected": "无需手填内部 ID，候选有效且正确回填。",
+    "observed": "新建费用发票，按 UIQA533-B01 搜索并选择已停用的货代，对照另一页的停用详情，取消。",
+    "reason": "停用对象仍作为可用候选，选中后回填名称，无停用标记或提示。未保存发票。",
+    "scope": "三档双页",
+    "result": "失败",
+    "evidence": [
+      "screenshots/inactive-list-a-1440.png",
+      "screenshots/inactive-list-b-1440.png",
+      "screenshots/inactive-back-1440.png",
+      "screenshots/inactive-list-a-1280.png",
+      "screenshots/inactive-list-b-1280.png",
+      "screenshots/inactive-back-1280.png",
+      "screenshots/inactive-list-a-390.png",
+      "screenshots/inactive-list-b-390.png",
+      "screenshots/inactive-back-390.png",
+      "screenshots/missing-partners-a-1440.png",
+      "screenshots/missing-partners-b-1440.png",
+      "screenshots/missing-partners-a-1280.png",
+      "screenshots/missing-partners-b-1280.png",
+      "screenshots/missing-partners-a-390.png",
+      "screenshots/missing-partners-b-390.png"
+    ],
+    "records": [
+      "停用回填",
+      "主档-partners"
+    ],
+    "defect_id": "Q1207-136"
+  }
+]

@@ -1,0 +1,293 @@
+[
+  {
+    "left": {
+      "url": "http://127.0.0.1:18530/warehouse/outbound-orders/b9344491-8df4-40f8-9a65-79e56bc67a85?returnTo=%2Fwarehouse%2Foutbound-orders",
+      "view": [
+        1440,
+        900
+      ],
+      "time": "2026-12-18T12:57:27.865Z",
+      "text": "业务模块\n\n货物出库\n69\n出库单\n21\n草稿\n20\n待审批\n0\n已出库\n1\n出库数量\n420.00\n可用库存（库存查询）\n0.00\n\n库存数量按库存搜索条件统计，不随单据筛选变化。\n\n出库明细和库存流水\n作废出库单\n返回列表\n出库单\nXP-OUT-QWXTMZ\n来源单据\n发货计划 / SP-2EFUKA\n客户\nUIQA530 测试客户 03\n出库模式\n正式出库\n状态\n草稿\n出库日期\n2026-12-18\n库位\n公司仓库 / UIQA532-A01\n出库明细\n1 条\n商品\t规格\t数量\t库存状态\nUIQA530-P-03 UIQA530 验收围巾 03\t152×70 cm\t12 pcs\t可用\n库存搜索\n查库存\n库存余额\n0 条\n商品\t库位\t可用\t待检\t锁定\n暂无库存余额\n出库流水\n0 条\n日期\t方向\t商品\t数量\t来源\n暂无出库流水",
+      "links": [
+        [
+          "BUTTON",
+          "69",
+          false
+        ],
+        [
+          "BUTTON",
+          "系统设置",
+          false
+        ],
+        [
+          "BUTTON",
+          "作废出库单",
+          false
+        ],
+        [
+          "BUTTON",
+          "返回列表",
+          false
+        ],
+        [
+          "BUTTON",
+          "查库存",
+          false
+        ]
+      ],
+      "files": [],
+      "dialog": [],
+      "rows": [
+        "商品 规格 数量 库存状态",
+        "UIQA530-P-03 UIQA530 验收围巾 03 152×70 cm 12 pcs 可用",
+        "商品 库位 可用 待检 锁定",
+        "暂无库存余额",
+        "日期 方向 商品 数量 来源",
+        "暂无出库流水"
+      ],
+      "shot": "screenshots/入出余额-a-1440.png"
+    },
+    "right": {
+      "url": "http://127.0.0.1:18530/warehouse/inbound-orders/6e54119f-c49e-49f5-84e6-4ace3b99a7cd",
+      "view": [
+        1440,
+        900
+      ],
+      "time": "2026-12-18T12:57:28.043Z",
+      "text": "业务模块\n\n入仓和库存确认\n69\n入库单\n21\n草稿\n19\n待审批\n0\n已审批\n2\n可用库存（库存查询）\n13.00\n待检库存（库存查询）\n0.00\n\n库存数量按库存搜索条件统计，不随单据筛选变化。\n\n明细和库存\n作废入库单\n返回列表\n入库单\nXP-IN-9USZ8E\n采购合同\nPC-5XG7QQ\n供应商\nUIQA530 测试供应商 03\n入库模式\n正式入库\n单据状态\n草稿\n入库日期\n2026-12-12\n库位\n公司仓库 / UIQA532-A01\n入库明细\n1 条\n商品\t规格\t数量\t库存状态\nUIQA530-P-03 UIQA530 验收围巾 03\t152×70 cm\t12 pcs\t可用\n库存搜索\n查库存\n库存余额\n2 条\n商品\t库位\t可用\t待检\t锁定\nUIQA530-P-01 UIQA530 验收围巾 01\t公司仓库 / UIQA532-A01\t0 pcs\t0 pcs\t0 pcs\nUIQA530-P-04 UIQA530 验收围巾 04\t公司仓库 / UIQA532-A01\t13 pcs\t0 pcs\t0 pcs\n库存流水\n0 条\n日期\t方向\t商品\t数量\t来源\n暂无库存流水",
+      "links": [
+        [
+          "BUTTON",
+          "69",
+          false
+        ],
+        [
+          "BUTTON",
+          "系统设置",
+          false
+        ],
+        [
+          "BUTTON",
+          "作废入库单",
+          false
+        ],
+        [
+          "BUTTON",
+          "返回列表",
+          false
+        ],
+        [
+          "BUTTON",
+          "查库存",
+          false
+        ]
+      ],
+      "files": [],
+      "dialog": [],
+      "rows": [
+        "商品 规格 数量 库存状态",
+        "UIQA530-P-03 UIQA530 验收围巾 03 152×70 cm 12 pcs 可用",
+        "商品 库位 可用 待检 锁定",
+        "UIQA530-P-01 UIQA530 验收围巾 01 公司仓库 / UIQA532-A01 0 pcs 0 pcs 0 pcs",
+        "UIQA530-P-04 UIQA530 验收围巾 04 公司仓库 / UIQA532-A01 13 pcs 0 pcs 0 pcs",
+        "日期 方向 商品 数量 来源",
+        "暂无库存流水"
+      ],
+      "shot": "screenshots/入出余额-b-1440.png"
+    }
+  },
+  {
+    "left": {
+      "url": "http://127.0.0.1:18530/warehouse/outbound-orders/b9344491-8df4-40f8-9a65-79e56bc67a85?returnTo=%2Fwarehouse%2Foutbound-orders",
+      "view": [
+        1280,
+        720
+      ],
+      "time": "2026-12-18T12:57:28.422Z",
+      "text": "业务模块\n\n货物出库\n69\n出库单\n21\n草稿\n20\n待审批\n0\n已出库\n1\n出库数量\n420.00\n可用库存（库存查询）\n0.00\n\n库存数量按库存搜索条件统计，不随单据筛选变化。\n\n出库明细和库存流水\n作废出库单\n返回列表\n出库单\nXP-OUT-QWXTMZ\n来源单据\n发货计划 / SP-2EFUKA\n客户\nUIQA530 测试客户 03\n出库模式\n正式出库\n状态\n草稿\n出库日期\n2026-12-18\n库位\n公司仓库 / UIQA532-A01\n出库明细\n1 条\n商品\t规格\t数量\t库存状态\nUIQA530-P-03 UIQA530 验收围巾 03\t152×70 cm\t12 pcs\t可用\n库存搜索\n查库存\n库存余额\n0 条\n商品\t库位\t可用\t待检\t锁定\n暂无库存余额\n出库流水\n0 条\n日期\t方向\t商品\t数量\t来源\n暂无出库流水",
+      "links": [
+        [
+          "BUTTON",
+          "69",
+          false
+        ],
+        [
+          "BUTTON",
+          "系统设置",
+          false
+        ],
+        [
+          "BUTTON",
+          "作废出库单",
+          false
+        ],
+        [
+          "BUTTON",
+          "返回列表",
+          false
+        ],
+        [
+          "BUTTON",
+          "查库存",
+          false
+        ]
+      ],
+      "files": [],
+      "dialog": [],
+      "rows": [
+        "商品 规格 数量 库存状态",
+        "UIQA530-P-03 UIQA530 验收围巾 03 152×70 cm 12 pcs 可用",
+        "商品 库位 可用 待检 锁定",
+        "暂无库存余额",
+        "日期 方向 商品 数量 来源",
+        "暂无出库流水"
+      ],
+      "shot": "screenshots/入出余额-a-1280.png"
+    },
+    "right": {
+      "url": "http://127.0.0.1:18530/warehouse/inbound-orders/6e54119f-c49e-49f5-84e6-4ace3b99a7cd",
+      "view": [
+        1280,
+        720
+      ],
+      "time": "2026-12-18T12:57:28.821Z",
+      "text": "业务模块\n\n入仓和库存确认\n69\n入库单\n21\n草稿\n19\n待审批\n0\n已审批\n2\n可用库存（库存查询）\n13.00\n待检库存（库存查询）\n0.00\n\n库存数量按库存搜索条件统计，不随单据筛选变化。\n\n明细和库存\n作废入库单\n返回列表\n入库单\nXP-IN-9USZ8E\n采购合同\nPC-5XG7QQ\n供应商\nUIQA530 测试供应商 03\n入库模式\n正式入库\n单据状态\n草稿\n入库日期\n2026-12-12\n库位\n公司仓库 / UIQA532-A01\n入库明细\n1 条\n商品\t规格\t数量\t库存状态\nUIQA530-P-03 UIQA530 验收围巾 03\t152×70 cm\t12 pcs\t可用\n库存搜索\n查库存\n库存余额\n2 条\n商品\t库位\t可用\t待检\t锁定\nUIQA530-P-01 UIQA530 验收围巾 01\t公司仓库 / UIQA532-A01\t0 pcs\t0 pcs\t0 pcs\nUIQA530-P-04 UIQA530 验收围巾 04\t公司仓库 / UIQA532-A01\t13 pcs\t0 pcs\t0 pcs\n库存流水\n0 条\n日期\t方向\t商品\t数量\t来源\n暂无库存流水",
+      "links": [
+        [
+          "BUTTON",
+          "69",
+          false
+        ],
+        [
+          "BUTTON",
+          "系统设置",
+          false
+        ],
+        [
+          "BUTTON",
+          "作废入库单",
+          false
+        ],
+        [
+          "BUTTON",
+          "返回列表",
+          false
+        ],
+        [
+          "BUTTON",
+          "查库存",
+          false
+        ]
+      ],
+      "files": [],
+      "dialog": [],
+      "rows": [
+        "商品 规格 数量 库存状态",
+        "UIQA530-P-03 UIQA530 验收围巾 03 152×70 cm 12 pcs 可用",
+        "商品 库位 可用 待检 锁定",
+        "UIQA530-P-01 UIQA530 验收围巾 01 公司仓库 / UIQA532-A01 0 pcs 0 pcs 0 pcs",
+        "UIQA530-P-04 UIQA530 验收围巾 04 公司仓库 / UIQA532-A01 13 pcs 0 pcs 0 pcs",
+        "日期 方向 商品 数量 来源",
+        "暂无库存流水"
+      ],
+      "shot": "screenshots/入出余额-b-1280.png"
+    }
+  },
+  {
+    "left": {
+      "url": "http://127.0.0.1:18530/warehouse/outbound-orders/b9344491-8df4-40f8-9a65-79e56bc67a85?returnTo=%2Fwarehouse%2Foutbound-orders",
+      "view": [
+        390,
+        844
+      ],
+      "time": "2026-12-18T12:57:29.207Z",
+      "text": "业务模块\n\n货物出库\n69\n出库单\n21\n草稿\n20\n待审批\n0\n已出库\n1\n出库数量\n420.00\n可用库存（库存查询）\n0.00\n\n库存数量按库存搜索条件统计，不随单据筛选变化。\n\n出库明细和库存流水\n作废出库单\n返回列表\n出库单\nXP-OUT-QWXTMZ\n来源单据\n发货计划 / SP-2EFUKA\n客户\nUIQA530 测试客户 03\n出库模式\n正式出库\n状态\n草稿\n出库日期\n2026-12-18\n库位\n公司仓库 / UIQA532-A01\n出库明细\n1 条\n商品\t规格\t数量\t库存状态\nUIQA530-P-03 UIQA530 验收围巾 03\t152×70 cm\t12 pcs\t可用\n库存搜索\n查库存\n库存余额\n0 条\n商品\t库位\t可用\t待检\t锁定\n暂无库存余额\n出库流水\n0 条\n日期\t方向\t商品\t数量\t来源\n暂无出库流水",
+      "links": [
+        [
+          "BUTTON",
+          "69",
+          false
+        ],
+        [
+          "BUTTON",
+          "系统设置",
+          false
+        ],
+        [
+          "BUTTON",
+          "作废出库单",
+          false
+        ],
+        [
+          "BUTTON",
+          "返回列表",
+          false
+        ],
+        [
+          "BUTTON",
+          "查库存",
+          false
+        ]
+      ],
+      "files": [],
+      "dialog": [],
+      "rows": [
+        "商品 规格 数量 库存状态",
+        "UIQA530-P-03 UIQA530 验收围巾 03 152×70 cm 12 pcs 可用",
+        "商品 库位 可用 待检 锁定",
+        "暂无库存余额",
+        "日期 方向 商品 数量 来源",
+        "暂无出库流水"
+      ],
+      "shot": "screenshots/入出余额-a-390.png"
+    },
+    "right": {
+      "url": "http://127.0.0.1:18530/warehouse/inbound-orders/6e54119f-c49e-49f5-84e6-4ace3b99a7cd",
+      "view": [
+        390,
+        844
+      ],
+      "time": "2026-12-18T12:57:29.578Z",
+      "text": "业务模块\n\n入仓和库存确认\n69\n入库单\n21\n草稿\n19\n待审批\n0\n已审批\n2\n可用库存（库存查询）\n13.00\n待检库存（库存查询）\n0.00\n\n库存数量按库存搜索条件统计，不随单据筛选变化。\n\n明细和库存\n作废入库单\n返回列表\n入库单\nXP-IN-9USZ8E\n采购合同\nPC-5XG7QQ\n供应商\nUIQA530 测试供应商 03\n入库模式\n正式入库\n单据状态\n草稿\n入库日期\n2026-12-12\n库位\n公司仓库 / UIQA532-A01\n入库明细\n1 条\n商品\t规格\t数量\t库存状态\nUIQA530-P-03 UIQA530 验收围巾 03\t152×70 cm\t12 pcs\t可用\n库存搜索\n查库存\n库存余额\n2 条\n商品\t库位\t可用\t待检\t锁定\nUIQA530-P-01 UIQA530 验收围巾 01\t公司仓库 / UIQA532-A01\t0 pcs\t0 pcs\t0 pcs\nUIQA530-P-04 UIQA530 验收围巾 04\t公司仓库 / UIQA532-A01\t13 pcs\t0 pcs\t0 pcs\n库存流水\n0 条\n日期\t方向\t商品\t数量\t来源\n暂无库存流水",
+      "links": [
+        [
+          "BUTTON",
+          "69",
+          false
+        ],
+        [
+          "BUTTON",
+          "系统设置",
+          false
+        ],
+        [
+          "BUTTON",
+          "作废入库单",
+          false
+        ],
+        [
+          "BUTTON",
+          "返回列表",
+          false
+        ],
+        [
+          "BUTTON",
+          "查库存",
+          false
+        ]
+      ],
+      "files": [],
+      "dialog": [],
+      "rows": [
+        "商品 规格 数量 库存状态",
+        "UIQA530-P-03 UIQA530 验收围巾 03 152×70 cm 12 pcs 可用",
+        "商品 库位 可用 待检 锁定",
+        "UIQA530-P-01 UIQA530 验收围巾 01 公司仓库 / UIQA532-A01 0 pcs 0 pcs 0 pcs",
+        "UIQA530-P-04 UIQA530 验收围巾 04 公司仓库 / UIQA532-A01 13 pcs 0 pcs 0 pcs",
+        "日期 方向 商品 数量 来源",
+        "暂无库存流水"
+      ],
+      "shot": "screenshots/入出余额-b-390.png"
+    }
+  }
+]

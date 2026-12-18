@@ -862,7 +862,7 @@
         "id": "F04",
         "action": "查看异常数据展示",
         "expected": "超额/负值等异常得到一致解释；不在一处显示负数、另一处截成0。不得为了测试再次制造异常账务",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "../../UIQA-20261217/round-525/逐项执行台账.md",
           "../../UIQA-20261217/round-525/screenshots/masterdata-products-list-1440.png",
@@ -947,9 +947,18 @@
           "../../UIQA-20261218/round-531/screenshots/masterdata-products-boundary-end-1280.png",
           "../../UIQA-20261218/round-531/screenshots/masterdata-products-boundary-390.png",
           "../../UIQA-20261218/round-531/screenshots/masterdata-products-boundary-detail-390.png",
-          "../../UIQA-20261218/round-531/screenshots/masterdata-products-boundary-end-390.png"
+          "../../UIQA-20261218/round-531/screenshots/masterdata-products-boundary-end-390.png",
+          "../../UIQA-20261218/round-533/逐项执行台账.md",
+          "../../UIQA-20261218/round-533/screenshots/edge-form-P-1440.png",
+          "../../UIQA-20261218/round-533/screenshots/edge-done-P-1440.png",
+          "../../UIQA-20261218/round-533/screenshots/missing-products-a-1440.png",
+          "../../UIQA-20261218/round-533/screenshots/missing-products-b-1440.png",
+          "../../UIQA-20261218/round-533/screenshots/missing-products-a-1280.png",
+          "../../UIQA-20261218/round-533/screenshots/missing-products-b-1280.png",
+          "../../UIQA-20261218/round-533/screenshots/missing-products-a-390.png",
+          "../../UIQA-20261218/round-533/screenshots/missing-products-b-390.png"
         ],
-        "reason": "2026-12-18 UIQA531。检查首条测试档案的零值、关联信息或未维护字段，未见可比较的异常显示。合法零值不代表异常。"
+        "reason": "UIQA533 2026-12-18。规格、型号明确为未填，税率和退税率分别为 0%，未把缺失值当成零。"
       },
       {
         "id": "F05",
@@ -1832,7 +1841,7 @@
         "id": "F04",
         "action": "查看异常数据展示",
         "expected": "超额/负值等异常得到一致解释；不在一处显示负数、另一处截成0。不得为了测试再次制造异常账务",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "../../UIQA-20261217/round-525/逐项执行台账.md",
           "../../UIQA-20261217/round-525/screenshots/masterdata-suppliers-list-1440.png",
@@ -1905,9 +1914,18 @@
           "../../UIQA-20261218/round-531/screenshots/masterdata-suppliers-boundary-end-1280.png",
           "../../UIQA-20261218/round-531/screenshots/masterdata-suppliers-boundary-390.png",
           "../../UIQA-20261218/round-531/screenshots/masterdata-suppliers-boundary-detail-390.png",
-          "../../UIQA-20261218/round-531/screenshots/masterdata-suppliers-boundary-end-390.png"
+          "../../UIQA-20261218/round-531/screenshots/masterdata-suppliers-boundary-end-390.png",
+          "../../UIQA-20261218/round-533/逐项执行台账.md",
+          "../../UIQA-20261218/round-533/screenshots/edge-form-S-1440.png",
+          "../../UIQA-20261218/round-533/screenshots/edge-done-S-1440.png",
+          "../../UIQA-20261218/round-533/screenshots/missing-suppliers-a-1440.png",
+          "../../UIQA-20261218/round-533/screenshots/missing-suppliers-b-1440.png",
+          "../../UIQA-20261218/round-533/screenshots/missing-suppliers-a-1280.png",
+          "../../UIQA-20261218/round-533/screenshots/missing-suppliers-b-1280.png",
+          "../../UIQA-20261218/round-533/screenshots/missing-suppliers-a-390.png",
+          "../../UIQA-20261218/round-533/screenshots/missing-suppliers-b-390.png"
         ],
-        "reason": "2026-12-18 UIQA531。检查首条测试档案的零值、关联信息或未维护字段，未见可比较的异常显示。合法零值不代表异常。"
+        "reason": "UIQA533 2026-12-18。列表联系人为未维护，详情显示暂无联系人，未虚构联系人。"
       },
       {
         "id": "F05",
@@ -2838,7 +2856,7 @@
         "id": "F04",
         "action": "查看异常数据展示",
         "expected": "超额/负值等异常得到一致解释；不在一处显示负数、另一处截成0。不得为了测试再次制造异常账务",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "../../UIQA-20261217/round-525/逐项执行台账.md",
           "../../UIQA-20261217/round-525/screenshots/masterdata-customers-list-1440.png",
@@ -2911,9 +2929,22 @@
           "../../UIQA-20261218/round-531/screenshots/masterdata-customers-boundary-end-1280.png",
           "../../UIQA-20261218/round-531/screenshots/masterdata-customers-boundary-390.png",
           "../../UIQA-20261218/round-531/screenshots/masterdata-customers-boundary-detail-390.png",
-          "../../UIQA-20261218/round-531/screenshots/masterdata-customers-boundary-end-390.png"
+          "../../UIQA-20261218/round-531/screenshots/masterdata-customers-boundary-end-390.png",
+          "../../UIQA-20261218/round-533/逐项执行台账.md",
+          "../../UIQA-20261218/round-533/screenshots/edge-form-C-1440.png",
+          "../../UIQA-20261218/round-533/screenshots/edge-done-C-1440.png",
+          "../../UIQA-20261218/round-533/screenshots/risk-credit-1440.png",
+          "../../UIQA-20261218/round-533/screenshots/risk-credit-saved-1440.png",
+          "../../UIQA-20261218/round-533/screenshots/风险授信-a-1440.png",
+          "../../UIQA-20261218/round-533/screenshots/风险授信-b-1440.png",
+          "../../UIQA-20261218/round-533/screenshots/风险授信-a-1280.png",
+          "../../UIQA-20261218/round-533/screenshots/风险授信-b-1280.png",
+          "../../UIQA-20261218/round-533/screenshots/风险授信-a-390.png",
+          "../../UIQA-20261218/round-533/screenshots/风险授信-b-390.png",
+          "../../UIQA-20261218/round-533/screenshots/credit-focused-a-1440.png",
+          "../../UIQA-20261218/round-533/screenshots/credit-focused-b-1440.png"
         ],
-        "reason": "2026-12-18 UIQA531。检查首条测试档案的零值、关联信息或未维护字段，未见可比较的异常显示。合法零值不代表异常。"
+        "reason": "UIQA533 2026-12-18。英文名必填，空值未建档。C 级、0.00 CNY 和风险备注正确回显。只判断零授信显示，未验证存量缺英文名客户。"
       },
       {
         "id": "F05",
@@ -3840,7 +3871,7 @@
         "id": "F04",
         "action": "查看异常数据展示",
         "expected": "超额/负值等异常得到一致解释；不在一处显示负数、另一处截成0。不得为了测试再次制造异常账务",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "../../UIQA-20261217/round-525/逐项执行台账.md",
           "../../UIQA-20261217/round-525/screenshots/masterdata-partners-list-1440.png",
@@ -3913,9 +3944,50 @@
           "../../UIQA-20261218/round-531/screenshots/masterdata-partners-boundary-end-1280.png",
           "../../UIQA-20261218/round-531/screenshots/masterdata-partners-boundary-390.png",
           "../../UIQA-20261218/round-531/screenshots/masterdata-partners-boundary-detail-390.png",
-          "../../UIQA-20261218/round-531/screenshots/masterdata-partners-boundary-end-390.png"
+          "../../UIQA-20261218/round-531/screenshots/masterdata-partners-boundary-end-390.png",
+          "../../UIQA-20261218/round-533/统一缺陷清单.md",
+          "../../UIQA-20261218/round-533/screenshots/edge-form-B-1440.png",
+          "../../UIQA-20261218/round-533/screenshots/edge-done-B-1440.png",
+          "../../UIQA-20261218/round-533/screenshots/missing-partners-a-1440.png",
+          "../../UIQA-20261218/round-533/screenshots/missing-partners-b-1440.png",
+          "../../UIQA-20261218/round-533/screenshots/missing-partners-a-1280.png",
+          "../../UIQA-20261218/round-533/screenshots/missing-partners-b-1280.png",
+          "../../UIQA-20261218/round-533/screenshots/missing-partners-a-390.png",
+          "../../UIQA-20261218/round-533/screenshots/missing-partners-b-390.png",
+          "../../UIQA-20261218/round-533/screenshots/inactive-prompt-1440.png",
+          "../../UIQA-20261218/round-533/screenshots/inactive-prompt-1280.png",
+          "../../UIQA-20261218/round-533/screenshots/inactive-prompt-390.png",
+          "../../UIQA-20261218/round-533/screenshots/inactive-list-a-1440.png",
+          "../../UIQA-20261218/round-533/screenshots/inactive-list-b-1440.png",
+          "../../UIQA-20261218/round-533/screenshots/inactive-back-1440.png",
+          "../../UIQA-20261218/round-533/screenshots/inactive-list-a-1280.png",
+          "../../UIQA-20261218/round-533/screenshots/inactive-list-b-1280.png",
+          "../../UIQA-20261218/round-533/screenshots/inactive-back-1280.png",
+          "../../UIQA-20261218/round-533/screenshots/inactive-list-a-390.png",
+          "../../UIQA-20261218/round-533/screenshots/inactive-list-b-390.png",
+          "../../UIQA-20261218/round-533/screenshots/inactive-back-390.png",
+          "../../UIQA-20261218/round-533/复验/复验报告.md",
+          "../../UIQA-20261218/round-533/复验/screenshots/active-partner-1280.png",
+          "../../UIQA-20261218/round-533/复验/screenshots/active-partner-1440.png",
+          "../../UIQA-20261218/round-533/复验/screenshots/active-partner-390.png",
+          "../../UIQA-20261218/round-533/复验/screenshots/historical-invoice-1280.png",
+          "../../UIQA-20261218/round-533/复验/screenshots/historical-invoice-1440.png",
+          "../../UIQA-20261218/round-533/复验/screenshots/historical-invoice-390.png",
+          "../../UIQA-20261218/round-533/复验/screenshots/inactive-filter-1280.png",
+          "../../UIQA-20261218/round-533/复验/screenshots/inactive-filter-1440.png",
+          "../../UIQA-20261218/round-533/复验/screenshots/inactive-filter-390.png",
+          "../../UIQA-20261218/round-533/复验/screenshots/inactive-profile-1280.png",
+          "../../UIQA-20261218/round-533/复验/screenshots/inactive-profile-1440.png",
+          "../../UIQA-20261218/round-533/复验/screenshots/inactive-profile-390.png"
         ],
-        "reason": "2026-12-18 UIQA531。检查首条测试档案的零值、关联信息或未维护字段，未见可比较的异常显示。合法零值不代表异常。"
+        "reason": "2026-12-18 UIQA533 三档复验。UIQA533-B01 历史资料可读且无重复停用操作。新发票按其编号搜索无匹配，UIQA530-B-01 可选；已有 UIQA532-FEE-01 能正常查看。",
+        "defect_id": "Q1207-136",
+        "defect_retest": {
+          "date": "2026-12-18",
+          "bundle": "index-D0JK2XGH.js",
+          "result": "通过",
+          "evidence": "../../UIQA-20261218/round-533/复验/复验报告.md"
+        }
       },
       {
         "id": "F05",
@@ -5974,7 +6046,7 @@
         "id": "F04",
         "action": "查看异常数据展示",
         "expected": "超额/负值等异常得到一致解释；不在一处显示负数、另一处截成0。不得为了测试再次制造异常账务",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "../../UIQA-20261217/round-525/逐项执行台账.md",
           "../../UIQA-20261217/round-525/screenshots/sales-contracts-list-1440.png",
@@ -6028,9 +6100,17 @@
           "../../UIQA-20261218/round-531/screenshots/sales-contracts-bottom-390.png",
           "../../UIQA-20261218/round-531/screenshots/sales-contracts-reviewer-1440.png",
           "../../UIQA-20261218/round-531/screenshots/sales-contracts-reviewer-1280.png",
-          "../../UIQA-20261218/round-531/screenshots/sales-contracts-reviewer-390.png"
+          "../../UIQA-20261218/round-531/screenshots/sales-contracts-reviewer-390.png",
+          "../../UIQA-20261218/round-533/逐项执行台账.md",
+          "../../UIQA-20261218/round-533/screenshots/合同与出运-a-1440.png",
+          "../../UIQA-20261218/round-533/screenshots/合同与出运-b-1440.png",
+          "../../UIQA-20261218/round-533/screenshots/合同与出运-a-1280.png",
+          "../../UIQA-20261218/round-533/screenshots/合同与出运-b-1280.png",
+          "../../UIQA-20261218/round-533/screenshots/合同与出运-a-390.png",
+          "../../UIQA-20261218/round-533/screenshots/合同与出运-b-390.png",
+          "../../UIQA-20261218/round-533/screenshots/ec-validate-1440.png"
         ],
-        "reason": "2026-12-18 UIQA531。未找到可对照的已有异常数值。不制造负库存、超额或异常账务。"
+        "reason": "UIQA533 2026-12-18。2 件已全部计入，未出货数量和金额均为 0。字段完整时提示合同没有可出货数量，出货清单仍为 22 条。只验证越界拦截和余额，不代表存量超发记录。"
       },
       {
         "id": "F05",
@@ -7027,7 +7107,7 @@
         "id": "E06",
         "action": "点击缩略图、“查看原图”或附件下载",
         "expected": "实际打开/下载的是预期文件；没有404、空白页或只打开登录页；只读文件打开与上传权限分开",
-        "result": "未测",
+        "result": "不适用",
         "evidence": [
           "../../UIQA-20261217/round-525/逐项执行台账.md",
           "../../UIQA-20261217/round-525/screenshots/purchase-contracts-list-1440.png",
@@ -7159,9 +7239,23 @@
           "../../UIQA-20261218/round-531/screenshots/masterdata-products-list-390.png",
           "../../UIQA-20261218/round-531/screenshots/masterdata-products-document-390.png",
           "../../UIQA-20261218/round-531/screenshots/masterdata-products-large-390.png",
-          "../../UIQA-20261218/round-531/screenshots/masterdata-products-bottom-390.png"
+          "../../UIQA-20261218/round-531/screenshots/masterdata-products-bottom-390.png",
+          "../../UIQA-20261218/round-533/逐项执行台账.md",
+          "../../UIQA-20261218/round-533/screenshots/附件-purchase-contracts-a-1440.png",
+          "../../UIQA-20261218/round-533/screenshots/附件-purchase-contracts-b-1440.png",
+          "../../UIQA-20261218/round-533/screenshots/附件-purchase-contracts-a-1280.png",
+          "../../UIQA-20261218/round-533/screenshots/附件-purchase-contracts-b-1280.png",
+          "../../UIQA-20261218/round-533/screenshots/附件-purchase-contracts-a-390.png",
+          "../../UIQA-20261218/round-533/screenshots/附件-purchase-contracts-b-390.png",
+          "../../UIQA-20261218/round-533/screenshots/create-purchase-contracts-1440.png",
+          "../../UIQA-20261218/round-533/screenshots/bottom-purchase-contracts-1440.png",
+          "../../UIQA-20261218/round-533/screenshots/create-purchase-contracts-1280.png",
+          "../../UIQA-20261218/round-533/screenshots/bottom-purchase-contracts-1280.png",
+          "../../UIQA-20261218/round-533/screenshots/create-purchase-contracts-390.png",
+          "../../UIQA-20261218/round-533/screenshots/bottom-purchase-contracts-390.png",
+          "../../UIQA-20261218/round-533/screenshots/product-image-1440.png"
         ],
-        "reason": "2026-12-18 UIQA531。已给 UIQA530-P-01 保存三幅 PNG，原商品图可打开。关联单据只显示产品信息，详情和可用表单无原图或可下载附件，未用打印件替代。"
+        "reason": "UIQA533 2026-12-18。来源商品有 3 张图片，原图 640×480。该单据只展示商品信息，没有单据附件、原图或文件下载控件。结合当前单据类型及界面判定，打印、导出和商品原图不抵作该页通过。"
       },
       {
         "id": "F01",
@@ -8256,7 +8350,7 @@
         "id": "E06",
         "action": "点击缩略图、“查看原图”或附件下载",
         "expected": "实际打开/下载的是预期文件；没有404、空白页或只打开登录页；只读文件打开与上传权限分开",
-        "result": "未测",
+        "result": "不适用",
         "evidence": [
           "../../UIQA-20261217/round-525/逐项执行台账.md",
           "../../UIQA-20261217/round-525/screenshots/sales-quotations-list-1440.png",
@@ -8385,9 +8479,23 @@
           "../../UIQA-20261218/round-531/screenshots/masterdata-products-list-390.png",
           "../../UIQA-20261218/round-531/screenshots/masterdata-products-document-390.png",
           "../../UIQA-20261218/round-531/screenshots/masterdata-products-large-390.png",
-          "../../UIQA-20261218/round-531/screenshots/masterdata-products-bottom-390.png"
+          "../../UIQA-20261218/round-531/screenshots/masterdata-products-bottom-390.png",
+          "../../UIQA-20261218/round-533/逐项执行台账.md",
+          "../../UIQA-20261218/round-533/screenshots/附件-sales-quotations-a-1440.png",
+          "../../UIQA-20261218/round-533/screenshots/附件-sales-quotations-b-1440.png",
+          "../../UIQA-20261218/round-533/screenshots/附件-sales-quotations-a-1280.png",
+          "../../UIQA-20261218/round-533/screenshots/附件-sales-quotations-b-1280.png",
+          "../../UIQA-20261218/round-533/screenshots/附件-sales-quotations-a-390.png",
+          "../../UIQA-20261218/round-533/screenshots/附件-sales-quotations-b-390.png",
+          "../../UIQA-20261218/round-533/screenshots/create-sales-quotations-1440.png",
+          "../../UIQA-20261218/round-533/screenshots/bottom-sales-quotations-1440.png",
+          "../../UIQA-20261218/round-533/screenshots/create-sales-quotations-1280.png",
+          "../../UIQA-20261218/round-533/screenshots/bottom-sales-quotations-1280.png",
+          "../../UIQA-20261218/round-533/screenshots/create-sales-quotations-390.png",
+          "../../UIQA-20261218/round-533/screenshots/bottom-sales-quotations-390.png",
+          "../../UIQA-20261218/round-533/screenshots/product-image-1440.png"
         ],
-        "reason": "2026-12-18 UIQA531。已给 UIQA530-P-01 保存三幅 PNG，原商品图可打开。关联单据只显示产品信息，详情和可用表单无原图或可下载附件，未用打印件替代。"
+        "reason": "UIQA533 2026-12-18。来源商品有 3 张图片，原图 640×480。该单据只展示商品信息，没有单据附件、原图或文件下载控件。结合当前单据类型及界面判定，打印、导出和商品原图不抵作该页通过。"
       },
       {
         "id": "F01",
@@ -8520,7 +8628,7 @@
         "id": "F04",
         "action": "查看异常数据展示",
         "expected": "超额/负值等异常得到一致解释；不在一处显示负数、另一处截成0。不得为了测试再次制造异常账务",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "../../UIQA-20261217/round-525/逐项执行台账.md",
           "../../UIQA-20261217/round-525/screenshots/sales-quotations-list-1440.png",
@@ -8606,9 +8714,49 @@
           "../../UIQA-20261218/round-531/screenshots/sales-quotations-bottom-1280.png",
           "../../UIQA-20261218/round-531/screenshots/sales-quotations-list-390.png",
           "../../UIQA-20261218/round-531/screenshots/sales-quotations-document-390.png",
-          "../../UIQA-20261218/round-531/screenshots/sales-quotations-bottom-390.png"
+          "../../UIQA-20261218/round-531/screenshots/sales-quotations-bottom-390.png",
+          "../../UIQA-20261218/round-533/统一缺陷清单.md",
+          "../../UIQA-20261218/round-533/screenshots/微额报价-a-1440.png",
+          "../../UIQA-20261218/round-533/screenshots/微额报价-b-1440.png",
+          "../../UIQA-20261218/round-533/screenshots/微额报价-a-1280.png",
+          "../../UIQA-20261218/round-533/screenshots/微额报价-b-1280.png",
+          "../../UIQA-20261218/round-533/screenshots/微额报价-a-390.png",
+          "../../UIQA-20261218/round-533/screenshots/微额报价-b-390.png",
+          "../../UIQA-20261218/round-533/screenshots/micro-1440.png",
+          "../../UIQA-20261218/round-533/screenshots/micro-saved-1440.png",
+          "../../UIQA-20261218/round-533/复验/复验报告.md",
+          "../../UIQA-20261218/round-533/复验/screenshots/inquiries-1280.png",
+          "../../UIQA-20261218/round-533/复验/screenshots/inquiries-1440.png",
+          "../../UIQA-20261218/round-533/复验/screenshots/inquiries-390.png",
+          "../../UIQA-20261218/round-533/复验/screenshots/quote-compare-a-1280.png",
+          "../../UIQA-20261218/round-533/复验/screenshots/quote-compare-a-1440.png",
+          "../../UIQA-20261218/round-533/复验/screenshots/quote-compare-a-390.png",
+          "../../UIQA-20261218/round-533/复验/screenshots/quote-compare-b-1280.png",
+          "../../UIQA-20261218/round-533/复验/screenshots/quote-compare-b-1440.png",
+          "../../UIQA-20261218/round-533/复验/screenshots/quote-compare-b-390.png",
+          "../../UIQA-20261218/round-533/复验/screenshots/quote-save-a-1440.png",
+          "../../UIQA-20261218/round-533/复验/screenshots/quote-save-b-1440.png",
+          "../../UIQA-20261218/round-533/复验/screenshots/saved-1440.png",
+          "../../UIQA-20261218/round-533/复验/screenshots/saved-compare-a-1440.png",
+          "../../UIQA-20261218/round-533/复验/screenshots/saved-compare-b-1440.png",
+          "../../UIQA-20261218/round-533/复验/screenshots/supplier-code-1280.png",
+          "../../UIQA-20261218/round-533/复验/screenshots/supplier-code-1440.png",
+          "../../UIQA-20261218/round-533/复验/screenshots/supplier-code-390.png",
+          "../../UIQA-20261218/round-533/复验/screenshots/supplier-next-1280.png",
+          "../../UIQA-20261218/round-533/复验/screenshots/supplier-next-1440.png",
+          "../../UIQA-20261218/round-533/复验/screenshots/supplier-next-390.png",
+          "../../UIQA-20261218/round-533/复验/screenshots/supplier-reset-1280.png",
+          "../../UIQA-20261218/round-533/复验/screenshots/supplier-reset-1440.png",
+          "../../UIQA-20261218/round-533/复验/screenshots/supplier-reset-390.png"
         ],
-        "reason": "2026-12-18 UIQA531。草稿以 3 × USD 0.01 得 USD 0.03，属于合法小额，未替代异常价格测试。"
+        "reason": "2026-12-18 UIQA533 三档复验。PI-BTHC6A 的最低价、供应商比较、采购参考与 QT-XCGPKR 的引用均保留 USD 0.0001，新增 USD 0.7812 也正确。",
+        "defect_id": "Q1207-135",
+        "defect_retest": {
+          "date": "2026-12-18",
+          "bundle": "index-D0JK2XGH.js",
+          "result": "通过",
+          "evidence": "../../UIQA-20261218/round-533/复验/复验报告.md"
+        }
       },
       {
         "id": "F05",
@@ -10803,9 +10951,53 @@
           "../../UIQA-20261214/workflow-500/screenshots/purchase-inquiries-create-1280.png",
           "../../UIQA-20261214/workflow-500/screenshots/purchase-inquiries-create-390.png",
           "../../UIQA-20261214/workflow-500/screenshots/purchase-inquiries-form-bottom-1440.png",
-          "../../UIQA-20261214/workflow-500/screenshots/purchase-inquiries-form-bottom-1280.png"
+          "../../UIQA-20261214/workflow-500/screenshots/purchase-inquiries-form-bottom-1280.png",
+          "../../UIQA-20261218/round-533/统一缺陷清单.md",
+          "../../UIQA-20261218/round-533/screenshots/moq-form-1440.png",
+          "../../UIQA-20261218/round-533/screenshots/moq-saved-1440.png",
+          "../../UIQA-20261218/round-533/screenshots/sup-code-a-1440.png",
+          "../../UIQA-20261218/round-533/screenshots/sup-code-b-1440.png",
+          "../../UIQA-20261218/round-533/screenshots/sup-id-1440.png",
+          "../../UIQA-20261218/round-533/screenshots/moq-save-1440.png",
+          "../../UIQA-20261218/round-533/screenshots/起订量-a-1440.png",
+          "../../UIQA-20261218/round-533/screenshots/起订量-b-1440.png",
+          "../../UIQA-20261218/round-533/screenshots/起订量-a-1280.png",
+          "../../UIQA-20261218/round-533/screenshots/起订量-b-1280.png",
+          "../../UIQA-20261218/round-533/screenshots/起订量-a-390.png",
+          "../../UIQA-20261218/round-533/screenshots/起订量-b-390.png",
+          "../../UIQA-20261218/round-533/复验/复验报告.md",
+          "../../UIQA-20261218/round-533/复验/screenshots/inquiries-1280.png",
+          "../../UIQA-20261218/round-533/复验/screenshots/inquiries-1440.png",
+          "../../UIQA-20261218/round-533/复验/screenshots/inquiries-390.png",
+          "../../UIQA-20261218/round-533/复验/screenshots/quote-compare-a-1280.png",
+          "../../UIQA-20261218/round-533/复验/screenshots/quote-compare-a-1440.png",
+          "../../UIQA-20261218/round-533/复验/screenshots/quote-compare-a-390.png",
+          "../../UIQA-20261218/round-533/复验/screenshots/quote-compare-b-1280.png",
+          "../../UIQA-20261218/round-533/复验/screenshots/quote-compare-b-1440.png",
+          "../../UIQA-20261218/round-533/复验/screenshots/quote-compare-b-390.png",
+          "../../UIQA-20261218/round-533/复验/screenshots/quote-save-a-1440.png",
+          "../../UIQA-20261218/round-533/复验/screenshots/quote-save-b-1440.png",
+          "../../UIQA-20261218/round-533/复验/screenshots/saved-1440.png",
+          "../../UIQA-20261218/round-533/复验/screenshots/saved-compare-a-1440.png",
+          "../../UIQA-20261218/round-533/复验/screenshots/saved-compare-b-1440.png",
+          "../../UIQA-20261218/round-533/复验/screenshots/supplier-code-1280.png",
+          "../../UIQA-20261218/round-533/复验/screenshots/supplier-code-1440.png",
+          "../../UIQA-20261218/round-533/复验/screenshots/supplier-code-390.png",
+          "../../UIQA-20261218/round-533/复验/screenshots/supplier-next-1280.png",
+          "../../UIQA-20261218/round-533/复验/screenshots/supplier-next-1440.png",
+          "../../UIQA-20261218/round-533/复验/screenshots/supplier-next-390.png",
+          "../../UIQA-20261218/round-533/复验/screenshots/supplier-reset-1280.png",
+          "../../UIQA-20261218/round-533/复验/screenshots/supplier-reset-1440.png",
+          "../../UIQA-20261218/round-533/复验/screenshots/supplier-reset-390.png"
         ],
-        "reason": "2026-12-14 交互及业务续验。三档从新增询价按业务编号搜索并选择 UIQA-ACC-01 和 QA261112-P01。实际核对第二个商品自动回填编号、名称、规格 180×70cm / 含中文与符号、型号 QA-M01 及单位 pcs。无需填写内部标识。"
+        "reason": "2026-12-18 UIQA533 三档复验。按 UIQA530-S-01 搜索，供应商名称回填正确，切换 02 再清空无残留。用 01 保存一笔 0.7812 报价，两页刷新回查一致。",
+        "defect_id": "Q1207-134",
+        "defect_retest": {
+          "date": "2026-12-18",
+          "bundle": "index-D0JK2XGH.js",
+          "result": "通过",
+          "evidence": "../../UIQA-20261218/round-533/复验/复验报告.md"
+        }
       },
       {
         "id": "D03",
@@ -11252,7 +11444,7 @@
         "id": "F04",
         "action": "查看异常数据展示",
         "expected": "超额/负值等异常得到一致解释；不在一处显示负数、另一处截成0。不得为了测试再次制造异常账务",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "../../UIQA-20261217/round-525/逐项执行台账.md",
           "../../UIQA-20261217/round-525/screenshots/purchase-inquiries-list-1440.png",
@@ -11306,9 +11498,49 @@
           "../../UIQA-20261218/round-531/screenshots/purchase-inquiries-bottom-390.png",
           "../../UIQA-20261218/round-531/screenshots/purchase-contracts-reviewer-1440.png",
           "../../UIQA-20261218/round-531/screenshots/purchase-contracts-reviewer-1280.png",
-          "../../UIQA-20261218/round-531/screenshots/purchase-contracts-reviewer-390.png"
+          "../../UIQA-20261218/round-531/screenshots/purchase-contracts-reviewer-390.png",
+          "../../UIQA-20261218/round-533/统一缺陷清单.md",
+          "../../UIQA-20261218/round-533/screenshots/micro-1440.png",
+          "../../UIQA-20261218/round-533/screenshots/micro-saved-1440.png",
+          "../../UIQA-20261218/round-533/screenshots/微额报价-a-1440.png",
+          "../../UIQA-20261218/round-533/screenshots/微额报价-b-1440.png",
+          "../../UIQA-20261218/round-533/screenshots/微额报价-a-1280.png",
+          "../../UIQA-20261218/round-533/screenshots/微额报价-b-1280.png",
+          "../../UIQA-20261218/round-533/screenshots/微额报价-a-390.png",
+          "../../UIQA-20261218/round-533/screenshots/微额报价-b-390.png",
+          "../../UIQA-20261218/round-533/复验/复验报告.md",
+          "../../UIQA-20261218/round-533/复验/screenshots/inquiries-1280.png",
+          "../../UIQA-20261218/round-533/复验/screenshots/inquiries-1440.png",
+          "../../UIQA-20261218/round-533/复验/screenshots/inquiries-390.png",
+          "../../UIQA-20261218/round-533/复验/screenshots/quote-compare-a-1280.png",
+          "../../UIQA-20261218/round-533/复验/screenshots/quote-compare-a-1440.png",
+          "../../UIQA-20261218/round-533/复验/screenshots/quote-compare-a-390.png",
+          "../../UIQA-20261218/round-533/复验/screenshots/quote-compare-b-1280.png",
+          "../../UIQA-20261218/round-533/复验/screenshots/quote-compare-b-1440.png",
+          "../../UIQA-20261218/round-533/复验/screenshots/quote-compare-b-390.png",
+          "../../UIQA-20261218/round-533/复验/screenshots/quote-save-a-1440.png",
+          "../../UIQA-20261218/round-533/复验/screenshots/quote-save-b-1440.png",
+          "../../UIQA-20261218/round-533/复验/screenshots/saved-1440.png",
+          "../../UIQA-20261218/round-533/复验/screenshots/saved-compare-a-1440.png",
+          "../../UIQA-20261218/round-533/复验/screenshots/saved-compare-b-1440.png",
+          "../../UIQA-20261218/round-533/复验/screenshots/supplier-code-1280.png",
+          "../../UIQA-20261218/round-533/复验/screenshots/supplier-code-1440.png",
+          "../../UIQA-20261218/round-533/复验/screenshots/supplier-code-390.png",
+          "../../UIQA-20261218/round-533/复验/screenshots/supplier-next-1280.png",
+          "../../UIQA-20261218/round-533/复验/screenshots/supplier-next-1440.png",
+          "../../UIQA-20261218/round-533/复验/screenshots/supplier-next-390.png",
+          "../../UIQA-20261218/round-533/复验/screenshots/supplier-reset-1280.png",
+          "../../UIQA-20261218/round-533/复验/screenshots/supplier-reset-1440.png",
+          "../../UIQA-20261218/round-533/复验/screenshots/supplier-reset-390.png"
         ],
-        "reason": "2026-12-18 UIQA531。未找到可对照的已有异常数值。不制造负库存、超额或异常账务。"
+        "reason": "2026-12-18 UIQA533 三档复验。PI-BTHC6A 的最低价、供应商比较、采购参考与 QT-XCGPKR 的引用均保留 USD 0.0001，新增 USD 0.7812 也正确。",
+        "defect_id": "Q1207-135",
+        "defect_retest": {
+          "date": "2026-12-18",
+          "bundle": "index-D0JK2XGH.js",
+          "result": "通过",
+          "evidence": "../../UIQA-20261218/round-533/复验/复验报告.md"
+        }
       },
       {
         "id": "F05",
@@ -12453,9 +12685,24 @@
           "../../UIQA-20261218/round-531/screenshots/purchase-invoice-notices-end-390.png",
           "../../UIQA-20261218/round-531/screenshots/purchase-contracts-reviewer-1440.png",
           "../../UIQA-20261218/round-531/screenshots/purchase-contracts-reviewer-1280.png",
-          "../../UIQA-20261218/round-531/screenshots/purchase-contracts-reviewer-390.png"
+          "../../UIQA-20261218/round-531/screenshots/purchase-contracts-reviewer-390.png",
+          "../../UIQA-20261218/round-533/逐项执行台账.md",
+          "../../UIQA-20261218/round-533/screenshots/invoice-form-1440.png",
+          "../../UIQA-20261218/round-533/screenshots/invoice-saved-1440.png",
+          "../../UIQA-20261218/round-533/screenshots/开票与采购-a-1440.png",
+          "../../UIQA-20261218/round-533/screenshots/开票与采购-b-1440.png",
+          "../../UIQA-20261218/round-533/screenshots/开票与采购-end-a-1440.png",
+          "../../UIQA-20261218/round-533/screenshots/开票与采购-end-b-1440.png",
+          "../../UIQA-20261218/round-533/screenshots/开票与采购-a-1280.png",
+          "../../UIQA-20261218/round-533/screenshots/开票与采购-b-1280.png",
+          "../../UIQA-20261218/round-533/screenshots/开票与采购-end-a-1280.png",
+          "../../UIQA-20261218/round-533/screenshots/开票与采购-end-b-1280.png",
+          "../../UIQA-20261218/round-533/screenshots/开票与采购-a-390.png",
+          "../../UIQA-20261218/round-533/screenshots/开票与采购-b-390.png",
+          "../../UIQA-20261218/round-533/screenshots/开票与采购-end-a-390.png",
+          "../../UIQA-20261218/round-533/screenshots/开票与采购-end-b-390.png"
         ],
-        "reason": "2026-12-18 UIQA531。未找到可对照的已有异常数值。不制造负库存、超额或异常账务。"
+        "reason": "UIQA533 2026-12-18。12+18=30，2+3=5。该页收票没有实收金额字段，缺历史超收票数据，未发送或登记虚假税票。"
       },
       {
         "id": "F05",

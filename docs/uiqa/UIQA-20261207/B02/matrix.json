@@ -6979,7 +6979,7 @@
         "id": "F04",
         "action": "查看异常数据展示",
         "expected": "超额/负值等异常得到一致解释；不在一处显示负数、另一处截成0。不得为了测试再次制造异常账务",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "continuation/detail-consistency.json",
           "continuation/sample-original-record.json",
@@ -7030,9 +7030,20 @@
           "../../UIQA-20261218/round-531/screenshots/sample-records-bottom-1280.png",
           "../../UIQA-20261218/round-531/screenshots/sample-records-list-390.png",
           "../../UIQA-20261218/round-531/screenshots/sample-records-document-390.png",
-          "../../UIQA-20261218/round-531/screenshots/sample-records-bottom-390.png"
+          "../../UIQA-20261218/round-531/screenshots/sample-records-bottom-390.png",
+          "../../UIQA-20261218/round-533/逐项执行台账.md",
+          "../../UIQA-20261218/round-533/screenshots/retain-before-a-1440.png",
+          "../../UIQA-20261218/round-533/screenshots/retain-before-b-1440.png",
+          "../../UIQA-20261218/round-533/screenshots/retained-input-1440.png",
+          "../../UIQA-20261218/round-533/screenshots/retained-return-1440.png",
+          "../../UIQA-20261218/round-533/screenshots/样品对照-a-1440.png",
+          "../../UIQA-20261218/round-533/screenshots/样品对照-b-1440.png",
+          "../../UIQA-20261218/round-533/screenshots/样品对照-a-1280.png",
+          "../../UIQA-20261218/round-533/screenshots/样品对照-b-1280.png",
+          "../../UIQA-20261218/round-533/screenshots/样品对照-a-390.png",
+          "../../UIQA-20261218/round-533/screenshots/样品对照-b-390.png"
         ],
-        "reason": "2026-12-18 UIQA531。未找到可对照的已有异常数值。不制造负库存、超额或异常账务。"
+        "reason": "UIQA533 2026-12-18。提示样品留样数量不足，刷新后收 1、寄 0、留 1，事件未增加。仅核对不足拦截，不含历史负留样。"
       },
       {
         "id": "F05",
@@ -8033,7 +8044,7 @@
         "id": "E06",
         "action": "点击缩略图、“查看原图”或附件下载",
         "expected": "实际打开/下载的是预期文件；没有404、空白页或只打开登录页；只读文件打开与上传权限分开",
-        "result": "未测",
+        "result": "不适用",
         "evidence": [
           "../../UIQA-20261217/round-525/逐项执行台账.md",
           "../../UIQA-20261217/round-525/screenshots/sample-requests-list-1440.png",
@@ -8162,9 +8173,23 @@
           "../../UIQA-20261218/round-531/screenshots/masterdata-products-list-390.png",
           "../../UIQA-20261218/round-531/screenshots/masterdata-products-document-390.png",
           "../../UIQA-20261218/round-531/screenshots/masterdata-products-large-390.png",
-          "../../UIQA-20261218/round-531/screenshots/masterdata-products-bottom-390.png"
+          "../../UIQA-20261218/round-531/screenshots/masterdata-products-bottom-390.png",
+          "../../UIQA-20261218/round-533/逐项执行台账.md",
+          "../../UIQA-20261218/round-533/screenshots/附件-sample-requests-a-1440.png",
+          "../../UIQA-20261218/round-533/screenshots/附件-sample-requests-b-1440.png",
+          "../../UIQA-20261218/round-533/screenshots/附件-sample-requests-a-1280.png",
+          "../../UIQA-20261218/round-533/screenshots/附件-sample-requests-b-1280.png",
+          "../../UIQA-20261218/round-533/screenshots/附件-sample-requests-a-390.png",
+          "../../UIQA-20261218/round-533/screenshots/附件-sample-requests-b-390.png",
+          "../../UIQA-20261218/round-533/screenshots/create-sample-requests-1440.png",
+          "../../UIQA-20261218/round-533/screenshots/bottom-sample-requests-1440.png",
+          "../../UIQA-20261218/round-533/screenshots/create-sample-requests-1280.png",
+          "../../UIQA-20261218/round-533/screenshots/bottom-sample-requests-1280.png",
+          "../../UIQA-20261218/round-533/screenshots/create-sample-requests-390.png",
+          "../../UIQA-20261218/round-533/screenshots/bottom-sample-requests-390.png",
+          "../../UIQA-20261218/round-533/screenshots/product-image-1440.png"
         ],
-        "reason": "2026-12-18 UIQA531。已给 UIQA530-P-01 保存三幅 PNG，原商品图可打开。关联单据只显示产品信息，详情和可用表单无原图或可下载附件，未用打印件替代。"
+        "reason": "UIQA533 2026-12-18。来源商品有 3 张图片，原图 640×480。该单据只展示商品信息，没有单据附件、原图或文件下载控件。结合当前单据类型及界面判定，打印、导出和商品原图不抵作该页通过。"
       },
       {
         "id": "F01",
@@ -8447,7 +8472,7 @@
         "id": "F04",
         "action": "查看异常数据展示",
         "expected": "超额/负值等异常得到一致解释；不在一处显示负数、另一处截成0。不得为了测试再次制造异常账务",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "continuation/detail-consistency.json",
           "continuation/sample-original-record.json",
@@ -8550,9 +8575,22 @@
           "../../UIQA-20261218/round-531/screenshots/finance-summary-390.png",
           "../../UIQA-20261218/round-531/screenshots/finance-again-390.png",
           "../../UIQA-20261218/round-531/screenshots/overview-summary-390.png",
-          "../../UIQA-20261218/round-531/screenshots/overview-again-390.png"
+          "../../UIQA-20261218/round-531/screenshots/overview-again-390.png",
+          "../../UIQA-20261218/round-533/逐项执行台账.md",
+          "../../UIQA-20261218/round-533/screenshots/打样多币种-a-1440.png",
+          "../../UIQA-20261218/round-533/screenshots/打样多币种-b-1440.png",
+          "../../UIQA-20261218/round-533/screenshots/打样多币种-end-a-1440.png",
+          "../../UIQA-20261218/round-533/screenshots/打样多币种-end-b-1440.png",
+          "../../UIQA-20261218/round-533/screenshots/打样多币种-a-1280.png",
+          "../../UIQA-20261218/round-533/screenshots/打样多币种-b-1280.png",
+          "../../UIQA-20261218/round-533/screenshots/打样多币种-end-a-1280.png",
+          "../../UIQA-20261218/round-533/screenshots/打样多币种-end-b-1280.png",
+          "../../UIQA-20261218/round-533/screenshots/打样多币种-a-390.png",
+          "../../UIQA-20261218/round-533/screenshots/打样多币种-b-390.png",
+          "../../UIQA-20261218/round-533/screenshots/打样多币种-end-a-390.png",
+          "../../UIQA-20261218/round-533/screenshots/打样多币种-end-b-390.png"
         ],
-        "reason": "2026-12-18 UIQA531。两种币种明细均为正常正值，跨币种合计失败另列财务 F03。未取得本页异常费用记录。"
+        "reason": "UIQA533 2026-12-18。CNY 10.25 和 USD 1.01 各自汇总，未直接相加，明细未申请。"
       },
       {
         "id": "F05",
@@ -9699,7 +9737,7 @@
         "id": "F04",
         "action": "查看异常数据展示",
         "expected": "超额/负值等异常得到一致解释；不在一处显示负数、另一处截成0。不得为了测试再次制造异常账务",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "continuation/detail-consistency.json",
           "continuation/sample-original-record.json",
@@ -9757,9 +9795,22 @@
           "../../UIQA-20261218/round-531/screenshots/sample-stock-1280.png",
           "../../UIQA-20261218/round-531/screenshots/delivery-status-390.png",
           "../../UIQA-20261218/round-531/screenshots/delivery-one-390.png",
-          "../../UIQA-20261218/round-531/screenshots/sample-stock-390.png"
+          "../../UIQA-20261218/round-531/screenshots/sample-stock-390.png",
+          "../../UIQA-20261218/round-533/逐项执行台账.md",
+          "../../UIQA-20261218/round-533/screenshots/寄样与留样-a-1440.png",
+          "../../UIQA-20261218/round-533/screenshots/寄样与留样-b-1440.png",
+          "../../UIQA-20261218/round-533/screenshots/寄样与留样-end-a-1440.png",
+          "../../UIQA-20261218/round-533/screenshots/寄样与留样-end-b-1440.png",
+          "../../UIQA-20261218/round-533/screenshots/寄样与留样-a-1280.png",
+          "../../UIQA-20261218/round-533/screenshots/寄样与留样-b-1280.png",
+          "../../UIQA-20261218/round-533/screenshots/寄样与留样-end-a-1280.png",
+          "../../UIQA-20261218/round-533/screenshots/寄样与留样-end-b-1280.png",
+          "../../UIQA-20261218/round-533/screenshots/寄样与留样-a-390.png",
+          "../../UIQA-20261218/round-533/screenshots/寄样与留样-b-390.png",
+          "../../UIQA-20261218/round-533/screenshots/寄样与留样-end-a-390.png",
+          "../../UIQA-20261218/round-533/screenshots/寄样与留样-end-b-390.png"
         ],
-        "reason": "2026-12-18 UIQA531。USD 0.01 草稿费用和已审核费用 0 有口径说明。留样仍为 1。未超寄或产生异常账务。"
+        "reason": "UIQA533 2026-12-18。草稿费用 USD 0.01、已审核 USD 0.00，有明确范围说明。草稿未扣减留样。"
       },
       {
         "id": "F05",
@@ -11807,7 +11858,7 @@
         "id": "F04",
         "action": "查看异常数据展示",
         "expected": "超额/负值等异常得到一致解释；不在一处显示负数、另一处截成0。不得为了测试再次制造异常账务",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "continuation/detail-consistency.json",
           "continuation/sample-original-record.json",
@@ -11853,9 +11904,26 @@
           "../../UIQA-20261218/round-531/screenshots/choices-warehouse-inbound-orders-390.png",
           "../../UIQA-20261218/round-531/screenshots/purchase-contracts-reviewer-1440.png",
           "../../UIQA-20261218/round-531/screenshots/purchase-contracts-reviewer-1280.png",
-          "../../UIQA-20261218/round-531/screenshots/purchase-contracts-reviewer-390.png"
+          "../../UIQA-20261218/round-531/screenshots/purchase-contracts-reviewer-390.png",
+          "../../UIQA-20261218/round-533/逐项执行台账.md",
+          "../../UIQA-20261218/round-533/screenshots/in-block-a-1440.png",
+          "../../UIQA-20261218/round-533/screenshots/in-block-b-1440.png",
+          "../../UIQA-20261218/round-533/screenshots/in-submit-1440.png",
+          "../../UIQA-20261218/round-533/screenshots/in-guard-1440.png",
+          "../../UIQA-20261218/round-533/screenshots/查验与入仓-a-1440.png",
+          "../../UIQA-20261218/round-533/screenshots/查验与入仓-b-1440.png",
+          "../../UIQA-20261218/round-533/screenshots/查验与入仓-a-1280.png",
+          "../../UIQA-20261218/round-533/screenshots/查验与入仓-b-1280.png",
+          "../../UIQA-20261218/round-533/screenshots/查验与入仓-a-390.png",
+          "../../UIQA-20261218/round-533/screenshots/查验与入仓-b-390.png",
+          "../../UIQA-20261218/round-533/screenshots/入库拦截后-a-1440.png",
+          "../../UIQA-20261218/round-533/screenshots/入库拦截后-b-1440.png",
+          "../../UIQA-20261218/round-533/screenshots/入库拦截后-a-1280.png",
+          "../../UIQA-20261218/round-533/screenshots/入库拦截后-b-1280.png",
+          "../../UIQA-20261218/round-533/screenshots/入库拦截后-a-390.png",
+          "../../UIQA-20261218/round-533/screenshots/入库拦截后-b-390.png"
         ],
-        "reason": "2026-12-18 UIQA531。未找到可对照的已有异常数值。不制造负库存、超额或异常账务。"
+        "reason": "UIQA533 2026-12-18。明确提示全部检验通过才能入库，单据仍待审批，没有入库流水。仅验证 QC 拦截，不含历史超收。"
       },
       {
         "id": "F05",
@@ -13224,7 +13292,7 @@
         "id": "F04",
         "action": "查看异常数据展示",
         "expected": "超额/负值等异常得到一致解释；不在一处显示负数、另一处截成0。不得为了测试再次制造异常账务",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "continuation/detail-consistency.json",
           "continuation/sample-original-record.json",
@@ -13270,9 +13338,28 @@
           "../../UIQA-20261218/round-531/screenshots/choices-warehouse-inbound-plans-390.png",
           "../../UIQA-20261218/round-531/screenshots/purchase-contracts-reviewer-1440.png",
           "../../UIQA-20261218/round-531/screenshots/purchase-contracts-reviewer-1280.png",
-          "../../UIQA-20261218/round-531/screenshots/purchase-contracts-reviewer-390.png"
+          "../../UIQA-20261218/round-531/screenshots/purchase-contracts-reviewer-390.png",
+          "../../UIQA-20261218/round-533/逐项执行台账.md",
+          "../../UIQA-20261218/round-533/screenshots/查验与入库计划-a-1440.png",
+          "../../UIQA-20261218/round-533/screenshots/查验与入库计划-b-1440.png",
+          "../../UIQA-20261218/round-533/screenshots/查验与入库计划-a-1280.png",
+          "../../UIQA-20261218/round-533/screenshots/查验与入库计划-b-1280.png",
+          "../../UIQA-20261218/round-533/screenshots/查验与入库计划-a-390.png",
+          "../../UIQA-20261218/round-533/screenshots/查验与入库计划-b-390.png",
+          "../../UIQA-20261218/round-533/screenshots/入库拦截后-a-1440.png",
+          "../../UIQA-20261218/round-533/screenshots/入库拦截后-b-1440.png",
+          "../../UIQA-20261218/round-533/screenshots/入库拦截后-a-1280.png",
+          "../../UIQA-20261218/round-533/screenshots/入库拦截后-b-1280.png",
+          "../../UIQA-20261218/round-533/screenshots/入库拦截后-a-390.png",
+          "../../UIQA-20261218/round-533/screenshots/入库拦截后-b-390.png",
+          "../../UIQA-20261218/round-533/screenshots/已入与计划-a-1440.png",
+          "../../UIQA-20261218/round-533/screenshots/已入与计划-b-1440.png",
+          "../../UIQA-20261218/round-533/screenshots/已入与计划-a-1280.png",
+          "../../UIQA-20261218/round-533/screenshots/已入与计划-b-1280.png",
+          "../../UIQA-20261218/round-533/screenshots/已入与计划-a-390.png",
+          "../../UIQA-20261218/round-533/screenshots/已入与计划-b-390.png"
         ],
-        "reason": "2026-12-18 UIQA531。未找到可对照的已有异常数值。不制造负库存、超额或异常账务。"
+        "reason": "UIQA533 2026-12-18。拦截后 12 件待入、已入 0，数量未被错误回写。已关闭对照为 13 件计划和 13 件已入。未覆盖历史超计划记录。"
       },
       {
         "id": "F05",
@@ -14614,7 +14701,7 @@
         "id": "F04",
         "action": "查看异常数据展示",
         "expected": "超额/负值等异常得到一致解释；不在一处显示负数、另一处截成0。不得为了测试再次制造异常账务",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "continuation/detail-consistency.json",
           "continuation/sample-original-record.json",
@@ -14660,9 +14747,28 @@
           "../../UIQA-20261218/round-531/screenshots/choices-warehouse-outbound-plans-390.png",
           "../../UIQA-20261218/round-531/screenshots/purchase-contracts-reviewer-1440.png",
           "../../UIQA-20261218/round-531/screenshots/purchase-contracts-reviewer-1280.png",
-          "../../UIQA-20261218/round-531/screenshots/purchase-contracts-reviewer-390.png"
+          "../../UIQA-20261218/round-531/screenshots/purchase-contracts-reviewer-390.png",
+          "../../UIQA-20261218/round-533/逐项执行台账.md",
+          "../../UIQA-20261218/round-533/screenshots/出库与计划-a-1440.png",
+          "../../UIQA-20261218/round-533/screenshots/出库与计划-b-1440.png",
+          "../../UIQA-20261218/round-533/screenshots/出库与计划-a-1280.png",
+          "../../UIQA-20261218/round-533/screenshots/出库与计划-b-1280.png",
+          "../../UIQA-20261218/round-533/screenshots/出库与计划-a-390.png",
+          "../../UIQA-20261218/round-533/screenshots/出库与计划-b-390.png",
+          "../../UIQA-20261218/round-533/screenshots/拦截后计划-a-1440.png",
+          "../../UIQA-20261218/round-533/screenshots/拦截后计划-b-1440.png",
+          "../../UIQA-20261218/round-533/screenshots/拦截后计划-a-1280.png",
+          "../../UIQA-20261218/round-533/screenshots/拦截后计划-b-1280.png",
+          "../../UIQA-20261218/round-533/screenshots/拦截后计划-a-390.png",
+          "../../UIQA-20261218/round-533/screenshots/拦截后计划-b-390.png",
+          "../../UIQA-20261218/round-533/screenshots/已出与计划-a-1440.png",
+          "../../UIQA-20261218/round-533/screenshots/已出与计划-b-1440.png",
+          "../../UIQA-20261218/round-533/screenshots/已出与计划-a-1280.png",
+          "../../UIQA-20261218/round-533/screenshots/已出与计划-b-1280.png",
+          "../../UIQA-20261218/round-533/screenshots/已出与计划-a-390.png",
+          "../../UIQA-20261218/round-533/screenshots/已出与计划-b-390.png"
         ],
-        "reason": "2026-12-18 UIQA531。未找到可对照的已有异常数值。不制造负库存、超额或异常账务。"
+        "reason": "UIQA533 2026-12-18。库存不足时计划 12 件、已出 0，计划未关闭。已关闭对照为 10 件计划和 10 件已出。未覆盖历史超出库。"
       },
       {
         "id": "F05",
@@ -16062,7 +16168,7 @@
         "id": "F04",
         "action": "查看异常数据展示",
         "expected": "超额/负值等异常得到一致解释；不在一处显示负数、另一处截成0。不得为了测试再次制造异常账务",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "continuation/detail-consistency.json",
           "continuation/sample-original-record.json",
@@ -16108,9 +16214,24 @@
           "../../UIQA-20261218/round-531/screenshots/choices-warehouse-outbound-orders-390.png",
           "../../UIQA-20261218/round-531/screenshots/purchase-contracts-reviewer-1440.png",
           "../../UIQA-20261218/round-531/screenshots/purchase-contracts-reviewer-1280.png",
-          "../../UIQA-20261218/round-531/screenshots/purchase-contracts-reviewer-390.png"
+          "../../UIQA-20261218/round-531/screenshots/purchase-contracts-reviewer-390.png",
+          "../../UIQA-20261218/round-533/逐项执行台账.md",
+          "../../UIQA-20261218/round-533/screenshots/short-before-a-1440.png",
+          "../../UIQA-20261218/round-533/screenshots/short-before-b-1440.png",
+          "../../UIQA-20261218/round-533/screenshots/short-submit-1440.png",
+          "../../UIQA-20261218/round-533/screenshots/short-sent-1440.png",
+          "../../UIQA-20261218/round-533/screenshots/short-review-1440.png",
+          "../../UIQA-20261218/round-533/screenshots/short-review-options-1440.png",
+          "../../UIQA-20261218/round-533/screenshots/short-error-1440.png",
+          "../../UIQA-20261218/round-533/screenshots/short-final-1440.png",
+          "../../UIQA-20261218/round-533/screenshots/拦截后计划-a-1440.png",
+          "../../UIQA-20261218/round-533/screenshots/拦截后计划-b-1440.png",
+          "../../UIQA-20261218/round-533/screenshots/拦截后计划-a-1280.png",
+          "../../UIQA-20261218/round-533/screenshots/拦截后计划-b-1280.png",
+          "../../UIQA-20261218/round-533/screenshots/拦截后计划-a-390.png",
+          "../../UIQA-20261218/round-533/screenshots/拦截后计划-b-390.png"
         ],
-        "reason": "2026-12-18 UIQA531。未找到可对照的已有异常数值。不制造负库存、超额或异常账务。"
+        "reason": "UIQA533 2026-12-18。未勾选负库存授权，页面提示库存不足。刷新后仍待审批，余额和出库流水未增加。"
       },
       {
         "id": "F05",

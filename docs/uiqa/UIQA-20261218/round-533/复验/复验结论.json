@@ -1,0 +1,257 @@
+[
+  {
+    "page": "合作伙伴",
+    "route": "/masterdata/partners",
+    "id": "F04",
+    "defect_id": "Q1207-136",
+    "result": "通过",
+    "reason": "UIQA533-B01 历史资料可读且无重复停用操作。新发票按其编号搜索无匹配，UIQA530-B-01 可选；已有 UIQA532-FEE-01 能正常查看。",
+    "views": [
+      [
+        1440,
+        900
+      ],
+      [
+        1280,
+        720
+      ],
+      [
+        390,
+        844
+      ]
+    ],
+    "bundle": "index-D0JK2XGH.js",
+    "evidence": [
+      "screenshots/active-partner-1280.png",
+      "screenshots/active-partner-1440.png",
+      "screenshots/active-partner-390.png",
+      "screenshots/historical-invoice-1280.png",
+      "screenshots/historical-invoice-1440.png",
+      "screenshots/historical-invoice-390.png",
+      "screenshots/inactive-filter-1280.png",
+      "screenshots/inactive-filter-1440.png",
+      "screenshots/inactive-filter-390.png",
+      "screenshots/inactive-profile-1280.png",
+      "screenshots/inactive-profile-1440.png",
+      "screenshots/inactive-profile-390.png"
+    ]
+  },
+  {
+    "page": "出口报价",
+    "route": "/sales/quotations",
+    "id": "F04",
+    "defect_id": "Q1207-135",
+    "result": "通过",
+    "reason": "PI-BTHC6A 的最低价、供应商比较、采购参考与 QT-XCGPKR 的引用均保留 USD 0.0001，新增 USD 0.7812 也正确。",
+    "views": [
+      [
+        1440,
+        900
+      ],
+      [
+        1280,
+        720
+      ],
+      [
+        390,
+        844
+      ]
+    ],
+    "bundle": "index-D0JK2XGH.js",
+    "evidence": [
+      "screenshots/inquiries-1280.png",
+      "screenshots/inquiries-1440.png",
+      "screenshots/inquiries-390.png",
+      "screenshots/quote-compare-a-1280.png",
+      "screenshots/quote-compare-a-1440.png",
+      "screenshots/quote-compare-a-390.png",
+      "screenshots/quote-compare-b-1280.png",
+      "screenshots/quote-compare-b-1440.png",
+      "screenshots/quote-compare-b-390.png",
+      "screenshots/quote-save-a-1440.png",
+      "screenshots/quote-save-b-1440.png",
+      "screenshots/saved-1440.png",
+      "screenshots/saved-compare-a-1440.png",
+      "screenshots/saved-compare-b-1440.png",
+      "screenshots/supplier-code-1280.png",
+      "screenshots/supplier-code-1440.png",
+      "screenshots/supplier-code-390.png",
+      "screenshots/supplier-next-1280.png",
+      "screenshots/supplier-next-1440.png",
+      "screenshots/supplier-next-390.png",
+      "screenshots/supplier-reset-1280.png",
+      "screenshots/supplier-reset-1440.png",
+      "screenshots/supplier-reset-390.png"
+    ]
+  },
+  {
+    "page": "采购询价",
+    "route": "/purchase/inquiries",
+    "id": "F04",
+    "defect_id": "Q1207-135",
+    "result": "通过",
+    "reason": "PI-BTHC6A 的最低价、供应商比较、采购参考与 QT-XCGPKR 的引用均保留 USD 0.0001，新增 USD 0.7812 也正确。",
+    "views": [
+      [
+        1440,
+        900
+      ],
+      [
+        1280,
+        720
+      ],
+      [
+        390,
+        844
+      ]
+    ],
+    "bundle": "index-D0JK2XGH.js",
+    "evidence": [
+      "screenshots/inquiries-1280.png",
+      "screenshots/inquiries-1440.png",
+      "screenshots/inquiries-390.png",
+      "screenshots/quote-compare-a-1280.png",
+      "screenshots/quote-compare-a-1440.png",
+      "screenshots/quote-compare-a-390.png",
+      "screenshots/quote-compare-b-1280.png",
+      "screenshots/quote-compare-b-1440.png",
+      "screenshots/quote-compare-b-390.png",
+      "screenshots/quote-save-a-1440.png",
+      "screenshots/quote-save-b-1440.png",
+      "screenshots/saved-1440.png",
+      "screenshots/saved-compare-a-1440.png",
+      "screenshots/saved-compare-b-1440.png",
+      "screenshots/supplier-code-1280.png",
+      "screenshots/supplier-code-1440.png",
+      "screenshots/supplier-code-390.png",
+      "screenshots/supplier-next-1280.png",
+      "screenshots/supplier-next-1440.png",
+      "screenshots/supplier-next-390.png",
+      "screenshots/supplier-reset-1280.png",
+      "screenshots/supplier-reset-1440.png",
+      "screenshots/supplier-reset-390.png"
+    ]
+  },
+  {
+    "page": "核销退税",
+    "route": "/finance/tax",
+    "id": "F04",
+    "defect_id": "Q1207-137",
+    "result": "通过",
+    "reason": "VD-35WPJD 已过 12 月 10 日有效期，核销单列表、使用情况和报关回单催收均为已逾期。首表按已逾期可查，按待提醒无结果。",
+    "views": [
+      [
+        1440,
+        900
+      ],
+      [
+        1280,
+        720
+      ],
+      [
+        390,
+        844
+      ]
+    ],
+    "bundle": "index-D0JK2XGH.js",
+    "evidence": [
+      "screenshots/tax-both-a-1280.png",
+      "screenshots/tax-both-a-1440.png",
+      "screenshots/tax-both-a-390.png",
+      "screenshots/tax-both-b-1280.png",
+      "screenshots/tax-both-b-1440.png",
+      "screenshots/tax-both-b-390.png",
+      "screenshots/tax-due-1280.png",
+      "screenshots/tax-due-1440.png",
+      "screenshots/tax-due-390.png",
+      "screenshots/tax-pending-1280.png",
+      "screenshots/tax-pending-1440.png",
+      "screenshots/tax-pending-390.png"
+    ]
+  },
+  {
+    "page": "采购询价",
+    "route": "/purchase/inquiries",
+    "id": "D02",
+    "defect_id": "Q1207-134",
+    "result": "通过",
+    "reason": "按 UIQA530-S-01 搜索，供应商名称回填正确，切换 02 再清空无残留。用 01 保存一笔 0.7812 报价，两页刷新回查一致。",
+    "views": [
+      [
+        1440,
+        900
+      ],
+      [
+        1280,
+        720
+      ],
+      [
+        390,
+        844
+      ]
+    ],
+    "bundle": "index-D0JK2XGH.js",
+    "evidence": [
+      "screenshots/inquiries-1280.png",
+      "screenshots/inquiries-1440.png",
+      "screenshots/inquiries-390.png",
+      "screenshots/quote-compare-a-1280.png",
+      "screenshots/quote-compare-a-1440.png",
+      "screenshots/quote-compare-a-390.png",
+      "screenshots/quote-compare-b-1280.png",
+      "screenshots/quote-compare-b-1440.png",
+      "screenshots/quote-compare-b-390.png",
+      "screenshots/quote-save-a-1440.png",
+      "screenshots/quote-save-b-1440.png",
+      "screenshots/saved-1440.png",
+      "screenshots/saved-compare-a-1440.png",
+      "screenshots/saved-compare-b-1440.png",
+      "screenshots/supplier-code-1280.png",
+      "screenshots/supplier-code-1440.png",
+      "screenshots/supplier-code-390.png",
+      "screenshots/supplier-next-1280.png",
+      "screenshots/supplier-next-1440.png",
+      "screenshots/supplier-next-390.png",
+      "screenshots/supplier-reset-1280.png",
+      "screenshots/supplier-reset-1440.png",
+      "screenshots/supplier-reset-390.png"
+    ]
+  },
+  {
+    "page": "付费管理",
+    "route": "/finance/fees",
+    "id": "D02",
+    "defect_id": "Q1207-136",
+    "result": "通过",
+    "reason": "UIQA533-B01 历史资料可读且无重复停用操作。新发票按其编号搜索无匹配，UIQA530-B-01 可选；已有 UIQA532-FEE-01 能正常查看。",
+    "views": [
+      [
+        1440,
+        900
+      ],
+      [
+        1280,
+        720
+      ],
+      [
+        390,
+        844
+      ]
+    ],
+    "bundle": "index-D0JK2XGH.js",
+    "evidence": [
+      "screenshots/active-partner-1280.png",
+      "screenshots/active-partner-1440.png",
+      "screenshots/active-partner-390.png",
+      "screenshots/historical-invoice-1280.png",
+      "screenshots/historical-invoice-1440.png",
+      "screenshots/historical-invoice-390.png",
+      "screenshots/inactive-filter-1280.png",
+      "screenshots/inactive-filter-1440.png",
+      "screenshots/inactive-filter-390.png",
+      "screenshots/inactive-profile-1280.png",
+      "screenshots/inactive-profile-1440.png",
+      "screenshots/inactive-profile-390.png"
+    ]
+  }
+]

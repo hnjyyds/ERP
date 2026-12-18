@@ -1,0 +1,518 @@
+[
+  {
+    "0": {
+      "url": "http://127.0.0.1:18530/finance/reimbursements?reimbursements_status=rejected",
+      "view": [
+        1440,
+        900
+      ],
+      "time": "2026-12-18T13:04:27.499Z",
+      "text": "业务模块\n\n报销管理\n69\n报销单列表\n搜索\n状态\n已驳回\n分类\n全部分类\n查询\n新增报销\n报销单号\t申请人\t部门\t分类\t金额\t状态\n\n报销单号\n\t\n申请人\n\t\n部门\n\t\n分类\n\t\n金额\n\t\n状态\n\nUIQA532-RB-02\t系统管理员\t管理部\t差旅\tCNY 5.50\t已驳回\n共 1 条\n1\n50 条/页\n报销单 1 条\nCNY 5.50\n审批与付款\n报销单号\nUIQA532-RB-02\n\n\n当前状态\n已驳回\n\n\n金额\nCNY 5.50\n\n\n审批人\n验收审批员\n审批通过\n驳 回\n银行转账\n确认付款",
+      "links": [
+        [
+          "BUTTON",
+          "69",
+          false
+        ],
+        [
+          "BUTTON",
+          "系统设置",
+          false
+        ],
+        [
+          "BUTTON",
+          "查询",
+          false
+        ],
+        [
+          "BUTTON",
+          "新增报销",
+          false
+        ],
+        [
+          "BUTTON",
+          null,
+          true
+        ],
+        [
+          "A",
+          "1",
+          false
+        ],
+        [
+          "BUTTON",
+          null,
+          true
+        ],
+        [
+          "BUTTON",
+          "审批通过",
+          true
+        ],
+        [
+          "BUTTON",
+          "驳 回",
+          true
+        ],
+        [
+          "BUTTON",
+          "确认付款",
+          true
+        ]
+      ],
+      "files": [],
+      "dialog": [],
+      "rows": [
+        "报销单号 申请人 部门 分类 金额 状态",
+        "报销单号 申请人 部门 分类 金额 状态",
+        "UIQA532-RB-02 系统管理员 管理部 差旅 CNY 5.50 已驳回",
+        "报销单号 UIQA532-RB-02",
+        "当前状态 已驳回",
+        "金额 CNY 5.50",
+        "审批人 验收审批员"
+      ],
+      "shot": "screenshots/rb-check-0-1440.png"
+    },
+    "1": {
+      "url": "http://127.0.0.1:18530/finance/reimbursements",
+      "view": [
+        1440,
+        900
+      ],
+      "time": "2026-12-18T13:04:28.058Z",
+      "text": "业务模块\n\n报销管理\n69\n报销单列表\n搜索\n状态\n全部状态\n分类\n全部分类\n查询\n新增报销\n报销单号\t申请人\t部门\t分类\t金额\t状态\n\n报销单号\n\t\n申请人\n\t\n部门\n\t\n分类\n\t\n金额\n\t\n状态\n\nUIQA532-RB-21\t系统管理员\t管理部\t差旅\tCNY 57.75\t待审批\nUIQA532-RB-20\t系统管理员\t管理部\t差旅\tCNY 55.00\t待审批\nUIQA532-RB-19\t系统管理员\t管理部\t差旅\tCNY 52.25\t待审批\nUIQA532-RB-18\t系统管理员\t管理部\t差旅\tCNY 49.50\t待审批\nUIQA532-RB-17\t系统管理员\t管理部\t差旅\tCNY 46.75\t待审批\nUIQA532-RB-16\t系统管理员\t管理部\t差旅\tCNY 44.00\t待审批\nUIQA532-RB-15\t系统管理员\t管理部\t差旅\tCNY 41.25\t待审批\nUIQA532-RB-14\t系统管理员\t管理部\t差旅\tCNY 38.50\t待审批\nUIQA532-RB-13\t系统管理员\t管理部\t差旅\tCNY 35.75\t待审批\nUIQA532-RB-12\t系统管理员\t管理部\t差旅\tCNY 33.00\t待审批\nUIQA532-RB-11\t系统管理员\t管理部\t差旅\tCNY 30.25\t待审批\nUIQA532-RB-10\t系统管理员\t管理部\t差旅\tCNY 27.50\t待审批\nUIQA532-RB-09\t系统管理员\t管理部\t差旅\tCNY 24.75\t待审批\nUIQA532-RB-08\t系统管理员\t管理部\t差旅\tCNY 22.00\t待审批\nUIQA532-RB-07\t系统管理员\t管理部\t差旅\tCNY 19.25\t待审批\nUIQA532-RB-06\t系统管理员\t管理部\t差旅\tCNY 16.50\t待审批\nUIQA532-RB-05\t系统管理员\t管理部\t差旅\tCNY 13.75\t待审批\nUIQA532-RB-04\t系统管理员\t管理部\t差旅\tCNY 11.00\t待审批\nUIQA532-RB-03\t系统管理员\t管理部\t差旅\tCNY 8.25\t待审批\nUIQA532-RB-02\t系统管理员\t管理部\t差旅\tCNY 5.50\t已驳回\nUIQA532-RB-01\t系统管理员\t管理部\t差旅\tCNY 2.75\t已付款\n共 21 条\n1\n50 条/页\n报销单 21 条\nCNY 635.25\n审批与付款\n报销单号\nUIQA532-RB-02\n\n\n当前状态\n已驳回\n\n\n金额\nCNY 5.50\n\n\n审批人\n验收审批员\n审批通过\n驳 回\n银行转账\n确认付款",
+      "links": [
+        [
+          "BUTTON",
+          "69",
+          false
+        ],
+        [
+          "BUTTON",
+          "系统设置",
+          false
+        ],
+        [
+          "BUTTON",
+          "查询",
+          false
+        ],
+        [
+          "BUTTON",
+          "新增报销",
+          false
+        ],
+        [
+          "BUTTON",
+          null,
+          true
+        ],
+        [
+          "A",
+          "1",
+          false
+        ],
+        [
+          "BUTTON",
+          null,
+          true
+        ],
+        [
+          "BUTTON",
+          "审批通过",
+          true
+        ],
+        [
+          "BUTTON",
+          "驳 回",
+          true
+        ],
+        [
+          "BUTTON",
+          "确认付款",
+          true
+        ]
+      ],
+      "files": [],
+      "dialog": [],
+      "rows": [
+        "报销单号 申请人 部门 分类 金额 状态",
+        "报销单号 申请人 部门 分类 金额 状态",
+        "UIQA532-RB-21 系统管理员 管理部 差旅 CNY 57.75 待审批",
+        "UIQA532-RB-20 系统管理员 管理部 差旅 CNY 55.00 待审批",
+        "UIQA532-RB-19 系统管理员 管理部 差旅 CNY 52.25 待审批",
+        "UIQA532-RB-18 系统管理员 管理部 差旅 CNY 49.50 待审批",
+        "UIQA532-RB-17 系统管理员 管理部 差旅 CNY 46.75 待审批",
+        "UIQA532-RB-16 系统管理员 管理部 差旅 CNY 44.00 待审批",
+        "UIQA532-RB-15 系统管理员 管理部 差旅 CNY 41.25 待审批",
+        "UIQA532-RB-14 系统管理员 管理部 差旅 CNY 38.50 待审批",
+        "UIQA532-RB-13 系统管理员 管理部 差旅 CNY 35.75 待审批",
+        "UIQA532-RB-12 系统管理员 管理部 差旅 CNY 33.00 待审批",
+        "UIQA532-RB-11 系统管理员 管理部 差旅 CNY 30.25 待审批",
+        "UIQA532-RB-10 系统管理员 管理部 差旅 CNY 27.50 待审批",
+        "UIQA532-RB-09 系统管理员 管理部 差旅 CNY 24.75 待审批",
+        "UIQA532-RB-08 系统管理员 管理部 差旅 CNY 22.00 待审批",
+        "UIQA532-RB-07 系统管理员 管理部 差旅 CNY 19.25 待审批",
+        "UIQA532-RB-06 系统管理员 管理部 差旅 CNY 16.50 待审批",
+        "UIQA532-RB-05 系统管理员 管理部 差旅 CNY 13.75 待审批",
+        "UIQA532-RB-04 系统管理员 管理部 差旅 CNY 11.00 待审批",
+        "UIQA532-RB-03 系统管理员 管理部 差旅 CNY 8.25 待审批",
+        "UIQA532-RB-02 系统管理员 管理部 差旅 CNY 5.50 已驳回",
+        "UIQA532-RB-01 系统管理员 管理部 差旅 CNY 2.75 已付款",
+        "报销单号 UIQA532-RB-02",
+        "当前状态 已驳回",
+        "金额 CNY 5.50",
+        "审批人 验收审批员"
+      ],
+      "shot": "screenshots/rb-check-1-1440.png"
+    },
+    "d": [
+      1440,
+      900
+    ]
+  },
+  {
+    "0": {
+      "url": "http://127.0.0.1:18530/finance/reimbursements?reimbursements_status=rejected",
+      "view": [
+        1280,
+        720
+      ],
+      "time": "2026-12-18T13:04:28.551Z",
+      "text": "业务模块\n\n报销管理\n69\n报销单列表\n搜索\n状态\n已驳回\n分类\n全部分类\n查询\n新增报销\n报销单号\t申请人\t部门\t分类\t金额\t状态\n\n报销单号\n\t\n申请人\n\t\n部门\n\t\n分类\n\t\n金额\n\t\n状态\n\nUIQA532-RB-02\t系统管理员\t管理部\t差旅\tCNY 5.50\t已驳回\n共 1 条\n1\n50 条/页\n报销单 1 条\nCNY 5.50\n审批与付款\n报销单号\nUIQA532-RB-02\n\n\n当前状态\n已驳回\n\n\n金额\nCNY 5.50\n\n\n审批人\n验收审批员\n审批通过\n驳 回\n银行转账\n确认付款",
+      "links": [
+        [
+          "BUTTON",
+          "69",
+          false
+        ],
+        [
+          "BUTTON",
+          "系统设置",
+          false
+        ],
+        [
+          "BUTTON",
+          "查询",
+          false
+        ],
+        [
+          "BUTTON",
+          "新增报销",
+          false
+        ],
+        [
+          "BUTTON",
+          null,
+          true
+        ],
+        [
+          "A",
+          "1",
+          false
+        ],
+        [
+          "BUTTON",
+          null,
+          true
+        ],
+        [
+          "BUTTON",
+          "审批通过",
+          true
+        ],
+        [
+          "BUTTON",
+          "驳 回",
+          true
+        ],
+        [
+          "BUTTON",
+          "确认付款",
+          true
+        ]
+      ],
+      "files": [],
+      "dialog": [],
+      "rows": [
+        "报销单号 申请人 部门 分类 金额 状态",
+        "报销单号 申请人 部门 分类 金额 状态",
+        "UIQA532-RB-02 系统管理员 管理部 差旅 CNY 5.50 已驳回",
+        "报销单号 UIQA532-RB-02",
+        "当前状态 已驳回",
+        "金额 CNY 5.50",
+        "审批人 验收审批员"
+      ],
+      "shot": "screenshots/rb-check-0-1280.png"
+    },
+    "1": {
+      "url": "http://127.0.0.1:18530/finance/reimbursements",
+      "view": [
+        1280,
+        720
+      ],
+      "time": "2026-12-18T13:04:29.116Z",
+      "text": "业务模块\n\n报销管理\n69\n报销单列表\n搜索\n状态\n全部状态\n分类\n全部分类\n查询\n新增报销\n报销单号\t申请人\t部门\t分类\t金额\t状态\n\n报销单号\n\t\n申请人\n\t\n部门\n\t\n分类\n\t\n金额\n\t\n状态\n\nUIQA532-RB-21\t系统管理员\t管理部\t差旅\tCNY 57.75\t待审批\nUIQA532-RB-20\t系统管理员\t管理部\t差旅\tCNY 55.00\t待审批\nUIQA532-RB-19\t系统管理员\t管理部\t差旅\tCNY 52.25\t待审批\nUIQA532-RB-18\t系统管理员\t管理部\t差旅\tCNY 49.50\t待审批\nUIQA532-RB-17\t系统管理员\t管理部\t差旅\tCNY 46.75\t待审批\nUIQA532-RB-16\t系统管理员\t管理部\t差旅\tCNY 44.00\t待审批\nUIQA532-RB-15\t系统管理员\t管理部\t差旅\tCNY 41.25\t待审批\nUIQA532-RB-14\t系统管理员\t管理部\t差旅\tCNY 38.50\t待审批\nUIQA532-RB-13\t系统管理员\t管理部\t差旅\tCNY 35.75\t待审批\nUIQA532-RB-12\t系统管理员\t管理部\t差旅\tCNY 33.00\t待审批\nUIQA532-RB-11\t系统管理员\t管理部\t差旅\tCNY 30.25\t待审批\nUIQA532-RB-10\t系统管理员\t管理部\t差旅\tCNY 27.50\t待审批\nUIQA532-RB-09\t系统管理员\t管理部\t差旅\tCNY 24.75\t待审批\nUIQA532-RB-08\t系统管理员\t管理部\t差旅\tCNY 22.00\t待审批\nUIQA532-RB-07\t系统管理员\t管理部\t差旅\tCNY 19.25\t待审批\nUIQA532-RB-06\t系统管理员\t管理部\t差旅\tCNY 16.50\t待审批\nUIQA532-RB-05\t系统管理员\t管理部\t差旅\tCNY 13.75\t待审批\nUIQA532-RB-04\t系统管理员\t管理部\t差旅\tCNY 11.00\t待审批\nUIQA532-RB-03\t系统管理员\t管理部\t差旅\tCNY 8.25\t待审批\nUIQA532-RB-02\t系统管理员\t管理部\t差旅\tCNY 5.50\t已驳回\nUIQA532-RB-01\t系统管理员\t管理部\t差旅\tCNY 2.75\t已付款\n共 21 条\n1\n50 条/页\n报销单 21 条\nCNY 635.25\n审批与付款\n报销单号\nUIQA532-RB-02\n\n\n当前状态\n已驳回\n\n\n金额\nCNY 5.50\n\n\n审批人\n验收审批员\n审批通过\n驳 回\n银行转账\n确认付款",
+      "links": [
+        [
+          "BUTTON",
+          "69",
+          false
+        ],
+        [
+          "BUTTON",
+          "系统设置",
+          false
+        ],
+        [
+          "BUTTON",
+          "查询",
+          false
+        ],
+        [
+          "BUTTON",
+          "新增报销",
+          false
+        ],
+        [
+          "BUTTON",
+          null,
+          true
+        ],
+        [
+          "A",
+          "1",
+          false
+        ],
+        [
+          "BUTTON",
+          null,
+          true
+        ],
+        [
+          "BUTTON",
+          "审批通过",
+          true
+        ],
+        [
+          "BUTTON",
+          "驳 回",
+          true
+        ],
+        [
+          "BUTTON",
+          "确认付款",
+          true
+        ]
+      ],
+      "files": [],
+      "dialog": [],
+      "rows": [
+        "报销单号 申请人 部门 分类 金额 状态",
+        "报销单号 申请人 部门 分类 金额 状态",
+        "UIQA532-RB-21 系统管理员 管理部 差旅 CNY 57.75 待审批",
+        "UIQA532-RB-20 系统管理员 管理部 差旅 CNY 55.00 待审批",
+        "UIQA532-RB-19 系统管理员 管理部 差旅 CNY 52.25 待审批",
+        "UIQA532-RB-18 系统管理员 管理部 差旅 CNY 49.50 待审批",
+        "UIQA532-RB-17 系统管理员 管理部 差旅 CNY 46.75 待审批",
+        "UIQA532-RB-16 系统管理员 管理部 差旅 CNY 44.00 待审批",
+        "UIQA532-RB-15 系统管理员 管理部 差旅 CNY 41.25 待审批",
+        "UIQA532-RB-14 系统管理员 管理部 差旅 CNY 38.50 待审批",
+        "UIQA532-RB-13 系统管理员 管理部 差旅 CNY 35.75 待审批",
+        "UIQA532-RB-12 系统管理员 管理部 差旅 CNY 33.00 待审批",
+        "UIQA532-RB-11 系统管理员 管理部 差旅 CNY 30.25 待审批",
+        "UIQA532-RB-10 系统管理员 管理部 差旅 CNY 27.50 待审批",
+        "UIQA532-RB-09 系统管理员 管理部 差旅 CNY 24.75 待审批",
+        "UIQA532-RB-08 系统管理员 管理部 差旅 CNY 22.00 待审批",
+        "UIQA532-RB-07 系统管理员 管理部 差旅 CNY 19.25 待审批",
+        "UIQA532-RB-06 系统管理员 管理部 差旅 CNY 16.50 待审批",
+        "UIQA532-RB-05 系统管理员 管理部 差旅 CNY 13.75 待审批",
+        "UIQA532-RB-04 系统管理员 管理部 差旅 CNY 11.00 待审批",
+        "UIQA532-RB-03 系统管理员 管理部 差旅 CNY 8.25 待审批",
+        "UIQA532-RB-02 系统管理员 管理部 差旅 CNY 5.50 已驳回",
+        "UIQA532-RB-01 系统管理员 管理部 差旅 CNY 2.75 已付款",
+        "报销单号 UIQA532-RB-02",
+        "当前状态 已驳回",
+        "金额 CNY 5.50",
+        "审批人 验收审批员"
+      ],
+      "shot": "screenshots/rb-check-1-1280.png"
+    },
+    "d": [
+      1280,
+      720
+    ]
+  },
+  {
+    "0": {
+      "url": "http://127.0.0.1:18530/finance/reimbursements?reimbursements_status=rejected",
+      "view": [
+        390,
+        844
+      ],
+      "time": "2026-12-18T13:04:29.942Z",
+      "text": "业务模块\n\n报销管理\n69\n报销单列表\n搜索\n状态\n已驳回\n分类\n全部分类\n查询\n新增报销\n报销单号\t申请人\t部门\t分类\t金额\t状态\n\n报销单号\n\t\n申请人\n\t\n部门\n\t\n分类\n\t\n金额\n\t\n状态\n\nUIQA532-RB-02\t系统管理员\t管理部\t差旅\tCNY 5.50\t已驳回\n共 1 条\n1\n报销单 1 条\nCNY 5.50\n审批与付款\n报销单号\nUIQA532-RB-02\n\n\n当前状态\n已驳回\n\n\n金额\nCNY 5.50\n\n\n审批人\n验收审批员\n审批通过\n驳 回\n银行转账\n确认付款",
+      "links": [
+        [
+          "BUTTON",
+          "69",
+          false
+        ],
+        [
+          "BUTTON",
+          "系统设置",
+          false
+        ],
+        [
+          "BUTTON",
+          "查询",
+          false
+        ],
+        [
+          "BUTTON",
+          "新增报销",
+          false
+        ],
+        [
+          "BUTTON",
+          null,
+          true
+        ],
+        [
+          "A",
+          "1",
+          false
+        ],
+        [
+          "BUTTON",
+          null,
+          true
+        ],
+        [
+          "BUTTON",
+          "审批通过",
+          true
+        ],
+        [
+          "BUTTON",
+          "驳 回",
+          true
+        ],
+        [
+          "BUTTON",
+          "确认付款",
+          true
+        ]
+      ],
+      "files": [],
+      "dialog": [],
+      "rows": [
+        "报销单号 申请人 部门 分类 金额 状态",
+        "报销单号 申请人 部门 分类 金额 状态",
+        "UIQA532-RB-02 系统管理员 管理部 差旅 CNY 5.50 已驳回",
+        "报销单号 UIQA532-RB-02",
+        "当前状态 已驳回",
+        "金额 CNY 5.50",
+        "审批人 验收审批员"
+      ],
+      "shot": "screenshots/rb-check-0-390.png"
+    },
+    "1": {
+      "url": "http://127.0.0.1:18530/finance/reimbursements",
+      "view": [
+        390,
+        844
+      ],
+      "time": "2026-12-18T13:04:30.753Z",
+      "text": "业务模块\n\n报销管理\n69\n报销单列表\n搜索\n状态\n全部状态\n分类\n全部分类\n查询\n新增报销\n报销单号\t申请人\t部门\t分类\t金额\t状态\n\n报销单号\n\t\n申请人\n\t\n部门\n\t\n分类\n\t\n金额\n\t\n状态\n\nUIQA532-RB-21\t系统管理员\t管理部\t差旅\tCNY 57.75\t待审批\nUIQA532-RB-20\t系统管理员\t管理部\t差旅\tCNY 55.00\t待审批\nUIQA532-RB-19\t系统管理员\t管理部\t差旅\tCNY 52.25\t待审批\nUIQA532-RB-18\t系统管理员\t管理部\t差旅\tCNY 49.50\t待审批\nUIQA532-RB-17\t系统管理员\t管理部\t差旅\tCNY 46.75\t待审批\nUIQA532-RB-16\t系统管理员\t管理部\t差旅\tCNY 44.00\t待审批\nUIQA532-RB-15\t系统管理员\t管理部\t差旅\tCNY 41.25\t待审批\nUIQA532-RB-14\t系统管理员\t管理部\t差旅\tCNY 38.50\t待审批\nUIQA532-RB-13\t系统管理员\t管理部\t差旅\tCNY 35.75\t待审批\nUIQA532-RB-12\t系统管理员\t管理部\t差旅\tCNY 33.00\t待审批\nUIQA532-RB-11\t系统管理员\t管理部\t差旅\tCNY 30.25\t待审批\nUIQA532-RB-10\t系统管理员\t管理部\t差旅\tCNY 27.50\t待审批\nUIQA532-RB-09\t系统管理员\t管理部\t差旅\tCNY 24.75\t待审批\nUIQA532-RB-08\t系统管理员\t管理部\t差旅\tCNY 22.00\t待审批\nUIQA532-RB-07\t系统管理员\t管理部\t差旅\tCNY 19.25\t待审批\nUIQA532-RB-06\t系统管理员\t管理部\t差旅\tCNY 16.50\t待审批\nUIQA532-RB-05\t系统管理员\t管理部\t差旅\tCNY 13.75\t待审批\nUIQA532-RB-04\t系统管理员\t管理部\t差旅\tCNY 11.00\t待审批\nUIQA532-RB-03\t系统管理员\t管理部\t差旅\tCNY 8.25\t待审批\nUIQA532-RB-02\t系统管理员\t管理部\t差旅\tCNY 5.50\t已驳回\nUIQA532-RB-01\t系统管理员\t管理部\t差旅\tCNY 2.75\t已付款\n共 21 条\n1\n报销单 21 条\nCNY 635.25\n审批与付款\n报销单号\nUIQA532-RB-02\n\n\n当前状态\n已驳回\n\n\n金额\nCNY 5.50\n\n\n审批人\n验收审批员\n审批通过\n驳 回\n银行转账\n确认付款",
+      "links": [
+        [
+          "BUTTON",
+          "69",
+          false
+        ],
+        [
+          "BUTTON",
+          "系统设置",
+          false
+        ],
+        [
+          "BUTTON",
+          "查询",
+          false
+        ],
+        [
+          "BUTTON",
+          "新增报销",
+          false
+        ],
+        [
+          "BUTTON",
+          null,
+          true
+        ],
+        [
+          "A",
+          "1",
+          false
+        ],
+        [
+          "BUTTON",
+          null,
+          true
+        ],
+        [
+          "BUTTON",
+          "审批通过",
+          true
+        ],
+        [
+          "BUTTON",
+          "驳 回",
+          true
+        ],
+        [
+          "BUTTON",
+          "确认付款",
+          true
+        ]
+      ],
+      "files": [],
+      "dialog": [],
+      "rows": [
+        "报销单号 申请人 部门 分类 金额 状态",
+        "报销单号 申请人 部门 分类 金额 状态",
+        "UIQA532-RB-21 系统管理员 管理部 差旅 CNY 57.75 待审批",
+        "UIQA532-RB-20 系统管理员 管理部 差旅 CNY 55.00 待审批",
+        "UIQA532-RB-19 系统管理员 管理部 差旅 CNY 52.25 待审批",
+        "UIQA532-RB-18 系统管理员 管理部 差旅 CNY 49.50 待审批",
+        "UIQA532-RB-17 系统管理员 管理部 差旅 CNY 46.75 待审批",
+        "UIQA532-RB-16 系统管理员 管理部 差旅 CNY 44.00 待审批",
+        "UIQA532-RB-15 系统管理员 管理部 差旅 CNY 41.25 待审批",
+        "UIQA532-RB-14 系统管理员 管理部 差旅 CNY 38.50 待审批",
+        "UIQA532-RB-13 系统管理员 管理部 差旅 CNY 35.75 待审批",
+        "UIQA532-RB-12 系统管理员 管理部 差旅 CNY 33.00 待审批",
+        "UIQA532-RB-11 系统管理员 管理部 差旅 CNY 30.25 待审批",
+        "UIQA532-RB-10 系统管理员 管理部 差旅 CNY 27.50 待审批",
+        "UIQA532-RB-09 系统管理员 管理部 差旅 CNY 24.75 待审批",
+        "UIQA532-RB-08 系统管理员 管理部 差旅 CNY 22.00 待审批",
+        "UIQA532-RB-07 系统管理员 管理部 差旅 CNY 19.25 待审批",
+        "UIQA532-RB-06 系统管理员 管理部 差旅 CNY 16.50 待审批",
+        "UIQA532-RB-05 系统管理员 管理部 差旅 CNY 13.75 待审批",
+        "UIQA532-RB-04 系统管理员 管理部 差旅 CNY 11.00 待审批",
+        "UIQA532-RB-03 系统管理员 管理部 差旅 CNY 8.25 待审批",
+        "UIQA532-RB-02 系统管理员 管理部 差旅 CNY 5.50 已驳回",
+        "UIQA532-RB-01 系统管理员 管理部 差旅 CNY 2.75 已付款",
+        "报销单号 UIQA532-RB-02",
+        "当前状态 已驳回",
+        "金额 CNY 5.50",
+        "审批人 验收审批员"
+      ],
+      "shot": "screenshots/rb-check-1-390.png"
+    },
+    "d": [
+      390,
+      844
+    ]
+  }
+]

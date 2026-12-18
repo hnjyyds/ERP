@@ -1,0 +1,2415 @@
+[
+  {
+    "route": "/masterdata/products",
+    "code": "UIQA533-P01",
+    "cn": "UIQA533 缺规格零税率围巾",
+    "before": 21,
+    "form": {
+      "text": "新增商品\n产品编号\n*\n商品单位\n*\n中文名称\n*\n英文名称\n*\n规格\n型号\n海关编码\n*\n税率\n%\n按百分比填写，例如 13 表示 13%\n退税率\n%\n按百分比填写，例如 13 表示 13%\n状态\n启用\n商品图片\n共 0 张\n添加图片\n\n支持 PNG、JPG，图片需小于 2MB；第一张为主图，点击缩略图可更换。\n\n包装资料\n*\n首个配件，可留空后续追加\n配件名称\n单耗\n配件单位\n默认供应商\n输入关键词搜索\n采购拆分\n按供应商分单\n取消\n新增商品",
+      "fields": [
+        [
+          "产品编号",
+          null,
+          "product-field-code",
+          "text",
+          false,
+          "UIQA533-P01"
+        ],
+        [
+          "商品单位",
+          null,
+          "product-field-unit",
+          "text",
+          false,
+          "pcs"
+        ],
+        [
+          "中文名称",
+          null,
+          "product-field-cn_name",
+          "text",
+          false,
+          "UIQA533 缺规格零税率围巾"
+        ],
+        [
+          "英文名称",
+          null,
+          "product-field-en_name",
+          "text",
+          false,
+          "UIQA533 boundary P"
+        ],
+        [
+          "规格",
+          null,
+          "",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "型号",
+          null,
+          "",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "海关编码",
+          null,
+          "product-field-customs_code",
+          "text",
+          false,
+          "0000000000"
+        ],
+        [
+          "税率",
+          null,
+          "",
+          "text",
+          false,
+          "0.00"
+        ],
+        [
+          "退税率",
+          null,
+          "",
+          "text",
+          false,
+          "0"
+        ],
+        [
+          "状态",
+          null,
+          "_r_15_",
+          "search",
+          false,
+          "启用"
+        ],
+        [
+          "包装资料",
+          null,
+          "product-field-package_info",
+          "textarea",
+          false,
+          ""
+        ],
+        [
+          "配件名称",
+          null,
+          "product-field-accessory_name",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "单耗",
+          null,
+          "product-field-accessory_unit_consumption",
+          "number",
+          false,
+          "1"
+        ],
+        [
+          "配件单位",
+          null,
+          "",
+          "text",
+          false,
+          "pcs"
+        ],
+        [
+          "默认供应商",
+          "默认供应商",
+          "_r_17_",
+          "search",
+          false,
+          "输入关键词搜索"
+        ],
+        [
+          "采购拆分",
+          null,
+          "_r_19_",
+          "search",
+          false,
+          "按供应商分单"
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "取消",
+          false,
+          "button"
+        ],
+        [
+          "新增商品",
+          false,
+          "submit"
+        ]
+      ]
+    },
+    "shot": "screenshots/edge-form-P-1440.png",
+    "after": {
+      "url": "http://127.0.0.1:18530/masterdata/products",
+      "time": "2026-12-18T13:05:15.110Z",
+      "shot": "screenshots/edge-done-P-1440.png",
+      "info": {
+        "route": "/masterdata/products",
+        "size": [
+          1440,
+          900
+        ],
+        "body": "业务模块\n\n商品资料\n69\n商品\n21\n配件明细\n0\n有图商品\n1 件\n商品资料\n搜索\n状态\n全部状态\n新增商品\n导入\n导出\n\t编号\t中文名称\t英文名称\t海关编码\t单位\t状态\t配件\t入口\n\n\t\n编号\n\t\n中文名称\n\t\n英文名称\n\t\n海关编码\n\t\n单位\n\t\n状态\n\t\n配件\n\t\n入口\n\n\n\tUIQA530-P-21\tUIQA530 验收围巾 21\tUIQA530 Sample Scarf 21\t0000000000\tpcs\t启用\t0\t\n查看详情\n\n\n\tUIQA530-P-20\tUIQA530 验收围巾 20\tUIQA530 Sample Scarf 20\t0000000000\tpcs\t启用\t0\t\n查看详情\n\n\n\tUIQA530-P-19\tUIQA530 验收围巾 19\tUIQA530 Sample Scarf 19\t0000000000\tpcs\t启用\t0\t\n查看详情\n\n\n\tUIQA530-P-18\tUIQA530 验收围巾 18\tUIQA530 Sample Scarf 18\t0000000000\tpcs\t启用\t0\t\n查看详情\n\n\n\tUIQA530-P-17\tUIQA530 验收围巾 17\tUIQA530 Sample Scarf 17\t0000000000\tpcs\t启用\t0\t\n查看详情\n\n\n\tUIQA530-P-16\tUIQA530 验收围巾 16\tUIQA530 Sample Scarf 16\t0000000000\tpcs\t启用\t0\t\n查看详情\n\n\n\tUIQA530-P-15\tUIQA530 验收围巾 15\tUIQA530 Sample Scarf 15\t0000000000\tpcs\t启用\t0\t\n查看详情\n\n\n\tUIQA530-P-14\tUIQA530 验收围巾 14\tUIQA530 Sample Scarf 14\t0000000000\tpcs\t启用\t0\t\n查看详情\n\n\n\tUIQA530-P-13\tUIQA530 验收围巾 13\tUIQA530 Sample Scarf 13\t0000000000\tpcs\t启用\t0\t\n查看详情\n\n\n\tUIQA530-P-12\tUIQA530 验收围巾 12\tUIQA530 Sample Scarf 12\t0000000000\tpcs\t启用\t0\t\n查看详情\n\n\n\tUIQA530-P-11\tUIQA530 验收围巾 11\tUIQA530 Sample Scarf 11\t0000000000\tpcs\t启用\t0\t\n查看详情\n\n\n\tUIQA530-P-10\tUIQA530 验收围巾 10\tUIQA530 Sample Scarf 10\t0000000000\tpcs\t启用\t0\t\n查看详情\n\n\n\tUIQA530-P-09\tUIQA530 验收围巾 09\tUIQA530 Sample Scarf 09\t0000000000\tpcs\t启用\t0\t\n查看详情\n\n\n\tUIQA530-P-08\tUIQA530 验收围巾 08\tUIQA530 Sample Scarf 08\t0000000000\tpcs\t启用\t0\t\n查看详情\n\n\n\tUIQA530-P-07\tUIQA530 验收围巾 07\tUIQA530 Sample Scarf 07\t0000000000\tpcs\t启用\t0\t\n查看详情\n\n\n\tUIQA530-P-06\tUIQA530 验收围巾 06\tUIQA530 Sample Scarf 06\t0000000000\tpcs\t启用\t0\t\n查看详情\n\n\n\tUIQA530-P-05\tUIQA530 验收围巾 05\tUIQA530 Sample Scarf 05\t0000000000\tpcs\t启用\t0\t\n查看详情\n\n\n\tUIQA530-P-04\tUIQA530 验收围巾 04\tUIQA530 Sample Scarf 04\t0000000000\tpcs\t启用\t0\t\n查看详情\n\n\n\tUIQA530-P-03\tUIQA530 验收围巾 03\tUIQA530 Sample Scarf 03\t0000000000\tpcs\t启用\t0\t\n查看详情\n\n\n\tUIQA530-P-02\tUIQA530 验收围巾 02\tUIQA530 Sample Scarf 02\t0000000000\tpcs\t启用\t0\t\n查看详情\n\n\n\tUIQA530-P-01\tUIQA530 验收围巾 01\tUIQA530 Sample Scarf 01\t0000000000\tpcs\t启用\t0\t\n查看详情\n共 21 条\n1\n50 条/页",
+        "buttons": [
+          [
+            "69",
+            false
+          ],
+          [
+            "系统设置",
+            false
+          ],
+          [
+            "查询商品",
+            false
+          ],
+          [
+            "新增商品",
+            false
+          ],
+          [
+            "导入",
+            false
+          ],
+          [
+            "导出",
+            false
+          ],
+          [
+            "设置列视图",
+            false
+          ],
+          [
+            "UIQA530-P-21",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "UIQA530-P-20",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "UIQA530-P-19",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "UIQA530-P-18",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "UIQA530-P-17",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "UIQA530-P-16",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "UIQA530-P-15",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "UIQA530-P-14",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "UIQA530-P-13",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "UIQA530-P-12",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "UIQA530-P-11",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "UIQA530-P-10",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "UIQA530-P-09",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "UIQA530-P-08",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "UIQA530-P-07",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "UIQA530-P-06",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "UIQA530-P-05",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "UIQA530-P-04",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "UIQA530-P-03",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "UIQA530-P-02",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "UIQA530-P-01",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            null,
+            true
+          ],
+          [
+            null,
+            true
+          ]
+        ],
+        "tables": [
+          {
+            "heads": [
+              "",
+              "编号",
+              "中文名称",
+              "英文名称",
+              "海关编码",
+              "单位",
+              "状态",
+              "配件",
+              "入口"
+            ],
+            "rows": [
+              "UIQA530-P-21 UIQA530 验收围巾 21 UIQA530 Sample Scarf 21 0000000000 pcs 启用 0 查看详情",
+              "UIQA530-P-20 UIQA530 验收围巾 20 UIQA530 Sample Scarf 20 0000000000 pcs 启用 0 查看详情",
+              "UIQA530-P-19 UIQA530 验收围巾 19 UIQA530 Sample Scarf 19 0000000000 pcs 启用 0 查看详情",
+              "UIQA530-P-18 UIQA530 验收围巾 18 UIQA530 Sample Scarf 18 0000000000 pcs 启用 0 查看详情",
+              "UIQA530-P-17 UIQA530 验收围巾 17 UIQA530 Sample Scarf 17 0000000000 pcs 启用 0 查看详情",
+              "UIQA530-P-16 UIQA530 验收围巾 16 UIQA530 Sample Scarf 16 0000000000 pcs 启用 0 查看详情",
+              "UIQA530-P-15 UIQA530 验收围巾 15 UIQA530 Sample Scarf 15 0000000000 pcs 启用 0 查看详情",
+              "UIQA530-P-14 UIQA530 验收围巾 14 UIQA530 Sample Scarf 14 0000000000 pcs 启用 0 查看详情",
+              "UIQA530-P-13 UIQA530 验收围巾 13 UIQA530 Sample Scarf 13 0000000000 pcs 启用 0 查看详情",
+              "UIQA530-P-12 UIQA530 验收围巾 12 UIQA530 Sample Scarf 12 0000000000 pcs 启用 0 查看详情",
+              "UIQA530-P-11 UIQA530 验收围巾 11 UIQA530 Sample Scarf 11 0000000000 pcs 启用 0 查看详情",
+              "UIQA530-P-10 UIQA530 验收围巾 10 UIQA530 Sample Scarf 10 0000000000 pcs 启用 0 查看详情",
+              "UIQA530-P-09 UIQA530 验收围巾 09 UIQA530 Sample Scarf 09 0000000000 pcs 启用 0 查看详情",
+              "UIQA530-P-08 UIQA530 验收围巾 08 UIQA530 Sample Scarf 08 0000000000 pcs 启用 0 查看详情",
+              "UIQA530-P-07 UIQA530 验收围巾 07 UIQA530 Sample Scarf 07 0000000000 pcs 启用 0 查看详情",
+              "UIQA530-P-06 UIQA530 验收围巾 06 UIQA530 Sample Scarf 06 0000000000 pcs 启用 0 查看详情",
+              "UIQA530-P-05 UIQA530 验收围巾 05 UIQA530 Sample Scarf 05 0000000000 pcs 启用 0 查看详情",
+              "UIQA530-P-04 UIQA530 验收围巾 04 UIQA530 Sample Scarf 04 0000000000 pcs 启用 0 查看详情",
+              "UIQA530-P-03 UIQA530 验收围巾 03 UIQA530 Sample Scarf 03 0000000000 pcs 启用 0 查看详情",
+              "UIQA530-P-02 UIQA530 验收围巾 02 UIQA530 Sample Scarf 02 0000000000 pcs 启用 0 查看详情",
+              "UIQA530-P-01 UIQA530 验收围巾 01 UIQA530 Sample Scarf 01 0000000000 pcs 启用 0 查看详情"
+            ],
+            "pager": "共 21 条\n1\n50 条/页",
+            "sorting": 0
+          }
+        ],
+        "dialog": "新增商品\n产品编号\n*\n商品单位\n*\n中文名称\n*\n英文名称\n*\n规格\n型号\n海关编码\n*\n税率\n%\n按百分比填写，例如 13 表示 13%\n退税率\n%\n按百分比填写，例如 13 表示 13%\n状态\n启用\n商品图片\n共 0 张\n添加图片\n\n支持 PNG、JPG，图片需小于 2MB；第一张为主图，点击缩略图可更换。\n\n包装资料\n*\n请填写包装资料\n首个配件，可留空后续追加\n配件名称\n单耗\n配件单位\n默认供应商\n输入关键词搜索\n采购拆分\n按供应商分单\n取消\n新增商品"
+      },
+      "dialog": {
+        "text": "新增商品\n产品编号\n*\n商品单位\n*\n中文名称\n*\n英文名称\n*\n规格\n型号\n海关编码\n*\n税率\n%\n按百分比填写，例如 13 表示 13%\n退税率\n%\n按百分比填写，例如 13 表示 13%\n状态\n启用\n商品图片\n共 0 张\n添加图片\n\n支持 PNG、JPG，图片需小于 2MB；第一张为主图，点击缩略图可更换。\n\n包装资料\n*\n请填写包装资料\n首个配件，可留空后续追加\n配件名称\n单耗\n配件单位\n默认供应商\n输入关键词搜索\n采购拆分\n按供应商分单\n取消\n新增商品",
+        "fields": [
+          [
+            "产品编号",
+            null,
+            "product-field-code",
+            "text",
+            false,
+            "UIQA533-P01"
+          ],
+          [
+            "商品单位",
+            null,
+            "product-field-unit",
+            "text",
+            false,
+            "pcs"
+          ],
+          [
+            "中文名称",
+            null,
+            "product-field-cn_name",
+            "text",
+            false,
+            "UIQA533 缺规格零税率围巾"
+          ],
+          [
+            "英文名称",
+            null,
+            "product-field-en_name",
+            "text",
+            false,
+            "UIQA533 boundary P"
+          ],
+          [
+            "规格",
+            null,
+            "",
+            "text",
+            false,
+            ""
+          ],
+          [
+            "型号",
+            null,
+            "",
+            "text",
+            false,
+            ""
+          ],
+          [
+            "海关编码",
+            null,
+            "product-field-customs_code",
+            "text",
+            false,
+            "0000000000"
+          ],
+          [
+            "税率",
+            null,
+            "",
+            "text",
+            false,
+            "0.00"
+          ],
+          [
+            "退税率",
+            null,
+            "",
+            "text",
+            false,
+            "0.00"
+          ],
+          [
+            "状态",
+            null,
+            "_r_15_",
+            "search",
+            false,
+            "启用"
+          ],
+          [
+            "包装资料",
+            null,
+            "product-field-package_info",
+            "textarea",
+            false,
+            ""
+          ],
+          [
+            "配件名称",
+            null,
+            "product-field-accessory_name",
+            "text",
+            false,
+            ""
+          ],
+          [
+            "单耗",
+            null,
+            "product-field-accessory_unit_consumption",
+            "number",
+            false,
+            "1"
+          ],
+          [
+            "配件单位",
+            null,
+            "",
+            "text",
+            false,
+            "pcs"
+          ],
+          [
+            "默认供应商",
+            "默认供应商",
+            "_r_17_",
+            "search",
+            false,
+            "输入关键词搜索"
+          ],
+          [
+            "采购拆分",
+            null,
+            "_r_19_",
+            "search",
+            false,
+            "按供应商分单"
+          ]
+        ],
+        "buttons": [
+          [
+            "",
+            false,
+            "button"
+          ],
+          [
+            "取消",
+            false,
+            "button"
+          ],
+          [
+            "新增商品",
+            false,
+            "submit"
+          ]
+        ]
+      }
+    },
+    "note": [
+      "请填写包装资料"
+    ]
+  },
+  {
+    "route": "/masterdata/suppliers",
+    "code": "UIQA533-S01",
+    "cn": "UIQA533 无联系人模拟工厂",
+    "before": 21,
+    "form": {
+      "text": "新增供应商\n编号\n*\n中文名称\n*\n英文名称\n*\n国家/地区\n*\n状态\n启用\n网站\n地址\n信用资料\n信用等级\nA\n授信额度\n币种\n账期\n风险备注\n首个联系人\n姓名\n职务\n邮箱\n电话\n主要联系人\n取消\n新增供应商",
+      "fields": [
+        [
+          "编号",
+          null,
+          "partner-field-code",
+          "text",
+          false,
+          "UIQA533-S01"
+        ],
+        [
+          "中文名称",
+          null,
+          "partner-field-cn_name",
+          "text",
+          false,
+          "UIQA533 无联系人模拟工厂"
+        ],
+        [
+          "英文名称",
+          null,
+          "partner-field-en_name",
+          "text",
+          false,
+          "UIQA533 boundary S"
+        ],
+        [
+          "国家/地区",
+          null,
+          "partner-field-country",
+          "text",
+          false,
+          "中国"
+        ],
+        [
+          "状态",
+          null,
+          "_r_r_",
+          "search",
+          false,
+          "启用"
+        ],
+        [
+          "网站",
+          null,
+          "",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "地址",
+          null,
+          "",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "信用等级",
+          null,
+          "_r_t_",
+          "search",
+          false,
+          "A"
+        ],
+        [
+          "授信额度",
+          null,
+          "",
+          "number",
+          false,
+          ""
+        ],
+        [
+          "币种",
+          null,
+          "",
+          "text",
+          false,
+          "USD"
+        ],
+        [
+          "账期",
+          null,
+          "",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "风险备注",
+          null,
+          "",
+          "textarea",
+          false,
+          ""
+        ],
+        [
+          "姓名",
+          null,
+          "",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "职务",
+          null,
+          "",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "邮箱",
+          null,
+          "",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "电话",
+          null,
+          "",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "",
+          null,
+          "",
+          "checkbox",
+          false,
+          true
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "取消",
+          false,
+          "button"
+        ],
+        [
+          "新增供应商",
+          false,
+          "submit"
+        ]
+      ]
+    },
+    "shot": "screenshots/edge-form-S-1440.png",
+    "after": {
+      "url": "http://127.0.0.1:18530/masterdata/suppliers",
+      "time": "2026-12-18T13:05:19.282Z",
+      "shot": "screenshots/edge-done-S-1440.png",
+      "info": {
+        "route": "/masterdata/suppliers",
+        "size": [
+          1440,
+          900
+        ],
+        "body": "业务模块\n\n供应商资料\n69\n供应商\n22\n启用\n22\n联系人\n21\n有信用资料\n22\n供应商已新增\n供应商资料\n搜索\n新增供应商\n编号\t中文名称\t英文名称\t国家/地区\t联系人\t状态\t入口\n\n编号\n\t\n中文名称\n\t\n英文名称\n\t\n国家/地区\n\t\n联系人\n\t\n状态\n\t\n入口\n\nUIQA533-S01\tUIQA533 无联系人模拟工厂\tUIQA533 boundary S\t中国\t未维护\t启用\t\n查看详情\n\nUIQA530-S-21\tUIQA530 测试供应商 21\tUIQA530 Demo S 21\t中国\tQA21\t启用\t\n查看详情\n\nUIQA530-S-20\tUIQA530 测试供应商 20\tUIQA530 Demo S 20\t中国\tQA20\t启用\t\n查看详情\n\nUIQA530-S-19\tUIQA530 测试供应商 19\tUIQA530 Demo S 19\t中国\tQA19\t启用\t\n查看详情\n\nUIQA530-S-18\tUIQA530 测试供应商 18\tUIQA530 Demo S 18\t中国\tQA18\t启用\t\n查看详情\n\nUIQA530-S-17\tUIQA530 测试供应商 17\tUIQA530 Demo S 17\t中国\tQA17\t启用\t\n查看详情\n\nUIQA530-S-16\tUIQA530 测试供应商 16\tUIQA530 Demo S 16\t中国\tQA16\t启用\t\n查看详情\n\nUIQA530-S-15\tUIQA530 测试供应商 15\tUIQA530 Demo S 15\t中国\tQA15\t启用\t\n查看详情\n\nUIQA530-S-14\tUIQA530 测试供应商 14\tUIQA530 Demo S 14\t中国\tQA14\t启用\t\n查看详情\n\nUIQA530-S-13\tUIQA530 测试供应商 13\tUIQA530 Demo S 13\t中国\tQA13\t启用\t\n查看详情\n\nUIQA530-S-12\tUIQA530 测试供应商 12\tUIQA530 Demo S 12\t中国\tQA12\t启用\t\n查看详情\n\nUIQA530-S-11\tUIQA530 测试供应商 11\tUIQA530 Demo S 11\t中国\tQA11\t启用\t\n查看详情\n\nUIQA530-S-10\tUIQA530 测试供应商 10\tUIQA530 Demo S 10\t中国\tQA10\t启用\t\n查看详情\n\nUIQA530-S-09\tUIQA530 测试供应商 09\tUIQA530 Demo S 09\t中国\tQA09\t启用\t\n查看详情\n\nUIQA530-S-08\tUIQA530 测试供应商 08\tUIQA530 Demo S 08\t中国\tQA08\t启用\t\n查看详情\n\nUIQA530-S-07\tUIQA530 测试供应商 07\tUIQA530 Demo S 07\t中国\tQA07\t启用\t\n查看详情\n\nUIQA530-S-06\tUIQA530 测试供应商 06\tUIQA530 Demo S 06\t中国\tQA06\t启用\t\n查看详情\n\nUIQA530-S-05\tUIQA530 测试供应商 05\tUIQA530 Demo S 05\t中国\tQA05\t启用\t\n查看详情\n\nUIQA530-S-04\tUIQA530 测试供应商 04\tUIQA530 Demo S 04\t中国\tQA04\t启用\t\n查看详情\n\nUIQA530-S-03\tUIQA530 测试供应商 03\tUIQA530 Demo S 03\t中国\tQA03\t启用\t\n查看详情\n\nUIQA530-S-02\tUIQA530 测试供应商 02\tUIQA530 Demo S 02\t中国\tQA02\t启用\t\n查看详情\n\nUIQA530-S-01\tUIQA530 测试供应商 01\tUIQA530 Demo S 01\t中国\tQA01\t启用\t\n查看详情\n共 22 条\n1\n50 条/页",
+        "buttons": [
+          [
+            "69",
+            false
+          ],
+          [
+            "系统设置",
+            false
+          ],
+          [
+            "查询供应商",
+            false
+          ],
+          [
+            "新增供应商",
+            false
+          ],
+          [
+            "高级筛选",
+            false
+          ],
+          [
+            "设置列视图",
+            false
+          ],
+          [
+            "UIQA533-S01",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "UIQA530-S-21",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "UIQA530-S-20",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "UIQA530-S-19",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "UIQA530-S-18",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "UIQA530-S-17",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "UIQA530-S-16",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "UIQA530-S-15",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "UIQA530-S-14",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "UIQA530-S-13",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "UIQA530-S-12",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "UIQA530-S-11",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "UIQA530-S-10",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "UIQA530-S-09",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "UIQA530-S-08",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "UIQA530-S-07",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "UIQA530-S-06",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "UIQA530-S-05",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "UIQA530-S-04",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "UIQA530-S-03",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "UIQA530-S-02",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "UIQA530-S-01",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            null,
+            true
+          ],
+          [
+            null,
+            true
+          ]
+        ],
+        "tables": [
+          {
+            "heads": [
+              "编号",
+              "中文名称",
+              "英文名称",
+              "国家/地区",
+              "联系人",
+              "状态",
+              "入口"
+            ],
+            "rows": [
+              "UIQA533-S01 UIQA533 无联系人模拟工厂 UIQA533 boundary S 中国 未维护 启用 查看详情",
+              "UIQA530-S-21 UIQA530 测试供应商 21 UIQA530 Demo S 21 中国 QA21 启用 查看详情",
+              "UIQA530-S-20 UIQA530 测试供应商 20 UIQA530 Demo S 20 中国 QA20 启用 查看详情",
+              "UIQA530-S-19 UIQA530 测试供应商 19 UIQA530 Demo S 19 中国 QA19 启用 查看详情",
+              "UIQA530-S-18 UIQA530 测试供应商 18 UIQA530 Demo S 18 中国 QA18 启用 查看详情",
+              "UIQA530-S-17 UIQA530 测试供应商 17 UIQA530 Demo S 17 中国 QA17 启用 查看详情",
+              "UIQA530-S-16 UIQA530 测试供应商 16 UIQA530 Demo S 16 中国 QA16 启用 查看详情",
+              "UIQA530-S-15 UIQA530 测试供应商 15 UIQA530 Demo S 15 中国 QA15 启用 查看详情",
+              "UIQA530-S-14 UIQA530 测试供应商 14 UIQA530 Demo S 14 中国 QA14 启用 查看详情",
+              "UIQA530-S-13 UIQA530 测试供应商 13 UIQA530 Demo S 13 中国 QA13 启用 查看详情",
+              "UIQA530-S-12 UIQA530 测试供应商 12 UIQA530 Demo S 12 中国 QA12 启用 查看详情",
+              "UIQA530-S-11 UIQA530 测试供应商 11 UIQA530 Demo S 11 中国 QA11 启用 查看详情",
+              "UIQA530-S-10 UIQA530 测试供应商 10 UIQA530 Demo S 10 中国 QA10 启用 查看详情",
+              "UIQA530-S-09 UIQA530 测试供应商 09 UIQA530 Demo S 09 中国 QA09 启用 查看详情",
+              "UIQA530-S-08 UIQA530 测试供应商 08 UIQA530 Demo S 08 中国 QA08 启用 查看详情",
+              "UIQA530-S-07 UIQA530 测试供应商 07 UIQA530 Demo S 07 中国 QA07 启用 查看详情",
+              "UIQA530-S-06 UIQA530 测试供应商 06 UIQA530 Demo S 06 中国 QA06 启用 查看详情",
+              "UIQA530-S-05 UIQA530 测试供应商 05 UIQA530 Demo S 05 中国 QA05 启用 查看详情",
+              "UIQA530-S-04 UIQA530 测试供应商 04 UIQA530 Demo S 04 中国 QA04 启用 查看详情",
+              "UIQA530-S-03 UIQA530 测试供应商 03 UIQA530 Demo S 03 中国 QA03 启用 查看详情",
+              "UIQA530-S-02 UIQA530 测试供应商 02 UIQA530 Demo S 02 中国 QA02 启用 查看详情",
+              "UIQA530-S-01 UIQA530 测试供应商 01 UIQA530 Demo S 01 中国 QA01 启用 查看详情"
+            ],
+            "pager": "共 22 条\n1\n50 条/页",
+            "sorting": 0
+          }
+        ]
+      },
+      "dialog": null
+    },
+    "note": [
+      "供应商已新增"
+    ],
+    "saved": "UIQA533-S01 UIQA533 无联系人模拟工厂 UIQA533 boundary S 中国 未维护 启用 查看详情"
+  },
+  {
+    "route": "/masterdata/customers",
+    "code": "UIQA533-C01",
+    "cn": "UIQA533 仅中文名模拟客户",
+    "before": 21,
+    "form": {
+      "text": "新增客户\n编号\n*\n中文名称\n*\n英文名称\n*\n国家/地区\n*\n状态\n启用\n网站\n地址\n信用资料\n信用等级\nA\n授信额度\n币种\n账期\n风险备注\n首个联系人\n姓名\n职务\n邮箱\n电话\n主要联系人\n取消\n新增客户",
+      "fields": [
+        [
+          "编号",
+          null,
+          "partner-field-code",
+          "text",
+          false,
+          "UIQA533-C01"
+        ],
+        [
+          "中文名称",
+          null,
+          "partner-field-cn_name",
+          "text",
+          false,
+          "UIQA533 仅中文名模拟客户"
+        ],
+        [
+          "英文名称",
+          null,
+          "partner-field-en_name",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "国家/地区",
+          null,
+          "partner-field-country",
+          "text",
+          false,
+          "中国"
+        ],
+        [
+          "状态",
+          null,
+          "_r_r_",
+          "search",
+          false,
+          "启用"
+        ],
+        [
+          "网站",
+          null,
+          "",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "地址",
+          null,
+          "",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "信用等级",
+          null,
+          "_r_t_",
+          "search",
+          false,
+          "A"
+        ],
+        [
+          "授信额度",
+          null,
+          "",
+          "number",
+          false,
+          ""
+        ],
+        [
+          "币种",
+          null,
+          "",
+          "text",
+          false,
+          "USD"
+        ],
+        [
+          "账期",
+          null,
+          "",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "风险备注",
+          null,
+          "",
+          "textarea",
+          false,
+          ""
+        ],
+        [
+          "姓名",
+          null,
+          "",
+          "text",
+          false,
+          "QA533"
+        ],
+        [
+          "职务",
+          null,
+          "",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "邮箱",
+          null,
+          "",
+          "text",
+          false,
+          "c533@example.invalid"
+        ],
+        [
+          "电话",
+          null,
+          "",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "",
+          null,
+          "",
+          "checkbox",
+          false,
+          true
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "取消",
+          false,
+          "button"
+        ],
+        [
+          "新增客户",
+          false,
+          "submit"
+        ]
+      ]
+    },
+    "shot": "screenshots/edge-form-C-1440.png",
+    "after": {
+      "url": "http://127.0.0.1:18530/masterdata/customers",
+      "time": "2026-12-18T13:05:23.470Z",
+      "shot": "screenshots/edge-done-C-1440.png",
+      "info": {
+        "route": "/masterdata/customers",
+        "size": [
+          1440,
+          900
+        ],
+        "body": "业务模块\n\n客户资料和订单要求\n69\n客户\n21\n启用\n21\n联系人\n21\n有信用资料\n21\n客户资料\n搜索\n新增客户\n编号\t中文名称\t英文名称\t国家/地区\t联系人\t状态\t入口\n\n编号\n\t\n中文名称\n\t\n英文名称\n\t\n国家/地区\n\t\n联系人\n\t\n状态\n\t\n入口\n\nUIQA530-C-21\tUIQA530 测试客户 21\tUIQA530 Demo C 21\t中国\tQA21\t启用\t\n查看详情\n\nUIQA530-C-20\tUIQA530 测试客户 20\tUIQA530 Demo C 20\t中国\tQA20\t启用\t\n查看详情\n\nUIQA530-C-19\tUIQA530 测试客户 19\tUIQA530 Demo C 19\t中国\tQA19\t启用\t\n查看详情\n\nUIQA530-C-18\tUIQA530 测试客户 18\tUIQA530 Demo C 18\t中国\tQA18\t启用\t\n查看详情\n\nUIQA530-C-17\tUIQA530 测试客户 17\tUIQA530 Demo C 17\t中国\tQA17\t启用\t\n查看详情\n\nUIQA530-C-16\tUIQA530 测试客户 16\tUIQA530 Demo C 16\t中国\tQA16\t启用\t\n查看详情\n\nUIQA530-C-15\tUIQA530 测试客户 15\tUIQA530 Demo C 15\t中国\tQA15\t启用\t\n查看详情\n\nUIQA530-C-14\tUIQA530 测试客户 14\tUIQA530 Demo C 14\t中国\tQA14\t启用\t\n查看详情\n\nUIQA530-C-13\tUIQA530 测试客户 13\tUIQA530 Demo C 13\t中国\tQA13\t启用\t\n查看详情\n\nUIQA530-C-12\tUIQA530 测试客户 12\tUIQA530 Demo C 12\t中国\tQA12\t启用\t\n查看详情\n\nUIQA530-C-11\tUIQA530 测试客户 11\tUIQA530 Demo C 11\t中国\tQA11\t启用\t\n查看详情\n\nUIQA530-C-10\tUIQA530 测试客户 10\tUIQA530 Demo C 10\t中国\tQA10\t启用\t\n查看详情\n\nUIQA530-C-09\tUIQA530 测试客户 09\tUIQA530 Demo C 09\t中国\tQA09\t启用\t\n查看详情\n\nUIQA530-C-08\tUIQA530 测试客户 08\tUIQA530 Demo C 08\t中国\tQA08\t启用\t\n查看详情\n\nUIQA530-C-07\tUIQA530 测试客户 07\tUIQA530 Demo C 07\t中国\tQA07\t启用\t\n查看详情\n\nUIQA530-C-06\tUIQA530 测试客户 06\tUIQA530 Demo C 06\t中国\tQA06\t启用\t\n查看详情\n\nUIQA530-C-05\tUIQA530 测试客户 05\tUIQA530 Demo C 05\t中国\tQA05\t启用\t\n查看详情\n\nUIQA530-C-04\tUIQA530 测试客户 04\tUIQA530 Demo C 04\t中国\tQA04\t启用\t\n查看详情\n\nUIQA530-C-03\tUIQA530 测试客户 03\tUIQA530 Demo C 03\t中国\tQA03\t启用\t\n查看详情\n\nUIQA530-C-02\tUIQA530 测试客户 02\tUIQA530 Demo C 02\t中国\tQA02\t启用\t\n查看详情\n\nUIQA530-C-01\tUIQA530 测试客户 01\tUIQA530 Demo C 01\t中国\tQA01\t启用\t\n查看详情\n共 21 条\n1\n50 条/页",
+        "buttons": [
+          [
+            "69",
+            false
+          ],
+          [
+            "系统设置",
+            false
+          ],
+          [
+            "查询客户",
+            false
+          ],
+          [
+            "新增客户",
+            false
+          ],
+          [
+            "高级筛选",
+            false
+          ],
+          [
+            "设置列视图",
+            false
+          ],
+          [
+            "UIQA530-C-21",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "UIQA530-C-20",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "UIQA530-C-19",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "UIQA530-C-18",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "UIQA530-C-17",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "UIQA530-C-16",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "UIQA530-C-15",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "UIQA530-C-14",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "UIQA530-C-13",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "UIQA530-C-12",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "UIQA530-C-11",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "UIQA530-C-10",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "UIQA530-C-09",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "UIQA530-C-08",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "UIQA530-C-07",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "UIQA530-C-06",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "UIQA530-C-05",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "UIQA530-C-04",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "UIQA530-C-03",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "UIQA530-C-02",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "UIQA530-C-01",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            null,
+            true
+          ],
+          [
+            null,
+            true
+          ]
+        ],
+        "tables": [
+          {
+            "heads": [
+              "编号",
+              "中文名称",
+              "英文名称",
+              "国家/地区",
+              "联系人",
+              "状态",
+              "入口"
+            ],
+            "rows": [
+              "UIQA530-C-21 UIQA530 测试客户 21 UIQA530 Demo C 21 中国 QA21 启用 查看详情",
+              "UIQA530-C-20 UIQA530 测试客户 20 UIQA530 Demo C 20 中国 QA20 启用 查看详情",
+              "UIQA530-C-19 UIQA530 测试客户 19 UIQA530 Demo C 19 中国 QA19 启用 查看详情",
+              "UIQA530-C-18 UIQA530 测试客户 18 UIQA530 Demo C 18 中国 QA18 启用 查看详情",
+              "UIQA530-C-17 UIQA530 测试客户 17 UIQA530 Demo C 17 中国 QA17 启用 查看详情",
+              "UIQA530-C-16 UIQA530 测试客户 16 UIQA530 Demo C 16 中国 QA16 启用 查看详情",
+              "UIQA530-C-15 UIQA530 测试客户 15 UIQA530 Demo C 15 中国 QA15 启用 查看详情",
+              "UIQA530-C-14 UIQA530 测试客户 14 UIQA530 Demo C 14 中国 QA14 启用 查看详情",
+              "UIQA530-C-13 UIQA530 测试客户 13 UIQA530 Demo C 13 中国 QA13 启用 查看详情",
+              "UIQA530-C-12 UIQA530 测试客户 12 UIQA530 Demo C 12 中国 QA12 启用 查看详情",
+              "UIQA530-C-11 UIQA530 测试客户 11 UIQA530 Demo C 11 中国 QA11 启用 查看详情",
+              "UIQA530-C-10 UIQA530 测试客户 10 UIQA530 Demo C 10 中国 QA10 启用 查看详情",
+              "UIQA530-C-09 UIQA530 测试客户 09 UIQA530 Demo C 09 中国 QA09 启用 查看详情",
+              "UIQA530-C-08 UIQA530 测试客户 08 UIQA530 Demo C 08 中国 QA08 启用 查看详情",
+              "UIQA530-C-07 UIQA530 测试客户 07 UIQA530 Demo C 07 中国 QA07 启用 查看详情",
+              "UIQA530-C-06 UIQA530 测试客户 06 UIQA530 Demo C 06 中国 QA06 启用 查看详情",
+              "UIQA530-C-05 UIQA530 测试客户 05 UIQA530 Demo C 05 中国 QA05 启用 查看详情",
+              "UIQA530-C-04 UIQA530 测试客户 04 UIQA530 Demo C 04 中国 QA04 启用 查看详情",
+              "UIQA530-C-03 UIQA530 测试客户 03 UIQA530 Demo C 03 中国 QA03 启用 查看详情",
+              "UIQA530-C-02 UIQA530 测试客户 02 UIQA530 Demo C 02 中国 QA02 启用 查看详情",
+              "UIQA530-C-01 UIQA530 测试客户 01 UIQA530 Demo C 01 中国 QA01 启用 查看详情"
+            ],
+            "pager": "共 21 条\n1\n50 条/页",
+            "sorting": 0
+          }
+        ],
+        "dialog": "新增客户\n编号\n*\n中文名称\n*\n英文名称\n*\n请填写英文名称\n国家/地区\n*\n状态\n启用\n网站\n地址\n信用资料\n信用等级\nA\n授信额度\n币种\n账期\n风险备注\n首个联系人\n姓名\n职务\n邮箱\n电话\n主要联系人\n取消\n新增客户"
+      },
+      "dialog": {
+        "text": "新增客户\n编号\n*\n中文名称\n*\n英文名称\n*\n请填写英文名称\n国家/地区\n*\n状态\n启用\n网站\n地址\n信用资料\n信用等级\nA\n授信额度\n币种\n账期\n风险备注\n首个联系人\n姓名\n职务\n邮箱\n电话\n主要联系人\n取消\n新增客户",
+        "fields": [
+          [
+            "编号",
+            null,
+            "partner-field-code",
+            "text",
+            false,
+            "UIQA533-C01"
+          ],
+          [
+            "中文名称",
+            null,
+            "partner-field-cn_name",
+            "text",
+            false,
+            "UIQA533 仅中文名模拟客户"
+          ],
+          [
+            "英文名称",
+            null,
+            "partner-field-en_name",
+            "text",
+            false,
+            ""
+          ],
+          [
+            "国家/地区",
+            null,
+            "partner-field-country",
+            "text",
+            false,
+            "中国"
+          ],
+          [
+            "状态",
+            null,
+            "_r_r_",
+            "search",
+            false,
+            "启用"
+          ],
+          [
+            "网站",
+            null,
+            "",
+            "text",
+            false,
+            ""
+          ],
+          [
+            "地址",
+            null,
+            "",
+            "text",
+            false,
+            ""
+          ],
+          [
+            "信用等级",
+            null,
+            "_r_t_",
+            "search",
+            false,
+            "A"
+          ],
+          [
+            "授信额度",
+            null,
+            "",
+            "number",
+            false,
+            ""
+          ],
+          [
+            "币种",
+            null,
+            "",
+            "text",
+            false,
+            "USD"
+          ],
+          [
+            "账期",
+            null,
+            "",
+            "text",
+            false,
+            ""
+          ],
+          [
+            "风险备注",
+            null,
+            "",
+            "textarea",
+            false,
+            ""
+          ],
+          [
+            "姓名",
+            null,
+            "",
+            "text",
+            false,
+            "QA533"
+          ],
+          [
+            "职务",
+            null,
+            "",
+            "text",
+            false,
+            ""
+          ],
+          [
+            "邮箱",
+            null,
+            "",
+            "text",
+            false,
+            "c533@example.invalid"
+          ],
+          [
+            "电话",
+            null,
+            "",
+            "text",
+            false,
+            ""
+          ],
+          [
+            "",
+            null,
+            "",
+            "checkbox",
+            false,
+            true
+          ]
+        ],
+        "buttons": [
+          [
+            "",
+            false,
+            "button"
+          ],
+          [
+            "取消",
+            false,
+            "button"
+          ],
+          [
+            "新增客户",
+            false,
+            "submit"
+          ]
+        ]
+      }
+    },
+    "note": [
+      "请填写英文名称"
+    ]
+  },
+  {
+    "route": "/masterdata/partners",
+    "code": "UIQA533-B01",
+    "cn": "UIQA533 无地址停用货代",
+    "before": 21,
+    "form": {
+      "text": "新增合作伙伴\n编号\n*\n中文名称\n*\n英文名称\n*\n合作伙伴类型\n*\n货代公司\n国家/地区\n*\n状态\n停用\n停用\n网站\n地址\n首个联系人\n姓名\n职务\n邮箱\n电话\n主要联系人\n取消\n新增合作伙伴",
+      "fields": [
+        [
+          "编号",
+          null,
+          "partner-field-code",
+          "text",
+          false,
+          "UIQA533-B01"
+        ],
+        [
+          "中文名称",
+          null,
+          "partner-field-cn_name",
+          "text",
+          false,
+          "UIQA533 无地址停用货代"
+        ],
+        [
+          "英文名称",
+          null,
+          "partner-field-en_name",
+          "text",
+          false,
+          "UIQA533 boundary B"
+        ],
+        [
+          "合作伙伴类型",
+          null,
+          "partner-field-partner_type",
+          "search",
+          false,
+          "货代公司"
+        ],
+        [
+          "国家/地区",
+          null,
+          "partner-field-country",
+          "text",
+          false,
+          "中国"
+        ],
+        [
+          "状态",
+          null,
+          "_r_t_",
+          "search",
+          false,
+          "停用"
+        ],
+        [
+          "网站",
+          null,
+          "",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "地址",
+          null,
+          "",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "姓名",
+          null,
+          "",
+          "text",
+          false,
+          "QA533"
+        ],
+        [
+          "职务",
+          null,
+          "",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "邮箱",
+          null,
+          "",
+          "text",
+          false,
+          "b533@example.invalid"
+        ],
+        [
+          "电话",
+          null,
+          "",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "",
+          null,
+          "",
+          "checkbox",
+          false,
+          true
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "取消",
+          false,
+          "button"
+        ],
+        [
+          "新增合作伙伴",
+          false,
+          "submit"
+        ]
+      ]
+    },
+    "shot": "screenshots/edge-form-B-1440.png",
+    "after": {
+      "url": "http://127.0.0.1:18530/masterdata/partners",
+      "time": "2026-12-18T13:05:28.284Z",
+      "shot": "screenshots/edge-done-B-1440.png",
+      "info": {
+        "route": "/masterdata/partners",
+        "size": [
+          1440,
+          900
+        ],
+        "body": "业务模块\n\n合作伙伴\n69\n合作伙伴\n22\n启用\n21\n联系人\n22\n类型数\n1\n合作伙伴已新增\n合作伙伴资料\n搜索\n新增合作伙伴\n编号\t中文名称\t英文名称\t类型\t国家/地区\t联系人\t状态\t入口\n\n编号\n\t\n中文名称\n\t\n英文名称\n\t\n类型\n\t\n国家/地区\n\t\n联系人\n\t\n状态\n\t\n入口\n\nUIQA533-B01\tUIQA533 无地址停用货代\tUIQA533 boundary B\t货代公司\t中国\tQA533\t停用\t\n查看详情\n\nUIQA530-B-21\tUIQA530 测试货代 21\tUIQA530 Demo B 21\t货代公司\t中国\tQA21\t启用\t\n查看详情\n\nUIQA530-B-20\tUIQA530 测试货代 20\tUIQA530 Demo B 20\t货代公司\t中国\tQA20\t启用\t\n查看详情\n\nUIQA530-B-19\tUIQA530 测试货代 19\tUIQA530 Demo B 19\t货代公司\t中国\tQA19\t启用\t\n查看详情\n\nUIQA530-B-18\tUIQA530 测试货代 18\tUIQA530 Demo B 18\t货代公司\t中国\tQA18\t启用\t\n查看详情\n\nUIQA530-B-17\tUIQA530 测试货代 17\tUIQA530 Demo B 17\t货代公司\t中国\tQA17\t启用\t\n查看详情\n\nUIQA530-B-16\tUIQA530 测试货代 16\tUIQA530 Demo B 16\t货代公司\t中国\tQA16\t启用\t\n查看详情\n\nUIQA530-B-15\tUIQA530 测试货代 15\tUIQA530 Demo B 15\t货代公司\t中国\tQA15\t启用\t\n查看详情\n\nUIQA530-B-14\tUIQA530 测试货代 14\tUIQA530 Demo B 14\t货代公司\t中国\tQA14\t启用\t\n查看详情\n\nUIQA530-B-13\tUIQA530 测试货代 13\tUIQA530 Demo B 13\t货代公司\t中国\tQA13\t启用\t\n查看详情\n\nUIQA530-B-12\tUIQA530 测试货代 12\tUIQA530 Demo B 12\t货代公司\t中国\tQA12\t启用\t\n查看详情\n\nUIQA530-B-11\tUIQA530 测试货代 11\tUIQA530 Demo B 11\t货代公司\t中国\tQA11\t启用\t\n查看详情\n\nUIQA530-B-10\tUIQA530 测试货代 10\tUIQA530 Demo B 10\t货代公司\t中国\tQA10\t启用\t\n查看详情\n\nUIQA530-B-09\tUIQA530 测试货代 09\tUIQA530 Demo B 09\t货代公司\t中国\tQA09\t启用\t\n查看详情\n\nUIQA530-B-08\tUIQA530 测试货代 08\tUIQA530 Demo B 08\t货代公司\t中国\tQA08\t启用\t\n查看详情\n\nUIQA530-B-07\tUIQA530 测试货代 07\tUIQA530 Demo B 07\t货代公司\t中国\tQA07\t启用\t\n查看详情\n\nUIQA530-B-06\tUIQA530 测试货代 06\tUIQA530 Demo B 06\t货代公司\t中国\tQA06\t启用\t\n查看详情\n\nUIQA530-B-05\tUIQA530 测试货代 05\tUIQA530 Demo B 05\t货代公司\t中国\tQA05\t启用\t\n查看详情\n\nUIQA530-B-04\tUIQA530 测试货代 04\tUIQA530 Demo B 04\t货代公司\t中国\tQA04\t启用\t\n查看详情\n\nUIQA530-B-03\tUIQA530 测试货代 03\tUIQA530 Demo B 03\t货代公司\t中国\tQA03\t启用\t\n查看详情\n\nUIQA530-B-02\tUIQA530 测试货代 02\tUIQA530 Demo B 02\t货代公司\t中国\tQA02\t启用\t\n查看详情\n\nUIQA530-B-01\tUIQA530 测试货代 01\tUIQA530 Demo B 01\t货代公司\t中国\tQA01\t启用\t\n查看详情\n共 22 条\n1\n50 条/页",
+        "buttons": [
+          [
+            "69",
+            false
+          ],
+          [
+            "系统设置",
+            false
+          ],
+          [
+            "查询合作伙伴",
+            false
+          ],
+          [
+            "新增合作伙伴",
+            false
+          ],
+          [
+            "高级筛选",
+            false
+          ],
+          [
+            "设置列视图",
+            false
+          ],
+          [
+            "UIQA533-B01",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "UIQA530-B-21",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "UIQA530-B-20",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "UIQA530-B-19",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "UIQA530-B-18",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "UIQA530-B-17",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "UIQA530-B-16",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "UIQA530-B-15",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "UIQA530-B-14",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "UIQA530-B-13",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "UIQA530-B-12",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "UIQA530-B-11",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "UIQA530-B-10",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "UIQA530-B-09",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "UIQA530-B-08",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "UIQA530-B-07",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "UIQA530-B-06",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "UIQA530-B-05",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "UIQA530-B-04",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "UIQA530-B-03",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "UIQA530-B-02",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "UIQA530-B-01",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            null,
+            true
+          ],
+          [
+            null,
+            true
+          ]
+        ],
+        "tables": [
+          {
+            "heads": [
+              "编号",
+              "中文名称",
+              "英文名称",
+              "类型",
+              "国家/地区",
+              "联系人",
+              "状态",
+              "入口"
+            ],
+            "rows": [
+              "UIQA533-B01 UIQA533 无地址停用货代 UIQA533 boundary B 货代公司 中国 QA533 停用 查看详情",
+              "UIQA530-B-21 UIQA530 测试货代 21 UIQA530 Demo B 21 货代公司 中国 QA21 启用 查看详情",
+              "UIQA530-B-20 UIQA530 测试货代 20 UIQA530 Demo B 20 货代公司 中国 QA20 启用 查看详情",
+              "UIQA530-B-19 UIQA530 测试货代 19 UIQA530 Demo B 19 货代公司 中国 QA19 启用 查看详情",
+              "UIQA530-B-18 UIQA530 测试货代 18 UIQA530 Demo B 18 货代公司 中国 QA18 启用 查看详情",
+              "UIQA530-B-17 UIQA530 测试货代 17 UIQA530 Demo B 17 货代公司 中国 QA17 启用 查看详情",
+              "UIQA530-B-16 UIQA530 测试货代 16 UIQA530 Demo B 16 货代公司 中国 QA16 启用 查看详情",
+              "UIQA530-B-15 UIQA530 测试货代 15 UIQA530 Demo B 15 货代公司 中国 QA15 启用 查看详情",
+              "UIQA530-B-14 UIQA530 测试货代 14 UIQA530 Demo B 14 货代公司 中国 QA14 启用 查看详情",
+              "UIQA530-B-13 UIQA530 测试货代 13 UIQA530 Demo B 13 货代公司 中国 QA13 启用 查看详情",
+              "UIQA530-B-12 UIQA530 测试货代 12 UIQA530 Demo B 12 货代公司 中国 QA12 启用 查看详情",
+              "UIQA530-B-11 UIQA530 测试货代 11 UIQA530 Demo B 11 货代公司 中国 QA11 启用 查看详情",
+              "UIQA530-B-10 UIQA530 测试货代 10 UIQA530 Demo B 10 货代公司 中国 QA10 启用 查看详情",
+              "UIQA530-B-09 UIQA530 测试货代 09 UIQA530 Demo B 09 货代公司 中国 QA09 启用 查看详情",
+              "UIQA530-B-08 UIQA530 测试货代 08 UIQA530 Demo B 08 货代公司 中国 QA08 启用 查看详情",
+              "UIQA530-B-07 UIQA530 测试货代 07 UIQA530 Demo B 07 货代公司 中国 QA07 启用 查看详情",
+              "UIQA530-B-06 UIQA530 测试货代 06 UIQA530 Demo B 06 货代公司 中国 QA06 启用 查看详情",
+              "UIQA530-B-05 UIQA530 测试货代 05 UIQA530 Demo B 05 货代公司 中国 QA05 启用 查看详情",
+              "UIQA530-B-04 UIQA530 测试货代 04 UIQA530 Demo B 04 货代公司 中国 QA04 启用 查看详情",
+              "UIQA530-B-03 UIQA530 测试货代 03 UIQA530 Demo B 03 货代公司 中国 QA03 启用 查看详情",
+              "UIQA530-B-02 UIQA530 测试货代 02 UIQA530 Demo B 02 货代公司 中国 QA02 启用 查看详情",
+              "UIQA530-B-01 UIQA530 测试货代 01 UIQA530 Demo B 01 货代公司 中国 QA01 启用 查看详情"
+            ],
+            "pager": "共 22 条\n1\n50 条/页",
+            "sorting": 0
+          }
+        ]
+      },
+      "dialog": null
+    },
+    "note": [
+      "合作伙伴已新增"
+    ],
+    "saved": "UIQA533-B01 UIQA533 无地址停用货代 UIQA533 boundary B 货代公司 中国 QA533 停用 查看详情"
+  },
+  {
+    "route": "/masterdata/products",
+    "code": "UIQA533-P01",
+    "cn": "UIQA533 缺规格零税率围巾",
+    "before": 21,
+    "form": {
+      "text": "新增商品\n产品编号\n*\n商品单位\n*\n中文名称\n*\n英文名称\n*\n规格\n型号\n海关编码\n*\n税率\n%\n按百分比填写，例如 13 表示 13%\n退税率\n%\n按百分比填写，例如 13 表示 13%\n状态\n启用\n商品图片\n共 0 张\n添加图片\n\n支持 PNG、JPG，图片需小于 2MB；第一张为主图，点击缩略图可更换。\n\n包装资料\n*\n首个配件，可留空后续追加\n配件名称\n单耗\n配件单位\n默认供应商\n输入关键词搜索\n采购拆分\n按供应商分单\n取消\n新增商品",
+      "fields": [
+        [
+          "产品编号",
+          null,
+          "product-field-code",
+          "text",
+          false,
+          "UIQA533-P01"
+        ],
+        [
+          "商品单位",
+          null,
+          "product-field-unit",
+          "text",
+          false,
+          "pcs"
+        ],
+        [
+          "中文名称",
+          null,
+          "product-field-cn_name",
+          "text",
+          false,
+          "UIQA533 缺规格零税率围巾"
+        ],
+        [
+          "英文名称",
+          null,
+          "product-field-en_name",
+          "text",
+          false,
+          "UIQA533 boundary P"
+        ],
+        [
+          "规格",
+          null,
+          "",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "型号",
+          null,
+          "",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "海关编码",
+          null,
+          "product-field-customs_code",
+          "text",
+          false,
+          "0000000000"
+        ],
+        [
+          "税率",
+          null,
+          "",
+          "text",
+          false,
+          "0.00"
+        ],
+        [
+          "退税率",
+          null,
+          "",
+          "text",
+          false,
+          "0"
+        ],
+        [
+          "状态",
+          null,
+          "_r_15_",
+          "search",
+          false,
+          "启用"
+        ],
+        [
+          "包装资料",
+          null,
+          "product-field-package_info",
+          "textarea",
+          false,
+          "仅测试零税率及规格留空"
+        ],
+        [
+          "配件名称",
+          null,
+          "product-field-accessory_name",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "单耗",
+          null,
+          "product-field-accessory_unit_consumption",
+          "number",
+          false,
+          "1"
+        ],
+        [
+          "配件单位",
+          null,
+          "",
+          "text",
+          false,
+          "pcs"
+        ],
+        [
+          "默认供应商",
+          "默认供应商",
+          "_r_17_",
+          "search",
+          false,
+          "输入关键词搜索"
+        ],
+        [
+          "采购拆分",
+          null,
+          "_r_19_",
+          "search",
+          false,
+          "按供应商分单"
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "取消",
+          false,
+          "button"
+        ],
+        [
+          "新增商品",
+          false,
+          "submit"
+        ]
+      ]
+    },
+    "shot": "screenshots/edge-form-P-1440.png",
+    "after": {
+      "url": "http://127.0.0.1:18530/masterdata/products",
+      "time": "2026-12-18T13:05:55.311Z",
+      "shot": "screenshots/edge-done-P-1440.png",
+      "info": {
+        "route": "/masterdata/products",
+        "size": [
+          1440,
+          900
+        ],
+        "body": "业务模块\n\n商品资料\n69\n商品\n22\n配件明细\n0\n有图商品\n1 件\n已新增商品 UIQA533-P01\n商品资料\n搜索\n状态\n全部状态\n新增商品\n导入\n导出\n\t编号\t中文名称\t英文名称\t海关编码\t单位\t状态\t配件\t入口\n\n\t\n编号\n\t\n中文名称\n\t\n英文名称\n\t\n海关编码\n\t\n单位\n\t\n状态\n\t\n配件\n\t\n入口\n\n\n\tUIQA533-P01\tUIQA533 缺规格零税率围巾\tUIQA533 boundary P\t0000000000\tpcs\t启用\t0\t\n查看详情\n\n\n\tUIQA530-P-21\tUIQA530 验收围巾 21\tUIQA530 Sample Scarf 21\t0000000000\tpcs\t启用\t0\t\n查看详情\n\n\n\tUIQA530-P-20\tUIQA530 验收围巾 20\tUIQA530 Sample Scarf 20\t0000000000\tpcs\t启用\t0\t\n查看详情\n\n\n\tUIQA530-P-19\tUIQA530 验收围巾 19\tUIQA530 Sample Scarf 19\t0000000000\tpcs\t启用\t0\t\n查看详情\n\n\n\tUIQA530-P-18\tUIQA530 验收围巾 18\tUIQA530 Sample Scarf 18\t0000000000\tpcs\t启用\t0\t\n查看详情\n\n\n\tUIQA530-P-17\tUIQA530 验收围巾 17\tUIQA530 Sample Scarf 17\t0000000000\tpcs\t启用\t0\t\n查看详情\n\n\n\tUIQA530-P-16\tUIQA530 验收围巾 16\tUIQA530 Sample Scarf 16\t0000000000\tpcs\t启用\t0\t\n查看详情\n\n\n\tUIQA530-P-15\tUIQA530 验收围巾 15\tUIQA530 Sample Scarf 15\t0000000000\tpcs\t启用\t0\t\n查看详情\n\n\n\tUIQA530-P-14\tUIQA530 验收围巾 14\tUIQA530 Sample Scarf 14\t0000000000\tpcs\t启用\t0\t\n查看详情\n\n\n\tUIQA530-P-13\tUIQA530 验收围巾 13\tUIQA530 Sample Scarf 13\t0000000000\tpcs\t启用\t0\t\n查看详情\n\n\n\tUIQA530-P-12\tUIQA530 验收围巾 12\tUIQA530 Sample Scarf 12\t0000000000\tpcs\t启用\t0\t\n查看详情\n\n\n\tUIQA530-P-11\tUIQA530 验收围巾 11\tUIQA530 Sample Scarf 11\t0000000000\tpcs\t启用\t0\t\n查看详情\n\n\n\tUIQA530-P-10\tUIQA530 验收围巾 10\tUIQA530 Sample Scarf 10\t0000000000\tpcs\t启用\t0\t\n查看详情\n\n\n\tUIQA530-P-09\tUIQA530 验收围巾 09\tUIQA530 Sample Scarf 09\t0000000000\tpcs\t启用\t0\t\n查看详情\n\n\n\tUIQA530-P-08\tUIQA530 验收围巾 08\tUIQA530 Sample Scarf 08\t0000000000\tpcs\t启用\t0\t\n查看详情\n\n\n\tUIQA530-P-07\tUIQA530 验收围巾 07\tUIQA530 Sample Scarf 07\t0000000000\tpcs\t启用\t0\t\n查看详情\n\n\n\tUIQA530-P-06\tUIQA530 验收围巾 06\tUIQA530 Sample Scarf 06\t0000000000\tpcs\t启用\t0\t\n查看详情\n\n\n\tUIQA530-P-05\tUIQA530 验收围巾 05\tUIQA530 Sample Scarf 05\t0000000000\tpcs\t启用\t0\t\n查看详情\n\n\n\tUIQA530-P-04\tUIQA530 验收围巾 04\tUIQA530 Sample Scarf 04\t0000000000\tpcs\t启用\t0\t\n查看详情\n\n\n\tUIQA530-P-03\tUIQA530 验收围巾 03\tUIQA530 Sample Scarf 03\t0000000000\tpcs\t启用\t0\t\n查看详情\n\n\n\tUIQA530-P-02\tUIQA530 验收围巾 02\tUIQA530 Sample Scarf 02\t0000000000\tpcs\t启用\t0\t\n查看详情\n\n\n\tUIQA530-P-01\tUIQA530 验收围巾 01\tUIQA530 Sample Scarf 01\t0000000000\tpcs\t启用\t0\t\n查看详情\n共 22 条\n1\n50 条/页",
+        "buttons": [
+          [
+            "69",
+            false
+          ],
+          [
+            "系统设置",
+            false
+          ],
+          [
+            "查询商品",
+            false
+          ],
+          [
+            "新增商品",
+            false
+          ],
+          [
+            "导入",
+            false
+          ],
+          [
+            "导出",
+            false
+          ],
+          [
+            "设置列视图",
+            false
+          ],
+          [
+            "UIQA533-P01",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "UIQA530-P-21",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "UIQA530-P-20",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "UIQA530-P-19",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "UIQA530-P-18",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "UIQA530-P-17",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "UIQA530-P-16",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "UIQA530-P-15",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "UIQA530-P-14",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "UIQA530-P-13",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "UIQA530-P-12",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "UIQA530-P-11",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "UIQA530-P-10",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "UIQA530-P-09",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "UIQA530-P-08",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "UIQA530-P-07",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "UIQA530-P-06",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "UIQA530-P-05",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "UIQA530-P-04",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "UIQA530-P-03",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "UIQA530-P-02",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "UIQA530-P-01",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            null,
+            true
+          ],
+          [
+            null,
+            true
+          ]
+        ],
+        "tables": [
+          {
+            "heads": [
+              "",
+              "编号",
+              "中文名称",
+              "英文名称",
+              "海关编码",
+              "单位",
+              "状态",
+              "配件",
+              "入口"
+            ],
+            "rows": [
+              "UIQA533-P01 UIQA533 缺规格零税率围巾 UIQA533 boundary P 0000000000 pcs 启用 0 查看详情",
+              "UIQA530-P-21 UIQA530 验收围巾 21 UIQA530 Sample Scarf 21 0000000000 pcs 启用 0 查看详情",
+              "UIQA530-P-20 UIQA530 验收围巾 20 UIQA530 Sample Scarf 20 0000000000 pcs 启用 0 查看详情",
+              "UIQA530-P-19 UIQA530 验收围巾 19 UIQA530 Sample Scarf 19 0000000000 pcs 启用 0 查看详情",
+              "UIQA530-P-18 UIQA530 验收围巾 18 UIQA530 Sample Scarf 18 0000000000 pcs 启用 0 查看详情",
+              "UIQA530-P-17 UIQA530 验收围巾 17 UIQA530 Sample Scarf 17 0000000000 pcs 启用 0 查看详情",
+              "UIQA530-P-16 UIQA530 验收围巾 16 UIQA530 Sample Scarf 16 0000000000 pcs 启用 0 查看详情",
+              "UIQA530-P-15 UIQA530 验收围巾 15 UIQA530 Sample Scarf 15 0000000000 pcs 启用 0 查看详情",
+              "UIQA530-P-14 UIQA530 验收围巾 14 UIQA530 Sample Scarf 14 0000000000 pcs 启用 0 查看详情",
+              "UIQA530-P-13 UIQA530 验收围巾 13 UIQA530 Sample Scarf 13 0000000000 pcs 启用 0 查看详情",
+              "UIQA530-P-12 UIQA530 验收围巾 12 UIQA530 Sample Scarf 12 0000000000 pcs 启用 0 查看详情",
+              "UIQA530-P-11 UIQA530 验收围巾 11 UIQA530 Sample Scarf 11 0000000000 pcs 启用 0 查看详情",
+              "UIQA530-P-10 UIQA530 验收围巾 10 UIQA530 Sample Scarf 10 0000000000 pcs 启用 0 查看详情",
+              "UIQA530-P-09 UIQA530 验收围巾 09 UIQA530 Sample Scarf 09 0000000000 pcs 启用 0 查看详情",
+              "UIQA530-P-08 UIQA530 验收围巾 08 UIQA530 Sample Scarf 08 0000000000 pcs 启用 0 查看详情",
+              "UIQA530-P-07 UIQA530 验收围巾 07 UIQA530 Sample Scarf 07 0000000000 pcs 启用 0 查看详情",
+              "UIQA530-P-06 UIQA530 验收围巾 06 UIQA530 Sample Scarf 06 0000000000 pcs 启用 0 查看详情",
+              "UIQA530-P-05 UIQA530 验收围巾 05 UIQA530 Sample Scarf 05 0000000000 pcs 启用 0 查看详情",
+              "UIQA530-P-04 UIQA530 验收围巾 04 UIQA530 Sample Scarf 04 0000000000 pcs 启用 0 查看详情",
+              "UIQA530-P-03 UIQA530 验收围巾 03 UIQA530 Sample Scarf 03 0000000000 pcs 启用 0 查看详情",
+              "UIQA530-P-02 UIQA530 验收围巾 02 UIQA530 Sample Scarf 02 0000000000 pcs 启用 0 查看详情",
+              "UIQA530-P-01 UIQA530 验收围巾 01 UIQA530 Sample Scarf 01 0000000000 pcs 启用 0 查看详情"
+            ],
+            "pager": "共 22 条\n1\n50 条/页",
+            "sorting": 0
+          }
+        ]
+      },
+      "dialog": null
+    },
+    "note": [
+      "已新增商品 UIQA533-P01"
+    ],
+    "saved": "UIQA533-P01 UIQA533 缺规格零税率围巾 UIQA533 boundary P 0000000000 pcs 启用 0 查看详情"
+  }
+]

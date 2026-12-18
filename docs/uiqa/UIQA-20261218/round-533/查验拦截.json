@@ -1,0 +1,692 @@
+{
+  "start": {
+    "route": "/warehouse/inbound-orders",
+    "size": [
+      1440,
+      900
+    ],
+    "body": "业务模块\n\n入仓和库存确认\n93\n入库单\n21\n草稿\n18\n待审批\n1\n已审批\n2\n可用库存（库存查询）\n13.00\n待检库存（库存查询）\n0.00\n\n库存数量按库存搜索条件统计，不随单据筛选变化。\n\n入库单\n入库搜索\n单据状态\n全部状态\n入库模式\n全部模式\n供应商\n输入供应商编号或名称\n采购合同\n输入合同号或供应商\n查询\n生成/审批入库单\n入库单\t状态\t模式\t采购合同\t供应商\t入库日\t库位\t入口\n\n入库单\n\t\n状态\n\t\n模式\n\t\n采购合同\n\t\n供应商\n\t\n入库日\n\t\n库位\n\t\n入口\n\nXP-IN-ZUBNN2\t草稿\t正式入库\tPC-HPXNN9\tUIQA530 测试供应商 21\t2026-12-12\t公司仓库 / UIQA532-A01\t\n查看详情\n\nXP-IN-ZMW57P\t已审批\t正式入库\tPC-BBCMSM\tUIQA530 测试供应商 04\t2026-12-12\t公司仓库 / UIQA532-A01\t\n查看详情\n\nXP-IN-UQE424\t草稿\t正式入库\tPC-6AX4YM\tUIQA530 测试供应商 19\t2026-12-12\t公司仓库 / UIQA532-A01\t\n查看详情\n\nXP-IN-STRB5J\t草稿\t正式入库\tPC-GP8QT2\tUIQA530 测试供应商 05\t2026-12-12\t公司仓库 / UIQA532-A01\t\n查看详情\n\nXP-IN-RD2T8G\t草稿\t正式入库\tPC-GWQ6PA\tUIQA530 测试供应商 15\t2026-12-12\t公司仓库 / UIQA532-A01\t\n查看详情\n\nXP-IN-QTEDT7\t草稿\t正式入库\tPC-26N6PV\tUIQA530 测试供应商 12\t2026-12-12\t公司仓库 / UIQA532-A01\t\n查看详情\n\nXP-IN-QM2G2T\t草稿\t正式入库\tPC-PXXF6Q\tUIQA530 测试供应商 02\t2026-12-12\t公司仓库 / UIQA532-A01\t\n查看详情\n\nXP-IN-NV9CYS\t草稿\t正式入库\tPC-Z4CBTJ\tUIQA530 测试供应商 16\t2026-12-12\t公司仓库 / UIQA532-A01\t\n查看详情\n\nXP-IN-MTGGJ5\t草稿\t正式入库\tPC-CY8QJB\tUIQA530 测试供应商 08\t2026-12-12\t公司仓库 / UIQA532-A01\t\n查看详情\n\nXP-IN-BN4G88\t草稿\t正式入库\tPC-369ZTV\tUIQA530 测试供应商 20\t2026-12-12\t公司仓库 / UIQA532-A01\t\n查看详情\n\nXP-IN-BJ3XVN\t草稿\t正式入库\tPC-8NZT9K\tUIQA530 测试供应商 10\t2026-12-12\t公司仓库 / UIQA532-A01\t\n查看详情\n\nXP-IN-9USZ8E\t待审批\t正式入库\tPC-5XG7QQ\tUIQA530 测试供应商 03\t2026-12-12\t公司仓库 / UIQA532-A01\t\n查看详情\n\nXP-IN-7N3568\t草稿\t正式入库\tPC-SFYHTW\tUIQA530 测试供应商 18\t2026-12-12\t公司仓库 / UIQA532-A01\t\n查看详情\n\nXP-IN-7MRP3M\t草稿\t正式入库\tPC-2U4EYU\tUIQA530 测试供应商 17\t2026-12-12\t公司仓库 / UIQA532-A01\t\n查看详情\n\nXP-IN-6Y9B9K\t草稿\t正式入库\tPC-ZFDYJU\tUIQA530 测试供应商 14\t2026-12-12\t公司仓库 / UIQA532-A01\t\n查看详情\n\nXP-IN-5SXZTA\t草稿\t正式入库\tPC-MKS8R5\tUIQA530 测试供应商 07\t2026-12-12\t公司仓库 / UIQA532-A01\t\n查看详情\n\nXP-IN-4QKU5B\t草稿\t正式入库\tPC-VX8QC4\tUIQA530 测试供应商 13\t2026-12-12\t公司仓库 / UIQA532-A01\t\n查看详情\n\nXP-IN-3D4AWZ\t草稿\t正式入库\tPC-N2W3UR\tUIQA530 测试供应商 06\t2026-12-12\t公司仓库 / UIQA532-A01\t\n查看详情\n\nXP-IN-383Z7V\t已审批\t正式入库\tPC-FWJFPW\tUIQA530 测试供应商 01\t2026-12-12\t公司仓库 / UIQA532-A01\t\n查看详情\n\nXP-IN-2SRUWS\t草稿\t正式入库\tPC-RZJ7B2\tUIQA530 测试供应商 09\t2026-12-12\t公司仓库 / UIQA532-A01\t\n查看详情\n\nXP-IN-2NTQKW\t草稿\t正式入库\tPC-GJ2EE2\tUIQA530 测试供应商 11\t2026-12-12\t公司仓库 / UIQA532-A01\t\n查看详情\n共 21 条\n1\n50 条/页",
+    "buttons": [
+      [
+        "93",
+        false
+      ],
+      [
+        "系统设置",
+        false
+      ],
+      [
+        "查询",
+        false
+      ],
+      [
+        "生成/审批入库单",
+        false
+      ],
+      [
+        "XP-IN-ZUBNN2",
+        false
+      ],
+      [
+        "查看详情",
+        false
+      ],
+      [
+        "XP-IN-ZMW57P",
+        false
+      ],
+      [
+        "查看详情",
+        false
+      ],
+      [
+        "XP-IN-UQE424",
+        false
+      ],
+      [
+        "查看详情",
+        false
+      ],
+      [
+        "XP-IN-STRB5J",
+        false
+      ],
+      [
+        "查看详情",
+        false
+      ],
+      [
+        "XP-IN-RD2T8G",
+        false
+      ],
+      [
+        "查看详情",
+        false
+      ],
+      [
+        "XP-IN-QTEDT7",
+        false
+      ],
+      [
+        "查看详情",
+        false
+      ],
+      [
+        "XP-IN-QM2G2T",
+        false
+      ],
+      [
+        "查看详情",
+        false
+      ],
+      [
+        "XP-IN-NV9CYS",
+        false
+      ],
+      [
+        "查看详情",
+        false
+      ],
+      [
+        "XP-IN-MTGGJ5",
+        false
+      ],
+      [
+        "查看详情",
+        false
+      ],
+      [
+        "XP-IN-BN4G88",
+        false
+      ],
+      [
+        "查看详情",
+        false
+      ],
+      [
+        "XP-IN-BJ3XVN",
+        false
+      ],
+      [
+        "查看详情",
+        false
+      ],
+      [
+        "XP-IN-9USZ8E",
+        false
+      ],
+      [
+        "查看详情",
+        false
+      ],
+      [
+        "XP-IN-7N3568",
+        false
+      ],
+      [
+        "查看详情",
+        false
+      ],
+      [
+        "XP-IN-7MRP3M",
+        false
+      ],
+      [
+        "查看详情",
+        false
+      ],
+      [
+        "XP-IN-6Y9B9K",
+        false
+      ],
+      [
+        "查看详情",
+        false
+      ],
+      [
+        "XP-IN-5SXZTA",
+        false
+      ],
+      [
+        "查看详情",
+        false
+      ],
+      [
+        "XP-IN-4QKU5B",
+        false
+      ],
+      [
+        "查看详情",
+        false
+      ],
+      [
+        "XP-IN-3D4AWZ",
+        false
+      ],
+      [
+        "查看详情",
+        false
+      ],
+      [
+        "XP-IN-383Z7V",
+        false
+      ],
+      [
+        "查看详情",
+        false
+      ],
+      [
+        "XP-IN-2SRUWS",
+        false
+      ],
+      [
+        "查看详情",
+        false
+      ],
+      [
+        "XP-IN-2NTQKW",
+        false
+      ],
+      [
+        "查看详情",
+        false
+      ],
+      [
+        null,
+        true
+      ],
+      [
+        null,
+        true
+      ]
+    ],
+    "tables": [
+      {
+        "heads": [
+          "入库单",
+          "状态",
+          "模式",
+          "采购合同",
+          "供应商",
+          "入库日",
+          "库位",
+          "入口"
+        ],
+        "rows": [
+          "XP-IN-ZUBNN2 草稿 正式入库 PC-HPXNN9 UIQA530 测试供应商 21 2026-12-12 公司仓库 / UIQA532-A01 查看详情",
+          "XP-IN-ZMW57P 已审批 正式入库 PC-BBCMSM UIQA530 测试供应商 04 2026-12-12 公司仓库 / UIQA532-A01 查看详情",
+          "XP-IN-UQE424 草稿 正式入库 PC-6AX4YM UIQA530 测试供应商 19 2026-12-12 公司仓库 / UIQA532-A01 查看详情",
+          "XP-IN-STRB5J 草稿 正式入库 PC-GP8QT2 UIQA530 测试供应商 05 2026-12-12 公司仓库 / UIQA532-A01 查看详情",
+          "XP-IN-RD2T8G 草稿 正式入库 PC-GWQ6PA UIQA530 测试供应商 15 2026-12-12 公司仓库 / UIQA532-A01 查看详情",
+          "XP-IN-QTEDT7 草稿 正式入库 PC-26N6PV UIQA530 测试供应商 12 2026-12-12 公司仓库 / UIQA532-A01 查看详情",
+          "XP-IN-QM2G2T 草稿 正式入库 PC-PXXF6Q UIQA530 测试供应商 02 2026-12-12 公司仓库 / UIQA532-A01 查看详情",
+          "XP-IN-NV9CYS 草稿 正式入库 PC-Z4CBTJ UIQA530 测试供应商 16 2026-12-12 公司仓库 / UIQA532-A01 查看详情",
+          "XP-IN-MTGGJ5 草稿 正式入库 PC-CY8QJB UIQA530 测试供应商 08 2026-12-12 公司仓库 / UIQA532-A01 查看详情",
+          "XP-IN-BN4G88 草稿 正式入库 PC-369ZTV UIQA530 测试供应商 20 2026-12-12 公司仓库 / UIQA532-A01 查看详情",
+          "XP-IN-BJ3XVN 草稿 正式入库 PC-8NZT9K UIQA530 测试供应商 10 2026-12-12 公司仓库 / UIQA532-A01 查看详情",
+          "XP-IN-9USZ8E 待审批 正式入库 PC-5XG7QQ UIQA530 测试供应商 03 2026-12-12 公司仓库 / UIQA532-A01 查看详情",
+          "XP-IN-7N3568 草稿 正式入库 PC-SFYHTW UIQA530 测试供应商 18 2026-12-12 公司仓库 / UIQA532-A01 查看详情",
+          "XP-IN-7MRP3M 草稿 正式入库 PC-2U4EYU UIQA530 测试供应商 17 2026-12-12 公司仓库 / UIQA532-A01 查看详情",
+          "XP-IN-6Y9B9K 草稿 正式入库 PC-ZFDYJU UIQA530 测试供应商 14 2026-12-12 公司仓库 / UIQA532-A01 查看详情",
+          "XP-IN-5SXZTA 草稿 正式入库 PC-MKS8R5 UIQA530 测试供应商 07 2026-12-12 公司仓库 / UIQA532-A01 查看详情",
+          "XP-IN-4QKU5B 草稿 正式入库 PC-VX8QC4 UIQA530 测试供应商 13 2026-12-12 公司仓库 / UIQA532-A01 查看详情",
+          "XP-IN-3D4AWZ 草稿 正式入库 PC-N2W3UR UIQA530 测试供应商 06 2026-12-12 公司仓库 / UIQA532-A01 查看详情",
+          "XP-IN-383Z7V 已审批 正式入库 PC-FWJFPW UIQA530 测试供应商 01 2026-12-12 公司仓库 / UIQA532-A01 查看详情",
+          "XP-IN-2SRUWS 草稿 正式入库 PC-RZJ7B2 UIQA530 测试供应商 09 2026-12-12 公司仓库 / UIQA532-A01 查看详情",
+          "XP-IN-2NTQKW 草稿 正式入库 PC-GJ2EE2 UIQA530 测试供应商 11 2026-12-12 公司仓库 / UIQA532-A01 查看详情"
+        ],
+        "pager": "共 21 条\n1\n50 条/页",
+        "sorting": 0
+      }
+    ]
+  },
+  "form": {
+    "text": "入库单生成和审批\n入库登记\n从入库计划生成\n采购订单号\nPC-5XG7QQ\n入库单\n入库模式\n正式入库\n入库日期\n仓库\n公司仓库\n库位\n经办人\n生成入库单\n提交和审批\n提交审批\n审批人\n验收审批员 / qa532review / 管理部\n审批日期\n审批入库",
+    "fields": [
+      [
+        "采购订单号",
+        "采购订单号",
+        "inbound-order-plan-id",
+        "search",
+        false,
+        "PC-5XG7QQ"
+      ],
+      [
+        "入库单",
+        null,
+        "inbound-order-code",
+        "text",
+        false,
+        ""
+      ],
+      [
+        "入库模式",
+        null,
+        "inbound-order-mode",
+        "search",
+        false,
+        "正式入库"
+      ],
+      [
+        "入库日期",
+        null,
+        "inbound-order-date",
+        "date",
+        false,
+        "2026-12-12"
+      ],
+      [
+        "仓库",
+        "仓库",
+        "inbound-order-warehouse-name",
+        "search",
+        false,
+        "公司仓库"
+      ],
+      [
+        "库位",
+        null,
+        "inbound-order-location-name",
+        "text",
+        false,
+        "UIQA532-A01"
+      ],
+      [
+        "经办人",
+        null,
+        "inbound-order-operator",
+        "text",
+        false,
+        "UIQA532 模拟经办人"
+      ],
+      [
+        "审批人",
+        "审批人",
+        "inbound-order-reviewer",
+        "search",
+        true,
+        "验收审批员 / qa532review / 管理部"
+      ],
+      [
+        "审批日期",
+        null,
+        "inbound-order-approved-at",
+        "date",
+        false,
+        "2026-12-12"
+      ]
+    ],
+    "buttons": [
+      [
+        "",
+        false,
+        "button"
+      ],
+      [
+        "生成入库单",
+        false,
+        "submit"
+      ],
+      [
+        "提交审批",
+        true,
+        "button"
+      ],
+      [
+        "审批入库",
+        false,
+        "submit"
+      ]
+    ]
+  },
+  "hint": [
+    "货物检验全部通过后才能正式入库"
+  ],
+  "block": {
+    "url": "http://localhost:18530/warehouse/inbound-orders",
+    "time": "2026-12-18T13:17:52.485Z",
+    "shot": "screenshots/in-guard-1440.png",
+    "info": {
+      "route": "/warehouse/inbound-orders",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n入仓和库存确认\n93\n入库单\n21\n草稿\n18\n待审批\n1\n已审批\n2\n可用库存（库存查询）\n13.00\n待检库存（库存查询）\n0.00\n\n库存数量按库存搜索条件统计，不随单据筛选变化。\n\n入库单\n入库搜索\n单据状态\n全部状态\n入库模式\n全部模式\n供应商\n输入供应商编号或名称\n采购合同\n输入合同号或供应商\n查询\n生成/审批入库单\n入库单\t状态\t模式\t采购合同\t供应商\t入库日\t库位\t入口\n\n入库单\n\t\n状态\n\t\n模式\n\t\n采购合同\n\t\n供应商\n\t\n入库日\n\t\n库位\n\t\n入口\n\nXP-IN-ZUBNN2\t草稿\t正式入库\tPC-HPXNN9\tUIQA530 测试供应商 21\t2026-12-12\t公司仓库 / UIQA532-A01\t\n查看详情\n\nXP-IN-ZMW57P\t已审批\t正式入库\tPC-BBCMSM\tUIQA530 测试供应商 04\t2026-12-12\t公司仓库 / UIQA532-A01\t\n查看详情\n\nXP-IN-UQE424\t草稿\t正式入库\tPC-6AX4YM\tUIQA530 测试供应商 19\t2026-12-12\t公司仓库 / UIQA532-A01\t\n查看详情\n\nXP-IN-STRB5J\t草稿\t正式入库\tPC-GP8QT2\tUIQA530 测试供应商 05\t2026-12-12\t公司仓库 / UIQA532-A01\t\n查看详情\n\nXP-IN-RD2T8G\t草稿\t正式入库\tPC-GWQ6PA\tUIQA530 测试供应商 15\t2026-12-12\t公司仓库 / UIQA532-A01\t\n查看详情\n\nXP-IN-QTEDT7\t草稿\t正式入库\tPC-26N6PV\tUIQA530 测试供应商 12\t2026-12-12\t公司仓库 / UIQA532-A01\t\n查看详情\n\nXP-IN-QM2G2T\t草稿\t正式入库\tPC-PXXF6Q\tUIQA530 测试供应商 02\t2026-12-12\t公司仓库 / UIQA532-A01\t\n查看详情\n\nXP-IN-NV9CYS\t草稿\t正式入库\tPC-Z4CBTJ\tUIQA530 测试供应商 16\t2026-12-12\t公司仓库 / UIQA532-A01\t\n查看详情\n\nXP-IN-MTGGJ5\t草稿\t正式入库\tPC-CY8QJB\tUIQA530 测试供应商 08\t2026-12-12\t公司仓库 / UIQA532-A01\t\n查看详情\n\nXP-IN-BN4G88\t草稿\t正式入库\tPC-369ZTV\tUIQA530 测试供应商 20\t2026-12-12\t公司仓库 / UIQA532-A01\t\n查看详情\n\nXP-IN-BJ3XVN\t草稿\t正式入库\tPC-8NZT9K\tUIQA530 测试供应商 10\t2026-12-12\t公司仓库 / UIQA532-A01\t\n查看详情\n\nXP-IN-9USZ8E\t待审批\t正式入库\tPC-5XG7QQ\tUIQA530 测试供应商 03\t2026-12-12\t公司仓库 / UIQA532-A01\t\n查看详情\n\nXP-IN-7N3568\t草稿\t正式入库\tPC-SFYHTW\tUIQA530 测试供应商 18\t2026-12-12\t公司仓库 / UIQA532-A01\t\n查看详情\n\nXP-IN-7MRP3M\t草稿\t正式入库\tPC-2U4EYU\tUIQA530 测试供应商 17\t2026-12-12\t公司仓库 / UIQA532-A01\t\n查看详情\n\nXP-IN-6Y9B9K\t草稿\t正式入库\tPC-ZFDYJU\tUIQA530 测试供应商 14\t2026-12-12\t公司仓库 / UIQA532-A01\t\n查看详情\n\nXP-IN-5SXZTA\t草稿\t正式入库\tPC-MKS8R5\tUIQA530 测试供应商 07\t2026-12-12\t公司仓库 / UIQA532-A01\t\n查看详情\n\nXP-IN-4QKU5B\t草稿\t正式入库\tPC-VX8QC4\tUIQA530 测试供应商 13\t2026-12-12\t公司仓库 / UIQA532-A01\t\n查看详情\n\nXP-IN-3D4AWZ\t草稿\t正式入库\tPC-N2W3UR\tUIQA530 测试供应商 06\t2026-12-12\t公司仓库 / UIQA532-A01\t\n查看详情\n\nXP-IN-383Z7V\t已审批\t正式入库\tPC-FWJFPW\tUIQA530 测试供应商 01\t2026-12-12\t公司仓库 / UIQA532-A01\t\n查看详情\n\nXP-IN-2SRUWS\t草稿\t正式入库\tPC-RZJ7B2\tUIQA530 测试供应商 09\t2026-12-12\t公司仓库 / UIQA532-A01\t\n查看详情\n\nXP-IN-2NTQKW\t草稿\t正式入库\tPC-GJ2EE2\tUIQA530 测试供应商 11\t2026-12-12\t公司仓库 / UIQA532-A01\t\n查看详情\n共 21 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "93",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "生成/审批入库单",
+          false
+        ],
+        [
+          "XP-IN-ZUBNN2",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "XP-IN-ZMW57P",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "XP-IN-UQE424",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "XP-IN-STRB5J",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "XP-IN-RD2T8G",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "XP-IN-QTEDT7",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "XP-IN-QM2G2T",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "XP-IN-NV9CYS",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "XP-IN-MTGGJ5",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "XP-IN-BN4G88",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "XP-IN-BJ3XVN",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "XP-IN-9USZ8E",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "XP-IN-7N3568",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "XP-IN-7MRP3M",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "XP-IN-6Y9B9K",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "XP-IN-5SXZTA",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "XP-IN-4QKU5B",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "XP-IN-3D4AWZ",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "XP-IN-383Z7V",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "XP-IN-2SRUWS",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "XP-IN-2NTQKW",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "入库单",
+            "状态",
+            "模式",
+            "采购合同",
+            "供应商",
+            "入库日",
+            "库位",
+            "入口"
+          ],
+          "rows": [
+            "XP-IN-ZUBNN2 草稿 正式入库 PC-HPXNN9 UIQA530 测试供应商 21 2026-12-12 公司仓库 / UIQA532-A01 查看详情",
+            "XP-IN-ZMW57P 已审批 正式入库 PC-BBCMSM UIQA530 测试供应商 04 2026-12-12 公司仓库 / UIQA532-A01 查看详情",
+            "XP-IN-UQE424 草稿 正式入库 PC-6AX4YM UIQA530 测试供应商 19 2026-12-12 公司仓库 / UIQA532-A01 查看详情",
+            "XP-IN-STRB5J 草稿 正式入库 PC-GP8QT2 UIQA530 测试供应商 05 2026-12-12 公司仓库 / UIQA532-A01 查看详情",
+            "XP-IN-RD2T8G 草稿 正式入库 PC-GWQ6PA UIQA530 测试供应商 15 2026-12-12 公司仓库 / UIQA532-A01 查看详情",
+            "XP-IN-QTEDT7 草稿 正式入库 PC-26N6PV UIQA530 测试供应商 12 2026-12-12 公司仓库 / UIQA532-A01 查看详情",
+            "XP-IN-QM2G2T 草稿 正式入库 PC-PXXF6Q UIQA530 测试供应商 02 2026-12-12 公司仓库 / UIQA532-A01 查看详情",
+            "XP-IN-NV9CYS 草稿 正式入库 PC-Z4CBTJ UIQA530 测试供应商 16 2026-12-12 公司仓库 / UIQA532-A01 查看详情",
+            "XP-IN-MTGGJ5 草稿 正式入库 PC-CY8QJB UIQA530 测试供应商 08 2026-12-12 公司仓库 / UIQA532-A01 查看详情",
+            "XP-IN-BN4G88 草稿 正式入库 PC-369ZTV UIQA530 测试供应商 20 2026-12-12 公司仓库 / UIQA532-A01 查看详情",
+            "XP-IN-BJ3XVN 草稿 正式入库 PC-8NZT9K UIQA530 测试供应商 10 2026-12-12 公司仓库 / UIQA532-A01 查看详情",
+            "XP-IN-9USZ8E 待审批 正式入库 PC-5XG7QQ UIQA530 测试供应商 03 2026-12-12 公司仓库 / UIQA532-A01 查看详情",
+            "XP-IN-7N3568 草稿 正式入库 PC-SFYHTW UIQA530 测试供应商 18 2026-12-12 公司仓库 / UIQA532-A01 查看详情",
+            "XP-IN-7MRP3M 草稿 正式入库 PC-2U4EYU UIQA530 测试供应商 17 2026-12-12 公司仓库 / UIQA532-A01 查看详情",
+            "XP-IN-6Y9B9K 草稿 正式入库 PC-ZFDYJU UIQA530 测试供应商 14 2026-12-12 公司仓库 / UIQA532-A01 查看详情",
+            "XP-IN-5SXZTA 草稿 正式入库 PC-MKS8R5 UIQA530 测试供应商 07 2026-12-12 公司仓库 / UIQA532-A01 查看详情",
+            "XP-IN-4QKU5B 草稿 正式入库 PC-VX8QC4 UIQA530 测试供应商 13 2026-12-12 公司仓库 / UIQA532-A01 查看详情",
+            "XP-IN-3D4AWZ 草稿 正式入库 PC-N2W3UR UIQA530 测试供应商 06 2026-12-12 公司仓库 / UIQA532-A01 查看详情",
+            "XP-IN-383Z7V 已审批 正式入库 PC-FWJFPW UIQA530 测试供应商 01 2026-12-12 公司仓库 / UIQA532-A01 查看详情",
+            "XP-IN-2SRUWS 草稿 正式入库 PC-RZJ7B2 UIQA530 测试供应商 09 2026-12-12 公司仓库 / UIQA532-A01 查看详情",
+            "XP-IN-2NTQKW 草稿 正式入库 PC-GJ2EE2 UIQA530 测试供应商 11 2026-12-12 公司仓库 / UIQA532-A01 查看详情"
+          ],
+          "pager": "共 21 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ],
+      "dialog": "入库单生成和审批\n入库登记\n从入库计划生成\n采购订单号\nPC-5XG7QQ\n入库单\n入库模式\n正式入库\n入库日期\n仓库\n公司仓库\n库位\n经办人\n生成入库单\n提交和审批\n提交审批\n审批人\n验收审批员 / qa532review / 管理部\n审批日期\n审批入库"
+    },
+    "dialog": {
+      "text": "入库单生成和审批\n入库登记\n从入库计划生成\n采购订单号\nPC-5XG7QQ\n入库单\n入库模式\n正式入库\n入库日期\n仓库\n公司仓库\n库位\n经办人\n生成入库单\n提交和审批\n提交审批\n审批人\n验收审批员 / qa532review / 管理部\n审批日期\n审批入库",
+      "fields": [
+        [
+          "采购订单号",
+          "采购订单号",
+          "inbound-order-plan-id",
+          "search",
+          false,
+          "PC-5XG7QQ"
+        ],
+        [
+          "入库单",
+          null,
+          "inbound-order-code",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "入库模式",
+          null,
+          "inbound-order-mode",
+          "search",
+          false,
+          "正式入库"
+        ],
+        [
+          "入库日期",
+          null,
+          "inbound-order-date",
+          "date",
+          false,
+          "2026-12-12"
+        ],
+        [
+          "仓库",
+          "仓库",
+          "inbound-order-warehouse-name",
+          "search",
+          false,
+          "公司仓库"
+        ],
+        [
+          "库位",
+          null,
+          "inbound-order-location-name",
+          "text",
+          false,
+          "UIQA532-A01"
+        ],
+        [
+          "经办人",
+          null,
+          "inbound-order-operator",
+          "text",
+          false,
+          "UIQA532 模拟经办人"
+        ],
+        [
+          "审批人",
+          "审批人",
+          "inbound-order-reviewer",
+          "search",
+          true,
+          "验收审批员 / qa532review / 管理部"
+        ],
+        [
+          "审批日期",
+          null,
+          "inbound-order-approved-at",
+          "date",
+          false,
+          "2026-12-12"
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "生成入库单",
+          false,
+          "submit"
+        ],
+        [
+          "提交审批",
+          true,
+          "button"
+        ],
+        [
+          "审批入库",
+          false,
+          "submit"
+        ]
+      ]
+    }
+  },
+  "row": "XP-IN-9USZ8E 待审批 正式入库 PC-5XG7QQ UIQA530 测试供应商 03 2026-12-12 公司仓库 / UIQA532-A01 查看详情"
+}

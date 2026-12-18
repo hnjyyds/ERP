@@ -1,0 +1,491 @@
+[
+  {
+    "left": {
+      "url": "http://127.0.0.1:18530/masterdata/customers/1860acac-3276-4b7c-a037-86e7c5f25841?returnTo=%2Fmasterdata%2Fcustomers",
+      "view": [
+        1440,
+        900
+      ],
+      "time": "2026-12-18T13:14:00.735Z",
+      "text": "业务模块\n\n客户资料和订单要求\n70\n客户\n21\n启用\n21\n联系人\n21\n有信用资料\n21\n客户资料\n返回列表\n新增联系人\n编辑资料\n停用\nU\nUIQA530-C-01\nUIQA530 测试客户 01\n\nUIQA530 Demo C 01\n\n启用\n国家/地区\n中国\n地址\n未维护\n网站\n未维护\n信用等级\nA\n授信额度\n0.00 USD\n账期\n未维护\n风险备注\n无\n负责人\n系统管理员\n联系人\nQA01\n未填写职务\n\nc01@example.invalid\n\n未填写电话\n\n主要联系人\n编 辑\n删 除\n业务记录\n来源\t编号\t摘要\t金额\t时间\n出口报价\tQT-XCGPKR\t出口报价 QT-XCGPKR（USD）\t0.03\t2026-12-18\n出口合同\tEC-BGU6DN\t出口合同 EC-BGU6DN（CNY）\t16.00\t2026-12-18\n出货明细\tSP-E3S5WZ\t出货明细 SP-E3S5WZ（CNY）\t102.50\t2026-12-18\n出货明细\tSP-XZ3RQ8\t出货明细 SP-XZ3RQ8（CNY）\t16.00\t2026-12-18\n出口合同\tEC-UH6NUT\t出口合同 EC-UH6NUT（CNY）\t102.50\t2026-12-04",
+      "links": [
+        [
+          "BUTTON",
+          "70",
+          false
+        ],
+        [
+          "BUTTON",
+          "系统设置",
+          false
+        ],
+        [
+          "BUTTON",
+          "返回列表",
+          false
+        ],
+        [
+          "BUTTON",
+          "新增联系人",
+          false
+        ],
+        [
+          "BUTTON",
+          "编辑资料",
+          false
+        ],
+        [
+          "BUTTON",
+          "停用",
+          false
+        ],
+        [
+          "BUTTON",
+          "编 辑",
+          false
+        ],
+        [
+          "BUTTON",
+          "删 除",
+          false
+        ]
+      ],
+      "files": [],
+      "dialog": [],
+      "rows": [
+        "来源 编号 摘要 金额 时间",
+        "出口报价 QT-XCGPKR 出口报价 QT-XCGPKR（USD） 0.03 2026-12-18",
+        "出口合同 EC-BGU6DN 出口合同 EC-BGU6DN（CNY） 16.00 2026-12-18",
+        "出货明细 SP-E3S5WZ 出货明细 SP-E3S5WZ（CNY） 102.50 2026-12-18",
+        "出货明细 SP-XZ3RQ8 出货明细 SP-XZ3RQ8（CNY） 16.00 2026-12-18",
+        "出口合同 EC-UH6NUT 出口合同 EC-UH6NUT（CNY） 102.50 2026-12-04"
+      ],
+      "shot": "screenshots/客户与合同-a-1440.png"
+    },
+    "right": {
+      "url": "http://127.0.0.1:18530/sales/contracts/84542df4-18c8-46a9-a282-e9c72e0b181e?returnTo=%2Fsales%2Fcontracts",
+      "view": [
+        1440,
+        900
+      ],
+      "time": "2026-12-18T13:14:00.928Z",
+      "text": "业务模块\n\n出口合同\n70\n合同数\n22\n待审批\n0\n已审批\n22\n合同金额\nCNY 4,370.70\n预收款\nCNY 0.00\n合同明细\nEC-BGU6DN\n返回列表\n状态/回签\n已审批 / 未回签\n客户\nUIQA530 测试客户 01\n业务员\n系统管理员\n贸易条款\nFOB Ningbo\n付款条款\n仅模拟不实际收付\n合同金额\nCNY 16.00\n已采购/已出货\n0 / 2\n来源报价\n未关联\n合同备注\n\nUIQA532-RECHECK\n\n载入编辑\n提交审批\n审批通过\n导出 PDF\n打印单据\n作废合同\n客户回签\n回签人\n回签日期\n回签方式\n回签文件号\n回签备注\n登记回签\n预收款\n水单号\n收款日期\n金额\n付款方\n收款备注\n关联预收款\n商品编号\t商品名称\t条形码\t规格\t型号\t数量\t销售单价\t金额\t已采购\t已出货\n\n商品编号\n\t\n商品名称\n\t\n条形码\n\t\n规格\n\t\n型号\n\t\n数量\n\t\n销售单价\n\t\n金额\n\t\n已采购\n\t\n已出货\n\nUIQA530-P-01\tUIQA530 验收围巾 01\t-\t150×70 cm\tM01\t2 pcs\tCNY 8\tCNY 16.00\t0\t2\n未采购数量\n2\n未出货金额\nCNY 0.00\n预收款合计\nCNY 0.00\n客户回签日\n-\n历史询报价参考\n0 条\n报价单\t客户\t日期\t金额\n\n报价单\n\t\n客户\n\t\n日期\n\t\n金额\n\n\n暂无历史询报价参考\n合同采购情况\n1 条\n商品编号\t商品名称\t合同数量\t已采购\t未采购\t状态\n\n商品编号\n\t\n商品名称\n\t\n合同数量\n\t\n已采购\n\t\n未采购\n\t\n状态\n\nUIQA530-P-01\tUIQA530 验收围巾 01\t2\t0\t2\t未开始\n合同出货情况\n1 条\n商品编号\t商品名称\t计划出运日\t合同数量\t已出货\t未出货\t未出货金额\t状态\n\n商品编号\n\t\n商品名称\n\t\n计划出运日\n\t\n合同数量\n\t\n已出货\n\t\n未出货\n\t\n未出货金额\n\t\n状态\n\nUIQA530-P-01\tUIQA530 验收围巾 01\t2026-12-28\t2\t2\t0\tCNY 0.00\t已完成\n回签记录\n0 条\n回签人\t回签日期\t方式\t文件号\t备注\n\n回签人\n\t\n回签日期\n\t\n方式\n\t\n文件号\n\t\n备注\n\n\n暂无回签记录\n预收款记录\n0 条\n水单号\t收款日期\t付款方\t金额\t备注\n\n水单号\n\t\n收款日期\n\t\n付款方\n\t\n金额\n\t\n备注\n\n\n暂无预收款记录",
+      "links": [
+        [
+          "BUTTON",
+          "70",
+          false
+        ],
+        [
+          "BUTTON",
+          "系统设置",
+          false
+        ],
+        [
+          "BUTTON",
+          "返回列表",
+          false
+        ],
+        [
+          "BUTTON",
+          "载入编辑",
+          true
+        ],
+        [
+          "BUTTON",
+          "提交审批",
+          true
+        ],
+        [
+          "BUTTON",
+          "审批通过",
+          true
+        ],
+        [
+          "BUTTON",
+          "导出 PDF",
+          false
+        ],
+        [
+          "BUTTON",
+          "打印单据",
+          false
+        ],
+        [
+          "BUTTON",
+          "作废合同",
+          false
+        ],
+        [
+          "BUTTON",
+          "登记回签",
+          false
+        ],
+        [
+          "BUTTON",
+          "关联预收款",
+          false
+        ],
+        [
+          "IMG",
+          "UIQA530 验收围巾 01",
+          false
+        ]
+      ],
+      "files": [
+        [
+          "IMG",
+          "UIQA530 验收围巾 01"
+        ]
+      ],
+      "dialog": [],
+      "rows": [
+        "商品编号 商品名称 条形码 规格 型号 数量 销售单价 金额 已采购 已出货",
+        "商品编号 商品名称 条形码 规格 型号 数量 销售单价 金额 已采购 已出货",
+        "UIQA530-P-01 UIQA530 验收围巾 01 - 150×70 cm M01 2 pcs CNY 8 CNY 16.00 0 2",
+        "报价单 客户 日期 金额",
+        "报价单 客户 日期 金额",
+        "暂无历史询报价参考",
+        "商品编号 商品名称 合同数量 已采购 未采购 状态",
+        "商品编号 商品名称 合同数量 已采购 未采购 状态",
+        "UIQA530-P-01 UIQA530 验收围巾 01 2 0 2 未开始",
+        "商品编号 商品名称 计划出运日 合同数量 已出货 未出货 未出货金额 状态",
+        "商品编号 商品名称 计划出运日 合同数量 已出货 未出货 未出货金额 状态",
+        "UIQA530-P-01 UIQA530 验收围巾 01 2026-12-28 2 2 0 CNY 0.00 已完成",
+        "回签人 回签日期 方式 文件号 备注",
+        "回签人 回签日期 方式 文件号 备注",
+        "暂无回签记录",
+        "水单号 收款日期 付款方 金额 备注",
+        "水单号 收款日期 付款方 金额 备注",
+        "暂无预收款记录"
+      ],
+      "shot": "screenshots/客户与合同-b-1440.png"
+    }
+  },
+  {
+    "left": {
+      "url": "http://127.0.0.1:18530/masterdata/customers/1860acac-3276-4b7c-a037-86e7c5f25841?returnTo=%2Fmasterdata%2Fcustomers",
+      "view": [
+        1280,
+        720
+      ],
+      "time": "2026-12-18T13:14:01.330Z",
+      "text": "业务模块\n\n客户资料和订单要求\n70\n客户\n21\n启用\n21\n联系人\n21\n有信用资料\n21\n客户资料\n返回列表\n新增联系人\n编辑资料\n停用\nU\nUIQA530-C-01\nUIQA530 测试客户 01\n\nUIQA530 Demo C 01\n\n启用\n国家/地区\n中国\n地址\n未维护\n网站\n未维护\n信用等级\nA\n授信额度\n0.00 USD\n账期\n未维护\n风险备注\n无\n负责人\n系统管理员\n联系人\nQA01\n未填写职务\n\nc01@example.invalid\n\n未填写电话\n\n主要联系人\n编 辑\n删 除\n业务记录\n来源\t编号\t摘要\t金额\t时间\n出口报价\tQT-XCGPKR\t出口报价 QT-XCGPKR（USD）\t0.03\t2026-12-18\n出口合同\tEC-BGU6DN\t出口合同 EC-BGU6DN（CNY）\t16.00\t2026-12-18\n出货明细\tSP-E3S5WZ\t出货明细 SP-E3S5WZ（CNY）\t102.50\t2026-12-18\n出货明细\tSP-XZ3RQ8\t出货明细 SP-XZ3RQ8（CNY）\t16.00\t2026-12-18\n出口合同\tEC-UH6NUT\t出口合同 EC-UH6NUT（CNY）\t102.50\t2026-12-04",
+      "links": [
+        [
+          "BUTTON",
+          "70",
+          false
+        ],
+        [
+          "BUTTON",
+          "系统设置",
+          false
+        ],
+        [
+          "BUTTON",
+          "返回列表",
+          false
+        ],
+        [
+          "BUTTON",
+          "新增联系人",
+          false
+        ],
+        [
+          "BUTTON",
+          "编辑资料",
+          false
+        ],
+        [
+          "BUTTON",
+          "停用",
+          false
+        ],
+        [
+          "BUTTON",
+          "编 辑",
+          false
+        ],
+        [
+          "BUTTON",
+          "删 除",
+          false
+        ]
+      ],
+      "files": [],
+      "dialog": [],
+      "rows": [
+        "来源 编号 摘要 金额 时间",
+        "出口报价 QT-XCGPKR 出口报价 QT-XCGPKR（USD） 0.03 2026-12-18",
+        "出口合同 EC-BGU6DN 出口合同 EC-BGU6DN（CNY） 16.00 2026-12-18",
+        "出货明细 SP-E3S5WZ 出货明细 SP-E3S5WZ（CNY） 102.50 2026-12-18",
+        "出货明细 SP-XZ3RQ8 出货明细 SP-XZ3RQ8（CNY） 16.00 2026-12-18",
+        "出口合同 EC-UH6NUT 出口合同 EC-UH6NUT（CNY） 102.50 2026-12-04"
+      ],
+      "shot": "screenshots/客户与合同-a-1280.png"
+    },
+    "right": {
+      "url": "http://127.0.0.1:18530/sales/contracts/84542df4-18c8-46a9-a282-e9c72e0b181e?returnTo=%2Fsales%2Fcontracts",
+      "view": [
+        1280,
+        720
+      ],
+      "time": "2026-12-18T13:14:01.873Z",
+      "text": "业务模块\n\n出口合同\n70\n合同数\n22\n待审批\n0\n已审批\n22\n合同金额\nCNY 4,370.70\n预收款\nCNY 0.00\n合同明细\nEC-BGU6DN\n返回列表\n状态/回签\n已审批 / 未回签\n客户\nUIQA530 测试客户 01\n业务员\n系统管理员\n贸易条款\nFOB Ningbo\n付款条款\n仅模拟不实际收付\n合同金额\nCNY 16.00\n已采购/已出货\n0 / 2\n来源报价\n未关联\n合同备注\n\nUIQA532-RECHECK\n\n载入编辑\n提交审批\n审批通过\n导出 PDF\n打印单据\n作废合同\n客户回签\n回签人\n回签日期\n回签方式\n回签文件号\n回签备注\n登记回签\n预收款\n水单号\n收款日期\n金额\n付款方\n收款备注\n关联预收款\n商品编号\t商品名称\t条形码\t规格\t型号\t数量\t销售单价\t金额\t已采购\t已出货\n\n商品编号\n\t\n商品名称\n\t\n条形码\n\t\n规格\n\t\n型号\n\t\n数量\n\t\n销售单价\n\t\n金额\n\t\n已采购\n\t\n已出货\n\nUIQA530-P-01\tUIQA530 验收围巾 01\t-\t150×70 cm\tM01\t2 pcs\tCNY 8\tCNY 16.00\t0\t2\n未采购数量\n2\n未出货金额\nCNY 0.00\n预收款合计\nCNY 0.00\n客户回签日\n-\n历史询报价参考\n0 条\n报价单\t客户\t日期\t金额\n\n报价单\n\t\n客户\n\t\n日期\n\t\n金额\n\n\n暂无历史询报价参考\n合同采购情况\n1 条\n商品编号\t商品名称\t合同数量\t已采购\t未采购\t状态\n\n商品编号\n\t\n商品名称\n\t\n合同数量\n\t\n已采购\n\t\n未采购\n\t\n状态\n\nUIQA530-P-01\tUIQA530 验收围巾 01\t2\t0\t2\t未开始\n合同出货情况\n1 条\n商品编号\t商品名称\t计划出运日\t合同数量\t已出货\t未出货\t未出货金额\t状态\n\n商品编号\n\t\n商品名称\n\t\n计划出运日\n\t\n合同数量\n\t\n已出货\n\t\n未出货\n\t\n未出货金额\n\t\n状态\n\nUIQA530-P-01\tUIQA530 验收围巾 01\t2026-12-28\t2\t2\t0\tCNY 0.00\t已完成\n回签记录\n0 条\n回签人\t回签日期\t方式\t文件号\t备注\n\n回签人\n\t\n回签日期\n\t\n方式\n\t\n文件号\n\t\n备注\n\n\n暂无回签记录\n预收款记录\n0 条\n水单号\t收款日期\t付款方\t金额\t备注\n\n水单号\n\t\n收款日期\n\t\n付款方\n\t\n金额\n\t\n备注\n\n\n暂无预收款记录",
+      "links": [
+        [
+          "BUTTON",
+          "70",
+          false
+        ],
+        [
+          "BUTTON",
+          "系统设置",
+          false
+        ],
+        [
+          "BUTTON",
+          "返回列表",
+          false
+        ],
+        [
+          "BUTTON",
+          "载入编辑",
+          true
+        ],
+        [
+          "BUTTON",
+          "提交审批",
+          true
+        ],
+        [
+          "BUTTON",
+          "审批通过",
+          true
+        ],
+        [
+          "BUTTON",
+          "导出 PDF",
+          false
+        ],
+        [
+          "BUTTON",
+          "打印单据",
+          false
+        ],
+        [
+          "BUTTON",
+          "作废合同",
+          false
+        ],
+        [
+          "BUTTON",
+          "登记回签",
+          false
+        ],
+        [
+          "BUTTON",
+          "关联预收款",
+          false
+        ],
+        [
+          "IMG",
+          "UIQA530 验收围巾 01",
+          false
+        ]
+      ],
+      "files": [
+        [
+          "IMG",
+          "UIQA530 验收围巾 01"
+        ]
+      ],
+      "dialog": [],
+      "rows": [
+        "商品编号 商品名称 条形码 规格 型号 数量 销售单价 金额 已采购 已出货",
+        "商品编号 商品名称 条形码 规格 型号 数量 销售单价 金额 已采购 已出货",
+        "UIQA530-P-01 UIQA530 验收围巾 01 - 150×70 cm M01 2 pcs CNY 8 CNY 16.00 0 2",
+        "报价单 客户 日期 金额",
+        "报价单 客户 日期 金额",
+        "暂无历史询报价参考",
+        "商品编号 商品名称 合同数量 已采购 未采购 状态",
+        "商品编号 商品名称 合同数量 已采购 未采购 状态",
+        "UIQA530-P-01 UIQA530 验收围巾 01 2 0 2 未开始",
+        "商品编号 商品名称 计划出运日 合同数量 已出货 未出货 未出货金额 状态",
+        "商品编号 商品名称 计划出运日 合同数量 已出货 未出货 未出货金额 状态",
+        "UIQA530-P-01 UIQA530 验收围巾 01 2026-12-28 2 2 0 CNY 0.00 已完成",
+        "回签人 回签日期 方式 文件号 备注",
+        "回签人 回签日期 方式 文件号 备注",
+        "暂无回签记录",
+        "水单号 收款日期 付款方 金额 备注",
+        "水单号 收款日期 付款方 金额 备注",
+        "暂无预收款记录"
+      ],
+      "shot": "screenshots/客户与合同-b-1280.png"
+    }
+  },
+  {
+    "left": {
+      "url": "http://127.0.0.1:18530/masterdata/customers/1860acac-3276-4b7c-a037-86e7c5f25841?returnTo=%2Fmasterdata%2Fcustomers",
+      "view": [
+        390,
+        844
+      ],
+      "time": "2026-12-18T13:14:02.291Z",
+      "text": "业务模块\n\n客户资料和订单要求\n70\n客户\n21\n启用\n21\n联系人\n21\n有信用资料\n21\n客户资料\n返回列表\n新增联系人\n编辑资料\n停用\nU\nUIQA530-C-01\nUIQA530 测试客户 01\n\nUIQA530 Demo C 01\n\n启用\n国家/地区\n中国\n地址\n未维护\n网站\n未维护\n信用等级\nA\n授信额度\n0.00 USD\n账期\n未维护\n风险备注\n无\n负责人\n系统管理员\n联系人\nQA01\n未填写职务\n\nc01@example.invalid\n\n未填写电话\n\n主要联系人\n编 辑\n删 除\n业务记录\n来源\t编号\t摘要\t金额\t时间\n出口报价\tQT-XCGPKR\t出口报价 QT-XCGPKR（USD）\t0.03\t2026-12-18\n出口合同\tEC-BGU6DN\t出口合同 EC-BGU6DN（CNY）\t16.00\t2026-12-18\n出货明细\tSP-E3S5WZ\t出货明细 SP-E3S5WZ（CNY）\t102.50\t2026-12-18\n出货明细\tSP-XZ3RQ8\t出货明细 SP-XZ3RQ8（CNY）\t16.00\t2026-12-18\n出口合同\tEC-UH6NUT\t出口合同 EC-UH6NUT（CNY）\t102.50\t2026-12-04",
+      "links": [
+        [
+          "BUTTON",
+          "70",
+          false
+        ],
+        [
+          "BUTTON",
+          "系统设置",
+          false
+        ],
+        [
+          "BUTTON",
+          "返回列表",
+          false
+        ],
+        [
+          "BUTTON",
+          "新增联系人",
+          false
+        ],
+        [
+          "BUTTON",
+          "编辑资料",
+          false
+        ],
+        [
+          "BUTTON",
+          "停用",
+          false
+        ],
+        [
+          "BUTTON",
+          "编 辑",
+          false
+        ],
+        [
+          "BUTTON",
+          "删 除",
+          false
+        ]
+      ],
+      "files": [],
+      "dialog": [],
+      "rows": [
+        "来源 编号 摘要 金额 时间",
+        "出口报价 QT-XCGPKR 出口报价 QT-XCGPKR（USD） 0.03 2026-12-18",
+        "出口合同 EC-BGU6DN 出口合同 EC-BGU6DN（CNY） 16.00 2026-12-18",
+        "出货明细 SP-E3S5WZ 出货明细 SP-E3S5WZ（CNY） 102.50 2026-12-18",
+        "出货明细 SP-XZ3RQ8 出货明细 SP-XZ3RQ8（CNY） 16.00 2026-12-18",
+        "出口合同 EC-UH6NUT 出口合同 EC-UH6NUT（CNY） 102.50 2026-12-04"
+      ],
+      "shot": "screenshots/客户与合同-a-390.png"
+    },
+    "right": {
+      "url": "http://127.0.0.1:18530/sales/contracts/84542df4-18c8-46a9-a282-e9c72e0b181e?returnTo=%2Fsales%2Fcontracts",
+      "view": [
+        390,
+        844
+      ],
+      "time": "2026-12-18T13:14:02.670Z",
+      "text": "业务模块\n\n出口合同\n70\n合同数\n22\n待审批\n0\n已审批\n22\n合同金额\nCNY 4,370.70\n预收款\nCNY 0.00\n合同明细\nEC-BGU6DN\n返回列表\n状态/回签\n已审批 / 未回签\n客户\nUIQA530 测试客户 01\n业务员\n系统管理员\n贸易条款\nFOB Ningbo\n付款条款\n仅模拟不实际收付\n合同金额\nCNY 16.00\n已采购/已出货\n0 / 2\n来源报价\n未关联\n合同备注\n\nUIQA532-RECHECK\n\n载入编辑\n提交审批\n审批通过\n导出 PDF\n打印单据\n作废合同\n客户回签\n回签人\n回签日期\n回签方式\n回签文件号\n回签备注\n登记回签\n预收款\n水单号\n收款日期\n金额\n付款方\n收款备注\n关联预收款\n商品编号\t商品名称\t条形码\t规格\t型号\t数量\t销售单价\t金额\t已采购\t已出货\n\n商品编号\n\t\n商品名称\n\t\n条形码\n\t\n规格\n\t\n型号\n\t\n数量\n\t\n销售单价\n\t\n金额\n\t\n已采购\n\t\n已出货\n\nUIQA530-P-01\tUIQA530 验收围巾 01\t-\t150×70 cm\tM01\t2 pcs\tCNY 8\tCNY 16.00\t0\t2\n未采购数量\n2\n未出货金额\nCNY 0.00\n预收款合计\nCNY 0.00\n客户回签日\n-\n历史询报价参考\n0 条\n报价单\t客户\t日期\t金额\n\n报价单\n\t\n客户\n\t\n日期\n\t\n金额\n\n\n暂无历史询报价参考\n合同采购情况\n1 条\n商品编号\t商品名称\t合同数量\t已采购\t未采购\t状态\n\n商品编号\n\t\n商品名称\n\t\n合同数量\n\t\n已采购\n\t\n未采购\n\t\n状态\n\nUIQA530-P-01\tUIQA530 验收围巾 01\t2\t0\t2\t未开始\n合同出货情况\n1 条\n商品编号\t商品名称\t计划出运日\t合同数量\t已出货\t未出货\t未出货金额\t状态\n\n商品编号\n\t\n商品名称\n\t\n计划出运日\n\t\n合同数量\n\t\n已出货\n\t\n未出货\n\t\n未出货金额\n\t\n状态\n\nUIQA530-P-01\tUIQA530 验收围巾 01\t2026-12-28\t2\t2\t0\tCNY 0.00\t已完成\n回签记录\n0 条\n回签人\t回签日期\t方式\t文件号\t备注\n\n回签人\n\t\n回签日期\n\t\n方式\n\t\n文件号\n\t\n备注\n\n\n暂无回签记录\n预收款记录\n0 条\n水单号\t收款日期\t付款方\t金额\t备注\n\n水单号\n\t\n收款日期\n\t\n付款方\n\t\n金额\n\t\n备注\n\n\n暂无预收款记录",
+      "links": [
+        [
+          "BUTTON",
+          "70",
+          false
+        ],
+        [
+          "BUTTON",
+          "系统设置",
+          false
+        ],
+        [
+          "BUTTON",
+          "返回列表",
+          false
+        ],
+        [
+          "BUTTON",
+          "载入编辑",
+          true
+        ],
+        [
+          "BUTTON",
+          "提交审批",
+          true
+        ],
+        [
+          "BUTTON",
+          "审批通过",
+          true
+        ],
+        [
+          "BUTTON",
+          "导出 PDF",
+          false
+        ],
+        [
+          "BUTTON",
+          "打印单据",
+          false
+        ],
+        [
+          "BUTTON",
+          "作废合同",
+          false
+        ],
+        [
+          "BUTTON",
+          "登记回签",
+          false
+        ],
+        [
+          "BUTTON",
+          "关联预收款",
+          false
+        ],
+        [
+          "IMG",
+          "UIQA530 验收围巾 01",
+          false
+        ]
+      ],
+      "files": [
+        [
+          "IMG",
+          "UIQA530 验收围巾 01"
+        ]
+      ],
+      "dialog": [],
+      "rows": [
+        "商品编号 商品名称 条形码 规格 型号 数量 销售单价 金额 已采购 已出货",
+        "商品编号 商品名称 条形码 规格 型号 数量 销售单价 金额 已采购 已出货",
+        "UIQA530-P-01 UIQA530 验收围巾 01 - 150×70 cm M01 2 pcs CNY 8 CNY 16.00 0 2",
+        "报价单 客户 日期 金额",
+        "报价单 客户 日期 金额",
+        "暂无历史询报价参考",
+        "商品编号 商品名称 合同数量 已采购 未采购 状态",
+        "商品编号 商品名称 合同数量 已采购 未采购 状态",
+        "UIQA530-P-01 UIQA530 验收围巾 01 2 0 2 未开始",
+        "商品编号 商品名称 计划出运日 合同数量 已出货 未出货 未出货金额 状态",
+        "商品编号 商品名称 计划出运日 合同数量 已出货 未出货 未出货金额 状态",
+        "UIQA530-P-01 UIQA530 验收围巾 01 2026-12-28 2 2 0 CNY 0.00 已完成",
+        "回签人 回签日期 方式 文件号 备注",
+        "回签人 回签日期 方式 文件号 备注",
+        "暂无回签记录",
+        "水单号 收款日期 付款方 金额 备注",
+        "水单号 收款日期 付款方 金额 备注",
+        "暂无预收款记录"
+      ],
+      "shot": "screenshots/客户与合同-b-390.png"
+    }
+  }
+]
