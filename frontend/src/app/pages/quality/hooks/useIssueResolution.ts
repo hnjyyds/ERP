@@ -23,10 +23,12 @@ export function useIssueResolution({
   const [resolvingIssueId, setResolvingIssueId] = useState<string | null>(null)
   const [resolutionNote, setResolutionNote] = useState('')
   const [resolutionAttachments, setResolutionAttachments] = useState<ResolutionAttachment[]>([])
+  const [evidenceError, setEvidenceError] = useState<string>()
   const [uploadingEvidence, setUploadingEvidence] = useState(false)
   const [submitting, setSubmitting] = useState(false)
 
   function openIssueResolution(issueId: string) {
+    setEvidenceError(undefined)
     setResolvingIssueId(issueId)
     setResolutionNote('')
     setResolutionAttachments([])
@@ -40,8 +42,9 @@ export function useIssueResolution({
     const file = event.target.files?.[0]
     event.target.value = ''
     if (!file) return
+    setEvidenceError(undefined)
     if (!file.type.startsWith('image/')) {
-      showWarningDialog(t('quality.inspection.message.evidenceImageOnly'))
+      setEvidenceError(t('quality.inspection.message.evidenceImageOnly'))
       return
     }
     setUploadingEvidence(true)
@@ -52,6 +55,7 @@ export function useIssueResolution({
         { filename: uploaded.filename, url: uploaded.url, category: 'resolution' },
       ])
     } catch (caught) {
+      setEvidenceError(t('quality.inspection.message.evidenceUploadFailed'))
       showError(caught, t('quality.inspection.message.evidenceUploadFailed'))
     } finally {
       setUploadingEvidence(false)
@@ -86,6 +90,7 @@ export function useIssueResolution({
     resolutionNote,
     setResolutionNote,
     resolutionAttachments,
+    evidenceError,
     uploadingEvidence,
     submitting,
     openIssueResolution,

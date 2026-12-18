@@ -81,7 +81,11 @@ export function ShipmentGenerateModal({ workflow }: Props) {
               placeholder={t('sales.shipment.form.contractSearchPlaceholder')}
               required
               value={form.contract_id_a || null}
-              onChange={(value) => setForm({ ...form, contract_id_a: value })}
+              onChange={(value) => setForm({
+                ...form,
+                contract_id_a: value,
+                contract_quantity_a: value === form.contract_id_a ? form.contract_quantity_a : '',
+              })}
             />
             <FieldFeedback id="shipment-contract-a" error={workflow.contractAError} />
           </label>
@@ -105,7 +109,11 @@ export function ShipmentGenerateModal({ workflow }: Props) {
               id="shipment-contract-b"
               placeholder={t('sales.shipment.form.contractBPlaceholder')}
               value={form.contract_id_b || null}
-              onChange={(value) => setForm({ ...form, contract_id_b: value })}
+              onChange={(value) => setForm({
+                ...form,
+                contract_id_b: value,
+                contract_quantity_b: value === form.contract_id_b ? form.contract_quantity_b : '',
+              })}
             />
           </label>
           <label>

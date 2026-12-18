@@ -1,3 +1,5 @@
+import { FieldFeedback } from '@/shared/ui/FieldFeedback'
+import { invalidFieldProps } from '@/shared/ui/fieldValidation'
 import { Alert, Button, Input, Modal } from 'antd'
 import { Paperclip } from 'lucide-react'
 
@@ -37,10 +39,12 @@ export function IssueResolutionModal({ model }: Props) {
           <input
             accept="image/*"
             aria-label={t('quality.inspection.modal.evidenceAria')}
-            id="quality-resolution-evidence"
+            {...invalidFieldProps('quality-resolution-evidence', model.evidenceError)}
             type="file"
+            disabled={model.uploadingEvidence}
             onChange={(event) => void model.uploadResolutionEvidence(event)}
           />
+          <FieldFeedback id="quality-resolution-evidence" error={model.evidenceError} />
         </label>
         <div className="quality-attachment-list">
           {model.resolutionAttachments.map((attachment) => (

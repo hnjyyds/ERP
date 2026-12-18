@@ -51,6 +51,7 @@ export function useQualityTaskWorkflow({ reloadTasks, upsertTask }: Params) {
         ? 'quality.task.message.cancelReasonRequired'
         : 'quality.task.message.rescheduleReasonRequired')
     : undefined
+  const [evidenceError, setEvidenceError] = useState<string>()
   const [uploadingEvidence, setUploadingEvidence] = useState(false)
 
   async function startTask(task: QualityInspection) {
@@ -68,6 +69,7 @@ export function useQualityTaskWorkflow({ reloadTasks, upsertTask }: Params) {
   }
 
   async function openCompletion(task: QualityInspection) {
+    setEvidenceError(undefined)
     setCompletionTask(task)
     setCompletionForm(initialCompletionForm(task))
     setCompletionErrors({})
@@ -152,10 +154,23 @@ export function useQualityTaskWorkflow({ reloadTasks, upsertTask }: Params) {
   }
 
   function updateIssueField(field: keyof CompletionIssueState, value: string) {
-    setCompletionForm((current) =>
-      current ? { ...current, issue: { ...current.issue, [field]: value } } : current,
-    )
-    if (field !== 'description') return
+    setCompletionForm((current) => {
+      if (!current || current.issue[field] === value) return current
+      if (field === 'purchase_contract_line_id') {
+        return {
+          ...current,
+          issue: {
+            purchase_contract_line_id: value,
+            issue_type: '',
+            severity: 'major',
+            description: '',
+            corrective_action: '',
+          },
+        }
+      }
+      return { ...current, issue: { ...current.issue, [field]: value } }
+    })
+    if (field !== 'description' && field !== 'purchase_contract_line_id') return
     setCompletionErrors((current) => {
       if (!current.issue_description) return current
       const next = { ...current }
@@ -168,8 +183,9 @@ export function useQualityTaskWorkflow({ reloadTasks, upsertTask }: Params) {
     const file = event.target.files?.[0]
     event.target.value = ''
     if (!file) return
+    setEvidenceError(undefined)
     if (!file.type.startsWith('image/')) {
-      showWarningDialog(t('quality.task.message.evidenceImageOnly'))
+      setEvidenceError(t('quality.task.message.evidenceImageOnly'))
       return
     }
     setUploadingEvidence(true)
@@ -187,6 +203,7 @@ export function useQualityTaskWorkflow({ reloadTasks, upsertTask }: Params) {
           : current,
       )
     } catch (caught) {
+      setEvidenceError(t('quality.task.message.evidenceUploadFailed'))
       showError(caught, t('quality.task.message.evidenceUploadFailed'))
     } finally {
       setUploadingEvidence(false)
@@ -292,6 +309,7 @@ export function useQualityTaskWorkflow({ reloadTasks, upsertTask }: Params) {
     setActionReason,
     actionSchedule,
     setActionSchedule,
+    evidenceError,
     uploadingEvidence,
     startTask,
     openCompletion,

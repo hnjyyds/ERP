@@ -197,6 +197,10 @@ describe('MyQualityTasksPage', () => {
 
     expect(await screen.findByRole('textbox', { name: '商品名称' })).toHaveValue('Eco Shopping Bag')
     expect(screen.getByRole('spinbutton', { name: '查验数量' })).toHaveValue(120)
+    const evidence = screen.getByLabelText('上传查验图片')
+    fireEvent.change(evidence, { target: { files: [new File(['test'], 'sample.txt', { type: 'text/plain' })] } })
+    expect(evidence).toHaveAttribute('aria-invalid', 'true')
+    expect(evidence).toHaveAccessibleDescription('查验凭证目前仅支持图片')
     expect(screen.getByRole('textbox', { name: '单位' })).toHaveValue('pcs')
   })
 

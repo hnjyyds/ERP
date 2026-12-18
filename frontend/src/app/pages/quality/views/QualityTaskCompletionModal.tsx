@@ -1,3 +1,5 @@
+import { FieldFeedback } from '@/shared/ui/FieldFeedback'
+import { invalidFieldProps } from '@/shared/ui/fieldValidation'
 import { Alert, Button, Input, Modal } from 'antd'
 import { Paperclip } from 'lucide-react'
 
@@ -267,10 +269,12 @@ export function QualityTaskCompletionModal({ workflow }: Props) {
               <input
                 accept="image/*"
                 aria-label={t('quality.task.field.uploadEvidenceAria')}
-                id="quality-task-evidence"
+                {...invalidFieldProps('quality-task-evidence', workflow.evidenceError)}
                 type="file"
+                disabled={workflow.uploadingEvidence}
                 onChange={(event) => void workflow.handleEvidenceUpload(event)}
               />
+              <FieldFeedback id="quality-task-evidence" error={workflow.evidenceError} />
             </label>
             <div className="quality-attachment-list">
               {completionForm.attachments.map((attachment) => (
