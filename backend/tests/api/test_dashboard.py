@@ -693,6 +693,16 @@ async def test_todo_owner_can_complete_and_completed_todo_is_hidden(
     ).json()["data"]
     assert created["id"] not in {item["id"] for item in dashboard["todos"]}
 
+    history = await api_client.get("/api/v1/todos/completed", headers=headers)
+    assert history.status_code == 200
+    assert history.json()["data"] == [complete_response.json()["data"]]
+    other = await _login_token(api_client, username="finance", password="finance123")
+    unrelated = await api_client.get(
+        "/api/v1/todos/completed", headers={"Authorization": f"Bearer {other}"}
+    )
+    assert unrelated.status_code == 200
+    assert unrelated.json()["data"] == []
+
     reopen_response = await api_client.patch(
         f"/api/v1/todos/{created['id']}",
         headers=headers,

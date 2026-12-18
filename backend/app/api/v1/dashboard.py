@@ -136,6 +136,14 @@ async def create_announcement(
     return ApiResponse(data=announcement)
 
 
+@router.get("/todos/completed", response_model=ApiResponse[list[TodoTaskResponse]])
+async def list_completed_todos(
+    current_user: CurrentUserDep,
+    service: Annotated[DashboardService, Depends(get_dashboard_service)],
+) -> ApiResponse[list[TodoTaskResponse]]:
+    return ApiResponse(data=await service.list_completed_todos(current_user=current_user))
+
+
 @router.post(
     "/todos",
     status_code=status.HTTP_201_CREATED,

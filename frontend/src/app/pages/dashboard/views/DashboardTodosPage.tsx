@@ -1,6 +1,7 @@
 import { Input, Modal, Segmented, Select, Skeleton, Table } from 'antd'
 import { ArrowRight, ClipboardCheck, Search } from 'lucide-react'
 import { useState } from 'react'
+import { CompletedTodoHistory } from './CompletedTodoHistory'
 import {
   listAssignableUsers,
   updateTodoTask,
@@ -199,6 +200,7 @@ export function DashboardTodosPage({
             icon={<ClipboardCheck size={18} />}
             title={t(isSuperAdmin ? 'dashboard.globalTodos' : 'dashboard.myTodos')}
           />
+          <CompletedTodoHistory />
         </div>
         <div className="dashboard-todo-toolbar">
           <Segmented<TodoScope>
@@ -390,6 +392,12 @@ export function DashboardTodosPage({
         onCancel={() => setReassignTodo(null)}
       >
         <div className="dashboard-form modal-dashboard-form">
+          {reassignTodo ? (
+            <div className="todo-reassign-context">
+              <strong>{reassignTodo.title}</strong>
+              <div>{t('dashboard.originalOwner')} · {reassignTodo.owner_user_name || t('dashboard.unassigned')}</div>
+            </div>
+          ) : null}
           {assigneesLoadError ? (
             <div className="dashboard-empty" role="alert">
               <span>{t('dashboard.assigneesLoadFailed')}</span>

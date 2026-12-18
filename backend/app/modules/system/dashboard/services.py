@@ -248,6 +248,12 @@ class DashboardService:
             )
         return self._announcement_response(row)
 
+    async def list_completed_todos(
+        self, *, current_user: CurrentUserResponse
+    ) -> list[TodoTaskResponse]:
+        rows = await self._repository.list_completed_todos(current_user.id)
+        return [self._todo_response(row) for row in rows]
+
     async def create_todo_tasks(
         self,
         *,

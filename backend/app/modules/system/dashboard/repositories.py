@@ -118,6 +118,18 @@ class DashboardRepository:
         )
         return [self._map_todo_task(item) for item in await self._scalars(statement)]
 
+    async def list_completed_todos(self, user_id: str) -> list[TodoTaskRow]:
+        statement = (
+            select(TodoTask)
+            .where(
+                TodoTask.owner_user_id == user_id,
+                TodoTask.source_type == "manual",
+                TodoTask.status == "completed",
+            )
+            .order_by(TodoTask.due_at.desc().nulls_last(), TodoTask.id.desc())
+        )
+        return [self._map_todo_task(item) for item in await self._scalars(statement)]
+
     async def get_todo_task(self, todo_id: str) -> TodoTaskRow | None:
         task = await self.session.get(TodoTask, todo_id)
         return self._map_todo_task(task) if task else None

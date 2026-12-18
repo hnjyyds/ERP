@@ -13,11 +13,12 @@ vi.mock('@/api', async (importOriginal) => {
   return {
     ...actual,
     listAssignableUsers: vi.fn(),
+    listCompletedTodos: vi.fn(),
     updateTodoTask: vi.fn(),
   }
 })
 
-import { listAssignableUsers, updateTodoTask } from '@/api'
+import { listAssignableUsers, listCompletedTodos, updateTodoTask } from '@/api'
 import { todoDueState } from '@/app/pages/dashboard/dashboardHelpers'
 import { DashboardTodosPage } from '@/app/pages/dashboard/views/DashboardTodosPage'
 
@@ -106,6 +107,19 @@ describe('DashboardTodosPage actions', () => {
     Modal.destroyAll()
   })
 
+  it('searches completed manual tasks without exposing mutation actions', async () => {
+    const user = userEvent.setup()
+    vi.mocked(listCompletedTodos).mockResolvedValue([manualTodo({ title: '完成记录甲', status: 'completed' })])
+    renderPage([])
+    await user.click(screen.getByText('dashboard.completedHistory'))
+    const modal = within(await screen.findByRole('dialog'))
+    expect(await modal.findByText('完成记录甲')).toBeInTheDocument()
+    expect(modal.queryByText('dashboard.reassignTodo')).toBeNull()
+    await user.type(modal.getByRole('textbox'), '乙')
+    expect(modal.getByText('dashboard.noMatchingTodos')).toBeInTheDocument()
+    expect(updateTodoTask).not.toHaveBeenCalled()
+  })
+
   it('completes an owned manual todo after confirmation', async () => {
     const user = userEvent.setup()
     const { onRefresh } = renderPage([manualTodo({ assignment_type: 'assigned' })])
@@ -160,6 +174,8 @@ describe('DashboardTodosPage actions', () => {
     await user.click(screen.getByRole('button', { name: 'dashboard.reassignTodo' }))
     const dialogLabel = await screen.findByText('dashboard.reassignTarget')
     const dialog = dialogLabel.closest('[role="dialog"]') as HTMLElement
+    expect(within(dialog).getByText('人工待办')).toBeInTheDocument()
+    expect(within(dialog).getByText(/dashboard.originalOwner.*王五/)).toBeInTheDocument()
     await user.click(within(dialog).getByRole('combobox'))
     await user.click(await screen.findByText('李四 · 采购部'))
     await user.click(within(dialog).getByRole('button', { name: 'dashboard.reassignTodo' }))

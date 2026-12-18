@@ -131,6 +131,10 @@ export function createAnnouncement(payload: AnnouncementCreatePayload): Promise<
   })
 }
 
+export function listCompletedTodos(): Promise<TodoTask[]> {
+  return request<TodoTask[]>('/todos/completed')
+}
+
 export function createTodos(payload: TodoCreatePayload): Promise<TodoCreateResult> {
   return request<TodoCreateResult>('/todos', {
     method: 'POST',

@@ -899,3 +899,35 @@
   color: var(--erp-faint);
 }
 
+
+.todo-reassign-context,
+.todo-history article {
+  overflow-wrap: anywhere;
+  line-height: 1.6;
+}
+
+.todo-reassign-context {
+  background: var(--erp-surface-soft);
+  padding: 12px;
+  border-radius: 8px;
+}
+
+.todo-history article {
+  padding: 14px 0;
+  border-bottom: 1px solid var(--erp-border-soft);
+}
+
+.todo-history article strong {
+  margin-inline-end: 8px;
+}
+
+.todo-history article p {
+  white-space: pre-wrap;
+  margin: 6px 0;
+}
+
+.todo-history article div,
+.todo-reassign-context div {
+  color: var(--ui-text-secondary, #4e5969);
+  font-size: 13px;
+}
