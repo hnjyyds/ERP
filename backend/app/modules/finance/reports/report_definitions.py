@@ -103,7 +103,7 @@ REPORT_EXPLANATIONS = {
             FinanceReportFieldExplanation(
                 label="催收状态",
                 field="reminder_status",
-                formula="finance_verification_documents.reminder_status",
+                formula="已完成沿用完成状态；待提醒且已过有效期（上海日期）时显示已逾期。",
             ),
         ],
     ),

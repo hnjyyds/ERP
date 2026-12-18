@@ -327,7 +327,7 @@ class TaxRefundRepository:
         if shipment_no:
             conditions.append(VerificationDocument.shipment_no == shipment_no)
         if reminder_status:
-            conditions.append(VerificationDocument.reminder_status == reminder_status)
+            conditions.append(VerificationDocument.effective_reminder_status == reminder_status)
         return conditions
 
     async def _document_scalars(
@@ -355,8 +355,12 @@ class TaxRefundRepository:
             unrefunded_amount=self._money(refundable_amount - refunded_amount),
             valid_until=document.valid_until,
             reminder_date=document.reminder_date,
-            reminder_status=document.reminder_status,
-            reminder_message=document.reminder_message,
+            reminder_status=document.effective_reminder_status,
+            reminder_message=(
+                f"核销单 {document.document_no} 已于 {document.valid_until.isoformat()} 到期"
+                if document.effective_reminder_status == "overdue"
+                else document.reminder_message
+            ),
             status=document.status,
             customs_declaration_no=document.customs_declaration_no,
             customs_receipt_no=document.customs_receipt_no,

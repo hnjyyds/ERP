@@ -1,5 +1,9 @@
+from datetime import date
+
 import pytest
 from httpx import AsyncClient
+
+from app.modules.finance.tax_refunds import models
 
 
 async def _login_token(
@@ -134,7 +138,9 @@ async def _create_verification_document(
 async def test_finance_tax_refund_document_lifecycle_and_profit(
     api_client: AsyncClient,
     seeded_system: None,
+    monkeypatch: pytest.MonkeyPatch,
 ) -> None:
+    monkeypatch.setattr(models, "reminder_today", lambda: date(2026, 12, 27))
     business_token = await _login_token(api_client)
     finance_token = await _login_token(api_client, "finance", "finance123")
     shipment = await _approved_shipment(api_client, business_token)
@@ -159,6 +165,35 @@ async def test_finance_tax_refund_document_lifecycle_and_profit(
     assert usage["total"] == 1
     assert usage["items"][0]["document_no"] == document["document_no"]
     assert usage["items"][0]["status"] == "issued"
+
+    # 第二天读取同一张单，不依赖重新保存、跑任务或修订历史记录。
+    monkeypatch.setattr(models, "reminder_today", lambda: date(2026, 12, 28))
+    for endpoint in ("verification-documents", "verification-usage"):
+        for reminder, count in [("pending", 0), ("overdue", 1)]:
+            response = await api_client.get(
+                f"/api/v1/finance/{endpoint}",
+                headers={"Authorization": f"Bearer {finance_token}"},
+                params={"q": document["document_no"], "reminder_status": reminder},
+            )
+            assert response.status_code == 200
+            result = response.json()["data"]
+            assert result["total"] == count
+            if count:
+                assert result["items"][0]["reminder_status"] == "overdue"
+                if endpoint == "verification-documents":
+                    assert "已于 2026-12-27 到期" in result["items"][0]["reminder_message"]
+
+    report = await api_client.get(
+        "/api/v1/finance/reports/customs-receipt-collection",
+        headers={"Authorization": f"Bearer {finance_token}"},
+        params={"reminder_status": "overdue"},
+    )
+    assert report.status_code == 200
+    data = report.json()["data"]
+    assert any(row["document_no"] == document["document_no"] for row in data["rows"])
+    assert data["status_summaries"] == [
+        {"reminder_status": "overdue", "count": len(data["rows"])}
+    ]
 
     customs_response = await api_client.post(
         f"/api/v1/finance/verification-documents/{document['id']}/customs-receipt",

@@ -476,7 +476,7 @@ class ReportsRepository:
                 customs_declaration_no=item.customs_declaration_no,
                 customs_receipt_no=item.customs_receipt_no,
                 reminder_date=item.reminder_date,
-                reminder_status=item.reminder_status,
+                reminder_status=item.effective_reminder_status,
                 valid_until=item.valid_until,
                 currency=item.currency,
                 refundable_amount=_money(item.refundable_amount),
@@ -493,13 +493,14 @@ class ReportsRepository:
         reminder_status: str | None = None,
         include_registered: bool = False,
     ) -> list[CustomsReceiptStatusSummaryData]:
+        effective_status = VerificationDocument.effective_reminder_status
         stmt = (
             select(
-                VerificationDocument.reminder_status,
+                effective_status,
                 func.count(VerificationDocument.id),
             )
-            .group_by(VerificationDocument.reminder_status)
-            .order_by(VerificationDocument.reminder_status.asc())
+            .group_by(effective_status)
+            .order_by(effective_status.asc())
         )
         stmt = self._apply_customs_filters(
             stmt,
@@ -539,7 +540,7 @@ class ReportsRepository:
         if owner_user_id:
             stmt = stmt.where(VerificationDocument.owner_user_id == owner_user_id)
         if reminder_status:
-            stmt = stmt.where(VerificationDocument.reminder_status == reminder_status)
+            stmt = stmt.where(VerificationDocument.effective_reminder_status == reminder_status)
         return stmt
 
     # ------------------------------------------------------------------

@@ -1,11 +1,18 @@
 from datetime import UTC, date, datetime
 from decimal import Decimal
 from uuid import uuid4
+from zoneinfo import ZoneInfo
 
-from sqlalchemy import Date, DateTime, ForeignKey, Numeric, String, Text
+from sqlalchemy import Date, DateTime, ForeignKey, Numeric, String, Text, case
+from sqlalchemy.ext.hybrid import hybrid_property
 from sqlalchemy.orm import Mapped, mapped_column
+from sqlalchemy.sql.elements import ColumnElement
 
 from app.db.base import Base
+
+
+def reminder_today() -> date:
+    return datetime.now(ZoneInfo("Asia/Shanghai")).date()
 
 
 def _new_id() -> str:
@@ -53,6 +60,24 @@ class VerificationDocument(Base):
         default=lambda: datetime.now(UTC),
         nullable=False,
     )
+
+    @hybrid_property
+    def effective_reminder_status(self) -> str:
+        """核销完成后不再逾期；有效期当日仍可办理。历史待提醒数据按业务日动态判断。"""
+        if self.reminder_status == "pending" and self.valid_until < reminder_today():
+            return "overdue"
+        return self.reminder_status
+
+    @effective_reminder_status.inplace.expression
+    @classmethod
+    def _reminder_status_expression(cls) -> ColumnElement[str]:
+        return case(
+            (
+                (cls.reminder_status == "pending") & (cls.valid_until < reminder_today()),
+                "overdue",
+            ),
+            else_=cls.reminder_status,
+        )
 
 
 class VerificationTaxRefund(Base):
