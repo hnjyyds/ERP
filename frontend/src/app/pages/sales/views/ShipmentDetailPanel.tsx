@@ -41,6 +41,10 @@ export function ShipmentDetailPanel({ currentUser, shipment, reminders, workflow
               </dd>
             </div>
             <div>
+              <dt>{t('sales.shipment.detail.shipmentPlannedDate')}</dt>
+              <dd>{formatDate(shipment.planned_ship_date)}</dd>
+            </div>
+            <div>
               <dt>{t('sales.shipment.field.customer')}</dt>
               <dd>{shipment.customer_name}</dd>
             </div>

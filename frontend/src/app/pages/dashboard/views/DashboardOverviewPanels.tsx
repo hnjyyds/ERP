@@ -9,6 +9,7 @@ import {
 } from '@/app/routes'
 import { EmptyState, PanelTitle } from '@/shared/ui'
 import { t } from '@/app/appI18n'
+import { NotificationTime } from '@/app/components/NotificationTime'
 import { formatDateTime, severityTag } from '@/app/pages/appHelpers'
 import {
   todoDueState,
@@ -222,6 +223,7 @@ export function DashboardNotificationsPreviewPanel({
             <div className="dashboard-reminder" key={notification.id}>
               <div>
                 <strong>{notification.title}</strong>
+                <NotificationTime createdAt={notification.created_at} />
                 <span>{notification.message}</span>
               </div>
               <div className="dashboard-reminder-actions">

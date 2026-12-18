@@ -98,7 +98,8 @@ export function ShipmentDetailTables({ shipment, reminders }: Props) {
             render: (_, line) => formatMoney(line.amount, shipment.currency),
           },
           {
-            title: t('sales.shipment.field.plannedShipDate'),
+            title: t('sales.shipment.detail.contractPlannedDate'),
+            width: 168,
             dataIndex: 'planned_ship_date',
             render: formatDate,
           },

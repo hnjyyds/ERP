@@ -4,6 +4,7 @@ import { useState } from 'react'
 import { markAllNotificationsRead, markNotificationRead, type NotificationItem } from '@/api'
 import { dashboardNotificationsPath } from '@/app/routes'
 import { t } from '@/app/appI18n'
+import { NotificationTime } from '@/app/components/NotificationTime'
 import { showError } from '@/shared/errors'
 
 const PREVIEW_SIZE = 5
@@ -78,6 +79,7 @@ export function NotificationBell({
                   {notification.is_read ? null : <i className="topbar-notification-dot" />}
                   {notification.title}
                 </strong>
+                <NotificationTime createdAt={notification.created_at} />
                 <span>{notification.message}</span>
               </button>
             </li>

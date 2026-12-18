@@ -275,6 +275,7 @@
     "noTodos": "暂无待办",
     "noNotifications": "暂无消息",
     "notificationPanel": "通知",
+    "notificationCreatedAt": "生成于",
     "markAllRead": "全部已读",
     "viewAllNotifications": "查看全部消息",
     "viewDocument": "查看单据",
@@ -914,7 +915,9 @@
       },
       "detail": {
         "title": "出货明细",
-        "statusDate": "状态/日期",
+        "statusDate": "状态 / 出货日期",
+        "shipmentPlannedDate": "本次计划出运日",
+        "contractPlannedDate": "合同计划出运日",
         "ports": "出运港口",
         "vesselContainer": "船名/箱号",
         "profitScopeHint": "预计利润按应收金额减预计付款、加退税、减杂费分摊计算；锁定结算还包含合作伙伴费和手工成本。最终毛利请查看“结算核算”。",

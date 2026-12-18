@@ -232,6 +232,18 @@ body {
   font-size: 12px;
 }
 
+.notification-time {
+  display: block;
+  color: var(--ui-text-secondary, #4e5969);
+  font-size: 12px;
+  line-height: 1.5;
+  font-variant-numeric: tabular-nums;
+}
+
+.dashboard-reminder .notification-time {
+  margin-top: 4px;
+}
+
 .topbar-notification-dot {
   width: 6px;
   height: 6px;

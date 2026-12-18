@@ -57,6 +57,21 @@ describe('NotificationBell', () => {
     vi.clearAllMocks()
   })
 
+  it('keeps each reminder paired with its creation time across local midnight', async () => {
+    const user = userEvent.setup()
+    renderBell([
+      notification({ message: '已逾期 1 天', created_at: '2026-12-17T16:05:00Z' }),
+      notification({ id: 'n-2', message: '还剩 0 天', created_at: '2026-12-17T15:55:00Z' }),
+    ])
+
+    await user.click(screen.getByRole('button', { name: 'dashboard.notificationPanel' }))
+    const latest = (await screen.findByText('已逾期 1 天')).closest('button')
+    const previous = screen.getByText('还剩 0 天').closest('button')
+    expect(latest?.querySelector('time')).toHaveTextContent('2026-12-18 00:05')
+    expect(previous?.querySelector('time')).toHaveTextContent('2026-12-17 23:55')
+    expect(markNotificationRead).not.toHaveBeenCalled()
+  })
+
   it('opens the document and marks the notification read', async () => {
     const user = userEvent.setup()
     renderBell([notification()])

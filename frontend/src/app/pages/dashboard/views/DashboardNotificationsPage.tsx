@@ -11,6 +11,7 @@ import {
 import { PanelTitle } from '@/shared/ui'
 import { showError } from '@/shared/errors'
 import { t } from '@/app/appI18n'
+import { NotificationTime } from '@/app/components/NotificationTime'
 import { severityTag } from '@/app/pages/appHelpers'
 
 export function DashboardNotificationsPage({
@@ -98,6 +99,7 @@ export function DashboardNotificationsPage({
               <article className="dashboard-reminder" key={notification.id}>
                 <div>
                   <strong>{notification.title}</strong>
+                  <NotificationTime createdAt={notification.created_at} />
                   <span>{notification.message}</span>
                 </div>
                 <div className="dashboard-reminder-actions">

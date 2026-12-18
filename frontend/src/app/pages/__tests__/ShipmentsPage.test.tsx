@@ -249,6 +249,41 @@ describe('ShipmentsPage', () => {
     expect(window.location.search).not.toContain('page=')
   })
 
+  it('详情分别展示本次计划和各来源合同的计划出运日', async () => {
+    const lines = ['2026-07-30', '2026-08-12'].map((date, index) => ({
+      id: `line-${index}`,
+      contract_id: `c-${index}`,
+      contract_no: `EC-${index}`,
+      contract_line_id: `cl-${index}`,
+      shipment_id: 's-1',
+      product_id: null,
+      product_code: null,
+      product_name: '围巾',
+      specification: null,
+      model: null,
+      quantity: '1',
+      unit: 'pcs',
+      unit_price: '50',
+      amount: '50',
+      planned_ship_date: date,
+    }))
+    vi.spyOn(api, 'listShipments').mockResolvedValue({
+      items: [{ ...detailShipment, lines }],
+      total: 1,
+      summary: emptySummary,
+    })
+    render(<ShipmentsPage currentUser={currentUser} detailId="s-1" onNavigate={onNavigate} />)
+
+    const plan = await screen.findByText('本次计划出运日')
+    expect(plan.nextElementSibling).toHaveTextContent('2026-08-05')
+    expect(screen.getAllByText('合同计划出运日').length).toBeGreaterThan(0)
+    for (const line of lines) {
+      expect(screen.getByText(line.contract_no).closest('tr')).toHaveTextContent(
+        line.planned_ship_date,
+      )
+    }
+  })
+
   it('详情页展示当前提醒与提醒列表', async () => {
     vi.spyOn(api, 'listShipments').mockResolvedValue({
       items: [detailShipment],
