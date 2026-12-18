@@ -1,5 +1,5 @@
 import { describe, it, expect, vi, beforeEach } from 'vitest'
-import { render, screen, waitFor } from '@testing-library/react'
+import { render, screen, waitFor, within } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
 import React from 'react'
 
@@ -136,11 +136,14 @@ describe('OutboundPlansPage', () => {
 
     render(<OutboundPlansPage detailId={null} onNavigate={onNavigate} />)
 
-    expect(await screen.findByText('加载失败')).toBeTruthy()
+    const errorCell = (await screen.findByText('加载失败')).closest('td')
+    if (!errorCell) throw new Error('出库计划加载错误未显示在表格内')
     expect(screen.queryByText('完成首次录入后，这里会显示对应记录')).toBeNull()
     expect(screen.getByPlaceholderText('计划号 / 来源单 / 商品')).toHaveValue('OP-9')
 
-    await user.click(screen.getByRole('button', { name: /重\s*试/ }))
+    const retry = within(errorCell).getByRole('button', { name: /重\s*试/ })
+    await waitFor(() => expect(window.getComputedStyle(retry).pointerEvents).not.toBe('none'))
+    await user.click(retry)
 
     expect(await screen.findByText('OP-TEST-001')).toBeTruthy()
     expect(listOutboundPlans).toHaveBeenLastCalledWith(expect.objectContaining({ q: 'OP-9' }))
