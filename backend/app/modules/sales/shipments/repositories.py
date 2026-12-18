@@ -4,6 +4,7 @@ from decimal import Decimal
 
 from sqlalchemy import Select, func, or_, select
 from sqlalchemy.ext.asyncio import AsyncSession
+from sqlalchemy.sql.elements import ColumnElement
 
 from app.core.pagination import resolve_limit, resolve_offset
 from app.modules.finance.misc_fees.models import MiscFeeAllocation
@@ -314,8 +315,8 @@ class ShipmentPlanRepository:
         contract_id: str | None,
         contract_no: str | None,
         owner_user_ids: list[str] | None,
-    ) -> list[object]:
-        conditions = []
+    ) -> list[ColumnElement[bool]]:
+        conditions: list[ColumnElement[bool]] = []
         if q:
             pattern = f"%{q}%"
             line_exists = (
