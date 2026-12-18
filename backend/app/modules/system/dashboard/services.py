@@ -1,4 +1,5 @@
 from datetime import UTC, datetime, time, timedelta
+from urllib.parse import quote
 from zoneinfo import ZoneInfo
 
 from app.db.uow import UnitOfWork
@@ -565,6 +566,13 @@ class DashboardService:
         raise ValueError("个人待办中存在未指定审批人的单据")
 
     def _notification_response(self, row: NotificationRow) -> NotificationResponse:
+        # 历史审批通知只存模块入口。按申请主键生成详情链接，不依赖消息语言或发票分页。
+        target = row.target_path
+        if row.source_id and (row.source_type, target) in {
+            ("payment_request", "/finance/payments"),
+            ("fee_payment_request", "/finance/fees"),
+        }:
+            target = f"{target}/requests/{quote(row.source_id, safe='')}"
         return NotificationResponse(
             id=row.id,
             owner_user_id=row.owner_user_id,
@@ -574,7 +582,7 @@ class DashboardService:
             source_type=row.source_type,
             source_id=row.source_id,
             event=row.event,
-            target_path=row.target_path,
+            target_path=target,
             is_read=row.is_read,
             read_at=row.read_at,
             created_at=row.created_at,

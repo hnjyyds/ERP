@@ -192,6 +192,12 @@ class PaymentService:
             total=total,
         )
 
+    async def get_payment_request(
+        self, *, current_user: CurrentUserResponse, request_id: str
+    ) -> PaymentRequestResponse:
+        self._require_finance(current_user)
+        return self._payment_request_response(await self._get_payment_request(request_id))
+
     async def approve_payment_request(
         self,
         *,

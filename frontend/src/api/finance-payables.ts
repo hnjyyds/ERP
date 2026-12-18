@@ -163,6 +163,10 @@ export function createPartnerFeeInvoice(
   })
 }
 
+export function getFeePaymentRequest(id: string): Promise<FeePaymentRequest> {
+  return request<FeePaymentRequest>(`/finance/fee-payment-requests/${encodeURIComponent(id)}`)
+}
+
 export function listFeePaymentRequests(filters: {
   q?: string
   status?: string

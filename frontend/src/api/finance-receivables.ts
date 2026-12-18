@@ -320,6 +320,10 @@ export function createSupplierInvoice(
   })
 }
 
+export function getPaymentRequest(id: string): Promise<SupplierPaymentRequest> {
+  return request<SupplierPaymentRequest>(`/finance/payment-requests/${encodeURIComponent(id)}`)
+}
+
 export function listPaymentRequests(filters: {
   q?: string
   status?: string

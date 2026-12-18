@@ -91,6 +91,19 @@ async def list_payment_requests(
     return ApiResponse(data=payment_requests)
 
 
+@router.get(
+    "/payment-requests/{request_id}",
+    response_model=ApiResponse[PaymentRequestResponse],
+)
+async def get_payment_request(
+    request_id: str,
+    user: CurrentUserDep,
+    service: Annotated[PaymentService, Depends(get_payment_service)],
+) -> ApiResponse[PaymentRequestResponse]:
+    detail = await service.get_payment_request(current_user=user, request_id=request_id)
+    return ApiResponse(data=detail)
+
+
 @router.post(
     "/payment-requests/{payment_request_id}/approve",
     response_model=ApiResponse[PaymentRequestResponse],

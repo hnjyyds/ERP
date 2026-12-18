@@ -195,3 +195,32 @@ async def test_notify_approval_is_idempotent_and_skips_actor(
             .where(Notification.source_id == "quotation-notify-2")
         )
     assert count == 0
+
+
+async def test_payment_notifications_resolve_existing_request_without_rewriting_rows(
+    api_client: AsyncClient,
+    seeded_system: None,
+    session_factory: async_sessionmaker[AsyncSession],
+) -> None:
+    token = await _login_token(api_client)
+    async with session_factory() as session:
+        for kind in ("payment_request", "fee_payment_request"):
+            await notify_approval(
+                session,
+                action="approve",
+                resource_type=kind,
+                resource_id=f"id-{kind}",
+                resource_no="NO-123",
+                actor_id="u-admin",
+                actor_name="系统管理员",
+                owner_user_id="u-001",
+                reviewer_user_id="u-admin",
+            )
+        await session.commit()
+
+    response = await api_client.get(
+        "/api/v1/notifications", headers={"Authorization": f"Bearer {token}"}
+    )
+    paths = {item["source_type"]: item["target_path"] for item in response.json()["data"]["items"]}
+    assert paths["payment_request"] == "/finance/payments/requests/id-payment_request"
+    assert paths["fee_payment_request"] == "/finance/fees/requests/id-fee_payment_request"

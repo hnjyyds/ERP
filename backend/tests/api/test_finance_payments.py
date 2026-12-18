@@ -123,6 +123,17 @@ async def test_finance_payment_flow_invoice_request_approve_and_payables(
     )
     assert request_response.status_code == 201
     payment_request = request_response.json()["data"]
+    path = f"/api/v1/finance/payment-requests/{payment_request['id']}"
+    detail = await api_client.get(path, headers={"Authorization": f"Bearer {finance_token}"})
+    assert detail.status_code == 200
+    assert detail.json()["data"] == payment_request
+    denied = await api_client.get(path, headers={"Authorization": f"Bearer {business_token}"})
+    assert denied.status_code == 403
+    missing = await api_client.get(
+        "/api/v1/finance/payment-requests/missing",
+        headers={"Authorization": f"Bearer {finance_token}"},
+    )
+    assert missing.status_code == 404
     assert payment_request["status"] == "submitted"
     assert payment_request["approved_amount"] == "0.00"
     assert payment_request["paid_amount"] == "0.00"

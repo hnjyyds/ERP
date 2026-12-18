@@ -81,3 +81,32 @@
   gap: 16px;
   align-items: start;
 }
+
+.finance-page .finance-request-detail {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  align-items: center;
+  gap: 16px;
+}
+
+.finance-request-detail > .panel-title,
+.finance-request-detail > .detail-list {
+  margin: 0;
+}
+
+.finance-request-detail > .detail-list,
+.finance-request-detail .finance-request-remark,
+.finance-request-detail > .ant-alert,
+.finance-request-detail > .ant-skeleton {
+  grid-column: 1 / -1;
+}
+
+@media (min-width: 768px) {
+  .finance-page .finance-request-detail {
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+
+  .finance-request-detail > .ant-btn {
+    grid-area: 1 / 2;
+  }
+}

@@ -37,6 +37,7 @@ import { useSettlementModule } from './hooks/useSettlementModule'
 import { useReimbursementsModule } from './hooks/useReimbursementsModule'
 import { usePortDataModule } from './hooks/usePortDataModule'
 import { useReportsModule } from './hooks/useReportsModule'
+import { PaymentRequestDetail } from './views/PaymentRequestDetail'
 import { FinanceHomeView } from './views/FinanceHomeView'
 import { FinanceOverviewView } from './views/FinanceOverviewView'
 import { ReceiptsView } from './views/ReceiptsView'
@@ -55,7 +56,22 @@ type FinancePageProps = ModuleNavigationProps & {
   view: FinanceView
 }
 
-export function FinancePage({ currentUser, view, onNavigate }: FinancePageProps) {
+export function FinancePage(props: FinancePageProps) {
+  const { module, id, itemId } = props.view
+  if ((module === 'payments' || module === 'fees') && id === 'requests' && itemId) {
+    return (
+      <PaymentRequestDetail
+        key={`${module}:${itemId}`}
+        module={module}
+        requestId={itemId}
+        onNavigate={props.onNavigate}
+      />
+    )
+  }
+  return <FinanceModulePage {...props} />
+}
+
+function FinanceModulePage({ currentUser, view, onNavigate }: FinancePageProps) {
   const activeModule = view.module
   const detailId = view.id
   const itemId = view.itemId
