@@ -489,3 +489,34 @@ async def test_cross_department_user_cannot_touch_other_department_user(
         assert response.status_code == 403, f"{method} {path} -> {response.status_code}"
         assert response.json()["code"] == "PERMISSION_DENIED"
 
+
+
+async def test_new_user_accepts_current_avatar_presets_and_rejects_unknown_values(
+    api_client: AsyncClient,
+    seeded_system: None,
+) -> None:
+    token = await _token(api_client, "admin", "admin123")
+    headers = {"Authorization": f"Bearer {token}"}
+    payload = {
+        "username": "avatar.example",
+        "display_name": "头像测试",
+        "department_id": "dept-sales",
+        "role_ids": ["role-sales-manager"],
+        "avatar_type": "preset",
+        "avatar_value": "person-tech-01",
+    }
+    url = "/api/v1/organization/users"
+    response = await api_client.post(url, headers=headers, json=payload)
+    assert response.status_code == 201
+    user = response.json()["data"]["user"]
+    assert user["avatar_value"] == "person-tech-01"
+    for preset in ("person-business-08", "emoji-sun", "amber-orbit", "person-tech-14"):
+        updated = await api_client.patch(
+            f"{url}/{user['id']}", headers=headers, json={"avatar_value": preset}
+        )
+        assert updated.status_code == 200
+        assert updated.json()["data"]["avatar_value"] == preset
+    invalid = await api_client.patch(
+        f"{url}/{user['id']}", headers=headers, json={"avatar_value": "person-tech-15"}
+    )
+    assert invalid.status_code == 422

@@ -11,6 +11,16 @@ DEFAULT_AVATAR_TYPE: AvatarType = "preset"
 DEFAULT_AVATAR_VALUE = "amber-orbit"
 ORGANIZATION_AVATAR_PRESETS = frozenset(
     {
+        *(f"person-tech-{i:02d}" for i in range(1, 15)),
+        *(f"person-business-{i:02d}" for i in range(1, 9)),
+        "emoji-smile",
+        "emoji-wave",
+        "emoji-focus",
+        "emoji-star",
+        "emoji-check",
+        "emoji-coffee",
+        "emoji-rocket",
+        "emoji-sun",
         "amber-orbit",
         "sage-pulse",
         "copper-wave",
