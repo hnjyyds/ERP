@@ -1,8 +1,8 @@
 from app.modules.system.auth.models import RolePermission
 
 
-def demo_role_permissions() -> list[RolePermission]:
-    role_permissions = [
+def system_role_permissions() -> list[RolePermission]:
+    return [
         RolePermission(
             id="rp-admin-dashboard",
             role_id="role-admin",
@@ -23,6 +23,11 @@ def demo_role_permissions() -> list[RolePermission]:
             role_id="role-admin",
             permission_id="perm-organization-user-manage",
         ),
+    ]
+
+
+def demo_role_permissions() -> list[RolePermission]:
+    role_permissions = [
         RolePermission(
             id="rp-sales-dashboard",
             role_id="role-sales-manager",

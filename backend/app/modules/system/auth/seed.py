@@ -20,7 +20,10 @@ from app.modules.system.auth.seed_navigation import (
     system_roles,
 )
 from app.modules.system.auth.seed_permissions import system_permissions
-from app.modules.system.auth.seed_role_permissions import demo_role_permissions
+from app.modules.system.auth.seed_role_permissions import (
+    demo_role_permissions,
+    system_role_permissions,
+)
 from app.modules.system.auth.seed_users import (
     demo_roles,
     demo_user_roles,
@@ -73,6 +76,10 @@ async def seed_system_base_data(session: AsyncSession) -> None:
         existing_menu.sort_order = menu.sort_order
         existing_menu.is_active = menu.is_active
     await session.flush()
+    # 旧版未开启演示数据时只有角色定义，没有任何授权。
+    # 仅初始化空授权表，避免重启时恢复管理员主动撤销过的权限。
+    if await session.scalar(select(RolePermission.id).limit(1)) is None:
+        session.add_all(system_role_permissions())
     await session.commit()
 
 
