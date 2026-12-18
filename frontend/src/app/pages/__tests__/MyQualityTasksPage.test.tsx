@@ -119,6 +119,26 @@ describe('MyQualityTasksPage', () => {
     return screen.getAllByTestId('metric').map((element) => element.textContent)
   }
 
+  it('没有获派任务时说明分派方式，不要求查验人建档', async () => {
+    vi.mocked(listQualityInspections).mockResolvedValueOnce({
+      items: [],
+      total: 0,
+      summary: {
+        pending_count: 0,
+        in_progress_count: 0,
+        completed_count: 0,
+        cancelled_count: 0,
+        overdue_count: 0,
+        open_issue_count: 0,
+        my_action_count: 0,
+      },
+    })
+    render(<MyQualityTasksPage currentUser={currentUser} />)
+    expect(await screen.findByText('暂无分配给你的 QC 任务')).toBeVisible()
+    expect(screen.getByText(/负责人将任务分配给你后/)).toBeVisible()
+    expect(screen.queryByText(/完成首次录入/)).toBeNull()
+  })
+
   it('排期当天过了具体时刻仍为今日到期，上海午夜切换为逾期', () => {
     const task: QualityInspection = { ...pendingTask, status: 'pending' }
     const today = Date.parse('2026-08-20T15:59:59Z')

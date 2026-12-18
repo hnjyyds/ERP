@@ -307,7 +307,8 @@ export function AuditLogsPage() {
         locale={{
           emptyText: (
             <ListEmptyState
-              emptyTitle={t('common.empty.noDataTitle')}
+              emptyTitle={t('auditLogs.emptyTitle')}
+              emptyDescription={t('auditLogs.emptyDescription')}
               error={loadError}
               filtered={Boolean(
                 appliedFilters.actor?.trim() ||

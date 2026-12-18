@@ -4424,7 +4424,9 @@
         "rescheduleReason": "调整原因"
       },
       "panel": {
-        "listTitle": "任务列表"
+        "listTitle": "任务列表",
+        "emptyTitle": "暂无分配给你的 QC 任务",
+        "emptyDescription": "负责人将任务分配给你后，任务会显示在这里。"
       },
       "table": {
         "code": "QC 任务单号",
@@ -4800,6 +4802,8 @@
     }
   },
   "auditLogs": {
+    "emptyTitle": "暂无审计记录",
+    "emptyDescription": "系统会自动记录新增、修改等写操作，无需手动录入。",
     "title": "审计日志",
     "description": "仅记录写操作，查询与导出仅超级管理员可用。",
     "filter": {

@@ -86,7 +86,8 @@ export function QualityTaskListPanel({ model, workflow, onOpenDetail }: Props) {
         locale={{
           emptyText: (
             <ListEmptyState
-              emptyTitle={t('common.empty.noDataTitle')}
+              emptyTitle={t('quality.task.panel.emptyTitle')}
+              emptyDescription={t('quality.task.panel.emptyDescription')}
               error={model.loadError}
               filtered={Boolean(model.search.trim()) || Boolean(model.statusFilter)}
               onClearFilters={model.clearFilters}

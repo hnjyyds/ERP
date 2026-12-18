@@ -47,6 +47,14 @@ describe('AuditLogsPage', () => {
     })
   })
 
+  it('首次进入空账套时说明日志自动生成，无须录入', async () => {
+    vi.mocked(listAuditLogs).mockResolvedValue({ items: [], total: 0 })
+    render(<AuditLogsPage />)
+    expect(await screen.findByText('暂无审计记录')).toBeVisible()
+    expect(screen.getByText(/系统会自动记录/)).toBeVisible()
+    expect(screen.queryByText(/完成首次录入/)).toBeNull()
+  })
+
   it('刷新及历史恢复筛选日期页容量，重置清除筛选并回第一页', async () => {
     window.history.replaceState({}, '', '/system/audit-logs?keyword=RB&date_from=2026-11-01&date_to=2026-11-30&page=2&page_size=20')
     vi.mocked(listAuditLogs).mockResolvedValue({ items: [auditFixture], total: 100 })

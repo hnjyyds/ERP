@@ -4424,7 +4424,9 @@
         "rescheduleReason": "Reschedule Reason"
       },
       "panel": {
-        "listTitle": "Task list"
+        "listTitle": "Task list",
+        "emptyTitle": "No QC tasks assigned to you",
+        "emptyDescription": "Tasks appear here when they are assigned to you."
       },
       "table": {
         "code": "QC Task No.",
@@ -4800,6 +4802,8 @@
     }
   },
   "auditLogs": {
+    "emptyTitle": "No audit records yet",
+    "emptyDescription": "The system automatically logs changes such as creating or editing records.",
     "title": "Audit Logs",
     "description": "Write operations only. Query and export are available to super administrators.",
     "filter": {
