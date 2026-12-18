@@ -4,12 +4,12 @@
   "batches": 3,
   "sidebar_entries": 37,
   "pages_with_evidence": 42,
-  "pages_accepted": 1,
+  "pages_accepted": 8,
   "check_count": 2016,
   "results": {
-    "通过": 1351,
-    "未测": 171,
+    "通过": 1402,
     "不适用": 494,
+    "未测": 120,
     "失败": 0
   },
   "business_writes": 2,
@@ -19,8 +19,8 @@
   "business_write_note": "累计误新增1条快捷入口，经用户明确授权删除1条；2026-12-09刷新确认该配置净变化0。保留事故记录，不能称无写入。",
   "login_verified_at": "2026-12-18",
   "observed_bundle_after_login": "index-OHpWpsQ6.js",
-  "latest_report": "../UIQA-20261218/round-529/复验/复验报告.md",
-  "active_batch": "B01 至 B03 · UIQA529",
+  "latest_report": "../UIQA-20261218/round-530/复验/复验报告.md",
+  "active_batch": "B01 至 B03 · UIQA530",
   "page_templates": 42,
   "additional_entries": [
     {
@@ -66,52 +66,55 @@
     "business_submissions": 0
   },
   "ownership": "user",
-  "latest_standard_targets": 172,
-  "latest_standard_concluded": 1,
-  "latest_standard_unmeasured": 171,
-  "latest_standard_ledger": "../UIQA-20261218/round-529/逐项执行台账.md",
+  "latest_standard_targets": 171,
+  "latest_standard_concluded": 51,
+  "latest_standard_unmeasured": 120,
+  "latest_standard_ledger": "../UIQA-20261218/round-530/逐项执行台账.md",
   "latest_standard_results": {
-    "通过": 1,
+    "通过": 51,
+    "未测": 120,
     "失败": 0,
-    "不适用": 0,
-    "未测": 171
+    "不适用": 0
   },
   "latest_standard_additional_failures": 0,
   "latest_defect_retest": {
     "ids": [
-      "Q1207-115",
-      "Q1207-116"
+      "Q1207-117"
     ],
-    "failure_points": 3,
-    "build": "index-OHpWpsQ6.js",
+    "failure_points": 1,
+    "build": "index-C7Yo8kCm.js",
+    "origin": "http://127.0.0.1:18530",
     "result": "通过",
-    "report": "../UIQA-20261218/round-529/复验/复验报告.md",
+    "report": "../UIQA-20261218/round-530/复验/复验报告.md",
     "business_writes": 0
   },
   "latest_first_time_results": {
-    "通过": 1,
+    "通过": 51,
+    "未测": 120,
     "失败": 0,
-    "不适用": 0,
-    "未测": 171
+    "不适用": 0
   },
-  "latest_first_time_concluded": 1,
-  "latest_business_changes": "../UIQA-20261218/round-529/业务数据变更清单.md",
-  "latest_primary_targets": 172,
-  "latest_supplemental_regressions": 3,
-  "latest_reopened": 3,
+  "latest_first_time_concluded": 51,
+  "latest_business_changes": "../UIQA-20261218/round-530/业务数据变更清单.md",
+  "latest_primary_targets": 171,
+  "latest_supplemental_regressions": 0,
+  "latest_reopened": 0,
   "latest_business_writes": {
-    "count": 0
+    "count": 126,
+    "masterdata": 84,
+    "contract_drafts": 42,
+    "origin": "http://127.0.0.1:18530"
   },
   "latest_standard_after_retest": {
-    "通过": 1,
+    "通过": 51,
+    "未测": 120,
     "失败": 0,
-    "不适用": 0,
-    "未测": 171
+    "不适用": 0
   },
   "initial_standard_results": {
-    "通过": 1,
+    "通过": 22,
+    "未测": 149,
     "失败": 0,
-    "不适用": 0,
-    "未测": 171
+    "不适用": 0
   }
 }

@@ -1,0 +1,47 @@
+const task=await useTaskSpace('新裴贸易 三批验收续检')
+const page=(await task.tabs()).find(t=>t.label==='p21').page
+const fs=await import('node:fs/promises')
+const dir='/Users/dev/Documents/新裴贸易/docs/uiqa/UIQA-20261218/round-530'
+const {resize,collect,viewports,workspace,button}=await import('/Users/dev/Documents/新裴贸易/docs/uiqa/UIQA-20261215/final-coverage-500/浏览器采证工具.mjs')
+const origin='http://127.0.0.1:18530'
+const screenshot=async(page,dir,key,view)=>{
+ const state=await page.evaluate(()=>[location.origin,innerWidth,innerHeight])
+ if(JSON.stringify(state)!==JSON.stringify([origin,...view]))throw Error('不是隔离账套视口')
+ const out='screenshots/blank-'+key+'.png'
+ const data=Buffer.from((await page.cdp('Page.captureScreenshot',{format:'png',captureBeyondViewport:false,fromSurface:true})).data,'base64')
+ if(data.readUInt32BE(16)!==view[0]||data.readUInt32BE(20)!==view[1])throw Error('尺寸不符')
+ await fs.writeFile(dir+'/'+out,data);return out
+}
+const build='index-OHpWpsQ6.js'
+const snap=()=>page.snapshot({scope:'full_page'})
+const settle=async()=>{
+ await page.waitForLoadState('networkidle',{idleMs:110,timeout:20000})
+ const state=await page.evaluate(b=>({ok:[...document.scripts].some(s=>s.src.endsWith('/'+b)),ready:!!document.querySelector('.react-workspace'),visible:document.visibilityState}),build)
+ if(new URL(await page.url()).origin!==origin||!state.ok)throw Error('build changed')
+ if(!state.ready)await page.waitForSelector('.react-workspace',{timeout:6000})
+ if(state.visible!=='visible')await page.cdp('Page.bringToFront')
+ await page.waitForLoadState('networkidle',{idleMs:80})
+ await page.waitForFunction(()=>!document.getAnimations().some(a=>a.playState==='running'&&Number.isFinite(a.effect?.getComputedTiming().endTime)),undefined,{timeout:6500})
+ await snap()
+}
+const results=[]
+const read=()=>page.evaluate(()=>({at:new Date().toISOString(),url:location.href,view:[innerWidth,innerHeight],width:document.documentElement.scrollWidth,build:[...document.scripts].find(s=>s.src.includes('/assets/index-'))?.src.split('/').at(-1),heading:document.querySelector('h1')?.innerText,menus:[...document.querySelectorAll('aside a[href]')].map(e=>e.pathname),aside:document.querySelector('aside')?.innerText,role:document.querySelector('[role=dialog]')?.innerText,body:document.body.innerText.slice(0,380)}))
+try{
+ for (const v of viewports){
+  await resize(page,v);await page.reload();await page.waitForLoadState('networkidle',{idleMs:400});await snap()
+  const x={home:await read()};results.push(x)
+  if(!x.home.url.startsWith(origin+'/')||x.home.build!==build||x.home.url.endsWith('/login'))throw Error('登录或构建变化')
+  x.homeShot=await screenshot(page,dir,'access-'+v[0],v)
+  if(v[0]===390&&await page.evaluate(()=>!!document.querySelector('button[aria-label="业务导航"]'))){
+   await page.click('button[aria-label="业务导航"]',{label:'展开手机导航检查菜单'});await page.waitForLoadState('networkidle',{idleMs:380});await snap()
+   x.mobile=await read();x.mobileShot=await screenshot(page,dir,'nav-'+v[0],v)
+   await page.keyboard.press('Escape');await page.waitForLoadState('networkidle',{idleMs:360});await snap()
+  }
+  await page.click('button[aria-label="系统设置"]',{label:'检查登录账号的角色名称'})
+  await page.waitForSelector('[role=dialog]');await page.waitForLoadState('networkidle',{idleMs:450});await snap()
+  x.settings=await read();x.settingsShot=await screenshot(page,dir,'role-'+v[0],v)
+  await page.click('loc=role:button[name="关闭"]',{label:'关闭账号设置不修改'})
+  await page.waitForSelector('[role=dialog]',{state:'hidden'});await page.waitForLoadState('networkidle',{idleMs:240})
+  console.log(v[0],x.home.menus.length,x.home.heading,x.settings.role.slice(0,28))
+ }
+}finally{await page.cdp('Emulation.clearDeviceMetricsOverride');await fs.writeFile(dir+'/登录核对.json',JSON.stringify(results,null,2)+'\n')}

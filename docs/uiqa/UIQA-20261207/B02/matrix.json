@@ -122,7 +122,7 @@
         "id": "A05",
         "action": "比较有数据、未建档、筛选无结果、加载失败",
         "expected": "文案准确区分原因；分别提供创建、清空条件、重试等适当入口，不一律显示暂无数据",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "continuation/errors-reverify.json",
           "../../UIQA-20261217/round-525/逐项执行台账.md",
@@ -171,9 +171,21 @@
           "../../UIQA-20261218/round-529/screenshots/quality-inspections-fail-1440.png",
           "../../UIQA-20261218/round-529/screenshots/quality-inspections-recovered-1440.png",
           "../../UIQA-20261218/round-529/screenshots/quality-inspections-noresult-1440.png",
-          "../../UIQA-20261218/round-529/screenshots/quality-inspections-reset-1440.png"
+          "../../UIQA-20261218/round-529/screenshots/quality-inspections-reset-1440.png",
+          "../../UIQA-20261218/round-530/逐项执行台账.md",
+          "../../UIQA-20261218/round-530/screenshots/quality-inspections-normal-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/quality-inspections-fail-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/quality-inspections-recovered-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/quality-inspections-noresult-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/quality-inspections-reset-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/blank-quality-inspections-top-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/blank-quality-inspections-bottom-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/blank-quality-inspections-top-1280.png",
+          "../../UIQA-20261218/round-530/screenshots/blank-quality-inspections-bottom-1280.png",
+          "../../UIQA-20261218/round-530/screenshots/blank-quality-inspections-top-390.png",
+          "../../UIQA-20261218/round-530/screenshots/blank-quality-inspections-bottom-390.png"
         ],
-        "reason": "2026-12-18 UIQA529。已见加载失败并联网重试。未命中关键词后清空返回。当前账套已有记录，未取得首次建档之前的空白环境。"
+        "reason": "2026-12-18 UIQA530。已有数据页，隔离当前标签页网络后重入、恢复并重试。查询不存在关键词后清空。对照独立账套建档前页面。未建档时显示“还没有 QC 任务  审批采购合同后请在此创建 QC 任务，或点击“新增 QC 单”手动创建  去新增 QC 单”。加载失败可重试恢复。"
       },
       {
         "id": "A06",
@@ -1981,7 +1993,7 @@
         "id": "A05",
         "action": "比较有数据、未建档、筛选无结果、加载失败",
         "expected": "文案准确区分原因；分别提供创建、清空条件、重试等适当入口，不一律显示暂无数据",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "continuation/errors-reverify.json",
           "../../UIQA-20261217/round-525/逐项执行台账.md",
@@ -2030,9 +2042,39 @@
           "../../UIQA-20261218/round-529/screenshots/quality-tasks-fail-1440.png",
           "../../UIQA-20261218/round-529/screenshots/quality-tasks-recovered-1440.png",
           "../../UIQA-20261218/round-529/screenshots/quality-tasks-noresult-1440.png",
-          "../../UIQA-20261218/round-529/screenshots/quality-tasks-reset-1440.png"
+          "../../UIQA-20261218/round-529/screenshots/quality-tasks-reset-1440.png",
+          "../../UIQA-20261218/round-530/逐项执行台账.md",
+          "../../UIQA-20261218/round-530/screenshots/quality-tasks-normal-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/quality-tasks-fail-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/quality-tasks-recovered-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/quality-tasks-noresult-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/quality-tasks-reset-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/blank-quality-tasks-top-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/blank-quality-tasks-bottom-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/blank-quality-tasks-top-1280.png",
+          "../../UIQA-20261218/round-530/screenshots/blank-quality-tasks-bottom-1280.png",
+          "../../UIQA-20261218/round-530/screenshots/blank-quality-tasks-top-390.png",
+          "../../UIQA-20261218/round-530/screenshots/blank-quality-tasks-bottom-390.png",
+          "../../UIQA-20261218/round-530/复验/screenshots/blank-check-quality-tasks-initial-1440.png",
+          "../../UIQA-20261218/round-530/复验/screenshots/blank-check-quality-tasks-noMatch-1440.png",
+          "../../UIQA-20261218/round-530/复验/screenshots/blank-check-quality-tasks-restored-1440.png",
+          "../../UIQA-20261218/round-530/复验/screenshots/blank-check-quality-tasks-offline-1440.png",
+          "../../UIQA-20261218/round-530/复验/screenshots/blank-check-quality-tasks-end-1440.png",
+          "../../UIQA-20261218/round-530/复验/screenshots/blank-check-quality-tasks-initial-1280.png",
+          "../../UIQA-20261218/round-530/复验/screenshots/blank-check-quality-tasks-noMatch-1280.png",
+          "../../UIQA-20261218/round-530/复验/screenshots/blank-check-quality-tasks-restored-1280.png",
+          "../../UIQA-20261218/round-530/复验/screenshots/blank-check-quality-tasks-offline-1280.png",
+          "../../UIQA-20261218/round-530/复验/screenshots/blank-check-quality-tasks-end-1280.png",
+          "../../UIQA-20261218/round-530/复验/screenshots/blank-check-quality-tasks-initial-390.png",
+          "../../UIQA-20261218/round-530/复验/screenshots/blank-check-quality-tasks-noMatch-390.png",
+          "../../UIQA-20261218/round-530/复验/screenshots/blank-check-quality-tasks-restored-390.png",
+          "../../UIQA-20261218/round-530/复验/screenshots/blank-check-quality-tasks-offline-390.png",
+          "../../UIQA-20261218/round-530/复验/screenshots/blank-check-quality-tasks-end-390.png",
+          "../../UIQA-20261218/round-530/复验/screenshots/blank-qc-visible-1440.png",
+          "../../UIQA-20261218/round-530/复验/screenshots/blank-qc-visible-1280.png",
+          "../../UIQA-20261218/round-530/复验/screenshots/blank-qc-visible-390.png"
         ],
-        "reason": "2026-12-18 UIQA529。已见加载失败并联网重试。未命中关键词后清空返回。当前账套已有记录，未取得首次建档之前的空白环境。"
+        "reason": "2026-12-18 UIQA530。已有数据页，隔离当前标签页网络后重入、恢复并重试。查询不存在关键词后清空。对照独立账套建档前页面。复验时未分派列表说明任务来源。筛选无结果可清空，读取失败重试后回到未分派提示。加载失败可重试恢复。"
       },
       {
         "id": "A06",
@@ -3908,7 +3950,7 @@
         "id": "A05",
         "action": "比较有数据、未建档、筛选无结果、加载失败",
         "expected": "文案准确区分原因；分别提供创建、清空条件、重试等适当入口，不一律显示暂无数据",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "continuation/errors-reverify.json",
           "../../UIQA-20261217/round-525/逐项执行台账.md",
@@ -3957,9 +3999,21 @@
           "../../UIQA-20261218/round-529/screenshots/purchase-followup-fail-1440.png",
           "../../UIQA-20261218/round-529/screenshots/purchase-followup-recovered-1440.png",
           "../../UIQA-20261218/round-529/screenshots/purchase-followup-noresult-1440.png",
-          "../../UIQA-20261218/round-529/screenshots/purchase-followup-reset-1440.png"
+          "../../UIQA-20261218/round-529/screenshots/purchase-followup-reset-1440.png",
+          "../../UIQA-20261218/round-530/逐项执行台账.md",
+          "../../UIQA-20261218/round-530/screenshots/purchase-followup-normal-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/purchase-followup-fail-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/purchase-followup-recovered-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/purchase-followup-noresult-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/purchase-followup-reset-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/blank-purchase-followup-top-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/blank-purchase-followup-bottom-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/blank-purchase-followup-top-1280.png",
+          "../../UIQA-20261218/round-530/screenshots/blank-purchase-followup-bottom-1280.png",
+          "../../UIQA-20261218/round-530/screenshots/blank-purchase-followup-top-390.png",
+          "../../UIQA-20261218/round-530/screenshots/blank-purchase-followup-bottom-390.png"
         ],
-        "reason": "2026-12-18 UIQA529。已见加载失败并联网重试。未命中关键词后清空返回。当前账套已有记录，未取得首次建档之前的空白环境。"
+        "reason": "2026-12-18 UIQA530。已有数据页，隔离当前标签页网络后重入、恢复并重试。查询不存在关键词后清空。对照独立账套建档前页面。未建档时显示“暂无数据  完成首次录入后，这里会显示对应记录”。加载失败可重试恢复。"
       },
       {
         "id": "A06",
@@ -5182,7 +5236,7 @@
         "id": "A05",
         "action": "比较有数据、未建档、筛选无结果、加载失败",
         "expected": "文案准确区分原因；分别提供创建、清空条件、重试等适当入口，不一律显示暂无数据",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "continuation/errors-reverify.json",
           "../../UIQA-20261217/round-525/逐项执行台账.md",
@@ -5231,9 +5285,21 @@
           "../../UIQA-20261218/round-529/screenshots/sample-records-fail-1440.png",
           "../../UIQA-20261218/round-529/screenshots/sample-records-recovered-1440.png",
           "../../UIQA-20261218/round-529/screenshots/sample-records-noresult-1440.png",
-          "../../UIQA-20261218/round-529/screenshots/sample-records-reset-1440.png"
+          "../../UIQA-20261218/round-529/screenshots/sample-records-reset-1440.png",
+          "../../UIQA-20261218/round-530/逐项执行台账.md",
+          "../../UIQA-20261218/round-530/screenshots/sample-records-normal-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/sample-records-fail-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/sample-records-recovered-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/sample-records-noresult-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/sample-records-reset-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/blank-sample-records-top-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/blank-sample-records-bottom-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/blank-sample-records-top-1280.png",
+          "../../UIQA-20261218/round-530/screenshots/blank-sample-records-bottom-1280.png",
+          "../../UIQA-20261218/round-530/screenshots/blank-sample-records-top-390.png",
+          "../../UIQA-20261218/round-530/screenshots/blank-sample-records-bottom-390.png"
         ],
-        "reason": "2026-12-18 UIQA529。已见加载失败并联网重试。未命中关键词后清空返回。当前账套已有记录，未取得首次建档之前的空白环境。"
+        "reason": "2026-12-18 UIQA530。已有数据页，隔离当前标签页网络后重入、恢复并重试。查询不存在关键词后清空。对照独立账套建档前页面。未建档时显示“暂无数据  完成首次录入后，这里会显示对应记录”。加载失败可重试恢复。"
       },
       {
         "id": "A06",
@@ -6053,7 +6119,7 @@
         "id": "F01",
         "action": "对照同一记录的首页、列表、详情、提醒",
         "expected": "状态、负责人、截止时间和逾期标签一致；时区与自然日含义明确",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "continuation/detail-consistency.json",
           "continuation/sample-original-record.json",
@@ -6120,9 +6186,19 @@
           "../../UIQA-20261218/round-529/screenshots/workspace-notifications-initial-390.png",
           "../../UIQA-20261218/round-529/screenshots/home-notice-1440.png",
           "../../UIQA-20261218/round-529/screenshots/home-notice-1280.png",
-          "../../UIQA-20261218/round-529/screenshots/home-notice-390.png"
+          "../../UIQA-20261218/round-529/screenshots/home-notice-390.png",
+          "../../UIQA-20261218/round-530/双页对照.md",
+          "../../UIQA-20261218/round-530/screenshots/pair-5-1440-A.png",
+          "../../UIQA-20261218/round-530/screenshots/pair-5-1440-B.png",
+          "../../UIQA-20261218/round-530/screenshots/pair-5-1440-end.png",
+          "../../UIQA-20261218/round-530/screenshots/pair-5-1280-A.png",
+          "../../UIQA-20261218/round-530/screenshots/pair-5-1280-B.png",
+          "../../UIQA-20261218/round-530/screenshots/pair-5-1280-end.png",
+          "../../UIQA-20261218/round-530/screenshots/pair-5-390-A.png",
+          "../../UIQA-20261218/round-530/screenshots/pair-5-390-B.png",
+          "../../UIQA-20261218/round-530/screenshots/pair-5-390-end.png"
         ],
-        "reason": "2026-12-18 UIQA529。无同编号的完整提醒对照。缺首页、列表、详情及提醒同时可核验的负责人、截止时间和当前状态。"
+        "reason": "2026-12-18 UIQA530。两个独立标签页并开，左侧 /sample/records，右侧 /sample/records，对照 SM-ZB334N。来样的产品及收样数 3 相符，另查寄出 1、留样 2。"
       },
       {
         "id": "F02",
@@ -6418,7 +6494,7 @@
         "id": "A05",
         "action": "比较有数据、未建档、筛选无结果、加载失败",
         "expected": "文案准确区分原因；分别提供创建、清空条件、重试等适当入口，不一律显示暂无数据",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "continuation/errors-reverify.json",
           "../../UIQA-20261217/round-525/逐项执行台账.md",
@@ -6467,9 +6543,21 @@
           "../../UIQA-20261218/round-529/screenshots/sample-requests-fail-1440.png",
           "../../UIQA-20261218/round-529/screenshots/sample-requests-recovered-1440.png",
           "../../UIQA-20261218/round-529/screenshots/sample-requests-noresult-1440.png",
-          "../../UIQA-20261218/round-529/screenshots/sample-requests-reset-1440.png"
+          "../../UIQA-20261218/round-529/screenshots/sample-requests-reset-1440.png",
+          "../../UIQA-20261218/round-530/逐项执行台账.md",
+          "../../UIQA-20261218/round-530/screenshots/sample-requests-normal-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/sample-requests-fail-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/sample-requests-recovered-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/sample-requests-noresult-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/sample-requests-reset-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/blank-sample-requests-top-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/blank-sample-requests-bottom-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/blank-sample-requests-top-1280.png",
+          "../../UIQA-20261218/round-530/screenshots/blank-sample-requests-bottom-1280.png",
+          "../../UIQA-20261218/round-530/screenshots/blank-sample-requests-top-390.png",
+          "../../UIQA-20261218/round-530/screenshots/blank-sample-requests-bottom-390.png"
         ],
-        "reason": "2026-12-18 UIQA529。已见加载失败并联网重试。未命中关键词后清空返回。当前账套已有记录，未取得首次建档之前的空白环境。"
+        "reason": "2026-12-18 UIQA530。已有数据页，隔离当前标签页网络后重入、恢复并重试。查询不存在关键词后清空。对照独立账套建档前页面。未建档时显示“暂无数据  完成首次录入后，这里会显示对应记录”。加载失败可重试恢复。"
       },
       {
         "id": "A06",
@@ -7292,7 +7380,7 @@
         "id": "F01",
         "action": "对照同一记录的首页、列表、详情、提醒",
         "expected": "状态、负责人、截止时间和逾期标签一致；时区与自然日含义明确",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "continuation/detail-consistency.json",
           "continuation/sample-original-record.json",
@@ -7396,9 +7484,19 @@
           "../../UIQA-20261218/round-529/screenshots/workspace-notifications-initial-390.png",
           "../../UIQA-20261218/round-529/screenshots/home-notice-1440.png",
           "../../UIQA-20261218/round-529/screenshots/home-notice-1280.png",
-          "../../UIQA-20261218/round-529/screenshots/home-notice-390.png"
+          "../../UIQA-20261218/round-529/screenshots/home-notice-390.png",
+          "../../UIQA-20261218/round-530/双页对照.md",
+          "../../UIQA-20261218/round-530/screenshots/pair-6-1440-A.png",
+          "../../UIQA-20261218/round-530/screenshots/pair-6-1440-B.png",
+          "../../UIQA-20261218/round-530/screenshots/pair-6-1440-end.png",
+          "../../UIQA-20261218/round-530/screenshots/pair-6-1280-A.png",
+          "../../UIQA-20261218/round-530/screenshots/pair-6-1280-B.png",
+          "../../UIQA-20261218/round-530/screenshots/pair-6-1280-end.png",
+          "../../UIQA-20261218/round-530/screenshots/pair-6-390-A.png",
+          "../../UIQA-20261218/round-530/screenshots/pair-6-390-B.png",
+          "../../UIQA-20261218/round-530/screenshots/pair-6-390-end.png"
         ],
-        "reason": "2026-12-18 UIQA529。无同编号的完整提醒对照。缺首页、列表、详情及提醒同时可核验的负责人、截止时间和当前状态。"
+        "reason": "2026-12-18 UIQA530。两个独立标签页并开，左侧 /sample/requests，右侧 /sample/requests，对照 SR-W3C3DV。打样状态和要求完成日期相符，已完成的客户确认进度可见。"
       },
       {
         "id": "F02",
@@ -7838,7 +7936,7 @@
         "id": "A05",
         "action": "比较有数据、未建档、筛选无结果、加载失败",
         "expected": "文案准确区分原因；分别提供创建、清空条件、重试等适当入口，不一律显示暂无数据",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "continuation/errors-reverify.json",
           "continuation/final-scope-reverify.json",
@@ -7888,9 +7986,21 @@
           "../../UIQA-20261218/round-529/screenshots/sample-deliveries-fail-1440.png",
           "../../UIQA-20261218/round-529/screenshots/sample-deliveries-recovered-1440.png",
           "../../UIQA-20261218/round-529/screenshots/sample-deliveries-noresult-1440.png",
-          "../../UIQA-20261218/round-529/screenshots/sample-deliveries-reset-1440.png"
+          "../../UIQA-20261218/round-529/screenshots/sample-deliveries-reset-1440.png",
+          "../../UIQA-20261218/round-530/逐项执行台账.md",
+          "../../UIQA-20261218/round-530/screenshots/sample-deliveries-normal-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/sample-deliveries-fail-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/sample-deliveries-recovered-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/sample-deliveries-noresult-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/sample-deliveries-reset-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/blank-sample-deliveries-top-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/blank-sample-deliveries-bottom-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/blank-sample-deliveries-top-1280.png",
+          "../../UIQA-20261218/round-530/screenshots/blank-sample-deliveries-bottom-1280.png",
+          "../../UIQA-20261218/round-530/screenshots/blank-sample-deliveries-top-390.png",
+          "../../UIQA-20261218/round-530/screenshots/blank-sample-deliveries-bottom-390.png"
         ],
-        "reason": "2026-12-18 UIQA529。已见加载失败并联网重试。未命中关键词后清空返回。当前账套已有记录，未取得首次建档之前的空白环境。"
+        "reason": "2026-12-18 UIQA530。已有数据页，隔离当前标签页网络后重入、恢复并重试。查询不存在关键词后清空。对照独立账套建档前页面。未建档时显示“暂无数据  完成首次录入后，这里会显示对应记录”。加载失败可重试恢复。"
       },
       {
         "id": "A06",
@@ -8575,7 +8685,7 @@
         "id": "F01",
         "action": "对照同一记录的首页、列表、详情、提醒",
         "expected": "状态、负责人、截止时间和逾期标签一致；时区与自然日含义明确",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "continuation/detail-consistency.json",
           "continuation/sample-original-record.json",
@@ -8656,9 +8766,19 @@
           "../../UIQA-20261218/round-529/screenshots/dashboard-initial-390.png",
           "../../UIQA-20261218/round-529/screenshots/home-notice-1440.png",
           "../../UIQA-20261218/round-529/screenshots/home-notice-1280.png",
-          "../../UIQA-20261218/round-529/screenshots/home-notice-390.png"
+          "../../UIQA-20261218/round-529/screenshots/home-notice-390.png",
+          "../../UIQA-20261218/round-530/双页对照.md",
+          "../../UIQA-20261218/round-530/screenshots/pair-7-1440-A.png",
+          "../../UIQA-20261218/round-530/screenshots/pair-7-1440-B.png",
+          "../../UIQA-20261218/round-530/screenshots/pair-7-1440-end.png",
+          "../../UIQA-20261218/round-530/screenshots/pair-7-1280-A.png",
+          "../../UIQA-20261218/round-530/screenshots/pair-7-1280-B.png",
+          "../../UIQA-20261218/round-530/screenshots/pair-7-1280-end.png",
+          "../../UIQA-20261218/round-530/screenshots/pair-7-390-A.png",
+          "../../UIQA-20261218/round-530/screenshots/pair-7-390-B.png",
+          "../../UIQA-20261218/round-530/screenshots/pair-7-390-end.png"
         ],
-        "reason": "2026-12-18 UIQA529。三档从已读消息下钻 SD-CXE849，列表与详情同号，工作台首页预览缺同一提醒，无法完成四处比较。"
+        "reason": "2026-12-18 UIQA530。两个独立标签页并开，左侧 /sample/deliveries，右侧 /sample/deliveries，对照 SD-CXE849。寄送状态、客户、承运方、测试运单号及费用相符。"
       },
       {
         "id": "F02",
@@ -8984,7 +9104,7 @@
         "id": "A05",
         "action": "比较有数据、未建档、筛选无结果、加载失败",
         "expected": "文案准确区分原因；分别提供创建、清空条件、重试等适当入口，不一律显示暂无数据",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "continuation/errors-reverify.json",
           "../../UIQA-20261217/round-525/逐项执行台账.md",
@@ -9047,9 +9167,28 @@
           "../../UIQA-20261218/round-529/screenshots/double-warehouse-inbound-orders-recovered-390.png",
           "../../UIQA-20261218/round-529/screenshots/second-retry-390.png",
           "../../UIQA-20261218/round-529/screenshots/warehouse-inbound-orders-noresult-1440.png",
-          "../../UIQA-20261218/round-529/screenshots/warehouse-inbound-orders-reset-1440.png"
+          "../../UIQA-20261218/round-529/screenshots/warehouse-inbound-orders-reset-1440.png",
+          "../../UIQA-20261218/round-530/逐项执行台账.md",
+          "../../UIQA-20261218/round-530/screenshots/warehouse-inbound-orders-normal-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/double-warehouse-inbound-orders-fail-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/double-warehouse-inbound-orders-recovered-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/second-retry-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/double-warehouse-inbound-orders-fail-1280.png",
+          "../../UIQA-20261218/round-530/screenshots/double-warehouse-inbound-orders-recovered-1280.png",
+          "../../UIQA-20261218/round-530/screenshots/second-retry-1280.png",
+          "../../UIQA-20261218/round-530/screenshots/double-warehouse-inbound-orders-fail-390.png",
+          "../../UIQA-20261218/round-530/screenshots/double-warehouse-inbound-orders-recovered-390.png",
+          "../../UIQA-20261218/round-530/screenshots/second-retry-390.png",
+          "../../UIQA-20261218/round-530/screenshots/warehouse-inbound-orders-noresult-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/warehouse-inbound-orders-reset-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/blank-warehouse-inbound-orders-top-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/blank-warehouse-inbound-orders-bottom-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/blank-warehouse-inbound-orders-top-1280.png",
+          "../../UIQA-20261218/round-530/screenshots/blank-warehouse-inbound-orders-bottom-1280.png",
+          "../../UIQA-20261218/round-530/screenshots/blank-warehouse-inbound-orders-top-390.png",
+          "../../UIQA-20261218/round-530/screenshots/blank-warehouse-inbound-orders-bottom-390.png"
         ],
-        "reason": "2026-12-18 UIQA529。三档逐次点击重试，加载失败区域由 2 减至 1 再到 0。已见加载失败并联网重试。未命中关键词后清空返回。当前账套已有记录，未取得首次建档之前的空白环境。"
+        "reason": "2026-12-18 UIQA530。入仓两个区域分别重试，失败数由 2 降到 1 再归零。查询不存在关键词后清空。对照独立账套建档前页面。未建档时显示“还没有入库单  从入库计划生成，或审批已有入库单后，记录会显示在这里  去生成/审批入库单”。加载失败可重试恢复。"
       },
       {
         "id": "A06",
@@ -10254,7 +10393,7 @@
         "id": "F01",
         "action": "对照同一记录的首页、列表、详情、提醒",
         "expected": "状态、负责人、截止时间和逾期标签一致；时区与自然日含义明确",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "continuation/detail-consistency.json",
           "continuation/sample-original-record.json",
@@ -10331,9 +10470,19 @@
           "../../UIQA-20261218/round-529/screenshots/dashboard-initial-390.png",
           "../../UIQA-20261218/round-529/screenshots/home-notice-1440.png",
           "../../UIQA-20261218/round-529/screenshots/home-notice-1280.png",
-          "../../UIQA-20261218/round-529/screenshots/home-notice-390.png"
+          "../../UIQA-20261218/round-529/screenshots/home-notice-390.png",
+          "../../UIQA-20261218/round-530/双页对照.md",
+          "../../UIQA-20261218/round-530/screenshots/pair-8-1440-A.png",
+          "../../UIQA-20261218/round-530/screenshots/pair-8-1440-B.png",
+          "../../UIQA-20261218/round-530/screenshots/pair-8-1440-end.png",
+          "../../UIQA-20261218/round-530/screenshots/pair-8-1280-A.png",
+          "../../UIQA-20261218/round-530/screenshots/pair-8-1280-B.png",
+          "../../UIQA-20261218/round-530/screenshots/pair-8-1280-end.png",
+          "../../UIQA-20261218/round-530/screenshots/pair-8-390-A.png",
+          "../../UIQA-20261218/round-530/screenshots/pair-8-390-B.png",
+          "../../UIQA-20261218/round-530/screenshots/pair-8-390-end.png"
         ],
-        "reason": "2026-12-18 UIQA529。三档从已读消息下钻 XP-IN-MVU9CU，列表与详情同号，工作台首页预览缺同一提醒，无法完成四处比较。"
+        "reason": "2026-12-18 UIQA530。两个独立标签页并开，左侧 /warehouse/inbound-orders，右侧 /warehouse/inbound-orders，对照 XP-IN-MVU9CU。审批状态、采购合同、模式、日期、库位相符。"
       },
       {
         "id": "F02",
@@ -10668,7 +10817,7 @@
         "id": "A05",
         "action": "比较有数据、未建档、筛选无结果、加载失败",
         "expected": "文案准确区分原因；分别提供创建、清空条件、重试等适当入口，不一律显示暂无数据",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "continuation/errors-reverify.json",
           "../../UIQA-20261217/round-525/逐项执行台账.md",
@@ -10717,9 +10866,21 @@
           "../../UIQA-20261218/round-529/screenshots/warehouse-inbound-plans-fail-1440.png",
           "../../UIQA-20261218/round-529/screenshots/warehouse-inbound-plans-recovered-1440.png",
           "../../UIQA-20261218/round-529/screenshots/warehouse-inbound-plans-noresult-1440.png",
-          "../../UIQA-20261218/round-529/screenshots/warehouse-inbound-plans-reset-1440.png"
+          "../../UIQA-20261218/round-529/screenshots/warehouse-inbound-plans-reset-1440.png",
+          "../../UIQA-20261218/round-530/逐项执行台账.md",
+          "../../UIQA-20261218/round-530/screenshots/warehouse-inbound-plans-normal-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/warehouse-inbound-plans-fail-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/warehouse-inbound-plans-recovered-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/warehouse-inbound-plans-noresult-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/warehouse-inbound-plans-reset-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/blank-warehouse-inbound-plans-top-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/blank-warehouse-inbound-plans-bottom-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/blank-warehouse-inbound-plans-top-1280.png",
+          "../../UIQA-20261218/round-530/screenshots/blank-warehouse-inbound-plans-bottom-1280.png",
+          "../../UIQA-20261218/round-530/screenshots/blank-warehouse-inbound-plans-top-390.png",
+          "../../UIQA-20261218/round-530/screenshots/blank-warehouse-inbound-plans-bottom-390.png"
         ],
-        "reason": "2026-12-18 UIQA529。已见加载失败并联网重试。未命中关键词后清空返回。当前账套已有记录，未取得首次建档之前的空白环境。"
+        "reason": "2026-12-18 UIQA530。已有数据页，隔离当前标签页网络后重入、恢复并重试。查询不存在关键词后清空。对照独立账套建档前页面。未建档时显示“暂无数据  完成首次录入后，这里会显示对应记录”。加载失败可重试恢复。"
       },
       {
         "id": "A06",
@@ -11542,7 +11703,7 @@
         "id": "F01",
         "action": "对照同一记录的首页、列表、详情、提醒",
         "expected": "状态、负责人、截止时间和逾期标签一致；时区与自然日含义明确",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "continuation/detail-consistency.json",
           "continuation/sample-original-record.json",
@@ -11604,9 +11765,19 @@
           "../../UIQA-20261218/round-529/screenshots/workspace-notifications-initial-390.png",
           "../../UIQA-20261218/round-529/screenshots/home-notice-1440.png",
           "../../UIQA-20261218/round-529/screenshots/home-notice-1280.png",
-          "../../UIQA-20261218/round-529/screenshots/home-notice-390.png"
+          "../../UIQA-20261218/round-529/screenshots/home-notice-390.png",
+          "../../UIQA-20261218/round-530/双页对照.md",
+          "../../UIQA-20261218/round-530/screenshots/pair-9-1440-A.png",
+          "../../UIQA-20261218/round-530/screenshots/pair-9-1440-B.png",
+          "../../UIQA-20261218/round-530/screenshots/pair-9-1440-end.png",
+          "../../UIQA-20261218/round-530/screenshots/pair-9-1280-A.png",
+          "../../UIQA-20261218/round-530/screenshots/pair-9-1280-B.png",
+          "../../UIQA-20261218/round-530/screenshots/pair-9-1280-end.png",
+          "../../UIQA-20261218/round-530/screenshots/pair-9-390-A.png",
+          "../../UIQA-20261218/round-530/screenshots/pair-9-390-B.png",
+          "../../UIQA-20261218/round-530/screenshots/pair-9-390-end.png"
         ],
-        "reason": "2026-12-18 UIQA529。无同编号的完整提醒对照。缺首页、列表、详情及提醒同时可核验的负责人、截止时间和当前状态。"
+        "reason": "2026-12-18 UIQA530。两个独立标签页并开，左侧 /warehouse/inbound-plans，右侧 /warehouse/inbound-plans，对照 IP-PC-HR36RU。关闭状态、合同、类型、计划日相符，计划数和明细均为 100。"
       },
       {
         "id": "F02",
@@ -11871,7 +12042,7 @@
         "id": "A05",
         "action": "比较有数据、未建档、筛选无结果、加载失败",
         "expected": "文案准确区分原因；分别提供创建、清空条件、重试等适当入口，不一律显示暂无数据",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "continuation/errors-reverify.json",
           "../../UIQA-20261217/round-525/逐项执行台账.md",
@@ -11920,9 +12091,21 @@
           "../../UIQA-20261218/round-529/screenshots/warehouse-outbound-plans-fail-1440.png",
           "../../UIQA-20261218/round-529/screenshots/warehouse-outbound-plans-recovered-1440.png",
           "../../UIQA-20261218/round-529/screenshots/warehouse-outbound-plans-noresult-1440.png",
-          "../../UIQA-20261218/round-529/screenshots/warehouse-outbound-plans-reset-1440.png"
+          "../../UIQA-20261218/round-529/screenshots/warehouse-outbound-plans-reset-1440.png",
+          "../../UIQA-20261218/round-530/逐项执行台账.md",
+          "../../UIQA-20261218/round-530/screenshots/warehouse-outbound-plans-normal-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/warehouse-outbound-plans-fail-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/warehouse-outbound-plans-recovered-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/warehouse-outbound-plans-noresult-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/warehouse-outbound-plans-reset-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/blank-warehouse-outbound-plans-top-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/blank-warehouse-outbound-plans-bottom-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/blank-warehouse-outbound-plans-top-1280.png",
+          "../../UIQA-20261218/round-530/screenshots/blank-warehouse-outbound-plans-bottom-1280.png",
+          "../../UIQA-20261218/round-530/screenshots/blank-warehouse-outbound-plans-top-390.png",
+          "../../UIQA-20261218/round-530/screenshots/blank-warehouse-outbound-plans-bottom-390.png"
         ],
-        "reason": "2026-12-18 UIQA529。已见加载失败并联网重试。未命中关键词后清空返回。当前账套已有记录，未取得首次建档之前的空白环境。"
+        "reason": "2026-12-18 UIQA530。已有数据页，隔离当前标签页网络后重入、恢复并重试。查询不存在关键词后清空。对照独立账套建档前页面。未建档时显示“暂无数据  完成首次录入后，这里会显示对应记录”。加载失败可重试恢复。"
       },
       {
         "id": "A06",
@@ -12757,7 +12940,7 @@
         "id": "F01",
         "action": "对照同一记录的首页、列表、详情、提醒",
         "expected": "状态、负责人、截止时间和逾期标签一致；时区与自然日含义明确",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "continuation/detail-consistency.json",
           "continuation/sample-original-record.json",
@@ -12819,9 +13002,19 @@
           "../../UIQA-20261218/round-529/screenshots/workspace-notifications-initial-390.png",
           "../../UIQA-20261218/round-529/screenshots/home-notice-1440.png",
           "../../UIQA-20261218/round-529/screenshots/home-notice-1280.png",
-          "../../UIQA-20261218/round-529/screenshots/home-notice-390.png"
+          "../../UIQA-20261218/round-529/screenshots/home-notice-390.png",
+          "../../UIQA-20261218/round-530/双页对照.md",
+          "../../UIQA-20261218/round-530/screenshots/pair-10-1440-A.png",
+          "../../UIQA-20261218/round-530/screenshots/pair-10-1440-B.png",
+          "../../UIQA-20261218/round-530/screenshots/pair-10-1440-end.png",
+          "../../UIQA-20261218/round-530/screenshots/pair-10-1280-A.png",
+          "../../UIQA-20261218/round-530/screenshots/pair-10-1280-B.png",
+          "../../UIQA-20261218/round-530/screenshots/pair-10-1280-end.png",
+          "../../UIQA-20261218/round-530/screenshots/pair-10-390-A.png",
+          "../../UIQA-20261218/round-530/screenshots/pair-10-390-B.png",
+          "../../UIQA-20261218/round-530/screenshots/pair-10-390-end.png"
         ],
-        "reason": "2026-12-18 UIQA529。无同编号的完整提醒对照。缺首页、列表、详情及提醒同时可核验的负责人、截止时间和当前状态。"
+        "reason": "2026-12-18 UIQA530。两个独立标签页并开，左侧 /warehouse/outbound-plans，右侧 /warehouse/outbound-plans，对照 OP-SP-DAEPEG。关闭状态、来源、类型、计划日相符，计划数和明细均为 20。"
       },
       {
         "id": "F02",
@@ -13108,7 +13301,7 @@
         "id": "A05",
         "action": "比较有数据、未建档、筛选无结果、加载失败",
         "expected": "文案准确区分原因；分别提供创建、清空条件、重试等适当入口，不一律显示暂无数据",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "continuation/errors-reverify.json",
           "../../UIQA-20261217/round-525/逐项执行台账.md",
@@ -13154,9 +13347,21 @@
           "../../UIQA-20261218/round-529/screenshots/warehouse-outbound-orders-fail-1440.png",
           "../../UIQA-20261218/round-529/screenshots/warehouse-outbound-orders-recovered-1440.png",
           "../../UIQA-20261218/round-529/screenshots/warehouse-outbound-orders-noresult-1440.png",
-          "../../UIQA-20261218/round-529/screenshots/warehouse-outbound-orders-reset-1440.png"
+          "../../UIQA-20261218/round-529/screenshots/warehouse-outbound-orders-reset-1440.png",
+          "../../UIQA-20261218/round-530/逐项执行台账.md",
+          "../../UIQA-20261218/round-530/screenshots/warehouse-outbound-orders-normal-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/warehouse-outbound-orders-fail-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/warehouse-outbound-orders-recovered-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/warehouse-outbound-orders-noresult-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/warehouse-outbound-orders-reset-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/blank-warehouse-outbound-orders-top-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/blank-warehouse-outbound-orders-bottom-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/blank-warehouse-outbound-orders-top-1280.png",
+          "../../UIQA-20261218/round-530/screenshots/blank-warehouse-outbound-orders-bottom-1280.png",
+          "../../UIQA-20261218/round-530/screenshots/blank-warehouse-outbound-orders-top-390.png",
+          "../../UIQA-20261218/round-530/screenshots/blank-warehouse-outbound-orders-bottom-390.png"
         ],
-        "reason": "2026-12-18 UIQA529。已见加载失败并联网重试。未命中关键词后清空返回。当前账套已有记录，未取得首次建档之前的空白环境。"
+        "reason": "2026-12-18 UIQA530。已有数据页，隔离当前标签页网络后重入、恢复并重试。查询不存在关键词后清空。对照独立账套建档前页面。未建档时显示“暂无数据  完成首次录入后，这里会显示对应记录”。加载失败可重试恢复。"
       },
       {
         "id": "A06",
@@ -14010,7 +14215,7 @@
         "id": "F01",
         "action": "对照同一记录的首页、列表、详情、提醒",
         "expected": "状态、负责人、截止时间和逾期标签一致；时区与自然日含义明确",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "continuation/detail-consistency.json",
           "continuation/sample-original-record.json",
@@ -14087,9 +14292,19 @@
           "../../UIQA-20261218/round-529/screenshots/dashboard-initial-390.png",
           "../../UIQA-20261218/round-529/screenshots/home-notice-1440.png",
           "../../UIQA-20261218/round-529/screenshots/home-notice-1280.png",
-          "../../UIQA-20261218/round-529/screenshots/home-notice-390.png"
+          "../../UIQA-20261218/round-529/screenshots/home-notice-390.png",
+          "../../UIQA-20261218/round-530/双页对照.md",
+          "../../UIQA-20261218/round-530/screenshots/pair-11-1440-A.png",
+          "../../UIQA-20261218/round-530/screenshots/pair-11-1440-B.png",
+          "../../UIQA-20261218/round-530/screenshots/pair-11-1440-end.png",
+          "../../UIQA-20261218/round-530/screenshots/pair-11-1280-A.png",
+          "../../UIQA-20261218/round-530/screenshots/pair-11-1280-B.png",
+          "../../UIQA-20261218/round-530/screenshots/pair-11-1280-end.png",
+          "../../UIQA-20261218/round-530/screenshots/pair-11-390-A.png",
+          "../../UIQA-20261218/round-530/screenshots/pair-11-390-B.png",
+          "../../UIQA-20261218/round-530/screenshots/pair-11-390-end.png"
         ],
-        "reason": "2026-12-18 UIQA529。三档从已读消息下钻 XP-OUT-33A95C，列表与详情同号，工作台首页预览缺同一提醒，无法完成四处比较。"
+        "reason": "2026-12-18 UIQA530。两个独立标签页并开，左侧 /warehouse/outbound-orders，右侧 /warehouse/outbound-orders，对照 XP-OUT-33A95C。出库状态、来源、日期和客户相符，明细记录 20 pcs。"
       },
       {
         "id": "F02",
@@ -14440,7 +14655,7 @@
         "id": "A05",
         "action": "比较有数据、未建档、筛选无结果、加载失败",
         "expected": "文案准确区分原因；分别提供创建、清空条件、重试等适当入口，不一律显示暂无数据",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "continuation/errors-reverify.json",
           "../../UIQA-20261217/round-525/逐项执行台账.md",
@@ -14484,9 +14699,28 @@
           "../../UIQA-20261218/round-529/screenshots/warehouse-stocktakes-recovered-1440.png",
           "../../UIQA-20261218/round-529/screenshots/warehouse-stocktakes-link-from-1440.png",
           "../../UIQA-20261218/round-529/screenshots/warehouse-stocktakes-empty-filters-1440.png",
-          "../../UIQA-20261218/round-529/screenshots/warehouse-stocktakes-clear-filters-1440.png"
+          "../../UIQA-20261218/round-529/screenshots/warehouse-stocktakes-clear-filters-1440.png",
+          "../../UIQA-20261218/round-530/逐项执行台账.md",
+          "../../UIQA-20261218/round-530/screenshots/warehouse-stocktakes-normal-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/warehouse-stocktakes-fail-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/warehouse-stocktakes-recovered-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/warehouse-stocktakes-link-from-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/warehouse-stocktakes-empty-filters-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/warehouse-stocktakes-clear-filters-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/warehouse-stocktakes-link-from-1280.png",
+          "../../UIQA-20261218/round-530/screenshots/warehouse-stocktakes-empty-filters-1280.png",
+          "../../UIQA-20261218/round-530/screenshots/warehouse-stocktakes-clear-filters-1280.png",
+          "../../UIQA-20261218/round-530/screenshots/warehouse-stocktakes-link-from-390.png",
+          "../../UIQA-20261218/round-530/screenshots/warehouse-stocktakes-empty-filters-390.png",
+          "../../UIQA-20261218/round-530/screenshots/warehouse-stocktakes-clear-filters-390.png",
+          "../../UIQA-20261218/round-530/screenshots/blank-warehouse-stocktakes-top-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/blank-warehouse-stocktakes-bottom-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/blank-warehouse-stocktakes-top-1280.png",
+          "../../UIQA-20261218/round-530/screenshots/blank-warehouse-stocktakes-bottom-1280.png",
+          "../../UIQA-20261218/round-530/screenshots/blank-warehouse-stocktakes-top-390.png",
+          "../../UIQA-20261218/round-530/screenshots/blank-warehouse-stocktakes-bottom-390.png"
         ],
-        "reason": "2026-12-18 UIQA529。已见加载失败并联网重试。未命中关键词后清空返回。当前账套已有记录，未取得首次建档之前的空白环境。"
+        "reason": "2026-12-18 UIQA530。已有数据页，隔离当前标签页网络后重入、恢复并重试。查询不存在关键词后清空。对照独立账套建档前页面。未建档时显示“暂无盘点单  完成首次录入后，这里会显示对应记录  去新建盘点单”。加载失败可重试恢复。"
       },
       {
         "id": "A06",

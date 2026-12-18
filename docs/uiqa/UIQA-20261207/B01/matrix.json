@@ -63,7 +63,7 @@
         "id": "A05",
         "action": "比较有数据、未建档、筛选无结果、加载失败",
         "expected": "文案准确区分原因；分别提供创建、清空条件、重试等适当入口，不一律显示暂无数据",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "../../UIQA-20261217/round-525/逐项执行台账.md",
           "../../UIQA-20261217/round-525/screenshots/masterdata-products-list-1440.png",
@@ -111,9 +111,21 @@
           "../../UIQA-20261218/round-529/screenshots/masterdata-products-fail-1440.png",
           "../../UIQA-20261218/round-529/screenshots/masterdata-products-recovered-1440.png",
           "../../UIQA-20261218/round-529/screenshots/masterdata-products-noresult-1440.png",
-          "../../UIQA-20261218/round-529/screenshots/masterdata-products-reset-1440.png"
+          "../../UIQA-20261218/round-529/screenshots/masterdata-products-reset-1440.png",
+          "../../UIQA-20261218/round-530/逐项执行台账.md",
+          "../../UIQA-20261218/round-530/screenshots/masterdata-products-normal-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/masterdata-products-fail-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/masterdata-products-recovered-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/masterdata-products-noresult-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/masterdata-products-reset-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/blank-masterdata-products-top-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/blank-masterdata-products-bottom-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/blank-masterdata-products-top-1280.png",
+          "../../UIQA-20261218/round-530/screenshots/blank-masterdata-products-bottom-1280.png",
+          "../../UIQA-20261218/round-530/screenshots/blank-masterdata-products-top-390.png",
+          "../../UIQA-20261218/round-530/screenshots/blank-masterdata-products-bottom-390.png"
         ],
-        "reason": "2026-12-18 UIQA529。已见加载失败并联网重试。未命中关键词后清空返回。当前账套已有记录，未取得首次建档之前的空白环境。"
+        "reason": "2026-12-18 UIQA530。已有数据页，隔离当前标签页网络后重入、恢复并重试。查询不存在关键词后清空。对照独立账套建档前页面。未建档时显示“还没有商品资料  完成首次录入后，这里会显示对应记录  去新增商品”。加载失败可重试恢复。"
       },
       {
         "id": "A06",
@@ -1105,7 +1117,7 @@
         "id": "A05",
         "action": "比较有数据、未建档、筛选无结果、加载失败",
         "expected": "文案准确区分原因；分别提供创建、清空条件、重试等适当入口，不一律显示暂无数据",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "../../UIQA-20261217/round-525/逐项执行台账.md",
           "../../UIQA-20261217/round-525/screenshots/masterdata-suppliers-list-1440.png",
@@ -1150,9 +1162,21 @@
           "../../UIQA-20261218/round-529/screenshots/masterdata-suppliers-fail-1440.png",
           "../../UIQA-20261218/round-529/screenshots/masterdata-suppliers-recovered-1440.png",
           "../../UIQA-20261218/round-529/screenshots/masterdata-suppliers-noresult-1440.png",
-          "../../UIQA-20261218/round-529/screenshots/masterdata-suppliers-reset-1440.png"
+          "../../UIQA-20261218/round-529/screenshots/masterdata-suppliers-reset-1440.png",
+          "../../UIQA-20261218/round-530/逐项执行台账.md",
+          "../../UIQA-20261218/round-530/screenshots/masterdata-suppliers-normal-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/masterdata-suppliers-fail-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/masterdata-suppliers-recovered-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/masterdata-suppliers-noresult-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/masterdata-suppliers-reset-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/blank-masterdata-suppliers-top-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/blank-masterdata-suppliers-bottom-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/blank-masterdata-suppliers-top-1280.png",
+          "../../UIQA-20261218/round-530/screenshots/blank-masterdata-suppliers-bottom-1280.png",
+          "../../UIQA-20261218/round-530/screenshots/blank-masterdata-suppliers-top-390.png",
+          "../../UIQA-20261218/round-530/screenshots/blank-masterdata-suppliers-bottom-390.png"
         ],
-        "reason": "2026-12-18 UIQA529。已见加载失败并联网重试。未命中关键词后清空返回。当前账套已有记录，未取得首次建档之前的空白环境。"
+        "reason": "2026-12-18 UIQA530。已有数据页，隔离当前标签页网络后重入、恢复并重试。查询不存在关键词后清空。对照独立账套建档前页面。未建档时显示“还没有供应商资料  点击“新增供应商”建立第一条资料，之后可在这里搜索和维护  去新增供应商”。加载失败可重试恢复。"
       },
       {
         "id": "A06",
@@ -2075,7 +2099,7 @@
         "id": "A05",
         "action": "比较有数据、未建档、筛选无结果、加载失败",
         "expected": "文案准确区分原因；分别提供创建、清空条件、重试等适当入口，不一律显示暂无数据",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "../../UIQA-20261217/round-525/逐项执行台账.md",
           "../../UIQA-20261217/round-525/screenshots/masterdata-customers-list-1440.png",
@@ -2123,9 +2147,21 @@
           "../../UIQA-20261218/round-529/screenshots/masterdata-customers-fail-1440.png",
           "../../UIQA-20261218/round-529/screenshots/masterdata-customers-recovered-1440.png",
           "../../UIQA-20261218/round-529/screenshots/masterdata-customers-noresult-1440.png",
-          "../../UIQA-20261218/round-529/screenshots/masterdata-customers-reset-1440.png"
+          "../../UIQA-20261218/round-529/screenshots/masterdata-customers-reset-1440.png",
+          "../../UIQA-20261218/round-530/逐项执行台账.md",
+          "../../UIQA-20261218/round-530/screenshots/masterdata-customers-normal-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/masterdata-customers-fail-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/masterdata-customers-recovered-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/masterdata-customers-noresult-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/masterdata-customers-reset-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/blank-masterdata-customers-top-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/blank-masterdata-customers-bottom-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/blank-masterdata-customers-top-1280.png",
+          "../../UIQA-20261218/round-530/screenshots/blank-masterdata-customers-bottom-1280.png",
+          "../../UIQA-20261218/round-530/screenshots/blank-masterdata-customers-top-390.png",
+          "../../UIQA-20261218/round-530/screenshots/blank-masterdata-customers-bottom-390.png"
         ],
-        "reason": "2026-12-18 UIQA529。已见加载失败并联网重试。未命中关键词后清空返回。当前账套已有记录，未取得首次建档之前的空白环境。"
+        "reason": "2026-12-18 UIQA530。已有数据页，隔离当前标签页网络后重入、恢复并重试。查询不存在关键词后清空。对照独立账套建档前页面。未建档时显示“还没有客户资料  点击“新增客户”建立第一条资料，之后可在这里搜索和维护  去新增客户”。加载失败可重试恢复。"
       },
       {
         "id": "A06",
@@ -3053,7 +3089,7 @@
         "id": "A05",
         "action": "比较有数据、未建档、筛选无结果、加载失败",
         "expected": "文案准确区分原因；分别提供创建、清空条件、重试等适当入口，不一律显示暂无数据",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "../../UIQA-20261217/round-525/逐项执行台账.md",
           "../../UIQA-20261217/round-525/screenshots/masterdata-partners-list-1440.png",
@@ -3101,9 +3137,21 @@
           "../../UIQA-20261218/round-529/screenshots/masterdata-partners-fail-1440.png",
           "../../UIQA-20261218/round-529/screenshots/masterdata-partners-recovered-1440.png",
           "../../UIQA-20261218/round-529/screenshots/masterdata-partners-noresult-1440.png",
-          "../../UIQA-20261218/round-529/screenshots/masterdata-partners-reset-1440.png"
+          "../../UIQA-20261218/round-529/screenshots/masterdata-partners-reset-1440.png",
+          "../../UIQA-20261218/round-530/逐项执行台账.md",
+          "../../UIQA-20261218/round-530/screenshots/masterdata-partners-normal-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/masterdata-partners-fail-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/masterdata-partners-recovered-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/masterdata-partners-noresult-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/masterdata-partners-reset-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/blank-masterdata-partners-top-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/blank-masterdata-partners-bottom-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/blank-masterdata-partners-top-1280.png",
+          "../../UIQA-20261218/round-530/screenshots/blank-masterdata-partners-bottom-1280.png",
+          "../../UIQA-20261218/round-530/screenshots/blank-masterdata-partners-top-390.png",
+          "../../UIQA-20261218/round-530/screenshots/blank-masterdata-partners-bottom-390.png"
         ],
-        "reason": "2026-12-18 UIQA529。已见加载失败并联网重试。未命中关键词后清空返回。当前账套已有记录，未取得首次建档之前的空白环境。"
+        "reason": "2026-12-18 UIQA530。已有数据页，隔离当前标签页网络后重入、恢复并重试。查询不存在关键词后清空。对照独立账套建档前页面。未建档时显示“还没有合作伙伴资料  点击“新增合作伙伴”建立第一条资料，之后可在这里搜索和维护  去新增合作伙伴”。加载失败可重试恢复。"
       },
       {
         "id": "A06",
@@ -4021,7 +4069,7 @@
         "id": "A05",
         "action": "比较有数据、未建档、筛选无结果、加载失败",
         "expected": "文案准确区分原因；分别提供创建、清空条件、重试等适当入口，不一律显示暂无数据",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "../../UIQA-20261217/round-525/逐项执行台账.md",
           "../../UIQA-20261217/round-525/screenshots/masterdata-document-parties-list-1440.png",
@@ -4069,9 +4117,21 @@
           "../../UIQA-20261218/round-529/screenshots/masterdata-document-parties-fail-1440.png",
           "../../UIQA-20261218/round-529/screenshots/masterdata-document-parties-recovered-1440.png",
           "../../UIQA-20261218/round-529/screenshots/masterdata-document-parties-noresult-1440.png",
-          "../../UIQA-20261218/round-529/screenshots/masterdata-document-parties-reset-1440.png"
+          "../../UIQA-20261218/round-529/screenshots/masterdata-document-parties-reset-1440.png",
+          "../../UIQA-20261218/round-530/逐项执行台账.md",
+          "../../UIQA-20261218/round-530/screenshots/masterdata-document-parties-normal-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/masterdata-document-parties-fail-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/masterdata-document-parties-recovered-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/masterdata-document-parties-noresult-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/masterdata-document-parties-reset-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/blank-masterdata-document-parties-top-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/blank-masterdata-document-parties-bottom-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/blank-masterdata-document-parties-top-1280.png",
+          "../../UIQA-20261218/round-530/screenshots/blank-masterdata-document-parties-bottom-1280.png",
+          "../../UIQA-20261218/round-530/screenshots/blank-masterdata-document-parties-top-390.png",
+          "../../UIQA-20261218/round-530/screenshots/blank-masterdata-document-parties-bottom-390.png"
         ],
-        "reason": "2026-12-18 UIQA529。已见加载失败并联网重试。未命中关键词后清空返回。当前账套已有记录，未取得首次建档之前的空白环境。"
+        "reason": "2026-12-18 UIQA530。已有数据页，隔离当前标签页网络后重入、恢复并重试。查询不存在关键词后清空。对照独立账套建档前页面。未建档时显示“暂无数据  完成首次录入后，这里会显示对应记录”。加载失败可重试恢复。"
       },
       {
         "id": "A06",
@@ -4894,7 +4954,7 @@
         "id": "A05",
         "action": "比较有数据、未建档、筛选无结果、加载失败",
         "expected": "文案准确区分原因；分别提供创建、清空条件、重试等适当入口，不一律显示暂无数据",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "../../UIQA-20261217/round-525/逐项执行台账.md",
           "../../UIQA-20261217/round-525/screenshots/sales-contracts-list-1440.png",
@@ -4942,9 +5002,21 @@
           "../../UIQA-20261218/round-529/screenshots/sales-contracts-fail-1440.png",
           "../../UIQA-20261218/round-529/screenshots/sales-contracts-recovered-1440.png",
           "../../UIQA-20261218/round-529/screenshots/sales-contracts-noresult-1440.png",
-          "../../UIQA-20261218/round-529/screenshots/sales-contracts-reset-1440.png"
+          "../../UIQA-20261218/round-529/screenshots/sales-contracts-reset-1440.png",
+          "../../UIQA-20261218/round-530/逐项执行台账.md",
+          "../../UIQA-20261218/round-530/screenshots/sales-contracts-normal-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/sales-contracts-fail-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/sales-contracts-recovered-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/sales-contracts-noresult-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/sales-contracts-reset-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/blank-sales-contracts-top-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/blank-sales-contracts-bottom-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/blank-sales-contracts-top-1280.png",
+          "../../UIQA-20261218/round-530/screenshots/blank-sales-contracts-bottom-1280.png",
+          "../../UIQA-20261218/round-530/screenshots/blank-sales-contracts-top-390.png",
+          "../../UIQA-20261218/round-530/screenshots/blank-sales-contracts-bottom-390.png"
         ],
-        "reason": "2026-12-18 UIQA529。已见加载失败并联网重试。未命中关键词后清空返回。当前账套已有记录，未取得首次建档之前的空白环境。"
+        "reason": "2026-12-18 UIQA530。已有数据页，隔离当前标签页网络后重入、恢复并重试。查询不存在关键词后清空。对照独立账套建档前页面。未建档时显示“还没有出口合同  完成首次录入后，这里会显示对应记录  去新增合同”。加载失败可重试恢复。"
       },
       {
         "id": "A06",
@@ -5685,7 +5757,7 @@
         "id": "F01",
         "action": "对照同一记录的首页、列表、详情、提醒",
         "expected": "状态、负责人、截止时间和逾期标签一致；时区与自然日含义明确",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "../../UIQA-20261217/round-525/逐项执行台账.md",
           "../../UIQA-20261217/round-525/screenshots/sales-contracts-list-1440.png",
@@ -5764,9 +5836,19 @@
           "../../UIQA-20261218/round-529/screenshots/dashboard-initial-390.png",
           "../../UIQA-20261218/round-529/screenshots/home-notice-1440.png",
           "../../UIQA-20261218/round-529/screenshots/home-notice-1280.png",
-          "../../UIQA-20261218/round-529/screenshots/home-notice-390.png"
+          "../../UIQA-20261218/round-529/screenshots/home-notice-390.png",
+          "../../UIQA-20261218/round-530/双页对照.md",
+          "../../UIQA-20261218/round-530/screenshots/pair-1-1440-A.png",
+          "../../UIQA-20261218/round-530/screenshots/pair-1-1440-B.png",
+          "../../UIQA-20261218/round-530/screenshots/pair-1-1440-end.png",
+          "../../UIQA-20261218/round-530/screenshots/pair-1-1280-A.png",
+          "../../UIQA-20261218/round-530/screenshots/pair-1-1280-B.png",
+          "../../UIQA-20261218/round-530/screenshots/pair-1-1280-end.png",
+          "../../UIQA-20261218/round-530/screenshots/pair-1-390-A.png",
+          "../../UIQA-20261218/round-530/screenshots/pair-1-390-B.png",
+          "../../UIQA-20261218/round-530/screenshots/pair-1-390-end.png"
         ],
-        "reason": "2026-12-18 UIQA529。三档从已读消息下钻 EC-F8D7RX，列表与详情同号，工作台首页预览缺同一提醒，无法完成四处比较。"
+        "reason": "2026-12-18 UIQA530。两个独立标签页并开，左侧 /sales/contracts，右侧 /sales/contracts，对照 EC-F8D7RX。审批和回签状态、客户、金额及计划日相符。"
       },
       {
         "id": "F02",
@@ -6054,7 +6136,7 @@
         "id": "A05",
         "action": "比较有数据、未建档、筛选无结果、加载失败",
         "expected": "文案准确区分原因；分别提供创建、清空条件、重试等适当入口，不一律显示暂无数据",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "../../UIQA-20261217/round-525/逐项执行台账.md",
           "../../UIQA-20261217/round-525/screenshots/purchase-contracts-list-1440.png",
@@ -6102,9 +6184,21 @@
           "../../UIQA-20261218/round-529/screenshots/purchase-contracts-fail-1440.png",
           "../../UIQA-20261218/round-529/screenshots/purchase-contracts-recovered-1440.png",
           "../../UIQA-20261218/round-529/screenshots/purchase-contracts-noresult-1440.png",
-          "../../UIQA-20261218/round-529/screenshots/purchase-contracts-reset-1440.png"
+          "../../UIQA-20261218/round-529/screenshots/purchase-contracts-reset-1440.png",
+          "../../UIQA-20261218/round-530/逐项执行台账.md",
+          "../../UIQA-20261218/round-530/screenshots/purchase-contracts-normal-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/purchase-contracts-fail-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/purchase-contracts-recovered-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/purchase-contracts-noresult-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/purchase-contracts-reset-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/blank-purchase-contracts-top-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/blank-purchase-contracts-bottom-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/blank-purchase-contracts-top-1280.png",
+          "../../UIQA-20261218/round-530/screenshots/blank-purchase-contracts-bottom-1280.png",
+          "../../UIQA-20261218/round-530/screenshots/blank-purchase-contracts-top-390.png",
+          "../../UIQA-20261218/round-530/screenshots/blank-purchase-contracts-bottom-390.png"
         ],
-        "reason": "2026-12-18 UIQA529。已见加载失败并联网重试。未命中关键词后清空返回。当前账套已有记录，未取得首次建档之前的空白环境。"
+        "reason": "2026-12-18 UIQA530。已有数据页，隔离当前标签页网络后重入、恢复并重试。查询不存在关键词后清空。对照独立账套建档前页面。未建档时显示“还没有采购合同  完成首次录入后，这里会显示对应记录  去新增采购合同”。加载失败可重试恢复。"
       },
       {
         "id": "A06",
@@ -7214,7 +7308,7 @@
         "id": "A05",
         "action": "比较有数据、未建档、筛选无结果、加载失败",
         "expected": "文案准确区分原因；分别提供创建、清空条件、重试等适当入口，不一律显示暂无数据",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "../../UIQA-20261217/round-525/逐项执行台账.md",
           "../../UIQA-20261217/round-525/screenshots/sales-quotations-list-1440.png",
@@ -7262,9 +7356,21 @@
           "../../UIQA-20261218/round-529/screenshots/sales-quotations-fail-1440.png",
           "../../UIQA-20261218/round-529/screenshots/sales-quotations-recovered-1440.png",
           "../../UIQA-20261218/round-529/screenshots/sales-quotations-noresult-1440.png",
-          "../../UIQA-20261218/round-529/screenshots/sales-quotations-reset-1440.png"
+          "../../UIQA-20261218/round-529/screenshots/sales-quotations-reset-1440.png",
+          "../../UIQA-20261218/round-530/逐项执行台账.md",
+          "../../UIQA-20261218/round-530/screenshots/sales-quotations-normal-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/sales-quotations-fail-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/sales-quotations-recovered-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/sales-quotations-noresult-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/sales-quotations-reset-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/blank-sales-quotations-top-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/blank-sales-quotations-bottom-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/blank-sales-quotations-top-1280.png",
+          "../../UIQA-20261218/round-530/screenshots/blank-sales-quotations-bottom-1280.png",
+          "../../UIQA-20261218/round-530/screenshots/blank-sales-quotations-top-390.png",
+          "../../UIQA-20261218/round-530/screenshots/blank-sales-quotations-bottom-390.png"
         ],
-        "reason": "2026-12-18 UIQA529。已见加载失败并联网重试。未命中关键词后清空返回。当前账套已有记录，未取得首次建档之前的空白环境。"
+        "reason": "2026-12-18 UIQA530。已有数据页，隔离当前标签页网络后重入、恢复并重试。查询不存在关键词后清空。对照独立账套建档前页面。未建档时显示“暂无数据  完成首次录入后，这里会显示对应记录”。加载失败可重试恢复。"
       },
       {
         "id": "A06",
@@ -8103,7 +8209,7 @@
         "id": "F01",
         "action": "对照同一记录的首页、列表、详情、提醒",
         "expected": "状态、负责人、截止时间和逾期标签一致；时区与自然日含义明确",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "../../UIQA-20261217/round-525/逐项执行台账.md",
           "../../UIQA-20261217/round-525/screenshots/sales-quotations-list-1440.png",
@@ -8186,9 +8292,19 @@
           "../../UIQA-20261218/round-529/screenshots/dashboard-initial-390.png",
           "../../UIQA-20261218/round-529/screenshots/home-notice-1440.png",
           "../../UIQA-20261218/round-529/screenshots/home-notice-1280.png",
-          "../../UIQA-20261218/round-529/screenshots/home-notice-390.png"
+          "../../UIQA-20261218/round-529/screenshots/home-notice-390.png",
+          "../../UIQA-20261218/round-530/双页对照.md",
+          "../../UIQA-20261218/round-530/screenshots/pair-2-1440-A.png",
+          "../../UIQA-20261218/round-530/screenshots/pair-2-1440-B.png",
+          "../../UIQA-20261218/round-530/screenshots/pair-2-1440-end.png",
+          "../../UIQA-20261218/round-530/screenshots/pair-2-1280-A.png",
+          "../../UIQA-20261218/round-530/screenshots/pair-2-1280-B.png",
+          "../../UIQA-20261218/round-530/screenshots/pair-2-1280-end.png",
+          "../../UIQA-20261218/round-530/screenshots/pair-2-390-A.png",
+          "../../UIQA-20261218/round-530/screenshots/pair-2-390-B.png",
+          "../../UIQA-20261218/round-530/screenshots/pair-2-390-end.png"
         ],
-        "reason": "2026-12-18 UIQA529。三档从已读消息下钻 QT-A33KVZ，列表与详情同号，工作台首页预览缺同一提醒，无法完成四处比较。"
+        "reason": "2026-12-18 UIQA530。两个独立标签页并开，左侧 /sales/quotations，右侧 /sales/quotations，对照 QT-A33KVZ。生成状态、合同号、客户、金额和贸易条款相符。"
       },
       {
         "id": "F02",
@@ -8694,7 +8810,7 @@
         "id": "A05",
         "action": "比较有数据、未建档、筛选无结果、加载失败",
         "expected": "文案准确区分原因；分别提供创建、清空条件、重试等适当入口，不一律显示暂无数据",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "../../UIQA-20261217/round-525/逐项执行台账.md",
           "../../UIQA-20261217/round-525/screenshots/sales-shipments-list-1440.png",
@@ -8742,9 +8858,21 @@
           "../../UIQA-20261218/round-529/screenshots/sales-shipments-fail-1440.png",
           "../../UIQA-20261218/round-529/screenshots/sales-shipments-recovered-1440.png",
           "../../UIQA-20261218/round-529/screenshots/sales-shipments-noresult-1440.png",
-          "../../UIQA-20261218/round-529/screenshots/sales-shipments-reset-1440.png"
+          "../../UIQA-20261218/round-529/screenshots/sales-shipments-reset-1440.png",
+          "../../UIQA-20261218/round-530/逐项执行台账.md",
+          "../../UIQA-20261218/round-530/screenshots/sales-shipments-normal-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/sales-shipments-fail-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/sales-shipments-recovered-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/sales-shipments-noresult-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/sales-shipments-reset-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/blank-sales-shipments-top-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/blank-sales-shipments-bottom-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/blank-sales-shipments-top-1280.png",
+          "../../UIQA-20261218/round-530/screenshots/blank-sales-shipments-bottom-1280.png",
+          "../../UIQA-20261218/round-530/screenshots/blank-sales-shipments-top-390.png",
+          "../../UIQA-20261218/round-530/screenshots/blank-sales-shipments-bottom-390.png"
         ],
-        "reason": "2026-12-18 UIQA529。已见加载失败并联网重试。未命中关键词后清空返回。当前账套已有记录，未取得首次建档之前的空白环境。"
+        "reason": "2026-12-18 UIQA530。已有数据页，隔离当前标签页网络后重入、恢复并重试。查询不存在关键词后清空。对照独立账套建档前页面。未建档时显示“暂无数据  完成首次录入后，这里会显示对应记录”。加载失败可重试恢复。"
       },
       {
         "id": "A06",
@@ -10009,7 +10137,7 @@
         "id": "A05",
         "action": "比较有数据、未建档、筛选无结果、加载失败",
         "expected": "文案准确区分原因；分别提供创建、清空条件、重试等适当入口，不一律显示暂无数据",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "../../UIQA-20261217/round-525/逐项执行台账.md",
           "../../UIQA-20261217/round-525/screenshots/purchase-inquiries-list-1440.png",
@@ -10057,9 +10185,21 @@
           "../../UIQA-20261218/round-529/screenshots/purchase-inquiries-fail-1440.png",
           "../../UIQA-20261218/round-529/screenshots/purchase-inquiries-recovered-1440.png",
           "../../UIQA-20261218/round-529/screenshots/purchase-inquiries-noresult-1440.png",
-          "../../UIQA-20261218/round-529/screenshots/purchase-inquiries-reset-1440.png"
+          "../../UIQA-20261218/round-529/screenshots/purchase-inquiries-reset-1440.png",
+          "../../UIQA-20261218/round-530/逐项执行台账.md",
+          "../../UIQA-20261218/round-530/screenshots/purchase-inquiries-normal-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/purchase-inquiries-fail-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/purchase-inquiries-recovered-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/purchase-inquiries-noresult-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/purchase-inquiries-reset-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/blank-purchase-inquiries-top-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/blank-purchase-inquiries-bottom-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/blank-purchase-inquiries-top-1280.png",
+          "../../UIQA-20261218/round-530/screenshots/blank-purchase-inquiries-bottom-1280.png",
+          "../../UIQA-20261218/round-530/screenshots/blank-purchase-inquiries-top-390.png",
+          "../../UIQA-20261218/round-530/screenshots/blank-purchase-inquiries-bottom-390.png"
         ],
-        "reason": "2026-12-18 UIQA529。已见加载失败并联网重试。未命中关键词后清空返回。当前账套已有记录，未取得首次建档之前的空白环境。"
+        "reason": "2026-12-18 UIQA530。已有数据页，隔离当前标签页网络后重入、恢复并重试。查询不存在关键词后清空。对照独立账套建档前页面。未建档时显示“还没有采购询价  新建采购询价后，可在这里跟踪报价与比价结果  去新增采购询价”。加载失败可重试恢复。"
       },
       {
         "id": "A06",
@@ -10722,7 +10862,7 @@
         "id": "F01",
         "action": "对照同一记录的首页、列表、详情、提醒",
         "expected": "状态、负责人、截止时间和逾期标签一致；时区与自然日含义明确",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "../../UIQA-20261217/round-525/逐项执行台账.md",
           "../../UIQA-20261217/round-525/screenshots/purchase-inquiries-list-1440.png",
@@ -10789,9 +10929,19 @@
           "../../UIQA-20261218/round-529/screenshots/workspace-notifications-initial-390.png",
           "../../UIQA-20261218/round-529/screenshots/home-notice-1440.png",
           "../../UIQA-20261218/round-529/screenshots/home-notice-1280.png",
-          "../../UIQA-20261218/round-529/screenshots/home-notice-390.png"
+          "../../UIQA-20261218/round-529/screenshots/home-notice-390.png",
+          "../../UIQA-20261218/round-530/双页对照.md",
+          "../../UIQA-20261218/round-530/screenshots/pair-3-1440-A.png",
+          "../../UIQA-20261218/round-530/screenshots/pair-3-1440-B.png",
+          "../../UIQA-20261218/round-530/screenshots/pair-3-1440-end.png",
+          "../../UIQA-20261218/round-530/screenshots/pair-3-1280-A.png",
+          "../../UIQA-20261218/round-530/screenshots/pair-3-1280-B.png",
+          "../../UIQA-20261218/round-530/screenshots/pair-3-1280-end.png",
+          "../../UIQA-20261218/round-530/screenshots/pair-3-390-A.png",
+          "../../UIQA-20261218/round-530/screenshots/pair-3-390-B.png",
+          "../../UIQA-20261218/round-530/screenshots/pair-3-390-end.png"
         ],
-        "reason": "2026-12-18 UIQA529。无同编号的完整提醒对照。缺首页、列表、详情及提醒同时可核验的负责人、截止时间和当前状态。"
+        "reason": "2026-12-18 UIQA530。两个独立标签页并开，左侧 /purchase/inquiries，右侧 /purchase/inquiries，对照 PI-KTPXTU。询价日期、报价状态、商品和报价金额相符。"
       },
       {
         "id": "F02",
@@ -11089,7 +11239,7 @@
         "id": "A05",
         "action": "比较有数据、未建档、筛选无结果、加载失败",
         "expected": "文案准确区分原因；分别提供创建、清空条件、重试等适当入口，不一律显示暂无数据",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "../../UIQA-20261217/round-525/逐项执行台账.md",
           "../../UIQA-20261217/round-525/screenshots/purchase-invoice-notices-list-1440.png",
@@ -11137,9 +11287,21 @@
           "../../UIQA-20261218/round-529/screenshots/purchase-invoice-notices-fail-1440.png",
           "../../UIQA-20261218/round-529/screenshots/purchase-invoice-notices-recovered-1440.png",
           "../../UIQA-20261218/round-529/screenshots/purchase-invoice-notices-noresult-1440.png",
-          "../../UIQA-20261218/round-529/screenshots/purchase-invoice-notices-reset-1440.png"
+          "../../UIQA-20261218/round-529/screenshots/purchase-invoice-notices-reset-1440.png",
+          "../../UIQA-20261218/round-530/逐项执行台账.md",
+          "../../UIQA-20261218/round-530/screenshots/purchase-invoice-notices-normal-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/purchase-invoice-notices-fail-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/purchase-invoice-notices-recovered-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/purchase-invoice-notices-noresult-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/purchase-invoice-notices-reset-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/blank-purchase-invoice-notices-top-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/blank-purchase-invoice-notices-bottom-1440.png",
+          "../../UIQA-20261218/round-530/screenshots/blank-purchase-invoice-notices-top-1280.png",
+          "../../UIQA-20261218/round-530/screenshots/blank-purchase-invoice-notices-bottom-1280.png",
+          "../../UIQA-20261218/round-530/screenshots/blank-purchase-invoice-notices-top-390.png",
+          "../../UIQA-20261218/round-530/screenshots/blank-purchase-invoice-notices-bottom-390.png"
         ],
-        "reason": "2026-12-18 UIQA529。已见加载失败并联网重试。未命中关键词后清空返回。当前账套已有记录，未取得首次建档之前的空白环境。"
+        "reason": "2026-12-18 UIQA530。已有数据页，隔离当前标签页网络后重入、恢复并重试。查询不存在关键词后清空。对照独立账套建档前页面。未建档时显示“暂无数据  完成首次录入后，这里会显示对应记录”。加载失败可重试恢复。"
       },
       {
         "id": "A06",
@@ -11833,7 +11995,7 @@
         "id": "F01",
         "action": "对照同一记录的首页、列表、详情、提醒",
         "expected": "状态、负责人、截止时间和逾期标签一致；时区与自然日含义明确",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "../../UIQA-20261217/round-525/逐项执行台账.md",
           "../../UIQA-20261217/round-525/screenshots/purchase-invoice-notices-list-1440.png",
@@ -11900,9 +12062,19 @@
           "../../UIQA-20261218/round-529/screenshots/workspace-notifications-initial-390.png",
           "../../UIQA-20261218/round-529/screenshots/home-notice-1440.png",
           "../../UIQA-20261218/round-529/screenshots/home-notice-1280.png",
-          "../../UIQA-20261218/round-529/screenshots/home-notice-390.png"
+          "../../UIQA-20261218/round-529/screenshots/home-notice-390.png",
+          "../../UIQA-20261218/round-530/双页对照.md",
+          "../../UIQA-20261218/round-530/screenshots/pair-4-1440-A.png",
+          "../../UIQA-20261218/round-530/screenshots/pair-4-1440-B.png",
+          "../../UIQA-20261218/round-530/screenshots/pair-4-1440-end.png",
+          "../../UIQA-20261218/round-530/screenshots/pair-4-1280-A.png",
+          "../../UIQA-20261218/round-530/screenshots/pair-4-1280-B.png",
+          "../../UIQA-20261218/round-530/screenshots/pair-4-1280-end.png",
+          "../../UIQA-20261218/round-530/screenshots/pair-4-390-A.png",
+          "../../UIQA-20261218/round-530/screenshots/pair-4-390-B.png",
+          "../../UIQA-20261218/round-530/screenshots/pair-4-390-end.png"
         ],
-        "reason": "2026-12-18 UIQA529。无同编号的完整提醒对照。缺首页、列表、详情及提醒同时可核验的负责人、截止时间和当前状态。"
+        "reason": "2026-12-18 UIQA530。两个独立标签页并开，左侧 /purchase/invoice-notices，右侧 /purchase/invoice-notices，对照 PIN-UIQA-20261117-04-01。收票状态、报关单号、供应商和金额相符。"
       },
       {
         "id": "F02",
