@@ -1,0 +1,959 @@
+[
+  {
+    "route": "/system/audit-logs",
+    "id": "A05",
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-C7Yo8kCm.js",
+    "time": "2026-12-18T09:05:56.306Z",
+    "blank": {
+      "route": "/system/audit-logs",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n写操作审计流水\n审计日志\n导出 CSV\n\n仅记录写操作，查询与导出仅超级管理员可用。\n\n操作人\n模块\n全部模块\n动作\n全部动作\n单号 / 关键字\n日期范围\n查 询\n重 置\n时间\t操作人\t模块\t动作\t单号\t摘要\n\n时间\n\t\n操作人\n\t\n模块\n\t\n动作\n\t\n单号\n\t\n摘要\n\n\n\n暂无审计记录\n\n系统会自动记录新增、修改等写操作，无需手动录入。",
+      "buttons": [
+        [
+          "通知",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "导出 CSV",
+          false
+        ],
+        [
+          "查 询",
+          false
+        ],
+        [
+          "重 置",
+          false
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "时间",
+            "操作人",
+            "模块",
+            "动作",
+            "单号",
+            "摘要"
+          ],
+          "rows": [],
+          "sorting": 0
+        }
+      ]
+    },
+    "blankShot": "screenshots/audit-blank-1440.png",
+    "noMatch": {
+      "route": "/system/audit-logs?keyword=UIQA531-NOTFOUND",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n写操作审计流水\n审计日志\n导出 CSV\n\n仅记录写操作，查询与导出仅超级管理员可用。\n\n操作人\n模块\n全部模块\n动作\n全部动作\n单号 / 关键字\n日期范围\n查 询\n重 置\n时间\t操作人\t模块\t动作\t单号\t摘要\n\n时间\n\t\n操作人\n\t\n模块\n\t\n动作\n\t\n单号\n\t\n摘要\n\n\n\n没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选",
+      "buttons": [
+        [
+          "通知",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "导出 CSV",
+          false
+        ],
+        [
+          null,
+          false
+        ],
+        [
+          "查 询",
+          false
+        ],
+        [
+          "重 置",
+          false
+        ],
+        [
+          "清空筛选",
+          false
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "时间",
+            "操作人",
+            "模块",
+            "动作",
+            "单号",
+            "摘要"
+          ],
+          "rows": [],
+          "sorting": 0
+        }
+      ]
+    },
+    "noMatchShot": "screenshots/audit-noMatch-1440.png",
+    "restored": {
+      "route": "/system/audit-logs",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n写操作审计流水\n审计日志\n导出 CSV\n\n仅记录写操作，查询与导出仅超级管理员可用。\n\n操作人\n模块\n全部模块\n动作\n全部动作\n单号 / 关键字\n日期范围\n查 询\n重 置\n时间\t操作人\t模块\t动作\t单号\t摘要\n\n时间\n\t\n操作人\n\t\n模块\n\t\n动作\n\t\n单号\n\t\n摘要\n\n\n\n暂无审计记录\n\n系统会自动记录新增、修改等写操作，无需手动录入。",
+      "buttons": [
+        [
+          "通知",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "导出 CSV",
+          false
+        ],
+        [
+          "查 询",
+          false
+        ],
+        [
+          "重 置",
+          false
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "时间",
+            "操作人",
+            "模块",
+            "动作",
+            "单号",
+            "摘要"
+          ],
+          "rows": [],
+          "sorting": 0
+        }
+      ]
+    },
+    "restoredShot": "screenshots/audit-restored-1440.png",
+    "errorState": {
+      "route": "/system/audit-logs",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n写操作审计流水\n审计日志\n导出 CSV\n\n仅记录写操作，查询与导出仅超级管理员可用。\n\n操作人\n模块\n全部模块\n动作\n全部动作\n单号 / 关键字\n日期范围\n查 询\n重 置\n时间\t操作人\t模块\t动作\t单号\t摘要\n\n时间\n\t\n操作人\n\t\n模块\n\t\n动作\n\t\n单号\n\t\n摘要\n\n\n\n加载失败\n\n数据读取失败，请重试；当前筛选条件会保留\n\n重 试",
+      "buttons": [
+        [
+          "通知",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "导出 CSV",
+          false
+        ],
+        [
+          "查 询",
+          false
+        ],
+        [
+          "重 置",
+          false
+        ],
+        [
+          "重 试",
+          false
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "时间",
+            "操作人",
+            "模块",
+            "动作",
+            "单号",
+            "摘要"
+          ],
+          "rows": [],
+          "sorting": 0
+        }
+      ]
+    },
+    "errorStateShot": "screenshots/audit-errorState-1440.png",
+    "retried": {
+      "route": "/system/audit-logs",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n写操作审计流水\n审计日志\n导出 CSV\n\n仅记录写操作，查询与导出仅超级管理员可用。\n\n操作人\n模块\n全部模块\n动作\n全部动作\n单号 / 关键字\n日期范围\n查 询\n重 置\n时间\t操作人\t模块\t动作\t单号\t摘要\n\n时间\n\t\n操作人\n\t\n模块\n\t\n动作\n\t\n单号\n\t\n摘要\n\n\n\n暂无审计记录\n\n系统会自动记录新增、修改等写操作，无需手动录入。",
+      "buttons": [
+        [
+          "通知",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "导出 CSV",
+          false
+        ],
+        [
+          "查 询",
+          false
+        ],
+        [
+          "重 置",
+          false
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "时间",
+            "操作人",
+            "模块",
+            "动作",
+            "单号",
+            "摘要"
+          ],
+          "rows": [],
+          "sorting": 0
+        }
+      ]
+    },
+    "retriedShot": "screenshots/audit-retried-1440.png",
+    "refresh": {
+      "route": "/system/audit-logs",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n写操作审计流水\n审计日志\n导出 CSV\n\n仅记录写操作，查询与导出仅超级管理员可用。\n\n操作人\n模块\n全部模块\n动作\n全部动作\n单号 / 关键字\n日期范围\n查 询\n重 置\n时间\t操作人\t模块\t动作\t单号\t摘要\n\n时间\n\t\n操作人\n\t\n模块\n\t\n动作\n\t\n单号\n\t\n摘要\n\n\n\n暂无审计记录\n\n系统会自动记录新增、修改等写操作，无需手动录入。",
+      "buttons": [
+        [
+          "通知",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "导出 CSV",
+          false
+        ],
+        [
+          "查 询",
+          false
+        ],
+        [
+          "重 置",
+          false
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "时间",
+            "操作人",
+            "模块",
+            "动作",
+            "单号",
+            "摘要"
+          ],
+          "rows": [],
+          "sorting": 0
+        }
+      ]
+    },
+    "refreshShot": "screenshots/audit-refresh-1440.png",
+    "live": [
+      {
+        "url": "http://127.0.0.1:18531/system/audit-logs",
+        "at": "2026-12-18T09:06:03.544Z",
+        "view": [
+          1440,
+          900
+        ],
+        "build": "index-C7Yo8kCm.js",
+        "rows": 0,
+        "body": "业务模块\n\n写操作审计流水\n审计日志\n导出 CSV\n\n仅记录写操作，查询与导出仅超级管理员可用。\n\n操作人\n模块\n全部模块\n动作\n全部动作\n单号 / 关键字\n日期范围\n查 询\n重 置\n时间\t操作人\t模块\t动作\t单号\t摘要\n\n时间\n\t\n操作人\n\t\n模块\n\t\n动作\n\t\n单号\n\t\n摘要\n\n\n\n暂无审计记录\n\n系统会自动记录新增、修改等写操作，无需手动录入。"
+      },
+      {
+        "url": "http://127.0.0.1:18530/system/audit-logs",
+        "at": "2026-12-18T09:06:03.544Z",
+        "view": [
+          1440,
+          900
+        ],
+        "build": "index-C7Yo8kCm.js",
+        "rows": 50,
+        "body": "业务模块\n\n写操作审计流水\n审计日志\n导出 CSV\n\n仅记录写操作，查询与导出仅超级管理员可用。\n\n操作人\n模块\n全部模块\n动作\n全部动作\n单号 / 关键字\n日期范围\n查 询\n重 置\n时间\t操作人\t模块\t动作\t单号\t摘要\n\n时间\n\t\n操作人\n\t\n模块\n\t\n动作\n\t\n单号\n\t\n摘要\n\n2026-12-18 16:10\t\n系统管理员\nu-59645bad0c592092\n\t商品\t修改\tUIQA530-"
+      }
+    ],
+    "liveShot": "screenshots/audit-has-data-1440.png",
+    "result": "已取证",
+    "done": true
+  },
+  {
+    "route": "/system/audit-logs",
+    "id": "A05",
+    "view": [
+      1280,
+      720
+    ],
+    "build": "index-C7Yo8kCm.js",
+    "time": "2026-12-18T09:06:04.019Z",
+    "blank": {
+      "route": "/system/audit-logs",
+      "size": [
+        1280,
+        720
+      ],
+      "body": "业务模块\n\n写操作审计流水\n审计日志\n导出 CSV\n\n仅记录写操作，查询与导出仅超级管理员可用。\n\n操作人\n模块\n全部模块\n动作\n全部动作\n单号 / 关键字\n日期范围\n查 询\n重 置\n时间\t操作人\t模块\t动作\t单号\t摘要\n\n时间\n\t\n操作人\n\t\n模块\n\t\n动作\n\t\n单号\n\t\n摘要\n\n\n\n暂无审计记录\n\n系统会自动记录新增、修改等写操作，无需手动录入。",
+      "buttons": [
+        [
+          "通知",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "导出 CSV",
+          false
+        ],
+        [
+          "查 询",
+          false
+        ],
+        [
+          "重 置",
+          false
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "时间",
+            "操作人",
+            "模块",
+            "动作",
+            "单号",
+            "摘要"
+          ],
+          "rows": [],
+          "sorting": 0
+        }
+      ]
+    },
+    "blankShot": "screenshots/audit-blank-1280.png",
+    "noMatch": {
+      "route": "/system/audit-logs?keyword=UIQA531-NOTFOUND",
+      "size": [
+        1280,
+        720
+      ],
+      "body": "业务模块\n\n写操作审计流水\n审计日志\n导出 CSV\n\n仅记录写操作，查询与导出仅超级管理员可用。\n\n操作人\n模块\n全部模块\n动作\n全部动作\n单号 / 关键字\n日期范围\n查 询\n重 置\n时间\t操作人\t模块\t动作\t单号\t摘要\n\n时间\n\t\n操作人\n\t\n模块\n\t\n动作\n\t\n单号\n\t\n摘要\n\n\n\n没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选",
+      "buttons": [
+        [
+          "通知",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "导出 CSV",
+          false
+        ],
+        [
+          null,
+          false
+        ],
+        [
+          "查 询",
+          false
+        ],
+        [
+          "重 置",
+          false
+        ],
+        [
+          "清空筛选",
+          false
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "时间",
+            "操作人",
+            "模块",
+            "动作",
+            "单号",
+            "摘要"
+          ],
+          "rows": [],
+          "sorting": 0
+        }
+      ]
+    },
+    "noMatchShot": "screenshots/audit-noMatch-1280.png",
+    "restored": {
+      "route": "/system/audit-logs",
+      "size": [
+        1280,
+        720
+      ],
+      "body": "业务模块\n\n写操作审计流水\n审计日志\n导出 CSV\n\n仅记录写操作，查询与导出仅超级管理员可用。\n\n操作人\n模块\n全部模块\n动作\n全部动作\n单号 / 关键字\n日期范围\n查 询\n重 置\n时间\t操作人\t模块\t动作\t单号\t摘要\n\n时间\n\t\n操作人\n\t\n模块\n\t\n动作\n\t\n单号\n\t\n摘要\n\n\n\n暂无审计记录\n\n系统会自动记录新增、修改等写操作，无需手动录入。",
+      "buttons": [
+        [
+          "通知",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "导出 CSV",
+          false
+        ],
+        [
+          "查 询",
+          false
+        ],
+        [
+          "重 置",
+          false
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "时间",
+            "操作人",
+            "模块",
+            "动作",
+            "单号",
+            "摘要"
+          ],
+          "rows": [],
+          "sorting": 0
+        }
+      ]
+    },
+    "restoredShot": "screenshots/audit-restored-1280.png",
+    "errorState": {
+      "route": "/system/audit-logs",
+      "size": [
+        1280,
+        720
+      ],
+      "body": "业务模块\n\n写操作审计流水\n审计日志\n导出 CSV\n\n仅记录写操作，查询与导出仅超级管理员可用。\n\n操作人\n模块\n全部模块\n动作\n全部动作\n单号 / 关键字\n日期范围\n查 询\n重 置\n时间\t操作人\t模块\t动作\t单号\t摘要\n\n时间\n\t\n操作人\n\t\n模块\n\t\n动作\n\t\n单号\n\t\n摘要\n\n\n\n加载失败\n\n数据读取失败，请重试；当前筛选条件会保留\n\n重 试",
+      "buttons": [
+        [
+          "通知",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "导出 CSV",
+          false
+        ],
+        [
+          "查 询",
+          false
+        ],
+        [
+          "重 置",
+          false
+        ],
+        [
+          "重 试",
+          false
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "时间",
+            "操作人",
+            "模块",
+            "动作",
+            "单号",
+            "摘要"
+          ],
+          "rows": [],
+          "sorting": 0
+        }
+      ]
+    },
+    "errorStateShot": "screenshots/audit-errorState-1280.png",
+    "retried": {
+      "route": "/system/audit-logs",
+      "size": [
+        1280,
+        720
+      ],
+      "body": "业务模块\n\n写操作审计流水\n审计日志\n导出 CSV\n\n仅记录写操作，查询与导出仅超级管理员可用。\n\n操作人\n模块\n全部模块\n动作\n全部动作\n单号 / 关键字\n日期范围\n查 询\n重 置\n时间\t操作人\t模块\t动作\t单号\t摘要\n\n时间\n\t\n操作人\n\t\n模块\n\t\n动作\n\t\n单号\n\t\n摘要\n\n\n\n暂无审计记录\n\n系统会自动记录新增、修改等写操作，无需手动录入。",
+      "buttons": [
+        [
+          "通知",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "导出 CSV",
+          false
+        ],
+        [
+          "查 询",
+          false
+        ],
+        [
+          "重 置",
+          false
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "时间",
+            "操作人",
+            "模块",
+            "动作",
+            "单号",
+            "摘要"
+          ],
+          "rows": [],
+          "sorting": 0
+        }
+      ]
+    },
+    "retriedShot": "screenshots/audit-retried-1280.png",
+    "refresh": {
+      "route": "/system/audit-logs",
+      "size": [
+        1280,
+        720
+      ],
+      "body": "业务模块\n\n写操作审计流水\n审计日志\n导出 CSV\n\n仅记录写操作，查询与导出仅超级管理员可用。\n\n操作人\n模块\n全部模块\n动作\n全部动作\n单号 / 关键字\n日期范围\n查 询\n重 置\n时间\t操作人\t模块\t动作\t单号\t摘要\n\n时间\n\t\n操作人\n\t\n模块\n\t\n动作\n\t\n单号\n\t\n摘要\n\n\n\n暂无审计记录\n\n系统会自动记录新增、修改等写操作，无需手动录入。",
+      "buttons": [
+        [
+          "通知",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "导出 CSV",
+          false
+        ],
+        [
+          "查 询",
+          false
+        ],
+        [
+          "重 置",
+          false
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "时间",
+            "操作人",
+            "模块",
+            "动作",
+            "单号",
+            "摘要"
+          ],
+          "rows": [],
+          "sorting": 0
+        }
+      ]
+    },
+    "refreshShot": "screenshots/audit-refresh-1280.png",
+    "live": [
+      {
+        "url": "http://127.0.0.1:18531/system/audit-logs",
+        "at": "2026-12-18T09:06:10.940Z",
+        "view": [
+          1280,
+          720
+        ],
+        "build": "index-C7Yo8kCm.js",
+        "rows": 0,
+        "body": "业务模块\n\n写操作审计流水\n审计日志\n导出 CSV\n\n仅记录写操作，查询与导出仅超级管理员可用。\n\n操作人\n模块\n全部模块\n动作\n全部动作\n单号 / 关键字\n日期范围\n查 询\n重 置\n时间\t操作人\t模块\t动作\t单号\t摘要\n\n时间\n\t\n操作人\n\t\n模块\n\t\n动作\n\t\n单号\n\t\n摘要\n\n\n\n暂无审计记录\n\n系统会自动记录新增、修改等写操作，无需手动录入。"
+      },
+      {
+        "url": "http://127.0.0.1:18530/system/audit-logs",
+        "at": "2026-12-18T09:06:10.939Z",
+        "view": [
+          1280,
+          720
+        ],
+        "build": "index-C7Yo8kCm.js",
+        "rows": 50,
+        "body": "业务模块\n\n写操作审计流水\n审计日志\n导出 CSV\n\n仅记录写操作，查询与导出仅超级管理员可用。\n\n操作人\n模块\n全部模块\n动作\n全部动作\n单号 / 关键字\n日期范围\n查 询\n重 置\n时间\t操作人\t模块\t动作\t单号\t摘要\n\n时间\n\t\n操作人\n\t\n模块\n\t\n动作\n\t\n单号\n\t\n摘要\n\n2026-12-18 16:10\t\n系统管理员\nu-59645bad0c592092\n\t商品\t修改\tUIQA530-"
+      }
+    ],
+    "liveShot": "screenshots/audit-has-data-1280.png",
+    "result": "已取证",
+    "done": true
+  },
+  {
+    "route": "/system/audit-logs",
+    "id": "A05",
+    "view": [
+      390,
+      844
+    ],
+    "build": "index-C7Yo8kCm.js",
+    "time": "2026-12-18T09:06:11.593Z",
+    "blank": {
+      "route": "/system/audit-logs",
+      "size": [
+        390,
+        844
+      ],
+      "body": "业务模块\n\n写操作审计流水\n审计日志\n导出 CSV\n\n仅记录写操作，查询与导出仅超级管理员可用。\n\n操作人\n模块\n全部模块\n动作\n全部动作\n单号 / 关键字\n日期范围\n查 询\n重 置\n时间\t操作人\t模块\t动作\t单号\t摘要\n\n时间\n\t\n操作人\n\t\n模块\n\t\n动作\n\t\n单号\n\t\n摘要\n\n\n\n暂无审计记录\n\n系统会自动记录新增、修改等写操作，无需手动录入。",
+      "buttons": [
+        [
+          "通知",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "导出 CSV",
+          false
+        ],
+        [
+          "查 询",
+          false
+        ],
+        [
+          "重 置",
+          false
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "时间",
+            "操作人",
+            "模块",
+            "动作",
+            "单号",
+            "摘要"
+          ],
+          "rows": [],
+          "sorting": 0
+        }
+      ]
+    },
+    "blankShot": "screenshots/audit-blank-390.png",
+    "noMatch": {
+      "route": "/system/audit-logs?keyword=UIQA531-NOTFOUND",
+      "size": [
+        390,
+        844
+      ],
+      "body": "业务模块\n\n写操作审计流水\n审计日志\n导出 CSV\n\n仅记录写操作，查询与导出仅超级管理员可用。\n\n操作人\n模块\n全部模块\n动作\n全部动作\n单号 / 关键字\n日期范围\n查 询\n重 置\n时间\t操作人\t模块\t动作\t单号\t摘要\n\n时间\n\t\n操作人\n\t\n模块\n\t\n动作\n\t\n单号\n\t\n摘要\n\n\n\n没有匹配的结果\n\n请调整关键词或筛选条件后再试\n\n清空筛选",
+      "buttons": [
+        [
+          "通知",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "导出 CSV",
+          false
+        ],
+        [
+          null,
+          false
+        ],
+        [
+          "查 询",
+          false
+        ],
+        [
+          "重 置",
+          false
+        ],
+        [
+          "清空筛选",
+          false
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "时间",
+            "操作人",
+            "模块",
+            "动作",
+            "单号",
+            "摘要"
+          ],
+          "rows": [],
+          "sorting": 0
+        }
+      ]
+    },
+    "noMatchShot": "screenshots/audit-noMatch-390.png",
+    "restored": {
+      "route": "/system/audit-logs",
+      "size": [
+        390,
+        844
+      ],
+      "body": "业务模块\n\n写操作审计流水\n审计日志\n导出 CSV\n\n仅记录写操作，查询与导出仅超级管理员可用。\n\n操作人\n模块\n全部模块\n动作\n全部动作\n单号 / 关键字\n日期范围\n查 询\n重 置\n时间\t操作人\t模块\t动作\t单号\t摘要\n\n时间\n\t\n操作人\n\t\n模块\n\t\n动作\n\t\n单号\n\t\n摘要\n\n\n\n暂无审计记录\n\n系统会自动记录新增、修改等写操作，无需手动录入。",
+      "buttons": [
+        [
+          "通知",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "导出 CSV",
+          false
+        ],
+        [
+          "查 询",
+          false
+        ],
+        [
+          "重 置",
+          false
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "时间",
+            "操作人",
+            "模块",
+            "动作",
+            "单号",
+            "摘要"
+          ],
+          "rows": [],
+          "sorting": 0
+        }
+      ]
+    },
+    "restoredShot": "screenshots/audit-restored-390.png",
+    "errorState": {
+      "route": "/system/audit-logs",
+      "size": [
+        390,
+        844
+      ],
+      "body": "业务模块\n\n写操作审计流水\n审计日志\n导出 CSV\n\n仅记录写操作，查询与导出仅超级管理员可用。\n\n操作人\n模块\n全部模块\n动作\n全部动作\n单号 / 关键字\n日期范围\n查 询\n重 置\n时间\t操作人\t模块\t动作\t单号\t摘要\n\n时间\n\t\n操作人\n\t\n模块\n\t\n动作\n\t\n单号\n\t\n摘要\n\n\n\n加载失败\n\n数据读取失败，请重试；当前筛选条件会保留\n\n重 试",
+      "buttons": [
+        [
+          "通知",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "导出 CSV",
+          false
+        ],
+        [
+          "查 询",
+          false
+        ],
+        [
+          "重 置",
+          false
+        ],
+        [
+          "重 试",
+          false
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "时间",
+            "操作人",
+            "模块",
+            "动作",
+            "单号",
+            "摘要"
+          ],
+          "rows": [],
+          "sorting": 0
+        }
+      ]
+    },
+    "errorStateShot": "screenshots/audit-errorState-390.png",
+    "retried": {
+      "route": "/system/audit-logs",
+      "size": [
+        390,
+        844
+      ],
+      "body": "业务模块\n\n写操作审计流水\n审计日志\n导出 CSV\n\n仅记录写操作，查询与导出仅超级管理员可用。\n\n操作人\n模块\n全部模块\n动作\n全部动作\n单号 / 关键字\n日期范围\n查 询\n重 置\n时间\t操作人\t模块\t动作\t单号\t摘要\n\n时间\n\t\n操作人\n\t\n模块\n\t\n动作\n\t\n单号\n\t\n摘要\n\n\n\n暂无审计记录\n\n系统会自动记录新增、修改等写操作，无需手动录入。",
+      "buttons": [
+        [
+          "通知",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "导出 CSV",
+          false
+        ],
+        [
+          "查 询",
+          false
+        ],
+        [
+          "重 置",
+          false
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "时间",
+            "操作人",
+            "模块",
+            "动作",
+            "单号",
+            "摘要"
+          ],
+          "rows": [],
+          "sorting": 0
+        }
+      ]
+    },
+    "retriedShot": "screenshots/audit-retried-390.png",
+    "refresh": {
+      "route": "/system/audit-logs",
+      "size": [
+        390,
+        844
+      ],
+      "body": "业务模块\n\n写操作审计流水\n审计日志\n导出 CSV\n\n仅记录写操作，查询与导出仅超级管理员可用。\n\n操作人\n模块\n全部模块\n动作\n全部动作\n单号 / 关键字\n日期范围\n查 询\n重 置\n时间\t操作人\t模块\t动作\t单号\t摘要\n\n时间\n\t\n操作人\n\t\n模块\n\t\n动作\n\t\n单号\n\t\n摘要\n\n\n\n暂无审计记录\n\n系统会自动记录新增、修改等写操作，无需手动录入。",
+      "buttons": [
+        [
+          "通知",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "导出 CSV",
+          false
+        ],
+        [
+          "查 询",
+          false
+        ],
+        [
+          "重 置",
+          false
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "时间",
+            "操作人",
+            "模块",
+            "动作",
+            "单号",
+            "摘要"
+          ],
+          "rows": [],
+          "sorting": 0
+        }
+      ]
+    },
+    "refreshShot": "screenshots/audit-refresh-390.png",
+    "live": [
+      {
+        "url": "http://127.0.0.1:18531/system/audit-logs",
+        "at": "2026-12-18T09:06:21.527Z",
+        "view": [
+          390,
+          844
+        ],
+        "build": "index-C7Yo8kCm.js",
+        "rows": 0,
+        "body": "业务模块\n\n写操作审计流水\n审计日志\n导出 CSV\n\n仅记录写操作，查询与导出仅超级管理员可用。\n\n操作人\n模块\n全部模块\n动作\n全部动作\n单号 / 关键字\n日期范围\n查 询\n重 置\n时间\t操作人\t模块\t动作\t单号\t摘要\n\n时间\n\t\n操作人\n\t\n模块\n\t\n动作\n\t\n单号\n\t\n摘要\n\n\n\n暂无审计记录\n\n系统会自动记录新增、修改等写操作，无需手动录入。"
+      },
+      {
+        "url": "http://127.0.0.1:18530/system/audit-logs",
+        "at": "2026-12-18T09:06:21.524Z",
+        "view": [
+          390,
+          844
+        ],
+        "build": "index-C7Yo8kCm.js",
+        "rows": 50,
+        "body": "业务模块\n\n写操作审计流水\n审计日志\n导出 CSV\n\n仅记录写操作，查询与导出仅超级管理员可用。\n\n操作人\n模块\n全部模块\n动作\n全部动作\n单号 / 关键字\n日期范围\n查 询\n重 置\n时间\t操作人\t模块\t动作\t单号\t摘要\n\n时间\n\t\n操作人\n\t\n模块\n\t\n动作\n\t\n单号\n\t\n摘要\n\n2026-12-18 16:10\t\n系统管理员\nu-59645bad0c592092\n\t商品\t修改\tUIQA530-"
+      }
+    ],
+    "liveShot": "screenshots/audit-has-data-390.png",
+    "result": "已取证",
+    "done": true
+  }
+]

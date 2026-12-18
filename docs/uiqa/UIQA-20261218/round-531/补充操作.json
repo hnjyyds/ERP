@@ -1,0 +1,2984 @@
+[
+  {
+    "route": "/warehouse/inbound-orders",
+    "id": "D02",
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-C7Yo8kCm.js",
+    "time": "2026-12-18T08:39:58.313Z",
+    "initial": {
+      "txt": "入库单生成和审批\n入库登记\n从入库计划生成\n采购订单号\n输入采购订单号或供应商\n入库单\n入库模式\n正式入库\n入库日期\n仓库\n公司仓库\n库位\n经办人\n生成入库单\n提交和审批\n提交审批\n审批人\n请选择系统员工\n审批日期\n审批入库",
+      "fields": [
+        {
+          "label": "采购订单号",
+          "value": "输入采购订单号或供应商",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "入库单",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "入库模式\n正式入库",
+          "value": "正式入库",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "入库日期",
+          "value": "2026-12-18",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "仓库",
+          "value": "公司仓库",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "库位",
+          "value": "",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "经办人",
+          "value": "",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "审批人",
+          "value": "请选择系统员工",
+          "invalid": null,
+          "required": false,
+          "disabled": true
+        },
+        {
+          "label": "审批日期",
+          "value": "2026-12-18",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        }
+      ],
+      "files": 0
+    },
+    "initialShot": "screenshots/extra-warehouse-inbound-orders-initial-1440.png",
+    "blur": {
+      "txt": "入库单生成和审批\n入库登记\n从入库计划生成\n采购订单号\n输入采购订单号或供应商\n入库单\n入库模式\n正式入库\n入库日期\n仓库\n公司仓库\n库位\n经办人\n生成入库单\n提交和审批\n提交审批\n审批人\n请选择系统员工\n审批日期\n审批入库",
+      "fields": [
+        {
+          "label": "采购订单号",
+          "value": "输入采购订单号或供应商",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "入库单",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "入库模式\n正式入库",
+          "value": "正式入库",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "入库日期",
+          "value": "2026-12-18",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "仓库",
+          "value": "公司仓库",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "库位",
+          "value": "",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "经办人",
+          "value": "",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "审批人",
+          "value": "请选择系统员工",
+          "invalid": null,
+          "required": false,
+          "disabled": true
+        },
+        {
+          "label": "审批日期",
+          "value": "2026-12-18",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        }
+      ],
+      "files": 0
+    },
+    "blurShot": "screenshots/extra-warehouse-inbound-orders-blur-1440.png",
+    "options": [
+      "工厂",
+      "公司仓库"
+    ],
+    "change": {
+      "txt": "入库单生成和审批\n入库登记\n从入库计划生成\n采购订单号\n输入采购订单号或供应商\n入库单\n入库模式\n正式入库\n入库日期\n仓库\n工厂\n工厂\n库位\n经办人\n生成入库单\n提交和审批\n提交审批\n审批人\n请选择系统员工\n审批日期\n审批入库",
+      "fields": [
+        {
+          "label": "采购订单号",
+          "value": "输入采购订单号或供应商",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "入库单",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "入库模式\n正式入库",
+          "value": "正式入库",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "入库日期",
+          "value": "2026-12-18",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "仓库",
+          "value": "工厂",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "库位",
+          "value": "",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "经办人",
+          "value": "",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "审批人",
+          "value": "请选择系统员工",
+          "invalid": null,
+          "required": false,
+          "disabled": true
+        },
+        {
+          "label": "审批日期",
+          "value": "2026-12-18",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        }
+      ],
+      "files": 0
+    },
+    "changeShot": "screenshots/extra-warehouse-inbound-orders-change-1440.png",
+    "draft": {
+      "txt": "入库单生成和审批\n入库登记\n从入库计划生成\n采购订单号\n输入采购订单号或供应商\n入库单\n入库模式\n正式入库\n入库日期\n仓库\n工厂\n库位\n经办人\n生成入库单\n提交和审批\n提交审批\n审批人\n请选择系统员工\n审批日期\n审批入库",
+      "fields": [
+        {
+          "label": "采购订单号",
+          "value": "输入采购订单号或供应商",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "入库单",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "入库模式\n正式入库",
+          "value": "正式入库",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "入库日期",
+          "value": "2026-12-18",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "仓库",
+          "value": "工厂",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "库位",
+          "value": "",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "经办人",
+          "value": "UIQA531 临时经办人",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "审批人",
+          "value": "请选择系统员工",
+          "invalid": null,
+          "required": false,
+          "disabled": true
+        },
+        {
+          "label": "审批日期",
+          "value": "2026-12-18",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        }
+      ],
+      "files": 0
+    },
+    "draftShot": "screenshots/extra-warehouse-inbound-orders-draft-1440.png",
+    "reopened": {
+      "txt": "入库单生成和审批\n入库登记\n从入库计划生成\n采购订单号\n输入采购订单号或供应商\n入库单\n入库模式\n正式入库\n入库日期\n仓库\n公司仓库\n库位\n经办人\n生成入库单\n提交和审批\n提交审批\n审批人\n请选择系统员工\n审批日期\n审批入库",
+      "fields": [
+        {
+          "label": "采购订单号",
+          "value": "输入采购订单号或供应商",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "入库单",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "入库模式\n正式入库",
+          "value": "正式入库",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "入库日期",
+          "value": "2026-12-18",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "仓库",
+          "value": "公司仓库",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "库位",
+          "value": "",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "经办人",
+          "value": "",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "审批人",
+          "value": "请选择系统员工",
+          "invalid": null,
+          "required": false,
+          "disabled": true
+        },
+        {
+          "label": "审批日期",
+          "value": "2026-12-18",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        }
+      ],
+      "files": 0
+    },
+    "reopenedShot": "screenshots/extra-warehouse-inbound-orders-reopened-1440.png",
+    "stale": false,
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/warehouse/inbound-orders",
+    "id": "D02",
+    "view": [
+      1280,
+      720
+    ],
+    "build": "index-C7Yo8kCm.js",
+    "time": "2026-12-18T08:40:06.829Z",
+    "initial": {
+      "txt": "入库单生成和审批\n入库登记\n从入库计划生成\n采购订单号\n输入采购订单号或供应商\n入库单\n入库模式\n正式入库\n入库日期\n仓库\n公司仓库\n库位\n经办人\n生成入库单\n提交和审批\n提交审批\n审批人\n请选择系统员工\n审批日期\n审批入库",
+      "fields": [
+        {
+          "label": "采购订单号",
+          "value": "输入采购订单号或供应商",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "入库单",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "入库模式\n正式入库",
+          "value": "正式入库",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "入库日期",
+          "value": "2026-12-18",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "仓库",
+          "value": "公司仓库",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "库位",
+          "value": "",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "经办人",
+          "value": "",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "审批人",
+          "value": "请选择系统员工",
+          "invalid": null,
+          "required": false,
+          "disabled": true
+        },
+        {
+          "label": "审批日期",
+          "value": "2026-12-18",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        }
+      ],
+      "files": 0
+    },
+    "initialShot": "screenshots/extra-warehouse-inbound-orders-initial-1280.png",
+    "blur": {
+      "txt": "入库单生成和审批\n入库登记\n从入库计划生成\n采购订单号\n输入采购订单号或供应商\n入库单\n入库模式\n正式入库\n入库日期\n仓库\n公司仓库\n库位\n经办人\n生成入库单\n提交和审批\n提交审批\n审批人\n请选择系统员工\n审批日期\n审批入库",
+      "fields": [
+        {
+          "label": "采购订单号",
+          "value": "输入采购订单号或供应商",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "入库单",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "入库模式\n正式入库",
+          "value": "正式入库",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "入库日期",
+          "value": "2026-12-18",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "仓库",
+          "value": "公司仓库",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "库位",
+          "value": "",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "经办人",
+          "value": "",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "审批人",
+          "value": "请选择系统员工",
+          "invalid": null,
+          "required": false,
+          "disabled": true
+        },
+        {
+          "label": "审批日期",
+          "value": "2026-12-18",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        }
+      ],
+      "files": 0
+    },
+    "blurShot": "screenshots/extra-warehouse-inbound-orders-blur-1280.png",
+    "options": [
+      "工厂",
+      "公司仓库"
+    ],
+    "change": {
+      "txt": "入库单生成和审批\n入库登记\n从入库计划生成\n采购订单号\n输入采购订单号或供应商\n入库单\n入库模式\n正式入库\n入库日期\n仓库\n工厂\n工厂\n库位\n经办人\n生成入库单\n提交和审批\n提交审批\n审批人\n请选择系统员工\n审批日期\n审批入库",
+      "fields": [
+        {
+          "label": "采购订单号",
+          "value": "输入采购订单号或供应商",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "入库单",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "入库模式\n正式入库",
+          "value": "正式入库",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "入库日期",
+          "value": "2026-12-18",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "仓库",
+          "value": "工厂",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "库位",
+          "value": "",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "经办人",
+          "value": "",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "审批人",
+          "value": "请选择系统员工",
+          "invalid": null,
+          "required": false,
+          "disabled": true
+        },
+        {
+          "label": "审批日期",
+          "value": "2026-12-18",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        }
+      ],
+      "files": 0
+    },
+    "changeShot": "screenshots/extra-warehouse-inbound-orders-change-1280.png",
+    "draft": {
+      "txt": "入库单生成和审批\n入库登记\n从入库计划生成\n采购订单号\n输入采购订单号或供应商\n入库单\n入库模式\n正式入库\n入库日期\n仓库\n工厂\n库位\n经办人\n生成入库单\n提交和审批\n提交审批\n审批人\n请选择系统员工\n审批日期\n审批入库",
+      "fields": [
+        {
+          "label": "采购订单号",
+          "value": "输入采购订单号或供应商",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "入库单",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "入库模式\n正式入库",
+          "value": "正式入库",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "入库日期",
+          "value": "2026-12-18",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "仓库",
+          "value": "工厂",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "库位",
+          "value": "",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "经办人",
+          "value": "UIQA531 临时经办人",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "审批人",
+          "value": "请选择系统员工",
+          "invalid": null,
+          "required": false,
+          "disabled": true
+        },
+        {
+          "label": "审批日期",
+          "value": "2026-12-18",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        }
+      ],
+      "files": 0
+    },
+    "draftShot": "screenshots/extra-warehouse-inbound-orders-draft-1280.png",
+    "reopened": {
+      "txt": "入库单生成和审批\n入库登记\n从入库计划生成\n采购订单号\n输入采购订单号或供应商\n入库单\n入库模式\n正式入库\n入库日期\n仓库\n公司仓库\n库位\n经办人\n生成入库单\n提交和审批\n提交审批\n审批人\n请选择系统员工\n审批日期\n审批入库",
+      "fields": [
+        {
+          "label": "采购订单号",
+          "value": "输入采购订单号或供应商",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "入库单",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "入库模式\n正式入库",
+          "value": "正式入库",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "入库日期",
+          "value": "2026-12-18",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "仓库",
+          "value": "公司仓库",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "库位",
+          "value": "",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "经办人",
+          "value": "",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "审批人",
+          "value": "请选择系统员工",
+          "invalid": null,
+          "required": false,
+          "disabled": true
+        },
+        {
+          "label": "审批日期",
+          "value": "2026-12-18",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        }
+      ],
+      "files": 0
+    },
+    "reopenedShot": "screenshots/extra-warehouse-inbound-orders-reopened-1280.png",
+    "stale": false,
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/warehouse/inbound-orders",
+    "id": "D02",
+    "view": [
+      390,
+      844
+    ],
+    "build": "index-C7Yo8kCm.js",
+    "time": "2026-12-18T08:40:14.937Z",
+    "initial": {
+      "txt": "入库单生成和审批\n入库登记\n从入库计划生成\n采购订单号\n输入采购订单号或供应商\n入库单\n入库模式\n正式入库\n入库日期\n仓库\n公司仓库\n库位\n经办人\n生成入库单\n提交和审批\n提交审批\n审批人\n请选择系统员工\n审批日期\n审批入库",
+      "fields": [
+        {
+          "label": "采购订单号",
+          "value": "输入采购订单号或供应商",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "入库单",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "入库模式\n正式入库",
+          "value": "正式入库",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "入库日期",
+          "value": "2026-12-18",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "仓库",
+          "value": "公司仓库",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "库位",
+          "value": "",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "经办人",
+          "value": "",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "审批人",
+          "value": "请选择系统员工",
+          "invalid": null,
+          "required": false,
+          "disabled": true
+        },
+        {
+          "label": "审批日期",
+          "value": "2026-12-18",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        }
+      ],
+      "files": 0
+    },
+    "initialShot": "screenshots/extra-warehouse-inbound-orders-initial-390.png",
+    "blur": {
+      "txt": "入库单生成和审批\n入库登记\n从入库计划生成\n采购订单号\n输入采购订单号或供应商\n入库单\n入库模式\n正式入库\n入库日期\n仓库\n公司仓库\n库位\n经办人\n生成入库单\n提交和审批\n提交审批\n审批人\n请选择系统员工\n审批日期\n审批入库",
+      "fields": [
+        {
+          "label": "采购订单号",
+          "value": "输入采购订单号或供应商",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "入库单",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "入库模式\n正式入库",
+          "value": "正式入库",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "入库日期",
+          "value": "2026-12-18",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "仓库",
+          "value": "公司仓库",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "库位",
+          "value": "",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "经办人",
+          "value": "",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "审批人",
+          "value": "请选择系统员工",
+          "invalid": null,
+          "required": false,
+          "disabled": true
+        },
+        {
+          "label": "审批日期",
+          "value": "2026-12-18",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        }
+      ],
+      "files": 0
+    },
+    "blurShot": "screenshots/extra-warehouse-inbound-orders-blur-390.png",
+    "options": [
+      "工厂",
+      "公司仓库"
+    ],
+    "change": {
+      "txt": "入库单生成和审批\n入库登记\n从入库计划生成\n采购订单号\n输入采购订单号或供应商\n入库单\n入库模式\n正式入库\n入库日期\n仓库\n工厂\n工厂\n库位\n经办人\n生成入库单\n提交和审批\n提交审批\n审批人\n请选择系统员工\n审批日期\n审批入库",
+      "fields": [
+        {
+          "label": "采购订单号",
+          "value": "输入采购订单号或供应商",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "入库单",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "入库模式\n正式入库",
+          "value": "正式入库",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "入库日期",
+          "value": "2026-12-18",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "仓库",
+          "value": "工厂",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "库位",
+          "value": "",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "经办人",
+          "value": "",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "审批人",
+          "value": "请选择系统员工",
+          "invalid": null,
+          "required": false,
+          "disabled": true
+        },
+        {
+          "label": "审批日期",
+          "value": "2026-12-18",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        }
+      ],
+      "files": 0
+    },
+    "changeShot": "screenshots/extra-warehouse-inbound-orders-change-390.png",
+    "draft": {
+      "txt": "入库单生成和审批\n入库登记\n从入库计划生成\n采购订单号\n输入采购订单号或供应商\n入库单\n入库模式\n正式入库\n入库日期\n仓库\n工厂\n库位\n经办人\n生成入库单\n提交和审批\n提交审批\n审批人\n请选择系统员工\n审批日期\n审批入库",
+      "fields": [
+        {
+          "label": "采购订单号",
+          "value": "输入采购订单号或供应商",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "入库单",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "入库模式\n正式入库",
+          "value": "正式入库",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "入库日期",
+          "value": "2026-12-18",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "仓库",
+          "value": "工厂",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "库位",
+          "value": "",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "经办人",
+          "value": "UIQA531 临时经办人",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "审批人",
+          "value": "请选择系统员工",
+          "invalid": null,
+          "required": false,
+          "disabled": true
+        },
+        {
+          "label": "审批日期",
+          "value": "2026-12-18",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        }
+      ],
+      "files": 0
+    },
+    "draftShot": "screenshots/extra-warehouse-inbound-orders-draft-390.png",
+    "reopened": {
+      "txt": "入库单生成和审批\n入库登记\n从入库计划生成\n采购订单号\n输入采购订单号或供应商\n入库单\n入库模式\n正式入库\n入库日期\n仓库\n公司仓库\n库位\n经办人\n生成入库单\n提交和审批\n提交审批\n审批人\n请选择系统员工\n审批日期\n审批入库",
+      "fields": [
+        {
+          "label": "采购订单号",
+          "value": "输入采购订单号或供应商",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "入库单",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "入库模式\n正式入库",
+          "value": "正式入库",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "入库日期",
+          "value": "2026-12-18",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "仓库",
+          "value": "公司仓库",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "库位",
+          "value": "",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "经办人",
+          "value": "",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "审批人",
+          "value": "请选择系统员工",
+          "invalid": null,
+          "required": false,
+          "disabled": true
+        },
+        {
+          "label": "审批日期",
+          "value": "2026-12-18",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        }
+      ],
+      "files": 0
+    },
+    "reopenedShot": "screenshots/extra-warehouse-inbound-orders-reopened-390.png",
+    "stale": false,
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/warehouse/inbound-plans",
+    "id": "D07",
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-C7Yo8kCm.js",
+    "time": "2026-12-18T08:40:23.288Z",
+    "initial": {
+      "txt": "入库计划生成和排库位\n计划生成和排库位\n从采购合同生成\n采购合同\n输入合同号或供应商搜索\n入库类型\n采购入库\n计划入库日\n生成入库计划\n库位预安排\n计划入库日\n仓库\n按仓库名称选择\n库位\n按库位名称选择\n\n先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。\n\n经办人\n保存库位安排",
+      "fields": [
+        {
+          "label": "采购合同",
+          "value": "输入合同号或供应商搜索",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "入库类型\n采购入库",
+          "value": "采购入库",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "计划入库日",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "计划入库日",
+          "value": "2026-12-25",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "仓库",
+          "value": "按仓库名称选择",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "库位",
+          "value": "按库位名称选择",
+          "invalid": null,
+          "required": false,
+          "disabled": true
+        },
+        {
+          "label": "经办人",
+          "value": "",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        }
+      ],
+      "files": 0
+    },
+    "initialShot": "screenshots/extra-warehouse-inbound-plans-initial-1440.png",
+    "draft": {
+      "txt": "入库计划生成和排库位\n计划生成和排库位\n从采购合同生成\n采购合同\n输入合同号或供应商搜索\n入库类型\n采购入库\n计划入库日\n生成入库计划\n库位预安排\n计划入库日\n仓库\n按仓库名称选择\n库位\n按库位名称选择\n\n先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。\n\n经办人\n保存库位安排",
+      "fields": [
+        {
+          "label": "采购合同",
+          "value": "输入合同号或供应商搜索",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "入库类型\n采购入库",
+          "value": "采购入库",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "计划入库日",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "计划入库日",
+          "value": "2026-12-25",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "仓库",
+          "value": "按仓库名称选择",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "库位",
+          "value": "按库位名称选择",
+          "invalid": null,
+          "required": false,
+          "disabled": true
+        },
+        {
+          "label": "经办人",
+          "value": "UIQA531 临时经办人",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        }
+      ],
+      "files": 0
+    },
+    "draftShot": "screenshots/extra-warehouse-inbound-plans-draft-1440.png",
+    "reopened": {
+      "txt": "入库计划生成和排库位\n计划生成和排库位\n从采购合同生成\n采购合同\n输入合同号或供应商搜索\n入库类型\n采购入库\n计划入库日\n生成入库计划\n库位预安排\n计划入库日\n仓库\n按仓库名称选择\n库位\n按库位名称选择\n\n先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。\n\n经办人\n保存库位安排",
+      "fields": [
+        {
+          "label": "采购合同",
+          "value": "输入合同号或供应商搜索",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "入库类型\n采购入库",
+          "value": "采购入库",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "计划入库日",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "计划入库日",
+          "value": "2026-12-25",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "仓库",
+          "value": "按仓库名称选择",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "库位",
+          "value": "按库位名称选择",
+          "invalid": null,
+          "required": false,
+          "disabled": true
+        },
+        {
+          "label": "经办人",
+          "value": "",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        }
+      ],
+      "files": 0
+    },
+    "reopenedShot": "screenshots/extra-warehouse-inbound-plans-reopened-1440.png",
+    "stale": false,
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/warehouse/inbound-plans",
+    "id": "D07",
+    "view": [
+      1280,
+      720
+    ],
+    "build": "index-C7Yo8kCm.js",
+    "time": "2026-12-18T08:40:30.093Z",
+    "initial": {
+      "txt": "入库计划生成和排库位\n计划生成和排库位\n从采购合同生成\n采购合同\n输入合同号或供应商搜索\n入库类型\n采购入库\n计划入库日\n生成入库计划\n库位预安排\n计划入库日\n仓库\n按仓库名称选择\n库位\n按库位名称选择\n\n先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。\n\n经办人\n保存库位安排",
+      "fields": [
+        {
+          "label": "采购合同",
+          "value": "输入合同号或供应商搜索",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "入库类型\n采购入库",
+          "value": "采购入库",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "计划入库日",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "计划入库日",
+          "value": "2026-12-25",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "仓库",
+          "value": "按仓库名称选择",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "库位",
+          "value": "按库位名称选择",
+          "invalid": null,
+          "required": false,
+          "disabled": true
+        },
+        {
+          "label": "经办人",
+          "value": "",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        }
+      ],
+      "files": 0
+    },
+    "initialShot": "screenshots/extra-warehouse-inbound-plans-initial-1280.png",
+    "draft": {
+      "txt": "入库计划生成和排库位\n计划生成和排库位\n从采购合同生成\n采购合同\n输入合同号或供应商搜索\n入库类型\n采购入库\n计划入库日\n生成入库计划\n库位预安排\n计划入库日\n仓库\n按仓库名称选择\n库位\n按库位名称选择\n\n先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。\n\n经办人\n保存库位安排",
+      "fields": [
+        {
+          "label": "采购合同",
+          "value": "输入合同号或供应商搜索",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "入库类型\n采购入库",
+          "value": "采购入库",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "计划入库日",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "计划入库日",
+          "value": "2026-12-25",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "仓库",
+          "value": "按仓库名称选择",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "库位",
+          "value": "按库位名称选择",
+          "invalid": null,
+          "required": false,
+          "disabled": true
+        },
+        {
+          "label": "经办人",
+          "value": "UIQA531 临时经办人",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        }
+      ],
+      "files": 0
+    },
+    "draftShot": "screenshots/extra-warehouse-inbound-plans-draft-1280.png",
+    "reopened": {
+      "txt": "入库计划生成和排库位\n计划生成和排库位\n从采购合同生成\n采购合同\n输入合同号或供应商搜索\n入库类型\n采购入库\n计划入库日\n生成入库计划\n库位预安排\n计划入库日\n仓库\n按仓库名称选择\n库位\n按库位名称选择\n\n先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。\n\n经办人\n保存库位安排",
+      "fields": [
+        {
+          "label": "采购合同",
+          "value": "输入合同号或供应商搜索",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "入库类型\n采购入库",
+          "value": "采购入库",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "计划入库日",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "计划入库日",
+          "value": "2026-12-25",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "仓库",
+          "value": "按仓库名称选择",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "库位",
+          "value": "按库位名称选择",
+          "invalid": null,
+          "required": false,
+          "disabled": true
+        },
+        {
+          "label": "经办人",
+          "value": "",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        }
+      ],
+      "files": 0
+    },
+    "reopenedShot": "screenshots/extra-warehouse-inbound-plans-reopened-1280.png",
+    "stale": false,
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/warehouse/inbound-plans",
+    "id": "D07",
+    "view": [
+      390,
+      844
+    ],
+    "build": "index-C7Yo8kCm.js",
+    "time": "2026-12-18T08:40:36.664Z",
+    "initial": {
+      "txt": "入库计划生成和排库位\n计划生成和排库位\n从采购合同生成\n采购合同\n输入合同号或供应商搜索\n入库类型\n采购入库\n计划入库日\n生成入库计划\n库位预安排\n计划入库日\n仓库\n按仓库名称选择\n库位\n按库位名称选择\n\n先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。\n\n经办人\n保存库位安排",
+      "fields": [
+        {
+          "label": "采购合同",
+          "value": "输入合同号或供应商搜索",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "入库类型\n采购入库",
+          "value": "采购入库",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "计划入库日",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "计划入库日",
+          "value": "2026-12-25",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "仓库",
+          "value": "按仓库名称选择",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "库位",
+          "value": "按库位名称选择",
+          "invalid": null,
+          "required": false,
+          "disabled": true
+        },
+        {
+          "label": "经办人",
+          "value": "",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        }
+      ],
+      "files": 0
+    },
+    "initialShot": "screenshots/extra-warehouse-inbound-plans-initial-390.png",
+    "draft": {
+      "txt": "入库计划生成和排库位\n计划生成和排库位\n从采购合同生成\n采购合同\n输入合同号或供应商搜索\n入库类型\n采购入库\n计划入库日\n生成入库计划\n库位预安排\n计划入库日\n仓库\n按仓库名称选择\n库位\n按库位名称选择\n\n先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。\n\n经办人\n保存库位安排",
+      "fields": [
+        {
+          "label": "采购合同",
+          "value": "输入合同号或供应商搜索",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "入库类型\n采购入库",
+          "value": "采购入库",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "计划入库日",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "计划入库日",
+          "value": "2026-12-25",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "仓库",
+          "value": "按仓库名称选择",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "库位",
+          "value": "按库位名称选择",
+          "invalid": null,
+          "required": false,
+          "disabled": true
+        },
+        {
+          "label": "经办人",
+          "value": "UIQA531 临时经办人",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        }
+      ],
+      "files": 0
+    },
+    "draftShot": "screenshots/extra-warehouse-inbound-plans-draft-390.png",
+    "reopened": {
+      "txt": "入库计划生成和排库位\n计划生成和排库位\n从采购合同生成\n采购合同\n输入合同号或供应商搜索\n入库类型\n采购入库\n计划入库日\n生成入库计划\n库位预安排\n计划入库日\n仓库\n按仓库名称选择\n库位\n按库位名称选择\n\n先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。\n\n经办人\n保存库位安排",
+      "fields": [
+        {
+          "label": "采购合同",
+          "value": "输入合同号或供应商搜索",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "入库类型\n采购入库",
+          "value": "采购入库",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "计划入库日",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "计划入库日",
+          "value": "2026-12-25",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "仓库",
+          "value": "按仓库名称选择",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "库位",
+          "value": "按库位名称选择",
+          "invalid": null,
+          "required": false,
+          "disabled": true
+        },
+        {
+          "label": "经办人",
+          "value": "",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        }
+      ],
+      "files": 0
+    },
+    "reopenedShot": "screenshots/extra-warehouse-inbound-plans-reopened-390.png",
+    "stale": false,
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/warehouse/outbound-plans",
+    "id": "D07",
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-C7Yo8kCm.js",
+    "time": "2026-12-18T08:40:43.750Z",
+    "initial": {
+      "txt": "出库计划生成和排库位\n计划生成和排库位\n从发货计划生成\n发货计划\n选择已审批发货计划\n出库类型\n成品出库\n计划出库日\n生成出库计划\n库位预安排\n计划出库日\n仓库\n按仓库名称选择\n库位\n按库位名称选择\n\n先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。\n\n经办人\n保存库位安排",
+      "fields": [
+        {
+          "label": "发货计划\n选择已审批发货计划",
+          "value": "选择已审批发货计划",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "出库类型\n成品出库",
+          "value": "成品出库",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "计划出库日",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "计划出库日",
+          "value": "2026-12-25",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "仓库",
+          "value": "按仓库名称选择",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "库位",
+          "value": "按库位名称选择",
+          "invalid": null,
+          "required": false,
+          "disabled": true
+        },
+        {
+          "label": "经办人",
+          "value": "",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        }
+      ],
+      "files": 0
+    },
+    "initialShot": "screenshots/extra-warehouse-outbound-plans-initial-1440.png",
+    "draft": {
+      "txt": "出库计划生成和排库位\n计划生成和排库位\n从发货计划生成\n发货计划\n选择已审批发货计划\n出库类型\n成品出库\n计划出库日\n生成出库计划\n库位预安排\n计划出库日\n仓库\n按仓库名称选择\n库位\n按库位名称选择\n\n先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。\n\n经办人\n保存库位安排",
+      "fields": [
+        {
+          "label": "发货计划\n选择已审批发货计划",
+          "value": "选择已审批发货计划",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "出库类型\n成品出库",
+          "value": "成品出库",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "计划出库日",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "计划出库日",
+          "value": "2026-12-25",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "仓库",
+          "value": "按仓库名称选择",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "库位",
+          "value": "按库位名称选择",
+          "invalid": null,
+          "required": false,
+          "disabled": true
+        },
+        {
+          "label": "经办人",
+          "value": "UIQA531 临时经办人",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        }
+      ],
+      "files": 0
+    },
+    "draftShot": "screenshots/extra-warehouse-outbound-plans-draft-1440.png",
+    "reopened": {
+      "txt": "出库计划生成和排库位\n计划生成和排库位\n从发货计划生成\n发货计划\n选择已审批发货计划\n出库类型\n成品出库\n计划出库日\n生成出库计划\n库位预安排\n计划出库日\n仓库\n按仓库名称选择\n库位\n按库位名称选择\n\n先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。\n\n经办人\n保存库位安排",
+      "fields": [
+        {
+          "label": "发货计划\n选择已审批发货计划",
+          "value": "选择已审批发货计划",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "出库类型\n成品出库",
+          "value": "成品出库",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "计划出库日",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "计划出库日",
+          "value": "2026-12-25",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "仓库",
+          "value": "按仓库名称选择",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "库位",
+          "value": "按库位名称选择",
+          "invalid": null,
+          "required": false,
+          "disabled": true
+        },
+        {
+          "label": "经办人",
+          "value": "",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        }
+      ],
+      "files": 0
+    },
+    "reopenedShot": "screenshots/extra-warehouse-outbound-plans-reopened-1440.png",
+    "stale": false,
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/warehouse/outbound-plans",
+    "id": "D07",
+    "view": [
+      1280,
+      720
+    ],
+    "build": "index-C7Yo8kCm.js",
+    "time": "2026-12-18T08:40:50.728Z",
+    "initial": {
+      "txt": "出库计划生成和排库位\n计划生成和排库位\n从发货计划生成\n发货计划\n选择已审批发货计划\n出库类型\n成品出库\n计划出库日\n生成出库计划\n库位预安排\n计划出库日\n仓库\n按仓库名称选择\n库位\n按库位名称选择\n\n先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。\n\n经办人\n保存库位安排",
+      "fields": [
+        {
+          "label": "发货计划\n选择已审批发货计划",
+          "value": "选择已审批发货计划",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "出库类型\n成品出库",
+          "value": "成品出库",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "计划出库日",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "计划出库日",
+          "value": "2026-12-25",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "仓库",
+          "value": "按仓库名称选择",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "库位",
+          "value": "按库位名称选择",
+          "invalid": null,
+          "required": false,
+          "disabled": true
+        },
+        {
+          "label": "经办人",
+          "value": "",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        }
+      ],
+      "files": 0
+    },
+    "initialShot": "screenshots/extra-warehouse-outbound-plans-initial-1280.png",
+    "draft": {
+      "txt": "出库计划生成和排库位\n计划生成和排库位\n从发货计划生成\n发货计划\n选择已审批发货计划\n出库类型\n成品出库\n计划出库日\n生成出库计划\n库位预安排\n计划出库日\n仓库\n按仓库名称选择\n库位\n按库位名称选择\n\n先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。\n\n经办人\n保存库位安排",
+      "fields": [
+        {
+          "label": "发货计划\n选择已审批发货计划",
+          "value": "选择已审批发货计划",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "出库类型\n成品出库",
+          "value": "成品出库",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "计划出库日",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "计划出库日",
+          "value": "2026-12-25",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "仓库",
+          "value": "按仓库名称选择",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "库位",
+          "value": "按库位名称选择",
+          "invalid": null,
+          "required": false,
+          "disabled": true
+        },
+        {
+          "label": "经办人",
+          "value": "UIQA531 临时经办人",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        }
+      ],
+      "files": 0
+    },
+    "draftShot": "screenshots/extra-warehouse-outbound-plans-draft-1280.png",
+    "reopened": {
+      "txt": "出库计划生成和排库位\n计划生成和排库位\n从发货计划生成\n发货计划\n选择已审批发货计划\n出库类型\n成品出库\n计划出库日\n生成出库计划\n库位预安排\n计划出库日\n仓库\n按仓库名称选择\n库位\n按库位名称选择\n\n先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。\n\n经办人\n保存库位安排",
+      "fields": [
+        {
+          "label": "发货计划\n选择已审批发货计划",
+          "value": "选择已审批发货计划",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "出库类型\n成品出库",
+          "value": "成品出库",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "计划出库日",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "计划出库日",
+          "value": "2026-12-25",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "仓库",
+          "value": "按仓库名称选择",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "库位",
+          "value": "按库位名称选择",
+          "invalid": null,
+          "required": false,
+          "disabled": true
+        },
+        {
+          "label": "经办人",
+          "value": "",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        }
+      ],
+      "files": 0
+    },
+    "reopenedShot": "screenshots/extra-warehouse-outbound-plans-reopened-1280.png",
+    "stale": false,
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/warehouse/outbound-plans",
+    "id": "D07",
+    "view": [
+      390,
+      844
+    ],
+    "build": "index-C7Yo8kCm.js",
+    "time": "2026-12-18T08:40:57.692Z",
+    "initial": {
+      "txt": "出库计划生成和排库位\n计划生成和排库位\n从发货计划生成\n发货计划\n选择已审批发货计划\n出库类型\n成品出库\n计划出库日\n生成出库计划\n库位预安排\n计划出库日\n仓库\n按仓库名称选择\n库位\n按库位名称选择\n\n先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。\n\n经办人\n保存库位安排",
+      "fields": [
+        {
+          "label": "发货计划\n选择已审批发货计划",
+          "value": "选择已审批发货计划",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "出库类型\n成品出库",
+          "value": "成品出库",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "计划出库日",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "计划出库日",
+          "value": "2026-12-25",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "仓库",
+          "value": "按仓库名称选择",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "库位",
+          "value": "按库位名称选择",
+          "invalid": null,
+          "required": false,
+          "disabled": true
+        },
+        {
+          "label": "经办人",
+          "value": "",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        }
+      ],
+      "files": 0
+    },
+    "initialShot": "screenshots/extra-warehouse-outbound-plans-initial-390.png",
+    "draft": {
+      "txt": "出库计划生成和排库位\n计划生成和排库位\n从发货计划生成\n发货计划\n选择已审批发货计划\n出库类型\n成品出库\n计划出库日\n生成出库计划\n库位预安排\n计划出库日\n仓库\n按仓库名称选择\n库位\n按库位名称选择\n\n先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。\n\n经办人\n保存库位安排",
+      "fields": [
+        {
+          "label": "发货计划\n选择已审批发货计划",
+          "value": "选择已审批发货计划",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "出库类型\n成品出库",
+          "value": "成品出库",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "计划出库日",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "计划出库日",
+          "value": "2026-12-25",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "仓库",
+          "value": "按仓库名称选择",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "库位",
+          "value": "按库位名称选择",
+          "invalid": null,
+          "required": false,
+          "disabled": true
+        },
+        {
+          "label": "经办人",
+          "value": "UIQA531 临时经办人",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        }
+      ],
+      "files": 0
+    },
+    "draftShot": "screenshots/extra-warehouse-outbound-plans-draft-390.png",
+    "reopened": {
+      "txt": "出库计划生成和排库位\n计划生成和排库位\n从发货计划生成\n发货计划\n选择已审批发货计划\n出库类型\n成品出库\n计划出库日\n生成出库计划\n库位预安排\n计划出库日\n仓库\n按仓库名称选择\n库位\n按库位名称选择\n\n先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。\n\n经办人\n保存库位安排",
+      "fields": [
+        {
+          "label": "发货计划\n选择已审批发货计划",
+          "value": "选择已审批发货计划",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "出库类型\n成品出库",
+          "value": "成品出库",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "计划出库日",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "计划出库日",
+          "value": "2026-12-25",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "仓库",
+          "value": "按仓库名称选择",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "库位",
+          "value": "按库位名称选择",
+          "invalid": null,
+          "required": false,
+          "disabled": true
+        },
+        {
+          "label": "经办人",
+          "value": "",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        }
+      ],
+      "files": 0
+    },
+    "reopenedShot": "screenshots/extra-warehouse-outbound-plans-reopened-390.png",
+    "stale": false,
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/warehouse/outbound-orders",
+    "id": "D07",
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-C7Yo8kCm.js",
+    "time": "2026-12-18T08:41:04.565Z",
+    "initial": {
+      "txt": "出库单生成和审批\n出库登记\n从出库计划生成\n出库计划\n选择出库计划\n暂无可生成出库单的计划，请先在出库计划中安排有效计划。\n出库单号\n出库模式\n正式出库\n出库日期\n仓库\n输入关键词搜索\n库位\n输入关键词搜索\n\n先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。\n\n经办人\n异常原因\n生成出库单\n提交和审批\n提交审批\n审批人\n审批日期\n授权负库存出库\n审批出库",
+      "fields": [
+        {
+          "label": "出库计划\n选择出库计划",
+          "value": "选择出库计划",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "出库单号",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "出库模式\n正式出库",
+          "value": "正式出库",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "出库日期",
+          "value": "2026-12-18",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "仓库",
+          "value": "输入关键词搜索",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "库位",
+          "value": "输入关键词搜索",
+          "invalid": null,
+          "required": false,
+          "disabled": true
+        },
+        {
+          "label": "经办人",
+          "value": "",
+          "invalid": "false",
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "异常原因",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "审批人",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": true
+        },
+        {
+          "label": "审批日期",
+          "value": "2026-12-18",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "授权负库存出库",
+          "value": "on",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        }
+      ],
+      "files": 0
+    },
+    "initialShot": "screenshots/extra-warehouse-outbound-orders-initial-1440.png",
+    "draft": {
+      "txt": "出库单生成和审批\n出库登记\n从出库计划生成\n出库计划\n选择出库计划\n暂无可生成出库单的计划，请先在出库计划中安排有效计划。\n出库单号\n出库模式\n正式出库\n出库日期\n仓库\n输入关键词搜索\n库位\n输入关键词搜索\n\n先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。\n\n经办人\n异常原因\n生成出库单\n提交和审批\n提交审批\n审批人\n审批日期\n授权负库存出库\n审批出库",
+      "fields": [
+        {
+          "label": "出库计划\n选择出库计划",
+          "value": "选择出库计划",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "出库单号",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "出库模式\n正式出库",
+          "value": "正式出库",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "出库日期",
+          "value": "2026-12-18",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "仓库",
+          "value": "输入关键词搜索",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "库位",
+          "value": "输入关键词搜索",
+          "invalid": null,
+          "required": false,
+          "disabled": true
+        },
+        {
+          "label": "经办人",
+          "value": "UIQA531 临时经办人",
+          "invalid": "false",
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "异常原因",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "审批人",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": true
+        },
+        {
+          "label": "审批日期",
+          "value": "2026-12-18",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "授权负库存出库",
+          "value": "on",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        }
+      ],
+      "files": 0
+    },
+    "draftShot": "screenshots/extra-warehouse-outbound-orders-draft-1440.png",
+    "reopened": {
+      "txt": "出库单生成和审批\n出库登记\n从出库计划生成\n出库计划\n选择出库计划\n暂无可生成出库单的计划，请先在出库计划中安排有效计划。\n出库单号\n出库模式\n正式出库\n出库日期\n仓库\n输入关键词搜索\n库位\n输入关键词搜索\n\n先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。\n\n经办人\n异常原因\n生成出库单\n提交和审批\n提交审批\n审批人\n审批日期\n授权负库存出库\n审批出库",
+      "fields": [
+        {
+          "label": "出库计划\n选择出库计划",
+          "value": "选择出库计划",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "出库单号",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "出库模式\n正式出库",
+          "value": "正式出库",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "出库日期",
+          "value": "2026-12-18",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "仓库",
+          "value": "输入关键词搜索",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "库位",
+          "value": "输入关键词搜索",
+          "invalid": null,
+          "required": false,
+          "disabled": true
+        },
+        {
+          "label": "经办人",
+          "value": "",
+          "invalid": "false",
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "异常原因",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "审批人",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": true
+        },
+        {
+          "label": "审批日期",
+          "value": "2026-12-18",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "授权负库存出库",
+          "value": "on",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        }
+      ],
+      "files": 0
+    },
+    "reopenedShot": "screenshots/extra-warehouse-outbound-orders-reopened-1440.png",
+    "stale": false,
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/warehouse/outbound-orders",
+    "id": "D07",
+    "view": [
+      1280,
+      720
+    ],
+    "build": "index-C7Yo8kCm.js",
+    "time": "2026-12-18T08:41:11.246Z",
+    "initial": {
+      "txt": "出库单生成和审批\n出库登记\n从出库计划生成\n出库计划\n选择出库计划\n暂无可生成出库单的计划，请先在出库计划中安排有效计划。\n出库单号\n出库模式\n正式出库\n出库日期\n仓库\n输入关键词搜索\n库位\n输入关键词搜索\n\n先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。\n\n经办人\n异常原因\n生成出库单\n提交和审批\n提交审批\n审批人\n审批日期\n授权负库存出库\n审批出库",
+      "fields": [
+        {
+          "label": "出库计划\n选择出库计划",
+          "value": "选择出库计划",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "出库单号",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "出库模式\n正式出库",
+          "value": "正式出库",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "出库日期",
+          "value": "2026-12-18",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "仓库",
+          "value": "输入关键词搜索",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "库位",
+          "value": "输入关键词搜索",
+          "invalid": null,
+          "required": false,
+          "disabled": true
+        },
+        {
+          "label": "经办人",
+          "value": "",
+          "invalid": "false",
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "异常原因",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "审批人",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": true
+        },
+        {
+          "label": "审批日期",
+          "value": "2026-12-18",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "授权负库存出库",
+          "value": "on",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        }
+      ],
+      "files": 0
+    },
+    "initialShot": "screenshots/extra-warehouse-outbound-orders-initial-1280.png",
+    "draft": {
+      "txt": "出库单生成和审批\n出库登记\n从出库计划生成\n出库计划\n选择出库计划\n暂无可生成出库单的计划，请先在出库计划中安排有效计划。\n出库单号\n出库模式\n正式出库\n出库日期\n仓库\n输入关键词搜索\n库位\n输入关键词搜索\n\n先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。\n\n经办人\n异常原因\n生成出库单\n提交和审批\n提交审批\n审批人\n审批日期\n授权负库存出库\n审批出库",
+      "fields": [
+        {
+          "label": "出库计划\n选择出库计划",
+          "value": "选择出库计划",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "出库单号",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "出库模式\n正式出库",
+          "value": "正式出库",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "出库日期",
+          "value": "2026-12-18",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "仓库",
+          "value": "输入关键词搜索",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "库位",
+          "value": "输入关键词搜索",
+          "invalid": null,
+          "required": false,
+          "disabled": true
+        },
+        {
+          "label": "经办人",
+          "value": "UIQA531 临时经办人",
+          "invalid": "false",
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "异常原因",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "审批人",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": true
+        },
+        {
+          "label": "审批日期",
+          "value": "2026-12-18",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "授权负库存出库",
+          "value": "on",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        }
+      ],
+      "files": 0
+    },
+    "draftShot": "screenshots/extra-warehouse-outbound-orders-draft-1280.png",
+    "reopened": {
+      "txt": "出库单生成和审批\n出库登记\n从出库计划生成\n出库计划\n选择出库计划\n暂无可生成出库单的计划，请先在出库计划中安排有效计划。\n出库单号\n出库模式\n正式出库\n出库日期\n仓库\n输入关键词搜索\n库位\n输入关键词搜索\n\n先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。\n\n经办人\n异常原因\n生成出库单\n提交和审批\n提交审批\n审批人\n审批日期\n授权负库存出库\n审批出库",
+      "fields": [
+        {
+          "label": "出库计划\n选择出库计划",
+          "value": "选择出库计划",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "出库单号",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "出库模式\n正式出库",
+          "value": "正式出库",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "出库日期",
+          "value": "2026-12-18",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "仓库",
+          "value": "输入关键词搜索",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "库位",
+          "value": "输入关键词搜索",
+          "invalid": null,
+          "required": false,
+          "disabled": true
+        },
+        {
+          "label": "经办人",
+          "value": "",
+          "invalid": "false",
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "异常原因",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "审批人",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": true
+        },
+        {
+          "label": "审批日期",
+          "value": "2026-12-18",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "授权负库存出库",
+          "value": "on",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        }
+      ],
+      "files": 0
+    },
+    "reopenedShot": "screenshots/extra-warehouse-outbound-orders-reopened-1280.png",
+    "stale": false,
+    "result": "已采证",
+    "done": true
+  },
+  {
+    "route": "/warehouse/outbound-orders",
+    "id": "D07",
+    "view": [
+      390,
+      844
+    ],
+    "build": "index-C7Yo8kCm.js",
+    "time": "2026-12-18T08:41:18.028Z",
+    "initial": {
+      "txt": "出库单生成和审批\n出库登记\n从出库计划生成\n出库计划\n选择出库计划\n暂无可生成出库单的计划，请先在出库计划中安排有效计划。\n出库单号\n出库模式\n正式出库\n出库日期\n仓库\n输入关键词搜索\n库位\n输入关键词搜索\n\n先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。\n\n经办人\n异常原因\n生成出库单\n提交和审批\n提交审批\n审批人\n审批日期\n授权负库存出库\n审批出库",
+      "fields": [
+        {
+          "label": "出库计划\n选择出库计划",
+          "value": "选择出库计划",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "出库单号",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "出库模式\n正式出库",
+          "value": "正式出库",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "出库日期",
+          "value": "2026-12-18",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "仓库",
+          "value": "输入关键词搜索",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "库位",
+          "value": "输入关键词搜索",
+          "invalid": null,
+          "required": false,
+          "disabled": true
+        },
+        {
+          "label": "经办人",
+          "value": "",
+          "invalid": "false",
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "异常原因",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "审批人",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": true
+        },
+        {
+          "label": "审批日期",
+          "value": "2026-12-18",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "授权负库存出库",
+          "value": "on",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        }
+      ],
+      "files": 0
+    },
+    "initialShot": "screenshots/extra-warehouse-outbound-orders-initial-390.png",
+    "draft": {
+      "txt": "出库单生成和审批\n出库登记\n从出库计划生成\n出库计划\n选择出库计划\n暂无可生成出库单的计划，请先在出库计划中安排有效计划。\n出库单号\n出库模式\n正式出库\n出库日期\n仓库\n输入关键词搜索\n库位\n输入关键词搜索\n\n先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。\n\n经办人\n异常原因\n生成出库单\n提交和审批\n提交审批\n审批人\n审批日期\n授权负库存出库\n审批出库",
+      "fields": [
+        {
+          "label": "出库计划\n选择出库计划",
+          "value": "选择出库计划",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "出库单号",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "出库模式\n正式出库",
+          "value": "正式出库",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "出库日期",
+          "value": "2026-12-18",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "仓库",
+          "value": "输入关键词搜索",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "库位",
+          "value": "输入关键词搜索",
+          "invalid": null,
+          "required": false,
+          "disabled": true
+        },
+        {
+          "label": "经办人",
+          "value": "UIQA531 临时经办人",
+          "invalid": "false",
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "异常原因",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "审批人",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": true
+        },
+        {
+          "label": "审批日期",
+          "value": "2026-12-18",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "授权负库存出库",
+          "value": "on",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        }
+      ],
+      "files": 0
+    },
+    "draftShot": "screenshots/extra-warehouse-outbound-orders-draft-390.png",
+    "reopened": {
+      "txt": "出库单生成和审批\n出库登记\n从出库计划生成\n出库计划\n选择出库计划\n暂无可生成出库单的计划，请先在出库计划中安排有效计划。\n出库单号\n出库模式\n正式出库\n出库日期\n仓库\n输入关键词搜索\n库位\n输入关键词搜索\n\n先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。\n\n经办人\n异常原因\n生成出库单\n提交和审批\n提交审批\n审批人\n审批日期\n授权负库存出库\n审批出库",
+      "fields": [
+        {
+          "label": "出库计划\n选择出库计划",
+          "value": "选择出库计划",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "出库单号",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "出库模式\n正式出库",
+          "value": "正式出库",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "出库日期",
+          "value": "2026-12-18",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "仓库",
+          "value": "输入关键词搜索",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "库位",
+          "value": "输入关键词搜索",
+          "invalid": null,
+          "required": false,
+          "disabled": true
+        },
+        {
+          "label": "经办人",
+          "value": "",
+          "invalid": "false",
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "异常原因",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        },
+        {
+          "label": "审批人",
+          "value": "",
+          "invalid": null,
+          "required": false,
+          "disabled": true
+        },
+        {
+          "label": "审批日期",
+          "value": "2026-12-18",
+          "invalid": null,
+          "required": true,
+          "disabled": false
+        },
+        {
+          "label": "授权负库存出库",
+          "value": "on",
+          "invalid": null,
+          "required": false,
+          "disabled": false
+        }
+      ],
+      "files": 0
+    },
+    "reopenedShot": "screenshots/extra-warehouse-outbound-orders-reopened-390.png",
+    "stale": false,
+    "result": "已采证",
+    "done": true
+  }
+]

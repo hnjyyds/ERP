@@ -1,0 +1,2933 @@
+[
+  {
+    "route": "/finance/port-data",
+    "id": "C06",
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-C7Yo8kCm.js",
+    "time": "2026-12-18T07:53:09.415Z",
+    "turns": [
+      {
+        "index": 0,
+        "before": {
+          "route": "/finance/port-data",
+          "size": [
+            1440,
+            900
+          ],
+          "body": "业务模块\n\n口岸数据\n进出口报关数据查询\n报关单号\n报关回单号\n进出口\n全部\n查询\n自动匹配回单\n报关单号\t回单号\t进出口\t商品\t匹配\t核销单\t报关日期\t金额\n\n报关单号\n\t\n回单号\n\t\n进出口\n\t\n商品\n\t\n匹配\n\t\n核销单\n\t\n报关日期\n\t\n金额\n\nUIQA530-CD-01\tUIQA530-CR-01\t出口\tUIQA530 验收围巾 01\t未匹配\t-\t-\tCNY 102.50\nUIQA530-CD-02\tUIQA530-CR-02\t出口\tUIQA530 验收围巾 02\t未匹配\t-\t-\tCNY 112.86\nUIQA530-CD-03\tUIQA530-CR-03\t出口\tUIQA530 验收围巾 03\t未匹配\t-\t-\tCNY 123.24\nUIQA530-CD-04\tUIQA530-CR-04\t出口\tUIQA530 验收围巾 04\t未匹配\t-\t-\tCNY 133.64\nUIQA530-CD-05\tUIQA530-CR-05\t出口\tUIQA530 验收围巾 05\t未匹配\t-\t-\tCNY 144.06\nUIQA530-CD-06\tUIQA530-CR-06\t出口\tUIQA530 验收围巾 06\t未匹配\t-\t-\tCNY 154.50\nUIQA530-CD-07\tUIQA530-CR-07\t出口\tUIQA530 验收围巾 07\t未匹配\t-\t-\tCNY 164.96\nUIQA530-CD-08\tUIQA530-CR-08\t出口\tUIQA530 验收围巾 08\t未匹配\t-\t-\tCNY 175.44\nUIQA530-CD-09\tUIQA530-CR-09\t出口\tUIQA530 验收围巾 09\t未匹配\t-\t-\tCNY 185.94\nUIQA530-CD-10\tUIQA530-CR-10\t出口\tUIQA530 验收围巾 10\t未匹配\t-\t-\tCNY 196.46\nUIQA530-CD-11\tUIQA530-CR-11\t出口\tUIQA530 验收围巾 11\t未匹配\t-\t-\tCNY 207.00\nUIQA530-CD-12\tUIQA530-CR-12\t出口\tUIQA530 验收围巾 12\t未匹配\t-\t-\tCNY 217.56\nUIQA530-CD-13\tUIQA530-CR-13\t出口\tUIQA530 验收围巾 13\t未匹配\t-\t-\tCNY 228.14\nUIQA530-CD-14\tUIQA530-CR-14\t出口\tUIQA530 验收围巾 14\t未匹配\t-\t-\tCNY 238.74\nUIQA530-CD-15\tUIQA530-CR-15\t出口\tUIQA530 验收围巾 15\t未匹配\t-\t-\tCNY 249.36\nUIQA530-CD-16\tUIQA530-CR-16\t出口\tUIQA530 验收围巾 16\t未匹配\t-\t-\tCNY 260.00\nUIQA530-CD-17\tUIQA530-CR-17\t出口\tUIQA530 验收围巾 17\t未匹配\t-\t-\tCNY 270.66\nUIQA530-CD-18\tUIQA530-CR-18\t出口\tUIQA530 验收围巾 18\t未匹配\t-\t-\tCNY 281.34\nUIQA530-CD-19\tUIQA530-CR-19\t出口\tUIQA530 验收围巾 19\t未匹配\t-\t-\tCNY 292.04\nUIQA530-CD-20\tUIQA530-CR-20\t出口\tUIQA530 验收围巾 20\t未匹配\t-\t-\tCNY 302.76\nUIQA530-CD-21\tUIQA530-CR-21\t出口\tUIQA530 验收围巾 21\t未匹配\t-\t-\tCNY 313.50\n共 21 条\n1\n50 条/页\n报关数据 21 条\n导入批次记录\n批次号\t来源\t导入日期\t记录数\t状态\n\n批次号\n\t\n来源\n\t\n导入日期\n\t\n记录数\n\t\n状态\n\nUIQA530-PORT-01\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-02\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-03\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-04\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-05\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-06\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-07\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-08\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-09\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-10\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-11\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-12\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-13\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-14\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-15\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-16\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-17\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-18\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-19\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-20\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-21\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\n共 21 条\n1\n50 条/页\n导入口岸数据\n批次号\n数据来源\n导入日期\n报关数据明细\n报关单号\n报关回单号\n进出口类型\n出口\n商品名称\n报关金额\n币种\n导入数据",
+          "buttons": [
+            [
+              "通知",
+              false
+            ],
+            [
+              "系统设置",
+              false
+            ],
+            [
+              "查询",
+              false
+            ],
+            [
+              "自动匹配回单",
+              false
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              "导入数据",
+              false
+            ]
+          ],
+          "tables": [
+            {
+              "heads": [
+                "报关单号",
+                "回单号",
+                "进出口",
+                "商品",
+                "匹配",
+                "核销单",
+                "报关日期",
+                "金额"
+              ],
+              "rows": [
+                "UIQA530-CD-01 UIQA530-CR-01 出口 UIQA530 验收围巾 01 未匹配 - - CNY 102.50",
+                "UIQA530-CD-02 UIQA530-CR-02 出口 UIQA530 验收围巾 02 未匹配 - - CNY 112.86",
+                "UIQA530-CD-03 UIQA530-CR-03 出口 UIQA530 验收围巾 03 未匹配 - - CNY 123.24",
+                "UIQA530-CD-04 UIQA530-CR-04 出口 UIQA530 验收围巾 04 未匹配 - - CNY 133.64",
+                "UIQA530-CD-05 UIQA530-CR-05 出口 UIQA530 验收围巾 05 未匹配 - - CNY 144.06",
+                "UIQA530-CD-06 UIQA530-CR-06 出口 UIQA530 验收围巾 06 未匹配 - - CNY 154.50",
+                "UIQA530-CD-07 UIQA530-CR-07 出口 UIQA530 验收围巾 07 未匹配 - - CNY 164.96",
+                "UIQA530-CD-08 UIQA530-CR-08 出口 UIQA530 验收围巾 08 未匹配 - - CNY 175.44",
+                "UIQA530-CD-09 UIQA530-CR-09 出口 UIQA530 验收围巾 09 未匹配 - - CNY 185.94",
+                "UIQA530-CD-10 UIQA530-CR-10 出口 UIQA530 验收围巾 10 未匹配 - - CNY 196.46",
+                "UIQA530-CD-11 UIQA530-CR-11 出口 UIQA530 验收围巾 11 未匹配 - - CNY 207.00",
+                "UIQA530-CD-12 UIQA530-CR-12 出口 UIQA530 验收围巾 12 未匹配 - - CNY 217.56",
+                "UIQA530-CD-13 UIQA530-CR-13 出口 UIQA530 验收围巾 13 未匹配 - - CNY 228.14",
+                "UIQA530-CD-14 UIQA530-CR-14 出口 UIQA530 验收围巾 14 未匹配 - - CNY 238.74",
+                "UIQA530-CD-15 UIQA530-CR-15 出口 UIQA530 验收围巾 15 未匹配 - - CNY 249.36",
+                "UIQA530-CD-16 UIQA530-CR-16 出口 UIQA530 验收围巾 16 未匹配 - - CNY 260.00",
+                "UIQA530-CD-17 UIQA530-CR-17 出口 UIQA530 验收围巾 17 未匹配 - - CNY 270.66",
+                "UIQA530-CD-18 UIQA530-CR-18 出口 UIQA530 验收围巾 18 未匹配 - - CNY 281.34",
+                "UIQA530-CD-19 UIQA530-CR-19 出口 UIQA530 验收围巾 19 未匹配 - - CNY 292.04",
+                "UIQA530-CD-20 UIQA530-CR-20 出口 UIQA530 验收围巾 20 未匹配 - - CNY 302.76",
+                "UIQA530-CD-21 UIQA530-CR-21 出口 UIQA530 验收围巾 21 未匹配 - - CNY 313.50"
+              ],
+              "pager": "共 21 条\n1\n50 条/页",
+              "sorting": 0
+            },
+            {
+              "heads": [
+                "批次号",
+                "来源",
+                "导入日期",
+                "记录数",
+                "状态"
+              ],
+              "rows": [
+                "UIQA530-PORT-01 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-02 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-03 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-04 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-05 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-06 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-07 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-08 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-09 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-10 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-11 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-12 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-13 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-14 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-15 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-16 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-17 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-18 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-19 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-20 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-21 UIQA531 模拟口岸 2026-12-18 1 已导入"
+              ],
+              "pager": "共 21 条\n1\n50 条/页",
+              "sorting": 0
+            }
+          ]
+        },
+        "beforeShot": "screenshots/port-0-before-1440.png",
+        "first": {
+          "route": "/finance/port-data",
+          "size": [
+            1440,
+            900
+          ],
+          "body": "业务模块\n\n口岸数据\n进出口报关数据查询\n报关单号\n报关回单号\n进出口\n全部\n查询\n自动匹配回单\n报关单号\t回单号\t进出口\t商品\t匹配\t核销单\t报关日期\t金额\n\n报关单号\n\t\n回单号\n\t\n进出口\n\t\n商品\n\t\n匹配\n\t\n核销单\n\t\n报关日期\n\t\n金额\n\nUIQA530-CD-01\tUIQA530-CR-01\t出口\tUIQA530 验收围巾 01\t未匹配\t-\t-\tCNY 102.50\nUIQA530-CD-02\tUIQA530-CR-02\t出口\tUIQA530 验收围巾 02\t未匹配\t-\t-\tCNY 112.86\nUIQA530-CD-03\tUIQA530-CR-03\t出口\tUIQA530 验收围巾 03\t未匹配\t-\t-\tCNY 123.24\nUIQA530-CD-04\tUIQA530-CR-04\t出口\tUIQA530 验收围巾 04\t未匹配\t-\t-\tCNY 133.64\nUIQA530-CD-05\tUIQA530-CR-05\t出口\tUIQA530 验收围巾 05\t未匹配\t-\t-\tCNY 144.06\nUIQA530-CD-06\tUIQA530-CR-06\t出口\tUIQA530 验收围巾 06\t未匹配\t-\t-\tCNY 154.50\nUIQA530-CD-07\tUIQA530-CR-07\t出口\tUIQA530 验收围巾 07\t未匹配\t-\t-\tCNY 164.96\nUIQA530-CD-08\tUIQA530-CR-08\t出口\tUIQA530 验收围巾 08\t未匹配\t-\t-\tCNY 175.44\nUIQA530-CD-09\tUIQA530-CR-09\t出口\tUIQA530 验收围巾 09\t未匹配\t-\t-\tCNY 185.94\nUIQA530-CD-10\tUIQA530-CR-10\t出口\tUIQA530 验收围巾 10\t未匹配\t-\t-\tCNY 196.46\nUIQA530-CD-11\tUIQA530-CR-11\t出口\tUIQA530 验收围巾 11\t未匹配\t-\t-\tCNY 207.00\nUIQA530-CD-12\tUIQA530-CR-12\t出口\tUIQA530 验收围巾 12\t未匹配\t-\t-\tCNY 217.56\nUIQA530-CD-13\tUIQA530-CR-13\t出口\tUIQA530 验收围巾 13\t未匹配\t-\t-\tCNY 228.14\nUIQA530-CD-14\tUIQA530-CR-14\t出口\tUIQA530 验收围巾 14\t未匹配\t-\t-\tCNY 238.74\nUIQA530-CD-15\tUIQA530-CR-15\t出口\tUIQA530 验收围巾 15\t未匹配\t-\t-\tCNY 249.36\nUIQA530-CD-16\tUIQA530-CR-16\t出口\tUIQA530 验收围巾 16\t未匹配\t-\t-\tCNY 260.00\nUIQA530-CD-17\tUIQA530-CR-17\t出口\tUIQA530 验收围巾 17\t未匹配\t-\t-\tCNY 270.66\nUIQA530-CD-18\tUIQA530-CR-18\t出口\tUIQA530 验收围巾 18\t未匹配\t-\t-\tCNY 281.34\nUIQA530-CD-19\tUIQA530-CR-19\t出口\tUIQA530 验收围巾 19\t未匹配\t-\t-\tCNY 292.04\nUIQA530-CD-20\tUIQA530-CR-20\t出口\tUIQA530 验收围巾 20\t未匹配\t-\t-\tCNY 302.76\n共 21 条\n1\n2\n20 条/页\n20 条/页\n报关数据 21 条\n导入批次记录\n批次号\t来源\t导入日期\t记录数\t状态\n\n批次号\n\t\n来源\n\t\n导入日期\n\t\n记录数\n\t\n状态\n\nUIQA530-PORT-01\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-02\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-03\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-04\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-05\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-06\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-07\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-08\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-09\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-10\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-11\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-12\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-13\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-14\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-15\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-16\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-17\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-18\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-19\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-20\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-21\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\n共 21 条\n1\n50 条/页\n导入口岸数据\n批次号\n数据来源\n导入日期\n报关数据明细\n报关单号\n报关回单号\n进出口类型\n出口\n商品名称\n报关金额\n币种\n导入数据",
+          "buttons": [
+            [
+              "通知",
+              false
+            ],
+            [
+              "系统设置",
+              false
+            ],
+            [
+              "查询",
+              false
+            ],
+            [
+              "自动匹配回单",
+              false
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              null,
+              false
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              "导入数据",
+              false
+            ]
+          ],
+          "tables": [
+            {
+              "heads": [
+                "报关单号",
+                "回单号",
+                "进出口",
+                "商品",
+                "匹配",
+                "核销单",
+                "报关日期",
+                "金额"
+              ],
+              "rows": [
+                "UIQA530-CD-01 UIQA530-CR-01 出口 UIQA530 验收围巾 01 未匹配 - - CNY 102.50",
+                "UIQA530-CD-02 UIQA530-CR-02 出口 UIQA530 验收围巾 02 未匹配 - - CNY 112.86",
+                "UIQA530-CD-03 UIQA530-CR-03 出口 UIQA530 验收围巾 03 未匹配 - - CNY 123.24",
+                "UIQA530-CD-04 UIQA530-CR-04 出口 UIQA530 验收围巾 04 未匹配 - - CNY 133.64",
+                "UIQA530-CD-05 UIQA530-CR-05 出口 UIQA530 验收围巾 05 未匹配 - - CNY 144.06",
+                "UIQA530-CD-06 UIQA530-CR-06 出口 UIQA530 验收围巾 06 未匹配 - - CNY 154.50",
+                "UIQA530-CD-07 UIQA530-CR-07 出口 UIQA530 验收围巾 07 未匹配 - - CNY 164.96",
+                "UIQA530-CD-08 UIQA530-CR-08 出口 UIQA530 验收围巾 08 未匹配 - - CNY 175.44",
+                "UIQA530-CD-09 UIQA530-CR-09 出口 UIQA530 验收围巾 09 未匹配 - - CNY 185.94",
+                "UIQA530-CD-10 UIQA530-CR-10 出口 UIQA530 验收围巾 10 未匹配 - - CNY 196.46",
+                "UIQA530-CD-11 UIQA530-CR-11 出口 UIQA530 验收围巾 11 未匹配 - - CNY 207.00",
+                "UIQA530-CD-12 UIQA530-CR-12 出口 UIQA530 验收围巾 12 未匹配 - - CNY 217.56",
+                "UIQA530-CD-13 UIQA530-CR-13 出口 UIQA530 验收围巾 13 未匹配 - - CNY 228.14",
+                "UIQA530-CD-14 UIQA530-CR-14 出口 UIQA530 验收围巾 14 未匹配 - - CNY 238.74",
+                "UIQA530-CD-15 UIQA530-CR-15 出口 UIQA530 验收围巾 15 未匹配 - - CNY 249.36",
+                "UIQA530-CD-16 UIQA530-CR-16 出口 UIQA530 验收围巾 16 未匹配 - - CNY 260.00",
+                "UIQA530-CD-17 UIQA530-CR-17 出口 UIQA530 验收围巾 17 未匹配 - - CNY 270.66",
+                "UIQA530-CD-18 UIQA530-CR-18 出口 UIQA530 验收围巾 18 未匹配 - - CNY 281.34",
+                "UIQA530-CD-19 UIQA530-CR-19 出口 UIQA530 验收围巾 19 未匹配 - - CNY 292.04",
+                "UIQA530-CD-20 UIQA530-CR-20 出口 UIQA530 验收围巾 20 未匹配 - - CNY 302.76"
+              ],
+              "pager": "共 21 条\n1\n2\n20 条/页\n20 条/页",
+              "sorting": 0
+            },
+            {
+              "heads": [
+                "批次号",
+                "来源",
+                "导入日期",
+                "记录数",
+                "状态"
+              ],
+              "rows": [
+                "UIQA530-PORT-01 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-02 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-03 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-04 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-05 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-06 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-07 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-08 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-09 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-10 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-11 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-12 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-13 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-14 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-15 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-16 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-17 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-18 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-19 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-20 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-21 UIQA531 模拟口岸 2026-12-18 1 已导入"
+              ],
+              "pager": "共 21 条\n1\n50 条/页",
+              "sorting": 0
+            }
+          ]
+        },
+        "firstShot": "screenshots/port-0-first-1440.png",
+        "last": {
+          "route": "/finance/port-data?port_records_page=2",
+          "size": [
+            1440,
+            900
+          ],
+          "body": "业务模块\n\n口岸数据\n进出口报关数据查询\n报关单号\n报关回单号\n进出口\n全部\n查询\n自动匹配回单\n报关单号\t回单号\t进出口\t商品\t匹配\t核销单\t报关日期\t金额\n\n报关单号\n\t\n回单号\n\t\n进出口\n\t\n商品\n\t\n匹配\n\t\n核销单\n\t\n报关日期\n\t\n金额\n\nUIQA530-CD-21\tUIQA530-CR-21\t出口\tUIQA530 验收围巾 21\t未匹配\t-\t-\tCNY 313.50\n共 21 条\n1\n2\n20 条/页\n报关数据 21 条\n导入批次记录\n批次号\t来源\t导入日期\t记录数\t状态\n\n批次号\n\t\n来源\n\t\n导入日期\n\t\n记录数\n\t\n状态\n\nUIQA530-PORT-01\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-02\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-03\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-04\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-05\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-06\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-07\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-08\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-09\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-10\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-11\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-12\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-13\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-14\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-15\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-16\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-17\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-18\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-19\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-20\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-21\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\n共 21 条\n1\n50 条/页\n导入口岸数据\n批次号\n数据来源\n导入日期\n报关数据明细\n报关单号\n报关回单号\n进出口类型\n出口\n商品名称\n报关金额\n币种\n导入数据",
+          "buttons": [
+            [
+              "通知",
+              false
+            ],
+            [
+              "系统设置",
+              false
+            ],
+            [
+              "查询",
+              false
+            ],
+            [
+              "自动匹配回单",
+              false
+            ],
+            [
+              null,
+              false
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              "导入数据",
+              false
+            ]
+          ],
+          "tables": [
+            {
+              "heads": [
+                "报关单号",
+                "回单号",
+                "进出口",
+                "商品",
+                "匹配",
+                "核销单",
+                "报关日期",
+                "金额"
+              ],
+              "rows": [
+                "UIQA530-CD-21 UIQA530-CR-21 出口 UIQA530 验收围巾 21 未匹配 - - CNY 313.50"
+              ],
+              "pager": "共 21 条\n1\n2\n20 条/页",
+              "sorting": 0
+            },
+            {
+              "heads": [
+                "批次号",
+                "来源",
+                "导入日期",
+                "记录数",
+                "状态"
+              ],
+              "rows": [
+                "UIQA530-PORT-01 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-02 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-03 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-04 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-05 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-06 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-07 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-08 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-09 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-10 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-11 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-12 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-13 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-14 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-15 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-16 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-17 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-18 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-19 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-20 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-21 UIQA531 模拟口岸 2026-12-18 1 已导入"
+              ],
+              "pager": "共 21 条\n1\n50 条/页",
+              "sorting": 0
+            }
+          ]
+        },
+        "lastShot": "screenshots/port-0-last-1440.png",
+        "reset": {
+          "route": "/finance/port-data",
+          "size": [
+            1440,
+            900
+          ],
+          "body": "业务模块\n\n口岸数据\n进出口报关数据查询\n报关单号\n报关回单号\n进出口\n全部\n查询\n自动匹配回单\n报关单号\t回单号\t进出口\t商品\t匹配\t核销单\t报关日期\t金额\n\n报关单号\n\t\n回单号\n\t\n进出口\n\t\n商品\n\t\n匹配\n\t\n核销单\n\t\n报关日期\n\t\n金额\n\nUIQA530-CD-01\tUIQA530-CR-01\t出口\tUIQA530 验收围巾 01\t未匹配\t-\t-\tCNY 102.50\nUIQA530-CD-02\tUIQA530-CR-02\t出口\tUIQA530 验收围巾 02\t未匹配\t-\t-\tCNY 112.86\nUIQA530-CD-03\tUIQA530-CR-03\t出口\tUIQA530 验收围巾 03\t未匹配\t-\t-\tCNY 123.24\nUIQA530-CD-04\tUIQA530-CR-04\t出口\tUIQA530 验收围巾 04\t未匹配\t-\t-\tCNY 133.64\nUIQA530-CD-05\tUIQA530-CR-05\t出口\tUIQA530 验收围巾 05\t未匹配\t-\t-\tCNY 144.06\nUIQA530-CD-06\tUIQA530-CR-06\t出口\tUIQA530 验收围巾 06\t未匹配\t-\t-\tCNY 154.50\nUIQA530-CD-07\tUIQA530-CR-07\t出口\tUIQA530 验收围巾 07\t未匹配\t-\t-\tCNY 164.96\nUIQA530-CD-08\tUIQA530-CR-08\t出口\tUIQA530 验收围巾 08\t未匹配\t-\t-\tCNY 175.44\nUIQA530-CD-09\tUIQA530-CR-09\t出口\tUIQA530 验收围巾 09\t未匹配\t-\t-\tCNY 185.94\nUIQA530-CD-10\tUIQA530-CR-10\t出口\tUIQA530 验收围巾 10\t未匹配\t-\t-\tCNY 196.46\nUIQA530-CD-11\tUIQA530-CR-11\t出口\tUIQA530 验收围巾 11\t未匹配\t-\t-\tCNY 207.00\nUIQA530-CD-12\tUIQA530-CR-12\t出口\tUIQA530 验收围巾 12\t未匹配\t-\t-\tCNY 217.56\nUIQA530-CD-13\tUIQA530-CR-13\t出口\tUIQA530 验收围巾 13\t未匹配\t-\t-\tCNY 228.14\nUIQA530-CD-14\tUIQA530-CR-14\t出口\tUIQA530 验收围巾 14\t未匹配\t-\t-\tCNY 238.74\nUIQA530-CD-15\tUIQA530-CR-15\t出口\tUIQA530 验收围巾 15\t未匹配\t-\t-\tCNY 249.36\nUIQA530-CD-16\tUIQA530-CR-16\t出口\tUIQA530 验收围巾 16\t未匹配\t-\t-\tCNY 260.00\nUIQA530-CD-17\tUIQA530-CR-17\t出口\tUIQA530 验收围巾 17\t未匹配\t-\t-\tCNY 270.66\nUIQA530-CD-18\tUIQA530-CR-18\t出口\tUIQA530 验收围巾 18\t未匹配\t-\t-\tCNY 281.34\nUIQA530-CD-19\tUIQA530-CR-19\t出口\tUIQA530 验收围巾 19\t未匹配\t-\t-\tCNY 292.04\nUIQA530-CD-20\tUIQA530-CR-20\t出口\tUIQA530 验收围巾 20\t未匹配\t-\t-\tCNY 302.76\nUIQA530-CD-21\tUIQA530-CR-21\t出口\tUIQA530 验收围巾 21\t未匹配\t-\t-\tCNY 313.50\n共 21 条\n1\n50 条/页\n50 条/页\n报关数据 21 条\n导入批次记录\n批次号\t来源\t导入日期\t记录数\t状态\n\n批次号\n\t\n来源\n\t\n导入日期\n\t\n记录数\n\t\n状态\n\nUIQA530-PORT-01\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-02\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-03\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-04\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-05\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-06\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-07\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-08\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-09\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-10\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-11\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-12\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-13\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-14\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-15\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-16\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-17\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-18\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-19\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-20\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-21\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\n共 21 条\n1\n50 条/页\n导入口岸数据\n批次号\n数据来源\n导入日期\n报关数据明细\n报关单号\n报关回单号\n进出口类型\n出口\n商品名称\n报关金额\n币种\n导入数据",
+          "buttons": [
+            [
+              "通知",
+              false
+            ],
+            [
+              "系统设置",
+              false
+            ],
+            [
+              "查询",
+              false
+            ],
+            [
+              "自动匹配回单",
+              false
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              "导入数据",
+              false
+            ]
+          ],
+          "tables": [
+            {
+              "heads": [
+                "报关单号",
+                "回单号",
+                "进出口",
+                "商品",
+                "匹配",
+                "核销单",
+                "报关日期",
+                "金额"
+              ],
+              "rows": [
+                "UIQA530-CD-01 UIQA530-CR-01 出口 UIQA530 验收围巾 01 未匹配 - - CNY 102.50",
+                "UIQA530-CD-02 UIQA530-CR-02 出口 UIQA530 验收围巾 02 未匹配 - - CNY 112.86",
+                "UIQA530-CD-03 UIQA530-CR-03 出口 UIQA530 验收围巾 03 未匹配 - - CNY 123.24",
+                "UIQA530-CD-04 UIQA530-CR-04 出口 UIQA530 验收围巾 04 未匹配 - - CNY 133.64",
+                "UIQA530-CD-05 UIQA530-CR-05 出口 UIQA530 验收围巾 05 未匹配 - - CNY 144.06",
+                "UIQA530-CD-06 UIQA530-CR-06 出口 UIQA530 验收围巾 06 未匹配 - - CNY 154.50",
+                "UIQA530-CD-07 UIQA530-CR-07 出口 UIQA530 验收围巾 07 未匹配 - - CNY 164.96",
+                "UIQA530-CD-08 UIQA530-CR-08 出口 UIQA530 验收围巾 08 未匹配 - - CNY 175.44",
+                "UIQA530-CD-09 UIQA530-CR-09 出口 UIQA530 验收围巾 09 未匹配 - - CNY 185.94",
+                "UIQA530-CD-10 UIQA530-CR-10 出口 UIQA530 验收围巾 10 未匹配 - - CNY 196.46",
+                "UIQA530-CD-11 UIQA530-CR-11 出口 UIQA530 验收围巾 11 未匹配 - - CNY 207.00",
+                "UIQA530-CD-12 UIQA530-CR-12 出口 UIQA530 验收围巾 12 未匹配 - - CNY 217.56",
+                "UIQA530-CD-13 UIQA530-CR-13 出口 UIQA530 验收围巾 13 未匹配 - - CNY 228.14",
+                "UIQA530-CD-14 UIQA530-CR-14 出口 UIQA530 验收围巾 14 未匹配 - - CNY 238.74",
+                "UIQA530-CD-15 UIQA530-CR-15 出口 UIQA530 验收围巾 15 未匹配 - - CNY 249.36",
+                "UIQA530-CD-16 UIQA530-CR-16 出口 UIQA530 验收围巾 16 未匹配 - - CNY 260.00",
+                "UIQA530-CD-17 UIQA530-CR-17 出口 UIQA530 验收围巾 17 未匹配 - - CNY 270.66",
+                "UIQA530-CD-18 UIQA530-CR-18 出口 UIQA530 验收围巾 18 未匹配 - - CNY 281.34",
+                "UIQA530-CD-19 UIQA530-CR-19 出口 UIQA530 验收围巾 19 未匹配 - - CNY 292.04",
+                "UIQA530-CD-20 UIQA530-CR-20 出口 UIQA530 验收围巾 20 未匹配 - - CNY 302.76",
+                "UIQA530-CD-21 UIQA530-CR-21 出口 UIQA530 验收围巾 21 未匹配 - - CNY 313.50"
+              ],
+              "pager": "共 21 条\n1\n50 条/页\n50 条/页",
+              "sorting": 0
+            },
+            {
+              "heads": [
+                "批次号",
+                "来源",
+                "导入日期",
+                "记录数",
+                "状态"
+              ],
+              "rows": [
+                "UIQA530-PORT-01 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-02 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-03 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-04 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-05 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-06 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-07 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-08 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-09 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-10 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-11 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-12 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-13 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-14 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-15 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-16 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-17 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-18 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-19 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-20 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-21 UIQA531 模拟口岸 2026-12-18 1 已导入"
+              ],
+              "pager": "共 21 条\n1\n50 条/页",
+              "sorting": 0
+            }
+          ]
+        },
+        "resetShot": "screenshots/port-0-reset-1440.png"
+      },
+      {
+        "index": 1,
+        "before": {
+          "route": "/finance/port-data",
+          "size": [
+            1440,
+            900
+          ],
+          "body": "业务模块\n\n口岸数据\n进出口报关数据查询\n报关单号\n报关回单号\n进出口\n全部\n查询\n自动匹配回单\n报关单号\t回单号\t进出口\t商品\t匹配\t核销单\t报关日期\t金额\n\n报关单号\n\t\n回单号\n\t\n进出口\n\t\n商品\n\t\n匹配\n\t\n核销单\n\t\n报关日期\n\t\n金额\n\nUIQA530-CD-01\tUIQA530-CR-01\t出口\tUIQA530 验收围巾 01\t未匹配\t-\t-\tCNY 102.50\nUIQA530-CD-02\tUIQA530-CR-02\t出口\tUIQA530 验收围巾 02\t未匹配\t-\t-\tCNY 112.86\nUIQA530-CD-03\tUIQA530-CR-03\t出口\tUIQA530 验收围巾 03\t未匹配\t-\t-\tCNY 123.24\nUIQA530-CD-04\tUIQA530-CR-04\t出口\tUIQA530 验收围巾 04\t未匹配\t-\t-\tCNY 133.64\nUIQA530-CD-05\tUIQA530-CR-05\t出口\tUIQA530 验收围巾 05\t未匹配\t-\t-\tCNY 144.06\nUIQA530-CD-06\tUIQA530-CR-06\t出口\tUIQA530 验收围巾 06\t未匹配\t-\t-\tCNY 154.50\nUIQA530-CD-07\tUIQA530-CR-07\t出口\tUIQA530 验收围巾 07\t未匹配\t-\t-\tCNY 164.96\nUIQA530-CD-08\tUIQA530-CR-08\t出口\tUIQA530 验收围巾 08\t未匹配\t-\t-\tCNY 175.44\nUIQA530-CD-09\tUIQA530-CR-09\t出口\tUIQA530 验收围巾 09\t未匹配\t-\t-\tCNY 185.94\nUIQA530-CD-10\tUIQA530-CR-10\t出口\tUIQA530 验收围巾 10\t未匹配\t-\t-\tCNY 196.46\nUIQA530-CD-11\tUIQA530-CR-11\t出口\tUIQA530 验收围巾 11\t未匹配\t-\t-\tCNY 207.00\nUIQA530-CD-12\tUIQA530-CR-12\t出口\tUIQA530 验收围巾 12\t未匹配\t-\t-\tCNY 217.56\nUIQA530-CD-13\tUIQA530-CR-13\t出口\tUIQA530 验收围巾 13\t未匹配\t-\t-\tCNY 228.14\nUIQA530-CD-14\tUIQA530-CR-14\t出口\tUIQA530 验收围巾 14\t未匹配\t-\t-\tCNY 238.74\nUIQA530-CD-15\tUIQA530-CR-15\t出口\tUIQA530 验收围巾 15\t未匹配\t-\t-\tCNY 249.36\nUIQA530-CD-16\tUIQA530-CR-16\t出口\tUIQA530 验收围巾 16\t未匹配\t-\t-\tCNY 260.00\nUIQA530-CD-17\tUIQA530-CR-17\t出口\tUIQA530 验收围巾 17\t未匹配\t-\t-\tCNY 270.66\nUIQA530-CD-18\tUIQA530-CR-18\t出口\tUIQA530 验收围巾 18\t未匹配\t-\t-\tCNY 281.34\nUIQA530-CD-19\tUIQA530-CR-19\t出口\tUIQA530 验收围巾 19\t未匹配\t-\t-\tCNY 292.04\nUIQA530-CD-20\tUIQA530-CR-20\t出口\tUIQA530 验收围巾 20\t未匹配\t-\t-\tCNY 302.76\nUIQA530-CD-21\tUIQA530-CR-21\t出口\tUIQA530 验收围巾 21\t未匹配\t-\t-\tCNY 313.50\n共 21 条\n1\n50 条/页\n50 条/页\n报关数据 21 条\n导入批次记录\n批次号\t来源\t导入日期\t记录数\t状态\n\n批次号\n\t\n来源\n\t\n导入日期\n\t\n记录数\n\t\n状态\n\nUIQA530-PORT-01\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-02\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-03\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-04\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-05\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-06\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-07\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-08\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-09\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-10\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-11\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-12\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-13\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-14\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-15\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-16\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-17\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-18\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-19\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-20\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-21\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\n共 21 条\n1\n50 条/页\n导入口岸数据\n批次号\n数据来源\n导入日期\n报关数据明细\n报关单号\n报关回单号\n进出口类型\n出口\n商品名称\n报关金额\n币种\n导入数据",
+          "buttons": [
+            [
+              "通知",
+              false
+            ],
+            [
+              "系统设置",
+              false
+            ],
+            [
+              "查询",
+              false
+            ],
+            [
+              "自动匹配回单",
+              false
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              "导入数据",
+              false
+            ]
+          ],
+          "tables": [
+            {
+              "heads": [
+                "报关单号",
+                "回单号",
+                "进出口",
+                "商品",
+                "匹配",
+                "核销单",
+                "报关日期",
+                "金额"
+              ],
+              "rows": [
+                "UIQA530-CD-01 UIQA530-CR-01 出口 UIQA530 验收围巾 01 未匹配 - - CNY 102.50",
+                "UIQA530-CD-02 UIQA530-CR-02 出口 UIQA530 验收围巾 02 未匹配 - - CNY 112.86",
+                "UIQA530-CD-03 UIQA530-CR-03 出口 UIQA530 验收围巾 03 未匹配 - - CNY 123.24",
+                "UIQA530-CD-04 UIQA530-CR-04 出口 UIQA530 验收围巾 04 未匹配 - - CNY 133.64",
+                "UIQA530-CD-05 UIQA530-CR-05 出口 UIQA530 验收围巾 05 未匹配 - - CNY 144.06",
+                "UIQA530-CD-06 UIQA530-CR-06 出口 UIQA530 验收围巾 06 未匹配 - - CNY 154.50",
+                "UIQA530-CD-07 UIQA530-CR-07 出口 UIQA530 验收围巾 07 未匹配 - - CNY 164.96",
+                "UIQA530-CD-08 UIQA530-CR-08 出口 UIQA530 验收围巾 08 未匹配 - - CNY 175.44",
+                "UIQA530-CD-09 UIQA530-CR-09 出口 UIQA530 验收围巾 09 未匹配 - - CNY 185.94",
+                "UIQA530-CD-10 UIQA530-CR-10 出口 UIQA530 验收围巾 10 未匹配 - - CNY 196.46",
+                "UIQA530-CD-11 UIQA530-CR-11 出口 UIQA530 验收围巾 11 未匹配 - - CNY 207.00",
+                "UIQA530-CD-12 UIQA530-CR-12 出口 UIQA530 验收围巾 12 未匹配 - - CNY 217.56",
+                "UIQA530-CD-13 UIQA530-CR-13 出口 UIQA530 验收围巾 13 未匹配 - - CNY 228.14",
+                "UIQA530-CD-14 UIQA530-CR-14 出口 UIQA530 验收围巾 14 未匹配 - - CNY 238.74",
+                "UIQA530-CD-15 UIQA530-CR-15 出口 UIQA530 验收围巾 15 未匹配 - - CNY 249.36",
+                "UIQA530-CD-16 UIQA530-CR-16 出口 UIQA530 验收围巾 16 未匹配 - - CNY 260.00",
+                "UIQA530-CD-17 UIQA530-CR-17 出口 UIQA530 验收围巾 17 未匹配 - - CNY 270.66",
+                "UIQA530-CD-18 UIQA530-CR-18 出口 UIQA530 验收围巾 18 未匹配 - - CNY 281.34",
+                "UIQA530-CD-19 UIQA530-CR-19 出口 UIQA530 验收围巾 19 未匹配 - - CNY 292.04",
+                "UIQA530-CD-20 UIQA530-CR-20 出口 UIQA530 验收围巾 20 未匹配 - - CNY 302.76",
+                "UIQA530-CD-21 UIQA530-CR-21 出口 UIQA530 验收围巾 21 未匹配 - - CNY 313.50"
+              ],
+              "pager": "共 21 条\n1\n50 条/页\n50 条/页",
+              "sorting": 0
+            },
+            {
+              "heads": [
+                "批次号",
+                "来源",
+                "导入日期",
+                "记录数",
+                "状态"
+              ],
+              "rows": [
+                "UIQA530-PORT-01 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-02 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-03 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-04 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-05 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-06 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-07 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-08 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-09 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-10 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-11 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-12 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-13 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-14 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-15 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-16 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-17 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-18 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-19 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-20 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-21 UIQA531 模拟口岸 2026-12-18 1 已导入"
+              ],
+              "pager": "共 21 条\n1\n50 条/页",
+              "sorting": 0
+            }
+          ]
+        },
+        "beforeShot": "screenshots/port-1-before-1440.png",
+        "first": {
+          "route": "/finance/port-data",
+          "size": [
+            1440,
+            900
+          ],
+          "body": "业务模块\n\n口岸数据\n进出口报关数据查询\n报关单号\n报关回单号\n进出口\n全部\n查询\n自动匹配回单\n报关单号\t回单号\t进出口\t商品\t匹配\t核销单\t报关日期\t金额\n\n报关单号\n\t\n回单号\n\t\n进出口\n\t\n商品\n\t\n匹配\n\t\n核销单\n\t\n报关日期\n\t\n金额\n\nUIQA530-CD-01\tUIQA530-CR-01\t出口\tUIQA530 验收围巾 01\t未匹配\t-\t-\tCNY 102.50\nUIQA530-CD-02\tUIQA530-CR-02\t出口\tUIQA530 验收围巾 02\t未匹配\t-\t-\tCNY 112.86\nUIQA530-CD-03\tUIQA530-CR-03\t出口\tUIQA530 验收围巾 03\t未匹配\t-\t-\tCNY 123.24\nUIQA530-CD-04\tUIQA530-CR-04\t出口\tUIQA530 验收围巾 04\t未匹配\t-\t-\tCNY 133.64\nUIQA530-CD-05\tUIQA530-CR-05\t出口\tUIQA530 验收围巾 05\t未匹配\t-\t-\tCNY 144.06\nUIQA530-CD-06\tUIQA530-CR-06\t出口\tUIQA530 验收围巾 06\t未匹配\t-\t-\tCNY 154.50\nUIQA530-CD-07\tUIQA530-CR-07\t出口\tUIQA530 验收围巾 07\t未匹配\t-\t-\tCNY 164.96\nUIQA530-CD-08\tUIQA530-CR-08\t出口\tUIQA530 验收围巾 08\t未匹配\t-\t-\tCNY 175.44\nUIQA530-CD-09\tUIQA530-CR-09\t出口\tUIQA530 验收围巾 09\t未匹配\t-\t-\tCNY 185.94\nUIQA530-CD-10\tUIQA530-CR-10\t出口\tUIQA530 验收围巾 10\t未匹配\t-\t-\tCNY 196.46\nUIQA530-CD-11\tUIQA530-CR-11\t出口\tUIQA530 验收围巾 11\t未匹配\t-\t-\tCNY 207.00\nUIQA530-CD-12\tUIQA530-CR-12\t出口\tUIQA530 验收围巾 12\t未匹配\t-\t-\tCNY 217.56\nUIQA530-CD-13\tUIQA530-CR-13\t出口\tUIQA530 验收围巾 13\t未匹配\t-\t-\tCNY 228.14\nUIQA530-CD-14\tUIQA530-CR-14\t出口\tUIQA530 验收围巾 14\t未匹配\t-\t-\tCNY 238.74\nUIQA530-CD-15\tUIQA530-CR-15\t出口\tUIQA530 验收围巾 15\t未匹配\t-\t-\tCNY 249.36\nUIQA530-CD-16\tUIQA530-CR-16\t出口\tUIQA530 验收围巾 16\t未匹配\t-\t-\tCNY 260.00\nUIQA530-CD-17\tUIQA530-CR-17\t出口\tUIQA530 验收围巾 17\t未匹配\t-\t-\tCNY 270.66\nUIQA530-CD-18\tUIQA530-CR-18\t出口\tUIQA530 验收围巾 18\t未匹配\t-\t-\tCNY 281.34\nUIQA530-CD-19\tUIQA530-CR-19\t出口\tUIQA530 验收围巾 19\t未匹配\t-\t-\tCNY 292.04\nUIQA530-CD-20\tUIQA530-CR-20\t出口\tUIQA530 验收围巾 20\t未匹配\t-\t-\tCNY 302.76\nUIQA530-CD-21\tUIQA530-CR-21\t出口\tUIQA530 验收围巾 21\t未匹配\t-\t-\tCNY 313.50\n共 21 条\n1\n50 条/页\n报关数据 21 条\n导入批次记录\n批次号\t来源\t导入日期\t记录数\t状态\n\n批次号\n\t\n来源\n\t\n导入日期\n\t\n记录数\n\t\n状态\n\nUIQA530-PORT-01\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-02\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-03\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-04\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-05\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-06\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-07\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-08\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-09\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-10\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-11\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-12\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-13\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-14\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-15\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-16\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-17\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-18\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-19\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-20\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\n共 21 条\n1\n2\n20 条/页\n20 条/页\n导入口岸数据\n批次号\n数据来源\n导入日期\n报关数据明细\n报关单号\n报关回单号\n进出口类型\n出口\n商品名称\n报关金额\n币种\n导入数据",
+          "buttons": [
+            [
+              "通知",
+              false
+            ],
+            [
+              "系统设置",
+              false
+            ],
+            [
+              "查询",
+              false
+            ],
+            [
+              "自动匹配回单",
+              false
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              null,
+              false
+            ],
+            [
+              "导入数据",
+              false
+            ]
+          ],
+          "tables": [
+            {
+              "heads": [
+                "报关单号",
+                "回单号",
+                "进出口",
+                "商品",
+                "匹配",
+                "核销单",
+                "报关日期",
+                "金额"
+              ],
+              "rows": [
+                "UIQA530-CD-01 UIQA530-CR-01 出口 UIQA530 验收围巾 01 未匹配 - - CNY 102.50",
+                "UIQA530-CD-02 UIQA530-CR-02 出口 UIQA530 验收围巾 02 未匹配 - - CNY 112.86",
+                "UIQA530-CD-03 UIQA530-CR-03 出口 UIQA530 验收围巾 03 未匹配 - - CNY 123.24",
+                "UIQA530-CD-04 UIQA530-CR-04 出口 UIQA530 验收围巾 04 未匹配 - - CNY 133.64",
+                "UIQA530-CD-05 UIQA530-CR-05 出口 UIQA530 验收围巾 05 未匹配 - - CNY 144.06",
+                "UIQA530-CD-06 UIQA530-CR-06 出口 UIQA530 验收围巾 06 未匹配 - - CNY 154.50",
+                "UIQA530-CD-07 UIQA530-CR-07 出口 UIQA530 验收围巾 07 未匹配 - - CNY 164.96",
+                "UIQA530-CD-08 UIQA530-CR-08 出口 UIQA530 验收围巾 08 未匹配 - - CNY 175.44",
+                "UIQA530-CD-09 UIQA530-CR-09 出口 UIQA530 验收围巾 09 未匹配 - - CNY 185.94",
+                "UIQA530-CD-10 UIQA530-CR-10 出口 UIQA530 验收围巾 10 未匹配 - - CNY 196.46",
+                "UIQA530-CD-11 UIQA530-CR-11 出口 UIQA530 验收围巾 11 未匹配 - - CNY 207.00",
+                "UIQA530-CD-12 UIQA530-CR-12 出口 UIQA530 验收围巾 12 未匹配 - - CNY 217.56",
+                "UIQA530-CD-13 UIQA530-CR-13 出口 UIQA530 验收围巾 13 未匹配 - - CNY 228.14",
+                "UIQA530-CD-14 UIQA530-CR-14 出口 UIQA530 验收围巾 14 未匹配 - - CNY 238.74",
+                "UIQA530-CD-15 UIQA530-CR-15 出口 UIQA530 验收围巾 15 未匹配 - - CNY 249.36",
+                "UIQA530-CD-16 UIQA530-CR-16 出口 UIQA530 验收围巾 16 未匹配 - - CNY 260.00",
+                "UIQA530-CD-17 UIQA530-CR-17 出口 UIQA530 验收围巾 17 未匹配 - - CNY 270.66",
+                "UIQA530-CD-18 UIQA530-CR-18 出口 UIQA530 验收围巾 18 未匹配 - - CNY 281.34",
+                "UIQA530-CD-19 UIQA530-CR-19 出口 UIQA530 验收围巾 19 未匹配 - - CNY 292.04",
+                "UIQA530-CD-20 UIQA530-CR-20 出口 UIQA530 验收围巾 20 未匹配 - - CNY 302.76",
+                "UIQA530-CD-21 UIQA530-CR-21 出口 UIQA530 验收围巾 21 未匹配 - - CNY 313.50"
+              ],
+              "pager": "共 21 条\n1\n50 条/页",
+              "sorting": 0
+            },
+            {
+              "heads": [
+                "批次号",
+                "来源",
+                "导入日期",
+                "记录数",
+                "状态"
+              ],
+              "rows": [
+                "UIQA530-PORT-01 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-02 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-03 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-04 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-05 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-06 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-07 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-08 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-09 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-10 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-11 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-12 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-13 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-14 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-15 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-16 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-17 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-18 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-19 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-20 UIQA531 模拟口岸 2026-12-18 1 已导入"
+              ],
+              "pager": "共 21 条\n1\n2\n20 条/页\n20 条/页",
+              "sorting": 0
+            }
+          ]
+        },
+        "firstShot": "screenshots/port-1-first-1440.png",
+        "last": {
+          "route": "/finance/port-data?port_batches_page=2",
+          "size": [
+            1440,
+            900
+          ],
+          "body": "业务模块\n\n口岸数据\n进出口报关数据查询\n报关单号\n报关回单号\n进出口\n全部\n查询\n自动匹配回单\n报关单号\t回单号\t进出口\t商品\t匹配\t核销单\t报关日期\t金额\n\n报关单号\n\t\n回单号\n\t\n进出口\n\t\n商品\n\t\n匹配\n\t\n核销单\n\t\n报关日期\n\t\n金额\n\nUIQA530-CD-01\tUIQA530-CR-01\t出口\tUIQA530 验收围巾 01\t未匹配\t-\t-\tCNY 102.50\nUIQA530-CD-02\tUIQA530-CR-02\t出口\tUIQA530 验收围巾 02\t未匹配\t-\t-\tCNY 112.86\nUIQA530-CD-03\tUIQA530-CR-03\t出口\tUIQA530 验收围巾 03\t未匹配\t-\t-\tCNY 123.24\nUIQA530-CD-04\tUIQA530-CR-04\t出口\tUIQA530 验收围巾 04\t未匹配\t-\t-\tCNY 133.64\nUIQA530-CD-05\tUIQA530-CR-05\t出口\tUIQA530 验收围巾 05\t未匹配\t-\t-\tCNY 144.06\nUIQA530-CD-06\tUIQA530-CR-06\t出口\tUIQA530 验收围巾 06\t未匹配\t-\t-\tCNY 154.50\nUIQA530-CD-07\tUIQA530-CR-07\t出口\tUIQA530 验收围巾 07\t未匹配\t-\t-\tCNY 164.96\nUIQA530-CD-08\tUIQA530-CR-08\t出口\tUIQA530 验收围巾 08\t未匹配\t-\t-\tCNY 175.44\nUIQA530-CD-09\tUIQA530-CR-09\t出口\tUIQA530 验收围巾 09\t未匹配\t-\t-\tCNY 185.94\nUIQA530-CD-10\tUIQA530-CR-10\t出口\tUIQA530 验收围巾 10\t未匹配\t-\t-\tCNY 196.46\nUIQA530-CD-11\tUIQA530-CR-11\t出口\tUIQA530 验收围巾 11\t未匹配\t-\t-\tCNY 207.00\nUIQA530-CD-12\tUIQA530-CR-12\t出口\tUIQA530 验收围巾 12\t未匹配\t-\t-\tCNY 217.56\nUIQA530-CD-13\tUIQA530-CR-13\t出口\tUIQA530 验收围巾 13\t未匹配\t-\t-\tCNY 228.14\nUIQA530-CD-14\tUIQA530-CR-14\t出口\tUIQA530 验收围巾 14\t未匹配\t-\t-\tCNY 238.74\nUIQA530-CD-15\tUIQA530-CR-15\t出口\tUIQA530 验收围巾 15\t未匹配\t-\t-\tCNY 249.36\nUIQA530-CD-16\tUIQA530-CR-16\t出口\tUIQA530 验收围巾 16\t未匹配\t-\t-\tCNY 260.00\nUIQA530-CD-17\tUIQA530-CR-17\t出口\tUIQA530 验收围巾 17\t未匹配\t-\t-\tCNY 270.66\nUIQA530-CD-18\tUIQA530-CR-18\t出口\tUIQA530 验收围巾 18\t未匹配\t-\t-\tCNY 281.34\nUIQA530-CD-19\tUIQA530-CR-19\t出口\tUIQA530 验收围巾 19\t未匹配\t-\t-\tCNY 292.04\nUIQA530-CD-20\tUIQA530-CR-20\t出口\tUIQA530 验收围巾 20\t未匹配\t-\t-\tCNY 302.76\nUIQA530-CD-21\tUIQA530-CR-21\t出口\tUIQA530 验收围巾 21\t未匹配\t-\t-\tCNY 313.50\n共 21 条\n1\n50 条/页\n报关数据 21 条\n导入批次记录\n批次号\t来源\t导入日期\t记录数\t状态\n\n批次号\n\t\n来源\n\t\n导入日期\n\t\n记录数\n\t\n状态\n\nUIQA530-PORT-21\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\n共 21 条\n1\n2\n20 条/页\n导入口岸数据\n批次号\n数据来源\n导入日期\n报关数据明细\n报关单号\n报关回单号\n进出口类型\n出口\n商品名称\n报关金额\n币种\n导入数据",
+          "buttons": [
+            [
+              "通知",
+              false
+            ],
+            [
+              "系统设置",
+              false
+            ],
+            [
+              "查询",
+              false
+            ],
+            [
+              "自动匹配回单",
+              false
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              null,
+              false
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              "导入数据",
+              false
+            ]
+          ],
+          "tables": [
+            {
+              "heads": [
+                "报关单号",
+                "回单号",
+                "进出口",
+                "商品",
+                "匹配",
+                "核销单",
+                "报关日期",
+                "金额"
+              ],
+              "rows": [
+                "UIQA530-CD-01 UIQA530-CR-01 出口 UIQA530 验收围巾 01 未匹配 - - CNY 102.50",
+                "UIQA530-CD-02 UIQA530-CR-02 出口 UIQA530 验收围巾 02 未匹配 - - CNY 112.86",
+                "UIQA530-CD-03 UIQA530-CR-03 出口 UIQA530 验收围巾 03 未匹配 - - CNY 123.24",
+                "UIQA530-CD-04 UIQA530-CR-04 出口 UIQA530 验收围巾 04 未匹配 - - CNY 133.64",
+                "UIQA530-CD-05 UIQA530-CR-05 出口 UIQA530 验收围巾 05 未匹配 - - CNY 144.06",
+                "UIQA530-CD-06 UIQA530-CR-06 出口 UIQA530 验收围巾 06 未匹配 - - CNY 154.50",
+                "UIQA530-CD-07 UIQA530-CR-07 出口 UIQA530 验收围巾 07 未匹配 - - CNY 164.96",
+                "UIQA530-CD-08 UIQA530-CR-08 出口 UIQA530 验收围巾 08 未匹配 - - CNY 175.44",
+                "UIQA530-CD-09 UIQA530-CR-09 出口 UIQA530 验收围巾 09 未匹配 - - CNY 185.94",
+                "UIQA530-CD-10 UIQA530-CR-10 出口 UIQA530 验收围巾 10 未匹配 - - CNY 196.46",
+                "UIQA530-CD-11 UIQA530-CR-11 出口 UIQA530 验收围巾 11 未匹配 - - CNY 207.00",
+                "UIQA530-CD-12 UIQA530-CR-12 出口 UIQA530 验收围巾 12 未匹配 - - CNY 217.56",
+                "UIQA530-CD-13 UIQA530-CR-13 出口 UIQA530 验收围巾 13 未匹配 - - CNY 228.14",
+                "UIQA530-CD-14 UIQA530-CR-14 出口 UIQA530 验收围巾 14 未匹配 - - CNY 238.74",
+                "UIQA530-CD-15 UIQA530-CR-15 出口 UIQA530 验收围巾 15 未匹配 - - CNY 249.36",
+                "UIQA530-CD-16 UIQA530-CR-16 出口 UIQA530 验收围巾 16 未匹配 - - CNY 260.00",
+                "UIQA530-CD-17 UIQA530-CR-17 出口 UIQA530 验收围巾 17 未匹配 - - CNY 270.66",
+                "UIQA530-CD-18 UIQA530-CR-18 出口 UIQA530 验收围巾 18 未匹配 - - CNY 281.34",
+                "UIQA530-CD-19 UIQA530-CR-19 出口 UIQA530 验收围巾 19 未匹配 - - CNY 292.04",
+                "UIQA530-CD-20 UIQA530-CR-20 出口 UIQA530 验收围巾 20 未匹配 - - CNY 302.76",
+                "UIQA530-CD-21 UIQA530-CR-21 出口 UIQA530 验收围巾 21 未匹配 - - CNY 313.50"
+              ],
+              "pager": "共 21 条\n1\n50 条/页",
+              "sorting": 0
+            },
+            {
+              "heads": [
+                "批次号",
+                "来源",
+                "导入日期",
+                "记录数",
+                "状态"
+              ],
+              "rows": [
+                "UIQA530-PORT-21 UIQA531 模拟口岸 2026-12-18 1 已导入"
+              ],
+              "pager": "共 21 条\n1\n2\n20 条/页",
+              "sorting": 0
+            }
+          ]
+        },
+        "lastShot": "screenshots/port-1-last-1440.png"
+      }
+    ],
+    "error": "ElementResolutionError: page.click timed out after 3001ms: Locator .ant-pagination input[role=combobox] >> nth=1 matched 1 elements, but none can receive input; <header> intercepts pointer events"
+  },
+  {
+    "route": "/finance/port-data",
+    "id": "C06",
+    "view": [
+      1280,
+      720
+    ],
+    "build": "index-C7Yo8kCm.js",
+    "time": "2026-12-18T07:53:20.196Z",
+    "turns": [
+      {
+        "index": 0,
+        "before": {
+          "route": "/finance/port-data",
+          "size": [
+            1280,
+            720
+          ],
+          "body": "业务模块\n\n口岸数据\n进出口报关数据查询\n报关单号\n报关回单号\n进出口\n全部\n查询\n自动匹配回单\n报关单号\t回单号\t进出口\t商品\t匹配\t核销单\t报关日期\t金额\n\n报关单号\n\t\n回单号\n\t\n进出口\n\t\n商品\n\t\n匹配\n\t\n核销单\n\t\n报关日期\n\t\n金额\n\nUIQA530-CD-01\tUIQA530-CR-01\t出口\tUIQA530 验收围巾 01\t未匹配\t-\t-\tCNY 102.50\nUIQA530-CD-02\tUIQA530-CR-02\t出口\tUIQA530 验收围巾 02\t未匹配\t-\t-\tCNY 112.86\nUIQA530-CD-03\tUIQA530-CR-03\t出口\tUIQA530 验收围巾 03\t未匹配\t-\t-\tCNY 123.24\nUIQA530-CD-04\tUIQA530-CR-04\t出口\tUIQA530 验收围巾 04\t未匹配\t-\t-\tCNY 133.64\nUIQA530-CD-05\tUIQA530-CR-05\t出口\tUIQA530 验收围巾 05\t未匹配\t-\t-\tCNY 144.06\nUIQA530-CD-06\tUIQA530-CR-06\t出口\tUIQA530 验收围巾 06\t未匹配\t-\t-\tCNY 154.50\nUIQA530-CD-07\tUIQA530-CR-07\t出口\tUIQA530 验收围巾 07\t未匹配\t-\t-\tCNY 164.96\nUIQA530-CD-08\tUIQA530-CR-08\t出口\tUIQA530 验收围巾 08\t未匹配\t-\t-\tCNY 175.44\nUIQA530-CD-09\tUIQA530-CR-09\t出口\tUIQA530 验收围巾 09\t未匹配\t-\t-\tCNY 185.94\nUIQA530-CD-10\tUIQA530-CR-10\t出口\tUIQA530 验收围巾 10\t未匹配\t-\t-\tCNY 196.46\nUIQA530-CD-11\tUIQA530-CR-11\t出口\tUIQA530 验收围巾 11\t未匹配\t-\t-\tCNY 207.00\nUIQA530-CD-12\tUIQA530-CR-12\t出口\tUIQA530 验收围巾 12\t未匹配\t-\t-\tCNY 217.56\nUIQA530-CD-13\tUIQA530-CR-13\t出口\tUIQA530 验收围巾 13\t未匹配\t-\t-\tCNY 228.14\nUIQA530-CD-14\tUIQA530-CR-14\t出口\tUIQA530 验收围巾 14\t未匹配\t-\t-\tCNY 238.74\nUIQA530-CD-15\tUIQA530-CR-15\t出口\tUIQA530 验收围巾 15\t未匹配\t-\t-\tCNY 249.36\nUIQA530-CD-16\tUIQA530-CR-16\t出口\tUIQA530 验收围巾 16\t未匹配\t-\t-\tCNY 260.00\nUIQA530-CD-17\tUIQA530-CR-17\t出口\tUIQA530 验收围巾 17\t未匹配\t-\t-\tCNY 270.66\nUIQA530-CD-18\tUIQA530-CR-18\t出口\tUIQA530 验收围巾 18\t未匹配\t-\t-\tCNY 281.34\nUIQA530-CD-19\tUIQA530-CR-19\t出口\tUIQA530 验收围巾 19\t未匹配\t-\t-\tCNY 292.04\nUIQA530-CD-20\tUIQA530-CR-20\t出口\tUIQA530 验收围巾 20\t未匹配\t-\t-\tCNY 302.76\nUIQA530-CD-21\tUIQA530-CR-21\t出口\tUIQA530 验收围巾 21\t未匹配\t-\t-\tCNY 313.50\n共 21 条\n1\n50 条/页\n报关数据 21 条\n导入批次记录\n批次号\t来源\t导入日期\t记录数\t状态\n\n批次号\n\t\n来源\n\t\n导入日期\n\t\n记录数\n\t\n状态\n\nUIQA530-PORT-01\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-02\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-03\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-04\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-05\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-06\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-07\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-08\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-09\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-10\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-11\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-12\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-13\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-14\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-15\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-16\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-17\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-18\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-19\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-20\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-21\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\n共 21 条\n1\n50 条/页\n导入口岸数据\n批次号\n数据来源\n导入日期\n报关数据明细\n报关单号\n报关回单号\n进出口类型\n出口\n商品名称\n报关金额\n币种\n导入数据",
+          "buttons": [
+            [
+              "通知",
+              false
+            ],
+            [
+              "系统设置",
+              false
+            ],
+            [
+              "查询",
+              false
+            ],
+            [
+              "自动匹配回单",
+              false
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              "导入数据",
+              false
+            ]
+          ],
+          "tables": [
+            {
+              "heads": [
+                "报关单号",
+                "回单号",
+                "进出口",
+                "商品",
+                "匹配",
+                "核销单",
+                "报关日期",
+                "金额"
+              ],
+              "rows": [
+                "UIQA530-CD-01 UIQA530-CR-01 出口 UIQA530 验收围巾 01 未匹配 - - CNY 102.50",
+                "UIQA530-CD-02 UIQA530-CR-02 出口 UIQA530 验收围巾 02 未匹配 - - CNY 112.86",
+                "UIQA530-CD-03 UIQA530-CR-03 出口 UIQA530 验收围巾 03 未匹配 - - CNY 123.24",
+                "UIQA530-CD-04 UIQA530-CR-04 出口 UIQA530 验收围巾 04 未匹配 - - CNY 133.64",
+                "UIQA530-CD-05 UIQA530-CR-05 出口 UIQA530 验收围巾 05 未匹配 - - CNY 144.06",
+                "UIQA530-CD-06 UIQA530-CR-06 出口 UIQA530 验收围巾 06 未匹配 - - CNY 154.50",
+                "UIQA530-CD-07 UIQA530-CR-07 出口 UIQA530 验收围巾 07 未匹配 - - CNY 164.96",
+                "UIQA530-CD-08 UIQA530-CR-08 出口 UIQA530 验收围巾 08 未匹配 - - CNY 175.44",
+                "UIQA530-CD-09 UIQA530-CR-09 出口 UIQA530 验收围巾 09 未匹配 - - CNY 185.94",
+                "UIQA530-CD-10 UIQA530-CR-10 出口 UIQA530 验收围巾 10 未匹配 - - CNY 196.46",
+                "UIQA530-CD-11 UIQA530-CR-11 出口 UIQA530 验收围巾 11 未匹配 - - CNY 207.00",
+                "UIQA530-CD-12 UIQA530-CR-12 出口 UIQA530 验收围巾 12 未匹配 - - CNY 217.56",
+                "UIQA530-CD-13 UIQA530-CR-13 出口 UIQA530 验收围巾 13 未匹配 - - CNY 228.14",
+                "UIQA530-CD-14 UIQA530-CR-14 出口 UIQA530 验收围巾 14 未匹配 - - CNY 238.74",
+                "UIQA530-CD-15 UIQA530-CR-15 出口 UIQA530 验收围巾 15 未匹配 - - CNY 249.36",
+                "UIQA530-CD-16 UIQA530-CR-16 出口 UIQA530 验收围巾 16 未匹配 - - CNY 260.00",
+                "UIQA530-CD-17 UIQA530-CR-17 出口 UIQA530 验收围巾 17 未匹配 - - CNY 270.66",
+                "UIQA530-CD-18 UIQA530-CR-18 出口 UIQA530 验收围巾 18 未匹配 - - CNY 281.34",
+                "UIQA530-CD-19 UIQA530-CR-19 出口 UIQA530 验收围巾 19 未匹配 - - CNY 292.04",
+                "UIQA530-CD-20 UIQA530-CR-20 出口 UIQA530 验收围巾 20 未匹配 - - CNY 302.76",
+                "UIQA530-CD-21 UIQA530-CR-21 出口 UIQA530 验收围巾 21 未匹配 - - CNY 313.50"
+              ],
+              "pager": "共 21 条\n1\n50 条/页",
+              "sorting": 0
+            },
+            {
+              "heads": [
+                "批次号",
+                "来源",
+                "导入日期",
+                "记录数",
+                "状态"
+              ],
+              "rows": [
+                "UIQA530-PORT-01 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-02 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-03 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-04 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-05 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-06 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-07 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-08 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-09 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-10 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-11 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-12 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-13 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-14 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-15 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-16 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-17 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-18 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-19 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-20 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-21 UIQA531 模拟口岸 2026-12-18 1 已导入"
+              ],
+              "pager": "共 21 条\n1\n50 条/页",
+              "sorting": 0
+            }
+          ]
+        },
+        "beforeShot": "screenshots/port-0-before-1280.png",
+        "first": {
+          "route": "/finance/port-data",
+          "size": [
+            1280,
+            720
+          ],
+          "body": "业务模块\n\n口岸数据\n进出口报关数据查询\n报关单号\n报关回单号\n进出口\n全部\n查询\n自动匹配回单\n报关单号\t回单号\t进出口\t商品\t匹配\t核销单\t报关日期\t金额\n\n报关单号\n\t\n回单号\n\t\n进出口\n\t\n商品\n\t\n匹配\n\t\n核销单\n\t\n报关日期\n\t\n金额\n\nUIQA530-CD-01\tUIQA530-CR-01\t出口\tUIQA530 验收围巾 01\t未匹配\t-\t-\tCNY 102.50\nUIQA530-CD-02\tUIQA530-CR-02\t出口\tUIQA530 验收围巾 02\t未匹配\t-\t-\tCNY 112.86\nUIQA530-CD-03\tUIQA530-CR-03\t出口\tUIQA530 验收围巾 03\t未匹配\t-\t-\tCNY 123.24\nUIQA530-CD-04\tUIQA530-CR-04\t出口\tUIQA530 验收围巾 04\t未匹配\t-\t-\tCNY 133.64\nUIQA530-CD-05\tUIQA530-CR-05\t出口\tUIQA530 验收围巾 05\t未匹配\t-\t-\tCNY 144.06\nUIQA530-CD-06\tUIQA530-CR-06\t出口\tUIQA530 验收围巾 06\t未匹配\t-\t-\tCNY 154.50\nUIQA530-CD-07\tUIQA530-CR-07\t出口\tUIQA530 验收围巾 07\t未匹配\t-\t-\tCNY 164.96\nUIQA530-CD-08\tUIQA530-CR-08\t出口\tUIQA530 验收围巾 08\t未匹配\t-\t-\tCNY 175.44\nUIQA530-CD-09\tUIQA530-CR-09\t出口\tUIQA530 验收围巾 09\t未匹配\t-\t-\tCNY 185.94\nUIQA530-CD-10\tUIQA530-CR-10\t出口\tUIQA530 验收围巾 10\t未匹配\t-\t-\tCNY 196.46\nUIQA530-CD-11\tUIQA530-CR-11\t出口\tUIQA530 验收围巾 11\t未匹配\t-\t-\tCNY 207.00\nUIQA530-CD-12\tUIQA530-CR-12\t出口\tUIQA530 验收围巾 12\t未匹配\t-\t-\tCNY 217.56\nUIQA530-CD-13\tUIQA530-CR-13\t出口\tUIQA530 验收围巾 13\t未匹配\t-\t-\tCNY 228.14\nUIQA530-CD-14\tUIQA530-CR-14\t出口\tUIQA530 验收围巾 14\t未匹配\t-\t-\tCNY 238.74\nUIQA530-CD-15\tUIQA530-CR-15\t出口\tUIQA530 验收围巾 15\t未匹配\t-\t-\tCNY 249.36\nUIQA530-CD-16\tUIQA530-CR-16\t出口\tUIQA530 验收围巾 16\t未匹配\t-\t-\tCNY 260.00\nUIQA530-CD-17\tUIQA530-CR-17\t出口\tUIQA530 验收围巾 17\t未匹配\t-\t-\tCNY 270.66\nUIQA530-CD-18\tUIQA530-CR-18\t出口\tUIQA530 验收围巾 18\t未匹配\t-\t-\tCNY 281.34\nUIQA530-CD-19\tUIQA530-CR-19\t出口\tUIQA530 验收围巾 19\t未匹配\t-\t-\tCNY 292.04\nUIQA530-CD-20\tUIQA530-CR-20\t出口\tUIQA530 验收围巾 20\t未匹配\t-\t-\tCNY 302.76\n共 21 条\n1\n2\n20 条/页\n20 条/页\n报关数据 21 条\n导入批次记录\n批次号\t来源\t导入日期\t记录数\t状态\n\n批次号\n\t\n来源\n\t\n导入日期\n\t\n记录数\n\t\n状态\n\nUIQA530-PORT-01\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-02\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-03\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-04\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-05\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-06\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-07\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-08\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-09\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-10\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-11\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-12\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-13\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-14\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-15\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-16\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-17\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-18\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-19\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-20\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-21\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\n共 21 条\n1\n50 条/页\n导入口岸数据\n批次号\n数据来源\n导入日期\n报关数据明细\n报关单号\n报关回单号\n进出口类型\n出口\n商品名称\n报关金额\n币种\n导入数据",
+          "buttons": [
+            [
+              "通知",
+              false
+            ],
+            [
+              "系统设置",
+              false
+            ],
+            [
+              "查询",
+              false
+            ],
+            [
+              "自动匹配回单",
+              false
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              null,
+              false
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              "导入数据",
+              false
+            ]
+          ],
+          "tables": [
+            {
+              "heads": [
+                "报关单号",
+                "回单号",
+                "进出口",
+                "商品",
+                "匹配",
+                "核销单",
+                "报关日期",
+                "金额"
+              ],
+              "rows": [
+                "UIQA530-CD-01 UIQA530-CR-01 出口 UIQA530 验收围巾 01 未匹配 - - CNY 102.50",
+                "UIQA530-CD-02 UIQA530-CR-02 出口 UIQA530 验收围巾 02 未匹配 - - CNY 112.86",
+                "UIQA530-CD-03 UIQA530-CR-03 出口 UIQA530 验收围巾 03 未匹配 - - CNY 123.24",
+                "UIQA530-CD-04 UIQA530-CR-04 出口 UIQA530 验收围巾 04 未匹配 - - CNY 133.64",
+                "UIQA530-CD-05 UIQA530-CR-05 出口 UIQA530 验收围巾 05 未匹配 - - CNY 144.06",
+                "UIQA530-CD-06 UIQA530-CR-06 出口 UIQA530 验收围巾 06 未匹配 - - CNY 154.50",
+                "UIQA530-CD-07 UIQA530-CR-07 出口 UIQA530 验收围巾 07 未匹配 - - CNY 164.96",
+                "UIQA530-CD-08 UIQA530-CR-08 出口 UIQA530 验收围巾 08 未匹配 - - CNY 175.44",
+                "UIQA530-CD-09 UIQA530-CR-09 出口 UIQA530 验收围巾 09 未匹配 - - CNY 185.94",
+                "UIQA530-CD-10 UIQA530-CR-10 出口 UIQA530 验收围巾 10 未匹配 - - CNY 196.46",
+                "UIQA530-CD-11 UIQA530-CR-11 出口 UIQA530 验收围巾 11 未匹配 - - CNY 207.00",
+                "UIQA530-CD-12 UIQA530-CR-12 出口 UIQA530 验收围巾 12 未匹配 - - CNY 217.56",
+                "UIQA530-CD-13 UIQA530-CR-13 出口 UIQA530 验收围巾 13 未匹配 - - CNY 228.14",
+                "UIQA530-CD-14 UIQA530-CR-14 出口 UIQA530 验收围巾 14 未匹配 - - CNY 238.74",
+                "UIQA530-CD-15 UIQA530-CR-15 出口 UIQA530 验收围巾 15 未匹配 - - CNY 249.36",
+                "UIQA530-CD-16 UIQA530-CR-16 出口 UIQA530 验收围巾 16 未匹配 - - CNY 260.00",
+                "UIQA530-CD-17 UIQA530-CR-17 出口 UIQA530 验收围巾 17 未匹配 - - CNY 270.66",
+                "UIQA530-CD-18 UIQA530-CR-18 出口 UIQA530 验收围巾 18 未匹配 - - CNY 281.34",
+                "UIQA530-CD-19 UIQA530-CR-19 出口 UIQA530 验收围巾 19 未匹配 - - CNY 292.04",
+                "UIQA530-CD-20 UIQA530-CR-20 出口 UIQA530 验收围巾 20 未匹配 - - CNY 302.76"
+              ],
+              "pager": "共 21 条\n1\n2\n20 条/页\n20 条/页",
+              "sorting": 0
+            },
+            {
+              "heads": [
+                "批次号",
+                "来源",
+                "导入日期",
+                "记录数",
+                "状态"
+              ],
+              "rows": [
+                "UIQA530-PORT-01 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-02 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-03 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-04 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-05 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-06 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-07 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-08 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-09 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-10 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-11 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-12 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-13 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-14 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-15 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-16 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-17 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-18 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-19 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-20 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-21 UIQA531 模拟口岸 2026-12-18 1 已导入"
+              ],
+              "pager": "共 21 条\n1\n50 条/页",
+              "sorting": 0
+            }
+          ]
+        },
+        "firstShot": "screenshots/port-0-first-1280.png",
+        "last": {
+          "route": "/finance/port-data?port_records_page=2",
+          "size": [
+            1280,
+            720
+          ],
+          "body": "业务模块\n\n口岸数据\n进出口报关数据查询\n报关单号\n报关回单号\n进出口\n全部\n查询\n自动匹配回单\n报关单号\t回单号\t进出口\t商品\t匹配\t核销单\t报关日期\t金额\n\n报关单号\n\t\n回单号\n\t\n进出口\n\t\n商品\n\t\n匹配\n\t\n核销单\n\t\n报关日期\n\t\n金额\n\nUIQA530-CD-21\tUIQA530-CR-21\t出口\tUIQA530 验收围巾 21\t未匹配\t-\t-\tCNY 313.50\n共 21 条\n1\n2\n20 条/页\n报关数据 21 条\n导入批次记录\n批次号\t来源\t导入日期\t记录数\t状态\n\n批次号\n\t\n来源\n\t\n导入日期\n\t\n记录数\n\t\n状态\n\nUIQA530-PORT-01\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-02\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-03\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-04\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-05\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-06\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-07\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-08\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-09\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-10\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-11\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-12\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-13\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-14\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-15\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-16\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-17\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-18\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-19\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-20\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-21\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\n共 21 条\n1\n50 条/页\n导入口岸数据\n批次号\n数据来源\n导入日期\n报关数据明细\n报关单号\n报关回单号\n进出口类型\n出口\n商品名称\n报关金额\n币种\n导入数据",
+          "buttons": [
+            [
+              "通知",
+              false
+            ],
+            [
+              "系统设置",
+              false
+            ],
+            [
+              "查询",
+              false
+            ],
+            [
+              "自动匹配回单",
+              false
+            ],
+            [
+              null,
+              false
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              "导入数据",
+              false
+            ]
+          ],
+          "tables": [
+            {
+              "heads": [
+                "报关单号",
+                "回单号",
+                "进出口",
+                "商品",
+                "匹配",
+                "核销单",
+                "报关日期",
+                "金额"
+              ],
+              "rows": [
+                "UIQA530-CD-21 UIQA530-CR-21 出口 UIQA530 验收围巾 21 未匹配 - - CNY 313.50"
+              ],
+              "pager": "共 21 条\n1\n2\n20 条/页",
+              "sorting": 0
+            },
+            {
+              "heads": [
+                "批次号",
+                "来源",
+                "导入日期",
+                "记录数",
+                "状态"
+              ],
+              "rows": [
+                "UIQA530-PORT-01 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-02 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-03 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-04 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-05 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-06 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-07 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-08 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-09 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-10 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-11 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-12 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-13 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-14 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-15 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-16 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-17 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-18 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-19 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-20 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-21 UIQA531 模拟口岸 2026-12-18 1 已导入"
+              ],
+              "pager": "共 21 条\n1\n50 条/页",
+              "sorting": 0
+            }
+          ]
+        },
+        "lastShot": "screenshots/port-0-last-1280.png",
+        "reset": {
+          "route": "/finance/port-data",
+          "size": [
+            1280,
+            720
+          ],
+          "body": "业务模块\n\n口岸数据\n进出口报关数据查询\n报关单号\n报关回单号\n进出口\n全部\n查询\n自动匹配回单\n报关单号\t回单号\t进出口\t商品\t匹配\t核销单\t报关日期\t金额\n\n报关单号\n\t\n回单号\n\t\n进出口\n\t\n商品\n\t\n匹配\n\t\n核销单\n\t\n报关日期\n\t\n金额\n\nUIQA530-CD-01\tUIQA530-CR-01\t出口\tUIQA530 验收围巾 01\t未匹配\t-\t-\tCNY 102.50\nUIQA530-CD-02\tUIQA530-CR-02\t出口\tUIQA530 验收围巾 02\t未匹配\t-\t-\tCNY 112.86\nUIQA530-CD-03\tUIQA530-CR-03\t出口\tUIQA530 验收围巾 03\t未匹配\t-\t-\tCNY 123.24\nUIQA530-CD-04\tUIQA530-CR-04\t出口\tUIQA530 验收围巾 04\t未匹配\t-\t-\tCNY 133.64\nUIQA530-CD-05\tUIQA530-CR-05\t出口\tUIQA530 验收围巾 05\t未匹配\t-\t-\tCNY 144.06\nUIQA530-CD-06\tUIQA530-CR-06\t出口\tUIQA530 验收围巾 06\t未匹配\t-\t-\tCNY 154.50\nUIQA530-CD-07\tUIQA530-CR-07\t出口\tUIQA530 验收围巾 07\t未匹配\t-\t-\tCNY 164.96\nUIQA530-CD-08\tUIQA530-CR-08\t出口\tUIQA530 验收围巾 08\t未匹配\t-\t-\tCNY 175.44\nUIQA530-CD-09\tUIQA530-CR-09\t出口\tUIQA530 验收围巾 09\t未匹配\t-\t-\tCNY 185.94\nUIQA530-CD-10\tUIQA530-CR-10\t出口\tUIQA530 验收围巾 10\t未匹配\t-\t-\tCNY 196.46\nUIQA530-CD-11\tUIQA530-CR-11\t出口\tUIQA530 验收围巾 11\t未匹配\t-\t-\tCNY 207.00\nUIQA530-CD-12\tUIQA530-CR-12\t出口\tUIQA530 验收围巾 12\t未匹配\t-\t-\tCNY 217.56\nUIQA530-CD-13\tUIQA530-CR-13\t出口\tUIQA530 验收围巾 13\t未匹配\t-\t-\tCNY 228.14\nUIQA530-CD-14\tUIQA530-CR-14\t出口\tUIQA530 验收围巾 14\t未匹配\t-\t-\tCNY 238.74\nUIQA530-CD-15\tUIQA530-CR-15\t出口\tUIQA530 验收围巾 15\t未匹配\t-\t-\tCNY 249.36\nUIQA530-CD-16\tUIQA530-CR-16\t出口\tUIQA530 验收围巾 16\t未匹配\t-\t-\tCNY 260.00\nUIQA530-CD-17\tUIQA530-CR-17\t出口\tUIQA530 验收围巾 17\t未匹配\t-\t-\tCNY 270.66\nUIQA530-CD-18\tUIQA530-CR-18\t出口\tUIQA530 验收围巾 18\t未匹配\t-\t-\tCNY 281.34\nUIQA530-CD-19\tUIQA530-CR-19\t出口\tUIQA530 验收围巾 19\t未匹配\t-\t-\tCNY 292.04\nUIQA530-CD-20\tUIQA530-CR-20\t出口\tUIQA530 验收围巾 20\t未匹配\t-\t-\tCNY 302.76\nUIQA530-CD-21\tUIQA530-CR-21\t出口\tUIQA530 验收围巾 21\t未匹配\t-\t-\tCNY 313.50\n共 21 条\n1\n50 条/页\n50 条/页\n报关数据 21 条\n导入批次记录\n批次号\t来源\t导入日期\t记录数\t状态\n\n批次号\n\t\n来源\n\t\n导入日期\n\t\n记录数\n\t\n状态\n\nUIQA530-PORT-01\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-02\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-03\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-04\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-05\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-06\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-07\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-08\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-09\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-10\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-11\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-12\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-13\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-14\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-15\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-16\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-17\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-18\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-19\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-20\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-21\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\n共 21 条\n1\n50 条/页\n导入口岸数据\n批次号\n数据来源\n导入日期\n报关数据明细\n报关单号\n报关回单号\n进出口类型\n出口\n商品名称\n报关金额\n币种\n导入数据",
+          "buttons": [
+            [
+              "通知",
+              false
+            ],
+            [
+              "系统设置",
+              false
+            ],
+            [
+              "查询",
+              false
+            ],
+            [
+              "自动匹配回单",
+              false
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              "导入数据",
+              false
+            ]
+          ],
+          "tables": [
+            {
+              "heads": [
+                "报关单号",
+                "回单号",
+                "进出口",
+                "商品",
+                "匹配",
+                "核销单",
+                "报关日期",
+                "金额"
+              ],
+              "rows": [
+                "UIQA530-CD-01 UIQA530-CR-01 出口 UIQA530 验收围巾 01 未匹配 - - CNY 102.50",
+                "UIQA530-CD-02 UIQA530-CR-02 出口 UIQA530 验收围巾 02 未匹配 - - CNY 112.86",
+                "UIQA530-CD-03 UIQA530-CR-03 出口 UIQA530 验收围巾 03 未匹配 - - CNY 123.24",
+                "UIQA530-CD-04 UIQA530-CR-04 出口 UIQA530 验收围巾 04 未匹配 - - CNY 133.64",
+                "UIQA530-CD-05 UIQA530-CR-05 出口 UIQA530 验收围巾 05 未匹配 - - CNY 144.06",
+                "UIQA530-CD-06 UIQA530-CR-06 出口 UIQA530 验收围巾 06 未匹配 - - CNY 154.50",
+                "UIQA530-CD-07 UIQA530-CR-07 出口 UIQA530 验收围巾 07 未匹配 - - CNY 164.96",
+                "UIQA530-CD-08 UIQA530-CR-08 出口 UIQA530 验收围巾 08 未匹配 - - CNY 175.44",
+                "UIQA530-CD-09 UIQA530-CR-09 出口 UIQA530 验收围巾 09 未匹配 - - CNY 185.94",
+                "UIQA530-CD-10 UIQA530-CR-10 出口 UIQA530 验收围巾 10 未匹配 - - CNY 196.46",
+                "UIQA530-CD-11 UIQA530-CR-11 出口 UIQA530 验收围巾 11 未匹配 - - CNY 207.00",
+                "UIQA530-CD-12 UIQA530-CR-12 出口 UIQA530 验收围巾 12 未匹配 - - CNY 217.56",
+                "UIQA530-CD-13 UIQA530-CR-13 出口 UIQA530 验收围巾 13 未匹配 - - CNY 228.14",
+                "UIQA530-CD-14 UIQA530-CR-14 出口 UIQA530 验收围巾 14 未匹配 - - CNY 238.74",
+                "UIQA530-CD-15 UIQA530-CR-15 出口 UIQA530 验收围巾 15 未匹配 - - CNY 249.36",
+                "UIQA530-CD-16 UIQA530-CR-16 出口 UIQA530 验收围巾 16 未匹配 - - CNY 260.00",
+                "UIQA530-CD-17 UIQA530-CR-17 出口 UIQA530 验收围巾 17 未匹配 - - CNY 270.66",
+                "UIQA530-CD-18 UIQA530-CR-18 出口 UIQA530 验收围巾 18 未匹配 - - CNY 281.34",
+                "UIQA530-CD-19 UIQA530-CR-19 出口 UIQA530 验收围巾 19 未匹配 - - CNY 292.04",
+                "UIQA530-CD-20 UIQA530-CR-20 出口 UIQA530 验收围巾 20 未匹配 - - CNY 302.76",
+                "UIQA530-CD-21 UIQA530-CR-21 出口 UIQA530 验收围巾 21 未匹配 - - CNY 313.50"
+              ],
+              "pager": "共 21 条\n1\n50 条/页\n50 条/页",
+              "sorting": 0
+            },
+            {
+              "heads": [
+                "批次号",
+                "来源",
+                "导入日期",
+                "记录数",
+                "状态"
+              ],
+              "rows": [
+                "UIQA530-PORT-01 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-02 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-03 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-04 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-05 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-06 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-07 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-08 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-09 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-10 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-11 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-12 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-13 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-14 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-15 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-16 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-17 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-18 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-19 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-20 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-21 UIQA531 模拟口岸 2026-12-18 1 已导入"
+              ],
+              "pager": "共 21 条\n1\n50 条/页",
+              "sorting": 0
+            }
+          ]
+        },
+        "resetShot": "screenshots/port-0-reset-1280.png"
+      },
+      {
+        "index": 1,
+        "before": {
+          "route": "/finance/port-data",
+          "size": [
+            1280,
+            720
+          ],
+          "body": "业务模块\n\n口岸数据\n进出口报关数据查询\n报关单号\n报关回单号\n进出口\n全部\n查询\n自动匹配回单\n报关单号\t回单号\t进出口\t商品\t匹配\t核销单\t报关日期\t金额\n\n报关单号\n\t\n回单号\n\t\n进出口\n\t\n商品\n\t\n匹配\n\t\n核销单\n\t\n报关日期\n\t\n金额\n\nUIQA530-CD-01\tUIQA530-CR-01\t出口\tUIQA530 验收围巾 01\t未匹配\t-\t-\tCNY 102.50\nUIQA530-CD-02\tUIQA530-CR-02\t出口\tUIQA530 验收围巾 02\t未匹配\t-\t-\tCNY 112.86\nUIQA530-CD-03\tUIQA530-CR-03\t出口\tUIQA530 验收围巾 03\t未匹配\t-\t-\tCNY 123.24\nUIQA530-CD-04\tUIQA530-CR-04\t出口\tUIQA530 验收围巾 04\t未匹配\t-\t-\tCNY 133.64\nUIQA530-CD-05\tUIQA530-CR-05\t出口\tUIQA530 验收围巾 05\t未匹配\t-\t-\tCNY 144.06\nUIQA530-CD-06\tUIQA530-CR-06\t出口\tUIQA530 验收围巾 06\t未匹配\t-\t-\tCNY 154.50\nUIQA530-CD-07\tUIQA530-CR-07\t出口\tUIQA530 验收围巾 07\t未匹配\t-\t-\tCNY 164.96\nUIQA530-CD-08\tUIQA530-CR-08\t出口\tUIQA530 验收围巾 08\t未匹配\t-\t-\tCNY 175.44\nUIQA530-CD-09\tUIQA530-CR-09\t出口\tUIQA530 验收围巾 09\t未匹配\t-\t-\tCNY 185.94\nUIQA530-CD-10\tUIQA530-CR-10\t出口\tUIQA530 验收围巾 10\t未匹配\t-\t-\tCNY 196.46\nUIQA530-CD-11\tUIQA530-CR-11\t出口\tUIQA530 验收围巾 11\t未匹配\t-\t-\tCNY 207.00\nUIQA530-CD-12\tUIQA530-CR-12\t出口\tUIQA530 验收围巾 12\t未匹配\t-\t-\tCNY 217.56\nUIQA530-CD-13\tUIQA530-CR-13\t出口\tUIQA530 验收围巾 13\t未匹配\t-\t-\tCNY 228.14\nUIQA530-CD-14\tUIQA530-CR-14\t出口\tUIQA530 验收围巾 14\t未匹配\t-\t-\tCNY 238.74\nUIQA530-CD-15\tUIQA530-CR-15\t出口\tUIQA530 验收围巾 15\t未匹配\t-\t-\tCNY 249.36\nUIQA530-CD-16\tUIQA530-CR-16\t出口\tUIQA530 验收围巾 16\t未匹配\t-\t-\tCNY 260.00\nUIQA530-CD-17\tUIQA530-CR-17\t出口\tUIQA530 验收围巾 17\t未匹配\t-\t-\tCNY 270.66\nUIQA530-CD-18\tUIQA530-CR-18\t出口\tUIQA530 验收围巾 18\t未匹配\t-\t-\tCNY 281.34\nUIQA530-CD-19\tUIQA530-CR-19\t出口\tUIQA530 验收围巾 19\t未匹配\t-\t-\tCNY 292.04\nUIQA530-CD-20\tUIQA530-CR-20\t出口\tUIQA530 验收围巾 20\t未匹配\t-\t-\tCNY 302.76\nUIQA530-CD-21\tUIQA530-CR-21\t出口\tUIQA530 验收围巾 21\t未匹配\t-\t-\tCNY 313.50\n共 21 条\n1\n50 条/页\n50 条/页\n报关数据 21 条\n导入批次记录\n批次号\t来源\t导入日期\t记录数\t状态\n\n批次号\n\t\n来源\n\t\n导入日期\n\t\n记录数\n\t\n状态\n\nUIQA530-PORT-01\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-02\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-03\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-04\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-05\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-06\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-07\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-08\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-09\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-10\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-11\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-12\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-13\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-14\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-15\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-16\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-17\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-18\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-19\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-20\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-21\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\n共 21 条\n1\n50 条/页\n导入口岸数据\n批次号\n数据来源\n导入日期\n报关数据明细\n报关单号\n报关回单号\n进出口类型\n出口\n商品名称\n报关金额\n币种\n导入数据",
+          "buttons": [
+            [
+              "通知",
+              false
+            ],
+            [
+              "系统设置",
+              false
+            ],
+            [
+              "查询",
+              false
+            ],
+            [
+              "自动匹配回单",
+              false
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              "导入数据",
+              false
+            ]
+          ],
+          "tables": [
+            {
+              "heads": [
+                "报关单号",
+                "回单号",
+                "进出口",
+                "商品",
+                "匹配",
+                "核销单",
+                "报关日期",
+                "金额"
+              ],
+              "rows": [
+                "UIQA530-CD-01 UIQA530-CR-01 出口 UIQA530 验收围巾 01 未匹配 - - CNY 102.50",
+                "UIQA530-CD-02 UIQA530-CR-02 出口 UIQA530 验收围巾 02 未匹配 - - CNY 112.86",
+                "UIQA530-CD-03 UIQA530-CR-03 出口 UIQA530 验收围巾 03 未匹配 - - CNY 123.24",
+                "UIQA530-CD-04 UIQA530-CR-04 出口 UIQA530 验收围巾 04 未匹配 - - CNY 133.64",
+                "UIQA530-CD-05 UIQA530-CR-05 出口 UIQA530 验收围巾 05 未匹配 - - CNY 144.06",
+                "UIQA530-CD-06 UIQA530-CR-06 出口 UIQA530 验收围巾 06 未匹配 - - CNY 154.50",
+                "UIQA530-CD-07 UIQA530-CR-07 出口 UIQA530 验收围巾 07 未匹配 - - CNY 164.96",
+                "UIQA530-CD-08 UIQA530-CR-08 出口 UIQA530 验收围巾 08 未匹配 - - CNY 175.44",
+                "UIQA530-CD-09 UIQA530-CR-09 出口 UIQA530 验收围巾 09 未匹配 - - CNY 185.94",
+                "UIQA530-CD-10 UIQA530-CR-10 出口 UIQA530 验收围巾 10 未匹配 - - CNY 196.46",
+                "UIQA530-CD-11 UIQA530-CR-11 出口 UIQA530 验收围巾 11 未匹配 - - CNY 207.00",
+                "UIQA530-CD-12 UIQA530-CR-12 出口 UIQA530 验收围巾 12 未匹配 - - CNY 217.56",
+                "UIQA530-CD-13 UIQA530-CR-13 出口 UIQA530 验收围巾 13 未匹配 - - CNY 228.14",
+                "UIQA530-CD-14 UIQA530-CR-14 出口 UIQA530 验收围巾 14 未匹配 - - CNY 238.74",
+                "UIQA530-CD-15 UIQA530-CR-15 出口 UIQA530 验收围巾 15 未匹配 - - CNY 249.36",
+                "UIQA530-CD-16 UIQA530-CR-16 出口 UIQA530 验收围巾 16 未匹配 - - CNY 260.00",
+                "UIQA530-CD-17 UIQA530-CR-17 出口 UIQA530 验收围巾 17 未匹配 - - CNY 270.66",
+                "UIQA530-CD-18 UIQA530-CR-18 出口 UIQA530 验收围巾 18 未匹配 - - CNY 281.34",
+                "UIQA530-CD-19 UIQA530-CR-19 出口 UIQA530 验收围巾 19 未匹配 - - CNY 292.04",
+                "UIQA530-CD-20 UIQA530-CR-20 出口 UIQA530 验收围巾 20 未匹配 - - CNY 302.76",
+                "UIQA530-CD-21 UIQA530-CR-21 出口 UIQA530 验收围巾 21 未匹配 - - CNY 313.50"
+              ],
+              "pager": "共 21 条\n1\n50 条/页\n50 条/页",
+              "sorting": 0
+            },
+            {
+              "heads": [
+                "批次号",
+                "来源",
+                "导入日期",
+                "记录数",
+                "状态"
+              ],
+              "rows": [
+                "UIQA530-PORT-01 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-02 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-03 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-04 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-05 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-06 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-07 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-08 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-09 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-10 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-11 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-12 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-13 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-14 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-15 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-16 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-17 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-18 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-19 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-20 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-21 UIQA531 模拟口岸 2026-12-18 1 已导入"
+              ],
+              "pager": "共 21 条\n1\n50 条/页",
+              "sorting": 0
+            }
+          ]
+        },
+        "beforeShot": "screenshots/port-1-before-1280.png",
+        "first": {
+          "route": "/finance/port-data",
+          "size": [
+            1280,
+            720
+          ],
+          "body": "业务模块\n\n口岸数据\n进出口报关数据查询\n报关单号\n报关回单号\n进出口\n全部\n查询\n自动匹配回单\n报关单号\t回单号\t进出口\t商品\t匹配\t核销单\t报关日期\t金额\n\n报关单号\n\t\n回单号\n\t\n进出口\n\t\n商品\n\t\n匹配\n\t\n核销单\n\t\n报关日期\n\t\n金额\n\nUIQA530-CD-01\tUIQA530-CR-01\t出口\tUIQA530 验收围巾 01\t未匹配\t-\t-\tCNY 102.50\nUIQA530-CD-02\tUIQA530-CR-02\t出口\tUIQA530 验收围巾 02\t未匹配\t-\t-\tCNY 112.86\nUIQA530-CD-03\tUIQA530-CR-03\t出口\tUIQA530 验收围巾 03\t未匹配\t-\t-\tCNY 123.24\nUIQA530-CD-04\tUIQA530-CR-04\t出口\tUIQA530 验收围巾 04\t未匹配\t-\t-\tCNY 133.64\nUIQA530-CD-05\tUIQA530-CR-05\t出口\tUIQA530 验收围巾 05\t未匹配\t-\t-\tCNY 144.06\nUIQA530-CD-06\tUIQA530-CR-06\t出口\tUIQA530 验收围巾 06\t未匹配\t-\t-\tCNY 154.50\nUIQA530-CD-07\tUIQA530-CR-07\t出口\tUIQA530 验收围巾 07\t未匹配\t-\t-\tCNY 164.96\nUIQA530-CD-08\tUIQA530-CR-08\t出口\tUIQA530 验收围巾 08\t未匹配\t-\t-\tCNY 175.44\nUIQA530-CD-09\tUIQA530-CR-09\t出口\tUIQA530 验收围巾 09\t未匹配\t-\t-\tCNY 185.94\nUIQA530-CD-10\tUIQA530-CR-10\t出口\tUIQA530 验收围巾 10\t未匹配\t-\t-\tCNY 196.46\nUIQA530-CD-11\tUIQA530-CR-11\t出口\tUIQA530 验收围巾 11\t未匹配\t-\t-\tCNY 207.00\nUIQA530-CD-12\tUIQA530-CR-12\t出口\tUIQA530 验收围巾 12\t未匹配\t-\t-\tCNY 217.56\nUIQA530-CD-13\tUIQA530-CR-13\t出口\tUIQA530 验收围巾 13\t未匹配\t-\t-\tCNY 228.14\nUIQA530-CD-14\tUIQA530-CR-14\t出口\tUIQA530 验收围巾 14\t未匹配\t-\t-\tCNY 238.74\nUIQA530-CD-15\tUIQA530-CR-15\t出口\tUIQA530 验收围巾 15\t未匹配\t-\t-\tCNY 249.36\nUIQA530-CD-16\tUIQA530-CR-16\t出口\tUIQA530 验收围巾 16\t未匹配\t-\t-\tCNY 260.00\nUIQA530-CD-17\tUIQA530-CR-17\t出口\tUIQA530 验收围巾 17\t未匹配\t-\t-\tCNY 270.66\nUIQA530-CD-18\tUIQA530-CR-18\t出口\tUIQA530 验收围巾 18\t未匹配\t-\t-\tCNY 281.34\nUIQA530-CD-19\tUIQA530-CR-19\t出口\tUIQA530 验收围巾 19\t未匹配\t-\t-\tCNY 292.04\nUIQA530-CD-20\tUIQA530-CR-20\t出口\tUIQA530 验收围巾 20\t未匹配\t-\t-\tCNY 302.76\nUIQA530-CD-21\tUIQA530-CR-21\t出口\tUIQA530 验收围巾 21\t未匹配\t-\t-\tCNY 313.50\n共 21 条\n1\n50 条/页\n报关数据 21 条\n导入批次记录\n批次号\t来源\t导入日期\t记录数\t状态\n\n批次号\n\t\n来源\n\t\n导入日期\n\t\n记录数\n\t\n状态\n\nUIQA530-PORT-01\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-02\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-03\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-04\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-05\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-06\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-07\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-08\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-09\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-10\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-11\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-12\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-13\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-14\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-15\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-16\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-17\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-18\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-19\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-20\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\n共 21 条\n1\n2\n20 条/页\n20 条/页\n导入口岸数据\n批次号\n数据来源\n导入日期\n报关数据明细\n报关单号\n报关回单号\n进出口类型\n出口\n商品名称\n报关金额\n币种\n导入数据",
+          "buttons": [
+            [
+              "通知",
+              false
+            ],
+            [
+              "系统设置",
+              false
+            ],
+            [
+              "查询",
+              false
+            ],
+            [
+              "自动匹配回单",
+              false
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              null,
+              false
+            ],
+            [
+              "导入数据",
+              false
+            ]
+          ],
+          "tables": [
+            {
+              "heads": [
+                "报关单号",
+                "回单号",
+                "进出口",
+                "商品",
+                "匹配",
+                "核销单",
+                "报关日期",
+                "金额"
+              ],
+              "rows": [
+                "UIQA530-CD-01 UIQA530-CR-01 出口 UIQA530 验收围巾 01 未匹配 - - CNY 102.50",
+                "UIQA530-CD-02 UIQA530-CR-02 出口 UIQA530 验收围巾 02 未匹配 - - CNY 112.86",
+                "UIQA530-CD-03 UIQA530-CR-03 出口 UIQA530 验收围巾 03 未匹配 - - CNY 123.24",
+                "UIQA530-CD-04 UIQA530-CR-04 出口 UIQA530 验收围巾 04 未匹配 - - CNY 133.64",
+                "UIQA530-CD-05 UIQA530-CR-05 出口 UIQA530 验收围巾 05 未匹配 - - CNY 144.06",
+                "UIQA530-CD-06 UIQA530-CR-06 出口 UIQA530 验收围巾 06 未匹配 - - CNY 154.50",
+                "UIQA530-CD-07 UIQA530-CR-07 出口 UIQA530 验收围巾 07 未匹配 - - CNY 164.96",
+                "UIQA530-CD-08 UIQA530-CR-08 出口 UIQA530 验收围巾 08 未匹配 - - CNY 175.44",
+                "UIQA530-CD-09 UIQA530-CR-09 出口 UIQA530 验收围巾 09 未匹配 - - CNY 185.94",
+                "UIQA530-CD-10 UIQA530-CR-10 出口 UIQA530 验收围巾 10 未匹配 - - CNY 196.46",
+                "UIQA530-CD-11 UIQA530-CR-11 出口 UIQA530 验收围巾 11 未匹配 - - CNY 207.00",
+                "UIQA530-CD-12 UIQA530-CR-12 出口 UIQA530 验收围巾 12 未匹配 - - CNY 217.56",
+                "UIQA530-CD-13 UIQA530-CR-13 出口 UIQA530 验收围巾 13 未匹配 - - CNY 228.14",
+                "UIQA530-CD-14 UIQA530-CR-14 出口 UIQA530 验收围巾 14 未匹配 - - CNY 238.74",
+                "UIQA530-CD-15 UIQA530-CR-15 出口 UIQA530 验收围巾 15 未匹配 - - CNY 249.36",
+                "UIQA530-CD-16 UIQA530-CR-16 出口 UIQA530 验收围巾 16 未匹配 - - CNY 260.00",
+                "UIQA530-CD-17 UIQA530-CR-17 出口 UIQA530 验收围巾 17 未匹配 - - CNY 270.66",
+                "UIQA530-CD-18 UIQA530-CR-18 出口 UIQA530 验收围巾 18 未匹配 - - CNY 281.34",
+                "UIQA530-CD-19 UIQA530-CR-19 出口 UIQA530 验收围巾 19 未匹配 - - CNY 292.04",
+                "UIQA530-CD-20 UIQA530-CR-20 出口 UIQA530 验收围巾 20 未匹配 - - CNY 302.76",
+                "UIQA530-CD-21 UIQA530-CR-21 出口 UIQA530 验收围巾 21 未匹配 - - CNY 313.50"
+              ],
+              "pager": "共 21 条\n1\n50 条/页",
+              "sorting": 0
+            },
+            {
+              "heads": [
+                "批次号",
+                "来源",
+                "导入日期",
+                "记录数",
+                "状态"
+              ],
+              "rows": [
+                "UIQA530-PORT-01 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-02 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-03 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-04 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-05 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-06 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-07 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-08 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-09 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-10 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-11 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-12 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-13 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-14 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-15 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-16 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-17 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-18 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-19 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-20 UIQA531 模拟口岸 2026-12-18 1 已导入"
+              ],
+              "pager": "共 21 条\n1\n2\n20 条/页\n20 条/页",
+              "sorting": 0
+            }
+          ]
+        },
+        "firstShot": "screenshots/port-1-first-1280.png",
+        "last": {
+          "route": "/finance/port-data?port_batches_page=2",
+          "size": [
+            1280,
+            720
+          ],
+          "body": "业务模块\n\n口岸数据\n进出口报关数据查询\n报关单号\n报关回单号\n进出口\n全部\n查询\n自动匹配回单\n报关单号\t回单号\t进出口\t商品\t匹配\t核销单\t报关日期\t金额\n\n报关单号\n\t\n回单号\n\t\n进出口\n\t\n商品\n\t\n匹配\n\t\n核销单\n\t\n报关日期\n\t\n金额\n\nUIQA530-CD-01\tUIQA530-CR-01\t出口\tUIQA530 验收围巾 01\t未匹配\t-\t-\tCNY 102.50\nUIQA530-CD-02\tUIQA530-CR-02\t出口\tUIQA530 验收围巾 02\t未匹配\t-\t-\tCNY 112.86\nUIQA530-CD-03\tUIQA530-CR-03\t出口\tUIQA530 验收围巾 03\t未匹配\t-\t-\tCNY 123.24\nUIQA530-CD-04\tUIQA530-CR-04\t出口\tUIQA530 验收围巾 04\t未匹配\t-\t-\tCNY 133.64\nUIQA530-CD-05\tUIQA530-CR-05\t出口\tUIQA530 验收围巾 05\t未匹配\t-\t-\tCNY 144.06\nUIQA530-CD-06\tUIQA530-CR-06\t出口\tUIQA530 验收围巾 06\t未匹配\t-\t-\tCNY 154.50\nUIQA530-CD-07\tUIQA530-CR-07\t出口\tUIQA530 验收围巾 07\t未匹配\t-\t-\tCNY 164.96\nUIQA530-CD-08\tUIQA530-CR-08\t出口\tUIQA530 验收围巾 08\t未匹配\t-\t-\tCNY 175.44\nUIQA530-CD-09\tUIQA530-CR-09\t出口\tUIQA530 验收围巾 09\t未匹配\t-\t-\tCNY 185.94\nUIQA530-CD-10\tUIQA530-CR-10\t出口\tUIQA530 验收围巾 10\t未匹配\t-\t-\tCNY 196.46\nUIQA530-CD-11\tUIQA530-CR-11\t出口\tUIQA530 验收围巾 11\t未匹配\t-\t-\tCNY 207.00\nUIQA530-CD-12\tUIQA530-CR-12\t出口\tUIQA530 验收围巾 12\t未匹配\t-\t-\tCNY 217.56\nUIQA530-CD-13\tUIQA530-CR-13\t出口\tUIQA530 验收围巾 13\t未匹配\t-\t-\tCNY 228.14\nUIQA530-CD-14\tUIQA530-CR-14\t出口\tUIQA530 验收围巾 14\t未匹配\t-\t-\tCNY 238.74\nUIQA530-CD-15\tUIQA530-CR-15\t出口\tUIQA530 验收围巾 15\t未匹配\t-\t-\tCNY 249.36\nUIQA530-CD-16\tUIQA530-CR-16\t出口\tUIQA530 验收围巾 16\t未匹配\t-\t-\tCNY 260.00\nUIQA530-CD-17\tUIQA530-CR-17\t出口\tUIQA530 验收围巾 17\t未匹配\t-\t-\tCNY 270.66\nUIQA530-CD-18\tUIQA530-CR-18\t出口\tUIQA530 验收围巾 18\t未匹配\t-\t-\tCNY 281.34\nUIQA530-CD-19\tUIQA530-CR-19\t出口\tUIQA530 验收围巾 19\t未匹配\t-\t-\tCNY 292.04\nUIQA530-CD-20\tUIQA530-CR-20\t出口\tUIQA530 验收围巾 20\t未匹配\t-\t-\tCNY 302.76\nUIQA530-CD-21\tUIQA530-CR-21\t出口\tUIQA530 验收围巾 21\t未匹配\t-\t-\tCNY 313.50\n共 21 条\n1\n50 条/页\n报关数据 21 条\n导入批次记录\n批次号\t来源\t导入日期\t记录数\t状态\n\n批次号\n\t\n来源\n\t\n导入日期\n\t\n记录数\n\t\n状态\n\nUIQA530-PORT-21\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\n共 21 条\n1\n2\n20 条/页\n导入口岸数据\n批次号\n数据来源\n导入日期\n报关数据明细\n报关单号\n报关回单号\n进出口类型\n出口\n商品名称\n报关金额\n币种\n导入数据",
+          "buttons": [
+            [
+              "通知",
+              false
+            ],
+            [
+              "系统设置",
+              false
+            ],
+            [
+              "查询",
+              false
+            ],
+            [
+              "自动匹配回单",
+              false
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              null,
+              false
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              "导入数据",
+              false
+            ]
+          ],
+          "tables": [
+            {
+              "heads": [
+                "报关单号",
+                "回单号",
+                "进出口",
+                "商品",
+                "匹配",
+                "核销单",
+                "报关日期",
+                "金额"
+              ],
+              "rows": [
+                "UIQA530-CD-01 UIQA530-CR-01 出口 UIQA530 验收围巾 01 未匹配 - - CNY 102.50",
+                "UIQA530-CD-02 UIQA530-CR-02 出口 UIQA530 验收围巾 02 未匹配 - - CNY 112.86",
+                "UIQA530-CD-03 UIQA530-CR-03 出口 UIQA530 验收围巾 03 未匹配 - - CNY 123.24",
+                "UIQA530-CD-04 UIQA530-CR-04 出口 UIQA530 验收围巾 04 未匹配 - - CNY 133.64",
+                "UIQA530-CD-05 UIQA530-CR-05 出口 UIQA530 验收围巾 05 未匹配 - - CNY 144.06",
+                "UIQA530-CD-06 UIQA530-CR-06 出口 UIQA530 验收围巾 06 未匹配 - - CNY 154.50",
+                "UIQA530-CD-07 UIQA530-CR-07 出口 UIQA530 验收围巾 07 未匹配 - - CNY 164.96",
+                "UIQA530-CD-08 UIQA530-CR-08 出口 UIQA530 验收围巾 08 未匹配 - - CNY 175.44",
+                "UIQA530-CD-09 UIQA530-CR-09 出口 UIQA530 验收围巾 09 未匹配 - - CNY 185.94",
+                "UIQA530-CD-10 UIQA530-CR-10 出口 UIQA530 验收围巾 10 未匹配 - - CNY 196.46",
+                "UIQA530-CD-11 UIQA530-CR-11 出口 UIQA530 验收围巾 11 未匹配 - - CNY 207.00",
+                "UIQA530-CD-12 UIQA530-CR-12 出口 UIQA530 验收围巾 12 未匹配 - - CNY 217.56",
+                "UIQA530-CD-13 UIQA530-CR-13 出口 UIQA530 验收围巾 13 未匹配 - - CNY 228.14",
+                "UIQA530-CD-14 UIQA530-CR-14 出口 UIQA530 验收围巾 14 未匹配 - - CNY 238.74",
+                "UIQA530-CD-15 UIQA530-CR-15 出口 UIQA530 验收围巾 15 未匹配 - - CNY 249.36",
+                "UIQA530-CD-16 UIQA530-CR-16 出口 UIQA530 验收围巾 16 未匹配 - - CNY 260.00",
+                "UIQA530-CD-17 UIQA530-CR-17 出口 UIQA530 验收围巾 17 未匹配 - - CNY 270.66",
+                "UIQA530-CD-18 UIQA530-CR-18 出口 UIQA530 验收围巾 18 未匹配 - - CNY 281.34",
+                "UIQA530-CD-19 UIQA530-CR-19 出口 UIQA530 验收围巾 19 未匹配 - - CNY 292.04",
+                "UIQA530-CD-20 UIQA530-CR-20 出口 UIQA530 验收围巾 20 未匹配 - - CNY 302.76",
+                "UIQA530-CD-21 UIQA530-CR-21 出口 UIQA530 验收围巾 21 未匹配 - - CNY 313.50"
+              ],
+              "pager": "共 21 条\n1\n50 条/页",
+              "sorting": 0
+            },
+            {
+              "heads": [
+                "批次号",
+                "来源",
+                "导入日期",
+                "记录数",
+                "状态"
+              ],
+              "rows": [
+                "UIQA530-PORT-21 UIQA531 模拟口岸 2026-12-18 1 已导入"
+              ],
+              "pager": "共 21 条\n1\n2\n20 条/页",
+              "sorting": 0
+            }
+          ]
+        },
+        "lastShot": "screenshots/port-1-last-1280.png",
+        "reset": {
+          "route": "/finance/port-data",
+          "size": [
+            1280,
+            720
+          ],
+          "body": "业务模块\n\n口岸数据\n进出口报关数据查询\n报关单号\n报关回单号\n进出口\n全部\n查询\n自动匹配回单\n报关单号\t回单号\t进出口\t商品\t匹配\t核销单\t报关日期\t金额\n\n报关单号\n\t\n回单号\n\t\n进出口\n\t\n商品\n\t\n匹配\n\t\n核销单\n\t\n报关日期\n\t\n金额\n\nUIQA530-CD-01\tUIQA530-CR-01\t出口\tUIQA530 验收围巾 01\t未匹配\t-\t-\tCNY 102.50\nUIQA530-CD-02\tUIQA530-CR-02\t出口\tUIQA530 验收围巾 02\t未匹配\t-\t-\tCNY 112.86\nUIQA530-CD-03\tUIQA530-CR-03\t出口\tUIQA530 验收围巾 03\t未匹配\t-\t-\tCNY 123.24\nUIQA530-CD-04\tUIQA530-CR-04\t出口\tUIQA530 验收围巾 04\t未匹配\t-\t-\tCNY 133.64\nUIQA530-CD-05\tUIQA530-CR-05\t出口\tUIQA530 验收围巾 05\t未匹配\t-\t-\tCNY 144.06\nUIQA530-CD-06\tUIQA530-CR-06\t出口\tUIQA530 验收围巾 06\t未匹配\t-\t-\tCNY 154.50\nUIQA530-CD-07\tUIQA530-CR-07\t出口\tUIQA530 验收围巾 07\t未匹配\t-\t-\tCNY 164.96\nUIQA530-CD-08\tUIQA530-CR-08\t出口\tUIQA530 验收围巾 08\t未匹配\t-\t-\tCNY 175.44\nUIQA530-CD-09\tUIQA530-CR-09\t出口\tUIQA530 验收围巾 09\t未匹配\t-\t-\tCNY 185.94\nUIQA530-CD-10\tUIQA530-CR-10\t出口\tUIQA530 验收围巾 10\t未匹配\t-\t-\tCNY 196.46\nUIQA530-CD-11\tUIQA530-CR-11\t出口\tUIQA530 验收围巾 11\t未匹配\t-\t-\tCNY 207.00\nUIQA530-CD-12\tUIQA530-CR-12\t出口\tUIQA530 验收围巾 12\t未匹配\t-\t-\tCNY 217.56\nUIQA530-CD-13\tUIQA530-CR-13\t出口\tUIQA530 验收围巾 13\t未匹配\t-\t-\tCNY 228.14\nUIQA530-CD-14\tUIQA530-CR-14\t出口\tUIQA530 验收围巾 14\t未匹配\t-\t-\tCNY 238.74\nUIQA530-CD-15\tUIQA530-CR-15\t出口\tUIQA530 验收围巾 15\t未匹配\t-\t-\tCNY 249.36\nUIQA530-CD-16\tUIQA530-CR-16\t出口\tUIQA530 验收围巾 16\t未匹配\t-\t-\tCNY 260.00\nUIQA530-CD-17\tUIQA530-CR-17\t出口\tUIQA530 验收围巾 17\t未匹配\t-\t-\tCNY 270.66\nUIQA530-CD-18\tUIQA530-CR-18\t出口\tUIQA530 验收围巾 18\t未匹配\t-\t-\tCNY 281.34\nUIQA530-CD-19\tUIQA530-CR-19\t出口\tUIQA530 验收围巾 19\t未匹配\t-\t-\tCNY 292.04\nUIQA530-CD-20\tUIQA530-CR-20\t出口\tUIQA530 验收围巾 20\t未匹配\t-\t-\tCNY 302.76\nUIQA530-CD-21\tUIQA530-CR-21\t出口\tUIQA530 验收围巾 21\t未匹配\t-\t-\tCNY 313.50\n共 21 条\n1\n50 条/页\n报关数据 21 条\n导入批次记录\n批次号\t来源\t导入日期\t记录数\t状态\n\n批次号\n\t\n来源\n\t\n导入日期\n\t\n记录数\n\t\n状态\n\nUIQA530-PORT-01\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-02\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-03\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-04\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-05\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-06\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-07\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-08\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-09\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-10\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-11\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-12\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-13\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-14\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-15\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-16\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-17\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-18\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-19\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-20\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-21\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\n共 21 条\n1\n50 条/页\n50 条/页\n导入口岸数据\n批次号\n数据来源\n导入日期\n报关数据明细\n报关单号\n报关回单号\n进出口类型\n出口\n商品名称\n报关金额\n币种\n导入数据",
+          "buttons": [
+            [
+              "通知",
+              false
+            ],
+            [
+              "系统设置",
+              false
+            ],
+            [
+              "查询",
+              false
+            ],
+            [
+              "自动匹配回单",
+              false
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              "导入数据",
+              false
+            ]
+          ],
+          "tables": [
+            {
+              "heads": [
+                "报关单号",
+                "回单号",
+                "进出口",
+                "商品",
+                "匹配",
+                "核销单",
+                "报关日期",
+                "金额"
+              ],
+              "rows": [
+                "UIQA530-CD-01 UIQA530-CR-01 出口 UIQA530 验收围巾 01 未匹配 - - CNY 102.50",
+                "UIQA530-CD-02 UIQA530-CR-02 出口 UIQA530 验收围巾 02 未匹配 - - CNY 112.86",
+                "UIQA530-CD-03 UIQA530-CR-03 出口 UIQA530 验收围巾 03 未匹配 - - CNY 123.24",
+                "UIQA530-CD-04 UIQA530-CR-04 出口 UIQA530 验收围巾 04 未匹配 - - CNY 133.64",
+                "UIQA530-CD-05 UIQA530-CR-05 出口 UIQA530 验收围巾 05 未匹配 - - CNY 144.06",
+                "UIQA530-CD-06 UIQA530-CR-06 出口 UIQA530 验收围巾 06 未匹配 - - CNY 154.50",
+                "UIQA530-CD-07 UIQA530-CR-07 出口 UIQA530 验收围巾 07 未匹配 - - CNY 164.96",
+                "UIQA530-CD-08 UIQA530-CR-08 出口 UIQA530 验收围巾 08 未匹配 - - CNY 175.44",
+                "UIQA530-CD-09 UIQA530-CR-09 出口 UIQA530 验收围巾 09 未匹配 - - CNY 185.94",
+                "UIQA530-CD-10 UIQA530-CR-10 出口 UIQA530 验收围巾 10 未匹配 - - CNY 196.46",
+                "UIQA530-CD-11 UIQA530-CR-11 出口 UIQA530 验收围巾 11 未匹配 - - CNY 207.00",
+                "UIQA530-CD-12 UIQA530-CR-12 出口 UIQA530 验收围巾 12 未匹配 - - CNY 217.56",
+                "UIQA530-CD-13 UIQA530-CR-13 出口 UIQA530 验收围巾 13 未匹配 - - CNY 228.14",
+                "UIQA530-CD-14 UIQA530-CR-14 出口 UIQA530 验收围巾 14 未匹配 - - CNY 238.74",
+                "UIQA530-CD-15 UIQA530-CR-15 出口 UIQA530 验收围巾 15 未匹配 - - CNY 249.36",
+                "UIQA530-CD-16 UIQA530-CR-16 出口 UIQA530 验收围巾 16 未匹配 - - CNY 260.00",
+                "UIQA530-CD-17 UIQA530-CR-17 出口 UIQA530 验收围巾 17 未匹配 - - CNY 270.66",
+                "UIQA530-CD-18 UIQA530-CR-18 出口 UIQA530 验收围巾 18 未匹配 - - CNY 281.34",
+                "UIQA530-CD-19 UIQA530-CR-19 出口 UIQA530 验收围巾 19 未匹配 - - CNY 292.04",
+                "UIQA530-CD-20 UIQA530-CR-20 出口 UIQA530 验收围巾 20 未匹配 - - CNY 302.76",
+                "UIQA530-CD-21 UIQA530-CR-21 出口 UIQA530 验收围巾 21 未匹配 - - CNY 313.50"
+              ],
+              "pager": "共 21 条\n1\n50 条/页",
+              "sorting": 0
+            },
+            {
+              "heads": [
+                "批次号",
+                "来源",
+                "导入日期",
+                "记录数",
+                "状态"
+              ],
+              "rows": [
+                "UIQA530-PORT-01 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-02 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-03 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-04 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-05 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-06 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-07 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-08 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-09 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-10 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-11 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-12 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-13 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-14 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-15 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-16 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-17 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-18 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-19 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-20 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-21 UIQA531 模拟口岸 2026-12-18 1 已导入"
+              ],
+              "pager": "共 21 条\n1\n50 条/页\n50 条/页",
+              "sorting": 0
+            }
+          ]
+        },
+        "resetShot": "screenshots/port-1-reset-1280.png"
+      }
+    ],
+    "result": "已取证",
+    "done": true
+  },
+  {
+    "route": "/finance/port-data",
+    "id": "C06",
+    "view": [
+      390,
+      844
+    ],
+    "build": "index-C7Yo8kCm.js",
+    "time": "2026-12-18T07:53:29.488Z",
+    "turns": [
+      {
+        "index": 0,
+        "before": {
+          "route": "/finance/port-data",
+          "size": [
+            390,
+            844
+          ],
+          "body": "业务模块\n\n口岸数据\n进出口报关数据查询\n报关单号\n报关回单号\n进出口\n全部\n查询\n自动匹配回单\n报关单号\t回单号\t进出口\t商品\t匹配\t核销单\t报关日期\t金额\n\n报关单号\n\t\n回单号\n\t\n进出口\n\t\n商品\n\t\n匹配\n\t\n核销单\n\t\n报关日期\n\t\n金额\n\nUIQA530-CD-01\tUIQA530-CR-01\t出口\tUIQA530 验收围巾 01\t未匹配\t-\t-\tCNY 102.50\nUIQA530-CD-02\tUIQA530-CR-02\t出口\tUIQA530 验收围巾 02\t未匹配\t-\t-\tCNY 112.86\nUIQA530-CD-03\tUIQA530-CR-03\t出口\tUIQA530 验收围巾 03\t未匹配\t-\t-\tCNY 123.24\nUIQA530-CD-04\tUIQA530-CR-04\t出口\tUIQA530 验收围巾 04\t未匹配\t-\t-\tCNY 133.64\nUIQA530-CD-05\tUIQA530-CR-05\t出口\tUIQA530 验收围巾 05\t未匹配\t-\t-\tCNY 144.06\nUIQA530-CD-06\tUIQA530-CR-06\t出口\tUIQA530 验收围巾 06\t未匹配\t-\t-\tCNY 154.50\nUIQA530-CD-07\tUIQA530-CR-07\t出口\tUIQA530 验收围巾 07\t未匹配\t-\t-\tCNY 164.96\nUIQA530-CD-08\tUIQA530-CR-08\t出口\tUIQA530 验收围巾 08\t未匹配\t-\t-\tCNY 175.44\nUIQA530-CD-09\tUIQA530-CR-09\t出口\tUIQA530 验收围巾 09\t未匹配\t-\t-\tCNY 185.94\nUIQA530-CD-10\tUIQA530-CR-10\t出口\tUIQA530 验收围巾 10\t未匹配\t-\t-\tCNY 196.46\nUIQA530-CD-11\tUIQA530-CR-11\t出口\tUIQA530 验收围巾 11\t未匹配\t-\t-\tCNY 207.00\nUIQA530-CD-12\tUIQA530-CR-12\t出口\tUIQA530 验收围巾 12\t未匹配\t-\t-\tCNY 217.56\nUIQA530-CD-13\tUIQA530-CR-13\t出口\tUIQA530 验收围巾 13\t未匹配\t-\t-\tCNY 228.14\nUIQA530-CD-14\tUIQA530-CR-14\t出口\tUIQA530 验收围巾 14\t未匹配\t-\t-\tCNY 238.74\nUIQA530-CD-15\tUIQA530-CR-15\t出口\tUIQA530 验收围巾 15\t未匹配\t-\t-\tCNY 249.36\nUIQA530-CD-16\tUIQA530-CR-16\t出口\tUIQA530 验收围巾 16\t未匹配\t-\t-\tCNY 260.00\nUIQA530-CD-17\tUIQA530-CR-17\t出口\tUIQA530 验收围巾 17\t未匹配\t-\t-\tCNY 270.66\nUIQA530-CD-18\tUIQA530-CR-18\t出口\tUIQA530 验收围巾 18\t未匹配\t-\t-\tCNY 281.34\nUIQA530-CD-19\tUIQA530-CR-19\t出口\tUIQA530 验收围巾 19\t未匹配\t-\t-\tCNY 292.04\nUIQA530-CD-20\tUIQA530-CR-20\t出口\tUIQA530 验收围巾 20\t未匹配\t-\t-\tCNY 302.76\nUIQA530-CD-21\tUIQA530-CR-21\t出口\tUIQA530 验收围巾 21\t未匹配\t-\t-\tCNY 313.50\n共 21 条\n1\n报关数据 21 条\n导入批次记录\n批次号\t来源\t导入日期\t记录数\t状态\n\n批次号\n\t\n来源\n\t\n导入日期\n\t\n记录数\n\t\n状态\n\nUIQA530-PORT-01\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-02\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-03\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-04\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-05\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-06\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-07\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-08\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-09\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-10\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-11\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-12\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-13\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-14\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-15\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-16\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-17\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-18\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-19\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-20\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-21\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\n共 21 条\n1\n导入口岸数据\n批次号\n数据来源\n导入日期\n报关数据明细\n报关单号\n报关回单号\n进出口类型\n出口\n商品名称\n报关金额\n币种\n导入数据",
+          "buttons": [
+            [
+              "通知",
+              false
+            ],
+            [
+              "系统设置",
+              false
+            ],
+            [
+              "查询",
+              false
+            ],
+            [
+              "自动匹配回单",
+              false
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              "导入数据",
+              false
+            ]
+          ],
+          "tables": [
+            {
+              "heads": [
+                "报关单号",
+                "回单号",
+                "进出口",
+                "商品",
+                "匹配",
+                "核销单",
+                "报关日期",
+                "金额"
+              ],
+              "rows": [
+                "UIQA530-CD-01 UIQA530-CR-01 出口 UIQA530 验收围巾 01 未匹配 - - CNY 102.50",
+                "UIQA530-CD-02 UIQA530-CR-02 出口 UIQA530 验收围巾 02 未匹配 - - CNY 112.86",
+                "UIQA530-CD-03 UIQA530-CR-03 出口 UIQA530 验收围巾 03 未匹配 - - CNY 123.24",
+                "UIQA530-CD-04 UIQA530-CR-04 出口 UIQA530 验收围巾 04 未匹配 - - CNY 133.64",
+                "UIQA530-CD-05 UIQA530-CR-05 出口 UIQA530 验收围巾 05 未匹配 - - CNY 144.06",
+                "UIQA530-CD-06 UIQA530-CR-06 出口 UIQA530 验收围巾 06 未匹配 - - CNY 154.50",
+                "UIQA530-CD-07 UIQA530-CR-07 出口 UIQA530 验收围巾 07 未匹配 - - CNY 164.96",
+                "UIQA530-CD-08 UIQA530-CR-08 出口 UIQA530 验收围巾 08 未匹配 - - CNY 175.44",
+                "UIQA530-CD-09 UIQA530-CR-09 出口 UIQA530 验收围巾 09 未匹配 - - CNY 185.94",
+                "UIQA530-CD-10 UIQA530-CR-10 出口 UIQA530 验收围巾 10 未匹配 - - CNY 196.46",
+                "UIQA530-CD-11 UIQA530-CR-11 出口 UIQA530 验收围巾 11 未匹配 - - CNY 207.00",
+                "UIQA530-CD-12 UIQA530-CR-12 出口 UIQA530 验收围巾 12 未匹配 - - CNY 217.56",
+                "UIQA530-CD-13 UIQA530-CR-13 出口 UIQA530 验收围巾 13 未匹配 - - CNY 228.14",
+                "UIQA530-CD-14 UIQA530-CR-14 出口 UIQA530 验收围巾 14 未匹配 - - CNY 238.74",
+                "UIQA530-CD-15 UIQA530-CR-15 出口 UIQA530 验收围巾 15 未匹配 - - CNY 249.36",
+                "UIQA530-CD-16 UIQA530-CR-16 出口 UIQA530 验收围巾 16 未匹配 - - CNY 260.00",
+                "UIQA530-CD-17 UIQA530-CR-17 出口 UIQA530 验收围巾 17 未匹配 - - CNY 270.66",
+                "UIQA530-CD-18 UIQA530-CR-18 出口 UIQA530 验收围巾 18 未匹配 - - CNY 281.34",
+                "UIQA530-CD-19 UIQA530-CR-19 出口 UIQA530 验收围巾 19 未匹配 - - CNY 292.04",
+                "UIQA530-CD-20 UIQA530-CR-20 出口 UIQA530 验收围巾 20 未匹配 - - CNY 302.76",
+                "UIQA530-CD-21 UIQA530-CR-21 出口 UIQA530 验收围巾 21 未匹配 - - CNY 313.50"
+              ],
+              "pager": "共 21 条\n1",
+              "sorting": 0
+            },
+            {
+              "heads": [
+                "批次号",
+                "来源",
+                "导入日期",
+                "记录数",
+                "状态"
+              ],
+              "rows": [
+                "UIQA530-PORT-01 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-02 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-03 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-04 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-05 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-06 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-07 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-08 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-09 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-10 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-11 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-12 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-13 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-14 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-15 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-16 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-17 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-18 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-19 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-20 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-21 UIQA531 模拟口岸 2026-12-18 1 已导入"
+              ],
+              "pager": "共 21 条\n1",
+              "sorting": 0
+            }
+          ]
+        },
+        "beforeShot": "screenshots/port-0-before-390.png",
+        "first": {
+          "route": "/finance/port-data",
+          "size": [
+            390,
+            844
+          ],
+          "body": "业务模块\n\n口岸数据\n进出口报关数据查询\n报关单号\n报关回单号\n进出口\n全部\n查询\n自动匹配回单\n报关单号\t回单号\t进出口\t商品\t匹配\t核销单\t报关日期\t金额\n\n报关单号\n\t\n回单号\n\t\n进出口\n\t\n商品\n\t\n匹配\n\t\n核销单\n\t\n报关日期\n\t\n金额\n\nUIQA530-CD-01\tUIQA530-CR-01\t出口\tUIQA530 验收围巾 01\t未匹配\t-\t-\tCNY 102.50\nUIQA530-CD-02\tUIQA530-CR-02\t出口\tUIQA530 验收围巾 02\t未匹配\t-\t-\tCNY 112.86\nUIQA530-CD-03\tUIQA530-CR-03\t出口\tUIQA530 验收围巾 03\t未匹配\t-\t-\tCNY 123.24\nUIQA530-CD-04\tUIQA530-CR-04\t出口\tUIQA530 验收围巾 04\t未匹配\t-\t-\tCNY 133.64\nUIQA530-CD-05\tUIQA530-CR-05\t出口\tUIQA530 验收围巾 05\t未匹配\t-\t-\tCNY 144.06\nUIQA530-CD-06\tUIQA530-CR-06\t出口\tUIQA530 验收围巾 06\t未匹配\t-\t-\tCNY 154.50\nUIQA530-CD-07\tUIQA530-CR-07\t出口\tUIQA530 验收围巾 07\t未匹配\t-\t-\tCNY 164.96\nUIQA530-CD-08\tUIQA530-CR-08\t出口\tUIQA530 验收围巾 08\t未匹配\t-\t-\tCNY 175.44\nUIQA530-CD-09\tUIQA530-CR-09\t出口\tUIQA530 验收围巾 09\t未匹配\t-\t-\tCNY 185.94\nUIQA530-CD-10\tUIQA530-CR-10\t出口\tUIQA530 验收围巾 10\t未匹配\t-\t-\tCNY 196.46\nUIQA530-CD-11\tUIQA530-CR-11\t出口\tUIQA530 验收围巾 11\t未匹配\t-\t-\tCNY 207.00\nUIQA530-CD-12\tUIQA530-CR-12\t出口\tUIQA530 验收围巾 12\t未匹配\t-\t-\tCNY 217.56\nUIQA530-CD-13\tUIQA530-CR-13\t出口\tUIQA530 验收围巾 13\t未匹配\t-\t-\tCNY 228.14\nUIQA530-CD-14\tUIQA530-CR-14\t出口\tUIQA530 验收围巾 14\t未匹配\t-\t-\tCNY 238.74\nUIQA530-CD-15\tUIQA530-CR-15\t出口\tUIQA530 验收围巾 15\t未匹配\t-\t-\tCNY 249.36\nUIQA530-CD-16\tUIQA530-CR-16\t出口\tUIQA530 验收围巾 16\t未匹配\t-\t-\tCNY 260.00\nUIQA530-CD-17\tUIQA530-CR-17\t出口\tUIQA530 验收围巾 17\t未匹配\t-\t-\tCNY 270.66\nUIQA530-CD-18\tUIQA530-CR-18\t出口\tUIQA530 验收围巾 18\t未匹配\t-\t-\tCNY 281.34\nUIQA530-CD-19\tUIQA530-CR-19\t出口\tUIQA530 验收围巾 19\t未匹配\t-\t-\tCNY 292.04\nUIQA530-CD-20\tUIQA530-CR-20\t出口\tUIQA530 验收围巾 20\t未匹配\t-\t-\tCNY 302.76\n共 21 条\n1\n2\n报关数据 21 条\n导入批次记录\n批次号\t来源\t导入日期\t记录数\t状态\n\n批次号\n\t\n来源\n\t\n导入日期\n\t\n记录数\n\t\n状态\n\nUIQA530-PORT-01\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-02\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-03\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-04\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-05\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-06\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-07\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-08\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-09\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-10\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-11\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-12\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-13\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-14\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-15\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-16\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-17\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-18\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-19\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-20\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-21\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\n共 21 条\n1\n导入口岸数据\n批次号\n数据来源\n导入日期\n报关数据明细\n报关单号\n报关回单号\n进出口类型\n出口\n商品名称\n报关金额\n币种\n导入数据",
+          "buttons": [
+            [
+              "通知",
+              false
+            ],
+            [
+              "系统设置",
+              false
+            ],
+            [
+              "查询",
+              false
+            ],
+            [
+              "自动匹配回单",
+              false
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              null,
+              false
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              "导入数据",
+              false
+            ]
+          ],
+          "tables": [
+            {
+              "heads": [
+                "报关单号",
+                "回单号",
+                "进出口",
+                "商品",
+                "匹配",
+                "核销单",
+                "报关日期",
+                "金额"
+              ],
+              "rows": [
+                "UIQA530-CD-01 UIQA530-CR-01 出口 UIQA530 验收围巾 01 未匹配 - - CNY 102.50",
+                "UIQA530-CD-02 UIQA530-CR-02 出口 UIQA530 验收围巾 02 未匹配 - - CNY 112.86",
+                "UIQA530-CD-03 UIQA530-CR-03 出口 UIQA530 验收围巾 03 未匹配 - - CNY 123.24",
+                "UIQA530-CD-04 UIQA530-CR-04 出口 UIQA530 验收围巾 04 未匹配 - - CNY 133.64",
+                "UIQA530-CD-05 UIQA530-CR-05 出口 UIQA530 验收围巾 05 未匹配 - - CNY 144.06",
+                "UIQA530-CD-06 UIQA530-CR-06 出口 UIQA530 验收围巾 06 未匹配 - - CNY 154.50",
+                "UIQA530-CD-07 UIQA530-CR-07 出口 UIQA530 验收围巾 07 未匹配 - - CNY 164.96",
+                "UIQA530-CD-08 UIQA530-CR-08 出口 UIQA530 验收围巾 08 未匹配 - - CNY 175.44",
+                "UIQA530-CD-09 UIQA530-CR-09 出口 UIQA530 验收围巾 09 未匹配 - - CNY 185.94",
+                "UIQA530-CD-10 UIQA530-CR-10 出口 UIQA530 验收围巾 10 未匹配 - - CNY 196.46",
+                "UIQA530-CD-11 UIQA530-CR-11 出口 UIQA530 验收围巾 11 未匹配 - - CNY 207.00",
+                "UIQA530-CD-12 UIQA530-CR-12 出口 UIQA530 验收围巾 12 未匹配 - - CNY 217.56",
+                "UIQA530-CD-13 UIQA530-CR-13 出口 UIQA530 验收围巾 13 未匹配 - - CNY 228.14",
+                "UIQA530-CD-14 UIQA530-CR-14 出口 UIQA530 验收围巾 14 未匹配 - - CNY 238.74",
+                "UIQA530-CD-15 UIQA530-CR-15 出口 UIQA530 验收围巾 15 未匹配 - - CNY 249.36",
+                "UIQA530-CD-16 UIQA530-CR-16 出口 UIQA530 验收围巾 16 未匹配 - - CNY 260.00",
+                "UIQA530-CD-17 UIQA530-CR-17 出口 UIQA530 验收围巾 17 未匹配 - - CNY 270.66",
+                "UIQA530-CD-18 UIQA530-CR-18 出口 UIQA530 验收围巾 18 未匹配 - - CNY 281.34",
+                "UIQA530-CD-19 UIQA530-CR-19 出口 UIQA530 验收围巾 19 未匹配 - - CNY 292.04",
+                "UIQA530-CD-20 UIQA530-CR-20 出口 UIQA530 验收围巾 20 未匹配 - - CNY 302.76"
+              ],
+              "pager": "共 21 条\n1\n2",
+              "sorting": 0
+            },
+            {
+              "heads": [
+                "批次号",
+                "来源",
+                "导入日期",
+                "记录数",
+                "状态"
+              ],
+              "rows": [
+                "UIQA530-PORT-01 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-02 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-03 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-04 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-05 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-06 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-07 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-08 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-09 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-10 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-11 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-12 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-13 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-14 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-15 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-16 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-17 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-18 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-19 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-20 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-21 UIQA531 模拟口岸 2026-12-18 1 已导入"
+              ],
+              "pager": "共 21 条\n1",
+              "sorting": 0
+            }
+          ]
+        },
+        "firstShot": "screenshots/port-0-first-390.png",
+        "last": {
+          "route": "/finance/port-data?port_records_page=2",
+          "size": [
+            390,
+            844
+          ],
+          "body": "业务模块\n\n口岸数据\n进出口报关数据查询\n报关单号\n报关回单号\n进出口\n全部\n查询\n自动匹配回单\n报关单号\t回单号\t进出口\t商品\t匹配\t核销单\t报关日期\t金额\n\n报关单号\n\t\n回单号\n\t\n进出口\n\t\n商品\n\t\n匹配\n\t\n核销单\n\t\n报关日期\n\t\n金额\n\nUIQA530-CD-21\tUIQA530-CR-21\t出口\tUIQA530 验收围巾 21\t未匹配\t-\t-\tCNY 313.50\n共 21 条\n1\n2\n报关数据 21 条\n导入批次记录\n批次号\t来源\t导入日期\t记录数\t状态\n\n批次号\n\t\n来源\n\t\n导入日期\n\t\n记录数\n\t\n状态\n\nUIQA530-PORT-01\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-02\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-03\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-04\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-05\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-06\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-07\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-08\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-09\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-10\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-11\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-12\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-13\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-14\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-15\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-16\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-17\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-18\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-19\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-20\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-21\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\n共 21 条\n1\n导入口岸数据\n批次号\n数据来源\n导入日期\n报关数据明细\n报关单号\n报关回单号\n进出口类型\n出口\n商品名称\n报关金额\n币种\n导入数据",
+          "buttons": [
+            [
+              "通知",
+              false
+            ],
+            [
+              "系统设置",
+              false
+            ],
+            [
+              "查询",
+              false
+            ],
+            [
+              "自动匹配回单",
+              false
+            ],
+            [
+              null,
+              false
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              "导入数据",
+              false
+            ]
+          ],
+          "tables": [
+            {
+              "heads": [
+                "报关单号",
+                "回单号",
+                "进出口",
+                "商品",
+                "匹配",
+                "核销单",
+                "报关日期",
+                "金额"
+              ],
+              "rows": [
+                "UIQA530-CD-21 UIQA530-CR-21 出口 UIQA530 验收围巾 21 未匹配 - - CNY 313.50"
+              ],
+              "pager": "共 21 条\n1\n2",
+              "sorting": 0
+            },
+            {
+              "heads": [
+                "批次号",
+                "来源",
+                "导入日期",
+                "记录数",
+                "状态"
+              ],
+              "rows": [
+                "UIQA530-PORT-01 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-02 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-03 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-04 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-05 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-06 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-07 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-08 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-09 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-10 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-11 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-12 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-13 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-14 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-15 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-16 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-17 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-18 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-19 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-20 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-21 UIQA531 模拟口岸 2026-12-18 1 已导入"
+              ],
+              "pager": "共 21 条\n1",
+              "sorting": 0
+            }
+          ]
+        },
+        "lastShot": "screenshots/port-0-last-390.png",
+        "back": {
+          "route": "/finance/port-data",
+          "size": [
+            390,
+            844
+          ],
+          "body": "业务模块\n\n口岸数据\n进出口报关数据查询\n报关单号\n报关回单号\n进出口\n全部\n查询\n自动匹配回单\n报关单号\t回单号\t进出口\t商品\t匹配\t核销单\t报关日期\t金额\n\n报关单号\n\t\n回单号\n\t\n进出口\n\t\n商品\n\t\n匹配\n\t\n核销单\n\t\n报关日期\n\t\n金额\n\nUIQA530-CD-01\tUIQA530-CR-01\t出口\tUIQA530 验收围巾 01\t未匹配\t-\t-\tCNY 102.50\nUIQA530-CD-02\tUIQA530-CR-02\t出口\tUIQA530 验收围巾 02\t未匹配\t-\t-\tCNY 112.86\nUIQA530-CD-03\tUIQA530-CR-03\t出口\tUIQA530 验收围巾 03\t未匹配\t-\t-\tCNY 123.24\nUIQA530-CD-04\tUIQA530-CR-04\t出口\tUIQA530 验收围巾 04\t未匹配\t-\t-\tCNY 133.64\nUIQA530-CD-05\tUIQA530-CR-05\t出口\tUIQA530 验收围巾 05\t未匹配\t-\t-\tCNY 144.06\nUIQA530-CD-06\tUIQA530-CR-06\t出口\tUIQA530 验收围巾 06\t未匹配\t-\t-\tCNY 154.50\nUIQA530-CD-07\tUIQA530-CR-07\t出口\tUIQA530 验收围巾 07\t未匹配\t-\t-\tCNY 164.96\nUIQA530-CD-08\tUIQA530-CR-08\t出口\tUIQA530 验收围巾 08\t未匹配\t-\t-\tCNY 175.44\nUIQA530-CD-09\tUIQA530-CR-09\t出口\tUIQA530 验收围巾 09\t未匹配\t-\t-\tCNY 185.94\nUIQA530-CD-10\tUIQA530-CR-10\t出口\tUIQA530 验收围巾 10\t未匹配\t-\t-\tCNY 196.46\nUIQA530-CD-11\tUIQA530-CR-11\t出口\tUIQA530 验收围巾 11\t未匹配\t-\t-\tCNY 207.00\nUIQA530-CD-12\tUIQA530-CR-12\t出口\tUIQA530 验收围巾 12\t未匹配\t-\t-\tCNY 217.56\nUIQA530-CD-13\tUIQA530-CR-13\t出口\tUIQA530 验收围巾 13\t未匹配\t-\t-\tCNY 228.14\nUIQA530-CD-14\tUIQA530-CR-14\t出口\tUIQA530 验收围巾 14\t未匹配\t-\t-\tCNY 238.74\nUIQA530-CD-15\tUIQA530-CR-15\t出口\tUIQA530 验收围巾 15\t未匹配\t-\t-\tCNY 249.36\nUIQA530-CD-16\tUIQA530-CR-16\t出口\tUIQA530 验收围巾 16\t未匹配\t-\t-\tCNY 260.00\nUIQA530-CD-17\tUIQA530-CR-17\t出口\tUIQA530 验收围巾 17\t未匹配\t-\t-\tCNY 270.66\nUIQA530-CD-18\tUIQA530-CR-18\t出口\tUIQA530 验收围巾 18\t未匹配\t-\t-\tCNY 281.34\nUIQA530-CD-19\tUIQA530-CR-19\t出口\tUIQA530 验收围巾 19\t未匹配\t-\t-\tCNY 292.04\nUIQA530-CD-20\tUIQA530-CR-20\t出口\tUIQA530 验收围巾 20\t未匹配\t-\t-\tCNY 302.76\n共 21 条\n1\n2\n报关数据 21 条\n导入批次记录\n批次号\t来源\t导入日期\t记录数\t状态\n\n批次号\n\t\n来源\n\t\n导入日期\n\t\n记录数\n\t\n状态\n\nUIQA530-PORT-01\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-02\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-03\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-04\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-05\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-06\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-07\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-08\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-09\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-10\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-11\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-12\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-13\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-14\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-15\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-16\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-17\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-18\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-19\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-20\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-21\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\n共 21 条\n1\n导入口岸数据\n批次号\n数据来源\n导入日期\n报关数据明细\n报关单号\n报关回单号\n进出口类型\n出口\n商品名称\n报关金额\n币种\n导入数据",
+          "buttons": [
+            [
+              "通知",
+              false
+            ],
+            [
+              "系统设置",
+              false
+            ],
+            [
+              "查询",
+              false
+            ],
+            [
+              "自动匹配回单",
+              false
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              null,
+              false
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              "导入数据",
+              false
+            ]
+          ],
+          "tables": [
+            {
+              "heads": [
+                "报关单号",
+                "回单号",
+                "进出口",
+                "商品",
+                "匹配",
+                "核销单",
+                "报关日期",
+                "金额"
+              ],
+              "rows": [
+                "UIQA530-CD-01 UIQA530-CR-01 出口 UIQA530 验收围巾 01 未匹配 - - CNY 102.50",
+                "UIQA530-CD-02 UIQA530-CR-02 出口 UIQA530 验收围巾 02 未匹配 - - CNY 112.86",
+                "UIQA530-CD-03 UIQA530-CR-03 出口 UIQA530 验收围巾 03 未匹配 - - CNY 123.24",
+                "UIQA530-CD-04 UIQA530-CR-04 出口 UIQA530 验收围巾 04 未匹配 - - CNY 133.64",
+                "UIQA530-CD-05 UIQA530-CR-05 出口 UIQA530 验收围巾 05 未匹配 - - CNY 144.06",
+                "UIQA530-CD-06 UIQA530-CR-06 出口 UIQA530 验收围巾 06 未匹配 - - CNY 154.50",
+                "UIQA530-CD-07 UIQA530-CR-07 出口 UIQA530 验收围巾 07 未匹配 - - CNY 164.96",
+                "UIQA530-CD-08 UIQA530-CR-08 出口 UIQA530 验收围巾 08 未匹配 - - CNY 175.44",
+                "UIQA530-CD-09 UIQA530-CR-09 出口 UIQA530 验收围巾 09 未匹配 - - CNY 185.94",
+                "UIQA530-CD-10 UIQA530-CR-10 出口 UIQA530 验收围巾 10 未匹配 - - CNY 196.46",
+                "UIQA530-CD-11 UIQA530-CR-11 出口 UIQA530 验收围巾 11 未匹配 - - CNY 207.00",
+                "UIQA530-CD-12 UIQA530-CR-12 出口 UIQA530 验收围巾 12 未匹配 - - CNY 217.56",
+                "UIQA530-CD-13 UIQA530-CR-13 出口 UIQA530 验收围巾 13 未匹配 - - CNY 228.14",
+                "UIQA530-CD-14 UIQA530-CR-14 出口 UIQA530 验收围巾 14 未匹配 - - CNY 238.74",
+                "UIQA530-CD-15 UIQA530-CR-15 出口 UIQA530 验收围巾 15 未匹配 - - CNY 249.36",
+                "UIQA530-CD-16 UIQA530-CR-16 出口 UIQA530 验收围巾 16 未匹配 - - CNY 260.00",
+                "UIQA530-CD-17 UIQA530-CR-17 出口 UIQA530 验收围巾 17 未匹配 - - CNY 270.66",
+                "UIQA530-CD-18 UIQA530-CR-18 出口 UIQA530 验收围巾 18 未匹配 - - CNY 281.34",
+                "UIQA530-CD-19 UIQA530-CR-19 出口 UIQA530 验收围巾 19 未匹配 - - CNY 292.04",
+                "UIQA530-CD-20 UIQA530-CR-20 出口 UIQA530 验收围巾 20 未匹配 - - CNY 302.76"
+              ],
+              "pager": "共 21 条\n1\n2",
+              "sorting": 0
+            },
+            {
+              "heads": [
+                "批次号",
+                "来源",
+                "导入日期",
+                "记录数",
+                "状态"
+              ],
+              "rows": [
+                "UIQA530-PORT-01 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-02 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-03 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-04 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-05 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-06 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-07 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-08 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-09 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-10 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-11 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-12 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-13 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-14 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-15 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-16 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-17 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-18 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-19 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-20 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-21 UIQA531 模拟口岸 2026-12-18 1 已导入"
+              ],
+              "pager": "共 21 条\n1",
+              "sorting": 0
+            }
+          ]
+        },
+        "backShot": "screenshots/port-0-back-390.png",
+        "reset": {
+          "route": "/finance/port-data",
+          "size": [
+            390,
+            844
+          ],
+          "body": "业务模块\n\n口岸数据\n进出口报关数据查询\n报关单号\n报关回单号\n进出口\n全部\n查询\n自动匹配回单\n报关单号\t回单号\t进出口\t商品\t匹配\t核销单\t报关日期\t金额\n\n报关单号\n\t\n回单号\n\t\n进出口\n\t\n商品\n\t\n匹配\n\t\n核销单\n\t\n报关日期\n\t\n金额\n\nUIQA530-CD-01\tUIQA530-CR-01\t出口\tUIQA530 验收围巾 01\t未匹配\t-\t-\tCNY 102.50\nUIQA530-CD-02\tUIQA530-CR-02\t出口\tUIQA530 验收围巾 02\t未匹配\t-\t-\tCNY 112.86\nUIQA530-CD-03\tUIQA530-CR-03\t出口\tUIQA530 验收围巾 03\t未匹配\t-\t-\tCNY 123.24\nUIQA530-CD-04\tUIQA530-CR-04\t出口\tUIQA530 验收围巾 04\t未匹配\t-\t-\tCNY 133.64\nUIQA530-CD-05\tUIQA530-CR-05\t出口\tUIQA530 验收围巾 05\t未匹配\t-\t-\tCNY 144.06\nUIQA530-CD-06\tUIQA530-CR-06\t出口\tUIQA530 验收围巾 06\t未匹配\t-\t-\tCNY 154.50\nUIQA530-CD-07\tUIQA530-CR-07\t出口\tUIQA530 验收围巾 07\t未匹配\t-\t-\tCNY 164.96\nUIQA530-CD-08\tUIQA530-CR-08\t出口\tUIQA530 验收围巾 08\t未匹配\t-\t-\tCNY 175.44\nUIQA530-CD-09\tUIQA530-CR-09\t出口\tUIQA530 验收围巾 09\t未匹配\t-\t-\tCNY 185.94\nUIQA530-CD-10\tUIQA530-CR-10\t出口\tUIQA530 验收围巾 10\t未匹配\t-\t-\tCNY 196.46\nUIQA530-CD-11\tUIQA530-CR-11\t出口\tUIQA530 验收围巾 11\t未匹配\t-\t-\tCNY 207.00\nUIQA530-CD-12\tUIQA530-CR-12\t出口\tUIQA530 验收围巾 12\t未匹配\t-\t-\tCNY 217.56\nUIQA530-CD-13\tUIQA530-CR-13\t出口\tUIQA530 验收围巾 13\t未匹配\t-\t-\tCNY 228.14\nUIQA530-CD-14\tUIQA530-CR-14\t出口\tUIQA530 验收围巾 14\t未匹配\t-\t-\tCNY 238.74\nUIQA530-CD-15\tUIQA530-CR-15\t出口\tUIQA530 验收围巾 15\t未匹配\t-\t-\tCNY 249.36\nUIQA530-CD-16\tUIQA530-CR-16\t出口\tUIQA530 验收围巾 16\t未匹配\t-\t-\tCNY 260.00\nUIQA530-CD-17\tUIQA530-CR-17\t出口\tUIQA530 验收围巾 17\t未匹配\t-\t-\tCNY 270.66\nUIQA530-CD-18\tUIQA530-CR-18\t出口\tUIQA530 验收围巾 18\t未匹配\t-\t-\tCNY 281.34\nUIQA530-CD-19\tUIQA530-CR-19\t出口\tUIQA530 验收围巾 19\t未匹配\t-\t-\tCNY 292.04\nUIQA530-CD-20\tUIQA530-CR-20\t出口\tUIQA530 验收围巾 20\t未匹配\t-\t-\tCNY 302.76\nUIQA530-CD-21\tUIQA530-CR-21\t出口\tUIQA530 验收围巾 21\t未匹配\t-\t-\tCNY 313.50\n共 21 条\n1\n报关数据 21 条\n导入批次记录\n批次号\t来源\t导入日期\t记录数\t状态\n\n批次号\n\t\n来源\n\t\n导入日期\n\t\n记录数\n\t\n状态\n\nUIQA530-PORT-01\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-02\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-03\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-04\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-05\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-06\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-07\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-08\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-09\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-10\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-11\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-12\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-13\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-14\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-15\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-16\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-17\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-18\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-19\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-20\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-21\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\n共 21 条\n1\n导入口岸数据\n批次号\n数据来源\n导入日期\n报关数据明细\n报关单号\n报关回单号\n进出口类型\n出口\n商品名称\n报关金额\n币种\n导入数据",
+          "buttons": [
+            [
+              "通知",
+              false
+            ],
+            [
+              "系统设置",
+              false
+            ],
+            [
+              "查询",
+              false
+            ],
+            [
+              "自动匹配回单",
+              false
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              "导入数据",
+              false
+            ]
+          ],
+          "tables": [
+            {
+              "heads": [
+                "报关单号",
+                "回单号",
+                "进出口",
+                "商品",
+                "匹配",
+                "核销单",
+                "报关日期",
+                "金额"
+              ],
+              "rows": [
+                "UIQA530-CD-01 UIQA530-CR-01 出口 UIQA530 验收围巾 01 未匹配 - - CNY 102.50",
+                "UIQA530-CD-02 UIQA530-CR-02 出口 UIQA530 验收围巾 02 未匹配 - - CNY 112.86",
+                "UIQA530-CD-03 UIQA530-CR-03 出口 UIQA530 验收围巾 03 未匹配 - - CNY 123.24",
+                "UIQA530-CD-04 UIQA530-CR-04 出口 UIQA530 验收围巾 04 未匹配 - - CNY 133.64",
+                "UIQA530-CD-05 UIQA530-CR-05 出口 UIQA530 验收围巾 05 未匹配 - - CNY 144.06",
+                "UIQA530-CD-06 UIQA530-CR-06 出口 UIQA530 验收围巾 06 未匹配 - - CNY 154.50",
+                "UIQA530-CD-07 UIQA530-CR-07 出口 UIQA530 验收围巾 07 未匹配 - - CNY 164.96",
+                "UIQA530-CD-08 UIQA530-CR-08 出口 UIQA530 验收围巾 08 未匹配 - - CNY 175.44",
+                "UIQA530-CD-09 UIQA530-CR-09 出口 UIQA530 验收围巾 09 未匹配 - - CNY 185.94",
+                "UIQA530-CD-10 UIQA530-CR-10 出口 UIQA530 验收围巾 10 未匹配 - - CNY 196.46",
+                "UIQA530-CD-11 UIQA530-CR-11 出口 UIQA530 验收围巾 11 未匹配 - - CNY 207.00",
+                "UIQA530-CD-12 UIQA530-CR-12 出口 UIQA530 验收围巾 12 未匹配 - - CNY 217.56",
+                "UIQA530-CD-13 UIQA530-CR-13 出口 UIQA530 验收围巾 13 未匹配 - - CNY 228.14",
+                "UIQA530-CD-14 UIQA530-CR-14 出口 UIQA530 验收围巾 14 未匹配 - - CNY 238.74",
+                "UIQA530-CD-15 UIQA530-CR-15 出口 UIQA530 验收围巾 15 未匹配 - - CNY 249.36",
+                "UIQA530-CD-16 UIQA530-CR-16 出口 UIQA530 验收围巾 16 未匹配 - - CNY 260.00",
+                "UIQA530-CD-17 UIQA530-CR-17 出口 UIQA530 验收围巾 17 未匹配 - - CNY 270.66",
+                "UIQA530-CD-18 UIQA530-CR-18 出口 UIQA530 验收围巾 18 未匹配 - - CNY 281.34",
+                "UIQA530-CD-19 UIQA530-CR-19 出口 UIQA530 验收围巾 19 未匹配 - - CNY 292.04",
+                "UIQA530-CD-20 UIQA530-CR-20 出口 UIQA530 验收围巾 20 未匹配 - - CNY 302.76",
+                "UIQA530-CD-21 UIQA530-CR-21 出口 UIQA530 验收围巾 21 未匹配 - - CNY 313.50"
+              ],
+              "pager": "共 21 条\n1",
+              "sorting": 0
+            },
+            {
+              "heads": [
+                "批次号",
+                "来源",
+                "导入日期",
+                "记录数",
+                "状态"
+              ],
+              "rows": [
+                "UIQA530-PORT-01 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-02 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-03 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-04 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-05 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-06 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-07 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-08 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-09 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-10 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-11 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-12 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-13 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-14 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-15 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-16 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-17 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-18 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-19 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-20 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-21 UIQA531 模拟口岸 2026-12-18 1 已导入"
+              ],
+              "pager": "共 21 条\n1",
+              "sorting": 0
+            }
+          ]
+        },
+        "resetShot": "screenshots/port-0-reset-390.png"
+      },
+      {
+        "index": 1,
+        "before": {
+          "route": "/finance/port-data",
+          "size": [
+            390,
+            844
+          ],
+          "body": "业务模块\n\n口岸数据\n进出口报关数据查询\n报关单号\n报关回单号\n进出口\n全部\n查询\n自动匹配回单\n报关单号\t回单号\t进出口\t商品\t匹配\t核销单\t报关日期\t金额\n\n报关单号\n\t\n回单号\n\t\n进出口\n\t\n商品\n\t\n匹配\n\t\n核销单\n\t\n报关日期\n\t\n金额\n\nUIQA530-CD-01\tUIQA530-CR-01\t出口\tUIQA530 验收围巾 01\t未匹配\t-\t-\tCNY 102.50\nUIQA530-CD-02\tUIQA530-CR-02\t出口\tUIQA530 验收围巾 02\t未匹配\t-\t-\tCNY 112.86\nUIQA530-CD-03\tUIQA530-CR-03\t出口\tUIQA530 验收围巾 03\t未匹配\t-\t-\tCNY 123.24\nUIQA530-CD-04\tUIQA530-CR-04\t出口\tUIQA530 验收围巾 04\t未匹配\t-\t-\tCNY 133.64\nUIQA530-CD-05\tUIQA530-CR-05\t出口\tUIQA530 验收围巾 05\t未匹配\t-\t-\tCNY 144.06\nUIQA530-CD-06\tUIQA530-CR-06\t出口\tUIQA530 验收围巾 06\t未匹配\t-\t-\tCNY 154.50\nUIQA530-CD-07\tUIQA530-CR-07\t出口\tUIQA530 验收围巾 07\t未匹配\t-\t-\tCNY 164.96\nUIQA530-CD-08\tUIQA530-CR-08\t出口\tUIQA530 验收围巾 08\t未匹配\t-\t-\tCNY 175.44\nUIQA530-CD-09\tUIQA530-CR-09\t出口\tUIQA530 验收围巾 09\t未匹配\t-\t-\tCNY 185.94\nUIQA530-CD-10\tUIQA530-CR-10\t出口\tUIQA530 验收围巾 10\t未匹配\t-\t-\tCNY 196.46\nUIQA530-CD-11\tUIQA530-CR-11\t出口\tUIQA530 验收围巾 11\t未匹配\t-\t-\tCNY 207.00\nUIQA530-CD-12\tUIQA530-CR-12\t出口\tUIQA530 验收围巾 12\t未匹配\t-\t-\tCNY 217.56\nUIQA530-CD-13\tUIQA530-CR-13\t出口\tUIQA530 验收围巾 13\t未匹配\t-\t-\tCNY 228.14\nUIQA530-CD-14\tUIQA530-CR-14\t出口\tUIQA530 验收围巾 14\t未匹配\t-\t-\tCNY 238.74\nUIQA530-CD-15\tUIQA530-CR-15\t出口\tUIQA530 验收围巾 15\t未匹配\t-\t-\tCNY 249.36\nUIQA530-CD-16\tUIQA530-CR-16\t出口\tUIQA530 验收围巾 16\t未匹配\t-\t-\tCNY 260.00\nUIQA530-CD-17\tUIQA530-CR-17\t出口\tUIQA530 验收围巾 17\t未匹配\t-\t-\tCNY 270.66\nUIQA530-CD-18\tUIQA530-CR-18\t出口\tUIQA530 验收围巾 18\t未匹配\t-\t-\tCNY 281.34\nUIQA530-CD-19\tUIQA530-CR-19\t出口\tUIQA530 验收围巾 19\t未匹配\t-\t-\tCNY 292.04\nUIQA530-CD-20\tUIQA530-CR-20\t出口\tUIQA530 验收围巾 20\t未匹配\t-\t-\tCNY 302.76\nUIQA530-CD-21\tUIQA530-CR-21\t出口\tUIQA530 验收围巾 21\t未匹配\t-\t-\tCNY 313.50\n共 21 条\n1\n报关数据 21 条\n导入批次记录\n批次号\t来源\t导入日期\t记录数\t状态\n\n批次号\n\t\n来源\n\t\n导入日期\n\t\n记录数\n\t\n状态\n\nUIQA530-PORT-01\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-02\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-03\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-04\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-05\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-06\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-07\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-08\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-09\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-10\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-11\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-12\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-13\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-14\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-15\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-16\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-17\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-18\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-19\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-20\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-21\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\n共 21 条\n1\n导入口岸数据\n批次号\n数据来源\n导入日期\n报关数据明细\n报关单号\n报关回单号\n进出口类型\n出口\n商品名称\n报关金额\n币种\n导入数据",
+          "buttons": [
+            [
+              "通知",
+              false
+            ],
+            [
+              "系统设置",
+              false
+            ],
+            [
+              "查询",
+              false
+            ],
+            [
+              "自动匹配回单",
+              false
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              "导入数据",
+              false
+            ]
+          ],
+          "tables": [
+            {
+              "heads": [
+                "报关单号",
+                "回单号",
+                "进出口",
+                "商品",
+                "匹配",
+                "核销单",
+                "报关日期",
+                "金额"
+              ],
+              "rows": [
+                "UIQA530-CD-01 UIQA530-CR-01 出口 UIQA530 验收围巾 01 未匹配 - - CNY 102.50",
+                "UIQA530-CD-02 UIQA530-CR-02 出口 UIQA530 验收围巾 02 未匹配 - - CNY 112.86",
+                "UIQA530-CD-03 UIQA530-CR-03 出口 UIQA530 验收围巾 03 未匹配 - - CNY 123.24",
+                "UIQA530-CD-04 UIQA530-CR-04 出口 UIQA530 验收围巾 04 未匹配 - - CNY 133.64",
+                "UIQA530-CD-05 UIQA530-CR-05 出口 UIQA530 验收围巾 05 未匹配 - - CNY 144.06",
+                "UIQA530-CD-06 UIQA530-CR-06 出口 UIQA530 验收围巾 06 未匹配 - - CNY 154.50",
+                "UIQA530-CD-07 UIQA530-CR-07 出口 UIQA530 验收围巾 07 未匹配 - - CNY 164.96",
+                "UIQA530-CD-08 UIQA530-CR-08 出口 UIQA530 验收围巾 08 未匹配 - - CNY 175.44",
+                "UIQA530-CD-09 UIQA530-CR-09 出口 UIQA530 验收围巾 09 未匹配 - - CNY 185.94",
+                "UIQA530-CD-10 UIQA530-CR-10 出口 UIQA530 验收围巾 10 未匹配 - - CNY 196.46",
+                "UIQA530-CD-11 UIQA530-CR-11 出口 UIQA530 验收围巾 11 未匹配 - - CNY 207.00",
+                "UIQA530-CD-12 UIQA530-CR-12 出口 UIQA530 验收围巾 12 未匹配 - - CNY 217.56",
+                "UIQA530-CD-13 UIQA530-CR-13 出口 UIQA530 验收围巾 13 未匹配 - - CNY 228.14",
+                "UIQA530-CD-14 UIQA530-CR-14 出口 UIQA530 验收围巾 14 未匹配 - - CNY 238.74",
+                "UIQA530-CD-15 UIQA530-CR-15 出口 UIQA530 验收围巾 15 未匹配 - - CNY 249.36",
+                "UIQA530-CD-16 UIQA530-CR-16 出口 UIQA530 验收围巾 16 未匹配 - - CNY 260.00",
+                "UIQA530-CD-17 UIQA530-CR-17 出口 UIQA530 验收围巾 17 未匹配 - - CNY 270.66",
+                "UIQA530-CD-18 UIQA530-CR-18 出口 UIQA530 验收围巾 18 未匹配 - - CNY 281.34",
+                "UIQA530-CD-19 UIQA530-CR-19 出口 UIQA530 验收围巾 19 未匹配 - - CNY 292.04",
+                "UIQA530-CD-20 UIQA530-CR-20 出口 UIQA530 验收围巾 20 未匹配 - - CNY 302.76",
+                "UIQA530-CD-21 UIQA530-CR-21 出口 UIQA530 验收围巾 21 未匹配 - - CNY 313.50"
+              ],
+              "pager": "共 21 条\n1",
+              "sorting": 0
+            },
+            {
+              "heads": [
+                "批次号",
+                "来源",
+                "导入日期",
+                "记录数",
+                "状态"
+              ],
+              "rows": [
+                "UIQA530-PORT-01 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-02 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-03 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-04 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-05 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-06 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-07 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-08 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-09 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-10 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-11 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-12 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-13 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-14 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-15 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-16 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-17 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-18 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-19 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-20 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-21 UIQA531 模拟口岸 2026-12-18 1 已导入"
+              ],
+              "pager": "共 21 条\n1",
+              "sorting": 0
+            }
+          ]
+        },
+        "beforeShot": "screenshots/port-1-before-390.png",
+        "first": {
+          "route": "/finance/port-data",
+          "size": [
+            390,
+            844
+          ],
+          "body": "业务模块\n\n口岸数据\n进出口报关数据查询\n报关单号\n报关回单号\n进出口\n全部\n查询\n自动匹配回单\n报关单号\t回单号\t进出口\t商品\t匹配\t核销单\t报关日期\t金额\n\n报关单号\n\t\n回单号\n\t\n进出口\n\t\n商品\n\t\n匹配\n\t\n核销单\n\t\n报关日期\n\t\n金额\n\nUIQA530-CD-01\tUIQA530-CR-01\t出口\tUIQA530 验收围巾 01\t未匹配\t-\t-\tCNY 102.50\nUIQA530-CD-02\tUIQA530-CR-02\t出口\tUIQA530 验收围巾 02\t未匹配\t-\t-\tCNY 112.86\nUIQA530-CD-03\tUIQA530-CR-03\t出口\tUIQA530 验收围巾 03\t未匹配\t-\t-\tCNY 123.24\nUIQA530-CD-04\tUIQA530-CR-04\t出口\tUIQA530 验收围巾 04\t未匹配\t-\t-\tCNY 133.64\nUIQA530-CD-05\tUIQA530-CR-05\t出口\tUIQA530 验收围巾 05\t未匹配\t-\t-\tCNY 144.06\nUIQA530-CD-06\tUIQA530-CR-06\t出口\tUIQA530 验收围巾 06\t未匹配\t-\t-\tCNY 154.50\nUIQA530-CD-07\tUIQA530-CR-07\t出口\tUIQA530 验收围巾 07\t未匹配\t-\t-\tCNY 164.96\nUIQA530-CD-08\tUIQA530-CR-08\t出口\tUIQA530 验收围巾 08\t未匹配\t-\t-\tCNY 175.44\nUIQA530-CD-09\tUIQA530-CR-09\t出口\tUIQA530 验收围巾 09\t未匹配\t-\t-\tCNY 185.94\nUIQA530-CD-10\tUIQA530-CR-10\t出口\tUIQA530 验收围巾 10\t未匹配\t-\t-\tCNY 196.46\nUIQA530-CD-11\tUIQA530-CR-11\t出口\tUIQA530 验收围巾 11\t未匹配\t-\t-\tCNY 207.00\nUIQA530-CD-12\tUIQA530-CR-12\t出口\tUIQA530 验收围巾 12\t未匹配\t-\t-\tCNY 217.56\nUIQA530-CD-13\tUIQA530-CR-13\t出口\tUIQA530 验收围巾 13\t未匹配\t-\t-\tCNY 228.14\nUIQA530-CD-14\tUIQA530-CR-14\t出口\tUIQA530 验收围巾 14\t未匹配\t-\t-\tCNY 238.74\nUIQA530-CD-15\tUIQA530-CR-15\t出口\tUIQA530 验收围巾 15\t未匹配\t-\t-\tCNY 249.36\nUIQA530-CD-16\tUIQA530-CR-16\t出口\tUIQA530 验收围巾 16\t未匹配\t-\t-\tCNY 260.00\nUIQA530-CD-17\tUIQA530-CR-17\t出口\tUIQA530 验收围巾 17\t未匹配\t-\t-\tCNY 270.66\nUIQA530-CD-18\tUIQA530-CR-18\t出口\tUIQA530 验收围巾 18\t未匹配\t-\t-\tCNY 281.34\nUIQA530-CD-19\tUIQA530-CR-19\t出口\tUIQA530 验收围巾 19\t未匹配\t-\t-\tCNY 292.04\nUIQA530-CD-20\tUIQA530-CR-20\t出口\tUIQA530 验收围巾 20\t未匹配\t-\t-\tCNY 302.76\nUIQA530-CD-21\tUIQA530-CR-21\t出口\tUIQA530 验收围巾 21\t未匹配\t-\t-\tCNY 313.50\n共 21 条\n1\n报关数据 21 条\n导入批次记录\n批次号\t来源\t导入日期\t记录数\t状态\n\n批次号\n\t\n来源\n\t\n导入日期\n\t\n记录数\n\t\n状态\n\nUIQA530-PORT-01\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-02\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-03\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-04\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-05\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-06\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-07\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-08\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-09\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-10\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-11\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-12\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-13\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-14\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-15\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-16\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-17\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-18\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-19\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-20\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\n共 21 条\n1\n2\n导入口岸数据\n批次号\n数据来源\n导入日期\n报关数据明细\n报关单号\n报关回单号\n进出口类型\n出口\n商品名称\n报关金额\n币种\n导入数据",
+          "buttons": [
+            [
+              "通知",
+              false
+            ],
+            [
+              "系统设置",
+              false
+            ],
+            [
+              "查询",
+              false
+            ],
+            [
+              "自动匹配回单",
+              false
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              null,
+              false
+            ],
+            [
+              "导入数据",
+              false
+            ]
+          ],
+          "tables": [
+            {
+              "heads": [
+                "报关单号",
+                "回单号",
+                "进出口",
+                "商品",
+                "匹配",
+                "核销单",
+                "报关日期",
+                "金额"
+              ],
+              "rows": [
+                "UIQA530-CD-01 UIQA530-CR-01 出口 UIQA530 验收围巾 01 未匹配 - - CNY 102.50",
+                "UIQA530-CD-02 UIQA530-CR-02 出口 UIQA530 验收围巾 02 未匹配 - - CNY 112.86",
+                "UIQA530-CD-03 UIQA530-CR-03 出口 UIQA530 验收围巾 03 未匹配 - - CNY 123.24",
+                "UIQA530-CD-04 UIQA530-CR-04 出口 UIQA530 验收围巾 04 未匹配 - - CNY 133.64",
+                "UIQA530-CD-05 UIQA530-CR-05 出口 UIQA530 验收围巾 05 未匹配 - - CNY 144.06",
+                "UIQA530-CD-06 UIQA530-CR-06 出口 UIQA530 验收围巾 06 未匹配 - - CNY 154.50",
+                "UIQA530-CD-07 UIQA530-CR-07 出口 UIQA530 验收围巾 07 未匹配 - - CNY 164.96",
+                "UIQA530-CD-08 UIQA530-CR-08 出口 UIQA530 验收围巾 08 未匹配 - - CNY 175.44",
+                "UIQA530-CD-09 UIQA530-CR-09 出口 UIQA530 验收围巾 09 未匹配 - - CNY 185.94",
+                "UIQA530-CD-10 UIQA530-CR-10 出口 UIQA530 验收围巾 10 未匹配 - - CNY 196.46",
+                "UIQA530-CD-11 UIQA530-CR-11 出口 UIQA530 验收围巾 11 未匹配 - - CNY 207.00",
+                "UIQA530-CD-12 UIQA530-CR-12 出口 UIQA530 验收围巾 12 未匹配 - - CNY 217.56",
+                "UIQA530-CD-13 UIQA530-CR-13 出口 UIQA530 验收围巾 13 未匹配 - - CNY 228.14",
+                "UIQA530-CD-14 UIQA530-CR-14 出口 UIQA530 验收围巾 14 未匹配 - - CNY 238.74",
+                "UIQA530-CD-15 UIQA530-CR-15 出口 UIQA530 验收围巾 15 未匹配 - - CNY 249.36",
+                "UIQA530-CD-16 UIQA530-CR-16 出口 UIQA530 验收围巾 16 未匹配 - - CNY 260.00",
+                "UIQA530-CD-17 UIQA530-CR-17 出口 UIQA530 验收围巾 17 未匹配 - - CNY 270.66",
+                "UIQA530-CD-18 UIQA530-CR-18 出口 UIQA530 验收围巾 18 未匹配 - - CNY 281.34",
+                "UIQA530-CD-19 UIQA530-CR-19 出口 UIQA530 验收围巾 19 未匹配 - - CNY 292.04",
+                "UIQA530-CD-20 UIQA530-CR-20 出口 UIQA530 验收围巾 20 未匹配 - - CNY 302.76",
+                "UIQA530-CD-21 UIQA530-CR-21 出口 UIQA530 验收围巾 21 未匹配 - - CNY 313.50"
+              ],
+              "pager": "共 21 条\n1",
+              "sorting": 0
+            },
+            {
+              "heads": [
+                "批次号",
+                "来源",
+                "导入日期",
+                "记录数",
+                "状态"
+              ],
+              "rows": [
+                "UIQA530-PORT-01 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-02 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-03 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-04 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-05 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-06 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-07 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-08 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-09 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-10 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-11 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-12 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-13 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-14 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-15 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-16 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-17 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-18 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-19 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-20 UIQA531 模拟口岸 2026-12-18 1 已导入"
+              ],
+              "pager": "共 21 条\n1\n2",
+              "sorting": 0
+            }
+          ]
+        },
+        "firstShot": "screenshots/port-1-first-390.png",
+        "last": {
+          "route": "/finance/port-data?port_batches_page=2",
+          "size": [
+            390,
+            844
+          ],
+          "body": "业务模块\n\n口岸数据\n进出口报关数据查询\n报关单号\n报关回单号\n进出口\n全部\n查询\n自动匹配回单\n报关单号\t回单号\t进出口\t商品\t匹配\t核销单\t报关日期\t金额\n\n报关单号\n\t\n回单号\n\t\n进出口\n\t\n商品\n\t\n匹配\n\t\n核销单\n\t\n报关日期\n\t\n金额\n\nUIQA530-CD-01\tUIQA530-CR-01\t出口\tUIQA530 验收围巾 01\t未匹配\t-\t-\tCNY 102.50\nUIQA530-CD-02\tUIQA530-CR-02\t出口\tUIQA530 验收围巾 02\t未匹配\t-\t-\tCNY 112.86\nUIQA530-CD-03\tUIQA530-CR-03\t出口\tUIQA530 验收围巾 03\t未匹配\t-\t-\tCNY 123.24\nUIQA530-CD-04\tUIQA530-CR-04\t出口\tUIQA530 验收围巾 04\t未匹配\t-\t-\tCNY 133.64\nUIQA530-CD-05\tUIQA530-CR-05\t出口\tUIQA530 验收围巾 05\t未匹配\t-\t-\tCNY 144.06\nUIQA530-CD-06\tUIQA530-CR-06\t出口\tUIQA530 验收围巾 06\t未匹配\t-\t-\tCNY 154.50\nUIQA530-CD-07\tUIQA530-CR-07\t出口\tUIQA530 验收围巾 07\t未匹配\t-\t-\tCNY 164.96\nUIQA530-CD-08\tUIQA530-CR-08\t出口\tUIQA530 验收围巾 08\t未匹配\t-\t-\tCNY 175.44\nUIQA530-CD-09\tUIQA530-CR-09\t出口\tUIQA530 验收围巾 09\t未匹配\t-\t-\tCNY 185.94\nUIQA530-CD-10\tUIQA530-CR-10\t出口\tUIQA530 验收围巾 10\t未匹配\t-\t-\tCNY 196.46\nUIQA530-CD-11\tUIQA530-CR-11\t出口\tUIQA530 验收围巾 11\t未匹配\t-\t-\tCNY 207.00\nUIQA530-CD-12\tUIQA530-CR-12\t出口\tUIQA530 验收围巾 12\t未匹配\t-\t-\tCNY 217.56\nUIQA530-CD-13\tUIQA530-CR-13\t出口\tUIQA530 验收围巾 13\t未匹配\t-\t-\tCNY 228.14\nUIQA530-CD-14\tUIQA530-CR-14\t出口\tUIQA530 验收围巾 14\t未匹配\t-\t-\tCNY 238.74\nUIQA530-CD-15\tUIQA530-CR-15\t出口\tUIQA530 验收围巾 15\t未匹配\t-\t-\tCNY 249.36\nUIQA530-CD-16\tUIQA530-CR-16\t出口\tUIQA530 验收围巾 16\t未匹配\t-\t-\tCNY 260.00\nUIQA530-CD-17\tUIQA530-CR-17\t出口\tUIQA530 验收围巾 17\t未匹配\t-\t-\tCNY 270.66\nUIQA530-CD-18\tUIQA530-CR-18\t出口\tUIQA530 验收围巾 18\t未匹配\t-\t-\tCNY 281.34\nUIQA530-CD-19\tUIQA530-CR-19\t出口\tUIQA530 验收围巾 19\t未匹配\t-\t-\tCNY 292.04\nUIQA530-CD-20\tUIQA530-CR-20\t出口\tUIQA530 验收围巾 20\t未匹配\t-\t-\tCNY 302.76\nUIQA530-CD-21\tUIQA530-CR-21\t出口\tUIQA530 验收围巾 21\t未匹配\t-\t-\tCNY 313.50\n共 21 条\n1\n报关数据 21 条\n导入批次记录\n批次号\t来源\t导入日期\t记录数\t状态\n\n批次号\n\t\n来源\n\t\n导入日期\n\t\n记录数\n\t\n状态\n\nUIQA530-PORT-21\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\n共 21 条\n1\n2\n导入口岸数据\n批次号\n数据来源\n导入日期\n报关数据明细\n报关单号\n报关回单号\n进出口类型\n出口\n商品名称\n报关金额\n币种\n导入数据",
+          "buttons": [
+            [
+              "通知",
+              false
+            ],
+            [
+              "系统设置",
+              false
+            ],
+            [
+              "查询",
+              false
+            ],
+            [
+              "自动匹配回单",
+              false
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              null,
+              false
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              "导入数据",
+              false
+            ]
+          ],
+          "tables": [
+            {
+              "heads": [
+                "报关单号",
+                "回单号",
+                "进出口",
+                "商品",
+                "匹配",
+                "核销单",
+                "报关日期",
+                "金额"
+              ],
+              "rows": [
+                "UIQA530-CD-01 UIQA530-CR-01 出口 UIQA530 验收围巾 01 未匹配 - - CNY 102.50",
+                "UIQA530-CD-02 UIQA530-CR-02 出口 UIQA530 验收围巾 02 未匹配 - - CNY 112.86",
+                "UIQA530-CD-03 UIQA530-CR-03 出口 UIQA530 验收围巾 03 未匹配 - - CNY 123.24",
+                "UIQA530-CD-04 UIQA530-CR-04 出口 UIQA530 验收围巾 04 未匹配 - - CNY 133.64",
+                "UIQA530-CD-05 UIQA530-CR-05 出口 UIQA530 验收围巾 05 未匹配 - - CNY 144.06",
+                "UIQA530-CD-06 UIQA530-CR-06 出口 UIQA530 验收围巾 06 未匹配 - - CNY 154.50",
+                "UIQA530-CD-07 UIQA530-CR-07 出口 UIQA530 验收围巾 07 未匹配 - - CNY 164.96",
+                "UIQA530-CD-08 UIQA530-CR-08 出口 UIQA530 验收围巾 08 未匹配 - - CNY 175.44",
+                "UIQA530-CD-09 UIQA530-CR-09 出口 UIQA530 验收围巾 09 未匹配 - - CNY 185.94",
+                "UIQA530-CD-10 UIQA530-CR-10 出口 UIQA530 验收围巾 10 未匹配 - - CNY 196.46",
+                "UIQA530-CD-11 UIQA530-CR-11 出口 UIQA530 验收围巾 11 未匹配 - - CNY 207.00",
+                "UIQA530-CD-12 UIQA530-CR-12 出口 UIQA530 验收围巾 12 未匹配 - - CNY 217.56",
+                "UIQA530-CD-13 UIQA530-CR-13 出口 UIQA530 验收围巾 13 未匹配 - - CNY 228.14",
+                "UIQA530-CD-14 UIQA530-CR-14 出口 UIQA530 验收围巾 14 未匹配 - - CNY 238.74",
+                "UIQA530-CD-15 UIQA530-CR-15 出口 UIQA530 验收围巾 15 未匹配 - - CNY 249.36",
+                "UIQA530-CD-16 UIQA530-CR-16 出口 UIQA530 验收围巾 16 未匹配 - - CNY 260.00",
+                "UIQA530-CD-17 UIQA530-CR-17 出口 UIQA530 验收围巾 17 未匹配 - - CNY 270.66",
+                "UIQA530-CD-18 UIQA530-CR-18 出口 UIQA530 验收围巾 18 未匹配 - - CNY 281.34",
+                "UIQA530-CD-19 UIQA530-CR-19 出口 UIQA530 验收围巾 19 未匹配 - - CNY 292.04",
+                "UIQA530-CD-20 UIQA530-CR-20 出口 UIQA530 验收围巾 20 未匹配 - - CNY 302.76",
+                "UIQA530-CD-21 UIQA530-CR-21 出口 UIQA530 验收围巾 21 未匹配 - - CNY 313.50"
+              ],
+              "pager": "共 21 条\n1",
+              "sorting": 0
+            },
+            {
+              "heads": [
+                "批次号",
+                "来源",
+                "导入日期",
+                "记录数",
+                "状态"
+              ],
+              "rows": [
+                "UIQA530-PORT-21 UIQA531 模拟口岸 2026-12-18 1 已导入"
+              ],
+              "pager": "共 21 条\n1\n2",
+              "sorting": 0
+            }
+          ]
+        },
+        "lastShot": "screenshots/port-1-last-390.png",
+        "back": {
+          "route": "/finance/port-data",
+          "size": [
+            390,
+            844
+          ],
+          "body": "业务模块\n\n口岸数据\n进出口报关数据查询\n报关单号\n报关回单号\n进出口\n全部\n查询\n自动匹配回单\n报关单号\t回单号\t进出口\t商品\t匹配\t核销单\t报关日期\t金额\n\n报关单号\n\t\n回单号\n\t\n进出口\n\t\n商品\n\t\n匹配\n\t\n核销单\n\t\n报关日期\n\t\n金额\n\nUIQA530-CD-01\tUIQA530-CR-01\t出口\tUIQA530 验收围巾 01\t未匹配\t-\t-\tCNY 102.50\nUIQA530-CD-02\tUIQA530-CR-02\t出口\tUIQA530 验收围巾 02\t未匹配\t-\t-\tCNY 112.86\nUIQA530-CD-03\tUIQA530-CR-03\t出口\tUIQA530 验收围巾 03\t未匹配\t-\t-\tCNY 123.24\nUIQA530-CD-04\tUIQA530-CR-04\t出口\tUIQA530 验收围巾 04\t未匹配\t-\t-\tCNY 133.64\nUIQA530-CD-05\tUIQA530-CR-05\t出口\tUIQA530 验收围巾 05\t未匹配\t-\t-\tCNY 144.06\nUIQA530-CD-06\tUIQA530-CR-06\t出口\tUIQA530 验收围巾 06\t未匹配\t-\t-\tCNY 154.50\nUIQA530-CD-07\tUIQA530-CR-07\t出口\tUIQA530 验收围巾 07\t未匹配\t-\t-\tCNY 164.96\nUIQA530-CD-08\tUIQA530-CR-08\t出口\tUIQA530 验收围巾 08\t未匹配\t-\t-\tCNY 175.44\nUIQA530-CD-09\tUIQA530-CR-09\t出口\tUIQA530 验收围巾 09\t未匹配\t-\t-\tCNY 185.94\nUIQA530-CD-10\tUIQA530-CR-10\t出口\tUIQA530 验收围巾 10\t未匹配\t-\t-\tCNY 196.46\nUIQA530-CD-11\tUIQA530-CR-11\t出口\tUIQA530 验收围巾 11\t未匹配\t-\t-\tCNY 207.00\nUIQA530-CD-12\tUIQA530-CR-12\t出口\tUIQA530 验收围巾 12\t未匹配\t-\t-\tCNY 217.56\nUIQA530-CD-13\tUIQA530-CR-13\t出口\tUIQA530 验收围巾 13\t未匹配\t-\t-\tCNY 228.14\nUIQA530-CD-14\tUIQA530-CR-14\t出口\tUIQA530 验收围巾 14\t未匹配\t-\t-\tCNY 238.74\nUIQA530-CD-15\tUIQA530-CR-15\t出口\tUIQA530 验收围巾 15\t未匹配\t-\t-\tCNY 249.36\nUIQA530-CD-16\tUIQA530-CR-16\t出口\tUIQA530 验收围巾 16\t未匹配\t-\t-\tCNY 260.00\nUIQA530-CD-17\tUIQA530-CR-17\t出口\tUIQA530 验收围巾 17\t未匹配\t-\t-\tCNY 270.66\nUIQA530-CD-18\tUIQA530-CR-18\t出口\tUIQA530 验收围巾 18\t未匹配\t-\t-\tCNY 281.34\nUIQA530-CD-19\tUIQA530-CR-19\t出口\tUIQA530 验收围巾 19\t未匹配\t-\t-\tCNY 292.04\nUIQA530-CD-20\tUIQA530-CR-20\t出口\tUIQA530 验收围巾 20\t未匹配\t-\t-\tCNY 302.76\nUIQA530-CD-21\tUIQA530-CR-21\t出口\tUIQA530 验收围巾 21\t未匹配\t-\t-\tCNY 313.50\n共 21 条\n1\n报关数据 21 条\n导入批次记录\n批次号\t来源\t导入日期\t记录数\t状态\n\n批次号\n\t\n来源\n\t\n导入日期\n\t\n记录数\n\t\n状态\n\nUIQA530-PORT-01\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-02\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-03\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-04\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-05\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-06\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-07\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-08\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-09\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-10\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-11\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-12\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-13\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-14\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-15\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-16\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-17\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-18\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-19\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-20\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\n共 21 条\n1\n2\n导入口岸数据\n批次号\n数据来源\n导入日期\n报关数据明细\n报关单号\n报关回单号\n进出口类型\n出口\n商品名称\n报关金额\n币种\n导入数据",
+          "buttons": [
+            [
+              "通知",
+              false
+            ],
+            [
+              "系统设置",
+              false
+            ],
+            [
+              "查询",
+              false
+            ],
+            [
+              "自动匹配回单",
+              false
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              null,
+              false
+            ],
+            [
+              "导入数据",
+              false
+            ]
+          ],
+          "tables": [
+            {
+              "heads": [
+                "报关单号",
+                "回单号",
+                "进出口",
+                "商品",
+                "匹配",
+                "核销单",
+                "报关日期",
+                "金额"
+              ],
+              "rows": [
+                "UIQA530-CD-01 UIQA530-CR-01 出口 UIQA530 验收围巾 01 未匹配 - - CNY 102.50",
+                "UIQA530-CD-02 UIQA530-CR-02 出口 UIQA530 验收围巾 02 未匹配 - - CNY 112.86",
+                "UIQA530-CD-03 UIQA530-CR-03 出口 UIQA530 验收围巾 03 未匹配 - - CNY 123.24",
+                "UIQA530-CD-04 UIQA530-CR-04 出口 UIQA530 验收围巾 04 未匹配 - - CNY 133.64",
+                "UIQA530-CD-05 UIQA530-CR-05 出口 UIQA530 验收围巾 05 未匹配 - - CNY 144.06",
+                "UIQA530-CD-06 UIQA530-CR-06 出口 UIQA530 验收围巾 06 未匹配 - - CNY 154.50",
+                "UIQA530-CD-07 UIQA530-CR-07 出口 UIQA530 验收围巾 07 未匹配 - - CNY 164.96",
+                "UIQA530-CD-08 UIQA530-CR-08 出口 UIQA530 验收围巾 08 未匹配 - - CNY 175.44",
+                "UIQA530-CD-09 UIQA530-CR-09 出口 UIQA530 验收围巾 09 未匹配 - - CNY 185.94",
+                "UIQA530-CD-10 UIQA530-CR-10 出口 UIQA530 验收围巾 10 未匹配 - - CNY 196.46",
+                "UIQA530-CD-11 UIQA530-CR-11 出口 UIQA530 验收围巾 11 未匹配 - - CNY 207.00",
+                "UIQA530-CD-12 UIQA530-CR-12 出口 UIQA530 验收围巾 12 未匹配 - - CNY 217.56",
+                "UIQA530-CD-13 UIQA530-CR-13 出口 UIQA530 验收围巾 13 未匹配 - - CNY 228.14",
+                "UIQA530-CD-14 UIQA530-CR-14 出口 UIQA530 验收围巾 14 未匹配 - - CNY 238.74",
+                "UIQA530-CD-15 UIQA530-CR-15 出口 UIQA530 验收围巾 15 未匹配 - - CNY 249.36",
+                "UIQA530-CD-16 UIQA530-CR-16 出口 UIQA530 验收围巾 16 未匹配 - - CNY 260.00",
+                "UIQA530-CD-17 UIQA530-CR-17 出口 UIQA530 验收围巾 17 未匹配 - - CNY 270.66",
+                "UIQA530-CD-18 UIQA530-CR-18 出口 UIQA530 验收围巾 18 未匹配 - - CNY 281.34",
+                "UIQA530-CD-19 UIQA530-CR-19 出口 UIQA530 验收围巾 19 未匹配 - - CNY 292.04",
+                "UIQA530-CD-20 UIQA530-CR-20 出口 UIQA530 验收围巾 20 未匹配 - - CNY 302.76",
+                "UIQA530-CD-21 UIQA530-CR-21 出口 UIQA530 验收围巾 21 未匹配 - - CNY 313.50"
+              ],
+              "pager": "共 21 条\n1",
+              "sorting": 0
+            },
+            {
+              "heads": [
+                "批次号",
+                "来源",
+                "导入日期",
+                "记录数",
+                "状态"
+              ],
+              "rows": [
+                "UIQA530-PORT-01 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-02 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-03 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-04 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-05 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-06 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-07 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-08 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-09 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-10 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-11 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-12 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-13 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-14 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-15 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-16 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-17 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-18 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-19 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-20 UIQA531 模拟口岸 2026-12-18 1 已导入"
+              ],
+              "pager": "共 21 条\n1\n2",
+              "sorting": 0
+            }
+          ]
+        },
+        "backShot": "screenshots/port-1-back-390.png",
+        "reset": {
+          "route": "/finance/port-data",
+          "size": [
+            390,
+            844
+          ],
+          "body": "业务模块\n\n口岸数据\n进出口报关数据查询\n报关单号\n报关回单号\n进出口\n全部\n查询\n自动匹配回单\n报关单号\t回单号\t进出口\t商品\t匹配\t核销单\t报关日期\t金额\n\n报关单号\n\t\n回单号\n\t\n进出口\n\t\n商品\n\t\n匹配\n\t\n核销单\n\t\n报关日期\n\t\n金额\n\nUIQA530-CD-01\tUIQA530-CR-01\t出口\tUIQA530 验收围巾 01\t未匹配\t-\t-\tCNY 102.50\nUIQA530-CD-02\tUIQA530-CR-02\t出口\tUIQA530 验收围巾 02\t未匹配\t-\t-\tCNY 112.86\nUIQA530-CD-03\tUIQA530-CR-03\t出口\tUIQA530 验收围巾 03\t未匹配\t-\t-\tCNY 123.24\nUIQA530-CD-04\tUIQA530-CR-04\t出口\tUIQA530 验收围巾 04\t未匹配\t-\t-\tCNY 133.64\nUIQA530-CD-05\tUIQA530-CR-05\t出口\tUIQA530 验收围巾 05\t未匹配\t-\t-\tCNY 144.06\nUIQA530-CD-06\tUIQA530-CR-06\t出口\tUIQA530 验收围巾 06\t未匹配\t-\t-\tCNY 154.50\nUIQA530-CD-07\tUIQA530-CR-07\t出口\tUIQA530 验收围巾 07\t未匹配\t-\t-\tCNY 164.96\nUIQA530-CD-08\tUIQA530-CR-08\t出口\tUIQA530 验收围巾 08\t未匹配\t-\t-\tCNY 175.44\nUIQA530-CD-09\tUIQA530-CR-09\t出口\tUIQA530 验收围巾 09\t未匹配\t-\t-\tCNY 185.94\nUIQA530-CD-10\tUIQA530-CR-10\t出口\tUIQA530 验收围巾 10\t未匹配\t-\t-\tCNY 196.46\nUIQA530-CD-11\tUIQA530-CR-11\t出口\tUIQA530 验收围巾 11\t未匹配\t-\t-\tCNY 207.00\nUIQA530-CD-12\tUIQA530-CR-12\t出口\tUIQA530 验收围巾 12\t未匹配\t-\t-\tCNY 217.56\nUIQA530-CD-13\tUIQA530-CR-13\t出口\tUIQA530 验收围巾 13\t未匹配\t-\t-\tCNY 228.14\nUIQA530-CD-14\tUIQA530-CR-14\t出口\tUIQA530 验收围巾 14\t未匹配\t-\t-\tCNY 238.74\nUIQA530-CD-15\tUIQA530-CR-15\t出口\tUIQA530 验收围巾 15\t未匹配\t-\t-\tCNY 249.36\nUIQA530-CD-16\tUIQA530-CR-16\t出口\tUIQA530 验收围巾 16\t未匹配\t-\t-\tCNY 260.00\nUIQA530-CD-17\tUIQA530-CR-17\t出口\tUIQA530 验收围巾 17\t未匹配\t-\t-\tCNY 270.66\nUIQA530-CD-18\tUIQA530-CR-18\t出口\tUIQA530 验收围巾 18\t未匹配\t-\t-\tCNY 281.34\nUIQA530-CD-19\tUIQA530-CR-19\t出口\tUIQA530 验收围巾 19\t未匹配\t-\t-\tCNY 292.04\nUIQA530-CD-20\tUIQA530-CR-20\t出口\tUIQA530 验收围巾 20\t未匹配\t-\t-\tCNY 302.76\nUIQA530-CD-21\tUIQA530-CR-21\t出口\tUIQA530 验收围巾 21\t未匹配\t-\t-\tCNY 313.50\n共 21 条\n1\n报关数据 21 条\n导入批次记录\n批次号\t来源\t导入日期\t记录数\t状态\n\n批次号\n\t\n来源\n\t\n导入日期\n\t\n记录数\n\t\n状态\n\nUIQA530-PORT-01\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-02\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-03\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-04\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-05\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-06\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-07\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-08\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-09\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-10\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-11\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-12\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-13\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-14\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-15\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-16\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-17\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-18\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-19\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-20\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-21\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\n共 21 条\n1\n导入口岸数据\n批次号\n数据来源\n导入日期\n报关数据明细\n报关单号\n报关回单号\n进出口类型\n出口\n商品名称\n报关金额\n币种\n导入数据",
+          "buttons": [
+            [
+              "通知",
+              false
+            ],
+            [
+              "系统设置",
+              false
+            ],
+            [
+              "查询",
+              false
+            ],
+            [
+              "自动匹配回单",
+              false
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              "导入数据",
+              false
+            ]
+          ],
+          "tables": [
+            {
+              "heads": [
+                "报关单号",
+                "回单号",
+                "进出口",
+                "商品",
+                "匹配",
+                "核销单",
+                "报关日期",
+                "金额"
+              ],
+              "rows": [
+                "UIQA530-CD-01 UIQA530-CR-01 出口 UIQA530 验收围巾 01 未匹配 - - CNY 102.50",
+                "UIQA530-CD-02 UIQA530-CR-02 出口 UIQA530 验收围巾 02 未匹配 - - CNY 112.86",
+                "UIQA530-CD-03 UIQA530-CR-03 出口 UIQA530 验收围巾 03 未匹配 - - CNY 123.24",
+                "UIQA530-CD-04 UIQA530-CR-04 出口 UIQA530 验收围巾 04 未匹配 - - CNY 133.64",
+                "UIQA530-CD-05 UIQA530-CR-05 出口 UIQA530 验收围巾 05 未匹配 - - CNY 144.06",
+                "UIQA530-CD-06 UIQA530-CR-06 出口 UIQA530 验收围巾 06 未匹配 - - CNY 154.50",
+                "UIQA530-CD-07 UIQA530-CR-07 出口 UIQA530 验收围巾 07 未匹配 - - CNY 164.96",
+                "UIQA530-CD-08 UIQA530-CR-08 出口 UIQA530 验收围巾 08 未匹配 - - CNY 175.44",
+                "UIQA530-CD-09 UIQA530-CR-09 出口 UIQA530 验收围巾 09 未匹配 - - CNY 185.94",
+                "UIQA530-CD-10 UIQA530-CR-10 出口 UIQA530 验收围巾 10 未匹配 - - CNY 196.46",
+                "UIQA530-CD-11 UIQA530-CR-11 出口 UIQA530 验收围巾 11 未匹配 - - CNY 207.00",
+                "UIQA530-CD-12 UIQA530-CR-12 出口 UIQA530 验收围巾 12 未匹配 - - CNY 217.56",
+                "UIQA530-CD-13 UIQA530-CR-13 出口 UIQA530 验收围巾 13 未匹配 - - CNY 228.14",
+                "UIQA530-CD-14 UIQA530-CR-14 出口 UIQA530 验收围巾 14 未匹配 - - CNY 238.74",
+                "UIQA530-CD-15 UIQA530-CR-15 出口 UIQA530 验收围巾 15 未匹配 - - CNY 249.36",
+                "UIQA530-CD-16 UIQA530-CR-16 出口 UIQA530 验收围巾 16 未匹配 - - CNY 260.00",
+                "UIQA530-CD-17 UIQA530-CR-17 出口 UIQA530 验收围巾 17 未匹配 - - CNY 270.66",
+                "UIQA530-CD-18 UIQA530-CR-18 出口 UIQA530 验收围巾 18 未匹配 - - CNY 281.34",
+                "UIQA530-CD-19 UIQA530-CR-19 出口 UIQA530 验收围巾 19 未匹配 - - CNY 292.04",
+                "UIQA530-CD-20 UIQA530-CR-20 出口 UIQA530 验收围巾 20 未匹配 - - CNY 302.76",
+                "UIQA530-CD-21 UIQA530-CR-21 出口 UIQA530 验收围巾 21 未匹配 - - CNY 313.50"
+              ],
+              "pager": "共 21 条\n1",
+              "sorting": 0
+            },
+            {
+              "heads": [
+                "批次号",
+                "来源",
+                "导入日期",
+                "记录数",
+                "状态"
+              ],
+              "rows": [
+                "UIQA530-PORT-01 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-02 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-03 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-04 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-05 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-06 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-07 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-08 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-09 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-10 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-11 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-12 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-13 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-14 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-15 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-16 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-17 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-18 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-19 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-20 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-21 UIQA531 模拟口岸 2026-12-18 1 已导入"
+              ],
+              "pager": "共 21 条\n1",
+              "sorting": 0
+            }
+          ]
+        },
+        "resetShot": "screenshots/port-1-reset-390.png"
+      }
+    ],
+    "result": "已取证",
+    "done": true
+  }
+]

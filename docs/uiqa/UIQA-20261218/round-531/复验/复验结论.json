@@ -1,0 +1,428 @@
+[
+  {
+    "page": "核销退税",
+    "route": "/finance/tax",
+    "id": "D04",
+    "defect_id": "Q1207-124",
+    "result": "通过",
+    "reason": "可退税金额留空被拦截且焦点正确，移焦、0、负数均保持错误，补填 1.23 后清除。",
+    "views": [
+      [
+        1440,
+        900
+      ],
+      [
+        1280,
+        720
+      ],
+      [
+        390,
+        844
+      ]
+    ],
+    "bundle": "index-CFy18dfB.js",
+    "evidence": [
+      "screenshots/finance-tax-required-after-1280.png",
+      "screenshots/finance-tax-required-after-1440.png",
+      "screenshots/finance-tax-required-after-390.png",
+      "screenshots/finance-tax-required-before-1280.png",
+      "screenshots/finance-tax-required-before-1440.png",
+      "screenshots/finance-tax-required-before-390.png",
+      "screenshots/finance-tax-required-blur-1280.png",
+      "screenshots/finance-tax-required-blur-1440.png",
+      "screenshots/finance-tax-required-blur-390.png",
+      "screenshots/finance-tax-required-fixed-1280.png",
+      "screenshots/finance-tax-required-fixed-1440.png",
+      "screenshots/finance-tax-required-fixed-390.png",
+      "screenshots/finance-tax-required-focus-1280.png",
+      "screenshots/finance-tax-required-focus-1440.png",
+      "screenshots/finance-tax-required-focus-390.png",
+      "screenshots/finance-tax-required-negative-1280.png",
+      "screenshots/finance-tax-required-negative-1440.png",
+      "screenshots/finance-tax-required-negative-390.png",
+      "screenshots/finance-tax-required-zero-1280.png",
+      "screenshots/finance-tax-required-zero-1440.png",
+      "screenshots/finance-tax-required-zero-390.png"
+    ]
+  },
+  {
+    "page": "核销退税",
+    "route": "/finance/tax",
+    "id": "D05",
+    "defect_id": "Q1207-124",
+    "result": "通过",
+    "reason": "可退税金额留空被拦截且焦点正确，移焦、0、负数均保持错误，补填 1.23 后清除。",
+    "views": [
+      [
+        1440,
+        900
+      ],
+      [
+        1280,
+        720
+      ],
+      [
+        390,
+        844
+      ]
+    ],
+    "bundle": "index-CFy18dfB.js",
+    "evidence": [
+      "screenshots/finance-tax-required-after-1280.png",
+      "screenshots/finance-tax-required-after-1440.png",
+      "screenshots/finance-tax-required-after-390.png",
+      "screenshots/finance-tax-required-before-1280.png",
+      "screenshots/finance-tax-required-before-1440.png",
+      "screenshots/finance-tax-required-before-390.png",
+      "screenshots/finance-tax-required-blur-1280.png",
+      "screenshots/finance-tax-required-blur-1440.png",
+      "screenshots/finance-tax-required-blur-390.png",
+      "screenshots/finance-tax-required-fixed-1280.png",
+      "screenshots/finance-tax-required-fixed-1440.png",
+      "screenshots/finance-tax-required-fixed-390.png",
+      "screenshots/finance-tax-required-focus-1280.png",
+      "screenshots/finance-tax-required-focus-1440.png",
+      "screenshots/finance-tax-required-focus-390.png",
+      "screenshots/finance-tax-required-negative-1280.png",
+      "screenshots/finance-tax-required-negative-1440.png",
+      "screenshots/finance-tax-required-negative-390.png",
+      "screenshots/finance-tax-required-zero-1280.png",
+      "screenshots/finance-tax-required-zero-1440.png",
+      "screenshots/finance-tax-required-zero-390.png"
+    ]
+  },
+  {
+    "page": "结算核算",
+    "route": "/finance/settlement",
+    "id": "D09",
+    "defect_id": "Q1207-119",
+    "result": "通过",
+    "reason": "原复现路径未选出运单时在本地拦截并聚焦，备注保留。有效来源的网络失败与重试成功由组件测试覆盖。",
+    "views": [
+      [
+        1440,
+        900
+      ],
+      [
+        1280,
+        720
+      ],
+      [
+        390,
+        844
+      ]
+    ],
+    "bundle": "index-CFy18dfB.js",
+    "evidence": [
+      "screenshots/settlement-blur-1280.png",
+      "screenshots/settlement-blur-1440.png",
+      "screenshots/settlement-blur-390.png",
+      "screenshots/settlement-errorState-1280.png",
+      "screenshots/settlement-errorState-1440.png",
+      "screenshots/settlement-errorState-390.png",
+      "screenshots/settlement-filled-1280.png",
+      "screenshots/settlement-filled-1440.png",
+      "screenshots/settlement-filled-390.png"
+    ]
+  },
+  {
+    "page": "口岸数据",
+    "route": "/finance/port-data",
+    "id": "C06",
+    "defect_id": "Q1207-118",
+    "result": "通过",
+    "reason": "报关、批次两表每页 20 条翻至末页，记录位于视口内，首列横向偏移为 0，合并行序与 50 条模式一致。",
+    "views": [
+      [
+        1440,
+        900
+      ],
+      [
+        1280,
+        720
+      ],
+      [
+        390,
+        844
+      ]
+    ],
+    "bundle": "index-CFy18dfB.js",
+    "evidence": [
+      "screenshots/port-0-back-390.png",
+      "screenshots/port-0-before-1280.png",
+      "screenshots/port-0-before-1440.png",
+      "screenshots/port-0-before-390.png",
+      "screenshots/port-0-first-1280.png",
+      "screenshots/port-0-first-1440.png",
+      "screenshots/port-0-first-390.png",
+      "screenshots/port-0-last-1280.png",
+      "screenshots/port-0-last-1440.png",
+      "screenshots/port-0-last-390.png",
+      "screenshots/port-0-reset-1280.png",
+      "screenshots/port-0-reset-1440.png",
+      "screenshots/port-0-reset-390.png",
+      "screenshots/port-1-back-390.png",
+      "screenshots/port-1-before-1280.png",
+      "screenshots/port-1-before-1440.png",
+      "screenshots/port-1-before-390.png",
+      "screenshots/port-1-first-1280.png",
+      "screenshots/port-1-first-1440.png",
+      "screenshots/port-1-first-390.png",
+      "screenshots/port-1-last-1280.png",
+      "screenshots/port-1-last-1440.png",
+      "screenshots/port-1-last-390.png",
+      "screenshots/port-1-reset-1280.png",
+      "screenshots/port-1-reset-1440.png",
+      "screenshots/port-1-reset-390.png"
+    ]
+  },
+  {
+    "page": "待办工作区",
+    "route": "/workspace/todos",
+    "id": "A06",
+    "defect_id": "Q1207-123",
+    "result": "通过",
+    "reason": "已完成记录可以搜索演示甲，查乙无结果，刷新后可重新打开，首页待办仍为 1。",
+    "views": [
+      [
+        1440,
+        900
+      ],
+      [
+        1280,
+        720
+      ],
+      [
+        390,
+        844
+      ]
+    ],
+    "bundle": "index-CFy18dfB.js",
+    "evidence": [
+      "screenshots/tasks-edit-1280.png",
+      "screenshots/tasks-edit-1440.png",
+      "screenshots/tasks-edit-390.png",
+      "screenshots/tasks-found-1280.png",
+      "screenshots/tasks-found-1440.png",
+      "screenshots/tasks-found-390.png",
+      "screenshots/tasks-history-1280.png",
+      "screenshots/tasks-history-1440.png",
+      "screenshots/tasks-history-390.png",
+      "screenshots/tasks-home-1280.png",
+      "screenshots/tasks-home-1440.png",
+      "screenshots/tasks-home-390.png",
+      "screenshots/tasks-initial-1280.png",
+      "screenshots/tasks-initial-1440.png",
+      "screenshots/tasks-initial-390.png",
+      "screenshots/tasks-none-1280.png",
+      "screenshots/tasks-none-1440.png",
+      "screenshots/tasks-none-390.png",
+      "screenshots/tasks-reload-1280.png",
+      "screenshots/tasks-reload-1440.png",
+      "screenshots/tasks-reload-390.png"
+    ]
+  },
+  {
+    "page": "待办工作区",
+    "route": "/workspace/todos",
+    "id": "D01",
+    "defect_id": "Q1207-122",
+    "result": "通过",
+    "reason": "只读打开演示乙改派弹窗，正确显示任务名和当前负责人，取消未改派。",
+    "views": [
+      [
+        1440,
+        900
+      ],
+      [
+        1280,
+        720
+      ],
+      [
+        390,
+        844
+      ]
+    ],
+    "bundle": "index-CFy18dfB.js",
+    "evidence": [
+      "screenshots/tasks-edit-1280.png",
+      "screenshots/tasks-edit-1440.png",
+      "screenshots/tasks-edit-390.png",
+      "screenshots/tasks-found-1280.png",
+      "screenshots/tasks-found-1440.png",
+      "screenshots/tasks-found-390.png",
+      "screenshots/tasks-history-1280.png",
+      "screenshots/tasks-history-1440.png",
+      "screenshots/tasks-history-390.png",
+      "screenshots/tasks-home-1280.png",
+      "screenshots/tasks-home-1440.png",
+      "screenshots/tasks-home-390.png",
+      "screenshots/tasks-initial-1280.png",
+      "screenshots/tasks-initial-1440.png",
+      "screenshots/tasks-initial-390.png",
+      "screenshots/tasks-none-1280.png",
+      "screenshots/tasks-none-1440.png",
+      "screenshots/tasks-none-390.png",
+      "screenshots/tasks-reload-1280.png",
+      "screenshots/tasks-reload-1440.png",
+      "screenshots/tasks-reload-390.png"
+    ]
+  },
+  {
+    "page": "财务摘要父入口",
+    "route": "/finance",
+    "id": "F03",
+    "defect_id": "Q1207-120",
+    "result": "通过",
+    "reason": "原单及两张汇总卡均分列 CNY 10.25 和 USD 1.01，刷新后保持。",
+    "views": [
+      [
+        1440,
+        900
+      ],
+      [
+        1280,
+        720
+      ],
+      [
+        390,
+        844
+      ]
+    ],
+    "bundle": "index-CFy18dfB.js",
+    "evidence": [
+      "screenshots/finance-again-1280.png",
+      "screenshots/finance-again-1440.png",
+      "screenshots/finance-again-390.png",
+      "screenshots/finance-summary-1280.png",
+      "screenshots/finance-summary-1440.png",
+      "screenshots/finance-summary-390.png",
+      "screenshots/overview-again-1280.png",
+      "screenshots/overview-again-1440.png",
+      "screenshots/overview-again-390.png",
+      "screenshots/overview-summary-1280.png",
+      "screenshots/overview-summary-1440.png",
+      "screenshots/overview-summary-390.png",
+      "screenshots/sample-read-1280.png",
+      "screenshots/sample-read-1440.png",
+      "screenshots/sample-read-390.png"
+    ]
+  },
+  {
+    "page": "经营总览",
+    "route": "/finance/overview",
+    "id": "F03",
+    "defect_id": "Q1207-120",
+    "result": "通过",
+    "reason": "原单及两张汇总卡均分列 CNY 10.25 和 USD 1.01，刷新后保持。",
+    "views": [
+      [
+        1440,
+        900
+      ],
+      [
+        1280,
+        720
+      ],
+      [
+        390,
+        844
+      ]
+    ],
+    "bundle": "index-CFy18dfB.js",
+    "evidence": [
+      "screenshots/finance-again-1280.png",
+      "screenshots/finance-again-1440.png",
+      "screenshots/finance-again-390.png",
+      "screenshots/finance-summary-1280.png",
+      "screenshots/finance-summary-1440.png",
+      "screenshots/finance-summary-390.png",
+      "screenshots/overview-again-1280.png",
+      "screenshots/overview-again-1440.png",
+      "screenshots/overview-again-390.png",
+      "screenshots/overview-summary-1280.png",
+      "screenshots/overview-summary-1440.png",
+      "screenshots/overview-summary-390.png",
+      "screenshots/sample-read-1280.png",
+      "screenshots/sample-read-1440.png",
+      "screenshots/sample-read-390.png"
+    ]
+  },
+  {
+    "page": "经营总览",
+    "route": "/finance/overview",
+    "id": "A02",
+    "defect_id": "Q1207-121",
+    "result": "通过",
+    "reason": "样品事件改为样品已完成，经营总览两行付款状态均为未申请。",
+    "views": [
+      [
+        1440,
+        900
+      ],
+      [
+        1280,
+        720
+      ],
+      [
+        390,
+        844
+      ]
+    ],
+    "bundle": "index-CFy18dfB.js",
+    "evidence": [
+      "screenshots/finance-again-1280.png",
+      "screenshots/finance-again-1440.png",
+      "screenshots/finance-again-390.png",
+      "screenshots/finance-summary-1280.png",
+      "screenshots/finance-summary-1440.png",
+      "screenshots/finance-summary-390.png",
+      "screenshots/overview-again-1280.png",
+      "screenshots/overview-again-1440.png",
+      "screenshots/overview-again-390.png",
+      "screenshots/overview-summary-1280.png",
+      "screenshots/overview-summary-1440.png",
+      "screenshots/overview-summary-390.png",
+      "screenshots/sample-read-1280.png",
+      "screenshots/sample-read-1440.png",
+      "screenshots/sample-read-390.png"
+    ]
+  },
+  {
+    "page": "样品登记",
+    "route": "/sample/records",
+    "id": "A02",
+    "defect_id": "Q1207-121",
+    "result": "通过",
+    "reason": "样品事件改为样品已完成，经营总览两行付款状态均为未申请。",
+    "views": [
+      [
+        1440,
+        900
+      ],
+      [
+        1280,
+        720
+      ],
+      [
+        390,
+        844
+      ]
+    ],
+    "bundle": "index-CFy18dfB.js",
+    "evidence": [
+      "screenshots/sample-event-0-1280.png",
+      "screenshots/sample-event-0-1440.png",
+      "screenshots/sample-event-0-390.png",
+      "screenshots/sample-event-1-1280.png",
+      "screenshots/sample-event-1-1440.png",
+      "screenshots/sample-event-1-390.png",
+      "screenshots/sample-event-reload-0-1280.png",
+      "screenshots/sample-event-reload-0-1440.png",
+      "screenshots/sample-event-reload-0-390.png",
+      "screenshots/sample-event-reload-1-1280.png",
+      "screenshots/sample-event-reload-1-1440.png",
+      "screenshots/sample-event-reload-1-390.png"
+    ]
+  }
+]

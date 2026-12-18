@@ -1,0 +1,920 @@
+[
+  {
+    "route": "/finance/settlement",
+    "id": "D09",
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-C7Yo8kCm.js",
+    "time": "2026-12-18T08:28:07.309Z",
+    "original": {
+      "route": "/finance/settlement",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n结算核算\n财务结算列表\n结算搜索\n出运单号\n查询\n新增结算\n锁定结算 0 单\nUSD 0.00\n毛利 USD 0.00\n结算单\t出运单\t客户\t结算日\t收入\t采购成本\t退税\t杂费\t合作伙伴费\t手工成本\t毛利\t毛利率\t状态\n\n结算单\n\t\n出运单\n\t\n客户\n\t\n结算日\n\t\n收入\n\t\n采购成本\n\t\n退税\n\t\n杂费\n\t\n合作伙伴费\n\t\n手工成本\n\t\n毛利\n\t\n毛利率\n\t\n状态\n\n\n\n暂无数据\n\n完成首次录入后，这里会显示对应记录\n\n利润核算表\n核算搜索\n出运单号\n查询\n核算单票 0 单\nUSD 0.00\n按结算锁定口径展开成本明细\n\t结算单\t出运单\t客户\t收入\t总成本\t退税\t毛利\t毛利率\n\n \n\t\n结算单\n\t\n出运单\n\t\n客户\n\t\n收入\n\t\n总成本\n\t\n退税\n\t\n毛利\n\t\n毛利率\n\n\n\n暂无数据\n\n完成首次录入后，这里会显示对应记录",
+      "buttons": [
+        [
+          "通知",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "新增结算",
+          false
+        ],
+        [
+          "查询",
+          false
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "结算单",
+            "出运单",
+            "客户",
+            "结算日",
+            "收入",
+            "采购成本",
+            "退税",
+            "杂费",
+            "合作伙伴费",
+            "手工成本",
+            "毛利",
+            "毛利率",
+            "状态"
+          ],
+          "rows": [],
+          "sorting": 0
+        },
+        {
+          "heads": [
+            "",
+            "结算单",
+            "出运单",
+            "客户",
+            "收入",
+            "总成本",
+            "退税",
+            "毛利",
+            "毛利率"
+          ],
+          "rows": [],
+          "sorting": 0
+        }
+      ]
+    },
+    "before": {
+      "time": "2026-12-18T08:28:10.884Z",
+      "online": false,
+      "body": "单票结算锁定\n结算单号\n出运单号\n搜索出运单号或客户\n结算日期\n备注\n取消\n锁定结算",
+      "fields": [
+        [
+          "结算单号",
+          "",
+          false,
+          null,
+          "",
+          false,
+          "rgb(223, 227, 232)"
+        ],
+        [
+          "出运单号",
+          "搜索出运单号或客户",
+          false,
+          null,
+          "",
+          false,
+          "rgb(223, 227, 232)"
+        ],
+        [
+          "结算日期",
+          "2026-12-18",
+          true,
+          null,
+          "",
+          false,
+          "rgb(223, 227, 232)"
+        ],
+        [
+          "备注",
+          "UIQA531-LOCAL-1440",
+          false,
+          null,
+          "",
+          true,
+          "rgb(49, 91, 214)"
+        ]
+      ],
+      "feedback": [],
+      "buttons": [
+        [
+          "",
+          false,
+          false
+        ],
+        [
+          "取消",
+          false,
+          false
+        ],
+        [
+          "锁定结算",
+          false,
+          false
+        ]
+      ]
+    },
+    "beforeShot": "screenshots/finance-settlement-recheck-before-1440.png",
+    "pending": {
+      "time": "2026-12-18T08:28:11.312Z",
+      "online": false,
+      "fields": [],
+      "feedback": [],
+      "buttons": []
+    },
+    "pendingShot": "screenshots/finance-settlement-recheck-waiting-1440.png",
+    "held": 1,
+    "after": {
+      "time": "2026-12-18T08:28:11.837Z",
+      "online": false,
+      "fields": [],
+      "feedback": [
+        "网络连接异常，请检查网络后重试"
+      ],
+      "buttons": []
+    },
+    "afterShot": "screenshots/finance-settlement-recheck-after-1440.png",
+    "blur": {
+      "time": "2026-12-18T08:28:12.334Z",
+      "online": false,
+      "fields": [],
+      "feedback": [
+        "网络连接异常，请检查网络后重试"
+      ],
+      "buttons": []
+    },
+    "blurShot": "screenshots/finance-settlement-recheck-blur-1440.png",
+    "closed": {
+      "time": "2026-12-18T08:28:12.459Z",
+      "online": false,
+      "fields": [],
+      "feedback": [
+        "网络连接异常，请检查网络后重试"
+      ],
+      "buttons": []
+    },
+    "reopened": {
+      "time": "2026-12-18T08:28:14.912Z",
+      "online": true,
+      "body": "单票结算锁定\n结算单号\n出运单号\n搜索出运单号或客户\n结算日期\n备注\n取消\n锁定结算",
+      "fields": [
+        [
+          "结算单号",
+          "",
+          false,
+          null,
+          "",
+          false,
+          "rgb(223, 227, 232)"
+        ],
+        [
+          "出运单号",
+          "搜索出运单号或客户",
+          false,
+          null,
+          "",
+          false,
+          "rgb(223, 227, 232)"
+        ],
+        [
+          "结算日期",
+          "2026-12-18",
+          true,
+          null,
+          "",
+          false,
+          "rgb(223, 227, 232)"
+        ],
+        [
+          "备注",
+          "",
+          false,
+          null,
+          "",
+          false,
+          "rgb(191, 202, 191)"
+        ]
+      ],
+      "feedback": [],
+      "buttons": [
+        [
+          "",
+          false,
+          false
+        ],
+        [
+          "取消",
+          false,
+          false
+        ],
+        [
+          "锁定结算",
+          false,
+          false
+        ]
+      ]
+    },
+    "reopenedShot": "screenshots/finance-settlement-recheck-reopened-1440.png",
+    "recheck": {
+      "route": "/finance/settlement",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n结算核算\n财务结算列表\n结算搜索\n出运单号\n查询\n新增结算\n锁定结算 0 单\nUSD 0.00\n毛利 USD 0.00\n结算单\t出运单\t客户\t结算日\t收入\t采购成本\t退税\t杂费\t合作伙伴费\t手工成本\t毛利\t毛利率\t状态\n\n结算单\n\t\n出运单\n\t\n客户\n\t\n结算日\n\t\n收入\n\t\n采购成本\n\t\n退税\n\t\n杂费\n\t\n合作伙伴费\n\t\n手工成本\n\t\n毛利\n\t\n毛利率\n\t\n状态\n\n\n\n暂无数据\n\n完成首次录入后，这里会显示对应记录\n\n利润核算表\n核算搜索\n出运单号\n查询\n核算单票 0 单\nUSD 0.00\n按结算锁定口径展开成本明细\n\t结算单\t出运单\t客户\t收入\t总成本\t退税\t毛利\t毛利率\n\n \n\t\n结算单\n\t\n出运单\n\t\n客户\n\t\n收入\n\t\n总成本\n\t\n退税\n\t\n毛利\n\t\n毛利率\n\n\n\n暂无数据\n\n完成首次录入后，这里会显示对应记录",
+      "buttons": [
+        [
+          "通知",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "新增结算",
+          false
+        ],
+        [
+          "查询",
+          false
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "结算单",
+            "出运单",
+            "客户",
+            "结算日",
+            "收入",
+            "采购成本",
+            "退税",
+            "杂费",
+            "合作伙伴费",
+            "手工成本",
+            "毛利",
+            "毛利率",
+            "状态"
+          ],
+          "rows": [],
+          "sorting": 0
+        },
+        {
+          "heads": [
+            "",
+            "结算单",
+            "出运单",
+            "客户",
+            "收入",
+            "总成本",
+            "退税",
+            "毛利",
+            "毛利率"
+          ],
+          "rows": [],
+          "sorting": 0
+        }
+      ]
+    },
+    "result": "仅断网检查，无联网提交",
+    "done": true
+  },
+  {
+    "route": "/finance/settlement",
+    "id": "D09",
+    "view": [
+      1280,
+      720
+    ],
+    "build": "index-C7Yo8kCm.js",
+    "time": "2026-12-18T08:28:16.409Z",
+    "original": {
+      "route": "/finance/settlement",
+      "size": [
+        1280,
+        720
+      ],
+      "body": "业务模块\n\n结算核算\n财务结算列表\n结算搜索\n出运单号\n查询\n新增结算\n锁定结算 0 单\nUSD 0.00\n毛利 USD 0.00\n结算单\t出运单\t客户\t结算日\t收入\t采购成本\t退税\t杂费\t合作伙伴费\t手工成本\t毛利\t毛利率\t状态\n\n结算单\n\t\n出运单\n\t\n客户\n\t\n结算日\n\t\n收入\n\t\n采购成本\n\t\n退税\n\t\n杂费\n\t\n合作伙伴费\n\t\n手工成本\n\t\n毛利\n\t\n毛利率\n\t\n状态\n\n\n\n暂无数据\n\n完成首次录入后，这里会显示对应记录\n\n利润核算表\n核算搜索\n出运单号\n查询\n核算单票 0 单\nUSD 0.00\n按结算锁定口径展开成本明细\n\t结算单\t出运单\t客户\t收入\t总成本\t退税\t毛利\t毛利率\n\n \n\t\n结算单\n\t\n出运单\n\t\n客户\n\t\n收入\n\t\n总成本\n\t\n退税\n\t\n毛利\n\t\n毛利率\n\n\n\n暂无数据\n\n完成首次录入后，这里会显示对应记录",
+      "buttons": [
+        [
+          "通知",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "新增结算",
+          false
+        ],
+        [
+          "查询",
+          false
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "结算单",
+            "出运单",
+            "客户",
+            "结算日",
+            "收入",
+            "采购成本",
+            "退税",
+            "杂费",
+            "合作伙伴费",
+            "手工成本",
+            "毛利",
+            "毛利率",
+            "状态"
+          ],
+          "rows": [],
+          "sorting": 0
+        },
+        {
+          "heads": [
+            "",
+            "结算单",
+            "出运单",
+            "客户",
+            "收入",
+            "总成本",
+            "退税",
+            "毛利",
+            "毛利率"
+          ],
+          "rows": [],
+          "sorting": 0
+        }
+      ]
+    },
+    "before": {
+      "time": "2026-12-18T08:28:19.892Z",
+      "online": false,
+      "body": "单票结算锁定\n结算单号\n出运单号\n搜索出运单号或客户\n结算日期\n备注\n取消\n锁定结算",
+      "fields": [
+        [
+          "结算单号",
+          "",
+          false,
+          null,
+          "",
+          false,
+          "rgb(223, 227, 232)"
+        ],
+        [
+          "出运单号",
+          "搜索出运单号或客户",
+          false,
+          null,
+          "",
+          false,
+          "rgb(223, 227, 232)"
+        ],
+        [
+          "结算日期",
+          "2026-12-18",
+          true,
+          null,
+          "",
+          false,
+          "rgb(223, 227, 232)"
+        ],
+        [
+          "备注",
+          "UIQA531-LOCAL-1280",
+          false,
+          null,
+          "",
+          true,
+          "rgb(49, 91, 214)"
+        ]
+      ],
+      "feedback": [],
+      "buttons": [
+        [
+          "",
+          false,
+          false
+        ],
+        [
+          "取消",
+          false,
+          false
+        ],
+        [
+          "锁定结算",
+          false,
+          false
+        ]
+      ]
+    },
+    "beforeShot": "screenshots/finance-settlement-recheck-before-1280.png",
+    "pending": {
+      "time": "2026-12-18T08:28:20.313Z",
+      "online": false,
+      "fields": [],
+      "feedback": [],
+      "buttons": []
+    },
+    "pendingShot": "screenshots/finance-settlement-recheck-waiting-1280.png",
+    "held": 1,
+    "after": {
+      "time": "2026-12-18T08:28:20.753Z",
+      "online": false,
+      "fields": [],
+      "feedback": [
+        "网络连接异常，请检查网络后重试"
+      ],
+      "buttons": []
+    },
+    "afterShot": "screenshots/finance-settlement-recheck-after-1280.png",
+    "blur": {
+      "time": "2026-12-18T08:28:21.108Z",
+      "online": false,
+      "fields": [],
+      "feedback": [
+        "网络连接异常，请检查网络后重试"
+      ],
+      "buttons": []
+    },
+    "blurShot": "screenshots/finance-settlement-recheck-blur-1280.png",
+    "closed": {
+      "time": "2026-12-18T08:28:21.244Z",
+      "online": false,
+      "fields": [],
+      "feedback": [
+        "网络连接异常，请检查网络后重试"
+      ],
+      "buttons": []
+    },
+    "reopened": {
+      "time": "2026-12-18T08:28:23.792Z",
+      "online": true,
+      "body": "单票结算锁定\n结算单号\n出运单号\n搜索出运单号或客户\n结算日期\n备注\n取消\n锁定结算",
+      "fields": [
+        [
+          "结算单号",
+          "",
+          false,
+          null,
+          "",
+          false,
+          "rgb(223, 227, 232)"
+        ],
+        [
+          "出运单号",
+          "搜索出运单号或客户",
+          false,
+          null,
+          "",
+          false,
+          "rgb(223, 227, 232)"
+        ],
+        [
+          "结算日期",
+          "2026-12-18",
+          true,
+          null,
+          "",
+          false,
+          "rgb(223, 227, 232)"
+        ],
+        [
+          "备注",
+          "",
+          false,
+          null,
+          "",
+          false,
+          "rgb(191, 202, 191)"
+        ]
+      ],
+      "feedback": [],
+      "buttons": [
+        [
+          "",
+          false,
+          false
+        ],
+        [
+          "取消",
+          false,
+          false
+        ],
+        [
+          "锁定结算",
+          false,
+          false
+        ]
+      ]
+    },
+    "reopenedShot": "screenshots/finance-settlement-recheck-reopened-1280.png",
+    "recheck": {
+      "route": "/finance/settlement",
+      "size": [
+        1280,
+        720
+      ],
+      "body": "业务模块\n\n结算核算\n财务结算列表\n结算搜索\n出运单号\n查询\n新增结算\n锁定结算 0 单\nUSD 0.00\n毛利 USD 0.00\n结算单\t出运单\t客户\t结算日\t收入\t采购成本\t退税\t杂费\t合作伙伴费\t手工成本\t毛利\t毛利率\t状态\n\n结算单\n\t\n出运单\n\t\n客户\n\t\n结算日\n\t\n收入\n\t\n采购成本\n\t\n退税\n\t\n杂费\n\t\n合作伙伴费\n\t\n手工成本\n\t\n毛利\n\t\n毛利率\n\t\n状态\n\n\n\n暂无数据\n\n完成首次录入后，这里会显示对应记录\n\n利润核算表\n核算搜索\n出运单号\n查询\n核算单票 0 单\nUSD 0.00\n按结算锁定口径展开成本明细\n\t结算单\t出运单\t客户\t收入\t总成本\t退税\t毛利\t毛利率\n\n \n\t\n结算单\n\t\n出运单\n\t\n客户\n\t\n收入\n\t\n总成本\n\t\n退税\n\t\n毛利\n\t\n毛利率\n\n\n\n暂无数据\n\n完成首次录入后，这里会显示对应记录",
+      "buttons": [
+        [
+          "通知",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "新增结算",
+          false
+        ],
+        [
+          "查询",
+          false
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "结算单",
+            "出运单",
+            "客户",
+            "结算日",
+            "收入",
+            "采购成本",
+            "退税",
+            "杂费",
+            "合作伙伴费",
+            "手工成本",
+            "毛利",
+            "毛利率",
+            "状态"
+          ],
+          "rows": [],
+          "sorting": 0
+        },
+        {
+          "heads": [
+            "",
+            "结算单",
+            "出运单",
+            "客户",
+            "收入",
+            "总成本",
+            "退税",
+            "毛利",
+            "毛利率"
+          ],
+          "rows": [],
+          "sorting": 0
+        }
+      ]
+    },
+    "result": "仅断网检查，无联网提交",
+    "done": true
+  },
+  {
+    "route": "/finance/settlement",
+    "id": "D09",
+    "view": [
+      390,
+      844
+    ],
+    "build": "index-C7Yo8kCm.js",
+    "time": "2026-12-18T08:28:24.757Z",
+    "original": {
+      "route": "/finance/settlement",
+      "size": [
+        390,
+        844
+      ],
+      "body": "业务模块\n\n结算核算\n财务结算列表\n结算搜索\n出运单号\n查询\n新增结算\n锁定结算 0 单\nUSD 0.00\n毛利 USD 0.00\n结算单\t出运单\t客户\t结算日\t收入\t采购成本\t退税\t杂费\t合作伙伴费\t手工成本\t毛利\t毛利率\t状态\n\n结算单\n\t\n出运单\n\t\n客户\n\t\n结算日\n\t\n收入\n\t\n采购成本\n\t\n退税\n\t\n杂费\n\t\n合作伙伴费\n\t\n手工成本\n\t\n毛利\n\t\n毛利率\n\t\n状态\n\n\n\n暂无数据\n\n完成首次录入后，这里会显示对应记录\n\n利润核算表\n核算搜索\n出运单号\n查询\n核算单票 0 单\nUSD 0.00\n按结算锁定口径展开成本明细\n\t结算单\t出运单\t客户\t收入\t总成本\t退税\t毛利\t毛利率\n\n \n\t\n结算单\n\t\n出运单\n\t\n客户\n\t\n收入\n\t\n总成本\n\t\n退税\n\t\n毛利\n\t\n毛利率\n\n\n\n暂无数据\n\n完成首次录入后，这里会显示对应记录",
+      "buttons": [
+        [
+          "通知",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "新增结算",
+          false
+        ],
+        [
+          "查询",
+          false
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "结算单",
+            "出运单",
+            "客户",
+            "结算日",
+            "收入",
+            "采购成本",
+            "退税",
+            "杂费",
+            "合作伙伴费",
+            "手工成本",
+            "毛利",
+            "毛利率",
+            "状态"
+          ],
+          "rows": [],
+          "sorting": 0
+        },
+        {
+          "heads": [
+            "",
+            "结算单",
+            "出运单",
+            "客户",
+            "收入",
+            "总成本",
+            "退税",
+            "毛利",
+            "毛利率"
+          ],
+          "rows": [],
+          "sorting": 0
+        }
+      ]
+    },
+    "before": {
+      "time": "2026-12-18T08:28:27.996Z",
+      "online": false,
+      "body": "单票结算锁定\n结算单号\n出运单号\n搜索出运单号或客户\n结算日期\n备注\n取消\n锁定结算",
+      "fields": [
+        [
+          "结算单号",
+          "",
+          false,
+          null,
+          "",
+          false,
+          "rgb(223, 227, 232)"
+        ],
+        [
+          "出运单号",
+          "搜索出运单号或客户",
+          false,
+          null,
+          "",
+          false,
+          "rgb(223, 227, 232)"
+        ],
+        [
+          "结算日期",
+          "2026-12-18",
+          true,
+          null,
+          "",
+          false,
+          "rgb(223, 227, 232)"
+        ],
+        [
+          "备注",
+          "UIQA531-LOCAL-390",
+          false,
+          null,
+          "",
+          true,
+          "rgb(49, 91, 214)"
+        ]
+      ],
+      "feedback": [],
+      "buttons": [
+        [
+          "",
+          false,
+          false
+        ],
+        [
+          "取消",
+          false,
+          false
+        ],
+        [
+          "锁定结算",
+          false,
+          false
+        ]
+      ]
+    },
+    "beforeShot": "screenshots/finance-settlement-recheck-before-390.png",
+    "pending": {
+      "time": "2026-12-18T08:28:28.410Z",
+      "online": false,
+      "fields": [],
+      "feedback": [],
+      "buttons": []
+    },
+    "pendingShot": "screenshots/finance-settlement-recheck-waiting-390.png",
+    "held": 1,
+    "after": {
+      "time": "2026-12-18T08:28:28.910Z",
+      "online": false,
+      "fields": [],
+      "feedback": [
+        "网络连接异常，请检查网络后重试"
+      ],
+      "buttons": []
+    },
+    "afterShot": "screenshots/finance-settlement-recheck-after-390.png",
+    "blur": {
+      "time": "2026-12-18T08:28:29.250Z",
+      "online": false,
+      "fields": [],
+      "feedback": [
+        "网络连接异常，请检查网络后重试"
+      ],
+      "buttons": []
+    },
+    "blurShot": "screenshots/finance-settlement-recheck-blur-390.png",
+    "closed": {
+      "time": "2026-12-18T08:28:29.363Z",
+      "online": false,
+      "fields": [],
+      "feedback": [
+        "网络连接异常，请检查网络后重试"
+      ],
+      "buttons": []
+    },
+    "reopened": {
+      "time": "2026-12-18T08:28:31.897Z",
+      "online": true,
+      "body": "单票结算锁定\n结算单号\n出运单号\n搜索出运单号或客户\n结算日期\n备注\n取消\n锁定结算",
+      "fields": [
+        [
+          "结算单号",
+          "",
+          false,
+          null,
+          "",
+          false,
+          "rgb(223, 227, 232)"
+        ],
+        [
+          "出运单号",
+          "搜索出运单号或客户",
+          false,
+          null,
+          "",
+          false,
+          "rgb(223, 227, 232)"
+        ],
+        [
+          "结算日期",
+          "2026-12-18",
+          true,
+          null,
+          "",
+          false,
+          "color(srgb 0.567451 0.650196 0.878039)"
+        ],
+        [
+          "备注",
+          "",
+          false,
+          null,
+          "",
+          false,
+          "rgb(191, 202, 191)"
+        ]
+      ],
+      "feedback": [],
+      "buttons": [
+        [
+          "",
+          false,
+          false
+        ],
+        [
+          "取消",
+          false,
+          false
+        ],
+        [
+          "锁定结算",
+          false,
+          false
+        ]
+      ]
+    },
+    "reopenedShot": "screenshots/finance-settlement-recheck-reopened-390.png",
+    "recheck": {
+      "route": "/finance/settlement",
+      "size": [
+        390,
+        844
+      ],
+      "body": "业务模块\n\n结算核算\n财务结算列表\n结算搜索\n出运单号\n查询\n新增结算\n锁定结算 0 单\nUSD 0.00\n毛利 USD 0.00\n结算单\t出运单\t客户\t结算日\t收入\t采购成本\t退税\t杂费\t合作伙伴费\t手工成本\t毛利\t毛利率\t状态\n\n结算单\n\t\n出运单\n\t\n客户\n\t\n结算日\n\t\n收入\n\t\n采购成本\n\t\n退税\n\t\n杂费\n\t\n合作伙伴费\n\t\n手工成本\n\t\n毛利\n\t\n毛利率\n\t\n状态\n\n\n\n暂无数据\n\n完成首次录入后，这里会显示对应记录\n\n利润核算表\n核算搜索\n出运单号\n查询\n核算单票 0 单\nUSD 0.00\n按结算锁定口径展开成本明细\n\t结算单\t出运单\t客户\t收入\t总成本\t退税\t毛利\t毛利率\n\n \n\t\n结算单\n\t\n出运单\n\t\n客户\n\t\n收入\n\t\n总成本\n\t\n退税\n\t\n毛利\n\t\n毛利率\n\n\n\n暂无数据\n\n完成首次录入后，这里会显示对应记录",
+      "buttons": [
+        [
+          "通知",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "新增结算",
+          false
+        ],
+        [
+          "查询",
+          false
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "结算单",
+            "出运单",
+            "客户",
+            "结算日",
+            "收入",
+            "采购成本",
+            "退税",
+            "杂费",
+            "合作伙伴费",
+            "手工成本",
+            "毛利",
+            "毛利率",
+            "状态"
+          ],
+          "rows": [],
+          "sorting": 0
+        },
+        {
+          "heads": [
+            "",
+            "结算单",
+            "出运单",
+            "客户",
+            "收入",
+            "总成本",
+            "退税",
+            "毛利",
+            "毛利率"
+          ],
+          "rows": [],
+          "sorting": 0
+        }
+      ]
+    },
+    "result": "仅断网检查，无联网提交",
+    "done": true
+  }
+]

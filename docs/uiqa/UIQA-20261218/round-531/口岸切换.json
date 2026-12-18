@@ -1,0 +1,866 @@
+[
+  {
+    "route": "/finance/port-data",
+    "id": "D07",
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-C7Yo8kCm.js",
+    "time": "2026-12-18T08:54:23.856Z",
+    "init": {
+      "inputs": [
+        "UIQA531-TEMP-1440",
+        "临时建档",
+        "",
+        "UIQA531-DRAFT",
+        "UIQA531-R",
+        "",
+        "仅切换记录",
+        "1.20",
+        "USD"
+      ],
+      "scroll": 2367,
+      "count": 42,
+      "buttons": 0
+    },
+    "filled": "screenshots/switch-filled-1440.png",
+    "observations": [
+      {
+        "id": "UIQA530-CD-01",
+        "info": {
+          "route": "/finance/port-data?port_records_q=UIQA530-CD-01",
+          "size": [
+            1440,
+            900
+          ],
+          "body": "业务模块\n\n口岸数据\n进出口报关数据查询\n报关单号\n报关回单号\n进出口\n全部\n查询\n自动匹配回单\n报关单号\t回单号\t进出口\t商品\t匹配\t核销单\t报关日期\t金额\n\n报关单号\n\t\n回单号\n\t\n进出口\n\t\n商品\n\t\n匹配\n\t\n核销单\n\t\n报关日期\n\t\n金额\n\nUIQA530-CD-01\tUIQA530-CR-01\t出口\tUIQA530 验收围巾 01\t未匹配\t-\t-\tCNY 102.50\n共 1 条\n1\n50 条/页\n报关数据 1 条\n导入批次记录\n批次号\t来源\t导入日期\t记录数\t状态\n\n批次号\n\t\n来源\n\t\n导入日期\n\t\n记录数\n\t\n状态\n\nUIQA530-PORT-01\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-02\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-03\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-04\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-05\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-06\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-07\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-08\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-09\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-10\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-11\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-12\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-13\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-14\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-15\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-16\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-17\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-18\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-19\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-20\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-21\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\n共 21 条\n1\n50 条/页\n导入口岸数据\n批次号\n数据来源\n导入日期\n报关数据明细\n报关单号\n报关回单号\n进出口类型\n出口\n商品名称\n报关金额\n币种\n导入数据",
+          "buttons": [
+            [
+              "通知",
+              false
+            ],
+            [
+              "系统设置",
+              false
+            ],
+            [
+              "查询",
+              false
+            ],
+            [
+              "自动匹配回单",
+              false
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              "导入数据",
+              false
+            ]
+          ],
+          "tables": [
+            {
+              "heads": [
+                "报关单号",
+                "回单号",
+                "进出口",
+                "商品",
+                "匹配",
+                "核销单",
+                "报关日期",
+                "金额"
+              ],
+              "rows": [
+                "UIQA530-CD-01 UIQA530-CR-01 出口 UIQA530 验收围巾 01 未匹配 - - CNY 102.50"
+              ],
+              "pager": "共 1 条\n1\n50 条/页",
+              "sorting": 0
+            },
+            {
+              "heads": [
+                "批次号",
+                "来源",
+                "导入日期",
+                "记录数",
+                "状态"
+              ],
+              "rows": [
+                "UIQA530-PORT-01 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-02 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-03 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-04 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-05 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-06 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-07 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-08 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-09 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-10 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-11 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-12 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-13 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-14 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-15 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-16 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-17 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-18 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-19 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-20 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-21 UIQA531 模拟口岸 2026-12-18 1 已导入"
+              ],
+              "pager": "共 21 条\n1\n50 条/页",
+              "sorting": 0
+            }
+          ]
+        },
+        "state": {
+          "inputs": [
+            "UIQA531-TEMP-1440",
+            "临时建档",
+            "",
+            "UIQA531-DRAFT",
+            "UIQA531-R",
+            "",
+            "仅切换记录",
+            "1.20",
+            "USD"
+          ],
+          "scroll": 0,
+          "count": 22,
+          "buttons": 0
+        },
+        "result": "screenshots/switch-UIQA530-CD-01-1440.png",
+        "section": "screenshots/switch-form-UIQA530-CD-01-1440.png"
+      },
+      {
+        "id": "UIQA530-CD-21",
+        "info": {
+          "route": "/finance/port-data?port_records_q=UIQA530-CD-21",
+          "size": [
+            1440,
+            900
+          ],
+          "body": "业务模块\n\n口岸数据\n进出口报关数据查询\n报关单号\n报关回单号\n进出口\n全部\n查询\n自动匹配回单\n报关单号\t回单号\t进出口\t商品\t匹配\t核销单\t报关日期\t金额\n\n报关单号\n\t\n回单号\n\t\n进出口\n\t\n商品\n\t\n匹配\n\t\n核销单\n\t\n报关日期\n\t\n金额\n\nUIQA530-CD-21\tUIQA530-CR-21\t出口\tUIQA530 验收围巾 21\t未匹配\t-\t-\tCNY 313.50\n共 1 条\n1\n50 条/页\n报关数据 1 条\n导入批次记录\n批次号\t来源\t导入日期\t记录数\t状态\n\n批次号\n\t\n来源\n\t\n导入日期\n\t\n记录数\n\t\n状态\n\nUIQA530-PORT-01\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-02\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-03\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-04\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-05\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-06\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-07\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-08\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-09\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-10\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-11\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-12\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-13\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-14\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-15\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-16\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-17\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-18\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-19\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-20\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-21\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\n共 21 条\n1\n50 条/页\n导入口岸数据\n批次号\n数据来源\n导入日期\n报关数据明细\n报关单号\n报关回单号\n进出口类型\n出口\n商品名称\n报关金额\n币种\n导入数据",
+          "buttons": [
+            [
+              "通知",
+              false
+            ],
+            [
+              "系统设置",
+              false
+            ],
+            [
+              "查询",
+              false
+            ],
+            [
+              "自动匹配回单",
+              false
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              "导入数据",
+              false
+            ]
+          ],
+          "tables": [
+            {
+              "heads": [
+                "报关单号",
+                "回单号",
+                "进出口",
+                "商品",
+                "匹配",
+                "核销单",
+                "报关日期",
+                "金额"
+              ],
+              "rows": [
+                "UIQA530-CD-21 UIQA530-CR-21 出口 UIQA530 验收围巾 21 未匹配 - - CNY 313.50"
+              ],
+              "pager": "共 1 条\n1\n50 条/页",
+              "sorting": 0
+            },
+            {
+              "heads": [
+                "批次号",
+                "来源",
+                "导入日期",
+                "记录数",
+                "状态"
+              ],
+              "rows": [
+                "UIQA530-PORT-01 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-02 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-03 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-04 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-05 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-06 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-07 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-08 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-09 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-10 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-11 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-12 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-13 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-14 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-15 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-16 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-17 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-18 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-19 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-20 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-21 UIQA531 模拟口岸 2026-12-18 1 已导入"
+              ],
+              "pager": "共 21 条\n1\n50 条/页",
+              "sorting": 0
+            }
+          ]
+        },
+        "state": {
+          "inputs": [
+            "UIQA531-TEMP-1440",
+            "临时建档",
+            "",
+            "UIQA531-DRAFT",
+            "UIQA531-R",
+            "",
+            "仅切换记录",
+            "1.20",
+            "USD"
+          ],
+          "scroll": 0,
+          "count": 22,
+          "buttons": 0
+        },
+        "result": "screenshots/switch-UIQA530-CD-21-1440.png",
+        "section": "screenshots/switch-form-UIQA530-CD-21-1440.png"
+      }
+    ],
+    "newForm": {
+      "inputs": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "USD"
+      ],
+      "scroll": 0,
+      "count": 42,
+      "buttons": 0
+    },
+    "newShot": "screenshots/switch-empty-1440.png",
+    "result": "已取证",
+    "done": true
+  },
+  {
+    "route": "/finance/port-data",
+    "id": "D07",
+    "view": [
+      1280,
+      720
+    ],
+    "build": "index-C7Yo8kCm.js",
+    "time": "2026-12-18T08:54:35.386Z",
+    "init": {
+      "inputs": [
+        "UIQA531-TEMP-1280",
+        "临时建档",
+        "",
+        "UIQA531-DRAFT",
+        "UIQA531-R",
+        "",
+        "仅切换记录",
+        "1.20",
+        "USD"
+      ],
+      "scroll": 2567.5,
+      "count": 42,
+      "buttons": 0
+    },
+    "filled": "screenshots/switch-filled-1280.png",
+    "observations": [
+      {
+        "id": "UIQA530-CD-01",
+        "info": {
+          "route": "/finance/port-data?port_records_q=UIQA530-CD-01",
+          "size": [
+            1280,
+            720
+          ],
+          "body": "业务模块\n\n口岸数据\n进出口报关数据查询\n报关单号\n报关回单号\n进出口\n全部\n查询\n自动匹配回单\n报关单号\t回单号\t进出口\t商品\t匹配\t核销单\t报关日期\t金额\n\n报关单号\n\t\n回单号\n\t\n进出口\n\t\n商品\n\t\n匹配\n\t\n核销单\n\t\n报关日期\n\t\n金额\n\nUIQA530-CD-01\tUIQA530-CR-01\t出口\tUIQA530 验收围巾 01\t未匹配\t-\t-\tCNY 102.50\n共 1 条\n1\n50 条/页\n报关数据 1 条\n导入批次记录\n批次号\t来源\t导入日期\t记录数\t状态\n\n批次号\n\t\n来源\n\t\n导入日期\n\t\n记录数\n\t\n状态\n\nUIQA530-PORT-01\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-02\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-03\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-04\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-05\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-06\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-07\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-08\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-09\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-10\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-11\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-12\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-13\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-14\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-15\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-16\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-17\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-18\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-19\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-20\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-21\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\n共 21 条\n1\n50 条/页\n导入口岸数据\n批次号\n数据来源\n导入日期\n报关数据明细\n报关单号\n报关回单号\n进出口类型\n出口\n商品名称\n报关金额\n币种\n导入数据",
+          "buttons": [
+            [
+              "通知",
+              false
+            ],
+            [
+              "系统设置",
+              false
+            ],
+            [
+              "查询",
+              false
+            ],
+            [
+              "自动匹配回单",
+              false
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              "导入数据",
+              false
+            ]
+          ],
+          "tables": [
+            {
+              "heads": [
+                "报关单号",
+                "回单号",
+                "进出口",
+                "商品",
+                "匹配",
+                "核销单",
+                "报关日期",
+                "金额"
+              ],
+              "rows": [
+                "UIQA530-CD-01 UIQA530-CR-01 出口 UIQA530 验收围巾 01 未匹配 - - CNY 102.50"
+              ],
+              "pager": "共 1 条\n1\n50 条/页",
+              "sorting": 0
+            },
+            {
+              "heads": [
+                "批次号",
+                "来源",
+                "导入日期",
+                "记录数",
+                "状态"
+              ],
+              "rows": [
+                "UIQA530-PORT-01 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-02 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-03 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-04 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-05 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-06 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-07 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-08 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-09 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-10 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-11 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-12 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-13 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-14 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-15 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-16 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-17 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-18 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-19 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-20 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-21 UIQA531 模拟口岸 2026-12-18 1 已导入"
+              ],
+              "pager": "共 21 条\n1\n50 条/页",
+              "sorting": 0
+            }
+          ]
+        },
+        "state": {
+          "inputs": [
+            "UIQA531-TEMP-1280",
+            "临时建档",
+            "",
+            "UIQA531-DRAFT",
+            "UIQA531-R",
+            "",
+            "仅切换记录",
+            "1.20",
+            "USD"
+          ],
+          "scroll": 0,
+          "count": 22,
+          "buttons": 0
+        },
+        "result": "screenshots/switch-UIQA530-CD-01-1280.png",
+        "section": "screenshots/switch-form-UIQA530-CD-01-1280.png"
+      },
+      {
+        "id": "UIQA530-CD-21",
+        "info": {
+          "route": "/finance/port-data?port_records_q=UIQA530-CD-21",
+          "size": [
+            1280,
+            720
+          ],
+          "body": "业务模块\n\n口岸数据\n进出口报关数据查询\n报关单号\n报关回单号\n进出口\n全部\n查询\n自动匹配回单\n报关单号\t回单号\t进出口\t商品\t匹配\t核销单\t报关日期\t金额\n\n报关单号\n\t\n回单号\n\t\n进出口\n\t\n商品\n\t\n匹配\n\t\n核销单\n\t\n报关日期\n\t\n金额\n\nUIQA530-CD-21\tUIQA530-CR-21\t出口\tUIQA530 验收围巾 21\t未匹配\t-\t-\tCNY 313.50\n共 1 条\n1\n50 条/页\n报关数据 1 条\n导入批次记录\n批次号\t来源\t导入日期\t记录数\t状态\n\n批次号\n\t\n来源\n\t\n导入日期\n\t\n记录数\n\t\n状态\n\nUIQA530-PORT-01\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-02\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-03\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-04\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-05\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-06\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-07\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-08\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-09\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-10\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-11\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-12\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-13\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-14\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-15\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-16\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-17\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-18\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-19\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-20\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-21\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\n共 21 条\n1\n50 条/页\n导入口岸数据\n批次号\n数据来源\n导入日期\n报关数据明细\n报关单号\n报关回单号\n进出口类型\n出口\n商品名称\n报关金额\n币种\n导入数据",
+          "buttons": [
+            [
+              "通知",
+              false
+            ],
+            [
+              "系统设置",
+              false
+            ],
+            [
+              "查询",
+              false
+            ],
+            [
+              "自动匹配回单",
+              false
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              "导入数据",
+              false
+            ]
+          ],
+          "tables": [
+            {
+              "heads": [
+                "报关单号",
+                "回单号",
+                "进出口",
+                "商品",
+                "匹配",
+                "核销单",
+                "报关日期",
+                "金额"
+              ],
+              "rows": [
+                "UIQA530-CD-21 UIQA530-CR-21 出口 UIQA530 验收围巾 21 未匹配 - - CNY 313.50"
+              ],
+              "pager": "共 1 条\n1\n50 条/页",
+              "sorting": 0
+            },
+            {
+              "heads": [
+                "批次号",
+                "来源",
+                "导入日期",
+                "记录数",
+                "状态"
+              ],
+              "rows": [
+                "UIQA530-PORT-01 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-02 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-03 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-04 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-05 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-06 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-07 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-08 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-09 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-10 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-11 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-12 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-13 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-14 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-15 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-16 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-17 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-18 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-19 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-20 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-21 UIQA531 模拟口岸 2026-12-18 1 已导入"
+              ],
+              "pager": "共 21 条\n1\n50 条/页",
+              "sorting": 0
+            }
+          ]
+        },
+        "state": {
+          "inputs": [
+            "UIQA531-TEMP-1280",
+            "临时建档",
+            "",
+            "UIQA531-DRAFT",
+            "UIQA531-R",
+            "",
+            "仅切换记录",
+            "1.20",
+            "USD"
+          ],
+          "scroll": 0,
+          "count": 22,
+          "buttons": 0
+        },
+        "result": "screenshots/switch-UIQA530-CD-21-1280.png",
+        "section": "screenshots/switch-form-UIQA530-CD-21-1280.png"
+      }
+    ],
+    "newForm": {
+      "inputs": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "USD"
+      ],
+      "scroll": 0,
+      "count": 42,
+      "buttons": 0
+    },
+    "newShot": "screenshots/switch-empty-1280.png",
+    "result": "已取证",
+    "done": true
+  },
+  {
+    "route": "/finance/port-data",
+    "id": "D07",
+    "view": [
+      390,
+      844
+    ],
+    "build": "index-C7Yo8kCm.js",
+    "time": "2026-12-18T08:54:46.393Z",
+    "init": {
+      "inputs": [
+        "UIQA531-TEMP-390",
+        "临时建档",
+        "",
+        "UIQA531-DRAFT",
+        "UIQA531-R",
+        "",
+        "仅切换记录",
+        "1.20",
+        "USD"
+      ],
+      "scroll": 2721,
+      "count": 42,
+      "buttons": 0
+    },
+    "filled": "screenshots/switch-filled-390.png",
+    "observations": [
+      {
+        "id": "UIQA530-CD-01",
+        "info": {
+          "route": "/finance/port-data?port_records_q=UIQA530-CD-01",
+          "size": [
+            390,
+            844
+          ],
+          "body": "业务模块\n\n口岸数据\n进出口报关数据查询\n报关单号\n报关回单号\n进出口\n全部\n查询\n自动匹配回单\n报关单号\t回单号\t进出口\t商品\t匹配\t核销单\t报关日期\t金额\n\n报关单号\n\t\n回单号\n\t\n进出口\n\t\n商品\n\t\n匹配\n\t\n核销单\n\t\n报关日期\n\t\n金额\n\nUIQA530-CD-01\tUIQA530-CR-01\t出口\tUIQA530 验收围巾 01\t未匹配\t-\t-\tCNY 102.50\n共 1 条\n1\n报关数据 1 条\n导入批次记录\n批次号\t来源\t导入日期\t记录数\t状态\n\n批次号\n\t\n来源\n\t\n导入日期\n\t\n记录数\n\t\n状态\n\nUIQA530-PORT-01\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-02\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-03\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-04\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-05\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-06\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-07\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-08\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-09\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-10\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-11\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-12\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-13\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-14\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-15\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-16\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-17\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-18\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-19\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-20\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-21\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\n共 21 条\n1\n导入口岸数据\n批次号\n数据来源\n导入日期\n报关数据明细\n报关单号\n报关回单号\n进出口类型\n出口\n商品名称\n报关金额\n币种\n导入数据",
+          "buttons": [
+            [
+              "通知",
+              false
+            ],
+            [
+              "系统设置",
+              false
+            ],
+            [
+              "查询",
+              false
+            ],
+            [
+              "自动匹配回单",
+              false
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              "导入数据",
+              false
+            ]
+          ],
+          "tables": [
+            {
+              "heads": [
+                "报关单号",
+                "回单号",
+                "进出口",
+                "商品",
+                "匹配",
+                "核销单",
+                "报关日期",
+                "金额"
+              ],
+              "rows": [
+                "UIQA530-CD-01 UIQA530-CR-01 出口 UIQA530 验收围巾 01 未匹配 - - CNY 102.50"
+              ],
+              "pager": "共 1 条\n1",
+              "sorting": 0
+            },
+            {
+              "heads": [
+                "批次号",
+                "来源",
+                "导入日期",
+                "记录数",
+                "状态"
+              ],
+              "rows": [
+                "UIQA530-PORT-01 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-02 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-03 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-04 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-05 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-06 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-07 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-08 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-09 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-10 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-11 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-12 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-13 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-14 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-15 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-16 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-17 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-18 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-19 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-20 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-21 UIQA531 模拟口岸 2026-12-18 1 已导入"
+              ],
+              "pager": "共 21 条\n1",
+              "sorting": 0
+            }
+          ]
+        },
+        "state": {
+          "inputs": [
+            "UIQA531-TEMP-390",
+            "临时建档",
+            "",
+            "UIQA531-DRAFT",
+            "UIQA531-R",
+            "",
+            "仅切换记录",
+            "1.20",
+            "USD"
+          ],
+          "scroll": 0,
+          "count": 22,
+          "buttons": 0
+        },
+        "result": "screenshots/switch-UIQA530-CD-01-390.png",
+        "section": "screenshots/switch-form-UIQA530-CD-01-390.png"
+      },
+      {
+        "id": "UIQA530-CD-21",
+        "info": {
+          "route": "/finance/port-data?port_records_q=UIQA530-CD-21",
+          "size": [
+            390,
+            844
+          ],
+          "body": "业务模块\n\n口岸数据\n进出口报关数据查询\n报关单号\n报关回单号\n进出口\n全部\n查询\n自动匹配回单\n报关单号\t回单号\t进出口\t商品\t匹配\t核销单\t报关日期\t金额\n\n报关单号\n\t\n回单号\n\t\n进出口\n\t\n商品\n\t\n匹配\n\t\n核销单\n\t\n报关日期\n\t\n金额\n\nUIQA530-CD-21\tUIQA530-CR-21\t出口\tUIQA530 验收围巾 21\t未匹配\t-\t-\tCNY 313.50\n共 1 条\n1\n报关数据 1 条\n导入批次记录\n批次号\t来源\t导入日期\t记录数\t状态\n\n批次号\n\t\n来源\n\t\n导入日期\n\t\n记录数\n\t\n状态\n\nUIQA530-PORT-01\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-02\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-03\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-04\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-05\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-06\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-07\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-08\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-09\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-10\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-11\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-12\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-13\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-14\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-15\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-16\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-17\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-18\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-19\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-20\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\nUIQA530-PORT-21\tUIQA531 模拟口岸\t2026-12-18\t1\t已导入\n共 21 条\n1\n导入口岸数据\n批次号\n数据来源\n导入日期\n报关数据明细\n报关单号\n报关回单号\n进出口类型\n出口\n商品名称\n报关金额\n币种\n导入数据",
+          "buttons": [
+            [
+              "通知",
+              false
+            ],
+            [
+              "系统设置",
+              false
+            ],
+            [
+              "查询",
+              false
+            ],
+            [
+              "自动匹配回单",
+              false
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              null,
+              true
+            ],
+            [
+              "导入数据",
+              false
+            ]
+          ],
+          "tables": [
+            {
+              "heads": [
+                "报关单号",
+                "回单号",
+                "进出口",
+                "商品",
+                "匹配",
+                "核销单",
+                "报关日期",
+                "金额"
+              ],
+              "rows": [
+                "UIQA530-CD-21 UIQA530-CR-21 出口 UIQA530 验收围巾 21 未匹配 - - CNY 313.50"
+              ],
+              "pager": "共 1 条\n1",
+              "sorting": 0
+            },
+            {
+              "heads": [
+                "批次号",
+                "来源",
+                "导入日期",
+                "记录数",
+                "状态"
+              ],
+              "rows": [
+                "UIQA530-PORT-01 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-02 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-03 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-04 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-05 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-06 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-07 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-08 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-09 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-10 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-11 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-12 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-13 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-14 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-15 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-16 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-17 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-18 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-19 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-20 UIQA531 模拟口岸 2026-12-18 1 已导入",
+                "UIQA530-PORT-21 UIQA531 模拟口岸 2026-12-18 1 已导入"
+              ],
+              "pager": "共 21 条\n1",
+              "sorting": 0
+            }
+          ]
+        },
+        "state": {
+          "inputs": [
+            "UIQA531-TEMP-390",
+            "临时建档",
+            "",
+            "UIQA531-DRAFT",
+            "UIQA531-R",
+            "",
+            "仅切换记录",
+            "1.20",
+            "USD"
+          ],
+          "scroll": 0,
+          "count": 22,
+          "buttons": 0
+        },
+        "result": "screenshots/switch-UIQA530-CD-21-390.png",
+        "section": "screenshots/switch-form-UIQA530-CD-21-390.png"
+      }
+    ],
+    "newForm": {
+      "inputs": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "USD"
+      ],
+      "scroll": 0,
+      "count": 42,
+      "buttons": 0
+    },
+    "newShot": "screenshots/switch-empty-390.png",
+    "result": "已取证",
+    "done": true
+  }
+]

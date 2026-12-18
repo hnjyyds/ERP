@@ -1,0 +1,4115 @@
+[
+  {
+    "route": "/sales/quotations",
+    "id": "关联图",
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-C7Yo8kCm.js",
+    "time": "2026-12-18T08:14:03.759Z",
+    "code": "QT-XCGPKR",
+    "source": {
+      "route": "/sales/quotations",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n出口报价\n报价单\n1\n待审批\n0\n已审批\n0\n报价金额\nUSD 0.03\n报价单列表\n报价搜索\n审批状态\n全部状态\n客户筛选\n从客户资料筛选\n查询\n新增出口报价\n报价单号\t状态\t客户\t贸易条款\t金额\t合同\t入口\n\n报价单号\n\t\n状态\n\t\n客户\n\t\n贸易条款\n\t\n金额\n\t\n合同\n\t\n入口\n\nQT-XCGPKR\t草稿\tUIQA530 测试客户 01\tFOB Ningbo\tUSD 0.03\t-\t\n查看详情\n共 1 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "通知",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "新增出口报价",
+          false
+        ],
+        [
+          "QT-XCGPKR",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "报价单号",
+            "状态",
+            "客户",
+            "贸易条款",
+            "金额",
+            "合同",
+            "入口"
+          ],
+          "rows": [
+            "QT-XCGPKR 草稿 UIQA530 测试客户 01 FOB Ningbo USD 0.03 - 查看详情"
+          ],
+          "pager": "共 1 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "listShot": "screenshots/sales-quotations-list-1440.png",
+    "detail": {
+      "title": "出口报价",
+      "url": "/sales/quotations/354ce548-0bf7-4319-b8ba-128b41238393?returnTo=%2Fsales%2Fquotations",
+      "txt": "业务模块\n\n出口报价\n报价单\n1\n待审批\n0\n已审批\n0\n报价金额\nUSD 0.03\n报价单明细 QT-XCGPKR\n返回列表\n状态/日期\n草稿 / 2026-12-18\n客户\nUIQA530 测试客户 01\n业务员\n未填\n贸易条款\nFOB Ningbo\n报价金额\nUSD 0.03\n审核人\n未审批\n合同号\n未生成\n有效期\n2026-12-18\n报价描述\n\nUIQA531-QT-01 小额样品报价，仅存草稿\n\n载入编辑\n审批人\n选择审批人\n提交审批\n审批通过\n打印 / 另存 PDF\n报价确认生成出口合同\n确认日期\n合同号\n生成出口合同\n商品编号\t商品名称\t规格\t型号\t数量\t销售单价\t金额\t货运方式\t运费\n\n商品编号\n\t\n商品名称\n\t\n规格\n\t\n型号\n\t\n数量\n\t\n销售单价\n\t\n金额\n\t\n货运方式\n\t\n运费\n\nUIQA530-P-01\tUIQA530 验收围巾 01\t150×70 cm\tM01\t3 pcs\t0.01\t0.03\t海运\t0.00\n历史报价\n0 条\n报价单\t客户\t日期\t状态\t金额\n\n报价单\n\t\n客户\n\t\n日期\n\t\n状态\n\t\n金额\n\n\n暂无历史报价\n采购询价参考\n0 条\n供应商\t参考价\t日期\t来源单号\n暂无采购询价参考\n打样单\n从该报价发起打样\n打样单号\t状态\t最新进度\t样品登记\t日期\n暂无打样单\n寄样关联\n0 条\n寄样单\t客户\t日期\t状态\t快递\n\n寄样单\n\t\n客户\n\t\n日期\n\t\n状态\n\t\n快递\n\n\n暂无寄样关联",
+      "width": 1440,
+      "images": [],
+      "actions": [
+        [
+          "打印 / 另存 PDF",
+          false
+        ]
+      ]
+    },
+    "detailShot": "screenshots/sales-quotations-document-1440.png",
+    "bottomShot": "screenshots/sales-quotations-bottom-1440.png",
+    "end": {
+      "title": "出口报价",
+      "url": "/sales/quotations/354ce548-0bf7-4319-b8ba-128b41238393?returnTo=%2Fsales%2Fquotations",
+      "txt": "业务模块\n\n出口报价\n报价单\n1\n待审批\n0\n已审批\n0\n报价金额\nUSD 0.03\n报价单明细 QT-XCGPKR\n返回列表\n状态/日期\n草稿 / 2026-12-18\n客户\nUIQA530 测试客户 01\n业务员\n未填\n贸易条款\nFOB Ningbo\n报价金额\nUSD 0.03\n审核人\n未审批\n合同号\n未生成\n有效期\n2026-12-18\n报价描述\n\nUIQA531-QT-01 小额样品报价，仅存草稿\n\n载入编辑\n审批人\n选择审批人\n提交审批\n审批通过\n打印 / 另存 PDF\n报价确认生成出口合同\n确认日期\n合同号\n生成出口合同\n商品编号\t商品名称\t规格\t型号\t数量\t销售单价\t金额\t货运方式\t运费\n\n商品编号\n\t\n商品名称\n\t\n规格\n\t\n型号\n\t\n数量\n\t\n销售单价\n\t\n金额\n\t\n货运方式\n\t\n运费\n\nUIQA530-P-01\tUIQA530 验收围巾 01\t150×70 cm\tM01\t3 pcs\t0.01\t0.03\t海运\t0.00\n历史报价\n0 条\n报价单\t客户\t日期\t状态\t金额\n\n报价单\n\t\n客户\n\t\n日期\n\t\n状态\n\t\n金额\n\n\n暂无历史报价\n采购询价参考\n0 条\n供应商\t参考价\t日期\t来源单号\n暂无采购询价参考\n打样单\n从该报价发起打样\n打样单号\t状态\t最新进度\t样品登记\t日期\n暂无打样单\n寄样关联\n0 条\n寄样单\t客户\t日期\t状态\t快递\n\n寄样单\n\t\n客户\n\t\n日期\n\t\n状态\n\t\n快递\n\n\n暂无寄样关联",
+      "width": 1440,
+      "images": [],
+      "actions": [
+        [
+          "打印 / 另存 PDF",
+          false
+        ]
+      ]
+    },
+    "result": "已取证",
+    "done": true
+  },
+  {
+    "route": "/sales/quotations",
+    "id": "关联图",
+    "view": [
+      1280,
+      720
+    ],
+    "build": "index-C7Yo8kCm.js",
+    "time": "2026-12-18T08:14:05.485Z",
+    "code": "QT-XCGPKR",
+    "source": {
+      "route": "/sales/quotations",
+      "size": [
+        1280,
+        720
+      ],
+      "body": "业务模块\n\n出口报价\n报价单\n1\n待审批\n0\n已审批\n0\n报价金额\nUSD 0.03\n报价单列表\n报价搜索\n审批状态\n全部状态\n客户筛选\n从客户资料筛选\n查询\n新增出口报价\n报价单号\t状态\t客户\t贸易条款\t金额\t合同\t入口\n\n报价单号\n\t\n状态\n\t\n客户\n\t\n贸易条款\n\t\n金额\n\t\n合同\n\t\n入口\n\nQT-XCGPKR\t草稿\tUIQA530 测试客户 01\tFOB Ningbo\tUSD 0.03\t-\t\n查看详情\n共 1 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "通知",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "新增出口报价",
+          false
+        ],
+        [
+          "QT-XCGPKR",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "报价单号",
+            "状态",
+            "客户",
+            "贸易条款",
+            "金额",
+            "合同",
+            "入口"
+          ],
+          "rows": [
+            "QT-XCGPKR 草稿 UIQA530 测试客户 01 FOB Ningbo USD 0.03 - 查看详情"
+          ],
+          "pager": "共 1 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "listShot": "screenshots/sales-quotations-list-1280.png",
+    "detail": {
+      "title": "出口报价",
+      "url": "/sales/quotations/354ce548-0bf7-4319-b8ba-128b41238393?returnTo=%2Fsales%2Fquotations",
+      "txt": "业务模块\n\n出口报价\n报价单\n1\n待审批\n0\n已审批\n0\n报价金额\nUSD 0.03\n报价单明细 QT-XCGPKR\n返回列表\n状态/日期\n草稿 / 2026-12-18\n客户\nUIQA530 测试客户 01\n业务员\n未填\n贸易条款\nFOB Ningbo\n报价金额\nUSD 0.03\n审核人\n未审批\n合同号\n未生成\n有效期\n2026-12-18\n报价描述\n\nUIQA531-QT-01 小额样品报价，仅存草稿\n\n载入编辑\n审批人\n选择审批人\n提交审批\n审批通过\n打印 / 另存 PDF\n报价确认生成出口合同\n确认日期\n合同号\n生成出口合同\n商品编号\t商品名称\t规格\t型号\t数量\t销售单价\t金额\t货运方式\t运费\n\n商品编号\n\t\n商品名称\n\t\n规格\n\t\n型号\n\t\n数量\n\t\n销售单价\n\t\n金额\n\t\n货运方式\n\t\n运费\n\nUIQA530-P-01\tUIQA530 验收围巾 01\t150×70 cm\tM01\t3 pcs\t0.01\t0.03\t海运\t0.00\n历史报价\n0 条\n报价单\t客户\t日期\t状态\t金额\n\n报价单\n\t\n客户\n\t\n日期\n\t\n状态\n\t\n金额\n\n\n暂无历史报价\n采购询价参考\n0 条\n供应商\t参考价\t日期\t来源单号\n暂无采购询价参考\n打样单\n从该报价发起打样\n打样单号\t状态\t最新进度\t样品登记\t日期\n暂无打样单\n寄样关联\n0 条\n寄样单\t客户\t日期\t状态\t快递\n\n寄样单\n\t\n客户\n\t\n日期\n\t\n状态\n\t\n快递\n\n\n暂无寄样关联",
+      "width": 1280,
+      "images": [],
+      "actions": [
+        [
+          "打印 / 另存 PDF",
+          false
+        ]
+      ]
+    },
+    "detailShot": "screenshots/sales-quotations-document-1280.png",
+    "bottomShot": "screenshots/sales-quotations-bottom-1280.png",
+    "end": {
+      "title": "出口报价",
+      "url": "/sales/quotations/354ce548-0bf7-4319-b8ba-128b41238393?returnTo=%2Fsales%2Fquotations",
+      "txt": "业务模块\n\n出口报价\n报价单\n1\n待审批\n0\n已审批\n0\n报价金额\nUSD 0.03\n报价单明细 QT-XCGPKR\n返回列表\n状态/日期\n草稿 / 2026-12-18\n客户\nUIQA530 测试客户 01\n业务员\n未填\n贸易条款\nFOB Ningbo\n报价金额\nUSD 0.03\n审核人\n未审批\n合同号\n未生成\n有效期\n2026-12-18\n报价描述\n\nUIQA531-QT-01 小额样品报价，仅存草稿\n\n载入编辑\n审批人\n选择审批人\n提交审批\n审批通过\n打印 / 另存 PDF\n报价确认生成出口合同\n确认日期\n合同号\n生成出口合同\n商品编号\t商品名称\t规格\t型号\t数量\t销售单价\t金额\t货运方式\t运费\n\n商品编号\n\t\n商品名称\n\t\n规格\n\t\n型号\n\t\n数量\n\t\n销售单价\n\t\n金额\n\t\n货运方式\n\t\n运费\n\nUIQA530-P-01\tUIQA530 验收围巾 01\t150×70 cm\tM01\t3 pcs\t0.01\t0.03\t海运\t0.00\n历史报价\n0 条\n报价单\t客户\t日期\t状态\t金额\n\n报价单\n\t\n客户\n\t\n日期\n\t\n状态\n\t\n金额\n\n\n暂无历史报价\n采购询价参考\n0 条\n供应商\t参考价\t日期\t来源单号\n暂无采购询价参考\n打样单\n从该报价发起打样\n打样单号\t状态\t最新进度\t样品登记\t日期\n暂无打样单\n寄样关联\n0 条\n寄样单\t客户\t日期\t状态\t快递\n\n寄样单\n\t\n客户\n\t\n日期\n\t\n状态\n\t\n快递\n\n\n暂无寄样关联",
+      "width": 1280,
+      "images": [],
+      "actions": [
+        [
+          "打印 / 另存 PDF",
+          false
+        ]
+      ]
+    },
+    "result": "已取证",
+    "done": true
+  },
+  {
+    "route": "/sales/quotations",
+    "id": "关联图",
+    "view": [
+      390,
+      844
+    ],
+    "build": "index-C7Yo8kCm.js",
+    "time": "2026-12-18T08:14:07.499Z",
+    "code": "QT-XCGPKR",
+    "source": {
+      "route": "/sales/quotations",
+      "size": [
+        390,
+        844
+      ],
+      "body": "业务模块\n\n出口报价\n报价单\n1\n待审批\n0\n已审批\n0\n报价金额\nUSD 0.03\n报价单列表\n报价搜索\n审批状态\n全部状态\n客户筛选\n从客户资料筛选\n查询\n新增出口报价\n报价单号\t状态\t客户\t贸易条款\t金额\t合同\t入口\n\n报价单号\n\t\n状态\n\t\n客户\n\t\n贸易条款\n\t\n金额\n\t\n合同\n\t\n入口\n\nQT-XCGPKR\t草稿\tUIQA530 测试客户 01\tFOB Ningbo\tUSD 0.03\t-\t\n查看详情\n共 1 条\n1",
+      "buttons": [
+        [
+          "通知",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "新增出口报价",
+          false
+        ],
+        [
+          "QT-XCGPKR",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "报价单号",
+            "状态",
+            "客户",
+            "贸易条款",
+            "金额",
+            "合同",
+            "入口"
+          ],
+          "rows": [
+            "QT-XCGPKR 草稿 UIQA530 测试客户 01 FOB Ningbo USD 0.03 - 查看详情"
+          ],
+          "pager": "共 1 条\n1",
+          "sorting": 0
+        }
+      ]
+    },
+    "listShot": "screenshots/sales-quotations-list-390.png",
+    "detail": {
+      "title": "出口报价",
+      "url": "/sales/quotations/354ce548-0bf7-4319-b8ba-128b41238393?returnTo=%2Fsales%2Fquotations",
+      "txt": "业务模块\n\n出口报价\n报价单\n1\n待审批\n0\n已审批\n0\n报价金额\nUSD 0.03\n报价单明细 QT-XCGPKR\n返回列表\n状态/日期\n草稿 / 2026-12-18\n客户\nUIQA530 测试客户 01\n业务员\n未填\n贸易条款\nFOB Ningbo\n报价金额\nUSD 0.03\n审核人\n未审批\n合同号\n未生成\n有效期\n2026-12-18\n报价描述\n\nUIQA531-QT-01 小额样品报价，仅存草稿\n\n载入编辑\n审批人\n选择审批人\n提交审批\n审批通过\n打印 / 另存 PDF\n报价确认生成出口合同\n确认日期\n合同号\n生成出口合同\n商品编号\t商品名称\t规格\t型号\t数量\t销售单价\t金额\t货运方式\t运费\n\n商品编号\n\t\n商品名称\n\t\n规格\n\t\n型号\n\t\n数量\n\t\n销售单价\n\t\n金额\n\t\n货运方式\n\t\n运费\n\nUIQA530-P-01\tUIQA530 验收围巾 01\t150×70 cm\tM01\t3 pcs\t0.01\t0.03\t海运\t0.00\n历史报价\n0 条\n报价单\t客户\t日期\t状态\t金额\n\n报价单\n\t\n客户\n\t\n日期\n\t\n状态\n\t\n金额\n\n\n暂无历史报价\n采购询价参考\n0 条\n供应商\t参考价\t日期\t来源单号\n暂无采购询价参考\n打样单\n从该报价发起打样\n打样单号\t状态\t最新进度\t样品登记\t日期\n暂无打样单\n寄样关联\n0 条\n寄样单\t客户\t日期\t状态\t快递\n\n寄样单\n\t\n客户\n\t\n日期\n\t\n状态\n\t\n快递\n\n\n暂无寄样关联",
+      "width": 390,
+      "images": [],
+      "actions": [
+        [
+          "打印 / 另存 PDF",
+          false
+        ]
+      ]
+    },
+    "detailShot": "screenshots/sales-quotations-document-390.png",
+    "bottomShot": "screenshots/sales-quotations-bottom-390.png",
+    "end": {
+      "title": "出口报价",
+      "url": "/sales/quotations/354ce548-0bf7-4319-b8ba-128b41238393?returnTo=%2Fsales%2Fquotations",
+      "txt": "业务模块\n\n出口报价\n报价单\n1\n待审批\n0\n已审批\n0\n报价金额\nUSD 0.03\n报价单明细 QT-XCGPKR\n返回列表\n状态/日期\n草稿 / 2026-12-18\n客户\nUIQA530 测试客户 01\n业务员\n未填\n贸易条款\nFOB Ningbo\n报价金额\nUSD 0.03\n审核人\n未审批\n合同号\n未生成\n有效期\n2026-12-18\n报价描述\n\nUIQA531-QT-01 小额样品报价，仅存草稿\n\n载入编辑\n审批人\n选择审批人\n提交审批\n审批通过\n打印 / 另存 PDF\n报价确认生成出口合同\n确认日期\n合同号\n生成出口合同\n商品编号\t商品名称\t规格\t型号\t数量\t销售单价\t金额\t货运方式\t运费\n\n商品编号\n\t\n商品名称\n\t\n规格\n\t\n型号\n\t\n数量\n\t\n销售单价\n\t\n金额\n\t\n货运方式\n\t\n运费\n\nUIQA530-P-01\tUIQA530 验收围巾 01\t150×70 cm\tM01\t3 pcs\t0.01\t0.03\t海运\t0.00\n历史报价\n0 条\n报价单\t客户\t日期\t状态\t金额\n\n报价单\n\t\n客户\n\t\n日期\n\t\n状态\n\t\n金额\n\n\n暂无历史报价\n采购询价参考\n0 条\n供应商\t参考价\t日期\t来源单号\n暂无采购询价参考\n打样单\n从该报价发起打样\n打样单号\t状态\t最新进度\t样品登记\t日期\n暂无打样单\n寄样关联\n0 条\n寄样单\t客户\t日期\t状态\t快递\n\n寄样单\n\t\n客户\n\t\n日期\n\t\n状态\n\t\n快递\n\n\n暂无寄样关联",
+      "width": 390,
+      "images": [],
+      "actions": [
+        [
+          "打印 / 另存 PDF",
+          false
+        ]
+      ]
+    },
+    "result": "已取证",
+    "done": true
+  },
+  {
+    "route": "/sample/requests",
+    "id": "关联图",
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-C7Yo8kCm.js",
+    "time": "2026-12-18T08:14:09.541Z",
+    "code": "SR-77JA3W",
+    "source": {
+      "route": "/sample/requests",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n打样管理\n打样单\n1\n进行中\n0\n进度记录（选中单据）\n0\n费用记录（选中单据）\n0\n打样单列表\n打样搜索\n打样状态筛选\n全部状态\n客户\n输入客户编号或名称\n打样起始日期\n打样截止日期\n查询\n新增打样单\n打样单号\t报价号\t客户\t产品\t去向\t状态\t要求完成\t入口\n\n打样单号\n\t\n报价号\n\t\n客户\n\t\n产品\n\t\n去向\n\t\n状态\n\t\n要求完成\n\t\n入口\n\nSR-77JA3W\t-\tUIQA530 测试客户 01\tUIQA530 验收围巾 01\t内部打样\t草稿\t2026-12-18\t\n查看详情\n共 1 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "通知",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "新增打样单",
+          false
+        ],
+        [
+          "SR-77JA3W",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "打样单号",
+            "报价号",
+            "客户",
+            "产品",
+            "去向",
+            "状态",
+            "要求完成",
+            "入口"
+          ],
+          "rows": [
+            "SR-77JA3W - UIQA530 测试客户 01 UIQA530 验收围巾 01 内部打样 草稿 2026-12-18 查看详情"
+          ],
+          "pager": "共 1 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "listShot": "screenshots/sample-requests-list-1440.png",
+    "detail": {
+      "title": "打样管理",
+      "url": "/sample/requests/bcf2a96b-da92-409e-9a18-9b7ec04fb32f?returnTo=%2Fsample%2Frequests",
+      "txt": "业务模块\n\n打样管理\n打样单\n1\n进行中\n0\n进度记录（选中单据）\n0\n费用记录（选中单据）\n0\n打样单明细\n返回列表\n打样单号\nSR-77JA3W\n客户/产品\nUIQA530 测试客户 01 / UIQA530 验收围巾 01\n去向/状态\n内部打样 / 草稿\n供应商\n未设置\n打样日期\n2026-12-18\n要求完成\n2026-12-18\n客户要求\nUIQA531-SR-01 无需实际生产，仅存草稿\n打印内部打样单\n载入为样品\n内部打样单明细\n产品编号\t产品名称\t规格\t数量\t单位\t要求\nUIQA530-P-01\tUIQA530 验收围巾 01\t150×70 cm\t1\tpcs\t-\n打样进度\n进度阶段\n外发工厂\n进度状态\n进行中\n进度日期\n进度经办人\n进度说明\n更新打样进度\n阶段\t状态\t日期\t经办人\t说明\n暂无进度记录\n打样费用\n打样费用类型\n打样费\n打样费用金额\n打样费用币种\n收款方类型\n供应商\n收款方名称\n打样费用备注\n登记打样费用\n费用类型\t金额\t收款方\t付款状态\t付款申请\t操作\n暂无打样费用\n打样完成转样品登记\n样品编号\n样品分类\n确认样\n收样数量\n收样日期\n提交日期\n单位\n客户货号\n供应商货号\n采购合同\n输入关键词搜索\n采购合同号\n样品说明\n转为样品登记",
+      "width": 1440,
+      "images": [],
+      "actions": [
+        [
+          "打印内部打样单",
+          false
+        ]
+      ]
+    },
+    "detailShot": "screenshots/sample-requests-document-1440.png",
+    "bottomShot": "screenshots/sample-requests-bottom-1440.png",
+    "end": {
+      "title": "打样管理",
+      "url": "/sample/requests/bcf2a96b-da92-409e-9a18-9b7ec04fb32f?returnTo=%2Fsample%2Frequests",
+      "txt": "业务模块\n\n打样管理\n打样单\n1\n进行中\n0\n进度记录（选中单据）\n0\n费用记录（选中单据）\n0\n打样单明细\n返回列表\n打样单号\nSR-77JA3W\n客户/产品\nUIQA530 测试客户 01 / UIQA530 验收围巾 01\n去向/状态\n内部打样 / 草稿\n供应商\n未设置\n打样日期\n2026-12-18\n要求完成\n2026-12-18\n客户要求\nUIQA531-SR-01 无需实际生产，仅存草稿\n打印内部打样单\n载入为样品\n内部打样单明细\n产品编号\t产品名称\t规格\t数量\t单位\t要求\nUIQA530-P-01\tUIQA530 验收围巾 01\t150×70 cm\t1\tpcs\t-\n打样进度\n进度阶段\n外发工厂\n进度状态\n进行中\n进度日期\n进度经办人\n进度说明\n更新打样进度\n阶段\t状态\t日期\t经办人\t说明\n暂无进度记录\n打样费用\n打样费用类型\n打样费\n打样费用金额\n打样费用币种\n收款方类型\n供应商\n收款方名称\n打样费用备注\n登记打样费用\n费用类型\t金额\t收款方\t付款状态\t付款申请\t操作\n暂无打样费用\n打样完成转样品登记\n样品编号\n样品分类\n确认样\n收样数量\n收样日期\n提交日期\n单位\n客户货号\n供应商货号\n采购合同\n输入关键词搜索\n采购合同号\n样品说明\n转为样品登记",
+      "width": 1440,
+      "images": [],
+      "actions": [
+        [
+          "打印内部打样单",
+          false
+        ]
+      ]
+    },
+    "result": "已取证",
+    "done": true
+  },
+  {
+    "route": "/sample/requests",
+    "id": "关联图",
+    "view": [
+      1280,
+      720
+    ],
+    "build": "index-C7Yo8kCm.js",
+    "time": "2026-12-18T08:14:11.069Z",
+    "code": "SR-77JA3W",
+    "source": {
+      "route": "/sample/requests",
+      "size": [
+        1280,
+        720
+      ],
+      "body": "业务模块\n\n打样管理\n打样单\n1\n进行中\n0\n进度记录（选中单据）\n0\n费用记录（选中单据）\n0\n打样单列表\n打样搜索\n打样状态筛选\n全部状态\n客户\n输入客户编号或名称\n打样起始日期\n打样截止日期\n查询\n新增打样单\n打样单号\t报价号\t客户\t产品\t去向\t状态\t要求完成\t入口\n\n打样单号\n\t\n报价号\n\t\n客户\n\t\n产品\n\t\n去向\n\t\n状态\n\t\n要求完成\n\t\n入口\n\nSR-77JA3W\t-\tUIQA530 测试客户 01\tUIQA530 验收围巾 01\t内部打样\t草稿\t2026-12-18\t\n查看详情\n共 1 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "通知",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "新增打样单",
+          false
+        ],
+        [
+          "SR-77JA3W",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "打样单号",
+            "报价号",
+            "客户",
+            "产品",
+            "去向",
+            "状态",
+            "要求完成",
+            "入口"
+          ],
+          "rows": [
+            "SR-77JA3W - UIQA530 测试客户 01 UIQA530 验收围巾 01 内部打样 草稿 2026-12-18 查看详情"
+          ],
+          "pager": "共 1 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "listShot": "screenshots/sample-requests-list-1280.png",
+    "detail": {
+      "title": "打样管理",
+      "url": "/sample/requests/bcf2a96b-da92-409e-9a18-9b7ec04fb32f?returnTo=%2Fsample%2Frequests",
+      "txt": "业务模块\n\n打样管理\n打样单\n1\n进行中\n0\n进度记录（选中单据）\n0\n费用记录（选中单据）\n0\n打样单明细\n返回列表\n打样单号\nSR-77JA3W\n客户/产品\nUIQA530 测试客户 01 / UIQA530 验收围巾 01\n去向/状态\n内部打样 / 草稿\n供应商\n未设置\n打样日期\n2026-12-18\n要求完成\n2026-12-18\n客户要求\nUIQA531-SR-01 无需实际生产，仅存草稿\n打印内部打样单\n载入为样品\n内部打样单明细\n产品编号\t产品名称\t规格\t数量\t单位\t要求\nUIQA530-P-01\tUIQA530 验收围巾 01\t150×70 cm\t1\tpcs\t-\n打样进度\n进度阶段\n外发工厂\n进度状态\n进行中\n进度日期\n进度经办人\n进度说明\n更新打样进度\n阶段\t状态\t日期\t经办人\t说明\n暂无进度记录\n打样费用\n打样费用类型\n打样费\n打样费用金额\n打样费用币种\n收款方类型\n供应商\n收款方名称\n打样费用备注\n登记打样费用\n费用类型\t金额\t收款方\t付款状态\t付款申请\t操作\n暂无打样费用\n打样完成转样品登记\n样品编号\n样品分类\n确认样\n收样数量\n收样日期\n提交日期\n单位\n客户货号\n供应商货号\n采购合同\n输入关键词搜索\n采购合同号\n样品说明\n转为样品登记",
+      "width": 1280,
+      "images": [],
+      "actions": [
+        [
+          "打印内部打样单",
+          false
+        ]
+      ]
+    },
+    "detailShot": "screenshots/sample-requests-document-1280.png",
+    "bottomShot": "screenshots/sample-requests-bottom-1280.png",
+    "end": {
+      "title": "打样管理",
+      "url": "/sample/requests/bcf2a96b-da92-409e-9a18-9b7ec04fb32f?returnTo=%2Fsample%2Frequests",
+      "txt": "业务模块\n\n打样管理\n打样单\n1\n进行中\n0\n进度记录（选中单据）\n0\n费用记录（选中单据）\n0\n打样单明细\n返回列表\n打样单号\nSR-77JA3W\n客户/产品\nUIQA530 测试客户 01 / UIQA530 验收围巾 01\n去向/状态\n内部打样 / 草稿\n供应商\n未设置\n打样日期\n2026-12-18\n要求完成\n2026-12-18\n客户要求\nUIQA531-SR-01 无需实际生产，仅存草稿\n打印内部打样单\n载入为样品\n内部打样单明细\n产品编号\t产品名称\t规格\t数量\t单位\t要求\nUIQA530-P-01\tUIQA530 验收围巾 01\t150×70 cm\t1\tpcs\t-\n打样进度\n进度阶段\n外发工厂\n进度状态\n进行中\n进度日期\n进度经办人\n进度说明\n更新打样进度\n阶段\t状态\t日期\t经办人\t说明\n暂无进度记录\n打样费用\n打样费用类型\n打样费\n打样费用金额\n打样费用币种\n收款方类型\n供应商\n收款方名称\n打样费用备注\n登记打样费用\n费用类型\t金额\t收款方\t付款状态\t付款申请\t操作\n暂无打样费用\n打样完成转样品登记\n样品编号\n样品分类\n确认样\n收样数量\n收样日期\n提交日期\n单位\n客户货号\n供应商货号\n采购合同\n输入关键词搜索\n采购合同号\n样品说明\n转为样品登记",
+      "width": 1280,
+      "images": [],
+      "actions": [
+        [
+          "打印内部打样单",
+          false
+        ]
+      ]
+    },
+    "result": "已取证",
+    "done": true
+  },
+  {
+    "route": "/sample/requests",
+    "id": "关联图",
+    "view": [
+      390,
+      844
+    ],
+    "build": "index-C7Yo8kCm.js",
+    "time": "2026-12-18T08:14:13.115Z",
+    "code": "SR-77JA3W",
+    "source": {
+      "route": "/sample/requests",
+      "size": [
+        390,
+        844
+      ],
+      "body": "业务模块\n\n打样管理\n打样单\n1\n进行中\n0\n进度记录（选中单据）\n0\n费用记录（选中单据）\n0\n打样单列表\n打样搜索\n打样状态筛选\n全部状态\n客户\n输入客户编号或名称\n打样起始日期\n打样截止日期\n查询\n新增打样单\n打样单号\t报价号\t客户\t产品\t去向\t状态\t要求完成\t入口\n\n打样单号\n\t\n报价号\n\t\n客户\n\t\n产品\n\t\n去向\n\t\n状态\n\t\n要求完成\n\t\n入口\n\nSR-77JA3W\t-\tUIQA530 测试客户 01\tUIQA530 验收围巾 01\t内部打样\t草稿\t2026-12-18\t\n查看详情\n共 1 条\n1",
+      "buttons": [
+        [
+          "通知",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "新增打样单",
+          false
+        ],
+        [
+          "SR-77JA3W",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "打样单号",
+            "报价号",
+            "客户",
+            "产品",
+            "去向",
+            "状态",
+            "要求完成",
+            "入口"
+          ],
+          "rows": [
+            "SR-77JA3W - UIQA530 测试客户 01 UIQA530 验收围巾 01 内部打样 草稿 2026-12-18 查看详情"
+          ],
+          "pager": "共 1 条\n1",
+          "sorting": 0
+        }
+      ]
+    },
+    "listShot": "screenshots/sample-requests-list-390.png",
+    "detail": {
+      "title": "打样管理",
+      "url": "/sample/requests/bcf2a96b-da92-409e-9a18-9b7ec04fb32f?returnTo=%2Fsample%2Frequests",
+      "txt": "业务模块\n\n打样管理\n打样单\n1\n进行中\n0\n进度记录（选中单据）\n0\n费用记录（选中单据）\n0\n打样单明细\n返回列表\n打样单号\nSR-77JA3W\n客户/产品\nUIQA530 测试客户 01 / UIQA530 验收围巾 01\n去向/状态\n内部打样 / 草稿\n供应商\n未设置\n打样日期\n2026-12-18\n要求完成\n2026-12-18\n客户要求\nUIQA531-SR-01 无需实际生产，仅存草稿\n打印内部打样单\n载入为样品\n内部打样单明细\n产品编号\t产品名称\t规格\t数量\t单位\t要求\nUIQA530-P-01\tUIQA530 验收围巾 01\t150×70 cm\t1\tpcs\t-\n打样进度\n进度阶段\n外发工厂\n进度状态\n进行中\n进度日期\n进度经办人\n进度说明\n更新打样进度\n阶段\t状态\t日期\t经办人\t说明\n暂无进度记录\n打样费用\n打样费用类型\n打样费\n打样费用金额\n打样费用币种\n收款方类型\n供应商\n收款方名称\n打样费用备注\n登记打样费用\n费用类型\t金额\t收款方\t付款状态\t付款申请\t操作\n暂无打样费用\n打样完成转样品登记\n样品编号\n样品分类\n确认样\n收样数量\n收样日期\n提交日期\n单位\n客户货号\n供应商货号\n采购合同\n输入关键词搜索\n采购合同号\n样品说明\n转为样品登记",
+      "width": 390,
+      "images": [],
+      "actions": [
+        [
+          "打印内部打样单",
+          false
+        ]
+      ]
+    },
+    "detailShot": "screenshots/sample-requests-document-390.png",
+    "bottomShot": "screenshots/sample-requests-bottom-390.png",
+    "end": {
+      "title": "打样管理",
+      "url": "/sample/requests/bcf2a96b-da92-409e-9a18-9b7ec04fb32f?returnTo=%2Fsample%2Frequests",
+      "txt": "业务模块\n\n打样管理\n打样单\n1\n进行中\n0\n进度记录（选中单据）\n0\n费用记录（选中单据）\n0\n打样单明细\n返回列表\n打样单号\nSR-77JA3W\n客户/产品\nUIQA530 测试客户 01 / UIQA530 验收围巾 01\n去向/状态\n内部打样 / 草稿\n供应商\n未设置\n打样日期\n2026-12-18\n要求完成\n2026-12-18\n客户要求\nUIQA531-SR-01 无需实际生产，仅存草稿\n打印内部打样单\n载入为样品\n内部打样单明细\n产品编号\t产品名称\t规格\t数量\t单位\t要求\nUIQA530-P-01\tUIQA530 验收围巾 01\t150×70 cm\t1\tpcs\t-\n打样进度\n进度阶段\n外发工厂\n进度状态\n进行中\n进度日期\n进度经办人\n进度说明\n更新打样进度\n阶段\t状态\t日期\t经办人\t说明\n暂无进度记录\n打样费用\n打样费用类型\n打样费\n打样费用金额\n打样费用币种\n收款方类型\n供应商\n收款方名称\n打样费用备注\n登记打样费用\n费用类型\t金额\t收款方\t付款状态\t付款申请\t操作\n暂无打样费用\n打样完成转样品登记\n样品编号\n样品分类\n确认样\n收样数量\n收样日期\n提交日期\n单位\n客户货号\n供应商货号\n采购合同\n输入关键词搜索\n采购合同号\n样品说明\n转为样品登记",
+      "width": 390,
+      "images": [],
+      "actions": [
+        [
+          "打印内部打样单",
+          false
+        ]
+      ]
+    },
+    "result": "已取证",
+    "done": true
+  },
+  {
+    "route": "/sample/records",
+    "id": "关联图",
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-C7Yo8kCm.js",
+    "time": "2026-12-18T08:14:15.146Z",
+    "code": "SM-S38VSW",
+    "source": {
+      "route": "/sample/records",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n样品登记\n样品\n1\n确认样\n1\n图片（当前页）\n0\n留样（当前页，按单位分列）\n1 pcs\n样品列表\n样品搜索\n样品分类筛选\n全部分类\n客户\n输入客户编号或名称\n采购合同\n输入采购合同号\n查询\n导出台账\n新增样品\n样品编号\t分类\t来源类型\t来源单号\t产品\t客户货号\t供应商货号\t数量\t入口\n\n样品编号\n\t\n分类\n\t\n来源类型\n\t\n来源单号\n\t\n产品\n\t\n客户货号\n\t\n供应商货号\n\t\n数量\n\t\n入口\n\nSM-S38VSW\t确认样\t\t-\tUIQA530 验收围巾 01\tUIQA531-SM-01\t-\t1\t\n查看详情\n共 1 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "通知",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "导出台账",
+          false
+        ],
+        [
+          "新增样品",
+          false
+        ],
+        [
+          "SM-S38VSW",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "样品编号",
+            "分类",
+            "来源类型",
+            "来源单号",
+            "产品",
+            "客户货号",
+            "供应商货号",
+            "数量",
+            "入口"
+          ],
+          "rows": [
+            "SM-S38VSW 确认样 - UIQA530 验收围巾 01 UIQA531-SM-01 - 1 查看详情"
+          ],
+          "pager": "共 1 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "listShot": "screenshots/sample-records-list-1440.png",
+    "detail": {
+      "title": "样品登记",
+      "url": "/sample/records/92ea9c53-48ff-4505-9044-5a082a824415?returnTo=%2Fsample%2Frecords",
+      "txt": "业务模块\n\n样品登记\n样品\n1\n确认样\n1\n图片（当前页）\n0\n留样（当前页，按单位分列）\n1 pcs\n样品明细\n返回列表\n样品编号\nSM-S38VSW\n分类/状态\n确认样 / 已登记\n产品\nUIQA530-P-01 / UIQA530 验收围巾 01\n客户/供应商\n- / -\n客户货号\nUIQA531-SM-01\n供应商货号\n-\n采购合同\n-\n样品来源\n-\n来源单号\n-\n收样/提交\n2026-12-18 / 2026-12-18\n收样数\t寄样数\t公司留样\t单位\n1\t0\t1\tpcs\n图片预览\t图片文件\t说明\t主图\n暂无样品图片\n跟单节点\t实际日期\t采购合同\t事件\n确认样提交\t2026-12-18\t-\tsample_completed\n追加图片\n样品图片\n上传图片\n\n尚未上传样品图片\n\n图片说明\n追加样品图片\n数量事件\n事件类型\n寄样\n数量\n日期\n单位\n寄样单号\n接收方\n事件备注\n登记样品数量\n事件类型\t数量\t单位\t日期\t寄样单号\t接收方\t说明\n\n事件类型\n\t\n数量\n\t\n单位\n\t\n日期\n\t\n寄样单号\n\t\n接收方\n\t\n说明\n\n收样\t1\tpcs\t2026-12-18\t-\t-\t-",
+      "width": 1440,
+      "images": [
+        [
+          "INPUT",
+          "",
+          null,
+          null,
+          "image/*"
+        ]
+      ],
+      "actions": [
+        [
+          "上传图片",
+          false
+        ],
+        [
+          "追加样品图片",
+          false
+        ]
+      ]
+    },
+    "detailShot": "screenshots/sample-records-document-1440.png",
+    "bottomShot": "screenshots/sample-records-bottom-1440.png",
+    "end": {
+      "title": "样品登记",
+      "url": "/sample/records/92ea9c53-48ff-4505-9044-5a082a824415?returnTo=%2Fsample%2Frecords",
+      "txt": "业务模块\n\n样品登记\n样品\n1\n确认样\n1\n图片（当前页）\n0\n留样（当前页，按单位分列）\n1 pcs\n样品明细\n返回列表\n样品编号\nSM-S38VSW\n分类/状态\n确认样 / 已登记\n产品\nUIQA530-P-01 / UIQA530 验收围巾 01\n客户/供应商\n- / -\n客户货号\nUIQA531-SM-01\n供应商货号\n-\n采购合同\n-\n样品来源\n-\n来源单号\n-\n收样/提交\n2026-12-18 / 2026-12-18\n收样数\t寄样数\t公司留样\t单位\n1\t0\t1\tpcs\n图片预览\t图片文件\t说明\t主图\n暂无样品图片\n跟单节点\t实际日期\t采购合同\t事件\n确认样提交\t2026-12-18\t-\tsample_completed\n追加图片\n样品图片\n上传图片\n\n尚未上传样品图片\n\n图片说明\n追加样品图片\n数量事件\n事件类型\n寄样\n数量\n日期\n单位\n寄样单号\n接收方\n事件备注\n登记样品数量\n事件类型\t数量\t单位\t日期\t寄样单号\t接收方\t说明\n\n事件类型\n\t\n数量\n\t\n单位\n\t\n日期\n\t\n寄样单号\n\t\n接收方\n\t\n说明\n\n收样\t1\tpcs\t2026-12-18\t-\t-\t-",
+      "width": 1440,
+      "images": [
+        [
+          "INPUT",
+          "",
+          null,
+          null,
+          "image/*"
+        ]
+      ],
+      "actions": [
+        [
+          "上传图片",
+          false
+        ],
+        [
+          "追加样品图片",
+          false
+        ]
+      ]
+    },
+    "result": "已取证",
+    "done": true
+  },
+  {
+    "route": "/sample/records",
+    "id": "关联图",
+    "view": [
+      1280,
+      720
+    ],
+    "build": "index-C7Yo8kCm.js",
+    "time": "2026-12-18T08:14:16.998Z",
+    "code": "SM-S38VSW",
+    "source": {
+      "route": "/sample/records",
+      "size": [
+        1280,
+        720
+      ],
+      "body": "业务模块\n\n样品登记\n样品\n1\n确认样\n1\n图片（当前页）\n0\n留样（当前页，按单位分列）\n1 pcs\n样品列表\n样品搜索\n样品分类筛选\n全部分类\n客户\n输入客户编号或名称\n采购合同\n输入采购合同号\n查询\n导出台账\n新增样品\n样品编号\t分类\t来源类型\t来源单号\t产品\t客户货号\t供应商货号\t数量\t入口\n\n样品编号\n\t\n分类\n\t\n来源类型\n\t\n来源单号\n\t\n产品\n\t\n客户货号\n\t\n供应商货号\n\t\n数量\n\t\n入口\n\nSM-S38VSW\t确认样\t\t-\tUIQA530 验收围巾 01\tUIQA531-SM-01\t-\t1\t\n查看详情\n共 1 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "通知",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "导出台账",
+          false
+        ],
+        [
+          "新增样品",
+          false
+        ],
+        [
+          "SM-S38VSW",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "样品编号",
+            "分类",
+            "来源类型",
+            "来源单号",
+            "产品",
+            "客户货号",
+            "供应商货号",
+            "数量",
+            "入口"
+          ],
+          "rows": [
+            "SM-S38VSW 确认样 - UIQA530 验收围巾 01 UIQA531-SM-01 - 1 查看详情"
+          ],
+          "pager": "共 1 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "listShot": "screenshots/sample-records-list-1280.png",
+    "detail": {
+      "title": "样品登记",
+      "url": "/sample/records/92ea9c53-48ff-4505-9044-5a082a824415?returnTo=%2Fsample%2Frecords",
+      "txt": "业务模块\n\n样品登记\n样品\n1\n确认样\n1\n图片（当前页）\n0\n留样（当前页，按单位分列）\n1 pcs\n样品明细\n返回列表\n样品编号\nSM-S38VSW\n分类/状态\n确认样 / 已登记\n产品\nUIQA530-P-01 / UIQA530 验收围巾 01\n客户/供应商\n- / -\n客户货号\nUIQA531-SM-01\n供应商货号\n-\n采购合同\n-\n样品来源\n-\n来源单号\n-\n收样/提交\n2026-12-18 / 2026-12-18\n收样数\t寄样数\t公司留样\t单位\n1\t0\t1\tpcs\n图片预览\t图片文件\t说明\t主图\n暂无样品图片\n跟单节点\t实际日期\t采购合同\t事件\n确认样提交\t2026-12-18\t-\tsample_completed\n追加图片\n样品图片\n上传图片\n\n尚未上传样品图片\n\n图片说明\n追加样品图片\n数量事件\n事件类型\n寄样\n数量\n日期\n单位\n寄样单号\n接收方\n事件备注\n登记样品数量\n事件类型\t数量\t单位\t日期\t寄样单号\t接收方\t说明\n\n事件类型\n\t\n数量\n\t\n单位\n\t\n日期\n\t\n寄样单号\n\t\n接收方\n\t\n说明\n\n收样\t1\tpcs\t2026-12-18\t-\t-\t-",
+      "width": 1280,
+      "images": [
+        [
+          "INPUT",
+          "",
+          null,
+          null,
+          "image/*"
+        ]
+      ],
+      "actions": [
+        [
+          "上传图片",
+          false
+        ],
+        [
+          "追加样品图片",
+          false
+        ]
+      ]
+    },
+    "detailShot": "screenshots/sample-records-document-1280.png",
+    "bottomShot": "screenshots/sample-records-bottom-1280.png",
+    "end": {
+      "title": "样品登记",
+      "url": "/sample/records/92ea9c53-48ff-4505-9044-5a082a824415?returnTo=%2Fsample%2Frecords",
+      "txt": "业务模块\n\n样品登记\n样品\n1\n确认样\n1\n图片（当前页）\n0\n留样（当前页，按单位分列）\n1 pcs\n样品明细\n返回列表\n样品编号\nSM-S38VSW\n分类/状态\n确认样 / 已登记\n产品\nUIQA530-P-01 / UIQA530 验收围巾 01\n客户/供应商\n- / -\n客户货号\nUIQA531-SM-01\n供应商货号\n-\n采购合同\n-\n样品来源\n-\n来源单号\n-\n收样/提交\n2026-12-18 / 2026-12-18\n收样数\t寄样数\t公司留样\t单位\n1\t0\t1\tpcs\n图片预览\t图片文件\t说明\t主图\n暂无样品图片\n跟单节点\t实际日期\t采购合同\t事件\n确认样提交\t2026-12-18\t-\tsample_completed\n追加图片\n样品图片\n上传图片\n\n尚未上传样品图片\n\n图片说明\n追加样品图片\n数量事件\n事件类型\n寄样\n数量\n日期\n单位\n寄样单号\n接收方\n事件备注\n登记样品数量\n事件类型\t数量\t单位\t日期\t寄样单号\t接收方\t说明\n\n事件类型\n\t\n数量\n\t\n单位\n\t\n日期\n\t\n寄样单号\n\t\n接收方\n\t\n说明\n\n收样\t1\tpcs\t2026-12-18\t-\t-\t-",
+      "width": 1280,
+      "images": [
+        [
+          "INPUT",
+          "",
+          null,
+          null,
+          "image/*"
+        ]
+      ],
+      "actions": [
+        [
+          "上传图片",
+          false
+        ],
+        [
+          "追加样品图片",
+          false
+        ]
+      ]
+    },
+    "result": "已取证",
+    "done": true
+  },
+  {
+    "route": "/sample/records",
+    "id": "关联图",
+    "view": [
+      390,
+      844
+    ],
+    "build": "index-C7Yo8kCm.js",
+    "time": "2026-12-18T08:14:19.148Z",
+    "code": "SM-S38VSW",
+    "source": {
+      "route": "/sample/records",
+      "size": [
+        390,
+        844
+      ],
+      "body": "业务模块\n\n样品登记\n样品\n1\n确认样\n1\n图片（当前页）\n0\n留样（当前页，按单位分列）\n1 pcs\n样品列表\n样品搜索\n样品分类筛选\n全部分类\n客户\n输入客户编号或名称\n采购合同\n输入采购合同号\n查询\n导出台账\n新增样品\n样品编号\t分类\t来源类型\t来源单号\t产品\t客户货号\t供应商货号\t数量\t入口\n\n样品编号\n\t\n分类\n\t\n来源类型\n\t\n来源单号\n\t\n产品\n\t\n客户货号\n\t\n供应商货号\n\t\n数量\n\t\n入口\n\nSM-S38VSW\t确认样\t\t-\tUIQA530 验收围巾 01\tUIQA531-SM-01\t-\t1\t\n查看详情\n共 1 条\n1",
+      "buttons": [
+        [
+          "通知",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "导出台账",
+          false
+        ],
+        [
+          "新增样品",
+          false
+        ],
+        [
+          "SM-S38VSW",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "样品编号",
+            "分类",
+            "来源类型",
+            "来源单号",
+            "产品",
+            "客户货号",
+            "供应商货号",
+            "数量",
+            "入口"
+          ],
+          "rows": [
+            "SM-S38VSW 确认样 - UIQA530 验收围巾 01 UIQA531-SM-01 - 1 查看详情"
+          ],
+          "pager": "共 1 条\n1",
+          "sorting": 0
+        }
+      ]
+    },
+    "listShot": "screenshots/sample-records-list-390.png",
+    "detail": {
+      "title": "样品登记",
+      "url": "/sample/records/92ea9c53-48ff-4505-9044-5a082a824415?returnTo=%2Fsample%2Frecords",
+      "txt": "业务模块\n\n样品登记\n样品\n1\n确认样\n1\n图片（当前页）\n0\n留样（当前页，按单位分列）\n1 pcs\n样品明细\n返回列表\n样品编号\nSM-S38VSW\n分类/状态\n确认样 / 已登记\n产品\nUIQA530-P-01 / UIQA530 验收围巾 01\n客户/供应商\n- / -\n客户货号\nUIQA531-SM-01\n供应商货号\n-\n采购合同\n-\n样品来源\n-\n来源单号\n-\n收样/提交\n2026-12-18 / 2026-12-18\n收样数\t寄样数\t公司留样\t单位\n1\t0\t1\tpcs\n图片预览\t图片文件\t说明\t主图\n暂无样品图片\n跟单节点\t实际日期\t采购合同\t事件\n确认样提交\t2026-12-18\t-\tsample_completed\n追加图片\n样品图片\n上传图片\n\n尚未上传样品图片\n\n图片说明\n追加样品图片\n数量事件\n事件类型\n寄样\n数量\n日期\n单位\n寄样单号\n接收方\n事件备注\n登记样品数量\n事件类型\t数量\t单位\t日期\t寄样单号\t接收方\t说明\n\n事件类型\n\t\n数量\n\t\n单位\n\t\n日期\n\t\n寄样单号\n\t\n接收方\n\t\n说明\n\n收样\t1\tpcs\t2026-12-18\t-\t-\t-",
+      "width": 390,
+      "images": [
+        [
+          "INPUT",
+          "",
+          null,
+          null,
+          "image/*"
+        ]
+      ],
+      "actions": [
+        [
+          "上传图片",
+          false
+        ],
+        [
+          "追加样品图片",
+          false
+        ]
+      ]
+    },
+    "detailShot": "screenshots/sample-records-document-390.png",
+    "bottomShot": "screenshots/sample-records-bottom-390.png",
+    "end": {
+      "title": "样品登记",
+      "url": "/sample/records/92ea9c53-48ff-4505-9044-5a082a824415?returnTo=%2Fsample%2Frecords",
+      "txt": "业务模块\n\n样品登记\n样品\n1\n确认样\n1\n图片（当前页）\n0\n留样（当前页，按单位分列）\n1 pcs\n样品明细\n返回列表\n样品编号\nSM-S38VSW\n分类/状态\n确认样 / 已登记\n产品\nUIQA530-P-01 / UIQA530 验收围巾 01\n客户/供应商\n- / -\n客户货号\nUIQA531-SM-01\n供应商货号\n-\n采购合同\n-\n样品来源\n-\n来源单号\n-\n收样/提交\n2026-12-18 / 2026-12-18\n收样数\t寄样数\t公司留样\t单位\n1\t0\t1\tpcs\n图片预览\t图片文件\t说明\t主图\n暂无样品图片\n跟单节点\t实际日期\t采购合同\t事件\n确认样提交\t2026-12-18\t-\tsample_completed\n追加图片\n样品图片\n上传图片\n\n尚未上传样品图片\n\n图片说明\n追加样品图片\n数量事件\n事件类型\n寄样\n数量\n日期\n单位\n寄样单号\n接收方\n事件备注\n登记样品数量\n事件类型\t数量\t单位\t日期\t寄样单号\t接收方\t说明\n\n事件类型\n\t\n数量\n\t\n单位\n\t\n日期\n\t\n寄样单号\n\t\n接收方\n\t\n说明\n\n收样\t1\tpcs\t2026-12-18\t-\t-\t-",
+      "width": 390,
+      "images": [
+        [
+          "INPUT",
+          "",
+          null,
+          null,
+          "image/*"
+        ]
+      ],
+      "actions": [
+        [
+          "上传图片",
+          false
+        ],
+        [
+          "追加样品图片",
+          false
+        ]
+      ]
+    },
+    "result": "已取证",
+    "done": true
+  },
+  {
+    "route": "/purchase/inquiries",
+    "id": "关联图",
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-C7Yo8kCm.js",
+    "time": "2026-12-18T08:14:21.174Z",
+    "code": "PI-BTHC6A",
+    "source": {
+      "route": "/purchase/inquiries",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n采购询价\n询价单\n1\n已发模板\n0\n已报价\n0\n供应商报价\n0\n采购询价列表\n询价搜索\n询价状态\n全部状态\n商品\n输入商品编号或名称\n供应商\n输入供应商编号或名称\n查询\n新增采购询价\n询价单号\t状态\t商品\t询价日\t报价数\t最低价\t入口\n\n询价单号\n\t\n状态\n\t\n商品\n\t\n询价日\n\t\n报价数\n\t\n最低价\n\t\n入口\n\nPI-BTHC6A\t草稿\tUIQA530-P-01 / UIQA530 验收围巾 01\t2026-12-18\t0\t未报价\t\n查看详情\n共 1 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "通知",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "新增采购询价",
+          false
+        ],
+        [
+          "PI-BTHC6A",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "询价单号",
+            "状态",
+            "商品",
+            "询价日",
+            "报价数",
+            "最低价",
+            "入口"
+          ],
+          "rows": [
+            "PI-BTHC6A 草稿 UIQA530-P-01 / UIQA530 验收围巾 01 2026-12-18 0 未报价 查看详情"
+          ],
+          "pager": "共 1 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "listShot": "screenshots/purchase-inquiries-list-1440.png",
+    "detail": {
+      "title": "采购询价",
+      "url": "/purchase/inquiries/7f1ba870-95de-4eef-a7b3-50962b723609?returnTo=%2Fpurchase%2Finquiries",
+      "txt": "业务模块\n\n采购询价\n询价单\n1\n已发模板\n0\n已报价\n0\n供应商报价\n0\n询价明细 PI-BTHC6A\n返回列表\n状态/询价日\n草稿 / 2026-12-18\n业务员\n未指定\n模板\n未发送\n模板发送日\n-\n询价备注\n\nUIQA531-PI-01 不发邮件\n\n编辑询价\n发送询价模板\n登记供应商报价\n询价商品明细\n1 行\n商品\t规格/型号\t数量\t单位\nUIQA530-P-01 / UIQA530 验收围巾 01\t150×70 cm / M01\t1\tpcs\n供应商报价比较\n0 条\n供应商\t商品\t单价\t交期\t最小起订量\t样品\t备注\n暂无供应商报价\n供应商样品关联\n0 条\n样品编号\t供应商\t商品\t收样日期\t数量\t状态\n暂无供应商样品\n采购参考价\n0 条\n询价单\t商品\t供应商\t参考价\t报价日\n暂无采购参考价",
+      "width": 1440,
+      "images": [],
+      "actions": []
+    },
+    "detailShot": "screenshots/purchase-inquiries-document-1440.png",
+    "bottomShot": "screenshots/purchase-inquiries-bottom-1440.png",
+    "end": {
+      "title": "采购询价",
+      "url": "/purchase/inquiries/7f1ba870-95de-4eef-a7b3-50962b723609?returnTo=%2Fpurchase%2Finquiries",
+      "txt": "业务模块\n\n采购询价\n询价单\n1\n已发模板\n0\n已报价\n0\n供应商报价\n0\n询价明细 PI-BTHC6A\n返回列表\n状态/询价日\n草稿 / 2026-12-18\n业务员\n未指定\n模板\n未发送\n模板发送日\n-\n询价备注\n\nUIQA531-PI-01 不发邮件\n\n编辑询价\n发送询价模板\n登记供应商报价\n询价商品明细\n1 行\n商品\t规格/型号\t数量\t单位\nUIQA530-P-01 / UIQA530 验收围巾 01\t150×70 cm / M01\t1\tpcs\n供应商报价比较\n0 条\n供应商\t商品\t单价\t交期\t最小起订量\t样品\t备注\n暂无供应商报价\n供应商样品关联\n0 条\n样品编号\t供应商\t商品\t收样日期\t数量\t状态\n暂无供应商样品\n采购参考价\n0 条\n询价单\t商品\t供应商\t参考价\t报价日\n暂无采购参考价",
+      "width": 1440,
+      "images": [],
+      "actions": []
+    },
+    "result": "已取证",
+    "done": true
+  },
+  {
+    "route": "/purchase/inquiries",
+    "id": "关联图",
+    "view": [
+      1280,
+      720
+    ],
+    "build": "index-C7Yo8kCm.js",
+    "time": "2026-12-18T08:14:23.040Z",
+    "code": "PI-BTHC6A",
+    "source": {
+      "route": "/purchase/inquiries",
+      "size": [
+        1280,
+        720
+      ],
+      "body": "业务模块\n\n采购询价\n询价单\n1\n已发模板\n0\n已报价\n0\n供应商报价\n0\n采购询价列表\n询价搜索\n询价状态\n全部状态\n商品\n输入商品编号或名称\n供应商\n输入供应商编号或名称\n查询\n新增采购询价\n询价单号\t状态\t商品\t询价日\t报价数\t最低价\t入口\n\n询价单号\n\t\n状态\n\t\n商品\n\t\n询价日\n\t\n报价数\n\t\n最低价\n\t\n入口\n\nPI-BTHC6A\t草稿\tUIQA530-P-01 / UIQA530 验收围巾 01\t2026-12-18\t0\t未报价\t\n查看详情\n共 1 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "通知",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "新增采购询价",
+          false
+        ],
+        [
+          "PI-BTHC6A",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "询价单号",
+            "状态",
+            "商品",
+            "询价日",
+            "报价数",
+            "最低价",
+            "入口"
+          ],
+          "rows": [
+            "PI-BTHC6A 草稿 UIQA530-P-01 / UIQA530 验收围巾 01 2026-12-18 0 未报价 查看详情"
+          ],
+          "pager": "共 1 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "listShot": "screenshots/purchase-inquiries-list-1280.png",
+    "detail": {
+      "title": "采购询价",
+      "url": "/purchase/inquiries/7f1ba870-95de-4eef-a7b3-50962b723609?returnTo=%2Fpurchase%2Finquiries",
+      "txt": "业务模块\n\n采购询价\n询价单\n1\n已发模板\n0\n已报价\n0\n供应商报价\n0\n询价明细 PI-BTHC6A\n返回列表\n状态/询价日\n草稿 / 2026-12-18\n业务员\n未指定\n模板\n未发送\n模板发送日\n-\n询价备注\n\nUIQA531-PI-01 不发邮件\n\n编辑询价\n发送询价模板\n登记供应商报价\n询价商品明细\n1 行\n商品\t规格/型号\t数量\t单位\nUIQA530-P-01 / UIQA530 验收围巾 01\t150×70 cm / M01\t1\tpcs\n供应商报价比较\n0 条\n供应商\t商品\t单价\t交期\t最小起订量\t样品\t备注\n暂无供应商报价\n供应商样品关联\n0 条\n样品编号\t供应商\t商品\t收样日期\t数量\t状态\n暂无供应商样品\n采购参考价\n0 条\n询价单\t商品\t供应商\t参考价\t报价日\n暂无采购参考价",
+      "width": 1280,
+      "images": [],
+      "actions": []
+    },
+    "detailShot": "screenshots/purchase-inquiries-document-1280.png",
+    "bottomShot": "screenshots/purchase-inquiries-bottom-1280.png",
+    "end": {
+      "title": "采购询价",
+      "url": "/purchase/inquiries/7f1ba870-95de-4eef-a7b3-50962b723609?returnTo=%2Fpurchase%2Finquiries",
+      "txt": "业务模块\n\n采购询价\n询价单\n1\n已发模板\n0\n已报价\n0\n供应商报价\n0\n询价明细 PI-BTHC6A\n返回列表\n状态/询价日\n草稿 / 2026-12-18\n业务员\n未指定\n模板\n未发送\n模板发送日\n-\n询价备注\n\nUIQA531-PI-01 不发邮件\n\n编辑询价\n发送询价模板\n登记供应商报价\n询价商品明细\n1 行\n商品\t规格/型号\t数量\t单位\nUIQA530-P-01 / UIQA530 验收围巾 01\t150×70 cm / M01\t1\tpcs\n供应商报价比较\n0 条\n供应商\t商品\t单价\t交期\t最小起订量\t样品\t备注\n暂无供应商报价\n供应商样品关联\n0 条\n样品编号\t供应商\t商品\t收样日期\t数量\t状态\n暂无供应商样品\n采购参考价\n0 条\n询价单\t商品\t供应商\t参考价\t报价日\n暂无采购参考价",
+      "width": 1280,
+      "images": [],
+      "actions": []
+    },
+    "result": "已取证",
+    "done": true
+  },
+  {
+    "route": "/purchase/inquiries",
+    "id": "关联图",
+    "view": [
+      390,
+      844
+    ],
+    "build": "index-C7Yo8kCm.js",
+    "time": "2026-12-18T08:14:24.911Z",
+    "code": "PI-BTHC6A",
+    "source": {
+      "route": "/purchase/inquiries",
+      "size": [
+        390,
+        844
+      ],
+      "body": "业务模块\n\n采购询价\n询价单\n1\n已发模板\n0\n已报价\n0\n供应商报价\n0\n采购询价列表\n询价搜索\n询价状态\n全部状态\n商品\n输入商品编号或名称\n供应商\n输入供应商编号或名称\n查询\n新增采购询价\n询价单号\t状态\t商品\t询价日\t报价数\t最低价\t入口\n\n询价单号\n\t\n状态\n\t\n商品\n\t\n询价日\n\t\n报价数\n\t\n最低价\n\t\n入口\n\nPI-BTHC6A\t草稿\tUIQA530-P-01 / UIQA530 验收围巾 01\t2026-12-18\t0\t未报价\t\n查看详情\n共 1 条\n1",
+      "buttons": [
+        [
+          "通知",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "新增采购询价",
+          false
+        ],
+        [
+          "PI-BTHC6A",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "询价单号",
+            "状态",
+            "商品",
+            "询价日",
+            "报价数",
+            "最低价",
+            "入口"
+          ],
+          "rows": [
+            "PI-BTHC6A 草稿 UIQA530-P-01 / UIQA530 验收围巾 01 2026-12-18 0 未报价 查看详情"
+          ],
+          "pager": "共 1 条\n1",
+          "sorting": 0
+        }
+      ]
+    },
+    "listShot": "screenshots/purchase-inquiries-list-390.png",
+    "detail": {
+      "title": "采购询价",
+      "url": "/purchase/inquiries/7f1ba870-95de-4eef-a7b3-50962b723609?returnTo=%2Fpurchase%2Finquiries",
+      "txt": "业务模块\n\n采购询价\n询价单\n1\n已发模板\n0\n已报价\n0\n供应商报价\n0\n询价明细 PI-BTHC6A\n返回列表\n状态/询价日\n草稿 / 2026-12-18\n业务员\n未指定\n模板\n未发送\n模板发送日\n-\n询价备注\n\nUIQA531-PI-01 不发邮件\n\n编辑询价\n发送询价模板\n登记供应商报价\n询价商品明细\n1 行\n商品\t规格/型号\t数量\t单位\nUIQA530-P-01 / UIQA530 验收围巾 01\t150×70 cm / M01\t1\tpcs\n供应商报价比较\n0 条\n供应商\t商品\t单价\t交期\t最小起订量\t样品\t备注\n暂无供应商报价\n供应商样品关联\n0 条\n样品编号\t供应商\t商品\t收样日期\t数量\t状态\n暂无供应商样品\n采购参考价\n0 条\n询价单\t商品\t供应商\t参考价\t报价日\n暂无采购参考价",
+      "width": 390,
+      "images": [],
+      "actions": []
+    },
+    "detailShot": "screenshots/purchase-inquiries-document-390.png",
+    "bottomShot": "screenshots/purchase-inquiries-bottom-390.png",
+    "end": {
+      "title": "采购询价",
+      "url": "/purchase/inquiries/7f1ba870-95de-4eef-a7b3-50962b723609?returnTo=%2Fpurchase%2Finquiries",
+      "txt": "业务模块\n\n采购询价\n询价单\n1\n已发模板\n0\n已报价\n0\n供应商报价\n0\n询价明细 PI-BTHC6A\n返回列表\n状态/询价日\n草稿 / 2026-12-18\n业务员\n未指定\n模板\n未发送\n模板发送日\n-\n询价备注\n\nUIQA531-PI-01 不发邮件\n\n编辑询价\n发送询价模板\n登记供应商报价\n询价商品明细\n1 行\n商品\t规格/型号\t数量\t单位\nUIQA530-P-01 / UIQA530 验收围巾 01\t150×70 cm / M01\t1\tpcs\n供应商报价比较\n0 条\n供应商\t商品\t单价\t交期\t最小起订量\t样品\t备注\n暂无供应商报价\n供应商样品关联\n0 条\n样品编号\t供应商\t商品\t收样日期\t数量\t状态\n暂无供应商样品\n采购参考价\n0 条\n询价单\t商品\t供应商\t参考价\t报价日\n暂无采购参考价",
+      "width": 390,
+      "images": [],
+      "actions": []
+    },
+    "result": "已取证",
+    "done": true
+  },
+  {
+    "route": "/purchase/contracts",
+    "id": "关联图",
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-C7Yo8kCm.js",
+    "time": "2026-12-18T08:14:26.893Z",
+    "code": "PC-FWJFPW",
+    "source": {
+      "route": "/purchase/contracts",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n采购合同\n采购合同\n21\n待审批\n0\n已审批\n0\n合同金额\nCNY 2,620.10\n全局待办提醒\n42\n采购合同列表\n合同搜索\n审批状态\n全部状态\n来源类型\n全部来源\n供应商标识\n输入供应商编号或名称\n查询\n新增采购合同\n从出口合同生成\n采购合同\t状态\t来源\t供应商\tQC 负责人\t交货日\t金额\t入口\n\n采购合同\n\t\n状态\n\t\n来源\n\t\n供应商\n\t\nQC 负责人\n\t\n交货日\n\t\n金额\n\t\n入口\n\nPC-26N6PV\t草稿\t手工采购\tUIQA530 测试供应商 12\t未设置\t2026-12-12\tCNY 130.83\t\n查看详情\n\nPC-2U4EYU\t草稿\t手工采购\tUIQA530 测试供应商 17\t未设置\t2026-12-12\tCNY 163.28\t\n查看详情\n\nPC-369ZTV\t草稿\t手工采购\tUIQA530 测试供应商 20\t未设置\t2026-12-12\tCNY 182.99\t\n查看详情\n\nPC-5XG7QQ\t草稿\t手工采购\tUIQA530 测试供应商 03\t未设置\t2026-12-12\tCNY 73.68\t\n查看详情\n\nPC-6AX4YM\t草稿\t手工采购\tUIQA530 测试供应商 19\t未设置\t2026-12-12\tCNY 176.40\t\n查看详情\n\nPC-8NZT9K\t草稿\t手工采购\tUIQA530 测试供应商 10\t未设置\t2026-12-12\tCNY 117.99\t\n查看详情\n\nPC-BBCMSM\t草稿\t手工采购\tUIQA530 测试供应商 04\t未设置\t2026-12-12\tCNY 79.95\t\n查看详情\n\nPC-CY8QJB\t草稿\t手工采购\tUIQA530 测试供应商 08\t未设置\t2026-12-12\tCNY 105.23\t\n查看详情\n\nPC-FWJFPW\t草稿\t手工采购\tUIQA530 测试供应商 01\t未设置\t2026-12-12\tCNY 61.20\t\n查看详情\n\nPC-GJ2EE2\t草稿\t手工采购\tUIQA530 测试供应商 11\t未设置\t2026-12-12\tCNY 124.40\t\n查看详情\n\nPC-GP8QT2\t草稿\t手工采购\tUIQA530 测试供应商 05\t未设置\t2026-12-12\tCNY 86.24\t\n查看详情\n\nPC-GWQ6PA\t草稿\t手工采购\tUIQA530 测试供应商 15\t未设置\t2026-12-12\tCNY 150.24\t\n查看详情\n\nPC-HPXNN9\t草稿\t手工采购\tUIQA530 测试供应商 21\t未设置\t2026-12-12\tCNY 189.60\t\n查看详情\n\nPC-MKS8R5\t草稿\t手工采购\tUIQA530 测试供应商 07\t未设置\t2026-12-12\tCNY 98.88\t\n查看详情\n\nPC-N2W3UR\t草稿\t手工采购\tUIQA530 测试供应商 06\t未设置\t2026-12-12\tCNY 92.55\t\n查看详情\n\nPC-PXXF6Q\t草稿\t手工采购\tUIQA530 测试供应商 02\t未设置\t2026-12-12\tCNY 67.43\t\n查看详情\n\nPC-RZJ7B2\t草稿\t手工采购\tUIQA530 测试供应商 09\t未设置\t2026-12-12\tCNY 111.60\t\n查看详情\n\nPC-SFYHTW\t草稿\t手工采购\tUIQA530 测试供应商 18\t未设置\t2026-12-12\tCNY 169.83\t\n查看详情\n\nPC-VX8QC4\t草稿\t手工采购\tUIQA530 测试供应商 13\t未设置\t2026-12-12\tCNY 137.28\t\n查看详情\n\nPC-Z4CBTJ\t草稿\t手工采购\tUIQA530 测试供应商 16\t未设置\t2026-12-12\tCNY 156.75\t\n查看详情\n\nPC-ZFDYJU\t草稿\t手工采购\tUIQA530 测试供应商 14\t未设置\t2026-12-12\tCNY 143.75\t\n查看详情\n共 21 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "通知",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "新增采购合同",
+          false
+        ],
+        [
+          "从出口合同生成",
+          false
+        ],
+        [
+          "PC-26N6PV",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-2U4EYU",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-369ZTV",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-5XG7QQ",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-6AX4YM",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-8NZT9K",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-BBCMSM",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-CY8QJB",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-FWJFPW",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-GJ2EE2",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-GP8QT2",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-GWQ6PA",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-HPXNN9",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-MKS8R5",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-N2W3UR",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-PXXF6Q",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-RZJ7B2",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-SFYHTW",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-VX8QC4",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-Z4CBTJ",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-ZFDYJU",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "采购合同",
+            "状态",
+            "来源",
+            "供应商",
+            "QC 负责人",
+            "交货日",
+            "金额",
+            "入口"
+          ],
+          "rows": [
+            "PC-26N6PV 草稿 手工采购 UIQA530 测试供应商 12 未设置 2026-12-12 CNY 130.83 查看详情",
+            "PC-2U4EYU 草稿 手工采购 UIQA530 测试供应商 17 未设置 2026-12-12 CNY 163.28 查看详情",
+            "PC-369ZTV 草稿 手工采购 UIQA530 测试供应商 20 未设置 2026-12-12 CNY 182.99 查看详情",
+            "PC-5XG7QQ 草稿 手工采购 UIQA530 测试供应商 03 未设置 2026-12-12 CNY 73.68 查看详情",
+            "PC-6AX4YM 草稿 手工采购 UIQA530 测试供应商 19 未设置 2026-12-12 CNY 176.40 查看详情",
+            "PC-8NZT9K 草稿 手工采购 UIQA530 测试供应商 10 未设置 2026-12-12 CNY 117.99 查看详情",
+            "PC-BBCMSM 草稿 手工采购 UIQA530 测试供应商 04 未设置 2026-12-12 CNY 79.95 查看详情",
+            "PC-CY8QJB 草稿 手工采购 UIQA530 测试供应商 08 未设置 2026-12-12 CNY 105.23 查看详情",
+            "PC-FWJFPW 草稿 手工采购 UIQA530 测试供应商 01 未设置 2026-12-12 CNY 61.20 查看详情",
+            "PC-GJ2EE2 草稿 手工采购 UIQA530 测试供应商 11 未设置 2026-12-12 CNY 124.40 查看详情",
+            "PC-GP8QT2 草稿 手工采购 UIQA530 测试供应商 05 未设置 2026-12-12 CNY 86.24 查看详情",
+            "PC-GWQ6PA 草稿 手工采购 UIQA530 测试供应商 15 未设置 2026-12-12 CNY 150.24 查看详情",
+            "PC-HPXNN9 草稿 手工采购 UIQA530 测试供应商 21 未设置 2026-12-12 CNY 189.60 查看详情",
+            "PC-MKS8R5 草稿 手工采购 UIQA530 测试供应商 07 未设置 2026-12-12 CNY 98.88 查看详情",
+            "PC-N2W3UR 草稿 手工采购 UIQA530 测试供应商 06 未设置 2026-12-12 CNY 92.55 查看详情",
+            "PC-PXXF6Q 草稿 手工采购 UIQA530 测试供应商 02 未设置 2026-12-12 CNY 67.43 查看详情",
+            "PC-RZJ7B2 草稿 手工采购 UIQA530 测试供应商 09 未设置 2026-12-12 CNY 111.60 查看详情",
+            "PC-SFYHTW 草稿 手工采购 UIQA530 测试供应商 18 未设置 2026-12-12 CNY 169.83 查看详情",
+            "PC-VX8QC4 草稿 手工采购 UIQA530 测试供应商 13 未设置 2026-12-12 CNY 137.28 查看详情",
+            "PC-Z4CBTJ 草稿 手工采购 UIQA530 测试供应商 16 未设置 2026-12-12 CNY 156.75 查看详情",
+            "PC-ZFDYJU 草稿 手工采购 UIQA530 测试供应商 14 未设置 2026-12-12 CNY 143.75 查看详情"
+          ],
+          "pager": "共 21 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "listShot": "screenshots/purchase-contracts-list-1440.png",
+    "detail": {
+      "title": "采购合同",
+      "url": "/purchase/contracts/116d22b6-7e71-428a-8f20-85587ec9dde2?returnTo=%2Fpurchase%2Fcontracts",
+      "txt": "业务模块\n\n采购合同\n采购合同\n21\n待审批\n0\n已审批\n0\n合同金额\nCNY 2,620.10\n全局待办提醒\n42\n采购合同明细\nPC-FWJFPW\n返回列表\n合同摘要\n快速确认合同来源、执行节点、责任人和付款进度。\n合同概况\n\n合同从哪里生成，以及当前处于哪个审批阶段\n\n合同状态\n草稿\n合同日期\n2026-12-04\n合同来源\n手工采购\n供应商\nUIQA530 测试供应商 01\n履约安排\n\n负责采购与查验的人员，以及计划交货时间\n\n采购负责人\n未设置\nQC 负责人\n未设置\n预计交货日期\n2026-12-12\n金额与审批\n\n金额均按合同币种显示，待付款金额为尚未支付的部分\n\n合同金额\nCNY 61.20\n待付款金额\nCNY 61.20\n审批人\n未审批\n付款条款\n\n仅模拟，不发生实际收付\n\n合同备注\n\nUIQA530-PC-01 仅隔离测试，不提交\n\n编辑合同\n审批人\n选择审批人\n提交采购合同\n审批采购合同\n用合同模板生成\n作废合同\n合同商品明细\n1 行\n商品\t规格/型号\t数量\t单价\t金额\t未收\nUIQA530-P-01 / UIQA530 验收围巾 01\t150×70 cm / M01\t10 pcs\tCNY 6.12\tCNY 61.20\t10 pcs\n来源出口合同\n0 条\n出口合同\t客户\t商品\t需求数量\n库存采购或手工采购，无来源出口合同\n付款和交货提醒\n2 条\n类型\t标题\t到期日\t金额\t状态\n付款提醒\tPC-FWJFPW 供应商付款提醒\t2026-12-11\tCNY 18.36\t待处理\n交货提醒\tPC-FWJFPW 供应商交货提醒\t2026-12-12\t无金额\t待处理\n进度概览\n10 未收\n总数量\t已收\t未收\t已付\t未付\n10\t0\t10\tCNY 0.00\tCNY 61.20\n\n已付/未付为采购合同自身记录的金额，不含供应商发票登记后的付款；发票维度的付款请查看付款管理。\n\n全局采购提醒\n42 条\n类型\t标题\t到期日\t金额\n付款提醒\tPC-FWJFPW 供应商付款提醒\t2026-12-11\tCNY 18.36\n付款提醒\tPC-PXXF6Q 供应商付款提醒\t2026-12-11\tCNY 20.23\n付款提醒\tPC-5XG7QQ 供应商付款提醒\t2026-12-11\tCNY 22.10\n付款提醒\tPC-BBCMSM 供应商付款提醒\t2026-12-11\tCNY 23.98\n付款提醒\tPC-GP8QT2 供应商付款提醒\t2026-12-11\tCNY 25.87\n付款提醒\tPC-N2W3UR 供应商付款提醒\t2026-12-11\tCNY 27.76\n付款提醒\tPC-MKS8R5 供应商付款提醒\t2026-12-11\tCNY 29.66\n付款提醒\tPC-CY8QJB 供应商付款提醒\t2026-12-11\tCNY 31.57\n付款提醒\tPC-RZJ7B2 供应商付款提醒\t2026-12-11\tCNY 33.48\n付款提醒\tPC-8NZT9K 供应商付款提醒\t2026-12-11\tCNY 35.40\n付款提醒\tPC-GJ2EE2 供应商付款提醒\t2026-12-11\tCNY 37.32\n付款提醒\tPC-26N6PV 供应商付款提醒\t2026-12-11\tCNY 39.25\n付款提醒\tPC-VX8QC4 供应商付款提醒\t2026-12-11\tCNY 41.18\n付款提醒\tPC-ZFDYJU 供应商付款提醒\t2026-12-11\tCNY 43.12\n付款提醒\tPC-GWQ6PA 供应商付款提醒\t2026-12-11\tCNY 45.07\n付款提醒\tPC-Z4CBTJ 供应商付款提醒\t2026-12-11\tCNY 47.02\n付款提醒\tPC-2U4EYU 供应商付款提醒\t2026-12-11\tCNY 48.98\n付款提醒\tPC-SFYHTW 供应商付款提醒\t2026-12-11\tCNY 50.95\n付款提醒\tPC-6AX4YM 供应商付款提醒\t2026-12-11\tCNY 52.92\n付款提醒\tPC-369ZTV 供应商付款提醒\t2026-12-11\tCNY 54.90\n付款提醒\tPC-HPXNN9 供应商付款提醒\t2026-12-11\tCNY 56.88\n交货提醒\tPC-FWJFPW 供应商交货提醒\t2026-12-12\t无金额\n交货提醒\tPC-PXXF6Q 供应商交货提醒\t2026-12-12\t无金额\n交货提醒\tPC-5XG7QQ 供应商交货提醒\t2026-12-12\t无金额\n交货提醒\tPC-BBCMSM 供应商交货提醒\t2026-12-12\t无金额\n交货提醒\tPC-GP8QT2 供应商交货提醒\t2026-12-12\t无金额\n交货提醒\tPC-N2W3UR 供应商交货提醒\t2026-12-12\t无金额\n交货提醒\tPC-MKS8R5 供应商交货提醒\t2026-12-12\t无金额\n交货提醒\tPC-CY8QJB 供应商交货提醒\t2026-12-12\t无金额\n交货提醒\tPC-RZJ7B2 供应商交货提醒\t2026-12-12\t无金额\n交货提醒\tPC-8NZT9K 供应商交货提醒\t2026-12-12\t无金额\n交货提醒\tPC-GJ2EE2 供应商交货提醒\t2026-12-12\t无金额\n交货提醒\tPC-26N6PV 供应商交货提醒\t2026-12-12\t无金额\n交货提醒\tPC-VX8QC4 供应商交货提醒\t2026-12-12\t无金额\n交货提醒\tPC-ZFDYJU 供应商交货提醒\t2026-12-12\t无金额\n交货提醒\tPC-GWQ6PA 供应商交货提醒\t2026-12-12\t无金额\n交货提醒\tPC-Z4CBTJ 供应商交货提醒\t2026-12-12\t无金额\n交货提醒\tPC-2U4EYU 供应商交货提醒\t2026-12-12\t无金额\n交货提醒\tPC-SFYHTW 供应商交货提醒\t2026-12-12\t无金额\n交货提醒\tPC-6AX4YM 供应商交货提醒\t2026-12-12\t无金额\n交货提醒\tPC-369ZTV 供应商交货提醒\t2026-12-12\t无金额\n交货提醒\tPC-HPXNN9 供应商交货提醒\t2026-12-12\t无金额",
+      "width": 1440,
+      "images": [],
+      "actions": []
+    },
+    "detailShot": "screenshots/purchase-contracts-document-1440.png",
+    "bottomShot": "screenshots/purchase-contracts-bottom-1440.png",
+    "end": {
+      "title": "采购合同",
+      "url": "/purchase/contracts/116d22b6-7e71-428a-8f20-85587ec9dde2?returnTo=%2Fpurchase%2Fcontracts",
+      "txt": "业务模块\n\n采购合同\n采购合同\n21\n待审批\n0\n已审批\n0\n合同金额\nCNY 2,620.10\n全局待办提醒\n42\n采购合同明细\nPC-FWJFPW\n返回列表\n合同摘要\n快速确认合同来源、执行节点、责任人和付款进度。\n合同概况\n\n合同从哪里生成，以及当前处于哪个审批阶段\n\n合同状态\n草稿\n合同日期\n2026-12-04\n合同来源\n手工采购\n供应商\nUIQA530 测试供应商 01\n履约安排\n\n负责采购与查验的人员，以及计划交货时间\n\n采购负责人\n未设置\nQC 负责人\n未设置\n预计交货日期\n2026-12-12\n金额与审批\n\n金额均按合同币种显示，待付款金额为尚未支付的部分\n\n合同金额\nCNY 61.20\n待付款金额\nCNY 61.20\n审批人\n未审批\n付款条款\n\n仅模拟，不发生实际收付\n\n合同备注\n\nUIQA530-PC-01 仅隔离测试，不提交\n\n编辑合同\n审批人\n选择审批人\n提交采购合同\n审批采购合同\n用合同模板生成\n作废合同\n合同商品明细\n1 行\n商品\t规格/型号\t数量\t单价\t金额\t未收\nUIQA530-P-01 / UIQA530 验收围巾 01\t150×70 cm / M01\t10 pcs\tCNY 6.12\tCNY 61.20\t10 pcs\n来源出口合同\n0 条\n出口合同\t客户\t商品\t需求数量\n库存采购或手工采购，无来源出口合同\n付款和交货提醒\n2 条\n类型\t标题\t到期日\t金额\t状态\n付款提醒\tPC-FWJFPW 供应商付款提醒\t2026-12-11\tCNY 18.36\t待处理\n交货提醒\tPC-FWJFPW 供应商交货提醒\t2026-12-12\t无金额\t待处理\n进度概览\n10 未收\n总数量\t已收\t未收\t已付\t未付\n10\t0\t10\tCNY 0.00\tCNY 61.20\n\n已付/未付为采购合同自身记录的金额，不含供应商发票登记后的付款；发票维度的付款请查看付款管理。\n\n全局采购提醒\n42 条\n类型\t标题\t到期日\t金额\n付款提醒\tPC-FWJFPW 供应商付款提醒\t2026-12-11\tCNY 18.36\n付款提醒\tPC-PXXF6Q 供应商付款提醒\t2026-12-11\tCNY 20.23\n付款提醒\tPC-5XG7QQ 供应商付款提醒\t2026-12-11\tCNY 22.10\n付款提醒\tPC-BBCMSM 供应商付款提醒\t2026-12-11\tCNY 23.98\n付款提醒\tPC-GP8QT2 供应商付款提醒\t2026-12-11\tCNY 25.87\n付款提醒\tPC-N2W3UR 供应商付款提醒\t2026-12-11\tCNY 27.76\n付款提醒\tPC-MKS8R5 供应商付款提醒\t2026-12-11\tCNY 29.66\n付款提醒\tPC-CY8QJB 供应商付款提醒\t2026-12-11\tCNY 31.57\n付款提醒\tPC-RZJ7B2 供应商付款提醒\t2026-12-11\tCNY 33.48\n付款提醒\tPC-8NZT9K 供应商付款提醒\t2026-12-11\tCNY 35.40\n付款提醒\tPC-GJ2EE2 供应商付款提醒\t2026-12-11\tCNY 37.32\n付款提醒\tPC-26N6PV 供应商付款提醒\t2026-12-11\tCNY 39.25\n付款提醒\tPC-VX8QC4 供应商付款提醒\t2026-12-11\tCNY 41.18\n付款提醒\tPC-ZFDYJU 供应商付款提醒\t2026-12-11\tCNY 43.12\n付款提醒\tPC-GWQ6PA 供应商付款提醒\t2026-12-11\tCNY 45.07\n付款提醒\tPC-Z4CBTJ 供应商付款提醒\t2026-12-11\tCNY 47.02\n付款提醒\tPC-2U4EYU 供应商付款提醒\t2026-12-11\tCNY 48.98\n付款提醒\tPC-SFYHTW 供应商付款提醒\t2026-12-11\tCNY 50.95\n付款提醒\tPC-6AX4YM 供应商付款提醒\t2026-12-11\tCNY 52.92\n付款提醒\tPC-369ZTV 供应商付款提醒\t2026-12-11\tCNY 54.90\n付款提醒\tPC-HPXNN9 供应商付款提醒\t2026-12-11\tCNY 56.88\n交货提醒\tPC-FWJFPW 供应商交货提醒\t2026-12-12\t无金额\n交货提醒\tPC-PXXF6Q 供应商交货提醒\t2026-12-12\t无金额\n交货提醒\tPC-5XG7QQ 供应商交货提醒\t2026-12-12\t无金额\n交货提醒\tPC-BBCMSM 供应商交货提醒\t2026-12-12\t无金额\n交货提醒\tPC-GP8QT2 供应商交货提醒\t2026-12-12\t无金额\n交货提醒\tPC-N2W3UR 供应商交货提醒\t2026-12-12\t无金额\n交货提醒\tPC-MKS8R5 供应商交货提醒\t2026-12-12\t无金额\n交货提醒\tPC-CY8QJB 供应商交货提醒\t2026-12-12\t无金额\n交货提醒\tPC-RZJ7B2 供应商交货提醒\t2026-12-12\t无金额\n交货提醒\tPC-8NZT9K 供应商交货提醒\t2026-12-12\t无金额\n交货提醒\tPC-GJ2EE2 供应商交货提醒\t2026-12-12\t无金额\n交货提醒\tPC-26N6PV 供应商交货提醒\t2026-12-12\t无金额\n交货提醒\tPC-VX8QC4 供应商交货提醒\t2026-12-12\t无金额\n交货提醒\tPC-ZFDYJU 供应商交货提醒\t2026-12-12\t无金额\n交货提醒\tPC-GWQ6PA 供应商交货提醒\t2026-12-12\t无金额\n交货提醒\tPC-Z4CBTJ 供应商交货提醒\t2026-12-12\t无金额\n交货提醒\tPC-2U4EYU 供应商交货提醒\t2026-12-12\t无金额\n交货提醒\tPC-SFYHTW 供应商交货提醒\t2026-12-12\t无金额\n交货提醒\tPC-6AX4YM 供应商交货提醒\t2026-12-12\t无金额\n交货提醒\tPC-369ZTV 供应商交货提醒\t2026-12-12\t无金额\n交货提醒\tPC-HPXNN9 供应商交货提醒\t2026-12-12\t无金额",
+      "width": 1440,
+      "images": [],
+      "actions": []
+    },
+    "result": "已取证",
+    "done": true
+  },
+  {
+    "route": "/purchase/contracts",
+    "id": "关联图",
+    "view": [
+      1280,
+      720
+    ],
+    "build": "index-C7Yo8kCm.js",
+    "time": "2026-12-18T08:14:29.124Z",
+    "code": "PC-FWJFPW",
+    "source": {
+      "route": "/purchase/contracts",
+      "size": [
+        1280,
+        720
+      ],
+      "body": "业务模块\n\n采购合同\n采购合同\n21\n待审批\n0\n已审批\n0\n合同金额\nCNY 2,620.10\n全局待办提醒\n42\n采购合同列表\n合同搜索\n审批状态\n全部状态\n来源类型\n全部来源\n供应商标识\n输入供应商编号或名称\n查询\n新增采购合同\n从出口合同生成\n采购合同\t状态\t来源\t供应商\tQC 负责人\t交货日\t金额\t入口\n\n采购合同\n\t\n状态\n\t\n来源\n\t\n供应商\n\t\nQC 负责人\n\t\n交货日\n\t\n金额\n\t\n入口\n\nPC-26N6PV\t草稿\t手工采购\tUIQA530 测试供应商 12\t未设置\t2026-12-12\tCNY 130.83\t\n查看详情\n\nPC-2U4EYU\t草稿\t手工采购\tUIQA530 测试供应商 17\t未设置\t2026-12-12\tCNY 163.28\t\n查看详情\n\nPC-369ZTV\t草稿\t手工采购\tUIQA530 测试供应商 20\t未设置\t2026-12-12\tCNY 182.99\t\n查看详情\n\nPC-5XG7QQ\t草稿\t手工采购\tUIQA530 测试供应商 03\t未设置\t2026-12-12\tCNY 73.68\t\n查看详情\n\nPC-6AX4YM\t草稿\t手工采购\tUIQA530 测试供应商 19\t未设置\t2026-12-12\tCNY 176.40\t\n查看详情\n\nPC-8NZT9K\t草稿\t手工采购\tUIQA530 测试供应商 10\t未设置\t2026-12-12\tCNY 117.99\t\n查看详情\n\nPC-BBCMSM\t草稿\t手工采购\tUIQA530 测试供应商 04\t未设置\t2026-12-12\tCNY 79.95\t\n查看详情\n\nPC-CY8QJB\t草稿\t手工采购\tUIQA530 测试供应商 08\t未设置\t2026-12-12\tCNY 105.23\t\n查看详情\n\nPC-FWJFPW\t草稿\t手工采购\tUIQA530 测试供应商 01\t未设置\t2026-12-12\tCNY 61.20\t\n查看详情\n\nPC-GJ2EE2\t草稿\t手工采购\tUIQA530 测试供应商 11\t未设置\t2026-12-12\tCNY 124.40\t\n查看详情\n\nPC-GP8QT2\t草稿\t手工采购\tUIQA530 测试供应商 05\t未设置\t2026-12-12\tCNY 86.24\t\n查看详情\n\nPC-GWQ6PA\t草稿\t手工采购\tUIQA530 测试供应商 15\t未设置\t2026-12-12\tCNY 150.24\t\n查看详情\n\nPC-HPXNN9\t草稿\t手工采购\tUIQA530 测试供应商 21\t未设置\t2026-12-12\tCNY 189.60\t\n查看详情\n\nPC-MKS8R5\t草稿\t手工采购\tUIQA530 测试供应商 07\t未设置\t2026-12-12\tCNY 98.88\t\n查看详情\n\nPC-N2W3UR\t草稿\t手工采购\tUIQA530 测试供应商 06\t未设置\t2026-12-12\tCNY 92.55\t\n查看详情\n\nPC-PXXF6Q\t草稿\t手工采购\tUIQA530 测试供应商 02\t未设置\t2026-12-12\tCNY 67.43\t\n查看详情\n\nPC-RZJ7B2\t草稿\t手工采购\tUIQA530 测试供应商 09\t未设置\t2026-12-12\tCNY 111.60\t\n查看详情\n\nPC-SFYHTW\t草稿\t手工采购\tUIQA530 测试供应商 18\t未设置\t2026-12-12\tCNY 169.83\t\n查看详情\n\nPC-VX8QC4\t草稿\t手工采购\tUIQA530 测试供应商 13\t未设置\t2026-12-12\tCNY 137.28\t\n查看详情\n\nPC-Z4CBTJ\t草稿\t手工采购\tUIQA530 测试供应商 16\t未设置\t2026-12-12\tCNY 156.75\t\n查看详情\n\nPC-ZFDYJU\t草稿\t手工采购\tUIQA530 测试供应商 14\t未设置\t2026-12-12\tCNY 143.75\t\n查看详情\n共 21 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "通知",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "新增采购合同",
+          false
+        ],
+        [
+          "从出口合同生成",
+          false
+        ],
+        [
+          "PC-26N6PV",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-2U4EYU",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-369ZTV",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-5XG7QQ",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-6AX4YM",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-8NZT9K",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-BBCMSM",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-CY8QJB",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-FWJFPW",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-GJ2EE2",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-GP8QT2",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-GWQ6PA",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-HPXNN9",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-MKS8R5",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-N2W3UR",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-PXXF6Q",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-RZJ7B2",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-SFYHTW",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-VX8QC4",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-Z4CBTJ",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-ZFDYJU",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "采购合同",
+            "状态",
+            "来源",
+            "供应商",
+            "QC 负责人",
+            "交货日",
+            "金额",
+            "入口"
+          ],
+          "rows": [
+            "PC-26N6PV 草稿 手工采购 UIQA530 测试供应商 12 未设置 2026-12-12 CNY 130.83 查看详情",
+            "PC-2U4EYU 草稿 手工采购 UIQA530 测试供应商 17 未设置 2026-12-12 CNY 163.28 查看详情",
+            "PC-369ZTV 草稿 手工采购 UIQA530 测试供应商 20 未设置 2026-12-12 CNY 182.99 查看详情",
+            "PC-5XG7QQ 草稿 手工采购 UIQA530 测试供应商 03 未设置 2026-12-12 CNY 73.68 查看详情",
+            "PC-6AX4YM 草稿 手工采购 UIQA530 测试供应商 19 未设置 2026-12-12 CNY 176.40 查看详情",
+            "PC-8NZT9K 草稿 手工采购 UIQA530 测试供应商 10 未设置 2026-12-12 CNY 117.99 查看详情",
+            "PC-BBCMSM 草稿 手工采购 UIQA530 测试供应商 04 未设置 2026-12-12 CNY 79.95 查看详情",
+            "PC-CY8QJB 草稿 手工采购 UIQA530 测试供应商 08 未设置 2026-12-12 CNY 105.23 查看详情",
+            "PC-FWJFPW 草稿 手工采购 UIQA530 测试供应商 01 未设置 2026-12-12 CNY 61.20 查看详情",
+            "PC-GJ2EE2 草稿 手工采购 UIQA530 测试供应商 11 未设置 2026-12-12 CNY 124.40 查看详情",
+            "PC-GP8QT2 草稿 手工采购 UIQA530 测试供应商 05 未设置 2026-12-12 CNY 86.24 查看详情",
+            "PC-GWQ6PA 草稿 手工采购 UIQA530 测试供应商 15 未设置 2026-12-12 CNY 150.24 查看详情",
+            "PC-HPXNN9 草稿 手工采购 UIQA530 测试供应商 21 未设置 2026-12-12 CNY 189.60 查看详情",
+            "PC-MKS8R5 草稿 手工采购 UIQA530 测试供应商 07 未设置 2026-12-12 CNY 98.88 查看详情",
+            "PC-N2W3UR 草稿 手工采购 UIQA530 测试供应商 06 未设置 2026-12-12 CNY 92.55 查看详情",
+            "PC-PXXF6Q 草稿 手工采购 UIQA530 测试供应商 02 未设置 2026-12-12 CNY 67.43 查看详情",
+            "PC-RZJ7B2 草稿 手工采购 UIQA530 测试供应商 09 未设置 2026-12-12 CNY 111.60 查看详情",
+            "PC-SFYHTW 草稿 手工采购 UIQA530 测试供应商 18 未设置 2026-12-12 CNY 169.83 查看详情",
+            "PC-VX8QC4 草稿 手工采购 UIQA530 测试供应商 13 未设置 2026-12-12 CNY 137.28 查看详情",
+            "PC-Z4CBTJ 草稿 手工采购 UIQA530 测试供应商 16 未设置 2026-12-12 CNY 156.75 查看详情",
+            "PC-ZFDYJU 草稿 手工采购 UIQA530 测试供应商 14 未设置 2026-12-12 CNY 143.75 查看详情"
+          ],
+          "pager": "共 21 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "listShot": "screenshots/purchase-contracts-list-1280.png",
+    "detail": {
+      "title": "采购合同",
+      "url": "/purchase/contracts/116d22b6-7e71-428a-8f20-85587ec9dde2?returnTo=%2Fpurchase%2Fcontracts",
+      "txt": "业务模块\n\n采购合同\n采购合同\n21\n待审批\n0\n已审批\n0\n合同金额\nCNY 2,620.10\n全局待办提醒\n42\n采购合同明细\nPC-FWJFPW\n返回列表\n合同摘要\n快速确认合同来源、执行节点、责任人和付款进度。\n合同概况\n\n合同从哪里生成，以及当前处于哪个审批阶段\n\n合同状态\n草稿\n合同日期\n2026-12-04\n合同来源\n手工采购\n供应商\nUIQA530 测试供应商 01\n履约安排\n\n负责采购与查验的人员，以及计划交货时间\n\n采购负责人\n未设置\nQC 负责人\n未设置\n预计交货日期\n2026-12-12\n金额与审批\n\n金额均按合同币种显示，待付款金额为尚未支付的部分\n\n合同金额\nCNY 61.20\n待付款金额\nCNY 61.20\n审批人\n未审批\n付款条款\n\n仅模拟，不发生实际收付\n\n合同备注\n\nUIQA530-PC-01 仅隔离测试，不提交\n\n编辑合同\n审批人\n选择审批人\n提交采购合同\n审批采购合同\n用合同模板生成\n作废合同\n合同商品明细\n1 行\n商品\t规格/型号\t数量\t单价\t金额\t未收\nUIQA530-P-01 / UIQA530 验收围巾 01\t150×70 cm / M01\t10 pcs\tCNY 6.12\tCNY 61.20\t10 pcs\n来源出口合同\n0 条\n出口合同\t客户\t商品\t需求数量\n库存采购或手工采购，无来源出口合同\n付款和交货提醒\n2 条\n类型\t标题\t到期日\t金额\t状态\n付款提醒\tPC-FWJFPW 供应商付款提醒\t2026-12-11\tCNY 18.36\t待处理\n交货提醒\tPC-FWJFPW 供应商交货提醒\t2026-12-12\t无金额\t待处理\n进度概览\n10 未收\n总数量\t已收\t未收\t已付\t未付\n10\t0\t10\tCNY 0.00\tCNY 61.20\n\n已付/未付为采购合同自身记录的金额，不含供应商发票登记后的付款；发票维度的付款请查看付款管理。\n\n全局采购提醒\n42 条\n类型\t标题\t到期日\t金额\n付款提醒\tPC-FWJFPW 供应商付款提醒\t2026-12-11\tCNY 18.36\n付款提醒\tPC-PXXF6Q 供应商付款提醒\t2026-12-11\tCNY 20.23\n付款提醒\tPC-5XG7QQ 供应商付款提醒\t2026-12-11\tCNY 22.10\n付款提醒\tPC-BBCMSM 供应商付款提醒\t2026-12-11\tCNY 23.98\n付款提醒\tPC-GP8QT2 供应商付款提醒\t2026-12-11\tCNY 25.87\n付款提醒\tPC-N2W3UR 供应商付款提醒\t2026-12-11\tCNY 27.76\n付款提醒\tPC-MKS8R5 供应商付款提醒\t2026-12-11\tCNY 29.66\n付款提醒\tPC-CY8QJB 供应商付款提醒\t2026-12-11\tCNY 31.57\n付款提醒\tPC-RZJ7B2 供应商付款提醒\t2026-12-11\tCNY 33.48\n付款提醒\tPC-8NZT9K 供应商付款提醒\t2026-12-11\tCNY 35.40\n付款提醒\tPC-GJ2EE2 供应商付款提醒\t2026-12-11\tCNY 37.32\n付款提醒\tPC-26N6PV 供应商付款提醒\t2026-12-11\tCNY 39.25\n付款提醒\tPC-VX8QC4 供应商付款提醒\t2026-12-11\tCNY 41.18\n付款提醒\tPC-ZFDYJU 供应商付款提醒\t2026-12-11\tCNY 43.12\n付款提醒\tPC-GWQ6PA 供应商付款提醒\t2026-12-11\tCNY 45.07\n付款提醒\tPC-Z4CBTJ 供应商付款提醒\t2026-12-11\tCNY 47.02\n付款提醒\tPC-2U4EYU 供应商付款提醒\t2026-12-11\tCNY 48.98\n付款提醒\tPC-SFYHTW 供应商付款提醒\t2026-12-11\tCNY 50.95\n付款提醒\tPC-6AX4YM 供应商付款提醒\t2026-12-11\tCNY 52.92\n付款提醒\tPC-369ZTV 供应商付款提醒\t2026-12-11\tCNY 54.90\n付款提醒\tPC-HPXNN9 供应商付款提醒\t2026-12-11\tCNY 56.88\n交货提醒\tPC-FWJFPW 供应商交货提醒\t2026-12-12\t无金额\n交货提醒\tPC-PXXF6Q 供应商交货提醒\t2026-12-12\t无金额\n交货提醒\tPC-5XG7QQ 供应商交货提醒\t2026-12-12\t无金额\n交货提醒\tPC-BBCMSM 供应商交货提醒\t2026-12-12\t无金额\n交货提醒\tPC-GP8QT2 供应商交货提醒\t2026-12-12\t无金额\n交货提醒\tPC-N2W3UR 供应商交货提醒\t2026-12-12\t无金额\n交货提醒\tPC-MKS8R5 供应商交货提醒\t2026-12-12\t无金额\n交货提醒\tPC-CY8QJB 供应商交货提醒\t2026-12-12\t无金额\n交货提醒\tPC-RZJ7B2 供应商交货提醒\t2026-12-12\t无金额\n交货提醒\tPC-8NZT9K 供应商交货提醒\t2026-12-12\t无金额\n交货提醒\tPC-GJ2EE2 供应商交货提醒\t2026-12-12\t无金额\n交货提醒\tPC-26N6PV 供应商交货提醒\t2026-12-12\t无金额\n交货提醒\tPC-VX8QC4 供应商交货提醒\t2026-12-12\t无金额\n交货提醒\tPC-ZFDYJU 供应商交货提醒\t2026-12-12\t无金额\n交货提醒\tPC-GWQ6PA 供应商交货提醒\t2026-12-12\t无金额\n交货提醒\tPC-Z4CBTJ 供应商交货提醒\t2026-12-12\t无金额\n交货提醒\tPC-2U4EYU 供应商交货提醒\t2026-12-12\t无金额\n交货提醒\tPC-SFYHTW 供应商交货提醒\t2026-12-12\t无金额\n交货提醒\tPC-6AX4YM 供应商交货提醒\t2026-12-12\t无金额\n交货提醒\tPC-369ZTV 供应商交货提醒\t2026-12-12\t无金额\n交货提醒\tPC-HPXNN9 供应商交货提醒\t2026-12-12\t无金额",
+      "width": 1280,
+      "images": [],
+      "actions": []
+    },
+    "detailShot": "screenshots/purchase-contracts-document-1280.png",
+    "bottomShot": "screenshots/purchase-contracts-bottom-1280.png",
+    "end": {
+      "title": "采购合同",
+      "url": "/purchase/contracts/116d22b6-7e71-428a-8f20-85587ec9dde2?returnTo=%2Fpurchase%2Fcontracts",
+      "txt": "业务模块\n\n采购合同\n采购合同\n21\n待审批\n0\n已审批\n0\n合同金额\nCNY 2,620.10\n全局待办提醒\n42\n采购合同明细\nPC-FWJFPW\n返回列表\n合同摘要\n快速确认合同来源、执行节点、责任人和付款进度。\n合同概况\n\n合同从哪里生成，以及当前处于哪个审批阶段\n\n合同状态\n草稿\n合同日期\n2026-12-04\n合同来源\n手工采购\n供应商\nUIQA530 测试供应商 01\n履约安排\n\n负责采购与查验的人员，以及计划交货时间\n\n采购负责人\n未设置\nQC 负责人\n未设置\n预计交货日期\n2026-12-12\n金额与审批\n\n金额均按合同币种显示，待付款金额为尚未支付的部分\n\n合同金额\nCNY 61.20\n待付款金额\nCNY 61.20\n审批人\n未审批\n付款条款\n\n仅模拟，不发生实际收付\n\n合同备注\n\nUIQA530-PC-01 仅隔离测试，不提交\n\n编辑合同\n审批人\n选择审批人\n提交采购合同\n审批采购合同\n用合同模板生成\n作废合同\n合同商品明细\n1 行\n商品\t规格/型号\t数量\t单价\t金额\t未收\nUIQA530-P-01 / UIQA530 验收围巾 01\t150×70 cm / M01\t10 pcs\tCNY 6.12\tCNY 61.20\t10 pcs\n来源出口合同\n0 条\n出口合同\t客户\t商品\t需求数量\n库存采购或手工采购，无来源出口合同\n付款和交货提醒\n2 条\n类型\t标题\t到期日\t金额\t状态\n付款提醒\tPC-FWJFPW 供应商付款提醒\t2026-12-11\tCNY 18.36\t待处理\n交货提醒\tPC-FWJFPW 供应商交货提醒\t2026-12-12\t无金额\t待处理\n进度概览\n10 未收\n总数量\t已收\t未收\t已付\t未付\n10\t0\t10\tCNY 0.00\tCNY 61.20\n\n已付/未付为采购合同自身记录的金额，不含供应商发票登记后的付款；发票维度的付款请查看付款管理。\n\n全局采购提醒\n42 条\n类型\t标题\t到期日\t金额\n付款提醒\tPC-FWJFPW 供应商付款提醒\t2026-12-11\tCNY 18.36\n付款提醒\tPC-PXXF6Q 供应商付款提醒\t2026-12-11\tCNY 20.23\n付款提醒\tPC-5XG7QQ 供应商付款提醒\t2026-12-11\tCNY 22.10\n付款提醒\tPC-BBCMSM 供应商付款提醒\t2026-12-11\tCNY 23.98\n付款提醒\tPC-GP8QT2 供应商付款提醒\t2026-12-11\tCNY 25.87\n付款提醒\tPC-N2W3UR 供应商付款提醒\t2026-12-11\tCNY 27.76\n付款提醒\tPC-MKS8R5 供应商付款提醒\t2026-12-11\tCNY 29.66\n付款提醒\tPC-CY8QJB 供应商付款提醒\t2026-12-11\tCNY 31.57\n付款提醒\tPC-RZJ7B2 供应商付款提醒\t2026-12-11\tCNY 33.48\n付款提醒\tPC-8NZT9K 供应商付款提醒\t2026-12-11\tCNY 35.40\n付款提醒\tPC-GJ2EE2 供应商付款提醒\t2026-12-11\tCNY 37.32\n付款提醒\tPC-26N6PV 供应商付款提醒\t2026-12-11\tCNY 39.25\n付款提醒\tPC-VX8QC4 供应商付款提醒\t2026-12-11\tCNY 41.18\n付款提醒\tPC-ZFDYJU 供应商付款提醒\t2026-12-11\tCNY 43.12\n付款提醒\tPC-GWQ6PA 供应商付款提醒\t2026-12-11\tCNY 45.07\n付款提醒\tPC-Z4CBTJ 供应商付款提醒\t2026-12-11\tCNY 47.02\n付款提醒\tPC-2U4EYU 供应商付款提醒\t2026-12-11\tCNY 48.98\n付款提醒\tPC-SFYHTW 供应商付款提醒\t2026-12-11\tCNY 50.95\n付款提醒\tPC-6AX4YM 供应商付款提醒\t2026-12-11\tCNY 52.92\n付款提醒\tPC-369ZTV 供应商付款提醒\t2026-12-11\tCNY 54.90\n付款提醒\tPC-HPXNN9 供应商付款提醒\t2026-12-11\tCNY 56.88\n交货提醒\tPC-FWJFPW 供应商交货提醒\t2026-12-12\t无金额\n交货提醒\tPC-PXXF6Q 供应商交货提醒\t2026-12-12\t无金额\n交货提醒\tPC-5XG7QQ 供应商交货提醒\t2026-12-12\t无金额\n交货提醒\tPC-BBCMSM 供应商交货提醒\t2026-12-12\t无金额\n交货提醒\tPC-GP8QT2 供应商交货提醒\t2026-12-12\t无金额\n交货提醒\tPC-N2W3UR 供应商交货提醒\t2026-12-12\t无金额\n交货提醒\tPC-MKS8R5 供应商交货提醒\t2026-12-12\t无金额\n交货提醒\tPC-CY8QJB 供应商交货提醒\t2026-12-12\t无金额\n交货提醒\tPC-RZJ7B2 供应商交货提醒\t2026-12-12\t无金额\n交货提醒\tPC-8NZT9K 供应商交货提醒\t2026-12-12\t无金额\n交货提醒\tPC-GJ2EE2 供应商交货提醒\t2026-12-12\t无金额\n交货提醒\tPC-26N6PV 供应商交货提醒\t2026-12-12\t无金额\n交货提醒\tPC-VX8QC4 供应商交货提醒\t2026-12-12\t无金额\n交货提醒\tPC-ZFDYJU 供应商交货提醒\t2026-12-12\t无金额\n交货提醒\tPC-GWQ6PA 供应商交货提醒\t2026-12-12\t无金额\n交货提醒\tPC-Z4CBTJ 供应商交货提醒\t2026-12-12\t无金额\n交货提醒\tPC-2U4EYU 供应商交货提醒\t2026-12-12\t无金额\n交货提醒\tPC-SFYHTW 供应商交货提醒\t2026-12-12\t无金额\n交货提醒\tPC-6AX4YM 供应商交货提醒\t2026-12-12\t无金额\n交货提醒\tPC-369ZTV 供应商交货提醒\t2026-12-12\t无金额\n交货提醒\tPC-HPXNN9 供应商交货提醒\t2026-12-12\t无金额",
+      "width": 1280,
+      "images": [],
+      "actions": []
+    },
+    "result": "已取证",
+    "done": true
+  },
+  {
+    "route": "/purchase/contracts",
+    "id": "关联图",
+    "view": [
+      390,
+      844
+    ],
+    "build": "index-C7Yo8kCm.js",
+    "time": "2026-12-18T08:14:31.247Z",
+    "code": "PC-FWJFPW",
+    "source": {
+      "route": "/purchase/contracts",
+      "size": [
+        390,
+        844
+      ],
+      "body": "业务模块\n\n采购合同\n采购合同\n21\n待审批\n0\n已审批\n0\n合同金额\nCNY 2,620.10\n全局待办提醒\n42\n采购合同列表\n合同搜索\n审批状态\n全部状态\n来源类型\n全部来源\n供应商标识\n输入供应商编号或名称\n查询\n新增采购合同\n从出口合同生成\n采购合同\t状态\t来源\t供应商\tQC 负责人\t交货日\t金额\t入口\n\n采购合同\n\t\n状态\n\t\n来源\n\t\n供应商\n\t\nQC 负责人\n\t\n交货日\n\t\n金额\n\t\n入口\n\nPC-26N6PV\t草稿\t手工采购\tUIQA530 测试供应商 12\t未设置\t2026-12-12\tCNY 130.83\t\n查看详情\n\nPC-2U4EYU\t草稿\t手工采购\tUIQA530 测试供应商 17\t未设置\t2026-12-12\tCNY 163.28\t\n查看详情\n\nPC-369ZTV\t草稿\t手工采购\tUIQA530 测试供应商 20\t未设置\t2026-12-12\tCNY 182.99\t\n查看详情\n\nPC-5XG7QQ\t草稿\t手工采购\tUIQA530 测试供应商 03\t未设置\t2026-12-12\tCNY 73.68\t\n查看详情\n\nPC-6AX4YM\t草稿\t手工采购\tUIQA530 测试供应商 19\t未设置\t2026-12-12\tCNY 176.40\t\n查看详情\n\nPC-8NZT9K\t草稿\t手工采购\tUIQA530 测试供应商 10\t未设置\t2026-12-12\tCNY 117.99\t\n查看详情\n\nPC-BBCMSM\t草稿\t手工采购\tUIQA530 测试供应商 04\t未设置\t2026-12-12\tCNY 79.95\t\n查看详情\n\nPC-CY8QJB\t草稿\t手工采购\tUIQA530 测试供应商 08\t未设置\t2026-12-12\tCNY 105.23\t\n查看详情\n\nPC-FWJFPW\t草稿\t手工采购\tUIQA530 测试供应商 01\t未设置\t2026-12-12\tCNY 61.20\t\n查看详情\n\nPC-GJ2EE2\t草稿\t手工采购\tUIQA530 测试供应商 11\t未设置\t2026-12-12\tCNY 124.40\t\n查看详情\n\nPC-GP8QT2\t草稿\t手工采购\tUIQA530 测试供应商 05\t未设置\t2026-12-12\tCNY 86.24\t\n查看详情\n\nPC-GWQ6PA\t草稿\t手工采购\tUIQA530 测试供应商 15\t未设置\t2026-12-12\tCNY 150.24\t\n查看详情\n\nPC-HPXNN9\t草稿\t手工采购\tUIQA530 测试供应商 21\t未设置\t2026-12-12\tCNY 189.60\t\n查看详情\n\nPC-MKS8R5\t草稿\t手工采购\tUIQA530 测试供应商 07\t未设置\t2026-12-12\tCNY 98.88\t\n查看详情\n\nPC-N2W3UR\t草稿\t手工采购\tUIQA530 测试供应商 06\t未设置\t2026-12-12\tCNY 92.55\t\n查看详情\n\nPC-PXXF6Q\t草稿\t手工采购\tUIQA530 测试供应商 02\t未设置\t2026-12-12\tCNY 67.43\t\n查看详情\n\nPC-RZJ7B2\t草稿\t手工采购\tUIQA530 测试供应商 09\t未设置\t2026-12-12\tCNY 111.60\t\n查看详情\n\nPC-SFYHTW\t草稿\t手工采购\tUIQA530 测试供应商 18\t未设置\t2026-12-12\tCNY 169.83\t\n查看详情\n\nPC-VX8QC4\t草稿\t手工采购\tUIQA530 测试供应商 13\t未设置\t2026-12-12\tCNY 137.28\t\n查看详情\n\nPC-Z4CBTJ\t草稿\t手工采购\tUIQA530 测试供应商 16\t未设置\t2026-12-12\tCNY 156.75\t\n查看详情\n\nPC-ZFDYJU\t草稿\t手工采购\tUIQA530 测试供应商 14\t未设置\t2026-12-12\tCNY 143.75\t\n查看详情\n共 21 条\n1",
+      "buttons": [
+        [
+          "通知",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "新增采购合同",
+          false
+        ],
+        [
+          "从出口合同生成",
+          false
+        ],
+        [
+          "PC-26N6PV",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-2U4EYU",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-369ZTV",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-5XG7QQ",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-6AX4YM",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-8NZT9K",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-BBCMSM",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-CY8QJB",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-FWJFPW",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-GJ2EE2",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-GP8QT2",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-GWQ6PA",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-HPXNN9",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-MKS8R5",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-N2W3UR",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-PXXF6Q",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-RZJ7B2",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-SFYHTW",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-VX8QC4",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-Z4CBTJ",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-ZFDYJU",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "采购合同",
+            "状态",
+            "来源",
+            "供应商",
+            "QC 负责人",
+            "交货日",
+            "金额",
+            "入口"
+          ],
+          "rows": [
+            "PC-26N6PV 草稿 手工采购 UIQA530 测试供应商 12 未设置 2026-12-12 CNY 130.83 查看详情",
+            "PC-2U4EYU 草稿 手工采购 UIQA530 测试供应商 17 未设置 2026-12-12 CNY 163.28 查看详情",
+            "PC-369ZTV 草稿 手工采购 UIQA530 测试供应商 20 未设置 2026-12-12 CNY 182.99 查看详情",
+            "PC-5XG7QQ 草稿 手工采购 UIQA530 测试供应商 03 未设置 2026-12-12 CNY 73.68 查看详情",
+            "PC-6AX4YM 草稿 手工采购 UIQA530 测试供应商 19 未设置 2026-12-12 CNY 176.40 查看详情",
+            "PC-8NZT9K 草稿 手工采购 UIQA530 测试供应商 10 未设置 2026-12-12 CNY 117.99 查看详情",
+            "PC-BBCMSM 草稿 手工采购 UIQA530 测试供应商 04 未设置 2026-12-12 CNY 79.95 查看详情",
+            "PC-CY8QJB 草稿 手工采购 UIQA530 测试供应商 08 未设置 2026-12-12 CNY 105.23 查看详情",
+            "PC-FWJFPW 草稿 手工采购 UIQA530 测试供应商 01 未设置 2026-12-12 CNY 61.20 查看详情",
+            "PC-GJ2EE2 草稿 手工采购 UIQA530 测试供应商 11 未设置 2026-12-12 CNY 124.40 查看详情",
+            "PC-GP8QT2 草稿 手工采购 UIQA530 测试供应商 05 未设置 2026-12-12 CNY 86.24 查看详情",
+            "PC-GWQ6PA 草稿 手工采购 UIQA530 测试供应商 15 未设置 2026-12-12 CNY 150.24 查看详情",
+            "PC-HPXNN9 草稿 手工采购 UIQA530 测试供应商 21 未设置 2026-12-12 CNY 189.60 查看详情",
+            "PC-MKS8R5 草稿 手工采购 UIQA530 测试供应商 07 未设置 2026-12-12 CNY 98.88 查看详情",
+            "PC-N2W3UR 草稿 手工采购 UIQA530 测试供应商 06 未设置 2026-12-12 CNY 92.55 查看详情",
+            "PC-PXXF6Q 草稿 手工采购 UIQA530 测试供应商 02 未设置 2026-12-12 CNY 67.43 查看详情",
+            "PC-RZJ7B2 草稿 手工采购 UIQA530 测试供应商 09 未设置 2026-12-12 CNY 111.60 查看详情",
+            "PC-SFYHTW 草稿 手工采购 UIQA530 测试供应商 18 未设置 2026-12-12 CNY 169.83 查看详情",
+            "PC-VX8QC4 草稿 手工采购 UIQA530 测试供应商 13 未设置 2026-12-12 CNY 137.28 查看详情",
+            "PC-Z4CBTJ 草稿 手工采购 UIQA530 测试供应商 16 未设置 2026-12-12 CNY 156.75 查看详情",
+            "PC-ZFDYJU 草稿 手工采购 UIQA530 测试供应商 14 未设置 2026-12-12 CNY 143.75 查看详情"
+          ],
+          "pager": "共 21 条\n1",
+          "sorting": 0
+        }
+      ]
+    },
+    "listShot": "screenshots/purchase-contracts-list-390.png",
+    "detail": {
+      "title": "采购合同",
+      "url": "/purchase/contracts/116d22b6-7e71-428a-8f20-85587ec9dde2?returnTo=%2Fpurchase%2Fcontracts",
+      "txt": "业务模块\n\n采购合同\n采购合同\n21\n待审批\n0\n已审批\n0\n合同金额\nCNY 2,620.10\n全局待办提醒\n42\n采购合同明细\nPC-FWJFPW\n返回列表\n合同摘要\n快速确认合同来源、执行节点、责任人和付款进度。\n合同概况\n\n合同从哪里生成，以及当前处于哪个审批阶段\n\n合同状态\n草稿\n合同日期\n2026-12-04\n合同来源\n手工采购\n供应商\nUIQA530 测试供应商 01\n履约安排\n\n负责采购与查验的人员，以及计划交货时间\n\n采购负责人\n未设置\nQC 负责人\n未设置\n预计交货日期\n2026-12-12\n金额与审批\n\n金额均按合同币种显示，待付款金额为尚未支付的部分\n\n合同金额\nCNY 61.20\n待付款金额\nCNY 61.20\n审批人\n未审批\n付款条款\n\n仅模拟，不发生实际收付\n\n合同备注\n\nUIQA530-PC-01 仅隔离测试，不提交\n\n编辑合同\n审批人\n选择审批人\n提交采购合同\n审批采购合同\n用合同模板生成\n作废合同\n合同商品明细\n1 行\n商品\t规格/型号\t数量\t单价\t金额\t未收\nUIQA530-P-01 / UIQA530 验收围巾 01\t150×70 cm / M01\t10 pcs\tCNY 6.12\tCNY 61.20\t10 pcs\n来源出口合同\n0 条\n出口合同\t客户\t商品\t需求数量\n库存采购或手工采购，无来源出口合同\n付款和交货提醒\n2 条\n类型\t标题\t到期日\t金额\t状态\n付款提醒\tPC-FWJFPW 供应商付款提醒\t2026-12-11\tCNY 18.36\t待处理\n交货提醒\tPC-FWJFPW 供应商交货提醒\t2026-12-12\t无金额\t待处理\n进度概览\n10 未收\n总数量\t已收\t未收\t已付\t未付\n10\t0\t10\tCNY 0.00\tCNY 61.20\n\n已付/未付为采购合同自身记录的金额，不含供应商发票登记后的付款；发票维度的付款请查看付款管理。\n\n全局采购提醒\n42 条\n类型\t标题\t到期日\t金额\n付款提醒\tPC-FWJFPW 供应商付款提醒\t2026-12-11\tCNY 18.36\n付款提醒\tPC-PXXF6Q 供应商付款提醒\t2026-12-11\tCNY 20.23\n付款提醒\tPC-5XG7QQ 供应商付款提醒\t2026-12-11\tCNY 22.10\n付款提醒\tPC-BBCMSM 供应商付款提醒\t2026-12-11\tCNY 23.98\n付款提醒\tPC-GP8QT2 供应商付款提醒\t2026-12-11\tCNY 25.87\n付款提醒\tPC-N2W3UR 供应商付款提醒\t2026-12-11\tCNY 27.76\n付款提醒\tPC-MKS8R5 供应商付款提醒\t2026-12-11\tCNY 29.66\n付款提醒\tPC-CY8QJB 供应商付款提醒\t2026-12-11\tCNY 31.57\n付款提醒\tPC-RZJ7B2 供应商付款提醒\t2026-12-11\tCNY 33.48\n付款提醒\tPC-8NZT9K 供应商付款提醒\t2026-12-11\tCNY 35.40\n付款提醒\tPC-GJ2EE2 供应商付款提醒\t2026-12-11\tCNY 37.32\n付款提醒\tPC-26N6PV 供应商付款提醒\t2026-12-11\tCNY 39.25\n付款提醒\tPC-VX8QC4 供应商付款提醒\t2026-12-11\tCNY 41.18\n付款提醒\tPC-ZFDYJU 供应商付款提醒\t2026-12-11\tCNY 43.12\n付款提醒\tPC-GWQ6PA 供应商付款提醒\t2026-12-11\tCNY 45.07\n付款提醒\tPC-Z4CBTJ 供应商付款提醒\t2026-12-11\tCNY 47.02\n付款提醒\tPC-2U4EYU 供应商付款提醒\t2026-12-11\tCNY 48.98\n付款提醒\tPC-SFYHTW 供应商付款提醒\t2026-12-11\tCNY 50.95\n付款提醒\tPC-6AX4YM 供应商付款提醒\t2026-12-11\tCNY 52.92\n付款提醒\tPC-369ZTV 供应商付款提醒\t2026-12-11\tCNY 54.90\n付款提醒\tPC-HPXNN9 供应商付款提醒\t2026-12-11\tCNY 56.88\n交货提醒\tPC-FWJFPW 供应商交货提醒\t2026-12-12\t无金额\n交货提醒\tPC-PXXF6Q 供应商交货提醒\t2026-12-12\t无金额\n交货提醒\tPC-5XG7QQ 供应商交货提醒\t2026-12-12\t无金额\n交货提醒\tPC-BBCMSM 供应商交货提醒\t2026-12-12\t无金额\n交货提醒\tPC-GP8QT2 供应商交货提醒\t2026-12-12\t无金额\n交货提醒\tPC-N2W3UR 供应商交货提醒\t2026-12-12\t无金额\n交货提醒\tPC-MKS8R5 供应商交货提醒\t2026-12-12\t无金额\n交货提醒\tPC-CY8QJB 供应商交货提醒\t2026-12-12\t无金额\n交货提醒\tPC-RZJ7B2 供应商交货提醒\t2026-12-12\t无金额\n交货提醒\tPC-8NZT9K 供应商交货提醒\t2026-12-12\t无金额\n交货提醒\tPC-GJ2EE2 供应商交货提醒\t2026-12-12\t无金额\n交货提醒\tPC-26N6PV 供应商交货提醒\t2026-12-12\t无金额\n交货提醒\tPC-VX8QC4 供应商交货提醒\t2026-12-12\t无金额\n交货提醒\tPC-ZFDYJU 供应商交货提醒\t2026-12-12\t无金额\n交货提醒\tPC-GWQ6PA 供应商交货提醒\t2026-12-12\t无金额\n交货提醒\tPC-Z4CBTJ 供应商交货提醒\t2026-12-12\t无金额\n交货提醒\tPC-2U4EYU 供应商交货提醒\t2026-12-12\t无金额\n交货提醒\tPC-SFYHTW 供应商交货提醒\t2026-12-12\t无金额\n交货提醒\tPC-6AX4YM 供应商交货提醒\t2026-12-12\t无金额\n交货提醒\tPC-369ZTV 供应商交货提醒\t2026-12-12\t无金额\n交货提醒\tPC-HPXNN9 供应商交货提醒\t2026-12-12\t无金额",
+      "width": 390,
+      "images": [],
+      "actions": []
+    },
+    "detailShot": "screenshots/purchase-contracts-document-390.png",
+    "bottomShot": "screenshots/purchase-contracts-bottom-390.png",
+    "end": {
+      "title": "采购合同",
+      "url": "/purchase/contracts/116d22b6-7e71-428a-8f20-85587ec9dde2?returnTo=%2Fpurchase%2Fcontracts",
+      "txt": "业务模块\n\n采购合同\n采购合同\n21\n待审批\n0\n已审批\n0\n合同金额\nCNY 2,620.10\n全局待办提醒\n42\n采购合同明细\nPC-FWJFPW\n返回列表\n合同摘要\n快速确认合同来源、执行节点、责任人和付款进度。\n合同概况\n\n合同从哪里生成，以及当前处于哪个审批阶段\n\n合同状态\n草稿\n合同日期\n2026-12-04\n合同来源\n手工采购\n供应商\nUIQA530 测试供应商 01\n履约安排\n\n负责采购与查验的人员，以及计划交货时间\n\n采购负责人\n未设置\nQC 负责人\n未设置\n预计交货日期\n2026-12-12\n金额与审批\n\n金额均按合同币种显示，待付款金额为尚未支付的部分\n\n合同金额\nCNY 61.20\n待付款金额\nCNY 61.20\n审批人\n未审批\n付款条款\n\n仅模拟，不发生实际收付\n\n合同备注\n\nUIQA530-PC-01 仅隔离测试，不提交\n\n编辑合同\n审批人\n选择审批人\n提交采购合同\n审批采购合同\n用合同模板生成\n作废合同\n合同商品明细\n1 行\n商品\t规格/型号\t数量\t单价\t金额\t未收\nUIQA530-P-01 / UIQA530 验收围巾 01\t150×70 cm / M01\t10 pcs\tCNY 6.12\tCNY 61.20\t10 pcs\n来源出口合同\n0 条\n出口合同\t客户\t商品\t需求数量\n库存采购或手工采购，无来源出口合同\n付款和交货提醒\n2 条\n类型\t标题\t到期日\t金额\t状态\n付款提醒\tPC-FWJFPW 供应商付款提醒\t2026-12-11\tCNY 18.36\t待处理\n交货提醒\tPC-FWJFPW 供应商交货提醒\t2026-12-12\t无金额\t待处理\n进度概览\n10 未收\n总数量\t已收\t未收\t已付\t未付\n10\t0\t10\tCNY 0.00\tCNY 61.20\n\n已付/未付为采购合同自身记录的金额，不含供应商发票登记后的付款；发票维度的付款请查看付款管理。\n\n全局采购提醒\n42 条\n类型\t标题\t到期日\t金额\n付款提醒\tPC-FWJFPW 供应商付款提醒\t2026-12-11\tCNY 18.36\n付款提醒\tPC-PXXF6Q 供应商付款提醒\t2026-12-11\tCNY 20.23\n付款提醒\tPC-5XG7QQ 供应商付款提醒\t2026-12-11\tCNY 22.10\n付款提醒\tPC-BBCMSM 供应商付款提醒\t2026-12-11\tCNY 23.98\n付款提醒\tPC-GP8QT2 供应商付款提醒\t2026-12-11\tCNY 25.87\n付款提醒\tPC-N2W3UR 供应商付款提醒\t2026-12-11\tCNY 27.76\n付款提醒\tPC-MKS8R5 供应商付款提醒\t2026-12-11\tCNY 29.66\n付款提醒\tPC-CY8QJB 供应商付款提醒\t2026-12-11\tCNY 31.57\n付款提醒\tPC-RZJ7B2 供应商付款提醒\t2026-12-11\tCNY 33.48\n付款提醒\tPC-8NZT9K 供应商付款提醒\t2026-12-11\tCNY 35.40\n付款提醒\tPC-GJ2EE2 供应商付款提醒\t2026-12-11\tCNY 37.32\n付款提醒\tPC-26N6PV 供应商付款提醒\t2026-12-11\tCNY 39.25\n付款提醒\tPC-VX8QC4 供应商付款提醒\t2026-12-11\tCNY 41.18\n付款提醒\tPC-ZFDYJU 供应商付款提醒\t2026-12-11\tCNY 43.12\n付款提醒\tPC-GWQ6PA 供应商付款提醒\t2026-12-11\tCNY 45.07\n付款提醒\tPC-Z4CBTJ 供应商付款提醒\t2026-12-11\tCNY 47.02\n付款提醒\tPC-2U4EYU 供应商付款提醒\t2026-12-11\tCNY 48.98\n付款提醒\tPC-SFYHTW 供应商付款提醒\t2026-12-11\tCNY 50.95\n付款提醒\tPC-6AX4YM 供应商付款提醒\t2026-12-11\tCNY 52.92\n付款提醒\tPC-369ZTV 供应商付款提醒\t2026-12-11\tCNY 54.90\n付款提醒\tPC-HPXNN9 供应商付款提醒\t2026-12-11\tCNY 56.88\n交货提醒\tPC-FWJFPW 供应商交货提醒\t2026-12-12\t无金额\n交货提醒\tPC-PXXF6Q 供应商交货提醒\t2026-12-12\t无金额\n交货提醒\tPC-5XG7QQ 供应商交货提醒\t2026-12-12\t无金额\n交货提醒\tPC-BBCMSM 供应商交货提醒\t2026-12-12\t无金额\n交货提醒\tPC-GP8QT2 供应商交货提醒\t2026-12-12\t无金额\n交货提醒\tPC-N2W3UR 供应商交货提醒\t2026-12-12\t无金额\n交货提醒\tPC-MKS8R5 供应商交货提醒\t2026-12-12\t无金额\n交货提醒\tPC-CY8QJB 供应商交货提醒\t2026-12-12\t无金额\n交货提醒\tPC-RZJ7B2 供应商交货提醒\t2026-12-12\t无金额\n交货提醒\tPC-8NZT9K 供应商交货提醒\t2026-12-12\t无金额\n交货提醒\tPC-GJ2EE2 供应商交货提醒\t2026-12-12\t无金额\n交货提醒\tPC-26N6PV 供应商交货提醒\t2026-12-12\t无金额\n交货提醒\tPC-VX8QC4 供应商交货提醒\t2026-12-12\t无金额\n交货提醒\tPC-ZFDYJU 供应商交货提醒\t2026-12-12\t无金额\n交货提醒\tPC-GWQ6PA 供应商交货提醒\t2026-12-12\t无金额\n交货提醒\tPC-Z4CBTJ 供应商交货提醒\t2026-12-12\t无金额\n交货提醒\tPC-2U4EYU 供应商交货提醒\t2026-12-12\t无金额\n交货提醒\tPC-SFYHTW 供应商交货提醒\t2026-12-12\t无金额\n交货提醒\tPC-6AX4YM 供应商交货提醒\t2026-12-12\t无金额\n交货提醒\tPC-369ZTV 供应商交货提醒\t2026-12-12\t无金额\n交货提醒\tPC-HPXNN9 供应商交货提醒\t2026-12-12\t无金额",
+      "width": 390,
+      "images": [],
+      "actions": []
+    },
+    "result": "已取证",
+    "done": true
+  },
+  {
+    "route": "/sales/contracts",
+    "id": "关联图",
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-C7Yo8kCm.js",
+    "time": "2026-12-18T08:14:33.914Z",
+    "code": "EC-UH6NUT",
+    "source": {
+      "route": "/sales/contracts",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n出口合同\n合同数\n21\n待审批\n0\n已审批\n0\n合同金额\nCNY 4,354.70\n预收款\nCNY 0.00\n合同列表\n合同搜索\n审批状态\n全部状态\n客户筛选\n从客户资料筛选\n查询\n新增合同\n合同号\t状态\t客户\t计划出运日\t金额\t回签\t入口\n\n合同号\n\t\n状态\n\t\n客户\n\t\n计划出运日\n\t\n金额\n\t\n回签\n\t\n入口\n\nEC-2BAY6Q\t草稿\tUIQA530 测试客户 08\t2026-12-20\tCNY 175.44\t未回签\t\n查看详情\n\nEC-2FPFG8\t草稿\tUIQA530 测试客户 17\t2026-12-20\tCNY 270.66\t未回签\t\n查看详情\n\nEC-7RB43J\t草稿\tUIQA530 测试客户 10\t2026-12-20\tCNY 196.46\t未回签\t\n查看详情\n\nEC-858N8K\t草稿\tUIQA530 测试客户 15\t2026-12-20\tCNY 249.36\t未回签\t\n查看详情\n\nEC-CVEUJZ\t草稿\tUIQA530 测试客户 21\t2026-12-20\tCNY 313.50\t未回签\t\n查看详情\n\nEC-FYT9VS\t草稿\tUIQA530 测试客户 18\t2026-12-20\tCNY 281.34\t未回签\t\n查看详情\n\nEC-JAD622\t草稿\tUIQA530 测试客户 12\t2026-12-20\tCNY 217.56\t未回签\t\n查看详情\n\nEC-M4MYMG\t草稿\tUIQA530 测试客户 19\t2026-12-20\tCNY 292.04\t未回签\t\n查看详情\n\nEC-M7M6EB\t草稿\tUIQA530 测试客户 20\t2026-12-20\tCNY 302.76\t未回签\t\n查看详情\n\nEC-PXCYSC\t草稿\tUIQA530 测试客户 09\t2026-12-20\tCNY 185.94\t未回签\t\n查看详情\n\nEC-QA4FBA\t草稿\tUIQA530 测试客户 05\t2026-12-20\tCNY 144.06\t未回签\t\n查看详情\n\nEC-QXFJQ8\t草稿\tUIQA530 测试客户 14\t2026-12-20\tCNY 238.74\t未回签\t\n查看详情\n\nEC-RZNEZR\t草稿\tUIQA530 测试客户 04\t2026-12-20\tCNY 133.64\t未回签\t\n查看详情\n\nEC-U2PZD2\t草稿\tUIQA530 测试客户 11\t2026-12-20\tCNY 207.00\t未回签\t\n查看详情\n\nEC-UH6NUT\t草稿\tUIQA530 测试客户 01\t2026-12-20\tCNY 102.50\t未回签\t\n查看详情\n\nEC-UQDDDX\t草稿\tUIQA530 测试客户 13\t2026-12-20\tCNY 228.14\t未回签\t\n查看详情\n\nEC-UTBYMV\t草稿\tUIQA530 测试客户 03\t2026-12-20\tCNY 123.24\t未回签\t\n查看详情\n\nEC-V7BM3X\t草稿\tUIQA530 测试客户 07\t2026-12-20\tCNY 164.96\t未回签\t\n查看详情\n\nEC-VB2ZHU\t草稿\tUIQA530 测试客户 16\t2026-12-20\tCNY 260.00\t未回签\t\n查看详情\n\nEC-WMTPCX\t草稿\tUIQA530 测试客户 02\t2026-12-20\tCNY 112.86\t未回签\t\n查看详情\n\nEC-ZX8UU5\t草稿\tUIQA530 测试客户 06\t2026-12-20\tCNY 154.50\t未回签\t\n查看详情\n共 21 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "通知",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "新增合同",
+          false
+        ],
+        [
+          "EC-2BAY6Q",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "EC-2FPFG8",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "EC-7RB43J",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "EC-858N8K",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "EC-CVEUJZ",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "EC-FYT9VS",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "EC-JAD622",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "EC-M4MYMG",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "EC-M7M6EB",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "EC-PXCYSC",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "EC-QA4FBA",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "EC-QXFJQ8",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "EC-RZNEZR",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "EC-U2PZD2",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "EC-UH6NUT",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "EC-UQDDDX",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "EC-UTBYMV",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "EC-V7BM3X",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "EC-VB2ZHU",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "EC-WMTPCX",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "EC-ZX8UU5",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "合同号",
+            "状态",
+            "客户",
+            "计划出运日",
+            "金额",
+            "回签",
+            "入口"
+          ],
+          "rows": [
+            "EC-2BAY6Q 草稿 UIQA530 测试客户 08 2026-12-20 CNY 175.44 未回签 查看详情",
+            "EC-2FPFG8 草稿 UIQA530 测试客户 17 2026-12-20 CNY 270.66 未回签 查看详情",
+            "EC-7RB43J 草稿 UIQA530 测试客户 10 2026-12-20 CNY 196.46 未回签 查看详情",
+            "EC-858N8K 草稿 UIQA530 测试客户 15 2026-12-20 CNY 249.36 未回签 查看详情",
+            "EC-CVEUJZ 草稿 UIQA530 测试客户 21 2026-12-20 CNY 313.50 未回签 查看详情",
+            "EC-FYT9VS 草稿 UIQA530 测试客户 18 2026-12-20 CNY 281.34 未回签 查看详情",
+            "EC-JAD622 草稿 UIQA530 测试客户 12 2026-12-20 CNY 217.56 未回签 查看详情",
+            "EC-M4MYMG 草稿 UIQA530 测试客户 19 2026-12-20 CNY 292.04 未回签 查看详情",
+            "EC-M7M6EB 草稿 UIQA530 测试客户 20 2026-12-20 CNY 302.76 未回签 查看详情",
+            "EC-PXCYSC 草稿 UIQA530 测试客户 09 2026-12-20 CNY 185.94 未回签 查看详情",
+            "EC-QA4FBA 草稿 UIQA530 测试客户 05 2026-12-20 CNY 144.06 未回签 查看详情",
+            "EC-QXFJQ8 草稿 UIQA530 测试客户 14 2026-12-20 CNY 238.74 未回签 查看详情",
+            "EC-RZNEZR 草稿 UIQA530 测试客户 04 2026-12-20 CNY 133.64 未回签 查看详情",
+            "EC-U2PZD2 草稿 UIQA530 测试客户 11 2026-12-20 CNY 207.00 未回签 查看详情",
+            "EC-UH6NUT 草稿 UIQA530 测试客户 01 2026-12-20 CNY 102.50 未回签 查看详情",
+            "EC-UQDDDX 草稿 UIQA530 测试客户 13 2026-12-20 CNY 228.14 未回签 查看详情",
+            "EC-UTBYMV 草稿 UIQA530 测试客户 03 2026-12-20 CNY 123.24 未回签 查看详情",
+            "EC-V7BM3X 草稿 UIQA530 测试客户 07 2026-12-20 CNY 164.96 未回签 查看详情",
+            "EC-VB2ZHU 草稿 UIQA530 测试客户 16 2026-12-20 CNY 260.00 未回签 查看详情",
+            "EC-WMTPCX 草稿 UIQA530 测试客户 02 2026-12-20 CNY 112.86 未回签 查看详情",
+            "EC-ZX8UU5 草稿 UIQA530 测试客户 06 2026-12-20 CNY 154.50 未回签 查看详情"
+          ],
+          "pager": "共 21 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "listShot": "screenshots/sales-contracts-list-1440.png",
+    "detail": {
+      "title": "出口合同",
+      "url": "/sales/contracts/ac956e44-7378-44d5-a9dc-2fe54fc69c66?returnTo=%2Fsales%2Fcontracts",
+      "txt": "业务模块\n\n出口合同\n合同数\n21\n待审批\n0\n已审批\n0\n合同金额\nCNY 4,354.70\n预收款\nCNY 0.00\n合同明细\nEC-UH6NUT\n返回列表\n状态/回签\n草稿 / 未回签\n客户\nUIQA530 测试客户 01\n业务员\n系统管理员\n贸易条款\nFOB Ningbo\n付款条款\n仅模拟，不发生实际收付\n合同金额\nCNY 102.50\n已采购/已出货\n0 / 0\n来源报价\n未关联\n合同备注\n\nUIQA530-EC-01 仅隔离测试，不提交\n\n载入编辑\n审批人\n选择审批人\n提交审批\n审批通过\n导出 PDF\n打印单据\n作废合同\n客户回签\n回签人\n回签日期\n回签方式\n回签文件号\n回签备注\n登记回签\n预收款\n水单号\n收款日期\n金额\n付款方\n收款备注\n关联预收款\n商品编号\t商品名称\t条形码\t规格\t型号\t数量\t销售单价\t金额\t已采购\t已出货\n\n商品编号\n\t\n商品名称\n\t\n条形码\n\t\n规格\n\t\n型号\n\t\n数量\n\t\n销售单价\n\t\n金额\n\t\n已采购\n\t\n已出货\n\nUIQA530-P-01\tUIQA530 验收围巾 01\t-\t150×70 cm\tM01\t10 pcs\tCNY 10.25\tCNY 102.50\t0\t0\n暂无商品图片\n未采购数量\n10\n未出货金额\nCNY 102.50\n预收款合计\nCNY 0.00\n客户回签日\n-\n历史询报价参考\n0 条\n报价单\t客户\t日期\t金额\n\n报价单\n\t\n客户\n\t\n日期\n\t\n金额\n\n\n暂无历史询报价参考\n合同采购情况\n1 条\n商品编号\t商品名称\t合同数量\t已采购\t未采购\t状态\n\n商品编号\n\t\n商品名称\n\t\n合同数量\n\t\n已采购\n\t\n未采购\n\t\n状态\n\nUIQA530-P-01\tUIQA530 验收围巾 01\t10\t0\t10\t未开始\n合同出货情况\n1 条\n商品编号\t商品名称\t计划出运日\t合同数量\t已出货\t未出货\t未出货金额\t状态\n\n商品编号\n\t\n商品名称\n\t\n计划出运日\n\t\n合同数量\n\t\n已出货\n\t\n未出货\n\t\n未出货金额\n\t\n状态\n\nUIQA530-P-01\tUIQA530 验收围巾 01\t2026-12-20\t10\t0\t10\tCNY 102.50\t未开始\n回签记录\n0 条\n回签人\t回签日期\t方式\t文件号\t备注\n\n回签人\n\t\n回签日期\n\t\n方式\n\t\n文件号\n\t\n备注\n\n\n暂无回签记录\n预收款记录\n0 条\n水单号\t收款日期\t付款方\t金额\t备注\n\n水单号\n\t\n收款日期\n\t\n付款方\n\t\n金额\n\t\n备注\n\n\n暂无预收款记录",
+      "width": 1440,
+      "images": [],
+      "actions": [
+        [
+          "打印单据",
+          false
+        ]
+      ]
+    },
+    "detailShot": "screenshots/sales-contracts-document-1440.png",
+    "bottomShot": "screenshots/sales-contracts-bottom-1440.png",
+    "end": {
+      "title": "出口合同",
+      "url": "/sales/contracts/ac956e44-7378-44d5-a9dc-2fe54fc69c66?returnTo=%2Fsales%2Fcontracts",
+      "txt": "业务模块\n\n出口合同\n合同数\n21\n待审批\n0\n已审批\n0\n合同金额\nCNY 4,354.70\n预收款\nCNY 0.00\n合同明细\nEC-UH6NUT\n返回列表\n状态/回签\n草稿 / 未回签\n客户\nUIQA530 测试客户 01\n业务员\n系统管理员\n贸易条款\nFOB Ningbo\n付款条款\n仅模拟，不发生实际收付\n合同金额\nCNY 102.50\n已采购/已出货\n0 / 0\n来源报价\n未关联\n合同备注\n\nUIQA530-EC-01 仅隔离测试，不提交\n\n载入编辑\n审批人\n选择审批人\n提交审批\n审批通过\n导出 PDF\n打印单据\n作废合同\n客户回签\n回签人\n回签日期\n回签方式\n回签文件号\n回签备注\n登记回签\n预收款\n水单号\n收款日期\n金额\n付款方\n收款备注\n关联预收款\n商品编号\t商品名称\t条形码\t规格\t型号\t数量\t销售单价\t金额\t已采购\t已出货\n\n商品编号\n\t\n商品名称\n\t\n条形码\n\t\n规格\n\t\n型号\n\t\n数量\n\t\n销售单价\n\t\n金额\n\t\n已采购\n\t\n已出货\n\nUIQA530-P-01\tUIQA530 验收围巾 01\t-\t150×70 cm\tM01\t10 pcs\tCNY 10.25\tCNY 102.50\t0\t0\n暂无商品图片\n未采购数量\n10\n未出货金额\nCNY 102.50\n预收款合计\nCNY 0.00\n客户回签日\n-\n历史询报价参考\n0 条\n报价单\t客户\t日期\t金额\n\n报价单\n\t\n客户\n\t\n日期\n\t\n金额\n\n\n暂无历史询报价参考\n合同采购情况\n1 条\n商品编号\t商品名称\t合同数量\t已采购\t未采购\t状态\n\n商品编号\n\t\n商品名称\n\t\n合同数量\n\t\n已采购\n\t\n未采购\n\t\n状态\n\nUIQA530-P-01\tUIQA530 验收围巾 01\t10\t0\t10\t未开始\n合同出货情况\n1 条\n商品编号\t商品名称\t计划出运日\t合同数量\t已出货\t未出货\t未出货金额\t状态\n\n商品编号\n\t\n商品名称\n\t\n计划出运日\n\t\n合同数量\n\t\n已出货\n\t\n未出货\n\t\n未出货金额\n\t\n状态\n\nUIQA530-P-01\tUIQA530 验收围巾 01\t2026-12-20\t10\t0\t10\tCNY 102.50\t未开始\n回签记录\n0 条\n回签人\t回签日期\t方式\t文件号\t备注\n\n回签人\n\t\n回签日期\n\t\n方式\n\t\n文件号\n\t\n备注\n\n\n暂无回签记录\n预收款记录\n0 条\n水单号\t收款日期\t付款方\t金额\t备注\n\n水单号\n\t\n收款日期\n\t\n付款方\n\t\n金额\n\t\n备注\n\n\n暂无预收款记录",
+      "width": 1440,
+      "images": [],
+      "actions": [
+        [
+          "打印单据",
+          false
+        ]
+      ]
+    },
+    "result": "已取证",
+    "done": true
+  },
+  {
+    "route": "/sales/contracts",
+    "id": "关联图",
+    "view": [
+      1280,
+      720
+    ],
+    "build": "index-C7Yo8kCm.js",
+    "time": "2026-12-18T08:14:35.968Z",
+    "code": "EC-UH6NUT",
+    "source": {
+      "route": "/sales/contracts",
+      "size": [
+        1280,
+        720
+      ],
+      "body": "业务模块\n\n出口合同\n合同数\n21\n待审批\n0\n已审批\n0\n合同金额\nCNY 4,354.70\n预收款\nCNY 0.00\n合同列表\n合同搜索\n审批状态\n全部状态\n客户筛选\n从客户资料筛选\n查询\n新增合同\n合同号\t状态\t客户\t计划出运日\t金额\t回签\t入口\n\n合同号\n\t\n状态\n\t\n客户\n\t\n计划出运日\n\t\n金额\n\t\n回签\n\t\n入口\n\nEC-2BAY6Q\t草稿\tUIQA530 测试客户 08\t2026-12-20\tCNY 175.44\t未回签\t\n查看详情\n\nEC-2FPFG8\t草稿\tUIQA530 测试客户 17\t2026-12-20\tCNY 270.66\t未回签\t\n查看详情\n\nEC-7RB43J\t草稿\tUIQA530 测试客户 10\t2026-12-20\tCNY 196.46\t未回签\t\n查看详情\n\nEC-858N8K\t草稿\tUIQA530 测试客户 15\t2026-12-20\tCNY 249.36\t未回签\t\n查看详情\n\nEC-CVEUJZ\t草稿\tUIQA530 测试客户 21\t2026-12-20\tCNY 313.50\t未回签\t\n查看详情\n\nEC-FYT9VS\t草稿\tUIQA530 测试客户 18\t2026-12-20\tCNY 281.34\t未回签\t\n查看详情\n\nEC-JAD622\t草稿\tUIQA530 测试客户 12\t2026-12-20\tCNY 217.56\t未回签\t\n查看详情\n\nEC-M4MYMG\t草稿\tUIQA530 测试客户 19\t2026-12-20\tCNY 292.04\t未回签\t\n查看详情\n\nEC-M7M6EB\t草稿\tUIQA530 测试客户 20\t2026-12-20\tCNY 302.76\t未回签\t\n查看详情\n\nEC-PXCYSC\t草稿\tUIQA530 测试客户 09\t2026-12-20\tCNY 185.94\t未回签\t\n查看详情\n\nEC-QA4FBA\t草稿\tUIQA530 测试客户 05\t2026-12-20\tCNY 144.06\t未回签\t\n查看详情\n\nEC-QXFJQ8\t草稿\tUIQA530 测试客户 14\t2026-12-20\tCNY 238.74\t未回签\t\n查看详情\n\nEC-RZNEZR\t草稿\tUIQA530 测试客户 04\t2026-12-20\tCNY 133.64\t未回签\t\n查看详情\n\nEC-U2PZD2\t草稿\tUIQA530 测试客户 11\t2026-12-20\tCNY 207.00\t未回签\t\n查看详情\n\nEC-UH6NUT\t草稿\tUIQA530 测试客户 01\t2026-12-20\tCNY 102.50\t未回签\t\n查看详情\n\nEC-UQDDDX\t草稿\tUIQA530 测试客户 13\t2026-12-20\tCNY 228.14\t未回签\t\n查看详情\n\nEC-UTBYMV\t草稿\tUIQA530 测试客户 03\t2026-12-20\tCNY 123.24\t未回签\t\n查看详情\n\nEC-V7BM3X\t草稿\tUIQA530 测试客户 07\t2026-12-20\tCNY 164.96\t未回签\t\n查看详情\n\nEC-VB2ZHU\t草稿\tUIQA530 测试客户 16\t2026-12-20\tCNY 260.00\t未回签\t\n查看详情\n\nEC-WMTPCX\t草稿\tUIQA530 测试客户 02\t2026-12-20\tCNY 112.86\t未回签\t\n查看详情\n\nEC-ZX8UU5\t草稿\tUIQA530 测试客户 06\t2026-12-20\tCNY 154.50\t未回签\t\n查看详情\n共 21 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "通知",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "新增合同",
+          false
+        ],
+        [
+          "EC-2BAY6Q",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "EC-2FPFG8",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "EC-7RB43J",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "EC-858N8K",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "EC-CVEUJZ",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "EC-FYT9VS",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "EC-JAD622",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "EC-M4MYMG",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "EC-M7M6EB",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "EC-PXCYSC",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "EC-QA4FBA",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "EC-QXFJQ8",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "EC-RZNEZR",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "EC-U2PZD2",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "EC-UH6NUT",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "EC-UQDDDX",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "EC-UTBYMV",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "EC-V7BM3X",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "EC-VB2ZHU",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "EC-WMTPCX",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "EC-ZX8UU5",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "合同号",
+            "状态",
+            "客户",
+            "计划出运日",
+            "金额",
+            "回签",
+            "入口"
+          ],
+          "rows": [
+            "EC-2BAY6Q 草稿 UIQA530 测试客户 08 2026-12-20 CNY 175.44 未回签 查看详情",
+            "EC-2FPFG8 草稿 UIQA530 测试客户 17 2026-12-20 CNY 270.66 未回签 查看详情",
+            "EC-7RB43J 草稿 UIQA530 测试客户 10 2026-12-20 CNY 196.46 未回签 查看详情",
+            "EC-858N8K 草稿 UIQA530 测试客户 15 2026-12-20 CNY 249.36 未回签 查看详情",
+            "EC-CVEUJZ 草稿 UIQA530 测试客户 21 2026-12-20 CNY 313.50 未回签 查看详情",
+            "EC-FYT9VS 草稿 UIQA530 测试客户 18 2026-12-20 CNY 281.34 未回签 查看详情",
+            "EC-JAD622 草稿 UIQA530 测试客户 12 2026-12-20 CNY 217.56 未回签 查看详情",
+            "EC-M4MYMG 草稿 UIQA530 测试客户 19 2026-12-20 CNY 292.04 未回签 查看详情",
+            "EC-M7M6EB 草稿 UIQA530 测试客户 20 2026-12-20 CNY 302.76 未回签 查看详情",
+            "EC-PXCYSC 草稿 UIQA530 测试客户 09 2026-12-20 CNY 185.94 未回签 查看详情",
+            "EC-QA4FBA 草稿 UIQA530 测试客户 05 2026-12-20 CNY 144.06 未回签 查看详情",
+            "EC-QXFJQ8 草稿 UIQA530 测试客户 14 2026-12-20 CNY 238.74 未回签 查看详情",
+            "EC-RZNEZR 草稿 UIQA530 测试客户 04 2026-12-20 CNY 133.64 未回签 查看详情",
+            "EC-U2PZD2 草稿 UIQA530 测试客户 11 2026-12-20 CNY 207.00 未回签 查看详情",
+            "EC-UH6NUT 草稿 UIQA530 测试客户 01 2026-12-20 CNY 102.50 未回签 查看详情",
+            "EC-UQDDDX 草稿 UIQA530 测试客户 13 2026-12-20 CNY 228.14 未回签 查看详情",
+            "EC-UTBYMV 草稿 UIQA530 测试客户 03 2026-12-20 CNY 123.24 未回签 查看详情",
+            "EC-V7BM3X 草稿 UIQA530 测试客户 07 2026-12-20 CNY 164.96 未回签 查看详情",
+            "EC-VB2ZHU 草稿 UIQA530 测试客户 16 2026-12-20 CNY 260.00 未回签 查看详情",
+            "EC-WMTPCX 草稿 UIQA530 测试客户 02 2026-12-20 CNY 112.86 未回签 查看详情",
+            "EC-ZX8UU5 草稿 UIQA530 测试客户 06 2026-12-20 CNY 154.50 未回签 查看详情"
+          ],
+          "pager": "共 21 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "listShot": "screenshots/sales-contracts-list-1280.png",
+    "detail": {
+      "title": "出口合同",
+      "url": "/sales/contracts/ac956e44-7378-44d5-a9dc-2fe54fc69c66?returnTo=%2Fsales%2Fcontracts",
+      "txt": "业务模块\n\n出口合同\n合同数\n21\n待审批\n0\n已审批\n0\n合同金额\nCNY 4,354.70\n预收款\nCNY 0.00\n合同明细\nEC-UH6NUT\n返回列表\n状态/回签\n草稿 / 未回签\n客户\nUIQA530 测试客户 01\n业务员\n系统管理员\n贸易条款\nFOB Ningbo\n付款条款\n仅模拟，不发生实际收付\n合同金额\nCNY 102.50\n已采购/已出货\n0 / 0\n来源报价\n未关联\n合同备注\n\nUIQA530-EC-01 仅隔离测试，不提交\n\n载入编辑\n审批人\n选择审批人\n提交审批\n审批通过\n导出 PDF\n打印单据\n作废合同\n客户回签\n回签人\n回签日期\n回签方式\n回签文件号\n回签备注\n登记回签\n预收款\n水单号\n收款日期\n金额\n付款方\n收款备注\n关联预收款\n商品编号\t商品名称\t条形码\t规格\t型号\t数量\t销售单价\t金额\t已采购\t已出货\n\n商品编号\n\t\n商品名称\n\t\n条形码\n\t\n规格\n\t\n型号\n\t\n数量\n\t\n销售单价\n\t\n金额\n\t\n已采购\n\t\n已出货\n\nUIQA530-P-01\tUIQA530 验收围巾 01\t-\t150×70 cm\tM01\t10 pcs\tCNY 10.25\tCNY 102.50\t0\t0\n暂无商品图片\n未采购数量\n10\n未出货金额\nCNY 102.50\n预收款合计\nCNY 0.00\n客户回签日\n-\n历史询报价参考\n0 条\n报价单\t客户\t日期\t金额\n\n报价单\n\t\n客户\n\t\n日期\n\t\n金额\n\n\n暂无历史询报价参考\n合同采购情况\n1 条\n商品编号\t商品名称\t合同数量\t已采购\t未采购\t状态\n\n商品编号\n\t\n商品名称\n\t\n合同数量\n\t\n已采购\n\t\n未采购\n\t\n状态\n\nUIQA530-P-01\tUIQA530 验收围巾 01\t10\t0\t10\t未开始\n合同出货情况\n1 条\n商品编号\t商品名称\t计划出运日\t合同数量\t已出货\t未出货\t未出货金额\t状态\n\n商品编号\n\t\n商品名称\n\t\n计划出运日\n\t\n合同数量\n\t\n已出货\n\t\n未出货\n\t\n未出货金额\n\t\n状态\n\nUIQA530-P-01\tUIQA530 验收围巾 01\t2026-12-20\t10\t0\t10\tCNY 102.50\t未开始\n回签记录\n0 条\n回签人\t回签日期\t方式\t文件号\t备注\n\n回签人\n\t\n回签日期\n\t\n方式\n\t\n文件号\n\t\n备注\n\n\n暂无回签记录\n预收款记录\n0 条\n水单号\t收款日期\t付款方\t金额\t备注\n\n水单号\n\t\n收款日期\n\t\n付款方\n\t\n金额\n\t\n备注\n\n\n暂无预收款记录",
+      "width": 1280,
+      "images": [],
+      "actions": [
+        [
+          "打印单据",
+          false
+        ]
+      ]
+    },
+    "detailShot": "screenshots/sales-contracts-document-1280.png",
+    "bottomShot": "screenshots/sales-contracts-bottom-1280.png",
+    "end": {
+      "title": "出口合同",
+      "url": "/sales/contracts/ac956e44-7378-44d5-a9dc-2fe54fc69c66?returnTo=%2Fsales%2Fcontracts",
+      "txt": "业务模块\n\n出口合同\n合同数\n21\n待审批\n0\n已审批\n0\n合同金额\nCNY 4,354.70\n预收款\nCNY 0.00\n合同明细\nEC-UH6NUT\n返回列表\n状态/回签\n草稿 / 未回签\n客户\nUIQA530 测试客户 01\n业务员\n系统管理员\n贸易条款\nFOB Ningbo\n付款条款\n仅模拟，不发生实际收付\n合同金额\nCNY 102.50\n已采购/已出货\n0 / 0\n来源报价\n未关联\n合同备注\n\nUIQA530-EC-01 仅隔离测试，不提交\n\n载入编辑\n审批人\n选择审批人\n提交审批\n审批通过\n导出 PDF\n打印单据\n作废合同\n客户回签\n回签人\n回签日期\n回签方式\n回签文件号\n回签备注\n登记回签\n预收款\n水单号\n收款日期\n金额\n付款方\n收款备注\n关联预收款\n商品编号\t商品名称\t条形码\t规格\t型号\t数量\t销售单价\t金额\t已采购\t已出货\n\n商品编号\n\t\n商品名称\n\t\n条形码\n\t\n规格\n\t\n型号\n\t\n数量\n\t\n销售单价\n\t\n金额\n\t\n已采购\n\t\n已出货\n\nUIQA530-P-01\tUIQA530 验收围巾 01\t-\t150×70 cm\tM01\t10 pcs\tCNY 10.25\tCNY 102.50\t0\t0\n暂无商品图片\n未采购数量\n10\n未出货金额\nCNY 102.50\n预收款合计\nCNY 0.00\n客户回签日\n-\n历史询报价参考\n0 条\n报价单\t客户\t日期\t金额\n\n报价单\n\t\n客户\n\t\n日期\n\t\n金额\n\n\n暂无历史询报价参考\n合同采购情况\n1 条\n商品编号\t商品名称\t合同数量\t已采购\t未采购\t状态\n\n商品编号\n\t\n商品名称\n\t\n合同数量\n\t\n已采购\n\t\n未采购\n\t\n状态\n\nUIQA530-P-01\tUIQA530 验收围巾 01\t10\t0\t10\t未开始\n合同出货情况\n1 条\n商品编号\t商品名称\t计划出运日\t合同数量\t已出货\t未出货\t未出货金额\t状态\n\n商品编号\n\t\n商品名称\n\t\n计划出运日\n\t\n合同数量\n\t\n已出货\n\t\n未出货\n\t\n未出货金额\n\t\n状态\n\nUIQA530-P-01\tUIQA530 验收围巾 01\t2026-12-20\t10\t0\t10\tCNY 102.50\t未开始\n回签记录\n0 条\n回签人\t回签日期\t方式\t文件号\t备注\n\n回签人\n\t\n回签日期\n\t\n方式\n\t\n文件号\n\t\n备注\n\n\n暂无回签记录\n预收款记录\n0 条\n水单号\t收款日期\t付款方\t金额\t备注\n\n水单号\n\t\n收款日期\n\t\n付款方\n\t\n金额\n\t\n备注\n\n\n暂无预收款记录",
+      "width": 1280,
+      "images": [],
+      "actions": [
+        [
+          "打印单据",
+          false
+        ]
+      ]
+    },
+    "result": "已取证",
+    "done": true
+  },
+  {
+    "route": "/sales/contracts",
+    "id": "关联图",
+    "view": [
+      390,
+      844
+    ],
+    "build": "index-C7Yo8kCm.js",
+    "time": "2026-12-18T08:14:38.315Z",
+    "code": "EC-UH6NUT",
+    "source": {
+      "route": "/sales/contracts",
+      "size": [
+        390,
+        844
+      ],
+      "body": "业务模块\n\n出口合同\n合同数\n21\n待审批\n0\n已审批\n0\n合同金额\nCNY 4,354.70\n预收款\nCNY 0.00\n合同列表\n合同搜索\n审批状态\n全部状态\n客户筛选\n从客户资料筛选\n查询\n新增合同\n合同号\t状态\t客户\t计划出运日\t金额\t回签\t入口\n\n合同号\n\t\n状态\n\t\n客户\n\t\n计划出运日\n\t\n金额\n\t\n回签\n\t\n入口\n\nEC-2BAY6Q\t草稿\tUIQA530 测试客户 08\t2026-12-20\tCNY 175.44\t未回签\t\n查看详情\n\nEC-2FPFG8\t草稿\tUIQA530 测试客户 17\t2026-12-20\tCNY 270.66\t未回签\t\n查看详情\n\nEC-7RB43J\t草稿\tUIQA530 测试客户 10\t2026-12-20\tCNY 196.46\t未回签\t\n查看详情\n\nEC-858N8K\t草稿\tUIQA530 测试客户 15\t2026-12-20\tCNY 249.36\t未回签\t\n查看详情\n\nEC-CVEUJZ\t草稿\tUIQA530 测试客户 21\t2026-12-20\tCNY 313.50\t未回签\t\n查看详情\n\nEC-FYT9VS\t草稿\tUIQA530 测试客户 18\t2026-12-20\tCNY 281.34\t未回签\t\n查看详情\n\nEC-JAD622\t草稿\tUIQA530 测试客户 12\t2026-12-20\tCNY 217.56\t未回签\t\n查看详情\n\nEC-M4MYMG\t草稿\tUIQA530 测试客户 19\t2026-12-20\tCNY 292.04\t未回签\t\n查看详情\n\nEC-M7M6EB\t草稿\tUIQA530 测试客户 20\t2026-12-20\tCNY 302.76\t未回签\t\n查看详情\n\nEC-PXCYSC\t草稿\tUIQA530 测试客户 09\t2026-12-20\tCNY 185.94\t未回签\t\n查看详情\n\nEC-QA4FBA\t草稿\tUIQA530 测试客户 05\t2026-12-20\tCNY 144.06\t未回签\t\n查看详情\n\nEC-QXFJQ8\t草稿\tUIQA530 测试客户 14\t2026-12-20\tCNY 238.74\t未回签\t\n查看详情\n\nEC-RZNEZR\t草稿\tUIQA530 测试客户 04\t2026-12-20\tCNY 133.64\t未回签\t\n查看详情\n\nEC-U2PZD2\t草稿\tUIQA530 测试客户 11\t2026-12-20\tCNY 207.00\t未回签\t\n查看详情\n\nEC-UH6NUT\t草稿\tUIQA530 测试客户 01\t2026-12-20\tCNY 102.50\t未回签\t\n查看详情\n\nEC-UQDDDX\t草稿\tUIQA530 测试客户 13\t2026-12-20\tCNY 228.14\t未回签\t\n查看详情\n\nEC-UTBYMV\t草稿\tUIQA530 测试客户 03\t2026-12-20\tCNY 123.24\t未回签\t\n查看详情\n\nEC-V7BM3X\t草稿\tUIQA530 测试客户 07\t2026-12-20\tCNY 164.96\t未回签\t\n查看详情\n\nEC-VB2ZHU\t草稿\tUIQA530 测试客户 16\t2026-12-20\tCNY 260.00\t未回签\t\n查看详情\n\nEC-WMTPCX\t草稿\tUIQA530 测试客户 02\t2026-12-20\tCNY 112.86\t未回签\t\n查看详情\n\nEC-ZX8UU5\t草稿\tUIQA530 测试客户 06\t2026-12-20\tCNY 154.50\t未回签\t\n查看详情\n共 21 条\n1",
+      "buttons": [
+        [
+          "通知",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "新增合同",
+          false
+        ],
+        [
+          "EC-2BAY6Q",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "EC-2FPFG8",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "EC-7RB43J",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "EC-858N8K",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "EC-CVEUJZ",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "EC-FYT9VS",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "EC-JAD622",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "EC-M4MYMG",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "EC-M7M6EB",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "EC-PXCYSC",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "EC-QA4FBA",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "EC-QXFJQ8",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "EC-RZNEZR",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "EC-U2PZD2",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "EC-UH6NUT",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "EC-UQDDDX",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "EC-UTBYMV",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "EC-V7BM3X",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "EC-VB2ZHU",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "EC-WMTPCX",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "EC-ZX8UU5",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "合同号",
+            "状态",
+            "客户",
+            "计划出运日",
+            "金额",
+            "回签",
+            "入口"
+          ],
+          "rows": [
+            "EC-2BAY6Q 草稿 UIQA530 测试客户 08 2026-12-20 CNY 175.44 未回签 查看详情",
+            "EC-2FPFG8 草稿 UIQA530 测试客户 17 2026-12-20 CNY 270.66 未回签 查看详情",
+            "EC-7RB43J 草稿 UIQA530 测试客户 10 2026-12-20 CNY 196.46 未回签 查看详情",
+            "EC-858N8K 草稿 UIQA530 测试客户 15 2026-12-20 CNY 249.36 未回签 查看详情",
+            "EC-CVEUJZ 草稿 UIQA530 测试客户 21 2026-12-20 CNY 313.50 未回签 查看详情",
+            "EC-FYT9VS 草稿 UIQA530 测试客户 18 2026-12-20 CNY 281.34 未回签 查看详情",
+            "EC-JAD622 草稿 UIQA530 测试客户 12 2026-12-20 CNY 217.56 未回签 查看详情",
+            "EC-M4MYMG 草稿 UIQA530 测试客户 19 2026-12-20 CNY 292.04 未回签 查看详情",
+            "EC-M7M6EB 草稿 UIQA530 测试客户 20 2026-12-20 CNY 302.76 未回签 查看详情",
+            "EC-PXCYSC 草稿 UIQA530 测试客户 09 2026-12-20 CNY 185.94 未回签 查看详情",
+            "EC-QA4FBA 草稿 UIQA530 测试客户 05 2026-12-20 CNY 144.06 未回签 查看详情",
+            "EC-QXFJQ8 草稿 UIQA530 测试客户 14 2026-12-20 CNY 238.74 未回签 查看详情",
+            "EC-RZNEZR 草稿 UIQA530 测试客户 04 2026-12-20 CNY 133.64 未回签 查看详情",
+            "EC-U2PZD2 草稿 UIQA530 测试客户 11 2026-12-20 CNY 207.00 未回签 查看详情",
+            "EC-UH6NUT 草稿 UIQA530 测试客户 01 2026-12-20 CNY 102.50 未回签 查看详情",
+            "EC-UQDDDX 草稿 UIQA530 测试客户 13 2026-12-20 CNY 228.14 未回签 查看详情",
+            "EC-UTBYMV 草稿 UIQA530 测试客户 03 2026-12-20 CNY 123.24 未回签 查看详情",
+            "EC-V7BM3X 草稿 UIQA530 测试客户 07 2026-12-20 CNY 164.96 未回签 查看详情",
+            "EC-VB2ZHU 草稿 UIQA530 测试客户 16 2026-12-20 CNY 260.00 未回签 查看详情",
+            "EC-WMTPCX 草稿 UIQA530 测试客户 02 2026-12-20 CNY 112.86 未回签 查看详情",
+            "EC-ZX8UU5 草稿 UIQA530 测试客户 06 2026-12-20 CNY 154.50 未回签 查看详情"
+          ],
+          "pager": "共 21 条\n1",
+          "sorting": 0
+        }
+      ]
+    },
+    "listShot": "screenshots/sales-contracts-list-390.png",
+    "detail": {
+      "title": "出口合同",
+      "url": "/sales/contracts/ac956e44-7378-44d5-a9dc-2fe54fc69c66?returnTo=%2Fsales%2Fcontracts",
+      "txt": "业务模块\n\n出口合同\n合同数\n21\n待审批\n0\n已审批\n0\n合同金额\nCNY 4,354.70\n预收款\nCNY 0.00\n合同明细\nEC-UH6NUT\n返回列表\n状态/回签\n草稿 / 未回签\n客户\nUIQA530 测试客户 01\n业务员\n系统管理员\n贸易条款\nFOB Ningbo\n付款条款\n仅模拟，不发生实际收付\n合同金额\nCNY 102.50\n已采购/已出货\n0 / 0\n来源报价\n未关联\n合同备注\n\nUIQA530-EC-01 仅隔离测试，不提交\n\n载入编辑\n审批人\n选择审批人\n提交审批\n审批通过\n导出 PDF\n打印单据\n作废合同\n客户回签\n回签人\n回签日期\n回签方式\n回签文件号\n回签备注\n登记回签\n预收款\n水单号\n收款日期\n金额\n付款方\n收款备注\n关联预收款\n商品编号\t商品名称\t条形码\t规格\t型号\t数量\t销售单价\t金额\t已采购\t已出货\n\n商品编号\n\t\n商品名称\n\t\n条形码\n\t\n规格\n\t\n型号\n\t\n数量\n\t\n销售单价\n\t\n金额\n\t\n已采购\n\t\n已出货\n\nUIQA530-P-01\tUIQA530 验收围巾 01\t-\t150×70 cm\tM01\t10 pcs\tCNY 10.25\tCNY 102.50\t0\t0\n暂无商品图片\n未采购数量\n10\n未出货金额\nCNY 102.50\n预收款合计\nCNY 0.00\n客户回签日\n-\n历史询报价参考\n0 条\n报价单\t客户\t日期\t金额\n\n报价单\n\t\n客户\n\t\n日期\n\t\n金额\n\n\n暂无历史询报价参考\n合同采购情况\n1 条\n商品编号\t商品名称\t合同数量\t已采购\t未采购\t状态\n\n商品编号\n\t\n商品名称\n\t\n合同数量\n\t\n已采购\n\t\n未采购\n\t\n状态\n\nUIQA530-P-01\tUIQA530 验收围巾 01\t10\t0\t10\t未开始\n合同出货情况\n1 条\n商品编号\t商品名称\t计划出运日\t合同数量\t已出货\t未出货\t未出货金额\t状态\n\n商品编号\n\t\n商品名称\n\t\n计划出运日\n\t\n合同数量\n\t\n已出货\n\t\n未出货\n\t\n未出货金额\n\t\n状态\n\nUIQA530-P-01\tUIQA530 验收围巾 01\t2026-12-20\t10\t0\t10\tCNY 102.50\t未开始\n回签记录\n0 条\n回签人\t回签日期\t方式\t文件号\t备注\n\n回签人\n\t\n回签日期\n\t\n方式\n\t\n文件号\n\t\n备注\n\n\n暂无回签记录\n预收款记录\n0 条\n水单号\t收款日期\t付款方\t金额\t备注\n\n水单号\n\t\n收款日期\n\t\n付款方\n\t\n金额\n\t\n备注\n\n\n暂无预收款记录",
+      "width": 390,
+      "images": [],
+      "actions": [
+        [
+          "打印单据",
+          false
+        ]
+      ]
+    },
+    "detailShot": "screenshots/sales-contracts-document-390.png",
+    "bottomShot": "screenshots/sales-contracts-bottom-390.png",
+    "end": {
+      "title": "出口合同",
+      "url": "/sales/contracts/ac956e44-7378-44d5-a9dc-2fe54fc69c66?returnTo=%2Fsales%2Fcontracts",
+      "txt": "业务模块\n\n出口合同\n合同数\n21\n待审批\n0\n已审批\n0\n合同金额\nCNY 4,354.70\n预收款\nCNY 0.00\n合同明细\nEC-UH6NUT\n返回列表\n状态/回签\n草稿 / 未回签\n客户\nUIQA530 测试客户 01\n业务员\n系统管理员\n贸易条款\nFOB Ningbo\n付款条款\n仅模拟，不发生实际收付\n合同金额\nCNY 102.50\n已采购/已出货\n0 / 0\n来源报价\n未关联\n合同备注\n\nUIQA530-EC-01 仅隔离测试，不提交\n\n载入编辑\n审批人\n选择审批人\n提交审批\n审批通过\n导出 PDF\n打印单据\n作废合同\n客户回签\n回签人\n回签日期\n回签方式\n回签文件号\n回签备注\n登记回签\n预收款\n水单号\n收款日期\n金额\n付款方\n收款备注\n关联预收款\n商品编号\t商品名称\t条形码\t规格\t型号\t数量\t销售单价\t金额\t已采购\t已出货\n\n商品编号\n\t\n商品名称\n\t\n条形码\n\t\n规格\n\t\n型号\n\t\n数量\n\t\n销售单价\n\t\n金额\n\t\n已采购\n\t\n已出货\n\nUIQA530-P-01\tUIQA530 验收围巾 01\t-\t150×70 cm\tM01\t10 pcs\tCNY 10.25\tCNY 102.50\t0\t0\n暂无商品图片\n未采购数量\n10\n未出货金额\nCNY 102.50\n预收款合计\nCNY 0.00\n客户回签日\n-\n历史询报价参考\n0 条\n报价单\t客户\t日期\t金额\n\n报价单\n\t\n客户\n\t\n日期\n\t\n金额\n\n\n暂无历史询报价参考\n合同采购情况\n1 条\n商品编号\t商品名称\t合同数量\t已采购\t未采购\t状态\n\n商品编号\n\t\n商品名称\n\t\n合同数量\n\t\n已采购\n\t\n未采购\n\t\n状态\n\nUIQA530-P-01\tUIQA530 验收围巾 01\t10\t0\t10\t未开始\n合同出货情况\n1 条\n商品编号\t商品名称\t计划出运日\t合同数量\t已出货\t未出货\t未出货金额\t状态\n\n商品编号\n\t\n商品名称\n\t\n计划出运日\n\t\n合同数量\n\t\n已出货\n\t\n未出货\n\t\n未出货金额\n\t\n状态\n\nUIQA530-P-01\tUIQA530 验收围巾 01\t2026-12-20\t10\t0\t10\tCNY 102.50\t未开始\n回签记录\n0 条\n回签人\t回签日期\t方式\t文件号\t备注\n\n回签人\n\t\n回签日期\n\t\n方式\n\t\n文件号\n\t\n备注\n\n\n暂无回签记录\n预收款记录\n0 条\n水单号\t收款日期\t付款方\t金额\t备注\n\n水单号\n\t\n收款日期\n\t\n付款方\n\t\n金额\n\t\n备注\n\n\n暂无预收款记录",
+      "width": 390,
+      "images": [],
+      "actions": [
+        [
+          "打印单据",
+          false
+        ]
+      ]
+    },
+    "result": "已取证",
+    "done": true
+  },
+  {
+    "route": "/masterdata/products",
+    "id": "关联图",
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-C7Yo8kCm.js",
+    "time": "2026-12-18T08:14:40.846Z",
+    "code": "UIQA530-P-01",
+    "source": {
+      "route": "/masterdata/products",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n商品资料\n商品\n21\n配件明细\n0\n有图商品\n1 件\n商品资料\n搜索\n状态\n全部状态\n新增商品\n导入\n导出\n\t编号\t中文名称\t英文名称\t海关编码\t单位\t状态\t配件\t入口\n\n\t\n编号\n\t\n中文名称\n\t\n英文名称\n\t\n海关编码\n\t\n单位\n\t\n状态\n\t\n配件\n\t\n入口\n\n\n\tUIQA530-P-21\tUIQA530 验收围巾 21\tUIQA530 Sample Scarf 21\t0000000000\tpcs\t启用\t0\t\n查看详情\n\n\n\tUIQA530-P-20\tUIQA530 验收围巾 20\tUIQA530 Sample Scarf 20\t0000000000\tpcs\t启用\t0\t\n查看详情\n\n\n\tUIQA530-P-19\tUIQA530 验收围巾 19\tUIQA530 Sample Scarf 19\t0000000000\tpcs\t启用\t0\t\n查看详情\n\n\n\tUIQA530-P-18\tUIQA530 验收围巾 18\tUIQA530 Sample Scarf 18\t0000000000\tpcs\t启用\t0\t\n查看详情\n\n\n\tUIQA530-P-17\tUIQA530 验收围巾 17\tUIQA530 Sample Scarf 17\t0000000000\tpcs\t启用\t0\t\n查看详情\n\n\n\tUIQA530-P-16\tUIQA530 验收围巾 16\tUIQA530 Sample Scarf 16\t0000000000\tpcs\t启用\t0\t\n查看详情\n\n\n\tUIQA530-P-15\tUIQA530 验收围巾 15\tUIQA530 Sample Scarf 15\t0000000000\tpcs\t启用\t0\t\n查看详情\n\n\n\tUIQA530-P-14\tUIQA530 验收围巾 14\tUIQA530 Sample Scarf 14\t0000000000\tpcs\t启用\t0\t\n查看详情\n\n\n\tUIQA530-P-13\tUIQA530 验收围巾 13\tUIQA530 Sample Scarf 13\t0000000000\tpcs\t启用\t0\t\n查看详情\n\n\n\tUIQA530-P-12\tUIQA530 验收围巾 12\tUIQA530 Sample Scarf 12\t0000000000\tpcs\t启用\t0\t\n查看详情\n\n\n\tUIQA530-P-11\tUIQA530 验收围巾 11\tUIQA530 Sample Scarf 11\t0000000000\tpcs\t启用\t0\t\n查看详情\n\n\n\tUIQA530-P-10\tUIQA530 验收围巾 10\tUIQA530 Sample Scarf 10\t0000000000\tpcs\t启用\t0\t\n查看详情\n\n\n\tUIQA530-P-09\tUIQA530 验收围巾 09\tUIQA530 Sample Scarf 09\t0000000000\tpcs\t启用\t0\t\n查看详情\n\n\n\tUIQA530-P-08\tUIQA530 验收围巾 08\tUIQA530 Sample Scarf 08\t0000000000\tpcs\t启用\t0\t\n查看详情\n\n\n\tUIQA530-P-07\tUIQA530 验收围巾 07\tUIQA530 Sample Scarf 07\t0000000000\tpcs\t启用\t0\t\n查看详情\n\n\n\tUIQA530-P-06\tUIQA530 验收围巾 06\tUIQA530 Sample Scarf 06\t0000000000\tpcs\t启用\t0\t\n查看详情\n\n\n\tUIQA530-P-05\tUIQA530 验收围巾 05\tUIQA530 Sample Scarf 05\t0000000000\tpcs\t启用\t0\t\n查看详情\n\n\n\tUIQA530-P-04\tUIQA530 验收围巾 04\tUIQA530 Sample Scarf 04\t0000000000\tpcs\t启用\t0\t\n查看详情\n\n\n\tUIQA530-P-03\tUIQA530 验收围巾 03\tUIQA530 Sample Scarf 03\t0000000000\tpcs\t启用\t0\t\n查看详情\n\n\n\tUIQA530-P-02\tUIQA530 验收围巾 02\tUIQA530 Sample Scarf 02\t0000000000\tpcs\t启用\t0\t\n查看详情\n\n\n\tUIQA530-P-01\tUIQA530 验收围巾 01\tUIQA530 Sample Scarf 01\t0000000000\tpcs\t启用\t0\t\n查看详情\n共 21 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "通知",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询商品",
+          false
+        ],
+        [
+          "新增商品",
+          false
+        ],
+        [
+          "导入",
+          false
+        ],
+        [
+          "导出",
+          false
+        ],
+        [
+          "设置列视图",
+          false
+        ],
+        [
+          "UIQA530-P-21",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "UIQA530-P-20",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "UIQA530-P-19",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "UIQA530-P-18",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "UIQA530-P-17",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "UIQA530-P-16",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "UIQA530-P-15",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "UIQA530-P-14",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "UIQA530-P-13",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "UIQA530-P-12",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "UIQA530-P-11",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "UIQA530-P-10",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "UIQA530-P-09",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "UIQA530-P-08",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "UIQA530-P-07",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "UIQA530-P-06",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "UIQA530-P-05",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "UIQA530-P-04",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "UIQA530-P-03",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "UIQA530-P-02",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "UIQA530-P-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "",
+            "编号",
+            "中文名称",
+            "英文名称",
+            "海关编码",
+            "单位",
+            "状态",
+            "配件",
+            "入口"
+          ],
+          "rows": [
+            "UIQA530-P-21 UIQA530 验收围巾 21 UIQA530 Sample Scarf 21 0000000000 pcs 启用 0 查看详情",
+            "UIQA530-P-20 UIQA530 验收围巾 20 UIQA530 Sample Scarf 20 0000000000 pcs 启用 0 查看详情",
+            "UIQA530-P-19 UIQA530 验收围巾 19 UIQA530 Sample Scarf 19 0000000000 pcs 启用 0 查看详情",
+            "UIQA530-P-18 UIQA530 验收围巾 18 UIQA530 Sample Scarf 18 0000000000 pcs 启用 0 查看详情",
+            "UIQA530-P-17 UIQA530 验收围巾 17 UIQA530 Sample Scarf 17 0000000000 pcs 启用 0 查看详情",
+            "UIQA530-P-16 UIQA530 验收围巾 16 UIQA530 Sample Scarf 16 0000000000 pcs 启用 0 查看详情",
+            "UIQA530-P-15 UIQA530 验收围巾 15 UIQA530 Sample Scarf 15 0000000000 pcs 启用 0 查看详情",
+            "UIQA530-P-14 UIQA530 验收围巾 14 UIQA530 Sample Scarf 14 0000000000 pcs 启用 0 查看详情",
+            "UIQA530-P-13 UIQA530 验收围巾 13 UIQA530 Sample Scarf 13 0000000000 pcs 启用 0 查看详情",
+            "UIQA530-P-12 UIQA530 验收围巾 12 UIQA530 Sample Scarf 12 0000000000 pcs 启用 0 查看详情",
+            "UIQA530-P-11 UIQA530 验收围巾 11 UIQA530 Sample Scarf 11 0000000000 pcs 启用 0 查看详情",
+            "UIQA530-P-10 UIQA530 验收围巾 10 UIQA530 Sample Scarf 10 0000000000 pcs 启用 0 查看详情",
+            "UIQA530-P-09 UIQA530 验收围巾 09 UIQA530 Sample Scarf 09 0000000000 pcs 启用 0 查看详情",
+            "UIQA530-P-08 UIQA530 验收围巾 08 UIQA530 Sample Scarf 08 0000000000 pcs 启用 0 查看详情",
+            "UIQA530-P-07 UIQA530 验收围巾 07 UIQA530 Sample Scarf 07 0000000000 pcs 启用 0 查看详情",
+            "UIQA530-P-06 UIQA530 验收围巾 06 UIQA530 Sample Scarf 06 0000000000 pcs 启用 0 查看详情",
+            "UIQA530-P-05 UIQA530 验收围巾 05 UIQA530 Sample Scarf 05 0000000000 pcs 启用 0 查看详情",
+            "UIQA530-P-04 UIQA530 验收围巾 04 UIQA530 Sample Scarf 04 0000000000 pcs 启用 0 查看详情",
+            "UIQA530-P-03 UIQA530 验收围巾 03 UIQA530 Sample Scarf 03 0000000000 pcs 启用 0 查看详情",
+            "UIQA530-P-02 UIQA530 验收围巾 02 UIQA530 Sample Scarf 02 0000000000 pcs 启用 0 查看详情",
+            "UIQA530-P-01 UIQA530 验收围巾 01 UIQA530 Sample Scarf 01 0000000000 pcs 启用 0 查看详情"
+          ],
+          "pager": "共 21 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "listShot": "screenshots/masterdata-products-list-1440.png",
+    "detail": {
+      "title": "商品资料",
+      "url": "/masterdata/products/889c872c-8c41-4fcc-a18f-606ad06c28ed",
+      "txt": "业务模块\n\n商品资料\n商品明细\n返回列表\n编辑商品\n停用\n商品图片\n共 3 张\nUIQA-C.png\n主图\nUIQA-A.png\nUIQA-B.png\n编号\nUIQA530-P-01\n中文名称\nUIQA530 验收围巾 01\n英文名称\nUIQA530 Sample Scarf 01\n规格/型号\n150×70 cm / M01\n海关编码\n0000000000\n税率/退税率\n0% / 0%\n状态\n启用\n包装资料\n隔离验收，不对外交易\n追加配件\n配件名称\t单耗\t单位\t默认供应商\t采购拆分\t操作\n\n\n暂无数据\n\n相关客户与交易\n客户\t合同数\t累计数量\t累计金额\t最近合同\nUIQA530 测试客户 01\t1\t10.0000\t102.50\t2026-12-04\n业务记录\n来源\t单号\t日期\t往来方\t数量\t金额\t摘要\n出口报价\tQT-XCGPKR\t2026-12-18\tUIQA530 测试客户 01\t3.0000 pcs\t0.03\t出口报价 QT-XCGPKR · UIQA530 测试客户 01（USD）\n采购询价\tPI-BTHC6A\t2026-12-18\t\t1.0000 pcs\t\t采购询价 PI-BTHC6A\n出口合同\tEC-UH6NUT\t2026-12-04\tUIQA530 测试客户 01\t10.0000 pcs\t102.50\t出口合同 EC-UH6NUT · UIQA530 测试客户 01（CNY）\n采购合同\tPC-FWJFPW\t2026-12-04\tUIQA530 测试供应商 01\t10.0000 pcs\t61.20\t采购合同 PC-FWJFPW · UIQA530 测试供应商 01（CNY）",
+      "width": 1440,
+      "images": [
+        [
+          "IMG",
+          "UIQA530 验收围巾 01 图片 第 1 张 UIQA-C.png",
+          640,
+          480,
+          null
+        ],
+        [
+          "IMG",
+          "UIQA530 验收围巾 01 图片 第 2 张 UIQA-A.png",
+          640,
+          480,
+          null
+        ],
+        [
+          "IMG",
+          "UIQA530 验收围巾 01 图片 第 3 张 UIQA-B.png",
+          640,
+          480,
+          null
+        ]
+      ],
+      "actions": [
+        [
+          "UIQA530 验收围巾 01 图片 第 1 张 UIQA-C.png",
+          null
+        ],
+        [
+          "UIQA530 验收围巾 01 图片 第 2 张 UIQA-A.png",
+          null
+        ],
+        [
+          "UIQA530 验收围巾 01 图片 第 3 张 UIQA-B.png",
+          null
+        ]
+      ]
+    },
+    "detailShot": "screenshots/masterdata-products-document-1440.png",
+    "gallery": [
+      [
+        "UIQA530 验收围巾 01 图片 第 1 张 UIQA-C.png",
+        640,
+        480,
+        97
+      ],
+      [
+        "UIQA530 验收围巾 01 图片 第 2 张 UIQA-A.png",
+        640,
+        480,
+        97
+      ],
+      [
+        "UIQA530 验收围巾 01 图片 第 3 张 UIQA-B.png",
+        640,
+        480,
+        97
+      ],
+      [
+        "UIQA530 验收围巾 01 图片 第 1 张 UIQA-C.png",
+        640,
+        480,
+        640
+      ]
+    ],
+    "originalShot": "screenshots/masterdata-products-large-1440.png",
+    "bottomShot": "screenshots/masterdata-products-bottom-1440.png",
+    "end": {
+      "title": "商品资料",
+      "url": "/masterdata/products/889c872c-8c41-4fcc-a18f-606ad06c28ed",
+      "txt": "业务模块\n\n商品资料\n商品明细\n返回列表\n编辑商品\n停用\n商品图片\n共 3 张\nUIQA-C.png\n主图\nUIQA-A.png\nUIQA-B.png\n编号\nUIQA530-P-01\n中文名称\nUIQA530 验收围巾 01\n英文名称\nUIQA530 Sample Scarf 01\n规格/型号\n150×70 cm / M01\n海关编码\n0000000000\n税率/退税率\n0% / 0%\n状态\n启用\n包装资料\n隔离验收，不对外交易\n追加配件\n配件名称\t单耗\t单位\t默认供应商\t采购拆分\t操作\n\n\n暂无数据\n\n相关客户与交易\n客户\t合同数\t累计数量\t累计金额\t最近合同\nUIQA530 测试客户 01\t1\t10.0000\t102.50\t2026-12-04\n业务记录\n来源\t单号\t日期\t往来方\t数量\t金额\t摘要\n出口报价\tQT-XCGPKR\t2026-12-18\tUIQA530 测试客户 01\t3.0000 pcs\t0.03\t出口报价 QT-XCGPKR · UIQA530 测试客户 01（USD）\n采购询价\tPI-BTHC6A\t2026-12-18\t\t1.0000 pcs\t\t采购询价 PI-BTHC6A\n出口合同\tEC-UH6NUT\t2026-12-04\tUIQA530 测试客户 01\t10.0000 pcs\t102.50\t出口合同 EC-UH6NUT · UIQA530 测试客户 01（CNY）\n采购合同\tPC-FWJFPW\t2026-12-04\tUIQA530 测试供应商 01\t10.0000 pcs\t61.20\t采购合同 PC-FWJFPW · UIQA530 测试供应商 01（CNY）",
+      "width": 1440,
+      "images": [
+        [
+          "IMG",
+          "UIQA530 验收围巾 01 图片 第 1 张 UIQA-C.png",
+          640,
+          480,
+          null
+        ],
+        [
+          "IMG",
+          "UIQA530 验收围巾 01 图片 第 2 张 UIQA-A.png",
+          640,
+          480,
+          null
+        ],
+        [
+          "IMG",
+          "UIQA530 验收围巾 01 图片 第 3 张 UIQA-B.png",
+          640,
+          480,
+          null
+        ]
+      ],
+      "actions": [
+        [
+          "UIQA530 验收围巾 01 图片 第 1 张 UIQA-C.png",
+          null
+        ],
+        [
+          "UIQA530 验收围巾 01 图片 第 2 张 UIQA-A.png",
+          null
+        ],
+        [
+          "UIQA530 验收围巾 01 图片 第 3 张 UIQA-B.png",
+          null
+        ]
+      ]
+    },
+    "result": "已取证",
+    "done": true
+  },
+  {
+    "route": "/masterdata/products",
+    "id": "关联图",
+    "view": [
+      1280,
+      720
+    ],
+    "build": "index-C7Yo8kCm.js",
+    "time": "2026-12-18T08:14:44.554Z",
+    "code": "UIQA530-P-01",
+    "source": {
+      "route": "/masterdata/products",
+      "size": [
+        1280,
+        720
+      ],
+      "body": "业务模块\n\n商品资料\n商品\n21\n配件明细\n0\n有图商品\n1 件\n商品资料\n搜索\n状态\n全部状态\n新增商品\n导入\n导出\n\t编号\t中文名称\t英文名称\t海关编码\t单位\t状态\t配件\t入口\n\n\t\n编号\n\t\n中文名称\n\t\n英文名称\n\t\n海关编码\n\t\n单位\n\t\n状态\n\t\n配件\n\t\n入口\n\n\n\tUIQA530-P-21\tUIQA530 验收围巾 21\tUIQA530 Sample Scarf 21\t0000000000\tpcs\t启用\t0\t\n查看详情\n\n\n\tUIQA530-P-20\tUIQA530 验收围巾 20\tUIQA530 Sample Scarf 20\t0000000000\tpcs\t启用\t0\t\n查看详情\n\n\n\tUIQA530-P-19\tUIQA530 验收围巾 19\tUIQA530 Sample Scarf 19\t0000000000\tpcs\t启用\t0\t\n查看详情\n\n\n\tUIQA530-P-18\tUIQA530 验收围巾 18\tUIQA530 Sample Scarf 18\t0000000000\tpcs\t启用\t0\t\n查看详情\n\n\n\tUIQA530-P-17\tUIQA530 验收围巾 17\tUIQA530 Sample Scarf 17\t0000000000\tpcs\t启用\t0\t\n查看详情\n\n\n\tUIQA530-P-16\tUIQA530 验收围巾 16\tUIQA530 Sample Scarf 16\t0000000000\tpcs\t启用\t0\t\n查看详情\n\n\n\tUIQA530-P-15\tUIQA530 验收围巾 15\tUIQA530 Sample Scarf 15\t0000000000\tpcs\t启用\t0\t\n查看详情\n\n\n\tUIQA530-P-14\tUIQA530 验收围巾 14\tUIQA530 Sample Scarf 14\t0000000000\tpcs\t启用\t0\t\n查看详情\n\n\n\tUIQA530-P-13\tUIQA530 验收围巾 13\tUIQA530 Sample Scarf 13\t0000000000\tpcs\t启用\t0\t\n查看详情\n\n\n\tUIQA530-P-12\tUIQA530 验收围巾 12\tUIQA530 Sample Scarf 12\t0000000000\tpcs\t启用\t0\t\n查看详情\n\n\n\tUIQA530-P-11\tUIQA530 验收围巾 11\tUIQA530 Sample Scarf 11\t0000000000\tpcs\t启用\t0\t\n查看详情\n\n\n\tUIQA530-P-10\tUIQA530 验收围巾 10\tUIQA530 Sample Scarf 10\t0000000000\tpcs\t启用\t0\t\n查看详情\n\n\n\tUIQA530-P-09\tUIQA530 验收围巾 09\tUIQA530 Sample Scarf 09\t0000000000\tpcs\t启用\t0\t\n查看详情\n\n\n\tUIQA530-P-08\tUIQA530 验收围巾 08\tUIQA530 Sample Scarf 08\t0000000000\tpcs\t启用\t0\t\n查看详情\n\n\n\tUIQA530-P-07\tUIQA530 验收围巾 07\tUIQA530 Sample Scarf 07\t0000000000\tpcs\t启用\t0\t\n查看详情\n\n\n\tUIQA530-P-06\tUIQA530 验收围巾 06\tUIQA530 Sample Scarf 06\t0000000000\tpcs\t启用\t0\t\n查看详情\n\n\n\tUIQA530-P-05\tUIQA530 验收围巾 05\tUIQA530 Sample Scarf 05\t0000000000\tpcs\t启用\t0\t\n查看详情\n\n\n\tUIQA530-P-04\tUIQA530 验收围巾 04\tUIQA530 Sample Scarf 04\t0000000000\tpcs\t启用\t0\t\n查看详情\n\n\n\tUIQA530-P-03\tUIQA530 验收围巾 03\tUIQA530 Sample Scarf 03\t0000000000\tpcs\t启用\t0\t\n查看详情\n\n\n\tUIQA530-P-02\tUIQA530 验收围巾 02\tUIQA530 Sample Scarf 02\t0000000000\tpcs\t启用\t0\t\n查看详情\n\n\n\tUIQA530-P-01\tUIQA530 验收围巾 01\tUIQA530 Sample Scarf 01\t0000000000\tpcs\t启用\t0\t\n查看详情\n共 21 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "通知",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询商品",
+          false
+        ],
+        [
+          "新增商品",
+          false
+        ],
+        [
+          "导入",
+          false
+        ],
+        [
+          "导出",
+          false
+        ],
+        [
+          "设置列视图",
+          false
+        ],
+        [
+          "UIQA530-P-21",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "UIQA530-P-20",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "UIQA530-P-19",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "UIQA530-P-18",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "UIQA530-P-17",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "UIQA530-P-16",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "UIQA530-P-15",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "UIQA530-P-14",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "UIQA530-P-13",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "UIQA530-P-12",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "UIQA530-P-11",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "UIQA530-P-10",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "UIQA530-P-09",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "UIQA530-P-08",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "UIQA530-P-07",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "UIQA530-P-06",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "UIQA530-P-05",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "UIQA530-P-04",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "UIQA530-P-03",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "UIQA530-P-02",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "UIQA530-P-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "",
+            "编号",
+            "中文名称",
+            "英文名称",
+            "海关编码",
+            "单位",
+            "状态",
+            "配件",
+            "入口"
+          ],
+          "rows": [
+            "UIQA530-P-21 UIQA530 验收围巾 21 UIQA530 Sample Scarf 21 0000000000 pcs 启用 0 查看详情",
+            "UIQA530-P-20 UIQA530 验收围巾 20 UIQA530 Sample Scarf 20 0000000000 pcs 启用 0 查看详情",
+            "UIQA530-P-19 UIQA530 验收围巾 19 UIQA530 Sample Scarf 19 0000000000 pcs 启用 0 查看详情",
+            "UIQA530-P-18 UIQA530 验收围巾 18 UIQA530 Sample Scarf 18 0000000000 pcs 启用 0 查看详情",
+            "UIQA530-P-17 UIQA530 验收围巾 17 UIQA530 Sample Scarf 17 0000000000 pcs 启用 0 查看详情",
+            "UIQA530-P-16 UIQA530 验收围巾 16 UIQA530 Sample Scarf 16 0000000000 pcs 启用 0 查看详情",
+            "UIQA530-P-15 UIQA530 验收围巾 15 UIQA530 Sample Scarf 15 0000000000 pcs 启用 0 查看详情",
+            "UIQA530-P-14 UIQA530 验收围巾 14 UIQA530 Sample Scarf 14 0000000000 pcs 启用 0 查看详情",
+            "UIQA530-P-13 UIQA530 验收围巾 13 UIQA530 Sample Scarf 13 0000000000 pcs 启用 0 查看详情",
+            "UIQA530-P-12 UIQA530 验收围巾 12 UIQA530 Sample Scarf 12 0000000000 pcs 启用 0 查看详情",
+            "UIQA530-P-11 UIQA530 验收围巾 11 UIQA530 Sample Scarf 11 0000000000 pcs 启用 0 查看详情",
+            "UIQA530-P-10 UIQA530 验收围巾 10 UIQA530 Sample Scarf 10 0000000000 pcs 启用 0 查看详情",
+            "UIQA530-P-09 UIQA530 验收围巾 09 UIQA530 Sample Scarf 09 0000000000 pcs 启用 0 查看详情",
+            "UIQA530-P-08 UIQA530 验收围巾 08 UIQA530 Sample Scarf 08 0000000000 pcs 启用 0 查看详情",
+            "UIQA530-P-07 UIQA530 验收围巾 07 UIQA530 Sample Scarf 07 0000000000 pcs 启用 0 查看详情",
+            "UIQA530-P-06 UIQA530 验收围巾 06 UIQA530 Sample Scarf 06 0000000000 pcs 启用 0 查看详情",
+            "UIQA530-P-05 UIQA530 验收围巾 05 UIQA530 Sample Scarf 05 0000000000 pcs 启用 0 查看详情",
+            "UIQA530-P-04 UIQA530 验收围巾 04 UIQA530 Sample Scarf 04 0000000000 pcs 启用 0 查看详情",
+            "UIQA530-P-03 UIQA530 验收围巾 03 UIQA530 Sample Scarf 03 0000000000 pcs 启用 0 查看详情",
+            "UIQA530-P-02 UIQA530 验收围巾 02 UIQA530 Sample Scarf 02 0000000000 pcs 启用 0 查看详情",
+            "UIQA530-P-01 UIQA530 验收围巾 01 UIQA530 Sample Scarf 01 0000000000 pcs 启用 0 查看详情"
+          ],
+          "pager": "共 21 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "listShot": "screenshots/masterdata-products-list-1280.png",
+    "detail": {
+      "title": "商品资料",
+      "url": "/masterdata/products/889c872c-8c41-4fcc-a18f-606ad06c28ed",
+      "txt": "业务模块\n\n商品资料\n商品明细\n返回列表\n编辑商品\n停用\n商品图片\n共 3 张\nUIQA-C.png\n主图\nUIQA-A.png\nUIQA-B.png\n编号\nUIQA530-P-01\n中文名称\nUIQA530 验收围巾 01\n英文名称\nUIQA530 Sample Scarf 01\n规格/型号\n150×70 cm / M01\n海关编码\n0000000000\n税率/退税率\n0% / 0%\n状态\n启用\n包装资料\n隔离验收，不对外交易\n追加配件\n配件名称\t单耗\t单位\t默认供应商\t采购拆分\t操作\n\n\n暂无数据\n\n相关客户与交易\n客户\t合同数\t累计数量\t累计金额\t最近合同\nUIQA530 测试客户 01\t1\t10.0000\t102.50\t2026-12-04\n业务记录\n来源\t单号\t日期\t往来方\t数量\t金额\t摘要\n出口报价\tQT-XCGPKR\t2026-12-18\tUIQA530 测试客户 01\t3.0000 pcs\t0.03\t出口报价 QT-XCGPKR · UIQA530 测试客户 01（USD）\n采购询价\tPI-BTHC6A\t2026-12-18\t\t1.0000 pcs\t\t采购询价 PI-BTHC6A\n出口合同\tEC-UH6NUT\t2026-12-04\tUIQA530 测试客户 01\t10.0000 pcs\t102.50\t出口合同 EC-UH6NUT · UIQA530 测试客户 01（CNY）\n采购合同\tPC-FWJFPW\t2026-12-04\tUIQA530 测试供应商 01\t10.0000 pcs\t61.20\t采购合同 PC-FWJFPW · UIQA530 测试供应商 01（CNY）",
+      "width": 1280,
+      "images": [
+        [
+          "IMG",
+          "UIQA530 验收围巾 01 图片 第 1 张 UIQA-C.png",
+          640,
+          480,
+          null
+        ],
+        [
+          "IMG",
+          "UIQA530 验收围巾 01 图片 第 2 张 UIQA-A.png",
+          640,
+          480,
+          null
+        ],
+        [
+          "IMG",
+          "UIQA530 验收围巾 01 图片 第 3 张 UIQA-B.png",
+          640,
+          480,
+          null
+        ]
+      ],
+      "actions": [
+        [
+          "UIQA530 验收围巾 01 图片 第 1 张 UIQA-C.png",
+          null
+        ],
+        [
+          "UIQA530 验收围巾 01 图片 第 2 张 UIQA-A.png",
+          null
+        ],
+        [
+          "UIQA530 验收围巾 01 图片 第 3 张 UIQA-B.png",
+          null
+        ]
+      ]
+    },
+    "detailShot": "screenshots/masterdata-products-document-1280.png",
+    "gallery": [
+      [
+        "UIQA530 验收围巾 01 图片 第 1 张 UIQA-C.png",
+        640,
+        480,
+        126
+      ],
+      [
+        "UIQA530 验收围巾 01 图片 第 2 张 UIQA-A.png",
+        640,
+        480,
+        126
+      ],
+      [
+        "UIQA530 验收围巾 01 图片 第 3 张 UIQA-B.png",
+        640,
+        480,
+        126
+      ],
+      [
+        "UIQA530 验收围巾 01 图片 第 1 张 UIQA-C.png",
+        640,
+        480,
+        640
+      ]
+    ],
+    "originalShot": "screenshots/masterdata-products-large-1280.png",
+    "bottomShot": "screenshots/masterdata-products-bottom-1280.png",
+    "end": {
+      "title": "商品资料",
+      "url": "/masterdata/products/889c872c-8c41-4fcc-a18f-606ad06c28ed",
+      "txt": "业务模块\n\n商品资料\n商品明细\n返回列表\n编辑商品\n停用\n商品图片\n共 3 张\nUIQA-C.png\n主图\nUIQA-A.png\nUIQA-B.png\n编号\nUIQA530-P-01\n中文名称\nUIQA530 验收围巾 01\n英文名称\nUIQA530 Sample Scarf 01\n规格/型号\n150×70 cm / M01\n海关编码\n0000000000\n税率/退税率\n0% / 0%\n状态\n启用\n包装资料\n隔离验收，不对外交易\n追加配件\n配件名称\t单耗\t单位\t默认供应商\t采购拆分\t操作\n\n\n暂无数据\n\n相关客户与交易\n客户\t合同数\t累计数量\t累计金额\t最近合同\nUIQA530 测试客户 01\t1\t10.0000\t102.50\t2026-12-04\n业务记录\n来源\t单号\t日期\t往来方\t数量\t金额\t摘要\n出口报价\tQT-XCGPKR\t2026-12-18\tUIQA530 测试客户 01\t3.0000 pcs\t0.03\t出口报价 QT-XCGPKR · UIQA530 测试客户 01（USD）\n采购询价\tPI-BTHC6A\t2026-12-18\t\t1.0000 pcs\t\t采购询价 PI-BTHC6A\n出口合同\tEC-UH6NUT\t2026-12-04\tUIQA530 测试客户 01\t10.0000 pcs\t102.50\t出口合同 EC-UH6NUT · UIQA530 测试客户 01（CNY）\n采购合同\tPC-FWJFPW\t2026-12-04\tUIQA530 测试供应商 01\t10.0000 pcs\t61.20\t采购合同 PC-FWJFPW · UIQA530 测试供应商 01（CNY）",
+      "width": 1280,
+      "images": [
+        [
+          "IMG",
+          "UIQA530 验收围巾 01 图片 第 1 张 UIQA-C.png",
+          640,
+          480,
+          null
+        ],
+        [
+          "IMG",
+          "UIQA530 验收围巾 01 图片 第 2 张 UIQA-A.png",
+          640,
+          480,
+          null
+        ],
+        [
+          "IMG",
+          "UIQA530 验收围巾 01 图片 第 3 张 UIQA-B.png",
+          640,
+          480,
+          null
+        ]
+      ],
+      "actions": [
+        [
+          "UIQA530 验收围巾 01 图片 第 1 张 UIQA-C.png",
+          null
+        ],
+        [
+          "UIQA530 验收围巾 01 图片 第 2 张 UIQA-A.png",
+          null
+        ],
+        [
+          "UIQA530 验收围巾 01 图片 第 3 张 UIQA-B.png",
+          null
+        ]
+      ]
+    },
+    "result": "已取证",
+    "done": true
+  },
+  {
+    "route": "/masterdata/products",
+    "id": "关联图",
+    "view": [
+      390,
+      844
+    ],
+    "build": "index-C7Yo8kCm.js",
+    "time": "2026-12-18T08:14:48.203Z",
+    "code": "UIQA530-P-01",
+    "source": {
+      "route": "/masterdata/products",
+      "size": [
+        390,
+        844
+      ],
+      "body": "业务模块\n\n商品资料\n商品\n21\n配件明细\n0\n有图商品\n1 件\n商品资料\n搜索\n状态\n全部状态\n新增商品\n导入\n导出\n\t编号\t中文名称\t英文名称\t海关编码\t单位\t状态\t配件\t入口\n\n\t\n编号\n\t\n中文名称\n\t\n英文名称\n\t\n海关编码\n\t\n单位\n\t\n状态\n\t\n配件\n\t\n入口\n\n\n\tUIQA530-P-21\tUIQA530 验收围巾 21\tUIQA530 Sample Scarf 21\t0000000000\tpcs\t启用\t0\t\n查看详情\n\n\n\tUIQA530-P-20\tUIQA530 验收围巾 20\tUIQA530 Sample Scarf 20\t0000000000\tpcs\t启用\t0\t\n查看详情\n\n\n\tUIQA530-P-19\tUIQA530 验收围巾 19\tUIQA530 Sample Scarf 19\t0000000000\tpcs\t启用\t0\t\n查看详情\n\n\n\tUIQA530-P-18\tUIQA530 验收围巾 18\tUIQA530 Sample Scarf 18\t0000000000\tpcs\t启用\t0\t\n查看详情\n\n\n\tUIQA530-P-17\tUIQA530 验收围巾 17\tUIQA530 Sample Scarf 17\t0000000000\tpcs\t启用\t0\t\n查看详情\n\n\n\tUIQA530-P-16\tUIQA530 验收围巾 16\tUIQA530 Sample Scarf 16\t0000000000\tpcs\t启用\t0\t\n查看详情\n\n\n\tUIQA530-P-15\tUIQA530 验收围巾 15\tUIQA530 Sample Scarf 15\t0000000000\tpcs\t启用\t0\t\n查看详情\n\n\n\tUIQA530-P-14\tUIQA530 验收围巾 14\tUIQA530 Sample Scarf 14\t0000000000\tpcs\t启用\t0\t\n查看详情\n\n\n\tUIQA530-P-13\tUIQA530 验收围巾 13\tUIQA530 Sample Scarf 13\t0000000000\tpcs\t启用\t0\t\n查看详情\n\n\n\tUIQA530-P-12\tUIQA530 验收围巾 12\tUIQA530 Sample Scarf 12\t0000000000\tpcs\t启用\t0\t\n查看详情\n\n\n\tUIQA530-P-11\tUIQA530 验收围巾 11\tUIQA530 Sample Scarf 11\t0000000000\tpcs\t启用\t0\t\n查看详情\n\n\n\tUIQA530-P-10\tUIQA530 验收围巾 10\tUIQA530 Sample Scarf 10\t0000000000\tpcs\t启用\t0\t\n查看详情\n\n\n\tUIQA530-P-09\tUIQA530 验收围巾 09\tUIQA530 Sample Scarf 09\t0000000000\tpcs\t启用\t0\t\n查看详情\n\n\n\tUIQA530-P-08\tUIQA530 验收围巾 08\tUIQA530 Sample Scarf 08\t0000000000\tpcs\t启用\t0\t\n查看详情\n\n\n\tUIQA530-P-07\tUIQA530 验收围巾 07\tUIQA530 Sample Scarf 07\t0000000000\tpcs\t启用\t0\t\n查看详情\n\n\n\tUIQA530-P-06\tUIQA530 验收围巾 06\tUIQA530 Sample Scarf 06\t0000000000\tpcs\t启用\t0\t\n查看详情\n\n\n\tUIQA530-P-05\tUIQA530 验收围巾 05\tUIQA530 Sample Scarf 05\t0000000000\tpcs\t启用\t0\t\n查看详情\n\n\n\tUIQA530-P-04\tUIQA530 验收围巾 04\tUIQA530 Sample Scarf 04\t0000000000\tpcs\t启用\t0\t\n查看详情\n\n\n\tUIQA530-P-03\tUIQA530 验收围巾 03\tUIQA530 Sample Scarf 03\t0000000000\tpcs\t启用\t0\t\n查看详情\n\n\n\tUIQA530-P-02\tUIQA530 验收围巾 02\tUIQA530 Sample Scarf 02\t0000000000\tpcs\t启用\t0\t\n查看详情\n\n\n\tUIQA530-P-01\tUIQA530 验收围巾 01\tUIQA530 Sample Scarf 01\t0000000000\tpcs\t启用\t0\t\n查看详情\n共 21 条\n1",
+      "buttons": [
+        [
+          "通知",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询商品",
+          false
+        ],
+        [
+          "新增商品",
+          false
+        ],
+        [
+          "导入",
+          false
+        ],
+        [
+          "导出",
+          false
+        ],
+        [
+          "设置列视图",
+          false
+        ],
+        [
+          "UIQA530-P-21",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "UIQA530-P-20",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "UIQA530-P-19",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "UIQA530-P-18",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "UIQA530-P-17",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "UIQA530-P-16",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "UIQA530-P-15",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "UIQA530-P-14",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "UIQA530-P-13",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "UIQA530-P-12",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "UIQA530-P-11",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "UIQA530-P-10",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "UIQA530-P-09",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "UIQA530-P-08",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "UIQA530-P-07",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "UIQA530-P-06",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "UIQA530-P-05",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "UIQA530-P-04",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "UIQA530-P-03",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "UIQA530-P-02",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "UIQA530-P-01",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "",
+            "编号",
+            "中文名称",
+            "英文名称",
+            "海关编码",
+            "单位",
+            "状态",
+            "配件",
+            "入口"
+          ],
+          "rows": [
+            "UIQA530-P-21 UIQA530 验收围巾 21 UIQA530 Sample Scarf 21 0000000000 pcs 启用 0 查看详情",
+            "UIQA530-P-20 UIQA530 验收围巾 20 UIQA530 Sample Scarf 20 0000000000 pcs 启用 0 查看详情",
+            "UIQA530-P-19 UIQA530 验收围巾 19 UIQA530 Sample Scarf 19 0000000000 pcs 启用 0 查看详情",
+            "UIQA530-P-18 UIQA530 验收围巾 18 UIQA530 Sample Scarf 18 0000000000 pcs 启用 0 查看详情",
+            "UIQA530-P-17 UIQA530 验收围巾 17 UIQA530 Sample Scarf 17 0000000000 pcs 启用 0 查看详情",
+            "UIQA530-P-16 UIQA530 验收围巾 16 UIQA530 Sample Scarf 16 0000000000 pcs 启用 0 查看详情",
+            "UIQA530-P-15 UIQA530 验收围巾 15 UIQA530 Sample Scarf 15 0000000000 pcs 启用 0 查看详情",
+            "UIQA530-P-14 UIQA530 验收围巾 14 UIQA530 Sample Scarf 14 0000000000 pcs 启用 0 查看详情",
+            "UIQA530-P-13 UIQA530 验收围巾 13 UIQA530 Sample Scarf 13 0000000000 pcs 启用 0 查看详情",
+            "UIQA530-P-12 UIQA530 验收围巾 12 UIQA530 Sample Scarf 12 0000000000 pcs 启用 0 查看详情",
+            "UIQA530-P-11 UIQA530 验收围巾 11 UIQA530 Sample Scarf 11 0000000000 pcs 启用 0 查看详情",
+            "UIQA530-P-10 UIQA530 验收围巾 10 UIQA530 Sample Scarf 10 0000000000 pcs 启用 0 查看详情",
+            "UIQA530-P-09 UIQA530 验收围巾 09 UIQA530 Sample Scarf 09 0000000000 pcs 启用 0 查看详情",
+            "UIQA530-P-08 UIQA530 验收围巾 08 UIQA530 Sample Scarf 08 0000000000 pcs 启用 0 查看详情",
+            "UIQA530-P-07 UIQA530 验收围巾 07 UIQA530 Sample Scarf 07 0000000000 pcs 启用 0 查看详情",
+            "UIQA530-P-06 UIQA530 验收围巾 06 UIQA530 Sample Scarf 06 0000000000 pcs 启用 0 查看详情",
+            "UIQA530-P-05 UIQA530 验收围巾 05 UIQA530 Sample Scarf 05 0000000000 pcs 启用 0 查看详情",
+            "UIQA530-P-04 UIQA530 验收围巾 04 UIQA530 Sample Scarf 04 0000000000 pcs 启用 0 查看详情",
+            "UIQA530-P-03 UIQA530 验收围巾 03 UIQA530 Sample Scarf 03 0000000000 pcs 启用 0 查看详情",
+            "UIQA530-P-02 UIQA530 验收围巾 02 UIQA530 Sample Scarf 02 0000000000 pcs 启用 0 查看详情",
+            "UIQA530-P-01 UIQA530 验收围巾 01 UIQA530 Sample Scarf 01 0000000000 pcs 启用 0 查看详情"
+          ],
+          "pager": "共 21 条\n1",
+          "sorting": 0
+        }
+      ]
+    },
+    "listShot": "screenshots/masterdata-products-list-390.png",
+    "detail": {
+      "title": "商品资料",
+      "url": "/masterdata/products/889c872c-8c41-4fcc-a18f-606ad06c28ed",
+      "txt": "业务模块\n\n商品资料\n商品明细\n返回列表\n编辑商品\n停用\n商品图片\n共 3 张\nUIQA-C.png\n主图\nUIQA-A.png\nUIQA-B.png\n编号\nUIQA530-P-01\n中文名称\nUIQA530 验收围巾 01\n英文名称\nUIQA530 Sample Scarf 01\n规格/型号\n150×70 cm / M01\n海关编码\n0000000000\n税率/退税率\n0% / 0%\n状态\n启用\n包装资料\n隔离验收，不对外交易\n追加配件\n配件名称\t单耗\t单位\t默认供应商\t采购拆分\t操作\n\n\n暂无数据\n\n相关客户与交易\n客户\t合同数\t累计数量\t累计金额\t最近合同\nUIQA530 测试客户 01\t1\t10.0000\t102.50\t2026-12-04\n业务记录\n来源\t单号\t日期\t往来方\t数量\t金额\t摘要\n出口报价\tQT-XCGPKR\t2026-12-18\tUIQA530 测试客户 01\t3.0000 pcs\t0.03\t出口报价 QT-XCGPKR · UIQA530 测试客户 01（USD）\n采购询价\tPI-BTHC6A\t2026-12-18\t\t1.0000 pcs\t\t采购询价 PI-BTHC6A\n出口合同\tEC-UH6NUT\t2026-12-04\tUIQA530 测试客户 01\t10.0000 pcs\t102.50\t出口合同 EC-UH6NUT · UIQA530 测试客户 01（CNY）\n采购合同\tPC-FWJFPW\t2026-12-04\tUIQA530 测试供应商 01\t10.0000 pcs\t61.20\t采购合同 PC-FWJFPW · UIQA530 测试供应商 01（CNY）",
+      "width": 390,
+      "images": [
+        [
+          "IMG",
+          "UIQA530 验收围巾 01 图片 第 1 张 UIQA-C.png",
+          640,
+          480,
+          null
+        ],
+        [
+          "IMG",
+          "UIQA530 验收围巾 01 图片 第 2 张 UIQA-A.png",
+          640,
+          480,
+          null
+        ],
+        [
+          "IMG",
+          "UIQA530 验收围巾 01 图片 第 3 张 UIQA-B.png",
+          640,
+          480,
+          null
+        ]
+      ],
+      "actions": [
+        [
+          "UIQA530 验收围巾 01 图片 第 1 张 UIQA-C.png",
+          null
+        ],
+        [
+          "UIQA530 验收围巾 01 图片 第 2 张 UIQA-A.png",
+          null
+        ],
+        [
+          "UIQA530 验收围巾 01 图片 第 3 张 UIQA-B.png",
+          null
+        ]
+      ]
+    },
+    "detailShot": "screenshots/masterdata-products-document-390.png",
+    "gallery": [
+      [
+        "UIQA530 验收围巾 01 图片 第 1 张 UIQA-C.png",
+        640,
+        480,
+        144
+      ],
+      [
+        "UIQA530 验收围巾 01 图片 第 2 张 UIQA-A.png",
+        640,
+        480,
+        144
+      ],
+      [
+        "UIQA530 验收围巾 01 图片 第 3 张 UIQA-B.png",
+        640,
+        480,
+        144
+      ],
+      [
+        "UIQA530 验收围巾 01 图片 第 1 张 UIQA-C.png",
+        640,
+        480,
+        390
+      ]
+    ],
+    "originalShot": "screenshots/masterdata-products-large-390.png",
+    "bottomShot": "screenshots/masterdata-products-bottom-390.png",
+    "end": {
+      "title": "商品资料",
+      "url": "/masterdata/products/889c872c-8c41-4fcc-a18f-606ad06c28ed",
+      "txt": "业务模块\n\n商品资料\n商品明细\n返回列表\n编辑商品\n停用\n商品图片\n共 3 张\nUIQA-C.png\n主图\nUIQA-A.png\nUIQA-B.png\n编号\nUIQA530-P-01\n中文名称\nUIQA530 验收围巾 01\n英文名称\nUIQA530 Sample Scarf 01\n规格/型号\n150×70 cm / M01\n海关编码\n0000000000\n税率/退税率\n0% / 0%\n状态\n启用\n包装资料\n隔离验收，不对外交易\n追加配件\n配件名称\t单耗\t单位\t默认供应商\t采购拆分\t操作\n\n\n暂无数据\n\n相关客户与交易\n客户\t合同数\t累计数量\t累计金额\t最近合同\nUIQA530 测试客户 01\t1\t10.0000\t102.50\t2026-12-04\n业务记录\n来源\t单号\t日期\t往来方\t数量\t金额\t摘要\n出口报价\tQT-XCGPKR\t2026-12-18\tUIQA530 测试客户 01\t3.0000 pcs\t0.03\t出口报价 QT-XCGPKR · UIQA530 测试客户 01（USD）\n采购询价\tPI-BTHC6A\t2026-12-18\t\t1.0000 pcs\t\t采购询价 PI-BTHC6A\n出口合同\tEC-UH6NUT\t2026-12-04\tUIQA530 测试客户 01\t10.0000 pcs\t102.50\t出口合同 EC-UH6NUT · UIQA530 测试客户 01（CNY）\n采购合同\tPC-FWJFPW\t2026-12-04\tUIQA530 测试供应商 01\t10.0000 pcs\t61.20\t采购合同 PC-FWJFPW · UIQA530 测试供应商 01（CNY）",
+      "width": 390,
+      "images": [
+        [
+          "IMG",
+          "UIQA530 验收围巾 01 图片 第 1 张 UIQA-C.png",
+          640,
+          480,
+          null
+        ],
+        [
+          "IMG",
+          "UIQA530 验收围巾 01 图片 第 2 张 UIQA-A.png",
+          640,
+          480,
+          null
+        ],
+        [
+          "IMG",
+          "UIQA530 验收围巾 01 图片 第 3 张 UIQA-B.png",
+          640,
+          480,
+          null
+        ]
+      ],
+      "actions": [
+        [
+          "UIQA530 验收围巾 01 图片 第 1 张 UIQA-C.png",
+          null
+        ],
+        [
+          "UIQA530 验收围巾 01 图片 第 2 张 UIQA-A.png",
+          null
+        ],
+        [
+          "UIQA530 验收围巾 01 图片 第 3 张 UIQA-B.png",
+          null
+        ]
+      ]
+    },
+    "result": "已取证",
+    "done": true
+  }
+]

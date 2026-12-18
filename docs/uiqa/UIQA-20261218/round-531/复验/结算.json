@@ -1,0 +1,515 @@
+[
+  {
+    "route": "/finance/settlement",
+    "id": "D09",
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T10:22:25.323Z",
+    "list": {
+      "route": "/finance/settlement",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n结算核算\n财务结算列表\n结算搜索\n出运单号\n查询\n新增结算\n锁定结算 0 单\nUSD 0.00\n毛利 USD 0.00\n结算单\t出运单\t客户\t结算日\t收入\t采购成本\t退税\t杂费\t合作伙伴费\t手工成本\t毛利\t毛利率\t状态\n\n结算单\n\t\n出运单\n\t\n客户\n\t\n结算日\n\t\n收入\n\t\n采购成本\n\t\n退税\n\t\n杂费\n\t\n合作伙伴费\n\t\n手工成本\n\t\n毛利\n\t\n毛利率\n\t\n状态\n\n\n\n暂无数据\n\n完成首次录入后，这里会显示对应记录\n\n利润核算表\n核算搜索\n出运单号\n查询\n核算单票 0 单\nUSD 0.00\n按结算锁定口径展开成本明细\n\t结算单\t出运单\t客户\t收入\t总成本\t退税\t毛利\t毛利率\n\n \n\t\n结算单\n\t\n出运单\n\t\n客户\n\t\n收入\n\t\n总成本\n\t\n退税\n\t\n毛利\n\t\n毛利率\n\n\n\n暂无数据\n\n完成首次录入后，这里会显示对应记录",
+      "buttons": [
+        [
+          "通知",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "新增结算",
+          false
+        ],
+        [
+          "查询",
+          false
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "结算单",
+            "出运单",
+            "客户",
+            "结算日",
+            "收入",
+            "采购成本",
+            "退税",
+            "杂费",
+            "合作伙伴费",
+            "手工成本",
+            "毛利",
+            "毛利率",
+            "状态"
+          ],
+          "rows": [],
+          "sorting": 0
+        },
+        {
+          "heads": [
+            "",
+            "结算单",
+            "出运单",
+            "客户",
+            "收入",
+            "总成本",
+            "退税",
+            "毛利",
+            "毛利率"
+          ],
+          "rows": [],
+          "sorting": 0
+        }
+      ]
+    },
+    "filled": {
+      "text": "单票结算锁定\n结算单号\n出运单号\n搜索出运单号或客户\n结算日期\n备注\n取消\n锁定结算",
+      "note": "UIQA531-LOCAL-1440",
+      "invalid": "false",
+      "active": false,
+      "online": true,
+      "width": 1440
+    },
+    "filledShot": "screenshots/settlement-filled-1440.png",
+    "errorState": {
+      "text": "单票结算锁定\n结算单号\n出运单号\n搜索出运单号或客户\n请选择出运单\n结算日期\n备注\n取消\n锁定结算",
+      "note": "UIQA531-LOCAL-1440",
+      "invalid": "true",
+      "active": true,
+      "online": false,
+      "width": 1440
+    },
+    "errorStateShot": "screenshots/settlement-errorState-1440.png",
+    "blur": {
+      "text": "单票结算锁定\n结算单号\n出运单号\n搜索出运单号或客户\n请选择出运单\n结算日期\n备注\n取消\n锁定结算",
+      "note": "UIQA531-LOCAL-1440",
+      "invalid": "true",
+      "active": false,
+      "online": false,
+      "width": 1440
+    },
+    "blurShot": "screenshots/settlement-blur-1440.png",
+    "after": {
+      "route": "/finance/settlement",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n结算核算\n财务结算列表\n结算搜索\n出运单号\n查询\n新增结算\n锁定结算 0 单\nUSD 0.00\n毛利 USD 0.00\n结算单\t出运单\t客户\t结算日\t收入\t采购成本\t退税\t杂费\t合作伙伴费\t手工成本\t毛利\t毛利率\t状态\n\n结算单\n\t\n出运单\n\t\n客户\n\t\n结算日\n\t\n收入\n\t\n采购成本\n\t\n退税\n\t\n杂费\n\t\n合作伙伴费\n\t\n手工成本\n\t\n毛利\n\t\n毛利率\n\t\n状态\n\n\n\n暂无数据\n\n完成首次录入后，这里会显示对应记录\n\n利润核算表\n核算搜索\n出运单号\n查询\n核算单票 0 单\nUSD 0.00\n按结算锁定口径展开成本明细\n\t结算单\t出运单\t客户\t收入\t总成本\t退税\t毛利\t毛利率\n\n \n\t\n结算单\n\t\n出运单\n\t\n客户\n\t\n收入\n\t\n总成本\n\t\n退税\n\t\n毛利\n\t\n毛利率\n\n\n\n暂无数据\n\n完成首次录入后，这里会显示对应记录",
+      "buttons": [
+        [
+          "通知",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "新增结算",
+          false
+        ],
+        [
+          "查询",
+          false
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "结算单",
+            "出运单",
+            "客户",
+            "结算日",
+            "收入",
+            "采购成本",
+            "退税",
+            "杂费",
+            "合作伙伴费",
+            "手工成本",
+            "毛利",
+            "毛利率",
+            "状态"
+          ],
+          "rows": [],
+          "sorting": 0
+        },
+        {
+          "heads": [
+            "",
+            "结算单",
+            "出运单",
+            "客户",
+            "收入",
+            "总成本",
+            "退税",
+            "毛利",
+            "毛利率"
+          ],
+          "rows": [],
+          "sorting": 0
+        }
+      ]
+    },
+    "result": "离线检查，无真实结算",
+    "done": true
+  },
+  {
+    "route": "/finance/settlement",
+    "id": "D09",
+    "view": [
+      1280,
+      720
+    ],
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T10:22:30.927Z",
+    "list": {
+      "route": "/finance/settlement",
+      "size": [
+        1280,
+        720
+      ],
+      "body": "业务模块\n\n结算核算\n财务结算列表\n结算搜索\n出运单号\n查询\n新增结算\n锁定结算 0 单\nUSD 0.00\n毛利 USD 0.00\n结算单\t出运单\t客户\t结算日\t收入\t采购成本\t退税\t杂费\t合作伙伴费\t手工成本\t毛利\t毛利率\t状态\n\n结算单\n\t\n出运单\n\t\n客户\n\t\n结算日\n\t\n收入\n\t\n采购成本\n\t\n退税\n\t\n杂费\n\t\n合作伙伴费\n\t\n手工成本\n\t\n毛利\n\t\n毛利率\n\t\n状态\n\n\n\n暂无数据\n\n完成首次录入后，这里会显示对应记录\n\n利润核算表\n核算搜索\n出运单号\n查询\n核算单票 0 单\nUSD 0.00\n按结算锁定口径展开成本明细\n\t结算单\t出运单\t客户\t收入\t总成本\t退税\t毛利\t毛利率\n\n \n\t\n结算单\n\t\n出运单\n\t\n客户\n\t\n收入\n\t\n总成本\n\t\n退税\n\t\n毛利\n\t\n毛利率\n\n\n\n暂无数据\n\n完成首次录入后，这里会显示对应记录",
+      "buttons": [
+        [
+          "通知",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "新增结算",
+          false
+        ],
+        [
+          "查询",
+          false
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "结算单",
+            "出运单",
+            "客户",
+            "结算日",
+            "收入",
+            "采购成本",
+            "退税",
+            "杂费",
+            "合作伙伴费",
+            "手工成本",
+            "毛利",
+            "毛利率",
+            "状态"
+          ],
+          "rows": [],
+          "sorting": 0
+        },
+        {
+          "heads": [
+            "",
+            "结算单",
+            "出运单",
+            "客户",
+            "收入",
+            "总成本",
+            "退税",
+            "毛利",
+            "毛利率"
+          ],
+          "rows": [],
+          "sorting": 0
+        }
+      ]
+    },
+    "filled": {
+      "text": "单票结算锁定\n结算单号\n出运单号\n搜索出运单号或客户\n结算日期\n备注\n取消\n锁定结算",
+      "note": "UIQA531-LOCAL-1280",
+      "invalid": "false",
+      "active": false,
+      "online": true,
+      "width": 1280
+    },
+    "filledShot": "screenshots/settlement-filled-1280.png",
+    "errorState": {
+      "text": "单票结算锁定\n结算单号\n出运单号\n搜索出运单号或客户\n请选择出运单\n结算日期\n备注\n取消\n锁定结算",
+      "note": "UIQA531-LOCAL-1280",
+      "invalid": "true",
+      "active": true,
+      "online": false,
+      "width": 1280
+    },
+    "errorStateShot": "screenshots/settlement-errorState-1280.png",
+    "blur": {
+      "text": "单票结算锁定\n结算单号\n出运单号\n搜索出运单号或客户\n请选择出运单\n结算日期\n备注\n取消\n锁定结算",
+      "note": "UIQA531-LOCAL-1280",
+      "invalid": "true",
+      "active": false,
+      "online": false,
+      "width": 1280
+    },
+    "blurShot": "screenshots/settlement-blur-1280.png",
+    "after": {
+      "route": "/finance/settlement",
+      "size": [
+        1280,
+        720
+      ],
+      "body": "业务模块\n\n结算核算\n财务结算列表\n结算搜索\n出运单号\n查询\n新增结算\n锁定结算 0 单\nUSD 0.00\n毛利 USD 0.00\n结算单\t出运单\t客户\t结算日\t收入\t采购成本\t退税\t杂费\t合作伙伴费\t手工成本\t毛利\t毛利率\t状态\n\n结算单\n\t\n出运单\n\t\n客户\n\t\n结算日\n\t\n收入\n\t\n采购成本\n\t\n退税\n\t\n杂费\n\t\n合作伙伴费\n\t\n手工成本\n\t\n毛利\n\t\n毛利率\n\t\n状态\n\n\n\n暂无数据\n\n完成首次录入后，这里会显示对应记录\n\n利润核算表\n核算搜索\n出运单号\n查询\n核算单票 0 单\nUSD 0.00\n按结算锁定口径展开成本明细\n\t结算单\t出运单\t客户\t收入\t总成本\t退税\t毛利\t毛利率\n\n \n\t\n结算单\n\t\n出运单\n\t\n客户\n\t\n收入\n\t\n总成本\n\t\n退税\n\t\n毛利\n\t\n毛利率\n\n\n\n暂无数据\n\n完成首次录入后，这里会显示对应记录",
+      "buttons": [
+        [
+          "通知",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "新增结算",
+          false
+        ],
+        [
+          "查询",
+          false
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "结算单",
+            "出运单",
+            "客户",
+            "结算日",
+            "收入",
+            "采购成本",
+            "退税",
+            "杂费",
+            "合作伙伴费",
+            "手工成本",
+            "毛利",
+            "毛利率",
+            "状态"
+          ],
+          "rows": [],
+          "sorting": 0
+        },
+        {
+          "heads": [
+            "",
+            "结算单",
+            "出运单",
+            "客户",
+            "收入",
+            "总成本",
+            "退税",
+            "毛利",
+            "毛利率"
+          ],
+          "rows": [],
+          "sorting": 0
+        }
+      ]
+    },
+    "result": "离线检查，无真实结算",
+    "done": true
+  },
+  {
+    "route": "/finance/settlement",
+    "id": "D09",
+    "view": [
+      390,
+      844
+    ],
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T10:22:37.001Z",
+    "list": {
+      "route": "/finance/settlement",
+      "size": [
+        390,
+        844
+      ],
+      "body": "业务模块\n\n结算核算\n财务结算列表\n结算搜索\n出运单号\n查询\n新增结算\n锁定结算 0 单\nUSD 0.00\n毛利 USD 0.00\n结算单\t出运单\t客户\t结算日\t收入\t采购成本\t退税\t杂费\t合作伙伴费\t手工成本\t毛利\t毛利率\t状态\n\n结算单\n\t\n出运单\n\t\n客户\n\t\n结算日\n\t\n收入\n\t\n采购成本\n\t\n退税\n\t\n杂费\n\t\n合作伙伴费\n\t\n手工成本\n\t\n毛利\n\t\n毛利率\n\t\n状态\n\n\n\n暂无数据\n\n完成首次录入后，这里会显示对应记录\n\n利润核算表\n核算搜索\n出运单号\n查询\n核算单票 0 单\nUSD 0.00\n按结算锁定口径展开成本明细\n\t结算单\t出运单\t客户\t收入\t总成本\t退税\t毛利\t毛利率\n\n \n\t\n结算单\n\t\n出运单\n\t\n客户\n\t\n收入\n\t\n总成本\n\t\n退税\n\t\n毛利\n\t\n毛利率\n\n\n\n暂无数据\n\n完成首次录入后，这里会显示对应记录",
+      "buttons": [
+        [
+          "通知",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "新增结算",
+          false
+        ],
+        [
+          "查询",
+          false
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "结算单",
+            "出运单",
+            "客户",
+            "结算日",
+            "收入",
+            "采购成本",
+            "退税",
+            "杂费",
+            "合作伙伴费",
+            "手工成本",
+            "毛利",
+            "毛利率",
+            "状态"
+          ],
+          "rows": [],
+          "sorting": 0
+        },
+        {
+          "heads": [
+            "",
+            "结算单",
+            "出运单",
+            "客户",
+            "收入",
+            "总成本",
+            "退税",
+            "毛利",
+            "毛利率"
+          ],
+          "rows": [],
+          "sorting": 0
+        }
+      ]
+    },
+    "filled": {
+      "text": "单票结算锁定\n结算单号\n出运单号\n搜索出运单号或客户\n结算日期\n备注\n取消\n锁定结算",
+      "note": "UIQA531-LOCAL-390",
+      "invalid": "false",
+      "active": false,
+      "online": true,
+      "width": 390
+    },
+    "filledShot": "screenshots/settlement-filled-390.png",
+    "errorState": {
+      "text": "单票结算锁定\n结算单号\n出运单号\n搜索出运单号或客户\n请选择出运单\n结算日期\n备注\n取消\n锁定结算",
+      "note": "UIQA531-LOCAL-390",
+      "invalid": "true",
+      "active": true,
+      "online": false,
+      "width": 390
+    },
+    "errorStateShot": "screenshots/settlement-errorState-390.png",
+    "blur": {
+      "text": "单票结算锁定\n结算单号\n出运单号\n搜索出运单号或客户\n请选择出运单\n结算日期\n备注\n取消\n锁定结算",
+      "note": "UIQA531-LOCAL-390",
+      "invalid": "true",
+      "active": false,
+      "online": false,
+      "width": 390
+    },
+    "blurShot": "screenshots/settlement-blur-390.png",
+    "after": {
+      "route": "/finance/settlement",
+      "size": [
+        390,
+        844
+      ],
+      "body": "业务模块\n\n结算核算\n财务结算列表\n结算搜索\n出运单号\n查询\n新增结算\n锁定结算 0 单\nUSD 0.00\n毛利 USD 0.00\n结算单\t出运单\t客户\t结算日\t收入\t采购成本\t退税\t杂费\t合作伙伴费\t手工成本\t毛利\t毛利率\t状态\n\n结算单\n\t\n出运单\n\t\n客户\n\t\n结算日\n\t\n收入\n\t\n采购成本\n\t\n退税\n\t\n杂费\n\t\n合作伙伴费\n\t\n手工成本\n\t\n毛利\n\t\n毛利率\n\t\n状态\n\n\n\n暂无数据\n\n完成首次录入后，这里会显示对应记录\n\n利润核算表\n核算搜索\n出运单号\n查询\n核算单票 0 单\nUSD 0.00\n按结算锁定口径展开成本明细\n\t结算单\t出运单\t客户\t收入\t总成本\t退税\t毛利\t毛利率\n\n \n\t\n结算单\n\t\n出运单\n\t\n客户\n\t\n收入\n\t\n总成本\n\t\n退税\n\t\n毛利\n\t\n毛利率\n\n\n\n暂无数据\n\n完成首次录入后，这里会显示对应记录",
+      "buttons": [
+        [
+          "通知",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "新增结算",
+          false
+        ],
+        [
+          "查询",
+          false
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "结算单",
+            "出运单",
+            "客户",
+            "结算日",
+            "收入",
+            "采购成本",
+            "退税",
+            "杂费",
+            "合作伙伴费",
+            "手工成本",
+            "毛利",
+            "毛利率",
+            "状态"
+          ],
+          "rows": [],
+          "sorting": 0
+        },
+        {
+          "heads": [
+            "",
+            "结算单",
+            "出运单",
+            "客户",
+            "收入",
+            "总成本",
+            "退税",
+            "毛利",
+            "毛利率"
+          ],
+          "rows": [],
+          "sorting": 0
+        }
+      ]
+    },
+    "result": "离线检查，无真实结算",
+    "done": true
+  }
+]

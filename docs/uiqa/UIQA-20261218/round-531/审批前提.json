@@ -1,0 +1,1973 @@
+[
+  {
+    "route": "/sales/contracts",
+    "id": "审批人",
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-C7Yo8kCm.js",
+    "time": "2026-12-18T09:15:13.184Z",
+    "before": {
+      "route": "/sales/contracts",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n出口合同\n合同数\n21\n待审批\n0\n已审批\n0\n合同金额\nCNY 4,354.70\n预收款\nCNY 0.00\n合同列表\n合同搜索\n审批状态\n全部状态\n客户筛选\n从客户资料筛选\n查询\n新增合同\n合同号\t状态\t客户\t计划出运日\t金额\t回签\t入口\n\n合同号\n\t\n状态\n\t\n客户\n\t\n计划出运日\n\t\n金额\n\t\n回签\n\t\n入口\n\nEC-2BAY6Q\t草稿\tUIQA530 测试客户 08\t2026-12-20\tCNY 175.44\t未回签\t\n查看详情\n\nEC-2FPFG8\t草稿\tUIQA530 测试客户 17\t2026-12-20\tCNY 270.66\t未回签\t\n查看详情\n\nEC-7RB43J\t草稿\tUIQA530 测试客户 10\t2026-12-20\tCNY 196.46\t未回签\t\n查看详情\n\nEC-858N8K\t草稿\tUIQA530 测试客户 15\t2026-12-20\tCNY 249.36\t未回签\t\n查看详情\n\nEC-CVEUJZ\t草稿\tUIQA530 测试客户 21\t2026-12-20\tCNY 313.50\t未回签\t\n查看详情\n\nEC-FYT9VS\t草稿\tUIQA530 测试客户 18\t2026-12-20\tCNY 281.34\t未回签\t\n查看详情\n\nEC-JAD622\t草稿\tUIQA530 测试客户 12\t2026-12-20\tCNY 217.56\t未回签\t\n查看详情\n\nEC-M4MYMG\t草稿\tUIQA530 测试客户 19\t2026-12-20\tCNY 292.04\t未回签\t\n查看详情\n\nEC-M7M6EB\t草稿\tUIQA530 测试客户 20\t2026-12-20\tCNY 302.76\t未回签\t\n查看详情\n\nEC-PXCYSC\t草稿\tUIQA530 测试客户 09\t2026-12-20\tCNY 185.94\t未回签\t\n查看详情\n\nEC-QA4FBA\t草稿\tUIQA530 测试客户 05\t2026-12-20\tCNY 144.06\t未回签\t\n查看详情\n\nEC-QXFJQ8\t草稿\tUIQA530 测试客户 14\t2026-12-20\tCNY 238.74\t未回签\t\n查看详情\n\nEC-RZNEZR\t草稿\tUIQA530 测试客户 04\t2026-12-20\tCNY 133.64\t未回签\t\n查看详情\n\nEC-U2PZD2\t草稿\tUIQA530 测试客户 11\t2026-12-20\tCNY 207.00\t未回签\t\n查看详情\n\nEC-UH6NUT\t草稿\tUIQA530 测试客户 01\t2026-12-20\tCNY 102.50\t未回签\t\n查看详情\n\nEC-UQDDDX\t草稿\tUIQA530 测试客户 13\t2026-12-20\tCNY 228.14\t未回签\t\n查看详情\n\nEC-UTBYMV\t草稿\tUIQA530 测试客户 03\t2026-12-20\tCNY 123.24\t未回签\t\n查看详情\n\nEC-V7BM3X\t草稿\tUIQA530 测试客户 07\t2026-12-20\tCNY 164.96\t未回签\t\n查看详情\n\nEC-VB2ZHU\t草稿\tUIQA530 测试客户 16\t2026-12-20\tCNY 260.00\t未回签\t\n查看详情\n\nEC-WMTPCX\t草稿\tUIQA530 测试客户 02\t2026-12-20\tCNY 112.86\t未回签\t\n查看详情\n\nEC-ZX8UU5\t草稿\tUIQA530 测试客户 06\t2026-12-20\tCNY 154.50\t未回签\t\n查看详情\n共 21 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "通知",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "新增合同",
+          false
+        ],
+        [
+          "EC-2BAY6Q",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "EC-2FPFG8",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "EC-7RB43J",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "EC-858N8K",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "EC-CVEUJZ",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "EC-FYT9VS",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "EC-JAD622",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "EC-M4MYMG",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "EC-M7M6EB",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "EC-PXCYSC",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "EC-QA4FBA",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "EC-QXFJQ8",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "EC-RZNEZR",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "EC-U2PZD2",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "EC-UH6NUT",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "EC-UQDDDX",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "EC-UTBYMV",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "EC-V7BM3X",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "EC-VB2ZHU",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "EC-WMTPCX",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "EC-ZX8UU5",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "合同号",
+            "状态",
+            "客户",
+            "计划出运日",
+            "金额",
+            "回签",
+            "入口"
+          ],
+          "rows": [
+            "EC-2BAY6Q 草稿 UIQA530 测试客户 08 2026-12-20 CNY 175.44 未回签 查看详情",
+            "EC-2FPFG8 草稿 UIQA530 测试客户 17 2026-12-20 CNY 270.66 未回签 查看详情",
+            "EC-7RB43J 草稿 UIQA530 测试客户 10 2026-12-20 CNY 196.46 未回签 查看详情",
+            "EC-858N8K 草稿 UIQA530 测试客户 15 2026-12-20 CNY 249.36 未回签 查看详情",
+            "EC-CVEUJZ 草稿 UIQA530 测试客户 21 2026-12-20 CNY 313.50 未回签 查看详情",
+            "EC-FYT9VS 草稿 UIQA530 测试客户 18 2026-12-20 CNY 281.34 未回签 查看详情",
+            "EC-JAD622 草稿 UIQA530 测试客户 12 2026-12-20 CNY 217.56 未回签 查看详情",
+            "EC-M4MYMG 草稿 UIQA530 测试客户 19 2026-12-20 CNY 292.04 未回签 查看详情",
+            "EC-M7M6EB 草稿 UIQA530 测试客户 20 2026-12-20 CNY 302.76 未回签 查看详情",
+            "EC-PXCYSC 草稿 UIQA530 测试客户 09 2026-12-20 CNY 185.94 未回签 查看详情",
+            "EC-QA4FBA 草稿 UIQA530 测试客户 05 2026-12-20 CNY 144.06 未回签 查看详情",
+            "EC-QXFJQ8 草稿 UIQA530 测试客户 14 2026-12-20 CNY 238.74 未回签 查看详情",
+            "EC-RZNEZR 草稿 UIQA530 测试客户 04 2026-12-20 CNY 133.64 未回签 查看详情",
+            "EC-U2PZD2 草稿 UIQA530 测试客户 11 2026-12-20 CNY 207.00 未回签 查看详情",
+            "EC-UH6NUT 草稿 UIQA530 测试客户 01 2026-12-20 CNY 102.50 未回签 查看详情",
+            "EC-UQDDDX 草稿 UIQA530 测试客户 13 2026-12-20 CNY 228.14 未回签 查看详情",
+            "EC-UTBYMV 草稿 UIQA530 测试客户 03 2026-12-20 CNY 123.24 未回签 查看详情",
+            "EC-V7BM3X 草稿 UIQA530 测试客户 07 2026-12-20 CNY 164.96 未回签 查看详情",
+            "EC-VB2ZHU 草稿 UIQA530 测试客户 16 2026-12-20 CNY 260.00 未回签 查看详情",
+            "EC-WMTPCX 草稿 UIQA530 测试客户 02 2026-12-20 CNY 112.86 未回签 查看详情",
+            "EC-ZX8UU5 草稿 UIQA530 测试客户 06 2026-12-20 CNY 154.50 未回签 查看详情"
+          ],
+          "pager": "共 21 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "idLabel": "EC-UH6NUT",
+    "candidates": [
+      "暂无数据"
+    ],
+    "screen": "screenshots/sales-contracts-reviewer-1440.png",
+    "result": "只展开候选，不提交",
+    "done": true
+  },
+  {
+    "route": "/sales/contracts",
+    "id": "审批人",
+    "view": [
+      1280,
+      720
+    ],
+    "build": "index-C7Yo8kCm.js",
+    "time": "2026-12-18T09:15:15.806Z",
+    "before": {
+      "route": "/sales/contracts",
+      "size": [
+        1280,
+        720
+      ],
+      "body": "业务模块\n\n出口合同\n合同数\n21\n待审批\n0\n已审批\n0\n合同金额\nCNY 4,354.70\n预收款\nCNY 0.00\n合同列表\n合同搜索\n审批状态\n全部状态\n客户筛选\n从客户资料筛选\n查询\n新增合同\n合同号\t状态\t客户\t计划出运日\t金额\t回签\t入口\n\n合同号\n\t\n状态\n\t\n客户\n\t\n计划出运日\n\t\n金额\n\t\n回签\n\t\n入口\n\nEC-2BAY6Q\t草稿\tUIQA530 测试客户 08\t2026-12-20\tCNY 175.44\t未回签\t\n查看详情\n\nEC-2FPFG8\t草稿\tUIQA530 测试客户 17\t2026-12-20\tCNY 270.66\t未回签\t\n查看详情\n\nEC-7RB43J\t草稿\tUIQA530 测试客户 10\t2026-12-20\tCNY 196.46\t未回签\t\n查看详情\n\nEC-858N8K\t草稿\tUIQA530 测试客户 15\t2026-12-20\tCNY 249.36\t未回签\t\n查看详情\n\nEC-CVEUJZ\t草稿\tUIQA530 测试客户 21\t2026-12-20\tCNY 313.50\t未回签\t\n查看详情\n\nEC-FYT9VS\t草稿\tUIQA530 测试客户 18\t2026-12-20\tCNY 281.34\t未回签\t\n查看详情\n\nEC-JAD622\t草稿\tUIQA530 测试客户 12\t2026-12-20\tCNY 217.56\t未回签\t\n查看详情\n\nEC-M4MYMG\t草稿\tUIQA530 测试客户 19\t2026-12-20\tCNY 292.04\t未回签\t\n查看详情\n\nEC-M7M6EB\t草稿\tUIQA530 测试客户 20\t2026-12-20\tCNY 302.76\t未回签\t\n查看详情\n\nEC-PXCYSC\t草稿\tUIQA530 测试客户 09\t2026-12-20\tCNY 185.94\t未回签\t\n查看详情\n\nEC-QA4FBA\t草稿\tUIQA530 测试客户 05\t2026-12-20\tCNY 144.06\t未回签\t\n查看详情\n\nEC-QXFJQ8\t草稿\tUIQA530 测试客户 14\t2026-12-20\tCNY 238.74\t未回签\t\n查看详情\n\nEC-RZNEZR\t草稿\tUIQA530 测试客户 04\t2026-12-20\tCNY 133.64\t未回签\t\n查看详情\n\nEC-U2PZD2\t草稿\tUIQA530 测试客户 11\t2026-12-20\tCNY 207.00\t未回签\t\n查看详情\n\nEC-UH6NUT\t草稿\tUIQA530 测试客户 01\t2026-12-20\tCNY 102.50\t未回签\t\n查看详情\n\nEC-UQDDDX\t草稿\tUIQA530 测试客户 13\t2026-12-20\tCNY 228.14\t未回签\t\n查看详情\n\nEC-UTBYMV\t草稿\tUIQA530 测试客户 03\t2026-12-20\tCNY 123.24\t未回签\t\n查看详情\n\nEC-V7BM3X\t草稿\tUIQA530 测试客户 07\t2026-12-20\tCNY 164.96\t未回签\t\n查看详情\n\nEC-VB2ZHU\t草稿\tUIQA530 测试客户 16\t2026-12-20\tCNY 260.00\t未回签\t\n查看详情\n\nEC-WMTPCX\t草稿\tUIQA530 测试客户 02\t2026-12-20\tCNY 112.86\t未回签\t\n查看详情\n\nEC-ZX8UU5\t草稿\tUIQA530 测试客户 06\t2026-12-20\tCNY 154.50\t未回签\t\n查看详情\n共 21 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "通知",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "新增合同",
+          false
+        ],
+        [
+          "EC-2BAY6Q",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "EC-2FPFG8",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "EC-7RB43J",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "EC-858N8K",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "EC-CVEUJZ",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "EC-FYT9VS",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "EC-JAD622",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "EC-M4MYMG",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "EC-M7M6EB",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "EC-PXCYSC",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "EC-QA4FBA",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "EC-QXFJQ8",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "EC-RZNEZR",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "EC-U2PZD2",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "EC-UH6NUT",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "EC-UQDDDX",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "EC-UTBYMV",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "EC-V7BM3X",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "EC-VB2ZHU",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "EC-WMTPCX",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "EC-ZX8UU5",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "合同号",
+            "状态",
+            "客户",
+            "计划出运日",
+            "金额",
+            "回签",
+            "入口"
+          ],
+          "rows": [
+            "EC-2BAY6Q 草稿 UIQA530 测试客户 08 2026-12-20 CNY 175.44 未回签 查看详情",
+            "EC-2FPFG8 草稿 UIQA530 测试客户 17 2026-12-20 CNY 270.66 未回签 查看详情",
+            "EC-7RB43J 草稿 UIQA530 测试客户 10 2026-12-20 CNY 196.46 未回签 查看详情",
+            "EC-858N8K 草稿 UIQA530 测试客户 15 2026-12-20 CNY 249.36 未回签 查看详情",
+            "EC-CVEUJZ 草稿 UIQA530 测试客户 21 2026-12-20 CNY 313.50 未回签 查看详情",
+            "EC-FYT9VS 草稿 UIQA530 测试客户 18 2026-12-20 CNY 281.34 未回签 查看详情",
+            "EC-JAD622 草稿 UIQA530 测试客户 12 2026-12-20 CNY 217.56 未回签 查看详情",
+            "EC-M4MYMG 草稿 UIQA530 测试客户 19 2026-12-20 CNY 292.04 未回签 查看详情",
+            "EC-M7M6EB 草稿 UIQA530 测试客户 20 2026-12-20 CNY 302.76 未回签 查看详情",
+            "EC-PXCYSC 草稿 UIQA530 测试客户 09 2026-12-20 CNY 185.94 未回签 查看详情",
+            "EC-QA4FBA 草稿 UIQA530 测试客户 05 2026-12-20 CNY 144.06 未回签 查看详情",
+            "EC-QXFJQ8 草稿 UIQA530 测试客户 14 2026-12-20 CNY 238.74 未回签 查看详情",
+            "EC-RZNEZR 草稿 UIQA530 测试客户 04 2026-12-20 CNY 133.64 未回签 查看详情",
+            "EC-U2PZD2 草稿 UIQA530 测试客户 11 2026-12-20 CNY 207.00 未回签 查看详情",
+            "EC-UH6NUT 草稿 UIQA530 测试客户 01 2026-12-20 CNY 102.50 未回签 查看详情",
+            "EC-UQDDDX 草稿 UIQA530 测试客户 13 2026-12-20 CNY 228.14 未回签 查看详情",
+            "EC-UTBYMV 草稿 UIQA530 测试客户 03 2026-12-20 CNY 123.24 未回签 查看详情",
+            "EC-V7BM3X 草稿 UIQA530 测试客户 07 2026-12-20 CNY 164.96 未回签 查看详情",
+            "EC-VB2ZHU 草稿 UIQA530 测试客户 16 2026-12-20 CNY 260.00 未回签 查看详情",
+            "EC-WMTPCX 草稿 UIQA530 测试客户 02 2026-12-20 CNY 112.86 未回签 查看详情",
+            "EC-ZX8UU5 草稿 UIQA530 测试客户 06 2026-12-20 CNY 154.50 未回签 查看详情"
+          ],
+          "pager": "共 21 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "idLabel": "EC-UH6NUT",
+    "candidates": [
+      "暂无数据"
+    ],
+    "screen": "screenshots/sales-contracts-reviewer-1280.png",
+    "result": "只展开候选，不提交",
+    "done": true
+  },
+  {
+    "route": "/sales/contracts",
+    "id": "审批人",
+    "view": [
+      390,
+      844
+    ],
+    "build": "index-C7Yo8kCm.js",
+    "time": "2026-12-18T09:15:18.694Z",
+    "before": {
+      "route": "/sales/contracts",
+      "size": [
+        390,
+        844
+      ],
+      "body": "业务模块\n\n出口合同\n合同数\n21\n待审批\n0\n已审批\n0\n合同金额\nCNY 4,354.70\n预收款\nCNY 0.00\n合同列表\n合同搜索\n审批状态\n全部状态\n客户筛选\n从客户资料筛选\n查询\n新增合同\n合同号\t状态\t客户\t计划出运日\t金额\t回签\t入口\n\n合同号\n\t\n状态\n\t\n客户\n\t\n计划出运日\n\t\n金额\n\t\n回签\n\t\n入口\n\nEC-2BAY6Q\t草稿\tUIQA530 测试客户 08\t2026-12-20\tCNY 175.44\t未回签\t\n查看详情\n\nEC-2FPFG8\t草稿\tUIQA530 测试客户 17\t2026-12-20\tCNY 270.66\t未回签\t\n查看详情\n\nEC-7RB43J\t草稿\tUIQA530 测试客户 10\t2026-12-20\tCNY 196.46\t未回签\t\n查看详情\n\nEC-858N8K\t草稿\tUIQA530 测试客户 15\t2026-12-20\tCNY 249.36\t未回签\t\n查看详情\n\nEC-CVEUJZ\t草稿\tUIQA530 测试客户 21\t2026-12-20\tCNY 313.50\t未回签\t\n查看详情\n\nEC-FYT9VS\t草稿\tUIQA530 测试客户 18\t2026-12-20\tCNY 281.34\t未回签\t\n查看详情\n\nEC-JAD622\t草稿\tUIQA530 测试客户 12\t2026-12-20\tCNY 217.56\t未回签\t\n查看详情\n\nEC-M4MYMG\t草稿\tUIQA530 测试客户 19\t2026-12-20\tCNY 292.04\t未回签\t\n查看详情\n\nEC-M7M6EB\t草稿\tUIQA530 测试客户 20\t2026-12-20\tCNY 302.76\t未回签\t\n查看详情\n\nEC-PXCYSC\t草稿\tUIQA530 测试客户 09\t2026-12-20\tCNY 185.94\t未回签\t\n查看详情\n\nEC-QA4FBA\t草稿\tUIQA530 测试客户 05\t2026-12-20\tCNY 144.06\t未回签\t\n查看详情\n\nEC-QXFJQ8\t草稿\tUIQA530 测试客户 14\t2026-12-20\tCNY 238.74\t未回签\t\n查看详情\n\nEC-RZNEZR\t草稿\tUIQA530 测试客户 04\t2026-12-20\tCNY 133.64\t未回签\t\n查看详情\n\nEC-U2PZD2\t草稿\tUIQA530 测试客户 11\t2026-12-20\tCNY 207.00\t未回签\t\n查看详情\n\nEC-UH6NUT\t草稿\tUIQA530 测试客户 01\t2026-12-20\tCNY 102.50\t未回签\t\n查看详情\n\nEC-UQDDDX\t草稿\tUIQA530 测试客户 13\t2026-12-20\tCNY 228.14\t未回签\t\n查看详情\n\nEC-UTBYMV\t草稿\tUIQA530 测试客户 03\t2026-12-20\tCNY 123.24\t未回签\t\n查看详情\n\nEC-V7BM3X\t草稿\tUIQA530 测试客户 07\t2026-12-20\tCNY 164.96\t未回签\t\n查看详情\n\nEC-VB2ZHU\t草稿\tUIQA530 测试客户 16\t2026-12-20\tCNY 260.00\t未回签\t\n查看详情\n\nEC-WMTPCX\t草稿\tUIQA530 测试客户 02\t2026-12-20\tCNY 112.86\t未回签\t\n查看详情\n\nEC-ZX8UU5\t草稿\tUIQA530 测试客户 06\t2026-12-20\tCNY 154.50\t未回签\t\n查看详情\n共 21 条\n1",
+      "buttons": [
+        [
+          "通知",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "新增合同",
+          false
+        ],
+        [
+          "EC-2BAY6Q",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "EC-2FPFG8",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "EC-7RB43J",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "EC-858N8K",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "EC-CVEUJZ",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "EC-FYT9VS",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "EC-JAD622",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "EC-M4MYMG",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "EC-M7M6EB",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "EC-PXCYSC",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "EC-QA4FBA",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "EC-QXFJQ8",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "EC-RZNEZR",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "EC-U2PZD2",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "EC-UH6NUT",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "EC-UQDDDX",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "EC-UTBYMV",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "EC-V7BM3X",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "EC-VB2ZHU",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "EC-WMTPCX",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "EC-ZX8UU5",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "合同号",
+            "状态",
+            "客户",
+            "计划出运日",
+            "金额",
+            "回签",
+            "入口"
+          ],
+          "rows": [
+            "EC-2BAY6Q 草稿 UIQA530 测试客户 08 2026-12-20 CNY 175.44 未回签 查看详情",
+            "EC-2FPFG8 草稿 UIQA530 测试客户 17 2026-12-20 CNY 270.66 未回签 查看详情",
+            "EC-7RB43J 草稿 UIQA530 测试客户 10 2026-12-20 CNY 196.46 未回签 查看详情",
+            "EC-858N8K 草稿 UIQA530 测试客户 15 2026-12-20 CNY 249.36 未回签 查看详情",
+            "EC-CVEUJZ 草稿 UIQA530 测试客户 21 2026-12-20 CNY 313.50 未回签 查看详情",
+            "EC-FYT9VS 草稿 UIQA530 测试客户 18 2026-12-20 CNY 281.34 未回签 查看详情",
+            "EC-JAD622 草稿 UIQA530 测试客户 12 2026-12-20 CNY 217.56 未回签 查看详情",
+            "EC-M4MYMG 草稿 UIQA530 测试客户 19 2026-12-20 CNY 292.04 未回签 查看详情",
+            "EC-M7M6EB 草稿 UIQA530 测试客户 20 2026-12-20 CNY 302.76 未回签 查看详情",
+            "EC-PXCYSC 草稿 UIQA530 测试客户 09 2026-12-20 CNY 185.94 未回签 查看详情",
+            "EC-QA4FBA 草稿 UIQA530 测试客户 05 2026-12-20 CNY 144.06 未回签 查看详情",
+            "EC-QXFJQ8 草稿 UIQA530 测试客户 14 2026-12-20 CNY 238.74 未回签 查看详情",
+            "EC-RZNEZR 草稿 UIQA530 测试客户 04 2026-12-20 CNY 133.64 未回签 查看详情",
+            "EC-U2PZD2 草稿 UIQA530 测试客户 11 2026-12-20 CNY 207.00 未回签 查看详情",
+            "EC-UH6NUT 草稿 UIQA530 测试客户 01 2026-12-20 CNY 102.50 未回签 查看详情",
+            "EC-UQDDDX 草稿 UIQA530 测试客户 13 2026-12-20 CNY 228.14 未回签 查看详情",
+            "EC-UTBYMV 草稿 UIQA530 测试客户 03 2026-12-20 CNY 123.24 未回签 查看详情",
+            "EC-V7BM3X 草稿 UIQA530 测试客户 07 2026-12-20 CNY 164.96 未回签 查看详情",
+            "EC-VB2ZHU 草稿 UIQA530 测试客户 16 2026-12-20 CNY 260.00 未回签 查看详情",
+            "EC-WMTPCX 草稿 UIQA530 测试客户 02 2026-12-20 CNY 112.86 未回签 查看详情",
+            "EC-ZX8UU5 草稿 UIQA530 测试客户 06 2026-12-20 CNY 154.50 未回签 查看详情"
+          ],
+          "pager": "共 21 条\n1",
+          "sorting": 0
+        }
+      ]
+    },
+    "idLabel": "EC-UH6NUT",
+    "candidates": [
+      "暂无数据"
+    ],
+    "screen": "screenshots/sales-contracts-reviewer-390.png",
+    "result": "只展开候选，不提交",
+    "done": true
+  },
+  {
+    "route": "/purchase/contracts",
+    "id": "审批人",
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-C7Yo8kCm.js",
+    "time": "2026-12-18T09:15:21.536Z",
+    "before": {
+      "route": "/purchase/contracts",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n采购合同\n采购合同\n21\n待审批\n0\n已审批\n0\n合同金额\nCNY 2,620.10\n全局待办提醒\n42\n采购合同列表\n合同搜索\n审批状态\n全部状态\n来源类型\n全部来源\n供应商标识\n输入供应商编号或名称\n查询\n新增采购合同\n从出口合同生成\n采购合同\t状态\t来源\t供应商\tQC 负责人\t交货日\t金额\t入口\n\n采购合同\n\t\n状态\n\t\n来源\n\t\n供应商\n\t\nQC 负责人\n\t\n交货日\n\t\n金额\n\t\n入口\n\nPC-26N6PV\t草稿\t手工采购\tUIQA530 测试供应商 12\t未设置\t2026-12-12\tCNY 130.83\t\n查看详情\n\nPC-2U4EYU\t草稿\t手工采购\tUIQA530 测试供应商 17\t未设置\t2026-12-12\tCNY 163.28\t\n查看详情\n\nPC-369ZTV\t草稿\t手工采购\tUIQA530 测试供应商 20\t未设置\t2026-12-12\tCNY 182.99\t\n查看详情\n\nPC-5XG7QQ\t草稿\t手工采购\tUIQA530 测试供应商 03\t未设置\t2026-12-12\tCNY 73.68\t\n查看详情\n\nPC-6AX4YM\t草稿\t手工采购\tUIQA530 测试供应商 19\t未设置\t2026-12-12\tCNY 176.40\t\n查看详情\n\nPC-8NZT9K\t草稿\t手工采购\tUIQA530 测试供应商 10\t未设置\t2026-12-12\tCNY 117.99\t\n查看详情\n\nPC-BBCMSM\t草稿\t手工采购\tUIQA530 测试供应商 04\t未设置\t2026-12-12\tCNY 79.95\t\n查看详情\n\nPC-CY8QJB\t草稿\t手工采购\tUIQA530 测试供应商 08\t未设置\t2026-12-12\tCNY 105.23\t\n查看详情\n\nPC-FWJFPW\t草稿\t手工采购\tUIQA530 测试供应商 01\t未设置\t2026-12-12\tCNY 61.20\t\n查看详情\n\nPC-GJ2EE2\t草稿\t手工采购\tUIQA530 测试供应商 11\t未设置\t2026-12-12\tCNY 124.40\t\n查看详情\n\nPC-GP8QT2\t草稿\t手工采购\tUIQA530 测试供应商 05\t未设置\t2026-12-12\tCNY 86.24\t\n查看详情\n\nPC-GWQ6PA\t草稿\t手工采购\tUIQA530 测试供应商 15\t未设置\t2026-12-12\tCNY 150.24\t\n查看详情\n\nPC-HPXNN9\t草稿\t手工采购\tUIQA530 测试供应商 21\t未设置\t2026-12-12\tCNY 189.60\t\n查看详情\n\nPC-MKS8R5\t草稿\t手工采购\tUIQA530 测试供应商 07\t未设置\t2026-12-12\tCNY 98.88\t\n查看详情\n\nPC-N2W3UR\t草稿\t手工采购\tUIQA530 测试供应商 06\t未设置\t2026-12-12\tCNY 92.55\t\n查看详情\n\nPC-PXXF6Q\t草稿\t手工采购\tUIQA530 测试供应商 02\t未设置\t2026-12-12\tCNY 67.43\t\n查看详情\n\nPC-RZJ7B2\t草稿\t手工采购\tUIQA530 测试供应商 09\t未设置\t2026-12-12\tCNY 111.60\t\n查看详情\n\nPC-SFYHTW\t草稿\t手工采购\tUIQA530 测试供应商 18\t未设置\t2026-12-12\tCNY 169.83\t\n查看详情\n\nPC-VX8QC4\t草稿\t手工采购\tUIQA530 测试供应商 13\t未设置\t2026-12-12\tCNY 137.28\t\n查看详情\n\nPC-Z4CBTJ\t草稿\t手工采购\tUIQA530 测试供应商 16\t未设置\t2026-12-12\tCNY 156.75\t\n查看详情\n\nPC-ZFDYJU\t草稿\t手工采购\tUIQA530 测试供应商 14\t未设置\t2026-12-12\tCNY 143.75\t\n查看详情\n共 21 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "通知",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "新增采购合同",
+          false
+        ],
+        [
+          "从出口合同生成",
+          false
+        ],
+        [
+          "PC-26N6PV",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-2U4EYU",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-369ZTV",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-5XG7QQ",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-6AX4YM",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-8NZT9K",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-BBCMSM",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-CY8QJB",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-FWJFPW",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-GJ2EE2",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-GP8QT2",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-GWQ6PA",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-HPXNN9",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-MKS8R5",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-N2W3UR",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-PXXF6Q",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-RZJ7B2",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-SFYHTW",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-VX8QC4",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-Z4CBTJ",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-ZFDYJU",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "采购合同",
+            "状态",
+            "来源",
+            "供应商",
+            "QC 负责人",
+            "交货日",
+            "金额",
+            "入口"
+          ],
+          "rows": [
+            "PC-26N6PV 草稿 手工采购 UIQA530 测试供应商 12 未设置 2026-12-12 CNY 130.83 查看详情",
+            "PC-2U4EYU 草稿 手工采购 UIQA530 测试供应商 17 未设置 2026-12-12 CNY 163.28 查看详情",
+            "PC-369ZTV 草稿 手工采购 UIQA530 测试供应商 20 未设置 2026-12-12 CNY 182.99 查看详情",
+            "PC-5XG7QQ 草稿 手工采购 UIQA530 测试供应商 03 未设置 2026-12-12 CNY 73.68 查看详情",
+            "PC-6AX4YM 草稿 手工采购 UIQA530 测试供应商 19 未设置 2026-12-12 CNY 176.40 查看详情",
+            "PC-8NZT9K 草稿 手工采购 UIQA530 测试供应商 10 未设置 2026-12-12 CNY 117.99 查看详情",
+            "PC-BBCMSM 草稿 手工采购 UIQA530 测试供应商 04 未设置 2026-12-12 CNY 79.95 查看详情",
+            "PC-CY8QJB 草稿 手工采购 UIQA530 测试供应商 08 未设置 2026-12-12 CNY 105.23 查看详情",
+            "PC-FWJFPW 草稿 手工采购 UIQA530 测试供应商 01 未设置 2026-12-12 CNY 61.20 查看详情",
+            "PC-GJ2EE2 草稿 手工采购 UIQA530 测试供应商 11 未设置 2026-12-12 CNY 124.40 查看详情",
+            "PC-GP8QT2 草稿 手工采购 UIQA530 测试供应商 05 未设置 2026-12-12 CNY 86.24 查看详情",
+            "PC-GWQ6PA 草稿 手工采购 UIQA530 测试供应商 15 未设置 2026-12-12 CNY 150.24 查看详情",
+            "PC-HPXNN9 草稿 手工采购 UIQA530 测试供应商 21 未设置 2026-12-12 CNY 189.60 查看详情",
+            "PC-MKS8R5 草稿 手工采购 UIQA530 测试供应商 07 未设置 2026-12-12 CNY 98.88 查看详情",
+            "PC-N2W3UR 草稿 手工采购 UIQA530 测试供应商 06 未设置 2026-12-12 CNY 92.55 查看详情",
+            "PC-PXXF6Q 草稿 手工采购 UIQA530 测试供应商 02 未设置 2026-12-12 CNY 67.43 查看详情",
+            "PC-RZJ7B2 草稿 手工采购 UIQA530 测试供应商 09 未设置 2026-12-12 CNY 111.60 查看详情",
+            "PC-SFYHTW 草稿 手工采购 UIQA530 测试供应商 18 未设置 2026-12-12 CNY 169.83 查看详情",
+            "PC-VX8QC4 草稿 手工采购 UIQA530 测试供应商 13 未设置 2026-12-12 CNY 137.28 查看详情",
+            "PC-Z4CBTJ 草稿 手工采购 UIQA530 测试供应商 16 未设置 2026-12-12 CNY 156.75 查看详情",
+            "PC-ZFDYJU 草稿 手工采购 UIQA530 测试供应商 14 未设置 2026-12-12 CNY 143.75 查看详情"
+          ],
+          "pager": "共 21 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "idLabel": "PC-FWJFPW",
+    "candidates": [
+      "暂无数据"
+    ],
+    "screen": "screenshots/purchase-contracts-reviewer-1440.png",
+    "result": "只展开候选，不提交",
+    "done": true
+  },
+  {
+    "route": "/purchase/contracts",
+    "id": "审批人",
+    "view": [
+      1280,
+      720
+    ],
+    "build": "index-C7Yo8kCm.js",
+    "time": "2026-12-18T09:15:24.164Z",
+    "before": {
+      "route": "/purchase/contracts",
+      "size": [
+        1280,
+        720
+      ],
+      "body": "业务模块\n\n采购合同\n采购合同\n21\n待审批\n0\n已审批\n0\n合同金额\nCNY 2,620.10\n全局待办提醒\n42\n采购合同列表\n合同搜索\n审批状态\n全部状态\n来源类型\n全部来源\n供应商标识\n输入供应商编号或名称\n查询\n新增采购合同\n从出口合同生成\n采购合同\t状态\t来源\t供应商\tQC 负责人\t交货日\t金额\t入口\n\n采购合同\n\t\n状态\n\t\n来源\n\t\n供应商\n\t\nQC 负责人\n\t\n交货日\n\t\n金额\n\t\n入口\n\nPC-26N6PV\t草稿\t手工采购\tUIQA530 测试供应商 12\t未设置\t2026-12-12\tCNY 130.83\t\n查看详情\n\nPC-2U4EYU\t草稿\t手工采购\tUIQA530 测试供应商 17\t未设置\t2026-12-12\tCNY 163.28\t\n查看详情\n\nPC-369ZTV\t草稿\t手工采购\tUIQA530 测试供应商 20\t未设置\t2026-12-12\tCNY 182.99\t\n查看详情\n\nPC-5XG7QQ\t草稿\t手工采购\tUIQA530 测试供应商 03\t未设置\t2026-12-12\tCNY 73.68\t\n查看详情\n\nPC-6AX4YM\t草稿\t手工采购\tUIQA530 测试供应商 19\t未设置\t2026-12-12\tCNY 176.40\t\n查看详情\n\nPC-8NZT9K\t草稿\t手工采购\tUIQA530 测试供应商 10\t未设置\t2026-12-12\tCNY 117.99\t\n查看详情\n\nPC-BBCMSM\t草稿\t手工采购\tUIQA530 测试供应商 04\t未设置\t2026-12-12\tCNY 79.95\t\n查看详情\n\nPC-CY8QJB\t草稿\t手工采购\tUIQA530 测试供应商 08\t未设置\t2026-12-12\tCNY 105.23\t\n查看详情\n\nPC-FWJFPW\t草稿\t手工采购\tUIQA530 测试供应商 01\t未设置\t2026-12-12\tCNY 61.20\t\n查看详情\n\nPC-GJ2EE2\t草稿\t手工采购\tUIQA530 测试供应商 11\t未设置\t2026-12-12\tCNY 124.40\t\n查看详情\n\nPC-GP8QT2\t草稿\t手工采购\tUIQA530 测试供应商 05\t未设置\t2026-12-12\tCNY 86.24\t\n查看详情\n\nPC-GWQ6PA\t草稿\t手工采购\tUIQA530 测试供应商 15\t未设置\t2026-12-12\tCNY 150.24\t\n查看详情\n\nPC-HPXNN9\t草稿\t手工采购\tUIQA530 测试供应商 21\t未设置\t2026-12-12\tCNY 189.60\t\n查看详情\n\nPC-MKS8R5\t草稿\t手工采购\tUIQA530 测试供应商 07\t未设置\t2026-12-12\tCNY 98.88\t\n查看详情\n\nPC-N2W3UR\t草稿\t手工采购\tUIQA530 测试供应商 06\t未设置\t2026-12-12\tCNY 92.55\t\n查看详情\n\nPC-PXXF6Q\t草稿\t手工采购\tUIQA530 测试供应商 02\t未设置\t2026-12-12\tCNY 67.43\t\n查看详情\n\nPC-RZJ7B2\t草稿\t手工采购\tUIQA530 测试供应商 09\t未设置\t2026-12-12\tCNY 111.60\t\n查看详情\n\nPC-SFYHTW\t草稿\t手工采购\tUIQA530 测试供应商 18\t未设置\t2026-12-12\tCNY 169.83\t\n查看详情\n\nPC-VX8QC4\t草稿\t手工采购\tUIQA530 测试供应商 13\t未设置\t2026-12-12\tCNY 137.28\t\n查看详情\n\nPC-Z4CBTJ\t草稿\t手工采购\tUIQA530 测试供应商 16\t未设置\t2026-12-12\tCNY 156.75\t\n查看详情\n\nPC-ZFDYJU\t草稿\t手工采购\tUIQA530 测试供应商 14\t未设置\t2026-12-12\tCNY 143.75\t\n查看详情\n共 21 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "通知",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "新增采购合同",
+          false
+        ],
+        [
+          "从出口合同生成",
+          false
+        ],
+        [
+          "PC-26N6PV",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-2U4EYU",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-369ZTV",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-5XG7QQ",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-6AX4YM",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-8NZT9K",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-BBCMSM",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-CY8QJB",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-FWJFPW",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-GJ2EE2",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-GP8QT2",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-GWQ6PA",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-HPXNN9",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-MKS8R5",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-N2W3UR",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-PXXF6Q",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-RZJ7B2",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-SFYHTW",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-VX8QC4",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-Z4CBTJ",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-ZFDYJU",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "采购合同",
+            "状态",
+            "来源",
+            "供应商",
+            "QC 负责人",
+            "交货日",
+            "金额",
+            "入口"
+          ],
+          "rows": [
+            "PC-26N6PV 草稿 手工采购 UIQA530 测试供应商 12 未设置 2026-12-12 CNY 130.83 查看详情",
+            "PC-2U4EYU 草稿 手工采购 UIQA530 测试供应商 17 未设置 2026-12-12 CNY 163.28 查看详情",
+            "PC-369ZTV 草稿 手工采购 UIQA530 测试供应商 20 未设置 2026-12-12 CNY 182.99 查看详情",
+            "PC-5XG7QQ 草稿 手工采购 UIQA530 测试供应商 03 未设置 2026-12-12 CNY 73.68 查看详情",
+            "PC-6AX4YM 草稿 手工采购 UIQA530 测试供应商 19 未设置 2026-12-12 CNY 176.40 查看详情",
+            "PC-8NZT9K 草稿 手工采购 UIQA530 测试供应商 10 未设置 2026-12-12 CNY 117.99 查看详情",
+            "PC-BBCMSM 草稿 手工采购 UIQA530 测试供应商 04 未设置 2026-12-12 CNY 79.95 查看详情",
+            "PC-CY8QJB 草稿 手工采购 UIQA530 测试供应商 08 未设置 2026-12-12 CNY 105.23 查看详情",
+            "PC-FWJFPW 草稿 手工采购 UIQA530 测试供应商 01 未设置 2026-12-12 CNY 61.20 查看详情",
+            "PC-GJ2EE2 草稿 手工采购 UIQA530 测试供应商 11 未设置 2026-12-12 CNY 124.40 查看详情",
+            "PC-GP8QT2 草稿 手工采购 UIQA530 测试供应商 05 未设置 2026-12-12 CNY 86.24 查看详情",
+            "PC-GWQ6PA 草稿 手工采购 UIQA530 测试供应商 15 未设置 2026-12-12 CNY 150.24 查看详情",
+            "PC-HPXNN9 草稿 手工采购 UIQA530 测试供应商 21 未设置 2026-12-12 CNY 189.60 查看详情",
+            "PC-MKS8R5 草稿 手工采购 UIQA530 测试供应商 07 未设置 2026-12-12 CNY 98.88 查看详情",
+            "PC-N2W3UR 草稿 手工采购 UIQA530 测试供应商 06 未设置 2026-12-12 CNY 92.55 查看详情",
+            "PC-PXXF6Q 草稿 手工采购 UIQA530 测试供应商 02 未设置 2026-12-12 CNY 67.43 查看详情",
+            "PC-RZJ7B2 草稿 手工采购 UIQA530 测试供应商 09 未设置 2026-12-12 CNY 111.60 查看详情",
+            "PC-SFYHTW 草稿 手工采购 UIQA530 测试供应商 18 未设置 2026-12-12 CNY 169.83 查看详情",
+            "PC-VX8QC4 草稿 手工采购 UIQA530 测试供应商 13 未设置 2026-12-12 CNY 137.28 查看详情",
+            "PC-Z4CBTJ 草稿 手工采购 UIQA530 测试供应商 16 未设置 2026-12-12 CNY 156.75 查看详情",
+            "PC-ZFDYJU 草稿 手工采购 UIQA530 测试供应商 14 未设置 2026-12-12 CNY 143.75 查看详情"
+          ],
+          "pager": "共 21 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "idLabel": "PC-FWJFPW",
+    "candidates": [
+      "暂无数据"
+    ],
+    "screen": "screenshots/purchase-contracts-reviewer-1280.png",
+    "result": "只展开候选，不提交",
+    "done": true
+  },
+  {
+    "route": "/purchase/contracts",
+    "id": "审批人",
+    "view": [
+      390,
+      844
+    ],
+    "build": "index-C7Yo8kCm.js",
+    "time": "2026-12-18T09:15:26.564Z",
+    "before": {
+      "route": "/purchase/contracts",
+      "size": [
+        390,
+        844
+      ],
+      "body": "业务模块\n\n采购合同\n采购合同\n21\n待审批\n0\n已审批\n0\n合同金额\nCNY 2,620.10\n全局待办提醒\n42\n采购合同列表\n合同搜索\n审批状态\n全部状态\n来源类型\n全部来源\n供应商标识\n输入供应商编号或名称\n查询\n新增采购合同\n从出口合同生成\n采购合同\t状态\t来源\t供应商\tQC 负责人\t交货日\t金额\t入口\n\n采购合同\n\t\n状态\n\t\n来源\n\t\n供应商\n\t\nQC 负责人\n\t\n交货日\n\t\n金额\n\t\n入口\n\nPC-26N6PV\t草稿\t手工采购\tUIQA530 测试供应商 12\t未设置\t2026-12-12\tCNY 130.83\t\n查看详情\n\nPC-2U4EYU\t草稿\t手工采购\tUIQA530 测试供应商 17\t未设置\t2026-12-12\tCNY 163.28\t\n查看详情\n\nPC-369ZTV\t草稿\t手工采购\tUIQA530 测试供应商 20\t未设置\t2026-12-12\tCNY 182.99\t\n查看详情\n\nPC-5XG7QQ\t草稿\t手工采购\tUIQA530 测试供应商 03\t未设置\t2026-12-12\tCNY 73.68\t\n查看详情\n\nPC-6AX4YM\t草稿\t手工采购\tUIQA530 测试供应商 19\t未设置\t2026-12-12\tCNY 176.40\t\n查看详情\n\nPC-8NZT9K\t草稿\t手工采购\tUIQA530 测试供应商 10\t未设置\t2026-12-12\tCNY 117.99\t\n查看详情\n\nPC-BBCMSM\t草稿\t手工采购\tUIQA530 测试供应商 04\t未设置\t2026-12-12\tCNY 79.95\t\n查看详情\n\nPC-CY8QJB\t草稿\t手工采购\tUIQA530 测试供应商 08\t未设置\t2026-12-12\tCNY 105.23\t\n查看详情\n\nPC-FWJFPW\t草稿\t手工采购\tUIQA530 测试供应商 01\t未设置\t2026-12-12\tCNY 61.20\t\n查看详情\n\nPC-GJ2EE2\t草稿\t手工采购\tUIQA530 测试供应商 11\t未设置\t2026-12-12\tCNY 124.40\t\n查看详情\n\nPC-GP8QT2\t草稿\t手工采购\tUIQA530 测试供应商 05\t未设置\t2026-12-12\tCNY 86.24\t\n查看详情\n\nPC-GWQ6PA\t草稿\t手工采购\tUIQA530 测试供应商 15\t未设置\t2026-12-12\tCNY 150.24\t\n查看详情\n\nPC-HPXNN9\t草稿\t手工采购\tUIQA530 测试供应商 21\t未设置\t2026-12-12\tCNY 189.60\t\n查看详情\n\nPC-MKS8R5\t草稿\t手工采购\tUIQA530 测试供应商 07\t未设置\t2026-12-12\tCNY 98.88\t\n查看详情\n\nPC-N2W3UR\t草稿\t手工采购\tUIQA530 测试供应商 06\t未设置\t2026-12-12\tCNY 92.55\t\n查看详情\n\nPC-PXXF6Q\t草稿\t手工采购\tUIQA530 测试供应商 02\t未设置\t2026-12-12\tCNY 67.43\t\n查看详情\n\nPC-RZJ7B2\t草稿\t手工采购\tUIQA530 测试供应商 09\t未设置\t2026-12-12\tCNY 111.60\t\n查看详情\n\nPC-SFYHTW\t草稿\t手工采购\tUIQA530 测试供应商 18\t未设置\t2026-12-12\tCNY 169.83\t\n查看详情\n\nPC-VX8QC4\t草稿\t手工采购\tUIQA530 测试供应商 13\t未设置\t2026-12-12\tCNY 137.28\t\n查看详情\n\nPC-Z4CBTJ\t草稿\t手工采购\tUIQA530 测试供应商 16\t未设置\t2026-12-12\tCNY 156.75\t\n查看详情\n\nPC-ZFDYJU\t草稿\t手工采购\tUIQA530 测试供应商 14\t未设置\t2026-12-12\tCNY 143.75\t\n查看详情\n共 21 条\n1",
+      "buttons": [
+        [
+          "通知",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "新增采购合同",
+          false
+        ],
+        [
+          "从出口合同生成",
+          false
+        ],
+        [
+          "PC-26N6PV",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-2U4EYU",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-369ZTV",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-5XG7QQ",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-6AX4YM",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-8NZT9K",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-BBCMSM",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-CY8QJB",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-FWJFPW",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-GJ2EE2",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-GP8QT2",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-GWQ6PA",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-HPXNN9",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-MKS8R5",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-N2W3UR",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-PXXF6Q",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-RZJ7B2",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-SFYHTW",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-VX8QC4",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-Z4CBTJ",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "PC-ZFDYJU",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "采购合同",
+            "状态",
+            "来源",
+            "供应商",
+            "QC 负责人",
+            "交货日",
+            "金额",
+            "入口"
+          ],
+          "rows": [
+            "PC-26N6PV 草稿 手工采购 UIQA530 测试供应商 12 未设置 2026-12-12 CNY 130.83 查看详情",
+            "PC-2U4EYU 草稿 手工采购 UIQA530 测试供应商 17 未设置 2026-12-12 CNY 163.28 查看详情",
+            "PC-369ZTV 草稿 手工采购 UIQA530 测试供应商 20 未设置 2026-12-12 CNY 182.99 查看详情",
+            "PC-5XG7QQ 草稿 手工采购 UIQA530 测试供应商 03 未设置 2026-12-12 CNY 73.68 查看详情",
+            "PC-6AX4YM 草稿 手工采购 UIQA530 测试供应商 19 未设置 2026-12-12 CNY 176.40 查看详情",
+            "PC-8NZT9K 草稿 手工采购 UIQA530 测试供应商 10 未设置 2026-12-12 CNY 117.99 查看详情",
+            "PC-BBCMSM 草稿 手工采购 UIQA530 测试供应商 04 未设置 2026-12-12 CNY 79.95 查看详情",
+            "PC-CY8QJB 草稿 手工采购 UIQA530 测试供应商 08 未设置 2026-12-12 CNY 105.23 查看详情",
+            "PC-FWJFPW 草稿 手工采购 UIQA530 测试供应商 01 未设置 2026-12-12 CNY 61.20 查看详情",
+            "PC-GJ2EE2 草稿 手工采购 UIQA530 测试供应商 11 未设置 2026-12-12 CNY 124.40 查看详情",
+            "PC-GP8QT2 草稿 手工采购 UIQA530 测试供应商 05 未设置 2026-12-12 CNY 86.24 查看详情",
+            "PC-GWQ6PA 草稿 手工采购 UIQA530 测试供应商 15 未设置 2026-12-12 CNY 150.24 查看详情",
+            "PC-HPXNN9 草稿 手工采购 UIQA530 测试供应商 21 未设置 2026-12-12 CNY 189.60 查看详情",
+            "PC-MKS8R5 草稿 手工采购 UIQA530 测试供应商 07 未设置 2026-12-12 CNY 98.88 查看详情",
+            "PC-N2W3UR 草稿 手工采购 UIQA530 测试供应商 06 未设置 2026-12-12 CNY 92.55 查看详情",
+            "PC-PXXF6Q 草稿 手工采购 UIQA530 测试供应商 02 未设置 2026-12-12 CNY 67.43 查看详情",
+            "PC-RZJ7B2 草稿 手工采购 UIQA530 测试供应商 09 未设置 2026-12-12 CNY 111.60 查看详情",
+            "PC-SFYHTW 草稿 手工采购 UIQA530 测试供应商 18 未设置 2026-12-12 CNY 169.83 查看详情",
+            "PC-VX8QC4 草稿 手工采购 UIQA530 测试供应商 13 未设置 2026-12-12 CNY 137.28 查看详情",
+            "PC-Z4CBTJ 草稿 手工采购 UIQA530 测试供应商 16 未设置 2026-12-12 CNY 156.75 查看详情",
+            "PC-ZFDYJU 草稿 手工采购 UIQA530 测试供应商 14 未设置 2026-12-12 CNY 143.75 查看详情"
+          ],
+          "pager": "共 21 条\n1",
+          "sorting": 0
+        }
+      ]
+    },
+    "idLabel": "PC-FWJFPW",
+    "candidates": [
+      "暂无数据"
+    ],
+    "screen": "screenshots/purchase-contracts-reviewer-390.png",
+    "result": "只展开候选，不提交",
+    "done": true
+  },
+  {
+    "route": "/sample/deliveries",
+    "id": "审批人",
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-C7Yo8kCm.js",
+    "time": "2026-12-18T09:15:30.126Z",
+    "before": {
+      "route": "/sample/deliveries",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n寄样管理\n寄样单\n1\n待审核\n0\n已审核\n0\n寄样数量（统计范围）\n1\n费用（已审核）\nUSD 0.00\n\n单据指标随列表筛选变化。寄样数量与报表导出按客户、快递公司和日期覆盖各状态，不受关键词和审核状态筛选影响；导出最多 500 条。费用仅含已审核或已寄出记录，使用同一客户、快递和日期范围。\n\n寄样单列表\n寄样搜索\n审核状态\n全部状态\n客户\n输入客户编号或名称\n快递公司\n寄样起始日期\n寄样截止日期\n查询\n导出寄样报表\n新增寄样单\n寄样单号\t状态\t客户\t快递\t报价单\t费用\t入口\n\n寄样单号\n\t\n状态\n\t\n客户\n\t\n快递\n\t\n报价单\n\t\n费用\n\t\n入口\n\nSD-VXBURB\t草稿\tUIQA530 测试客户 01\tUIQA531 模拟承运人 / 未填\t-\tUSD 0.01\t\n查看详情\n共 1 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "通知",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "导出寄样报表",
+          false
+        ],
+        [
+          "新增寄样单",
+          false
+        ],
+        [
+          "SD-VXBURB",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "寄样单号",
+            "状态",
+            "客户",
+            "快递",
+            "报价单",
+            "费用",
+            "入口"
+          ],
+          "rows": [
+            "SD-VXBURB 草稿 UIQA530 测试客户 01 UIQA531 模拟承运人 / 未填 - USD 0.01 查看详情"
+          ],
+          "pager": "共 1 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "idLabel": "SD-VXBURB",
+    "candidates": [
+      "暂无数据"
+    ],
+    "screen": "screenshots/sample-deliveries-reviewer-1440.png",
+    "result": "只展开候选，不提交",
+    "done": true
+  },
+  {
+    "route": "/sample/deliveries",
+    "id": "审批人",
+    "view": [
+      1280,
+      720
+    ],
+    "build": "index-C7Yo8kCm.js",
+    "time": "2026-12-18T09:15:31.800Z",
+    "before": {
+      "route": "/sample/deliveries",
+      "size": [
+        1280,
+        720
+      ],
+      "body": "业务模块\n\n寄样管理\n寄样单\n1\n待审核\n0\n已审核\n0\n寄样数量（统计范围）\n1\n费用（已审核）\nUSD 0.00\n\n单据指标随列表筛选变化。寄样数量与报表导出按客户、快递公司和日期覆盖各状态，不受关键词和审核状态筛选影响；导出最多 500 条。费用仅含已审核或已寄出记录，使用同一客户、快递和日期范围。\n\n寄样单列表\n寄样搜索\n审核状态\n全部状态\n客户\n输入客户编号或名称\n快递公司\n寄样起始日期\n寄样截止日期\n查询\n导出寄样报表\n新增寄样单\n寄样单号\t状态\t客户\t快递\t报价单\t费用\t入口\n\n寄样单号\n\t\n状态\n\t\n客户\n\t\n快递\n\t\n报价单\n\t\n费用\n\t\n入口\n\nSD-VXBURB\t草稿\tUIQA530 测试客户 01\tUIQA531 模拟承运人 / 未填\t-\tUSD 0.01\t\n查看详情\n共 1 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "通知",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "导出寄样报表",
+          false
+        ],
+        [
+          "新增寄样单",
+          false
+        ],
+        [
+          "SD-VXBURB",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "寄样单号",
+            "状态",
+            "客户",
+            "快递",
+            "报价单",
+            "费用",
+            "入口"
+          ],
+          "rows": [
+            "SD-VXBURB 草稿 UIQA530 测试客户 01 UIQA531 模拟承运人 / 未填 - USD 0.01 查看详情"
+          ],
+          "pager": "共 1 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "idLabel": "SD-VXBURB",
+    "candidates": [
+      "暂无数据"
+    ],
+    "screen": "screenshots/sample-deliveries-reviewer-1280.png",
+    "result": "只展开候选，不提交",
+    "done": true
+  },
+  {
+    "route": "/sample/deliveries",
+    "id": "审批人",
+    "view": [
+      390,
+      844
+    ],
+    "build": "index-C7Yo8kCm.js",
+    "time": "2026-12-18T09:15:33.808Z",
+    "before": {
+      "route": "/sample/deliveries",
+      "size": [
+        390,
+        844
+      ],
+      "body": "业务模块\n\n寄样管理\n寄样单\n1\n待审核\n0\n已审核\n0\n寄样数量（统计范围）\n1\n费用（已审核）\nUSD 0.00\n\n单据指标随列表筛选变化。寄样数量与报表导出按客户、快递公司和日期覆盖各状态，不受关键词和审核状态筛选影响；导出最多 500 条。费用仅含已审核或已寄出记录，使用同一客户、快递和日期范围。\n\n寄样单列表\n寄样搜索\n审核状态\n全部状态\n客户\n输入客户编号或名称\n快递公司\n寄样起始日期\n寄样截止日期\n查询\n导出寄样报表\n新增寄样单\n寄样单号\t状态\t客户\t快递\t报价单\t费用\t入口\n\n寄样单号\n\t\n状态\n\t\n客户\n\t\n快递\n\t\n报价单\n\t\n费用\n\t\n入口\n\nSD-VXBURB\t草稿\tUIQA530 测试客户 01\tUIQA531 模拟承运人 / 未填\t-\tUSD 0.01\t\n查看详情\n共 1 条\n1",
+      "buttons": [
+        [
+          "通知",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "导出寄样报表",
+          false
+        ],
+        [
+          "新增寄样单",
+          false
+        ],
+        [
+          "SD-VXBURB",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "寄样单号",
+            "状态",
+            "客户",
+            "快递",
+            "报价单",
+            "费用",
+            "入口"
+          ],
+          "rows": [
+            "SD-VXBURB 草稿 UIQA530 测试客户 01 UIQA531 模拟承运人 / 未填 - USD 0.01 查看详情"
+          ],
+          "pager": "共 1 条\n1",
+          "sorting": 0
+        }
+      ]
+    },
+    "idLabel": "SD-VXBURB",
+    "candidates": [
+      "暂无数据"
+    ],
+    "screen": "screenshots/sample-deliveries-reviewer-390.png",
+    "result": "只展开候选，不提交",
+    "done": true
+  },
+  {
+    "route": "/finance/reimbursements",
+    "id": "审批人",
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-C7Yo8kCm.js",
+    "time": "2026-12-18T09:15:36.645Z",
+    "before": {
+      "route": "/finance/reimbursements",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n报销管理\n报销单列表\n搜索\n状态\n全部状态\n分类\n全部分类\n查询\n新增报销\n报销单号\t申请人\t部门\t分类\t金额\t状态\n\n报销单号\n\t\n申请人\n\t\n部门\n\t\n分类\n\t\n金额\n\t\n状态\n\n\n\n暂无数据\n\n完成首次录入后，这里会显示对应记录\n\n报销单 0 条\nCNY 0.00",
+      "buttons": [
+        [
+          "通知",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "新增报销",
+          false
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "报销单号",
+            "申请人",
+            "部门",
+            "分类",
+            "金额",
+            "状态"
+          ],
+          "rows": [],
+          "sorting": 0
+        }
+      ]
+    },
+    "idLabel": "",
+    "candidates": [
+      "暂无数据"
+    ],
+    "screen": "screenshots/finance-reimbursements-reviewer-1440.png",
+    "result": "只展开候选，不提交",
+    "done": true
+  },
+  {
+    "route": "/finance/reimbursements",
+    "id": "审批人",
+    "view": [
+      1280,
+      720
+    ],
+    "build": "index-C7Yo8kCm.js",
+    "time": "2026-12-18T09:15:40.961Z",
+    "before": {
+      "route": "/finance/reimbursements",
+      "size": [
+        1280,
+        720
+      ],
+      "body": "业务模块\n\n报销管理\n报销单列表\n搜索\n状态\n全部状态\n分类\n全部分类\n查询\n新增报销\n报销单号\t申请人\t部门\t分类\t金额\t状态\n\n报销单号\n\t\n申请人\n\t\n部门\n\t\n分类\n\t\n金额\n\t\n状态\n\n\n\n暂无数据\n\n完成首次录入后，这里会显示对应记录\n\n报销单 0 条\nCNY 0.00",
+      "buttons": [
+        [
+          "通知",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "新增报销",
+          false
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "报销单号",
+            "申请人",
+            "部门",
+            "分类",
+            "金额",
+            "状态"
+          ],
+          "rows": [],
+          "sorting": 0
+        }
+      ]
+    },
+    "idLabel": "",
+    "candidates": [
+      "暂无数据"
+    ],
+    "screen": "screenshots/finance-reimbursements-reviewer-1280.png",
+    "result": "只展开候选，不提交",
+    "done": true
+  },
+  {
+    "route": "/finance/reimbursements",
+    "id": "审批人",
+    "view": [
+      390,
+      844
+    ],
+    "build": "index-C7Yo8kCm.js",
+    "time": "2026-12-18T09:15:45.666Z",
+    "before": {
+      "route": "/finance/reimbursements",
+      "size": [
+        390,
+        844
+      ],
+      "body": "业务模块\n\n报销管理\n报销单列表\n搜索\n状态\n全部状态\n分类\n全部分类\n查询\n新增报销\n报销单号\t申请人\t部门\t分类\t金额\t状态\n\n报销单号\n\t\n申请人\n\t\n部门\n\t\n分类\n\t\n金额\n\t\n状态\n\n\n\n暂无数据\n\n完成首次录入后，这里会显示对应记录\n\n报销单 0 条\nCNY 0.00",
+      "buttons": [
+        [
+          "通知",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "新增报销",
+          false
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "报销单号",
+            "申请人",
+            "部门",
+            "分类",
+            "金额",
+            "状态"
+          ],
+          "rows": [],
+          "sorting": 0
+        }
+      ]
+    },
+    "idLabel": "",
+    "candidates": [
+      "暂无数据"
+    ],
+    "screen": "screenshots/finance-reimbursements-reviewer-390.png",
+    "result": "只展开候选，不提交",
+    "done": true
+  }
+]

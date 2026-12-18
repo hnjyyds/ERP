@@ -1,0 +1,1472 @@
+[
+  {
+    "route": "/finance/reports",
+    "id": "C05",
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-C7Yo8kCm.js",
+    "time": "2026-12-18T08:41:56.543Z",
+    "fields": [
+      {
+        "key": "起始日期",
+        "before": [
+          {
+            "value": "",
+            "label": "起始日期",
+            "box": [
+              281,
+              176.6484375,
+              260,
+              36
+            ],
+            "hit": true,
+            "active": false,
+            "popup": false
+          },
+          {
+            "value": "",
+            "label": "结束日期",
+            "box": [
+              553,
+              176.6484375,
+              200.8203125,
+              36
+            ],
+            "hit": true,
+            "active": false,
+            "popup": false
+          }
+        ],
+        "ax": [
+          [
+            "Date",
+            "起始日期",
+            null
+          ],
+          [
+            "Date",
+            "结束日期",
+            null
+          ],
+          [
+            "spinbutton",
+            "年 年",
+            0
+          ],
+          [
+            "spinbutton",
+            "月 月",
+            0
+          ],
+          [
+            "spinbutton",
+            "日 日",
+            0
+          ],
+          [
+            "spinbutton",
+            "年 年",
+            0
+          ],
+          [
+            "spinbutton",
+            "月 月",
+            0
+          ],
+          [
+            "spinbutton",
+            "日 日",
+            0
+          ]
+        ],
+        "open": [
+          {
+            "value": "",
+            "label": "起始日期",
+            "box": [
+              281,
+              176.6484375,
+              260,
+              36
+            ],
+            "hit": true,
+            "active": true,
+            "popup": false
+          },
+          {
+            "value": "",
+            "label": "结束日期",
+            "box": [
+              553,
+              176.6484375,
+              200.8203125,
+              36
+            ],
+            "hit": true,
+            "active": false,
+            "popup": false
+          }
+        ],
+        "openShot": "screenshots/date-open-0-1440.png",
+        "visible": [],
+        "picked": [
+          {
+            "value": "",
+            "label": "起始日期",
+            "box": [
+              281,
+              176.6484375,
+              260,
+              36
+            ],
+            "hit": true,
+            "active": true,
+            "popup": false
+          },
+          {
+            "value": "",
+            "label": "结束日期",
+            "box": [
+              553,
+              176.6484375,
+              200.8203125,
+              36
+            ],
+            "hit": true,
+            "active": false,
+            "popup": false
+          }
+        ],
+        "pickedShot": "screenshots/date-picked-0-1440.png",
+        "alt": [
+          {
+            "value": "",
+            "label": "起始日期",
+            "box": [
+              281,
+              176.6484375,
+              260,
+              36
+            ],
+            "hit": true,
+            "active": true,
+            "popup": false
+          },
+          {
+            "value": "",
+            "label": "结束日期",
+            "box": [
+              553,
+              176.6484375,
+              200.8203125,
+              36
+            ],
+            "hit": true,
+            "active": false,
+            "popup": false
+          }
+        ],
+        "altAX": [
+          [
+            "Date",
+            "起始日期",
+            null
+          ],
+          [
+            "Date",
+            "结束日期",
+            null
+          ],
+          [
+            "spinbutton",
+            "年 年",
+            0
+          ],
+          [
+            "spinbutton",
+            "月 月",
+            0
+          ],
+          [
+            "spinbutton",
+            "日 日",
+            0
+          ],
+          [
+            "spinbutton",
+            "年 年",
+            0
+          ],
+          [
+            "spinbutton",
+            "月 月",
+            0
+          ],
+          [
+            "spinbutton",
+            "日 日",
+            0
+          ]
+        ],
+        "altShot": "screenshots/date-key-0-1440.png",
+        "keyPicked": [
+          {
+            "value": "",
+            "label": "起始日期",
+            "box": [
+              281,
+              176.6484375,
+              260,
+              36
+            ],
+            "hit": true,
+            "active": true,
+            "popup": false
+          },
+          {
+            "value": "",
+            "label": "结束日期",
+            "box": [
+              553,
+              176.6484375,
+              200.8203125,
+              36
+            ],
+            "hit": true,
+            "active": false,
+            "popup": false
+          }
+        ]
+      },
+      {
+        "key": "结束日期",
+        "before": [
+          {
+            "value": "",
+            "label": "起始日期",
+            "box": [
+              281,
+              176.6484375,
+              260,
+              36
+            ],
+            "hit": true,
+            "active": false,
+            "popup": false
+          },
+          {
+            "value": "",
+            "label": "结束日期",
+            "box": [
+              553,
+              176.6484375,
+              200.8203125,
+              36
+            ],
+            "hit": true,
+            "active": false,
+            "popup": false
+          }
+        ],
+        "ax": [
+          [
+            "Date",
+            "起始日期",
+            null
+          ],
+          [
+            "Date",
+            "结束日期",
+            null
+          ],
+          [
+            "spinbutton",
+            "年 年",
+            0
+          ],
+          [
+            "spinbutton",
+            "月 月",
+            0
+          ],
+          [
+            "spinbutton",
+            "日 日",
+            0
+          ],
+          [
+            "spinbutton",
+            "年 年",
+            0
+          ],
+          [
+            "spinbutton",
+            "月 月",
+            0
+          ],
+          [
+            "spinbutton",
+            "日 日",
+            0
+          ]
+        ],
+        "open": [
+          {
+            "value": "",
+            "label": "起始日期",
+            "box": [
+              281,
+              176.6484375,
+              260,
+              36
+            ],
+            "hit": true,
+            "active": false,
+            "popup": false
+          },
+          {
+            "value": "",
+            "label": "结束日期",
+            "box": [
+              553,
+              176.6484375,
+              200.8203125,
+              36
+            ],
+            "hit": true,
+            "active": true,
+            "popup": false
+          }
+        ],
+        "openShot": "screenshots/date-open-1-1440.png",
+        "visible": [],
+        "picked": [
+          {
+            "value": "",
+            "label": "起始日期",
+            "box": [
+              281,
+              176.6484375,
+              260,
+              36
+            ],
+            "hit": true,
+            "active": false,
+            "popup": false
+          },
+          {
+            "value": "",
+            "label": "结束日期",
+            "box": [
+              553,
+              176.6484375,
+              200.8203125,
+              36
+            ],
+            "hit": true,
+            "active": true,
+            "popup": false
+          }
+        ],
+        "pickedShot": "screenshots/date-picked-1-1440.png",
+        "alt": [
+          {
+            "value": "",
+            "label": "起始日期",
+            "box": [
+              281,
+              176.6484375,
+              260,
+              36
+            ],
+            "hit": true,
+            "active": false,
+            "popup": false
+          },
+          {
+            "value": "",
+            "label": "结束日期",
+            "box": [
+              553,
+              176.6484375,
+              200.8203125,
+              36
+            ],
+            "hit": true,
+            "active": true,
+            "popup": false
+          }
+        ],
+        "altAX": [
+          [
+            "Date",
+            "起始日期",
+            null
+          ],
+          [
+            "Date",
+            "结束日期",
+            null
+          ],
+          [
+            "spinbutton",
+            "年 年",
+            0
+          ],
+          [
+            "spinbutton",
+            "月 月",
+            0
+          ],
+          [
+            "spinbutton",
+            "日 日",
+            0
+          ],
+          [
+            "spinbutton",
+            "年 年",
+            0
+          ],
+          [
+            "spinbutton",
+            "月 月",
+            0
+          ],
+          [
+            "spinbutton",
+            "日 日",
+            0
+          ]
+        ],
+        "altShot": "screenshots/date-key-1-1440.png",
+        "keyPicked": [
+          {
+            "value": "",
+            "label": "起始日期",
+            "box": [
+              281,
+              176.6484375,
+              260,
+              36
+            ],
+            "hit": true,
+            "active": false,
+            "popup": false
+          },
+          {
+            "value": "",
+            "label": "结束日期",
+            "box": [
+              553,
+              176.6484375,
+              200.8203125,
+              36
+            ],
+            "hit": true,
+            "active": true,
+            "popup": false
+          }
+        ]
+      }
+    ],
+    "extra": [
+      [
+        "",
+        "date",
+        "",
+        false
+      ],
+      [
+        "",
+        "date",
+        "",
+        false
+      ]
+    ],
+    "result": "实测",
+    "done": true
+  },
+  {
+    "route": "/finance/reports",
+    "id": "C05",
+    "view": [
+      1280,
+      720
+    ],
+    "build": "index-C7Yo8kCm.js",
+    "time": "2026-12-18T08:42:06.200Z",
+    "fields": [
+      {
+        "key": "起始日期",
+        "before": [
+          {
+            "value": "",
+            "label": "起始日期",
+            "box": [
+              281,
+              176.6484375,
+              222.4609375,
+              36
+            ],
+            "hit": true,
+            "active": false,
+            "popup": false
+          },
+          {
+            "value": "",
+            "label": "结束日期",
+            "box": [
+              515.4609375,
+              176.6484375,
+              160,
+              36
+            ],
+            "hit": true,
+            "active": false,
+            "popup": false
+          }
+        ],
+        "ax": [
+          [
+            "Date",
+            "起始日期",
+            null
+          ],
+          [
+            "Date",
+            "结束日期",
+            null
+          ],
+          [
+            "spinbutton",
+            "年 年",
+            0
+          ],
+          [
+            "spinbutton",
+            "月 月",
+            0
+          ],
+          [
+            "spinbutton",
+            "日 日",
+            0
+          ],
+          [
+            "spinbutton",
+            "年 年",
+            0
+          ],
+          [
+            "spinbutton",
+            "月 月",
+            0
+          ],
+          [
+            "spinbutton",
+            "日 日",
+            0
+          ]
+        ],
+        "open": [
+          {
+            "value": "",
+            "label": "起始日期",
+            "box": [
+              281,
+              176.6484375,
+              222.4609375,
+              36
+            ],
+            "hit": true,
+            "active": true,
+            "popup": false
+          },
+          {
+            "value": "",
+            "label": "结束日期",
+            "box": [
+              515.4609375,
+              176.6484375,
+              160,
+              36
+            ],
+            "hit": true,
+            "active": false,
+            "popup": false
+          }
+        ],
+        "openShot": "screenshots/date-open-0-1280.png",
+        "visible": [],
+        "picked": [
+          {
+            "value": "",
+            "label": "起始日期",
+            "box": [
+              281,
+              176.6484375,
+              222.4609375,
+              36
+            ],
+            "hit": true,
+            "active": true,
+            "popup": false
+          },
+          {
+            "value": "",
+            "label": "结束日期",
+            "box": [
+              515.4609375,
+              176.6484375,
+              160,
+              36
+            ],
+            "hit": true,
+            "active": false,
+            "popup": false
+          }
+        ],
+        "pickedShot": "screenshots/date-picked-0-1280.png",
+        "alt": [
+          {
+            "value": "",
+            "label": "起始日期",
+            "box": [
+              281,
+              176.6484375,
+              222.4609375,
+              36
+            ],
+            "hit": true,
+            "active": true,
+            "popup": false
+          },
+          {
+            "value": "",
+            "label": "结束日期",
+            "box": [
+              515.4609375,
+              176.6484375,
+              160,
+              36
+            ],
+            "hit": true,
+            "active": false,
+            "popup": false
+          }
+        ],
+        "altAX": [
+          [
+            "Date",
+            "起始日期",
+            null
+          ],
+          [
+            "Date",
+            "结束日期",
+            null
+          ],
+          [
+            "spinbutton",
+            "年 年",
+            0
+          ],
+          [
+            "spinbutton",
+            "月 月",
+            0
+          ],
+          [
+            "spinbutton",
+            "日 日",
+            0
+          ],
+          [
+            "spinbutton",
+            "年 年",
+            0
+          ],
+          [
+            "spinbutton",
+            "月 月",
+            0
+          ],
+          [
+            "spinbutton",
+            "日 日",
+            0
+          ]
+        ],
+        "altShot": "screenshots/date-key-0-1280.png",
+        "keyPicked": [
+          {
+            "value": "",
+            "label": "起始日期",
+            "box": [
+              281,
+              176.6484375,
+              222.4609375,
+              36
+            ],
+            "hit": true,
+            "active": true,
+            "popup": false
+          },
+          {
+            "value": "",
+            "label": "结束日期",
+            "box": [
+              515.4609375,
+              176.6484375,
+              160,
+              36
+            ],
+            "hit": true,
+            "active": false,
+            "popup": false
+          }
+        ]
+      },
+      {
+        "key": "结束日期",
+        "before": [
+          {
+            "value": "",
+            "label": "起始日期",
+            "box": [
+              281,
+              176.6484375,
+              222.4609375,
+              36
+            ],
+            "hit": true,
+            "active": false,
+            "popup": false
+          },
+          {
+            "value": "",
+            "label": "结束日期",
+            "box": [
+              515.4609375,
+              176.6484375,
+              160,
+              36
+            ],
+            "hit": true,
+            "active": false,
+            "popup": false
+          }
+        ],
+        "ax": [
+          [
+            "Date",
+            "起始日期",
+            null
+          ],
+          [
+            "Date",
+            "结束日期",
+            null
+          ],
+          [
+            "spinbutton",
+            "年 年",
+            0
+          ],
+          [
+            "spinbutton",
+            "月 月",
+            0
+          ],
+          [
+            "spinbutton",
+            "日 日",
+            0
+          ],
+          [
+            "spinbutton",
+            "年 年",
+            0
+          ],
+          [
+            "spinbutton",
+            "月 月",
+            0
+          ],
+          [
+            "spinbutton",
+            "日 日",
+            0
+          ]
+        ],
+        "open": [
+          {
+            "value": "",
+            "label": "起始日期",
+            "box": [
+              281,
+              176.6484375,
+              222.4609375,
+              36
+            ],
+            "hit": true,
+            "active": false,
+            "popup": false
+          },
+          {
+            "value": "",
+            "label": "结束日期",
+            "box": [
+              515.4609375,
+              176.6484375,
+              160,
+              36
+            ],
+            "hit": true,
+            "active": true,
+            "popup": false
+          }
+        ],
+        "openShot": "screenshots/date-open-1-1280.png",
+        "visible": [],
+        "picked": [
+          {
+            "value": "",
+            "label": "起始日期",
+            "box": [
+              281,
+              176.6484375,
+              222.4609375,
+              36
+            ],
+            "hit": true,
+            "active": false,
+            "popup": false
+          },
+          {
+            "value": "",
+            "label": "结束日期",
+            "box": [
+              515.4609375,
+              176.6484375,
+              160,
+              36
+            ],
+            "hit": true,
+            "active": true,
+            "popup": false
+          }
+        ],
+        "pickedShot": "screenshots/date-picked-1-1280.png",
+        "alt": [
+          {
+            "value": "",
+            "label": "起始日期",
+            "box": [
+              281,
+              176.6484375,
+              222.4609375,
+              36
+            ],
+            "hit": true,
+            "active": false,
+            "popup": false
+          },
+          {
+            "value": "",
+            "label": "结束日期",
+            "box": [
+              515.4609375,
+              176.6484375,
+              160,
+              36
+            ],
+            "hit": true,
+            "active": true,
+            "popup": false
+          }
+        ],
+        "altAX": [
+          [
+            "Date",
+            "起始日期",
+            null
+          ],
+          [
+            "Date",
+            "结束日期",
+            null
+          ],
+          [
+            "spinbutton",
+            "年 年",
+            0
+          ],
+          [
+            "spinbutton",
+            "月 月",
+            0
+          ],
+          [
+            "spinbutton",
+            "日 日",
+            0
+          ],
+          [
+            "spinbutton",
+            "年 年",
+            0
+          ],
+          [
+            "spinbutton",
+            "月 月",
+            0
+          ],
+          [
+            "spinbutton",
+            "日 日",
+            0
+          ]
+        ],
+        "altShot": "screenshots/date-key-1-1280.png",
+        "keyPicked": [
+          {
+            "value": "",
+            "label": "起始日期",
+            "box": [
+              281,
+              176.6484375,
+              222.4609375,
+              36
+            ],
+            "hit": true,
+            "active": false,
+            "popup": false
+          },
+          {
+            "value": "",
+            "label": "结束日期",
+            "box": [
+              515.4609375,
+              176.6484375,
+              160,
+              36
+            ],
+            "hit": true,
+            "active": true,
+            "popup": false
+          }
+        ]
+      }
+    ],
+    "extra": [
+      [
+        "",
+        "date",
+        "",
+        false
+      ],
+      [
+        "",
+        "date",
+        "",
+        false
+      ]
+    ],
+    "result": "实测",
+    "done": true
+  },
+  {
+    "route": "/finance/reports",
+    "id": "C05",
+    "view": [
+      390,
+      844
+    ],
+    "build": "index-C7Yo8kCm.js",
+    "time": "2026-12-18T08:42:14.798Z",
+    "fields": [
+      {
+        "key": "起始日期",
+        "before": [
+          {
+            "value": "",
+            "label": "起始日期",
+            "box": [
+              31,
+              236.6953125,
+              328,
+              44
+            ],
+            "hit": true,
+            "active": false,
+            "popup": false
+          },
+          {
+            "value": "",
+            "label": "结束日期",
+            "box": [
+              31,
+              314.6953125,
+              328,
+              44
+            ],
+            "hit": true,
+            "active": false,
+            "popup": false
+          }
+        ],
+        "ax": [
+          [
+            "Date",
+            "起始日期",
+            null
+          ],
+          [
+            "Date",
+            "结束日期",
+            null
+          ],
+          [
+            "spinbutton",
+            "年 年",
+            0
+          ],
+          [
+            "spinbutton",
+            "月 月",
+            0
+          ],
+          [
+            "spinbutton",
+            "日 日",
+            0
+          ],
+          [
+            "spinbutton",
+            "年 年",
+            0
+          ],
+          [
+            "spinbutton",
+            "月 月",
+            0
+          ],
+          [
+            "spinbutton",
+            "日 日",
+            0
+          ]
+        ],
+        "open": [
+          {
+            "value": "",
+            "label": "起始日期",
+            "box": [
+              31,
+              236.6953125,
+              328,
+              44
+            ],
+            "hit": true,
+            "active": true,
+            "popup": false
+          },
+          {
+            "value": "",
+            "label": "结束日期",
+            "box": [
+              31,
+              314.6953125,
+              328,
+              44
+            ],
+            "hit": true,
+            "active": false,
+            "popup": false
+          }
+        ],
+        "openShot": "screenshots/date-open-0-390.png",
+        "visible": [],
+        "picked": [
+          {
+            "value": "",
+            "label": "起始日期",
+            "box": [
+              31,
+              236.6953125,
+              328,
+              44
+            ],
+            "hit": true,
+            "active": true,
+            "popup": false
+          },
+          {
+            "value": "",
+            "label": "结束日期",
+            "box": [
+              31,
+              314.6953125,
+              328,
+              44
+            ],
+            "hit": true,
+            "active": false,
+            "popup": false
+          }
+        ],
+        "pickedShot": "screenshots/date-picked-0-390.png",
+        "alt": [
+          {
+            "value": "",
+            "label": "起始日期",
+            "box": [
+              31,
+              102.1953125,
+              328,
+              44
+            ],
+            "hit": true,
+            "active": true,
+            "popup": false
+          },
+          {
+            "value": "",
+            "label": "结束日期",
+            "box": [
+              31,
+              180.1953125,
+              328,
+              44
+            ],
+            "hit": true,
+            "active": false,
+            "popup": false
+          }
+        ],
+        "altAX": [
+          [
+            "Date",
+            "起始日期",
+            null
+          ],
+          [
+            "Date",
+            "结束日期",
+            null
+          ],
+          [
+            "spinbutton",
+            "年 年",
+            0
+          ],
+          [
+            "spinbutton",
+            "月 月",
+            0
+          ],
+          [
+            "spinbutton",
+            "日 日",
+            0
+          ],
+          [
+            "spinbutton",
+            "年 年",
+            0
+          ],
+          [
+            "spinbutton",
+            "月 月",
+            0
+          ],
+          [
+            "spinbutton",
+            "日 日",
+            0
+          ]
+        ],
+        "altShot": "screenshots/date-key-0-390.png",
+        "keyPicked": [
+          {
+            "value": "",
+            "label": "起始日期",
+            "box": [
+              31,
+              102.1953125,
+              328,
+              44
+            ],
+            "hit": true,
+            "active": true,
+            "popup": false
+          },
+          {
+            "value": "",
+            "label": "结束日期",
+            "box": [
+              31,
+              180.1953125,
+              328,
+              44
+            ],
+            "hit": true,
+            "active": false,
+            "popup": false
+          }
+        ]
+      },
+      {
+        "key": "结束日期",
+        "before": [
+          {
+            "value": "",
+            "label": "起始日期",
+            "box": [
+              31,
+              236.6953125,
+              328,
+              44
+            ],
+            "hit": true,
+            "active": false,
+            "popup": false
+          },
+          {
+            "value": "",
+            "label": "结束日期",
+            "box": [
+              31,
+              314.6953125,
+              328,
+              44
+            ],
+            "hit": true,
+            "active": false,
+            "popup": false
+          }
+        ],
+        "ax": [
+          [
+            "Date",
+            "起始日期",
+            null
+          ],
+          [
+            "Date",
+            "结束日期",
+            null
+          ],
+          [
+            "spinbutton",
+            "年 年",
+            0
+          ],
+          [
+            "spinbutton",
+            "月 月",
+            0
+          ],
+          [
+            "spinbutton",
+            "日 日",
+            0
+          ],
+          [
+            "spinbutton",
+            "年 年",
+            0
+          ],
+          [
+            "spinbutton",
+            "月 月",
+            0
+          ],
+          [
+            "spinbutton",
+            "日 日",
+            0
+          ]
+        ],
+        "open": [
+          {
+            "value": "",
+            "label": "起始日期",
+            "box": [
+              31,
+              236.6953125,
+              328,
+              44
+            ],
+            "hit": true,
+            "active": false,
+            "popup": false
+          },
+          {
+            "value": "",
+            "label": "结束日期",
+            "box": [
+              31,
+              314.6953125,
+              328,
+              44
+            ],
+            "hit": true,
+            "active": true,
+            "popup": false
+          }
+        ],
+        "openShot": "screenshots/date-open-1-390.png",
+        "visible": [],
+        "picked": [
+          {
+            "value": "",
+            "label": "起始日期",
+            "box": [
+              31,
+              236.6953125,
+              328,
+              44
+            ],
+            "hit": true,
+            "active": false,
+            "popup": false
+          },
+          {
+            "value": "",
+            "label": "结束日期",
+            "box": [
+              31,
+              314.6953125,
+              328,
+              44
+            ],
+            "hit": true,
+            "active": true,
+            "popup": false
+          }
+        ],
+        "pickedShot": "screenshots/date-picked-1-390.png",
+        "alt": [
+          {
+            "value": "",
+            "label": "起始日期",
+            "box": [
+              31,
+              102.1953125,
+              328,
+              44
+            ],
+            "hit": true,
+            "active": false,
+            "popup": false
+          },
+          {
+            "value": "",
+            "label": "结束日期",
+            "box": [
+              31,
+              180.1953125,
+              328,
+              44
+            ],
+            "hit": true,
+            "active": true,
+            "popup": false
+          }
+        ],
+        "altAX": [
+          [
+            "Date",
+            "起始日期",
+            null
+          ],
+          [
+            "Date",
+            "结束日期",
+            null
+          ],
+          [
+            "spinbutton",
+            "年 年",
+            0
+          ],
+          [
+            "spinbutton",
+            "月 月",
+            0
+          ],
+          [
+            "spinbutton",
+            "日 日",
+            0
+          ],
+          [
+            "spinbutton",
+            "年 年",
+            0
+          ],
+          [
+            "spinbutton",
+            "月 月",
+            0
+          ],
+          [
+            "spinbutton",
+            "日 日",
+            0
+          ]
+        ],
+        "altShot": "screenshots/date-key-1-390.png",
+        "keyPicked": [
+          {
+            "value": "",
+            "label": "起始日期",
+            "box": [
+              31,
+              102.1953125,
+              328,
+              44
+            ],
+            "hit": true,
+            "active": false,
+            "popup": false
+          },
+          {
+            "value": "",
+            "label": "结束日期",
+            "box": [
+              31,
+              180.1953125,
+              328,
+              44
+            ],
+            "hit": true,
+            "active": true,
+            "popup": false
+          }
+        ]
+      }
+    ],
+    "extra": [
+      [
+        "",
+        "date",
+        "",
+        false
+      ],
+      [
+        "",
+        "date",
+        "",
+        false
+      ]
+    ],
+    "result": "实测",
+    "done": true
+  }
+]
