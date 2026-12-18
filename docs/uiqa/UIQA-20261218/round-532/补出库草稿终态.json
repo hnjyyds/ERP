@@ -1,0 +1,263 @@
+[
+  {
+    "route": "/warehouse/outbound-orders",
+    "id": "C08",
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:24:13.980Z",
+    "checks": [
+      {
+        "code": "XP-OUT-5SYNN6",
+        "action": "查看详情",
+        "line": "XP-OUT-5SYNN6 已出库 正式出库 成品出库 SP-E3S5WZ UIQA530 测试客户 01 2026-12-18 10.00 查看详情",
+        "after": {
+          "route": "/warehouse/outbound-orders/084179ea-dc38-461b-94ab-3409905009c2?returnTo=%2Fwarehouse%2Foutbound-orders",
+          "size": [
+            1440,
+            900
+          ],
+          "body": "业务模块\n\n货物出库\n65\n出库单\n21\n草稿\n20\n待审批\n0\n已出库\n1\n出库数量\n420.00\n可用库存（库存查询）\n0.00\n\n库存数量按库存搜索条件统计，不随单据筛选变化。\n\n出库明细和库存流水\n返回列表\n出库单\nXP-OUT-5SYNN6\n来源单据\n发货计划 / SP-E3S5WZ\n客户\nUIQA530 测试客户 01\n出库模式\n正式出库\n状态\n已出库\n出库日期\n2026-12-18\n库位\n公司仓库 / UIQA532-A01\n出库明细\n1 条\n商品\t规格\t数量\t库存状态\nUIQA530-P-01 UIQA530 验收围巾 01\t150×70 cm\t10 pcs\t可用\n库存搜索\n查库存\n库存余额\n1 条\n商品\t库位\t可用\t待检\t锁定\nUIQA530-P-01 UIQA530 验收围巾 01\t公司仓库 / UIQA532-A01\t0 pcs\t0 pcs\t0 pcs\n出库流水\n1 条\n日期\t方向\t商品\t数量\t来源\n2026-12-18\t出库 / 可用\tUIQA530-P-01 UIQA530 验收围巾 01\t10 pcs\tXP-OUT-5SYNN6",
+          "buttons": [
+            [
+              "65",
+              false
+            ],
+            [
+              "系统设置",
+              false
+            ],
+            [
+              "返回列表",
+              false
+            ],
+            [
+              "查库存",
+              false
+            ]
+          ],
+          "tables": []
+        },
+        "form": null,
+        "shot": "screenshots/warehouse-outbound-orders-XP-OUT-5SYNN6-result-1440.png",
+        "matched": true
+      },
+      {
+        "code": "XP-OUT-UK86DH",
+        "action": "查看详情",
+        "line": "XP-OUT-UK86DH 草稿 正式出库 成品出库 SP-57E9J4 UIQA530 测试客户 02 2026-12-18 11.00 查看详情",
+        "after": {
+          "route": "/warehouse/outbound-orders/850d8d5c-9939-43f8-8962-c90f9cd34000?returnTo=%2Fwarehouse%2Foutbound-orders",
+          "size": [
+            1440,
+            900
+          ],
+          "body": "业务模块\n\n货物出库\n65\n出库单\n21\n草稿\n20\n待审批\n0\n已出库\n1\n出库数量\n420.00\n可用库存（库存查询）\n0.00\n\n库存数量按库存搜索条件统计，不随单据筛选变化。\n\n出库明细和库存流水\n作废出库单\n返回列表\n出库单\nXP-OUT-UK86DH\n来源单据\n发货计划 / SP-57E9J4\n客户\nUIQA530 测试客户 02\n出库模式\n正式出库\n状态\n草稿\n出库日期\n2026-12-18\n库位\n公司仓库 / UIQA532-A01\n出库明细\n1 条\n商品\t规格\t数量\t库存状态\nUIQA530-P-02 UIQA530 验收围巾 02\t151×70 cm\t11 pcs\t可用\n库存搜索\n查库存\n库存余额\n0 条\n商品\t库位\t可用\t待检\t锁定\n暂无库存余额\n出库流水\n0 条\n日期\t方向\t商品\t数量\t来源\n暂无出库流水",
+          "buttons": [
+            [
+              "65",
+              false
+            ],
+            [
+              "系统设置",
+              false
+            ],
+            [
+              "作废出库单",
+              false
+            ],
+            [
+              "返回列表",
+              false
+            ],
+            [
+              "查库存",
+              false
+            ]
+          ],
+          "tables": []
+        },
+        "form": null,
+        "shot": "screenshots/warehouse-outbound-orders-XP-OUT-UK86DH-result-1440.png",
+        "matched": true
+      }
+    ],
+    "done": true
+  },
+  {
+    "route": "/warehouse/outbound-orders",
+    "id": "C08",
+    "view": [
+      1280,
+      720
+    ],
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:24:17.473Z",
+    "checks": [
+      {
+        "code": "XP-OUT-5SYNN6",
+        "action": "查看详情",
+        "line": "XP-OUT-5SYNN6 已出库 正式出库 成品出库 SP-E3S5WZ UIQA530 测试客户 01 2026-12-18 10.00 查看详情",
+        "after": {
+          "route": "/warehouse/outbound-orders/084179ea-dc38-461b-94ab-3409905009c2?returnTo=%2Fwarehouse%2Foutbound-orders",
+          "size": [
+            1280,
+            720
+          ],
+          "body": "业务模块\n\n货物出库\n65\n出库单\n21\n草稿\n20\n待审批\n0\n已出库\n1\n出库数量\n420.00\n可用库存（库存查询）\n0.00\n\n库存数量按库存搜索条件统计，不随单据筛选变化。\n\n出库明细和库存流水\n返回列表\n出库单\nXP-OUT-5SYNN6\n来源单据\n发货计划 / SP-E3S5WZ\n客户\nUIQA530 测试客户 01\n出库模式\n正式出库\n状态\n已出库\n出库日期\n2026-12-18\n库位\n公司仓库 / UIQA532-A01\n出库明细\n1 条\n商品\t规格\t数量\t库存状态\nUIQA530-P-01 UIQA530 验收围巾 01\t150×70 cm\t10 pcs\t可用\n库存搜索\n查库存\n库存余额\n1 条\n商品\t库位\t可用\t待检\t锁定\nUIQA530-P-01 UIQA530 验收围巾 01\t公司仓库 / UIQA532-A01\t0 pcs\t0 pcs\t0 pcs\n出库流水\n1 条\n日期\t方向\t商品\t数量\t来源\n2026-12-18\t出库 / 可用\tUIQA530-P-01 UIQA530 验收围巾 01\t10 pcs\tXP-OUT-5SYNN6",
+          "buttons": [
+            [
+              "65",
+              false
+            ],
+            [
+              "系统设置",
+              false
+            ],
+            [
+              "返回列表",
+              false
+            ],
+            [
+              "查库存",
+              false
+            ]
+          ],
+          "tables": []
+        },
+        "form": null,
+        "shot": "screenshots/warehouse-outbound-orders-XP-OUT-5SYNN6-result-1280.png",
+        "matched": true
+      },
+      {
+        "code": "XP-OUT-UK86DH",
+        "action": "查看详情",
+        "line": "XP-OUT-UK86DH 草稿 正式出库 成品出库 SP-57E9J4 UIQA530 测试客户 02 2026-12-18 11.00 查看详情",
+        "after": {
+          "route": "/warehouse/outbound-orders/850d8d5c-9939-43f8-8962-c90f9cd34000?returnTo=%2Fwarehouse%2Foutbound-orders",
+          "size": [
+            1280,
+            720
+          ],
+          "body": "业务模块\n\n货物出库\n65\n出库单\n21\n草稿\n20\n待审批\n0\n已出库\n1\n出库数量\n420.00\n可用库存（库存查询）\n0.00\n\n库存数量按库存搜索条件统计，不随单据筛选变化。\n\n出库明细和库存流水\n作废出库单\n返回列表\n出库单\nXP-OUT-UK86DH\n来源单据\n发货计划 / SP-57E9J4\n客户\nUIQA530 测试客户 02\n出库模式\n正式出库\n状态\n草稿\n出库日期\n2026-12-18\n库位\n公司仓库 / UIQA532-A01\n出库明细\n1 条\n商品\t规格\t数量\t库存状态\nUIQA530-P-02 UIQA530 验收围巾 02\t151×70 cm\t11 pcs\t可用\n库存搜索\n查库存\n库存余额\n0 条\n商品\t库位\t可用\t待检\t锁定\n暂无库存余额\n出库流水\n0 条\n日期\t方向\t商品\t数量\t来源\n暂无出库流水",
+          "buttons": [
+            [
+              "65",
+              false
+            ],
+            [
+              "系统设置",
+              false
+            ],
+            [
+              "作废出库单",
+              false
+            ],
+            [
+              "返回列表",
+              false
+            ],
+            [
+              "查库存",
+              false
+            ]
+          ],
+          "tables": []
+        },
+        "form": null,
+        "shot": "screenshots/warehouse-outbound-orders-XP-OUT-UK86DH-result-1280.png",
+        "matched": true
+      }
+    ],
+    "done": true
+  },
+  {
+    "route": "/warehouse/outbound-orders",
+    "id": "C08",
+    "view": [
+      390,
+      844
+    ],
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:24:20.820Z",
+    "checks": [
+      {
+        "code": "XP-OUT-5SYNN6",
+        "action": "查看详情",
+        "line": "XP-OUT-5SYNN6 已出库 正式出库 成品出库 SP-E3S5WZ UIQA530 测试客户 01 2026-12-18 10.00 查看详情",
+        "after": {
+          "route": "/warehouse/outbound-orders/084179ea-dc38-461b-94ab-3409905009c2?returnTo=%2Fwarehouse%2Foutbound-orders",
+          "size": [
+            390,
+            844
+          ],
+          "body": "业务模块\n\n货物出库\n65\n出库单\n21\n草稿\n20\n待审批\n0\n已出库\n1\n出库数量\n420.00\n可用库存（库存查询）\n0.00\n\n库存数量按库存搜索条件统计，不随单据筛选变化。\n\n出库明细和库存流水\n返回列表\n出库单\nXP-OUT-5SYNN6\n来源单据\n发货计划 / SP-E3S5WZ\n客户\nUIQA530 测试客户 01\n出库模式\n正式出库\n状态\n已出库\n出库日期\n2026-12-18\n库位\n公司仓库 / UIQA532-A01\n出库明细\n1 条\n商品\t规格\t数量\t库存状态\nUIQA530-P-01 UIQA530 验收围巾 01\t150×70 cm\t10 pcs\t可用\n库存搜索\n查库存\n库存余额\n1 条\n商品\t库位\t可用\t待检\t锁定\nUIQA530-P-01 UIQA530 验收围巾 01\t公司仓库 / UIQA532-A01\t0 pcs\t0 pcs\t0 pcs\n出库流水\n1 条\n日期\t方向\t商品\t数量\t来源\n2026-12-18\t出库 / 可用\tUIQA530-P-01 UIQA530 验收围巾 01\t10 pcs\tXP-OUT-5SYNN6",
+          "buttons": [
+            [
+              "65",
+              false
+            ],
+            [
+              "系统设置",
+              false
+            ],
+            [
+              "返回列表",
+              false
+            ],
+            [
+              "查库存",
+              false
+            ]
+          ],
+          "tables": []
+        },
+        "form": null,
+        "shot": "screenshots/warehouse-outbound-orders-XP-OUT-5SYNN6-result-390.png",
+        "matched": true
+      },
+      {
+        "code": "XP-OUT-UK86DH",
+        "action": "查看详情",
+        "line": "XP-OUT-UK86DH 草稿 正式出库 成品出库 SP-57E9J4 UIQA530 测试客户 02 2026-12-18 11.00 查看详情",
+        "after": {
+          "route": "/warehouse/outbound-orders/850d8d5c-9939-43f8-8962-c90f9cd34000?returnTo=%2Fwarehouse%2Foutbound-orders",
+          "size": [
+            390,
+            844
+          ],
+          "body": "业务模块\n\n货物出库\n65\n出库单\n21\n草稿\n20\n待审批\n0\n已出库\n1\n出库数量\n420.00\n可用库存（库存查询）\n0.00\n\n库存数量按库存搜索条件统计，不随单据筛选变化。\n\n出库明细和库存流水\n作废出库单\n返回列表\n出库单\nXP-OUT-UK86DH\n来源单据\n发货计划 / SP-57E9J4\n客户\nUIQA530 测试客户 02\n出库模式\n正式出库\n状态\n草稿\n出库日期\n2026-12-18\n库位\n公司仓库 / UIQA532-A01\n出库明细\n1 条\n商品\t规格\t数量\t库存状态\nUIQA530-P-02 UIQA530 验收围巾 02\t151×70 cm\t11 pcs\t可用\n库存搜索\n查库存\n库存余额\n0 条\n商品\t库位\t可用\t待检\t锁定\n暂无库存余额\n出库流水\n0 条\n日期\t方向\t商品\t数量\t来源\n暂无出库流水",
+          "buttons": [
+            [
+              "65",
+              false
+            ],
+            [
+              "系统设置",
+              false
+            ],
+            [
+              "作废出库单",
+              false
+            ],
+            [
+              "返回列表",
+              false
+            ],
+            [
+              "查库存",
+              false
+            ]
+          ],
+          "tables": []
+        },
+        "form": null,
+        "shot": "screenshots/warehouse-outbound-orders-XP-OUT-UK86DH-result-390.png",
+        "matched": true
+      }
+    ],
+    "done": true
+  }
+]

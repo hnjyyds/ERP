@@ -1,0 +1,375 @@
+{
+  "before": {
+    "url": "http://127.0.0.1:18530/warehouse/inbound-orders",
+    "time": "2026-12-18T11:09:02.079Z",
+    "shot": "screenshots/io-list-1440.png",
+    "info": {
+      "route": "/warehouse/inbound-orders",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n入仓和库存确认\n63\n入库单\n1\n草稿\n1\n待审批\n0\n已审批\n0\n可用库存（库存查询）\n0.00\n待检库存（库存查询）\n0.00\n\n库存数量按库存搜索条件统计，不随单据筛选变化。\n\n入库单\n入库搜索\n单据状态\n全部状态\n入库模式\n全部模式\n供应商\n输入供应商编号或名称\n采购合同\n输入合同号或供应商\n查询\n生成/审批入库单\n入库单\t状态\t模式\t采购合同\t供应商\t入库日\t库位\t入口\n\n入库单\n\t\n状态\n\t\n模式\n\t\n采购合同\n\t\n供应商\n\t\n入库日\n\t\n库位\n\t\n入口\n\nXP-IN-383Z7V\t草稿\t正式入库\tPC-FWJFPW\tUIQA530 测试供应商 01\t2026-12-12\t公司仓库 / UIQA532-A01\t\n查看详情\n共 1 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "63",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "生成/审批入库单",
+          false
+        ],
+        [
+          "XP-IN-383Z7V",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "入库单",
+            "状态",
+            "模式",
+            "采购合同",
+            "供应商",
+            "入库日",
+            "库位",
+            "入口"
+          ],
+          "rows": [
+            "XP-IN-383Z7V 草稿 正式入库 PC-FWJFPW UIQA530 测试供应商 01 2026-12-12 公司仓库 / UIQA532-A01 查看详情"
+          ],
+          "pager": "共 1 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "dialog": null
+  },
+  "detail": {
+    "url": "http://127.0.0.1:18530/warehouse/inbound-orders/c83290d0-f9f4-4f4c-83bf-06938b0790b5",
+    "time": "2026-12-18T11:09:02.924Z",
+    "shot": "screenshots/io-reopen-1440.png",
+    "info": {
+      "route": "/warehouse/inbound-orders/c83290d0-f9f4-4f4c-83bf-06938b0790b5",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n入仓和库存确认\n63\n入库单\n1\n草稿\n1\n待审批\n0\n已审批\n0\n可用库存（库存查询）\n0.00\n待检库存（库存查询）\n0.00\n\n库存数量按库存搜索条件统计，不随单据筛选变化。\n\n明细和库存\n作废入库单\n返回列表\n入库单\nXP-IN-383Z7V\n采购合同\nPC-FWJFPW\n供应商\nUIQA530 测试供应商 01\n入库模式\n正式入库\n单据状态\n草稿\n入库日期\n2026-12-12\n库位\n公司仓库 / UIQA532-A01\n入库明细\n1 条\n商品\t规格\t数量\t库存状态\nUIQA530-P-01 UIQA530 验收围巾 01\t150×70 cm\t10 pcs\t可用\n库存搜索\n查库存\n库存余额\n0 条\n商品\t库位\t可用\t待检\t锁定\n暂无库存余额\n库存流水\n0 条\n日期\t方向\t商品\t数量\t来源\n暂无库存流水",
+      "buttons": [
+        [
+          "63",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "作废入库单",
+          false
+        ],
+        [
+          "返回列表",
+          false
+        ],
+        [
+          "查库存",
+          false
+        ]
+      ],
+      "tables": []
+    },
+    "dialog": null
+  },
+  "form": {
+    "text": "入库单生成和审批\n入库登记\n从入库计划生成\n采购订单号\nPC-FWJFPW\n入库单\n入库模式\n正式入库\n入库日期\n仓库\n公司仓库\n库位\n经办人\n生成入库单\n提交和审批\n提交审批\n审批人\n验收审批员 / qa532review / 管理部\n验收审批员 / qa532review / 管理部\n审批日期\n审批入库",
+    "fields": [
+      [
+        "采购订单号",
+        "采购订单号",
+        "inbound-order-plan-id",
+        "search",
+        false,
+        "PC-FWJFPW"
+      ],
+      [
+        "入库单",
+        null,
+        "inbound-order-code",
+        "text",
+        false,
+        ""
+      ],
+      [
+        "入库模式",
+        null,
+        "inbound-order-mode",
+        "search",
+        false,
+        "正式入库"
+      ],
+      [
+        "入库日期",
+        null,
+        "inbound-order-date",
+        "date",
+        false,
+        "2026-12-12"
+      ],
+      [
+        "仓库",
+        "仓库",
+        "inbound-order-warehouse-name",
+        "search",
+        false,
+        "公司仓库"
+      ],
+      [
+        "库位",
+        null,
+        "inbound-order-location-name",
+        "text",
+        false,
+        "UIQA532-A01"
+      ],
+      [
+        "经办人",
+        null,
+        "inbound-order-operator",
+        "text",
+        false,
+        "UIQA532 模拟经办人"
+      ],
+      [
+        "审批人",
+        "审批人",
+        "inbound-order-reviewer",
+        "search",
+        false,
+        "验收审批员 / qa532review / 管理部"
+      ],
+      [
+        "审批日期",
+        null,
+        "inbound-order-approved-at",
+        "date",
+        false,
+        "2026-12-12"
+      ]
+    ],
+    "buttons": [
+      [
+        "",
+        false,
+        "button"
+      ],
+      [
+        "生成入库单",
+        false,
+        "submit"
+      ],
+      [
+        "提交审批",
+        false,
+        "button"
+      ],
+      [
+        "审批入库",
+        true,
+        "submit"
+      ]
+    ]
+  },
+  "after": {
+    "url": "http://127.0.0.1:18530/warehouse/inbound-orders",
+    "time": "2026-12-18T11:09:08.690Z",
+    "shot": "screenshots/io-sent-1440.png",
+    "info": {
+      "route": "/warehouse/inbound-orders",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n入仓和库存确认\n63\n入库单\n1\n草稿\n0\n待审批\n1\n已审批\n0\n可用库存（库存查询）\n0.00\n待检库存（库存查询）\n0.00\n\n库存数量按库存搜索条件统计，不随单据筛选变化。\n\nXP-IN-383Z7V 已提交审批\n入库单\n入库搜索\n单据状态\n全部状态\n入库模式\n全部模式\n供应商\n输入供应商编号或名称\n采购合同\n输入合同号或供应商\n查询\n生成/审批入库单\n入库单\t状态\t模式\t采购合同\t供应商\t入库日\t库位\t入口\n\n入库单\n\t\n状态\n\t\n模式\n\t\n采购合同\n\t\n供应商\n\t\n入库日\n\t\n库位\n\t\n入口\n\nXP-IN-383Z7V\t待审批\t正式入库\tPC-FWJFPW\tUIQA530 测试供应商 01\t2026-12-12\t公司仓库 / UIQA532-A01\t\n查看详情\n共 1 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "63",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "生成/审批入库单",
+          false
+        ],
+        [
+          "XP-IN-383Z7V",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "入库单",
+            "状态",
+            "模式",
+            "采购合同",
+            "供应商",
+            "入库日",
+            "库位",
+            "入口"
+          ],
+          "rows": [
+            "XP-IN-383Z7V 待审批 正式入库 PC-FWJFPW UIQA530 测试供应商 01 2026-12-12 公司仓库 / UIQA532-A01 查看详情"
+          ],
+          "pager": "共 1 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ],
+      "dialog": "入库单生成和审批\n入库登记\n从入库计划生成\n采购订单号\nPC-FWJFPW\n入库单\n入库模式\n正式入库\n入库日期\n仓库\n公司仓库\n库位\n经办人\n生成入库单\n提交和审批\n提交审批\n审批人\n验收审批员 / qa532review / 管理部\n审批日期\n审批入库\n等待 验收审批员 审批"
+    },
+    "dialog": {
+      "text": "入库单生成和审批\n入库登记\n从入库计划生成\n采购订单号\nPC-FWJFPW\n入库单\n入库模式\n正式入库\n入库日期\n仓库\n公司仓库\n库位\n经办人\n生成入库单\n提交和审批\n提交审批\n审批人\n验收审批员 / qa532review / 管理部\n审批日期\n审批入库\n等待 验收审批员 审批",
+      "fields": [
+        [
+          "采购订单号",
+          "采购订单号",
+          "inbound-order-plan-id",
+          "search",
+          false,
+          "PC-FWJFPW"
+        ],
+        [
+          "入库单",
+          null,
+          "inbound-order-code",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "入库模式",
+          null,
+          "inbound-order-mode",
+          "search",
+          false,
+          "正式入库"
+        ],
+        [
+          "入库日期",
+          null,
+          "inbound-order-date",
+          "date",
+          false,
+          "2026-12-12"
+        ],
+        [
+          "仓库",
+          "仓库",
+          "inbound-order-warehouse-name",
+          "search",
+          false,
+          "公司仓库"
+        ],
+        [
+          "库位",
+          null,
+          "inbound-order-location-name",
+          "text",
+          false,
+          "UIQA532-A01"
+        ],
+        [
+          "经办人",
+          null,
+          "inbound-order-operator",
+          "text",
+          false,
+          "UIQA532 模拟经办人"
+        ],
+        [
+          "审批人",
+          "审批人",
+          "inbound-order-reviewer",
+          "search",
+          true,
+          "验收审批员 / qa532review / 管理部"
+        ],
+        [
+          "审批日期",
+          null,
+          "inbound-order-approved-at",
+          "date",
+          false,
+          "2026-12-12"
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "生成入库单",
+          false,
+          "submit"
+        ],
+        [
+          "提交审批",
+          true,
+          "button"
+        ],
+        [
+          "审批入库",
+          true,
+          "submit"
+        ]
+      ]
+    }
+  },
+  "msg": [
+    "XP-IN-383Z7V 已提交审批",
+    "等待 验收审批员 审批"
+  ]
+}

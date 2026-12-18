@@ -1,0 +1,6701 @@
+[
+  {
+    "i": 0,
+    "code": "EC-UH6NUT",
+    "token": "UIQA530-EC-01",
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:01:36.585Z",
+    "view": [
+      1440,
+      900
+    ],
+    "route": "/sales/shipments",
+    "form": {
+      "text": "从出口合同生成出货明细\n出货单号\n出货日期\n计划出运日\n运输方式\n海运\n出口合同选择\n出口合同 A\nEC-UH6NUT / UIQA530 测试客户 01\n合同 A 出货数量\n出口合同 B（可选）\n需要合并出货时选择第二份合同\n合同 B 出货数量\n物流单证\n起运港\n目的港\n船名航次\n箱号\n订舱号\n单证负责人\n预计付款成本\n出货备注\n取 消\n生成出货明细",
+      "fields": [
+        [
+          "出货单号",
+          null,
+          "",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "出货日期",
+          null,
+          "",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "计划出运日",
+          null,
+          "",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "运输方式",
+          null,
+          "_r_h_",
+          "search",
+          false,
+          "海运"
+        ],
+        [
+          "出口合同 A",
+          "出口合同 A",
+          "shipment-contract-a",
+          "search",
+          false,
+          "EC-UH6NUT / UIQA530 测试客户 01"
+        ],
+        [
+          "合同 A 出货数量",
+          null,
+          "_r_l_",
+          "number",
+          false,
+          "10"
+        ],
+        [
+          "出口合同 B（可选）",
+          "出口合同 B（可选）",
+          "shipment-contract-b",
+          "search",
+          false,
+          "需要合并出货时选择第二份合同"
+        ],
+        [
+          "合同 B 出货数量",
+          null,
+          "_r_o_",
+          "number",
+          false,
+          ""
+        ],
+        [
+          "起运港",
+          null,
+          "",
+          "text",
+          false,
+          "Ningbo"
+        ],
+        [
+          "目的港",
+          null,
+          "",
+          "text",
+          false,
+          "模拟测试港"
+        ],
+        [
+          "船名航次",
+          null,
+          "",
+          "text",
+          false,
+          "UIQA532-SP-01"
+        ],
+        [
+          "箱号",
+          null,
+          "",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "订舱号",
+          null,
+          "",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "单证负责人",
+          null,
+          "",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "预计付款成本",
+          null,
+          "",
+          "number",
+          false,
+          "61.20"
+        ],
+        [
+          "出货备注",
+          null,
+          "",
+          "text",
+          false,
+          "UIQA532-SP-01 隔离模拟，无实际发运"
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "取 消",
+          false,
+          "button"
+        ],
+        [
+          "生成出货明细",
+          false,
+          "submit"
+        ]
+      ]
+    },
+    "note": [
+      "已生成出货明细 SP-E3S5WZ"
+    ],
+    "after": {
+      "route": "/sales/shipments",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n出货明细\n42\n出货单\n1\n待审批\n0\n已审批\n0\n应收金额\nCNY 102.50\n预计利润\nCNY 41.30\n已生成出货明细 SP-E3S5WZ\n出货计划列表\n出货搜索\n审批状态\n全部状态\n客户编号\n输入客户编号\n出口合同编号\n查询\n生成出货明细\n出货单号\t状态\t客户\t出货日期\t计划出运日\t应收\t入口\n\n出货单号\n\t\n状态\n\t\n客户\n\t\n出货日期\n\t\n计划出运日\n\t\n应收\n\t\n入口\n\nSP-E3S5WZ\t草稿\tUIQA530 测试客户 01\t2026-12-18\t2026-12-18\tCNY 102.50\t\n查看详情\n共 1 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "42",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "生成出货明细",
+          false
+        ],
+        [
+          "SP-E3S5WZ",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "出货单号",
+            "状态",
+            "客户",
+            "出货日期",
+            "计划出运日",
+            "应收",
+            "入口"
+          ],
+          "rows": [
+            "SP-E3S5WZ 草稿 UIQA530 测试客户 01 2026-12-18 2026-12-18 CNY 102.50 查看详情"
+          ],
+          "pager": "共 1 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "shot": "screenshots/UIQA532-SP-01-1440.png",
+    "line": "SP-E3S5WZ 草稿 UIQA530 测试客户 01 2026-12-18 2026-12-18 CNY 102.50 查看详情",
+    "sp": "SP-E3S5WZ",
+    "done": true
+  },
+  {
+    "i": 1,
+    "code": "EC-WMTPCX",
+    "token": "UIQA530-EC-02",
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:01:39.555Z",
+    "view": [
+      1440,
+      900
+    ],
+    "route": "/sales/shipments",
+    "form": {
+      "text": "从出口合同生成出货明细\n出货单号\n出货日期\n计划出运日\n运输方式\n海运\n出口合同选择\n出口合同 A\nEC-WMTPCX / UIQA530 测试客户 02\n合同 A 出货数量\n出口合同 B（可选）\n需要合并出货时选择第二份合同\n合同 B 出货数量\n物流单证\n起运港\n目的港\n船名航次\n箱号\n订舱号\n单证负责人\n预计付款成本\n出货备注\n取 消\n生成出货明细",
+      "fields": [
+        [
+          "出货单号",
+          null,
+          "",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "出货日期",
+          null,
+          "",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "计划出运日",
+          null,
+          "",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "运输方式",
+          null,
+          "_r_o_",
+          "search",
+          false,
+          "海运"
+        ],
+        [
+          "出口合同 A",
+          "出口合同 A",
+          "shipment-contract-a",
+          "search",
+          false,
+          "EC-WMTPCX / UIQA530 测试客户 02"
+        ],
+        [
+          "合同 A 出货数量",
+          null,
+          "_r_s_",
+          "number",
+          false,
+          "11"
+        ],
+        [
+          "出口合同 B（可选）",
+          "出口合同 B（可选）",
+          "shipment-contract-b",
+          "search",
+          false,
+          "需要合并出货时选择第二份合同"
+        ],
+        [
+          "合同 B 出货数量",
+          null,
+          "_r_v_",
+          "number",
+          false,
+          ""
+        ],
+        [
+          "起运港",
+          null,
+          "",
+          "text",
+          false,
+          "Ningbo"
+        ],
+        [
+          "目的港",
+          null,
+          "",
+          "text",
+          false,
+          "模拟测试港"
+        ],
+        [
+          "船名航次",
+          null,
+          "",
+          "text",
+          false,
+          "UIQA532-SP-02"
+        ],
+        [
+          "箱号",
+          null,
+          "",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "订舱号",
+          null,
+          "",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "单证负责人",
+          null,
+          "",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "预计付款成本",
+          null,
+          "",
+          "number",
+          false,
+          "67.43"
+        ],
+        [
+          "出货备注",
+          null,
+          "",
+          "text",
+          false,
+          "UIQA532-SP-02 隔离模拟，无实际发运"
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "取 消",
+          false,
+          "button"
+        ],
+        [
+          "生成出货明细",
+          false,
+          "submit"
+        ]
+      ]
+    },
+    "note": [
+      "已生成出货明细 SP-57E9J4"
+    ],
+    "after": {
+      "route": "/sales/shipments",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n出货明细\n42\n出货单\n2\n待审批\n0\n已审批\n0\n应收金额\nCNY 215.36\n预计利润\nCNY 86.73\n已生成出货明细 SP-57E9J4\n出货计划列表\n出货搜索\n审批状态\n全部状态\n客户编号\n输入客户编号\n出口合同编号\n查询\n生成出货明细\n出货单号\t状态\t客户\t出货日期\t计划出运日\t应收\t入口\n\n出货单号\n\t\n状态\n\t\n客户\n\t\n出货日期\n\t\n计划出运日\n\t\n应收\n\t\n入口\n\nSP-57E9J4\t草稿\tUIQA530 测试客户 02\t2026-12-18\t2026-12-18\tCNY 112.86\t\n查看详情\n\nSP-E3S5WZ\t草稿\tUIQA530 测试客户 01\t2026-12-18\t2026-12-18\tCNY 102.50\t\n查看详情\n共 2 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "42",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "生成出货明细",
+          false
+        ],
+        [
+          "SP-57E9J4",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-E3S5WZ",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "出货单号",
+            "状态",
+            "客户",
+            "出货日期",
+            "计划出运日",
+            "应收",
+            "入口"
+          ],
+          "rows": [
+            "SP-57E9J4 草稿 UIQA530 测试客户 02 2026-12-18 2026-12-18 CNY 112.86 查看详情",
+            "SP-E3S5WZ 草稿 UIQA530 测试客户 01 2026-12-18 2026-12-18 CNY 102.50 查看详情"
+          ],
+          "pager": "共 2 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "shot": "screenshots/UIQA532-SP-02-1440.png",
+    "line": "SP-57E9J4 草稿 UIQA530 测试客户 02 2026-12-18 2026-12-18 CNY 112.86 查看详情",
+    "sp": "SP-57E9J4",
+    "done": true
+  },
+  {
+    "i": 2,
+    "code": "EC-UTBYMV",
+    "token": "UIQA530-EC-03",
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:01:41.944Z",
+    "view": [
+      1440,
+      900
+    ],
+    "route": "/sales/shipments",
+    "form": {
+      "text": "从出口合同生成出货明细\n出货单号\n出货日期\n计划出运日\n运输方式\n海运\n出口合同选择\n出口合同 A\nEC-UTBYMV / UIQA530 测试客户 03\n合同 A 出货数量\n出口合同 B（可选）\n需要合并出货时选择第二份合同\n合同 B 出货数量\n物流单证\n起运港\n目的港\n船名航次\n箱号\n订舱号\n单证负责人\n预计付款成本\n出货备注\n取 消\n生成出货明细",
+      "fields": [
+        [
+          "出货单号",
+          null,
+          "",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "出货日期",
+          null,
+          "",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "计划出运日",
+          null,
+          "",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "运输方式",
+          null,
+          "_r_14_",
+          "search",
+          false,
+          "海运"
+        ],
+        [
+          "出口合同 A",
+          "出口合同 A",
+          "shipment-contract-a",
+          "search",
+          false,
+          "EC-UTBYMV / UIQA530 测试客户 03"
+        ],
+        [
+          "合同 A 出货数量",
+          null,
+          "_r_18_",
+          "number",
+          false,
+          "12"
+        ],
+        [
+          "出口合同 B（可选）",
+          "出口合同 B（可选）",
+          "shipment-contract-b",
+          "search",
+          false,
+          "需要合并出货时选择第二份合同"
+        ],
+        [
+          "合同 B 出货数量",
+          null,
+          "_r_1b_",
+          "number",
+          false,
+          ""
+        ],
+        [
+          "起运港",
+          null,
+          "",
+          "text",
+          false,
+          "Ningbo"
+        ],
+        [
+          "目的港",
+          null,
+          "",
+          "text",
+          false,
+          "模拟测试港"
+        ],
+        [
+          "船名航次",
+          null,
+          "",
+          "text",
+          false,
+          "UIQA532-SP-03"
+        ],
+        [
+          "箱号",
+          null,
+          "",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "订舱号",
+          null,
+          "",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "单证负责人",
+          null,
+          "",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "预计付款成本",
+          null,
+          "",
+          "number",
+          false,
+          "73.68"
+        ],
+        [
+          "出货备注",
+          null,
+          "",
+          "text",
+          false,
+          "UIQA532-SP-03 隔离模拟，无实际发运"
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "取 消",
+          false,
+          "button"
+        ],
+        [
+          "生成出货明细",
+          false,
+          "submit"
+        ]
+      ]
+    },
+    "note": [
+      "已生成出货明细 SP-2EFUKA"
+    ],
+    "after": {
+      "route": "/sales/shipments",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n出货明细\n42\n出货单\n3\n待审批\n0\n已审批\n0\n应收金额\nCNY 338.60\n预计利润\nCNY 136.29\n已生成出货明细 SP-2EFUKA\n出货计划列表\n出货搜索\n审批状态\n全部状态\n客户编号\n输入客户编号\n出口合同编号\n查询\n生成出货明细\n出货单号\t状态\t客户\t出货日期\t计划出运日\t应收\t入口\n\n出货单号\n\t\n状态\n\t\n客户\n\t\n出货日期\n\t\n计划出运日\n\t\n应收\n\t\n入口\n\nSP-2EFUKA\t草稿\tUIQA530 测试客户 03\t2026-12-18\t2026-12-18\tCNY 123.24\t\n查看详情\n\nSP-57E9J4\t草稿\tUIQA530 测试客户 02\t2026-12-18\t2026-12-18\tCNY 112.86\t\n查看详情\n\nSP-E3S5WZ\t草稿\tUIQA530 测试客户 01\t2026-12-18\t2026-12-18\tCNY 102.50\t\n查看详情\n共 3 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "42",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "生成出货明细",
+          false
+        ],
+        [
+          "SP-2EFUKA",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-57E9J4",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-E3S5WZ",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "出货单号",
+            "状态",
+            "客户",
+            "出货日期",
+            "计划出运日",
+            "应收",
+            "入口"
+          ],
+          "rows": [
+            "SP-2EFUKA 草稿 UIQA530 测试客户 03 2026-12-18 2026-12-18 CNY 123.24 查看详情",
+            "SP-57E9J4 草稿 UIQA530 测试客户 02 2026-12-18 2026-12-18 CNY 112.86 查看详情",
+            "SP-E3S5WZ 草稿 UIQA530 测试客户 01 2026-12-18 2026-12-18 CNY 102.50 查看详情"
+          ],
+          "pager": "共 3 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "shot": "screenshots/UIQA532-SP-03-1440.png",
+    "line": "SP-2EFUKA 草稿 UIQA530 测试客户 03 2026-12-18 2026-12-18 CNY 123.24 查看详情",
+    "sp": "SP-2EFUKA",
+    "done": true
+  },
+  {
+    "i": 3,
+    "code": "EC-RZNEZR",
+    "token": "UIQA530-EC-04",
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:01:44.363Z",
+    "view": [
+      1440,
+      900
+    ],
+    "route": "/sales/shipments",
+    "form": {
+      "text": "从出口合同生成出货明细\n出货单号\n出货日期\n计划出运日\n运输方式\n海运\n出口合同选择\n出口合同 A\nEC-RZNEZR / UIQA530 测试客户 04\n合同 A 出货数量\n出口合同 B（可选）\n需要合并出货时选择第二份合同\n合同 B 出货数量\n物流单证\n起运港\n目的港\n船名航次\n箱号\n订舱号\n单证负责人\n预计付款成本\n出货备注\n取 消\n生成出货明细",
+      "fields": [
+        [
+          "出货单号",
+          null,
+          "",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "出货日期",
+          null,
+          "",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "计划出运日",
+          null,
+          "",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "运输方式",
+          null,
+          "_r_1g_",
+          "search",
+          false,
+          "海运"
+        ],
+        [
+          "出口合同 A",
+          "出口合同 A",
+          "shipment-contract-a",
+          "search",
+          false,
+          "EC-RZNEZR / UIQA530 测试客户 04"
+        ],
+        [
+          "合同 A 出货数量",
+          null,
+          "_r_1k_",
+          "number",
+          false,
+          "13"
+        ],
+        [
+          "出口合同 B（可选）",
+          "出口合同 B（可选）",
+          "shipment-contract-b",
+          "search",
+          false,
+          "需要合并出货时选择第二份合同"
+        ],
+        [
+          "合同 B 出货数量",
+          null,
+          "_r_1n_",
+          "number",
+          false,
+          ""
+        ],
+        [
+          "起运港",
+          null,
+          "",
+          "text",
+          false,
+          "Ningbo"
+        ],
+        [
+          "目的港",
+          null,
+          "",
+          "text",
+          false,
+          "模拟测试港"
+        ],
+        [
+          "船名航次",
+          null,
+          "",
+          "text",
+          false,
+          "UIQA532-SP-04"
+        ],
+        [
+          "箱号",
+          null,
+          "",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "订舱号",
+          null,
+          "",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "单证负责人",
+          null,
+          "",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "预计付款成本",
+          null,
+          "",
+          "number",
+          false,
+          "79.95"
+        ],
+        [
+          "出货备注",
+          null,
+          "",
+          "text",
+          false,
+          "UIQA532-SP-04 隔离模拟，无实际发运"
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "取 消",
+          false,
+          "button"
+        ],
+        [
+          "生成出货明细",
+          false,
+          "submit"
+        ]
+      ]
+    },
+    "note": [
+      "已生成出货明细 SP-EC3HG7"
+    ],
+    "after": {
+      "route": "/sales/shipments",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n出货明细\n42\n出货单\n4\n待审批\n0\n已审批\n0\n应收金额\nCNY 472.24\n预计利润\nCNY 189.98\n已生成出货明细 SP-EC3HG7\n出货计划列表\n出货搜索\n审批状态\n全部状态\n客户编号\n输入客户编号\n出口合同编号\n查询\n生成出货明细\n出货单号\t状态\t客户\t出货日期\t计划出运日\t应收\t入口\n\n出货单号\n\t\n状态\n\t\n客户\n\t\n出货日期\n\t\n计划出运日\n\t\n应收\n\t\n入口\n\nSP-2EFUKA\t草稿\tUIQA530 测试客户 03\t2026-12-18\t2026-12-18\tCNY 123.24\t\n查看详情\n\nSP-57E9J4\t草稿\tUIQA530 测试客户 02\t2026-12-18\t2026-12-18\tCNY 112.86\t\n查看详情\n\nSP-E3S5WZ\t草稿\tUIQA530 测试客户 01\t2026-12-18\t2026-12-18\tCNY 102.50\t\n查看详情\n\nSP-EC3HG7\t草稿\tUIQA530 测试客户 04\t2026-12-18\t2026-12-18\tCNY 133.64\t\n查看详情\n共 4 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "42",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "生成出货明细",
+          false
+        ],
+        [
+          "SP-2EFUKA",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-57E9J4",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-E3S5WZ",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-EC3HG7",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "出货单号",
+            "状态",
+            "客户",
+            "出货日期",
+            "计划出运日",
+            "应收",
+            "入口"
+          ],
+          "rows": [
+            "SP-2EFUKA 草稿 UIQA530 测试客户 03 2026-12-18 2026-12-18 CNY 123.24 查看详情",
+            "SP-57E9J4 草稿 UIQA530 测试客户 02 2026-12-18 2026-12-18 CNY 112.86 查看详情",
+            "SP-E3S5WZ 草稿 UIQA530 测试客户 01 2026-12-18 2026-12-18 CNY 102.50 查看详情",
+            "SP-EC3HG7 草稿 UIQA530 测试客户 04 2026-12-18 2026-12-18 CNY 133.64 查看详情"
+          ],
+          "pager": "共 4 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "shot": "screenshots/UIQA532-SP-04-1440.png",
+    "line": "SP-EC3HG7 草稿 UIQA530 测试客户 04 2026-12-18 2026-12-18 CNY 133.64 查看详情",
+    "sp": "SP-EC3HG7",
+    "done": true
+  },
+  {
+    "i": 4,
+    "code": "EC-QA4FBA",
+    "token": "UIQA530-EC-05",
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:01:46.747Z",
+    "view": [
+      1440,
+      900
+    ],
+    "route": "/sales/shipments",
+    "form": {
+      "text": "从出口合同生成出货明细\n出货单号\n出货日期\n计划出运日\n运输方式\n海运\n出口合同选择\n出口合同 A\nEC-QA4FBA / UIQA530 测试客户 05\n合同 A 出货数量\n出口合同 B（可选）\n需要合并出货时选择第二份合同\n合同 B 出货数量\n物流单证\n起运港\n目的港\n船名航次\n箱号\n订舱号\n单证负责人\n预计付款成本\n出货备注\n取 消\n生成出货明细",
+      "fields": [
+        [
+          "出货单号",
+          null,
+          "",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "出货日期",
+          null,
+          "",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "计划出运日",
+          null,
+          "",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "运输方式",
+          null,
+          "_r_1s_",
+          "search",
+          false,
+          "海运"
+        ],
+        [
+          "出口合同 A",
+          "出口合同 A",
+          "shipment-contract-a",
+          "search",
+          false,
+          "EC-QA4FBA / UIQA530 测试客户 05"
+        ],
+        [
+          "合同 A 出货数量",
+          null,
+          "_r_20_",
+          "number",
+          false,
+          "14"
+        ],
+        [
+          "出口合同 B（可选）",
+          "出口合同 B（可选）",
+          "shipment-contract-b",
+          "search",
+          false,
+          "需要合并出货时选择第二份合同"
+        ],
+        [
+          "合同 B 出货数量",
+          null,
+          "_r_23_",
+          "number",
+          false,
+          ""
+        ],
+        [
+          "起运港",
+          null,
+          "",
+          "text",
+          false,
+          "Ningbo"
+        ],
+        [
+          "目的港",
+          null,
+          "",
+          "text",
+          false,
+          "模拟测试港"
+        ],
+        [
+          "船名航次",
+          null,
+          "",
+          "text",
+          false,
+          "UIQA532-SP-05"
+        ],
+        [
+          "箱号",
+          null,
+          "",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "订舱号",
+          null,
+          "",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "单证负责人",
+          null,
+          "",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "预计付款成本",
+          null,
+          "",
+          "number",
+          false,
+          "86.24"
+        ],
+        [
+          "出货备注",
+          null,
+          "",
+          "text",
+          false,
+          "UIQA532-SP-05 隔离模拟，无实际发运"
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "取 消",
+          false,
+          "button"
+        ],
+        [
+          "生成出货明细",
+          false,
+          "submit"
+        ]
+      ]
+    },
+    "note": [
+      "已生成出货明细 SP-MND8H3"
+    ],
+    "after": {
+      "route": "/sales/shipments",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n出货明细\n42\n出货单\n5\n待审批\n0\n已审批\n0\n应收金额\nCNY 616.30\n预计利润\nCNY 247.80\n已生成出货明细 SP-MND8H3\n出货计划列表\n出货搜索\n审批状态\n全部状态\n客户编号\n输入客户编号\n出口合同编号\n查询\n生成出货明细\n出货单号\t状态\t客户\t出货日期\t计划出运日\t应收\t入口\n\n出货单号\n\t\n状态\n\t\n客户\n\t\n出货日期\n\t\n计划出运日\n\t\n应收\n\t\n入口\n\nSP-2EFUKA\t草稿\tUIQA530 测试客户 03\t2026-12-18\t2026-12-18\tCNY 123.24\t\n查看详情\n\nSP-57E9J4\t草稿\tUIQA530 测试客户 02\t2026-12-18\t2026-12-18\tCNY 112.86\t\n查看详情\n\nSP-E3S5WZ\t草稿\tUIQA530 测试客户 01\t2026-12-18\t2026-12-18\tCNY 102.50\t\n查看详情\n\nSP-EC3HG7\t草稿\tUIQA530 测试客户 04\t2026-12-18\t2026-12-18\tCNY 133.64\t\n查看详情\n\nSP-MND8H3\t草稿\tUIQA530 测试客户 05\t2026-12-18\t2026-12-18\tCNY 144.06\t\n查看详情\n共 5 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "42",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "生成出货明细",
+          false
+        ],
+        [
+          "SP-2EFUKA",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-57E9J4",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-E3S5WZ",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-EC3HG7",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-MND8H3",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "出货单号",
+            "状态",
+            "客户",
+            "出货日期",
+            "计划出运日",
+            "应收",
+            "入口"
+          ],
+          "rows": [
+            "SP-2EFUKA 草稿 UIQA530 测试客户 03 2026-12-18 2026-12-18 CNY 123.24 查看详情",
+            "SP-57E9J4 草稿 UIQA530 测试客户 02 2026-12-18 2026-12-18 CNY 112.86 查看详情",
+            "SP-E3S5WZ 草稿 UIQA530 测试客户 01 2026-12-18 2026-12-18 CNY 102.50 查看详情",
+            "SP-EC3HG7 草稿 UIQA530 测试客户 04 2026-12-18 2026-12-18 CNY 133.64 查看详情",
+            "SP-MND8H3 草稿 UIQA530 测试客户 05 2026-12-18 2026-12-18 CNY 144.06 查看详情"
+          ],
+          "pager": "共 5 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "shot": "screenshots/UIQA532-SP-05-1440.png",
+    "line": "SP-MND8H3 草稿 UIQA530 测试客户 05 2026-12-18 2026-12-18 CNY 144.06 查看详情",
+    "sp": "SP-MND8H3",
+    "done": true
+  },
+  {
+    "i": 5,
+    "code": "EC-ZX8UU5",
+    "token": "UIQA530-EC-06",
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:01:49.085Z",
+    "view": [
+      1440,
+      900
+    ],
+    "route": "/sales/shipments",
+    "form": {
+      "text": "从出口合同生成出货明细\n出货单号\n出货日期\n计划出运日\n运输方式\n海运\n出口合同选择\n出口合同 A\nEC-ZX8UU5 / UIQA530 测试客户 06\n合同 A 出货数量\n出口合同 B（可选）\n需要合并出货时选择第二份合同\n合同 B 出货数量\n物流单证\n起运港\n目的港\n船名航次\n箱号\n订舱号\n单证负责人\n预计付款成本\n出货备注\n取 消\n生成出货明细",
+      "fields": [
+        [
+          "出货单号",
+          null,
+          "",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "出货日期",
+          null,
+          "",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "计划出运日",
+          null,
+          "",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "运输方式",
+          null,
+          "_r_28_",
+          "search",
+          false,
+          "海运"
+        ],
+        [
+          "出口合同 A",
+          "出口合同 A",
+          "shipment-contract-a",
+          "search",
+          false,
+          "EC-ZX8UU5 / UIQA530 测试客户 06"
+        ],
+        [
+          "合同 A 出货数量",
+          null,
+          "_r_2c_",
+          "number",
+          false,
+          "15"
+        ],
+        [
+          "出口合同 B（可选）",
+          "出口合同 B（可选）",
+          "shipment-contract-b",
+          "search",
+          false,
+          "需要合并出货时选择第二份合同"
+        ],
+        [
+          "合同 B 出货数量",
+          null,
+          "_r_2f_",
+          "number",
+          false,
+          ""
+        ],
+        [
+          "起运港",
+          null,
+          "",
+          "text",
+          false,
+          "Ningbo"
+        ],
+        [
+          "目的港",
+          null,
+          "",
+          "text",
+          false,
+          "模拟测试港"
+        ],
+        [
+          "船名航次",
+          null,
+          "",
+          "text",
+          false,
+          "UIQA532-SP-06"
+        ],
+        [
+          "箱号",
+          null,
+          "",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "订舱号",
+          null,
+          "",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "单证负责人",
+          null,
+          "",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "预计付款成本",
+          null,
+          "",
+          "number",
+          false,
+          "92.55"
+        ],
+        [
+          "出货备注",
+          null,
+          "",
+          "text",
+          false,
+          "UIQA532-SP-06 隔离模拟，无实际发运"
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "取 消",
+          false,
+          "button"
+        ],
+        [
+          "生成出货明细",
+          false,
+          "submit"
+        ]
+      ]
+    },
+    "note": [
+      "已生成出货明细 SP-ZHMZR9"
+    ],
+    "after": {
+      "route": "/sales/shipments",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n出货明细\n42\n出货单\n6\n待审批\n0\n已审批\n0\n应收金额\nCNY 770.80\n预计利润\nCNY 309.75\n已生成出货明细 SP-ZHMZR9\n出货计划列表\n出货搜索\n审批状态\n全部状态\n客户编号\n输入客户编号\n出口合同编号\n查询\n生成出货明细\n出货单号\t状态\t客户\t出货日期\t计划出运日\t应收\t入口\n\n出货单号\n\t\n状态\n\t\n客户\n\t\n出货日期\n\t\n计划出运日\n\t\n应收\n\t\n入口\n\nSP-2EFUKA\t草稿\tUIQA530 测试客户 03\t2026-12-18\t2026-12-18\tCNY 123.24\t\n查看详情\n\nSP-57E9J4\t草稿\tUIQA530 测试客户 02\t2026-12-18\t2026-12-18\tCNY 112.86\t\n查看详情\n\nSP-E3S5WZ\t草稿\tUIQA530 测试客户 01\t2026-12-18\t2026-12-18\tCNY 102.50\t\n查看详情\n\nSP-EC3HG7\t草稿\tUIQA530 测试客户 04\t2026-12-18\t2026-12-18\tCNY 133.64\t\n查看详情\n\nSP-MND8H3\t草稿\tUIQA530 测试客户 05\t2026-12-18\t2026-12-18\tCNY 144.06\t\n查看详情\n\nSP-ZHMZR9\t草稿\tUIQA530 测试客户 06\t2026-12-18\t2026-12-18\tCNY 154.50\t\n查看详情\n共 6 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "42",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "生成出货明细",
+          false
+        ],
+        [
+          "SP-2EFUKA",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-57E9J4",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-E3S5WZ",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-EC3HG7",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-MND8H3",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-ZHMZR9",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "出货单号",
+            "状态",
+            "客户",
+            "出货日期",
+            "计划出运日",
+            "应收",
+            "入口"
+          ],
+          "rows": [
+            "SP-2EFUKA 草稿 UIQA530 测试客户 03 2026-12-18 2026-12-18 CNY 123.24 查看详情",
+            "SP-57E9J4 草稿 UIQA530 测试客户 02 2026-12-18 2026-12-18 CNY 112.86 查看详情",
+            "SP-E3S5WZ 草稿 UIQA530 测试客户 01 2026-12-18 2026-12-18 CNY 102.50 查看详情",
+            "SP-EC3HG7 草稿 UIQA530 测试客户 04 2026-12-18 2026-12-18 CNY 133.64 查看详情",
+            "SP-MND8H3 草稿 UIQA530 测试客户 05 2026-12-18 2026-12-18 CNY 144.06 查看详情",
+            "SP-ZHMZR9 草稿 UIQA530 测试客户 06 2026-12-18 2026-12-18 CNY 154.50 查看详情"
+          ],
+          "pager": "共 6 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "shot": "screenshots/UIQA532-SP-06-1440.png",
+    "line": "SP-ZHMZR9 草稿 UIQA530 测试客户 06 2026-12-18 2026-12-18 CNY 154.50 查看详情",
+    "sp": "SP-ZHMZR9",
+    "done": true
+  },
+  {
+    "i": 6,
+    "code": "EC-V7BM3X",
+    "token": "UIQA530-EC-07",
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:01:51.465Z",
+    "view": [
+      1440,
+      900
+    ],
+    "route": "/sales/shipments",
+    "form": {
+      "text": "从出口合同生成出货明细\n出货单号\n出货日期\n计划出运日\n运输方式\n海运\n出口合同选择\n出口合同 A\nEC-V7BM3X / UIQA530 测试客户 07\n合同 A 出货数量\n出口合同 B（可选）\n需要合并出货时选择第二份合同\n合同 B 出货数量\n物流单证\n起运港\n目的港\n船名航次\n箱号\n订舱号\n单证负责人\n预计付款成本\n出货备注\n取 消\n生成出货明细",
+      "fields": [
+        [
+          "出货单号",
+          null,
+          "",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "出货日期",
+          null,
+          "",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "计划出运日",
+          null,
+          "",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "运输方式",
+          null,
+          "_r_2k_",
+          "search",
+          false,
+          "海运"
+        ],
+        [
+          "出口合同 A",
+          "出口合同 A",
+          "shipment-contract-a",
+          "search",
+          false,
+          "EC-V7BM3X / UIQA530 测试客户 07"
+        ],
+        [
+          "合同 A 出货数量",
+          null,
+          "_r_2o_",
+          "number",
+          false,
+          "16"
+        ],
+        [
+          "出口合同 B（可选）",
+          "出口合同 B（可选）",
+          "shipment-contract-b",
+          "search",
+          false,
+          "需要合并出货时选择第二份合同"
+        ],
+        [
+          "合同 B 出货数量",
+          null,
+          "_r_2r_",
+          "number",
+          false,
+          ""
+        ],
+        [
+          "起运港",
+          null,
+          "",
+          "text",
+          false,
+          "Ningbo"
+        ],
+        [
+          "目的港",
+          null,
+          "",
+          "text",
+          false,
+          "模拟测试港"
+        ],
+        [
+          "船名航次",
+          null,
+          "",
+          "text",
+          false,
+          "UIQA532-SP-07"
+        ],
+        [
+          "箱号",
+          null,
+          "",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "订舱号",
+          null,
+          "",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "单证负责人",
+          null,
+          "",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "预计付款成本",
+          null,
+          "",
+          "number",
+          false,
+          "98.88"
+        ],
+        [
+          "出货备注",
+          null,
+          "",
+          "text",
+          false,
+          "UIQA532-SP-07 隔离模拟，无实际发运"
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "取 消",
+          false,
+          "button"
+        ],
+        [
+          "生成出货明细",
+          false,
+          "submit"
+        ]
+      ]
+    },
+    "note": [
+      "已生成出货明细 SP-DVAZ2K"
+    ],
+    "after": {
+      "route": "/sales/shipments",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n出货明细\n42\n出货单\n7\n待审批\n0\n已审批\n0\n应收金额\nCNY 935.76\n预计利润\nCNY 375.83\n已生成出货明细 SP-DVAZ2K\n出货计划列表\n出货搜索\n审批状态\n全部状态\n客户编号\n输入客户编号\n出口合同编号\n查询\n生成出货明细\n出货单号\t状态\t客户\t出货日期\t计划出运日\t应收\t入口\n\n出货单号\n\t\n状态\n\t\n客户\n\t\n出货日期\n\t\n计划出运日\n\t\n应收\n\t\n入口\n\nSP-2EFUKA\t草稿\tUIQA530 测试客户 03\t2026-12-18\t2026-12-18\tCNY 123.24\t\n查看详情\n\nSP-57E9J4\t草稿\tUIQA530 测试客户 02\t2026-12-18\t2026-12-18\tCNY 112.86\t\n查看详情\n\nSP-DVAZ2K\t草稿\tUIQA530 测试客户 07\t2026-12-18\t2026-12-18\tCNY 164.96\t\n查看详情\n\nSP-E3S5WZ\t草稿\tUIQA530 测试客户 01\t2026-12-18\t2026-12-18\tCNY 102.50\t\n查看详情\n\nSP-EC3HG7\t草稿\tUIQA530 测试客户 04\t2026-12-18\t2026-12-18\tCNY 133.64\t\n查看详情\n\nSP-MND8H3\t草稿\tUIQA530 测试客户 05\t2026-12-18\t2026-12-18\tCNY 144.06\t\n查看详情\n\nSP-ZHMZR9\t草稿\tUIQA530 测试客户 06\t2026-12-18\t2026-12-18\tCNY 154.50\t\n查看详情\n共 7 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "42",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "生成出货明细",
+          false
+        ],
+        [
+          "SP-2EFUKA",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-57E9J4",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-DVAZ2K",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-E3S5WZ",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-EC3HG7",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-MND8H3",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-ZHMZR9",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "出货单号",
+            "状态",
+            "客户",
+            "出货日期",
+            "计划出运日",
+            "应收",
+            "入口"
+          ],
+          "rows": [
+            "SP-2EFUKA 草稿 UIQA530 测试客户 03 2026-12-18 2026-12-18 CNY 123.24 查看详情",
+            "SP-57E9J4 草稿 UIQA530 测试客户 02 2026-12-18 2026-12-18 CNY 112.86 查看详情",
+            "SP-DVAZ2K 草稿 UIQA530 测试客户 07 2026-12-18 2026-12-18 CNY 164.96 查看详情",
+            "SP-E3S5WZ 草稿 UIQA530 测试客户 01 2026-12-18 2026-12-18 CNY 102.50 查看详情",
+            "SP-EC3HG7 草稿 UIQA530 测试客户 04 2026-12-18 2026-12-18 CNY 133.64 查看详情",
+            "SP-MND8H3 草稿 UIQA530 测试客户 05 2026-12-18 2026-12-18 CNY 144.06 查看详情",
+            "SP-ZHMZR9 草稿 UIQA530 测试客户 06 2026-12-18 2026-12-18 CNY 154.50 查看详情"
+          ],
+          "pager": "共 7 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "shot": "screenshots/UIQA532-SP-07-1440.png",
+    "line": "SP-DVAZ2K 草稿 UIQA530 测试客户 07 2026-12-18 2026-12-18 CNY 164.96 查看详情",
+    "sp": "SP-DVAZ2K",
+    "done": true
+  },
+  {
+    "i": 7,
+    "code": "EC-2BAY6Q",
+    "token": "UIQA530-EC-08",
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:01:53.797Z",
+    "view": [
+      1440,
+      900
+    ],
+    "route": "/sales/shipments",
+    "form": {
+      "text": "从出口合同生成出货明细\n出货单号\n出货日期\n计划出运日\n运输方式\n海运\n出口合同选择\n出口合同 A\nEC-2BAY6Q / UIQA530 测试客户 08\n合同 A 出货数量\n出口合同 B（可选）\n需要合并出货时选择第二份合同\n合同 B 出货数量\n物流单证\n起运港\n目的港\n船名航次\n箱号\n订舱号\n单证负责人\n预计付款成本\n出货备注\n取 消\n生成出货明细",
+      "fields": [
+        [
+          "出货单号",
+          null,
+          "",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "出货日期",
+          null,
+          "",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "计划出运日",
+          null,
+          "",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "运输方式",
+          null,
+          "_r_30_",
+          "search",
+          false,
+          "海运"
+        ],
+        [
+          "出口合同 A",
+          "出口合同 A",
+          "shipment-contract-a",
+          "search",
+          false,
+          "EC-2BAY6Q / UIQA530 测试客户 08"
+        ],
+        [
+          "合同 A 出货数量",
+          null,
+          "_r_34_",
+          "number",
+          false,
+          "17"
+        ],
+        [
+          "出口合同 B（可选）",
+          "出口合同 B（可选）",
+          "shipment-contract-b",
+          "search",
+          false,
+          "需要合并出货时选择第二份合同"
+        ],
+        [
+          "合同 B 出货数量",
+          null,
+          "_r_37_",
+          "number",
+          false,
+          ""
+        ],
+        [
+          "起运港",
+          null,
+          "",
+          "text",
+          false,
+          "Ningbo"
+        ],
+        [
+          "目的港",
+          null,
+          "",
+          "text",
+          false,
+          "模拟测试港"
+        ],
+        [
+          "船名航次",
+          null,
+          "",
+          "text",
+          false,
+          "UIQA532-SP-08"
+        ],
+        [
+          "箱号",
+          null,
+          "",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "订舱号",
+          null,
+          "",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "单证负责人",
+          null,
+          "",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "预计付款成本",
+          null,
+          "",
+          "number",
+          false,
+          "105.23"
+        ],
+        [
+          "出货备注",
+          null,
+          "",
+          "text",
+          false,
+          "UIQA532-SP-08 隔离模拟，无实际发运"
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "取 消",
+          false,
+          "button"
+        ],
+        [
+          "生成出货明细",
+          false,
+          "submit"
+        ]
+      ]
+    },
+    "note": [
+      "已生成出货明细 SP-4UMZYZ"
+    ],
+    "after": {
+      "route": "/sales/shipments",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n出货明细\n42\n出货单\n8\n待审批\n0\n已审批\n0\n应收金额\nCNY 1,111.20\n预计利润\nCNY 446.04\n已生成出货明细 SP-4UMZYZ\n出货计划列表\n出货搜索\n审批状态\n全部状态\n客户编号\n输入客户编号\n出口合同编号\n查询\n生成出货明细\n出货单号\t状态\t客户\t出货日期\t计划出运日\t应收\t入口\n\n出货单号\n\t\n状态\n\t\n客户\n\t\n出货日期\n\t\n计划出运日\n\t\n应收\n\t\n入口\n\nSP-2EFUKA\t草稿\tUIQA530 测试客户 03\t2026-12-18\t2026-12-18\tCNY 123.24\t\n查看详情\n\nSP-4UMZYZ\t草稿\tUIQA530 测试客户 08\t2026-12-18\t2026-12-18\tCNY 175.44\t\n查看详情\n\nSP-57E9J4\t草稿\tUIQA530 测试客户 02\t2026-12-18\t2026-12-18\tCNY 112.86\t\n查看详情\n\nSP-DVAZ2K\t草稿\tUIQA530 测试客户 07\t2026-12-18\t2026-12-18\tCNY 164.96\t\n查看详情\n\nSP-E3S5WZ\t草稿\tUIQA530 测试客户 01\t2026-12-18\t2026-12-18\tCNY 102.50\t\n查看详情\n\nSP-EC3HG7\t草稿\tUIQA530 测试客户 04\t2026-12-18\t2026-12-18\tCNY 133.64\t\n查看详情\n\nSP-MND8H3\t草稿\tUIQA530 测试客户 05\t2026-12-18\t2026-12-18\tCNY 144.06\t\n查看详情\n\nSP-ZHMZR9\t草稿\tUIQA530 测试客户 06\t2026-12-18\t2026-12-18\tCNY 154.50\t\n查看详情\n共 8 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "42",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "生成出货明细",
+          false
+        ],
+        [
+          "SP-2EFUKA",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-4UMZYZ",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-57E9J4",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-DVAZ2K",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-E3S5WZ",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-EC3HG7",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-MND8H3",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-ZHMZR9",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "出货单号",
+            "状态",
+            "客户",
+            "出货日期",
+            "计划出运日",
+            "应收",
+            "入口"
+          ],
+          "rows": [
+            "SP-2EFUKA 草稿 UIQA530 测试客户 03 2026-12-18 2026-12-18 CNY 123.24 查看详情",
+            "SP-4UMZYZ 草稿 UIQA530 测试客户 08 2026-12-18 2026-12-18 CNY 175.44 查看详情",
+            "SP-57E9J4 草稿 UIQA530 测试客户 02 2026-12-18 2026-12-18 CNY 112.86 查看详情",
+            "SP-DVAZ2K 草稿 UIQA530 测试客户 07 2026-12-18 2026-12-18 CNY 164.96 查看详情",
+            "SP-E3S5WZ 草稿 UIQA530 测试客户 01 2026-12-18 2026-12-18 CNY 102.50 查看详情",
+            "SP-EC3HG7 草稿 UIQA530 测试客户 04 2026-12-18 2026-12-18 CNY 133.64 查看详情",
+            "SP-MND8H3 草稿 UIQA530 测试客户 05 2026-12-18 2026-12-18 CNY 144.06 查看详情",
+            "SP-ZHMZR9 草稿 UIQA530 测试客户 06 2026-12-18 2026-12-18 CNY 154.50 查看详情"
+          ],
+          "pager": "共 8 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "shot": "screenshots/UIQA532-SP-08-1440.png",
+    "line": "SP-4UMZYZ 草稿 UIQA530 测试客户 08 2026-12-18 2026-12-18 CNY 175.44 查看详情",
+    "sp": "SP-4UMZYZ",
+    "done": true
+  },
+  {
+    "i": 8,
+    "code": "EC-PXCYSC",
+    "token": "UIQA530-EC-09",
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:01:56.164Z",
+    "view": [
+      1440,
+      900
+    ],
+    "route": "/sales/shipments",
+    "form": {
+      "text": "从出口合同生成出货明细\n出货单号\n出货日期\n计划出运日\n运输方式\n海运\n出口合同选择\n出口合同 A\nEC-PXCYSC / UIQA530 测试客户 09\n合同 A 出货数量\n出口合同 B（可选）\n需要合并出货时选择第二份合同\n合同 B 出货数量\n物流单证\n起运港\n目的港\n船名航次\n箱号\n订舱号\n单证负责人\n预计付款成本\n出货备注\n取 消\n生成出货明细",
+      "fields": [
+        [
+          "出货单号",
+          null,
+          "",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "出货日期",
+          null,
+          "",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "计划出运日",
+          null,
+          "",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "运输方式",
+          null,
+          "_r_3c_",
+          "search",
+          false,
+          "海运"
+        ],
+        [
+          "出口合同 A",
+          "出口合同 A",
+          "shipment-contract-a",
+          "search",
+          false,
+          "EC-PXCYSC / UIQA530 测试客户 09"
+        ],
+        [
+          "合同 A 出货数量",
+          null,
+          "_r_3g_",
+          "number",
+          false,
+          "18"
+        ],
+        [
+          "出口合同 B（可选）",
+          "出口合同 B（可选）",
+          "shipment-contract-b",
+          "search",
+          false,
+          "需要合并出货时选择第二份合同"
+        ],
+        [
+          "合同 B 出货数量",
+          null,
+          "_r_3j_",
+          "number",
+          false,
+          ""
+        ],
+        [
+          "起运港",
+          null,
+          "",
+          "text",
+          false,
+          "Ningbo"
+        ],
+        [
+          "目的港",
+          null,
+          "",
+          "text",
+          false,
+          "模拟测试港"
+        ],
+        [
+          "船名航次",
+          null,
+          "",
+          "text",
+          false,
+          "UIQA532-SP-09"
+        ],
+        [
+          "箱号",
+          null,
+          "",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "订舱号",
+          null,
+          "",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "单证负责人",
+          null,
+          "",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "预计付款成本",
+          null,
+          "",
+          "number",
+          false,
+          "111.60"
+        ],
+        [
+          "出货备注",
+          null,
+          "",
+          "text",
+          false,
+          "UIQA532-SP-09 隔离模拟，无实际发运"
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "取 消",
+          false,
+          "button"
+        ],
+        [
+          "生成出货明细",
+          false,
+          "submit"
+        ]
+      ]
+    },
+    "note": [
+      "已生成出货明细 SP-HMZF9H"
+    ],
+    "after": {
+      "route": "/sales/shipments",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n出货明细\n42\n出货单\n9\n待审批\n0\n已审批\n0\n应收金额\nCNY 1,297.14\n预计利润\nCNY 520.38\n已生成出货明细 SP-HMZF9H\n出货计划列表\n出货搜索\n审批状态\n全部状态\n客户编号\n输入客户编号\n出口合同编号\n查询\n生成出货明细\n出货单号\t状态\t客户\t出货日期\t计划出运日\t应收\t入口\n\n出货单号\n\t\n状态\n\t\n客户\n\t\n出货日期\n\t\n计划出运日\n\t\n应收\n\t\n入口\n\nSP-2EFUKA\t草稿\tUIQA530 测试客户 03\t2026-12-18\t2026-12-18\tCNY 123.24\t\n查看详情\n\nSP-4UMZYZ\t草稿\tUIQA530 测试客户 08\t2026-12-18\t2026-12-18\tCNY 175.44\t\n查看详情\n\nSP-57E9J4\t草稿\tUIQA530 测试客户 02\t2026-12-18\t2026-12-18\tCNY 112.86\t\n查看详情\n\nSP-DVAZ2K\t草稿\tUIQA530 测试客户 07\t2026-12-18\t2026-12-18\tCNY 164.96\t\n查看详情\n\nSP-E3S5WZ\t草稿\tUIQA530 测试客户 01\t2026-12-18\t2026-12-18\tCNY 102.50\t\n查看详情\n\nSP-EC3HG7\t草稿\tUIQA530 测试客户 04\t2026-12-18\t2026-12-18\tCNY 133.64\t\n查看详情\n\nSP-HMZF9H\t草稿\tUIQA530 测试客户 09\t2026-12-18\t2026-12-18\tCNY 185.94\t\n查看详情\n\nSP-MND8H3\t草稿\tUIQA530 测试客户 05\t2026-12-18\t2026-12-18\tCNY 144.06\t\n查看详情\n\nSP-ZHMZR9\t草稿\tUIQA530 测试客户 06\t2026-12-18\t2026-12-18\tCNY 154.50\t\n查看详情\n共 9 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "42",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "生成出货明细",
+          false
+        ],
+        [
+          "SP-2EFUKA",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-4UMZYZ",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-57E9J4",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-DVAZ2K",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-E3S5WZ",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-EC3HG7",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-HMZF9H",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-MND8H3",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-ZHMZR9",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "出货单号",
+            "状态",
+            "客户",
+            "出货日期",
+            "计划出运日",
+            "应收",
+            "入口"
+          ],
+          "rows": [
+            "SP-2EFUKA 草稿 UIQA530 测试客户 03 2026-12-18 2026-12-18 CNY 123.24 查看详情",
+            "SP-4UMZYZ 草稿 UIQA530 测试客户 08 2026-12-18 2026-12-18 CNY 175.44 查看详情",
+            "SP-57E9J4 草稿 UIQA530 测试客户 02 2026-12-18 2026-12-18 CNY 112.86 查看详情",
+            "SP-DVAZ2K 草稿 UIQA530 测试客户 07 2026-12-18 2026-12-18 CNY 164.96 查看详情",
+            "SP-E3S5WZ 草稿 UIQA530 测试客户 01 2026-12-18 2026-12-18 CNY 102.50 查看详情",
+            "SP-EC3HG7 草稿 UIQA530 测试客户 04 2026-12-18 2026-12-18 CNY 133.64 查看详情",
+            "SP-HMZF9H 草稿 UIQA530 测试客户 09 2026-12-18 2026-12-18 CNY 185.94 查看详情",
+            "SP-MND8H3 草稿 UIQA530 测试客户 05 2026-12-18 2026-12-18 CNY 144.06 查看详情",
+            "SP-ZHMZR9 草稿 UIQA530 测试客户 06 2026-12-18 2026-12-18 CNY 154.50 查看详情"
+          ],
+          "pager": "共 9 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "shot": "screenshots/UIQA532-SP-09-1440.png",
+    "line": "SP-HMZF9H 草稿 UIQA530 测试客户 09 2026-12-18 2026-12-18 CNY 185.94 查看详情",
+    "sp": "SP-HMZF9H",
+    "done": true
+  },
+  {
+    "i": 9,
+    "code": "EC-7RB43J",
+    "token": "UIQA530-EC-10",
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:01:58.534Z",
+    "view": [
+      1440,
+      900
+    ],
+    "route": "/sales/shipments",
+    "form": {
+      "text": "从出口合同生成出货明细\n出货单号\n出货日期\n计划出运日\n运输方式\n海运\n出口合同选择\n出口合同 A\nEC-7RB43J / UIQA530 测试客户 10\n合同 A 出货数量\n出口合同 B（可选）\n需要合并出货时选择第二份合同\n合同 B 出货数量\n物流单证\n起运港\n目的港\n船名航次\n箱号\n订舱号\n单证负责人\n预计付款成本\n出货备注\n取 消\n生成出货明细",
+      "fields": [
+        [
+          "出货单号",
+          null,
+          "",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "出货日期",
+          null,
+          "",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "计划出运日",
+          null,
+          "",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "运输方式",
+          null,
+          "_r_3o_",
+          "search",
+          false,
+          "海运"
+        ],
+        [
+          "出口合同 A",
+          "出口合同 A",
+          "shipment-contract-a",
+          "search",
+          false,
+          "EC-7RB43J / UIQA530 测试客户 10"
+        ],
+        [
+          "合同 A 出货数量",
+          null,
+          "_r_3s_",
+          "number",
+          false,
+          "19"
+        ],
+        [
+          "出口合同 B（可选）",
+          "出口合同 B（可选）",
+          "shipment-contract-b",
+          "search",
+          false,
+          "需要合并出货时选择第二份合同"
+        ],
+        [
+          "合同 B 出货数量",
+          null,
+          "_r_3v_",
+          "number",
+          false,
+          ""
+        ],
+        [
+          "起运港",
+          null,
+          "",
+          "text",
+          false,
+          "Ningbo"
+        ],
+        [
+          "目的港",
+          null,
+          "",
+          "text",
+          false,
+          "模拟测试港"
+        ],
+        [
+          "船名航次",
+          null,
+          "",
+          "text",
+          false,
+          "UIQA532-SP-10"
+        ],
+        [
+          "箱号",
+          null,
+          "",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "订舱号",
+          null,
+          "",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "单证负责人",
+          null,
+          "",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "预计付款成本",
+          null,
+          "",
+          "number",
+          false,
+          "117.99"
+        ],
+        [
+          "出货备注",
+          null,
+          "",
+          "text",
+          false,
+          "UIQA532-SP-10 隔离模拟，无实际发运"
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "取 消",
+          false,
+          "button"
+        ],
+        [
+          "生成出货明细",
+          false,
+          "submit"
+        ]
+      ]
+    },
+    "note": [
+      "已生成出货明细 SP-G8P827"
+    ],
+    "after": {
+      "route": "/sales/shipments",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n出货明细\n42\n出货单\n10\n待审批\n0\n已审批\n0\n应收金额\nCNY 1,493.60\n预计利润\nCNY 598.85\n已生成出货明细 SP-G8P827\n出货计划列表\n出货搜索\n审批状态\n全部状态\n客户编号\n输入客户编号\n出口合同编号\n查询\n生成出货明细\n出货单号\t状态\t客户\t出货日期\t计划出运日\t应收\t入口\n\n出货单号\n\t\n状态\n\t\n客户\n\t\n出货日期\n\t\n计划出运日\n\t\n应收\n\t\n入口\n\nSP-2EFUKA\t草稿\tUIQA530 测试客户 03\t2026-12-18\t2026-12-18\tCNY 123.24\t\n查看详情\n\nSP-4UMZYZ\t草稿\tUIQA530 测试客户 08\t2026-12-18\t2026-12-18\tCNY 175.44\t\n查看详情\n\nSP-57E9J4\t草稿\tUIQA530 测试客户 02\t2026-12-18\t2026-12-18\tCNY 112.86\t\n查看详情\n\nSP-DVAZ2K\t草稿\tUIQA530 测试客户 07\t2026-12-18\t2026-12-18\tCNY 164.96\t\n查看详情\n\nSP-E3S5WZ\t草稿\tUIQA530 测试客户 01\t2026-12-18\t2026-12-18\tCNY 102.50\t\n查看详情\n\nSP-EC3HG7\t草稿\tUIQA530 测试客户 04\t2026-12-18\t2026-12-18\tCNY 133.64\t\n查看详情\n\nSP-G8P827\t草稿\tUIQA530 测试客户 10\t2026-12-18\t2026-12-18\tCNY 196.46\t\n查看详情\n\nSP-HMZF9H\t草稿\tUIQA530 测试客户 09\t2026-12-18\t2026-12-18\tCNY 185.94\t\n查看详情\n\nSP-MND8H3\t草稿\tUIQA530 测试客户 05\t2026-12-18\t2026-12-18\tCNY 144.06\t\n查看详情\n\nSP-ZHMZR9\t草稿\tUIQA530 测试客户 06\t2026-12-18\t2026-12-18\tCNY 154.50\t\n查看详情\n共 10 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "42",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "生成出货明细",
+          false
+        ],
+        [
+          "SP-2EFUKA",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-4UMZYZ",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-57E9J4",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-DVAZ2K",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-E3S5WZ",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-EC3HG7",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-G8P827",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-HMZF9H",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-MND8H3",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-ZHMZR9",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "出货单号",
+            "状态",
+            "客户",
+            "出货日期",
+            "计划出运日",
+            "应收",
+            "入口"
+          ],
+          "rows": [
+            "SP-2EFUKA 草稿 UIQA530 测试客户 03 2026-12-18 2026-12-18 CNY 123.24 查看详情",
+            "SP-4UMZYZ 草稿 UIQA530 测试客户 08 2026-12-18 2026-12-18 CNY 175.44 查看详情",
+            "SP-57E9J4 草稿 UIQA530 测试客户 02 2026-12-18 2026-12-18 CNY 112.86 查看详情",
+            "SP-DVAZ2K 草稿 UIQA530 测试客户 07 2026-12-18 2026-12-18 CNY 164.96 查看详情",
+            "SP-E3S5WZ 草稿 UIQA530 测试客户 01 2026-12-18 2026-12-18 CNY 102.50 查看详情",
+            "SP-EC3HG7 草稿 UIQA530 测试客户 04 2026-12-18 2026-12-18 CNY 133.64 查看详情",
+            "SP-G8P827 草稿 UIQA530 测试客户 10 2026-12-18 2026-12-18 CNY 196.46 查看详情",
+            "SP-HMZF9H 草稿 UIQA530 测试客户 09 2026-12-18 2026-12-18 CNY 185.94 查看详情",
+            "SP-MND8H3 草稿 UIQA530 测试客户 05 2026-12-18 2026-12-18 CNY 144.06 查看详情",
+            "SP-ZHMZR9 草稿 UIQA530 测试客户 06 2026-12-18 2026-12-18 CNY 154.50 查看详情"
+          ],
+          "pager": "共 10 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "shot": "screenshots/UIQA532-SP-10-1440.png",
+    "line": "SP-G8P827 草稿 UIQA530 测试客户 10 2026-12-18 2026-12-18 CNY 196.46 查看详情",
+    "sp": "SP-G8P827",
+    "done": true
+  },
+  {
+    "i": 10,
+    "code": "EC-U2PZD2",
+    "token": "UIQA530-EC-11",
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:02:00.907Z",
+    "view": [
+      1440,
+      900
+    ],
+    "route": "/sales/shipments",
+    "form": {
+      "text": "从出口合同生成出货明细\n出货单号\n出货日期\n计划出运日\n运输方式\n海运\n出口合同选择\n出口合同 A\nEC-U2PZD2 / UIQA530 测试客户 11\n合同 A 出货数量\n出口合同 B（可选）\n需要合并出货时选择第二份合同\n合同 B 出货数量\n物流单证\n起运港\n目的港\n船名航次\n箱号\n订舱号\n单证负责人\n预计付款成本\n出货备注\n取 消\n生成出货明细",
+      "fields": [
+        [
+          "出货单号",
+          null,
+          "",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "出货日期",
+          null,
+          "",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "计划出运日",
+          null,
+          "",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "运输方式",
+          null,
+          "_r_44_",
+          "search",
+          false,
+          "海运"
+        ],
+        [
+          "出口合同 A",
+          "出口合同 A",
+          "shipment-contract-a",
+          "search",
+          false,
+          "EC-U2PZD2 / UIQA530 测试客户 11"
+        ],
+        [
+          "合同 A 出货数量",
+          null,
+          "_r_48_",
+          "number",
+          false,
+          "20"
+        ],
+        [
+          "出口合同 B（可选）",
+          "出口合同 B（可选）",
+          "shipment-contract-b",
+          "search",
+          false,
+          "需要合并出货时选择第二份合同"
+        ],
+        [
+          "合同 B 出货数量",
+          null,
+          "_r_4b_",
+          "number",
+          false,
+          ""
+        ],
+        [
+          "起运港",
+          null,
+          "",
+          "text",
+          false,
+          "Ningbo"
+        ],
+        [
+          "目的港",
+          null,
+          "",
+          "text",
+          false,
+          "模拟测试港"
+        ],
+        [
+          "船名航次",
+          null,
+          "",
+          "text",
+          false,
+          "UIQA532-SP-11"
+        ],
+        [
+          "箱号",
+          null,
+          "",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "订舱号",
+          null,
+          "",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "单证负责人",
+          null,
+          "",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "预计付款成本",
+          null,
+          "",
+          "number",
+          false,
+          "124.40"
+        ],
+        [
+          "出货备注",
+          null,
+          "",
+          "text",
+          false,
+          "UIQA532-SP-11 隔离模拟，无实际发运"
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "取 消",
+          false,
+          "button"
+        ],
+        [
+          "生成出货明细",
+          false,
+          "submit"
+        ]
+      ]
+    },
+    "note": [
+      "已生成出货明细 SP-R3NQK3"
+    ],
+    "after": {
+      "route": "/sales/shipments",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n出货明细\n42\n出货单\n11\n待审批\n0\n已审批\n0\n应收金额\nCNY 1,700.60\n预计利润\nCNY 681.45\n已生成出货明细 SP-R3NQK3\n出货计划列表\n出货搜索\n审批状态\n全部状态\n客户编号\n输入客户编号\n出口合同编号\n查询\n生成出货明细\n出货单号\t状态\t客户\t出货日期\t计划出运日\t应收\t入口\n\n出货单号\n\t\n状态\n\t\n客户\n\t\n出货日期\n\t\n计划出运日\n\t\n应收\n\t\n入口\n\nSP-2EFUKA\t草稿\tUIQA530 测试客户 03\t2026-12-18\t2026-12-18\tCNY 123.24\t\n查看详情\n\nSP-4UMZYZ\t草稿\tUIQA530 测试客户 08\t2026-12-18\t2026-12-18\tCNY 175.44\t\n查看详情\n\nSP-57E9J4\t草稿\tUIQA530 测试客户 02\t2026-12-18\t2026-12-18\tCNY 112.86\t\n查看详情\n\nSP-DVAZ2K\t草稿\tUIQA530 测试客户 07\t2026-12-18\t2026-12-18\tCNY 164.96\t\n查看详情\n\nSP-E3S5WZ\t草稿\tUIQA530 测试客户 01\t2026-12-18\t2026-12-18\tCNY 102.50\t\n查看详情\n\nSP-EC3HG7\t草稿\tUIQA530 测试客户 04\t2026-12-18\t2026-12-18\tCNY 133.64\t\n查看详情\n\nSP-G8P827\t草稿\tUIQA530 测试客户 10\t2026-12-18\t2026-12-18\tCNY 196.46\t\n查看详情\n\nSP-HMZF9H\t草稿\tUIQA530 测试客户 09\t2026-12-18\t2026-12-18\tCNY 185.94\t\n查看详情\n\nSP-MND8H3\t草稿\tUIQA530 测试客户 05\t2026-12-18\t2026-12-18\tCNY 144.06\t\n查看详情\n\nSP-R3NQK3\t草稿\tUIQA530 测试客户 11\t2026-12-18\t2026-12-18\tCNY 207.00\t\n查看详情\n\nSP-ZHMZR9\t草稿\tUIQA530 测试客户 06\t2026-12-18\t2026-12-18\tCNY 154.50\t\n查看详情\n共 11 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "42",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "生成出货明细",
+          false
+        ],
+        [
+          "SP-2EFUKA",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-4UMZYZ",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-57E9J4",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-DVAZ2K",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-E3S5WZ",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-EC3HG7",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-G8P827",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-HMZF9H",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-MND8H3",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-R3NQK3",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-ZHMZR9",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "出货单号",
+            "状态",
+            "客户",
+            "出货日期",
+            "计划出运日",
+            "应收",
+            "入口"
+          ],
+          "rows": [
+            "SP-2EFUKA 草稿 UIQA530 测试客户 03 2026-12-18 2026-12-18 CNY 123.24 查看详情",
+            "SP-4UMZYZ 草稿 UIQA530 测试客户 08 2026-12-18 2026-12-18 CNY 175.44 查看详情",
+            "SP-57E9J4 草稿 UIQA530 测试客户 02 2026-12-18 2026-12-18 CNY 112.86 查看详情",
+            "SP-DVAZ2K 草稿 UIQA530 测试客户 07 2026-12-18 2026-12-18 CNY 164.96 查看详情",
+            "SP-E3S5WZ 草稿 UIQA530 测试客户 01 2026-12-18 2026-12-18 CNY 102.50 查看详情",
+            "SP-EC3HG7 草稿 UIQA530 测试客户 04 2026-12-18 2026-12-18 CNY 133.64 查看详情",
+            "SP-G8P827 草稿 UIQA530 测试客户 10 2026-12-18 2026-12-18 CNY 196.46 查看详情",
+            "SP-HMZF9H 草稿 UIQA530 测试客户 09 2026-12-18 2026-12-18 CNY 185.94 查看详情",
+            "SP-MND8H3 草稿 UIQA530 测试客户 05 2026-12-18 2026-12-18 CNY 144.06 查看详情",
+            "SP-R3NQK3 草稿 UIQA530 测试客户 11 2026-12-18 2026-12-18 CNY 207.00 查看详情",
+            "SP-ZHMZR9 草稿 UIQA530 测试客户 06 2026-12-18 2026-12-18 CNY 154.50 查看详情"
+          ],
+          "pager": "共 11 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "shot": "screenshots/UIQA532-SP-11-1440.png",
+    "line": "SP-R3NQK3 草稿 UIQA530 测试客户 11 2026-12-18 2026-12-18 CNY 207.00 查看详情",
+    "sp": "SP-R3NQK3",
+    "done": true
+  },
+  {
+    "i": 11,
+    "code": "EC-JAD622",
+    "token": "UIQA530-EC-12",
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:02:03.250Z",
+    "view": [
+      1440,
+      900
+    ],
+    "route": "/sales/shipments",
+    "form": {
+      "text": "从出口合同生成出货明细\n出货单号\n出货日期\n计划出运日\n运输方式\n海运\n出口合同选择\n出口合同 A\nEC-JAD622 / UIQA530 测试客户 12\n合同 A 出货数量\n出口合同 B（可选）\n需要合并出货时选择第二份合同\n合同 B 出货数量\n物流单证\n起运港\n目的港\n船名航次\n箱号\n订舱号\n单证负责人\n预计付款成本\n出货备注\n取 消\n生成出货明细",
+      "fields": [
+        [
+          "出货单号",
+          null,
+          "",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "出货日期",
+          null,
+          "",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "计划出运日",
+          null,
+          "",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "运输方式",
+          null,
+          "_r_4g_",
+          "search",
+          false,
+          "海运"
+        ],
+        [
+          "出口合同 A",
+          "出口合同 A",
+          "shipment-contract-a",
+          "search",
+          false,
+          "EC-JAD622 / UIQA530 测试客户 12"
+        ],
+        [
+          "合同 A 出货数量",
+          null,
+          "_r_4k_",
+          "number",
+          false,
+          "21"
+        ],
+        [
+          "出口合同 B（可选）",
+          "出口合同 B（可选）",
+          "shipment-contract-b",
+          "search",
+          false,
+          "需要合并出货时选择第二份合同"
+        ],
+        [
+          "合同 B 出货数量",
+          null,
+          "_r_4n_",
+          "number",
+          false,
+          ""
+        ],
+        [
+          "起运港",
+          null,
+          "",
+          "text",
+          false,
+          "Ningbo"
+        ],
+        [
+          "目的港",
+          null,
+          "",
+          "text",
+          false,
+          "模拟测试港"
+        ],
+        [
+          "船名航次",
+          null,
+          "",
+          "text",
+          false,
+          "UIQA532-SP-12"
+        ],
+        [
+          "箱号",
+          null,
+          "",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "订舱号",
+          null,
+          "",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "单证负责人",
+          null,
+          "",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "预计付款成本",
+          null,
+          "",
+          "number",
+          false,
+          "130.83"
+        ],
+        [
+          "出货备注",
+          null,
+          "",
+          "text",
+          false,
+          "UIQA532-SP-12 隔离模拟，无实际发运"
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "取 消",
+          false,
+          "button"
+        ],
+        [
+          "生成出货明细",
+          false,
+          "submit"
+        ]
+      ]
+    },
+    "note": [
+      "已生成出货明细 SP-R7P752"
+    ],
+    "after": {
+      "route": "/sales/shipments",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n出货明细\n42\n出货单\n12\n待审批\n0\n已审批\n0\n应收金额\nCNY 1,918.16\n预计利润\nCNY 768.18\n已生成出货明细 SP-R7P752\n出货计划列表\n出货搜索\n审批状态\n全部状态\n客户编号\n输入客户编号\n出口合同编号\n查询\n生成出货明细\n出货单号\t状态\t客户\t出货日期\t计划出运日\t应收\t入口\n\n出货单号\n\t\n状态\n\t\n客户\n\t\n出货日期\n\t\n计划出运日\n\t\n应收\n\t\n入口\n\nSP-2EFUKA\t草稿\tUIQA530 测试客户 03\t2026-12-18\t2026-12-18\tCNY 123.24\t\n查看详情\n\nSP-4UMZYZ\t草稿\tUIQA530 测试客户 08\t2026-12-18\t2026-12-18\tCNY 175.44\t\n查看详情\n\nSP-57E9J4\t草稿\tUIQA530 测试客户 02\t2026-12-18\t2026-12-18\tCNY 112.86\t\n查看详情\n\nSP-DVAZ2K\t草稿\tUIQA530 测试客户 07\t2026-12-18\t2026-12-18\tCNY 164.96\t\n查看详情\n\nSP-E3S5WZ\t草稿\tUIQA530 测试客户 01\t2026-12-18\t2026-12-18\tCNY 102.50\t\n查看详情\n\nSP-EC3HG7\t草稿\tUIQA530 测试客户 04\t2026-12-18\t2026-12-18\tCNY 133.64\t\n查看详情\n\nSP-G8P827\t草稿\tUIQA530 测试客户 10\t2026-12-18\t2026-12-18\tCNY 196.46\t\n查看详情\n\nSP-HMZF9H\t草稿\tUIQA530 测试客户 09\t2026-12-18\t2026-12-18\tCNY 185.94\t\n查看详情\n\nSP-MND8H3\t草稿\tUIQA530 测试客户 05\t2026-12-18\t2026-12-18\tCNY 144.06\t\n查看详情\n\nSP-R3NQK3\t草稿\tUIQA530 测试客户 11\t2026-12-18\t2026-12-18\tCNY 207.00\t\n查看详情\n\nSP-R7P752\t草稿\tUIQA530 测试客户 12\t2026-12-18\t2026-12-18\tCNY 217.56\t\n查看详情\n\nSP-ZHMZR9\t草稿\tUIQA530 测试客户 06\t2026-12-18\t2026-12-18\tCNY 154.50\t\n查看详情\n共 12 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "42",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "生成出货明细",
+          false
+        ],
+        [
+          "SP-2EFUKA",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-4UMZYZ",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-57E9J4",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-DVAZ2K",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-E3S5WZ",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-EC3HG7",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-G8P827",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-HMZF9H",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-MND8H3",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-R3NQK3",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-R7P752",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-ZHMZR9",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "出货单号",
+            "状态",
+            "客户",
+            "出货日期",
+            "计划出运日",
+            "应收",
+            "入口"
+          ],
+          "rows": [
+            "SP-2EFUKA 草稿 UIQA530 测试客户 03 2026-12-18 2026-12-18 CNY 123.24 查看详情",
+            "SP-4UMZYZ 草稿 UIQA530 测试客户 08 2026-12-18 2026-12-18 CNY 175.44 查看详情",
+            "SP-57E9J4 草稿 UIQA530 测试客户 02 2026-12-18 2026-12-18 CNY 112.86 查看详情",
+            "SP-DVAZ2K 草稿 UIQA530 测试客户 07 2026-12-18 2026-12-18 CNY 164.96 查看详情",
+            "SP-E3S5WZ 草稿 UIQA530 测试客户 01 2026-12-18 2026-12-18 CNY 102.50 查看详情",
+            "SP-EC3HG7 草稿 UIQA530 测试客户 04 2026-12-18 2026-12-18 CNY 133.64 查看详情",
+            "SP-G8P827 草稿 UIQA530 测试客户 10 2026-12-18 2026-12-18 CNY 196.46 查看详情",
+            "SP-HMZF9H 草稿 UIQA530 测试客户 09 2026-12-18 2026-12-18 CNY 185.94 查看详情",
+            "SP-MND8H3 草稿 UIQA530 测试客户 05 2026-12-18 2026-12-18 CNY 144.06 查看详情",
+            "SP-R3NQK3 草稿 UIQA530 测试客户 11 2026-12-18 2026-12-18 CNY 207.00 查看详情",
+            "SP-R7P752 草稿 UIQA530 测试客户 12 2026-12-18 2026-12-18 CNY 217.56 查看详情",
+            "SP-ZHMZR9 草稿 UIQA530 测试客户 06 2026-12-18 2026-12-18 CNY 154.50 查看详情"
+          ],
+          "pager": "共 12 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "shot": "screenshots/UIQA532-SP-12-1440.png",
+    "line": "SP-R7P752 草稿 UIQA530 测试客户 12 2026-12-18 2026-12-18 CNY 217.56 查看详情",
+    "sp": "SP-R7P752",
+    "done": true
+  },
+  {
+    "i": 12,
+    "code": "EC-UQDDDX",
+    "token": "UIQA530-EC-13",
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:02:05.585Z",
+    "view": [
+      1440,
+      900
+    ],
+    "route": "/sales/shipments",
+    "form": {
+      "text": "从出口合同生成出货明细\n出货单号\n出货日期\n计划出运日\n运输方式\n海运\n出口合同选择\n出口合同 A\nEC-UQDDDX / UIQA530 测试客户 13\n合同 A 出货数量\n出口合同 B（可选）\n需要合并出货时选择第二份合同\n合同 B 出货数量\n物流单证\n起运港\n目的港\n船名航次\n箱号\n订舱号\n单证负责人\n预计付款成本\n出货备注\n取 消\n生成出货明细",
+      "fields": [
+        [
+          "出货单号",
+          null,
+          "",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "出货日期",
+          null,
+          "",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "计划出运日",
+          null,
+          "",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "运输方式",
+          null,
+          "_r_4s_",
+          "search",
+          false,
+          "海运"
+        ],
+        [
+          "出口合同 A",
+          "出口合同 A",
+          "shipment-contract-a",
+          "search",
+          false,
+          "EC-UQDDDX / UIQA530 测试客户 13"
+        ],
+        [
+          "合同 A 出货数量",
+          null,
+          "_r_50_",
+          "number",
+          false,
+          "22"
+        ],
+        [
+          "出口合同 B（可选）",
+          "出口合同 B（可选）",
+          "shipment-contract-b",
+          "search",
+          false,
+          "需要合并出货时选择第二份合同"
+        ],
+        [
+          "合同 B 出货数量",
+          null,
+          "_r_53_",
+          "number",
+          false,
+          ""
+        ],
+        [
+          "起运港",
+          null,
+          "",
+          "text",
+          false,
+          "Ningbo"
+        ],
+        [
+          "目的港",
+          null,
+          "",
+          "text",
+          false,
+          "模拟测试港"
+        ],
+        [
+          "船名航次",
+          null,
+          "",
+          "text",
+          false,
+          "UIQA532-SP-13"
+        ],
+        [
+          "箱号",
+          null,
+          "",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "订舱号",
+          null,
+          "",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "单证负责人",
+          null,
+          "",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "预计付款成本",
+          null,
+          "",
+          "number",
+          false,
+          "137.28"
+        ],
+        [
+          "出货备注",
+          null,
+          "",
+          "text",
+          false,
+          "UIQA532-SP-13 隔离模拟，无实际发运"
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "取 消",
+          false,
+          "button"
+        ],
+        [
+          "生成出货明细",
+          false,
+          "submit"
+        ]
+      ]
+    },
+    "note": [
+      "已生成出货明细 SP-X6TTHZ"
+    ],
+    "after": {
+      "route": "/sales/shipments",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n出货明细\n42\n出货单\n13\n待审批\n0\n已审批\n0\n应收金额\nCNY 2,146.30\n预计利润\nCNY 859.04\n已生成出货明细 SP-X6TTHZ\n出货计划列表\n出货搜索\n审批状态\n全部状态\n客户编号\n输入客户编号\n出口合同编号\n查询\n生成出货明细\n出货单号\t状态\t客户\t出货日期\t计划出运日\t应收\t入口\n\n出货单号\n\t\n状态\n\t\n客户\n\t\n出货日期\n\t\n计划出运日\n\t\n应收\n\t\n入口\n\nSP-2EFUKA\t草稿\tUIQA530 测试客户 03\t2026-12-18\t2026-12-18\tCNY 123.24\t\n查看详情\n\nSP-4UMZYZ\t草稿\tUIQA530 测试客户 08\t2026-12-18\t2026-12-18\tCNY 175.44\t\n查看详情\n\nSP-57E9J4\t草稿\tUIQA530 测试客户 02\t2026-12-18\t2026-12-18\tCNY 112.86\t\n查看详情\n\nSP-DVAZ2K\t草稿\tUIQA530 测试客户 07\t2026-12-18\t2026-12-18\tCNY 164.96\t\n查看详情\n\nSP-E3S5WZ\t草稿\tUIQA530 测试客户 01\t2026-12-18\t2026-12-18\tCNY 102.50\t\n查看详情\n\nSP-EC3HG7\t草稿\tUIQA530 测试客户 04\t2026-12-18\t2026-12-18\tCNY 133.64\t\n查看详情\n\nSP-G8P827\t草稿\tUIQA530 测试客户 10\t2026-12-18\t2026-12-18\tCNY 196.46\t\n查看详情\n\nSP-HMZF9H\t草稿\tUIQA530 测试客户 09\t2026-12-18\t2026-12-18\tCNY 185.94\t\n查看详情\n\nSP-MND8H3\t草稿\tUIQA530 测试客户 05\t2026-12-18\t2026-12-18\tCNY 144.06\t\n查看详情\n\nSP-R3NQK3\t草稿\tUIQA530 测试客户 11\t2026-12-18\t2026-12-18\tCNY 207.00\t\n查看详情\n\nSP-R7P752\t草稿\tUIQA530 测试客户 12\t2026-12-18\t2026-12-18\tCNY 217.56\t\n查看详情\n\nSP-X6TTHZ\t草稿\tUIQA530 测试客户 13\t2026-12-18\t2026-12-18\tCNY 228.14\t\n查看详情\n\nSP-ZHMZR9\t草稿\tUIQA530 测试客户 06\t2026-12-18\t2026-12-18\tCNY 154.50\t\n查看详情\n共 13 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "42",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "生成出货明细",
+          false
+        ],
+        [
+          "SP-2EFUKA",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-4UMZYZ",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-57E9J4",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-DVAZ2K",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-E3S5WZ",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-EC3HG7",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-G8P827",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-HMZF9H",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-MND8H3",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-R3NQK3",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-R7P752",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-X6TTHZ",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-ZHMZR9",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "出货单号",
+            "状态",
+            "客户",
+            "出货日期",
+            "计划出运日",
+            "应收",
+            "入口"
+          ],
+          "rows": [
+            "SP-2EFUKA 草稿 UIQA530 测试客户 03 2026-12-18 2026-12-18 CNY 123.24 查看详情",
+            "SP-4UMZYZ 草稿 UIQA530 测试客户 08 2026-12-18 2026-12-18 CNY 175.44 查看详情",
+            "SP-57E9J4 草稿 UIQA530 测试客户 02 2026-12-18 2026-12-18 CNY 112.86 查看详情",
+            "SP-DVAZ2K 草稿 UIQA530 测试客户 07 2026-12-18 2026-12-18 CNY 164.96 查看详情",
+            "SP-E3S5WZ 草稿 UIQA530 测试客户 01 2026-12-18 2026-12-18 CNY 102.50 查看详情",
+            "SP-EC3HG7 草稿 UIQA530 测试客户 04 2026-12-18 2026-12-18 CNY 133.64 查看详情",
+            "SP-G8P827 草稿 UIQA530 测试客户 10 2026-12-18 2026-12-18 CNY 196.46 查看详情",
+            "SP-HMZF9H 草稿 UIQA530 测试客户 09 2026-12-18 2026-12-18 CNY 185.94 查看详情",
+            "SP-MND8H3 草稿 UIQA530 测试客户 05 2026-12-18 2026-12-18 CNY 144.06 查看详情",
+            "SP-R3NQK3 草稿 UIQA530 测试客户 11 2026-12-18 2026-12-18 CNY 207.00 查看详情",
+            "SP-R7P752 草稿 UIQA530 测试客户 12 2026-12-18 2026-12-18 CNY 217.56 查看详情",
+            "SP-X6TTHZ 草稿 UIQA530 测试客户 13 2026-12-18 2026-12-18 CNY 228.14 查看详情",
+            "SP-ZHMZR9 草稿 UIQA530 测试客户 06 2026-12-18 2026-12-18 CNY 154.50 查看详情"
+          ],
+          "pager": "共 13 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "shot": "screenshots/UIQA532-SP-13-1440.png",
+    "line": "SP-X6TTHZ 草稿 UIQA530 测试客户 13 2026-12-18 2026-12-18 CNY 228.14 查看详情",
+    "sp": "SP-X6TTHZ",
+    "done": true
+  },
+  {
+    "i": 13,
+    "code": "EC-QXFJQ8",
+    "token": "UIQA530-EC-14",
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:02:08.047Z",
+    "view": [
+      1440,
+      900
+    ],
+    "route": "/sales/shipments",
+    "form": {
+      "text": "从出口合同生成出货明细\n出货单号\n出货日期\n计划出运日\n运输方式\n海运\n出口合同选择\n出口合同 A\nEC-QXFJQ8 / UIQA530 测试客户 14\n合同 A 出货数量\n出口合同 B（可选）\n需要合并出货时选择第二份合同\n合同 B 出货数量\n物流单证\n起运港\n目的港\n船名航次\n箱号\n订舱号\n单证负责人\n预计付款成本\n出货备注\n取 消\n生成出货明细",
+      "fields": [
+        [
+          "出货单号",
+          null,
+          "",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "出货日期",
+          null,
+          "",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "计划出运日",
+          null,
+          "",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "运输方式",
+          null,
+          "_r_58_",
+          "search",
+          false,
+          "海运"
+        ],
+        [
+          "出口合同 A",
+          "出口合同 A",
+          "shipment-contract-a",
+          "search",
+          false,
+          "EC-QXFJQ8 / UIQA530 测试客户 14"
+        ],
+        [
+          "合同 A 出货数量",
+          null,
+          "_r_5c_",
+          "number",
+          false,
+          "23"
+        ],
+        [
+          "出口合同 B（可选）",
+          "出口合同 B（可选）",
+          "shipment-contract-b",
+          "search",
+          false,
+          "需要合并出货时选择第二份合同"
+        ],
+        [
+          "合同 B 出货数量",
+          null,
+          "_r_5f_",
+          "number",
+          false,
+          ""
+        ],
+        [
+          "起运港",
+          null,
+          "",
+          "text",
+          false,
+          "Ningbo"
+        ],
+        [
+          "目的港",
+          null,
+          "",
+          "text",
+          false,
+          "模拟测试港"
+        ],
+        [
+          "船名航次",
+          null,
+          "",
+          "text",
+          false,
+          "UIQA532-SP-14"
+        ],
+        [
+          "箱号",
+          null,
+          "",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "订舱号",
+          null,
+          "",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "单证负责人",
+          null,
+          "",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "预计付款成本",
+          null,
+          "",
+          "number",
+          false,
+          "143.75"
+        ],
+        [
+          "出货备注",
+          null,
+          "",
+          "text",
+          false,
+          "UIQA532-SP-14 隔离模拟，无实际发运"
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "取 消",
+          false,
+          "button"
+        ],
+        [
+          "生成出货明细",
+          false,
+          "submit"
+        ]
+      ]
+    },
+    "note": [
+      "已生成出货明细 SP-R37WVJ"
+    ],
+    "after": {
+      "route": "/sales/shipments",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n出货明细\n42\n出货单\n14\n待审批\n0\n已审批\n0\n应收金额\nCNY 2,385.04\n预计利润\nCNY 954.03\n已生成出货明细 SP-R37WVJ\n出货计划列表\n出货搜索\n审批状态\n全部状态\n客户编号\n输入客户编号\n出口合同编号\n查询\n生成出货明细\n出货单号\t状态\t客户\t出货日期\t计划出运日\t应收\t入口\n\n出货单号\n\t\n状态\n\t\n客户\n\t\n出货日期\n\t\n计划出运日\n\t\n应收\n\t\n入口\n\nSP-2EFUKA\t草稿\tUIQA530 测试客户 03\t2026-12-18\t2026-12-18\tCNY 123.24\t\n查看详情\n\nSP-4UMZYZ\t草稿\tUIQA530 测试客户 08\t2026-12-18\t2026-12-18\tCNY 175.44\t\n查看详情\n\nSP-57E9J4\t草稿\tUIQA530 测试客户 02\t2026-12-18\t2026-12-18\tCNY 112.86\t\n查看详情\n\nSP-DVAZ2K\t草稿\tUIQA530 测试客户 07\t2026-12-18\t2026-12-18\tCNY 164.96\t\n查看详情\n\nSP-E3S5WZ\t草稿\tUIQA530 测试客户 01\t2026-12-18\t2026-12-18\tCNY 102.50\t\n查看详情\n\nSP-EC3HG7\t草稿\tUIQA530 测试客户 04\t2026-12-18\t2026-12-18\tCNY 133.64\t\n查看详情\n\nSP-G8P827\t草稿\tUIQA530 测试客户 10\t2026-12-18\t2026-12-18\tCNY 196.46\t\n查看详情\n\nSP-HMZF9H\t草稿\tUIQA530 测试客户 09\t2026-12-18\t2026-12-18\tCNY 185.94\t\n查看详情\n\nSP-MND8H3\t草稿\tUIQA530 测试客户 05\t2026-12-18\t2026-12-18\tCNY 144.06\t\n查看详情\n\nSP-R37WVJ\t草稿\tUIQA530 测试客户 14\t2026-12-18\t2026-12-18\tCNY 238.74\t\n查看详情\n\nSP-R3NQK3\t草稿\tUIQA530 测试客户 11\t2026-12-18\t2026-12-18\tCNY 207.00\t\n查看详情\n\nSP-R7P752\t草稿\tUIQA530 测试客户 12\t2026-12-18\t2026-12-18\tCNY 217.56\t\n查看详情\n\nSP-X6TTHZ\t草稿\tUIQA530 测试客户 13\t2026-12-18\t2026-12-18\tCNY 228.14\t\n查看详情\n\nSP-ZHMZR9\t草稿\tUIQA530 测试客户 06\t2026-12-18\t2026-12-18\tCNY 154.50\t\n查看详情\n共 14 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "42",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "生成出货明细",
+          false
+        ],
+        [
+          "SP-2EFUKA",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-4UMZYZ",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-57E9J4",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-DVAZ2K",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-E3S5WZ",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-EC3HG7",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-G8P827",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-HMZF9H",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-MND8H3",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-R37WVJ",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-R3NQK3",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-R7P752",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-X6TTHZ",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-ZHMZR9",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "出货单号",
+            "状态",
+            "客户",
+            "出货日期",
+            "计划出运日",
+            "应收",
+            "入口"
+          ],
+          "rows": [
+            "SP-2EFUKA 草稿 UIQA530 测试客户 03 2026-12-18 2026-12-18 CNY 123.24 查看详情",
+            "SP-4UMZYZ 草稿 UIQA530 测试客户 08 2026-12-18 2026-12-18 CNY 175.44 查看详情",
+            "SP-57E9J4 草稿 UIQA530 测试客户 02 2026-12-18 2026-12-18 CNY 112.86 查看详情",
+            "SP-DVAZ2K 草稿 UIQA530 测试客户 07 2026-12-18 2026-12-18 CNY 164.96 查看详情",
+            "SP-E3S5WZ 草稿 UIQA530 测试客户 01 2026-12-18 2026-12-18 CNY 102.50 查看详情",
+            "SP-EC3HG7 草稿 UIQA530 测试客户 04 2026-12-18 2026-12-18 CNY 133.64 查看详情",
+            "SP-G8P827 草稿 UIQA530 测试客户 10 2026-12-18 2026-12-18 CNY 196.46 查看详情",
+            "SP-HMZF9H 草稿 UIQA530 测试客户 09 2026-12-18 2026-12-18 CNY 185.94 查看详情",
+            "SP-MND8H3 草稿 UIQA530 测试客户 05 2026-12-18 2026-12-18 CNY 144.06 查看详情",
+            "SP-R37WVJ 草稿 UIQA530 测试客户 14 2026-12-18 2026-12-18 CNY 238.74 查看详情",
+            "SP-R3NQK3 草稿 UIQA530 测试客户 11 2026-12-18 2026-12-18 CNY 207.00 查看详情",
+            "SP-R7P752 草稿 UIQA530 测试客户 12 2026-12-18 2026-12-18 CNY 217.56 查看详情",
+            "SP-X6TTHZ 草稿 UIQA530 测试客户 13 2026-12-18 2026-12-18 CNY 228.14 查看详情",
+            "SP-ZHMZR9 草稿 UIQA530 测试客户 06 2026-12-18 2026-12-18 CNY 154.50 查看详情"
+          ],
+          "pager": "共 14 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "shot": "screenshots/UIQA532-SP-14-1440.png",
+    "line": "SP-R37WVJ 草稿 UIQA530 测试客户 14 2026-12-18 2026-12-18 CNY 238.74 查看详情",
+    "sp": "SP-R37WVJ",
+    "done": true
+  },
+  {
+    "i": 14,
+    "code": "EC-858N8K",
+    "token": "UIQA530-EC-15",
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:02:10.669Z",
+    "view": [
+      1440,
+      900
+    ],
+    "route": "/sales/shipments",
+    "form": {
+      "text": "从出口合同生成出货明细\n出货单号\n出货日期\n计划出运日\n运输方式\n海运\n出口合同选择\n出口合同 A\nEC-858N8K / UIQA530 测试客户 15\n合同 A 出货数量\n出口合同 B（可选）\n需要合并出货时选择第二份合同\n合同 B 出货数量\n物流单证\n起运港\n目的港\n船名航次\n箱号\n订舱号\n单证负责人\n预计付款成本\n出货备注\n取 消\n生成出货明细",
+      "fields": [
+        [
+          "出货单号",
+          null,
+          "",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "出货日期",
+          null,
+          "",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "计划出运日",
+          null,
+          "",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "运输方式",
+          null,
+          "_r_5k_",
+          "search",
+          false,
+          "海运"
+        ],
+        [
+          "出口合同 A",
+          "出口合同 A",
+          "shipment-contract-a",
+          "search",
+          false,
+          "EC-858N8K / UIQA530 测试客户 15"
+        ],
+        [
+          "合同 A 出货数量",
+          null,
+          "_r_5o_",
+          "number",
+          false,
+          "24"
+        ],
+        [
+          "出口合同 B（可选）",
+          "出口合同 B（可选）",
+          "shipment-contract-b",
+          "search",
+          false,
+          "需要合并出货时选择第二份合同"
+        ],
+        [
+          "合同 B 出货数量",
+          null,
+          "_r_5r_",
+          "number",
+          false,
+          ""
+        ],
+        [
+          "起运港",
+          null,
+          "",
+          "text",
+          false,
+          "Ningbo"
+        ],
+        [
+          "目的港",
+          null,
+          "",
+          "text",
+          false,
+          "模拟测试港"
+        ],
+        [
+          "船名航次",
+          null,
+          "",
+          "text",
+          false,
+          "UIQA532-SP-15"
+        ],
+        [
+          "箱号",
+          null,
+          "",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "订舱号",
+          null,
+          "",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "单证负责人",
+          null,
+          "",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "预计付款成本",
+          null,
+          "",
+          "number",
+          false,
+          "150.24"
+        ],
+        [
+          "出货备注",
+          null,
+          "",
+          "text",
+          false,
+          "UIQA532-SP-15 隔离模拟，无实际发运"
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "取 消",
+          false,
+          "button"
+        ],
+        [
+          "生成出货明细",
+          false,
+          "submit"
+        ]
+      ]
+    },
+    "note": [
+      "已生成出货明细 SP-U4482H"
+    ],
+    "after": {
+      "route": "/sales/shipments",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n出货明细\n42\n出货单\n15\n待审批\n0\n已审批\n0\n应收金额\nCNY 2,634.40\n预计利润\nCNY 1,053.15\n已生成出货明细 SP-U4482H\n出货计划列表\n出货搜索\n审批状态\n全部状态\n客户编号\n输入客户编号\n出口合同编号\n查询\n生成出货明细\n出货单号\t状态\t客户\t出货日期\t计划出运日\t应收\t入口\n\n出货单号\n\t\n状态\n\t\n客户\n\t\n出货日期\n\t\n计划出运日\n\t\n应收\n\t\n入口\n\nSP-2EFUKA\t草稿\tUIQA530 测试客户 03\t2026-12-18\t2026-12-18\tCNY 123.24\t\n查看详情\n\nSP-4UMZYZ\t草稿\tUIQA530 测试客户 08\t2026-12-18\t2026-12-18\tCNY 175.44\t\n查看详情\n\nSP-57E9J4\t草稿\tUIQA530 测试客户 02\t2026-12-18\t2026-12-18\tCNY 112.86\t\n查看详情\n\nSP-DVAZ2K\t草稿\tUIQA530 测试客户 07\t2026-12-18\t2026-12-18\tCNY 164.96\t\n查看详情\n\nSP-E3S5WZ\t草稿\tUIQA530 测试客户 01\t2026-12-18\t2026-12-18\tCNY 102.50\t\n查看详情\n\nSP-EC3HG7\t草稿\tUIQA530 测试客户 04\t2026-12-18\t2026-12-18\tCNY 133.64\t\n查看详情\n\nSP-G8P827\t草稿\tUIQA530 测试客户 10\t2026-12-18\t2026-12-18\tCNY 196.46\t\n查看详情\n\nSP-HMZF9H\t草稿\tUIQA530 测试客户 09\t2026-12-18\t2026-12-18\tCNY 185.94\t\n查看详情\n\nSP-MND8H3\t草稿\tUIQA530 测试客户 05\t2026-12-18\t2026-12-18\tCNY 144.06\t\n查看详情\n\nSP-R37WVJ\t草稿\tUIQA530 测试客户 14\t2026-12-18\t2026-12-18\tCNY 238.74\t\n查看详情\n\nSP-R3NQK3\t草稿\tUIQA530 测试客户 11\t2026-12-18\t2026-12-18\tCNY 207.00\t\n查看详情\n\nSP-R7P752\t草稿\tUIQA530 测试客户 12\t2026-12-18\t2026-12-18\tCNY 217.56\t\n查看详情\n\nSP-U4482H\t草稿\tUIQA530 测试客户 15\t2026-12-18\t2026-12-18\tCNY 249.36\t\n查看详情\n\nSP-X6TTHZ\t草稿\tUIQA530 测试客户 13\t2026-12-18\t2026-12-18\tCNY 228.14\t\n查看详情\n\nSP-ZHMZR9\t草稿\tUIQA530 测试客户 06\t2026-12-18\t2026-12-18\tCNY 154.50\t\n查看详情\n共 15 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "42",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "生成出货明细",
+          false
+        ],
+        [
+          "SP-2EFUKA",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-4UMZYZ",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-57E9J4",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-DVAZ2K",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-E3S5WZ",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-EC3HG7",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-G8P827",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-HMZF9H",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-MND8H3",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-R37WVJ",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-R3NQK3",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-R7P752",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-U4482H",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-X6TTHZ",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-ZHMZR9",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "出货单号",
+            "状态",
+            "客户",
+            "出货日期",
+            "计划出运日",
+            "应收",
+            "入口"
+          ],
+          "rows": [
+            "SP-2EFUKA 草稿 UIQA530 测试客户 03 2026-12-18 2026-12-18 CNY 123.24 查看详情",
+            "SP-4UMZYZ 草稿 UIQA530 测试客户 08 2026-12-18 2026-12-18 CNY 175.44 查看详情",
+            "SP-57E9J4 草稿 UIQA530 测试客户 02 2026-12-18 2026-12-18 CNY 112.86 查看详情",
+            "SP-DVAZ2K 草稿 UIQA530 测试客户 07 2026-12-18 2026-12-18 CNY 164.96 查看详情",
+            "SP-E3S5WZ 草稿 UIQA530 测试客户 01 2026-12-18 2026-12-18 CNY 102.50 查看详情",
+            "SP-EC3HG7 草稿 UIQA530 测试客户 04 2026-12-18 2026-12-18 CNY 133.64 查看详情",
+            "SP-G8P827 草稿 UIQA530 测试客户 10 2026-12-18 2026-12-18 CNY 196.46 查看详情",
+            "SP-HMZF9H 草稿 UIQA530 测试客户 09 2026-12-18 2026-12-18 CNY 185.94 查看详情",
+            "SP-MND8H3 草稿 UIQA530 测试客户 05 2026-12-18 2026-12-18 CNY 144.06 查看详情",
+            "SP-R37WVJ 草稿 UIQA530 测试客户 14 2026-12-18 2026-12-18 CNY 238.74 查看详情",
+            "SP-R3NQK3 草稿 UIQA530 测试客户 11 2026-12-18 2026-12-18 CNY 207.00 查看详情",
+            "SP-R7P752 草稿 UIQA530 测试客户 12 2026-12-18 2026-12-18 CNY 217.56 查看详情",
+            "SP-U4482H 草稿 UIQA530 测试客户 15 2026-12-18 2026-12-18 CNY 249.36 查看详情",
+            "SP-X6TTHZ 草稿 UIQA530 测试客户 13 2026-12-18 2026-12-18 CNY 228.14 查看详情",
+            "SP-ZHMZR9 草稿 UIQA530 测试客户 06 2026-12-18 2026-12-18 CNY 154.50 查看详情"
+          ],
+          "pager": "共 15 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "shot": "screenshots/UIQA532-SP-15-1440.png",
+    "line": "SP-U4482H 草稿 UIQA530 测试客户 15 2026-12-18 2026-12-18 CNY 249.36 查看详情",
+    "sp": "SP-U4482H",
+    "done": true
+  },
+  {
+    "i": 15,
+    "code": "EC-VB2ZHU",
+    "token": "UIQA530-EC-16",
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:02:12.998Z",
+    "view": [
+      1440,
+      900
+    ],
+    "route": "/sales/shipments",
+    "form": {
+      "text": "从出口合同生成出货明细\n出货单号\n出货日期\n计划出运日\n运输方式\n海运\n出口合同选择\n出口合同 A\nEC-VB2ZHU / UIQA530 测试客户 16\n合同 A 出货数量\n出口合同 B（可选）\n需要合并出货时选择第二份合同\n合同 B 出货数量\n物流单证\n起运港\n目的港\n船名航次\n箱号\n订舱号\n单证负责人\n预计付款成本\n出货备注\n取 消\n生成出货明细",
+      "fields": [
+        [
+          "出货单号",
+          null,
+          "",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "出货日期",
+          null,
+          "",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "计划出运日",
+          null,
+          "",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "运输方式",
+          null,
+          "_r_60_",
+          "search",
+          false,
+          "海运"
+        ],
+        [
+          "出口合同 A",
+          "出口合同 A",
+          "shipment-contract-a",
+          "search",
+          false,
+          "EC-VB2ZHU / UIQA530 测试客户 16"
+        ],
+        [
+          "合同 A 出货数量",
+          null,
+          "_r_64_",
+          "number",
+          false,
+          "25"
+        ],
+        [
+          "出口合同 B（可选）",
+          "出口合同 B（可选）",
+          "shipment-contract-b",
+          "search",
+          false,
+          "需要合并出货时选择第二份合同"
+        ],
+        [
+          "合同 B 出货数量",
+          null,
+          "_r_67_",
+          "number",
+          false,
+          ""
+        ],
+        [
+          "起运港",
+          null,
+          "",
+          "text",
+          false,
+          "Ningbo"
+        ],
+        [
+          "目的港",
+          null,
+          "",
+          "text",
+          false,
+          "模拟测试港"
+        ],
+        [
+          "船名航次",
+          null,
+          "",
+          "text",
+          false,
+          "UIQA532-SP-16"
+        ],
+        [
+          "箱号",
+          null,
+          "",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "订舱号",
+          null,
+          "",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "单证负责人",
+          null,
+          "",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "预计付款成本",
+          null,
+          "",
+          "number",
+          false,
+          "156.75"
+        ],
+        [
+          "出货备注",
+          null,
+          "",
+          "text",
+          false,
+          "UIQA532-SP-16 隔离模拟，无实际发运"
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "取 消",
+          false,
+          "button"
+        ],
+        [
+          "生成出货明细",
+          false,
+          "submit"
+        ]
+      ]
+    },
+    "note": [
+      "已生成出货明细 SP-A75N36"
+    ],
+    "after": {
+      "route": "/sales/shipments",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n出货明细\n42\n出货单\n16\n待审批\n0\n已审批\n0\n应收金额\nCNY 2,894.40\n预计利润\nCNY 1,156.40\n已生成出货明细 SP-A75N36\n出货计划列表\n出货搜索\n审批状态\n全部状态\n客户编号\n输入客户编号\n出口合同编号\n查询\n生成出货明细\n出货单号\t状态\t客户\t出货日期\t计划出运日\t应收\t入口\n\n出货单号\n\t\n状态\n\t\n客户\n\t\n出货日期\n\t\n计划出运日\n\t\n应收\n\t\n入口\n\nSP-2EFUKA\t草稿\tUIQA530 测试客户 03\t2026-12-18\t2026-12-18\tCNY 123.24\t\n查看详情\n\nSP-4UMZYZ\t草稿\tUIQA530 测试客户 08\t2026-12-18\t2026-12-18\tCNY 175.44\t\n查看详情\n\nSP-57E9J4\t草稿\tUIQA530 测试客户 02\t2026-12-18\t2026-12-18\tCNY 112.86\t\n查看详情\n\nSP-A75N36\t草稿\tUIQA530 测试客户 16\t2026-12-18\t2026-12-18\tCNY 260.00\t\n查看详情\n\nSP-DVAZ2K\t草稿\tUIQA530 测试客户 07\t2026-12-18\t2026-12-18\tCNY 164.96\t\n查看详情\n\nSP-E3S5WZ\t草稿\tUIQA530 测试客户 01\t2026-12-18\t2026-12-18\tCNY 102.50\t\n查看详情\n\nSP-EC3HG7\t草稿\tUIQA530 测试客户 04\t2026-12-18\t2026-12-18\tCNY 133.64\t\n查看详情\n\nSP-G8P827\t草稿\tUIQA530 测试客户 10\t2026-12-18\t2026-12-18\tCNY 196.46\t\n查看详情\n\nSP-HMZF9H\t草稿\tUIQA530 测试客户 09\t2026-12-18\t2026-12-18\tCNY 185.94\t\n查看详情\n\nSP-MND8H3\t草稿\tUIQA530 测试客户 05\t2026-12-18\t2026-12-18\tCNY 144.06\t\n查看详情\n\nSP-R37WVJ\t草稿\tUIQA530 测试客户 14\t2026-12-18\t2026-12-18\tCNY 238.74\t\n查看详情\n\nSP-R3NQK3\t草稿\tUIQA530 测试客户 11\t2026-12-18\t2026-12-18\tCNY 207.00\t\n查看详情\n\nSP-R7P752\t草稿\tUIQA530 测试客户 12\t2026-12-18\t2026-12-18\tCNY 217.56\t\n查看详情\n\nSP-U4482H\t草稿\tUIQA530 测试客户 15\t2026-12-18\t2026-12-18\tCNY 249.36\t\n查看详情\n\nSP-X6TTHZ\t草稿\tUIQA530 测试客户 13\t2026-12-18\t2026-12-18\tCNY 228.14\t\n查看详情\n\nSP-ZHMZR9\t草稿\tUIQA530 测试客户 06\t2026-12-18\t2026-12-18\tCNY 154.50\t\n查看详情\n共 16 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "42",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "生成出货明细",
+          false
+        ],
+        [
+          "SP-2EFUKA",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-4UMZYZ",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-57E9J4",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-A75N36",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-DVAZ2K",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-E3S5WZ",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-EC3HG7",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-G8P827",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-HMZF9H",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-MND8H3",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-R37WVJ",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-R3NQK3",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-R7P752",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-U4482H",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-X6TTHZ",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-ZHMZR9",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "出货单号",
+            "状态",
+            "客户",
+            "出货日期",
+            "计划出运日",
+            "应收",
+            "入口"
+          ],
+          "rows": [
+            "SP-2EFUKA 草稿 UIQA530 测试客户 03 2026-12-18 2026-12-18 CNY 123.24 查看详情",
+            "SP-4UMZYZ 草稿 UIQA530 测试客户 08 2026-12-18 2026-12-18 CNY 175.44 查看详情",
+            "SP-57E9J4 草稿 UIQA530 测试客户 02 2026-12-18 2026-12-18 CNY 112.86 查看详情",
+            "SP-A75N36 草稿 UIQA530 测试客户 16 2026-12-18 2026-12-18 CNY 260.00 查看详情",
+            "SP-DVAZ2K 草稿 UIQA530 测试客户 07 2026-12-18 2026-12-18 CNY 164.96 查看详情",
+            "SP-E3S5WZ 草稿 UIQA530 测试客户 01 2026-12-18 2026-12-18 CNY 102.50 查看详情",
+            "SP-EC3HG7 草稿 UIQA530 测试客户 04 2026-12-18 2026-12-18 CNY 133.64 查看详情",
+            "SP-G8P827 草稿 UIQA530 测试客户 10 2026-12-18 2026-12-18 CNY 196.46 查看详情",
+            "SP-HMZF9H 草稿 UIQA530 测试客户 09 2026-12-18 2026-12-18 CNY 185.94 查看详情",
+            "SP-MND8H3 草稿 UIQA530 测试客户 05 2026-12-18 2026-12-18 CNY 144.06 查看详情",
+            "SP-R37WVJ 草稿 UIQA530 测试客户 14 2026-12-18 2026-12-18 CNY 238.74 查看详情",
+            "SP-R3NQK3 草稿 UIQA530 测试客户 11 2026-12-18 2026-12-18 CNY 207.00 查看详情",
+            "SP-R7P752 草稿 UIQA530 测试客户 12 2026-12-18 2026-12-18 CNY 217.56 查看详情",
+            "SP-U4482H 草稿 UIQA530 测试客户 15 2026-12-18 2026-12-18 CNY 249.36 查看详情",
+            "SP-X6TTHZ 草稿 UIQA530 测试客户 13 2026-12-18 2026-12-18 CNY 228.14 查看详情",
+            "SP-ZHMZR9 草稿 UIQA530 测试客户 06 2026-12-18 2026-12-18 CNY 154.50 查看详情"
+          ],
+          "pager": "共 16 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "shot": "screenshots/UIQA532-SP-16-1440.png",
+    "line": "SP-A75N36 草稿 UIQA530 测试客户 16 2026-12-18 2026-12-18 CNY 260.00 查看详情",
+    "sp": "SP-A75N36",
+    "done": true
+  },
+  {
+    "i": 16,
+    "code": "EC-2FPFG8",
+    "token": "UIQA530-EC-17",
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:02:15.363Z",
+    "view": [
+      1440,
+      900
+    ],
+    "route": "/sales/shipments",
+    "form": {
+      "text": "从出口合同生成出货明细\n出货单号\n出货日期\n计划出运日\n运输方式\n海运\n出口合同选择\n出口合同 A\nEC-2FPFG8 / UIQA530 测试客户 17\n合同 A 出货数量\n出口合同 B（可选）\n需要合并出货时选择第二份合同\n合同 B 出货数量\n物流单证\n起运港\n目的港\n船名航次\n箱号\n订舱号\n单证负责人\n预计付款成本\n出货备注\n取 消\n生成出货明细",
+      "fields": [
+        [
+          "出货单号",
+          null,
+          "",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "出货日期",
+          null,
+          "",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "计划出运日",
+          null,
+          "",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "运输方式",
+          null,
+          "_r_6c_",
+          "search",
+          false,
+          "海运"
+        ],
+        [
+          "出口合同 A",
+          "出口合同 A",
+          "shipment-contract-a",
+          "search",
+          false,
+          "EC-2FPFG8 / UIQA530 测试客户 17"
+        ],
+        [
+          "合同 A 出货数量",
+          null,
+          "_r_6g_",
+          "number",
+          false,
+          "26"
+        ],
+        [
+          "出口合同 B（可选）",
+          "出口合同 B（可选）",
+          "shipment-contract-b",
+          "search",
+          false,
+          "需要合并出货时选择第二份合同"
+        ],
+        [
+          "合同 B 出货数量",
+          null,
+          "_r_6j_",
+          "number",
+          false,
+          ""
+        ],
+        [
+          "起运港",
+          null,
+          "",
+          "text",
+          false,
+          "Ningbo"
+        ],
+        [
+          "目的港",
+          null,
+          "",
+          "text",
+          false,
+          "模拟测试港"
+        ],
+        [
+          "船名航次",
+          null,
+          "",
+          "text",
+          false,
+          "UIQA532-SP-17"
+        ],
+        [
+          "箱号",
+          null,
+          "",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "订舱号",
+          null,
+          "",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "单证负责人",
+          null,
+          "",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "预计付款成本",
+          null,
+          "",
+          "number",
+          false,
+          "163.28"
+        ],
+        [
+          "出货备注",
+          null,
+          "",
+          "text",
+          false,
+          "UIQA532-SP-17 隔离模拟，无实际发运"
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "取 消",
+          false,
+          "button"
+        ],
+        [
+          "生成出货明细",
+          false,
+          "submit"
+        ]
+      ]
+    },
+    "note": [
+      "已生成出货明细 SP-JA8WMC"
+    ],
+    "after": {
+      "route": "/sales/shipments",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n出货明细\n42\n出货单\n17\n待审批\n0\n已审批\n0\n应收金额\nCNY 3,165.06\n预计利润\nCNY 1,263.78\n已生成出货明细 SP-JA8WMC\n出货计划列表\n出货搜索\n审批状态\n全部状态\n客户编号\n输入客户编号\n出口合同编号\n查询\n生成出货明细\n出货单号\t状态\t客户\t出货日期\t计划出运日\t应收\t入口\n\n出货单号\n\t\n状态\n\t\n客户\n\t\n出货日期\n\t\n计划出运日\n\t\n应收\n\t\n入口\n\nSP-2EFUKA\t草稿\tUIQA530 测试客户 03\t2026-12-18\t2026-12-18\tCNY 123.24\t\n查看详情\n\nSP-4UMZYZ\t草稿\tUIQA530 测试客户 08\t2026-12-18\t2026-12-18\tCNY 175.44\t\n查看详情\n\nSP-57E9J4\t草稿\tUIQA530 测试客户 02\t2026-12-18\t2026-12-18\tCNY 112.86\t\n查看详情\n\nSP-A75N36\t草稿\tUIQA530 测试客户 16\t2026-12-18\t2026-12-18\tCNY 260.00\t\n查看详情\n\nSP-DVAZ2K\t草稿\tUIQA530 测试客户 07\t2026-12-18\t2026-12-18\tCNY 164.96\t\n查看详情\n\nSP-E3S5WZ\t草稿\tUIQA530 测试客户 01\t2026-12-18\t2026-12-18\tCNY 102.50\t\n查看详情\n\nSP-EC3HG7\t草稿\tUIQA530 测试客户 04\t2026-12-18\t2026-12-18\tCNY 133.64\t\n查看详情\n\nSP-G8P827\t草稿\tUIQA530 测试客户 10\t2026-12-18\t2026-12-18\tCNY 196.46\t\n查看详情\n\nSP-HMZF9H\t草稿\tUIQA530 测试客户 09\t2026-12-18\t2026-12-18\tCNY 185.94\t\n查看详情\n\nSP-JA8WMC\t草稿\tUIQA530 测试客户 17\t2026-12-18\t2026-12-18\tCNY 270.66\t\n查看详情\n\nSP-MND8H3\t草稿\tUIQA530 测试客户 05\t2026-12-18\t2026-12-18\tCNY 144.06\t\n查看详情\n\nSP-R37WVJ\t草稿\tUIQA530 测试客户 14\t2026-12-18\t2026-12-18\tCNY 238.74\t\n查看详情\n\nSP-R3NQK3\t草稿\tUIQA530 测试客户 11\t2026-12-18\t2026-12-18\tCNY 207.00\t\n查看详情\n\nSP-R7P752\t草稿\tUIQA530 测试客户 12\t2026-12-18\t2026-12-18\tCNY 217.56\t\n查看详情\n\nSP-U4482H\t草稿\tUIQA530 测试客户 15\t2026-12-18\t2026-12-18\tCNY 249.36\t\n查看详情\n\nSP-X6TTHZ\t草稿\tUIQA530 测试客户 13\t2026-12-18\t2026-12-18\tCNY 228.14\t\n查看详情\n\nSP-ZHMZR9\t草稿\tUIQA530 测试客户 06\t2026-12-18\t2026-12-18\tCNY 154.50\t\n查看详情\n共 17 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "42",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "生成出货明细",
+          false
+        ],
+        [
+          "SP-2EFUKA",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-4UMZYZ",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-57E9J4",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-A75N36",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-DVAZ2K",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-E3S5WZ",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-EC3HG7",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-G8P827",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-HMZF9H",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-JA8WMC",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-MND8H3",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-R37WVJ",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-R3NQK3",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-R7P752",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-U4482H",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-X6TTHZ",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-ZHMZR9",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "出货单号",
+            "状态",
+            "客户",
+            "出货日期",
+            "计划出运日",
+            "应收",
+            "入口"
+          ],
+          "rows": [
+            "SP-2EFUKA 草稿 UIQA530 测试客户 03 2026-12-18 2026-12-18 CNY 123.24 查看详情",
+            "SP-4UMZYZ 草稿 UIQA530 测试客户 08 2026-12-18 2026-12-18 CNY 175.44 查看详情",
+            "SP-57E9J4 草稿 UIQA530 测试客户 02 2026-12-18 2026-12-18 CNY 112.86 查看详情",
+            "SP-A75N36 草稿 UIQA530 测试客户 16 2026-12-18 2026-12-18 CNY 260.00 查看详情",
+            "SP-DVAZ2K 草稿 UIQA530 测试客户 07 2026-12-18 2026-12-18 CNY 164.96 查看详情",
+            "SP-E3S5WZ 草稿 UIQA530 测试客户 01 2026-12-18 2026-12-18 CNY 102.50 查看详情",
+            "SP-EC3HG7 草稿 UIQA530 测试客户 04 2026-12-18 2026-12-18 CNY 133.64 查看详情",
+            "SP-G8P827 草稿 UIQA530 测试客户 10 2026-12-18 2026-12-18 CNY 196.46 查看详情",
+            "SP-HMZF9H 草稿 UIQA530 测试客户 09 2026-12-18 2026-12-18 CNY 185.94 查看详情",
+            "SP-JA8WMC 草稿 UIQA530 测试客户 17 2026-12-18 2026-12-18 CNY 270.66 查看详情",
+            "SP-MND8H3 草稿 UIQA530 测试客户 05 2026-12-18 2026-12-18 CNY 144.06 查看详情",
+            "SP-R37WVJ 草稿 UIQA530 测试客户 14 2026-12-18 2026-12-18 CNY 238.74 查看详情",
+            "SP-R3NQK3 草稿 UIQA530 测试客户 11 2026-12-18 2026-12-18 CNY 207.00 查看详情",
+            "SP-R7P752 草稿 UIQA530 测试客户 12 2026-12-18 2026-12-18 CNY 217.56 查看详情",
+            "SP-U4482H 草稿 UIQA530 测试客户 15 2026-12-18 2026-12-18 CNY 249.36 查看详情",
+            "SP-X6TTHZ 草稿 UIQA530 测试客户 13 2026-12-18 2026-12-18 CNY 228.14 查看详情",
+            "SP-ZHMZR9 草稿 UIQA530 测试客户 06 2026-12-18 2026-12-18 CNY 154.50 查看详情"
+          ],
+          "pager": "共 17 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "shot": "screenshots/UIQA532-SP-17-1440.png",
+    "line": "SP-JA8WMC 草稿 UIQA530 测试客户 17 2026-12-18 2026-12-18 CNY 270.66 查看详情",
+    "sp": "SP-JA8WMC",
+    "done": true
+  },
+  {
+    "i": 17,
+    "code": "EC-FYT9VS",
+    "token": "UIQA530-EC-18",
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:02:17.806Z",
+    "view": [
+      1440,
+      900
+    ],
+    "route": "/sales/shipments",
+    "form": {
+      "text": "从出口合同生成出货明细\n出货单号\n出货日期\n计划出运日\n运输方式\n海运\n出口合同选择\n出口合同 A\nEC-FYT9VS / UIQA530 测试客户 18\n合同 A 出货数量\n出口合同 B（可选）\n需要合并出货时选择第二份合同\n合同 B 出货数量\n物流单证\n起运港\n目的港\n船名航次\n箱号\n订舱号\n单证负责人\n预计付款成本\n出货备注\n取 消\n生成出货明细",
+      "fields": [
+        [
+          "出货单号",
+          null,
+          "",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "出货日期",
+          null,
+          "",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "计划出运日",
+          null,
+          "",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "运输方式",
+          null,
+          "_r_6o_",
+          "search",
+          false,
+          "海运"
+        ],
+        [
+          "出口合同 A",
+          "出口合同 A",
+          "shipment-contract-a",
+          "search",
+          false,
+          "EC-FYT9VS / UIQA530 测试客户 18"
+        ],
+        [
+          "合同 A 出货数量",
+          null,
+          "_r_6s_",
+          "number",
+          false,
+          "27"
+        ],
+        [
+          "出口合同 B（可选）",
+          "出口合同 B（可选）",
+          "shipment-contract-b",
+          "search",
+          false,
+          "需要合并出货时选择第二份合同"
+        ],
+        [
+          "合同 B 出货数量",
+          null,
+          "_r_6v_",
+          "number",
+          false,
+          ""
+        ],
+        [
+          "起运港",
+          null,
+          "",
+          "text",
+          false,
+          "Ningbo"
+        ],
+        [
+          "目的港",
+          null,
+          "",
+          "text",
+          false,
+          "模拟测试港"
+        ],
+        [
+          "船名航次",
+          null,
+          "",
+          "text",
+          false,
+          "UIQA532-SP-18"
+        ],
+        [
+          "箱号",
+          null,
+          "",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "订舱号",
+          null,
+          "",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "单证负责人",
+          null,
+          "",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "预计付款成本",
+          null,
+          "",
+          "number",
+          false,
+          "169.83"
+        ],
+        [
+          "出货备注",
+          null,
+          "",
+          "text",
+          false,
+          "UIQA532-SP-18 隔离模拟，无实际发运"
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "取 消",
+          false,
+          "button"
+        ],
+        [
+          "生成出货明细",
+          false,
+          "submit"
+        ]
+      ]
+    },
+    "note": [
+      "已生成出货明细 SP-YWMCP6"
+    ],
+    "after": {
+      "route": "/sales/shipments",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n出货明细\n42\n出货单\n18\n待审批\n0\n已审批\n0\n应收金额\nCNY 3,446.40\n预计利润\nCNY 1,375.29\n已生成出货明细 SP-YWMCP6\n出货计划列表\n出货搜索\n审批状态\n全部状态\n客户编号\n输入客户编号\n出口合同编号\n查询\n生成出货明细\n出货单号\t状态\t客户\t出货日期\t计划出运日\t应收\t入口\n\n出货单号\n\t\n状态\n\t\n客户\n\t\n出货日期\n\t\n计划出运日\n\t\n应收\n\t\n入口\n\nSP-2EFUKA\t草稿\tUIQA530 测试客户 03\t2026-12-18\t2026-12-18\tCNY 123.24\t\n查看详情\n\nSP-4UMZYZ\t草稿\tUIQA530 测试客户 08\t2026-12-18\t2026-12-18\tCNY 175.44\t\n查看详情\n\nSP-57E9J4\t草稿\tUIQA530 测试客户 02\t2026-12-18\t2026-12-18\tCNY 112.86\t\n查看详情\n\nSP-A75N36\t草稿\tUIQA530 测试客户 16\t2026-12-18\t2026-12-18\tCNY 260.00\t\n查看详情\n\nSP-DVAZ2K\t草稿\tUIQA530 测试客户 07\t2026-12-18\t2026-12-18\tCNY 164.96\t\n查看详情\n\nSP-E3S5WZ\t草稿\tUIQA530 测试客户 01\t2026-12-18\t2026-12-18\tCNY 102.50\t\n查看详情\n\nSP-EC3HG7\t草稿\tUIQA530 测试客户 04\t2026-12-18\t2026-12-18\tCNY 133.64\t\n查看详情\n\nSP-G8P827\t草稿\tUIQA530 测试客户 10\t2026-12-18\t2026-12-18\tCNY 196.46\t\n查看详情\n\nSP-HMZF9H\t草稿\tUIQA530 测试客户 09\t2026-12-18\t2026-12-18\tCNY 185.94\t\n查看详情\n\nSP-JA8WMC\t草稿\tUIQA530 测试客户 17\t2026-12-18\t2026-12-18\tCNY 270.66\t\n查看详情\n\nSP-MND8H3\t草稿\tUIQA530 测试客户 05\t2026-12-18\t2026-12-18\tCNY 144.06\t\n查看详情\n\nSP-R37WVJ\t草稿\tUIQA530 测试客户 14\t2026-12-18\t2026-12-18\tCNY 238.74\t\n查看详情\n\nSP-R3NQK3\t草稿\tUIQA530 测试客户 11\t2026-12-18\t2026-12-18\tCNY 207.00\t\n查看详情\n\nSP-R7P752\t草稿\tUIQA530 测试客户 12\t2026-12-18\t2026-12-18\tCNY 217.56\t\n查看详情\n\nSP-U4482H\t草稿\tUIQA530 测试客户 15\t2026-12-18\t2026-12-18\tCNY 249.36\t\n查看详情\n\nSP-X6TTHZ\t草稿\tUIQA530 测试客户 13\t2026-12-18\t2026-12-18\tCNY 228.14\t\n查看详情\n\nSP-YWMCP6\t草稿\tUIQA530 测试客户 18\t2026-12-18\t2026-12-18\tCNY 281.34\t\n查看详情\n\nSP-ZHMZR9\t草稿\tUIQA530 测试客户 06\t2026-12-18\t2026-12-18\tCNY 154.50\t\n查看详情\n共 18 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "42",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "生成出货明细",
+          false
+        ],
+        [
+          "SP-2EFUKA",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-4UMZYZ",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-57E9J4",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-A75N36",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-DVAZ2K",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-E3S5WZ",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-EC3HG7",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-G8P827",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-HMZF9H",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-JA8WMC",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-MND8H3",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-R37WVJ",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-R3NQK3",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-R7P752",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-U4482H",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-X6TTHZ",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-YWMCP6",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-ZHMZR9",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "出货单号",
+            "状态",
+            "客户",
+            "出货日期",
+            "计划出运日",
+            "应收",
+            "入口"
+          ],
+          "rows": [
+            "SP-2EFUKA 草稿 UIQA530 测试客户 03 2026-12-18 2026-12-18 CNY 123.24 查看详情",
+            "SP-4UMZYZ 草稿 UIQA530 测试客户 08 2026-12-18 2026-12-18 CNY 175.44 查看详情",
+            "SP-57E9J4 草稿 UIQA530 测试客户 02 2026-12-18 2026-12-18 CNY 112.86 查看详情",
+            "SP-A75N36 草稿 UIQA530 测试客户 16 2026-12-18 2026-12-18 CNY 260.00 查看详情",
+            "SP-DVAZ2K 草稿 UIQA530 测试客户 07 2026-12-18 2026-12-18 CNY 164.96 查看详情",
+            "SP-E3S5WZ 草稿 UIQA530 测试客户 01 2026-12-18 2026-12-18 CNY 102.50 查看详情",
+            "SP-EC3HG7 草稿 UIQA530 测试客户 04 2026-12-18 2026-12-18 CNY 133.64 查看详情",
+            "SP-G8P827 草稿 UIQA530 测试客户 10 2026-12-18 2026-12-18 CNY 196.46 查看详情",
+            "SP-HMZF9H 草稿 UIQA530 测试客户 09 2026-12-18 2026-12-18 CNY 185.94 查看详情",
+            "SP-JA8WMC 草稿 UIQA530 测试客户 17 2026-12-18 2026-12-18 CNY 270.66 查看详情",
+            "SP-MND8H3 草稿 UIQA530 测试客户 05 2026-12-18 2026-12-18 CNY 144.06 查看详情",
+            "SP-R37WVJ 草稿 UIQA530 测试客户 14 2026-12-18 2026-12-18 CNY 238.74 查看详情",
+            "SP-R3NQK3 草稿 UIQA530 测试客户 11 2026-12-18 2026-12-18 CNY 207.00 查看详情",
+            "SP-R7P752 草稿 UIQA530 测试客户 12 2026-12-18 2026-12-18 CNY 217.56 查看详情",
+            "SP-U4482H 草稿 UIQA530 测试客户 15 2026-12-18 2026-12-18 CNY 249.36 查看详情",
+            "SP-X6TTHZ 草稿 UIQA530 测试客户 13 2026-12-18 2026-12-18 CNY 228.14 查看详情",
+            "SP-YWMCP6 草稿 UIQA530 测试客户 18 2026-12-18 2026-12-18 CNY 281.34 查看详情",
+            "SP-ZHMZR9 草稿 UIQA530 测试客户 06 2026-12-18 2026-12-18 CNY 154.50 查看详情"
+          ],
+          "pager": "共 18 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "shot": "screenshots/UIQA532-SP-18-1440.png",
+    "line": "SP-YWMCP6 草稿 UIQA530 测试客户 18 2026-12-18 2026-12-18 CNY 281.34 查看详情",
+    "sp": "SP-YWMCP6",
+    "done": true
+  },
+  {
+    "i": 18,
+    "code": "EC-M4MYMG",
+    "token": "UIQA530-EC-19",
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:02:20.216Z",
+    "view": [
+      1440,
+      900
+    ],
+    "route": "/sales/shipments",
+    "form": {
+      "text": "从出口合同生成出货明细\n出货单号\n出货日期\n计划出运日\n运输方式\n海运\n出口合同选择\n出口合同 A\nEC-M4MYMG / UIQA530 测试客户 19\n合同 A 出货数量\n出口合同 B（可选）\n需要合并出货时选择第二份合同\n合同 B 出货数量\n物流单证\n起运港\n目的港\n船名航次\n箱号\n订舱号\n单证负责人\n预计付款成本\n出货备注\n取 消\n生成出货明细",
+      "fields": [
+        [
+          "出货单号",
+          null,
+          "",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "出货日期",
+          null,
+          "",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "计划出运日",
+          null,
+          "",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "运输方式",
+          null,
+          "_r_74_",
+          "search",
+          false,
+          "海运"
+        ],
+        [
+          "出口合同 A",
+          "出口合同 A",
+          "shipment-contract-a",
+          "search",
+          false,
+          "EC-M4MYMG / UIQA530 测试客户 19"
+        ],
+        [
+          "合同 A 出货数量",
+          null,
+          "_r_78_",
+          "number",
+          false,
+          "28"
+        ],
+        [
+          "出口合同 B（可选）",
+          "出口合同 B（可选）",
+          "shipment-contract-b",
+          "search",
+          false,
+          "需要合并出货时选择第二份合同"
+        ],
+        [
+          "合同 B 出货数量",
+          null,
+          "_r_7b_",
+          "number",
+          false,
+          ""
+        ],
+        [
+          "起运港",
+          null,
+          "",
+          "text",
+          false,
+          "Ningbo"
+        ],
+        [
+          "目的港",
+          null,
+          "",
+          "text",
+          false,
+          "模拟测试港"
+        ],
+        [
+          "船名航次",
+          null,
+          "",
+          "text",
+          false,
+          "UIQA532-SP-19"
+        ],
+        [
+          "箱号",
+          null,
+          "",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "订舱号",
+          null,
+          "",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "单证负责人",
+          null,
+          "",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "预计付款成本",
+          null,
+          "",
+          "number",
+          false,
+          "176.40"
+        ],
+        [
+          "出货备注",
+          null,
+          "",
+          "text",
+          false,
+          "UIQA532-SP-19 隔离模拟，无实际发运"
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "取 消",
+          false,
+          "button"
+        ],
+        [
+          "生成出货明细",
+          false,
+          "submit"
+        ]
+      ]
+    },
+    "note": [
+      "已生成出货明细 SP-RWN87H"
+    ],
+    "after": {
+      "route": "/sales/shipments",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n出货明细\n42\n出货单\n19\n待审批\n0\n已审批\n0\n应收金额\nCNY 3,738.44\n预计利润\nCNY 1,490.93\n已生成出货明细 SP-RWN87H\n出货计划列表\n出货搜索\n审批状态\n全部状态\n客户编号\n输入客户编号\n出口合同编号\n查询\n生成出货明细\n出货单号\t状态\t客户\t出货日期\t计划出运日\t应收\t入口\n\n出货单号\n\t\n状态\n\t\n客户\n\t\n出货日期\n\t\n计划出运日\n\t\n应收\n\t\n入口\n\nSP-2EFUKA\t草稿\tUIQA530 测试客户 03\t2026-12-18\t2026-12-18\tCNY 123.24\t\n查看详情\n\nSP-4UMZYZ\t草稿\tUIQA530 测试客户 08\t2026-12-18\t2026-12-18\tCNY 175.44\t\n查看详情\n\nSP-57E9J4\t草稿\tUIQA530 测试客户 02\t2026-12-18\t2026-12-18\tCNY 112.86\t\n查看详情\n\nSP-A75N36\t草稿\tUIQA530 测试客户 16\t2026-12-18\t2026-12-18\tCNY 260.00\t\n查看详情\n\nSP-DVAZ2K\t草稿\tUIQA530 测试客户 07\t2026-12-18\t2026-12-18\tCNY 164.96\t\n查看详情\n\nSP-E3S5WZ\t草稿\tUIQA530 测试客户 01\t2026-12-18\t2026-12-18\tCNY 102.50\t\n查看详情\n\nSP-EC3HG7\t草稿\tUIQA530 测试客户 04\t2026-12-18\t2026-12-18\tCNY 133.64\t\n查看详情\n\nSP-G8P827\t草稿\tUIQA530 测试客户 10\t2026-12-18\t2026-12-18\tCNY 196.46\t\n查看详情\n\nSP-HMZF9H\t草稿\tUIQA530 测试客户 09\t2026-12-18\t2026-12-18\tCNY 185.94\t\n查看详情\n\nSP-JA8WMC\t草稿\tUIQA530 测试客户 17\t2026-12-18\t2026-12-18\tCNY 270.66\t\n查看详情\n\nSP-MND8H3\t草稿\tUIQA530 测试客户 05\t2026-12-18\t2026-12-18\tCNY 144.06\t\n查看详情\n\nSP-R37WVJ\t草稿\tUIQA530 测试客户 14\t2026-12-18\t2026-12-18\tCNY 238.74\t\n查看详情\n\nSP-R3NQK3\t草稿\tUIQA530 测试客户 11\t2026-12-18\t2026-12-18\tCNY 207.00\t\n查看详情\n\nSP-R7P752\t草稿\tUIQA530 测试客户 12\t2026-12-18\t2026-12-18\tCNY 217.56\t\n查看详情\n\nSP-RWN87H\t草稿\tUIQA530 测试客户 19\t2026-12-18\t2026-12-18\tCNY 292.04\t\n查看详情\n\nSP-U4482H\t草稿\tUIQA530 测试客户 15\t2026-12-18\t2026-12-18\tCNY 249.36\t\n查看详情\n\nSP-X6TTHZ\t草稿\tUIQA530 测试客户 13\t2026-12-18\t2026-12-18\tCNY 228.14\t\n查看详情\n\nSP-YWMCP6\t草稿\tUIQA530 测试客户 18\t2026-12-18\t2026-12-18\tCNY 281.34\t\n查看详情\n\nSP-ZHMZR9\t草稿\tUIQA530 测试客户 06\t2026-12-18\t2026-12-18\tCNY 154.50\t\n查看详情\n共 19 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "42",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "生成出货明细",
+          false
+        ],
+        [
+          "SP-2EFUKA",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-4UMZYZ",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-57E9J4",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-A75N36",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-DVAZ2K",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-E3S5WZ",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-EC3HG7",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-G8P827",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-HMZF9H",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-JA8WMC",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-MND8H3",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-R37WVJ",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-R3NQK3",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-R7P752",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-RWN87H",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-U4482H",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-X6TTHZ",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-YWMCP6",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-ZHMZR9",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "出货单号",
+            "状态",
+            "客户",
+            "出货日期",
+            "计划出运日",
+            "应收",
+            "入口"
+          ],
+          "rows": [
+            "SP-2EFUKA 草稿 UIQA530 测试客户 03 2026-12-18 2026-12-18 CNY 123.24 查看详情",
+            "SP-4UMZYZ 草稿 UIQA530 测试客户 08 2026-12-18 2026-12-18 CNY 175.44 查看详情",
+            "SP-57E9J4 草稿 UIQA530 测试客户 02 2026-12-18 2026-12-18 CNY 112.86 查看详情",
+            "SP-A75N36 草稿 UIQA530 测试客户 16 2026-12-18 2026-12-18 CNY 260.00 查看详情",
+            "SP-DVAZ2K 草稿 UIQA530 测试客户 07 2026-12-18 2026-12-18 CNY 164.96 查看详情",
+            "SP-E3S5WZ 草稿 UIQA530 测试客户 01 2026-12-18 2026-12-18 CNY 102.50 查看详情",
+            "SP-EC3HG7 草稿 UIQA530 测试客户 04 2026-12-18 2026-12-18 CNY 133.64 查看详情",
+            "SP-G8P827 草稿 UIQA530 测试客户 10 2026-12-18 2026-12-18 CNY 196.46 查看详情",
+            "SP-HMZF9H 草稿 UIQA530 测试客户 09 2026-12-18 2026-12-18 CNY 185.94 查看详情",
+            "SP-JA8WMC 草稿 UIQA530 测试客户 17 2026-12-18 2026-12-18 CNY 270.66 查看详情",
+            "SP-MND8H3 草稿 UIQA530 测试客户 05 2026-12-18 2026-12-18 CNY 144.06 查看详情",
+            "SP-R37WVJ 草稿 UIQA530 测试客户 14 2026-12-18 2026-12-18 CNY 238.74 查看详情",
+            "SP-R3NQK3 草稿 UIQA530 测试客户 11 2026-12-18 2026-12-18 CNY 207.00 查看详情",
+            "SP-R7P752 草稿 UIQA530 测试客户 12 2026-12-18 2026-12-18 CNY 217.56 查看详情",
+            "SP-RWN87H 草稿 UIQA530 测试客户 19 2026-12-18 2026-12-18 CNY 292.04 查看详情",
+            "SP-U4482H 草稿 UIQA530 测试客户 15 2026-12-18 2026-12-18 CNY 249.36 查看详情",
+            "SP-X6TTHZ 草稿 UIQA530 测试客户 13 2026-12-18 2026-12-18 CNY 228.14 查看详情",
+            "SP-YWMCP6 草稿 UIQA530 测试客户 18 2026-12-18 2026-12-18 CNY 281.34 查看详情",
+            "SP-ZHMZR9 草稿 UIQA530 测试客户 06 2026-12-18 2026-12-18 CNY 154.50 查看详情"
+          ],
+          "pager": "共 19 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "shot": "screenshots/UIQA532-SP-19-1440.png",
+    "line": "SP-RWN87H 草稿 UIQA530 测试客户 19 2026-12-18 2026-12-18 CNY 292.04 查看详情",
+    "sp": "SP-RWN87H",
+    "done": true
+  },
+  {
+    "i": 19,
+    "code": "EC-M7M6EB",
+    "token": "UIQA530-EC-20",
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:02:22.600Z",
+    "view": [
+      1440,
+      900
+    ],
+    "route": "/sales/shipments",
+    "form": {
+      "text": "从出口合同生成出货明细\n出货单号\n出货日期\n计划出运日\n运输方式\n海运\n出口合同选择\n出口合同 A\nEC-M7M6EB / UIQA530 测试客户 20\n合同 A 出货数量\n出口合同 B（可选）\n需要合并出货时选择第二份合同\n合同 B 出货数量\n物流单证\n起运港\n目的港\n船名航次\n箱号\n订舱号\n单证负责人\n预计付款成本\n出货备注\n取 消\n生成出货明细",
+      "fields": [
+        [
+          "出货单号",
+          null,
+          "",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "出货日期",
+          null,
+          "",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "计划出运日",
+          null,
+          "",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "运输方式",
+          null,
+          "_r_7g_",
+          "search",
+          false,
+          "海运"
+        ],
+        [
+          "出口合同 A",
+          "出口合同 A",
+          "shipment-contract-a",
+          "search",
+          false,
+          "EC-M7M6EB / UIQA530 测试客户 20"
+        ],
+        [
+          "合同 A 出货数量",
+          null,
+          "_r_7k_",
+          "number",
+          false,
+          "29"
+        ],
+        [
+          "出口合同 B（可选）",
+          "出口合同 B（可选）",
+          "shipment-contract-b",
+          "search",
+          false,
+          "需要合并出货时选择第二份合同"
+        ],
+        [
+          "合同 B 出货数量",
+          null,
+          "_r_7n_",
+          "number",
+          false,
+          ""
+        ],
+        [
+          "起运港",
+          null,
+          "",
+          "text",
+          false,
+          "Ningbo"
+        ],
+        [
+          "目的港",
+          null,
+          "",
+          "text",
+          false,
+          "模拟测试港"
+        ],
+        [
+          "船名航次",
+          null,
+          "",
+          "text",
+          false,
+          "UIQA532-SP-20"
+        ],
+        [
+          "箱号",
+          null,
+          "",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "订舱号",
+          null,
+          "",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "单证负责人",
+          null,
+          "",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "预计付款成本",
+          null,
+          "",
+          "number",
+          false,
+          "182.99"
+        ],
+        [
+          "出货备注",
+          null,
+          "",
+          "text",
+          false,
+          "UIQA532-SP-20 隔离模拟，无实际发运"
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "取 消",
+          false,
+          "button"
+        ],
+        [
+          "生成出货明细",
+          false,
+          "submit"
+        ]
+      ]
+    },
+    "note": [
+      "已生成出货明细 SP-9HDSMZ"
+    ],
+    "after": {
+      "route": "/sales/shipments",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n出货明细\n42\n出货单\n20\n待审批\n0\n已审批\n0\n应收金额\nCNY 4,041.20\n预计利润\nCNY 1,610.70\n已生成出货明细 SP-9HDSMZ\n出货计划列表\n出货搜索\n审批状态\n全部状态\n客户编号\n输入客户编号\n出口合同编号\n查询\n生成出货明细\n出货单号\t状态\t客户\t出货日期\t计划出运日\t应收\t入口\n\n出货单号\n\t\n状态\n\t\n客户\n\t\n出货日期\n\t\n计划出运日\n\t\n应收\n\t\n入口\n\nSP-2EFUKA\t草稿\tUIQA530 测试客户 03\t2026-12-18\t2026-12-18\tCNY 123.24\t\n查看详情\n\nSP-4UMZYZ\t草稿\tUIQA530 测试客户 08\t2026-12-18\t2026-12-18\tCNY 175.44\t\n查看详情\n\nSP-57E9J4\t草稿\tUIQA530 测试客户 02\t2026-12-18\t2026-12-18\tCNY 112.86\t\n查看详情\n\nSP-9HDSMZ\t草稿\tUIQA530 测试客户 20\t2026-12-18\t2026-12-18\tCNY 302.76\t\n查看详情\n\nSP-A75N36\t草稿\tUIQA530 测试客户 16\t2026-12-18\t2026-12-18\tCNY 260.00\t\n查看详情\n\nSP-DVAZ2K\t草稿\tUIQA530 测试客户 07\t2026-12-18\t2026-12-18\tCNY 164.96\t\n查看详情\n\nSP-E3S5WZ\t草稿\tUIQA530 测试客户 01\t2026-12-18\t2026-12-18\tCNY 102.50\t\n查看详情\n\nSP-EC3HG7\t草稿\tUIQA530 测试客户 04\t2026-12-18\t2026-12-18\tCNY 133.64\t\n查看详情\n\nSP-G8P827\t草稿\tUIQA530 测试客户 10\t2026-12-18\t2026-12-18\tCNY 196.46\t\n查看详情\n\nSP-HMZF9H\t草稿\tUIQA530 测试客户 09\t2026-12-18\t2026-12-18\tCNY 185.94\t\n查看详情\n\nSP-JA8WMC\t草稿\tUIQA530 测试客户 17\t2026-12-18\t2026-12-18\tCNY 270.66\t\n查看详情\n\nSP-MND8H3\t草稿\tUIQA530 测试客户 05\t2026-12-18\t2026-12-18\tCNY 144.06\t\n查看详情\n\nSP-R37WVJ\t草稿\tUIQA530 测试客户 14\t2026-12-18\t2026-12-18\tCNY 238.74\t\n查看详情\n\nSP-R3NQK3\t草稿\tUIQA530 测试客户 11\t2026-12-18\t2026-12-18\tCNY 207.00\t\n查看详情\n\nSP-R7P752\t草稿\tUIQA530 测试客户 12\t2026-12-18\t2026-12-18\tCNY 217.56\t\n查看详情\n\nSP-RWN87H\t草稿\tUIQA530 测试客户 19\t2026-12-18\t2026-12-18\tCNY 292.04\t\n查看详情\n\nSP-U4482H\t草稿\tUIQA530 测试客户 15\t2026-12-18\t2026-12-18\tCNY 249.36\t\n查看详情\n\nSP-X6TTHZ\t草稿\tUIQA530 测试客户 13\t2026-12-18\t2026-12-18\tCNY 228.14\t\n查看详情\n\nSP-YWMCP6\t草稿\tUIQA530 测试客户 18\t2026-12-18\t2026-12-18\tCNY 281.34\t\n查看详情\n\nSP-ZHMZR9\t草稿\tUIQA530 测试客户 06\t2026-12-18\t2026-12-18\tCNY 154.50\t\n查看详情\n共 20 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "42",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "生成出货明细",
+          false
+        ],
+        [
+          "SP-2EFUKA",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-4UMZYZ",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-57E9J4",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-9HDSMZ",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-A75N36",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-DVAZ2K",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-E3S5WZ",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-EC3HG7",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-G8P827",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-HMZF9H",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-JA8WMC",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-MND8H3",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-R37WVJ",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-R3NQK3",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-R7P752",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-RWN87H",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-U4482H",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-X6TTHZ",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-YWMCP6",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-ZHMZR9",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "出货单号",
+            "状态",
+            "客户",
+            "出货日期",
+            "计划出运日",
+            "应收",
+            "入口"
+          ],
+          "rows": [
+            "SP-2EFUKA 草稿 UIQA530 测试客户 03 2026-12-18 2026-12-18 CNY 123.24 查看详情",
+            "SP-4UMZYZ 草稿 UIQA530 测试客户 08 2026-12-18 2026-12-18 CNY 175.44 查看详情",
+            "SP-57E9J4 草稿 UIQA530 测试客户 02 2026-12-18 2026-12-18 CNY 112.86 查看详情",
+            "SP-9HDSMZ 草稿 UIQA530 测试客户 20 2026-12-18 2026-12-18 CNY 302.76 查看详情",
+            "SP-A75N36 草稿 UIQA530 测试客户 16 2026-12-18 2026-12-18 CNY 260.00 查看详情",
+            "SP-DVAZ2K 草稿 UIQA530 测试客户 07 2026-12-18 2026-12-18 CNY 164.96 查看详情",
+            "SP-E3S5WZ 草稿 UIQA530 测试客户 01 2026-12-18 2026-12-18 CNY 102.50 查看详情",
+            "SP-EC3HG7 草稿 UIQA530 测试客户 04 2026-12-18 2026-12-18 CNY 133.64 查看详情",
+            "SP-G8P827 草稿 UIQA530 测试客户 10 2026-12-18 2026-12-18 CNY 196.46 查看详情",
+            "SP-HMZF9H 草稿 UIQA530 测试客户 09 2026-12-18 2026-12-18 CNY 185.94 查看详情",
+            "SP-JA8WMC 草稿 UIQA530 测试客户 17 2026-12-18 2026-12-18 CNY 270.66 查看详情",
+            "SP-MND8H3 草稿 UIQA530 测试客户 05 2026-12-18 2026-12-18 CNY 144.06 查看详情",
+            "SP-R37WVJ 草稿 UIQA530 测试客户 14 2026-12-18 2026-12-18 CNY 238.74 查看详情",
+            "SP-R3NQK3 草稿 UIQA530 测试客户 11 2026-12-18 2026-12-18 CNY 207.00 查看详情",
+            "SP-R7P752 草稿 UIQA530 测试客户 12 2026-12-18 2026-12-18 CNY 217.56 查看详情",
+            "SP-RWN87H 草稿 UIQA530 测试客户 19 2026-12-18 2026-12-18 CNY 292.04 查看详情",
+            "SP-U4482H 草稿 UIQA530 测试客户 15 2026-12-18 2026-12-18 CNY 249.36 查看详情",
+            "SP-X6TTHZ 草稿 UIQA530 测试客户 13 2026-12-18 2026-12-18 CNY 228.14 查看详情",
+            "SP-YWMCP6 草稿 UIQA530 测试客户 18 2026-12-18 2026-12-18 CNY 281.34 查看详情",
+            "SP-ZHMZR9 草稿 UIQA530 测试客户 06 2026-12-18 2026-12-18 CNY 154.50 查看详情"
+          ],
+          "pager": "共 20 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "shot": "screenshots/UIQA532-SP-20-1440.png",
+    "line": "SP-9HDSMZ 草稿 UIQA530 测试客户 20 2026-12-18 2026-12-18 CNY 302.76 查看详情",
+    "sp": "SP-9HDSMZ",
+    "done": true
+  },
+  {
+    "i": 20,
+    "code": "EC-CVEUJZ",
+    "token": "UIQA530-EC-21",
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:02:24.916Z",
+    "view": [
+      1440,
+      900
+    ],
+    "route": "/sales/shipments",
+    "form": {
+      "text": "从出口合同生成出货明细\n出货单号\n出货日期\n计划出运日\n运输方式\n海运\n出口合同选择\n出口合同 A\nEC-CVEUJZ / UIQA530 测试客户 21\n合同 A 出货数量\n出口合同 B（可选）\n需要合并出货时选择第二份合同\n合同 B 出货数量\n物流单证\n起运港\n目的港\n船名航次\n箱号\n订舱号\n单证负责人\n预计付款成本\n出货备注\n取 消\n生成出货明细",
+      "fields": [
+        [
+          "出货单号",
+          null,
+          "",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "出货日期",
+          null,
+          "",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "计划出运日",
+          null,
+          "",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "运输方式",
+          null,
+          "_r_7s_",
+          "search",
+          false,
+          "海运"
+        ],
+        [
+          "出口合同 A",
+          "出口合同 A",
+          "shipment-contract-a",
+          "search",
+          false,
+          "EC-CVEUJZ / UIQA530 测试客户 21"
+        ],
+        [
+          "合同 A 出货数量",
+          null,
+          "_r_80_",
+          "number",
+          false,
+          "30"
+        ],
+        [
+          "出口合同 B（可选）",
+          "出口合同 B（可选）",
+          "shipment-contract-b",
+          "search",
+          false,
+          "需要合并出货时选择第二份合同"
+        ],
+        [
+          "合同 B 出货数量",
+          null,
+          "_r_83_",
+          "number",
+          false,
+          ""
+        ],
+        [
+          "起运港",
+          null,
+          "",
+          "text",
+          false,
+          "Ningbo"
+        ],
+        [
+          "目的港",
+          null,
+          "",
+          "text",
+          false,
+          "模拟测试港"
+        ],
+        [
+          "船名航次",
+          null,
+          "",
+          "text",
+          false,
+          "UIQA532-SP-21"
+        ],
+        [
+          "箱号",
+          null,
+          "",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "订舱号",
+          null,
+          "",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "单证负责人",
+          null,
+          "",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "预计付款成本",
+          null,
+          "",
+          "number",
+          false,
+          "189.60"
+        ],
+        [
+          "出货备注",
+          null,
+          "",
+          "text",
+          false,
+          "UIQA532-SP-21 隔离模拟，无实际发运"
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "取 消",
+          false,
+          "button"
+        ],
+        [
+          "生成出货明细",
+          false,
+          "submit"
+        ]
+      ]
+    },
+    "note": [
+      "已生成出货明细 SP-JG7DDW"
+    ],
+    "after": {
+      "route": "/sales/shipments",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n出货明细\n42\n出货单\n21\n待审批\n0\n已审批\n0\n应收金额\nCNY 4,354.70\n预计利润\nCNY 1,734.60\n已生成出货明细 SP-JG7DDW\n出货计划列表\n出货搜索\n审批状态\n全部状态\n客户编号\n输入客户编号\n出口合同编号\n查询\n生成出货明细\n出货单号\t状态\t客户\t出货日期\t计划出运日\t应收\t入口\n\n出货单号\n\t\n状态\n\t\n客户\n\t\n出货日期\n\t\n计划出运日\n\t\n应收\n\t\n入口\n\nSP-2EFUKA\t草稿\tUIQA530 测试客户 03\t2026-12-18\t2026-12-18\tCNY 123.24\t\n查看详情\n\nSP-4UMZYZ\t草稿\tUIQA530 测试客户 08\t2026-12-18\t2026-12-18\tCNY 175.44\t\n查看详情\n\nSP-57E9J4\t草稿\tUIQA530 测试客户 02\t2026-12-18\t2026-12-18\tCNY 112.86\t\n查看详情\n\nSP-9HDSMZ\t草稿\tUIQA530 测试客户 20\t2026-12-18\t2026-12-18\tCNY 302.76\t\n查看详情\n\nSP-A75N36\t草稿\tUIQA530 测试客户 16\t2026-12-18\t2026-12-18\tCNY 260.00\t\n查看详情\n\nSP-DVAZ2K\t草稿\tUIQA530 测试客户 07\t2026-12-18\t2026-12-18\tCNY 164.96\t\n查看详情\n\nSP-E3S5WZ\t草稿\tUIQA530 测试客户 01\t2026-12-18\t2026-12-18\tCNY 102.50\t\n查看详情\n\nSP-EC3HG7\t草稿\tUIQA530 测试客户 04\t2026-12-18\t2026-12-18\tCNY 133.64\t\n查看详情\n\nSP-G8P827\t草稿\tUIQA530 测试客户 10\t2026-12-18\t2026-12-18\tCNY 196.46\t\n查看详情\n\nSP-HMZF9H\t草稿\tUIQA530 测试客户 09\t2026-12-18\t2026-12-18\tCNY 185.94\t\n查看详情\n\nSP-JA8WMC\t草稿\tUIQA530 测试客户 17\t2026-12-18\t2026-12-18\tCNY 270.66\t\n查看详情\n\nSP-JG7DDW\t草稿\tUIQA530 测试客户 21\t2026-12-18\t2026-12-18\tCNY 313.50\t\n查看详情\n\nSP-MND8H3\t草稿\tUIQA530 测试客户 05\t2026-12-18\t2026-12-18\tCNY 144.06\t\n查看详情\n\nSP-R37WVJ\t草稿\tUIQA530 测试客户 14\t2026-12-18\t2026-12-18\tCNY 238.74\t\n查看详情\n\nSP-R3NQK3\t草稿\tUIQA530 测试客户 11\t2026-12-18\t2026-12-18\tCNY 207.00\t\n查看详情\n\nSP-R7P752\t草稿\tUIQA530 测试客户 12\t2026-12-18\t2026-12-18\tCNY 217.56\t\n查看详情\n\nSP-RWN87H\t草稿\tUIQA530 测试客户 19\t2026-12-18\t2026-12-18\tCNY 292.04\t\n查看详情\n\nSP-U4482H\t草稿\tUIQA530 测试客户 15\t2026-12-18\t2026-12-18\tCNY 249.36\t\n查看详情\n\nSP-X6TTHZ\t草稿\tUIQA530 测试客户 13\t2026-12-18\t2026-12-18\tCNY 228.14\t\n查看详情\n\nSP-YWMCP6\t草稿\tUIQA530 测试客户 18\t2026-12-18\t2026-12-18\tCNY 281.34\t\n查看详情\n\nSP-ZHMZR9\t草稿\tUIQA530 测试客户 06\t2026-12-18\t2026-12-18\tCNY 154.50\t\n查看详情\n共 21 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "42",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "生成出货明细",
+          false
+        ],
+        [
+          "SP-2EFUKA",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-4UMZYZ",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-57E9J4",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-9HDSMZ",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-A75N36",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-DVAZ2K",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-E3S5WZ",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-EC3HG7",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-G8P827",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-HMZF9H",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-JA8WMC",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-JG7DDW",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-MND8H3",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-R37WVJ",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-R3NQK3",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-R7P752",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-RWN87H",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-U4482H",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-X6TTHZ",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-YWMCP6",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "SP-ZHMZR9",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "出货单号",
+            "状态",
+            "客户",
+            "出货日期",
+            "计划出运日",
+            "应收",
+            "入口"
+          ],
+          "rows": [
+            "SP-2EFUKA 草稿 UIQA530 测试客户 03 2026-12-18 2026-12-18 CNY 123.24 查看详情",
+            "SP-4UMZYZ 草稿 UIQA530 测试客户 08 2026-12-18 2026-12-18 CNY 175.44 查看详情",
+            "SP-57E9J4 草稿 UIQA530 测试客户 02 2026-12-18 2026-12-18 CNY 112.86 查看详情",
+            "SP-9HDSMZ 草稿 UIQA530 测试客户 20 2026-12-18 2026-12-18 CNY 302.76 查看详情",
+            "SP-A75N36 草稿 UIQA530 测试客户 16 2026-12-18 2026-12-18 CNY 260.00 查看详情",
+            "SP-DVAZ2K 草稿 UIQA530 测试客户 07 2026-12-18 2026-12-18 CNY 164.96 查看详情",
+            "SP-E3S5WZ 草稿 UIQA530 测试客户 01 2026-12-18 2026-12-18 CNY 102.50 查看详情",
+            "SP-EC3HG7 草稿 UIQA530 测试客户 04 2026-12-18 2026-12-18 CNY 133.64 查看详情",
+            "SP-G8P827 草稿 UIQA530 测试客户 10 2026-12-18 2026-12-18 CNY 196.46 查看详情",
+            "SP-HMZF9H 草稿 UIQA530 测试客户 09 2026-12-18 2026-12-18 CNY 185.94 查看详情",
+            "SP-JA8WMC 草稿 UIQA530 测试客户 17 2026-12-18 2026-12-18 CNY 270.66 查看详情",
+            "SP-JG7DDW 草稿 UIQA530 测试客户 21 2026-12-18 2026-12-18 CNY 313.50 查看详情",
+            "SP-MND8H3 草稿 UIQA530 测试客户 05 2026-12-18 2026-12-18 CNY 144.06 查看详情",
+            "SP-R37WVJ 草稿 UIQA530 测试客户 14 2026-12-18 2026-12-18 CNY 238.74 查看详情",
+            "SP-R3NQK3 草稿 UIQA530 测试客户 11 2026-12-18 2026-12-18 CNY 207.00 查看详情",
+            "SP-R7P752 草稿 UIQA530 测试客户 12 2026-12-18 2026-12-18 CNY 217.56 查看详情",
+            "SP-RWN87H 草稿 UIQA530 测试客户 19 2026-12-18 2026-12-18 CNY 292.04 查看详情",
+            "SP-U4482H 草稿 UIQA530 测试客户 15 2026-12-18 2026-12-18 CNY 249.36 查看详情",
+            "SP-X6TTHZ 草稿 UIQA530 测试客户 13 2026-12-18 2026-12-18 CNY 228.14 查看详情",
+            "SP-YWMCP6 草稿 UIQA530 测试客户 18 2026-12-18 2026-12-18 CNY 281.34 查看详情",
+            "SP-ZHMZR9 草稿 UIQA530 测试客户 06 2026-12-18 2026-12-18 CNY 154.50 查看详情"
+          ],
+          "pager": "共 21 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "shot": "screenshots/UIQA532-SP-21-1440.png",
+    "line": "SP-JG7DDW 草稿 UIQA530 测试客户 21 2026-12-18 2026-12-18 CNY 313.50 查看详情",
+    "sp": "SP-JG7DDW",
+    "done": true
+  }
+]

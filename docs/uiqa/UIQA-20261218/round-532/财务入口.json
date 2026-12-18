@@ -1,0 +1,803 @@
+[
+  {
+    "t": "payments",
+    "code": "UIQA532-INV-01",
+    "init": {
+      "route": "/finance/payments",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n付款管理\n65\n供应商发票列表\n发票搜索\n付款状态\n全部状态\n供应商\n输入供应商编号或名称\n采购合同号\n查询\n发票登记\n供应商发票\t状态\t供应商\t采购合同\t发票金额\t已付\t未付\t超付\nUIQA532-INV-01\t未付款\tUIQA530 测试供应商 01\tPC-FWJFPW\tCNY 61.20\tCNY 0.00\tCNY 61.20\t-\nUIQA532-INV-02\t未付款\tUIQA530 测试供应商 02\tPC-PXXF6Q\tCNY 67.43\tCNY 0.00\tCNY 67.43\t-\nUIQA532-INV-03\t未付款\tUIQA530 测试供应商 03\tPC-5XG7QQ\tCNY 73.68\tCNY 0.00\tCNY 73.68\t-\nUIQA532-INV-04\t未付款\tUIQA530 测试供应商 04\tPC-BBCMSM\tCNY 79.95\tCNY 0.00\tCNY 79.95\t-\nUIQA532-INV-05\t未付款\tUIQA530 测试供应商 05\tPC-GP8QT2\tCNY 86.24\tCNY 0.00\tCNY 86.24\t-\nUIQA532-INV-06\t未付款\tUIQA530 测试供应商 06\tPC-N2W3UR\tCNY 92.55\tCNY 0.00\tCNY 92.55\t-\nUIQA532-INV-07\t未付款\tUIQA530 测试供应商 07\tPC-MKS8R5\tCNY 98.88\tCNY 0.00\tCNY 98.88\t-\nUIQA532-INV-08\t未付款\tUIQA530 测试供应商 08\tPC-CY8QJB\tCNY 105.23\tCNY 0.00\tCNY 105.23\t-\nUIQA532-INV-09\t未付款\tUIQA530 测试供应商 09\tPC-RZJ7B2\tCNY 111.60\tCNY 0.00\tCNY 111.60\t-\nUIQA532-INV-10\t未付款\tUIQA530 测试供应商 10\tPC-8NZT9K\tCNY 117.99\tCNY 0.00\tCNY 117.99\t-\nUIQA532-INV-11\t未付款\tUIQA530 测试供应商 11\tPC-GJ2EE2\tCNY 124.40\tCNY 0.00\tCNY 124.40\t-\nUIQA532-INV-12\t未付款\tUIQA530 测试供应商 12\tPC-26N6PV\tCNY 130.83\tCNY 0.00\tCNY 130.83\t-\nUIQA532-INV-13\t未付款\tUIQA530 测试供应商 13\tPC-VX8QC4\tCNY 137.28\tCNY 0.00\tCNY 137.28\t-\nUIQA532-INV-14\t未付款\tUIQA530 测试供应商 14\tPC-ZFDYJU\tCNY 143.75\tCNY 0.00\tCNY 143.75\t-\nUIQA532-INV-15\t未付款\tUIQA530 测试供应商 15\tPC-GWQ6PA\tCNY 150.24\tCNY 0.00\tCNY 150.24\t-\nUIQA532-INV-16\t未付款\tUIQA530 测试供应商 16\tPC-Z4CBTJ\tCNY 156.75\tCNY 0.00\tCNY 156.75\t-\nUIQA532-INV-17\t未付款\tUIQA530 测试供应商 17\tPC-2U4EYU\tCNY 163.28\tCNY 0.00\tCNY 163.28\t-\nUIQA532-INV-18\t未付款\tUIQA530 测试供应商 18\tPC-SFYHTW\tCNY 169.83\tCNY 0.00\tCNY 169.83\t-\nUIQA532-INV-19\t未付款\tUIQA530 测试供应商 19\tPC-6AX4YM\tCNY 176.40\tCNY 0.00\tCNY 176.40\t-\nUIQA532-INV-20\t未付款\tUIQA530 测试供应商 20\tPC-369ZTV\tCNY 182.99\tCNY 0.00\tCNY 182.99\t-\nUIQA532-INV-21\t未付款\tUIQA530 测试供应商 21\tPC-HPXNN9\tCNY 189.60\tCNY 0.00\tCNY 189.60\t-\n共 21 条\n1\n50 条/页\n应付账款查询\n应付搜索\n应付状态\n全部状态\n供应商\n输入供应商编号或名称\n采购合同号\n查询\n供应商发票\t供应商\t采购合同\t发票金额\t已付款\t应付余额\t超付\t状态\nUIQA532-INV-01\tUIQA530 测试供应商 01\tPC-FWJFPW\tCNY 61.20\tCNY 0.00\tCNY 61.20\t-\t未付款\nUIQA532-INV-02\tUIQA530 测试供应商 02\tPC-PXXF6Q\tCNY 67.43\tCNY 0.00\tCNY 67.43\t-\t未付款\nUIQA532-INV-03\tUIQA530 测试供应商 03\tPC-5XG7QQ\tCNY 73.68\tCNY 0.00\tCNY 73.68\t-\t未付款\nUIQA532-INV-04\tUIQA530 测试供应商 04\tPC-BBCMSM\tCNY 79.95\tCNY 0.00\tCNY 79.95\t-\t未付款\nUIQA532-INV-05\tUIQA530 测试供应商 05\tPC-GP8QT2\tCNY 86.24\tCNY 0.00\tCNY 86.24\t-\t未付款\nUIQA532-INV-06\tUIQA530 测试供应商 06\tPC-N2W3UR\tCNY 92.55\tCNY 0.00\tCNY 92.55\t-\t未付款\nUIQA532-INV-07\tUIQA530 测试供应商 07\tPC-MKS8R5\tCNY 98.88\tCNY 0.00\tCNY 98.88\t-\t未付款\nUIQA532-INV-08\tUIQA530 测试供应商 08\tPC-CY8QJB\tCNY 105.23\tCNY 0.00\tCNY 105.23\t-\t未付款\nUIQA532-INV-09\tUIQA530 测试供应商 09\tPC-RZJ7B2\tCNY 111.60\tCNY 0.00\tCNY 111.60\t-\t未付款\nUIQA532-INV-10\tUIQA530 测试供应商 10\tPC-8NZT9K\tCNY 117.99\tCNY 0.00\tCNY 117.99\t-\t未付款\nUIQA532-INV-11\tUIQA530 测试供应商 11\tPC-GJ2EE2\tCNY 124.40\tCNY 0.00\tCNY 124.40\t-\t未付款\nUIQA532-INV-12\tUIQA530 测试供应商 12\tPC-26N6PV\tCNY 130.83\tCNY 0.00\tCNY 130.83\t-\t未付款\nUIQA532-INV-13\tUIQA530 测试供应商 13\tPC-VX8QC4\tCNY 137.28\tCNY 0.00\tCNY 137.28\t-\t未付款\nUIQA532-INV-14\tUIQA530 测试供应商 14\tPC-ZFDYJU\tCNY 143.75\tCNY 0.00\tCNY 143.75\t-\t未付款\nUIQA532-INV-15\tUIQA530 测试供应商 15\tPC-GWQ6PA\tCNY 150.24\tCNY 0.00\tCNY 150.24\t-\t未付款\nUIQA532-INV-16\tUIQA530 测试供应商 16\tPC-Z4CBTJ\tCNY 156.75\tCNY 0.00\tCNY 156.75\t-\t未付款\nUIQA532-INV-17\tUIQA530 测试供应商 17\tPC-2U4EYU\tCNY 163.28\tCNY 0.00\tCNY 163.28\t-\t未付款\nUIQA532-INV-18\tUIQA530 测试供应商 18\tPC-SFYHTW\tCNY 169.83\tCNY 0.00\tCNY 169.83\t-\t未付款\nUIQA532-INV-19\tUIQA530 测试供应商 19\tPC-6AX4YM\tCNY 176.40\tCNY 0.00\tCNY 176.40\t-\t未付款\nUIQA532-INV-20\tUIQA530 测试供应商 20\tPC-369ZTV\tCNY 182.99\tCNY 0.00\tCNY 182.99\t-\t未付款\nUIQA532-INV-21\tUIQA530 测试供应商 21\tPC-HPXNN9\tCNY 189.60\tCNY 0.00\tCNY 189.60\t-\t未付款\n共 21 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "65",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "发票登记",
+          false
+        ],
+        [
+          "UIQA532-INV-01",
+          false
+        ],
+        [
+          "UIQA532-INV-02",
+          false
+        ],
+        [
+          "UIQA532-INV-03",
+          false
+        ],
+        [
+          "UIQA532-INV-04",
+          false
+        ],
+        [
+          "UIQA532-INV-05",
+          false
+        ],
+        [
+          "UIQA532-INV-06",
+          false
+        ],
+        [
+          "UIQA532-INV-07",
+          false
+        ],
+        [
+          "UIQA532-INV-08",
+          false
+        ],
+        [
+          "UIQA532-INV-09",
+          false
+        ],
+        [
+          "UIQA532-INV-10",
+          false
+        ],
+        [
+          "UIQA532-INV-11",
+          false
+        ],
+        [
+          "UIQA532-INV-12",
+          false
+        ],
+        [
+          "UIQA532-INV-13",
+          false
+        ],
+        [
+          "UIQA532-INV-14",
+          false
+        ],
+        [
+          "UIQA532-INV-15",
+          false
+        ],
+        [
+          "UIQA532-INV-16",
+          false
+        ],
+        [
+          "UIQA532-INV-17",
+          false
+        ],
+        [
+          "UIQA532-INV-18",
+          false
+        ],
+        [
+          "UIQA532-INV-19",
+          false
+        ],
+        [
+          "UIQA532-INV-20",
+          false
+        ],
+        [
+          "UIQA532-INV-21",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "供应商发票",
+            "状态",
+            "供应商",
+            "采购合同",
+            "发票金额",
+            "已付",
+            "未付",
+            "超付"
+          ],
+          "rows": [
+            "UIQA532-INV-01 未付款 UIQA530 测试供应商 01 PC-FWJFPW CNY 61.20 CNY 0.00 CNY 61.20 -",
+            "UIQA532-INV-02 未付款 UIQA530 测试供应商 02 PC-PXXF6Q CNY 67.43 CNY 0.00 CNY 67.43 -",
+            "UIQA532-INV-03 未付款 UIQA530 测试供应商 03 PC-5XG7QQ CNY 73.68 CNY 0.00 CNY 73.68 -",
+            "UIQA532-INV-04 未付款 UIQA530 测试供应商 04 PC-BBCMSM CNY 79.95 CNY 0.00 CNY 79.95 -",
+            "UIQA532-INV-05 未付款 UIQA530 测试供应商 05 PC-GP8QT2 CNY 86.24 CNY 0.00 CNY 86.24 -",
+            "UIQA532-INV-06 未付款 UIQA530 测试供应商 06 PC-N2W3UR CNY 92.55 CNY 0.00 CNY 92.55 -",
+            "UIQA532-INV-07 未付款 UIQA530 测试供应商 07 PC-MKS8R5 CNY 98.88 CNY 0.00 CNY 98.88 -",
+            "UIQA532-INV-08 未付款 UIQA530 测试供应商 08 PC-CY8QJB CNY 105.23 CNY 0.00 CNY 105.23 -",
+            "UIQA532-INV-09 未付款 UIQA530 测试供应商 09 PC-RZJ7B2 CNY 111.60 CNY 0.00 CNY 111.60 -",
+            "UIQA532-INV-10 未付款 UIQA530 测试供应商 10 PC-8NZT9K CNY 117.99 CNY 0.00 CNY 117.99 -",
+            "UIQA532-INV-11 未付款 UIQA530 测试供应商 11 PC-GJ2EE2 CNY 124.40 CNY 0.00 CNY 124.40 -",
+            "UIQA532-INV-12 未付款 UIQA530 测试供应商 12 PC-26N6PV CNY 130.83 CNY 0.00 CNY 130.83 -",
+            "UIQA532-INV-13 未付款 UIQA530 测试供应商 13 PC-VX8QC4 CNY 137.28 CNY 0.00 CNY 137.28 -",
+            "UIQA532-INV-14 未付款 UIQA530 测试供应商 14 PC-ZFDYJU CNY 143.75 CNY 0.00 CNY 143.75 -",
+            "UIQA532-INV-15 未付款 UIQA530 测试供应商 15 PC-GWQ6PA CNY 150.24 CNY 0.00 CNY 150.24 -",
+            "UIQA532-INV-16 未付款 UIQA530 测试供应商 16 PC-Z4CBTJ CNY 156.75 CNY 0.00 CNY 156.75 -",
+            "UIQA532-INV-17 未付款 UIQA530 测试供应商 17 PC-2U4EYU CNY 163.28 CNY 0.00 CNY 163.28 -",
+            "UIQA532-INV-18 未付款 UIQA530 测试供应商 18 PC-SFYHTW CNY 169.83 CNY 0.00 CNY 169.83 -",
+            "UIQA532-INV-19 未付款 UIQA530 测试供应商 19 PC-6AX4YM CNY 176.40 CNY 0.00 CNY 176.40 -",
+            "UIQA532-INV-20 未付款 UIQA530 测试供应商 20 PC-369ZTV CNY 182.99 CNY 0.00 CNY 182.99 -",
+            "UIQA532-INV-21 未付款 UIQA530 测试供应商 21 PC-HPXNN9 CNY 189.60 CNY 0.00 CNY 189.60 -"
+          ],
+          "pager": "共 21 条\n1\n50 条/页",
+          "sorting": 0
+        },
+        {
+          "heads": [
+            "供应商发票",
+            "供应商",
+            "采购合同",
+            "发票金额",
+            "已付款",
+            "应付余额",
+            "超付",
+            "状态"
+          ],
+          "rows": [
+            "UIQA532-INV-01 UIQA530 测试供应商 01 PC-FWJFPW CNY 61.20 CNY 0.00 CNY 61.20 - 未付款",
+            "UIQA532-INV-02 UIQA530 测试供应商 02 PC-PXXF6Q CNY 67.43 CNY 0.00 CNY 67.43 - 未付款",
+            "UIQA532-INV-03 UIQA530 测试供应商 03 PC-5XG7QQ CNY 73.68 CNY 0.00 CNY 73.68 - 未付款",
+            "UIQA532-INV-04 UIQA530 测试供应商 04 PC-BBCMSM CNY 79.95 CNY 0.00 CNY 79.95 - 未付款",
+            "UIQA532-INV-05 UIQA530 测试供应商 05 PC-GP8QT2 CNY 86.24 CNY 0.00 CNY 86.24 - 未付款",
+            "UIQA532-INV-06 UIQA530 测试供应商 06 PC-N2W3UR CNY 92.55 CNY 0.00 CNY 92.55 - 未付款",
+            "UIQA532-INV-07 UIQA530 测试供应商 07 PC-MKS8R5 CNY 98.88 CNY 0.00 CNY 98.88 - 未付款",
+            "UIQA532-INV-08 UIQA530 测试供应商 08 PC-CY8QJB CNY 105.23 CNY 0.00 CNY 105.23 - 未付款",
+            "UIQA532-INV-09 UIQA530 测试供应商 09 PC-RZJ7B2 CNY 111.60 CNY 0.00 CNY 111.60 - 未付款",
+            "UIQA532-INV-10 UIQA530 测试供应商 10 PC-8NZT9K CNY 117.99 CNY 0.00 CNY 117.99 - 未付款",
+            "UIQA532-INV-11 UIQA530 测试供应商 11 PC-GJ2EE2 CNY 124.40 CNY 0.00 CNY 124.40 - 未付款",
+            "UIQA532-INV-12 UIQA530 测试供应商 12 PC-26N6PV CNY 130.83 CNY 0.00 CNY 130.83 - 未付款",
+            "UIQA532-INV-13 UIQA530 测试供应商 13 PC-VX8QC4 CNY 137.28 CNY 0.00 CNY 137.28 - 未付款",
+            "UIQA532-INV-14 UIQA530 测试供应商 14 PC-ZFDYJU CNY 143.75 CNY 0.00 CNY 143.75 - 未付款",
+            "UIQA532-INV-15 UIQA530 测试供应商 15 PC-GWQ6PA CNY 150.24 CNY 0.00 CNY 150.24 - 未付款",
+            "UIQA532-INV-16 UIQA530 测试供应商 16 PC-Z4CBTJ CNY 156.75 CNY 0.00 CNY 156.75 - 未付款",
+            "UIQA532-INV-17 UIQA530 测试供应商 17 PC-2U4EYU CNY 163.28 CNY 0.00 CNY 163.28 - 未付款",
+            "UIQA532-INV-18 UIQA530 测试供应商 18 PC-SFYHTW CNY 169.83 CNY 0.00 CNY 169.83 - 未付款",
+            "UIQA532-INV-19 UIQA530 测试供应商 19 PC-6AX4YM CNY 176.40 CNY 0.00 CNY 176.40 - 未付款",
+            "UIQA532-INV-20 UIQA530 测试供应商 20 PC-369ZTV CNY 182.99 CNY 0.00 CNY 182.99 - 未付款",
+            "UIQA532-INV-21 UIQA530 测试供应商 21 PC-HPXNN9 CNY 189.60 CNY 0.00 CNY 189.60 - 未付款"
+          ],
+          "pager": "共 21 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "detail": {
+      "url": "http://127.0.0.1:18530/finance/payments/3a0cd2d0-e665-4c7b-a60e-f44489277a93?returnTo=%2Ffinance%2Fpayments",
+      "time": "2026-12-18T11:20:24.300Z",
+      "shot": "screenshots/flow-INV-1440.png",
+      "info": {
+        "route": "/finance/payments/3a0cd2d0-e665-4c7b-a60e-f44489277a93?returnTo=%2Ffinance%2Fpayments",
+        "size": [
+          1440,
+          900
+        ],
+        "body": "业务模块\n\n付款管理\n65\n付款管理\n付款申请和审批\n当前发票\nUIQA532-INV-01\n状态\n未付款\n已付\nCNY 0.00\n未付\nCNY 61.20\n超付\nCNY 0.00\n付款申请新增\n付款申请号\n供应商发票号\n付款类别\n货款\n申请日期\n申请金额\n币种\n申请备注\n审批人\n选择审批人\n新增付款申请\n付款审批\n审批金额\n审批日期\n审批人\n付款账号\n审批备注\n审批付款\n付款申请列表\n申请号\t状态\t类别\t供应商\t发票号\t申请金额\t已付\n\n申请号\n\t\n状态\n\t\n类别\n\t\n供应商\n\t\n发票号\n\t\n申请金额\n\t\n已付\n\n\n\n暂无数据",
+        "buttons": [
+          [
+            "65",
+            false
+          ],
+          [
+            "系统设置",
+            false
+          ],
+          [
+            "付款管理",
+            false
+          ],
+          [
+            "新增付款申请",
+            true
+          ],
+          [
+            "审批付款",
+            true
+          ]
+        ],
+        "tables": [
+          {
+            "heads": [
+              "申请号",
+              "状态",
+              "类别",
+              "供应商",
+              "发票号",
+              "申请金额",
+              "已付"
+            ],
+            "rows": [],
+            "sorting": 0
+          }
+        ]
+      },
+      "dialog": null
+    }
+  },
+  {
+    "t": "fees",
+    "code": "UIQA532-FEE-01",
+    "init": {
+      "route": "/finance/fees",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n付费管理\n65\n合作伙伴费用发票\n费用发票搜索\n发票状态\n全部状态\n费用类型\n全部类型\n合作伙伴标识\n出运单号\n查询\n发票登记\n费用发票\t状态\t合作伙伴\t出运单\t费用类型\t发票金额\t未付\n\n费用发票\n\t\n状态\n\t\n合作伙伴\n\t\n出运单\n\t\n费用类型\n\t\n发票金额\n\t\n未付\n\nUIQA532-FEE-01\t未付款\tUIQA530 测试货代 01\tSP-E3S5WZ\t货代费\tCNY 4.50\tCNY 4.50\nUIQA532-FEE-02\t未付款\tUIQA530 测试货代 02\tSP-57E9J4\t货代费\tCNY 5.50\tCNY 5.50\nUIQA532-FEE-03\t未付款\tUIQA530 测试货代 03\tSP-2EFUKA\t货代费\tCNY 6.50\tCNY 6.50\nUIQA532-FEE-04\t未付款\tUIQA530 测试货代 04\tSP-EC3HG7\t货代费\tCNY 7.50\tCNY 7.50\nUIQA532-FEE-05\t未付款\tUIQA530 测试货代 05\tSP-MND8H3\t货代费\tCNY 8.50\tCNY 8.50\nUIQA532-FEE-06\t未付款\tUIQA530 测试货代 06\tSP-ZHMZR9\t货代费\tCNY 9.50\tCNY 9.50\nUIQA532-FEE-07\t未付款\tUIQA530 测试货代 07\tSP-DVAZ2K\t货代费\tCNY 10.50\tCNY 10.50\nUIQA532-FEE-08\t未付款\tUIQA530 测试货代 08\tSP-4UMZYZ\t货代费\tCNY 11.50\tCNY 11.50\nUIQA532-FEE-09\t未付款\tUIQA530 测试货代 09\tSP-HMZF9H\t货代费\tCNY 12.50\tCNY 12.50\nUIQA532-FEE-10\t未付款\tUIQA530 测试货代 10\tSP-G8P827\t货代费\tCNY 13.50\tCNY 13.50\nUIQA532-FEE-11\t未付款\tUIQA530 测试货代 11\tSP-R3NQK3\t货代费\tCNY 14.50\tCNY 14.50\nUIQA532-FEE-12\t未付款\tUIQA530 测试货代 12\tSP-R7P752\t货代费\tCNY 15.50\tCNY 15.50\nUIQA532-FEE-13\t未付款\tUIQA530 测试货代 13\tSP-X6TTHZ\t货代费\tCNY 16.50\tCNY 16.50\nUIQA532-FEE-14\t未付款\tUIQA530 测试货代 14\tSP-R37WVJ\t货代费\tCNY 17.50\tCNY 17.50\nUIQA532-FEE-15\t未付款\tUIQA530 测试货代 15\tSP-U4482H\t货代费\tCNY 18.50\tCNY 18.50\nUIQA532-FEE-16\t未付款\tUIQA530 测试货代 16\tSP-A75N36\t货代费\tCNY 19.50\tCNY 19.50\nUIQA532-FEE-17\t未付款\tUIQA530 测试货代 17\tSP-JA8WMC\t货代费\tCNY 20.50\tCNY 20.50\nUIQA532-FEE-18\t未付款\tUIQA530 测试货代 18\tSP-YWMCP6\t货代费\tCNY 21.50\tCNY 21.50\nUIQA532-FEE-19\t未付款\tUIQA530 测试货代 19\tSP-RWN87H\t货代费\tCNY 22.50\tCNY 22.50\nUIQA532-FEE-20\t未付款\tUIQA530 测试货代 20\tSP-9HDSMZ\t货代费\tCNY 23.50\tCNY 23.50\nUIQA532-FEE-21\t未付款\tUIQA530 测试货代 21\tSP-JG7DDW\t货代费\tCNY 24.50\tCNY 24.50\n共 21 条\n1\n50 条/页\n应付费用查询\n应付费用搜索\n应付状态\n全部状态\n费用类型\n全部类型\n合作伙伴标识\n出运单号\n查询\n费用发票\t合作伙伴\t出运单\t费用类型\t发票金额\t已付费\t应付余额\t状态\n\n费用发票\n\t\n合作伙伴\n\t\n出运单\n\t\n费用类型\n\t\n发票金额\n\t\n已付费\n\t\n应付余额\n\t\n状态\n\nUIQA532-FEE-01\tUIQA530 测试货代 01\tSP-E3S5WZ\t货代费\tCNY 4.50\tCNY 0.00\tCNY 4.50\t未付款\nUIQA532-FEE-02\tUIQA530 测试货代 02\tSP-57E9J4\t货代费\tCNY 5.50\tCNY 0.00\tCNY 5.50\t未付款\nUIQA532-FEE-03\tUIQA530 测试货代 03\tSP-2EFUKA\t货代费\tCNY 6.50\tCNY 0.00\tCNY 6.50\t未付款\nUIQA532-FEE-04\tUIQA530 测试货代 04\tSP-EC3HG7\t货代费\tCNY 7.50\tCNY 0.00\tCNY 7.50\t未付款\nUIQA532-FEE-05\tUIQA530 测试货代 05\tSP-MND8H3\t货代费\tCNY 8.50\tCNY 0.00\tCNY 8.50\t未付款\nUIQA532-FEE-06\tUIQA530 测试货代 06\tSP-ZHMZR9\t货代费\tCNY 9.50\tCNY 0.00\tCNY 9.50\t未付款\nUIQA532-FEE-07\tUIQA530 测试货代 07\tSP-DVAZ2K\t货代费\tCNY 10.50\tCNY 0.00\tCNY 10.50\t未付款\nUIQA532-FEE-08\tUIQA530 测试货代 08\tSP-4UMZYZ\t货代费\tCNY 11.50\tCNY 0.00\tCNY 11.50\t未付款\nUIQA532-FEE-09\tUIQA530 测试货代 09\tSP-HMZF9H\t货代费\tCNY 12.50\tCNY 0.00\tCNY 12.50\t未付款\nUIQA532-FEE-10\tUIQA530 测试货代 10\tSP-G8P827\t货代费\tCNY 13.50\tCNY 0.00\tCNY 13.50\t未付款\nUIQA532-FEE-11\tUIQA530 测试货代 11\tSP-R3NQK3\t货代费\tCNY 14.50\tCNY 0.00\tCNY 14.50\t未付款\nUIQA532-FEE-12\tUIQA530 测试货代 12\tSP-R7P752\t货代费\tCNY 15.50\tCNY 0.00\tCNY 15.50\t未付款\nUIQA532-FEE-13\tUIQA530 测试货代 13\tSP-X6TTHZ\t货代费\tCNY 16.50\tCNY 0.00\tCNY 16.50\t未付款\nUIQA532-FEE-14\tUIQA530 测试货代 14\tSP-R37WVJ\t货代费\tCNY 17.50\tCNY 0.00\tCNY 17.50\t未付款\nUIQA532-FEE-15\tUIQA530 测试货代 15\tSP-U4482H\t货代费\tCNY 18.50\tCNY 0.00\tCNY 18.50\t未付款\nUIQA532-FEE-16\tUIQA530 测试货代 16\tSP-A75N36\t货代费\tCNY 19.50\tCNY 0.00\tCNY 19.50\t未付款\nUIQA532-FEE-17\tUIQA530 测试货代 17\tSP-JA8WMC\t货代费\tCNY 20.50\tCNY 0.00\tCNY 20.50\t未付款\nUIQA532-FEE-18\tUIQA530 测试货代 18\tSP-YWMCP6\t货代费\tCNY 21.50\tCNY 0.00\tCNY 21.50\t未付款\nUIQA532-FEE-19\tUIQA530 测试货代 19\tSP-RWN87H\t货代费\tCNY 22.50\tCNY 0.00\tCNY 22.50\t未付款\nUIQA532-FEE-20\tUIQA530 测试货代 20\tSP-9HDSMZ\t货代费\tCNY 23.50\tCNY 0.00\tCNY 23.50\t未付款\nUIQA532-FEE-21\tUIQA530 测试货代 21\tSP-JG7DDW\t货代费\tCNY 24.50\tCNY 0.00\tCNY 24.50\t未付款\n共 21 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "65",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "发票登记",
+          false
+        ],
+        [
+          "UIQA532-FEE-01",
+          false
+        ],
+        [
+          "UIQA532-FEE-02",
+          false
+        ],
+        [
+          "UIQA532-FEE-03",
+          false
+        ],
+        [
+          "UIQA532-FEE-04",
+          false
+        ],
+        [
+          "UIQA532-FEE-05",
+          false
+        ],
+        [
+          "UIQA532-FEE-06",
+          false
+        ],
+        [
+          "UIQA532-FEE-07",
+          false
+        ],
+        [
+          "UIQA532-FEE-08",
+          false
+        ],
+        [
+          "UIQA532-FEE-09",
+          false
+        ],
+        [
+          "UIQA532-FEE-10",
+          false
+        ],
+        [
+          "UIQA532-FEE-11",
+          false
+        ],
+        [
+          "UIQA532-FEE-12",
+          false
+        ],
+        [
+          "UIQA532-FEE-13",
+          false
+        ],
+        [
+          "UIQA532-FEE-14",
+          false
+        ],
+        [
+          "UIQA532-FEE-15",
+          false
+        ],
+        [
+          "UIQA532-FEE-16",
+          false
+        ],
+        [
+          "UIQA532-FEE-17",
+          false
+        ],
+        [
+          "UIQA532-FEE-18",
+          false
+        ],
+        [
+          "UIQA532-FEE-19",
+          false
+        ],
+        [
+          "UIQA532-FEE-20",
+          false
+        ],
+        [
+          "UIQA532-FEE-21",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "费用发票",
+            "状态",
+            "合作伙伴",
+            "出运单",
+            "费用类型",
+            "发票金额",
+            "未付"
+          ],
+          "rows": [
+            "UIQA532-FEE-01 未付款 UIQA530 测试货代 01 SP-E3S5WZ 货代费 CNY 4.50 CNY 4.50",
+            "UIQA532-FEE-02 未付款 UIQA530 测试货代 02 SP-57E9J4 货代费 CNY 5.50 CNY 5.50",
+            "UIQA532-FEE-03 未付款 UIQA530 测试货代 03 SP-2EFUKA 货代费 CNY 6.50 CNY 6.50",
+            "UIQA532-FEE-04 未付款 UIQA530 测试货代 04 SP-EC3HG7 货代费 CNY 7.50 CNY 7.50",
+            "UIQA532-FEE-05 未付款 UIQA530 测试货代 05 SP-MND8H3 货代费 CNY 8.50 CNY 8.50",
+            "UIQA532-FEE-06 未付款 UIQA530 测试货代 06 SP-ZHMZR9 货代费 CNY 9.50 CNY 9.50",
+            "UIQA532-FEE-07 未付款 UIQA530 测试货代 07 SP-DVAZ2K 货代费 CNY 10.50 CNY 10.50",
+            "UIQA532-FEE-08 未付款 UIQA530 测试货代 08 SP-4UMZYZ 货代费 CNY 11.50 CNY 11.50",
+            "UIQA532-FEE-09 未付款 UIQA530 测试货代 09 SP-HMZF9H 货代费 CNY 12.50 CNY 12.50",
+            "UIQA532-FEE-10 未付款 UIQA530 测试货代 10 SP-G8P827 货代费 CNY 13.50 CNY 13.50",
+            "UIQA532-FEE-11 未付款 UIQA530 测试货代 11 SP-R3NQK3 货代费 CNY 14.50 CNY 14.50",
+            "UIQA532-FEE-12 未付款 UIQA530 测试货代 12 SP-R7P752 货代费 CNY 15.50 CNY 15.50",
+            "UIQA532-FEE-13 未付款 UIQA530 测试货代 13 SP-X6TTHZ 货代费 CNY 16.50 CNY 16.50",
+            "UIQA532-FEE-14 未付款 UIQA530 测试货代 14 SP-R37WVJ 货代费 CNY 17.50 CNY 17.50",
+            "UIQA532-FEE-15 未付款 UIQA530 测试货代 15 SP-U4482H 货代费 CNY 18.50 CNY 18.50",
+            "UIQA532-FEE-16 未付款 UIQA530 测试货代 16 SP-A75N36 货代费 CNY 19.50 CNY 19.50",
+            "UIQA532-FEE-17 未付款 UIQA530 测试货代 17 SP-JA8WMC 货代费 CNY 20.50 CNY 20.50",
+            "UIQA532-FEE-18 未付款 UIQA530 测试货代 18 SP-YWMCP6 货代费 CNY 21.50 CNY 21.50",
+            "UIQA532-FEE-19 未付款 UIQA530 测试货代 19 SP-RWN87H 货代费 CNY 22.50 CNY 22.50",
+            "UIQA532-FEE-20 未付款 UIQA530 测试货代 20 SP-9HDSMZ 货代费 CNY 23.50 CNY 23.50",
+            "UIQA532-FEE-21 未付款 UIQA530 测试货代 21 SP-JG7DDW 货代费 CNY 24.50 CNY 24.50"
+          ],
+          "pager": "共 21 条\n1\n50 条/页",
+          "sorting": 0
+        },
+        {
+          "heads": [
+            "费用发票",
+            "合作伙伴",
+            "出运单",
+            "费用类型",
+            "发票金额",
+            "已付费",
+            "应付余额",
+            "状态"
+          ],
+          "rows": [
+            "UIQA532-FEE-01 UIQA530 测试货代 01 SP-E3S5WZ 货代费 CNY 4.50 CNY 0.00 CNY 4.50 未付款",
+            "UIQA532-FEE-02 UIQA530 测试货代 02 SP-57E9J4 货代费 CNY 5.50 CNY 0.00 CNY 5.50 未付款",
+            "UIQA532-FEE-03 UIQA530 测试货代 03 SP-2EFUKA 货代费 CNY 6.50 CNY 0.00 CNY 6.50 未付款",
+            "UIQA532-FEE-04 UIQA530 测试货代 04 SP-EC3HG7 货代费 CNY 7.50 CNY 0.00 CNY 7.50 未付款",
+            "UIQA532-FEE-05 UIQA530 测试货代 05 SP-MND8H3 货代费 CNY 8.50 CNY 0.00 CNY 8.50 未付款",
+            "UIQA532-FEE-06 UIQA530 测试货代 06 SP-ZHMZR9 货代费 CNY 9.50 CNY 0.00 CNY 9.50 未付款",
+            "UIQA532-FEE-07 UIQA530 测试货代 07 SP-DVAZ2K 货代费 CNY 10.50 CNY 0.00 CNY 10.50 未付款",
+            "UIQA532-FEE-08 UIQA530 测试货代 08 SP-4UMZYZ 货代费 CNY 11.50 CNY 0.00 CNY 11.50 未付款",
+            "UIQA532-FEE-09 UIQA530 测试货代 09 SP-HMZF9H 货代费 CNY 12.50 CNY 0.00 CNY 12.50 未付款",
+            "UIQA532-FEE-10 UIQA530 测试货代 10 SP-G8P827 货代费 CNY 13.50 CNY 0.00 CNY 13.50 未付款",
+            "UIQA532-FEE-11 UIQA530 测试货代 11 SP-R3NQK3 货代费 CNY 14.50 CNY 0.00 CNY 14.50 未付款",
+            "UIQA532-FEE-12 UIQA530 测试货代 12 SP-R7P752 货代费 CNY 15.50 CNY 0.00 CNY 15.50 未付款",
+            "UIQA532-FEE-13 UIQA530 测试货代 13 SP-X6TTHZ 货代费 CNY 16.50 CNY 0.00 CNY 16.50 未付款",
+            "UIQA532-FEE-14 UIQA530 测试货代 14 SP-R37WVJ 货代费 CNY 17.50 CNY 0.00 CNY 17.50 未付款",
+            "UIQA532-FEE-15 UIQA530 测试货代 15 SP-U4482H 货代费 CNY 18.50 CNY 0.00 CNY 18.50 未付款",
+            "UIQA532-FEE-16 UIQA530 测试货代 16 SP-A75N36 货代费 CNY 19.50 CNY 0.00 CNY 19.50 未付款",
+            "UIQA532-FEE-17 UIQA530 测试货代 17 SP-JA8WMC 货代费 CNY 20.50 CNY 0.00 CNY 20.50 未付款",
+            "UIQA532-FEE-18 UIQA530 测试货代 18 SP-YWMCP6 货代费 CNY 21.50 CNY 0.00 CNY 21.50 未付款",
+            "UIQA532-FEE-19 UIQA530 测试货代 19 SP-RWN87H 货代费 CNY 22.50 CNY 0.00 CNY 22.50 未付款",
+            "UIQA532-FEE-20 UIQA530 测试货代 20 SP-9HDSMZ 货代费 CNY 23.50 CNY 0.00 CNY 23.50 未付款",
+            "UIQA532-FEE-21 UIQA530 测试货代 21 SP-JG7DDW 货代费 CNY 24.50 CNY 0.00 CNY 24.50 未付款"
+          ],
+          "pager": "共 21 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "detail": {
+      "url": "http://127.0.0.1:18530/finance/fees/baf6510a-6f3c-49a7-9d3a-bb7242477c4d?returnTo=%2Ffinance%2Ffees",
+      "time": "2026-12-18T11:20:25.998Z",
+      "shot": "screenshots/flow-FEE-1440.png",
+      "info": {
+        "route": "/finance/fees/baf6510a-6f3c-49a7-9d3a-bb7242477c4d?returnTo=%2Ffinance%2Ffees",
+        "size": [
+          1440,
+          900
+        ],
+        "body": "业务模块\n\n付费管理\n65\n付费管理\n付费申请和审批\n当前费用发票\nUIQA532-FEE-01\n费用类型\n货代费\n已付\nCNY 0.00\n未付\nCNY 4.50\n付费申请新增\n付费申请号\n费用发票号\n申请日期\n申请金额\n币种\n申请备注\n审批人\n选择审批人\n新增付费申请\n付费审批\n审批金额\n审批日期\n审批人\n付款账号\n审批备注\n审批付费\n付费申请列表\n申请号\t状态\t费用类型\t合作伙伴\t出运单\t申请金额\t已付\n\n申请号\n\t\n状态\n\t\n费用类型\n\t\n合作伙伴\n\t\n出运单\n\t\n申请金额\n\t\n已付\n\n\n\n暂无数据",
+        "buttons": [
+          [
+            "65",
+            false
+          ],
+          [
+            "系统设置",
+            false
+          ],
+          [
+            "付费管理",
+            false
+          ],
+          [
+            "新增付费申请",
+            true
+          ],
+          [
+            "审批付费",
+            true
+          ]
+        ],
+        "tables": [
+          {
+            "heads": [
+              "申请号",
+              "状态",
+              "费用类型",
+              "合作伙伴",
+              "出运单",
+              "申请金额",
+              "已付"
+            ],
+            "rows": [],
+            "sorting": 0
+          }
+        ]
+      },
+      "dialog": null
+    }
+  },
+  {
+    "t": "tax",
+    "code": "UIQA532-TAX-01",
+    "init": {
+      "route": "/finance/tax",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n核销退税\n65\n核销单列表\n核销单搜索\n进度状态\n全部状态\n提醒状态\n全部提醒\n业务员\n输入关键词搜索\n出运单号\n查询\n领用核销单\n核销单\t状态\t提醒\t出运单\t有效期\t可退税\t已退税\n\n核销单\n\t\n状态\n\t\n提醒\n\t\n出运单\n\t\n有效期\n\t\n可退税\n\t\n已退税\n\n\n\n暂无数据\n\n完成首次录入后，这里会显示对应记录\n\n核销单使用情况查询\n使用情况搜索\n进度状态\n全部状态\n提醒状态\n全部提醒\n出运单号\n查询\n核销单\t出运单\t业务员\t状态\t提醒\t可退税\t已退税\t回单号\t核销编号\n\n核销单\n\t\n出运单\n\t\n业务员\n\t\n状态\n\t\n提醒\n\t\n可退税\n\t\n已退税\n\t\n回单号\n\t\n核销编号\n\n\n\n暂无数据\n\n完成首次录入后，这里会显示对应记录",
+      "buttons": [
+        [
+          "65",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "领用核销单",
+          false
+        ],
+        [
+          "查询",
+          false
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "核销单",
+            "状态",
+            "提醒",
+            "出运单",
+            "有效期",
+            "可退税",
+            "已退税"
+          ],
+          "rows": [],
+          "sorting": 0
+        },
+        {
+          "heads": [
+            "核销单",
+            "出运单",
+            "业务员",
+            "状态",
+            "提醒",
+            "可退税",
+            "已退税",
+            "回单号",
+            "核销编号"
+          ],
+          "rows": [],
+          "sorting": 0
+        }
+      ]
+    }
+  },
+  {
+    "t": "settlement",
+    "code": "UIQA532-ST-01",
+    "init": {
+      "route": "/finance/settlement",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n结算核算\n65\n财务结算列表\n结算搜索\n出运单号\n查询\n新增结算\n锁定结算 21 单\nCNY 4,354.70\n毛利 CNY 1,430.10\n结算单\t出运单\t客户\t结算日\t收入\t采购成本\t退税\t杂费\t合作伙伴费\t手工成本\t毛利\t毛利率\t状态\n\n结算单\n\t\n出运单\n\t\n客户\n\t\n结算日\n\t\n收入\n\t\n采购成本\n\t\n退税\n\t\n杂费\n\t\n合作伙伴费\n\t\n手工成本\n\t\n毛利\n\t\n毛利率\n\t\n状态\n\nFS-2N7HRN\tSP-JG7DDW\tUIQA530 测试客户 21\t2026-12-18\tCNY 313.50\tCNY 189.60\tCNY 0.00\tCNY 0.00\tCNY 24.50\tCNY 0.00\tCNY 99.40\t31.7%\t已锁定\nFS-35523F\tSP-U4482H\tUIQA530 测试客户 15\t2026-12-18\tCNY 249.36\tCNY 150.24\tCNY 0.00\tCNY 0.00\tCNY 18.50\tCNY 0.00\tCNY 80.62\t32.3%\t已锁定\nFS-AFB6JB\tSP-4UMZYZ\tUIQA530 测试客户 08\t2026-12-18\tCNY 175.44\tCNY 105.23\tCNY 0.00\tCNY 0.00\tCNY 11.50\tCNY 0.00\tCNY 58.71\t33.5%\t已锁定\nFS-BW3R6M\tSP-R3NQK3\tUIQA530 测试客户 11\t2026-12-18\tCNY 207.00\tCNY 124.40\tCNY 0.00\tCNY 0.00\tCNY 14.50\tCNY 0.00\tCNY 68.10\t32.9%\t已锁定\nFS-CPZCHA\tSP-X6TTHZ\tUIQA530 测试客户 13\t2026-12-18\tCNY 228.14\tCNY 137.28\tCNY 0.00\tCNY 0.00\tCNY 16.50\tCNY 0.00\tCNY 74.36\t32.6%\t已锁定\nFS-EK2F9A\tSP-YWMCP6\tUIQA530 测试客户 18\t2026-12-18\tCNY 281.34\tCNY 169.83\tCNY 0.00\tCNY 0.00\tCNY 21.50\tCNY 0.00\tCNY 90.01\t32.0%\t已锁定\nFS-EU5M6Z\tSP-R37WVJ\tUIQA530 测试客户 14\t2026-12-18\tCNY 238.74\tCNY 143.75\tCNY 0.00\tCNY 0.00\tCNY 17.50\tCNY 0.00\tCNY 77.49\t32.5%\t已锁定\nFS-JCSBSQ\tSP-E3S5WZ\tUIQA530 测试客户 01\t2026-12-18\tCNY 102.50\tCNY 61.20\tCNY 0.00\tCNY 0.00\tCNY 4.50\tCNY 0.00\tCNY 36.80\t35.9%\t已锁定\nFS-JRKXKZ\tSP-HMZF9H\tUIQA530 测试客户 09\t2026-12-18\tCNY 185.94\tCNY 111.60\tCNY 0.00\tCNY 0.00\tCNY 12.50\tCNY 0.00\tCNY 61.84\t33.3%\t已锁定\nFS-N44P22\tSP-JA8WMC\tUIQA530 测试客户 17\t2026-12-18\tCNY 270.66\tCNY 163.28\tCNY 0.00\tCNY 0.00\tCNY 20.50\tCNY 0.00\tCNY 86.88\t32.1%\t已锁定\nFS-NGQ5EW\tSP-RWN87H\tUIQA530 测试客户 19\t2026-12-18\tCNY 292.04\tCNY 176.40\tCNY 0.00\tCNY 0.00\tCNY 22.50\tCNY 0.00\tCNY 93.14\t31.9%\t已锁定\nFS-P5X7A5\tSP-R7P752\tUIQA530 测试客户 12\t2026-12-18\tCNY 217.56\tCNY 130.83\tCNY 0.00\tCNY 0.00\tCNY 15.50\tCNY 0.00\tCNY 71.23\t32.7%\t已锁定\nFS-PHGV5K\tSP-ZHMZR9\tUIQA530 测试客户 06\t2026-12-18\tCNY 154.50\tCNY 92.55\tCNY 0.00\tCNY 0.00\tCNY 9.50\tCNY 0.00\tCNY 52.45\t34.0%\t已锁定\nFS-PPRJRW\tSP-G8P827\tUIQA530 测试客户 10\t2026-12-18\tCNY 196.46\tCNY 117.99\tCNY 0.00\tCNY 0.00\tCNY 13.50\tCNY 0.00\tCNY 64.97\t33.1%\t已锁定\nFS-PT9QVC\tSP-EC3HG7\tUIQA530 测试客户 04\t2026-12-18\tCNY 133.64\tCNY 79.95\tCNY 0.00\tCNY 0.00\tCNY 7.50\tCNY 0.00\tCNY 46.19\t34.6%\t已锁定\nFS-PTEB7J\tSP-2EFUKA\tUIQA530 测试客户 03\t2026-12-18\tCNY 123.24\tCNY 73.68\tCNY 0.00\tCNY 0.00\tCNY 6.50\tCNY 0.00\tCNY 43.06\t34.9%\t已锁定\nFS-T2A626\tSP-A75N36\tUIQA530 测试客户 16\t2026-12-18\tCNY 260.00\tCNY 156.75\tCNY 0.00\tCNY 0.00\tCNY 19.50\tCNY 0.00\tCNY 83.75\t32.2%\t已锁定\nFS-W4RSVR\tSP-MND8H3\tUIQA530 测试客户 05\t2026-12-18\tCNY 144.06\tCNY 86.24\tCNY 0.00\tCNY 0.00\tCNY 8.50\tCNY 0.00\tCNY 49.32\t34.2%\t已锁定\nFS-XFGD9H\tSP-9HDSMZ\tUIQA530 测试客户 20\t2026-12-18\tCNY 302.76\tCNY 182.99\tCNY 0.00\tCNY 0.00\tCNY 23.50\tCNY 0.00\tCNY 96.27\t31.8%\t已锁定\nFS-Y6PZP7\tSP-57E9J4\tUIQA530 测试客户 02\t2026-12-18\tCNY 112.86\tCNY 67.43\tCNY 0.00\tCNY 0.00\tCNY 5.50\tCNY 0.00\tCNY 39.93\t35.4%\t已锁定\nFS-YPAXJB\tSP-DVAZ2K\tUIQA530 测试客户 07\t2026-12-18\tCNY 164.96\tCNY 98.88\tCNY 0.00\tCNY 0.00\tCNY 10.50\tCNY 0.00\tCNY 55.58\t33.7%\t已锁定\n共 21 条\n1\n50 条/页\n利润核算表\n核算搜索\n出运单号\n查询\n核算单票 21 单\nCNY 1,430.10\n按结算锁定口径展开成本明细\n\t结算单\t出运单\t客户\t收入\t总成本\t退税\t毛利\t毛利率\n\n \n\t\n结算单\n\t\n出运单\n\t\n客户\n\t\n收入\n\t\n总成本\n\t\n退税\n\t\n毛利\n\t\n毛利率\n\n\tFS-2N7HRN\tSP-JG7DDW\tUIQA530 测试客户 21\tCNY 313.50\tCNY 214.10\tCNY 0.00\tCNY 99.40\t31.7%\n\tFS-35523F\tSP-U4482H\tUIQA530 测试客户 15\tCNY 249.36\tCNY 168.74\tCNY 0.00\tCNY 80.62\t32.3%\n\tFS-AFB6JB\tSP-4UMZYZ\tUIQA530 测试客户 08\tCNY 175.44\tCNY 116.73\tCNY 0.00\tCNY 58.71\t33.5%\n\tFS-BW3R6M\tSP-R3NQK3\tUIQA530 测试客户 11\tCNY 207.00\tCNY 138.90\tCNY 0.00\tCNY 68.10\t32.9%\n\tFS-CPZCHA\tSP-X6TTHZ\tUIQA530 测试客户 13\tCNY 228.14\tCNY 153.78\tCNY 0.00\tCNY 74.36\t32.6%\n\tFS-EK2F9A\tSP-YWMCP6\tUIQA530 测试客户 18\tCNY 281.34\tCNY 191.33\tCNY 0.00\tCNY 90.01\t32.0%\n\tFS-EU5M6Z\tSP-R37WVJ\tUIQA530 测试客户 14\tCNY 238.74\tCNY 161.25\tCNY 0.00\tCNY 77.49\t32.5%\n\tFS-JCSBSQ\tSP-E3S5WZ\tUIQA530 测试客户 01\tCNY 102.50\tCNY 65.70\tCNY 0.00\tCNY 36.80\t35.9%\n\tFS-JRKXKZ\tSP-HMZF9H\tUIQA530 测试客户 09\tCNY 185.94\tCNY 124.10\tCNY 0.00\tCNY 61.84\t33.3%\n\tFS-N44P22\tSP-JA8WMC\tUIQA530 测试客户 17\tCNY 270.66\tCNY 183.78\tCNY 0.00\tCNY 86.88\t32.1%\n\tFS-NGQ5EW\tSP-RWN87H\tUIQA530 测试客户 19\tCNY 292.04\tCNY 198.90\tCNY 0.00\tCNY 93.14\t31.9%\n\tFS-P5X7A5\tSP-R7P752\tUIQA530 测试客户 12\tCNY 217.56\tCNY 146.33\tCNY 0.00\tCNY 71.23\t32.7%\n\tFS-PHGV5K\tSP-ZHMZR9\tUIQA530 测试客户 06\tCNY 154.50\tCNY 102.05\tCNY 0.00\tCNY 52.45\t34.0%\n\tFS-PPRJRW\tSP-G8P827\tUIQA530 测试客户 10\tCNY 196.46\tCNY 131.49\tCNY 0.00\tCNY 64.97\t33.1%\n\tFS-PT9QVC\tSP-EC3HG7\tUIQA530 测试客户 04\tCNY 133.64\tCNY 87.45\tCNY 0.00\tCNY 46.19\t34.6%\n\tFS-PTEB7J\tSP-2EFUKA\tUIQA530 测试客户 03\tCNY 123.24\tCNY 80.18\tCNY 0.00\tCNY 43.06\t34.9%\n\tFS-T2A626\tSP-A75N36\tUIQA530 测试客户 16\tCNY 260.00\tCNY 176.25\tCNY 0.00\tCNY 8",
+      "buttons": [
+        [
+          "65",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "新增结算",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "结算单",
+            "出运单",
+            "客户",
+            "结算日",
+            "收入",
+            "采购成本",
+            "退税",
+            "杂费",
+            "合作伙伴费",
+            "手工成本",
+            "毛利",
+            "毛利率",
+            "状态"
+          ],
+          "rows": [
+            "FS-2N7HRN SP-JG7DDW UIQA530 测试客户 21 2026-12-18 CNY 313.50 CNY 189.60 CNY 0.00 CNY 0.00 CNY 24.50 CNY 0.00 CNY 99.40 31.7% 已锁定",
+            "FS-35523F SP-U4482H UIQA530 测试客户 15 2026-12-18 CNY 249.36 CNY 150.24 CNY 0.00 CNY 0.00 CNY 18.50 CNY 0.00 CNY 80.62 32.3% 已锁定",
+            "FS-AFB6JB SP-4UMZYZ UIQA530 测试客户 08 2026-12-18 CNY 175.44 CNY 105.23 CNY 0.00 CNY 0.00 CNY 11.50 CNY 0.00 CNY 58.71 33.5% 已锁定",
+            "FS-BW3R6M SP-R3NQK3 UIQA530 测试客户 11 2026-12-18 CNY 207.00 CNY 124.40 CNY 0.00 CNY 0.00 CNY 14.50 CNY 0.00 CNY 68.10 32.9% 已锁定",
+            "FS-CPZCHA SP-X6TTHZ UIQA530 测试客户 13 2026-12-18 CNY 228.14 CNY 137.28 CNY 0.00 CNY 0.00 CNY 16.50 CNY 0.00 CNY 74.36 32.6% 已锁定",
+            "FS-EK2F9A SP-YWMCP6 UIQA530 测试客户 18 2026-12-18 CNY 281.34 CNY 169.83 CNY 0.00 CNY 0.00 CNY 21.50 CNY 0.00 CNY 90.01 32.0% 已锁定",
+            "FS-EU5M6Z SP-R37WVJ UIQA530 测试客户 14 2026-12-18 CNY 238.74 CNY 143.75 CNY 0.00 CNY 0.00 CNY 17.50 CNY 0.00 CNY 77.49 32.5% 已锁定",
+            "FS-JCSBSQ SP-E3S5WZ UIQA530 测试客户 01 2026-12-18 CNY 102.50 CNY 61.20 CNY 0.00 CNY 0.00 CNY 4.50 CNY 0.00 CNY 36.80 35.9% 已锁定",
+            "FS-JRKXKZ SP-HMZF9H UIQA530 测试客户 09 2026-12-18 CNY 185.94 CNY 111.60 CNY 0.00 CNY 0.00 CNY 12.50 CNY 0.00 CNY 61.84 33.3% 已锁定",
+            "FS-N44P22 SP-JA8WMC UIQA530 测试客户 17 2026-12-18 CNY 270.66 CNY 163.28 CNY 0.00 CNY 0.00 CNY 20.50 CNY 0.00 CNY 86.88 32.1% 已锁定",
+            "FS-NGQ5EW SP-RWN87H UIQA530 测试客户 19 2026-12-18 CNY 292.04 CNY 176.40 CNY 0.00 CNY 0.00 CNY 22.50 CNY 0.00 CNY 93.14 31.9% 已锁定",
+            "FS-P5X7A5 SP-R7P752 UIQA530 测试客户 12 2026-12-18 CNY 217.56 CNY 130.83 CNY 0.00 CNY 0.00 CNY 15.50 CNY 0.00 CNY 71.23 32.7% 已锁定",
+            "FS-PHGV5K SP-ZHMZR9 UIQA530 测试客户 06 2026-12-18 CNY 154.50 CNY 92.55 CNY 0.00 CNY 0.00 CNY 9.50 CNY 0.00 CNY 52.45 34.0% 已锁定",
+            "FS-PPRJRW SP-G8P827 UIQA530 测试客户 10 2026-12-18 CNY 196.46 CNY 117.99 CNY 0.00 CNY 0.00 CNY 13.50 CNY 0.00 CNY 64.97 33.1% 已锁定",
+            "FS-PT9QVC SP-EC3HG7 UIQA530 测试客户 04 2026-12-18 CNY 133.64 CNY 79.95 CNY 0.00 CNY 0.00 CNY 7.50 CNY 0.00 CNY 46.19 34.6% 已锁定",
+            "FS-PTEB7J SP-2EFUKA UIQA530 测试客户 03 2026-12-18 CNY 123.24 CNY 73.68 CNY 0.00 CNY 0.00 CNY 6.50 CNY 0.00 CNY 43.06 34.9% 已锁定",
+            "FS-T2A626 SP-A75N36 UIQA530 测试客户 16 2026-12-18 CNY 260.00 CNY 156.75 CNY 0.00 CNY 0.00 CNY 19.50 CNY 0.00 CNY 83.75 32.2% 已锁定",
+            "FS-W4RSVR SP-MND8H3 UIQA530 测试客户 05 2026-12-18 CNY 144.06 CNY 86.24 CNY 0.00 CNY 0.00 CNY 8.50 CNY 0.00 CNY 49.32 34.2% 已锁定",
+            "FS-XFGD9H SP-9HDSMZ UIQA530 测试客户 20 2026-12-18 CNY 302.76 CNY 182.99 CNY 0.00 CNY 0.00 CNY 23.50 CNY 0.00 CNY 96.27 31.8% 已锁定",
+            "FS-Y6PZP7 SP-57E9J4 UIQA530 测试客户 02 2026-12-18 CNY 112.86 CNY 67.43 CNY 0.00 CNY 0.00 CNY 5.50 CNY 0.00 CNY 39.93 35.4% 已锁定",
+            "FS-YPAXJB SP-DVAZ2K UIQA530 测试客户 07 2026-12-18 CNY 164.96 CNY 98.88 CNY 0.00 CNY 0.00 CNY 10.50 CNY 0.00 CNY 55.58 33.7% 已锁定"
+          ],
+          "pager": "共 21 条\n1\n50 条/页",
+          "sorting": 0
+        },
+        {
+          "heads": [
+            "",
+            "结算单",
+            "出运单",
+            "客户",
+            "收入",
+            "总成本",
+            "退税",
+            "毛利",
+            "毛利率"
+          ],
+          "rows": [
+            "FS-2N7HRN SP-JG7DDW UIQA530 测试客户 21 CNY 313.50 CNY 214.10 CNY 0.00 CNY 99.40 31.7%",
+            "FS-35523F SP-U4482H UIQA530 测试客户 15 CNY 249.36 CNY 168.74 CNY 0.00 CNY 80.62 32.3%",
+            "FS-AFB6JB SP-4UMZYZ UIQA530 测试客户 08 CNY 175.44 CNY 116.73 CNY 0.00 CNY 58.71 33.5%",
+            "FS-BW3R6M SP-R3NQK3 UIQA530 测试客户 11 CNY 207.00 CNY 138.90 CNY 0.00 CNY 68.10 32.9%",
+            "FS-CPZCHA SP-X6TTHZ UIQA530 测试客户 13 CNY 228.14 CNY 153.78 CNY 0.00 CNY 74.36 32.6%",
+            "FS-EK2F9A SP-YWMCP6 UIQA530 测试客户 18 CNY 281.34 CNY 191.33 CNY 0.00 CNY 90.01 32.0%",
+            "FS-EU5M6Z SP-R37WVJ UIQA530 测试客户 14 CNY 238.74 CNY 161.25 CNY 0.00 CNY 77.49 32.5%",
+            "FS-JCSBSQ SP-E3S5WZ UIQA530 测试客户 01 CNY 102.50 CNY 65.70 CNY 0.00 CNY 36.80 35.9%",
+            "FS-JRKXKZ SP-HMZF9H UIQA530 测试客户 09 CNY 185.94 CNY 124.10 CNY 0.00 CNY 61.84 33.3%",
+            "FS-N44P22 SP-JA8WMC UIQA530 测试客户 17 CNY 270.66 CNY 183.78 CNY 0.00 CNY 86.88 32.1%",
+            "FS-NGQ5EW SP-RWN87H UIQA530 测试客户 19 CNY 292.04 CNY 198.90 CNY 0.00 CNY 93.14 31.9%",
+            "FS-P5X7A5 SP-R7P752 UIQA530 测试客户 12 CNY 217.56 CNY 146.33 CNY 0.00 CNY 71.23 32.7%",
+            "FS-PHGV5K SP-ZHMZR9 UIQA530 测试客户 06 CNY 154.50 CNY 102.05 CNY 0.00 CNY 52.45 34.0%",
+            "FS-PPRJRW SP-G8P827 UIQA530 测试客户 10 CNY 196.46 CNY 131.49 CNY 0.00 CNY 64.97 33.1%",
+            "FS-PT9QVC SP-EC3HG7 UIQA530 测试客户 04 CNY 133.64 CNY 87.45 CNY 0.00 CNY 46.19 34.6%",
+            "FS-PTEB7J SP-2EFUKA UIQA530 测试客户 03 CNY 123.24 CNY 80.18 CNY 0.00 CNY 43.06 34.9%",
+            "FS-T2A626 SP-A75N36 UIQA530 测试客户 16 CNY 260.00 CNY 176.25 CNY 0.00 CNY 83.75 32.2%",
+            "FS-W4RSVR SP-MND8H3 UIQA530 测试客户 05 CNY 144.06 CNY 94.74 CNY 0.00 CNY 49.32 34.2%",
+            "FS-XFGD9H SP-9HDSMZ UIQA530 测试客户 20 CNY 302.76 CNY 206.49 CNY 0.00 CNY 96.27 31.8%",
+            "FS-Y6PZP7 SP-57E9J4 UIQA530 测试客户 02 CNY 112.86 CNY 72.93 CNY 0.00 CNY 39.93 35.4%",
+            "FS-YPAXJB SP-DVAZ2K UIQA530 测试客户 07 CNY 164.96 CNY 109.38 CNY 0.00 CNY 55.58 33.7%"
+          ],
+          "pager": "共 21 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    }
+  }
+]

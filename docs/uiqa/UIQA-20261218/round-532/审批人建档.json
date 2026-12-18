@@ -1,0 +1,41 @@
+{
+  "fields": [
+    [
+      "用户名",
+      "用户名",
+      "organization-user-username",
+      "text",
+      false,
+      "uiqa532_reviewer"
+    ],
+    [
+      "姓名",
+      "姓名",
+      "organization-user-display-name",
+      "text",
+      false,
+      "UIQA532 测试审批人"
+    ],
+    [
+      "部门",
+      null,
+      "organization-user-department",
+      "search",
+      false,
+      "管理部"
+    ],
+    [
+      "账号启用",
+      "账号启用",
+      "",
+      "checkbox",
+      false,
+      true
+    ]
+  ],
+  "roles": [
+    "UIQA532 测试审批"
+  ],
+  "shot": "screenshots/reviewer-form-1440.png",
+  "build": "index-CFy18dfB.js"
+}

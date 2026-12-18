@@ -1,0 +1,1508 @@
+[
+  {
+    "route": "/warehouse/outbound-plans",
+    "body": {
+      "route": "/warehouse/outbound-plans",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n出库计划\n63\n出库计划\n0\n待安排\n0\n已排库位\n0\n待出库数量\n0.00\n发货来源\n0\n出库计划\n计划搜索\n出库状态\n全部状态\n出库类型\n全部类型\n来源类型\n全部来源\n客户\n输入客户编号或名称\n来源单\n按来源单号搜索\n查询\n生成/排库位\n计划号\t状态\t类型\t来源单\t客户\t计划出库日\t数量\t入口\n\n计划号\n\t\n状态\n\t\n类型\n\t\n来源单\n\t\n客户\n\t\n计划出库日\n\t\n数量\n\t\n入口\n\n\n\n暂无数据\n\n完成首次录入后，这里会显示对应记录",
+      "buttons": [
+        [
+          "63",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "生成/排库位",
+          false
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "计划号",
+            "状态",
+            "类型",
+            "来源单",
+            "客户",
+            "计划出库日",
+            "数量",
+            "入口"
+          ],
+          "rows": [],
+          "sorting": 0
+        }
+      ]
+    },
+    "modal": {
+      "url": "http://127.0.0.1:18530/warehouse/outbound-plans",
+      "time": "2026-12-18T11:08:12.457Z",
+      "shot": "screenshots/check-warehouse-outbound-plans-1440.png",
+      "info": {
+        "route": "/warehouse/outbound-plans",
+        "size": [
+          1440,
+          900
+        ],
+        "body": "业务模块\n\n出库计划\n63\n出库计划\n0\n待安排\n0\n已排库位\n0\n待出库数量\n0.00\n发货来源\n0\n出库计划\n计划搜索\n出库状态\n全部状态\n出库类型\n全部类型\n来源类型\n全部来源\n客户\n输入客户编号或名称\n来源单\n按来源单号搜索\n查询\n生成/排库位\n计划号\t状态\t类型\t来源单\t客户\t计划出库日\t数量\t入口\n\n计划号\n\t\n状态\n\t\n类型\n\t\n来源单\n\t\n客户\n\t\n计划出库日\n\t\n数量\n\t\n入口\n\n\n\n暂无数据\n\n完成首次录入后，这里会显示对应记录",
+        "buttons": [
+          [
+            "63",
+            false
+          ],
+          [
+            "系统设置",
+            false
+          ],
+          [
+            "查询",
+            false
+          ],
+          [
+            "生成/排库位",
+            false
+          ]
+        ],
+        "tables": [
+          {
+            "heads": [
+              "计划号",
+              "状态",
+              "类型",
+              "来源单",
+              "客户",
+              "计划出库日",
+              "数量",
+              "入口"
+            ],
+            "rows": [],
+            "sorting": 0
+          }
+        ],
+        "dialog": "出库计划生成和排库位\n计划生成和排库位\n从发货计划生成\n发货计划\n选择已审批发货计划\n出库类型\n成品出库\n计划出库日\n生成出库计划\n库位预安排\n计划出库日\n仓库\n按仓库名称选择\n库位\n按库位名称选择\n\n先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。\n\n经办人\n保存库位安排"
+      },
+      "dialog": {
+        "text": "出库计划生成和排库位\n计划生成和排库位\n从发货计划生成\n发货计划\n选择已审批发货计划\n出库类型\n成品出库\n计划出库日\n生成出库计划\n库位预安排\n计划出库日\n仓库\n按仓库名称选择\n库位\n按库位名称选择\n\n先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。\n\n经办人\n保存库位安排",
+        "fields": [
+          [
+            "发货计划",
+            null,
+            "outbound-plan-shipment-id",
+            "search",
+            false,
+            "选择已审批发货计划"
+          ],
+          [
+            "出库类型",
+            null,
+            "outbound-plan-type",
+            "search",
+            false,
+            "成品出库"
+          ],
+          [
+            "计划出库日",
+            null,
+            "outbound-plan-date",
+            "date",
+            false,
+            ""
+          ],
+          [
+            "计划出库日",
+            null,
+            "outbound-schedule-date",
+            "date",
+            false,
+            "2026-12-25"
+          ],
+          [
+            "仓库",
+            "仓库",
+            "outbound-warehouse-id",
+            "search",
+            false,
+            "按仓库名称选择"
+          ],
+          [
+            "库位",
+            "库位",
+            "outbound-location-id",
+            "search",
+            true,
+            "按库位名称选择"
+          ],
+          [
+            "经办人",
+            null,
+            "outbound-operator-name",
+            "text",
+            false,
+            ""
+          ]
+        ],
+        "buttons": [
+          [
+            "",
+            false,
+            "button"
+          ],
+          [
+            "生成出库计划",
+            true,
+            "submit"
+          ],
+          [
+            "保存库位安排",
+            true,
+            "submit"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "route": "/warehouse/outbound-orders",
+    "body": {
+      "route": "/warehouse/outbound-orders",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n货物出库\n63\n出库单\n0\n草稿\n0\n待审批\n0\n已出库\n0\n出库数量\n0.00\n可用库存（库存查询）\n0.00\n\n库存数量按库存搜索条件统计，不随单据筛选变化。\n\n出库单\n出库搜索\n单据状态\n全部状态\n出库模式\n全部模式\n出库类型\n全部类型\n客户\n输入客户编号或名称\n来源单\n按来源单号搜索\n查询\n生成/审批出库单\n出库单\t状态\t模式\t出库类型\t来源单\t客户\t出库日\t数量\t入口\n\n出库单\n\t\n状态\n\t\n模式\n\t\n出库类型\n\t\n来源单\n\t\n客户\n\t\n出库日\n\t\n数量\n\t\n入口\n\n\n\n暂无数据\n\n完成首次录入后，这里会显示对应记录",
+      "buttons": [
+        [
+          "63",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "生成/审批出库单",
+          false
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "出库单",
+            "状态",
+            "模式",
+            "出库类型",
+            "来源单",
+            "客户",
+            "出库日",
+            "数量",
+            "入口"
+          ],
+          "rows": [],
+          "sorting": 0
+        }
+      ]
+    },
+    "modal": {
+      "url": "http://127.0.0.1:18530/warehouse/outbound-orders",
+      "time": "2026-12-18T11:08:16.180Z",
+      "shot": "screenshots/check-warehouse-outbound-orders-1440.png",
+      "info": {
+        "route": "/warehouse/outbound-orders",
+        "size": [
+          1440,
+          900
+        ],
+        "body": "业务模块\n\n货物出库\n63\n出库单\n0\n草稿\n0\n待审批\n0\n已出库\n0\n出库数量\n0.00\n可用库存（库存查询）\n0.00\n\n库存数量按库存搜索条件统计，不随单据筛选变化。\n\n出库单\n出库搜索\n单据状态\n全部状态\n出库模式\n全部模式\n出库类型\n全部类型\n客户\n输入客户编号或名称\n来源单\n按来源单号搜索\n查询\n生成/审批出库单\n出库单\t状态\t模式\t出库类型\t来源单\t客户\t出库日\t数量\t入口\n\n出库单\n\t\n状态\n\t\n模式\n\t\n出库类型\n\t\n来源单\n\t\n客户\n\t\n出库日\n\t\n数量\n\t\n入口\n\n\n\n暂无数据\n\n完成首次录入后，这里会显示对应记录",
+        "buttons": [
+          [
+            "63",
+            false
+          ],
+          [
+            "系统设置",
+            false
+          ],
+          [
+            "查询",
+            false
+          ],
+          [
+            "生成/审批出库单",
+            false
+          ]
+        ],
+        "tables": [
+          {
+            "heads": [
+              "出库单",
+              "状态",
+              "模式",
+              "出库类型",
+              "来源单",
+              "客户",
+              "出库日",
+              "数量",
+              "入口"
+            ],
+            "rows": [],
+            "sorting": 0
+          }
+        ],
+        "dialog": "出库单生成和审批\n出库登记\n从出库计划生成\n出库计划\n选择出库计划\n暂无可生成出库单的计划，请先在出库计划中安排有效计划。\n出库单号\n出库模式\n正式出库\n出库日期\n仓库\n输入关键词搜索\n库位\n输入关键词搜索\n\n先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。\n\n经办人\n异常原因\n生成出库单\n提交和审批\n提交审批\n审批人\n审批日期\n授权负库存出库\n审批出库"
+      },
+      "dialog": {
+        "text": "出库单生成和审批\n出库登记\n从出库计划生成\n出库计划\n选择出库计划\n暂无可生成出库单的计划，请先在出库计划中安排有效计划。\n出库单号\n出库模式\n正式出库\n出库日期\n仓库\n输入关键词搜索\n库位\n输入关键词搜索\n\n先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。\n\n经办人\n异常原因\n生成出库单\n提交和审批\n提交审批\n审批人\n审批日期\n授权负库存出库\n审批出库",
+        "fields": [
+          [
+            "出库计划",
+            null,
+            "outbound-order-plan-id",
+            "search",
+            false,
+            "选择出库计划"
+          ],
+          [
+            "出库单号",
+            null,
+            "outbound-order-code",
+            "text",
+            false,
+            ""
+          ],
+          [
+            "出库模式",
+            null,
+            "outbound-order-mode",
+            "search",
+            false,
+            "正式出库"
+          ],
+          [
+            "出库日期",
+            null,
+            "outbound-order-date",
+            "date",
+            false,
+            "2026-12-18"
+          ],
+          [
+            "仓库",
+            "仓库",
+            "outbound-order-warehouse-id",
+            "search",
+            false,
+            "输入关键词搜索"
+          ],
+          [
+            "库位",
+            "库位",
+            "outbound-order-location-id",
+            "search",
+            true,
+            "输入关键词搜索"
+          ],
+          [
+            "经办人",
+            null,
+            "outbound-order-operator",
+            "text",
+            false,
+            ""
+          ],
+          [
+            "异常原因",
+            null,
+            "outbound-exception-reason",
+            "textarea",
+            false,
+            ""
+          ],
+          [
+            "审批人",
+            null,
+            "outbound-reviewer-name",
+            "text",
+            true,
+            ""
+          ],
+          [
+            "审批日期",
+            null,
+            "outbound-approved-at",
+            "date",
+            false,
+            "2026-12-18"
+          ],
+          [
+            "授权负库存出库",
+            "授权负库存出库",
+            "outbound-allow-negative",
+            "checkbox",
+            false,
+            false
+          ]
+        ],
+        "buttons": [
+          [
+            "",
+            false,
+            "button"
+          ],
+          [
+            "生成出库单",
+            true,
+            "submit"
+          ],
+          [
+            "提交审批",
+            true,
+            "button"
+          ],
+          [
+            "审批出库",
+            true,
+            "submit"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "route": "/warehouse/inbound-orders",
+    "body": {
+      "route": "/warehouse/inbound-orders",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n入仓和库存确认\n63\n入库单\n1\n草稿\n1\n待审批\n0\n已审批\n0\n可用库存（库存查询）\n0.00\n待检库存（库存查询）\n0.00\n\n库存数量按库存搜索条件统计，不随单据筛选变化。\n\n入库单\n入库搜索\n单据状态\n全部状态\n入库模式\n全部模式\n供应商\n输入供应商编号或名称\n采购合同\n输入合同号或供应商\n查询\n生成/审批入库单\n入库单\t状态\t模式\t采购合同\t供应商\t入库日\t库位\t入口\n\n入库单\n\t\n状态\n\t\n模式\n\t\n采购合同\n\t\n供应商\n\t\n入库日\n\t\n库位\n\t\n入口\n\nXP-IN-383Z7V\t草稿\t正式入库\tPC-FWJFPW\tUIQA530 测试供应商 01\t2026-12-12\t公司仓库 / UIQA532-A01\t\n查看详情\n共 1 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "63",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "生成/审批入库单",
+          false
+        ],
+        [
+          "XP-IN-383Z7V",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "入库单",
+            "状态",
+            "模式",
+            "采购合同",
+            "供应商",
+            "入库日",
+            "库位",
+            "入口"
+          ],
+          "rows": [
+            "XP-IN-383Z7V 草稿 正式入库 PC-FWJFPW UIQA530 测试供应商 01 2026-12-12 公司仓库 / UIQA532-A01 查看详情"
+          ],
+          "pager": "共 1 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "modal": {
+      "url": "http://127.0.0.1:18530/warehouse/inbound-orders",
+      "time": "2026-12-18T11:08:19.294Z",
+      "shot": "screenshots/check-warehouse-inbound-orders-1440.png",
+      "info": {
+        "route": "/warehouse/inbound-orders",
+        "size": [
+          1440,
+          900
+        ],
+        "body": "业务模块\n\n入仓和库存确认\n63\n入库单\n1\n草稿\n1\n待审批\n0\n已审批\n0\n可用库存（库存查询）\n0.00\n待检库存（库存查询）\n0.00\n\n库存数量按库存搜索条件统计，不随单据筛选变化。\n\n入库单\n入库搜索\n单据状态\n全部状态\n入库模式\n全部模式\n供应商\n输入供应商编号或名称\n采购合同\n输入合同号或供应商\n查询\n生成/审批入库单\n入库单\t状态\t模式\t采购合同\t供应商\t入库日\t库位\t入口\n\n入库单\n\t\n状态\n\t\n模式\n\t\n采购合同\n\t\n供应商\n\t\n入库日\n\t\n库位\n\t\n入口\n\nXP-IN-383Z7V\t草稿\t正式入库\tPC-FWJFPW\tUIQA530 测试供应商 01\t2026-12-12\t公司仓库 / UIQA532-A01\t\n查看详情\n共 1 条\n1\n50 条/页",
+        "buttons": [
+          [
+            "63",
+            false
+          ],
+          [
+            "系统设置",
+            false
+          ],
+          [
+            "查询",
+            false
+          ],
+          [
+            "生成/审批入库单",
+            false
+          ],
+          [
+            "XP-IN-383Z7V",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            null,
+            true
+          ],
+          [
+            null,
+            true
+          ]
+        ],
+        "tables": [
+          {
+            "heads": [
+              "入库单",
+              "状态",
+              "模式",
+              "采购合同",
+              "供应商",
+              "入库日",
+              "库位",
+              "入口"
+            ],
+            "rows": [
+              "XP-IN-383Z7V 草稿 正式入库 PC-FWJFPW UIQA530 测试供应商 01 2026-12-12 公司仓库 / UIQA532-A01 查看详情"
+            ],
+            "pager": "共 1 条\n1\n50 条/页",
+            "sorting": 0
+          }
+        ],
+        "dialog": "入库单生成和审批\n入库登记\n从入库计划生成\n采购订单号\nPC-FWJFPW\n入库单\n入库模式\n正式入库\n入库日期\n仓库\n公司仓库\n库位\n经办人\n生成入库单\n提交和审批\n提交审批\n审批人\n请选择系统员工\n审批日期\n审批入库"
+      },
+      "dialog": {
+        "text": "入库单生成和审批\n入库登记\n从入库计划生成\n采购订单号\nPC-FWJFPW\n入库单\n入库模式\n正式入库\n入库日期\n仓库\n公司仓库\n库位\n经办人\n生成入库单\n提交和审批\n提交审批\n审批人\n请选择系统员工\n审批日期\n审批入库",
+        "fields": [
+          [
+            "采购订单号",
+            "采购订单号",
+            "inbound-order-plan-id",
+            "search",
+            false,
+            "PC-FWJFPW"
+          ],
+          [
+            "入库单",
+            null,
+            "inbound-order-code",
+            "text",
+            false,
+            ""
+          ],
+          [
+            "入库模式",
+            null,
+            "inbound-order-mode",
+            "search",
+            false,
+            "正式入库"
+          ],
+          [
+            "入库日期",
+            null,
+            "inbound-order-date",
+            "date",
+            false,
+            "2026-12-12"
+          ],
+          [
+            "仓库",
+            "仓库",
+            "inbound-order-warehouse-name",
+            "search",
+            false,
+            "公司仓库"
+          ],
+          [
+            "库位",
+            null,
+            "inbound-order-location-name",
+            "text",
+            false,
+            "UIQA532-A01"
+          ],
+          [
+            "经办人",
+            null,
+            "inbound-order-operator",
+            "text",
+            false,
+            "UIQA532 模拟经办人"
+          ],
+          [
+            "审批人",
+            "审批人",
+            "inbound-order-reviewer",
+            "search",
+            false,
+            "请选择系统员工"
+          ],
+          [
+            "审批日期",
+            null,
+            "inbound-order-approved-at",
+            "date",
+            false,
+            "2026-12-12"
+          ]
+        ],
+        "buttons": [
+          [
+            "",
+            false,
+            "button"
+          ],
+          [
+            "生成入库单",
+            false,
+            "submit"
+          ],
+          [
+            "提交审批",
+            false,
+            "button"
+          ],
+          [
+            "审批入库",
+            true,
+            "submit"
+          ]
+        ]
+      }
+    }
+  },
+  {
+    "route": "/warehouse/inbound-plans",
+    "body": {
+      "route": "/warehouse/inbound-plans",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n入库计划\n63\n入库计划\n21\n待安排\n21\n已排库位\n0\n待入库数量\n420.00\n入库类型\n1\n待入库计划\n计划搜索\n入库状态\n全部状态\n入库类型\n全部类型\n供应商\n输入供应商编号或名称\n采购合同\n输入采购合同号\n查询\n生成/排库位\n计划号\t状态\t类型\t采购合同\t供应商\t计划入库日\t数量\t入口\n\n计划号\n\t\n状态\n\t\n类型\n\t\n采购合同\n\t\n供应商\n\t\n计划入库日\n\t\n数量\n\t\n入口\n\nIP-PC-26N6PV\t待安排\t采购入库\tPC-26N6PV\tUIQA530 测试供应商 12\t2026-12-12\t21.00\t\n查看详情\n\nIP-PC-2U4EYU\t待安排\t采购入库\tPC-2U4EYU\tUIQA530 测试供应商 17\t2026-12-12\t26.00\t\n查看详情\n\nIP-PC-369ZTV\t待安排\t采购入库\tPC-369ZTV\tUIQA530 测试供应商 20\t2026-12-12\t29.00\t\n查看详情\n\nIP-PC-5XG7QQ\t待安排\t采购入库\tPC-5XG7QQ\tUIQA530 测试供应商 03\t2026-12-12\t12.00\t\n查看详情\n\nIP-PC-6AX4YM\t待安排\t采购入库\tPC-6AX4YM\tUIQA530 测试供应商 19\t2026-12-12\t28.00\t\n查看详情\n\nIP-PC-8NZT9K\t待安排\t采购入库\tPC-8NZT9K\tUIQA530 测试供应商 10\t2026-12-12\t19.00\t\n查看详情\n\nIP-PC-BBCMSM\t待安排\t采购入库\tPC-BBCMSM\tUIQA530 测试供应商 04\t2026-12-12\t13.00\t\n查看详情\n\nIP-PC-CY8QJB\t待安排\t采购入库\tPC-CY8QJB\tUIQA530 测试供应商 08\t2026-12-12\t17.00\t\n查看详情\n\nIP-PC-FWJFPW\t待安排\t采购入库\tPC-FWJFPW\tUIQA530 测试供应商 01\t2026-12-12\t10.00\t\n查看详情\n\nIP-PC-GJ2EE2\t待安排\t采购入库\tPC-GJ2EE2\tUIQA530 测试供应商 11\t2026-12-12\t20.00\t\n查看详情\n\nIP-PC-GP8QT2\t待安排\t采购入库\tPC-GP8QT2\tUIQA530 测试供应商 05\t2026-12-12\t14.00\t\n查看详情\n\nIP-PC-GWQ6PA\t待安排\t采购入库\tPC-GWQ6PA\tUIQA530 测试供应商 15\t2026-12-12\t24.00\t\n查看详情\n\nIP-PC-HPXNN9\t待安排\t采购入库\tPC-HPXNN9\tUIQA530 测试供应商 21\t2026-12-12\t30.00\t\n查看详情\n\nIP-PC-MKS8R5\t待安排\t采购入库\tPC-MKS8R5\tUIQA530 测试供应商 07\t2026-12-12\t16.00\t\n查看详情\n\nIP-PC-N2W3UR\t待安排\t采购入库\tPC-N2W3UR\tUIQA530 测试供应商 06\t2026-12-12\t15.00\t\n查看详情\n\nIP-PC-PXXF6Q\t待安排\t采购入库\tPC-PXXF6Q\tUIQA530 测试供应商 02\t2026-12-12\t11.00\t\n查看详情\n\nIP-PC-RZJ7B2\t待安排\t采购入库\tPC-RZJ7B2\tUIQA530 测试供应商 09\t2026-12-12\t18.00\t\n查看详情\n\nIP-PC-SFYHTW\t待安排\t采购入库\tPC-SFYHTW\tUIQA530 测试供应商 18\t2026-12-12\t27.00\t\n查看详情\n\nIP-PC-VX8QC4\t待安排\t采购入库\tPC-VX8QC4\tUIQA530 测试供应商 13\t2026-12-12\t22.00\t\n查看详情\n\nIP-PC-Z4CBTJ\t待安排\t采购入库\tPC-Z4CBTJ\tUIQA530 测试供应商 16\t2026-12-12\t25.00\t\n查看详情\n\nIP-PC-ZFDYJU\t待安排\t采购入库\tPC-ZFDYJU\tUIQA530 测试供应商 14\t2026-12-12\t23.00\t\n查看详情\n共 21 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "63",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "生成/排库位",
+          false
+        ],
+        [
+          "IP-PC-26N6PV",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "IP-PC-2U4EYU",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "IP-PC-369ZTV",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "IP-PC-5XG7QQ",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "IP-PC-6AX4YM",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "IP-PC-8NZT9K",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "IP-PC-BBCMSM",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "IP-PC-CY8QJB",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "IP-PC-FWJFPW",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "IP-PC-GJ2EE2",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "IP-PC-GP8QT2",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "IP-PC-GWQ6PA",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "IP-PC-HPXNN9",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "IP-PC-MKS8R5",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "IP-PC-N2W3UR",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "IP-PC-PXXF6Q",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "IP-PC-RZJ7B2",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "IP-PC-SFYHTW",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "IP-PC-VX8QC4",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "IP-PC-Z4CBTJ",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "IP-PC-ZFDYJU",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "计划号",
+            "状态",
+            "类型",
+            "采购合同",
+            "供应商",
+            "计划入库日",
+            "数量",
+            "入口"
+          ],
+          "rows": [
+            "IP-PC-26N6PV 待安排 采购入库 PC-26N6PV UIQA530 测试供应商 12 2026-12-12 21.00 查看详情",
+            "IP-PC-2U4EYU 待安排 采购入库 PC-2U4EYU UIQA530 测试供应商 17 2026-12-12 26.00 查看详情",
+            "IP-PC-369ZTV 待安排 采购入库 PC-369ZTV UIQA530 测试供应商 20 2026-12-12 29.00 查看详情",
+            "IP-PC-5XG7QQ 待安排 采购入库 PC-5XG7QQ UIQA530 测试供应商 03 2026-12-12 12.00 查看详情",
+            "IP-PC-6AX4YM 待安排 采购入库 PC-6AX4YM UIQA530 测试供应商 19 2026-12-12 28.00 查看详情",
+            "IP-PC-8NZT9K 待安排 采购入库 PC-8NZT9K UIQA530 测试供应商 10 2026-12-12 19.00 查看详情",
+            "IP-PC-BBCMSM 待安排 采购入库 PC-BBCMSM UIQA530 测试供应商 04 2026-12-12 13.00 查看详情",
+            "IP-PC-CY8QJB 待安排 采购入库 PC-CY8QJB UIQA530 测试供应商 08 2026-12-12 17.00 查看详情",
+            "IP-PC-FWJFPW 待安排 采购入库 PC-FWJFPW UIQA530 测试供应商 01 2026-12-12 10.00 查看详情",
+            "IP-PC-GJ2EE2 待安排 采购入库 PC-GJ2EE2 UIQA530 测试供应商 11 2026-12-12 20.00 查看详情",
+            "IP-PC-GP8QT2 待安排 采购入库 PC-GP8QT2 UIQA530 测试供应商 05 2026-12-12 14.00 查看详情",
+            "IP-PC-GWQ6PA 待安排 采购入库 PC-GWQ6PA UIQA530 测试供应商 15 2026-12-12 24.00 查看详情",
+            "IP-PC-HPXNN9 待安排 采购入库 PC-HPXNN9 UIQA530 测试供应商 21 2026-12-12 30.00 查看详情",
+            "IP-PC-MKS8R5 待安排 采购入库 PC-MKS8R5 UIQA530 测试供应商 07 2026-12-12 16.00 查看详情",
+            "IP-PC-N2W3UR 待安排 采购入库 PC-N2W3UR UIQA530 测试供应商 06 2026-12-12 15.00 查看详情",
+            "IP-PC-PXXF6Q 待安排 采购入库 PC-PXXF6Q UIQA530 测试供应商 02 2026-12-12 11.00 查看详情",
+            "IP-PC-RZJ7B2 待安排 采购入库 PC-RZJ7B2 UIQA530 测试供应商 09 2026-12-12 18.00 查看详情",
+            "IP-PC-SFYHTW 待安排 采购入库 PC-SFYHTW UIQA530 测试供应商 18 2026-12-12 27.00 查看详情",
+            "IP-PC-VX8QC4 待安排 采购入库 PC-VX8QC4 UIQA530 测试供应商 13 2026-12-12 22.00 查看详情",
+            "IP-PC-Z4CBTJ 待安排 采购入库 PC-Z4CBTJ UIQA530 测试供应商 16 2026-12-12 25.00 查看详情",
+            "IP-PC-ZFDYJU 待安排 采购入库 PC-ZFDYJU UIQA530 测试供应商 14 2026-12-12 23.00 查看详情"
+          ],
+          "pager": "共 21 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "modal": {
+      "url": "http://127.0.0.1:18530/warehouse/inbound-plans",
+      "time": "2026-12-18T11:08:22.241Z",
+      "shot": "screenshots/check-warehouse-inbound-plans-1440.png",
+      "info": {
+        "route": "/warehouse/inbound-plans",
+        "size": [
+          1440,
+          900
+        ],
+        "body": "业务模块\n\n入库计划\n63\n入库计划\n21\n待安排\n21\n已排库位\n0\n待入库数量\n420.00\n入库类型\n1\n待入库计划\n计划搜索\n入库状态\n全部状态\n入库类型\n全部类型\n供应商\n输入供应商编号或名称\n采购合同\n输入采购合同号\n查询\n生成/排库位\n计划号\t状态\t类型\t采购合同\t供应商\t计划入库日\t数量\t入口\n\n计划号\n\t\n状态\n\t\n类型\n\t\n采购合同\n\t\n供应商\n\t\n计划入库日\n\t\n数量\n\t\n入口\n\nIP-PC-26N6PV\t待安排\t采购入库\tPC-26N6PV\tUIQA530 测试供应商 12\t2026-12-12\t21.00\t\n查看详情\n\nIP-PC-2U4EYU\t待安排\t采购入库\tPC-2U4EYU\tUIQA530 测试供应商 17\t2026-12-12\t26.00\t\n查看详情\n\nIP-PC-369ZTV\t待安排\t采购入库\tPC-369ZTV\tUIQA530 测试供应商 20\t2026-12-12\t29.00\t\n查看详情\n\nIP-PC-5XG7QQ\t待安排\t采购入库\tPC-5XG7QQ\tUIQA530 测试供应商 03\t2026-12-12\t12.00\t\n查看详情\n\nIP-PC-6AX4YM\t待安排\t采购入库\tPC-6AX4YM\tUIQA530 测试供应商 19\t2026-12-12\t28.00\t\n查看详情\n\nIP-PC-8NZT9K\t待安排\t采购入库\tPC-8NZT9K\tUIQA530 测试供应商 10\t2026-12-12\t19.00\t\n查看详情\n\nIP-PC-BBCMSM\t待安排\t采购入库\tPC-BBCMSM\tUIQA530 测试供应商 04\t2026-12-12\t13.00\t\n查看详情\n\nIP-PC-CY8QJB\t待安排\t采购入库\tPC-CY8QJB\tUIQA530 测试供应商 08\t2026-12-12\t17.00\t\n查看详情\n\nIP-PC-FWJFPW\t待安排\t采购入库\tPC-FWJFPW\tUIQA530 测试供应商 01\t2026-12-12\t10.00\t\n查看详情\n\nIP-PC-GJ2EE2\t待安排\t采购入库\tPC-GJ2EE2\tUIQA530 测试供应商 11\t2026-12-12\t20.00\t\n查看详情\n\nIP-PC-GP8QT2\t待安排\t采购入库\tPC-GP8QT2\tUIQA530 测试供应商 05\t2026-12-12\t14.00\t\n查看详情\n\nIP-PC-GWQ6PA\t待安排\t采购入库\tPC-GWQ6PA\tUIQA530 测试供应商 15\t2026-12-12\t24.00\t\n查看详情\n\nIP-PC-HPXNN9\t待安排\t采购入库\tPC-HPXNN9\tUIQA530 测试供应商 21\t2026-12-12\t30.00\t\n查看详情\n\nIP-PC-MKS8R5\t待安排\t采购入库\tPC-MKS8R5\tUIQA530 测试供应商 07\t2026-12-12\t16.00\t\n查看详情\n\nIP-PC-N2W3UR\t待安排\t采购入库\tPC-N2W3UR\tUIQA530 测试供应商 06\t2026-12-12\t15.00\t\n查看详情\n\nIP-PC-PXXF6Q\t待安排\t采购入库\tPC-PXXF6Q\tUIQA530 测试供应商 02\t2026-12-12\t11.00\t\n查看详情\n\nIP-PC-RZJ7B2\t待安排\t采购入库\tPC-RZJ7B2\tUIQA530 测试供应商 09\t2026-12-12\t18.00\t\n查看详情\n\nIP-PC-SFYHTW\t待安排\t采购入库\tPC-SFYHTW\tUIQA530 测试供应商 18\t2026-12-12\t27.00\t\n查看详情\n\nIP-PC-VX8QC4\t待安排\t采购入库\tPC-VX8QC4\tUIQA530 测试供应商 13\t2026-12-12\t22.00\t\n查看详情\n\nIP-PC-Z4CBTJ\t待安排\t采购入库\tPC-Z4CBTJ\tUIQA530 测试供应商 16\t2026-12-12\t25.00\t\n查看详情\n\nIP-PC-ZFDYJU\t待安排\t采购入库\tPC-ZFDYJU\tUIQA530 测试供应商 14\t2026-12-12\t23.00\t\n查看详情\n共 21 条\n1\n50 条/页",
+        "buttons": [
+          [
+            "63",
+            false
+          ],
+          [
+            "系统设置",
+            false
+          ],
+          [
+            "查询",
+            false
+          ],
+          [
+            "生成/排库位",
+            false
+          ],
+          [
+            "IP-PC-26N6PV",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "IP-PC-2U4EYU",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "IP-PC-369ZTV",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "IP-PC-5XG7QQ",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "IP-PC-6AX4YM",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "IP-PC-8NZT9K",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "IP-PC-BBCMSM",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "IP-PC-CY8QJB",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "IP-PC-FWJFPW",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "IP-PC-GJ2EE2",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "IP-PC-GP8QT2",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "IP-PC-GWQ6PA",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "IP-PC-HPXNN9",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "IP-PC-MKS8R5",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "IP-PC-N2W3UR",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "IP-PC-PXXF6Q",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "IP-PC-RZJ7B2",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "IP-PC-SFYHTW",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "IP-PC-VX8QC4",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "IP-PC-Z4CBTJ",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "IP-PC-ZFDYJU",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            null,
+            true
+          ],
+          [
+            null,
+            true
+          ]
+        ],
+        "tables": [
+          {
+            "heads": [
+              "计划号",
+              "状态",
+              "类型",
+              "采购合同",
+              "供应商",
+              "计划入库日",
+              "数量",
+              "入口"
+            ],
+            "rows": [
+              "IP-PC-26N6PV 待安排 采购入库 PC-26N6PV UIQA530 测试供应商 12 2026-12-12 21.00 查看详情",
+              "IP-PC-2U4EYU 待安排 采购入库 PC-2U4EYU UIQA530 测试供应商 17 2026-12-12 26.00 查看详情",
+              "IP-PC-369ZTV 待安排 采购入库 PC-369ZTV UIQA530 测试供应商 20 2026-12-12 29.00 查看详情",
+              "IP-PC-5XG7QQ 待安排 采购入库 PC-5XG7QQ UIQA530 测试供应商 03 2026-12-12 12.00 查看详情",
+              "IP-PC-6AX4YM 待安排 采购入库 PC-6AX4YM UIQA530 测试供应商 19 2026-12-12 28.00 查看详情",
+              "IP-PC-8NZT9K 待安排 采购入库 PC-8NZT9K UIQA530 测试供应商 10 2026-12-12 19.00 查看详情",
+              "IP-PC-BBCMSM 待安排 采购入库 PC-BBCMSM UIQA530 测试供应商 04 2026-12-12 13.00 查看详情",
+              "IP-PC-CY8QJB 待安排 采购入库 PC-CY8QJB UIQA530 测试供应商 08 2026-12-12 17.00 查看详情",
+              "IP-PC-FWJFPW 待安排 采购入库 PC-FWJFPW UIQA530 测试供应商 01 2026-12-12 10.00 查看详情",
+              "IP-PC-GJ2EE2 待安排 采购入库 PC-GJ2EE2 UIQA530 测试供应商 11 2026-12-12 20.00 查看详情",
+              "IP-PC-GP8QT2 待安排 采购入库 PC-GP8QT2 UIQA530 测试供应商 05 2026-12-12 14.00 查看详情",
+              "IP-PC-GWQ6PA 待安排 采购入库 PC-GWQ6PA UIQA530 测试供应商 15 2026-12-12 24.00 查看详情",
+              "IP-PC-HPXNN9 待安排 采购入库 PC-HPXNN9 UIQA530 测试供应商 21 2026-12-12 30.00 查看详情",
+              "IP-PC-MKS8R5 待安排 采购入库 PC-MKS8R5 UIQA530 测试供应商 07 2026-12-12 16.00 查看详情",
+              "IP-PC-N2W3UR 待安排 采购入库 PC-N2W3UR UIQA530 测试供应商 06 2026-12-12 15.00 查看详情",
+              "IP-PC-PXXF6Q 待安排 采购入库 PC-PXXF6Q UIQA530 测试供应商 02 2026-12-12 11.00 查看详情",
+              "IP-PC-RZJ7B2 待安排 采购入库 PC-RZJ7B2 UIQA530 测试供应商 09 2026-12-12 18.00 查看详情",
+              "IP-PC-SFYHTW 待安排 采购入库 PC-SFYHTW UIQA530 测试供应商 18 2026-12-12 27.00 查看详情",
+              "IP-PC-VX8QC4 待安排 采购入库 PC-VX8QC4 UIQA530 测试供应商 13 2026-12-12 22.00 查看详情",
+              "IP-PC-Z4CBTJ 待安排 采购入库 PC-Z4CBTJ UIQA530 测试供应商 16 2026-12-12 25.00 查看详情",
+              "IP-PC-ZFDYJU 待安排 采购入库 PC-ZFDYJU UIQA530 测试供应商 14 2026-12-12 23.00 查看详情"
+            ],
+            "pager": "共 21 条\n1\n50 条/页",
+            "sorting": 0
+          }
+        ],
+        "dialog": "入库计划生成和排库位\n计划生成和排库位\n从采购合同生成\n采购合同\nPC-26N6PV / UIQA530 测试供应商 12\n入库类型\n采购入库\n计划入库日\n生成入库计划\n库位预安排\n计划入库日\n仓库\n按仓库名称选择\n库位\n按库位名称选择\n\n先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。\n\n经办人\n保存库位安排"
+      },
+      "dialog": {
+        "text": "入库计划生成和排库位\n计划生成和排库位\n从采购合同生成\n采购合同\nPC-26N6PV / UIQA530 测试供应商 12\n入库类型\n采购入库\n计划入库日\n生成入库计划\n库位预安排\n计划入库日\n仓库\n按仓库名称选择\n库位\n按库位名称选择\n\n先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。\n\n经办人\n保存库位安排",
+        "fields": [
+          [
+            "采购合同",
+            "采购合同",
+            "inbound-plan-contract-id",
+            "search",
+            false,
+            "PC-26N6PV / UIQA530 测试供应商 12"
+          ],
+          [
+            "入库类型",
+            null,
+            "inbound-plan-type",
+            "search",
+            false,
+            "采购入库"
+          ],
+          [
+            "计划入库日",
+            null,
+            "inbound-plan-date",
+            "date",
+            false,
+            "2026-12-12"
+          ],
+          [
+            "计划入库日",
+            null,
+            "inbound-schedule-date",
+            "date",
+            false,
+            "2026-12-12"
+          ],
+          [
+            "仓库",
+            "仓库",
+            "inbound-warehouse-id",
+            "search",
+            false,
+            "按仓库名称选择"
+          ],
+          [
+            "库位",
+            "库位",
+            "inbound-location-id",
+            "search",
+            true,
+            "按库位名称选择"
+          ],
+          [
+            "经办人",
+            null,
+            "inbound-operator-name",
+            "text",
+            false,
+            ""
+          ]
+        ],
+        "buttons": [
+          [
+            "",
+            false,
+            "button"
+          ],
+          [
+            "生成入库计划",
+            false,
+            "submit"
+          ],
+          [
+            "保存库位安排",
+            true,
+            "submit"
+          ]
+        ]
+      }
+    },
+    "choices": [],
+    "more": {
+      "url": "http://127.0.0.1:18530/warehouse/inbound-plans",
+      "time": "2026-12-18T11:08:22.884Z",
+      "shot": "screenshots/after-warehouse-1440.png",
+      "info": {
+        "route": "/warehouse/inbound-plans",
+        "size": [
+          1440,
+          900
+        ],
+        "body": "业务模块\n\n入库计划\n63\n入库计划\n21\n待安排\n21\n已排库位\n0\n待入库数量\n420.00\n入库类型\n1\n待入库计划\n计划搜索\n入库状态\n全部状态\n入库类型\n全部类型\n供应商\n输入供应商编号或名称\n采购合同\n输入采购合同号\n查询\n生成/排库位\n计划号\t状态\t类型\t采购合同\t供应商\t计划入库日\t数量\t入口\n\n计划号\n\t\n状态\n\t\n类型\n\t\n采购合同\n\t\n供应商\n\t\n计划入库日\n\t\n数量\n\t\n入口\n\nIP-PC-26N6PV\t待安排\t采购入库\tPC-26N6PV\tUIQA530 测试供应商 12\t2026-12-12\t21.00\t\n查看详情\n\nIP-PC-2U4EYU\t待安排\t采购入库\tPC-2U4EYU\tUIQA530 测试供应商 17\t2026-12-12\t26.00\t\n查看详情\n\nIP-PC-369ZTV\t待安排\t采购入库\tPC-369ZTV\tUIQA530 测试供应商 20\t2026-12-12\t29.00\t\n查看详情\n\nIP-PC-5XG7QQ\t待安排\t采购入库\tPC-5XG7QQ\tUIQA530 测试供应商 03\t2026-12-12\t12.00\t\n查看详情\n\nIP-PC-6AX4YM\t待安排\t采购入库\tPC-6AX4YM\tUIQA530 测试供应商 19\t2026-12-12\t28.00\t\n查看详情\n\nIP-PC-8NZT9K\t待安排\t采购入库\tPC-8NZT9K\tUIQA530 测试供应商 10\t2026-12-12\t19.00\t\n查看详情\n\nIP-PC-BBCMSM\t待安排\t采购入库\tPC-BBCMSM\tUIQA530 测试供应商 04\t2026-12-12\t13.00\t\n查看详情\n\nIP-PC-CY8QJB\t待安排\t采购入库\tPC-CY8QJB\tUIQA530 测试供应商 08\t2026-12-12\t17.00\t\n查看详情\n\nIP-PC-FWJFPW\t待安排\t采购入库\tPC-FWJFPW\tUIQA530 测试供应商 01\t2026-12-12\t10.00\t\n查看详情\n\nIP-PC-GJ2EE2\t待安排\t采购入库\tPC-GJ2EE2\tUIQA530 测试供应商 11\t2026-12-12\t20.00\t\n查看详情\n\nIP-PC-GP8QT2\t待安排\t采购入库\tPC-GP8QT2\tUIQA530 测试供应商 05\t2026-12-12\t14.00\t\n查看详情\n\nIP-PC-GWQ6PA\t待安排\t采购入库\tPC-GWQ6PA\tUIQA530 测试供应商 15\t2026-12-12\t24.00\t\n查看详情\n\nIP-PC-HPXNN9\t待安排\t采购入库\tPC-HPXNN9\tUIQA530 测试供应商 21\t2026-12-12\t30.00\t\n查看详情\n\nIP-PC-MKS8R5\t待安排\t采购入库\tPC-MKS8R5\tUIQA530 测试供应商 07\t2026-12-12\t16.00\t\n查看详情\n\nIP-PC-N2W3UR\t待安排\t采购入库\tPC-N2W3UR\tUIQA530 测试供应商 06\t2026-12-12\t15.00\t\n查看详情\n\nIP-PC-PXXF6Q\t待安排\t采购入库\tPC-PXXF6Q\tUIQA530 测试供应商 02\t2026-12-12\t11.00\t\n查看详情\n\nIP-PC-RZJ7B2\t待安排\t采购入库\tPC-RZJ7B2\tUIQA530 测试供应商 09\t2026-12-12\t18.00\t\n查看详情\n\nIP-PC-SFYHTW\t待安排\t采购入库\tPC-SFYHTW\tUIQA530 测试供应商 18\t2026-12-12\t27.00\t\n查看详情\n\nIP-PC-VX8QC4\t待安排\t采购入库\tPC-VX8QC4\tUIQA530 测试供应商 13\t2026-12-12\t22.00\t\n查看详情\n\nIP-PC-Z4CBTJ\t待安排\t采购入库\tPC-Z4CBTJ\tUIQA530 测试供应商 16\t2026-12-12\t25.00\t\n查看详情\n\nIP-PC-ZFDYJU\t待安排\t采购入库\tPC-ZFDYJU\tUIQA530 测试供应商 14\t2026-12-12\t23.00\t\n查看详情\n共 21 条\n1\n50 条/页",
+        "buttons": [
+          [
+            "63",
+            false
+          ],
+          [
+            "系统设置",
+            false
+          ],
+          [
+            "查询",
+            false
+          ],
+          [
+            "生成/排库位",
+            false
+          ],
+          [
+            "IP-PC-26N6PV",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "IP-PC-2U4EYU",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "IP-PC-369ZTV",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "IP-PC-5XG7QQ",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "IP-PC-6AX4YM",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "IP-PC-8NZT9K",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "IP-PC-BBCMSM",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "IP-PC-CY8QJB",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "IP-PC-FWJFPW",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "IP-PC-GJ2EE2",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "IP-PC-GP8QT2",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "IP-PC-GWQ6PA",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "IP-PC-HPXNN9",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "IP-PC-MKS8R5",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "IP-PC-N2W3UR",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "IP-PC-PXXF6Q",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "IP-PC-RZJ7B2",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "IP-PC-SFYHTW",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "IP-PC-VX8QC4",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "IP-PC-Z4CBTJ",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            "IP-PC-ZFDYJU",
+            false
+          ],
+          [
+            "查看详情",
+            false
+          ],
+          [
+            null,
+            true
+          ],
+          [
+            null,
+            true
+          ]
+        ],
+        "tables": [
+          {
+            "heads": [
+              "计划号",
+              "状态",
+              "类型",
+              "采购合同",
+              "供应商",
+              "计划入库日",
+              "数量",
+              "入口"
+            ],
+            "rows": [
+              "IP-PC-26N6PV 待安排 采购入库 PC-26N6PV UIQA530 测试供应商 12 2026-12-12 21.00 查看详情",
+              "IP-PC-2U4EYU 待安排 采购入库 PC-2U4EYU UIQA530 测试供应商 17 2026-12-12 26.00 查看详情",
+              "IP-PC-369ZTV 待安排 采购入库 PC-369ZTV UIQA530 测试供应商 20 2026-12-12 29.00 查看详情",
+              "IP-PC-5XG7QQ 待安排 采购入库 PC-5XG7QQ UIQA530 测试供应商 03 2026-12-12 12.00 查看详情",
+              "IP-PC-6AX4YM 待安排 采购入库 PC-6AX4YM UIQA530 测试供应商 19 2026-12-12 28.00 查看详情",
+              "IP-PC-8NZT9K 待安排 采购入库 PC-8NZT9K UIQA530 测试供应商 10 2026-12-12 19.00 查看详情",
+              "IP-PC-BBCMSM 待安排 采购入库 PC-BBCMSM UIQA530 测试供应商 04 2026-12-12 13.00 查看详情",
+              "IP-PC-CY8QJB 待安排 采购入库 PC-CY8QJB UIQA530 测试供应商 08 2026-12-12 17.00 查看详情",
+              "IP-PC-FWJFPW 待安排 采购入库 PC-FWJFPW UIQA530 测试供应商 01 2026-12-12 10.00 查看详情",
+              "IP-PC-GJ2EE2 待安排 采购入库 PC-GJ2EE2 UIQA530 测试供应商 11 2026-12-12 20.00 查看详情",
+              "IP-PC-GP8QT2 待安排 采购入库 PC-GP8QT2 UIQA530 测试供应商 05 2026-12-12 14.00 查看详情",
+              "IP-PC-GWQ6PA 待安排 采购入库 PC-GWQ6PA UIQA530 测试供应商 15 2026-12-12 24.00 查看详情",
+              "IP-PC-HPXNN9 待安排 采购入库 PC-HPXNN9 UIQA530 测试供应商 21 2026-12-12 30.00 查看详情",
+              "IP-PC-MKS8R5 待安排 采购入库 PC-MKS8R5 UIQA530 测试供应商 07 2026-12-12 16.00 查看详情",
+              "IP-PC-N2W3UR 待安排 采购入库 PC-N2W3UR UIQA530 测试供应商 06 2026-12-12 15.00 查看详情",
+              "IP-PC-PXXF6Q 待安排 采购入库 PC-PXXF6Q UIQA530 测试供应商 02 2026-12-12 11.00 查看详情",
+              "IP-PC-RZJ7B2 待安排 采购入库 PC-RZJ7B2 UIQA530 测试供应商 09 2026-12-12 18.00 查看详情",
+              "IP-PC-SFYHTW 待安排 采购入库 PC-SFYHTW UIQA530 测试供应商 18 2026-12-12 27.00 查看详情",
+              "IP-PC-VX8QC4 待安排 采购入库 PC-VX8QC4 UIQA530 测试供应商 13 2026-12-12 22.00 查看详情",
+              "IP-PC-Z4CBTJ 待安排 采购入库 PC-Z4CBTJ UIQA530 测试供应商 16 2026-12-12 25.00 查看详情",
+              "IP-PC-ZFDYJU 待安排 采购入库 PC-ZFDYJU UIQA530 测试供应商 14 2026-12-12 23.00 查看详情"
+            ],
+            "pager": "共 21 条\n1\n50 条/页",
+            "sorting": 0
+          }
+        ],
+        "dialog": "入库计划生成和排库位\n计划生成和排库位\n从采购合同生成\n采购合同\nPC-26N6PV / UIQA530 测试供应商 12\n入库类型\n采购入库\n计划入库日\n生成入库计划\n库位预安排\n计划入库日\n仓库\n按仓库名称选择\n库位\n按库位名称选择\n\n先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。\n\n经办人\n保存库位安排"
+      },
+      "dialog": {
+        "text": "入库计划生成和排库位\n计划生成和排库位\n从采购合同生成\n采购合同\nPC-26N6PV / UIQA530 测试供应商 12\n入库类型\n采购入库\n计划入库日\n生成入库计划\n库位预安排\n计划入库日\n仓库\n按仓库名称选择\n库位\n按库位名称选择\n\n先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。\n\n经办人\n保存库位安排",
+        "fields": [
+          [
+            "采购合同",
+            "采购合同",
+            "inbound-plan-contract-id",
+            "search",
+            false,
+            "PC-26N6PV / UIQA530 测试供应商 12"
+          ],
+          [
+            "入库类型",
+            null,
+            "inbound-plan-type",
+            "search",
+            false,
+            "采购入库"
+          ],
+          [
+            "计划入库日",
+            null,
+            "inbound-plan-date",
+            "date",
+            false,
+            "2026-12-12"
+          ],
+          [
+            "计划入库日",
+            null,
+            "inbound-schedule-date",
+            "date",
+            false,
+            "2026-12-12"
+          ],
+          [
+            "仓库",
+            "仓库",
+            "inbound-warehouse-id",
+            "search",
+            false,
+            "按仓库名称选择"
+          ],
+          [
+            "库位",
+            "库位",
+            "inbound-location-id",
+            "search",
+            true,
+            "按库位名称选择"
+          ],
+          [
+            "经办人",
+            null,
+            "inbound-operator-name",
+            "text",
+            false,
+            ""
+          ]
+        ],
+        "buttons": [
+          [
+            "",
+            false,
+            "button"
+          ],
+          [
+            "生成入库计划",
+            false,
+            "submit"
+          ],
+          [
+            "保存库位安排",
+            true,
+            "submit"
+          ]
+        ]
+      }
+    }
+  }
+]

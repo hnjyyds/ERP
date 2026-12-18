@@ -1,0 +1,5778 @@
+[
+  {
+    "i": 0,
+    "code": "EC-UH6NUT",
+    "token": "UIQA530-EC-01",
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:17:16.666Z",
+    "view": [
+      1440,
+      900
+    ],
+    "route": "/finance/fees",
+    "form": {
+      "text": "费用发票登记\n费用发票号\n发票日期\n合作伙伴名称\nUIQA530 测试货代 01\n合作伙伴类型\n货代公司\n费用类型\n货代费\n出运单号\nSP-E3S5WZ\n业务员姓名\n系统管理员\n发票金额\n币种\n到期日\n备注\n取消\n登记费用发票",
+      "fields": [
+        [
+          "费用发票号",
+          null,
+          "partner-fee-invoice-no",
+          "text",
+          false,
+          "UIQA532-FEE-01"
+        ],
+        [
+          "发票日期",
+          null,
+          "",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "合作伙伴名称",
+          "合作伙伴名称",
+          "_r_s_",
+          "search",
+          false,
+          "UIQA530 测试货代 01"
+        ],
+        [
+          "合作伙伴类型",
+          null,
+          "_r_u_",
+          "search",
+          false,
+          "货代公司"
+        ],
+        [
+          "费用类型",
+          null,
+          "_r_10_",
+          "search",
+          false,
+          "货代费"
+        ],
+        [
+          "出运单号",
+          "出运单号",
+          "_r_12_",
+          "search",
+          false,
+          "SP-E3S5WZ"
+        ],
+        [
+          "业务员姓名",
+          "业务员姓名",
+          "_r_14_",
+          "search",
+          false,
+          "系统管理员"
+        ],
+        [
+          "发票金额",
+          null,
+          "",
+          "text",
+          false,
+          "4.50"
+        ],
+        [
+          "币种",
+          null,
+          "",
+          "text",
+          false,
+          "CNY"
+        ],
+        [
+          "到期日",
+          null,
+          "",
+          "date",
+          false,
+          "2027-01-17"
+        ],
+        [
+          "备注",
+          null,
+          "",
+          "text",
+          false,
+          "UIQA532-FEE-01 仅模拟，无实际资金流转"
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "取消",
+          false,
+          "button"
+        ],
+        [
+          "登记费用发票",
+          false,
+          "submit"
+        ]
+      ]
+    },
+    "id": "UIQA532-FEE-01",
+    "before": "screenshots/UIQA532-FEE-01-form-1440.png",
+    "note": [
+      "已登记合作伙伴费用发票 UIQA532-FEE-01"
+    ],
+    "after": {
+      "route": "/finance/fees",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n付费管理\n65\n已登记合作伙伴费用发票 UIQA532-FEE-01\n合作伙伴费用发票\n费用发票搜索\n发票状态\n全部状态\n费用类型\n全部类型\n合作伙伴标识\n出运单号\n查询\n发票登记\n费用发票\t状态\t合作伙伴\t出运单\t费用类型\t发票金额\t未付\n\n费用发票\n\t\n状态\n\t\n合作伙伴\n\t\n出运单\n\t\n费用类型\n\t\n发票金额\n\t\n未付\n\nUIQA532-FEE-01\t未付款\tUIQA530 测试货代 01\tSP-E3S5WZ\t货代费\tCNY 4.50\tCNY 4.50\n共 1 条\n1\n50 条/页\n应付费用查询\n应付费用搜索\n应付状态\n全部状态\n费用类型\n全部类型\n合作伙伴标识\n出运单号\n查询\n费用发票\t合作伙伴\t出运单\t费用类型\t发票金额\t已付费\t应付余额\t状态\n\n费用发票\n\t\n合作伙伴\n\t\n出运单\n\t\n费用类型\n\t\n发票金额\n\t\n已付费\n\t\n应付余额\n\t\n状态\n\nUIQA532-FEE-01\tUIQA530 测试货代 01\tSP-E3S5WZ\t货代费\tCNY 4.50\tCNY 0.00\tCNY 4.50\t未付款\n共 1 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "65",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "发票登记",
+          false
+        ],
+        [
+          "UIQA532-FEE-01",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "费用发票",
+            "状态",
+            "合作伙伴",
+            "出运单",
+            "费用类型",
+            "发票金额",
+            "未付"
+          ],
+          "rows": [
+            "UIQA532-FEE-01 未付款 UIQA530 测试货代 01 SP-E3S5WZ 货代费 CNY 4.50 CNY 4.50"
+          ],
+          "pager": "共 1 条\n1\n50 条/页",
+          "sorting": 0
+        },
+        {
+          "heads": [
+            "费用发票",
+            "合作伙伴",
+            "出运单",
+            "费用类型",
+            "发票金额",
+            "已付费",
+            "应付余额",
+            "状态"
+          ],
+          "rows": [
+            "UIQA532-FEE-01 UIQA530 测试货代 01 SP-E3S5WZ 货代费 CNY 4.50 CNY 0.00 CNY 4.50 未付款"
+          ],
+          "pager": "共 1 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ],
+      "dialog": "费用发票登记费用发票号发票日期合作伙伴名称UIQA530 测试货代 01合作伙伴类型货代公司费用类型货代费出运单号SP-E3S5WZ业务员姓名系统管理员发票金额币种到期日备注取消登记费用发票"
+    },
+    "shot": "screenshots/UIQA532-FEE-01-1440.png",
+    "line": "UIQA532-FEE-01 未付款 UIQA530 测试货代 01 SP-E3S5WZ 货代费 CNY 4.50 CNY 4.50",
+    "done": true
+  },
+  {
+    "i": 1,
+    "code": "EC-WMTPCX",
+    "token": "UIQA530-EC-02",
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:17:19.231Z",
+    "view": [
+      1440,
+      900
+    ],
+    "route": "/finance/fees",
+    "form": {
+      "text": "费用发票登记\n费用发票号\n发票日期\n合作伙伴名称\nUIQA530 测试货代 02\n合作伙伴类型\n货代公司\n费用类型\n货代费\n出运单号\nSP-57E9J4\n业务员姓名\n系统管理员\n发票金额\n币种\n到期日\n备注\n取消\n登记费用发票",
+      "fields": [
+        [
+          "费用发票号",
+          null,
+          "partner-fee-invoice-no",
+          "text",
+          false,
+          "UIQA532-FEE-02"
+        ],
+        [
+          "发票日期",
+          null,
+          "",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "合作伙伴名称",
+          "合作伙伴名称",
+          "_r_s_",
+          "search",
+          false,
+          "UIQA530 测试货代 02"
+        ],
+        [
+          "合作伙伴类型",
+          null,
+          "_r_u_",
+          "search",
+          false,
+          "货代公司"
+        ],
+        [
+          "费用类型",
+          null,
+          "_r_10_",
+          "search",
+          false,
+          "货代费"
+        ],
+        [
+          "出运单号",
+          "出运单号",
+          "_r_12_",
+          "search",
+          false,
+          "SP-57E9J4"
+        ],
+        [
+          "业务员姓名",
+          "业务员姓名",
+          "_r_14_",
+          "search",
+          false,
+          "系统管理员"
+        ],
+        [
+          "发票金额",
+          null,
+          "",
+          "text",
+          false,
+          "5.50"
+        ],
+        [
+          "币种",
+          null,
+          "",
+          "text",
+          false,
+          "CNY"
+        ],
+        [
+          "到期日",
+          null,
+          "",
+          "date",
+          false,
+          "2027-01-17"
+        ],
+        [
+          "备注",
+          null,
+          "",
+          "text",
+          false,
+          "UIQA532-FEE-02 仅模拟，无实际资金流转"
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "取消",
+          false,
+          "button"
+        ],
+        [
+          "登记费用发票",
+          false,
+          "submit"
+        ]
+      ]
+    },
+    "id": "UIQA532-FEE-02",
+    "note": [
+      "已登记合作伙伴费用发票 UIQA532-FEE-02"
+    ],
+    "after": {
+      "route": "/finance/fees",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n付费管理\n65\n已登记合作伙伴费用发票 UIQA532-FEE-02\n合作伙伴费用发票\n费用发票搜索\n发票状态\n全部状态\n费用类型\n全部类型\n合作伙伴标识\n出运单号\n查询\n发票登记\n费用发票\t状态\t合作伙伴\t出运单\t费用类型\t发票金额\t未付\n\n费用发票\n\t\n状态\n\t\n合作伙伴\n\t\n出运单\n\t\n费用类型\n\t\n发票金额\n\t\n未付\n\nUIQA532-FEE-01\t未付款\tUIQA530 测试货代 01\tSP-E3S5WZ\t货代费\tCNY 4.50\tCNY 4.50\nUIQA532-FEE-02\t未付款\tUIQA530 测试货代 02\tSP-57E9J4\t货代费\tCNY 5.50\tCNY 5.50\n共 2 条\n1\n50 条/页\n应付费用查询\n应付费用搜索\n应付状态\n全部状态\n费用类型\n全部类型\n合作伙伴标识\n出运单号\n查询\n费用发票\t合作伙伴\t出运单\t费用类型\t发票金额\t已付费\t应付余额\t状态\n\n费用发票\n\t\n合作伙伴\n\t\n出运单\n\t\n费用类型\n\t\n发票金额\n\t\n已付费\n\t\n应付余额\n\t\n状态\n\nUIQA532-FEE-01\tUIQA530 测试货代 01\tSP-E3S5WZ\t货代费\tCNY 4.50\tCNY 0.00\tCNY 4.50\t未付款\nUIQA532-FEE-02\tUIQA530 测试货代 02\tSP-57E9J4\t货代费\tCNY 5.50\tCNY 0.00\tCNY 5.50\t未付款\n共 2 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "65",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "发票登记",
+          false
+        ],
+        [
+          "UIQA532-FEE-01",
+          false
+        ],
+        [
+          "UIQA532-FEE-02",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "费用发票",
+            "状态",
+            "合作伙伴",
+            "出运单",
+            "费用类型",
+            "发票金额",
+            "未付"
+          ],
+          "rows": [
+            "UIQA532-FEE-01 未付款 UIQA530 测试货代 01 SP-E3S5WZ 货代费 CNY 4.50 CNY 4.50",
+            "UIQA532-FEE-02 未付款 UIQA530 测试货代 02 SP-57E9J4 货代费 CNY 5.50 CNY 5.50"
+          ],
+          "pager": "共 2 条\n1\n50 条/页",
+          "sorting": 0
+        },
+        {
+          "heads": [
+            "费用发票",
+            "合作伙伴",
+            "出运单",
+            "费用类型",
+            "发票金额",
+            "已付费",
+            "应付余额",
+            "状态"
+          ],
+          "rows": [
+            "UIQA532-FEE-01 UIQA530 测试货代 01 SP-E3S5WZ 货代费 CNY 4.50 CNY 0.00 CNY 4.50 未付款",
+            "UIQA532-FEE-02 UIQA530 测试货代 02 SP-57E9J4 货代费 CNY 5.50 CNY 0.00 CNY 5.50 未付款"
+          ],
+          "pager": "共 2 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ],
+      "dialog": "费用发票登记费用发票号发票日期合作伙伴名称UIQA530 测试货代 02合作伙伴类型货代公司费用类型货代费出运单号SP-57E9J4业务员姓名系统管理员发票金额币种到期日备注取消登记费用发票"
+    },
+    "shot": "screenshots/UIQA532-FEE-02-1440.png",
+    "line": "UIQA532-FEE-02 未付款 UIQA530 测试货代 02 SP-57E9J4 货代费 CNY 5.50 CNY 5.50",
+    "done": true
+  },
+  {
+    "i": 2,
+    "code": "EC-UTBYMV",
+    "token": "UIQA530-EC-03",
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:17:21.986Z",
+    "view": [
+      1440,
+      900
+    ],
+    "route": "/finance/fees",
+    "form": {
+      "text": "费用发票登记\n费用发票号\n发票日期\n合作伙伴名称\nUIQA530 测试货代 03\n合作伙伴类型\n货代公司\n费用类型\n货代费\n出运单号\nSP-2EFUKA\n业务员姓名\n系统管理员\n发票金额\n币种\n到期日\n备注\n取消\n登记费用发票",
+      "fields": [
+        [
+          "费用发票号",
+          null,
+          "partner-fee-invoice-no",
+          "text",
+          false,
+          "UIQA532-FEE-03"
+        ],
+        [
+          "发票日期",
+          null,
+          "",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "合作伙伴名称",
+          "合作伙伴名称",
+          "_r_s_",
+          "search",
+          false,
+          "UIQA530 测试货代 03"
+        ],
+        [
+          "合作伙伴类型",
+          null,
+          "_r_u_",
+          "search",
+          false,
+          "货代公司"
+        ],
+        [
+          "费用类型",
+          null,
+          "_r_10_",
+          "search",
+          false,
+          "货代费"
+        ],
+        [
+          "出运单号",
+          "出运单号",
+          "_r_12_",
+          "search",
+          false,
+          "SP-2EFUKA"
+        ],
+        [
+          "业务员姓名",
+          "业务员姓名",
+          "_r_14_",
+          "search",
+          false,
+          "系统管理员"
+        ],
+        [
+          "发票金额",
+          null,
+          "",
+          "text",
+          false,
+          "6.50"
+        ],
+        [
+          "币种",
+          null,
+          "",
+          "text",
+          false,
+          "CNY"
+        ],
+        [
+          "到期日",
+          null,
+          "",
+          "date",
+          false,
+          "2027-01-17"
+        ],
+        [
+          "备注",
+          null,
+          "",
+          "text",
+          false,
+          "UIQA532-FEE-03 仅模拟，无实际资金流转"
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "取消",
+          false,
+          "button"
+        ],
+        [
+          "登记费用发票",
+          false,
+          "submit"
+        ]
+      ]
+    },
+    "id": "UIQA532-FEE-03",
+    "note": [
+      "已登记合作伙伴费用发票 UIQA532-FEE-03"
+    ],
+    "after": {
+      "route": "/finance/fees",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n付费管理\n65\n已登记合作伙伴费用发票 UIQA532-FEE-03\n合作伙伴费用发票\n费用发票搜索\n发票状态\n全部状态\n费用类型\n全部类型\n合作伙伴标识\n出运单号\n查询\n发票登记\n费用发票\t状态\t合作伙伴\t出运单\t费用类型\t发票金额\t未付\n\n费用发票\n\t\n状态\n\t\n合作伙伴\n\t\n出运单\n\t\n费用类型\n\t\n发票金额\n\t\n未付\n\nUIQA532-FEE-01\t未付款\tUIQA530 测试货代 01\tSP-E3S5WZ\t货代费\tCNY 4.50\tCNY 4.50\nUIQA532-FEE-02\t未付款\tUIQA530 测试货代 02\tSP-57E9J4\t货代费\tCNY 5.50\tCNY 5.50\nUIQA532-FEE-03\t未付款\tUIQA530 测试货代 03\tSP-2EFUKA\t货代费\tCNY 6.50\tCNY 6.50\n共 3 条\n1\n50 条/页\n应付费用查询\n应付费用搜索\n应付状态\n全部状态\n费用类型\n全部类型\n合作伙伴标识\n出运单号\n查询\n费用发票\t合作伙伴\t出运单\t费用类型\t发票金额\t已付费\t应付余额\t状态\n\n费用发票\n\t\n合作伙伴\n\t\n出运单\n\t\n费用类型\n\t\n发票金额\n\t\n已付费\n\t\n应付余额\n\t\n状态\n\nUIQA532-FEE-01\tUIQA530 测试货代 01\tSP-E3S5WZ\t货代费\tCNY 4.50\tCNY 0.00\tCNY 4.50\t未付款\nUIQA532-FEE-02\tUIQA530 测试货代 02\tSP-57E9J4\t货代费\tCNY 5.50\tCNY 0.00\tCNY 5.50\t未付款\nUIQA532-FEE-03\tUIQA530 测试货代 03\tSP-2EFUKA\t货代费\tCNY 6.50\tCNY 0.00\tCNY 6.50\t未付款\n共 3 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "65",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "发票登记",
+          false
+        ],
+        [
+          "UIQA532-FEE-01",
+          false
+        ],
+        [
+          "UIQA532-FEE-02",
+          false
+        ],
+        [
+          "UIQA532-FEE-03",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "费用发票",
+            "状态",
+            "合作伙伴",
+            "出运单",
+            "费用类型",
+            "发票金额",
+            "未付"
+          ],
+          "rows": [
+            "UIQA532-FEE-01 未付款 UIQA530 测试货代 01 SP-E3S5WZ 货代费 CNY 4.50 CNY 4.50",
+            "UIQA532-FEE-02 未付款 UIQA530 测试货代 02 SP-57E9J4 货代费 CNY 5.50 CNY 5.50",
+            "UIQA532-FEE-03 未付款 UIQA530 测试货代 03 SP-2EFUKA 货代费 CNY 6.50 CNY 6.50"
+          ],
+          "pager": "共 3 条\n1\n50 条/页",
+          "sorting": 0
+        },
+        {
+          "heads": [
+            "费用发票",
+            "合作伙伴",
+            "出运单",
+            "费用类型",
+            "发票金额",
+            "已付费",
+            "应付余额",
+            "状态"
+          ],
+          "rows": [
+            "UIQA532-FEE-01 UIQA530 测试货代 01 SP-E3S5WZ 货代费 CNY 4.50 CNY 0.00 CNY 4.50 未付款",
+            "UIQA532-FEE-02 UIQA530 测试货代 02 SP-57E9J4 货代费 CNY 5.50 CNY 0.00 CNY 5.50 未付款",
+            "UIQA532-FEE-03 UIQA530 测试货代 03 SP-2EFUKA 货代费 CNY 6.50 CNY 0.00 CNY 6.50 未付款"
+          ],
+          "pager": "共 3 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ],
+      "dialog": "费用发票登记费用发票号发票日期合作伙伴名称UIQA530 测试货代 03合作伙伴类型货代公司费用类型货代费出运单号SP-2EFUKA业务员姓名系统管理员发票金额币种到期日备注取消登记费用发票"
+    },
+    "shot": "screenshots/UIQA532-FEE-03-1440.png",
+    "line": "UIQA532-FEE-03 未付款 UIQA530 测试货代 03 SP-2EFUKA 货代费 CNY 6.50 CNY 6.50",
+    "done": true
+  },
+  {
+    "i": 3,
+    "code": "EC-RZNEZR",
+    "token": "UIQA530-EC-04",
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:17:24.601Z",
+    "view": [
+      1440,
+      900
+    ],
+    "route": "/finance/fees",
+    "form": {
+      "text": "费用发票登记\n费用发票号\n发票日期\n合作伙伴名称\nUIQA530 测试货代 04\n合作伙伴类型\n货代公司\n费用类型\n货代费\n出运单号\nSP-EC3HG7\n业务员姓名\n系统管理员\n发票金额\n币种\n到期日\n备注\n取消\n登记费用发票",
+      "fields": [
+        [
+          "费用发票号",
+          null,
+          "partner-fee-invoice-no",
+          "text",
+          false,
+          "UIQA532-FEE-04"
+        ],
+        [
+          "发票日期",
+          null,
+          "",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "合作伙伴名称",
+          "合作伙伴名称",
+          "_r_s_",
+          "search",
+          false,
+          "UIQA530 测试货代 04"
+        ],
+        [
+          "合作伙伴类型",
+          null,
+          "_r_u_",
+          "search",
+          false,
+          "货代公司"
+        ],
+        [
+          "费用类型",
+          null,
+          "_r_10_",
+          "search",
+          false,
+          "货代费"
+        ],
+        [
+          "出运单号",
+          "出运单号",
+          "_r_12_",
+          "search",
+          false,
+          "SP-EC3HG7"
+        ],
+        [
+          "业务员姓名",
+          "业务员姓名",
+          "_r_14_",
+          "search",
+          false,
+          "系统管理员"
+        ],
+        [
+          "发票金额",
+          null,
+          "",
+          "text",
+          false,
+          "7.50"
+        ],
+        [
+          "币种",
+          null,
+          "",
+          "text",
+          false,
+          "CNY"
+        ],
+        [
+          "到期日",
+          null,
+          "",
+          "date",
+          false,
+          "2027-01-17"
+        ],
+        [
+          "备注",
+          null,
+          "",
+          "text",
+          false,
+          "UIQA532-FEE-04 仅模拟，无实际资金流转"
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "取消",
+          false,
+          "button"
+        ],
+        [
+          "登记费用发票",
+          false,
+          "submit"
+        ]
+      ]
+    },
+    "id": "UIQA532-FEE-04",
+    "note": [
+      "已登记合作伙伴费用发票 UIQA532-FEE-04"
+    ],
+    "after": {
+      "route": "/finance/fees",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n付费管理\n65\n已登记合作伙伴费用发票 UIQA532-FEE-04\n合作伙伴费用发票\n费用发票搜索\n发票状态\n全部状态\n费用类型\n全部类型\n合作伙伴标识\n出运单号\n查询\n发票登记\n费用发票\t状态\t合作伙伴\t出运单\t费用类型\t发票金额\t未付\n\n费用发票\n\t\n状态\n\t\n合作伙伴\n\t\n出运单\n\t\n费用类型\n\t\n发票金额\n\t\n未付\n\nUIQA532-FEE-01\t未付款\tUIQA530 测试货代 01\tSP-E3S5WZ\t货代费\tCNY 4.50\tCNY 4.50\nUIQA532-FEE-02\t未付款\tUIQA530 测试货代 02\tSP-57E9J4\t货代费\tCNY 5.50\tCNY 5.50\nUIQA532-FEE-03\t未付款\tUIQA530 测试货代 03\tSP-2EFUKA\t货代费\tCNY 6.50\tCNY 6.50\nUIQA532-FEE-04\t未付款\tUIQA530 测试货代 04\tSP-EC3HG7\t货代费\tCNY 7.50\tCNY 7.50\n共 4 条\n1\n50 条/页\n应付费用查询\n应付费用搜索\n应付状态\n全部状态\n费用类型\n全部类型\n合作伙伴标识\n出运单号\n查询\n费用发票\t合作伙伴\t出运单\t费用类型\t发票金额\t已付费\t应付余额\t状态\n\n费用发票\n\t\n合作伙伴\n\t\n出运单\n\t\n费用类型\n\t\n发票金额\n\t\n已付费\n\t\n应付余额\n\t\n状态\n\nUIQA532-FEE-01\tUIQA530 测试货代 01\tSP-E3S5WZ\t货代费\tCNY 4.50\tCNY 0.00\tCNY 4.50\t未付款\nUIQA532-FEE-02\tUIQA530 测试货代 02\tSP-57E9J4\t货代费\tCNY 5.50\tCNY 0.00\tCNY 5.50\t未付款\nUIQA532-FEE-03\tUIQA530 测试货代 03\tSP-2EFUKA\t货代费\tCNY 6.50\tCNY 0.00\tCNY 6.50\t未付款\nUIQA532-FEE-04\tUIQA530 测试货代 04\tSP-EC3HG7\t货代费\tCNY 7.50\tCNY 0.00\tCNY 7.50\t未付款\n共 4 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "65",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "发票登记",
+          false
+        ],
+        [
+          "UIQA532-FEE-01",
+          false
+        ],
+        [
+          "UIQA532-FEE-02",
+          false
+        ],
+        [
+          "UIQA532-FEE-03",
+          false
+        ],
+        [
+          "UIQA532-FEE-04",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "费用发票",
+            "状态",
+            "合作伙伴",
+            "出运单",
+            "费用类型",
+            "发票金额",
+            "未付"
+          ],
+          "rows": [
+            "UIQA532-FEE-01 未付款 UIQA530 测试货代 01 SP-E3S5WZ 货代费 CNY 4.50 CNY 4.50",
+            "UIQA532-FEE-02 未付款 UIQA530 测试货代 02 SP-57E9J4 货代费 CNY 5.50 CNY 5.50",
+            "UIQA532-FEE-03 未付款 UIQA530 测试货代 03 SP-2EFUKA 货代费 CNY 6.50 CNY 6.50",
+            "UIQA532-FEE-04 未付款 UIQA530 测试货代 04 SP-EC3HG7 货代费 CNY 7.50 CNY 7.50"
+          ],
+          "pager": "共 4 条\n1\n50 条/页",
+          "sorting": 0
+        },
+        {
+          "heads": [
+            "费用发票",
+            "合作伙伴",
+            "出运单",
+            "费用类型",
+            "发票金额",
+            "已付费",
+            "应付余额",
+            "状态"
+          ],
+          "rows": [
+            "UIQA532-FEE-01 UIQA530 测试货代 01 SP-E3S5WZ 货代费 CNY 4.50 CNY 0.00 CNY 4.50 未付款",
+            "UIQA532-FEE-02 UIQA530 测试货代 02 SP-57E9J4 货代费 CNY 5.50 CNY 0.00 CNY 5.50 未付款",
+            "UIQA532-FEE-03 UIQA530 测试货代 03 SP-2EFUKA 货代费 CNY 6.50 CNY 0.00 CNY 6.50 未付款",
+            "UIQA532-FEE-04 UIQA530 测试货代 04 SP-EC3HG7 货代费 CNY 7.50 CNY 0.00 CNY 7.50 未付款"
+          ],
+          "pager": "共 4 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ],
+      "dialog": "费用发票登记费用发票号发票日期合作伙伴名称UIQA530 测试货代 04合作伙伴类型货代公司费用类型货代费出运单号SP-EC3HG7业务员姓名系统管理员发票金额币种到期日备注取消登记费用发票"
+    },
+    "shot": "screenshots/UIQA532-FEE-04-1440.png",
+    "line": "UIQA532-FEE-04 未付款 UIQA530 测试货代 04 SP-EC3HG7 货代费 CNY 7.50 CNY 7.50",
+    "done": true
+  },
+  {
+    "i": 4,
+    "code": "EC-QA4FBA",
+    "token": "UIQA530-EC-05",
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:17:26.970Z",
+    "view": [
+      1440,
+      900
+    ],
+    "route": "/finance/fees",
+    "form": {
+      "text": "费用发票登记\n费用发票号\n发票日期\n合作伙伴名称\nUIQA530 测试货代 05\n合作伙伴类型\n货代公司\n费用类型\n货代费\n出运单号\nSP-MND8H3\n业务员姓名\n系统管理员\n发票金额\n币种\n到期日\n备注\n取消\n登记费用发票",
+      "fields": [
+        [
+          "费用发票号",
+          null,
+          "partner-fee-invoice-no",
+          "text",
+          false,
+          "UIQA532-FEE-05"
+        ],
+        [
+          "发票日期",
+          null,
+          "",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "合作伙伴名称",
+          "合作伙伴名称",
+          "_r_s_",
+          "search",
+          false,
+          "UIQA530 测试货代 05"
+        ],
+        [
+          "合作伙伴类型",
+          null,
+          "_r_u_",
+          "search",
+          false,
+          "货代公司"
+        ],
+        [
+          "费用类型",
+          null,
+          "_r_10_",
+          "search",
+          false,
+          "货代费"
+        ],
+        [
+          "出运单号",
+          "出运单号",
+          "_r_12_",
+          "search",
+          false,
+          "SP-MND8H3"
+        ],
+        [
+          "业务员姓名",
+          "业务员姓名",
+          "_r_14_",
+          "search",
+          false,
+          "系统管理员"
+        ],
+        [
+          "发票金额",
+          null,
+          "",
+          "text",
+          false,
+          "8.50"
+        ],
+        [
+          "币种",
+          null,
+          "",
+          "text",
+          false,
+          "CNY"
+        ],
+        [
+          "到期日",
+          null,
+          "",
+          "date",
+          false,
+          "2027-01-17"
+        ],
+        [
+          "备注",
+          null,
+          "",
+          "text",
+          false,
+          "UIQA532-FEE-05 仅模拟，无实际资金流转"
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "取消",
+          false,
+          "button"
+        ],
+        [
+          "登记费用发票",
+          false,
+          "submit"
+        ]
+      ]
+    },
+    "id": "UIQA532-FEE-05",
+    "note": [
+      "已登记合作伙伴费用发票 UIQA532-FEE-05"
+    ],
+    "after": {
+      "route": "/finance/fees",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n付费管理\n65\n已登记合作伙伴费用发票 UIQA532-FEE-05\n合作伙伴费用发票\n费用发票搜索\n发票状态\n全部状态\n费用类型\n全部类型\n合作伙伴标识\n出运单号\n查询\n发票登记\n费用发票\t状态\t合作伙伴\t出运单\t费用类型\t发票金额\t未付\n\n费用发票\n\t\n状态\n\t\n合作伙伴\n\t\n出运单\n\t\n费用类型\n\t\n发票金额\n\t\n未付\n\nUIQA532-FEE-01\t未付款\tUIQA530 测试货代 01\tSP-E3S5WZ\t货代费\tCNY 4.50\tCNY 4.50\nUIQA532-FEE-02\t未付款\tUIQA530 测试货代 02\tSP-57E9J4\t货代费\tCNY 5.50\tCNY 5.50\nUIQA532-FEE-03\t未付款\tUIQA530 测试货代 03\tSP-2EFUKA\t货代费\tCNY 6.50\tCNY 6.50\nUIQA532-FEE-04\t未付款\tUIQA530 测试货代 04\tSP-EC3HG7\t货代费\tCNY 7.50\tCNY 7.50\nUIQA532-FEE-05\t未付款\tUIQA530 测试货代 05\tSP-MND8H3\t货代费\tCNY 8.50\tCNY 8.50\n共 5 条\n1\n50 条/页\n应付费用查询\n应付费用搜索\n应付状态\n全部状态\n费用类型\n全部类型\n合作伙伴标识\n出运单号\n查询\n费用发票\t合作伙伴\t出运单\t费用类型\t发票金额\t已付费\t应付余额\t状态\n\n费用发票\n\t\n合作伙伴\n\t\n出运单\n\t\n费用类型\n\t\n发票金额\n\t\n已付费\n\t\n应付余额\n\t\n状态\n\nUIQA532-FEE-01\tUIQA530 测试货代 01\tSP-E3S5WZ\t货代费\tCNY 4.50\tCNY 0.00\tCNY 4.50\t未付款\nUIQA532-FEE-02\tUIQA530 测试货代 02\tSP-57E9J4\t货代费\tCNY 5.50\tCNY 0.00\tCNY 5.50\t未付款\nUIQA532-FEE-03\tUIQA530 测试货代 03\tSP-2EFUKA\t货代费\tCNY 6.50\tCNY 0.00\tCNY 6.50\t未付款\nUIQA532-FEE-04\tUIQA530 测试货代 04\tSP-EC3HG7\t货代费\tCNY 7.50\tCNY 0.00\tCNY 7.50\t未付款\nUIQA532-FEE-05\tUIQA530 测试货代 05\tSP-MND8H3\t货代费\tCNY 8.50\tCNY 0.00\tCNY 8.50\t未付款\n共 5 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "65",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "发票登记",
+          false
+        ],
+        [
+          "UIQA532-FEE-01",
+          false
+        ],
+        [
+          "UIQA532-FEE-02",
+          false
+        ],
+        [
+          "UIQA532-FEE-03",
+          false
+        ],
+        [
+          "UIQA532-FEE-04",
+          false
+        ],
+        [
+          "UIQA532-FEE-05",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "费用发票",
+            "状态",
+            "合作伙伴",
+            "出运单",
+            "费用类型",
+            "发票金额",
+            "未付"
+          ],
+          "rows": [
+            "UIQA532-FEE-01 未付款 UIQA530 测试货代 01 SP-E3S5WZ 货代费 CNY 4.50 CNY 4.50",
+            "UIQA532-FEE-02 未付款 UIQA530 测试货代 02 SP-57E9J4 货代费 CNY 5.50 CNY 5.50",
+            "UIQA532-FEE-03 未付款 UIQA530 测试货代 03 SP-2EFUKA 货代费 CNY 6.50 CNY 6.50",
+            "UIQA532-FEE-04 未付款 UIQA530 测试货代 04 SP-EC3HG7 货代费 CNY 7.50 CNY 7.50",
+            "UIQA532-FEE-05 未付款 UIQA530 测试货代 05 SP-MND8H3 货代费 CNY 8.50 CNY 8.50"
+          ],
+          "pager": "共 5 条\n1\n50 条/页",
+          "sorting": 0
+        },
+        {
+          "heads": [
+            "费用发票",
+            "合作伙伴",
+            "出运单",
+            "费用类型",
+            "发票金额",
+            "已付费",
+            "应付余额",
+            "状态"
+          ],
+          "rows": [
+            "UIQA532-FEE-01 UIQA530 测试货代 01 SP-E3S5WZ 货代费 CNY 4.50 CNY 0.00 CNY 4.50 未付款",
+            "UIQA532-FEE-02 UIQA530 测试货代 02 SP-57E9J4 货代费 CNY 5.50 CNY 0.00 CNY 5.50 未付款",
+            "UIQA532-FEE-03 UIQA530 测试货代 03 SP-2EFUKA 货代费 CNY 6.50 CNY 0.00 CNY 6.50 未付款",
+            "UIQA532-FEE-04 UIQA530 测试货代 04 SP-EC3HG7 货代费 CNY 7.50 CNY 0.00 CNY 7.50 未付款",
+            "UIQA532-FEE-05 UIQA530 测试货代 05 SP-MND8H3 货代费 CNY 8.50 CNY 0.00 CNY 8.50 未付款"
+          ],
+          "pager": "共 5 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ],
+      "dialog": "费用发票登记费用发票号发票日期合作伙伴名称UIQA530 测试货代 05合作伙伴类型货代公司费用类型货代费出运单号SP-MND8H3业务员姓名系统管理员发票金额币种到期日备注取消登记费用发票"
+    },
+    "shot": "screenshots/UIQA532-FEE-05-1440.png",
+    "line": "UIQA532-FEE-05 未付款 UIQA530 测试货代 05 SP-MND8H3 货代费 CNY 8.50 CNY 8.50",
+    "done": true
+  },
+  {
+    "i": 5,
+    "code": "EC-ZX8UU5",
+    "token": "UIQA530-EC-06",
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:17:29.415Z",
+    "view": [
+      1440,
+      900
+    ],
+    "route": "/finance/fees",
+    "form": {
+      "text": "费用发票登记\n费用发票号\n发票日期\n合作伙伴名称\nUIQA530 测试货代 06\n合作伙伴类型\n货代公司\n费用类型\n货代费\n出运单号\nSP-ZHMZR9\n业务员姓名\n系统管理员\n发票金额\n币种\n到期日\n备注\n取消\n登记费用发票",
+      "fields": [
+        [
+          "费用发票号",
+          null,
+          "partner-fee-invoice-no",
+          "text",
+          false,
+          "UIQA532-FEE-06"
+        ],
+        [
+          "发票日期",
+          null,
+          "",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "合作伙伴名称",
+          "合作伙伴名称",
+          "_r_s_",
+          "search",
+          false,
+          "UIQA530 测试货代 06"
+        ],
+        [
+          "合作伙伴类型",
+          null,
+          "_r_u_",
+          "search",
+          false,
+          "货代公司"
+        ],
+        [
+          "费用类型",
+          null,
+          "_r_10_",
+          "search",
+          false,
+          "货代费"
+        ],
+        [
+          "出运单号",
+          "出运单号",
+          "_r_12_",
+          "search",
+          false,
+          "SP-ZHMZR9"
+        ],
+        [
+          "业务员姓名",
+          "业务员姓名",
+          "_r_14_",
+          "search",
+          false,
+          "系统管理员"
+        ],
+        [
+          "发票金额",
+          null,
+          "",
+          "text",
+          false,
+          "9.50"
+        ],
+        [
+          "币种",
+          null,
+          "",
+          "text",
+          false,
+          "CNY"
+        ],
+        [
+          "到期日",
+          null,
+          "",
+          "date",
+          false,
+          "2027-01-17"
+        ],
+        [
+          "备注",
+          null,
+          "",
+          "text",
+          false,
+          "UIQA532-FEE-06 仅模拟，无实际资金流转"
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "取消",
+          false,
+          "button"
+        ],
+        [
+          "登记费用发票",
+          false,
+          "submit"
+        ]
+      ]
+    },
+    "id": "UIQA532-FEE-06",
+    "note": [
+      "已登记合作伙伴费用发票 UIQA532-FEE-06"
+    ],
+    "after": {
+      "route": "/finance/fees",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n付费管理\n65\n已登记合作伙伴费用发票 UIQA532-FEE-06\n合作伙伴费用发票\n费用发票搜索\n发票状态\n全部状态\n费用类型\n全部类型\n合作伙伴标识\n出运单号\n查询\n发票登记\n费用发票\t状态\t合作伙伴\t出运单\t费用类型\t发票金额\t未付\n\n费用发票\n\t\n状态\n\t\n合作伙伴\n\t\n出运单\n\t\n费用类型\n\t\n发票金额\n\t\n未付\n\nUIQA532-FEE-01\t未付款\tUIQA530 测试货代 01\tSP-E3S5WZ\t货代费\tCNY 4.50\tCNY 4.50\nUIQA532-FEE-02\t未付款\tUIQA530 测试货代 02\tSP-57E9J4\t货代费\tCNY 5.50\tCNY 5.50\nUIQA532-FEE-03\t未付款\tUIQA530 测试货代 03\tSP-2EFUKA\t货代费\tCNY 6.50\tCNY 6.50\nUIQA532-FEE-04\t未付款\tUIQA530 测试货代 04\tSP-EC3HG7\t货代费\tCNY 7.50\tCNY 7.50\nUIQA532-FEE-05\t未付款\tUIQA530 测试货代 05\tSP-MND8H3\t货代费\tCNY 8.50\tCNY 8.50\nUIQA532-FEE-06\t未付款\tUIQA530 测试货代 06\tSP-ZHMZR9\t货代费\tCNY 9.50\tCNY 9.50\n共 6 条\n1\n50 条/页\n应付费用查询\n应付费用搜索\n应付状态\n全部状态\n费用类型\n全部类型\n合作伙伴标识\n出运单号\n查询\n费用发票\t合作伙伴\t出运单\t费用类型\t发票金额\t已付费\t应付余额\t状态\n\n费用发票\n\t\n合作伙伴\n\t\n出运单\n\t\n费用类型\n\t\n发票金额\n\t\n已付费\n\t\n应付余额\n\t\n状态\n\nUIQA532-FEE-01\tUIQA530 测试货代 01\tSP-E3S5WZ\t货代费\tCNY 4.50\tCNY 0.00\tCNY 4.50\t未付款\nUIQA532-FEE-02\tUIQA530 测试货代 02\tSP-57E9J4\t货代费\tCNY 5.50\tCNY 0.00\tCNY 5.50\t未付款\nUIQA532-FEE-03\tUIQA530 测试货代 03\tSP-2EFUKA\t货代费\tCNY 6.50\tCNY 0.00\tCNY 6.50\t未付款\nUIQA532-FEE-04\tUIQA530 测试货代 04\tSP-EC3HG7\t货代费\tCNY 7.50\tCNY 0.00\tCNY 7.50\t未付款\nUIQA532-FEE-05\tUIQA530 测试货代 05\tSP-MND8H3\t货代费\tCNY 8.50\tCNY 0.00\tCNY 8.50\t未付款\nUIQA532-FEE-06\tUIQA530 测试货代 06\tSP-ZHMZR9\t货代费\tCNY 9.50\tCNY 0.00\tCNY 9.50\t未付款\n共 6 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "65",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "发票登记",
+          false
+        ],
+        [
+          "UIQA532-FEE-01",
+          false
+        ],
+        [
+          "UIQA532-FEE-02",
+          false
+        ],
+        [
+          "UIQA532-FEE-03",
+          false
+        ],
+        [
+          "UIQA532-FEE-04",
+          false
+        ],
+        [
+          "UIQA532-FEE-05",
+          false
+        ],
+        [
+          "UIQA532-FEE-06",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "费用发票",
+            "状态",
+            "合作伙伴",
+            "出运单",
+            "费用类型",
+            "发票金额",
+            "未付"
+          ],
+          "rows": [
+            "UIQA532-FEE-01 未付款 UIQA530 测试货代 01 SP-E3S5WZ 货代费 CNY 4.50 CNY 4.50",
+            "UIQA532-FEE-02 未付款 UIQA530 测试货代 02 SP-57E9J4 货代费 CNY 5.50 CNY 5.50",
+            "UIQA532-FEE-03 未付款 UIQA530 测试货代 03 SP-2EFUKA 货代费 CNY 6.50 CNY 6.50",
+            "UIQA532-FEE-04 未付款 UIQA530 测试货代 04 SP-EC3HG7 货代费 CNY 7.50 CNY 7.50",
+            "UIQA532-FEE-05 未付款 UIQA530 测试货代 05 SP-MND8H3 货代费 CNY 8.50 CNY 8.50",
+            "UIQA532-FEE-06 未付款 UIQA530 测试货代 06 SP-ZHMZR9 货代费 CNY 9.50 CNY 9.50"
+          ],
+          "pager": "共 6 条\n1\n50 条/页",
+          "sorting": 0
+        },
+        {
+          "heads": [
+            "费用发票",
+            "合作伙伴",
+            "出运单",
+            "费用类型",
+            "发票金额",
+            "已付费",
+            "应付余额",
+            "状态"
+          ],
+          "rows": [
+            "UIQA532-FEE-01 UIQA530 测试货代 01 SP-E3S5WZ 货代费 CNY 4.50 CNY 0.00 CNY 4.50 未付款",
+            "UIQA532-FEE-02 UIQA530 测试货代 02 SP-57E9J4 货代费 CNY 5.50 CNY 0.00 CNY 5.50 未付款",
+            "UIQA532-FEE-03 UIQA530 测试货代 03 SP-2EFUKA 货代费 CNY 6.50 CNY 0.00 CNY 6.50 未付款",
+            "UIQA532-FEE-04 UIQA530 测试货代 04 SP-EC3HG7 货代费 CNY 7.50 CNY 0.00 CNY 7.50 未付款",
+            "UIQA532-FEE-05 UIQA530 测试货代 05 SP-MND8H3 货代费 CNY 8.50 CNY 0.00 CNY 8.50 未付款",
+            "UIQA532-FEE-06 UIQA530 测试货代 06 SP-ZHMZR9 货代费 CNY 9.50 CNY 0.00 CNY 9.50 未付款"
+          ],
+          "pager": "共 6 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ],
+      "dialog": "费用发票登记费用发票号发票日期合作伙伴名称UIQA530 测试货代 06合作伙伴类型货代公司费用类型货代费出运单号SP-ZHMZR9业务员姓名系统管理员发票金额币种到期日备注取消登记费用发票"
+    },
+    "shot": "screenshots/UIQA532-FEE-06-1440.png",
+    "line": "UIQA532-FEE-06 未付款 UIQA530 测试货代 06 SP-ZHMZR9 货代费 CNY 9.50 CNY 9.50",
+    "done": true
+  },
+  {
+    "i": 6,
+    "code": "EC-V7BM3X",
+    "token": "UIQA530-EC-07",
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:17:31.801Z",
+    "view": [
+      1440,
+      900
+    ],
+    "route": "/finance/fees",
+    "form": {
+      "text": "费用发票登记\n费用发票号\n发票日期\n合作伙伴名称\nUIQA530 测试货代 07\n合作伙伴类型\n货代公司\n费用类型\n货代费\n出运单号\nSP-DVAZ2K\n业务员姓名\n系统管理员\n发票金额\n币种\n到期日\n备注\n取消\n登记费用发票",
+      "fields": [
+        [
+          "费用发票号",
+          null,
+          "partner-fee-invoice-no",
+          "text",
+          false,
+          "UIQA532-FEE-07"
+        ],
+        [
+          "发票日期",
+          null,
+          "",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "合作伙伴名称",
+          "合作伙伴名称",
+          "_r_s_",
+          "search",
+          false,
+          "UIQA530 测试货代 07"
+        ],
+        [
+          "合作伙伴类型",
+          null,
+          "_r_u_",
+          "search",
+          false,
+          "货代公司"
+        ],
+        [
+          "费用类型",
+          null,
+          "_r_10_",
+          "search",
+          false,
+          "货代费"
+        ],
+        [
+          "出运单号",
+          "出运单号",
+          "_r_12_",
+          "search",
+          false,
+          "SP-DVAZ2K"
+        ],
+        [
+          "业务员姓名",
+          "业务员姓名",
+          "_r_14_",
+          "search",
+          false,
+          "系统管理员"
+        ],
+        [
+          "发票金额",
+          null,
+          "",
+          "text",
+          false,
+          "10.50"
+        ],
+        [
+          "币种",
+          null,
+          "",
+          "text",
+          false,
+          "CNY"
+        ],
+        [
+          "到期日",
+          null,
+          "",
+          "date",
+          false,
+          "2027-01-17"
+        ],
+        [
+          "备注",
+          null,
+          "",
+          "text",
+          false,
+          "UIQA532-FEE-07 仅模拟，无实际资金流转"
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "取消",
+          false,
+          "button"
+        ],
+        [
+          "登记费用发票",
+          false,
+          "submit"
+        ]
+      ]
+    },
+    "id": "UIQA532-FEE-07",
+    "note": [
+      "已登记合作伙伴费用发票 UIQA532-FEE-07"
+    ],
+    "after": {
+      "route": "/finance/fees",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n付费管理\n65\n已登记合作伙伴费用发票 UIQA532-FEE-07\n合作伙伴费用发票\n费用发票搜索\n发票状态\n全部状态\n费用类型\n全部类型\n合作伙伴标识\n出运单号\n查询\n发票登记\n费用发票\t状态\t合作伙伴\t出运单\t费用类型\t发票金额\t未付\n\n费用发票\n\t\n状态\n\t\n合作伙伴\n\t\n出运单\n\t\n费用类型\n\t\n发票金额\n\t\n未付\n\nUIQA532-FEE-01\t未付款\tUIQA530 测试货代 01\tSP-E3S5WZ\t货代费\tCNY 4.50\tCNY 4.50\nUIQA532-FEE-02\t未付款\tUIQA530 测试货代 02\tSP-57E9J4\t货代费\tCNY 5.50\tCNY 5.50\nUIQA532-FEE-03\t未付款\tUIQA530 测试货代 03\tSP-2EFUKA\t货代费\tCNY 6.50\tCNY 6.50\nUIQA532-FEE-04\t未付款\tUIQA530 测试货代 04\tSP-EC3HG7\t货代费\tCNY 7.50\tCNY 7.50\nUIQA532-FEE-05\t未付款\tUIQA530 测试货代 05\tSP-MND8H3\t货代费\tCNY 8.50\tCNY 8.50\nUIQA532-FEE-06\t未付款\tUIQA530 测试货代 06\tSP-ZHMZR9\t货代费\tCNY 9.50\tCNY 9.50\nUIQA532-FEE-07\t未付款\tUIQA530 测试货代 07\tSP-DVAZ2K\t货代费\tCNY 10.50\tCNY 10.50\n共 7 条\n1\n50 条/页\n应付费用查询\n应付费用搜索\n应付状态\n全部状态\n费用类型\n全部类型\n合作伙伴标识\n出运单号\n查询\n费用发票\t合作伙伴\t出运单\t费用类型\t发票金额\t已付费\t应付余额\t状态\n\n费用发票\n\t\n合作伙伴\n\t\n出运单\n\t\n费用类型\n\t\n发票金额\n\t\n已付费\n\t\n应付余额\n\t\n状态\n\nUIQA532-FEE-01\tUIQA530 测试货代 01\tSP-E3S5WZ\t货代费\tCNY 4.50\tCNY 0.00\tCNY 4.50\t未付款\nUIQA532-FEE-02\tUIQA530 测试货代 02\tSP-57E9J4\t货代费\tCNY 5.50\tCNY 0.00\tCNY 5.50\t未付款\nUIQA532-FEE-03\tUIQA530 测试货代 03\tSP-2EFUKA\t货代费\tCNY 6.50\tCNY 0.00\tCNY 6.50\t未付款\nUIQA532-FEE-04\tUIQA530 测试货代 04\tSP-EC3HG7\t货代费\tCNY 7.50\tCNY 0.00\tCNY 7.50\t未付款\nUIQA532-FEE-05\tUIQA530 测试货代 05\tSP-MND8H3\t货代费\tCNY 8.50\tCNY 0.00\tCNY 8.50\t未付款\nUIQA532-FEE-06\tUIQA530 测试货代 06\tSP-ZHMZR9\t货代费\tCNY 9.50\tCNY 0.00\tCNY 9.50\t未付款\nUIQA532-FEE-07\tUIQA530 测试货代 07\tSP-DVAZ2K\t货代费\tCNY 10.50\tCNY 0.00\tCNY 10.50\t未付款\n共 7 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "65",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "发票登记",
+          false
+        ],
+        [
+          "UIQA532-FEE-01",
+          false
+        ],
+        [
+          "UIQA532-FEE-02",
+          false
+        ],
+        [
+          "UIQA532-FEE-03",
+          false
+        ],
+        [
+          "UIQA532-FEE-04",
+          false
+        ],
+        [
+          "UIQA532-FEE-05",
+          false
+        ],
+        [
+          "UIQA532-FEE-06",
+          false
+        ],
+        [
+          "UIQA532-FEE-07",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "费用发票",
+            "状态",
+            "合作伙伴",
+            "出运单",
+            "费用类型",
+            "发票金额",
+            "未付"
+          ],
+          "rows": [
+            "UIQA532-FEE-01 未付款 UIQA530 测试货代 01 SP-E3S5WZ 货代费 CNY 4.50 CNY 4.50",
+            "UIQA532-FEE-02 未付款 UIQA530 测试货代 02 SP-57E9J4 货代费 CNY 5.50 CNY 5.50",
+            "UIQA532-FEE-03 未付款 UIQA530 测试货代 03 SP-2EFUKA 货代费 CNY 6.50 CNY 6.50",
+            "UIQA532-FEE-04 未付款 UIQA530 测试货代 04 SP-EC3HG7 货代费 CNY 7.50 CNY 7.50",
+            "UIQA532-FEE-05 未付款 UIQA530 测试货代 05 SP-MND8H3 货代费 CNY 8.50 CNY 8.50",
+            "UIQA532-FEE-06 未付款 UIQA530 测试货代 06 SP-ZHMZR9 货代费 CNY 9.50 CNY 9.50",
+            "UIQA532-FEE-07 未付款 UIQA530 测试货代 07 SP-DVAZ2K 货代费 CNY 10.50 CNY 10.50"
+          ],
+          "pager": "共 7 条\n1\n50 条/页",
+          "sorting": 0
+        },
+        {
+          "heads": [
+            "费用发票",
+            "合作伙伴",
+            "出运单",
+            "费用类型",
+            "发票金额",
+            "已付费",
+            "应付余额",
+            "状态"
+          ],
+          "rows": [
+            "UIQA532-FEE-01 UIQA530 测试货代 01 SP-E3S5WZ 货代费 CNY 4.50 CNY 0.00 CNY 4.50 未付款",
+            "UIQA532-FEE-02 UIQA530 测试货代 02 SP-57E9J4 货代费 CNY 5.50 CNY 0.00 CNY 5.50 未付款",
+            "UIQA532-FEE-03 UIQA530 测试货代 03 SP-2EFUKA 货代费 CNY 6.50 CNY 0.00 CNY 6.50 未付款",
+            "UIQA532-FEE-04 UIQA530 测试货代 04 SP-EC3HG7 货代费 CNY 7.50 CNY 0.00 CNY 7.50 未付款",
+            "UIQA532-FEE-05 UIQA530 测试货代 05 SP-MND8H3 货代费 CNY 8.50 CNY 0.00 CNY 8.50 未付款",
+            "UIQA532-FEE-06 UIQA530 测试货代 06 SP-ZHMZR9 货代费 CNY 9.50 CNY 0.00 CNY 9.50 未付款",
+            "UIQA532-FEE-07 UIQA530 测试货代 07 SP-DVAZ2K 货代费 CNY 10.50 CNY 0.00 CNY 10.50 未付款"
+          ],
+          "pager": "共 7 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ],
+      "dialog": "费用发票登记费用发票号发票日期合作伙伴名称UIQA530 测试货代 07合作伙伴类型货代公司费用类型货代费出运单号SP-DVAZ2K业务员姓名系统管理员发票金额币种到期日备注取消登记费用发票"
+    },
+    "shot": "screenshots/UIQA532-FEE-07-1440.png",
+    "line": "UIQA532-FEE-07 未付款 UIQA530 测试货代 07 SP-DVAZ2K 货代费 CNY 10.50 CNY 10.50",
+    "done": true
+  },
+  {
+    "i": 7,
+    "code": "EC-2BAY6Q",
+    "token": "UIQA530-EC-08",
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:17:34.172Z",
+    "view": [
+      1440,
+      900
+    ],
+    "route": "/finance/fees",
+    "form": {
+      "text": "费用发票登记\n费用发票号\n发票日期\n合作伙伴名称\nUIQA530 测试货代 08\n合作伙伴类型\n货代公司\n费用类型\n货代费\n出运单号\nSP-4UMZYZ\n业务员姓名\n系统管理员\n发票金额\n币种\n到期日\n备注\n取消\n登记费用发票",
+      "fields": [
+        [
+          "费用发票号",
+          null,
+          "partner-fee-invoice-no",
+          "text",
+          false,
+          "UIQA532-FEE-08"
+        ],
+        [
+          "发票日期",
+          null,
+          "",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "合作伙伴名称",
+          "合作伙伴名称",
+          "_r_s_",
+          "search",
+          false,
+          "UIQA530 测试货代 08"
+        ],
+        [
+          "合作伙伴类型",
+          null,
+          "_r_u_",
+          "search",
+          false,
+          "货代公司"
+        ],
+        [
+          "费用类型",
+          null,
+          "_r_10_",
+          "search",
+          false,
+          "货代费"
+        ],
+        [
+          "出运单号",
+          "出运单号",
+          "_r_12_",
+          "search",
+          false,
+          "SP-4UMZYZ"
+        ],
+        [
+          "业务员姓名",
+          "业务员姓名",
+          "_r_14_",
+          "search",
+          false,
+          "系统管理员"
+        ],
+        [
+          "发票金额",
+          null,
+          "",
+          "text",
+          false,
+          "11.50"
+        ],
+        [
+          "币种",
+          null,
+          "",
+          "text",
+          false,
+          "CNY"
+        ],
+        [
+          "到期日",
+          null,
+          "",
+          "date",
+          false,
+          "2027-01-17"
+        ],
+        [
+          "备注",
+          null,
+          "",
+          "text",
+          false,
+          "UIQA532-FEE-08 仅模拟，无实际资金流转"
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "取消",
+          false,
+          "button"
+        ],
+        [
+          "登记费用发票",
+          false,
+          "submit"
+        ]
+      ]
+    },
+    "id": "UIQA532-FEE-08",
+    "note": [
+      "已登记合作伙伴费用发票 UIQA532-FEE-08"
+    ],
+    "after": {
+      "route": "/finance/fees",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n付费管理\n65\n已登记合作伙伴费用发票 UIQA532-FEE-08\n合作伙伴费用发票\n费用发票搜索\n发票状态\n全部状态\n费用类型\n全部类型\n合作伙伴标识\n出运单号\n查询\n发票登记\n费用发票\t状态\t合作伙伴\t出运单\t费用类型\t发票金额\t未付\n\n费用发票\n\t\n状态\n\t\n合作伙伴\n\t\n出运单\n\t\n费用类型\n\t\n发票金额\n\t\n未付\n\nUIQA532-FEE-01\t未付款\tUIQA530 测试货代 01\tSP-E3S5WZ\t货代费\tCNY 4.50\tCNY 4.50\nUIQA532-FEE-02\t未付款\tUIQA530 测试货代 02\tSP-57E9J4\t货代费\tCNY 5.50\tCNY 5.50\nUIQA532-FEE-03\t未付款\tUIQA530 测试货代 03\tSP-2EFUKA\t货代费\tCNY 6.50\tCNY 6.50\nUIQA532-FEE-04\t未付款\tUIQA530 测试货代 04\tSP-EC3HG7\t货代费\tCNY 7.50\tCNY 7.50\nUIQA532-FEE-05\t未付款\tUIQA530 测试货代 05\tSP-MND8H3\t货代费\tCNY 8.50\tCNY 8.50\nUIQA532-FEE-06\t未付款\tUIQA530 测试货代 06\tSP-ZHMZR9\t货代费\tCNY 9.50\tCNY 9.50\nUIQA532-FEE-07\t未付款\tUIQA530 测试货代 07\tSP-DVAZ2K\t货代费\tCNY 10.50\tCNY 10.50\nUIQA532-FEE-08\t未付款\tUIQA530 测试货代 08\tSP-4UMZYZ\t货代费\tCNY 11.50\tCNY 11.50\n共 8 条\n1\n50 条/页\n应付费用查询\n应付费用搜索\n应付状态\n全部状态\n费用类型\n全部类型\n合作伙伴标识\n出运单号\n查询\n费用发票\t合作伙伴\t出运单\t费用类型\t发票金额\t已付费\t应付余额\t状态\n\n费用发票\n\t\n合作伙伴\n\t\n出运单\n\t\n费用类型\n\t\n发票金额\n\t\n已付费\n\t\n应付余额\n\t\n状态\n\nUIQA532-FEE-01\tUIQA530 测试货代 01\tSP-E3S5WZ\t货代费\tCNY 4.50\tCNY 0.00\tCNY 4.50\t未付款\nUIQA532-FEE-02\tUIQA530 测试货代 02\tSP-57E9J4\t货代费\tCNY 5.50\tCNY 0.00\tCNY 5.50\t未付款\nUIQA532-FEE-03\tUIQA530 测试货代 03\tSP-2EFUKA\t货代费\tCNY 6.50\tCNY 0.00\tCNY 6.50\t未付款\nUIQA532-FEE-04\tUIQA530 测试货代 04\tSP-EC3HG7\t货代费\tCNY 7.50\tCNY 0.00\tCNY 7.50\t未付款\nUIQA532-FEE-05\tUIQA530 测试货代 05\tSP-MND8H3\t货代费\tCNY 8.50\tCNY 0.00\tCNY 8.50\t未付款\nUIQA532-FEE-06\tUIQA530 测试货代 06\tSP-ZHMZR9\t货代费\tCNY 9.50\tCNY 0.00\tCNY 9.50\t未付款\nUIQA532-FEE-07\tUIQA530 测试货代 07\tSP-DVAZ2K\t货代费\tCNY 10.50\tCNY 0.00\tCNY 10.50\t未付款\nUIQA532-FEE-08\tUIQA530 测试货代 08\tSP-4UMZYZ\t货代费\tCNY 11.50\tCNY 0.00\tCNY 11.50\t未付款\n共 8 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "65",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "发票登记",
+          false
+        ],
+        [
+          "UIQA532-FEE-01",
+          false
+        ],
+        [
+          "UIQA532-FEE-02",
+          false
+        ],
+        [
+          "UIQA532-FEE-03",
+          false
+        ],
+        [
+          "UIQA532-FEE-04",
+          false
+        ],
+        [
+          "UIQA532-FEE-05",
+          false
+        ],
+        [
+          "UIQA532-FEE-06",
+          false
+        ],
+        [
+          "UIQA532-FEE-07",
+          false
+        ],
+        [
+          "UIQA532-FEE-08",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "费用发票",
+            "状态",
+            "合作伙伴",
+            "出运单",
+            "费用类型",
+            "发票金额",
+            "未付"
+          ],
+          "rows": [
+            "UIQA532-FEE-01 未付款 UIQA530 测试货代 01 SP-E3S5WZ 货代费 CNY 4.50 CNY 4.50",
+            "UIQA532-FEE-02 未付款 UIQA530 测试货代 02 SP-57E9J4 货代费 CNY 5.50 CNY 5.50",
+            "UIQA532-FEE-03 未付款 UIQA530 测试货代 03 SP-2EFUKA 货代费 CNY 6.50 CNY 6.50",
+            "UIQA532-FEE-04 未付款 UIQA530 测试货代 04 SP-EC3HG7 货代费 CNY 7.50 CNY 7.50",
+            "UIQA532-FEE-05 未付款 UIQA530 测试货代 05 SP-MND8H3 货代费 CNY 8.50 CNY 8.50",
+            "UIQA532-FEE-06 未付款 UIQA530 测试货代 06 SP-ZHMZR9 货代费 CNY 9.50 CNY 9.50",
+            "UIQA532-FEE-07 未付款 UIQA530 测试货代 07 SP-DVAZ2K 货代费 CNY 10.50 CNY 10.50",
+            "UIQA532-FEE-08 未付款 UIQA530 测试货代 08 SP-4UMZYZ 货代费 CNY 11.50 CNY 11.50"
+          ],
+          "pager": "共 8 条\n1\n50 条/页",
+          "sorting": 0
+        },
+        {
+          "heads": [
+            "费用发票",
+            "合作伙伴",
+            "出运单",
+            "费用类型",
+            "发票金额",
+            "已付费",
+            "应付余额",
+            "状态"
+          ],
+          "rows": [
+            "UIQA532-FEE-01 UIQA530 测试货代 01 SP-E3S5WZ 货代费 CNY 4.50 CNY 0.00 CNY 4.50 未付款",
+            "UIQA532-FEE-02 UIQA530 测试货代 02 SP-57E9J4 货代费 CNY 5.50 CNY 0.00 CNY 5.50 未付款",
+            "UIQA532-FEE-03 UIQA530 测试货代 03 SP-2EFUKA 货代费 CNY 6.50 CNY 0.00 CNY 6.50 未付款",
+            "UIQA532-FEE-04 UIQA530 测试货代 04 SP-EC3HG7 货代费 CNY 7.50 CNY 0.00 CNY 7.50 未付款",
+            "UIQA532-FEE-05 UIQA530 测试货代 05 SP-MND8H3 货代费 CNY 8.50 CNY 0.00 CNY 8.50 未付款",
+            "UIQA532-FEE-06 UIQA530 测试货代 06 SP-ZHMZR9 货代费 CNY 9.50 CNY 0.00 CNY 9.50 未付款",
+            "UIQA532-FEE-07 UIQA530 测试货代 07 SP-DVAZ2K 货代费 CNY 10.50 CNY 0.00 CNY 10.50 未付款",
+            "UIQA532-FEE-08 UIQA530 测试货代 08 SP-4UMZYZ 货代费 CNY 11.50 CNY 0.00 CNY 11.50 未付款"
+          ],
+          "pager": "共 8 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ],
+      "dialog": "费用发票登记费用发票号发票日期合作伙伴名称UIQA530 测试货代 08合作伙伴类型货代公司费用类型货代费出运单号SP-4UMZYZ业务员姓名系统管理员发票金额币种到期日备注取消登记费用发票"
+    },
+    "shot": "screenshots/UIQA532-FEE-08-1440.png",
+    "line": "UIQA532-FEE-08 未付款 UIQA530 测试货代 08 SP-4UMZYZ 货代费 CNY 11.50 CNY 11.50",
+    "done": true
+  },
+  {
+    "i": 8,
+    "code": "EC-PXCYSC",
+    "token": "UIQA530-EC-09",
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:17:36.551Z",
+    "view": [
+      1440,
+      900
+    ],
+    "route": "/finance/fees",
+    "form": {
+      "text": "费用发票登记\n费用发票号\n发票日期\n合作伙伴名称\nUIQA530 测试货代 09\n合作伙伴类型\n货代公司\n费用类型\n货代费\n出运单号\nSP-HMZF9H\n业务员姓名\n系统管理员\n发票金额\n币种\n到期日\n备注\n取消\n登记费用发票",
+      "fields": [
+        [
+          "费用发票号",
+          null,
+          "partner-fee-invoice-no",
+          "text",
+          false,
+          "UIQA532-FEE-09"
+        ],
+        [
+          "发票日期",
+          null,
+          "",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "合作伙伴名称",
+          "合作伙伴名称",
+          "_r_s_",
+          "search",
+          false,
+          "UIQA530 测试货代 09"
+        ],
+        [
+          "合作伙伴类型",
+          null,
+          "_r_u_",
+          "search",
+          false,
+          "货代公司"
+        ],
+        [
+          "费用类型",
+          null,
+          "_r_10_",
+          "search",
+          false,
+          "货代费"
+        ],
+        [
+          "出运单号",
+          "出运单号",
+          "_r_12_",
+          "search",
+          false,
+          "SP-HMZF9H"
+        ],
+        [
+          "业务员姓名",
+          "业务员姓名",
+          "_r_14_",
+          "search",
+          false,
+          "系统管理员"
+        ],
+        [
+          "发票金额",
+          null,
+          "",
+          "text",
+          false,
+          "12.50"
+        ],
+        [
+          "币种",
+          null,
+          "",
+          "text",
+          false,
+          "CNY"
+        ],
+        [
+          "到期日",
+          null,
+          "",
+          "date",
+          false,
+          "2027-01-17"
+        ],
+        [
+          "备注",
+          null,
+          "",
+          "text",
+          false,
+          "UIQA532-FEE-09 仅模拟，无实际资金流转"
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "取消",
+          false,
+          "button"
+        ],
+        [
+          "登记费用发票",
+          false,
+          "submit"
+        ]
+      ]
+    },
+    "id": "UIQA532-FEE-09",
+    "note": [
+      "已登记合作伙伴费用发票 UIQA532-FEE-09"
+    ],
+    "after": {
+      "route": "/finance/fees",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n付费管理\n65\n已登记合作伙伴费用发票 UIQA532-FEE-09\n合作伙伴费用发票\n费用发票搜索\n发票状态\n全部状态\n费用类型\n全部类型\n合作伙伴标识\n出运单号\n查询\n发票登记\n费用发票\t状态\t合作伙伴\t出运单\t费用类型\t发票金额\t未付\n\n费用发票\n\t\n状态\n\t\n合作伙伴\n\t\n出运单\n\t\n费用类型\n\t\n发票金额\n\t\n未付\n\nUIQA532-FEE-01\t未付款\tUIQA530 测试货代 01\tSP-E3S5WZ\t货代费\tCNY 4.50\tCNY 4.50\nUIQA532-FEE-02\t未付款\tUIQA530 测试货代 02\tSP-57E9J4\t货代费\tCNY 5.50\tCNY 5.50\nUIQA532-FEE-03\t未付款\tUIQA530 测试货代 03\tSP-2EFUKA\t货代费\tCNY 6.50\tCNY 6.50\nUIQA532-FEE-04\t未付款\tUIQA530 测试货代 04\tSP-EC3HG7\t货代费\tCNY 7.50\tCNY 7.50\nUIQA532-FEE-05\t未付款\tUIQA530 测试货代 05\tSP-MND8H3\t货代费\tCNY 8.50\tCNY 8.50\nUIQA532-FEE-06\t未付款\tUIQA530 测试货代 06\tSP-ZHMZR9\t货代费\tCNY 9.50\tCNY 9.50\nUIQA532-FEE-07\t未付款\tUIQA530 测试货代 07\tSP-DVAZ2K\t货代费\tCNY 10.50\tCNY 10.50\nUIQA532-FEE-08\t未付款\tUIQA530 测试货代 08\tSP-4UMZYZ\t货代费\tCNY 11.50\tCNY 11.50\nUIQA532-FEE-09\t未付款\tUIQA530 测试货代 09\tSP-HMZF9H\t货代费\tCNY 12.50\tCNY 12.50\n共 9 条\n1\n50 条/页\n应付费用查询\n应付费用搜索\n应付状态\n全部状态\n费用类型\n全部类型\n合作伙伴标识\n出运单号\n查询\n费用发票\t合作伙伴\t出运单\t费用类型\t发票金额\t已付费\t应付余额\t状态\n\n费用发票\n\t\n合作伙伴\n\t\n出运单\n\t\n费用类型\n\t\n发票金额\n\t\n已付费\n\t\n应付余额\n\t\n状态\n\nUIQA532-FEE-01\tUIQA530 测试货代 01\tSP-E3S5WZ\t货代费\tCNY 4.50\tCNY 0.00\tCNY 4.50\t未付款\nUIQA532-FEE-02\tUIQA530 测试货代 02\tSP-57E9J4\t货代费\tCNY 5.50\tCNY 0.00\tCNY 5.50\t未付款\nUIQA532-FEE-03\tUIQA530 测试货代 03\tSP-2EFUKA\t货代费\tCNY 6.50\tCNY 0.00\tCNY 6.50\t未付款\nUIQA532-FEE-04\tUIQA530 测试货代 04\tSP-EC3HG7\t货代费\tCNY 7.50\tCNY 0.00\tCNY 7.50\t未付款\nUIQA532-FEE-05\tUIQA530 测试货代 05\tSP-MND8H3\t货代费\tCNY 8.50\tCNY 0.00\tCNY 8.50\t未付款\nUIQA532-FEE-06\tUIQA530 测试货代 06\tSP-ZHMZR9\t货代费\tCNY 9.50\tCNY 0.00\tCNY 9.50\t未付款\nUIQA532-FEE-07\tUIQA530 测试货代 07\tSP-DVAZ2K\t货代费\tCNY 10.50\tCNY 0.00\tCNY 10.50\t未付款\nUIQA532-FEE-08\tUIQA530 测试货代 08\tSP-4UMZYZ\t货代费\tCNY 11.50\tCNY 0.00\tCNY 11.50\t未付款\nUIQA532-FEE-09\tUIQA530 测试货代 09\tSP-HMZF9H\t货代费\tCNY 12.50\tCNY 0.00\tCNY 12.50\t未付款\n共 9 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "65",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "发票登记",
+          false
+        ],
+        [
+          "UIQA532-FEE-01",
+          false
+        ],
+        [
+          "UIQA532-FEE-02",
+          false
+        ],
+        [
+          "UIQA532-FEE-03",
+          false
+        ],
+        [
+          "UIQA532-FEE-04",
+          false
+        ],
+        [
+          "UIQA532-FEE-05",
+          false
+        ],
+        [
+          "UIQA532-FEE-06",
+          false
+        ],
+        [
+          "UIQA532-FEE-07",
+          false
+        ],
+        [
+          "UIQA532-FEE-08",
+          false
+        ],
+        [
+          "UIQA532-FEE-09",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "费用发票",
+            "状态",
+            "合作伙伴",
+            "出运单",
+            "费用类型",
+            "发票金额",
+            "未付"
+          ],
+          "rows": [
+            "UIQA532-FEE-01 未付款 UIQA530 测试货代 01 SP-E3S5WZ 货代费 CNY 4.50 CNY 4.50",
+            "UIQA532-FEE-02 未付款 UIQA530 测试货代 02 SP-57E9J4 货代费 CNY 5.50 CNY 5.50",
+            "UIQA532-FEE-03 未付款 UIQA530 测试货代 03 SP-2EFUKA 货代费 CNY 6.50 CNY 6.50",
+            "UIQA532-FEE-04 未付款 UIQA530 测试货代 04 SP-EC3HG7 货代费 CNY 7.50 CNY 7.50",
+            "UIQA532-FEE-05 未付款 UIQA530 测试货代 05 SP-MND8H3 货代费 CNY 8.50 CNY 8.50",
+            "UIQA532-FEE-06 未付款 UIQA530 测试货代 06 SP-ZHMZR9 货代费 CNY 9.50 CNY 9.50",
+            "UIQA532-FEE-07 未付款 UIQA530 测试货代 07 SP-DVAZ2K 货代费 CNY 10.50 CNY 10.50",
+            "UIQA532-FEE-08 未付款 UIQA530 测试货代 08 SP-4UMZYZ 货代费 CNY 11.50 CNY 11.50",
+            "UIQA532-FEE-09 未付款 UIQA530 测试货代 09 SP-HMZF9H 货代费 CNY 12.50 CNY 12.50"
+          ],
+          "pager": "共 9 条\n1\n50 条/页",
+          "sorting": 0
+        },
+        {
+          "heads": [
+            "费用发票",
+            "合作伙伴",
+            "出运单",
+            "费用类型",
+            "发票金额",
+            "已付费",
+            "应付余额",
+            "状态"
+          ],
+          "rows": [
+            "UIQA532-FEE-01 UIQA530 测试货代 01 SP-E3S5WZ 货代费 CNY 4.50 CNY 0.00 CNY 4.50 未付款",
+            "UIQA532-FEE-02 UIQA530 测试货代 02 SP-57E9J4 货代费 CNY 5.50 CNY 0.00 CNY 5.50 未付款",
+            "UIQA532-FEE-03 UIQA530 测试货代 03 SP-2EFUKA 货代费 CNY 6.50 CNY 0.00 CNY 6.50 未付款",
+            "UIQA532-FEE-04 UIQA530 测试货代 04 SP-EC3HG7 货代费 CNY 7.50 CNY 0.00 CNY 7.50 未付款",
+            "UIQA532-FEE-05 UIQA530 测试货代 05 SP-MND8H3 货代费 CNY 8.50 CNY 0.00 CNY 8.50 未付款",
+            "UIQA532-FEE-06 UIQA530 测试货代 06 SP-ZHMZR9 货代费 CNY 9.50 CNY 0.00 CNY 9.50 未付款",
+            "UIQA532-FEE-07 UIQA530 测试货代 07 SP-DVAZ2K 货代费 CNY 10.50 CNY 0.00 CNY 10.50 未付款",
+            "UIQA532-FEE-08 UIQA530 测试货代 08 SP-4UMZYZ 货代费 CNY 11.50 CNY 0.00 CNY 11.50 未付款",
+            "UIQA532-FEE-09 UIQA530 测试货代 09 SP-HMZF9H 货代费 CNY 12.50 CNY 0.00 CNY 12.50 未付款"
+          ],
+          "pager": "共 9 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ],
+      "dialog": "费用发票登记费用发票号发票日期合作伙伴名称UIQA530 测试货代 09合作伙伴类型货代公司费用类型货代费出运单号SP-HMZF9H业务员姓名系统管理员发票金额币种到期日备注取消登记费用发票"
+    },
+    "shot": "screenshots/UIQA532-FEE-09-1440.png",
+    "line": "UIQA532-FEE-09 未付款 UIQA530 测试货代 09 SP-HMZF9H 货代费 CNY 12.50 CNY 12.50",
+    "done": true
+  },
+  {
+    "i": 9,
+    "code": "EC-7RB43J",
+    "token": "UIQA530-EC-10",
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:17:39.002Z",
+    "view": [
+      1440,
+      900
+    ],
+    "route": "/finance/fees",
+    "form": {
+      "text": "费用发票登记\n费用发票号\n发票日期\n合作伙伴名称\nUIQA530 测试货代 10\n合作伙伴类型\n货代公司\n费用类型\n货代费\n出运单号\nSP-G8P827\n业务员姓名\n系统管理员\n发票金额\n币种\n到期日\n备注\n取消\n登记费用发票",
+      "fields": [
+        [
+          "费用发票号",
+          null,
+          "partner-fee-invoice-no",
+          "text",
+          false,
+          "UIQA532-FEE-10"
+        ],
+        [
+          "发票日期",
+          null,
+          "",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "合作伙伴名称",
+          "合作伙伴名称",
+          "_r_s_",
+          "search",
+          false,
+          "UIQA530 测试货代 10"
+        ],
+        [
+          "合作伙伴类型",
+          null,
+          "_r_u_",
+          "search",
+          false,
+          "货代公司"
+        ],
+        [
+          "费用类型",
+          null,
+          "_r_10_",
+          "search",
+          false,
+          "货代费"
+        ],
+        [
+          "出运单号",
+          "出运单号",
+          "_r_12_",
+          "search",
+          false,
+          "SP-G8P827"
+        ],
+        [
+          "业务员姓名",
+          "业务员姓名",
+          "_r_14_",
+          "search",
+          false,
+          "系统管理员"
+        ],
+        [
+          "发票金额",
+          null,
+          "",
+          "text",
+          false,
+          "13.50"
+        ],
+        [
+          "币种",
+          null,
+          "",
+          "text",
+          false,
+          "CNY"
+        ],
+        [
+          "到期日",
+          null,
+          "",
+          "date",
+          false,
+          "2027-01-17"
+        ],
+        [
+          "备注",
+          null,
+          "",
+          "text",
+          false,
+          "UIQA532-FEE-10 仅模拟，无实际资金流转"
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "取消",
+          false,
+          "button"
+        ],
+        [
+          "登记费用发票",
+          false,
+          "submit"
+        ]
+      ]
+    },
+    "id": "UIQA532-FEE-10",
+    "note": [
+      "已登记合作伙伴费用发票 UIQA532-FEE-10"
+    ],
+    "after": {
+      "route": "/finance/fees",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n付费管理\n65\n已登记合作伙伴费用发票 UIQA532-FEE-10\n合作伙伴费用发票\n费用发票搜索\n发票状态\n全部状态\n费用类型\n全部类型\n合作伙伴标识\n出运单号\n查询\n发票登记\n费用发票\t状态\t合作伙伴\t出运单\t费用类型\t发票金额\t未付\n\n费用发票\n\t\n状态\n\t\n合作伙伴\n\t\n出运单\n\t\n费用类型\n\t\n发票金额\n\t\n未付\n\nUIQA532-FEE-01\t未付款\tUIQA530 测试货代 01\tSP-E3S5WZ\t货代费\tCNY 4.50\tCNY 4.50\nUIQA532-FEE-02\t未付款\tUIQA530 测试货代 02\tSP-57E9J4\t货代费\tCNY 5.50\tCNY 5.50\nUIQA532-FEE-03\t未付款\tUIQA530 测试货代 03\tSP-2EFUKA\t货代费\tCNY 6.50\tCNY 6.50\nUIQA532-FEE-04\t未付款\tUIQA530 测试货代 04\tSP-EC3HG7\t货代费\tCNY 7.50\tCNY 7.50\nUIQA532-FEE-05\t未付款\tUIQA530 测试货代 05\tSP-MND8H3\t货代费\tCNY 8.50\tCNY 8.50\nUIQA532-FEE-06\t未付款\tUIQA530 测试货代 06\tSP-ZHMZR9\t货代费\tCNY 9.50\tCNY 9.50\nUIQA532-FEE-07\t未付款\tUIQA530 测试货代 07\tSP-DVAZ2K\t货代费\tCNY 10.50\tCNY 10.50\nUIQA532-FEE-08\t未付款\tUIQA530 测试货代 08\tSP-4UMZYZ\t货代费\tCNY 11.50\tCNY 11.50\nUIQA532-FEE-09\t未付款\tUIQA530 测试货代 09\tSP-HMZF9H\t货代费\tCNY 12.50\tCNY 12.50\nUIQA532-FEE-10\t未付款\tUIQA530 测试货代 10\tSP-G8P827\t货代费\tCNY 13.50\tCNY 13.50\n共 10 条\n1\n50 条/页\n应付费用查询\n应付费用搜索\n应付状态\n全部状态\n费用类型\n全部类型\n合作伙伴标识\n出运单号\n查询\n费用发票\t合作伙伴\t出运单\t费用类型\t发票金额\t已付费\t应付余额\t状态\n\n费用发票\n\t\n合作伙伴\n\t\n出运单\n\t\n费用类型\n\t\n发票金额\n\t\n已付费\n\t\n应付余额\n\t\n状态\n\nUIQA532-FEE-01\tUIQA530 测试货代 01\tSP-E3S5WZ\t货代费\tCNY 4.50\tCNY 0.00\tCNY 4.50\t未付款\nUIQA532-FEE-02\tUIQA530 测试货代 02\tSP-57E9J4\t货代费\tCNY 5.50\tCNY 0.00\tCNY 5.50\t未付款\nUIQA532-FEE-03\tUIQA530 测试货代 03\tSP-2EFUKA\t货代费\tCNY 6.50\tCNY 0.00\tCNY 6.50\t未付款\nUIQA532-FEE-04\tUIQA530 测试货代 04\tSP-EC3HG7\t货代费\tCNY 7.50\tCNY 0.00\tCNY 7.50\t未付款\nUIQA532-FEE-05\tUIQA530 测试货代 05\tSP-MND8H3\t货代费\tCNY 8.50\tCNY 0.00\tCNY 8.50\t未付款\nUIQA532-FEE-06\tUIQA530 测试货代 06\tSP-ZHMZR9\t货代费\tCNY 9.50\tCNY 0.00\tCNY 9.50\t未付款\nUIQA532-FEE-07\tUIQA530 测试货代 07\tSP-DVAZ2K\t货代费\tCNY 10.50\tCNY 0.00\tCNY 10.50\t未付款\nUIQA532-FEE-08\tUIQA530 测试货代 08\tSP-4UMZYZ\t货代费\tCNY 11.50\tCNY 0.00\tCNY 11.50\t未付款\nUIQA532-FEE-09\tUIQA530 测试货代 09\tSP-HMZF9H\t货代费\tCNY 12.50\tCNY 0.00\tCNY 12.50\t未付款\nUIQA532-FEE-10\tUIQA530 测试货代 10\tSP-G8P827\t货代费\tCNY 13.50\tCNY 0.00\tCNY 13.50\t未付款\n共 10 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "65",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "发票登记",
+          false
+        ],
+        [
+          "UIQA532-FEE-01",
+          false
+        ],
+        [
+          "UIQA532-FEE-02",
+          false
+        ],
+        [
+          "UIQA532-FEE-03",
+          false
+        ],
+        [
+          "UIQA532-FEE-04",
+          false
+        ],
+        [
+          "UIQA532-FEE-05",
+          false
+        ],
+        [
+          "UIQA532-FEE-06",
+          false
+        ],
+        [
+          "UIQA532-FEE-07",
+          false
+        ],
+        [
+          "UIQA532-FEE-08",
+          false
+        ],
+        [
+          "UIQA532-FEE-09",
+          false
+        ],
+        [
+          "UIQA532-FEE-10",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "费用发票",
+            "状态",
+            "合作伙伴",
+            "出运单",
+            "费用类型",
+            "发票金额",
+            "未付"
+          ],
+          "rows": [
+            "UIQA532-FEE-01 未付款 UIQA530 测试货代 01 SP-E3S5WZ 货代费 CNY 4.50 CNY 4.50",
+            "UIQA532-FEE-02 未付款 UIQA530 测试货代 02 SP-57E9J4 货代费 CNY 5.50 CNY 5.50",
+            "UIQA532-FEE-03 未付款 UIQA530 测试货代 03 SP-2EFUKA 货代费 CNY 6.50 CNY 6.50",
+            "UIQA532-FEE-04 未付款 UIQA530 测试货代 04 SP-EC3HG7 货代费 CNY 7.50 CNY 7.50",
+            "UIQA532-FEE-05 未付款 UIQA530 测试货代 05 SP-MND8H3 货代费 CNY 8.50 CNY 8.50",
+            "UIQA532-FEE-06 未付款 UIQA530 测试货代 06 SP-ZHMZR9 货代费 CNY 9.50 CNY 9.50",
+            "UIQA532-FEE-07 未付款 UIQA530 测试货代 07 SP-DVAZ2K 货代费 CNY 10.50 CNY 10.50",
+            "UIQA532-FEE-08 未付款 UIQA530 测试货代 08 SP-4UMZYZ 货代费 CNY 11.50 CNY 11.50",
+            "UIQA532-FEE-09 未付款 UIQA530 测试货代 09 SP-HMZF9H 货代费 CNY 12.50 CNY 12.50",
+            "UIQA532-FEE-10 未付款 UIQA530 测试货代 10 SP-G8P827 货代费 CNY 13.50 CNY 13.50"
+          ],
+          "pager": "共 10 条\n1\n50 条/页",
+          "sorting": 0
+        },
+        {
+          "heads": [
+            "费用发票",
+            "合作伙伴",
+            "出运单",
+            "费用类型",
+            "发票金额",
+            "已付费",
+            "应付余额",
+            "状态"
+          ],
+          "rows": [
+            "UIQA532-FEE-01 UIQA530 测试货代 01 SP-E3S5WZ 货代费 CNY 4.50 CNY 0.00 CNY 4.50 未付款",
+            "UIQA532-FEE-02 UIQA530 测试货代 02 SP-57E9J4 货代费 CNY 5.50 CNY 0.00 CNY 5.50 未付款",
+            "UIQA532-FEE-03 UIQA530 测试货代 03 SP-2EFUKA 货代费 CNY 6.50 CNY 0.00 CNY 6.50 未付款",
+            "UIQA532-FEE-04 UIQA530 测试货代 04 SP-EC3HG7 货代费 CNY 7.50 CNY 0.00 CNY 7.50 未付款",
+            "UIQA532-FEE-05 UIQA530 测试货代 05 SP-MND8H3 货代费 CNY 8.50 CNY 0.00 CNY 8.50 未付款",
+            "UIQA532-FEE-06 UIQA530 测试货代 06 SP-ZHMZR9 货代费 CNY 9.50 CNY 0.00 CNY 9.50 未付款",
+            "UIQA532-FEE-07 UIQA530 测试货代 07 SP-DVAZ2K 货代费 CNY 10.50 CNY 0.00 CNY 10.50 未付款",
+            "UIQA532-FEE-08 UIQA530 测试货代 08 SP-4UMZYZ 货代费 CNY 11.50 CNY 0.00 CNY 11.50 未付款",
+            "UIQA532-FEE-09 UIQA530 测试货代 09 SP-HMZF9H 货代费 CNY 12.50 CNY 0.00 CNY 12.50 未付款",
+            "UIQA532-FEE-10 UIQA530 测试货代 10 SP-G8P827 货代费 CNY 13.50 CNY 0.00 CNY 13.50 未付款"
+          ],
+          "pager": "共 10 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ],
+      "dialog": "费用发票登记费用发票号发票日期合作伙伴名称UIQA530 测试货代 10合作伙伴类型货代公司费用类型货代费出运单号SP-G8P827业务员姓名系统管理员发票金额币种到期日备注取消登记费用发票"
+    },
+    "shot": "screenshots/UIQA532-FEE-10-1440.png",
+    "line": "UIQA532-FEE-10 未付款 UIQA530 测试货代 10 SP-G8P827 货代费 CNY 13.50 CNY 13.50",
+    "done": true
+  },
+  {
+    "i": 10,
+    "code": "EC-U2PZD2",
+    "token": "UIQA530-EC-11",
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:17:41.372Z",
+    "view": [
+      1440,
+      900
+    ],
+    "route": "/finance/fees",
+    "form": {
+      "text": "费用发票登记\n费用发票号\n发票日期\n合作伙伴名称\nUIQA530 测试货代 11\n合作伙伴类型\n货代公司\n费用类型\n货代费\n出运单号\nSP-R3NQK3\n业务员姓名\n系统管理员\n发票金额\n币种\n到期日\n备注\n取消\n登记费用发票",
+      "fields": [
+        [
+          "费用发票号",
+          null,
+          "partner-fee-invoice-no",
+          "text",
+          false,
+          "UIQA532-FEE-11"
+        ],
+        [
+          "发票日期",
+          null,
+          "",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "合作伙伴名称",
+          "合作伙伴名称",
+          "_r_s_",
+          "search",
+          false,
+          "UIQA530 测试货代 11"
+        ],
+        [
+          "合作伙伴类型",
+          null,
+          "_r_u_",
+          "search",
+          false,
+          "货代公司"
+        ],
+        [
+          "费用类型",
+          null,
+          "_r_10_",
+          "search",
+          false,
+          "货代费"
+        ],
+        [
+          "出运单号",
+          "出运单号",
+          "_r_12_",
+          "search",
+          false,
+          "SP-R3NQK3"
+        ],
+        [
+          "业务员姓名",
+          "业务员姓名",
+          "_r_14_",
+          "search",
+          false,
+          "系统管理员"
+        ],
+        [
+          "发票金额",
+          null,
+          "",
+          "text",
+          false,
+          "14.50"
+        ],
+        [
+          "币种",
+          null,
+          "",
+          "text",
+          false,
+          "CNY"
+        ],
+        [
+          "到期日",
+          null,
+          "",
+          "date",
+          false,
+          "2027-01-17"
+        ],
+        [
+          "备注",
+          null,
+          "",
+          "text",
+          false,
+          "UIQA532-FEE-11 仅模拟，无实际资金流转"
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "取消",
+          false,
+          "button"
+        ],
+        [
+          "登记费用发票",
+          false,
+          "submit"
+        ]
+      ]
+    },
+    "id": "UIQA532-FEE-11",
+    "note": [
+      "已登记合作伙伴费用发票 UIQA532-FEE-11"
+    ],
+    "after": {
+      "route": "/finance/fees",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n付费管理\n65\n已登记合作伙伴费用发票 UIQA532-FEE-11\n合作伙伴费用发票\n费用发票搜索\n发票状态\n全部状态\n费用类型\n全部类型\n合作伙伴标识\n出运单号\n查询\n发票登记\n费用发票\t状态\t合作伙伴\t出运单\t费用类型\t发票金额\t未付\n\n费用发票\n\t\n状态\n\t\n合作伙伴\n\t\n出运单\n\t\n费用类型\n\t\n发票金额\n\t\n未付\n\nUIQA532-FEE-01\t未付款\tUIQA530 测试货代 01\tSP-E3S5WZ\t货代费\tCNY 4.50\tCNY 4.50\nUIQA532-FEE-02\t未付款\tUIQA530 测试货代 02\tSP-57E9J4\t货代费\tCNY 5.50\tCNY 5.50\nUIQA532-FEE-03\t未付款\tUIQA530 测试货代 03\tSP-2EFUKA\t货代费\tCNY 6.50\tCNY 6.50\nUIQA532-FEE-04\t未付款\tUIQA530 测试货代 04\tSP-EC3HG7\t货代费\tCNY 7.50\tCNY 7.50\nUIQA532-FEE-05\t未付款\tUIQA530 测试货代 05\tSP-MND8H3\t货代费\tCNY 8.50\tCNY 8.50\nUIQA532-FEE-06\t未付款\tUIQA530 测试货代 06\tSP-ZHMZR9\t货代费\tCNY 9.50\tCNY 9.50\nUIQA532-FEE-07\t未付款\tUIQA530 测试货代 07\tSP-DVAZ2K\t货代费\tCNY 10.50\tCNY 10.50\nUIQA532-FEE-08\t未付款\tUIQA530 测试货代 08\tSP-4UMZYZ\t货代费\tCNY 11.50\tCNY 11.50\nUIQA532-FEE-09\t未付款\tUIQA530 测试货代 09\tSP-HMZF9H\t货代费\tCNY 12.50\tCNY 12.50\nUIQA532-FEE-10\t未付款\tUIQA530 测试货代 10\tSP-G8P827\t货代费\tCNY 13.50\tCNY 13.50\nUIQA532-FEE-11\t未付款\tUIQA530 测试货代 11\tSP-R3NQK3\t货代费\tCNY 14.50\tCNY 14.50\n共 11 条\n1\n50 条/页\n应付费用查询\n应付费用搜索\n应付状态\n全部状态\n费用类型\n全部类型\n合作伙伴标识\n出运单号\n查询\n费用发票\t合作伙伴\t出运单\t费用类型\t发票金额\t已付费\t应付余额\t状态\n\n费用发票\n\t\n合作伙伴\n\t\n出运单\n\t\n费用类型\n\t\n发票金额\n\t\n已付费\n\t\n应付余额\n\t\n状态\n\nUIQA532-FEE-01\tUIQA530 测试货代 01\tSP-E3S5WZ\t货代费\tCNY 4.50\tCNY 0.00\tCNY 4.50\t未付款\nUIQA532-FEE-02\tUIQA530 测试货代 02\tSP-57E9J4\t货代费\tCNY 5.50\tCNY 0.00\tCNY 5.50\t未付款\nUIQA532-FEE-03\tUIQA530 测试货代 03\tSP-2EFUKA\t货代费\tCNY 6.50\tCNY 0.00\tCNY 6.50\t未付款\nUIQA532-FEE-04\tUIQA530 测试货代 04\tSP-EC3HG7\t货代费\tCNY 7.50\tCNY 0.00\tCNY 7.50\t未付款\nUIQA532-FEE-05\tUIQA530 测试货代 05\tSP-MND8H3\t货代费\tCNY 8.50\tCNY 0.00\tCNY 8.50\t未付款\nUIQA532-FEE-06\tUIQA530 测试货代 06\tSP-ZHMZR9\t货代费\tCNY 9.50\tCNY 0.00\tCNY 9.50\t未付款\nUIQA532-FEE-07\tUIQA530 测试货代 07\tSP-DVAZ2K\t货代费\tCNY 10.50\tCNY 0.00\tCNY 10.50\t未付款\nUIQA532-FEE-08\tUIQA530 测试货代 08\tSP-4UMZYZ\t货代费\tCNY 11.50\tCNY 0.00\tCNY 11.50\t未付款\nUIQA532-FEE-09\tUIQA530 测试货代 09\tSP-HMZF9H\t货代费\tCNY 12.50\tCNY 0.00\tCNY 12.50\t未付款\nUIQA532-FEE-10\tUIQA530 测试货代 10\tSP-G8P827\t货代费\tCNY 13.50\tCNY 0.00\tCNY 13.50\t未付款\nUIQA532-FEE-11\tUIQA530 测试货代 11\tSP-R3NQK3\t货代费\tCNY 14.50\tCNY 0.00\tCNY 14.50\t未付款\n共 11 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "65",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "发票登记",
+          false
+        ],
+        [
+          "UIQA532-FEE-01",
+          false
+        ],
+        [
+          "UIQA532-FEE-02",
+          false
+        ],
+        [
+          "UIQA532-FEE-03",
+          false
+        ],
+        [
+          "UIQA532-FEE-04",
+          false
+        ],
+        [
+          "UIQA532-FEE-05",
+          false
+        ],
+        [
+          "UIQA532-FEE-06",
+          false
+        ],
+        [
+          "UIQA532-FEE-07",
+          false
+        ],
+        [
+          "UIQA532-FEE-08",
+          false
+        ],
+        [
+          "UIQA532-FEE-09",
+          false
+        ],
+        [
+          "UIQA532-FEE-10",
+          false
+        ],
+        [
+          "UIQA532-FEE-11",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "费用发票",
+            "状态",
+            "合作伙伴",
+            "出运单",
+            "费用类型",
+            "发票金额",
+            "未付"
+          ],
+          "rows": [
+            "UIQA532-FEE-01 未付款 UIQA530 测试货代 01 SP-E3S5WZ 货代费 CNY 4.50 CNY 4.50",
+            "UIQA532-FEE-02 未付款 UIQA530 测试货代 02 SP-57E9J4 货代费 CNY 5.50 CNY 5.50",
+            "UIQA532-FEE-03 未付款 UIQA530 测试货代 03 SP-2EFUKA 货代费 CNY 6.50 CNY 6.50",
+            "UIQA532-FEE-04 未付款 UIQA530 测试货代 04 SP-EC3HG7 货代费 CNY 7.50 CNY 7.50",
+            "UIQA532-FEE-05 未付款 UIQA530 测试货代 05 SP-MND8H3 货代费 CNY 8.50 CNY 8.50",
+            "UIQA532-FEE-06 未付款 UIQA530 测试货代 06 SP-ZHMZR9 货代费 CNY 9.50 CNY 9.50",
+            "UIQA532-FEE-07 未付款 UIQA530 测试货代 07 SP-DVAZ2K 货代费 CNY 10.50 CNY 10.50",
+            "UIQA532-FEE-08 未付款 UIQA530 测试货代 08 SP-4UMZYZ 货代费 CNY 11.50 CNY 11.50",
+            "UIQA532-FEE-09 未付款 UIQA530 测试货代 09 SP-HMZF9H 货代费 CNY 12.50 CNY 12.50",
+            "UIQA532-FEE-10 未付款 UIQA530 测试货代 10 SP-G8P827 货代费 CNY 13.50 CNY 13.50",
+            "UIQA532-FEE-11 未付款 UIQA530 测试货代 11 SP-R3NQK3 货代费 CNY 14.50 CNY 14.50"
+          ],
+          "pager": "共 11 条\n1\n50 条/页",
+          "sorting": 0
+        },
+        {
+          "heads": [
+            "费用发票",
+            "合作伙伴",
+            "出运单",
+            "费用类型",
+            "发票金额",
+            "已付费",
+            "应付余额",
+            "状态"
+          ],
+          "rows": [
+            "UIQA532-FEE-01 UIQA530 测试货代 01 SP-E3S5WZ 货代费 CNY 4.50 CNY 0.00 CNY 4.50 未付款",
+            "UIQA532-FEE-02 UIQA530 测试货代 02 SP-57E9J4 货代费 CNY 5.50 CNY 0.00 CNY 5.50 未付款",
+            "UIQA532-FEE-03 UIQA530 测试货代 03 SP-2EFUKA 货代费 CNY 6.50 CNY 0.00 CNY 6.50 未付款",
+            "UIQA532-FEE-04 UIQA530 测试货代 04 SP-EC3HG7 货代费 CNY 7.50 CNY 0.00 CNY 7.50 未付款",
+            "UIQA532-FEE-05 UIQA530 测试货代 05 SP-MND8H3 货代费 CNY 8.50 CNY 0.00 CNY 8.50 未付款",
+            "UIQA532-FEE-06 UIQA530 测试货代 06 SP-ZHMZR9 货代费 CNY 9.50 CNY 0.00 CNY 9.50 未付款",
+            "UIQA532-FEE-07 UIQA530 测试货代 07 SP-DVAZ2K 货代费 CNY 10.50 CNY 0.00 CNY 10.50 未付款",
+            "UIQA532-FEE-08 UIQA530 测试货代 08 SP-4UMZYZ 货代费 CNY 11.50 CNY 0.00 CNY 11.50 未付款",
+            "UIQA532-FEE-09 UIQA530 测试货代 09 SP-HMZF9H 货代费 CNY 12.50 CNY 0.00 CNY 12.50 未付款",
+            "UIQA532-FEE-10 UIQA530 测试货代 10 SP-G8P827 货代费 CNY 13.50 CNY 0.00 CNY 13.50 未付款",
+            "UIQA532-FEE-11 UIQA530 测试货代 11 SP-R3NQK3 货代费 CNY 14.50 CNY 0.00 CNY 14.50 未付款"
+          ],
+          "pager": "共 11 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ],
+      "dialog": "费用发票登记费用发票号发票日期合作伙伴名称UIQA530 测试货代 11合作伙伴类型货代公司费用类型货代费出运单号SP-R3NQK3业务员姓名系统管理员发票金额币种到期日备注取消登记费用发票"
+    },
+    "shot": "screenshots/UIQA532-FEE-11-1440.png",
+    "line": "UIQA532-FEE-11 未付款 UIQA530 测试货代 11 SP-R3NQK3 货代费 CNY 14.50 CNY 14.50",
+    "done": true
+  },
+  {
+    "i": 11,
+    "code": "EC-JAD622",
+    "token": "UIQA530-EC-12",
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:17:43.968Z",
+    "view": [
+      1440,
+      900
+    ],
+    "route": "/finance/fees",
+    "form": {
+      "text": "费用发票登记\n费用发票号\n发票日期\n合作伙伴名称\nUIQA530 测试货代 12\n合作伙伴类型\n货代公司\n费用类型\n货代费\n出运单号\nSP-R7P752\n业务员姓名\n系统管理员\n发票金额\n币种\n到期日\n备注\n取消\n登记费用发票",
+      "fields": [
+        [
+          "费用发票号",
+          null,
+          "partner-fee-invoice-no",
+          "text",
+          false,
+          "UIQA532-FEE-12"
+        ],
+        [
+          "发票日期",
+          null,
+          "",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "合作伙伴名称",
+          "合作伙伴名称",
+          "_r_s_",
+          "search",
+          false,
+          "UIQA530 测试货代 12"
+        ],
+        [
+          "合作伙伴类型",
+          null,
+          "_r_u_",
+          "search",
+          false,
+          "货代公司"
+        ],
+        [
+          "费用类型",
+          null,
+          "_r_10_",
+          "search",
+          false,
+          "货代费"
+        ],
+        [
+          "出运单号",
+          "出运单号",
+          "_r_12_",
+          "search",
+          false,
+          "SP-R7P752"
+        ],
+        [
+          "业务员姓名",
+          "业务员姓名",
+          "_r_14_",
+          "search",
+          false,
+          "系统管理员"
+        ],
+        [
+          "发票金额",
+          null,
+          "",
+          "text",
+          false,
+          "15.50"
+        ],
+        [
+          "币种",
+          null,
+          "",
+          "text",
+          false,
+          "CNY"
+        ],
+        [
+          "到期日",
+          null,
+          "",
+          "date",
+          false,
+          "2027-01-17"
+        ],
+        [
+          "备注",
+          null,
+          "",
+          "text",
+          false,
+          "UIQA532-FEE-12 仅模拟，无实际资金流转"
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "取消",
+          false,
+          "button"
+        ],
+        [
+          "登记费用发票",
+          false,
+          "submit"
+        ]
+      ]
+    },
+    "id": "UIQA532-FEE-12",
+    "note": [
+      "已登记合作伙伴费用发票 UIQA532-FEE-12"
+    ],
+    "after": {
+      "route": "/finance/fees",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n付费管理\n65\n已登记合作伙伴费用发票 UIQA532-FEE-12\n合作伙伴费用发票\n费用发票搜索\n发票状态\n全部状态\n费用类型\n全部类型\n合作伙伴标识\n出运单号\n查询\n发票登记\n费用发票\t状态\t合作伙伴\t出运单\t费用类型\t发票金额\t未付\n\n费用发票\n\t\n状态\n\t\n合作伙伴\n\t\n出运单\n\t\n费用类型\n\t\n发票金额\n\t\n未付\n\nUIQA532-FEE-01\t未付款\tUIQA530 测试货代 01\tSP-E3S5WZ\t货代费\tCNY 4.50\tCNY 4.50\nUIQA532-FEE-02\t未付款\tUIQA530 测试货代 02\tSP-57E9J4\t货代费\tCNY 5.50\tCNY 5.50\nUIQA532-FEE-03\t未付款\tUIQA530 测试货代 03\tSP-2EFUKA\t货代费\tCNY 6.50\tCNY 6.50\nUIQA532-FEE-04\t未付款\tUIQA530 测试货代 04\tSP-EC3HG7\t货代费\tCNY 7.50\tCNY 7.50\nUIQA532-FEE-05\t未付款\tUIQA530 测试货代 05\tSP-MND8H3\t货代费\tCNY 8.50\tCNY 8.50\nUIQA532-FEE-06\t未付款\tUIQA530 测试货代 06\tSP-ZHMZR9\t货代费\tCNY 9.50\tCNY 9.50\nUIQA532-FEE-07\t未付款\tUIQA530 测试货代 07\tSP-DVAZ2K\t货代费\tCNY 10.50\tCNY 10.50\nUIQA532-FEE-08\t未付款\tUIQA530 测试货代 08\tSP-4UMZYZ\t货代费\tCNY 11.50\tCNY 11.50\nUIQA532-FEE-09\t未付款\tUIQA530 测试货代 09\tSP-HMZF9H\t货代费\tCNY 12.50\tCNY 12.50\nUIQA532-FEE-10\t未付款\tUIQA530 测试货代 10\tSP-G8P827\t货代费\tCNY 13.50\tCNY 13.50\nUIQA532-FEE-11\t未付款\tUIQA530 测试货代 11\tSP-R3NQK3\t货代费\tCNY 14.50\tCNY 14.50\nUIQA532-FEE-12\t未付款\tUIQA530 测试货代 12\tSP-R7P752\t货代费\tCNY 15.50\tCNY 15.50\n共 12 条\n1\n50 条/页\n应付费用查询\n应付费用搜索\n应付状态\n全部状态\n费用类型\n全部类型\n合作伙伴标识\n出运单号\n查询\n费用发票\t合作伙伴\t出运单\t费用类型\t发票金额\t已付费\t应付余额\t状态\n\n费用发票\n\t\n合作伙伴\n\t\n出运单\n\t\n费用类型\n\t\n发票金额\n\t\n已付费\n\t\n应付余额\n\t\n状态\n\nUIQA532-FEE-01\tUIQA530 测试货代 01\tSP-E3S5WZ\t货代费\tCNY 4.50\tCNY 0.00\tCNY 4.50\t未付款\nUIQA532-FEE-02\tUIQA530 测试货代 02\tSP-57E9J4\t货代费\tCNY 5.50\tCNY 0.00\tCNY 5.50\t未付款\nUIQA532-FEE-03\tUIQA530 测试货代 03\tSP-2EFUKA\t货代费\tCNY 6.50\tCNY 0.00\tCNY 6.50\t未付款\nUIQA532-FEE-04\tUIQA530 测试货代 04\tSP-EC3HG7\t货代费\tCNY 7.50\tCNY 0.00\tCNY 7.50\t未付款\nUIQA532-FEE-05\tUIQA530 测试货代 05\tSP-MND8H3\t货代费\tCNY 8.50\tCNY 0.00\tCNY 8.50\t未付款\nUIQA532-FEE-06\tUIQA530 测试货代 06\tSP-ZHMZR9\t货代费\tCNY 9.50\tCNY 0.00\tCNY 9.50\t未付款\nUIQA532-FEE-07\tUIQA530 测试货代 07\tSP-DVAZ2K\t货代费\tCNY 10.50\tCNY 0.00\tCNY 10.50\t未付款\nUIQA532-FEE-08\tUIQA530 测试货代 08\tSP-4UMZYZ\t货代费\tCNY 11.50\tCNY 0.00\tCNY 11.50\t未付款\nUIQA532-FEE-09\tUIQA530 测试货代 09\tSP-HMZF9H\t货代费\tCNY 12.50\tCNY 0.00\tCNY 12.50\t未付款\nUIQA532-FEE-10\tUIQA530 测试货代 10\tSP-G8P827\t货代费\tCNY 13.50\tCNY 0.00\tCNY 13.50\t未付款\nUIQA532-FEE-11\tUIQA530 测试货代 11\tSP-R3NQK3\t货代费\tCNY 14.50\tCNY 0.00\tCNY 14.50\t未付款\nUIQA532-FEE-12\tUIQA530 测试货代 12\tSP-R7P752\t货代费\tCNY 15.50\tCNY 0.00\tCNY 15.50\t未付款\n共 12 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "65",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "发票登记",
+          false
+        ],
+        [
+          "UIQA532-FEE-01",
+          false
+        ],
+        [
+          "UIQA532-FEE-02",
+          false
+        ],
+        [
+          "UIQA532-FEE-03",
+          false
+        ],
+        [
+          "UIQA532-FEE-04",
+          false
+        ],
+        [
+          "UIQA532-FEE-05",
+          false
+        ],
+        [
+          "UIQA532-FEE-06",
+          false
+        ],
+        [
+          "UIQA532-FEE-07",
+          false
+        ],
+        [
+          "UIQA532-FEE-08",
+          false
+        ],
+        [
+          "UIQA532-FEE-09",
+          false
+        ],
+        [
+          "UIQA532-FEE-10",
+          false
+        ],
+        [
+          "UIQA532-FEE-11",
+          false
+        ],
+        [
+          "UIQA532-FEE-12",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "费用发票",
+            "状态",
+            "合作伙伴",
+            "出运单",
+            "费用类型",
+            "发票金额",
+            "未付"
+          ],
+          "rows": [
+            "UIQA532-FEE-01 未付款 UIQA530 测试货代 01 SP-E3S5WZ 货代费 CNY 4.50 CNY 4.50",
+            "UIQA532-FEE-02 未付款 UIQA530 测试货代 02 SP-57E9J4 货代费 CNY 5.50 CNY 5.50",
+            "UIQA532-FEE-03 未付款 UIQA530 测试货代 03 SP-2EFUKA 货代费 CNY 6.50 CNY 6.50",
+            "UIQA532-FEE-04 未付款 UIQA530 测试货代 04 SP-EC3HG7 货代费 CNY 7.50 CNY 7.50",
+            "UIQA532-FEE-05 未付款 UIQA530 测试货代 05 SP-MND8H3 货代费 CNY 8.50 CNY 8.50",
+            "UIQA532-FEE-06 未付款 UIQA530 测试货代 06 SP-ZHMZR9 货代费 CNY 9.50 CNY 9.50",
+            "UIQA532-FEE-07 未付款 UIQA530 测试货代 07 SP-DVAZ2K 货代费 CNY 10.50 CNY 10.50",
+            "UIQA532-FEE-08 未付款 UIQA530 测试货代 08 SP-4UMZYZ 货代费 CNY 11.50 CNY 11.50",
+            "UIQA532-FEE-09 未付款 UIQA530 测试货代 09 SP-HMZF9H 货代费 CNY 12.50 CNY 12.50",
+            "UIQA532-FEE-10 未付款 UIQA530 测试货代 10 SP-G8P827 货代费 CNY 13.50 CNY 13.50",
+            "UIQA532-FEE-11 未付款 UIQA530 测试货代 11 SP-R3NQK3 货代费 CNY 14.50 CNY 14.50",
+            "UIQA532-FEE-12 未付款 UIQA530 测试货代 12 SP-R7P752 货代费 CNY 15.50 CNY 15.50"
+          ],
+          "pager": "共 12 条\n1\n50 条/页",
+          "sorting": 0
+        },
+        {
+          "heads": [
+            "费用发票",
+            "合作伙伴",
+            "出运单",
+            "费用类型",
+            "发票金额",
+            "已付费",
+            "应付余额",
+            "状态"
+          ],
+          "rows": [
+            "UIQA532-FEE-01 UIQA530 测试货代 01 SP-E3S5WZ 货代费 CNY 4.50 CNY 0.00 CNY 4.50 未付款",
+            "UIQA532-FEE-02 UIQA530 测试货代 02 SP-57E9J4 货代费 CNY 5.50 CNY 0.00 CNY 5.50 未付款",
+            "UIQA532-FEE-03 UIQA530 测试货代 03 SP-2EFUKA 货代费 CNY 6.50 CNY 0.00 CNY 6.50 未付款",
+            "UIQA532-FEE-04 UIQA530 测试货代 04 SP-EC3HG7 货代费 CNY 7.50 CNY 0.00 CNY 7.50 未付款",
+            "UIQA532-FEE-05 UIQA530 测试货代 05 SP-MND8H3 货代费 CNY 8.50 CNY 0.00 CNY 8.50 未付款",
+            "UIQA532-FEE-06 UIQA530 测试货代 06 SP-ZHMZR9 货代费 CNY 9.50 CNY 0.00 CNY 9.50 未付款",
+            "UIQA532-FEE-07 UIQA530 测试货代 07 SP-DVAZ2K 货代费 CNY 10.50 CNY 0.00 CNY 10.50 未付款",
+            "UIQA532-FEE-08 UIQA530 测试货代 08 SP-4UMZYZ 货代费 CNY 11.50 CNY 0.00 CNY 11.50 未付款",
+            "UIQA532-FEE-09 UIQA530 测试货代 09 SP-HMZF9H 货代费 CNY 12.50 CNY 0.00 CNY 12.50 未付款",
+            "UIQA532-FEE-10 UIQA530 测试货代 10 SP-G8P827 货代费 CNY 13.50 CNY 0.00 CNY 13.50 未付款",
+            "UIQA532-FEE-11 UIQA530 测试货代 11 SP-R3NQK3 货代费 CNY 14.50 CNY 0.00 CNY 14.50 未付款",
+            "UIQA532-FEE-12 UIQA530 测试货代 12 SP-R7P752 货代费 CNY 15.50 CNY 0.00 CNY 15.50 未付款"
+          ],
+          "pager": "共 12 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ],
+      "dialog": "费用发票登记费用发票号发票日期合作伙伴名称UIQA530 测试货代 12合作伙伴类型货代公司费用类型货代费出运单号SP-R7P752业务员姓名系统管理员发票金额币种到期日备注取消登记费用发票"
+    },
+    "shot": "screenshots/UIQA532-FEE-12-1440.png",
+    "line": "UIQA532-FEE-12 未付款 UIQA530 测试货代 12 SP-R7P752 货代费 CNY 15.50 CNY 15.50",
+    "done": true
+  },
+  {
+    "i": 12,
+    "code": "EC-UQDDDX",
+    "token": "UIQA530-EC-13",
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:17:46.383Z",
+    "view": [
+      1440,
+      900
+    ],
+    "route": "/finance/fees",
+    "form": {
+      "text": "费用发票登记\n费用发票号\n发票日期\n合作伙伴名称\nUIQA530 测试货代 13\n合作伙伴类型\n货代公司\n费用类型\n货代费\n出运单号\nSP-X6TTHZ\n业务员姓名\n系统管理员\n发票金额\n币种\n到期日\n备注\n取消\n登记费用发票",
+      "fields": [
+        [
+          "费用发票号",
+          null,
+          "partner-fee-invoice-no",
+          "text",
+          false,
+          "UIQA532-FEE-13"
+        ],
+        [
+          "发票日期",
+          null,
+          "",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "合作伙伴名称",
+          "合作伙伴名称",
+          "_r_s_",
+          "search",
+          false,
+          "UIQA530 测试货代 13"
+        ],
+        [
+          "合作伙伴类型",
+          null,
+          "_r_u_",
+          "search",
+          false,
+          "货代公司"
+        ],
+        [
+          "费用类型",
+          null,
+          "_r_10_",
+          "search",
+          false,
+          "货代费"
+        ],
+        [
+          "出运单号",
+          "出运单号",
+          "_r_12_",
+          "search",
+          false,
+          "SP-X6TTHZ"
+        ],
+        [
+          "业务员姓名",
+          "业务员姓名",
+          "_r_14_",
+          "search",
+          false,
+          "系统管理员"
+        ],
+        [
+          "发票金额",
+          null,
+          "",
+          "text",
+          false,
+          "16.50"
+        ],
+        [
+          "币种",
+          null,
+          "",
+          "text",
+          false,
+          "CNY"
+        ],
+        [
+          "到期日",
+          null,
+          "",
+          "date",
+          false,
+          "2027-01-17"
+        ],
+        [
+          "备注",
+          null,
+          "",
+          "text",
+          false,
+          "UIQA532-FEE-13 仅模拟，无实际资金流转"
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "取消",
+          false,
+          "button"
+        ],
+        [
+          "登记费用发票",
+          false,
+          "submit"
+        ]
+      ]
+    },
+    "id": "UIQA532-FEE-13",
+    "note": [
+      "已登记合作伙伴费用发票 UIQA532-FEE-13"
+    ],
+    "after": {
+      "route": "/finance/fees",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n付费管理\n65\n已登记合作伙伴费用发票 UIQA532-FEE-13\n合作伙伴费用发票\n费用发票搜索\n发票状态\n全部状态\n费用类型\n全部类型\n合作伙伴标识\n出运单号\n查询\n发票登记\n费用发票\t状态\t合作伙伴\t出运单\t费用类型\t发票金额\t未付\n\n费用发票\n\t\n状态\n\t\n合作伙伴\n\t\n出运单\n\t\n费用类型\n\t\n发票金额\n\t\n未付\n\nUIQA532-FEE-01\t未付款\tUIQA530 测试货代 01\tSP-E3S5WZ\t货代费\tCNY 4.50\tCNY 4.50\nUIQA532-FEE-02\t未付款\tUIQA530 测试货代 02\tSP-57E9J4\t货代费\tCNY 5.50\tCNY 5.50\nUIQA532-FEE-03\t未付款\tUIQA530 测试货代 03\tSP-2EFUKA\t货代费\tCNY 6.50\tCNY 6.50\nUIQA532-FEE-04\t未付款\tUIQA530 测试货代 04\tSP-EC3HG7\t货代费\tCNY 7.50\tCNY 7.50\nUIQA532-FEE-05\t未付款\tUIQA530 测试货代 05\tSP-MND8H3\t货代费\tCNY 8.50\tCNY 8.50\nUIQA532-FEE-06\t未付款\tUIQA530 测试货代 06\tSP-ZHMZR9\t货代费\tCNY 9.50\tCNY 9.50\nUIQA532-FEE-07\t未付款\tUIQA530 测试货代 07\tSP-DVAZ2K\t货代费\tCNY 10.50\tCNY 10.50\nUIQA532-FEE-08\t未付款\tUIQA530 测试货代 08\tSP-4UMZYZ\t货代费\tCNY 11.50\tCNY 11.50\nUIQA532-FEE-09\t未付款\tUIQA530 测试货代 09\tSP-HMZF9H\t货代费\tCNY 12.50\tCNY 12.50\nUIQA532-FEE-10\t未付款\tUIQA530 测试货代 10\tSP-G8P827\t货代费\tCNY 13.50\tCNY 13.50\nUIQA532-FEE-11\t未付款\tUIQA530 测试货代 11\tSP-R3NQK3\t货代费\tCNY 14.50\tCNY 14.50\nUIQA532-FEE-12\t未付款\tUIQA530 测试货代 12\tSP-R7P752\t货代费\tCNY 15.50\tCNY 15.50\nUIQA532-FEE-13\t未付款\tUIQA530 测试货代 13\tSP-X6TTHZ\t货代费\tCNY 16.50\tCNY 16.50\n共 13 条\n1\n50 条/页\n应付费用查询\n应付费用搜索\n应付状态\n全部状态\n费用类型\n全部类型\n合作伙伴标识\n出运单号\n查询\n费用发票\t合作伙伴\t出运单\t费用类型\t发票金额\t已付费\t应付余额\t状态\n\n费用发票\n\t\n合作伙伴\n\t\n出运单\n\t\n费用类型\n\t\n发票金额\n\t\n已付费\n\t\n应付余额\n\t\n状态\n\nUIQA532-FEE-01\tUIQA530 测试货代 01\tSP-E3S5WZ\t货代费\tCNY 4.50\tCNY 0.00\tCNY 4.50\t未付款\nUIQA532-FEE-02\tUIQA530 测试货代 02\tSP-57E9J4\t货代费\tCNY 5.50\tCNY 0.00\tCNY 5.50\t未付款\nUIQA532-FEE-03\tUIQA530 测试货代 03\tSP-2EFUKA\t货代费\tCNY 6.50\tCNY 0.00\tCNY 6.50\t未付款\nUIQA532-FEE-04\tUIQA530 测试货代 04\tSP-EC3HG7\t货代费\tCNY 7.50\tCNY 0.00\tCNY 7.50\t未付款\nUIQA532-FEE-05\tUIQA530 测试货代 05\tSP-MND8H3\t货代费\tCNY 8.50\tCNY 0.00\tCNY 8.50\t未付款\nUIQA532-FEE-06\tUIQA530 测试货代 06\tSP-ZHMZR9\t货代费\tCNY 9.50\tCNY 0.00\tCNY 9.50\t未付款\nUIQA532-FEE-07\tUIQA530 测试货代 07\tSP-DVAZ2K\t货代费\tCNY 10.50\tCNY 0.00\tCNY 10.50\t未付款\nUIQA532-FEE-08\tUIQA530 测试货代 08\tSP-4UMZYZ\t货代费\tCNY 11.50\tCNY 0.00\tCNY 11.50\t未付款\nUIQA532-FEE-09\tUIQA530 测试货代 09\tSP-HMZF9H\t货代费\tCNY 12.50\tCNY 0.00\tCNY 12.50\t未付款\nUIQA532-FEE-10\tUIQA530 测试货代 10\tSP-G8P827\t货代费\tCNY 13.50\tCNY 0.00\tCNY 13.50\t未付款\nUIQA532-FEE-11\tUIQA530 测试货代 11\tSP-R3NQK3\t货代费\tCNY 14.50\tCNY 0.00\tCNY 14.50\t未付款\nUIQA532-FEE-12\tUIQA530 测试货代 12\tSP-R7P752\t货代费\tCNY 15.50\tCNY 0.00\tCNY 15.50\t未付款\nUIQA532-FEE-13\tUIQA530 测试货代 13\tSP-X6TTHZ\t货代费\tCNY 16.50\tCNY 0.00\tCNY 16.50\t未付款\n共 13 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "65",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "发票登记",
+          false
+        ],
+        [
+          "UIQA532-FEE-01",
+          false
+        ],
+        [
+          "UIQA532-FEE-02",
+          false
+        ],
+        [
+          "UIQA532-FEE-03",
+          false
+        ],
+        [
+          "UIQA532-FEE-04",
+          false
+        ],
+        [
+          "UIQA532-FEE-05",
+          false
+        ],
+        [
+          "UIQA532-FEE-06",
+          false
+        ],
+        [
+          "UIQA532-FEE-07",
+          false
+        ],
+        [
+          "UIQA532-FEE-08",
+          false
+        ],
+        [
+          "UIQA532-FEE-09",
+          false
+        ],
+        [
+          "UIQA532-FEE-10",
+          false
+        ],
+        [
+          "UIQA532-FEE-11",
+          false
+        ],
+        [
+          "UIQA532-FEE-12",
+          false
+        ],
+        [
+          "UIQA532-FEE-13",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "费用发票",
+            "状态",
+            "合作伙伴",
+            "出运单",
+            "费用类型",
+            "发票金额",
+            "未付"
+          ],
+          "rows": [
+            "UIQA532-FEE-01 未付款 UIQA530 测试货代 01 SP-E3S5WZ 货代费 CNY 4.50 CNY 4.50",
+            "UIQA532-FEE-02 未付款 UIQA530 测试货代 02 SP-57E9J4 货代费 CNY 5.50 CNY 5.50",
+            "UIQA532-FEE-03 未付款 UIQA530 测试货代 03 SP-2EFUKA 货代费 CNY 6.50 CNY 6.50",
+            "UIQA532-FEE-04 未付款 UIQA530 测试货代 04 SP-EC3HG7 货代费 CNY 7.50 CNY 7.50",
+            "UIQA532-FEE-05 未付款 UIQA530 测试货代 05 SP-MND8H3 货代费 CNY 8.50 CNY 8.50",
+            "UIQA532-FEE-06 未付款 UIQA530 测试货代 06 SP-ZHMZR9 货代费 CNY 9.50 CNY 9.50",
+            "UIQA532-FEE-07 未付款 UIQA530 测试货代 07 SP-DVAZ2K 货代费 CNY 10.50 CNY 10.50",
+            "UIQA532-FEE-08 未付款 UIQA530 测试货代 08 SP-4UMZYZ 货代费 CNY 11.50 CNY 11.50",
+            "UIQA532-FEE-09 未付款 UIQA530 测试货代 09 SP-HMZF9H 货代费 CNY 12.50 CNY 12.50",
+            "UIQA532-FEE-10 未付款 UIQA530 测试货代 10 SP-G8P827 货代费 CNY 13.50 CNY 13.50",
+            "UIQA532-FEE-11 未付款 UIQA530 测试货代 11 SP-R3NQK3 货代费 CNY 14.50 CNY 14.50",
+            "UIQA532-FEE-12 未付款 UIQA530 测试货代 12 SP-R7P752 货代费 CNY 15.50 CNY 15.50",
+            "UIQA532-FEE-13 未付款 UIQA530 测试货代 13 SP-X6TTHZ 货代费 CNY 16.50 CNY 16.50"
+          ],
+          "pager": "共 13 条\n1\n50 条/页",
+          "sorting": 0
+        },
+        {
+          "heads": [
+            "费用发票",
+            "合作伙伴",
+            "出运单",
+            "费用类型",
+            "发票金额",
+            "已付费",
+            "应付余额",
+            "状态"
+          ],
+          "rows": [
+            "UIQA532-FEE-01 UIQA530 测试货代 01 SP-E3S5WZ 货代费 CNY 4.50 CNY 0.00 CNY 4.50 未付款",
+            "UIQA532-FEE-02 UIQA530 测试货代 02 SP-57E9J4 货代费 CNY 5.50 CNY 0.00 CNY 5.50 未付款",
+            "UIQA532-FEE-03 UIQA530 测试货代 03 SP-2EFUKA 货代费 CNY 6.50 CNY 0.00 CNY 6.50 未付款",
+            "UIQA532-FEE-04 UIQA530 测试货代 04 SP-EC3HG7 货代费 CNY 7.50 CNY 0.00 CNY 7.50 未付款",
+            "UIQA532-FEE-05 UIQA530 测试货代 05 SP-MND8H3 货代费 CNY 8.50 CNY 0.00 CNY 8.50 未付款",
+            "UIQA532-FEE-06 UIQA530 测试货代 06 SP-ZHMZR9 货代费 CNY 9.50 CNY 0.00 CNY 9.50 未付款",
+            "UIQA532-FEE-07 UIQA530 测试货代 07 SP-DVAZ2K 货代费 CNY 10.50 CNY 0.00 CNY 10.50 未付款",
+            "UIQA532-FEE-08 UIQA530 测试货代 08 SP-4UMZYZ 货代费 CNY 11.50 CNY 0.00 CNY 11.50 未付款",
+            "UIQA532-FEE-09 UIQA530 测试货代 09 SP-HMZF9H 货代费 CNY 12.50 CNY 0.00 CNY 12.50 未付款",
+            "UIQA532-FEE-10 UIQA530 测试货代 10 SP-G8P827 货代费 CNY 13.50 CNY 0.00 CNY 13.50 未付款",
+            "UIQA532-FEE-11 UIQA530 测试货代 11 SP-R3NQK3 货代费 CNY 14.50 CNY 0.00 CNY 14.50 未付款",
+            "UIQA532-FEE-12 UIQA530 测试货代 12 SP-R7P752 货代费 CNY 15.50 CNY 0.00 CNY 15.50 未付款",
+            "UIQA532-FEE-13 UIQA530 测试货代 13 SP-X6TTHZ 货代费 CNY 16.50 CNY 0.00 CNY 16.50 未付款"
+          ],
+          "pager": "共 13 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ],
+      "dialog": "费用发票登记费用发票号发票日期合作伙伴名称UIQA530 测试货代 13合作伙伴类型货代公司费用类型货代费出运单号SP-X6TTHZ业务员姓名系统管理员发票金额币种到期日备注取消登记费用发票"
+    },
+    "shot": "screenshots/UIQA532-FEE-13-1440.png",
+    "line": "UIQA532-FEE-13 未付款 UIQA530 测试货代 13 SP-X6TTHZ 货代费 CNY 16.50 CNY 16.50",
+    "done": true
+  },
+  {
+    "i": 13,
+    "code": "EC-QXFJQ8",
+    "token": "UIQA530-EC-14",
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:17:48.936Z",
+    "view": [
+      1440,
+      900
+    ],
+    "route": "/finance/fees",
+    "form": {
+      "text": "费用发票登记\n费用发票号\n发票日期\n合作伙伴名称\nUIQA530 测试货代 14\n合作伙伴类型\n货代公司\n费用类型\n货代费\n出运单号\nSP-R37WVJ\n业务员姓名\n系统管理员\n发票金额\n币种\n到期日\n备注\n取消\n登记费用发票",
+      "fields": [
+        [
+          "费用发票号",
+          null,
+          "partner-fee-invoice-no",
+          "text",
+          false,
+          "UIQA532-FEE-14"
+        ],
+        [
+          "发票日期",
+          null,
+          "",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "合作伙伴名称",
+          "合作伙伴名称",
+          "_r_s_",
+          "search",
+          false,
+          "UIQA530 测试货代 14"
+        ],
+        [
+          "合作伙伴类型",
+          null,
+          "_r_u_",
+          "search",
+          false,
+          "货代公司"
+        ],
+        [
+          "费用类型",
+          null,
+          "_r_10_",
+          "search",
+          false,
+          "货代费"
+        ],
+        [
+          "出运单号",
+          "出运单号",
+          "_r_12_",
+          "search",
+          false,
+          "SP-R37WVJ"
+        ],
+        [
+          "业务员姓名",
+          "业务员姓名",
+          "_r_14_",
+          "search",
+          false,
+          "系统管理员"
+        ],
+        [
+          "发票金额",
+          null,
+          "",
+          "text",
+          false,
+          "17.50"
+        ],
+        [
+          "币种",
+          null,
+          "",
+          "text",
+          false,
+          "CNY"
+        ],
+        [
+          "到期日",
+          null,
+          "",
+          "date",
+          false,
+          "2027-01-17"
+        ],
+        [
+          "备注",
+          null,
+          "",
+          "text",
+          false,
+          "UIQA532-FEE-14 仅模拟，无实际资金流转"
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "取消",
+          false,
+          "button"
+        ],
+        [
+          "登记费用发票",
+          false,
+          "submit"
+        ]
+      ]
+    },
+    "id": "UIQA532-FEE-14",
+    "note": [
+      "已登记合作伙伴费用发票 UIQA532-FEE-14"
+    ],
+    "after": {
+      "route": "/finance/fees",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n付费管理\n65\n已登记合作伙伴费用发票 UIQA532-FEE-14\n合作伙伴费用发票\n费用发票搜索\n发票状态\n全部状态\n费用类型\n全部类型\n合作伙伴标识\n出运单号\n查询\n发票登记\n费用发票\t状态\t合作伙伴\t出运单\t费用类型\t发票金额\t未付\n\n费用发票\n\t\n状态\n\t\n合作伙伴\n\t\n出运单\n\t\n费用类型\n\t\n发票金额\n\t\n未付\n\nUIQA532-FEE-01\t未付款\tUIQA530 测试货代 01\tSP-E3S5WZ\t货代费\tCNY 4.50\tCNY 4.50\nUIQA532-FEE-02\t未付款\tUIQA530 测试货代 02\tSP-57E9J4\t货代费\tCNY 5.50\tCNY 5.50\nUIQA532-FEE-03\t未付款\tUIQA530 测试货代 03\tSP-2EFUKA\t货代费\tCNY 6.50\tCNY 6.50\nUIQA532-FEE-04\t未付款\tUIQA530 测试货代 04\tSP-EC3HG7\t货代费\tCNY 7.50\tCNY 7.50\nUIQA532-FEE-05\t未付款\tUIQA530 测试货代 05\tSP-MND8H3\t货代费\tCNY 8.50\tCNY 8.50\nUIQA532-FEE-06\t未付款\tUIQA530 测试货代 06\tSP-ZHMZR9\t货代费\tCNY 9.50\tCNY 9.50\nUIQA532-FEE-07\t未付款\tUIQA530 测试货代 07\tSP-DVAZ2K\t货代费\tCNY 10.50\tCNY 10.50\nUIQA532-FEE-08\t未付款\tUIQA530 测试货代 08\tSP-4UMZYZ\t货代费\tCNY 11.50\tCNY 11.50\nUIQA532-FEE-09\t未付款\tUIQA530 测试货代 09\tSP-HMZF9H\t货代费\tCNY 12.50\tCNY 12.50\nUIQA532-FEE-10\t未付款\tUIQA530 测试货代 10\tSP-G8P827\t货代费\tCNY 13.50\tCNY 13.50\nUIQA532-FEE-11\t未付款\tUIQA530 测试货代 11\tSP-R3NQK3\t货代费\tCNY 14.50\tCNY 14.50\nUIQA532-FEE-12\t未付款\tUIQA530 测试货代 12\tSP-R7P752\t货代费\tCNY 15.50\tCNY 15.50\nUIQA532-FEE-13\t未付款\tUIQA530 测试货代 13\tSP-X6TTHZ\t货代费\tCNY 16.50\tCNY 16.50\nUIQA532-FEE-14\t未付款\tUIQA530 测试货代 14\tSP-R37WVJ\t货代费\tCNY 17.50\tCNY 17.50\n共 14 条\n1\n50 条/页\n应付费用查询\n应付费用搜索\n应付状态\n全部状态\n费用类型\n全部类型\n合作伙伴标识\n出运单号\n查询\n费用发票\t合作伙伴\t出运单\t费用类型\t发票金额\t已付费\t应付余额\t状态\n\n费用发票\n\t\n合作伙伴\n\t\n出运单\n\t\n费用类型\n\t\n发票金额\n\t\n已付费\n\t\n应付余额\n\t\n状态\n\nUIQA532-FEE-01\tUIQA530 测试货代 01\tSP-E3S5WZ\t货代费\tCNY 4.50\tCNY 0.00\tCNY 4.50\t未付款\nUIQA532-FEE-02\tUIQA530 测试货代 02\tSP-57E9J4\t货代费\tCNY 5.50\tCNY 0.00\tCNY 5.50\t未付款\nUIQA532-FEE-03\tUIQA530 测试货代 03\tSP-2EFUKA\t货代费\tCNY 6.50\tCNY 0.00\tCNY 6.50\t未付款\nUIQA532-FEE-04\tUIQA530 测试货代 04\tSP-EC3HG7\t货代费\tCNY 7.50\tCNY 0.00\tCNY 7.50\t未付款\nUIQA532-FEE-05\tUIQA530 测试货代 05\tSP-MND8H3\t货代费\tCNY 8.50\tCNY 0.00\tCNY 8.50\t未付款\nUIQA532-FEE-06\tUIQA530 测试货代 06\tSP-ZHMZR9\t货代费\tCNY 9.50\tCNY 0.00\tCNY 9.50\t未付款\nUIQA532-FEE-07\tUIQA530 测试货代 07\tSP-DVAZ2K\t货代费\tCNY 10.50\tCNY 0.00\tCNY 10.50\t未付款\nUIQA532-FEE-08\tUIQA530 测试货代 08\tSP-4UMZYZ\t货代费\tCNY 11.50\tCNY 0.00\tCNY 11.50\t未付款\nUIQA532-FEE-09\tUIQA530 测试货代 09\tSP-HMZF9H\t货代费\tCNY 12.50\tCNY 0.00\tCNY 12.50\t未付款\nUIQA532-FEE-10\tUIQA530 测试货代 10\tSP-G8P827\t货代费\tCNY 13.50\tCNY 0.00\tCNY 13.50\t未付款\nUIQA532-FEE-11\tUIQA530 测试货代 11\tSP-R3NQK3\t货代费\tCNY 14.50\tCNY 0.00\tCNY 14.50\t未付款\nUIQA532-FEE-12\tUIQA530 测试货代 12\tSP-R7P752\t货代费\tCNY 15.50\tCNY 0.00\tCNY 15.50\t未付款\nUIQA532-FEE-13\tUIQA530 测试货代 13\tSP-X6TTHZ\t货代费\tCNY 16.50\tCNY 0.00\tCNY 16.50\t未付款\nUIQA532-FEE-14\tUIQA530 测试货代 14\tSP-R37WVJ\t货代费\tCNY 17.50\tCNY 0.00\tCNY 17.50\t未付款\n共 14 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "65",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "发票登记",
+          false
+        ],
+        [
+          "UIQA532-FEE-01",
+          false
+        ],
+        [
+          "UIQA532-FEE-02",
+          false
+        ],
+        [
+          "UIQA532-FEE-03",
+          false
+        ],
+        [
+          "UIQA532-FEE-04",
+          false
+        ],
+        [
+          "UIQA532-FEE-05",
+          false
+        ],
+        [
+          "UIQA532-FEE-06",
+          false
+        ],
+        [
+          "UIQA532-FEE-07",
+          false
+        ],
+        [
+          "UIQA532-FEE-08",
+          false
+        ],
+        [
+          "UIQA532-FEE-09",
+          false
+        ],
+        [
+          "UIQA532-FEE-10",
+          false
+        ],
+        [
+          "UIQA532-FEE-11",
+          false
+        ],
+        [
+          "UIQA532-FEE-12",
+          false
+        ],
+        [
+          "UIQA532-FEE-13",
+          false
+        ],
+        [
+          "UIQA532-FEE-14",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "费用发票",
+            "状态",
+            "合作伙伴",
+            "出运单",
+            "费用类型",
+            "发票金额",
+            "未付"
+          ],
+          "rows": [
+            "UIQA532-FEE-01 未付款 UIQA530 测试货代 01 SP-E3S5WZ 货代费 CNY 4.50 CNY 4.50",
+            "UIQA532-FEE-02 未付款 UIQA530 测试货代 02 SP-57E9J4 货代费 CNY 5.50 CNY 5.50",
+            "UIQA532-FEE-03 未付款 UIQA530 测试货代 03 SP-2EFUKA 货代费 CNY 6.50 CNY 6.50",
+            "UIQA532-FEE-04 未付款 UIQA530 测试货代 04 SP-EC3HG7 货代费 CNY 7.50 CNY 7.50",
+            "UIQA532-FEE-05 未付款 UIQA530 测试货代 05 SP-MND8H3 货代费 CNY 8.50 CNY 8.50",
+            "UIQA532-FEE-06 未付款 UIQA530 测试货代 06 SP-ZHMZR9 货代费 CNY 9.50 CNY 9.50",
+            "UIQA532-FEE-07 未付款 UIQA530 测试货代 07 SP-DVAZ2K 货代费 CNY 10.50 CNY 10.50",
+            "UIQA532-FEE-08 未付款 UIQA530 测试货代 08 SP-4UMZYZ 货代费 CNY 11.50 CNY 11.50",
+            "UIQA532-FEE-09 未付款 UIQA530 测试货代 09 SP-HMZF9H 货代费 CNY 12.50 CNY 12.50",
+            "UIQA532-FEE-10 未付款 UIQA530 测试货代 10 SP-G8P827 货代费 CNY 13.50 CNY 13.50",
+            "UIQA532-FEE-11 未付款 UIQA530 测试货代 11 SP-R3NQK3 货代费 CNY 14.50 CNY 14.50",
+            "UIQA532-FEE-12 未付款 UIQA530 测试货代 12 SP-R7P752 货代费 CNY 15.50 CNY 15.50",
+            "UIQA532-FEE-13 未付款 UIQA530 测试货代 13 SP-X6TTHZ 货代费 CNY 16.50 CNY 16.50",
+            "UIQA532-FEE-14 未付款 UIQA530 测试货代 14 SP-R37WVJ 货代费 CNY 17.50 CNY 17.50"
+          ],
+          "pager": "共 14 条\n1\n50 条/页",
+          "sorting": 0
+        },
+        {
+          "heads": [
+            "费用发票",
+            "合作伙伴",
+            "出运单",
+            "费用类型",
+            "发票金额",
+            "已付费",
+            "应付余额",
+            "状态"
+          ],
+          "rows": [
+            "UIQA532-FEE-01 UIQA530 测试货代 01 SP-E3S5WZ 货代费 CNY 4.50 CNY 0.00 CNY 4.50 未付款",
+            "UIQA532-FEE-02 UIQA530 测试货代 02 SP-57E9J4 货代费 CNY 5.50 CNY 0.00 CNY 5.50 未付款",
+            "UIQA532-FEE-03 UIQA530 测试货代 03 SP-2EFUKA 货代费 CNY 6.50 CNY 0.00 CNY 6.50 未付款",
+            "UIQA532-FEE-04 UIQA530 测试货代 04 SP-EC3HG7 货代费 CNY 7.50 CNY 0.00 CNY 7.50 未付款",
+            "UIQA532-FEE-05 UIQA530 测试货代 05 SP-MND8H3 货代费 CNY 8.50 CNY 0.00 CNY 8.50 未付款",
+            "UIQA532-FEE-06 UIQA530 测试货代 06 SP-ZHMZR9 货代费 CNY 9.50 CNY 0.00 CNY 9.50 未付款",
+            "UIQA532-FEE-07 UIQA530 测试货代 07 SP-DVAZ2K 货代费 CNY 10.50 CNY 0.00 CNY 10.50 未付款",
+            "UIQA532-FEE-08 UIQA530 测试货代 08 SP-4UMZYZ 货代费 CNY 11.50 CNY 0.00 CNY 11.50 未付款",
+            "UIQA532-FEE-09 UIQA530 测试货代 09 SP-HMZF9H 货代费 CNY 12.50 CNY 0.00 CNY 12.50 未付款",
+            "UIQA532-FEE-10 UIQA530 测试货代 10 SP-G8P827 货代费 CNY 13.50 CNY 0.00 CNY 13.50 未付款",
+            "UIQA532-FEE-11 UIQA530 测试货代 11 SP-R3NQK3 货代费 CNY 14.50 CNY 0.00 CNY 14.50 未付款",
+            "UIQA532-FEE-12 UIQA530 测试货代 12 SP-R7P752 货代费 CNY 15.50 CNY 0.00 CNY 15.50 未付款",
+            "UIQA532-FEE-13 UIQA530 测试货代 13 SP-X6TTHZ 货代费 CNY 16.50 CNY 0.00 CNY 16.50 未付款",
+            "UIQA532-FEE-14 UIQA530 测试货代 14 SP-R37WVJ 货代费 CNY 17.50 CNY 0.00 CNY 17.50 未付款"
+          ],
+          "pager": "共 14 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ],
+      "dialog": "费用发票登记费用发票号发票日期合作伙伴名称UIQA530 测试货代 14合作伙伴类型货代公司费用类型货代费出运单号SP-R37WVJ业务员姓名系统管理员发票金额币种到期日备注取消登记费用发票"
+    },
+    "shot": "screenshots/UIQA532-FEE-14-1440.png",
+    "line": "UIQA532-FEE-14 未付款 UIQA530 测试货代 14 SP-R37WVJ 货代费 CNY 17.50 CNY 17.50",
+    "done": true
+  },
+  {
+    "i": 14,
+    "code": "EC-858N8K",
+    "token": "UIQA530-EC-15",
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:17:51.380Z",
+    "view": [
+      1440,
+      900
+    ],
+    "route": "/finance/fees",
+    "form": {
+      "text": "费用发票登记\n费用发票号\n发票日期\n合作伙伴名称\nUIQA530 测试货代 15\n合作伙伴类型\n货代公司\n费用类型\n货代费\n出运单号\nSP-U4482H\n业务员姓名\n系统管理员\n发票金额\n币种\n到期日\n备注\n取消\n登记费用发票",
+      "fields": [
+        [
+          "费用发票号",
+          null,
+          "partner-fee-invoice-no",
+          "text",
+          false,
+          "UIQA532-FEE-15"
+        ],
+        [
+          "发票日期",
+          null,
+          "",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "合作伙伴名称",
+          "合作伙伴名称",
+          "_r_s_",
+          "search",
+          false,
+          "UIQA530 测试货代 15"
+        ],
+        [
+          "合作伙伴类型",
+          null,
+          "_r_u_",
+          "search",
+          false,
+          "货代公司"
+        ],
+        [
+          "费用类型",
+          null,
+          "_r_10_",
+          "search",
+          false,
+          "货代费"
+        ],
+        [
+          "出运单号",
+          "出运单号",
+          "_r_12_",
+          "search",
+          false,
+          "SP-U4482H"
+        ],
+        [
+          "业务员姓名",
+          "业务员姓名",
+          "_r_14_",
+          "search",
+          false,
+          "系统管理员"
+        ],
+        [
+          "发票金额",
+          null,
+          "",
+          "text",
+          false,
+          "18.50"
+        ],
+        [
+          "币种",
+          null,
+          "",
+          "text",
+          false,
+          "CNY"
+        ],
+        [
+          "到期日",
+          null,
+          "",
+          "date",
+          false,
+          "2027-01-17"
+        ],
+        [
+          "备注",
+          null,
+          "",
+          "text",
+          false,
+          "UIQA532-FEE-15 仅模拟，无实际资金流转"
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "取消",
+          false,
+          "button"
+        ],
+        [
+          "登记费用发票",
+          false,
+          "submit"
+        ]
+      ]
+    },
+    "id": "UIQA532-FEE-15",
+    "note": [
+      "已登记合作伙伴费用发票 UIQA532-FEE-15"
+    ],
+    "after": {
+      "route": "/finance/fees",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n付费管理\n65\n已登记合作伙伴费用发票 UIQA532-FEE-15\n合作伙伴费用发票\n费用发票搜索\n发票状态\n全部状态\n费用类型\n全部类型\n合作伙伴标识\n出运单号\n查询\n发票登记\n费用发票\t状态\t合作伙伴\t出运单\t费用类型\t发票金额\t未付\n\n费用发票\n\t\n状态\n\t\n合作伙伴\n\t\n出运单\n\t\n费用类型\n\t\n发票金额\n\t\n未付\n\nUIQA532-FEE-01\t未付款\tUIQA530 测试货代 01\tSP-E3S5WZ\t货代费\tCNY 4.50\tCNY 4.50\nUIQA532-FEE-02\t未付款\tUIQA530 测试货代 02\tSP-57E9J4\t货代费\tCNY 5.50\tCNY 5.50\nUIQA532-FEE-03\t未付款\tUIQA530 测试货代 03\tSP-2EFUKA\t货代费\tCNY 6.50\tCNY 6.50\nUIQA532-FEE-04\t未付款\tUIQA530 测试货代 04\tSP-EC3HG7\t货代费\tCNY 7.50\tCNY 7.50\nUIQA532-FEE-05\t未付款\tUIQA530 测试货代 05\tSP-MND8H3\t货代费\tCNY 8.50\tCNY 8.50\nUIQA532-FEE-06\t未付款\tUIQA530 测试货代 06\tSP-ZHMZR9\t货代费\tCNY 9.50\tCNY 9.50\nUIQA532-FEE-07\t未付款\tUIQA530 测试货代 07\tSP-DVAZ2K\t货代费\tCNY 10.50\tCNY 10.50\nUIQA532-FEE-08\t未付款\tUIQA530 测试货代 08\tSP-4UMZYZ\t货代费\tCNY 11.50\tCNY 11.50\nUIQA532-FEE-09\t未付款\tUIQA530 测试货代 09\tSP-HMZF9H\t货代费\tCNY 12.50\tCNY 12.50\nUIQA532-FEE-10\t未付款\tUIQA530 测试货代 10\tSP-G8P827\t货代费\tCNY 13.50\tCNY 13.50\nUIQA532-FEE-11\t未付款\tUIQA530 测试货代 11\tSP-R3NQK3\t货代费\tCNY 14.50\tCNY 14.50\nUIQA532-FEE-12\t未付款\tUIQA530 测试货代 12\tSP-R7P752\t货代费\tCNY 15.50\tCNY 15.50\nUIQA532-FEE-13\t未付款\tUIQA530 测试货代 13\tSP-X6TTHZ\t货代费\tCNY 16.50\tCNY 16.50\nUIQA532-FEE-14\t未付款\tUIQA530 测试货代 14\tSP-R37WVJ\t货代费\tCNY 17.50\tCNY 17.50\nUIQA532-FEE-15\t未付款\tUIQA530 测试货代 15\tSP-U4482H\t货代费\tCNY 18.50\tCNY 18.50\n共 15 条\n1\n50 条/页\n应付费用查询\n应付费用搜索\n应付状态\n全部状态\n费用类型\n全部类型\n合作伙伴标识\n出运单号\n查询\n费用发票\t合作伙伴\t出运单\t费用类型\t发票金额\t已付费\t应付余额\t状态\n\n费用发票\n\t\n合作伙伴\n\t\n出运单\n\t\n费用类型\n\t\n发票金额\n\t\n已付费\n\t\n应付余额\n\t\n状态\n\nUIQA532-FEE-01\tUIQA530 测试货代 01\tSP-E3S5WZ\t货代费\tCNY 4.50\tCNY 0.00\tCNY 4.50\t未付款\nUIQA532-FEE-02\tUIQA530 测试货代 02\tSP-57E9J4\t货代费\tCNY 5.50\tCNY 0.00\tCNY 5.50\t未付款\nUIQA532-FEE-03\tUIQA530 测试货代 03\tSP-2EFUKA\t货代费\tCNY 6.50\tCNY 0.00\tCNY 6.50\t未付款\nUIQA532-FEE-04\tUIQA530 测试货代 04\tSP-EC3HG7\t货代费\tCNY 7.50\tCNY 0.00\tCNY 7.50\t未付款\nUIQA532-FEE-05\tUIQA530 测试货代 05\tSP-MND8H3\t货代费\tCNY 8.50\tCNY 0.00\tCNY 8.50\t未付款\nUIQA532-FEE-06\tUIQA530 测试货代 06\tSP-ZHMZR9\t货代费\tCNY 9.50\tCNY 0.00\tCNY 9.50\t未付款\nUIQA532-FEE-07\tUIQA530 测试货代 07\tSP-DVAZ2K\t货代费\tCNY 10.50\tCNY 0.00\tCNY 10.50\t未付款\nUIQA532-FEE-08\tUIQA530 测试货代 08\tSP-4UMZYZ\t货代费\tCNY 11.50\tCNY 0.00\tCNY 11.50\t未付款\nUIQA532-FEE-09\tUIQA530 测试货代 09\tSP-HMZF9H\t货代费\tCNY 12.50\tCNY 0.00\tCNY 12.50\t未付款\nUIQA532-FEE-10\tUIQA530 测试货代 10\tSP-G8P827\t货代费\tCNY 13.50\tCNY 0.00\tCNY 13.50\t未付款\nUIQA532-FEE-11\tUIQA530 测试货代 11\tSP-R3NQK3\t货代费\tCNY 14.50\tCNY 0.00\tCNY 14.50\t未付款\nUIQA532-FEE-12\tUIQA530 测试货代 12\tSP-R7P752\t货代费\tCNY 15.50\tCNY 0.00\tCNY 15.50\t未付款\nUIQA532-FEE-13\tUIQA530 测试货代 13\tSP-X6TTHZ\t货代费\tCNY 16.50\tCNY 0.00\tCNY 16.50\t未付款\nUIQA532-FEE-14\tUIQA530 测试货代 14\tSP-R37WVJ\t货代费\tCNY 17.50\tCNY 0.00\tCNY 17.50\t未付款\nUIQA532-FEE-15\tUIQA530 测试货代 15\tSP-U4482H\t货代费\tCNY 18.50\tCNY 0.00\tCNY 18.50\t未付款\n共 15 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "65",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "发票登记",
+          false
+        ],
+        [
+          "UIQA532-FEE-01",
+          false
+        ],
+        [
+          "UIQA532-FEE-02",
+          false
+        ],
+        [
+          "UIQA532-FEE-03",
+          false
+        ],
+        [
+          "UIQA532-FEE-04",
+          false
+        ],
+        [
+          "UIQA532-FEE-05",
+          false
+        ],
+        [
+          "UIQA532-FEE-06",
+          false
+        ],
+        [
+          "UIQA532-FEE-07",
+          false
+        ],
+        [
+          "UIQA532-FEE-08",
+          false
+        ],
+        [
+          "UIQA532-FEE-09",
+          false
+        ],
+        [
+          "UIQA532-FEE-10",
+          false
+        ],
+        [
+          "UIQA532-FEE-11",
+          false
+        ],
+        [
+          "UIQA532-FEE-12",
+          false
+        ],
+        [
+          "UIQA532-FEE-13",
+          false
+        ],
+        [
+          "UIQA532-FEE-14",
+          false
+        ],
+        [
+          "UIQA532-FEE-15",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "费用发票",
+            "状态",
+            "合作伙伴",
+            "出运单",
+            "费用类型",
+            "发票金额",
+            "未付"
+          ],
+          "rows": [
+            "UIQA532-FEE-01 未付款 UIQA530 测试货代 01 SP-E3S5WZ 货代费 CNY 4.50 CNY 4.50",
+            "UIQA532-FEE-02 未付款 UIQA530 测试货代 02 SP-57E9J4 货代费 CNY 5.50 CNY 5.50",
+            "UIQA532-FEE-03 未付款 UIQA530 测试货代 03 SP-2EFUKA 货代费 CNY 6.50 CNY 6.50",
+            "UIQA532-FEE-04 未付款 UIQA530 测试货代 04 SP-EC3HG7 货代费 CNY 7.50 CNY 7.50",
+            "UIQA532-FEE-05 未付款 UIQA530 测试货代 05 SP-MND8H3 货代费 CNY 8.50 CNY 8.50",
+            "UIQA532-FEE-06 未付款 UIQA530 测试货代 06 SP-ZHMZR9 货代费 CNY 9.50 CNY 9.50",
+            "UIQA532-FEE-07 未付款 UIQA530 测试货代 07 SP-DVAZ2K 货代费 CNY 10.50 CNY 10.50",
+            "UIQA532-FEE-08 未付款 UIQA530 测试货代 08 SP-4UMZYZ 货代费 CNY 11.50 CNY 11.50",
+            "UIQA532-FEE-09 未付款 UIQA530 测试货代 09 SP-HMZF9H 货代费 CNY 12.50 CNY 12.50",
+            "UIQA532-FEE-10 未付款 UIQA530 测试货代 10 SP-G8P827 货代费 CNY 13.50 CNY 13.50",
+            "UIQA532-FEE-11 未付款 UIQA530 测试货代 11 SP-R3NQK3 货代费 CNY 14.50 CNY 14.50",
+            "UIQA532-FEE-12 未付款 UIQA530 测试货代 12 SP-R7P752 货代费 CNY 15.50 CNY 15.50",
+            "UIQA532-FEE-13 未付款 UIQA530 测试货代 13 SP-X6TTHZ 货代费 CNY 16.50 CNY 16.50",
+            "UIQA532-FEE-14 未付款 UIQA530 测试货代 14 SP-R37WVJ 货代费 CNY 17.50 CNY 17.50",
+            "UIQA532-FEE-15 未付款 UIQA530 测试货代 15 SP-U4482H 货代费 CNY 18.50 CNY 18.50"
+          ],
+          "pager": "共 15 条\n1\n50 条/页",
+          "sorting": 0
+        },
+        {
+          "heads": [
+            "费用发票",
+            "合作伙伴",
+            "出运单",
+            "费用类型",
+            "发票金额",
+            "已付费",
+            "应付余额",
+            "状态"
+          ],
+          "rows": [
+            "UIQA532-FEE-01 UIQA530 测试货代 01 SP-E3S5WZ 货代费 CNY 4.50 CNY 0.00 CNY 4.50 未付款",
+            "UIQA532-FEE-02 UIQA530 测试货代 02 SP-57E9J4 货代费 CNY 5.50 CNY 0.00 CNY 5.50 未付款",
+            "UIQA532-FEE-03 UIQA530 测试货代 03 SP-2EFUKA 货代费 CNY 6.50 CNY 0.00 CNY 6.50 未付款",
+            "UIQA532-FEE-04 UIQA530 测试货代 04 SP-EC3HG7 货代费 CNY 7.50 CNY 0.00 CNY 7.50 未付款",
+            "UIQA532-FEE-05 UIQA530 测试货代 05 SP-MND8H3 货代费 CNY 8.50 CNY 0.00 CNY 8.50 未付款",
+            "UIQA532-FEE-06 UIQA530 测试货代 06 SP-ZHMZR9 货代费 CNY 9.50 CNY 0.00 CNY 9.50 未付款",
+            "UIQA532-FEE-07 UIQA530 测试货代 07 SP-DVAZ2K 货代费 CNY 10.50 CNY 0.00 CNY 10.50 未付款",
+            "UIQA532-FEE-08 UIQA530 测试货代 08 SP-4UMZYZ 货代费 CNY 11.50 CNY 0.00 CNY 11.50 未付款",
+            "UIQA532-FEE-09 UIQA530 测试货代 09 SP-HMZF9H 货代费 CNY 12.50 CNY 0.00 CNY 12.50 未付款",
+            "UIQA532-FEE-10 UIQA530 测试货代 10 SP-G8P827 货代费 CNY 13.50 CNY 0.00 CNY 13.50 未付款",
+            "UIQA532-FEE-11 UIQA530 测试货代 11 SP-R3NQK3 货代费 CNY 14.50 CNY 0.00 CNY 14.50 未付款",
+            "UIQA532-FEE-12 UIQA530 测试货代 12 SP-R7P752 货代费 CNY 15.50 CNY 0.00 CNY 15.50 未付款",
+            "UIQA532-FEE-13 UIQA530 测试货代 13 SP-X6TTHZ 货代费 CNY 16.50 CNY 0.00 CNY 16.50 未付款",
+            "UIQA532-FEE-14 UIQA530 测试货代 14 SP-R37WVJ 货代费 CNY 17.50 CNY 0.00 CNY 17.50 未付款",
+            "UIQA532-FEE-15 UIQA530 测试货代 15 SP-U4482H 货代费 CNY 18.50 CNY 0.00 CNY 18.50 未付款"
+          ],
+          "pager": "共 15 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ],
+      "dialog": "费用发票登记费用发票号发票日期合作伙伴名称UIQA530 测试货代 15合作伙伴类型货代公司费用类型货代费出运单号SP-U4482H业务员姓名系统管理员发票金额币种到期日备注取消登记费用发票"
+    },
+    "shot": "screenshots/UIQA532-FEE-15-1440.png",
+    "line": "UIQA532-FEE-15 未付款 UIQA530 测试货代 15 SP-U4482H 货代费 CNY 18.50 CNY 18.50",
+    "done": true
+  },
+  {
+    "i": 15,
+    "code": "EC-VB2ZHU",
+    "token": "UIQA530-EC-16",
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:17:53.696Z",
+    "view": [
+      1440,
+      900
+    ],
+    "route": "/finance/fees",
+    "form": {
+      "text": "费用发票登记\n费用发票号\n发票日期\n合作伙伴名称\nUIQA530 测试货代 16\n合作伙伴类型\n货代公司\n费用类型\n货代费\n出运单号\nSP-A75N36\n业务员姓名\n系统管理员\n发票金额\n币种\n到期日\n备注\n取消\n登记费用发票",
+      "fields": [
+        [
+          "费用发票号",
+          null,
+          "partner-fee-invoice-no",
+          "text",
+          false,
+          "UIQA532-FEE-16"
+        ],
+        [
+          "发票日期",
+          null,
+          "",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "合作伙伴名称",
+          "合作伙伴名称",
+          "_r_s_",
+          "search",
+          false,
+          "UIQA530 测试货代 16"
+        ],
+        [
+          "合作伙伴类型",
+          null,
+          "_r_u_",
+          "search",
+          false,
+          "货代公司"
+        ],
+        [
+          "费用类型",
+          null,
+          "_r_10_",
+          "search",
+          false,
+          "货代费"
+        ],
+        [
+          "出运单号",
+          "出运单号",
+          "_r_12_",
+          "search",
+          false,
+          "SP-A75N36"
+        ],
+        [
+          "业务员姓名",
+          "业务员姓名",
+          "_r_14_",
+          "search",
+          false,
+          "系统管理员"
+        ],
+        [
+          "发票金额",
+          null,
+          "",
+          "text",
+          false,
+          "19.50"
+        ],
+        [
+          "币种",
+          null,
+          "",
+          "text",
+          false,
+          "CNY"
+        ],
+        [
+          "到期日",
+          null,
+          "",
+          "date",
+          false,
+          "2027-01-17"
+        ],
+        [
+          "备注",
+          null,
+          "",
+          "text",
+          false,
+          "UIQA532-FEE-16 仅模拟，无实际资金流转"
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "取消",
+          false,
+          "button"
+        ],
+        [
+          "登记费用发票",
+          false,
+          "submit"
+        ]
+      ]
+    },
+    "id": "UIQA532-FEE-16",
+    "note": [
+      "已登记合作伙伴费用发票 UIQA532-FEE-16"
+    ],
+    "after": {
+      "route": "/finance/fees",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n付费管理\n65\n已登记合作伙伴费用发票 UIQA532-FEE-16\n合作伙伴费用发票\n费用发票搜索\n发票状态\n全部状态\n费用类型\n全部类型\n合作伙伴标识\n出运单号\n查询\n发票登记\n费用发票\t状态\t合作伙伴\t出运单\t费用类型\t发票金额\t未付\n\n费用发票\n\t\n状态\n\t\n合作伙伴\n\t\n出运单\n\t\n费用类型\n\t\n发票金额\n\t\n未付\n\nUIQA532-FEE-01\t未付款\tUIQA530 测试货代 01\tSP-E3S5WZ\t货代费\tCNY 4.50\tCNY 4.50\nUIQA532-FEE-02\t未付款\tUIQA530 测试货代 02\tSP-57E9J4\t货代费\tCNY 5.50\tCNY 5.50\nUIQA532-FEE-03\t未付款\tUIQA530 测试货代 03\tSP-2EFUKA\t货代费\tCNY 6.50\tCNY 6.50\nUIQA532-FEE-04\t未付款\tUIQA530 测试货代 04\tSP-EC3HG7\t货代费\tCNY 7.50\tCNY 7.50\nUIQA532-FEE-05\t未付款\tUIQA530 测试货代 05\tSP-MND8H3\t货代费\tCNY 8.50\tCNY 8.50\nUIQA532-FEE-06\t未付款\tUIQA530 测试货代 06\tSP-ZHMZR9\t货代费\tCNY 9.50\tCNY 9.50\nUIQA532-FEE-07\t未付款\tUIQA530 测试货代 07\tSP-DVAZ2K\t货代费\tCNY 10.50\tCNY 10.50\nUIQA532-FEE-08\t未付款\tUIQA530 测试货代 08\tSP-4UMZYZ\t货代费\tCNY 11.50\tCNY 11.50\nUIQA532-FEE-09\t未付款\tUIQA530 测试货代 09\tSP-HMZF9H\t货代费\tCNY 12.50\tCNY 12.50\nUIQA532-FEE-10\t未付款\tUIQA530 测试货代 10\tSP-G8P827\t货代费\tCNY 13.50\tCNY 13.50\nUIQA532-FEE-11\t未付款\tUIQA530 测试货代 11\tSP-R3NQK3\t货代费\tCNY 14.50\tCNY 14.50\nUIQA532-FEE-12\t未付款\tUIQA530 测试货代 12\tSP-R7P752\t货代费\tCNY 15.50\tCNY 15.50\nUIQA532-FEE-13\t未付款\tUIQA530 测试货代 13\tSP-X6TTHZ\t货代费\tCNY 16.50\tCNY 16.50\nUIQA532-FEE-14\t未付款\tUIQA530 测试货代 14\tSP-R37WVJ\t货代费\tCNY 17.50\tCNY 17.50\nUIQA532-FEE-15\t未付款\tUIQA530 测试货代 15\tSP-U4482H\t货代费\tCNY 18.50\tCNY 18.50\nUIQA532-FEE-16\t未付款\tUIQA530 测试货代 16\tSP-A75N36\t货代费\tCNY 19.50\tCNY 19.50\n共 16 条\n1\n50 条/页\n应付费用查询\n应付费用搜索\n应付状态\n全部状态\n费用类型\n全部类型\n合作伙伴标识\n出运单号\n查询\n费用发票\t合作伙伴\t出运单\t费用类型\t发票金额\t已付费\t应付余额\t状态\n\n费用发票\n\t\n合作伙伴\n\t\n出运单\n\t\n费用类型\n\t\n发票金额\n\t\n已付费\n\t\n应付余额\n\t\n状态\n\nUIQA532-FEE-01\tUIQA530 测试货代 01\tSP-E3S5WZ\t货代费\tCNY 4.50\tCNY 0.00\tCNY 4.50\t未付款\nUIQA532-FEE-02\tUIQA530 测试货代 02\tSP-57E9J4\t货代费\tCNY 5.50\tCNY 0.00\tCNY 5.50\t未付款\nUIQA532-FEE-03\tUIQA530 测试货代 03\tSP-2EFUKA\t货代费\tCNY 6.50\tCNY 0.00\tCNY 6.50\t未付款\nUIQA532-FEE-04\tUIQA530 测试货代 04\tSP-EC3HG7\t货代费\tCNY 7.50\tCNY 0.00\tCNY 7.50\t未付款\nUIQA532-FEE-05\tUIQA530 测试货代 05\tSP-MND8H3\t货代费\tCNY 8.50\tCNY 0.00\tCNY 8.50\t未付款\nUIQA532-FEE-06\tUIQA530 测试货代 06\tSP-ZHMZR9\t货代费\tCNY 9.50\tCNY 0.00\tCNY 9.50\t未付款\nUIQA532-FEE-07\tUIQA530 测试货代 07\tSP-DVAZ2K\t货代费\tCNY 10.50\tCNY 0.00\tCNY 10.50\t未付款\nUIQA532-FEE-08\tUIQA530 测试货代 08\tSP-4UMZYZ\t货代费\tCNY 11.50\tCNY 0.00\tCNY 11.50\t未付款\nUIQA532-FEE-09\tUIQA530 测试货代 09\tSP-HMZF9H\t货代费\tCNY 12.50\tCNY 0.00\tCNY 12.50\t未付款\nUIQA532-FEE-10\tUIQA530 测试货代 10\tSP-G8P827\t货代费\tCNY 13.50\tCNY 0.00\tCNY 13.50\t未付款\nUIQA532-FEE-11\tUIQA530 测试货代 11\tSP-R3NQK3\t货代费\tCNY 14.50\tCNY 0.00\tCNY 14.50\t未付款\nUIQA532-FEE-12\tUIQA530 测试货代 12\tSP-R7P752\t货代费\tCNY 15.50\tCNY 0.00\tCNY 15.50\t未付款\nUIQA532-FEE-13\tUIQA530 测试货代 13\tSP-X6TTHZ\t货代费\tCNY 16.50\tCNY 0.00\tCNY 16.50\t未付款\nUIQA532-FEE-14\tUIQA530 测试货代 14\tSP-R37WVJ\t货代费\tCNY 17.50\tCNY 0.00\tCNY 17.50\t未付款\nUIQA532-FEE-15\tUIQA530 测试货代 15\tSP-U4482H\t货代费\tCNY 18.50\tCNY 0.00\tCNY 18.50\t未付款\nUIQA532-FEE-16\tUIQA530 测试货代 16\tSP-A75N36\t货代费\tCNY 19.50\tCNY 0.00\tCNY 19.50\t未付款\n共 16 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "65",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "发票登记",
+          false
+        ],
+        [
+          "UIQA532-FEE-01",
+          false
+        ],
+        [
+          "UIQA532-FEE-02",
+          false
+        ],
+        [
+          "UIQA532-FEE-03",
+          false
+        ],
+        [
+          "UIQA532-FEE-04",
+          false
+        ],
+        [
+          "UIQA532-FEE-05",
+          false
+        ],
+        [
+          "UIQA532-FEE-06",
+          false
+        ],
+        [
+          "UIQA532-FEE-07",
+          false
+        ],
+        [
+          "UIQA532-FEE-08",
+          false
+        ],
+        [
+          "UIQA532-FEE-09",
+          false
+        ],
+        [
+          "UIQA532-FEE-10",
+          false
+        ],
+        [
+          "UIQA532-FEE-11",
+          false
+        ],
+        [
+          "UIQA532-FEE-12",
+          false
+        ],
+        [
+          "UIQA532-FEE-13",
+          false
+        ],
+        [
+          "UIQA532-FEE-14",
+          false
+        ],
+        [
+          "UIQA532-FEE-15",
+          false
+        ],
+        [
+          "UIQA532-FEE-16",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "费用发票",
+            "状态",
+            "合作伙伴",
+            "出运单",
+            "费用类型",
+            "发票金额",
+            "未付"
+          ],
+          "rows": [
+            "UIQA532-FEE-01 未付款 UIQA530 测试货代 01 SP-E3S5WZ 货代费 CNY 4.50 CNY 4.50",
+            "UIQA532-FEE-02 未付款 UIQA530 测试货代 02 SP-57E9J4 货代费 CNY 5.50 CNY 5.50",
+            "UIQA532-FEE-03 未付款 UIQA530 测试货代 03 SP-2EFUKA 货代费 CNY 6.50 CNY 6.50",
+            "UIQA532-FEE-04 未付款 UIQA530 测试货代 04 SP-EC3HG7 货代费 CNY 7.50 CNY 7.50",
+            "UIQA532-FEE-05 未付款 UIQA530 测试货代 05 SP-MND8H3 货代费 CNY 8.50 CNY 8.50",
+            "UIQA532-FEE-06 未付款 UIQA530 测试货代 06 SP-ZHMZR9 货代费 CNY 9.50 CNY 9.50",
+            "UIQA532-FEE-07 未付款 UIQA530 测试货代 07 SP-DVAZ2K 货代费 CNY 10.50 CNY 10.50",
+            "UIQA532-FEE-08 未付款 UIQA530 测试货代 08 SP-4UMZYZ 货代费 CNY 11.50 CNY 11.50",
+            "UIQA532-FEE-09 未付款 UIQA530 测试货代 09 SP-HMZF9H 货代费 CNY 12.50 CNY 12.50",
+            "UIQA532-FEE-10 未付款 UIQA530 测试货代 10 SP-G8P827 货代费 CNY 13.50 CNY 13.50",
+            "UIQA532-FEE-11 未付款 UIQA530 测试货代 11 SP-R3NQK3 货代费 CNY 14.50 CNY 14.50",
+            "UIQA532-FEE-12 未付款 UIQA530 测试货代 12 SP-R7P752 货代费 CNY 15.50 CNY 15.50",
+            "UIQA532-FEE-13 未付款 UIQA530 测试货代 13 SP-X6TTHZ 货代费 CNY 16.50 CNY 16.50",
+            "UIQA532-FEE-14 未付款 UIQA530 测试货代 14 SP-R37WVJ 货代费 CNY 17.50 CNY 17.50",
+            "UIQA532-FEE-15 未付款 UIQA530 测试货代 15 SP-U4482H 货代费 CNY 18.50 CNY 18.50",
+            "UIQA532-FEE-16 未付款 UIQA530 测试货代 16 SP-A75N36 货代费 CNY 19.50 CNY 19.50"
+          ],
+          "pager": "共 16 条\n1\n50 条/页",
+          "sorting": 0
+        },
+        {
+          "heads": [
+            "费用发票",
+            "合作伙伴",
+            "出运单",
+            "费用类型",
+            "发票金额",
+            "已付费",
+            "应付余额",
+            "状态"
+          ],
+          "rows": [
+            "UIQA532-FEE-01 UIQA530 测试货代 01 SP-E3S5WZ 货代费 CNY 4.50 CNY 0.00 CNY 4.50 未付款",
+            "UIQA532-FEE-02 UIQA530 测试货代 02 SP-57E9J4 货代费 CNY 5.50 CNY 0.00 CNY 5.50 未付款",
+            "UIQA532-FEE-03 UIQA530 测试货代 03 SP-2EFUKA 货代费 CNY 6.50 CNY 0.00 CNY 6.50 未付款",
+            "UIQA532-FEE-04 UIQA530 测试货代 04 SP-EC3HG7 货代费 CNY 7.50 CNY 0.00 CNY 7.50 未付款",
+            "UIQA532-FEE-05 UIQA530 测试货代 05 SP-MND8H3 货代费 CNY 8.50 CNY 0.00 CNY 8.50 未付款",
+            "UIQA532-FEE-06 UIQA530 测试货代 06 SP-ZHMZR9 货代费 CNY 9.50 CNY 0.00 CNY 9.50 未付款",
+            "UIQA532-FEE-07 UIQA530 测试货代 07 SP-DVAZ2K 货代费 CNY 10.50 CNY 0.00 CNY 10.50 未付款",
+            "UIQA532-FEE-08 UIQA530 测试货代 08 SP-4UMZYZ 货代费 CNY 11.50 CNY 0.00 CNY 11.50 未付款",
+            "UIQA532-FEE-09 UIQA530 测试货代 09 SP-HMZF9H 货代费 CNY 12.50 CNY 0.00 CNY 12.50 未付款",
+            "UIQA532-FEE-10 UIQA530 测试货代 10 SP-G8P827 货代费 CNY 13.50 CNY 0.00 CNY 13.50 未付款",
+            "UIQA532-FEE-11 UIQA530 测试货代 11 SP-R3NQK3 货代费 CNY 14.50 CNY 0.00 CNY 14.50 未付款",
+            "UIQA532-FEE-12 UIQA530 测试货代 12 SP-R7P752 货代费 CNY 15.50 CNY 0.00 CNY 15.50 未付款",
+            "UIQA532-FEE-13 UIQA530 测试货代 13 SP-X6TTHZ 货代费 CNY 16.50 CNY 0.00 CNY 16.50 未付款",
+            "UIQA532-FEE-14 UIQA530 测试货代 14 SP-R37WVJ 货代费 CNY 17.50 CNY 0.00 CNY 17.50 未付款",
+            "UIQA532-FEE-15 UIQA530 测试货代 15 SP-U4482H 货代费 CNY 18.50 CNY 0.00 CNY 18.50 未付款",
+            "UIQA532-FEE-16 UIQA530 测试货代 16 SP-A75N36 货代费 CNY 19.50 CNY 0.00 CNY 19.50 未付款"
+          ],
+          "pager": "共 16 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ],
+      "dialog": "费用发票登记费用发票号发票日期合作伙伴名称UIQA530 测试货代 16合作伙伴类型货代公司费用类型货代费出运单号SP-A75N36业务员姓名系统管理员发票金额币种到期日备注取消登记费用发票"
+    },
+    "shot": "screenshots/UIQA532-FEE-16-1440.png",
+    "line": "UIQA532-FEE-16 未付款 UIQA530 测试货代 16 SP-A75N36 货代费 CNY 19.50 CNY 19.50",
+    "done": true
+  },
+  {
+    "i": 16,
+    "code": "EC-2FPFG8",
+    "token": "UIQA530-EC-17",
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:17:56.126Z",
+    "view": [
+      1440,
+      900
+    ],
+    "route": "/finance/fees",
+    "form": {
+      "text": "费用发票登记\n费用发票号\n发票日期\n合作伙伴名称\nUIQA530 测试货代 17\n合作伙伴类型\n货代公司\n费用类型\n货代费\n出运单号\nSP-JA8WMC\n业务员姓名\n系统管理员\n发票金额\n币种\n到期日\n备注\n取消\n登记费用发票",
+      "fields": [
+        [
+          "费用发票号",
+          null,
+          "partner-fee-invoice-no",
+          "text",
+          false,
+          "UIQA532-FEE-17"
+        ],
+        [
+          "发票日期",
+          null,
+          "",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "合作伙伴名称",
+          "合作伙伴名称",
+          "_r_s_",
+          "search",
+          false,
+          "UIQA530 测试货代 17"
+        ],
+        [
+          "合作伙伴类型",
+          null,
+          "_r_u_",
+          "search",
+          false,
+          "货代公司"
+        ],
+        [
+          "费用类型",
+          null,
+          "_r_10_",
+          "search",
+          false,
+          "货代费"
+        ],
+        [
+          "出运单号",
+          "出运单号",
+          "_r_12_",
+          "search",
+          false,
+          "SP-JA8WMC"
+        ],
+        [
+          "业务员姓名",
+          "业务员姓名",
+          "_r_14_",
+          "search",
+          false,
+          "系统管理员"
+        ],
+        [
+          "发票金额",
+          null,
+          "",
+          "text",
+          false,
+          "20.50"
+        ],
+        [
+          "币种",
+          null,
+          "",
+          "text",
+          false,
+          "CNY"
+        ],
+        [
+          "到期日",
+          null,
+          "",
+          "date",
+          false,
+          "2027-01-17"
+        ],
+        [
+          "备注",
+          null,
+          "",
+          "text",
+          false,
+          "UIQA532-FEE-17 仅模拟，无实际资金流转"
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "取消",
+          false,
+          "button"
+        ],
+        [
+          "登记费用发票",
+          false,
+          "submit"
+        ]
+      ]
+    },
+    "id": "UIQA532-FEE-17",
+    "note": [
+      "已登记合作伙伴费用发票 UIQA532-FEE-17"
+    ],
+    "after": {
+      "route": "/finance/fees",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n付费管理\n65\n已登记合作伙伴费用发票 UIQA532-FEE-17\n合作伙伴费用发票\n费用发票搜索\n发票状态\n全部状态\n费用类型\n全部类型\n合作伙伴标识\n出运单号\n查询\n发票登记\n费用发票\t状态\t合作伙伴\t出运单\t费用类型\t发票金额\t未付\n\n费用发票\n\t\n状态\n\t\n合作伙伴\n\t\n出运单\n\t\n费用类型\n\t\n发票金额\n\t\n未付\n\nUIQA532-FEE-01\t未付款\tUIQA530 测试货代 01\tSP-E3S5WZ\t货代费\tCNY 4.50\tCNY 4.50\nUIQA532-FEE-02\t未付款\tUIQA530 测试货代 02\tSP-57E9J4\t货代费\tCNY 5.50\tCNY 5.50\nUIQA532-FEE-03\t未付款\tUIQA530 测试货代 03\tSP-2EFUKA\t货代费\tCNY 6.50\tCNY 6.50\nUIQA532-FEE-04\t未付款\tUIQA530 测试货代 04\tSP-EC3HG7\t货代费\tCNY 7.50\tCNY 7.50\nUIQA532-FEE-05\t未付款\tUIQA530 测试货代 05\tSP-MND8H3\t货代费\tCNY 8.50\tCNY 8.50\nUIQA532-FEE-06\t未付款\tUIQA530 测试货代 06\tSP-ZHMZR9\t货代费\tCNY 9.50\tCNY 9.50\nUIQA532-FEE-07\t未付款\tUIQA530 测试货代 07\tSP-DVAZ2K\t货代费\tCNY 10.50\tCNY 10.50\nUIQA532-FEE-08\t未付款\tUIQA530 测试货代 08\tSP-4UMZYZ\t货代费\tCNY 11.50\tCNY 11.50\nUIQA532-FEE-09\t未付款\tUIQA530 测试货代 09\tSP-HMZF9H\t货代费\tCNY 12.50\tCNY 12.50\nUIQA532-FEE-10\t未付款\tUIQA530 测试货代 10\tSP-G8P827\t货代费\tCNY 13.50\tCNY 13.50\nUIQA532-FEE-11\t未付款\tUIQA530 测试货代 11\tSP-R3NQK3\t货代费\tCNY 14.50\tCNY 14.50\nUIQA532-FEE-12\t未付款\tUIQA530 测试货代 12\tSP-R7P752\t货代费\tCNY 15.50\tCNY 15.50\nUIQA532-FEE-13\t未付款\tUIQA530 测试货代 13\tSP-X6TTHZ\t货代费\tCNY 16.50\tCNY 16.50\nUIQA532-FEE-14\t未付款\tUIQA530 测试货代 14\tSP-R37WVJ\t货代费\tCNY 17.50\tCNY 17.50\nUIQA532-FEE-15\t未付款\tUIQA530 测试货代 15\tSP-U4482H\t货代费\tCNY 18.50\tCNY 18.50\nUIQA532-FEE-16\t未付款\tUIQA530 测试货代 16\tSP-A75N36\t货代费\tCNY 19.50\tCNY 19.50\nUIQA532-FEE-17\t未付款\tUIQA530 测试货代 17\tSP-JA8WMC\t货代费\tCNY 20.50\tCNY 20.50\n共 17 条\n1\n50 条/页\n应付费用查询\n应付费用搜索\n应付状态\n全部状态\n费用类型\n全部类型\n合作伙伴标识\n出运单号\n查询\n费用发票\t合作伙伴\t出运单\t费用类型\t发票金额\t已付费\t应付余额\t状态\n\n费用发票\n\t\n合作伙伴\n\t\n出运单\n\t\n费用类型\n\t\n发票金额\n\t\n已付费\n\t\n应付余额\n\t\n状态\n\nUIQA532-FEE-01\tUIQA530 测试货代 01\tSP-E3S5WZ\t货代费\tCNY 4.50\tCNY 0.00\tCNY 4.50\t未付款\nUIQA532-FEE-02\tUIQA530 测试货代 02\tSP-57E9J4\t货代费\tCNY 5.50\tCNY 0.00\tCNY 5.50\t未付款\nUIQA532-FEE-03\tUIQA530 测试货代 03\tSP-2EFUKA\t货代费\tCNY 6.50\tCNY 0.00\tCNY 6.50\t未付款\nUIQA532-FEE-04\tUIQA530 测试货代 04\tSP-EC3HG7\t货代费\tCNY 7.50\tCNY 0.00\tCNY 7.50\t未付款\nUIQA532-FEE-05\tUIQA530 测试货代 05\tSP-MND8H3\t货代费\tCNY 8.50\tCNY 0.00\tCNY 8.50\t未付款\nUIQA532-FEE-06\tUIQA530 测试货代 06\tSP-ZHMZR9\t货代费\tCNY 9.50\tCNY 0.00\tCNY 9.50\t未付款\nUIQA532-FEE-07\tUIQA530 测试货代 07\tSP-DVAZ2K\t货代费\tCNY 10.50\tCNY 0.00\tCNY 10.50\t未付款\nUIQA532-FEE-08\tUIQA530 测试货代 08\tSP-4UMZYZ\t货代费\tCNY 11.50\tCNY 0.00\tCNY 11.50\t未付款\nUIQA532-FEE-09\tUIQA530 测试货代 09\tSP-HMZF9H\t货代费\tCNY 12.50\tCNY 0.00\tCNY 12.50\t未付款\nUIQA532-FEE-10\tUIQA530 测试货代 10\tSP-G8P827\t货代费\tCNY 13.50\tCNY 0.00\tCNY 13.50\t未付款\nUIQA532-FEE-11\tUIQA530 测试货代 11\tSP-R3NQK3\t货代费\tCNY 14.50\tCNY 0.00\tCNY 14.50\t未付款\nUIQA532-FEE-12\tUIQA530 测试货代 12\tSP-R7P752\t货代费\tCNY 15.50\tCNY 0.00\tCNY 15.50\t未付款\nUIQA532-FEE-13\tUIQA530 测试货代 13\tSP-X6TTHZ\t货代费\tCNY 16.50\tCNY 0.00\tCNY 16.50\t未付款\nUIQA532-FEE-14\tUIQA530 测试货代 14\tSP-R37WVJ\t货代费\tCNY 17.50\tCNY 0.00\tCNY 17.50\t未付款\nUIQA532-FEE-15\tUIQA530 测试货代 15\tSP-U4482H\t货代费\tCNY 18.50\tCNY 0.00\tCNY 18.50\t未付款\nUIQA532-FEE-16\tUIQA530 测试货代 16\tSP-A75N36\t货代费\tCNY 19.50\tCNY 0.00\tCNY 19.50\t未付款\nUIQA532-FEE-17\tUIQA530 测试货代 17\tSP-JA8WMC\t货代费\tCNY 20.50\tCNY 0.00\tCNY 20.50\t未付款\n共 17 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "65",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "发票登记",
+          false
+        ],
+        [
+          "UIQA532-FEE-01",
+          false
+        ],
+        [
+          "UIQA532-FEE-02",
+          false
+        ],
+        [
+          "UIQA532-FEE-03",
+          false
+        ],
+        [
+          "UIQA532-FEE-04",
+          false
+        ],
+        [
+          "UIQA532-FEE-05",
+          false
+        ],
+        [
+          "UIQA532-FEE-06",
+          false
+        ],
+        [
+          "UIQA532-FEE-07",
+          false
+        ],
+        [
+          "UIQA532-FEE-08",
+          false
+        ],
+        [
+          "UIQA532-FEE-09",
+          false
+        ],
+        [
+          "UIQA532-FEE-10",
+          false
+        ],
+        [
+          "UIQA532-FEE-11",
+          false
+        ],
+        [
+          "UIQA532-FEE-12",
+          false
+        ],
+        [
+          "UIQA532-FEE-13",
+          false
+        ],
+        [
+          "UIQA532-FEE-14",
+          false
+        ],
+        [
+          "UIQA532-FEE-15",
+          false
+        ],
+        [
+          "UIQA532-FEE-16",
+          false
+        ],
+        [
+          "UIQA532-FEE-17",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "费用发票",
+            "状态",
+            "合作伙伴",
+            "出运单",
+            "费用类型",
+            "发票金额",
+            "未付"
+          ],
+          "rows": [
+            "UIQA532-FEE-01 未付款 UIQA530 测试货代 01 SP-E3S5WZ 货代费 CNY 4.50 CNY 4.50",
+            "UIQA532-FEE-02 未付款 UIQA530 测试货代 02 SP-57E9J4 货代费 CNY 5.50 CNY 5.50",
+            "UIQA532-FEE-03 未付款 UIQA530 测试货代 03 SP-2EFUKA 货代费 CNY 6.50 CNY 6.50",
+            "UIQA532-FEE-04 未付款 UIQA530 测试货代 04 SP-EC3HG7 货代费 CNY 7.50 CNY 7.50",
+            "UIQA532-FEE-05 未付款 UIQA530 测试货代 05 SP-MND8H3 货代费 CNY 8.50 CNY 8.50",
+            "UIQA532-FEE-06 未付款 UIQA530 测试货代 06 SP-ZHMZR9 货代费 CNY 9.50 CNY 9.50",
+            "UIQA532-FEE-07 未付款 UIQA530 测试货代 07 SP-DVAZ2K 货代费 CNY 10.50 CNY 10.50",
+            "UIQA532-FEE-08 未付款 UIQA530 测试货代 08 SP-4UMZYZ 货代费 CNY 11.50 CNY 11.50",
+            "UIQA532-FEE-09 未付款 UIQA530 测试货代 09 SP-HMZF9H 货代费 CNY 12.50 CNY 12.50",
+            "UIQA532-FEE-10 未付款 UIQA530 测试货代 10 SP-G8P827 货代费 CNY 13.50 CNY 13.50",
+            "UIQA532-FEE-11 未付款 UIQA530 测试货代 11 SP-R3NQK3 货代费 CNY 14.50 CNY 14.50",
+            "UIQA532-FEE-12 未付款 UIQA530 测试货代 12 SP-R7P752 货代费 CNY 15.50 CNY 15.50",
+            "UIQA532-FEE-13 未付款 UIQA530 测试货代 13 SP-X6TTHZ 货代费 CNY 16.50 CNY 16.50",
+            "UIQA532-FEE-14 未付款 UIQA530 测试货代 14 SP-R37WVJ 货代费 CNY 17.50 CNY 17.50",
+            "UIQA532-FEE-15 未付款 UIQA530 测试货代 15 SP-U4482H 货代费 CNY 18.50 CNY 18.50",
+            "UIQA532-FEE-16 未付款 UIQA530 测试货代 16 SP-A75N36 货代费 CNY 19.50 CNY 19.50",
+            "UIQA532-FEE-17 未付款 UIQA530 测试货代 17 SP-JA8WMC 货代费 CNY 20.50 CNY 20.50"
+          ],
+          "pager": "共 17 条\n1\n50 条/页",
+          "sorting": 0
+        },
+        {
+          "heads": [
+            "费用发票",
+            "合作伙伴",
+            "出运单",
+            "费用类型",
+            "发票金额",
+            "已付费",
+            "应付余额",
+            "状态"
+          ],
+          "rows": [
+            "UIQA532-FEE-01 UIQA530 测试货代 01 SP-E3S5WZ 货代费 CNY 4.50 CNY 0.00 CNY 4.50 未付款",
+            "UIQA532-FEE-02 UIQA530 测试货代 02 SP-57E9J4 货代费 CNY 5.50 CNY 0.00 CNY 5.50 未付款",
+            "UIQA532-FEE-03 UIQA530 测试货代 03 SP-2EFUKA 货代费 CNY 6.50 CNY 0.00 CNY 6.50 未付款",
+            "UIQA532-FEE-04 UIQA530 测试货代 04 SP-EC3HG7 货代费 CNY 7.50 CNY 0.00 CNY 7.50 未付款",
+            "UIQA532-FEE-05 UIQA530 测试货代 05 SP-MND8H3 货代费 CNY 8.50 CNY 0.00 CNY 8.50 未付款",
+            "UIQA532-FEE-06 UIQA530 测试货代 06 SP-ZHMZR9 货代费 CNY 9.50 CNY 0.00 CNY 9.50 未付款",
+            "UIQA532-FEE-07 UIQA530 测试货代 07 SP-DVAZ2K 货代费 CNY 10.50 CNY 0.00 CNY 10.50 未付款",
+            "UIQA532-FEE-08 UIQA530 测试货代 08 SP-4UMZYZ 货代费 CNY 11.50 CNY 0.00 CNY 11.50 未付款",
+            "UIQA532-FEE-09 UIQA530 测试货代 09 SP-HMZF9H 货代费 CNY 12.50 CNY 0.00 CNY 12.50 未付款",
+            "UIQA532-FEE-10 UIQA530 测试货代 10 SP-G8P827 货代费 CNY 13.50 CNY 0.00 CNY 13.50 未付款",
+            "UIQA532-FEE-11 UIQA530 测试货代 11 SP-R3NQK3 货代费 CNY 14.50 CNY 0.00 CNY 14.50 未付款",
+            "UIQA532-FEE-12 UIQA530 测试货代 12 SP-R7P752 货代费 CNY 15.50 CNY 0.00 CNY 15.50 未付款",
+            "UIQA532-FEE-13 UIQA530 测试货代 13 SP-X6TTHZ 货代费 CNY 16.50 CNY 0.00 CNY 16.50 未付款",
+            "UIQA532-FEE-14 UIQA530 测试货代 14 SP-R37WVJ 货代费 CNY 17.50 CNY 0.00 CNY 17.50 未付款",
+            "UIQA532-FEE-15 UIQA530 测试货代 15 SP-U4482H 货代费 CNY 18.50 CNY 0.00 CNY 18.50 未付款",
+            "UIQA532-FEE-16 UIQA530 测试货代 16 SP-A75N36 货代费 CNY 19.50 CNY 0.00 CNY 19.50 未付款",
+            "UIQA532-FEE-17 UIQA530 测试货代 17 SP-JA8WMC 货代费 CNY 20.50 CNY 0.00 CNY 20.50 未付款"
+          ],
+          "pager": "共 17 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ],
+      "dialog": "费用发票登记费用发票号发票日期合作伙伴名称UIQA530 测试货代 17合作伙伴类型货代公司费用类型货代费出运单号SP-JA8WMC业务员姓名系统管理员发票金额币种到期日备注取消登记费用发票"
+    },
+    "shot": "screenshots/UIQA532-FEE-17-1440.png",
+    "line": "UIQA532-FEE-17 未付款 UIQA530 测试货代 17 SP-JA8WMC 货代费 CNY 20.50 CNY 20.50",
+    "done": true
+  },
+  {
+    "i": 17,
+    "code": "EC-FYT9VS",
+    "token": "UIQA530-EC-18",
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:17:58.698Z",
+    "view": [
+      1440,
+      900
+    ],
+    "route": "/finance/fees",
+    "form": {
+      "text": "费用发票登记\n费用发票号\n发票日期\n合作伙伴名称\nUIQA530 测试货代 18\n合作伙伴类型\n货代公司\n费用类型\n货代费\n出运单号\nSP-YWMCP6\n业务员姓名\n系统管理员\n发票金额\n币种\n到期日\n备注\n取消\n登记费用发票",
+      "fields": [
+        [
+          "费用发票号",
+          null,
+          "partner-fee-invoice-no",
+          "text",
+          false,
+          "UIQA532-FEE-18"
+        ],
+        [
+          "发票日期",
+          null,
+          "",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "合作伙伴名称",
+          "合作伙伴名称",
+          "_r_s_",
+          "search",
+          false,
+          "UIQA530 测试货代 18"
+        ],
+        [
+          "合作伙伴类型",
+          null,
+          "_r_u_",
+          "search",
+          false,
+          "货代公司"
+        ],
+        [
+          "费用类型",
+          null,
+          "_r_10_",
+          "search",
+          false,
+          "货代费"
+        ],
+        [
+          "出运单号",
+          "出运单号",
+          "_r_12_",
+          "search",
+          false,
+          "SP-YWMCP6"
+        ],
+        [
+          "业务员姓名",
+          "业务员姓名",
+          "_r_14_",
+          "search",
+          false,
+          "系统管理员"
+        ],
+        [
+          "发票金额",
+          null,
+          "",
+          "text",
+          false,
+          "21.50"
+        ],
+        [
+          "币种",
+          null,
+          "",
+          "text",
+          false,
+          "CNY"
+        ],
+        [
+          "到期日",
+          null,
+          "",
+          "date",
+          false,
+          "2027-01-17"
+        ],
+        [
+          "备注",
+          null,
+          "",
+          "text",
+          false,
+          "UIQA532-FEE-18 仅模拟，无实际资金流转"
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "取消",
+          false,
+          "button"
+        ],
+        [
+          "登记费用发票",
+          false,
+          "submit"
+        ]
+      ]
+    },
+    "id": "UIQA532-FEE-18",
+    "note": [
+      "已登记合作伙伴费用发票 UIQA532-FEE-18"
+    ],
+    "after": {
+      "route": "/finance/fees",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n付费管理\n65\n已登记合作伙伴费用发票 UIQA532-FEE-18\n合作伙伴费用发票\n费用发票搜索\n发票状态\n全部状态\n费用类型\n全部类型\n合作伙伴标识\n出运单号\n查询\n发票登记\n费用发票\t状态\t合作伙伴\t出运单\t费用类型\t发票金额\t未付\n\n费用发票\n\t\n状态\n\t\n合作伙伴\n\t\n出运单\n\t\n费用类型\n\t\n发票金额\n\t\n未付\n\nUIQA532-FEE-01\t未付款\tUIQA530 测试货代 01\tSP-E3S5WZ\t货代费\tCNY 4.50\tCNY 4.50\nUIQA532-FEE-02\t未付款\tUIQA530 测试货代 02\tSP-57E9J4\t货代费\tCNY 5.50\tCNY 5.50\nUIQA532-FEE-03\t未付款\tUIQA530 测试货代 03\tSP-2EFUKA\t货代费\tCNY 6.50\tCNY 6.50\nUIQA532-FEE-04\t未付款\tUIQA530 测试货代 04\tSP-EC3HG7\t货代费\tCNY 7.50\tCNY 7.50\nUIQA532-FEE-05\t未付款\tUIQA530 测试货代 05\tSP-MND8H3\t货代费\tCNY 8.50\tCNY 8.50\nUIQA532-FEE-06\t未付款\tUIQA530 测试货代 06\tSP-ZHMZR9\t货代费\tCNY 9.50\tCNY 9.50\nUIQA532-FEE-07\t未付款\tUIQA530 测试货代 07\tSP-DVAZ2K\t货代费\tCNY 10.50\tCNY 10.50\nUIQA532-FEE-08\t未付款\tUIQA530 测试货代 08\tSP-4UMZYZ\t货代费\tCNY 11.50\tCNY 11.50\nUIQA532-FEE-09\t未付款\tUIQA530 测试货代 09\tSP-HMZF9H\t货代费\tCNY 12.50\tCNY 12.50\nUIQA532-FEE-10\t未付款\tUIQA530 测试货代 10\tSP-G8P827\t货代费\tCNY 13.50\tCNY 13.50\nUIQA532-FEE-11\t未付款\tUIQA530 测试货代 11\tSP-R3NQK3\t货代费\tCNY 14.50\tCNY 14.50\nUIQA532-FEE-12\t未付款\tUIQA530 测试货代 12\tSP-R7P752\t货代费\tCNY 15.50\tCNY 15.50\nUIQA532-FEE-13\t未付款\tUIQA530 测试货代 13\tSP-X6TTHZ\t货代费\tCNY 16.50\tCNY 16.50\nUIQA532-FEE-14\t未付款\tUIQA530 测试货代 14\tSP-R37WVJ\t货代费\tCNY 17.50\tCNY 17.50\nUIQA532-FEE-15\t未付款\tUIQA530 测试货代 15\tSP-U4482H\t货代费\tCNY 18.50\tCNY 18.50\nUIQA532-FEE-16\t未付款\tUIQA530 测试货代 16\tSP-A75N36\t货代费\tCNY 19.50\tCNY 19.50\nUIQA532-FEE-17\t未付款\tUIQA530 测试货代 17\tSP-JA8WMC\t货代费\tCNY 20.50\tCNY 20.50\nUIQA532-FEE-18\t未付款\tUIQA530 测试货代 18\tSP-YWMCP6\t货代费\tCNY 21.50\tCNY 21.50\n共 18 条\n1\n50 条/页\n应付费用查询\n应付费用搜索\n应付状态\n全部状态\n费用类型\n全部类型\n合作伙伴标识\n出运单号\n查询\n费用发票\t合作伙伴\t出运单\t费用类型\t发票金额\t已付费\t应付余额\t状态\n\n费用发票\n\t\n合作伙伴\n\t\n出运单\n\t\n费用类型\n\t\n发票金额\n\t\n已付费\n\t\n应付余额\n\t\n状态\n\nUIQA532-FEE-01\tUIQA530 测试货代 01\tSP-E3S5WZ\t货代费\tCNY 4.50\tCNY 0.00\tCNY 4.50\t未付款\nUIQA532-FEE-02\tUIQA530 测试货代 02\tSP-57E9J4\t货代费\tCNY 5.50\tCNY 0.00\tCNY 5.50\t未付款\nUIQA532-FEE-03\tUIQA530 测试货代 03\tSP-2EFUKA\t货代费\tCNY 6.50\tCNY 0.00\tCNY 6.50\t未付款\nUIQA532-FEE-04\tUIQA530 测试货代 04\tSP-EC3HG7\t货代费\tCNY 7.50\tCNY 0.00\tCNY 7.50\t未付款\nUIQA532-FEE-05\tUIQA530 测试货代 05\tSP-MND8H3\t货代费\tCNY 8.50\tCNY 0.00\tCNY 8.50\t未付款\nUIQA532-FEE-06\tUIQA530 测试货代 06\tSP-ZHMZR9\t货代费\tCNY 9.50\tCNY 0.00\tCNY 9.50\t未付款\nUIQA532-FEE-07\tUIQA530 测试货代 07\tSP-DVAZ2K\t货代费\tCNY 10.50\tCNY 0.00\tCNY 10.50\t未付款\nUIQA532-FEE-08\tUIQA530 测试货代 08\tSP-4UMZYZ\t货代费\tCNY 11.50\tCNY 0.00\tCNY 11.50\t未付款\nUIQA532-FEE-09\tUIQA530 测试货代 09\tSP-HMZF9H\t货代费\tCNY 12.50\tCNY 0.00\tCNY 12.50\t未付款\nUIQA532-FEE-10\tUIQA530 测试货代 10\tSP-G8P827\t货代费\tCNY 13.50\tCNY 0.00\tCNY 13.50\t未付款\nUIQA532-FEE-11\tUIQA530 测试货代 11\tSP-R3NQK3\t货代费\tCNY 14.50\tCNY 0.00\tCNY 14.50\t未付款\nUIQA532-FEE-12\tUIQA530 测试货代 12\tSP-R7P752\t货代费\tCNY 15.50\tCNY 0.00\tCNY 15.50\t未付款\nUIQA532-FEE-13\tUIQA530 测试货代 13\tSP-X6TTHZ\t货代费\tCNY 16.50\tCNY 0.00\tCNY 16.50\t未付款\nUIQA532-FEE-14\tUIQA530 测试货代 14\tSP-R37WVJ\t货代费\tCNY 17.50\tCNY 0.00\tCNY 17.50\t未付款\nUIQA532-FEE-15\tUIQA530 测试货代 15\tSP-U4482H\t货代费\tCNY 18.50\tCNY 0.00\tCNY 18.50\t未付款\nUIQA532-FEE-16\tUIQA530 测试货代 16\tSP-A75N36\t货代费\tCNY 19.50\tCNY 0.00\tCNY 19.50\t未付款\nUIQA532-FEE-17\tUIQA530 测试货代 17\tSP-JA8WMC\t货代费\tCNY 20.50\tCNY 0.00\tCNY 20.50\t未付款\nUIQA532-FEE-18\tUIQA530 测试货代 18\tSP-YWMCP6\t货代费\tCNY 21.50\tCNY 0.00\tCNY 21.50\t未付款\n共 18 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "65",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "发票登记",
+          false
+        ],
+        [
+          "UIQA532-FEE-01",
+          false
+        ],
+        [
+          "UIQA532-FEE-02",
+          false
+        ],
+        [
+          "UIQA532-FEE-03",
+          false
+        ],
+        [
+          "UIQA532-FEE-04",
+          false
+        ],
+        [
+          "UIQA532-FEE-05",
+          false
+        ],
+        [
+          "UIQA532-FEE-06",
+          false
+        ],
+        [
+          "UIQA532-FEE-07",
+          false
+        ],
+        [
+          "UIQA532-FEE-08",
+          false
+        ],
+        [
+          "UIQA532-FEE-09",
+          false
+        ],
+        [
+          "UIQA532-FEE-10",
+          false
+        ],
+        [
+          "UIQA532-FEE-11",
+          false
+        ],
+        [
+          "UIQA532-FEE-12",
+          false
+        ],
+        [
+          "UIQA532-FEE-13",
+          false
+        ],
+        [
+          "UIQA532-FEE-14",
+          false
+        ],
+        [
+          "UIQA532-FEE-15",
+          false
+        ],
+        [
+          "UIQA532-FEE-16",
+          false
+        ],
+        [
+          "UIQA532-FEE-17",
+          false
+        ],
+        [
+          "UIQA532-FEE-18",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "费用发票",
+            "状态",
+            "合作伙伴",
+            "出运单",
+            "费用类型",
+            "发票金额",
+            "未付"
+          ],
+          "rows": [
+            "UIQA532-FEE-01 未付款 UIQA530 测试货代 01 SP-E3S5WZ 货代费 CNY 4.50 CNY 4.50",
+            "UIQA532-FEE-02 未付款 UIQA530 测试货代 02 SP-57E9J4 货代费 CNY 5.50 CNY 5.50",
+            "UIQA532-FEE-03 未付款 UIQA530 测试货代 03 SP-2EFUKA 货代费 CNY 6.50 CNY 6.50",
+            "UIQA532-FEE-04 未付款 UIQA530 测试货代 04 SP-EC3HG7 货代费 CNY 7.50 CNY 7.50",
+            "UIQA532-FEE-05 未付款 UIQA530 测试货代 05 SP-MND8H3 货代费 CNY 8.50 CNY 8.50",
+            "UIQA532-FEE-06 未付款 UIQA530 测试货代 06 SP-ZHMZR9 货代费 CNY 9.50 CNY 9.50",
+            "UIQA532-FEE-07 未付款 UIQA530 测试货代 07 SP-DVAZ2K 货代费 CNY 10.50 CNY 10.50",
+            "UIQA532-FEE-08 未付款 UIQA530 测试货代 08 SP-4UMZYZ 货代费 CNY 11.50 CNY 11.50",
+            "UIQA532-FEE-09 未付款 UIQA530 测试货代 09 SP-HMZF9H 货代费 CNY 12.50 CNY 12.50",
+            "UIQA532-FEE-10 未付款 UIQA530 测试货代 10 SP-G8P827 货代费 CNY 13.50 CNY 13.50",
+            "UIQA532-FEE-11 未付款 UIQA530 测试货代 11 SP-R3NQK3 货代费 CNY 14.50 CNY 14.50",
+            "UIQA532-FEE-12 未付款 UIQA530 测试货代 12 SP-R7P752 货代费 CNY 15.50 CNY 15.50",
+            "UIQA532-FEE-13 未付款 UIQA530 测试货代 13 SP-X6TTHZ 货代费 CNY 16.50 CNY 16.50",
+            "UIQA532-FEE-14 未付款 UIQA530 测试货代 14 SP-R37WVJ 货代费 CNY 17.50 CNY 17.50",
+            "UIQA532-FEE-15 未付款 UIQA530 测试货代 15 SP-U4482H 货代费 CNY 18.50 CNY 18.50",
+            "UIQA532-FEE-16 未付款 UIQA530 测试货代 16 SP-A75N36 货代费 CNY 19.50 CNY 19.50",
+            "UIQA532-FEE-17 未付款 UIQA530 测试货代 17 SP-JA8WMC 货代费 CNY 20.50 CNY 20.50",
+            "UIQA532-FEE-18 未付款 UIQA530 测试货代 18 SP-YWMCP6 货代费 CNY 21.50 CNY 21.50"
+          ],
+          "pager": "共 18 条\n1\n50 条/页",
+          "sorting": 0
+        },
+        {
+          "heads": [
+            "费用发票",
+            "合作伙伴",
+            "出运单",
+            "费用类型",
+            "发票金额",
+            "已付费",
+            "应付余额",
+            "状态"
+          ],
+          "rows": [
+            "UIQA532-FEE-01 UIQA530 测试货代 01 SP-E3S5WZ 货代费 CNY 4.50 CNY 0.00 CNY 4.50 未付款",
+            "UIQA532-FEE-02 UIQA530 测试货代 02 SP-57E9J4 货代费 CNY 5.50 CNY 0.00 CNY 5.50 未付款",
+            "UIQA532-FEE-03 UIQA530 测试货代 03 SP-2EFUKA 货代费 CNY 6.50 CNY 0.00 CNY 6.50 未付款",
+            "UIQA532-FEE-04 UIQA530 测试货代 04 SP-EC3HG7 货代费 CNY 7.50 CNY 0.00 CNY 7.50 未付款",
+            "UIQA532-FEE-05 UIQA530 测试货代 05 SP-MND8H3 货代费 CNY 8.50 CNY 0.00 CNY 8.50 未付款",
+            "UIQA532-FEE-06 UIQA530 测试货代 06 SP-ZHMZR9 货代费 CNY 9.50 CNY 0.00 CNY 9.50 未付款",
+            "UIQA532-FEE-07 UIQA530 测试货代 07 SP-DVAZ2K 货代费 CNY 10.50 CNY 0.00 CNY 10.50 未付款",
+            "UIQA532-FEE-08 UIQA530 测试货代 08 SP-4UMZYZ 货代费 CNY 11.50 CNY 0.00 CNY 11.50 未付款",
+            "UIQA532-FEE-09 UIQA530 测试货代 09 SP-HMZF9H 货代费 CNY 12.50 CNY 0.00 CNY 12.50 未付款",
+            "UIQA532-FEE-10 UIQA530 测试货代 10 SP-G8P827 货代费 CNY 13.50 CNY 0.00 CNY 13.50 未付款",
+            "UIQA532-FEE-11 UIQA530 测试货代 11 SP-R3NQK3 货代费 CNY 14.50 CNY 0.00 CNY 14.50 未付款",
+            "UIQA532-FEE-12 UIQA530 测试货代 12 SP-R7P752 货代费 CNY 15.50 CNY 0.00 CNY 15.50 未付款",
+            "UIQA532-FEE-13 UIQA530 测试货代 13 SP-X6TTHZ 货代费 CNY 16.50 CNY 0.00 CNY 16.50 未付款",
+            "UIQA532-FEE-14 UIQA530 测试货代 14 SP-R37WVJ 货代费 CNY 17.50 CNY 0.00 CNY 17.50 未付款",
+            "UIQA532-FEE-15 UIQA530 测试货代 15 SP-U4482H 货代费 CNY 18.50 CNY 0.00 CNY 18.50 未付款",
+            "UIQA532-FEE-16 UIQA530 测试货代 16 SP-A75N36 货代费 CNY 19.50 CNY 0.00 CNY 19.50 未付款",
+            "UIQA532-FEE-17 UIQA530 测试货代 17 SP-JA8WMC 货代费 CNY 20.50 CNY 0.00 CNY 20.50 未付款",
+            "UIQA532-FEE-18 UIQA530 测试货代 18 SP-YWMCP6 货代费 CNY 21.50 CNY 0.00 CNY 21.50 未付款"
+          ],
+          "pager": "共 18 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ],
+      "dialog": "费用发票登记费用发票号发票日期合作伙伴名称UIQA530 测试货代 18合作伙伴类型货代公司费用类型货代费出运单号SP-YWMCP6业务员姓名系统管理员发票金额币种到期日备注取消登记费用发票"
+    },
+    "shot": "screenshots/UIQA532-FEE-18-1440.png",
+    "line": "UIQA532-FEE-18 未付款 UIQA530 测试货代 18 SP-YWMCP6 货代费 CNY 21.50 CNY 21.50",
+    "done": true
+  },
+  {
+    "i": 18,
+    "code": "EC-M4MYMG",
+    "token": "UIQA530-EC-19",
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:18:01.120Z",
+    "view": [
+      1440,
+      900
+    ],
+    "route": "/finance/fees",
+    "form": {
+      "text": "费用发票登记\n费用发票号\n发票日期\n合作伙伴名称\nUIQA530 测试货代 19\n合作伙伴类型\n货代公司\n费用类型\n货代费\n出运单号\nSP-RWN87H\n业务员姓名\n系统管理员\n发票金额\n币种\n到期日\n备注\n取消\n登记费用发票",
+      "fields": [
+        [
+          "费用发票号",
+          null,
+          "partner-fee-invoice-no",
+          "text",
+          false,
+          "UIQA532-FEE-19"
+        ],
+        [
+          "发票日期",
+          null,
+          "",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "合作伙伴名称",
+          "合作伙伴名称",
+          "_r_s_",
+          "search",
+          false,
+          "UIQA530 测试货代 19"
+        ],
+        [
+          "合作伙伴类型",
+          null,
+          "_r_u_",
+          "search",
+          false,
+          "货代公司"
+        ],
+        [
+          "费用类型",
+          null,
+          "_r_10_",
+          "search",
+          false,
+          "货代费"
+        ],
+        [
+          "出运单号",
+          "出运单号",
+          "_r_12_",
+          "search",
+          false,
+          "SP-RWN87H"
+        ],
+        [
+          "业务员姓名",
+          "业务员姓名",
+          "_r_14_",
+          "search",
+          false,
+          "系统管理员"
+        ],
+        [
+          "发票金额",
+          null,
+          "",
+          "text",
+          false,
+          "22.50"
+        ],
+        [
+          "币种",
+          null,
+          "",
+          "text",
+          false,
+          "CNY"
+        ],
+        [
+          "到期日",
+          null,
+          "",
+          "date",
+          false,
+          "2027-01-17"
+        ],
+        [
+          "备注",
+          null,
+          "",
+          "text",
+          false,
+          "UIQA532-FEE-19 仅模拟，无实际资金流转"
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "取消",
+          false,
+          "button"
+        ],
+        [
+          "登记费用发票",
+          false,
+          "submit"
+        ]
+      ]
+    },
+    "id": "UIQA532-FEE-19",
+    "note": [
+      "已登记合作伙伴费用发票 UIQA532-FEE-19"
+    ],
+    "after": {
+      "route": "/finance/fees",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n付费管理\n65\n已登记合作伙伴费用发票 UIQA532-FEE-19\n合作伙伴费用发票\n费用发票搜索\n发票状态\n全部状态\n费用类型\n全部类型\n合作伙伴标识\n出运单号\n查询\n发票登记\n费用发票\t状态\t合作伙伴\t出运单\t费用类型\t发票金额\t未付\n\n费用发票\n\t\n状态\n\t\n合作伙伴\n\t\n出运单\n\t\n费用类型\n\t\n发票金额\n\t\n未付\n\nUIQA532-FEE-01\t未付款\tUIQA530 测试货代 01\tSP-E3S5WZ\t货代费\tCNY 4.50\tCNY 4.50\nUIQA532-FEE-02\t未付款\tUIQA530 测试货代 02\tSP-57E9J4\t货代费\tCNY 5.50\tCNY 5.50\nUIQA532-FEE-03\t未付款\tUIQA530 测试货代 03\tSP-2EFUKA\t货代费\tCNY 6.50\tCNY 6.50\nUIQA532-FEE-04\t未付款\tUIQA530 测试货代 04\tSP-EC3HG7\t货代费\tCNY 7.50\tCNY 7.50\nUIQA532-FEE-05\t未付款\tUIQA530 测试货代 05\tSP-MND8H3\t货代费\tCNY 8.50\tCNY 8.50\nUIQA532-FEE-06\t未付款\tUIQA530 测试货代 06\tSP-ZHMZR9\t货代费\tCNY 9.50\tCNY 9.50\nUIQA532-FEE-07\t未付款\tUIQA530 测试货代 07\tSP-DVAZ2K\t货代费\tCNY 10.50\tCNY 10.50\nUIQA532-FEE-08\t未付款\tUIQA530 测试货代 08\tSP-4UMZYZ\t货代费\tCNY 11.50\tCNY 11.50\nUIQA532-FEE-09\t未付款\tUIQA530 测试货代 09\tSP-HMZF9H\t货代费\tCNY 12.50\tCNY 12.50\nUIQA532-FEE-10\t未付款\tUIQA530 测试货代 10\tSP-G8P827\t货代费\tCNY 13.50\tCNY 13.50\nUIQA532-FEE-11\t未付款\tUIQA530 测试货代 11\tSP-R3NQK3\t货代费\tCNY 14.50\tCNY 14.50\nUIQA532-FEE-12\t未付款\tUIQA530 测试货代 12\tSP-R7P752\t货代费\tCNY 15.50\tCNY 15.50\nUIQA532-FEE-13\t未付款\tUIQA530 测试货代 13\tSP-X6TTHZ\t货代费\tCNY 16.50\tCNY 16.50\nUIQA532-FEE-14\t未付款\tUIQA530 测试货代 14\tSP-R37WVJ\t货代费\tCNY 17.50\tCNY 17.50\nUIQA532-FEE-15\t未付款\tUIQA530 测试货代 15\tSP-U4482H\t货代费\tCNY 18.50\tCNY 18.50\nUIQA532-FEE-16\t未付款\tUIQA530 测试货代 16\tSP-A75N36\t货代费\tCNY 19.50\tCNY 19.50\nUIQA532-FEE-17\t未付款\tUIQA530 测试货代 17\tSP-JA8WMC\t货代费\tCNY 20.50\tCNY 20.50\nUIQA532-FEE-18\t未付款\tUIQA530 测试货代 18\tSP-YWMCP6\t货代费\tCNY 21.50\tCNY 21.50\nUIQA532-FEE-19\t未付款\tUIQA530 测试货代 19\tSP-RWN87H\t货代费\tCNY 22.50\tCNY 22.50\n共 19 条\n1\n50 条/页\n应付费用查询\n应付费用搜索\n应付状态\n全部状态\n费用类型\n全部类型\n合作伙伴标识\n出运单号\n查询\n费用发票\t合作伙伴\t出运单\t费用类型\t发票金额\t已付费\t应付余额\t状态\n\n费用发票\n\t\n合作伙伴\n\t\n出运单\n\t\n费用类型\n\t\n发票金额\n\t\n已付费\n\t\n应付余额\n\t\n状态\n\nUIQA532-FEE-01\tUIQA530 测试货代 01\tSP-E3S5WZ\t货代费\tCNY 4.50\tCNY 0.00\tCNY 4.50\t未付款\nUIQA532-FEE-02\tUIQA530 测试货代 02\tSP-57E9J4\t货代费\tCNY 5.50\tCNY 0.00\tCNY 5.50\t未付款\nUIQA532-FEE-03\tUIQA530 测试货代 03\tSP-2EFUKA\t货代费\tCNY 6.50\tCNY 0.00\tCNY 6.50\t未付款\nUIQA532-FEE-04\tUIQA530 测试货代 04\tSP-EC3HG7\t货代费\tCNY 7.50\tCNY 0.00\tCNY 7.50\t未付款\nUIQA532-FEE-05\tUIQA530 测试货代 05\tSP-MND8H3\t货代费\tCNY 8.50\tCNY 0.00\tCNY 8.50\t未付款\nUIQA532-FEE-06\tUIQA530 测试货代 06\tSP-ZHMZR9\t货代费\tCNY 9.50\tCNY 0.00\tCNY 9.50\t未付款\nUIQA532-FEE-07\tUIQA530 测试货代 07\tSP-DVAZ2K\t货代费\tCNY 10.50\tCNY 0.00\tCNY 10.50\t未付款\nUIQA532-FEE-08\tUIQA530 测试货代 08\tSP-4UMZYZ\t货代费\tCNY 11.50\tCNY 0.00\tCNY 11.50\t未付款\nUIQA532-FEE-09\tUIQA530 测试货代 09\tSP-HMZF9H\t货代费\tCNY 12.50\tCNY 0.00\tCNY 12.50\t未付款\nUIQA532-FEE-10\tUIQA530 测试货代 10\tSP-G8P827\t货代费\tCNY 13.50\tCNY 0.00\tCNY 13.50\t未付款\nUIQA532-FEE-11\tUIQA530 测试货代 11\tSP-R3NQK3\t货代费\tCNY 14.50\tCNY 0.00\tCNY 14.50\t未付款\nUIQA532-FEE-12\tUIQA530 测试货代 12\tSP-R7P752\t货代费\tCNY 15.50\tCNY 0.00\tCNY 15.50\t未付款\nUIQA532-FEE-13\tUIQA530 测试货代 13\tSP-X6TTHZ\t货代费\tCNY 16.50\tCNY 0.00\tCNY 16.50\t未付款\nUIQA532-FEE-14\tUIQA530 测试货代 14\tSP-R37WVJ\t货代费\tCNY 17.50\tCNY 0.00\tCNY 17.50\t未付款\nUIQA532-FEE-15\tUIQA530 测试货代 15\tSP-U4482H\t货代费\tCNY 18.50\tCNY 0.00\tCNY 18.50\t未付款\nUIQA532-FEE-16\tUIQA530 测试货代 16\tSP-A75N36\t货代费\tCNY 19.50\tCNY 0.00\tCNY 19.50\t未付款\nUIQA532-FEE-17\tUIQA530 测试货代 17\tSP-JA8WMC\t货代费\tCNY 20.50\tCNY 0.00\tCNY 20.50\t未付款\nUIQA532-FEE-18\tUIQA530 测试货代 18\tSP-YWMCP6\t货代费\tCNY 21.50\tCNY 0.00\tCNY 21.50\t未付款\nUIQA532-FEE-19\tUIQA530 测试货代 19\tSP-RWN87H\t货代费\tCNY 22.50\tCNY 0.00\tCNY 22.50\t未付款\n共 19 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "65",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "发票登记",
+          false
+        ],
+        [
+          "UIQA532-FEE-01",
+          false
+        ],
+        [
+          "UIQA532-FEE-02",
+          false
+        ],
+        [
+          "UIQA532-FEE-03",
+          false
+        ],
+        [
+          "UIQA532-FEE-04",
+          false
+        ],
+        [
+          "UIQA532-FEE-05",
+          false
+        ],
+        [
+          "UIQA532-FEE-06",
+          false
+        ],
+        [
+          "UIQA532-FEE-07",
+          false
+        ],
+        [
+          "UIQA532-FEE-08",
+          false
+        ],
+        [
+          "UIQA532-FEE-09",
+          false
+        ],
+        [
+          "UIQA532-FEE-10",
+          false
+        ],
+        [
+          "UIQA532-FEE-11",
+          false
+        ],
+        [
+          "UIQA532-FEE-12",
+          false
+        ],
+        [
+          "UIQA532-FEE-13",
+          false
+        ],
+        [
+          "UIQA532-FEE-14",
+          false
+        ],
+        [
+          "UIQA532-FEE-15",
+          false
+        ],
+        [
+          "UIQA532-FEE-16",
+          false
+        ],
+        [
+          "UIQA532-FEE-17",
+          false
+        ],
+        [
+          "UIQA532-FEE-18",
+          false
+        ],
+        [
+          "UIQA532-FEE-19",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "费用发票",
+            "状态",
+            "合作伙伴",
+            "出运单",
+            "费用类型",
+            "发票金额",
+            "未付"
+          ],
+          "rows": [
+            "UIQA532-FEE-01 未付款 UIQA530 测试货代 01 SP-E3S5WZ 货代费 CNY 4.50 CNY 4.50",
+            "UIQA532-FEE-02 未付款 UIQA530 测试货代 02 SP-57E9J4 货代费 CNY 5.50 CNY 5.50",
+            "UIQA532-FEE-03 未付款 UIQA530 测试货代 03 SP-2EFUKA 货代费 CNY 6.50 CNY 6.50",
+            "UIQA532-FEE-04 未付款 UIQA530 测试货代 04 SP-EC3HG7 货代费 CNY 7.50 CNY 7.50",
+            "UIQA532-FEE-05 未付款 UIQA530 测试货代 05 SP-MND8H3 货代费 CNY 8.50 CNY 8.50",
+            "UIQA532-FEE-06 未付款 UIQA530 测试货代 06 SP-ZHMZR9 货代费 CNY 9.50 CNY 9.50",
+            "UIQA532-FEE-07 未付款 UIQA530 测试货代 07 SP-DVAZ2K 货代费 CNY 10.50 CNY 10.50",
+            "UIQA532-FEE-08 未付款 UIQA530 测试货代 08 SP-4UMZYZ 货代费 CNY 11.50 CNY 11.50",
+            "UIQA532-FEE-09 未付款 UIQA530 测试货代 09 SP-HMZF9H 货代费 CNY 12.50 CNY 12.50",
+            "UIQA532-FEE-10 未付款 UIQA530 测试货代 10 SP-G8P827 货代费 CNY 13.50 CNY 13.50",
+            "UIQA532-FEE-11 未付款 UIQA530 测试货代 11 SP-R3NQK3 货代费 CNY 14.50 CNY 14.50",
+            "UIQA532-FEE-12 未付款 UIQA530 测试货代 12 SP-R7P752 货代费 CNY 15.50 CNY 15.50",
+            "UIQA532-FEE-13 未付款 UIQA530 测试货代 13 SP-X6TTHZ 货代费 CNY 16.50 CNY 16.50",
+            "UIQA532-FEE-14 未付款 UIQA530 测试货代 14 SP-R37WVJ 货代费 CNY 17.50 CNY 17.50",
+            "UIQA532-FEE-15 未付款 UIQA530 测试货代 15 SP-U4482H 货代费 CNY 18.50 CNY 18.50",
+            "UIQA532-FEE-16 未付款 UIQA530 测试货代 16 SP-A75N36 货代费 CNY 19.50 CNY 19.50",
+            "UIQA532-FEE-17 未付款 UIQA530 测试货代 17 SP-JA8WMC 货代费 CNY 20.50 CNY 20.50",
+            "UIQA532-FEE-18 未付款 UIQA530 测试货代 18 SP-YWMCP6 货代费 CNY 21.50 CNY 21.50",
+            "UIQA532-FEE-19 未付款 UIQA530 测试货代 19 SP-RWN87H 货代费 CNY 22.50 CNY 22.50"
+          ],
+          "pager": "共 19 条\n1\n50 条/页",
+          "sorting": 0
+        },
+        {
+          "heads": [
+            "费用发票",
+            "合作伙伴",
+            "出运单",
+            "费用类型",
+            "发票金额",
+            "已付费",
+            "应付余额",
+            "状态"
+          ],
+          "rows": [
+            "UIQA532-FEE-01 UIQA530 测试货代 01 SP-E3S5WZ 货代费 CNY 4.50 CNY 0.00 CNY 4.50 未付款",
+            "UIQA532-FEE-02 UIQA530 测试货代 02 SP-57E9J4 货代费 CNY 5.50 CNY 0.00 CNY 5.50 未付款",
+            "UIQA532-FEE-03 UIQA530 测试货代 03 SP-2EFUKA 货代费 CNY 6.50 CNY 0.00 CNY 6.50 未付款",
+            "UIQA532-FEE-04 UIQA530 测试货代 04 SP-EC3HG7 货代费 CNY 7.50 CNY 0.00 CNY 7.50 未付款",
+            "UIQA532-FEE-05 UIQA530 测试货代 05 SP-MND8H3 货代费 CNY 8.50 CNY 0.00 CNY 8.50 未付款",
+            "UIQA532-FEE-06 UIQA530 测试货代 06 SP-ZHMZR9 货代费 CNY 9.50 CNY 0.00 CNY 9.50 未付款",
+            "UIQA532-FEE-07 UIQA530 测试货代 07 SP-DVAZ2K 货代费 CNY 10.50 CNY 0.00 CNY 10.50 未付款",
+            "UIQA532-FEE-08 UIQA530 测试货代 08 SP-4UMZYZ 货代费 CNY 11.50 CNY 0.00 CNY 11.50 未付款",
+            "UIQA532-FEE-09 UIQA530 测试货代 09 SP-HMZF9H 货代费 CNY 12.50 CNY 0.00 CNY 12.50 未付款",
+            "UIQA532-FEE-10 UIQA530 测试货代 10 SP-G8P827 货代费 CNY 13.50 CNY 0.00 CNY 13.50 未付款",
+            "UIQA532-FEE-11 UIQA530 测试货代 11 SP-R3NQK3 货代费 CNY 14.50 CNY 0.00 CNY 14.50 未付款",
+            "UIQA532-FEE-12 UIQA530 测试货代 12 SP-R7P752 货代费 CNY 15.50 CNY 0.00 CNY 15.50 未付款",
+            "UIQA532-FEE-13 UIQA530 测试货代 13 SP-X6TTHZ 货代费 CNY 16.50 CNY 0.00 CNY 16.50 未付款",
+            "UIQA532-FEE-14 UIQA530 测试货代 14 SP-R37WVJ 货代费 CNY 17.50 CNY 0.00 CNY 17.50 未付款",
+            "UIQA532-FEE-15 UIQA530 测试货代 15 SP-U4482H 货代费 CNY 18.50 CNY 0.00 CNY 18.50 未付款",
+            "UIQA532-FEE-16 UIQA530 测试货代 16 SP-A75N36 货代费 CNY 19.50 CNY 0.00 CNY 19.50 未付款",
+            "UIQA532-FEE-17 UIQA530 测试货代 17 SP-JA8WMC 货代费 CNY 20.50 CNY 0.00 CNY 20.50 未付款",
+            "UIQA532-FEE-18 UIQA530 测试货代 18 SP-YWMCP6 货代费 CNY 21.50 CNY 0.00 CNY 21.50 未付款",
+            "UIQA532-FEE-19 UIQA530 测试货代 19 SP-RWN87H 货代费 CNY 22.50 CNY 0.00 CNY 22.50 未付款"
+          ],
+          "pager": "共 19 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ],
+      "dialog": "费用发票登记费用发票号发票日期合作伙伴名称UIQA530 测试货代 19合作伙伴类型货代公司费用类型货代费出运单号SP-RWN87H业务员姓名系统管理员发票金额币种到期日备注取消登记费用发票"
+    },
+    "shot": "screenshots/UIQA532-FEE-19-1440.png",
+    "line": "UIQA532-FEE-19 未付款 UIQA530 测试货代 19 SP-RWN87H 货代费 CNY 22.50 CNY 22.50",
+    "done": true
+  },
+  {
+    "i": 19,
+    "code": "EC-M7M6EB",
+    "token": "UIQA530-EC-20",
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:18:03.635Z",
+    "view": [
+      1440,
+      900
+    ],
+    "route": "/finance/fees",
+    "form": {
+      "text": "费用发票登记\n费用发票号\n发票日期\n合作伙伴名称\nUIQA530 测试货代 20\n合作伙伴类型\n货代公司\n费用类型\n货代费\n出运单号\nSP-9HDSMZ\n业务员姓名\n系统管理员\n发票金额\n币种\n到期日\n备注\n取消\n登记费用发票",
+      "fields": [
+        [
+          "费用发票号",
+          null,
+          "partner-fee-invoice-no",
+          "text",
+          false,
+          "UIQA532-FEE-20"
+        ],
+        [
+          "发票日期",
+          null,
+          "",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "合作伙伴名称",
+          "合作伙伴名称",
+          "_r_s_",
+          "search",
+          false,
+          "UIQA530 测试货代 20"
+        ],
+        [
+          "合作伙伴类型",
+          null,
+          "_r_u_",
+          "search",
+          false,
+          "货代公司"
+        ],
+        [
+          "费用类型",
+          null,
+          "_r_10_",
+          "search",
+          false,
+          "货代费"
+        ],
+        [
+          "出运单号",
+          "出运单号",
+          "_r_12_",
+          "search",
+          false,
+          "SP-9HDSMZ"
+        ],
+        [
+          "业务员姓名",
+          "业务员姓名",
+          "_r_14_",
+          "search",
+          false,
+          "系统管理员"
+        ],
+        [
+          "发票金额",
+          null,
+          "",
+          "text",
+          false,
+          "23.50"
+        ],
+        [
+          "币种",
+          null,
+          "",
+          "text",
+          false,
+          "CNY"
+        ],
+        [
+          "到期日",
+          null,
+          "",
+          "date",
+          false,
+          "2027-01-17"
+        ],
+        [
+          "备注",
+          null,
+          "",
+          "text",
+          false,
+          "UIQA532-FEE-20 仅模拟，无实际资金流转"
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "取消",
+          false,
+          "button"
+        ],
+        [
+          "登记费用发票",
+          false,
+          "submit"
+        ]
+      ]
+    },
+    "id": "UIQA532-FEE-20",
+    "note": [
+      "已登记合作伙伴费用发票 UIQA532-FEE-20"
+    ],
+    "after": {
+      "route": "/finance/fees",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n付费管理\n65\n已登记合作伙伴费用发票 UIQA532-FEE-20\n合作伙伴费用发票\n费用发票搜索\n发票状态\n全部状态\n费用类型\n全部类型\n合作伙伴标识\n出运单号\n查询\n发票登记\n费用发票\t状态\t合作伙伴\t出运单\t费用类型\t发票金额\t未付\n\n费用发票\n\t\n状态\n\t\n合作伙伴\n\t\n出运单\n\t\n费用类型\n\t\n发票金额\n\t\n未付\n\nUIQA532-FEE-01\t未付款\tUIQA530 测试货代 01\tSP-E3S5WZ\t货代费\tCNY 4.50\tCNY 4.50\nUIQA532-FEE-02\t未付款\tUIQA530 测试货代 02\tSP-57E9J4\t货代费\tCNY 5.50\tCNY 5.50\nUIQA532-FEE-03\t未付款\tUIQA530 测试货代 03\tSP-2EFUKA\t货代费\tCNY 6.50\tCNY 6.50\nUIQA532-FEE-04\t未付款\tUIQA530 测试货代 04\tSP-EC3HG7\t货代费\tCNY 7.50\tCNY 7.50\nUIQA532-FEE-05\t未付款\tUIQA530 测试货代 05\tSP-MND8H3\t货代费\tCNY 8.50\tCNY 8.50\nUIQA532-FEE-06\t未付款\tUIQA530 测试货代 06\tSP-ZHMZR9\t货代费\tCNY 9.50\tCNY 9.50\nUIQA532-FEE-07\t未付款\tUIQA530 测试货代 07\tSP-DVAZ2K\t货代费\tCNY 10.50\tCNY 10.50\nUIQA532-FEE-08\t未付款\tUIQA530 测试货代 08\tSP-4UMZYZ\t货代费\tCNY 11.50\tCNY 11.50\nUIQA532-FEE-09\t未付款\tUIQA530 测试货代 09\tSP-HMZF9H\t货代费\tCNY 12.50\tCNY 12.50\nUIQA532-FEE-10\t未付款\tUIQA530 测试货代 10\tSP-G8P827\t货代费\tCNY 13.50\tCNY 13.50\nUIQA532-FEE-11\t未付款\tUIQA530 测试货代 11\tSP-R3NQK3\t货代费\tCNY 14.50\tCNY 14.50\nUIQA532-FEE-12\t未付款\tUIQA530 测试货代 12\tSP-R7P752\t货代费\tCNY 15.50\tCNY 15.50\nUIQA532-FEE-13\t未付款\tUIQA530 测试货代 13\tSP-X6TTHZ\t货代费\tCNY 16.50\tCNY 16.50\nUIQA532-FEE-14\t未付款\tUIQA530 测试货代 14\tSP-R37WVJ\t货代费\tCNY 17.50\tCNY 17.50\nUIQA532-FEE-15\t未付款\tUIQA530 测试货代 15\tSP-U4482H\t货代费\tCNY 18.50\tCNY 18.50\nUIQA532-FEE-16\t未付款\tUIQA530 测试货代 16\tSP-A75N36\t货代费\tCNY 19.50\tCNY 19.50\nUIQA532-FEE-17\t未付款\tUIQA530 测试货代 17\tSP-JA8WMC\t货代费\tCNY 20.50\tCNY 20.50\nUIQA532-FEE-18\t未付款\tUIQA530 测试货代 18\tSP-YWMCP6\t货代费\tCNY 21.50\tCNY 21.50\nUIQA532-FEE-19\t未付款\tUIQA530 测试货代 19\tSP-RWN87H\t货代费\tCNY 22.50\tCNY 22.50\nUIQA532-FEE-20\t未付款\tUIQA530 测试货代 20\tSP-9HDSMZ\t货代费\tCNY 23.50\tCNY 23.50\n共 20 条\n1\n50 条/页\n应付费用查询\n应付费用搜索\n应付状态\n全部状态\n费用类型\n全部类型\n合作伙伴标识\n出运单号\n查询\n费用发票\t合作伙伴\t出运单\t费用类型\t发票金额\t已付费\t应付余额\t状态\n\n费用发票\n\t\n合作伙伴\n\t\n出运单\n\t\n费用类型\n\t\n发票金额\n\t\n已付费\n\t\n应付余额\n\t\n状态\n\nUIQA532-FEE-01\tUIQA530 测试货代 01\tSP-E3S5WZ\t货代费\tCNY 4.50\tCNY 0.00\tCNY 4.50\t未付款\nUIQA532-FEE-02\tUIQA530 测试货代 02\tSP-57E9J4\t货代费\tCNY 5.50\tCNY 0.00\tCNY 5.50\t未付款\nUIQA532-FEE-03\tUIQA530 测试货代 03\tSP-2EFUKA\t货代费\tCNY 6.50\tCNY 0.00\tCNY 6.50\t未付款\nUIQA532-FEE-04\tUIQA530 测试货代 04\tSP-EC3HG7\t货代费\tCNY 7.50\tCNY 0.00\tCNY 7.50\t未付款\nUIQA532-FEE-05\tUIQA530 测试货代 05\tSP-MND8H3\t货代费\tCNY 8.50\tCNY 0.00\tCNY 8.50\t未付款\nUIQA532-FEE-06\tUIQA530 测试货代 06\tSP-ZHMZR9\t货代费\tCNY 9.50\tCNY 0.00\tCNY 9.50\t未付款\nUIQA532-FEE-07\tUIQA530 测试货代 07\tSP-DVAZ2K\t货代费\tCNY 10.50\tCNY 0.00\tCNY 10.50\t未付款\nUIQA532-FEE-08\tUIQA530 测试货代 08\tSP-4UMZYZ\t货代费\tCNY 11.50\tCNY 0.00\tCNY 11.50\t未付款\nUIQA532-FEE-09\tUIQA530 测试货代 09\tSP-HMZF9H\t货代费\tCNY 12.50\tCNY 0.00\tCNY 12.50\t未付款\nUIQA532-FEE-10\tUIQA530 测试货代 10\tSP-G8P827\t货代费\tCNY 13.50\tCNY 0.00\tCNY 13.50\t未付款\nUIQA532-FEE-11\tUIQA530 测试货代 11\tSP-R3NQK3\t货代费\tCNY 14.50\tCNY 0.00\tCNY 14.50\t未付款\nUIQA532-FEE-12\tUIQA530 测试货代 12\tSP-R7P752\t货代费\tCNY 15.50\tCNY 0.00\tCNY 15.50\t未付款\nUIQA532-FEE-13\tUIQA530 测试货代 13\tSP-X6TTHZ\t货代费\tCNY 16.50\tCNY 0.00\tCNY 16.50\t未付款\nUIQA532-FEE-14\tUIQA530 测试货代 14\tSP-R37WVJ\t货代费\tCNY 17.50\tCNY 0.00\tCNY 17.50\t未付款\nUIQA532-FEE-15\tUIQA530 测试货代 15\tSP-U4482H\t货代费\tCNY 18.50\tCNY 0.00\tCNY 18.50\t未付款\nUIQA532-FEE-16\tUIQA530 测试货代 16\tSP-A75N36\t货代费\tCNY 19.50\tCNY 0.00\tCNY 19.50\t未付款\nUIQA532-FEE-17\tUIQA530 测试货代 17\tSP-JA8WMC\t货代费\tCNY 20.50\tCNY 0.00\tCNY 20.50\t未付款\nUIQA532-FEE-18\tUIQA530 测试货代 18\tSP-YWMCP6\t货代费\tCNY 21.50\tCNY 0.00\tCNY 21.50\t未付款\nUIQA532-FEE-19\tUIQA530 测试货代 19\tSP-RWN87H\t货代费\tCNY 22.50\tCNY 0.00\tCNY 22.50\t未付款\nUIQA532-FEE-20\tUIQA530 测试货代 20\tSP-9HDSMZ\t货代费\tCNY 23.50\tCNY 0.00\tCNY 23.50\t未付款\n共 20 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "65",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "发票登记",
+          false
+        ],
+        [
+          "UIQA532-FEE-01",
+          false
+        ],
+        [
+          "UIQA532-FEE-02",
+          false
+        ],
+        [
+          "UIQA532-FEE-03",
+          false
+        ],
+        [
+          "UIQA532-FEE-04",
+          false
+        ],
+        [
+          "UIQA532-FEE-05",
+          false
+        ],
+        [
+          "UIQA532-FEE-06",
+          false
+        ],
+        [
+          "UIQA532-FEE-07",
+          false
+        ],
+        [
+          "UIQA532-FEE-08",
+          false
+        ],
+        [
+          "UIQA532-FEE-09",
+          false
+        ],
+        [
+          "UIQA532-FEE-10",
+          false
+        ],
+        [
+          "UIQA532-FEE-11",
+          false
+        ],
+        [
+          "UIQA532-FEE-12",
+          false
+        ],
+        [
+          "UIQA532-FEE-13",
+          false
+        ],
+        [
+          "UIQA532-FEE-14",
+          false
+        ],
+        [
+          "UIQA532-FEE-15",
+          false
+        ],
+        [
+          "UIQA532-FEE-16",
+          false
+        ],
+        [
+          "UIQA532-FEE-17",
+          false
+        ],
+        [
+          "UIQA532-FEE-18",
+          false
+        ],
+        [
+          "UIQA532-FEE-19",
+          false
+        ],
+        [
+          "UIQA532-FEE-20",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "费用发票",
+            "状态",
+            "合作伙伴",
+            "出运单",
+            "费用类型",
+            "发票金额",
+            "未付"
+          ],
+          "rows": [
+            "UIQA532-FEE-01 未付款 UIQA530 测试货代 01 SP-E3S5WZ 货代费 CNY 4.50 CNY 4.50",
+            "UIQA532-FEE-02 未付款 UIQA530 测试货代 02 SP-57E9J4 货代费 CNY 5.50 CNY 5.50",
+            "UIQA532-FEE-03 未付款 UIQA530 测试货代 03 SP-2EFUKA 货代费 CNY 6.50 CNY 6.50",
+            "UIQA532-FEE-04 未付款 UIQA530 测试货代 04 SP-EC3HG7 货代费 CNY 7.50 CNY 7.50",
+            "UIQA532-FEE-05 未付款 UIQA530 测试货代 05 SP-MND8H3 货代费 CNY 8.50 CNY 8.50",
+            "UIQA532-FEE-06 未付款 UIQA530 测试货代 06 SP-ZHMZR9 货代费 CNY 9.50 CNY 9.50",
+            "UIQA532-FEE-07 未付款 UIQA530 测试货代 07 SP-DVAZ2K 货代费 CNY 10.50 CNY 10.50",
+            "UIQA532-FEE-08 未付款 UIQA530 测试货代 08 SP-4UMZYZ 货代费 CNY 11.50 CNY 11.50",
+            "UIQA532-FEE-09 未付款 UIQA530 测试货代 09 SP-HMZF9H 货代费 CNY 12.50 CNY 12.50",
+            "UIQA532-FEE-10 未付款 UIQA530 测试货代 10 SP-G8P827 货代费 CNY 13.50 CNY 13.50",
+            "UIQA532-FEE-11 未付款 UIQA530 测试货代 11 SP-R3NQK3 货代费 CNY 14.50 CNY 14.50",
+            "UIQA532-FEE-12 未付款 UIQA530 测试货代 12 SP-R7P752 货代费 CNY 15.50 CNY 15.50",
+            "UIQA532-FEE-13 未付款 UIQA530 测试货代 13 SP-X6TTHZ 货代费 CNY 16.50 CNY 16.50",
+            "UIQA532-FEE-14 未付款 UIQA530 测试货代 14 SP-R37WVJ 货代费 CNY 17.50 CNY 17.50",
+            "UIQA532-FEE-15 未付款 UIQA530 测试货代 15 SP-U4482H 货代费 CNY 18.50 CNY 18.50",
+            "UIQA532-FEE-16 未付款 UIQA530 测试货代 16 SP-A75N36 货代费 CNY 19.50 CNY 19.50",
+            "UIQA532-FEE-17 未付款 UIQA530 测试货代 17 SP-JA8WMC 货代费 CNY 20.50 CNY 20.50",
+            "UIQA532-FEE-18 未付款 UIQA530 测试货代 18 SP-YWMCP6 货代费 CNY 21.50 CNY 21.50",
+            "UIQA532-FEE-19 未付款 UIQA530 测试货代 19 SP-RWN87H 货代费 CNY 22.50 CNY 22.50",
+            "UIQA532-FEE-20 未付款 UIQA530 测试货代 20 SP-9HDSMZ 货代费 CNY 23.50 CNY 23.50"
+          ],
+          "pager": "共 20 条\n1\n50 条/页",
+          "sorting": 0
+        },
+        {
+          "heads": [
+            "费用发票",
+            "合作伙伴",
+            "出运单",
+            "费用类型",
+            "发票金额",
+            "已付费",
+            "应付余额",
+            "状态"
+          ],
+          "rows": [
+            "UIQA532-FEE-01 UIQA530 测试货代 01 SP-E3S5WZ 货代费 CNY 4.50 CNY 0.00 CNY 4.50 未付款",
+            "UIQA532-FEE-02 UIQA530 测试货代 02 SP-57E9J4 货代费 CNY 5.50 CNY 0.00 CNY 5.50 未付款",
+            "UIQA532-FEE-03 UIQA530 测试货代 03 SP-2EFUKA 货代费 CNY 6.50 CNY 0.00 CNY 6.50 未付款",
+            "UIQA532-FEE-04 UIQA530 测试货代 04 SP-EC3HG7 货代费 CNY 7.50 CNY 0.00 CNY 7.50 未付款",
+            "UIQA532-FEE-05 UIQA530 测试货代 05 SP-MND8H3 货代费 CNY 8.50 CNY 0.00 CNY 8.50 未付款",
+            "UIQA532-FEE-06 UIQA530 测试货代 06 SP-ZHMZR9 货代费 CNY 9.50 CNY 0.00 CNY 9.50 未付款",
+            "UIQA532-FEE-07 UIQA530 测试货代 07 SP-DVAZ2K 货代费 CNY 10.50 CNY 0.00 CNY 10.50 未付款",
+            "UIQA532-FEE-08 UIQA530 测试货代 08 SP-4UMZYZ 货代费 CNY 11.50 CNY 0.00 CNY 11.50 未付款",
+            "UIQA532-FEE-09 UIQA530 测试货代 09 SP-HMZF9H 货代费 CNY 12.50 CNY 0.00 CNY 12.50 未付款",
+            "UIQA532-FEE-10 UIQA530 测试货代 10 SP-G8P827 货代费 CNY 13.50 CNY 0.00 CNY 13.50 未付款",
+            "UIQA532-FEE-11 UIQA530 测试货代 11 SP-R3NQK3 货代费 CNY 14.50 CNY 0.00 CNY 14.50 未付款",
+            "UIQA532-FEE-12 UIQA530 测试货代 12 SP-R7P752 货代费 CNY 15.50 CNY 0.00 CNY 15.50 未付款",
+            "UIQA532-FEE-13 UIQA530 测试货代 13 SP-X6TTHZ 货代费 CNY 16.50 CNY 0.00 CNY 16.50 未付款",
+            "UIQA532-FEE-14 UIQA530 测试货代 14 SP-R37WVJ 货代费 CNY 17.50 CNY 0.00 CNY 17.50 未付款",
+            "UIQA532-FEE-15 UIQA530 测试货代 15 SP-U4482H 货代费 CNY 18.50 CNY 0.00 CNY 18.50 未付款",
+            "UIQA532-FEE-16 UIQA530 测试货代 16 SP-A75N36 货代费 CNY 19.50 CNY 0.00 CNY 19.50 未付款",
+            "UIQA532-FEE-17 UIQA530 测试货代 17 SP-JA8WMC 货代费 CNY 20.50 CNY 0.00 CNY 20.50 未付款",
+            "UIQA532-FEE-18 UIQA530 测试货代 18 SP-YWMCP6 货代费 CNY 21.50 CNY 0.00 CNY 21.50 未付款",
+            "UIQA532-FEE-19 UIQA530 测试货代 19 SP-RWN87H 货代费 CNY 22.50 CNY 0.00 CNY 22.50 未付款",
+            "UIQA532-FEE-20 UIQA530 测试货代 20 SP-9HDSMZ 货代费 CNY 23.50 CNY 0.00 CNY 23.50 未付款"
+          ],
+          "pager": "共 20 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ],
+      "dialog": "费用发票登记费用发票号发票日期合作伙伴名称UIQA530 测试货代 20合作伙伴类型货代公司费用类型货代费出运单号SP-9HDSMZ业务员姓名系统管理员发票金额币种到期日备注取消登记费用发票"
+    },
+    "shot": "screenshots/UIQA532-FEE-20-1440.png",
+    "line": "UIQA532-FEE-20 未付款 UIQA530 测试货代 20 SP-9HDSMZ 货代费 CNY 23.50 CNY 23.50",
+    "done": true
+  },
+  {
+    "i": 20,
+    "code": "EC-CVEUJZ",
+    "token": "UIQA530-EC-21",
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:18:06.190Z",
+    "view": [
+      1440,
+      900
+    ],
+    "route": "/finance/fees",
+    "form": {
+      "text": "费用发票登记\n费用发票号\n发票日期\n合作伙伴名称\nUIQA530 测试货代 21\n合作伙伴类型\n货代公司\n费用类型\n货代费\n出运单号\nSP-JG7DDW\n业务员姓名\n系统管理员\n发票金额\n币种\n到期日\n备注\n取消\n登记费用发票",
+      "fields": [
+        [
+          "费用发票号",
+          null,
+          "partner-fee-invoice-no",
+          "text",
+          false,
+          "UIQA532-FEE-21"
+        ],
+        [
+          "发票日期",
+          null,
+          "",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "合作伙伴名称",
+          "合作伙伴名称",
+          "_r_s_",
+          "search",
+          false,
+          "UIQA530 测试货代 21"
+        ],
+        [
+          "合作伙伴类型",
+          null,
+          "_r_u_",
+          "search",
+          false,
+          "货代公司"
+        ],
+        [
+          "费用类型",
+          null,
+          "_r_10_",
+          "search",
+          false,
+          "货代费"
+        ],
+        [
+          "出运单号",
+          "出运单号",
+          "_r_12_",
+          "search",
+          false,
+          "SP-JG7DDW"
+        ],
+        [
+          "业务员姓名",
+          "业务员姓名",
+          "_r_14_",
+          "search",
+          false,
+          "系统管理员"
+        ],
+        [
+          "发票金额",
+          null,
+          "",
+          "text",
+          false,
+          "24.50"
+        ],
+        [
+          "币种",
+          null,
+          "",
+          "text",
+          false,
+          "CNY"
+        ],
+        [
+          "到期日",
+          null,
+          "",
+          "date",
+          false,
+          "2027-01-17"
+        ],
+        [
+          "备注",
+          null,
+          "",
+          "text",
+          false,
+          "UIQA532-FEE-21 仅模拟，无实际资金流转"
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "取消",
+          false,
+          "button"
+        ],
+        [
+          "登记费用发票",
+          false,
+          "submit"
+        ]
+      ]
+    },
+    "id": "UIQA532-FEE-21",
+    "note": [
+      "已登记合作伙伴费用发票 UIQA532-FEE-21"
+    ],
+    "after": {
+      "route": "/finance/fees",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n付费管理\n65\n已登记合作伙伴费用发票 UIQA532-FEE-21\n合作伙伴费用发票\n费用发票搜索\n发票状态\n全部状态\n费用类型\n全部类型\n合作伙伴标识\n出运单号\n查询\n发票登记\n费用发票\t状态\t合作伙伴\t出运单\t费用类型\t发票金额\t未付\n\n费用发票\n\t\n状态\n\t\n合作伙伴\n\t\n出运单\n\t\n费用类型\n\t\n发票金额\n\t\n未付\n\nUIQA532-FEE-01\t未付款\tUIQA530 测试货代 01\tSP-E3S5WZ\t货代费\tCNY 4.50\tCNY 4.50\nUIQA532-FEE-02\t未付款\tUIQA530 测试货代 02\tSP-57E9J4\t货代费\tCNY 5.50\tCNY 5.50\nUIQA532-FEE-03\t未付款\tUIQA530 测试货代 03\tSP-2EFUKA\t货代费\tCNY 6.50\tCNY 6.50\nUIQA532-FEE-04\t未付款\tUIQA530 测试货代 04\tSP-EC3HG7\t货代费\tCNY 7.50\tCNY 7.50\nUIQA532-FEE-05\t未付款\tUIQA530 测试货代 05\tSP-MND8H3\t货代费\tCNY 8.50\tCNY 8.50\nUIQA532-FEE-06\t未付款\tUIQA530 测试货代 06\tSP-ZHMZR9\t货代费\tCNY 9.50\tCNY 9.50\nUIQA532-FEE-07\t未付款\tUIQA530 测试货代 07\tSP-DVAZ2K\t货代费\tCNY 10.50\tCNY 10.50\nUIQA532-FEE-08\t未付款\tUIQA530 测试货代 08\tSP-4UMZYZ\t货代费\tCNY 11.50\tCNY 11.50\nUIQA532-FEE-09\t未付款\tUIQA530 测试货代 09\tSP-HMZF9H\t货代费\tCNY 12.50\tCNY 12.50\nUIQA532-FEE-10\t未付款\tUIQA530 测试货代 10\tSP-G8P827\t货代费\tCNY 13.50\tCNY 13.50\nUIQA532-FEE-11\t未付款\tUIQA530 测试货代 11\tSP-R3NQK3\t货代费\tCNY 14.50\tCNY 14.50\nUIQA532-FEE-12\t未付款\tUIQA530 测试货代 12\tSP-R7P752\t货代费\tCNY 15.50\tCNY 15.50\nUIQA532-FEE-13\t未付款\tUIQA530 测试货代 13\tSP-X6TTHZ\t货代费\tCNY 16.50\tCNY 16.50\nUIQA532-FEE-14\t未付款\tUIQA530 测试货代 14\tSP-R37WVJ\t货代费\tCNY 17.50\tCNY 17.50\nUIQA532-FEE-15\t未付款\tUIQA530 测试货代 15\tSP-U4482H\t货代费\tCNY 18.50\tCNY 18.50\nUIQA532-FEE-16\t未付款\tUIQA530 测试货代 16\tSP-A75N36\t货代费\tCNY 19.50\tCNY 19.50\nUIQA532-FEE-17\t未付款\tUIQA530 测试货代 17\tSP-JA8WMC\t货代费\tCNY 20.50\tCNY 20.50\nUIQA532-FEE-18\t未付款\tUIQA530 测试货代 18\tSP-YWMCP6\t货代费\tCNY 21.50\tCNY 21.50\nUIQA532-FEE-19\t未付款\tUIQA530 测试货代 19\tSP-RWN87H\t货代费\tCNY 22.50\tCNY 22.50\nUIQA532-FEE-20\t未付款\tUIQA530 测试货代 20\tSP-9HDSMZ\t货代费\tCNY 23.50\tCNY 23.50\nUIQA532-FEE-21\t未付款\tUIQA530 测试货代 21\tSP-JG7DDW\t货代费\tCNY 24.50\tCNY 24.50\n共 21 条\n1\n50 条/页\n应付费用查询\n应付费用搜索\n应付状态\n全部状态\n费用类型\n全部类型\n合作伙伴标识\n出运单号\n查询\n费用发票\t合作伙伴\t出运单\t费用类型\t发票金额\t已付费\t应付余额\t状态\n\n费用发票\n\t\n合作伙伴\n\t\n出运单\n\t\n费用类型\n\t\n发票金额\n\t\n已付费\n\t\n应付余额\n\t\n状态\n\nUIQA532-FEE-01\tUIQA530 测试货代 01\tSP-E3S5WZ\t货代费\tCNY 4.50\tCNY 0.00\tCNY 4.50\t未付款\nUIQA532-FEE-02\tUIQA530 测试货代 02\tSP-57E9J4\t货代费\tCNY 5.50\tCNY 0.00\tCNY 5.50\t未付款\nUIQA532-FEE-03\tUIQA530 测试货代 03\tSP-2EFUKA\t货代费\tCNY 6.50\tCNY 0.00\tCNY 6.50\t未付款\nUIQA532-FEE-04\tUIQA530 测试货代 04\tSP-EC3HG7\t货代费\tCNY 7.50\tCNY 0.00\tCNY 7.50\t未付款\nUIQA532-FEE-05\tUIQA530 测试货代 05\tSP-MND8H3\t货代费\tCNY 8.50\tCNY 0.00\tCNY 8.50\t未付款\nUIQA532-FEE-06\tUIQA530 测试货代 06\tSP-ZHMZR9\t货代费\tCNY 9.50\tCNY 0.00\tCNY 9.50\t未付款\nUIQA532-FEE-07\tUIQA530 测试货代 07\tSP-DVAZ2K\t货代费\tCNY 10.50\tCNY 0.00\tCNY 10.50\t未付款\nUIQA532-FEE-08\tUIQA530 测试货代 08\tSP-4UMZYZ\t货代费\tCNY 11.50\tCNY 0.00\tCNY 11.50\t未付款\nUIQA532-FEE-09\tUIQA530 测试货代 09\tSP-HMZF9H\t货代费\tCNY 12.50\tCNY 0.00\tCNY 12.50\t未付款\nUIQA532-FEE-10\tUIQA530 测试货代 10\tSP-G8P827\t货代费\tCNY 13.50\tCNY 0.00\tCNY 13.50\t未付款\nUIQA532-FEE-11\tUIQA530 测试货代 11\tSP-R3NQK3\t货代费\tCNY 14.50\tCNY 0.00\tCNY 14.50\t未付款\nUIQA532-FEE-12\tUIQA530 测试货代 12\tSP-R7P752\t货代费\tCNY 15.50\tCNY 0.00\tCNY 15.50\t未付款\nUIQA532-FEE-13\tUIQA530 测试货代 13\tSP-X6TTHZ\t货代费\tCNY 16.50\tCNY 0.00\tCNY 16.50\t未付款\nUIQA532-FEE-14\tUIQA530 测试货代 14\tSP-R37WVJ\t货代费\tCNY 17.50\tCNY 0.00\tCNY 17.50\t未付款\nUIQA532-FEE-15\tUIQA530 测试货代 15\tSP-U4482H\t货代费\tCNY 18.50\tCNY 0.00\tCNY 18.50\t未付款\nUIQA532-FEE-16\tUIQA530 测试货代 16\tSP-A75N36\t货代费\tCNY 19.50\tCNY 0.00\tCNY 19.50\t未付款\nUIQA532-FEE-17\tUIQA530 测试货代 17\tSP-JA8WMC\t货代费\tCNY 20.50\tCNY 0.00\tCNY 20.50\t未付款\nUIQA532-FEE-18\tUIQA530 测试货代 18\tSP-YWMCP6\t货代费\tCNY 21.50\tCNY 0.00\tCNY 21.50\t未付款\nUIQA532-FEE-19\tUIQA530 测试货代 19\tSP-RWN87H\t货代费\tCNY 22.50\tCNY 0.00\tCNY 22.50\t未付款\nUIQA532-FEE-20\tUIQA530 测试货代 20\tSP-9HDSMZ\t货代费\tCNY 23.50\tCNY 0.00\tCNY 23.50\t未付款\nUIQA532-FEE-21\tUIQA530 测试货代 21\tSP-JG7DDW\t货代费\tCNY 24.50\tCNY 0.00\tCNY 24.50\t未付款\n共 21 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "65",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "发票登记",
+          false
+        ],
+        [
+          "UIQA532-FEE-01",
+          false
+        ],
+        [
+          "UIQA532-FEE-02",
+          false
+        ],
+        [
+          "UIQA532-FEE-03",
+          false
+        ],
+        [
+          "UIQA532-FEE-04",
+          false
+        ],
+        [
+          "UIQA532-FEE-05",
+          false
+        ],
+        [
+          "UIQA532-FEE-06",
+          false
+        ],
+        [
+          "UIQA532-FEE-07",
+          false
+        ],
+        [
+          "UIQA532-FEE-08",
+          false
+        ],
+        [
+          "UIQA532-FEE-09",
+          false
+        ],
+        [
+          "UIQA532-FEE-10",
+          false
+        ],
+        [
+          "UIQA532-FEE-11",
+          false
+        ],
+        [
+          "UIQA532-FEE-12",
+          false
+        ],
+        [
+          "UIQA532-FEE-13",
+          false
+        ],
+        [
+          "UIQA532-FEE-14",
+          false
+        ],
+        [
+          "UIQA532-FEE-15",
+          false
+        ],
+        [
+          "UIQA532-FEE-16",
+          false
+        ],
+        [
+          "UIQA532-FEE-17",
+          false
+        ],
+        [
+          "UIQA532-FEE-18",
+          false
+        ],
+        [
+          "UIQA532-FEE-19",
+          false
+        ],
+        [
+          "UIQA532-FEE-20",
+          false
+        ],
+        [
+          "UIQA532-FEE-21",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "费用发票",
+            "状态",
+            "合作伙伴",
+            "出运单",
+            "费用类型",
+            "发票金额",
+            "未付"
+          ],
+          "rows": [
+            "UIQA532-FEE-01 未付款 UIQA530 测试货代 01 SP-E3S5WZ 货代费 CNY 4.50 CNY 4.50",
+            "UIQA532-FEE-02 未付款 UIQA530 测试货代 02 SP-57E9J4 货代费 CNY 5.50 CNY 5.50",
+            "UIQA532-FEE-03 未付款 UIQA530 测试货代 03 SP-2EFUKA 货代费 CNY 6.50 CNY 6.50",
+            "UIQA532-FEE-04 未付款 UIQA530 测试货代 04 SP-EC3HG7 货代费 CNY 7.50 CNY 7.50",
+            "UIQA532-FEE-05 未付款 UIQA530 测试货代 05 SP-MND8H3 货代费 CNY 8.50 CNY 8.50",
+            "UIQA532-FEE-06 未付款 UIQA530 测试货代 06 SP-ZHMZR9 货代费 CNY 9.50 CNY 9.50",
+            "UIQA532-FEE-07 未付款 UIQA530 测试货代 07 SP-DVAZ2K 货代费 CNY 10.50 CNY 10.50",
+            "UIQA532-FEE-08 未付款 UIQA530 测试货代 08 SP-4UMZYZ 货代费 CNY 11.50 CNY 11.50",
+            "UIQA532-FEE-09 未付款 UIQA530 测试货代 09 SP-HMZF9H 货代费 CNY 12.50 CNY 12.50",
+            "UIQA532-FEE-10 未付款 UIQA530 测试货代 10 SP-G8P827 货代费 CNY 13.50 CNY 13.50",
+            "UIQA532-FEE-11 未付款 UIQA530 测试货代 11 SP-R3NQK3 货代费 CNY 14.50 CNY 14.50",
+            "UIQA532-FEE-12 未付款 UIQA530 测试货代 12 SP-R7P752 货代费 CNY 15.50 CNY 15.50",
+            "UIQA532-FEE-13 未付款 UIQA530 测试货代 13 SP-X6TTHZ 货代费 CNY 16.50 CNY 16.50",
+            "UIQA532-FEE-14 未付款 UIQA530 测试货代 14 SP-R37WVJ 货代费 CNY 17.50 CNY 17.50",
+            "UIQA532-FEE-15 未付款 UIQA530 测试货代 15 SP-U4482H 货代费 CNY 18.50 CNY 18.50",
+            "UIQA532-FEE-16 未付款 UIQA530 测试货代 16 SP-A75N36 货代费 CNY 19.50 CNY 19.50",
+            "UIQA532-FEE-17 未付款 UIQA530 测试货代 17 SP-JA8WMC 货代费 CNY 20.50 CNY 20.50",
+            "UIQA532-FEE-18 未付款 UIQA530 测试货代 18 SP-YWMCP6 货代费 CNY 21.50 CNY 21.50",
+            "UIQA532-FEE-19 未付款 UIQA530 测试货代 19 SP-RWN87H 货代费 CNY 22.50 CNY 22.50",
+            "UIQA532-FEE-20 未付款 UIQA530 测试货代 20 SP-9HDSMZ 货代费 CNY 23.50 CNY 23.50",
+            "UIQA532-FEE-21 未付款 UIQA530 测试货代 21 SP-JG7DDW 货代费 CNY 24.50 CNY 24.50"
+          ],
+          "pager": "共 21 条\n1\n50 条/页",
+          "sorting": 0
+        },
+        {
+          "heads": [
+            "费用发票",
+            "合作伙伴",
+            "出运单",
+            "费用类型",
+            "发票金额",
+            "已付费",
+            "应付余额",
+            "状态"
+          ],
+          "rows": [
+            "UIQA532-FEE-01 UIQA530 测试货代 01 SP-E3S5WZ 货代费 CNY 4.50 CNY 0.00 CNY 4.50 未付款",
+            "UIQA532-FEE-02 UIQA530 测试货代 02 SP-57E9J4 货代费 CNY 5.50 CNY 0.00 CNY 5.50 未付款",
+            "UIQA532-FEE-03 UIQA530 测试货代 03 SP-2EFUKA 货代费 CNY 6.50 CNY 0.00 CNY 6.50 未付款",
+            "UIQA532-FEE-04 UIQA530 测试货代 04 SP-EC3HG7 货代费 CNY 7.50 CNY 0.00 CNY 7.50 未付款",
+            "UIQA532-FEE-05 UIQA530 测试货代 05 SP-MND8H3 货代费 CNY 8.50 CNY 0.00 CNY 8.50 未付款",
+            "UIQA532-FEE-06 UIQA530 测试货代 06 SP-ZHMZR9 货代费 CNY 9.50 CNY 0.00 CNY 9.50 未付款",
+            "UIQA532-FEE-07 UIQA530 测试货代 07 SP-DVAZ2K 货代费 CNY 10.50 CNY 0.00 CNY 10.50 未付款",
+            "UIQA532-FEE-08 UIQA530 测试货代 08 SP-4UMZYZ 货代费 CNY 11.50 CNY 0.00 CNY 11.50 未付款",
+            "UIQA532-FEE-09 UIQA530 测试货代 09 SP-HMZF9H 货代费 CNY 12.50 CNY 0.00 CNY 12.50 未付款",
+            "UIQA532-FEE-10 UIQA530 测试货代 10 SP-G8P827 货代费 CNY 13.50 CNY 0.00 CNY 13.50 未付款",
+            "UIQA532-FEE-11 UIQA530 测试货代 11 SP-R3NQK3 货代费 CNY 14.50 CNY 0.00 CNY 14.50 未付款",
+            "UIQA532-FEE-12 UIQA530 测试货代 12 SP-R7P752 货代费 CNY 15.50 CNY 0.00 CNY 15.50 未付款",
+            "UIQA532-FEE-13 UIQA530 测试货代 13 SP-X6TTHZ 货代费 CNY 16.50 CNY 0.00 CNY 16.50 未付款",
+            "UIQA532-FEE-14 UIQA530 测试货代 14 SP-R37WVJ 货代费 CNY 17.50 CNY 0.00 CNY 17.50 未付款",
+            "UIQA532-FEE-15 UIQA530 测试货代 15 SP-U4482H 货代费 CNY 18.50 CNY 0.00 CNY 18.50 未付款",
+            "UIQA532-FEE-16 UIQA530 测试货代 16 SP-A75N36 货代费 CNY 19.50 CNY 0.00 CNY 19.50 未付款",
+            "UIQA532-FEE-17 UIQA530 测试货代 17 SP-JA8WMC 货代费 CNY 20.50 CNY 0.00 CNY 20.50 未付款",
+            "UIQA532-FEE-18 UIQA530 测试货代 18 SP-YWMCP6 货代费 CNY 21.50 CNY 0.00 CNY 21.50 未付款",
+            "UIQA532-FEE-19 UIQA530 测试货代 19 SP-RWN87H 货代费 CNY 22.50 CNY 0.00 CNY 22.50 未付款",
+            "UIQA532-FEE-20 UIQA530 测试货代 20 SP-9HDSMZ 货代费 CNY 23.50 CNY 0.00 CNY 23.50 未付款",
+            "UIQA532-FEE-21 UIQA530 测试货代 21 SP-JG7DDW 货代费 CNY 24.50 CNY 0.00 CNY 24.50 未付款"
+          ],
+          "pager": "共 21 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ],
+      "dialog": "费用发票登记费用发票号发票日期合作伙伴名称UIQA530 测试货代 21合作伙伴类型货代公司费用类型货代费出运单号SP-JG7DDW业务员姓名系统管理员发票金额币种到期日备注取消登记费用发票"
+    },
+    "shot": "screenshots/UIQA532-FEE-21-1440.png",
+    "line": "UIQA532-FEE-21 未付款 UIQA530 测试货代 21 SP-JG7DDW 货代费 CNY 24.50 CNY 24.50",
+    "done": true
+  }
+]

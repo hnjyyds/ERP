@@ -1,0 +1,331 @@
+{
+  "before": {
+    "route": "/organization/users",
+    "size": [
+      1440,
+      900
+    ],
+    "body": "业务模块\n\n组织管理\n67\n用户\n3\n启用\n2\n停用\n1\n部门\n7\n角色\n2\n新增用户\n公司信息\n\n公司抬头、银行信息用于单证和对外文件。\n\n编辑公司信息\n当前抬头\n未填写公司名称\n暂无英文名称或单证抬头\n电话\n-\n邮箱\n-\n开户行\n-\n银行账号\n-\n用户管理\n部门与角色\n验收审批员\nqa532review · 管理部\n启用\n系统管理员\nadmin · 管理部\n启用\n停用验收审批员\nqa532inactive · 管理部\n停用\n\nqa532review\n\n验收审批员\n启用中\n部门\n管理部\n角色\nUIQA532 测试审批\n密码\n******\n创建时间\n2026-12-18 18:37\n编辑资料\n编辑所属角色权限\n重置密码\n删除用户",
+    "buttons": [
+      [
+        "67",
+        false
+      ],
+      [
+        "系统设置",
+        false
+      ],
+      [
+        "新增用户",
+        false
+      ],
+      [
+        "编辑公司信息",
+        false
+      ],
+      [
+        "验收审批员 qa532review · 管理部 启用",
+        false
+      ],
+      [
+        "系统管理员 admin · 管理部 启用",
+        false
+      ],
+      [
+        "停用验收审批员 qa532inactive · 管理部 停用",
+        false
+      ],
+      [
+        "编辑资料",
+        false
+      ],
+      [
+        "编辑所属角色权限",
+        false
+      ],
+      [
+        "重置密码",
+        false
+      ],
+      [
+        "删除用户",
+        false
+      ]
+    ],
+    "tables": []
+  },
+  "time": "2026-12-18T12:39:44.480Z",
+  "checks": [
+    {
+      "d": [
+        1440,
+        900
+      ],
+      "record": {
+        "route": "/organization/users?user=u-ebb9653df9e8e9e6",
+        "size": [
+          1440,
+          900
+        ],
+        "body": "业务模块\n\n组织管理\n67\n用户\n4\n启用\n2\n停用\n2\n部门\n7\n角色\n2\n新增用户\n公司信息\n\n公司抬头、银行信息用于单证和对外文件。\n\n编辑公司信息\n当前抬头\n未填写公司名称\n暂无英文名称或单证抬头\n电话\n-\n邮箱\n-\n开户行\n-\n银行账号\n-\n用户管理\n部门与角色\n验收审批员\nqa532review · 管理部\n启用\n系统管理员\nadmin · 管理部\n启用\n预设头像测试员\nqa532preset · 管理部\n停用\n停用验收审批员\nqa532inactive · 管理部\n停用\n\nqa532preset\n\n预设头像测试员\n已停用\n部门\n管理部\n角色\nUIQA532 测试审批\n密码\n******\n创建时间\n2026-12-18 20:39\n编辑资料\n编辑所属角色权限\n重置密码\n删除用户",
+        "buttons": [
+          [
+            "67",
+            false
+          ],
+          [
+            "系统设置",
+            false
+          ],
+          [
+            "新增用户",
+            false
+          ],
+          [
+            "编辑公司信息",
+            false
+          ],
+          [
+            "验收审批员 qa532review · 管理部 启用",
+            false
+          ],
+          [
+            "系统管理员 admin · 管理部 启用",
+            false
+          ],
+          [
+            "预设头像测试员 qa532preset · 管理部 停用",
+            false
+          ],
+          [
+            "停用验收审批员 qa532inactive · 管理部 停用",
+            false
+          ],
+          [
+            "编辑资料",
+            false
+          ],
+          [
+            "编辑所属角色权限",
+            false
+          ],
+          [
+            "重置密码",
+            false
+          ],
+          [
+            "删除用户",
+            false
+          ]
+        ],
+        "tables": []
+      },
+      "shot": "screenshots/preset-reload-1440.png",
+      "now": "2026-12-18T12:39:46.915Z"
+    },
+    {
+      "d": [
+        1280,
+        720
+      ],
+      "record": {
+        "route": "/organization/users?user=u-ebb9653df9e8e9e6",
+        "size": [
+          1280,
+          720
+        ],
+        "body": "业务模块\n\n组织管理\n67\n用户\n4\n启用\n2\n停用\n2\n部门\n7\n角色\n2\n新增用户\n公司信息\n\n公司抬头、银行信息用于单证和对外文件。\n\n编辑公司信息\n当前抬头\n未填写公司名称\n暂无英文名称或单证抬头\n电话\n-\n邮箱\n-\n开户行\n-\n银行账号\n-\n用户管理\n部门与角色\n验收审批员\nqa532review · 管理部\n启用\n系统管理员\nadmin · 管理部\n启用\n预设头像测试员\nqa532preset · 管理部\n停用\n停用验收审批员\nqa532inactive · 管理部\n停用\n\nqa532preset\n\n预设头像测试员\n已停用\n部门\n管理部\n角色\nUIQA532 测试审批\n密码\n******\n创建时间\n2026-12-18 20:39\n编辑资料\n编辑所属角色权限\n重置密码\n删除用户",
+        "buttons": [
+          [
+            "67",
+            false
+          ],
+          [
+            "系统设置",
+            false
+          ],
+          [
+            "新增用户",
+            false
+          ],
+          [
+            "编辑公司信息",
+            false
+          ],
+          [
+            "验收审批员 qa532review · 管理部 启用",
+            false
+          ],
+          [
+            "系统管理员 admin · 管理部 启用",
+            false
+          ],
+          [
+            "预设头像测试员 qa532preset · 管理部 停用",
+            false
+          ],
+          [
+            "停用验收审批员 qa532inactive · 管理部 停用",
+            false
+          ],
+          [
+            "编辑资料",
+            false
+          ],
+          [
+            "编辑所属角色权限",
+            false
+          ],
+          [
+            "重置密码",
+            false
+          ],
+          [
+            "删除用户",
+            false
+          ]
+        ],
+        "tables": []
+      },
+      "shot": "screenshots/preset-reload-1280.png",
+      "now": "2026-12-18T12:39:48.161Z"
+    },
+    {
+      "d": [
+        390,
+        844
+      ],
+      "record": {
+        "route": "/organization/users?user=u-ebb9653df9e8e9e6",
+        "size": [
+          390,
+          844
+        ],
+        "body": "业务模块\n\n组织管理\n67\n用户\n4\n启用\n2\n停用\n2\n部门\n7\n角色\n2\n新增用户\n公司信息\n\n公司抬头、银行信息用于单证和对外文件。\n\n编辑公司信息\n当前抬头\n未填写公司名称\n暂无英文名称或单证抬头\n电话\n-\n邮箱\n-\n开户行\n-\n银行账号\n-\n用户管理\n部门与角色\n验收审批员\nqa532review · 管理部\n启用\n系统管理员\nadmin · 管理部\n启用\n预设头像测试员\nqa532preset · 管理部\n停用\n停用验收审批员\nqa532inactive · 管理部\n停用\n\nqa532preset\n\n预设头像测试员\n已停用\n部门\n管理部\n角色\nUIQA532 测试审批\n密码\n******\n创建时间\n2026-12-18 20:39\n编辑资料\n编辑所属角色权限\n重置密码\n删除用户",
+        "buttons": [
+          [
+            "67",
+            false
+          ],
+          [
+            "系统设置",
+            false
+          ],
+          [
+            "新增用户",
+            false
+          ],
+          [
+            "编辑公司信息",
+            false
+          ],
+          [
+            "验收审批员 qa532review · 管理部 启用",
+            false
+          ],
+          [
+            "系统管理员 admin · 管理部 启用",
+            false
+          ],
+          [
+            "预设头像测试员 qa532preset · 管理部 停用",
+            false
+          ],
+          [
+            "停用验收审批员 qa532inactive · 管理部 停用",
+            false
+          ],
+          [
+            "编辑资料",
+            false
+          ],
+          [
+            "编辑所属角色权限",
+            false
+          ],
+          [
+            "重置密码",
+            false
+          ],
+          [
+            "删除用户",
+            false
+          ]
+        ],
+        "tables": []
+      },
+      "shot": "screenshots/preset-reload-390.png",
+      "now": "2026-12-18T12:39:49.519Z"
+    }
+  ],
+  "form": {
+    "text": "新增用户\n头像\n短发眼镜\n用户名\n姓名\n部门\n管理部\n角色\nUIQA532 测试审批\n超级管理员\n账号启用\n系统会自动生成初始密码，创建成功后只展示一次。\n取消\n创建用户",
+    "fields": [
+      [
+        "用户名",
+        "用户名",
+        "organization-user-username",
+        "text",
+        false,
+        "qa532preset"
+      ],
+      [
+        "姓名",
+        "姓名",
+        "organization-user-display-name",
+        "text",
+        false,
+        "预设头像测试员"
+      ],
+      [
+        "部门",
+        null,
+        "organization-user-department",
+        "search",
+        false,
+        "管理部"
+      ],
+      [
+        "账号启用",
+        "账号启用",
+        "",
+        "checkbox",
+        false,
+        false
+      ]
+    ],
+    "buttons": [
+      [
+        "",
+        false,
+        "button"
+      ],
+      [
+        "头像\n短发眼镜",
+        false,
+        "button"
+      ],
+      [
+        "UIQA532 测试审批",
+        false,
+        "button"
+      ],
+      [
+        "超级管理员",
+        false,
+        "button"
+      ],
+      [
+        "取消",
+        false,
+        "button"
+      ],
+      [
+        "创建用户",
+        false,
+        "submit"
+      ]
+    ]
+  },
+  "ready": "screenshots/preset-1440.png"
+}

@@ -4998,9 +4998,27 @@
           "../../UIQA-20261214/interaction-500/逐项执行台账.md",
           "../../UIQA-20261214/interaction-500/screenshots/sales-contracts-list-1440.png",
           "../../UIQA-20261214/interaction-500/screenshots/sales-contracts-list-1280.png",
-          "../../UIQA-20261214/interaction-500/screenshots/sales-contracts-list-390.png"
+          "../../UIQA-20261214/interaction-500/screenshots/sales-contracts-list-390.png",
+          "../../UIQA-20261218/round-532/统一缺陷清单.md",
+          "../../UIQA-20261218/round-532/screenshots/ec-first-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/approved-UIQA530-EC-21-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/ec-approved-1440.png",
+          "../../UIQA-20261218/round-532/复验/复验报告.md",
+          "../../UIQA-20261218/round-532/复验/screenshots/ec-done-1280.png",
+          "../../UIQA-20261218/round-532/复验/screenshots/ec-done-1440.png",
+          "../../UIQA-20261218/round-532/复验/screenshots/ec-done-390.png",
+          "../../UIQA-20261218/round-532/复验/screenshots/ec-reload-1280.png",
+          "../../UIQA-20261218/round-532/复验/screenshots/ec-reload-1440.png",
+          "../../UIQA-20261218/round-532/复验/screenshots/ec-reload-390.png"
         ],
-        "reason": "2026-12-14 交互续验。三档实际核对当前模块的页头、业务状态、字段标签、操作文案及可见的详情或主表单。未发现原始状态码或内部标识取代可见业务名称。"
+        "reason": "2026-12-18 UIQA532 三档复验。受限审批人审批 EC-BGU6DN，只有已审批成功提示。刷新后仍为已审批。",
+        "defect_id": "Q1207-128",
+        "defect_retest": {
+          "date": "2026-12-18",
+          "bundle": "index-cY6eVB3v.js",
+          "result": "通过",
+          "evidence": "../../UIQA-20261218/round-532/复验/复验报告.md"
+        }
       },
       {
         "id": "A03",
@@ -9278,7 +9296,7 @@
         "id": "C06",
         "action": "操作分页、每页条数、排序（存在时）",
         "expected": "页码、总数、行顺序正确；变化后不会停在没有结果的失效页；无测试数据则记未测",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "../../UIQA-20261217/round-525/逐项执行台账.md",
           "../../UIQA-20261217/round-525/screenshots/sales-shipments-list-1440.png",
@@ -9328,9 +9346,23 @@
           "../../UIQA-20261218/round-531/screenshots/choices-sales-shipments-390.png",
           "../../UIQA-20261218/round-531/screenshots/sales-contracts-reviewer-1440.png",
           "../../UIQA-20261218/round-531/screenshots/sales-contracts-reviewer-1280.png",
-          "../../UIQA-20261218/round-531/screenshots/sales-contracts-reviewer-390.png"
+          "../../UIQA-20261218/round-531/screenshots/sales-contracts-reviewer-390.png",
+          "../../UIQA-20261218/round-532/逐项执行台账.md",
+          "../../UIQA-20261218/round-532/screenshots/sppg-sales-shipments0-before-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/sppg-sales-shipments0-first-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/sppg-sales-shipments0-last-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/sppg-sales-shipments0-reset-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/sppg-sales-shipments0-before-1280.png",
+          "../../UIQA-20261218/round-532/screenshots/sppg-sales-shipments0-first-1280.png",
+          "../../UIQA-20261218/round-532/screenshots/sppg-sales-shipments0-last-1280.png",
+          "../../UIQA-20261218/round-532/screenshots/sppg-sales-shipments0-reset-1280.png",
+          "../../UIQA-20261218/round-532/screenshots/sppg-sales-shipments0-before-390.png",
+          "../../UIQA-20261218/round-532/screenshots/sppg-sales-shipments0-first-390.png",
+          "../../UIQA-20261218/round-532/screenshots/sppg-sales-shipments0-last-390.png",
+          "../../UIQA-20261218/round-532/screenshots/sppg-sales-shipments0-back-390.png",
+          "../../UIQA-20261218/round-532/screenshots/sppg-sales-shipments0-reset-390.png"
         ],
-        "reason": "2026-12-18 UIQA531。当前首表未达到 21 条，缺跨第二页所需记录。需满足上游单据、审批或财务录入条件。"
+        "reason": "2026-12-18 UIQA532。21 行拆为 20＋1，顺序及还原一致。"
       },
       {
         "id": "C07",
@@ -9471,7 +9503,7 @@
         "id": "D03",
         "action": "切换关联对象、清空选择",
         "expected": "旧对象的派生字段随之更新或清空；不会留下上一客户/商品的资料",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "../../UIQA-20261217/round-525/逐项执行台账.md",
           "../../UIQA-20261217/round-525/screenshots/sales-shipments-list-1440.png",
@@ -9557,9 +9589,36 @@
           "../../UIQA-20261218/round-531/screenshots/choices-sales-shipments-390.png",
           "../../UIQA-20261218/round-531/screenshots/sales-contracts-reviewer-1440.png",
           "../../UIQA-20261218/round-531/screenshots/sales-contracts-reviewer-1280.png",
-          "../../UIQA-20261218/round-531/screenshots/sales-contracts-reviewer-390.png"
+          "../../UIQA-20261218/round-531/screenshots/sales-contracts-reviewer-390.png",
+          "../../UIQA-20261218/round-532/统一缺陷清单.md",
+          "../../UIQA-20261218/round-532/screenshots/switch-ec-0-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/switch-ec-1-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/switch-ec-clear-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/switch-ec-0-1280.png",
+          "../../UIQA-20261218/round-532/screenshots/switch-ec-1-1280.png",
+          "../../UIQA-20261218/round-532/screenshots/switch-ec-clear-1280.png",
+          "../../UIQA-20261218/round-532/screenshots/switch-ec-0-390.png",
+          "../../UIQA-20261218/round-532/screenshots/switch-ec-1-390.png",
+          "../../UIQA-20261218/round-532/screenshots/switch-ec-clear-390.png",
+          "../../UIQA-20261218/round-532/复验/复验报告.md",
+          "../../UIQA-20261218/round-532/复验/screenshots/switch-ec-0-1280.png",
+          "../../UIQA-20261218/round-532/复验/screenshots/switch-ec-0-1440.png",
+          "../../UIQA-20261218/round-532/复验/screenshots/switch-ec-0-390.png",
+          "../../UIQA-20261218/round-532/复验/screenshots/switch-ec-1-1280.png",
+          "../../UIQA-20261218/round-532/复验/screenshots/switch-ec-1-1440.png",
+          "../../UIQA-20261218/round-532/复验/screenshots/switch-ec-1-390.png",
+          "../../UIQA-20261218/round-532/复验/screenshots/switch-ec-clear-1280.png",
+          "../../UIQA-20261218/round-532/复验/screenshots/switch-ec-clear-1440.png",
+          "../../UIQA-20261218/round-532/复验/screenshots/switch-ec-clear-390.png"
         ],
-        "reason": "2026-12-18 UIQA531。21 份出口合同仍为草稿，出口合同 A 无匹配结果，没有两个可切换的来源。"
+        "reason": "2026-12-18 UIQA532 三档复验。选择客户 01 合同，填数量 1，改选客户 02 合同再清空，数量均清空。",
+        "defect_id": "Q1207-129",
+        "defect_retest": {
+          "date": "2026-12-18",
+          "bundle": "index-cY6eVB3v.js",
+          "result": "通过",
+          "evidence": "../../UIQA-20261218/round-532/复验/复验报告.md"
+        }
       },
       {
         "id": "D04",

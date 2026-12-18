@@ -3854,7 +3854,7 @@
         "id": "C06",
         "action": "操作分页、每页条数、排序（存在时）",
         "expected": "页码、总数、行顺序正确；变化后不会停在没有结果的失效页；无测试数据则记未测",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "../../UIQA-20261217/round-525/逐项执行台账.md",
           "../../UIQA-20261217/round-525/screenshots/finance-receipts-list-1440.png",
@@ -3910,9 +3910,62 @@
           "../../UIQA-20261218/round-531/screenshots/finance-receipts-delayed-before-390.png",
           "../../UIQA-20261218/round-531/screenshots/finance-receipts-waiting-390.png",
           "../../UIQA-20261218/round-531/screenshots/finance-receipts-delayed-after-390.png",
-          "../../UIQA-20261218/round-531/screenshots/finance-receipts-delayed-blur-390.png"
+          "../../UIQA-20261218/round-531/screenshots/finance-receipts-delayed-blur-390.png",
+          "../../UIQA-20261218/round-532/统一缺陷清单.md",
+          "../../UIQA-20261218/round-532/screenshots/pg-finance-receipts0-before-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/pg-finance-receipts0-first-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/pg-finance-receipts0-last-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/pg-finance-receipts0-reset-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/pg-finance-receipts0-before-1280.png",
+          "../../UIQA-20261218/round-532/screenshots/pg-finance-receipts0-first-1280.png",
+          "../../UIQA-20261218/round-532/screenshots/pg-finance-receipts0-last-1280.png",
+          "../../UIQA-20261218/round-532/screenshots/pg-finance-receipts0-located-1280.png",
+          "../../UIQA-20261218/round-532/screenshots/pg-finance-receipts0-reset-1280.png",
+          "../../UIQA-20261218/round-532/screenshots/pg-finance-receipts0-before-390.png",
+          "../../UIQA-20261218/round-532/screenshots/pg-finance-receipts0-first-390.png",
+          "../../UIQA-20261218/round-532/screenshots/pg-finance-receipts0-last-390.png",
+          "../../UIQA-20261218/round-532/screenshots/pg-finance-receipts0-located-390.png",
+          "../../UIQA-20261218/round-532/screenshots/pg-finance-receipts0-back-390.png",
+          "../../UIQA-20261218/round-532/screenshots/pg-finance-receipts0-reset-390.png",
+          "../../UIQA-20261218/round-532/screenshots/linkpg-finance-receipts0-before-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/linkpg-finance-receipts0-first-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/linkpg-finance-receipts0-last-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/linkpg-finance-receipts0-located-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/linkpg-finance-receipts0-reset-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/linkpg-finance-receipts0-before-1280.png",
+          "../../UIQA-20261218/round-532/screenshots/linkpg-finance-receipts0-first-1280.png",
+          "../../UIQA-20261218/round-532/screenshots/linkpg-finance-receipts0-last-1280.png",
+          "../../UIQA-20261218/round-532/screenshots/linkpg-finance-receipts0-located-1280.png",
+          "../../UIQA-20261218/round-532/screenshots/linkpg-finance-receipts0-reset-1280.png",
+          "../../UIQA-20261218/round-532/screenshots/linkpg-finance-receipts0-before-390.png",
+          "../../UIQA-20261218/round-532/screenshots/linkpg-finance-receipts0-first-390.png",
+          "../../UIQA-20261218/round-532/screenshots/linkpg-finance-receipts0-last-390.png",
+          "../../UIQA-20261218/round-532/screenshots/linkpg-finance-receipts0-located-390.png",
+          "../../UIQA-20261218/round-532/screenshots/linkpg-finance-receipts0-back-390.png",
+          "../../UIQA-20261218/round-532/screenshots/linkpg-finance-receipts0-reset-390.png",
+          "../../UIQA-20261218/round-532/复验/复验报告.md",
+          "../../UIQA-20261218/round-532/复验/screenshots/pg-finance-receipts0-back-390.png",
+          "../../UIQA-20261218/round-532/复验/screenshots/pg-finance-receipts0-before-1280.png",
+          "../../UIQA-20261218/round-532/复验/screenshots/pg-finance-receipts0-before-1440.png",
+          "../../UIQA-20261218/round-532/复验/screenshots/pg-finance-receipts0-before-390.png",
+          "../../UIQA-20261218/round-532/复验/screenshots/pg-finance-receipts0-first-1280.png",
+          "../../UIQA-20261218/round-532/复验/screenshots/pg-finance-receipts0-first-1440.png",
+          "../../UIQA-20261218/round-532/复验/screenshots/pg-finance-receipts0-first-390.png",
+          "../../UIQA-20261218/round-532/复验/screenshots/pg-finance-receipts0-last-1280.png",
+          "../../UIQA-20261218/round-532/复验/screenshots/pg-finance-receipts0-last-1440.png",
+          "../../UIQA-20261218/round-532/复验/screenshots/pg-finance-receipts0-last-390.png",
+          "../../UIQA-20261218/round-532/复验/screenshots/pg-finance-receipts0-reset-1280.png",
+          "../../UIQA-20261218/round-532/复验/screenshots/pg-finance-receipts0-reset-1440.png",
+          "../../UIQA-20261218/round-532/复验/screenshots/pg-finance-receipts0-reset-390.png"
         ],
-        "reason": "2026-12-18 UIQA531。当前首表未达到 21 条，缺跨第二页所需记录。需满足上游单据、审批或财务录入条件。"
+        "reason": "2026-12-18 UIQA532 三档复验。从 50 条切换到 20 条再翻到第 2 页，末行上缘在 128 至 143 像素之间。还原后 21 行顺序一致。",
+        "defect_id": "Q1207-126",
+        "defect_retest": {
+          "date": "2026-12-18",
+          "bundle": "index-cY6eVB3v.js",
+          "result": "通过",
+          "evidence": "../../UIQA-20261218/round-532/复验/复验报告.md"
+        }
       },
       {
         "id": "C07",
@@ -3932,7 +3985,7 @@
         "id": "C08",
         "action": "点击不同状态记录的编号/查看入口",
         "expected": "进入正确对象；已完成状态也保留允许的查看入口，不只有空操作列",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "../../UIQA-20261217/round-525/逐项执行台账.md",
           "../../UIQA-20261217/round-525/screenshots/finance-receipts-list-1440.png",
@@ -3982,9 +4035,19 @@
           "../../UIQA-20261218/round-531/screenshots/finance-receipts-delayed-before-390.png",
           "../../UIQA-20261218/round-531/screenshots/finance-receipts-waiting-390.png",
           "../../UIQA-20261218/round-531/screenshots/finance-receipts-delayed-after-390.png",
-          "../../UIQA-20261218/round-531/screenshots/finance-receipts-delayed-blur-390.png"
+          "../../UIQA-20261218/round-531/screenshots/finance-receipts-delayed-blur-390.png",
+          "../../UIQA-20261218/round-532/逐项执行台账.md",
+          "../../UIQA-20261218/round-532/screenshots/br-before-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/br-actor-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/br-claimed-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/finance-receipts-BR-393TBE-result-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/finance-receipts-BR-3P2ZC4-result-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/finance-receipts-BR-393TBE-result-1280.png",
+          "../../UIQA-20261218/round-532/screenshots/finance-receipts-BR-3P2ZC4-result-1280.png",
+          "../../UIQA-20261218/round-532/screenshots/finance-receipts-BR-393TBE-result-390.png",
+          "../../UIQA-20261218/round-532/screenshots/finance-receipts-BR-3P2ZC4-result-390.png"
         ],
-        "reason": "2026-12-18 UIQA531。缺可从该列表打开的两种业务状态。当前可见资料和其他模块状态未作为替代。"
+        "reason": "2026-12-18 UIQA532。首笔已认领，第二笔待认领，金额分别为 102.50 和 112.86 元。未分摊。"
       },
       {
         "id": "D01",
@@ -4172,7 +4235,7 @@
         "id": "D08",
         "action": "已授权保存→成功反馈→返回列表→刷新→打开详情",
         "expected": "保存内容正确且持久；记录数变化合理；不能用关闭弹窗或瞬时成功提示单独证明保存成功",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "../../UIQA-20261217/round-525/逐项执行台账.md",
           "../../UIQA-20261217/round-525/screenshots/finance-receipts-list-1440.png",
@@ -4246,9 +4309,20 @@
           "../../UIQA-20261218/round-531/screenshots/finance-receipts-delayed-before-390.png",
           "../../UIQA-20261218/round-531/screenshots/finance-receipts-waiting-390.png",
           "../../UIQA-20261218/round-531/screenshots/finance-receipts-delayed-after-390.png",
-          "../../UIQA-20261218/round-531/screenshots/finance-receipts-delayed-blur-390.png"
+          "../../UIQA-20261218/round-531/screenshots/finance-receipts-delayed-blur-390.png",
+          "../../UIQA-20261218/round-532/逐项执行台账.md",
+          "../../UIQA-20261218/round-532/screenshots/UIQA532-BR-01-filled-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/UIQA532-BR-01-saved-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/UIQA532-BR-21-filled-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/UIQA532-BR-21-saved-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/finance-receipts-check-line-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/finance-receipts-check-detail-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/finance-receipts-check-line-1280.png",
+          "../../UIQA-20261218/round-532/screenshots/finance-receipts-check-detail-1280.png",
+          "../../UIQA-20261218/round-532/screenshots/finance-receipts-check-line-390.png",
+          "../../UIQA-20261218/round-532/screenshots/finance-receipts-check-detail-390.png"
         ],
-        "reason": "2026-12-18 UIQA531。只测离线交互，缺获授权的正式业务提交与成功回执。"
+        "reason": "2026-12-18 UIQA532。21 个独立编号，按顺序增加，回读单号和金额一致。水单保持待认领。"
       },
       {
         "id": "D09",
@@ -5059,7 +5133,7 @@
         "id": "C06",
         "action": "操作分页、每页条数、排序（存在时）",
         "expected": "页码、总数、行顺序正确；变化后不会停在没有结果的失效页；无测试数据则记未测",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "../../UIQA-20261217/round-525/逐项执行台账.md",
           "../../UIQA-20261217/round-525/screenshots/finance-payments-list-1440.png",
@@ -5115,9 +5189,47 @@
           "../../UIQA-20261218/round-531/screenshots/finance-payments-delayed-before-390.png",
           "../../UIQA-20261218/round-531/screenshots/finance-payments-waiting-390.png",
           "../../UIQA-20261218/round-531/screenshots/finance-payments-delayed-after-390.png",
-          "../../UIQA-20261218/round-531/screenshots/finance-payments-delayed-blur-390.png"
+          "../../UIQA-20261218/round-531/screenshots/finance-payments-delayed-blur-390.png",
+          "../../UIQA-20261218/round-532/统一缺陷清单.md",
+          "../../UIQA-20261218/round-532/screenshots/otherpg-finance-payments0-before-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/otherpg-finance-payments0-first-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/otherpg-finance-payments0-last-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/otherpg-finance-payments0-located-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/otherpg-finance-payments0-reset-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/otherpg-finance-payments0-before-1280.png",
+          "../../UIQA-20261218/round-532/screenshots/otherpg-finance-payments0-first-1280.png",
+          "../../UIQA-20261218/round-532/screenshots/otherpg-finance-payments0-last-1280.png",
+          "../../UIQA-20261218/round-532/screenshots/otherpg-finance-payments0-located-1280.png",
+          "../../UIQA-20261218/round-532/screenshots/otherpg-finance-payments0-reset-1280.png",
+          "../../UIQA-20261218/round-532/screenshots/otherpg-finance-payments0-before-390.png",
+          "../../UIQA-20261218/round-532/screenshots/otherpg-finance-payments0-first-390.png",
+          "../../UIQA-20261218/round-532/screenshots/otherpg-finance-payments0-last-390.png",
+          "../../UIQA-20261218/round-532/screenshots/otherpg-finance-payments0-located-390.png",
+          "../../UIQA-20261218/round-532/screenshots/otherpg-finance-payments0-back-390.png",
+          "../../UIQA-20261218/round-532/screenshots/otherpg-finance-payments0-reset-390.png",
+          "../../UIQA-20261218/round-532/复验/复验报告.md",
+          "../../UIQA-20261218/round-532/复验/screenshots/pg-finance-payments0-back-390.png",
+          "../../UIQA-20261218/round-532/复验/screenshots/pg-finance-payments0-before-1280.png",
+          "../../UIQA-20261218/round-532/复验/screenshots/pg-finance-payments0-before-1440.png",
+          "../../UIQA-20261218/round-532/复验/screenshots/pg-finance-payments0-before-390.png",
+          "../../UIQA-20261218/round-532/复验/screenshots/pg-finance-payments0-first-1280.png",
+          "../../UIQA-20261218/round-532/复验/screenshots/pg-finance-payments0-first-1440.png",
+          "../../UIQA-20261218/round-532/复验/screenshots/pg-finance-payments0-first-390.png",
+          "../../UIQA-20261218/round-532/复验/screenshots/pg-finance-payments0-last-1280.png",
+          "../../UIQA-20261218/round-532/复验/screenshots/pg-finance-payments0-last-1440.png",
+          "../../UIQA-20261218/round-532/复验/screenshots/pg-finance-payments0-last-390.png",
+          "../../UIQA-20261218/round-532/复验/screenshots/pg-finance-payments0-reset-1280.png",
+          "../../UIQA-20261218/round-532/复验/screenshots/pg-finance-payments0-reset-1440.png",
+          "../../UIQA-20261218/round-532/复验/screenshots/pg-finance-payments0-reset-390.png"
         ],
-        "reason": "2026-12-18 UIQA531。当前首表未达到 21 条，缺跨第二页所需记录。需满足上游单据、审批或财务录入条件。"
+        "reason": "2026-12-18 UIQA532 三档复验。从 50 条切换到 20 条再翻到第 2 页，末行上缘在 128 至 143 像素之间。还原后 21 行顺序一致。",
+        "defect_id": "Q1207-126",
+        "defect_retest": {
+          "date": "2026-12-18",
+          "bundle": "index-cY6eVB3v.js",
+          "result": "通过",
+          "evidence": "../../UIQA-20261218/round-532/复验/复验报告.md"
+        }
       },
       {
         "id": "C07",
@@ -5137,7 +5249,7 @@
         "id": "C08",
         "action": "点击不同状态记录的编号/查看入口",
         "expected": "进入正确对象；已完成状态也保留允许的查看入口，不只有空操作列",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "../../UIQA-20261217/round-525/逐项执行台账.md",
           "../../UIQA-20261217/round-525/screenshots/finance-payments-list-1440.png",
@@ -5194,9 +5306,19 @@
           "../../UIQA-20261218/round-531/screenshots/finance-payments-delayed-before-390.png",
           "../../UIQA-20261218/round-531/screenshots/finance-payments-waiting-390.png",
           "../../UIQA-20261218/round-531/screenshots/finance-payments-delayed-after-390.png",
-          "../../UIQA-20261218/round-531/screenshots/finance-payments-delayed-blur-390.png"
+          "../../UIQA-20261218/round-531/screenshots/finance-payments-delayed-blur-390.png",
+          "../../UIQA-20261218/round-532/逐项执行台账.md",
+          "../../UIQA-20261218/round-532/screenshots/payments-approve-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/payments-confirm-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/payments-complete-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/finance-payments-UIQA532-INV-01-result-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/finance-payments-UIQA532-INV-02-result-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/finance-payments-UIQA532-INV-01-result-1280.png",
+          "../../UIQA-20261218/round-532/screenshots/finance-payments-UIQA532-INV-02-result-1280.png",
+          "../../UIQA-20261218/round-532/screenshots/finance-payments-UIQA532-INV-01-result-390.png",
+          "../../UIQA-20261218/round-532/screenshots/finance-payments-UIQA532-INV-02-result-390.png"
         ],
-        "reason": "2026-12-18 UIQA531。缺可从该列表打开的两种业务状态。当前可见资料和其他模块状态未作为替代。"
+        "reason": "2026-12-18 UIQA532。三档按编号进入正确对象，首笔已付清、第二笔未付款，未付字段与行一致。"
       },
       {
         "id": "D01",
@@ -5350,7 +5472,7 @@
         "id": "D08",
         "action": "已授权保存→成功反馈→返回列表→刷新→打开详情",
         "expected": "保存内容正确且持久；记录数变化合理；不能用关闭弹窗或瞬时成功提示单独证明保存成功",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "../../UIQA-20261217/round-525/逐项执行台账.md",
           "../../UIQA-20261217/round-525/screenshots/finance-payments-list-1440.png",
@@ -5431,9 +5553,20 @@
           "../../UIQA-20261218/round-531/screenshots/finance-payments-delayed-before-390.png",
           "../../UIQA-20261218/round-531/screenshots/finance-payments-waiting-390.png",
           "../../UIQA-20261218/round-531/screenshots/finance-payments-delayed-after-390.png",
-          "../../UIQA-20261218/round-531/screenshots/finance-payments-delayed-blur-390.png"
+          "../../UIQA-20261218/round-531/screenshots/finance-payments-delayed-blur-390.png",
+          "../../UIQA-20261218/round-532/逐项执行台账.md",
+          "../../UIQA-20261218/round-532/screenshots/UIQA532-INV-01-form-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/UIQA532-INV-01-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/UIQA532-INV-21-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/payments-reload-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/finance-payments-UIQA532-INV-01-result-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/finance-payments-UIQA532-INV-02-result-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/finance-payments-UIQA532-INV-01-result-1280.png",
+          "../../UIQA-20261218/round-532/screenshots/finance-payments-UIQA532-INV-02-result-1280.png",
+          "../../UIQA-20261218/round-532/screenshots/finance-payments-UIQA532-INV-01-result-390.png",
+          "../../UIQA-20261218/round-532/screenshots/finance-payments-UIQA532-INV-02-result-390.png"
         ],
-        "reason": "2026-12-18 UIQA531。只测离线交互，缺获授权的正式业务提交与成功回执。"
+        "reason": "2026-12-18 UIQA532。编号唯一，回执和刷新数量相符，首笔已审批，第二笔未付。"
       },
       {
         "id": "D09",
@@ -6199,7 +6332,7 @@
         "id": "C06",
         "action": "操作分页、每页条数、排序（存在时）",
         "expected": "页码、总数、行顺序正确；变化后不会停在没有结果的失效页；无测试数据则记未测",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "../../UIQA-20261217/round-525/逐项执行台账.md",
           "../../UIQA-20261217/round-525/screenshots/finance-fees-list-1440.png",
@@ -6255,9 +6388,47 @@
           "../../UIQA-20261218/round-531/screenshots/finance-fees-delayed-before-390.png",
           "../../UIQA-20261218/round-531/screenshots/finance-fees-waiting-390.png",
           "../../UIQA-20261218/round-531/screenshots/finance-fees-delayed-after-390.png",
-          "../../UIQA-20261218/round-531/screenshots/finance-fees-delayed-blur-390.png"
+          "../../UIQA-20261218/round-531/screenshots/finance-fees-delayed-blur-390.png",
+          "../../UIQA-20261218/round-532/统一缺陷清单.md",
+          "../../UIQA-20261218/round-532/screenshots/otherpg-finance-fees0-before-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/otherpg-finance-fees0-first-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/otherpg-finance-fees0-last-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/otherpg-finance-fees0-located-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/otherpg-finance-fees0-reset-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/otherpg-finance-fees0-before-1280.png",
+          "../../UIQA-20261218/round-532/screenshots/otherpg-finance-fees0-first-1280.png",
+          "../../UIQA-20261218/round-532/screenshots/otherpg-finance-fees0-last-1280.png",
+          "../../UIQA-20261218/round-532/screenshots/otherpg-finance-fees0-located-1280.png",
+          "../../UIQA-20261218/round-532/screenshots/otherpg-finance-fees0-reset-1280.png",
+          "../../UIQA-20261218/round-532/screenshots/otherpg-finance-fees0-before-390.png",
+          "../../UIQA-20261218/round-532/screenshots/otherpg-finance-fees0-first-390.png",
+          "../../UIQA-20261218/round-532/screenshots/otherpg-finance-fees0-last-390.png",
+          "../../UIQA-20261218/round-532/screenshots/otherpg-finance-fees0-located-390.png",
+          "../../UIQA-20261218/round-532/screenshots/otherpg-finance-fees0-back-390.png",
+          "../../UIQA-20261218/round-532/screenshots/otherpg-finance-fees0-reset-390.png",
+          "../../UIQA-20261218/round-532/复验/复验报告.md",
+          "../../UIQA-20261218/round-532/复验/screenshots/pg-finance-fees0-back-390.png",
+          "../../UIQA-20261218/round-532/复验/screenshots/pg-finance-fees0-before-1280.png",
+          "../../UIQA-20261218/round-532/复验/screenshots/pg-finance-fees0-before-1440.png",
+          "../../UIQA-20261218/round-532/复验/screenshots/pg-finance-fees0-before-390.png",
+          "../../UIQA-20261218/round-532/复验/screenshots/pg-finance-fees0-first-1280.png",
+          "../../UIQA-20261218/round-532/复验/screenshots/pg-finance-fees0-first-1440.png",
+          "../../UIQA-20261218/round-532/复验/screenshots/pg-finance-fees0-first-390.png",
+          "../../UIQA-20261218/round-532/复验/screenshots/pg-finance-fees0-last-1280.png",
+          "../../UIQA-20261218/round-532/复验/screenshots/pg-finance-fees0-last-1440.png",
+          "../../UIQA-20261218/round-532/复验/screenshots/pg-finance-fees0-last-390.png",
+          "../../UIQA-20261218/round-532/复验/screenshots/pg-finance-fees0-reset-1280.png",
+          "../../UIQA-20261218/round-532/复验/screenshots/pg-finance-fees0-reset-1440.png",
+          "../../UIQA-20261218/round-532/复验/screenshots/pg-finance-fees0-reset-390.png"
         ],
-        "reason": "2026-12-18 UIQA531。当前首表未达到 21 条，缺跨第二页所需记录。需满足上游单据、审批或财务录入条件。"
+        "reason": "2026-12-18 UIQA532 三档复验。从 50 条切换到 20 条再翻到第 2 页，末行上缘在 128 至 143 像素之间。还原后 21 行顺序一致。",
+        "defect_id": "Q1207-126",
+        "defect_retest": {
+          "date": "2026-12-18",
+          "bundle": "index-cY6eVB3v.js",
+          "result": "通过",
+          "evidence": "../../UIQA-20261218/round-532/复验/复验报告.md"
+        }
       },
       {
         "id": "C07",
@@ -6277,7 +6448,7 @@
         "id": "C08",
         "action": "点击不同状态记录的编号/查看入口",
         "expected": "进入正确对象；已完成状态也保留允许的查看入口，不只有空操作列",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "../../UIQA-20261217/round-525/逐项执行台账.md",
           "../../UIQA-20261217/round-525/screenshots/finance-fees-list-1440.png",
@@ -6327,9 +6498,19 @@
           "../../UIQA-20261218/round-531/screenshots/finance-fees-delayed-before-390.png",
           "../../UIQA-20261218/round-531/screenshots/finance-fees-waiting-390.png",
           "../../UIQA-20261218/round-531/screenshots/finance-fees-delayed-after-390.png",
-          "../../UIQA-20261218/round-531/screenshots/finance-fees-delayed-blur-390.png"
+          "../../UIQA-20261218/round-531/screenshots/finance-fees-delayed-blur-390.png",
+          "../../UIQA-20261218/round-532/逐项执行台账.md",
+          "../../UIQA-20261218/round-532/screenshots/fees-approve-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/fees-confirm-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/fees-complete-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/finance-fees-UIQA532-FEE-01-result-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/finance-fees-UIQA532-FEE-02-result-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/finance-fees-UIQA532-FEE-01-result-1280.png",
+          "../../UIQA-20261218/round-532/screenshots/finance-fees-UIQA532-FEE-02-result-1280.png",
+          "../../UIQA-20261218/round-532/screenshots/finance-fees-UIQA532-FEE-01-result-390.png",
+          "../../UIQA-20261218/round-532/screenshots/finance-fees-UIQA532-FEE-02-result-390.png"
         ],
-        "reason": "2026-12-18 UIQA531。缺可从该列表打开的两种业务状态。当前可见资料和其他模块状态未作为替代。"
+        "reason": "2026-12-18 UIQA532。三档按编号进入正确对象，首笔已付清、第二笔未付款，未付字段与行一致。"
       },
       {
         "id": "D01",
@@ -6492,7 +6673,7 @@
         "id": "D08",
         "action": "已授权保存→成功反馈→返回列表→刷新→打开详情",
         "expected": "保存内容正确且持久；记录数变化合理；不能用关闭弹窗或瞬时成功提示单独证明保存成功",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "../../UIQA-20261217/round-525/逐项执行台账.md",
           "../../UIQA-20261217/round-525/screenshots/finance-fees-list-1440.png",
@@ -6566,9 +6747,20 @@
           "../../UIQA-20261218/round-531/screenshots/finance-fees-delayed-before-390.png",
           "../../UIQA-20261218/round-531/screenshots/finance-fees-waiting-390.png",
           "../../UIQA-20261218/round-531/screenshots/finance-fees-delayed-after-390.png",
-          "../../UIQA-20261218/round-531/screenshots/finance-fees-delayed-blur-390.png"
+          "../../UIQA-20261218/round-531/screenshots/finance-fees-delayed-blur-390.png",
+          "../../UIQA-20261218/round-532/逐项执行台账.md",
+          "../../UIQA-20261218/round-532/screenshots/UIQA532-FEE-01-form-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/UIQA532-FEE-01-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/UIQA532-FEE-21-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/fees-reload-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/finance-fees-UIQA532-FEE-01-result-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/finance-fees-UIQA532-FEE-02-result-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/finance-fees-UIQA532-FEE-01-result-1280.png",
+          "../../UIQA-20261218/round-532/screenshots/finance-fees-UIQA532-FEE-02-result-1280.png",
+          "../../UIQA-20261218/round-532/screenshots/finance-fees-UIQA532-FEE-01-result-390.png",
+          "../../UIQA-20261218/round-532/screenshots/finance-fees-UIQA532-FEE-02-result-390.png"
         ],
-        "reason": "2026-12-18 UIQA531。只测离线交互，缺获授权的正式业务提交与成功回执。"
+        "reason": "2026-12-18 UIQA532。编号唯一，回执和刷新数量相符，首笔已审批，第二笔未付。"
       },
       {
         "id": "D09",
@@ -7364,7 +7556,7 @@
         "id": "C06",
         "action": "操作分页、每页条数、排序（存在时）",
         "expected": "页码、总数、行顺序正确；变化后不会停在没有结果的失效页；无测试数据则记未测",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "../../UIQA-20261217/round-525/逐项执行台账.md",
           "../../UIQA-20261217/round-525/screenshots/finance-tax-list-1440.png",
@@ -7423,9 +7615,47 @@
           "../../UIQA-20261218/round-531/screenshots/finance-tax-delayed-before-390.png",
           "../../UIQA-20261218/round-531/screenshots/finance-tax-waiting-390.png",
           "../../UIQA-20261218/round-531/screenshots/finance-tax-delayed-after-390.png",
-          "../../UIQA-20261218/round-531/screenshots/finance-tax-delayed-blur-390.png"
+          "../../UIQA-20261218/round-531/screenshots/finance-tax-delayed-blur-390.png",
+          "../../UIQA-20261218/round-532/统一缺陷清单.md",
+          "../../UIQA-20261218/round-532/screenshots/otherpg-finance-tax0-before-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/otherpg-finance-tax0-first-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/otherpg-finance-tax0-last-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/otherpg-finance-tax0-located-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/otherpg-finance-tax0-reset-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/otherpg-finance-tax0-before-1280.png",
+          "../../UIQA-20261218/round-532/screenshots/otherpg-finance-tax0-first-1280.png",
+          "../../UIQA-20261218/round-532/screenshots/otherpg-finance-tax0-last-1280.png",
+          "../../UIQA-20261218/round-532/screenshots/otherpg-finance-tax0-located-1280.png",
+          "../../UIQA-20261218/round-532/screenshots/otherpg-finance-tax0-reset-1280.png",
+          "../../UIQA-20261218/round-532/screenshots/otherpg-finance-tax0-before-390.png",
+          "../../UIQA-20261218/round-532/screenshots/otherpg-finance-tax0-first-390.png",
+          "../../UIQA-20261218/round-532/screenshots/otherpg-finance-tax0-last-390.png",
+          "../../UIQA-20261218/round-532/screenshots/otherpg-finance-tax0-located-390.png",
+          "../../UIQA-20261218/round-532/screenshots/otherpg-finance-tax0-back-390.png",
+          "../../UIQA-20261218/round-532/screenshots/otherpg-finance-tax0-reset-390.png",
+          "../../UIQA-20261218/round-532/复验/复验报告.md",
+          "../../UIQA-20261218/round-532/复验/screenshots/pg-finance-tax0-back-390.png",
+          "../../UIQA-20261218/round-532/复验/screenshots/pg-finance-tax0-before-1280.png",
+          "../../UIQA-20261218/round-532/复验/screenshots/pg-finance-tax0-before-1440.png",
+          "../../UIQA-20261218/round-532/复验/screenshots/pg-finance-tax0-before-390.png",
+          "../../UIQA-20261218/round-532/复验/screenshots/pg-finance-tax0-first-1280.png",
+          "../../UIQA-20261218/round-532/复验/screenshots/pg-finance-tax0-first-1440.png",
+          "../../UIQA-20261218/round-532/复验/screenshots/pg-finance-tax0-first-390.png",
+          "../../UIQA-20261218/round-532/复验/screenshots/pg-finance-tax0-last-1280.png",
+          "../../UIQA-20261218/round-532/复验/screenshots/pg-finance-tax0-last-1440.png",
+          "../../UIQA-20261218/round-532/复验/screenshots/pg-finance-tax0-last-390.png",
+          "../../UIQA-20261218/round-532/复验/screenshots/pg-finance-tax0-reset-1280.png",
+          "../../UIQA-20261218/round-532/复验/screenshots/pg-finance-tax0-reset-1440.png",
+          "../../UIQA-20261218/round-532/复验/screenshots/pg-finance-tax0-reset-390.png"
         ],
-        "reason": "2026-12-18 UIQA531。当前首表未达到 21 条，缺跨第二页所需记录。需满足上游单据、审批或财务录入条件。"
+        "reason": "2026-12-18 UIQA532 三档复验。从 50 条切换到 20 条再翻到第 2 页，末行上缘在 128 至 143 像素之间。还原后 21 行顺序一致。",
+        "defect_id": "Q1207-126",
+        "defect_retest": {
+          "date": "2026-12-18",
+          "bundle": "index-cY6eVB3v.js",
+          "result": "通过",
+          "evidence": "../../UIQA-20261218/round-532/复验/复验报告.md"
+        }
       },
       {
         "id": "C07",
@@ -7837,7 +8067,7 @@
         "id": "D08",
         "action": "已授权保存→成功反馈→返回列表→刷新→打开详情",
         "expected": "保存内容正确且持久；记录数变化合理；不能用关闭弹窗或瞬时成功提示单独证明保存成功",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "../../UIQA-20261217/round-525/逐项执行台账.md",
           "../../UIQA-20261217/round-525/screenshots/finance-tax-list-1440.png",
@@ -7938,9 +8168,16 @@
           "../../UIQA-20261218/round-531/screenshots/finance-tax-delayed-before-390.png",
           "../../UIQA-20261218/round-531/screenshots/finance-tax-waiting-390.png",
           "../../UIQA-20261218/round-531/screenshots/finance-tax-delayed-after-390.png",
-          "../../UIQA-20261218/round-531/screenshots/finance-tax-delayed-blur-390.png"
+          "../../UIQA-20261218/round-531/screenshots/finance-tax-delayed-blur-390.png",
+          "../../UIQA-20261218/round-532/逐项执行台账.md",
+          "../../UIQA-20261218/round-532/screenshots/UIQA532-TAX-01-form-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/UIQA532-TAX-01-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/UIQA532-TAX-21-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/reopen-finance-tax-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/reopen-finance-tax-1280.png",
+          "../../UIQA-20261218/round-532/screenshots/reopen-finance-tax-390.png"
         ],
-        "reason": "2026-12-18 UIQA531。只测离线交互，缺获授权的正式业务提交与成功回执。"
+        "reason": "2026-12-18 UIQA532。VD-T3MYKC 已领用，首单可退税 0.50 元。共 21 张。"
       },
       {
         "id": "D09",
@@ -9838,7 +10075,7 @@
         "id": "C06",
         "action": "操作分页、每页条数、排序（存在时）",
         "expected": "页码、总数、行顺序正确；变化后不会停在没有结果的失效页；无测试数据则记未测",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "../../UIQA-20261217/round-525/逐项执行台账.md",
           "../../UIQA-20261217/round-525/screenshots/finance-settlement-list-1440.png",
@@ -9897,9 +10134,47 @@
           "../../UIQA-20261218/round-531/screenshots/finance-settlement-delayed-before-390.png",
           "../../UIQA-20261218/round-531/screenshots/finance-settlement-waiting-390.png",
           "../../UIQA-20261218/round-531/screenshots/finance-settlement-delayed-after-390.png",
-          "../../UIQA-20261218/round-531/screenshots/finance-settlement-delayed-blur-390.png"
+          "../../UIQA-20261218/round-531/screenshots/finance-settlement-delayed-blur-390.png",
+          "../../UIQA-20261218/round-532/统一缺陷清单.md",
+          "../../UIQA-20261218/round-532/screenshots/finalpg-finance-settlement0-before-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/finalpg-finance-settlement0-first-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/finalpg-finance-settlement0-last-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/finalpg-finance-settlement0-located-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/finalpg-finance-settlement0-reset-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/finalpg-finance-settlement0-before-1280.png",
+          "../../UIQA-20261218/round-532/screenshots/finalpg-finance-settlement0-first-1280.png",
+          "../../UIQA-20261218/round-532/screenshots/finalpg-finance-settlement0-last-1280.png",
+          "../../UIQA-20261218/round-532/screenshots/finalpg-finance-settlement0-located-1280.png",
+          "../../UIQA-20261218/round-532/screenshots/finalpg-finance-settlement0-reset-1280.png",
+          "../../UIQA-20261218/round-532/screenshots/finalpg-finance-settlement0-before-390.png",
+          "../../UIQA-20261218/round-532/screenshots/finalpg-finance-settlement0-first-390.png",
+          "../../UIQA-20261218/round-532/screenshots/finalpg-finance-settlement0-last-390.png",
+          "../../UIQA-20261218/round-532/screenshots/finalpg-finance-settlement0-located-390.png",
+          "../../UIQA-20261218/round-532/screenshots/finalpg-finance-settlement0-back-390.png",
+          "../../UIQA-20261218/round-532/screenshots/finalpg-finance-settlement0-reset-390.png",
+          "../../UIQA-20261218/round-532/复验/复验报告.md",
+          "../../UIQA-20261218/round-532/复验/screenshots/pg-finance-settlement0-back-390.png",
+          "../../UIQA-20261218/round-532/复验/screenshots/pg-finance-settlement0-before-1280.png",
+          "../../UIQA-20261218/round-532/复验/screenshots/pg-finance-settlement0-before-1440.png",
+          "../../UIQA-20261218/round-532/复验/screenshots/pg-finance-settlement0-before-390.png",
+          "../../UIQA-20261218/round-532/复验/screenshots/pg-finance-settlement0-first-1280.png",
+          "../../UIQA-20261218/round-532/复验/screenshots/pg-finance-settlement0-first-1440.png",
+          "../../UIQA-20261218/round-532/复验/screenshots/pg-finance-settlement0-first-390.png",
+          "../../UIQA-20261218/round-532/复验/screenshots/pg-finance-settlement0-last-1280.png",
+          "../../UIQA-20261218/round-532/复验/screenshots/pg-finance-settlement0-last-1440.png",
+          "../../UIQA-20261218/round-532/复验/screenshots/pg-finance-settlement0-last-390.png",
+          "../../UIQA-20261218/round-532/复验/screenshots/pg-finance-settlement0-reset-1280.png",
+          "../../UIQA-20261218/round-532/复验/screenshots/pg-finance-settlement0-reset-1440.png",
+          "../../UIQA-20261218/round-532/复验/screenshots/pg-finance-settlement0-reset-390.png"
         ],
-        "reason": "2026-12-18 UIQA531。当前首表未达到 21 条，缺跨第二页所需记录。需满足上游单据、审批或财务录入条件。"
+        "reason": "2026-12-18 UIQA532 三档复验。从 50 条切换到 20 条再翻到第 2 页，末行上缘在 128 至 143 像素之间。还原后 21 行顺序一致。",
+        "defect_id": "Q1207-126",
+        "defect_retest": {
+          "date": "2026-12-18",
+          "bundle": "index-cY6eVB3v.js",
+          "result": "通过",
+          "evidence": "../../UIQA-20261218/round-532/复验/复验报告.md"
+        }
       },
       {
         "id": "C07",
@@ -10232,7 +10507,7 @@
         "id": "D08",
         "action": "已授权保存→成功反馈→返回列表→刷新→打开详情",
         "expected": "保存内容正确且持久；记录数变化合理；不能用关闭弹窗或瞬时成功提示单独证明保存成功",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "../../UIQA-20261217/round-525/逐项执行台账.md",
           "../../UIQA-20261217/round-525/screenshots/finance-settlement-list-1440.png",
@@ -10324,9 +10599,19 @@
           "../../UIQA-20261218/round-531/screenshots/finance-settlement-delayed-before-390.png",
           "../../UIQA-20261218/round-531/screenshots/finance-settlement-waiting-390.png",
           "../../UIQA-20261218/round-531/screenshots/finance-settlement-delayed-after-390.png",
-          "../../UIQA-20261218/round-531/screenshots/finance-settlement-delayed-blur-390.png"
+          "../../UIQA-20261218/round-531/screenshots/finance-settlement-delayed-blur-390.png",
+          "../../UIQA-20261218/round-532/逐项执行台账.md",
+          "../../UIQA-20261218/round-532/screenshots/UIQA532-ST-01-form-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/UIQA532-ST-01-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/UIQA532-ST-21-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/st-record-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/reopen-finance-settlement-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/st-record-1280.png",
+          "../../UIQA-20261218/round-532/screenshots/reopen-finance-settlement-1280.png",
+          "../../UIQA-20261218/round-532/screenshots/st-record-390.png",
+          "../../UIQA-20261218/round-532/screenshots/reopen-finance-settlement-390.png"
         ],
-        "reason": "2026-12-18 UIQA531。只测离线交互，缺获授权的正式业务提交与成功回执。"
+        "reason": "2026-12-18 UIQA532。FS-JCSBSQ 对应 SP-E3S5WZ，已锁定，首单毛利 36.80 元。共 21 张。"
       },
       {
         "id": "D09",
@@ -11253,7 +11538,7 @@
         "id": "C06",
         "action": "操作分页、每页条数、排序（存在时）",
         "expected": "页码、总数、行顺序正确；变化后不会停在没有结果的失效页；无测试数据则记未测",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "../../UIQA-20261217/round-525/逐项执行台账.md",
           "../../UIQA-20261217/round-525/screenshots/finance-reimbursements-list-1440.png",
@@ -11303,9 +11588,23 @@
           "../../UIQA-20261218/round-531/screenshots/choices-finance-reimbursements-390.png",
           "../../UIQA-20261218/round-531/screenshots/finance-reimbursements-reviewer-1440.png",
           "../../UIQA-20261218/round-531/screenshots/finance-reimbursements-reviewer-1280.png",
-          "../../UIQA-20261218/round-531/screenshots/finance-reimbursements-reviewer-390.png"
+          "../../UIQA-20261218/round-531/screenshots/finance-reimbursements-reviewer-390.png",
+          "../../UIQA-20261218/round-532/逐项执行台账.md",
+          "../../UIQA-20261218/round-532/screenshots/pg-finance-reimbursements0-before-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/pg-finance-reimbursements0-first-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/pg-finance-reimbursements0-last-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/pg-finance-reimbursements0-reset-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/pg-finance-reimbursements0-before-1280.png",
+          "../../UIQA-20261218/round-532/screenshots/pg-finance-reimbursements0-first-1280.png",
+          "../../UIQA-20261218/round-532/screenshots/pg-finance-reimbursements0-last-1280.png",
+          "../../UIQA-20261218/round-532/screenshots/pg-finance-reimbursements0-reset-1280.png",
+          "../../UIQA-20261218/round-532/screenshots/pg-finance-reimbursements0-before-390.png",
+          "../../UIQA-20261218/round-532/screenshots/pg-finance-reimbursements0-first-390.png",
+          "../../UIQA-20261218/round-532/screenshots/pg-finance-reimbursements0-last-390.png",
+          "../../UIQA-20261218/round-532/screenshots/pg-finance-reimbursements0-back-390.png",
+          "../../UIQA-20261218/round-532/screenshots/pg-finance-reimbursements0-reset-390.png"
         ],
-        "reason": "2026-12-18 UIQA531。当前首表未达到 21 条，缺跨第二页所需记录。需满足上游单据、审批或财务录入条件。"
+        "reason": "2026-12-18 UIQA532。21 行拆为 20＋1，顺序及还原一致。"
       },
       {
         "id": "C07",
@@ -11325,7 +11624,7 @@
         "id": "C08",
         "action": "点击不同状态记录的编号/查看入口",
         "expected": "进入正确对象；已完成状态也保留允许的查看入口，不只有空操作列",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "../../UIQA-20261217/round-525/逐项执行台账.md",
           "../../UIQA-20261217/round-525/screenshots/finance-reimbursements-list-1440.png",
@@ -11369,9 +11668,16 @@
           "../../UIQA-20261218/round-531/screenshots/choices-finance-reimbursements-390.png",
           "../../UIQA-20261218/round-531/screenshots/finance-reimbursements-reviewer-1440.png",
           "../../UIQA-20261218/round-531/screenshots/finance-reimbursements-reviewer-1280.png",
-          "../../UIQA-20261218/round-531/screenshots/finance-reimbursements-reviewer-390.png"
+          "../../UIQA-20261218/round-531/screenshots/finance-reimbursements-reviewer-390.png",
+          "../../UIQA-20261218/round-532/逐项执行台账.md",
+          "../../UIQA-20261218/round-532/screenshots/paid-UIQA532-RB-02-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/paid-UIQA532-RB-01-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/paid-UIQA532-RB-02-1280.png",
+          "../../UIQA-20261218/round-532/screenshots/paid-UIQA532-RB-01-1280.png",
+          "../../UIQA-20261218/round-532/screenshots/paid-UIQA532-RB-02-390.png",
+          "../../UIQA-20261218/round-532/screenshots/paid-UIQA532-RB-01-390.png"
         ],
-        "reason": "2026-12-18 UIQA531。缺可从该列表打开的两种业务状态。当前可见资料和其他模块状态未作为替代。"
+        "reason": "2026-12-18 UIQA532。02 待审批 5.50 元，01 已付款 2.75 元。三档均可查看对应审批人和金额。"
       },
       {
         "id": "D01",
@@ -11553,7 +11859,7 @@
         "id": "D08",
         "action": "已授权保存→成功反馈→返回列表→刷新→打开详情",
         "expected": "保存内容正确且持久；记录数变化合理；不能用关闭弹窗或瞬时成功提示单独证明保存成功",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "../../UIQA-20261217/round-525/逐项执行台账.md",
           "../../UIQA-20261217/round-525/screenshots/finance-reimbursements-list-1440.png",
@@ -11624,15 +11930,28 @@
           "../../UIQA-20261218/round-531/screenshots/choices-finance-reimbursements-390.png",
           "../../UIQA-20261218/round-531/screenshots/finance-reimbursements-reviewer-1440.png",
           "../../UIQA-20261218/round-531/screenshots/finance-reimbursements-reviewer-1280.png",
-          "../../UIQA-20261218/round-531/screenshots/finance-reimbursements-reviewer-390.png"
+          "../../UIQA-20261218/round-531/screenshots/finance-reimbursements-reviewer-390.png",
+          "../../UIQA-20261218/round-532/逐项执行台账.md",
+          "../../UIQA-20261218/round-532/screenshots/UIQA532-RB-01-filled-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/UIQA532-RB-01-failed-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/UIQA532-RB-01-pending-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/UIQA532-RB-01-saved-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/UIQA532-RB-21-filled-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/UIQA532-RB-21-saved-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/finance-reimbursements-check-line-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/finance-reimbursements-check-detail-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/finance-reimbursements-check-line-1280.png",
+          "../../UIQA-20261218/round-532/screenshots/finance-reimbursements-check-detail-1280.png",
+          "../../UIQA-20261218/round-532/screenshots/finance-reimbursements-check-line-390.png",
+          "../../UIQA-20261218/round-532/screenshots/finance-reimbursements-check-detail-390.png"
         ],
-        "reason": "2026-12-18 UIQA531。无第二个审批人，登记报销单禁用。"
+        "reason": "2026-12-18 UIQA532。21 个独立编号，按顺序增加，回读单号和金额一致。报销已送测试审批员。"
       },
       {
         "id": "D09",
         "action": "查看提交中、失败后恢复（可安全复现时）",
         "expected": "提交中避免重复动作；失败不丢草稿、不误报成功；无法安全触发时记未测，不制造破坏性故障",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "../../UIQA-20261217/round-525/逐项执行台账.md",
           "../../UIQA-20261217/round-525/screenshots/finance-reimbursements-list-1440.png",
@@ -11703,9 +12022,14 @@
           "../../UIQA-20261218/round-531/screenshots/choices-finance-reimbursements-390.png",
           "../../UIQA-20261218/round-531/screenshots/finance-reimbursements-reviewer-1440.png",
           "../../UIQA-20261218/round-531/screenshots/finance-reimbursements-reviewer-1280.png",
-          "../../UIQA-20261218/round-531/screenshots/finance-reimbursements-reviewer-390.png"
+          "../../UIQA-20261218/round-531/screenshots/finance-reimbursements-reviewer-390.png",
+          "../../UIQA-20261218/round-532/逐项执行台账.md",
+          "../../UIQA-20261218/round-532/screenshots/UIQA532-RB-01-filled-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/UIQA532-RB-01-failed-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/UIQA532-RB-01-pending-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/UIQA532-RB-01-saved-1440.png"
         ],
-        "reason": "2026-12-18 UIQA531。无第二个审批人，登记报销单禁用。"
+        "reason": "2026-12-18 UIQA532。网络错误时表单完整，慢速提交显示加载，恢复后只登记一张。未尝试重复真实扣款。"
       },
       {
         "id": "D10",
@@ -11980,7 +12304,7 @@
         "id": "F05",
         "action": "从业务起点走到目标结果（仅授权动作）",
         "expected": "路径有下一步，缺少基础资料时有合理入口；中途取消不会丢失不该丢的内容",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "../../UIQA-20261217/round-525/逐项执行台账.md",
           "../../UIQA-20261217/round-525/screenshots/finance-reimbursements-list-1440.png",
@@ -12051,9 +12375,22 @@
           "../../UIQA-20261218/round-531/screenshots/choices-finance-reimbursements-390.png",
           "../../UIQA-20261218/round-531/screenshots/finance-reimbursements-reviewer-1440.png",
           "../../UIQA-20261218/round-531/screenshots/finance-reimbursements-reviewer-1280.png",
-          "../../UIQA-20261218/round-531/screenshots/finance-reimbursements-reviewer-390.png"
+          "../../UIQA-20261218/round-531/screenshots/finance-reimbursements-reviewer-390.png",
+          "../../UIQA-20261218/round-532/逐项执行台账.md",
+          "../../UIQA-20261218/round-532/screenshots/UIQA532-RB-01-filled-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/UIQA532-RB-01-failed-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/UIQA532-RB-01-pending-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/UIQA532-RB-01-saved-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/rb-approve-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/rb-paid-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/paid-UIQA532-RB-02-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/paid-UIQA532-RB-01-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/paid-UIQA532-RB-02-1280.png",
+          "../../UIQA-20261218/round-532/screenshots/paid-UIQA532-RB-01-1280.png",
+          "../../UIQA-20261218/round-532/screenshots/paid-UIQA532-RB-02-390.png",
+          "../../UIQA-20261218/round-532/screenshots/paid-UIQA532-RB-01-390.png"
         ],
-        "reason": "2026-12-18 UIQA531。无第二个审批人，登记报销单禁用。"
+        "reason": "2026-12-18 UIQA532。UIQA532-RB-01 的 CNY 2.75 从待审批到已审批再到已付款，终态只读。"
       },
       {
         "id": "G01",
@@ -12229,7 +12566,7 @@
         "id": "A06",
         "action": "查看已完成、已关闭、停用对象",
         "expected": "主标题和明细标题与状态一致；仍能执行被允许的只读查看；无需绕到别的模块找结果",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "../../UIQA-20261217/round-525/逐项执行台账.md",
           "../../UIQA-20261217/round-525/screenshots/finance-port-data-list-1440.png",
@@ -12330,9 +12667,20 @@
           "../../UIQA-20261218/round-531/screenshots/batch-21-390.png",
           "../../UIQA-20261218/round-531/screenshots/port-reset-draft-390.png",
           "../../UIQA-20261218/round-531/screenshots/port-reset-reenter-390.png",
-          "../../UIQA-20261218/round-531/screenshots/port-reset-reload-390.png"
+          "../../UIQA-20261218/round-531/screenshots/port-reset-reload-390.png",
+          "../../UIQA-20261218/round-532/逐项执行台账.md",
+          "../../UIQA-20261218/round-532/screenshots/port-link-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/port-added-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/port-match-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/port-reloaded-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/port-reloaded-1280.png",
+          "../../UIQA-20261218/round-532/screenshots/port-reloaded-390.png",
+          "../../UIQA-20261218/round-532/screenshots/UIQA532-TAX-01-form-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/UIQA532-TAX-01-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/ck-finance-tax-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/ckend-finance-tax-1440.png"
         ],
-        "reason": "2026-12-18 UIQA531。可读 21 个已导入批次和首末记录，但均未匹配。缺少已匹配的报关记录，不能用批次状态代替。"
+        "reason": "2026-12-18 UIQA532。自动匹配 1 条，已匹配记录保留原编号、回单号、币种、金额与对应核销单。"
       },
       {
         "id": "B01",
@@ -14680,7 +15028,7 @@
         "id": "C08",
         "action": "点击不同状态记录的编号/查看入口",
         "expected": "进入正确对象；已完成状态也保留允许的查看入口，不只有空操作列",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "../../UIQA-20261209/concentrated/reports.json",
           "../../UIQA-20261209/concentrated/final-shared.json",
@@ -14855,9 +15203,34 @@
           "../../UIQA-20261218/round-531/screenshots/finance-reports-start-1280.png",
           "../../UIQA-20261218/round-531/screenshots/finance-reports-end-1280.png",
           "../../UIQA-20261218/round-531/screenshots/finance-reports-start-390.png",
-          "../../UIQA-20261218/round-531/screenshots/finance-reports-end-390.png"
+          "../../UIQA-20261218/round-531/screenshots/finance-reports-end-390.png",
+          "../../UIQA-20261218/round-532/逐项执行台账.md",
+          "../../UIQA-20261218/round-532/screenshots/rpt-PR-YTC3HZ-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/jump-PR-YTC3HZ-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/from-PR-YTC3HZ-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/origin-PR-YTC3HZ-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/rpt-PR-MW4N4R-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/jump-PR-MW4N4R-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/from-PR-MW4N4R-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/origin-PR-MW4N4R-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/rpt-PR-YTC3HZ-1280.png",
+          "../../UIQA-20261218/round-532/screenshots/jump-PR-YTC3HZ-1280.png",
+          "../../UIQA-20261218/round-532/screenshots/from-PR-YTC3HZ-1280.png",
+          "../../UIQA-20261218/round-532/screenshots/origin-PR-YTC3HZ-1280.png",
+          "../../UIQA-20261218/round-532/screenshots/rpt-PR-MW4N4R-1280.png",
+          "../../UIQA-20261218/round-532/screenshots/jump-PR-MW4N4R-1280.png",
+          "../../UIQA-20261218/round-532/screenshots/from-PR-MW4N4R-1280.png",
+          "../../UIQA-20261218/round-532/screenshots/origin-PR-MW4N4R-1280.png",
+          "../../UIQA-20261218/round-532/screenshots/rpt-PR-YTC3HZ-390.png",
+          "../../UIQA-20261218/round-532/screenshots/jump-PR-YTC3HZ-390.png",
+          "../../UIQA-20261218/round-532/screenshots/from-PR-YTC3HZ-390.png",
+          "../../UIQA-20261218/round-532/screenshots/origin-PR-YTC3HZ-390.png",
+          "../../UIQA-20261218/round-532/screenshots/rpt-PR-MW4N4R-390.png",
+          "../../UIQA-20261218/round-532/screenshots/jump-PR-MW4N4R-390.png",
+          "../../UIQA-20261218/round-532/screenshots/from-PR-MW4N4R-390.png",
+          "../../UIQA-20261218/round-532/screenshots/origin-PR-MW4N4R-390.png"
         ],
-        "reason": "2026-12-18 UIQA531。缺可从该列表打开的两种业务状态。当前可见资料和其他模块状态未作为替代。",
+        "reason": "2026-12-18 UIQA532。PR-YTC3HZ 已审批 61.20 元与 PR-MW4N4R 待审批 67.43 元下钻各自发票正确。",
         "history": [
           {
             "run": "20261209-concentrated-before",
@@ -17165,7 +17538,7 @@
         "id": "A06",
         "action": "查看已完成、已关闭、停用对象",
         "expected": "主标题和明细标题与状态一致；仍能执行被允许的只读查看；无需绕到别的模块找结果",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "../../UIQA-20261217/round-525/逐项执行台账.md",
           "../../UIQA-20261217/round-525/screenshots/organization-users-list-1440.png",
@@ -17254,9 +17627,20 @@
           "../../UIQA-20261218/round-531/screenshots/department-start-1440.png",
           "../../UIQA-20261218/round-531/screenshots/department-offline-1440.png",
           "../../UIQA-20261218/round-531/screenshots/department-pending-1440.png",
-          "../../UIQA-20261218/round-531/screenshots/department-saved-1440.png"
+          "../../UIQA-20261218/round-531/screenshots/department-saved-1440.png",
+          "../../UIQA-20261218/round-532/逐项执行台账.md",
+          "../../UIQA-20261218/round-532/screenshots/member-0-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/member-1-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/member-2-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/member-0-1280.png",
+          "../../UIQA-20261218/round-532/screenshots/member-1-1280.png",
+          "../../UIQA-20261218/round-532/screenshots/member-2-1280.png",
+          "../../UIQA-20261218/round-532/screenshots/member-0-390.png",
+          "../../UIQA-20261218/round-532/screenshots/member-1-390.png",
+          "../../UIQA-20261218/round-532/screenshots/member-2-390.png",
+          "../../UIQA-20261218/round-532/screenshots/inactive-form-1440.png"
         ],
-        "reason": "2026-12-18 UIQA531。当前只有 1 个启用管理员。未停用唯一管理账号，未建立或停用其他用户。"
+        "reason": "2026-12-18 UIQA532。停用验收审批员可查，标题、详情和停用状态一致。"
       },
       {
         "id": "B01",
@@ -17590,7 +17974,7 @@
         "id": "C08",
         "action": "点击不同状态记录的编号/查看入口",
         "expected": "进入正确对象；已完成状态也保留允许的查看入口，不只有空操作列",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "../../UIQA-20261217/round-525/逐项执行台账.md",
           "../../UIQA-20261217/round-525/screenshots/organization-users-list-1440.png",
@@ -17679,9 +18063,20 @@
           "../../UIQA-20261218/round-531/screenshots/department-start-1440.png",
           "../../UIQA-20261218/round-531/screenshots/department-offline-1440.png",
           "../../UIQA-20261218/round-531/screenshots/department-pending-1440.png",
-          "../../UIQA-20261218/round-531/screenshots/department-saved-1440.png"
+          "../../UIQA-20261218/round-531/screenshots/department-saved-1440.png",
+          "../../UIQA-20261218/round-532/逐项执行台账.md",
+          "../../UIQA-20261218/round-532/screenshots/member-0-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/member-1-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/member-2-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/member-0-1280.png",
+          "../../UIQA-20261218/round-532/screenshots/member-1-1280.png",
+          "../../UIQA-20261218/round-532/screenshots/member-2-1280.png",
+          "../../UIQA-20261218/round-532/screenshots/member-0-390.png",
+          "../../UIQA-20261218/round-532/screenshots/member-1-390.png",
+          "../../UIQA-20261218/round-532/screenshots/member-2-390.png",
+          "../../UIQA-20261218/round-532/screenshots/inactive-form-1440.png"
         ],
-        "reason": "2026-12-18 UIQA531。当前只有 1 个启用管理员。未停用唯一管理账号，未建立或停用其他用户。"
+        "reason": "2026-12-18 UIQA532。两位用户的名字、角色及启停均与目标对应，切回后无串项。"
       },
       {
         "id": "D01",
@@ -17988,9 +18383,24 @@
           "../../UIQA-20261218/round-531/screenshots/department-start-1440.png",
           "../../UIQA-20261218/round-531/screenshots/department-offline-1440.png",
           "../../UIQA-20261218/round-531/screenshots/department-pending-1440.png",
-          "../../UIQA-20261218/round-531/screenshots/department-saved-1440.png"
+          "../../UIQA-20261218/round-531/screenshots/department-saved-1440.png",
+          "../../UIQA-20261218/round-532/统一缺陷清单.md",
+          "../../UIQA-20261218/round-532/screenshots/invalid-account-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/reviewer-reloaded-1440.png",
+          "../../UIQA-20261218/round-532/复验/复验报告.md",
+          "../../UIQA-20261218/round-532/复验/screenshots/preset-1440.png",
+          "../../UIQA-20261218/round-532/复验/screenshots/preset-reload-1280.png",
+          "../../UIQA-20261218/round-532/复验/screenshots/preset-reload-1440.png",
+          "../../UIQA-20261218/round-532/复验/screenshots/preset-reload-390.png"
         ],
-        "reason": "2026-12-18 UIQA531。部门由 6 增至 7，提示部门已创建。刷新后打开“UIQA531 隔离验收部”，名称、一级部门、排序 60 回填，无人员。"
+        "reason": "2026-12-18 UIQA532 三档复验。创建 qa532preset，保留预设头像和停用状态，刷新并重新选中该账号。",
+        "defect_id": "Q1207-125",
+        "defect_retest": {
+          "date": "2026-12-18",
+          "bundle": "index-cY6eVB3v.js",
+          "result": "通过",
+          "evidence": "../../UIQA-20261218/round-532/复验/复验报告.md"
+        }
       },
       {
         "id": "D09",
@@ -18404,9 +18814,36 @@
           "../../UIQA-20261218/round-530/screenshots/pair-22-1280-end.png",
           "../../UIQA-20261218/round-530/screenshots/pair-22-390-A.png",
           "../../UIQA-20261218/round-530/screenshots/pair-22-390-B.png",
-          "../../UIQA-20261218/round-530/screenshots/pair-22-390-end.png"
+          "../../UIQA-20261218/round-530/screenshots/pair-22-390-end.png",
+          "../../UIQA-20261218/round-532/统一缺陷清单.md",
+          "../../UIQA-20261218/round-532/screenshots/admin-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/reviewer-reloaded-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/member-0-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/member-1-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/member-2-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/member-0-1280.png",
+          "../../UIQA-20261218/round-532/screenshots/member-1-1280.png",
+          "../../UIQA-20261218/round-532/screenshots/member-2-1280.png",
+          "../../UIQA-20261218/round-532/screenshots/member-0-390.png",
+          "../../UIQA-20261218/round-532/screenshots/member-1-390.png",
+          "../../UIQA-20261218/round-532/screenshots/member-2-390.png",
+          "../../UIQA-20261218/round-532/screenshots/inactive-form-1440.png",
+          "../../UIQA-20261218/round-532/复验/复验报告.md",
+          "../../UIQA-20261218/round-532/复验/screenshots/plans-check-true-1440.png",
+          "../../UIQA-20261218/round-532/复验/screenshots/plans-true-1440.png",
+          "../../UIQA-20261218/round-532/复验/screenshots/preset-1440.png",
+          "../../UIQA-20261218/round-532/复验/screenshots/preset-reload-1280.png",
+          "../../UIQA-20261218/round-532/复验/screenshots/preset-reload-1440.png",
+          "../../UIQA-20261218/round-532/复验/screenshots/preset-reload-390.png"
         ],
-        "reason": "2026-12-18 UIQA530。两个独立标签页并开，左侧 /organization/users，右侧 /quality/inspections，对照 系统管理员。人员档案显示启用，QC-YWXN9M 详情负责人名称与档案一致。"
+        "reason": "2026-12-18 UIQA532 三档复验。12:39 UTC 建档的账号显示上海时间 20:39。原 qa532review 回读也从 10:37 改为 18:37。",
+        "defect_id": "Q1207-127",
+        "defect_retest": {
+          "date": "2026-12-18",
+          "bundle": "index-cY6eVB3v.js",
+          "result": "通过",
+          "evidence": "../../UIQA-20261218/round-532/复验/复验报告.md"
+        }
       },
       {
         "id": "F02",
@@ -23799,7 +24236,7 @@
         "id": "D09",
         "action": "查看提交中、失败后恢复（可安全复现时）",
         "expected": "提交中避免重复动作；失败不丢草稿、不误报成功；无法安全触发时记未测，不制造破坏性故障",
-        "result": "未测",
+        "result": "通过",
         "evidence": [
           "system-pass/workspace-pages.json",
           "../../UIQA-20261217/round-525/逐项执行台账.md",
@@ -24116,9 +24553,15 @@
           "../../UIQA-20261218/round-531/screenshots/workspace-notifications-start-1280.png",
           "../../UIQA-20261218/round-531/screenshots/workspace-notifications-end-1280.png",
           "../../UIQA-20261218/round-531/screenshots/workspace-notifications-start-390.png",
-          "../../UIQA-20261218/round-531/screenshots/workspace-notifications-end-390.png"
+          "../../UIQA-20261218/round-531/screenshots/workspace-notifications-end-390.png",
+          "../../UIQA-20261218/round-532/逐项执行台账.md",
+          "../../UIQA-20261218/round-532/screenshots/notify-before-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/notify-offline-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/notify-loading-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/notify-success-1440.png",
+          "../../UIQA-20261218/round-532/screenshots/notify-reload-1440.png"
         ],
-        "reason": "2026-12-18 UIQA531。没有可操作的测试消息。未标记、删除或伪造通知。"
+        "reason": "2026-12-18 UIQA532。断网提示后可重试，提交中仅当前操作禁用，刷新后该条已读，未读数 67 降至 66。"
       },
       {
         "id": "D10",

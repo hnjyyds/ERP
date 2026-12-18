@@ -1,0 +1,377 @@
+[
+  {
+    "route": "/finance/payments",
+    "id": "C08",
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:27:12.588Z",
+    "checks": [
+      {
+        "code": "UIQA532-INV-01",
+        "action": "UIQA532-INV-01",
+        "line": "UIQA532-INV-01 已付清 UIQA530 测试供应商 01 PC-FWJFPW CNY 61.20 CNY 61.20 CNY 0.00 -",
+        "after": {
+          "route": "/finance/payments/3a0cd2d0-e665-4c7b-a60e-f44489277a93?returnTo=%2Ffinance%2Fpayments",
+          "size": [
+            1440,
+            900
+          ],
+          "body": "业务模块\n\n付款管理\n67\n付款管理\n付款申请和审批\n当前发票\nUIQA532-INV-01\n状态\n已付清\n已付\nCNY 61.20\n未付\nCNY 0.00\n超付\nCNY 0.00\n付款申请新增\n付款申请号\n供应商发票号\n付款类别\n货款\n申请日期\n申请金额\n币种\n申请备注\n审批人\n选择审批人\n新增付款申请\n付款审批\n审批金额\n审批日期\n审批人\n付款账号\n审批备注\n审批付款\n付款申请列表\n申请号\t状态\t类别\t供应商\t发票号\t申请金额\t已付\n\n申请号\n\t\n状态\n\t\n类别\n\t\n供应商\n\t\n发票号\n\t\n申请金额\n\t\n已付\n\nPR-YTC3HZ\t已审批\t货款\tUIQA530 测试供应商 01\tUIQA532-INV-01\tCNY 61.20\tCNY 61.20",
+          "buttons": [
+            [
+              "67",
+              false
+            ],
+            [
+              "系统设置",
+              false
+            ],
+            [
+              "付款管理",
+              false
+            ],
+            [
+              "新增付款申请",
+              true
+            ],
+            [
+              "审批付款",
+              true
+            ],
+            [
+              "PR-YTC3HZ",
+              false
+            ]
+          ],
+          "tables": [
+            {
+              "heads": [
+                "申请号",
+                "状态",
+                "类别",
+                "供应商",
+                "发票号",
+                "申请金额",
+                "已付"
+              ],
+              "rows": [
+                "PR-YTC3HZ 已审批 货款 UIQA530 测试供应商 01 UIQA532-INV-01 CNY 61.20 CNY 61.20"
+              ],
+              "sorting": 0
+            }
+          ]
+        },
+        "form": null,
+        "shot": "screenshots/finance-payments-UIQA532-INV-01-result-1440.png",
+        "matched": true
+      },
+      {
+        "code": "UIQA532-INV-02",
+        "action": "UIQA532-INV-02",
+        "line": "UIQA532-INV-02 未付款 UIQA530 测试供应商 02 PC-PXXF6Q CNY 67.43 CNY 0.00 CNY 67.43 -",
+        "after": {
+          "route": "/finance/payments/f5a027fc-f1b9-4cad-9a1a-dfe5a98c3d4f?returnTo=%2Ffinance%2Fpayments",
+          "size": [
+            1440,
+            900
+          ],
+          "body": "业务模块\n\n付款管理\n67\n付款管理\n付款申请和审批\n当前发票\nUIQA532-INV-02\n状态\n未付款\n已付\nCNY 0.00\n未付\nCNY 67.43\n超付\nCNY 0.00\n付款申请新增\n付款申请号\n供应商发票号\n付款类别\n货款\n申请日期\n申请金额\n币种\n申请备注\n审批人\n选择审批人\n新增付款申请\n付款审批\n审批金额\n审批日期\n审批人\n付款账号\n审批备注\n审批付款\n付款申请列表\n申请号\t状态\t类别\t供应商\t发票号\t申请金额\t已付\n\n申请号\n\t\n状态\n\t\n类别\n\t\n供应商\n\t\n发票号\n\t\n申请金额\n\t\n已付\n\n\n\n暂无数据",
+          "buttons": [
+            [
+              "67",
+              false
+            ],
+            [
+              "系统设置",
+              false
+            ],
+            [
+              "付款管理",
+              false
+            ],
+            [
+              "新增付款申请",
+              true
+            ],
+            [
+              "审批付款",
+              true
+            ]
+          ],
+          "tables": [
+            {
+              "heads": [
+                "申请号",
+                "状态",
+                "类别",
+                "供应商",
+                "发票号",
+                "申请金额",
+                "已付"
+              ],
+              "rows": [],
+              "sorting": 0
+            }
+          ]
+        },
+        "form": null,
+        "shot": "screenshots/finance-payments-UIQA532-INV-02-result-1440.png",
+        "matched": true
+      }
+    ],
+    "done": true
+  },
+  {
+    "route": "/finance/payments",
+    "id": "C08",
+    "view": [
+      1280,
+      720
+    ],
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:27:15.338Z",
+    "checks": [
+      {
+        "code": "UIQA532-INV-01",
+        "action": "UIQA532-INV-01",
+        "line": "UIQA532-INV-01 已付清 UIQA530 测试供应商 01 PC-FWJFPW CNY 61.20 CNY 61.20 CNY 0.00 -",
+        "after": {
+          "route": "/finance/payments/3a0cd2d0-e665-4c7b-a60e-f44489277a93?returnTo=%2Ffinance%2Fpayments",
+          "size": [
+            1280,
+            720
+          ],
+          "body": "业务模块\n\n付款管理\n67\n付款管理\n付款申请和审批\n当前发票\nUIQA532-INV-01\n状态\n已付清\n已付\nCNY 61.20\n未付\nCNY 0.00\n超付\nCNY 0.00\n付款申请新增\n付款申请号\n供应商发票号\n付款类别\n货款\n申请日期\n申请金额\n币种\n申请备注\n审批人\n选择审批人\n新增付款申请\n付款审批\n审批金额\n审批日期\n审批人\n付款账号\n审批备注\n审批付款\n付款申请列表\n申请号\t状态\t类别\t供应商\t发票号\t申请金额\t已付\n\n申请号\n\t\n状态\n\t\n类别\n\t\n供应商\n\t\n发票号\n\t\n申请金额\n\t\n已付\n\nPR-YTC3HZ\t已审批\t货款\tUIQA530 测试供应商 01\tUIQA532-INV-01\tCNY 61.20\tCNY 61.20",
+          "buttons": [
+            [
+              "67",
+              false
+            ],
+            [
+              "系统设置",
+              false
+            ],
+            [
+              "付款管理",
+              false
+            ],
+            [
+              "新增付款申请",
+              true
+            ],
+            [
+              "审批付款",
+              true
+            ],
+            [
+              "PR-YTC3HZ",
+              false
+            ]
+          ],
+          "tables": [
+            {
+              "heads": [
+                "申请号",
+                "状态",
+                "类别",
+                "供应商",
+                "发票号",
+                "申请金额",
+                "已付"
+              ],
+              "rows": [
+                "PR-YTC3HZ 已审批 货款 UIQA530 测试供应商 01 UIQA532-INV-01 CNY 61.20 CNY 61.20"
+              ],
+              "sorting": 0
+            }
+          ]
+        },
+        "form": null,
+        "shot": "screenshots/finance-payments-UIQA532-INV-01-result-1280.png",
+        "matched": true
+      },
+      {
+        "code": "UIQA532-INV-02",
+        "action": "UIQA532-INV-02",
+        "line": "UIQA532-INV-02 未付款 UIQA530 测试供应商 02 PC-PXXF6Q CNY 67.43 CNY 0.00 CNY 67.43 -",
+        "after": {
+          "route": "/finance/payments/f5a027fc-f1b9-4cad-9a1a-dfe5a98c3d4f?returnTo=%2Ffinance%2Fpayments",
+          "size": [
+            1280,
+            720
+          ],
+          "body": "业务模块\n\n付款管理\n67\n付款管理\n付款申请和审批\n当前发票\nUIQA532-INV-02\n状态\n未付款\n已付\nCNY 0.00\n未付\nCNY 67.43\n超付\nCNY 0.00\n付款申请新增\n付款申请号\n供应商发票号\n付款类别\n货款\n申请日期\n申请金额\n币种\n申请备注\n审批人\n选择审批人\n新增付款申请\n付款审批\n审批金额\n审批日期\n审批人\n付款账号\n审批备注\n审批付款\n付款申请列表\n申请号\t状态\t类别\t供应商\t发票号\t申请金额\t已付\n\n申请号\n\t\n状态\n\t\n类别\n\t\n供应商\n\t\n发票号\n\t\n申请金额\n\t\n已付\n\n\n\n暂无数据",
+          "buttons": [
+            [
+              "67",
+              false
+            ],
+            [
+              "系统设置",
+              false
+            ],
+            [
+              "付款管理",
+              false
+            ],
+            [
+              "新增付款申请",
+              true
+            ],
+            [
+              "审批付款",
+              true
+            ]
+          ],
+          "tables": [
+            {
+              "heads": [
+                "申请号",
+                "状态",
+                "类别",
+                "供应商",
+                "发票号",
+                "申请金额",
+                "已付"
+              ],
+              "rows": [],
+              "sorting": 0
+            }
+          ]
+        },
+        "form": null,
+        "shot": "screenshots/finance-payments-UIQA532-INV-02-result-1280.png",
+        "matched": true
+      }
+    ],
+    "done": true
+  },
+  {
+    "route": "/finance/payments",
+    "id": "C08",
+    "view": [
+      390,
+      844
+    ],
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:27:18.070Z",
+    "checks": [
+      {
+        "code": "UIQA532-INV-01",
+        "action": "UIQA532-INV-01",
+        "line": "UIQA532-INV-01 已付清 UIQA530 测试供应商 01 PC-FWJFPW CNY 61.20 CNY 61.20 CNY 0.00 -",
+        "after": {
+          "route": "/finance/payments/3a0cd2d0-e665-4c7b-a60e-f44489277a93?returnTo=%2Ffinance%2Fpayments",
+          "size": [
+            390,
+            844
+          ],
+          "body": "业务模块\n\n付款管理\n67\n付款管理\n付款申请和审批\n当前发票\nUIQA532-INV-01\n状态\n已付清\n已付\nCNY 61.20\n未付\nCNY 0.00\n超付\nCNY 0.00\n付款申请新增\n付款申请号\n供应商发票号\n付款类别\n货款\n申请日期\n申请金额\n币种\n申请备注\n审批人\n选择审批人\n新增付款申请\n付款审批\n审批金额\n审批日期\n审批人\n付款账号\n审批备注\n审批付款\n付款申请列表\n申请号\t状态\t类别\t供应商\t发票号\t申请金额\t已付\n\n申请号\n\t\n状态\n\t\n类别\n\t\n供应商\n\t\n发票号\n\t\n申请金额\n\t\n已付\n\nPR-YTC3HZ\t已审批\t货款\tUIQA530 测试供应商 01\tUIQA532-INV-01\tCNY 61.20\tCNY 61.20",
+          "buttons": [
+            [
+              "67",
+              false
+            ],
+            [
+              "系统设置",
+              false
+            ],
+            [
+              "付款管理",
+              false
+            ],
+            [
+              "新增付款申请",
+              true
+            ],
+            [
+              "审批付款",
+              true
+            ],
+            [
+              "PR-YTC3HZ",
+              false
+            ]
+          ],
+          "tables": [
+            {
+              "heads": [
+                "申请号",
+                "状态",
+                "类别",
+                "供应商",
+                "发票号",
+                "申请金额",
+                "已付"
+              ],
+              "rows": [
+                "PR-YTC3HZ 已审批 货款 UIQA530 测试供应商 01 UIQA532-INV-01 CNY 61.20 CNY 61.20"
+              ],
+              "sorting": 0
+            }
+          ]
+        },
+        "form": null,
+        "shot": "screenshots/finance-payments-UIQA532-INV-01-result-390.png",
+        "matched": true
+      },
+      {
+        "code": "UIQA532-INV-02",
+        "action": "UIQA532-INV-02",
+        "line": "UIQA532-INV-02 未付款 UIQA530 测试供应商 02 PC-PXXF6Q CNY 67.43 CNY 0.00 CNY 67.43 -",
+        "after": {
+          "route": "/finance/payments/f5a027fc-f1b9-4cad-9a1a-dfe5a98c3d4f?returnTo=%2Ffinance%2Fpayments",
+          "size": [
+            390,
+            844
+          ],
+          "body": "业务模块\n\n付款管理\n67\n付款管理\n付款申请和审批\n当前发票\nUIQA532-INV-02\n状态\n未付款\n已付\nCNY 0.00\n未付\nCNY 67.43\n超付\nCNY 0.00\n付款申请新增\n付款申请号\n供应商发票号\n付款类别\n货款\n申请日期\n申请金额\n币种\n申请备注\n审批人\n选择审批人\n新增付款申请\n付款审批\n审批金额\n审批日期\n审批人\n付款账号\n审批备注\n审批付款\n付款申请列表\n申请号\t状态\t类别\t供应商\t发票号\t申请金额\t已付\n\n申请号\n\t\n状态\n\t\n类别\n\t\n供应商\n\t\n发票号\n\t\n申请金额\n\t\n已付\n\n\n\n暂无数据",
+          "buttons": [
+            [
+              "67",
+              false
+            ],
+            [
+              "系统设置",
+              false
+            ],
+            [
+              "付款管理",
+              false
+            ],
+            [
+              "新增付款申请",
+              true
+            ],
+            [
+              "审批付款",
+              true
+            ]
+          ],
+          "tables": [
+            {
+              "heads": [
+                "申请号",
+                "状态",
+                "类别",
+                "供应商",
+                "发票号",
+                "申请金额",
+                "已付"
+              ],
+              "rows": [],
+              "sorting": 0
+            }
+          ]
+        },
+        "form": null,
+        "shot": "screenshots/finance-payments-UIQA532-INV-02-result-390.png",
+        "matched": true
+      }
+    ],
+    "done": true
+  }
+]

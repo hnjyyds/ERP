@@ -1,0 +1,3582 @@
+[
+  {
+    "i": 0,
+    "code": "PC-PXXF6Q",
+    "token": "UIQA530-PC-02",
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:21:00.415Z",
+    "view": [
+      1440,
+      900
+    ],
+    "route": "/warehouse/inbound-orders",
+    "form": {
+      "text": "入库单生成和审批\n入库登记\n从入库计划生成\n采购订单号\nPC-PXXF6Q\n入库单\n入库模式\n正式入库\n入库日期\n仓库\n公司仓库\n库位\n经办人\n生成入库单\n提交和审批\n提交审批\n审批人\n验收审批员 / qa532review / 管理部\n审批日期\n审批入库",
+      "fields": [
+        [
+          "采购订单号",
+          "采购订单号",
+          "inbound-order-plan-id",
+          "search",
+          false,
+          "PC-PXXF6Q"
+        ],
+        [
+          "入库单",
+          null,
+          "inbound-order-code",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "入库模式",
+          null,
+          "inbound-order-mode",
+          "search",
+          false,
+          "正式入库"
+        ],
+        [
+          "入库日期",
+          null,
+          "inbound-order-date",
+          "date",
+          false,
+          "2026-12-12"
+        ],
+        [
+          "仓库",
+          "仓库",
+          "inbound-order-warehouse-name",
+          "search",
+          false,
+          "公司仓库"
+        ],
+        [
+          "库位",
+          null,
+          "inbound-order-location-name",
+          "text",
+          false,
+          "UIQA532-A01"
+        ],
+        [
+          "经办人",
+          null,
+          "inbound-order-operator",
+          "text",
+          false,
+          "UIQA532 模拟经办人"
+        ],
+        [
+          "审批人",
+          "审批人",
+          "inbound-order-reviewer",
+          "search",
+          true,
+          "验收审批员 / qa532review / 管理部"
+        ],
+        [
+          "审批日期",
+          null,
+          "inbound-order-approved-at",
+          "date",
+          false,
+          "2026-12-12"
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "生成入库单",
+          false,
+          "submit"
+        ],
+        [
+          "提交审批",
+          true,
+          "button"
+        ],
+        [
+          "审批入库",
+          true,
+          "submit"
+        ]
+      ]
+    },
+    "msg": [
+      "已生成入库单 XP-IN-QM2G2T"
+    ],
+    "after": {
+      "route": "/warehouse/inbound-orders?q=XP-IN-QM2G2T&contract=26f5b751-2bb2-41f8-90d3-ff755443ae60",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n入仓和库存确认\n65\n入库单\n1\n草稿\n1\n待审批\n0\n已审批\n0\n可用库存（库存查询）\n0.00\n待检库存（库存查询）\n0.00\n\n库存数量按库存搜索条件统计，不随单据筛选变化。\n\n已生成入库单 XP-IN-QM2G2T\n入库单\n入库搜索\n单据状态\n全部状态\n入库模式\n全部模式\n供应商\n输入供应商编号或名称\n采购合同\nPC-PXXF6Q\n查询\n生成/审批入库单\n入库单\t状态\t模式\t采购合同\t供应商\t入库日\t库位\t入口\n\n入库单\n\t\n状态\n\t\n模式\n\t\n采购合同\n\t\n供应商\n\t\n入库日\n\t\n库位\n\t\n入口\n\nXP-IN-QM2G2T\t草稿\t正式入库\tPC-PXXF6Q\tUIQA530 测试供应商 02\t2026-12-12\t公司仓库 / UIQA532-A01\t\n查看详情\n共 1 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "65",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "生成/审批入库单",
+          false
+        ],
+        [
+          "XP-IN-QM2G2T",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "入库单",
+            "状态",
+            "模式",
+            "采购合同",
+            "供应商",
+            "入库日",
+            "库位",
+            "入口"
+          ],
+          "rows": [
+            "XP-IN-QM2G2T 草稿 正式入库 PC-PXXF6Q UIQA530 测试供应商 02 2026-12-12 公司仓库 / UIQA532-A01 查看详情"
+          ],
+          "pager": "共 1 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "shot": "screenshots/draftin-0-1440.png",
+    "line": "XP-IN-QM2G2T 草稿 正式入库 PC-PXXF6Q UIQA530 测试供应商 02 2026-12-12 公司仓库 / UIQA532-A01 查看详情",
+    "id": "XP-IN-QM2G2T",
+    "done": true
+  },
+  {
+    "i": 1,
+    "code": "PC-5XG7QQ",
+    "token": "UIQA530-PC-03",
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:21:03.510Z",
+    "view": [
+      1440,
+      900
+    ],
+    "route": "/warehouse/inbound-orders",
+    "form": {
+      "text": "入库单生成和审批\n入库登记\n从入库计划生成\n采购订单号\nPC-5XG7QQ\n入库单\n入库模式\n正式入库\n入库日期\n仓库\n公司仓库\n库位\n经办人\n生成入库单\n提交和审批\n提交审批\n审批人\n请选择系统员工\n审批日期\n审批入库",
+      "fields": [
+        [
+          "采购订单号",
+          "采购订单号",
+          "inbound-order-plan-id",
+          "search",
+          false,
+          "PC-5XG7QQ"
+        ],
+        [
+          "入库单",
+          null,
+          "inbound-order-code",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "入库模式",
+          null,
+          "inbound-order-mode",
+          "search",
+          false,
+          "正式入库"
+        ],
+        [
+          "入库日期",
+          null,
+          "inbound-order-date",
+          "date",
+          false,
+          "2026-12-12"
+        ],
+        [
+          "仓库",
+          "仓库",
+          "inbound-order-warehouse-name",
+          "search",
+          false,
+          "公司仓库"
+        ],
+        [
+          "库位",
+          null,
+          "inbound-order-location-name",
+          "text",
+          false,
+          "UIQA532-A01"
+        ],
+        [
+          "经办人",
+          null,
+          "inbound-order-operator",
+          "text",
+          false,
+          "UIQA532 模拟经办人"
+        ],
+        [
+          "审批人",
+          "审批人",
+          "inbound-order-reviewer",
+          "search",
+          false,
+          "请选择系统员工"
+        ],
+        [
+          "审批日期",
+          null,
+          "inbound-order-approved-at",
+          "date",
+          false,
+          "2026-12-12"
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "生成入库单",
+          false,
+          "submit"
+        ],
+        [
+          "提交审批",
+          false,
+          "button"
+        ],
+        [
+          "审批入库",
+          true,
+          "submit"
+        ]
+      ]
+    },
+    "msg": [
+      "已生成入库单 XP-IN-9USZ8E"
+    ],
+    "after": {
+      "route": "/warehouse/inbound-orders?q=XP-IN-9USZ8E&contract=50be4f69-9b90-4826-b21f-42a15c79bd9c",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n入仓和库存确认\n65\n入库单\n1\n草稿\n1\n待审批\n0\n已审批\n0\n可用库存（库存查询）\n0.00\n待检库存（库存查询）\n0.00\n\n库存数量按库存搜索条件统计，不随单据筛选变化。\n\n已生成入库单 XP-IN-9USZ8E\n入库单\n入库搜索\n单据状态\n全部状态\n入库模式\n全部模式\n供应商\n输入供应商编号或名称\n采购合同\nPC-5XG7QQ\n查询\n生成/审批入库单\n入库单\t状态\t模式\t采购合同\t供应商\t入库日\t库位\t入口\n\n入库单\n\t\n状态\n\t\n模式\n\t\n采购合同\n\t\n供应商\n\t\n入库日\n\t\n库位\n\t\n入口\n\nXP-IN-9USZ8E\t草稿\t正式入库\tPC-5XG7QQ\tUIQA530 测试供应商 03\t2026-12-12\t公司仓库 / UIQA532-A01\t\n查看详情\n共 1 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "65",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "生成/审批入库单",
+          false
+        ],
+        [
+          "XP-IN-9USZ8E",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "入库单",
+            "状态",
+            "模式",
+            "采购合同",
+            "供应商",
+            "入库日",
+            "库位",
+            "入口"
+          ],
+          "rows": [
+            "XP-IN-9USZ8E 草稿 正式入库 PC-5XG7QQ UIQA530 测试供应商 03 2026-12-12 公司仓库 / UIQA532-A01 查看详情"
+          ],
+          "pager": "共 1 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "shot": "screenshots/draftin-1-1440.png",
+    "line": "XP-IN-9USZ8E 草稿 正式入库 PC-5XG7QQ UIQA530 测试供应商 03 2026-12-12 公司仓库 / UIQA532-A01 查看详情",
+    "id": "XP-IN-9USZ8E",
+    "done": true
+  },
+  {
+    "i": 2,
+    "code": "PC-BBCMSM",
+    "token": "UIQA530-PC-04",
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:21:06.824Z",
+    "view": [
+      1440,
+      900
+    ],
+    "route": "/warehouse/inbound-orders",
+    "form": {
+      "text": "入库单生成和审批\n入库登记\n从入库计划生成\n采购订单号\nPC-BBCMSM\n入库单\n入库模式\n正式入库\n入库日期\n仓库\n公司仓库\n库位\n经办人\n生成入库单\n提交和审批\n提交审批\n审批人\n请选择系统员工\n审批日期\n审批入库",
+      "fields": [
+        [
+          "采购订单号",
+          "采购订单号",
+          "inbound-order-plan-id",
+          "search",
+          false,
+          "PC-BBCMSM"
+        ],
+        [
+          "入库单",
+          null,
+          "inbound-order-code",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "入库模式",
+          null,
+          "inbound-order-mode",
+          "search",
+          false,
+          "正式入库"
+        ],
+        [
+          "入库日期",
+          null,
+          "inbound-order-date",
+          "date",
+          false,
+          "2026-12-12"
+        ],
+        [
+          "仓库",
+          "仓库",
+          "inbound-order-warehouse-name",
+          "search",
+          false,
+          "公司仓库"
+        ],
+        [
+          "库位",
+          null,
+          "inbound-order-location-name",
+          "text",
+          false,
+          "UIQA532-A01"
+        ],
+        [
+          "经办人",
+          null,
+          "inbound-order-operator",
+          "text",
+          false,
+          "UIQA532 模拟经办人"
+        ],
+        [
+          "审批人",
+          "审批人",
+          "inbound-order-reviewer",
+          "search",
+          false,
+          "请选择系统员工"
+        ],
+        [
+          "审批日期",
+          null,
+          "inbound-order-approved-at",
+          "date",
+          false,
+          "2026-12-12"
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "生成入库单",
+          false,
+          "submit"
+        ],
+        [
+          "提交审批",
+          false,
+          "button"
+        ],
+        [
+          "审批入库",
+          true,
+          "submit"
+        ]
+      ]
+    },
+    "msg": [
+      "已生成入库单 XP-IN-ZMW57P"
+    ],
+    "after": {
+      "route": "/warehouse/inbound-orders?q=XP-IN-ZMW57P&contract=57f0bb89-e2c3-4fd9-aaee-240b1fd57aaf",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n入仓和库存确认\n65\n入库单\n1\n草稿\n1\n待审批\n0\n已审批\n0\n可用库存（库存查询）\n0.00\n待检库存（库存查询）\n0.00\n\n库存数量按库存搜索条件统计，不随单据筛选变化。\n\n已生成入库单 XP-IN-ZMW57P\n入库单\n入库搜索\n单据状态\n全部状态\n入库模式\n全部模式\n供应商\n输入供应商编号或名称\n采购合同\nPC-BBCMSM\n查询\n生成/审批入库单\n入库单\t状态\t模式\t采购合同\t供应商\t入库日\t库位\t入口\n\n入库单\n\t\n状态\n\t\n模式\n\t\n采购合同\n\t\n供应商\n\t\n入库日\n\t\n库位\n\t\n入口\n\nXP-IN-ZMW57P\t草稿\t正式入库\tPC-BBCMSM\tUIQA530 测试供应商 04\t2026-12-12\t公司仓库 / UIQA532-A01\t\n查看详情\n共 1 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "65",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "生成/审批入库单",
+          false
+        ],
+        [
+          "XP-IN-ZMW57P",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "入库单",
+            "状态",
+            "模式",
+            "采购合同",
+            "供应商",
+            "入库日",
+            "库位",
+            "入口"
+          ],
+          "rows": [
+            "XP-IN-ZMW57P 草稿 正式入库 PC-BBCMSM UIQA530 测试供应商 04 2026-12-12 公司仓库 / UIQA532-A01 查看详情"
+          ],
+          "pager": "共 1 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "shot": "screenshots/draftin-2-1440.png",
+    "line": "XP-IN-ZMW57P 草稿 正式入库 PC-BBCMSM UIQA530 测试供应商 04 2026-12-12 公司仓库 / UIQA532-A01 查看详情",
+    "id": "XP-IN-ZMW57P",
+    "done": true
+  },
+  {
+    "i": 3,
+    "code": "PC-GP8QT2",
+    "token": "UIQA530-PC-05",
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:21:09.781Z",
+    "view": [
+      1440,
+      900
+    ],
+    "route": "/warehouse/inbound-orders",
+    "form": {
+      "text": "入库单生成和审批\n入库登记\n从入库计划生成\n采购订单号\nPC-GP8QT2\n入库单\n入库模式\n正式入库\n入库日期\n仓库\n公司仓库\n库位\n经办人\n生成入库单\n提交和审批\n提交审批\n审批人\n请选择系统员工\n审批日期\n审批入库",
+      "fields": [
+        [
+          "采购订单号",
+          "采购订单号",
+          "inbound-order-plan-id",
+          "search",
+          false,
+          "PC-GP8QT2"
+        ],
+        [
+          "入库单",
+          null,
+          "inbound-order-code",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "入库模式",
+          null,
+          "inbound-order-mode",
+          "search",
+          false,
+          "正式入库"
+        ],
+        [
+          "入库日期",
+          null,
+          "inbound-order-date",
+          "date",
+          false,
+          "2026-12-12"
+        ],
+        [
+          "仓库",
+          "仓库",
+          "inbound-order-warehouse-name",
+          "search",
+          false,
+          "公司仓库"
+        ],
+        [
+          "库位",
+          null,
+          "inbound-order-location-name",
+          "text",
+          false,
+          "UIQA532-A01"
+        ],
+        [
+          "经办人",
+          null,
+          "inbound-order-operator",
+          "text",
+          false,
+          "UIQA532 模拟经办人"
+        ],
+        [
+          "审批人",
+          "审批人",
+          "inbound-order-reviewer",
+          "search",
+          false,
+          "请选择系统员工"
+        ],
+        [
+          "审批日期",
+          null,
+          "inbound-order-approved-at",
+          "date",
+          false,
+          "2026-12-12"
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "生成入库单",
+          false,
+          "submit"
+        ],
+        [
+          "提交审批",
+          false,
+          "button"
+        ],
+        [
+          "审批入库",
+          true,
+          "submit"
+        ]
+      ]
+    },
+    "msg": [
+      "已生成入库单 XP-IN-STRB5J"
+    ],
+    "after": {
+      "route": "/warehouse/inbound-orders?q=XP-IN-STRB5J&contract=d42180d5-335c-42be-9384-cf20c3098fb2",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n入仓和库存确认\n65\n入库单\n1\n草稿\n1\n待审批\n0\n已审批\n0\n可用库存（库存查询）\n0.00\n待检库存（库存查询）\n0.00\n\n库存数量按库存搜索条件统计，不随单据筛选变化。\n\n已生成入库单 XP-IN-STRB5J\n入库单\n入库搜索\n单据状态\n全部状态\n入库模式\n全部模式\n供应商\n输入供应商编号或名称\n采购合同\nPC-GP8QT2\n查询\n生成/审批入库单\n入库单\t状态\t模式\t采购合同\t供应商\t入库日\t库位\t入口\n\n入库单\n\t\n状态\n\t\n模式\n\t\n采购合同\n\t\n供应商\n\t\n入库日\n\t\n库位\n\t\n入口\n\nXP-IN-STRB5J\t草稿\t正式入库\tPC-GP8QT2\tUIQA530 测试供应商 05\t2026-12-12\t公司仓库 / UIQA532-A01\t\n查看详情\n共 1 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "65",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "生成/审批入库单",
+          false
+        ],
+        [
+          "XP-IN-STRB5J",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "入库单",
+            "状态",
+            "模式",
+            "采购合同",
+            "供应商",
+            "入库日",
+            "库位",
+            "入口"
+          ],
+          "rows": [
+            "XP-IN-STRB5J 草稿 正式入库 PC-GP8QT2 UIQA530 测试供应商 05 2026-12-12 公司仓库 / UIQA532-A01 查看详情"
+          ],
+          "pager": "共 1 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "shot": "screenshots/draftin-3-1440.png",
+    "line": "XP-IN-STRB5J 草稿 正式入库 PC-GP8QT2 UIQA530 测试供应商 05 2026-12-12 公司仓库 / UIQA532-A01 查看详情",
+    "id": "XP-IN-STRB5J",
+    "done": true
+  },
+  {
+    "i": 4,
+    "code": "PC-N2W3UR",
+    "token": "UIQA530-PC-06",
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:21:12.688Z",
+    "view": [
+      1440,
+      900
+    ],
+    "route": "/warehouse/inbound-orders",
+    "form": {
+      "text": "入库单生成和审批\n入库登记\n从入库计划生成\n采购订单号\nPC-N2W3UR\n入库单\n入库模式\n正式入库\n入库日期\n仓库\n公司仓库\n库位\n经办人\n生成入库单\n提交和审批\n提交审批\n审批人\n请选择系统员工\n审批日期\n审批入库",
+      "fields": [
+        [
+          "采购订单号",
+          "采购订单号",
+          "inbound-order-plan-id",
+          "search",
+          false,
+          "PC-N2W3UR"
+        ],
+        [
+          "入库单",
+          null,
+          "inbound-order-code",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "入库模式",
+          null,
+          "inbound-order-mode",
+          "search",
+          false,
+          "正式入库"
+        ],
+        [
+          "入库日期",
+          null,
+          "inbound-order-date",
+          "date",
+          false,
+          "2026-12-12"
+        ],
+        [
+          "仓库",
+          "仓库",
+          "inbound-order-warehouse-name",
+          "search",
+          false,
+          "公司仓库"
+        ],
+        [
+          "库位",
+          null,
+          "inbound-order-location-name",
+          "text",
+          false,
+          "UIQA532-A01"
+        ],
+        [
+          "经办人",
+          null,
+          "inbound-order-operator",
+          "text",
+          false,
+          "UIQA532 模拟经办人"
+        ],
+        [
+          "审批人",
+          "审批人",
+          "inbound-order-reviewer",
+          "search",
+          false,
+          "请选择系统员工"
+        ],
+        [
+          "审批日期",
+          null,
+          "inbound-order-approved-at",
+          "date",
+          false,
+          "2026-12-12"
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "生成入库单",
+          false,
+          "submit"
+        ],
+        [
+          "提交审批",
+          false,
+          "button"
+        ],
+        [
+          "审批入库",
+          true,
+          "submit"
+        ]
+      ]
+    },
+    "msg": [
+      "已生成入库单 XP-IN-3D4AWZ"
+    ],
+    "after": {
+      "route": "/warehouse/inbound-orders?q=XP-IN-3D4AWZ&contract=2b131e7c-6335-4962-a0ab-fda1ade2f70b",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n入仓和库存确认\n65\n入库单\n1\n草稿\n1\n待审批\n0\n已审批\n0\n可用库存（库存查询）\n0.00\n待检库存（库存查询）\n0.00\n\n库存数量按库存搜索条件统计，不随单据筛选变化。\n\n已生成入库单 XP-IN-3D4AWZ\n入库单\n入库搜索\n单据状态\n全部状态\n入库模式\n全部模式\n供应商\n输入供应商编号或名称\n采购合同\nPC-N2W3UR\n查询\n生成/审批入库单\n入库单\t状态\t模式\t采购合同\t供应商\t入库日\t库位\t入口\n\n入库单\n\t\n状态\n\t\n模式\n\t\n采购合同\n\t\n供应商\n\t\n入库日\n\t\n库位\n\t\n入口\n\nXP-IN-3D4AWZ\t草稿\t正式入库\tPC-N2W3UR\tUIQA530 测试供应商 06\t2026-12-12\t公司仓库 / UIQA532-A01\t\n查看详情\n共 1 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "65",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "生成/审批入库单",
+          false
+        ],
+        [
+          "XP-IN-3D4AWZ",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "入库单",
+            "状态",
+            "模式",
+            "采购合同",
+            "供应商",
+            "入库日",
+            "库位",
+            "入口"
+          ],
+          "rows": [
+            "XP-IN-3D4AWZ 草稿 正式入库 PC-N2W3UR UIQA530 测试供应商 06 2026-12-12 公司仓库 / UIQA532-A01 查看详情"
+          ],
+          "pager": "共 1 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "shot": "screenshots/draftin-4-1440.png",
+    "line": "XP-IN-3D4AWZ 草稿 正式入库 PC-N2W3UR UIQA530 测试供应商 06 2026-12-12 公司仓库 / UIQA532-A01 查看详情",
+    "id": "XP-IN-3D4AWZ",
+    "done": true
+  },
+  {
+    "i": 5,
+    "code": "PC-MKS8R5",
+    "token": "UIQA530-PC-07",
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:21:15.595Z",
+    "view": [
+      1440,
+      900
+    ],
+    "route": "/warehouse/inbound-orders",
+    "form": {
+      "text": "入库单生成和审批\n入库登记\n从入库计划生成\n采购订单号\nPC-MKS8R5\n入库单\n入库模式\n正式入库\n入库日期\n仓库\n公司仓库\n库位\n经办人\n生成入库单\n提交和审批\n提交审批\n审批人\n请选择系统员工\n审批日期\n审批入库",
+      "fields": [
+        [
+          "采购订单号",
+          "采购订单号",
+          "inbound-order-plan-id",
+          "search",
+          false,
+          "PC-MKS8R5"
+        ],
+        [
+          "入库单",
+          null,
+          "inbound-order-code",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "入库模式",
+          null,
+          "inbound-order-mode",
+          "search",
+          false,
+          "正式入库"
+        ],
+        [
+          "入库日期",
+          null,
+          "inbound-order-date",
+          "date",
+          false,
+          "2026-12-12"
+        ],
+        [
+          "仓库",
+          "仓库",
+          "inbound-order-warehouse-name",
+          "search",
+          false,
+          "公司仓库"
+        ],
+        [
+          "库位",
+          null,
+          "inbound-order-location-name",
+          "text",
+          false,
+          "UIQA532-A01"
+        ],
+        [
+          "经办人",
+          null,
+          "inbound-order-operator",
+          "text",
+          false,
+          "UIQA532 模拟经办人"
+        ],
+        [
+          "审批人",
+          "审批人",
+          "inbound-order-reviewer",
+          "search",
+          false,
+          "请选择系统员工"
+        ],
+        [
+          "审批日期",
+          null,
+          "inbound-order-approved-at",
+          "date",
+          false,
+          "2026-12-12"
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "生成入库单",
+          false,
+          "submit"
+        ],
+        [
+          "提交审批",
+          false,
+          "button"
+        ],
+        [
+          "审批入库",
+          true,
+          "submit"
+        ]
+      ]
+    },
+    "msg": [
+      "已生成入库单 XP-IN-5SXZTA"
+    ],
+    "after": {
+      "route": "/warehouse/inbound-orders?q=XP-IN-5SXZTA&contract=a9bba0e6-3bc6-4a91-a6fd-230ecaf4ca31",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n入仓和库存确认\n65\n入库单\n1\n草稿\n1\n待审批\n0\n已审批\n0\n可用库存（库存查询）\n0.00\n待检库存（库存查询）\n0.00\n\n库存数量按库存搜索条件统计，不随单据筛选变化。\n\n已生成入库单 XP-IN-5SXZTA\n入库单\n入库搜索\n单据状态\n全部状态\n入库模式\n全部模式\n供应商\n输入供应商编号或名称\n采购合同\nPC-MKS8R5\n查询\n生成/审批入库单\n入库单\t状态\t模式\t采购合同\t供应商\t入库日\t库位\t入口\n\n入库单\n\t\n状态\n\t\n模式\n\t\n采购合同\n\t\n供应商\n\t\n入库日\n\t\n库位\n\t\n入口\n\nXP-IN-5SXZTA\t草稿\t正式入库\tPC-MKS8R5\tUIQA530 测试供应商 07\t2026-12-12\t公司仓库 / UIQA532-A01\t\n查看详情\n共 1 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "65",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "生成/审批入库单",
+          false
+        ],
+        [
+          "XP-IN-5SXZTA",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "入库单",
+            "状态",
+            "模式",
+            "采购合同",
+            "供应商",
+            "入库日",
+            "库位",
+            "入口"
+          ],
+          "rows": [
+            "XP-IN-5SXZTA 草稿 正式入库 PC-MKS8R5 UIQA530 测试供应商 07 2026-12-12 公司仓库 / UIQA532-A01 查看详情"
+          ],
+          "pager": "共 1 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "shot": "screenshots/draftin-5-1440.png",
+    "line": "XP-IN-5SXZTA 草稿 正式入库 PC-MKS8R5 UIQA530 测试供应商 07 2026-12-12 公司仓库 / UIQA532-A01 查看详情",
+    "id": "XP-IN-5SXZTA",
+    "done": true
+  },
+  {
+    "i": 6,
+    "code": "PC-CY8QJB",
+    "token": "UIQA530-PC-08",
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:21:18.725Z",
+    "view": [
+      1440,
+      900
+    ],
+    "route": "/warehouse/inbound-orders",
+    "form": {
+      "text": "入库单生成和审批\n入库登记\n从入库计划生成\n采购订单号\nPC-CY8QJB\n入库单\n入库模式\n正式入库\n入库日期\n仓库\n公司仓库\n库位\n经办人\n生成入库单\n提交和审批\n提交审批\n审批人\n请选择系统员工\n审批日期\n审批入库",
+      "fields": [
+        [
+          "采购订单号",
+          "采购订单号",
+          "inbound-order-plan-id",
+          "search",
+          false,
+          "PC-CY8QJB"
+        ],
+        [
+          "入库单",
+          null,
+          "inbound-order-code",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "入库模式",
+          null,
+          "inbound-order-mode",
+          "search",
+          false,
+          "正式入库"
+        ],
+        [
+          "入库日期",
+          null,
+          "inbound-order-date",
+          "date",
+          false,
+          "2026-12-12"
+        ],
+        [
+          "仓库",
+          "仓库",
+          "inbound-order-warehouse-name",
+          "search",
+          false,
+          "公司仓库"
+        ],
+        [
+          "库位",
+          null,
+          "inbound-order-location-name",
+          "text",
+          false,
+          "UIQA532-A01"
+        ],
+        [
+          "经办人",
+          null,
+          "inbound-order-operator",
+          "text",
+          false,
+          "UIQA532 模拟经办人"
+        ],
+        [
+          "审批人",
+          "审批人",
+          "inbound-order-reviewer",
+          "search",
+          false,
+          "请选择系统员工"
+        ],
+        [
+          "审批日期",
+          null,
+          "inbound-order-approved-at",
+          "date",
+          false,
+          "2026-12-12"
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "生成入库单",
+          false,
+          "submit"
+        ],
+        [
+          "提交审批",
+          false,
+          "button"
+        ],
+        [
+          "审批入库",
+          true,
+          "submit"
+        ]
+      ]
+    },
+    "msg": [
+      "已生成入库单 XP-IN-MTGGJ5"
+    ],
+    "after": {
+      "route": "/warehouse/inbound-orders?q=XP-IN-MTGGJ5&contract=9b1287da-e92e-4c1c-b35e-5c47ec983ef8",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n入仓和库存确认\n65\n入库单\n1\n草稿\n1\n待审批\n0\n已审批\n0\n可用库存（库存查询）\n0.00\n待检库存（库存查询）\n0.00\n\n库存数量按库存搜索条件统计，不随单据筛选变化。\n\n已生成入库单 XP-IN-MTGGJ5\n入库单\n入库搜索\n单据状态\n全部状态\n入库模式\n全部模式\n供应商\n输入供应商编号或名称\n采购合同\nPC-CY8QJB\n查询\n生成/审批入库单\n入库单\t状态\t模式\t采购合同\t供应商\t入库日\t库位\t入口\n\n入库单\n\t\n状态\n\t\n模式\n\t\n采购合同\n\t\n供应商\n\t\n入库日\n\t\n库位\n\t\n入口\n\nXP-IN-MTGGJ5\t草稿\t正式入库\tPC-CY8QJB\tUIQA530 测试供应商 08\t2026-12-12\t公司仓库 / UIQA532-A01\t\n查看详情\n共 1 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "65",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "生成/审批入库单",
+          false
+        ],
+        [
+          "XP-IN-MTGGJ5",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "入库单",
+            "状态",
+            "模式",
+            "采购合同",
+            "供应商",
+            "入库日",
+            "库位",
+            "入口"
+          ],
+          "rows": [
+            "XP-IN-MTGGJ5 草稿 正式入库 PC-CY8QJB UIQA530 测试供应商 08 2026-12-12 公司仓库 / UIQA532-A01 查看详情"
+          ],
+          "pager": "共 1 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "shot": "screenshots/draftin-6-1440.png",
+    "line": "XP-IN-MTGGJ5 草稿 正式入库 PC-CY8QJB UIQA530 测试供应商 08 2026-12-12 公司仓库 / UIQA532-A01 查看详情",
+    "id": "XP-IN-MTGGJ5",
+    "done": true
+  },
+  {
+    "i": 7,
+    "code": "PC-RZJ7B2",
+    "token": "UIQA530-PC-09",
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:21:21.742Z",
+    "view": [
+      1440,
+      900
+    ],
+    "route": "/warehouse/inbound-orders",
+    "form": {
+      "text": "入库单生成和审批\n入库登记\n从入库计划生成\n采购订单号\nPC-RZJ7B2\n入库单\n入库模式\n正式入库\n入库日期\n仓库\n公司仓库\n库位\n经办人\n生成入库单\n提交和审批\n提交审批\n审批人\n请选择系统员工\n审批日期\n审批入库",
+      "fields": [
+        [
+          "采购订单号",
+          "采购订单号",
+          "inbound-order-plan-id",
+          "search",
+          false,
+          "PC-RZJ7B2"
+        ],
+        [
+          "入库单",
+          null,
+          "inbound-order-code",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "入库模式",
+          null,
+          "inbound-order-mode",
+          "search",
+          false,
+          "正式入库"
+        ],
+        [
+          "入库日期",
+          null,
+          "inbound-order-date",
+          "date",
+          false,
+          "2026-12-12"
+        ],
+        [
+          "仓库",
+          "仓库",
+          "inbound-order-warehouse-name",
+          "search",
+          false,
+          "公司仓库"
+        ],
+        [
+          "库位",
+          null,
+          "inbound-order-location-name",
+          "text",
+          false,
+          "UIQA532-A01"
+        ],
+        [
+          "经办人",
+          null,
+          "inbound-order-operator",
+          "text",
+          false,
+          "UIQA532 模拟经办人"
+        ],
+        [
+          "审批人",
+          "审批人",
+          "inbound-order-reviewer",
+          "search",
+          false,
+          "请选择系统员工"
+        ],
+        [
+          "审批日期",
+          null,
+          "inbound-order-approved-at",
+          "date",
+          false,
+          "2026-12-12"
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "生成入库单",
+          false,
+          "submit"
+        ],
+        [
+          "提交审批",
+          false,
+          "button"
+        ],
+        [
+          "审批入库",
+          true,
+          "submit"
+        ]
+      ]
+    },
+    "msg": [
+      "已生成入库单 XP-IN-2SRUWS"
+    ],
+    "after": {
+      "route": "/warehouse/inbound-orders?q=XP-IN-2SRUWS&contract=bf8a20c9-7e9c-41c2-a97b-ddf00b22deb2",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n入仓和库存确认\n65\n入库单\n1\n草稿\n1\n待审批\n0\n已审批\n0\n可用库存（库存查询）\n0.00\n待检库存（库存查询）\n0.00\n\n库存数量按库存搜索条件统计，不随单据筛选变化。\n\n已生成入库单 XP-IN-2SRUWS\n入库单\n入库搜索\n单据状态\n全部状态\n入库模式\n全部模式\n供应商\n输入供应商编号或名称\n采购合同\nPC-RZJ7B2\n查询\n生成/审批入库单\n入库单\t状态\t模式\t采购合同\t供应商\t入库日\t库位\t入口\n\n入库单\n\t\n状态\n\t\n模式\n\t\n采购合同\n\t\n供应商\n\t\n入库日\n\t\n库位\n\t\n入口\n\nXP-IN-2SRUWS\t草稿\t正式入库\tPC-RZJ7B2\tUIQA530 测试供应商 09\t2026-12-12\t公司仓库 / UIQA532-A01\t\n查看详情\n共 1 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "65",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "生成/审批入库单",
+          false
+        ],
+        [
+          "XP-IN-2SRUWS",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "入库单",
+            "状态",
+            "模式",
+            "采购合同",
+            "供应商",
+            "入库日",
+            "库位",
+            "入口"
+          ],
+          "rows": [
+            "XP-IN-2SRUWS 草稿 正式入库 PC-RZJ7B2 UIQA530 测试供应商 09 2026-12-12 公司仓库 / UIQA532-A01 查看详情"
+          ],
+          "pager": "共 1 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "shot": "screenshots/draftin-7-1440.png",
+    "line": "XP-IN-2SRUWS 草稿 正式入库 PC-RZJ7B2 UIQA530 测试供应商 09 2026-12-12 公司仓库 / UIQA532-A01 查看详情",
+    "id": "XP-IN-2SRUWS",
+    "done": true
+  },
+  {
+    "i": 8,
+    "code": "PC-8NZT9K",
+    "token": "UIQA530-PC-10",
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:21:25.128Z",
+    "view": [
+      1440,
+      900
+    ],
+    "route": "/warehouse/inbound-orders",
+    "form": {
+      "text": "入库单生成和审批\n入库登记\n从入库计划生成\n采购订单号\nPC-8NZT9K\n入库单\n入库模式\n正式入库\n入库日期\n仓库\n公司仓库\n库位\n经办人\n生成入库单\n提交和审批\n提交审批\n审批人\n请选择系统员工\n审批日期\n审批入库",
+      "fields": [
+        [
+          "采购订单号",
+          "采购订单号",
+          "inbound-order-plan-id",
+          "search",
+          false,
+          "PC-8NZT9K"
+        ],
+        [
+          "入库单",
+          null,
+          "inbound-order-code",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "入库模式",
+          null,
+          "inbound-order-mode",
+          "search",
+          false,
+          "正式入库"
+        ],
+        [
+          "入库日期",
+          null,
+          "inbound-order-date",
+          "date",
+          false,
+          "2026-12-12"
+        ],
+        [
+          "仓库",
+          "仓库",
+          "inbound-order-warehouse-name",
+          "search",
+          false,
+          "公司仓库"
+        ],
+        [
+          "库位",
+          null,
+          "inbound-order-location-name",
+          "text",
+          false,
+          "UIQA532-A01"
+        ],
+        [
+          "经办人",
+          null,
+          "inbound-order-operator",
+          "text",
+          false,
+          "UIQA532 模拟经办人"
+        ],
+        [
+          "审批人",
+          "审批人",
+          "inbound-order-reviewer",
+          "search",
+          false,
+          "请选择系统员工"
+        ],
+        [
+          "审批日期",
+          null,
+          "inbound-order-approved-at",
+          "date",
+          false,
+          "2026-12-12"
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "生成入库单",
+          false,
+          "submit"
+        ],
+        [
+          "提交审批",
+          false,
+          "button"
+        ],
+        [
+          "审批入库",
+          true,
+          "submit"
+        ]
+      ]
+    },
+    "msg": [
+      "已生成入库单 XP-IN-BJ3XVN"
+    ],
+    "after": {
+      "route": "/warehouse/inbound-orders?q=XP-IN-BJ3XVN&contract=5abd5ad9-647c-4ab4-8052-5b10307073e7",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n入仓和库存确认\n65\n入库单\n1\n草稿\n1\n待审批\n0\n已审批\n0\n可用库存（库存查询）\n0.00\n待检库存（库存查询）\n0.00\n\n库存数量按库存搜索条件统计，不随单据筛选变化。\n\n已生成入库单 XP-IN-BJ3XVN\n入库单\n入库搜索\n单据状态\n全部状态\n入库模式\n全部模式\n供应商\n输入供应商编号或名称\n采购合同\nPC-8NZT9K\n查询\n生成/审批入库单\n入库单\t状态\t模式\t采购合同\t供应商\t入库日\t库位\t入口\n\n入库单\n\t\n状态\n\t\n模式\n\t\n采购合同\n\t\n供应商\n\t\n入库日\n\t\n库位\n\t\n入口\n\nXP-IN-BJ3XVN\t草稿\t正式入库\tPC-8NZT9K\tUIQA530 测试供应商 10\t2026-12-12\t公司仓库 / UIQA532-A01\t\n查看详情\n共 1 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "65",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "生成/审批入库单",
+          false
+        ],
+        [
+          "XP-IN-BJ3XVN",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "入库单",
+            "状态",
+            "模式",
+            "采购合同",
+            "供应商",
+            "入库日",
+            "库位",
+            "入口"
+          ],
+          "rows": [
+            "XP-IN-BJ3XVN 草稿 正式入库 PC-8NZT9K UIQA530 测试供应商 10 2026-12-12 公司仓库 / UIQA532-A01 查看详情"
+          ],
+          "pager": "共 1 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "shot": "screenshots/draftin-8-1440.png",
+    "line": "XP-IN-BJ3XVN 草稿 正式入库 PC-8NZT9K UIQA530 测试供应商 10 2026-12-12 公司仓库 / UIQA532-A01 查看详情",
+    "id": "XP-IN-BJ3XVN",
+    "done": true
+  },
+  {
+    "i": 9,
+    "code": "PC-GJ2EE2",
+    "token": "UIQA530-PC-11",
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:21:28.079Z",
+    "view": [
+      1440,
+      900
+    ],
+    "route": "/warehouse/inbound-orders",
+    "form": {
+      "text": "入库单生成和审批\n入库登记\n从入库计划生成\n采购订单号\nPC-GJ2EE2\n入库单\n入库模式\n正式入库\n入库日期\n仓库\n公司仓库\n库位\n经办人\n生成入库单\n提交和审批\n提交审批\n审批人\n请选择系统员工\n审批日期\n审批入库",
+      "fields": [
+        [
+          "采购订单号",
+          "采购订单号",
+          "inbound-order-plan-id",
+          "search",
+          false,
+          "PC-GJ2EE2"
+        ],
+        [
+          "入库单",
+          null,
+          "inbound-order-code",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "入库模式",
+          null,
+          "inbound-order-mode",
+          "search",
+          false,
+          "正式入库"
+        ],
+        [
+          "入库日期",
+          null,
+          "inbound-order-date",
+          "date",
+          false,
+          "2026-12-12"
+        ],
+        [
+          "仓库",
+          "仓库",
+          "inbound-order-warehouse-name",
+          "search",
+          false,
+          "公司仓库"
+        ],
+        [
+          "库位",
+          null,
+          "inbound-order-location-name",
+          "text",
+          false,
+          "UIQA532-A01"
+        ],
+        [
+          "经办人",
+          null,
+          "inbound-order-operator",
+          "text",
+          false,
+          "UIQA532 模拟经办人"
+        ],
+        [
+          "审批人",
+          "审批人",
+          "inbound-order-reviewer",
+          "search",
+          false,
+          "请选择系统员工"
+        ],
+        [
+          "审批日期",
+          null,
+          "inbound-order-approved-at",
+          "date",
+          false,
+          "2026-12-12"
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "生成入库单",
+          false,
+          "submit"
+        ],
+        [
+          "提交审批",
+          false,
+          "button"
+        ],
+        [
+          "审批入库",
+          true,
+          "submit"
+        ]
+      ]
+    },
+    "msg": [
+      "已生成入库单 XP-IN-2NTQKW"
+    ],
+    "after": {
+      "route": "/warehouse/inbound-orders?q=XP-IN-2NTQKW&contract=8db0b9a5-8a71-4b12-a38a-971484350174",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n入仓和库存确认\n65\n入库单\n1\n草稿\n1\n待审批\n0\n已审批\n0\n可用库存（库存查询）\n0.00\n待检库存（库存查询）\n0.00\n\n库存数量按库存搜索条件统计，不随单据筛选变化。\n\n已生成入库单 XP-IN-2NTQKW\n入库单\n入库搜索\n单据状态\n全部状态\n入库模式\n全部模式\n供应商\n输入供应商编号或名称\n采购合同\nPC-GJ2EE2\n查询\n生成/审批入库单\n入库单\t状态\t模式\t采购合同\t供应商\t入库日\t库位\t入口\n\n入库单\n\t\n状态\n\t\n模式\n\t\n采购合同\n\t\n供应商\n\t\n入库日\n\t\n库位\n\t\n入口\n\nXP-IN-2NTQKW\t草稿\t正式入库\tPC-GJ2EE2\tUIQA530 测试供应商 11\t2026-12-12\t公司仓库 / UIQA532-A01\t\n查看详情\n共 1 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "65",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "生成/审批入库单",
+          false
+        ],
+        [
+          "XP-IN-2NTQKW",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "入库单",
+            "状态",
+            "模式",
+            "采购合同",
+            "供应商",
+            "入库日",
+            "库位",
+            "入口"
+          ],
+          "rows": [
+            "XP-IN-2NTQKW 草稿 正式入库 PC-GJ2EE2 UIQA530 测试供应商 11 2026-12-12 公司仓库 / UIQA532-A01 查看详情"
+          ],
+          "pager": "共 1 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "shot": "screenshots/draftin-9-1440.png",
+    "line": "XP-IN-2NTQKW 草稿 正式入库 PC-GJ2EE2 UIQA530 测试供应商 11 2026-12-12 公司仓库 / UIQA532-A01 查看详情",
+    "id": "XP-IN-2NTQKW",
+    "done": true
+  },
+  {
+    "i": 10,
+    "code": "PC-26N6PV",
+    "token": "UIQA530-PC-12",
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:21:31.114Z",
+    "view": [
+      1440,
+      900
+    ],
+    "route": "/warehouse/inbound-orders",
+    "form": {
+      "text": "入库单生成和审批\n入库登记\n从入库计划生成\n采购订单号\nPC-26N6PV\n入库单\n入库模式\n正式入库\n入库日期\n仓库\n公司仓库\n库位\n经办人\n生成入库单\n提交和审批\n提交审批\n审批人\n请选择系统员工\n审批日期\n审批入库",
+      "fields": [
+        [
+          "采购订单号",
+          "采购订单号",
+          "inbound-order-plan-id",
+          "search",
+          false,
+          "PC-26N6PV"
+        ],
+        [
+          "入库单",
+          null,
+          "inbound-order-code",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "入库模式",
+          null,
+          "inbound-order-mode",
+          "search",
+          false,
+          "正式入库"
+        ],
+        [
+          "入库日期",
+          null,
+          "inbound-order-date",
+          "date",
+          false,
+          "2026-12-12"
+        ],
+        [
+          "仓库",
+          "仓库",
+          "inbound-order-warehouse-name",
+          "search",
+          false,
+          "公司仓库"
+        ],
+        [
+          "库位",
+          null,
+          "inbound-order-location-name",
+          "text",
+          false,
+          "UIQA532-A01"
+        ],
+        [
+          "经办人",
+          null,
+          "inbound-order-operator",
+          "text",
+          false,
+          "UIQA532 模拟经办人"
+        ],
+        [
+          "审批人",
+          "审批人",
+          "inbound-order-reviewer",
+          "search",
+          false,
+          "请选择系统员工"
+        ],
+        [
+          "审批日期",
+          null,
+          "inbound-order-approved-at",
+          "date",
+          false,
+          "2026-12-12"
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "生成入库单",
+          false,
+          "submit"
+        ],
+        [
+          "提交审批",
+          false,
+          "button"
+        ],
+        [
+          "审批入库",
+          true,
+          "submit"
+        ]
+      ]
+    },
+    "msg": [
+      "已生成入库单 XP-IN-QTEDT7"
+    ],
+    "after": {
+      "route": "/warehouse/inbound-orders?q=XP-IN-QTEDT7&contract=082ac861-1e4f-481f-996f-2753a70c1d54",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n入仓和库存确认\n65\n入库单\n1\n草稿\n1\n待审批\n0\n已审批\n0\n可用库存（库存查询）\n0.00\n待检库存（库存查询）\n0.00\n\n库存数量按库存搜索条件统计，不随单据筛选变化。\n\n已生成入库单 XP-IN-QTEDT7\n入库单\n入库搜索\n单据状态\n全部状态\n入库模式\n全部模式\n供应商\n输入供应商编号或名称\n采购合同\nPC-26N6PV\n查询\n生成/审批入库单\n入库单\t状态\t模式\t采购合同\t供应商\t入库日\t库位\t入口\n\n入库单\n\t\n状态\n\t\n模式\n\t\n采购合同\n\t\n供应商\n\t\n入库日\n\t\n库位\n\t\n入口\n\nXP-IN-QTEDT7\t草稿\t正式入库\tPC-26N6PV\tUIQA530 测试供应商 12\t2026-12-12\t公司仓库 / UIQA532-A01\t\n查看详情\n共 1 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "65",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "生成/审批入库单",
+          false
+        ],
+        [
+          "XP-IN-QTEDT7",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "入库单",
+            "状态",
+            "模式",
+            "采购合同",
+            "供应商",
+            "入库日",
+            "库位",
+            "入口"
+          ],
+          "rows": [
+            "XP-IN-QTEDT7 草稿 正式入库 PC-26N6PV UIQA530 测试供应商 12 2026-12-12 公司仓库 / UIQA532-A01 查看详情"
+          ],
+          "pager": "共 1 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "shot": "screenshots/draftin-10-1440.png",
+    "line": "XP-IN-QTEDT7 草稿 正式入库 PC-26N6PV UIQA530 测试供应商 12 2026-12-12 公司仓库 / UIQA532-A01 查看详情",
+    "id": "XP-IN-QTEDT7",
+    "done": true
+  },
+  {
+    "i": 11,
+    "code": "PC-VX8QC4",
+    "token": "UIQA530-PC-13",
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:21:34.080Z",
+    "view": [
+      1440,
+      900
+    ],
+    "route": "/warehouse/inbound-orders",
+    "form": {
+      "text": "入库单生成和审批\n入库登记\n从入库计划生成\n采购订单号\nPC-VX8QC4\n入库单\n入库模式\n正式入库\n入库日期\n仓库\n公司仓库\n库位\n经办人\n生成入库单\n提交和审批\n提交审批\n审批人\n请选择系统员工\n审批日期\n审批入库",
+      "fields": [
+        [
+          "采购订单号",
+          "采购订单号",
+          "inbound-order-plan-id",
+          "search",
+          false,
+          "PC-VX8QC4"
+        ],
+        [
+          "入库单",
+          null,
+          "inbound-order-code",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "入库模式",
+          null,
+          "inbound-order-mode",
+          "search",
+          false,
+          "正式入库"
+        ],
+        [
+          "入库日期",
+          null,
+          "inbound-order-date",
+          "date",
+          false,
+          "2026-12-12"
+        ],
+        [
+          "仓库",
+          "仓库",
+          "inbound-order-warehouse-name",
+          "search",
+          false,
+          "公司仓库"
+        ],
+        [
+          "库位",
+          null,
+          "inbound-order-location-name",
+          "text",
+          false,
+          "UIQA532-A01"
+        ],
+        [
+          "经办人",
+          null,
+          "inbound-order-operator",
+          "text",
+          false,
+          "UIQA532 模拟经办人"
+        ],
+        [
+          "审批人",
+          "审批人",
+          "inbound-order-reviewer",
+          "search",
+          false,
+          "请选择系统员工"
+        ],
+        [
+          "审批日期",
+          null,
+          "inbound-order-approved-at",
+          "date",
+          false,
+          "2026-12-12"
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "生成入库单",
+          false,
+          "submit"
+        ],
+        [
+          "提交审批",
+          false,
+          "button"
+        ],
+        [
+          "审批入库",
+          true,
+          "submit"
+        ]
+      ]
+    },
+    "msg": [
+      "已生成入库单 XP-IN-4QKU5B"
+    ],
+    "after": {
+      "route": "/warehouse/inbound-orders?q=XP-IN-4QKU5B&contract=7a87a070-3fed-48f7-af7b-58dbd3370646",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n入仓和库存确认\n65\n入库单\n1\n草稿\n1\n待审批\n0\n已审批\n0\n可用库存（库存查询）\n0.00\n待检库存（库存查询）\n0.00\n\n库存数量按库存搜索条件统计，不随单据筛选变化。\n\n已生成入库单 XP-IN-4QKU5B\n入库单\n入库搜索\n单据状态\n全部状态\n入库模式\n全部模式\n供应商\n输入供应商编号或名称\n采购合同\nPC-VX8QC4\n查询\n生成/审批入库单\n入库单\t状态\t模式\t采购合同\t供应商\t入库日\t库位\t入口\n\n入库单\n\t\n状态\n\t\n模式\n\t\n采购合同\n\t\n供应商\n\t\n入库日\n\t\n库位\n\t\n入口\n\nXP-IN-4QKU5B\t草稿\t正式入库\tPC-VX8QC4\tUIQA530 测试供应商 13\t2026-12-12\t公司仓库 / UIQA532-A01\t\n查看详情\n共 1 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "65",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "生成/审批入库单",
+          false
+        ],
+        [
+          "XP-IN-4QKU5B",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "入库单",
+            "状态",
+            "模式",
+            "采购合同",
+            "供应商",
+            "入库日",
+            "库位",
+            "入口"
+          ],
+          "rows": [
+            "XP-IN-4QKU5B 草稿 正式入库 PC-VX8QC4 UIQA530 测试供应商 13 2026-12-12 公司仓库 / UIQA532-A01 查看详情"
+          ],
+          "pager": "共 1 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "shot": "screenshots/draftin-11-1440.png",
+    "line": "XP-IN-4QKU5B 草稿 正式入库 PC-VX8QC4 UIQA530 测试供应商 13 2026-12-12 公司仓库 / UIQA532-A01 查看详情",
+    "id": "XP-IN-4QKU5B",
+    "done": true
+  },
+  {
+    "i": 12,
+    "code": "PC-ZFDYJU",
+    "token": "UIQA530-PC-14",
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:21:37.103Z",
+    "view": [
+      1440,
+      900
+    ],
+    "route": "/warehouse/inbound-orders",
+    "form": {
+      "text": "入库单生成和审批\n入库登记\n从入库计划生成\n采购订单号\nPC-ZFDYJU\n入库单\n入库模式\n正式入库\n入库日期\n仓库\n公司仓库\n库位\n经办人\n生成入库单\n提交和审批\n提交审批\n审批人\n请选择系统员工\n审批日期\n审批入库",
+      "fields": [
+        [
+          "采购订单号",
+          "采购订单号",
+          "inbound-order-plan-id",
+          "search",
+          false,
+          "PC-ZFDYJU"
+        ],
+        [
+          "入库单",
+          null,
+          "inbound-order-code",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "入库模式",
+          null,
+          "inbound-order-mode",
+          "search",
+          false,
+          "正式入库"
+        ],
+        [
+          "入库日期",
+          null,
+          "inbound-order-date",
+          "date",
+          false,
+          "2026-12-12"
+        ],
+        [
+          "仓库",
+          "仓库",
+          "inbound-order-warehouse-name",
+          "search",
+          false,
+          "公司仓库"
+        ],
+        [
+          "库位",
+          null,
+          "inbound-order-location-name",
+          "text",
+          false,
+          "UIQA532-A01"
+        ],
+        [
+          "经办人",
+          null,
+          "inbound-order-operator",
+          "text",
+          false,
+          "UIQA532 模拟经办人"
+        ],
+        [
+          "审批人",
+          "审批人",
+          "inbound-order-reviewer",
+          "search",
+          false,
+          "请选择系统员工"
+        ],
+        [
+          "审批日期",
+          null,
+          "inbound-order-approved-at",
+          "date",
+          false,
+          "2026-12-12"
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "生成入库单",
+          false,
+          "submit"
+        ],
+        [
+          "提交审批",
+          false,
+          "button"
+        ],
+        [
+          "审批入库",
+          true,
+          "submit"
+        ]
+      ]
+    },
+    "msg": [
+      "已生成入库单 XP-IN-6Y9B9K"
+    ],
+    "after": {
+      "route": "/warehouse/inbound-orders?q=XP-IN-6Y9B9K&contract=e9f60622-605f-41ce-8c95-3bcc35f7ec3d",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n入仓和库存确认\n65\n入库单\n1\n草稿\n1\n待审批\n0\n已审批\n0\n可用库存（库存查询）\n0.00\n待检库存（库存查询）\n0.00\n\n库存数量按库存搜索条件统计，不随单据筛选变化。\n\n已生成入库单 XP-IN-6Y9B9K\n入库单\n入库搜索\n单据状态\n全部状态\n入库模式\n全部模式\n供应商\n输入供应商编号或名称\n采购合同\ne9f60622-605f-41ce-8c95-3bcc35f7ec3d\n查询\n生成/审批入库单\n入库单\t状态\t模式\t采购合同\t供应商\t入库日\t库位\t入口\n\n入库单\n\t\n状态\n\t\n模式\n\t\n采购合同\n\t\n供应商\n\t\n入库日\n\t\n库位\n\t\n入口\n\nXP-IN-6Y9B9K\t草稿\t正式入库\tPC-ZFDYJU\tUIQA530 测试供应商 14\t2026-12-12\t公司仓库 / UIQA532-A01\t\n查看详情\n共 1 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "65",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "生成/审批入库单",
+          false
+        ],
+        [
+          "XP-IN-6Y9B9K",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "入库单",
+            "状态",
+            "模式",
+            "采购合同",
+            "供应商",
+            "入库日",
+            "库位",
+            "入口"
+          ],
+          "rows": [
+            "XP-IN-6Y9B9K 草稿 正式入库 PC-ZFDYJU UIQA530 测试供应商 14 2026-12-12 公司仓库 / UIQA532-A01 查看详情"
+          ],
+          "pager": "共 1 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "shot": "screenshots/draftin-12-1440.png",
+    "line": "XP-IN-6Y9B9K 草稿 正式入库 PC-ZFDYJU UIQA530 测试供应商 14 2026-12-12 公司仓库 / UIQA532-A01 查看详情",
+    "id": "XP-IN-6Y9B9K",
+    "done": true
+  },
+  {
+    "i": 13,
+    "code": "PC-GWQ6PA",
+    "token": "UIQA530-PC-15",
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:21:39.990Z",
+    "view": [
+      1440,
+      900
+    ],
+    "route": "/warehouse/inbound-orders",
+    "form": {
+      "text": "入库单生成和审批\n入库登记\n从入库计划生成\n采购订单号\nPC-GWQ6PA\n入库单\n入库模式\n正式入库\n入库日期\n仓库\n公司仓库\n库位\n经办人\n生成入库单\n提交和审批\n提交审批\n审批人\n请选择系统员工\n审批日期\n审批入库",
+      "fields": [
+        [
+          "采购订单号",
+          "采购订单号",
+          "inbound-order-plan-id",
+          "search",
+          false,
+          "PC-GWQ6PA"
+        ],
+        [
+          "入库单",
+          null,
+          "inbound-order-code",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "入库模式",
+          null,
+          "inbound-order-mode",
+          "search",
+          false,
+          "正式入库"
+        ],
+        [
+          "入库日期",
+          null,
+          "inbound-order-date",
+          "date",
+          false,
+          "2026-12-12"
+        ],
+        [
+          "仓库",
+          "仓库",
+          "inbound-order-warehouse-name",
+          "search",
+          false,
+          "公司仓库"
+        ],
+        [
+          "库位",
+          null,
+          "inbound-order-location-name",
+          "text",
+          false,
+          "UIQA532-A01"
+        ],
+        [
+          "经办人",
+          null,
+          "inbound-order-operator",
+          "text",
+          false,
+          "UIQA532 模拟经办人"
+        ],
+        [
+          "审批人",
+          "审批人",
+          "inbound-order-reviewer",
+          "search",
+          false,
+          "请选择系统员工"
+        ],
+        [
+          "审批日期",
+          null,
+          "inbound-order-approved-at",
+          "date",
+          false,
+          "2026-12-12"
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "生成入库单",
+          false,
+          "submit"
+        ],
+        [
+          "提交审批",
+          false,
+          "button"
+        ],
+        [
+          "审批入库",
+          true,
+          "submit"
+        ]
+      ]
+    },
+    "msg": [
+      "已生成入库单 XP-IN-RD2T8G"
+    ],
+    "after": {
+      "route": "/warehouse/inbound-orders?q=XP-IN-RD2T8G&contract=8d8ceee1-bd2e-4f57-90cb-c090a950b665",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n入仓和库存确认\n65\n入库单\n1\n草稿\n1\n待审批\n0\n已审批\n0\n可用库存（库存查询）\n0.00\n待检库存（库存查询）\n0.00\n\n库存数量按库存搜索条件统计，不随单据筛选变化。\n\n已生成入库单 XP-IN-RD2T8G\n入库单\n入库搜索\n单据状态\n全部状态\n入库模式\n全部模式\n供应商\n输入供应商编号或名称\n采购合同\nPC-GWQ6PA\n查询\n生成/审批入库单\n入库单\t状态\t模式\t采购合同\t供应商\t入库日\t库位\t入口\n\n入库单\n\t\n状态\n\t\n模式\n\t\n采购合同\n\t\n供应商\n\t\n入库日\n\t\n库位\n\t\n入口\n\nXP-IN-RD2T8G\t草稿\t正式入库\tPC-GWQ6PA\tUIQA530 测试供应商 15\t2026-12-12\t公司仓库 / UIQA532-A01\t\n查看详情\n共 1 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "65",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "生成/审批入库单",
+          false
+        ],
+        [
+          "XP-IN-RD2T8G",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "入库单",
+            "状态",
+            "模式",
+            "采购合同",
+            "供应商",
+            "入库日",
+            "库位",
+            "入口"
+          ],
+          "rows": [
+            "XP-IN-RD2T8G 草稿 正式入库 PC-GWQ6PA UIQA530 测试供应商 15 2026-12-12 公司仓库 / UIQA532-A01 查看详情"
+          ],
+          "pager": "共 1 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "shot": "screenshots/draftin-13-1440.png",
+    "line": "XP-IN-RD2T8G 草稿 正式入库 PC-GWQ6PA UIQA530 测试供应商 15 2026-12-12 公司仓库 / UIQA532-A01 查看详情",
+    "id": "XP-IN-RD2T8G",
+    "done": true
+  },
+  {
+    "i": 14,
+    "code": "PC-Z4CBTJ",
+    "token": "UIQA530-PC-16",
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:21:43.001Z",
+    "view": [
+      1440,
+      900
+    ],
+    "route": "/warehouse/inbound-orders",
+    "form": {
+      "text": "入库单生成和审批\n入库登记\n从入库计划生成\n采购订单号\nPC-Z4CBTJ\n入库单\n入库模式\n正式入库\n入库日期\n仓库\n公司仓库\n库位\n经办人\n生成入库单\n提交和审批\n提交审批\n审批人\n请选择系统员工\n审批日期\n审批入库",
+      "fields": [
+        [
+          "采购订单号",
+          "采购订单号",
+          "inbound-order-plan-id",
+          "search",
+          false,
+          "PC-Z4CBTJ"
+        ],
+        [
+          "入库单",
+          null,
+          "inbound-order-code",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "入库模式",
+          null,
+          "inbound-order-mode",
+          "search",
+          false,
+          "正式入库"
+        ],
+        [
+          "入库日期",
+          null,
+          "inbound-order-date",
+          "date",
+          false,
+          "2026-12-12"
+        ],
+        [
+          "仓库",
+          "仓库",
+          "inbound-order-warehouse-name",
+          "search",
+          false,
+          "公司仓库"
+        ],
+        [
+          "库位",
+          null,
+          "inbound-order-location-name",
+          "text",
+          false,
+          "UIQA532-A01"
+        ],
+        [
+          "经办人",
+          null,
+          "inbound-order-operator",
+          "text",
+          false,
+          "UIQA532 模拟经办人"
+        ],
+        [
+          "审批人",
+          "审批人",
+          "inbound-order-reviewer",
+          "search",
+          false,
+          "请选择系统员工"
+        ],
+        [
+          "审批日期",
+          null,
+          "inbound-order-approved-at",
+          "date",
+          false,
+          "2026-12-12"
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "生成入库单",
+          false,
+          "submit"
+        ],
+        [
+          "提交审批",
+          false,
+          "button"
+        ],
+        [
+          "审批入库",
+          true,
+          "submit"
+        ]
+      ]
+    },
+    "msg": [
+      "已生成入库单 XP-IN-NV9CYS"
+    ],
+    "after": {
+      "route": "/warehouse/inbound-orders?q=XP-IN-NV9CYS&contract=48a5ab53-8067-41d7-b031-199072318788",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n入仓和库存确认\n65\n入库单\n1\n草稿\n1\n待审批\n0\n已审批\n0\n可用库存（库存查询）\n0.00\n待检库存（库存查询）\n0.00\n\n库存数量按库存搜索条件统计，不随单据筛选变化。\n\n已生成入库单 XP-IN-NV9CYS\n入库单\n入库搜索\n单据状态\n全部状态\n入库模式\n全部模式\n供应商\n输入供应商编号或名称\n采购合同\nPC-Z4CBTJ\n查询\n生成/审批入库单\n入库单\t状态\t模式\t采购合同\t供应商\t入库日\t库位\t入口\n\n入库单\n\t\n状态\n\t\n模式\n\t\n采购合同\n\t\n供应商\n\t\n入库日\n\t\n库位\n\t\n入口\n\nXP-IN-NV9CYS\t草稿\t正式入库\tPC-Z4CBTJ\tUIQA530 测试供应商 16\t2026-12-12\t公司仓库 / UIQA532-A01\t\n查看详情\n共 1 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "65",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "生成/审批入库单",
+          false
+        ],
+        [
+          "XP-IN-NV9CYS",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "入库单",
+            "状态",
+            "模式",
+            "采购合同",
+            "供应商",
+            "入库日",
+            "库位",
+            "入口"
+          ],
+          "rows": [
+            "XP-IN-NV9CYS 草稿 正式入库 PC-Z4CBTJ UIQA530 测试供应商 16 2026-12-12 公司仓库 / UIQA532-A01 查看详情"
+          ],
+          "pager": "共 1 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "shot": "screenshots/draftin-14-1440.png",
+    "line": "XP-IN-NV9CYS 草稿 正式入库 PC-Z4CBTJ UIQA530 测试供应商 16 2026-12-12 公司仓库 / UIQA532-A01 查看详情",
+    "id": "XP-IN-NV9CYS",
+    "done": true
+  },
+  {
+    "i": 15,
+    "code": "PC-2U4EYU",
+    "token": "UIQA530-PC-17",
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:21:45.936Z",
+    "view": [
+      1440,
+      900
+    ],
+    "route": "/warehouse/inbound-orders",
+    "form": {
+      "text": "入库单生成和审批\n入库登记\n从入库计划生成\n采购订单号\nPC-2U4EYU\n入库单\n入库模式\n正式入库\n入库日期\n仓库\n公司仓库\n库位\n经办人\n生成入库单\n提交和审批\n提交审批\n审批人\n请选择系统员工\n审批日期\n审批入库",
+      "fields": [
+        [
+          "采购订单号",
+          "采购订单号",
+          "inbound-order-plan-id",
+          "search",
+          false,
+          "PC-2U4EYU"
+        ],
+        [
+          "入库单",
+          null,
+          "inbound-order-code",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "入库模式",
+          null,
+          "inbound-order-mode",
+          "search",
+          false,
+          "正式入库"
+        ],
+        [
+          "入库日期",
+          null,
+          "inbound-order-date",
+          "date",
+          false,
+          "2026-12-12"
+        ],
+        [
+          "仓库",
+          "仓库",
+          "inbound-order-warehouse-name",
+          "search",
+          false,
+          "公司仓库"
+        ],
+        [
+          "库位",
+          null,
+          "inbound-order-location-name",
+          "text",
+          false,
+          "UIQA532-A01"
+        ],
+        [
+          "经办人",
+          null,
+          "inbound-order-operator",
+          "text",
+          false,
+          "UIQA532 模拟经办人"
+        ],
+        [
+          "审批人",
+          "审批人",
+          "inbound-order-reviewer",
+          "search",
+          false,
+          "请选择系统员工"
+        ],
+        [
+          "审批日期",
+          null,
+          "inbound-order-approved-at",
+          "date",
+          false,
+          "2026-12-12"
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "生成入库单",
+          false,
+          "submit"
+        ],
+        [
+          "提交审批",
+          false,
+          "button"
+        ],
+        [
+          "审批入库",
+          true,
+          "submit"
+        ]
+      ]
+    },
+    "msg": [
+      "已生成入库单 XP-IN-7MRP3M"
+    ],
+    "after": {
+      "route": "/warehouse/inbound-orders?q=XP-IN-7MRP3M&contract=3b9747b2-2d33-4a6f-9cb3-96c908dae321",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n入仓和库存确认\n65\n入库单\n1\n草稿\n1\n待审批\n0\n已审批\n0\n可用库存（库存查询）\n0.00\n待检库存（库存查询）\n0.00\n\n库存数量按库存搜索条件统计，不随单据筛选变化。\n\n已生成入库单 XP-IN-7MRP3M\n入库单\n入库搜索\n单据状态\n全部状态\n入库模式\n全部模式\n供应商\n输入供应商编号或名称\n采购合同\nPC-2U4EYU\n查询\n生成/审批入库单\n入库单\t状态\t模式\t采购合同\t供应商\t入库日\t库位\t入口\n\n入库单\n\t\n状态\n\t\n模式\n\t\n采购合同\n\t\n供应商\n\t\n入库日\n\t\n库位\n\t\n入口\n\nXP-IN-7MRP3M\t草稿\t正式入库\tPC-2U4EYU\tUIQA530 测试供应商 17\t2026-12-12\t公司仓库 / UIQA532-A01\t\n查看详情\n共 1 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "65",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "生成/审批入库单",
+          false
+        ],
+        [
+          "XP-IN-7MRP3M",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "入库单",
+            "状态",
+            "模式",
+            "采购合同",
+            "供应商",
+            "入库日",
+            "库位",
+            "入口"
+          ],
+          "rows": [
+            "XP-IN-7MRP3M 草稿 正式入库 PC-2U4EYU UIQA530 测试供应商 17 2026-12-12 公司仓库 / UIQA532-A01 查看详情"
+          ],
+          "pager": "共 1 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "shot": "screenshots/draftin-15-1440.png",
+    "line": "XP-IN-7MRP3M 草稿 正式入库 PC-2U4EYU UIQA530 测试供应商 17 2026-12-12 公司仓库 / UIQA532-A01 查看详情",
+    "id": "XP-IN-7MRP3M",
+    "done": true
+  },
+  {
+    "i": 16,
+    "code": "PC-SFYHTW",
+    "token": "UIQA530-PC-18",
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:21:49.067Z",
+    "view": [
+      1440,
+      900
+    ],
+    "route": "/warehouse/inbound-orders",
+    "form": {
+      "text": "入库单生成和审批\n入库登记\n从入库计划生成\n采购订单号\nPC-SFYHTW\n入库单\n入库模式\n正式入库\n入库日期\n仓库\n公司仓库\n库位\n经办人\n生成入库单\n提交和审批\n提交审批\n审批人\n请选择系统员工\n审批日期\n审批入库",
+      "fields": [
+        [
+          "采购订单号",
+          "采购订单号",
+          "inbound-order-plan-id",
+          "search",
+          false,
+          "PC-SFYHTW"
+        ],
+        [
+          "入库单",
+          null,
+          "inbound-order-code",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "入库模式",
+          null,
+          "inbound-order-mode",
+          "search",
+          false,
+          "正式入库"
+        ],
+        [
+          "入库日期",
+          null,
+          "inbound-order-date",
+          "date",
+          false,
+          "2026-12-12"
+        ],
+        [
+          "仓库",
+          "仓库",
+          "inbound-order-warehouse-name",
+          "search",
+          false,
+          "公司仓库"
+        ],
+        [
+          "库位",
+          null,
+          "inbound-order-location-name",
+          "text",
+          false,
+          "UIQA532-A01"
+        ],
+        [
+          "经办人",
+          null,
+          "inbound-order-operator",
+          "text",
+          false,
+          "UIQA532 模拟经办人"
+        ],
+        [
+          "审批人",
+          "审批人",
+          "inbound-order-reviewer",
+          "search",
+          false,
+          "请选择系统员工"
+        ],
+        [
+          "审批日期",
+          null,
+          "inbound-order-approved-at",
+          "date",
+          false,
+          "2026-12-12"
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "生成入库单",
+          false,
+          "submit"
+        ],
+        [
+          "提交审批",
+          false,
+          "button"
+        ],
+        [
+          "审批入库",
+          true,
+          "submit"
+        ]
+      ]
+    },
+    "msg": [
+      "已生成入库单 XP-IN-7N3568"
+    ],
+    "after": {
+      "route": "/warehouse/inbound-orders?q=XP-IN-7N3568&contract=03e3c32d-978a-49bc-907a-dbd78078c302",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n入仓和库存确认\n65\n入库单\n1\n草稿\n1\n待审批\n0\n已审批\n0\n可用库存（库存查询）\n0.00\n待检库存（库存查询）\n0.00\n\n库存数量按库存搜索条件统计，不随单据筛选变化。\n\n已生成入库单 XP-IN-7N3568\n入库单\n入库搜索\n单据状态\n全部状态\n入库模式\n全部模式\n供应商\n输入供应商编号或名称\n采购合同\nPC-SFYHTW\n查询\n生成/审批入库单\n入库单\t状态\t模式\t采购合同\t供应商\t入库日\t库位\t入口\n\n入库单\n\t\n状态\n\t\n模式\n\t\n采购合同\n\t\n供应商\n\t\n入库日\n\t\n库位\n\t\n入口\n\nXP-IN-7N3568\t草稿\t正式入库\tPC-SFYHTW\tUIQA530 测试供应商 18\t2026-12-12\t公司仓库 / UIQA532-A01\t\n查看详情\n共 1 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "65",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "生成/审批入库单",
+          false
+        ],
+        [
+          "XP-IN-7N3568",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "入库单",
+            "状态",
+            "模式",
+            "采购合同",
+            "供应商",
+            "入库日",
+            "库位",
+            "入口"
+          ],
+          "rows": [
+            "XP-IN-7N3568 草稿 正式入库 PC-SFYHTW UIQA530 测试供应商 18 2026-12-12 公司仓库 / UIQA532-A01 查看详情"
+          ],
+          "pager": "共 1 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "shot": "screenshots/draftin-16-1440.png",
+    "line": "XP-IN-7N3568 草稿 正式入库 PC-SFYHTW UIQA530 测试供应商 18 2026-12-12 公司仓库 / UIQA532-A01 查看详情",
+    "id": "XP-IN-7N3568",
+    "done": true
+  },
+  {
+    "i": 17,
+    "code": "PC-6AX4YM",
+    "token": "UIQA530-PC-19",
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:21:51.986Z",
+    "view": [
+      1440,
+      900
+    ],
+    "route": "/warehouse/inbound-orders",
+    "form": {
+      "text": "入库单生成和审批\n入库登记\n从入库计划生成\n采购订单号\nPC-6AX4YM\n入库单\n入库模式\n正式入库\n入库日期\n仓库\n公司仓库\n库位\n经办人\n生成入库单\n提交和审批\n提交审批\n审批人\n请选择系统员工\n审批日期\n审批入库",
+      "fields": [
+        [
+          "采购订单号",
+          "采购订单号",
+          "inbound-order-plan-id",
+          "search",
+          false,
+          "PC-6AX4YM"
+        ],
+        [
+          "入库单",
+          null,
+          "inbound-order-code",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "入库模式",
+          null,
+          "inbound-order-mode",
+          "search",
+          false,
+          "正式入库"
+        ],
+        [
+          "入库日期",
+          null,
+          "inbound-order-date",
+          "date",
+          false,
+          "2026-12-12"
+        ],
+        [
+          "仓库",
+          "仓库",
+          "inbound-order-warehouse-name",
+          "search",
+          false,
+          "公司仓库"
+        ],
+        [
+          "库位",
+          null,
+          "inbound-order-location-name",
+          "text",
+          false,
+          "UIQA532-A01"
+        ],
+        [
+          "经办人",
+          null,
+          "inbound-order-operator",
+          "text",
+          false,
+          "UIQA532 模拟经办人"
+        ],
+        [
+          "审批人",
+          "审批人",
+          "inbound-order-reviewer",
+          "search",
+          false,
+          "请选择系统员工"
+        ],
+        [
+          "审批日期",
+          null,
+          "inbound-order-approved-at",
+          "date",
+          false,
+          "2026-12-12"
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "生成入库单",
+          false,
+          "submit"
+        ],
+        [
+          "提交审批",
+          false,
+          "button"
+        ],
+        [
+          "审批入库",
+          true,
+          "submit"
+        ]
+      ]
+    },
+    "msg": [
+      "已生成入库单 XP-IN-UQE424"
+    ],
+    "after": {
+      "route": "/warehouse/inbound-orders?q=XP-IN-UQE424&contract=0507a0bd-d6fe-4345-b3f9-947614f30dc6",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n入仓和库存确认\n65\n入库单\n1\n草稿\n1\n待审批\n0\n已审批\n0\n可用库存（库存查询）\n0.00\n待检库存（库存查询）\n0.00\n\n库存数量按库存搜索条件统计，不随单据筛选变化。\n\n已生成入库单 XP-IN-UQE424\n入库单\n入库搜索\n单据状态\n全部状态\n入库模式\n全部模式\n供应商\n输入供应商编号或名称\n采购合同\nPC-6AX4YM\n查询\n生成/审批入库单\n入库单\t状态\t模式\t采购合同\t供应商\t入库日\t库位\t入口\n\n入库单\n\t\n状态\n\t\n模式\n\t\n采购合同\n\t\n供应商\n\t\n入库日\n\t\n库位\n\t\n入口\n\nXP-IN-UQE424\t草稿\t正式入库\tPC-6AX4YM\tUIQA530 测试供应商 19\t2026-12-12\t公司仓库 / UIQA532-A01\t\n查看详情\n共 1 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "65",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "生成/审批入库单",
+          false
+        ],
+        [
+          "XP-IN-UQE424",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "入库单",
+            "状态",
+            "模式",
+            "采购合同",
+            "供应商",
+            "入库日",
+            "库位",
+            "入口"
+          ],
+          "rows": [
+            "XP-IN-UQE424 草稿 正式入库 PC-6AX4YM UIQA530 测试供应商 19 2026-12-12 公司仓库 / UIQA532-A01 查看详情"
+          ],
+          "pager": "共 1 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "shot": "screenshots/draftin-17-1440.png",
+    "line": "XP-IN-UQE424 草稿 正式入库 PC-6AX4YM UIQA530 测试供应商 19 2026-12-12 公司仓库 / UIQA532-A01 查看详情",
+    "id": "XP-IN-UQE424",
+    "done": true
+  },
+  {
+    "i": 18,
+    "code": "PC-369ZTV",
+    "token": "UIQA530-PC-20",
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:21:55.077Z",
+    "view": [
+      1440,
+      900
+    ],
+    "route": "/warehouse/inbound-orders",
+    "form": {
+      "text": "入库单生成和审批\n入库登记\n从入库计划生成\n采购订单号\nPC-369ZTV\n入库单\n入库模式\n正式入库\n入库日期\n仓库\n公司仓库\n库位\n经办人\n生成入库单\n提交和审批\n提交审批\n审批人\n请选择系统员工\n审批日期\n审批入库",
+      "fields": [
+        [
+          "采购订单号",
+          "采购订单号",
+          "inbound-order-plan-id",
+          "search",
+          false,
+          "PC-369ZTV"
+        ],
+        [
+          "入库单",
+          null,
+          "inbound-order-code",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "入库模式",
+          null,
+          "inbound-order-mode",
+          "search",
+          false,
+          "正式入库"
+        ],
+        [
+          "入库日期",
+          null,
+          "inbound-order-date",
+          "date",
+          false,
+          "2026-12-12"
+        ],
+        [
+          "仓库",
+          "仓库",
+          "inbound-order-warehouse-name",
+          "search",
+          false,
+          "公司仓库"
+        ],
+        [
+          "库位",
+          null,
+          "inbound-order-location-name",
+          "text",
+          false,
+          "UIQA532-A01"
+        ],
+        [
+          "经办人",
+          null,
+          "inbound-order-operator",
+          "text",
+          false,
+          "UIQA532 模拟经办人"
+        ],
+        [
+          "审批人",
+          "审批人",
+          "inbound-order-reviewer",
+          "search",
+          false,
+          "请选择系统员工"
+        ],
+        [
+          "审批日期",
+          null,
+          "inbound-order-approved-at",
+          "date",
+          false,
+          "2026-12-12"
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "生成入库单",
+          false,
+          "submit"
+        ],
+        [
+          "提交审批",
+          false,
+          "button"
+        ],
+        [
+          "审批入库",
+          true,
+          "submit"
+        ]
+      ]
+    },
+    "msg": [
+      "已生成入库单 XP-IN-BN4G88"
+    ],
+    "after": {
+      "route": "/warehouse/inbound-orders?q=XP-IN-BN4G88&contract=d23c9079-0642-4d57-bbbb-61e71eb9d67d",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n入仓和库存确认\n65\n入库单\n1\n草稿\n1\n待审批\n0\n已审批\n0\n可用库存（库存查询）\n0.00\n待检库存（库存查询）\n0.00\n\n库存数量按库存搜索条件统计，不随单据筛选变化。\n\n已生成入库单 XP-IN-BN4G88\n入库单\n入库搜索\n单据状态\n全部状态\n入库模式\n全部模式\n供应商\n输入供应商编号或名称\n采购合同\nPC-369ZTV\n查询\n生成/审批入库单\n入库单\t状态\t模式\t采购合同\t供应商\t入库日\t库位\t入口\n\n入库单\n\t\n状态\n\t\n模式\n\t\n采购合同\n\t\n供应商\n\t\n入库日\n\t\n库位\n\t\n入口\n\nXP-IN-BN4G88\t草稿\t正式入库\tPC-369ZTV\tUIQA530 测试供应商 20\t2026-12-12\t公司仓库 / UIQA532-A01\t\n查看详情\n共 1 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "65",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "生成/审批入库单",
+          false
+        ],
+        [
+          "XP-IN-BN4G88",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "入库单",
+            "状态",
+            "模式",
+            "采购合同",
+            "供应商",
+            "入库日",
+            "库位",
+            "入口"
+          ],
+          "rows": [
+            "XP-IN-BN4G88 草稿 正式入库 PC-369ZTV UIQA530 测试供应商 20 2026-12-12 公司仓库 / UIQA532-A01 查看详情"
+          ],
+          "pager": "共 1 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "shot": "screenshots/draftin-18-1440.png",
+    "line": "XP-IN-BN4G88 草稿 正式入库 PC-369ZTV UIQA530 测试供应商 20 2026-12-12 公司仓库 / UIQA532-A01 查看详情",
+    "id": "XP-IN-BN4G88",
+    "done": true
+  },
+  {
+    "i": 19,
+    "code": "PC-HPXNN9",
+    "token": "UIQA530-PC-21",
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:21:58.062Z",
+    "view": [
+      1440,
+      900
+    ],
+    "route": "/warehouse/inbound-orders",
+    "form": {
+      "text": "入库单生成和审批\n入库登记\n从入库计划生成\n采购订单号\nPC-HPXNN9\n入库单\n入库模式\n正式入库\n入库日期\n仓库\n公司仓库\n库位\n经办人\n生成入库单\n提交和审批\n提交审批\n审批人\n请选择系统员工\n审批日期\n审批入库",
+      "fields": [
+        [
+          "采购订单号",
+          "采购订单号",
+          "inbound-order-plan-id",
+          "search",
+          false,
+          "PC-HPXNN9"
+        ],
+        [
+          "入库单",
+          null,
+          "inbound-order-code",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "入库模式",
+          null,
+          "inbound-order-mode",
+          "search",
+          false,
+          "正式入库"
+        ],
+        [
+          "入库日期",
+          null,
+          "inbound-order-date",
+          "date",
+          false,
+          "2026-12-12"
+        ],
+        [
+          "仓库",
+          "仓库",
+          "inbound-order-warehouse-name",
+          "search",
+          false,
+          "公司仓库"
+        ],
+        [
+          "库位",
+          null,
+          "inbound-order-location-name",
+          "text",
+          false,
+          "UIQA532-A01"
+        ],
+        [
+          "经办人",
+          null,
+          "inbound-order-operator",
+          "text",
+          false,
+          "UIQA532 模拟经办人"
+        ],
+        [
+          "审批人",
+          "审批人",
+          "inbound-order-reviewer",
+          "search",
+          false,
+          "请选择系统员工"
+        ],
+        [
+          "审批日期",
+          null,
+          "inbound-order-approved-at",
+          "date",
+          false,
+          "2026-12-12"
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "生成入库单",
+          false,
+          "submit"
+        ],
+        [
+          "提交审批",
+          false,
+          "button"
+        ],
+        [
+          "审批入库",
+          true,
+          "submit"
+        ]
+      ]
+    },
+    "msg": [
+      "已生成入库单 XP-IN-ZUBNN2"
+    ],
+    "after": {
+      "route": "/warehouse/inbound-orders?q=XP-IN-ZUBNN2&contract=e71a29da-7db0-44ca-9699-b1f621ae0bb8",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n入仓和库存确认\n65\n入库单\n1\n草稿\n1\n待审批\n0\n已审批\n0\n可用库存（库存查询）\n0.00\n待检库存（库存查询）\n0.00\n\n库存数量按库存搜索条件统计，不随单据筛选变化。\n\n已生成入库单 XP-IN-ZUBNN2\n入库单\n入库搜索\n单据状态\n全部状态\n入库模式\n全部模式\n供应商\n输入供应商编号或名称\n采购合同\nPC-HPXNN9\n查询\n生成/审批入库单\n入库单\t状态\t模式\t采购合同\t供应商\t入库日\t库位\t入口\n\n入库单\n\t\n状态\n\t\n模式\n\t\n采购合同\n\t\n供应商\n\t\n入库日\n\t\n库位\n\t\n入口\n\nXP-IN-ZUBNN2\t草稿\t正式入库\tPC-HPXNN9\tUIQA530 测试供应商 21\t2026-12-12\t公司仓库 / UIQA532-A01\t\n查看详情\n共 1 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "65",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "生成/审批入库单",
+          false
+        ],
+        [
+          "XP-IN-ZUBNN2",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "入库单",
+            "状态",
+            "模式",
+            "采购合同",
+            "供应商",
+            "入库日",
+            "库位",
+            "入口"
+          ],
+          "rows": [
+            "XP-IN-ZUBNN2 草稿 正式入库 PC-HPXNN9 UIQA530 测试供应商 21 2026-12-12 公司仓库 / UIQA532-A01 查看详情"
+          ],
+          "pager": "共 1 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "shot": "screenshots/draftin-19-1440.png",
+    "line": "XP-IN-ZUBNN2 草稿 正式入库 PC-HPXNN9 UIQA530 测试供应商 21 2026-12-12 公司仓库 / UIQA532-A01 查看详情",
+    "id": "XP-IN-ZUBNN2",
+    "done": true
+  }
+]

@@ -1,0 +1,38 @@
+{
+  "fields": [
+    [
+      "用户名",
+      "用户名",
+      "organization-user-username",
+      "text",
+      false,
+      "qa532review"
+    ],
+    [
+      "姓名",
+      "姓名",
+      "organization-user-display-name",
+      "text",
+      false,
+      "验收审批员"
+    ],
+    [
+      "部门",
+      null,
+      "organization-user-department",
+      "search",
+      false,
+      "管理部"
+    ],
+    [
+      "账号启用",
+      "账号启用",
+      "",
+      "checkbox",
+      false,
+      true
+    ]
+  ],
+  "build": "index-CFy18dfB.js",
+  "shot": "screenshots/reviewer-simple-1440.png"
+}

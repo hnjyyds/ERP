@@ -1,0 +1,290 @@
+{
+  "name": [
+    [
+      "角色名称",
+      "角色名称",
+      "",
+      "text",
+      false,
+      "UIQA532 测试审批"
+    ],
+    [
+      "角色编码",
+      "角色编码",
+      "",
+      "text",
+      false,
+      "uiqa532_reviewer"
+    ],
+    [
+      "数据范围",
+      null,
+      "_r_f_",
+      "search",
+      false,
+      "本部门"
+    ]
+  ],
+  "permissions": [
+    [
+      "查看工作桌面",
+      "查看工作桌面",
+      "",
+      "checkbox",
+      false,
+      true
+    ],
+    [
+      "查看出口合同",
+      "查看出口合同",
+      "",
+      "checkbox",
+      false,
+      true
+    ],
+    [
+      "审批出口合同",
+      "审批出口合同",
+      "",
+      "checkbox",
+      false,
+      true
+    ],
+    [
+      "查看出货明细",
+      "查看出货明细",
+      "",
+      "checkbox",
+      false,
+      true
+    ],
+    [
+      "审批出货明细",
+      "审批出货明细",
+      "",
+      "checkbox",
+      false,
+      true
+    ],
+    [
+      "查看采购合同",
+      "查看采购合同",
+      "",
+      "checkbox",
+      false,
+      true
+    ],
+    [
+      "审批采购合同",
+      "审批采购合同",
+      "",
+      "checkbox",
+      false,
+      true
+    ],
+    [
+      "查看货物入库",
+      "查看货物入库",
+      "",
+      "checkbox",
+      false,
+      true
+    ],
+    [
+      "审批货物入库",
+      "审批货物入库",
+      "",
+      "checkbox",
+      false,
+      true
+    ],
+    [
+      "查看货物出库",
+      "查看货物出库",
+      "",
+      "checkbox",
+      false,
+      true
+    ],
+    [
+      "审批货物出库",
+      "审批货物出库",
+      "",
+      "checkbox",
+      false,
+      true
+    ],
+    [
+      "查看财务管理",
+      "查看财务管理",
+      "",
+      "checkbox",
+      false,
+      true
+    ],
+    [
+      "1/1",
+      "Reference-option权限全选",
+      "",
+      "checkbox",
+      false,
+      true
+    ],
+    [
+      "读取关联业务选项",
+      "读取关联业务选项",
+      "",
+      "checkbox",
+      false,
+      true
+    ]
+  ],
+  "time": "2026-12-18T10:31:55.898Z",
+  "build": "index-CFy18dfB.js",
+  "filled": "screenshots/role-selection-1440.png",
+  "receipt": {
+    "route": "/organization/users",
+    "size": [
+      1440,
+      900
+    ],
+    "body": "业务模块\n\n组织管理\n角色已创建\n用户\n1\n启用\n1\n停用\n0\n部门\n7\n角色\n2\n新增用户\n公司信息\n\n公司抬头、银行信息用于单证和对外文件。\n\n编辑公司信息\n当前抬头\n未填写公司名称\n暂无英文名称或单证抬头\n电话\n-\n邮箱\n-\n开户行\n-\n银行账号\n-\n用户管理\n部门与角色\n部门管理\n\n统一维护组织部门；新增成员时需关联一个有效部门。\n\n新增部门\n管理部\n一级部门 · 1 人\n业务部\n一级部门 · 0 人\n采购部\n一级部门 · 0 人\n财务部\n一级部门 · 0 人\n仓储部\n一级部门 · 0 人\n品质部\n一级部门 · 0 人\nUIQA531 隔离验收部\n一级部门 · 0 人\n角色管理\n\n新增、改名或删除角色；已分配给用户的角色需先解除关联才能删除。\n\n新增角色\nUIQA532 测试审批\nuiqa532_reviewer · 13 项权限 · 0 人 · 本部门\n超级管理员\nsuper_admin · 3 项权限 · 1 人 · 全部数据",
+    "buttons": [
+      [
+        "通知",
+        false
+      ],
+      [
+        "系统设置",
+        false
+      ],
+      [
+        "新增用户",
+        false
+      ],
+      [
+        "编辑公司信息",
+        false
+      ],
+      [
+        "新增部门",
+        false
+      ],
+      [
+        "管理部 一级部门 · 1 人",
+        false
+      ],
+      [
+        "编辑 管理部",
+        false
+      ],
+      [
+        "删除 管理部",
+        false
+      ],
+      [
+        "业务部 一级部门 · 0 人",
+        false
+      ],
+      [
+        "编辑 业务部",
+        false
+      ],
+      [
+        "删除 业务部",
+        false
+      ],
+      [
+        "采购部 一级部门 · 0 人",
+        false
+      ],
+      [
+        "编辑 采购部",
+        false
+      ],
+      [
+        "删除 采购部",
+        false
+      ],
+      [
+        "财务部 一级部门 · 0 人",
+        false
+      ],
+      [
+        "编辑 财务部",
+        false
+      ],
+      [
+        "删除 财务部",
+        false
+      ],
+      [
+        "仓储部 一级部门 · 0 人",
+        false
+      ],
+      [
+        "编辑 仓储部",
+        false
+      ],
+      [
+        "删除 仓储部",
+        false
+      ],
+      [
+        "品质部 一级部门 · 0 人",
+        false
+      ],
+      [
+        "编辑 品质部",
+        false
+      ],
+      [
+        "删除 品质部",
+        false
+      ],
+      [
+        "UIQA531 隔离验收部 一级部门 · 0 人",
+        false
+      ],
+      [
+        "编辑 UIQA531 隔离验收部",
+        false
+      ],
+      [
+        "删除 UIQA531 隔离验收部",
+        false
+      ],
+      [
+        "新增角色",
+        false
+      ],
+      [
+        "UIQA532 测试审批 uiqa532_reviewer · 13 项权限 · 0 人 · 本部门",
+        false
+      ],
+      [
+        "编辑 UIQA532 测试审批",
+        false
+      ],
+      [
+        "删除 UIQA532 测试审批",
+        false
+      ],
+      [
+        "超级管理员 super_admin · 3 项权限 · 1 人 · 全部数据",
+        false
+      ],
+      [
+        "编辑 超级管理员",
+        false
+      ],
+      [
+        "删除 超级管理员",
+        true
+      ]
+    ],
+    "tables": [],
+    "dialog": "系统设置账号系统管理员管理部 · 超级管理员头像短发眼镜保存头像语言中文UTC+8 / Asia ShanghaiEnglishUTC时区UTC+8 / Asia Shanghai用于展示时间与提醒 退出登录关闭"
+  },
+  "shot": "screenshots/role-result-1440.png"
+}

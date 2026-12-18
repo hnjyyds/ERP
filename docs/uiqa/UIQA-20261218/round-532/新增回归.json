@@ -1,0 +1,86 @@
+[
+  {
+    "route": "/organization/users",
+    "page": "组织管理",
+    "batch": "B03",
+    "id": "D08",
+    "action": "已授权保存→成功反馈→返回列表→刷新→打开详情",
+    "expected": "保存内容正确且持久；记录数变化合理；不能用关闭弹窗或瞬时成功提示单独证明保存成功",
+    "result": "失败",
+    "reason": "默认头像时两次只提示组织管理数据无效，同一账号上传自定义头像后成功。",
+    "observed": "保留默认头像新增测试审批人，重试，再改用合成图片上传并保存。",
+    "scope": "1440×900",
+    "evidence": [
+      "screenshots/invalid-account-1440.png",
+      "screenshots/reviewer-reloaded-1440.png"
+    ],
+    "defect_id": "Q1207-125"
+  },
+  {
+    "route": "/sales/contracts",
+    "page": "出口合同",
+    "batch": "B01",
+    "id": "A02",
+    "action": "阅读标题、字段、按钮、说明",
+    "expected": "使用一致业务术语；无无意义重复标题、未翻译状态码；内部ID不替代姓名/编号。确有审计用途的ID可保留并说明用途",
+    "result": "失败",
+    "reason": "授权审批完成后同屏出现“已审批出口合同”和“您没有权限执行该操作”，未指出受限的是何操作。刷新后 21 张均已审批。",
+    "observed": "指派审批人打开出口合同，审批，返回列表并刷新，比较审批反馈和记录。",
+    "scope": "1440×900，测试审批员",
+    "evidence": [
+      "screenshots/ec-first-1440.png",
+      "screenshots/approved-UIQA530-EC-21-1440.png",
+      "screenshots/ec-approved-1440.png"
+    ],
+    "defect_id": "Q1207-128"
+  },
+  {
+    "route": "/organization/users",
+    "page": "组织管理",
+    "batch": "B03",
+    "id": "F01",
+    "action": "对照同一记录的首页、列表、详情、提醒",
+    "expected": "状态、负责人、截止时间和逾期标签一致；时区与自然日含义明确",
+    "result": "失败",
+    "reason": "设置为上海 UTC+8，两名用户实际创建于 18:37 和 18:47，账号详情却显示 10:37 和 10:47，均相差 8 小时。",
+    "observed": "对照中文时区设置、创建时刻与刷新后用户详情的时间。",
+    "scope": "三档",
+    "evidence": [
+      "screenshots/admin-1440.png",
+      "screenshots/reviewer-reloaded-1440.png",
+      "screenshots/member-0-1440.png",
+      "screenshots/member-1-1440.png",
+      "screenshots/member-2-1440.png",
+      "screenshots/member-0-1280.png",
+      "screenshots/member-1-1280.png",
+      "screenshots/member-2-1280.png",
+      "screenshots/member-0-390.png",
+      "screenshots/member-1-390.png",
+      "screenshots/member-2-390.png",
+      "screenshots/inactive-form-1440.png"
+    ],
+    "defect_id": "Q1207-127"
+  },
+  {
+    "route": "/warehouse/inbound-orders",
+    "page": "入仓",
+    "batch": "B02",
+    "id": "F05",
+    "action": "从业务起点走到目标结果（仅授权动作）",
+    "expected": "路径有下一步，缺少基础资料时有合理入口；中途取消不会丢失不该丢的内容",
+    "result": "失败",
+    "reason": "审批人可以被指派但点击通知见权限错误，列表空白。仅调整数据范围无效。恢复本部门后补充查看入库、出库计划权限才可审批。",
+    "observed": "指定拥有入库查看和审批权的同部门测试人员，点击其通知。复核数据范围，再补两项计划查看权。",
+    "scope": "桌面双角色",
+    "evidence": [
+      "screenshots/rev-msg-1440.png",
+      "screenshots/rev-io-msg-1440.png",
+      "screenshots/scope-list-1440.png",
+      "screenshots/add-view-1440.png",
+      "screenshots/scope-15-1440.png",
+      "screenshots/io-rev-1440.png",
+      "screenshots/io-reviewed-1440.png"
+    ],
+    "defect_id": "Q1207-132"
+  }
+]

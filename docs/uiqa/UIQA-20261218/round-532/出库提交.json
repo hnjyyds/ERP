@@ -1,0 +1,441 @@
+{
+  "initial": {
+    "route": "/warehouse/outbound-orders",
+    "size": [
+      1440,
+      900
+    ],
+    "body": "业务模块\n\n货物出库\n64\n出库单\n1\n草稿\n1\n待审批\n0\n已出库\n0\n出库数量\n10.00\n可用库存（库存查询）\n10.00\n\n库存数量按库存搜索条件统计，不随单据筛选变化。\n\n出库单\n出库搜索\n单据状态\n全部状态\n出库模式\n全部模式\n出库类型\n全部类型\n客户\n输入客户编号或名称\n来源单\n按来源单号搜索\n查询\n生成/审批出库单\n出库单\t状态\t模式\t出库类型\t来源单\t客户\t出库日\t数量\t入口\n\n出库单\n\t\n状态\n\t\n模式\n\t\n出库类型\n\t\n来源单\n\t\n客户\n\t\n出库日\n\t\n数量\n\t\n入口\n\nXP-OUT-5SYNN6\t草稿\t正式出库\t成品出库\tSP-E3S5WZ\tUIQA530 测试客户 01\t2026-12-18\t10.00\t\n查看详情\n共 1 条\n1\n50 条/页",
+    "buttons": [
+      [
+        "64",
+        false
+      ],
+      [
+        "系统设置",
+        false
+      ],
+      [
+        "查询",
+        false
+      ],
+      [
+        "生成/审批出库单",
+        false
+      ],
+      [
+        "XP-OUT-5SYNN6",
+        false
+      ],
+      [
+        "查看详情",
+        false
+      ],
+      [
+        null,
+        true
+      ],
+      [
+        null,
+        true
+      ]
+    ],
+    "tables": [
+      {
+        "heads": [
+          "出库单",
+          "状态",
+          "模式",
+          "出库类型",
+          "来源单",
+          "客户",
+          "出库日",
+          "数量",
+          "入口"
+        ],
+        "rows": [
+          "XP-OUT-5SYNN6 草稿 正式出库 成品出库 SP-E3S5WZ UIQA530 测试客户 01 2026-12-18 10.00 查看详情"
+        ],
+        "pager": "共 1 条\n1\n50 条/页",
+        "sorting": 0
+      }
+    ]
+  },
+  "before": {
+    "url": "http://127.0.0.1:18530/warehouse/outbound-orders",
+    "time": "2026-12-18T11:15:49.626Z",
+    "shot": "screenshots/oo-send-1440.png",
+    "info": {
+      "route": "/warehouse/outbound-orders",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n货物出库\n64\n出库单\n1\n草稿\n1\n待审批\n0\n已出库\n0\n出库数量\n10.00\n可用库存（库存查询）\n10.00\n\n库存数量按库存搜索条件统计，不随单据筛选变化。\n\n出库单\n出库搜索\n单据状态\n全部状态\n出库模式\n全部模式\n出库类型\n全部类型\n客户\n输入客户编号或名称\n来源单\n按来源单号搜索\n查询\n生成/审批出库单\n出库单\t状态\t模式\t出库类型\t来源单\t客户\t出库日\t数量\t入口\n\n出库单\n\t\n状态\n\t\n模式\n\t\n出库类型\n\t\n来源单\n\t\n客户\n\t\n出库日\n\t\n数量\n\t\n入口\n\nXP-OUT-5SYNN6\t草稿\t正式出库\t成品出库\tSP-E3S5WZ\tUIQA530 测试客户 01\t2026-12-18\t10.00\t\n查看详情\n共 1 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "64",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "生成/审批出库单",
+          false
+        ],
+        [
+          "XP-OUT-5SYNN6",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "出库单",
+            "状态",
+            "模式",
+            "出库类型",
+            "来源单",
+            "客户",
+            "出库日",
+            "数量",
+            "入口"
+          ],
+          "rows": [
+            "XP-OUT-5SYNN6 草稿 正式出库 成品出库 SP-E3S5WZ UIQA530 测试客户 01 2026-12-18 10.00 查看详情"
+          ],
+          "pager": "共 1 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ],
+      "dialog": "出库单生成和审批\n出库登记\n从出库计划生成\n出库计划\nOP-SP-E3S5WZ / SP-E3S5WZ / 已排库位\n出库单号\n出库模式\n正式出库\n出库日期\n仓库\n公司仓库\n库位\nUIQA532-A01\n\n先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。\n\n经办人\n异常原因\n生成出库单\n提交和审批\n审批人\n验收审批员 / 管理部\n验收审批员 / 管理部\n提交审批\n审批人\n审批日期\n授权负库存出库\n审批出库"
+    },
+    "dialog": {
+      "text": "出库单生成和审批\n出库登记\n从出库计划生成\n出库计划\nOP-SP-E3S5WZ / SP-E3S5WZ / 已排库位\n出库单号\n出库模式\n正式出库\n出库日期\n仓库\n公司仓库\n库位\nUIQA532-A01\n\n先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。\n\n经办人\n异常原因\n生成出库单\n提交和审批\n审批人\n验收审批员 / 管理部\n验收审批员 / 管理部\n提交审批\n审批人\n审批日期\n授权负库存出库\n审批出库",
+      "fields": [
+        [
+          "出库计划",
+          null,
+          "outbound-order-plan-id",
+          "search",
+          false,
+          "OP-SP-E3S5WZ / SP-E3S5WZ / 已排库位"
+        ],
+        [
+          "出库单号",
+          null,
+          "outbound-order-code",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "出库模式",
+          null,
+          "outbound-order-mode",
+          "search",
+          false,
+          "正式出库"
+        ],
+        [
+          "出库日期",
+          null,
+          "outbound-order-date",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "仓库",
+          "仓库",
+          "outbound-order-warehouse-id",
+          "search",
+          false,
+          "公司仓库"
+        ],
+        [
+          "库位",
+          "库位",
+          "outbound-order-location-id",
+          "search",
+          false,
+          "UIQA532-A01"
+        ],
+        [
+          "经办人",
+          null,
+          "outbound-order-operator",
+          "text",
+          false,
+          "UIQA532 模拟经办人"
+        ],
+        [
+          "异常原因",
+          null,
+          "outbound-exception-reason",
+          "textarea",
+          false,
+          ""
+        ],
+        [
+          "审批人",
+          "审批人",
+          "_r_19_",
+          "search",
+          false,
+          "验收审批员 / 管理部"
+        ],
+        [
+          "审批人",
+          null,
+          "outbound-reviewer-name",
+          "text",
+          true,
+          ""
+        ],
+        [
+          "审批日期",
+          null,
+          "outbound-approved-at",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "授权负库存出库",
+          "授权负库存出库",
+          "outbound-allow-negative",
+          "checkbox",
+          false,
+          false
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "生成出库单",
+          false,
+          "submit"
+        ],
+        [
+          "提交审批",
+          false,
+          "button"
+        ],
+        [
+          "审批出库",
+          true,
+          "submit"
+        ]
+      ]
+    }
+  },
+  "after": {
+    "url": "http://127.0.0.1:18530/warehouse/outbound-orders",
+    "time": "2026-12-18T11:15:52.033Z",
+    "shot": "screenshots/oo-sent-1440.png",
+    "info": {
+      "route": "/warehouse/outbound-orders",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n货物出库\n64\n出库单\n1\n草稿\n0\n待审批\n1\n已出库\n0\n出库数量\n10.00\n可用库存（库存查询）\n10.00\n\n库存数量按库存搜索条件统计，不随单据筛选变化。\n\nXP-OUT-5SYNN6 已提交审批\n出库单\n出库搜索\n单据状态\n全部状态\n出库模式\n全部模式\n出库类型\n全部类型\n客户\n输入客户编号或名称\n来源单\n按来源单号搜索\n查询\n生成/审批出库单\n出库单\t状态\t模式\t出库类型\t来源单\t客户\t出库日\t数量\t入口\n\n出库单\n\t\n状态\n\t\n模式\n\t\n出库类型\n\t\n来源单\n\t\n客户\n\t\n出库日\n\t\n数量\n\t\n入口\n\nXP-OUT-5SYNN6\t待审批\t正式出库\t成品出库\tSP-E3S5WZ\tUIQA530 测试客户 01\t2026-12-18\t10.00\t\n查看详情\n共 1 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "64",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "生成/审批出库单",
+          false
+        ],
+        [
+          "XP-OUT-5SYNN6",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "出库单",
+            "状态",
+            "模式",
+            "出库类型",
+            "来源单",
+            "客户",
+            "出库日",
+            "数量",
+            "入口"
+          ],
+          "rows": [
+            "XP-OUT-5SYNN6 待审批 正式出库 成品出库 SP-E3S5WZ UIQA530 测试客户 01 2026-12-18 10.00 查看详情"
+          ],
+          "pager": "共 1 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ],
+      "dialog": "出库单生成和审批\n出库登记\n从出库计划生成\n出库计划\nOP-SP-E3S5WZ / SP-E3S5WZ / 已排库位\n出库单号\n出库模式\n正式出库\n出库日期\n仓库\n公司仓库\n库位\nUIQA532-A01\n\n先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。\n\n经办人\n异常原因\n生成出库单\n提交和审批\n提交审批\n审批人\n审批日期\n授权负库存出库\n审批出库"
+    },
+    "dialog": {
+      "text": "出库单生成和审批\n出库登记\n从出库计划生成\n出库计划\nOP-SP-E3S5WZ / SP-E3S5WZ / 已排库位\n出库单号\n出库模式\n正式出库\n出库日期\n仓库\n公司仓库\n库位\nUIQA532-A01\n\n先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。\n\n经办人\n异常原因\n生成出库单\n提交和审批\n提交审批\n审批人\n审批日期\n授权负库存出库\n审批出库",
+      "fields": [
+        [
+          "出库计划",
+          null,
+          "outbound-order-plan-id",
+          "search",
+          false,
+          "OP-SP-E3S5WZ / SP-E3S5WZ / 已排库位"
+        ],
+        [
+          "出库单号",
+          null,
+          "outbound-order-code",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "出库模式",
+          null,
+          "outbound-order-mode",
+          "search",
+          false,
+          "正式出库"
+        ],
+        [
+          "出库日期",
+          null,
+          "outbound-order-date",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "仓库",
+          "仓库",
+          "outbound-order-warehouse-id",
+          "search",
+          false,
+          "公司仓库"
+        ],
+        [
+          "库位",
+          "库位",
+          "outbound-order-location-id",
+          "search",
+          false,
+          "UIQA532-A01"
+        ],
+        [
+          "经办人",
+          null,
+          "outbound-order-operator",
+          "text",
+          false,
+          "UIQA532 模拟经办人"
+        ],
+        [
+          "异常原因",
+          null,
+          "outbound-exception-reason",
+          "textarea",
+          false,
+          ""
+        ],
+        [
+          "审批人",
+          null,
+          "outbound-reviewer-name",
+          "text",
+          true,
+          "验收审批员"
+        ],
+        [
+          "审批日期",
+          null,
+          "outbound-approved-at",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "授权负库存出库",
+          "授权负库存出库",
+          "outbound-allow-negative",
+          "checkbox",
+          false,
+          false
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "生成出库单",
+          false,
+          "submit"
+        ],
+        [
+          "提交审批",
+          true,
+          "button"
+        ],
+        [
+          "审批出库",
+          false,
+          "submit"
+        ]
+      ]
+    }
+  },
+  "msg": [
+    "XP-OUT-5SYNN6 已提交审批"
+  ]
+}

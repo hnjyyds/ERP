@@ -1,0 +1,544 @@
+{
+  "z": {
+    "text": "完成 QC 查验 · QC-YEN367\n排期：2026/12/19 09:00\nPC-FWJFPW / UIQA530 测试供应商 01\n查验结论\n实际查验日期\n*\n查验结果\n*\n通过\n查验明细\nUIQA530-P-01\n合同明细 1\n商品名称\n*\n查验数量\n*\n不良数量\n单位\n*\n明细结果\n*\n通过\n明细备注\n异常问题\n整单通过时不能登记异常\n关联商品\nUIQA530-P-01\n问题类型\n严重度\n主要\n问题描述\n整改措施\n现场凭证\n查验图片\nUIQA-A.png\nUIQA-B.png\n完成 QC 查验",
+    "fields": [
+      [
+        "实际查验日期",
+        null,
+        "quality-task-inspected-at",
+        "date",
+        false,
+        "2026-12-18"
+      ],
+      [
+        "查验结果",
+        null,
+        "quality-task-result",
+        "search",
+        false,
+        "通过"
+      ],
+      [
+        "商品名称",
+        null,
+        "line-0-product-name",
+        "text",
+        false,
+        "UIQA530 验收围巾 01"
+      ],
+      [
+        "查验数量",
+        null,
+        "line-0-inspected-quantity",
+        "number",
+        false,
+        "10"
+      ],
+      [
+        "不良数量",
+        null,
+        "line-0-failed-quantity",
+        "number",
+        false,
+        "0"
+      ],
+      [
+        "单位",
+        null,
+        "line-0-unit",
+        "text",
+        false,
+        "pcs"
+      ],
+      [
+        "明细结果",
+        null,
+        "line-0-result",
+        "search",
+        false,
+        "通过"
+      ],
+      [
+        "明细备注",
+        null,
+        "line-0-remark",
+        "text",
+        false,
+        "UIQA532-01 模拟全部通过"
+      ],
+      [
+        "关联商品",
+        null,
+        "quality-task-issue-line",
+        "search",
+        false,
+        "UIQA530-P-01"
+      ],
+      [
+        "问题类型",
+        null,
+        "quality-task-issue-type",
+        "text",
+        false,
+        ""
+      ],
+      [
+        "严重度",
+        null,
+        "quality-task-severity",
+        "search",
+        false,
+        "主要"
+      ],
+      [
+        "问题描述",
+        null,
+        "quality-task-description",
+        "textarea",
+        true,
+        ""
+      ],
+      [
+        "整改措施",
+        null,
+        "quality-task-corrective-action",
+        "text",
+        true,
+        ""
+      ],
+      [
+        "查验图片",
+        "上传查验图片",
+        "quality-task-evidence",
+        "file",
+        false,
+        ""
+      ]
+    ],
+    "buttons": [
+      [
+        "",
+        false,
+        "button"
+      ],
+      [
+        "完成 QC 查验",
+        false,
+        "submit"
+      ]
+    ]
+  },
+  "open": {
+    "before": "screenshots/qca-source-1440.png",
+    "size": [
+      "image/png",
+      640,
+      480,
+      640,
+      480
+    ],
+    "shot": "screenshots/qca-image-1440.png"
+  },
+  "reply": {
+    "url": "http://127.0.0.1:18530/quality/tasks",
+    "time": "2026-12-18T10:59:55.524Z",
+    "shot": "screenshots/qc-done-1440.png",
+    "info": {
+      "route": "/quality/tasks",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n我的 QC 任务\n42\n我的任务\n21\n待查验\n20\n查验中\n0\n已完成\n1\n已逾期\n0\nQC-YEN367 已完成查验，结果：通过\n任务列表\n任务搜索\n任务状态\n全部状态\n \n查询\nQC 任务单号\t采购合同\t供应商\t排期时间\t状态\t结果\t操作\n\nQC 任务单号\n\t\n采购合同\n\t\n供应商\n\t\n排期时间\n\t\n状态\n\t\n结果\n\t\n操作\n\nQC-YCJRUT\tPC-Z4CBTJ\tUIQA530 测试供应商 16\t2026/12/19 09:00\t待查验\t未判定\t\n查看详情\n开始查验\n调整排期\n取消\n\nQC-V475CS\tPC-26N6PV\tUIQA530 测试供应商 12\t2026/12/19 09:00\t待查验\t未判定\t\n查看详情\n开始查验\n调整排期\n取消\n\nQC-TMB434\tPC-N2W3UR\tUIQA530 测试供应商 06\t2026/12/19 09:00\t待查验\t未判定\t\n查看详情\n开始查验\n调整排期\n取消\n\nQC-T5QKS2\tPC-8NZT9K\tUIQA530 测试供应商 10\t2026/12/19 09:00\t待查验\t未判定\t\n查看详情\n开始查验\n调整排期\n取消\n\nQC-SXKTTZ\tPC-RZJ7B2\tUIQA530 测试供应商 09\t2026/12/19 09:00\t待查验\t未判定\t\n查看详情\n开始查验\n调整排期\n取消\n\nQC-S49Z7A\tPC-5XG7QQ\tUIQA530 测试供应商 03\t2026/12/19 09:00\t待查验\t未判定\t\n查看详情\n开始查验\n调整排期\n取消\n\nQC-NUSH9T\tPC-SFYHTW\tUIQA530 测试供应商 18\t2026/12/19 09:00\t待查验\t未判定\t\n查看详情\n开始查验\n调整排期\n取消\n\nQC-J4G3M5\tPC-GP8QT2\tUIQA530 测试供应商 05\t2026/12/19 09:00\t待查验\t未判定\t\n查看详情\n开始查验\n调整排期\n取消\n\nQC-HJM267\tPC-VX8QC4\tUIQA530 测试供应商 13\t2026/12/19 09:00\t待查验\t未判定\t\n查看详情\n开始查验\n调整排期\n取消\n\nQC-EAB7EU\tPC-2U4EYU\tUIQA530 测试供应商 17\t2026/12/19 09:00\t待查验\t未判定\t\n查看详情\n开始查验\n调整排期\n取消\n\nQC-DAV4K9\tPC-369ZTV\tUIQA530 测试供应商 20\t2026/12/19 09:00\t待查验\t未判定\t\n查看详情\n开始查验\n调整排期\n取消\n\nQC-CE5KF3\tPC-MKS8R5\tUIQA530 测试供应商 07\t2026/12/19 09:00\t待查验\t未判定\t\n查看详情\n开始查验\n调整排期\n取消\n\nQC-A5HEZG\tPC-PXXF6Q\tUIQA530 测试供应商 02\t2026/12/19 09:00\t待查验\t未判定\t\n查看详情\n开始查验\n调整排期\n取消\n\nQC-8KF3SW\tPC-BBCMSM\tUIQA530 测试供应商 04\t2026/12/19 09:00\t待查验\t未判定\t\n查看详情\n开始查验\n调整排期\n取消\n\nQC-8GGGGY\tPC-GJ2EE2\tUIQA530 测试供应商 11\t2026/12/19 09:00\t待查验\t未判定\t\n查看详情\n开始查验\n调整排期\n取消\n\nQC-72DQS8\tPC-HPXNN9\tUIQA530 测试供应商 21\t2026/12/19 09:00\t待查验\t未判定\t\n查看详情\n开始查验\n调整排期\n取消\n\nQC-4MP8BC\tPC-ZFDYJU\tUIQA530 测试供应商 14\t2026/12/19 09:00\t待查验\t未判定\t\n查看详情\n开始查验\n调整排期\n取消\n\nQC-48A9UP\tPC-CY8QJB\tUIQA530 测试供应商 08\t2026/12/19 09:00\t待查验\t未判定\t\n查看详情\n开始查验\n调整排期\n取消\n\nQC-2XCTKS\tPC-6AX4YM\tUIQA530 测试供应商 19\t2026/12/19 09:00\t待查验\t未判定\t\n查看详情\n开始查验\n调整排期\n取消\n\nQC-2GE87P\tPC-GWQ6PA\tUIQA530 测试供应商 15\t2026/12/19 09:00\t待查验\t未判定\t\n查看详情\n开始查验\n调整排期\n取消\n\nQC-YEN367\tPC-FWJFPW\tUIQA530 测试供应商 01\t2026/12/19 09:00\t已完成\t通过\t\n查看详情\n共 21 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "42",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "开始查验",
+          false
+        ],
+        [
+          "调整排期",
+          false
+        ],
+        [
+          "取消",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "开始查验",
+          false
+        ],
+        [
+          "调整排期",
+          false
+        ],
+        [
+          "取消",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "开始查验",
+          false
+        ],
+        [
+          "调整排期",
+          false
+        ],
+        [
+          "取消",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "开始查验",
+          false
+        ],
+        [
+          "调整排期",
+          false
+        ],
+        [
+          "取消",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "开始查验",
+          false
+        ],
+        [
+          "调整排期",
+          false
+        ],
+        [
+          "取消",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "开始查验",
+          false
+        ],
+        [
+          "调整排期",
+          false
+        ],
+        [
+          "取消",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "开始查验",
+          false
+        ],
+        [
+          "调整排期",
+          false
+        ],
+        [
+          "取消",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "开始查验",
+          false
+        ],
+        [
+          "调整排期",
+          false
+        ],
+        [
+          "取消",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "开始查验",
+          false
+        ],
+        [
+          "调整排期",
+          false
+        ],
+        [
+          "取消",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "开始查验",
+          false
+        ],
+        [
+          "调整排期",
+          false
+        ],
+        [
+          "取消",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "开始查验",
+          false
+        ],
+        [
+          "调整排期",
+          false
+        ],
+        [
+          "取消",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "开始查验",
+          false
+        ],
+        [
+          "调整排期",
+          false
+        ],
+        [
+          "取消",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "开始查验",
+          false
+        ],
+        [
+          "调整排期",
+          false
+        ],
+        [
+          "取消",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "开始查验",
+          false
+        ],
+        [
+          "调整排期",
+          false
+        ],
+        [
+          "取消",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "开始查验",
+          false
+        ],
+        [
+          "调整排期",
+          false
+        ],
+        [
+          "取消",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "开始查验",
+          false
+        ],
+        [
+          "调整排期",
+          false
+        ],
+        [
+          "取消",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "开始查验",
+          false
+        ],
+        [
+          "调整排期",
+          false
+        ],
+        [
+          "取消",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "开始查验",
+          false
+        ],
+        [
+          "调整排期",
+          false
+        ],
+        [
+          "取消",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "开始查验",
+          false
+        ],
+        [
+          "调整排期",
+          false
+        ],
+        [
+          "取消",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          "开始查验",
+          false
+        ],
+        [
+          "调整排期",
+          false
+        ],
+        [
+          "取消",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "QC 任务单号",
+            "采购合同",
+            "供应商",
+            "排期时间",
+            "状态",
+            "结果",
+            "操作"
+          ],
+          "rows": [
+            "QC-YCJRUT PC-Z4CBTJ UIQA530 测试供应商 16 2026/12/19 09:00 待查验 未判定 查看详情 开始查验 调整排期 取消",
+            "QC-V475CS PC-26N6PV UIQA530 测试供应商 12 2026/12/19 09:00 待查验 未判定 查看详情 开始查验 调整排期 取消",
+            "QC-TMB434 PC-N2W3UR UIQA530 测试供应商 06 2026/12/19 09:00 待查验 未判定 查看详情 开始查验 调整排期 取消",
+            "QC-T5QKS2 PC-8NZT9K UIQA530 测试供应商 10 2026/12/19 09:00 待查验 未判定 查看详情 开始查验 调整排期 取消",
+            "QC-SXKTTZ PC-RZJ7B2 UIQA530 测试供应商 09 2026/12/19 09:00 待查验 未判定 查看详情 开始查验 调整排期 取消",
+            "QC-S49Z7A PC-5XG7QQ UIQA530 测试供应商 03 2026/12/19 09:00 待查验 未判定 查看详情 开始查验 调整排期 取消",
+            "QC-NUSH9T PC-SFYHTW UIQA530 测试供应商 18 2026/12/19 09:00 待查验 未判定 查看详情 开始查验 调整排期 取消",
+            "QC-J4G3M5 PC-GP8QT2 UIQA530 测试供应商 05 2026/12/19 09:00 待查验 未判定 查看详情 开始查验 调整排期 取消",
+            "QC-HJM267 PC-VX8QC4 UIQA530 测试供应商 13 2026/12/19 09:00 待查验 未判定 查看详情 开始查验 调整排期 取消",
+            "QC-EAB7EU PC-2U4EYU UIQA530 测试供应商 17 2026/12/19 09:00 待查验 未判定 查看详情 开始查验 调整排期 取消",
+            "QC-DAV4K9 PC-369ZTV UIQA530 测试供应商 20 2026/12/19 09:00 待查验 未判定 查看详情 开始查验 调整排期 取消",
+            "QC-CE5KF3 PC-MKS8R5 UIQA530 测试供应商 07 2026/12/19 09:00 待查验 未判定 查看详情 开始查验 调整排期 取消",
+            "QC-A5HEZG PC-PXXF6Q UIQA530 测试供应商 02 2026/12/19 09:00 待查验 未判定 查看详情 开始查验 调整排期 取消",
+            "QC-8KF3SW PC-BBCMSM UIQA530 测试供应商 04 2026/12/19 09:00 待查验 未判定 查看详情 开始查验 调整排期 取消",
+            "QC-8GGGGY PC-GJ2EE2 UIQA530 测试供应商 11 2026/12/19 09:00 待查验 未判定 查看详情 开始查验 调整排期 取消",
+            "QC-72DQS8 PC-HPXNN9 UIQA530 测试供应商 21 2026/12/19 09:00 待查验 未判定 查看详情 开始查验 调整排期 取消",
+            "QC-4MP8BC PC-ZFDYJU UIQA530 测试供应商 14 2026/12/19 09:00 待查验 未判定 查看详情 开始查验 调整排期 取消",
+            "QC-48A9UP PC-CY8QJB UIQA530 测试供应商 08 2026/12/19 09:00 待查验 未判定 查看详情 开始查验 调整排期 取消",
+            "QC-2XCTKS PC-6AX4YM UIQA530 测试供应商 19 2026/12/19 09:00 待查验 未判定 查看详情 开始查验 调整排期 取消",
+            "QC-2GE87P PC-GWQ6PA UIQA530 测试供应商 15 2026/12/19 09:00 待查验 未判定 查看详情 开始查验 调整排期 取消",
+            "QC-YEN367 PC-FWJFPW UIQA530 测试供应商 01 2026/12/19 09:00 已完成 通过 查看详情"
+          ],
+          "pager": "共 21 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ],
+      "dialog": "完成 QC 查验 · QC-YEN367排期：2026/12/19 09:00PC-FWJFPW / UIQA530 测试供应商 01查验结论实际查验日期*查验结果*通过查验明细UIQA530-P-01合同明细 1商品名称*查验数量*不良数量单位*明细结果*通过明细备注异常问题整单通过时不能登记异常关联商品UIQA530-P-01问题类型严重度主要问题描述整改措施现场凭证查验图片UIQA-A.pngUIQA-B.png完成 QC 查验"
+    },
+    "dialog": null
+  },
+  "hints": [
+    "QC-YEN367 已完成查验，结果：通过"
+  ]
+}

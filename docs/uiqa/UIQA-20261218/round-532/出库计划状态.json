@@ -1,0 +1,227 @@
+[
+  {
+    "route": "/warehouse/outbound-plans",
+    "id": "C08",
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:16:13.891Z",
+    "checks": [
+      {
+        "code": "OP-SP-E3S5WZ",
+        "action": "查看详情",
+        "line": "OP-SP-E3S5WZ 已关闭 成品出库 SP-E3S5WZ UIQA530 测试客户 01 2026-12-18 10.00 查看详情",
+        "after": {
+          "route": "/warehouse/outbound-plans/e2fe8c67-408a-42f0-aeca-6e1e6cb56947?returnTo=%2Fwarehouse%2Foutbound-plans",
+          "size": [
+            1440,
+            900
+          ],
+          "body": "业务模块\n\n出库计划\n65\n出库计划\n21\n待安排\n20\n已排库位\n0\n待出库数量\n410.00\n发货来源\n21\n出库计划明细\n返回列表\n计划号\nOP-SP-E3S5WZ\n来源单据\n发货计划 / SP-E3S5WZ\n客户\nUIQA530 测试客户 01\n出库类型\n成品出库\n计划状态\n已关闭\n计划出库日\n2026-12-18\n库位\n公司仓库 / UIQA532-A01\n已出库商品\n1 条\n商品\t规格\t计划数量\t已出库\t状态\nUIQA530-P-01 UIQA530 验收围巾 01\t150×70 cm\t10 pcs\t10 pcs\t已出库",
+          "buttons": [
+            [
+              "65",
+              false
+            ],
+            [
+              "系统设置",
+              false
+            ],
+            [
+              "返回列表",
+              false
+            ]
+          ],
+          "tables": []
+        },
+        "form": null,
+        "shot": "screenshots/warehouse-outbound-plans-OP-SP-E3S5WZ-result-1440.png",
+        "matched": true
+      },
+      {
+        "code": "OP-SP-57E9J4",
+        "action": "查看详情",
+        "line": "OP-SP-57E9J4 待安排 成品出库 SP-57E9J4 UIQA530 测试客户 02 2026-12-18 11.00 查看详情",
+        "after": {
+          "route": "/warehouse/outbound-plans/88e8fad8-2450-4911-a190-0e2ccb78f262?returnTo=%2Fwarehouse%2Foutbound-plans",
+          "size": [
+            1440,
+            900
+          ],
+          "body": "业务模块\n\n出库计划\n65\n出库计划\n21\n待安排\n20\n已排库位\n0\n待出库数量\n410.00\n发货来源\n21\n出库计划明细\n返回列表\n计划号\nOP-SP-57E9J4\n来源单据\n发货计划 / SP-57E9J4\n客户\nUIQA530 测试客户 02\n出库类型\n成品出库\n计划状态\n待安排\n计划出库日\n2026-12-18\n库位\n未安排 / 未安排\n待出库商品\n1 条\n商品\t规格\t计划数量\t已出库\t状态\nUIQA530-P-02 UIQA530 验收围巾 02\t151×70 cm\t11 pcs\t0 pcs\t待出库",
+          "buttons": [
+            [
+              "65",
+              false
+            ],
+            [
+              "系统设置",
+              false
+            ],
+            [
+              "返回列表",
+              false
+            ]
+          ],
+          "tables": []
+        },
+        "form": null,
+        "shot": "screenshots/warehouse-outbound-plans-OP-SP-57E9J4-result-1440.png",
+        "matched": true
+      }
+    ],
+    "done": true
+  },
+  {
+    "route": "/warehouse/outbound-plans",
+    "id": "C08",
+    "view": [
+      1280,
+      720
+    ],
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:16:16.183Z",
+    "checks": [
+      {
+        "code": "OP-SP-E3S5WZ",
+        "action": "查看详情",
+        "line": "OP-SP-E3S5WZ 已关闭 成品出库 SP-E3S5WZ UIQA530 测试客户 01 2026-12-18 10.00 查看详情",
+        "after": {
+          "route": "/warehouse/outbound-plans/e2fe8c67-408a-42f0-aeca-6e1e6cb56947?returnTo=%2Fwarehouse%2Foutbound-plans",
+          "size": [
+            1280,
+            720
+          ],
+          "body": "业务模块\n\n出库计划\n65\n出库计划\n21\n待安排\n20\n已排库位\n0\n待出库数量\n410.00\n发货来源\n21\n出库计划明细\n返回列表\n计划号\nOP-SP-E3S5WZ\n来源单据\n发货计划 / SP-E3S5WZ\n客户\nUIQA530 测试客户 01\n出库类型\n成品出库\n计划状态\n已关闭\n计划出库日\n2026-12-18\n库位\n公司仓库 / UIQA532-A01\n已出库商品\n1 条\n商品\t规格\t计划数量\t已出库\t状态\nUIQA530-P-01 UIQA530 验收围巾 01\t150×70 cm\t10 pcs\t10 pcs\t已出库",
+          "buttons": [
+            [
+              "65",
+              false
+            ],
+            [
+              "系统设置",
+              false
+            ],
+            [
+              "返回列表",
+              false
+            ]
+          ],
+          "tables": []
+        },
+        "form": null,
+        "shot": "screenshots/warehouse-outbound-plans-OP-SP-E3S5WZ-result-1280.png",
+        "matched": true
+      },
+      {
+        "code": "OP-SP-57E9J4",
+        "action": "查看详情",
+        "line": "OP-SP-57E9J4 待安排 成品出库 SP-57E9J4 UIQA530 测试客户 02 2026-12-18 11.00 查看详情",
+        "after": {
+          "route": "/warehouse/outbound-plans/88e8fad8-2450-4911-a190-0e2ccb78f262?returnTo=%2Fwarehouse%2Foutbound-plans",
+          "size": [
+            1280,
+            720
+          ],
+          "body": "业务模块\n\n出库计划\n65\n出库计划\n21\n待安排\n20\n已排库位\n0\n待出库数量\n410.00\n发货来源\n21\n出库计划明细\n返回列表\n计划号\nOP-SP-57E9J4\n来源单据\n发货计划 / SP-57E9J4\n客户\nUIQA530 测试客户 02\n出库类型\n成品出库\n计划状态\n待安排\n计划出库日\n2026-12-18\n库位\n未安排 / 未安排\n待出库商品\n1 条\n商品\t规格\t计划数量\t已出库\t状态\nUIQA530-P-02 UIQA530 验收围巾 02\t151×70 cm\t11 pcs\t0 pcs\t待出库",
+          "buttons": [
+            [
+              "65",
+              false
+            ],
+            [
+              "系统设置",
+              false
+            ],
+            [
+              "返回列表",
+              false
+            ]
+          ],
+          "tables": []
+        },
+        "form": null,
+        "shot": "screenshots/warehouse-outbound-plans-OP-SP-57E9J4-result-1280.png",
+        "matched": true
+      }
+    ],
+    "done": true
+  },
+  {
+    "route": "/warehouse/outbound-plans",
+    "id": "C08",
+    "view": [
+      390,
+      844
+    ],
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:16:19.381Z",
+    "checks": [
+      {
+        "code": "OP-SP-E3S5WZ",
+        "action": "查看详情",
+        "line": "OP-SP-E3S5WZ 已关闭 成品出库 SP-E3S5WZ UIQA530 测试客户 01 2026-12-18 10.00 查看详情",
+        "after": {
+          "route": "/warehouse/outbound-plans/e2fe8c67-408a-42f0-aeca-6e1e6cb56947?returnTo=%2Fwarehouse%2Foutbound-plans",
+          "size": [
+            390,
+            844
+          ],
+          "body": "业务模块\n\n出库计划\n65\n出库计划\n21\n待安排\n20\n已排库位\n0\n待出库数量\n410.00\n发货来源\n21\n出库计划明细\n返回列表\n计划号\nOP-SP-E3S5WZ\n来源单据\n发货计划 / SP-E3S5WZ\n客户\nUIQA530 测试客户 01\n出库类型\n成品出库\n计划状态\n已关闭\n计划出库日\n2026-12-18\n库位\n公司仓库 / UIQA532-A01\n已出库商品\n1 条\n商品\t规格\t计划数量\t已出库\t状态\nUIQA530-P-01 UIQA530 验收围巾 01\t150×70 cm\t10 pcs\t10 pcs\t已出库",
+          "buttons": [
+            [
+              "65",
+              false
+            ],
+            [
+              "系统设置",
+              false
+            ],
+            [
+              "返回列表",
+              false
+            ]
+          ],
+          "tables": []
+        },
+        "form": null,
+        "shot": "screenshots/warehouse-outbound-plans-OP-SP-E3S5WZ-result-390.png",
+        "matched": true
+      },
+      {
+        "code": "OP-SP-57E9J4",
+        "action": "查看详情",
+        "line": "OP-SP-57E9J4 待安排 成品出库 SP-57E9J4 UIQA530 测试客户 02 2026-12-18 11.00 查看详情",
+        "after": {
+          "route": "/warehouse/outbound-plans/88e8fad8-2450-4911-a190-0e2ccb78f262?returnTo=%2Fwarehouse%2Foutbound-plans",
+          "size": [
+            390,
+            844
+          ],
+          "body": "业务模块\n\n出库计划\n65\n出库计划\n21\n待安排\n20\n已排库位\n0\n待出库数量\n410.00\n发货来源\n21\n出库计划明细\n返回列表\n计划号\nOP-SP-57E9J4\n来源单据\n发货计划 / SP-57E9J4\n客户\nUIQA530 测试客户 02\n出库类型\n成品出库\n计划状态\n待安排\n计划出库日\n2026-12-18\n库位\n未安排 / 未安排\n待出库商品\n1 条\n商品\t规格\t计划数量\t已出库\t状态\nUIQA530-P-02 UIQA530 验收围巾 02\t151×70 cm\t11 pcs\t0 pcs\t待出库",
+          "buttons": [
+            [
+              "65",
+              false
+            ],
+            [
+              "系统设置",
+              false
+            ],
+            [
+              "返回列表",
+              false
+            ]
+          ],
+          "tables": []
+        },
+        "form": null,
+        "shot": "screenshots/warehouse-outbound-plans-OP-SP-57E9J4-result-390.png",
+        "matched": true
+      }
+    ],
+    "done": true
+  }
+]

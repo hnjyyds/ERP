@@ -1,0 +1,76 @@
+{
+  "url": "http://127.0.0.1:18530/warehouse/outbound-plans",
+  "time": "2026-12-18T11:12:43.244Z",
+  "shot": "screenshots/op-2-1440.png",
+  "info": {
+    "route": "/warehouse/outbound-plans",
+    "size": [
+      1440,
+      900
+    ],
+    "body": "业务模块\n\n出库计划\n64\n出库计划\n2\n待安排\n2\n已排库位\n0\n待出库数量\n21.00\n发货来源\n2\n出库计划\n计划搜索\n出库状态\n全部状态\n出库类型\n全部类型\n来源类型\n全部来源\n客户\n输入客户编号或名称\n来源单\n按来源单号搜索\n查询\n生成/排库位\n计划号\t状态\t类型\t来源单\t客户\t计划出库日\t数量\t入口\n\n计划号\n\t\n状态\n\t\n类型\n\t\n来源单\n\t\n客户\n\t\n计划出库日\n\t\n数量\n\t\n入口\n\nOP-SP-57E9J4\t待安排\t成品出库\tSP-57E9J4\tUIQA530 测试客户 02\t2026-12-18\t11.00\t\n查看详情\n\nOP-SP-E3S5WZ\t待安排\t成品出库\tSP-E3S5WZ\tUIQA530 测试客户 01\t2026-12-18\t10.00\t\n查看详情\n共 2 条\n1\n50 条/页",
+    "buttons": [
+      [
+        "64",
+        false
+      ],
+      [
+        "系统设置",
+        false
+      ],
+      [
+        "查询",
+        false
+      ],
+      [
+        "生成/排库位",
+        false
+      ],
+      [
+        "OP-SP-57E9J4",
+        false
+      ],
+      [
+        "查看详情",
+        false
+      ],
+      [
+        "OP-SP-E3S5WZ",
+        false
+      ],
+      [
+        "查看详情",
+        false
+      ],
+      [
+        null,
+        true
+      ],
+      [
+        null,
+        true
+      ]
+    ],
+    "tables": [
+      {
+        "heads": [
+          "计划号",
+          "状态",
+          "类型",
+          "来源单",
+          "客户",
+          "计划出库日",
+          "数量",
+          "入口"
+        ],
+        "rows": [
+          "OP-SP-57E9J4 待安排 成品出库 SP-57E9J4 UIQA530 测试客户 02 2026-12-18 11.00 查看详情",
+          "OP-SP-E3S5WZ 待安排 成品出库 SP-E3S5WZ UIQA530 测试客户 01 2026-12-18 10.00 查看详情"
+        ],
+        "pager": "共 2 条\n1\n50 条/页",
+        "sorting": 0
+      }
+    ]
+  },
+  "dialog": null
+}

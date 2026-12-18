@@ -1,0 +1,1211 @@
+[
+  {
+    "route": "/finance/reimbursements",
+    "id": "D08",
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T10:47:40.492Z",
+    "code": "UIQA532-RB-01",
+    "amount": "2.75",
+    "before": {
+      "route": "/finance/reimbursements",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n报销管理\n报销单列表\n搜索\n状态\n全部状态\n分类\n全部分类\n查询\n新增报销\n报销单号\t申请人\t部门\t分类\t金额\t状态\n\n报销单号\n\t\n申请人\n\t\n部门\n\t\n分类\n\t\n金额\n\t\n状态\n\nUIQA532-RB-21\t系统管理员\t管理部\t差旅\tCNY 57.75\t待审批\nUIQA532-RB-20\t系统管理员\t管理部\t差旅\tCNY 55.00\t待审批\nUIQA532-RB-19\t系统管理员\t管理部\t差旅\tCNY 52.25\t待审批\nUIQA532-RB-18\t系统管理员\t管理部\t差旅\tCNY 49.50\t待审批\nUIQA532-RB-17\t系统管理员\t管理部\t差旅\tCNY 46.75\t待审批\nUIQA532-RB-16\t系统管理员\t管理部\t差旅\tCNY 44.00\t待审批\nUIQA532-RB-15\t系统管理员\t管理部\t差旅\tCNY 41.25\t待审批\nUIQA532-RB-14\t系统管理员\t管理部\t差旅\tCNY 38.50\t待审批\nUIQA532-RB-13\t系统管理员\t管理部\t差旅\tCNY 35.75\t待审批\nUIQA532-RB-12\t系统管理员\t管理部\t差旅\tCNY 33.00\t待审批\nUIQA532-RB-11\t系统管理员\t管理部\t差旅\tCNY 30.25\t待审批\nUIQA532-RB-10\t系统管理员\t管理部\t差旅\tCNY 27.50\t待审批\nUIQA532-RB-09\t系统管理员\t管理部\t差旅\tCNY 24.75\t待审批\nUIQA532-RB-08\t系统管理员\t管理部\t差旅\tCNY 22.00\t待审批\nUIQA532-RB-07\t系统管理员\t管理部\t差旅\tCNY 19.25\t待审批\nUIQA532-RB-06\t系统管理员\t管理部\t差旅\tCNY 16.50\t待审批\nUIQA532-RB-05\t系统管理员\t管理部\t差旅\tCNY 13.75\t待审批\nUIQA532-RB-04\t系统管理员\t管理部\t差旅\tCNY 11.00\t待审批\nUIQA532-RB-03\t系统管理员\t管理部\t差旅\tCNY 8.25\t待审批\nUIQA532-RB-02\t系统管理员\t管理部\t差旅\tCNY 5.50\t待审批\nUIQA532-RB-01\t系统管理员\t管理部\t差旅\tCNY 2.75\t待审批\n共 21 条\n1\n50 条/页\n报销单 21 条\nCNY 635.25\n审批与付款\n报销单号\nUIQA532-RB-21\n\n\n当前状态\n待审批\n\n\n金额\nCNY 57.75\n\n\n审批人\n验收审批员\n审批通过\n驳 回\n银行转账\n确认付款",
+      "buttons": [
+        [
+          "通知",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "新增报销",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          "审批通过",
+          false
+        ],
+        [
+          "驳 回",
+          false
+        ],
+        [
+          "确认付款",
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "报销单号",
+            "申请人",
+            "部门",
+            "分类",
+            "金额",
+            "状态"
+          ],
+          "rows": [
+            "UIQA532-RB-21 系统管理员 管理部 差旅 CNY 57.75 待审批",
+            "UIQA532-RB-20 系统管理员 管理部 差旅 CNY 55.00 待审批",
+            "UIQA532-RB-19 系统管理员 管理部 差旅 CNY 52.25 待审批",
+            "UIQA532-RB-18 系统管理员 管理部 差旅 CNY 49.50 待审批",
+            "UIQA532-RB-17 系统管理员 管理部 差旅 CNY 46.75 待审批",
+            "UIQA532-RB-16 系统管理员 管理部 差旅 CNY 44.00 待审批",
+            "UIQA532-RB-15 系统管理员 管理部 差旅 CNY 41.25 待审批",
+            "UIQA532-RB-14 系统管理员 管理部 差旅 CNY 38.50 待审批",
+            "UIQA532-RB-13 系统管理员 管理部 差旅 CNY 35.75 待审批",
+            "UIQA532-RB-12 系统管理员 管理部 差旅 CNY 33.00 待审批",
+            "UIQA532-RB-11 系统管理员 管理部 差旅 CNY 30.25 待审批",
+            "UIQA532-RB-10 系统管理员 管理部 差旅 CNY 27.50 待审批",
+            "UIQA532-RB-09 系统管理员 管理部 差旅 CNY 24.75 待审批",
+            "UIQA532-RB-08 系统管理员 管理部 差旅 CNY 22.00 待审批",
+            "UIQA532-RB-07 系统管理员 管理部 差旅 CNY 19.25 待审批",
+            "UIQA532-RB-06 系统管理员 管理部 差旅 CNY 16.50 待审批",
+            "UIQA532-RB-05 系统管理员 管理部 差旅 CNY 13.75 待审批",
+            "UIQA532-RB-04 系统管理员 管理部 差旅 CNY 11.00 待审批",
+            "UIQA532-RB-03 系统管理员 管理部 差旅 CNY 8.25 待审批",
+            "UIQA532-RB-02 系统管理员 管理部 差旅 CNY 5.50 待审批",
+            "UIQA532-RB-01 系统管理员 管理部 差旅 CNY 2.75 待审批"
+          ],
+          "pager": "共 21 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "line": "screenshots/finance-reimbursements-check-line-1440.png",
+    "detail": {
+      "route": "/finance/reimbursements",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n报销管理\n报销单列表\n搜索\n状态\n全部状态\n分类\n全部分类\n查询\n新增报销\n报销单号\t申请人\t部门\t分类\t金额\t状态\n\n报销单号\n\t\n申请人\n\t\n部门\n\t\n分类\n\t\n金额\n\t\n状态\n\nUIQA532-RB-21\t系统管理员\t管理部\t差旅\tCNY 57.75\t待审批\nUIQA532-RB-20\t系统管理员\t管理部\t差旅\tCNY 55.00\t待审批\nUIQA532-RB-19\t系统管理员\t管理部\t差旅\tCNY 52.25\t待审批\nUIQA532-RB-18\t系统管理员\t管理部\t差旅\tCNY 49.50\t待审批\nUIQA532-RB-17\t系统管理员\t管理部\t差旅\tCNY 46.75\t待审批\nUIQA532-RB-16\t系统管理员\t管理部\t差旅\tCNY 44.00\t待审批\nUIQA532-RB-15\t系统管理员\t管理部\t差旅\tCNY 41.25\t待审批\nUIQA532-RB-14\t系统管理员\t管理部\t差旅\tCNY 38.50\t待审批\nUIQA532-RB-13\t系统管理员\t管理部\t差旅\tCNY 35.75\t待审批\nUIQA532-RB-12\t系统管理员\t管理部\t差旅\tCNY 33.00\t待审批\nUIQA532-RB-11\t系统管理员\t管理部\t差旅\tCNY 30.25\t待审批\nUIQA532-RB-10\t系统管理员\t管理部\t差旅\tCNY 27.50\t待审批\nUIQA532-RB-09\t系统管理员\t管理部\t差旅\tCNY 24.75\t待审批\nUIQA532-RB-08\t系统管理员\t管理部\t差旅\tCNY 22.00\t待审批\nUIQA532-RB-07\t系统管理员\t管理部\t差旅\tCNY 19.25\t待审批\nUIQA532-RB-06\t系统管理员\t管理部\t差旅\tCNY 16.50\t待审批\nUIQA532-RB-05\t系统管理员\t管理部\t差旅\tCNY 13.75\t待审批\nUIQA532-RB-04\t系统管理员\t管理部\t差旅\tCNY 11.00\t待审批\nUIQA532-RB-03\t系统管理员\t管理部\t差旅\tCNY 8.25\t待审批\nUIQA532-RB-02\t系统管理员\t管理部\t差旅\tCNY 5.50\t待审批\nUIQA532-RB-01\t系统管理员\t管理部\t差旅\tCNY 2.75\t待审批\n共 21 条\n1\n50 条/页\n报销单 21 条\nCNY 635.25\n审批与付款\n报销单号\nUIQA532-RB-01\n\n\n当前状态\n待审批\n\n\n金额\nCNY 2.75\n\n\n审批人\n验收审批员\n审批通过\n驳 回\n银行转账\n确认付款",
+      "buttons": [
+        [
+          "通知",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "新增报销",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          "审批通过",
+          false
+        ],
+        [
+          "驳 回",
+          false
+        ],
+        [
+          "确认付款",
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "报销单号",
+            "申请人",
+            "部门",
+            "分类",
+            "金额",
+            "状态"
+          ],
+          "rows": [
+            "UIQA532-RB-21 系统管理员 管理部 差旅 CNY 57.75 待审批",
+            "UIQA532-RB-20 系统管理员 管理部 差旅 CNY 55.00 待审批",
+            "UIQA532-RB-19 系统管理员 管理部 差旅 CNY 52.25 待审批",
+            "UIQA532-RB-18 系统管理员 管理部 差旅 CNY 49.50 待审批",
+            "UIQA532-RB-17 系统管理员 管理部 差旅 CNY 46.75 待审批",
+            "UIQA532-RB-16 系统管理员 管理部 差旅 CNY 44.00 待审批",
+            "UIQA532-RB-15 系统管理员 管理部 差旅 CNY 41.25 待审批",
+            "UIQA532-RB-14 系统管理员 管理部 差旅 CNY 38.50 待审批",
+            "UIQA532-RB-13 系统管理员 管理部 差旅 CNY 35.75 待审批",
+            "UIQA532-RB-12 系统管理员 管理部 差旅 CNY 33.00 待审批",
+            "UIQA532-RB-11 系统管理员 管理部 差旅 CNY 30.25 待审批",
+            "UIQA532-RB-10 系统管理员 管理部 差旅 CNY 27.50 待审批",
+            "UIQA532-RB-09 系统管理员 管理部 差旅 CNY 24.75 待审批",
+            "UIQA532-RB-08 系统管理员 管理部 差旅 CNY 22.00 待审批",
+            "UIQA532-RB-07 系统管理员 管理部 差旅 CNY 19.25 待审批",
+            "UIQA532-RB-06 系统管理员 管理部 差旅 CNY 16.50 待审批",
+            "UIQA532-RB-05 系统管理员 管理部 差旅 CNY 13.75 待审批",
+            "UIQA532-RB-04 系统管理员 管理部 差旅 CNY 11.00 待审批",
+            "UIQA532-RB-03 系统管理员 管理部 差旅 CNY 8.25 待审批",
+            "UIQA532-RB-02 系统管理员 管理部 差旅 CNY 5.50 待审批",
+            "UIQA532-RB-01 系统管理员 管理部 差旅 CNY 2.75 待审批"
+          ],
+          "pager": "共 21 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "shot": "screenshots/finance-reimbursements-check-detail-1440.png",
+    "result": "已取证",
+    "done": true
+  },
+  {
+    "route": "/finance/reimbursements",
+    "id": "D08",
+    "view": [
+      1280,
+      720
+    ],
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T10:47:43.071Z",
+    "code": "UIQA532-RB-11",
+    "amount": "30.25",
+    "before": {
+      "route": "/finance/reimbursements",
+      "size": [
+        1280,
+        720
+      ],
+      "body": "业务模块\n\n报销管理\n报销单列表\n搜索\n状态\n全部状态\n分类\n全部分类\n查询\n新增报销\n报销单号\t申请人\t部门\t分类\t金额\t状态\n\n报销单号\n\t\n申请人\n\t\n部门\n\t\n分类\n\t\n金额\n\t\n状态\n\nUIQA532-RB-21\t系统管理员\t管理部\t差旅\tCNY 57.75\t待审批\nUIQA532-RB-20\t系统管理员\t管理部\t差旅\tCNY 55.00\t待审批\nUIQA532-RB-19\t系统管理员\t管理部\t差旅\tCNY 52.25\t待审批\nUIQA532-RB-18\t系统管理员\t管理部\t差旅\tCNY 49.50\t待审批\nUIQA532-RB-17\t系统管理员\t管理部\t差旅\tCNY 46.75\t待审批\nUIQA532-RB-16\t系统管理员\t管理部\t差旅\tCNY 44.00\t待审批\nUIQA532-RB-15\t系统管理员\t管理部\t差旅\tCNY 41.25\t待审批\nUIQA532-RB-14\t系统管理员\t管理部\t差旅\tCNY 38.50\t待审批\nUIQA532-RB-13\t系统管理员\t管理部\t差旅\tCNY 35.75\t待审批\nUIQA532-RB-12\t系统管理员\t管理部\t差旅\tCNY 33.00\t待审批\nUIQA532-RB-11\t系统管理员\t管理部\t差旅\tCNY 30.25\t待审批\nUIQA532-RB-10\t系统管理员\t管理部\t差旅\tCNY 27.50\t待审批\nUIQA532-RB-09\t系统管理员\t管理部\t差旅\tCNY 24.75\t待审批\nUIQA532-RB-08\t系统管理员\t管理部\t差旅\tCNY 22.00\t待审批\nUIQA532-RB-07\t系统管理员\t管理部\t差旅\tCNY 19.25\t待审批\nUIQA532-RB-06\t系统管理员\t管理部\t差旅\tCNY 16.50\t待审批\nUIQA532-RB-05\t系统管理员\t管理部\t差旅\tCNY 13.75\t待审批\nUIQA532-RB-04\t系统管理员\t管理部\t差旅\tCNY 11.00\t待审批\nUIQA532-RB-03\t系统管理员\t管理部\t差旅\tCNY 8.25\t待审批\nUIQA532-RB-02\t系统管理员\t管理部\t差旅\tCNY 5.50\t待审批\nUIQA532-RB-01\t系统管理员\t管理部\t差旅\tCNY 2.75\t待审批\n共 21 条\n1\n50 条/页\n报销单 21 条\nCNY 635.25\n审批与付款\n报销单号\nUIQA532-RB-21\n\n\n当前状态\n待审批\n\n\n金额\nCNY 57.75\n\n\n审批人\n验收审批员\n审批通过\n驳 回\n银行转账\n确认付款",
+      "buttons": [
+        [
+          "通知",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "新增报销",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          "审批通过",
+          false
+        ],
+        [
+          "驳 回",
+          false
+        ],
+        [
+          "确认付款",
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "报销单号",
+            "申请人",
+            "部门",
+            "分类",
+            "金额",
+            "状态"
+          ],
+          "rows": [
+            "UIQA532-RB-21 系统管理员 管理部 差旅 CNY 57.75 待审批",
+            "UIQA532-RB-20 系统管理员 管理部 差旅 CNY 55.00 待审批",
+            "UIQA532-RB-19 系统管理员 管理部 差旅 CNY 52.25 待审批",
+            "UIQA532-RB-18 系统管理员 管理部 差旅 CNY 49.50 待审批",
+            "UIQA532-RB-17 系统管理员 管理部 差旅 CNY 46.75 待审批",
+            "UIQA532-RB-16 系统管理员 管理部 差旅 CNY 44.00 待审批",
+            "UIQA532-RB-15 系统管理员 管理部 差旅 CNY 41.25 待审批",
+            "UIQA532-RB-14 系统管理员 管理部 差旅 CNY 38.50 待审批",
+            "UIQA532-RB-13 系统管理员 管理部 差旅 CNY 35.75 待审批",
+            "UIQA532-RB-12 系统管理员 管理部 差旅 CNY 33.00 待审批",
+            "UIQA532-RB-11 系统管理员 管理部 差旅 CNY 30.25 待审批",
+            "UIQA532-RB-10 系统管理员 管理部 差旅 CNY 27.50 待审批",
+            "UIQA532-RB-09 系统管理员 管理部 差旅 CNY 24.75 待审批",
+            "UIQA532-RB-08 系统管理员 管理部 差旅 CNY 22.00 待审批",
+            "UIQA532-RB-07 系统管理员 管理部 差旅 CNY 19.25 待审批",
+            "UIQA532-RB-06 系统管理员 管理部 差旅 CNY 16.50 待审批",
+            "UIQA532-RB-05 系统管理员 管理部 差旅 CNY 13.75 待审批",
+            "UIQA532-RB-04 系统管理员 管理部 差旅 CNY 11.00 待审批",
+            "UIQA532-RB-03 系统管理员 管理部 差旅 CNY 8.25 待审批",
+            "UIQA532-RB-02 系统管理员 管理部 差旅 CNY 5.50 待审批",
+            "UIQA532-RB-01 系统管理员 管理部 差旅 CNY 2.75 待审批"
+          ],
+          "pager": "共 21 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "line": "screenshots/finance-reimbursements-check-line-1280.png",
+    "detail": {
+      "route": "/finance/reimbursements",
+      "size": [
+        1280,
+        720
+      ],
+      "body": "业务模块\n\n报销管理\n报销单列表\n搜索\n状态\n全部状态\n分类\n全部分类\n查询\n新增报销\n报销单号\t申请人\t部门\t分类\t金额\t状态\n\n报销单号\n\t\n申请人\n\t\n部门\n\t\n分类\n\t\n金额\n\t\n状态\n\nUIQA532-RB-21\t系统管理员\t管理部\t差旅\tCNY 57.75\t待审批\nUIQA532-RB-20\t系统管理员\t管理部\t差旅\tCNY 55.00\t待审批\nUIQA532-RB-19\t系统管理员\t管理部\t差旅\tCNY 52.25\t待审批\nUIQA532-RB-18\t系统管理员\t管理部\t差旅\tCNY 49.50\t待审批\nUIQA532-RB-17\t系统管理员\t管理部\t差旅\tCNY 46.75\t待审批\nUIQA532-RB-16\t系统管理员\t管理部\t差旅\tCNY 44.00\t待审批\nUIQA532-RB-15\t系统管理员\t管理部\t差旅\tCNY 41.25\t待审批\nUIQA532-RB-14\t系统管理员\t管理部\t差旅\tCNY 38.50\t待审批\nUIQA532-RB-13\t系统管理员\t管理部\t差旅\tCNY 35.75\t待审批\nUIQA532-RB-12\t系统管理员\t管理部\t差旅\tCNY 33.00\t待审批\nUIQA532-RB-11\t系统管理员\t管理部\t差旅\tCNY 30.25\t待审批\nUIQA532-RB-10\t系统管理员\t管理部\t差旅\tCNY 27.50\t待审批\nUIQA532-RB-09\t系统管理员\t管理部\t差旅\tCNY 24.75\t待审批\nUIQA532-RB-08\t系统管理员\t管理部\t差旅\tCNY 22.00\t待审批\nUIQA532-RB-07\t系统管理员\t管理部\t差旅\tCNY 19.25\t待审批\nUIQA532-RB-06\t系统管理员\t管理部\t差旅\tCNY 16.50\t待审批\nUIQA532-RB-05\t系统管理员\t管理部\t差旅\tCNY 13.75\t待审批\nUIQA532-RB-04\t系统管理员\t管理部\t差旅\tCNY 11.00\t待审批\nUIQA532-RB-03\t系统管理员\t管理部\t差旅\tCNY 8.25\t待审批\nUIQA532-RB-02\t系统管理员\t管理部\t差旅\tCNY 5.50\t待审批\nUIQA532-RB-01\t系统管理员\t管理部\t差旅\tCNY 2.75\t待审批\n共 21 条\n1\n50 条/页\n报销单 21 条\nCNY 635.25\n审批与付款\n报销单号\nUIQA532-RB-11\n\n\n当前状态\n待审批\n\n\n金额\nCNY 30.25\n\n\n审批人\n验收审批员\n审批通过\n驳 回\n银行转账\n确认付款",
+      "buttons": [
+        [
+          "通知",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "新增报销",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          "审批通过",
+          false
+        ],
+        [
+          "驳 回",
+          false
+        ],
+        [
+          "确认付款",
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "报销单号",
+            "申请人",
+            "部门",
+            "分类",
+            "金额",
+            "状态"
+          ],
+          "rows": [
+            "UIQA532-RB-21 系统管理员 管理部 差旅 CNY 57.75 待审批",
+            "UIQA532-RB-20 系统管理员 管理部 差旅 CNY 55.00 待审批",
+            "UIQA532-RB-19 系统管理员 管理部 差旅 CNY 52.25 待审批",
+            "UIQA532-RB-18 系统管理员 管理部 差旅 CNY 49.50 待审批",
+            "UIQA532-RB-17 系统管理员 管理部 差旅 CNY 46.75 待审批",
+            "UIQA532-RB-16 系统管理员 管理部 差旅 CNY 44.00 待审批",
+            "UIQA532-RB-15 系统管理员 管理部 差旅 CNY 41.25 待审批",
+            "UIQA532-RB-14 系统管理员 管理部 差旅 CNY 38.50 待审批",
+            "UIQA532-RB-13 系统管理员 管理部 差旅 CNY 35.75 待审批",
+            "UIQA532-RB-12 系统管理员 管理部 差旅 CNY 33.00 待审批",
+            "UIQA532-RB-11 系统管理员 管理部 差旅 CNY 30.25 待审批",
+            "UIQA532-RB-10 系统管理员 管理部 差旅 CNY 27.50 待审批",
+            "UIQA532-RB-09 系统管理员 管理部 差旅 CNY 24.75 待审批",
+            "UIQA532-RB-08 系统管理员 管理部 差旅 CNY 22.00 待审批",
+            "UIQA532-RB-07 系统管理员 管理部 差旅 CNY 19.25 待审批",
+            "UIQA532-RB-06 系统管理员 管理部 差旅 CNY 16.50 待审批",
+            "UIQA532-RB-05 系统管理员 管理部 差旅 CNY 13.75 待审批",
+            "UIQA532-RB-04 系统管理员 管理部 差旅 CNY 11.00 待审批",
+            "UIQA532-RB-03 系统管理员 管理部 差旅 CNY 8.25 待审批",
+            "UIQA532-RB-02 系统管理员 管理部 差旅 CNY 5.50 待审批",
+            "UIQA532-RB-01 系统管理员 管理部 差旅 CNY 2.75 待审批"
+          ],
+          "pager": "共 21 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "shot": "screenshots/finance-reimbursements-check-detail-1280.png",
+    "result": "已取证",
+    "done": true
+  },
+  {
+    "route": "/finance/reimbursements",
+    "id": "D08",
+    "view": [
+      390,
+      844
+    ],
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T10:47:45.401Z",
+    "code": "UIQA532-RB-21",
+    "amount": "57.75",
+    "before": {
+      "route": "/finance/reimbursements",
+      "size": [
+        390,
+        844
+      ],
+      "body": "业务模块\n\n报销管理\n报销单列表\n搜索\n状态\n全部状态\n分类\n全部分类\n查询\n新增报销\n报销单号\t申请人\t部门\t分类\t金额\t状态\n\n报销单号\n\t\n申请人\n\t\n部门\n\t\n分类\n\t\n金额\n\t\n状态\n\nUIQA532-RB-21\t系统管理员\t管理部\t差旅\tCNY 57.75\t待审批\nUIQA532-RB-20\t系统管理员\t管理部\t差旅\tCNY 55.00\t待审批\nUIQA532-RB-19\t系统管理员\t管理部\t差旅\tCNY 52.25\t待审批\nUIQA532-RB-18\t系统管理员\t管理部\t差旅\tCNY 49.50\t待审批\nUIQA532-RB-17\t系统管理员\t管理部\t差旅\tCNY 46.75\t待审批\nUIQA532-RB-16\t系统管理员\t管理部\t差旅\tCNY 44.00\t待审批\nUIQA532-RB-15\t系统管理员\t管理部\t差旅\tCNY 41.25\t待审批\nUIQA532-RB-14\t系统管理员\t管理部\t差旅\tCNY 38.50\t待审批\nUIQA532-RB-13\t系统管理员\t管理部\t差旅\tCNY 35.75\t待审批\nUIQA532-RB-12\t系统管理员\t管理部\t差旅\tCNY 33.00\t待审批\nUIQA532-RB-11\t系统管理员\t管理部\t差旅\tCNY 30.25\t待审批\nUIQA532-RB-10\t系统管理员\t管理部\t差旅\tCNY 27.50\t待审批\nUIQA532-RB-09\t系统管理员\t管理部\t差旅\tCNY 24.75\t待审批\nUIQA532-RB-08\t系统管理员\t管理部\t差旅\tCNY 22.00\t待审批\nUIQA532-RB-07\t系统管理员\t管理部\t差旅\tCNY 19.25\t待审批\nUIQA532-RB-06\t系统管理员\t管理部\t差旅\tCNY 16.50\t待审批\nUIQA532-RB-05\t系统管理员\t管理部\t差旅\tCNY 13.75\t待审批\nUIQA532-RB-04\t系统管理员\t管理部\t差旅\tCNY 11.00\t待审批\nUIQA532-RB-03\t系统管理员\t管理部\t差旅\tCNY 8.25\t待审批\nUIQA532-RB-02\t系统管理员\t管理部\t差旅\tCNY 5.50\t待审批\nUIQA532-RB-01\t系统管理员\t管理部\t差旅\tCNY 2.75\t待审批\n共 21 条\n1\n报销单 21 条\nCNY 635.25\n审批与付款\n报销单号\nUIQA532-RB-21\n\n\n当前状态\n待审批\n\n\n金额\nCNY 57.75\n\n\n审批人\n验收审批员\n审批通过\n驳 回\n银行转账\n确认付款",
+      "buttons": [
+        [
+          "通知",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "新增报销",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          "审批通过",
+          false
+        ],
+        [
+          "驳 回",
+          false
+        ],
+        [
+          "确认付款",
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "报销单号",
+            "申请人",
+            "部门",
+            "分类",
+            "金额",
+            "状态"
+          ],
+          "rows": [
+            "UIQA532-RB-21 系统管理员 管理部 差旅 CNY 57.75 待审批",
+            "UIQA532-RB-20 系统管理员 管理部 差旅 CNY 55.00 待审批",
+            "UIQA532-RB-19 系统管理员 管理部 差旅 CNY 52.25 待审批",
+            "UIQA532-RB-18 系统管理员 管理部 差旅 CNY 49.50 待审批",
+            "UIQA532-RB-17 系统管理员 管理部 差旅 CNY 46.75 待审批",
+            "UIQA532-RB-16 系统管理员 管理部 差旅 CNY 44.00 待审批",
+            "UIQA532-RB-15 系统管理员 管理部 差旅 CNY 41.25 待审批",
+            "UIQA532-RB-14 系统管理员 管理部 差旅 CNY 38.50 待审批",
+            "UIQA532-RB-13 系统管理员 管理部 差旅 CNY 35.75 待审批",
+            "UIQA532-RB-12 系统管理员 管理部 差旅 CNY 33.00 待审批",
+            "UIQA532-RB-11 系统管理员 管理部 差旅 CNY 30.25 待审批",
+            "UIQA532-RB-10 系统管理员 管理部 差旅 CNY 27.50 待审批",
+            "UIQA532-RB-09 系统管理员 管理部 差旅 CNY 24.75 待审批",
+            "UIQA532-RB-08 系统管理员 管理部 差旅 CNY 22.00 待审批",
+            "UIQA532-RB-07 系统管理员 管理部 差旅 CNY 19.25 待审批",
+            "UIQA532-RB-06 系统管理员 管理部 差旅 CNY 16.50 待审批",
+            "UIQA532-RB-05 系统管理员 管理部 差旅 CNY 13.75 待审批",
+            "UIQA532-RB-04 系统管理员 管理部 差旅 CNY 11.00 待审批",
+            "UIQA532-RB-03 系统管理员 管理部 差旅 CNY 8.25 待审批",
+            "UIQA532-RB-02 系统管理员 管理部 差旅 CNY 5.50 待审批",
+            "UIQA532-RB-01 系统管理员 管理部 差旅 CNY 2.75 待审批"
+          ],
+          "pager": "共 21 条\n1",
+          "sorting": 0
+        }
+      ]
+    },
+    "line": "screenshots/finance-reimbursements-check-line-390.png",
+    "detail": {
+      "route": "/finance/reimbursements",
+      "size": [
+        390,
+        844
+      ],
+      "body": "业务模块\n\n报销管理\n报销单列表\n搜索\n状态\n全部状态\n分类\n全部分类\n查询\n新增报销\n报销单号\t申请人\t部门\t分类\t金额\t状态\n\n报销单号\n\t\n申请人\n\t\n部门\n\t\n分类\n\t\n金额\n\t\n状态\n\nUIQA532-RB-21\t系统管理员\t管理部\t差旅\tCNY 57.75\t待审批\nUIQA532-RB-20\t系统管理员\t管理部\t差旅\tCNY 55.00\t待审批\nUIQA532-RB-19\t系统管理员\t管理部\t差旅\tCNY 52.25\t待审批\nUIQA532-RB-18\t系统管理员\t管理部\t差旅\tCNY 49.50\t待审批\nUIQA532-RB-17\t系统管理员\t管理部\t差旅\tCNY 46.75\t待审批\nUIQA532-RB-16\t系统管理员\t管理部\t差旅\tCNY 44.00\t待审批\nUIQA532-RB-15\t系统管理员\t管理部\t差旅\tCNY 41.25\t待审批\nUIQA532-RB-14\t系统管理员\t管理部\t差旅\tCNY 38.50\t待审批\nUIQA532-RB-13\t系统管理员\t管理部\t差旅\tCNY 35.75\t待审批\nUIQA532-RB-12\t系统管理员\t管理部\t差旅\tCNY 33.00\t待审批\nUIQA532-RB-11\t系统管理员\t管理部\t差旅\tCNY 30.25\t待审批\nUIQA532-RB-10\t系统管理员\t管理部\t差旅\tCNY 27.50\t待审批\nUIQA532-RB-09\t系统管理员\t管理部\t差旅\tCNY 24.75\t待审批\nUIQA532-RB-08\t系统管理员\t管理部\t差旅\tCNY 22.00\t待审批\nUIQA532-RB-07\t系统管理员\t管理部\t差旅\tCNY 19.25\t待审批\nUIQA532-RB-06\t系统管理员\t管理部\t差旅\tCNY 16.50\t待审批\nUIQA532-RB-05\t系统管理员\t管理部\t差旅\tCNY 13.75\t待审批\nUIQA532-RB-04\t系统管理员\t管理部\t差旅\tCNY 11.00\t待审批\nUIQA532-RB-03\t系统管理员\t管理部\t差旅\tCNY 8.25\t待审批\nUIQA532-RB-02\t系统管理员\t管理部\t差旅\tCNY 5.50\t待审批\nUIQA532-RB-01\t系统管理员\t管理部\t差旅\tCNY 2.75\t待审批\n共 21 条\n1\n报销单 21 条\nCNY 635.25\n审批与付款\n报销单号\nUIQA532-RB-21\n\n\n当前状态\n待审批\n\n\n金额\nCNY 57.75\n\n\n审批人\n验收审批员\n审批通过\n驳 回\n银行转账\n确认付款",
+      "buttons": [
+        [
+          "通知",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "新增报销",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          "审批通过",
+          false
+        ],
+        [
+          "驳 回",
+          false
+        ],
+        [
+          "确认付款",
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "报销单号",
+            "申请人",
+            "部门",
+            "分类",
+            "金额",
+            "状态"
+          ],
+          "rows": [
+            "UIQA532-RB-21 系统管理员 管理部 差旅 CNY 57.75 待审批",
+            "UIQA532-RB-20 系统管理员 管理部 差旅 CNY 55.00 待审批",
+            "UIQA532-RB-19 系统管理员 管理部 差旅 CNY 52.25 待审批",
+            "UIQA532-RB-18 系统管理员 管理部 差旅 CNY 49.50 待审批",
+            "UIQA532-RB-17 系统管理员 管理部 差旅 CNY 46.75 待审批",
+            "UIQA532-RB-16 系统管理员 管理部 差旅 CNY 44.00 待审批",
+            "UIQA532-RB-15 系统管理员 管理部 差旅 CNY 41.25 待审批",
+            "UIQA532-RB-14 系统管理员 管理部 差旅 CNY 38.50 待审批",
+            "UIQA532-RB-13 系统管理员 管理部 差旅 CNY 35.75 待审批",
+            "UIQA532-RB-12 系统管理员 管理部 差旅 CNY 33.00 待审批",
+            "UIQA532-RB-11 系统管理员 管理部 差旅 CNY 30.25 待审批",
+            "UIQA532-RB-10 系统管理员 管理部 差旅 CNY 27.50 待审批",
+            "UIQA532-RB-09 系统管理员 管理部 差旅 CNY 24.75 待审批",
+            "UIQA532-RB-08 系统管理员 管理部 差旅 CNY 22.00 待审批",
+            "UIQA532-RB-07 系统管理员 管理部 差旅 CNY 19.25 待审批",
+            "UIQA532-RB-06 系统管理员 管理部 差旅 CNY 16.50 待审批",
+            "UIQA532-RB-05 系统管理员 管理部 差旅 CNY 13.75 待审批",
+            "UIQA532-RB-04 系统管理员 管理部 差旅 CNY 11.00 待审批",
+            "UIQA532-RB-03 系统管理员 管理部 差旅 CNY 8.25 待审批",
+            "UIQA532-RB-02 系统管理员 管理部 差旅 CNY 5.50 待审批",
+            "UIQA532-RB-01 系统管理员 管理部 差旅 CNY 2.75 待审批"
+          ],
+          "pager": "共 21 条\n1",
+          "sorting": 0
+        }
+      ]
+    },
+    "shot": "screenshots/finance-reimbursements-check-detail-390.png",
+    "result": "已取证",
+    "done": true
+  },
+  {
+    "route": "/finance/receipts",
+    "id": "D08",
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T10:47:47.307Z",
+    "code": "BR-393TBE",
+    "amount": "102.50",
+    "before": {
+      "route": "/finance/receipts",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n收款管理\n银行水单列表\n水单搜索\n水单状态\n全部状态\n客户标识\n输入客户编号或名称\n查询\n水单录入\n本次列表 21 条\nCNY 4,354.70\n未分摊 CNY 4,354.70\n水单号\t状态\t性质\t收款日\t付款人\t客户\t金额\t未分摊\n\n水单号\n\t\n状态\n\t\n性质\n\t\n收款日\n\t\n付款人\n\t\n客户\n\t\n金额\n\t\n未分摊\n\nBR-393TBE\t待认领\t预收款\t2026-12-18\tUIQA530 测试客户 01\tUIQA530 测试客户 01\tCNY 102.50\tCNY 102.50\nBR-3P2ZC4\t待认领\t预收款\t2026-12-18\tUIQA530 测试客户 02\tUIQA530 测试客户 02\tCNY 112.86\tCNY 112.86\nBR-5WC9AG\t待认领\t预收款\t2026-12-18\tUIQA530 测试客户 17\tUIQA530 测试客户 17\tCNY 270.66\tCNY 270.66\nBR-8RGEH4\t待认领\t预收款\t2026-12-18\tUIQA530 测试客户 20\tUIQA530 测试客户 20\tCNY 302.76\tCNY 302.76\nBR-8XBM6D\t待认领\t预收款\t2026-12-18\tUIQA530 测试客户 09\tUIQA530 测试客户 09\tCNY 185.94\tCNY 185.94\nBR-928R9U\t待认领\t预收款\t2026-12-18\tUIQA530 测试客户 05\tUIQA530 测试客户 05\tCNY 144.06\tCNY 144.06\nBR-A6P4CH\t待认领\t预收款\t2026-12-18\tUIQA530 测试客户 19\tUIQA530 测试客户 19\tCNY 292.04\tCNY 292.04\nBR-AHDTMU\t待认领\t预收款\t2026-12-18\tUIQA530 测试客户 07\tUIQA530 测试客户 07\tCNY 164.96\tCNY 164.96\nBR-B5Q48P\t待认领\t预收款\t2026-12-18\tUIQA530 测试客户 16\tUIQA530 测试客户 16\tCNY 260.00\tCNY 260.00\nBR-C2ATJM\t待认领\t预收款\t2026-12-18\tUIQA530 测试客户 15\tUIQA530 测试客户 15\tCNY 249.36\tCNY 249.36\nBR-HM8ZQJ\t待认领\t预收款\t2026-12-18\tUIQA530 测试客户 03\tUIQA530 测试客户 03\tCNY 123.24\tCNY 123.24\nBR-K2EXT8\t待认领\t预收款\t2026-12-18\tUIQA530 测试客户 21\tUIQA530 测试客户 21\tCNY 313.50\tCNY 313.50\nBR-KR3CQE\t待认领\t预收款\t2026-12-18\tUIQA530 测试客户 11\tUIQA530 测试客户 11\tCNY 207.00\tCNY 207.00\nBR-MHFS52\t待认领\t预收款\t2026-12-18\tUIQA530 测试客户 10\tUIQA530 测试客户 10\tCNY 196.46\tCNY 196.46\nBR-Q6MV4Y\t待认领\t预收款\t2026-12-18\tUIQA530 测试客户 04\tUIQA530 测试客户 04\tCNY 133.64\tCNY 133.64\nBR-RGVZQF\t待认领\t预收款\t2026-12-18\tUIQA530 测试客户 14\tUIQA530 测试客户 14\tCNY 238.74\tCNY 238.74\nBR-RQKKWS\t待认领\t预收款\t2026-12-18\tUIQA530 测试客户 13\tUIQA530 测试客户 13\tCNY 228.14\tCNY 228.14\nBR-UCFQC5\t待认领\t预收款\t2026-12-18\tUIQA530 测试客户 08\tUIQA530 测试客户 08\tCNY 175.44\tCNY 175.44\nBR-UZRZ3W\t待认领\t预收款\t2026-12-18\tUIQA530 测试客户 06\tUIQA530 测试客户 06\tCNY 154.50\tCNY 154.50\nBR-WSYQVD\t待认领\t预收款\t2026-12-18\tUIQA530 测试客户 12\tUIQA530 测试客户 12\tCNY 217.56\tCNY 217.56\nBR-XZ93FP\t待认领\t预收款\t2026-12-18\tUIQA530 测试客户 18\tUIQA530 测试客户 18\tCNY 281.34\tCNY 281.34\n共 21 条\n1\n50 条/页\n应收账款查询\n应收搜索\n出口合同号\n发票号\n查询\n本次列表 0 条\n0.00\n出口合同\t客户\t业务员\t合同金额\t已收款\t应收余额\t状态\n\n出口合同\n\t\n客户\n\t\n业务员\n\t\n合同金额\n\t\n已收款\n\t\n应收余额\n\t\n状态\n\n\n\n暂无数据\n\n完成首次录入后，这里会显示对应记录",
+      "buttons": [
+        [
+          "通知",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "水单录入",
+          false
+        ],
+        [
+          "BR-393TBE",
+          false
+        ],
+        [
+          "BR-3P2ZC4",
+          false
+        ],
+        [
+          "BR-5WC9AG",
+          false
+        ],
+        [
+          "BR-8RGEH4",
+          false
+        ],
+        [
+          "BR-8XBM6D",
+          false
+        ],
+        [
+          "BR-928R9U",
+          false
+        ],
+        [
+          "BR-A6P4CH",
+          false
+        ],
+        [
+          "BR-AHDTMU",
+          false
+        ],
+        [
+          "BR-B5Q48P",
+          false
+        ],
+        [
+          "BR-C2ATJM",
+          false
+        ],
+        [
+          "BR-HM8ZQJ",
+          false
+        ],
+        [
+          "BR-K2EXT8",
+          false
+        ],
+        [
+          "BR-KR3CQE",
+          false
+        ],
+        [
+          "BR-MHFS52",
+          false
+        ],
+        [
+          "BR-Q6MV4Y",
+          false
+        ],
+        [
+          "BR-RGVZQF",
+          false
+        ],
+        [
+          "BR-RQKKWS",
+          false
+        ],
+        [
+          "BR-UCFQC5",
+          false
+        ],
+        [
+          "BR-UZRZ3W",
+          false
+        ],
+        [
+          "BR-WSYQVD",
+          false
+        ],
+        [
+          "BR-XZ93FP",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          "查询",
+          false
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "水单号",
+            "状态",
+            "性质",
+            "收款日",
+            "付款人",
+            "客户",
+            "金额",
+            "未分摊"
+          ],
+          "rows": [
+            "BR-393TBE 待认领 预收款 2026-12-18 UIQA530 测试客户 01 UIQA530 测试客户 01 CNY 102.50 CNY 102.50",
+            "BR-3P2ZC4 待认领 预收款 2026-12-18 UIQA530 测试客户 02 UIQA530 测试客户 02 CNY 112.86 CNY 112.86",
+            "BR-5WC9AG 待认领 预收款 2026-12-18 UIQA530 测试客户 17 UIQA530 测试客户 17 CNY 270.66 CNY 270.66",
+            "BR-8RGEH4 待认领 预收款 2026-12-18 UIQA530 测试客户 20 UIQA530 测试客户 20 CNY 302.76 CNY 302.76",
+            "BR-8XBM6D 待认领 预收款 2026-12-18 UIQA530 测试客户 09 UIQA530 测试客户 09 CNY 185.94 CNY 185.94",
+            "BR-928R9U 待认领 预收款 2026-12-18 UIQA530 测试客户 05 UIQA530 测试客户 05 CNY 144.06 CNY 144.06",
+            "BR-A6P4CH 待认领 预收款 2026-12-18 UIQA530 测试客户 19 UIQA530 测试客户 19 CNY 292.04 CNY 292.04",
+            "BR-AHDTMU 待认领 预收款 2026-12-18 UIQA530 测试客户 07 UIQA530 测试客户 07 CNY 164.96 CNY 164.96",
+            "BR-B5Q48P 待认领 预收款 2026-12-18 UIQA530 测试客户 16 UIQA530 测试客户 16 CNY 260.00 CNY 260.00",
+            "BR-C2ATJM 待认领 预收款 2026-12-18 UIQA530 测试客户 15 UIQA530 测试客户 15 CNY 249.36 CNY 249.36",
+            "BR-HM8ZQJ 待认领 预收款 2026-12-18 UIQA530 测试客户 03 UIQA530 测试客户 03 CNY 123.24 CNY 123.24",
+            "BR-K2EXT8 待认领 预收款 2026-12-18 UIQA530 测试客户 21 UIQA530 测试客户 21 CNY 313.50 CNY 313.50",
+            "BR-KR3CQE 待认领 预收款 2026-12-18 UIQA530 测试客户 11 UIQA530 测试客户 11 CNY 207.00 CNY 207.00",
+            "BR-MHFS52 待认领 预收款 2026-12-18 UIQA530 测试客户 10 UIQA530 测试客户 10 CNY 196.46 CNY 196.46",
+            "BR-Q6MV4Y 待认领 预收款 2026-12-18 UIQA530 测试客户 04 UIQA530 测试客户 04 CNY 133.64 CNY 133.64",
+            "BR-RGVZQF 待认领 预收款 2026-12-18 UIQA530 测试客户 14 UIQA530 测试客户 14 CNY 238.74 CNY 238.74",
+            "BR-RQKKWS 待认领 预收款 2026-12-18 UIQA530 测试客户 13 UIQA530 测试客户 13 CNY 228.14 CNY 228.14",
+            "BR-UCFQC5 待认领 预收款 2026-12-18 UIQA530 测试客户 08 UIQA530 测试客户 08 CNY 175.44 CNY 175.44",
+            "BR-UZRZ3W 待认领 预收款 2026-12-18 UIQA530 测试客户 06 UIQA530 测试客户 06 CNY 154.50 CNY 154.50",
+            "BR-WSYQVD 待认领 预收款 2026-12-18 UIQA530 测试客户 12 UIQA530 测试客户 12 CNY 217.56 CNY 217.56",
+            "BR-XZ93FP 待认领 预收款 2026-12-18 UIQA530 测试客户 18 UIQA530 测试客户 18 CNY 281.34 CNY 281.34"
+          ],
+          "pager": "共 21 条\n1\n50 条/页",
+          "sorting": 0
+        },
+        {
+          "heads": [
+            "出口合同",
+            "客户",
+            "业务员",
+            "合同金额",
+            "已收款",
+            "应收余额",
+            "状态"
+          ],
+          "rows": [],
+          "sorting": 0
+        }
+      ]
+    },
+    "line": "screenshots/finance-receipts-check-line-1440.png",
+    "detail": {
+      "route": "/finance/receipts/20827922-71ff-48b2-afd9-f8a14171f2d5?returnTo=%2Ffinance%2Freceipts",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n收款管理\n收款管理\n认领和分摊\n当前水单\nBR-393TBE\n状态\n待认领\n已分摊\nCNY 0.00\n未分摊\nCNY 102.50\n水单认领\n认领日期\n业务员姓名\n按姓名或账号检索业务员\n认领说明\n确认认领\n收款分摊\n分摊类型\n合同分摊\n分摊日期\n出口合同号\n按合同号或客户检索\n发票号\n分摊金额\n币种\n分摊备注\n保存分摊",
+      "buttons": [
+        [
+          "通知",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "收款管理",
+          false
+        ],
+        [
+          "确认认领",
+          false
+        ],
+        [
+          "保存分摊",
+          true
+        ]
+      ],
+      "tables": []
+    },
+    "shot": "screenshots/finance-receipts-check-detail-1440.png",
+    "result": "已取证",
+    "done": true
+  },
+  {
+    "route": "/finance/receipts",
+    "id": "D08",
+    "view": [
+      1280,
+      720
+    ],
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T10:47:49.222Z",
+    "code": "BR-KR3CQE",
+    "amount": "207.00",
+    "before": {
+      "route": "/finance/receipts",
+      "size": [
+        1280,
+        720
+      ],
+      "body": "业务模块\n\n收款管理\n银行水单列表\n水单搜索\n水单状态\n全部状态\n客户标识\n输入客户编号或名称\n查询\n水单录入\n本次列表 21 条\nCNY 4,354.70\n未分摊 CNY 4,354.70\n水单号\t状态\t性质\t收款日\t付款人\t客户\t金额\t未分摊\n\n水单号\n\t\n状态\n\t\n性质\n\t\n收款日\n\t\n付款人\n\t\n客户\n\t\n金额\n\t\n未分摊\n\nBR-393TBE\t待认领\t预收款\t2026-12-18\tUIQA530 测试客户 01\tUIQA530 测试客户 01\tCNY 102.50\tCNY 102.50\nBR-3P2ZC4\t待认领\t预收款\t2026-12-18\tUIQA530 测试客户 02\tUIQA530 测试客户 02\tCNY 112.86\tCNY 112.86\nBR-5WC9AG\t待认领\t预收款\t2026-12-18\tUIQA530 测试客户 17\tUIQA530 测试客户 17\tCNY 270.66\tCNY 270.66\nBR-8RGEH4\t待认领\t预收款\t2026-12-18\tUIQA530 测试客户 20\tUIQA530 测试客户 20\tCNY 302.76\tCNY 302.76\nBR-8XBM6D\t待认领\t预收款\t2026-12-18\tUIQA530 测试客户 09\tUIQA530 测试客户 09\tCNY 185.94\tCNY 185.94\nBR-928R9U\t待认领\t预收款\t2026-12-18\tUIQA530 测试客户 05\tUIQA530 测试客户 05\tCNY 144.06\tCNY 144.06\nBR-A6P4CH\t待认领\t预收款\t2026-12-18\tUIQA530 测试客户 19\tUIQA530 测试客户 19\tCNY 292.04\tCNY 292.04\nBR-AHDTMU\t待认领\t预收款\t2026-12-18\tUIQA530 测试客户 07\tUIQA530 测试客户 07\tCNY 164.96\tCNY 164.96\nBR-B5Q48P\t待认领\t预收款\t2026-12-18\tUIQA530 测试客户 16\tUIQA530 测试客户 16\tCNY 260.00\tCNY 260.00\nBR-C2ATJM\t待认领\t预收款\t2026-12-18\tUIQA530 测试客户 15\tUIQA530 测试客户 15\tCNY 249.36\tCNY 249.36\nBR-HM8ZQJ\t待认领\t预收款\t2026-12-18\tUIQA530 测试客户 03\tUIQA530 测试客户 03\tCNY 123.24\tCNY 123.24\nBR-K2EXT8\t待认领\t预收款\t2026-12-18\tUIQA530 测试客户 21\tUIQA530 测试客户 21\tCNY 313.50\tCNY 313.50\nBR-KR3CQE\t待认领\t预收款\t2026-12-18\tUIQA530 测试客户 11\tUIQA530 测试客户 11\tCNY 207.00\tCNY 207.00\nBR-MHFS52\t待认领\t预收款\t2026-12-18\tUIQA530 测试客户 10\tUIQA530 测试客户 10\tCNY 196.46\tCNY 196.46\nBR-Q6MV4Y\t待认领\t预收款\t2026-12-18\tUIQA530 测试客户 04\tUIQA530 测试客户 04\tCNY 133.64\tCNY 133.64\nBR-RGVZQF\t待认领\t预收款\t2026-12-18\tUIQA530 测试客户 14\tUIQA530 测试客户 14\tCNY 238.74\tCNY 238.74\nBR-RQKKWS\t待认领\t预收款\t2026-12-18\tUIQA530 测试客户 13\tUIQA530 测试客户 13\tCNY 228.14\tCNY 228.14\nBR-UCFQC5\t待认领\t预收款\t2026-12-18\tUIQA530 测试客户 08\tUIQA530 测试客户 08\tCNY 175.44\tCNY 175.44\nBR-UZRZ3W\t待认领\t预收款\t2026-12-18\tUIQA530 测试客户 06\tUIQA530 测试客户 06\tCNY 154.50\tCNY 154.50\nBR-WSYQVD\t待认领\t预收款\t2026-12-18\tUIQA530 测试客户 12\tUIQA530 测试客户 12\tCNY 217.56\tCNY 217.56\nBR-XZ93FP\t待认领\t预收款\t2026-12-18\tUIQA530 测试客户 18\tUIQA530 测试客户 18\tCNY 281.34\tCNY 281.34\n共 21 条\n1\n50 条/页\n应收账款查询\n应收搜索\n出口合同号\n发票号\n查询\n本次列表 0 条\n0.00\n出口合同\t客户\t业务员\t合同金额\t已收款\t应收余额\t状态\n\n出口合同\n\t\n客户\n\t\n业务员\n\t\n合同金额\n\t\n已收款\n\t\n应收余额\n\t\n状态\n\n\n\n暂无数据\n\n完成首次录入后，这里会显示对应记录",
+      "buttons": [
+        [
+          "通知",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "水单录入",
+          false
+        ],
+        [
+          "BR-393TBE",
+          false
+        ],
+        [
+          "BR-3P2ZC4",
+          false
+        ],
+        [
+          "BR-5WC9AG",
+          false
+        ],
+        [
+          "BR-8RGEH4",
+          false
+        ],
+        [
+          "BR-8XBM6D",
+          false
+        ],
+        [
+          "BR-928R9U",
+          false
+        ],
+        [
+          "BR-A6P4CH",
+          false
+        ],
+        [
+          "BR-AHDTMU",
+          false
+        ],
+        [
+          "BR-B5Q48P",
+          false
+        ],
+        [
+          "BR-C2ATJM",
+          false
+        ],
+        [
+          "BR-HM8ZQJ",
+          false
+        ],
+        [
+          "BR-K2EXT8",
+          false
+        ],
+        [
+          "BR-KR3CQE",
+          false
+        ],
+        [
+          "BR-MHFS52",
+          false
+        ],
+        [
+          "BR-Q6MV4Y",
+          false
+        ],
+        [
+          "BR-RGVZQF",
+          false
+        ],
+        [
+          "BR-RQKKWS",
+          false
+        ],
+        [
+          "BR-UCFQC5",
+          false
+        ],
+        [
+          "BR-UZRZ3W",
+          false
+        ],
+        [
+          "BR-WSYQVD",
+          false
+        ],
+        [
+          "BR-XZ93FP",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          "查询",
+          false
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "水单号",
+            "状态",
+            "性质",
+            "收款日",
+            "付款人",
+            "客户",
+            "金额",
+            "未分摊"
+          ],
+          "rows": [
+            "BR-393TBE 待认领 预收款 2026-12-18 UIQA530 测试客户 01 UIQA530 测试客户 01 CNY 102.50 CNY 102.50",
+            "BR-3P2ZC4 待认领 预收款 2026-12-18 UIQA530 测试客户 02 UIQA530 测试客户 02 CNY 112.86 CNY 112.86",
+            "BR-5WC9AG 待认领 预收款 2026-12-18 UIQA530 测试客户 17 UIQA530 测试客户 17 CNY 270.66 CNY 270.66",
+            "BR-8RGEH4 待认领 预收款 2026-12-18 UIQA530 测试客户 20 UIQA530 测试客户 20 CNY 302.76 CNY 302.76",
+            "BR-8XBM6D 待认领 预收款 2026-12-18 UIQA530 测试客户 09 UIQA530 测试客户 09 CNY 185.94 CNY 185.94",
+            "BR-928R9U 待认领 预收款 2026-12-18 UIQA530 测试客户 05 UIQA530 测试客户 05 CNY 144.06 CNY 144.06",
+            "BR-A6P4CH 待认领 预收款 2026-12-18 UIQA530 测试客户 19 UIQA530 测试客户 19 CNY 292.04 CNY 292.04",
+            "BR-AHDTMU 待认领 预收款 2026-12-18 UIQA530 测试客户 07 UIQA530 测试客户 07 CNY 164.96 CNY 164.96",
+            "BR-B5Q48P 待认领 预收款 2026-12-18 UIQA530 测试客户 16 UIQA530 测试客户 16 CNY 260.00 CNY 260.00",
+            "BR-C2ATJM 待认领 预收款 2026-12-18 UIQA530 测试客户 15 UIQA530 测试客户 15 CNY 249.36 CNY 249.36",
+            "BR-HM8ZQJ 待认领 预收款 2026-12-18 UIQA530 测试客户 03 UIQA530 测试客户 03 CNY 123.24 CNY 123.24",
+            "BR-K2EXT8 待认领 预收款 2026-12-18 UIQA530 测试客户 21 UIQA530 测试客户 21 CNY 313.50 CNY 313.50",
+            "BR-KR3CQE 待认领 预收款 2026-12-18 UIQA530 测试客户 11 UIQA530 测试客户 11 CNY 207.00 CNY 207.00",
+            "BR-MHFS52 待认领 预收款 2026-12-18 UIQA530 测试客户 10 UIQA530 测试客户 10 CNY 196.46 CNY 196.46",
+            "BR-Q6MV4Y 待认领 预收款 2026-12-18 UIQA530 测试客户 04 UIQA530 测试客户 04 CNY 133.64 CNY 133.64",
+            "BR-RGVZQF 待认领 预收款 2026-12-18 UIQA530 测试客户 14 UIQA530 测试客户 14 CNY 238.74 CNY 238.74",
+            "BR-RQKKWS 待认领 预收款 2026-12-18 UIQA530 测试客户 13 UIQA530 测试客户 13 CNY 228.14 CNY 228.14",
+            "BR-UCFQC5 待认领 预收款 2026-12-18 UIQA530 测试客户 08 UIQA530 测试客户 08 CNY 175.44 CNY 175.44",
+            "BR-UZRZ3W 待认领 预收款 2026-12-18 UIQA530 测试客户 06 UIQA530 测试客户 06 CNY 154.50 CNY 154.50",
+            "BR-WSYQVD 待认领 预收款 2026-12-18 UIQA530 测试客户 12 UIQA530 测试客户 12 CNY 217.56 CNY 217.56",
+            "BR-XZ93FP 待认领 预收款 2026-12-18 UIQA530 测试客户 18 UIQA530 测试客户 18 CNY 281.34 CNY 281.34"
+          ],
+          "pager": "共 21 条\n1\n50 条/页",
+          "sorting": 0
+        },
+        {
+          "heads": [
+            "出口合同",
+            "客户",
+            "业务员",
+            "合同金额",
+            "已收款",
+            "应收余额",
+            "状态"
+          ],
+          "rows": [],
+          "sorting": 0
+        }
+      ]
+    },
+    "line": "screenshots/finance-receipts-check-line-1280.png",
+    "detail": {
+      "route": "/finance/receipts/21b12f90-50b3-4ec7-9bdd-79bc53fc8864?returnTo=%2Ffinance%2Freceipts",
+      "size": [
+        1280,
+        720
+      ],
+      "body": "业务模块\n\n收款管理\n收款管理\n认领和分摊\n当前水单\nBR-KR3CQE\n状态\n待认领\n已分摊\nCNY 0.00\n未分摊\nCNY 207.00\n水单认领\n认领日期\n业务员姓名\n按姓名或账号检索业务员\n认领说明\n确认认领\n收款分摊\n分摊类型\n合同分摊\n分摊日期\n出口合同号\n按合同号或客户检索\n发票号\n分摊金额\n币种\n分摊备注\n保存分摊",
+      "buttons": [
+        [
+          "通知",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "收款管理",
+          false
+        ],
+        [
+          "确认认领",
+          false
+        ],
+        [
+          "保存分摊",
+          true
+        ]
+      ],
+      "tables": []
+    },
+    "shot": "screenshots/finance-receipts-check-detail-1280.png",
+    "result": "已取证",
+    "done": true
+  },
+  {
+    "route": "/finance/receipts",
+    "id": "D08",
+    "view": [
+      390,
+      844
+    ],
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T10:47:51.349Z",
+    "code": "BR-K2EXT8",
+    "amount": "313.50",
+    "before": {
+      "route": "/finance/receipts",
+      "size": [
+        390,
+        844
+      ],
+      "body": "业务模块\n\n收款管理\n银行水单列表\n水单搜索\n水单状态\n全部状态\n客户标识\n输入客户编号或名称\n查询\n水单录入\n本次列表 21 条\nCNY 4,354.70\n未分摊 CNY 4,354.70\n水单号\t状态\t性质\t收款日\t付款人\t客户\t金额\t未分摊\n\n水单号\n\t\n状态\n\t\n性质\n\t\n收款日\n\t\n付款人\n\t\n客户\n\t\n金额\n\t\n未分摊\n\nBR-393TBE\t待认领\t预收款\t2026-12-18\tUIQA530 测试客户 01\tUIQA530 测试客户 01\tCNY 102.50\tCNY 102.50\nBR-3P2ZC4\t待认领\t预收款\t2026-12-18\tUIQA530 测试客户 02\tUIQA530 测试客户 02\tCNY 112.86\tCNY 112.86\nBR-5WC9AG\t待认领\t预收款\t2026-12-18\tUIQA530 测试客户 17\tUIQA530 测试客户 17\tCNY 270.66\tCNY 270.66\nBR-8RGEH4\t待认领\t预收款\t2026-12-18\tUIQA530 测试客户 20\tUIQA530 测试客户 20\tCNY 302.76\tCNY 302.76\nBR-8XBM6D\t待认领\t预收款\t2026-12-18\tUIQA530 测试客户 09\tUIQA530 测试客户 09\tCNY 185.94\tCNY 185.94\nBR-928R9U\t待认领\t预收款\t2026-12-18\tUIQA530 测试客户 05\tUIQA530 测试客户 05\tCNY 144.06\tCNY 144.06\nBR-A6P4CH\t待认领\t预收款\t2026-12-18\tUIQA530 测试客户 19\tUIQA530 测试客户 19\tCNY 292.04\tCNY 292.04\nBR-AHDTMU\t待认领\t预收款\t2026-12-18\tUIQA530 测试客户 07\tUIQA530 测试客户 07\tCNY 164.96\tCNY 164.96\nBR-B5Q48P\t待认领\t预收款\t2026-12-18\tUIQA530 测试客户 16\tUIQA530 测试客户 16\tCNY 260.00\tCNY 260.00\nBR-C2ATJM\t待认领\t预收款\t2026-12-18\tUIQA530 测试客户 15\tUIQA530 测试客户 15\tCNY 249.36\tCNY 249.36\nBR-HM8ZQJ\t待认领\t预收款\t2026-12-18\tUIQA530 测试客户 03\tUIQA530 测试客户 03\tCNY 123.24\tCNY 123.24\nBR-K2EXT8\t待认领\t预收款\t2026-12-18\tUIQA530 测试客户 21\tUIQA530 测试客户 21\tCNY 313.50\tCNY 313.50\nBR-KR3CQE\t待认领\t预收款\t2026-12-18\tUIQA530 测试客户 11\tUIQA530 测试客户 11\tCNY 207.00\tCNY 207.00\nBR-MHFS52\t待认领\t预收款\t2026-12-18\tUIQA530 测试客户 10\tUIQA530 测试客户 10\tCNY 196.46\tCNY 196.46\nBR-Q6MV4Y\t待认领\t预收款\t2026-12-18\tUIQA530 测试客户 04\tUIQA530 测试客户 04\tCNY 133.64\tCNY 133.64\nBR-RGVZQF\t待认领\t预收款\t2026-12-18\tUIQA530 测试客户 14\tUIQA530 测试客户 14\tCNY 238.74\tCNY 238.74\nBR-RQKKWS\t待认领\t预收款\t2026-12-18\tUIQA530 测试客户 13\tUIQA530 测试客户 13\tCNY 228.14\tCNY 228.14\nBR-UCFQC5\t待认领\t预收款\t2026-12-18\tUIQA530 测试客户 08\tUIQA530 测试客户 08\tCNY 175.44\tCNY 175.44\nBR-UZRZ3W\t待认领\t预收款\t2026-12-18\tUIQA530 测试客户 06\tUIQA530 测试客户 06\tCNY 154.50\tCNY 154.50\nBR-WSYQVD\t待认领\t预收款\t2026-12-18\tUIQA530 测试客户 12\tUIQA530 测试客户 12\tCNY 217.56\tCNY 217.56\nBR-XZ93FP\t待认领\t预收款\t2026-12-18\tUIQA530 测试客户 18\tUIQA530 测试客户 18\tCNY 281.34\tCNY 281.34\n共 21 条\n1\n应收账款查询\n应收搜索\n出口合同号\n发票号\n查询\n本次列表 0 条\n0.00\n出口合同\t客户\t业务员\t合同金额\t已收款\t应收余额\t状态\n\n出口合同\n\t\n客户\n\t\n业务员\n\t\n合同金额\n\t\n已收款\n\t\n应收余额\n\t\n状态\n\n\n\n暂无数据\n\n完成首次录入后，这里会显示对应记录",
+      "buttons": [
+        [
+          "通知",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "水单录入",
+          false
+        ],
+        [
+          "BR-393TBE",
+          false
+        ],
+        [
+          "BR-3P2ZC4",
+          false
+        ],
+        [
+          "BR-5WC9AG",
+          false
+        ],
+        [
+          "BR-8RGEH4",
+          false
+        ],
+        [
+          "BR-8XBM6D",
+          false
+        ],
+        [
+          "BR-928R9U",
+          false
+        ],
+        [
+          "BR-A6P4CH",
+          false
+        ],
+        [
+          "BR-AHDTMU",
+          false
+        ],
+        [
+          "BR-B5Q48P",
+          false
+        ],
+        [
+          "BR-C2ATJM",
+          false
+        ],
+        [
+          "BR-HM8ZQJ",
+          false
+        ],
+        [
+          "BR-K2EXT8",
+          false
+        ],
+        [
+          "BR-KR3CQE",
+          false
+        ],
+        [
+          "BR-MHFS52",
+          false
+        ],
+        [
+          "BR-Q6MV4Y",
+          false
+        ],
+        [
+          "BR-RGVZQF",
+          false
+        ],
+        [
+          "BR-RQKKWS",
+          false
+        ],
+        [
+          "BR-UCFQC5",
+          false
+        ],
+        [
+          "BR-UZRZ3W",
+          false
+        ],
+        [
+          "BR-WSYQVD",
+          false
+        ],
+        [
+          "BR-XZ93FP",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          "查询",
+          false
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "水单号",
+            "状态",
+            "性质",
+            "收款日",
+            "付款人",
+            "客户",
+            "金额",
+            "未分摊"
+          ],
+          "rows": [
+            "BR-393TBE 待认领 预收款 2026-12-18 UIQA530 测试客户 01 UIQA530 测试客户 01 CNY 102.50 CNY 102.50",
+            "BR-3P2ZC4 待认领 预收款 2026-12-18 UIQA530 测试客户 02 UIQA530 测试客户 02 CNY 112.86 CNY 112.86",
+            "BR-5WC9AG 待认领 预收款 2026-12-18 UIQA530 测试客户 17 UIQA530 测试客户 17 CNY 270.66 CNY 270.66",
+            "BR-8RGEH4 待认领 预收款 2026-12-18 UIQA530 测试客户 20 UIQA530 测试客户 20 CNY 302.76 CNY 302.76",
+            "BR-8XBM6D 待认领 预收款 2026-12-18 UIQA530 测试客户 09 UIQA530 测试客户 09 CNY 185.94 CNY 185.94",
+            "BR-928R9U 待认领 预收款 2026-12-18 UIQA530 测试客户 05 UIQA530 测试客户 05 CNY 144.06 CNY 144.06",
+            "BR-A6P4CH 待认领 预收款 2026-12-18 UIQA530 测试客户 19 UIQA530 测试客户 19 CNY 292.04 CNY 292.04",
+            "BR-AHDTMU 待认领 预收款 2026-12-18 UIQA530 测试客户 07 UIQA530 测试客户 07 CNY 164.96 CNY 164.96",
+            "BR-B5Q48P 待认领 预收款 2026-12-18 UIQA530 测试客户 16 UIQA530 测试客户 16 CNY 260.00 CNY 260.00",
+            "BR-C2ATJM 待认领 预收款 2026-12-18 UIQA530 测试客户 15 UIQA530 测试客户 15 CNY 249.36 CNY 249.36",
+            "BR-HM8ZQJ 待认领 预收款 2026-12-18 UIQA530 测试客户 03 UIQA530 测试客户 03 CNY 123.24 CNY 123.24",
+            "BR-K2EXT8 待认领 预收款 2026-12-18 UIQA530 测试客户 21 UIQA530 测试客户 21 CNY 313.50 CNY 313.50",
+            "BR-KR3CQE 待认领 预收款 2026-12-18 UIQA530 测试客户 11 UIQA530 测试客户 11 CNY 207.00 CNY 207.00",
+            "BR-MHFS52 待认领 预收款 2026-12-18 UIQA530 测试客户 10 UIQA530 测试客户 10 CNY 196.46 CNY 196.46",
+            "BR-Q6MV4Y 待认领 预收款 2026-12-18 UIQA530 测试客户 04 UIQA530 测试客户 04 CNY 133.64 CNY 133.64",
+            "BR-RGVZQF 待认领 预收款 2026-12-18 UIQA530 测试客户 14 UIQA530 测试客户 14 CNY 238.74 CNY 238.74",
+            "BR-RQKKWS 待认领 预收款 2026-12-18 UIQA530 测试客户 13 UIQA530 测试客户 13 CNY 228.14 CNY 228.14",
+            "BR-UCFQC5 待认领 预收款 2026-12-18 UIQA530 测试客户 08 UIQA530 测试客户 08 CNY 175.44 CNY 175.44",
+            "BR-UZRZ3W 待认领 预收款 2026-12-18 UIQA530 测试客户 06 UIQA530 测试客户 06 CNY 154.50 CNY 154.50",
+            "BR-WSYQVD 待认领 预收款 2026-12-18 UIQA530 测试客户 12 UIQA530 测试客户 12 CNY 217.56 CNY 217.56",
+            "BR-XZ93FP 待认领 预收款 2026-12-18 UIQA530 测试客户 18 UIQA530 测试客户 18 CNY 281.34 CNY 281.34"
+          ],
+          "pager": "共 21 条\n1",
+          "sorting": 0
+        },
+        {
+          "heads": [
+            "出口合同",
+            "客户",
+            "业务员",
+            "合同金额",
+            "已收款",
+            "应收余额",
+            "状态"
+          ],
+          "rows": [],
+          "sorting": 0
+        }
+      ]
+    },
+    "line": "screenshots/finance-receipts-check-line-390.png",
+    "detail": {
+      "route": "/finance/receipts/cc38d4c9-c9ad-4856-acb1-c56b691007e1?returnTo=%2Ffinance%2Freceipts",
+      "size": [
+        390,
+        844
+      ],
+      "body": "业务模块\n\n收款管理\n收款管理\n认领和分摊\n当前水单\nBR-K2EXT8\n状态\n待认领\n已分摊\nCNY 0.00\n未分摊\nCNY 313.50\n水单认领\n认领日期\n业务员姓名\n按姓名或账号检索业务员\n认领说明\n确认认领\n收款分摊\n分摊类型\n合同分摊\n分摊日期\n出口合同号\n按合同号或客户检索\n发票号\n分摊金额\n币种\n分摊备注\n保存分摊",
+      "buttons": [
+        [
+          "通知",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "收款管理",
+          false
+        ],
+        [
+          "确认认领",
+          false
+        ],
+        [
+          "保存分摊",
+          true
+        ]
+      ],
+      "tables": []
+    },
+    "shot": "screenshots/finance-receipts-check-detail-390.png",
+    "result": "已取证",
+    "done": true
+  }
+]

@@ -1,0 +1,529 @@
+[
+  {
+    "page": "出货明细",
+    "route": "/sales/shipments",
+    "id": "D03",
+    "defect_id": "Q1207-129",
+    "result": "通过",
+    "reason": "选择客户 01 合同，填数量 1，改选客户 02 合同再清空，数量均清空。",
+    "views": [
+      [
+        1440,
+        900
+      ],
+      [
+        1280,
+        720
+      ],
+      [
+        390,
+        844
+      ]
+    ],
+    "bundle": "index-cY6eVB3v.js",
+    "evidence": [
+      "screenshots/switch-ec-0-1280.png",
+      "screenshots/switch-ec-0-1440.png",
+      "screenshots/switch-ec-0-390.png",
+      "screenshots/switch-ec-1-1280.png",
+      "screenshots/switch-ec-1-1440.png",
+      "screenshots/switch-ec-1-390.png",
+      "screenshots/switch-ec-clear-1280.png",
+      "screenshots/switch-ec-clear-1440.png",
+      "screenshots/switch-ec-clear-390.png"
+    ]
+  },
+  {
+    "page": "QC 中心",
+    "route": "/quality/inspections",
+    "id": "E05",
+    "defect_id": "Q1207-130",
+    "result": "通过",
+    "reason": "选择 TXT，文件控件附近显示只支持图片的错误提示。移焦后提示与试填内容保留。",
+    "views": [
+      [
+        1440,
+        900
+      ],
+      [
+        1280,
+        720
+      ],
+      [
+        390,
+        844
+      ]
+    ],
+    "bundle": "index-cY6eVB3v.js",
+    "evidence": [
+      "screenshots/reject-blur-1280.png",
+      "screenshots/reject-blur-1440.png",
+      "screenshots/reject-blur-390.png",
+      "screenshots/reject-fix-1280.png",
+      "screenshots/reject-fix-1440.png",
+      "screenshots/reject-fix-390.png"
+    ]
+  },
+  {
+    "page": "我的 QC 任务",
+    "route": "/quality/tasks",
+    "id": "D03",
+    "defect_id": "Q1207-133",
+    "result": "通过",
+    "reason": "同一查验内从商品 01 切换到 02 再切回，第一行试填描述不再沿用。未保存试填内容。",
+    "views": [
+      [
+        1440,
+        900
+      ],
+      [
+        1280,
+        720
+      ],
+      [
+        390,
+        844
+      ]
+    ],
+    "bundle": "index-cY6eVB3v.js",
+    "evidence": [
+      "screenshots/multi-back-1280.png",
+      "screenshots/multi-back-1440.png",
+      "screenshots/multi-back-390.png",
+      "screenshots/multi-second-1280.png",
+      "screenshots/multi-second-1440.png",
+      "screenshots/multi-second-390.png",
+      "screenshots/multi-start-row-1280.png",
+      "screenshots/multi-start-row-1440.png",
+      "screenshots/multi-start-row-390.png"
+    ]
+  },
+  {
+    "page": "我的 QC 任务",
+    "route": "/quality/tasks",
+    "id": "E05",
+    "defect_id": "Q1207-130",
+    "result": "通过",
+    "reason": "选择 TXT，文件控件附近显示只支持图片的错误提示。移焦后提示与试填内容保留。",
+    "views": [
+      [
+        1440,
+        900
+      ],
+      [
+        1280,
+        720
+      ],
+      [
+        390,
+        844
+      ]
+    ],
+    "bundle": "index-cY6eVB3v.js",
+    "evidence": [
+      "screenshots/err-txt-1280.png",
+      "screenshots/err-txt-1440.png",
+      "screenshots/err-txt-390.png",
+      "screenshots/txt-blur-1280.png",
+      "screenshots/txt-blur-1440.png",
+      "screenshots/txt-blur-390.png"
+    ]
+  },
+  {
+    "page": "入仓",
+    "route": "/warehouse/inbound-orders",
+    "id": "D04",
+    "defect_id": "Q1207-131",
+    "result": "通过",
+    "reason": "留空经办人，聚焦与移焦后都有红框、就地提示与 aria-invalid，补填后清除。",
+    "views": [
+      [
+        1440,
+        900
+      ],
+      [
+        1280,
+        720
+      ],
+      [
+        390,
+        844
+      ]
+    ],
+    "bundle": "index-cY6eVB3v.js",
+    "evidence": [
+      "screenshots/io-blank-1280.png",
+      "screenshots/io-blank-1440.png",
+      "screenshots/io-blank-390.png",
+      "screenshots/io-blur-1280.png",
+      "screenshots/io-blur-1440.png",
+      "screenshots/io-blur-390.png",
+      "screenshots/io-fixed-1280.png",
+      "screenshots/io-fixed-1440.png",
+      "screenshots/io-fixed-390.png",
+      "screenshots/io-reopen-1280.png",
+      "screenshots/io-reopen-1440.png",
+      "screenshots/io-reopen-390.png",
+      "screenshots/io-submit-1280.png",
+      "screenshots/io-submit-1440.png",
+      "screenshots/io-submit-390.png"
+    ]
+  },
+  {
+    "page": "入仓",
+    "route": "/warehouse/inbound-orders",
+    "id": "D05",
+    "defect_id": "Q1207-131",
+    "result": "通过",
+    "reason": "留空经办人，聚焦与移焦后都有红框、就地提示与 aria-invalid，补填后清除。",
+    "views": [
+      [
+        1440,
+        900
+      ],
+      [
+        1280,
+        720
+      ],
+      [
+        390,
+        844
+      ]
+    ],
+    "bundle": "index-cY6eVB3v.js",
+    "evidence": [
+      "screenshots/io-blank-1280.png",
+      "screenshots/io-blank-1440.png",
+      "screenshots/io-blank-390.png",
+      "screenshots/io-blur-1280.png",
+      "screenshots/io-blur-1440.png",
+      "screenshots/io-blur-390.png",
+      "screenshots/io-fixed-1280.png",
+      "screenshots/io-fixed-1440.png",
+      "screenshots/io-fixed-390.png",
+      "screenshots/io-reopen-1280.png",
+      "screenshots/io-reopen-1440.png",
+      "screenshots/io-reopen-390.png",
+      "screenshots/io-submit-1280.png",
+      "screenshots/io-submit-1440.png",
+      "screenshots/io-submit-390.png"
+    ]
+  },
+  {
+    "page": "收款管理",
+    "route": "/finance/receipts",
+    "id": "C06",
+    "defect_id": "Q1207-126",
+    "result": "通过",
+    "reason": "从 50 条切换到 20 条再翻到第 2 页，末行上缘在 128 至 143 像素之间。还原后 21 行顺序一致。",
+    "views": [
+      [
+        1440,
+        900
+      ],
+      [
+        1280,
+        720
+      ],
+      [
+        390,
+        844
+      ]
+    ],
+    "bundle": "index-cY6eVB3v.js",
+    "evidence": [
+      "screenshots/pg-finance-receipts0-back-390.png",
+      "screenshots/pg-finance-receipts0-before-1280.png",
+      "screenshots/pg-finance-receipts0-before-1440.png",
+      "screenshots/pg-finance-receipts0-before-390.png",
+      "screenshots/pg-finance-receipts0-first-1280.png",
+      "screenshots/pg-finance-receipts0-first-1440.png",
+      "screenshots/pg-finance-receipts0-first-390.png",
+      "screenshots/pg-finance-receipts0-last-1280.png",
+      "screenshots/pg-finance-receipts0-last-1440.png",
+      "screenshots/pg-finance-receipts0-last-390.png",
+      "screenshots/pg-finance-receipts0-reset-1280.png",
+      "screenshots/pg-finance-receipts0-reset-1440.png",
+      "screenshots/pg-finance-receipts0-reset-390.png"
+    ]
+  },
+  {
+    "page": "付款管理",
+    "route": "/finance/payments",
+    "id": "C06",
+    "defect_id": "Q1207-126",
+    "result": "通过",
+    "reason": "从 50 条切换到 20 条再翻到第 2 页，末行上缘在 128 至 143 像素之间。还原后 21 行顺序一致。",
+    "views": [
+      [
+        1440,
+        900
+      ],
+      [
+        1280,
+        720
+      ],
+      [
+        390,
+        844
+      ]
+    ],
+    "bundle": "index-cY6eVB3v.js",
+    "evidence": [
+      "screenshots/pg-finance-payments0-back-390.png",
+      "screenshots/pg-finance-payments0-before-1280.png",
+      "screenshots/pg-finance-payments0-before-1440.png",
+      "screenshots/pg-finance-payments0-before-390.png",
+      "screenshots/pg-finance-payments0-first-1280.png",
+      "screenshots/pg-finance-payments0-first-1440.png",
+      "screenshots/pg-finance-payments0-first-390.png",
+      "screenshots/pg-finance-payments0-last-1280.png",
+      "screenshots/pg-finance-payments0-last-1440.png",
+      "screenshots/pg-finance-payments0-last-390.png",
+      "screenshots/pg-finance-payments0-reset-1280.png",
+      "screenshots/pg-finance-payments0-reset-1440.png",
+      "screenshots/pg-finance-payments0-reset-390.png"
+    ]
+  },
+  {
+    "page": "付费管理",
+    "route": "/finance/fees",
+    "id": "C06",
+    "defect_id": "Q1207-126",
+    "result": "通过",
+    "reason": "从 50 条切换到 20 条再翻到第 2 页，末行上缘在 128 至 143 像素之间。还原后 21 行顺序一致。",
+    "views": [
+      [
+        1440,
+        900
+      ],
+      [
+        1280,
+        720
+      ],
+      [
+        390,
+        844
+      ]
+    ],
+    "bundle": "index-cY6eVB3v.js",
+    "evidence": [
+      "screenshots/pg-finance-fees0-back-390.png",
+      "screenshots/pg-finance-fees0-before-1280.png",
+      "screenshots/pg-finance-fees0-before-1440.png",
+      "screenshots/pg-finance-fees0-before-390.png",
+      "screenshots/pg-finance-fees0-first-1280.png",
+      "screenshots/pg-finance-fees0-first-1440.png",
+      "screenshots/pg-finance-fees0-first-390.png",
+      "screenshots/pg-finance-fees0-last-1280.png",
+      "screenshots/pg-finance-fees0-last-1440.png",
+      "screenshots/pg-finance-fees0-last-390.png",
+      "screenshots/pg-finance-fees0-reset-1280.png",
+      "screenshots/pg-finance-fees0-reset-1440.png",
+      "screenshots/pg-finance-fees0-reset-390.png"
+    ]
+  },
+  {
+    "page": "核销退税",
+    "route": "/finance/tax",
+    "id": "C06",
+    "defect_id": "Q1207-126",
+    "result": "通过",
+    "reason": "从 50 条切换到 20 条再翻到第 2 页，末行上缘在 128 至 143 像素之间。还原后 21 行顺序一致。",
+    "views": [
+      [
+        1440,
+        900
+      ],
+      [
+        1280,
+        720
+      ],
+      [
+        390,
+        844
+      ]
+    ],
+    "bundle": "index-cY6eVB3v.js",
+    "evidence": [
+      "screenshots/pg-finance-tax0-back-390.png",
+      "screenshots/pg-finance-tax0-before-1280.png",
+      "screenshots/pg-finance-tax0-before-1440.png",
+      "screenshots/pg-finance-tax0-before-390.png",
+      "screenshots/pg-finance-tax0-first-1280.png",
+      "screenshots/pg-finance-tax0-first-1440.png",
+      "screenshots/pg-finance-tax0-first-390.png",
+      "screenshots/pg-finance-tax0-last-1280.png",
+      "screenshots/pg-finance-tax0-last-1440.png",
+      "screenshots/pg-finance-tax0-last-390.png",
+      "screenshots/pg-finance-tax0-reset-1280.png",
+      "screenshots/pg-finance-tax0-reset-1440.png",
+      "screenshots/pg-finance-tax0-reset-390.png"
+    ]
+  },
+  {
+    "page": "结算核算",
+    "route": "/finance/settlement",
+    "id": "C06",
+    "defect_id": "Q1207-126",
+    "result": "通过",
+    "reason": "从 50 条切换到 20 条再翻到第 2 页，末行上缘在 128 至 143 像素之间。还原后 21 行顺序一致。",
+    "views": [
+      [
+        1440,
+        900
+      ],
+      [
+        1280,
+        720
+      ],
+      [
+        390,
+        844
+      ]
+    ],
+    "bundle": "index-cY6eVB3v.js",
+    "evidence": [
+      "screenshots/pg-finance-settlement0-back-390.png",
+      "screenshots/pg-finance-settlement0-before-1280.png",
+      "screenshots/pg-finance-settlement0-before-1440.png",
+      "screenshots/pg-finance-settlement0-before-390.png",
+      "screenshots/pg-finance-settlement0-first-1280.png",
+      "screenshots/pg-finance-settlement0-first-1440.png",
+      "screenshots/pg-finance-settlement0-first-390.png",
+      "screenshots/pg-finance-settlement0-last-1280.png",
+      "screenshots/pg-finance-settlement0-last-1440.png",
+      "screenshots/pg-finance-settlement0-last-390.png",
+      "screenshots/pg-finance-settlement0-reset-1280.png",
+      "screenshots/pg-finance-settlement0-reset-1440.png",
+      "screenshots/pg-finance-settlement0-reset-390.png"
+    ]
+  },
+  {
+    "page": "组织管理",
+    "route": "/organization/users",
+    "id": "D08",
+    "defect_id": "Q1207-125",
+    "result": "通过",
+    "reason": "创建 qa532preset，保留预设头像和停用状态，刷新并重新选中该账号。",
+    "views": [
+      [
+        1440,
+        900
+      ],
+      [
+        1280,
+        720
+      ],
+      [
+        390,
+        844
+      ]
+    ],
+    "bundle": "index-cY6eVB3v.js",
+    "evidence": [
+      "screenshots/preset-1440.png",
+      "screenshots/preset-reload-1280.png",
+      "screenshots/preset-reload-1440.png",
+      "screenshots/preset-reload-390.png"
+    ]
+  },
+  {
+    "page": "出口合同",
+    "route": "/sales/contracts",
+    "id": "A02",
+    "defect_id": "Q1207-128",
+    "result": "通过",
+    "reason": "受限审批人审批 EC-BGU6DN，只有已审批成功提示。刷新后仍为已审批。",
+    "views": [
+      [
+        1440,
+        900
+      ],
+      [
+        1280,
+        720
+      ],
+      [
+        390,
+        844
+      ]
+    ],
+    "bundle": "index-cY6eVB3v.js",
+    "evidence": [
+      "screenshots/ec-done-1280.png",
+      "screenshots/ec-done-1440.png",
+      "screenshots/ec-done-390.png",
+      "screenshots/ec-reload-1280.png",
+      "screenshots/ec-reload-1440.png",
+      "screenshots/ec-reload-390.png"
+    ]
+  },
+  {
+    "page": "组织管理",
+    "route": "/organization/users",
+    "id": "F01",
+    "defect_id": "Q1207-127",
+    "result": "通过",
+    "reason": "12:39 UTC 建档的账号显示上海时间 20:39。原 qa532review 回读也从 10:37 改为 18:37。",
+    "views": [
+      [
+        1440,
+        900
+      ],
+      [
+        1280,
+        720
+      ],
+      [
+        390,
+        844
+      ]
+    ],
+    "bundle": "index-cY6eVB3v.js",
+    "evidence": [
+      "screenshots/plans-check-true-1440.png",
+      "screenshots/plans-true-1440.png",
+      "screenshots/preset-1440.png",
+      "screenshots/preset-reload-1280.png",
+      "screenshots/preset-reload-1440.png",
+      "screenshots/preset-reload-390.png"
+    ]
+  },
+  {
+    "page": "入仓",
+    "route": "/warehouse/inbound-orders",
+    "id": "F05",
+    "defect_id": "Q1207-132",
+    "result": "通过",
+    "reason": "撤去模拟角色两项计划查看权。由审批通知打开 XP-IN-ZMW57P，审批成功，回查有 13 件入库流水。已恢复角色。",
+    "views": [
+      [
+        1440,
+        900
+      ],
+      [
+        1280,
+        720
+      ],
+      [
+        390,
+        844
+      ]
+    ],
+    "bundle": "index-cY6eVB3v.js",
+    "evidence": [
+      "screenshots/limited-approved-1440.png",
+      "screenshots/limited-check-1280.png",
+      "screenshots/limited-check-1440.png",
+      "screenshots/limited-check-390.png",
+      "screenshots/limited-inbound-1440.png",
+      "screenshots/limited-io-list-1440.png",
+      "screenshots/limited-jump-1440.png",
+      "screenshots/limited-notice-1440.png",
+      "screenshots/plans-check-false-1440.png",
+      "screenshots/plans-false-1440.png",
+      "screenshots/restored-final-1440.png"
+    ]
+  }
+]

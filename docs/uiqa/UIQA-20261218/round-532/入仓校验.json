@@ -1,0 +1,2330 @@
+[
+  {
+    "route": "/warehouse/inbound-orders",
+    "id": "表单",
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:06:40.342Z",
+    "start": {
+      "text": "入库单生成和审批\n入库登记\n从入库计划生成\n采购订单号\nPC-26N6PV\n入库单\n入库模式\n正式入库\n入库日期\n仓库\n公司仓库\n库位\n经办人\n生成入库单\n提交和审批\n提交审批\n审批人\n请选择系统员工\n审批日期\n审批入库",
+      "fields": [
+        [
+          "采购订单号",
+          "采购订单号",
+          "inbound-order-plan-id",
+          "search",
+          false,
+          "PC-26N6PV"
+        ],
+        [
+          "入库单",
+          null,
+          "inbound-order-code",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "入库模式",
+          null,
+          "inbound-order-mode",
+          "search",
+          false,
+          "正式入库"
+        ],
+        [
+          "入库日期",
+          null,
+          "inbound-order-date",
+          "date",
+          false,
+          "2026-12-12"
+        ],
+        [
+          "仓库",
+          "仓库",
+          "inbound-order-warehouse-name",
+          "search",
+          false,
+          "公司仓库"
+        ],
+        [
+          "库位",
+          null,
+          "inbound-order-location-name",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "经办人",
+          null,
+          "inbound-order-operator",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "审批人",
+          "审批人",
+          "inbound-order-reviewer",
+          "search",
+          true,
+          "请选择系统员工"
+        ],
+        [
+          "审批日期",
+          null,
+          "inbound-order-approved-at",
+          "date",
+          false,
+          "2026-12-18"
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "生成入库单",
+          true,
+          "submit"
+        ],
+        [
+          "提交审批",
+          true,
+          "button"
+        ],
+        [
+          "审批入库",
+          true,
+          "submit"
+        ]
+      ]
+    },
+    "before": {
+      "z": {
+        "hint": "请填写此字段。",
+        "aria": null,
+        "invalid": true,
+        "label": "经办人",
+        "focus": false,
+        "border": "color(srgb 0.567451 0.650196 0.878039)"
+      },
+      "form": {
+        "text": "入库单生成和审批\n入库登记\n从入库计划生成\n采购订单号\nPC-FWJFPW\n入库单\n入库模式\n正式入库\n入库日期\n仓库\n公司仓库\n库位\n经办人\n生成入库单\n提交和审批\n提交审批\n审批人\n请选择系统员工\n审批日期\n审批入库",
+        "fields": [
+          [
+            "采购订单号",
+            "采购订单号",
+            "inbound-order-plan-id",
+            "search",
+            false,
+            "PC-FWJFPW"
+          ],
+          [
+            "入库单",
+            null,
+            "inbound-order-code",
+            "text",
+            false,
+            ""
+          ],
+          [
+            "入库模式",
+            null,
+            "inbound-order-mode",
+            "search",
+            false,
+            "正式入库"
+          ],
+          [
+            "入库日期",
+            null,
+            "inbound-order-date",
+            "date",
+            false,
+            "2026-12-12"
+          ],
+          [
+            "仓库",
+            "仓库",
+            "inbound-order-warehouse-name",
+            "search",
+            false,
+            "公司仓库"
+          ],
+          [
+            "库位",
+            null,
+            "inbound-order-location-name",
+            "text",
+            false,
+            "UIQA532-A01"
+          ],
+          [
+            "经办人",
+            null,
+            "inbound-order-operator",
+            "text",
+            false,
+            ""
+          ],
+          [
+            "审批人",
+            "审批人",
+            "inbound-order-reviewer",
+            "search",
+            true,
+            "请选择系统员工"
+          ],
+          [
+            "审批日期",
+            null,
+            "inbound-order-approved-at",
+            "date",
+            false,
+            "2026-12-18"
+          ]
+        ],
+        "buttons": [
+          [
+            "",
+            false,
+            "button"
+          ],
+          [
+            "生成入库单",
+            false,
+            "submit"
+          ],
+          [
+            "提交审批",
+            true,
+            "button"
+          ],
+          [
+            "审批入库",
+            true,
+            "submit"
+          ]
+        ]
+      },
+      "shot": "screenshots/io-blank-1440.png",
+      "msg": []
+    },
+    "after": {
+      "z": {
+        "hint": "请填写此字段。",
+        "aria": null,
+        "invalid": true,
+        "label": "经办人",
+        "focus": true,
+        "border": "rgb(223, 227, 232)"
+      },
+      "form": {
+        "text": "入库单生成和审批\n入库登记\n从入库计划生成\n采购订单号\nPC-FWJFPW\n入库单\n入库模式\n正式入库\n入库日期\n仓库\n公司仓库\n库位\n经办人\n生成入库单\n提交和审批\n提交审批\n审批人\n请选择系统员工\n审批日期\n审批入库",
+        "fields": [
+          [
+            "采购订单号",
+            "采购订单号",
+            "inbound-order-plan-id",
+            "search",
+            false,
+            "PC-FWJFPW"
+          ],
+          [
+            "入库单",
+            null,
+            "inbound-order-code",
+            "text",
+            false,
+            ""
+          ],
+          [
+            "入库模式",
+            null,
+            "inbound-order-mode",
+            "search",
+            false,
+            "正式入库"
+          ],
+          [
+            "入库日期",
+            null,
+            "inbound-order-date",
+            "date",
+            false,
+            "2026-12-12"
+          ],
+          [
+            "仓库",
+            "仓库",
+            "inbound-order-warehouse-name",
+            "search",
+            false,
+            "公司仓库"
+          ],
+          [
+            "库位",
+            null,
+            "inbound-order-location-name",
+            "text",
+            false,
+            "UIQA532-A01"
+          ],
+          [
+            "经办人",
+            null,
+            "inbound-order-operator",
+            "text",
+            false,
+            ""
+          ],
+          [
+            "审批人",
+            "审批人",
+            "inbound-order-reviewer",
+            "search",
+            true,
+            "请选择系统员工"
+          ],
+          [
+            "审批日期",
+            null,
+            "inbound-order-approved-at",
+            "date",
+            false,
+            "2026-12-18"
+          ]
+        ],
+        "buttons": [
+          [
+            "",
+            false,
+            "button"
+          ],
+          [
+            "生成入库单",
+            false,
+            "submit"
+          ],
+          [
+            "提交审批",
+            true,
+            "button"
+          ],
+          [
+            "审批入库",
+            true,
+            "submit"
+          ]
+        ]
+      },
+      "shot": "screenshots/io-submit-1440.png",
+      "msg": []
+    },
+    "blur": {
+      "z": {
+        "hint": "请填写此字段。",
+        "aria": null,
+        "invalid": true,
+        "label": "经办人",
+        "focus": false,
+        "border": "rgb(223, 227, 232)"
+      },
+      "form": {
+        "text": "入库单生成和审批\n入库登记\n从入库计划生成\n采购订单号\nPC-FWJFPW\n入库单\n入库模式\n正式入库\n入库日期\n仓库\n公司仓库\n库位\n经办人\n生成入库单\n提交和审批\n提交审批\n审批人\n请选择系统员工\n审批日期\n审批入库",
+        "fields": [
+          [
+            "采购订单号",
+            "采购订单号",
+            "inbound-order-plan-id",
+            "search",
+            false,
+            "PC-FWJFPW"
+          ],
+          [
+            "入库单",
+            null,
+            "inbound-order-code",
+            "text",
+            false,
+            ""
+          ],
+          [
+            "入库模式",
+            null,
+            "inbound-order-mode",
+            "search",
+            false,
+            "正式入库"
+          ],
+          [
+            "入库日期",
+            null,
+            "inbound-order-date",
+            "date",
+            false,
+            "2026-12-12"
+          ],
+          [
+            "仓库",
+            "仓库",
+            "inbound-order-warehouse-name",
+            "search",
+            false,
+            "公司仓库"
+          ],
+          [
+            "库位",
+            null,
+            "inbound-order-location-name",
+            "text",
+            false,
+            "UIQA532-A01"
+          ],
+          [
+            "经办人",
+            null,
+            "inbound-order-operator",
+            "text",
+            false,
+            ""
+          ],
+          [
+            "审批人",
+            "审批人",
+            "inbound-order-reviewer",
+            "search",
+            true,
+            "请选择系统员工"
+          ],
+          [
+            "审批日期",
+            null,
+            "inbound-order-approved-at",
+            "date",
+            false,
+            "2026-12-18"
+          ]
+        ],
+        "buttons": [
+          [
+            "",
+            false,
+            "button"
+          ],
+          [
+            "生成入库单",
+            false,
+            "submit"
+          ],
+          [
+            "提交审批",
+            true,
+            "button"
+          ],
+          [
+            "审批入库",
+            true,
+            "submit"
+          ]
+        ]
+      },
+      "shot": "screenshots/io-blur-1440.png",
+      "msg": []
+    },
+    "fixed": {
+      "z": {
+        "hint": "",
+        "aria": null,
+        "invalid": false,
+        "label": "经办人",
+        "focus": true,
+        "border": "rgb(223, 227, 232)"
+      },
+      "form": {
+        "text": "入库单生成和审批\n入库登记\n从入库计划生成\n采购订单号\nPC-FWJFPW\n入库单\n入库模式\n正式入库\n入库日期\n仓库\n公司仓库\n库位\n经办人\n生成入库单\n提交和审批\n提交审批\n审批人\n请选择系统员工\n审批日期\n审批入库",
+        "fields": [
+          [
+            "采购订单号",
+            "采购订单号",
+            "inbound-order-plan-id",
+            "search",
+            false,
+            "PC-FWJFPW"
+          ],
+          [
+            "入库单",
+            null,
+            "inbound-order-code",
+            "text",
+            false,
+            ""
+          ],
+          [
+            "入库模式",
+            null,
+            "inbound-order-mode",
+            "search",
+            false,
+            "正式入库"
+          ],
+          [
+            "入库日期",
+            null,
+            "inbound-order-date",
+            "date",
+            false,
+            "2026-12-12"
+          ],
+          [
+            "仓库",
+            "仓库",
+            "inbound-order-warehouse-name",
+            "search",
+            false,
+            "公司仓库"
+          ],
+          [
+            "库位",
+            null,
+            "inbound-order-location-name",
+            "text",
+            false,
+            "UIQA532-A01"
+          ],
+          [
+            "经办人",
+            null,
+            "inbound-order-operator",
+            "text",
+            false,
+            "UIQA532 临时值"
+          ],
+          [
+            "审批人",
+            "审批人",
+            "inbound-order-reviewer",
+            "search",
+            true,
+            "请选择系统员工"
+          ],
+          [
+            "审批日期",
+            null,
+            "inbound-order-approved-at",
+            "date",
+            false,
+            "2026-12-18"
+          ]
+        ],
+        "buttons": [
+          [
+            "",
+            false,
+            "button"
+          ],
+          [
+            "生成入库单",
+            false,
+            "submit"
+          ],
+          [
+            "提交审批",
+            true,
+            "button"
+          ],
+          [
+            "审批入库",
+            true,
+            "submit"
+          ]
+        ]
+      },
+      "shot": "screenshots/io-fixed-1440.png",
+      "msg": []
+    },
+    "switch": {
+      "z": {
+        "hint": "请填写此字段。",
+        "aria": null,
+        "invalid": true,
+        "label": "经办人",
+        "focus": false,
+        "border": "rgb(223, 227, 232)"
+      },
+      "form": {
+        "text": "入库单生成和审批\n入库登记\n从入库计划生成\n采购订单号\nPC-PXXF6Q\nPC-PXXF6Q\n入库单\n入库模式\n正式入库\n入库日期\n仓库\n公司仓库\n库位\n经办人\n生成入库单\n提交和审批\n提交审批\n审批人\n请选择系统员工\n审批日期\n审批入库",
+        "fields": [
+          [
+            "采购订单号",
+            "采购订单号",
+            "inbound-order-plan-id",
+            "search",
+            false,
+            "PC-PXXF6Q"
+          ],
+          [
+            "入库单",
+            null,
+            "inbound-order-code",
+            "text",
+            false,
+            ""
+          ],
+          [
+            "入库模式",
+            null,
+            "inbound-order-mode",
+            "search",
+            false,
+            "正式入库"
+          ],
+          [
+            "入库日期",
+            null,
+            "inbound-order-date",
+            "date",
+            false,
+            "2026-12-12"
+          ],
+          [
+            "仓库",
+            "仓库",
+            "inbound-order-warehouse-name",
+            "search",
+            false,
+            "公司仓库"
+          ],
+          [
+            "库位",
+            null,
+            "inbound-order-location-name",
+            "text",
+            false,
+            ""
+          ],
+          [
+            "经办人",
+            null,
+            "inbound-order-operator",
+            "text",
+            false,
+            ""
+          ],
+          [
+            "审批人",
+            "审批人",
+            "inbound-order-reviewer",
+            "search",
+            true,
+            "请选择系统员工"
+          ],
+          [
+            "审批日期",
+            null,
+            "inbound-order-approved-at",
+            "date",
+            false,
+            "2026-12-18"
+          ]
+        ],
+        "buttons": [
+          [
+            "",
+            false,
+            "button"
+          ],
+          [
+            "生成入库单",
+            true,
+            "submit"
+          ],
+          [
+            "提交审批",
+            true,
+            "button"
+          ],
+          [
+            "审批入库",
+            true,
+            "submit"
+          ]
+        ]
+      },
+      "shot": "screenshots/io-switch-1440.png",
+      "msg": []
+    },
+    "reopen": {
+      "z": {
+        "hint": "请填写此字段。",
+        "aria": null,
+        "invalid": true,
+        "label": "经办人",
+        "focus": false,
+        "border": "rgb(223, 227, 232)"
+      },
+      "form": {
+        "text": "入库单生成和审批\n入库登记\n从入库计划生成\n采购订单号\nPC-26N6PV\n入库单\n入库模式\n正式入库\n入库日期\n仓库\n公司仓库\n库位\n经办人\n生成入库单\n提交和审批\n提交审批\n审批人\n请选择系统员工\n审批日期\n审批入库",
+        "fields": [
+          [
+            "采购订单号",
+            "采购订单号",
+            "inbound-order-plan-id",
+            "search",
+            false,
+            "PC-26N6PV"
+          ],
+          [
+            "入库单",
+            null,
+            "inbound-order-code",
+            "text",
+            false,
+            ""
+          ],
+          [
+            "入库模式",
+            null,
+            "inbound-order-mode",
+            "search",
+            false,
+            "正式入库"
+          ],
+          [
+            "入库日期",
+            null,
+            "inbound-order-date",
+            "date",
+            false,
+            "2026-12-12"
+          ],
+          [
+            "仓库",
+            "仓库",
+            "inbound-order-warehouse-name",
+            "search",
+            false,
+            "公司仓库"
+          ],
+          [
+            "库位",
+            null,
+            "inbound-order-location-name",
+            "text",
+            false,
+            ""
+          ],
+          [
+            "经办人",
+            null,
+            "inbound-order-operator",
+            "text",
+            false,
+            ""
+          ],
+          [
+            "审批人",
+            "审批人",
+            "inbound-order-reviewer",
+            "search",
+            true,
+            "请选择系统员工"
+          ],
+          [
+            "审批日期",
+            null,
+            "inbound-order-approved-at",
+            "date",
+            false,
+            "2026-12-18"
+          ]
+        ],
+        "buttons": [
+          [
+            "",
+            false,
+            "button"
+          ],
+          [
+            "生成入库单",
+            true,
+            "submit"
+          ],
+          [
+            "提交审批",
+            true,
+            "button"
+          ],
+          [
+            "审批入库",
+            true,
+            "submit"
+          ]
+        ]
+      },
+      "shot": "screenshots/io-reopen-1440.png",
+      "msg": []
+    },
+    "done": true
+  },
+  {
+    "route": "/warehouse/inbound-orders",
+    "id": "表单",
+    "view": [
+      1280,
+      720
+    ],
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:06:52.339Z",
+    "start": {
+      "text": "入库单生成和审批\n入库登记\n从入库计划生成\n采购订单号\nPC-26N6PV\n入库单\n入库模式\n正式入库\n入库日期\n仓库\n公司仓库\n库位\n经办人\n生成入库单\n提交和审批\n提交审批\n审批人\n请选择系统员工\n审批日期\n审批入库",
+      "fields": [
+        [
+          "采购订单号",
+          "采购订单号",
+          "inbound-order-plan-id",
+          "search",
+          false,
+          "PC-26N6PV"
+        ],
+        [
+          "入库单",
+          null,
+          "inbound-order-code",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "入库模式",
+          null,
+          "inbound-order-mode",
+          "search",
+          false,
+          "正式入库"
+        ],
+        [
+          "入库日期",
+          null,
+          "inbound-order-date",
+          "date",
+          false,
+          "2026-12-12"
+        ],
+        [
+          "仓库",
+          "仓库",
+          "inbound-order-warehouse-name",
+          "search",
+          false,
+          "公司仓库"
+        ],
+        [
+          "库位",
+          null,
+          "inbound-order-location-name",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "经办人",
+          null,
+          "inbound-order-operator",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "审批人",
+          "审批人",
+          "inbound-order-reviewer",
+          "search",
+          true,
+          "请选择系统员工"
+        ],
+        [
+          "审批日期",
+          null,
+          "inbound-order-approved-at",
+          "date",
+          false,
+          "2026-12-18"
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "生成入库单",
+          true,
+          "submit"
+        ],
+        [
+          "提交审批",
+          true,
+          "button"
+        ],
+        [
+          "审批入库",
+          true,
+          "submit"
+        ]
+      ]
+    },
+    "before": {
+      "z": {
+        "hint": "请填写此字段。",
+        "aria": null,
+        "invalid": true,
+        "label": "经办人",
+        "focus": false,
+        "border": "color(srgb 0.567451 0.650196 0.878039)"
+      },
+      "form": {
+        "text": "入库单生成和审批\n入库登记\n从入库计划生成\n采购订单号\nPC-FWJFPW\n入库单\n入库模式\n正式入库\n入库日期\n仓库\n公司仓库\n库位\n经办人\n生成入库单\n提交和审批\n提交审批\n审批人\n请选择系统员工\n审批日期\n审批入库",
+        "fields": [
+          [
+            "采购订单号",
+            "采购订单号",
+            "inbound-order-plan-id",
+            "search",
+            false,
+            "PC-FWJFPW"
+          ],
+          [
+            "入库单",
+            null,
+            "inbound-order-code",
+            "text",
+            false,
+            ""
+          ],
+          [
+            "入库模式",
+            null,
+            "inbound-order-mode",
+            "search",
+            false,
+            "正式入库"
+          ],
+          [
+            "入库日期",
+            null,
+            "inbound-order-date",
+            "date",
+            false,
+            "2026-12-12"
+          ],
+          [
+            "仓库",
+            "仓库",
+            "inbound-order-warehouse-name",
+            "search",
+            false,
+            "公司仓库"
+          ],
+          [
+            "库位",
+            null,
+            "inbound-order-location-name",
+            "text",
+            false,
+            "UIQA532-A01"
+          ],
+          [
+            "经办人",
+            null,
+            "inbound-order-operator",
+            "text",
+            false,
+            ""
+          ],
+          [
+            "审批人",
+            "审批人",
+            "inbound-order-reviewer",
+            "search",
+            true,
+            "请选择系统员工"
+          ],
+          [
+            "审批日期",
+            null,
+            "inbound-order-approved-at",
+            "date",
+            false,
+            "2026-12-18"
+          ]
+        ],
+        "buttons": [
+          [
+            "",
+            false,
+            "button"
+          ],
+          [
+            "生成入库单",
+            false,
+            "submit"
+          ],
+          [
+            "提交审批",
+            true,
+            "button"
+          ],
+          [
+            "审批入库",
+            true,
+            "submit"
+          ]
+        ]
+      },
+      "shot": "screenshots/io-blank-1280.png",
+      "msg": []
+    },
+    "after": {
+      "z": {
+        "hint": "请填写此字段。",
+        "aria": null,
+        "invalid": true,
+        "label": "经办人",
+        "focus": true,
+        "border": "rgb(223, 227, 232)"
+      },
+      "form": {
+        "text": "入库单生成和审批\n入库登记\n从入库计划生成\n采购订单号\nPC-FWJFPW\n入库单\n入库模式\n正式入库\n入库日期\n仓库\n公司仓库\n库位\n经办人\n生成入库单\n提交和审批\n提交审批\n审批人\n请选择系统员工\n审批日期\n审批入库",
+        "fields": [
+          [
+            "采购订单号",
+            "采购订单号",
+            "inbound-order-plan-id",
+            "search",
+            false,
+            "PC-FWJFPW"
+          ],
+          [
+            "入库单",
+            null,
+            "inbound-order-code",
+            "text",
+            false,
+            ""
+          ],
+          [
+            "入库模式",
+            null,
+            "inbound-order-mode",
+            "search",
+            false,
+            "正式入库"
+          ],
+          [
+            "入库日期",
+            null,
+            "inbound-order-date",
+            "date",
+            false,
+            "2026-12-12"
+          ],
+          [
+            "仓库",
+            "仓库",
+            "inbound-order-warehouse-name",
+            "search",
+            false,
+            "公司仓库"
+          ],
+          [
+            "库位",
+            null,
+            "inbound-order-location-name",
+            "text",
+            false,
+            "UIQA532-A01"
+          ],
+          [
+            "经办人",
+            null,
+            "inbound-order-operator",
+            "text",
+            false,
+            ""
+          ],
+          [
+            "审批人",
+            "审批人",
+            "inbound-order-reviewer",
+            "search",
+            true,
+            "请选择系统员工"
+          ],
+          [
+            "审批日期",
+            null,
+            "inbound-order-approved-at",
+            "date",
+            false,
+            "2026-12-18"
+          ]
+        ],
+        "buttons": [
+          [
+            "",
+            false,
+            "button"
+          ],
+          [
+            "生成入库单",
+            false,
+            "submit"
+          ],
+          [
+            "提交审批",
+            true,
+            "button"
+          ],
+          [
+            "审批入库",
+            true,
+            "submit"
+          ]
+        ]
+      },
+      "shot": "screenshots/io-submit-1280.png",
+      "msg": []
+    },
+    "blur": {
+      "z": {
+        "hint": "请填写此字段。",
+        "aria": null,
+        "invalid": true,
+        "label": "经办人",
+        "focus": false,
+        "border": "rgb(223, 227, 232)"
+      },
+      "form": {
+        "text": "入库单生成和审批\n入库登记\n从入库计划生成\n采购订单号\nPC-FWJFPW\n入库单\n入库模式\n正式入库\n入库日期\n仓库\n公司仓库\n库位\n经办人\n生成入库单\n提交和审批\n提交审批\n审批人\n请选择系统员工\n审批日期\n审批入库",
+        "fields": [
+          [
+            "采购订单号",
+            "采购订单号",
+            "inbound-order-plan-id",
+            "search",
+            false,
+            "PC-FWJFPW"
+          ],
+          [
+            "入库单",
+            null,
+            "inbound-order-code",
+            "text",
+            false,
+            ""
+          ],
+          [
+            "入库模式",
+            null,
+            "inbound-order-mode",
+            "search",
+            false,
+            "正式入库"
+          ],
+          [
+            "入库日期",
+            null,
+            "inbound-order-date",
+            "date",
+            false,
+            "2026-12-12"
+          ],
+          [
+            "仓库",
+            "仓库",
+            "inbound-order-warehouse-name",
+            "search",
+            false,
+            "公司仓库"
+          ],
+          [
+            "库位",
+            null,
+            "inbound-order-location-name",
+            "text",
+            false,
+            "UIQA532-A01"
+          ],
+          [
+            "经办人",
+            null,
+            "inbound-order-operator",
+            "text",
+            false,
+            ""
+          ],
+          [
+            "审批人",
+            "审批人",
+            "inbound-order-reviewer",
+            "search",
+            true,
+            "请选择系统员工"
+          ],
+          [
+            "审批日期",
+            null,
+            "inbound-order-approved-at",
+            "date",
+            false,
+            "2026-12-18"
+          ]
+        ],
+        "buttons": [
+          [
+            "",
+            false,
+            "button"
+          ],
+          [
+            "生成入库单",
+            false,
+            "submit"
+          ],
+          [
+            "提交审批",
+            true,
+            "button"
+          ],
+          [
+            "审批入库",
+            true,
+            "submit"
+          ]
+        ]
+      },
+      "shot": "screenshots/io-blur-1280.png",
+      "msg": []
+    },
+    "fixed": {
+      "z": {
+        "hint": "",
+        "aria": null,
+        "invalid": false,
+        "label": "经办人",
+        "focus": true,
+        "border": "rgb(223, 227, 232)"
+      },
+      "form": {
+        "text": "入库单生成和审批\n入库登记\n从入库计划生成\n采购订单号\nPC-FWJFPW\n入库单\n入库模式\n正式入库\n入库日期\n仓库\n公司仓库\n库位\n经办人\n生成入库单\n提交和审批\n提交审批\n审批人\n请选择系统员工\n审批日期\n审批入库",
+        "fields": [
+          [
+            "采购订单号",
+            "采购订单号",
+            "inbound-order-plan-id",
+            "search",
+            false,
+            "PC-FWJFPW"
+          ],
+          [
+            "入库单",
+            null,
+            "inbound-order-code",
+            "text",
+            false,
+            ""
+          ],
+          [
+            "入库模式",
+            null,
+            "inbound-order-mode",
+            "search",
+            false,
+            "正式入库"
+          ],
+          [
+            "入库日期",
+            null,
+            "inbound-order-date",
+            "date",
+            false,
+            "2026-12-12"
+          ],
+          [
+            "仓库",
+            "仓库",
+            "inbound-order-warehouse-name",
+            "search",
+            false,
+            "公司仓库"
+          ],
+          [
+            "库位",
+            null,
+            "inbound-order-location-name",
+            "text",
+            false,
+            "UIQA532-A01"
+          ],
+          [
+            "经办人",
+            null,
+            "inbound-order-operator",
+            "text",
+            false,
+            "UIQA532 临时值"
+          ],
+          [
+            "审批人",
+            "审批人",
+            "inbound-order-reviewer",
+            "search",
+            true,
+            "请选择系统员工"
+          ],
+          [
+            "审批日期",
+            null,
+            "inbound-order-approved-at",
+            "date",
+            false,
+            "2026-12-18"
+          ]
+        ],
+        "buttons": [
+          [
+            "",
+            false,
+            "button"
+          ],
+          [
+            "生成入库单",
+            false,
+            "submit"
+          ],
+          [
+            "提交审批",
+            true,
+            "button"
+          ],
+          [
+            "审批入库",
+            true,
+            "submit"
+          ]
+        ]
+      },
+      "shot": "screenshots/io-fixed-1280.png",
+      "msg": []
+    },
+    "switch": {
+      "z": {
+        "hint": "请填写此字段。",
+        "aria": null,
+        "invalid": true,
+        "label": "经办人",
+        "focus": false,
+        "border": "rgb(223, 227, 232)"
+      },
+      "form": {
+        "text": "入库单生成和审批\n入库登记\n从入库计划生成\n采购订单号\nPC-PXXF6Q\nPC-PXXF6Q\n入库单\n入库模式\n正式入库\n入库日期\n仓库\n公司仓库\n库位\n经办人\n生成入库单\n提交和审批\n提交审批\n审批人\n请选择系统员工\n审批日期\n审批入库",
+        "fields": [
+          [
+            "采购订单号",
+            "采购订单号",
+            "inbound-order-plan-id",
+            "search",
+            false,
+            "PC-PXXF6Q"
+          ],
+          [
+            "入库单",
+            null,
+            "inbound-order-code",
+            "text",
+            false,
+            ""
+          ],
+          [
+            "入库模式",
+            null,
+            "inbound-order-mode",
+            "search",
+            false,
+            "正式入库"
+          ],
+          [
+            "入库日期",
+            null,
+            "inbound-order-date",
+            "date",
+            false,
+            "2026-12-12"
+          ],
+          [
+            "仓库",
+            "仓库",
+            "inbound-order-warehouse-name",
+            "search",
+            false,
+            "公司仓库"
+          ],
+          [
+            "库位",
+            null,
+            "inbound-order-location-name",
+            "text",
+            false,
+            ""
+          ],
+          [
+            "经办人",
+            null,
+            "inbound-order-operator",
+            "text",
+            false,
+            ""
+          ],
+          [
+            "审批人",
+            "审批人",
+            "inbound-order-reviewer",
+            "search",
+            true,
+            "请选择系统员工"
+          ],
+          [
+            "审批日期",
+            null,
+            "inbound-order-approved-at",
+            "date",
+            false,
+            "2026-12-18"
+          ]
+        ],
+        "buttons": [
+          [
+            "",
+            false,
+            "button"
+          ],
+          [
+            "生成入库单",
+            true,
+            "submit"
+          ],
+          [
+            "提交审批",
+            true,
+            "button"
+          ],
+          [
+            "审批入库",
+            true,
+            "submit"
+          ]
+        ]
+      },
+      "shot": "screenshots/io-switch-1280.png",
+      "msg": []
+    },
+    "reopen": {
+      "z": {
+        "hint": "请填写此字段。",
+        "aria": null,
+        "invalid": true,
+        "label": "经办人",
+        "focus": false,
+        "border": "rgb(223, 227, 232)"
+      },
+      "form": {
+        "text": "入库单生成和审批\n入库登记\n从入库计划生成\n采购订单号\nPC-26N6PV\n入库单\n入库模式\n正式入库\n入库日期\n仓库\n公司仓库\n库位\n经办人\n生成入库单\n提交和审批\n提交审批\n审批人\n请选择系统员工\n审批日期\n审批入库",
+        "fields": [
+          [
+            "采购订单号",
+            "采购订单号",
+            "inbound-order-plan-id",
+            "search",
+            false,
+            "PC-26N6PV"
+          ],
+          [
+            "入库单",
+            null,
+            "inbound-order-code",
+            "text",
+            false,
+            ""
+          ],
+          [
+            "入库模式",
+            null,
+            "inbound-order-mode",
+            "search",
+            false,
+            "正式入库"
+          ],
+          [
+            "入库日期",
+            null,
+            "inbound-order-date",
+            "date",
+            false,
+            "2026-12-12"
+          ],
+          [
+            "仓库",
+            "仓库",
+            "inbound-order-warehouse-name",
+            "search",
+            false,
+            "公司仓库"
+          ],
+          [
+            "库位",
+            null,
+            "inbound-order-location-name",
+            "text",
+            false,
+            ""
+          ],
+          [
+            "经办人",
+            null,
+            "inbound-order-operator",
+            "text",
+            false,
+            ""
+          ],
+          [
+            "审批人",
+            "审批人",
+            "inbound-order-reviewer",
+            "search",
+            true,
+            "请选择系统员工"
+          ],
+          [
+            "审批日期",
+            null,
+            "inbound-order-approved-at",
+            "date",
+            false,
+            "2026-12-18"
+          ]
+        ],
+        "buttons": [
+          [
+            "",
+            false,
+            "button"
+          ],
+          [
+            "生成入库单",
+            true,
+            "submit"
+          ],
+          [
+            "提交审批",
+            true,
+            "button"
+          ],
+          [
+            "审批入库",
+            true,
+            "submit"
+          ]
+        ]
+      },
+      "shot": "screenshots/io-reopen-1280.png",
+      "msg": []
+    },
+    "done": true
+  },
+  {
+    "route": "/warehouse/inbound-orders",
+    "id": "表单",
+    "view": [
+      390,
+      844
+    ],
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:07:04.130Z",
+    "start": {
+      "text": "入库单生成和审批\n入库登记\n从入库计划生成\n采购订单号\nPC-26N6PV\n入库单\n入库模式\n正式入库\n入库日期\n仓库\n公司仓库\n库位\n经办人\n生成入库单\n提交和审批\n提交审批\n审批人\n请选择系统员工\n审批日期\n审批入库",
+      "fields": [
+        [
+          "采购订单号",
+          "采购订单号",
+          "inbound-order-plan-id",
+          "search",
+          false,
+          "PC-26N6PV"
+        ],
+        [
+          "入库单",
+          null,
+          "inbound-order-code",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "入库模式",
+          null,
+          "inbound-order-mode",
+          "search",
+          false,
+          "正式入库"
+        ],
+        [
+          "入库日期",
+          null,
+          "inbound-order-date",
+          "date",
+          false,
+          "2026-12-12"
+        ],
+        [
+          "仓库",
+          "仓库",
+          "inbound-order-warehouse-name",
+          "search",
+          false,
+          "公司仓库"
+        ],
+        [
+          "库位",
+          null,
+          "inbound-order-location-name",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "经办人",
+          null,
+          "inbound-order-operator",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "审批人",
+          "审批人",
+          "inbound-order-reviewer",
+          "search",
+          true,
+          "请选择系统员工"
+        ],
+        [
+          "审批日期",
+          null,
+          "inbound-order-approved-at",
+          "date",
+          false,
+          "2026-12-18"
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "生成入库单",
+          true,
+          "submit"
+        ],
+        [
+          "提交审批",
+          true,
+          "button"
+        ],
+        [
+          "审批入库",
+          true,
+          "submit"
+        ]
+      ]
+    },
+    "before": {
+      "z": {
+        "hint": "请填写此字段。",
+        "aria": null,
+        "invalid": true,
+        "label": "经办人",
+        "focus": false,
+        "border": "color(srgb 0.567451 0.650196 0.878039)"
+      },
+      "form": {
+        "text": "入库单生成和审批\n入库登记\n从入库计划生成\n采购订单号\nPC-FWJFPW\n入库单\n入库模式\n正式入库\n入库日期\n仓库\n公司仓库\n库位\n经办人\n生成入库单\n提交和审批\n提交审批\n审批人\n请选择系统员工\n审批日期\n审批入库",
+        "fields": [
+          [
+            "采购订单号",
+            "采购订单号",
+            "inbound-order-plan-id",
+            "search",
+            false,
+            "PC-FWJFPW"
+          ],
+          [
+            "入库单",
+            null,
+            "inbound-order-code",
+            "text",
+            false,
+            ""
+          ],
+          [
+            "入库模式",
+            null,
+            "inbound-order-mode",
+            "search",
+            false,
+            "正式入库"
+          ],
+          [
+            "入库日期",
+            null,
+            "inbound-order-date",
+            "date",
+            false,
+            "2026-12-12"
+          ],
+          [
+            "仓库",
+            "仓库",
+            "inbound-order-warehouse-name",
+            "search",
+            false,
+            "公司仓库"
+          ],
+          [
+            "库位",
+            null,
+            "inbound-order-location-name",
+            "text",
+            false,
+            "UIQA532-A01"
+          ],
+          [
+            "经办人",
+            null,
+            "inbound-order-operator",
+            "text",
+            false,
+            ""
+          ],
+          [
+            "审批人",
+            "审批人",
+            "inbound-order-reviewer",
+            "search",
+            true,
+            "请选择系统员工"
+          ],
+          [
+            "审批日期",
+            null,
+            "inbound-order-approved-at",
+            "date",
+            false,
+            "2026-12-18"
+          ]
+        ],
+        "buttons": [
+          [
+            "",
+            false,
+            "button"
+          ],
+          [
+            "生成入库单",
+            false,
+            "submit"
+          ],
+          [
+            "提交审批",
+            true,
+            "button"
+          ],
+          [
+            "审批入库",
+            true,
+            "submit"
+          ]
+        ]
+      },
+      "shot": "screenshots/io-blank-390.png",
+      "msg": []
+    },
+    "after": {
+      "z": {
+        "hint": "请填写此字段。",
+        "aria": null,
+        "invalid": true,
+        "label": "经办人",
+        "focus": true,
+        "border": "rgb(223, 227, 232)"
+      },
+      "form": {
+        "text": "入库单生成和审批\n入库登记\n从入库计划生成\n采购订单号\nPC-FWJFPW\n入库单\n入库模式\n正式入库\n入库日期\n仓库\n公司仓库\n库位\n经办人\n生成入库单\n提交和审批\n提交审批\n审批人\n请选择系统员工\n审批日期\n审批入库",
+        "fields": [
+          [
+            "采购订单号",
+            "采购订单号",
+            "inbound-order-plan-id",
+            "search",
+            false,
+            "PC-FWJFPW"
+          ],
+          [
+            "入库单",
+            null,
+            "inbound-order-code",
+            "text",
+            false,
+            ""
+          ],
+          [
+            "入库模式",
+            null,
+            "inbound-order-mode",
+            "search",
+            false,
+            "正式入库"
+          ],
+          [
+            "入库日期",
+            null,
+            "inbound-order-date",
+            "date",
+            false,
+            "2026-12-12"
+          ],
+          [
+            "仓库",
+            "仓库",
+            "inbound-order-warehouse-name",
+            "search",
+            false,
+            "公司仓库"
+          ],
+          [
+            "库位",
+            null,
+            "inbound-order-location-name",
+            "text",
+            false,
+            "UIQA532-A01"
+          ],
+          [
+            "经办人",
+            null,
+            "inbound-order-operator",
+            "text",
+            false,
+            ""
+          ],
+          [
+            "审批人",
+            "审批人",
+            "inbound-order-reviewer",
+            "search",
+            true,
+            "请选择系统员工"
+          ],
+          [
+            "审批日期",
+            null,
+            "inbound-order-approved-at",
+            "date",
+            false,
+            "2026-12-18"
+          ]
+        ],
+        "buttons": [
+          [
+            "",
+            false,
+            "button"
+          ],
+          [
+            "生成入库单",
+            false,
+            "submit"
+          ],
+          [
+            "提交审批",
+            true,
+            "button"
+          ],
+          [
+            "审批入库",
+            true,
+            "submit"
+          ]
+        ]
+      },
+      "shot": "screenshots/io-submit-390.png",
+      "msg": []
+    },
+    "blur": {
+      "z": {
+        "hint": "请填写此字段。",
+        "aria": null,
+        "invalid": true,
+        "label": "经办人",
+        "focus": false,
+        "border": "rgb(223, 227, 232)"
+      },
+      "form": {
+        "text": "入库单生成和审批\n入库登记\n从入库计划生成\n采购订单号\nPC-FWJFPW\n入库单\n入库模式\n正式入库\n入库日期\n仓库\n公司仓库\n库位\n经办人\n生成入库单\n提交和审批\n提交审批\n审批人\n请选择系统员工\n审批日期\n审批入库",
+        "fields": [
+          [
+            "采购订单号",
+            "采购订单号",
+            "inbound-order-plan-id",
+            "search",
+            false,
+            "PC-FWJFPW"
+          ],
+          [
+            "入库单",
+            null,
+            "inbound-order-code",
+            "text",
+            false,
+            ""
+          ],
+          [
+            "入库模式",
+            null,
+            "inbound-order-mode",
+            "search",
+            false,
+            "正式入库"
+          ],
+          [
+            "入库日期",
+            null,
+            "inbound-order-date",
+            "date",
+            false,
+            "2026-12-12"
+          ],
+          [
+            "仓库",
+            "仓库",
+            "inbound-order-warehouse-name",
+            "search",
+            false,
+            "公司仓库"
+          ],
+          [
+            "库位",
+            null,
+            "inbound-order-location-name",
+            "text",
+            false,
+            "UIQA532-A01"
+          ],
+          [
+            "经办人",
+            null,
+            "inbound-order-operator",
+            "text",
+            false,
+            ""
+          ],
+          [
+            "审批人",
+            "审批人",
+            "inbound-order-reviewer",
+            "search",
+            true,
+            "请选择系统员工"
+          ],
+          [
+            "审批日期",
+            null,
+            "inbound-order-approved-at",
+            "date",
+            false,
+            "2026-12-18"
+          ]
+        ],
+        "buttons": [
+          [
+            "",
+            false,
+            "button"
+          ],
+          [
+            "生成入库单",
+            false,
+            "submit"
+          ],
+          [
+            "提交审批",
+            true,
+            "button"
+          ],
+          [
+            "审批入库",
+            true,
+            "submit"
+          ]
+        ]
+      },
+      "shot": "screenshots/io-blur-390.png",
+      "msg": []
+    },
+    "fixed": {
+      "z": {
+        "hint": "",
+        "aria": null,
+        "invalid": false,
+        "label": "经办人",
+        "focus": true,
+        "border": "rgb(223, 227, 232)"
+      },
+      "form": {
+        "text": "入库单生成和审批\n入库登记\n从入库计划生成\n采购订单号\nPC-FWJFPW\n入库单\n入库模式\n正式入库\n入库日期\n仓库\n公司仓库\n库位\n经办人\n生成入库单\n提交和审批\n提交审批\n审批人\n请选择系统员工\n审批日期\n审批入库",
+        "fields": [
+          [
+            "采购订单号",
+            "采购订单号",
+            "inbound-order-plan-id",
+            "search",
+            false,
+            "PC-FWJFPW"
+          ],
+          [
+            "入库单",
+            null,
+            "inbound-order-code",
+            "text",
+            false,
+            ""
+          ],
+          [
+            "入库模式",
+            null,
+            "inbound-order-mode",
+            "search",
+            false,
+            "正式入库"
+          ],
+          [
+            "入库日期",
+            null,
+            "inbound-order-date",
+            "date",
+            false,
+            "2026-12-12"
+          ],
+          [
+            "仓库",
+            "仓库",
+            "inbound-order-warehouse-name",
+            "search",
+            false,
+            "公司仓库"
+          ],
+          [
+            "库位",
+            null,
+            "inbound-order-location-name",
+            "text",
+            false,
+            "UIQA532-A01"
+          ],
+          [
+            "经办人",
+            null,
+            "inbound-order-operator",
+            "text",
+            false,
+            "UIQA532 临时值"
+          ],
+          [
+            "审批人",
+            "审批人",
+            "inbound-order-reviewer",
+            "search",
+            true,
+            "请选择系统员工"
+          ],
+          [
+            "审批日期",
+            null,
+            "inbound-order-approved-at",
+            "date",
+            false,
+            "2026-12-18"
+          ]
+        ],
+        "buttons": [
+          [
+            "",
+            false,
+            "button"
+          ],
+          [
+            "生成入库单",
+            false,
+            "submit"
+          ],
+          [
+            "提交审批",
+            true,
+            "button"
+          ],
+          [
+            "审批入库",
+            true,
+            "submit"
+          ]
+        ]
+      },
+      "shot": "screenshots/io-fixed-390.png",
+      "msg": []
+    },
+    "switch": {
+      "z": {
+        "hint": "请填写此字段。",
+        "aria": null,
+        "invalid": true,
+        "label": "经办人",
+        "focus": false,
+        "border": "rgb(223, 227, 232)"
+      },
+      "form": {
+        "text": "入库单生成和审批\n入库登记\n从入库计划生成\n采购订单号\nPC-PXXF6Q\nPC-PXXF6Q\n入库单\n入库模式\n正式入库\n入库日期\n仓库\n公司仓库\n库位\n经办人\n生成入库单\n提交和审批\n提交审批\n审批人\n请选择系统员工\n审批日期\n审批入库",
+        "fields": [
+          [
+            "采购订单号",
+            "采购订单号",
+            "inbound-order-plan-id",
+            "search",
+            false,
+            "PC-PXXF6Q"
+          ],
+          [
+            "入库单",
+            null,
+            "inbound-order-code",
+            "text",
+            false,
+            ""
+          ],
+          [
+            "入库模式",
+            null,
+            "inbound-order-mode",
+            "search",
+            false,
+            "正式入库"
+          ],
+          [
+            "入库日期",
+            null,
+            "inbound-order-date",
+            "date",
+            false,
+            "2026-12-12"
+          ],
+          [
+            "仓库",
+            "仓库",
+            "inbound-order-warehouse-name",
+            "search",
+            false,
+            "公司仓库"
+          ],
+          [
+            "库位",
+            null,
+            "inbound-order-location-name",
+            "text",
+            false,
+            ""
+          ],
+          [
+            "经办人",
+            null,
+            "inbound-order-operator",
+            "text",
+            false,
+            ""
+          ],
+          [
+            "审批人",
+            "审批人",
+            "inbound-order-reviewer",
+            "search",
+            true,
+            "请选择系统员工"
+          ],
+          [
+            "审批日期",
+            null,
+            "inbound-order-approved-at",
+            "date",
+            false,
+            "2026-12-18"
+          ]
+        ],
+        "buttons": [
+          [
+            "",
+            false,
+            "button"
+          ],
+          [
+            "生成入库单",
+            true,
+            "submit"
+          ],
+          [
+            "提交审批",
+            true,
+            "button"
+          ],
+          [
+            "审批入库",
+            true,
+            "submit"
+          ]
+        ]
+      },
+      "shot": "screenshots/io-switch-390.png",
+      "msg": []
+    },
+    "reopen": {
+      "z": {
+        "hint": "请填写此字段。",
+        "aria": null,
+        "invalid": true,
+        "label": "经办人",
+        "focus": false,
+        "border": "color(srgb 0.567451 0.650196 0.878039)"
+      },
+      "form": {
+        "text": "入库单生成和审批\n入库登记\n从入库计划生成\n采购订单号\nPC-26N6PV\n入库单\n入库模式\n正式入库\n入库日期\n仓库\n公司仓库\n库位\n经办人\n生成入库单\n提交和审批\n提交审批\n审批人\n请选择系统员工\n审批日期\n审批入库",
+        "fields": [
+          [
+            "采购订单号",
+            "采购订单号",
+            "inbound-order-plan-id",
+            "search",
+            false,
+            "PC-26N6PV"
+          ],
+          [
+            "入库单",
+            null,
+            "inbound-order-code",
+            "text",
+            false,
+            ""
+          ],
+          [
+            "入库模式",
+            null,
+            "inbound-order-mode",
+            "search",
+            false,
+            "正式入库"
+          ],
+          [
+            "入库日期",
+            null,
+            "inbound-order-date",
+            "date",
+            false,
+            "2026-12-12"
+          ],
+          [
+            "仓库",
+            "仓库",
+            "inbound-order-warehouse-name",
+            "search",
+            false,
+            "公司仓库"
+          ],
+          [
+            "库位",
+            null,
+            "inbound-order-location-name",
+            "text",
+            false,
+            ""
+          ],
+          [
+            "经办人",
+            null,
+            "inbound-order-operator",
+            "text",
+            false,
+            ""
+          ],
+          [
+            "审批人",
+            "审批人",
+            "inbound-order-reviewer",
+            "search",
+            true,
+            "请选择系统员工"
+          ],
+          [
+            "审批日期",
+            null,
+            "inbound-order-approved-at",
+            "date",
+            false,
+            "2026-12-18"
+          ]
+        ],
+        "buttons": [
+          [
+            "",
+            false,
+            "button"
+          ],
+          [
+            "生成入库单",
+            true,
+            "submit"
+          ],
+          [
+            "提交审批",
+            true,
+            "button"
+          ],
+          [
+            "审批入库",
+            true,
+            "submit"
+          ]
+        ]
+      },
+      "shot": "screenshots/io-reopen-390.png",
+      "msg": []
+    },
+    "done": true
+  }
+]

@@ -1,0 +1,983 @@
+[
+  {
+    "route": "/quality/tasks",
+    "id": "E05",
+    "view": [
+      1440,
+      900
+    ],
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:08:37.373Z",
+    "photo": {
+      "file": "UIQA-unsupported.txt",
+      "d": [
+        1440,
+        900
+      ],
+      "shot": "screenshots/err-txt-1440.png",
+      "form": {
+        "text": "完成 QC 查验 · QC-A5HEZG\n排期：2026/12/19 09:00\nPC-PXXF6Q / UIQA530 测试供应商 02\n查验结论\n实际查验日期\n*\n查验结果\n*\n通过\n查验明细\nUIQA530-P-02\n合同明细 1\n商品名称\n*\n查验数量\n*\n不良数量\n单位\n*\n明细结果\n*\n通过\n明细备注\n异常问题\n整单通过时不能登记异常\n关联商品\nUIQA530-P-02\n问题类型\n严重度\n主要\n问题描述\n整改措施\n现场凭证\n查验图片\n完成 QC 查验",
+        "fields": [
+          [
+            "实际查验日期",
+            null,
+            "quality-task-inspected-at",
+            "date",
+            false,
+            "2026-12-18"
+          ],
+          [
+            "查验结果",
+            null,
+            "quality-task-result",
+            "search",
+            false,
+            "通过"
+          ],
+          [
+            "商品名称",
+            null,
+            "line-0-product-name",
+            "text",
+            false,
+            "UIQA530 验收围巾 02"
+          ],
+          [
+            "查验数量",
+            null,
+            "line-0-inspected-quantity",
+            "number",
+            false,
+            "11"
+          ],
+          [
+            "不良数量",
+            null,
+            "line-0-failed-quantity",
+            "number",
+            false,
+            "0"
+          ],
+          [
+            "单位",
+            null,
+            "line-0-unit",
+            "text",
+            false,
+            "pcs"
+          ],
+          [
+            "明细结果",
+            null,
+            "line-0-result",
+            "search",
+            false,
+            "通过"
+          ],
+          [
+            "明细备注",
+            null,
+            "line-0-remark",
+            "text",
+            false,
+            "UIQA532 仅测试错误后的保留"
+          ],
+          [
+            "关联商品",
+            null,
+            "quality-task-issue-line",
+            "search",
+            false,
+            "UIQA530-P-02"
+          ],
+          [
+            "问题类型",
+            null,
+            "quality-task-issue-type",
+            "text",
+            false,
+            ""
+          ],
+          [
+            "严重度",
+            null,
+            "quality-task-severity",
+            "search",
+            false,
+            "主要"
+          ],
+          [
+            "问题描述",
+            null,
+            "quality-task-description",
+            "textarea",
+            true,
+            ""
+          ],
+          [
+            "整改措施",
+            null,
+            "quality-task-corrective-action",
+            "text",
+            true,
+            ""
+          ],
+          [
+            "查验图片",
+            "上传查验图片",
+            "quality-task-evidence",
+            "file",
+            false,
+            ""
+          ]
+        ],
+        "buttons": [
+          [
+            "",
+            false,
+            "button"
+          ],
+          [
+            "完成 QC 查验",
+            false,
+            "submit"
+          ]
+        ]
+      },
+      "msg": [
+        "排期：2026/12/19 09:00\nPC-PXXF6Q / UIQA530 测试供应商 02",
+        "整单通过时不能登记异常",
+        "查验凭证目前仅支持图片"
+      ],
+      "media": [
+        [
+          "INPUT",
+          "",
+          null,
+          null,
+          false
+        ]
+      ]
+    },
+    "errors": [
+      {
+        "text": "排期：2026/12/19 09:00\nPC-PXXF6Q / UIQA530 测试供应商 02",
+        "local": true,
+        "rect": [
+          312,
+          -409.7734375,
+          816,
+          97.140625
+        ],
+        "top": false
+      },
+      {
+        "text": "整单通过时不能登记异常",
+        "local": true,
+        "rect": [
+          312,
+          252.921875,
+          816,
+          40
+        ],
+        "top": true
+      },
+      {
+        "text": "查验凭证目前仅支持图片",
+        "local": false,
+        "rect": [
+          617.45703125,
+          8,
+          205.0859375,
+          40
+        ],
+        "top": true
+      }
+    ],
+    "after": {
+      "text": "完成 QC 查验 · QC-A5HEZG\n排期：2026/12/19 09:00\nPC-PXXF6Q / UIQA530 测试供应商 02\n查验结论\n实际查验日期\n*\n查验结果\n*\n通过\n查验明细\nUIQA530-P-02\n合同明细 1\n商品名称\n*\n查验数量\n*\n不良数量\n单位\n*\n明细结果\n*\n通过\n明细备注\n异常问题\n整单通过时不能登记异常\n关联商品\nUIQA530-P-02\n问题类型\n严重度\n主要\n问题描述\n整改措施\n现场凭证\n查验图片\n完成 QC 查验",
+      "fields": [
+        [
+          "实际查验日期",
+          null,
+          "quality-task-inspected-at",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "查验结果",
+          null,
+          "quality-task-result",
+          "search",
+          false,
+          "通过"
+        ],
+        [
+          "商品名称",
+          null,
+          "line-0-product-name",
+          "text",
+          false,
+          "UIQA530 验收围巾 02"
+        ],
+        [
+          "查验数量",
+          null,
+          "line-0-inspected-quantity",
+          "number",
+          false,
+          "11"
+        ],
+        [
+          "不良数量",
+          null,
+          "line-0-failed-quantity",
+          "number",
+          false,
+          "0"
+        ],
+        [
+          "单位",
+          null,
+          "line-0-unit",
+          "text",
+          false,
+          "pcs"
+        ],
+        [
+          "明细结果",
+          null,
+          "line-0-result",
+          "search",
+          false,
+          "通过"
+        ],
+        [
+          "明细备注",
+          null,
+          "line-0-remark",
+          "text",
+          false,
+          "UIQA532 仅测试错误后的保留"
+        ],
+        [
+          "关联商品",
+          null,
+          "quality-task-issue-line",
+          "search",
+          false,
+          "UIQA530-P-02"
+        ],
+        [
+          "问题类型",
+          null,
+          "quality-task-issue-type",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "严重度",
+          null,
+          "quality-task-severity",
+          "search",
+          false,
+          "主要"
+        ],
+        [
+          "问题描述",
+          null,
+          "quality-task-description",
+          "textarea",
+          true,
+          ""
+        ],
+        [
+          "整改措施",
+          null,
+          "quality-task-corrective-action",
+          "text",
+          true,
+          ""
+        ],
+        [
+          "查验图片",
+          "上传查验图片",
+          "quality-task-evidence",
+          "file",
+          false,
+          ""
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "完成 QC 查验",
+          false,
+          "submit"
+        ]
+      ]
+    },
+    "shot": "screenshots/txt-blur-1440.png",
+    "done": true
+  },
+  {
+    "route": "/quality/tasks",
+    "id": "E05",
+    "view": [
+      1280,
+      720
+    ],
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:08:40.597Z",
+    "photo": {
+      "file": "UIQA-unsupported.txt",
+      "d": [
+        1280,
+        720
+      ],
+      "shot": "screenshots/err-txt-1280.png",
+      "form": {
+        "text": "完成 QC 查验 · QC-A5HEZG\n排期：2026/12/19 09:00\nPC-PXXF6Q / UIQA530 测试供应商 02\n查验结论\n实际查验日期\n*\n查验结果\n*\n通过\n查验明细\nUIQA530-P-02\n合同明细 1\n商品名称\n*\n查验数量\n*\n不良数量\n单位\n*\n明细结果\n*\n通过\n明细备注\n异常问题\n整单通过时不能登记异常\n关联商品\nUIQA530-P-02\n问题类型\n严重度\n主要\n问题描述\n整改措施\n现场凭证\n查验图片\n完成 QC 查验",
+        "fields": [
+          [
+            "实际查验日期",
+            null,
+            "quality-task-inspected-at",
+            "date",
+            false,
+            "2026-12-18"
+          ],
+          [
+            "查验结果",
+            null,
+            "quality-task-result",
+            "search",
+            false,
+            "通过"
+          ],
+          [
+            "商品名称",
+            null,
+            "line-0-product-name",
+            "text",
+            false,
+            "UIQA530 验收围巾 02"
+          ],
+          [
+            "查验数量",
+            null,
+            "line-0-inspected-quantity",
+            "number",
+            false,
+            "11"
+          ],
+          [
+            "不良数量",
+            null,
+            "line-0-failed-quantity",
+            "number",
+            false,
+            "0"
+          ],
+          [
+            "单位",
+            null,
+            "line-0-unit",
+            "text",
+            false,
+            "pcs"
+          ],
+          [
+            "明细结果",
+            null,
+            "line-0-result",
+            "search",
+            false,
+            "通过"
+          ],
+          [
+            "明细备注",
+            null,
+            "line-0-remark",
+            "text",
+            false,
+            "UIQA532 仅测试错误后的保留"
+          ],
+          [
+            "关联商品",
+            null,
+            "quality-task-issue-line",
+            "search",
+            false,
+            "UIQA530-P-02"
+          ],
+          [
+            "问题类型",
+            null,
+            "quality-task-issue-type",
+            "text",
+            false,
+            ""
+          ],
+          [
+            "严重度",
+            null,
+            "quality-task-severity",
+            "search",
+            false,
+            "主要"
+          ],
+          [
+            "问题描述",
+            null,
+            "quality-task-description",
+            "textarea",
+            true,
+            ""
+          ],
+          [
+            "整改措施",
+            null,
+            "quality-task-corrective-action",
+            "text",
+            true,
+            ""
+          ],
+          [
+            "查验图片",
+            "上传查验图片",
+            "quality-task-evidence",
+            "file",
+            false,
+            ""
+          ]
+        ],
+        "buttons": [
+          [
+            "",
+            false,
+            "button"
+          ],
+          [
+            "完成 QC 查验",
+            false,
+            "submit"
+          ]
+        ]
+      },
+      "msg": [
+        "排期：2026/12/19 09:00\nPC-PXXF6Q / UIQA530 测试供应商 02",
+        "整单通过时不能登记异常",
+        "查验凭证目前仅支持图片"
+      ],
+      "media": [
+        [
+          "INPUT",
+          "",
+          null,
+          null,
+          false
+        ]
+      ]
+    },
+    "errors": [
+      {
+        "text": "排期：2026/12/19 09:00\nPC-PXXF6Q / UIQA530 测试供应商 02",
+        "local": true,
+        "rect": [
+          232,
+          -567.875,
+          816,
+          97.140625
+        ],
+        "top": false
+      },
+      {
+        "text": "整单通过时不能登记异常",
+        "local": true,
+        "rect": [
+          232,
+          94.8203125,
+          816,
+          40
+        ],
+        "top": false
+      },
+      {
+        "text": "查验凭证目前仅支持图片",
+        "local": false,
+        "rect": [
+          537.45703125,
+          8,
+          205.0859375,
+          40
+        ],
+        "top": true
+      }
+    ],
+    "after": {
+      "text": "完成 QC 查验 · QC-A5HEZG\n排期：2026/12/19 09:00\nPC-PXXF6Q / UIQA530 测试供应商 02\n查验结论\n实际查验日期\n*\n查验结果\n*\n通过\n查验明细\nUIQA530-P-02\n合同明细 1\n商品名称\n*\n查验数量\n*\n不良数量\n单位\n*\n明细结果\n*\n通过\n明细备注\n异常问题\n整单通过时不能登记异常\n关联商品\nUIQA530-P-02\n问题类型\n严重度\n主要\n问题描述\n整改措施\n现场凭证\n查验图片\n完成 QC 查验",
+      "fields": [
+        [
+          "实际查验日期",
+          null,
+          "quality-task-inspected-at",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "查验结果",
+          null,
+          "quality-task-result",
+          "search",
+          false,
+          "通过"
+        ],
+        [
+          "商品名称",
+          null,
+          "line-0-product-name",
+          "text",
+          false,
+          "UIQA530 验收围巾 02"
+        ],
+        [
+          "查验数量",
+          null,
+          "line-0-inspected-quantity",
+          "number",
+          false,
+          "11"
+        ],
+        [
+          "不良数量",
+          null,
+          "line-0-failed-quantity",
+          "number",
+          false,
+          "0"
+        ],
+        [
+          "单位",
+          null,
+          "line-0-unit",
+          "text",
+          false,
+          "pcs"
+        ],
+        [
+          "明细结果",
+          null,
+          "line-0-result",
+          "search",
+          false,
+          "通过"
+        ],
+        [
+          "明细备注",
+          null,
+          "line-0-remark",
+          "text",
+          false,
+          "UIQA532 仅测试错误后的保留"
+        ],
+        [
+          "关联商品",
+          null,
+          "quality-task-issue-line",
+          "search",
+          false,
+          "UIQA530-P-02"
+        ],
+        [
+          "问题类型",
+          null,
+          "quality-task-issue-type",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "严重度",
+          null,
+          "quality-task-severity",
+          "search",
+          false,
+          "主要"
+        ],
+        [
+          "问题描述",
+          null,
+          "quality-task-description",
+          "textarea",
+          true,
+          ""
+        ],
+        [
+          "整改措施",
+          null,
+          "quality-task-corrective-action",
+          "text",
+          true,
+          ""
+        ],
+        [
+          "查验图片",
+          "上传查验图片",
+          "quality-task-evidence",
+          "file",
+          false,
+          ""
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "完成 QC 查验",
+          false,
+          "submit"
+        ]
+      ]
+    },
+    "shot": "screenshots/txt-blur-1280.png",
+    "done": true
+  },
+  {
+    "route": "/quality/tasks",
+    "id": "E05",
+    "view": [
+      390,
+      844
+    ],
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:08:43.976Z",
+    "photo": {
+      "file": "UIQA-unsupported.txt",
+      "d": [
+        390,
+        844
+      ],
+      "shot": "screenshots/err-txt-390.png",
+      "form": {
+        "text": "完成 QC 查验 · QC-A5HEZG\n排期：2026/12/19 09:00\nPC-PXXF6Q / UIQA530 测试供应商 02\n查验结论\n实际查验日期\n*\n查验结果\n*\n通过\n查验明细\nUIQA530-P-02\n合同明细 1\n商品名称\n*\n查验数量\n*\n不良数量\n单位\n*\n明细结果\n*\n通过\n明细备注\n异常问题\n整单通过时不能登记异常\n关联商品\nUIQA530-P-02\n问题类型\n严重度\n主要\n问题描述\n整改措施\n现场凭证\n查验图片\n完成 QC 查验",
+        "fields": [
+          [
+            "实际查验日期",
+            null,
+            "quality-task-inspected-at",
+            "date",
+            false,
+            "2026-12-18"
+          ],
+          [
+            "查验结果",
+            null,
+            "quality-task-result",
+            "search",
+            false,
+            "通过"
+          ],
+          [
+            "商品名称",
+            null,
+            "line-0-product-name",
+            "text",
+            false,
+            "UIQA530 验收围巾 02"
+          ],
+          [
+            "查验数量",
+            null,
+            "line-0-inspected-quantity",
+            "number",
+            false,
+            "11"
+          ],
+          [
+            "不良数量",
+            null,
+            "line-0-failed-quantity",
+            "number",
+            false,
+            "0"
+          ],
+          [
+            "单位",
+            null,
+            "line-0-unit",
+            "text",
+            false,
+            "pcs"
+          ],
+          [
+            "明细结果",
+            null,
+            "line-0-result",
+            "search",
+            false,
+            "通过"
+          ],
+          [
+            "明细备注",
+            null,
+            "line-0-remark",
+            "text",
+            false,
+            "UIQA532 仅测试错误后的保留"
+          ],
+          [
+            "关联商品",
+            null,
+            "quality-task-issue-line",
+            "search",
+            false,
+            "UIQA530-P-02"
+          ],
+          [
+            "问题类型",
+            null,
+            "quality-task-issue-type",
+            "text",
+            false,
+            ""
+          ],
+          [
+            "严重度",
+            null,
+            "quality-task-severity",
+            "search",
+            false,
+            "主要"
+          ],
+          [
+            "问题描述",
+            null,
+            "quality-task-description",
+            "textarea",
+            true,
+            ""
+          ],
+          [
+            "整改措施",
+            null,
+            "quality-task-corrective-action",
+            "text",
+            true,
+            ""
+          ],
+          [
+            "查验图片",
+            "上传查验图片",
+            "quality-task-evidence",
+            "file",
+            false,
+            ""
+          ]
+        ],
+        "buttons": [
+          [
+            "",
+            false,
+            "button"
+          ],
+          [
+            "完成 QC 查验",
+            false,
+            "submit"
+          ]
+        ]
+      },
+      "msg": [
+        "排期：2026/12/19 09:00\nPC-PXXF6Q / UIQA530 测试供应商 02",
+        "整单通过时不能登记异常",
+        "查验凭证目前仅支持图片"
+      ],
+      "media": [
+        [
+          "INPUT",
+          "",
+          null,
+          null,
+          false
+        ]
+      ]
+    },
+    "errors": [
+      {
+        "text": "排期：2026/12/19 09:00\nPC-PXXF6Q / UIQA530 测试供应商 02",
+        "local": true,
+        "rect": [
+          60,
+          -942.9921875,
+          270,
+          119.140625
+        ],
+        "top": false
+      },
+      {
+        "text": "整单通过时不能登记异常",
+        "local": true,
+        "rect": [
+          60,
+          85.703125,
+          270,
+          40
+        ],
+        "top": false
+      },
+      {
+        "text": "查验凭证目前仅支持图片",
+        "local": false,
+        "rect": [
+          92.45703125,
+          8,
+          205.0859375,
+          40
+        ],
+        "top": true
+      }
+    ],
+    "after": {
+      "text": "完成 QC 查验 · QC-A5HEZG\n排期：2026/12/19 09:00\nPC-PXXF6Q / UIQA530 测试供应商 02\n查验结论\n实际查验日期\n*\n查验结果\n*\n通过\n查验明细\nUIQA530-P-02\n合同明细 1\n商品名称\n*\n查验数量\n*\n不良数量\n单位\n*\n明细结果\n*\n通过\n明细备注\n异常问题\n整单通过时不能登记异常\n关联商品\nUIQA530-P-02\n问题类型\n严重度\n主要\n问题描述\n整改措施\n现场凭证\n查验图片\n完成 QC 查验",
+      "fields": [
+        [
+          "实际查验日期",
+          null,
+          "quality-task-inspected-at",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "查验结果",
+          null,
+          "quality-task-result",
+          "search",
+          false,
+          "通过"
+        ],
+        [
+          "商品名称",
+          null,
+          "line-0-product-name",
+          "text",
+          false,
+          "UIQA530 验收围巾 02"
+        ],
+        [
+          "查验数量",
+          null,
+          "line-0-inspected-quantity",
+          "number",
+          false,
+          "11"
+        ],
+        [
+          "不良数量",
+          null,
+          "line-0-failed-quantity",
+          "number",
+          false,
+          "0"
+        ],
+        [
+          "单位",
+          null,
+          "line-0-unit",
+          "text",
+          false,
+          "pcs"
+        ],
+        [
+          "明细结果",
+          null,
+          "line-0-result",
+          "search",
+          false,
+          "通过"
+        ],
+        [
+          "明细备注",
+          null,
+          "line-0-remark",
+          "text",
+          false,
+          "UIQA532 仅测试错误后的保留"
+        ],
+        [
+          "关联商品",
+          null,
+          "quality-task-issue-line",
+          "search",
+          false,
+          "UIQA530-P-02"
+        ],
+        [
+          "问题类型",
+          null,
+          "quality-task-issue-type",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "严重度",
+          null,
+          "quality-task-severity",
+          "search",
+          false,
+          "主要"
+        ],
+        [
+          "问题描述",
+          null,
+          "quality-task-description",
+          "textarea",
+          true,
+          ""
+        ],
+        [
+          "整改措施",
+          null,
+          "quality-task-corrective-action",
+          "text",
+          true,
+          ""
+        ],
+        [
+          "查验图片",
+          "上传查验图片",
+          "quality-task-evidence",
+          "file",
+          false,
+          ""
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "完成 QC 查验",
+          false,
+          "submit"
+        ]
+      ]
+    },
+    "shot": "screenshots/txt-blur-390.png",
+    "done": true
+  }
+]

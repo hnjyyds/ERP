@@ -1,0 +1,367 @@
+{
+  "before": {
+    "url": "http://127.0.0.1:18530/quality/inspections/7f7912bf-19c4-425c-a01b-731f4abf6235?returnTo=%2Fquality%2Finspections",
+    "time": "2026-12-18T11:26:54.476Z",
+    "shot": "screenshots/qc-issue-1440.png",
+    "info": {
+      "route": "/quality/inspections/7f7912bf-19c4-425c-a01b-731f4abf6235?returnTo=%2Fquality%2Finspections",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\nQC 任务中心\n65\nQC 任务详情\n返回列表\n当前任务 · QC-A5HEZG\n任务状态：已完成 / 查验结果：不通过\n合同 PC-PXXF6Q 的入库判定\n最近一次 QC 未通过\n发起复检\n关闭全部异常后才能发起复检\nQC 任务单号\nQC-A5HEZG\n任务状态\n已完成\n排期时间\n2026/12/19 09:00\n负责人\n系统管理员\n采购合同\nPC-PXXF6Q\n供应商\nUIQA530 测试供应商 02\n实际查验日期\n2026-12-18\n查验结果\n不通过\n任务说明\nUIQA532-QC-02 仅隔离模拟查验\n附件组\n-\n商品查验明细\n1 行\n商品\t查验数量\t不良数量\t单位\t结果\t备注\nUIQA530 验收围巾 02\t11\t1\tpcs\t不通过\tUIQA532 模拟查验，11 件中 1 件标签偏移\n异常问题\n1 条\n类型\t严重度\t描述\t整改\t状态\t关闭说明\t操作\n标签偏移\t主要\tUIQA532 模拟标签偏移 1 件\t重贴模拟标签并复核\t待处理\t-\t\n关闭异常\n凭证附件\n0 个\n暂无凭证附件\n任务审计记录\n3 条\n时间\t动作\t操作人\t说明\n2026-12-18 18:58\t创建任务\t系统管理员\t未设置\n2026-12-18 19:07\t开始查验\t系统管理员\t未设置\n2026-12-18 19:23\t完成查验\t系统管理员\t未设置",
+      "buttons": [
+        [
+          "65",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "返回列表",
+          false
+        ],
+        [
+          "发起复检",
+          true
+        ],
+        [
+          "关闭异常",
+          false
+        ]
+      ],
+      "tables": []
+    },
+    "dialog": null
+  },
+  "start": {
+    "text": "关闭 QC 异常\n请确认整改已经完成，并填写可追溯的关闭说明\n关闭说明\n*\n整改图片\n确认关闭异常",
+    "fields": [
+      [
+        "关闭说明",
+        null,
+        "quality-resolution-note",
+        "textarea",
+        false,
+        ""
+      ],
+      [
+        "整改图片",
+        "上传整改图片",
+        "quality-resolution-evidence",
+        "file",
+        false,
+        ""
+      ]
+    ],
+    "buttons": [
+      [
+        "",
+        false,
+        "button"
+      ],
+      [
+        "确认关闭异常",
+        false,
+        "submit"
+      ]
+    ]
+  },
+  "A": {
+    "file": "UIQA-A.png",
+    "d": [
+      1440,
+      900
+    ],
+    "shot": "screenshots/issue-file-A-1440.png",
+    "form": {
+      "text": "关闭 QC 异常\n请确认整改已经完成，并填写可追溯的关闭说明\n关闭说明\n*\n整改图片\nUIQA-A.png\n确认关闭异常",
+      "fields": [
+        [
+          "关闭说明",
+          null,
+          "quality-resolution-note",
+          "textarea",
+          false,
+          "UIQA532 模拟复核标签已重贴，提交整改证据，待复检"
+        ],
+        [
+          "整改图片",
+          "上传整改图片",
+          "quality-resolution-evidence",
+          "file",
+          false,
+          ""
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "确认关闭异常",
+          false,
+          "submit"
+        ]
+      ]
+    },
+    "msg": [
+      "请确认整改已经完成，并填写可追溯的关闭说明"
+    ],
+    "media": [
+      [
+        "INPUT",
+        "",
+        null,
+        null,
+        false
+      ],
+      [
+        "A",
+        "UIQA-A.png",
+        null,
+        null,
+        null
+      ]
+    ]
+  },
+  "unsupported": {
+    "file": "UIQA-unsupported.txt",
+    "d": [
+      1440,
+      900
+    ],
+    "shot": "screenshots/issue-file-unsupported-1440.png",
+    "form": {
+      "text": "关闭 QC 异常\n请确认整改已经完成，并填写可追溯的关闭说明\n关闭说明\n*\n整改图片\nUIQA-A.png\n确认关闭异常",
+      "fields": [
+        [
+          "关闭说明",
+          null,
+          "quality-resolution-note",
+          "textarea",
+          false,
+          "UIQA532 模拟复核标签已重贴，提交整改证据，待复检"
+        ],
+        [
+          "整改图片",
+          "上传整改图片",
+          "quality-resolution-evidence",
+          "file",
+          false,
+          ""
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "确认关闭异常",
+          false,
+          "submit"
+        ]
+      ]
+    },
+    "msg": [
+      "请确认整改已经完成，并填写可追溯的关闭说明",
+      "整改凭证目前仅支持图片"
+    ],
+    "media": [
+      [
+        "INPUT",
+        "",
+        null,
+        null,
+        false
+      ],
+      [
+        "A",
+        "UIQA-A.png",
+        null,
+        null,
+        null
+      ]
+    ]
+  },
+  "C": {
+    "file": "UIQA-C.png",
+    "d": [
+      1440,
+      900
+    ],
+    "shot": "screenshots/issue-file-C-1440.png",
+    "form": {
+      "text": "关闭 QC 异常\n请确认整改已经完成，并填写可追溯的关闭说明\n关闭说明\n*\n整改图片\nUIQA-A.png\nUIQA-C.png\n确认关闭异常",
+      "fields": [
+        [
+          "关闭说明",
+          null,
+          "quality-resolution-note",
+          "textarea",
+          false,
+          "UIQA532 模拟复核标签已重贴，提交整改证据，待复检"
+        ],
+        [
+          "整改图片",
+          "上传整改图片",
+          "quality-resolution-evidence",
+          "file",
+          false,
+          ""
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "确认关闭异常",
+          false,
+          "submit"
+        ]
+      ]
+    },
+    "msg": [
+      "请确认整改已经完成，并填写可追溯的关闭说明",
+      "整改凭证目前仅支持图片"
+    ],
+    "media": [
+      [
+        "INPUT",
+        "",
+        null,
+        null,
+        false
+      ],
+      [
+        "A",
+        "UIQA-A.png",
+        null,
+        null,
+        null
+      ],
+      [
+        "A",
+        "UIQA-C.png",
+        null,
+        null,
+        null
+      ]
+    ]
+  },
+  "preview": {
+    "before": "screenshots/fix-preview-source-1440.png",
+    "size": [
+      "image/png",
+      640,
+      480,
+      640,
+      480
+    ],
+    "shot": "screenshots/fix-preview-image-1440.png"
+  },
+  "after": {
+    "url": "http://127.0.0.1:18530/quality/inspections/7f7912bf-19c4-425c-a01b-731f4abf6235?returnTo=%2Fquality%2Finspections",
+    "time": "2026-12-18T11:26:59.613Z",
+    "shot": "screenshots/closed-issue-1440.png",
+    "info": {
+      "route": "/quality/inspections/7f7912bf-19c4-425c-a01b-731f4abf6235?returnTo=%2Fquality%2Finspections",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\nQC 任务中心\n65\nQC 异常已关闭，可以在全部异常关闭后发起复检\nQC 任务详情\n返回列表\n当前任务 · QC-A5HEZG\n任务状态：已完成 / 查验结果：不通过\n合同 PC-PXXF6Q 的入库判定\n最近一次 QC 未通过\n发起复检\nQC 任务单号\nQC-A5HEZG\n任务状态\n已完成\n排期时间\n2026/12/19 09:00\n负责人\n系统管理员\n采购合同\nPC-PXXF6Q\n供应商\nUIQA530 测试供应商 02\n实际查验日期\n2026-12-18\n查验结果\n不通过\n任务说明\nUIQA532-QC-02 仅隔离模拟查验\n附件组\n-\n商品查验明细\n1 行\n商品\t查验数量\t不良数量\t单位\t结果\t备注\nUIQA530 验收围巾 02\t11\t1\tpcs\t不通过\tUIQA532 模拟查验，11 件中 1 件标签偏移\n异常问题\n1 条\n类型\t严重度\t描述\t整改\t状态\t关闭说明\t操作\n标签偏移\t主要\tUIQA532 模拟标签偏移 1 件\t重贴模拟标签并复核\t已关闭\tUIQA532 模拟复核标签已重贴，提交整改证据，待复检\t系统管理员\n凭证附件\n2 个\nUIQA-A.png\n整改\nUIQA-C.png\n整改\n任务审计记录\n4 条\n时间\t动作\t操作人\t说明\n2026-12-18 18:58\t创建任务\t系统管理员\t未设置\n2026-12-18 19:07\t开始查验\t系统管理员\t未设置\n2026-12-18 19:23\t完成查验\t系统管理员\t未设置\n2026-12-18 19:26\t关闭异常\t系统管理员\tUIQA532 模拟复核标签已重贴，提交整改证据，待复检",
+      "buttons": [
+        [
+          "65",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "返回列表",
+          false
+        ],
+        [
+          "发起复检",
+          false
+        ]
+      ],
+      "tables": [],
+      "dialog": "关闭 QC 异常请确认整改已经完成，并填写可追溯的关闭说明关闭说明*UIQA532 模拟复核标签已重贴，提交整改证据，待复检整改图片UIQA-A.pngUIQA-C.png确认关闭异常"
+    },
+    "dialog": null
+  },
+  "msg": [
+    "QC 异常已关闭，可以在全部异常关闭后发起复检",
+    "整改凭证目前仅支持图片"
+  ],
+  "reload": {
+    "url": "http://127.0.0.1:18530/quality/inspections/7f7912bf-19c4-425c-a01b-731f4abf6235?returnTo=%2Fquality%2Finspections",
+    "time": "2026-12-18T11:27:00.266Z",
+    "shot": "screenshots/closed-issue-reload-1440.png",
+    "info": {
+      "route": "/quality/inspections/7f7912bf-19c4-425c-a01b-731f4abf6235?returnTo=%2Fquality%2Finspections",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\nQC 任务中心\n65\nQC 任务详情\n返回列表\n当前任务 · QC-A5HEZG\n任务状态：已完成 / 查验结果：不通过\n合同 PC-PXXF6Q 的入库判定\n最近一次 QC 未通过\n发起复检\nQC 任务单号\nQC-A5HEZG\n任务状态\n已完成\n排期时间\n2026/12/19 09:00\n负责人\n系统管理员\n采购合同\nPC-PXXF6Q\n供应商\nUIQA530 测试供应商 02\n实际查验日期\n2026-12-18\n查验结果\n不通过\n任务说明\nUIQA532-QC-02 仅隔离模拟查验\n附件组\n-\n商品查验明细\n1 行\n商品\t查验数量\t不良数量\t单位\t结果\t备注\nUIQA530 验收围巾 02\t11\t1\tpcs\t不通过\tUIQA532 模拟查验，11 件中 1 件标签偏移\n异常问题\n1 条\n类型\t严重度\t描述\t整改\t状态\t关闭说明\t操作\n标签偏移\t主要\tUIQA532 模拟标签偏移 1 件\t重贴模拟标签并复核\t已关闭\tUIQA532 模拟复核标签已重贴，提交整改证据，待复检\t系统管理员\n凭证附件\n2 个\nUIQA-A.png\n整改\nUIQA-C.png\n整改\n任务审计记录\n4 条\n时间\t动作\t操作人\t说明\n2026-12-18 18:58\t创建任务\t系统管理员\t未设置\n2026-12-18 19:07\t开始查验\t系统管理员\t未设置\n2026-12-18 19:23\t完成查验\t系统管理员\t未设置\n2026-12-18 19:26\t关闭异常\t系统管理员\tUIQA532 模拟复核标签已重贴，提交整改证据，待复检",
+      "buttons": [
+        [
+          "65",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "返回列表",
+          false
+        ],
+        [
+          "发起复检",
+          false
+        ]
+      ],
+      "tables": []
+    },
+    "dialog": null
+  },
+  "files": [
+    {
+      "before": "screenshots/fix-A-source-1440.png",
+      "size": [
+        "image/png",
+        640,
+        480,
+        640,
+        480
+      ],
+      "shot": "screenshots/fix-A-image-1440.png"
+    },
+    {
+      "before": "screenshots/fix-C-source-1440.png",
+      "size": [
+        "image/png",
+        640,
+        480,
+        640,
+        480
+      ],
+      "shot": "screenshots/fix-C-image-1440.png"
+    }
+  ]
+}

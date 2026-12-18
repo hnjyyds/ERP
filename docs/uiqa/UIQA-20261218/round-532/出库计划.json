@@ -1,0 +1,3772 @@
+[
+  {
+    "i": 0,
+    "code": "EC-UH6NUT",
+    "token": "UIQA530-EC-01",
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:12:17.324Z",
+    "view": [
+      1440,
+      900
+    ],
+    "route": "/warehouse/outbound-plans",
+    "form": {
+      "text": "出库计划生成和排库位\n计划生成和排库位\n从发货计划生成\n发货计划\nSP-E3S5WZ / UIQA530 测试客户 01 / 2026-12-18\nSP-E3S5WZ / UIQA530 测试客户 01 / 2026-12-18\n出库类型\n成品出库\n计划出库日\n生成出库计划\n库位预安排\n计划出库日\n仓库\n按仓库名称选择\n库位\n按库位名称选择\n\n先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。\n\n经办人\n保存库位安排",
+      "fields": [
+        [
+          "发货计划",
+          null,
+          "outbound-plan-shipment-id",
+          "search",
+          false,
+          "SP-E3S5WZ / UIQA530 测试客户 01 / 2026-12-18"
+        ],
+        [
+          "出库类型",
+          null,
+          "outbound-plan-type",
+          "search",
+          false,
+          "成品出库"
+        ],
+        [
+          "计划出库日",
+          null,
+          "outbound-plan-date",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "计划出库日",
+          null,
+          "outbound-schedule-date",
+          "date",
+          false,
+          "2026-12-25"
+        ],
+        [
+          "仓库",
+          "仓库",
+          "outbound-warehouse-id",
+          "search",
+          false,
+          "按仓库名称选择"
+        ],
+        [
+          "库位",
+          "库位",
+          "outbound-location-id",
+          "search",
+          true,
+          "按库位名称选择"
+        ],
+        [
+          "经办人",
+          null,
+          "outbound-operator-name",
+          "text",
+          false,
+          ""
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "生成出库计划",
+          false,
+          "submit"
+        ],
+        [
+          "保存库位安排",
+          true,
+          "submit"
+        ]
+      ]
+    },
+    "filled": "screenshots/op-new-filled-1440.png",
+    "failed": {
+      "text": "出库计划生成和排库位\n计划生成和排库位\n从发货计划生成\n发货计划\nSP-E3S5WZ / UIQA530 测试客户 01 / 2026-12-18\n出库类型\n成品出库\n计划出库日\n生成出库计划\n库位预安排\n计划出库日\n仓库\n按仓库名称选择\n库位\n按库位名称选择\n\n先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。\n\n经办人\n保存库位安排",
+      "fields": [
+        [
+          "发货计划",
+          null,
+          "outbound-plan-shipment-id",
+          "search",
+          false,
+          "SP-E3S5WZ / UIQA530 测试客户 01 / 2026-12-18"
+        ],
+        [
+          "出库类型",
+          null,
+          "outbound-plan-type",
+          "search",
+          false,
+          "成品出库"
+        ],
+        [
+          "计划出库日",
+          null,
+          "outbound-plan-date",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "计划出库日",
+          null,
+          "outbound-schedule-date",
+          "date",
+          false,
+          "2026-12-25"
+        ],
+        [
+          "仓库",
+          "仓库",
+          "outbound-warehouse-id",
+          "search",
+          false,
+          "按仓库名称选择"
+        ],
+        [
+          "库位",
+          "库位",
+          "outbound-location-id",
+          "search",
+          true,
+          "按库位名称选择"
+        ],
+        [
+          "经办人",
+          null,
+          "outbound-operator-name",
+          "text",
+          false,
+          ""
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "生成出库计划",
+          false,
+          "submit"
+        ],
+        [
+          "保存库位安排",
+          true,
+          "submit"
+        ]
+      ]
+    },
+    "failedHint": [
+      "网络连接异常，请检查网络后重试"
+    ],
+    "failShot": "screenshots/op-new-failed-1440.png",
+    "saving": {
+      "text": "出库计划生成和排库位\n计划生成和排库位\n从发货计划生成\n发货计划\nSP-E3S5WZ / UIQA530 测试客户 01 / 2026-12-18\n出库类型\n成品出库\n计划出库日\n生成出库计划\n库位预安排\n计划出库日\n仓库\n按仓库名称选择\n库位\n按库位名称选择\n\n先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。\n\n经办人\n保存库位安排",
+      "fields": [
+        [
+          "发货计划",
+          null,
+          "outbound-plan-shipment-id",
+          "search",
+          false,
+          "SP-E3S5WZ / UIQA530 测试客户 01 / 2026-12-18"
+        ],
+        [
+          "出库类型",
+          null,
+          "outbound-plan-type",
+          "search",
+          false,
+          "成品出库"
+        ],
+        [
+          "计划出库日",
+          null,
+          "outbound-plan-date",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "计划出库日",
+          null,
+          "outbound-schedule-date",
+          "date",
+          false,
+          "2026-12-25"
+        ],
+        [
+          "仓库",
+          "仓库",
+          "outbound-warehouse-id",
+          "search",
+          false,
+          "按仓库名称选择"
+        ],
+        [
+          "库位",
+          "库位",
+          "outbound-location-id",
+          "search",
+          true,
+          "按库位名称选择"
+        ],
+        [
+          "经办人",
+          null,
+          "outbound-operator-name",
+          "text",
+          false,
+          ""
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "生成出库计划",
+          false,
+          "submit"
+        ],
+        [
+          "保存库位安排",
+          true,
+          "submit"
+        ]
+      ]
+    },
+    "pendingShot": "screenshots/op-new-pending-1440.png",
+    "hint": [
+      "已生成出库计划 OP-SP-E3S5WZ"
+    ],
+    "after": {
+      "route": "/warehouse/outbound-plans?q=SP-E3S5WZ&type=finished_goods_outbound&source=shipment_plan&customer=1860acac-3276-4b7c-a037-86e7c5f25841&source_id=062f4181-bdf9-4b6d-97b2-ec9f06064152",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n出库计划\n64\n出库计划\n1\n待安排\n1\n已排库位\n0\n待出库数量\n10.00\n发货来源\n1\n已生成出库计划 OP-SP-E3S5WZ\n出库计划\n计划搜索\n出库状态\n全部状态\n出库类型\n成品出库\n来源类型\n发货计划\n客户\nUIQA530 测试客户 01\n来源单\nSP-E3S5WZ\n查询\n生成/排库位\n计划号\t状态\t类型\t来源单\t客户\t计划出库日\t数量\t入口\n\n计划号\n\t\n状态\n\t\n类型\n\t\n来源单\n\t\n客户\n\t\n计划出库日\n\t\n数量\n\t\n入口\n\nOP-SP-E3S5WZ\t待安排\t成品出库\tSP-E3S5WZ\tUIQA530 测试客户 01\t2026-12-18\t10.00\t\n查看详情\n共 1 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "64",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "生成/排库位",
+          false
+        ],
+        [
+          "OP-SP-E3S5WZ",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "计划号",
+            "状态",
+            "类型",
+            "来源单",
+            "客户",
+            "计划出库日",
+            "数量",
+            "入口"
+          ],
+          "rows": [
+            "OP-SP-E3S5WZ 待安排 成品出库 SP-E3S5WZ UIQA530 测试客户 01 2026-12-18 10.00 查看详情"
+          ],
+          "pager": "共 1 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "saved": "screenshots/op-new-saved-1440.png",
+    "sp": "SP-E3S5WZ",
+    "line": "OP-SP-E3S5WZ 待安排 成品出库 SP-E3S5WZ UIQA530 测试客户 01 2026-12-18 10.00 查看详情",
+    "op": "OP-SP-E3S5WZ",
+    "done": true
+  },
+  {
+    "i": 1,
+    "code": "EC-WMTPCX",
+    "token": "UIQA530-EC-02",
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:12:24.093Z",
+    "view": [
+      1440,
+      900
+    ],
+    "route": "/warehouse/outbound-plans",
+    "form": {
+      "text": "出库计划生成和排库位\n计划生成和排库位\n从发货计划生成\n发货计划\nSP-57E9J4 / UIQA530 测试客户 02 / 2026-12-18\nSP-57E9J4 / UIQA530 测试客户 02 / 2026-12-18\n出库类型\n成品出库\n计划出库日\n生成出库计划\n库位预安排\n计划出库日\n仓库\n按仓库名称选择\n库位\n按库位名称选择\n\n先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。\n\n经办人\n保存库位安排",
+      "fields": [
+        [
+          "发货计划",
+          null,
+          "outbound-plan-shipment-id",
+          "search",
+          false,
+          "SP-57E9J4 / UIQA530 测试客户 02 / 2026-12-18"
+        ],
+        [
+          "出库类型",
+          null,
+          "outbound-plan-type",
+          "search",
+          false,
+          "成品出库"
+        ],
+        [
+          "计划出库日",
+          null,
+          "outbound-plan-date",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "计划出库日",
+          null,
+          "outbound-schedule-date",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "仓库",
+          "仓库",
+          "outbound-warehouse-id",
+          "search",
+          false,
+          "按仓库名称选择"
+        ],
+        [
+          "库位",
+          "库位",
+          "outbound-location-id",
+          "search",
+          true,
+          "按库位名称选择"
+        ],
+        [
+          "经办人",
+          null,
+          "outbound-operator-name",
+          "text",
+          false,
+          ""
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "生成出库计划",
+          false,
+          "submit"
+        ],
+        [
+          "保存库位安排",
+          true,
+          "submit"
+        ]
+      ]
+    },
+    "note": [
+      "已生成出库计划 OP-SP-57E9J4"
+    ],
+    "after": {
+      "route": "/warehouse/outbound-plans?q=SP-57E9J4&type=finished_goods_outbound&source=shipment_plan&customer=e502ef58-8e7a-4350-ac2d-5522a5f1149a&source_id=82113d72-87fb-49fe-81b9-445b8b077331",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n出库计划\n64\n出库计划\n1\n待安排\n1\n已排库位\n0\n待出库数量\n11.00\n发货来源\n1\n已生成出库计划 OP-SP-57E9J4\n出库计划\n计划搜索\n出库状态\n全部状态\n出库类型\n成品出库\n来源类型\n发货计划\n客户\nUIQA530 测试客户 02\n来源单\nSP-57E9J4\n查询\n生成/排库位\n计划号\t状态\t类型\t来源单\t客户\t计划出库日\t数量\t入口\n\n计划号\n\t\n状态\n\t\n类型\n\t\n来源单\n\t\n客户\n\t\n计划出库日\n\t\n数量\n\t\n入口\n\nOP-SP-57E9J4\t待安排\t成品出库\tSP-57E9J4\tUIQA530 测试客户 02\t2026-12-18\t11.00\t\n查看详情\n共 1 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "64",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "生成/排库位",
+          false
+        ],
+        [
+          "OP-SP-57E9J4",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "计划号",
+            "状态",
+            "类型",
+            "来源单",
+            "客户",
+            "计划出库日",
+            "数量",
+            "入口"
+          ],
+          "rows": [
+            "OP-SP-57E9J4 待安排 成品出库 SP-57E9J4 UIQA530 测试客户 02 2026-12-18 11.00 查看详情"
+          ],
+          "pager": "共 1 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "shot": "screenshots/op-1-1440.png",
+    "sp": "SP-57E9J4",
+    "line": "OP-SP-57E9J4 待安排 成品出库 SP-57E9J4 UIQA530 测试客户 02 2026-12-18 11.00 查看详情",
+    "err": "仅显示新增的一行。清除条件后验证两笔，未重复提交。",
+    "dialog": null,
+    "done": true,
+    "op": "OP-SP-57E9J4",
+    "verified": "首两张出库.json"
+  },
+  {
+    "i": 2,
+    "code": "EC-UTBYMV",
+    "token": "UIQA530-EC-03",
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:13:01.492Z",
+    "view": [
+      1440,
+      900
+    ],
+    "route": "/warehouse/outbound-plans",
+    "form": {
+      "text": "出库计划生成和排库位\n计划生成和排库位\n从发货计划生成\n发货计划\nSP-2EFUKA / UIQA530 测试客户 03 / 2026-12-18\nSP-2EFUKA / UIQA530 测试客户 03 / 2026-12-18\n出库类型\n成品出库\n计划出库日\n生成出库计划\n库位预安排\n计划出库日\n仓库\n按仓库名称选择\n库位\n按库位名称选择\n\n先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。\n\n经办人\n保存库位安排",
+      "fields": [
+        [
+          "发货计划",
+          null,
+          "outbound-plan-shipment-id",
+          "search",
+          false,
+          "SP-2EFUKA / UIQA530 测试客户 03 / 2026-12-18"
+        ],
+        [
+          "出库类型",
+          null,
+          "outbound-plan-type",
+          "search",
+          false,
+          "成品出库"
+        ],
+        [
+          "计划出库日",
+          null,
+          "outbound-plan-date",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "计划出库日",
+          null,
+          "outbound-schedule-date",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "仓库",
+          "仓库",
+          "outbound-warehouse-id",
+          "search",
+          false,
+          "按仓库名称选择"
+        ],
+        [
+          "库位",
+          "库位",
+          "outbound-location-id",
+          "search",
+          true,
+          "按库位名称选择"
+        ],
+        [
+          "经办人",
+          null,
+          "outbound-operator-name",
+          "text",
+          false,
+          ""
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "生成出库计划",
+          false,
+          "submit"
+        ],
+        [
+          "保存库位安排",
+          true,
+          "submit"
+        ]
+      ]
+    },
+    "note": [
+      "已生成出库计划 OP-SP-2EFUKA"
+    ],
+    "after": {
+      "route": "/warehouse/outbound-plans?q=SP-2EFUKA&type=finished_goods_outbound&source=shipment_plan&customer=ea718e2e-1662-418b-9a4c-3581a944250c&source_id=677c180e-f514-478b-88e4-aec00f718e61",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n出库计划\n64\n出库计划\n1\n待安排\n1\n已排库位\n0\n待出库数量\n12.00\n发货来源\n1\n已生成出库计划 OP-SP-2EFUKA\n出库计划\n计划搜索\n出库状态\n全部状态\n出库类型\n成品出库\n来源类型\n发货计划\n客户\nUIQA530 测试客户 03\n来源单\nSP-2EFUKA\n查询\n生成/排库位\n计划号\t状态\t类型\t来源单\t客户\t计划出库日\t数量\t入口\n\n计划号\n\t\n状态\n\t\n类型\n\t\n来源单\n\t\n客户\n\t\n计划出库日\n\t\n数量\n\t\n入口\n\nOP-SP-2EFUKA\t待安排\t成品出库\tSP-2EFUKA\tUIQA530 测试客户 03\t2026-12-18\t12.00\t\n查看详情\n共 1 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "64",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "生成/排库位",
+          false
+        ],
+        [
+          "OP-SP-2EFUKA",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "计划号",
+            "状态",
+            "类型",
+            "来源单",
+            "客户",
+            "计划出库日",
+            "数量",
+            "入口"
+          ],
+          "rows": [
+            "OP-SP-2EFUKA 待安排 成品出库 SP-2EFUKA UIQA530 测试客户 03 2026-12-18 12.00 查看详情"
+          ],
+          "pager": "共 1 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "shot": "screenshots/op-2-1440.png",
+    "sp": "SP-2EFUKA",
+    "line": "OP-SP-2EFUKA 待安排 成品出库 SP-2EFUKA UIQA530 测试客户 03 2026-12-18 12.00 查看详情",
+    "check": [
+      "OP-SP-2EFUKA 待安排 成品出库 SP-2EFUKA UIQA530 测试客户 03 2026-12-18 12.00 查看详情",
+      "OP-SP-57E9J4 待安排 成品出库 SP-57E9J4 UIQA530 测试客户 02 2026-12-18 11.00 查看详情",
+      "OP-SP-E3S5WZ 待安排 成品出库 SP-E3S5WZ UIQA530 测试客户 01 2026-12-18 10.00 查看详情"
+    ],
+    "op": "OP-SP-2EFUKA",
+    "done": true
+  },
+  {
+    "i": 3,
+    "code": "EC-RZNEZR",
+    "token": "UIQA530-EC-04",
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:13:24.308Z",
+    "view": [
+      1440,
+      900
+    ],
+    "route": "/warehouse/outbound-plans",
+    "form": {
+      "text": "出库计划生成和排库位\n计划生成和排库位\n从发货计划生成\n发货计划\nSP-EC3HG7 / UIQA530 测试客户 04 / 2026-12-18\nSP-EC3HG7 / UIQA530 测试客户 04 / 2026-12-18\n出库类型\n成品出库\n计划出库日\n生成出库计划\n库位预安排\n计划出库日\n仓库\n按仓库名称选择\n库位\n按库位名称选择\n\n先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。\n\n经办人\n保存库位安排",
+      "fields": [
+        [
+          "发货计划",
+          null,
+          "outbound-plan-shipment-id",
+          "search",
+          false,
+          "SP-EC3HG7 / UIQA530 测试客户 04 / 2026-12-18"
+        ],
+        [
+          "出库类型",
+          null,
+          "outbound-plan-type",
+          "search",
+          false,
+          "成品出库"
+        ],
+        [
+          "计划出库日",
+          null,
+          "outbound-plan-date",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "计划出库日",
+          null,
+          "outbound-schedule-date",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "仓库",
+          "仓库",
+          "outbound-warehouse-id",
+          "search",
+          false,
+          "按仓库名称选择"
+        ],
+        [
+          "库位",
+          "库位",
+          "outbound-location-id",
+          "search",
+          true,
+          "按库位名称选择"
+        ],
+        [
+          "经办人",
+          null,
+          "outbound-operator-name",
+          "text",
+          false,
+          ""
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "生成出库计划",
+          false,
+          "submit"
+        ],
+        [
+          "保存库位安排",
+          true,
+          "submit"
+        ]
+      ]
+    },
+    "note": [
+      "已生成出库计划 OP-SP-EC3HG7"
+    ],
+    "after": {
+      "route": "/warehouse/outbound-plans?q=SP-EC3HG7&type=finished_goods_outbound&source=shipment_plan&customer=80bfe04d-60af-470c-8e49-be94e4a7bfdb&source_id=2d16e927-066f-4072-b956-3970573166f9",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n出库计划\n64\n出库计划\n1\n待安排\n1\n已排库位\n0\n待出库数量\n13.00\n发货来源\n1\n已生成出库计划 OP-SP-EC3HG7\n出库计划\n计划搜索\n出库状态\n全部状态\n出库类型\n成品出库\n来源类型\n发货计划\n客户\nUIQA530 测试客户 04\n来源单\nSP-EC3HG7\n查询\n生成/排库位\n计划号\t状态\t类型\t来源单\t客户\t计划出库日\t数量\t入口\n\n计划号\n\t\n状态\n\t\n类型\n\t\n来源单\n\t\n客户\n\t\n计划出库日\n\t\n数量\n\t\n入口\n\nOP-SP-EC3HG7\t待安排\t成品出库\tSP-EC3HG7\tUIQA530 测试客户 04\t2026-12-18\t13.00\t\n查看详情\n共 1 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "64",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "生成/排库位",
+          false
+        ],
+        [
+          "OP-SP-EC3HG7",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "计划号",
+            "状态",
+            "类型",
+            "来源单",
+            "客户",
+            "计划出库日",
+            "数量",
+            "入口"
+          ],
+          "rows": [
+            "OP-SP-EC3HG7 待安排 成品出库 SP-EC3HG7 UIQA530 测试客户 04 2026-12-18 13.00 查看详情"
+          ],
+          "pager": "共 1 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "shot": "screenshots/op-3-1440.png",
+    "sp": "SP-EC3HG7",
+    "line": "OP-SP-EC3HG7 待安排 成品出库 SP-EC3HG7 UIQA530 测试客户 04 2026-12-18 13.00 查看详情",
+    "check": [
+      "OP-SP-2EFUKA 待安排 成品出库 SP-2EFUKA UIQA530 测试客户 03 2026-12-18 12.00 查看详情",
+      "OP-SP-57E9J4 待安排 成品出库 SP-57E9J4 UIQA530 测试客户 02 2026-12-18 11.00 查看详情",
+      "OP-SP-E3S5WZ 待安排 成品出库 SP-E3S5WZ UIQA530 测试客户 01 2026-12-18 10.00 查看详情",
+      "OP-SP-EC3HG7 待安排 成品出库 SP-EC3HG7 UIQA530 测试客户 04 2026-12-18 13.00 查看详情"
+    ],
+    "op": "OP-SP-EC3HG7",
+    "done": true
+  },
+  {
+    "i": 4,
+    "code": "EC-QA4FBA",
+    "token": "UIQA530-EC-05",
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:13:27.264Z",
+    "view": [
+      1440,
+      900
+    ],
+    "route": "/warehouse/outbound-plans",
+    "form": {
+      "text": "出库计划生成和排库位\n计划生成和排库位\n从发货计划生成\n发货计划\nSP-MND8H3 / UIQA530 测试客户 05 / 2026-12-18\nSP-MND8H3 / UIQA530 测试客户 05 / 2026-12-18\n出库类型\n成品出库\n计划出库日\n生成出库计划\n库位预安排\n计划出库日\n仓库\n按仓库名称选择\n库位\n按库位名称选择\n\n先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。\n\n经办人\n保存库位安排",
+      "fields": [
+        [
+          "发货计划",
+          null,
+          "outbound-plan-shipment-id",
+          "search",
+          false,
+          "SP-MND8H3 / UIQA530 测试客户 05 / 2026-12-18"
+        ],
+        [
+          "出库类型",
+          null,
+          "outbound-plan-type",
+          "search",
+          false,
+          "成品出库"
+        ],
+        [
+          "计划出库日",
+          null,
+          "outbound-plan-date",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "计划出库日",
+          null,
+          "outbound-schedule-date",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "仓库",
+          "仓库",
+          "outbound-warehouse-id",
+          "search",
+          false,
+          "按仓库名称选择"
+        ],
+        [
+          "库位",
+          "库位",
+          "outbound-location-id",
+          "search",
+          true,
+          "按库位名称选择"
+        ],
+        [
+          "经办人",
+          null,
+          "outbound-operator-name",
+          "text",
+          false,
+          ""
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "生成出库计划",
+          false,
+          "submit"
+        ],
+        [
+          "保存库位安排",
+          true,
+          "submit"
+        ]
+      ]
+    },
+    "note": [
+      "已生成出库计划 OP-SP-MND8H3"
+    ],
+    "after": {
+      "route": "/warehouse/outbound-plans?q=SP-MND8H3&type=finished_goods_outbound&source=shipment_plan&customer=3ee2080c-fd4b-49c9-8145-ae71a7a045d2&source_id=dd70e7bb-932c-44aa-a709-75ec3665fd5b",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n出库计划\n64\n出库计划\n1\n待安排\n1\n已排库位\n0\n待出库数量\n14.00\n发货来源\n1\n已生成出库计划 OP-SP-MND8H3\n出库计划\n计划搜索\n出库状态\n全部状态\n出库类型\n成品出库\n来源类型\n发货计划\n客户\nUIQA530 测试客户 05\n来源单\nSP-MND8H3\n查询\n生成/排库位\n计划号\t状态\t类型\t来源单\t客户\t计划出库日\t数量\t入口\n\n计划号\n\t\n状态\n\t\n类型\n\t\n来源单\n\t\n客户\n\t\n计划出库日\n\t\n数量\n\t\n入口\n\nOP-SP-MND8H3\t待安排\t成品出库\tSP-MND8H3\tUIQA530 测试客户 05\t2026-12-18\t14.00\t\n查看详情\n共 1 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "64",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "生成/排库位",
+          false
+        ],
+        [
+          "OP-SP-MND8H3",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "计划号",
+            "状态",
+            "类型",
+            "来源单",
+            "客户",
+            "计划出库日",
+            "数量",
+            "入口"
+          ],
+          "rows": [
+            "OP-SP-MND8H3 待安排 成品出库 SP-MND8H3 UIQA530 测试客户 05 2026-12-18 14.00 查看详情"
+          ],
+          "pager": "共 1 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "shot": "screenshots/op-4-1440.png",
+    "sp": "SP-MND8H3",
+    "line": "OP-SP-MND8H3 待安排 成品出库 SP-MND8H3 UIQA530 测试客户 05 2026-12-18 14.00 查看详情",
+    "check": [
+      "OP-SP-2EFUKA 待安排 成品出库 SP-2EFUKA UIQA530 测试客户 03 2026-12-18 12.00 查看详情",
+      "OP-SP-57E9J4 待安排 成品出库 SP-57E9J4 UIQA530 测试客户 02 2026-12-18 11.00 查看详情",
+      "OP-SP-E3S5WZ 待安排 成品出库 SP-E3S5WZ UIQA530 测试客户 01 2026-12-18 10.00 查看详情",
+      "OP-SP-EC3HG7 待安排 成品出库 SP-EC3HG7 UIQA530 测试客户 04 2026-12-18 13.00 查看详情",
+      "OP-SP-MND8H3 待安排 成品出库 SP-MND8H3 UIQA530 测试客户 05 2026-12-18 14.00 查看详情"
+    ],
+    "op": "OP-SP-MND8H3",
+    "done": true
+  },
+  {
+    "i": 5,
+    "code": "EC-ZX8UU5",
+    "token": "UIQA530-EC-06",
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:13:30.348Z",
+    "view": [
+      1440,
+      900
+    ],
+    "route": "/warehouse/outbound-plans",
+    "form": {
+      "text": "出库计划生成和排库位\n计划生成和排库位\n从发货计划生成\n发货计划\nSP-ZHMZR9 / UIQA530 测试客户 06 / 2026-12-18\nSP-ZHMZR9 / UIQA530 测试客户 06 / 2026-12-18\n出库类型\n成品出库\n计划出库日\n生成出库计划\n库位预安排\n计划出库日\n仓库\n按仓库名称选择\n库位\n按库位名称选择\n\n先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。\n\n经办人\n保存库位安排",
+      "fields": [
+        [
+          "发货计划",
+          null,
+          "outbound-plan-shipment-id",
+          "search",
+          false,
+          "SP-ZHMZR9 / UIQA530 测试客户 06 / 2026-12-18"
+        ],
+        [
+          "出库类型",
+          null,
+          "outbound-plan-type",
+          "search",
+          false,
+          "成品出库"
+        ],
+        [
+          "计划出库日",
+          null,
+          "outbound-plan-date",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "计划出库日",
+          null,
+          "outbound-schedule-date",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "仓库",
+          "仓库",
+          "outbound-warehouse-id",
+          "search",
+          false,
+          "按仓库名称选择"
+        ],
+        [
+          "库位",
+          "库位",
+          "outbound-location-id",
+          "search",
+          true,
+          "按库位名称选择"
+        ],
+        [
+          "经办人",
+          null,
+          "outbound-operator-name",
+          "text",
+          false,
+          ""
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "生成出库计划",
+          false,
+          "submit"
+        ],
+        [
+          "保存库位安排",
+          true,
+          "submit"
+        ]
+      ]
+    },
+    "note": [
+      "已生成出库计划 OP-SP-ZHMZR9"
+    ],
+    "after": {
+      "route": "/warehouse/outbound-plans?q=SP-ZHMZR9&type=finished_goods_outbound&source=shipment_plan&customer=917b6d81-3111-4b23-abd4-24dd9d82ace8&source_id=021480e9-51d5-45a5-8d09-67cc495e3775",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n出库计划\n64\n出库计划\n1\n待安排\n1\n已排库位\n0\n待出库数量\n15.00\n发货来源\n1\n已生成出库计划 OP-SP-ZHMZR9\n出库计划\n计划搜索\n出库状态\n全部状态\n出库类型\n成品出库\n来源类型\n发货计划\n客户\nUIQA530 测试客户 06\n来源单\nSP-ZHMZR9\n查询\n生成/排库位\n计划号\t状态\t类型\t来源单\t客户\t计划出库日\t数量\t入口\n\n计划号\n\t\n状态\n\t\n类型\n\t\n来源单\n\t\n客户\n\t\n计划出库日\n\t\n数量\n\t\n入口\n\nOP-SP-ZHMZR9\t待安排\t成品出库\tSP-ZHMZR9\tUIQA530 测试客户 06\t2026-12-18\t15.00\t\n查看详情\n共 1 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "64",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "生成/排库位",
+          false
+        ],
+        [
+          "OP-SP-ZHMZR9",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "计划号",
+            "状态",
+            "类型",
+            "来源单",
+            "客户",
+            "计划出库日",
+            "数量",
+            "入口"
+          ],
+          "rows": [
+            "OP-SP-ZHMZR9 待安排 成品出库 SP-ZHMZR9 UIQA530 测试客户 06 2026-12-18 15.00 查看详情"
+          ],
+          "pager": "共 1 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "shot": "screenshots/op-5-1440.png",
+    "sp": "SP-ZHMZR9",
+    "line": "OP-SP-ZHMZR9 待安排 成品出库 SP-ZHMZR9 UIQA530 测试客户 06 2026-12-18 15.00 查看详情",
+    "check": [
+      "OP-SP-2EFUKA 待安排 成品出库 SP-2EFUKA UIQA530 测试客户 03 2026-12-18 12.00 查看详情",
+      "OP-SP-57E9J4 待安排 成品出库 SP-57E9J4 UIQA530 测试客户 02 2026-12-18 11.00 查看详情",
+      "OP-SP-E3S5WZ 待安排 成品出库 SP-E3S5WZ UIQA530 测试客户 01 2026-12-18 10.00 查看详情",
+      "OP-SP-EC3HG7 待安排 成品出库 SP-EC3HG7 UIQA530 测试客户 04 2026-12-18 13.00 查看详情",
+      "OP-SP-MND8H3 待安排 成品出库 SP-MND8H3 UIQA530 测试客户 05 2026-12-18 14.00 查看详情",
+      "OP-SP-ZHMZR9 待安排 成品出库 SP-ZHMZR9 UIQA530 测试客户 06 2026-12-18 15.00 查看详情"
+    ],
+    "op": "OP-SP-ZHMZR9",
+    "done": true
+  },
+  {
+    "i": 6,
+    "code": "EC-V7BM3X",
+    "token": "UIQA530-EC-07",
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:13:33.336Z",
+    "view": [
+      1440,
+      900
+    ],
+    "route": "/warehouse/outbound-plans",
+    "form": {
+      "text": "出库计划生成和排库位\n计划生成和排库位\n从发货计划生成\n发货计划\nSP-DVAZ2K / UIQA530 测试客户 07 / 2026-12-18\nSP-DVAZ2K / UIQA530 测试客户 07 / 2026-12-18\n出库类型\n成品出库\n计划出库日\n生成出库计划\n库位预安排\n计划出库日\n仓库\n按仓库名称选择\n库位\n按库位名称选择\n\n先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。\n\n经办人\n保存库位安排",
+      "fields": [
+        [
+          "发货计划",
+          null,
+          "outbound-plan-shipment-id",
+          "search",
+          false,
+          "SP-DVAZ2K / UIQA530 测试客户 07 / 2026-12-18"
+        ],
+        [
+          "出库类型",
+          null,
+          "outbound-plan-type",
+          "search",
+          false,
+          "成品出库"
+        ],
+        [
+          "计划出库日",
+          null,
+          "outbound-plan-date",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "计划出库日",
+          null,
+          "outbound-schedule-date",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "仓库",
+          "仓库",
+          "outbound-warehouse-id",
+          "search",
+          false,
+          "按仓库名称选择"
+        ],
+        [
+          "库位",
+          "库位",
+          "outbound-location-id",
+          "search",
+          true,
+          "按库位名称选择"
+        ],
+        [
+          "经办人",
+          null,
+          "outbound-operator-name",
+          "text",
+          false,
+          ""
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "生成出库计划",
+          false,
+          "submit"
+        ],
+        [
+          "保存库位安排",
+          true,
+          "submit"
+        ]
+      ]
+    },
+    "note": [
+      "已生成出库计划 OP-SP-DVAZ2K"
+    ],
+    "after": {
+      "route": "/warehouse/outbound-plans?q=SP-DVAZ2K&type=finished_goods_outbound&source=shipment_plan&customer=d8a677a9-81d1-4422-8d73-87cabe8069ba&source_id=2657517d-76ad-4507-83b0-07a5398cbdff",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n出库计划\n64\n出库计划\n1\n待安排\n1\n已排库位\n0\n待出库数量\n16.00\n发货来源\n1\n已生成出库计划 OP-SP-DVAZ2K\n出库计划\n计划搜索\n出库状态\n全部状态\n出库类型\n成品出库\n来源类型\n发货计划\n客户\nUIQA530 测试客户 07\n来源单\nSP-DVAZ2K\n查询\n生成/排库位\n计划号\t状态\t类型\t来源单\t客户\t计划出库日\t数量\t入口\n\n计划号\n\t\n状态\n\t\n类型\n\t\n来源单\n\t\n客户\n\t\n计划出库日\n\t\n数量\n\t\n入口\n\nOP-SP-DVAZ2K\t待安排\t成品出库\tSP-DVAZ2K\tUIQA530 测试客户 07\t2026-12-18\t16.00\t\n查看详情\n共 1 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "64",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "生成/排库位",
+          false
+        ],
+        [
+          "OP-SP-DVAZ2K",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "计划号",
+            "状态",
+            "类型",
+            "来源单",
+            "客户",
+            "计划出库日",
+            "数量",
+            "入口"
+          ],
+          "rows": [
+            "OP-SP-DVAZ2K 待安排 成品出库 SP-DVAZ2K UIQA530 测试客户 07 2026-12-18 16.00 查看详情"
+          ],
+          "pager": "共 1 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "shot": "screenshots/op-6-1440.png",
+    "sp": "SP-DVAZ2K",
+    "line": "OP-SP-DVAZ2K 待安排 成品出库 SP-DVAZ2K UIQA530 测试客户 07 2026-12-18 16.00 查看详情",
+    "check": [
+      "OP-SP-2EFUKA 待安排 成品出库 SP-2EFUKA UIQA530 测试客户 03 2026-12-18 12.00 查看详情",
+      "OP-SP-57E9J4 待安排 成品出库 SP-57E9J4 UIQA530 测试客户 02 2026-12-18 11.00 查看详情",
+      "OP-SP-DVAZ2K 待安排 成品出库 SP-DVAZ2K UIQA530 测试客户 07 2026-12-18 16.00 查看详情",
+      "OP-SP-E3S5WZ 待安排 成品出库 SP-E3S5WZ UIQA530 测试客户 01 2026-12-18 10.00 查看详情",
+      "OP-SP-EC3HG7 待安排 成品出库 SP-EC3HG7 UIQA530 测试客户 04 2026-12-18 13.00 查看详情",
+      "OP-SP-MND8H3 待安排 成品出库 SP-MND8H3 UIQA530 测试客户 05 2026-12-18 14.00 查看详情",
+      "OP-SP-ZHMZR9 待安排 成品出库 SP-ZHMZR9 UIQA530 测试客户 06 2026-12-18 15.00 查看详情"
+    ],
+    "op": "OP-SP-DVAZ2K",
+    "done": true
+  },
+  {
+    "i": 7,
+    "code": "EC-2BAY6Q",
+    "token": "UIQA530-EC-08",
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:13:36.395Z",
+    "view": [
+      1440,
+      900
+    ],
+    "route": "/warehouse/outbound-plans",
+    "form": {
+      "text": "出库计划生成和排库位\n计划生成和排库位\n从发货计划生成\n发货计划\nSP-4UMZYZ / UIQA530 测试客户 08 / 2026-12-18\nSP-4UMZYZ / UIQA530 测试客户 08 / 2026-12-18\n出库类型\n成品出库\n计划出库日\n生成出库计划\n库位预安排\n计划出库日\n仓库\n按仓库名称选择\n库位\n按库位名称选择\n\n先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。\n\n经办人\n保存库位安排",
+      "fields": [
+        [
+          "发货计划",
+          null,
+          "outbound-plan-shipment-id",
+          "search",
+          false,
+          "SP-4UMZYZ / UIQA530 测试客户 08 / 2026-12-18"
+        ],
+        [
+          "出库类型",
+          null,
+          "outbound-plan-type",
+          "search",
+          false,
+          "成品出库"
+        ],
+        [
+          "计划出库日",
+          null,
+          "outbound-plan-date",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "计划出库日",
+          null,
+          "outbound-schedule-date",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "仓库",
+          "仓库",
+          "outbound-warehouse-id",
+          "search",
+          false,
+          "按仓库名称选择"
+        ],
+        [
+          "库位",
+          "库位",
+          "outbound-location-id",
+          "search",
+          true,
+          "按库位名称选择"
+        ],
+        [
+          "经办人",
+          null,
+          "outbound-operator-name",
+          "text",
+          false,
+          ""
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "生成出库计划",
+          false,
+          "submit"
+        ],
+        [
+          "保存库位安排",
+          true,
+          "submit"
+        ]
+      ]
+    },
+    "note": [
+      "已生成出库计划 OP-SP-4UMZYZ"
+    ],
+    "after": {
+      "route": "/warehouse/outbound-plans?q=SP-4UMZYZ&type=finished_goods_outbound&source=shipment_plan&customer=c10bbad1-17ed-4a62-accc-3dc6771c186e&source_id=fca87040-ec26-460c-a52b-7c921417f0b7",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n出库计划\n64\n出库计划\n1\n待安排\n1\n已排库位\n0\n待出库数量\n17.00\n发货来源\n1\n已生成出库计划 OP-SP-4UMZYZ\n出库计划\n计划搜索\n出库状态\n全部状态\n出库类型\n成品出库\n来源类型\n发货计划\n客户\nUIQA530 测试客户 08\n来源单\nSP-4UMZYZ\n查询\n生成/排库位\n计划号\t状态\t类型\t来源单\t客户\t计划出库日\t数量\t入口\n\n计划号\n\t\n状态\n\t\n类型\n\t\n来源单\n\t\n客户\n\t\n计划出库日\n\t\n数量\n\t\n入口\n\nOP-SP-4UMZYZ\t待安排\t成品出库\tSP-4UMZYZ\tUIQA530 测试客户 08\t2026-12-18\t17.00\t\n查看详情\n共 1 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "64",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "生成/排库位",
+          false
+        ],
+        [
+          "OP-SP-4UMZYZ",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "计划号",
+            "状态",
+            "类型",
+            "来源单",
+            "客户",
+            "计划出库日",
+            "数量",
+            "入口"
+          ],
+          "rows": [
+            "OP-SP-4UMZYZ 待安排 成品出库 SP-4UMZYZ UIQA530 测试客户 08 2026-12-18 17.00 查看详情"
+          ],
+          "pager": "共 1 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "shot": "screenshots/op-7-1440.png",
+    "sp": "SP-4UMZYZ",
+    "line": "OP-SP-4UMZYZ 待安排 成品出库 SP-4UMZYZ UIQA530 测试客户 08 2026-12-18 17.00 查看详情",
+    "check": [
+      "OP-SP-2EFUKA 待安排 成品出库 SP-2EFUKA UIQA530 测试客户 03 2026-12-18 12.00 查看详情",
+      "OP-SP-4UMZYZ 待安排 成品出库 SP-4UMZYZ UIQA530 测试客户 08 2026-12-18 17.00 查看详情",
+      "OP-SP-57E9J4 待安排 成品出库 SP-57E9J4 UIQA530 测试客户 02 2026-12-18 11.00 查看详情",
+      "OP-SP-DVAZ2K 待安排 成品出库 SP-DVAZ2K UIQA530 测试客户 07 2026-12-18 16.00 查看详情",
+      "OP-SP-E3S5WZ 待安排 成品出库 SP-E3S5WZ UIQA530 测试客户 01 2026-12-18 10.00 查看详情",
+      "OP-SP-EC3HG7 待安排 成品出库 SP-EC3HG7 UIQA530 测试客户 04 2026-12-18 13.00 查看详情",
+      "OP-SP-MND8H3 待安排 成品出库 SP-MND8H3 UIQA530 测试客户 05 2026-12-18 14.00 查看详情",
+      "OP-SP-ZHMZR9 待安排 成品出库 SP-ZHMZR9 UIQA530 测试客户 06 2026-12-18 15.00 查看详情"
+    ],
+    "op": "OP-SP-4UMZYZ",
+    "done": true
+  },
+  {
+    "i": 8,
+    "code": "EC-PXCYSC",
+    "token": "UIQA530-EC-09",
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:13:39.507Z",
+    "view": [
+      1440,
+      900
+    ],
+    "route": "/warehouse/outbound-plans",
+    "form": {
+      "text": "出库计划生成和排库位\n计划生成和排库位\n从发货计划生成\n发货计划\nSP-HMZF9H / UIQA530 测试客户 09 / 2026-12-18\nSP-HMZF9H / UIQA530 测试客户 09 / 2026-12-18\n出库类型\n成品出库\n计划出库日\n生成出库计划\n库位预安排\n计划出库日\n仓库\n按仓库名称选择\n库位\n按库位名称选择\n\n先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。\n\n经办人\n保存库位安排",
+      "fields": [
+        [
+          "发货计划",
+          null,
+          "outbound-plan-shipment-id",
+          "search",
+          false,
+          "SP-HMZF9H / UIQA530 测试客户 09 / 2026-12-18"
+        ],
+        [
+          "出库类型",
+          null,
+          "outbound-plan-type",
+          "search",
+          false,
+          "成品出库"
+        ],
+        [
+          "计划出库日",
+          null,
+          "outbound-plan-date",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "计划出库日",
+          null,
+          "outbound-schedule-date",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "仓库",
+          "仓库",
+          "outbound-warehouse-id",
+          "search",
+          false,
+          "按仓库名称选择"
+        ],
+        [
+          "库位",
+          "库位",
+          "outbound-location-id",
+          "search",
+          true,
+          "按库位名称选择"
+        ],
+        [
+          "经办人",
+          null,
+          "outbound-operator-name",
+          "text",
+          false,
+          ""
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "生成出库计划",
+          false,
+          "submit"
+        ],
+        [
+          "保存库位安排",
+          true,
+          "submit"
+        ]
+      ]
+    },
+    "note": [
+      "已生成出库计划 OP-SP-HMZF9H"
+    ],
+    "after": {
+      "route": "/warehouse/outbound-plans?q=SP-HMZF9H&type=finished_goods_outbound&source=shipment_plan&customer=4f2ee2e1-2225-4a8a-96d1-dd579644347f&source_id=711b2f84-bba8-4a0b-9f10-38826ce24817",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n出库计划\n64\n出库计划\n1\n待安排\n1\n已排库位\n0\n待出库数量\n18.00\n发货来源\n1\n已生成出库计划 OP-SP-HMZF9H\n出库计划\n计划搜索\n出库状态\n全部状态\n出库类型\n成品出库\n来源类型\n发货计划\n客户\nUIQA530 测试客户 09\n来源单\nSP-HMZF9H\n查询\n生成/排库位\n计划号\t状态\t类型\t来源单\t客户\t计划出库日\t数量\t入口\n\n计划号\n\t\n状态\n\t\n类型\n\t\n来源单\n\t\n客户\n\t\n计划出库日\n\t\n数量\n\t\n入口\n\nOP-SP-HMZF9H\t待安排\t成品出库\tSP-HMZF9H\tUIQA530 测试客户 09\t2026-12-18\t18.00\t\n查看详情\n共 1 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "64",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "生成/排库位",
+          false
+        ],
+        [
+          "OP-SP-HMZF9H",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "计划号",
+            "状态",
+            "类型",
+            "来源单",
+            "客户",
+            "计划出库日",
+            "数量",
+            "入口"
+          ],
+          "rows": [
+            "OP-SP-HMZF9H 待安排 成品出库 SP-HMZF9H UIQA530 测试客户 09 2026-12-18 18.00 查看详情"
+          ],
+          "pager": "共 1 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "shot": "screenshots/op-8-1440.png",
+    "sp": "SP-HMZF9H",
+    "line": "OP-SP-HMZF9H 待安排 成品出库 SP-HMZF9H UIQA530 测试客户 09 2026-12-18 18.00 查看详情",
+    "check": [
+      "OP-SP-2EFUKA 待安排 成品出库 SP-2EFUKA UIQA530 测试客户 03 2026-12-18 12.00 查看详情",
+      "OP-SP-4UMZYZ 待安排 成品出库 SP-4UMZYZ UIQA530 测试客户 08 2026-12-18 17.00 查看详情",
+      "OP-SP-57E9J4 待安排 成品出库 SP-57E9J4 UIQA530 测试客户 02 2026-12-18 11.00 查看详情",
+      "OP-SP-DVAZ2K 待安排 成品出库 SP-DVAZ2K UIQA530 测试客户 07 2026-12-18 16.00 查看详情",
+      "OP-SP-E3S5WZ 待安排 成品出库 SP-E3S5WZ UIQA530 测试客户 01 2026-12-18 10.00 查看详情",
+      "OP-SP-EC3HG7 待安排 成品出库 SP-EC3HG7 UIQA530 测试客户 04 2026-12-18 13.00 查看详情",
+      "OP-SP-HMZF9H 待安排 成品出库 SP-HMZF9H UIQA530 测试客户 09 2026-12-18 18.00 查看详情",
+      "OP-SP-MND8H3 待安排 成品出库 SP-MND8H3 UIQA530 测试客户 05 2026-12-18 14.00 查看详情",
+      "OP-SP-ZHMZR9 待安排 成品出库 SP-ZHMZR9 UIQA530 测试客户 06 2026-12-18 15.00 查看详情"
+    ],
+    "op": "OP-SP-HMZF9H",
+    "done": true
+  },
+  {
+    "i": 9,
+    "code": "EC-7RB43J",
+    "token": "UIQA530-EC-10",
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:13:42.509Z",
+    "view": [
+      1440,
+      900
+    ],
+    "route": "/warehouse/outbound-plans",
+    "form": {
+      "text": "出库计划生成和排库位\n计划生成和排库位\n从发货计划生成\n发货计划\nSP-G8P827 / UIQA530 测试客户 10 / 2026-12-18\nSP-G8P827 / UIQA530 测试客户 10 / 2026-12-18\n出库类型\n成品出库\n计划出库日\n生成出库计划\n库位预安排\n计划出库日\n仓库\n按仓库名称选择\n库位\n按库位名称选择\n\n先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。\n\n经办人\n保存库位安排",
+      "fields": [
+        [
+          "发货计划",
+          null,
+          "outbound-plan-shipment-id",
+          "search",
+          false,
+          "SP-G8P827 / UIQA530 测试客户 10 / 2026-12-18"
+        ],
+        [
+          "出库类型",
+          null,
+          "outbound-plan-type",
+          "search",
+          false,
+          "成品出库"
+        ],
+        [
+          "计划出库日",
+          null,
+          "outbound-plan-date",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "计划出库日",
+          null,
+          "outbound-schedule-date",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "仓库",
+          "仓库",
+          "outbound-warehouse-id",
+          "search",
+          false,
+          "按仓库名称选择"
+        ],
+        [
+          "库位",
+          "库位",
+          "outbound-location-id",
+          "search",
+          true,
+          "按库位名称选择"
+        ],
+        [
+          "经办人",
+          null,
+          "outbound-operator-name",
+          "text",
+          false,
+          ""
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "生成出库计划",
+          false,
+          "submit"
+        ],
+        [
+          "保存库位安排",
+          true,
+          "submit"
+        ]
+      ]
+    },
+    "note": [
+      "已生成出库计划 OP-SP-G8P827"
+    ],
+    "after": {
+      "route": "/warehouse/outbound-plans?q=SP-G8P827&type=finished_goods_outbound&source=shipment_plan&customer=6d27031a-b6fc-41a5-99dc-fc82b194d267&source_id=a9b7fe24-0480-4fce-81c8-c9ceb5a190eb",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n出库计划\n64\n出库计划\n1\n待安排\n1\n已排库位\n0\n待出库数量\n19.00\n发货来源\n1\n已生成出库计划 OP-SP-G8P827\n出库计划\n计划搜索\n出库状态\n全部状态\n出库类型\n成品出库\n来源类型\n发货计划\n客户\nUIQA530 测试客户 10\n来源单\nSP-G8P827\n查询\n生成/排库位\n计划号\t状态\t类型\t来源单\t客户\t计划出库日\t数量\t入口\n\n计划号\n\t\n状态\n\t\n类型\n\t\n来源单\n\t\n客户\n\t\n计划出库日\n\t\n数量\n\t\n入口\n\nOP-SP-G8P827\t待安排\t成品出库\tSP-G8P827\tUIQA530 测试客户 10\t2026-12-18\t19.00\t\n查看详情\n共 1 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "64",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "生成/排库位",
+          false
+        ],
+        [
+          "OP-SP-G8P827",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "计划号",
+            "状态",
+            "类型",
+            "来源单",
+            "客户",
+            "计划出库日",
+            "数量",
+            "入口"
+          ],
+          "rows": [
+            "OP-SP-G8P827 待安排 成品出库 SP-G8P827 UIQA530 测试客户 10 2026-12-18 19.00 查看详情"
+          ],
+          "pager": "共 1 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "shot": "screenshots/op-9-1440.png",
+    "sp": "SP-G8P827",
+    "line": "OP-SP-G8P827 待安排 成品出库 SP-G8P827 UIQA530 测试客户 10 2026-12-18 19.00 查看详情",
+    "check": [
+      "OP-SP-2EFUKA 待安排 成品出库 SP-2EFUKA UIQA530 测试客户 03 2026-12-18 12.00 查看详情",
+      "OP-SP-4UMZYZ 待安排 成品出库 SP-4UMZYZ UIQA530 测试客户 08 2026-12-18 17.00 查看详情",
+      "OP-SP-57E9J4 待安排 成品出库 SP-57E9J4 UIQA530 测试客户 02 2026-12-18 11.00 查看详情",
+      "OP-SP-DVAZ2K 待安排 成品出库 SP-DVAZ2K UIQA530 测试客户 07 2026-12-18 16.00 查看详情",
+      "OP-SP-E3S5WZ 待安排 成品出库 SP-E3S5WZ UIQA530 测试客户 01 2026-12-18 10.00 查看详情",
+      "OP-SP-EC3HG7 待安排 成品出库 SP-EC3HG7 UIQA530 测试客户 04 2026-12-18 13.00 查看详情",
+      "OP-SP-G8P827 待安排 成品出库 SP-G8P827 UIQA530 测试客户 10 2026-12-18 19.00 查看详情",
+      "OP-SP-HMZF9H 待安排 成品出库 SP-HMZF9H UIQA530 测试客户 09 2026-12-18 18.00 查看详情",
+      "OP-SP-MND8H3 待安排 成品出库 SP-MND8H3 UIQA530 测试客户 05 2026-12-18 14.00 查看详情",
+      "OP-SP-ZHMZR9 待安排 成品出库 SP-ZHMZR9 UIQA530 测试客户 06 2026-12-18 15.00 查看详情"
+    ],
+    "op": "OP-SP-G8P827",
+    "done": true
+  },
+  {
+    "i": 10,
+    "code": "EC-U2PZD2",
+    "token": "UIQA530-EC-11",
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:13:45.718Z",
+    "view": [
+      1440,
+      900
+    ],
+    "route": "/warehouse/outbound-plans",
+    "form": {
+      "text": "出库计划生成和排库位\n计划生成和排库位\n从发货计划生成\n发货计划\nSP-R3NQK3 / UIQA530 测试客户 11 / 2026-12-18\nSP-R3NQK3 / UIQA530 测试客户 11 / 2026-12-18\n出库类型\n成品出库\n计划出库日\n生成出库计划\n库位预安排\n计划出库日\n仓库\n按仓库名称选择\n库位\n按库位名称选择\n\n先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。\n\n经办人\n保存库位安排",
+      "fields": [
+        [
+          "发货计划",
+          null,
+          "outbound-plan-shipment-id",
+          "search",
+          false,
+          "SP-R3NQK3 / UIQA530 测试客户 11 / 2026-12-18"
+        ],
+        [
+          "出库类型",
+          null,
+          "outbound-plan-type",
+          "search",
+          false,
+          "成品出库"
+        ],
+        [
+          "计划出库日",
+          null,
+          "outbound-plan-date",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "计划出库日",
+          null,
+          "outbound-schedule-date",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "仓库",
+          "仓库",
+          "outbound-warehouse-id",
+          "search",
+          false,
+          "按仓库名称选择"
+        ],
+        [
+          "库位",
+          "库位",
+          "outbound-location-id",
+          "search",
+          true,
+          "按库位名称选择"
+        ],
+        [
+          "经办人",
+          null,
+          "outbound-operator-name",
+          "text",
+          false,
+          ""
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "生成出库计划",
+          false,
+          "submit"
+        ],
+        [
+          "保存库位安排",
+          true,
+          "submit"
+        ]
+      ]
+    },
+    "note": [
+      "已生成出库计划 OP-SP-R3NQK3"
+    ],
+    "after": {
+      "route": "/warehouse/outbound-plans?q=SP-R3NQK3&type=finished_goods_outbound&source=shipment_plan&customer=c73ad221-1041-4ad9-b9b1-661886be3759&source_id=388415d0-566c-42bf-976d-8f60b64eedcc",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n出库计划\n64\n出库计划\n1\n待安排\n1\n已排库位\n0\n待出库数量\n20.00\n发货来源\n1\n已生成出库计划 OP-SP-R3NQK3\n出库计划\n计划搜索\n出库状态\n全部状态\n出库类型\n成品出库\n来源类型\n发货计划\n客户\nUIQA530 测试客户 11\n来源单\nSP-R3NQK3\n查询\n生成/排库位\n计划号\t状态\t类型\t来源单\t客户\t计划出库日\t数量\t入口\n\n计划号\n\t\n状态\n\t\n类型\n\t\n来源单\n\t\n客户\n\t\n计划出库日\n\t\n数量\n\t\n入口\n\nOP-SP-R3NQK3\t待安排\t成品出库\tSP-R3NQK3\tUIQA530 测试客户 11\t2026-12-18\t20.00\t\n查看详情\n共 1 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "64",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "生成/排库位",
+          false
+        ],
+        [
+          "OP-SP-R3NQK3",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "计划号",
+            "状态",
+            "类型",
+            "来源单",
+            "客户",
+            "计划出库日",
+            "数量",
+            "入口"
+          ],
+          "rows": [
+            "OP-SP-R3NQK3 待安排 成品出库 SP-R3NQK3 UIQA530 测试客户 11 2026-12-18 20.00 查看详情"
+          ],
+          "pager": "共 1 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "shot": "screenshots/op-10-1440.png",
+    "sp": "SP-R3NQK3",
+    "line": "OP-SP-R3NQK3 待安排 成品出库 SP-R3NQK3 UIQA530 测试客户 11 2026-12-18 20.00 查看详情",
+    "check": [
+      "OP-SP-2EFUKA 待安排 成品出库 SP-2EFUKA UIQA530 测试客户 03 2026-12-18 12.00 查看详情",
+      "OP-SP-4UMZYZ 待安排 成品出库 SP-4UMZYZ UIQA530 测试客户 08 2026-12-18 17.00 查看详情",
+      "OP-SP-57E9J4 待安排 成品出库 SP-57E9J4 UIQA530 测试客户 02 2026-12-18 11.00 查看详情",
+      "OP-SP-DVAZ2K 待安排 成品出库 SP-DVAZ2K UIQA530 测试客户 07 2026-12-18 16.00 查看详情",
+      "OP-SP-E3S5WZ 待安排 成品出库 SP-E3S5WZ UIQA530 测试客户 01 2026-12-18 10.00 查看详情",
+      "OP-SP-EC3HG7 待安排 成品出库 SP-EC3HG7 UIQA530 测试客户 04 2026-12-18 13.00 查看详情",
+      "OP-SP-G8P827 待安排 成品出库 SP-G8P827 UIQA530 测试客户 10 2026-12-18 19.00 查看详情",
+      "OP-SP-HMZF9H 待安排 成品出库 SP-HMZF9H UIQA530 测试客户 09 2026-12-18 18.00 查看详情",
+      "OP-SP-MND8H3 待安排 成品出库 SP-MND8H3 UIQA530 测试客户 05 2026-12-18 14.00 查看详情",
+      "OP-SP-R3NQK3 待安排 成品出库 SP-R3NQK3 UIQA530 测试客户 11 2026-12-18 20.00 查看详情",
+      "OP-SP-ZHMZR9 待安排 成品出库 SP-ZHMZR9 UIQA530 测试客户 06 2026-12-18 15.00 查看详情"
+    ],
+    "op": "OP-SP-R3NQK3",
+    "done": true
+  },
+  {
+    "i": 11,
+    "code": "EC-JAD622",
+    "token": "UIQA530-EC-12",
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:13:49.345Z",
+    "view": [
+      1440,
+      900
+    ],
+    "route": "/warehouse/outbound-plans",
+    "form": {
+      "text": "出库计划生成和排库位\n计划生成和排库位\n从发货计划生成\n发货计划\nSP-R7P752 / UIQA530 测试客户 12 / 2026-12-18\nSP-R7P752 / UIQA530 测试客户 12 / 2026-12-18\n出库类型\n成品出库\n计划出库日\n生成出库计划\n库位预安排\n计划出库日\n仓库\n按仓库名称选择\n库位\n按库位名称选择\n\n先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。\n\n经办人\n保存库位安排",
+      "fields": [
+        [
+          "发货计划",
+          null,
+          "outbound-plan-shipment-id",
+          "search",
+          false,
+          "SP-R7P752 / UIQA530 测试客户 12 / 2026-12-18"
+        ],
+        [
+          "出库类型",
+          null,
+          "outbound-plan-type",
+          "search",
+          false,
+          "成品出库"
+        ],
+        [
+          "计划出库日",
+          null,
+          "outbound-plan-date",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "计划出库日",
+          null,
+          "outbound-schedule-date",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "仓库",
+          "仓库",
+          "outbound-warehouse-id",
+          "search",
+          false,
+          "按仓库名称选择"
+        ],
+        [
+          "库位",
+          "库位",
+          "outbound-location-id",
+          "search",
+          true,
+          "按库位名称选择"
+        ],
+        [
+          "经办人",
+          null,
+          "outbound-operator-name",
+          "text",
+          false,
+          ""
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "生成出库计划",
+          false,
+          "submit"
+        ],
+        [
+          "保存库位安排",
+          true,
+          "submit"
+        ]
+      ]
+    },
+    "note": [
+      "已生成出库计划 OP-SP-R7P752"
+    ],
+    "after": {
+      "route": "/warehouse/outbound-plans?q=SP-R7P752&type=finished_goods_outbound&source=shipment_plan&customer=1f299946-59ac-4fdb-98dc-c5b2d9141d74&source_id=bd0f4a38-90a9-470d-ab7b-6f1458113169",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n出库计划\n64\n出库计划\n1\n待安排\n1\n已排库位\n0\n待出库数量\n21.00\n发货来源\n1\n已生成出库计划 OP-SP-R7P752\n出库计划\n计划搜索\n出库状态\n全部状态\n出库类型\n成品出库\n来源类型\n发货计划\n客户\nUIQA530 测试客户 12\n来源单\nSP-R7P752\n查询\n生成/排库位\n计划号\t状态\t类型\t来源单\t客户\t计划出库日\t数量\t入口\n\n计划号\n\t\n状态\n\t\n类型\n\t\n来源单\n\t\n客户\n\t\n计划出库日\n\t\n数量\n\t\n入口\n\nOP-SP-R7P752\t待安排\t成品出库\tSP-R7P752\tUIQA530 测试客户 12\t2026-12-18\t21.00\t\n查看详情\n共 1 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "64",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "生成/排库位",
+          false
+        ],
+        [
+          "OP-SP-R7P752",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "计划号",
+            "状态",
+            "类型",
+            "来源单",
+            "客户",
+            "计划出库日",
+            "数量",
+            "入口"
+          ],
+          "rows": [
+            "OP-SP-R7P752 待安排 成品出库 SP-R7P752 UIQA530 测试客户 12 2026-12-18 21.00 查看详情"
+          ],
+          "pager": "共 1 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "shot": "screenshots/op-11-1440.png",
+    "sp": "SP-R7P752",
+    "line": "OP-SP-R7P752 待安排 成品出库 SP-R7P752 UIQA530 测试客户 12 2026-12-18 21.00 查看详情",
+    "check": [
+      "OP-SP-2EFUKA 待安排 成品出库 SP-2EFUKA UIQA530 测试客户 03 2026-12-18 12.00 查看详情",
+      "OP-SP-4UMZYZ 待安排 成品出库 SP-4UMZYZ UIQA530 测试客户 08 2026-12-18 17.00 查看详情",
+      "OP-SP-57E9J4 待安排 成品出库 SP-57E9J4 UIQA530 测试客户 02 2026-12-18 11.00 查看详情",
+      "OP-SP-DVAZ2K 待安排 成品出库 SP-DVAZ2K UIQA530 测试客户 07 2026-12-18 16.00 查看详情",
+      "OP-SP-E3S5WZ 待安排 成品出库 SP-E3S5WZ UIQA530 测试客户 01 2026-12-18 10.00 查看详情",
+      "OP-SP-EC3HG7 待安排 成品出库 SP-EC3HG7 UIQA530 测试客户 04 2026-12-18 13.00 查看详情",
+      "OP-SP-G8P827 待安排 成品出库 SP-G8P827 UIQA530 测试客户 10 2026-12-18 19.00 查看详情",
+      "OP-SP-HMZF9H 待安排 成品出库 SP-HMZF9H UIQA530 测试客户 09 2026-12-18 18.00 查看详情",
+      "OP-SP-MND8H3 待安排 成品出库 SP-MND8H3 UIQA530 测试客户 05 2026-12-18 14.00 查看详情",
+      "OP-SP-R3NQK3 待安排 成品出库 SP-R3NQK3 UIQA530 测试客户 11 2026-12-18 20.00 查看详情",
+      "OP-SP-R7P752 待安排 成品出库 SP-R7P752 UIQA530 测试客户 12 2026-12-18 21.00 查看详情",
+      "OP-SP-ZHMZR9 待安排 成品出库 SP-ZHMZR9 UIQA530 测试客户 06 2026-12-18 15.00 查看详情"
+    ],
+    "op": "OP-SP-R7P752",
+    "done": true
+  },
+  {
+    "i": 12,
+    "code": "EC-UQDDDX",
+    "token": "UIQA530-EC-13",
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:13:52.569Z",
+    "view": [
+      1440,
+      900
+    ],
+    "route": "/warehouse/outbound-plans",
+    "form": {
+      "text": "出库计划生成和排库位\n计划生成和排库位\n从发货计划生成\n发货计划\nSP-X6TTHZ / UIQA530 测试客户 13 / 2026-12-18\nSP-X6TTHZ / UIQA530 测试客户 13 / 2026-12-18\n出库类型\n成品出库\n计划出库日\n生成出库计划\n库位预安排\n计划出库日\n仓库\n按仓库名称选择\n库位\n按库位名称选择\n\n先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。\n\n经办人\n保存库位安排",
+      "fields": [
+        [
+          "发货计划",
+          null,
+          "outbound-plan-shipment-id",
+          "search",
+          false,
+          "SP-X6TTHZ / UIQA530 测试客户 13 / 2026-12-18"
+        ],
+        [
+          "出库类型",
+          null,
+          "outbound-plan-type",
+          "search",
+          false,
+          "成品出库"
+        ],
+        [
+          "计划出库日",
+          null,
+          "outbound-plan-date",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "计划出库日",
+          null,
+          "outbound-schedule-date",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "仓库",
+          "仓库",
+          "outbound-warehouse-id",
+          "search",
+          false,
+          "按仓库名称选择"
+        ],
+        [
+          "库位",
+          "库位",
+          "outbound-location-id",
+          "search",
+          true,
+          "按库位名称选择"
+        ],
+        [
+          "经办人",
+          null,
+          "outbound-operator-name",
+          "text",
+          false,
+          ""
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "生成出库计划",
+          false,
+          "submit"
+        ],
+        [
+          "保存库位安排",
+          true,
+          "submit"
+        ]
+      ]
+    },
+    "note": [
+      "已生成出库计划 OP-SP-X6TTHZ"
+    ],
+    "after": {
+      "route": "/warehouse/outbound-plans?q=SP-X6TTHZ&type=finished_goods_outbound&source=shipment_plan&customer=d0b32307-ed0a-4ffb-a09c-95e21160db9b&source_id=8ab7cdcb-2479-4a00-87c2-7af3a2789212",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n出库计划\n64\n出库计划\n1\n待安排\n1\n已排库位\n0\n待出库数量\n22.00\n发货来源\n1\n已生成出库计划 OP-SP-X6TTHZ\n出库计划\n计划搜索\n出库状态\n全部状态\n出库类型\n成品出库\n来源类型\n发货计划\n客户\nUIQA530 测试客户 13\n来源单\nSP-X6TTHZ\n查询\n生成/排库位\n计划号\t状态\t类型\t来源单\t客户\t计划出库日\t数量\t入口\n\n计划号\n\t\n状态\n\t\n类型\n\t\n来源单\n\t\n客户\n\t\n计划出库日\n\t\n数量\n\t\n入口\n\nOP-SP-X6TTHZ\t待安排\t成品出库\tSP-X6TTHZ\tUIQA530 测试客户 13\t2026-12-18\t22.00\t\n查看详情\n共 1 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "64",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "生成/排库位",
+          false
+        ],
+        [
+          "OP-SP-X6TTHZ",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "计划号",
+            "状态",
+            "类型",
+            "来源单",
+            "客户",
+            "计划出库日",
+            "数量",
+            "入口"
+          ],
+          "rows": [
+            "OP-SP-X6TTHZ 待安排 成品出库 SP-X6TTHZ UIQA530 测试客户 13 2026-12-18 22.00 查看详情"
+          ],
+          "pager": "共 1 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "shot": "screenshots/op-12-1440.png",
+    "sp": "SP-X6TTHZ",
+    "line": "OP-SP-X6TTHZ 待安排 成品出库 SP-X6TTHZ UIQA530 测试客户 13 2026-12-18 22.00 查看详情",
+    "check": [
+      "OP-SP-2EFUKA 待安排 成品出库 SP-2EFUKA UIQA530 测试客户 03 2026-12-18 12.00 查看详情",
+      "OP-SP-4UMZYZ 待安排 成品出库 SP-4UMZYZ UIQA530 测试客户 08 2026-12-18 17.00 查看详情",
+      "OP-SP-57E9J4 待安排 成品出库 SP-57E9J4 UIQA530 测试客户 02 2026-12-18 11.00 查看详情",
+      "OP-SP-DVAZ2K 待安排 成品出库 SP-DVAZ2K UIQA530 测试客户 07 2026-12-18 16.00 查看详情",
+      "OP-SP-E3S5WZ 待安排 成品出库 SP-E3S5WZ UIQA530 测试客户 01 2026-12-18 10.00 查看详情",
+      "OP-SP-EC3HG7 待安排 成品出库 SP-EC3HG7 UIQA530 测试客户 04 2026-12-18 13.00 查看详情",
+      "OP-SP-G8P827 待安排 成品出库 SP-G8P827 UIQA530 测试客户 10 2026-12-18 19.00 查看详情",
+      "OP-SP-HMZF9H 待安排 成品出库 SP-HMZF9H UIQA530 测试客户 09 2026-12-18 18.00 查看详情",
+      "OP-SP-MND8H3 待安排 成品出库 SP-MND8H3 UIQA530 测试客户 05 2026-12-18 14.00 查看详情",
+      "OP-SP-R3NQK3 待安排 成品出库 SP-R3NQK3 UIQA530 测试客户 11 2026-12-18 20.00 查看详情",
+      "OP-SP-R7P752 待安排 成品出库 SP-R7P752 UIQA530 测试客户 12 2026-12-18 21.00 查看详情",
+      "OP-SP-X6TTHZ 待安排 成品出库 SP-X6TTHZ UIQA530 测试客户 13 2026-12-18 22.00 查看详情",
+      "OP-SP-ZHMZR9 待安排 成品出库 SP-ZHMZR9 UIQA530 测试客户 06 2026-12-18 15.00 查看详情"
+    ],
+    "op": "OP-SP-X6TTHZ",
+    "done": true
+  },
+  {
+    "i": 13,
+    "code": "EC-QXFJQ8",
+    "token": "UIQA530-EC-14",
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:13:55.577Z",
+    "view": [
+      1440,
+      900
+    ],
+    "route": "/warehouse/outbound-plans",
+    "form": {
+      "text": "出库计划生成和排库位\n计划生成和排库位\n从发货计划生成\n发货计划\nSP-R37WVJ / UIQA530 测试客户 14 / 2026-12-18\nSP-R37WVJ / UIQA530 测试客户 14 / 2026-12-18\n出库类型\n成品出库\n计划出库日\n生成出库计划\n库位预安排\n计划出库日\n仓库\n按仓库名称选择\n库位\n按库位名称选择\n\n先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。\n\n经办人\n保存库位安排",
+      "fields": [
+        [
+          "发货计划",
+          null,
+          "outbound-plan-shipment-id",
+          "search",
+          false,
+          "SP-R37WVJ / UIQA530 测试客户 14 / 2026-12-18"
+        ],
+        [
+          "出库类型",
+          null,
+          "outbound-plan-type",
+          "search",
+          false,
+          "成品出库"
+        ],
+        [
+          "计划出库日",
+          null,
+          "outbound-plan-date",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "计划出库日",
+          null,
+          "outbound-schedule-date",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "仓库",
+          "仓库",
+          "outbound-warehouse-id",
+          "search",
+          false,
+          "按仓库名称选择"
+        ],
+        [
+          "库位",
+          "库位",
+          "outbound-location-id",
+          "search",
+          true,
+          "按库位名称选择"
+        ],
+        [
+          "经办人",
+          null,
+          "outbound-operator-name",
+          "text",
+          false,
+          ""
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "生成出库计划",
+          false,
+          "submit"
+        ],
+        [
+          "保存库位安排",
+          true,
+          "submit"
+        ]
+      ]
+    },
+    "note": [
+      "已生成出库计划 OP-SP-R37WVJ"
+    ],
+    "after": {
+      "route": "/warehouse/outbound-plans?q=SP-R37WVJ&type=finished_goods_outbound&source=shipment_plan&customer=4ed9b943-6455-4805-980e-2b1e86fbeb64&source_id=0006d8a9-b99a-4607-b203-16afce04827d",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n出库计划\n64\n出库计划\n1\n待安排\n1\n已排库位\n0\n待出库数量\n23.00\n发货来源\n1\n已生成出库计划 OP-SP-R37WVJ\n出库计划\n计划搜索\n出库状态\n全部状态\n出库类型\n成品出库\n来源类型\n发货计划\n客户\nUIQA530 测试客户 14\n来源单\nSP-R37WVJ\n查询\n生成/排库位\n计划号\t状态\t类型\t来源单\t客户\t计划出库日\t数量\t入口\n\n计划号\n\t\n状态\n\t\n类型\n\t\n来源单\n\t\n客户\n\t\n计划出库日\n\t\n数量\n\t\n入口\n\nOP-SP-R37WVJ\t待安排\t成品出库\tSP-R37WVJ\tUIQA530 测试客户 14\t2026-12-18\t23.00\t\n查看详情\n共 1 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "64",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "生成/排库位",
+          false
+        ],
+        [
+          "OP-SP-R37WVJ",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "计划号",
+            "状态",
+            "类型",
+            "来源单",
+            "客户",
+            "计划出库日",
+            "数量",
+            "入口"
+          ],
+          "rows": [
+            "OP-SP-R37WVJ 待安排 成品出库 SP-R37WVJ UIQA530 测试客户 14 2026-12-18 23.00 查看详情"
+          ],
+          "pager": "共 1 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "shot": "screenshots/op-13-1440.png",
+    "sp": "SP-R37WVJ",
+    "line": "OP-SP-R37WVJ 待安排 成品出库 SP-R37WVJ UIQA530 测试客户 14 2026-12-18 23.00 查看详情",
+    "check": [
+      "OP-SP-2EFUKA 待安排 成品出库 SP-2EFUKA UIQA530 测试客户 03 2026-12-18 12.00 查看详情",
+      "OP-SP-4UMZYZ 待安排 成品出库 SP-4UMZYZ UIQA530 测试客户 08 2026-12-18 17.00 查看详情",
+      "OP-SP-57E9J4 待安排 成品出库 SP-57E9J4 UIQA530 测试客户 02 2026-12-18 11.00 查看详情",
+      "OP-SP-DVAZ2K 待安排 成品出库 SP-DVAZ2K UIQA530 测试客户 07 2026-12-18 16.00 查看详情",
+      "OP-SP-E3S5WZ 待安排 成品出库 SP-E3S5WZ UIQA530 测试客户 01 2026-12-18 10.00 查看详情",
+      "OP-SP-EC3HG7 待安排 成品出库 SP-EC3HG7 UIQA530 测试客户 04 2026-12-18 13.00 查看详情",
+      "OP-SP-G8P827 待安排 成品出库 SP-G8P827 UIQA530 测试客户 10 2026-12-18 19.00 查看详情",
+      "OP-SP-HMZF9H 待安排 成品出库 SP-HMZF9H UIQA530 测试客户 09 2026-12-18 18.00 查看详情",
+      "OP-SP-MND8H3 待安排 成品出库 SP-MND8H3 UIQA530 测试客户 05 2026-12-18 14.00 查看详情",
+      "OP-SP-R37WVJ 待安排 成品出库 SP-R37WVJ UIQA530 测试客户 14 2026-12-18 23.00 查看详情",
+      "OP-SP-R3NQK3 待安排 成品出库 SP-R3NQK3 UIQA530 测试客户 11 2026-12-18 20.00 查看详情",
+      "OP-SP-R7P752 待安排 成品出库 SP-R7P752 UIQA530 测试客户 12 2026-12-18 21.00 查看详情",
+      "OP-SP-X6TTHZ 待安排 成品出库 SP-X6TTHZ UIQA530 测试客户 13 2026-12-18 22.00 查看详情",
+      "OP-SP-ZHMZR9 待安排 成品出库 SP-ZHMZR9 UIQA530 测试客户 06 2026-12-18 15.00 查看详情"
+    ],
+    "op": "OP-SP-R37WVJ",
+    "done": true
+  },
+  {
+    "i": 14,
+    "code": "EC-858N8K",
+    "token": "UIQA530-EC-15",
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:13:58.812Z",
+    "view": [
+      1440,
+      900
+    ],
+    "route": "/warehouse/outbound-plans",
+    "form": {
+      "text": "出库计划生成和排库位\n计划生成和排库位\n从发货计划生成\n发货计划\nSP-U4482H / UIQA530 测试客户 15 / 2026-12-18\nSP-U4482H / UIQA530 测试客户 15 / 2026-12-18\n出库类型\n成品出库\n计划出库日\n生成出库计划\n库位预安排\n计划出库日\n仓库\n按仓库名称选择\n库位\n按库位名称选择\n\n先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。\n\n经办人\n保存库位安排",
+      "fields": [
+        [
+          "发货计划",
+          null,
+          "outbound-plan-shipment-id",
+          "search",
+          false,
+          "SP-U4482H / UIQA530 测试客户 15 / 2026-12-18"
+        ],
+        [
+          "出库类型",
+          null,
+          "outbound-plan-type",
+          "search",
+          false,
+          "成品出库"
+        ],
+        [
+          "计划出库日",
+          null,
+          "outbound-plan-date",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "计划出库日",
+          null,
+          "outbound-schedule-date",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "仓库",
+          "仓库",
+          "outbound-warehouse-id",
+          "search",
+          false,
+          "按仓库名称选择"
+        ],
+        [
+          "库位",
+          "库位",
+          "outbound-location-id",
+          "search",
+          true,
+          "按库位名称选择"
+        ],
+        [
+          "经办人",
+          null,
+          "outbound-operator-name",
+          "text",
+          false,
+          ""
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "生成出库计划",
+          false,
+          "submit"
+        ],
+        [
+          "保存库位安排",
+          true,
+          "submit"
+        ]
+      ]
+    },
+    "note": [
+      "已生成出库计划 OP-SP-U4482H"
+    ],
+    "after": {
+      "route": "/warehouse/outbound-plans?q=SP-U4482H&type=finished_goods_outbound&source=shipment_plan&customer=c7cac58f-423e-472d-b914-36eb54d0cce6&source_id=dad720f3-bc46-4065-8f4b-c38afdd29a0e",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n出库计划\n64\n出库计划\n1\n待安排\n1\n已排库位\n0\n待出库数量\n24.00\n发货来源\n1\n已生成出库计划 OP-SP-U4482H\n出库计划\n计划搜索\n出库状态\n全部状态\n出库类型\n成品出库\n来源类型\n发货计划\n客户\nUIQA530 测试客户 15\n来源单\nSP-U4482H\n查询\n生成/排库位\n计划号\t状态\t类型\t来源单\t客户\t计划出库日\t数量\t入口\n\n计划号\n\t\n状态\n\t\n类型\n\t\n来源单\n\t\n客户\n\t\n计划出库日\n\t\n数量\n\t\n入口\n\nOP-SP-U4482H\t待安排\t成品出库\tSP-U4482H\tUIQA530 测试客户 15\t2026-12-18\t24.00\t\n查看详情\n共 1 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "64",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "生成/排库位",
+          false
+        ],
+        [
+          "OP-SP-U4482H",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "计划号",
+            "状态",
+            "类型",
+            "来源单",
+            "客户",
+            "计划出库日",
+            "数量",
+            "入口"
+          ],
+          "rows": [
+            "OP-SP-U4482H 待安排 成品出库 SP-U4482H UIQA530 测试客户 15 2026-12-18 24.00 查看详情"
+          ],
+          "pager": "共 1 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "shot": "screenshots/op-14-1440.png",
+    "sp": "SP-U4482H",
+    "line": "OP-SP-U4482H 待安排 成品出库 SP-U4482H UIQA530 测试客户 15 2026-12-18 24.00 查看详情",
+    "check": [
+      "OP-SP-2EFUKA 待安排 成品出库 SP-2EFUKA UIQA530 测试客户 03 2026-12-18 12.00 查看详情",
+      "OP-SP-4UMZYZ 待安排 成品出库 SP-4UMZYZ UIQA530 测试客户 08 2026-12-18 17.00 查看详情",
+      "OP-SP-57E9J4 待安排 成品出库 SP-57E9J4 UIQA530 测试客户 02 2026-12-18 11.00 查看详情",
+      "OP-SP-DVAZ2K 待安排 成品出库 SP-DVAZ2K UIQA530 测试客户 07 2026-12-18 16.00 查看详情",
+      "OP-SP-E3S5WZ 待安排 成品出库 SP-E3S5WZ UIQA530 测试客户 01 2026-12-18 10.00 查看详情",
+      "OP-SP-EC3HG7 待安排 成品出库 SP-EC3HG7 UIQA530 测试客户 04 2026-12-18 13.00 查看详情",
+      "OP-SP-G8P827 待安排 成品出库 SP-G8P827 UIQA530 测试客户 10 2026-12-18 19.00 查看详情",
+      "OP-SP-HMZF9H 待安排 成品出库 SP-HMZF9H UIQA530 测试客户 09 2026-12-18 18.00 查看详情",
+      "OP-SP-MND8H3 待安排 成品出库 SP-MND8H3 UIQA530 测试客户 05 2026-12-18 14.00 查看详情",
+      "OP-SP-R37WVJ 待安排 成品出库 SP-R37WVJ UIQA530 测试客户 14 2026-12-18 23.00 查看详情",
+      "OP-SP-R3NQK3 待安排 成品出库 SP-R3NQK3 UIQA530 测试客户 11 2026-12-18 20.00 查看详情",
+      "OP-SP-R7P752 待安排 成品出库 SP-R7P752 UIQA530 测试客户 12 2026-12-18 21.00 查看详情",
+      "OP-SP-U4482H 待安排 成品出库 SP-U4482H UIQA530 测试客户 15 2026-12-18 24.00 查看详情",
+      "OP-SP-X6TTHZ 待安排 成品出库 SP-X6TTHZ UIQA530 测试客户 13 2026-12-18 22.00 查看详情",
+      "OP-SP-ZHMZR9 待安排 成品出库 SP-ZHMZR9 UIQA530 测试客户 06 2026-12-18 15.00 查看详情"
+    ],
+    "op": "OP-SP-U4482H",
+    "done": true
+  },
+  {
+    "i": 15,
+    "code": "EC-VB2ZHU",
+    "token": "UIQA530-EC-16",
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:14:02.049Z",
+    "view": [
+      1440,
+      900
+    ],
+    "route": "/warehouse/outbound-plans",
+    "form": {
+      "text": "出库计划生成和排库位\n计划生成和排库位\n从发货计划生成\n发货计划\nSP-A75N36 / UIQA530 测试客户 16 / 2026-12-18\nSP-A75N36 / UIQA530 测试客户 16 / 2026-12-18\n出库类型\n成品出库\n计划出库日\n生成出库计划\n库位预安排\n计划出库日\n仓库\n按仓库名称选择\n库位\n按库位名称选择\n\n先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。\n\n经办人\n保存库位安排",
+      "fields": [
+        [
+          "发货计划",
+          null,
+          "outbound-plan-shipment-id",
+          "search",
+          false,
+          "SP-A75N36 / UIQA530 测试客户 16 / 2026-12-18"
+        ],
+        [
+          "出库类型",
+          null,
+          "outbound-plan-type",
+          "search",
+          false,
+          "成品出库"
+        ],
+        [
+          "计划出库日",
+          null,
+          "outbound-plan-date",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "计划出库日",
+          null,
+          "outbound-schedule-date",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "仓库",
+          "仓库",
+          "outbound-warehouse-id",
+          "search",
+          false,
+          "按仓库名称选择"
+        ],
+        [
+          "库位",
+          "库位",
+          "outbound-location-id",
+          "search",
+          true,
+          "按库位名称选择"
+        ],
+        [
+          "经办人",
+          null,
+          "outbound-operator-name",
+          "text",
+          false,
+          ""
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "生成出库计划",
+          false,
+          "submit"
+        ],
+        [
+          "保存库位安排",
+          true,
+          "submit"
+        ]
+      ]
+    },
+    "note": [
+      "已生成出库计划 OP-SP-A75N36"
+    ],
+    "after": {
+      "route": "/warehouse/outbound-plans?q=SP-A75N36&type=finished_goods_outbound&source=shipment_plan&customer=4c680721-dcd9-45f5-9b13-b8270cab10bc&source_id=e0876535-7d51-4e50-b3a0-355a85e2f6b3",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n出库计划\n64\n出库计划\n1\n待安排\n1\n已排库位\n0\n待出库数量\n25.00\n发货来源\n1\n已生成出库计划 OP-SP-A75N36\n出库计划\n计划搜索\n出库状态\n全部状态\n出库类型\n成品出库\n来源类型\n发货计划\n客户\nUIQA530 测试客户 16\n来源单\nSP-A75N36\n查询\n生成/排库位\n计划号\t状态\t类型\t来源单\t客户\t计划出库日\t数量\t入口\n\n计划号\n\t\n状态\n\t\n类型\n\t\n来源单\n\t\n客户\n\t\n计划出库日\n\t\n数量\n\t\n入口\n\nOP-SP-A75N36\t待安排\t成品出库\tSP-A75N36\tUIQA530 测试客户 16\t2026-12-18\t25.00\t\n查看详情\n共 1 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "64",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "生成/排库位",
+          false
+        ],
+        [
+          "OP-SP-A75N36",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "计划号",
+            "状态",
+            "类型",
+            "来源单",
+            "客户",
+            "计划出库日",
+            "数量",
+            "入口"
+          ],
+          "rows": [
+            "OP-SP-A75N36 待安排 成品出库 SP-A75N36 UIQA530 测试客户 16 2026-12-18 25.00 查看详情"
+          ],
+          "pager": "共 1 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "shot": "screenshots/op-15-1440.png",
+    "sp": "SP-A75N36",
+    "line": "OP-SP-A75N36 待安排 成品出库 SP-A75N36 UIQA530 测试客户 16 2026-12-18 25.00 查看详情",
+    "check": [
+      "OP-SP-2EFUKA 待安排 成品出库 SP-2EFUKA UIQA530 测试客户 03 2026-12-18 12.00 查看详情",
+      "OP-SP-4UMZYZ 待安排 成品出库 SP-4UMZYZ UIQA530 测试客户 08 2026-12-18 17.00 查看详情",
+      "OP-SP-57E9J4 待安排 成品出库 SP-57E9J4 UIQA530 测试客户 02 2026-12-18 11.00 查看详情",
+      "OP-SP-A75N36 待安排 成品出库 SP-A75N36 UIQA530 测试客户 16 2026-12-18 25.00 查看详情",
+      "OP-SP-DVAZ2K 待安排 成品出库 SP-DVAZ2K UIQA530 测试客户 07 2026-12-18 16.00 查看详情",
+      "OP-SP-E3S5WZ 待安排 成品出库 SP-E3S5WZ UIQA530 测试客户 01 2026-12-18 10.00 查看详情",
+      "OP-SP-EC3HG7 待安排 成品出库 SP-EC3HG7 UIQA530 测试客户 04 2026-12-18 13.00 查看详情",
+      "OP-SP-G8P827 待安排 成品出库 SP-G8P827 UIQA530 测试客户 10 2026-12-18 19.00 查看详情",
+      "OP-SP-HMZF9H 待安排 成品出库 SP-HMZF9H UIQA530 测试客户 09 2026-12-18 18.00 查看详情",
+      "OP-SP-MND8H3 待安排 成品出库 SP-MND8H3 UIQA530 测试客户 05 2026-12-18 14.00 查看详情",
+      "OP-SP-R37WVJ 待安排 成品出库 SP-R37WVJ UIQA530 测试客户 14 2026-12-18 23.00 查看详情",
+      "OP-SP-R3NQK3 待安排 成品出库 SP-R3NQK3 UIQA530 测试客户 11 2026-12-18 20.00 查看详情",
+      "OP-SP-R7P752 待安排 成品出库 SP-R7P752 UIQA530 测试客户 12 2026-12-18 21.00 查看详情",
+      "OP-SP-U4482H 待安排 成品出库 SP-U4482H UIQA530 测试客户 15 2026-12-18 24.00 查看详情",
+      "OP-SP-X6TTHZ 待安排 成品出库 SP-X6TTHZ UIQA530 测试客户 13 2026-12-18 22.00 查看详情",
+      "OP-SP-ZHMZR9 待安排 成品出库 SP-ZHMZR9 UIQA530 测试客户 06 2026-12-18 15.00 查看详情"
+    ],
+    "op": "OP-SP-A75N36",
+    "done": true
+  },
+  {
+    "i": 16,
+    "code": "EC-2FPFG8",
+    "token": "UIQA530-EC-17",
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:14:05.100Z",
+    "view": [
+      1440,
+      900
+    ],
+    "route": "/warehouse/outbound-plans",
+    "form": {
+      "text": "出库计划生成和排库位\n计划生成和排库位\n从发货计划生成\n发货计划\nSP-JA8WMC / UIQA530 测试客户 17 / 2026-12-18\nSP-JA8WMC / UIQA530 测试客户 17 / 2026-12-18\n出库类型\n成品出库\n计划出库日\n生成出库计划\n库位预安排\n计划出库日\n仓库\n按仓库名称选择\n库位\n按库位名称选择\n\n先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。\n\n经办人\n保存库位安排",
+      "fields": [
+        [
+          "发货计划",
+          null,
+          "outbound-plan-shipment-id",
+          "search",
+          false,
+          "SP-JA8WMC / UIQA530 测试客户 17 / 2026-12-18"
+        ],
+        [
+          "出库类型",
+          null,
+          "outbound-plan-type",
+          "search",
+          false,
+          "成品出库"
+        ],
+        [
+          "计划出库日",
+          null,
+          "outbound-plan-date",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "计划出库日",
+          null,
+          "outbound-schedule-date",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "仓库",
+          "仓库",
+          "outbound-warehouse-id",
+          "search",
+          false,
+          "按仓库名称选择"
+        ],
+        [
+          "库位",
+          "库位",
+          "outbound-location-id",
+          "search",
+          true,
+          "按库位名称选择"
+        ],
+        [
+          "经办人",
+          null,
+          "outbound-operator-name",
+          "text",
+          false,
+          ""
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "生成出库计划",
+          false,
+          "submit"
+        ],
+        [
+          "保存库位安排",
+          true,
+          "submit"
+        ]
+      ]
+    },
+    "note": [
+      "已生成出库计划 OP-SP-JA8WMC"
+    ],
+    "after": {
+      "route": "/warehouse/outbound-plans?q=SP-JA8WMC&type=finished_goods_outbound&source=shipment_plan&customer=e4f4f6c2-a570-4e57-89f9-36baf964e271&source_id=6513df63-720b-49bc-bd5b-d669df9c6fae",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n出库计划\n64\n出库计划\n1\n待安排\n1\n已排库位\n0\n待出库数量\n26.00\n发货来源\n1\n已生成出库计划 OP-SP-JA8WMC\n出库计划\n计划搜索\n出库状态\n全部状态\n出库类型\n成品出库\n来源类型\n发货计划\n客户\nUIQA530 测试客户 17\n来源单\nSP-JA8WMC\n查询\n生成/排库位\n计划号\t状态\t类型\t来源单\t客户\t计划出库日\t数量\t入口\n\n计划号\n\t\n状态\n\t\n类型\n\t\n来源单\n\t\n客户\n\t\n计划出库日\n\t\n数量\n\t\n入口\n\nOP-SP-JA8WMC\t待安排\t成品出库\tSP-JA8WMC\tUIQA530 测试客户 17\t2026-12-18\t26.00\t\n查看详情\n共 1 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "64",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "生成/排库位",
+          false
+        ],
+        [
+          "OP-SP-JA8WMC",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "计划号",
+            "状态",
+            "类型",
+            "来源单",
+            "客户",
+            "计划出库日",
+            "数量",
+            "入口"
+          ],
+          "rows": [
+            "OP-SP-JA8WMC 待安排 成品出库 SP-JA8WMC UIQA530 测试客户 17 2026-12-18 26.00 查看详情"
+          ],
+          "pager": "共 1 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "shot": "screenshots/op-16-1440.png",
+    "sp": "SP-JA8WMC",
+    "line": "OP-SP-JA8WMC 待安排 成品出库 SP-JA8WMC UIQA530 测试客户 17 2026-12-18 26.00 查看详情",
+    "check": [
+      "OP-SP-2EFUKA 待安排 成品出库 SP-2EFUKA UIQA530 测试客户 03 2026-12-18 12.00 查看详情",
+      "OP-SP-4UMZYZ 待安排 成品出库 SP-4UMZYZ UIQA530 测试客户 08 2026-12-18 17.00 查看详情",
+      "OP-SP-57E9J4 待安排 成品出库 SP-57E9J4 UIQA530 测试客户 02 2026-12-18 11.00 查看详情",
+      "OP-SP-A75N36 待安排 成品出库 SP-A75N36 UIQA530 测试客户 16 2026-12-18 25.00 查看详情",
+      "OP-SP-DVAZ2K 待安排 成品出库 SP-DVAZ2K UIQA530 测试客户 07 2026-12-18 16.00 查看详情",
+      "OP-SP-E3S5WZ 待安排 成品出库 SP-E3S5WZ UIQA530 测试客户 01 2026-12-18 10.00 查看详情",
+      "OP-SP-EC3HG7 待安排 成品出库 SP-EC3HG7 UIQA530 测试客户 04 2026-12-18 13.00 查看详情",
+      "OP-SP-G8P827 待安排 成品出库 SP-G8P827 UIQA530 测试客户 10 2026-12-18 19.00 查看详情",
+      "OP-SP-HMZF9H 待安排 成品出库 SP-HMZF9H UIQA530 测试客户 09 2026-12-18 18.00 查看详情",
+      "OP-SP-JA8WMC 待安排 成品出库 SP-JA8WMC UIQA530 测试客户 17 2026-12-18 26.00 查看详情",
+      "OP-SP-MND8H3 待安排 成品出库 SP-MND8H3 UIQA530 测试客户 05 2026-12-18 14.00 查看详情",
+      "OP-SP-R37WVJ 待安排 成品出库 SP-R37WVJ UIQA530 测试客户 14 2026-12-18 23.00 查看详情",
+      "OP-SP-R3NQK3 待安排 成品出库 SP-R3NQK3 UIQA530 测试客户 11 2026-12-18 20.00 查看详情",
+      "OP-SP-R7P752 待安排 成品出库 SP-R7P752 UIQA530 测试客户 12 2026-12-18 21.00 查看详情",
+      "OP-SP-U4482H 待安排 成品出库 SP-U4482H UIQA530 测试客户 15 2026-12-18 24.00 查看详情",
+      "OP-SP-X6TTHZ 待安排 成品出库 SP-X6TTHZ UIQA530 测试客户 13 2026-12-18 22.00 查看详情",
+      "OP-SP-ZHMZR9 待安排 成品出库 SP-ZHMZR9 UIQA530 测试客户 06 2026-12-18 15.00 查看详情"
+    ],
+    "op": "OP-SP-JA8WMC",
+    "done": true
+  },
+  {
+    "i": 17,
+    "code": "EC-FYT9VS",
+    "token": "UIQA530-EC-18",
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:14:08.079Z",
+    "view": [
+      1440,
+      900
+    ],
+    "route": "/warehouse/outbound-plans",
+    "form": {
+      "text": "出库计划生成和排库位\n计划生成和排库位\n从发货计划生成\n发货计划\nSP-YWMCP6 / UIQA530 测试客户 18 / 2026-12-18\nSP-YWMCP6 / UIQA530 测试客户 18 / 2026-12-18\n出库类型\n成品出库\n计划出库日\n生成出库计划\n库位预安排\n计划出库日\n仓库\n按仓库名称选择\n库位\n按库位名称选择\n\n先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。\n\n经办人\n保存库位安排",
+      "fields": [
+        [
+          "发货计划",
+          null,
+          "outbound-plan-shipment-id",
+          "search",
+          false,
+          "SP-YWMCP6 / UIQA530 测试客户 18 / 2026-12-18"
+        ],
+        [
+          "出库类型",
+          null,
+          "outbound-plan-type",
+          "search",
+          false,
+          "成品出库"
+        ],
+        [
+          "计划出库日",
+          null,
+          "outbound-plan-date",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "计划出库日",
+          null,
+          "outbound-schedule-date",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "仓库",
+          "仓库",
+          "outbound-warehouse-id",
+          "search",
+          false,
+          "按仓库名称选择"
+        ],
+        [
+          "库位",
+          "库位",
+          "outbound-location-id",
+          "search",
+          true,
+          "按库位名称选择"
+        ],
+        [
+          "经办人",
+          null,
+          "outbound-operator-name",
+          "text",
+          false,
+          ""
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "生成出库计划",
+          false,
+          "submit"
+        ],
+        [
+          "保存库位安排",
+          true,
+          "submit"
+        ]
+      ]
+    },
+    "note": [
+      "已生成出库计划 OP-SP-YWMCP6"
+    ],
+    "after": {
+      "route": "/warehouse/outbound-plans?q=SP-YWMCP6&type=finished_goods_outbound&source=shipment_plan&customer=b9dad120-4e0f-4e61-a566-4a2b9e26de91&source_id=3c6045de-6a25-4b00-b398-39d3d66d4206",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n出库计划\n64\n出库计划\n1\n待安排\n1\n已排库位\n0\n待出库数量\n27.00\n发货来源\n1\n已生成出库计划 OP-SP-YWMCP6\n出库计划\n计划搜索\n出库状态\n全部状态\n出库类型\n成品出库\n来源类型\n发货计划\n客户\nUIQA530 测试客户 18\n来源单\nSP-YWMCP6\n查询\n生成/排库位\n计划号\t状态\t类型\t来源单\t客户\t计划出库日\t数量\t入口\n\n计划号\n\t\n状态\n\t\n类型\n\t\n来源单\n\t\n客户\n\t\n计划出库日\n\t\n数量\n\t\n入口\n\nOP-SP-YWMCP6\t待安排\t成品出库\tSP-YWMCP6\tUIQA530 测试客户 18\t2026-12-18\t27.00\t\n查看详情\n共 1 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "64",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "生成/排库位",
+          false
+        ],
+        [
+          "OP-SP-YWMCP6",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "计划号",
+            "状态",
+            "类型",
+            "来源单",
+            "客户",
+            "计划出库日",
+            "数量",
+            "入口"
+          ],
+          "rows": [
+            "OP-SP-YWMCP6 待安排 成品出库 SP-YWMCP6 UIQA530 测试客户 18 2026-12-18 27.00 查看详情"
+          ],
+          "pager": "共 1 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "shot": "screenshots/op-17-1440.png",
+    "sp": "SP-YWMCP6",
+    "line": "OP-SP-YWMCP6 待安排 成品出库 SP-YWMCP6 UIQA530 测试客户 18 2026-12-18 27.00 查看详情",
+    "check": [
+      "OP-SP-2EFUKA 待安排 成品出库 SP-2EFUKA UIQA530 测试客户 03 2026-12-18 12.00 查看详情",
+      "OP-SP-4UMZYZ 待安排 成品出库 SP-4UMZYZ UIQA530 测试客户 08 2026-12-18 17.00 查看详情",
+      "OP-SP-57E9J4 待安排 成品出库 SP-57E9J4 UIQA530 测试客户 02 2026-12-18 11.00 查看详情",
+      "OP-SP-A75N36 待安排 成品出库 SP-A75N36 UIQA530 测试客户 16 2026-12-18 25.00 查看详情",
+      "OP-SP-DVAZ2K 待安排 成品出库 SP-DVAZ2K UIQA530 测试客户 07 2026-12-18 16.00 查看详情",
+      "OP-SP-E3S5WZ 待安排 成品出库 SP-E3S5WZ UIQA530 测试客户 01 2026-12-18 10.00 查看详情",
+      "OP-SP-EC3HG7 待安排 成品出库 SP-EC3HG7 UIQA530 测试客户 04 2026-12-18 13.00 查看详情",
+      "OP-SP-G8P827 待安排 成品出库 SP-G8P827 UIQA530 测试客户 10 2026-12-18 19.00 查看详情",
+      "OP-SP-HMZF9H 待安排 成品出库 SP-HMZF9H UIQA530 测试客户 09 2026-12-18 18.00 查看详情",
+      "OP-SP-JA8WMC 待安排 成品出库 SP-JA8WMC UIQA530 测试客户 17 2026-12-18 26.00 查看详情",
+      "OP-SP-MND8H3 待安排 成品出库 SP-MND8H3 UIQA530 测试客户 05 2026-12-18 14.00 查看详情",
+      "OP-SP-R37WVJ 待安排 成品出库 SP-R37WVJ UIQA530 测试客户 14 2026-12-18 23.00 查看详情",
+      "OP-SP-R3NQK3 待安排 成品出库 SP-R3NQK3 UIQA530 测试客户 11 2026-12-18 20.00 查看详情",
+      "OP-SP-R7P752 待安排 成品出库 SP-R7P752 UIQA530 测试客户 12 2026-12-18 21.00 查看详情",
+      "OP-SP-U4482H 待安排 成品出库 SP-U4482H UIQA530 测试客户 15 2026-12-18 24.00 查看详情",
+      "OP-SP-X6TTHZ 待安排 成品出库 SP-X6TTHZ UIQA530 测试客户 13 2026-12-18 22.00 查看详情",
+      "OP-SP-YWMCP6 待安排 成品出库 SP-YWMCP6 UIQA530 测试客户 18 2026-12-18 27.00 查看详情",
+      "OP-SP-ZHMZR9 待安排 成品出库 SP-ZHMZR9 UIQA530 测试客户 06 2026-12-18 15.00 查看详情"
+    ],
+    "op": "OP-SP-YWMCP6",
+    "done": true
+  },
+  {
+    "i": 18,
+    "code": "EC-M4MYMG",
+    "token": "UIQA530-EC-19",
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:14:11.122Z",
+    "view": [
+      1440,
+      900
+    ],
+    "route": "/warehouse/outbound-plans",
+    "form": {
+      "text": "出库计划生成和排库位\n计划生成和排库位\n从发货计划生成\n发货计划\nSP-RWN87H / UIQA530 测试客户 19 / 2026-12-18\nSP-RWN87H / UIQA530 测试客户 19 / 2026-12-18\n出库类型\n成品出库\n计划出库日\n生成出库计划\n库位预安排\n计划出库日\n仓库\n按仓库名称选择\n库位\n按库位名称选择\n\n先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。\n\n经办人\n保存库位安排",
+      "fields": [
+        [
+          "发货计划",
+          null,
+          "outbound-plan-shipment-id",
+          "search",
+          false,
+          "SP-RWN87H / UIQA530 测试客户 19 / 2026-12-18"
+        ],
+        [
+          "出库类型",
+          null,
+          "outbound-plan-type",
+          "search",
+          false,
+          "成品出库"
+        ],
+        [
+          "计划出库日",
+          null,
+          "outbound-plan-date",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "计划出库日",
+          null,
+          "outbound-schedule-date",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "仓库",
+          "仓库",
+          "outbound-warehouse-id",
+          "search",
+          false,
+          "按仓库名称选择"
+        ],
+        [
+          "库位",
+          "库位",
+          "outbound-location-id",
+          "search",
+          true,
+          "按库位名称选择"
+        ],
+        [
+          "经办人",
+          null,
+          "outbound-operator-name",
+          "text",
+          false,
+          ""
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "生成出库计划",
+          false,
+          "submit"
+        ],
+        [
+          "保存库位安排",
+          true,
+          "submit"
+        ]
+      ]
+    },
+    "note": [
+      "已生成出库计划 OP-SP-RWN87H"
+    ],
+    "after": {
+      "route": "/warehouse/outbound-plans?q=SP-RWN87H&type=finished_goods_outbound&source=shipment_plan&customer=efcd0212-1d09-4649-986d-805c9b7c7034&source_id=94f9f64c-9d2d-4512-b31a-aa6822f655af",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n出库计划\n64\n出库计划\n1\n待安排\n1\n已排库位\n0\n待出库数量\n28.00\n发货来源\n1\n已生成出库计划 OP-SP-RWN87H\n出库计划\n计划搜索\n出库状态\n全部状态\n出库类型\n成品出库\n来源类型\n发货计划\n客户\nUIQA530 测试客户 19\n来源单\nSP-RWN87H\n查询\n生成/排库位\n计划号\t状态\t类型\t来源单\t客户\t计划出库日\t数量\t入口\n\n计划号\n\t\n状态\n\t\n类型\n\t\n来源单\n\t\n客户\n\t\n计划出库日\n\t\n数量\n\t\n入口\n\nOP-SP-RWN87H\t待安排\t成品出库\tSP-RWN87H\tUIQA530 测试客户 19\t2026-12-18\t28.00\t\n查看详情\n共 1 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "64",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "生成/排库位",
+          false
+        ],
+        [
+          "OP-SP-RWN87H",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "计划号",
+            "状态",
+            "类型",
+            "来源单",
+            "客户",
+            "计划出库日",
+            "数量",
+            "入口"
+          ],
+          "rows": [
+            "OP-SP-RWN87H 待安排 成品出库 SP-RWN87H UIQA530 测试客户 19 2026-12-18 28.00 查看详情"
+          ],
+          "pager": "共 1 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "shot": "screenshots/op-18-1440.png",
+    "sp": "SP-RWN87H",
+    "line": "OP-SP-RWN87H 待安排 成品出库 SP-RWN87H UIQA530 测试客户 19 2026-12-18 28.00 查看详情",
+    "check": [
+      "OP-SP-2EFUKA 待安排 成品出库 SP-2EFUKA UIQA530 测试客户 03 2026-12-18 12.00 查看详情",
+      "OP-SP-4UMZYZ 待安排 成品出库 SP-4UMZYZ UIQA530 测试客户 08 2026-12-18 17.00 查看详情",
+      "OP-SP-57E9J4 待安排 成品出库 SP-57E9J4 UIQA530 测试客户 02 2026-12-18 11.00 查看详情",
+      "OP-SP-A75N36 待安排 成品出库 SP-A75N36 UIQA530 测试客户 16 2026-12-18 25.00 查看详情",
+      "OP-SP-DVAZ2K 待安排 成品出库 SP-DVAZ2K UIQA530 测试客户 07 2026-12-18 16.00 查看详情",
+      "OP-SP-E3S5WZ 待安排 成品出库 SP-E3S5WZ UIQA530 测试客户 01 2026-12-18 10.00 查看详情",
+      "OP-SP-EC3HG7 待安排 成品出库 SP-EC3HG7 UIQA530 测试客户 04 2026-12-18 13.00 查看详情",
+      "OP-SP-G8P827 待安排 成品出库 SP-G8P827 UIQA530 测试客户 10 2026-12-18 19.00 查看详情",
+      "OP-SP-HMZF9H 待安排 成品出库 SP-HMZF9H UIQA530 测试客户 09 2026-12-18 18.00 查看详情",
+      "OP-SP-JA8WMC 待安排 成品出库 SP-JA8WMC UIQA530 测试客户 17 2026-12-18 26.00 查看详情",
+      "OP-SP-MND8H3 待安排 成品出库 SP-MND8H3 UIQA530 测试客户 05 2026-12-18 14.00 查看详情",
+      "OP-SP-R37WVJ 待安排 成品出库 SP-R37WVJ UIQA530 测试客户 14 2026-12-18 23.00 查看详情",
+      "OP-SP-R3NQK3 待安排 成品出库 SP-R3NQK3 UIQA530 测试客户 11 2026-12-18 20.00 查看详情",
+      "OP-SP-R7P752 待安排 成品出库 SP-R7P752 UIQA530 测试客户 12 2026-12-18 21.00 查看详情",
+      "OP-SP-RWN87H 待安排 成品出库 SP-RWN87H UIQA530 测试客户 19 2026-12-18 28.00 查看详情",
+      "OP-SP-U4482H 待安排 成品出库 SP-U4482H UIQA530 测试客户 15 2026-12-18 24.00 查看详情",
+      "OP-SP-X6TTHZ 待安排 成品出库 SP-X6TTHZ UIQA530 测试客户 13 2026-12-18 22.00 查看详情",
+      "OP-SP-YWMCP6 待安排 成品出库 SP-YWMCP6 UIQA530 测试客户 18 2026-12-18 27.00 查看详情",
+      "OP-SP-ZHMZR9 待安排 成品出库 SP-ZHMZR9 UIQA530 测试客户 06 2026-12-18 15.00 查看详情"
+    ],
+    "op": "OP-SP-RWN87H",
+    "done": true
+  },
+  {
+    "i": 19,
+    "code": "EC-M7M6EB",
+    "token": "UIQA530-EC-20",
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:14:14.116Z",
+    "view": [
+      1440,
+      900
+    ],
+    "route": "/warehouse/outbound-plans",
+    "form": {
+      "text": "出库计划生成和排库位\n计划生成和排库位\n从发货计划生成\n发货计划\nSP-9HDSMZ / UIQA530 测试客户 20 / 2026-12-18\nSP-9HDSMZ / UIQA530 测试客户 20 / 2026-12-18\n出库类型\n成品出库\n计划出库日\n生成出库计划\n库位预安排\n计划出库日\n仓库\n按仓库名称选择\n库位\n按库位名称选择\n\n先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。\n\n经办人\n保存库位安排",
+      "fields": [
+        [
+          "发货计划",
+          null,
+          "outbound-plan-shipment-id",
+          "search",
+          false,
+          "SP-9HDSMZ / UIQA530 测试客户 20 / 2026-12-18"
+        ],
+        [
+          "出库类型",
+          null,
+          "outbound-plan-type",
+          "search",
+          false,
+          "成品出库"
+        ],
+        [
+          "计划出库日",
+          null,
+          "outbound-plan-date",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "计划出库日",
+          null,
+          "outbound-schedule-date",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "仓库",
+          "仓库",
+          "outbound-warehouse-id",
+          "search",
+          false,
+          "按仓库名称选择"
+        ],
+        [
+          "库位",
+          "库位",
+          "outbound-location-id",
+          "search",
+          true,
+          "按库位名称选择"
+        ],
+        [
+          "经办人",
+          null,
+          "outbound-operator-name",
+          "text",
+          false,
+          ""
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "生成出库计划",
+          false,
+          "submit"
+        ],
+        [
+          "保存库位安排",
+          true,
+          "submit"
+        ]
+      ]
+    },
+    "note": [
+      "已生成出库计划 OP-SP-9HDSMZ"
+    ],
+    "after": {
+      "route": "/warehouse/outbound-plans?q=SP-9HDSMZ&type=finished_goods_outbound&source=shipment_plan&customer=101af511-600b-4ce7-807d-ccd3a685582d&source_id=e6c7f996-e85e-4e7d-b8be-2bdef1b3fdbe",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n出库计划\n64\n出库计划\n1\n待安排\n1\n已排库位\n0\n待出库数量\n29.00\n发货来源\n1\n已生成出库计划 OP-SP-9HDSMZ\n出库计划\n计划搜索\n出库状态\n全部状态\n出库类型\n成品出库\n来源类型\n发货计划\n客户\nUIQA530 测试客户 20\n来源单\nSP-9HDSMZ\n查询\n生成/排库位\n计划号\t状态\t类型\t来源单\t客户\t计划出库日\t数量\t入口\n\n计划号\n\t\n状态\n\t\n类型\n\t\n来源单\n\t\n客户\n\t\n计划出库日\n\t\n数量\n\t\n入口\n\nOP-SP-9HDSMZ\t待安排\t成品出库\tSP-9HDSMZ\tUIQA530 测试客户 20\t2026-12-18\t29.00\t\n查看详情\n共 1 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "64",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "生成/排库位",
+          false
+        ],
+        [
+          "OP-SP-9HDSMZ",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "计划号",
+            "状态",
+            "类型",
+            "来源单",
+            "客户",
+            "计划出库日",
+            "数量",
+            "入口"
+          ],
+          "rows": [
+            "OP-SP-9HDSMZ 待安排 成品出库 SP-9HDSMZ UIQA530 测试客户 20 2026-12-18 29.00 查看详情"
+          ],
+          "pager": "共 1 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "shot": "screenshots/op-19-1440.png",
+    "sp": "SP-9HDSMZ",
+    "line": "OP-SP-9HDSMZ 待安排 成品出库 SP-9HDSMZ UIQA530 测试客户 20 2026-12-18 29.00 查看详情",
+    "check": [
+      "OP-SP-2EFUKA 待安排 成品出库 SP-2EFUKA UIQA530 测试客户 03 2026-12-18 12.00 查看详情",
+      "OP-SP-4UMZYZ 待安排 成品出库 SP-4UMZYZ UIQA530 测试客户 08 2026-12-18 17.00 查看详情",
+      "OP-SP-57E9J4 待安排 成品出库 SP-57E9J4 UIQA530 测试客户 02 2026-12-18 11.00 查看详情",
+      "OP-SP-9HDSMZ 待安排 成品出库 SP-9HDSMZ UIQA530 测试客户 20 2026-12-18 29.00 查看详情",
+      "OP-SP-A75N36 待安排 成品出库 SP-A75N36 UIQA530 测试客户 16 2026-12-18 25.00 查看详情",
+      "OP-SP-DVAZ2K 待安排 成品出库 SP-DVAZ2K UIQA530 测试客户 07 2026-12-18 16.00 查看详情",
+      "OP-SP-E3S5WZ 待安排 成品出库 SP-E3S5WZ UIQA530 测试客户 01 2026-12-18 10.00 查看详情",
+      "OP-SP-EC3HG7 待安排 成品出库 SP-EC3HG7 UIQA530 测试客户 04 2026-12-18 13.00 查看详情",
+      "OP-SP-G8P827 待安排 成品出库 SP-G8P827 UIQA530 测试客户 10 2026-12-18 19.00 查看详情",
+      "OP-SP-HMZF9H 待安排 成品出库 SP-HMZF9H UIQA530 测试客户 09 2026-12-18 18.00 查看详情",
+      "OP-SP-JA8WMC 待安排 成品出库 SP-JA8WMC UIQA530 测试客户 17 2026-12-18 26.00 查看详情",
+      "OP-SP-MND8H3 待安排 成品出库 SP-MND8H3 UIQA530 测试客户 05 2026-12-18 14.00 查看详情",
+      "OP-SP-R37WVJ 待安排 成品出库 SP-R37WVJ UIQA530 测试客户 14 2026-12-18 23.00 查看详情",
+      "OP-SP-R3NQK3 待安排 成品出库 SP-R3NQK3 UIQA530 测试客户 11 2026-12-18 20.00 查看详情",
+      "OP-SP-R7P752 待安排 成品出库 SP-R7P752 UIQA530 测试客户 12 2026-12-18 21.00 查看详情",
+      "OP-SP-RWN87H 待安排 成品出库 SP-RWN87H UIQA530 测试客户 19 2026-12-18 28.00 查看详情",
+      "OP-SP-U4482H 待安排 成品出库 SP-U4482H UIQA530 测试客户 15 2026-12-18 24.00 查看详情",
+      "OP-SP-X6TTHZ 待安排 成品出库 SP-X6TTHZ UIQA530 测试客户 13 2026-12-18 22.00 查看详情",
+      "OP-SP-YWMCP6 待安排 成品出库 SP-YWMCP6 UIQA530 测试客户 18 2026-12-18 27.00 查看详情",
+      "OP-SP-ZHMZR9 待安排 成品出库 SP-ZHMZR9 UIQA530 测试客户 06 2026-12-18 15.00 查看详情"
+    ],
+    "op": "OP-SP-9HDSMZ",
+    "done": true
+  },
+  {
+    "i": 20,
+    "code": "EC-CVEUJZ",
+    "token": "UIQA530-EC-21",
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:14:17.146Z",
+    "view": [
+      1440,
+      900
+    ],
+    "route": "/warehouse/outbound-plans",
+    "form": {
+      "text": "出库计划生成和排库位\n计划生成和排库位\n从发货计划生成\n发货计划\nSP-JG7DDW / UIQA530 测试客户 21 / 2026-12-18\nSP-JG7DDW / UIQA530 测试客户 21 / 2026-12-18\n出库类型\n成品出库\n计划出库日\n生成出库计划\n库位预安排\n计划出库日\n仓库\n按仓库名称选择\n库位\n按库位名称选择\n\n先选择仓库，再选择对应库位；清空或切换仓库后需重新选择库位。\n\n经办人\n保存库位安排",
+      "fields": [
+        [
+          "发货计划",
+          null,
+          "outbound-plan-shipment-id",
+          "search",
+          false,
+          "SP-JG7DDW / UIQA530 测试客户 21 / 2026-12-18"
+        ],
+        [
+          "出库类型",
+          null,
+          "outbound-plan-type",
+          "search",
+          false,
+          "成品出库"
+        ],
+        [
+          "计划出库日",
+          null,
+          "outbound-plan-date",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "计划出库日",
+          null,
+          "outbound-schedule-date",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "仓库",
+          "仓库",
+          "outbound-warehouse-id",
+          "search",
+          false,
+          "按仓库名称选择"
+        ],
+        [
+          "库位",
+          "库位",
+          "outbound-location-id",
+          "search",
+          true,
+          "按库位名称选择"
+        ],
+        [
+          "经办人",
+          null,
+          "outbound-operator-name",
+          "text",
+          false,
+          ""
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "生成出库计划",
+          false,
+          "submit"
+        ],
+        [
+          "保存库位安排",
+          true,
+          "submit"
+        ]
+      ]
+    },
+    "note": [
+      "已生成出库计划 OP-SP-JG7DDW"
+    ],
+    "after": {
+      "route": "/warehouse/outbound-plans?q=SP-JG7DDW&type=finished_goods_outbound&source=shipment_plan&customer=f22f2ce2-bc77-4aba-891a-245289a863df&source_id=2eefa34d-0abc-47d9-bcaa-63ba0ff90d77",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n出库计划\n64\n出库计划\n1\n待安排\n1\n已排库位\n0\n待出库数量\n30.00\n发货来源\n1\n已生成出库计划 OP-SP-JG7DDW\n出库计划\n计划搜索\n出库状态\n全部状态\n出库类型\n成品出库\n来源类型\n发货计划\n客户\nUIQA530 测试客户 21\n来源单\nSP-JG7DDW\n查询\n生成/排库位\n计划号\t状态\t类型\t来源单\t客户\t计划出库日\t数量\t入口\n\n计划号\n\t\n状态\n\t\n类型\n\t\n来源单\n\t\n客户\n\t\n计划出库日\n\t\n数量\n\t\n入口\n\nOP-SP-JG7DDW\t待安排\t成品出库\tSP-JG7DDW\tUIQA530 测试客户 21\t2026-12-18\t30.00\t\n查看详情\n共 1 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "64",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "生成/排库位",
+          false
+        ],
+        [
+          "OP-SP-JG7DDW",
+          false
+        ],
+        [
+          "查看详情",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "计划号",
+            "状态",
+            "类型",
+            "来源单",
+            "客户",
+            "计划出库日",
+            "数量",
+            "入口"
+          ],
+          "rows": [
+            "OP-SP-JG7DDW 待安排 成品出库 SP-JG7DDW UIQA530 测试客户 21 2026-12-18 30.00 查看详情"
+          ],
+          "pager": "共 1 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "shot": "screenshots/op-20-1440.png",
+    "sp": "SP-JG7DDW",
+    "line": "OP-SP-JG7DDW 待安排 成品出库 SP-JG7DDW UIQA530 测试客户 21 2026-12-18 30.00 查看详情",
+    "check": [
+      "OP-SP-2EFUKA 待安排 成品出库 SP-2EFUKA UIQA530 测试客户 03 2026-12-18 12.00 查看详情",
+      "OP-SP-4UMZYZ 待安排 成品出库 SP-4UMZYZ UIQA530 测试客户 08 2026-12-18 17.00 查看详情",
+      "OP-SP-57E9J4 待安排 成品出库 SP-57E9J4 UIQA530 测试客户 02 2026-12-18 11.00 查看详情",
+      "OP-SP-9HDSMZ 待安排 成品出库 SP-9HDSMZ UIQA530 测试客户 20 2026-12-18 29.00 查看详情",
+      "OP-SP-A75N36 待安排 成品出库 SP-A75N36 UIQA530 测试客户 16 2026-12-18 25.00 查看详情",
+      "OP-SP-DVAZ2K 待安排 成品出库 SP-DVAZ2K UIQA530 测试客户 07 2026-12-18 16.00 查看详情",
+      "OP-SP-E3S5WZ 待安排 成品出库 SP-E3S5WZ UIQA530 测试客户 01 2026-12-18 10.00 查看详情",
+      "OP-SP-EC3HG7 待安排 成品出库 SP-EC3HG7 UIQA530 测试客户 04 2026-12-18 13.00 查看详情",
+      "OP-SP-G8P827 待安排 成品出库 SP-G8P827 UIQA530 测试客户 10 2026-12-18 19.00 查看详情",
+      "OP-SP-HMZF9H 待安排 成品出库 SP-HMZF9H UIQA530 测试客户 09 2026-12-18 18.00 查看详情",
+      "OP-SP-JA8WMC 待安排 成品出库 SP-JA8WMC UIQA530 测试客户 17 2026-12-18 26.00 查看详情",
+      "OP-SP-JG7DDW 待安排 成品出库 SP-JG7DDW UIQA530 测试客户 21 2026-12-18 30.00 查看详情",
+      "OP-SP-MND8H3 待安排 成品出库 SP-MND8H3 UIQA530 测试客户 05 2026-12-18 14.00 查看详情",
+      "OP-SP-R37WVJ 待安排 成品出库 SP-R37WVJ UIQA530 测试客户 14 2026-12-18 23.00 查看详情",
+      "OP-SP-R3NQK3 待安排 成品出库 SP-R3NQK3 UIQA530 测试客户 11 2026-12-18 20.00 查看详情",
+      "OP-SP-R7P752 待安排 成品出库 SP-R7P752 UIQA530 测试客户 12 2026-12-18 21.00 查看详情",
+      "OP-SP-RWN87H 待安排 成品出库 SP-RWN87H UIQA530 测试客户 19 2026-12-18 28.00 查看详情",
+      "OP-SP-U4482H 待安排 成品出库 SP-U4482H UIQA530 测试客户 15 2026-12-18 24.00 查看详情",
+      "OP-SP-X6TTHZ 待安排 成品出库 SP-X6TTHZ UIQA530 测试客户 13 2026-12-18 22.00 查看详情",
+      "OP-SP-YWMCP6 待安排 成品出库 SP-YWMCP6 UIQA530 测试客户 18 2026-12-18 27.00 查看详情",
+      "OP-SP-ZHMZR9 待安排 成品出库 SP-ZHMZR9 UIQA530 测试客户 06 2026-12-18 15.00 查看详情"
+    ],
+    "op": "OP-SP-JG7DDW",
+    "done": true
+  }
+]

@@ -1,0 +1,198 @@
+{
+  "before": {
+    "url": "http://127.0.0.1:18530/finance/payments/f5a027fc-f1b9-4cad-9a1a-dfe5a98c3d4f?returnTo=%2Ffinance%2Fpayments",
+    "time": "2026-12-18T11:29:20.612Z",
+    "shot": "screenshots/pr-second-1440.png",
+    "info": {
+      "route": "/finance/payments/f5a027fc-f1b9-4cad-9a1a-dfe5a98c3d4f?returnTo=%2Ffinance%2Fpayments",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n付款管理\n66\n付款管理\n付款申请和审批\n当前发票\nUIQA532-INV-02\n状态\n未付款\n已付\nCNY 0.00\n未付\nCNY 67.43\n超付\nCNY 0.00\n付款申请新增\n付款申请号\n供应商发票号\n付款类别\n货款\n申请日期\n申请金额\n币种\n申请备注\n审批人\n选择审批人\n新增付款申请\n付款审批\n审批金额\n审批日期\n审批人\n付款账号\n审批备注\n审批付款\n付款申请列表\n申请号\t状态\t类别\t供应商\t发票号\t申请金额\t已付\n\n申请号\n\t\n状态\n\t\n类别\n\t\n供应商\n\t\n发票号\n\t\n申请金额\n\t\n已付\n\n\n\n暂无数据",
+      "buttons": [
+        [
+          "66",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "付款管理",
+          false
+        ],
+        [
+          "新增付款申请",
+          true
+        ],
+        [
+          "审批付款",
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "申请号",
+            "状态",
+            "类别",
+            "供应商",
+            "发票号",
+            "申请金额",
+            "已付"
+          ],
+          "rows": [],
+          "sorting": 0
+        }
+      ]
+    },
+    "dialog": null
+  },
+  "msg": [
+    "已新增付款申请 PR-MW4N4R",
+    "等待 验收审批员 审批"
+  ],
+  "after": {
+    "url": "http://127.0.0.1:18530/finance/payments/f5a027fc-f1b9-4cad-9a1a-dfe5a98c3d4f?returnTo=%2Ffinance%2Fpayments",
+    "time": "2026-12-18T11:29:23.756Z",
+    "shot": "screenshots/pr-second-made-1440.png",
+    "info": {
+      "route": "/finance/payments/f5a027fc-f1b9-4cad-9a1a-dfe5a98c3d4f?returnTo=%2Ffinance%2Fpayments",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n付款管理\n66\n付款管理\n已新增付款申请 PR-MW4N4R\n付款申请和审批\n当前发票\nUIQA532-INV-02\n状态\n未付款\n已付\nCNY 0.00\n未付\nCNY 67.43\n超付\nCNY 0.00\n付款申请新增\n付款申请号\n供应商发票号\n付款类别\n货款\n申请日期\n申请金额\n币种\n申请备注\n审批人\n选择审批人\n新增付款申请\n付款审批\n审批金额\n审批日期\n审批人\n付款账号\n审批备注\n审批付款\n等待 验收审批员 审批\n付款申请列表\n申请号\t状态\t类别\t供应商\t发票号\t申请金额\t已付\n\n申请号\n\t\n状态\n\t\n类别\n\t\n供应商\n\t\n发票号\n\t\n申请金额\n\t\n已付\n\nPR-MW4N4R\t待审批\t货款\tUIQA530 测试供应商 02\tUIQA532-INV-02\tCNY 67.43\tCNY 0.00",
+      "buttons": [
+        [
+          "66",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "付款管理",
+          false
+        ],
+        [
+          "新增付款申请",
+          true
+        ],
+        [
+          "审批付款",
+          true
+        ],
+        [
+          "PR-MW4N4R",
+          false
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "申请号",
+            "状态",
+            "类别",
+            "供应商",
+            "发票号",
+            "申请金额",
+            "已付"
+          ],
+          "rows": [
+            "PR-MW4N4R 待审批 货款 UIQA530 测试供应商 02 UIQA532-INV-02 CNY 67.43 CNY 0.00"
+          ],
+          "sorting": 0
+        }
+      ]
+    },
+    "dialog": null
+  },
+  "report": {
+    "url": "http://127.0.0.1:18530/finance/reports",
+    "time": "2026-12-18T11:29:25.114Z",
+    "shot": "screenshots/rpt-status-1440.png",
+    "info": {
+      "route": "/finance/reports",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n财务报表\n66\n财务统计报表\n起始日期\n结束日期\n币种\n供应商\n状态\n全部\n查询\n导出 CSV\n水单使用明细\n银行水单汇总\n货款支付情况\n费用支付情况\n报关回单催收\n申报退税统计\n付款单号\t日期\t供应商\t发票号\t申请金额\t已付\t未付\t状态\t下钻\n\n付款单号\n\t\n日期\n\t\n供应商\n\t\n发票号\n\t\n申请金额\n\t\n已付\n\t\n未付\n\t\n状态\n\t\n下钻\n\nPR-MW4N4R\t2026-12-18\tUIQA530 测试供应商 02\tUIQA532-INV-02\tCNY 67.43\tCNY 0.00\tCNY 67.43\t待审批\t\n来 源\n\nPR-YTC3HZ\t2026-12-18\tUIQA530 测试供应商 01\tUIQA532-INV-01\tCNY 61.20\tCNY 61.20\tCNY 0.00\t已审批\t\n来 源",
+      "buttons": [
+        [
+          "66",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "导出 CSV",
+          false
+        ],
+        [
+          "水单使用明细",
+          false
+        ],
+        [
+          "银行水单汇总",
+          false
+        ],
+        [
+          "货款支付情况",
+          false
+        ],
+        [
+          "费用支付情况",
+          false
+        ],
+        [
+          "报关回单催收",
+          false
+        ],
+        [
+          "申报退税统计",
+          false
+        ],
+        [
+          "来 源",
+          false
+        ],
+        [
+          "来 源",
+          false
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "付款单号",
+            "日期",
+            "供应商",
+            "发票号",
+            "申请金额",
+            "已付",
+            "未付",
+            "状态",
+            "下钻"
+          ],
+          "rows": [
+            "PR-MW4N4R 2026-12-18 UIQA530 测试供应商 02 UIQA532-INV-02 CNY 67.43 CNY 0.00 CNY 67.43 待审批 来 源",
+            "PR-YTC3HZ 2026-12-18 UIQA530 测试供应商 01 UIQA532-INV-01 CNY 61.20 CNY 61.20 CNY 0.00 已审批 来 源"
+          ],
+          "sorting": 0
+        }
+      ]
+    },
+    "dialog": null
+  }
+}

@@ -1,0 +1,5463 @@
+[
+  {
+    "i": 0,
+    "code": "PC-FWJFPW",
+    "token": "UIQA530-PC-01",
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:16:23.837Z",
+    "view": [
+      1440,
+      900
+    ],
+    "route": "/finance/payments",
+    "form": {
+      "text": "供应商发票登记\n供应商发票号\n发票日期\n供应商\nUIQA530 测试供应商 01\n开票通知\n输入关键词搜索\n采购合同\nPC-FWJFPW\n发票金额\n币种\n到期日\n备注\n取消\n登记供应商发票",
+      "fields": [
+        [
+          "供应商发票号",
+          null,
+          "supplier-invoice-no",
+          "text",
+          false,
+          "UIQA532-INV-01"
+        ],
+        [
+          "发票日期",
+          null,
+          "",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "供应商",
+          "供应商",
+          "_r_o_",
+          "search",
+          false,
+          "UIQA530 测试供应商 01"
+        ],
+        [
+          "开票通知",
+          "开票通知",
+          "_r_q_",
+          "search",
+          false,
+          "输入关键词搜索"
+        ],
+        [
+          "采购合同",
+          "采购合同",
+          "_r_s_",
+          "search",
+          false,
+          "PC-FWJFPW"
+        ],
+        [
+          "发票金额",
+          null,
+          "",
+          "text",
+          false,
+          "61.20"
+        ],
+        [
+          "币种",
+          null,
+          "",
+          "text",
+          false,
+          "CNY"
+        ],
+        [
+          "到期日",
+          null,
+          "",
+          "date",
+          false,
+          "2027-01-17"
+        ],
+        [
+          "备注",
+          null,
+          "",
+          "text",
+          false,
+          "UIQA532-INV-01 仅模拟，无实际资金流转"
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "取消",
+          false,
+          "button"
+        ],
+        [
+          "登记供应商发票",
+          false,
+          "submit"
+        ]
+      ]
+    },
+    "id": "UIQA532-INV-01",
+    "before": "screenshots/UIQA532-INV-01-form-1440.png",
+    "note": [
+      "已登记供应商发票 UIQA532-INV-01"
+    ],
+    "after": {
+      "route": "/finance/payments",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n付款管理\n65\n已登记供应商发票 UIQA532-INV-01\n供应商发票列表\n发票搜索\n付款状态\n全部状态\n供应商\n输入供应商编号或名称\n采购合同号\n查询\n发票登记\n供应商发票\t状态\t供应商\t采购合同\t发票金额\t已付\t未付\t超付\nUIQA532-INV-01\t未付款\tUIQA530 测试供应商 01\tPC-FWJFPW\tCNY 61.20\tCNY 0.00\tCNY 61.20\t-\n共 1 条\n1\n50 条/页\n应付账款查询\n应付搜索\n应付状态\n全部状态\n供应商\n输入供应商编号或名称\n采购合同号\n查询\n供应商发票\t供应商\t采购合同\t发票金额\t已付款\t应付余额\t超付\t状态\nUIQA532-INV-01\tUIQA530 测试供应商 01\tPC-FWJFPW\tCNY 61.20\tCNY 0.00\tCNY 61.20\t-\t未付款\n共 1 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "65",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "发票登记",
+          false
+        ],
+        [
+          "UIQA532-INV-01",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "供应商发票",
+            "状态",
+            "供应商",
+            "采购合同",
+            "发票金额",
+            "已付",
+            "未付",
+            "超付"
+          ],
+          "rows": [
+            "UIQA532-INV-01 未付款 UIQA530 测试供应商 01 PC-FWJFPW CNY 61.20 CNY 0.00 CNY 61.20 -"
+          ],
+          "pager": "共 1 条\n1\n50 条/页",
+          "sorting": 0
+        },
+        {
+          "heads": [
+            "供应商发票",
+            "供应商",
+            "采购合同",
+            "发票金额",
+            "已付款",
+            "应付余额",
+            "超付",
+            "状态"
+          ],
+          "rows": [
+            "UIQA532-INV-01 UIQA530 测试供应商 01 PC-FWJFPW CNY 61.20 CNY 0.00 CNY 61.20 - 未付款"
+          ],
+          "pager": "共 1 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ],
+      "dialog": "供应商发票登记供应商发票号发票日期供应商UIQA530 测试供应商 01开票通知输入关键词搜索采购合同PC-FWJFPW发票金额币种到期日备注取消登记供应商发票"
+    },
+    "shot": "screenshots/UIQA532-INV-01-1440.png",
+    "line": "UIQA532-INV-01 未付款 UIQA530 测试供应商 01 PC-FWJFPW CNY 61.20 CNY 0.00 CNY 61.20 -",
+    "done": true
+  },
+  {
+    "i": 1,
+    "code": "PC-PXXF6Q",
+    "token": "UIQA530-PC-02",
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:16:26.190Z",
+    "view": [
+      1440,
+      900
+    ],
+    "route": "/finance/payments",
+    "form": {
+      "text": "供应商发票登记\n供应商发票号\n发票日期\n供应商\nUIQA530 测试供应商 02\n开票通知\n输入关键词搜索\n采购合同\nPC-PXXF6Q\n发票金额\n币种\n到期日\n备注\n取消\n登记供应商发票",
+      "fields": [
+        [
+          "供应商发票号",
+          null,
+          "supplier-invoice-no",
+          "text",
+          false,
+          "UIQA532-INV-02"
+        ],
+        [
+          "发票日期",
+          null,
+          "",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "供应商",
+          "供应商",
+          "_r_o_",
+          "search",
+          false,
+          "UIQA530 测试供应商 02"
+        ],
+        [
+          "开票通知",
+          "开票通知",
+          "_r_q_",
+          "search",
+          false,
+          "输入关键词搜索"
+        ],
+        [
+          "采购合同",
+          "采购合同",
+          "_r_s_",
+          "search",
+          false,
+          "PC-PXXF6Q"
+        ],
+        [
+          "发票金额",
+          null,
+          "",
+          "text",
+          false,
+          "67.43"
+        ],
+        [
+          "币种",
+          null,
+          "",
+          "text",
+          false,
+          "CNY"
+        ],
+        [
+          "到期日",
+          null,
+          "",
+          "date",
+          false,
+          "2027-01-17"
+        ],
+        [
+          "备注",
+          null,
+          "",
+          "text",
+          false,
+          "UIQA532-INV-02 仅模拟，无实际资金流转"
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "取消",
+          false,
+          "button"
+        ],
+        [
+          "登记供应商发票",
+          false,
+          "submit"
+        ]
+      ]
+    },
+    "id": "UIQA532-INV-02",
+    "note": [
+      "已登记供应商发票 UIQA532-INV-02"
+    ],
+    "after": {
+      "route": "/finance/payments",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n付款管理\n65\n已登记供应商发票 UIQA532-INV-02\n供应商发票列表\n发票搜索\n付款状态\n全部状态\n供应商\n输入供应商编号或名称\n采购合同号\n查询\n发票登记\n供应商发票\t状态\t供应商\t采购合同\t发票金额\t已付\t未付\t超付\nUIQA532-INV-01\t未付款\tUIQA530 测试供应商 01\tPC-FWJFPW\tCNY 61.20\tCNY 0.00\tCNY 61.20\t-\nUIQA532-INV-02\t未付款\tUIQA530 测试供应商 02\tPC-PXXF6Q\tCNY 67.43\tCNY 0.00\tCNY 67.43\t-\n共 2 条\n1\n50 条/页\n应付账款查询\n应付搜索\n应付状态\n全部状态\n供应商\n输入供应商编号或名称\n采购合同号\n查询\n供应商发票\t供应商\t采购合同\t发票金额\t已付款\t应付余额\t超付\t状态\nUIQA532-INV-01\tUIQA530 测试供应商 01\tPC-FWJFPW\tCNY 61.20\tCNY 0.00\tCNY 61.20\t-\t未付款\nUIQA532-INV-02\tUIQA530 测试供应商 02\tPC-PXXF6Q\tCNY 67.43\tCNY 0.00\tCNY 67.43\t-\t未付款\n共 2 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "65",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "发票登记",
+          false
+        ],
+        [
+          "UIQA532-INV-01",
+          false
+        ],
+        [
+          "UIQA532-INV-02",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "供应商发票",
+            "状态",
+            "供应商",
+            "采购合同",
+            "发票金额",
+            "已付",
+            "未付",
+            "超付"
+          ],
+          "rows": [
+            "UIQA532-INV-01 未付款 UIQA530 测试供应商 01 PC-FWJFPW CNY 61.20 CNY 0.00 CNY 61.20 -",
+            "UIQA532-INV-02 未付款 UIQA530 测试供应商 02 PC-PXXF6Q CNY 67.43 CNY 0.00 CNY 67.43 -"
+          ],
+          "pager": "共 2 条\n1\n50 条/页",
+          "sorting": 0
+        },
+        {
+          "heads": [
+            "供应商发票",
+            "供应商",
+            "采购合同",
+            "发票金额",
+            "已付款",
+            "应付余额",
+            "超付",
+            "状态"
+          ],
+          "rows": [
+            "UIQA532-INV-01 UIQA530 测试供应商 01 PC-FWJFPW CNY 61.20 CNY 0.00 CNY 61.20 - 未付款",
+            "UIQA532-INV-02 UIQA530 测试供应商 02 PC-PXXF6Q CNY 67.43 CNY 0.00 CNY 67.43 - 未付款"
+          ],
+          "pager": "共 2 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ],
+      "dialog": "供应商发票登记供应商发票号发票日期供应商UIQA530 测试供应商 02开票通知输入关键词搜索采购合同PC-PXXF6Q发票金额币种到期日备注取消登记供应商发票"
+    },
+    "shot": "screenshots/UIQA532-INV-02-1440.png",
+    "line": "UIQA532-INV-02 未付款 UIQA530 测试供应商 02 PC-PXXF6Q CNY 67.43 CNY 0.00 CNY 67.43 -",
+    "done": true
+  },
+  {
+    "i": 2,
+    "code": "PC-5XG7QQ",
+    "token": "UIQA530-PC-03",
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:16:28.585Z",
+    "view": [
+      1440,
+      900
+    ],
+    "route": "/finance/payments",
+    "form": {
+      "text": "供应商发票登记\n供应商发票号\n发票日期\n供应商\nUIQA530 测试供应商 03\n开票通知\n输入关键词搜索\n采购合同\nPC-5XG7QQ\n发票金额\n币种\n到期日\n备注\n取消\n登记供应商发票",
+      "fields": [
+        [
+          "供应商发票号",
+          null,
+          "supplier-invoice-no",
+          "text",
+          false,
+          "UIQA532-INV-03"
+        ],
+        [
+          "发票日期",
+          null,
+          "",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "供应商",
+          "供应商",
+          "_r_o_",
+          "search",
+          false,
+          "UIQA530 测试供应商 03"
+        ],
+        [
+          "开票通知",
+          "开票通知",
+          "_r_q_",
+          "search",
+          false,
+          "输入关键词搜索"
+        ],
+        [
+          "采购合同",
+          "采购合同",
+          "_r_s_",
+          "search",
+          false,
+          "PC-5XG7QQ"
+        ],
+        [
+          "发票金额",
+          null,
+          "",
+          "text",
+          false,
+          "73.68"
+        ],
+        [
+          "币种",
+          null,
+          "",
+          "text",
+          false,
+          "CNY"
+        ],
+        [
+          "到期日",
+          null,
+          "",
+          "date",
+          false,
+          "2027-01-17"
+        ],
+        [
+          "备注",
+          null,
+          "",
+          "text",
+          false,
+          "UIQA532-INV-03 仅模拟，无实际资金流转"
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "取消",
+          false,
+          "button"
+        ],
+        [
+          "登记供应商发票",
+          false,
+          "submit"
+        ]
+      ]
+    },
+    "id": "UIQA532-INV-03",
+    "note": [
+      "已登记供应商发票 UIQA532-INV-03"
+    ],
+    "after": {
+      "route": "/finance/payments",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n付款管理\n65\n已登记供应商发票 UIQA532-INV-03\n供应商发票列表\n发票搜索\n付款状态\n全部状态\n供应商\n输入供应商编号或名称\n采购合同号\n查询\n发票登记\n供应商发票\t状态\t供应商\t采购合同\t发票金额\t已付\t未付\t超付\nUIQA532-INV-01\t未付款\tUIQA530 测试供应商 01\tPC-FWJFPW\tCNY 61.20\tCNY 0.00\tCNY 61.20\t-\nUIQA532-INV-02\t未付款\tUIQA530 测试供应商 02\tPC-PXXF6Q\tCNY 67.43\tCNY 0.00\tCNY 67.43\t-\nUIQA532-INV-03\t未付款\tUIQA530 测试供应商 03\tPC-5XG7QQ\tCNY 73.68\tCNY 0.00\tCNY 73.68\t-\n共 3 条\n1\n50 条/页\n应付账款查询\n应付搜索\n应付状态\n全部状态\n供应商\n输入供应商编号或名称\n采购合同号\n查询\n供应商发票\t供应商\t采购合同\t发票金额\t已付款\t应付余额\t超付\t状态\nUIQA532-INV-01\tUIQA530 测试供应商 01\tPC-FWJFPW\tCNY 61.20\tCNY 0.00\tCNY 61.20\t-\t未付款\nUIQA532-INV-02\tUIQA530 测试供应商 02\tPC-PXXF6Q\tCNY 67.43\tCNY 0.00\tCNY 67.43\t-\t未付款\nUIQA532-INV-03\tUIQA530 测试供应商 03\tPC-5XG7QQ\tCNY 73.68\tCNY 0.00\tCNY 73.68\t-\t未付款\n共 3 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "65",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "发票登记",
+          false
+        ],
+        [
+          "UIQA532-INV-01",
+          false
+        ],
+        [
+          "UIQA532-INV-02",
+          false
+        ],
+        [
+          "UIQA532-INV-03",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "供应商发票",
+            "状态",
+            "供应商",
+            "采购合同",
+            "发票金额",
+            "已付",
+            "未付",
+            "超付"
+          ],
+          "rows": [
+            "UIQA532-INV-01 未付款 UIQA530 测试供应商 01 PC-FWJFPW CNY 61.20 CNY 0.00 CNY 61.20 -",
+            "UIQA532-INV-02 未付款 UIQA530 测试供应商 02 PC-PXXF6Q CNY 67.43 CNY 0.00 CNY 67.43 -",
+            "UIQA532-INV-03 未付款 UIQA530 测试供应商 03 PC-5XG7QQ CNY 73.68 CNY 0.00 CNY 73.68 -"
+          ],
+          "pager": "共 3 条\n1\n50 条/页",
+          "sorting": 0
+        },
+        {
+          "heads": [
+            "供应商发票",
+            "供应商",
+            "采购合同",
+            "发票金额",
+            "已付款",
+            "应付余额",
+            "超付",
+            "状态"
+          ],
+          "rows": [
+            "UIQA532-INV-01 UIQA530 测试供应商 01 PC-FWJFPW CNY 61.20 CNY 0.00 CNY 61.20 - 未付款",
+            "UIQA532-INV-02 UIQA530 测试供应商 02 PC-PXXF6Q CNY 67.43 CNY 0.00 CNY 67.43 - 未付款",
+            "UIQA532-INV-03 UIQA530 测试供应商 03 PC-5XG7QQ CNY 73.68 CNY 0.00 CNY 73.68 - 未付款"
+          ],
+          "pager": "共 3 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ],
+      "dialog": "供应商发票登记供应商发票号发票日期供应商UIQA530 测试供应商 03开票通知输入关键词搜索采购合同PC-5XG7QQ发票金额币种到期日备注取消登记供应商发票"
+    },
+    "shot": "screenshots/UIQA532-INV-03-1440.png",
+    "line": "UIQA532-INV-03 未付款 UIQA530 测试供应商 03 PC-5XG7QQ CNY 73.68 CNY 0.00 CNY 73.68 -",
+    "done": true
+  },
+  {
+    "i": 3,
+    "code": "PC-BBCMSM",
+    "token": "UIQA530-PC-04",
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:16:30.946Z",
+    "view": [
+      1440,
+      900
+    ],
+    "route": "/finance/payments",
+    "form": {
+      "text": "供应商发票登记\n供应商发票号\n发票日期\n供应商\nUIQA530 测试供应商 04\n开票通知\n输入关键词搜索\n采购合同\nPC-BBCMSM\n发票金额\n币种\n到期日\n备注\n取消\n登记供应商发票",
+      "fields": [
+        [
+          "供应商发票号",
+          null,
+          "supplier-invoice-no",
+          "text",
+          false,
+          "UIQA532-INV-04"
+        ],
+        [
+          "发票日期",
+          null,
+          "",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "供应商",
+          "供应商",
+          "_r_o_",
+          "search",
+          false,
+          "UIQA530 测试供应商 04"
+        ],
+        [
+          "开票通知",
+          "开票通知",
+          "_r_q_",
+          "search",
+          false,
+          "输入关键词搜索"
+        ],
+        [
+          "采购合同",
+          "采购合同",
+          "_r_s_",
+          "search",
+          false,
+          "PC-BBCMSM"
+        ],
+        [
+          "发票金额",
+          null,
+          "",
+          "text",
+          false,
+          "79.95"
+        ],
+        [
+          "币种",
+          null,
+          "",
+          "text",
+          false,
+          "CNY"
+        ],
+        [
+          "到期日",
+          null,
+          "",
+          "date",
+          false,
+          "2027-01-17"
+        ],
+        [
+          "备注",
+          null,
+          "",
+          "text",
+          false,
+          "UIQA532-INV-04 仅模拟，无实际资金流转"
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "取消",
+          false,
+          "button"
+        ],
+        [
+          "登记供应商发票",
+          false,
+          "submit"
+        ]
+      ]
+    },
+    "id": "UIQA532-INV-04",
+    "note": [
+      "已登记供应商发票 UIQA532-INV-04"
+    ],
+    "after": {
+      "route": "/finance/payments",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n付款管理\n65\n已登记供应商发票 UIQA532-INV-04\n供应商发票列表\n发票搜索\n付款状态\n全部状态\n供应商\n输入供应商编号或名称\n采购合同号\n查询\n发票登记\n供应商发票\t状态\t供应商\t采购合同\t发票金额\t已付\t未付\t超付\nUIQA532-INV-01\t未付款\tUIQA530 测试供应商 01\tPC-FWJFPW\tCNY 61.20\tCNY 0.00\tCNY 61.20\t-\nUIQA532-INV-02\t未付款\tUIQA530 测试供应商 02\tPC-PXXF6Q\tCNY 67.43\tCNY 0.00\tCNY 67.43\t-\nUIQA532-INV-03\t未付款\tUIQA530 测试供应商 03\tPC-5XG7QQ\tCNY 73.68\tCNY 0.00\tCNY 73.68\t-\nUIQA532-INV-04\t未付款\tUIQA530 测试供应商 04\tPC-BBCMSM\tCNY 79.95\tCNY 0.00\tCNY 79.95\t-\n共 4 条\n1\n50 条/页\n应付账款查询\n应付搜索\n应付状态\n全部状态\n供应商\n输入供应商编号或名称\n采购合同号\n查询\n供应商发票\t供应商\t采购合同\t发票金额\t已付款\t应付余额\t超付\t状态\nUIQA532-INV-01\tUIQA530 测试供应商 01\tPC-FWJFPW\tCNY 61.20\tCNY 0.00\tCNY 61.20\t-\t未付款\nUIQA532-INV-02\tUIQA530 测试供应商 02\tPC-PXXF6Q\tCNY 67.43\tCNY 0.00\tCNY 67.43\t-\t未付款\nUIQA532-INV-03\tUIQA530 测试供应商 03\tPC-5XG7QQ\tCNY 73.68\tCNY 0.00\tCNY 73.68\t-\t未付款\nUIQA532-INV-04\tUIQA530 测试供应商 04\tPC-BBCMSM\tCNY 79.95\tCNY 0.00\tCNY 79.95\t-\t未付款\n共 4 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "65",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "发票登记",
+          false
+        ],
+        [
+          "UIQA532-INV-01",
+          false
+        ],
+        [
+          "UIQA532-INV-02",
+          false
+        ],
+        [
+          "UIQA532-INV-03",
+          false
+        ],
+        [
+          "UIQA532-INV-04",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "供应商发票",
+            "状态",
+            "供应商",
+            "采购合同",
+            "发票金额",
+            "已付",
+            "未付",
+            "超付"
+          ],
+          "rows": [
+            "UIQA532-INV-01 未付款 UIQA530 测试供应商 01 PC-FWJFPW CNY 61.20 CNY 0.00 CNY 61.20 -",
+            "UIQA532-INV-02 未付款 UIQA530 测试供应商 02 PC-PXXF6Q CNY 67.43 CNY 0.00 CNY 67.43 -",
+            "UIQA532-INV-03 未付款 UIQA530 测试供应商 03 PC-5XG7QQ CNY 73.68 CNY 0.00 CNY 73.68 -",
+            "UIQA532-INV-04 未付款 UIQA530 测试供应商 04 PC-BBCMSM CNY 79.95 CNY 0.00 CNY 79.95 -"
+          ],
+          "pager": "共 4 条\n1\n50 条/页",
+          "sorting": 0
+        },
+        {
+          "heads": [
+            "供应商发票",
+            "供应商",
+            "采购合同",
+            "发票金额",
+            "已付款",
+            "应付余额",
+            "超付",
+            "状态"
+          ],
+          "rows": [
+            "UIQA532-INV-01 UIQA530 测试供应商 01 PC-FWJFPW CNY 61.20 CNY 0.00 CNY 61.20 - 未付款",
+            "UIQA532-INV-02 UIQA530 测试供应商 02 PC-PXXF6Q CNY 67.43 CNY 0.00 CNY 67.43 - 未付款",
+            "UIQA532-INV-03 UIQA530 测试供应商 03 PC-5XG7QQ CNY 73.68 CNY 0.00 CNY 73.68 - 未付款",
+            "UIQA532-INV-04 UIQA530 测试供应商 04 PC-BBCMSM CNY 79.95 CNY 0.00 CNY 79.95 - 未付款"
+          ],
+          "pager": "共 4 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ],
+      "dialog": "供应商发票登记供应商发票号发票日期供应商UIQA530 测试供应商 04开票通知输入关键词搜索采购合同PC-BBCMSM发票金额币种到期日备注取消登记供应商发票"
+    },
+    "shot": "screenshots/UIQA532-INV-04-1440.png",
+    "line": "UIQA532-INV-04 未付款 UIQA530 测试供应商 04 PC-BBCMSM CNY 79.95 CNY 0.00 CNY 79.95 -",
+    "done": true
+  },
+  {
+    "i": 4,
+    "code": "PC-GP8QT2",
+    "token": "UIQA530-PC-05",
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:16:33.226Z",
+    "view": [
+      1440,
+      900
+    ],
+    "route": "/finance/payments",
+    "form": {
+      "text": "供应商发票登记\n供应商发票号\n发票日期\n供应商\nUIQA530 测试供应商 05\n开票通知\n输入关键词搜索\n采购合同\nPC-GP8QT2\n发票金额\n币种\n到期日\n备注\n取消\n登记供应商发票",
+      "fields": [
+        [
+          "供应商发票号",
+          null,
+          "supplier-invoice-no",
+          "text",
+          false,
+          "UIQA532-INV-05"
+        ],
+        [
+          "发票日期",
+          null,
+          "",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "供应商",
+          "供应商",
+          "_r_o_",
+          "search",
+          false,
+          "UIQA530 测试供应商 05"
+        ],
+        [
+          "开票通知",
+          "开票通知",
+          "_r_q_",
+          "search",
+          false,
+          "输入关键词搜索"
+        ],
+        [
+          "采购合同",
+          "采购合同",
+          "_r_s_",
+          "search",
+          false,
+          "PC-GP8QT2"
+        ],
+        [
+          "发票金额",
+          null,
+          "",
+          "text",
+          false,
+          "86.24"
+        ],
+        [
+          "币种",
+          null,
+          "",
+          "text",
+          false,
+          "CNY"
+        ],
+        [
+          "到期日",
+          null,
+          "",
+          "date",
+          false,
+          "2027-01-17"
+        ],
+        [
+          "备注",
+          null,
+          "",
+          "text",
+          false,
+          "UIQA532-INV-05 仅模拟，无实际资金流转"
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "取消",
+          false,
+          "button"
+        ],
+        [
+          "登记供应商发票",
+          false,
+          "submit"
+        ]
+      ]
+    },
+    "id": "UIQA532-INV-05",
+    "note": [
+      "已登记供应商发票 UIQA532-INV-05"
+    ],
+    "after": {
+      "route": "/finance/payments",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n付款管理\n65\n已登记供应商发票 UIQA532-INV-05\n供应商发票列表\n发票搜索\n付款状态\n全部状态\n供应商\n输入供应商编号或名称\n采购合同号\n查询\n发票登记\n供应商发票\t状态\t供应商\t采购合同\t发票金额\t已付\t未付\t超付\nUIQA532-INV-01\t未付款\tUIQA530 测试供应商 01\tPC-FWJFPW\tCNY 61.20\tCNY 0.00\tCNY 61.20\t-\nUIQA532-INV-02\t未付款\tUIQA530 测试供应商 02\tPC-PXXF6Q\tCNY 67.43\tCNY 0.00\tCNY 67.43\t-\nUIQA532-INV-03\t未付款\tUIQA530 测试供应商 03\tPC-5XG7QQ\tCNY 73.68\tCNY 0.00\tCNY 73.68\t-\nUIQA532-INV-04\t未付款\tUIQA530 测试供应商 04\tPC-BBCMSM\tCNY 79.95\tCNY 0.00\tCNY 79.95\t-\nUIQA532-INV-05\t未付款\tUIQA530 测试供应商 05\tPC-GP8QT2\tCNY 86.24\tCNY 0.00\tCNY 86.24\t-\n共 5 条\n1\n50 条/页\n应付账款查询\n应付搜索\n应付状态\n全部状态\n供应商\n输入供应商编号或名称\n采购合同号\n查询\n供应商发票\t供应商\t采购合同\t发票金额\t已付款\t应付余额\t超付\t状态\nUIQA532-INV-01\tUIQA530 测试供应商 01\tPC-FWJFPW\tCNY 61.20\tCNY 0.00\tCNY 61.20\t-\t未付款\nUIQA532-INV-02\tUIQA530 测试供应商 02\tPC-PXXF6Q\tCNY 67.43\tCNY 0.00\tCNY 67.43\t-\t未付款\nUIQA532-INV-03\tUIQA530 测试供应商 03\tPC-5XG7QQ\tCNY 73.68\tCNY 0.00\tCNY 73.68\t-\t未付款\nUIQA532-INV-04\tUIQA530 测试供应商 04\tPC-BBCMSM\tCNY 79.95\tCNY 0.00\tCNY 79.95\t-\t未付款\nUIQA532-INV-05\tUIQA530 测试供应商 05\tPC-GP8QT2\tCNY 86.24\tCNY 0.00\tCNY 86.24\t-\t未付款\n共 5 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "65",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "发票登记",
+          false
+        ],
+        [
+          "UIQA532-INV-01",
+          false
+        ],
+        [
+          "UIQA532-INV-02",
+          false
+        ],
+        [
+          "UIQA532-INV-03",
+          false
+        ],
+        [
+          "UIQA532-INV-04",
+          false
+        ],
+        [
+          "UIQA532-INV-05",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "供应商发票",
+            "状态",
+            "供应商",
+            "采购合同",
+            "发票金额",
+            "已付",
+            "未付",
+            "超付"
+          ],
+          "rows": [
+            "UIQA532-INV-01 未付款 UIQA530 测试供应商 01 PC-FWJFPW CNY 61.20 CNY 0.00 CNY 61.20 -",
+            "UIQA532-INV-02 未付款 UIQA530 测试供应商 02 PC-PXXF6Q CNY 67.43 CNY 0.00 CNY 67.43 -",
+            "UIQA532-INV-03 未付款 UIQA530 测试供应商 03 PC-5XG7QQ CNY 73.68 CNY 0.00 CNY 73.68 -",
+            "UIQA532-INV-04 未付款 UIQA530 测试供应商 04 PC-BBCMSM CNY 79.95 CNY 0.00 CNY 79.95 -",
+            "UIQA532-INV-05 未付款 UIQA530 测试供应商 05 PC-GP8QT2 CNY 86.24 CNY 0.00 CNY 86.24 -"
+          ],
+          "pager": "共 5 条\n1\n50 条/页",
+          "sorting": 0
+        },
+        {
+          "heads": [
+            "供应商发票",
+            "供应商",
+            "采购合同",
+            "发票金额",
+            "已付款",
+            "应付余额",
+            "超付",
+            "状态"
+          ],
+          "rows": [
+            "UIQA532-INV-01 UIQA530 测试供应商 01 PC-FWJFPW CNY 61.20 CNY 0.00 CNY 61.20 - 未付款",
+            "UIQA532-INV-02 UIQA530 测试供应商 02 PC-PXXF6Q CNY 67.43 CNY 0.00 CNY 67.43 - 未付款",
+            "UIQA532-INV-03 UIQA530 测试供应商 03 PC-5XG7QQ CNY 73.68 CNY 0.00 CNY 73.68 - 未付款",
+            "UIQA532-INV-04 UIQA530 测试供应商 04 PC-BBCMSM CNY 79.95 CNY 0.00 CNY 79.95 - 未付款",
+            "UIQA532-INV-05 UIQA530 测试供应商 05 PC-GP8QT2 CNY 86.24 CNY 0.00 CNY 86.24 - 未付款"
+          ],
+          "pager": "共 5 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ],
+      "dialog": "供应商发票登记供应商发票号发票日期供应商UIQA530 测试供应商 05开票通知输入关键词搜索采购合同PC-GP8QT2发票金额币种到期日备注取消登记供应商发票"
+    },
+    "shot": "screenshots/UIQA532-INV-05-1440.png",
+    "line": "UIQA532-INV-05 未付款 UIQA530 测试供应商 05 PC-GP8QT2 CNY 86.24 CNY 0.00 CNY 86.24 -",
+    "done": true
+  },
+  {
+    "i": 5,
+    "code": "PC-N2W3UR",
+    "token": "UIQA530-PC-06",
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:16:35.594Z",
+    "view": [
+      1440,
+      900
+    ],
+    "route": "/finance/payments",
+    "form": {
+      "text": "供应商发票登记\n供应商发票号\n发票日期\n供应商\nUIQA530 测试供应商 06\n开票通知\n输入关键词搜索\n采购合同\nPC-N2W3UR\n发票金额\n币种\n到期日\n备注\n取消\n登记供应商发票",
+      "fields": [
+        [
+          "供应商发票号",
+          null,
+          "supplier-invoice-no",
+          "text",
+          false,
+          "UIQA532-INV-06"
+        ],
+        [
+          "发票日期",
+          null,
+          "",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "供应商",
+          "供应商",
+          "_r_o_",
+          "search",
+          false,
+          "UIQA530 测试供应商 06"
+        ],
+        [
+          "开票通知",
+          "开票通知",
+          "_r_q_",
+          "search",
+          false,
+          "输入关键词搜索"
+        ],
+        [
+          "采购合同",
+          "采购合同",
+          "_r_s_",
+          "search",
+          false,
+          "PC-N2W3UR"
+        ],
+        [
+          "发票金额",
+          null,
+          "",
+          "text",
+          false,
+          "92.55"
+        ],
+        [
+          "币种",
+          null,
+          "",
+          "text",
+          false,
+          "CNY"
+        ],
+        [
+          "到期日",
+          null,
+          "",
+          "date",
+          false,
+          "2027-01-17"
+        ],
+        [
+          "备注",
+          null,
+          "",
+          "text",
+          false,
+          "UIQA532-INV-06 仅模拟，无实际资金流转"
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "取消",
+          false,
+          "button"
+        ],
+        [
+          "登记供应商发票",
+          false,
+          "submit"
+        ]
+      ]
+    },
+    "id": "UIQA532-INV-06",
+    "note": [
+      "已登记供应商发票 UIQA532-INV-06"
+    ],
+    "after": {
+      "route": "/finance/payments",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n付款管理\n65\n已登记供应商发票 UIQA532-INV-06\n供应商发票列表\n发票搜索\n付款状态\n全部状态\n供应商\n输入供应商编号或名称\n采购合同号\n查询\n发票登记\n供应商发票\t状态\t供应商\t采购合同\t发票金额\t已付\t未付\t超付\nUIQA532-INV-01\t未付款\tUIQA530 测试供应商 01\tPC-FWJFPW\tCNY 61.20\tCNY 0.00\tCNY 61.20\t-\nUIQA532-INV-02\t未付款\tUIQA530 测试供应商 02\tPC-PXXF6Q\tCNY 67.43\tCNY 0.00\tCNY 67.43\t-\nUIQA532-INV-03\t未付款\tUIQA530 测试供应商 03\tPC-5XG7QQ\tCNY 73.68\tCNY 0.00\tCNY 73.68\t-\nUIQA532-INV-04\t未付款\tUIQA530 测试供应商 04\tPC-BBCMSM\tCNY 79.95\tCNY 0.00\tCNY 79.95\t-\nUIQA532-INV-05\t未付款\tUIQA530 测试供应商 05\tPC-GP8QT2\tCNY 86.24\tCNY 0.00\tCNY 86.24\t-\nUIQA532-INV-06\t未付款\tUIQA530 测试供应商 06\tPC-N2W3UR\tCNY 92.55\tCNY 0.00\tCNY 92.55\t-\n共 6 条\n1\n50 条/页\n应付账款查询\n应付搜索\n应付状态\n全部状态\n供应商\n输入供应商编号或名称\n采购合同号\n查询\n供应商发票\t供应商\t采购合同\t发票金额\t已付款\t应付余额\t超付\t状态\nUIQA532-INV-01\tUIQA530 测试供应商 01\tPC-FWJFPW\tCNY 61.20\tCNY 0.00\tCNY 61.20\t-\t未付款\nUIQA532-INV-02\tUIQA530 测试供应商 02\tPC-PXXF6Q\tCNY 67.43\tCNY 0.00\tCNY 67.43\t-\t未付款\nUIQA532-INV-03\tUIQA530 测试供应商 03\tPC-5XG7QQ\tCNY 73.68\tCNY 0.00\tCNY 73.68\t-\t未付款\nUIQA532-INV-04\tUIQA530 测试供应商 04\tPC-BBCMSM\tCNY 79.95\tCNY 0.00\tCNY 79.95\t-\t未付款\nUIQA532-INV-05\tUIQA530 测试供应商 05\tPC-GP8QT2\tCNY 86.24\tCNY 0.00\tCNY 86.24\t-\t未付款\nUIQA532-INV-06\tUIQA530 测试供应商 06\tPC-N2W3UR\tCNY 92.55\tCNY 0.00\tCNY 92.55\t-\t未付款\n共 6 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "65",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "发票登记",
+          false
+        ],
+        [
+          "UIQA532-INV-01",
+          false
+        ],
+        [
+          "UIQA532-INV-02",
+          false
+        ],
+        [
+          "UIQA532-INV-03",
+          false
+        ],
+        [
+          "UIQA532-INV-04",
+          false
+        ],
+        [
+          "UIQA532-INV-05",
+          false
+        ],
+        [
+          "UIQA532-INV-06",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "供应商发票",
+            "状态",
+            "供应商",
+            "采购合同",
+            "发票金额",
+            "已付",
+            "未付",
+            "超付"
+          ],
+          "rows": [
+            "UIQA532-INV-01 未付款 UIQA530 测试供应商 01 PC-FWJFPW CNY 61.20 CNY 0.00 CNY 61.20 -",
+            "UIQA532-INV-02 未付款 UIQA530 测试供应商 02 PC-PXXF6Q CNY 67.43 CNY 0.00 CNY 67.43 -",
+            "UIQA532-INV-03 未付款 UIQA530 测试供应商 03 PC-5XG7QQ CNY 73.68 CNY 0.00 CNY 73.68 -",
+            "UIQA532-INV-04 未付款 UIQA530 测试供应商 04 PC-BBCMSM CNY 79.95 CNY 0.00 CNY 79.95 -",
+            "UIQA532-INV-05 未付款 UIQA530 测试供应商 05 PC-GP8QT2 CNY 86.24 CNY 0.00 CNY 86.24 -",
+            "UIQA532-INV-06 未付款 UIQA530 测试供应商 06 PC-N2W3UR CNY 92.55 CNY 0.00 CNY 92.55 -"
+          ],
+          "pager": "共 6 条\n1\n50 条/页",
+          "sorting": 0
+        },
+        {
+          "heads": [
+            "供应商发票",
+            "供应商",
+            "采购合同",
+            "发票金额",
+            "已付款",
+            "应付余额",
+            "超付",
+            "状态"
+          ],
+          "rows": [
+            "UIQA532-INV-01 UIQA530 测试供应商 01 PC-FWJFPW CNY 61.20 CNY 0.00 CNY 61.20 - 未付款",
+            "UIQA532-INV-02 UIQA530 测试供应商 02 PC-PXXF6Q CNY 67.43 CNY 0.00 CNY 67.43 - 未付款",
+            "UIQA532-INV-03 UIQA530 测试供应商 03 PC-5XG7QQ CNY 73.68 CNY 0.00 CNY 73.68 - 未付款",
+            "UIQA532-INV-04 UIQA530 测试供应商 04 PC-BBCMSM CNY 79.95 CNY 0.00 CNY 79.95 - 未付款",
+            "UIQA532-INV-05 UIQA530 测试供应商 05 PC-GP8QT2 CNY 86.24 CNY 0.00 CNY 86.24 - 未付款",
+            "UIQA532-INV-06 UIQA530 测试供应商 06 PC-N2W3UR CNY 92.55 CNY 0.00 CNY 92.55 - 未付款"
+          ],
+          "pager": "共 6 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ],
+      "dialog": "供应商发票登记供应商发票号发票日期供应商UIQA530 测试供应商 06开票通知输入关键词搜索采购合同PC-N2W3UR发票金额币种到期日备注取消登记供应商发票"
+    },
+    "shot": "screenshots/UIQA532-INV-06-1440.png",
+    "line": "UIQA532-INV-06 未付款 UIQA530 测试供应商 06 PC-N2W3UR CNY 92.55 CNY 0.00 CNY 92.55 -",
+    "done": true
+  },
+  {
+    "i": 6,
+    "code": "PC-MKS8R5",
+    "token": "UIQA530-PC-07",
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:16:37.973Z",
+    "view": [
+      1440,
+      900
+    ],
+    "route": "/finance/payments",
+    "form": {
+      "text": "供应商发票登记\n供应商发票号\n发票日期\n供应商\nUIQA530 测试供应商 07\n开票通知\n输入关键词搜索\n采购合同\nPC-MKS8R5\n发票金额\n币种\n到期日\n备注\n取消\n登记供应商发票",
+      "fields": [
+        [
+          "供应商发票号",
+          null,
+          "supplier-invoice-no",
+          "text",
+          false,
+          "UIQA532-INV-07"
+        ],
+        [
+          "发票日期",
+          null,
+          "",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "供应商",
+          "供应商",
+          "_r_o_",
+          "search",
+          false,
+          "UIQA530 测试供应商 07"
+        ],
+        [
+          "开票通知",
+          "开票通知",
+          "_r_q_",
+          "search",
+          false,
+          "输入关键词搜索"
+        ],
+        [
+          "采购合同",
+          "采购合同",
+          "_r_s_",
+          "search",
+          false,
+          "PC-MKS8R5"
+        ],
+        [
+          "发票金额",
+          null,
+          "",
+          "text",
+          false,
+          "98.88"
+        ],
+        [
+          "币种",
+          null,
+          "",
+          "text",
+          false,
+          "CNY"
+        ],
+        [
+          "到期日",
+          null,
+          "",
+          "date",
+          false,
+          "2027-01-17"
+        ],
+        [
+          "备注",
+          null,
+          "",
+          "text",
+          false,
+          "UIQA532-INV-07 仅模拟，无实际资金流转"
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "取消",
+          false,
+          "button"
+        ],
+        [
+          "登记供应商发票",
+          false,
+          "submit"
+        ]
+      ]
+    },
+    "id": "UIQA532-INV-07",
+    "note": [
+      "已登记供应商发票 UIQA532-INV-07"
+    ],
+    "after": {
+      "route": "/finance/payments",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n付款管理\n65\n已登记供应商发票 UIQA532-INV-07\n供应商发票列表\n发票搜索\n付款状态\n全部状态\n供应商\n输入供应商编号或名称\n采购合同号\n查询\n发票登记\n供应商发票\t状态\t供应商\t采购合同\t发票金额\t已付\t未付\t超付\nUIQA532-INV-01\t未付款\tUIQA530 测试供应商 01\tPC-FWJFPW\tCNY 61.20\tCNY 0.00\tCNY 61.20\t-\nUIQA532-INV-02\t未付款\tUIQA530 测试供应商 02\tPC-PXXF6Q\tCNY 67.43\tCNY 0.00\tCNY 67.43\t-\nUIQA532-INV-03\t未付款\tUIQA530 测试供应商 03\tPC-5XG7QQ\tCNY 73.68\tCNY 0.00\tCNY 73.68\t-\nUIQA532-INV-04\t未付款\tUIQA530 测试供应商 04\tPC-BBCMSM\tCNY 79.95\tCNY 0.00\tCNY 79.95\t-\nUIQA532-INV-05\t未付款\tUIQA530 测试供应商 05\tPC-GP8QT2\tCNY 86.24\tCNY 0.00\tCNY 86.24\t-\nUIQA532-INV-06\t未付款\tUIQA530 测试供应商 06\tPC-N2W3UR\tCNY 92.55\tCNY 0.00\tCNY 92.55\t-\nUIQA532-INV-07\t未付款\tUIQA530 测试供应商 07\tPC-MKS8R5\tCNY 98.88\tCNY 0.00\tCNY 98.88\t-\n共 7 条\n1\n50 条/页\n应付账款查询\n应付搜索\n应付状态\n全部状态\n供应商\n输入供应商编号或名称\n采购合同号\n查询\n供应商发票\t供应商\t采购合同\t发票金额\t已付款\t应付余额\t超付\t状态\nUIQA532-INV-01\tUIQA530 测试供应商 01\tPC-FWJFPW\tCNY 61.20\tCNY 0.00\tCNY 61.20\t-\t未付款\nUIQA532-INV-02\tUIQA530 测试供应商 02\tPC-PXXF6Q\tCNY 67.43\tCNY 0.00\tCNY 67.43\t-\t未付款\nUIQA532-INV-03\tUIQA530 测试供应商 03\tPC-5XG7QQ\tCNY 73.68\tCNY 0.00\tCNY 73.68\t-\t未付款\nUIQA532-INV-04\tUIQA530 测试供应商 04\tPC-BBCMSM\tCNY 79.95\tCNY 0.00\tCNY 79.95\t-\t未付款\nUIQA532-INV-05\tUIQA530 测试供应商 05\tPC-GP8QT2\tCNY 86.24\tCNY 0.00\tCNY 86.24\t-\t未付款\nUIQA532-INV-06\tUIQA530 测试供应商 06\tPC-N2W3UR\tCNY 92.55\tCNY 0.00\tCNY 92.55\t-\t未付款\nUIQA532-INV-07\tUIQA530 测试供应商 07\tPC-MKS8R5\tCNY 98.88\tCNY 0.00\tCNY 98.88\t-\t未付款\n共 7 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "65",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "发票登记",
+          false
+        ],
+        [
+          "UIQA532-INV-01",
+          false
+        ],
+        [
+          "UIQA532-INV-02",
+          false
+        ],
+        [
+          "UIQA532-INV-03",
+          false
+        ],
+        [
+          "UIQA532-INV-04",
+          false
+        ],
+        [
+          "UIQA532-INV-05",
+          false
+        ],
+        [
+          "UIQA532-INV-06",
+          false
+        ],
+        [
+          "UIQA532-INV-07",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "供应商发票",
+            "状态",
+            "供应商",
+            "采购合同",
+            "发票金额",
+            "已付",
+            "未付",
+            "超付"
+          ],
+          "rows": [
+            "UIQA532-INV-01 未付款 UIQA530 测试供应商 01 PC-FWJFPW CNY 61.20 CNY 0.00 CNY 61.20 -",
+            "UIQA532-INV-02 未付款 UIQA530 测试供应商 02 PC-PXXF6Q CNY 67.43 CNY 0.00 CNY 67.43 -",
+            "UIQA532-INV-03 未付款 UIQA530 测试供应商 03 PC-5XG7QQ CNY 73.68 CNY 0.00 CNY 73.68 -",
+            "UIQA532-INV-04 未付款 UIQA530 测试供应商 04 PC-BBCMSM CNY 79.95 CNY 0.00 CNY 79.95 -",
+            "UIQA532-INV-05 未付款 UIQA530 测试供应商 05 PC-GP8QT2 CNY 86.24 CNY 0.00 CNY 86.24 -",
+            "UIQA532-INV-06 未付款 UIQA530 测试供应商 06 PC-N2W3UR CNY 92.55 CNY 0.00 CNY 92.55 -",
+            "UIQA532-INV-07 未付款 UIQA530 测试供应商 07 PC-MKS8R5 CNY 98.88 CNY 0.00 CNY 98.88 -"
+          ],
+          "pager": "共 7 条\n1\n50 条/页",
+          "sorting": 0
+        },
+        {
+          "heads": [
+            "供应商发票",
+            "供应商",
+            "采购合同",
+            "发票金额",
+            "已付款",
+            "应付余额",
+            "超付",
+            "状态"
+          ],
+          "rows": [
+            "UIQA532-INV-01 UIQA530 测试供应商 01 PC-FWJFPW CNY 61.20 CNY 0.00 CNY 61.20 - 未付款",
+            "UIQA532-INV-02 UIQA530 测试供应商 02 PC-PXXF6Q CNY 67.43 CNY 0.00 CNY 67.43 - 未付款",
+            "UIQA532-INV-03 UIQA530 测试供应商 03 PC-5XG7QQ CNY 73.68 CNY 0.00 CNY 73.68 - 未付款",
+            "UIQA532-INV-04 UIQA530 测试供应商 04 PC-BBCMSM CNY 79.95 CNY 0.00 CNY 79.95 - 未付款",
+            "UIQA532-INV-05 UIQA530 测试供应商 05 PC-GP8QT2 CNY 86.24 CNY 0.00 CNY 86.24 - 未付款",
+            "UIQA532-INV-06 UIQA530 测试供应商 06 PC-N2W3UR CNY 92.55 CNY 0.00 CNY 92.55 - 未付款",
+            "UIQA532-INV-07 UIQA530 测试供应商 07 PC-MKS8R5 CNY 98.88 CNY 0.00 CNY 98.88 - 未付款"
+          ],
+          "pager": "共 7 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ],
+      "dialog": "供应商发票登记供应商发票号发票日期供应商UIQA530 测试供应商 07开票通知输入关键词搜索采购合同PC-MKS8R5发票金额币种到期日备注取消登记供应商发票"
+    },
+    "shot": "screenshots/UIQA532-INV-07-1440.png",
+    "line": "UIQA532-INV-07 未付款 UIQA530 测试供应商 07 PC-MKS8R5 CNY 98.88 CNY 0.00 CNY 98.88 -",
+    "done": true
+  },
+  {
+    "i": 7,
+    "code": "PC-CY8QJB",
+    "token": "UIQA530-PC-08",
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:16:40.383Z",
+    "view": [
+      1440,
+      900
+    ],
+    "route": "/finance/payments",
+    "form": {
+      "text": "供应商发票登记\n供应商发票号\n发票日期\n供应商\nUIQA530 测试供应商 08\n开票通知\n输入关键词搜索\n采购合同\nPC-CY8QJB\n发票金额\n币种\n到期日\n备注\n取消\n登记供应商发票",
+      "fields": [
+        [
+          "供应商发票号",
+          null,
+          "supplier-invoice-no",
+          "text",
+          false,
+          "UIQA532-INV-08"
+        ],
+        [
+          "发票日期",
+          null,
+          "",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "供应商",
+          "供应商",
+          "_r_o_",
+          "search",
+          false,
+          "UIQA530 测试供应商 08"
+        ],
+        [
+          "开票通知",
+          "开票通知",
+          "_r_q_",
+          "search",
+          false,
+          "输入关键词搜索"
+        ],
+        [
+          "采购合同",
+          "采购合同",
+          "_r_s_",
+          "search",
+          false,
+          "PC-CY8QJB"
+        ],
+        [
+          "发票金额",
+          null,
+          "",
+          "text",
+          false,
+          "105.23"
+        ],
+        [
+          "币种",
+          null,
+          "",
+          "text",
+          false,
+          "CNY"
+        ],
+        [
+          "到期日",
+          null,
+          "",
+          "date",
+          false,
+          "2027-01-17"
+        ],
+        [
+          "备注",
+          null,
+          "",
+          "text",
+          false,
+          "UIQA532-INV-08 仅模拟，无实际资金流转"
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "取消",
+          false,
+          "button"
+        ],
+        [
+          "登记供应商发票",
+          false,
+          "submit"
+        ]
+      ]
+    },
+    "id": "UIQA532-INV-08",
+    "note": [
+      "已登记供应商发票 UIQA532-INV-08"
+    ],
+    "after": {
+      "route": "/finance/payments",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n付款管理\n65\n已登记供应商发票 UIQA532-INV-08\n供应商发票列表\n发票搜索\n付款状态\n全部状态\n供应商\n输入供应商编号或名称\n采购合同号\n查询\n发票登记\n供应商发票\t状态\t供应商\t采购合同\t发票金额\t已付\t未付\t超付\nUIQA532-INV-01\t未付款\tUIQA530 测试供应商 01\tPC-FWJFPW\tCNY 61.20\tCNY 0.00\tCNY 61.20\t-\nUIQA532-INV-02\t未付款\tUIQA530 测试供应商 02\tPC-PXXF6Q\tCNY 67.43\tCNY 0.00\tCNY 67.43\t-\nUIQA532-INV-03\t未付款\tUIQA530 测试供应商 03\tPC-5XG7QQ\tCNY 73.68\tCNY 0.00\tCNY 73.68\t-\nUIQA532-INV-04\t未付款\tUIQA530 测试供应商 04\tPC-BBCMSM\tCNY 79.95\tCNY 0.00\tCNY 79.95\t-\nUIQA532-INV-05\t未付款\tUIQA530 测试供应商 05\tPC-GP8QT2\tCNY 86.24\tCNY 0.00\tCNY 86.24\t-\nUIQA532-INV-06\t未付款\tUIQA530 测试供应商 06\tPC-N2W3UR\tCNY 92.55\tCNY 0.00\tCNY 92.55\t-\nUIQA532-INV-07\t未付款\tUIQA530 测试供应商 07\tPC-MKS8R5\tCNY 98.88\tCNY 0.00\tCNY 98.88\t-\nUIQA532-INV-08\t未付款\tUIQA530 测试供应商 08\tPC-CY8QJB\tCNY 105.23\tCNY 0.00\tCNY 105.23\t-\n共 8 条\n1\n50 条/页\n应付账款查询\n应付搜索\n应付状态\n全部状态\n供应商\n输入供应商编号或名称\n采购合同号\n查询\n供应商发票\t供应商\t采购合同\t发票金额\t已付款\t应付余额\t超付\t状态\nUIQA532-INV-01\tUIQA530 测试供应商 01\tPC-FWJFPW\tCNY 61.20\tCNY 0.00\tCNY 61.20\t-\t未付款\nUIQA532-INV-02\tUIQA530 测试供应商 02\tPC-PXXF6Q\tCNY 67.43\tCNY 0.00\tCNY 67.43\t-\t未付款\nUIQA532-INV-03\tUIQA530 测试供应商 03\tPC-5XG7QQ\tCNY 73.68\tCNY 0.00\tCNY 73.68\t-\t未付款\nUIQA532-INV-04\tUIQA530 测试供应商 04\tPC-BBCMSM\tCNY 79.95\tCNY 0.00\tCNY 79.95\t-\t未付款\nUIQA532-INV-05\tUIQA530 测试供应商 05\tPC-GP8QT2\tCNY 86.24\tCNY 0.00\tCNY 86.24\t-\t未付款\nUIQA532-INV-06\tUIQA530 测试供应商 06\tPC-N2W3UR\tCNY 92.55\tCNY 0.00\tCNY 92.55\t-\t未付款\nUIQA532-INV-07\tUIQA530 测试供应商 07\tPC-MKS8R5\tCNY 98.88\tCNY 0.00\tCNY 98.88\t-\t未付款\nUIQA532-INV-08\tUIQA530 测试供应商 08\tPC-CY8QJB\tCNY 105.23\tCNY 0.00\tCNY 105.23\t-\t未付款\n共 8 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "65",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "发票登记",
+          false
+        ],
+        [
+          "UIQA532-INV-01",
+          false
+        ],
+        [
+          "UIQA532-INV-02",
+          false
+        ],
+        [
+          "UIQA532-INV-03",
+          false
+        ],
+        [
+          "UIQA532-INV-04",
+          false
+        ],
+        [
+          "UIQA532-INV-05",
+          false
+        ],
+        [
+          "UIQA532-INV-06",
+          false
+        ],
+        [
+          "UIQA532-INV-07",
+          false
+        ],
+        [
+          "UIQA532-INV-08",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "供应商发票",
+            "状态",
+            "供应商",
+            "采购合同",
+            "发票金额",
+            "已付",
+            "未付",
+            "超付"
+          ],
+          "rows": [
+            "UIQA532-INV-01 未付款 UIQA530 测试供应商 01 PC-FWJFPW CNY 61.20 CNY 0.00 CNY 61.20 -",
+            "UIQA532-INV-02 未付款 UIQA530 测试供应商 02 PC-PXXF6Q CNY 67.43 CNY 0.00 CNY 67.43 -",
+            "UIQA532-INV-03 未付款 UIQA530 测试供应商 03 PC-5XG7QQ CNY 73.68 CNY 0.00 CNY 73.68 -",
+            "UIQA532-INV-04 未付款 UIQA530 测试供应商 04 PC-BBCMSM CNY 79.95 CNY 0.00 CNY 79.95 -",
+            "UIQA532-INV-05 未付款 UIQA530 测试供应商 05 PC-GP8QT2 CNY 86.24 CNY 0.00 CNY 86.24 -",
+            "UIQA532-INV-06 未付款 UIQA530 测试供应商 06 PC-N2W3UR CNY 92.55 CNY 0.00 CNY 92.55 -",
+            "UIQA532-INV-07 未付款 UIQA530 测试供应商 07 PC-MKS8R5 CNY 98.88 CNY 0.00 CNY 98.88 -",
+            "UIQA532-INV-08 未付款 UIQA530 测试供应商 08 PC-CY8QJB CNY 105.23 CNY 0.00 CNY 105.23 -"
+          ],
+          "pager": "共 8 条\n1\n50 条/页",
+          "sorting": 0
+        },
+        {
+          "heads": [
+            "供应商发票",
+            "供应商",
+            "采购合同",
+            "发票金额",
+            "已付款",
+            "应付余额",
+            "超付",
+            "状态"
+          ],
+          "rows": [
+            "UIQA532-INV-01 UIQA530 测试供应商 01 PC-FWJFPW CNY 61.20 CNY 0.00 CNY 61.20 - 未付款",
+            "UIQA532-INV-02 UIQA530 测试供应商 02 PC-PXXF6Q CNY 67.43 CNY 0.00 CNY 67.43 - 未付款",
+            "UIQA532-INV-03 UIQA530 测试供应商 03 PC-5XG7QQ CNY 73.68 CNY 0.00 CNY 73.68 - 未付款",
+            "UIQA532-INV-04 UIQA530 测试供应商 04 PC-BBCMSM CNY 79.95 CNY 0.00 CNY 79.95 - 未付款",
+            "UIQA532-INV-05 UIQA530 测试供应商 05 PC-GP8QT2 CNY 86.24 CNY 0.00 CNY 86.24 - 未付款",
+            "UIQA532-INV-06 UIQA530 测试供应商 06 PC-N2W3UR CNY 92.55 CNY 0.00 CNY 92.55 - 未付款",
+            "UIQA532-INV-07 UIQA530 测试供应商 07 PC-MKS8R5 CNY 98.88 CNY 0.00 CNY 98.88 - 未付款",
+            "UIQA532-INV-08 UIQA530 测试供应商 08 PC-CY8QJB CNY 105.23 CNY 0.00 CNY 105.23 - 未付款"
+          ],
+          "pager": "共 8 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ],
+      "dialog": "供应商发票登记供应商发票号发票日期供应商UIQA530 测试供应商 08开票通知输入关键词搜索采购合同PC-CY8QJB发票金额币种到期日备注取消登记供应商发票"
+    },
+    "shot": "screenshots/UIQA532-INV-08-1440.png",
+    "line": "UIQA532-INV-08 未付款 UIQA530 测试供应商 08 PC-CY8QJB CNY 105.23 CNY 0.00 CNY 105.23 -",
+    "done": true
+  },
+  {
+    "i": 8,
+    "code": "PC-RZJ7B2",
+    "token": "UIQA530-PC-09",
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:16:42.732Z",
+    "view": [
+      1440,
+      900
+    ],
+    "route": "/finance/payments",
+    "form": {
+      "text": "供应商发票登记\n供应商发票号\n发票日期\n供应商\nUIQA530 测试供应商 09\n开票通知\n输入关键词搜索\n采购合同\nPC-RZJ7B2\n发票金额\n币种\n到期日\n备注\n取消\n登记供应商发票",
+      "fields": [
+        [
+          "供应商发票号",
+          null,
+          "supplier-invoice-no",
+          "text",
+          false,
+          "UIQA532-INV-09"
+        ],
+        [
+          "发票日期",
+          null,
+          "",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "供应商",
+          "供应商",
+          "_r_o_",
+          "search",
+          false,
+          "UIQA530 测试供应商 09"
+        ],
+        [
+          "开票通知",
+          "开票通知",
+          "_r_q_",
+          "search",
+          false,
+          "输入关键词搜索"
+        ],
+        [
+          "采购合同",
+          "采购合同",
+          "_r_s_",
+          "search",
+          false,
+          "PC-RZJ7B2"
+        ],
+        [
+          "发票金额",
+          null,
+          "",
+          "text",
+          false,
+          "111.60"
+        ],
+        [
+          "币种",
+          null,
+          "",
+          "text",
+          false,
+          "CNY"
+        ],
+        [
+          "到期日",
+          null,
+          "",
+          "date",
+          false,
+          "2027-01-17"
+        ],
+        [
+          "备注",
+          null,
+          "",
+          "text",
+          false,
+          "UIQA532-INV-09 仅模拟，无实际资金流转"
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "取消",
+          false,
+          "button"
+        ],
+        [
+          "登记供应商发票",
+          false,
+          "submit"
+        ]
+      ]
+    },
+    "id": "UIQA532-INV-09",
+    "note": [
+      "已登记供应商发票 UIQA532-INV-09"
+    ],
+    "after": {
+      "route": "/finance/payments",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n付款管理\n65\n已登记供应商发票 UIQA532-INV-09\n供应商发票列表\n发票搜索\n付款状态\n全部状态\n供应商\n输入供应商编号或名称\n采购合同号\n查询\n发票登记\n供应商发票\t状态\t供应商\t采购合同\t发票金额\t已付\t未付\t超付\nUIQA532-INV-01\t未付款\tUIQA530 测试供应商 01\tPC-FWJFPW\tCNY 61.20\tCNY 0.00\tCNY 61.20\t-\nUIQA532-INV-02\t未付款\tUIQA530 测试供应商 02\tPC-PXXF6Q\tCNY 67.43\tCNY 0.00\tCNY 67.43\t-\nUIQA532-INV-03\t未付款\tUIQA530 测试供应商 03\tPC-5XG7QQ\tCNY 73.68\tCNY 0.00\tCNY 73.68\t-\nUIQA532-INV-04\t未付款\tUIQA530 测试供应商 04\tPC-BBCMSM\tCNY 79.95\tCNY 0.00\tCNY 79.95\t-\nUIQA532-INV-05\t未付款\tUIQA530 测试供应商 05\tPC-GP8QT2\tCNY 86.24\tCNY 0.00\tCNY 86.24\t-\nUIQA532-INV-06\t未付款\tUIQA530 测试供应商 06\tPC-N2W3UR\tCNY 92.55\tCNY 0.00\tCNY 92.55\t-\nUIQA532-INV-07\t未付款\tUIQA530 测试供应商 07\tPC-MKS8R5\tCNY 98.88\tCNY 0.00\tCNY 98.88\t-\nUIQA532-INV-08\t未付款\tUIQA530 测试供应商 08\tPC-CY8QJB\tCNY 105.23\tCNY 0.00\tCNY 105.23\t-\nUIQA532-INV-09\t未付款\tUIQA530 测试供应商 09\tPC-RZJ7B2\tCNY 111.60\tCNY 0.00\tCNY 111.60\t-\n共 9 条\n1\n50 条/页\n应付账款查询\n应付搜索\n应付状态\n全部状态\n供应商\n输入供应商编号或名称\n采购合同号\n查询\n供应商发票\t供应商\t采购合同\t发票金额\t已付款\t应付余额\t超付\t状态\nUIQA532-INV-01\tUIQA530 测试供应商 01\tPC-FWJFPW\tCNY 61.20\tCNY 0.00\tCNY 61.20\t-\t未付款\nUIQA532-INV-02\tUIQA530 测试供应商 02\tPC-PXXF6Q\tCNY 67.43\tCNY 0.00\tCNY 67.43\t-\t未付款\nUIQA532-INV-03\tUIQA530 测试供应商 03\tPC-5XG7QQ\tCNY 73.68\tCNY 0.00\tCNY 73.68\t-\t未付款\nUIQA532-INV-04\tUIQA530 测试供应商 04\tPC-BBCMSM\tCNY 79.95\tCNY 0.00\tCNY 79.95\t-\t未付款\nUIQA532-INV-05\tUIQA530 测试供应商 05\tPC-GP8QT2\tCNY 86.24\tCNY 0.00\tCNY 86.24\t-\t未付款\nUIQA532-INV-06\tUIQA530 测试供应商 06\tPC-N2W3UR\tCNY 92.55\tCNY 0.00\tCNY 92.55\t-\t未付款\nUIQA532-INV-07\tUIQA530 测试供应商 07\tPC-MKS8R5\tCNY 98.88\tCNY 0.00\tCNY 98.88\t-\t未付款\nUIQA532-INV-08\tUIQA530 测试供应商 08\tPC-CY8QJB\tCNY 105.23\tCNY 0.00\tCNY 105.23\t-\t未付款\nUIQA532-INV-09\tUIQA530 测试供应商 09\tPC-RZJ7B2\tCNY 111.60\tCNY 0.00\tCNY 111.60\t-\t未付款\n共 9 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "65",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "发票登记",
+          false
+        ],
+        [
+          "UIQA532-INV-01",
+          false
+        ],
+        [
+          "UIQA532-INV-02",
+          false
+        ],
+        [
+          "UIQA532-INV-03",
+          false
+        ],
+        [
+          "UIQA532-INV-04",
+          false
+        ],
+        [
+          "UIQA532-INV-05",
+          false
+        ],
+        [
+          "UIQA532-INV-06",
+          false
+        ],
+        [
+          "UIQA532-INV-07",
+          false
+        ],
+        [
+          "UIQA532-INV-08",
+          false
+        ],
+        [
+          "UIQA532-INV-09",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "供应商发票",
+            "状态",
+            "供应商",
+            "采购合同",
+            "发票金额",
+            "已付",
+            "未付",
+            "超付"
+          ],
+          "rows": [
+            "UIQA532-INV-01 未付款 UIQA530 测试供应商 01 PC-FWJFPW CNY 61.20 CNY 0.00 CNY 61.20 -",
+            "UIQA532-INV-02 未付款 UIQA530 测试供应商 02 PC-PXXF6Q CNY 67.43 CNY 0.00 CNY 67.43 -",
+            "UIQA532-INV-03 未付款 UIQA530 测试供应商 03 PC-5XG7QQ CNY 73.68 CNY 0.00 CNY 73.68 -",
+            "UIQA532-INV-04 未付款 UIQA530 测试供应商 04 PC-BBCMSM CNY 79.95 CNY 0.00 CNY 79.95 -",
+            "UIQA532-INV-05 未付款 UIQA530 测试供应商 05 PC-GP8QT2 CNY 86.24 CNY 0.00 CNY 86.24 -",
+            "UIQA532-INV-06 未付款 UIQA530 测试供应商 06 PC-N2W3UR CNY 92.55 CNY 0.00 CNY 92.55 -",
+            "UIQA532-INV-07 未付款 UIQA530 测试供应商 07 PC-MKS8R5 CNY 98.88 CNY 0.00 CNY 98.88 -",
+            "UIQA532-INV-08 未付款 UIQA530 测试供应商 08 PC-CY8QJB CNY 105.23 CNY 0.00 CNY 105.23 -",
+            "UIQA532-INV-09 未付款 UIQA530 测试供应商 09 PC-RZJ7B2 CNY 111.60 CNY 0.00 CNY 111.60 -"
+          ],
+          "pager": "共 9 条\n1\n50 条/页",
+          "sorting": 0
+        },
+        {
+          "heads": [
+            "供应商发票",
+            "供应商",
+            "采购合同",
+            "发票金额",
+            "已付款",
+            "应付余额",
+            "超付",
+            "状态"
+          ],
+          "rows": [
+            "UIQA532-INV-01 UIQA530 测试供应商 01 PC-FWJFPW CNY 61.20 CNY 0.00 CNY 61.20 - 未付款",
+            "UIQA532-INV-02 UIQA530 测试供应商 02 PC-PXXF6Q CNY 67.43 CNY 0.00 CNY 67.43 - 未付款",
+            "UIQA532-INV-03 UIQA530 测试供应商 03 PC-5XG7QQ CNY 73.68 CNY 0.00 CNY 73.68 - 未付款",
+            "UIQA532-INV-04 UIQA530 测试供应商 04 PC-BBCMSM CNY 79.95 CNY 0.00 CNY 79.95 - 未付款",
+            "UIQA532-INV-05 UIQA530 测试供应商 05 PC-GP8QT2 CNY 86.24 CNY 0.00 CNY 86.24 - 未付款",
+            "UIQA532-INV-06 UIQA530 测试供应商 06 PC-N2W3UR CNY 92.55 CNY 0.00 CNY 92.55 - 未付款",
+            "UIQA532-INV-07 UIQA530 测试供应商 07 PC-MKS8R5 CNY 98.88 CNY 0.00 CNY 98.88 - 未付款",
+            "UIQA532-INV-08 UIQA530 测试供应商 08 PC-CY8QJB CNY 105.23 CNY 0.00 CNY 105.23 - 未付款",
+            "UIQA532-INV-09 UIQA530 测试供应商 09 PC-RZJ7B2 CNY 111.60 CNY 0.00 CNY 111.60 - 未付款"
+          ],
+          "pager": "共 9 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ],
+      "dialog": "供应商发票登记供应商发票号发票日期供应商UIQA530 测试供应商 09开票通知输入关键词搜索采购合同PC-RZJ7B2发票金额币种到期日备注取消登记供应商发票"
+    },
+    "shot": "screenshots/UIQA532-INV-09-1440.png",
+    "line": "UIQA532-INV-09 未付款 UIQA530 测试供应商 09 PC-RZJ7B2 CNY 111.60 CNY 0.00 CNY 111.60 -",
+    "done": true
+  },
+  {
+    "i": 9,
+    "code": "PC-8NZT9K",
+    "token": "UIQA530-PC-10",
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:16:45.084Z",
+    "view": [
+      1440,
+      900
+    ],
+    "route": "/finance/payments",
+    "form": {
+      "text": "供应商发票登记\n供应商发票号\n发票日期\n供应商\nUIQA530 测试供应商 10\n开票通知\n输入关键词搜索\n采购合同\nPC-8NZT9K\n发票金额\n币种\n到期日\n备注\n取消\n登记供应商发票",
+      "fields": [
+        [
+          "供应商发票号",
+          null,
+          "supplier-invoice-no",
+          "text",
+          false,
+          "UIQA532-INV-10"
+        ],
+        [
+          "发票日期",
+          null,
+          "",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "供应商",
+          "供应商",
+          "_r_o_",
+          "search",
+          false,
+          "UIQA530 测试供应商 10"
+        ],
+        [
+          "开票通知",
+          "开票通知",
+          "_r_q_",
+          "search",
+          false,
+          "输入关键词搜索"
+        ],
+        [
+          "采购合同",
+          "采购合同",
+          "_r_s_",
+          "search",
+          false,
+          "PC-8NZT9K"
+        ],
+        [
+          "发票金额",
+          null,
+          "",
+          "text",
+          false,
+          "117.99"
+        ],
+        [
+          "币种",
+          null,
+          "",
+          "text",
+          false,
+          "CNY"
+        ],
+        [
+          "到期日",
+          null,
+          "",
+          "date",
+          false,
+          "2027-01-17"
+        ],
+        [
+          "备注",
+          null,
+          "",
+          "text",
+          false,
+          "UIQA532-INV-10 仅模拟，无实际资金流转"
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "取消",
+          false,
+          "button"
+        ],
+        [
+          "登记供应商发票",
+          false,
+          "submit"
+        ]
+      ]
+    },
+    "id": "UIQA532-INV-10",
+    "note": [
+      "已登记供应商发票 UIQA532-INV-10"
+    ],
+    "after": {
+      "route": "/finance/payments",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n付款管理\n65\n已登记供应商发票 UIQA532-INV-10\n供应商发票列表\n发票搜索\n付款状态\n全部状态\n供应商\n输入供应商编号或名称\n采购合同号\n查询\n发票登记\n供应商发票\t状态\t供应商\t采购合同\t发票金额\t已付\t未付\t超付\nUIQA532-INV-01\t未付款\tUIQA530 测试供应商 01\tPC-FWJFPW\tCNY 61.20\tCNY 0.00\tCNY 61.20\t-\nUIQA532-INV-02\t未付款\tUIQA530 测试供应商 02\tPC-PXXF6Q\tCNY 67.43\tCNY 0.00\tCNY 67.43\t-\nUIQA532-INV-03\t未付款\tUIQA530 测试供应商 03\tPC-5XG7QQ\tCNY 73.68\tCNY 0.00\tCNY 73.68\t-\nUIQA532-INV-04\t未付款\tUIQA530 测试供应商 04\tPC-BBCMSM\tCNY 79.95\tCNY 0.00\tCNY 79.95\t-\nUIQA532-INV-05\t未付款\tUIQA530 测试供应商 05\tPC-GP8QT2\tCNY 86.24\tCNY 0.00\tCNY 86.24\t-\nUIQA532-INV-06\t未付款\tUIQA530 测试供应商 06\tPC-N2W3UR\tCNY 92.55\tCNY 0.00\tCNY 92.55\t-\nUIQA532-INV-07\t未付款\tUIQA530 测试供应商 07\tPC-MKS8R5\tCNY 98.88\tCNY 0.00\tCNY 98.88\t-\nUIQA532-INV-08\t未付款\tUIQA530 测试供应商 08\tPC-CY8QJB\tCNY 105.23\tCNY 0.00\tCNY 105.23\t-\nUIQA532-INV-09\t未付款\tUIQA530 测试供应商 09\tPC-RZJ7B2\tCNY 111.60\tCNY 0.00\tCNY 111.60\t-\nUIQA532-INV-10\t未付款\tUIQA530 测试供应商 10\tPC-8NZT9K\tCNY 117.99\tCNY 0.00\tCNY 117.99\t-\n共 10 条\n1\n50 条/页\n应付账款查询\n应付搜索\n应付状态\n全部状态\n供应商\n输入供应商编号或名称\n采购合同号\n查询\n供应商发票\t供应商\t采购合同\t发票金额\t已付款\t应付余额\t超付\t状态\nUIQA532-INV-01\tUIQA530 测试供应商 01\tPC-FWJFPW\tCNY 61.20\tCNY 0.00\tCNY 61.20\t-\t未付款\nUIQA532-INV-02\tUIQA530 测试供应商 02\tPC-PXXF6Q\tCNY 67.43\tCNY 0.00\tCNY 67.43\t-\t未付款\nUIQA532-INV-03\tUIQA530 测试供应商 03\tPC-5XG7QQ\tCNY 73.68\tCNY 0.00\tCNY 73.68\t-\t未付款\nUIQA532-INV-04\tUIQA530 测试供应商 04\tPC-BBCMSM\tCNY 79.95\tCNY 0.00\tCNY 79.95\t-\t未付款\nUIQA532-INV-05\tUIQA530 测试供应商 05\tPC-GP8QT2\tCNY 86.24\tCNY 0.00\tCNY 86.24\t-\t未付款\nUIQA532-INV-06\tUIQA530 测试供应商 06\tPC-N2W3UR\tCNY 92.55\tCNY 0.00\tCNY 92.55\t-\t未付款\nUIQA532-INV-07\tUIQA530 测试供应商 07\tPC-MKS8R5\tCNY 98.88\tCNY 0.00\tCNY 98.88\t-\t未付款\nUIQA532-INV-08\tUIQA530 测试供应商 08\tPC-CY8QJB\tCNY 105.23\tCNY 0.00\tCNY 105.23\t-\t未付款\nUIQA532-INV-09\tUIQA530 测试供应商 09\tPC-RZJ7B2\tCNY 111.60\tCNY 0.00\tCNY 111.60\t-\t未付款\nUIQA532-INV-10\tUIQA530 测试供应商 10\tPC-8NZT9K\tCNY 117.99\tCNY 0.00\tCNY 117.99\t-\t未付款\n共 10 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "65",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "发票登记",
+          false
+        ],
+        [
+          "UIQA532-INV-01",
+          false
+        ],
+        [
+          "UIQA532-INV-02",
+          false
+        ],
+        [
+          "UIQA532-INV-03",
+          false
+        ],
+        [
+          "UIQA532-INV-04",
+          false
+        ],
+        [
+          "UIQA532-INV-05",
+          false
+        ],
+        [
+          "UIQA532-INV-06",
+          false
+        ],
+        [
+          "UIQA532-INV-07",
+          false
+        ],
+        [
+          "UIQA532-INV-08",
+          false
+        ],
+        [
+          "UIQA532-INV-09",
+          false
+        ],
+        [
+          "UIQA532-INV-10",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "供应商发票",
+            "状态",
+            "供应商",
+            "采购合同",
+            "发票金额",
+            "已付",
+            "未付",
+            "超付"
+          ],
+          "rows": [
+            "UIQA532-INV-01 未付款 UIQA530 测试供应商 01 PC-FWJFPW CNY 61.20 CNY 0.00 CNY 61.20 -",
+            "UIQA532-INV-02 未付款 UIQA530 测试供应商 02 PC-PXXF6Q CNY 67.43 CNY 0.00 CNY 67.43 -",
+            "UIQA532-INV-03 未付款 UIQA530 测试供应商 03 PC-5XG7QQ CNY 73.68 CNY 0.00 CNY 73.68 -",
+            "UIQA532-INV-04 未付款 UIQA530 测试供应商 04 PC-BBCMSM CNY 79.95 CNY 0.00 CNY 79.95 -",
+            "UIQA532-INV-05 未付款 UIQA530 测试供应商 05 PC-GP8QT2 CNY 86.24 CNY 0.00 CNY 86.24 -",
+            "UIQA532-INV-06 未付款 UIQA530 测试供应商 06 PC-N2W3UR CNY 92.55 CNY 0.00 CNY 92.55 -",
+            "UIQA532-INV-07 未付款 UIQA530 测试供应商 07 PC-MKS8R5 CNY 98.88 CNY 0.00 CNY 98.88 -",
+            "UIQA532-INV-08 未付款 UIQA530 测试供应商 08 PC-CY8QJB CNY 105.23 CNY 0.00 CNY 105.23 -",
+            "UIQA532-INV-09 未付款 UIQA530 测试供应商 09 PC-RZJ7B2 CNY 111.60 CNY 0.00 CNY 111.60 -",
+            "UIQA532-INV-10 未付款 UIQA530 测试供应商 10 PC-8NZT9K CNY 117.99 CNY 0.00 CNY 117.99 -"
+          ],
+          "pager": "共 10 条\n1\n50 条/页",
+          "sorting": 0
+        },
+        {
+          "heads": [
+            "供应商发票",
+            "供应商",
+            "采购合同",
+            "发票金额",
+            "已付款",
+            "应付余额",
+            "超付",
+            "状态"
+          ],
+          "rows": [
+            "UIQA532-INV-01 UIQA530 测试供应商 01 PC-FWJFPW CNY 61.20 CNY 0.00 CNY 61.20 - 未付款",
+            "UIQA532-INV-02 UIQA530 测试供应商 02 PC-PXXF6Q CNY 67.43 CNY 0.00 CNY 67.43 - 未付款",
+            "UIQA532-INV-03 UIQA530 测试供应商 03 PC-5XG7QQ CNY 73.68 CNY 0.00 CNY 73.68 - 未付款",
+            "UIQA532-INV-04 UIQA530 测试供应商 04 PC-BBCMSM CNY 79.95 CNY 0.00 CNY 79.95 - 未付款",
+            "UIQA532-INV-05 UIQA530 测试供应商 05 PC-GP8QT2 CNY 86.24 CNY 0.00 CNY 86.24 - 未付款",
+            "UIQA532-INV-06 UIQA530 测试供应商 06 PC-N2W3UR CNY 92.55 CNY 0.00 CNY 92.55 - 未付款",
+            "UIQA532-INV-07 UIQA530 测试供应商 07 PC-MKS8R5 CNY 98.88 CNY 0.00 CNY 98.88 - 未付款",
+            "UIQA532-INV-08 UIQA530 测试供应商 08 PC-CY8QJB CNY 105.23 CNY 0.00 CNY 105.23 - 未付款",
+            "UIQA532-INV-09 UIQA530 测试供应商 09 PC-RZJ7B2 CNY 111.60 CNY 0.00 CNY 111.60 - 未付款",
+            "UIQA532-INV-10 UIQA530 测试供应商 10 PC-8NZT9K CNY 117.99 CNY 0.00 CNY 117.99 - 未付款"
+          ],
+          "pager": "共 10 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ],
+      "dialog": "供应商发票登记供应商发票号发票日期供应商UIQA530 测试供应商 10开票通知输入关键词搜索采购合同PC-8NZT9K发票金额币种到期日备注取消登记供应商发票"
+    },
+    "shot": "screenshots/UIQA532-INV-10-1440.png",
+    "line": "UIQA532-INV-10 未付款 UIQA530 测试供应商 10 PC-8NZT9K CNY 117.99 CNY 0.00 CNY 117.99 -",
+    "done": true
+  },
+  {
+    "i": 10,
+    "code": "PC-GJ2EE2",
+    "token": "UIQA530-PC-11",
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:16:47.432Z",
+    "view": [
+      1440,
+      900
+    ],
+    "route": "/finance/payments",
+    "form": {
+      "text": "供应商发票登记\n供应商发票号\n发票日期\n供应商\nUIQA530 测试供应商 11\n开票通知\n输入关键词搜索\n采购合同\nPC-GJ2EE2\n发票金额\n币种\n到期日\n备注\n取消\n登记供应商发票",
+      "fields": [
+        [
+          "供应商发票号",
+          null,
+          "supplier-invoice-no",
+          "text",
+          false,
+          "UIQA532-INV-11"
+        ],
+        [
+          "发票日期",
+          null,
+          "",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "供应商",
+          "供应商",
+          "_r_o_",
+          "search",
+          false,
+          "UIQA530 测试供应商 11"
+        ],
+        [
+          "开票通知",
+          "开票通知",
+          "_r_q_",
+          "search",
+          false,
+          "输入关键词搜索"
+        ],
+        [
+          "采购合同",
+          "采购合同",
+          "_r_s_",
+          "search",
+          false,
+          "PC-GJ2EE2"
+        ],
+        [
+          "发票金额",
+          null,
+          "",
+          "text",
+          false,
+          "124.40"
+        ],
+        [
+          "币种",
+          null,
+          "",
+          "text",
+          false,
+          "CNY"
+        ],
+        [
+          "到期日",
+          null,
+          "",
+          "date",
+          false,
+          "2027-01-17"
+        ],
+        [
+          "备注",
+          null,
+          "",
+          "text",
+          false,
+          "UIQA532-INV-11 仅模拟，无实际资金流转"
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "取消",
+          false,
+          "button"
+        ],
+        [
+          "登记供应商发票",
+          false,
+          "submit"
+        ]
+      ]
+    },
+    "id": "UIQA532-INV-11",
+    "note": [
+      "已登记供应商发票 UIQA532-INV-11"
+    ],
+    "after": {
+      "route": "/finance/payments",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n付款管理\n65\n已登记供应商发票 UIQA532-INV-11\n供应商发票列表\n发票搜索\n付款状态\n全部状态\n供应商\n输入供应商编号或名称\n采购合同号\n查询\n发票登记\n供应商发票\t状态\t供应商\t采购合同\t发票金额\t已付\t未付\t超付\nUIQA532-INV-01\t未付款\tUIQA530 测试供应商 01\tPC-FWJFPW\tCNY 61.20\tCNY 0.00\tCNY 61.20\t-\nUIQA532-INV-02\t未付款\tUIQA530 测试供应商 02\tPC-PXXF6Q\tCNY 67.43\tCNY 0.00\tCNY 67.43\t-\nUIQA532-INV-03\t未付款\tUIQA530 测试供应商 03\tPC-5XG7QQ\tCNY 73.68\tCNY 0.00\tCNY 73.68\t-\nUIQA532-INV-04\t未付款\tUIQA530 测试供应商 04\tPC-BBCMSM\tCNY 79.95\tCNY 0.00\tCNY 79.95\t-\nUIQA532-INV-05\t未付款\tUIQA530 测试供应商 05\tPC-GP8QT2\tCNY 86.24\tCNY 0.00\tCNY 86.24\t-\nUIQA532-INV-06\t未付款\tUIQA530 测试供应商 06\tPC-N2W3UR\tCNY 92.55\tCNY 0.00\tCNY 92.55\t-\nUIQA532-INV-07\t未付款\tUIQA530 测试供应商 07\tPC-MKS8R5\tCNY 98.88\tCNY 0.00\tCNY 98.88\t-\nUIQA532-INV-08\t未付款\tUIQA530 测试供应商 08\tPC-CY8QJB\tCNY 105.23\tCNY 0.00\tCNY 105.23\t-\nUIQA532-INV-09\t未付款\tUIQA530 测试供应商 09\tPC-RZJ7B2\tCNY 111.60\tCNY 0.00\tCNY 111.60\t-\nUIQA532-INV-10\t未付款\tUIQA530 测试供应商 10\tPC-8NZT9K\tCNY 117.99\tCNY 0.00\tCNY 117.99\t-\nUIQA532-INV-11\t未付款\tUIQA530 测试供应商 11\tPC-GJ2EE2\tCNY 124.40\tCNY 0.00\tCNY 124.40\t-\n共 11 条\n1\n50 条/页\n应付账款查询\n应付搜索\n应付状态\n全部状态\n供应商\n输入供应商编号或名称\n采购合同号\n查询\n供应商发票\t供应商\t采购合同\t发票金额\t已付款\t应付余额\t超付\t状态\nUIQA532-INV-01\tUIQA530 测试供应商 01\tPC-FWJFPW\tCNY 61.20\tCNY 0.00\tCNY 61.20\t-\t未付款\nUIQA532-INV-02\tUIQA530 测试供应商 02\tPC-PXXF6Q\tCNY 67.43\tCNY 0.00\tCNY 67.43\t-\t未付款\nUIQA532-INV-03\tUIQA530 测试供应商 03\tPC-5XG7QQ\tCNY 73.68\tCNY 0.00\tCNY 73.68\t-\t未付款\nUIQA532-INV-04\tUIQA530 测试供应商 04\tPC-BBCMSM\tCNY 79.95\tCNY 0.00\tCNY 79.95\t-\t未付款\nUIQA532-INV-05\tUIQA530 测试供应商 05\tPC-GP8QT2\tCNY 86.24\tCNY 0.00\tCNY 86.24\t-\t未付款\nUIQA532-INV-06\tUIQA530 测试供应商 06\tPC-N2W3UR\tCNY 92.55\tCNY 0.00\tCNY 92.55\t-\t未付款\nUIQA532-INV-07\tUIQA530 测试供应商 07\tPC-MKS8R5\tCNY 98.88\tCNY 0.00\tCNY 98.88\t-\t未付款\nUIQA532-INV-08\tUIQA530 测试供应商 08\tPC-CY8QJB\tCNY 105.23\tCNY 0.00\tCNY 105.23\t-\t未付款\nUIQA532-INV-09\tUIQA530 测试供应商 09\tPC-RZJ7B2\tCNY 111.60\tCNY 0.00\tCNY 111.60\t-\t未付款\nUIQA532-INV-10\tUIQA530 测试供应商 10\tPC-8NZT9K\tCNY 117.99\tCNY 0.00\tCNY 117.99\t-\t未付款\nUIQA532-INV-11\tUIQA530 测试供应商 11\tPC-GJ2EE2\tCNY 124.40\tCNY 0.00\tCNY 124.40\t-\t未付款\n共 11 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "65",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "发票登记",
+          false
+        ],
+        [
+          "UIQA532-INV-01",
+          false
+        ],
+        [
+          "UIQA532-INV-02",
+          false
+        ],
+        [
+          "UIQA532-INV-03",
+          false
+        ],
+        [
+          "UIQA532-INV-04",
+          false
+        ],
+        [
+          "UIQA532-INV-05",
+          false
+        ],
+        [
+          "UIQA532-INV-06",
+          false
+        ],
+        [
+          "UIQA532-INV-07",
+          false
+        ],
+        [
+          "UIQA532-INV-08",
+          false
+        ],
+        [
+          "UIQA532-INV-09",
+          false
+        ],
+        [
+          "UIQA532-INV-10",
+          false
+        ],
+        [
+          "UIQA532-INV-11",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "供应商发票",
+            "状态",
+            "供应商",
+            "采购合同",
+            "发票金额",
+            "已付",
+            "未付",
+            "超付"
+          ],
+          "rows": [
+            "UIQA532-INV-01 未付款 UIQA530 测试供应商 01 PC-FWJFPW CNY 61.20 CNY 0.00 CNY 61.20 -",
+            "UIQA532-INV-02 未付款 UIQA530 测试供应商 02 PC-PXXF6Q CNY 67.43 CNY 0.00 CNY 67.43 -",
+            "UIQA532-INV-03 未付款 UIQA530 测试供应商 03 PC-5XG7QQ CNY 73.68 CNY 0.00 CNY 73.68 -",
+            "UIQA532-INV-04 未付款 UIQA530 测试供应商 04 PC-BBCMSM CNY 79.95 CNY 0.00 CNY 79.95 -",
+            "UIQA532-INV-05 未付款 UIQA530 测试供应商 05 PC-GP8QT2 CNY 86.24 CNY 0.00 CNY 86.24 -",
+            "UIQA532-INV-06 未付款 UIQA530 测试供应商 06 PC-N2W3UR CNY 92.55 CNY 0.00 CNY 92.55 -",
+            "UIQA532-INV-07 未付款 UIQA530 测试供应商 07 PC-MKS8R5 CNY 98.88 CNY 0.00 CNY 98.88 -",
+            "UIQA532-INV-08 未付款 UIQA530 测试供应商 08 PC-CY8QJB CNY 105.23 CNY 0.00 CNY 105.23 -",
+            "UIQA532-INV-09 未付款 UIQA530 测试供应商 09 PC-RZJ7B2 CNY 111.60 CNY 0.00 CNY 111.60 -",
+            "UIQA532-INV-10 未付款 UIQA530 测试供应商 10 PC-8NZT9K CNY 117.99 CNY 0.00 CNY 117.99 -",
+            "UIQA532-INV-11 未付款 UIQA530 测试供应商 11 PC-GJ2EE2 CNY 124.40 CNY 0.00 CNY 124.40 -"
+          ],
+          "pager": "共 11 条\n1\n50 条/页",
+          "sorting": 0
+        },
+        {
+          "heads": [
+            "供应商发票",
+            "供应商",
+            "采购合同",
+            "发票金额",
+            "已付款",
+            "应付余额",
+            "超付",
+            "状态"
+          ],
+          "rows": [
+            "UIQA532-INV-01 UIQA530 测试供应商 01 PC-FWJFPW CNY 61.20 CNY 0.00 CNY 61.20 - 未付款",
+            "UIQA532-INV-02 UIQA530 测试供应商 02 PC-PXXF6Q CNY 67.43 CNY 0.00 CNY 67.43 - 未付款",
+            "UIQA532-INV-03 UIQA530 测试供应商 03 PC-5XG7QQ CNY 73.68 CNY 0.00 CNY 73.68 - 未付款",
+            "UIQA532-INV-04 UIQA530 测试供应商 04 PC-BBCMSM CNY 79.95 CNY 0.00 CNY 79.95 - 未付款",
+            "UIQA532-INV-05 UIQA530 测试供应商 05 PC-GP8QT2 CNY 86.24 CNY 0.00 CNY 86.24 - 未付款",
+            "UIQA532-INV-06 UIQA530 测试供应商 06 PC-N2W3UR CNY 92.55 CNY 0.00 CNY 92.55 - 未付款",
+            "UIQA532-INV-07 UIQA530 测试供应商 07 PC-MKS8R5 CNY 98.88 CNY 0.00 CNY 98.88 - 未付款",
+            "UIQA532-INV-08 UIQA530 测试供应商 08 PC-CY8QJB CNY 105.23 CNY 0.00 CNY 105.23 - 未付款",
+            "UIQA532-INV-09 UIQA530 测试供应商 09 PC-RZJ7B2 CNY 111.60 CNY 0.00 CNY 111.60 - 未付款",
+            "UIQA532-INV-10 UIQA530 测试供应商 10 PC-8NZT9K CNY 117.99 CNY 0.00 CNY 117.99 - 未付款",
+            "UIQA532-INV-11 UIQA530 测试供应商 11 PC-GJ2EE2 CNY 124.40 CNY 0.00 CNY 124.40 - 未付款"
+          ],
+          "pager": "共 11 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ],
+      "dialog": "供应商发票登记供应商发票号发票日期供应商UIQA530 测试供应商 11开票通知输入关键词搜索采购合同PC-GJ2EE2发票金额币种到期日备注取消登记供应商发票"
+    },
+    "shot": "screenshots/UIQA532-INV-11-1440.png",
+    "line": "UIQA532-INV-11 未付款 UIQA530 测试供应商 11 PC-GJ2EE2 CNY 124.40 CNY 0.00 CNY 124.40 -",
+    "done": true
+  },
+  {
+    "i": 11,
+    "code": "PC-26N6PV",
+    "token": "UIQA530-PC-12",
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:16:49.919Z",
+    "view": [
+      1440,
+      900
+    ],
+    "route": "/finance/payments",
+    "form": {
+      "text": "供应商发票登记\n供应商发票号\n发票日期\n供应商\nUIQA530 测试供应商 12\n开票通知\n输入关键词搜索\n采购合同\nPC-26N6PV\n发票金额\n币种\n到期日\n备注\n取消\n登记供应商发票",
+      "fields": [
+        [
+          "供应商发票号",
+          null,
+          "supplier-invoice-no",
+          "text",
+          false,
+          "UIQA532-INV-12"
+        ],
+        [
+          "发票日期",
+          null,
+          "",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "供应商",
+          "供应商",
+          "_r_o_",
+          "search",
+          false,
+          "UIQA530 测试供应商 12"
+        ],
+        [
+          "开票通知",
+          "开票通知",
+          "_r_q_",
+          "search",
+          false,
+          "输入关键词搜索"
+        ],
+        [
+          "采购合同",
+          "采购合同",
+          "_r_s_",
+          "search",
+          false,
+          "PC-26N6PV"
+        ],
+        [
+          "发票金额",
+          null,
+          "",
+          "text",
+          false,
+          "130.83"
+        ],
+        [
+          "币种",
+          null,
+          "",
+          "text",
+          false,
+          "CNY"
+        ],
+        [
+          "到期日",
+          null,
+          "",
+          "date",
+          false,
+          "2027-01-17"
+        ],
+        [
+          "备注",
+          null,
+          "",
+          "text",
+          false,
+          "UIQA532-INV-12 仅模拟，无实际资金流转"
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "取消",
+          false,
+          "button"
+        ],
+        [
+          "登记供应商发票",
+          false,
+          "submit"
+        ]
+      ]
+    },
+    "id": "UIQA532-INV-12",
+    "note": [
+      "已登记供应商发票 UIQA532-INV-12"
+    ],
+    "after": {
+      "route": "/finance/payments",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n付款管理\n65\n已登记供应商发票 UIQA532-INV-12\n供应商发票列表\n发票搜索\n付款状态\n全部状态\n供应商\n输入供应商编号或名称\n采购合同号\n查询\n发票登记\n供应商发票\t状态\t供应商\t采购合同\t发票金额\t已付\t未付\t超付\nUIQA532-INV-01\t未付款\tUIQA530 测试供应商 01\tPC-FWJFPW\tCNY 61.20\tCNY 0.00\tCNY 61.20\t-\nUIQA532-INV-02\t未付款\tUIQA530 测试供应商 02\tPC-PXXF6Q\tCNY 67.43\tCNY 0.00\tCNY 67.43\t-\nUIQA532-INV-03\t未付款\tUIQA530 测试供应商 03\tPC-5XG7QQ\tCNY 73.68\tCNY 0.00\tCNY 73.68\t-\nUIQA532-INV-04\t未付款\tUIQA530 测试供应商 04\tPC-BBCMSM\tCNY 79.95\tCNY 0.00\tCNY 79.95\t-\nUIQA532-INV-05\t未付款\tUIQA530 测试供应商 05\tPC-GP8QT2\tCNY 86.24\tCNY 0.00\tCNY 86.24\t-\nUIQA532-INV-06\t未付款\tUIQA530 测试供应商 06\tPC-N2W3UR\tCNY 92.55\tCNY 0.00\tCNY 92.55\t-\nUIQA532-INV-07\t未付款\tUIQA530 测试供应商 07\tPC-MKS8R5\tCNY 98.88\tCNY 0.00\tCNY 98.88\t-\nUIQA532-INV-08\t未付款\tUIQA530 测试供应商 08\tPC-CY8QJB\tCNY 105.23\tCNY 0.00\tCNY 105.23\t-\nUIQA532-INV-09\t未付款\tUIQA530 测试供应商 09\tPC-RZJ7B2\tCNY 111.60\tCNY 0.00\tCNY 111.60\t-\nUIQA532-INV-10\t未付款\tUIQA530 测试供应商 10\tPC-8NZT9K\tCNY 117.99\tCNY 0.00\tCNY 117.99\t-\nUIQA532-INV-11\t未付款\tUIQA530 测试供应商 11\tPC-GJ2EE2\tCNY 124.40\tCNY 0.00\tCNY 124.40\t-\nUIQA532-INV-12\t未付款\tUIQA530 测试供应商 12\tPC-26N6PV\tCNY 130.83\tCNY 0.00\tCNY 130.83\t-\n共 12 条\n1\n50 条/页\n应付账款查询\n应付搜索\n应付状态\n全部状态\n供应商\n输入供应商编号或名称\n采购合同号\n查询\n供应商发票\t供应商\t采购合同\t发票金额\t已付款\t应付余额\t超付\t状态\nUIQA532-INV-01\tUIQA530 测试供应商 01\tPC-FWJFPW\tCNY 61.20\tCNY 0.00\tCNY 61.20\t-\t未付款\nUIQA532-INV-02\tUIQA530 测试供应商 02\tPC-PXXF6Q\tCNY 67.43\tCNY 0.00\tCNY 67.43\t-\t未付款\nUIQA532-INV-03\tUIQA530 测试供应商 03\tPC-5XG7QQ\tCNY 73.68\tCNY 0.00\tCNY 73.68\t-\t未付款\nUIQA532-INV-04\tUIQA530 测试供应商 04\tPC-BBCMSM\tCNY 79.95\tCNY 0.00\tCNY 79.95\t-\t未付款\nUIQA532-INV-05\tUIQA530 测试供应商 05\tPC-GP8QT2\tCNY 86.24\tCNY 0.00\tCNY 86.24\t-\t未付款\nUIQA532-INV-06\tUIQA530 测试供应商 06\tPC-N2W3UR\tCNY 92.55\tCNY 0.00\tCNY 92.55\t-\t未付款\nUIQA532-INV-07\tUIQA530 测试供应商 07\tPC-MKS8R5\tCNY 98.88\tCNY 0.00\tCNY 98.88\t-\t未付款\nUIQA532-INV-08\tUIQA530 测试供应商 08\tPC-CY8QJB\tCNY 105.23\tCNY 0.00\tCNY 105.23\t-\t未付款\nUIQA532-INV-09\tUIQA530 测试供应商 09\tPC-RZJ7B2\tCNY 111.60\tCNY 0.00\tCNY 111.60\t-\t未付款\nUIQA532-INV-10\tUIQA530 测试供应商 10\tPC-8NZT9K\tCNY 117.99\tCNY 0.00\tCNY 117.99\t-\t未付款\nUIQA532-INV-11\tUIQA530 测试供应商 11\tPC-GJ2EE2\tCNY 124.40\tCNY 0.00\tCNY 124.40\t-\t未付款\nUIQA532-INV-12\tUIQA530 测试供应商 12\tPC-26N6PV\tCNY 130.83\tCNY 0.00\tCNY 130.83\t-\t未付款\n共 12 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "65",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "发票登记",
+          false
+        ],
+        [
+          "UIQA532-INV-01",
+          false
+        ],
+        [
+          "UIQA532-INV-02",
+          false
+        ],
+        [
+          "UIQA532-INV-03",
+          false
+        ],
+        [
+          "UIQA532-INV-04",
+          false
+        ],
+        [
+          "UIQA532-INV-05",
+          false
+        ],
+        [
+          "UIQA532-INV-06",
+          false
+        ],
+        [
+          "UIQA532-INV-07",
+          false
+        ],
+        [
+          "UIQA532-INV-08",
+          false
+        ],
+        [
+          "UIQA532-INV-09",
+          false
+        ],
+        [
+          "UIQA532-INV-10",
+          false
+        ],
+        [
+          "UIQA532-INV-11",
+          false
+        ],
+        [
+          "UIQA532-INV-12",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "供应商发票",
+            "状态",
+            "供应商",
+            "采购合同",
+            "发票金额",
+            "已付",
+            "未付",
+            "超付"
+          ],
+          "rows": [
+            "UIQA532-INV-01 未付款 UIQA530 测试供应商 01 PC-FWJFPW CNY 61.20 CNY 0.00 CNY 61.20 -",
+            "UIQA532-INV-02 未付款 UIQA530 测试供应商 02 PC-PXXF6Q CNY 67.43 CNY 0.00 CNY 67.43 -",
+            "UIQA532-INV-03 未付款 UIQA530 测试供应商 03 PC-5XG7QQ CNY 73.68 CNY 0.00 CNY 73.68 -",
+            "UIQA532-INV-04 未付款 UIQA530 测试供应商 04 PC-BBCMSM CNY 79.95 CNY 0.00 CNY 79.95 -",
+            "UIQA532-INV-05 未付款 UIQA530 测试供应商 05 PC-GP8QT2 CNY 86.24 CNY 0.00 CNY 86.24 -",
+            "UIQA532-INV-06 未付款 UIQA530 测试供应商 06 PC-N2W3UR CNY 92.55 CNY 0.00 CNY 92.55 -",
+            "UIQA532-INV-07 未付款 UIQA530 测试供应商 07 PC-MKS8R5 CNY 98.88 CNY 0.00 CNY 98.88 -",
+            "UIQA532-INV-08 未付款 UIQA530 测试供应商 08 PC-CY8QJB CNY 105.23 CNY 0.00 CNY 105.23 -",
+            "UIQA532-INV-09 未付款 UIQA530 测试供应商 09 PC-RZJ7B2 CNY 111.60 CNY 0.00 CNY 111.60 -",
+            "UIQA532-INV-10 未付款 UIQA530 测试供应商 10 PC-8NZT9K CNY 117.99 CNY 0.00 CNY 117.99 -",
+            "UIQA532-INV-11 未付款 UIQA530 测试供应商 11 PC-GJ2EE2 CNY 124.40 CNY 0.00 CNY 124.40 -",
+            "UIQA532-INV-12 未付款 UIQA530 测试供应商 12 PC-26N6PV CNY 130.83 CNY 0.00 CNY 130.83 -"
+          ],
+          "pager": "共 12 条\n1\n50 条/页",
+          "sorting": 0
+        },
+        {
+          "heads": [
+            "供应商发票",
+            "供应商",
+            "采购合同",
+            "发票金额",
+            "已付款",
+            "应付余额",
+            "超付",
+            "状态"
+          ],
+          "rows": [
+            "UIQA532-INV-01 UIQA530 测试供应商 01 PC-FWJFPW CNY 61.20 CNY 0.00 CNY 61.20 - 未付款",
+            "UIQA532-INV-02 UIQA530 测试供应商 02 PC-PXXF6Q CNY 67.43 CNY 0.00 CNY 67.43 - 未付款",
+            "UIQA532-INV-03 UIQA530 测试供应商 03 PC-5XG7QQ CNY 73.68 CNY 0.00 CNY 73.68 - 未付款",
+            "UIQA532-INV-04 UIQA530 测试供应商 04 PC-BBCMSM CNY 79.95 CNY 0.00 CNY 79.95 - 未付款",
+            "UIQA532-INV-05 UIQA530 测试供应商 05 PC-GP8QT2 CNY 86.24 CNY 0.00 CNY 86.24 - 未付款",
+            "UIQA532-INV-06 UIQA530 测试供应商 06 PC-N2W3UR CNY 92.55 CNY 0.00 CNY 92.55 - 未付款",
+            "UIQA532-INV-07 UIQA530 测试供应商 07 PC-MKS8R5 CNY 98.88 CNY 0.00 CNY 98.88 - 未付款",
+            "UIQA532-INV-08 UIQA530 测试供应商 08 PC-CY8QJB CNY 105.23 CNY 0.00 CNY 105.23 - 未付款",
+            "UIQA532-INV-09 UIQA530 测试供应商 09 PC-RZJ7B2 CNY 111.60 CNY 0.00 CNY 111.60 - 未付款",
+            "UIQA532-INV-10 UIQA530 测试供应商 10 PC-8NZT9K CNY 117.99 CNY 0.00 CNY 117.99 - 未付款",
+            "UIQA532-INV-11 UIQA530 测试供应商 11 PC-GJ2EE2 CNY 124.40 CNY 0.00 CNY 124.40 - 未付款",
+            "UIQA532-INV-12 UIQA530 测试供应商 12 PC-26N6PV CNY 130.83 CNY 0.00 CNY 130.83 - 未付款"
+          ],
+          "pager": "共 12 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ],
+      "dialog": "供应商发票登记供应商发票号发票日期供应商UIQA530 测试供应商 12开票通知输入关键词搜索采购合同PC-26N6PV发票金额币种到期日备注取消登记供应商发票"
+    },
+    "shot": "screenshots/UIQA532-INV-12-1440.png",
+    "line": "UIQA532-INV-12 未付款 UIQA530 测试供应商 12 PC-26N6PV CNY 130.83 CNY 0.00 CNY 130.83 -",
+    "done": true
+  },
+  {
+    "i": 12,
+    "code": "PC-VX8QC4",
+    "token": "UIQA530-PC-13",
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:16:52.383Z",
+    "view": [
+      1440,
+      900
+    ],
+    "route": "/finance/payments",
+    "form": {
+      "text": "供应商发票登记\n供应商发票号\n发票日期\n供应商\nUIQA530 测试供应商 13\n开票通知\n输入关键词搜索\n采购合同\nPC-VX8QC4\n发票金额\n币种\n到期日\n备注\n取消\n登记供应商发票",
+      "fields": [
+        [
+          "供应商发票号",
+          null,
+          "supplier-invoice-no",
+          "text",
+          false,
+          "UIQA532-INV-13"
+        ],
+        [
+          "发票日期",
+          null,
+          "",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "供应商",
+          "供应商",
+          "_r_o_",
+          "search",
+          false,
+          "UIQA530 测试供应商 13"
+        ],
+        [
+          "开票通知",
+          "开票通知",
+          "_r_q_",
+          "search",
+          false,
+          "输入关键词搜索"
+        ],
+        [
+          "采购合同",
+          "采购合同",
+          "_r_s_",
+          "search",
+          false,
+          "PC-VX8QC4"
+        ],
+        [
+          "发票金额",
+          null,
+          "",
+          "text",
+          false,
+          "137.28"
+        ],
+        [
+          "币种",
+          null,
+          "",
+          "text",
+          false,
+          "CNY"
+        ],
+        [
+          "到期日",
+          null,
+          "",
+          "date",
+          false,
+          "2027-01-17"
+        ],
+        [
+          "备注",
+          null,
+          "",
+          "text",
+          false,
+          "UIQA532-INV-13 仅模拟，无实际资金流转"
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "取消",
+          false,
+          "button"
+        ],
+        [
+          "登记供应商发票",
+          false,
+          "submit"
+        ]
+      ]
+    },
+    "id": "UIQA532-INV-13",
+    "note": [
+      "已登记供应商发票 UIQA532-INV-13"
+    ],
+    "after": {
+      "route": "/finance/payments",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n付款管理\n65\n已登记供应商发票 UIQA532-INV-13\n供应商发票列表\n发票搜索\n付款状态\n全部状态\n供应商\n输入供应商编号或名称\n采购合同号\n查询\n发票登记\n供应商发票\t状态\t供应商\t采购合同\t发票金额\t已付\t未付\t超付\nUIQA532-INV-01\t未付款\tUIQA530 测试供应商 01\tPC-FWJFPW\tCNY 61.20\tCNY 0.00\tCNY 61.20\t-\nUIQA532-INV-02\t未付款\tUIQA530 测试供应商 02\tPC-PXXF6Q\tCNY 67.43\tCNY 0.00\tCNY 67.43\t-\nUIQA532-INV-03\t未付款\tUIQA530 测试供应商 03\tPC-5XG7QQ\tCNY 73.68\tCNY 0.00\tCNY 73.68\t-\nUIQA532-INV-04\t未付款\tUIQA530 测试供应商 04\tPC-BBCMSM\tCNY 79.95\tCNY 0.00\tCNY 79.95\t-\nUIQA532-INV-05\t未付款\tUIQA530 测试供应商 05\tPC-GP8QT2\tCNY 86.24\tCNY 0.00\tCNY 86.24\t-\nUIQA532-INV-06\t未付款\tUIQA530 测试供应商 06\tPC-N2W3UR\tCNY 92.55\tCNY 0.00\tCNY 92.55\t-\nUIQA532-INV-07\t未付款\tUIQA530 测试供应商 07\tPC-MKS8R5\tCNY 98.88\tCNY 0.00\tCNY 98.88\t-\nUIQA532-INV-08\t未付款\tUIQA530 测试供应商 08\tPC-CY8QJB\tCNY 105.23\tCNY 0.00\tCNY 105.23\t-\nUIQA532-INV-09\t未付款\tUIQA530 测试供应商 09\tPC-RZJ7B2\tCNY 111.60\tCNY 0.00\tCNY 111.60\t-\nUIQA532-INV-10\t未付款\tUIQA530 测试供应商 10\tPC-8NZT9K\tCNY 117.99\tCNY 0.00\tCNY 117.99\t-\nUIQA532-INV-11\t未付款\tUIQA530 测试供应商 11\tPC-GJ2EE2\tCNY 124.40\tCNY 0.00\tCNY 124.40\t-\nUIQA532-INV-12\t未付款\tUIQA530 测试供应商 12\tPC-26N6PV\tCNY 130.83\tCNY 0.00\tCNY 130.83\t-\nUIQA532-INV-13\t未付款\tUIQA530 测试供应商 13\tPC-VX8QC4\tCNY 137.28\tCNY 0.00\tCNY 137.28\t-\n共 13 条\n1\n50 条/页\n应付账款查询\n应付搜索\n应付状态\n全部状态\n供应商\n输入供应商编号或名称\n采购合同号\n查询\n供应商发票\t供应商\t采购合同\t发票金额\t已付款\t应付余额\t超付\t状态\nUIQA532-INV-01\tUIQA530 测试供应商 01\tPC-FWJFPW\tCNY 61.20\tCNY 0.00\tCNY 61.20\t-\t未付款\nUIQA532-INV-02\tUIQA530 测试供应商 02\tPC-PXXF6Q\tCNY 67.43\tCNY 0.00\tCNY 67.43\t-\t未付款\nUIQA532-INV-03\tUIQA530 测试供应商 03\tPC-5XG7QQ\tCNY 73.68\tCNY 0.00\tCNY 73.68\t-\t未付款\nUIQA532-INV-04\tUIQA530 测试供应商 04\tPC-BBCMSM\tCNY 79.95\tCNY 0.00\tCNY 79.95\t-\t未付款\nUIQA532-INV-05\tUIQA530 测试供应商 05\tPC-GP8QT2\tCNY 86.24\tCNY 0.00\tCNY 86.24\t-\t未付款\nUIQA532-INV-06\tUIQA530 测试供应商 06\tPC-N2W3UR\tCNY 92.55\tCNY 0.00\tCNY 92.55\t-\t未付款\nUIQA532-INV-07\tUIQA530 测试供应商 07\tPC-MKS8R5\tCNY 98.88\tCNY 0.00\tCNY 98.88\t-\t未付款\nUIQA532-INV-08\tUIQA530 测试供应商 08\tPC-CY8QJB\tCNY 105.23\tCNY 0.00\tCNY 105.23\t-\t未付款\nUIQA532-INV-09\tUIQA530 测试供应商 09\tPC-RZJ7B2\tCNY 111.60\tCNY 0.00\tCNY 111.60\t-\t未付款\nUIQA532-INV-10\tUIQA530 测试供应商 10\tPC-8NZT9K\tCNY 117.99\tCNY 0.00\tCNY 117.99\t-\t未付款\nUIQA532-INV-11\tUIQA530 测试供应商 11\tPC-GJ2EE2\tCNY 124.40\tCNY 0.00\tCNY 124.40\t-\t未付款\nUIQA532-INV-12\tUIQA530 测试供应商 12\tPC-26N6PV\tCNY 130.83\tCNY 0.00\tCNY 130.83\t-\t未付款\nUIQA532-INV-13\tUIQA530 测试供应商 13\tPC-VX8QC4\tCNY 137.28\tCNY 0.00\tCNY 137.28\t-\t未付款\n共 13 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "65",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "发票登记",
+          false
+        ],
+        [
+          "UIQA532-INV-01",
+          false
+        ],
+        [
+          "UIQA532-INV-02",
+          false
+        ],
+        [
+          "UIQA532-INV-03",
+          false
+        ],
+        [
+          "UIQA532-INV-04",
+          false
+        ],
+        [
+          "UIQA532-INV-05",
+          false
+        ],
+        [
+          "UIQA532-INV-06",
+          false
+        ],
+        [
+          "UIQA532-INV-07",
+          false
+        ],
+        [
+          "UIQA532-INV-08",
+          false
+        ],
+        [
+          "UIQA532-INV-09",
+          false
+        ],
+        [
+          "UIQA532-INV-10",
+          false
+        ],
+        [
+          "UIQA532-INV-11",
+          false
+        ],
+        [
+          "UIQA532-INV-12",
+          false
+        ],
+        [
+          "UIQA532-INV-13",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "供应商发票",
+            "状态",
+            "供应商",
+            "采购合同",
+            "发票金额",
+            "已付",
+            "未付",
+            "超付"
+          ],
+          "rows": [
+            "UIQA532-INV-01 未付款 UIQA530 测试供应商 01 PC-FWJFPW CNY 61.20 CNY 0.00 CNY 61.20 -",
+            "UIQA532-INV-02 未付款 UIQA530 测试供应商 02 PC-PXXF6Q CNY 67.43 CNY 0.00 CNY 67.43 -",
+            "UIQA532-INV-03 未付款 UIQA530 测试供应商 03 PC-5XG7QQ CNY 73.68 CNY 0.00 CNY 73.68 -",
+            "UIQA532-INV-04 未付款 UIQA530 测试供应商 04 PC-BBCMSM CNY 79.95 CNY 0.00 CNY 79.95 -",
+            "UIQA532-INV-05 未付款 UIQA530 测试供应商 05 PC-GP8QT2 CNY 86.24 CNY 0.00 CNY 86.24 -",
+            "UIQA532-INV-06 未付款 UIQA530 测试供应商 06 PC-N2W3UR CNY 92.55 CNY 0.00 CNY 92.55 -",
+            "UIQA532-INV-07 未付款 UIQA530 测试供应商 07 PC-MKS8R5 CNY 98.88 CNY 0.00 CNY 98.88 -",
+            "UIQA532-INV-08 未付款 UIQA530 测试供应商 08 PC-CY8QJB CNY 105.23 CNY 0.00 CNY 105.23 -",
+            "UIQA532-INV-09 未付款 UIQA530 测试供应商 09 PC-RZJ7B2 CNY 111.60 CNY 0.00 CNY 111.60 -",
+            "UIQA532-INV-10 未付款 UIQA530 测试供应商 10 PC-8NZT9K CNY 117.99 CNY 0.00 CNY 117.99 -",
+            "UIQA532-INV-11 未付款 UIQA530 测试供应商 11 PC-GJ2EE2 CNY 124.40 CNY 0.00 CNY 124.40 -",
+            "UIQA532-INV-12 未付款 UIQA530 测试供应商 12 PC-26N6PV CNY 130.83 CNY 0.00 CNY 130.83 -",
+            "UIQA532-INV-13 未付款 UIQA530 测试供应商 13 PC-VX8QC4 CNY 137.28 CNY 0.00 CNY 137.28 -"
+          ],
+          "pager": "共 13 条\n1\n50 条/页",
+          "sorting": 0
+        },
+        {
+          "heads": [
+            "供应商发票",
+            "供应商",
+            "采购合同",
+            "发票金额",
+            "已付款",
+            "应付余额",
+            "超付",
+            "状态"
+          ],
+          "rows": [
+            "UIQA532-INV-01 UIQA530 测试供应商 01 PC-FWJFPW CNY 61.20 CNY 0.00 CNY 61.20 - 未付款",
+            "UIQA532-INV-02 UIQA530 测试供应商 02 PC-PXXF6Q CNY 67.43 CNY 0.00 CNY 67.43 - 未付款",
+            "UIQA532-INV-03 UIQA530 测试供应商 03 PC-5XG7QQ CNY 73.68 CNY 0.00 CNY 73.68 - 未付款",
+            "UIQA532-INV-04 UIQA530 测试供应商 04 PC-BBCMSM CNY 79.95 CNY 0.00 CNY 79.95 - 未付款",
+            "UIQA532-INV-05 UIQA530 测试供应商 05 PC-GP8QT2 CNY 86.24 CNY 0.00 CNY 86.24 - 未付款",
+            "UIQA532-INV-06 UIQA530 测试供应商 06 PC-N2W3UR CNY 92.55 CNY 0.00 CNY 92.55 - 未付款",
+            "UIQA532-INV-07 UIQA530 测试供应商 07 PC-MKS8R5 CNY 98.88 CNY 0.00 CNY 98.88 - 未付款",
+            "UIQA532-INV-08 UIQA530 测试供应商 08 PC-CY8QJB CNY 105.23 CNY 0.00 CNY 105.23 - 未付款",
+            "UIQA532-INV-09 UIQA530 测试供应商 09 PC-RZJ7B2 CNY 111.60 CNY 0.00 CNY 111.60 - 未付款",
+            "UIQA532-INV-10 UIQA530 测试供应商 10 PC-8NZT9K CNY 117.99 CNY 0.00 CNY 117.99 - 未付款",
+            "UIQA532-INV-11 UIQA530 测试供应商 11 PC-GJ2EE2 CNY 124.40 CNY 0.00 CNY 124.40 - 未付款",
+            "UIQA532-INV-12 UIQA530 测试供应商 12 PC-26N6PV CNY 130.83 CNY 0.00 CNY 130.83 - 未付款",
+            "UIQA532-INV-13 UIQA530 测试供应商 13 PC-VX8QC4 CNY 137.28 CNY 0.00 CNY 137.28 - 未付款"
+          ],
+          "pager": "共 13 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ],
+      "dialog": "供应商发票登记供应商发票号发票日期供应商UIQA530 测试供应商 13开票通知输入关键词搜索采购合同PC-VX8QC4发票金额币种到期日备注取消登记供应商发票"
+    },
+    "shot": "screenshots/UIQA532-INV-13-1440.png",
+    "line": "UIQA532-INV-13 未付款 UIQA530 测试供应商 13 PC-VX8QC4 CNY 137.28 CNY 0.00 CNY 137.28 -",
+    "done": true
+  },
+  {
+    "i": 13,
+    "code": "PC-ZFDYJU",
+    "token": "UIQA530-PC-14",
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:16:54.730Z",
+    "view": [
+      1440,
+      900
+    ],
+    "route": "/finance/payments",
+    "form": {
+      "text": "供应商发票登记\n供应商发票号\n发票日期\n供应商\nUIQA530 测试供应商 14\n开票通知\n输入关键词搜索\n采购合同\nPC-ZFDYJU\n发票金额\n币种\n到期日\n备注\n取消\n登记供应商发票",
+      "fields": [
+        [
+          "供应商发票号",
+          null,
+          "supplier-invoice-no",
+          "text",
+          false,
+          "UIQA532-INV-14"
+        ],
+        [
+          "发票日期",
+          null,
+          "",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "供应商",
+          "供应商",
+          "_r_o_",
+          "search",
+          false,
+          "UIQA530 测试供应商 14"
+        ],
+        [
+          "开票通知",
+          "开票通知",
+          "_r_q_",
+          "search",
+          false,
+          "输入关键词搜索"
+        ],
+        [
+          "采购合同",
+          "采购合同",
+          "_r_s_",
+          "search",
+          false,
+          "PC-ZFDYJU"
+        ],
+        [
+          "发票金额",
+          null,
+          "",
+          "text",
+          false,
+          "143.75"
+        ],
+        [
+          "币种",
+          null,
+          "",
+          "text",
+          false,
+          "CNY"
+        ],
+        [
+          "到期日",
+          null,
+          "",
+          "date",
+          false,
+          "2027-01-17"
+        ],
+        [
+          "备注",
+          null,
+          "",
+          "text",
+          false,
+          "UIQA532-INV-14 仅模拟，无实际资金流转"
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "取消",
+          false,
+          "button"
+        ],
+        [
+          "登记供应商发票",
+          false,
+          "submit"
+        ]
+      ]
+    },
+    "id": "UIQA532-INV-14",
+    "note": [
+      "已登记供应商发票 UIQA532-INV-14"
+    ],
+    "after": {
+      "route": "/finance/payments",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n付款管理\n65\n已登记供应商发票 UIQA532-INV-14\n供应商发票列表\n发票搜索\n付款状态\n全部状态\n供应商\n输入供应商编号或名称\n采购合同号\n查询\n发票登记\n供应商发票\t状态\t供应商\t采购合同\t发票金额\t已付\t未付\t超付\nUIQA532-INV-01\t未付款\tUIQA530 测试供应商 01\tPC-FWJFPW\tCNY 61.20\tCNY 0.00\tCNY 61.20\t-\nUIQA532-INV-02\t未付款\tUIQA530 测试供应商 02\tPC-PXXF6Q\tCNY 67.43\tCNY 0.00\tCNY 67.43\t-\nUIQA532-INV-03\t未付款\tUIQA530 测试供应商 03\tPC-5XG7QQ\tCNY 73.68\tCNY 0.00\tCNY 73.68\t-\nUIQA532-INV-04\t未付款\tUIQA530 测试供应商 04\tPC-BBCMSM\tCNY 79.95\tCNY 0.00\tCNY 79.95\t-\nUIQA532-INV-05\t未付款\tUIQA530 测试供应商 05\tPC-GP8QT2\tCNY 86.24\tCNY 0.00\tCNY 86.24\t-\nUIQA532-INV-06\t未付款\tUIQA530 测试供应商 06\tPC-N2W3UR\tCNY 92.55\tCNY 0.00\tCNY 92.55\t-\nUIQA532-INV-07\t未付款\tUIQA530 测试供应商 07\tPC-MKS8R5\tCNY 98.88\tCNY 0.00\tCNY 98.88\t-\nUIQA532-INV-08\t未付款\tUIQA530 测试供应商 08\tPC-CY8QJB\tCNY 105.23\tCNY 0.00\tCNY 105.23\t-\nUIQA532-INV-09\t未付款\tUIQA530 测试供应商 09\tPC-RZJ7B2\tCNY 111.60\tCNY 0.00\tCNY 111.60\t-\nUIQA532-INV-10\t未付款\tUIQA530 测试供应商 10\tPC-8NZT9K\tCNY 117.99\tCNY 0.00\tCNY 117.99\t-\nUIQA532-INV-11\t未付款\tUIQA530 测试供应商 11\tPC-GJ2EE2\tCNY 124.40\tCNY 0.00\tCNY 124.40\t-\nUIQA532-INV-12\t未付款\tUIQA530 测试供应商 12\tPC-26N6PV\tCNY 130.83\tCNY 0.00\tCNY 130.83\t-\nUIQA532-INV-13\t未付款\tUIQA530 测试供应商 13\tPC-VX8QC4\tCNY 137.28\tCNY 0.00\tCNY 137.28\t-\nUIQA532-INV-14\t未付款\tUIQA530 测试供应商 14\tPC-ZFDYJU\tCNY 143.75\tCNY 0.00\tCNY 143.75\t-\n共 14 条\n1\n50 条/页\n应付账款查询\n应付搜索\n应付状态\n全部状态\n供应商\n输入供应商编号或名称\n采购合同号\n查询\n供应商发票\t供应商\t采购合同\t发票金额\t已付款\t应付余额\t超付\t状态\nUIQA532-INV-01\tUIQA530 测试供应商 01\tPC-FWJFPW\tCNY 61.20\tCNY 0.00\tCNY 61.20\t-\t未付款\nUIQA532-INV-02\tUIQA530 测试供应商 02\tPC-PXXF6Q\tCNY 67.43\tCNY 0.00\tCNY 67.43\t-\t未付款\nUIQA532-INV-03\tUIQA530 测试供应商 03\tPC-5XG7QQ\tCNY 73.68\tCNY 0.00\tCNY 73.68\t-\t未付款\nUIQA532-INV-04\tUIQA530 测试供应商 04\tPC-BBCMSM\tCNY 79.95\tCNY 0.00\tCNY 79.95\t-\t未付款\nUIQA532-INV-05\tUIQA530 测试供应商 05\tPC-GP8QT2\tCNY 86.24\tCNY 0.00\tCNY 86.24\t-\t未付款\nUIQA532-INV-06\tUIQA530 测试供应商 06\tPC-N2W3UR\tCNY 92.55\tCNY 0.00\tCNY 92.55\t-\t未付款\nUIQA532-INV-07\tUIQA530 测试供应商 07\tPC-MKS8R5\tCNY 98.88\tCNY 0.00\tCNY 98.88\t-\t未付款\nUIQA532-INV-08\tUIQA530 测试供应商 08\tPC-CY8QJB\tCNY 105.23\tCNY 0.00\tCNY 105.23\t-\t未付款\nUIQA532-INV-09\tUIQA530 测试供应商 09\tPC-RZJ7B2\tCNY 111.60\tCNY 0.00\tCNY 111.60\t-\t未付款\nUIQA532-INV-10\tUIQA530 测试供应商 10\tPC-8NZT9K\tCNY 117.99\tCNY 0.00\tCNY 117.99\t-\t未付款\nUIQA532-INV-11\tUIQA530 测试供应商 11\tPC-GJ2EE2\tCNY 124.40\tCNY 0.00\tCNY 124.40\t-\t未付款\nUIQA532-INV-12\tUIQA530 测试供应商 12\tPC-26N6PV\tCNY 130.83\tCNY 0.00\tCNY 130.83\t-\t未付款\nUIQA532-INV-13\tUIQA530 测试供应商 13\tPC-VX8QC4\tCNY 137.28\tCNY 0.00\tCNY 137.28\t-\t未付款\nUIQA532-INV-14\tUIQA530 测试供应商 14\tPC-ZFDYJU\tCNY 143.75\tCNY 0.00\tCNY 143.75\t-\t未付款\n共 14 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "65",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "发票登记",
+          false
+        ],
+        [
+          "UIQA532-INV-01",
+          false
+        ],
+        [
+          "UIQA532-INV-02",
+          false
+        ],
+        [
+          "UIQA532-INV-03",
+          false
+        ],
+        [
+          "UIQA532-INV-04",
+          false
+        ],
+        [
+          "UIQA532-INV-05",
+          false
+        ],
+        [
+          "UIQA532-INV-06",
+          false
+        ],
+        [
+          "UIQA532-INV-07",
+          false
+        ],
+        [
+          "UIQA532-INV-08",
+          false
+        ],
+        [
+          "UIQA532-INV-09",
+          false
+        ],
+        [
+          "UIQA532-INV-10",
+          false
+        ],
+        [
+          "UIQA532-INV-11",
+          false
+        ],
+        [
+          "UIQA532-INV-12",
+          false
+        ],
+        [
+          "UIQA532-INV-13",
+          false
+        ],
+        [
+          "UIQA532-INV-14",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "供应商发票",
+            "状态",
+            "供应商",
+            "采购合同",
+            "发票金额",
+            "已付",
+            "未付",
+            "超付"
+          ],
+          "rows": [
+            "UIQA532-INV-01 未付款 UIQA530 测试供应商 01 PC-FWJFPW CNY 61.20 CNY 0.00 CNY 61.20 -",
+            "UIQA532-INV-02 未付款 UIQA530 测试供应商 02 PC-PXXF6Q CNY 67.43 CNY 0.00 CNY 67.43 -",
+            "UIQA532-INV-03 未付款 UIQA530 测试供应商 03 PC-5XG7QQ CNY 73.68 CNY 0.00 CNY 73.68 -",
+            "UIQA532-INV-04 未付款 UIQA530 测试供应商 04 PC-BBCMSM CNY 79.95 CNY 0.00 CNY 79.95 -",
+            "UIQA532-INV-05 未付款 UIQA530 测试供应商 05 PC-GP8QT2 CNY 86.24 CNY 0.00 CNY 86.24 -",
+            "UIQA532-INV-06 未付款 UIQA530 测试供应商 06 PC-N2W3UR CNY 92.55 CNY 0.00 CNY 92.55 -",
+            "UIQA532-INV-07 未付款 UIQA530 测试供应商 07 PC-MKS8R5 CNY 98.88 CNY 0.00 CNY 98.88 -",
+            "UIQA532-INV-08 未付款 UIQA530 测试供应商 08 PC-CY8QJB CNY 105.23 CNY 0.00 CNY 105.23 -",
+            "UIQA532-INV-09 未付款 UIQA530 测试供应商 09 PC-RZJ7B2 CNY 111.60 CNY 0.00 CNY 111.60 -",
+            "UIQA532-INV-10 未付款 UIQA530 测试供应商 10 PC-8NZT9K CNY 117.99 CNY 0.00 CNY 117.99 -",
+            "UIQA532-INV-11 未付款 UIQA530 测试供应商 11 PC-GJ2EE2 CNY 124.40 CNY 0.00 CNY 124.40 -",
+            "UIQA532-INV-12 未付款 UIQA530 测试供应商 12 PC-26N6PV CNY 130.83 CNY 0.00 CNY 130.83 -",
+            "UIQA532-INV-13 未付款 UIQA530 测试供应商 13 PC-VX8QC4 CNY 137.28 CNY 0.00 CNY 137.28 -",
+            "UIQA532-INV-14 未付款 UIQA530 测试供应商 14 PC-ZFDYJU CNY 143.75 CNY 0.00 CNY 143.75 -"
+          ],
+          "pager": "共 14 条\n1\n50 条/页",
+          "sorting": 0
+        },
+        {
+          "heads": [
+            "供应商发票",
+            "供应商",
+            "采购合同",
+            "发票金额",
+            "已付款",
+            "应付余额",
+            "超付",
+            "状态"
+          ],
+          "rows": [
+            "UIQA532-INV-01 UIQA530 测试供应商 01 PC-FWJFPW CNY 61.20 CNY 0.00 CNY 61.20 - 未付款",
+            "UIQA532-INV-02 UIQA530 测试供应商 02 PC-PXXF6Q CNY 67.43 CNY 0.00 CNY 67.43 - 未付款",
+            "UIQA532-INV-03 UIQA530 测试供应商 03 PC-5XG7QQ CNY 73.68 CNY 0.00 CNY 73.68 - 未付款",
+            "UIQA532-INV-04 UIQA530 测试供应商 04 PC-BBCMSM CNY 79.95 CNY 0.00 CNY 79.95 - 未付款",
+            "UIQA532-INV-05 UIQA530 测试供应商 05 PC-GP8QT2 CNY 86.24 CNY 0.00 CNY 86.24 - 未付款",
+            "UIQA532-INV-06 UIQA530 测试供应商 06 PC-N2W3UR CNY 92.55 CNY 0.00 CNY 92.55 - 未付款",
+            "UIQA532-INV-07 UIQA530 测试供应商 07 PC-MKS8R5 CNY 98.88 CNY 0.00 CNY 98.88 - 未付款",
+            "UIQA532-INV-08 UIQA530 测试供应商 08 PC-CY8QJB CNY 105.23 CNY 0.00 CNY 105.23 - 未付款",
+            "UIQA532-INV-09 UIQA530 测试供应商 09 PC-RZJ7B2 CNY 111.60 CNY 0.00 CNY 111.60 - 未付款",
+            "UIQA532-INV-10 UIQA530 测试供应商 10 PC-8NZT9K CNY 117.99 CNY 0.00 CNY 117.99 - 未付款",
+            "UIQA532-INV-11 UIQA530 测试供应商 11 PC-GJ2EE2 CNY 124.40 CNY 0.00 CNY 124.40 - 未付款",
+            "UIQA532-INV-12 UIQA530 测试供应商 12 PC-26N6PV CNY 130.83 CNY 0.00 CNY 130.83 - 未付款",
+            "UIQA532-INV-13 UIQA530 测试供应商 13 PC-VX8QC4 CNY 137.28 CNY 0.00 CNY 137.28 - 未付款",
+            "UIQA532-INV-14 UIQA530 测试供应商 14 PC-ZFDYJU CNY 143.75 CNY 0.00 CNY 143.75 - 未付款"
+          ],
+          "pager": "共 14 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ],
+      "dialog": "供应商发票登记供应商发票号发票日期供应商UIQA530 测试供应商 14开票通知输入关键词搜索采购合同PC-ZFDYJU发票金额币种到期日备注取消登记供应商发票"
+    },
+    "shot": "screenshots/UIQA532-INV-14-1440.png",
+    "line": "UIQA532-INV-14 未付款 UIQA530 测试供应商 14 PC-ZFDYJU CNY 143.75 CNY 0.00 CNY 143.75 -",
+    "done": true
+  },
+  {
+    "i": 14,
+    "code": "PC-GWQ6PA",
+    "token": "UIQA530-PC-15",
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:16:57.102Z",
+    "view": [
+      1440,
+      900
+    ],
+    "route": "/finance/payments",
+    "form": {
+      "text": "供应商发票登记\n供应商发票号\n发票日期\n供应商\nUIQA530 测试供应商 15\n开票通知\n输入关键词搜索\n采购合同\nPC-GWQ6PA\n发票金额\n币种\n到期日\n备注\n取消\n登记供应商发票",
+      "fields": [
+        [
+          "供应商发票号",
+          null,
+          "supplier-invoice-no",
+          "text",
+          false,
+          "UIQA532-INV-15"
+        ],
+        [
+          "发票日期",
+          null,
+          "",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "供应商",
+          "供应商",
+          "_r_o_",
+          "search",
+          false,
+          "UIQA530 测试供应商 15"
+        ],
+        [
+          "开票通知",
+          "开票通知",
+          "_r_q_",
+          "search",
+          false,
+          "输入关键词搜索"
+        ],
+        [
+          "采购合同",
+          "采购合同",
+          "_r_s_",
+          "search",
+          false,
+          "PC-GWQ6PA"
+        ],
+        [
+          "发票金额",
+          null,
+          "",
+          "text",
+          false,
+          "150.24"
+        ],
+        [
+          "币种",
+          null,
+          "",
+          "text",
+          false,
+          "CNY"
+        ],
+        [
+          "到期日",
+          null,
+          "",
+          "date",
+          false,
+          "2027-01-17"
+        ],
+        [
+          "备注",
+          null,
+          "",
+          "text",
+          false,
+          "UIQA532-INV-15 仅模拟，无实际资金流转"
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "取消",
+          false,
+          "button"
+        ],
+        [
+          "登记供应商发票",
+          false,
+          "submit"
+        ]
+      ]
+    },
+    "id": "UIQA532-INV-15",
+    "note": [
+      "已登记供应商发票 UIQA532-INV-15"
+    ],
+    "after": {
+      "route": "/finance/payments",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n付款管理\n65\n已登记供应商发票 UIQA532-INV-15\n供应商发票列表\n发票搜索\n付款状态\n全部状态\n供应商\n输入供应商编号或名称\n采购合同号\n查询\n发票登记\n供应商发票\t状态\t供应商\t采购合同\t发票金额\t已付\t未付\t超付\nUIQA532-INV-01\t未付款\tUIQA530 测试供应商 01\tPC-FWJFPW\tCNY 61.20\tCNY 0.00\tCNY 61.20\t-\nUIQA532-INV-02\t未付款\tUIQA530 测试供应商 02\tPC-PXXF6Q\tCNY 67.43\tCNY 0.00\tCNY 67.43\t-\nUIQA532-INV-03\t未付款\tUIQA530 测试供应商 03\tPC-5XG7QQ\tCNY 73.68\tCNY 0.00\tCNY 73.68\t-\nUIQA532-INV-04\t未付款\tUIQA530 测试供应商 04\tPC-BBCMSM\tCNY 79.95\tCNY 0.00\tCNY 79.95\t-\nUIQA532-INV-05\t未付款\tUIQA530 测试供应商 05\tPC-GP8QT2\tCNY 86.24\tCNY 0.00\tCNY 86.24\t-\nUIQA532-INV-06\t未付款\tUIQA530 测试供应商 06\tPC-N2W3UR\tCNY 92.55\tCNY 0.00\tCNY 92.55\t-\nUIQA532-INV-07\t未付款\tUIQA530 测试供应商 07\tPC-MKS8R5\tCNY 98.88\tCNY 0.00\tCNY 98.88\t-\nUIQA532-INV-08\t未付款\tUIQA530 测试供应商 08\tPC-CY8QJB\tCNY 105.23\tCNY 0.00\tCNY 105.23\t-\nUIQA532-INV-09\t未付款\tUIQA530 测试供应商 09\tPC-RZJ7B2\tCNY 111.60\tCNY 0.00\tCNY 111.60\t-\nUIQA532-INV-10\t未付款\tUIQA530 测试供应商 10\tPC-8NZT9K\tCNY 117.99\tCNY 0.00\tCNY 117.99\t-\nUIQA532-INV-11\t未付款\tUIQA530 测试供应商 11\tPC-GJ2EE2\tCNY 124.40\tCNY 0.00\tCNY 124.40\t-\nUIQA532-INV-12\t未付款\tUIQA530 测试供应商 12\tPC-26N6PV\tCNY 130.83\tCNY 0.00\tCNY 130.83\t-\nUIQA532-INV-13\t未付款\tUIQA530 测试供应商 13\tPC-VX8QC4\tCNY 137.28\tCNY 0.00\tCNY 137.28\t-\nUIQA532-INV-14\t未付款\tUIQA530 测试供应商 14\tPC-ZFDYJU\tCNY 143.75\tCNY 0.00\tCNY 143.75\t-\nUIQA532-INV-15\t未付款\tUIQA530 测试供应商 15\tPC-GWQ6PA\tCNY 150.24\tCNY 0.00\tCNY 150.24\t-\n共 15 条\n1\n50 条/页\n应付账款查询\n应付搜索\n应付状态\n全部状态\n供应商\n输入供应商编号或名称\n采购合同号\n查询\n供应商发票\t供应商\t采购合同\t发票金额\t已付款\t应付余额\t超付\t状态\nUIQA532-INV-01\tUIQA530 测试供应商 01\tPC-FWJFPW\tCNY 61.20\tCNY 0.00\tCNY 61.20\t-\t未付款\nUIQA532-INV-02\tUIQA530 测试供应商 02\tPC-PXXF6Q\tCNY 67.43\tCNY 0.00\tCNY 67.43\t-\t未付款\nUIQA532-INV-03\tUIQA530 测试供应商 03\tPC-5XG7QQ\tCNY 73.68\tCNY 0.00\tCNY 73.68\t-\t未付款\nUIQA532-INV-04\tUIQA530 测试供应商 04\tPC-BBCMSM\tCNY 79.95\tCNY 0.00\tCNY 79.95\t-\t未付款\nUIQA532-INV-05\tUIQA530 测试供应商 05\tPC-GP8QT2\tCNY 86.24\tCNY 0.00\tCNY 86.24\t-\t未付款\nUIQA532-INV-06\tUIQA530 测试供应商 06\tPC-N2W3UR\tCNY 92.55\tCNY 0.00\tCNY 92.55\t-\t未付款\nUIQA532-INV-07\tUIQA530 测试供应商 07\tPC-MKS8R5\tCNY 98.88\tCNY 0.00\tCNY 98.88\t-\t未付款\nUIQA532-INV-08\tUIQA530 测试供应商 08\tPC-CY8QJB\tCNY 105.23\tCNY 0.00\tCNY 105.23\t-\t未付款\nUIQA532-INV-09\tUIQA530 测试供应商 09\tPC-RZJ7B2\tCNY 111.60\tCNY 0.00\tCNY 111.60\t-\t未付款\nUIQA532-INV-10\tUIQA530 测试供应商 10\tPC-8NZT9K\tCNY 117.99\tCNY 0.00\tCNY 117.99\t-\t未付款\nUIQA532-INV-11\tUIQA530 测试供应商 11\tPC-GJ2EE2\tCNY 124.40\tCNY 0.00\tCNY 124.40\t-\t未付款\nUIQA532-INV-12\tUIQA530 测试供应商 12\tPC-26N6PV\tCNY 130.83\tCNY 0.00\tCNY 130.83\t-\t未付款\nUIQA532-INV-13\tUIQA530 测试供应商 13\tPC-VX8QC4\tCNY 137.28\tCNY 0.00\tCNY 137.28\t-\t未付款\nUIQA532-INV-14\tUIQA530 测试供应商 14\tPC-ZFDYJU\tCNY 143.75\tCNY 0.00\tCNY 143.75\t-\t未付款\nUIQA532-INV-15\tUIQA530 测试供应商 15\tPC-GWQ6PA\tCNY 150.24\tCNY 0.00\tCNY 150.24\t-\t未付款\n共 15 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "65",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "发票登记",
+          false
+        ],
+        [
+          "UIQA532-INV-01",
+          false
+        ],
+        [
+          "UIQA532-INV-02",
+          false
+        ],
+        [
+          "UIQA532-INV-03",
+          false
+        ],
+        [
+          "UIQA532-INV-04",
+          false
+        ],
+        [
+          "UIQA532-INV-05",
+          false
+        ],
+        [
+          "UIQA532-INV-06",
+          false
+        ],
+        [
+          "UIQA532-INV-07",
+          false
+        ],
+        [
+          "UIQA532-INV-08",
+          false
+        ],
+        [
+          "UIQA532-INV-09",
+          false
+        ],
+        [
+          "UIQA532-INV-10",
+          false
+        ],
+        [
+          "UIQA532-INV-11",
+          false
+        ],
+        [
+          "UIQA532-INV-12",
+          false
+        ],
+        [
+          "UIQA532-INV-13",
+          false
+        ],
+        [
+          "UIQA532-INV-14",
+          false
+        ],
+        [
+          "UIQA532-INV-15",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "供应商发票",
+            "状态",
+            "供应商",
+            "采购合同",
+            "发票金额",
+            "已付",
+            "未付",
+            "超付"
+          ],
+          "rows": [
+            "UIQA532-INV-01 未付款 UIQA530 测试供应商 01 PC-FWJFPW CNY 61.20 CNY 0.00 CNY 61.20 -",
+            "UIQA532-INV-02 未付款 UIQA530 测试供应商 02 PC-PXXF6Q CNY 67.43 CNY 0.00 CNY 67.43 -",
+            "UIQA532-INV-03 未付款 UIQA530 测试供应商 03 PC-5XG7QQ CNY 73.68 CNY 0.00 CNY 73.68 -",
+            "UIQA532-INV-04 未付款 UIQA530 测试供应商 04 PC-BBCMSM CNY 79.95 CNY 0.00 CNY 79.95 -",
+            "UIQA532-INV-05 未付款 UIQA530 测试供应商 05 PC-GP8QT2 CNY 86.24 CNY 0.00 CNY 86.24 -",
+            "UIQA532-INV-06 未付款 UIQA530 测试供应商 06 PC-N2W3UR CNY 92.55 CNY 0.00 CNY 92.55 -",
+            "UIQA532-INV-07 未付款 UIQA530 测试供应商 07 PC-MKS8R5 CNY 98.88 CNY 0.00 CNY 98.88 -",
+            "UIQA532-INV-08 未付款 UIQA530 测试供应商 08 PC-CY8QJB CNY 105.23 CNY 0.00 CNY 105.23 -",
+            "UIQA532-INV-09 未付款 UIQA530 测试供应商 09 PC-RZJ7B2 CNY 111.60 CNY 0.00 CNY 111.60 -",
+            "UIQA532-INV-10 未付款 UIQA530 测试供应商 10 PC-8NZT9K CNY 117.99 CNY 0.00 CNY 117.99 -",
+            "UIQA532-INV-11 未付款 UIQA530 测试供应商 11 PC-GJ2EE2 CNY 124.40 CNY 0.00 CNY 124.40 -",
+            "UIQA532-INV-12 未付款 UIQA530 测试供应商 12 PC-26N6PV CNY 130.83 CNY 0.00 CNY 130.83 -",
+            "UIQA532-INV-13 未付款 UIQA530 测试供应商 13 PC-VX8QC4 CNY 137.28 CNY 0.00 CNY 137.28 -",
+            "UIQA532-INV-14 未付款 UIQA530 测试供应商 14 PC-ZFDYJU CNY 143.75 CNY 0.00 CNY 143.75 -",
+            "UIQA532-INV-15 未付款 UIQA530 测试供应商 15 PC-GWQ6PA CNY 150.24 CNY 0.00 CNY 150.24 -"
+          ],
+          "pager": "共 15 条\n1\n50 条/页",
+          "sorting": 0
+        },
+        {
+          "heads": [
+            "供应商发票",
+            "供应商",
+            "采购合同",
+            "发票金额",
+            "已付款",
+            "应付余额",
+            "超付",
+            "状态"
+          ],
+          "rows": [
+            "UIQA532-INV-01 UIQA530 测试供应商 01 PC-FWJFPW CNY 61.20 CNY 0.00 CNY 61.20 - 未付款",
+            "UIQA532-INV-02 UIQA530 测试供应商 02 PC-PXXF6Q CNY 67.43 CNY 0.00 CNY 67.43 - 未付款",
+            "UIQA532-INV-03 UIQA530 测试供应商 03 PC-5XG7QQ CNY 73.68 CNY 0.00 CNY 73.68 - 未付款",
+            "UIQA532-INV-04 UIQA530 测试供应商 04 PC-BBCMSM CNY 79.95 CNY 0.00 CNY 79.95 - 未付款",
+            "UIQA532-INV-05 UIQA530 测试供应商 05 PC-GP8QT2 CNY 86.24 CNY 0.00 CNY 86.24 - 未付款",
+            "UIQA532-INV-06 UIQA530 测试供应商 06 PC-N2W3UR CNY 92.55 CNY 0.00 CNY 92.55 - 未付款",
+            "UIQA532-INV-07 UIQA530 测试供应商 07 PC-MKS8R5 CNY 98.88 CNY 0.00 CNY 98.88 - 未付款",
+            "UIQA532-INV-08 UIQA530 测试供应商 08 PC-CY8QJB CNY 105.23 CNY 0.00 CNY 105.23 - 未付款",
+            "UIQA532-INV-09 UIQA530 测试供应商 09 PC-RZJ7B2 CNY 111.60 CNY 0.00 CNY 111.60 - 未付款",
+            "UIQA532-INV-10 UIQA530 测试供应商 10 PC-8NZT9K CNY 117.99 CNY 0.00 CNY 117.99 - 未付款",
+            "UIQA532-INV-11 UIQA530 测试供应商 11 PC-GJ2EE2 CNY 124.40 CNY 0.00 CNY 124.40 - 未付款",
+            "UIQA532-INV-12 UIQA530 测试供应商 12 PC-26N6PV CNY 130.83 CNY 0.00 CNY 130.83 - 未付款",
+            "UIQA532-INV-13 UIQA530 测试供应商 13 PC-VX8QC4 CNY 137.28 CNY 0.00 CNY 137.28 - 未付款",
+            "UIQA532-INV-14 UIQA530 测试供应商 14 PC-ZFDYJU CNY 143.75 CNY 0.00 CNY 143.75 - 未付款",
+            "UIQA532-INV-15 UIQA530 测试供应商 15 PC-GWQ6PA CNY 150.24 CNY 0.00 CNY 150.24 - 未付款"
+          ],
+          "pager": "共 15 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ],
+      "dialog": "供应商发票登记供应商发票号发票日期供应商UIQA530 测试供应商 15开票通知输入关键词搜索采购合同PC-GWQ6PA发票金额币种到期日备注取消登记供应商发票"
+    },
+    "shot": "screenshots/UIQA532-INV-15-1440.png",
+    "line": "UIQA532-INV-15 未付款 UIQA530 测试供应商 15 PC-GWQ6PA CNY 150.24 CNY 0.00 CNY 150.24 -",
+    "done": true
+  },
+  {
+    "i": 15,
+    "code": "PC-Z4CBTJ",
+    "token": "UIQA530-PC-16",
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:16:59.518Z",
+    "view": [
+      1440,
+      900
+    ],
+    "route": "/finance/payments",
+    "form": {
+      "text": "供应商发票登记\n供应商发票号\n发票日期\n供应商\nUIQA530 测试供应商 16\n开票通知\n输入关键词搜索\n采购合同\nPC-Z4CBTJ\n发票金额\n币种\n到期日\n备注\n取消\n登记供应商发票",
+      "fields": [
+        [
+          "供应商发票号",
+          null,
+          "supplier-invoice-no",
+          "text",
+          false,
+          "UIQA532-INV-16"
+        ],
+        [
+          "发票日期",
+          null,
+          "",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "供应商",
+          "供应商",
+          "_r_o_",
+          "search",
+          false,
+          "UIQA530 测试供应商 16"
+        ],
+        [
+          "开票通知",
+          "开票通知",
+          "_r_q_",
+          "search",
+          false,
+          "输入关键词搜索"
+        ],
+        [
+          "采购合同",
+          "采购合同",
+          "_r_s_",
+          "search",
+          false,
+          "PC-Z4CBTJ"
+        ],
+        [
+          "发票金额",
+          null,
+          "",
+          "text",
+          false,
+          "156.75"
+        ],
+        [
+          "币种",
+          null,
+          "",
+          "text",
+          false,
+          "CNY"
+        ],
+        [
+          "到期日",
+          null,
+          "",
+          "date",
+          false,
+          "2027-01-17"
+        ],
+        [
+          "备注",
+          null,
+          "",
+          "text",
+          false,
+          "UIQA532-INV-16 仅模拟，无实际资金流转"
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "取消",
+          false,
+          "button"
+        ],
+        [
+          "登记供应商发票",
+          false,
+          "submit"
+        ]
+      ]
+    },
+    "id": "UIQA532-INV-16",
+    "note": [
+      "已登记供应商发票 UIQA532-INV-16"
+    ],
+    "after": {
+      "route": "/finance/payments",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n付款管理\n65\n已登记供应商发票 UIQA532-INV-16\n供应商发票列表\n发票搜索\n付款状态\n全部状态\n供应商\n输入供应商编号或名称\n采购合同号\n查询\n发票登记\n供应商发票\t状态\t供应商\t采购合同\t发票金额\t已付\t未付\t超付\nUIQA532-INV-01\t未付款\tUIQA530 测试供应商 01\tPC-FWJFPW\tCNY 61.20\tCNY 0.00\tCNY 61.20\t-\nUIQA532-INV-02\t未付款\tUIQA530 测试供应商 02\tPC-PXXF6Q\tCNY 67.43\tCNY 0.00\tCNY 67.43\t-\nUIQA532-INV-03\t未付款\tUIQA530 测试供应商 03\tPC-5XG7QQ\tCNY 73.68\tCNY 0.00\tCNY 73.68\t-\nUIQA532-INV-04\t未付款\tUIQA530 测试供应商 04\tPC-BBCMSM\tCNY 79.95\tCNY 0.00\tCNY 79.95\t-\nUIQA532-INV-05\t未付款\tUIQA530 测试供应商 05\tPC-GP8QT2\tCNY 86.24\tCNY 0.00\tCNY 86.24\t-\nUIQA532-INV-06\t未付款\tUIQA530 测试供应商 06\tPC-N2W3UR\tCNY 92.55\tCNY 0.00\tCNY 92.55\t-\nUIQA532-INV-07\t未付款\tUIQA530 测试供应商 07\tPC-MKS8R5\tCNY 98.88\tCNY 0.00\tCNY 98.88\t-\nUIQA532-INV-08\t未付款\tUIQA530 测试供应商 08\tPC-CY8QJB\tCNY 105.23\tCNY 0.00\tCNY 105.23\t-\nUIQA532-INV-09\t未付款\tUIQA530 测试供应商 09\tPC-RZJ7B2\tCNY 111.60\tCNY 0.00\tCNY 111.60\t-\nUIQA532-INV-10\t未付款\tUIQA530 测试供应商 10\tPC-8NZT9K\tCNY 117.99\tCNY 0.00\tCNY 117.99\t-\nUIQA532-INV-11\t未付款\tUIQA530 测试供应商 11\tPC-GJ2EE2\tCNY 124.40\tCNY 0.00\tCNY 124.40\t-\nUIQA532-INV-12\t未付款\tUIQA530 测试供应商 12\tPC-26N6PV\tCNY 130.83\tCNY 0.00\tCNY 130.83\t-\nUIQA532-INV-13\t未付款\tUIQA530 测试供应商 13\tPC-VX8QC4\tCNY 137.28\tCNY 0.00\tCNY 137.28\t-\nUIQA532-INV-14\t未付款\tUIQA530 测试供应商 14\tPC-ZFDYJU\tCNY 143.75\tCNY 0.00\tCNY 143.75\t-\nUIQA532-INV-15\t未付款\tUIQA530 测试供应商 15\tPC-GWQ6PA\tCNY 150.24\tCNY 0.00\tCNY 150.24\t-\nUIQA532-INV-16\t未付款\tUIQA530 测试供应商 16\tPC-Z4CBTJ\tCNY 156.75\tCNY 0.00\tCNY 156.75\t-\n共 16 条\n1\n50 条/页\n应付账款查询\n应付搜索\n应付状态\n全部状态\n供应商\n输入供应商编号或名称\n采购合同号\n查询\n供应商发票\t供应商\t采购合同\t发票金额\t已付款\t应付余额\t超付\t状态\nUIQA532-INV-01\tUIQA530 测试供应商 01\tPC-FWJFPW\tCNY 61.20\tCNY 0.00\tCNY 61.20\t-\t未付款\nUIQA532-INV-02\tUIQA530 测试供应商 02\tPC-PXXF6Q\tCNY 67.43\tCNY 0.00\tCNY 67.43\t-\t未付款\nUIQA532-INV-03\tUIQA530 测试供应商 03\tPC-5XG7QQ\tCNY 73.68\tCNY 0.00\tCNY 73.68\t-\t未付款\nUIQA532-INV-04\tUIQA530 测试供应商 04\tPC-BBCMSM\tCNY 79.95\tCNY 0.00\tCNY 79.95\t-\t未付款\nUIQA532-INV-05\tUIQA530 测试供应商 05\tPC-GP8QT2\tCNY 86.24\tCNY 0.00\tCNY 86.24\t-\t未付款\nUIQA532-INV-06\tUIQA530 测试供应商 06\tPC-N2W3UR\tCNY 92.55\tCNY 0.00\tCNY 92.55\t-\t未付款\nUIQA532-INV-07\tUIQA530 测试供应商 07\tPC-MKS8R5\tCNY 98.88\tCNY 0.00\tCNY 98.88\t-\t未付款\nUIQA532-INV-08\tUIQA530 测试供应商 08\tPC-CY8QJB\tCNY 105.23\tCNY 0.00\tCNY 105.23\t-\t未付款\nUIQA532-INV-09\tUIQA530 测试供应商 09\tPC-RZJ7B2\tCNY 111.60\tCNY 0.00\tCNY 111.60\t-\t未付款\nUIQA532-INV-10\tUIQA530 测试供应商 10\tPC-8NZT9K\tCNY 117.99\tCNY 0.00\tCNY 117.99\t-\t未付款\nUIQA532-INV-11\tUIQA530 测试供应商 11\tPC-GJ2EE2\tCNY 124.40\tCNY 0.00\tCNY 124.40\t-\t未付款\nUIQA532-INV-12\tUIQA530 测试供应商 12\tPC-26N6PV\tCNY 130.83\tCNY 0.00\tCNY 130.83\t-\t未付款\nUIQA532-INV-13\tUIQA530 测试供应商 13\tPC-VX8QC4\tCNY 137.28\tCNY 0.00\tCNY 137.28\t-\t未付款\nUIQA532-INV-14\tUIQA530 测试供应商 14\tPC-ZFDYJU\tCNY 143.75\tCNY 0.00\tCNY 143.75\t-\t未付款\nUIQA532-INV-15\tUIQA530 测试供应商 15\tPC-GWQ6PA\tCNY 150.24\tCNY 0.00\tCNY 150.24\t-\t未付款\nUIQA532-INV-16\tUIQA530 测试供应商 16\tPC-Z4CBTJ\tCNY 156.75\tCNY 0.00\tCNY 156.75\t-\t未付款\n共 16 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "65",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "发票登记",
+          false
+        ],
+        [
+          "UIQA532-INV-01",
+          false
+        ],
+        [
+          "UIQA532-INV-02",
+          false
+        ],
+        [
+          "UIQA532-INV-03",
+          false
+        ],
+        [
+          "UIQA532-INV-04",
+          false
+        ],
+        [
+          "UIQA532-INV-05",
+          false
+        ],
+        [
+          "UIQA532-INV-06",
+          false
+        ],
+        [
+          "UIQA532-INV-07",
+          false
+        ],
+        [
+          "UIQA532-INV-08",
+          false
+        ],
+        [
+          "UIQA532-INV-09",
+          false
+        ],
+        [
+          "UIQA532-INV-10",
+          false
+        ],
+        [
+          "UIQA532-INV-11",
+          false
+        ],
+        [
+          "UIQA532-INV-12",
+          false
+        ],
+        [
+          "UIQA532-INV-13",
+          false
+        ],
+        [
+          "UIQA532-INV-14",
+          false
+        ],
+        [
+          "UIQA532-INV-15",
+          false
+        ],
+        [
+          "UIQA532-INV-16",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "供应商发票",
+            "状态",
+            "供应商",
+            "采购合同",
+            "发票金额",
+            "已付",
+            "未付",
+            "超付"
+          ],
+          "rows": [
+            "UIQA532-INV-01 未付款 UIQA530 测试供应商 01 PC-FWJFPW CNY 61.20 CNY 0.00 CNY 61.20 -",
+            "UIQA532-INV-02 未付款 UIQA530 测试供应商 02 PC-PXXF6Q CNY 67.43 CNY 0.00 CNY 67.43 -",
+            "UIQA532-INV-03 未付款 UIQA530 测试供应商 03 PC-5XG7QQ CNY 73.68 CNY 0.00 CNY 73.68 -",
+            "UIQA532-INV-04 未付款 UIQA530 测试供应商 04 PC-BBCMSM CNY 79.95 CNY 0.00 CNY 79.95 -",
+            "UIQA532-INV-05 未付款 UIQA530 测试供应商 05 PC-GP8QT2 CNY 86.24 CNY 0.00 CNY 86.24 -",
+            "UIQA532-INV-06 未付款 UIQA530 测试供应商 06 PC-N2W3UR CNY 92.55 CNY 0.00 CNY 92.55 -",
+            "UIQA532-INV-07 未付款 UIQA530 测试供应商 07 PC-MKS8R5 CNY 98.88 CNY 0.00 CNY 98.88 -",
+            "UIQA532-INV-08 未付款 UIQA530 测试供应商 08 PC-CY8QJB CNY 105.23 CNY 0.00 CNY 105.23 -",
+            "UIQA532-INV-09 未付款 UIQA530 测试供应商 09 PC-RZJ7B2 CNY 111.60 CNY 0.00 CNY 111.60 -",
+            "UIQA532-INV-10 未付款 UIQA530 测试供应商 10 PC-8NZT9K CNY 117.99 CNY 0.00 CNY 117.99 -",
+            "UIQA532-INV-11 未付款 UIQA530 测试供应商 11 PC-GJ2EE2 CNY 124.40 CNY 0.00 CNY 124.40 -",
+            "UIQA532-INV-12 未付款 UIQA530 测试供应商 12 PC-26N6PV CNY 130.83 CNY 0.00 CNY 130.83 -",
+            "UIQA532-INV-13 未付款 UIQA530 测试供应商 13 PC-VX8QC4 CNY 137.28 CNY 0.00 CNY 137.28 -",
+            "UIQA532-INV-14 未付款 UIQA530 测试供应商 14 PC-ZFDYJU CNY 143.75 CNY 0.00 CNY 143.75 -",
+            "UIQA532-INV-15 未付款 UIQA530 测试供应商 15 PC-GWQ6PA CNY 150.24 CNY 0.00 CNY 150.24 -",
+            "UIQA532-INV-16 未付款 UIQA530 测试供应商 16 PC-Z4CBTJ CNY 156.75 CNY 0.00 CNY 156.75 -"
+          ],
+          "pager": "共 16 条\n1\n50 条/页",
+          "sorting": 0
+        },
+        {
+          "heads": [
+            "供应商发票",
+            "供应商",
+            "采购合同",
+            "发票金额",
+            "已付款",
+            "应付余额",
+            "超付",
+            "状态"
+          ],
+          "rows": [
+            "UIQA532-INV-01 UIQA530 测试供应商 01 PC-FWJFPW CNY 61.20 CNY 0.00 CNY 61.20 - 未付款",
+            "UIQA532-INV-02 UIQA530 测试供应商 02 PC-PXXF6Q CNY 67.43 CNY 0.00 CNY 67.43 - 未付款",
+            "UIQA532-INV-03 UIQA530 测试供应商 03 PC-5XG7QQ CNY 73.68 CNY 0.00 CNY 73.68 - 未付款",
+            "UIQA532-INV-04 UIQA530 测试供应商 04 PC-BBCMSM CNY 79.95 CNY 0.00 CNY 79.95 - 未付款",
+            "UIQA532-INV-05 UIQA530 测试供应商 05 PC-GP8QT2 CNY 86.24 CNY 0.00 CNY 86.24 - 未付款",
+            "UIQA532-INV-06 UIQA530 测试供应商 06 PC-N2W3UR CNY 92.55 CNY 0.00 CNY 92.55 - 未付款",
+            "UIQA532-INV-07 UIQA530 测试供应商 07 PC-MKS8R5 CNY 98.88 CNY 0.00 CNY 98.88 - 未付款",
+            "UIQA532-INV-08 UIQA530 测试供应商 08 PC-CY8QJB CNY 105.23 CNY 0.00 CNY 105.23 - 未付款",
+            "UIQA532-INV-09 UIQA530 测试供应商 09 PC-RZJ7B2 CNY 111.60 CNY 0.00 CNY 111.60 - 未付款",
+            "UIQA532-INV-10 UIQA530 测试供应商 10 PC-8NZT9K CNY 117.99 CNY 0.00 CNY 117.99 - 未付款",
+            "UIQA532-INV-11 UIQA530 测试供应商 11 PC-GJ2EE2 CNY 124.40 CNY 0.00 CNY 124.40 - 未付款",
+            "UIQA532-INV-12 UIQA530 测试供应商 12 PC-26N6PV CNY 130.83 CNY 0.00 CNY 130.83 - 未付款",
+            "UIQA532-INV-13 UIQA530 测试供应商 13 PC-VX8QC4 CNY 137.28 CNY 0.00 CNY 137.28 - 未付款",
+            "UIQA532-INV-14 UIQA530 测试供应商 14 PC-ZFDYJU CNY 143.75 CNY 0.00 CNY 143.75 - 未付款",
+            "UIQA532-INV-15 UIQA530 测试供应商 15 PC-GWQ6PA CNY 150.24 CNY 0.00 CNY 150.24 - 未付款",
+            "UIQA532-INV-16 UIQA530 测试供应商 16 PC-Z4CBTJ CNY 156.75 CNY 0.00 CNY 156.75 - 未付款"
+          ],
+          "pager": "共 16 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ],
+      "dialog": "供应商发票登记供应商发票号发票日期供应商UIQA530 测试供应商 16开票通知输入关键词搜索采购合同PC-Z4CBTJ发票金额币种到期日备注取消登记供应商发票"
+    },
+    "shot": "screenshots/UIQA532-INV-16-1440.png",
+    "line": "UIQA532-INV-16 未付款 UIQA530 测试供应商 16 PC-Z4CBTJ CNY 156.75 CNY 0.00 CNY 156.75 -",
+    "done": true
+  },
+  {
+    "i": 16,
+    "code": "PC-2U4EYU",
+    "token": "UIQA530-PC-17",
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:17:01.949Z",
+    "view": [
+      1440,
+      900
+    ],
+    "route": "/finance/payments",
+    "form": {
+      "text": "供应商发票登记\n供应商发票号\n发票日期\n供应商\nUIQA530 测试供应商 17\n开票通知\n输入关键词搜索\n采购合同\nPC-2U4EYU\n发票金额\n币种\n到期日\n备注\n取消\n登记供应商发票",
+      "fields": [
+        [
+          "供应商发票号",
+          null,
+          "supplier-invoice-no",
+          "text",
+          false,
+          "UIQA532-INV-17"
+        ],
+        [
+          "发票日期",
+          null,
+          "",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "供应商",
+          "供应商",
+          "_r_o_",
+          "search",
+          false,
+          "UIQA530 测试供应商 17"
+        ],
+        [
+          "开票通知",
+          "开票通知",
+          "_r_q_",
+          "search",
+          false,
+          "输入关键词搜索"
+        ],
+        [
+          "采购合同",
+          "采购合同",
+          "_r_s_",
+          "search",
+          false,
+          "PC-2U4EYU"
+        ],
+        [
+          "发票金额",
+          null,
+          "",
+          "text",
+          false,
+          "163.28"
+        ],
+        [
+          "币种",
+          null,
+          "",
+          "text",
+          false,
+          "CNY"
+        ],
+        [
+          "到期日",
+          null,
+          "",
+          "date",
+          false,
+          "2027-01-17"
+        ],
+        [
+          "备注",
+          null,
+          "",
+          "text",
+          false,
+          "UIQA532-INV-17 仅模拟，无实际资金流转"
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "取消",
+          false,
+          "button"
+        ],
+        [
+          "登记供应商发票",
+          false,
+          "submit"
+        ]
+      ]
+    },
+    "id": "UIQA532-INV-17",
+    "note": [
+      "已登记供应商发票 UIQA532-INV-17"
+    ],
+    "after": {
+      "route": "/finance/payments",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n付款管理\n65\n已登记供应商发票 UIQA532-INV-17\n供应商发票列表\n发票搜索\n付款状态\n全部状态\n供应商\n输入供应商编号或名称\n采购合同号\n查询\n发票登记\n供应商发票\t状态\t供应商\t采购合同\t发票金额\t已付\t未付\t超付\nUIQA532-INV-01\t未付款\tUIQA530 测试供应商 01\tPC-FWJFPW\tCNY 61.20\tCNY 0.00\tCNY 61.20\t-\nUIQA532-INV-02\t未付款\tUIQA530 测试供应商 02\tPC-PXXF6Q\tCNY 67.43\tCNY 0.00\tCNY 67.43\t-\nUIQA532-INV-03\t未付款\tUIQA530 测试供应商 03\tPC-5XG7QQ\tCNY 73.68\tCNY 0.00\tCNY 73.68\t-\nUIQA532-INV-04\t未付款\tUIQA530 测试供应商 04\tPC-BBCMSM\tCNY 79.95\tCNY 0.00\tCNY 79.95\t-\nUIQA532-INV-05\t未付款\tUIQA530 测试供应商 05\tPC-GP8QT2\tCNY 86.24\tCNY 0.00\tCNY 86.24\t-\nUIQA532-INV-06\t未付款\tUIQA530 测试供应商 06\tPC-N2W3UR\tCNY 92.55\tCNY 0.00\tCNY 92.55\t-\nUIQA532-INV-07\t未付款\tUIQA530 测试供应商 07\tPC-MKS8R5\tCNY 98.88\tCNY 0.00\tCNY 98.88\t-\nUIQA532-INV-08\t未付款\tUIQA530 测试供应商 08\tPC-CY8QJB\tCNY 105.23\tCNY 0.00\tCNY 105.23\t-\nUIQA532-INV-09\t未付款\tUIQA530 测试供应商 09\tPC-RZJ7B2\tCNY 111.60\tCNY 0.00\tCNY 111.60\t-\nUIQA532-INV-10\t未付款\tUIQA530 测试供应商 10\tPC-8NZT9K\tCNY 117.99\tCNY 0.00\tCNY 117.99\t-\nUIQA532-INV-11\t未付款\tUIQA530 测试供应商 11\tPC-GJ2EE2\tCNY 124.40\tCNY 0.00\tCNY 124.40\t-\nUIQA532-INV-12\t未付款\tUIQA530 测试供应商 12\tPC-26N6PV\tCNY 130.83\tCNY 0.00\tCNY 130.83\t-\nUIQA532-INV-13\t未付款\tUIQA530 测试供应商 13\tPC-VX8QC4\tCNY 137.28\tCNY 0.00\tCNY 137.28\t-\nUIQA532-INV-14\t未付款\tUIQA530 测试供应商 14\tPC-ZFDYJU\tCNY 143.75\tCNY 0.00\tCNY 143.75\t-\nUIQA532-INV-15\t未付款\tUIQA530 测试供应商 15\tPC-GWQ6PA\tCNY 150.24\tCNY 0.00\tCNY 150.24\t-\nUIQA532-INV-16\t未付款\tUIQA530 测试供应商 16\tPC-Z4CBTJ\tCNY 156.75\tCNY 0.00\tCNY 156.75\t-\nUIQA532-INV-17\t未付款\tUIQA530 测试供应商 17\tPC-2U4EYU\tCNY 163.28\tCNY 0.00\tCNY 163.28\t-\n共 17 条\n1\n50 条/页\n应付账款查询\n应付搜索\n应付状态\n全部状态\n供应商\n输入供应商编号或名称\n采购合同号\n查询\n供应商发票\t供应商\t采购合同\t发票金额\t已付款\t应付余额\t超付\t状态\nUIQA532-INV-01\tUIQA530 测试供应商 01\tPC-FWJFPW\tCNY 61.20\tCNY 0.00\tCNY 61.20\t-\t未付款\nUIQA532-INV-02\tUIQA530 测试供应商 02\tPC-PXXF6Q\tCNY 67.43\tCNY 0.00\tCNY 67.43\t-\t未付款\nUIQA532-INV-03\tUIQA530 测试供应商 03\tPC-5XG7QQ\tCNY 73.68\tCNY 0.00\tCNY 73.68\t-\t未付款\nUIQA532-INV-04\tUIQA530 测试供应商 04\tPC-BBCMSM\tCNY 79.95\tCNY 0.00\tCNY 79.95\t-\t未付款\nUIQA532-INV-05\tUIQA530 测试供应商 05\tPC-GP8QT2\tCNY 86.24\tCNY 0.00\tCNY 86.24\t-\t未付款\nUIQA532-INV-06\tUIQA530 测试供应商 06\tPC-N2W3UR\tCNY 92.55\tCNY 0.00\tCNY 92.55\t-\t未付款\nUIQA532-INV-07\tUIQA530 测试供应商 07\tPC-MKS8R5\tCNY 98.88\tCNY 0.00\tCNY 98.88\t-\t未付款\nUIQA532-INV-08\tUIQA530 测试供应商 08\tPC-CY8QJB\tCNY 105.23\tCNY 0.00\tCNY 105.23\t-\t未付款\nUIQA532-INV-09\tUIQA530 测试供应商 09\tPC-RZJ7B2\tCNY 111.60\tCNY 0.00\tCNY 111.60\t-\t未付款\nUIQA532-INV-10\tUIQA530 测试供应商 10\tPC-8NZT9K\tCNY 117.99\tCNY 0.00\tCNY 117.99\t-\t未付款\nUIQA532-INV-11\tUIQA530 测试供应商 11\tPC-GJ2EE2\tCNY 124.40\tCNY 0.00\tCNY 124.40\t-\t未付款\nUIQA532-INV-12\tUIQA530 测试供应商 12\tPC-26N6PV\tCNY 130.83\tCNY 0.00\tCNY 130.83\t-\t未付款\nUIQA532-INV-13\tUIQA530 测试供应商 13\tPC-VX8QC4\tCNY 137.28\tCNY 0.00\tCNY 137.28\t-\t未付款\nUIQA532-INV-14\tUIQA530 测试供应商 14\tPC-ZFDYJU\tCNY 143.75\tCNY 0.00\tCNY 143.75\t-\t未付款\nUIQA532-INV-15\tUIQA530 测试供应商 15\tPC-GWQ6PA\tCNY 150.24\tCNY 0.00\tCNY 150.24\t-\t未付款\nUIQA532-INV-16\tUIQA530 测试供应商 16\tPC-Z4CBTJ\tCNY 156.75\tCNY 0.00\tCNY 156.75\t-\t未付款\nUIQA532-INV-17\tUIQA530 测试供应商 17\tPC-2U4EYU\tCNY 163.28\tCNY 0.00\tCNY 163.28\t-\t未付款\n共 17 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "65",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "发票登记",
+          false
+        ],
+        [
+          "UIQA532-INV-01",
+          false
+        ],
+        [
+          "UIQA532-INV-02",
+          false
+        ],
+        [
+          "UIQA532-INV-03",
+          false
+        ],
+        [
+          "UIQA532-INV-04",
+          false
+        ],
+        [
+          "UIQA532-INV-05",
+          false
+        ],
+        [
+          "UIQA532-INV-06",
+          false
+        ],
+        [
+          "UIQA532-INV-07",
+          false
+        ],
+        [
+          "UIQA532-INV-08",
+          false
+        ],
+        [
+          "UIQA532-INV-09",
+          false
+        ],
+        [
+          "UIQA532-INV-10",
+          false
+        ],
+        [
+          "UIQA532-INV-11",
+          false
+        ],
+        [
+          "UIQA532-INV-12",
+          false
+        ],
+        [
+          "UIQA532-INV-13",
+          false
+        ],
+        [
+          "UIQA532-INV-14",
+          false
+        ],
+        [
+          "UIQA532-INV-15",
+          false
+        ],
+        [
+          "UIQA532-INV-16",
+          false
+        ],
+        [
+          "UIQA532-INV-17",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "供应商发票",
+            "状态",
+            "供应商",
+            "采购合同",
+            "发票金额",
+            "已付",
+            "未付",
+            "超付"
+          ],
+          "rows": [
+            "UIQA532-INV-01 未付款 UIQA530 测试供应商 01 PC-FWJFPW CNY 61.20 CNY 0.00 CNY 61.20 -",
+            "UIQA532-INV-02 未付款 UIQA530 测试供应商 02 PC-PXXF6Q CNY 67.43 CNY 0.00 CNY 67.43 -",
+            "UIQA532-INV-03 未付款 UIQA530 测试供应商 03 PC-5XG7QQ CNY 73.68 CNY 0.00 CNY 73.68 -",
+            "UIQA532-INV-04 未付款 UIQA530 测试供应商 04 PC-BBCMSM CNY 79.95 CNY 0.00 CNY 79.95 -",
+            "UIQA532-INV-05 未付款 UIQA530 测试供应商 05 PC-GP8QT2 CNY 86.24 CNY 0.00 CNY 86.24 -",
+            "UIQA532-INV-06 未付款 UIQA530 测试供应商 06 PC-N2W3UR CNY 92.55 CNY 0.00 CNY 92.55 -",
+            "UIQA532-INV-07 未付款 UIQA530 测试供应商 07 PC-MKS8R5 CNY 98.88 CNY 0.00 CNY 98.88 -",
+            "UIQA532-INV-08 未付款 UIQA530 测试供应商 08 PC-CY8QJB CNY 105.23 CNY 0.00 CNY 105.23 -",
+            "UIQA532-INV-09 未付款 UIQA530 测试供应商 09 PC-RZJ7B2 CNY 111.60 CNY 0.00 CNY 111.60 -",
+            "UIQA532-INV-10 未付款 UIQA530 测试供应商 10 PC-8NZT9K CNY 117.99 CNY 0.00 CNY 117.99 -",
+            "UIQA532-INV-11 未付款 UIQA530 测试供应商 11 PC-GJ2EE2 CNY 124.40 CNY 0.00 CNY 124.40 -",
+            "UIQA532-INV-12 未付款 UIQA530 测试供应商 12 PC-26N6PV CNY 130.83 CNY 0.00 CNY 130.83 -",
+            "UIQA532-INV-13 未付款 UIQA530 测试供应商 13 PC-VX8QC4 CNY 137.28 CNY 0.00 CNY 137.28 -",
+            "UIQA532-INV-14 未付款 UIQA530 测试供应商 14 PC-ZFDYJU CNY 143.75 CNY 0.00 CNY 143.75 -",
+            "UIQA532-INV-15 未付款 UIQA530 测试供应商 15 PC-GWQ6PA CNY 150.24 CNY 0.00 CNY 150.24 -",
+            "UIQA532-INV-16 未付款 UIQA530 测试供应商 16 PC-Z4CBTJ CNY 156.75 CNY 0.00 CNY 156.75 -",
+            "UIQA532-INV-17 未付款 UIQA530 测试供应商 17 PC-2U4EYU CNY 163.28 CNY 0.00 CNY 163.28 -"
+          ],
+          "pager": "共 17 条\n1\n50 条/页",
+          "sorting": 0
+        },
+        {
+          "heads": [
+            "供应商发票",
+            "供应商",
+            "采购合同",
+            "发票金额",
+            "已付款",
+            "应付余额",
+            "超付",
+            "状态"
+          ],
+          "rows": [
+            "UIQA532-INV-01 UIQA530 测试供应商 01 PC-FWJFPW CNY 61.20 CNY 0.00 CNY 61.20 - 未付款",
+            "UIQA532-INV-02 UIQA530 测试供应商 02 PC-PXXF6Q CNY 67.43 CNY 0.00 CNY 67.43 - 未付款",
+            "UIQA532-INV-03 UIQA530 测试供应商 03 PC-5XG7QQ CNY 73.68 CNY 0.00 CNY 73.68 - 未付款",
+            "UIQA532-INV-04 UIQA530 测试供应商 04 PC-BBCMSM CNY 79.95 CNY 0.00 CNY 79.95 - 未付款",
+            "UIQA532-INV-05 UIQA530 测试供应商 05 PC-GP8QT2 CNY 86.24 CNY 0.00 CNY 86.24 - 未付款",
+            "UIQA532-INV-06 UIQA530 测试供应商 06 PC-N2W3UR CNY 92.55 CNY 0.00 CNY 92.55 - 未付款",
+            "UIQA532-INV-07 UIQA530 测试供应商 07 PC-MKS8R5 CNY 98.88 CNY 0.00 CNY 98.88 - 未付款",
+            "UIQA532-INV-08 UIQA530 测试供应商 08 PC-CY8QJB CNY 105.23 CNY 0.00 CNY 105.23 - 未付款",
+            "UIQA532-INV-09 UIQA530 测试供应商 09 PC-RZJ7B2 CNY 111.60 CNY 0.00 CNY 111.60 - 未付款",
+            "UIQA532-INV-10 UIQA530 测试供应商 10 PC-8NZT9K CNY 117.99 CNY 0.00 CNY 117.99 - 未付款",
+            "UIQA532-INV-11 UIQA530 测试供应商 11 PC-GJ2EE2 CNY 124.40 CNY 0.00 CNY 124.40 - 未付款",
+            "UIQA532-INV-12 UIQA530 测试供应商 12 PC-26N6PV CNY 130.83 CNY 0.00 CNY 130.83 - 未付款",
+            "UIQA532-INV-13 UIQA530 测试供应商 13 PC-VX8QC4 CNY 137.28 CNY 0.00 CNY 137.28 - 未付款",
+            "UIQA532-INV-14 UIQA530 测试供应商 14 PC-ZFDYJU CNY 143.75 CNY 0.00 CNY 143.75 - 未付款",
+            "UIQA532-INV-15 UIQA530 测试供应商 15 PC-GWQ6PA CNY 150.24 CNY 0.00 CNY 150.24 - 未付款",
+            "UIQA532-INV-16 UIQA530 测试供应商 16 PC-Z4CBTJ CNY 156.75 CNY 0.00 CNY 156.75 - 未付款",
+            "UIQA532-INV-17 UIQA530 测试供应商 17 PC-2U4EYU CNY 163.28 CNY 0.00 CNY 163.28 - 未付款"
+          ],
+          "pager": "共 17 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ],
+      "dialog": "供应商发票登记供应商发票号发票日期供应商UIQA530 测试供应商 17开票通知输入关键词搜索采购合同PC-2U4EYU发票金额币种到期日备注取消登记供应商发票"
+    },
+    "shot": "screenshots/UIQA532-INV-17-1440.png",
+    "line": "UIQA532-INV-17 未付款 UIQA530 测试供应商 17 PC-2U4EYU CNY 163.28 CNY 0.00 CNY 163.28 -",
+    "done": true
+  },
+  {
+    "i": 17,
+    "code": "PC-SFYHTW",
+    "token": "UIQA530-PC-18",
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:17:04.401Z",
+    "view": [
+      1440,
+      900
+    ],
+    "route": "/finance/payments",
+    "form": {
+      "text": "供应商发票登记\n供应商发票号\n发票日期\n供应商\nUIQA530 测试供应商 18\n开票通知\n输入关键词搜索\n采购合同\nPC-SFYHTW\n发票金额\n币种\n到期日\n备注\n取消\n登记供应商发票",
+      "fields": [
+        [
+          "供应商发票号",
+          null,
+          "supplier-invoice-no",
+          "text",
+          false,
+          "UIQA532-INV-18"
+        ],
+        [
+          "发票日期",
+          null,
+          "",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "供应商",
+          "供应商",
+          "_r_o_",
+          "search",
+          false,
+          "UIQA530 测试供应商 18"
+        ],
+        [
+          "开票通知",
+          "开票通知",
+          "_r_q_",
+          "search",
+          false,
+          "输入关键词搜索"
+        ],
+        [
+          "采购合同",
+          "采购合同",
+          "_r_s_",
+          "search",
+          false,
+          "PC-SFYHTW"
+        ],
+        [
+          "发票金额",
+          null,
+          "",
+          "text",
+          false,
+          "169.83"
+        ],
+        [
+          "币种",
+          null,
+          "",
+          "text",
+          false,
+          "CNY"
+        ],
+        [
+          "到期日",
+          null,
+          "",
+          "date",
+          false,
+          "2027-01-17"
+        ],
+        [
+          "备注",
+          null,
+          "",
+          "text",
+          false,
+          "UIQA532-INV-18 仅模拟，无实际资金流转"
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "取消",
+          false,
+          "button"
+        ],
+        [
+          "登记供应商发票",
+          false,
+          "submit"
+        ]
+      ]
+    },
+    "id": "UIQA532-INV-18",
+    "note": [
+      "已登记供应商发票 UIQA532-INV-18"
+    ],
+    "after": {
+      "route": "/finance/payments",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n付款管理\n65\n已登记供应商发票 UIQA532-INV-18\n供应商发票列表\n发票搜索\n付款状态\n全部状态\n供应商\n输入供应商编号或名称\n采购合同号\n查询\n发票登记\n供应商发票\t状态\t供应商\t采购合同\t发票金额\t已付\t未付\t超付\nUIQA532-INV-01\t未付款\tUIQA530 测试供应商 01\tPC-FWJFPW\tCNY 61.20\tCNY 0.00\tCNY 61.20\t-\nUIQA532-INV-02\t未付款\tUIQA530 测试供应商 02\tPC-PXXF6Q\tCNY 67.43\tCNY 0.00\tCNY 67.43\t-\nUIQA532-INV-03\t未付款\tUIQA530 测试供应商 03\tPC-5XG7QQ\tCNY 73.68\tCNY 0.00\tCNY 73.68\t-\nUIQA532-INV-04\t未付款\tUIQA530 测试供应商 04\tPC-BBCMSM\tCNY 79.95\tCNY 0.00\tCNY 79.95\t-\nUIQA532-INV-05\t未付款\tUIQA530 测试供应商 05\tPC-GP8QT2\tCNY 86.24\tCNY 0.00\tCNY 86.24\t-\nUIQA532-INV-06\t未付款\tUIQA530 测试供应商 06\tPC-N2W3UR\tCNY 92.55\tCNY 0.00\tCNY 92.55\t-\nUIQA532-INV-07\t未付款\tUIQA530 测试供应商 07\tPC-MKS8R5\tCNY 98.88\tCNY 0.00\tCNY 98.88\t-\nUIQA532-INV-08\t未付款\tUIQA530 测试供应商 08\tPC-CY8QJB\tCNY 105.23\tCNY 0.00\tCNY 105.23\t-\nUIQA532-INV-09\t未付款\tUIQA530 测试供应商 09\tPC-RZJ7B2\tCNY 111.60\tCNY 0.00\tCNY 111.60\t-\nUIQA532-INV-10\t未付款\tUIQA530 测试供应商 10\tPC-8NZT9K\tCNY 117.99\tCNY 0.00\tCNY 117.99\t-\nUIQA532-INV-11\t未付款\tUIQA530 测试供应商 11\tPC-GJ2EE2\tCNY 124.40\tCNY 0.00\tCNY 124.40\t-\nUIQA532-INV-12\t未付款\tUIQA530 测试供应商 12\tPC-26N6PV\tCNY 130.83\tCNY 0.00\tCNY 130.83\t-\nUIQA532-INV-13\t未付款\tUIQA530 测试供应商 13\tPC-VX8QC4\tCNY 137.28\tCNY 0.00\tCNY 137.28\t-\nUIQA532-INV-14\t未付款\tUIQA530 测试供应商 14\tPC-ZFDYJU\tCNY 143.75\tCNY 0.00\tCNY 143.75\t-\nUIQA532-INV-15\t未付款\tUIQA530 测试供应商 15\tPC-GWQ6PA\tCNY 150.24\tCNY 0.00\tCNY 150.24\t-\nUIQA532-INV-16\t未付款\tUIQA530 测试供应商 16\tPC-Z4CBTJ\tCNY 156.75\tCNY 0.00\tCNY 156.75\t-\nUIQA532-INV-17\t未付款\tUIQA530 测试供应商 17\tPC-2U4EYU\tCNY 163.28\tCNY 0.00\tCNY 163.28\t-\nUIQA532-INV-18\t未付款\tUIQA530 测试供应商 18\tPC-SFYHTW\tCNY 169.83\tCNY 0.00\tCNY 169.83\t-\n共 18 条\n1\n50 条/页\n应付账款查询\n应付搜索\n应付状态\n全部状态\n供应商\n输入供应商编号或名称\n采购合同号\n查询\n供应商发票\t供应商\t采购合同\t发票金额\t已付款\t应付余额\t超付\t状态\nUIQA532-INV-01\tUIQA530 测试供应商 01\tPC-FWJFPW\tCNY 61.20\tCNY 0.00\tCNY 61.20\t-\t未付款\nUIQA532-INV-02\tUIQA530 测试供应商 02\tPC-PXXF6Q\tCNY 67.43\tCNY 0.00\tCNY 67.43\t-\t未付款\nUIQA532-INV-03\tUIQA530 测试供应商 03\tPC-5XG7QQ\tCNY 73.68\tCNY 0.00\tCNY 73.68\t-\t未付款\nUIQA532-INV-04\tUIQA530 测试供应商 04\tPC-BBCMSM\tCNY 79.95\tCNY 0.00\tCNY 79.95\t-\t未付款\nUIQA532-INV-05\tUIQA530 测试供应商 05\tPC-GP8QT2\tCNY 86.24\tCNY 0.00\tCNY 86.24\t-\t未付款\nUIQA532-INV-06\tUIQA530 测试供应商 06\tPC-N2W3UR\tCNY 92.55\tCNY 0.00\tCNY 92.55\t-\t未付款\nUIQA532-INV-07\tUIQA530 测试供应商 07\tPC-MKS8R5\tCNY 98.88\tCNY 0.00\tCNY 98.88\t-\t未付款\nUIQA532-INV-08\tUIQA530 测试供应商 08\tPC-CY8QJB\tCNY 105.23\tCNY 0.00\tCNY 105.23\t-\t未付款\nUIQA532-INV-09\tUIQA530 测试供应商 09\tPC-RZJ7B2\tCNY 111.60\tCNY 0.00\tCNY 111.60\t-\t未付款\nUIQA532-INV-10\tUIQA530 测试供应商 10\tPC-8NZT9K\tCNY 117.99\tCNY 0.00\tCNY 117.99\t-\t未付款\nUIQA532-INV-11\tUIQA530 测试供应商 11\tPC-GJ2EE2\tCNY 124.40\tCNY 0.00\tCNY 124.40\t-\t未付款\nUIQA532-INV-12\tUIQA530 测试供应商 12\tPC-26N6PV\tCNY 130.83\tCNY 0.00\tCNY 130.83\t-\t未付款\nUIQA532-INV-13\tUIQA530 测试供应商 13\tPC-VX8QC4\tCNY 137.28\tCNY 0.00\tCNY 137.28\t-\t未付款\nUIQA532-INV-14\tUIQA530 测试供应商 14\tPC-ZFDYJU\tCNY 143.75\tCNY 0.00\tCNY 143.75\t-\t未付款\nUIQA532-INV-15\tUIQA530 测试供应商 15\tPC-GWQ6PA\tCNY 150.24\tCNY 0.00\tCNY 150.24\t-\t未付款\nUIQA532-INV-16\tUIQA530 测试供应商 16\tPC-Z4CBTJ\tCNY 156.75\tCNY 0.00\tCNY 156.75\t-\t未付款\nUIQA532-INV-17\tUIQA530 测试供应商 17\tPC-2U4EYU\tCNY 163.28\tCNY 0.00\tCNY 163.28\t-\t未付款\nUIQA532-INV-18\tUIQA530 测试供应商 18\tPC-SFYHTW\tCNY 169.83\tCNY 0.00\tCNY 169.83\t-\t未付款\n共 18 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "65",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "发票登记",
+          false
+        ],
+        [
+          "UIQA532-INV-01",
+          false
+        ],
+        [
+          "UIQA532-INV-02",
+          false
+        ],
+        [
+          "UIQA532-INV-03",
+          false
+        ],
+        [
+          "UIQA532-INV-04",
+          false
+        ],
+        [
+          "UIQA532-INV-05",
+          false
+        ],
+        [
+          "UIQA532-INV-06",
+          false
+        ],
+        [
+          "UIQA532-INV-07",
+          false
+        ],
+        [
+          "UIQA532-INV-08",
+          false
+        ],
+        [
+          "UIQA532-INV-09",
+          false
+        ],
+        [
+          "UIQA532-INV-10",
+          false
+        ],
+        [
+          "UIQA532-INV-11",
+          false
+        ],
+        [
+          "UIQA532-INV-12",
+          false
+        ],
+        [
+          "UIQA532-INV-13",
+          false
+        ],
+        [
+          "UIQA532-INV-14",
+          false
+        ],
+        [
+          "UIQA532-INV-15",
+          false
+        ],
+        [
+          "UIQA532-INV-16",
+          false
+        ],
+        [
+          "UIQA532-INV-17",
+          false
+        ],
+        [
+          "UIQA532-INV-18",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "供应商发票",
+            "状态",
+            "供应商",
+            "采购合同",
+            "发票金额",
+            "已付",
+            "未付",
+            "超付"
+          ],
+          "rows": [
+            "UIQA532-INV-01 未付款 UIQA530 测试供应商 01 PC-FWJFPW CNY 61.20 CNY 0.00 CNY 61.20 -",
+            "UIQA532-INV-02 未付款 UIQA530 测试供应商 02 PC-PXXF6Q CNY 67.43 CNY 0.00 CNY 67.43 -",
+            "UIQA532-INV-03 未付款 UIQA530 测试供应商 03 PC-5XG7QQ CNY 73.68 CNY 0.00 CNY 73.68 -",
+            "UIQA532-INV-04 未付款 UIQA530 测试供应商 04 PC-BBCMSM CNY 79.95 CNY 0.00 CNY 79.95 -",
+            "UIQA532-INV-05 未付款 UIQA530 测试供应商 05 PC-GP8QT2 CNY 86.24 CNY 0.00 CNY 86.24 -",
+            "UIQA532-INV-06 未付款 UIQA530 测试供应商 06 PC-N2W3UR CNY 92.55 CNY 0.00 CNY 92.55 -",
+            "UIQA532-INV-07 未付款 UIQA530 测试供应商 07 PC-MKS8R5 CNY 98.88 CNY 0.00 CNY 98.88 -",
+            "UIQA532-INV-08 未付款 UIQA530 测试供应商 08 PC-CY8QJB CNY 105.23 CNY 0.00 CNY 105.23 -",
+            "UIQA532-INV-09 未付款 UIQA530 测试供应商 09 PC-RZJ7B2 CNY 111.60 CNY 0.00 CNY 111.60 -",
+            "UIQA532-INV-10 未付款 UIQA530 测试供应商 10 PC-8NZT9K CNY 117.99 CNY 0.00 CNY 117.99 -",
+            "UIQA532-INV-11 未付款 UIQA530 测试供应商 11 PC-GJ2EE2 CNY 124.40 CNY 0.00 CNY 124.40 -",
+            "UIQA532-INV-12 未付款 UIQA530 测试供应商 12 PC-26N6PV CNY 130.83 CNY 0.00 CNY 130.83 -",
+            "UIQA532-INV-13 未付款 UIQA530 测试供应商 13 PC-VX8QC4 CNY 137.28 CNY 0.00 CNY 137.28 -",
+            "UIQA532-INV-14 未付款 UIQA530 测试供应商 14 PC-ZFDYJU CNY 143.75 CNY 0.00 CNY 143.75 -",
+            "UIQA532-INV-15 未付款 UIQA530 测试供应商 15 PC-GWQ6PA CNY 150.24 CNY 0.00 CNY 150.24 -",
+            "UIQA532-INV-16 未付款 UIQA530 测试供应商 16 PC-Z4CBTJ CNY 156.75 CNY 0.00 CNY 156.75 -",
+            "UIQA532-INV-17 未付款 UIQA530 测试供应商 17 PC-2U4EYU CNY 163.28 CNY 0.00 CNY 163.28 -",
+            "UIQA532-INV-18 未付款 UIQA530 测试供应商 18 PC-SFYHTW CNY 169.83 CNY 0.00 CNY 169.83 -"
+          ],
+          "pager": "共 18 条\n1\n50 条/页",
+          "sorting": 0
+        },
+        {
+          "heads": [
+            "供应商发票",
+            "供应商",
+            "采购合同",
+            "发票金额",
+            "已付款",
+            "应付余额",
+            "超付",
+            "状态"
+          ],
+          "rows": [
+            "UIQA532-INV-01 UIQA530 测试供应商 01 PC-FWJFPW CNY 61.20 CNY 0.00 CNY 61.20 - 未付款",
+            "UIQA532-INV-02 UIQA530 测试供应商 02 PC-PXXF6Q CNY 67.43 CNY 0.00 CNY 67.43 - 未付款",
+            "UIQA532-INV-03 UIQA530 测试供应商 03 PC-5XG7QQ CNY 73.68 CNY 0.00 CNY 73.68 - 未付款",
+            "UIQA532-INV-04 UIQA530 测试供应商 04 PC-BBCMSM CNY 79.95 CNY 0.00 CNY 79.95 - 未付款",
+            "UIQA532-INV-05 UIQA530 测试供应商 05 PC-GP8QT2 CNY 86.24 CNY 0.00 CNY 86.24 - 未付款",
+            "UIQA532-INV-06 UIQA530 测试供应商 06 PC-N2W3UR CNY 92.55 CNY 0.00 CNY 92.55 - 未付款",
+            "UIQA532-INV-07 UIQA530 测试供应商 07 PC-MKS8R5 CNY 98.88 CNY 0.00 CNY 98.88 - 未付款",
+            "UIQA532-INV-08 UIQA530 测试供应商 08 PC-CY8QJB CNY 105.23 CNY 0.00 CNY 105.23 - 未付款",
+            "UIQA532-INV-09 UIQA530 测试供应商 09 PC-RZJ7B2 CNY 111.60 CNY 0.00 CNY 111.60 - 未付款",
+            "UIQA532-INV-10 UIQA530 测试供应商 10 PC-8NZT9K CNY 117.99 CNY 0.00 CNY 117.99 - 未付款",
+            "UIQA532-INV-11 UIQA530 测试供应商 11 PC-GJ2EE2 CNY 124.40 CNY 0.00 CNY 124.40 - 未付款",
+            "UIQA532-INV-12 UIQA530 测试供应商 12 PC-26N6PV CNY 130.83 CNY 0.00 CNY 130.83 - 未付款",
+            "UIQA532-INV-13 UIQA530 测试供应商 13 PC-VX8QC4 CNY 137.28 CNY 0.00 CNY 137.28 - 未付款",
+            "UIQA532-INV-14 UIQA530 测试供应商 14 PC-ZFDYJU CNY 143.75 CNY 0.00 CNY 143.75 - 未付款",
+            "UIQA532-INV-15 UIQA530 测试供应商 15 PC-GWQ6PA CNY 150.24 CNY 0.00 CNY 150.24 - 未付款",
+            "UIQA532-INV-16 UIQA530 测试供应商 16 PC-Z4CBTJ CNY 156.75 CNY 0.00 CNY 156.75 - 未付款",
+            "UIQA532-INV-17 UIQA530 测试供应商 17 PC-2U4EYU CNY 163.28 CNY 0.00 CNY 163.28 - 未付款",
+            "UIQA532-INV-18 UIQA530 测试供应商 18 PC-SFYHTW CNY 169.83 CNY 0.00 CNY 169.83 - 未付款"
+          ],
+          "pager": "共 18 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ],
+      "dialog": "供应商发票登记供应商发票号发票日期供应商UIQA530 测试供应商 18开票通知输入关键词搜索采购合同PC-SFYHTW发票金额币种到期日备注取消登记供应商发票"
+    },
+    "shot": "screenshots/UIQA532-INV-18-1440.png",
+    "line": "UIQA532-INV-18 未付款 UIQA530 测试供应商 18 PC-SFYHTW CNY 169.83 CNY 0.00 CNY 169.83 -",
+    "done": true
+  },
+  {
+    "i": 18,
+    "code": "PC-6AX4YM",
+    "token": "UIQA530-PC-19",
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:17:06.848Z",
+    "view": [
+      1440,
+      900
+    ],
+    "route": "/finance/payments",
+    "form": {
+      "text": "供应商发票登记\n供应商发票号\n发票日期\n供应商\nUIQA530 测试供应商 19\n开票通知\n输入关键词搜索\n采购合同\nPC-6AX4YM\n发票金额\n币种\n到期日\n备注\n取消\n登记供应商发票",
+      "fields": [
+        [
+          "供应商发票号",
+          null,
+          "supplier-invoice-no",
+          "text",
+          false,
+          "UIQA532-INV-19"
+        ],
+        [
+          "发票日期",
+          null,
+          "",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "供应商",
+          "供应商",
+          "_r_o_",
+          "search",
+          false,
+          "UIQA530 测试供应商 19"
+        ],
+        [
+          "开票通知",
+          "开票通知",
+          "_r_q_",
+          "search",
+          false,
+          "输入关键词搜索"
+        ],
+        [
+          "采购合同",
+          "采购合同",
+          "_r_s_",
+          "search",
+          false,
+          "PC-6AX4YM"
+        ],
+        [
+          "发票金额",
+          null,
+          "",
+          "text",
+          false,
+          "176.40"
+        ],
+        [
+          "币种",
+          null,
+          "",
+          "text",
+          false,
+          "CNY"
+        ],
+        [
+          "到期日",
+          null,
+          "",
+          "date",
+          false,
+          "2027-01-17"
+        ],
+        [
+          "备注",
+          null,
+          "",
+          "text",
+          false,
+          "UIQA532-INV-19 仅模拟，无实际资金流转"
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "取消",
+          false,
+          "button"
+        ],
+        [
+          "登记供应商发票",
+          false,
+          "submit"
+        ]
+      ]
+    },
+    "id": "UIQA532-INV-19",
+    "note": [
+      "已登记供应商发票 UIQA532-INV-19"
+    ],
+    "after": {
+      "route": "/finance/payments",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n付款管理\n65\n已登记供应商发票 UIQA532-INV-19\n供应商发票列表\n发票搜索\n付款状态\n全部状态\n供应商\n输入供应商编号或名称\n采购合同号\n查询\n发票登记\n供应商发票\t状态\t供应商\t采购合同\t发票金额\t已付\t未付\t超付\nUIQA532-INV-01\t未付款\tUIQA530 测试供应商 01\tPC-FWJFPW\tCNY 61.20\tCNY 0.00\tCNY 61.20\t-\nUIQA532-INV-02\t未付款\tUIQA530 测试供应商 02\tPC-PXXF6Q\tCNY 67.43\tCNY 0.00\tCNY 67.43\t-\nUIQA532-INV-03\t未付款\tUIQA530 测试供应商 03\tPC-5XG7QQ\tCNY 73.68\tCNY 0.00\tCNY 73.68\t-\nUIQA532-INV-04\t未付款\tUIQA530 测试供应商 04\tPC-BBCMSM\tCNY 79.95\tCNY 0.00\tCNY 79.95\t-\nUIQA532-INV-05\t未付款\tUIQA530 测试供应商 05\tPC-GP8QT2\tCNY 86.24\tCNY 0.00\tCNY 86.24\t-\nUIQA532-INV-06\t未付款\tUIQA530 测试供应商 06\tPC-N2W3UR\tCNY 92.55\tCNY 0.00\tCNY 92.55\t-\nUIQA532-INV-07\t未付款\tUIQA530 测试供应商 07\tPC-MKS8R5\tCNY 98.88\tCNY 0.00\tCNY 98.88\t-\nUIQA532-INV-08\t未付款\tUIQA530 测试供应商 08\tPC-CY8QJB\tCNY 105.23\tCNY 0.00\tCNY 105.23\t-\nUIQA532-INV-09\t未付款\tUIQA530 测试供应商 09\tPC-RZJ7B2\tCNY 111.60\tCNY 0.00\tCNY 111.60\t-\nUIQA532-INV-10\t未付款\tUIQA530 测试供应商 10\tPC-8NZT9K\tCNY 117.99\tCNY 0.00\tCNY 117.99\t-\nUIQA532-INV-11\t未付款\tUIQA530 测试供应商 11\tPC-GJ2EE2\tCNY 124.40\tCNY 0.00\tCNY 124.40\t-\nUIQA532-INV-12\t未付款\tUIQA530 测试供应商 12\tPC-26N6PV\tCNY 130.83\tCNY 0.00\tCNY 130.83\t-\nUIQA532-INV-13\t未付款\tUIQA530 测试供应商 13\tPC-VX8QC4\tCNY 137.28\tCNY 0.00\tCNY 137.28\t-\nUIQA532-INV-14\t未付款\tUIQA530 测试供应商 14\tPC-ZFDYJU\tCNY 143.75\tCNY 0.00\tCNY 143.75\t-\nUIQA532-INV-15\t未付款\tUIQA530 测试供应商 15\tPC-GWQ6PA\tCNY 150.24\tCNY 0.00\tCNY 150.24\t-\nUIQA532-INV-16\t未付款\tUIQA530 测试供应商 16\tPC-Z4CBTJ\tCNY 156.75\tCNY 0.00\tCNY 156.75\t-\nUIQA532-INV-17\t未付款\tUIQA530 测试供应商 17\tPC-2U4EYU\tCNY 163.28\tCNY 0.00\tCNY 163.28\t-\nUIQA532-INV-18\t未付款\tUIQA530 测试供应商 18\tPC-SFYHTW\tCNY 169.83\tCNY 0.00\tCNY 169.83\t-\nUIQA532-INV-19\t未付款\tUIQA530 测试供应商 19\tPC-6AX4YM\tCNY 176.40\tCNY 0.00\tCNY 176.40\t-\n共 19 条\n1\n50 条/页\n应付账款查询\n应付搜索\n应付状态\n全部状态\n供应商\n输入供应商编号或名称\n采购合同号\n查询\n供应商发票\t供应商\t采购合同\t发票金额\t已付款\t应付余额\t超付\t状态\nUIQA532-INV-01\tUIQA530 测试供应商 01\tPC-FWJFPW\tCNY 61.20\tCNY 0.00\tCNY 61.20\t-\t未付款\nUIQA532-INV-02\tUIQA530 测试供应商 02\tPC-PXXF6Q\tCNY 67.43\tCNY 0.00\tCNY 67.43\t-\t未付款\nUIQA532-INV-03\tUIQA530 测试供应商 03\tPC-5XG7QQ\tCNY 73.68\tCNY 0.00\tCNY 73.68\t-\t未付款\nUIQA532-INV-04\tUIQA530 测试供应商 04\tPC-BBCMSM\tCNY 79.95\tCNY 0.00\tCNY 79.95\t-\t未付款\nUIQA532-INV-05\tUIQA530 测试供应商 05\tPC-GP8QT2\tCNY 86.24\tCNY 0.00\tCNY 86.24\t-\t未付款\nUIQA532-INV-06\tUIQA530 测试供应商 06\tPC-N2W3UR\tCNY 92.55\tCNY 0.00\tCNY 92.55\t-\t未付款\nUIQA532-INV-07\tUIQA530 测试供应商 07\tPC-MKS8R5\tCNY 98.88\tCNY 0.00\tCNY 98.88\t-\t未付款\nUIQA532-INV-08\tUIQA530 测试供应商 08\tPC-CY8QJB\tCNY 105.23\tCNY 0.00\tCNY 105.23\t-\t未付款\nUIQA532-INV-09\tUIQA530 测试供应商 09\tPC-RZJ7B2\tCNY 111.60\tCNY 0.00\tCNY 111.60\t-\t未付款\nUIQA532-INV-10\tUIQA530 测试供应商 10\tPC-8NZT9K\tCNY 117.99\tCNY 0.00\tCNY 117.99\t-\t未付款\nUIQA532-INV-11\tUIQA530 测试供应商 11\tPC-GJ2EE2\tCNY 124.40\tCNY 0.00\tCNY 124.40\t-\t未付款\nUIQA532-INV-12\tUIQA530 测试供应商 12\tPC-26N6PV\tCNY 130.83\tCNY 0.00\tCNY 130.83\t-\t未付款\nUIQA532-INV-13\tUIQA530 测试供应商 13\tPC-VX8QC4\tCNY 137.28\tCNY 0.00\tCNY 137.28\t-\t未付款\nUIQA532-INV-14\tUIQA530 测试供应商 14\tPC-ZFDYJU\tCNY 143.75\tCNY 0.00\tCNY 143.75\t-\t未付款\nUIQA532-INV-15\tUIQA530 测试供应商 15\tPC-GWQ6PA\tCNY 150.24\tCNY 0.00\tCNY 150.24\t-\t未付款\nUIQA532-INV-16\tUIQA530 测试供应商 16\tPC-Z4CBTJ\tCNY 156.75\tCNY 0.00\tCNY 156.75\t-\t未付款\nUIQA532-INV-17\tUIQA530 测试供应商 17\tPC-2U4EYU\tCNY 163.28\tCNY 0.00\tCNY 163.28\t-\t未付款\nUIQA532-INV-18\tUIQA530 测试供应商 18\tPC-SFYHTW\tCNY 169.83\tCNY 0.00\tCNY 169.83\t-\t未付款\nUIQA532-INV-19\tUIQA530 测试供应商 19\tPC-6AX4YM\tCNY 176.40\tCNY 0.00\tCNY 176.40\t-\t未付款\n共 19 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "65",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "发票登记",
+          false
+        ],
+        [
+          "UIQA532-INV-01",
+          false
+        ],
+        [
+          "UIQA532-INV-02",
+          false
+        ],
+        [
+          "UIQA532-INV-03",
+          false
+        ],
+        [
+          "UIQA532-INV-04",
+          false
+        ],
+        [
+          "UIQA532-INV-05",
+          false
+        ],
+        [
+          "UIQA532-INV-06",
+          false
+        ],
+        [
+          "UIQA532-INV-07",
+          false
+        ],
+        [
+          "UIQA532-INV-08",
+          false
+        ],
+        [
+          "UIQA532-INV-09",
+          false
+        ],
+        [
+          "UIQA532-INV-10",
+          false
+        ],
+        [
+          "UIQA532-INV-11",
+          false
+        ],
+        [
+          "UIQA532-INV-12",
+          false
+        ],
+        [
+          "UIQA532-INV-13",
+          false
+        ],
+        [
+          "UIQA532-INV-14",
+          false
+        ],
+        [
+          "UIQA532-INV-15",
+          false
+        ],
+        [
+          "UIQA532-INV-16",
+          false
+        ],
+        [
+          "UIQA532-INV-17",
+          false
+        ],
+        [
+          "UIQA532-INV-18",
+          false
+        ],
+        [
+          "UIQA532-INV-19",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "供应商发票",
+            "状态",
+            "供应商",
+            "采购合同",
+            "发票金额",
+            "已付",
+            "未付",
+            "超付"
+          ],
+          "rows": [
+            "UIQA532-INV-01 未付款 UIQA530 测试供应商 01 PC-FWJFPW CNY 61.20 CNY 0.00 CNY 61.20 -",
+            "UIQA532-INV-02 未付款 UIQA530 测试供应商 02 PC-PXXF6Q CNY 67.43 CNY 0.00 CNY 67.43 -",
+            "UIQA532-INV-03 未付款 UIQA530 测试供应商 03 PC-5XG7QQ CNY 73.68 CNY 0.00 CNY 73.68 -",
+            "UIQA532-INV-04 未付款 UIQA530 测试供应商 04 PC-BBCMSM CNY 79.95 CNY 0.00 CNY 79.95 -",
+            "UIQA532-INV-05 未付款 UIQA530 测试供应商 05 PC-GP8QT2 CNY 86.24 CNY 0.00 CNY 86.24 -",
+            "UIQA532-INV-06 未付款 UIQA530 测试供应商 06 PC-N2W3UR CNY 92.55 CNY 0.00 CNY 92.55 -",
+            "UIQA532-INV-07 未付款 UIQA530 测试供应商 07 PC-MKS8R5 CNY 98.88 CNY 0.00 CNY 98.88 -",
+            "UIQA532-INV-08 未付款 UIQA530 测试供应商 08 PC-CY8QJB CNY 105.23 CNY 0.00 CNY 105.23 -",
+            "UIQA532-INV-09 未付款 UIQA530 测试供应商 09 PC-RZJ7B2 CNY 111.60 CNY 0.00 CNY 111.60 -",
+            "UIQA532-INV-10 未付款 UIQA530 测试供应商 10 PC-8NZT9K CNY 117.99 CNY 0.00 CNY 117.99 -",
+            "UIQA532-INV-11 未付款 UIQA530 测试供应商 11 PC-GJ2EE2 CNY 124.40 CNY 0.00 CNY 124.40 -",
+            "UIQA532-INV-12 未付款 UIQA530 测试供应商 12 PC-26N6PV CNY 130.83 CNY 0.00 CNY 130.83 -",
+            "UIQA532-INV-13 未付款 UIQA530 测试供应商 13 PC-VX8QC4 CNY 137.28 CNY 0.00 CNY 137.28 -",
+            "UIQA532-INV-14 未付款 UIQA530 测试供应商 14 PC-ZFDYJU CNY 143.75 CNY 0.00 CNY 143.75 -",
+            "UIQA532-INV-15 未付款 UIQA530 测试供应商 15 PC-GWQ6PA CNY 150.24 CNY 0.00 CNY 150.24 -",
+            "UIQA532-INV-16 未付款 UIQA530 测试供应商 16 PC-Z4CBTJ CNY 156.75 CNY 0.00 CNY 156.75 -",
+            "UIQA532-INV-17 未付款 UIQA530 测试供应商 17 PC-2U4EYU CNY 163.28 CNY 0.00 CNY 163.28 -",
+            "UIQA532-INV-18 未付款 UIQA530 测试供应商 18 PC-SFYHTW CNY 169.83 CNY 0.00 CNY 169.83 -",
+            "UIQA532-INV-19 未付款 UIQA530 测试供应商 19 PC-6AX4YM CNY 176.40 CNY 0.00 CNY 176.40 -"
+          ],
+          "pager": "共 19 条\n1\n50 条/页",
+          "sorting": 0
+        },
+        {
+          "heads": [
+            "供应商发票",
+            "供应商",
+            "采购合同",
+            "发票金额",
+            "已付款",
+            "应付余额",
+            "超付",
+            "状态"
+          ],
+          "rows": [
+            "UIQA532-INV-01 UIQA530 测试供应商 01 PC-FWJFPW CNY 61.20 CNY 0.00 CNY 61.20 - 未付款",
+            "UIQA532-INV-02 UIQA530 测试供应商 02 PC-PXXF6Q CNY 67.43 CNY 0.00 CNY 67.43 - 未付款",
+            "UIQA532-INV-03 UIQA530 测试供应商 03 PC-5XG7QQ CNY 73.68 CNY 0.00 CNY 73.68 - 未付款",
+            "UIQA532-INV-04 UIQA530 测试供应商 04 PC-BBCMSM CNY 79.95 CNY 0.00 CNY 79.95 - 未付款",
+            "UIQA532-INV-05 UIQA530 测试供应商 05 PC-GP8QT2 CNY 86.24 CNY 0.00 CNY 86.24 - 未付款",
+            "UIQA532-INV-06 UIQA530 测试供应商 06 PC-N2W3UR CNY 92.55 CNY 0.00 CNY 92.55 - 未付款",
+            "UIQA532-INV-07 UIQA530 测试供应商 07 PC-MKS8R5 CNY 98.88 CNY 0.00 CNY 98.88 - 未付款",
+            "UIQA532-INV-08 UIQA530 测试供应商 08 PC-CY8QJB CNY 105.23 CNY 0.00 CNY 105.23 - 未付款",
+            "UIQA532-INV-09 UIQA530 测试供应商 09 PC-RZJ7B2 CNY 111.60 CNY 0.00 CNY 111.60 - 未付款",
+            "UIQA532-INV-10 UIQA530 测试供应商 10 PC-8NZT9K CNY 117.99 CNY 0.00 CNY 117.99 - 未付款",
+            "UIQA532-INV-11 UIQA530 测试供应商 11 PC-GJ2EE2 CNY 124.40 CNY 0.00 CNY 124.40 - 未付款",
+            "UIQA532-INV-12 UIQA530 测试供应商 12 PC-26N6PV CNY 130.83 CNY 0.00 CNY 130.83 - 未付款",
+            "UIQA532-INV-13 UIQA530 测试供应商 13 PC-VX8QC4 CNY 137.28 CNY 0.00 CNY 137.28 - 未付款",
+            "UIQA532-INV-14 UIQA530 测试供应商 14 PC-ZFDYJU CNY 143.75 CNY 0.00 CNY 143.75 - 未付款",
+            "UIQA532-INV-15 UIQA530 测试供应商 15 PC-GWQ6PA CNY 150.24 CNY 0.00 CNY 150.24 - 未付款",
+            "UIQA532-INV-16 UIQA530 测试供应商 16 PC-Z4CBTJ CNY 156.75 CNY 0.00 CNY 156.75 - 未付款",
+            "UIQA532-INV-17 UIQA530 测试供应商 17 PC-2U4EYU CNY 163.28 CNY 0.00 CNY 163.28 - 未付款",
+            "UIQA532-INV-18 UIQA530 测试供应商 18 PC-SFYHTW CNY 169.83 CNY 0.00 CNY 169.83 - 未付款",
+            "UIQA532-INV-19 UIQA530 测试供应商 19 PC-6AX4YM CNY 176.40 CNY 0.00 CNY 176.40 - 未付款"
+          ],
+          "pager": "共 19 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ],
+      "dialog": "供应商发票登记供应商发票号发票日期供应商UIQA530 测试供应商 19开票通知输入关键词搜索采购合同PC-6AX4YM发票金额币种到期日备注取消登记供应商发票"
+    },
+    "shot": "screenshots/UIQA532-INV-19-1440.png",
+    "line": "UIQA532-INV-19 未付款 UIQA530 测试供应商 19 PC-6AX4YM CNY 176.40 CNY 0.00 CNY 176.40 -",
+    "done": true
+  },
+  {
+    "i": 19,
+    "code": "PC-369ZTV",
+    "token": "UIQA530-PC-20",
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:17:09.209Z",
+    "view": [
+      1440,
+      900
+    ],
+    "route": "/finance/payments",
+    "form": {
+      "text": "供应商发票登记\n供应商发票号\n发票日期\n供应商\nUIQA530 测试供应商 20\n开票通知\n输入关键词搜索\n采购合同\nPC-369ZTV\n发票金额\n币种\n到期日\n备注\n取消\n登记供应商发票",
+      "fields": [
+        [
+          "供应商发票号",
+          null,
+          "supplier-invoice-no",
+          "text",
+          false,
+          "UIQA532-INV-20"
+        ],
+        [
+          "发票日期",
+          null,
+          "",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "供应商",
+          "供应商",
+          "_r_o_",
+          "search",
+          false,
+          "UIQA530 测试供应商 20"
+        ],
+        [
+          "开票通知",
+          "开票通知",
+          "_r_q_",
+          "search",
+          false,
+          "输入关键词搜索"
+        ],
+        [
+          "采购合同",
+          "采购合同",
+          "_r_s_",
+          "search",
+          false,
+          "PC-369ZTV"
+        ],
+        [
+          "发票金额",
+          null,
+          "",
+          "text",
+          false,
+          "182.99"
+        ],
+        [
+          "币种",
+          null,
+          "",
+          "text",
+          false,
+          "CNY"
+        ],
+        [
+          "到期日",
+          null,
+          "",
+          "date",
+          false,
+          "2027-01-17"
+        ],
+        [
+          "备注",
+          null,
+          "",
+          "text",
+          false,
+          "UIQA532-INV-20 仅模拟，无实际资金流转"
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "取消",
+          false,
+          "button"
+        ],
+        [
+          "登记供应商发票",
+          false,
+          "submit"
+        ]
+      ]
+    },
+    "id": "UIQA532-INV-20",
+    "note": [
+      "已登记供应商发票 UIQA532-INV-20"
+    ],
+    "after": {
+      "route": "/finance/payments",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n付款管理\n65\n已登记供应商发票 UIQA532-INV-20\n供应商发票列表\n发票搜索\n付款状态\n全部状态\n供应商\n输入供应商编号或名称\n采购合同号\n查询\n发票登记\n供应商发票\t状态\t供应商\t采购合同\t发票金额\t已付\t未付\t超付\nUIQA532-INV-01\t未付款\tUIQA530 测试供应商 01\tPC-FWJFPW\tCNY 61.20\tCNY 0.00\tCNY 61.20\t-\nUIQA532-INV-02\t未付款\tUIQA530 测试供应商 02\tPC-PXXF6Q\tCNY 67.43\tCNY 0.00\tCNY 67.43\t-\nUIQA532-INV-03\t未付款\tUIQA530 测试供应商 03\tPC-5XG7QQ\tCNY 73.68\tCNY 0.00\tCNY 73.68\t-\nUIQA532-INV-04\t未付款\tUIQA530 测试供应商 04\tPC-BBCMSM\tCNY 79.95\tCNY 0.00\tCNY 79.95\t-\nUIQA532-INV-05\t未付款\tUIQA530 测试供应商 05\tPC-GP8QT2\tCNY 86.24\tCNY 0.00\tCNY 86.24\t-\nUIQA532-INV-06\t未付款\tUIQA530 测试供应商 06\tPC-N2W3UR\tCNY 92.55\tCNY 0.00\tCNY 92.55\t-\nUIQA532-INV-07\t未付款\tUIQA530 测试供应商 07\tPC-MKS8R5\tCNY 98.88\tCNY 0.00\tCNY 98.88\t-\nUIQA532-INV-08\t未付款\tUIQA530 测试供应商 08\tPC-CY8QJB\tCNY 105.23\tCNY 0.00\tCNY 105.23\t-\nUIQA532-INV-09\t未付款\tUIQA530 测试供应商 09\tPC-RZJ7B2\tCNY 111.60\tCNY 0.00\tCNY 111.60\t-\nUIQA532-INV-10\t未付款\tUIQA530 测试供应商 10\tPC-8NZT9K\tCNY 117.99\tCNY 0.00\tCNY 117.99\t-\nUIQA532-INV-11\t未付款\tUIQA530 测试供应商 11\tPC-GJ2EE2\tCNY 124.40\tCNY 0.00\tCNY 124.40\t-\nUIQA532-INV-12\t未付款\tUIQA530 测试供应商 12\tPC-26N6PV\tCNY 130.83\tCNY 0.00\tCNY 130.83\t-\nUIQA532-INV-13\t未付款\tUIQA530 测试供应商 13\tPC-VX8QC4\tCNY 137.28\tCNY 0.00\tCNY 137.28\t-\nUIQA532-INV-14\t未付款\tUIQA530 测试供应商 14\tPC-ZFDYJU\tCNY 143.75\tCNY 0.00\tCNY 143.75\t-\nUIQA532-INV-15\t未付款\tUIQA530 测试供应商 15\tPC-GWQ6PA\tCNY 150.24\tCNY 0.00\tCNY 150.24\t-\nUIQA532-INV-16\t未付款\tUIQA530 测试供应商 16\tPC-Z4CBTJ\tCNY 156.75\tCNY 0.00\tCNY 156.75\t-\nUIQA532-INV-17\t未付款\tUIQA530 测试供应商 17\tPC-2U4EYU\tCNY 163.28\tCNY 0.00\tCNY 163.28\t-\nUIQA532-INV-18\t未付款\tUIQA530 测试供应商 18\tPC-SFYHTW\tCNY 169.83\tCNY 0.00\tCNY 169.83\t-\nUIQA532-INV-19\t未付款\tUIQA530 测试供应商 19\tPC-6AX4YM\tCNY 176.40\tCNY 0.00\tCNY 176.40\t-\nUIQA532-INV-20\t未付款\tUIQA530 测试供应商 20\tPC-369ZTV\tCNY 182.99\tCNY 0.00\tCNY 182.99\t-\n共 20 条\n1\n50 条/页\n应付账款查询\n应付搜索\n应付状态\n全部状态\n供应商\n输入供应商编号或名称\n采购合同号\n查询\n供应商发票\t供应商\t采购合同\t发票金额\t已付款\t应付余额\t超付\t状态\nUIQA532-INV-01\tUIQA530 测试供应商 01\tPC-FWJFPW\tCNY 61.20\tCNY 0.00\tCNY 61.20\t-\t未付款\nUIQA532-INV-02\tUIQA530 测试供应商 02\tPC-PXXF6Q\tCNY 67.43\tCNY 0.00\tCNY 67.43\t-\t未付款\nUIQA532-INV-03\tUIQA530 测试供应商 03\tPC-5XG7QQ\tCNY 73.68\tCNY 0.00\tCNY 73.68\t-\t未付款\nUIQA532-INV-04\tUIQA530 测试供应商 04\tPC-BBCMSM\tCNY 79.95\tCNY 0.00\tCNY 79.95\t-\t未付款\nUIQA532-INV-05\tUIQA530 测试供应商 05\tPC-GP8QT2\tCNY 86.24\tCNY 0.00\tCNY 86.24\t-\t未付款\nUIQA532-INV-06\tUIQA530 测试供应商 06\tPC-N2W3UR\tCNY 92.55\tCNY 0.00\tCNY 92.55\t-\t未付款\nUIQA532-INV-07\tUIQA530 测试供应商 07\tPC-MKS8R5\tCNY 98.88\tCNY 0.00\tCNY 98.88\t-\t未付款\nUIQA532-INV-08\tUIQA530 测试供应商 08\tPC-CY8QJB\tCNY 105.23\tCNY 0.00\tCNY 105.23\t-\t未付款\nUIQA532-INV-09\tUIQA530 测试供应商 09\tPC-RZJ7B2\tCNY 111.60\tCNY 0.00\tCNY 111.60\t-\t未付款\nUIQA532-INV-10\tUIQA530 测试供应商 10\tPC-8NZT9K\tCNY 117.99\tCNY 0.00\tCNY 117.99\t-\t未付款\nUIQA532-INV-11\tUIQA530 测试供应商 11\tPC-GJ2EE2\tCNY 124.40\tCNY 0.00\tCNY 124.40\t-\t未付款\nUIQA532-INV-12\tUIQA530 测试供应商 12\tPC-26N6PV\tCNY 130.83\tCNY 0.00\tCNY 130.83\t-\t未付款\nUIQA532-INV-13\tUIQA530 测试供应商 13\tPC-VX8QC4\tCNY 137.28\tCNY 0.00\tCNY 137.28\t-\t未付款\nUIQA532-INV-14\tUIQA530 测试供应商 14\tPC-ZFDYJU\tCNY 143.75\tCNY 0.00\tCNY 143.75\t-\t未付款\nUIQA532-INV-15\tUIQA530 测试供应商 15\tPC-GWQ6PA\tCNY 150.24\tCNY 0.00\tCNY 150.24\t-\t未付款\nUIQA532-INV-16\tUIQA530 测试供应商 16\tPC-Z4CBTJ\tCNY 156.75\tCNY 0.00\tCNY 156.75\t-\t未付款\nUIQA532-INV-17\tUIQA530 测试供应商 17\tPC-2U4EYU\tCNY 163.28\tCNY 0.00\tCNY 163.28\t-\t未付款\nUIQA532-INV-18\tUIQA530 测试供应商 18\tPC-SFYHTW\tCNY 169.83\tCNY 0.00\tCNY 169.83\t-\t未付款\nUIQA532-INV-19\tUIQA530 测试供应商 19\tPC-6AX4YM\tCNY 176.40\tCNY 0.00\tCNY 176.40\t-\t未付款\nUIQA532-INV-20\tUIQA530 测试供应商 20\tPC-369ZTV\tCNY 182.99\tCNY 0.00\tCNY 182.99\t-\t未付款\n共 20 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "65",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "发票登记",
+          false
+        ],
+        [
+          "UIQA532-INV-01",
+          false
+        ],
+        [
+          "UIQA532-INV-02",
+          false
+        ],
+        [
+          "UIQA532-INV-03",
+          false
+        ],
+        [
+          "UIQA532-INV-04",
+          false
+        ],
+        [
+          "UIQA532-INV-05",
+          false
+        ],
+        [
+          "UIQA532-INV-06",
+          false
+        ],
+        [
+          "UIQA532-INV-07",
+          false
+        ],
+        [
+          "UIQA532-INV-08",
+          false
+        ],
+        [
+          "UIQA532-INV-09",
+          false
+        ],
+        [
+          "UIQA532-INV-10",
+          false
+        ],
+        [
+          "UIQA532-INV-11",
+          false
+        ],
+        [
+          "UIQA532-INV-12",
+          false
+        ],
+        [
+          "UIQA532-INV-13",
+          false
+        ],
+        [
+          "UIQA532-INV-14",
+          false
+        ],
+        [
+          "UIQA532-INV-15",
+          false
+        ],
+        [
+          "UIQA532-INV-16",
+          false
+        ],
+        [
+          "UIQA532-INV-17",
+          false
+        ],
+        [
+          "UIQA532-INV-18",
+          false
+        ],
+        [
+          "UIQA532-INV-19",
+          false
+        ],
+        [
+          "UIQA532-INV-20",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "供应商发票",
+            "状态",
+            "供应商",
+            "采购合同",
+            "发票金额",
+            "已付",
+            "未付",
+            "超付"
+          ],
+          "rows": [
+            "UIQA532-INV-01 未付款 UIQA530 测试供应商 01 PC-FWJFPW CNY 61.20 CNY 0.00 CNY 61.20 -",
+            "UIQA532-INV-02 未付款 UIQA530 测试供应商 02 PC-PXXF6Q CNY 67.43 CNY 0.00 CNY 67.43 -",
+            "UIQA532-INV-03 未付款 UIQA530 测试供应商 03 PC-5XG7QQ CNY 73.68 CNY 0.00 CNY 73.68 -",
+            "UIQA532-INV-04 未付款 UIQA530 测试供应商 04 PC-BBCMSM CNY 79.95 CNY 0.00 CNY 79.95 -",
+            "UIQA532-INV-05 未付款 UIQA530 测试供应商 05 PC-GP8QT2 CNY 86.24 CNY 0.00 CNY 86.24 -",
+            "UIQA532-INV-06 未付款 UIQA530 测试供应商 06 PC-N2W3UR CNY 92.55 CNY 0.00 CNY 92.55 -",
+            "UIQA532-INV-07 未付款 UIQA530 测试供应商 07 PC-MKS8R5 CNY 98.88 CNY 0.00 CNY 98.88 -",
+            "UIQA532-INV-08 未付款 UIQA530 测试供应商 08 PC-CY8QJB CNY 105.23 CNY 0.00 CNY 105.23 -",
+            "UIQA532-INV-09 未付款 UIQA530 测试供应商 09 PC-RZJ7B2 CNY 111.60 CNY 0.00 CNY 111.60 -",
+            "UIQA532-INV-10 未付款 UIQA530 测试供应商 10 PC-8NZT9K CNY 117.99 CNY 0.00 CNY 117.99 -",
+            "UIQA532-INV-11 未付款 UIQA530 测试供应商 11 PC-GJ2EE2 CNY 124.40 CNY 0.00 CNY 124.40 -",
+            "UIQA532-INV-12 未付款 UIQA530 测试供应商 12 PC-26N6PV CNY 130.83 CNY 0.00 CNY 130.83 -",
+            "UIQA532-INV-13 未付款 UIQA530 测试供应商 13 PC-VX8QC4 CNY 137.28 CNY 0.00 CNY 137.28 -",
+            "UIQA532-INV-14 未付款 UIQA530 测试供应商 14 PC-ZFDYJU CNY 143.75 CNY 0.00 CNY 143.75 -",
+            "UIQA532-INV-15 未付款 UIQA530 测试供应商 15 PC-GWQ6PA CNY 150.24 CNY 0.00 CNY 150.24 -",
+            "UIQA532-INV-16 未付款 UIQA530 测试供应商 16 PC-Z4CBTJ CNY 156.75 CNY 0.00 CNY 156.75 -",
+            "UIQA532-INV-17 未付款 UIQA530 测试供应商 17 PC-2U4EYU CNY 163.28 CNY 0.00 CNY 163.28 -",
+            "UIQA532-INV-18 未付款 UIQA530 测试供应商 18 PC-SFYHTW CNY 169.83 CNY 0.00 CNY 169.83 -",
+            "UIQA532-INV-19 未付款 UIQA530 测试供应商 19 PC-6AX4YM CNY 176.40 CNY 0.00 CNY 176.40 -",
+            "UIQA532-INV-20 未付款 UIQA530 测试供应商 20 PC-369ZTV CNY 182.99 CNY 0.00 CNY 182.99 -"
+          ],
+          "pager": "共 20 条\n1\n50 条/页",
+          "sorting": 0
+        },
+        {
+          "heads": [
+            "供应商发票",
+            "供应商",
+            "采购合同",
+            "发票金额",
+            "已付款",
+            "应付余额",
+            "超付",
+            "状态"
+          ],
+          "rows": [
+            "UIQA532-INV-01 UIQA530 测试供应商 01 PC-FWJFPW CNY 61.20 CNY 0.00 CNY 61.20 - 未付款",
+            "UIQA532-INV-02 UIQA530 测试供应商 02 PC-PXXF6Q CNY 67.43 CNY 0.00 CNY 67.43 - 未付款",
+            "UIQA532-INV-03 UIQA530 测试供应商 03 PC-5XG7QQ CNY 73.68 CNY 0.00 CNY 73.68 - 未付款",
+            "UIQA532-INV-04 UIQA530 测试供应商 04 PC-BBCMSM CNY 79.95 CNY 0.00 CNY 79.95 - 未付款",
+            "UIQA532-INV-05 UIQA530 测试供应商 05 PC-GP8QT2 CNY 86.24 CNY 0.00 CNY 86.24 - 未付款",
+            "UIQA532-INV-06 UIQA530 测试供应商 06 PC-N2W3UR CNY 92.55 CNY 0.00 CNY 92.55 - 未付款",
+            "UIQA532-INV-07 UIQA530 测试供应商 07 PC-MKS8R5 CNY 98.88 CNY 0.00 CNY 98.88 - 未付款",
+            "UIQA532-INV-08 UIQA530 测试供应商 08 PC-CY8QJB CNY 105.23 CNY 0.00 CNY 105.23 - 未付款",
+            "UIQA532-INV-09 UIQA530 测试供应商 09 PC-RZJ7B2 CNY 111.60 CNY 0.00 CNY 111.60 - 未付款",
+            "UIQA532-INV-10 UIQA530 测试供应商 10 PC-8NZT9K CNY 117.99 CNY 0.00 CNY 117.99 - 未付款",
+            "UIQA532-INV-11 UIQA530 测试供应商 11 PC-GJ2EE2 CNY 124.40 CNY 0.00 CNY 124.40 - 未付款",
+            "UIQA532-INV-12 UIQA530 测试供应商 12 PC-26N6PV CNY 130.83 CNY 0.00 CNY 130.83 - 未付款",
+            "UIQA532-INV-13 UIQA530 测试供应商 13 PC-VX8QC4 CNY 137.28 CNY 0.00 CNY 137.28 - 未付款",
+            "UIQA532-INV-14 UIQA530 测试供应商 14 PC-ZFDYJU CNY 143.75 CNY 0.00 CNY 143.75 - 未付款",
+            "UIQA532-INV-15 UIQA530 测试供应商 15 PC-GWQ6PA CNY 150.24 CNY 0.00 CNY 150.24 - 未付款",
+            "UIQA532-INV-16 UIQA530 测试供应商 16 PC-Z4CBTJ CNY 156.75 CNY 0.00 CNY 156.75 - 未付款",
+            "UIQA532-INV-17 UIQA530 测试供应商 17 PC-2U4EYU CNY 163.28 CNY 0.00 CNY 163.28 - 未付款",
+            "UIQA532-INV-18 UIQA530 测试供应商 18 PC-SFYHTW CNY 169.83 CNY 0.00 CNY 169.83 - 未付款",
+            "UIQA532-INV-19 UIQA530 测试供应商 19 PC-6AX4YM CNY 176.40 CNY 0.00 CNY 176.40 - 未付款",
+            "UIQA532-INV-20 UIQA530 测试供应商 20 PC-369ZTV CNY 182.99 CNY 0.00 CNY 182.99 - 未付款"
+          ],
+          "pager": "共 20 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ],
+      "dialog": "供应商发票登记供应商发票号发票日期供应商UIQA530 测试供应商 20开票通知输入关键词搜索采购合同PC-369ZTV发票金额币种到期日备注取消登记供应商发票"
+    },
+    "shot": "screenshots/UIQA532-INV-20-1440.png",
+    "line": "UIQA532-INV-20 未付款 UIQA530 测试供应商 20 PC-369ZTV CNY 182.99 CNY 0.00 CNY 182.99 -",
+    "done": true
+  },
+  {
+    "i": 20,
+    "code": "PC-HPXNN9",
+    "token": "UIQA530-PC-21",
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:17:11.587Z",
+    "view": [
+      1440,
+      900
+    ],
+    "route": "/finance/payments",
+    "form": {
+      "text": "供应商发票登记\n供应商发票号\n发票日期\n供应商\nUIQA530 测试供应商 21\n开票通知\n输入关键词搜索\n采购合同\nPC-HPXNN9\n发票金额\n币种\n到期日\n备注\n取消\n登记供应商发票",
+      "fields": [
+        [
+          "供应商发票号",
+          null,
+          "supplier-invoice-no",
+          "text",
+          false,
+          "UIQA532-INV-21"
+        ],
+        [
+          "发票日期",
+          null,
+          "",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "供应商",
+          "供应商",
+          "_r_o_",
+          "search",
+          false,
+          "UIQA530 测试供应商 21"
+        ],
+        [
+          "开票通知",
+          "开票通知",
+          "_r_q_",
+          "search",
+          false,
+          "输入关键词搜索"
+        ],
+        [
+          "采购合同",
+          "采购合同",
+          "_r_s_",
+          "search",
+          false,
+          "PC-HPXNN9"
+        ],
+        [
+          "发票金额",
+          null,
+          "",
+          "text",
+          false,
+          "189.60"
+        ],
+        [
+          "币种",
+          null,
+          "",
+          "text",
+          false,
+          "CNY"
+        ],
+        [
+          "到期日",
+          null,
+          "",
+          "date",
+          false,
+          "2027-01-17"
+        ],
+        [
+          "备注",
+          null,
+          "",
+          "text",
+          false,
+          "UIQA532-INV-21 仅模拟，无实际资金流转"
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "取消",
+          false,
+          "button"
+        ],
+        [
+          "登记供应商发票",
+          false,
+          "submit"
+        ]
+      ]
+    },
+    "id": "UIQA532-INV-21",
+    "note": [
+      "已登记供应商发票 UIQA532-INV-21"
+    ],
+    "after": {
+      "route": "/finance/payments",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n付款管理\n65\n已登记供应商发票 UIQA532-INV-21\n供应商发票列表\n发票搜索\n付款状态\n全部状态\n供应商\n输入供应商编号或名称\n采购合同号\n查询\n发票登记\n供应商发票\t状态\t供应商\t采购合同\t发票金额\t已付\t未付\t超付\nUIQA532-INV-01\t未付款\tUIQA530 测试供应商 01\tPC-FWJFPW\tCNY 61.20\tCNY 0.00\tCNY 61.20\t-\nUIQA532-INV-02\t未付款\tUIQA530 测试供应商 02\tPC-PXXF6Q\tCNY 67.43\tCNY 0.00\tCNY 67.43\t-\nUIQA532-INV-03\t未付款\tUIQA530 测试供应商 03\tPC-5XG7QQ\tCNY 73.68\tCNY 0.00\tCNY 73.68\t-\nUIQA532-INV-04\t未付款\tUIQA530 测试供应商 04\tPC-BBCMSM\tCNY 79.95\tCNY 0.00\tCNY 79.95\t-\nUIQA532-INV-05\t未付款\tUIQA530 测试供应商 05\tPC-GP8QT2\tCNY 86.24\tCNY 0.00\tCNY 86.24\t-\nUIQA532-INV-06\t未付款\tUIQA530 测试供应商 06\tPC-N2W3UR\tCNY 92.55\tCNY 0.00\tCNY 92.55\t-\nUIQA532-INV-07\t未付款\tUIQA530 测试供应商 07\tPC-MKS8R5\tCNY 98.88\tCNY 0.00\tCNY 98.88\t-\nUIQA532-INV-08\t未付款\tUIQA530 测试供应商 08\tPC-CY8QJB\tCNY 105.23\tCNY 0.00\tCNY 105.23\t-\nUIQA532-INV-09\t未付款\tUIQA530 测试供应商 09\tPC-RZJ7B2\tCNY 111.60\tCNY 0.00\tCNY 111.60\t-\nUIQA532-INV-10\t未付款\tUIQA530 测试供应商 10\tPC-8NZT9K\tCNY 117.99\tCNY 0.00\tCNY 117.99\t-\nUIQA532-INV-11\t未付款\tUIQA530 测试供应商 11\tPC-GJ2EE2\tCNY 124.40\tCNY 0.00\tCNY 124.40\t-\nUIQA532-INV-12\t未付款\tUIQA530 测试供应商 12\tPC-26N6PV\tCNY 130.83\tCNY 0.00\tCNY 130.83\t-\nUIQA532-INV-13\t未付款\tUIQA530 测试供应商 13\tPC-VX8QC4\tCNY 137.28\tCNY 0.00\tCNY 137.28\t-\nUIQA532-INV-14\t未付款\tUIQA530 测试供应商 14\tPC-ZFDYJU\tCNY 143.75\tCNY 0.00\tCNY 143.75\t-\nUIQA532-INV-15\t未付款\tUIQA530 测试供应商 15\tPC-GWQ6PA\tCNY 150.24\tCNY 0.00\tCNY 150.24\t-\nUIQA532-INV-16\t未付款\tUIQA530 测试供应商 16\tPC-Z4CBTJ\tCNY 156.75\tCNY 0.00\tCNY 156.75\t-\nUIQA532-INV-17\t未付款\tUIQA530 测试供应商 17\tPC-2U4EYU\tCNY 163.28\tCNY 0.00\tCNY 163.28\t-\nUIQA532-INV-18\t未付款\tUIQA530 测试供应商 18\tPC-SFYHTW\tCNY 169.83\tCNY 0.00\tCNY 169.83\t-\nUIQA532-INV-19\t未付款\tUIQA530 测试供应商 19\tPC-6AX4YM\tCNY 176.40\tCNY 0.00\tCNY 176.40\t-\nUIQA532-INV-20\t未付款\tUIQA530 测试供应商 20\tPC-369ZTV\tCNY 182.99\tCNY 0.00\tCNY 182.99\t-\nUIQA532-INV-21\t未付款\tUIQA530 测试供应商 21\tPC-HPXNN9\tCNY 189.60\tCNY 0.00\tCNY 189.60\t-\n共 21 条\n1\n50 条/页\n应付账款查询\n应付搜索\n应付状态\n全部状态\n供应商\n输入供应商编号或名称\n采购合同号\n查询\n供应商发票\t供应商\t采购合同\t发票金额\t已付款\t应付余额\t超付\t状态\nUIQA532-INV-01\tUIQA530 测试供应商 01\tPC-FWJFPW\tCNY 61.20\tCNY 0.00\tCNY 61.20\t-\t未付款\nUIQA532-INV-02\tUIQA530 测试供应商 02\tPC-PXXF6Q\tCNY 67.43\tCNY 0.00\tCNY 67.43\t-\t未付款\nUIQA532-INV-03\tUIQA530 测试供应商 03\tPC-5XG7QQ\tCNY 73.68\tCNY 0.00\tCNY 73.68\t-\t未付款\nUIQA532-INV-04\tUIQA530 测试供应商 04\tPC-BBCMSM\tCNY 79.95\tCNY 0.00\tCNY 79.95\t-\t未付款\nUIQA532-INV-05\tUIQA530 测试供应商 05\tPC-GP8QT2\tCNY 86.24\tCNY 0.00\tCNY 86.24\t-\t未付款\nUIQA532-INV-06\tUIQA530 测试供应商 06\tPC-N2W3UR\tCNY 92.55\tCNY 0.00\tCNY 92.55\t-\t未付款\nUIQA532-INV-07\tUIQA530 测试供应商 07\tPC-MKS8R5\tCNY 98.88\tCNY 0.00\tCNY 98.88\t-\t未付款\nUIQA532-INV-08\tUIQA530 测试供应商 08\tPC-CY8QJB\tCNY 105.23\tCNY 0.00\tCNY 105.23\t-\t未付款\nUIQA532-INV-09\tUIQA530 测试供应商 09\tPC-RZJ7B2\tCNY 111.60\tCNY 0.00\tCNY 111.60\t-\t未付款\nUIQA532-INV-10\tUIQA530 测试供应商 10\tPC-8NZT9K\tCNY 117.99\tCNY 0.00\tCNY 117.99\t-\t未付款\nUIQA532-INV-11\tUIQA530 测试供应商 11\tPC-GJ2EE2\tCNY 124.40\tCNY 0.00\tCNY 124.40\t-\t未付款\nUIQA532-INV-12\tUIQA530 测试供应商 12\tPC-26N6PV\tCNY 130.83\tCNY 0.00\tCNY 130.83\t-\t未付款\nUIQA532-INV-13\tUIQA530 测试供应商 13\tPC-VX8QC4\tCNY 137.28\tCNY 0.00\tCNY 137.28\t-\t未付款\nUIQA532-INV-14\tUIQA530 测试供应商 14\tPC-ZFDYJU\tCNY 143.75\tCNY 0.00\tCNY 143.75\t-\t未付款\nUIQA532-INV-15\tUIQA530 测试供应商 15\tPC-GWQ6PA\tCNY 150.24\tCNY 0.00\tCNY 150.24\t-\t未付款\nUIQA532-INV-16\tUIQA530 测试供应商 16\tPC-Z4CBTJ\tCNY 156.75\tCNY 0.00\tCNY 156.75\t-\t未付款\nUIQA532-INV-17\tUIQA530 测试供应商 17\tPC-2U4EYU\tCNY 163.28\tCNY 0.00\tCNY 163.28\t-\t未付款\nUIQA532-INV-18\tUIQA530 测试供应商 18\tPC-SFYHTW\tCNY 169.83\tCNY 0.00\tCNY 169.83\t-\t未付款\nUIQA532-INV-19\tUIQA530 测试供应商 19\tPC-6AX4YM\tCNY 176.40\tCNY 0.00\tCNY 176.40\t-\t未付款\nUIQA532-INV-20\tUIQA530 测试供应商 20\tPC-369ZTV\tCNY 182.99\tCNY 0.00\tCNY 182.99\t-\t未付款\nUIQA532-INV-21\tUIQA530 测试供应商 21\tPC-HPXNN9\tCNY 189.60\tCNY 0.00\tCNY 189.60\t-\t未付款\n共 21 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "65",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "发票登记",
+          false
+        ],
+        [
+          "UIQA532-INV-01",
+          false
+        ],
+        [
+          "UIQA532-INV-02",
+          false
+        ],
+        [
+          "UIQA532-INV-03",
+          false
+        ],
+        [
+          "UIQA532-INV-04",
+          false
+        ],
+        [
+          "UIQA532-INV-05",
+          false
+        ],
+        [
+          "UIQA532-INV-06",
+          false
+        ],
+        [
+          "UIQA532-INV-07",
+          false
+        ],
+        [
+          "UIQA532-INV-08",
+          false
+        ],
+        [
+          "UIQA532-INV-09",
+          false
+        ],
+        [
+          "UIQA532-INV-10",
+          false
+        ],
+        [
+          "UIQA532-INV-11",
+          false
+        ],
+        [
+          "UIQA532-INV-12",
+          false
+        ],
+        [
+          "UIQA532-INV-13",
+          false
+        ],
+        [
+          "UIQA532-INV-14",
+          false
+        ],
+        [
+          "UIQA532-INV-15",
+          false
+        ],
+        [
+          "UIQA532-INV-16",
+          false
+        ],
+        [
+          "UIQA532-INV-17",
+          false
+        ],
+        [
+          "UIQA532-INV-18",
+          false
+        ],
+        [
+          "UIQA532-INV-19",
+          false
+        ],
+        [
+          "UIQA532-INV-20",
+          false
+        ],
+        [
+          "UIQA532-INV-21",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "供应商发票",
+            "状态",
+            "供应商",
+            "采购合同",
+            "发票金额",
+            "已付",
+            "未付",
+            "超付"
+          ],
+          "rows": [
+            "UIQA532-INV-01 未付款 UIQA530 测试供应商 01 PC-FWJFPW CNY 61.20 CNY 0.00 CNY 61.20 -",
+            "UIQA532-INV-02 未付款 UIQA530 测试供应商 02 PC-PXXF6Q CNY 67.43 CNY 0.00 CNY 67.43 -",
+            "UIQA532-INV-03 未付款 UIQA530 测试供应商 03 PC-5XG7QQ CNY 73.68 CNY 0.00 CNY 73.68 -",
+            "UIQA532-INV-04 未付款 UIQA530 测试供应商 04 PC-BBCMSM CNY 79.95 CNY 0.00 CNY 79.95 -",
+            "UIQA532-INV-05 未付款 UIQA530 测试供应商 05 PC-GP8QT2 CNY 86.24 CNY 0.00 CNY 86.24 -",
+            "UIQA532-INV-06 未付款 UIQA530 测试供应商 06 PC-N2W3UR CNY 92.55 CNY 0.00 CNY 92.55 -",
+            "UIQA532-INV-07 未付款 UIQA530 测试供应商 07 PC-MKS8R5 CNY 98.88 CNY 0.00 CNY 98.88 -",
+            "UIQA532-INV-08 未付款 UIQA530 测试供应商 08 PC-CY8QJB CNY 105.23 CNY 0.00 CNY 105.23 -",
+            "UIQA532-INV-09 未付款 UIQA530 测试供应商 09 PC-RZJ7B2 CNY 111.60 CNY 0.00 CNY 111.60 -",
+            "UIQA532-INV-10 未付款 UIQA530 测试供应商 10 PC-8NZT9K CNY 117.99 CNY 0.00 CNY 117.99 -",
+            "UIQA532-INV-11 未付款 UIQA530 测试供应商 11 PC-GJ2EE2 CNY 124.40 CNY 0.00 CNY 124.40 -",
+            "UIQA532-INV-12 未付款 UIQA530 测试供应商 12 PC-26N6PV CNY 130.83 CNY 0.00 CNY 130.83 -",
+            "UIQA532-INV-13 未付款 UIQA530 测试供应商 13 PC-VX8QC4 CNY 137.28 CNY 0.00 CNY 137.28 -",
+            "UIQA532-INV-14 未付款 UIQA530 测试供应商 14 PC-ZFDYJU CNY 143.75 CNY 0.00 CNY 143.75 -",
+            "UIQA532-INV-15 未付款 UIQA530 测试供应商 15 PC-GWQ6PA CNY 150.24 CNY 0.00 CNY 150.24 -",
+            "UIQA532-INV-16 未付款 UIQA530 测试供应商 16 PC-Z4CBTJ CNY 156.75 CNY 0.00 CNY 156.75 -",
+            "UIQA532-INV-17 未付款 UIQA530 测试供应商 17 PC-2U4EYU CNY 163.28 CNY 0.00 CNY 163.28 -",
+            "UIQA532-INV-18 未付款 UIQA530 测试供应商 18 PC-SFYHTW CNY 169.83 CNY 0.00 CNY 169.83 -",
+            "UIQA532-INV-19 未付款 UIQA530 测试供应商 19 PC-6AX4YM CNY 176.40 CNY 0.00 CNY 176.40 -",
+            "UIQA532-INV-20 未付款 UIQA530 测试供应商 20 PC-369ZTV CNY 182.99 CNY 0.00 CNY 182.99 -",
+            "UIQA532-INV-21 未付款 UIQA530 测试供应商 21 PC-HPXNN9 CNY 189.60 CNY 0.00 CNY 189.60 -"
+          ],
+          "pager": "共 21 条\n1\n50 条/页",
+          "sorting": 0
+        },
+        {
+          "heads": [
+            "供应商发票",
+            "供应商",
+            "采购合同",
+            "发票金额",
+            "已付款",
+            "应付余额",
+            "超付",
+            "状态"
+          ],
+          "rows": [
+            "UIQA532-INV-01 UIQA530 测试供应商 01 PC-FWJFPW CNY 61.20 CNY 0.00 CNY 61.20 - 未付款",
+            "UIQA532-INV-02 UIQA530 测试供应商 02 PC-PXXF6Q CNY 67.43 CNY 0.00 CNY 67.43 - 未付款",
+            "UIQA532-INV-03 UIQA530 测试供应商 03 PC-5XG7QQ CNY 73.68 CNY 0.00 CNY 73.68 - 未付款",
+            "UIQA532-INV-04 UIQA530 测试供应商 04 PC-BBCMSM CNY 79.95 CNY 0.00 CNY 79.95 - 未付款",
+            "UIQA532-INV-05 UIQA530 测试供应商 05 PC-GP8QT2 CNY 86.24 CNY 0.00 CNY 86.24 - 未付款",
+            "UIQA532-INV-06 UIQA530 测试供应商 06 PC-N2W3UR CNY 92.55 CNY 0.00 CNY 92.55 - 未付款",
+            "UIQA532-INV-07 UIQA530 测试供应商 07 PC-MKS8R5 CNY 98.88 CNY 0.00 CNY 98.88 - 未付款",
+            "UIQA532-INV-08 UIQA530 测试供应商 08 PC-CY8QJB CNY 105.23 CNY 0.00 CNY 105.23 - 未付款",
+            "UIQA532-INV-09 UIQA530 测试供应商 09 PC-RZJ7B2 CNY 111.60 CNY 0.00 CNY 111.60 - 未付款",
+            "UIQA532-INV-10 UIQA530 测试供应商 10 PC-8NZT9K CNY 117.99 CNY 0.00 CNY 117.99 - 未付款",
+            "UIQA532-INV-11 UIQA530 测试供应商 11 PC-GJ2EE2 CNY 124.40 CNY 0.00 CNY 124.40 - 未付款",
+            "UIQA532-INV-12 UIQA530 测试供应商 12 PC-26N6PV CNY 130.83 CNY 0.00 CNY 130.83 - 未付款",
+            "UIQA532-INV-13 UIQA530 测试供应商 13 PC-VX8QC4 CNY 137.28 CNY 0.00 CNY 137.28 - 未付款",
+            "UIQA532-INV-14 UIQA530 测试供应商 14 PC-ZFDYJU CNY 143.75 CNY 0.00 CNY 143.75 - 未付款",
+            "UIQA532-INV-15 UIQA530 测试供应商 15 PC-GWQ6PA CNY 150.24 CNY 0.00 CNY 150.24 - 未付款",
+            "UIQA532-INV-16 UIQA530 测试供应商 16 PC-Z4CBTJ CNY 156.75 CNY 0.00 CNY 156.75 - 未付款",
+            "UIQA532-INV-17 UIQA530 测试供应商 17 PC-2U4EYU CNY 163.28 CNY 0.00 CNY 163.28 - 未付款",
+            "UIQA532-INV-18 UIQA530 测试供应商 18 PC-SFYHTW CNY 169.83 CNY 0.00 CNY 169.83 - 未付款",
+            "UIQA532-INV-19 UIQA530 测试供应商 19 PC-6AX4YM CNY 176.40 CNY 0.00 CNY 176.40 - 未付款",
+            "UIQA532-INV-20 UIQA530 测试供应商 20 PC-369ZTV CNY 182.99 CNY 0.00 CNY 182.99 - 未付款",
+            "UIQA532-INV-21 UIQA530 测试供应商 21 PC-HPXNN9 CNY 189.60 CNY 0.00 CNY 189.60 - 未付款"
+          ],
+          "pager": "共 21 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ],
+      "dialog": "供应商发票登记供应商发票号发票日期供应商UIQA530 测试供应商 21开票通知输入关键词搜索采购合同PC-HPXNN9发票金额币种到期日备注取消登记供应商发票"
+    },
+    "shot": "screenshots/UIQA532-INV-21-1440.png",
+    "line": "UIQA532-INV-21 未付款 UIQA530 测试供应商 21 PC-HPXNN9 CNY 189.60 CNY 0.00 CNY 189.60 -",
+    "done": true
+  }
+]

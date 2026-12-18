@@ -1,0 +1,4770 @@
+[
+  {
+    "i": 0,
+    "code": "EC-UH6NUT",
+    "token": "UIQA530-EC-01",
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:19:31.799Z",
+    "view": [
+      1440,
+      900
+    ],
+    "route": "/finance/settlement",
+    "form": {
+      "text": "单票结算锁定\n结算单号\n出运单号\nSP-E3S5WZ / UIQA530 测试客户 01\n结算日期\n备注\n取消\n锁定结算",
+      "fields": [
+        [
+          "结算单号",
+          null,
+          "",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "出运单号",
+          "出运单号",
+          "settlement-shipment",
+          "search",
+          false,
+          "SP-E3S5WZ / UIQA530 测试客户 01"
+        ],
+        [
+          "结算日期",
+          null,
+          "_r_d_",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "备注",
+          "结算备注",
+          "",
+          "textarea",
+          false,
+          "UIQA532-ST-01 隔离测试，仅预估采购成本和货代费"
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "取消",
+          false,
+          "button"
+        ],
+        [
+          "锁定结算",
+          false,
+          "submit"
+        ]
+      ]
+    },
+    "id": "UIQA532-ST-01",
+    "profit": "36.80",
+    "before": "screenshots/UIQA532-ST-01-form-1440.png",
+    "note": [
+      "已锁定财务结算 FS-JCSBSQ"
+    ],
+    "after": {
+      "route": "/finance/settlement",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n结算核算\n65\n已锁定财务结算 FS-JCSBSQ\n财务结算列表\n结算搜索\n出运单号\n查询\n新增结算\n锁定结算 1 单\nCNY 102.50\n毛利 CNY 36.80\n结算单\t出运单\t客户\t结算日\t收入\t采购成本\t退税\t杂费\t合作伙伴费\t手工成本\t毛利\t毛利率\t状态\n\n结算单\n\t\n出运单\n\t\n客户\n\t\n结算日\n\t\n收入\n\t\n采购成本\n\t\n退税\n\t\n杂费\n\t\n合作伙伴费\n\t\n手工成本\n\t\n毛利\n\t\n毛利率\n\t\n状态\n\nFS-JCSBSQ\tSP-E3S5WZ\tUIQA530 测试客户 01\t2026-12-18\tCNY 102.50\tCNY 61.20\tCNY 0.00\tCNY 0.00\tCNY 4.50\tCNY 0.00\tCNY 36.80\t35.9%\t已锁定\n共 1 条\n1\n50 条/页\n利润核算表\n核算搜索\n出运单号\n查询\n核算单票 1 单\nCNY 36.80\n按结算锁定口径展开成本明细\n\t结算单\t出运单\t客户\t收入\t总成本\t退税\t毛利\t毛利率\n\n \n\t\n结算单\n\t\n出运单\n\t\n客户\n\t\n收入\n\t\n总成本\n\t\n退税\n\t\n毛利\n\t\n毛利率\n\n\tFS-JCSBSQ\tSP-E3S5WZ\tUIQA530 测试客户 01\tCNY 102.50\tCNY 65.70\tCNY 0.00\tCNY 36.80\t35.9%\n共 1 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "65",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "新增结算",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "结算单",
+            "出运单",
+            "客户",
+            "结算日",
+            "收入",
+            "采购成本",
+            "退税",
+            "杂费",
+            "合作伙伴费",
+            "手工成本",
+            "毛利",
+            "毛利率",
+            "状态"
+          ],
+          "rows": [
+            "FS-JCSBSQ SP-E3S5WZ UIQA530 测试客户 01 2026-12-18 CNY 102.50 CNY 61.20 CNY 0.00 CNY 0.00 CNY 4.50 CNY 0.00 CNY 36.80 35.9% 已锁定"
+          ],
+          "pager": "共 1 条\n1\n50 条/页",
+          "sorting": 0
+        },
+        {
+          "heads": [
+            "",
+            "结算单",
+            "出运单",
+            "客户",
+            "收入",
+            "总成本",
+            "退税",
+            "毛利",
+            "毛利率"
+          ],
+          "rows": [
+            "FS-JCSBSQ SP-E3S5WZ UIQA530 测试客户 01 CNY 102.50 CNY 65.70 CNY 0.00 CNY 36.80 35.9%"
+          ],
+          "pager": "共 1 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "shot": "screenshots/UIQA532-ST-01-1440.png",
+    "line": "FS-JCSBSQ SP-E3S5WZ UIQA530 测试客户 01 2026-12-18 CNY 102.50 CNY 61.20 CNY 0.00 CNY 0.00 CNY 4.50 CNY 0.00 CNY 36.80 35.9% 已锁定",
+    "assigned": "FS-JCSBSQ",
+    "done": true
+  },
+  {
+    "i": 1,
+    "code": "EC-WMTPCX",
+    "token": "UIQA530-EC-02",
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:19:34.235Z",
+    "view": [
+      1440,
+      900
+    ],
+    "route": "/finance/settlement",
+    "form": {
+      "text": "单票结算锁定\n结算单号\n出运单号\nSP-57E9J4 / UIQA530 测试客户 02\n结算日期\n备注\n取消\n锁定结算",
+      "fields": [
+        [
+          "结算单号",
+          null,
+          "",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "出运单号",
+          "出运单号",
+          "settlement-shipment",
+          "search",
+          false,
+          "SP-57E9J4 / UIQA530 测试客户 02"
+        ],
+        [
+          "结算日期",
+          null,
+          "_r_o_",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "备注",
+          "结算备注",
+          "",
+          "textarea",
+          false,
+          "UIQA532-ST-02 隔离测试，仅预估采购成本和货代费"
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "取消",
+          false,
+          "button"
+        ],
+        [
+          "锁定结算",
+          false,
+          "submit"
+        ]
+      ]
+    },
+    "id": "UIQA532-ST-02",
+    "profit": "39.93",
+    "note": [
+      "已锁定财务结算 FS-Y6PZP7"
+    ],
+    "after": {
+      "route": "/finance/settlement",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n结算核算\n65\n已锁定财务结算 FS-Y6PZP7\n财务结算列表\n结算搜索\n出运单号\n查询\n新增结算\n锁定结算 2 单\nCNY 215.36\n毛利 CNY 76.73\n结算单\t出运单\t客户\t结算日\t收入\t采购成本\t退税\t杂费\t合作伙伴费\t手工成本\t毛利\t毛利率\t状态\n\n结算单\n\t\n出运单\n\t\n客户\n\t\n结算日\n\t\n收入\n\t\n采购成本\n\t\n退税\n\t\n杂费\n\t\n合作伙伴费\n\t\n手工成本\n\t\n毛利\n\t\n毛利率\n\t\n状态\n\nFS-JCSBSQ\tSP-E3S5WZ\tUIQA530 测试客户 01\t2026-12-18\tCNY 102.50\tCNY 61.20\tCNY 0.00\tCNY 0.00\tCNY 4.50\tCNY 0.00\tCNY 36.80\t35.9%\t已锁定\nFS-Y6PZP7\tSP-57E9J4\tUIQA530 测试客户 02\t2026-12-18\tCNY 112.86\tCNY 67.43\tCNY 0.00\tCNY 0.00\tCNY 5.50\tCNY 0.00\tCNY 39.93\t35.4%\t已锁定\n共 2 条\n1\n50 条/页\n利润核算表\n核算搜索\n出运单号\n查询\n核算单票 2 单\nCNY 76.73\n按结算锁定口径展开成本明细\n\t结算单\t出运单\t客户\t收入\t总成本\t退税\t毛利\t毛利率\n\n \n\t\n结算单\n\t\n出运单\n\t\n客户\n\t\n收入\n\t\n总成本\n\t\n退税\n\t\n毛利\n\t\n毛利率\n\n\tFS-JCSBSQ\tSP-E3S5WZ\tUIQA530 测试客户 01\tCNY 102.50\tCNY 65.70\tCNY 0.00\tCNY 36.80\t35.9%\n\tFS-Y6PZP7\tSP-57E9J4\tUIQA530 测试客户 02\tCNY 112.86\tCNY 72.93\tCNY 0.00\tCNY 39.93\t35.4%\n共 2 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "65",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "新增结算",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "结算单",
+            "出运单",
+            "客户",
+            "结算日",
+            "收入",
+            "采购成本",
+            "退税",
+            "杂费",
+            "合作伙伴费",
+            "手工成本",
+            "毛利",
+            "毛利率",
+            "状态"
+          ],
+          "rows": [
+            "FS-JCSBSQ SP-E3S5WZ UIQA530 测试客户 01 2026-12-18 CNY 102.50 CNY 61.20 CNY 0.00 CNY 0.00 CNY 4.50 CNY 0.00 CNY 36.80 35.9% 已锁定",
+            "FS-Y6PZP7 SP-57E9J4 UIQA530 测试客户 02 2026-12-18 CNY 112.86 CNY 67.43 CNY 0.00 CNY 0.00 CNY 5.50 CNY 0.00 CNY 39.93 35.4% 已锁定"
+          ],
+          "pager": "共 2 条\n1\n50 条/页",
+          "sorting": 0
+        },
+        {
+          "heads": [
+            "",
+            "结算单",
+            "出运单",
+            "客户",
+            "收入",
+            "总成本",
+            "退税",
+            "毛利",
+            "毛利率"
+          ],
+          "rows": [
+            "FS-JCSBSQ SP-E3S5WZ UIQA530 测试客户 01 CNY 102.50 CNY 65.70 CNY 0.00 CNY 36.80 35.9%",
+            "FS-Y6PZP7 SP-57E9J4 UIQA530 测试客户 02 CNY 112.86 CNY 72.93 CNY 0.00 CNY 39.93 35.4%"
+          ],
+          "pager": "共 2 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "shot": "screenshots/UIQA532-ST-02-1440.png",
+    "line": "FS-Y6PZP7 SP-57E9J4 UIQA530 测试客户 02 2026-12-18 CNY 112.86 CNY 67.43 CNY 0.00 CNY 0.00 CNY 5.50 CNY 0.00 CNY 39.93 35.4% 已锁定",
+    "assigned": "FS-Y6PZP7",
+    "done": true
+  },
+  {
+    "i": 2,
+    "code": "EC-UTBYMV",
+    "token": "UIQA530-EC-03",
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:19:36.619Z",
+    "view": [
+      1440,
+      900
+    ],
+    "route": "/finance/settlement",
+    "form": {
+      "text": "单票结算锁定\n结算单号\n出运单号\nSP-2EFUKA / UIQA530 测试客户 03\n结算日期\n备注\n取消\n锁定结算",
+      "fields": [
+        [
+          "结算单号",
+          null,
+          "",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "出运单号",
+          "出运单号",
+          "settlement-shipment",
+          "search",
+          false,
+          "SP-2EFUKA / UIQA530 测试客户 03"
+        ],
+        [
+          "结算日期",
+          null,
+          "_r_v_",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "备注",
+          "结算备注",
+          "",
+          "textarea",
+          false,
+          "UIQA532-ST-03 隔离测试，仅预估采购成本和货代费"
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "取消",
+          false,
+          "button"
+        ],
+        [
+          "锁定结算",
+          false,
+          "submit"
+        ]
+      ]
+    },
+    "id": "UIQA532-ST-03",
+    "profit": "43.06",
+    "note": [
+      "已锁定财务结算 FS-PTEB7J"
+    ],
+    "after": {
+      "route": "/finance/settlement",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n结算核算\n65\n已锁定财务结算 FS-PTEB7J\n财务结算列表\n结算搜索\n出运单号\n查询\n新增结算\n锁定结算 3 单\nCNY 338.60\n毛利 CNY 119.79\n结算单\t出运单\t客户\t结算日\t收入\t采购成本\t退税\t杂费\t合作伙伴费\t手工成本\t毛利\t毛利率\t状态\n\n结算单\n\t\n出运单\n\t\n客户\n\t\n结算日\n\t\n收入\n\t\n采购成本\n\t\n退税\n\t\n杂费\n\t\n合作伙伴费\n\t\n手工成本\n\t\n毛利\n\t\n毛利率\n\t\n状态\n\nFS-JCSBSQ\tSP-E3S5WZ\tUIQA530 测试客户 01\t2026-12-18\tCNY 102.50\tCNY 61.20\tCNY 0.00\tCNY 0.00\tCNY 4.50\tCNY 0.00\tCNY 36.80\t35.9%\t已锁定\nFS-PTEB7J\tSP-2EFUKA\tUIQA530 测试客户 03\t2026-12-18\tCNY 123.24\tCNY 73.68\tCNY 0.00\tCNY 0.00\tCNY 6.50\tCNY 0.00\tCNY 43.06\t34.9%\t已锁定\nFS-Y6PZP7\tSP-57E9J4\tUIQA530 测试客户 02\t2026-12-18\tCNY 112.86\tCNY 67.43\tCNY 0.00\tCNY 0.00\tCNY 5.50\tCNY 0.00\tCNY 39.93\t35.4%\t已锁定\n共 3 条\n1\n50 条/页\n利润核算表\n核算搜索\n出运单号\n查询\n核算单票 3 单\nCNY 119.79\n按结算锁定口径展开成本明细\n\t结算单\t出运单\t客户\t收入\t总成本\t退税\t毛利\t毛利率\n\n \n\t\n结算单\n\t\n出运单\n\t\n客户\n\t\n收入\n\t\n总成本\n\t\n退税\n\t\n毛利\n\t\n毛利率\n\n\tFS-JCSBSQ\tSP-E3S5WZ\tUIQA530 测试客户 01\tCNY 102.50\tCNY 65.70\tCNY 0.00\tCNY 36.80\t35.9%\n\tFS-PTEB7J\tSP-2EFUKA\tUIQA530 测试客户 03\tCNY 123.24\tCNY 80.18\tCNY 0.00\tCNY 43.06\t34.9%\n\tFS-Y6PZP7\tSP-57E9J4\tUIQA530 测试客户 02\tCNY 112.86\tCNY 72.93\tCNY 0.00\tCNY 39.93\t35.4%\n共 3 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "65",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "新增结算",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "结算单",
+            "出运单",
+            "客户",
+            "结算日",
+            "收入",
+            "采购成本",
+            "退税",
+            "杂费",
+            "合作伙伴费",
+            "手工成本",
+            "毛利",
+            "毛利率",
+            "状态"
+          ],
+          "rows": [
+            "FS-JCSBSQ SP-E3S5WZ UIQA530 测试客户 01 2026-12-18 CNY 102.50 CNY 61.20 CNY 0.00 CNY 0.00 CNY 4.50 CNY 0.00 CNY 36.80 35.9% 已锁定",
+            "FS-PTEB7J SP-2EFUKA UIQA530 测试客户 03 2026-12-18 CNY 123.24 CNY 73.68 CNY 0.00 CNY 0.00 CNY 6.50 CNY 0.00 CNY 43.06 34.9% 已锁定",
+            "FS-Y6PZP7 SP-57E9J4 UIQA530 测试客户 02 2026-12-18 CNY 112.86 CNY 67.43 CNY 0.00 CNY 0.00 CNY 5.50 CNY 0.00 CNY 39.93 35.4% 已锁定"
+          ],
+          "pager": "共 3 条\n1\n50 条/页",
+          "sorting": 0
+        },
+        {
+          "heads": [
+            "",
+            "结算单",
+            "出运单",
+            "客户",
+            "收入",
+            "总成本",
+            "退税",
+            "毛利",
+            "毛利率"
+          ],
+          "rows": [
+            "FS-JCSBSQ SP-E3S5WZ UIQA530 测试客户 01 CNY 102.50 CNY 65.70 CNY 0.00 CNY 36.80 35.9%",
+            "FS-PTEB7J SP-2EFUKA UIQA530 测试客户 03 CNY 123.24 CNY 80.18 CNY 0.00 CNY 43.06 34.9%",
+            "FS-Y6PZP7 SP-57E9J4 UIQA530 测试客户 02 CNY 112.86 CNY 72.93 CNY 0.00 CNY 39.93 35.4%"
+          ],
+          "pager": "共 3 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "shot": "screenshots/UIQA532-ST-03-1440.png",
+    "line": "FS-PTEB7J SP-2EFUKA UIQA530 测试客户 03 2026-12-18 CNY 123.24 CNY 73.68 CNY 0.00 CNY 0.00 CNY 6.50 CNY 0.00 CNY 43.06 34.9% 已锁定",
+    "assigned": "FS-PTEB7J",
+    "done": true
+  },
+  {
+    "i": 3,
+    "code": "EC-RZNEZR",
+    "token": "UIQA530-EC-04",
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:19:39.001Z",
+    "view": [
+      1440,
+      900
+    ],
+    "route": "/finance/settlement",
+    "form": {
+      "text": "单票结算锁定\n结算单号\n出运单号\nSP-EC3HG7 / UIQA530 测试客户 04\n结算日期\n备注\n取消\n锁定结算",
+      "fields": [
+        [
+          "结算单号",
+          null,
+          "",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "出运单号",
+          "出运单号",
+          "settlement-shipment",
+          "search",
+          false,
+          "SP-EC3HG7 / UIQA530 测试客户 04"
+        ],
+        [
+          "结算日期",
+          null,
+          "_r_16_",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "备注",
+          "结算备注",
+          "",
+          "textarea",
+          false,
+          "UIQA532-ST-04 隔离测试，仅预估采购成本和货代费"
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "取消",
+          false,
+          "button"
+        ],
+        [
+          "锁定结算",
+          false,
+          "submit"
+        ]
+      ]
+    },
+    "id": "UIQA532-ST-04",
+    "profit": "46.19",
+    "note": [
+      "已锁定财务结算 FS-PT9QVC"
+    ],
+    "after": {
+      "route": "/finance/settlement",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n结算核算\n65\n已锁定财务结算 FS-PT9QVC\n财务结算列表\n结算搜索\n出运单号\n查询\n新增结算\n锁定结算 4 单\nCNY 472.24\n毛利 CNY 165.98\n结算单\t出运单\t客户\t结算日\t收入\t采购成本\t退税\t杂费\t合作伙伴费\t手工成本\t毛利\t毛利率\t状态\n\n结算单\n\t\n出运单\n\t\n客户\n\t\n结算日\n\t\n收入\n\t\n采购成本\n\t\n退税\n\t\n杂费\n\t\n合作伙伴费\n\t\n手工成本\n\t\n毛利\n\t\n毛利率\n\t\n状态\n\nFS-JCSBSQ\tSP-E3S5WZ\tUIQA530 测试客户 01\t2026-12-18\tCNY 102.50\tCNY 61.20\tCNY 0.00\tCNY 0.00\tCNY 4.50\tCNY 0.00\tCNY 36.80\t35.9%\t已锁定\nFS-PT9QVC\tSP-EC3HG7\tUIQA530 测试客户 04\t2026-12-18\tCNY 133.64\tCNY 79.95\tCNY 0.00\tCNY 0.00\tCNY 7.50\tCNY 0.00\tCNY 46.19\t34.6%\t已锁定\nFS-PTEB7J\tSP-2EFUKA\tUIQA530 测试客户 03\t2026-12-18\tCNY 123.24\tCNY 73.68\tCNY 0.00\tCNY 0.00\tCNY 6.50\tCNY 0.00\tCNY 43.06\t34.9%\t已锁定\nFS-Y6PZP7\tSP-57E9J4\tUIQA530 测试客户 02\t2026-12-18\tCNY 112.86\tCNY 67.43\tCNY 0.00\tCNY 0.00\tCNY 5.50\tCNY 0.00\tCNY 39.93\t35.4%\t已锁定\n共 4 条\n1\n50 条/页\n利润核算表\n核算搜索\n出运单号\n查询\n核算单票 4 单\nCNY 165.98\n按结算锁定口径展开成本明细\n\t结算单\t出运单\t客户\t收入\t总成本\t退税\t毛利\t毛利率\n\n \n\t\n结算单\n\t\n出运单\n\t\n客户\n\t\n收入\n\t\n总成本\n\t\n退税\n\t\n毛利\n\t\n毛利率\n\n\tFS-JCSBSQ\tSP-E3S5WZ\tUIQA530 测试客户 01\tCNY 102.50\tCNY 65.70\tCNY 0.00\tCNY 36.80\t35.9%\n\tFS-PT9QVC\tSP-EC3HG7\tUIQA530 测试客户 04\tCNY 133.64\tCNY 87.45\tCNY 0.00\tCNY 46.19\t34.6%\n\tFS-PTEB7J\tSP-2EFUKA\tUIQA530 测试客户 03\tCNY 123.24\tCNY 80.18\tCNY 0.00\tCNY 43.06\t34.9%\n\tFS-Y6PZP7\tSP-57E9J4\tUIQA530 测试客户 02\tCNY 112.86\tCNY 72.93\tCNY 0.00\tCNY 39.93\t35.4%\n共 4 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "65",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "新增结算",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "结算单",
+            "出运单",
+            "客户",
+            "结算日",
+            "收入",
+            "采购成本",
+            "退税",
+            "杂费",
+            "合作伙伴费",
+            "手工成本",
+            "毛利",
+            "毛利率",
+            "状态"
+          ],
+          "rows": [
+            "FS-JCSBSQ SP-E3S5WZ UIQA530 测试客户 01 2026-12-18 CNY 102.50 CNY 61.20 CNY 0.00 CNY 0.00 CNY 4.50 CNY 0.00 CNY 36.80 35.9% 已锁定",
+            "FS-PT9QVC SP-EC3HG7 UIQA530 测试客户 04 2026-12-18 CNY 133.64 CNY 79.95 CNY 0.00 CNY 0.00 CNY 7.50 CNY 0.00 CNY 46.19 34.6% 已锁定",
+            "FS-PTEB7J SP-2EFUKA UIQA530 测试客户 03 2026-12-18 CNY 123.24 CNY 73.68 CNY 0.00 CNY 0.00 CNY 6.50 CNY 0.00 CNY 43.06 34.9% 已锁定",
+            "FS-Y6PZP7 SP-57E9J4 UIQA530 测试客户 02 2026-12-18 CNY 112.86 CNY 67.43 CNY 0.00 CNY 0.00 CNY 5.50 CNY 0.00 CNY 39.93 35.4% 已锁定"
+          ],
+          "pager": "共 4 条\n1\n50 条/页",
+          "sorting": 0
+        },
+        {
+          "heads": [
+            "",
+            "结算单",
+            "出运单",
+            "客户",
+            "收入",
+            "总成本",
+            "退税",
+            "毛利",
+            "毛利率"
+          ],
+          "rows": [
+            "FS-JCSBSQ SP-E3S5WZ UIQA530 测试客户 01 CNY 102.50 CNY 65.70 CNY 0.00 CNY 36.80 35.9%",
+            "FS-PT9QVC SP-EC3HG7 UIQA530 测试客户 04 CNY 133.64 CNY 87.45 CNY 0.00 CNY 46.19 34.6%",
+            "FS-PTEB7J SP-2EFUKA UIQA530 测试客户 03 CNY 123.24 CNY 80.18 CNY 0.00 CNY 43.06 34.9%",
+            "FS-Y6PZP7 SP-57E9J4 UIQA530 测试客户 02 CNY 112.86 CNY 72.93 CNY 0.00 CNY 39.93 35.4%"
+          ],
+          "pager": "共 4 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "shot": "screenshots/UIQA532-ST-04-1440.png",
+    "line": "FS-PT9QVC SP-EC3HG7 UIQA530 测试客户 04 2026-12-18 CNY 133.64 CNY 79.95 CNY 0.00 CNY 0.00 CNY 7.50 CNY 0.00 CNY 46.19 34.6% 已锁定",
+    "assigned": "FS-PT9QVC",
+    "done": true
+  },
+  {
+    "i": 4,
+    "code": "EC-QA4FBA",
+    "token": "UIQA530-EC-05",
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:19:41.347Z",
+    "view": [
+      1440,
+      900
+    ],
+    "route": "/finance/settlement",
+    "form": {
+      "text": "单票结算锁定\n结算单号\n出运单号\nSP-MND8H3 / UIQA530 测试客户 05\n结算日期\n备注\n取消\n锁定结算",
+      "fields": [
+        [
+          "结算单号",
+          null,
+          "",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "出运单号",
+          "出运单号",
+          "settlement-shipment",
+          "search",
+          false,
+          "SP-MND8H3 / UIQA530 测试客户 05"
+        ],
+        [
+          "结算日期",
+          null,
+          "_r_1d_",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "备注",
+          "结算备注",
+          "",
+          "textarea",
+          false,
+          "UIQA532-ST-05 隔离测试，仅预估采购成本和货代费"
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "取消",
+          false,
+          "button"
+        ],
+        [
+          "锁定结算",
+          false,
+          "submit"
+        ]
+      ]
+    },
+    "id": "UIQA532-ST-05",
+    "profit": "49.32",
+    "note": [
+      "已锁定财务结算 FS-W4RSVR"
+    ],
+    "after": {
+      "route": "/finance/settlement",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n结算核算\n65\n已锁定财务结算 FS-W4RSVR\n财务结算列表\n结算搜索\n出运单号\n查询\n新增结算\n锁定结算 5 单\nCNY 616.30\n毛利 CNY 215.30\n结算单\t出运单\t客户\t结算日\t收入\t采购成本\t退税\t杂费\t合作伙伴费\t手工成本\t毛利\t毛利率\t状态\n\n结算单\n\t\n出运单\n\t\n客户\n\t\n结算日\n\t\n收入\n\t\n采购成本\n\t\n退税\n\t\n杂费\n\t\n合作伙伴费\n\t\n手工成本\n\t\n毛利\n\t\n毛利率\n\t\n状态\n\nFS-JCSBSQ\tSP-E3S5WZ\tUIQA530 测试客户 01\t2026-12-18\tCNY 102.50\tCNY 61.20\tCNY 0.00\tCNY 0.00\tCNY 4.50\tCNY 0.00\tCNY 36.80\t35.9%\t已锁定\nFS-PT9QVC\tSP-EC3HG7\tUIQA530 测试客户 04\t2026-12-18\tCNY 133.64\tCNY 79.95\tCNY 0.00\tCNY 0.00\tCNY 7.50\tCNY 0.00\tCNY 46.19\t34.6%\t已锁定\nFS-PTEB7J\tSP-2EFUKA\tUIQA530 测试客户 03\t2026-12-18\tCNY 123.24\tCNY 73.68\tCNY 0.00\tCNY 0.00\tCNY 6.50\tCNY 0.00\tCNY 43.06\t34.9%\t已锁定\nFS-W4RSVR\tSP-MND8H3\tUIQA530 测试客户 05\t2026-12-18\tCNY 144.06\tCNY 86.24\tCNY 0.00\tCNY 0.00\tCNY 8.50\tCNY 0.00\tCNY 49.32\t34.2%\t已锁定\nFS-Y6PZP7\tSP-57E9J4\tUIQA530 测试客户 02\t2026-12-18\tCNY 112.86\tCNY 67.43\tCNY 0.00\tCNY 0.00\tCNY 5.50\tCNY 0.00\tCNY 39.93\t35.4%\t已锁定\n共 5 条\n1\n50 条/页\n利润核算表\n核算搜索\n出运单号\n查询\n核算单票 5 单\nCNY 215.30\n按结算锁定口径展开成本明细\n\t结算单\t出运单\t客户\t收入\t总成本\t退税\t毛利\t毛利率\n\n \n\t\n结算单\n\t\n出运单\n\t\n客户\n\t\n收入\n\t\n总成本\n\t\n退税\n\t\n毛利\n\t\n毛利率\n\n\tFS-JCSBSQ\tSP-E3S5WZ\tUIQA530 测试客户 01\tCNY 102.50\tCNY 65.70\tCNY 0.00\tCNY 36.80\t35.9%\n\tFS-PT9QVC\tSP-EC3HG7\tUIQA530 测试客户 04\tCNY 133.64\tCNY 87.45\tCNY 0.00\tCNY 46.19\t34.6%\n\tFS-PTEB7J\tSP-2EFUKA\tUIQA530 测试客户 03\tCNY 123.24\tCNY 80.18\tCNY 0.00\tCNY 43.06\t34.9%\n\tFS-W4RSVR\tSP-MND8H3\tUIQA530 测试客户 05\tCNY 144.06\tCNY 94.74\tCNY 0.00\tCNY 49.32\t34.2%\n\tFS-Y6PZP7\tSP-57E9J4\tUIQA530 测试客户 02\tCNY 112.86\tCNY 72.93\tCNY 0.00\tCNY 39.93\t35.4%\n共 5 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "65",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "新增结算",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "结算单",
+            "出运单",
+            "客户",
+            "结算日",
+            "收入",
+            "采购成本",
+            "退税",
+            "杂费",
+            "合作伙伴费",
+            "手工成本",
+            "毛利",
+            "毛利率",
+            "状态"
+          ],
+          "rows": [
+            "FS-JCSBSQ SP-E3S5WZ UIQA530 测试客户 01 2026-12-18 CNY 102.50 CNY 61.20 CNY 0.00 CNY 0.00 CNY 4.50 CNY 0.00 CNY 36.80 35.9% 已锁定",
+            "FS-PT9QVC SP-EC3HG7 UIQA530 测试客户 04 2026-12-18 CNY 133.64 CNY 79.95 CNY 0.00 CNY 0.00 CNY 7.50 CNY 0.00 CNY 46.19 34.6% 已锁定",
+            "FS-PTEB7J SP-2EFUKA UIQA530 测试客户 03 2026-12-18 CNY 123.24 CNY 73.68 CNY 0.00 CNY 0.00 CNY 6.50 CNY 0.00 CNY 43.06 34.9% 已锁定",
+            "FS-W4RSVR SP-MND8H3 UIQA530 测试客户 05 2026-12-18 CNY 144.06 CNY 86.24 CNY 0.00 CNY 0.00 CNY 8.50 CNY 0.00 CNY 49.32 34.2% 已锁定",
+            "FS-Y6PZP7 SP-57E9J4 UIQA530 测试客户 02 2026-12-18 CNY 112.86 CNY 67.43 CNY 0.00 CNY 0.00 CNY 5.50 CNY 0.00 CNY 39.93 35.4% 已锁定"
+          ],
+          "pager": "共 5 条\n1\n50 条/页",
+          "sorting": 0
+        },
+        {
+          "heads": [
+            "",
+            "结算单",
+            "出运单",
+            "客户",
+            "收入",
+            "总成本",
+            "退税",
+            "毛利",
+            "毛利率"
+          ],
+          "rows": [
+            "FS-JCSBSQ SP-E3S5WZ UIQA530 测试客户 01 CNY 102.50 CNY 65.70 CNY 0.00 CNY 36.80 35.9%",
+            "FS-PT9QVC SP-EC3HG7 UIQA530 测试客户 04 CNY 133.64 CNY 87.45 CNY 0.00 CNY 46.19 34.6%",
+            "FS-PTEB7J SP-2EFUKA UIQA530 测试客户 03 CNY 123.24 CNY 80.18 CNY 0.00 CNY 43.06 34.9%",
+            "FS-W4RSVR SP-MND8H3 UIQA530 测试客户 05 CNY 144.06 CNY 94.74 CNY 0.00 CNY 49.32 34.2%",
+            "FS-Y6PZP7 SP-57E9J4 UIQA530 测试客户 02 CNY 112.86 CNY 72.93 CNY 0.00 CNY 39.93 35.4%"
+          ],
+          "pager": "共 5 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "shot": "screenshots/UIQA532-ST-05-1440.png",
+    "line": "FS-W4RSVR SP-MND8H3 UIQA530 测试客户 05 2026-12-18 CNY 144.06 CNY 86.24 CNY 0.00 CNY 0.00 CNY 8.50 CNY 0.00 CNY 49.32 34.2% 已锁定",
+    "assigned": "FS-W4RSVR",
+    "done": true
+  },
+  {
+    "i": 5,
+    "code": "EC-ZX8UU5",
+    "token": "UIQA530-EC-06",
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:19:43.663Z",
+    "view": [
+      1440,
+      900
+    ],
+    "route": "/finance/settlement",
+    "form": {
+      "text": "单票结算锁定\n结算单号\n出运单号\nSP-ZHMZR9 / UIQA530 测试客户 06\n结算日期\n备注\n取消\n锁定结算",
+      "fields": [
+        [
+          "结算单号",
+          null,
+          "",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "出运单号",
+          "出运单号",
+          "settlement-shipment",
+          "search",
+          false,
+          "SP-ZHMZR9 / UIQA530 测试客户 06"
+        ],
+        [
+          "结算日期",
+          null,
+          "_r_1k_",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "备注",
+          "结算备注",
+          "",
+          "textarea",
+          false,
+          "UIQA532-ST-06 隔离测试，仅预估采购成本和货代费"
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "取消",
+          false,
+          "button"
+        ],
+        [
+          "锁定结算",
+          false,
+          "submit"
+        ]
+      ]
+    },
+    "id": "UIQA532-ST-06",
+    "profit": "52.45",
+    "note": [
+      "已锁定财务结算 FS-PHGV5K"
+    ],
+    "after": {
+      "route": "/finance/settlement",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n结算核算\n65\n已锁定财务结算 FS-PHGV5K\n财务结算列表\n结算搜索\n出运单号\n查询\n新增结算\n锁定结算 6 单\nCNY 770.80\n毛利 CNY 267.75\n结算单\t出运单\t客户\t结算日\t收入\t采购成本\t退税\t杂费\t合作伙伴费\t手工成本\t毛利\t毛利率\t状态\n\n结算单\n\t\n出运单\n\t\n客户\n\t\n结算日\n\t\n收入\n\t\n采购成本\n\t\n退税\n\t\n杂费\n\t\n合作伙伴费\n\t\n手工成本\n\t\n毛利\n\t\n毛利率\n\t\n状态\n\nFS-JCSBSQ\tSP-E3S5WZ\tUIQA530 测试客户 01\t2026-12-18\tCNY 102.50\tCNY 61.20\tCNY 0.00\tCNY 0.00\tCNY 4.50\tCNY 0.00\tCNY 36.80\t35.9%\t已锁定\nFS-PHGV5K\tSP-ZHMZR9\tUIQA530 测试客户 06\t2026-12-18\tCNY 154.50\tCNY 92.55\tCNY 0.00\tCNY 0.00\tCNY 9.50\tCNY 0.00\tCNY 52.45\t34.0%\t已锁定\nFS-PT9QVC\tSP-EC3HG7\tUIQA530 测试客户 04\t2026-12-18\tCNY 133.64\tCNY 79.95\tCNY 0.00\tCNY 0.00\tCNY 7.50\tCNY 0.00\tCNY 46.19\t34.6%\t已锁定\nFS-PTEB7J\tSP-2EFUKA\tUIQA530 测试客户 03\t2026-12-18\tCNY 123.24\tCNY 73.68\tCNY 0.00\tCNY 0.00\tCNY 6.50\tCNY 0.00\tCNY 43.06\t34.9%\t已锁定\nFS-W4RSVR\tSP-MND8H3\tUIQA530 测试客户 05\t2026-12-18\tCNY 144.06\tCNY 86.24\tCNY 0.00\tCNY 0.00\tCNY 8.50\tCNY 0.00\tCNY 49.32\t34.2%\t已锁定\nFS-Y6PZP7\tSP-57E9J4\tUIQA530 测试客户 02\t2026-12-18\tCNY 112.86\tCNY 67.43\tCNY 0.00\tCNY 0.00\tCNY 5.50\tCNY 0.00\tCNY 39.93\t35.4%\t已锁定\n共 6 条\n1\n50 条/页\n利润核算表\n核算搜索\n出运单号\n查询\n核算单票 6 单\nCNY 267.75\n按结算锁定口径展开成本明细\n\t结算单\t出运单\t客户\t收入\t总成本\t退税\t毛利\t毛利率\n\n \n\t\n结算单\n\t\n出运单\n\t\n客户\n\t\n收入\n\t\n总成本\n\t\n退税\n\t\n毛利\n\t\n毛利率\n\n\tFS-JCSBSQ\tSP-E3S5WZ\tUIQA530 测试客户 01\tCNY 102.50\tCNY 65.70\tCNY 0.00\tCNY 36.80\t35.9%\n\tFS-PHGV5K\tSP-ZHMZR9\tUIQA530 测试客户 06\tCNY 154.50\tCNY 102.05\tCNY 0.00\tCNY 52.45\t34.0%\n\tFS-PT9QVC\tSP-EC3HG7\tUIQA530 测试客户 04\tCNY 133.64\tCNY 87.45\tCNY 0.00\tCNY 46.19\t34.6%\n\tFS-PTEB7J\tSP-2EFUKA\tUIQA530 测试客户 03\tCNY 123.24\tCNY 80.18\tCNY 0.00\tCNY 43.06\t34.9%\n\tFS-W4RSVR\tSP-MND8H3\tUIQA530 测试客户 05\tCNY 144.06\tCNY 94.74\tCNY 0.00\tCNY 49.32\t34.2%\n\tFS-Y6PZP7\tSP-57E9J4\tUIQA530 测试客户 02\tCNY 112.86\tCNY 72.93\tCNY 0.00\tCNY 39.93\t35.4%\n共 6 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "65",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "新增结算",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "结算单",
+            "出运单",
+            "客户",
+            "结算日",
+            "收入",
+            "采购成本",
+            "退税",
+            "杂费",
+            "合作伙伴费",
+            "手工成本",
+            "毛利",
+            "毛利率",
+            "状态"
+          ],
+          "rows": [
+            "FS-JCSBSQ SP-E3S5WZ UIQA530 测试客户 01 2026-12-18 CNY 102.50 CNY 61.20 CNY 0.00 CNY 0.00 CNY 4.50 CNY 0.00 CNY 36.80 35.9% 已锁定",
+            "FS-PHGV5K SP-ZHMZR9 UIQA530 测试客户 06 2026-12-18 CNY 154.50 CNY 92.55 CNY 0.00 CNY 0.00 CNY 9.50 CNY 0.00 CNY 52.45 34.0% 已锁定",
+            "FS-PT9QVC SP-EC3HG7 UIQA530 测试客户 04 2026-12-18 CNY 133.64 CNY 79.95 CNY 0.00 CNY 0.00 CNY 7.50 CNY 0.00 CNY 46.19 34.6% 已锁定",
+            "FS-PTEB7J SP-2EFUKA UIQA530 测试客户 03 2026-12-18 CNY 123.24 CNY 73.68 CNY 0.00 CNY 0.00 CNY 6.50 CNY 0.00 CNY 43.06 34.9% 已锁定",
+            "FS-W4RSVR SP-MND8H3 UIQA530 测试客户 05 2026-12-18 CNY 144.06 CNY 86.24 CNY 0.00 CNY 0.00 CNY 8.50 CNY 0.00 CNY 49.32 34.2% 已锁定",
+            "FS-Y6PZP7 SP-57E9J4 UIQA530 测试客户 02 2026-12-18 CNY 112.86 CNY 67.43 CNY 0.00 CNY 0.00 CNY 5.50 CNY 0.00 CNY 39.93 35.4% 已锁定"
+          ],
+          "pager": "共 6 条\n1\n50 条/页",
+          "sorting": 0
+        },
+        {
+          "heads": [
+            "",
+            "结算单",
+            "出运单",
+            "客户",
+            "收入",
+            "总成本",
+            "退税",
+            "毛利",
+            "毛利率"
+          ],
+          "rows": [
+            "FS-JCSBSQ SP-E3S5WZ UIQA530 测试客户 01 CNY 102.50 CNY 65.70 CNY 0.00 CNY 36.80 35.9%",
+            "FS-PHGV5K SP-ZHMZR9 UIQA530 测试客户 06 CNY 154.50 CNY 102.05 CNY 0.00 CNY 52.45 34.0%",
+            "FS-PT9QVC SP-EC3HG7 UIQA530 测试客户 04 CNY 133.64 CNY 87.45 CNY 0.00 CNY 46.19 34.6%",
+            "FS-PTEB7J SP-2EFUKA UIQA530 测试客户 03 CNY 123.24 CNY 80.18 CNY 0.00 CNY 43.06 34.9%",
+            "FS-W4RSVR SP-MND8H3 UIQA530 测试客户 05 CNY 144.06 CNY 94.74 CNY 0.00 CNY 49.32 34.2%",
+            "FS-Y6PZP7 SP-57E9J4 UIQA530 测试客户 02 CNY 112.86 CNY 72.93 CNY 0.00 CNY 39.93 35.4%"
+          ],
+          "pager": "共 6 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "shot": "screenshots/UIQA532-ST-06-1440.png",
+    "line": "FS-PHGV5K SP-ZHMZR9 UIQA530 测试客户 06 2026-12-18 CNY 154.50 CNY 92.55 CNY 0.00 CNY 0.00 CNY 9.50 CNY 0.00 CNY 52.45 34.0% 已锁定",
+    "assigned": "FS-PHGV5K",
+    "done": true
+  },
+  {
+    "i": 6,
+    "code": "EC-V7BM3X",
+    "token": "UIQA530-EC-07",
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:19:46.055Z",
+    "view": [
+      1440,
+      900
+    ],
+    "route": "/finance/settlement",
+    "form": {
+      "text": "单票结算锁定\n结算单号\n出运单号\nSP-DVAZ2K / UIQA530 测试客户 07\n结算日期\n备注\n取消\n锁定结算",
+      "fields": [
+        [
+          "结算单号",
+          null,
+          "",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "出运单号",
+          "出运单号",
+          "settlement-shipment",
+          "search",
+          false,
+          "SP-DVAZ2K / UIQA530 测试客户 07"
+        ],
+        [
+          "结算日期",
+          null,
+          "_r_1r_",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "备注",
+          "结算备注",
+          "",
+          "textarea",
+          false,
+          "UIQA532-ST-07 隔离测试，仅预估采购成本和货代费"
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "取消",
+          false,
+          "button"
+        ],
+        [
+          "锁定结算",
+          false,
+          "submit"
+        ]
+      ]
+    },
+    "id": "UIQA532-ST-07",
+    "profit": "55.58",
+    "note": [
+      "已锁定财务结算 FS-YPAXJB"
+    ],
+    "after": {
+      "route": "/finance/settlement",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n结算核算\n65\n已锁定财务结算 FS-YPAXJB\n财务结算列表\n结算搜索\n出运单号\n查询\n新增结算\n锁定结算 7 单\nCNY 935.76\n毛利 CNY 323.33\n结算单\t出运单\t客户\t结算日\t收入\t采购成本\t退税\t杂费\t合作伙伴费\t手工成本\t毛利\t毛利率\t状态\n\n结算单\n\t\n出运单\n\t\n客户\n\t\n结算日\n\t\n收入\n\t\n采购成本\n\t\n退税\n\t\n杂费\n\t\n合作伙伴费\n\t\n手工成本\n\t\n毛利\n\t\n毛利率\n\t\n状态\n\nFS-JCSBSQ\tSP-E3S5WZ\tUIQA530 测试客户 01\t2026-12-18\tCNY 102.50\tCNY 61.20\tCNY 0.00\tCNY 0.00\tCNY 4.50\tCNY 0.00\tCNY 36.80\t35.9%\t已锁定\nFS-PHGV5K\tSP-ZHMZR9\tUIQA530 测试客户 06\t2026-12-18\tCNY 154.50\tCNY 92.55\tCNY 0.00\tCNY 0.00\tCNY 9.50\tCNY 0.00\tCNY 52.45\t34.0%\t已锁定\nFS-PT9QVC\tSP-EC3HG7\tUIQA530 测试客户 04\t2026-12-18\tCNY 133.64\tCNY 79.95\tCNY 0.00\tCNY 0.00\tCNY 7.50\tCNY 0.00\tCNY 46.19\t34.6%\t已锁定\nFS-PTEB7J\tSP-2EFUKA\tUIQA530 测试客户 03\t2026-12-18\tCNY 123.24\tCNY 73.68\tCNY 0.00\tCNY 0.00\tCNY 6.50\tCNY 0.00\tCNY 43.06\t34.9%\t已锁定\nFS-W4RSVR\tSP-MND8H3\tUIQA530 测试客户 05\t2026-12-18\tCNY 144.06\tCNY 86.24\tCNY 0.00\tCNY 0.00\tCNY 8.50\tCNY 0.00\tCNY 49.32\t34.2%\t已锁定\nFS-Y6PZP7\tSP-57E9J4\tUIQA530 测试客户 02\t2026-12-18\tCNY 112.86\tCNY 67.43\tCNY 0.00\tCNY 0.00\tCNY 5.50\tCNY 0.00\tCNY 39.93\t35.4%\t已锁定\nFS-YPAXJB\tSP-DVAZ2K\tUIQA530 测试客户 07\t2026-12-18\tCNY 164.96\tCNY 98.88\tCNY 0.00\tCNY 0.00\tCNY 10.50\tCNY 0.00\tCNY 55.58\t33.7%\t已锁定\n共 7 条\n1\n50 条/页\n利润核算表\n核算搜索\n出运单号\n查询\n核算单票 7 单\nCNY 323.33\n按结算锁定口径展开成本明细\n\t结算单\t出运单\t客户\t收入\t总成本\t退税\t毛利\t毛利率\n\n \n\t\n结算单\n\t\n出运单\n\t\n客户\n\t\n收入\n\t\n总成本\n\t\n退税\n\t\n毛利\n\t\n毛利率\n\n\tFS-JCSBSQ\tSP-E3S5WZ\tUIQA530 测试客户 01\tCNY 102.50\tCNY 65.70\tCNY 0.00\tCNY 36.80\t35.9%\n\tFS-PHGV5K\tSP-ZHMZR9\tUIQA530 测试客户 06\tCNY 154.50\tCNY 102.05\tCNY 0.00\tCNY 52.45\t34.0%\n\tFS-PT9QVC\tSP-EC3HG7\tUIQA530 测试客户 04\tCNY 133.64\tCNY 87.45\tCNY 0.00\tCNY 46.19\t34.6%\n\tFS-PTEB7J\tSP-2EFUKA\tUIQA530 测试客户 03\tCNY 123.24\tCNY 80.18\tCNY 0.00\tCNY 43.06\t34.9%\n\tFS-W4RSVR\tSP-MND8H3\tUIQA530 测试客户 05\tCNY 144.06\tCNY 94.74\tCNY 0.00\tCNY 49.32\t34.2%\n\tFS-Y6PZP7\tSP-57E9J4\tUIQA530 测试客户 02\tCNY 112.86\tCNY 72.93\tCNY 0.00\tCNY 39.93\t35.4%\n\tFS-YPAXJB\tSP-DVAZ2K\tUIQA530 测试客户 07\tCNY 164.96\tCNY 109.38\tCNY 0.00\tCNY 55.58\t33.7%\n共 7 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "65",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "新增结算",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "结算单",
+            "出运单",
+            "客户",
+            "结算日",
+            "收入",
+            "采购成本",
+            "退税",
+            "杂费",
+            "合作伙伴费",
+            "手工成本",
+            "毛利",
+            "毛利率",
+            "状态"
+          ],
+          "rows": [
+            "FS-JCSBSQ SP-E3S5WZ UIQA530 测试客户 01 2026-12-18 CNY 102.50 CNY 61.20 CNY 0.00 CNY 0.00 CNY 4.50 CNY 0.00 CNY 36.80 35.9% 已锁定",
+            "FS-PHGV5K SP-ZHMZR9 UIQA530 测试客户 06 2026-12-18 CNY 154.50 CNY 92.55 CNY 0.00 CNY 0.00 CNY 9.50 CNY 0.00 CNY 52.45 34.0% 已锁定",
+            "FS-PT9QVC SP-EC3HG7 UIQA530 测试客户 04 2026-12-18 CNY 133.64 CNY 79.95 CNY 0.00 CNY 0.00 CNY 7.50 CNY 0.00 CNY 46.19 34.6% 已锁定",
+            "FS-PTEB7J SP-2EFUKA UIQA530 测试客户 03 2026-12-18 CNY 123.24 CNY 73.68 CNY 0.00 CNY 0.00 CNY 6.50 CNY 0.00 CNY 43.06 34.9% 已锁定",
+            "FS-W4RSVR SP-MND8H3 UIQA530 测试客户 05 2026-12-18 CNY 144.06 CNY 86.24 CNY 0.00 CNY 0.00 CNY 8.50 CNY 0.00 CNY 49.32 34.2% 已锁定",
+            "FS-Y6PZP7 SP-57E9J4 UIQA530 测试客户 02 2026-12-18 CNY 112.86 CNY 67.43 CNY 0.00 CNY 0.00 CNY 5.50 CNY 0.00 CNY 39.93 35.4% 已锁定",
+            "FS-YPAXJB SP-DVAZ2K UIQA530 测试客户 07 2026-12-18 CNY 164.96 CNY 98.88 CNY 0.00 CNY 0.00 CNY 10.50 CNY 0.00 CNY 55.58 33.7% 已锁定"
+          ],
+          "pager": "共 7 条\n1\n50 条/页",
+          "sorting": 0
+        },
+        {
+          "heads": [
+            "",
+            "结算单",
+            "出运单",
+            "客户",
+            "收入",
+            "总成本",
+            "退税",
+            "毛利",
+            "毛利率"
+          ],
+          "rows": [
+            "FS-JCSBSQ SP-E3S5WZ UIQA530 测试客户 01 CNY 102.50 CNY 65.70 CNY 0.00 CNY 36.80 35.9%",
+            "FS-PHGV5K SP-ZHMZR9 UIQA530 测试客户 06 CNY 154.50 CNY 102.05 CNY 0.00 CNY 52.45 34.0%",
+            "FS-PT9QVC SP-EC3HG7 UIQA530 测试客户 04 CNY 133.64 CNY 87.45 CNY 0.00 CNY 46.19 34.6%",
+            "FS-PTEB7J SP-2EFUKA UIQA530 测试客户 03 CNY 123.24 CNY 80.18 CNY 0.00 CNY 43.06 34.9%",
+            "FS-W4RSVR SP-MND8H3 UIQA530 测试客户 05 CNY 144.06 CNY 94.74 CNY 0.00 CNY 49.32 34.2%",
+            "FS-Y6PZP7 SP-57E9J4 UIQA530 测试客户 02 CNY 112.86 CNY 72.93 CNY 0.00 CNY 39.93 35.4%",
+            "FS-YPAXJB SP-DVAZ2K UIQA530 测试客户 07 CNY 164.96 CNY 109.38 CNY 0.00 CNY 55.58 33.7%"
+          ],
+          "pager": "共 7 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "shot": "screenshots/UIQA532-ST-07-1440.png",
+    "line": "FS-YPAXJB SP-DVAZ2K UIQA530 测试客户 07 2026-12-18 CNY 164.96 CNY 98.88 CNY 0.00 CNY 0.00 CNY 10.50 CNY 0.00 CNY 55.58 33.7% 已锁定",
+    "assigned": "FS-YPAXJB",
+    "done": true
+  },
+  {
+    "i": 7,
+    "code": "EC-2BAY6Q",
+    "token": "UIQA530-EC-08",
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:19:48.363Z",
+    "view": [
+      1440,
+      900
+    ],
+    "route": "/finance/settlement",
+    "form": {
+      "text": "单票结算锁定\n结算单号\n出运单号\nSP-4UMZYZ / UIQA530 测试客户 08\n结算日期\n备注\n取消\n锁定结算",
+      "fields": [
+        [
+          "结算单号",
+          null,
+          "",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "出运单号",
+          "出运单号",
+          "settlement-shipment",
+          "search",
+          false,
+          "SP-4UMZYZ / UIQA530 测试客户 08"
+        ],
+        [
+          "结算日期",
+          null,
+          "_r_22_",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "备注",
+          "结算备注",
+          "",
+          "textarea",
+          false,
+          "UIQA532-ST-08 隔离测试，仅预估采购成本和货代费"
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "取消",
+          false,
+          "button"
+        ],
+        [
+          "锁定结算",
+          false,
+          "submit"
+        ]
+      ]
+    },
+    "id": "UIQA532-ST-08",
+    "profit": "58.71",
+    "note": [
+      "已锁定财务结算 FS-AFB6JB"
+    ],
+    "after": {
+      "route": "/finance/settlement",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n结算核算\n65\n已锁定财务结算 FS-AFB6JB\n财务结算列表\n结算搜索\n出运单号\n查询\n新增结算\n锁定结算 8 单\nCNY 1,111.20\n毛利 CNY 382.04\n结算单\t出运单\t客户\t结算日\t收入\t采购成本\t退税\t杂费\t合作伙伴费\t手工成本\t毛利\t毛利率\t状态\n\n结算单\n\t\n出运单\n\t\n客户\n\t\n结算日\n\t\n收入\n\t\n采购成本\n\t\n退税\n\t\n杂费\n\t\n合作伙伴费\n\t\n手工成本\n\t\n毛利\n\t\n毛利率\n\t\n状态\n\nFS-AFB6JB\tSP-4UMZYZ\tUIQA530 测试客户 08\t2026-12-18\tCNY 175.44\tCNY 105.23\tCNY 0.00\tCNY 0.00\tCNY 11.50\tCNY 0.00\tCNY 58.71\t33.5%\t已锁定\nFS-JCSBSQ\tSP-E3S5WZ\tUIQA530 测试客户 01\t2026-12-18\tCNY 102.50\tCNY 61.20\tCNY 0.00\tCNY 0.00\tCNY 4.50\tCNY 0.00\tCNY 36.80\t35.9%\t已锁定\nFS-PHGV5K\tSP-ZHMZR9\tUIQA530 测试客户 06\t2026-12-18\tCNY 154.50\tCNY 92.55\tCNY 0.00\tCNY 0.00\tCNY 9.50\tCNY 0.00\tCNY 52.45\t34.0%\t已锁定\nFS-PT9QVC\tSP-EC3HG7\tUIQA530 测试客户 04\t2026-12-18\tCNY 133.64\tCNY 79.95\tCNY 0.00\tCNY 0.00\tCNY 7.50\tCNY 0.00\tCNY 46.19\t34.6%\t已锁定\nFS-PTEB7J\tSP-2EFUKA\tUIQA530 测试客户 03\t2026-12-18\tCNY 123.24\tCNY 73.68\tCNY 0.00\tCNY 0.00\tCNY 6.50\tCNY 0.00\tCNY 43.06\t34.9%\t已锁定\nFS-W4RSVR\tSP-MND8H3\tUIQA530 测试客户 05\t2026-12-18\tCNY 144.06\tCNY 86.24\tCNY 0.00\tCNY 0.00\tCNY 8.50\tCNY 0.00\tCNY 49.32\t34.2%\t已锁定\nFS-Y6PZP7\tSP-57E9J4\tUIQA530 测试客户 02\t2026-12-18\tCNY 112.86\tCNY 67.43\tCNY 0.00\tCNY 0.00\tCNY 5.50\tCNY 0.00\tCNY 39.93\t35.4%\t已锁定\nFS-YPAXJB\tSP-DVAZ2K\tUIQA530 测试客户 07\t2026-12-18\tCNY 164.96\tCNY 98.88\tCNY 0.00\tCNY 0.00\tCNY 10.50\tCNY 0.00\tCNY 55.58\t33.7%\t已锁定\n共 8 条\n1\n50 条/页\n利润核算表\n核算搜索\n出运单号\n查询\n核算单票 8 单\nCNY 382.04\n按结算锁定口径展开成本明细\n\t结算单\t出运单\t客户\t收入\t总成本\t退税\t毛利\t毛利率\n\n \n\t\n结算单\n\t\n出运单\n\t\n客户\n\t\n收入\n\t\n总成本\n\t\n退税\n\t\n毛利\n\t\n毛利率\n\n\tFS-AFB6JB\tSP-4UMZYZ\tUIQA530 测试客户 08\tCNY 175.44\tCNY 116.73\tCNY 0.00\tCNY 58.71\t33.5%\n\tFS-JCSBSQ\tSP-E3S5WZ\tUIQA530 测试客户 01\tCNY 102.50\tCNY 65.70\tCNY 0.00\tCNY 36.80\t35.9%\n\tFS-PHGV5K\tSP-ZHMZR9\tUIQA530 测试客户 06\tCNY 154.50\tCNY 102.05\tCNY 0.00\tCNY 52.45\t34.0%\n\tFS-PT9QVC\tSP-EC3HG7\tUIQA530 测试客户 04\tCNY 133.64\tCNY 87.45\tCNY 0.00\tCNY 46.19\t34.6%\n\tFS-PTEB7J\tSP-2EFUKA\tUIQA530 测试客户 03\tCNY 123.24\tCNY 80.18\tCNY 0.00\tCNY 43.06\t34.9%\n\tFS-W4RSVR\tSP-MND8H3\tUIQA530 测试客户 05\tCNY 144.06\tCNY 94.74\tCNY 0.00\tCNY 49.32\t34.2%\n\tFS-Y6PZP7\tSP-57E9J4\tUIQA530 测试客户 02\tCNY 112.86\tCNY 72.93\tCNY 0.00\tCNY 39.93\t35.4%\n\tFS-YPAXJB\tSP-DVAZ2K\tUIQA530 测试客户 07\tCNY 164.96\tCNY 109.38\tCNY 0.00\tCNY 55.58\t33.7%\n共 8 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "65",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "新增结算",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "结算单",
+            "出运单",
+            "客户",
+            "结算日",
+            "收入",
+            "采购成本",
+            "退税",
+            "杂费",
+            "合作伙伴费",
+            "手工成本",
+            "毛利",
+            "毛利率",
+            "状态"
+          ],
+          "rows": [
+            "FS-AFB6JB SP-4UMZYZ UIQA530 测试客户 08 2026-12-18 CNY 175.44 CNY 105.23 CNY 0.00 CNY 0.00 CNY 11.50 CNY 0.00 CNY 58.71 33.5% 已锁定",
+            "FS-JCSBSQ SP-E3S5WZ UIQA530 测试客户 01 2026-12-18 CNY 102.50 CNY 61.20 CNY 0.00 CNY 0.00 CNY 4.50 CNY 0.00 CNY 36.80 35.9% 已锁定",
+            "FS-PHGV5K SP-ZHMZR9 UIQA530 测试客户 06 2026-12-18 CNY 154.50 CNY 92.55 CNY 0.00 CNY 0.00 CNY 9.50 CNY 0.00 CNY 52.45 34.0% 已锁定",
+            "FS-PT9QVC SP-EC3HG7 UIQA530 测试客户 04 2026-12-18 CNY 133.64 CNY 79.95 CNY 0.00 CNY 0.00 CNY 7.50 CNY 0.00 CNY 46.19 34.6% 已锁定",
+            "FS-PTEB7J SP-2EFUKA UIQA530 测试客户 03 2026-12-18 CNY 123.24 CNY 73.68 CNY 0.00 CNY 0.00 CNY 6.50 CNY 0.00 CNY 43.06 34.9% 已锁定",
+            "FS-W4RSVR SP-MND8H3 UIQA530 测试客户 05 2026-12-18 CNY 144.06 CNY 86.24 CNY 0.00 CNY 0.00 CNY 8.50 CNY 0.00 CNY 49.32 34.2% 已锁定",
+            "FS-Y6PZP7 SP-57E9J4 UIQA530 测试客户 02 2026-12-18 CNY 112.86 CNY 67.43 CNY 0.00 CNY 0.00 CNY 5.50 CNY 0.00 CNY 39.93 35.4% 已锁定",
+            "FS-YPAXJB SP-DVAZ2K UIQA530 测试客户 07 2026-12-18 CNY 164.96 CNY 98.88 CNY 0.00 CNY 0.00 CNY 10.50 CNY 0.00 CNY 55.58 33.7% 已锁定"
+          ],
+          "pager": "共 8 条\n1\n50 条/页",
+          "sorting": 0
+        },
+        {
+          "heads": [
+            "",
+            "结算单",
+            "出运单",
+            "客户",
+            "收入",
+            "总成本",
+            "退税",
+            "毛利",
+            "毛利率"
+          ],
+          "rows": [
+            "FS-AFB6JB SP-4UMZYZ UIQA530 测试客户 08 CNY 175.44 CNY 116.73 CNY 0.00 CNY 58.71 33.5%",
+            "FS-JCSBSQ SP-E3S5WZ UIQA530 测试客户 01 CNY 102.50 CNY 65.70 CNY 0.00 CNY 36.80 35.9%",
+            "FS-PHGV5K SP-ZHMZR9 UIQA530 测试客户 06 CNY 154.50 CNY 102.05 CNY 0.00 CNY 52.45 34.0%",
+            "FS-PT9QVC SP-EC3HG7 UIQA530 测试客户 04 CNY 133.64 CNY 87.45 CNY 0.00 CNY 46.19 34.6%",
+            "FS-PTEB7J SP-2EFUKA UIQA530 测试客户 03 CNY 123.24 CNY 80.18 CNY 0.00 CNY 43.06 34.9%",
+            "FS-W4RSVR SP-MND8H3 UIQA530 测试客户 05 CNY 144.06 CNY 94.74 CNY 0.00 CNY 49.32 34.2%",
+            "FS-Y6PZP7 SP-57E9J4 UIQA530 测试客户 02 CNY 112.86 CNY 72.93 CNY 0.00 CNY 39.93 35.4%",
+            "FS-YPAXJB SP-DVAZ2K UIQA530 测试客户 07 CNY 164.96 CNY 109.38 CNY 0.00 CNY 55.58 33.7%"
+          ],
+          "pager": "共 8 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "shot": "screenshots/UIQA532-ST-08-1440.png",
+    "line": "FS-AFB6JB SP-4UMZYZ UIQA530 测试客户 08 2026-12-18 CNY 175.44 CNY 105.23 CNY 0.00 CNY 0.00 CNY 11.50 CNY 0.00 CNY 58.71 33.5% 已锁定",
+    "assigned": "FS-AFB6JB",
+    "done": true
+  },
+  {
+    "i": 8,
+    "code": "EC-PXCYSC",
+    "token": "UIQA530-EC-09",
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:19:50.704Z",
+    "view": [
+      1440,
+      900
+    ],
+    "route": "/finance/settlement",
+    "form": {
+      "text": "单票结算锁定\n结算单号\n出运单号\nSP-HMZF9H / UIQA530 测试客户 09\n结算日期\n备注\n取消\n锁定结算",
+      "fields": [
+        [
+          "结算单号",
+          null,
+          "",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "出运单号",
+          "出运单号",
+          "settlement-shipment",
+          "search",
+          false,
+          "SP-HMZF9H / UIQA530 测试客户 09"
+        ],
+        [
+          "结算日期",
+          null,
+          "_r_29_",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "备注",
+          "结算备注",
+          "",
+          "textarea",
+          false,
+          "UIQA532-ST-09 隔离测试，仅预估采购成本和货代费"
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "取消",
+          false,
+          "button"
+        ],
+        [
+          "锁定结算",
+          false,
+          "submit"
+        ]
+      ]
+    },
+    "id": "UIQA532-ST-09",
+    "profit": "61.84",
+    "note": [
+      "已锁定财务结算 FS-JRKXKZ"
+    ],
+    "after": {
+      "route": "/finance/settlement",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n结算核算\n65\n已锁定财务结算 FS-JRKXKZ\n财务结算列表\n结算搜索\n出运单号\n查询\n新增结算\n锁定结算 9 单\nCNY 1,297.14\n毛利 CNY 443.88\n结算单\t出运单\t客户\t结算日\t收入\t采购成本\t退税\t杂费\t合作伙伴费\t手工成本\t毛利\t毛利率\t状态\n\n结算单\n\t\n出运单\n\t\n客户\n\t\n结算日\n\t\n收入\n\t\n采购成本\n\t\n退税\n\t\n杂费\n\t\n合作伙伴费\n\t\n手工成本\n\t\n毛利\n\t\n毛利率\n\t\n状态\n\nFS-AFB6JB\tSP-4UMZYZ\tUIQA530 测试客户 08\t2026-12-18\tCNY 175.44\tCNY 105.23\tCNY 0.00\tCNY 0.00\tCNY 11.50\tCNY 0.00\tCNY 58.71\t33.5%\t已锁定\nFS-JCSBSQ\tSP-E3S5WZ\tUIQA530 测试客户 01\t2026-12-18\tCNY 102.50\tCNY 61.20\tCNY 0.00\tCNY 0.00\tCNY 4.50\tCNY 0.00\tCNY 36.80\t35.9%\t已锁定\nFS-JRKXKZ\tSP-HMZF9H\tUIQA530 测试客户 09\t2026-12-18\tCNY 185.94\tCNY 111.60\tCNY 0.00\tCNY 0.00\tCNY 12.50\tCNY 0.00\tCNY 61.84\t33.3%\t已锁定\nFS-PHGV5K\tSP-ZHMZR9\tUIQA530 测试客户 06\t2026-12-18\tCNY 154.50\tCNY 92.55\tCNY 0.00\tCNY 0.00\tCNY 9.50\tCNY 0.00\tCNY 52.45\t34.0%\t已锁定\nFS-PT9QVC\tSP-EC3HG7\tUIQA530 测试客户 04\t2026-12-18\tCNY 133.64\tCNY 79.95\tCNY 0.00\tCNY 0.00\tCNY 7.50\tCNY 0.00\tCNY 46.19\t34.6%\t已锁定\nFS-PTEB7J\tSP-2EFUKA\tUIQA530 测试客户 03\t2026-12-18\tCNY 123.24\tCNY 73.68\tCNY 0.00\tCNY 0.00\tCNY 6.50\tCNY 0.00\tCNY 43.06\t34.9%\t已锁定\nFS-W4RSVR\tSP-MND8H3\tUIQA530 测试客户 05\t2026-12-18\tCNY 144.06\tCNY 86.24\tCNY 0.00\tCNY 0.00\tCNY 8.50\tCNY 0.00\tCNY 49.32\t34.2%\t已锁定\nFS-Y6PZP7\tSP-57E9J4\tUIQA530 测试客户 02\t2026-12-18\tCNY 112.86\tCNY 67.43\tCNY 0.00\tCNY 0.00\tCNY 5.50\tCNY 0.00\tCNY 39.93\t35.4%\t已锁定\nFS-YPAXJB\tSP-DVAZ2K\tUIQA530 测试客户 07\t2026-12-18\tCNY 164.96\tCNY 98.88\tCNY 0.00\tCNY 0.00\tCNY 10.50\tCNY 0.00\tCNY 55.58\t33.7%\t已锁定\n共 9 条\n1\n50 条/页\n利润核算表\n核算搜索\n出运单号\n查询\n核算单票 9 单\nCNY 443.88\n按结算锁定口径展开成本明细\n\t结算单\t出运单\t客户\t收入\t总成本\t退税\t毛利\t毛利率\n\n \n\t\n结算单\n\t\n出运单\n\t\n客户\n\t\n收入\n\t\n总成本\n\t\n退税\n\t\n毛利\n\t\n毛利率\n\n\tFS-AFB6JB\tSP-4UMZYZ\tUIQA530 测试客户 08\tCNY 175.44\tCNY 116.73\tCNY 0.00\tCNY 58.71\t33.5%\n\tFS-JCSBSQ\tSP-E3S5WZ\tUIQA530 测试客户 01\tCNY 102.50\tCNY 65.70\tCNY 0.00\tCNY 36.80\t35.9%\n\tFS-JRKXKZ\tSP-HMZF9H\tUIQA530 测试客户 09\tCNY 185.94\tCNY 124.10\tCNY 0.00\tCNY 61.84\t33.3%\n\tFS-PHGV5K\tSP-ZHMZR9\tUIQA530 测试客户 06\tCNY 154.50\tCNY 102.05\tCNY 0.00\tCNY 52.45\t34.0%\n\tFS-PT9QVC\tSP-EC3HG7\tUIQA530 测试客户 04\tCNY 133.64\tCNY 87.45\tCNY 0.00\tCNY 46.19\t34.6%\n\tFS-PTEB7J\tSP-2EFUKA\tUIQA530 测试客户 03\tCNY 123.24\tCNY 80.18\tCNY 0.00\tCNY 43.06\t34.9%\n\tFS-W4RSVR\tSP-MND8H3\tUIQA530 测试客户 05\tCNY 144.06\tCNY 94.74\tCNY 0.00\tCNY 49.32\t34.2%\n\tFS-Y6PZP7\tSP-57E9J4\tUIQA530 测试客户 02\tCNY 112.86\tCNY 72.93\tCNY 0.00\tCNY 39.93\t35.4%\n\tFS-YPAXJB\tSP-DVAZ2K\tUIQA530 测试客户 07\tCNY 164.96\tCNY 109.38\tCNY 0.00\tCNY 55.58\t33.7%\n共 9 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "65",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "新增结算",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "结算单",
+            "出运单",
+            "客户",
+            "结算日",
+            "收入",
+            "采购成本",
+            "退税",
+            "杂费",
+            "合作伙伴费",
+            "手工成本",
+            "毛利",
+            "毛利率",
+            "状态"
+          ],
+          "rows": [
+            "FS-AFB6JB SP-4UMZYZ UIQA530 测试客户 08 2026-12-18 CNY 175.44 CNY 105.23 CNY 0.00 CNY 0.00 CNY 11.50 CNY 0.00 CNY 58.71 33.5% 已锁定",
+            "FS-JCSBSQ SP-E3S5WZ UIQA530 测试客户 01 2026-12-18 CNY 102.50 CNY 61.20 CNY 0.00 CNY 0.00 CNY 4.50 CNY 0.00 CNY 36.80 35.9% 已锁定",
+            "FS-JRKXKZ SP-HMZF9H UIQA530 测试客户 09 2026-12-18 CNY 185.94 CNY 111.60 CNY 0.00 CNY 0.00 CNY 12.50 CNY 0.00 CNY 61.84 33.3% 已锁定",
+            "FS-PHGV5K SP-ZHMZR9 UIQA530 测试客户 06 2026-12-18 CNY 154.50 CNY 92.55 CNY 0.00 CNY 0.00 CNY 9.50 CNY 0.00 CNY 52.45 34.0% 已锁定",
+            "FS-PT9QVC SP-EC3HG7 UIQA530 测试客户 04 2026-12-18 CNY 133.64 CNY 79.95 CNY 0.00 CNY 0.00 CNY 7.50 CNY 0.00 CNY 46.19 34.6% 已锁定",
+            "FS-PTEB7J SP-2EFUKA UIQA530 测试客户 03 2026-12-18 CNY 123.24 CNY 73.68 CNY 0.00 CNY 0.00 CNY 6.50 CNY 0.00 CNY 43.06 34.9% 已锁定",
+            "FS-W4RSVR SP-MND8H3 UIQA530 测试客户 05 2026-12-18 CNY 144.06 CNY 86.24 CNY 0.00 CNY 0.00 CNY 8.50 CNY 0.00 CNY 49.32 34.2% 已锁定",
+            "FS-Y6PZP7 SP-57E9J4 UIQA530 测试客户 02 2026-12-18 CNY 112.86 CNY 67.43 CNY 0.00 CNY 0.00 CNY 5.50 CNY 0.00 CNY 39.93 35.4% 已锁定",
+            "FS-YPAXJB SP-DVAZ2K UIQA530 测试客户 07 2026-12-18 CNY 164.96 CNY 98.88 CNY 0.00 CNY 0.00 CNY 10.50 CNY 0.00 CNY 55.58 33.7% 已锁定"
+          ],
+          "pager": "共 9 条\n1\n50 条/页",
+          "sorting": 0
+        },
+        {
+          "heads": [
+            "",
+            "结算单",
+            "出运单",
+            "客户",
+            "收入",
+            "总成本",
+            "退税",
+            "毛利",
+            "毛利率"
+          ],
+          "rows": [
+            "FS-AFB6JB SP-4UMZYZ UIQA530 测试客户 08 CNY 175.44 CNY 116.73 CNY 0.00 CNY 58.71 33.5%",
+            "FS-JCSBSQ SP-E3S5WZ UIQA530 测试客户 01 CNY 102.50 CNY 65.70 CNY 0.00 CNY 36.80 35.9%",
+            "FS-JRKXKZ SP-HMZF9H UIQA530 测试客户 09 CNY 185.94 CNY 124.10 CNY 0.00 CNY 61.84 33.3%",
+            "FS-PHGV5K SP-ZHMZR9 UIQA530 测试客户 06 CNY 154.50 CNY 102.05 CNY 0.00 CNY 52.45 34.0%",
+            "FS-PT9QVC SP-EC3HG7 UIQA530 测试客户 04 CNY 133.64 CNY 87.45 CNY 0.00 CNY 46.19 34.6%",
+            "FS-PTEB7J SP-2EFUKA UIQA530 测试客户 03 CNY 123.24 CNY 80.18 CNY 0.00 CNY 43.06 34.9%",
+            "FS-W4RSVR SP-MND8H3 UIQA530 测试客户 05 CNY 144.06 CNY 94.74 CNY 0.00 CNY 49.32 34.2%",
+            "FS-Y6PZP7 SP-57E9J4 UIQA530 测试客户 02 CNY 112.86 CNY 72.93 CNY 0.00 CNY 39.93 35.4%",
+            "FS-YPAXJB SP-DVAZ2K UIQA530 测试客户 07 CNY 164.96 CNY 109.38 CNY 0.00 CNY 55.58 33.7%"
+          ],
+          "pager": "共 9 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "shot": "screenshots/UIQA532-ST-09-1440.png",
+    "line": "FS-JRKXKZ SP-HMZF9H UIQA530 测试客户 09 2026-12-18 CNY 185.94 CNY 111.60 CNY 0.00 CNY 0.00 CNY 12.50 CNY 0.00 CNY 61.84 33.3% 已锁定",
+    "assigned": "FS-JRKXKZ",
+    "done": true
+  },
+  {
+    "i": 9,
+    "code": "EC-7RB43J",
+    "token": "UIQA530-EC-10",
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:19:53.065Z",
+    "view": [
+      1440,
+      900
+    ],
+    "route": "/finance/settlement",
+    "form": {
+      "text": "单票结算锁定\n结算单号\n出运单号\nSP-G8P827 / UIQA530 测试客户 10\n结算日期\n备注\n取消\n锁定结算",
+      "fields": [
+        [
+          "结算单号",
+          null,
+          "",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "出运单号",
+          "出运单号",
+          "settlement-shipment",
+          "search",
+          false,
+          "SP-G8P827 / UIQA530 测试客户 10"
+        ],
+        [
+          "结算日期",
+          null,
+          "_r_2g_",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "备注",
+          "结算备注",
+          "",
+          "textarea",
+          false,
+          "UIQA532-ST-10 隔离测试，仅预估采购成本和货代费"
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "取消",
+          false,
+          "button"
+        ],
+        [
+          "锁定结算",
+          false,
+          "submit"
+        ]
+      ]
+    },
+    "id": "UIQA532-ST-10",
+    "profit": "64.97",
+    "note": [
+      "已锁定财务结算 FS-PPRJRW"
+    ],
+    "after": {
+      "route": "/finance/settlement",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n结算核算\n65\n已锁定财务结算 FS-PPRJRW\n财务结算列表\n结算搜索\n出运单号\n查询\n新增结算\n锁定结算 10 单\nCNY 1,493.60\n毛利 CNY 508.85\n结算单\t出运单\t客户\t结算日\t收入\t采购成本\t退税\t杂费\t合作伙伴费\t手工成本\t毛利\t毛利率\t状态\n\n结算单\n\t\n出运单\n\t\n客户\n\t\n结算日\n\t\n收入\n\t\n采购成本\n\t\n退税\n\t\n杂费\n\t\n合作伙伴费\n\t\n手工成本\n\t\n毛利\n\t\n毛利率\n\t\n状态\n\nFS-AFB6JB\tSP-4UMZYZ\tUIQA530 测试客户 08\t2026-12-18\tCNY 175.44\tCNY 105.23\tCNY 0.00\tCNY 0.00\tCNY 11.50\tCNY 0.00\tCNY 58.71\t33.5%\t已锁定\nFS-JCSBSQ\tSP-E3S5WZ\tUIQA530 测试客户 01\t2026-12-18\tCNY 102.50\tCNY 61.20\tCNY 0.00\tCNY 0.00\tCNY 4.50\tCNY 0.00\tCNY 36.80\t35.9%\t已锁定\nFS-JRKXKZ\tSP-HMZF9H\tUIQA530 测试客户 09\t2026-12-18\tCNY 185.94\tCNY 111.60\tCNY 0.00\tCNY 0.00\tCNY 12.50\tCNY 0.00\tCNY 61.84\t33.3%\t已锁定\nFS-PHGV5K\tSP-ZHMZR9\tUIQA530 测试客户 06\t2026-12-18\tCNY 154.50\tCNY 92.55\tCNY 0.00\tCNY 0.00\tCNY 9.50\tCNY 0.00\tCNY 52.45\t34.0%\t已锁定\nFS-PPRJRW\tSP-G8P827\tUIQA530 测试客户 10\t2026-12-18\tCNY 196.46\tCNY 117.99\tCNY 0.00\tCNY 0.00\tCNY 13.50\tCNY 0.00\tCNY 64.97\t33.1%\t已锁定\nFS-PT9QVC\tSP-EC3HG7\tUIQA530 测试客户 04\t2026-12-18\tCNY 133.64\tCNY 79.95\tCNY 0.00\tCNY 0.00\tCNY 7.50\tCNY 0.00\tCNY 46.19\t34.6%\t已锁定\nFS-PTEB7J\tSP-2EFUKA\tUIQA530 测试客户 03\t2026-12-18\tCNY 123.24\tCNY 73.68\tCNY 0.00\tCNY 0.00\tCNY 6.50\tCNY 0.00\tCNY 43.06\t34.9%\t已锁定\nFS-W4RSVR\tSP-MND8H3\tUIQA530 测试客户 05\t2026-12-18\tCNY 144.06\tCNY 86.24\tCNY 0.00\tCNY 0.00\tCNY 8.50\tCNY 0.00\tCNY 49.32\t34.2%\t已锁定\nFS-Y6PZP7\tSP-57E9J4\tUIQA530 测试客户 02\t2026-12-18\tCNY 112.86\tCNY 67.43\tCNY 0.00\tCNY 0.00\tCNY 5.50\tCNY 0.00\tCNY 39.93\t35.4%\t已锁定\nFS-YPAXJB\tSP-DVAZ2K\tUIQA530 测试客户 07\t2026-12-18\tCNY 164.96\tCNY 98.88\tCNY 0.00\tCNY 0.00\tCNY 10.50\tCNY 0.00\tCNY 55.58\t33.7%\t已锁定\n共 10 条\n1\n50 条/页\n利润核算表\n核算搜索\n出运单号\n查询\n核算单票 10 单\nCNY 508.85\n按结算锁定口径展开成本明细\n\t结算单\t出运单\t客户\t收入\t总成本\t退税\t毛利\t毛利率\n\n \n\t\n结算单\n\t\n出运单\n\t\n客户\n\t\n收入\n\t\n总成本\n\t\n退税\n\t\n毛利\n\t\n毛利率\n\n\tFS-AFB6JB\tSP-4UMZYZ\tUIQA530 测试客户 08\tCNY 175.44\tCNY 116.73\tCNY 0.00\tCNY 58.71\t33.5%\n\tFS-JCSBSQ\tSP-E3S5WZ\tUIQA530 测试客户 01\tCNY 102.50\tCNY 65.70\tCNY 0.00\tCNY 36.80\t35.9%\n\tFS-JRKXKZ\tSP-HMZF9H\tUIQA530 测试客户 09\tCNY 185.94\tCNY 124.10\tCNY 0.00\tCNY 61.84\t33.3%\n\tFS-PHGV5K\tSP-ZHMZR9\tUIQA530 测试客户 06\tCNY 154.50\tCNY 102.05\tCNY 0.00\tCNY 52.45\t34.0%\n\tFS-PPRJRW\tSP-G8P827\tUIQA530 测试客户 10\tCNY 196.46\tCNY 131.49\tCNY 0.00\tCNY 64.97\t33.1%\n\tFS-PT9QVC\tSP-EC3HG7\tUIQA530 测试客户 04\tCNY 133.64\tCNY 87.45\tCNY 0.00\tCNY 46.19\t34.6%\n\tFS-PTEB7J\tSP-2EFUKA\tUIQA530 测试客户 03\tCNY 123.24\tCNY 80.18\tCNY 0.00\tCNY 43.06\t34.9%\n\tFS-W4RSVR\tSP-MND8H3\tUIQA530 测试客户 05\tCNY 144.06\tCNY 94.74\tCNY 0.00\tCNY 49.32\t34.2%\n\tFS-Y6PZP7\tSP-57E9J4\tUIQA530 测试客户 02\tCNY 112.86\tCNY 72.93\tCNY 0.00\tCNY 39.93\t35.4%\n\tFS-YPAXJB\tSP-DVAZ2K\tUIQA530 测试客户 07\tCNY 164.96\tCNY 109.38\tCNY 0.00\tCNY 55.58\t33.7%\n共 10 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "65",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "新增结算",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "结算单",
+            "出运单",
+            "客户",
+            "结算日",
+            "收入",
+            "采购成本",
+            "退税",
+            "杂费",
+            "合作伙伴费",
+            "手工成本",
+            "毛利",
+            "毛利率",
+            "状态"
+          ],
+          "rows": [
+            "FS-AFB6JB SP-4UMZYZ UIQA530 测试客户 08 2026-12-18 CNY 175.44 CNY 105.23 CNY 0.00 CNY 0.00 CNY 11.50 CNY 0.00 CNY 58.71 33.5% 已锁定",
+            "FS-JCSBSQ SP-E3S5WZ UIQA530 测试客户 01 2026-12-18 CNY 102.50 CNY 61.20 CNY 0.00 CNY 0.00 CNY 4.50 CNY 0.00 CNY 36.80 35.9% 已锁定",
+            "FS-JRKXKZ SP-HMZF9H UIQA530 测试客户 09 2026-12-18 CNY 185.94 CNY 111.60 CNY 0.00 CNY 0.00 CNY 12.50 CNY 0.00 CNY 61.84 33.3% 已锁定",
+            "FS-PHGV5K SP-ZHMZR9 UIQA530 测试客户 06 2026-12-18 CNY 154.50 CNY 92.55 CNY 0.00 CNY 0.00 CNY 9.50 CNY 0.00 CNY 52.45 34.0% 已锁定",
+            "FS-PPRJRW SP-G8P827 UIQA530 测试客户 10 2026-12-18 CNY 196.46 CNY 117.99 CNY 0.00 CNY 0.00 CNY 13.50 CNY 0.00 CNY 64.97 33.1% 已锁定",
+            "FS-PT9QVC SP-EC3HG7 UIQA530 测试客户 04 2026-12-18 CNY 133.64 CNY 79.95 CNY 0.00 CNY 0.00 CNY 7.50 CNY 0.00 CNY 46.19 34.6% 已锁定",
+            "FS-PTEB7J SP-2EFUKA UIQA530 测试客户 03 2026-12-18 CNY 123.24 CNY 73.68 CNY 0.00 CNY 0.00 CNY 6.50 CNY 0.00 CNY 43.06 34.9% 已锁定",
+            "FS-W4RSVR SP-MND8H3 UIQA530 测试客户 05 2026-12-18 CNY 144.06 CNY 86.24 CNY 0.00 CNY 0.00 CNY 8.50 CNY 0.00 CNY 49.32 34.2% 已锁定",
+            "FS-Y6PZP7 SP-57E9J4 UIQA530 测试客户 02 2026-12-18 CNY 112.86 CNY 67.43 CNY 0.00 CNY 0.00 CNY 5.50 CNY 0.00 CNY 39.93 35.4% 已锁定",
+            "FS-YPAXJB SP-DVAZ2K UIQA530 测试客户 07 2026-12-18 CNY 164.96 CNY 98.88 CNY 0.00 CNY 0.00 CNY 10.50 CNY 0.00 CNY 55.58 33.7% 已锁定"
+          ],
+          "pager": "共 10 条\n1\n50 条/页",
+          "sorting": 0
+        },
+        {
+          "heads": [
+            "",
+            "结算单",
+            "出运单",
+            "客户",
+            "收入",
+            "总成本",
+            "退税",
+            "毛利",
+            "毛利率"
+          ],
+          "rows": [
+            "FS-AFB6JB SP-4UMZYZ UIQA530 测试客户 08 CNY 175.44 CNY 116.73 CNY 0.00 CNY 58.71 33.5%",
+            "FS-JCSBSQ SP-E3S5WZ UIQA530 测试客户 01 CNY 102.50 CNY 65.70 CNY 0.00 CNY 36.80 35.9%",
+            "FS-JRKXKZ SP-HMZF9H UIQA530 测试客户 09 CNY 185.94 CNY 124.10 CNY 0.00 CNY 61.84 33.3%",
+            "FS-PHGV5K SP-ZHMZR9 UIQA530 测试客户 06 CNY 154.50 CNY 102.05 CNY 0.00 CNY 52.45 34.0%",
+            "FS-PPRJRW SP-G8P827 UIQA530 测试客户 10 CNY 196.46 CNY 131.49 CNY 0.00 CNY 64.97 33.1%",
+            "FS-PT9QVC SP-EC3HG7 UIQA530 测试客户 04 CNY 133.64 CNY 87.45 CNY 0.00 CNY 46.19 34.6%",
+            "FS-PTEB7J SP-2EFUKA UIQA530 测试客户 03 CNY 123.24 CNY 80.18 CNY 0.00 CNY 43.06 34.9%",
+            "FS-W4RSVR SP-MND8H3 UIQA530 测试客户 05 CNY 144.06 CNY 94.74 CNY 0.00 CNY 49.32 34.2%",
+            "FS-Y6PZP7 SP-57E9J4 UIQA530 测试客户 02 CNY 112.86 CNY 72.93 CNY 0.00 CNY 39.93 35.4%",
+            "FS-YPAXJB SP-DVAZ2K UIQA530 测试客户 07 CNY 164.96 CNY 109.38 CNY 0.00 CNY 55.58 33.7%"
+          ],
+          "pager": "共 10 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "shot": "screenshots/UIQA532-ST-10-1440.png",
+    "line": "FS-PPRJRW SP-G8P827 UIQA530 测试客户 10 2026-12-18 CNY 196.46 CNY 117.99 CNY 0.00 CNY 0.00 CNY 13.50 CNY 0.00 CNY 64.97 33.1% 已锁定",
+    "assigned": "FS-PPRJRW",
+    "done": true
+  },
+  {
+    "i": 10,
+    "code": "EC-U2PZD2",
+    "token": "UIQA530-EC-11",
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:19:55.431Z",
+    "view": [
+      1440,
+      900
+    ],
+    "route": "/finance/settlement",
+    "form": {
+      "text": "单票结算锁定\n结算单号\n出运单号\nSP-R3NQK3 / UIQA530 测试客户 11\n结算日期\n备注\n取消\n锁定结算",
+      "fields": [
+        [
+          "结算单号",
+          null,
+          "",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "出运单号",
+          "出运单号",
+          "settlement-shipment",
+          "search",
+          false,
+          "SP-R3NQK3 / UIQA530 测试客户 11"
+        ],
+        [
+          "结算日期",
+          null,
+          "_r_2n_",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "备注",
+          "结算备注",
+          "",
+          "textarea",
+          false,
+          "UIQA532-ST-11 隔离测试，仅预估采购成本和货代费"
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "取消",
+          false,
+          "button"
+        ],
+        [
+          "锁定结算",
+          false,
+          "submit"
+        ]
+      ]
+    },
+    "id": "UIQA532-ST-11",
+    "profit": "68.10",
+    "note": [
+      "已锁定财务结算 FS-BW3R6M"
+    ],
+    "after": {
+      "route": "/finance/settlement",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n结算核算\n65\n已锁定财务结算 FS-BW3R6M\n财务结算列表\n结算搜索\n出运单号\n查询\n新增结算\n锁定结算 11 单\nCNY 1,700.60\n毛利 CNY 576.95\n结算单\t出运单\t客户\t结算日\t收入\t采购成本\t退税\t杂费\t合作伙伴费\t手工成本\t毛利\t毛利率\t状态\n\n结算单\n\t\n出运单\n\t\n客户\n\t\n结算日\n\t\n收入\n\t\n采购成本\n\t\n退税\n\t\n杂费\n\t\n合作伙伴费\n\t\n手工成本\n\t\n毛利\n\t\n毛利率\n\t\n状态\n\nFS-AFB6JB\tSP-4UMZYZ\tUIQA530 测试客户 08\t2026-12-18\tCNY 175.44\tCNY 105.23\tCNY 0.00\tCNY 0.00\tCNY 11.50\tCNY 0.00\tCNY 58.71\t33.5%\t已锁定\nFS-BW3R6M\tSP-R3NQK3\tUIQA530 测试客户 11\t2026-12-18\tCNY 207.00\tCNY 124.40\tCNY 0.00\tCNY 0.00\tCNY 14.50\tCNY 0.00\tCNY 68.10\t32.9%\t已锁定\nFS-JCSBSQ\tSP-E3S5WZ\tUIQA530 测试客户 01\t2026-12-18\tCNY 102.50\tCNY 61.20\tCNY 0.00\tCNY 0.00\tCNY 4.50\tCNY 0.00\tCNY 36.80\t35.9%\t已锁定\nFS-JRKXKZ\tSP-HMZF9H\tUIQA530 测试客户 09\t2026-12-18\tCNY 185.94\tCNY 111.60\tCNY 0.00\tCNY 0.00\tCNY 12.50\tCNY 0.00\tCNY 61.84\t33.3%\t已锁定\nFS-PHGV5K\tSP-ZHMZR9\tUIQA530 测试客户 06\t2026-12-18\tCNY 154.50\tCNY 92.55\tCNY 0.00\tCNY 0.00\tCNY 9.50\tCNY 0.00\tCNY 52.45\t34.0%\t已锁定\nFS-PPRJRW\tSP-G8P827\tUIQA530 测试客户 10\t2026-12-18\tCNY 196.46\tCNY 117.99\tCNY 0.00\tCNY 0.00\tCNY 13.50\tCNY 0.00\tCNY 64.97\t33.1%\t已锁定\nFS-PT9QVC\tSP-EC3HG7\tUIQA530 测试客户 04\t2026-12-18\tCNY 133.64\tCNY 79.95\tCNY 0.00\tCNY 0.00\tCNY 7.50\tCNY 0.00\tCNY 46.19\t34.6%\t已锁定\nFS-PTEB7J\tSP-2EFUKA\tUIQA530 测试客户 03\t2026-12-18\tCNY 123.24\tCNY 73.68\tCNY 0.00\tCNY 0.00\tCNY 6.50\tCNY 0.00\tCNY 43.06\t34.9%\t已锁定\nFS-W4RSVR\tSP-MND8H3\tUIQA530 测试客户 05\t2026-12-18\tCNY 144.06\tCNY 86.24\tCNY 0.00\tCNY 0.00\tCNY 8.50\tCNY 0.00\tCNY 49.32\t34.2%\t已锁定\nFS-Y6PZP7\tSP-57E9J4\tUIQA530 测试客户 02\t2026-12-18\tCNY 112.86\tCNY 67.43\tCNY 0.00\tCNY 0.00\tCNY 5.50\tCNY 0.00\tCNY 39.93\t35.4%\t已锁定\nFS-YPAXJB\tSP-DVAZ2K\tUIQA530 测试客户 07\t2026-12-18\tCNY 164.96\tCNY 98.88\tCNY 0.00\tCNY 0.00\tCNY 10.50\tCNY 0.00\tCNY 55.58\t33.7%\t已锁定\n共 11 条\n1\n50 条/页\n利润核算表\n核算搜索\n出运单号\n查询\n核算单票 11 单\nCNY 576.95\n按结算锁定口径展开成本明细\n\t结算单\t出运单\t客户\t收入\t总成本\t退税\t毛利\t毛利率\n\n \n\t\n结算单\n\t\n出运单\n\t\n客户\n\t\n收入\n\t\n总成本\n\t\n退税\n\t\n毛利\n\t\n毛利率\n\n\tFS-AFB6JB\tSP-4UMZYZ\tUIQA530 测试客户 08\tCNY 175.44\tCNY 116.73\tCNY 0.00\tCNY 58.71\t33.5%\n\tFS-BW3R6M\tSP-R3NQK3\tUIQA530 测试客户 11\tCNY 207.00\tCNY 138.90\tCNY 0.00\tCNY 68.10\t32.9%\n\tFS-JCSBSQ\tSP-E3S5WZ\tUIQA530 测试客户 01\tCNY 102.50\tCNY 65.70\tCNY 0.00\tCNY 36.80\t35.9%\n\tFS-JRKXKZ\tSP-HMZF9H\tUIQA530 测试客户 09\tCNY 185.94\tCNY 124.10\tCNY 0.00\tCNY 61.84\t33.3%\n\tFS-PHGV5K\tSP-ZHMZR9\tUIQA530 测试客户 06\tCNY 154.50\tCNY 102.05\tCNY 0.00\tCNY 52.45\t34.0%\n\tFS-PPRJRW\tSP-G8P827\tUIQA530 测试客户 10\tCNY 196.46\tCNY 131.49\tCNY 0.00\tCNY 64.97\t33.1%\n\tFS-PT9QVC\tSP-EC3HG7\tUIQA530 测试客户 04\tCNY 133.64\tCNY 87.45\tCNY 0.00\tCNY 46.19\t34.6%\n\tFS-PTEB7J\tSP-2EFUKA\tUIQA530 测试客户 03\tCNY 123.24\tCNY 80.18\tCNY 0.00\tCNY 43.06\t34.9%\n\tFS-W4RSVR\tSP-MND8H3\tUIQA530 测试客户 05\tCNY 144.06\tCNY 94.74\tCNY 0.00\tCNY 49.32\t34.2%\n\tFS-Y6PZP7\tSP-57E9J4\tUIQA530 测试客户 02\tCNY 112.86\tCNY 72.93\tCNY 0.00\tCNY 39.93\t35.4%\n\tFS-YPAXJB\tSP-DVAZ2K\tUIQA530 测试客户 07\tCNY 164.96\tCNY 109.38\tCNY 0.00\tCNY 55.58\t33.7%\n共 11 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "65",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "新增结算",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "结算单",
+            "出运单",
+            "客户",
+            "结算日",
+            "收入",
+            "采购成本",
+            "退税",
+            "杂费",
+            "合作伙伴费",
+            "手工成本",
+            "毛利",
+            "毛利率",
+            "状态"
+          ],
+          "rows": [
+            "FS-AFB6JB SP-4UMZYZ UIQA530 测试客户 08 2026-12-18 CNY 175.44 CNY 105.23 CNY 0.00 CNY 0.00 CNY 11.50 CNY 0.00 CNY 58.71 33.5% 已锁定",
+            "FS-BW3R6M SP-R3NQK3 UIQA530 测试客户 11 2026-12-18 CNY 207.00 CNY 124.40 CNY 0.00 CNY 0.00 CNY 14.50 CNY 0.00 CNY 68.10 32.9% 已锁定",
+            "FS-JCSBSQ SP-E3S5WZ UIQA530 测试客户 01 2026-12-18 CNY 102.50 CNY 61.20 CNY 0.00 CNY 0.00 CNY 4.50 CNY 0.00 CNY 36.80 35.9% 已锁定",
+            "FS-JRKXKZ SP-HMZF9H UIQA530 测试客户 09 2026-12-18 CNY 185.94 CNY 111.60 CNY 0.00 CNY 0.00 CNY 12.50 CNY 0.00 CNY 61.84 33.3% 已锁定",
+            "FS-PHGV5K SP-ZHMZR9 UIQA530 测试客户 06 2026-12-18 CNY 154.50 CNY 92.55 CNY 0.00 CNY 0.00 CNY 9.50 CNY 0.00 CNY 52.45 34.0% 已锁定",
+            "FS-PPRJRW SP-G8P827 UIQA530 测试客户 10 2026-12-18 CNY 196.46 CNY 117.99 CNY 0.00 CNY 0.00 CNY 13.50 CNY 0.00 CNY 64.97 33.1% 已锁定",
+            "FS-PT9QVC SP-EC3HG7 UIQA530 测试客户 04 2026-12-18 CNY 133.64 CNY 79.95 CNY 0.00 CNY 0.00 CNY 7.50 CNY 0.00 CNY 46.19 34.6% 已锁定",
+            "FS-PTEB7J SP-2EFUKA UIQA530 测试客户 03 2026-12-18 CNY 123.24 CNY 73.68 CNY 0.00 CNY 0.00 CNY 6.50 CNY 0.00 CNY 43.06 34.9% 已锁定",
+            "FS-W4RSVR SP-MND8H3 UIQA530 测试客户 05 2026-12-18 CNY 144.06 CNY 86.24 CNY 0.00 CNY 0.00 CNY 8.50 CNY 0.00 CNY 49.32 34.2% 已锁定",
+            "FS-Y6PZP7 SP-57E9J4 UIQA530 测试客户 02 2026-12-18 CNY 112.86 CNY 67.43 CNY 0.00 CNY 0.00 CNY 5.50 CNY 0.00 CNY 39.93 35.4% 已锁定",
+            "FS-YPAXJB SP-DVAZ2K UIQA530 测试客户 07 2026-12-18 CNY 164.96 CNY 98.88 CNY 0.00 CNY 0.00 CNY 10.50 CNY 0.00 CNY 55.58 33.7% 已锁定"
+          ],
+          "pager": "共 11 条\n1\n50 条/页",
+          "sorting": 0
+        },
+        {
+          "heads": [
+            "",
+            "结算单",
+            "出运单",
+            "客户",
+            "收入",
+            "总成本",
+            "退税",
+            "毛利",
+            "毛利率"
+          ],
+          "rows": [
+            "FS-AFB6JB SP-4UMZYZ UIQA530 测试客户 08 CNY 175.44 CNY 116.73 CNY 0.00 CNY 58.71 33.5%",
+            "FS-BW3R6M SP-R3NQK3 UIQA530 测试客户 11 CNY 207.00 CNY 138.90 CNY 0.00 CNY 68.10 32.9%",
+            "FS-JCSBSQ SP-E3S5WZ UIQA530 测试客户 01 CNY 102.50 CNY 65.70 CNY 0.00 CNY 36.80 35.9%",
+            "FS-JRKXKZ SP-HMZF9H UIQA530 测试客户 09 CNY 185.94 CNY 124.10 CNY 0.00 CNY 61.84 33.3%",
+            "FS-PHGV5K SP-ZHMZR9 UIQA530 测试客户 06 CNY 154.50 CNY 102.05 CNY 0.00 CNY 52.45 34.0%",
+            "FS-PPRJRW SP-G8P827 UIQA530 测试客户 10 CNY 196.46 CNY 131.49 CNY 0.00 CNY 64.97 33.1%",
+            "FS-PT9QVC SP-EC3HG7 UIQA530 测试客户 04 CNY 133.64 CNY 87.45 CNY 0.00 CNY 46.19 34.6%",
+            "FS-PTEB7J SP-2EFUKA UIQA530 测试客户 03 CNY 123.24 CNY 80.18 CNY 0.00 CNY 43.06 34.9%",
+            "FS-W4RSVR SP-MND8H3 UIQA530 测试客户 05 CNY 144.06 CNY 94.74 CNY 0.00 CNY 49.32 34.2%",
+            "FS-Y6PZP7 SP-57E9J4 UIQA530 测试客户 02 CNY 112.86 CNY 72.93 CNY 0.00 CNY 39.93 35.4%",
+            "FS-YPAXJB SP-DVAZ2K UIQA530 测试客户 07 CNY 164.96 CNY 109.38 CNY 0.00 CNY 55.58 33.7%"
+          ],
+          "pager": "共 11 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "shot": "screenshots/UIQA532-ST-11-1440.png",
+    "line": "FS-BW3R6M SP-R3NQK3 UIQA530 测试客户 11 2026-12-18 CNY 207.00 CNY 124.40 CNY 0.00 CNY 0.00 CNY 14.50 CNY 0.00 CNY 68.10 32.9% 已锁定",
+    "assigned": "FS-BW3R6M",
+    "done": true
+  },
+  {
+    "i": 11,
+    "code": "EC-JAD622",
+    "token": "UIQA530-EC-12",
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:19:57.819Z",
+    "view": [
+      1440,
+      900
+    ],
+    "route": "/finance/settlement",
+    "form": {
+      "text": "单票结算锁定\n结算单号\n出运单号\nSP-R7P752 / UIQA530 测试客户 12\n结算日期\n备注\n取消\n锁定结算",
+      "fields": [
+        [
+          "结算单号",
+          null,
+          "",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "出运单号",
+          "出运单号",
+          "settlement-shipment",
+          "search",
+          false,
+          "SP-R7P752 / UIQA530 测试客户 12"
+        ],
+        [
+          "结算日期",
+          null,
+          "_r_2u_",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "备注",
+          "结算备注",
+          "",
+          "textarea",
+          false,
+          "UIQA532-ST-12 隔离测试，仅预估采购成本和货代费"
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "取消",
+          false,
+          "button"
+        ],
+        [
+          "锁定结算",
+          false,
+          "submit"
+        ]
+      ]
+    },
+    "id": "UIQA532-ST-12",
+    "profit": "71.23",
+    "note": [
+      "已锁定财务结算 FS-P5X7A5"
+    ],
+    "after": {
+      "route": "/finance/settlement",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n结算核算\n65\n已锁定财务结算 FS-P5X7A5\n财务结算列表\n结算搜索\n出运单号\n查询\n新增结算\n锁定结算 12 单\nCNY 1,918.16\n毛利 CNY 648.18\n结算单\t出运单\t客户\t结算日\t收入\t采购成本\t退税\t杂费\t合作伙伴费\t手工成本\t毛利\t毛利率\t状态\n\n结算单\n\t\n出运单\n\t\n客户\n\t\n结算日\n\t\n收入\n\t\n采购成本\n\t\n退税\n\t\n杂费\n\t\n合作伙伴费\n\t\n手工成本\n\t\n毛利\n\t\n毛利率\n\t\n状态\n\nFS-AFB6JB\tSP-4UMZYZ\tUIQA530 测试客户 08\t2026-12-18\tCNY 175.44\tCNY 105.23\tCNY 0.00\tCNY 0.00\tCNY 11.50\tCNY 0.00\tCNY 58.71\t33.5%\t已锁定\nFS-BW3R6M\tSP-R3NQK3\tUIQA530 测试客户 11\t2026-12-18\tCNY 207.00\tCNY 124.40\tCNY 0.00\tCNY 0.00\tCNY 14.50\tCNY 0.00\tCNY 68.10\t32.9%\t已锁定\nFS-JCSBSQ\tSP-E3S5WZ\tUIQA530 测试客户 01\t2026-12-18\tCNY 102.50\tCNY 61.20\tCNY 0.00\tCNY 0.00\tCNY 4.50\tCNY 0.00\tCNY 36.80\t35.9%\t已锁定\nFS-JRKXKZ\tSP-HMZF9H\tUIQA530 测试客户 09\t2026-12-18\tCNY 185.94\tCNY 111.60\tCNY 0.00\tCNY 0.00\tCNY 12.50\tCNY 0.00\tCNY 61.84\t33.3%\t已锁定\nFS-P5X7A5\tSP-R7P752\tUIQA530 测试客户 12\t2026-12-18\tCNY 217.56\tCNY 130.83\tCNY 0.00\tCNY 0.00\tCNY 15.50\tCNY 0.00\tCNY 71.23\t32.7%\t已锁定\nFS-PHGV5K\tSP-ZHMZR9\tUIQA530 测试客户 06\t2026-12-18\tCNY 154.50\tCNY 92.55\tCNY 0.00\tCNY 0.00\tCNY 9.50\tCNY 0.00\tCNY 52.45\t34.0%\t已锁定\nFS-PPRJRW\tSP-G8P827\tUIQA530 测试客户 10\t2026-12-18\tCNY 196.46\tCNY 117.99\tCNY 0.00\tCNY 0.00\tCNY 13.50\tCNY 0.00\tCNY 64.97\t33.1%\t已锁定\nFS-PT9QVC\tSP-EC3HG7\tUIQA530 测试客户 04\t2026-12-18\tCNY 133.64\tCNY 79.95\tCNY 0.00\tCNY 0.00\tCNY 7.50\tCNY 0.00\tCNY 46.19\t34.6%\t已锁定\nFS-PTEB7J\tSP-2EFUKA\tUIQA530 测试客户 03\t2026-12-18\tCNY 123.24\tCNY 73.68\tCNY 0.00\tCNY 0.00\tCNY 6.50\tCNY 0.00\tCNY 43.06\t34.9%\t已锁定\nFS-W4RSVR\tSP-MND8H3\tUIQA530 测试客户 05\t2026-12-18\tCNY 144.06\tCNY 86.24\tCNY 0.00\tCNY 0.00\tCNY 8.50\tCNY 0.00\tCNY 49.32\t34.2%\t已锁定\nFS-Y6PZP7\tSP-57E9J4\tUIQA530 测试客户 02\t2026-12-18\tCNY 112.86\tCNY 67.43\tCNY 0.00\tCNY 0.00\tCNY 5.50\tCNY 0.00\tCNY 39.93\t35.4%\t已锁定\nFS-YPAXJB\tSP-DVAZ2K\tUIQA530 测试客户 07\t2026-12-18\tCNY 164.96\tCNY 98.88\tCNY 0.00\tCNY 0.00\tCNY 10.50\tCNY 0.00\tCNY 55.58\t33.7%\t已锁定\n共 12 条\n1\n50 条/页\n利润核算表\n核算搜索\n出运单号\n查询\n核算单票 12 单\nCNY 648.18\n按结算锁定口径展开成本明细\n\t结算单\t出运单\t客户\t收入\t总成本\t退税\t毛利\t毛利率\n\n \n\t\n结算单\n\t\n出运单\n\t\n客户\n\t\n收入\n\t\n总成本\n\t\n退税\n\t\n毛利\n\t\n毛利率\n\n\tFS-AFB6JB\tSP-4UMZYZ\tUIQA530 测试客户 08\tCNY 175.44\tCNY 116.73\tCNY 0.00\tCNY 58.71\t33.5%\n\tFS-BW3R6M\tSP-R3NQK3\tUIQA530 测试客户 11\tCNY 207.00\tCNY 138.90\tCNY 0.00\tCNY 68.10\t32.9%\n\tFS-JCSBSQ\tSP-E3S5WZ\tUIQA530 测试客户 01\tCNY 102.50\tCNY 65.70\tCNY 0.00\tCNY 36.80\t35.9%\n\tFS-JRKXKZ\tSP-HMZF9H\tUIQA530 测试客户 09\tCNY 185.94\tCNY 124.10\tCNY 0.00\tCNY 61.84\t33.3%\n\tFS-P5X7A5\tSP-R7P752\tUIQA530 测试客户 12\tCNY 217.56\tCNY 146.33\tCNY 0.00\tCNY 71.23\t32.7%\n\tFS-PHGV5K\tSP-ZHMZR9\tUIQA530 测试客户 06\tCNY 154.50\tCNY 102.05\tCNY 0.00\tCNY 52.45\t34.0%\n\tFS-PPRJRW\tSP-G8P827\tUIQA530 测试客户 10\tCNY 196.46\tCNY 131.49\tCNY 0.00\tCNY 64.97\t33.1%\n\tFS-PT9QVC\tSP-EC3HG7\tUIQA530 测试客户 04\tCNY 133.64\tCNY 87.45\tCNY 0.00\tCNY 46.19\t34.6%\n\tFS-PTEB7J\tSP-2EFUKA\tUIQA530 测试客户 03\tCNY 123.24\tCNY 80.18\tCNY 0.00\tCNY 43.06\t34.9%\n\tFS-W4RSVR\tSP-MND8H3\tUIQA530 测试客户 05\tCNY 144.06\tCNY 94.74\tCNY 0.00\tCNY 49.32\t34.2%\n\tFS-Y6PZP7\tSP-57E9J4\tUIQA530 测试客户 02\tCNY 112.86\tCNY 72.93\tCNY 0.00\tCNY 39.93\t35.4%\n\tFS-YPAXJB\tSP-DVAZ2K\tUIQA530 测试客户 07\tCNY 164.96\tCNY 109.38\tCNY 0.00\tCNY 55.58\t33.7%\n共 12 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "65",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "新增结算",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "结算单",
+            "出运单",
+            "客户",
+            "结算日",
+            "收入",
+            "采购成本",
+            "退税",
+            "杂费",
+            "合作伙伴费",
+            "手工成本",
+            "毛利",
+            "毛利率",
+            "状态"
+          ],
+          "rows": [
+            "FS-AFB6JB SP-4UMZYZ UIQA530 测试客户 08 2026-12-18 CNY 175.44 CNY 105.23 CNY 0.00 CNY 0.00 CNY 11.50 CNY 0.00 CNY 58.71 33.5% 已锁定",
+            "FS-BW3R6M SP-R3NQK3 UIQA530 测试客户 11 2026-12-18 CNY 207.00 CNY 124.40 CNY 0.00 CNY 0.00 CNY 14.50 CNY 0.00 CNY 68.10 32.9% 已锁定",
+            "FS-JCSBSQ SP-E3S5WZ UIQA530 测试客户 01 2026-12-18 CNY 102.50 CNY 61.20 CNY 0.00 CNY 0.00 CNY 4.50 CNY 0.00 CNY 36.80 35.9% 已锁定",
+            "FS-JRKXKZ SP-HMZF9H UIQA530 测试客户 09 2026-12-18 CNY 185.94 CNY 111.60 CNY 0.00 CNY 0.00 CNY 12.50 CNY 0.00 CNY 61.84 33.3% 已锁定",
+            "FS-P5X7A5 SP-R7P752 UIQA530 测试客户 12 2026-12-18 CNY 217.56 CNY 130.83 CNY 0.00 CNY 0.00 CNY 15.50 CNY 0.00 CNY 71.23 32.7% 已锁定",
+            "FS-PHGV5K SP-ZHMZR9 UIQA530 测试客户 06 2026-12-18 CNY 154.50 CNY 92.55 CNY 0.00 CNY 0.00 CNY 9.50 CNY 0.00 CNY 52.45 34.0% 已锁定",
+            "FS-PPRJRW SP-G8P827 UIQA530 测试客户 10 2026-12-18 CNY 196.46 CNY 117.99 CNY 0.00 CNY 0.00 CNY 13.50 CNY 0.00 CNY 64.97 33.1% 已锁定",
+            "FS-PT9QVC SP-EC3HG7 UIQA530 测试客户 04 2026-12-18 CNY 133.64 CNY 79.95 CNY 0.00 CNY 0.00 CNY 7.50 CNY 0.00 CNY 46.19 34.6% 已锁定",
+            "FS-PTEB7J SP-2EFUKA UIQA530 测试客户 03 2026-12-18 CNY 123.24 CNY 73.68 CNY 0.00 CNY 0.00 CNY 6.50 CNY 0.00 CNY 43.06 34.9% 已锁定",
+            "FS-W4RSVR SP-MND8H3 UIQA530 测试客户 05 2026-12-18 CNY 144.06 CNY 86.24 CNY 0.00 CNY 0.00 CNY 8.50 CNY 0.00 CNY 49.32 34.2% 已锁定",
+            "FS-Y6PZP7 SP-57E9J4 UIQA530 测试客户 02 2026-12-18 CNY 112.86 CNY 67.43 CNY 0.00 CNY 0.00 CNY 5.50 CNY 0.00 CNY 39.93 35.4% 已锁定",
+            "FS-YPAXJB SP-DVAZ2K UIQA530 测试客户 07 2026-12-18 CNY 164.96 CNY 98.88 CNY 0.00 CNY 0.00 CNY 10.50 CNY 0.00 CNY 55.58 33.7% 已锁定"
+          ],
+          "pager": "共 12 条\n1\n50 条/页",
+          "sorting": 0
+        },
+        {
+          "heads": [
+            "",
+            "结算单",
+            "出运单",
+            "客户",
+            "收入",
+            "总成本",
+            "退税",
+            "毛利",
+            "毛利率"
+          ],
+          "rows": [
+            "FS-AFB6JB SP-4UMZYZ UIQA530 测试客户 08 CNY 175.44 CNY 116.73 CNY 0.00 CNY 58.71 33.5%",
+            "FS-BW3R6M SP-R3NQK3 UIQA530 测试客户 11 CNY 207.00 CNY 138.90 CNY 0.00 CNY 68.10 32.9%",
+            "FS-JCSBSQ SP-E3S5WZ UIQA530 测试客户 01 CNY 102.50 CNY 65.70 CNY 0.00 CNY 36.80 35.9%",
+            "FS-JRKXKZ SP-HMZF9H UIQA530 测试客户 09 CNY 185.94 CNY 124.10 CNY 0.00 CNY 61.84 33.3%",
+            "FS-P5X7A5 SP-R7P752 UIQA530 测试客户 12 CNY 217.56 CNY 146.33 CNY 0.00 CNY 71.23 32.7%",
+            "FS-PHGV5K SP-ZHMZR9 UIQA530 测试客户 06 CNY 154.50 CNY 102.05 CNY 0.00 CNY 52.45 34.0%",
+            "FS-PPRJRW SP-G8P827 UIQA530 测试客户 10 CNY 196.46 CNY 131.49 CNY 0.00 CNY 64.97 33.1%",
+            "FS-PT9QVC SP-EC3HG7 UIQA530 测试客户 04 CNY 133.64 CNY 87.45 CNY 0.00 CNY 46.19 34.6%",
+            "FS-PTEB7J SP-2EFUKA UIQA530 测试客户 03 CNY 123.24 CNY 80.18 CNY 0.00 CNY 43.06 34.9%",
+            "FS-W4RSVR SP-MND8H3 UIQA530 测试客户 05 CNY 144.06 CNY 94.74 CNY 0.00 CNY 49.32 34.2%",
+            "FS-Y6PZP7 SP-57E9J4 UIQA530 测试客户 02 CNY 112.86 CNY 72.93 CNY 0.00 CNY 39.93 35.4%",
+            "FS-YPAXJB SP-DVAZ2K UIQA530 测试客户 07 CNY 164.96 CNY 109.38 CNY 0.00 CNY 55.58 33.7%"
+          ],
+          "pager": "共 12 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "shot": "screenshots/UIQA532-ST-12-1440.png",
+    "line": "FS-P5X7A5 SP-R7P752 UIQA530 测试客户 12 2026-12-18 CNY 217.56 CNY 130.83 CNY 0.00 CNY 0.00 CNY 15.50 CNY 0.00 CNY 71.23 32.7% 已锁定",
+    "assigned": "FS-P5X7A5",
+    "done": true
+  },
+  {
+    "i": 12,
+    "code": "EC-UQDDDX",
+    "token": "UIQA530-EC-13",
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:20:00.216Z",
+    "view": [
+      1440,
+      900
+    ],
+    "route": "/finance/settlement",
+    "form": {
+      "text": "单票结算锁定\n结算单号\n出运单号\nSP-X6TTHZ / UIQA530 测试客户 13\n结算日期\n备注\n取消\n锁定结算",
+      "fields": [
+        [
+          "结算单号",
+          null,
+          "",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "出运单号",
+          "出运单号",
+          "settlement-shipment",
+          "search",
+          false,
+          "SP-X6TTHZ / UIQA530 测试客户 13"
+        ],
+        [
+          "结算日期",
+          null,
+          "_r_35_",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "备注",
+          "结算备注",
+          "",
+          "textarea",
+          false,
+          "UIQA532-ST-13 隔离测试，仅预估采购成本和货代费"
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "取消",
+          false,
+          "button"
+        ],
+        [
+          "锁定结算",
+          false,
+          "submit"
+        ]
+      ]
+    },
+    "id": "UIQA532-ST-13",
+    "profit": "74.36",
+    "note": [
+      "已锁定财务结算 FS-CPZCHA"
+    ],
+    "after": {
+      "route": "/finance/settlement",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n结算核算\n65\n已锁定财务结算 FS-CPZCHA\n财务结算列表\n结算搜索\n出运单号\n查询\n新增结算\n锁定结算 13 单\nCNY 2,146.30\n毛利 CNY 722.54\n结算单\t出运单\t客户\t结算日\t收入\t采购成本\t退税\t杂费\t合作伙伴费\t手工成本\t毛利\t毛利率\t状态\n\n结算单\n\t\n出运单\n\t\n客户\n\t\n结算日\n\t\n收入\n\t\n采购成本\n\t\n退税\n\t\n杂费\n\t\n合作伙伴费\n\t\n手工成本\n\t\n毛利\n\t\n毛利率\n\t\n状态\n\nFS-AFB6JB\tSP-4UMZYZ\tUIQA530 测试客户 08\t2026-12-18\tCNY 175.44\tCNY 105.23\tCNY 0.00\tCNY 0.00\tCNY 11.50\tCNY 0.00\tCNY 58.71\t33.5%\t已锁定\nFS-BW3R6M\tSP-R3NQK3\tUIQA530 测试客户 11\t2026-12-18\tCNY 207.00\tCNY 124.40\tCNY 0.00\tCNY 0.00\tCNY 14.50\tCNY 0.00\tCNY 68.10\t32.9%\t已锁定\nFS-CPZCHA\tSP-X6TTHZ\tUIQA530 测试客户 13\t2026-12-18\tCNY 228.14\tCNY 137.28\tCNY 0.00\tCNY 0.00\tCNY 16.50\tCNY 0.00\tCNY 74.36\t32.6%\t已锁定\nFS-JCSBSQ\tSP-E3S5WZ\tUIQA530 测试客户 01\t2026-12-18\tCNY 102.50\tCNY 61.20\tCNY 0.00\tCNY 0.00\tCNY 4.50\tCNY 0.00\tCNY 36.80\t35.9%\t已锁定\nFS-JRKXKZ\tSP-HMZF9H\tUIQA530 测试客户 09\t2026-12-18\tCNY 185.94\tCNY 111.60\tCNY 0.00\tCNY 0.00\tCNY 12.50\tCNY 0.00\tCNY 61.84\t33.3%\t已锁定\nFS-P5X7A5\tSP-R7P752\tUIQA530 测试客户 12\t2026-12-18\tCNY 217.56\tCNY 130.83\tCNY 0.00\tCNY 0.00\tCNY 15.50\tCNY 0.00\tCNY 71.23\t32.7%\t已锁定\nFS-PHGV5K\tSP-ZHMZR9\tUIQA530 测试客户 06\t2026-12-18\tCNY 154.50\tCNY 92.55\tCNY 0.00\tCNY 0.00\tCNY 9.50\tCNY 0.00\tCNY 52.45\t34.0%\t已锁定\nFS-PPRJRW\tSP-G8P827\tUIQA530 测试客户 10\t2026-12-18\tCNY 196.46\tCNY 117.99\tCNY 0.00\tCNY 0.00\tCNY 13.50\tCNY 0.00\tCNY 64.97\t33.1%\t已锁定\nFS-PT9QVC\tSP-EC3HG7\tUIQA530 测试客户 04\t2026-12-18\tCNY 133.64\tCNY 79.95\tCNY 0.00\tCNY 0.00\tCNY 7.50\tCNY 0.00\tCNY 46.19\t34.6%\t已锁定\nFS-PTEB7J\tSP-2EFUKA\tUIQA530 测试客户 03\t2026-12-18\tCNY 123.24\tCNY 73.68\tCNY 0.00\tCNY 0.00\tCNY 6.50\tCNY 0.00\tCNY 43.06\t34.9%\t已锁定\nFS-W4RSVR\tSP-MND8H3\tUIQA530 测试客户 05\t2026-12-18\tCNY 144.06\tCNY 86.24\tCNY 0.00\tCNY 0.00\tCNY 8.50\tCNY 0.00\tCNY 49.32\t34.2%\t已锁定\nFS-Y6PZP7\tSP-57E9J4\tUIQA530 测试客户 02\t2026-12-18\tCNY 112.86\tCNY 67.43\tCNY 0.00\tCNY 0.00\tCNY 5.50\tCNY 0.00\tCNY 39.93\t35.4%\t已锁定\nFS-YPAXJB\tSP-DVAZ2K\tUIQA530 测试客户 07\t2026-12-18\tCNY 164.96\tCNY 98.88\tCNY 0.00\tCNY 0.00\tCNY 10.50\tCNY 0.00\tCNY 55.58\t33.7%\t已锁定\n共 13 条\n1\n50 条/页\n利润核算表\n核算搜索\n出运单号\n查询\n核算单票 13 单\nCNY 722.54\n按结算锁定口径展开成本明细\n\t结算单\t出运单\t客户\t收入\t总成本\t退税\t毛利\t毛利率\n\n \n\t\n结算单\n\t\n出运单\n\t\n客户\n\t\n收入\n\t\n总成本\n\t\n退税\n\t\n毛利\n\t\n毛利率\n\n\tFS-AFB6JB\tSP-4UMZYZ\tUIQA530 测试客户 08\tCNY 175.44\tCNY 116.73\tCNY 0.00\tCNY 58.71\t33.5%\n\tFS-BW3R6M\tSP-R3NQK3\tUIQA530 测试客户 11\tCNY 207.00\tCNY 138.90\tCNY 0.00\tCNY 68.10\t32.9%\n\tFS-CPZCHA\tSP-X6TTHZ\tUIQA530 测试客户 13\tCNY 228.14\tCNY 153.78\tCNY 0.00\tCNY 74.36\t32.6%\n\tFS-JCSBSQ\tSP-E3S5WZ\tUIQA530 测试客户 01\tCNY 102.50\tCNY 65.70\tCNY 0.00\tCNY 36.80\t35.9%\n\tFS-JRKXKZ\tSP-HMZF9H\tUIQA530 测试客户 09\tCNY 185.94\tCNY 124.10\tCNY 0.00\tCNY 61.84\t33.3%\n\tFS-P5X7A5\tSP-R7P752\tUIQA530 测试客户 12\tCNY 217.56\tCNY 146.33\tCNY 0.00\tCNY 71.23\t32.7%\n\tFS-PHGV5K\tSP-ZHMZR9\tUIQA530 测试客户 06\tCNY 154.50\tCNY 102.05\tCNY 0.00\tCNY 52.45\t34.0%\n\tFS-PPRJRW\tSP-G8P827\tUIQA530 测试客户 10\tCNY 196.46\tCNY 131.49\tCNY 0.00\tCNY 64.97\t33.1%\n\tFS-PT9QVC\tSP-EC3HG7\tUIQA530 测试客户 04\tCNY 133.64\tCNY 87.45\tCNY 0.00\tCNY 46.19\t34.6%\n\tFS-PTEB7J\tSP-2EFUKA\tUIQA530 测试客户 03\tCNY 123.24\tCNY 80.18\tCNY 0.00\tCNY 43.06\t34.9%\n\tFS-W4RSVR\tSP-MND8H3\tUIQA530 测试客户 05\tCNY 144.06\tCNY 94.74\tCNY 0.00\tCNY 49.32\t34.2%\n\tFS-Y6PZP7\tSP-57E9J4\tUIQA530 测试客户 02\tCNY 112.86\tCNY 72.93\tCNY 0.00\tCNY 39.93\t35.4%\n\tFS-YPAXJB\tSP-DVAZ2K\tUIQA530 测试客户 07\tCNY 164.96\tCNY 109.38\tCNY 0.00\tCNY 55.58\t33.7%\n共 13 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "65",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "新增结算",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "结算单",
+            "出运单",
+            "客户",
+            "结算日",
+            "收入",
+            "采购成本",
+            "退税",
+            "杂费",
+            "合作伙伴费",
+            "手工成本",
+            "毛利",
+            "毛利率",
+            "状态"
+          ],
+          "rows": [
+            "FS-AFB6JB SP-4UMZYZ UIQA530 测试客户 08 2026-12-18 CNY 175.44 CNY 105.23 CNY 0.00 CNY 0.00 CNY 11.50 CNY 0.00 CNY 58.71 33.5% 已锁定",
+            "FS-BW3R6M SP-R3NQK3 UIQA530 测试客户 11 2026-12-18 CNY 207.00 CNY 124.40 CNY 0.00 CNY 0.00 CNY 14.50 CNY 0.00 CNY 68.10 32.9% 已锁定",
+            "FS-CPZCHA SP-X6TTHZ UIQA530 测试客户 13 2026-12-18 CNY 228.14 CNY 137.28 CNY 0.00 CNY 0.00 CNY 16.50 CNY 0.00 CNY 74.36 32.6% 已锁定",
+            "FS-JCSBSQ SP-E3S5WZ UIQA530 测试客户 01 2026-12-18 CNY 102.50 CNY 61.20 CNY 0.00 CNY 0.00 CNY 4.50 CNY 0.00 CNY 36.80 35.9% 已锁定",
+            "FS-JRKXKZ SP-HMZF9H UIQA530 测试客户 09 2026-12-18 CNY 185.94 CNY 111.60 CNY 0.00 CNY 0.00 CNY 12.50 CNY 0.00 CNY 61.84 33.3% 已锁定",
+            "FS-P5X7A5 SP-R7P752 UIQA530 测试客户 12 2026-12-18 CNY 217.56 CNY 130.83 CNY 0.00 CNY 0.00 CNY 15.50 CNY 0.00 CNY 71.23 32.7% 已锁定",
+            "FS-PHGV5K SP-ZHMZR9 UIQA530 测试客户 06 2026-12-18 CNY 154.50 CNY 92.55 CNY 0.00 CNY 0.00 CNY 9.50 CNY 0.00 CNY 52.45 34.0% 已锁定",
+            "FS-PPRJRW SP-G8P827 UIQA530 测试客户 10 2026-12-18 CNY 196.46 CNY 117.99 CNY 0.00 CNY 0.00 CNY 13.50 CNY 0.00 CNY 64.97 33.1% 已锁定",
+            "FS-PT9QVC SP-EC3HG7 UIQA530 测试客户 04 2026-12-18 CNY 133.64 CNY 79.95 CNY 0.00 CNY 0.00 CNY 7.50 CNY 0.00 CNY 46.19 34.6% 已锁定",
+            "FS-PTEB7J SP-2EFUKA UIQA530 测试客户 03 2026-12-18 CNY 123.24 CNY 73.68 CNY 0.00 CNY 0.00 CNY 6.50 CNY 0.00 CNY 43.06 34.9% 已锁定",
+            "FS-W4RSVR SP-MND8H3 UIQA530 测试客户 05 2026-12-18 CNY 144.06 CNY 86.24 CNY 0.00 CNY 0.00 CNY 8.50 CNY 0.00 CNY 49.32 34.2% 已锁定",
+            "FS-Y6PZP7 SP-57E9J4 UIQA530 测试客户 02 2026-12-18 CNY 112.86 CNY 67.43 CNY 0.00 CNY 0.00 CNY 5.50 CNY 0.00 CNY 39.93 35.4% 已锁定",
+            "FS-YPAXJB SP-DVAZ2K UIQA530 测试客户 07 2026-12-18 CNY 164.96 CNY 98.88 CNY 0.00 CNY 0.00 CNY 10.50 CNY 0.00 CNY 55.58 33.7% 已锁定"
+          ],
+          "pager": "共 13 条\n1\n50 条/页",
+          "sorting": 0
+        },
+        {
+          "heads": [
+            "",
+            "结算单",
+            "出运单",
+            "客户",
+            "收入",
+            "总成本",
+            "退税",
+            "毛利",
+            "毛利率"
+          ],
+          "rows": [
+            "FS-AFB6JB SP-4UMZYZ UIQA530 测试客户 08 CNY 175.44 CNY 116.73 CNY 0.00 CNY 58.71 33.5%",
+            "FS-BW3R6M SP-R3NQK3 UIQA530 测试客户 11 CNY 207.00 CNY 138.90 CNY 0.00 CNY 68.10 32.9%",
+            "FS-CPZCHA SP-X6TTHZ UIQA530 测试客户 13 CNY 228.14 CNY 153.78 CNY 0.00 CNY 74.36 32.6%",
+            "FS-JCSBSQ SP-E3S5WZ UIQA530 测试客户 01 CNY 102.50 CNY 65.70 CNY 0.00 CNY 36.80 35.9%",
+            "FS-JRKXKZ SP-HMZF9H UIQA530 测试客户 09 CNY 185.94 CNY 124.10 CNY 0.00 CNY 61.84 33.3%",
+            "FS-P5X7A5 SP-R7P752 UIQA530 测试客户 12 CNY 217.56 CNY 146.33 CNY 0.00 CNY 71.23 32.7%",
+            "FS-PHGV5K SP-ZHMZR9 UIQA530 测试客户 06 CNY 154.50 CNY 102.05 CNY 0.00 CNY 52.45 34.0%",
+            "FS-PPRJRW SP-G8P827 UIQA530 测试客户 10 CNY 196.46 CNY 131.49 CNY 0.00 CNY 64.97 33.1%",
+            "FS-PT9QVC SP-EC3HG7 UIQA530 测试客户 04 CNY 133.64 CNY 87.45 CNY 0.00 CNY 46.19 34.6%",
+            "FS-PTEB7J SP-2EFUKA UIQA530 测试客户 03 CNY 123.24 CNY 80.18 CNY 0.00 CNY 43.06 34.9%",
+            "FS-W4RSVR SP-MND8H3 UIQA530 测试客户 05 CNY 144.06 CNY 94.74 CNY 0.00 CNY 49.32 34.2%",
+            "FS-Y6PZP7 SP-57E9J4 UIQA530 测试客户 02 CNY 112.86 CNY 72.93 CNY 0.00 CNY 39.93 35.4%",
+            "FS-YPAXJB SP-DVAZ2K UIQA530 测试客户 07 CNY 164.96 CNY 109.38 CNY 0.00 CNY 55.58 33.7%"
+          ],
+          "pager": "共 13 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "shot": "screenshots/UIQA532-ST-13-1440.png",
+    "line": "FS-CPZCHA SP-X6TTHZ UIQA530 测试客户 13 2026-12-18 CNY 228.14 CNY 137.28 CNY 0.00 CNY 0.00 CNY 16.50 CNY 0.00 CNY 74.36 32.6% 已锁定",
+    "assigned": "FS-CPZCHA",
+    "done": true
+  },
+  {
+    "i": 13,
+    "code": "EC-QXFJQ8",
+    "token": "UIQA530-EC-14",
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:20:02.637Z",
+    "view": [
+      1440,
+      900
+    ],
+    "route": "/finance/settlement",
+    "form": {
+      "text": "单票结算锁定\n结算单号\n出运单号\nSP-R37WVJ / UIQA530 测试客户 14\n结算日期\n备注\n取消\n锁定结算",
+      "fields": [
+        [
+          "结算单号",
+          null,
+          "",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "出运单号",
+          "出运单号",
+          "settlement-shipment",
+          "search",
+          false,
+          "SP-R37WVJ / UIQA530 测试客户 14"
+        ],
+        [
+          "结算日期",
+          null,
+          "_r_3c_",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "备注",
+          "结算备注",
+          "",
+          "textarea",
+          false,
+          "UIQA532-ST-14 隔离测试，仅预估采购成本和货代费"
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "取消",
+          false,
+          "button"
+        ],
+        [
+          "锁定结算",
+          false,
+          "submit"
+        ]
+      ]
+    },
+    "id": "UIQA532-ST-14",
+    "profit": "77.49",
+    "note": [
+      "已锁定财务结算 FS-EU5M6Z"
+    ],
+    "after": {
+      "route": "/finance/settlement",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n结算核算\n65\n已锁定财务结算 FS-EU5M6Z\n财务结算列表\n结算搜索\n出运单号\n查询\n新增结算\n锁定结算 14 单\nCNY 2,385.04\n毛利 CNY 800.03\n结算单\t出运单\t客户\t结算日\t收入\t采购成本\t退税\t杂费\t合作伙伴费\t手工成本\t毛利\t毛利率\t状态\n\n结算单\n\t\n出运单\n\t\n客户\n\t\n结算日\n\t\n收入\n\t\n采购成本\n\t\n退税\n\t\n杂费\n\t\n合作伙伴费\n\t\n手工成本\n\t\n毛利\n\t\n毛利率\n\t\n状态\n\nFS-AFB6JB\tSP-4UMZYZ\tUIQA530 测试客户 08\t2026-12-18\tCNY 175.44\tCNY 105.23\tCNY 0.00\tCNY 0.00\tCNY 11.50\tCNY 0.00\tCNY 58.71\t33.5%\t已锁定\nFS-BW3R6M\tSP-R3NQK3\tUIQA530 测试客户 11\t2026-12-18\tCNY 207.00\tCNY 124.40\tCNY 0.00\tCNY 0.00\tCNY 14.50\tCNY 0.00\tCNY 68.10\t32.9%\t已锁定\nFS-CPZCHA\tSP-X6TTHZ\tUIQA530 测试客户 13\t2026-12-18\tCNY 228.14\tCNY 137.28\tCNY 0.00\tCNY 0.00\tCNY 16.50\tCNY 0.00\tCNY 74.36\t32.6%\t已锁定\nFS-EU5M6Z\tSP-R37WVJ\tUIQA530 测试客户 14\t2026-12-18\tCNY 238.74\tCNY 143.75\tCNY 0.00\tCNY 0.00\tCNY 17.50\tCNY 0.00\tCNY 77.49\t32.5%\t已锁定\nFS-JCSBSQ\tSP-E3S5WZ\tUIQA530 测试客户 01\t2026-12-18\tCNY 102.50\tCNY 61.20\tCNY 0.00\tCNY 0.00\tCNY 4.50\tCNY 0.00\tCNY 36.80\t35.9%\t已锁定\nFS-JRKXKZ\tSP-HMZF9H\tUIQA530 测试客户 09\t2026-12-18\tCNY 185.94\tCNY 111.60\tCNY 0.00\tCNY 0.00\tCNY 12.50\tCNY 0.00\tCNY 61.84\t33.3%\t已锁定\nFS-P5X7A5\tSP-R7P752\tUIQA530 测试客户 12\t2026-12-18\tCNY 217.56\tCNY 130.83\tCNY 0.00\tCNY 0.00\tCNY 15.50\tCNY 0.00\tCNY 71.23\t32.7%\t已锁定\nFS-PHGV5K\tSP-ZHMZR9\tUIQA530 测试客户 06\t2026-12-18\tCNY 154.50\tCNY 92.55\tCNY 0.00\tCNY 0.00\tCNY 9.50\tCNY 0.00\tCNY 52.45\t34.0%\t已锁定\nFS-PPRJRW\tSP-G8P827\tUIQA530 测试客户 10\t2026-12-18\tCNY 196.46\tCNY 117.99\tCNY 0.00\tCNY 0.00\tCNY 13.50\tCNY 0.00\tCNY 64.97\t33.1%\t已锁定\nFS-PT9QVC\tSP-EC3HG7\tUIQA530 测试客户 04\t2026-12-18\tCNY 133.64\tCNY 79.95\tCNY 0.00\tCNY 0.00\tCNY 7.50\tCNY 0.00\tCNY 46.19\t34.6%\t已锁定\nFS-PTEB7J\tSP-2EFUKA\tUIQA530 测试客户 03\t2026-12-18\tCNY 123.24\tCNY 73.68\tCNY 0.00\tCNY 0.00\tCNY 6.50\tCNY 0.00\tCNY 43.06\t34.9%\t已锁定\nFS-W4RSVR\tSP-MND8H3\tUIQA530 测试客户 05\t2026-12-18\tCNY 144.06\tCNY 86.24\tCNY 0.00\tCNY 0.00\tCNY 8.50\tCNY 0.00\tCNY 49.32\t34.2%\t已锁定\nFS-Y6PZP7\tSP-57E9J4\tUIQA530 测试客户 02\t2026-12-18\tCNY 112.86\tCNY 67.43\tCNY 0.00\tCNY 0.00\tCNY 5.50\tCNY 0.00\tCNY 39.93\t35.4%\t已锁定\nFS-YPAXJB\tSP-DVAZ2K\tUIQA530 测试客户 07\t2026-12-18\tCNY 164.96\tCNY 98.88\tCNY 0.00\tCNY 0.00\tCNY 10.50\tCNY 0.00\tCNY 55.58\t33.7%\t已锁定\n共 14 条\n1\n50 条/页\n利润核算表\n核算搜索\n出运单号\n查询\n核算单票 14 单\nCNY 800.03\n按结算锁定口径展开成本明细\n\t结算单\t出运单\t客户\t收入\t总成本\t退税\t毛利\t毛利率\n\n \n\t\n结算单\n\t\n出运单\n\t\n客户\n\t\n收入\n\t\n总成本\n\t\n退税\n\t\n毛利\n\t\n毛利率\n\n\tFS-AFB6JB\tSP-4UMZYZ\tUIQA530 测试客户 08\tCNY 175.44\tCNY 116.73\tCNY 0.00\tCNY 58.71\t33.5%\n\tFS-BW3R6M\tSP-R3NQK3\tUIQA530 测试客户 11\tCNY 207.00\tCNY 138.90\tCNY 0.00\tCNY 68.10\t32.9%\n\tFS-CPZCHA\tSP-X6TTHZ\tUIQA530 测试客户 13\tCNY 228.14\tCNY 153.78\tCNY 0.00\tCNY 74.36\t32.6%\n\tFS-EU5M6Z\tSP-R37WVJ\tUIQA530 测试客户 14\tCNY 238.74\tCNY 161.25\tCNY 0.00\tCNY 77.49\t32.5%\n\tFS-JCSBSQ\tSP-E3S5WZ\tUIQA530 测试客户 01\tCNY 102.50\tCNY 65.70\tCNY 0.00\tCNY 36.80\t35.9%\n\tFS-JRKXKZ\tSP-HMZF9H\tUIQA530 测试客户 09\tCNY 185.94\tCNY 124.10\tCNY 0.00\tCNY 61.84\t33.3%\n\tFS-P5X7A5\tSP-R7P752\tUIQA530 测试客户 12\tCNY 217.56\tCNY 146.33\tCNY 0.00\tCNY 71.23\t32.7%\n\tFS-PHGV5K\tSP-ZHMZR9\tUIQA530 测试客户 06\tCNY 154.50\tCNY 102.05\tCNY 0.00\tCNY 52.45\t34.0%\n\tFS-PPRJRW\tSP-G8P827\tUIQA530 测试客户 10\tCNY 196.46\tCNY 131.49\tCNY 0.00\tCNY 64.97\t33.1%\n\tFS-PT9QVC\tSP-EC3HG7\tUIQA530 测试客户 04\tCNY 133.64\tCNY 87.45\tCNY 0.00\tCNY 46.19\t34.6%\n\tFS-PTEB7J\tSP-2EFUKA\tUIQA530 测试客户 03\tCNY 123.24\tCNY 80.18\tCNY 0.00\tCNY 43.06\t34.9%\n\tFS-W4RSVR\tSP-MND8H3\tUIQA530 测试客户 05\tCNY 144.06\tCNY 94.74\tCNY 0.00\tCNY 49.32\t34.2%\n\tFS-Y6PZP7\tSP-57E9J4\tUIQA530 测试客户 02\tCNY 112.86\tCNY 72.93\tCNY 0.00\tCNY 39.93\t35.4%\n\tFS-YPAXJB\tSP-DVAZ2K\tUIQA530 测试客户 07\tCNY 164.96\tCNY 109.38\tCNY 0.00\tCNY 55.58\t33.7%\n共 14 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "65",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "新增结算",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "结算单",
+            "出运单",
+            "客户",
+            "结算日",
+            "收入",
+            "采购成本",
+            "退税",
+            "杂费",
+            "合作伙伴费",
+            "手工成本",
+            "毛利",
+            "毛利率",
+            "状态"
+          ],
+          "rows": [
+            "FS-AFB6JB SP-4UMZYZ UIQA530 测试客户 08 2026-12-18 CNY 175.44 CNY 105.23 CNY 0.00 CNY 0.00 CNY 11.50 CNY 0.00 CNY 58.71 33.5% 已锁定",
+            "FS-BW3R6M SP-R3NQK3 UIQA530 测试客户 11 2026-12-18 CNY 207.00 CNY 124.40 CNY 0.00 CNY 0.00 CNY 14.50 CNY 0.00 CNY 68.10 32.9% 已锁定",
+            "FS-CPZCHA SP-X6TTHZ UIQA530 测试客户 13 2026-12-18 CNY 228.14 CNY 137.28 CNY 0.00 CNY 0.00 CNY 16.50 CNY 0.00 CNY 74.36 32.6% 已锁定",
+            "FS-EU5M6Z SP-R37WVJ UIQA530 测试客户 14 2026-12-18 CNY 238.74 CNY 143.75 CNY 0.00 CNY 0.00 CNY 17.50 CNY 0.00 CNY 77.49 32.5% 已锁定",
+            "FS-JCSBSQ SP-E3S5WZ UIQA530 测试客户 01 2026-12-18 CNY 102.50 CNY 61.20 CNY 0.00 CNY 0.00 CNY 4.50 CNY 0.00 CNY 36.80 35.9% 已锁定",
+            "FS-JRKXKZ SP-HMZF9H UIQA530 测试客户 09 2026-12-18 CNY 185.94 CNY 111.60 CNY 0.00 CNY 0.00 CNY 12.50 CNY 0.00 CNY 61.84 33.3% 已锁定",
+            "FS-P5X7A5 SP-R7P752 UIQA530 测试客户 12 2026-12-18 CNY 217.56 CNY 130.83 CNY 0.00 CNY 0.00 CNY 15.50 CNY 0.00 CNY 71.23 32.7% 已锁定",
+            "FS-PHGV5K SP-ZHMZR9 UIQA530 测试客户 06 2026-12-18 CNY 154.50 CNY 92.55 CNY 0.00 CNY 0.00 CNY 9.50 CNY 0.00 CNY 52.45 34.0% 已锁定",
+            "FS-PPRJRW SP-G8P827 UIQA530 测试客户 10 2026-12-18 CNY 196.46 CNY 117.99 CNY 0.00 CNY 0.00 CNY 13.50 CNY 0.00 CNY 64.97 33.1% 已锁定",
+            "FS-PT9QVC SP-EC3HG7 UIQA530 测试客户 04 2026-12-18 CNY 133.64 CNY 79.95 CNY 0.00 CNY 0.00 CNY 7.50 CNY 0.00 CNY 46.19 34.6% 已锁定",
+            "FS-PTEB7J SP-2EFUKA UIQA530 测试客户 03 2026-12-18 CNY 123.24 CNY 73.68 CNY 0.00 CNY 0.00 CNY 6.50 CNY 0.00 CNY 43.06 34.9% 已锁定",
+            "FS-W4RSVR SP-MND8H3 UIQA530 测试客户 05 2026-12-18 CNY 144.06 CNY 86.24 CNY 0.00 CNY 0.00 CNY 8.50 CNY 0.00 CNY 49.32 34.2% 已锁定",
+            "FS-Y6PZP7 SP-57E9J4 UIQA530 测试客户 02 2026-12-18 CNY 112.86 CNY 67.43 CNY 0.00 CNY 0.00 CNY 5.50 CNY 0.00 CNY 39.93 35.4% 已锁定",
+            "FS-YPAXJB SP-DVAZ2K UIQA530 测试客户 07 2026-12-18 CNY 164.96 CNY 98.88 CNY 0.00 CNY 0.00 CNY 10.50 CNY 0.00 CNY 55.58 33.7% 已锁定"
+          ],
+          "pager": "共 14 条\n1\n50 条/页",
+          "sorting": 0
+        },
+        {
+          "heads": [
+            "",
+            "结算单",
+            "出运单",
+            "客户",
+            "收入",
+            "总成本",
+            "退税",
+            "毛利",
+            "毛利率"
+          ],
+          "rows": [
+            "FS-AFB6JB SP-4UMZYZ UIQA530 测试客户 08 CNY 175.44 CNY 116.73 CNY 0.00 CNY 58.71 33.5%",
+            "FS-BW3R6M SP-R3NQK3 UIQA530 测试客户 11 CNY 207.00 CNY 138.90 CNY 0.00 CNY 68.10 32.9%",
+            "FS-CPZCHA SP-X6TTHZ UIQA530 测试客户 13 CNY 228.14 CNY 153.78 CNY 0.00 CNY 74.36 32.6%",
+            "FS-EU5M6Z SP-R37WVJ UIQA530 测试客户 14 CNY 238.74 CNY 161.25 CNY 0.00 CNY 77.49 32.5%",
+            "FS-JCSBSQ SP-E3S5WZ UIQA530 测试客户 01 CNY 102.50 CNY 65.70 CNY 0.00 CNY 36.80 35.9%",
+            "FS-JRKXKZ SP-HMZF9H UIQA530 测试客户 09 CNY 185.94 CNY 124.10 CNY 0.00 CNY 61.84 33.3%",
+            "FS-P5X7A5 SP-R7P752 UIQA530 测试客户 12 CNY 217.56 CNY 146.33 CNY 0.00 CNY 71.23 32.7%",
+            "FS-PHGV5K SP-ZHMZR9 UIQA530 测试客户 06 CNY 154.50 CNY 102.05 CNY 0.00 CNY 52.45 34.0%",
+            "FS-PPRJRW SP-G8P827 UIQA530 测试客户 10 CNY 196.46 CNY 131.49 CNY 0.00 CNY 64.97 33.1%",
+            "FS-PT9QVC SP-EC3HG7 UIQA530 测试客户 04 CNY 133.64 CNY 87.45 CNY 0.00 CNY 46.19 34.6%",
+            "FS-PTEB7J SP-2EFUKA UIQA530 测试客户 03 CNY 123.24 CNY 80.18 CNY 0.00 CNY 43.06 34.9%",
+            "FS-W4RSVR SP-MND8H3 UIQA530 测试客户 05 CNY 144.06 CNY 94.74 CNY 0.00 CNY 49.32 34.2%",
+            "FS-Y6PZP7 SP-57E9J4 UIQA530 测试客户 02 CNY 112.86 CNY 72.93 CNY 0.00 CNY 39.93 35.4%",
+            "FS-YPAXJB SP-DVAZ2K UIQA530 测试客户 07 CNY 164.96 CNY 109.38 CNY 0.00 CNY 55.58 33.7%"
+          ],
+          "pager": "共 14 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "shot": "screenshots/UIQA532-ST-14-1440.png",
+    "line": "FS-EU5M6Z SP-R37WVJ UIQA530 测试客户 14 2026-12-18 CNY 238.74 CNY 143.75 CNY 0.00 CNY 0.00 CNY 17.50 CNY 0.00 CNY 77.49 32.5% 已锁定",
+    "assigned": "FS-EU5M6Z",
+    "done": true
+  },
+  {
+    "i": 14,
+    "code": "EC-858N8K",
+    "token": "UIQA530-EC-15",
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:20:05.003Z",
+    "view": [
+      1440,
+      900
+    ],
+    "route": "/finance/settlement",
+    "form": {
+      "text": "单票结算锁定\n结算单号\n出运单号\nSP-U4482H / UIQA530 测试客户 15\n结算日期\n备注\n取消\n锁定结算",
+      "fields": [
+        [
+          "结算单号",
+          null,
+          "",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "出运单号",
+          "出运单号",
+          "settlement-shipment",
+          "search",
+          false,
+          "SP-U4482H / UIQA530 测试客户 15"
+        ],
+        [
+          "结算日期",
+          null,
+          "_r_3j_",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "备注",
+          "结算备注",
+          "",
+          "textarea",
+          false,
+          "UIQA532-ST-15 隔离测试，仅预估采购成本和货代费"
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "取消",
+          false,
+          "button"
+        ],
+        [
+          "锁定结算",
+          false,
+          "submit"
+        ]
+      ]
+    },
+    "id": "UIQA532-ST-15",
+    "profit": "80.62",
+    "note": [
+      "已锁定财务结算 FS-35523F"
+    ],
+    "after": {
+      "route": "/finance/settlement",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n结算核算\n65\n已锁定财务结算 FS-35523F\n财务结算列表\n结算搜索\n出运单号\n查询\n新增结算\n锁定结算 15 单\nCNY 2,634.40\n毛利 CNY 880.65\n结算单\t出运单\t客户\t结算日\t收入\t采购成本\t退税\t杂费\t合作伙伴费\t手工成本\t毛利\t毛利率\t状态\n\n结算单\n\t\n出运单\n\t\n客户\n\t\n结算日\n\t\n收入\n\t\n采购成本\n\t\n退税\n\t\n杂费\n\t\n合作伙伴费\n\t\n手工成本\n\t\n毛利\n\t\n毛利率\n\t\n状态\n\nFS-35523F\tSP-U4482H\tUIQA530 测试客户 15\t2026-12-18\tCNY 249.36\tCNY 150.24\tCNY 0.00\tCNY 0.00\tCNY 18.50\tCNY 0.00\tCNY 80.62\t32.3%\t已锁定\nFS-AFB6JB\tSP-4UMZYZ\tUIQA530 测试客户 08\t2026-12-18\tCNY 175.44\tCNY 105.23\tCNY 0.00\tCNY 0.00\tCNY 11.50\tCNY 0.00\tCNY 58.71\t33.5%\t已锁定\nFS-BW3R6M\tSP-R3NQK3\tUIQA530 测试客户 11\t2026-12-18\tCNY 207.00\tCNY 124.40\tCNY 0.00\tCNY 0.00\tCNY 14.50\tCNY 0.00\tCNY 68.10\t32.9%\t已锁定\nFS-CPZCHA\tSP-X6TTHZ\tUIQA530 测试客户 13\t2026-12-18\tCNY 228.14\tCNY 137.28\tCNY 0.00\tCNY 0.00\tCNY 16.50\tCNY 0.00\tCNY 74.36\t32.6%\t已锁定\nFS-EU5M6Z\tSP-R37WVJ\tUIQA530 测试客户 14\t2026-12-18\tCNY 238.74\tCNY 143.75\tCNY 0.00\tCNY 0.00\tCNY 17.50\tCNY 0.00\tCNY 77.49\t32.5%\t已锁定\nFS-JCSBSQ\tSP-E3S5WZ\tUIQA530 测试客户 01\t2026-12-18\tCNY 102.50\tCNY 61.20\tCNY 0.00\tCNY 0.00\tCNY 4.50\tCNY 0.00\tCNY 36.80\t35.9%\t已锁定\nFS-JRKXKZ\tSP-HMZF9H\tUIQA530 测试客户 09\t2026-12-18\tCNY 185.94\tCNY 111.60\tCNY 0.00\tCNY 0.00\tCNY 12.50\tCNY 0.00\tCNY 61.84\t33.3%\t已锁定\nFS-P5X7A5\tSP-R7P752\tUIQA530 测试客户 12\t2026-12-18\tCNY 217.56\tCNY 130.83\tCNY 0.00\tCNY 0.00\tCNY 15.50\tCNY 0.00\tCNY 71.23\t32.7%\t已锁定\nFS-PHGV5K\tSP-ZHMZR9\tUIQA530 测试客户 06\t2026-12-18\tCNY 154.50\tCNY 92.55\tCNY 0.00\tCNY 0.00\tCNY 9.50\tCNY 0.00\tCNY 52.45\t34.0%\t已锁定\nFS-PPRJRW\tSP-G8P827\tUIQA530 测试客户 10\t2026-12-18\tCNY 196.46\tCNY 117.99\tCNY 0.00\tCNY 0.00\tCNY 13.50\tCNY 0.00\tCNY 64.97\t33.1%\t已锁定\nFS-PT9QVC\tSP-EC3HG7\tUIQA530 测试客户 04\t2026-12-18\tCNY 133.64\tCNY 79.95\tCNY 0.00\tCNY 0.00\tCNY 7.50\tCNY 0.00\tCNY 46.19\t34.6%\t已锁定\nFS-PTEB7J\tSP-2EFUKA\tUIQA530 测试客户 03\t2026-12-18\tCNY 123.24\tCNY 73.68\tCNY 0.00\tCNY 0.00\tCNY 6.50\tCNY 0.00\tCNY 43.06\t34.9%\t已锁定\nFS-W4RSVR\tSP-MND8H3\tUIQA530 测试客户 05\t2026-12-18\tCNY 144.06\tCNY 86.24\tCNY 0.00\tCNY 0.00\tCNY 8.50\tCNY 0.00\tCNY 49.32\t34.2%\t已锁定\nFS-Y6PZP7\tSP-57E9J4\tUIQA530 测试客户 02\t2026-12-18\tCNY 112.86\tCNY 67.43\tCNY 0.00\tCNY 0.00\tCNY 5.50\tCNY 0.00\tCNY 39.93\t35.4%\t已锁定\nFS-YPAXJB\tSP-DVAZ2K\tUIQA530 测试客户 07\t2026-12-18\tCNY 164.96\tCNY 98.88\tCNY 0.00\tCNY 0.00\tCNY 10.50\tCNY 0.00\tCNY 55.58\t33.7%\t已锁定\n共 15 条\n1\n50 条/页\n利润核算表\n核算搜索\n出运单号\n查询\n核算单票 15 单\nCNY 880.65\n按结算锁定口径展开成本明细\n\t结算单\t出运单\t客户\t收入\t总成本\t退税\t毛利\t毛利率\n\n \n\t\n结算单\n\t\n出运单\n\t\n客户\n\t\n收入\n\t\n总成本\n\t\n退税\n\t\n毛利\n\t\n毛利率\n\n\tFS-35523F\tSP-U4482H\tUIQA530 测试客户 15\tCNY 249.36\tCNY 168.74\tCNY 0.00\tCNY 80.62\t32.3%\n\tFS-AFB6JB\tSP-4UMZYZ\tUIQA530 测试客户 08\tCNY 175.44\tCNY 116.73\tCNY 0.00\tCNY 58.71\t33.5%\n\tFS-BW3R6M\tSP-R3NQK3\tUIQA530 测试客户 11\tCNY 207.00\tCNY 138.90\tCNY 0.00\tCNY 68.10\t32.9%\n\tFS-CPZCHA\tSP-X6TTHZ\tUIQA530 测试客户 13\tCNY 228.14\tCNY 153.78\tCNY 0.00\tCNY 74.36\t32.6%\n\tFS-EU5M6Z\tSP-R37WVJ\tUIQA530 测试客户 14\tCNY 238.74\tCNY 161.25\tCNY 0.00\tCNY 77.49\t32.5%\n\tFS-JCSBSQ\tSP-E3S5WZ\tUIQA530 测试客户 01\tCNY 102.50\tCNY 65.70\tCNY 0.00\tCNY 36.80\t35.9%\n\tFS-JRKXKZ\tSP-HMZF9H\tUIQA530 测试客户 09\tCNY 185.94\tCNY 124.10\tCNY 0.00\tCNY 61.84\t33.3%\n\tFS-P5X7A5\tSP-R7P752\tUIQA530 测试客户 12\tCNY 217.56\tCNY 146.33\tCNY 0.00\tCNY 71.23\t32.7%\n\tFS-PHGV5K\tSP-ZHMZR9\tUIQA530 测试客户 06\tCNY 154.50\tCNY 102.05\tCNY 0.00\tCNY 52.45\t34.0%\n\tFS-PPRJRW\tSP-G8P827\tUIQA530 测试客户 10\tCNY 196.46\tCNY 131.49\tCNY 0.00\tCNY 64.97\t33.1%\n\tFS-PT9QVC\tSP-EC3HG7\tUIQA530 测试客户 04\tCNY 133.64\tCNY 87.45\tCNY 0.00\tCNY 46.19\t34.6%\n\tFS-PTEB7J\tSP-2EFUKA\tUIQA530 测试客户 03\tCNY 123.24\tCNY 80.18\tCNY 0.00\tCNY 43.06\t34.9%\n\tFS-W4RSVR\tSP-MND8H3\tUIQA530 测试客户 05\tCNY 144.06\tCNY 94.74\tCNY 0.00\tCNY 49.32\t34.2%\n\tFS-Y6PZP7\tSP-57E9J4\tUIQA530 测试客户 02\tCNY 112.86\tCNY 72.93\tCNY 0.00\tCNY 39.93\t35.4%\n\tFS-YPAXJB\tSP-DVAZ2K\tUIQA530 测试客户 07\tCNY 164.96\tCNY 109.38\tCNY 0.00\tCNY 55.58\t33.7%\n共 15 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "65",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "新增结算",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "结算单",
+            "出运单",
+            "客户",
+            "结算日",
+            "收入",
+            "采购成本",
+            "退税",
+            "杂费",
+            "合作伙伴费",
+            "手工成本",
+            "毛利",
+            "毛利率",
+            "状态"
+          ],
+          "rows": [
+            "FS-35523F SP-U4482H UIQA530 测试客户 15 2026-12-18 CNY 249.36 CNY 150.24 CNY 0.00 CNY 0.00 CNY 18.50 CNY 0.00 CNY 80.62 32.3% 已锁定",
+            "FS-AFB6JB SP-4UMZYZ UIQA530 测试客户 08 2026-12-18 CNY 175.44 CNY 105.23 CNY 0.00 CNY 0.00 CNY 11.50 CNY 0.00 CNY 58.71 33.5% 已锁定",
+            "FS-BW3R6M SP-R3NQK3 UIQA530 测试客户 11 2026-12-18 CNY 207.00 CNY 124.40 CNY 0.00 CNY 0.00 CNY 14.50 CNY 0.00 CNY 68.10 32.9% 已锁定",
+            "FS-CPZCHA SP-X6TTHZ UIQA530 测试客户 13 2026-12-18 CNY 228.14 CNY 137.28 CNY 0.00 CNY 0.00 CNY 16.50 CNY 0.00 CNY 74.36 32.6% 已锁定",
+            "FS-EU5M6Z SP-R37WVJ UIQA530 测试客户 14 2026-12-18 CNY 238.74 CNY 143.75 CNY 0.00 CNY 0.00 CNY 17.50 CNY 0.00 CNY 77.49 32.5% 已锁定",
+            "FS-JCSBSQ SP-E3S5WZ UIQA530 测试客户 01 2026-12-18 CNY 102.50 CNY 61.20 CNY 0.00 CNY 0.00 CNY 4.50 CNY 0.00 CNY 36.80 35.9% 已锁定",
+            "FS-JRKXKZ SP-HMZF9H UIQA530 测试客户 09 2026-12-18 CNY 185.94 CNY 111.60 CNY 0.00 CNY 0.00 CNY 12.50 CNY 0.00 CNY 61.84 33.3% 已锁定",
+            "FS-P5X7A5 SP-R7P752 UIQA530 测试客户 12 2026-12-18 CNY 217.56 CNY 130.83 CNY 0.00 CNY 0.00 CNY 15.50 CNY 0.00 CNY 71.23 32.7% 已锁定",
+            "FS-PHGV5K SP-ZHMZR9 UIQA530 测试客户 06 2026-12-18 CNY 154.50 CNY 92.55 CNY 0.00 CNY 0.00 CNY 9.50 CNY 0.00 CNY 52.45 34.0% 已锁定",
+            "FS-PPRJRW SP-G8P827 UIQA530 测试客户 10 2026-12-18 CNY 196.46 CNY 117.99 CNY 0.00 CNY 0.00 CNY 13.50 CNY 0.00 CNY 64.97 33.1% 已锁定",
+            "FS-PT9QVC SP-EC3HG7 UIQA530 测试客户 04 2026-12-18 CNY 133.64 CNY 79.95 CNY 0.00 CNY 0.00 CNY 7.50 CNY 0.00 CNY 46.19 34.6% 已锁定",
+            "FS-PTEB7J SP-2EFUKA UIQA530 测试客户 03 2026-12-18 CNY 123.24 CNY 73.68 CNY 0.00 CNY 0.00 CNY 6.50 CNY 0.00 CNY 43.06 34.9% 已锁定",
+            "FS-W4RSVR SP-MND8H3 UIQA530 测试客户 05 2026-12-18 CNY 144.06 CNY 86.24 CNY 0.00 CNY 0.00 CNY 8.50 CNY 0.00 CNY 49.32 34.2% 已锁定",
+            "FS-Y6PZP7 SP-57E9J4 UIQA530 测试客户 02 2026-12-18 CNY 112.86 CNY 67.43 CNY 0.00 CNY 0.00 CNY 5.50 CNY 0.00 CNY 39.93 35.4% 已锁定",
+            "FS-YPAXJB SP-DVAZ2K UIQA530 测试客户 07 2026-12-18 CNY 164.96 CNY 98.88 CNY 0.00 CNY 0.00 CNY 10.50 CNY 0.00 CNY 55.58 33.7% 已锁定"
+          ],
+          "pager": "共 15 条\n1\n50 条/页",
+          "sorting": 0
+        },
+        {
+          "heads": [
+            "",
+            "结算单",
+            "出运单",
+            "客户",
+            "收入",
+            "总成本",
+            "退税",
+            "毛利",
+            "毛利率"
+          ],
+          "rows": [
+            "FS-35523F SP-U4482H UIQA530 测试客户 15 CNY 249.36 CNY 168.74 CNY 0.00 CNY 80.62 32.3%",
+            "FS-AFB6JB SP-4UMZYZ UIQA530 测试客户 08 CNY 175.44 CNY 116.73 CNY 0.00 CNY 58.71 33.5%",
+            "FS-BW3R6M SP-R3NQK3 UIQA530 测试客户 11 CNY 207.00 CNY 138.90 CNY 0.00 CNY 68.10 32.9%",
+            "FS-CPZCHA SP-X6TTHZ UIQA530 测试客户 13 CNY 228.14 CNY 153.78 CNY 0.00 CNY 74.36 32.6%",
+            "FS-EU5M6Z SP-R37WVJ UIQA530 测试客户 14 CNY 238.74 CNY 161.25 CNY 0.00 CNY 77.49 32.5%",
+            "FS-JCSBSQ SP-E3S5WZ UIQA530 测试客户 01 CNY 102.50 CNY 65.70 CNY 0.00 CNY 36.80 35.9%",
+            "FS-JRKXKZ SP-HMZF9H UIQA530 测试客户 09 CNY 185.94 CNY 124.10 CNY 0.00 CNY 61.84 33.3%",
+            "FS-P5X7A5 SP-R7P752 UIQA530 测试客户 12 CNY 217.56 CNY 146.33 CNY 0.00 CNY 71.23 32.7%",
+            "FS-PHGV5K SP-ZHMZR9 UIQA530 测试客户 06 CNY 154.50 CNY 102.05 CNY 0.00 CNY 52.45 34.0%",
+            "FS-PPRJRW SP-G8P827 UIQA530 测试客户 10 CNY 196.46 CNY 131.49 CNY 0.00 CNY 64.97 33.1%",
+            "FS-PT9QVC SP-EC3HG7 UIQA530 测试客户 04 CNY 133.64 CNY 87.45 CNY 0.00 CNY 46.19 34.6%",
+            "FS-PTEB7J SP-2EFUKA UIQA530 测试客户 03 CNY 123.24 CNY 80.18 CNY 0.00 CNY 43.06 34.9%",
+            "FS-W4RSVR SP-MND8H3 UIQA530 测试客户 05 CNY 144.06 CNY 94.74 CNY 0.00 CNY 49.32 34.2%",
+            "FS-Y6PZP7 SP-57E9J4 UIQA530 测试客户 02 CNY 112.86 CNY 72.93 CNY 0.00 CNY 39.93 35.4%",
+            "FS-YPAXJB SP-DVAZ2K UIQA530 测试客户 07 CNY 164.96 CNY 109.38 CNY 0.00 CNY 55.58 33.7%"
+          ],
+          "pager": "共 15 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "shot": "screenshots/UIQA532-ST-15-1440.png",
+    "line": "FS-35523F SP-U4482H UIQA530 测试客户 15 2026-12-18 CNY 249.36 CNY 150.24 CNY 0.00 CNY 0.00 CNY 18.50 CNY 0.00 CNY 80.62 32.3% 已锁定",
+    "assigned": "FS-35523F",
+    "done": true
+  },
+  {
+    "i": 15,
+    "code": "EC-VB2ZHU",
+    "token": "UIQA530-EC-16",
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:20:07.333Z",
+    "view": [
+      1440,
+      900
+    ],
+    "route": "/finance/settlement",
+    "form": {
+      "text": "单票结算锁定\n结算单号\n出运单号\nSP-A75N36 / UIQA530 测试客户 16\n结算日期\n备注\n取消\n锁定结算",
+      "fields": [
+        [
+          "结算单号",
+          null,
+          "",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "出运单号",
+          "出运单号",
+          "settlement-shipment",
+          "search",
+          false,
+          "SP-A75N36 / UIQA530 测试客户 16"
+        ],
+        [
+          "结算日期",
+          null,
+          "_r_3q_",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "备注",
+          "结算备注",
+          "",
+          "textarea",
+          false,
+          "UIQA532-ST-16 隔离测试，仅预估采购成本和货代费"
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "取消",
+          false,
+          "button"
+        ],
+        [
+          "锁定结算",
+          false,
+          "submit"
+        ]
+      ]
+    },
+    "id": "UIQA532-ST-16",
+    "profit": "83.75",
+    "note": [
+      "已锁定财务结算 FS-T2A626"
+    ],
+    "after": {
+      "route": "/finance/settlement",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n结算核算\n65\n已锁定财务结算 FS-T2A626\n财务结算列表\n结算搜索\n出运单号\n查询\n新增结算\n锁定结算 16 单\nCNY 2,894.40\n毛利 CNY 964.40\n结算单\t出运单\t客户\t结算日\t收入\t采购成本\t退税\t杂费\t合作伙伴费\t手工成本\t毛利\t毛利率\t状态\n\n结算单\n\t\n出运单\n\t\n客户\n\t\n结算日\n\t\n收入\n\t\n采购成本\n\t\n退税\n\t\n杂费\n\t\n合作伙伴费\n\t\n手工成本\n\t\n毛利\n\t\n毛利率\n\t\n状态\n\nFS-35523F\tSP-U4482H\tUIQA530 测试客户 15\t2026-12-18\tCNY 249.36\tCNY 150.24\tCNY 0.00\tCNY 0.00\tCNY 18.50\tCNY 0.00\tCNY 80.62\t32.3%\t已锁定\nFS-AFB6JB\tSP-4UMZYZ\tUIQA530 测试客户 08\t2026-12-18\tCNY 175.44\tCNY 105.23\tCNY 0.00\tCNY 0.00\tCNY 11.50\tCNY 0.00\tCNY 58.71\t33.5%\t已锁定\nFS-BW3R6M\tSP-R3NQK3\tUIQA530 测试客户 11\t2026-12-18\tCNY 207.00\tCNY 124.40\tCNY 0.00\tCNY 0.00\tCNY 14.50\tCNY 0.00\tCNY 68.10\t32.9%\t已锁定\nFS-CPZCHA\tSP-X6TTHZ\tUIQA530 测试客户 13\t2026-12-18\tCNY 228.14\tCNY 137.28\tCNY 0.00\tCNY 0.00\tCNY 16.50\tCNY 0.00\tCNY 74.36\t32.6%\t已锁定\nFS-EU5M6Z\tSP-R37WVJ\tUIQA530 测试客户 14\t2026-12-18\tCNY 238.74\tCNY 143.75\tCNY 0.00\tCNY 0.00\tCNY 17.50\tCNY 0.00\tCNY 77.49\t32.5%\t已锁定\nFS-JCSBSQ\tSP-E3S5WZ\tUIQA530 测试客户 01\t2026-12-18\tCNY 102.50\tCNY 61.20\tCNY 0.00\tCNY 0.00\tCNY 4.50\tCNY 0.00\tCNY 36.80\t35.9%\t已锁定\nFS-JRKXKZ\tSP-HMZF9H\tUIQA530 测试客户 09\t2026-12-18\tCNY 185.94\tCNY 111.60\tCNY 0.00\tCNY 0.00\tCNY 12.50\tCNY 0.00\tCNY 61.84\t33.3%\t已锁定\nFS-P5X7A5\tSP-R7P752\tUIQA530 测试客户 12\t2026-12-18\tCNY 217.56\tCNY 130.83\tCNY 0.00\tCNY 0.00\tCNY 15.50\tCNY 0.00\tCNY 71.23\t32.7%\t已锁定\nFS-PHGV5K\tSP-ZHMZR9\tUIQA530 测试客户 06\t2026-12-18\tCNY 154.50\tCNY 92.55\tCNY 0.00\tCNY 0.00\tCNY 9.50\tCNY 0.00\tCNY 52.45\t34.0%\t已锁定\nFS-PPRJRW\tSP-G8P827\tUIQA530 测试客户 10\t2026-12-18\tCNY 196.46\tCNY 117.99\tCNY 0.00\tCNY 0.00\tCNY 13.50\tCNY 0.00\tCNY 64.97\t33.1%\t已锁定\nFS-PT9QVC\tSP-EC3HG7\tUIQA530 测试客户 04\t2026-12-18\tCNY 133.64\tCNY 79.95\tCNY 0.00\tCNY 0.00\tCNY 7.50\tCNY 0.00\tCNY 46.19\t34.6%\t已锁定\nFS-PTEB7J\tSP-2EFUKA\tUIQA530 测试客户 03\t2026-12-18\tCNY 123.24\tCNY 73.68\tCNY 0.00\tCNY 0.00\tCNY 6.50\tCNY 0.00\tCNY 43.06\t34.9%\t已锁定\nFS-T2A626\tSP-A75N36\tUIQA530 测试客户 16\t2026-12-18\tCNY 260.00\tCNY 156.75\tCNY 0.00\tCNY 0.00\tCNY 19.50\tCNY 0.00\tCNY 83.75\t32.2%\t已锁定\nFS-W4RSVR\tSP-MND8H3\tUIQA530 测试客户 05\t2026-12-18\tCNY 144.06\tCNY 86.24\tCNY 0.00\tCNY 0.00\tCNY 8.50\tCNY 0.00\tCNY 49.32\t34.2%\t已锁定\nFS-Y6PZP7\tSP-57E9J4\tUIQA530 测试客户 02\t2026-12-18\tCNY 112.86\tCNY 67.43\tCNY 0.00\tCNY 0.00\tCNY 5.50\tCNY 0.00\tCNY 39.93\t35.4%\t已锁定\nFS-YPAXJB\tSP-DVAZ2K\tUIQA530 测试客户 07\t2026-12-18\tCNY 164.96\tCNY 98.88\tCNY 0.00\tCNY 0.00\tCNY 10.50\tCNY 0.00\tCNY 55.58\t33.7%\t已锁定\n共 16 条\n1\n50 条/页\n利润核算表\n核算搜索\n出运单号\n查询\n核算单票 16 单\nCNY 964.40\n按结算锁定口径展开成本明细\n\t结算单\t出运单\t客户\t收入\t总成本\t退税\t毛利\t毛利率\n\n \n\t\n结算单\n\t\n出运单\n\t\n客户\n\t\n收入\n\t\n总成本\n\t\n退税\n\t\n毛利\n\t\n毛利率\n\n\tFS-35523F\tSP-U4482H\tUIQA530 测试客户 15\tCNY 249.36\tCNY 168.74\tCNY 0.00\tCNY 80.62\t32.3%\n\tFS-AFB6JB\tSP-4UMZYZ\tUIQA530 测试客户 08\tCNY 175.44\tCNY 116.73\tCNY 0.00\tCNY 58.71\t33.5%\n\tFS-BW3R6M\tSP-R3NQK3\tUIQA530 测试客户 11\tCNY 207.00\tCNY 138.90\tCNY 0.00\tCNY 68.10\t32.9%\n\tFS-CPZCHA\tSP-X6TTHZ\tUIQA530 测试客户 13\tCNY 228.14\tCNY 153.78\tCNY 0.00\tCNY 74.36\t32.6%\n\tFS-EU5M6Z\tSP-R37WVJ\tUIQA530 测试客户 14\tCNY 238.74\tCNY 161.25\tCNY 0.00\tCNY 77.49\t32.5%\n\tFS-JCSBSQ\tSP-E3S5WZ\tUIQA530 测试客户 01\tCNY 102.50\tCNY 65.70\tCNY 0.00\tCNY 36.80\t35.9%\n\tFS-JRKXKZ\tSP-HMZF9H\tUIQA530 测试客户 09\tCNY 185.94\tCNY 124.10\tCNY 0.00\tCNY 61.84\t33.3%\n\tFS-P5X7A5\tSP-R7P752\tUIQA530 测试客户 12\tCNY 217.56\tCNY 146.33\tCNY 0.00\tCNY 71.23\t32.7%\n\tFS-PHGV5K\tSP-ZHMZR9\tUIQA530 测试客户 06\tCNY 154.50\tCNY 102.05\tCNY 0.00\tCNY 52.45\t34.0%\n\tFS-PPRJRW\tSP-G8P827\tUIQA530 测试客户 10\tCNY 196.46\tCNY 131.49\tCNY 0.00\tCNY 64.97\t33.1%\n\tFS-PT9QVC\tSP-EC3HG7\tUIQA530 测试客户 04\tCNY 133.64\tCNY 87.45\tCNY 0.00\tCNY 46.19\t34.6%\n\tFS-PTEB7J\tSP-2EFUKA\tUIQA530 测试客户 03\tCNY 123.24\tCNY 80.18\tCNY 0.00\tCNY 43.06\t34.9%\n\tFS-T2A626\tSP-A75N36\tUIQA530 测试客户 16\tCNY 260.00\tCNY 176.25\tCNY 0.00\tCNY 83.75\t32.2%\n\tFS-W4RSVR\tSP-MND8H3\tUIQA530 测试客户 05\tCNY 144.06\tCNY 94.74\tCNY 0.00\tCNY 49.32\t34.2%\n\tFS-Y6PZP7\tSP-57E9J4\tUIQA530 测试客户 02\tCNY 112.86\tCNY 72.93\tCNY 0.00\tCNY 39.93\t35.4%\n\tFS-YPAXJB\tSP-DVAZ2K\tUIQA530 测试客户 07\tCNY 164.96\tCNY 109.38\tCNY 0.00\tCNY 55.58\t33.7%\n共 16 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "65",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "新增结算",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "结算单",
+            "出运单",
+            "客户",
+            "结算日",
+            "收入",
+            "采购成本",
+            "退税",
+            "杂费",
+            "合作伙伴费",
+            "手工成本",
+            "毛利",
+            "毛利率",
+            "状态"
+          ],
+          "rows": [
+            "FS-35523F SP-U4482H UIQA530 测试客户 15 2026-12-18 CNY 249.36 CNY 150.24 CNY 0.00 CNY 0.00 CNY 18.50 CNY 0.00 CNY 80.62 32.3% 已锁定",
+            "FS-AFB6JB SP-4UMZYZ UIQA530 测试客户 08 2026-12-18 CNY 175.44 CNY 105.23 CNY 0.00 CNY 0.00 CNY 11.50 CNY 0.00 CNY 58.71 33.5% 已锁定",
+            "FS-BW3R6M SP-R3NQK3 UIQA530 测试客户 11 2026-12-18 CNY 207.00 CNY 124.40 CNY 0.00 CNY 0.00 CNY 14.50 CNY 0.00 CNY 68.10 32.9% 已锁定",
+            "FS-CPZCHA SP-X6TTHZ UIQA530 测试客户 13 2026-12-18 CNY 228.14 CNY 137.28 CNY 0.00 CNY 0.00 CNY 16.50 CNY 0.00 CNY 74.36 32.6% 已锁定",
+            "FS-EU5M6Z SP-R37WVJ UIQA530 测试客户 14 2026-12-18 CNY 238.74 CNY 143.75 CNY 0.00 CNY 0.00 CNY 17.50 CNY 0.00 CNY 77.49 32.5% 已锁定",
+            "FS-JCSBSQ SP-E3S5WZ UIQA530 测试客户 01 2026-12-18 CNY 102.50 CNY 61.20 CNY 0.00 CNY 0.00 CNY 4.50 CNY 0.00 CNY 36.80 35.9% 已锁定",
+            "FS-JRKXKZ SP-HMZF9H UIQA530 测试客户 09 2026-12-18 CNY 185.94 CNY 111.60 CNY 0.00 CNY 0.00 CNY 12.50 CNY 0.00 CNY 61.84 33.3% 已锁定",
+            "FS-P5X7A5 SP-R7P752 UIQA530 测试客户 12 2026-12-18 CNY 217.56 CNY 130.83 CNY 0.00 CNY 0.00 CNY 15.50 CNY 0.00 CNY 71.23 32.7% 已锁定",
+            "FS-PHGV5K SP-ZHMZR9 UIQA530 测试客户 06 2026-12-18 CNY 154.50 CNY 92.55 CNY 0.00 CNY 0.00 CNY 9.50 CNY 0.00 CNY 52.45 34.0% 已锁定",
+            "FS-PPRJRW SP-G8P827 UIQA530 测试客户 10 2026-12-18 CNY 196.46 CNY 117.99 CNY 0.00 CNY 0.00 CNY 13.50 CNY 0.00 CNY 64.97 33.1% 已锁定",
+            "FS-PT9QVC SP-EC3HG7 UIQA530 测试客户 04 2026-12-18 CNY 133.64 CNY 79.95 CNY 0.00 CNY 0.00 CNY 7.50 CNY 0.00 CNY 46.19 34.6% 已锁定",
+            "FS-PTEB7J SP-2EFUKA UIQA530 测试客户 03 2026-12-18 CNY 123.24 CNY 73.68 CNY 0.00 CNY 0.00 CNY 6.50 CNY 0.00 CNY 43.06 34.9% 已锁定",
+            "FS-T2A626 SP-A75N36 UIQA530 测试客户 16 2026-12-18 CNY 260.00 CNY 156.75 CNY 0.00 CNY 0.00 CNY 19.50 CNY 0.00 CNY 83.75 32.2% 已锁定",
+            "FS-W4RSVR SP-MND8H3 UIQA530 测试客户 05 2026-12-18 CNY 144.06 CNY 86.24 CNY 0.00 CNY 0.00 CNY 8.50 CNY 0.00 CNY 49.32 34.2% 已锁定",
+            "FS-Y6PZP7 SP-57E9J4 UIQA530 测试客户 02 2026-12-18 CNY 112.86 CNY 67.43 CNY 0.00 CNY 0.00 CNY 5.50 CNY 0.00 CNY 39.93 35.4% 已锁定",
+            "FS-YPAXJB SP-DVAZ2K UIQA530 测试客户 07 2026-12-18 CNY 164.96 CNY 98.88 CNY 0.00 CNY 0.00 CNY 10.50 CNY 0.00 CNY 55.58 33.7% 已锁定"
+          ],
+          "pager": "共 16 条\n1\n50 条/页",
+          "sorting": 0
+        },
+        {
+          "heads": [
+            "",
+            "结算单",
+            "出运单",
+            "客户",
+            "收入",
+            "总成本",
+            "退税",
+            "毛利",
+            "毛利率"
+          ],
+          "rows": [
+            "FS-35523F SP-U4482H UIQA530 测试客户 15 CNY 249.36 CNY 168.74 CNY 0.00 CNY 80.62 32.3%",
+            "FS-AFB6JB SP-4UMZYZ UIQA530 测试客户 08 CNY 175.44 CNY 116.73 CNY 0.00 CNY 58.71 33.5%",
+            "FS-BW3R6M SP-R3NQK3 UIQA530 测试客户 11 CNY 207.00 CNY 138.90 CNY 0.00 CNY 68.10 32.9%",
+            "FS-CPZCHA SP-X6TTHZ UIQA530 测试客户 13 CNY 228.14 CNY 153.78 CNY 0.00 CNY 74.36 32.6%",
+            "FS-EU5M6Z SP-R37WVJ UIQA530 测试客户 14 CNY 238.74 CNY 161.25 CNY 0.00 CNY 77.49 32.5%",
+            "FS-JCSBSQ SP-E3S5WZ UIQA530 测试客户 01 CNY 102.50 CNY 65.70 CNY 0.00 CNY 36.80 35.9%",
+            "FS-JRKXKZ SP-HMZF9H UIQA530 测试客户 09 CNY 185.94 CNY 124.10 CNY 0.00 CNY 61.84 33.3%",
+            "FS-P5X7A5 SP-R7P752 UIQA530 测试客户 12 CNY 217.56 CNY 146.33 CNY 0.00 CNY 71.23 32.7%",
+            "FS-PHGV5K SP-ZHMZR9 UIQA530 测试客户 06 CNY 154.50 CNY 102.05 CNY 0.00 CNY 52.45 34.0%",
+            "FS-PPRJRW SP-G8P827 UIQA530 测试客户 10 CNY 196.46 CNY 131.49 CNY 0.00 CNY 64.97 33.1%",
+            "FS-PT9QVC SP-EC3HG7 UIQA530 测试客户 04 CNY 133.64 CNY 87.45 CNY 0.00 CNY 46.19 34.6%",
+            "FS-PTEB7J SP-2EFUKA UIQA530 测试客户 03 CNY 123.24 CNY 80.18 CNY 0.00 CNY 43.06 34.9%",
+            "FS-T2A626 SP-A75N36 UIQA530 测试客户 16 CNY 260.00 CNY 176.25 CNY 0.00 CNY 83.75 32.2%",
+            "FS-W4RSVR SP-MND8H3 UIQA530 测试客户 05 CNY 144.06 CNY 94.74 CNY 0.00 CNY 49.32 34.2%",
+            "FS-Y6PZP7 SP-57E9J4 UIQA530 测试客户 02 CNY 112.86 CNY 72.93 CNY 0.00 CNY 39.93 35.4%",
+            "FS-YPAXJB SP-DVAZ2K UIQA530 测试客户 07 CNY 164.96 CNY 109.38 CNY 0.00 CNY 55.58 33.7%"
+          ],
+          "pager": "共 16 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "shot": "screenshots/UIQA532-ST-16-1440.png",
+    "line": "FS-T2A626 SP-A75N36 UIQA530 测试客户 16 2026-12-18 CNY 260.00 CNY 156.75 CNY 0.00 CNY 0.00 CNY 19.50 CNY 0.00 CNY 83.75 32.2% 已锁定",
+    "assigned": "FS-T2A626",
+    "done": true
+  },
+  {
+    "i": 16,
+    "code": "EC-2FPFG8",
+    "token": "UIQA530-EC-17",
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:20:09.734Z",
+    "view": [
+      1440,
+      900
+    ],
+    "route": "/finance/settlement",
+    "form": {
+      "text": "单票结算锁定\n结算单号\n出运单号\nSP-JA8WMC / UIQA530 测试客户 17\n结算日期\n备注\n取消\n锁定结算",
+      "fields": [
+        [
+          "结算单号",
+          null,
+          "",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "出运单号",
+          "出运单号",
+          "settlement-shipment",
+          "search",
+          false,
+          "SP-JA8WMC / UIQA530 测试客户 17"
+        ],
+        [
+          "结算日期",
+          null,
+          "_r_41_",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "备注",
+          "结算备注",
+          "",
+          "textarea",
+          false,
+          "UIQA532-ST-17 隔离测试，仅预估采购成本和货代费"
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "取消",
+          false,
+          "button"
+        ],
+        [
+          "锁定结算",
+          false,
+          "submit"
+        ]
+      ]
+    },
+    "id": "UIQA532-ST-17",
+    "profit": "86.88",
+    "note": [
+      "已锁定财务结算 FS-N44P22"
+    ],
+    "after": {
+      "route": "/finance/settlement",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n结算核算\n65\n已锁定财务结算 FS-N44P22\n财务结算列表\n结算搜索\n出运单号\n查询\n新增结算\n锁定结算 17 单\nCNY 3,165.06\n毛利 CNY 1,051.28\n结算单\t出运单\t客户\t结算日\t收入\t采购成本\t退税\t杂费\t合作伙伴费\t手工成本\t毛利\t毛利率\t状态\n\n结算单\n\t\n出运单\n\t\n客户\n\t\n结算日\n\t\n收入\n\t\n采购成本\n\t\n退税\n\t\n杂费\n\t\n合作伙伴费\n\t\n手工成本\n\t\n毛利\n\t\n毛利率\n\t\n状态\n\nFS-35523F\tSP-U4482H\tUIQA530 测试客户 15\t2026-12-18\tCNY 249.36\tCNY 150.24\tCNY 0.00\tCNY 0.00\tCNY 18.50\tCNY 0.00\tCNY 80.62\t32.3%\t已锁定\nFS-AFB6JB\tSP-4UMZYZ\tUIQA530 测试客户 08\t2026-12-18\tCNY 175.44\tCNY 105.23\tCNY 0.00\tCNY 0.00\tCNY 11.50\tCNY 0.00\tCNY 58.71\t33.5%\t已锁定\nFS-BW3R6M\tSP-R3NQK3\tUIQA530 测试客户 11\t2026-12-18\tCNY 207.00\tCNY 124.40\tCNY 0.00\tCNY 0.00\tCNY 14.50\tCNY 0.00\tCNY 68.10\t32.9%\t已锁定\nFS-CPZCHA\tSP-X6TTHZ\tUIQA530 测试客户 13\t2026-12-18\tCNY 228.14\tCNY 137.28\tCNY 0.00\tCNY 0.00\tCNY 16.50\tCNY 0.00\tCNY 74.36\t32.6%\t已锁定\nFS-EU5M6Z\tSP-R37WVJ\tUIQA530 测试客户 14\t2026-12-18\tCNY 238.74\tCNY 143.75\tCNY 0.00\tCNY 0.00\tCNY 17.50\tCNY 0.00\tCNY 77.49\t32.5%\t已锁定\nFS-JCSBSQ\tSP-E3S5WZ\tUIQA530 测试客户 01\t2026-12-18\tCNY 102.50\tCNY 61.20\tCNY 0.00\tCNY 0.00\tCNY 4.50\tCNY 0.00\tCNY 36.80\t35.9%\t已锁定\nFS-JRKXKZ\tSP-HMZF9H\tUIQA530 测试客户 09\t2026-12-18\tCNY 185.94\tCNY 111.60\tCNY 0.00\tCNY 0.00\tCNY 12.50\tCNY 0.00\tCNY 61.84\t33.3%\t已锁定\nFS-N44P22\tSP-JA8WMC\tUIQA530 测试客户 17\t2026-12-18\tCNY 270.66\tCNY 163.28\tCNY 0.00\tCNY 0.00\tCNY 20.50\tCNY 0.00\tCNY 86.88\t32.1%\t已锁定\nFS-P5X7A5\tSP-R7P752\tUIQA530 测试客户 12\t2026-12-18\tCNY 217.56\tCNY 130.83\tCNY 0.00\tCNY 0.00\tCNY 15.50\tCNY 0.00\tCNY 71.23\t32.7%\t已锁定\nFS-PHGV5K\tSP-ZHMZR9\tUIQA530 测试客户 06\t2026-12-18\tCNY 154.50\tCNY 92.55\tCNY 0.00\tCNY 0.00\tCNY 9.50\tCNY 0.00\tCNY 52.45\t34.0%\t已锁定\nFS-PPRJRW\tSP-G8P827\tUIQA530 测试客户 10\t2026-12-18\tCNY 196.46\tCNY 117.99\tCNY 0.00\tCNY 0.00\tCNY 13.50\tCNY 0.00\tCNY 64.97\t33.1%\t已锁定\nFS-PT9QVC\tSP-EC3HG7\tUIQA530 测试客户 04\t2026-12-18\tCNY 133.64\tCNY 79.95\tCNY 0.00\tCNY 0.00\tCNY 7.50\tCNY 0.00\tCNY 46.19\t34.6%\t已锁定\nFS-PTEB7J\tSP-2EFUKA\tUIQA530 测试客户 03\t2026-12-18\tCNY 123.24\tCNY 73.68\tCNY 0.00\tCNY 0.00\tCNY 6.50\tCNY 0.00\tCNY 43.06\t34.9%\t已锁定\nFS-T2A626\tSP-A75N36\tUIQA530 测试客户 16\t2026-12-18\tCNY 260.00\tCNY 156.75\tCNY 0.00\tCNY 0.00\tCNY 19.50\tCNY 0.00\tCNY 83.75\t32.2%\t已锁定\nFS-W4RSVR\tSP-MND8H3\tUIQA530 测试客户 05\t2026-12-18\tCNY 144.06\tCNY 86.24\tCNY 0.00\tCNY 0.00\tCNY 8.50\tCNY 0.00\tCNY 49.32\t34.2%\t已锁定\nFS-Y6PZP7\tSP-57E9J4\tUIQA530 测试客户 02\t2026-12-18\tCNY 112.86\tCNY 67.43\tCNY 0.00\tCNY 0.00\tCNY 5.50\tCNY 0.00\tCNY 39.93\t35.4%\t已锁定\nFS-YPAXJB\tSP-DVAZ2K\tUIQA530 测试客户 07\t2026-12-18\tCNY 164.96\tCNY 98.88\tCNY 0.00\tCNY 0.00\tCNY 10.50\tCNY 0.00\tCNY 55.58\t33.7%\t已锁定\n共 17 条\n1\n50 条/页\n利润核算表\n核算搜索\n出运单号\n查询\n核算单票 17 单\nCNY 1,051.28\n按结算锁定口径展开成本明细\n\t结算单\t出运单\t客户\t收入\t总成本\t退税\t毛利\t毛利率\n\n \n\t\n结算单\n\t\n出运单\n\t\n客户\n\t\n收入\n\t\n总成本\n\t\n退税\n\t\n毛利\n\t\n毛利率\n\n\tFS-35523F\tSP-U4482H\tUIQA530 测试客户 15\tCNY 249.36\tCNY 168.74\tCNY 0.00\tCNY 80.62\t32.3%\n\tFS-AFB6JB\tSP-4UMZYZ\tUIQA530 测试客户 08\tCNY 175.44\tCNY 116.73\tCNY 0.00\tCNY 58.71\t33.5%\n\tFS-BW3R6M\tSP-R3NQK3\tUIQA530 测试客户 11\tCNY 207.00\tCNY 138.90\tCNY 0.00\tCNY 68.10\t32.9%\n\tFS-CPZCHA\tSP-X6TTHZ\tUIQA530 测试客户 13\tCNY 228.14\tCNY 153.78\tCNY 0.00\tCNY 74.36\t32.6%\n\tFS-EU5M6Z\tSP-R37WVJ\tUIQA530 测试客户 14\tCNY 238.74\tCNY 161.25\tCNY 0.00\tCNY 77.49\t32.5%\n\tFS-JCSBSQ\tSP-E3S5WZ\tUIQA530 测试客户 01\tCNY 102.50\tCNY 65.70\tCNY 0.00\tCNY 36.80\t35.9%\n\tFS-JRKXKZ\tSP-HMZF9H\tUIQA530 测试客户 09\tCNY 185.94\tCNY 124.10\tCNY 0.00\tCNY 61.84\t33.3%\n\tFS-N44P22\tSP-JA8WMC\tUIQA530 测试客户 17\tCNY 270.66\tCNY 183.78\tCNY 0.00\tCNY 86.88\t32.1%\n\tFS-P5X7A5\tSP-R7P752\tUIQA530 测试客户 12\tCNY 217.56\tCNY 146.33\tCNY 0.00\tCNY 71.23\t32.7%\n\tFS-PHGV5K\tSP-ZHMZR9\tUIQA530 测试客户 06\tCNY 154.50\tCNY 102.05\tCNY 0.00\tCNY 52.45\t34.0%\n\tFS-PPRJRW\tSP-G8P827\tUIQA530 测试客户 10\tCNY 196.46\tCNY 131.49\tCNY 0.00\tCNY 64.97\t33.1%\n\tFS-PT9QVC\tSP-EC3HG7\tUIQA530 测试客户 04\tCNY 133.64\tCNY 87.45\tCNY 0.00\tCNY 46.19\t34.6%\n\tFS-PTEB7J\tSP-2EFUKA\tUIQA530 测试客户 03\tCNY 123.24\tCNY 80.18\tCNY 0.00\tCNY 43.06\t34.9%\n\tFS-T2A626\tSP-A75N36\tUIQA530 测试客户 16\tCNY 260.00\tCNY 176.25\tCNY 0.00\tCNY 83.75\t32.2%\n\tFS-W4RSVR\tSP-MND8H3\tUIQA530 测试客户 05\tCNY 144.06\tCNY 94.74\tCNY 0.00\tCNY 49.32\t34.2%\n\tFS-Y6PZP7\tSP-57E9J4\tUIQA530 测试客户 02\tCNY 112.86\tCNY 72.93\tCNY 0.00\tCNY 39.93\t35.4%\n\tFS-YPAXJB\tSP-DVAZ2K\tUIQA530 测试客户 07\tCNY 164.96\tCNY 109.38\tCNY 0.00\tCNY 55.58\t33.7%\n共 17 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "65",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "新增结算",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "结算单",
+            "出运单",
+            "客户",
+            "结算日",
+            "收入",
+            "采购成本",
+            "退税",
+            "杂费",
+            "合作伙伴费",
+            "手工成本",
+            "毛利",
+            "毛利率",
+            "状态"
+          ],
+          "rows": [
+            "FS-35523F SP-U4482H UIQA530 测试客户 15 2026-12-18 CNY 249.36 CNY 150.24 CNY 0.00 CNY 0.00 CNY 18.50 CNY 0.00 CNY 80.62 32.3% 已锁定",
+            "FS-AFB6JB SP-4UMZYZ UIQA530 测试客户 08 2026-12-18 CNY 175.44 CNY 105.23 CNY 0.00 CNY 0.00 CNY 11.50 CNY 0.00 CNY 58.71 33.5% 已锁定",
+            "FS-BW3R6M SP-R3NQK3 UIQA530 测试客户 11 2026-12-18 CNY 207.00 CNY 124.40 CNY 0.00 CNY 0.00 CNY 14.50 CNY 0.00 CNY 68.10 32.9% 已锁定",
+            "FS-CPZCHA SP-X6TTHZ UIQA530 测试客户 13 2026-12-18 CNY 228.14 CNY 137.28 CNY 0.00 CNY 0.00 CNY 16.50 CNY 0.00 CNY 74.36 32.6% 已锁定",
+            "FS-EU5M6Z SP-R37WVJ UIQA530 测试客户 14 2026-12-18 CNY 238.74 CNY 143.75 CNY 0.00 CNY 0.00 CNY 17.50 CNY 0.00 CNY 77.49 32.5% 已锁定",
+            "FS-JCSBSQ SP-E3S5WZ UIQA530 测试客户 01 2026-12-18 CNY 102.50 CNY 61.20 CNY 0.00 CNY 0.00 CNY 4.50 CNY 0.00 CNY 36.80 35.9% 已锁定",
+            "FS-JRKXKZ SP-HMZF9H UIQA530 测试客户 09 2026-12-18 CNY 185.94 CNY 111.60 CNY 0.00 CNY 0.00 CNY 12.50 CNY 0.00 CNY 61.84 33.3% 已锁定",
+            "FS-N44P22 SP-JA8WMC UIQA530 测试客户 17 2026-12-18 CNY 270.66 CNY 163.28 CNY 0.00 CNY 0.00 CNY 20.50 CNY 0.00 CNY 86.88 32.1% 已锁定",
+            "FS-P5X7A5 SP-R7P752 UIQA530 测试客户 12 2026-12-18 CNY 217.56 CNY 130.83 CNY 0.00 CNY 0.00 CNY 15.50 CNY 0.00 CNY 71.23 32.7% 已锁定",
+            "FS-PHGV5K SP-ZHMZR9 UIQA530 测试客户 06 2026-12-18 CNY 154.50 CNY 92.55 CNY 0.00 CNY 0.00 CNY 9.50 CNY 0.00 CNY 52.45 34.0% 已锁定",
+            "FS-PPRJRW SP-G8P827 UIQA530 测试客户 10 2026-12-18 CNY 196.46 CNY 117.99 CNY 0.00 CNY 0.00 CNY 13.50 CNY 0.00 CNY 64.97 33.1% 已锁定",
+            "FS-PT9QVC SP-EC3HG7 UIQA530 测试客户 04 2026-12-18 CNY 133.64 CNY 79.95 CNY 0.00 CNY 0.00 CNY 7.50 CNY 0.00 CNY 46.19 34.6% 已锁定",
+            "FS-PTEB7J SP-2EFUKA UIQA530 测试客户 03 2026-12-18 CNY 123.24 CNY 73.68 CNY 0.00 CNY 0.00 CNY 6.50 CNY 0.00 CNY 43.06 34.9% 已锁定",
+            "FS-T2A626 SP-A75N36 UIQA530 测试客户 16 2026-12-18 CNY 260.00 CNY 156.75 CNY 0.00 CNY 0.00 CNY 19.50 CNY 0.00 CNY 83.75 32.2% 已锁定",
+            "FS-W4RSVR SP-MND8H3 UIQA530 测试客户 05 2026-12-18 CNY 144.06 CNY 86.24 CNY 0.00 CNY 0.00 CNY 8.50 CNY 0.00 CNY 49.32 34.2% 已锁定",
+            "FS-Y6PZP7 SP-57E9J4 UIQA530 测试客户 02 2026-12-18 CNY 112.86 CNY 67.43 CNY 0.00 CNY 0.00 CNY 5.50 CNY 0.00 CNY 39.93 35.4% 已锁定",
+            "FS-YPAXJB SP-DVAZ2K UIQA530 测试客户 07 2026-12-18 CNY 164.96 CNY 98.88 CNY 0.00 CNY 0.00 CNY 10.50 CNY 0.00 CNY 55.58 33.7% 已锁定"
+          ],
+          "pager": "共 17 条\n1\n50 条/页",
+          "sorting": 0
+        },
+        {
+          "heads": [
+            "",
+            "结算单",
+            "出运单",
+            "客户",
+            "收入",
+            "总成本",
+            "退税",
+            "毛利",
+            "毛利率"
+          ],
+          "rows": [
+            "FS-35523F SP-U4482H UIQA530 测试客户 15 CNY 249.36 CNY 168.74 CNY 0.00 CNY 80.62 32.3%",
+            "FS-AFB6JB SP-4UMZYZ UIQA530 测试客户 08 CNY 175.44 CNY 116.73 CNY 0.00 CNY 58.71 33.5%",
+            "FS-BW3R6M SP-R3NQK3 UIQA530 测试客户 11 CNY 207.00 CNY 138.90 CNY 0.00 CNY 68.10 32.9%",
+            "FS-CPZCHA SP-X6TTHZ UIQA530 测试客户 13 CNY 228.14 CNY 153.78 CNY 0.00 CNY 74.36 32.6%",
+            "FS-EU5M6Z SP-R37WVJ UIQA530 测试客户 14 CNY 238.74 CNY 161.25 CNY 0.00 CNY 77.49 32.5%",
+            "FS-JCSBSQ SP-E3S5WZ UIQA530 测试客户 01 CNY 102.50 CNY 65.70 CNY 0.00 CNY 36.80 35.9%",
+            "FS-JRKXKZ SP-HMZF9H UIQA530 测试客户 09 CNY 185.94 CNY 124.10 CNY 0.00 CNY 61.84 33.3%",
+            "FS-N44P22 SP-JA8WMC UIQA530 测试客户 17 CNY 270.66 CNY 183.78 CNY 0.00 CNY 86.88 32.1%",
+            "FS-P5X7A5 SP-R7P752 UIQA530 测试客户 12 CNY 217.56 CNY 146.33 CNY 0.00 CNY 71.23 32.7%",
+            "FS-PHGV5K SP-ZHMZR9 UIQA530 测试客户 06 CNY 154.50 CNY 102.05 CNY 0.00 CNY 52.45 34.0%",
+            "FS-PPRJRW SP-G8P827 UIQA530 测试客户 10 CNY 196.46 CNY 131.49 CNY 0.00 CNY 64.97 33.1%",
+            "FS-PT9QVC SP-EC3HG7 UIQA530 测试客户 04 CNY 133.64 CNY 87.45 CNY 0.00 CNY 46.19 34.6%",
+            "FS-PTEB7J SP-2EFUKA UIQA530 测试客户 03 CNY 123.24 CNY 80.18 CNY 0.00 CNY 43.06 34.9%",
+            "FS-T2A626 SP-A75N36 UIQA530 测试客户 16 CNY 260.00 CNY 176.25 CNY 0.00 CNY 83.75 32.2%",
+            "FS-W4RSVR SP-MND8H3 UIQA530 测试客户 05 CNY 144.06 CNY 94.74 CNY 0.00 CNY 49.32 34.2%",
+            "FS-Y6PZP7 SP-57E9J4 UIQA530 测试客户 02 CNY 112.86 CNY 72.93 CNY 0.00 CNY 39.93 35.4%",
+            "FS-YPAXJB SP-DVAZ2K UIQA530 测试客户 07 CNY 164.96 CNY 109.38 CNY 0.00 CNY 55.58 33.7%"
+          ],
+          "pager": "共 17 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "shot": "screenshots/UIQA532-ST-17-1440.png",
+    "line": "FS-N44P22 SP-JA8WMC UIQA530 测试客户 17 2026-12-18 CNY 270.66 CNY 163.28 CNY 0.00 CNY 0.00 CNY 20.50 CNY 0.00 CNY 86.88 32.1% 已锁定",
+    "assigned": "FS-N44P22",
+    "done": true
+  },
+  {
+    "i": 17,
+    "code": "EC-FYT9VS",
+    "token": "UIQA530-EC-18",
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:20:12.089Z",
+    "view": [
+      1440,
+      900
+    ],
+    "route": "/finance/settlement",
+    "form": {
+      "text": "单票结算锁定\n结算单号\n出运单号\nSP-YWMCP6 / UIQA530 测试客户 18\n结算日期\n备注\n取消\n锁定结算",
+      "fields": [
+        [
+          "结算单号",
+          null,
+          "",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "出运单号",
+          "出运单号",
+          "settlement-shipment",
+          "search",
+          false,
+          "SP-YWMCP6 / UIQA530 测试客户 18"
+        ],
+        [
+          "结算日期",
+          null,
+          "_r_48_",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "备注",
+          "结算备注",
+          "",
+          "textarea",
+          false,
+          "UIQA532-ST-18 隔离测试，仅预估采购成本和货代费"
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "取消",
+          false,
+          "button"
+        ],
+        [
+          "锁定结算",
+          false,
+          "submit"
+        ]
+      ]
+    },
+    "id": "UIQA532-ST-18",
+    "profit": "90.01",
+    "note": [
+      "已锁定财务结算 FS-EK2F9A"
+    ],
+    "after": {
+      "route": "/finance/settlement",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n结算核算\n65\n已锁定财务结算 FS-EK2F9A\n财务结算列表\n结算搜索\n出运单号\n查询\n新增结算\n锁定结算 18 单\nCNY 3,446.40\n毛利 CNY 1,141.29\n结算单\t出运单\t客户\t结算日\t收入\t采购成本\t退税\t杂费\t合作伙伴费\t手工成本\t毛利\t毛利率\t状态\n\n结算单\n\t\n出运单\n\t\n客户\n\t\n结算日\n\t\n收入\n\t\n采购成本\n\t\n退税\n\t\n杂费\n\t\n合作伙伴费\n\t\n手工成本\n\t\n毛利\n\t\n毛利率\n\t\n状态\n\nFS-35523F\tSP-U4482H\tUIQA530 测试客户 15\t2026-12-18\tCNY 249.36\tCNY 150.24\tCNY 0.00\tCNY 0.00\tCNY 18.50\tCNY 0.00\tCNY 80.62\t32.3%\t已锁定\nFS-AFB6JB\tSP-4UMZYZ\tUIQA530 测试客户 08\t2026-12-18\tCNY 175.44\tCNY 105.23\tCNY 0.00\tCNY 0.00\tCNY 11.50\tCNY 0.00\tCNY 58.71\t33.5%\t已锁定\nFS-BW3R6M\tSP-R3NQK3\tUIQA530 测试客户 11\t2026-12-18\tCNY 207.00\tCNY 124.40\tCNY 0.00\tCNY 0.00\tCNY 14.50\tCNY 0.00\tCNY 68.10\t32.9%\t已锁定\nFS-CPZCHA\tSP-X6TTHZ\tUIQA530 测试客户 13\t2026-12-18\tCNY 228.14\tCNY 137.28\tCNY 0.00\tCNY 0.00\tCNY 16.50\tCNY 0.00\tCNY 74.36\t32.6%\t已锁定\nFS-EK2F9A\tSP-YWMCP6\tUIQA530 测试客户 18\t2026-12-18\tCNY 281.34\tCNY 169.83\tCNY 0.00\tCNY 0.00\tCNY 21.50\tCNY 0.00\tCNY 90.01\t32.0%\t已锁定\nFS-EU5M6Z\tSP-R37WVJ\tUIQA530 测试客户 14\t2026-12-18\tCNY 238.74\tCNY 143.75\tCNY 0.00\tCNY 0.00\tCNY 17.50\tCNY 0.00\tCNY 77.49\t32.5%\t已锁定\nFS-JCSBSQ\tSP-E3S5WZ\tUIQA530 测试客户 01\t2026-12-18\tCNY 102.50\tCNY 61.20\tCNY 0.00\tCNY 0.00\tCNY 4.50\tCNY 0.00\tCNY 36.80\t35.9%\t已锁定\nFS-JRKXKZ\tSP-HMZF9H\tUIQA530 测试客户 09\t2026-12-18\tCNY 185.94\tCNY 111.60\tCNY 0.00\tCNY 0.00\tCNY 12.50\tCNY 0.00\tCNY 61.84\t33.3%\t已锁定\nFS-N44P22\tSP-JA8WMC\tUIQA530 测试客户 17\t2026-12-18\tCNY 270.66\tCNY 163.28\tCNY 0.00\tCNY 0.00\tCNY 20.50\tCNY 0.00\tCNY 86.88\t32.1%\t已锁定\nFS-P5X7A5\tSP-R7P752\tUIQA530 测试客户 12\t2026-12-18\tCNY 217.56\tCNY 130.83\tCNY 0.00\tCNY 0.00\tCNY 15.50\tCNY 0.00\tCNY 71.23\t32.7%\t已锁定\nFS-PHGV5K\tSP-ZHMZR9\tUIQA530 测试客户 06\t2026-12-18\tCNY 154.50\tCNY 92.55\tCNY 0.00\tCNY 0.00\tCNY 9.50\tCNY 0.00\tCNY 52.45\t34.0%\t已锁定\nFS-PPRJRW\tSP-G8P827\tUIQA530 测试客户 10\t2026-12-18\tCNY 196.46\tCNY 117.99\tCNY 0.00\tCNY 0.00\tCNY 13.50\tCNY 0.00\tCNY 64.97\t33.1%\t已锁定\nFS-PT9QVC\tSP-EC3HG7\tUIQA530 测试客户 04\t2026-12-18\tCNY 133.64\tCNY 79.95\tCNY 0.00\tCNY 0.00\tCNY 7.50\tCNY 0.00\tCNY 46.19\t34.6%\t已锁定\nFS-PTEB7J\tSP-2EFUKA\tUIQA530 测试客户 03\t2026-12-18\tCNY 123.24\tCNY 73.68\tCNY 0.00\tCNY 0.00\tCNY 6.50\tCNY 0.00\tCNY 43.06\t34.9%\t已锁定\nFS-T2A626\tSP-A75N36\tUIQA530 测试客户 16\t2026-12-18\tCNY 260.00\tCNY 156.75\tCNY 0.00\tCNY 0.00\tCNY 19.50\tCNY 0.00\tCNY 83.75\t32.2%\t已锁定\nFS-W4RSVR\tSP-MND8H3\tUIQA530 测试客户 05\t2026-12-18\tCNY 144.06\tCNY 86.24\tCNY 0.00\tCNY 0.00\tCNY 8.50\tCNY 0.00\tCNY 49.32\t34.2%\t已锁定\nFS-Y6PZP7\tSP-57E9J4\tUIQA530 测试客户 02\t2026-12-18\tCNY 112.86\tCNY 67.43\tCNY 0.00\tCNY 0.00\tCNY 5.50\tCNY 0.00\tCNY 39.93\t35.4%\t已锁定\nFS-YPAXJB\tSP-DVAZ2K\tUIQA530 测试客户 07\t2026-12-18\tCNY 164.96\tCNY 98.88\tCNY 0.00\tCNY 0.00\tCNY 10.50\tCNY 0.00\tCNY 55.58\t33.7%\t已锁定\n共 18 条\n1\n50 条/页\n利润核算表\n核算搜索\n出运单号\n查询\n核算单票 18 单\nCNY 1,141.29\n按结算锁定口径展开成本明细\n\t结算单\t出运单\t客户\t收入\t总成本\t退税\t毛利\t毛利率\n\n \n\t\n结算单\n\t\n出运单\n\t\n客户\n\t\n收入\n\t\n总成本\n\t\n退税\n\t\n毛利\n\t\n毛利率\n\n\tFS-35523F\tSP-U4482H\tUIQA530 测试客户 15\tCNY 249.36\tCNY 168.74\tCNY 0.00\tCNY 80.62\t32.3%\n\tFS-AFB6JB\tSP-4UMZYZ\tUIQA530 测试客户 08\tCNY 175.44\tCNY 116.73\tCNY 0.00\tCNY 58.71\t33.5%\n\tFS-BW3R6M\tSP-R3NQK3\tUIQA530 测试客户 11\tCNY 207.00\tCNY 138.90\tCNY 0.00\tCNY 68.10\t32.9%\n\tFS-CPZCHA\tSP-X6TTHZ\tUIQA530 测试客户 13\tCNY 228.14\tCNY 153.78\tCNY 0.00\tCNY 74.36\t32.6%\n\tFS-EK2F9A\tSP-YWMCP6\tUIQA530 测试客户 18\tCNY 281.34\tCNY 191.33\tCNY 0.00\tCNY 90.01\t32.0%\n\tFS-EU5M6Z\tSP-R37WVJ\tUIQA530 测试客户 14\tCNY 238.74\tCNY 161.25\tCNY 0.00\tCNY 77.49\t32.5%\n\tFS-JCSBSQ\tSP-E3S5WZ\tUIQA530 测试客户 01\tCNY 102.50\tCNY 65.70\tCNY 0.00\tCNY 36.80\t35.9%\n\tFS-JRKXKZ\tSP-HMZF9H\tUIQA530 测试客户 09\tCNY 185.94\tCNY 124.10\tCNY 0.00\tCNY 61.84\t33.3%\n\tFS-N44P22\tSP-JA8WMC\tUIQA530 测试客户 17\tCNY 270.66\tCNY 183.78\tCNY 0.00\tCNY 86.88\t32.1%\n\tFS-P5X7A5\tSP-R7P752\tUIQA530 测试客户 12\tCNY 217.56\tCNY 146.33\tCNY 0.00\tCNY 71.23\t32.7%\n\tFS-PHGV5K\tSP-ZHMZR9\tUIQA530 测试客户 06\tCNY 154.50\tCNY 102.05\tCNY 0.00\tCNY 52.45\t34.0%\n\tFS-PPRJRW\tSP-G8P827\tUIQA530 测试客户 10\tCNY 196.46\tCNY 131.49\tCNY 0.00\tCNY 64.97\t33.1%\n\tFS-PT9QVC\tSP-EC3HG7\tUIQA530 测试客户 04\tCNY 133.64\tCNY 87.45\tCNY 0.00\tCNY 46.19\t34.6%\n\tFS-PTEB7J\tSP-2EFUKA\tUIQA530 测试客户 03\tCNY 123.24\tCNY 80.18\tCNY 0.00\tCNY 43.06\t34.9%\n\tFS-T2A626\tSP-A75N36\tUIQA530 测试客户 16\tCNY 260.00\tCNY 176.25\tCNY 0.00\tCNY 83.75\t32.2%\n\tFS-W4RSVR\tSP-MND8H3\tUIQA530 测试客户 05\tCNY 144.06\tCNY 94.74\tCNY 0.00\tCNY 49.32\t34.2%\n\tFS-Y6PZP7\tSP-57E9J4\tUIQA530 测试客户 02\tCNY 112.86\tCNY 72.93\tCNY 0.00\tCNY 39.93\t35.4%\n\tFS-YPAXJB\tSP-DVAZ2K\tUIQA530 测试客户 07\tCNY 164.96\tCNY 109.38\tCNY 0.00\tCNY 55.58\t33.7%\n共 18 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "65",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "新增结算",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "结算单",
+            "出运单",
+            "客户",
+            "结算日",
+            "收入",
+            "采购成本",
+            "退税",
+            "杂费",
+            "合作伙伴费",
+            "手工成本",
+            "毛利",
+            "毛利率",
+            "状态"
+          ],
+          "rows": [
+            "FS-35523F SP-U4482H UIQA530 测试客户 15 2026-12-18 CNY 249.36 CNY 150.24 CNY 0.00 CNY 0.00 CNY 18.50 CNY 0.00 CNY 80.62 32.3% 已锁定",
+            "FS-AFB6JB SP-4UMZYZ UIQA530 测试客户 08 2026-12-18 CNY 175.44 CNY 105.23 CNY 0.00 CNY 0.00 CNY 11.50 CNY 0.00 CNY 58.71 33.5% 已锁定",
+            "FS-BW3R6M SP-R3NQK3 UIQA530 测试客户 11 2026-12-18 CNY 207.00 CNY 124.40 CNY 0.00 CNY 0.00 CNY 14.50 CNY 0.00 CNY 68.10 32.9% 已锁定",
+            "FS-CPZCHA SP-X6TTHZ UIQA530 测试客户 13 2026-12-18 CNY 228.14 CNY 137.28 CNY 0.00 CNY 0.00 CNY 16.50 CNY 0.00 CNY 74.36 32.6% 已锁定",
+            "FS-EK2F9A SP-YWMCP6 UIQA530 测试客户 18 2026-12-18 CNY 281.34 CNY 169.83 CNY 0.00 CNY 0.00 CNY 21.50 CNY 0.00 CNY 90.01 32.0% 已锁定",
+            "FS-EU5M6Z SP-R37WVJ UIQA530 测试客户 14 2026-12-18 CNY 238.74 CNY 143.75 CNY 0.00 CNY 0.00 CNY 17.50 CNY 0.00 CNY 77.49 32.5% 已锁定",
+            "FS-JCSBSQ SP-E3S5WZ UIQA530 测试客户 01 2026-12-18 CNY 102.50 CNY 61.20 CNY 0.00 CNY 0.00 CNY 4.50 CNY 0.00 CNY 36.80 35.9% 已锁定",
+            "FS-JRKXKZ SP-HMZF9H UIQA530 测试客户 09 2026-12-18 CNY 185.94 CNY 111.60 CNY 0.00 CNY 0.00 CNY 12.50 CNY 0.00 CNY 61.84 33.3% 已锁定",
+            "FS-N44P22 SP-JA8WMC UIQA530 测试客户 17 2026-12-18 CNY 270.66 CNY 163.28 CNY 0.00 CNY 0.00 CNY 20.50 CNY 0.00 CNY 86.88 32.1% 已锁定",
+            "FS-P5X7A5 SP-R7P752 UIQA530 测试客户 12 2026-12-18 CNY 217.56 CNY 130.83 CNY 0.00 CNY 0.00 CNY 15.50 CNY 0.00 CNY 71.23 32.7% 已锁定",
+            "FS-PHGV5K SP-ZHMZR9 UIQA530 测试客户 06 2026-12-18 CNY 154.50 CNY 92.55 CNY 0.00 CNY 0.00 CNY 9.50 CNY 0.00 CNY 52.45 34.0% 已锁定",
+            "FS-PPRJRW SP-G8P827 UIQA530 测试客户 10 2026-12-18 CNY 196.46 CNY 117.99 CNY 0.00 CNY 0.00 CNY 13.50 CNY 0.00 CNY 64.97 33.1% 已锁定",
+            "FS-PT9QVC SP-EC3HG7 UIQA530 测试客户 04 2026-12-18 CNY 133.64 CNY 79.95 CNY 0.00 CNY 0.00 CNY 7.50 CNY 0.00 CNY 46.19 34.6% 已锁定",
+            "FS-PTEB7J SP-2EFUKA UIQA530 测试客户 03 2026-12-18 CNY 123.24 CNY 73.68 CNY 0.00 CNY 0.00 CNY 6.50 CNY 0.00 CNY 43.06 34.9% 已锁定",
+            "FS-T2A626 SP-A75N36 UIQA530 测试客户 16 2026-12-18 CNY 260.00 CNY 156.75 CNY 0.00 CNY 0.00 CNY 19.50 CNY 0.00 CNY 83.75 32.2% 已锁定",
+            "FS-W4RSVR SP-MND8H3 UIQA530 测试客户 05 2026-12-18 CNY 144.06 CNY 86.24 CNY 0.00 CNY 0.00 CNY 8.50 CNY 0.00 CNY 49.32 34.2% 已锁定",
+            "FS-Y6PZP7 SP-57E9J4 UIQA530 测试客户 02 2026-12-18 CNY 112.86 CNY 67.43 CNY 0.00 CNY 0.00 CNY 5.50 CNY 0.00 CNY 39.93 35.4% 已锁定",
+            "FS-YPAXJB SP-DVAZ2K UIQA530 测试客户 07 2026-12-18 CNY 164.96 CNY 98.88 CNY 0.00 CNY 0.00 CNY 10.50 CNY 0.00 CNY 55.58 33.7% 已锁定"
+          ],
+          "pager": "共 18 条\n1\n50 条/页",
+          "sorting": 0
+        },
+        {
+          "heads": [
+            "",
+            "结算单",
+            "出运单",
+            "客户",
+            "收入",
+            "总成本",
+            "退税",
+            "毛利",
+            "毛利率"
+          ],
+          "rows": [
+            "FS-35523F SP-U4482H UIQA530 测试客户 15 CNY 249.36 CNY 168.74 CNY 0.00 CNY 80.62 32.3%",
+            "FS-AFB6JB SP-4UMZYZ UIQA530 测试客户 08 CNY 175.44 CNY 116.73 CNY 0.00 CNY 58.71 33.5%",
+            "FS-BW3R6M SP-R3NQK3 UIQA530 测试客户 11 CNY 207.00 CNY 138.90 CNY 0.00 CNY 68.10 32.9%",
+            "FS-CPZCHA SP-X6TTHZ UIQA530 测试客户 13 CNY 228.14 CNY 153.78 CNY 0.00 CNY 74.36 32.6%",
+            "FS-EK2F9A SP-YWMCP6 UIQA530 测试客户 18 CNY 281.34 CNY 191.33 CNY 0.00 CNY 90.01 32.0%",
+            "FS-EU5M6Z SP-R37WVJ UIQA530 测试客户 14 CNY 238.74 CNY 161.25 CNY 0.00 CNY 77.49 32.5%",
+            "FS-JCSBSQ SP-E3S5WZ UIQA530 测试客户 01 CNY 102.50 CNY 65.70 CNY 0.00 CNY 36.80 35.9%",
+            "FS-JRKXKZ SP-HMZF9H UIQA530 测试客户 09 CNY 185.94 CNY 124.10 CNY 0.00 CNY 61.84 33.3%",
+            "FS-N44P22 SP-JA8WMC UIQA530 测试客户 17 CNY 270.66 CNY 183.78 CNY 0.00 CNY 86.88 32.1%",
+            "FS-P5X7A5 SP-R7P752 UIQA530 测试客户 12 CNY 217.56 CNY 146.33 CNY 0.00 CNY 71.23 32.7%",
+            "FS-PHGV5K SP-ZHMZR9 UIQA530 测试客户 06 CNY 154.50 CNY 102.05 CNY 0.00 CNY 52.45 34.0%",
+            "FS-PPRJRW SP-G8P827 UIQA530 测试客户 10 CNY 196.46 CNY 131.49 CNY 0.00 CNY 64.97 33.1%",
+            "FS-PT9QVC SP-EC3HG7 UIQA530 测试客户 04 CNY 133.64 CNY 87.45 CNY 0.00 CNY 46.19 34.6%",
+            "FS-PTEB7J SP-2EFUKA UIQA530 测试客户 03 CNY 123.24 CNY 80.18 CNY 0.00 CNY 43.06 34.9%",
+            "FS-T2A626 SP-A75N36 UIQA530 测试客户 16 CNY 260.00 CNY 176.25 CNY 0.00 CNY 83.75 32.2%",
+            "FS-W4RSVR SP-MND8H3 UIQA530 测试客户 05 CNY 144.06 CNY 94.74 CNY 0.00 CNY 49.32 34.2%",
+            "FS-Y6PZP7 SP-57E9J4 UIQA530 测试客户 02 CNY 112.86 CNY 72.93 CNY 0.00 CNY 39.93 35.4%",
+            "FS-YPAXJB SP-DVAZ2K UIQA530 测试客户 07 CNY 164.96 CNY 109.38 CNY 0.00 CNY 55.58 33.7%"
+          ],
+          "pager": "共 18 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "shot": "screenshots/UIQA532-ST-18-1440.png",
+    "line": "FS-EK2F9A SP-YWMCP6 UIQA530 测试客户 18 2026-12-18 CNY 281.34 CNY 169.83 CNY 0.00 CNY 0.00 CNY 21.50 CNY 0.00 CNY 90.01 32.0% 已锁定",
+    "assigned": "FS-EK2F9A",
+    "done": true
+  },
+  {
+    "i": 18,
+    "code": "EC-M4MYMG",
+    "token": "UIQA530-EC-19",
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:20:14.505Z",
+    "view": [
+      1440,
+      900
+    ],
+    "route": "/finance/settlement",
+    "form": {
+      "text": "单票结算锁定\n结算单号\n出运单号\nSP-RWN87H / UIQA530 测试客户 19\n结算日期\n备注\n取消\n锁定结算",
+      "fields": [
+        [
+          "结算单号",
+          null,
+          "",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "出运单号",
+          "出运单号",
+          "settlement-shipment",
+          "search",
+          false,
+          "SP-RWN87H / UIQA530 测试客户 19"
+        ],
+        [
+          "结算日期",
+          null,
+          "_r_4f_",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "备注",
+          "结算备注",
+          "",
+          "textarea",
+          false,
+          "UIQA532-ST-19 隔离测试，仅预估采购成本和货代费"
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "取消",
+          false,
+          "button"
+        ],
+        [
+          "锁定结算",
+          false,
+          "submit"
+        ]
+      ]
+    },
+    "id": "UIQA532-ST-19",
+    "profit": "93.14",
+    "note": [
+      "已锁定财务结算 FS-NGQ5EW"
+    ],
+    "after": {
+      "route": "/finance/settlement",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n结算核算\n65\n已锁定财务结算 FS-NGQ5EW\n财务结算列表\n结算搜索\n出运单号\n查询\n新增结算\n锁定结算 19 单\nCNY 3,738.44\n毛利 CNY 1,234.43\n结算单\t出运单\t客户\t结算日\t收入\t采购成本\t退税\t杂费\t合作伙伴费\t手工成本\t毛利\t毛利率\t状态\n\n结算单\n\t\n出运单\n\t\n客户\n\t\n结算日\n\t\n收入\n\t\n采购成本\n\t\n退税\n\t\n杂费\n\t\n合作伙伴费\n\t\n手工成本\n\t\n毛利\n\t\n毛利率\n\t\n状态\n\nFS-35523F\tSP-U4482H\tUIQA530 测试客户 15\t2026-12-18\tCNY 249.36\tCNY 150.24\tCNY 0.00\tCNY 0.00\tCNY 18.50\tCNY 0.00\tCNY 80.62\t32.3%\t已锁定\nFS-AFB6JB\tSP-4UMZYZ\tUIQA530 测试客户 08\t2026-12-18\tCNY 175.44\tCNY 105.23\tCNY 0.00\tCNY 0.00\tCNY 11.50\tCNY 0.00\tCNY 58.71\t33.5%\t已锁定\nFS-BW3R6M\tSP-R3NQK3\tUIQA530 测试客户 11\t2026-12-18\tCNY 207.00\tCNY 124.40\tCNY 0.00\tCNY 0.00\tCNY 14.50\tCNY 0.00\tCNY 68.10\t32.9%\t已锁定\nFS-CPZCHA\tSP-X6TTHZ\tUIQA530 测试客户 13\t2026-12-18\tCNY 228.14\tCNY 137.28\tCNY 0.00\tCNY 0.00\tCNY 16.50\tCNY 0.00\tCNY 74.36\t32.6%\t已锁定\nFS-EK2F9A\tSP-YWMCP6\tUIQA530 测试客户 18\t2026-12-18\tCNY 281.34\tCNY 169.83\tCNY 0.00\tCNY 0.00\tCNY 21.50\tCNY 0.00\tCNY 90.01\t32.0%\t已锁定\nFS-EU5M6Z\tSP-R37WVJ\tUIQA530 测试客户 14\t2026-12-18\tCNY 238.74\tCNY 143.75\tCNY 0.00\tCNY 0.00\tCNY 17.50\tCNY 0.00\tCNY 77.49\t32.5%\t已锁定\nFS-JCSBSQ\tSP-E3S5WZ\tUIQA530 测试客户 01\t2026-12-18\tCNY 102.50\tCNY 61.20\tCNY 0.00\tCNY 0.00\tCNY 4.50\tCNY 0.00\tCNY 36.80\t35.9%\t已锁定\nFS-JRKXKZ\tSP-HMZF9H\tUIQA530 测试客户 09\t2026-12-18\tCNY 185.94\tCNY 111.60\tCNY 0.00\tCNY 0.00\tCNY 12.50\tCNY 0.00\tCNY 61.84\t33.3%\t已锁定\nFS-N44P22\tSP-JA8WMC\tUIQA530 测试客户 17\t2026-12-18\tCNY 270.66\tCNY 163.28\tCNY 0.00\tCNY 0.00\tCNY 20.50\tCNY 0.00\tCNY 86.88\t32.1%\t已锁定\nFS-NGQ5EW\tSP-RWN87H\tUIQA530 测试客户 19\t2026-12-18\tCNY 292.04\tCNY 176.40\tCNY 0.00\tCNY 0.00\tCNY 22.50\tCNY 0.00\tCNY 93.14\t31.9%\t已锁定\nFS-P5X7A5\tSP-R7P752\tUIQA530 测试客户 12\t2026-12-18\tCNY 217.56\tCNY 130.83\tCNY 0.00\tCNY 0.00\tCNY 15.50\tCNY 0.00\tCNY 71.23\t32.7%\t已锁定\nFS-PHGV5K\tSP-ZHMZR9\tUIQA530 测试客户 06\t2026-12-18\tCNY 154.50\tCNY 92.55\tCNY 0.00\tCNY 0.00\tCNY 9.50\tCNY 0.00\tCNY 52.45\t34.0%\t已锁定\nFS-PPRJRW\tSP-G8P827\tUIQA530 测试客户 10\t2026-12-18\tCNY 196.46\tCNY 117.99\tCNY 0.00\tCNY 0.00\tCNY 13.50\tCNY 0.00\tCNY 64.97\t33.1%\t已锁定\nFS-PT9QVC\tSP-EC3HG7\tUIQA530 测试客户 04\t2026-12-18\tCNY 133.64\tCNY 79.95\tCNY 0.00\tCNY 0.00\tCNY 7.50\tCNY 0.00\tCNY 46.19\t34.6%\t已锁定\nFS-PTEB7J\tSP-2EFUKA\tUIQA530 测试客户 03\t2026-12-18\tCNY 123.24\tCNY 73.68\tCNY 0.00\tCNY 0.00\tCNY 6.50\tCNY 0.00\tCNY 43.06\t34.9%\t已锁定\nFS-T2A626\tSP-A75N36\tUIQA530 测试客户 16\t2026-12-18\tCNY 260.00\tCNY 156.75\tCNY 0.00\tCNY 0.00\tCNY 19.50\tCNY 0.00\tCNY 83.75\t32.2%\t已锁定\nFS-W4RSVR\tSP-MND8H3\tUIQA530 测试客户 05\t2026-12-18\tCNY 144.06\tCNY 86.24\tCNY 0.00\tCNY 0.00\tCNY 8.50\tCNY 0.00\tCNY 49.32\t34.2%\t已锁定\nFS-Y6PZP7\tSP-57E9J4\tUIQA530 测试客户 02\t2026-12-18\tCNY 112.86\tCNY 67.43\tCNY 0.00\tCNY 0.00\tCNY 5.50\tCNY 0.00\tCNY 39.93\t35.4%\t已锁定\nFS-YPAXJB\tSP-DVAZ2K\tUIQA530 测试客户 07\t2026-12-18\tCNY 164.96\tCNY 98.88\tCNY 0.00\tCNY 0.00\tCNY 10.50\tCNY 0.00\tCNY 55.58\t33.7%\t已锁定\n共 19 条\n1\n50 条/页\n利润核算表\n核算搜索\n出运单号\n查询\n核算单票 19 单\nCNY 1,234.43\n按结算锁定口径展开成本明细\n\t结算单\t出运单\t客户\t收入\t总成本\t退税\t毛利\t毛利率\n\n \n\t\n结算单\n\t\n出运单\n\t\n客户\n\t\n收入\n\t\n总成本\n\t\n退税\n\t\n毛利\n\t\n毛利率\n\n\tFS-35523F\tSP-U4482H\tUIQA530 测试客户 15\tCNY 249.36\tCNY 168.74\tCNY 0.00\tCNY 80.62\t32.3%\n\tFS-AFB6JB\tSP-4UMZYZ\tUIQA530 测试客户 08\tCNY 175.44\tCNY 116.73\tCNY 0.00\tCNY 58.71\t33.5%\n\tFS-BW3R6M\tSP-R3NQK3\tUIQA530 测试客户 11\tCNY 207.00\tCNY 138.90\tCNY 0.00\tCNY 68.10\t32.9%\n\tFS-CPZCHA\tSP-X6TTHZ\tUIQA530 测试客户 13\tCNY 228.14\tCNY 153.78\tCNY 0.00\tCNY 74.36\t32.6%\n\tFS-EK2F9A\tSP-YWMCP6\tUIQA530 测试客户 18\tCNY 281.34\tCNY 191.33\tCNY 0.00\tCNY 90.01\t32.0%\n\tFS-EU5M6Z\tSP-R37WVJ\tUIQA530 测试客户 14\tCNY 238.74\tCNY 161.25\tCNY 0.00\tCNY 77.49\t32.5%\n\tFS-JCSBSQ\tSP-E3S5WZ\tUIQA530 测试客户 01\tCNY 102.50\tCNY 65.70\tCNY 0.00\tCNY 36.80\t35.9%\n\tFS-JRKXKZ\tSP-HMZF9H\tUIQA530 测试客户 09\tCNY 185.94\tCNY 124.10\tCNY 0.00\tCNY 61.84\t33.3%\n\tFS-N44P22\tSP-JA8WMC\tUIQA530 测试客户 17\tCNY 270.66\tCNY 183.78\tCNY 0.00\tCNY 86.88\t32.1%\n\tFS-NGQ5EW\tSP-RWN87H\tUIQA530 测试客户 19\tCNY 292.04\tCNY 198.90\tCNY 0.00\tCNY 93.14\t31.9%\n\tFS-P5X7A5\tSP-R7P752\tUIQA530 测试客户 12\tCNY 217.56\tCNY 146.33\tCNY 0.00\tCNY 71.23\t32.7%\n\tFS-PHGV5K\tSP-ZHMZR9\tUIQA530 测试客户 06\tCNY 154.50\tCNY 102.05\tCNY 0.00\tCNY 52.45\t34.0%\n\tFS-PPRJRW\tSP-G8P827\tUIQA530 测试客户 10\tCNY 196.46\tCNY 131.49\tCNY 0.00\tCNY 64.97\t33.1%\n\tFS-PT9QVC\tSP-EC3HG7\tUIQA530 测试客户 04\tCNY 133.64\tCNY 87.45\tCNY 0.00\tCNY 46.19\t34.6%\n\tFS-PTEB7J\tSP-2EFUKA\tUIQA530 测试客户 03\tCNY 123.24\tCNY 80.18\tCNY 0.00\tCNY 43.06\t34.9%\n\tFS-T2A626\tSP-A75N36\tUIQA530 测试客户 16\tCNY 260.00\tCNY 176.25\tCNY 0.00\tCNY 83.75\t32.2%\n\tFS-W4RSVR\tSP-MND8H3\tUIQA530 测试客户 05\tCNY 144.06\tCNY 94.74\tCNY 0.00\tCNY 49.32\t34.2%\n\tFS-Y6PZP7\tSP-57E9J4\tUIQA530 测试客户 02\tCNY 112.86\tCNY 72.93\tCNY 0.00\tCNY 39.93\t35.4%\n\tFS-YPAXJB\tSP-DVAZ2K\tUIQA530 测试客户 07\tCNY 164.96\tCNY 109.38\tCNY 0.00\tCNY 55.58\t33.7%\n共 19 条\n1\n50 条/页",
+      "buttons": [
+        [
+          "65",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "新增结算",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "结算单",
+            "出运单",
+            "客户",
+            "结算日",
+            "收入",
+            "采购成本",
+            "退税",
+            "杂费",
+            "合作伙伴费",
+            "手工成本",
+            "毛利",
+            "毛利率",
+            "状态"
+          ],
+          "rows": [
+            "FS-35523F SP-U4482H UIQA530 测试客户 15 2026-12-18 CNY 249.36 CNY 150.24 CNY 0.00 CNY 0.00 CNY 18.50 CNY 0.00 CNY 80.62 32.3% 已锁定",
+            "FS-AFB6JB SP-4UMZYZ UIQA530 测试客户 08 2026-12-18 CNY 175.44 CNY 105.23 CNY 0.00 CNY 0.00 CNY 11.50 CNY 0.00 CNY 58.71 33.5% 已锁定",
+            "FS-BW3R6M SP-R3NQK3 UIQA530 测试客户 11 2026-12-18 CNY 207.00 CNY 124.40 CNY 0.00 CNY 0.00 CNY 14.50 CNY 0.00 CNY 68.10 32.9% 已锁定",
+            "FS-CPZCHA SP-X6TTHZ UIQA530 测试客户 13 2026-12-18 CNY 228.14 CNY 137.28 CNY 0.00 CNY 0.00 CNY 16.50 CNY 0.00 CNY 74.36 32.6% 已锁定",
+            "FS-EK2F9A SP-YWMCP6 UIQA530 测试客户 18 2026-12-18 CNY 281.34 CNY 169.83 CNY 0.00 CNY 0.00 CNY 21.50 CNY 0.00 CNY 90.01 32.0% 已锁定",
+            "FS-EU5M6Z SP-R37WVJ UIQA530 测试客户 14 2026-12-18 CNY 238.74 CNY 143.75 CNY 0.00 CNY 0.00 CNY 17.50 CNY 0.00 CNY 77.49 32.5% 已锁定",
+            "FS-JCSBSQ SP-E3S5WZ UIQA530 测试客户 01 2026-12-18 CNY 102.50 CNY 61.20 CNY 0.00 CNY 0.00 CNY 4.50 CNY 0.00 CNY 36.80 35.9% 已锁定",
+            "FS-JRKXKZ SP-HMZF9H UIQA530 测试客户 09 2026-12-18 CNY 185.94 CNY 111.60 CNY 0.00 CNY 0.00 CNY 12.50 CNY 0.00 CNY 61.84 33.3% 已锁定",
+            "FS-N44P22 SP-JA8WMC UIQA530 测试客户 17 2026-12-18 CNY 270.66 CNY 163.28 CNY 0.00 CNY 0.00 CNY 20.50 CNY 0.00 CNY 86.88 32.1% 已锁定",
+            "FS-NGQ5EW SP-RWN87H UIQA530 测试客户 19 2026-12-18 CNY 292.04 CNY 176.40 CNY 0.00 CNY 0.00 CNY 22.50 CNY 0.00 CNY 93.14 31.9% 已锁定",
+            "FS-P5X7A5 SP-R7P752 UIQA530 测试客户 12 2026-12-18 CNY 217.56 CNY 130.83 CNY 0.00 CNY 0.00 CNY 15.50 CNY 0.00 CNY 71.23 32.7% 已锁定",
+            "FS-PHGV5K SP-ZHMZR9 UIQA530 测试客户 06 2026-12-18 CNY 154.50 CNY 92.55 CNY 0.00 CNY 0.00 CNY 9.50 CNY 0.00 CNY 52.45 34.0% 已锁定",
+            "FS-PPRJRW SP-G8P827 UIQA530 测试客户 10 2026-12-18 CNY 196.46 CNY 117.99 CNY 0.00 CNY 0.00 CNY 13.50 CNY 0.00 CNY 64.97 33.1% 已锁定",
+            "FS-PT9QVC SP-EC3HG7 UIQA530 测试客户 04 2026-12-18 CNY 133.64 CNY 79.95 CNY 0.00 CNY 0.00 CNY 7.50 CNY 0.00 CNY 46.19 34.6% 已锁定",
+            "FS-PTEB7J SP-2EFUKA UIQA530 测试客户 03 2026-12-18 CNY 123.24 CNY 73.68 CNY 0.00 CNY 0.00 CNY 6.50 CNY 0.00 CNY 43.06 34.9% 已锁定",
+            "FS-T2A626 SP-A75N36 UIQA530 测试客户 16 2026-12-18 CNY 260.00 CNY 156.75 CNY 0.00 CNY 0.00 CNY 19.50 CNY 0.00 CNY 83.75 32.2% 已锁定",
+            "FS-W4RSVR SP-MND8H3 UIQA530 测试客户 05 2026-12-18 CNY 144.06 CNY 86.24 CNY 0.00 CNY 0.00 CNY 8.50 CNY 0.00 CNY 49.32 34.2% 已锁定",
+            "FS-Y6PZP7 SP-57E9J4 UIQA530 测试客户 02 2026-12-18 CNY 112.86 CNY 67.43 CNY 0.00 CNY 0.00 CNY 5.50 CNY 0.00 CNY 39.93 35.4% 已锁定",
+            "FS-YPAXJB SP-DVAZ2K UIQA530 测试客户 07 2026-12-18 CNY 164.96 CNY 98.88 CNY 0.00 CNY 0.00 CNY 10.50 CNY 0.00 CNY 55.58 33.7% 已锁定"
+          ],
+          "pager": "共 19 条\n1\n50 条/页",
+          "sorting": 0
+        },
+        {
+          "heads": [
+            "",
+            "结算单",
+            "出运单",
+            "客户",
+            "收入",
+            "总成本",
+            "退税",
+            "毛利",
+            "毛利率"
+          ],
+          "rows": [
+            "FS-35523F SP-U4482H UIQA530 测试客户 15 CNY 249.36 CNY 168.74 CNY 0.00 CNY 80.62 32.3%",
+            "FS-AFB6JB SP-4UMZYZ UIQA530 测试客户 08 CNY 175.44 CNY 116.73 CNY 0.00 CNY 58.71 33.5%",
+            "FS-BW3R6M SP-R3NQK3 UIQA530 测试客户 11 CNY 207.00 CNY 138.90 CNY 0.00 CNY 68.10 32.9%",
+            "FS-CPZCHA SP-X6TTHZ UIQA530 测试客户 13 CNY 228.14 CNY 153.78 CNY 0.00 CNY 74.36 32.6%",
+            "FS-EK2F9A SP-YWMCP6 UIQA530 测试客户 18 CNY 281.34 CNY 191.33 CNY 0.00 CNY 90.01 32.0%",
+            "FS-EU5M6Z SP-R37WVJ UIQA530 测试客户 14 CNY 238.74 CNY 161.25 CNY 0.00 CNY 77.49 32.5%",
+            "FS-JCSBSQ SP-E3S5WZ UIQA530 测试客户 01 CNY 102.50 CNY 65.70 CNY 0.00 CNY 36.80 35.9%",
+            "FS-JRKXKZ SP-HMZF9H UIQA530 测试客户 09 CNY 185.94 CNY 124.10 CNY 0.00 CNY 61.84 33.3%",
+            "FS-N44P22 SP-JA8WMC UIQA530 测试客户 17 CNY 270.66 CNY 183.78 CNY 0.00 CNY 86.88 32.1%",
+            "FS-NGQ5EW SP-RWN87H UIQA530 测试客户 19 CNY 292.04 CNY 198.90 CNY 0.00 CNY 93.14 31.9%",
+            "FS-P5X7A5 SP-R7P752 UIQA530 测试客户 12 CNY 217.56 CNY 146.33 CNY 0.00 CNY 71.23 32.7%",
+            "FS-PHGV5K SP-ZHMZR9 UIQA530 测试客户 06 CNY 154.50 CNY 102.05 CNY 0.00 CNY 52.45 34.0%",
+            "FS-PPRJRW SP-G8P827 UIQA530 测试客户 10 CNY 196.46 CNY 131.49 CNY 0.00 CNY 64.97 33.1%",
+            "FS-PT9QVC SP-EC3HG7 UIQA530 测试客户 04 CNY 133.64 CNY 87.45 CNY 0.00 CNY 46.19 34.6%",
+            "FS-PTEB7J SP-2EFUKA UIQA530 测试客户 03 CNY 123.24 CNY 80.18 CNY 0.00 CNY 43.06 34.9%",
+            "FS-T2A626 SP-A75N36 UIQA530 测试客户 16 CNY 260.00 CNY 176.25 CNY 0.00 CNY 83.75 32.2%",
+            "FS-W4RSVR SP-MND8H3 UIQA530 测试客户 05 CNY 144.06 CNY 94.74 CNY 0.00 CNY 49.32 34.2%",
+            "FS-Y6PZP7 SP-57E9J4 UIQA530 测试客户 02 CNY 112.86 CNY 72.93 CNY 0.00 CNY 39.93 35.4%",
+            "FS-YPAXJB SP-DVAZ2K UIQA530 测试客户 07 CNY 164.96 CNY 109.38 CNY 0.00 CNY 55.58 33.7%"
+          ],
+          "pager": "共 19 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "shot": "screenshots/UIQA532-ST-19-1440.png",
+    "line": "FS-NGQ5EW SP-RWN87H UIQA530 测试客户 19 2026-12-18 CNY 292.04 CNY 176.40 CNY 0.00 CNY 0.00 CNY 22.50 CNY 0.00 CNY 93.14 31.9% 已锁定",
+    "assigned": "FS-NGQ5EW",
+    "done": true
+  },
+  {
+    "i": 19,
+    "code": "EC-M7M6EB",
+    "token": "UIQA530-EC-20",
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:20:16.924Z",
+    "view": [
+      1440,
+      900
+    ],
+    "route": "/finance/settlement",
+    "form": {
+      "text": "单票结算锁定\n结算单号\n出运单号\nSP-9HDSMZ / UIQA530 测试客户 20\n结算日期\n备注\n取消\n锁定结算",
+      "fields": [
+        [
+          "结算单号",
+          null,
+          "",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "出运单号",
+          "出运单号",
+          "settlement-shipment",
+          "search",
+          false,
+          "SP-9HDSMZ / UIQA530 测试客户 20"
+        ],
+        [
+          "结算日期",
+          null,
+          "_r_4m_",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "备注",
+          "结算备注",
+          "",
+          "textarea",
+          false,
+          "UIQA532-ST-20 隔离测试，仅预估采购成本和货代费"
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "取消",
+          false,
+          "button"
+        ],
+        [
+          "锁定结算",
+          false,
+          "submit"
+        ]
+      ]
+    },
+    "id": "UIQA532-ST-20",
+    "profit": "96.27",
+    "note": [
+      "已锁定财务结算 FS-XFGD9H"
+    ],
+    "after": {
+      "route": "/finance/settlement",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n结算核算\n65\n已锁定财务结算 FS-XFGD9H\n财务结算列表\n结算搜索\n出运单号\n查询\n新增结算\n锁定结算 20 单\nCNY 4,041.20\n毛利 CNY 1,330.70\n结算单\t出运单\t客户\t结算日\t收入\t采购成本\t退税\t杂费\t合作伙伴费\t手工成本\t毛利\t毛利率\t状态\n\n结算单\n\t\n出运单\n\t\n客户\n\t\n结算日\n\t\n收入\n\t\n采购成本\n\t\n退税\n\t\n杂费\n\t\n合作伙伴费\n\t\n手工成本\n\t\n毛利\n\t\n毛利率\n\t\n状态\n\nFS-35523F\tSP-U4482H\tUIQA530 测试客户 15\t2026-12-18\tCNY 249.36\tCNY 150.24\tCNY 0.00\tCNY 0.00\tCNY 18.50\tCNY 0.00\tCNY 80.62\t32.3%\t已锁定\nFS-AFB6JB\tSP-4UMZYZ\tUIQA530 测试客户 08\t2026-12-18\tCNY 175.44\tCNY 105.23\tCNY 0.00\tCNY 0.00\tCNY 11.50\tCNY 0.00\tCNY 58.71\t33.5%\t已锁定\nFS-BW3R6M\tSP-R3NQK3\tUIQA530 测试客户 11\t2026-12-18\tCNY 207.00\tCNY 124.40\tCNY 0.00\tCNY 0.00\tCNY 14.50\tCNY 0.00\tCNY 68.10\t32.9%\t已锁定\nFS-CPZCHA\tSP-X6TTHZ\tUIQA530 测试客户 13\t2026-12-18\tCNY 228.14\tCNY 137.28\tCNY 0.00\tCNY 0.00\tCNY 16.50\tCNY 0.00\tCNY 74.36\t32.6%\t已锁定\nFS-EK2F9A\tSP-YWMCP6\tUIQA530 测试客户 18\t2026-12-18\tCNY 281.34\tCNY 169.83\tCNY 0.00\tCNY 0.00\tCNY 21.50\tCNY 0.00\tCNY 90.01\t32.0%\t已锁定\nFS-EU5M6Z\tSP-R37WVJ\tUIQA530 测试客户 14\t2026-12-18\tCNY 238.74\tCNY 143.75\tCNY 0.00\tCNY 0.00\tCNY 17.50\tCNY 0.00\tCNY 77.49\t32.5%\t已锁定\nFS-JCSBSQ\tSP-E3S5WZ\tUIQA530 测试客户 01\t2026-12-18\tCNY 102.50\tCNY 61.20\tCNY 0.00\tCNY 0.00\tCNY 4.50\tCNY 0.00\tCNY 36.80\t35.9%\t已锁定\nFS-JRKXKZ\tSP-HMZF9H\tUIQA530 测试客户 09\t2026-12-18\tCNY 185.94\tCNY 111.60\tCNY 0.00\tCNY 0.00\tCNY 12.50\tCNY 0.00\tCNY 61.84\t33.3%\t已锁定\nFS-N44P22\tSP-JA8WMC\tUIQA530 测试客户 17\t2026-12-18\tCNY 270.66\tCNY 163.28\tCNY 0.00\tCNY 0.00\tCNY 20.50\tCNY 0.00\tCNY 86.88\t32.1%\t已锁定\nFS-NGQ5EW\tSP-RWN87H\tUIQA530 测试客户 19\t2026-12-18\tCNY 292.04\tCNY 176.40\tCNY 0.00\tCNY 0.00\tCNY 22.50\tCNY 0.00\tCNY 93.14\t31.9%\t已锁定\nFS-P5X7A5\tSP-R7P752\tUIQA530 测试客户 12\t2026-12-18\tCNY 217.56\tCNY 130.83\tCNY 0.00\tCNY 0.00\tCNY 15.50\tCNY 0.00\tCNY 71.23\t32.7%\t已锁定\nFS-PHGV5K\tSP-ZHMZR9\tUIQA530 测试客户 06\t2026-12-18\tCNY 154.50\tCNY 92.55\tCNY 0.00\tCNY 0.00\tCNY 9.50\tCNY 0.00\tCNY 52.45\t34.0%\t已锁定\nFS-PPRJRW\tSP-G8P827\tUIQA530 测试客户 10\t2026-12-18\tCNY 196.46\tCNY 117.99\tCNY 0.00\tCNY 0.00\tCNY 13.50\tCNY 0.00\tCNY 64.97\t33.1%\t已锁定\nFS-PT9QVC\tSP-EC3HG7\tUIQA530 测试客户 04\t2026-12-18\tCNY 133.64\tCNY 79.95\tCNY 0.00\tCNY 0.00\tCNY 7.50\tCNY 0.00\tCNY 46.19\t34.6%\t已锁定\nFS-PTEB7J\tSP-2EFUKA\tUIQA530 测试客户 03\t2026-12-18\tCNY 123.24\tCNY 73.68\tCNY 0.00\tCNY 0.00\tCNY 6.50\tCNY 0.00\tCNY 43.06\t34.9%\t已锁定\nFS-T2A626\tSP-A75N36\tUIQA530 测试客户 16\t2026-12-18\tCNY 260.00\tCNY 156.75\tCNY 0.00\tCNY 0.00\tCNY 19.50\tCNY 0.00\tCNY 83.75\t32.2%\t已锁定\nFS-W4RSVR\tSP-MND8H3\tUIQA530 测试客户 05\t2026-12-18\tCNY 144.06\tCNY 86.24\tCNY 0.00\tCNY 0.00\tCNY 8.50\tCNY 0.00\tCNY 49.32\t34.2%\t已锁定\nFS-XFGD9H\tSP-9HDSMZ\tUIQA530 测试客户 20\t2026-12-18\tCNY 302.76\tCNY 182.99\tCNY 0.00\tCNY 0.00\tCNY 23.50\tCNY 0.00\tCNY 96.27\t31.8%\t已锁定\nFS-Y6PZP7\tSP-57E9J4\tUIQA530 测试客户 02\t2026-12-18\tCNY 112.86\tCNY 67.43\tCNY 0.00\tCNY 0.00\tCNY 5.50\tCNY 0.00\tCNY 39.93\t35.4%\t已锁定\nFS-YPAXJB\tSP-DVAZ2K\tUIQA530 测试客户 07\t2026-12-18\tCNY 164.96\tCNY 98.88\tCNY 0.00\tCNY 0.00\tCNY 10.50\tCNY 0.00\tCNY 55.58\t33.7%\t已锁定\n共 20 条\n1\n50 条/页\n利润核算表\n核算搜索\n出运单号\n查询\n核算单票 20 单\nCNY 1,330.70\n按结算锁定口径展开成本明细\n\t结算单\t出运单\t客户\t收入\t总成本\t退税\t毛利\t毛利率\n\n \n\t\n结算单\n\t\n出运单\n\t\n客户\n\t\n收入\n\t\n总成本\n\t\n退税\n\t\n毛利\n\t\n毛利率\n\n\tFS-35523F\tSP-U4482H\tUIQA530 测试客户 15\tCNY 249.36\tCNY 168.74\tCNY 0.00\tCNY 80.62\t32.3%\n\tFS-AFB6JB\tSP-4UMZYZ\tUIQA530 测试客户 08\tCNY 175.44\tCNY 116.73\tCNY 0.00\tCNY 58.71\t33.5%\n\tFS-BW3R6M\tSP-R3NQK3\tUIQA530 测试客户 11\tCNY 207.00\tCNY 138.90\tCNY 0.00\tCNY 68.10\t32.9%\n\tFS-CPZCHA\tSP-X6TTHZ\tUIQA530 测试客户 13\tCNY 228.14\tCNY 153.78\tCNY 0.00\tCNY 74.36\t32.6%\n\tFS-EK2F9A\tSP-YWMCP6\tUIQA530 测试客户 18\tCNY 281.34\tCNY 191.33\tCNY 0.00\tCNY 90.01\t32.0%\n\tFS-EU5M6Z\tSP-R37WVJ\tUIQA530 测试客户 14\tCNY 238.74\tCNY 161.25\tCNY 0.00\tCNY 77.49\t32.5%\n\tFS-JCSBSQ\tSP-E3S5WZ\tUIQA530 测试客户 01\tCNY 102.50\tCNY 65.70\tCNY 0.00\tCNY 36.80\t35.9%\n\tFS-JRKXKZ\tSP-HMZF9H\tUIQA530 测试客户 09\tCNY 185.94\tCNY 124.10\tCNY 0.00\tCNY 61.84\t33.3%\n\tFS-N44P22\tSP-JA8WMC\tUIQA530 测试客户 17\tCNY 270.66\tCNY 183.78\tCNY 0.00\tCNY 86.88\t32.1%\n\tFS-NGQ5EW\tSP-RWN87H\tUIQA530 测试客户 19\tCNY 292.04\tCNY 198.90\tCNY 0.00\tCNY 93.14\t31.9%\n\tFS-P5X7A5\tSP-R7P752\tUIQA530 测试客户 12\tCNY 217.56\tCNY 146.33\tCNY 0.00\tCNY 71.23\t32.7%\n\tFS-PHGV5K\tSP-ZHMZR9\tUIQA530 测试客户 06\tCNY 154.50\tCNY 102.05\tCNY 0.00\tCNY 52.45\t34.0%\n\tFS-PPRJRW\tSP-G8P827\tUIQA530 测试客户 10\tCNY 196.46\tCNY 131.49\tCNY 0.00\tCNY 64.97\t33.1%\n\tFS-PT9QVC\tSP-EC3HG7\tUIQA530 测试客户 04\tCNY 133.64\tCNY 87.45\tCNY 0.00\tCNY 46.19\t34.6%\n\tFS-PTEB7J\tSP-2EFUKA\tUIQA530 测试客户 03\tCNY 123.24\tCNY 80.18\tCNY 0.00\tCNY 43.06\t34.9%\n\tFS-T2A626\tSP-A75N36\tUIQA530 测试客户 16\tCNY 260.00\tCNY 176.25\tCNY 0.00\tCNY 83.75\t32.2%\n\tFS-W4RSVR\tSP-MND8H3\tUIQA530 测试客户 05\tCNY 144.06\tCNY 94.74\tCNY 0.00\tCNY 49.32\t34.2%\n\tFS-XFGD9H\tSP-9HDSMZ\tUIQA530 测试客户 20\tCNY 302.76\tCNY 206.49\tCNY 0.00\tCNY 96.27\t31.8%\n\tFS-Y6PZP7\tSP-",
+      "buttons": [
+        [
+          "65",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "新增结算",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "结算单",
+            "出运单",
+            "客户",
+            "结算日",
+            "收入",
+            "采购成本",
+            "退税",
+            "杂费",
+            "合作伙伴费",
+            "手工成本",
+            "毛利",
+            "毛利率",
+            "状态"
+          ],
+          "rows": [
+            "FS-35523F SP-U4482H UIQA530 测试客户 15 2026-12-18 CNY 249.36 CNY 150.24 CNY 0.00 CNY 0.00 CNY 18.50 CNY 0.00 CNY 80.62 32.3% 已锁定",
+            "FS-AFB6JB SP-4UMZYZ UIQA530 测试客户 08 2026-12-18 CNY 175.44 CNY 105.23 CNY 0.00 CNY 0.00 CNY 11.50 CNY 0.00 CNY 58.71 33.5% 已锁定",
+            "FS-BW3R6M SP-R3NQK3 UIQA530 测试客户 11 2026-12-18 CNY 207.00 CNY 124.40 CNY 0.00 CNY 0.00 CNY 14.50 CNY 0.00 CNY 68.10 32.9% 已锁定",
+            "FS-CPZCHA SP-X6TTHZ UIQA530 测试客户 13 2026-12-18 CNY 228.14 CNY 137.28 CNY 0.00 CNY 0.00 CNY 16.50 CNY 0.00 CNY 74.36 32.6% 已锁定",
+            "FS-EK2F9A SP-YWMCP6 UIQA530 测试客户 18 2026-12-18 CNY 281.34 CNY 169.83 CNY 0.00 CNY 0.00 CNY 21.50 CNY 0.00 CNY 90.01 32.0% 已锁定",
+            "FS-EU5M6Z SP-R37WVJ UIQA530 测试客户 14 2026-12-18 CNY 238.74 CNY 143.75 CNY 0.00 CNY 0.00 CNY 17.50 CNY 0.00 CNY 77.49 32.5% 已锁定",
+            "FS-JCSBSQ SP-E3S5WZ UIQA530 测试客户 01 2026-12-18 CNY 102.50 CNY 61.20 CNY 0.00 CNY 0.00 CNY 4.50 CNY 0.00 CNY 36.80 35.9% 已锁定",
+            "FS-JRKXKZ SP-HMZF9H UIQA530 测试客户 09 2026-12-18 CNY 185.94 CNY 111.60 CNY 0.00 CNY 0.00 CNY 12.50 CNY 0.00 CNY 61.84 33.3% 已锁定",
+            "FS-N44P22 SP-JA8WMC UIQA530 测试客户 17 2026-12-18 CNY 270.66 CNY 163.28 CNY 0.00 CNY 0.00 CNY 20.50 CNY 0.00 CNY 86.88 32.1% 已锁定",
+            "FS-NGQ5EW SP-RWN87H UIQA530 测试客户 19 2026-12-18 CNY 292.04 CNY 176.40 CNY 0.00 CNY 0.00 CNY 22.50 CNY 0.00 CNY 93.14 31.9% 已锁定",
+            "FS-P5X7A5 SP-R7P752 UIQA530 测试客户 12 2026-12-18 CNY 217.56 CNY 130.83 CNY 0.00 CNY 0.00 CNY 15.50 CNY 0.00 CNY 71.23 32.7% 已锁定",
+            "FS-PHGV5K SP-ZHMZR9 UIQA530 测试客户 06 2026-12-18 CNY 154.50 CNY 92.55 CNY 0.00 CNY 0.00 CNY 9.50 CNY 0.00 CNY 52.45 34.0% 已锁定",
+            "FS-PPRJRW SP-G8P827 UIQA530 测试客户 10 2026-12-18 CNY 196.46 CNY 117.99 CNY 0.00 CNY 0.00 CNY 13.50 CNY 0.00 CNY 64.97 33.1% 已锁定",
+            "FS-PT9QVC SP-EC3HG7 UIQA530 测试客户 04 2026-12-18 CNY 133.64 CNY 79.95 CNY 0.00 CNY 0.00 CNY 7.50 CNY 0.00 CNY 46.19 34.6% 已锁定",
+            "FS-PTEB7J SP-2EFUKA UIQA530 测试客户 03 2026-12-18 CNY 123.24 CNY 73.68 CNY 0.00 CNY 0.00 CNY 6.50 CNY 0.00 CNY 43.06 34.9% 已锁定",
+            "FS-T2A626 SP-A75N36 UIQA530 测试客户 16 2026-12-18 CNY 260.00 CNY 156.75 CNY 0.00 CNY 0.00 CNY 19.50 CNY 0.00 CNY 83.75 32.2% 已锁定",
+            "FS-W4RSVR SP-MND8H3 UIQA530 测试客户 05 2026-12-18 CNY 144.06 CNY 86.24 CNY 0.00 CNY 0.00 CNY 8.50 CNY 0.00 CNY 49.32 34.2% 已锁定",
+            "FS-XFGD9H SP-9HDSMZ UIQA530 测试客户 20 2026-12-18 CNY 302.76 CNY 182.99 CNY 0.00 CNY 0.00 CNY 23.50 CNY 0.00 CNY 96.27 31.8% 已锁定",
+            "FS-Y6PZP7 SP-57E9J4 UIQA530 测试客户 02 2026-12-18 CNY 112.86 CNY 67.43 CNY 0.00 CNY 0.00 CNY 5.50 CNY 0.00 CNY 39.93 35.4% 已锁定",
+            "FS-YPAXJB SP-DVAZ2K UIQA530 测试客户 07 2026-12-18 CNY 164.96 CNY 98.88 CNY 0.00 CNY 0.00 CNY 10.50 CNY 0.00 CNY 55.58 33.7% 已锁定"
+          ],
+          "pager": "共 20 条\n1\n50 条/页",
+          "sorting": 0
+        },
+        {
+          "heads": [
+            "",
+            "结算单",
+            "出运单",
+            "客户",
+            "收入",
+            "总成本",
+            "退税",
+            "毛利",
+            "毛利率"
+          ],
+          "rows": [
+            "FS-35523F SP-U4482H UIQA530 测试客户 15 CNY 249.36 CNY 168.74 CNY 0.00 CNY 80.62 32.3%",
+            "FS-AFB6JB SP-4UMZYZ UIQA530 测试客户 08 CNY 175.44 CNY 116.73 CNY 0.00 CNY 58.71 33.5%",
+            "FS-BW3R6M SP-R3NQK3 UIQA530 测试客户 11 CNY 207.00 CNY 138.90 CNY 0.00 CNY 68.10 32.9%",
+            "FS-CPZCHA SP-X6TTHZ UIQA530 测试客户 13 CNY 228.14 CNY 153.78 CNY 0.00 CNY 74.36 32.6%",
+            "FS-EK2F9A SP-YWMCP6 UIQA530 测试客户 18 CNY 281.34 CNY 191.33 CNY 0.00 CNY 90.01 32.0%",
+            "FS-EU5M6Z SP-R37WVJ UIQA530 测试客户 14 CNY 238.74 CNY 161.25 CNY 0.00 CNY 77.49 32.5%",
+            "FS-JCSBSQ SP-E3S5WZ UIQA530 测试客户 01 CNY 102.50 CNY 65.70 CNY 0.00 CNY 36.80 35.9%",
+            "FS-JRKXKZ SP-HMZF9H UIQA530 测试客户 09 CNY 185.94 CNY 124.10 CNY 0.00 CNY 61.84 33.3%",
+            "FS-N44P22 SP-JA8WMC UIQA530 测试客户 17 CNY 270.66 CNY 183.78 CNY 0.00 CNY 86.88 32.1%",
+            "FS-NGQ5EW SP-RWN87H UIQA530 测试客户 19 CNY 292.04 CNY 198.90 CNY 0.00 CNY 93.14 31.9%",
+            "FS-P5X7A5 SP-R7P752 UIQA530 测试客户 12 CNY 217.56 CNY 146.33 CNY 0.00 CNY 71.23 32.7%",
+            "FS-PHGV5K SP-ZHMZR9 UIQA530 测试客户 06 CNY 154.50 CNY 102.05 CNY 0.00 CNY 52.45 34.0%",
+            "FS-PPRJRW SP-G8P827 UIQA530 测试客户 10 CNY 196.46 CNY 131.49 CNY 0.00 CNY 64.97 33.1%",
+            "FS-PT9QVC SP-EC3HG7 UIQA530 测试客户 04 CNY 133.64 CNY 87.45 CNY 0.00 CNY 46.19 34.6%",
+            "FS-PTEB7J SP-2EFUKA UIQA530 测试客户 03 CNY 123.24 CNY 80.18 CNY 0.00 CNY 43.06 34.9%",
+            "FS-T2A626 SP-A75N36 UIQA530 测试客户 16 CNY 260.00 CNY 176.25 CNY 0.00 CNY 83.75 32.2%",
+            "FS-W4RSVR SP-MND8H3 UIQA530 测试客户 05 CNY 144.06 CNY 94.74 CNY 0.00 CNY 49.32 34.2%",
+            "FS-XFGD9H SP-9HDSMZ UIQA530 测试客户 20 CNY 302.76 CNY 206.49 CNY 0.00 CNY 96.27 31.8%",
+            "FS-Y6PZP7 SP-57E9J4 UIQA530 测试客户 02 CNY 112.86 CNY 72.93 CNY 0.00 CNY 39.93 35.4%",
+            "FS-YPAXJB SP-DVAZ2K UIQA530 测试客户 07 CNY 164.96 CNY 109.38 CNY 0.00 CNY 55.58 33.7%"
+          ],
+          "pager": "共 20 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "shot": "screenshots/UIQA532-ST-20-1440.png",
+    "line": "FS-XFGD9H SP-9HDSMZ UIQA530 测试客户 20 2026-12-18 CNY 302.76 CNY 182.99 CNY 0.00 CNY 0.00 CNY 23.50 CNY 0.00 CNY 96.27 31.8% 已锁定",
+    "assigned": "FS-XFGD9H",
+    "done": true
+  },
+  {
+    "i": 20,
+    "code": "EC-CVEUJZ",
+    "token": "UIQA530-EC-21",
+    "build": "index-CFy18dfB.js",
+    "time": "2026-12-18T11:20:19.299Z",
+    "view": [
+      1440,
+      900
+    ],
+    "route": "/finance/settlement",
+    "form": {
+      "text": "单票结算锁定\n结算单号\n出运单号\nSP-JG7DDW / UIQA530 测试客户 21\n结算日期\n备注\n取消\n锁定结算",
+      "fields": [
+        [
+          "结算单号",
+          null,
+          "",
+          "text",
+          false,
+          ""
+        ],
+        [
+          "出运单号",
+          "出运单号",
+          "settlement-shipment",
+          "search",
+          false,
+          "SP-JG7DDW / UIQA530 测试客户 21"
+        ],
+        [
+          "结算日期",
+          null,
+          "_r_4t_",
+          "date",
+          false,
+          "2026-12-18"
+        ],
+        [
+          "备注",
+          "结算备注",
+          "",
+          "textarea",
+          false,
+          "UIQA532-ST-21 隔离测试，仅预估采购成本和货代费"
+        ]
+      ],
+      "buttons": [
+        [
+          "",
+          false,
+          "button"
+        ],
+        [
+          "取消",
+          false,
+          "button"
+        ],
+        [
+          "锁定结算",
+          false,
+          "submit"
+        ]
+      ]
+    },
+    "id": "UIQA532-ST-21",
+    "profit": "99.40",
+    "note": [
+      "已锁定财务结算 FS-2N7HRN"
+    ],
+    "after": {
+      "route": "/finance/settlement",
+      "size": [
+        1440,
+        900
+      ],
+      "body": "业务模块\n\n结算核算\n65\n已锁定财务结算 FS-2N7HRN\n财务结算列表\n结算搜索\n出运单号\n查询\n新增结算\n锁定结算 21 单\nCNY 4,354.70\n毛利 CNY 1,430.10\n结算单\t出运单\t客户\t结算日\t收入\t采购成本\t退税\t杂费\t合作伙伴费\t手工成本\t毛利\t毛利率\t状态\n\n结算单\n\t\n出运单\n\t\n客户\n\t\n结算日\n\t\n收入\n\t\n采购成本\n\t\n退税\n\t\n杂费\n\t\n合作伙伴费\n\t\n手工成本\n\t\n毛利\n\t\n毛利率\n\t\n状态\n\nFS-2N7HRN\tSP-JG7DDW\tUIQA530 测试客户 21\t2026-12-18\tCNY 313.50\tCNY 189.60\tCNY 0.00\tCNY 0.00\tCNY 24.50\tCNY 0.00\tCNY 99.40\t31.7%\t已锁定\nFS-35523F\tSP-U4482H\tUIQA530 测试客户 15\t2026-12-18\tCNY 249.36\tCNY 150.24\tCNY 0.00\tCNY 0.00\tCNY 18.50\tCNY 0.00\tCNY 80.62\t32.3%\t已锁定\nFS-AFB6JB\tSP-4UMZYZ\tUIQA530 测试客户 08\t2026-12-18\tCNY 175.44\tCNY 105.23\tCNY 0.00\tCNY 0.00\tCNY 11.50\tCNY 0.00\tCNY 58.71\t33.5%\t已锁定\nFS-BW3R6M\tSP-R3NQK3\tUIQA530 测试客户 11\t2026-12-18\tCNY 207.00\tCNY 124.40\tCNY 0.00\tCNY 0.00\tCNY 14.50\tCNY 0.00\tCNY 68.10\t32.9%\t已锁定\nFS-CPZCHA\tSP-X6TTHZ\tUIQA530 测试客户 13\t2026-12-18\tCNY 228.14\tCNY 137.28\tCNY 0.00\tCNY 0.00\tCNY 16.50\tCNY 0.00\tCNY 74.36\t32.6%\t已锁定\nFS-EK2F9A\tSP-YWMCP6\tUIQA530 测试客户 18\t2026-12-18\tCNY 281.34\tCNY 169.83\tCNY 0.00\tCNY 0.00\tCNY 21.50\tCNY 0.00\tCNY 90.01\t32.0%\t已锁定\nFS-EU5M6Z\tSP-R37WVJ\tUIQA530 测试客户 14\t2026-12-18\tCNY 238.74\tCNY 143.75\tCNY 0.00\tCNY 0.00\tCNY 17.50\tCNY 0.00\tCNY 77.49\t32.5%\t已锁定\nFS-JCSBSQ\tSP-E3S5WZ\tUIQA530 测试客户 01\t2026-12-18\tCNY 102.50\tCNY 61.20\tCNY 0.00\tCNY 0.00\tCNY 4.50\tCNY 0.00\tCNY 36.80\t35.9%\t已锁定\nFS-JRKXKZ\tSP-HMZF9H\tUIQA530 测试客户 09\t2026-12-18\tCNY 185.94\tCNY 111.60\tCNY 0.00\tCNY 0.00\tCNY 12.50\tCNY 0.00\tCNY 61.84\t33.3%\t已锁定\nFS-N44P22\tSP-JA8WMC\tUIQA530 测试客户 17\t2026-12-18\tCNY 270.66\tCNY 163.28\tCNY 0.00\tCNY 0.00\tCNY 20.50\tCNY 0.00\tCNY 86.88\t32.1%\t已锁定\nFS-NGQ5EW\tSP-RWN87H\tUIQA530 测试客户 19\t2026-12-18\tCNY 292.04\tCNY 176.40\tCNY 0.00\tCNY 0.00\tCNY 22.50\tCNY 0.00\tCNY 93.14\t31.9%\t已锁定\nFS-P5X7A5\tSP-R7P752\tUIQA530 测试客户 12\t2026-12-18\tCNY 217.56\tCNY 130.83\tCNY 0.00\tCNY 0.00\tCNY 15.50\tCNY 0.00\tCNY 71.23\t32.7%\t已锁定\nFS-PHGV5K\tSP-ZHMZR9\tUIQA530 测试客户 06\t2026-12-18\tCNY 154.50\tCNY 92.55\tCNY 0.00\tCNY 0.00\tCNY 9.50\tCNY 0.00\tCNY 52.45\t34.0%\t已锁定\nFS-PPRJRW\tSP-G8P827\tUIQA530 测试客户 10\t2026-12-18\tCNY 196.46\tCNY 117.99\tCNY 0.00\tCNY 0.00\tCNY 13.50\tCNY 0.00\tCNY 64.97\t33.1%\t已锁定\nFS-PT9QVC\tSP-EC3HG7\tUIQA530 测试客户 04\t2026-12-18\tCNY 133.64\tCNY 79.95\tCNY 0.00\tCNY 0.00\tCNY 7.50\tCNY 0.00\tCNY 46.19\t34.6%\t已锁定\nFS-PTEB7J\tSP-2EFUKA\tUIQA530 测试客户 03\t2026-12-18\tCNY 123.24\tCNY 73.68\tCNY 0.00\tCNY 0.00\tCNY 6.50\tCNY 0.00\tCNY 43.06\t34.9%\t已锁定\nFS-T2A626\tSP-A75N36\tUIQA530 测试客户 16\t2026-12-18\tCNY 260.00\tCNY 156.75\tCNY 0.00\tCNY 0.00\tCNY 19.50\tCNY 0.00\tCNY 83.75\t32.2%\t已锁定\nFS-W4RSVR\tSP-MND8H3\tUIQA530 测试客户 05\t2026-12-18\tCNY 144.06\tCNY 86.24\tCNY 0.00\tCNY 0.00\tCNY 8.50\tCNY 0.00\tCNY 49.32\t34.2%\t已锁定\nFS-XFGD9H\tSP-9HDSMZ\tUIQA530 测试客户 20\t2026-12-18\tCNY 302.76\tCNY 182.99\tCNY 0.00\tCNY 0.00\tCNY 23.50\tCNY 0.00\tCNY 96.27\t31.8%\t已锁定\nFS-Y6PZP7\tSP-57E9J4\tUIQA530 测试客户 02\t2026-12-18\tCNY 112.86\tCNY 67.43\tCNY 0.00\tCNY 0.00\tCNY 5.50\tCNY 0.00\tCNY 39.93\t35.4%\t已锁定\nFS-YPAXJB\tSP-DVAZ2K\tUIQA530 测试客户 07\t2026-12-18\tCNY 164.96\tCNY 98.88\tCNY 0.00\tCNY 0.00\tCNY 10.50\tCNY 0.00\tCNY 55.58\t33.7%\t已锁定\n共 21 条\n1\n50 条/页\n利润核算表\n核算搜索\n出运单号\n查询\n核算单票 21 单\nCNY 1,430.10\n按结算锁定口径展开成本明细\n\t结算单\t出运单\t客户\t收入\t总成本\t退税\t毛利\t毛利率\n\n \n\t\n结算单\n\t\n出运单\n\t\n客户\n\t\n收入\n\t\n总成本\n\t\n退税\n\t\n毛利\n\t\n毛利率\n\n\tFS-2N7HRN\tSP-JG7DDW\tUIQA530 测试客户 21\tCNY 313.50\tCNY 214.10\tCNY 0.00\tCNY 99.40\t31.7%\n\tFS-35523F\tSP-U4482H\tUIQA530 测试客户 15\tCNY 249.36\tCNY 168.74\tCNY 0.00\tCNY 80.62\t32.3%\n\tFS-AFB6JB\tSP-4UMZYZ\tUIQA530 测试客户 08\tCNY 175.44\tCNY 116.73\tCNY 0.00\tCNY 58.71\t33.5%\n\tFS-BW3R6M\tSP-R3NQK3\tUIQA530 测试客户 11\tCNY 207.00\tCNY 138.90\tCNY 0.00\tCNY 68.10\t32.9%\n\tFS-CPZCHA\tSP-X6TTHZ\tUIQA530 测试客户 13\tCNY 228.14\tCNY 153.78\tCNY 0.00\tCNY 74.36\t32.6%\n\tFS-EK2F9A\tSP-YWMCP6\tUIQA530 测试客户 18\tCNY 281.34\tCNY 191.33\tCNY 0.00\tCNY 90.01\t32.0%\n\tFS-EU5M6Z\tSP-R37WVJ\tUIQA530 测试客户 14\tCNY 238.74\tCNY 161.25\tCNY 0.00\tCNY 77.49\t32.5%\n\tFS-JCSBSQ\tSP-E3S5WZ\tUIQA530 测试客户 01\tCNY 102.50\tCNY 65.70\tCNY 0.00\tCNY 36.80\t35.9%\n\tFS-JRKXKZ\tSP-HMZF9H\tUIQA530 测试客户 09\tCNY 185.94\tCNY 124.10\tCNY 0.00\tCNY 61.84\t33.3%\n\tFS-N44P22\tSP-JA8WMC\tUIQA530 测试客户 17\tCNY 270.66\tCNY 183.78\tCNY 0.00\tCNY 86.88\t32.1%\n\tFS-NGQ5EW\tSP-RWN87H\tUIQA530 测试客户 19\tCNY 292.04\tCNY 198.90\tCNY 0.00\tCNY 93.14\t31.9%\n\tFS-P5X7A5\tSP-R7P752\tUIQA530 测试客户 12\tCNY 217.56\tCNY 146.33\tCNY 0.00\tCNY 71.23\t32.7%\n\tFS-PHGV5K\tSP-ZHMZR9\tUIQA530 测试客户 06\tCNY 154.50\tCNY 102.05\tCNY 0.00\tCNY 52.45\t34.0%\n\tFS-PPRJRW\tSP-G8P827\tUIQA530 测试客户 10\tCNY 196.46\tCNY 131.49\tCNY 0.00\tCNY 64.97\t33.1%\n\tFS-PT9QVC\tSP-EC3HG7\tUIQA530 测试客户 04\tCNY 133.64\tCNY 87.45\tCNY 0.00\tCNY 46.19\t34.6%\n\tFS-PTEB7J\tSP-2EFUKA\tUIQA530 测试客户 03\tCNY 123.24\tCNY 80.18\tCNY 0.00\tCNY 43.06\t34.9%\n\tFS-T2A626\tSP-A75N36\tUIQA530 测试客户 16\tCNY 260.00\tCNY 176",
+      "buttons": [
+        [
+          "65",
+          false
+        ],
+        [
+          "系统设置",
+          false
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "新增结算",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          "查询",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          "展开行",
+          false
+        ],
+        [
+          null,
+          true
+        ],
+        [
+          null,
+          true
+        ]
+      ],
+      "tables": [
+        {
+          "heads": [
+            "结算单",
+            "出运单",
+            "客户",
+            "结算日",
+            "收入",
+            "采购成本",
+            "退税",
+            "杂费",
+            "合作伙伴费",
+            "手工成本",
+            "毛利",
+            "毛利率",
+            "状态"
+          ],
+          "rows": [
+            "FS-2N7HRN SP-JG7DDW UIQA530 测试客户 21 2026-12-18 CNY 313.50 CNY 189.60 CNY 0.00 CNY 0.00 CNY 24.50 CNY 0.00 CNY 99.40 31.7% 已锁定",
+            "FS-35523F SP-U4482H UIQA530 测试客户 15 2026-12-18 CNY 249.36 CNY 150.24 CNY 0.00 CNY 0.00 CNY 18.50 CNY 0.00 CNY 80.62 32.3% 已锁定",
+            "FS-AFB6JB SP-4UMZYZ UIQA530 测试客户 08 2026-12-18 CNY 175.44 CNY 105.23 CNY 0.00 CNY 0.00 CNY 11.50 CNY 0.00 CNY 58.71 33.5% 已锁定",
+            "FS-BW3R6M SP-R3NQK3 UIQA530 测试客户 11 2026-12-18 CNY 207.00 CNY 124.40 CNY 0.00 CNY 0.00 CNY 14.50 CNY 0.00 CNY 68.10 32.9% 已锁定",
+            "FS-CPZCHA SP-X6TTHZ UIQA530 测试客户 13 2026-12-18 CNY 228.14 CNY 137.28 CNY 0.00 CNY 0.00 CNY 16.50 CNY 0.00 CNY 74.36 32.6% 已锁定",
+            "FS-EK2F9A SP-YWMCP6 UIQA530 测试客户 18 2026-12-18 CNY 281.34 CNY 169.83 CNY 0.00 CNY 0.00 CNY 21.50 CNY 0.00 CNY 90.01 32.0% 已锁定",
+            "FS-EU5M6Z SP-R37WVJ UIQA530 测试客户 14 2026-12-18 CNY 238.74 CNY 143.75 CNY 0.00 CNY 0.00 CNY 17.50 CNY 0.00 CNY 77.49 32.5% 已锁定",
+            "FS-JCSBSQ SP-E3S5WZ UIQA530 测试客户 01 2026-12-18 CNY 102.50 CNY 61.20 CNY 0.00 CNY 0.00 CNY 4.50 CNY 0.00 CNY 36.80 35.9% 已锁定",
+            "FS-JRKXKZ SP-HMZF9H UIQA530 测试客户 09 2026-12-18 CNY 185.94 CNY 111.60 CNY 0.00 CNY 0.00 CNY 12.50 CNY 0.00 CNY 61.84 33.3% 已锁定",
+            "FS-N44P22 SP-JA8WMC UIQA530 测试客户 17 2026-12-18 CNY 270.66 CNY 163.28 CNY 0.00 CNY 0.00 CNY 20.50 CNY 0.00 CNY 86.88 32.1% 已锁定",
+            "FS-NGQ5EW SP-RWN87H UIQA530 测试客户 19 2026-12-18 CNY 292.04 CNY 176.40 CNY 0.00 CNY 0.00 CNY 22.50 CNY 0.00 CNY 93.14 31.9% 已锁定",
+            "FS-P5X7A5 SP-R7P752 UIQA530 测试客户 12 2026-12-18 CNY 217.56 CNY 130.83 CNY 0.00 CNY 0.00 CNY 15.50 CNY 0.00 CNY 71.23 32.7% 已锁定",
+            "FS-PHGV5K SP-ZHMZR9 UIQA530 测试客户 06 2026-12-18 CNY 154.50 CNY 92.55 CNY 0.00 CNY 0.00 CNY 9.50 CNY 0.00 CNY 52.45 34.0% 已锁定",
+            "FS-PPRJRW SP-G8P827 UIQA530 测试客户 10 2026-12-18 CNY 196.46 CNY 117.99 CNY 0.00 CNY 0.00 CNY 13.50 CNY 0.00 CNY 64.97 33.1% 已锁定",
+            "FS-PT9QVC SP-EC3HG7 UIQA530 测试客户 04 2026-12-18 CNY 133.64 CNY 79.95 CNY 0.00 CNY 0.00 CNY 7.50 CNY 0.00 CNY 46.19 34.6% 已锁定",
+            "FS-PTEB7J SP-2EFUKA UIQA530 测试客户 03 2026-12-18 CNY 123.24 CNY 73.68 CNY 0.00 CNY 0.00 CNY 6.50 CNY 0.00 CNY 43.06 34.9% 已锁定",
+            "FS-T2A626 SP-A75N36 UIQA530 测试客户 16 2026-12-18 CNY 260.00 CNY 156.75 CNY 0.00 CNY 0.00 CNY 19.50 CNY 0.00 CNY 83.75 32.2% 已锁定",
+            "FS-W4RSVR SP-MND8H3 UIQA530 测试客户 05 2026-12-18 CNY 144.06 CNY 86.24 CNY 0.00 CNY 0.00 CNY 8.50 CNY 0.00 CNY 49.32 34.2% 已锁定",
+            "FS-XFGD9H SP-9HDSMZ UIQA530 测试客户 20 2026-12-18 CNY 302.76 CNY 182.99 CNY 0.00 CNY 0.00 CNY 23.50 CNY 0.00 CNY 96.27 31.8% 已锁定",
+            "FS-Y6PZP7 SP-57E9J4 UIQA530 测试客户 02 2026-12-18 CNY 112.86 CNY 67.43 CNY 0.00 CNY 0.00 CNY 5.50 CNY 0.00 CNY 39.93 35.4% 已锁定",
+            "FS-YPAXJB SP-DVAZ2K UIQA530 测试客户 07 2026-12-18 CNY 164.96 CNY 98.88 CNY 0.00 CNY 0.00 CNY 10.50 CNY 0.00 CNY 55.58 33.7% 已锁定"
+          ],
+          "pager": "共 21 条\n1\n50 条/页",
+          "sorting": 0
+        },
+        {
+          "heads": [
+            "",
+            "结算单",
+            "出运单",
+            "客户",
+            "收入",
+            "总成本",
+            "退税",
+            "毛利",
+            "毛利率"
+          ],
+          "rows": [
+            "FS-2N7HRN SP-JG7DDW UIQA530 测试客户 21 CNY 313.50 CNY 214.10 CNY 0.00 CNY 99.40 31.7%",
+            "FS-35523F SP-U4482H UIQA530 测试客户 15 CNY 249.36 CNY 168.74 CNY 0.00 CNY 80.62 32.3%",
+            "FS-AFB6JB SP-4UMZYZ UIQA530 测试客户 08 CNY 175.44 CNY 116.73 CNY 0.00 CNY 58.71 33.5%",
+            "FS-BW3R6M SP-R3NQK3 UIQA530 测试客户 11 CNY 207.00 CNY 138.90 CNY 0.00 CNY 68.10 32.9%",
+            "FS-CPZCHA SP-X6TTHZ UIQA530 测试客户 13 CNY 228.14 CNY 153.78 CNY 0.00 CNY 74.36 32.6%",
+            "FS-EK2F9A SP-YWMCP6 UIQA530 测试客户 18 CNY 281.34 CNY 191.33 CNY 0.00 CNY 90.01 32.0%",
+            "FS-EU5M6Z SP-R37WVJ UIQA530 测试客户 14 CNY 238.74 CNY 161.25 CNY 0.00 CNY 77.49 32.5%",
+            "FS-JCSBSQ SP-E3S5WZ UIQA530 测试客户 01 CNY 102.50 CNY 65.70 CNY 0.00 CNY 36.80 35.9%",
+            "FS-JRKXKZ SP-HMZF9H UIQA530 测试客户 09 CNY 185.94 CNY 124.10 CNY 0.00 CNY 61.84 33.3%",
+            "FS-N44P22 SP-JA8WMC UIQA530 测试客户 17 CNY 270.66 CNY 183.78 CNY 0.00 CNY 86.88 32.1%",
+            "FS-NGQ5EW SP-RWN87H UIQA530 测试客户 19 CNY 292.04 CNY 198.90 CNY 0.00 CNY 93.14 31.9%",
+            "FS-P5X7A5 SP-R7P752 UIQA530 测试客户 12 CNY 217.56 CNY 146.33 CNY 0.00 CNY 71.23 32.7%",
+            "FS-PHGV5K SP-ZHMZR9 UIQA530 测试客户 06 CNY 154.50 CNY 102.05 CNY 0.00 CNY 52.45 34.0%",
+            "FS-PPRJRW SP-G8P827 UIQA530 测试客户 10 CNY 196.46 CNY 131.49 CNY 0.00 CNY 64.97 33.1%",
+            "FS-PT9QVC SP-EC3HG7 UIQA530 测试客户 04 CNY 133.64 CNY 87.45 CNY 0.00 CNY 46.19 34.6%",
+            "FS-PTEB7J SP-2EFUKA UIQA530 测试客户 03 CNY 123.24 CNY 80.18 CNY 0.00 CNY 43.06 34.9%",
+            "FS-T2A626 SP-A75N36 UIQA530 测试客户 16 CNY 260.00 CNY 176.25 CNY 0.00 CNY 83.75 32.2%",
+            "FS-W4RSVR SP-MND8H3 UIQA530 测试客户 05 CNY 144.06 CNY 94.74 CNY 0.00 CNY 49.32 34.2%",
+            "FS-XFGD9H SP-9HDSMZ UIQA530 测试客户 20 CNY 302.76 CNY 206.49 CNY 0.00 CNY 96.27 31.8%",
+            "FS-Y6PZP7 SP-57E9J4 UIQA530 测试客户 02 CNY 112.86 CNY 72.93 CNY 0.00 CNY 39.93 35.4%",
+            "FS-YPAXJB SP-DVAZ2K UIQA530 测试客户 07 CNY 164.96 CNY 109.38 CNY 0.00 CNY 55.58 33.7%"
+          ],
+          "pager": "共 21 条\n1\n50 条/页",
+          "sorting": 0
+        }
+      ]
+    },
+    "shot": "screenshots/UIQA532-ST-21-1440.png",
+    "line": "FS-2N7HRN SP-JG7DDW UIQA530 测试客户 21 2026-12-18 CNY 313.50 CNY 189.60 CNY 0.00 CNY 0.00 CNY 24.50 CNY 0.00 CNY 99.40 31.7% 已锁定",
+    "assigned": "FS-2N7HRN",
+    "done": true
+  }
+]
